@@ -41,6 +41,9 @@
 !/source/occurrences/fluid_tables.py
 !/Vugg-facilities.csv
 !/Vugg-fluid-audit.csv
+!/Vugg-vent-review.csv
+!/Vugg-vent-held.csv
+!/source/occurrences/vent_audit.py
 !/source/occurrences/ontario_tiles.py
 !/source/occurrences/build.cjs
 !/source/occurrences/public_release.py

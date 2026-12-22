@@ -1,6 +1,6 @@
 {
   "MED": {
-    "title": "Mineral Evolution Database · Prabhu et al. research snapshot",
+    "title": "Mineral Evolution Database · Morrison et al. (2023) research snapshot",
     "url": "https://github.com/PrabhuLab/Mineral-Association-Analysis/tree/9ff7b3d6e3e589b1954e4b421e4b2eb7f3fefa49/data/Extraction_MED_co-occurrences",
     "lookup": "Mindat ID · MED_minerals_at_loc · leaf localities",
     "files": [
@@ -1120,7 +1120,7 @@
     "place": "Ianapera",
     "country": "Madagascar",
     "title": "Salvi et al. (2017) · The Canadian Mineralogist 55, 619–650",
-    "url": "https://doi.org/10.3749/canmin.170017",
+    "url": "https://doi.org/10.3749/canmin.1700017",
     "lookup": "Table 5 · carbonic phase · spectrum and FI number. See synthesis of FIA-1 and FIA-2.",
     "files": [
       {
@@ -1179,7 +1179,7 @@
   "BlackForest": {
     "place": "Schwarzwald",
     "country": "Germany",
-    "title": "Scharrer, Reich, Markl, Fusswinkel & Walter (2020) · Schwarzwald fluid inclusions · Mendeley Data v1 · CC BY-NC 3.0",
+    "title": "Scharrer, Reich, Markl, Fusswinkel & Walter (2021) · Schwarzwald fluid inclusions · Mendeley Data v1 · CC BY-NC 3.0",
     "url": "https://doi.org/10.17632/3chygmtkmr.1",
     "lookup": "ESM1 Flincs, ESM2 Sheet2 · Excel row · measured values, limits and absolute uncertainty blocks",
     "files": [

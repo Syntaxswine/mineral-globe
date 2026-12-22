@@ -223,8 +223,10 @@ Path('network.gz').write_bytes(gzip.compress(json.dumps(payload,ensure_ascii=Fal
 manifest=dict(stats=stats,input_sha256={k:sha(k) for k in ('catalog.json','sources.json','regional.json','mine-manifest.json','../../Vugg-inclusions.csv','../../Vugg-broth-checks.csv','../../Vugg-inclusion-chemistry.csv')},
    output_sha256={k.name:sha(k)for k in out.glob('Vugg-associa*.csv')},network_sha256=sha('network.gz'))
 manifest['input_sha256'].update(evidence)
+from vent_audit import review
+manifest['input_sha256']['marine.xlsx']=review(catalog,registry['Vent'],write,sha)
 manifest['input_sha256']['bc-geology.json']=sha('bc-geology.json')
 manifest['input_sha256'].update({k:sha(k) for k in ('literature/pulang24.pdf','MED_export.csv','tbl_locality.csv','mrds.zip')})
 manifest['supplement_sha256']=sha('supplement.gz')
-manifest['output_sha256'].update({k:sha(out/k) for k in ('Vugg-paragenesis.csv','Vugg-growth-chemistry.csv','Vugg-growth-review.csv','Vugg-fluid-audit.csv','Vugg-study-localities.csv','Vugg-feldspar-family.csv')})
+manifest['output_sha256'].update({k:sha(out/k) for k in ('Vugg-vent-review.csv','Vugg-vent-held.csv','Vugg-paragenesis.csv','Vugg-growth-chemistry.csv','Vugg-growth-review.csv','Vugg-fluid-audit.csv','Vugg-study-localities.csv','Vugg-feldspar-family.csv')})
 Path('network-manifest.json').write_text(json.dumps(manifest,indent=2)+'\n',encoding='utf8')

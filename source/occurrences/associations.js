@@ -244,15 +244,20 @@ const associations=(()=>{
   }
   refresh()
  }
- const symbol=e=>e.order==='unordered'?' + ':e.kind==='Tentative'?' ⇢ ':' → '
- const shortEdge=e=>label(e.a)+symbol(e)+label(e.b)
+ const symbol=e=>e.order==='unordered'?' + ':e.order==='tentative'?' ⇢ ':' → '
+ function growthMember(k,t){
+  // The atlas species key can represent a broader series in a specific observation.
+  return t?.startsWith('Dolomite–ankerite series')?t.split(' · '):[label(k),t]
+ }
+ const memberName=(k,t)=>growthMember(k,t).filter(Boolean).join(' · ')
+ const shortEdge=e=>memberName(e.a,e.early)+symbol(e)+memberName(e.b,e.late)
  function growthView(state){
   const {sites:scope,pair}=state,s=net.stats.growth
   const claims=[...reviewed.keys()].flatMap(i=>net.growth[i].map(e=>({i,e})))
   const all=claims.filter(({i,e})=>(!scope||scope.includes(i))&&(!pair||matches(e,pair)))
   display('Paragenesis · growth sequences','<div id="netView"><div id="growth">'+
    '<div class="netActions"><button class="inlineButton" id="growthBack">← Associations</button><span>'+s.claims+' observations · '+s.sites+' records · '+s.pairs+' pairs</span><button class="inlineButton" id="growthAll">Show all sites</button></div>'+
-   '<small>Selected studies and BC survey reports only. → earlier to later · ⇢ tentative · + no order. Each observation applies to its stated site and generations.</small>'+
+   '<small>Selected studies and BC survey reports only. → earlier to later · ⇢ tentative, typical or overlapping · + no order. Each observation applies to its stated site and generations.</small>'+
    '<div class="growthFilters"><input type="search" id="growthQuery" aria-label="Search observations" placeholder="Mineral, site, stage or sample"><select id="growthKind" aria-label="Evidence type"></select><select id="growthFluid" aria-label="Fluid evidence"><option value="">All observations</option><option value="host">With host readings</option><option value="measured">With numerical chemistry</option><option value="individual">Individual chemistry</option><option value="bulk">Bulk chemistry</option><option value="stage">With named host stages</option><option value="primary">Primary in named stage</option></select></div>'+
    '<div class="growthLayout"><section><div id="growthCount"></div><div id="growthList"></div></section><section id="growthDetail" aria-live="polite"></section></div></div></div>')
   $('growthBack').onclick=()=>open(view||baseline(key))
@@ -281,7 +286,10 @@ const associations=(()=>{
    state.id=e.id
    for(const b of list.querySelectorAll('button'))b.setAttribute('aria-pressed',String(b.dataset.event===e.id))
    const r=row(i),o={...baseline(e.a),b:e.b,feed:r[4],q:r[5]}
-   const node=(k,t)=>'<div><strong>'+esc(label(k))+'</strong><small>'+esc(t||'')+'</small></div>'
+   const node=(k,t)=>{
+    const [name,stage]=growthMember(k,t)
+    return '<div><strong>'+esc(name)+'</strong><small>'+esc(stage||'')+'</small></div>'
+   }
    const readings=selected(e)
    const hosts=[...new Set(readings.map(t=>t[0]))]
    detail.innerHTML='<div class="netActions"><strong>'+esc(r[2])+'</strong><button class="inlineButton" id="growthLocate">Locate ↗</button></div>'+

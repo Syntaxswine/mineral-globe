@@ -35,7 +35,7 @@ papers={
    'Quarry reference only · §2.1 and Fig. 1. Vein mineralogy in §4.1.1–2 and §6.',
    'molybdenite wolframite scheelite quartz calcite arsenopyrite pyrite'),
  'Bytiz-19':('min12121539','Bytíz · mine 19 (town reference)','Czechia',14.07226,49.68190,'https://www.mistopisy.cz/pruvodce/obec/11283/bytiz/',
-   'Town reference only · underground vein above level 20 of mine 19. §2 ¶7, §4.2 ¶1, §5.1 and Fig. 26. No shaft coordinate assigned.',
+   'Town reference only · underground vein above level 20 of mine 19. §2 ¶7, §4.2 ¶1, §5.1 ¶1–2 and Fig. 26. No shaft coordinate assigned.',
    'quartz arsenopyrite siderite dolomite calcite'),
  'Erebus':('Sims-Erebus','Erebus crystal · Mount Erebus, Ross Island','Antarctica',167.17,-77.52972,'https://www.mindat.org/loc-27918.html',
    'Volcano reference only · Sims et al. pp. 238–240, Fig. 2. Anorthoclase is a Na–K feldspar in phonolitic magma. Melt inclusions are separate from aqueous inclusion chemistry.',

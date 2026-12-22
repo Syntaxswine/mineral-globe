@@ -72,7 +72,7 @@ public=project()
 store('network.gz',public)
 subprocess.run(['node','build.cjs','--public'],check=True)
 manifest=dict(mine_records=len(m['rows']),positions=len(m['rows'])+len(m['extra']),non_US=sum(r[3] not in ('United States','') for r in m['rows']),excluded_inventories=sorted(skip),
-    audits={name:sha(Path('../..')/name) for name in ('Vugg-fluid-audit.csv','Vugg-growth-chemistry.csv','Vugg-paragenesis.csv','Vugg-facilities.csv','Vugg-regional-sources.csv','Vugg-sources.csv','Vugg-study-localities.csv')},
+    audits={name:sha(Path('../..')/name) for name in ('Vugg-fluid-audit.csv','Vugg-vent-review.csv','Vugg-vent-held.csv','Vugg-growth-chemistry.csv','Vugg-paragenesis.csv','Vugg-facilities.csv','Vugg-regional-sources.csv','Vugg-sources.csv','Vugg-study-localities.csv')},
     network=public['stats'],archive_sha256=sha('../../index.html'),
     payload_sha256={k:sha((out if k in ('network.gz','mines.gz') else Path('.'))/k)for k in ['mines.gz','network.gz','catalog.gz','supplement.gz']})
 Path('../../provenance.json').write_text(json.dumps(manifest,indent=2)+'\n',encoding='utf8')

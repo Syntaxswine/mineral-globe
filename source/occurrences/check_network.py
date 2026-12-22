@@ -1,10 +1,48 @@
 """Cross-check the app against exports using independent record-set intersections."""
-import csv,gzip,hashlib,itertools,json,math
+import csv,gzip,hashlib,itertools,json,math,re
 from collections import Counter,defaultdict
 from pathlib import Path
 p=Path('../..')
 def table(name):
     with (p/name).open(encoding='utf-8-sig',newline='') as f:yield from csv.DictReader(f)
+def check_pdf_pages(claims):
+    """Recover the cited manuscript page from the locator independently of growth.py."""
+    from pypdf import PdfReader
+    readers={}
+    pages={}
+    checked=0
+    for c in claims.values():
+        path=c['input']
+        if not path.endswith('.pdf'):continue
+        if path not in readers:readers[path]=PdfReader(path)
+        printed=int(re.search(r'\bp\. (\d+)',c['locator'])[1])
+        page=printed-{'Sims-Erebus':234,'tsumeb':77,'Rosia':0}[c['linked_study']]
+        assert 1<=page<=len(readers[path].pages)
+        if (path,page) not in pages:
+            content=readers[path].pages[page-1].extract_text()
+            pages[path,page]=hashlib.sha256(' '.join(content.split()).encode()).hexdigest()
+        assert pages[path,page]==c['passage_sha256'],c['claim']
+        checked+=1
+    assert checked==17
+    print('PDF passage hashes',checked,'claims across',len(pages),'pages')
+
+def check_vent_counts():
+    vents={v['proxy']:v for v in table('Vugg-ingredients.csv') if v['source']=='Vent'}
+    review=list(table('Vugg-vent-review.csv'))
+    held=list(table('Vugg-vent-held.csv'))
+    assert len(review)==len(vents)==44 and len(held)==27
+    assert {v['proxy'] for v in review}==vents.keys()
+    assert all(abs(float(h['raw_latitude']))>90 and h['field']=='Guaymas Basin' for h in held)
+    for r in review:
+        k=r['proxy']
+        rows=[v['excel_row'] for v in held if k in v['positive_proxies'].split(' | ')]
+        assert ' | '.join(rows)==r['excluded_excel_rows']
+        assert len(rows)==int(r['invalid_coordinates'])
+        assert int(r['positive_HF'])-int(r['missing_coordinate'])==int(r['numeric_coordinates'])
+        assert int(r['numeric_coordinates'])-len(rows)==int(r['mapped_positive'])
+        assert r['mapped_positive']==vents[k]['positive_records'] and r['reported_field_and_unit']==vents[k]['reported_field_and_unit'],k
+    print('Reconciled MARHYS proxies',len(review),'with exclusions for',sum(bool(r['excluded_excel_rows']) for r in review))
+
 def check():
     meta=json.loads(Path('network-manifest.json').read_bytes())
     for base,pairs in [(Path('.'),meta['input_sha256']),(p,meta['output_sha256'])]:
@@ -48,6 +86,12 @@ def check():
             assert mask.bit_count()==int(r[col]),(a,b,col)
         assert abs(float(r['jaccard'])-ab.bit_count()/(masks[a]|masks[b]).bit_count())<=5.1e-9
     obs={(v['source'],v['locator']):v for v in table('Vugg-inclusions.csv')}
+    check_vent_counts()
+    assert sum(v['country']=='Germany' for v in obs.values())==1441
+    sources={v['source']:v for v in table('Vugg-sources.csv')}
+    assert 'Morrison et al. (2023)' in sources['MED']['title']
+    assert '(2021)' in sources['BlackForest']['title']
+    assert sources['Ianapera']['citation_url']=='https://doi.org/10.3749/canmin.1700017'
     for v in table('Vugg-association-study-links.csv'):
         pos=lookup[v['site_source'],v['record_id']]
         assert masks[v['host']] & (1<<pos)
@@ -62,6 +106,12 @@ def check():
             assert len(seen[pos,k,src])==num and seen[pos,k,src]==set(allowed)
     assert net['checks']==list(table('Vugg-broth-checks.csv'))
     claims={v['claim']:v for v in table('Vugg-paragenesis.csv')}
+    check_pdf_pages(claims)
+    q4=claims['Paper/Bytiz-19/05']
+    assert (q4['generation_b'],q4['order'],q4['evidence'])==('Q-4','unordered','Shared stage')
+    assert all(c['order']=='unordered' for c in claims.values() if c['evidence'] in ('Enclosed grain','Conflicting descriptions','Shared stage'))
+    assert all(claims['Paper/Bytiz-19/'+n]['locator'].startswith('§5.1 ¶2') for n in ('02','03'))
+    assert claims['MED/68257/05']['locator'].startswith('ETH manuscript p. 23')
     growth=stats['growth']
     assert len(claims)==growth['claims']==sum(map(len,net['growth'].values()))
     assert len(net['growth'])==growth['sites']
@@ -127,6 +177,7 @@ def check():
             assert (e['a'],e['b'],e['kind'],e['order'])==(c['mineral_a'],c['mineral_b'],c['evidence'],c['order'])
             assert masks[e['a']] & masks[e['b']] & (1<<pos)
             assert c['input_sha256']==meta['input_sha256'][c['input']] and len(c['passage_sha256'])==64 and c['locator']
+            assert (e['early'],e['late'],e['pin'])==(c['generation_a'],c['generation_b'],c['locator'])
             assert c['citation']==e['url'] and e['url'].startswith('http')
             for host,loc,classification,stage in e.get('chemistry',[]):
                 assert host in [e['a'],e['b']] and loc in seen[pos,host,e['study']]
