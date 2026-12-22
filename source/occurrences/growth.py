@@ -1,0 +1,249 @@
+"""Reviewed local paragenesis. Each call is a claim, not a rule to extend to other sites."""
+from pathlib import Path
+import re,json,hashlib,xml.etree.ElementTree as et
+from collections import Counter,defaultdict
+from pypdf import PdfReader
+import fieldwork
+
+def build(index,sites,raw,terms,registry,ref,pul,audits,write,sha):
+    rocks=defaultdict(list)
+    for code,cid,mid,t in json.loads(Path('bc-geology.json').read_bytes()):
+        if t:rocks[code].append((cid,mid,[' '.join(p.split()) for p in re.split(r'[\r\n]+',t) if p.strip()]))
+    growth=defaultdict(list)
+    rows=[];studyrows=[];sources={};inputs={}
+    pdf={'Rosia':'literature/enargite.pdf','tsumeb':'literature/tsumeb.pdf','Sims-Erebus':'literature/erebus22.pdf'}
+    def locality(src,code,study='',scope=''):
+        nonlocal i,r,paper,limit,material
+        i=index[src,code];r=sites[i];paper=study;limit=scope
+        material={terms[k][0]for k in raw[i]}
+        path='minfile-bc.accdb' if src=='BC' else pdf.get(study,'literature/'+study+'.xml')
+        if path not in inputs:inputs[path]=sha(path)
+        if study in pdf:
+            if study=='Sims-Erebus':
+                d=PdfReader(path)
+                sources[study]={5:' '.join(d.pages[4].extract_text().split())}
+                return
+            assert inputs[path] in {f['sha256'] for f in registry[study]['files']}
+            d=PdfReader(path)
+            sources[study]={j:' '.join(d.pages[j-1].extract_text().split()) for j in ([4,5,6,9,14,15,16,17] if study=='Rosia' else [2])}
+            return
+        if src!='BC' and study not in sources:
+            sources[study]={}
+            for sec in et.parse(path).getroot().iter('sec'):
+                if not sec.get('id'):continue
+                for j,p in enumerate(sec.findall('p'),1):
+                    sources[study][sec.get('id').split('-')[0],j]=' '.join(''.join(p.itertext()).split())
+    i=r=paper=limit=material=None
+    def edge(a,b,kind,loc,context,early='',late='',extra='',model=''):
+        assert a!=b and {a,b}<=material,(r,a,b)
+        src,code=r[4:6]
+        if src=='BC':
+            ((cid,mid,ps),)=rocks[code]
+            path='minfile-bc.accdb';url=ref(r);p=ps[loc-1]
+            pin=f'Capsule geology ¶{loc} · C08_ID {cid} · MINFILE_ID {mid}'
+        elif paper=='Sims-Erebus':
+            path=pdf[paper];url=fieldwork.erebus;p=sources[paper][loc]
+            pin='Sims et al. · p. 239 · Fig. 2 · BSE and Ca maps'
+        elif paper in pdf:
+            path=pdf[paper];url=registry[paper]['url'];p=sources[paper][loc]
+            pin=f'ETH manuscript p. {loc}' if paper=='Rosia' else 'Abstract p. 79 · PDF p. 2'
+        else:
+            path='literature/'+paper+'.xml';url=registry[paper]['url']
+            section,j=loc
+            p=sources[paper]['sec'+section.replace('.','dot'),j]
+            pin=f'§{section} ¶{j}'
+        if extra:pin+=' · '+extra
+        order='unordered' if kind in ['Shared stage','Rim contact','Mixed order'] else 'tentative' if kind=='Tentative' else 'earlier to later'
+        ident=f'{src}/{code}/{len(growth[i])+1:02}'
+        digest=hashlib.sha256(p.encode()).hexdigest()
+        assert len(p)>30 and (a.replace('native_','') in p.lower() or b in p.lower())
+        generation=dict(id=ident,a=a,b=b,kind=kind,order=order,context=context,early=early,late=late,
+                        pin=pin,url=url,model=model,study=paper,limit=limit)
+        growth[i].append(generation)
+        rows.append([ident,src,code,r[2],r[3],ref(r),a,early,b,late,order,kind,model,context,pin,url,path,inputs[path],digest,paper,limit])
+    def bc(code,*args):locality('BC','BC-'+code,*args)
+    locality('MED','62220','geosciences8120444',
+             'Table 3 identifies host stages. Secondary inclusions postdate host growth. Check §§4.5 and 5 before interpreting a growth fluid.')
+    edge('quartz','sphalerite','Stage order',('4.1',1),'Sphalerite belongs to the hydrothermal assemblage superimposed on retrograde skarn. Quartz recurs.','Retrograde','Hydrothermal ore','Fig. 4 · §4.5 ¶3–4')
+    edge('quartz','sphalerite','Shared stage',('4.1',1),'The hydrothermal specimen contains both minerals. Their internal order is unresolved.','Syn-ore','Hydrothermal ore','Fig. 6b · §4.5 ¶4')
+    edge('galena','pyrite','Shared stage',('4.1',1),'Open-space hydrothermal assemblage. No order assigned within the specimen.','Hydrothermal ore','Hydrothermal ore','Fig. 6c')
+    edge('galena','sphalerite','Shared stage',('4.1',1),'Both appear in the reflected-light image of hydrothermal mineralization.','Hydrothermal ore','Hydrothermal ore','Fig. 6e')
+    edge('quartz','calcite','Stage order',('4.5',5),'The authors separate ore-stage quartz from post-ore calcite. Other quartz and carbonate generations occur.','Syn-ore','Post-ore','¶4 · Table 3 · Fig. 6d')
+    for ore in ['sphalerite','galena']:
+        edge(ore,'calcite','Stage order',('4.5',5),'Bladed calcite belongs to the post-ore stage. This concerns that generation only.','Hydrothermal ore','Post-ore','§4.1 ¶1 · Figs. 4, 6d')
+    locality('MRDS','10055807','min12010024',
+             'Table 3 describes scheelite inclusions. Fractures complicate primary versus later trapping (§4.2 ¶1, 8). No assignment to a replacement front.')
+    edge('wolframite','scheelite','Replacement',('4.1',2),'Scheelite invades cracks and cleavage surfaces in wolframite. Replacement ranges from partial to complete.','Relict','Replacement','Figs. 2a–c, 3')
+    locality('MED','34713','geosciences12060236',
+             'Quartz analyses in Tables S1 and S3. No beryl fluid assigned. §5.2 ¶3 offers alternative timings relative to scheelite.')
+    edge('quartz','beryl','Overgrowth',('4.1',1),'In the selected cavity specimen, emerald grew on the quartz surface along the c-axis. Scope is the sampled vein.','Substrate','Emerald','Document S4 · Fig. 2A')
+    locality('Paper','ZKN002','min14020176',
+             'ZKN002 · primary quartz summaries. Table 2 groups measurements by vein type. Salinity is NaCl equivalent. Table 4 isotope comparisons share a sample prefix only.')
+    for vein,peers in [('a',['chalcopyrite','galena','sphalerite']),('b',['galena','sphalerite']),('c',['calcite','galena'])]:
+        for peer in peers:
+            edge('quartz',peer,'Shared stage',('4',1 if vein=='a' else 2),
+                 'Same North Pulang vein class. Fig. 4 groups assemblages by vein type. No relative age inferred from the letters or physical contact assigned to a specific chip.',
+                 'Vein '+vein,'Vein '+vein,'Figs. 2–4 · Tables 1–2 · §5 ¶1')
+    locality('Paper','Erebus','Sims-Erebus',
+             'Magmatic melt inclusions in phonolitic feldspar. Do not treat these as aqueous fluids or use the simulator K endmember as an analysis.')
+    for a in ['apatite','magnetite']:
+        edge(a,'feldspar','Enclosure',5,'The imaged grain was present before the surrounding anorthoclase enclosed it. The order of initial nucleation remains unknown. The host has an inclusion-rich core and a laminated rim.',
+             'Included grain','Anorthoclase host','pp. 238–240 · magmatic')
+    locality('Paper','Pohled-W','min14060610',
+             'Table 1 records Po samples by host and inclusion class. No analysis is assigned to an individual contact or a particular calcite subgeneration.')
+    for b in ['wolframite','scheelite','arsenopyrite','pyrite']:
+        edge('molybdenite',b,'Overgrowth',('4.1.1',7),'The authors describe growth on molybdenite. Sulfide overgrowths are exceptional in this vein.','Early streaks','Overgrowth','Fig. 9c–d')
+    for b in ['scheelite','pyrite','calcite']:
+        edge('wolframite',b,'Replacement',('4.1.1',1),'Scheelite is the dominant replacement product. Pyrite and calcite also replace parts of the earlier laths.','Earlier laths','Replacement','Fig. 3a–b')
+    edge('quartz','calcite','Stage order',('6',1),'The dominant gangue changes from quartz to calcite through the vein history.','Early gangue','Late fill','§4.1.2 ¶13')
+    edge('scheelite','calcite','Stage order',('6',2),'Early scheelite and late calcite mark opposite ends of the reported cooling history.','Early','Late','§5.3 · Table 1')
+    locality('Paper','Bytiz-19','min12121539',
+             'Table 1 names quartz generations. Mixed P/PS classifications are preserved. Q-3 cuts Q-2 and both cut Q-1. Q-4 grows in cavities and on dolomite.')
+    edge('arsenopyrite','quartz','Shared stage',('5.2.1',1),'The earliest vein includes arsenopyrite and the first quartz.','Early vein','Q-1','§2 ¶7')
+    for q in ['Q-2','Q-3']:
+        edge('arsenopyrite','quartz','Stage order',('4.2',1),'Younger quartz veinlets cut the Q-1 vein. Arsenopyrite is part of the early assemblage. Q-3 also cuts Q-2.','Early vein',q,'§5.2.1 ¶1 · Fig. 4')
+    edge('quartz','dolomite','Crosscut',('4.2',1),'Dolomite-bearing veinlets transect the earliest quartz.','Q-1','Veinlet','Fig. 4')
+    edge('dolomite','quartz','Overgrowth',('4.2',1),'Late undeformed crystals grew along veinlet margins or into cavities.','Veinlet','Q-4','Fig. 4F')
+    for a,b in [('siderite','dolomite'),('dolomite','calcite')]:
+        edge(a,b,'Stage order',('5.1',1),'Generalized carbonate sequence. The middle interval includes dolomite and ankerite. Multiple generations occur.','','','Fig. 26')
+    locality('MED','144055','min14111166','Table 1 records quartz in Stages II and III. Earlier VMS rows without a matched host sample are excluded.')
+    for sulfide in ('pyrite','chalcopyrite','sphalerite'):
+        edge(sulfide,'quartz','Stage order',('3.2',2),'The layered VMS assemblage predates the epithermal quartz veins. The sulfide can recur.','Stage I','Stage II','¶1–3 · Fig. 4')
+    for b in ('chalcopyrite','sphalerite'):
+        edge('quartz',b,'Crosscut',('3.2',3),'Later quartz-bearing sulfide veins cut Stage II veins.','Stage II','Stage III','Fig. 4e–g')
+        edge('pyrite',b,'Replacement',('3.2',4),'Sulfides invade fractures and cavities in Stage III pyrite.','Py3','Stage III','Fig. 4h')
+        edge('quartz',b,'Shared stage',('3.2',3),'Members of the cutting veins. Their internal order is unresolved.','Stage III','Stage III','¶4 · Fig. 4')
+    locality('MED','6469','min14050485','Six Rb–Sr samples from ore-bearing quartz veins (§4, Table 1). The sample table does not number individual quartz stages.')
+    for b in ['sphalerite','galena']:
+        edge('pyrite',b,'Stage order',('3',5),'Early pyrite predates the main ore assemblage. Pyrite also occurs during both later stages.','I · pre-ore','II · main','Fig. 3')
+        edge('quartz',b,'Shared stage',('3',5),'The main ore assemblage includes quartz and both lead and zinc sulfides.','II · main','II · main','Fig. 3')
+        edge(b,'calcite','Stage order',('3',5),'Calcite characterizes the late assemblage, which also carries renewed sulfides.','II · main','III · late','Fig. 3')
+    locality('MED','2387','min13121537','Host summaries in Table 5 do not resolve individual early or late retrograde calcite generations.')
+    for a in ('diopside','wollastonite'):
+        edge(a,'vesuvianite','Replacement',('4.4',7),'The brown Mg-rich vesuvianite variety replaces earlier skarn minerals.','Skarn','Brown vesuvianite','Fig. 11a')
+    for a in ('sphalerite','chalcopyrite'):
+        edge(a,'arsenopyrite','Overgrowth',('4.4',8),'Arsenopyrite grew on the earlier mixed sulfide assemblage.','Sulfide assemblage','Overgrowth','Fig. 12d')
+    for b in ('molybdenite','calcite'):
+        edge('scheelite',b,'Stage order',('4.4',4),'The late prograde scheelite assemblage precedes the early retrograde mineralization.','Late prograde','Early retrograde','¶6–8')
+    edge('molybdenite','calcite','Stage order',('4.4',8),'Main molybdenite deposition predates the late retrograde calcite assemblage. Earlier calcite also occurs.','Main · early retrograde','Late retrograde','¶9–10')
+    locality('MED','68257','Rosia',
+        'Table 3 identifies the hosts. Check Figs. 1–4 for timing. Later trails in porphyry quartz cannot represent its original growth fluid. No individual assay is tied to the pictured vug.')
+    for k in ('pyrite','enargite'):
+        edge('quartz',k,'Crosscut',4,'A high-sulfidation vein offsets an earlier purple quartz vein. The cutting vein contains pyrite and enargite.','Porphyry quartz','Epithermal vein','Fig. 1b')
+    for k in ('quartz','enargite'):
+        edge('pyrite',k,'Overgrowth',4,'In the photographed cavity, both quartz and enargite grew on pyrite. The caption does not number the generations.','Vug substrate','Vug overgrowth','Fig. 1e')
+    edge('quartz','pyrite','Stage order',9,'Earlier quartz precedes the first pyrite interval in the published inclusion sequence. Brine and vapor trails were trapped separately.','Quartz-1','Pyrite-1','Fig. 4a–c · p. 6')
+    edge('pyrite','quartz','Stage order',9,'A second quartz generation follows the first pyrite stage. The authors distinguish the two quartz hosts in Table 3.','Pyrite-1','Quartz-2','Fig. 4a,d')
+    edge('quartz','pyrite','Shared stage',9,'The time bars of the second quartz and pyrite generations overlap. This alone does not establish a shared fluid.','Quartz-2','Pyrite-2','Fig. 4a,d–e')
+    edge('pyrite','enargite','Shared stage',9,'The enargite interval overlaps zoned pyrite. Some enargite occurs inside pyrite and some grows freely in cavities.','Pyrite-2','Enargite','Fig. 4a,e–g · §5.2')
+    edge('enargite','pyrite','Stage order',9,'The late opaque pyrite rim follows the enargite interval. No inclusion readings assigned to that rim.','Enargite','Pyrite-3','Fig. 4a · p. 6 · Fig. 3')
+    locality('MED','2428','tsumeb',
+        'Page 78 reports no thermal measurement for cerussite and notes possible leakage. No generation assigned. Isotope estimates are separate.')
+    for a in ('smithsonite','cerussite'):
+        for b in ('azurite','malachite'):
+            edge(a,b,'Stage order',2,'Generalized carbonate sequence cited from Keller. Some analyzed cerussite specimens depart from this order.','Generally early','Generally later','Keller 1984 as cited by Gilg et al.','General sequence')
+    for b in ('azurite','malachite'):
+        edge('cerussite',b,'Mixed order',2,'In the analyzed material, cerussite can also grow on or alongside the copper carbonates. The authors do not separate those cases by specimen.','Exceptions','Copper carbonate','Carbonate discussion','Specimen exceptions')
+    bc('093A  001','Boss-D','Table XII δD is a locality and host lead only. The molybdenite separates cannot be assigned to a specific pulse here.')
+    edge('epidote','molybdenite','Stage order',6,'An early epidote–chlorite assemblage predates ore. Hydrothermal biotite separates at least two molybdenite pulses.','Pre-ore','Ore interval','¶5, 7')
+    edge('epidote','molybdenite','Shared stage',6,'A second epidote–chlorite stage overlaps mineralization. No individual molybdenite pulse is specified.','Syn-ore','Ore interval','¶5, 7')
+    bc('094E  026')
+    edge('chalcopyrite','chalcocite','Coating',11,'In the oxidized A vein, chalcocite forms a thick coating on chalcopyrite.','Substrate','Thick coat')
+    for a,t in [('chalcocite','Thick coat'),('chalcopyrite','Substrate')]:
+        edge(a,'covellite','Coating',11,'A thin covellite film covers both minerals in the oxidized A vein.','%s'%t,'Thin film')
+    bc('082KNW212')
+    for a in ['pyrite','sphalerite']:
+        edge('quartz',a,'Crosscut',8,'Massive sulfide veins transect the earlier quartz veins.','Vein','Massive vein')
+        for b in ['galena','tetrahedrite']:
+            edge(a,b,'Replacement',8,'Polished sections show galena and silver-bearing tetrahedrite cutting and replacing earlier grains.','Early grains','Replacement')
+    bc('082FNW028')
+    edge('sphalerite','siderite','Cement',7,'Yellow siderite cements fragments of brecciated sphalerite.','Breccia','Cement')
+    for b in ['pyrite','galena']:
+        edge('sphalerite',b,'Crosscut',7,'Pyrite veinlets with minor galena cut the massive ore. No order assigned relative to the cement.','Massive ore','Veinlets')
+    bc('082FSW257')
+    edge('galena','cerussite','Replacement',4,'Veinlets show irregular replacement contacts in the oxidized zone.')
+    for b in ['chalcocite','covellite']:edge('tetrahedrite',b,'Replacement',4,'Both copper sulfides locally consume nearly all of the tetrahedrite. No order assigned between them.')
+    bc('082FNW172')
+    edge('galena','cerussite','Replacement',2,'Surface alteration consumes galena.')
+    bc('082FSW018')
+    edge('galena','anglesite','Coating',4,'Thin anglesite films enclose galena nodules within earthy limonite.')
+    bc('092L  013')
+    edge('quartz','calcite','Replacement',3,'Localized replacement of quartz by calcite.')
+    bc('092B  017')
+    edge('calcite','dolomite','Replacement',3,'Thin sections show partial dolomitization of the carbonate cement.','Cement','Partial replacement')
+    bc('092B  080')
+    edge('magnetite','pyrite','Stage order',5,'Lower Bluebell gangue sequence. Specularite occurs earlier in the reported series.')
+    edge('pyrite','chalcopyrite','Replacement',5,'Chalcopyrite replaces the preceding gangue assemblage in the massive ore at Lower Bluebell.')
+    bc('093N  194')
+    edge('native_copper','cuprite','Coating',23,'Cuprite covers native copper surfaces.')
+    bc('082FSW111')
+    edge('arsenopyrite','magnetite','Rim contact',7,'Magnetite adjoins grains or wraps around them. A rim alone leaves growth versus reaction unresolved.','Core','Rim')
+    bc('093B  012')
+    for a in ['pyrite','chalcopyrite']:
+        edge(a,'chalcocite','Replacement',7,'Gibraltar district description of secondary enrichment by coating and replacement.','Sulfide','Enrichment')
+    bc('093M  001')
+    for b in ['pyrite','quartz']:
+        edge('chalcopyrite',b,'Stage order',6,'Western orebody only. A later alteration assemblage overprints biotite-bearing ore and also contains chalcopyrite.','Early potassic','Overprint')
+    bc('104B  034')
+    edge('chalcopyrite','pyrite','Crosscut',24,'2016 discovery zone. Later narrow pyrite veins cut pyrrhotite veins with minor chalcopyrite.','Early veins','Narrow veins')
+    bc('092L  046')
+    for a in ['chalcopyrite','pyrite']:
+        for b in ['calcite','sphalerite']:
+            edge(a,b,'Crosscut',5,'East side only. Calcite–sphalerite veins cut a massive sulfide assemblage containing pyrite and chalcopyrite.','Massive ore','Later veins')
+    bc('094E  050')
+    edge('quartz','calcite','Stage order',6,'Late calcite occupies earlier quartz vein interiors and breccia matrix.','Vein','Late fill')
+    edge('pyrite','sphalerite','Tentative',9,'Some corroded grains suggest replacement. The survey expresses uncertainty.')
+    bc('082FSW135')
+    edge('pyrite','sphalerite','Tentative',9,'Sphalerite in coarse pyrite may be a replacement. Interpretation is tentative.')
+    bc('092O  023')
+    edge('calcite','cinnabar','Tentative',3,'The survey proposes deposition after widespread calcite veining. Relative age remains uncertain.')
+    bc('092HNW007')
+    def lad(a,b,kind,note,x,y,model='Shearer 1982'):
+        edge(a,b,kind,11,note,x,y,model=model)
+    lad('magnetite','arsenopyrite','Stage order','Earliest magnetite may be unrelated to ore. This sequence permits some overlapping deposition.','1','2','Kayira 1975')
+    lad('arsenopyrite','pyrite','Stage order','Reported onset order with partial overlap. These stages are not discrete.','2','3','Kayira 1975')
+    lad('sphalerite','chalcopyrite','Stage order','Late steps in the earlier reconstruction.','6','7','Kayira 1975')
+    lad('magnetite','arsenopyrite','Stage order','Early magnetite may be unrelated to mineralization. A minor second generation is reported.','1','2')
+    lad('arsenopyrite','pyrite','Stage order','In this reconstruction gold accompanies both stages.','2','3')
+    lad('pyrite','magnetite','Stage order','Minor magnetite recurs after the pyrite-bearing stage.','3','4 · minor')
+    lad('magnetite','chalcopyrite','Stage order','Traces of chalcopyrite and gold close this reconstruction.','4 · minor','5 · traces')
+    write('Vugg-paragenesis.csv','claim site_source record_id site country record_url mineral_a generation_a mineral_b generation_b order evidence model observation locator citation input input_sha256 passage_sha256 linked_study chemistry_limit',rows)
+    for site,claims in growth.items():
+        study=claims[0]['study']
+        if not study:continue
+        src,code=sites[site][4:6]
+        for v in audits:
+            if v[:2]!=[src,code] or v[6]!=study:continue
+            host=v[5]
+            related=[e for e in claims if host in (e['a'],e['b'])]
+            if not related:continue
+            stage=''
+            vein=''
+            if study=='min14020176':
+                vein=pul[v[8]]['vein']
+                related=[e for e in related if e['early']=='Vein '+vein]
+                assert related
+            elif study=='min14111166' or (study=='min12121539' and host=='quartz'):
+                stage=v[9].split(' · ')[1]
+                related=[e for e in related if (e['early'] if e['a']==host else e['late'])==stage]
+                assert related
+            elif study=='geosciences8120444':
+                stage={'Retrograde · Qtz':'Retrograde','Hydrothermal · Syn-ore Qtz':'Syn-ore','Hydrothermal · Post-ore Cc':'Post-ore'}[v[9]]
+                related=[e for e in related if (e['early'] if e['a']==host else e['late'])==stage]
+                assert related and v[10] in ('primary','secondary')
+            elif study=='Rosia':
+                _,page,analysis=v[8].split(' · ')
+                page=int(page.split()[-1])
+                # Four clipped row numbers print as ##. Match the analysis IDs and host directly.
+                number=r'\b'+analysis if analysis.isdigit() else '##'
+                if not analysis.isdigit():assert page==17 and analysis in v[9]
+                stage=next(name for last,name in [(52,'Pyrite-1'),(63,'Pyrite-2'),(84,'Enargite'),(88,'Porphyry quartz'),(92,'Quartz-1'),(99,'Quartz-2')] if int(analysis)<=last) if analysis.isdigit() else 'Quartz-2'
+                rawhost='PQ' if stage=='Porphyry quartz' else stage.replace('-',r'\s*-\s*')
+                assert re.search(number+r' '+re.escape(v[9].replace(' · ',' '))+r' '+rawhost+r'\b',sources[study][page]),v[8:10]
+                related=[e for e in related if (e['early'] if e['a']==host else e['late'])==stage]
+                assert related
+            for e in related:
+                e.setdefault('chemistry',[]).append([host,v[8],v[10],stage])
+            studyrows.append([' | '.join(e['id'] for e in related),stage or 'unresolved',related[0]['limit'],*v[:13],*v[14:21],vein])
+    write('Vugg-growth-chemistry.csv','claims host_stage limits site_source record_id site country site_url host study study_locality locator sample classification method study_url analyte_fields in_broth_checks required_proxies measured_labels matching_readings missing_labels qualifications vein_type',studyrows)
+    return growth,dict(sites=len(growth),claims=len(rows),pairs=len({tuple(sorted((e['a'],e['b']))) for es in growth.values() for e in es}),kinds=Counter(v[11] for v in rows),study_rows=len(studyrows),staged=sum(v[1]!='unresolved' for v in studyrows)),inputs

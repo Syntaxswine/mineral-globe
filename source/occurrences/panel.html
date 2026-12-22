@@ -1,0 +1,68 @@
+<aside><h2><span data-icon="layers"></span>Field evidence<button id="fold" aria-label="Show or hide layers" data-icon="up"></button></h2>
+<small id="summary"></small>
+<div id="layers">
+<div class="chooser"><select id="mineral" aria-label="Vugg mineral"></select><button id="all" title="Search all 184 minerals and compare coverage" aria-label="Browse minerals">184 ↗</button></div>
+<div id="formula"></div>
+<button id="associations">Mineral associations ↗</button>
+<div id="pairLegend" hidden></div>
+<h3>OCCURRENCES</h3>
+<div id="feldsparOptions" hidden>
+<select id="feldsparGroup" aria-label="Feldspar occurrence coverage"><option value="family">Feldspar family · all mapped</option><option value="model">Original simulator label</option></select>
+<button class="inlineButton" id="erebus">Visit Erebus crystal ↗</button>
+</div>
+<label><i style="--c:#ffbf5c"></i><span id="occTitle"></span><input type="checkbox" id="occ" checked></label>
+<select id="source" aria-label="Mineral report source"></select>
+<button class="inlineButton" hidden id="polarReports"></button>
+<small id="scope"></small>
+<div class="mineBar"><label><i style="--c:#d9a3ff"></i>Mines &amp; quarries<input type="checkbox" id="mineOn"></label><button class="inlineButton" id="mineBrowse">Explore ↗</button></div>
+<small id="mineNote" hidden></small>
+<h3>PRECURSOR FLUIDS</h3>
+<div id="needs"></div>
+<div id="chem">
+<label><i style="--c:#53e7f6"></i><span id="waterTitle"></span><input id="water" type="checkbox"></label>
+<select id="waterSource" aria-label="Fluid evidence source"></select>
+<select id="ingredient" aria-label="Search same record or single constituent"></select>
+<small id="waterNote"></small></div>
+<button id="library">Browse inclusion studies ↗</button>
+<div class="links"><button id="direct" class="inlineButton"></button><button id="recipes" class="inlineButton"></button></div>
+<div class="links"><button id="visit" class="inlineButton">Inspect a report ↗</button><button id="visitWater" class="inlineButton">Inspect fluid ↗</button></div>
+<h3>REFERENCE</h3>
+<div class="refs"><label>Plates<input type="checkbox" id="plates"></label><label>Names<input type="checkbox" id="names"></label><label>Grid<input type="checkbox" id="grid"></label></div>
+<small>Drag to rotate · scroll to zoom · select a point to check its source. Blank areas are inconclusive.</small>
+</div></aside>
+<div hidden><input id="por" type="checkbox"><input id="sed" type="checkbox"><input id="geology" value="0"><input id="heatMode" value="0"></div>
+<section id="detail" hidden aria-live="polite"><button id="dismiss" aria-label="Close record">×</button><div id="record"></div>
+<div class="links"><button id="back" class="inlineButton">← Previous</button><button id="center" class="inlineButton">Center</button><button id="forward" class="inlineButton">Next →</button></div></section>
+<!--NAV-->
+<dialog id="guide"><button id="close">Close</button><h2>Reading the evidence</h2>
+<p>Choose a Vugg entry or use <strong>184 ↗</strong> to search and compare. Amber circles mark a matching report. Cyan diamonds mark chemical analogues. Zoom in to separate clusters. Select a point to see overlapping records, exact source fields and links.</p>
+<h3>REPORTED MINERALS</h3>
+<p>Historical sources overlap. Localities, drill samples and specimens count separately. Coordinates can be approximate or shared. Country labels come from the sources. US records dominate. Gaps can reflect survey effort, coordinates, naming or publication history.</p>
+<p>The historical MED extract uses only bottom-level, non-meteorite localities with a local mineral list and a usable position. Reports without positions remain in the archive. Matching uses names, spelling variants and a short list of group members. A bare element label in a deposit list does not establish its native form. A species report alone does not establish a gem variety.</p>
+<h3>WHAT A FLUID MATCH MEANS</h3>
+<p>A full match has positive values for the selected ingredient proxies together in one record. Spring areas and Colorado site-days can summarize multiple samples. Water records are independent of the occurrences. Some are cold, from produced waters or from monitoring wells at the Bemidji oil-spill research site. Vugg settings are scaled. A match does not establish concentrations suitable for growth, pressure, redox state, saturation, age or co-location.</p>
+<p>Silicon may represent silica, phosphate may represent P, and total iron may represent Fe. Sulfate, sulfide and elemental sulfur remain separate. O₂ requires a reported oxygen field. Carbonate requires CO₃. A missing or censored value remains unknown. Vent T and pH may include derived values. Spring T is the area maximum. Units vary by source.</p>
+<p>Select <strong>Browse inclusion studies</strong> to compare hosts by region, classification or method. Most studies identify localities by name. Four study reports have approximate reference points in the association network. <span id="studyCoverage"></span></p><p>Study rows include individual inclusions, group summaries, gas extraction steps, bulk analyses and petrography. Start with primary inclusions and check fluid type. Primary petroleum inclusions are unsuitable as aqueous recipes. Later fluids can be unrelated to crystal growth. Homogenization temperature alone cannot establish trapping temperature.</p>
+<p>Use <strong>Check 252 audited readings</strong> inside the studies window to compare original data with the publication. Open <strong>Host uncertainty</strong> to see why the Urberg readings are excluded. Select a cause to review the evidence, then choose a chip or measurement category to inspect individual cells.</p>
+<p>A measured signal can represent a diluted extract, a gas fraction or an instrument response. Check the units and extraction method before comparing broths.</p>
+<h3>MINERAL ASSOCIATIONS</h3>
+<p>Each link counts records naming both minerals. Counts include single sources that report whole deposits, individual localities and drill samples. Multiple sources may describe one mine. Connecting lines show shared records, without implying contact, shared fluids, simultaneous growth or a growth sequence. The overlap percentage divides shared records by all records with either mineral under the same filters.</p>
+<p>Use the strict filter to omit broad labels and bare element names. “Mine records” requires a source identifier in the mine layer. Regional lists supplement the association view. Mint triangles mark shared records on the globe. A named-locality study lead still needs verification at the sample and growth-stage level.</p>
+<p>Open <strong>Growth sequences</strong> to explore a small, manually reviewed subset. Arrows refer to named local generations. A plus sign leaves order unresolved. Crosscuts, replacement, published stage order and tentative interpretations stay distinct. Fluid links can refer to the same host at a site without identifying its growth fluid. Check the sample, classification and stage in the source before comparing model ingredients.</p>
+<p>The optional Feldspar family map adds species and variety labels from MED and USGS. Use the original label option for simulator comparisons. The Erebus crystal entry is a volcanic occurrence with magmatic melt inclusions. The historical Antarctic fluorite dots represent mineral reports. This inventory contains no Antarctic mines.</p>
+<h3>MINES &amp; QUARRIES</h3>
+<p><a href="https://datamap.gov.wales/layers/geonode%3Anrw_metal_mines" target="_blank" rel="noopener">Natural Resources Wales</a> supplies centres of disused mines. <a href="https://www.mrt.tas.gov.au/products/digital_data/data_downloads/mineral_occurrences_data" target="_blank" rel="noopener">Mineral Resources Tasmania</a> supplies selected workings and reported gangue. Coverage varies by commodity and date.</p>
+<p>218,581 records include 69,746 outside the US and one without an assigned country. <a href="https://data.ontario.ca/en/dataset/mineral-deposit-inventory-of-ontario" target="_blank" rel="noopener">Ontario OMI</a> covers selected producer categories. <a href="https://spatial-gis.information.qld.gov.au/arcgis/rest/services/GeoscientificInformation/MiningResources/MapServer" target="_blank" rel="noopener">Queensland MINOCC</a> includes operating, care and maintenance, and abandoned workings. <a href="https://geocatmin.ingemmet.gob.pe/arcgis/rest/services/SERV_METALOGENETICO/MapServer/1" target="_blank" rel="noopener">Peru INGEMMET</a> includes selected public mines. Its reported production periods may overlap. Commodity lists alone supply no growth order or proof of extraction.</p>
+<p>Choose <strong>Explore</strong> to filter mine records independently of mineral and fluid layers. Match mineral fields on USGS, BC, Nordic or Tasmanian records. Gangue can accompany ore without being a product.</p>
+<p>Green squares mark regional records without annual data. <a href="https://minfile.gov.bc.ca/" target="_blank" rel="noopener">BC Geological Survey MINFILE</a> supplies producer status, significant, associated and alteration minerals, and annual production reported in tonnes, kilograms or grams. Its records with annual data appear in pink. See the site report for corrections.</p>
+<p>Nordic data from <a href="https://hakku.gtk.fi/en/locations?id=109" target="_blank" rel="noopener">GTK and partner surveys</a> include some cumulative mine tonnages. <a href="https://catalogue.data.wa.gov.au/dataset/minedex-dmirs-001" target="_blank" rel="noopener">Western Australia MINEDEX, DMIRS-001</a> (State of Western Australia, CC BY 4.0) is filtered to public mine workings. Several workings can belong to one operation. Its site commodity codes do not generate mineral links. All statuses reflect their source snapshots.</p>
+<p>Lavender squares show <a href="https://mrdata.usgs.gov/mrds/" target="_blank" rel="noopener">USGS MRDS</a> producers and past producers as classified at entry, in the 2016 edition. US records dominate. Some sites repeat, production can be assumed and operating status may be obsolete. Primary and secondary listings describe economic interest. Output by commodity requires separate evidence.</p>
+<p>Pink sites also include <a href="https://doi.org/10.5281/zenodo.7369478" target="_blank" rel="noopener">Jasansky, Lieber, Giljum &amp; Maus (2022)</a>, adapted under <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>. Positive selected streams only. Some values were estimated, including from sales. A facility can span several points. Figures apply to the entire facility. Processed materials can include outside supplies. <a href="https://doi.org/10.1038/s41597-023-01965-y" target="_blank" rel="noopener">Methods ↗</a></p>
+<p>Records can overlap. Coverage of small, historical and informal mines varies widely. Points are approximate. A coarse <a href="https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-admin-0-countries/" target="_blank" rel="noopener">Natural Earth</a> country check set aside 79 records for review. Blank areas remain unresolved.</p>
+<h3>DATA &amp; ATTRIBUTION</h3>
+<p>Mineral Occurrences from Mineral Resources Tasmania ©State of Tasmania. Selected, rounded and grouped by deposit. <a href="https://creativecommons.org/licenses/by/3.0/au/" target="_blank" rel="noopener"><img width="88" height="31" src="data:image/png;base64,<!--CC-BY-->" alt="CC BY 3.0 Australia"></a></p>
+<p>Contains Natural Resources Wales information licensed under the Open Government Licence v3.0. Queensland MINOCC © State of Queensland, CC BY 4.0. INGEMMET, Peru, Open Data Commons Attribution. Site lists filtered by status. Coordinates rounded for display.</p>
+<p>Noncommercial research edition. MED locality data adapted from Prabhu et al. and Mindat via the <a href="https://github.com/PrabhuLab/Mineral-Association-Analysis" target="_blank" rel="noopener">research archive</a>. Filtered locality lists and derived MED pair counts retain <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank" rel="noopener">CC BY-NC-SA 4.0</a>. Scharrer et al., Schwarzwald, CC BY-NC 3.0. Natural Earth relief. Original source terms apply to each layer.</p>
+<div id="credits"></div>
+<p>Prepared for noncommercial research. Consult the original licenses before redistributing. The accompanying source register provides SHA-256 fingerprints. Adapted PANGAEA records retain their individual attribution and <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a> terms, or <a href="https://creativecommons.org/licenses/by/3.0/" target="_blank" rel="noopener">CC BY 3.0</a> for the two Australian drilling tables. Spring records and the transcribed Huwniki halite analyses are adapted under CC BY 4.0.</p></dialog>
+<dialog id="coverage"><button id="closeScope">Close</button><h2 id="modalTitle"></h2><div id="modalBody"></div></dialog>

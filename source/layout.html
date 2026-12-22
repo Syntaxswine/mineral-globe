@@ -1,0 +1,252 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lithos • Mineral Atlas</title>
+<style>
+*{box-sizing:border-box}body{height:100dvh;margin:0;background:radial-gradient(ellipse at 58% 48%,#102133,#050a12 65%,#03070d);color:#eef5fa;font:14px "Segoe UI",sans-serif;overflow:hidden;user-select:none}
+canvas{position:absolute;inset:0;width:100%;height:100%}#map{touch-action:none;cursor:grab}#map:active{cursor:grabbing}
+header,nav,button,h2,label,footer,.row{display:flex;align-items:center;gap:10px}
+header{position:absolute;inset:24px 30px auto;pointer-events:none}header nav{margin-left:auto;pointer-events:auto}
+b{font-size:22px;letter-spacing:4px}header>span{border-left:1px solid #40505e;padding-left:17px;margin-left:4px;color:#afc0cf;font-size:15px}
+button,aside,footer,dialog,.stack{background:#0d1622ed;border:1px solid #293846;border-radius:13px;box-shadow:0 8px 32px #0003;color:inherit}
+button{cursor:pointer;font:500 14px "Segoe UI",sans-serif;padding:0 13px;justify-content:center;height:40px;border-radius:10px}
+button:hover{background:#213343}svg{width:19px;height:19px;stroke:currentColor;stroke-width:1.65;fill:none;stroke-linejoin:round;stroke-linecap:round}
+header>svg{width:36px;height:40px;color:#77e3d0}aside{position:absolute;left:30px;top:50%;transform:translateY(-50%);width:264px;padding:18px 19px;backdrop-filter:blur(15px)}
+h2{margin:0;font-size:17px;font-weight:600}h2 svg,a{color:#78dfcb}
+#fold{margin-left:auto;width:26px;height:26px;background:transparent;border:none;box-shadow:none;padding:0;color:#a3b3c4}
+h3{font:600 10px "Segoe UI",sans-serif;letter-spacing:1.9px;color:#8fa4b8;margin:19px 0 12px;border-top:1px solid #263341;padding-top:17px}
+label{cursor:pointer;min-height:29px;margin-top:7px}label:hover{color:#83ead6}
+input{appearance:none;margin:0 0 0 auto;background:#364455;border-radius:15px;width:32px;height:18px;cursor:pointer}
+input:checked{background:#73dac5}input:before{content:"";display:block;background:#dae6ef;width:12px;height:12px;border-radius:50%;margin:3px}input:checked:before{transform:translateX(14px);background:#0a2427}
+i{width:13px;height:13px;border:1px solid var(--c);background:color-mix(in srgb,var(--c) 65%,transparent);transform:rotate(45deg);margin:0 3px;border-radius:3px}
+.key{display:grid;gap:10px;margin:12px 0 2px 3px;color:#bed0df;font-size:13px}.key div{display:flex;align-items:center;gap:12px}.key div:before{content:"";width:22px;border-top:2px solid var(--c);box-shadow:0 0 6px var(--c)}
+small{display:block;color:#98abbb;font-size:12px;line-height:1.5;margin-top:10px}
+#controls{position:absolute;right:30px;bottom:32px;display:grid;gap:10px;justify-items:center}
+.stack button{border:none;background:transparent;box-shadow:none;width:42px}.stack button:hover{background:#233547}.stack button+button{border-top:1px solid #293846;border-radius:0 0 12px 12px}
+#north{position:relative;border-radius:50%;width:48px;height:48px;padding:0}#needle{font:bold 10px monospace;height:42px;display:grid;justify-items:center}#needle svg{width:23px;height:25px}
+footer{position:absolute;bottom:28px;left:30px;padding:11px 15px;font:12px Consolas,monospace;gap:13px;color:#c6d6e5}footer svg{width:16px;height:16px;color:#74dac7}#zoom{border-left:1px solid #344554;padding-left:13px}
+dialog{max-width:min(440px,92vw);padding:24px;line-height:1.55;user-select:text;background:#101c29}dialog::backdrop{background:#02070cb0}dialog button{float:right}dialog p{color:#c2d1de}
+#loading{position:absolute;top:48%;left:50%;transform:translateX(-50%)}[hidden]{display:none!important}
+@media(max-width:840px),(max-height:630px){
+header{inset:12px 12px auto}header>span,nav span{display:none}b{font-size:17px}header>svg{width:27px}nav button{padding:0 10px}
+aside{top:68px;left:12px;transform:none;max-height:calc(100dvh - 145px);overflow:auto;padding:12px 15px}aside:has(#layers[hidden]){width:auto}
+h2{font-size:14px}footer{bottom:14px;left:12px;padding:10px;font-size:11px;gap:7px}#controls{right:12px;bottom:14px}}
+aside{max-height:calc(100dvh - 168px);overflow:auto;scrollbar-color:#3b5367 transparent;scrollbar-width:thin;width:276px;padding:16px 18px}
+h3{margin:13px 0 8px;padding-top:12px}
+label{margin-top:3px}
+.key{gap:6px;margin-top:6px}
+.field{position:relative;margin:6px 0}
+.field:before,.sample{display:inline-block;content:"";border-radius:50%;width:8px;height:8px;background:#fff6c7;border:1px solid white;box-shadow:0 0 6px #ffc467}
+.field:before{position:absolute;top:14px;left:12px;pointer-events:none}
+.field.area:before{background:#30d5ba;box-shadow:none;border:1px solid #69ffee;border-radius:2px}
+.field:has(option[value="off"]:checked):before,.field:has(option[value="0"]:checked):before{background:transparent;box-shadow:none;border-color:#8fa4b8}
+header:before{content:"";position:absolute;inset:-28px -32px -24px;background:linear-gradient(#030a15b8,transparent);z-index:-1}
+header{z-index:1;text-shadow:0 1px 4px #000}
+aside,#detail{z-index:2}
+select{font:14px "Segoe UI",sans-serif;cursor:pointer;background:#172633;color:#eff8fc;border:1px solid #354554;border-radius:8px;padding:7px 6px 7px 29px;height:38px;width:100%;text-overflow:ellipsis}
+.row{justify-content:space-between;color:#a9bfd2;font-size:12px}
+#visit,#next{border:0;color:#81e7d1;padding:0;box-shadow:none;background:none;font-size:12px;height:23px;white-space:nowrap}
+#visit:hover,#next:hover{text-decoration:underline}
+#detail{position:absolute;top:86px;right:30px;max-height:calc(100dvh - 370px);overflow:auto;width:268px;border:1px solid #354859;border-radius:14px;background:#0d1724f5;padding:16px;box-shadow:0 8px 28px #0004;user-select:text}
+#detail h3{padding:0;margin:2px 0 8px;border:none;color:#81e7d1}
+#detail strong{font-size:17px;font-weight:600;display:block}
+#detail p{margin:4px 0 9px;color:#c8daea;font-size:13px;line-height:1.45}
+#detail p:empty{display:none}
+#detail small{margin-top:6px;color:#8fa4b8}
+#dismiss{float:right;border:none;box-shadow:none;padding:0 4px;height:20px;background:transparent;font-size:20px}
+#setting{padding-top:10px;border-top:1px solid #304252}
+#where{font:12px Consolas,monospace;color:#b9cadd}
+#detail #next{margin-top:8px}
+@media(min-width:841px) and (min-height:631px) and (max-height:840px){
+aside{padding:14px 16px}h3{margin:10px 0 6px;padding-top:9px}.key{gap:5px}label{min-height:26px}
+}
+@media(min-width:841px) and (min-height:631px) and (max-height:768px){
+aside{padding:11px 15px}h3{margin:7px 0 4px;padding-top:7px}.key{gap:3px}label{min-height:23px}
+}
+@media(max-width:840px),(max-height:630px){
+aside{max-height:calc(100dvh - 145px);left:12px;top:68px}
+#detail{inset:auto auto 62px 12px;width:min(300px,calc(100vw - 82px));max-height:calc(100dvh - 192px);padding:12px}
+}
+@media(max-height:450px){#detail{inset:10px 74px auto auto;max-height:calc(100dvh - 20px)}}
+#layers small,#summary{margin:4px 0 0;line-height:1.35;color:#b2c5d3}
+#summary{white-space:pre-line;max-width:240px}
+aside:has(#layers:not([hidden])) #summary{display:none}
+#scope,#focusUS{border:none;background:none;box-shadow:none;display:inline;padding:0;height:auto;font-size:12px;color:#81e7d1;text-decoration:underline;text-underline-offset:2px}
+#hatch:before{content:"";display:inline-block;width:16px;height:11px;vertical-align:-1px;border-radius:2px;border:1px solid #677c8f;margin-right:6px;background:repeating-linear-gradient(45deg,#1f2b39 0 3px,#899bab 3px 4px)}
+#coverage{width:400px;max-height:80dvh}
+#places{display:grid;gap:5px;max-height:42dvh;overflow:auto;scrollbar-color:#405468 transparent}
+#places button{justify-content:space-between;box-shadow:none;text-align:left;width:100%;font-size:13px;height:auto;padding:8px 12px}
+#places span{color:#80ebcf}
+#detail #coverageHere{color:#b4dddb;font-size:12px;line-height:1.45}
+#detail{scrollbar-width:thin;scrollbar-color:#405468 transparent}
+@media(min-width:841px) and (max-height:840px){
+ #layers h3{padding-top:7px;margin:8px 0 5px}
+ #layers label{min-height:24px}
+ .key{gap:3px}
+}
+@media(max-width:840px),(max-height:630px){
+ #summary{font-size:11.5px}
+ aside:has(#layers[hidden]){padding:9px 13px}
+}
+.inlineButton{background:transparent;box-shadow:none;border:0;color:#81e7d1;padding:0;height:auto;display:inline;font-size:12px}
+.inlineButton:hover{text-decoration:underline;background:none}
+.sampleFault{width:19px;height:12px;background:linear-gradient(153deg,transparent 44%,#ff468c 46% 54%,transparent 56%)}
+.sampleVms{width:10px;height:10px;margin:0 5px 0 4px;background:#ff972d;transform:rotate(45deg);border:1px solid #ffdda7}
+#vmsTools{margin:4px 0 5px}
+#layers .key{grid-template-columns:repeat(3,1fr);gap:4px;font-size:12px}
+#layers .key div{flex-direction:column;gap:3px}
+#layers .key div:before{width:26px}
+#layers:has(#plates:not(:checked)) .key{display:none}
+#layers:has(#activeFaults:not(:checked)) #faultLimits{display:none}
+#layers:has(#hydro:not(:checked)) #hydroFilters{display:none}
+#hydroType{padding-left:8px;font-size:13px;height:33px;margin-top:5px}
+#vmsTools button{font-size:12px}
+#layers h3{margin:10px 0 6px;padding-top:9px}
+#layers label{min-height:25px}
+#faultLimits{font-size:11.5px}
+#detail #site{overflow-wrap:anywhere}
+@media(min-width:841px) and (max-height:840px){
+ #layers h3{padding-top:6px;margin:6px 0 4px}
+ #layers label{min-height:23px}
+ #layers small{margin:3px 0}
+ #layers .field{margin:4px 0}
+ #layers select{height:35px}
+ #layers .field:before{top:12px}
+}
+.switcher{display:flex;padding:3px;background:#070e18;border:1px solid #263846;border-radius:10px;margin:12px 0 4px}
+.switcher button{flex:1;padding:0 6px;height:30px;border:0;box-shadow:none;background:none;border-radius:7px;color:#a8bacd;font-size:13px}
+.switcher button[aria-pressed=true]{color:#96efdc;background:#1b383e}
+.switcher button:hover{color:#fff}
+#energy select{height:33px;font-size:13px;padding:4px 7px;margin:4px 0 2px}
+#energy .group{margin-top:10px;padding-top:10px;border-top:1px solid #2a3646}
+#energy .group:not(:has(input:checked)) .options{display:none}
+#energy .row{margin-top:3px}
+#energy small{font-size:12px;line-height:1.36}
+#energy .mark{width:16px;text-align:center;display:inline-block;font:700 16px/1 "Segoe UI Symbol",sans-serif}
+.ventColor{color:#68f4ff}.springColor{color:#ffe878}.volcanoColor{color:#ff6846}
+#heatLegend{font-size:11px;color:#c9d8e5;margin:7px 0}
+#heatScale{display:flex;gap:2px;height:8px;border-radius:3px;overflow:hidden;margin:7px 0 3px}
+#heatScale span{flex:1}
+#heatTicks{display:flex;justify-content:space-between;margin:0 14%}
+#heatInfo{padding:8px 10px;border-radius:8px;border:1px solid #324960;background:#172638;margin:8px 0 10px;font-size:12px;color:#c5d7e6;line-height:1.55;white-space:pre-line}
+#heatInfo:empty{display:none}
+#activeNotes{margin:7px 0 0;white-space:pre-line}
+#clearLayers{margin-left:auto;font-size:12px}
+#fold{margin-left:0}
+aside:has(#layers[hidden]) #clearLayers{display:none}
+aside:has(#layers[hidden]) #fold{margin-left:auto}
+#refs{display:grid;grid-template-columns:1.5fr 1fr;gap:16px}
+#refs label{gap:4px;font-size:13px}
+#detail{max-height:calc(100dvh - 325px)}
+@media(max-width:840px),(max-height:630px){#detail{max-height:calc(100dvh - 210px)}}
+@media(max-height:450px){#detail{max-height:calc(100dvh - 20px)}}
+@media(min-width:841px) and (max-height:820px){
+ #energy .group{margin-top:5px;padding-top:4px}
+ #energy #heatLegend{margin-bottom:4px}
+ .switcher{margin-top:7px}
+}
+#activeNotes:empty{display:none}
+@media(max-width:840px) and (orientation:portrait){
+ body:has(#detail:not([hidden])) #summary{display:none}
+ #detail{max-height:min(51dvh,calc(100dvh - 210px))}
+}
+</style>
+<canvas id="stars"></canvas><canvas id="earth"></canvas><canvas id="map" aria-label="Interactive Earth. Drag to spin, scroll to zoom. Arrow keys rotate, Home resets." tabindex="0"></canvas>
+<header><svg viewBox="0 0 36 40"><path d="M3 11 18 2l15 9v18l-15 9L3 29zM3 11l15 9 15-9M18 20v18M3 20l15 9 15-9M10 15l15-9M11 6l15 9"/></svg><b>LITHOS</b><span>Mineral Atlas</span>
+<nav><button id="info" aria-label="Guide and sources" title="Guide and sources" data-icon="info">Guide &amp; sources</button><button id="full" aria-label="Toggle fullscreen" title="Toggle fullscreen" data-icon="full"></button></nav></header>
+<aside><h2><span data-icon="layers"></span>Map layers<button class="inlineButton" id="clearLayers" title="Clear overlays and retain plate and reference controls">Clear overlays</button><button id="fold" aria-label="Collapse or expand layers" data-icon="up"></button></h2>
+<small id="summary"></small>
+<div id="layers">
+<div class="switcher"><button id="energyTab" aria-pressed="true">Geothermal</button><button id="geologyTab" aria-pressed="false">Geology</button></div>
+<div id="energy">
+<h3>GROUND HEAT</h3>
+<select id="heatMode" aria-label="Ground heat measurement">
+<option value="1">Surface heat flow · mW/m²</option>
+<option value="3">Temperature gradient · K/km</option>
+<option value="0">No heat shading</option></select>
+<div id="heatLegend"><div id="heatScale"></div><div id="heatTicks"></div><small id="heatCount"></small></div>
+<div class="group">
+<label><span class="mark ventColor">◆</span>Hydrothermal vents<input id="ventOn" type="checkbox" checked></label>
+<div class="options"><select id="ventFilter" aria-label="Vent field activity"><option value="confirmed">Confirmed active</option><option value="inferred">Inferred active</option><option value="both">Confirmed + inferred</option></select>
+<div class="row"><span id="ventCount"></span><button class="inlineButton" id="ventVisit">Visit a field →</button></div>
+<small id="ventNote"></small></div></div>
+<div class="group"><label><span class="mark springColor">●</span>Hot springs<input id="springOn" type="checkbox" checked></label>
+<div class="options"><select id="springFilter" aria-label="Thermal spring areas">
+<option value="50">Reported maximum ≥ 50 °C</option><option value="80">Reported maximum ≥ 80 °C</option><option value="all">All thermal spring areas</option><option value="mw">Estimated heat output available</option></select>
+<div class="row"><span id="springCount"></span><button class="inlineButton" id="springVisit">Visit an area →</button></div>
+<small>1965 inventory · incomplete coverage</small></div></div>
+<div class="group"><label><span class="mark volcanoColor">▲</span>Volcanoes<input id="volcanoOn" type="checkbox" checked></label>
+<div class="options"><select id="volcanoFilter" aria-label="Holocene volcanoes"><option value="all">All Holocene volcanoes</option><option value="observed">Observed eruptions</option><option value="recent">Last eruption since 1900</option></select>
+<div class="row"><span id="volcanoCount"></span><button class="inlineButton" id="volcanoVisit">Visit a volcano →</button></div>
+<small>Historical catalog · no live status</small></div></div>
+</div>
+<div id="geologic" hidden><h3>REGIONAL GEOLOGY</h3>
+<div class="field area"><select aria-label="Geologic province or surface rock" id="geology"></select></div>
+<small id="geoHint"></small><small id="hatch" hidden></small><button id="focusUS" hidden>View U.S. region →</button>
+<h3>MINERAL RECORDS</h3>
+<label><span class="sampleVms"></span>Hydrothermal deposits<input id="hydro" type="checkbox"></label>
+<div id="hydroFilters">
+<select id="hydroType" aria-label="Hydrothermal record type">
+<option value="vms">Volcanogenic sulfides (VMS)</option>
+<option value="epithermal">Epithermal mentions</option>
+<option value="mesothermal">Mesothermal mentions</option>
+<option value="hydrothermal">Hydrothermal mentions</option>
+</select>
+<div class="row" id="vmsTools"><button class="inlineButton" id="vmsScope"></button><button class="inlineButton" id="visitVms">Visit a site →</button></div>
+</div>
+<div class="field"><select aria-label="Mineral or commodity" id="mineral"></select></div>
+<div class="row"><span id="count"></span><button id="visit">Visit a site →</button></div>
+<small id="partial">Selected sites only · <button id="scope">See coverage</button></small>
+<h3>TECTONICS</h3>
+<label><span class="sampleFault"></span>Active faults<input id="activeFaults" type="checkbox"></label>
+<small id="faultLimits">Gaps include Canada, Madagascar and parts of the Malay Archipelago.</small>
+<label><span data-icon="fault"></span>Plate boundaries<input id="plates" type="checkbox" checked></label>
+<div class="key"><div style="--c:#ff806a">Convergent</div><div style="--c:#52e3ff">Divergent</div><div style="--c:#d3a2ff">Transform</div></div>
+<h3>COPPER POTENTIAL</h3>
+<label><i style="--c:#ffb533"></i>Porphyry<input id="por" type="checkbox"></label>
+<label><i style="--c:#f17ac0"></i>Sediment-hosted<input id="sed" type="checkbox"></label>
+<small id="copperNote" hidden>Selected tracts only. Survey limits unknown. Blank areas may be unassessed.</small>
+<h3>REFERENCE</h3>
+<div id="refs"><label>Plate names<input id="names" type="checkbox" checked></label>
+<label>Grid<input id="grid" aria-label="Coordinate grid" type="checkbox" checked></label></div>
+</div>
+<small id="activeNotes"></small>
+</div></aside>
+<section id="detail" hidden aria-live="polite">
+<button id="dismiss" aria-label="Close selection">×</button>
+<h3 id="kind"></h3><strong id="site"></strong><p id="country"></p>
+<p id="commodities"></p><p id="deposit"></p>
+<div id="heatInfo"></div>
+<div id="setting"><p id="coverageHere"></p><small>Geologic province · approximate</small><p id="province"></p>
+<small>Surface rock · 0.5° grid</small><p id="rock"></p></div>
+<div id="where"></div><button id="next"></button>
+</section>
+<div id="controls"><button id="north" title="Orient north up" aria-label="Orient north up"><div id="needle">N<svg viewBox="0 0 24 28" style="stroke:none"><path fill="#76e6cf" d="M12 0 5 14h14z"/><path fill="#8196ab" d="M12 28 5 14h14z"/></svg></div></button>
+<button id="reset" title="Reset view" aria-label="Reset view" data-icon="home"></button>
+<div class="stack"><button id="plus" title="Zoom in" aria-label="Zoom in" data-icon="plus"></button><button id="minus" title="Zoom out" aria-label="Zoom out" data-icon="minus"></button></div></div>
+<footer><span data-icon="target"></span><span id="coords"></span><span id="zoom"></span></footer>
+<div id="loading">Loading atlas…</div>
+<dialog><button id="close">Close</button><h2>Atlas guide</h2>
+<p>Geothermal and Geology layers stay on when you switch tabs. Select a symbol to inspect it, or tap a shaded cell to read the local sample count. Clear overlays leaves the plate and reference controls unchanged.</p>
+<p><a href="https://doi.org/10.5880/fidgeo.2024.014">IHFC Global Heat Flow Database</a> · Release 2024, version 2026.03, Global Heat Flow Data Assessment Group, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Color shows the median within each 1° cell. No interpolation. Heat flow measures heat per surface area. Gradient measures temperature change per kilometer of depth. Sampling and data quality vary. Repeated estimates are grouped by parent record.</p>
+<p><a href="https://doi.org/10.1594/PANGAEA.917894">InterRidge v3.4</a> · Beaulieu &amp; Szafrański (2020), PANGAEA. Selected fields and attributes adapted under <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a>. Cyan diamonds show confirmed active fields. Outlines show inferred activity. The catalog excludes later discoveries and cannot establish present activity.</p>
+<p><a href="https://doi.org/10.1038/s41467-022-34115-w">Tamburello et al. (2022)</a> · Supplementary Data 1, digitized Waring (1965) spring areas, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. The atlas rounds coordinates and values. Areas can represent multiple springs. Maximum temperatures are missing for some sites. Estimated thermal output in MW is distinct from surface heat flow and electrical capacity.</p>
+<p><a href="https://doi.org/10.5479/si.GVP.VOTW5-2026.5.4">Smithsonian Global Volcanism Program</a> · Volcanoes of the World, Holocene catalog, compiled by Venzke (2026). Includes uncertain eruption evidence and unrest. Eruption years reflect the December 2026 snapshot. No live monitoring is included.</p>
+<p>Tap pink fault traces to see the source and any reported movement type. Orange diamonds mark the selected hydrothermal records. Select the count to explore by region. Zoom in to separate nearby records.</p>
+<p><a href="https://doi.org/10.25928/b2.21_sfkq-r406">Chen et al. (2017), World Karst Aquifer Map</a> · Shading shows rock units where karst can develop at 1:40 million scale. Small areas may be missing. Caves and water availability cannot be inferred. Classes 4 and 5 are grouped as evaporite-bearing because the download and web legend disagree on the mixed subtype. The carbonate filter only includes units classified as carbonate.</p>
+<p>Datenquelle: WHYMAP WOKAM, (C) BGR Berlin, IAH Reading, KIT Karlsruhe, UNESCO Paris 2017. Rasterized, grouped and recolored for Lithos.</p>
+<p><a href="https://github.com/GEMScienceTools/gem-global-active-faults">GEM Foundation · Styron &amp; Pagani (2020)</a> · 11,381 simplified fault traces. The adapted fault data remain under <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. Bird plate boundaries, fold axes and spreading ridges are excluded. Regional inventories differ in completeness and definitions of activity. Blank areas may be unmapped. This is unsuitable for hazard assessment.</p>
+<p><a href="https://pubs.usgs.gov/of/2009/1034/">Mosier, Berger &amp; Singer, USGS (2009)</a> · Selected volcanogenic massive sulfide (VMS) deposits formed by seafloor hydrothermal systems. The catalog includes ancient deposits preserved on land. It excludes other hydrothermal deposit types and does not establish current vent activity.</p>
+<p>The three “mentions” filters search the 2017 mineral catalog’s deposit descriptions. They include mixed or uncertain origins. A match may also appear in the commodity layer. Each diamond retains the source description.</p>
+<p><a href="https://doi.org/10.3133/ofr20141156">Weary &amp; Doctor, USGS (2014)</a> · The two U.S. karst layers show soluble rock units where karst can develop. Cave locations and other types of karst are outside their scope. Carbonate coverage includes all 50 states, Puerto Rico and the U.S. Virgin Islands. Evaporite coverage is limited to the contiguous 48 states.</p>
+<p>Stripes apply only to the selected geology layer. For U.S. karst the approximate scope follows <a href="https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-admin-0-countries/">Natural Earth</a> land boundaries. Mapping varies by state, and the atlas grid can miss small features. Unshaded land within scope means no matching unit was mapped in that cell. For surface rocks, stripes mark missing classifications, water or ice.</p>
+<p>Drag in any direction, including over the poles. Scroll, pinch or double-click to zoom. The compass restores north up. Coordinates track the pointer over Earth or the center of the view.</p>
+<p>Tap the globe to inspect regional geology. Pale dots mark selected mineral records. Choose a commodity, then tap a dot or use Visit a site. Use arrow keys to rotate, + and − to zoom, and Home to reset.</p>
+<p><a href="https://doi.org/10.5066/F7GH9GQR">Labay et al., USGS (2017)</a> · 2,121 selected mines, deposits and districts from the point layer, grouped by commodity. A record can appear under more than one filter. Coverage is uneven. No dot means no selected record here. Dots do not measure grade or current production.</p>
+<p><a href="https://doi.org/10.5281/zenodo.5093930">Hasterok et al. (2022)</a> · Global tectonics data, version 0. Province polygons rasterized for the atlas, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. The model includes ancient structures. Boundaries are approximate. See the <a href="https://www.nps.gov/subjects/geology/gri-glossary-of-geologic-terms.htm">NPS geology glossary</a> for terminology.</p>
+<p>Hartmann, Jens and Moosdorf, Nils (2012). <a href="https://doi.org/10.1594/PANGAEA.788537">Global Lithological Map Database v1.0</a>, PANGAEA, 0.5° grid, recolored under <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>. Surface classes describe a region. The actual host rock at a mine can differ.</p>
+<p><a href="https://github.com/fraxen/tectonicplates">Bird PB2002</a> · Convergent margins include subduction and collision. Divergent lines trace spreading ridges and rifts. Transform faults mark lateral motion. Plate names are approximate reference labels.</p>
+<p><a href="https://pubs.usgs.gov/sir/2010/5090/z/">USGS global copper assessment</a> · Shading shows permissive tracts for porphyry and sediment-hosted copper. These outlines indicate potential host rocks. They do not establish deposit locations, quantity or grade. Coverage varies by region.</p>
+<p><a href="https://www.naturalearthdata.com/downloads/50m-raster-data/50m-natural-earth-1/">Natural Earth I</a> · Recolored land and ocean relief at 1:50 million. Intended for regional exploration.</p></dialog>
+<dialog id="coverage" aria-labelledby="coverageTitle"><button id="closeScope">Close</button><h2 id="coverageTitle">Mineral coverage</h2>
+<p id="scopeCount"></p><p id="scopeText"></p>
+<small>Source regions · Select a row to visit its first record</small><div id="places"></div></dialog>
+<script>/*DATA*/</script><script>/*APP*/</script></html>

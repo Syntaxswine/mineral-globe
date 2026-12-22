@@ -1,0 +1,2471 @@
+{
+ "quartz": [
+  "SiO2",
+  "silicate",
+  {
+   "SiO2": 50
+  },
+  [
+   100,
+   700
+  ],
+  "any"
+ ],
+ "chalcedony": [
+  "SiO2",
+  "silicate",
+  {
+   "SiO2": 8
+  },
+  [
+   0,
+   200
+  ],
+  "any"
+ ],
+ "calcite": [
+  "CaCO3",
+  "carbonate",
+  {
+   "Ca": 1,
+   "CO3": 1
+  },
+  [
+   0,
+   840
+  ],
+  "any"
+ ],
+ "aragonite": [
+  "CaCO3",
+  "carbonate",
+  {
+   "Ca": 30,
+   "CO3": 20
+  },
+  [
+   5,
+   500
+  ],
+  "any"
+ ],
+ "dolomite": [
+  "CaMg(CO3)2",
+  "carbonate",
+  {
+   "Mg": 25,
+   "Ca": 30,
+   "CO3": 20
+  },
+  [
+   10,
+   400
+  ],
+  "any"
+ ],
+ "HMC": [
+  "Ca(1-x)Mg(x)CO3, x ≈ 0.05-0.30 (mole fraction Mg)",
+  "carbonate",
+  {
+   "Ca": 10,
+   "Mg": 5,
+   "CO3": 20
+  },
+  [
+   0,
+   60
+  ],
+  "any"
+ ],
+ "siderite": [
+  "FeCO3",
+  "carbonate",
+  {
+   "Fe": 10,
+   "CO3": 20
+  },
+  [
+   20,
+   300
+  ],
+  "reducing"
+ ],
+ "rhodochrosite": [
+  "MnCO3",
+  "carbonate",
+  {
+   "Mn": 5,
+   "CO3": 20
+  },
+  [
+   20,
+   250
+  ],
+  "reducing"
+ ],
+ "sphalerite": [
+  "ZnS",
+  "sulfide",
+  {
+   "Zn": 10,
+   "S": 10
+  },
+  [
+   60,
+   350
+  ],
+  "reducing"
+ ],
+ "wurtzite": [
+  "(Zn,Fe)S",
+  "sulfide",
+  {
+   "Zn": 10,
+   "S": 10
+  },
+  [
+   95,
+   600
+  ],
+  "reducing"
+ ],
+ "fluorite": [
+  "CaF2",
+  "halide",
+  {
+   "Ca": 10,
+   "F": 5
+  },
+  [
+   50,
+   300
+  ],
+  "any"
+ ],
+ "pyrite": [
+  "FeS2",
+  "sulfide",
+  {
+   "Fe": 5,
+   "S": 10
+  },
+  [
+   25,
+   700
+  ],
+  "reducing"
+ ],
+ "marcasite": [
+  "FeS2",
+  "sulfide",
+  {
+   "Fe": 5,
+   "S": 10
+  },
+  [
+   5,
+   240
+  ],
+  "reducing"
+ ],
+ "chalcopyrite": [
+  "CuFeS2",
+  "sulfide",
+  {
+   "Cu": 10,
+   "Fe": 5,
+   "S": 15
+  },
+  [
+   100,
+   600
+  ],
+  "reducing"
+ ],
+ "hematite": [
+  "Fe2O3",
+  "oxide",
+  {
+   "Fe": 20,
+   "O2": 0.5
+  },
+  [
+   25,
+   700
+  ],
+  "oxidizing"
+ ],
+ "malachite": [
+  "Cu2(CO3)(OH)2",
+  "carbonate",
+  {
+   "Cu": 5,
+   "CO3": 20,
+   "O2": 0.3
+  },
+  [
+   5,
+   100
+  ],
+  "oxidizing"
+ ],
+ "uraninite": [
+  "UO2",
+  "oxide",
+  {
+   "U": 5
+  },
+  [
+   150,
+   600
+  ],
+  "reducing"
+ ],
+ "galena": [
+  "PbS",
+  "sulfide",
+  {
+   "Pb": 5,
+   "S": 10
+  },
+  [
+   50,
+   450
+  ],
+  "reducing"
+ ],
+ "smithsonite": [
+  "ZnCO3",
+  "carbonate",
+  {
+   "Zn": 20,
+   "CO3": 50,
+   "O2": 0.3
+  },
+  [
+   5,
+   150
+  ],
+  "oxidizing"
+ ],
+ "wulfenite": [
+  "PbMoO4",
+  "molybdate",
+  {
+   "Pb": 10,
+   "Mo": 5,
+   "O2": 0.5
+  },
+  [
+   5,
+   120
+  ],
+  "oxidizing"
+ ],
+ "ferrimolybdite": [
+  "Fe2(MoO4)3·nH2O",
+  "molybdate",
+  {
+   "Fe": 3,
+   "Mo": 2,
+   "O2": 0.5
+  },
+  [
+   5,
+   150
+  ],
+  "oxidizing"
+ ],
+ "arsenopyrite": [
+  "FeAsS",
+  "sulfide",
+  {
+   "Fe": 5,
+   "As": 3,
+   "S": 10
+  },
+  [
+   200,
+   600
+  ],
+  "reducing"
+ ],
+ "barite": [
+  "BaSO4",
+  "sulfate",
+  {
+   "Ba": 5,
+   "S": 10,
+   "O2": 0.1
+  },
+  [
+   5,
+   500
+  ],
+  "oxidizing"
+ ],
+ "celestine": [
+  "SrSO4",
+  "sulfate",
+  {
+   "Sr": 3,
+   "S": 10,
+   "O2": 0.1
+  },
+  [
+   5,
+   300
+  ],
+  "oxidizing"
+ ],
+ "jarosite": [
+  "KFe3(SO4)2(OH)6",
+  "sulfate",
+  {
+   "K": 5,
+   "Fe": 10,
+   "S": 20,
+   "O2": 0.5
+  },
+  [
+   5,
+   100
+  ],
+  "oxidizing"
+ ],
+ "alunite": [
+  "KAl3(SO4)2(OH)6",
+  "sulfate",
+  {
+   "K": 5,
+   "Al": 10,
+   "S": 20,
+   "O2": 0.5
+  },
+  [
+   25,
+   450
+  ],
+  "oxidizing"
+ ],
+ "brochantite": [
+  "Cu4(SO4)(OH)6",
+  "sulfate",
+  {
+   "Cu": 10,
+   "S": 15,
+   "O2": 0.5
+  },
+  [
+   5,
+   80
+  ],
+  "oxidizing"
+ ],
+ "antlerite": [
+  "Cu3(SO4)(OH)4",
+  "sulfate",
+  {
+   "Cu": 15,
+   "S": 20,
+   "O2": 0.5
+  },
+  [
+   5,
+   80
+  ],
+  "oxidizing"
+ ],
+ "anhydrite": [
+  "CaSO4",
+  "sulfate",
+  {
+   "Ca": 50,
+   "S": 20
+  },
+  [
+   100,
+   700
+  ],
+  "oxidizing"
+ ],
+ "scorodite": [
+  "FeAsO4·2H2O",
+  "arsenate",
+  {
+   "Fe": 5,
+   "As": 3,
+   "O2": 0.3
+  },
+  [
+   5,
+   200
+  ],
+  "oxidizing"
+ ],
+ "molybdenite": [
+  "MoS2",
+  "sulfide",
+  {
+   "Mo": 3,
+   "S": 10
+  },
+  [
+   150,
+   600
+  ],
+  "reducing"
+ ],
+ "adamite": [
+  "Zn2(AsO4)(OH)",
+  "arsenate",
+  {
+   "Zn": 10,
+   "As": 5,
+   "O2": 0.3
+  },
+  [
+   5,
+   150
+  ],
+  "oxidizing"
+ ],
+ "mimetite": [
+  "Pb5(AsO4)3Cl",
+  "arsenate",
+  {
+   "Pb": 5,
+   "As": 3,
+   "Cl": 2,
+   "O2": 0.3
+  },
+  [
+   5,
+   80
+  ],
+  "oxidizing"
+ ],
+ "erythrite": [
+  "Co3(AsO4)2·8H2O",
+  "arsenate",
+  {
+   "Co": 2,
+   "As": 5,
+   "O2": 0.3
+  },
+  [
+   5,
+   50
+  ],
+  "oxidizing"
+ ],
+ "annabergite": [
+  "Ni3(AsO4)2·8H2O",
+  "arsenate",
+  {
+   "Ni": 2,
+   "As": 5,
+   "O2": 0.3
+  },
+  [
+   5,
+   50
+  ],
+  "oxidizing"
+ ],
+ "tetrahedrite": [
+  "Cu12Sb4S13",
+  "sulfide",
+  {
+   "Cu": 10,
+   "Sb": 3,
+   "S": 10
+  },
+  [
+   100,
+   400
+  ],
+  "reducing"
+ ],
+ "tennantite": [
+  "Cu12As4S13",
+  "sulfide",
+  {
+   "Cu": 10,
+   "As": 3,
+   "S": 10
+  },
+  [
+   100,
+   400
+  ],
+  "reducing"
+ ],
+ "apophyllite": [
+  "KCa4Si8O20(F,OH)·8H2O",
+  "silicate",
+  {
+   "K": 5,
+   "Ca": 30,
+   "SiO2": 800,
+   "F": 2
+  },
+  [
+   50,
+   250
+  ],
+  "any"
+ ],
+ "feldspar": [
+  "KAlSi3O8",
+  "silicate",
+  {
+   "K": 10,
+   "Al": 3,
+   "SiO2": 200
+  },
+  [
+   250,
+   1170
+  ],
+  "any"
+ ],
+ "albite": [
+  "NaAlSi3O8",
+  "silicate",
+  {
+   "Na": 10,
+   "Al": 3,
+   "SiO2": 200
+  },
+  [
+   250,
+   1118
+  ],
+  "any"
+ ],
+ "selenite": [
+  "CaSO4·2H2O",
+  "sulfate",
+  {
+   "Ca": 20,
+   "S": 15
+  },
+  [
+   5,
+   80
+  ],
+  "oxidizing"
+ ],
+ "goethite": [
+  "FeO(OH)",
+  "hydroxide",
+  {
+   "Fe": 15,
+   "O2": 0.4
+  },
+  [
+   5,
+   100
+  ],
+  "oxidizing"
+ ],
+ "andalusite": [
+  "Al2SiO5",
+  "silicate",
+  {
+   "Al": 15,
+   "SiO2": 50
+  },
+  [
+   400,
+   700
+  ],
+  "any"
+ ],
+ "topaz": [
+  "Al2SiO4(F,OH)2",
+  "silicate",
+  {
+   "Al": 3,
+   "SiO2": 200,
+   "F": 20
+  },
+  [
+   300,
+   600
+  ],
+  "any"
+ ],
+ "tourmaline": [
+  "Na(Fe²⁺,Li,Al)₃Al₆(BO₃)₃Si₆O₁₈(OH)₄",
+  "silicate",
+  {
+   "Na": 3,
+   "B": 6,
+   "Al": 8,
+   "SiO2": 60
+  },
+  [
+   350,
+   700
+  ],
+  "any"
+ ],
+ "beryl": [
+  "Be3Al2Si6O18",
+  "silicate",
+  {
+   "Be": 10,
+   "Al": 6,
+   "SiO2": 50
+  },
+  [
+   300,
+   650
+  ],
+  "any"
+ ],
+ "spodumene": [
+  "LiAlSi2O6",
+  "silicate",
+  {
+   "Li": 8,
+   "Al": 5,
+   "SiO2": 40
+  },
+  [
+   400,
+   700
+  ],
+  "any"
+ ],
+ "lepidolite": [
+  "K(Li,Al)3(Al,Si)4O10(F,OH)2",
+  "silicate",
+  {
+   "K": 10,
+   "Li": 15,
+   "Al": 10,
+   "SiO2": 200,
+   "F": 5
+  },
+  [
+   350,
+   600
+  ],
+  "any"
+ ],
+ "anglesite": [
+  "PbSO4",
+  "sulfate",
+  {
+   "Pb": 15,
+   "S": 15,
+   "O2": 0.8
+  },
+  [
+   0,
+   80
+  ],
+  "oxidizing"
+ ],
+ "cerussite": [
+  "PbCO3",
+  "carbonate",
+  {
+   "Pb": 15,
+   "CO3": 30
+  },
+  [
+   0,
+   80
+  ],
+  "oxidizing"
+ ],
+ "pyromorphite": [
+  "Pb5(PO4)3Cl",
+  "phosphate",
+  {
+   "Pb": 20,
+   "P": 2,
+   "Cl": 5
+  },
+  [
+   0,
+   80
+  ],
+  "oxidizing"
+ ],
+ "vanadinite": [
+  "Pb5(VO4)3Cl",
+  "phosphate",
+  {
+   "Pb": 20,
+   "V": 2,
+   "Cl": 5
+  },
+  [
+   0,
+   80
+  ],
+  "oxidizing"
+ ],
+ "bornite": [
+  "Cu5FeS4",
+  "sulfide",
+  {
+   "Cu": 25,
+   "Fe": 8,
+   "S": 20
+  },
+  [
+   20,
+   500
+  ],
+  "reducing"
+ ],
+ "chalcocite": [
+  "Cu2S",
+  "sulfide",
+  {
+   "Cu": 30,
+   "S": 15
+  },
+  [
+   0,
+   150
+  ],
+  "reducing"
+ ],
+ "covellite": [
+  "CuS",
+  "sulfide",
+  {
+   "Cu": 20,
+   "S": 25
+  },
+  [
+   0,
+   100
+  ],
+  "reducing"
+ ],
+ "chrysocolla": [
+  "Cu2H2Si2O5(OH)4",
+  "silicate",
+  {
+   "Cu": 5,
+   "SiO2": 20,
+   "O2": 0.3
+  },
+  [
+   5,
+   80
+  ],
+  "oxidizing"
+ ],
+ "cuprite": [
+  "Cu2O",
+  "oxide",
+  {
+   "Cu": 20,
+   "O2": 0.3
+  },
+  [
+   0,
+   100
+  ],
+  "mildly_reducing"
+ ],
+ "azurite": [
+  "Cu3(CO3)2(OH)2",
+  "carbonate",
+  {
+   "Cu": 20,
+   "CO3": 120,
+   "O2": 1
+  },
+  [
+   0,
+   50
+  ],
+  "oxidizing"
+ ],
+ "native_copper": [
+  "Cu",
+  "native",
+  {
+   "Cu": 50
+  },
+  [
+   0,
+   300
+  ],
+  "strongly_reducing"
+ ],
+ "native_gold": [
+  "Au",
+  "native",
+  {
+   "Au": 0.5
+  },
+  [
+   20,
+   700
+  ],
+  "tolerant_both"
+ ],
+ "magnetite": [
+  "Fe3O4",
+  "oxide",
+  {
+   "Fe": 25,
+   "O2": 0.1
+  },
+  [
+   100,
+   800
+  ],
+  "moderate_reducing"
+ ],
+ "lepidocrocite": [
+  "FeO(OH)-gamma",
+  "hydroxide",
+  {
+   "Fe": 15,
+   "O2": 0.8
+  },
+  [
+   0,
+   250
+  ],
+  "oxidizing"
+ ],
+ "stibnite": [
+  "Sb2S3",
+  "sulfide",
+  {
+   "Sb": 10,
+   "S": 15
+  },
+  [
+   100,
+   400
+  ],
+  "reducing"
+ ],
+ "bismuthinite": [
+  "Bi2S3",
+  "sulfide",
+  {
+   "Bi": 5,
+   "S": 15
+  },
+  [
+   150,
+   500
+  ],
+  "reducing"
+ ],
+ "native_bismuth": [
+  "Bi",
+  "native",
+  {
+   "Bi": 5
+  },
+  [
+   50,
+   271
+  ],
+  "reducing"
+ ],
+ "clinobisvanite": [
+  "BiVO4",
+  "phosphate",
+  {
+   "Bi": 2,
+   "V": 2
+  },
+  [
+   0,
+   80
+  ],
+  "oxidizing"
+ ],
+ "emerald": [
+  "Be3Al2Si6O18",
+  "silicate",
+  {
+   "Be": 10,
+   "Al": 6,
+   "SiO2": 50,
+   "Cr": 0.5
+  },
+  [
+   300,
+   650
+  ],
+  "any"
+ ],
+ "aquamarine": [
+  "Be3Al2Si6O18",
+  "silicate",
+  {
+   "Be": 10,
+   "Al": 6,
+   "SiO2": 50,
+   "Fe": 8
+  },
+  [
+   300,
+   650
+  ],
+  "any"
+ ],
+ "morganite": [
+  "Be3Al2Si6O18",
+  "silicate",
+  {
+   "Be": 10,
+   "Al": 6,
+   "SiO2": 50,
+   "Mn": 2
+  },
+  [
+   300,
+   650
+  ],
+  "any"
+ ],
+ "heliodor": [
+  "Be3Al2Si6O18",
+  "silicate",
+  {
+   "Be": 10,
+   "Al": 6,
+   "SiO2": 50,
+   "Fe": 15,
+   "O2": 0.5
+  },
+  [
+   300,
+   650
+  ],
+  "oxidizing"
+ ],
+ "corundum": [
+  "Al2O3",
+  "oxide",
+  {
+   "Al": 15
+  },
+  [
+   400,
+   1000
+  ],
+  "any"
+ ],
+ "ruby": [
+  "Al2O3",
+  "oxide",
+  {
+   "Al": 15,
+   "Cr": 2
+  },
+  [
+   500,
+   1000
+  ],
+  "any"
+ ],
+ "sapphire": [
+  "Al2O3",
+  "oxide",
+  {
+   "Al": 15,
+   "Fe": 5
+  },
+  [
+   500,
+   1000
+  ],
+  "any"
+ ],
+ "acanthite": [
+  "Ag2S",
+  "sulfide",
+  {
+   "Ag": 0.5,
+   "S": 5
+  },
+  [
+   50,
+   170
+  ],
+  "reducing"
+ ],
+ "argentite": [
+  "Ag2S",
+  "sulfide",
+  {
+   "Ag": 0.5,
+   "S": 5
+  },
+  [
+   173,
+   400
+  ],
+  "reducing"
+ ],
+ "native_silver": [
+  "Ag",
+  "native",
+  {
+   "Ag": 1
+  },
+  [
+   50,
+   300
+  ],
+  "strongly_reducing"
+ ],
+ "native_arsenic": [
+  "As",
+  "native",
+  {
+   "As": 5
+  },
+  [
+   100,
+   350
+  ],
+  "strongly_reducing"
+ ],
+ "native_sulfur": [
+  "S",
+  "native",
+  {
+   "S": 100
+  },
+  [
+   20,
+   119
+  ],
+  "tolerant_both"
+ ],
+ "native_tellurium": [
+  "Te",
+  "native",
+  {
+   "Te": 0.5
+  },
+  [
+   100,
+   400
+  ],
+  "reducing"
+ ],
+ "nickeline": [
+  "NiAs",
+  "sulfide",
+  {
+   "Ni": 15,
+   "As": 30
+  },
+  [
+   200,
+   500
+  ],
+  "reducing"
+ ],
+ "millerite": [
+  "NiS",
+  "sulfide",
+  {
+   "Ni": 50,
+   "S": 30
+  },
+  [
+   100,
+   400
+  ],
+  "reducing"
+ ],
+ "cobaltite": [
+  "CoAsS",
+  "sulfide",
+  {
+   "Co": 20,
+   "As": 30,
+   "S": 20
+  },
+  [
+   300,
+   600
+  ],
+  "reducing"
+ ],
+ "descloizite": [
+  "PbZnVO4(OH)",
+  "phosphate",
+  {
+   "Pb": 40,
+   "Zn": 50,
+   "V": 4
+  },
+  [
+   20,
+   80
+  ],
+  "oxidizing"
+ ],
+ "mottramite": [
+  "PbCu(VO4)(OH)",
+  "phosphate",
+  {
+   "Pb": 40,
+   "Cu": 50,
+   "V": 4
+  },
+  [
+   20,
+   80
+  ],
+  "oxidizing"
+ ],
+ "raspite": [
+  "PbWO4",
+  "molybdate",
+  {
+   "Pb": 40,
+   "W": 5
+  },
+  [
+   10,
+   50
+  ],
+  "oxidizing"
+ ],
+ "stolzite": [
+  "PbWO4",
+  "molybdate",
+  {
+   "Pb": 40,
+   "W": 5
+  },
+  [
+   10,
+   100
+  ],
+  "oxidizing"
+ ],
+ "olivenite": [
+  "Cu2AsO4(OH)",
+  "arsenate",
+  {
+   "Cu": 50,
+   "As": 10
+  },
+  [
+   10,
+   50
+  ],
+  "oxidizing"
+ ],
+ "conichalcite": [
+  "CaCu(AsO4)(OH)",
+  "arsenate",
+  {
+   "Ca": 15,
+   "Cu": 10,
+   "As": 5
+  },
+  [
+   5,
+   100
+  ],
+  "oxidizing"
+ ],
+ "pharmacolite": [
+  "CaHAsO4·2H2O",
+  "arsenate",
+  {
+   "Ca": 15,
+   "As": 5
+  },
+  [
+   5,
+   80
+  ],
+  "oxidizing"
+ ],
+ "haidingerite": [
+  "CaHAsO4·H2O",
+  "arsenate",
+  {},
+  [
+   5,
+   150
+  ],
+  "oxidizing"
+ ],
+ "chalcanthite": [
+  "CuSO4·5H2O",
+  "sulfate",
+  {
+   "Cu": 30,
+   "S": 50
+  },
+  [
+   10,
+   50
+  ],
+  "oxidizing"
+ ],
+ "rosasite": [
+  "(Cu,Zn)2(CO3)(OH)2",
+  "carbonate",
+  {
+   "Cu": 5,
+   "Zn": 3,
+   "CO3": 30,
+   "O2": 0.8
+  },
+  [
+   10,
+   40
+  ],
+  "oxidizing"
+ ],
+ "aurichalcite": [
+  "(Zn,Cu)5(CO3)2(OH)6",
+  "carbonate",
+  {
+   "Zn": 5,
+   "Cu": 3,
+   "CO3": 30,
+   "O2": 0.8
+  },
+  [
+   10,
+   40
+  ],
+  "oxidizing"
+ ],
+ "torbernite": [
+  "Cu(UO2)2(PO4)2·12H2O",
+  "phosphate",
+  {
+   "Cu": 5,
+   "U": 0.3,
+   "P": 1,
+   "O2": 0.8
+  },
+  [
+   10,
+   50
+  ],
+  "oxidizing"
+ ],
+ "zeunerite": [
+  "Cu(UO2)2(AsO4)2·12H2O",
+  "phosphate",
+  {
+   "Cu": 5,
+   "U": 0.3,
+   "As": 2,
+   "O2": 0.8
+  },
+  [
+   10,
+   50
+  ],
+  "oxidizing"
+ ],
+ "carnotite": [
+  "K2(UO2)2(VO4)2·3H2O",
+  "phosphate",
+  {
+   "K": 5,
+   "U": 0.3,
+   "V": 1,
+   "O2": 0.8
+  },
+  [
+   10,
+   50
+  ],
+  "oxidizing"
+ ],
+ "autunite": [
+  "Ca(UO2)2(PO4)2·11H2O",
+  "phosphate",
+  {
+   "Ca": 15,
+   "U": 0.3,
+   "P": 1,
+   "O2": 0.8
+  },
+  [
+   5,
+   50
+  ],
+  "oxidizing"
+ ],
+ "tyuyamunite": [
+  "Ca(UO2)2(VO4)2·5-8H2O",
+  "phosphate",
+  {
+   "Ca": 15,
+   "U": 0.3,
+   "V": 1,
+   "O2": 0.8
+  },
+  [
+   5,
+   50
+  ],
+  "oxidizing"
+ ],
+ "uranospinite": [
+  "Ca(UO2)2(AsO4)2·10H2O",
+  "phosphate",
+  {
+   "Ca": 15,
+   "U": 0.3,
+   "As": 2,
+   "O2": 0.8
+  },
+  [
+   5,
+   50
+  ],
+  "oxidizing"
+ ],
+ "halite": [
+  "NaCl",
+  "halide",
+  {
+   "Na": 5,
+   "Cl": 50
+  },
+  [
+   0,
+   200
+  ],
+  "none"
+ ],
+ "borax": [
+  "Na2[B4O5(OH)4]·8H2O",
+  "borate",
+  {
+   "Na": 50,
+   "B": 5
+  },
+  [
+   0,
+   60
+  ],
+  "none"
+ ],
+ "tincalconite": [
+  "Na2B4O7·5H2O",
+  "borate",
+  {},
+  [
+   0,
+   320
+  ],
+  "none"
+ ],
+ "mirabilite": [
+  "Na2SO4·10H2O",
+  "sulfate",
+  {
+   "Na": 50,
+   "S": 50
+  },
+  [
+   -10,
+   32
+  ],
+  "oxidizing"
+ ],
+ "thenardite": [
+  "Na2SO4",
+  "sulfate",
+  {
+   "Na": 50,
+   "S": 50
+  },
+  [
+   25,
+   200
+  ],
+  "oxidizing"
+ ],
+ "rutile": [
+  "TiO2",
+  "oxide",
+  {
+   "Ti": 25
+  },
+  [
+   200,
+   1000
+  ],
+  "any"
+ ],
+ "turquoise": [
+  "CuAl6(PO4)4(OH)8·4H2O",
+  "phosphate",
+  {
+   "Cu": 5,
+   "Al": 3,
+   "P": 1
+  },
+  [
+   0,
+   80
+  ],
+  "oxidizing"
+ ],
+ "chrysoprase": [
+  "SiO2 (Ni-bearing chalcedony)",
+  "silicate",
+  {
+   "SiO2": 100,
+   "Ni": 50,
+   "Mg": 50
+  },
+  [
+   0,
+   80
+  ],
+  "oxidizing"
+ ],
+ "apatite": [
+  "Ca5(PO4)3(F,Cl,OH)",
+  "phosphate",
+  {
+   "Ca": 50,
+   "P": 5
+  },
+  [
+   50,
+   900
+  ],
+  "any"
+ ],
+ "atacamite": [
+  "Cu2Cl(OH)3",
+  "halide",
+  {
+   "Cu": 10,
+   "Cl": 30,
+   "O2": 0.5
+  },
+  [
+   5,
+   100
+  ],
+  "oxidizing"
+ ],
+ "calaverite": [
+  "AuTe2",
+  "sulfide",
+  {
+   "Au": 0.1,
+   "Te": 1
+  },
+  [
+   150,
+   300
+  ],
+  "reducing"
+ ],
+ "chromite": [
+  "FeCr2O4",
+  "oxide",
+  {
+   "Fe": 100,
+   "Cr": 30
+  },
+  [
+   800,
+   1400
+  ],
+  "reducing"
+ ],
+ "cassiterite": [
+  "SnO2",
+  "oxide",
+  {
+   "Sn": 20
+  },
+  [
+   200,
+   700
+  ],
+  "any"
+ ],
+ "dioptase": [
+  "CuSiO3·H2O",
+  "silicate",
+  {
+   "Cu": 1,
+   "SiO2": 10
+  },
+  [
+   5,
+   120
+  ],
+  "oxidizing"
+ ],
+ "metacinnabar": [
+  "HgS",
+  "sulfide",
+  {
+   "Hg": 1,
+   "S": 50
+  },
+  [
+   5,
+   200
+  ],
+  "reducing"
+ ],
+ "opal": [
+  "SiO2·nH2O",
+  "silicate",
+  {
+   "SiO2": 75
+  },
+  [
+   5,
+   100
+  ],
+  "any"
+ ],
+ "linarite": [
+  "PbCu(SO4)(OH)2",
+  "sulfate",
+  {
+   "Pb": 30,
+   "Cu": 10,
+   "S": 50
+  },
+  [
+   5,
+   60
+  ],
+  "oxidizing"
+ ],
+ "caledonite": [
+  "Pb5Cu2(CO3)(SO4)3(OH)6",
+  "sulfate",
+  {
+   "Pb": 30,
+   "Cu": 10,
+   "S": 50,
+   "CO3": 5
+  },
+  [
+   5,
+   60
+  ],
+  "oxidizing"
+ ],
+ "leadhillite": [
+  "Pb4(SO4)(CO3)2(OH)2",
+  "sulfate",
+  {
+   "Pb": 50,
+   "S": 30,
+   "CO3": 30
+  },
+  [
+   5,
+   60
+  ],
+  "oxidizing"
+ ],
+ "coffinite": [
+  "USiO4·nH2O",
+  "silicate",
+  {
+   "U": 1,
+   "SiO2": 60
+  },
+  [
+   100,
+   350
+  ],
+  "reducing"
+ ],
+ "uranophane": [
+  "Ca(UO2)2(SiO3)2(OH)2·5H2O",
+  "silicate",
+  {
+   "U": 0.5,
+   "Ca": 20,
+   "SiO2": 30
+  },
+  [
+   5,
+   60
+  ],
+  "oxidizing"
+ ],
+ "hemimorphite": [
+  "Zn4Si2O7(OH)2·H2O",
+  "silicate",
+  {
+   "Zn": 10,
+   "SiO2": 200
+  },
+  [
+   5,
+   50
+  ],
+  "oxidizing"
+ ],
+ "willemite": [
+  "Zn2SiO4",
+  "silicate",
+  {
+   "Zn": 50,
+   "SiO2": 100
+  },
+  [
+   50,
+   700
+  ],
+  "oxidizing"
+ ],
+ "hydrozincite": [
+  "Zn5(CO3)2(OH)6",
+  "carbonate",
+  {
+   "Zn": 5,
+   "CO3": 100
+  },
+  [
+   5,
+   30
+  ],
+  "oxidizing"
+ ],
+ "austinite": [
+  "CaZn(AsO4)(OH)",
+  "arsenate",
+  {
+   "Ca": 30,
+   "Zn": 20,
+   "As": 5
+  },
+  [
+   5,
+   60
+  ],
+  "oxidizing"
+ ],
+ "legrandite": [
+  "Zn2(AsO4)(OH)·H2O",
+  "arsenate",
+  {
+   "Zn": 100,
+   "As": 10
+  },
+  [
+   5,
+   50
+  ],
+  "oxidizing"
+ ],
+ "koettigite": [
+  "Zn3(AsO4)2·8H2O",
+  "arsenate",
+  {
+   "Zn": 50,
+   "As": 10
+  },
+  [
+   5,
+   35
+  ],
+  "oxidizing"
+ ],
+ "duftite": [
+  "PbCu(AsO4)(OH)",
+  "arsenate",
+  {
+   "Pb": 50,
+   "Cu": 20,
+   "As": 5
+  },
+  [
+   5,
+   60
+  ],
+  "oxidizing"
+ ],
+ "bayldonite": [
+  "PbCu3(AsO4)2(OH)2",
+  "arsenate",
+  {
+   "Pb": 30,
+   "Cu": 100,
+   "As": 10
+  },
+  [
+   5,
+   60
+  ],
+  "oxidizing"
+ ],
+ "proustite": [
+  "Ag3AsS3",
+  "sulfide",
+  {
+   "Ag": 0.1,
+   "As": 1,
+   "S": 10
+  },
+  [
+   100,
+   350
+  ],
+  "reducing"
+ ],
+ "pyrargyrite": [
+  "Ag3SbS3",
+  "sulfide",
+  {
+   "Ag": 0.1,
+   "Sb": 1,
+   "S": 10
+  },
+  [
+   100,
+   320
+  ],
+  "reducing"
+ ],
+ "skutterudite": [
+  "(Co,Ni,Fe)As3",
+  "sulfide",
+  {
+   "Co": 5,
+   "As": 30
+  },
+  [
+   280,
+   500
+  ],
+  "reducing"
+ ],
+ "safflorite": [
+  "(Co,Fe)As2",
+  "sulfide",
+  {
+   "Co": 5,
+   "As": 15
+  },
+  [
+   200,
+   380
+  ],
+  "reducing"
+ ],
+ "rammelsbergite": [
+  "NiAs2",
+  "sulfide",
+  {
+   "Ni": 5,
+   "As": 15
+  },
+  [
+   250,
+   420
+  ],
+  "reducing"
+ ],
+ "loellingite": [
+  "FeAs2",
+  "sulfide",
+  {
+   "Fe": 10,
+   "As": 15
+  },
+  [
+   150,
+   450
+  ],
+  "reducing"
+ ],
+ "enargite": [
+  "Cu3AsS4",
+  "sulfide",
+  {
+   "Cu": 20,
+   "As": 5,
+   "S": 100
+  },
+  [
+   200,
+   500
+  ],
+  "reducing"
+ ],
+ "shattuckite": [
+  "Cu5(SiO3)4(OH)2",
+  "silicate",
+  {
+   "Cu": 5,
+   "SiO2": 20
+  },
+  [
+   5,
+   90
+  ],
+  "oxidizing"
+ ],
+ "clausthalite": [
+  "PbSe",
+  "sulfide",
+  {
+   "Pb": 20,
+   "Se": 1
+  },
+  [
+   80,
+   350
+  ],
+  "reducing"
+ ],
+ "greenockite": [
+  "CdS",
+  "sulfide",
+  {
+   "Cd": 0.5,
+   "S": 5
+  },
+  [
+   25,
+   200
+  ],
+  "reducing"
+ ],
+ "hawleyite": [
+  "CdS",
+  "sulfide",
+  {
+   "Cd": 0.5,
+   "S": 5
+  },
+  [
+   5,
+   100
+  ],
+  "reducing"
+ ],
+ "hessite": [
+  "Ag2Te",
+  "sulfide",
+  {
+   "Ag": 5,
+   "Te": 1
+  },
+  [
+   100,
+   350
+  ],
+  "reducing"
+ ],
+ "naumannite": [
+  "Ag2Se",
+  "sulfide",
+  {
+   "Ag": 5,
+   "Se": 1
+  },
+  [
+   80,
+   300
+  ],
+  "reducing"
+ ],
+ "powellite": [
+  "CaMoO4",
+  "molybdate",
+  {
+   "Ca": 50,
+   "Mo": 1,
+   "O2": 0.5
+  },
+  [
+   10,
+   200
+  ],
+  "oxidizing"
+ ],
+ "scheelite": [
+  "CaWO4",
+  "molybdate",
+  {
+   "Ca": 50,
+   "W": 1
+  },
+  [
+   200,
+   600
+  ],
+  "any"
+ ],
+ "strontianite": [
+  "SrCO3",
+  "carbonate",
+  {
+   "Sr": 30,
+   "CO3": 50
+  },
+  [
+   50,
+   200
+  ],
+  "any"
+ ],
+ "sylvanite": [
+  "(Au,Ag)Te2",
+  "sulfide",
+  {
+   "Au": 0.1,
+   "Ag": 0.5,
+   "Te": 1
+  },
+  [
+   100,
+   300
+  ],
+  "reducing"
+ ],
+ "sylvite": [
+  "KCl",
+  "halide",
+  {
+   "K": 50,
+   "Cl": 100
+  },
+  [
+   10,
+   100
+  ],
+  "any"
+ ],
+ "witherite": [
+  "BaCO3",
+  "carbonate",
+  {
+   "Ba": 30,
+   "CO3": 50
+  },
+  [
+   50,
+   200
+  ],
+  "any"
+ ],
+ "wolframite": [
+  "(Fe,Mn)WO4",
+  "molybdate",
+  {
+   "W": 1,
+   "Fe": 5,
+   "Mn": 1
+  },
+  [
+   250,
+   450
+  ],
+  "reducing"
+ ],
+ "cinnabar": [
+  "HgS",
+  "sulfide",
+  {
+   "Hg": 1,
+   "S": 50
+  },
+  [
+   20,
+   350
+  ],
+  "mixed"
+ ],
+ "realgar": [
+  "AsS",
+  "sulfide",
+  {
+   "As": 5,
+   "S": 30
+  },
+  [
+   20,
+   250
+  ],
+  "reducing-to-mixed"
+ ],
+ "orpiment": [
+  "As2S3",
+  "sulfide",
+  {
+   "As": 8,
+   "S": 50
+  },
+  [
+   20,
+   280
+  ],
+  "reducing-to-mixed"
+ ],
+ "pararealgar": [
+  "As4S4",
+  "sulfide",
+  {},
+  [
+   20,
+   250
+  ],
+  "any"
+ ],
+ "meta-autunite": [
+  "Ca(UO2)2(PO4)2·6H2O",
+  "phosphate",
+  {},
+  [
+   5,
+   200
+  ],
+  "oxidizing"
+ ],
+ "metatorbernite": [
+  "Cu(UO2)2(PO4)2·8H2O",
+  "phosphate",
+  {},
+  [
+   5,
+   200
+  ],
+  "oxidizing"
+ ],
+ "metazeunerite": [
+  "Cu(UO2)2(AsO4)2·8H2O",
+  "arsenate",
+  {},
+  [
+   5,
+   200
+  ],
+  "oxidizing"
+ ],
+ "birnessite": [
+  "(Na,Ca,K)x(Mn4+,Mn3+)O2·nH2O",
+  "oxide",
+  {
+   "Mn": 0.3
+  },
+  [
+   5,
+   90
+  ],
+  "oxidizing"
+ ],
+ "romanechite": [
+  "(Ba,H2O)2(Mn4+,Mn3+)5O10",
+  "oxide",
+  {
+   "Mn": 0.5,
+   "Ba": 100
+  },
+  [
+   5,
+   180
+  ],
+  "oxidizing"
+ ],
+ "todorokite": [
+  "(Mg,Na,Ca)(Mn,Mg)6O12·3-4H2O",
+  "oxide",
+  {
+   "Mn": 0.5,
+   "Mg": 25
+  },
+  [
+   95,
+   200
+  ],
+  "oxidizing"
+ ],
+ "pyrolusite": [
+  "MnO2",
+  "oxide",
+  {
+   "Mn": 0.2
+  },
+  [
+   5,
+   250
+  ],
+  "oxidizing"
+ ],
+ "plumbogummite": [
+  "PbAl3(PO4)2(OH)5·H2O",
+  "phosphate",
+  {
+   "Pb": 30,
+   "Al": 3,
+   "P": 2
+  },
+  [
+   5,
+   50
+  ],
+  "oxidizing"
+ ],
+ "datolite": [
+  "CaB(SiO4)(OH)",
+  "silicate",
+  {
+   "Ca": 60,
+   "B": 1,
+   "SiO2": 50
+  },
+  [
+   50,
+   350
+  ],
+  "any"
+ ],
+ "vesuvianite": [
+  "Ca10(Mg,Fe)2Al4(SiO4)5(Si2O7)2(OH)4",
+  "silicate",
+  {
+   "Ca": 100,
+   "Mg": 30,
+   "Al": 10,
+   "SiO2": 200
+  },
+  [
+   180,
+   500
+  ],
+  "any"
+ ],
+ "grossular": [
+  "Ca3Al2(SiO4)3",
+  "silicate",
+  {
+   "Ca": 80,
+   "Al": 15,
+   "SiO2": 150
+  },
+  [
+   250,
+   600
+  ],
+  "any"
+ ],
+ "diopside": [
+  "CaMgSi2O6",
+  "silicate",
+  {
+   "Ca": 60,
+   "Mg": 40,
+   "SiO2": 150
+  },
+  [
+   200,
+   600
+  ],
+  "any"
+ ],
+ "pectolite": [
+  "NaCa2Si3O8(OH)",
+  "silicate",
+  {
+   "Na": 30,
+   "Ca": 80,
+   "SiO2": 100
+  },
+  [
+   100,
+   350
+  ],
+  "any"
+ ],
+ "wollastonite": [
+  "CaSiO3",
+  "silicate",
+  {
+   "Ca": 80,
+   "SiO2": 200
+  },
+  [
+   180,
+   600
+  ],
+  "any"
+ ],
+ "prehnite": [
+  "Ca2Al2Si3O10(OH)2",
+  "silicate",
+  {
+   "Ca": 60,
+   "Al": 8,
+   "SiO2": 100
+  },
+  [
+   100,
+   350
+  ],
+  "any"
+ ],
+ "stilbite": [
+  "NaCa4Si27Al9O72·28H2O",
+  "silicate",
+  {
+   "Ca": 60,
+   "Al": 4,
+   "SiO2": 250
+  },
+  [
+   40,
+   150
+  ],
+  "any"
+ ],
+ "heulandite": [
+  "(Ca,Na)Al2Si7O18·6H2O",
+  "silicate",
+  {
+   "Ca": 60,
+   "Al": 4,
+   "SiO2": 400
+  },
+  [
+   95,
+   210
+  ],
+  "any"
+ ],
+ "scolecite": [
+  "CaAl2Si3O10·3H2O",
+  "silicate",
+  {
+   "Ca": 60,
+   "Al": 4,
+   "SiO2": 150
+  },
+  [
+   40,
+   150
+  ],
+  "any"
+ ],
+ "mesolite": [
+  "Na2Ca2Al6Si9O30·8H2O",
+  "silicate",
+  {
+   "Ca": 60,
+   "Na": 40,
+   "Al": 4,
+   "SiO2": 150
+  },
+  [
+   40,
+   140
+  ],
+  "any"
+ ],
+ "thomsonite": [
+  "NaCa2Al5Si5O20·6H2O",
+  "silicate",
+  {
+   "Ca": 60,
+   "Na": 20,
+   "Al": 4,
+   "SiO2": 120
+  },
+  [
+   40,
+   150
+  ],
+  "any"
+ ],
+ "chabazite": [
+  "CaAl2Si4O12·6H2O",
+  "silicate",
+  {
+   "Ca": 60,
+   "Al": 4,
+   "SiO2": 200
+  },
+  [
+   40,
+   150
+  ],
+  "any"
+ ],
+ "epidote": [
+  "Ca2(Al,Fe3+)3(SiO4)(Si2O7)O(OH)",
+  "silicate",
+  {
+   "Ca": 80,
+   "Al": 4,
+   "Fe": 5,
+   "SiO2": 100
+  },
+  [
+   200,
+   450
+  ],
+  "oxidizing"
+ ],
+ "titanite": [
+  "CaTiSiO5",
+  "silicate",
+  {
+   "Ca": 40,
+   "Ti": 0.5,
+   "SiO2": 80
+  },
+  [
+   150,
+   700
+  ],
+  "any"
+ ],
+ "chrysotile": [
+  "Mg3Si2O5(OH)4",
+  "silicate",
+  {
+   "Mg": 100,
+   "SiO2": 50
+  },
+  [
+   50,
+   500
+  ],
+  "any"
+ ],
+ "brucite": [
+  "Mg(OH)2",
+  "oxide",
+  {
+   "Mg": 100
+  },
+  [
+   30,
+   450
+  ],
+  "any"
+ ],
+ "awaruite": [
+  "Ni2Fe to Ni3Fe",
+  "native",
+  {
+   "Ni": 50,
+   "Fe": 20
+  },
+  [
+   50,
+   500
+  ],
+  "reducing"
+ ],
+ "tremolite": [
+  "Ca2Mg5Si8O22(OH)2",
+  "amphibole",
+  {
+   "Ca": 60,
+   "Mg": 50,
+   "SiO2": 250
+  },
+  [
+   200,
+   700
+  ],
+  "any"
+ ],
+ "actinolite": [
+  "Ca2(Mg,Fe)5Si8O22(OH)2",
+  "amphibole",
+  {
+   "Ca": 60,
+   "Mg": 30,
+   "Fe": 30,
+   "SiO2": 250
+  },
+  [
+   200,
+   700
+  ],
+  "any"
+ ],
+ "anthophyllite": [
+  "(Mg,Fe)7Si8O22(OH)2",
+  "amphibole",
+  {
+   "Mg": 80,
+   "Fe": 30,
+   "SiO2": 250
+  },
+  [
+   250,
+   650
+  ],
+  "any"
+ ],
+ "amosite": [
+  "~(Fe,Mg)7Si8O22(OH)2",
+  "amphibole",
+  {
+   "Fe": 100,
+   "SiO2": 250
+  },
+  [
+   200,
+   500
+  ],
+  "any"
+ ],
+ "crocidolite": [
+  "Na2Fe2+3Fe3+2Si8O22(OH)2",
+  "amphibole",
+  {
+   "Na": 30,
+   "Fe": 100,
+   "SiO2": 200
+  },
+  [
+   150,
+   450
+  ],
+  "any"
+ ],
+ "tigers_eye": [
+  "SiO2-rich quartz-crocidolite chatoyant aggregate (origin model disputed)",
+  "silicate",
+  {
+   "SiO2": 200,
+   "Fe": 30
+  },
+  [
+   5,
+   450
+  ],
+  "model-dependent: reduced/modest-O2 synchronous growth or oxidizing surface overprint"
+ ]
+}

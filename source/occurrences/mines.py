@@ -1,0 +1,194 @@
+"""Offline mine overlay. From this directory run python mines.py then node build.cjs."""
+from collections import Counter, defaultdict
+from pathlib import Path
+import csv, gzip, hashlib, io, json, sqlite3, struct, zipfile
+import sys
+sys.path.insert(0,'../deps')
+import pyogrio, shapely as sh
+import regional
+
+out=Path('../..')
+wu='open_database_mine_production.zip'
+doi='https://doi.org/10.5281/zenodo.7369478'
+mrds='https://mrdata.usgs.gov/mrds/'
+sha=lambda name:hashlib.sha256(Path(name).read_bytes()).hexdigest()
+assert sha('mrds.zip')=='31be4baaa86b082787bc74989146183db21badf7157db39b3f0a6fe0b38a5477'
+assert hashlib.md5(Path(wu).read_bytes()).hexdigest()=='b1a6e97a264b7ef02527ff1985450254'
+reasons=Counter()
+places=defaultdict(Counter)
+rows,details,coords=[],{},[]
+country_alias={'United States of America':'United States','Russian Federation':'Russia',
+    'DR Congo':'Congo (Kinshasa)','Fiji Islands':'Fiji','Bahamas, the':'Bahamas, The',
+    "Cote d'Ivoire":"Cote D'Ivoire"}
+def read(z,f):
+    return csv.DictReader(io.TextIOWrapper(z.open(f),encoding='utf-8-sig',newline=''))
+
+# A generous angular buffer catches swapped signs and remote mismatches without
+# pretending to validate historical boundaries or exact portal locations.
+countries='../countries.zip'
+meta,_,raw,attrs=pyogrio.raw.read('/vsizip/'+Path(countries).resolve().as_posix(),columns=['ADMIN','SOVEREIGNT'])
+geo=dict(zip(meta['fields'],attrs))
+labels=geo['ADMIN']
+regions=dict(zip(labels,sh.from_wkb(raw)))
+names={'United States':['United States of America','Puerto Rico','United States Virgin Islands','Guam','American Samoa','Northern Mariana Islands'],
+    'Russia, Kazakhstan':['Russia','Kazakhstan'],'Korea, North':['North Korea'],'Korea, South':['South Korea'],
+    'Congo (Kinshasa)':['Democratic Republic of the Congo'],'Congo (Brazzaville)':['Republic of the Congo'],
+    'Macedonia':['North Macedonia'],'Czech Republic':['Czechia'],'Tanzania':['United Republic of Tanzania'],
+    'Serbia':['Republic of Serbia'], "Cote D\'Ivoire":['Ivory Coast'],'Swaziland':['eSwatini'],
+    'Burma':['Myanmar'],'Bahamas, The':['The Bahamas'],'Somalia':['Somalia','Somaliland']}
+checks={}
+held=[]
+def plausible(country,pts):
+    if not country:return True
+    if country not in checks:
+        allowed=set(names.get(country,[country]))
+        allowed.update(label for label,s in zip(labels,geo['SOVEREIGNT']) if s==country)
+        polygons=[sh.buffer(sh.simplify(regions[label],0.01),0.5) for label in sorted(allowed)]
+        for poly in polygons:sh.prepare(poly)
+        checks[country]=polygons
+    return all(any(sh.intersects_xy(poly,x,y) for poly in checks[country]) for x,y in pts)
+
+def points(blob):
+    # Frozen GeoPackage schema, EPSG:4326 little endian MultiPoint, XY envelope when nonempty.
+    assert blob[:3]==b'GP\x00' and struct.unpack_from('<i',blob,4)[0]==4326
+    offset=8 if blob[3]==17 else 40
+    assert blob[3] in (3,17) and blob[offset:offset+5]==b'\x01\x04\x00\x00\x00'
+    n=struct.unpack_from('<I',blob,offset+5)[0]
+    assert len(blob)==offset+9+n*21
+    pts=[]
+    for i in range(n):
+        j=offset+9+21*i
+        assert blob[j:j+5]==b'\x01\x01\x00\x00\x00'
+        pts.append(struct.unpack_from('<dd',blob,j+5))
+    return pts
+
+with zipfile.ZipFile(wu) as z:
+    def table(k):return list(read(z,'data/'+k+'.csv'))
+    db=sqlite3.connect(':memory:')
+    db.deserialize(z.read('data/facilities.gpkg'))
+    db.row_factory=sqlite3.Row
+    fac=list(db.execute("select * from facilities order by facility_id"))
+    db.close()
+    materials={r['material_id']:r['material_name'] for r in table('material_ids')}
+    refs={r['source_id']:[r['sources'],r['source_urls']] for r in table('source_ids')}
+    mineral={r['id']:r for r in table('minerals')}
+    annual=defaultdict(list)
+    for src in ['coal','minerals','commodities']:
+        for r in table(src):
+            typ=r.get('type','Commodity')
+            if typ not in ('Coal mined','Ore mined','NM mineral','Commodity'):continue
+            if float(r['value_tonnes'] or 0)<=0:continue
+            stream=''
+            if r.get('id_minerals'):
+                related=mineral[r['id_minerals']]
+                assert all(related[k]==r[k] for k in ('facility_id','year','material'))
+                stream=related['type']
+            assert r['source_id'] in refs
+            annual[r['facility_id']].append([int(r['year']),typ,materials.get(r['material'],''),materials.get(r.get('commodity'),''),r['value_tonnes'],r['source_id'],r['id'],r['reporting_period'],r['comment'],stream,r.get('id_minerals','')])
+
+fields='source id name country_as_published area longitude latitude mapped_points status_or_evidence method_or_equipment primary_commodity secondary_or_facility_products tertiary_nonrecoverable ore gangue first_production last_production source_url reference_or_source_id'.split()
+with (out/'Vugg-mines.csv').open('w',encoding='utf-8-sig',newline='') as f, (out/'Vugg-mine-production.csv').open('w',encoding='utf-8-sig',newline='') as pf:
+    w=csv.writer(f);w.writerow(fields+['regional_listed_commodities','significant','associated','alteration'])
+    prod=csv.writer(pf)
+    prod.writerow('facility_id name year stream material commodity tonnes source_id table row_id reporting_period comment related_stream minerals_id reference source_urls'.split())
+    def add(src,code,name,country,area,pts,status,method,primary,secondary,tertiary,ore,gangue,start,end,url,ref,local=None):
+        x,y=pts[0]
+        alias=country_alias.get(country,country)
+        if not plausible(alias,pts):
+            held.append([src,code,name,country,json.dumps(pts),url,'Country check over 0.5 degrees'])
+            reasons[(src if local else 'MRDS' if src=='USGS MRDS' else 'WU')+' country check']+=1
+            details.pop(code,None)
+            return False
+        region=places[alias]
+        region[src if local else status]+=1
+        if local and local.get('history'):region['BC annual']+=1
+        region['positions']+=len(pts)
+        if not (primary or secondary):region['unlisted']+=1
+        for a,b in pts:
+            assert -180<=a<=180 and -90<=b<=90 and (a or b)
+        if len(pts)>1:coords.extend([len(rows),a,b] for a,b in pts[1:])
+        rows.append([x,y,name,alias,primary,secondary,status,code,method,area,ore,gangue,start,end,tertiary])
+        extra=['','','','']
+        if local:
+            if src not in ('NODD','ON','QLD','PE','TAS','WLS'):extra[0],primary=primary,''
+            for j,role in enumerate(('Significant','Associated','Alteration'),1):
+                extra[j]=', '.join(s for field,s,pos in local.get('fields',[]) if field==role)
+        w.writerow([src,code,name,country,area,x,y,len(pts),status,method,primary,secondary,tertiary,ore,gangue,start,end,url,ref,*extra])
+        return True
+    for a in fac:
+        key=a['facility_id']
+        if not key.endswith('.00') or 'Mine' not in a['facility_type'].split(', '):continue
+        pts=points(a['geom'])
+        if not annual[key]:
+            reasons['WU no selected positive stream']+=1
+            continue
+        if not pts:
+            reasons['WU no position']+=1
+            continue
+        history=sorted(annual[key],key=lambda v:(-v[0],v[1]=='Commodity',v[2],v[3]))
+        status='Mined tonnes' if any(v[1] in ('Coal mined','Ore mined') for v in history) else 'Other annual data'
+        assert a['source_id'] in refs
+        details[key]=dict(history=history,points=pts,source=a['source_id'],kind=a['facility_type'],
+                          aliases=a['facility_other_names'],note=a['comment'],country=a['country'])
+        if not add('Jasansky et al.',key,a['facility_name'],a['country'],'',pts,status,a['facility_equipment'] or '',
+            a['primary_commodity'] or '',a['commodities_products'] or '','','','',a['production_start'] or '',
+            a['production_end'] or '',doi,a['source_id']):continue
+        for v in history:
+            src={'Coal mined':'coal','Commodity':'commodities'}.get(v[1],'minerals')
+            prod.writerow([key,a['facility_name'],*v[:6],src+'.csv',*v[6:],*refs[v[5]]])
+    accepted={}
+    for code,local in regional.generate().items():
+        minerals=', '.join(s for field,s,pos in local.get('fields',[]) if field=='Ore')
+        if add(local['source'],code,local['name'],local['country'],local['area'],[(local['lon'],local['lat'])],
+               local['status'],local['method'],local['primary'],local['secondary'],'',minerals,
+               ', '.join(s for field,s,pos in local.get('fields',[]) if field=='Gangue'),'','',
+               local['url'],local['locator'],local):accepted[code]=local
+    regional.finish(accepted)
+    with zipfile.ZipFile('mrds.zip') as z:
+        for r in read(z,'mrds.csv'):
+            if r['dev_stat'] not in ('Producer','Past Producer'):continue
+            if r['oper_type'] in ('Processing Plant','Well','Geothermal'):
+                reasons['MRDS plant, well or geothermal']+=1
+                continue
+            if r['prod_size']=='N':
+                reasons['MRDS production conflict']+=1
+                continue
+            if not r['latitude'] or not r['longitude']:
+                reasons['MRDS missing position']+=1
+                continue
+            assert r['url']==mrds+'show-mrds.php?dep_id='+r['dep_id']
+            add('USGS MRDS',r['dep_id'],r['site_name'],r['country'],', '.join(filter(None,[r['county'],r['state']])),
+                [(float(r['longitude']),float(r['latitude']))],r['dev_stat'],r['oper_type'],r['commod1'],r['commod2'],r['commod3'],
+                r['ore'],r['gangue'],r['yfp_ba']+r['yr_fst_prd'] if r['yr_fst_prd'] else '',
+                r['ylp_ba']+r['yr_lst_prd'] if r['yr_lst_prd'] else '',r['url'],r['ref'])
+assert len(rows)==len(set(r[7] for r in rows))
+assert all((r[7] in details)==(i<len(details)) for i,r in enumerate(rows))
+counts=sum(places.values(),Counter())
+assert len(rows)-len(details)-len(accepted)+sum(v for k,v in reasons.items() if k.startswith('MRDS'))==171702
+assert len(details)+sum(v for k,v in reasons.items() if k.startswith('WU'))==1171
+assert counts['positions']==len(rows)+len(coords)
+assert any(r[2]=='Escondida' and r[3]=='Chile' and 'Copper' in r[5] for r in rows)
+assert any(r[2]=='Tronoh Mine' and r[4]=='Tin' for r in rows)
+with (out/'Vugg-mine-coverage.csv').open('w',encoding='utf-8-sig',newline='') as f:
+    w=csv.writer(f)
+    w.writerow('region_label MRDS_producer_at_entry MRDS_past_producer WU_annual_mined_tonnes WU_other_annual mapped_positions no_commodity BC NODD WA BC_with_annual_subset ON QLD PE TAS WLS'.split())
+    for region,c in sorted(places.items()):
+        w.writerow([region or 'Unspecified',*[c[k] for k in ('Producer','Past Producer','Mined tonnes','Other annual data','positions','unlisted','BC','NODD','WA','BC annual','ON','QLD','PE','TAS','WLS')]])
+with (out/'Vugg-mine-review.csv').open('w',encoding='utf-8-sig',newline='') as f:
+    w=csv.writer(f)
+    w.writerow('source id name country points_lon_lat source_url reason'.split())
+    w.writerows(held)
+assert any(r[1]=='10400137' for r in held)
+sources={name:sha(name) for name in ('mrds.zip',wu,countries,'regional.json',*regional.links)}
+history=[v for d in details.values() for v in d['history']]
+used={v[5] for v in history}|{d['source'] for d in details.values()}
+manifest=dict(source_sha256=sources,urls=[mrds,doi],records=len(rows),sites_with_annual_data=len(details),
+              exclusions=reasons,counts=counts,annual_fields=Counter(v[1] for v in history),
+              US=places['United States'],unknown=places[''],annual_countries=len(set(d['country'] for d in details.values())),
+              years=[min(v[0] for v in history),max(v[0] for v in history)],annual_rows=len(history),
+              export_sha256={p.name:sha(p) for mask in ['Vugg-mine*.csv','Vugg-BC-production.csv','Vugg-regional-*.csv','Vugg-Peru-production.csv'] for p in out.glob(mask)})
+Path('mine-manifest.json').write_text(json.dumps(manifest,indent=2)+'\n',encoding='utf8')
+payload=dict(rows=rows,details=details,regional=accepted,extra=coords,references={k:refs[k] for k in sorted(used)})
+data=json.dumps(payload,ensure_ascii=False,separators=(',',':'),allow_nan=False).encode()
+Path('mines.gz').write_bytes(gzip.compress(data,compresslevel=5,mtime=0))
+print(json.dumps(manifest,indent=2),len(data),Path('mines.gz').stat().st_size)

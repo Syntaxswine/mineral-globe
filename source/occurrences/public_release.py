@@ -1,0 +1,77 @@
+"""Make the public globe from the verified local build. Exclude three bulk inventories."""
+from pathlib import Path
+import hashlib,json,gzip,subprocess,itertools
+from collections import Counter
+read=lambda f:json.loads(gzip.decompress(Path(f).read_bytes()))
+out=Path('release')
+out.mkdir(exist_ok=True)
+def store(f,data):
+    (out/f).write_bytes(gzip.compress(json.dumps(data,separators=(',',':'),ensure_ascii=False).encode(),compresslevel=6,mtime=0))
+def sha(f):return hashlib.sha256(Path(f).read_bytes()).hexdigest()
+
+skip={'BC','ON','NODD'}
+m=read('mines.gz')
+removed={k for k,v in m['regional'].items() if v['source'] in skip}
+assert len(removed)==4472
+m['regional']={k:v for k,v in m['regional'].items() if k not in removed}
+m['rows']=[r for r in m['rows'] if r[7] not in removed]
+assert all(m['rows'][p[0]][7] in m['details'] for p in m['extra'])
+assert not any(r[7].startswith(('BC-','ON-','NODD-')) for r in m['rows'])
+assert len(m['rows'])==214109
+store('mines.gz',m)
+base=json.loads(Path('catalog.json').read_bytes())['sites']
+n=read('network.gz')
+def project():
+    records=[];extra=[];terms=[];lookup={};growth={};leads={};roles=Counter();multi=Counter()
+    for i,mine,ids in n['records']:
+        row=base[i] if i<len(base) else n['extra'][i-len(base)]
+        source=row[4];e=n['growth'].get(str(i),[])
+        links=n['leads'].get(str(i),[])
+        tags=[n['terms'][k] for k in ids]
+        if source in skip:
+            if not e:continue
+            # Publish original research notes and reference positions only.
+            # Reconstruct terms solely from reviewed claims, omitting inventory roles.
+            keys=sorted({v[a]for v in e for a in ('a','b')})
+            tags=[[k,k.replace('_',' ').title(),'Growth review','',row[5]]for k in keys]
+            links=[v for v in links if v[0] in keys]
+            for v in links:v[3]='Check Table XII and the cited geology report. The inclusion sample has no resolved pulse.'
+            mine=0
+            row=[round(row[0],2),round(row[1],2),*row[2:7],'Approximate locality · interpreted growth evidence only']
+        j=i
+        if i>=len(base):
+            j=len(base)+len(extra)
+            extra.append(row)
+        if e:growth[j]=e
+        if links:leads[j]=links
+        outids=[]
+        for t in tags:
+            if tuple(t) not in lookup:
+                lookup[tuple(t)]=len(terms);terms.append(t)
+            outids.append(lookup[tuple(t)])
+        records.append([j,mine,outids])
+        roles[source]+=1
+        if len(tags)>1:multi[source]+=1
+    pairs=set();votes=0;strict=set()
+    for _,_,ids in records:
+        for a,b in itertools.combinations(ids,2):
+            pair=tuple(sorted([terms[a][0],terms[b][0]]))
+            pairs.add(pair);votes+=1
+            if not terms[a][3] and not terms[b][3]:strict.add(pair)
+    stats=dict(n['stats'],records=len(records),members=sum(len(r[2]) for r in records),
+        membership_records=roles,multi_by_source=multi,multi=sum(multi.values()),mine_multi=sum(1 for _,m,ids in records if m and len(ids)>1),
+        pairs=len(pairs),strict_pairs=len(strict),sources=len(roles),votes=votes,connected=len({x for p in pairs for x in p}),
+        study_sites=len(leads),study_links=sum(r[2]for v in leads.values()for r in v),
+        unique_study_rows=len({(src,loc) for v in leads.values() for _,src,_,_,allowed in v for loc in allowed}))
+    assert sum(len(v) for v in growth.values())==stats['growth']['claims']==116
+    assert all(row[4]!='NODD' for row in extra)
+    assert not any(mine and i>=len(base) and extra[i-len(base)][4] in skip for i,mine,ids in records)
+    return dict(terms=terms,records=records,extra=extra,growth=growth,leads=leads,checks=n['checks'],stats=stats)
+public=project()
+store('network.gz',public)
+subprocess.run(['node','build.cjs','--public'],check=True)
+manifest=dict(mine_records=len(m['rows']),positions=len(m['rows'])+len(m['extra']),non_US=65274,excluded_inventories=sorted(skip),
+    network=public['stats'],archive_sha256=sha('../../index.html'),
+    payload_sha256={k:sha((out if k in ('network.gz','mines.gz') else Path('.'))/k)for k in ['mines.gz','network.gz','catalog.gz','supplement.gz']})
+Path('../../provenance.json').write_text(json.dumps(manifest,indent=2)+'\n',encoding='utf8')
+print(manifest['mine_records'],manifest['network']['pairs'],manifest['archive_sha256'])

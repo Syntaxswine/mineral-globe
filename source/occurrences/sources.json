@@ -1,0 +1,3144 @@
+{
+  "MED": {
+    "title": "Mineral Evolution Database · Prabhu et al. research snapshot",
+    "url": "https://github.com/PrabhuLab/Mineral-Association-Analysis/tree/9ff7b3d6e3e589b1954e4b421e4b2eb7f3fefa49/data/Extraction_MED_co-occurrences",
+    "lookup": "Mindat ID · MED_minerals_at_loc · leaf localities",
+    "files": [
+      {
+        "file": "MED_export.csv",
+        "bytes": 87863563,
+        "sha256": "c890b7cd32200dd5213b9defaa4d7f33f0d8a61cb0705ed2f7545bee0e5e8e20"
+      },
+      {
+        "file": "tbl_locality.csv",
+        "bytes": 44564410,
+        "sha256": "1d8fda0522877face70c73f30fcafd93588065b92dc04112d243f529bf006d5d"
+      }
+    ]
+  },
+  "MRDS": {
+    "title": "USGS · Mineral Resources Data System",
+    "url": "https://mrdata.usgs.gov/mrds/",
+    "lookup": "mrds.csv · dep_id · ore or gangue",
+    "files": [
+      {
+        "file": "mrds.zip",
+        "bytes": 25791223,
+        "sha256": "31be4baaa86b082787bc74989146183db21badf7157db39b3f0a6fe0b38a5477"
+      }
+    ]
+  },
+  "VMS": {
+    "title": "Mosier et al. (2009) · global massive sulfides",
+    "url": "https://pubs.usgs.gov/of/2009/1034/",
+    "lookup": "VMS.tab · record from 1 · column 41",
+    "files": [
+      {
+        "file": "../vms.zip",
+        "bytes": 3959284,
+        "sha256": "06d2dfe91e895e70b91a1bdfa1a22c9c479ccd18cd1210a455fe1f120daa66d4"
+      },
+      {
+        "file": "../of2009-1034_data/VMS.tab",
+        "bytes": 2063893,
+        "sha256": "bf27f788e6b16407e287b9672b091186adcd69ed5d78d66cfe4e6897fb70114f"
+      }
+    ]
+  },
+  "pCu": {
+    "title": "USGS · global copper assessment · pCu",
+    "url": "https://pubs.usgs.gov/sir/2010/5090/z/",
+    "lookup": "pCu_deps_pros · GMRAP_ID · Minerals",
+    "files": [
+      {
+        "file": "../copper.zip",
+        "bytes": 69609908,
+        "sha256": "37c57c2d9b1ff6b07b65eaf6556ad514c85a4e35ac886dbe62a48c29d853af21"
+      }
+    ]
+  },
+  "sedCu": {
+    "title": "USGS · global copper assessment · sedCu",
+    "url": "https://pubs.usgs.gov/sir/2010/5090/z/",
+    "lookup": "sedCu_deps_pros · GMRAP_ID · Minerals",
+    "files": [
+      {
+        "file": "../copper.zip",
+        "bytes": 69609908,
+        "sha256": "37c57c2d9b1ff6b07b65eaf6556ad514c85a4e35ac886dbe62a48c29d853af21"
+      }
+    ]
+  },
+  "Case": {
+    "title": "Individual locality and specimen reports",
+    "url": "https://www.mindat.org/a/occurrences",
+    "lookup": "See cases.csv for each original report and coordinate ID",
+    "files": [
+      {
+        "file": "cases.csv",
+        "bytes": 1252,
+        "sha256": "cfd0de13601f3e0500aa6bfc0f3c6f693bb35789e5ff9b971e6c29cdd03fd924"
+      }
+    ]
+  },
+  "Huwniki": {
+    "title": "Bukowski et al. (2020) · Huwniki-1 halite, Poland",
+    "url": "https://doi.org/10.3390/min10121113",
+    "lookup": "Tables 2 and 3 · sample and figure point · CC BY 4.0 transcription",
+    "files": [
+      {
+        "file": "huwniki.csv",
+        "bytes": 322,
+        "sha256": "cac8174573981ef11fd1e0ad388012904d63809af9d97a71db978761b4a534cf"
+      }
+    ],
+    "place": "Huwniki-1",
+    "country": "Poland"
+  },
+  "ODP": {
+    "title": "Swart et al. (2002) · Great Australian Bight",
+    "url": "https://doi.pangaea.de/10.1594/PANGAEA.785973",
+    "lookup": "Table T3 · sample label and data row from 1 · carbonate percentages",
+    "files": [
+      {
+        "file": "hmc.tab",
+        "bytes": 231115,
+        "sha256": "05c2413ec700625ad9274ece009a86420d940aba11bee9677c00b8158c555744"
+      }
+    ]
+  },
+  "Vent": {
+    "title": "Diehl & Bach (2024) · MARHYS 4.0",
+    "url": "https://doi.pangaea.de/10.1594/PANGAEA.972999",
+    "lookup": "MARHYS_DB_4_0.xlsx · HF only · Excel row",
+    "files": [
+      {
+        "file": "marine.xlsx",
+        "bytes": 5314325,
+        "sha256": "1855355a392e7da16b0c7a35bf89cc41dce64a16bc3688bc0d951f4f87e45fd2"
+      },
+      {
+        "file": "marhys.tab",
+        "bytes": 6329,
+        "sha256": "8b773c9e20eabbefd2edbf7bd99aae13b44ed1f0064724bba3a5bb2c888e6866"
+      }
+    ]
+  },
+  "Spring": {
+    "title": "Waring via Tamburello et al. (2022) · spring areas",
+    "url": "https://doi.org/10.1038/s41467-022-34115-w",
+    "lookup": "Supplement 1 · Excel row · Tmax",
+    "files": [
+      {
+        "file": "../thermal/springs2.xls",
+        "bytes": 1805824,
+        "sha256": "360a50566ede38ac4f898b412caa2368ac636d3e20fee48b81835641e2444ce7"
+      }
+    ]
+  },
+  "Brine": {
+    "title": "USGS · produced waters v3",
+    "url": "https://doi.org/10.5066/P9DSRCZJ",
+    "lookup": "Shapefile · IDUSGS · version-specific",
+    "files": [
+      {
+        "file": "USGS_NPWGDv3_shape.zip",
+        "bytes": 24363368,
+        "sha256": "9b9556893cb2dd84414e2377b5dc0f4fc082634eee6dc00a15c45951ea79a97c"
+      },
+      {
+        "file": "USGS_NPWGDv3_data_dictionary.xlsx",
+        "bytes": 29653,
+        "sha256": "b2bf919c639047386ee874384048b58929b60968a17f2b5e0d387e5b1bab8959"
+      }
+    ]
+  },
+  "Geo": {
+    "title": "Harto (2013) · Argonne geothermal v2",
+    "url": "https://doi.org/10.15121/1149727",
+    "lookup": "All Data · Excel row · includes cold waters",
+    "files": [
+      {
+        "file": "argonne.xlsx",
+        "bytes": 17811855,
+        "sha256": "f136800408ef6c2b8d3a30e599c728a90bbcb142c8568a6c6067da2392d75f8a"
+      }
+    ]
+  },
+  "Pore": {
+    "title": "De Carlo (1992) · Exmouth Plateau pore waters",
+    "url": "https://doi.pangaea.de/10.1594/PANGAEA.759923",
+    "lookup": "Table 1 · sample label · event coordinates",
+    "files": [
+      {
+        "file": "pore.tab",
+        "bytes": 21448,
+        "sha256": "42052aab4c7d5d699164a2da3c092c4383321a0df7bdad14ec2d30b7dee5513c"
+      }
+    ]
+  },
+  "Well": {
+    "title": "USGS · Bemidji oil-spill research site",
+    "url": "https://doi.org/10.5066/P13XWSBM",
+    "lookup": "Unique_ID + date · pumped or bailed only · DO in mg/L only",
+    "files": [
+      {
+        "file": "BemidjiGroundwaterWellData.csv",
+        "bytes": 2379358,
+        "sha256": "a05ae206c632cff695dc4be8d8fc9e7d4a76a58011070f678097c91c4d1e651d"
+      },
+      {
+        "file": "BemidjiWellMetadata.csv",
+        "bytes": 10291,
+        "sha256": "920b0ee9c5eb55e1cd677946384561d24d7813589f06968b97bf6dacffce1970"
+      },
+      {
+        "file": "BemidjiConstituents.csv",
+        "bytes": 4916,
+        "sha256": "06cee7dda27b25beef6ef25c7bb858c3f529168d9f2a4ea1af6c694a017a08ba"
+      }
+    ]
+  },
+  "Mine": {
+    "title": "USGS · Upper Animas watershed, Colorado",
+    "url": "https://doi.org/10.5066/P9OOHY1Q",
+    "lookup": "Silverton CQ · site name, type, EPA ID and date · site-day",
+    "files": [
+      {
+        "file": "Silverton_CQ_data.csv",
+        "bytes": 1645337,
+        "sha256": "edeb8da18f5b8d6722cdf4968b209d82480847800a2308d053f3b1beedccf58a"
+      },
+      {
+        "file": "Silverton_CQ_sites.csv",
+        "bytes": 11292,
+        "sha256": "ddb87364434a41387e6d25956bff469d68962d8dbfe0260871e402e90c66e6aa"
+      },
+      {
+        "file": "param_dictionary.csv",
+        "bytes": 727,
+        "sha256": "3794312c922aaa6a8d6bf2886c8945e319e99a2f83e8184012b071985a194c67"
+      }
+    ]
+  },
+  "BL-T": {
+    "title": "USGS · Bear Lodge · microthermometry",
+    "url": "https://doi.org/10.5066/P1TTX78H",
+    "lookup": "CSV record including header as 1 · microthermometry",
+    "files": [
+      {
+        "file": "BearLodgeFLINC_microthermometry.csv",
+        "bytes": 484146,
+        "sha256": "3757218dc7a107c15c550505c7c88fb262fd41cb6194c3e29506249ce2db61e0"
+      },
+      {
+        "file": "BearLodgeFLINC_datadictionary.csv",
+        "bytes": 38500,
+        "sha256": "d6148dc26621b4cb7e9ebbce7977bee46c51e6f8826dddaf1573b2cac69b4128"
+      }
+    ],
+    "place": "Bear Lodge, Wyoming",
+    "country": "United States"
+  },
+  "BL-P": {
+    "title": "USGS · Bear Lodge · petrography",
+    "url": "https://doi.org/10.5066/P1TTX78H",
+    "lookup": "CSV record including header as 1 · petrography",
+    "files": [
+      {
+        "file": "BearLodgeFLINC_petrography.csv",
+        "bytes": 26160,
+        "sha256": "77f7393656c2aedc99fc70e34a3bd2e703e6c943db41147bfade53c5a55a7243"
+      },
+      {
+        "file": "BearLodgeFLINC_datadictionary.csv",
+        "bytes": 38500,
+        "sha256": "d6148dc26621b4cb7e9ebbce7977bee46c51e6f8826dddaf1573b2cac69b4128"
+      }
+    ],
+    "place": "Bear Lodge, Wyoming",
+    "country": "United States"
+  },
+  "Brothers": {
+    "title": "Diehl, de Ronde & Bach (2020) · Brothers volcano",
+    "url": "https://doi.pangaea.de/10.1594/PANGAEA.920191",
+    "lookup": "Data row from 1 · sample, crystal, inclusion",
+    "files": [
+      {
+        "file": "920191.tab",
+        "bytes": 66961,
+        "sha256": "bd2f4d2cc377ba63655de35069accb6623b4c97e7e7b729ed978f037a4d4262f"
+      }
+    ],
+    "place": "Brothers volcano, Kermadec arc",
+    "country": "New Zealand"
+  },
+  "YGX-T": {
+    "title": "Xiao et al. (2021) · Yaogangxian · microthermometry",
+    "url": "https://doi.pangaea.de/10.1594/PANGAEA.925165",
+    "lookup": "Data row from 1 · sample label",
+    "files": [
+      {
+        "file": "925165.tab",
+        "bytes": 11919,
+        "sha256": "d408a19e29b99974258ab4be898f0638a3e63f200e373eb8e5d36e5b83ab4538"
+      }
+    ],
+    "place": "Yaogangxian",
+    "country": "China"
+  },
+  "YGX-I": {
+    "title": "Xiao et al. (2021) · Yaogangxian · quartz solution ions",
+    "url": "https://doi.pangaea.de/10.1594/PANGAEA.925158",
+    "lookup": "Data row from 1 · sample label",
+    "files": [
+      {
+        "file": "925158.tab",
+        "bytes": 5422,
+        "sha256": "4b69b7cefb667e2295875791b6de2f3ad714f0dcc775ff8d11fca1ebf168823f"
+      }
+    ],
+    "place": "Yaogangxian",
+    "country": "China"
+  },
+  "YGX-G": {
+    "title": "Xiao et al. (2021) · Yaogangxian · gas steps",
+    "url": "https://doi.pangaea.de/10.1594/PANGAEA.925163",
+    "lookup": "Data row from 1 · sample label",
+    "files": [
+      {
+        "file": "925163.tab",
+        "bytes": 58850,
+        "sha256": "2106fafbfb35e802a53298b488f9f14a4aabdf05f6f0c17cdc73e2422ded3f2a"
+      }
+    ],
+    "place": "Yaogangxian",
+    "country": "China"
+  },
+  "Vugg": {
+    "title": "Vugg Simulator · da1d0b9e0f",
+    "url": "https://github.com/SyntaxSwine/Vugg-Simulator/tree/da1d0b9e0f2845a2d16e503883e3e7144be84174/data",
+    "lookup": "minerals.json · scenarios.json5 · locality_chemistry.json · mindat-species-refs.json5",
+    "files": [
+      {
+        "file": "vugg.json",
+        "bytes": 23367,
+        "sha256": "7d624df31251339d3d04a5e151734551e68a95a5eea2c94f62f97d8ea12b34c7"
+      },
+      {
+        "file": "audit.json",
+        "bytes": 11047,
+        "sha256": "57a3bff3735bf6dcf1ce86ebe8e982f12ee8d96de0ab85c92fc8f8ac60a4bcca"
+      },
+      {
+        "file": "scenario-source.json",
+        "bytes": 518589,
+        "sha256": "e626b19691782f89e0c535ff1d5f1f8eac48fcb6104465d1b9b452296c203b63"
+      }
+    ]
+  },
+  "Earth": {
+    "title": "Natural Earth I",
+    "url": "https://www.naturalearthdata.com/downloads/50m-raster-data/50m-natural-earth-1/",
+    "lookup": "Recolored relief",
+    "files": [
+      {
+        "file": "../earth.jpg",
+        "bytes": 6733098,
+        "sha256": "93f785148856cd354d8a61bf57440a47ba24911a603607fb360fbcad28715320"
+      }
+    ]
+  },
+  "PB": {
+    "title": "Bird · PB2002 via fraxen",
+    "url": "https://github.com/fraxen/tectonicplates",
+    "lookup": "Reference boundaries",
+    "files": [
+      {
+        "file": "../lines.json",
+        "bytes": 129952,
+        "sha256": "2c29cf8aef207992eb014a20b277a4aac7e002b77cd30cdad62abd7393baeb71"
+      }
+    ]
+  },
+  "min6040130": {
+    "place": "Poona",
+    "country": "Australia",
+    "title": "Marshall et al. (2016) · Pressure–Temperature–Fluid Constraints for the Poona Emerald Deposits, Western Australia: Fluid Inclusion and Stable Isotope Studies",
+    "url": "https://doi.org/10.3390/min6040130",
+    "lookup": "Published XML · tr from 1 including header rows · CC BY 4.0",
+    "files": [
+      {
+        "file": "literature\\min6040130.xml",
+        "bytes": 210737,
+        "sha256": "f7849bbc8f87dc4d162f4573b9e07f5c3a684c223a0132d666bc77db6e1fd4ae"
+      }
+    ],
+    "download": "https://mdpi-res.com/d_attachment/minerals/minerals-06-00130/article_deploy/minerals-06-00130.xml"
+  },
+  "min13030341": {
+    "place": "Kamakanga",
+    "country": "Zambia",
+    "title": "Zhang et al. (2023) · Inclusions and Gemological Characteristics of Emeralds from Kamakanga, Zambia",
+    "url": "https://doi.org/10.3390/min13030341",
+    "lookup": "Published XML · tr from 1 including header rows · CC BY 4.0",
+    "files": [
+      {
+        "file": "literature\\min13030341.xml",
+        "bytes": 119134,
+        "sha256": "2ed34d1b82f032c9f0f6aba41a14eedcc4ebd2b36783b5d280b83f592f6f782f"
+      }
+    ],
+    "download": "https://mdpi-res.com/d_attachment/minerals/minerals-13-00341/article_deploy/minerals-13-00341.xml"
+  },
+  "geosciences11070298": {
+    "place": "Sopokomil, North Sumatra",
+    "country": "Indonesia",
+    "title": "Rivai et al. (2021) · Nature of Ore Fluid at the Sopokomil Zn-Pb Deposit, North Sumatra, Indonesia: Implications for Metal Transport and Sulfide Deposition",
+    "url": "https://doi.org/10.3390/geosciences11070298",
+    "lookup": "Published XML · tr from 1 including header rows · CC BY 4.0",
+    "files": [
+      {
+        "file": "literature\\geosciences11070298.xml",
+        "bytes": 233041,
+        "sha256": "ca14a642ccb77497e573ac62175b5b24e24908f7cbcd290f1628cfd56605cd15"
+      }
+    ],
+    "download": "https://mdpi-res.com/d_attachment/geosciences/geosciences-11-00298/article_deploy/geosciences-11-00298.xml"
+  },
+  "min13050600": {
+    "place": "Maoping",
+    "country": "China",
+    "title": "Wang et al. (2023) · Mixing in Two Types of Fluids Responsible for Some Carbonate-Hosted Pb–Zn Deposits, SW China: Insights from the Maoping Deposit",
+    "url": "https://doi.org/10.3390/min13050600",
+    "lookup": "Published XML · tr from 1 including header rows · CC BY 4.0",
+    "files": [
+      {
+        "file": "literature\\min13050600.xml",
+        "bytes": 236834,
+        "sha256": "6e15ac2b6bedcf559df69da10f6ccd0935d60a0d4fc489b3e1d7bce0cddbeed2"
+      }
+    ],
+    "download": "https://mdpi-res.com/d_attachment/minerals/minerals-13-00600/article_deploy/minerals-13-00600.xml"
+  },
+  "min14030312": {
+    "place": "Fuli",
+    "country": "China",
+    "title": "Liang et al. (2024) · Fluid Mixing, Organic Matter, and the Origin of Permian Carbonate-Hosted Pb-Zn Deposits in SW China: New Insights from the Fuli Deposit",
+    "url": "https://doi.org/10.3390/min14030312",
+    "lookup": "Published XML · tr from 1 including header rows · CC BY 4.0",
+    "files": [
+      {
+        "file": "literature\\min14030312.xml",
+        "bytes": 147005,
+        "sha256": "24fb8fd9f605eb9c13cd40e8f5e2c94f3850974ca164e251d63c545e4ba161f8"
+      }
+    ],
+    "download": "https://mdpi-res.com/d_attachment/minerals/minerals-14-00312/article_deploy/minerals-14-00312.xml"
+  },
+  "min13030365": {
+    "place": "Dakalasu No. 1, Altay",
+    "country": "China",
+    "title": "Zhou et al. (2023) · Characteristics and Geological Significance of CO2-Rich Fluid Inclusions in Dakalasu No. 1 Pegmatite Dyke, Altay",
+    "url": "https://doi.org/10.3390/min13030365",
+    "lookup": "Published XML · tr from 1 including header rows · CC BY 4.0",
+    "files": [
+      {
+        "file": "literature\\min13030365.xml",
+        "bytes": 176778,
+        "sha256": "231c08d750841899d741cc1e83aa39640e224203f14b84043185e1cc275e9e45"
+      }
+    ],
+    "download": "https://mdpi-res.com/d_attachment/minerals/minerals-13-00365/article_deploy/minerals-13-00365.xml"
+  },
+  "min12040450": {
+    "place": "Dakalasu No. 1, Altay",
+    "country": "China",
+    "title": "Suo et al. (2022) · Beryl Mineralogy and Fluid Inclusion Constraints on the Be Enrichment in the Dakalasu No.1 Pegmatite, Altai, NW China",
+    "url": "https://doi.org/10.3390/min12040450",
+    "lookup": "Published XML · tr from 1 including header rows · CC BY 4.0",
+    "files": [
+      {
+        "file": "literature\\min12040450.xml",
+        "bytes": 159586,
+        "sha256": "a5702d322975007251be189b50aa4f710febc12dcf04c354899c8da306ac5ae3"
+      }
+    ],
+    "download": "https://mdpi-res.com/d_attachment/minerals/minerals-12-00450/article_deploy/minerals-12-00450.xml"
+  },
+  "min15040423": {
+    "place": "Eastern Alps",
+    "country": "Austria",
+    "title": "Krenn et al. (2025) · Fluid and Solid Inclusions from Accessory Host Minerals of Permian Pegmatites of the Eastern Alps (Austria)—Tracing Permian Fluid, Its Entrapment Process and Its Role During Crustal Anatexis",
+    "url": "https://doi.org/10.3390/min15040423",
+    "lookup": "Published XML · tr from 1 including header rows · CC BY 4.0",
+    "files": [
+      {
+        "file": "literature\\min15040423.xml",
+        "bytes": 289455,
+        "sha256": "01c15ac54a27fe10642dd486ebbb4a2df2949a2abf3773d34b09862abe9ff495"
+      }
+    ],
+    "download": "https://mdpi-res.com/d_attachment/minerals/minerals-15-00423/article_deploy/minerals-15-00423.xml"
+  },
+  "min11060638": {
+    "place": "Koralpe",
+    "country": "Austria",
+    "title": "Krenn et al. (2021) · Fluid and Solid Inclusions in Host Minerals of Permian Pegmatites from Koralpe (Austria): Deciphering the Permian Fluid Evolution during Pegmatite Formation",
+    "url": "https://doi.org/10.3390/min11060638",
+    "lookup": "Published XML · tr from 1 including header rows · CC BY 4.0",
+    "files": [
+      {
+        "file": "literature\\min11060638.xml",
+        "bytes": 155023,
+        "sha256": "0b8be6f2ca4257b38f550fe09819677c8c4b700ec80d830a045a5bc88aa1130a"
+      }
+    ],
+    "download": "https://mdpi-res.com/d_attachment/minerals/minerals-11-00638/article_deploy/minerals-11-00638.xml"
+  },
+  "min14010086": {
+    "place": "Krupka",
+    "country": "Czechia",
+    "title": "Krejčí Kotlánová et al. (2024) · Fluid Evolution of Greisens from Krupka Sn-W Ore District, Bohemian Massif (Czech Republic)",
+    "url": "https://doi.org/10.3390/min14010086",
+    "lookup": "Published XML · tr from 1 including header rows · CC BY 4.0",
+    "files": [
+      {
+        "file": "literature\\min14010086.xml",
+        "bytes": 268019,
+        "sha256": "808e52b6f348aea4f2f0158863e26de014cc712d6fc594638844184df80391d7"
+      }
+    ],
+    "download": "https://mdpi-res.com/d_attachment/minerals/minerals-14-00086/article_deploy/minerals-14-00086.xml"
+  },
+  "min15090978": {
+    "place": "Chongqing",
+    "country": "China",
+    "title": "Jiang et al. (2025) · Formation Conditions of Early Cambrian Witherite (BaCO3) Deposit in Chongqing: Implications for Differential Oceanic Changes",
+    "url": "https://doi.org/10.3390/min15090978",
+    "lookup": "Published XML · tr from 1 including header rows · CC BY 4.0",
+    "files": [
+      {
+        "file": "literature\\min15090978.xml",
+        "bytes": 183617,
+        "sha256": "6d10cc0409d4fd162c800227d6aa4bd90c369a88350e805ac7e1fc91a2fa59f0"
+      }
+    ],
+    "download": "https://mdpi-res.com/d_attachment/minerals/minerals-15-00978/article_deploy/minerals-15-00978.xml"
+  },
+  "min13020279": {
+    "place": "Xishan anticline",
+    "country": "China",
+    "title": "Gao et al. (2023) · Geological and Geochemical Constraints on the Origin of the Sr Mineralization in Huayingshan Ore District, Chongqing, South China",
+    "url": "https://doi.org/10.3390/min13020279",
+    "lookup": "Published XML · tr from 1 including header rows · CC BY 4.0",
+    "files": [
+      {
+        "file": "literature\\min13020279.xml",
+        "bytes": 267768,
+        "sha256": "0e94252bf5dc5a597af8e1b6e34f11531e516ab511a184c3705f0c8b2b0cb2f7"
+      }
+    ],
+    "download": "https://mdpi-res.com/d_attachment/minerals/minerals-13-00279/article_deploy/minerals-13-00279.xml"
+  },
+  "min16070703": {
+    "place": "Litun",
+    "country": "China",
+    "title": "Zhang et al. (2026) · Geology, Fluid Inclusion and Stable Isotope Characteristics of the Litun Skarn Iron Deposit in the North China Craton, Eastern China",
+    "url": "https://doi.org/10.3390/min16070703",
+    "lookup": "Published XML · tr from 1 including header rows · CC BY 4.0",
+    "files": [
+      {
+        "file": "literature\\min16070703.xml",
+        "bytes": 135982,
+        "sha256": "d73709c4f8c41ca72675d09532ae2e7b8b9e1227033fb76411b5e23ef0c64c6b"
+      }
+    ],
+    "download": "https://mdpi-res.com/d_attachment/minerals/minerals-16-00703/article_deploy/minerals-16-00703.xml"
+  },
+  "min16050488": {
+    "place": "Shizhushan, Jiangxi",
+    "country": "China",
+    "title": "Huo et al. (2026) · Characteristics of Fluid Inclusions in the Super-Large Wollastonite Deposit in Shizhushan, Western Jiangxi Province",
+    "url": "https://doi.org/10.3390/min16050488",
+    "lookup": "Published XML · tr from 1 including header rows · CC BY 4.0",
+    "files": [
+      {
+        "file": "literature\\min16050488.xml",
+        "bytes": 150538,
+        "sha256": "6823ae3d4395e3c9ada4304bcdac37d47c7c580f86e32921ea33751d850a331c"
+      }
+    ],
+    "download": "https://mdpi-res.com/d_attachment/minerals/minerals-16-00488/article_deploy/minerals-16-00488.xml"
+  },
+  "min13070939": {
+    "place": "Huaaobaote",
+    "country": "China",
+    "title": "Li et al. (2023) · Age, Fluid Inclusion, and H–O–S–Pb Isotope Geochemistry of the Superlarge Huaaobaote Ag–Pb–Zn Deposit in the Southern Great Xing’an Range, NE China",
+    "url": "https://doi.org/10.3390/min13070939",
+    "lookup": "Published XML · tr from 1 including header rows · CC BY 4.0",
+    "files": [
+      {
+        "file": "literature\\min13070939.xml",
+        "bytes": 338297,
+        "sha256": "6bfd1ff70c8e0e669f21f58a4b85f0aa93ceed893e4b40d505fc136c4742ee65"
+      }
+    ],
+    "download": "https://mdpi-res.com/d_attachment/minerals/minerals-13-00939/article_deploy/minerals-13-00939.xml"
+  },
+  "min12091157": {
+    "place": "Bachu, Tarim Basin",
+    "country": "China",
+    "title": "Chen et al. (2022) · Genesis of Cambrian Dolomites in the Bachu Area, Tarim Basin, NW China: Constraints from Petrology, Geochemistry, and Fluid Inclusions",
+    "url": "https://doi.org/10.3390/min12091157",
+    "lookup": "Published XML · tr from 1 including header rows · CC BY 4.0",
+    "files": [
+      {
+        "file": "literature\\min12091157.xml",
+        "bytes": 263155,
+        "sha256": "e979a6ce64b5d1918511c64b6ac6f5b11e663c96c6721f5c8e4ee78b6559d271"
+      }
+    ],
+    "download": "https://mdpi-res.com/d_attachment/minerals/minerals-12-01157/article_deploy/minerals-12-01157.xml"
+  },
+  "min9110713": {
+    "place": "Shangfang",
+    "country": "China",
+    "title": "Zhu et al. (2019) · Origin of the Shangfang Tungsten Deposit in the Fujian Province of Southeast China: Evidence from Scheelite Sm–Nd Geochronology, H–O Isotopes and Fluid Inclusions Studies",
+    "url": "https://doi.org/10.3390/min9110713",
+    "lookup": "Published XML · tr from 1 including header rows · CC BY 4.0",
+    "files": [
+      {
+        "file": "literature\\min9110713.xml",
+        "bytes": 154589,
+        "sha256": "73c9f5436d8770e0e71d99cea7f60148fe57e29b3959af063c90602a555a1a3e"
+      }
+    ],
+    "download": "https://mdpi-res.com/d_attachment/minerals/minerals-09-00713/article_deploy/minerals-09-00713.xml"
+  },
+  "min11050500": {
+    "place": "B and Ba wells",
+    "country": "Poland",
+    "title": "Jarmołowicz-Szulc et al. (2021) · Application of Fluid Inclusions to Petroleum Basin Recognition—A Case Study from Poland",
+    "url": "https://doi.org/10.3390/min11050500",
+    "lookup": "Published XML · tr from 1 including header rows · CC BY 4.0",
+    "files": [
+      {
+        "file": "literature\\min11050500.xml",
+        "bytes": 130130,
+        "sha256": "db1895122842eddf2f53d8948e8e9d6b99a28d3552324b56a699d250fad4519f"
+      }
+    ],
+    "download": "https://mdpi-res.com/d_attachment/minerals/minerals-11-00500/article_deploy/minerals-11-00500.xml"
+  },
+  "min13040458": {
+    "place": "Maniema, Kibara Belt",
+    "country": "DR Congo",
+    "title": "Makutu et al. (2023) · Magmatic-Hydrothermal Fluid Processes of the Sn-W Granites in the Maniema Province of the Kibara Belt (KIB), Democratic Republic of Congo",
+    "url": "https://doi.org/10.3390/min13040458",
+    "lookup": "Published XML · tr from 1 including header rows · CC BY 4.0",
+    "files": [
+      {
+        "file": "literature\\min13040458.xml",
+        "bytes": 632484,
+        "sha256": "4928b4bc813b6ef52e1a673f6e203b09850b9af780f8debad4f7488c8d154e06"
+      }
+    ],
+    "download": "https://mdpi-res.com/d_attachment/minerals/minerals-13-00458/article_deploy/minerals-13-00458.xml"
+  },
+  "min11090997": {
+    "place": "Igoudrane",
+    "country": "Morocco",
+    "title": "Diallo et al. (2021) · Mineralogy, Fluid Inclusion, and C-O-Sr Isotope Geochemistry to Unravel the Evolution of the Magmatic-Hydrothermal System at the Igoudrane Silver-Rich Deposit (Imiter District, Eastern Anti-Atlas, Morocco)",
+    "url": "https://doi.org/10.3390/min11090997",
+    "lookup": "Published XML · tr from 1 including header rows · CC BY 4.0",
+    "files": [
+      {
+        "file": "literature\\min11090997.xml",
+        "bytes": 411538,
+        "sha256": "c8674734c50e36c59a24c8714cdccd35aae487f39fc746a0180eac9dd8bbdc60"
+      }
+    ],
+    "download": "https://mdpi-res.com/d_attachment/minerals/minerals-11-00997/article_deploy/minerals-11-00997.xml"
+  },
+  "min9070429": {
+    "place": "Usseglio and SW Sardinia",
+    "country": "Italy",
+    "title": "Moroni et al. (2019) · Factors Controlling Hydrothermal Nickel and Cobalt Mineralization—Some Suggestions from Historical Ore Deposits in Italy",
+    "url": "https://doi.org/10.3390/min9070429",
+    "lookup": "Published XML · tr from 1 including header rows · CC BY 4.0",
+    "files": [
+      {
+        "file": "literature\\min9070429.xml",
+        "bytes": 295837,
+        "sha256": "63ce57cbb5e2ccf3adeb57e5361486f209acb799af8b0161b24930406ce34f8b"
+      }
+    ],
+    "download": "https://mdpi-res.com/d_attachment/minerals/minerals-09-00429/article_deploy/minerals-09-00429.xml"
+  },
+  "min14060610": {
+    "place": "Pohled quarry",
+    "country": "Czechia",
+    "title": "Dolníček et al. (2024) · Mineralogy and Origin of Vein Wolframite Mineralization from the Pohled Quarry, Havlíčkův Brod Ore District, Czech Republic: Interaction of Magmatic and Basinal Fluids",
+    "url": "https://doi.org/10.3390/min14060610",
+    "lookup": "Published XML · tr from 1 including header rows · CC BY 4.0",
+    "files": [
+      {
+        "file": "literature\\min14060610.xml",
+        "bytes": 362556,
+        "sha256": "294d28ea5b0af1d1c4617e4486045623ab9e2c3ae5b8d390e3469fd60d1e7d4d"
+      }
+    ],
+    "download": "https://mdpi-res.com/d_attachment/minerals/minerals-14-00610/article_deploy/minerals-14-00610.xml"
+  },
+  "min12121539": {
+    "place": "Bytíz",
+    "country": "Czechia",
+    "title": "Sejkora et al. (2022) · Mineralogical and Fluid Inclusion Evidence for Reworking of Au Mineralization by Ag-Sb-Base Metal-Rich Fluids from the Bytíz Deposit, Příbram Uranium and Base-Metal Ore District, Czech Republic",
+    "url": "https://doi.org/10.3390/min12121539",
+    "lookup": "Published XML · tr from 1 including header rows · CC BY 4.0",
+    "files": [
+      {
+        "file": "literature\\min12121539.xml",
+        "bytes": 255860,
+        "sha256": "e15d6fd779e92cdf8ecfd76d21a21fdae4fa2a7bfaa75f40ac1c5cbe5aae9aeb"
+      }
+    ],
+    "download": "https://mdpi-res.com/d_attachment/minerals/minerals-12-01539/article_deploy/minerals-12-01539.xml"
+  },
+  "geosciences8120444": {
+    "place": "Sasa",
+    "country": "North Macedonia",
+    "title": "Palinkaš et al. (2018) · The Role of Magmatic and Hydrothermal Fluids in the Formation of the Sasa Pb-Zn-Ag Skarn Deposit, Republic of Macedonia",
+    "url": "https://doi.org/10.3390/geosciences8120444",
+    "lookup": "Published XML · tr from 1 including header rows · CC BY 4.0",
+    "files": [
+      {
+        "file": "literature\\geosciences8120444.xml",
+        "bytes": 233245,
+        "sha256": "e6807909791e36c7bfa2f433ce6e92b6d311ae25cdf21fc51711923daf229c1d"
+      }
+    ],
+    "download": "https://mdpi-res.com/d_attachment/geosciences/geosciences-08-00444/article_deploy/geosciences-08-00444.xml"
+  },
+  "min13020171": {
+    "place": "Tuz Gölü",
+    "country": "Türkiye",
+    "title": "Galamay et al. (2023) · Geochemistry of Brine and Paleoclimate Reconstruction during Sedimentation of Messinian Salt in the Tuz Gölü Basin (Türkiye): Insights from the Study of Fluid Inclusions",
+    "url": "https://doi.org/10.3390/min13020171",
+    "lookup": "Published XML · tr from 1 including header rows · CC BY 4.0",
+    "files": [
+      {
+        "file": "literature\\min13020171.xml",
+        "bytes": 212433,
+        "sha256": "0ade6bd0bf4073645de496b857a155009688e96ee5972360da630fff18659ad3"
+      }
+    ],
+    "download": "https://mdpi-res.com/d_attachment/minerals/minerals-13-00171/article_deploy/minerals-13-00171.xml"
+  },
+  "min9040201": {
+    "place": "Koka",
+    "country": "Eritrea",
+    "title": "Zhao et al. (2019) · Genesis of the Koka Gold Deposit in Northwest Eritrea, NE Africa: Constraints from Fluid Inclusions and C–H–O–S Isotopes",
+    "url": "https://doi.org/10.3390/min9040201",
+    "lookup": "Published XML · tr from 1 including header rows · CC BY 4.0",
+    "files": [
+      {
+        "file": "literature\\min9040201.xml",
+        "bytes": 148400,
+        "sha256": "d5bd3055f1fc444c931d3c20b552fe8cb52ca9ba1104e34a728ce44794710a06"
+      }
+    ],
+    "download": "https://mdpi-res.com/d_attachment/minerals/minerals-09-00201/article_deploy/minerals-09-00201.xml"
+  },
+  "Rosia": {
+    "place": "Roșia Poieni",
+    "country": "Romania",
+    "title": "Kouzmanov, Pettke & Heinrich (2010) · Roșia Poieni IR and LA-ICP-MS",
+    "url": "https://doi.org/10.2113/gsecongeo.105.2.351",
+    "lookup": "Table 3 · ETH manuscript pp. 14–17 · analysis ID",
+    "files": [
+      {
+        "file": "literature/enargite.pdf",
+        "bytes": 4007162,
+        "sha256": "40e6f7088ba11bc754a5b8c501f1ec3086a5da2d982008ad99e644f57a097203"
+      }
+    ],
+    "download": "https://www.research-collection.ethz.ch/server/api/core/bitstreams/99718d9a-3f4d-43c5-baf8-ff12fc12e073/content"
+  },
+  "VN-Ruby": {
+    "place": "Luc Yen and Quy Chau districts",
+    "country": "Vietnam",
+    "title": "Pham Van Long et al. (2004) · Gem corundum deposits in Vietnam",
+    "url": "https://eprints.gla.ac.uk/931/1/Jo_Gemm_29%283%29_129-147.pdf#page=14",
+    "lookup": "Table II · p. 142 · sample label and A/B/C type",
+    "files": [
+      {
+        "file": "literature/ruby.pdf",
+        "bytes": 6362378,
+        "sha256": "49c241c752a7561479d1e41552d148a9a7951f63a1af9124e67e78feb01ed426"
+      },
+      {
+        "file": "ruby-data.csv",
+        "bytes": 847,
+        "sha256": "f51d70ba5667541640896a35f4622b21762dc2a5fa833357e66be1dea6c1d6fd"
+      }
+    ],
+    "download": ""
+  },
+  "Yin": {
+    "place": "Yinjiagou",
+    "country": "China",
+    "title": "Zhu et al. (2013) · Yinjiagou pyrite",
+    "url": "https://doi.org/10.1016/j.chemgeo.2013.05.004",
+    "lookup": "Table 1 · Py-1 and Py-2 · sample, type and qualifiers",
+    "files": [
+      {
+        "file": "ir-data.csv",
+        "bytes": 765,
+        "sha256": "4b0c1480a46b5d7d97a23f1c3f0b337db6149e6d06158aa62a4219a89e18697a"
+      }
+    ],
+    "download": "https://www.cas.cn/ky/kyjz/201310/W020131011408593549029.pdf"
+  },
+  "Brouzils": {
+    "place": "Brouzils, Vendée",
+    "country": "France",
+    "title": "Economic Geology (2000) · Brouzils stibnite",
+    "url": "https://doi.org/10.2113/gsecongeo.95.1.221",
+    "lookup": "Abstract · primary stibnite group",
+    "files": [
+      {
+        "file": "ir-data.csv",
+        "bytes": 765,
+        "sha256": "4b0c1480a46b5d7d97a23f1c3f0b337db6149e6d06158aa62a4219a89e18697a"
+      }
+    ],
+    "download": ""
+  },
+  "Mass": {
+    "place": "Massangana, Rondônia",
+    "country": "Brazil",
+    "title": "Hoyer, Souza & Debowski (2020) · Massangana aquamarine",
+    "url": "https://doi.org/10.1590/0370-44672019730053",
+    "lookup": "Table 2 and sections 5.1–5.2",
+    "files": [
+      {
+        "file": "literature/aqua.pdf",
+        "bytes": 10717883,
+        "sha256": "4a11db1daeeae700f12d2b71b82095e50bd55c3c9e54f26b2bdd291a70040a92"
+      },
+      {
+        "file": "international.py",
+        "bytes": 31047,
+        "sha256": "28494c420e36982a3aa24cb8b108326db78b4af31ea6c22f1e946b6233d54fff"
+      }
+    ],
+    "download": ""
+  },
+  "Weld": {
+    "place": "Weldborough, Main Creek, Tasmania",
+    "country": "Australia",
+    "title": "McGee · The characteristics and origin of the Weldborough sapphire",
+    "url": "https://www.mrt.tas.gov.au/mrtdoc/tasxplor/download/06_5272/OriginAndCharacteristics_WeldboroughSapphi.pdf#page=61",
+    "lookup": "Figure 13 and following text",
+    "files": [
+      {
+        "file": "international.py",
+        "bytes": 31047,
+        "sha256": "28494c420e36982a3aa24cb8b108326db78b4af31ea6c22f1e946b6233d54fff"
+      }
+    ],
+    "download": ""
+  },
+  "Carlin": {
+    "place": "Betze and Carlin, Nevada",
+    "country": "United States",
+    "title": "Groff et al. (2002) · Betze and Carlin microthermometry",
+    "url": "https://doi.org/10.2113/gsecongeo.97.6.1341",
+    "lookup": "Abstract · type 2 groups",
+    "files": [
+      {
+        "file": "international.py",
+        "bytes": 31047,
+        "sha256": "28494c420e36982a3aa24cb8b108326db78b4af31ea6c22f1e946b6233d54fff"
+      }
+    ],
+    "download": ""
+  },
+  "Idrija": {
+    "place": "Grübler orebody, Idrija",
+    "country": "Slovenia",
+    "title": "Palinkaš et al. (2004) · Idrija mercury deposit",
+    "url": "https://hero.epa.gov/reference/4164204/",
+    "lookup": "HERO 4164204 · abstract",
+    "files": [
+      {
+        "file": "international.py",
+        "bytes": 31047,
+        "sha256": "28494c420e36982a3aa24cb8b108326db78b4af31ea6c22f1e946b6233d54fff"
+      }
+    ],
+    "download": ""
+  },
+  "min12010024": {
+    "place": "Borralha",
+    "country": "Portugal",
+    "title": "Bobos et al. (2021) · Mineralogy, Fluid Inclusions, and Oxygen Isotope Geochemistry Signature of Wolframite to Scheelite and Fe,Mn Chlorite Veins from the W, (Cu,Mo) Ore Deposit of Borralha, Portugal",
+    "url": "https://doi.org/10.3390/min12010024",
+    "lookup": "Published XML · tr from 1 including header rows · CC BY 4.0",
+    "files": [
+      {
+        "file": "literature\\min12010024.xml",
+        "bytes": 280117,
+        "sha256": "1e268af2f1d2af16764b9e3669aa0459a8534175de57da65b032c6195605ff22"
+      }
+    ],
+    "download": "https://mdpi-res.com/d_attachment/minerals/minerals-12-00024/article_deploy/minerals-12-00024.xml"
+  },
+  "min14080739": {
+    "place": "Ardakan, Yazd",
+    "country": "Iran",
+    "title": "Ansari et al. (2024) · Fluid Inclusion, Rare Earth Element Geochemistry, and Isotopic (O and S) Characteristics of the Ardakan Barite Deposit, Yazd Province, Iran",
+    "url": "https://doi.org/10.3390/min14080739",
+    "lookup": "Published XML · tr from 1 including header rows · CC BY 4.0",
+    "files": [
+      {
+        "file": "literature\\min14080739.xml",
+        "bytes": 206015,
+        "sha256": "458270d00ed5f9411dd729f38264299c36f061074a306de06e83ae64fcd77ba6"
+      }
+    ],
+    "download": "https://mdpi-res.com/d_attachment/minerals/minerals-14-00739/article_deploy/minerals-14-00739.xml"
+  },
+  "min13121537": {
+    "place": "Azegour, Western High Atlas",
+    "country": "Morocco",
+    "title": "El Khalile et al. (2023) · Evolution of Ore-Forming Fluids at Azegour Mo-Cu-W Skarn Deposit, Western High Atlas, Morocco: Evidence from Mineral Chemistry and Fluid Inclusions",
+    "url": "https://doi.org/10.3390/min13121537",
+    "lookup": "Published XML · tr from 1 including header rows · CC BY 4.0",
+    "files": [
+      {
+        "file": "literature\\min13121537.xml",
+        "bytes": 268566,
+        "sha256": "b9de79f917f0d88aad7177f14f9d1d687e012ac8910d91092b57ee2a80bb22c7"
+      }
+    ],
+    "download": "https://mdpi-res.com/d_attachment/minerals/minerals-13-01537/article_deploy/minerals-13-01537.xml"
+  },
+  "min9110654": {
+    "place": "Tagu, Myeik",
+    "country": "Myanmar",
+    "title": "Htun et al. (2019) · Petrogenesis, Ore Mineralogy, and Fluid Inclusion Studies of the Tagu Sn–W Deposit, Myeik, Southern Myanmar",
+    "url": "https://doi.org/10.3390/min9110654",
+    "lookup": "Published XML · tr from 1 including header rows · CC BY 4.0",
+    "files": [
+      {
+        "file": "literature\\min9110654.xml",
+        "bytes": 169854,
+        "sha256": "85cb2f58de0b7676bea6af9190bb5c6c150eb312326b1aa302d637e47b3fab0b"
+      }
+    ],
+    "download": "https://mdpi-res.com/d_attachment/minerals/minerals-09-00654/article_deploy/minerals-09-00654.xml"
+  },
+  "min16080844": {
+    "place": "Central Aynak",
+    "country": "Afghanistan",
+    "title": "Waizy et al. (2026) · Genesis of the Giant Aynak Copper Deposit, Afghanistan: Constraints from Sulphide Geochemistry (ICP-MS) and Fluid Inclusions",
+    "url": "https://doi.org/10.3390/min16080844",
+    "lookup": "Published XML · tr from 1 including header rows · CC BY 4.0",
+    "files": [
+      {
+        "file": "literature\\min16080844.xml",
+        "bytes": 233343,
+        "sha256": "e581ea861966dce067869fd91264bb333f1e359a67487822020e5eabbba0b006"
+      }
+    ],
+    "download": "https://mdpi-res.com/d_attachment/minerals/minerals-16-00844/article_deploy/minerals-16-00844.xml"
+  },
+  "Capillitas": {
+    "place": "Mina Capillitas, Catamarca",
+    "country": "Argentina",
+    "title": "Putz, Paar & Topa (2009) · Mina Capillitas · Revista de la Asociación Geológica Argentina 64(3), 514–524",
+    "url": "https://revista.geologica.org.ar/raga/article/download/1242/1372/4877#page=8",
+    "lookup": "Genetic model, p. 521 · reports Putz (2005)",
+    "files": [
+      {
+        "file": "literature/capillitas.pdf",
+        "bytes": 620882,
+        "sha256": "baa2ef2e6771569a819a8e1fbb55de1879622f06bd555b5dc55f15fe85e346b4"
+      },
+      {
+        "file": "international.py",
+        "bytes": 31047,
+        "sha256": "28494c420e36982a3aa24cb8b108326db78b4af31ea6c22f1e946b6233d54fff"
+      }
+    ],
+    "download": ""
+  },
+  "geosciences15050158": {
+    "place": "Santos Basin, wells MS-06 and MS-09",
+    "country": "Brazil",
+    "title": "Schmidt et al. (2025) · Petrography and Fluid Inclusions for Petroleum System Analysis of Pre-Salt Reservoirs in the Santos Basin, Eastern Brazilian Margin",
+    "url": "https://doi.org/10.3390/geosciences15050158",
+    "lookup": "Table S2 · worksheet + Excel row · CC BY 4.0",
+    "files": [
+      {
+        "file": "literature\\geosciences15050158.xml",
+        "bytes": 207225,
+        "sha256": "d6d5d9fba91ac01f9918c2def4608e6425322be7ac4edd8968ba37d842296f86"
+      },
+      {
+        "file": "literature\\santos.zip",
+        "bytes": 23017801,
+        "sha256": "7f4e0c32b502f63b565ad94dcee0438b08e8e07208650d59a320aed1827c7d4c"
+      }
+    ],
+    "download": "https://mdpi-res.com/d_attachment/geosciences/geosciences-15-00158/article_deploy/geosciences-15-00158-s001.zip"
+  },
+  "min9060351": {
+    "place": "Deccan Volcanic Province, JAL series",
+    "country": "India",
+    "title": "Ottens et al. (2019) · Exceptional Multi Stage Mineralization of Secondary Minerals in Cavities of Flood Basalts from the Deccan Volcanic Province, India",
+    "url": "https://doi.org/10.3390/min9060351",
+    "lookup": "Published XML · tr from 1 including header rows · CC BY 4.0",
+    "files": [
+      {
+        "file": "literature\\min9060351.xml",
+        "bytes": 359350,
+        "sha256": "00dd9afa6ee38952606218c7f1cd8b6f5317d0c214931c812d9dab870054c13a"
+      }
+    ],
+    "download": "https://mdpi-res.com/d_attachment/minerals/minerals-09-00351/article_deploy/minerals-09-00351.xml"
+  },
+  "ODP954": {
+    "place": "Site 954, Gran Canaria apron",
+    "country": "Spain",
+    "title": "Lindblom & Gérard (1998) · ODP Scientific Results 157, chapter 26",
+    "url": "https://www-odp.tamu.edu/publications/157_SR/VOLUME/CHAP_26.PDF#page=5",
+    "lookup": "Table 4, p. 433 · host in Table 2, p. 431 and text p. 432",
+    "files": [
+      {
+        "file": "literature/canary.pdf",
+        "bytes": 17218053,
+        "sha256": "c7a30a585f53174ac872d0d7b1a44b2e2cfc4bf636c07746dff292065c55470f"
+      }
+    ],
+    "download": ""
+  },
+  "Yesares": {
+    "place": "Yesares Member, Sorbas Basin",
+    "country": "Spain",
+    "title": "Evans et al. (2015) · Messinian gypsum · Earth and Planetary Science Letters 430, 499–510",
+    "url": "https://doi.org/10.1016/j.epsl.2015.07.071",
+    "lookup": "Section 4.6 p. 504 · SI Table 5 cited in text",
+    "files": [
+      {
+        "file": "literature/yesares.pdf",
+        "bytes": 1961673,
+        "sha256": "e8287e264c46828e1b70ab7b673ccf92e7a6c18d0ce9a6c1cce2ccfcc062d511"
+      },
+      {
+        "file": "international.py",
+        "bytes": 31047,
+        "sha256": "28494c420e36982a3aa24cb8b108326db78b4af31ea6c22f1e946b6233d54fff"
+      }
+    ],
+    "download": "https://api.repository.cam.ac.uk/server/api/core/bitstreams/563c0f68-e980-494b-b41f-d70223e34b77/content"
+  },
+  "Rainbow": {
+    "place": "Rainbow hydrothermal field, Mid-Atlantic Ridge",
+    "country": "North Atlantic",
+    "title": "Bortnikov, Simonov & Bogdanov (2004) · Geology of Ore Deposits 46, 64–75",
+    "url": "https://repository.geologyscience.ru/server/api/core/bitstreams/663041cf-bc6e-48c9-9409-46b990afccef/content#page=7",
+    "lookup": "Rainbow field · pp. 68, 70 · aragonite in serpentinite veins",
+    "files": [
+      {
+        "file": "literature/mar.pdf",
+        "bytes": 242583,
+        "sha256": "a3e9eb1406dd7f94c8df27abc2c0bbf842895d40a0e358778da878c3f1315903"
+      },
+      {
+        "file": "international.py",
+        "bytes": 31047,
+        "sha256": "28494c420e36982a3aa24cb8b108326db78b4af31ea6c22f1e946b6233d54fff"
+      }
+    ],
+    "download": ""
+  },
+  "min13081057": {
+    "place": "Campotrera, Apennines",
+    "country": "Italy",
+    "title": "Marinoni et al. (2023) · Evaluation of the Gemological Properties of Datolites from the Campotrera Deposit in the Northern Apennines (Italy)",
+    "url": "https://doi.org/10.3390/min13081057",
+    "lookup": "Published XML · tr from 1 including header rows · CC BY 4.0",
+    "files": [
+      {
+        "file": "literature\\min13081057.xml",
+        "bytes": 136891,
+        "sha256": "ad949b95b222f0b6dd2f5c676e56abec1e2188ad2a6d1f4d8493284f7c8f6a54"
+      }
+    ],
+    "download": "https://mdpi-res.com/d_attachment/minerals/minerals-13-01057/article_deploy/minerals-13-01057.xml"
+  },
+  "KVG": {
+    "place": "Kirovograd–Novoukrainsk",
+    "country": "Ukraine",
+    "title": "Cinelu (2008) · Albite in the Ukrainian Shield",
+    "url": "https://docnum.univ-lorraine.fr/public/SCD_T_2008_0112_CINELU.pdf#page=86",
+    "lookup": "Chapter II §5.3 · Fig. II-17",
+    "files": [
+      {
+        "file": "international.py",
+        "bytes": 31047,
+        "sha256": "28494c420e36982a3aa24cb8b108326db78b4af31ea6c22f1e946b6233d54fff"
+      }
+    ],
+    "download": ""
+  },
+  "Susu": {
+    "place": "Susurluk, Balıkesir",
+    "country": "Türkiye",
+    "title": "Orhan, Mutlu & Hanilçi (2010) · Susurluk skarn",
+    "url": "https://dergi.mta.gov.tr/files/articles/207/eng/20150326165118_207_227e345f.pdf#page=5",
+    "lookup": "Homogenization temperatures and salinity · Table 1 and Fig. 5",
+    "files": [
+      {
+        "file": "international.py",
+        "bytes": 31047,
+        "sha256": "28494c420e36982a3aa24cb8b108326db78b4af31ea6c22f1e946b6233d54fff"
+      }
+    ],
+    "download": ""
+  },
+  "Ianapera": {
+    "place": "Ianapera",
+    "country": "Madagascar",
+    "title": "Salvi et al. (2017) · The Canadian Mineralogist 55, 619–650",
+    "url": "https://doi.org/10.3749/canmin.170017",
+    "lookup": "Table 5 · carbonic phase · spectrum and FI number. See synthesis of FIA-1 and FIA-2.",
+    "files": [
+      {
+        "file": "ianapera.csv",
+        "bytes": 900,
+        "sha256": "9e22f3a3584b301253eb6806335350640a45ad8b97f11eb7dd9edc344915e35a"
+      }
+    ],
+    "download": "https://www.researchgate.net/profile/Stefano-Salvi-3/publication/318714858_Fluid_Inclusion_and_Stable_Isotope_Constraints_On_the_Formation_of_the_Ianapera_Emerald_Deposit_Southern_Madagascar/links/5b9d2f8892851ca9ed0d569d/Fluid-Inclusion-and-Stable-Isotope-Constraints-On-the-Formation-of-the-Ianapera-Emerald-Deposit-Southern-Madagascar.pdf#page=16"
+  },
+  "min11090976": {
+    "place": "Katarzynin 2, Fore-Sudetic region",
+    "country": "Poland",
+    "title": "Kozłowska et al. (2021) · Formation of Diagenetic Minerals in the Carboniferous Rock Complex from the Fore-Sudetic Monocline (SW Poland): Fluid Inclusion, Isotopic and Raman Constraints",
+    "url": "https://doi.org/10.3390/min11090976",
+    "lookup": "Figs. 7 and 11 · Table 6 with text. Brine and methane distinguished.",
+    "files": [
+      {
+        "file": "literature\\min11090976.xml",
+        "bytes": 256230,
+        "sha256": "e02623617082c33fba8da3f4158d732a0882991a310bf41555c908b60d68087e"
+      }
+    ],
+    "download": "https://mdpi-res.com/d_attachment/minerals/minerals-11-00976/article_deploy/minerals-11-00976.xml"
+  },
+  "geosciences12010028": {
+    "place": "Itrongay",
+    "country": "Madagascar",
+    "title": "Popov et al. (2022) · Inclusions of Amorphous and Crystalline SiO2 in Minerals from Itrongay (Madagascar) and Other Evidence for the Natural Occurrence of Hydrosilicate Fluids",
+    "url": "https://doi.org/10.3390/geosciences12010028",
+    "lookup": "Fig. 7 · discussion of two K-feldspar inclusions",
+    "files": [
+      {
+        "file": "literature\\geosciences12010028.xml",
+        "bytes": 255326,
+        "sha256": "ec8569de780744950dbf936d8480c7fa2e3bb8053e52bec0a914b5b384719ada"
+      }
+    ],
+    "download": "https://mdpi-res.com/d_attachment/geosciences/geosciences-12-00028/article_deploy/geosciences-12-00028.xml"
+  },
+  "min8120593": {
+    "place": "Adamello Massif",
+    "country": "Italy",
+    "title": "Diella et al. (2018) · Gem-Quality Tourmaline from LCT Pegmatite in Adamello Massif, Central Southern Alps, Italy: An Investigation of Its Mineralogy, Crystallography and 3D Inclusions",
+    "url": "https://doi.org/10.3390/min8120593",
+    "lookup": "Gemological observations · fringed inclusions",
+    "files": [
+      {
+        "file": "literature\\min8120593.xml",
+        "bytes": 283872,
+        "sha256": "a87c840b152cbd07bd37ed51cec04c3324e8d98fd1a223dacdc0b7a08b1f9ec5"
+      }
+    ],
+    "download": "https://mdpi-res.com/d_attachment/minerals/minerals-08-00593/article_deploy/minerals-08-00593.xml"
+  },
+  "BlackForest": {
+    "place": "Schwarzwald",
+    "country": "Germany",
+    "title": "Scharrer, Reich, Markl, Fusswinkel & Walter (2020) · Schwarzwald fluid inclusions · Mendeley Data v1 · CC BY-NC 3.0",
+    "url": "https://doi.org/10.17632/3chygmtkmr.1",
+    "lookup": "ESM1 Flincs, ESM2 Sheet2 · Excel row · measured values, limits and absolute uncertainty blocks",
+    "files": [
+      {
+        "file": "literature\\schwarz.json",
+        "bytes": 2216,
+        "sha256": "4f7498c4333e5393e99a37b6538284ee13766d89ff6c9ce9ef82a7b345a8d81f"
+      },
+      {
+        "file": "literature\\schwarz.zip",
+        "bytes": 574496,
+        "sha256": "7a13fcace2e6b20f6d090e1592281b01db58d75e276fbec09d6c8c2ab4f00716"
+      }
+    ],
+    "download": "https://data.mendeley.com/public-api/zip/3chygmtkmr/download/1"
+  },
+  "Langxi": {
+    "place": "Langxi, Yangtze Block",
+    "country": "China",
+    "title": "Zou et al. (2020) · Langxi Ba-F · Mendeley Data v1",
+    "url": "https://doi.org/10.17632/9zw7dv9y2k.1",
+    "lookup": "Raw data-LA- FL.rar · The homogenisation temperature.xlsx and LA-ICP-MS Fl composition.xlsx",
+    "files": [
+      {
+        "file": "literature\\langxi.json",
+        "bytes": 726,
+        "sha256": "494a7ad99acf2d8bceab4a9dc9d9f1d71ee339185cf88a1912753fc4cfe56e5f"
+      },
+      {
+        "file": "literature\\langxi.zip",
+        "bytes": 81379,
+        "sha256": "120c842edf970c2ba059279b21db40a2ed5f810855e5e536a3a839eda2772703"
+      },
+      {
+        "file": "literature\\zou1.docx",
+        "bytes": 54787,
+        "sha256": "d5eed7943f6b5ab51be8d01b943409b81d7299ad3bcac0bd2eb0ab3921be2262"
+      }
+    ],
+    "download": "https://data.mendeley.com/public-api/zip/9zw7dv9y2k/download/1"
+  },
+  "geosciences12060236": {
+    "place": "Lened, Northwest Territories",
+    "country": "Canada",
+    "title": "Legros et al. (2022) · Formation of the Lened W-(Be) Skarn Deposit by Neutralization of a Magmatic Fluid—Evidence from H3BO3-Rich Fluids",
+    "url": "https://doi.org/10.3390/geosciences12060236",
+    "lookup": "Zenodo 6603922 · Tables S1 and S3 (Feuil1). Row 6 of S3 is the quartz matrix.",
+    "files": [
+      {
+        "file": "literature\\geosciences12060236.xml",
+        "bytes": 147324,
+        "sha256": "ef7abad6b99d0e898cc4cc3f68dd95abdb8a6a8653930436bd8ae387488dc735"
+      },
+      {
+        "file": "literature\\lened.json",
+        "bytes": 5275,
+        "sha256": "1092666a093ee96c0915e6255096712a8bed1c40db56fb4091769c2f68f1d7a5"
+      },
+      {
+        "file": "literature\\lened1.xlsx",
+        "bytes": 10283,
+        "sha256": "d1f80f6d9e72788d60ad233c8c381bdb9234f1dcb3be9a0901ce0e72ea037338"
+      },
+      {
+        "file": "literature\\lened3.xlsx",
+        "bytes": 20201,
+        "sha256": "3a138aa1d6653c22dc810e0998d51eb93a2a36ac2db248cc8fc02352e312ae8f"
+      }
+    ],
+    "download": "https://doi.org/10.5281/zenodo.6603922"
+  },
+  "min13040573-S3.2": {
+    "place": "Ulatai-Choza, Tuva",
+    "country": "Russia",
+    "title": "Prokopyev et al. (2023) · Brine–Melts and Fluids of the Fe-F-P-(Ba)-(Sr)-REE Central Asian Carbonatite Province (Southern Siberia and Mongolia): The Petrogenetic Aspects",
+    "url": "https://doi.org/10.3390/min13040573",
+    "lookup": "Table S3.2 · LA-ICP-MS of brine–melts. Check the starred fields and rock groups.",
+    "files": [
+      {
+        "file": "literature\\min13040573.xml",
+        "bytes": 146752,
+        "sha256": "1c66703a864da5d42091b011dc67d2214d249ae0edb061b5aa3cf8ed4171055e"
+      },
+      {
+        "file": "literature\\min13040573-s001.zip",
+        "bytes": 151484,
+        "sha256": "a89d71d4c9a03a6f7e5f1d8bf41f0b064f8fae9869b58677c5d0b0d0452690da"
+      }
+    ],
+    "download": "https://mdpi-res.com/d_attachment/minerals/minerals-13-00573/article_deploy/minerals-13-00573-s001.zip"
+  },
+  "min13040573-S3.3": {
+    "place": "Western Transbaikalia",
+    "country": "Russia",
+    "title": "Prokopyev et al. (2023) · Brine–Melts and Fluids of the Fe-F-P-(Ba)-(Sr)-REE Central Asian Carbonatite Province (Southern Siberia and Mongolia): The Petrogenetic Aspects",
+    "url": "https://doi.org/10.3390/min13040573",
+    "lookup": "Table S3.3 · LA-ICP-MS of brine–melts. Check the starred fields and rock groups.",
+    "files": [
+      {
+        "file": "literature\\min13040573.xml",
+        "bytes": 146752,
+        "sha256": "1c66703a864da5d42091b011dc67d2214d249ae0edb061b5aa3cf8ed4171055e"
+      },
+      {
+        "file": "literature\\min13040573-s001.zip",
+        "bytes": 151484,
+        "sha256": "a89d71d4c9a03a6f7e5f1d8bf41f0b064f8fae9869b58677c5d0b0d0452690da"
+      }
+    ],
+    "download": "https://mdpi-res.com/d_attachment/minerals/minerals-13-00573/article_deploy/minerals-13-00573-s001.zip"
+  },
+  "min13040573-S3.4": {
+    "place": "Mushugai-Khudag",
+    "country": "Mongolia",
+    "title": "Prokopyev et al. (2023) · Brine–Melts and Fluids of the Fe-F-P-(Ba)-(Sr)-REE Central Asian Carbonatite Province (Southern Siberia and Mongolia): The Petrogenetic Aspects",
+    "url": "https://doi.org/10.3390/min13040573",
+    "lookup": "Table S3.4 · LA-ICP-MS of brine–melts. Check the starred fields and rock groups.",
+    "files": [
+      {
+        "file": "literature\\min13040573.xml",
+        "bytes": 146752,
+        "sha256": "1c66703a864da5d42091b011dc67d2214d249ae0edb061b5aa3cf8ed4171055e"
+      },
+      {
+        "file": "literature\\min13040573-s001.zip",
+        "bytes": 151484,
+        "sha256": "a89d71d4c9a03a6f7e5f1d8bf41f0b064f8fae9869b58677c5d0b0d0452690da"
+      }
+    ],
+    "download": "https://mdpi-res.com/d_attachment/minerals/minerals-13-00573/article_deploy/minerals-13-00573-s001.zip"
+  },
+  "min14121278": {
+    "place": "Halasheng, Inner Mongolia",
+    "country": "China",
+    "title": "Han et al. (2024) · The Evolution of Ore-Forming Fluids of the Halasheng Ag-Pb-Zn Deposit, Inner Mongolia: Evidence from Fluid Inclusions and Mineral Constitute",
+    "url": "https://doi.org/10.3390/min14121278",
+    "lookup": "Table S3 · thermal groups and S4 · bulk gas chromatography · Sheet1",
+    "files": [
+      {
+        "file": "literature\\min14121278.xml",
+        "bytes": 141925,
+        "sha256": "ce45781a264849e748732c07ad6baf341f002b72feea0605f81e1d034829cabe"
+      },
+      {
+        "file": "literature\\min14121278-s001.zip",
+        "bytes": 59148,
+        "sha256": "833428ae94364957fcb4d89ff11054ae170fe07ff4026a8770c6da43c6797d3a"
+      }
+    ],
+    "download": "https://mdpi-res.com/d_attachment/minerals/minerals-14-01278/article_deploy/minerals-14-01278-s001.zip"
+  },
+  "min16010071": {
+    "place": "Chaijiagou",
+    "country": "China",
+    "title": "Xie et al. (2026) · Multisystem (S–Pb–He–Ar–H–O) Isotopic and Fluid Inclusion Constraints on the Genesis of the Chaijiagou Porphyry Mo Deposit, North China Craton",
+    "url": "https://doi.org/10.3390/min16010071",
+    "lookup": "Table S4 in Table S2-S5.pdf p. 3 · He and Ar · sample mass basis",
+    "files": [
+      {
+        "file": "literature\\min16010071.xml",
+        "bytes": 189798,
+        "sha256": "6304c3f3721f871ad8a684296ce75430505753f08ab7aee26acb0f49d63bd788"
+      },
+      {
+        "file": "literature\\min16010071-s001.zip",
+        "bytes": 270988,
+        "sha256": "7149f827d6452cfc663f22432428ba9dbc2e8661056220aae89ea70f071eedd6"
+      }
+    ],
+    "download": "https://mdpi-res.com/d_attachment/minerals/minerals-16-00071/article_deploy/minerals-16-00071-s001.zip"
+  },
+  "min12060761": {
+    "place": "Gindi Akwati",
+    "country": "Nigeria",
+    "title": "Amuda et al. (2022) · Genetic Association between Granites and Mineralization at the Gindi Akwati Cassiterite–Sulfide Deposit, North-Central Nigeria: Insights from Mineralogy, Fluid Inclusions, and Sulfur Isotopes",
+    "url": "https://doi.org/10.3390/min12060761",
+    "lookup": "S5 file, first sheet labeled Supplementary Table S6 · title in A1 confirms S5",
+    "files": [
+      {
+        "file": "literature\\min12060761.xml",
+        "bytes": 220447,
+        "sha256": "2e7b0dd5bd42ca49f491b6750872f7fcffed4a78eeae02fdd570672d52e30bd9"
+      },
+      {
+        "file": "literature\\min12060761-s001.zip",
+        "bytes": 84942,
+        "sha256": "92fcfaa9aa24e3cd0bddfa451c2d9853007d247b2e33f8705640b40582446d17"
+      }
+    ],
+    "download": "https://mdpi-res.com/d_attachment/minerals/minerals-12-00761/article_deploy/minerals-12-00761-s001.zip"
+  },
+  "min9040233": {
+    "place": "Boqueirão, Parelhas",
+    "country": "Brazil",
+    "title": "Strmić Palinkaš et al. (2019) · Formation Conditions and 40Ar/39Ar Age of the Gem-Bearing Boqueirão Granitic Pegmatite, Parelhas, Rio Grande do Norte, Brazil",
+    "url": "https://doi.org/10.3390/min9040233",
+    "lookup": "Table 1 · Raman columns 7–8. Calculated bulk columns kept separate.",
+    "files": [
+      {
+        "file": "literature\\min9040233.xml",
+        "bytes": 125946,
+        "sha256": "d13d7586018f34f2dbd2c70424cc9b03e881cdb5c36b2f0ec4486574d1948b86"
+      }
+    ],
+    "download": "https://mdpi-res.com/d_attachment/minerals/minerals-09-00233/article_deploy/minerals-09-00233.xml"
+  },
+  "min10010037": {
+    "place": "Svetlinsk, South Urals",
+    "country": "Russia",
+    "title": "Vikent’eva et al. (2019) · Contrasting Fluids in the Svetlinsk Gold-Telluride Hydrothermal System, South Urals",
+    "url": "https://doi.org/10.3390/min10010037",
+    "lookup": "Tables 3–4 · Raman gas and separate LA-ICP-MS analyses",
+    "files": [
+      {
+        "file": "literature\\min10010037.xml",
+        "bytes": 317241,
+        "sha256": "d52a33698bdf40b9291f18d12fccb1e6e5493d3240011c72a2ac0c942b2bac82"
+      }
+    ],
+    "download": "https://mdpi-res.com/d_attachment/minerals/minerals-10-00037/article_deploy/minerals-10-00037.xml"
+  },
+  "min11101090": {
+    "place": "Blagodatnoye, Yenisei Ridge",
+    "country": "Russia",
+    "title": "Shaparenko et al. (2021) · Ore–Bearing Fluids of the Blagodatnoye Gold Deposit (Yenisei Ridge, Russia): Results of Fluid Inclusion and Isotopic Analyses",
+    "url": "https://doi.org/10.3390/min11101090",
+    "lookup": "Table 2 · number = well/depth/FI. Bulk crushing supplements separate.",
+    "files": [
+      {
+        "file": "literature\\min11101090.xml",
+        "bytes": 195830,
+        "sha256": "3c772e065298e76a2458f40b58c3749f62aa5c423efe12d30e4b587053e061bd"
+      },
+      {
+        "file": "literature\\min11101090-s001.zip",
+        "bytes": 2076163,
+        "sha256": "1fe3386fdc2a74d9e76e7e106f36c299d73dbbf2d33d393eb2c97631563b2130"
+      }
+    ],
+    "download": "https://mdpi-res.com/d_attachment/minerals/minerals-11-01090/article_deploy/minerals-11-01090-s001.zip"
+  },
+  "min14050485": {
+    "place": "Kangjiawan",
+    "country": "China",
+    "title": "Xia et al. (2024) · A Late Jurassic Epithermal Pb-Zn Deposit: Insights from Rb-Sr Dating of Quartz-Hosted Fluid Inclusions and Sphalerite Chemical Composition",
+    "url": "https://doi.org/10.3390/min14050485",
+    "lookup": "Table 1 · quartz-hosted inclusions · Rb–Sr dating series",
+    "files": [
+      {
+        "file": "literature\\min14050485.xml",
+        "bytes": 281145,
+        "sha256": "fab98ec2529618471065b56081481fccea6866b7684131df559cb02b6c51fce6"
+      }
+    ],
+    "download": "https://mdpi-res.com/d_attachment/minerals/minerals-14-00485/article_deploy/minerals-14-00485.xml"
+  },
+  "min10040296": {
+    "place": "Lyhamyar",
+    "country": "Myanmar",
+    "title": "Min Oo et al. (2020) · Ore Geology, Fluid Inclusions, and (H-O-S-Pb) Isotope Geochemistry of the Sediment-Hosted Antimony Mineralization, Lyhamyar Sb Deposit, Southern Shan Plateau, Eastern Myanmar: Implications for Ore Genesis",
+    "url": "https://doi.org/10.3390/min10040296",
+    "lookup": "Table 1 · XML tr counts header rows. See specific figure locators for Raman spectra.",
+    "files": [
+      {
+        "file": "literature\\min10040296.xml",
+        "bytes": 185513,
+        "sha256": "2a39c50cd273d914a96c1020f9e13d202f560eb285fb4ffdcfa7fbbc23ff1298"
+      }
+    ],
+    "download": "https://mdpi-res.com/d_attachment/minerals/minerals-10-00296/article_deploy/minerals-10-00296.xml"
+  },
+  "min12040485": {
+    "place": "Tonggou",
+    "country": "China",
+    "title": "Han et al. (2022) · The Magmatic-Hydrothermal Ore-Forming Processes of the Tonggou Cu-Zn Deposit, NW China: Constraints from Magnetite Chemistry and Fluid Inclusions",
+    "url": "https://doi.org/10.3390/min12040485",
+    "lookup": "Table 1 · XML tr counts header rows. See specific figure locators for Raman spectra.",
+    "files": [
+      {
+        "file": "literature\\min12040485.xml",
+        "bytes": 160065,
+        "sha256": "9c25ffd277a4373daff051a229533e45944a84efa9f3f68facc717203b196398"
+      }
+    ],
+    "download": "https://mdpi-res.com/d_attachment/minerals/minerals-12-00485/article_deploy/minerals-12-00485.xml"
+  },
+  "min12101195": {
+    "place": "Nanlishu, Jilin",
+    "country": "China",
+    "title": "Ye et al. (2022) · Spectral Characteristics, Rare Earth Elements, and Ore-Forming Fluid Constrains on the Origin of Fluorite Deposit in Nanlishu, Jilin Province, China",
+    "url": "https://doi.org/10.3390/min12101195",
+    "lookup": "Table A1 · XML tr counts header rows. See specific figure locators for Raman spectra.",
+    "files": [
+      {
+        "file": "literature\\min12101195.xml",
+        "bytes": 176603,
+        "sha256": "1ae2741c7c89f0b91d0e9378301486bf4588f7092f295681a11ecd58a74c62d8"
+      }
+    ],
+    "download": "https://mdpi-res.com/d_attachment/minerals/minerals-12-01195/article_deploy/minerals-12-01195.xml"
+  },
+  "min12111345": {
+    "place": "Jagpura, Rajasthan",
+    "country": "India",
+    "title": "Anand et al. (2022) · Geological Constraints on the Genesis of Jagpura Au-Cu Deposit NW India: Implications from Magnetite-Apatite Mineral Chemistry, Fluid Inclusion and Sulfur Isotope Study",
+    "url": "https://doi.org/10.3390/min12111345",
+    "lookup": "Table 4 · XML tr counts header rows. See specific figure locators for Raman spectra.",
+    "files": [
+      {
+        "file": "literature\\min12111345.xml",
+        "bytes": 399406,
+        "sha256": "8f50ad93e28a0f4f046b361b528b3b466595518763f3d8a573e28da0e8f51096"
+      }
+    ],
+    "download": "https://mdpi-res.com/d_attachment/minerals/minerals-12-01345/article_deploy/minerals-12-01345.xml"
+  },
+  "min13030395": {
+    "place": "Hongqiling, Hunan",
+    "country": "China",
+    "title": "Ren et al. (2023) · Genesis and Fluid Evolution of the Hongqiling Sn-W Polymetallic Deposit in Hunan, South China: Constraints from Geology, Fluid Inclusion, and Stable Isotopes",
+    "url": "https://doi.org/10.3390/min13030395",
+    "lookup": "Table 2 · XML tr counts header rows. See specific figure locators for Raman spectra.",
+    "files": [
+      {
+        "file": "literature\\min13030395.xml",
+        "bytes": 207499,
+        "sha256": "3276884ed4cad9a8a1c6ad45142762e5dcb5affe9a52cdfa1e9b7f533e0641f6"
+      }
+    ],
+    "download": "https://mdpi-res.com/d_attachment/minerals/minerals-13-00395/article_deploy/minerals-13-00395.xml"
+  },
+  "min14020176": {
+    "place": "Pulang, Yunnan",
+    "country": "China",
+    "title": "Xu et al. (2024) · Genesis of Pb–Zn Mineralization in the Pulang Cu Polymetallic Deposit in Yunnan Province, China: Insights from Analyses of Geology, Fluid Inclusions and C–H–O–S Isotopes",
+    "url": "https://doi.org/10.3390/min14020176",
+    "lookup": "Table 2 · XML tr counts header rows. See specific figure locators for Raman spectra.",
+    "files": [
+      {
+        "file": "literature\\min14020176.xml",
+        "bytes": 180079,
+        "sha256": "20139b85e72c4f4079acc9dadc605fe97d4862586890128ec070cb32ba55fc50"
+      }
+    ],
+    "download": "https://mdpi-res.com/d_attachment/minerals/minerals-14-00176/article_deploy/minerals-14-00176.xml"
+  },
+  "min14111119": {
+    "place": "Bailugou",
+    "country": "China",
+    "title": "Yang et al. (2024) · Genesis of the Bailugou Vein-Type Zinc-Lead-Silver Deposit, Eastern Qinling Orogen, China: Constraints from Ore Geology and Fluid Inclusions",
+    "url": "https://doi.org/10.3390/min14111119",
+    "lookup": "Table 1 · XML tr counts header rows. See specific figure locators for Raman spectra.",
+    "files": [
+      {
+        "file": "literature\\min14111119.xml",
+        "bytes": 219083,
+        "sha256": "160b7d64cfb5acefa76332de132b5e1a4319b645d14d6179a1c123421a299e6b"
+      }
+    ],
+    "download": "https://mdpi-res.com/d_attachment/minerals/minerals-14-01119/article_deploy/minerals-14-01119.xml"
+  },
+  "min15020109": {
+    "place": "Langcun",
+    "country": "China",
+    "title": "Cui et al. (2025) · Ore Genesis of the Langcun Porphyry W-Mo Deposit, South China: Constraints from Fluid Inclusion and H-O-S Isotopics",
+    "url": "https://doi.org/10.3390/min15020109",
+    "lookup": "Table 1 · XML tr counts header rows. See specific figure locators for Raman spectra.",
+    "files": [
+      {
+        "file": "literature\\min15020109.xml",
+        "bytes": 138925,
+        "sha256": "666369439f96c0e30f741929f5947b37fe6d4fa7e4411bd9e6f498967edb80b4"
+      }
+    ],
+    "download": "https://mdpi-res.com/d_attachment/minerals/minerals-15-00109/article_deploy/minerals-15-00109.xml"
+  },
+  "min15030250": {
+    "place": "Xiangluwanzi, Jilin",
+    "country": "China",
+    "title": "Yang et al. (2025) · Genesis of the Xiangluwanzi Gold Deposit, Northeastern China: Insights from Fluid Inclusions and C-H-O Isotopes",
+    "url": "https://doi.org/10.3390/min15030250",
+    "lookup": "Table 1 · XML tr counts header rows. See specific figure locators for Raman spectra.",
+    "files": [
+      {
+        "file": "literature\\min15030250.xml",
+        "bytes": 124696,
+        "sha256": "5232b13ad2aec76d53126f49a46b05570e32c1cbb6f3ef681cb4873174862a94"
+      }
+    ],
+    "download": "https://mdpi-res.com/d_attachment/minerals/minerals-15-00250/article_deploy/minerals-15-00250.xml"
+  },
+  "min15050518": {
+    "place": "Huanggang, Inner Mongolia",
+    "country": "China",
+    "title": "Xue et al. (2025) · Ore Genesis of the Huanggang Iron-Tin-Polymetallic Deposit, Inner Mongolia: Constraints from Fluid Inclusions, H–O–C Isotopes, and U-Pb Dating of Garnet and Zircon",
+    "url": "https://doi.org/10.3390/min15050518",
+    "lookup": "Table A1 · XML tr counts header rows. See specific figure locators for Raman spectra.",
+    "files": [
+      {
+        "file": "literature\\min15050518.xml",
+        "bytes": 236261,
+        "sha256": "d5c7ea46106a9475aff9c943bfba75873fd74dc45b2162979f5313f3867a9247"
+      }
+    ],
+    "download": "https://mdpi-res.com/d_attachment/minerals/minerals-15-00518/article_deploy/minerals-15-00518.xml"
+  },
+  "min15050535": {
+    "place": "Cuyu, Jilin",
+    "country": "China",
+    "title": "Li et al. (2025) · Ore-Forming Fluid Evolution and Ore Genesis of the Cuyu Gold Deposit in Central Jilin Province, NE China: Constraints from Geology, Fluid Inclusions, and H–O–S–Pb Isotope Studies",
+    "url": "https://doi.org/10.3390/min15050535",
+    "lookup": "Table 2 · XML tr counts header rows. See specific figure locators for Raman spectra.",
+    "files": [
+      {
+        "file": "literature\\min15050535.xml",
+        "bytes": 294214,
+        "sha256": "03e86a9c60fa8169736bf545374c1b5c7b3c348fcaa84dfdfc4dfa123ee0c66a"
+      }
+    ],
+    "download": "https://mdpi-res.com/d_attachment/minerals/minerals-15-00535/article_deploy/minerals-15-00535.xml"
+  },
+  "min15111196": {
+    "place": "Evevpenta, Kamchatka",
+    "country": "Russia",
+    "title": "Zhegunov et al. (2025) · Fluid Inclusion Constraints on the Formation Conditions of the Evevpenta Au–Ag Epithermal Deposit, Kamchatka, Russia",
+    "url": "https://doi.org/10.3390/min15111196",
+    "lookup": "Table 3 · XML tr counts header rows. See specific figure locators for Raman spectra.",
+    "files": [
+      {
+        "file": "literature\\min15111196.xml",
+        "bytes": 210677,
+        "sha256": "39172796bdfd37e51b77c6f6744d41b69f0d423f335cd895fa2a11df8d3d60a4"
+      }
+    ],
+    "download": "https://mdpi-res.com/d_attachment/minerals/minerals-15-01196/article_deploy/minerals-15-01196.xml"
+  },
+  "min16050487": {
+    "place": "Wuyi",
+    "country": "China",
+    "title": "Cai et al. (2026) · Genesis of the Wuyi Pb Deposit, SW China: Constraints from Fluid Inclusions and C-H-O-S-Pb Isotopes",
+    "url": "https://doi.org/10.3390/min16050487",
+    "lookup": "Table 1 · XML tr counts header rows. See specific figure locators for Raman spectra.",
+    "files": [
+      {
+        "file": "literature\\min16050487.xml",
+        "bytes": 215928,
+        "sha256": "80fd697a797a330c25fb498914667fd92772685b833dbedc757a0a12e4688d3c"
+      }
+    ],
+    "download": "https://mdpi-res.com/d_attachment/minerals/minerals-16-00487/article_deploy/minerals-16-00487.xml"
+  },
+  "min16101020": {
+    "place": "Yawan, Western Qinling",
+    "country": "China",
+    "title": "Zhou et al. (2026) · Ore Genesis of Yawan Antimony Deposit in Western Qinling, China: Constraints from Fluid Inclusions and H-O-S-Pb Stable Isotopes",
+    "url": "https://doi.org/10.3390/min16101020",
+    "lookup": "Table 1 · XML tr counts header rows. See specific figure locators for Raman spectra.",
+    "files": [
+      {
+        "file": "literature\\min16101020.xml",
+        "bytes": 187842,
+        "sha256": "bd2de344d76c4738ac2299db93c8c0c798f260d55ed7ae919b93363a5a3b8244"
+      }
+    ],
+    "download": "https://mdpi-res.com/d_attachment/minerals/minerals-16-01020/article_deploy/minerals-16-01020.xml"
+  },
+  "min9070394": {
+    "place": "Qibaoshan, Shandong",
+    "country": "China",
+    "title": "Yu et al. (2019) · Fluid Evolution and Ore Genesis of the Qibaoshan Polymetallic Ore Field, Shandong Province, China: Constraints from Fluid Inclusions and H–O–S Isotopic Compositions",
+    "url": "https://doi.org/10.3390/min9070394",
+    "lookup": "Table 1 · XML tr counts header rows. See specific figure locators for Raman spectra.",
+    "files": [
+      {
+        "file": "literature\\min9070394.xml",
+        "bytes": 183748,
+        "sha256": "34236f0e378af3adb3ed9952c6306f9f000ca972c624b589a2808acdff3b03f9"
+      }
+    ],
+    "download": "https://mdpi-res.com/d_attachment/minerals/minerals-09-00394/article_deploy/minerals-09-00394.xml"
+  },
+  "min15050489": {
+    "place": "Zaghouan fault belt",
+    "country": "Tunisia",
+    "title": "Somrani et al. (2025) · Fluid Inclusion Evidence of Deep-Sourced Volatiles and Hydrocarbons Hosted in the F–Ba-Rich MVT Deposit Along the Zaghouan Fault (NE Tunisia)",
+    "url": "https://doi.org/10.3390/min15050489",
+    "lookup": "Table 2 · XML tr counts header rows. See specific figure locators for Raman spectra.",
+    "files": [
+      {
+        "file": "literature\\min15050489.xml",
+        "bytes": 353603,
+        "sha256": "546900cc6cdf97caabbb312e1d2dfaa1eea2965cb90e35b90b20e9250ea8ba83"
+      }
+    ],
+    "download": "https://mdpi-res.com/d_attachment/minerals/minerals-15-00489/article_deploy/minerals-15-00489.xml"
+  },
+  "geosciences13020061": {
+    "place": "Rizana",
+    "country": "Greece",
+    "title": "Stergiou et al. (2023) · Mineralogy, Geochemistry and Fluid Inclusion Study of the Stibnite Vein-Type Mineralization at Rizana, Northern Greece",
+    "url": "https://doi.org/10.3390/geosciences13020061",
+    "lookup": "Figures 13–14 and fluid inclusion results",
+    "files": [
+      {
+        "file": "literature\\geosciences13020061.xml",
+        "bytes": 210365,
+        "sha256": "7496d72e1cf55256141647e59770a8ce12895093fbf4c00c83bff9e55472c27e"
+      }
+    ],
+    "download": "https://mdpi-res.com/d_attachment/geosciences/geosciences-13-00061/article_deploy/geosciences-13-00061.xml"
+  },
+  "min7030039": {
+    "place": "Parsons Pond, Newfoundland",
+    "country": "Canada",
+    "title": "Conliffe et al. (2017) · The Use of Integrated Fluid Inclusion Studies for Constraining Petroleum Charge History at Parsons Pond, Western Newfoundland, Canada",
+    "url": "https://doi.org/10.3390/min7030039",
+    "lookup": "Tables 2 and 3 · type 3 linked to hydrothermal dolomite",
+    "files": [
+      {
+        "file": "literature\\min7030039.xml",
+        "bytes": 218745,
+        "sha256": "5b53e8106d439dc21131d6d610ad870e36d24dcde0a862c8d8a1e1365717a9de"
+      }
+    ],
+    "download": "https://mdpi-res.com/d_attachment/minerals/minerals-07-00039/article_deploy/minerals-07-00039.xml"
+  },
+  "geosciences13100305": {
+    "place": "Lovozero, Kola Peninsula",
+    "country": "Russia",
+    "title": "Mokrushina et al. (2023) · Fenitization at the Lovozero Alkaline Massif, NW Russia: Composition and Evolution of Fluids",
+    "url": "https://doi.org/10.3390/geosciences13100305",
+    "lookup": "Fig. 7 · quartz. Tables 9 and 10 are independent series.",
+    "files": [
+      {
+        "file": "literature\\geosciences13100305.xml",
+        "bytes": 274082,
+        "sha256": "5c4ed61e035b5e54c04d0d7c860aac9b9a276a2e9616302a5ed69f5bfddc7e4d"
+      }
+    ],
+    "download": "https://mdpi-res.com/d_attachment/geosciences/geosciences-13-00305/article_deploy/geosciences-13-00305.xml"
+  },
+  "min11020165": {
+    "place": "Northern Apennines",
+    "country": "Italy",
+    "title": "B. Kiss et al. (2021) · Reconstruction of Hydrothermal Processes in the Cyprus Type Fe-Cu-Zn Deposits of the Italian Northern Apennines: Results of Combined Fluid Inclusion Microthermometry, SEM-CL Imaging and Trace Element Analyses by LA-ICP-MS",
+    "url": "https://doi.org/10.3390/min11020165",
+    "lookup": "Appendix Table A2 · locality and host · x = Raman detection, ? = untested",
+    "files": [
+      {
+        "file": "literature\\min11020165.xml",
+        "bytes": 174137,
+        "sha256": "8752a735214004dcce9bbcd52e30ddda00b8d03174cf021367b8f68717015eb3"
+      }
+    ],
+    "download": "https://mdpi-res.com/d_attachment/minerals/minerals-11-00165/article_deploy/minerals-11-00165.xml"
+  },
+  "min13070836": {
+    "place": "Pinavand",
+    "country": "Iran",
+    "title": "Ghaedi et al. (2023) · Fluid Inclusions and REE Geochemistry of White and Purple Fluorite: Implications for Physico-Chemical Conditions of Mineralization; an Example from the Pinavand F Deposit, Central Iran",
+    "url": "https://doi.org/10.3390/min13070836",
+    "lookup": "Table 3 · only this study, white fluorite",
+    "files": [
+      {
+        "file": "literature\\min13070836.xml",
+        "bytes": 250223,
+        "sha256": "39aa475d86d8440c54202bedf954bb69e726707e41982aa61ff304b623c95d36"
+      }
+    ],
+    "download": "https://mdpi-res.com/d_attachment/minerals/minerals-13-00836/article_deploy/minerals-13-00836.xml"
+  },
+  "min14111166": {
+    "place": "Xiaorequanzi, Xinjiang",
+    "country": "China",
+    "title": "Hao et al. (2024) · Superimposed Mineralization in the Xiaorequanzi Cu Deposit, Xinjiang: Evidence from Fluid Inclusions, H-O-S Isotopes, and Pyrite Trace Elements",
+    "url": "https://doi.org/10.3390/min14111166",
+    "lookup": "Table 1 · stages II and III · excludes cited VMS stage",
+    "files": [
+      {
+        "file": "literature\\min14111166.xml",
+        "bytes": 252934,
+        "sha256": "14a4be1995f4abf01ebdd47819992af564d055ba74fe9583676a9d84aaa5dbd7"
+      }
+    ],
+    "download": "https://mdpi-res.com/d_attachment/minerals/minerals-14-01166/article_deploy/minerals-14-01166.xml"
+  },
+  "min10100868": {
+    "place": "Lotsberg Salt Formation, Alberta",
+    "country": "Canada",
+    "title": "Toboła et al. (2020) · The Lotsberg Salt Formation in Central Alberta (Canada)—Petrology, Geochemistry, and Fluid Inclusions",
+    "url": "https://doi.org/10.3390/min10100868",
+    "lookup": "Fig. 8 and homogenization discussion",
+    "files": [
+      {
+        "file": "literature\\min10100868.xml",
+        "bytes": 186101,
+        "sha256": "ba4c1403532479cf2769a1f116cb1ef93f297791f832b3a0229a811571a1630d"
+      }
+    ],
+    "download": "https://mdpi-res.com/d_attachment/minerals/minerals-10-00868/article_deploy/minerals-10-00868.xml"
+  },
+  "min15020126": {
+    "place": "Wagholi, Pune",
+    "country": "India",
+    "title": "Ottens et al. (2025) · The Formation of Cavansite and Pentagonite in the Wagholi Quarries, Pune, India",
+    "url": "https://doi.org/10.3390/min15020126",
+    "lookup": "Fig. 11 and fluid inclusion section",
+    "files": [
+      {
+        "file": "literature\\min15020126.xml",
+        "bytes": 208534,
+        "sha256": "35895be0772c73845613c1ca39ada2b5bb193bc10fdd85cb913dfa1713a28155"
+      }
+    ],
+    "download": "https://mdpi-res.com/d_attachment/minerals/minerals-15-00126/article_deploy/minerals-15-00126.xml"
+  },
+  "min15060579": {
+    "place": "Bundelkhand",
+    "country": "India",
+    "title": "Rout et al. (2025) · Fluid Evolution in the Bundelkhand Granite, North Central India: Implications for Hydrothermal Activities in the Bundelkhand Craton",
+    "url": "https://doi.org/10.3390/min15060579",
+    "lookup": "Quartz matrix and vein results · Table 4 and Figs. 14–16",
+    "files": [
+      {
+        "file": "literature\\min15060579.xml",
+        "bytes": 297324,
+        "sha256": "b369e8adb3476af700720c518eaee0cfc94476890d517972b42e014b6eeea9fb"
+      }
+    ],
+    "download": "https://mdpi-res.com/d_attachment/minerals/minerals-15-00579/article_deploy/minerals-15-00579.xml"
+  },
+  "min11080888": {
+    "place": "Sannae–Eonyang",
+    "country": "South Korea",
+    "title": "Seo et al. (2021) · Periodically Released Magmatic Fluids Create a Texture of Unidirectional Solidification (UST) in Ore-Forming Granite: A Fluid and Melt Inclusion Study of W-Mo Forming Sannae-Eonyang Granite, Korea",
+    "url": "https://doi.org/10.3390/min11080888",
+    "lookup": "Raman figures and associated results. Refer to the panel locator.",
+    "files": [
+      {
+        "file": "literature\\min11080888.xml",
+        "bytes": 173359,
+        "sha256": "478f2f03892304dff872074f8c005b91bef266fb2fac35dcb1ec19071b76cdd0"
+      }
+    ],
+    "download": "https://mdpi-res.com/d_attachment/minerals/minerals-11-00888/article_deploy/minerals-11-00888.xml"
+  },
+  "min12050641": {
+    "place": "Rajasthan",
+    "country": "India",
+    "title": "Qin et al. (2022) · Fluid Inclusion and Chemical Composition Characteristics of Emeralds from Rajasthan Area, India",
+    "url": "https://doi.org/10.3390/min12050641",
+    "lookup": "Raman figures and associated results. Refer to the panel locator.",
+    "files": [
+      {
+        "file": "literature\\min12050641.xml",
+        "bytes": 191025,
+        "sha256": "b5cb30111006cb15bf85daaa5688e68a3ba768185b671422c15f33230c470851"
+      }
+    ],
+    "download": "https://mdpi-res.com/d_attachment/minerals/minerals-12-00641/article_deploy/minerals-12-00641.xml"
+  },
+  "min13060780": {
+    "place": "Maliping, Yunnan",
+    "country": "China",
+    "title": "Yao et al. (2023) · Metallogenesis and Formation of the Maliping Pb-Zn Deposit in Northeastern Yunnan: Constraints from H-O Isotopes, Fluid Inclusions, and Trace Elements",
+    "url": "https://doi.org/10.3390/min13060780",
+    "lookup": "Raman figures and associated results. Refer to the panel locator.",
+    "files": [
+      {
+        "file": "literature\\min13060780.xml",
+        "bytes": 199419,
+        "sha256": "0e1a6a0f9395883d21f2298f4fcf0226c4d00c2dbb0b28c01bf2cde6f723954f"
+      }
+    ],
+    "download": "https://mdpi-res.com/d_attachment/minerals/minerals-13-00780/article_deploy/minerals-13-00780.xml"
+  },
+  "min15080860": {
+    "place": "Majiagou Formation, Ordos Basin",
+    "country": "China",
+    "title": "Wu et al. (2025) · Petrography, Fluid Inclusions and Isotopic Analysis of Ordovician Carbonate Reservoirs in the Central Ordos Basin, NW China",
+    "url": "https://doi.org/10.3390/min15080860",
+    "lookup": "Raman figures and associated results. Refer to the panel locator.",
+    "files": [
+      {
+        "file": "literature\\min15080860.xml",
+        "bytes": 174536,
+        "sha256": "4836ed45eabdf16748e01b85b9aacd507f38b49e0e91e270c96f16c0308bec8c"
+      }
+    ],
+    "download": "https://mdpi-res.com/d_attachment/minerals/minerals-15-00860/article_deploy/minerals-15-00860.xml"
+  },
+  "min15121240": {
+    "place": "Sumbawanga",
+    "country": "Tanzania",
+    "title": "Guo et al. (2025) · Investigation of the Gemological Characteristics and Types of Inclusions of Emeralds from Sumbawanga, Tanzania",
+    "url": "https://doi.org/10.3390/min15121240",
+    "lookup": "Raman figures and associated results. Refer to the panel locator.",
+    "files": [
+      {
+        "file": "literature\\min15121240.xml",
+        "bytes": 104946,
+        "sha256": "e658ba41b78a4ebccbf6d652441ff002e364ef8297413bc5a29160163b76ad9c"
+      }
+    ],
+    "download": "https://mdpi-res.com/d_attachment/minerals/minerals-15-01240/article_deploy/minerals-15-01240.xml"
+  },
+  "Zou-T3-LX": {
+    "place": "Langxi, Chongqing",
+    "country": "China",
+    "title": "Zou et al. (2020) · Supplement Table 3 · This paper",
+    "url": "https://doi.org/10.1016/j.oregeorev.2020.103702",
+    "lookup": "Supplement Table 3 · Sample No., Host and Reference rows · gas and liquid panels",
+    "files": [
+      {
+        "file": "literature\\zou1.docx",
+        "bytes": 54787,
+        "sha256": "d5eed7943f6b5ab51be8d01b943409b81d7299ad3bcac0bd2eb0ab3921be2262"
+      },
+      {
+        "file": "literature\\langxi.zip",
+        "bytes": 81379,
+        "sha256": "120c842edf970c2ba059279b21db40a2ed5f810855e5e536a3a839eda2772703"
+      }
+    ],
+    "download": "https://ars.els-cdn.com/content/image/1-s2.0-S0169136820302663-mmc1.docx"
+  },
+  "Zou-T3-FJ": {
+    "place": "Fengjia, Pengshui",
+    "country": "China",
+    "title": "Zou et al. (2020) · Supplement Table 3 · Zou et al., 2016",
+    "url": "https://doi.org/10.1016/j.oregeorev.2020.103702",
+    "lookup": "Supplement Table 3 · Sample No., Host and Reference rows · gas and liquid panels",
+    "files": [
+      {
+        "file": "literature\\zou1.docx",
+        "bytes": 54787,
+        "sha256": "d5eed7943f6b5ab51be8d01b943409b81d7299ad3bcac0bd2eb0ab3921be2262"
+      },
+      {
+        "file": "literature\\langxi.zip",
+        "bytes": 81379,
+        "sha256": "120c842edf970c2ba059279b21db40a2ed5f810855e5e536a3a839eda2772703"
+      }
+    ],
+    "download": "https://ars.els-cdn.com/content/image/1-s2.0-S0169136820302663-mmc1.docx"
+  },
+  "Zou-T3-Z": {
+    "place": "Tongzi, Wulong",
+    "country": "China",
+    "title": "Zou et al. (2020) · Supplement Table 3 · Pan and Fan (1996)",
+    "url": "https://doi.org/10.1016/j.oregeorev.2020.103702",
+    "lookup": "Supplement Table 3 · Sample No., Host and Reference rows · gas and liquid panels",
+    "files": [
+      {
+        "file": "literature\\zou1.docx",
+        "bytes": 54787,
+        "sha256": "d5eed7943f6b5ab51be8d01b943409b81d7299ad3bcac0bd2eb0ab3921be2262"
+      }
+    ],
+    "download": "https://ars.els-cdn.com/content/image/1-s2.0-S0169136820302663-mmc1.docx"
+  },
+  "Zou-T3-Y": {
+    "place": "Erheshui, Pengshui",
+    "country": "China",
+    "title": "Zou et al. (2020) · Supplement Table 3 · Cao et al. (1987)",
+    "url": "https://doi.org/10.1016/j.oregeorev.2020.103702",
+    "lookup": "Supplement Table 3 · Sample No., Host and Reference rows · gas and liquid panels",
+    "files": [
+      {
+        "file": "literature\\zou1.docx",
+        "bytes": 54787,
+        "sha256": "d5eed7943f6b5ab51be8d01b943409b81d7299ad3bcac0bd2eb0ab3921be2262"
+      }
+    ],
+    "download": "https://ars.els-cdn.com/content/image/1-s2.0-S0169136820302663-mmc1.docx"
+  },
+  "Zou-T3-S": {
+    "place": "Xiaoba, Youyang",
+    "country": "China",
+    "title": "Zou et al. (2020) · Supplement Table 3 · Pan and Fan (1996)",
+    "url": "https://doi.org/10.1016/j.oregeorev.2020.103702",
+    "lookup": "Supplement Table 3 · Sample No., Host and Reference rows · gas and liquid panels",
+    "files": [
+      {
+        "file": "literature\\zou1.docx",
+        "bytes": 54787,
+        "sha256": "d5eed7943f6b5ab51be8d01b943409b81d7299ad3bcac0bd2eb0ab3921be2262"
+      }
+    ],
+    "download": "https://ars.els-cdn.com/content/image/1-s2.0-S0169136820302663-mmc1.docx"
+  },
+  "QF-Gongo Soco": {
+    "place": "Gongo Soco, Minas Gerais",
+    "country": "Brazil",
+    "title": "Lüders et al. · Itabirite-hosted hematite and quartz veins",
+    "url": "https://doi.org/10.1007/s00126-005-0024-8",
+    "lookup": "Table 2 · p. 297 · crush-leach analyses as measured",
+    "files": [
+      {
+        "file": "qf-leach.csv",
+        "bytes": 1408,
+        "sha256": "b32c4c531e31f1081a951211fd28acb7a270db1252d70f5924eb3298a06d6e94"
+      }
+    ],
+    "download": "https://www.academia.edu/30599587/Genesis_of_itabirite_hosted_Au_Pd_Pt_bearing_hematite_quartz_veins_Quadril%C3%A1tero_Ferr%C3%ADfero_Minas_Gerais_Brazil_constraints_from_fluid_inclusion_infrared_microthermometry_bulk_crush_leach_analysis_and_U_Pb_systematics"
+  },
+  "QF-Itabira": {
+    "place": "Itabira, Minas Gerais",
+    "country": "Brazil",
+    "title": "Lüders et al. · Itabirite-hosted hematite and quartz veins",
+    "url": "https://doi.org/10.1007/s00126-005-0024-8",
+    "lookup": "Table 2 · p. 297 · crush-leach analyses as measured",
+    "files": [
+      {
+        "file": "qf-leach.csv",
+        "bytes": 1408,
+        "sha256": "b32c4c531e31f1081a951211fd28acb7a270db1252d70f5924eb3298a06d6e94"
+      }
+    ],
+    "download": "https://www.academia.edu/30599587/Genesis_of_itabirite_hosted_Au_Pd_Pt_bearing_hematite_quartz_veins_Quadril%C3%A1tero_Ferr%C3%ADfero_Minas_Gerais_Brazil_constraints_from_fluid_inclusion_infrared_microthermometry_bulk_crush_leach_analysis_and_U_Pb_systematics"
+  },
+  "QF-Fábrica": {
+    "place": "Fábrica, Minas Gerais",
+    "country": "Brazil",
+    "title": "Lüders et al. · Itabirite-hosted hematite and quartz veins",
+    "url": "https://doi.org/10.1007/s00126-005-0024-8",
+    "lookup": "Table 2 · p. 297 · crush-leach analyses as measured",
+    "files": [
+      {
+        "file": "qf-leach.csv",
+        "bytes": 1408,
+        "sha256": "b32c4c531e31f1081a951211fd28acb7a270db1252d70f5924eb3298a06d6e94"
+      }
+    ],
+    "download": "https://www.academia.edu/30599587/Genesis_of_itabirite_hosted_Au_Pd_Pt_bearing_hematite_quartz_veins_Quadril%C3%A1tero_Ferr%C3%ADfero_Minas_Gerais_Brazil_constraints_from_fluid_inclusion_infrared_microthermometry_bulk_crush_leach_analysis_and_U_Pb_systematics"
+  },
+  "QF-Córrego do Feijão": {
+    "place": "Córrego do Feijão, Minas Gerais",
+    "country": "Brazil",
+    "title": "Lüders et al. · Itabirite-hosted hematite and quartz veins",
+    "url": "https://doi.org/10.1007/s00126-005-0024-8",
+    "lookup": "Table 2 · p. 297 · crush-leach analyses as measured",
+    "files": [
+      {
+        "file": "qf-leach.csv",
+        "bytes": 1408,
+        "sha256": "b32c4c531e31f1081a951211fd28acb7a270db1252d70f5924eb3298a06d6e94"
+      }
+    ],
+    "download": "https://www.academia.edu/30599587/Genesis_of_itabirite_hosted_Au_Pd_Pt_bearing_hematite_quartz_veins_Quadril%C3%A1tero_Ferr%C3%ADfero_Minas_Gerais_Brazil_constraints_from_fluid_inclusion_infrared_microthermometry_bulk_crush_leach_analysis_and_U_Pb_systematics"
+  },
+  "Atacama-M": {
+    "place": "Mantos Blancos",
+    "country": "Chile",
+    "title": "Atacamite formation by deep saline waters · Mineralium Deposita (2008)",
+    "url": "https://doi.org/10.1007/s00126-008-0184-4",
+    "lookup": "Table 2 · p. 669 · ordinal counts down each site panel separately",
+    "files": [
+      {
+        "file": "atacamite.csv",
+        "bytes": 2783,
+        "sha256": "cda6f355d968d4787af86e88c2f552a842381be6bb614d1f8847cf6debe75c45"
+      }
+    ],
+    "download": "https://www.academia.edu/88541464/Atacamite_formation_by_deep_saline_waters_in_copper_deposits_from_the_Atacama_Desert_Chile_evidence_from_fluid_inclusions_groundwater_geochemistry_TEM_and_36Cl_data"
+  },
+  "Atacama-S": {
+    "place": "Spence",
+    "country": "Chile",
+    "title": "Atacamite formation by deep saline waters · Mineralium Deposita (2008)",
+    "url": "https://doi.org/10.1007/s00126-008-0184-4",
+    "lookup": "Table 2 · p. 669 · ordinal counts down each site panel separately",
+    "files": [
+      {
+        "file": "atacamite.csv",
+        "bytes": 2783,
+        "sha256": "cda6f355d968d4787af86e88c2f552a842381be6bb614d1f8847cf6debe75c45"
+      }
+    ],
+    "download": "https://www.academia.edu/88541464/Atacamite_formation_by_deep_saline_waters_in_copper_deposits_from_the_Atacama_Desert_Chile_evidence_from_fluid_inclusions_groundwater_geochemistry_TEM_and_36Cl_data"
+  },
+  "Alunite-Tambo": {
+    "place": "Tambo",
+    "country": "Chile",
+    "title": "Landis & Rye (2005) · Gases in alunite",
+    "url": "https://doi.org/10.1016/j.chemgeo.2004.06.037",
+    "lookup": "Table 1 · selected complete QMS rows · thermal and crush panels. T08a thermal alignment unclear, omitted.",
+    "files": [
+      {
+        "file": "alunite-gas.csv",
+        "bytes": 1036,
+        "sha256": "b588016bb6507f43e62c069a2b7a827e90d066d1e0d378b1c11ae065dd9bd619"
+      }
+    ],
+    "download": "https://files01.core.ac.uk/download/pdf/188060919.pdf"
+  },
+  "Alunite-Pierina": {
+    "place": "Pierina",
+    "country": "Peru",
+    "title": "Landis & Rye (2005) · Gases in alunite",
+    "url": "https://doi.org/10.1016/j.chemgeo.2004.06.037",
+    "lookup": "Table 1 · selected complete QMS rows · thermal and crush panels. T08a thermal alignment unclear, omitted.",
+    "files": [
+      {
+        "file": "alunite-gas.csv",
+        "bytes": 1036,
+        "sha256": "b588016bb6507f43e62c069a2b7a827e90d066d1e0d378b1c11ae065dd9bd619"
+      }
+    ],
+    "download": "https://files01.core.ac.uk/download/pdf/188060919.pdf"
+  },
+  "Alunite-Tapajós": {
+    "place": "Tapajós",
+    "country": "Brazil",
+    "title": "Landis & Rye (2005) · Gases in alunite",
+    "url": "https://doi.org/10.1016/j.chemgeo.2004.06.037",
+    "lookup": "Table 1 · selected complete QMS rows · thermal and crush panels. T08a thermal alignment unclear, omitted.",
+    "files": [
+      {
+        "file": "alunite-gas.csv",
+        "bytes": 1036,
+        "sha256": "b588016bb6507f43e62c069a2b7a827e90d066d1e0d378b1c11ae065dd9bd619"
+      }
+    ],
+    "download": "https://files01.core.ac.uk/download/pdf/188060919.pdf"
+  },
+  "Gas-JADE": {
+    "place": "JADE, central Okinawa Trough",
+    "country": "Japan",
+    "title": "Lüders & Niedermann · Helium isotope composition of fluid inclusions in submarine sulfides",
+    "url": "https://gfzpublic.gfz.de/pubman/item/item_241294_2/component/file_241293/15569.pdf",
+    "lookup": "Table 1 · PDF p. 4 · sulfides only. Nominal yield per g of solid, corrected ratio in RA.",
+    "files": [
+      {
+        "file": "sulfide-tracers.csv",
+        "bytes": 1556,
+        "sha256": "180fd48d26b082ef6624e263706c85ae7c3d1a28cdddf35d3c810fe28cc09b2b"
+      }
+    ],
+    "download": "https://gfzpublic.gfz.de/pubman/item/item_241294_2/component/file_241293/15569.pdf"
+  },
+  "Gas-NFB": {
+    "place": "SO 134, North Fiji Basin",
+    "country": "South Pacific Ocean",
+    "title": "Lüders & Niedermann · Helium isotope composition of fluid inclusions in submarine sulfides",
+    "url": "https://gfzpublic.gfz.de/pubman/item/item_241294_2/component/file_241293/15569.pdf",
+    "lookup": "Table 1 · PDF p. 4 · sulfides only. Nominal yield per g of solid, corrected ratio in RA.",
+    "files": [
+      {
+        "file": "sulfide-tracers.csv",
+        "bytes": 1556,
+        "sha256": "180fd48d26b082ef6624e263706c85ae7c3d1a28cdddf35d3c810fe28cc09b2b"
+      }
+    ],
+    "download": "https://gfzpublic.gfz.de/pubman/item/item_241294_2/component/file_241293/15569.pdf"
+  },
+  "sovetskoe": {
+    "place": "Sovetskoe, Yenisei Ridge",
+    "country": "Russia",
+    "title": "Bul’bak et al. (2020) · Hydrocarbons in inclusions from native gold, pyrite and quartz",
+    "url": "https://doi.org/10.15372/RGG2020145",
+    "lookup": "Tables 1–3 · pp. 1265–1278 · identify peaks by table, compound, retention time and CAS/NIST as printed",
+    "files": [
+      {
+        "file": "verification.py",
+        "bytes": 28984,
+        "sha256": "83aedb51c3e480fc4476dbadab925bbeda74d1d6609c2155f5333a07b647269b"
+      },
+      {
+        "file": "literature\\sovetskoe.pdf",
+        "bytes": 4019227,
+        "sha256": "da0023917bd4bc392276550981d05557644b84cd89eb6345917a0c084ab81cfb"
+      }
+    ],
+    "download": "https://www.sibran.ru/upload/iblock/006/hydrocarbons_in_fluid_inclusions_from_native_gold_pyrite_and_quartz_of_the_sovetskoe_deposit_i_xmlns.pdf"
+  },
+  "azurite": {
+    "place": "Malbunka, Northern Territory",
+    "country": "Australia",
+    "title": "Primary diagenetic copper carbonate at Malbunka",
+    "url": "https://doi.org/10.1016/j.oregeorev.2016.11.021",
+    "lookup": "Methods and Table 3 · Azurite Inclusion Water only",
+    "files": [
+      {
+        "file": "verification.py",
+        "bytes": 28984,
+        "sha256": "83aedb51c3e480fc4476dbadab925bbeda74d1d6609c2155f5333a07b647269b"
+      }
+    ],
+    "download": "https://foro-fmf-pro.fra1.cdn.digitaloceanspaces.com/english/gen_imag/ELSEVIER/OreGeologyReviews_7December2016_Azurite_Disks.pdf#page=5"
+  },
+  "galena": {
+    "place": "Madan district, Central Rhodopes",
+    "country": "Bulgaria",
+    "title": "Piperov, Penchev & Bonev (1977) · Primary fluid inclusions in galena II",
+    "url": "https://doi.org/10.1007/BF00204506",
+    "lookup": "pp. 77–78 · abstract, liquid phase analysis and gas summary. Recover Tables 1, 2 and 4 for ion values.",
+    "files": [
+      {
+        "file": "verification.py",
+        "bytes": 28984,
+        "sha256": "83aedb51c3e480fc4476dbadab925bbeda74d1d6609c2155f5333a07b647269b"
+      }
+    ],
+    "download": "https://www.academia.edu/123975268/Primary_fluid_inclusions_in_galena_crystals_II_Chemical_composition_of_the_liquid_and_gas_phase"
+  },
+  "madan": {
+    "place": "Madan district, Central Rhodopes",
+    "country": "Bulgaria",
+    "title": "Bonev et al. (1993) · Stable isotope evidence, Madan",
+    "url": "https://www.e-sga.org/fileadmin/PDF/Conference_proceedings/SGA_Granada_1993.pdf#page=62",
+    "lookup": "SGA Granada · Experimental and δD results · Figure 2 · pooled with Piperov & Penchev (1982)",
+    "files": [
+      {
+        "file": "verification.py",
+        "bytes": 28984,
+        "sha256": "83aedb51c3e480fc4476dbadab925bbeda74d1d6609c2155f5333a07b647269b"
+      }
+    ],
+    "download": "https://www.e-sga.org/fileadmin/PDF/Conference_proceedings/SGA_Granada_1993.pdf#page=62"
+  },
+  "anglesite": {
+    "place": "Uchich, Himachal Himalaya",
+    "country": "India",
+    "title": "Rana & Sharma · ECROFI 2021",
+    "url": "https://iris.unito.it/retrieve/e27ce432-4b1a-2581-e053-d805fe0acbaa/Abstract-book%20ecrofi%202021.pdf",
+    "lookup": "Fluid inclusion systematics in anglesite · abstract p. 53 · PDF p. 59",
+    "files": [
+      {
+        "file": "verification.py",
+        "bytes": 28984,
+        "sha256": "83aedb51c3e480fc4476dbadab925bbeda74d1d6609c2155f5333a07b647269b"
+      },
+      {
+        "file": "literature\\anglesite.pdf",
+        "bytes": 3237576,
+        "sha256": "71a26abe62d33ded2a19eb729e65ad1d6351164b7c7697a0ef720d4822021941"
+      }
+    ],
+    "download": "https://iris.unito.it/retrieve/e27ce432-4b1a-2581-e053-d805fe0acbaa/Abstract-book%20ecrofi%202021.pdf"
+  },
+  "actinolite": {
+    "place": "Western Tianshan",
+    "country": "China",
+    "title": "Zhang et al. (2024) · Water and methane in carbonated eclogite",
+    "url": "https://doi.org/10.1038/s42004-024-01355-4",
+    "lookup": "Actinolite · Figs. 3a–d, f and 5c · Type 1 and 2 descriptions",
+    "files": [
+      {
+        "file": "verification.py",
+        "bytes": 28984,
+        "sha256": "83aedb51c3e480fc4476dbadab925bbeda74d1d6609c2155f5333a07b647269b"
+      },
+      {
+        "file": "literature\\actinolite.pdf",
+        "bytes": 9674343,
+        "sha256": "bdbf9d3398699c480de1760528194dabb7dc075a82ea3d4d5d002e5b70786f4e"
+      }
+    ],
+    "download": "https://www.nature.com/articles/s42004-024-01355-4.pdf"
+  },
+  "chromites": {
+    "place": "Santa Elena Peninsula",
+    "country": "Costa Rica",
+    "title": "Zaccarini et al. (2025) · Raman study of ophiolitic chromitites",
+    "url": "https://doi.org/10.3390/min15040335",
+    "lookup": "Sample JAG5 · Figs. 3A, 4 and 7 · Raman results pp. 10–11",
+    "files": [
+      {
+        "file": "verification.py",
+        "bytes": 28984,
+        "sha256": "83aedb51c3e480fc4476dbadab925bbeda74d1d6609c2155f5333a07b647269b"
+      },
+      {
+        "file": "literature\\chromites.pdf",
+        "bytes": 9591038,
+        "sha256": "c7d830ec75ce0d52a5542ca88a6828a51e2e769cdc47bfc88d786e5bedb4ddda"
+      }
+    ],
+    "download": "https://real.mtak.hu/217244/1/Zaccarini_etal2025_minerals-15-00335.pdf"
+  },
+  "sri-corundum": {
+    "place": "Gem gravels of three districts",
+    "country": "Sri Lanka",
+    "title": "De Maesschalck & Oen · Fluid and mineral inclusions in corundum",
+    "url": "https://rruff.geo.arizona.edu/doclib/MinMag/Volume_53/53-373-539.pdf",
+    "lookup": "Mineralogical Magazine 53 · pp. 539–542 · Raman and melting results",
+    "files": [
+      {
+        "file": "verification.py",
+        "bytes": 28984,
+        "sha256": "83aedb51c3e480fc4476dbadab925bbeda74d1d6609c2155f5333a07b647269b"
+      }
+    ],
+    "download": "https://rruff.geo.arizona.edu/doclib/MinMag/Volume_53/53-373-539.pdf"
+  },
+  "rutile-india": {
+    "place": "Kumiloothu, Madurai Block",
+    "country": "India",
+    "title": "Ohyama et al. (2008) · Carbonic inclusions in ultrahigh-temperature granulite",
+    "url": "https://doi.org/10.2465/jmps.080116b",
+    "lookup": "p. 275 · Figs. 2–4 · CO2 density estimates",
+    "files": [
+      {
+        "file": "verification.py",
+        "bytes": 28984,
+        "sha256": "83aedb51c3e480fc4476dbadab925bbeda74d1d6609c2155f5333a07b647269b"
+      },
+      {
+        "file": "literature\\rutile-india.pdf",
+        "bytes": 1745835,
+        "sha256": "dc3af03ffd0520c788cbf3a14f7422a5f01eb7873207b9b1eac52a6e5329f65a"
+      }
+    ],
+    "download": "https://www.jstage.jst.go.jp/article/jmps/103/4/103_080116b/_pdf/-char/en"
+  },
+  "tsavorite": {
+    "place": "Merelani region (attributed)",
+    "country": "Tanzania",
+    "title": "Thomas et al. (2018) · V-bearing green grossular",
+    "url": "https://doi.org/10.1007/s00710-018-0563-1",
+    "lookup": "Sample 3 · Fig. 7 and manuscript pp. 13–14 · transparent tsavorite",
+    "files": [
+      {
+        "file": "verification.py",
+        "bytes": 28984,
+        "sha256": "83aedb51c3e480fc4476dbadab925bbeda74d1d6609c2155f5333a07b647269b"
+      }
+    ],
+    "download": "https://gfzpublic.gfz.de/pubman/item/item_3391898_8/component/file_3561890/3391898.pdf"
+  },
+  "morganite": {
+    "place": "Muiane pegmatite",
+    "country": "Mozambique",
+    "title": "Thomas & Davidson (2010) · Hambergite-bearing morganite",
+    "url": "https://doi.org/10.1007/s00710-010-0132-8",
+    "lookup": "Secondary inclusions · Fig. 1b and n=10 homogenization paragraph",
+    "files": [
+      {
+        "file": "verification.py",
+        "bytes": 28984,
+        "sha256": "83aedb51c3e480fc4476dbadab925bbeda74d1d6609c2155f5333a07b647269b"
+      }
+    ],
+    "download": "https://gfzpublic.gfz.de/rest/items/item_242416_1/component/file_242415/content"
+  },
+  "pectolite": {
+    "place": "Samail ophiolite",
+    "country": "Oman",
+    "title": "Eslami et al. (2025) · Xonotlite and pectolite in rodingites",
+    "url": "https://doi.org/10.1016/j.lithos.2025.108160",
+    "lookup": "p. 9 · single-phase inclusions in pectolite · Figs. 10–11",
+    "files": [
+      {
+        "file": "verification.py",
+        "bytes": 28984,
+        "sha256": "83aedb51c3e480fc4476dbadab925bbeda74d1d6609c2155f5333a07b647269b"
+      },
+      {
+        "file": "literature\\pectolite.pdf",
+        "bytes": 1746092,
+        "sha256": "9f837ab9ba55669c570963a15261536afb5b5973891d778ff4633331e4330e07"
+      }
+    ],
+    "download": "https://boa.unimib.it/bitstream/10281/559494/5/Eslami%20et%20al-2025-Lithos-VoR.pdf"
+  },
+  "prehnite": {
+    "place": "Üllés–Ruzsa–Bordány",
+    "country": "Hungary",
+    "title": "Szabó et al. (2009) · Kecel Basalt reservoir paleofluids",
+    "url": "https://doi.org/10.1556/CEuGeol.52.2009.3-4.6",
+    "lookup": "Type 3 veins · Fig. 10e · PDF p. 17",
+    "files": [
+      {
+        "file": "verification.py",
+        "bytes": 28984,
+        "sha256": "83aedb51c3e480fc4476dbadab925bbeda74d1d6609c2155f5333a07b647269b"
+      },
+      {
+        "file": "literature\\prehnite.pdf",
+        "bytes": 5460789,
+        "sha256": "3b4ae2d6a868e4f7f8723627b3c9e8c228c486c57d18210a6d5c324b067e583f"
+      }
+    ],
+    "download": "https://real.mtak.hu/55031/1/ceugeol.52.2009.3-4.6.pdf"
+  },
+  "thenardite": {
+    "place": "New Agorgott, Taoudenni",
+    "country": "Mali",
+    "title": "Canals-Sabaté et al. · Thenardite inclusions",
+    "url": "https://rruff.geo.arizona.edu/doclib/MinMag/Volume_54/54-375-305.pdf",
+    "lookup": "Mineralogical Magazine 54 · p. 305 · natural inclusions before experimental heating",
+    "files": [
+      {
+        "file": "verification.py",
+        "bytes": 28984,
+        "sha256": "83aedb51c3e480fc4476dbadab925bbeda74d1d6609c2155f5333a07b647269b"
+      }
+    ],
+    "download": "https://rruff.geo.arizona.edu/doclib/MinMag/Volume_54/54-375-305.pdf"
+  },
+  "Austria-SV3": {
+    "place": "St. Veit im Pongau",
+    "country": "Austria",
+    "title": "Kucha et al. · Tetrahedrite-hosted inclusions in the Greywacke Zone",
+    "url": "https://doi.org/10.1016/j.oregeorev.2008.10.004",
+    "lookup": "§6.3 · sample-specific text · Figs. 6–7 and Table 4",
+    "files": [
+      {
+        "file": "verification.py",
+        "bytes": 28984,
+        "sha256": "83aedb51c3e480fc4476dbadab925bbeda74d1d6609c2155f5333a07b647269b"
+      },
+      {
+        "file": "literature\\tetrahedrite.pdf",
+        "bytes": 959637,
+        "sha256": "ed7d6465623ad80c480008588a8d8ef3ee313aab46d14a9f692d5d944c2e062a"
+      }
+    ],
+    "download": "https://pure.unileoben.ac.at/ws/portalfiles/portal/599494/Gold_oxysulphides_in_copper_deposits_of_the_Greywacke_Zone_Austria._A_mineral_chemical_and_infrared_fluid_inclusion_study.pdf"
+  },
+  "Austria-LA1": {
+    "place": "Larzenbach",
+    "country": "Austria",
+    "title": "Kucha et al. · Tetrahedrite-hosted inclusions in the Greywacke Zone",
+    "url": "https://doi.org/10.1016/j.oregeorev.2008.10.004",
+    "lookup": "§6.3 · sample-specific text · Figs. 6–7 and Table 4",
+    "files": [
+      {
+        "file": "verification.py",
+        "bytes": 28984,
+        "sha256": "83aedb51c3e480fc4476dbadab925bbeda74d1d6609c2155f5333a07b647269b"
+      },
+      {
+        "file": "literature\\tetrahedrite.pdf",
+        "bytes": 959637,
+        "sha256": "ed7d6465623ad80c480008588a8d8ef3ee313aab46d14a9f692d5d944c2e062a"
+      }
+    ],
+    "download": "https://pure.unileoben.ac.at/ws/portalfiles/portal/599494/Gold_oxysulphides_in_copper_deposits_of_the_Greywacke_Zone_Austria._A_mineral_chemical_and_infrared_fluid_inclusion_study.pdf"
+  },
+  "wurtzite": {
+    "place": "Middle Mariana Trough",
+    "country": "Western Pacific Ocean",
+    "title": "Iwaida & Ueno (2005) · Mariana Trough seafloor deposits",
+    "url": "https://www.jstage.jst.go.jp/article/jamstecr/1/0/1_1/_pdf",
+    "lookup": "JAMSTEC Report 1 · p. 10 · final ice melting paragraph",
+    "files": [
+      {
+        "file": "verification.py",
+        "bytes": 28984,
+        "sha256": "83aedb51c3e480fc4476dbadab925bbeda74d1d6609c2155f5333a07b647269b"
+      },
+      {
+        "file": "literature\\wurtzite.pdf",
+        "bytes": 1073595,
+        "sha256": "bffa4394c1374e897692fa2129acb48d803f09d3b70e3ae08f493709196ff661"
+      }
+    ],
+    "download": "https://www.jstage.jst.go.jp/article/jamstecr/1/0/1_1/_pdf"
+  },
+  "titanite": {
+    "place": "Arkaroola, northern Flinders Ranges",
+    "country": "Australia",
+    "title": "Aiglsperger (2010) · Diopside–titanite veins",
+    "url": "https://pureadmin.unileoben.ac.at/WS/portalfiles/portal/2216304/AC08056580n01vt.pdf",
+    "lookup": "Diploma thesis · English abstract · titanite in three vein types",
+    "files": [
+      {
+        "file": "verification.py",
+        "bytes": 28984,
+        "sha256": "83aedb51c3e480fc4476dbadab925bbeda74d1d6609c2155f5333a07b647269b"
+      }
+    ],
+    "download": "https://pureadmin.unileoben.ac.at/WS/portalfiles/portal/2216304/AC08056580n01vt.pdf"
+  },
+  "dioptase": {
+    "place": "Saldán, Córdoba",
+    "country": "Argentina",
+    "title": "Copper mineralization in marble near Saldán (2011)",
+    "url": "https://doi.org/10.3190/jgeosci.102",
+    "lookup": "§5.3 · Fig. 8 · pp. 309–310",
+    "files": [
+      {
+        "file": "verification.py",
+        "bytes": 28984,
+        "sha256": "83aedb51c3e480fc4476dbadab925bbeda74d1d6609c2155f5333a07b647269b"
+      }
+    ],
+    "download": "https://www.jgeosci.org/detail/jgeosci.102"
+  },
+  "tsumeb": {
+    "place": "Tsumeb, second oxidation zone",
+    "country": "Namibia",
+    "title": "Gilg et al. (2003) · Secondary oxidation minerals at Tsumeb",
+    "url": "https://acta.bibl.u-szeged.hu/31465/1/mineralogica_as_002_078-079.pdf",
+    "lookup": "Acta Mineralogica-Petrographica abstract · p. 78 · fluid inclusion paragraphs",
+    "files": [
+      {
+        "file": "verification.py",
+        "bytes": 28984,
+        "sha256": "83aedb51c3e480fc4476dbadab925bbeda74d1d6609c2155f5333a07b647269b"
+      },
+      {
+        "file": "literature\\tsumeb.pdf",
+        "bytes": 2657132,
+        "sha256": "4ade0a16fc88957b1b2581d4f56e64bef2f77f40a42fa5c8e4886568bf7de5e3"
+      }
+    ],
+    "download": "https://acta.bibl.u-szeged.hu/31465/1/mineralogica_as_002_078-079.pdf"
+  },
+  "martha": {
+    "place": "Mina Martha, Santa Cruz",
+    "country": "Argentina",
+    "title": "Rios et al. (2006) · Infrared microscopy, microthermometry and synchrotron XRF",
+    "url": "https://doi.org/10.1016/j.apgeochem.2006.02.011",
+    "lookup": "§3.1 · Fig. 2a,b · Table 1 · pyrargyrite only",
+    "files": [
+      {
+        "file": "verification.py",
+        "bytes": 28984,
+        "sha256": "83aedb51c3e480fc4476dbadab925bbeda74d1d6609c2155f5333a07b647269b"
+      }
+    ],
+    "download": "https://www.researchgate.net/publication/223176656_Combined_investigations_of_fluid_inclusions_in_opaque_ore_minerals_by_NIRSWIR_microscopy_and_microthermometry_and_synchrotron_radiation_X-ray_fluorescence"
+  },
+  "ramal": {
+    "place": "Orcopampa, Calera vein system",
+    "country": "Peru",
+    "title": "Gibson (1992) · Orcopampa bonanza silver-gold veins",
+    "url": "https://scholarwolf.unr.edu/server/api/core/bitstreams/0b96bd84-c8a9-42df-bb32-6949dceae823/content",
+    "lookup": "Table 6 · p. 150 (PDF p. 162) · CCG-14 pyrargyrite 1 and 2 · compare p. 97",
+    "files": [
+      {
+        "file": "verification.py",
+        "bytes": 28984,
+        "sha256": "83aedb51c3e480fc4476dbadab925bbeda74d1d6609c2155f5333a07b647269b"
+      },
+      {
+        "file": "literature\\ramal.pdf",
+        "bytes": 10855437,
+        "sha256": "e55df4ff89f62b910f6bdb08489480f125421e21be6b5f4f8b45808799ea7a4f"
+      }
+    ],
+    "download": "https://scholarwolf.unr.edu/server/api/core/bitstreams/0b96bd84-c8a9-42df-bb32-6949dceae823/content"
+  },
+  "proustite": {
+    "place": "Montezuma district, Colorado",
+    "country": "United States",
+    "title": "Pyanoe (2015) · Fluid inclusions in Cordilleran veins",
+    "url": "https://mountainscholar.org/bitstream/handle/10217/170310/Pyanoe_colostate_0053N_13279.pdf",
+    "lookup": "§6.2 · Fig. 6.2.1F caption and p. 73 · pooled silver mineral data in Appendix C excluded",
+    "files": [
+      {
+        "file": "verification.py",
+        "bytes": 28984,
+        "sha256": "83aedb51c3e480fc4476dbadab925bbeda74d1d6609c2155f5333a07b647269b"
+      },
+      {
+        "file": "literature\\proustite.pdf",
+        "bytes": 5211491,
+        "sha256": "f76fbb48362b3979b8e345247746063a847cdaa3e4679b3ea9aea22bf91f7937"
+      }
+    ],
+    "download": "https://mountainscholar.org/bitstream/handle/10217/170310/Pyanoe_colostate_0053N_13279.pdf"
+  },
+  "Lusaka-S6": {
+    "place": "Excelsior",
+    "country": "Zambia",
+    "title": "Boni et al. · The carbonate-hosted willemite prospects of the Zambezi Metamorphic Belt (Zambia)",
+    "url": "https://doi.org/10.1007/s00126-011-0338-7",
+    "lookup": "ESM 6 · p. 1 · panel, sample and inclusion number",
+    "files": [
+      {
+        "file": "pass117.py",
+        "bytes": 28191,
+        "sha256": "389ebda201736d6e6db4da58f58e10d221024c1681c64bb44abbfcf21df79a8a"
+      },
+      {
+        "file": "literature\\zambia6.pdf",
+        "bytes": 24799,
+        "sha256": "efb08896da3c02480ec07f1d06e9278fde8c2f88a4ba37bfe111f268389458b7"
+      }
+    ],
+    "download": "https://static-content.springer.com/esm/art%3A10.1007%2Fs00126-011-0338-7/MediaObjects/126_2011_338_MOESM6_ESM.pdf"
+  },
+  "Lusaka-S7": {
+    "place": "Star Zinc",
+    "country": "Zambia",
+    "title": "Boni et al. · The carbonate-hosted willemite prospects of the Zambezi Metamorphic Belt (Zambia)",
+    "url": "https://doi.org/10.1007/s00126-011-0338-7",
+    "lookup": "ESM 7 · p. 1 · panel, sample and inclusion number",
+    "files": [
+      {
+        "file": "pass117.py",
+        "bytes": 28191,
+        "sha256": "389ebda201736d6e6db4da58f58e10d221024c1681c64bb44abbfcf21df79a8a"
+      },
+      {
+        "file": "literature\\zambia7.pdf",
+        "bytes": 25876,
+        "sha256": "bb60be1627e17ec884bb62c54dabbd82cdd1ee1e0c621c6cf5e5401581d020dd"
+      }
+    ],
+    "download": "https://static-content.springer.com/esm/art%3A10.1007%2Fs00126-011-0338-7/MediaObjects/126_2011_338_MOESM7_ESM.pdf"
+  },
+  "Lusaka-Star": {
+    "place": "Star Zinc",
+    "country": "Zambia",
+    "title": "Boni et al. · The carbonate-hosted willemite prospects of the Zambezi Metamorphic Belt (Zambia)",
+    "url": "https://doi.org/10.1007/s00126-011-0338-7",
+    "lookup": "Table 3 · crush–leach · printed data row, sample and mineral. Compare Fig. 15 discussion.",
+    "files": [
+      {
+        "file": "pass117.py",
+        "bytes": 28191,
+        "sha256": "389ebda201736d6e6db4da58f58e10d221024c1681c64bb44abbfcf21df79a8a"
+      }
+    ],
+    "download": "https://www.academia.edu/4742586/The_carbonate_hosted_willemite_prospects_of_the_Zambezi_Metamorphic_Belt_Zambia"
+  },
+  "Lusaka-Exc": {
+    "place": "Excelsior",
+    "country": "Zambia",
+    "title": "Boni et al. · The carbonate-hosted willemite prospects of the Zambezi Metamorphic Belt (Zambia)",
+    "url": "https://doi.org/10.1007/s00126-011-0338-7",
+    "lookup": "Table 3 · crush–leach · printed data row, sample and mineral. Compare Fig. 15 discussion.",
+    "files": [
+      {
+        "file": "pass117.py",
+        "bytes": 28191,
+        "sha256": "389ebda201736d6e6db4da58f58e10d221024c1681c64bb44abbfcf21df79a8a"
+      }
+    ],
+    "download": "https://www.academia.edu/4742586/The_carbonate_hosted_willemite_prospects_of_the_Zambezi_Metamorphic_Belt_Zambia"
+  },
+  "Lastarria": {
+    "place": "Lastarria volcanic complex · fumarolic field",
+    "country": "Chile–Argentina border",
+    "title": "Aguilera et al. (2016) · Hydrothermal alteration, fumarolic deposits and fluids from Lastarria Volcanic Complex",
+    "url": "https://doi.org/10.5027/andgeoV43n2-a02",
+    "lookup": "Fig. 10b–c and p. 188 · Table 6 · distinguish inclusion analyses from condensates",
+    "files": [
+      {
+        "file": "pass117.py",
+        "bytes": 28191,
+        "sha256": "389ebda201736d6e6db4da58f58e10d221024c1681c64bb44abbfcf21df79a8a"
+      },
+      {
+        "file": "literature\\lastarria.pdf",
+        "bytes": 4329390,
+        "sha256": "47dc592882ba9748ec4c7e5e3077d6434083b5a494b757957becb65d5324277a"
+      }
+    ],
+    "download": "https://www.scielo.cl/pdf/andgeol/v43n2/art02.pdf#page=23"
+  },
+  "Release": {
+    "place": "Sample origin unverified",
+    "country": "Unspecified",
+    "title": "Zeng et al. (2019) · Review of metal ions in sphalerite flotation",
+    "url": "https://html.rhhz.net/KCBHYLY/html/3ccfdd15-8118-4f1f-8929-33b96fe49729.htm",
+    "lookup": "DOI 10.13779/j.cnki.issn1001-0076.2019.02.017 · Table 1 · refs. 11–15. Bornite ref. 15 is Deng et al. (2013), DOI 10.1007/s12613-013-0801-9.",
+    "files": [
+      {
+        "file": "pass117.py",
+        "bytes": 28191,
+        "sha256": "389ebda201736d6e6db4da58f58e10d221024c1681c64bb44abbfcf21df79a8a"
+      }
+    ],
+    "download": ""
+  },
+  "Sylvite": {
+    "place": "Deposits unspecified in passage",
+    "country": "Unspecified",
+    "title": "Fluid Inclusion Research, Vol. 12 (1979) · English translation · Sylvite",
+    "url": "https://cms.eas.ualberta.ca/pacrofi/wp-content/uploads/sites/29/2024/06/Pacrofi_Vol12_1979d.pdf#page=8",
+    "lookup": "Printed pp. 232–233 · Sylvite · individual gas inclusions and solutions",
+    "files": [
+      {
+        "file": "pass117.py",
+        "bytes": 28191,
+        "sha256": "389ebda201736d6e6db4da58f58e10d221024c1681c64bb44abbfcf21df79a8a"
+      },
+      {
+        "file": "literature\\syl-pass.pdf",
+        "bytes": 8481281,
+        "sha256": "5f892f19fa6cbf414c981cc29b53b484fa5c05b61ac54c787ab0c45a9419e01c"
+      }
+    ],
+    "download": ""
+  },
+  "Biryuzkan": {
+    "place": "Biryuzkan and Kalmakyr",
+    "country": "Central Asia",
+    "title": "Dorogovin and Menchinskaya (1973) · Liquid inclusions in turquoise and their homogenization temperature",
+    "url": "https://cms.eas.ualberta.ca/pacrofi/wp-content/uploads/sites/29/2024/06/Pacrofi_Vol7_1974a.pdf#page=53",
+    "lookup": "Fluid Inclusion Research, Vol. 7, p. 40 · translated abstract of Zapiski 102(6), pp. 712–713 · CA 80, 72716n",
+    "files": [
+      {
+        "file": "pass117.py",
+        "bytes": 28191,
+        "sha256": "389ebda201736d6e6db4da58f58e10d221024c1681c64bb44abbfcf21df79a8a"
+      },
+      {
+        "file": "literature\\turq-pass.pdf",
+        "bytes": 10727788,
+        "sha256": "a777b174fce1690a6de6775cd8be2d532b3cfc339e01d3119ce7b969cef00cc6"
+      }
+    ],
+    "download": ""
+  },
+  "Colorados": {
+    "place": "Los Colorados, Chilean Iron Belt",
+    "country": "Chile",
+    "title": "Knipping et al. · Trace elements in magnetite from massive iron oxide-apatite deposits",
+    "url": "https://doi.org/10.1016/j.gca.2015.08.010",
+    "lookup": "§5.3 and Fig. 6 · LC-05-106 · small polycrystalline inclusion",
+    "files": [
+      {
+        "file": "pass117.py",
+        "bytes": 28191,
+        "sha256": "389ebda201736d6e6db4da58f58e10d221024c1681c64bb44abbfcf21df79a8a"
+      }
+    ],
+    "download": "https://researchportal.murdoch.edu.au/esploro/outputs/journalArticle/Trace-elements-in-magnetite-from-massive/991005545047207891"
+  },
+  "Üllés": {
+    "place": "Üllés-61, Pannonian Basin",
+    "country": "Hungary",
+    "title": "Szabó et al. (2016) · Palaeofluid evolution in a fractured basalt hosted reservoir",
+    "url": "https://doi.org/10.4154/gc.2016.25",
+    "lookup": "Table 3 · last row p. 287 and text p. 288 · Fig. 5",
+    "files": [
+      {
+        "file": "pass117.py",
+        "bytes": 28191,
+        "sha256": "389ebda201736d6e6db4da58f58e10d221024c1681c64bb44abbfcf21df79a8a"
+      },
+      {
+        "file": "literature\\heul-pass.pdf",
+        "bytes": 3622054,
+        "sha256": "2efce122f6a15517ea9dc35b46ca7bfc6667aed9ccac0818013f6525939e57bd"
+      }
+    ],
+    "download": "https://www.geologia-croatica.hr/index.php/GC/article/download/gc.2016.25/pdf/0#page=7"
+  },
+  "GSL-Mir": {
+    "place": "Great Salt Lake, Utah",
+    "country": "United States",
+    "title": "Gill et al. (2023) · Mirabilite fluid inclusions",
+    "url": "https://doi.org/10.1130/G51256.1",
+    "lookup": "Fig. 3 and supplementary Fig. S2C · liquid spectrum compared with host and brine",
+    "files": [
+      {
+        "file": "pass117.py",
+        "bytes": 28191,
+        "sha256": "389ebda201736d6e6db4da58f58e10d221024c1681c64bb44abbfcf21df79a8a"
+      },
+      {
+        "file": "literature\\mirabilis.pdf",
+        "bytes": 1454981,
+        "sha256": "1987b801d91a1f4685c0fe4e12d4d926d72c645e529982d3a128c631f6860160"
+      },
+      {
+        "file": "literature\\mirabilis-extra.pdf",
+        "bytes": 786667,
+        "sha256": "0b48c659c1198f0c9be793c0a6a33d9b1b12940abf03775a3c517b6fcecd9564"
+      }
+    ],
+    "download": "https://doi.org/10.1130/GEOL.S.23342066"
+  },
+  "Altai-Ar": {
+    "place": "Chinese Altai",
+    "country": "China",
+    "title": "Fluid inclusion 40Ar/39Ar geochronology of andalusite from syn-tectonic quartz veins",
+    "url": "https://doi.org/10.1016/j.gca.2022.01.025",
+    "lookup": "Abstract · three samples · successive crushing fractions",
+    "files": [
+      {
+        "file": "pass117.py",
+        "bytes": 28191,
+        "sha256": "389ebda201736d6e6db4da58f58e10d221024c1681c64bb44abbfcf21df79a8a"
+      }
+    ],
+    "download": ""
+  },
+  "Peña": {
+    "place": "Peña Blanca, Chihuahua",
+    "country": "Mexico",
+    "title": "Lueth et al. · Sour gas hydrothermal jarosite",
+    "url": "https://www.sciencedirect.com/science/article/pii/S0009254104003961",
+    "lookup": "Abstract · jarosite filling temperature",
+    "files": [
+      {
+        "file": "pass117.py",
+        "bytes": 28191,
+        "sha256": "389ebda201736d6e6db4da58f58e10d221024c1681c64bb44abbfcf21df79a8a"
+      }
+    ],
+    "download": ""
+  },
+  "Alamas": {
+    "place": "Alamas, Xinjiang",
+    "country": "China",
+    "title": "Geochemistry and petrology of nephrite from Alamas, Xinjiang, NW China",
+    "url": "https://doi.org/10.1016/j.jseaes.2011.05.012",
+    "lookup": "Abstract · tremolite-hosted homogenization measurements",
+    "files": [
+      {
+        "file": "pass117.py",
+        "bytes": 28191,
+        "sha256": "389ebda201736d6e6db4da58f58e10d221024c1681c64bb44abbfcf21df79a8a"
+      }
+    ],
+    "download": ""
+  },
+  "Bergslagen": {
+    "place": "Bastnäs-type deposits, Bergslagen",
+    "country": "Sweden",
+    "title": "Origin of REE mineralization in the Bastnäs-type deposits, Bergslagen",
+    "url": "https://doi.org/10.1007/s00126-014-0553-0",
+    "lookup": "Indexed paper text · search for “inclusions in tremolite” and 6.3",
+    "files": [
+      {
+        "file": "pass117.py",
+        "bytes": 28191,
+        "sha256": "389ebda201736d6e6db4da58f58e10d221024c1681c64bb44abbfcf21df79a8a"
+      }
+    ],
+    "download": "https://www.academia.edu/121003600/Origin_of_REE_mineralization_in_the_Bastn%C3%A4s_type_Fe_REE_Cu_Mo_Bi_Au_deposits_Bergslagen_Sweden"
+  },
+  "Angouran": {
+    "place": "Angouran",
+    "country": "Iran",
+    "title": "Characterisation of the nonsulphide zinc ore at Angouran, Northwestern Iran, and its genetic aspects",
+    "url": "https://publikationen.bibliothek.kit.edu/1000008818",
+    "lookup": "Second-stage smithsonite · SM2 paragraph following Fig. 1",
+    "files": [
+      {
+        "file": "pass117.py",
+        "bytes": 28191,
+        "sha256": "389ebda201736d6e6db4da58f58e10d221024c1681c64bb44abbfcf21df79a8a"
+      }
+    ],
+    "download": "https://www.researchgate.net/publication/227092857_Characterisation_of_the_nonsulphide_zinc_ore_at_Angouran_Northwestern_Iran_and_its_genetic_aspects"
+  },
+  "Königshain": {
+    "place": "Königshain",
+    "country": "Germany",
+    "title": "Thomas et al. · Königshain pegmatites",
+    "url": "https://doi.org/10.1007/s00410-008-0349-2",
+    "lookup": "Late stage · one-phase inclusions in stilbite-Ca",
+    "files": [
+      {
+        "file": "pass117.py",
+        "bytes": 28191,
+        "sha256": "389ebda201736d6e6db4da58f58e10d221024c1681c64bb44abbfcf21df79a8a"
+      }
+    ],
+    "download": "https://gfzpublic.gfz-potsdam.de/pubman/item/item_237668_1/component/file_237667/12118.pdf#page=16"
+  },
+  "Opal-GIA": {
+    "place": "Exact mine unspecified",
+    "country": "Mexico",
+    "title": "Rizzo (2021) · Opal with Fluid Inclusion and Mobile Bubble",
+    "url": "https://www.gia.edu/gems-gemology/spring-2021-microworld-opal-with-fluid-inclusion-and-mobile-bubble",
+    "lookup": "Photomicrographs and text",
+    "files": [
+      {
+        "file": "pass117.py",
+        "bytes": 28191,
+        "sha256": "389ebda201736d6e6db4da58f58e10d221024c1681c64bb44abbfcf21df79a8a"
+      }
+    ],
+    "download": ""
+  },
+  "Elephant": {
+    "place": "Elephant Head, Nevada",
+    "country": "United States",
+    "title": "USGS Bulletin 2009 · Geochemistry and Geology of Gold in Jasperoid",
+    "url": "https://pubs.usgs.gov/bul/2009/report.pdf#page=27",
+    "lookup": "Printed p. 21 · hemimorphite",
+    "files": [
+      {
+        "file": "pass117.py",
+        "bytes": 28191,
+        "sha256": "389ebda201736d6e6db4da58f58e10d221024c1681c64bb44abbfcf21df79a8a"
+      },
+      {
+        "file": "literature\\hem-pass.pdf",
+        "bytes": 25252540,
+        "sha256": "7f4c9727f4efb62f9551fa2baf4bdec4c1fdaa9d542eec0c9292e2d60e6de57e"
+      }
+    ],
+    "download": ""
+  },
+  "Ponte": {
+    "place": "Ponte da Raiz, Minas Gerais",
+    "country": "Brazil",
+    "title": "Características físico-químicas dos fluidos mineralizantes do pegmatito Ponte da Raiz",
+    "url": "https://repositorio.usp.br/directbitstream/ceb124d9-2b16-402d-8d6e-6d2dfee27a57/1798370.pdf",
+    "lookup": "Methods and Table 1 · berilo · água-marinha e heliodoro",
+    "files": [
+      {
+        "file": "pass117.py",
+        "bytes": 28191,
+        "sha256": "389ebda201736d6e6db4da58f58e10d221024c1681c64bb44abbfcf21df79a8a"
+      }
+    ],
+    "download": ""
+  },
+  "Belovo": {
+    "place": "Belovo mine waste",
+    "country": "Russia",
+    "title": "Bortnikova et al. (2024) · Composition of gases in the interporous space of technogenic bodies",
+    "url": "https://doi.org/10.15372/GiG2024120",
+    "lookup": "Russian pp. 1386–93 · Figs. 2, 4 and Tables 1–3 · English DOI 10.2113/rgg20244709. Exclude air samples in Table 4.",
+    "files": [
+      {
+        "file": "pass101.py",
+        "bytes": 26679,
+        "sha256": "a58a30f843b859392d1562f2102ab1a54d299558b69db177879eb61c2b9bdc01"
+      },
+      {
+        "file": "literature\\bort101.pdf",
+        "bytes": 3198150,
+        "sha256": "b8cf3e2816affdcee1f3b3c0ef7232434a0e4bc1ae100e71085c557a17fd0551"
+      }
+    ],
+    "download": "https://www.sibran.ru/upload/iblock/d3d/d3d7c0d03491e1c22f8613906051a39f.pdf#page=6"
+  },
+  "Tuva": {
+    "place": "Tuvakobalt waste trenches, Khovu-Aksy",
+    "country": "Russia",
+    "title": "Bortnikova et al. (2024) · Composition of gases in the interporous space of technogenic bodies",
+    "url": "https://doi.org/10.15372/GiG2024120",
+    "lookup": "Russian pp. 1386–93 · Figs. 2, 4 and Tables 1–3 · English DOI 10.2113/rgg20244709. Exclude air samples in Table 4.",
+    "files": [
+      {
+        "file": "pass101.py",
+        "bytes": 26679,
+        "sha256": "a58a30f843b859392d1562f2102ab1a54d299558b69db177879eb61c2b9bdc01"
+      },
+      {
+        "file": "literature\\bort101.pdf",
+        "bytes": 3198150,
+        "sha256": "b8cf3e2816affdcee1f3b3c0ef7232434a0e4bc1ae100e71085c557a17fd0551"
+      }
+    ],
+    "download": "https://www.sibran.ru/upload/iblock/d3d/d3d7c0d03491e1c22f8613906051a39f.pdf#page=6"
+  },
+  "Anth-GC": {
+    "place": "Sulfide deposits · two countries combined",
+    "country": "Finland and India",
+    "title": "Kepezhinskas and Tomilenko (1982) · Composition of fluid inclusions in cordierite–anthophyllite wall rocks",
+    "url": "https://cms.eas.ualberta.ca/pacrofi/wp-content/uploads/sites/29/2024/06/Pacrofi_Vol15_1982b.pdf#page=43",
+    "lookup": "Fluid Inclusion Research vol. 15 · printed p. 108, abstract by A.K. · Zapiski 111(5), 546–551 (Russian)",
+    "files": [
+      {
+        "file": "pass101.py",
+        "bytes": 26679,
+        "sha256": "a58a30f843b859392d1562f2102ab1a54d299558b69db177879eb61c2b9bdc01"
+      },
+      {
+        "file": "literature\\anth101.pdf",
+        "bytes": 12538750,
+        "sha256": "b38d0bf08b6f5feb2e40162ac3162943a12378a7fd9510ba4dd169c634a2237d"
+      }
+    ],
+    "download": ""
+  },
+  "Sary-T": {
+    "place": "Sarykulboldy, Central Kazakhstan",
+    "country": "Kazakhstan",
+    "title": "Samsonov and Menchinskiy (1977) · Sarykulboldy chrysoprase",
+    "url": "https://cms.eas.ualberta.ca/pacrofi/wp-content/uploads/sites/29/2024/06/Pacrofi_Vol13_1980c.pdf#page=74",
+    "lookup": "Fluid Inclusion Research vol. 13, p. 219 · Russian original pp. 147–152",
+    "files": [
+      {
+        "file": "pass101.py",
+        "bytes": 26679,
+        "sha256": "a58a30f843b859392d1562f2102ab1a54d299558b69db177879eb61c2b9bdc01"
+      },
+      {
+        "file": "literature\\kaz101.pdf",
+        "bytes": 12095699,
+        "sha256": "4d3d4c8d02f96f6cdec371fc09fecdc69164e18aa202ad48b94ddbb0c107a925"
+      }
+    ],
+    "download": ""
+  },
+  "Sary-L": {
+    "place": "Sarykulboldy, Central Kazakhstan",
+    "country": "Kazakhstan",
+    "title": "Osipov and Klimovitskaya (1977) · Formation of chrysoprase at Sarykulboldy",
+    "url": "https://cms.eas.ualberta.ca/pacrofi/wp-content/uploads/sites/29/2024/06/Pacrofi_Vol13_1980c.pdf#page=36",
+    "lookup": "Fluid Inclusion Research vol. 13, p. 181 and vol. 11, p. 157 (CA 91:24221c) · Russian original pp. 153–164",
+    "files": [
+      {
+        "file": "pass101.py",
+        "bytes": 26679,
+        "sha256": "a58a30f843b859392d1562f2102ab1a54d299558b69db177879eb61c2b9bdc01"
+      },
+      {
+        "file": "literature\\kaz101.pdf",
+        "bytes": 12095699,
+        "sha256": "4d3d4c8d02f96f6cdec371fc09fecdc69164e18aa202ad48b94ddbb0c107a925"
+      },
+      {
+        "file": "literature\\kaz101b.pdf",
+        "bytes": 11490956,
+        "sha256": "2c628e36d7ad46f9b44a024ccc99abda4e42f222f024177984dc554e0cdcf41a"
+      }
+    ],
+    "download": "https://cms.eas.ualberta.ca/pacrofi/wp-content/uploads/sites/29/2024/06/Pacrofi_Vol11_1978c.pdf#page=12"
+  },
+  "Boss-D": {
+    "place": "Boss Mountain, British Columbia",
+    "country": "Canada",
+    "title": "Macdonald (1983) · Boss Mountain molybdenite deposit, PhD thesis, University of Toronto",
+    "url": "https://propertyfile.gov.bc.ca/reports/PF802126.pdf#page=251",
+    "lookup": "Table XII, p. 241 · δD panel only. Methods pp. 239–240. PF881270 item 3 links to thesis. Exclude solid oxygen and handwritten annotations.",
+    "files": [
+      {
+        "file": "pass101.py",
+        "bytes": 26679,
+        "sha256": "a58a30f843b859392d1562f2102ab1a54d299558b69db177879eb61c2b9bdc01"
+      },
+      {
+        "file": "literature\\boss101b.pdf",
+        "bytes": 56322083,
+        "sha256": "18ff87c4c497cd9a2a981e2bcc18d378151ef07fd19a7d9498b8b4115f1c3975"
+      },
+      {
+        "file": "literature\\moly101.pdf",
+        "bytes": 2784470,
+        "sha256": "ad6a3af362ce6c29e2d18600dd0e312282356e3a4a65dc250cb673e63982feb0"
+      }
+    ],
+    "download": "https://propertyfile.gov.bc.ca/reports/PF881270.pdf#page=5"
+  },
+  "Barsukov": {
+    "place": "Unnamed U–Mo deposit",
+    "country": "Unspecified",
+    "title": "Barsukov, Sushchevskaya and Malyshev (1971) · Solutions depositing pitchblende",
+    "url": "https://elib.biblioatom.ru/text/atomnaya-energiya_t31-1_1971/0006/",
+    "lookup": "Atomnaya Energiya 31(1), pp. 28–34 · Tables 1 and 2 on pp. 29 and 31. Extraction and errors p. 30. English abstract in FIR 4, p. 10.",
+    "files": [
+      {
+        "file": "pass101.py",
+        "bytes": 26679,
+        "sha256": "a58a30f843b859392d1562f2102ab1a54d299558b69db177879eb61c2b9bdc01"
+      },
+      {
+        "file": "literature\\atom101-28.jpg",
+        "bytes": 664902,
+        "sha256": "b626f779bc5012da2332a7e951789d9088ef255fc454ff910cadcae384743107"
+      },
+      {
+        "file": "literature\\atom101-29.jpg",
+        "bytes": 669868,
+        "sha256": "9f2a0434bdfa4753418da529a8d4bf15ea550bb61ae9a8d6c64eefb66930988a"
+      },
+      {
+        "file": "literature\\atom101-30.jpg",
+        "bytes": 773574,
+        "sha256": "99d40b59df81cc4c698fb8b1d52921a330082f53d54429ddf626ca584331d88f"
+      },
+      {
+        "file": "literature\\atom101-31.jpg",
+        "bytes": 399109,
+        "sha256": "baaa6414dc23122acf4578bc07a7ec1fb0f7bc05cbd1b9c6aeec89d9d533b17d"
+      },
+      {
+        "file": "literature\\atom101-32.jpg",
+        "bytes": 681602,
+        "sha256": "0687cf9925410946ea642032901a27b6cffd1d2c7ef74cca3e6d30d316fd00f0"
+      },
+      {
+        "file": "literature\\fir4_1971a.pdf",
+        "bytes": 10797529,
+        "sha256": "2d9b9ccf2dfed62c56149242836e0621fe6c910d1eb7dba52a33200c5057b43d"
+      }
+    ],
+    "download": "https://elib.biblioatom.ru/data/atomnaya-energiya_t31-1_1971/jpg/0031.jpg"
+  },
+  "Tsumeb34714": {
+    "place": "Tsumeb Mine, Oshikoto",
+    "country": "Namibia",
+    "title": "GIA · Edward J. Gübelin Collection · Scorodite 34714",
+    "url": "https://www.gia.edu/doc/scorodite-34714.pdf",
+    "lookup": "Collection 34714 · description and photomicrograph",
+    "files": [
+      {
+        "file": "pass101.py",
+        "bytes": 26679,
+        "sha256": "a58a30f843b859392d1562f2102ab1a54d299558b69db177879eb61c2b9bdc01"
+      },
+      {
+        "file": "literature\\scor101.pdf",
+        "bytes": 152431,
+        "sha256": "43f8394c0a336e2472db3853c2d557eb428655afa152c788f547fe393d3f25b0"
+      }
+    ],
+    "download": ""
+  },
+  "Otavi": {
+    "place": "Otavi Mountainland",
+    "country": "Namibia",
+    "title": "Boni et al. (2007) · Genesis of vanadium ores in the Otavi Mountainland",
+    "url": "https://doi.org/10.2113/gsecongeo.102.3.441",
+    "lookup": "Fluid inclusions · pp. 459–460 · no species split for the zoned series",
+    "files": [
+      {
+        "file": "pass101.py",
+        "bytes": 26679,
+        "sha256": "a58a30f843b859392d1562f2102ab1a54d299558b69db177879eb61c2b9bdc01"
+      },
+      {
+        "file": "literature\\otavi101.pdf",
+        "bytes": 3317493,
+        "sha256": "46c9636625a0749fae34ac87dbb027da84756381d0a42fbb909faa3609d36654"
+      }
+    ],
+    "download": "https://citeseerx.ist.psu.edu/document?doi=77e79ccc67b5ac3b812bda3b9d65d02bbb822da3&repid=rep1&type=pdf#page=19"
+  },
+  "Abenab": {
+    "place": "Abenab West",
+    "country": "Namibia",
+    "title": "Boni et al. (2007) · Genesis of vanadium ores in the Otavi Mountainland",
+    "url": "https://doi.org/10.2113/gsecongeo.102.3.441",
+    "lookup": "Fluid inclusions · p. 460 · citing Verwoerd (1957)",
+    "files": [
+      {
+        "file": "pass101.py",
+        "bytes": 26679,
+        "sha256": "a58a30f843b859392d1562f2102ab1a54d299558b69db177879eb61c2b9bdc01"
+      },
+      {
+        "file": "literature\\otavi101.pdf",
+        "bytes": 3317493,
+        "sha256": "46c9636625a0749fae34ac87dbb027da84756381d0a42fbb909faa3609d36654"
+      }
+    ],
+    "download": "https://citeseerx.ist.psu.edu/document?doi=77e79ccc67b5ac3b812bda3b9d65d02bbb822da3&repid=rep1&type=pdf#page=20"
+  },
+  "Turilari": {
+    "place": "Turilari mine",
+    "country": "Argentina",
+    "title": "Llambias (1963) · Inclusions in Argentine inderite, borax and topaz",
+    "url": "https://eurekamag.com/research/020/035/020035368.php",
+    "lookup": "Revista de la Asociación Geológica Argentina 18(3–4), 129–138 · abstract and Roedder, USGS PP 440-JJ, p. JJ20",
+    "files": [
+      {
+        "file": "pass101.py",
+        "bytes": 26679,
+        "sha256": "a58a30f843b859392d1562f2102ab1a54d299558b69db177879eb61c2b9bdc01"
+      },
+      {
+        "file": "literature\\bor101.pdf",
+        "bytes": 22666810,
+        "sha256": "44081f0c2d81dc0a462322073cb1caf04cd052d065080c331e70762ed772a5b7"
+      }
+    ],
+    "download": "https://pubs.usgs.gov/pp/0440jj/report.pdf#page=30"
+  }
+}

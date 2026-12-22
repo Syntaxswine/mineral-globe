@@ -1,0 +1,43 @@
+const fs=require('fs')
+const read=p=>fs.readFileSync(p,'utf8')
+const publish=process.argv.includes('--public'),rebuild=process.argv.includes('--rebuild')
+const publicBuild=publish||rebuild
+const dest=publicBuild?'../../index.html':'../../Vugg-Atlas.html'
+// A clean Git checkout can rebuild the interface from the shipped, filtered payloads.
+const packed={}
+if(rebuild){
+ const html=read(dest)
+ const prefixes={'catalog.gz':'const bytes=Uint8Array.from(atob("','supplement.gz':'[Uint8Array.from(atob("','mines.gz':'const minePayload=()=>"','network.gz':'const networkPayload=()=>"'}
+ for(const [file,marker] of Object.entries(prefixes)){
+  const data=html.split(marker)[1]?.split('"')[0]
+  if(!data||require('crypto').createHash('sha256').update(Buffer.from(data,'base64')).digest('hex')!==JSON.parse(read('../../provenance.json')).payload_sha256[file])throw Error('Invalid '+file)
+  packed[file]=data
+ }
+}
+const base64=p=>packed[p]||fs.readFileSync(publish&&['network.gz','mines.gz'].includes(p)?'release/'+p:p).toString('base64')
+const layout=read('../layout.html')
+const intro=layout.split('<aside>')[0].replaceAll('Mineral Atlas','Vugg · Mineral occurrences').replace('</style>',read('panel.css')+'</style>')
+const nav=layout.slice(layout.indexOf('<div id="controls">'),layout.indexOf('<dialog>'))
+const scene=read('../atlas.js').replace("['relief','porphyry','sediment','provinces','rocks','karst','worldKarst']","['relief']").replace('orient(-128,18)','orient(-35,28)').replace('0:276','0:310').replace('setupHeat()','').replace('drawFaults()','')
+const script=[
+  '(async function(){',
+  'const publicAtlas='+publicBuild+';',
+  'const bytes=Uint8Array.from(atob("'+base64('catalog.gz')+'"),c=>c.charCodeAt(0));',
+  'const catalog=await new Response(new Blob([bytes]).stream().pipeThrough(new DecompressionStream("gzip"))).json();',
+  'const supplement=await new Response(new Blob([Uint8Array.from(atob("'+base64('supplement.gz')+'"),c=>c.charCodeAt(0))]).stream().pipeThrough(new DecompressionStream("gzip"))).json();',
+  'const assets=["data:image/jpeg;base64,'+base64('../earth.jpg')+'"],lines='+read('../lines.json')+',registry='+read('sources.json')+';',
+  'const minePayload=()=>"'+base64('mines.gz')+'";',
+  'const networkPayload=()=>"'+base64('network.gz')+'";',
+  scene,read('browser.js'),read('mines.js'),read('associations.js'),"choose('fluorite')",read('inclusions.js'),read('../controls.js').replace('Math.min(14,','Math.min(44,'),
+  '})().catch(err=>{document.getElementById("loading").textContent=err.message;console.error(err)})'
+].join('\n')
+new Function(script)
+if(!nav||!intro.includes('id="map"')||scene.includes('setupHeat()'))throw Error('Unexpected parent template')
+let panel=read('panel.html').replace('<!--NAV-->',nav).replace('<!--CC-BY-->',base64('mrt-attribution.png'))
+if(publicBuild)panel=panel.replace('218,581','214,109').replace('69,746','65,274')
+ .replace(/<a href="https:\/\/data\.ontario\.ca.*?covers selected producer categories\./,'Bulk BC, Ontario and Nordic inventories are excluded from this public edition.')
+ .replace(/<p>Green squares.*?<\/p>/,'<p>Green squares mark regional mine records. BC growth reviews use approximate reference positions and source links.</p>')
+ .replace(/Nordic data from .*?breakdown assumed\. /,'').replace(/Nordic data from .*?tonnages\. /,'')
+ .replace('USGS, BC, Nordic or Tasmanian','USGS or Tasmanian')
+fs.writeFileSync(dest,intro+panel+'<script>'+script.replace(/<\/script/gi,'<\\/script')+'</script></html>')
+console.log('Wrote',fs.statSync(dest).size,'bytes')

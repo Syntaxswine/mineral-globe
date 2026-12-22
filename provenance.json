@@ -1,0 +1,75 @@
+{
+  "mine_records": 214109,
+  "positions": 214470,
+  "non_US": 65274,
+  "excluded_inventories": [
+    "BC",
+    "NODD",
+    "ON"
+  ],
+  "network": {
+    "minerals": 184,
+    "connected": 180,
+    "pairs": 12849,
+    "votes": 1920032,
+    "records": 155007,
+    "members": 544285,
+    "multi": 100693,
+    "mine_multi": 23798,
+    "membership_records": {
+      "MRDS": 60296,
+      "VMS": 1048,
+      "pCu": 1210,
+      "sedCu": 233,
+      "MED": 88310,
+      "Case": 6,
+      "ODP": 2763,
+      "BC": 20,
+      "TAS": 1117,
+      "Paper": 4
+    },
+    "multi_by_source": {
+      "MRDS": 36860,
+      "VMS": 1022,
+      "pCu": 1174,
+      "sedCu": 202,
+      "MED": 58626,
+      "ODP": 2211,
+      "BC": 20,
+      "TAS": 574,
+      "Paper": 4
+    },
+    "study_links": 991,
+    "unique_study_rows": 983,
+    "study_sites": 23,
+    "strict_pairs": 10453,
+    "sources": 10,
+    "growth": {
+      "sites": 32,
+      "claims": 116,
+      "pairs": 58,
+      "kinds": {
+        "Stage order": 39,
+        "Shared stage": 18,
+        "Replacement": 21,
+        "Overgrowth": 10,
+        "Enclosure": 2,
+        "Crosscut": 14,
+        "Mixed order": 2,
+        "Coating": 5,
+        "Cement": 1,
+        "Rim contact": 1,
+        "Tentative": 3
+      },
+      "study_rows": 231,
+      "staged": 131
+    }
+  },
+  "archive_sha256": "b0bacc6cb88e13ed5f9b68327098848385a8eb45eee3020ae15780f2a453cdf7",
+  "payload_sha256": {
+    "mines.gz": "98996d14b0c98fd9fb0d81b6aa64920db9e8ca5912160232b7c9a15b54c1ec16",
+    "network.gz": "0f138afe5b6029d4f28438045a7518e64d71691264b70f669e0fcf6dc5e33772",
+    "catalog.gz": "8ec777133c83fe8d37c54a446c634d7ad4e453271f7a83a2d70ef3c42f535494",
+    "supplement.gz": "4d9f76f65abd8f1993838c7380d720763673f5a1af5da4139d23aa9a403a07d6"
+  }
+}

@@ -1,0 +1,136 @@
+"""Cross-check the app against exports using independent record-set intersections."""
+import csv,gzip,hashlib,itertools,json,math
+from collections import Counter,defaultdict
+from pathlib import Path
+p=Path('../..')
+def table(name):
+    with (p/name).open(encoding='utf-8-sig',newline='') as f:yield from csv.DictReader(f)
+def check():
+    meta=json.loads(Path('network-manifest.json').read_bytes())
+    for base,pairs in [(Path('.'),meta['input_sha256']),(p,meta['output_sha256'])]:
+        for k,v in pairs.items():assert hashlib.sha256((base/k).read_bytes()).hexdigest()==v,k
+    assert hashlib.sha256(Path('network.gz').read_bytes()).hexdigest()==meta['network_sha256']
+    net=json.loads(gzip.decompress(Path('network.gz').read_bytes()))
+    stats=meta['stats']
+    assert stats==net['stats']
+    lookup={}
+    masks=defaultdict(int);strict=defaultdict(int)
+    seen=defaultdict(set)
+    mine=outside=0
+    # Read members in source order. Track individual rows with integer bitsets.
+    i=-1;previous=None
+    for v in table('Vugg-association-members.csv'):
+        key=(v['source'],v['record_id'])
+        if key!=previous:
+            assert key not in lookup
+            i+=1;flag=1<<i;lookup[key]=i;previous=key
+            if v['in_mine_overlay']=='1':mine|=flag
+            if v['country'] not in ('United States','Unspecified','Unknown',''):outside|=flag
+        k=v['mineral']
+        assert not masks[k]&flag
+        masks[k]|=flag
+        if not v['caution']:strict[k]|=flag
+        if key[0] in ('BC','NODD','Paper','TAS'):assert v['field_locator']
+        if key[0]=='TAS':assert v['field']=='Gangue' and 'GANGUE' in v['field_locator']
+        assert key[0]!='WA' and v['field'] and v['record_url']
+    assert len(lookup)==stats['records']==len(net['records'])
+    assert sum(bits.bit_count() for bits in masks.values())==stats['members']
+    actual={(r['mineral_a'],r['mineral_b']):r for r in table('Vugg-associations.csv')}
+    assert len(actual)==stats['pairs']
+    for a,b in itertools.combinations(sorted(masks),2):
+        ab=masks[a]&masks[b]
+        if not ab:
+            assert (a,b) not in actual
+            continue
+        r=actual[a,b]
+        for col,mask in [('shared_records',ab),('union_records',masks[a]|masks[b]),('all_a',masks[a]),('all_b',masks[b]),
+                         ('mine_records',ab&mine),('non_US_records',ab&outside),('without_broad_or_element_labels',strict[a]&strict[b])]:
+            assert mask.bit_count()==int(r[col]),(a,b,col)
+        assert abs(float(r['jaccard'])-ab.bit_count()/(masks[a]|masks[b]).bit_count())<=5.1e-9
+    obs={(v['source'],v['locator']):v for v in table('Vugg-inclusions.csv')}
+    for v in table('Vugg-association-study-links.csv'):
+        pos=lookup[v['site_source'],v['record_id']]
+        assert masks[v['host']] & (1<<pos)
+        src=obs[v['study'],v['locator']]
+        assert src['reporting_level']!='pooled hosts'
+        assert all(src[k]==v[q]for k,q in [('vugg_id','host'),('sample','sample'),('source_url','study_url'),('country','country')])
+        seen[(pos,v['host'],v['study'])].add(v['locator'])
+    assert sum(map(len,seen.values()))==stats['study_links']
+    for i,leads in net['leads'].items():
+        pos=next(n for n,r in enumerate(net['records']) if r[0]==int(i))
+        for k,src,num,_,allowed in leads:
+            assert len(seen[pos,k,src])==num and seen[pos,k,src]==set(allowed)
+    assert net['checks']==list(table('Vugg-broth-checks.csv'))
+    claims={v['claim']:v for v in table('Vugg-paragenesis.csv')}
+    growth=stats['growth']
+    assert len(claims)==growth['claims']==sum(map(len,net['growth'].values()))
+    assert len(net['growth'])==growth['sites']
+    assert len({tuple(sorted((v['mineral_a'],v['mineral_b']))) for v in claims.values()})==growth['pairs']
+    expected=set()
+    staged=Counter()
+    chemistry=list(table('Vugg-growth-chemistry.csv'))
+    assert len(chemistry)==len({(v['study'],v['locator']) for v in chemistry})==growth['study_rows']
+    for v in chemistry:
+        src=obs[v['study'],v['locator']]
+        assert (src['vugg_id'],src['sample'],src['classification'])==(v['host'],v['sample'],v['classification'])
+        stage=v['host_stage']
+        if stage!='unresolved':staged[src['classification']]+=1
+        for claim in v['claims'].split(' | '):
+            link=claims[claim]
+            assert (link['site_source'],link['record_id'],link['linked_study'])==(v['site_source'],v['record_id'],v['study'])
+            if stage!='unresolved':
+                assert stage==link['generation_a' if v['host']==link['mineral_a'] else 'generation_b']
+            expected.add((claim,v['host'],v['locator'],v['classification'],'' if stage=='unresolved' else stage))
+    assert sum(staged.values())==growth['staged']
+    assert staged=={'primary':49,'pseudosecondary':67,'secondary':7,'mixed':7,'unclassified':1}
+    positions={r[0]:j for j,r in enumerate(net['records'])}
+    for key,events in net['growth'].items():
+        for e in events:
+            c=claims[e['id']]
+            pos=lookup[c['site_source'],c['record_id']]
+            assert pos==positions[int(key)]
+            assert (e['a'],e['b'],e['kind'],e['order'])==(c['mineral_a'],c['mineral_b'],c['evidence'],c['order'])
+            assert masks[e['a']] & masks[e['b']] & (1<<pos)
+            assert c['input_sha256']==meta['input_sha256'][c['input']] and len(c['passage_sha256'])==64 and c['locator']
+            assert c['citation']==e['url'] and e['url'].startswith('http')
+            for host,loc,classification,stage in e.get('chemistry',[]):
+                assert host in [e['a'],e['b']] and loc in seen[pos,host,e['study']]
+                expected.remove((e['id'],host,loc,classification,stage))
+    assert not expected
+    extra=Path('supplement.gz').read_bytes()
+    assert hashlib.sha256(extra).hexdigest()==meta['supplement_sha256']
+    app=json.loads(gzip.decompress(extra))
+    resolved=list(table('Vugg-growth-review.csv'))
+    assert len(resolved)==8 and all(v['record_id']=='ZKN002' and v['status'].startswith('resolved') for v in resolved)
+    assert Counter(v['vein_type'] for v in resolved)=={'a':3,'b':3,'c':2}
+    assert sum(int(v['analyses']) for v in resolved)==65
+    for v in resolved:
+        a=app['pulang'][v['locator']]
+        assert a['sample']==v['sample'] and a['vein']==v['vein_type']
+        assert a['parent']=={'a':'N002-06','b':'N002-18','c':'N002-15'}[a['vein']]
+        assert a['th']==obs['min14020176',v['locator']]['Th_reported_C']
+        ch,=[c for c in chemistry if c['study']=='min14020176' and c['locator']==v['locator']]
+        assert ch['host_stage']=='unresolved' and ch['vein_type']==a['vein']
+        for claim in ch['claims'].split(' | '):
+            assert claims[claim]['generation_a']=='Vein '+a['vein'] and claims[claim]['order']=='unordered'
+    assert not any(v['record_id']=='142692' for v in claims.values())
+    assert seen[lookup['Paper','ZKN002'],'quartz','min14020176']==set(app['pulang'])
+    assert len({(v[4],v[5]) for v in app['family']})==len(app['family'])==8151
+    assert sum(v[3]=='Antarctica' for v in app['family'])==18
+    assert sum(v[5]=='Erebus'for v in app['papers'])==1
+    assert sum(v['country']=='Antarctica' and v['mineral']=='fluorite' for v in table('Vugg-association-members.csv'))==2
+    assert not any(float(v['latitude'])<-60 for v in table('Vugg-mines.csv'))
+    entries=list(table('Vugg-Peru-production.csv'))
+    assert len(entries)==len({(v['site_id'],v['source_line'])for v in entries})==146
+    assert len({v['site_id'] for v in entries})==68
+    original={r['attributes']['COD_UNICO']:r['attributes']['PRODUCCION'] for r in json.loads(Path('peru-1.json').read_bytes())['features']}
+    for v in entries:
+        assert v['printed_record']==original[v['site_id'][3:]].splitlines()[int(v['source_line'])-1]
+    assert not any(k in ('PE','ON','QLD') for k,_ in lookup)
+    print('Checked growth observations',growth['claims'],'with host stages',staged,'and Peru entries',len(entries))
+    bc=list(table('Vugg-BC-production.csv'))
+    assert len(bc)==len({(r['table'],r['row_id'],r['measure'])for r in bc})==42991
+    assert all((r['measure']=='Recovered')==(r['unit'] in ('kg','g')) for r in bc)
+    print('Verified',len(actual),'pairs,',stats['study_links'],'study references and',len(bc),'BC fields')
+    return meta
+if __name__=='__main__':check()
