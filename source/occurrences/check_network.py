@@ -16,14 +16,14 @@ def check_pdf_pages(claims):
         if not path.endswith('.pdf'):continue
         if path not in readers:readers[path]=PdfReader(path)
         printed=int(re.search(r'\bp\. (\d+)',c['locator'])[1])
-        page=printed-{'Sims-Erebus':234,'tsumeb':77,'Rosia':0}[c['linked_study']]
+        page=printed-{'Taymet-Cu':77,'Sims-Erebus':234,'tsumeb':77,'Rosia':0}[c['linked_study']]
         assert 1<=page<=len(readers[path].pages)
         if (path,page) not in pages:
             content=readers[path].pages[page-1].extract_text()
             pages[path,page]=hashlib.sha256(' '.join(content.split()).encode()).hexdigest()
         assert pages[path,page]==c['passage_sha256'],c['claim']
         checked+=1
-    assert checked==17
+    assert checked==25
     print('PDF passage hashes',checked,'claims across',len(pages),'pages')
 
 def check_vent_counts():
@@ -83,6 +83,64 @@ def check_new_cells(ledger):
         else:assert float(r['numeric_value'])==float(value.replace(',',''))
     assert len(seen)==470
     print('Matched new XML cells',len(seen))
+
+def check_host_pass(obs,chemistry,ledger):
+    from xml.etree import ElementTree as et
+    from pyproj import Transformer
+    from taymet import audit
+    copper=list(table('Vugg-copper-audit.csv'))
+    assert [list(r.values()) for r in copper]==[[str(x) for x in row] for row in audit()]
+    assert len(copper)==19 and sum(not r['part_of'] for r in copper)==8
+    assert all(v['host_stage']=='unresolved' for v in chemistry if v['study']=='Taymet-Cu')
+    assert not any(v['source'].startswith(('Taymet-','MH-','min11020144','IR83')) for v in table('Vugg-broth-checks.csv'))
+    chem={(v['source'],v['locator'],v['analyte']):v for v in table('Vugg-inclusion-chemistry.csv')}
+    for r in copper:
+        name=r['analyte']+(' ('+r['role']+')' if r['role']!='top level' else '')
+        assert chem[r['study'],r['locator'],name]['reported_text']==r['printed']
+    corrida=et.parse('literature/min11020144.xml')
+    groups=list(table('Vugg-Corrida.csv'))
+    original=next(t for t in corrida.findall('.//table-wrap') if t.findtext('label').rstrip('.')=='Table 6')
+    assert len(original.findall('.//tr'))==17 and len(groups)==15
+    for i,(tr,r) in enumerate(zip(original.findall('.//tr')[2:],groups),3):
+        cells=[''.join(c.itertext()).strip() for c in tr]
+        assert cells==list(r.values())[2:11][-len(cells):]
+        row=obs[r['study'],r['locator']]
+        assert row['Th_reported_C']==r['Th_C'] and row['salinity_reported']==r['NaCl_eq_wt_pct']
+    gas=[v for v in ledger if v['study']=='min11020144']
+    assert [r['analyte'] for r in gas]==['CO2','N2','CH4']
+    assert '/'.join(r['printed'] for r in gas) in ''.join(corrida.findall('.//fig')[4].find('caption').itertext())
+    assert {r['host_stage'] for r in gas}=={'Type 1'}
+    with open('literature/ManningAndHofstra_NobleGasData_3.csv',encoding='utf-8-sig') as f:
+        samples=list(csv.DictReader(f))
+    noble=list(table('Vugg-noble-gases.csv'))
+    assert len(noble)==248==len({(v['SampleID'],v['field']) for v in noble})
+    for r in noble:
+        sample=samples[int(r['locator'].split()[-1])-2]
+        assert sample['SampleID']==r['SampleID'] and sample['MinSpec']==r['MinSpec']
+        assert sample[r['field']]==r['raw'] and sample[r['uncertainty_field']]==r['uncertainty_raw']
+        assert bool(r['numeric'])==(float(r['raw'])>=0) and bool(r['uncertainty_numeric'])==(float(r['uncertainty_raw'])>=0)
+        k=(r['study'],r['locator'],r['field'])
+        if r['single_host']:
+            assert chem[k]['reported_text']==r['raw'] and chem[k]['vugg_id']==r['single_host']
+        else:assert k not in chem
+    assert Counter(r['result'] for r in table('Vugg-90-search.csv'))=={'host specific':2,'pooled only':3,'no linked study':85}
+    for r in table('Vugg-screen-inputs.csv'):
+        assert hashlib.sha256((Path('literature')/r['xml']).read_bytes()).hexdigest()==r['sha256']
+    archived=json.loads(Path('gsi-2014.json').read_bytes())['features']
+    ie=list(table('Vugg-Ireland.csv'))
+    ref={str(f['attributes']['OBJECTID']):f['attributes'] for f in archived}
+    sites={r['site_id']:r for r in table('Vugg-regional-mines.csv') if r['source']=='IEQ'}
+    assert len(ie)==len(ref)==len({r['OBJECTID'] for r in ie})==234
+    assert len(sites)==len({r['site_id'] for r in ie})==211
+    tr=Transformer.from_crs(4326,2157,always_xy=True)
+    for r in ie:
+        a=ref[r['OBJECTID']]
+        assert all(r[k]==('' if v is None else str(v)) for k,v in a.items())
+        site=sites[r['site_id']]
+        assert (r['QUARRYNAME'],r['SITECOUNTY'])==(site['site_name'],site['area'])
+        itm=tr.transform(float(site['longitude']),float(site['latitude']))
+        assert math.dist(itm,(a['X_ITM'],a['Y_ITM']))<2
+    print('Checked 90-host screen, Taymet, Corrida, USGS gas extracts and Irish quarries')
 
 def check():
     meta=json.loads(Path('network-manifest.json').read_bytes())
@@ -174,12 +232,13 @@ def check():
                 assert stage==link['generation_a' if v['host']==link['mineral_a'] else 'generation_b']
             expected.add((claim,v['host'],v['locator'],v['classification'],'' if stage=='unresolved' else stage))
     assert sum(staged.values())==growth['staged']
-    assert staged=={'primary':64,'pseudosecondary':74,'secondary':17,'mixed':7,'unclassified':34,'bulk analysis':17,'primary or pseudosecondary':2}
+    assert staged=={'primary':64,'pseudosecondary':74,'secondary':17,'mixed':7,'unclassified':50,'bulk analysis':17,'primary or pseudosecondary':2}
     # Verify the public cell crosswalk against the complete chemical archive and claim graph.
     ledger=list(table('Vugg-fluid-audit.csv'))
-    assert len(ledger)==1411
+    assert len(ledger)==1414
     check_new_cells(ledger)
-    new=[v for v in ledger if v['study'] not in ('min10010037','min12040410','min16010099','min14121224')]
+    check_host_pass(obs,chemistry,ledger)
+    new=[v for v in ledger if v['study'] not in ('min11020144','min10010037','min12040410','min16010099','min14121224')]
     assert len(new)==565 and sum(bool(v['numeric_value']) for v in new)==451
     assert len({(v['study'],v['locator']) for v in new})==74
     linked={(v['study'],v['locator']):v for v in chemistry}

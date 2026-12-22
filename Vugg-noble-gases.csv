@@ -1,0 +1,249 @@
+﻿study,locator,SampleID,SampTyp,MinSpec,Extraction,Weight_g,TotGas_cc_STP,single_host,mixed_lead_only,field,raw,qualifier,numeric,unit,uncertainty_field,uncertainty_raw,uncertainty_numeric,citation
+MH-Goldfield,NobleGasData_3.csv · line 2,GF87-22,mine dump,en-bi-py,bake,1.75,0.032,,bismuthinite,4He_vol,0.0903,reported,0.0903,vol. fraction × 10⁶,4HeUn_vol,0.0100,0.0100,https://doi.org/10.5066/F7ST7N2F
+MH-Goldfield,NobleGasData_3.csv · line 2,GF87-22,mine dump,en-bi-py,bake,1.75,0.032,,bismuthinite,3He4He_RA,0.65,reported,0.65,R/RA,3He4HeUn_RA,0.20,0.20,https://doi.org/10.5066/F7ST7N2F
+MH-Goldfield,NobleGasData_3.csv · line 2,GF87-22,mine dump,en-bi-py,bake,1.75,0.032,,bismuthinite,40Ar_vol,15.68,reported,15.68,vol. fraction × 10⁶,40ArUn_vol,0.85,0.85,https://doi.org/10.5066/F7ST7N2F
+MH-Goldfield,NobleGasData_3.csv · line 2,GF87-22,mine dump,en-bi-py,bake,1.75,0.032,,bismuthinite,40Ar36Ar,384,reported,384,ratio,40Ar36ArUn,145,145,https://doi.org/10.5066/F7ST7N2F
+MH-Goldfield,NobleGasData_3.csv · line 2,GF87-22,mine dump,en-bi-py,bake,1.75,0.032,,bismuthinite,38Ar36Ar,-1,below detection,,ratio,38Ar36ArUn,-2,,https://doi.org/10.5066/F7ST7N2F
+MH-Goldfield,NobleGasData_3.csv · line 2,GF87-22,mine dump,en-bi-py,bake,1.75,0.032,,bismuthinite,20Ne_vol,3.592,reported,3.592,vol. fraction × 10⁸,20NeUn_vol,0.038,0.038,https://doi.org/10.5066/F7ST7N2F
+MH-Goldfield,NobleGasData_3.csv · line 2,GF87-22,mine dump,en-bi-py,bake,1.75,0.032,,bismuthinite,20Ne22Ne,9.79,reported,9.79,ratio,20Ne22NeUn,0.12,0.12,https://doi.org/10.5066/F7ST7N2F
+MH-Goldfield,NobleGasData_3.csv · line 2,GF87-22,mine dump,en-bi-py,bake,1.75,0.032,,bismuthinite,21Ne22Ne,0.0278,reported,0.0278,ratio,21Ne22NeUn,0.0033,0.0033,https://doi.org/10.5066/F7ST7N2F
+MH-Goldfield,NobleGasData_3.csv · line 3,GF87-37,mine dump,en,bake,1.95,0.009,enargite,,4He_vol,0.1716,reported,0.1716,vol. fraction × 10⁶,4HeUn_vol,0.0342,0.0342,https://doi.org/10.5066/F7ST7N2F
+MH-Goldfield,NobleGasData_3.csv · line 3,GF87-37,mine dump,en,bake,1.95,0.009,enargite,,3He4He_RA,0.37,reported,0.37,R/RA,3He4HeUn_RA,0.37,0.37,https://doi.org/10.5066/F7ST7N2F
+MH-Goldfield,NobleGasData_3.csv · line 3,GF87-37,mine dump,en,bake,1.95,0.009,enargite,,40Ar_vol,7.62,reported,7.62,vol. fraction × 10⁶,40ArUn_vol,2.92,2.92,https://doi.org/10.5066/F7ST7N2F
+MH-Goldfield,NobleGasData_3.csv · line 3,GF87-37,mine dump,en,bake,1.95,0.009,enargite,,40Ar36Ar,-3,uncertainty exceeds result,,ratio,40Ar36ArUn,-2,,https://doi.org/10.5066/F7ST7N2F
+MH-Goldfield,NobleGasData_3.csv · line 3,GF87-37,mine dump,en,bake,1.95,0.009,enargite,,38Ar36Ar,-1,below detection,,ratio,38Ar36ArUn,-2,,https://doi.org/10.5066/F7ST7N2F
+MH-Goldfield,NobleGasData_3.csv · line 3,GF87-37,mine dump,en,bake,1.95,0.009,enargite,,20Ne_vol,1.568,reported,1.568,vol. fraction × 10⁸,20NeUn_vol,0.111,0.111,https://doi.org/10.5066/F7ST7N2F
+MH-Goldfield,NobleGasData_3.csv · line 3,GF87-37,mine dump,en,bake,1.95,0.009,enargite,,20Ne22Ne,9.67,reported,9.67,ratio,20Ne22NeUn,0.91,0.91,https://doi.org/10.5066/F7ST7N2F
+MH-Goldfield,NobleGasData_3.csv · line 3,GF87-37,mine dump,en,bake,1.95,0.009,enargite,,21Ne22Ne,0.0271,reported,0.0271,ratio,21Ne22NeUn,0.0027,0.0027,https://doi.org/10.5066/F7ST7N2F
+MH-Goldfield,NobleGasData_3.csv · line 4,GF89-57A,mine dump,py-en,bake,1.49,0.025,,,4He_vol,0.0500,reported,0.0500,vol. fraction × 10⁶,4HeUn_vol,0.0124,0.0124,https://doi.org/10.5066/F7ST7N2F
+MH-Goldfield,NobleGasData_3.csv · line 4,GF89-57A,mine dump,py-en,bake,1.49,0.025,,,3He4He_RA,0.74,reported,0.74,R/RA,3He4HeUn_RA,0.40,0.40,https://doi.org/10.5066/F7ST7N2F
+MH-Goldfield,NobleGasData_3.csv · line 4,GF89-57A,mine dump,py-en,bake,1.49,0.025,,,40Ar_vol,1.99,reported,1.99,vol. fraction × 10⁶,40ArUn_vol,1.56,1.56,https://doi.org/10.5066/F7ST7N2F
+MH-Goldfield,NobleGasData_3.csv · line 4,GF89-57A,mine dump,py-en,bake,1.49,0.025,,,40Ar36Ar,-3,uncertainty exceeds result,,ratio,40Ar36ArUn,-2,,https://doi.org/10.5066/F7ST7N2F
+MH-Goldfield,NobleGasData_3.csv · line 4,GF89-57A,mine dump,py-en,bake,1.49,0.025,,,38Ar36Ar,-1,below detection,,ratio,38Ar36ArUn,-2,,https://doi.org/10.5066/F7ST7N2F
+MH-Goldfield,NobleGasData_3.csv · line 4,GF89-57A,mine dump,py-en,bake,1.49,0.025,,,20Ne_vol,0.340,reported,0.340,vol. fraction × 10⁸,20NeUn_vol,0.040,0.040,https://doi.org/10.5066/F7ST7N2F
+MH-Goldfield,NobleGasData_3.csv · line 4,GF89-57A,mine dump,py-en,bake,1.49,0.025,,,20Ne22Ne,9.78,reported,9.78,ratio,20Ne22NeUn,1.56,1.56,https://doi.org/10.5066/F7ST7N2F
+MH-Goldfield,NobleGasData_3.csv · line 4,GF89-57A,mine dump,py-en,bake,1.49,0.025,,,21Ne22Ne,0.0269,reported,0.0269,ratio,21Ne22NeUn,0.0041,0.0041,https://doi.org/10.5066/F7ST7N2F
+MH-Goldfield,NobleGasData_3.csv · line 5,GF89-57B,mine dump,qtz,bake,1.45,0.837,quartz,,4He_vol,0.0189,reported,0.0189,vol. fraction × 10⁶,4HeUn_vol,0.0005,0.0005,https://doi.org/10.5066/F7ST7N2F
+MH-Goldfield,NobleGasData_3.csv · line 5,GF89-57B,mine dump,qtz,bake,1.45,0.837,quartz,,3He4He_RA,3.52,reported,3.52,R/RA,3He4HeUn_RA,0.26,0.26,https://doi.org/10.5066/F7ST7N2F
+MH-Goldfield,NobleGasData_3.csv · line 5,GF89-57B,mine dump,qtz,bake,1.45,0.837,quartz,,40Ar_vol,10.17,reported,10.17,vol. fraction × 10⁶,40ArUn_vol,0.11,0.11,https://doi.org/10.5066/F7ST7N2F
+MH-Goldfield,NobleGasData_3.csv · line 5,GF89-57B,mine dump,qtz,bake,1.45,0.837,quartz,,40Ar36Ar,323,reported,323,ratio,40Ar36ArUn,9,9,https://doi.org/10.5066/F7ST7N2F
+MH-Goldfield,NobleGasData_3.csv · line 5,GF89-57B,mine dump,qtz,bake,1.45,0.837,quartz,,38Ar36Ar,0.184,reported,0.184,ratio,38Ar36ArUn,0.009,0.009,https://doi.org/10.5066/F7ST7N2F
+MH-Goldfield,NobleGasData_3.csv · line 5,GF89-57B,mine dump,qtz,bake,1.45,0.837,quartz,,20Ne_vol,3.157,reported,3.157,vol. fraction × 10⁸,20NeUn_vol,0.017,0.017,https://doi.org/10.5066/F7ST7N2F
+MH-Goldfield,NobleGasData_3.csv · line 5,GF89-57B,mine dump,qtz,bake,1.45,0.837,quartz,,20Ne22Ne,9.67,reported,9.67,ratio,20Ne22NeUn,0.02,0.02,https://doi.org/10.5066/F7ST7N2F
+MH-Goldfield,NobleGasData_3.csv · line 5,GF89-57B,mine dump,qtz,bake,1.45,0.837,quartz,,21Ne22Ne,0.0280,reported,0.0280,ratio,21Ne22NeUn,0.0015,0.0015,https://doi.org/10.5066/F7ST7N2F
+MH-Goldfield,NobleGasData_3.csv · line 6,GF89-58,mine dump,py-en,bake,2.16,1.195,,,4He_vol,0.0244,reported,0.0244,vol. fraction × 10⁶,4HeUn_vol,0.0005,0.0005,https://doi.org/10.5066/F7ST7N2F
+MH-Goldfield,NobleGasData_3.csv · line 6,GF89-58,mine dump,py-en,bake,2.16,1.195,,,3He4He_RA,0.75,reported,0.75,R/RA,3He4HeUn_RA,0.06,0.06,https://doi.org/10.5066/F7ST7N2F
+MH-Goldfield,NobleGasData_3.csv · line 6,GF89-58,mine dump,py-en,bake,2.16,1.195,,,40Ar_vol,18.00,reported,18.00,vol. fraction × 10⁶,40ArUn_vol,0.16,0.16,https://doi.org/10.5066/F7ST7N2F
+MH-Goldfield,NobleGasData_3.csv · line 6,GF89-58,mine dump,py-en,bake,2.16,1.195,,,40Ar36Ar,303,reported,303,ratio,40Ar36ArUn,6,6,https://doi.org/10.5066/F7ST7N2F
+MH-Goldfield,NobleGasData_3.csv · line 6,GF89-58,mine dump,py-en,bake,2.16,1.195,,,38Ar36Ar,0.183,reported,0.183,ratio,38Ar36ArUn,0.004,0.004,https://doi.org/10.5066/F7ST7N2F
+MH-Goldfield,NobleGasData_3.csv · line 6,GF89-58,mine dump,py-en,bake,2.16,1.195,,,20Ne_vol,6.337,reported,6.337,vol. fraction × 10⁸,20NeUn_vol,0.035,0.035,https://doi.org/10.5066/F7ST7N2F
+MH-Goldfield,NobleGasData_3.csv · line 6,GF89-58,mine dump,py-en,bake,2.16,1.195,,,20Ne22Ne,9.67,reported,9.67,ratio,20Ne22NeUn,0.03,0.03,https://doi.org/10.5066/F7ST7N2F
+MH-Goldfield,NobleGasData_3.csv · line 6,GF89-58,mine dump,py-en,bake,2.16,1.195,,,21Ne22Ne,0.0284,reported,0.0284,ratio,21Ne22NeUn,0.0015,0.0015,https://doi.org/10.5066/F7ST7N2F
+MH-Goldfield,NobleGasData_3.csv · line 7,GF89-9A,mine dump,py-en,bake,1.59,0.034,,,4He_vol,0.0236,reported,0.0236,vol. fraction × 10⁶,4HeUn_vol,0.0091,0.0091,https://doi.org/10.5066/F7ST7N2F
+MH-Goldfield,NobleGasData_3.csv · line 7,GF89-9A,mine dump,py-en,bake,1.59,0.034,,,3He4He_RA,5.96,reported,5.96,R/RA,3He4HeUn_RA,2.47,2.47,https://doi.org/10.5066/F7ST7N2F
+MH-Goldfield,NobleGasData_3.csv · line 7,GF89-9A,mine dump,py-en,bake,1.59,0.034,,,40Ar_vol,5.75,reported,5.75,vol. fraction × 10⁶,40ArUn_vol,0.93,0.93,https://doi.org/10.5066/F7ST7N2F
+MH-Goldfield,NobleGasData_3.csv · line 7,GF89-9A,mine dump,py-en,bake,1.59,0.034,,,40Ar36Ar,-3,uncertainty exceeds result,,ratio,40Ar36ArUn,-2,,https://doi.org/10.5066/F7ST7N2F
+MH-Goldfield,NobleGasData_3.csv · line 7,GF89-9A,mine dump,py-en,bake,1.59,0.034,,,38Ar36Ar,-1,below detection,,ratio,38Ar36ArUn,-2,,https://doi.org/10.5066/F7ST7N2F
+MH-Goldfield,NobleGasData_3.csv · line 7,GF89-9A,mine dump,py-en,bake,1.59,0.034,,,20Ne_vol,1.089,reported,1.089,vol. fraction × 10⁸,20NeUn_vol,0.030,0.030,https://doi.org/10.5066/F7ST7N2F
+MH-Goldfield,NobleGasData_3.csv · line 7,GF89-9A,mine dump,py-en,bake,1.59,0.034,,,20Ne22Ne,9.76,reported,9.76,ratio,20Ne22NeUn,0.36,0.36,https://doi.org/10.5066/F7ST7N2F
+MH-Goldfield,NobleGasData_3.csv · line 7,GF89-9A,mine dump,py-en,bake,1.59,0.034,,,21Ne22Ne,0.0278,reported,0.0278,ratio,21Ne22NeUn,0.0040,0.0040,https://doi.org/10.5066/F7ST7N2F
+MH-Goldfield,NobleGasData_3.csv · line 8,GF89-9B,mine dump,qtz,bake,2.99,2.103,quartz,,4He_vol,0.0714,reported,0.0714,vol. fraction × 10⁶,4HeUn_vol,0.0033,0.0033,https://doi.org/10.5066/F7ST7N2F
+MH-Goldfield,NobleGasData_3.csv · line 8,GF89-9B,mine dump,qtz,bake,2.99,2.103,quartz,,3He4He_RA,0.08,reported,0.08,R/RA,3He4HeUn_RA,0.02,0.02,https://doi.org/10.5066/F7ST7N2F
+MH-Goldfield,NobleGasData_3.csv · line 8,GF89-9B,mine dump,qtz,bake,2.99,2.103,quartz,,40Ar_vol,4.32,reported,4.32,vol. fraction × 10⁶,40ArUn_vol,0.28,0.28,https://doi.org/10.5066/F7ST7N2F
+MH-Goldfield,NobleGasData_3.csv · line 8,GF89-9B,mine dump,qtz,bake,2.99,2.103,quartz,,40Ar36Ar,280,reported,280,ratio,40Ar36ArUn,22,22,https://doi.org/10.5066/F7ST7N2F
+MH-Goldfield,NobleGasData_3.csv · line 8,GF89-9B,mine dump,qtz,bake,2.99,2.103,quartz,,38Ar36Ar,0.117,reported,0.117,ratio,38Ar36ArUn,0.065,0.065,https://doi.org/10.5066/F7ST7N2F
+MH-Goldfield,NobleGasData_3.csv · line 8,GF89-9B,mine dump,qtz,bake,2.99,2.103,quartz,,20Ne_vol,0.862,reported,0.862,vol. fraction × 10⁸,20NeUn_vol,0.009,0.009,https://doi.org/10.5066/F7ST7N2F
+MH-Goldfield,NobleGasData_3.csv · line 8,GF89-9B,mine dump,qtz,bake,2.99,2.103,quartz,,20Ne22Ne,8.76,reported,8.76,ratio,20Ne22NeUn,0.55,0.55,https://doi.org/10.5066/F7ST7N2F
+MH-Goldfield,NobleGasData_3.csv · line 8,GF89-9B,mine dump,qtz,bake,2.99,2.103,quartz,,21Ne22Ne,0.0314,reported,0.0314,ratio,21Ne22NeUn,0.0031,0.0031,https://doi.org/10.5066/F7ST7N2F
+MH-Goldfield,NobleGasData_3.csv · line 9,GF89-9C,mine dump,pyritic altered rock,bake,2.65,0.985,,,4He_vol,0.0501,reported,0.0501,vol. fraction × 10⁶,4HeUn_vol,0.0025,0.0025,https://doi.org/10.5066/F7ST7N2F
+MH-Goldfield,NobleGasData_3.csv · line 9,GF89-9C,mine dump,pyritic altered rock,bake,2.65,0.985,,,3He4He_RA,0.20,reported,0.20,R/RA,3He4HeUn_RA,0.07,0.07,https://doi.org/10.5066/F7ST7N2F
+MH-Goldfield,NobleGasData_3.csv · line 9,GF89-9C,mine dump,pyritic altered rock,bake,2.65,0.985,,,40Ar_vol,3.40,reported,3.40,vol. fraction × 10⁶,40ArUn_vol,0.27,0.27,https://doi.org/10.5066/F7ST7N2F
+MH-Goldfield,NobleGasData_3.csv · line 9,GF89-9C,mine dump,pyritic altered rock,bake,2.65,0.985,,,40Ar36Ar,250,reported,250,ratio,40Ar36ArUn,34,34,https://doi.org/10.5066/F7ST7N2F
+MH-Goldfield,NobleGasData_3.csv · line 9,GF89-9C,mine dump,pyritic altered rock,bake,2.65,0.985,,,38Ar36Ar,0.201,reported,0.201,ratio,38Ar36ArUn,0.148,0.148,https://doi.org/10.5066/F7ST7N2F
+MH-Goldfield,NobleGasData_3.csv · line 9,GF89-9C,mine dump,pyritic altered rock,bake,2.65,0.985,,,20Ne_vol,0.905,reported,0.905,vol. fraction × 10⁸,20NeUn_vol,0.014,0.014,https://doi.org/10.5066/F7ST7N2F
+MH-Goldfield,NobleGasData_3.csv · line 9,GF89-9C,mine dump,pyritic altered rock,bake,2.65,0.985,,,20Ne22Ne,10.24,reported,10.24,ratio,20Ne22NeUn,0.69,0.69,https://doi.org/10.5066/F7ST7N2F
+MH-Goldfield,NobleGasData_3.csv · line 9,GF89-9C,mine dump,pyritic altered rock,bake,2.65,0.985,,,21Ne22Ne,0.0309,reported,0.0309,ratio,21Ne22NeUn,0.0032,0.0032,https://doi.org/10.5066/F7ST7N2F
+MH-Goldfield,NobleGasData_3.csv · line 10,GF90-2A,mine dump,py-en,bake,1.87,0.294,,,4He_vol,0.0061,reported,0.0061,vol. fraction × 10⁶,4HeUn_vol,0.0016,0.0016,https://doi.org/10.5066/F7ST7N2F
+MH-Goldfield,NobleGasData_3.csv · line 10,GF90-2A,mine dump,py-en,bake,1.87,0.294,,,3He4He_RA,7.20,reported,7.20,R/RA,3He4HeUn_RA,2.66,2.66,https://doi.org/10.5066/F7ST7N2F
+MH-Goldfield,NobleGasData_3.csv · line 10,GF90-2A,mine dump,py-en,bake,1.87,0.294,,,40Ar_vol,1.05,reported,1.05,vol. fraction × 10⁶,40ArUn_vol,0.59,0.59,https://doi.org/10.5066/F7ST7N2F
+MH-Goldfield,NobleGasData_3.csv · line 10,GF90-2A,mine dump,py-en,bake,1.87,0.294,,,40Ar36Ar,119,reported,119,ratio,40Ar36ArUn,94,94,https://doi.org/10.5066/F7ST7N2F
+MH-Goldfield,NobleGasData_3.csv · line 10,GF90-2A,mine dump,py-en,bake,1.87,0.294,,,38Ar36Ar,-3,uncertainty exceeds result,,ratio,38Ar36ArUn,-2,,https://doi.org/10.5066/F7ST7N2F
+MH-Goldfield,NobleGasData_3.csv · line 10,GF90-2A,mine dump,py-en,bake,1.87,0.294,,,20Ne_vol,0.209,reported,0.209,vol. fraction × 10⁸,20NeUn_vol,0.034,0.034,https://doi.org/10.5066/F7ST7N2F
+MH-Goldfield,NobleGasData_3.csv · line 10,GF90-2A,mine dump,py-en,bake,1.87,0.294,,,20Ne22Ne,10.34,reported,10.34,ratio,20Ne22NeUn,2.20,2.20,https://doi.org/10.5066/F7ST7N2F
+MH-Goldfield,NobleGasData_3.csv · line 10,GF90-2A,mine dump,py-en,bake,1.87,0.294,,,21Ne22Ne,0.0296,reported,0.0296,ratio,21Ne22NeUn,0.0062,0.0062,https://doi.org/10.5066/F7ST7N2F
+MH-Goldfield,NobleGasData_3.csv · line 11,GF90-2B,mine dump,py-en,bake,2.83,0.053,,,4He_vol,0.0152,reported,0.0152,vol. fraction × 10⁶,4HeUn_vol,0.0058,0.0058,https://doi.org/10.5066/F7ST7N2F
+MH-Goldfield,NobleGasData_3.csv · line 11,GF90-2B,mine dump,py-en,bake,2.83,0.053,,,3He4He_RA,20.44,reported,20.44,R/RA,3He4HeUn_RA,8.02,8.02,https://doi.org/10.5066/F7ST7N2F
+MH-Goldfield,NobleGasData_3.csv · line 11,GF90-2B,mine dump,py-en,bake,2.83,0.053,,,40Ar_vol,4.87,reported,4.87,vol. fraction × 10⁶,40ArUn_vol,0.76,0.76,https://doi.org/10.5066/F7ST7N2F
+MH-Goldfield,NobleGasData_3.csv · line 11,GF90-2B,mine dump,py-en,bake,2.83,0.053,,,40Ar36Ar,428,reported,428,ratio,40Ar36ArUn,347,347,https://doi.org/10.5066/F7ST7N2F
+MH-Goldfield,NobleGasData_3.csv · line 11,GF90-2B,mine dump,py-en,bake,2.83,0.053,,,38Ar36Ar,-1,below detection,,ratio,38Ar36ArUn,-2,,https://doi.org/10.5066/F7ST7N2F
+MH-Goldfield,NobleGasData_3.csv · line 11,GF90-2B,mine dump,py-en,bake,2.83,0.053,,,20Ne_vol,0.679,reported,0.679,vol. fraction × 10⁸,20NeUn_vol,0.019,0.019,https://doi.org/10.5066/F7ST7N2F
+MH-Goldfield,NobleGasData_3.csv · line 11,GF90-2B,mine dump,py-en,bake,2.83,0.053,,,20Ne22Ne,9.84,reported,9.84,ratio,20Ne22NeUn,0.37,0.37,https://doi.org/10.5066/F7ST7N2F
+MH-Goldfield,NobleGasData_3.csv · line 11,GF90-2B,mine dump,py-en,bake,2.83,0.053,,,21Ne22Ne,0.0282,reported,0.0282,ratio,21Ne22NeUn,0.0018,0.0018,https://doi.org/10.5066/F7ST7N2F
+MH-Goldfield,NobleGasData_3.csv · line 12,GF92D,mine dump,py-mc-en,bake,3.10,0.192,,marcasite,4He_vol,0.0463,reported,0.0463,vol. fraction × 10⁶,4HeUn_vol,0.0018,0.0018,https://doi.org/10.5066/F7ST7N2F
+MH-Goldfield,NobleGasData_3.csv · line 12,GF92D,mine dump,py-mc-en,bake,3.10,0.192,,marcasite,3He4He_RA,1.00,reported,1.00,R/RA,3He4HeUn_RA,0.12,0.12,https://doi.org/10.5066/F7ST7N2F
+MH-Goldfield,NobleGasData_3.csv · line 12,GF92D,mine dump,py-mc-en,bake,3.10,0.192,,marcasite,40Ar_vol,19.27,reported,19.27,vol. fraction × 10⁶,40ArUn_vol,0.24,0.24,https://doi.org/10.5066/F7ST7N2F
+MH-Goldfield,NobleGasData_3.csv · line 12,GF92D,mine dump,py-mc-en,bake,3.10,0.192,,marcasite,40Ar36Ar,323,reported,323,ratio,40Ar36ArUn,15,15,https://doi.org/10.5066/F7ST7N2F
+MH-Goldfield,NobleGasData_3.csv · line 12,GF92D,mine dump,py-mc-en,bake,3.10,0.192,,marcasite,38Ar36Ar,0.165,reported,0.165,ratio,38Ar36ArUn,0.021,0.021,https://doi.org/10.5066/F7ST7N2F
+MH-Goldfield,NobleGasData_3.csv · line 12,GF92D,mine dump,py-mc-en,bake,3.10,0.192,,marcasite,20Ne_vol,6.361,reported,6.361,vol. fraction × 10⁸,20NeUn_vol,0.040,0.040,https://doi.org/10.5066/F7ST7N2F
+MH-Goldfield,NobleGasData_3.csv · line 12,GF92D,mine dump,py-mc-en,bake,3.10,0.192,,marcasite,20Ne22Ne,9.70,reported,9.70,ratio,20Ne22NeUn,0.04,0.04,https://doi.org/10.5066/F7ST7N2F
+MH-Goldfield,NobleGasData_3.csv · line 12,GF92D,mine dump,py-mc-en,bake,3.10,0.192,,marcasite,21Ne22Ne,0.0278,reported,0.0278,ratio,21Ne22NeUn,0.0015,0.0015,https://doi.org/10.5066/F7ST7N2F
+MH-Goldfield,NobleGasData_3.csv · line 13,GF92FA,mine dump,py,bake,1.49,0.014,pyrite,,4He_vol,-1,below detection,,vol. fraction × 10⁶,4HeUn_vol,-2,,https://doi.org/10.5066/F7ST7N2F
+MH-Goldfield,NobleGasData_3.csv · line 13,GF92FA,mine dump,py,bake,1.49,0.014,pyrite,,3He4He_RA,-1,below detection,,R/RA,3He4HeUn_RA,-2,,https://doi.org/10.5066/F7ST7N2F
+MH-Goldfield,NobleGasData_3.csv · line 13,GF92FA,mine dump,py,bake,1.49,0.014,pyrite,,40Ar_vol,3.50,reported,3.50,vol. fraction × 10⁶,40ArUn_vol,1.84,1.84,https://doi.org/10.5066/F7ST7N2F
+MH-Goldfield,NobleGasData_3.csv · line 13,GF92FA,mine dump,py,bake,1.49,0.014,pyrite,,40Ar36Ar,-3,uncertainty exceeds result,,ratio,40Ar36ArUn,-2,,https://doi.org/10.5066/F7ST7N2F
+MH-Goldfield,NobleGasData_3.csv · line 13,GF92FA,mine dump,py,bake,1.49,0.014,pyrite,,38Ar36Ar,-1,below detection,,ratio,38Ar36ArUn,-2,,https://doi.org/10.5066/F7ST7N2F
+MH-Goldfield,NobleGasData_3.csv · line 13,GF92FA,mine dump,py,bake,1.49,0.014,pyrite,,20Ne_vol,0.900,reported,0.900,vol. fraction × 10⁸,20NeUn_vol,0.071,0.071,https://doi.org/10.5066/F7ST7N2F
+MH-Goldfield,NobleGasData_3.csv · line 13,GF92FA,mine dump,py,bake,1.49,0.014,pyrite,,20Ne22Ne,9.93,reported,9.93,ratio,20Ne22NeUn,1.05,1.05,https://doi.org/10.5066/F7ST7N2F
+MH-Goldfield,NobleGasData_3.csv · line 13,GF92FA,mine dump,py,bake,1.49,0.014,pyrite,,21Ne22Ne,0.0281,reported,0.0281,ratio,21Ne22NeUn,0.0030,0.0030,https://doi.org/10.5066/F7ST7N2F
+MH-Goldfield,NobleGasData_3.csv · line 14,GF92FB,mine dump,en,bake,1.26,0.017,enargite,,4He_vol,-3,uncertainty exceeds result,,vol. fraction × 10⁶,4HeUn_vol,-2,,https://doi.org/10.5066/F7ST7N2F
+MH-Goldfield,NobleGasData_3.csv · line 14,GF92FB,mine dump,en,bake,1.26,0.017,enargite,,3He4He_RA,-3,uncertainty exceeds result,,R/RA,3He4HeUn_RA,-2,,https://doi.org/10.5066/F7ST7N2F
+MH-Goldfield,NobleGasData_3.csv · line 14,GF92FB,mine dump,en,bake,1.26,0.017,enargite,,40Ar_vol,20.93,reported,20.93,vol. fraction × 10⁶,40ArUn_vol,1.56,1.56,https://doi.org/10.5066/F7ST7N2F
+MH-Goldfield,NobleGasData_3.csv · line 14,GF92FB,mine dump,en,bake,1.26,0.017,enargite,,40Ar36Ar,320,reported,320,ratio,40Ar36ArUn,136,136,https://doi.org/10.5066/F7ST7N2F
+MH-Goldfield,NobleGasData_3.csv · line 14,GF92FB,mine dump,en,bake,1.26,0.017,enargite,,38Ar36Ar,-1,below detection,,ratio,38Ar36ArUn,-2,,https://doi.org/10.5066/F7ST7N2F
+MH-Goldfield,NobleGasData_3.csv · line 14,GF92FB,mine dump,en,bake,1.26,0.017,enargite,,20Ne_vol,5.476,reported,5.476,vol. fraction × 10⁸,20NeUn_vol,0.070,0.070,https://doi.org/10.5066/F7ST7N2F
+MH-Goldfield,NobleGasData_3.csv · line 14,GF92FB,mine dump,en,bake,1.26,0.017,enargite,,20Ne22Ne,9.87,reported,9.87,ratio,20Ne22NeUn,0.15,0.15,https://doi.org/10.5066/F7ST7N2F
+MH-Goldfield,NobleGasData_3.csv · line 14,GF92FB,mine dump,en,bake,1.26,0.017,enargite,,21Ne22Ne,0.0280,reported,0.0280,ratio,21Ne22NeUn,0.0015,0.0015,https://doi.org/10.5066/F7ST7N2F
+MH-Goldfield,NobleGasData_3.csv · line 15,GF-AL1,prospect pit,alunite,bake,2.59,0.015,alunite,,4He_vol,0.5546,reported,0.5546,vol. fraction × 10⁶,4HeUn_vol,0.0154,0.0154,https://doi.org/10.5066/F7ST7N2F
+MH-Goldfield,NobleGasData_3.csv · line 15,GF-AL1,prospect pit,alunite,bake,2.59,0.015,alunite,,3He4He_RA,1.28,reported,1.28,R/RA,3He4HeUn_RA,0.15,0.15,https://doi.org/10.5066/F7ST7N2F
+MH-Goldfield,NobleGasData_3.csv · line 15,GF-AL1,prospect pit,alunite,bake,2.59,0.015,alunite,,40Ar_vol,66.94,reported,66.94,vol. fraction × 10⁶,40ArUn_vol,14.57,14.57,https://doi.org/10.5066/F7ST7N2F
+MH-Goldfield,NobleGasData_3.csv · line 15,GF-AL1,prospect pit,alunite,bake,2.59,0.015,alunite,,40Ar36Ar,330,reported,330,ratio,40Ar36ArUn,92,92,https://doi.org/10.5066/F7ST7N2F
+MH-Goldfield,NobleGasData_3.csv · line 15,GF-AL1,prospect pit,alunite,bake,2.59,0.015,alunite,,38Ar36Ar,-3,uncertainty exceeds result,,ratio,38Ar36ArUn,-2,,https://doi.org/10.5066/F7ST7N2F
+MH-Goldfield,NobleGasData_3.csv · line 15,GF-AL1,prospect pit,alunite,bake,2.59,0.015,alunite,,20Ne_vol,18.12,reported,18.12,vol. fraction × 10⁸,20NeUn_vol,0.97,0.97,https://doi.org/10.5066/F7ST7N2F
+MH-Goldfield,NobleGasData_3.csv · line 15,GF-AL1,prospect pit,alunite,bake,2.59,0.015,alunite,,20Ne22Ne,9.51,reported,9.51,ratio,20Ne22NeUn,0.85,0.85,https://doi.org/10.5066/F7ST7N2F
+MH-Goldfield,NobleGasData_3.csv · line 15,GF-AL1,prospect pit,alunite,bake,2.59,0.015,alunite,,21Ne22Ne,0.0289,reported,0.0289,ratio,21Ne22NeUn,0.0033,0.0033,https://doi.org/10.5066/F7ST7N2F
+MH-Goldfield,NobleGasData_3.csv · line 16,M2280,underground,py-en-cc,bake,3.03,2.746,,chalcocite,4He_vol,0.0089,reported,0.0089,vol. fraction × 10⁶,4HeUn_vol,0.0002,0.0002,https://doi.org/10.5066/F7ST7N2F
+MH-Goldfield,NobleGasData_3.csv · line 16,M2280,underground,py-en-cc,bake,3.03,2.746,,chalcocite,3He4He_RA,15.71,reported,15.71,R/RA,3He4HeUn_RA,0.43,0.43,https://doi.org/10.5066/F7ST7N2F
+MH-Goldfield,NobleGasData_3.csv · line 16,M2280,underground,py-en-cc,bake,3.03,2.746,,chalcocite,40Ar_vol,1.01,reported,1.01,vol. fraction × 10⁶,40ArUn_vol,0.02,0.02,https://doi.org/10.5066/F7ST7N2F
+MH-Goldfield,NobleGasData_3.csv · line 16,M2280,underground,py-en-cc,bake,3.03,2.746,,chalcocite,40Ar36Ar,340,reported,340,ratio,40Ar36ArUn,23,23,https://doi.org/10.5066/F7ST7N2F
+MH-Goldfield,NobleGasData_3.csv · line 16,M2280,underground,py-en-cc,bake,3.03,2.746,,chalcocite,38Ar36Ar,0.162,reported,0.162,ratio,38Ar36ArUn,0.029,0.029,https://doi.org/10.5066/F7ST7N2F
+MH-Goldfield,NobleGasData_3.csv · line 16,M2280,underground,py-en-cc,bake,3.03,2.746,,chalcocite,20Ne_vol,0.234,reported,0.234,vol. fraction × 10⁸,20NeUn_vol,0.001,0.001,https://doi.org/10.5066/F7ST7N2F
+MH-Goldfield,NobleGasData_3.csv · line 16,M2280,underground,py-en-cc,bake,3.03,2.746,,chalcocite,20Ne22Ne,9.66,reported,9.66,ratio,20Ne22NeUn,0.04,0.04,https://doi.org/10.5066/F7ST7N2F
+MH-Goldfield,NobleGasData_3.csv · line 16,M2280,underground,py-en-cc,bake,3.03,2.746,,chalcocite,21Ne22Ne,0.0278,reported,0.0278,ratio,21Ne22NeUn,0.0015,0.0015,https://doi.org/10.5066/F7ST7N2F
+MH-Goldfield,NobleGasData_3.csv · line 17,CL-480,underground,qtz-py-en-cp-bi-au,crush,1.99,0.047,,bismuthinite,4He_vol,0.3364,reported,0.3364,vol. fraction × 10⁶,4HeUn_vol,0.0058,0.0058,https://doi.org/10.5066/F7ST7N2F
+MH-Goldfield,NobleGasData_3.csv · line 17,CL-480,underground,qtz-py-en-cp-bi-au,crush,1.99,0.047,,bismuthinite,3He4He_RA,0.83,reported,0.83,R/RA,3He4HeUn_RA,0.14,0.14,https://doi.org/10.5066/F7ST7N2F
+MH-Goldfield,NobleGasData_3.csv · line 17,CL-480,underground,qtz-py-en-cp-bi-au,crush,1.99,0.047,,bismuthinite,40Ar_vol,47.82,reported,47.82,vol. fraction × 10⁶,40ArUn_vol,5.44,5.44,https://doi.org/10.5066/F7ST7N2F
+MH-Goldfield,NobleGasData_3.csv · line 17,CL-480,underground,qtz-py-en-cp-bi-au,crush,1.99,0.047,,bismuthinite,40Ar36Ar,301,reported,301,ratio,40Ar36ArUn,37,37,https://doi.org/10.5066/F7ST7N2F
+MH-Goldfield,NobleGasData_3.csv · line 17,CL-480,underground,qtz-py-en-cp-bi-au,crush,1.99,0.047,,bismuthinite,38Ar36Ar,0.153,reported,0.153,ratio,38Ar36ArUn,0.071,0.071,https://doi.org/10.5066/F7ST7N2F
+MH-Goldfield,NobleGasData_3.csv · line 17,CL-480,underground,qtz-py-en-cp-bi-au,crush,1.99,0.047,,bismuthinite,20Ne_vol,12.01,reported,12.01,vol. fraction × 10⁸,20NeUn_vol,0.32,0.32,https://doi.org/10.5066/F7ST7N2F
+MH-Goldfield,NobleGasData_3.csv · line 17,CL-480,underground,qtz-py-en-cp-bi-au,crush,1.99,0.047,,bismuthinite,20Ne22Ne,9.50,reported,9.50,ratio,20Ne22NeUn,0.65,0.65,https://doi.org/10.5066/F7ST7N2F
+MH-Goldfield,NobleGasData_3.csv · line 17,CL-480,underground,qtz-py-en-cp-bi-au,crush,1.99,0.047,,bismuthinite,21Ne22Ne,0.0296,reported,0.0296,ratio,21Ne22NeUn,0.0030,0.0030,https://doi.org/10.5066/F7ST7N2F
+MH-Tonopah,NobleGasData_3.csv · line 18,3761A,underground,qtz,bake,1.35,1.090,quartz,,4He_vol,0.0020,reported,0.0020,vol. fraction × 10⁶,4HeUn_vol,0.0003,0.0003,https://doi.org/10.5066/F7ST7N2F
+MH-Tonopah,NobleGasData_3.csv · line 18,3761A,underground,qtz,bake,1.35,1.090,quartz,,3He4He_RA,5.29,reported,5.29,R/RA,3He4HeUn_RA,0.87,0.87,https://doi.org/10.5066/F7ST7N2F
+MH-Tonopah,NobleGasData_3.csv · line 18,3761A,underground,qtz,bake,1.35,1.090,quartz,,40Ar_vol,0.47,reported,0.47,vol. fraction × 10⁶,40ArUn_vol,0.03,0.03,https://doi.org/10.5066/F7ST7N2F
+MH-Tonopah,NobleGasData_3.csv · line 18,3761A,underground,qtz,bake,1.35,1.090,quartz,,40Ar36Ar,398,reported,398,ratio,40Ar36ArUn,152,152,https://doi.org/10.5066/F7ST7N2F
+MH-Tonopah,NobleGasData_3.csv · line 18,3761A,underground,qtz,bake,1.35,1.090,quartz,,38Ar36Ar,-1,below detection,,ratio,38Ar36ArUn,-2,,https://doi.org/10.5066/F7ST7N2F
+MH-Tonopah,NobleGasData_3.csv · line 18,3761A,underground,qtz,bake,1.35,1.090,quartz,,20Ne_vol,0.088,reported,0.088,vol. fraction × 10⁸,20NeUn_vol,0.001,0.001,https://doi.org/10.5066/F7ST7N2F
+MH-Tonopah,NobleGasData_3.csv · line 18,3761A,underground,qtz,bake,1.35,1.090,quartz,,20Ne22Ne,9.87,reported,9.87,ratio,20Ne22NeUn,0.15,0.15,https://doi.org/10.5066/F7ST7N2F
+MH-Tonopah,NobleGasData_3.csv · line 18,3761A,underground,qtz,bake,1.35,1.090,quartz,,21Ne22Ne,0.0277,reported,0.0277,ratio,21Ne22NeUn,0.0015,0.0015,https://doi.org/10.5066/F7ST7N2F
+MH-Tonopah,NobleGasData_3.csv · line 19,3761B,underground,sph-gal,bake,2.75,5.749,,,4He_vol,0.0127,reported,0.0127,vol. fraction × 10⁶,4HeUn_vol,0.0006,0.0006,https://doi.org/10.5066/F7ST7N2F
+MH-Tonopah,NobleGasData_3.csv · line 19,3761B,underground,sph-gal,bake,2.75,5.749,,,3He4He_RA,34.12,reported,34.12,R/RA,3He4HeUn_RA,1.75,1.75,https://doi.org/10.5066/F7ST7N2F
+MH-Tonopah,NobleGasData_3.csv · line 19,3761B,underground,sph-gal,bake,2.75,5.749,,,40Ar_vol,0.97,reported,0.97,vol. fraction × 10⁶,40ArUn_vol,0.07,0.07,https://doi.org/10.5066/F7ST7N2F
+MH-Tonopah,NobleGasData_3.csv · line 19,3761B,underground,sph-gal,bake,2.75,5.749,,,40Ar36Ar,298,reported,298,ratio,40Ar36ArUn,31,31,https://doi.org/10.5066/F7ST7N2F
+MH-Tonopah,NobleGasData_3.csv · line 19,3761B,underground,sph-gal,bake,2.75,5.749,,,38Ar36Ar,0.137,reported,0.137,ratio,38Ar36ArUn,0.105,0.105,https://doi.org/10.5066/F7ST7N2F
+MH-Tonopah,NobleGasData_3.csv · line 19,3761B,underground,sph-gal,bake,2.75,5.749,,,20Ne_vol,0.197,reported,0.197,vol. fraction × 10⁸,20NeUn_vol,0.003,0.003,https://doi.org/10.5066/F7ST7N2F
+MH-Tonopah,NobleGasData_3.csv · line 19,3761B,underground,sph-gal,bake,2.75,5.749,,,20Ne22Ne,10.69,reported,10.69,ratio,20Ne22NeUn,0.82,0.82,https://doi.org/10.5066/F7ST7N2F
+MH-Tonopah,NobleGasData_3.csv · line 19,3761B,underground,sph-gal,bake,2.75,5.749,,,21Ne22Ne,0.0349,reported,0.0349,ratio,21Ne22NeUn,0.0038,0.0038,https://doi.org/10.5066/F7ST7N2F
+MH-Tonopah,NobleGasData_3.csv · line 20,3761C,underground,sph-gal,bake,2.75,0.205,,,4He_vol,0.1100,reported,0.1100,vol. fraction × 10⁶,4HeUn_vol,0.0054,0.0054,https://doi.org/10.5066/F7ST7N2F
+MH-Tonopah,NobleGasData_3.csv · line 20,3761C,underground,sph-gal,bake,2.75,0.205,,,3He4He_RA,6.18,reported,6.18,R/RA,3He4HeUn_RA,0.40,0.40,https://doi.org/10.5066/F7ST7N2F
+MH-Tonopah,NobleGasData_3.csv · line 20,3761C,underground,sph-gal,bake,2.75,0.205,,,40Ar_vol,1.69,reported,1.69,vol. fraction × 10⁶,40ArUn_vol,0.85,0.85,https://doi.org/10.5066/F7ST7N2F
+MH-Tonopah,NobleGasData_3.csv · line 20,3761C,underground,sph-gal,bake,2.75,0.205,,,40Ar36Ar,194,reported,194,ratio,40Ar36ArUn,183,183,https://doi.org/10.5066/F7ST7N2F
+MH-Tonopah,NobleGasData_3.csv · line 20,3761C,underground,sph-gal,bake,2.75,0.205,,,38Ar36Ar,-3,uncertainty exceeds result,,ratio,38Ar36ArUn,-2,,https://doi.org/10.5066/F7ST7N2F
+MH-Tonopah,NobleGasData_3.csv · line 20,3761C,underground,sph-gal,bake,2.75,0.205,,,20Ne_vol,0.105,reported,0.105,vol. fraction × 10⁸,20NeUn_vol,0.049,0.049,https://doi.org/10.5066/F7ST7N2F
+MH-Tonopah,NobleGasData_3.csv · line 20,3761C,underground,sph-gal,bake,2.75,0.205,,,20Ne22Ne,9.32,reported,9.32,ratio,20Ne22NeUn,5.22,5.22,https://doi.org/10.5066/F7ST7N2F
+MH-Tonopah,NobleGasData_3.csv · line 20,3761C,underground,sph-gal,bake,2.75,0.205,,,21Ne22Ne,0.0303,reported,0.0303,ratio,21Ne22NeUn,0.0143,0.0143,https://doi.org/10.5066/F7ST7N2F
+MH-Tonopah,NobleGasData_3.csv · line 21,M2763A,underground,rhodonite,crush,1.62,0.032,,,4He_vol,0.1192,reported,0.1192,vol. fraction × 10⁶,4HeUn_vol,0.0065,0.0065,https://doi.org/10.5066/F7ST7N2F
+MH-Tonopah,NobleGasData_3.csv · line 21,M2763A,underground,rhodonite,crush,1.62,0.032,,,3He4He_RA,1.47,reported,1.47,R/RA,3He4HeUn_RA,0.39,0.39,https://doi.org/10.5066/F7ST7N2F
+MH-Tonopah,NobleGasData_3.csv · line 21,M2763A,underground,rhodonite,crush,1.62,0.032,,,40Ar_vol,15.33,reported,15.33,vol. fraction × 10⁶,40ArUn_vol,6.11,6.11,https://doi.org/10.5066/F7ST7N2F
+MH-Tonopah,NobleGasData_3.csv · line 21,M2763A,underground,rhodonite,crush,1.62,0.032,,,40Ar36Ar,312,reported,312,ratio,40Ar36ArUn,165,165,https://doi.org/10.5066/F7ST7N2F
+MH-Tonopah,NobleGasData_3.csv · line 21,M2763A,underground,rhodonite,crush,1.62,0.032,,,38Ar36Ar,-1,below detection,,ratio,38Ar36ArUn,-2,,https://doi.org/10.5066/F7ST7N2F
+MH-Tonopah,NobleGasData_3.csv · line 21,M2763A,underground,rhodonite,crush,1.62,0.032,,,20Ne_vol,6.120,reported,6.120,vol. fraction × 10⁸,20NeUn_vol,0.431,0.431,https://doi.org/10.5066/F7ST7N2F
+MH-Tonopah,NobleGasData_3.csv · line 21,M2763A,underground,rhodonite,crush,1.62,0.032,,,20Ne22Ne,9.24,reported,9.24,ratio,20Ne22NeUn,0.97,0.97,https://doi.org/10.5066/F7ST7N2F
+MH-Tonopah,NobleGasData_3.csv · line 21,M2763A,underground,rhodonite,crush,1.62,0.032,,,21Ne22Ne,0.0284,reported,0.0284,ratio,21Ne22NeUn,0.0035,0.0035,https://doi.org/10.5066/F7ST7N2F
+MH-Tonopah,NobleGasData_3.csv · line 22,M2763B,underground,qtz,bake,2.10,1.213,quartz,,4He_vol,0.0104,reported,0.0104,vol. fraction × 10⁶,4HeUn_vol,0.0006,0.0006,https://doi.org/10.5066/F7ST7N2F
+MH-Tonopah,NobleGasData_3.csv · line 22,M2763B,underground,qtz,bake,2.10,1.213,quartz,,3He4He_RA,0.95,reported,0.95,R/RA,3He4HeUn_RA,0.32,0.32,https://doi.org/10.5066/F7ST7N2F
+MH-Tonopah,NobleGasData_3.csv · line 22,M2763B,underground,qtz,bake,2.10,1.213,quartz,,40Ar_vol,0.40,reported,0.40,vol. fraction × 10⁶,40ArUn_vol,0.14,0.14,https://doi.org/10.5066/F7ST7N2F
+MH-Tonopah,NobleGasData_3.csv · line 22,M2763B,underground,qtz,bake,2.10,1.213,quartz,,40Ar36Ar,256,reported,256,ratio,40Ar36ArUn,216,216,https://doi.org/10.5066/F7ST7N2F
+MH-Tonopah,NobleGasData_3.csv · line 22,M2763B,underground,qtz,bake,2.10,1.213,quartz,,38Ar36Ar,-1,below detection,,ratio,38Ar36ArUn,-2,,https://doi.org/10.5066/F7ST7N2F
+MH-Tonopah,NobleGasData_3.csv · line 22,M2763B,underground,qtz,bake,2.10,1.213,quartz,,20Ne_vol,0.116,reported,0.116,vol. fraction × 10⁸,20NeUn_vol,0.008,0.008,https://doi.org/10.5066/F7ST7N2F
+MH-Tonopah,NobleGasData_3.csv · line 22,M2763B,underground,qtz,bake,2.10,1.213,quartz,,20Ne22Ne,10.44,reported,10.44,ratio,20Ne22NeUn,1.14,1.14,https://doi.org/10.5066/F7ST7N2F
+MH-Tonopah,NobleGasData_3.csv · line 22,M2763B,underground,qtz,bake,2.10,1.213,quartz,,21Ne22Ne,0.0311,reported,0.0311,ratio,21Ne22NeUn,0.0040,0.0040,https://doi.org/10.5066/F7ST7N2F
+MH-Tonopah,NobleGasData_3.csv · line 23,M2763C,underground,py-sph-gal,bake,2.78,1.319,,,4He_vol,0.0407,reported,0.0407,vol. fraction × 10⁶,4HeUn_vol,0.0019,0.0019,https://doi.org/10.5066/F7ST7N2F
+MH-Tonopah,NobleGasData_3.csv · line 23,M2763C,underground,py-sph-gal,bake,2.78,1.319,,,3He4He_RA,3.01,reported,3.01,R/RA,3He4HeUn_RA,0.18,0.18,https://doi.org/10.5066/F7ST7N2F
+MH-Tonopah,NobleGasData_3.csv · line 23,M2763C,underground,py-sph-gal,bake,2.78,1.319,,,40Ar_vol,1.95,reported,1.95,vol. fraction × 10⁶,40ArUn_vol,0.18,0.18,https://doi.org/10.5066/F7ST7N2F
+MH-Tonopah,NobleGasData_3.csv · line 23,M2763C,underground,py-sph-gal,bake,2.78,1.319,,,40Ar36Ar,267,reported,267,ratio,40Ar36ArUn,47,47,https://doi.org/10.5066/F7ST7N2F
+MH-Tonopah,NobleGasData_3.csv · line 23,M2763C,underground,py-sph-gal,bake,2.78,1.319,,,38Ar36Ar,-3,uncertainty exceeds result,,ratio,38Ar36ArUn,-2,,https://doi.org/10.5066/F7ST7N2F
+MH-Tonopah,NobleGasData_3.csv · line 23,M2763C,underground,py-sph-gal,bake,2.78,1.319,,,20Ne_vol,0.470,reported,0.470,vol. fraction × 10⁸,20NeUn_vol,0.009,0.009,https://doi.org/10.5066/F7ST7N2F
+MH-Tonopah,NobleGasData_3.csv · line 23,M2763C,underground,py-sph-gal,bake,2.78,1.319,,,20Ne22Ne,10.98,reported,10.98,ratio,20Ne22NeUn,0.71,0.71,https://doi.org/10.5066/F7ST7N2F
+MH-Tonopah,NobleGasData_3.csv · line 23,M2763C,underground,py-sph-gal,bake,2.78,1.319,,,21Ne22Ne,0.0322,reported,0.0322,ratio,21Ne22NeUn,0.0032,0.0032,https://doi.org/10.5066/F7ST7N2F
+MH-Tonopah,NobleGasData_3.csv · line 24,T103,underground,qtz,bake,2.35,1.972,quartz,,4He_vol,0.0230,reported,0.0230,vol. fraction × 10⁶,4HeUn_vol,0.0011,0.0011,https://doi.org/10.5066/F7ST7N2F
+MH-Tonopah,NobleGasData_3.csv · line 24,T103,underground,qtz,bake,2.35,1.972,quartz,,3He4He_RA,0.63,reported,0.63,R/RA,3He4HeUn_RA,0.09,0.09,https://doi.org/10.5066/F7ST7N2F
+MH-Tonopah,NobleGasData_3.csv · line 24,T103,underground,qtz,bake,2.35,1.972,quartz,,40Ar_vol,4.21,reported,4.21,vol. fraction × 10⁶,40ArUn_vol,0.28,0.28,https://doi.org/10.5066/F7ST7N2F
+MH-Tonopah,NobleGasData_3.csv · line 24,T103,underground,qtz,bake,2.35,1.972,quartz,,40Ar36Ar,295,reported,295,ratio,40Ar36ArUn,25,25,https://doi.org/10.5066/F7ST7N2F
+MH-Tonopah,NobleGasData_3.csv · line 24,T103,underground,qtz,bake,2.35,1.972,quartz,,38Ar36Ar,0.191,reported,0.191,ratio,38Ar36ArUn,0.074,0.074,https://doi.org/10.5066/F7ST7N2F
+MH-Tonopah,NobleGasData_3.csv · line 24,T103,underground,qtz,bake,2.35,1.972,quartz,,20Ne_vol,0.894,reported,0.894,vol. fraction × 10⁸,20NeUn_vol,0.009,0.009,https://doi.org/10.5066/F7ST7N2F
+MH-Tonopah,NobleGasData_3.csv · line 24,T103,underground,qtz,bake,2.35,1.972,quartz,,20Ne22Ne,11.21,reported,11.21,ratio,20Ne22NeUn,0.70,0.70,https://doi.org/10.5066/F7ST7N2F
+MH-Tonopah,NobleGasData_3.csv · line 24,T103,underground,qtz,bake,2.35,1.972,quartz,,21Ne22Ne,0.0316,reported,0.0316,ratio,21Ne22NeUn,0.0031,0.0031,https://doi.org/10.5066/F7ST7N2F
+MH-Tonopah,NobleGasData_3.csv · line 25,T394,underground,k-spar,bake,2.22,2.693,feldspar,,4He_vol,0.0034,reported,0.0034,vol. fraction × 10⁶,4HeUn_vol,0.0002,0.0002,https://doi.org/10.5066/F7ST7N2F
+MH-Tonopah,NobleGasData_3.csv · line 25,T394,underground,k-spar,bake,2.22,2.693,feldspar,,3He4He_RA,4.52,reported,4.52,R/RA,3He4HeUn_RA,0.48,0.48,https://doi.org/10.5066/F7ST7N2F
+MH-Tonopah,NobleGasData_3.csv · line 25,T394,underground,k-spar,bake,2.22,2.693,feldspar,,40Ar_vol,4.37,reported,4.37,vol. fraction × 10⁶,40ArUn_vol,0.28,0.28,https://doi.org/10.5066/F7ST7N2F
+MH-Tonopah,NobleGasData_3.csv · line 25,T394,underground,k-spar,bake,2.22,2.693,feldspar,,40Ar36Ar,295,reported,295,ratio,40Ar36ArUn,44,44,https://doi.org/10.5066/F7ST7N2F
+MH-Tonopah,NobleGasData_3.csv · line 25,T394,underground,k-spar,bake,2.22,2.693,feldspar,,38Ar36Ar,0.223,reported,0.223,ratio,38Ar36ArUn,0.078,0.078,https://doi.org/10.5066/F7ST7N2F
+MH-Tonopah,NobleGasData_3.csv · line 25,T394,underground,k-spar,bake,2.22,2.693,feldspar,,20Ne_vol,0.648,reported,0.648,vol. fraction × 10⁸,20NeUn_vol,0.007,0.007,https://doi.org/10.5066/F7ST7N2F
+MH-Tonopah,NobleGasData_3.csv · line 25,T394,underground,k-spar,bake,2.22,2.693,feldspar,,20Ne22Ne,9.50,reported,9.50,ratio,20Ne22NeUn,0.60,0.60,https://doi.org/10.5066/F7ST7N2F
+MH-Tonopah,NobleGasData_3.csv · line 25,T394,underground,k-spar,bake,2.22,2.693,feldspar,,21Ne22Ne,0.0367,reported,0.0367,ratio,21Ne22NeUn,0.0038,0.0038,https://doi.org/10.5066/F7ST7N2F
+MH-Tonopah,NobleGasData_3.csv · line 26,T65,underground,k-spar,bake,1.98,1.013,feldspar,,4He_vol,0.0183,reported,0.0183,vol. fraction × 10⁶,4HeUn_vol,0.0009,0.0009,https://doi.org/10.5066/F7ST7N2F
+MH-Tonopah,NobleGasData_3.csv · line 26,T65,underground,k-spar,bake,1.98,1.013,feldspar,,3He4He_RA,1.00,reported,1.00,R/RA,3He4HeUn_RA,0.18,0.18,https://doi.org/10.5066/F7ST7N2F
+MH-Tonopah,NobleGasData_3.csv · line 26,T65,underground,k-spar,bake,1.98,1.013,feldspar,,40Ar_vol,4.08,reported,4.08,vol. fraction × 10⁶,40ArUn_vol,0.31,0.31,https://doi.org/10.5066/F7ST7N2F
+MH-Tonopah,NobleGasData_3.csv · line 26,T65,underground,k-spar,bake,1.98,1.013,feldspar,,40Ar36Ar,337,reported,337,ratio,40Ar36ArUn,48,48,https://doi.org/10.5066/F7ST7N2F
+MH-Tonopah,NobleGasData_3.csv · line 26,T65,underground,k-spar,bake,1.98,1.013,feldspar,,38Ar36Ar,-3,uncertainty exceeds result,,ratio,38Ar36ArUn,-2,,https://doi.org/10.5066/F7ST7N2F
+MH-Tonopah,NobleGasData_3.csv · line 26,T65,underground,k-spar,bake,1.98,1.013,feldspar,,20Ne_vol,0.710,reported,0.710,vol. fraction × 10⁸,20NeUn_vol,0.012,0.012,https://doi.org/10.5066/F7ST7N2F
+MH-Tonopah,NobleGasData_3.csv · line 26,T65,underground,k-spar,bake,1.98,1.013,feldspar,,20Ne22Ne,10.94,reported,10.94,ratio,20Ne22NeUn,0.71,0.71,https://doi.org/10.5066/F7ST7N2F
+MH-Tonopah,NobleGasData_3.csv · line 26,T65,underground,k-spar,bake,1.98,1.013,feldspar,,21Ne22Ne,0.0323,reported,0.0323,ratio,21Ne22NeUn,0.0032,0.0032,https://doi.org/10.5066/F7ST7N2F
+MH-Bingham,NobleGasData_3.csv · line 27,B1,active pit face,en,bake,3.57,0.513,enargite,,4He_vol,0.1595,reported,0.1595,vol. fraction × 10⁶,4HeUn_vol,0.0074,0.0074,https://doi.org/10.5066/F7ST7N2F
+MH-Bingham,NobleGasData_3.csv · line 27,B1,active pit face,en,bake,3.57,0.513,enargite,,3He4He_RA,1.34,reported,1.34,R/RA,3He4HeUn_RA,0.08,0.08,https://doi.org/10.5066/F7ST7N2F
+MH-Bingham,NobleGasData_3.csv · line 27,B1,active pit face,en,bake,3.57,0.513,enargite,,40Ar_vol,1.32,reported,1.32,vol. fraction × 10⁶,40ArUn_vol,0.35,0.35,https://doi.org/10.5066/F7ST7N2F
+MH-Bingham,NobleGasData_3.csv · line 27,B1,active pit face,en,bake,3.57,0.513,enargite,,40Ar36Ar,322,reported,322,ratio,40Ar36ArUn,237,237,https://doi.org/10.5066/F7ST7N2F
+MH-Bingham,NobleGasData_3.csv · line 27,B1,active pit face,en,bake,3.57,0.513,enargite,,38Ar36Ar,-1,below detection,,ratio,38Ar36ArUn,-2,,https://doi.org/10.5066/F7ST7N2F
+MH-Bingham,NobleGasData_3.csv · line 27,B1,active pit face,en,bake,3.57,0.513,enargite,,20Ne_vol,0.242,reported,0.242,vol. fraction × 10⁸,20NeUn_vol,0.020,0.020,https://doi.org/10.5066/F7ST7N2F
+MH-Bingham,NobleGasData_3.csv · line 27,B1,active pit face,en,bake,3.57,0.513,enargite,,20Ne22Ne,10.12,reported,10.12,ratio,20Ne22NeUn,1.19,1.19,https://doi.org/10.5066/F7ST7N2F
+MH-Bingham,NobleGasData_3.csv · line 27,B1,active pit face,en,bake,3.57,0.513,enargite,,21Ne22Ne,0.0299,reported,0.0299,ratio,21Ne22NeUn,0.0040,0.0040,https://doi.org/10.5066/F7ST7N2F
+MH-Bingham,NobleGasData_3.csv · line 28,B2,active pit face,py,bake,4.06,0.354,pyrite,,4He_vol,0.2672,reported,0.2672,vol. fraction × 10⁶,4HeUn_vol,0.0125,0.0125,https://doi.org/10.5066/F7ST7N2F
+MH-Bingham,NobleGasData_3.csv · line 28,B2,active pit face,py,bake,4.06,0.354,pyrite,,3He4He_RA,1.48,reported,1.48,R/RA,3He4HeUn_RA,0.09,0.09,https://doi.org/10.5066/F7ST7N2F
+MH-Bingham,NobleGasData_3.csv · line 28,B2,active pit face,py,bake,4.06,0.354,pyrite,,40Ar_vol,1.53,reported,1.53,vol. fraction × 10⁶,40ArUn_vol,0.50,0.50,https://doi.org/10.5066/F7ST7N2F
+MH-Bingham,NobleGasData_3.csv · line 28,B2,active pit face,py,bake,4.06,0.354,pyrite,,40Ar36Ar,218,reported,218,ratio,40Ar36ArUn,144,144,https://doi.org/10.5066/F7ST7N2F
+MH-Bingham,NobleGasData_3.csv · line 28,B2,active pit face,py,bake,4.06,0.354,pyrite,,38Ar36Ar,-3,uncertainty exceeds result,,ratio,38Ar36ArUn,-2,,https://doi.org/10.5066/F7ST7N2F
+MH-Bingham,NobleGasData_3.csv · line 28,B2,active pit face,py,bake,4.06,0.354,pyrite,,20Ne_vol,0.308,reported,0.308,vol. fraction × 10⁸,20NeUn_vol,0.028,0.028,https://doi.org/10.5066/F7ST7N2F
+MH-Bingham,NobleGasData_3.csv · line 28,B2,active pit face,py,bake,4.06,0.354,pyrite,,20Ne22Ne,10.33,reported,10.33,ratio,20Ne22NeUn,1.34,1.34,https://doi.org/10.5066/F7ST7N2F
+MH-Bingham,NobleGasData_3.csv · line 28,B2,active pit face,py,bake,4.06,0.354,pyrite,,21Ne22Ne,0.0313,reported,0.0313,ratio,21Ne22NeUn,0.0044,0.0044,https://doi.org/10.5066/F7ST7N2F
+MH-Butte,NobleGasData_3.csv · line 29,GRL2810,underground,en-py,bake,4.45,0.015,,,4He_vol,0.8901,reported,0.8901,vol. fraction × 10⁶,4HeUn_vol,0.0499,0.0499,https://doi.org/10.5066/F7ST7N2F
+MH-Butte,NobleGasData_3.csv · line 29,GRL2810,underground,en-py,bake,4.45,0.015,,,3He4He_RA,0.38,reported,0.38,R/RA,3He4HeUn_RA,0.24,0.24,https://doi.org/10.5066/F7ST7N2F
+MH-Butte,NobleGasData_3.csv · line 29,GRL2810,underground,en-py,bake,4.45,0.015,,,40Ar_vol,-3,uncertainty exceeds result,,vol. fraction × 10⁶,40ArUn_vol,-2,,https://doi.org/10.5066/F7ST7N2F
+MH-Butte,NobleGasData_3.csv · line 29,GRL2810,underground,en-py,bake,4.45,0.015,,,40Ar36Ar,-3,uncertainty exceeds result,,ratio,40Ar36ArUn,-2,,https://doi.org/10.5066/F7ST7N2F
+MH-Butte,NobleGasData_3.csv · line 29,GRL2810,underground,en-py,bake,4.45,0.015,,,38Ar36Ar,-1,below detection,,ratio,38Ar36ArUn,-2,,https://doi.org/10.5066/F7ST7N2F
+MH-Butte,NobleGasData_3.csv · line 29,GRL2810,underground,en-py,bake,4.45,0.015,,,20Ne_vol,-3,uncertainty exceeds result,,vol. fraction × 10⁸,20NeUn_vol,-2,,https://doi.org/10.5066/F7ST7N2F
+MH-Butte,NobleGasData_3.csv · line 29,GRL2810,underground,en-py,bake,4.45,0.015,,,20Ne22Ne,-3,uncertainty exceeds result,,ratio,20Ne22NeUn,-2,,https://doi.org/10.5066/F7ST7N2F
+MH-Butte,NobleGasData_3.csv · line 29,GRL2810,underground,en-py,bake,4.45,0.015,,,21Ne22Ne,0.0296,reported,0.0296,ratio,21Ne22NeUn,0.0282,0.0282,https://doi.org/10.5066/F7ST7N2F
+MH-Butte,NobleGasData_3.csv · line 30,GRL2832,underground,qtz,bake,2.36,0.697,quartz,,4He_vol,4.409,reported,4.409,vol. fraction × 10⁶,4HeUn_vol,0.876,0.876,https://doi.org/10.5066/F7ST7N2F
+MH-Butte,NobleGasData_3.csv · line 30,GRL2832,underground,qtz,bake,2.36,0.697,quartz,,3He4He_RA,-3,uncertainty exceeds result,,R/RA,3He4HeUn_RA,-2,,https://doi.org/10.5066/F7ST7N2F
+MH-Butte,NobleGasData_3.csv · line 30,GRL2832,underground,qtz,bake,2.36,0.697,quartz,,40Ar_vol,0.60,reported,0.60,vol. fraction × 10⁶,40ArUn_vol,0.25,0.25,https://doi.org/10.5066/F7ST7N2F
+MH-Butte,NobleGasData_3.csv · line 30,GRL2832,underground,qtz,bake,2.36,0.697,quartz,,40Ar36Ar,-3,uncertainty exceeds result,,ratio,40Ar36ArUn,-2,,https://doi.org/10.5066/F7ST7N2F
+MH-Butte,NobleGasData_3.csv · line 30,GRL2832,underground,qtz,bake,2.36,0.697,quartz,,38Ar36Ar,-1,below detection,,ratio,38Ar36ArUn,-2,,https://doi.org/10.5066/F7ST7N2F
+MH-Butte,NobleGasData_3.csv · line 30,GRL2832,underground,qtz,bake,2.36,0.697,quartz,,20Ne_vol,0.267,reported,0.267,vol. fraction × 10⁸,20NeUn_vol,0.015,0.015,https://doi.org/10.5066/F7ST7N2F
+MH-Butte,NobleGasData_3.csv · line 30,GRL2832,underground,qtz,bake,2.36,0.697,quartz,,20Ne22Ne,11.11,reported,11.11,ratio,20Ne22NeUn,1.04,1.04,https://doi.org/10.5066/F7ST7N2F
+MH-Butte,NobleGasData_3.csv · line 30,GRL2832,underground,qtz,bake,2.36,0.697,quartz,,21Ne22Ne,0.0407,reported,0.0407,ratio,21Ne22NeUn,0.0046,0.0046,https://doi.org/10.5066/F7ST7N2F
+MH-Butte,NobleGasData_3.csv · line 31,GRL4600,underground,sph-en,bake,3.38,0.409,,,4He_vol,0.4106,reported,0.4106,vol. fraction × 10⁶,4HeUn_vol,0.0192,0.0192,https://doi.org/10.5066/F7ST7N2F
+MH-Butte,NobleGasData_3.csv · line 31,GRL4600,underground,sph-en,bake,3.38,0.409,,,3He4He_RA,0.74,reported,0.74,R/RA,3He4HeUn_RA,0.04,0.04,https://doi.org/10.5066/F7ST7N2F
+MH-Butte,NobleGasData_3.csv · line 31,GRL4600,underground,sph-en,bake,3.38,0.409,,,40Ar_vol,4.92,reported,4.92,vol. fraction × 10⁶,40ArUn_vol,0.52,0.52,https://doi.org/10.5066/F7ST7N2F
+MH-Butte,NobleGasData_3.csv · line 31,GRL4600,underground,sph-en,bake,3.38,0.409,,,40Ar36Ar,303,reported,303,ratio,40Ar36ArUn,73,73,https://doi.org/10.5066/F7ST7N2F
+MH-Butte,NobleGasData_3.csv · line 31,GRL4600,underground,sph-en,bake,3.38,0.409,,,38Ar36Ar,-1,below detection,,ratio,38Ar36ArUn,-2,,https://doi.org/10.5066/F7ST7N2F
+MH-Butte,NobleGasData_3.csv · line 31,GRL4600,underground,sph-en,bake,3.38,0.409,,,20Ne_vol,1.201,reported,1.201,vol. fraction × 10⁸,20NeUn_vol,0.026,0.026,https://doi.org/10.5066/F7ST7N2F
+MH-Butte,NobleGasData_3.csv · line 31,GRL4600,underground,sph-en,bake,3.38,0.409,,,20Ne22Ne,11.05,reported,11.05,ratio,20Ne22NeUn,0.75,0.75,https://doi.org/10.5066/F7ST7N2F
+MH-Butte,NobleGasData_3.csv · line 31,GRL4600,underground,sph-en,bake,3.38,0.409,,,21Ne22Ne,0.0321,reported,0.0321,ratio,21Ne22NeUn,0.0033,0.0033,https://doi.org/10.5066/F7ST7N2F
+MH-Butte,NobleGasData_3.csv · line 32,GRL6341,underground,en-py,bake,4.04,1.186,,,4He_vol,1.907,reported,1.907,vol. fraction × 10⁶,4HeUn_vol,0.379,0.379,https://doi.org/10.5066/F7ST7N2F
+MH-Butte,NobleGasData_3.csv · line 32,GRL6341,underground,en-py,bake,4.04,1.186,,,3He4He_RA,0.03,reported,0.03,R/RA,3He4HeUn_RA,0.003,0.003,https://doi.org/10.5066/F7ST7N2F
+MH-Butte,NobleGasData_3.csv · line 32,GRL6341,underground,en-py,bake,4.04,1.186,,,40Ar_vol,1.42,reported,1.42,vol. fraction × 10⁶,40ArUn_vol,0.17,0.17,https://doi.org/10.5066/F7ST7N2F
+MH-Butte,NobleGasData_3.csv · line 32,GRL6341,underground,en-py,bake,4.04,1.186,,,40Ar36Ar,252,reported,252,ratio,40Ar36ArUn,64,64,https://doi.org/10.5066/F7ST7N2F
+MH-Butte,NobleGasData_3.csv · line 32,GRL6341,underground,en-py,bake,4.04,1.186,,,38Ar36Ar,-3,uncertainty exceeds result,,ratio,38Ar36ArUn,-2,,https://doi.org/10.5066/F7ST7N2F
+MH-Butte,NobleGasData_3.csv · line 32,GRL6341,underground,en-py,bake,4.04,1.186,,,20Ne_vol,0.372,reported,0.372,vol. fraction × 10⁸,20NeUn_vol,0.009,0.009,https://doi.org/10.5066/F7ST7N2F
+MH-Butte,NobleGasData_3.csv · line 32,GRL6341,underground,en-py,bake,4.04,1.186,,,20Ne22Ne,11.10,reported,11.10,ratio,20Ne22NeUn,0.76,0.76,https://doi.org/10.5066/F7ST7N2F
+MH-Butte,NobleGasData_3.csv · line 32,GRL6341,underground,en-py,bake,4.04,1.186,,,21Ne22Ne,0.0323,reported,0.0323,ratio,21Ne22NeUn,0.0033,0.0033,https://doi.org/10.5066/F7ST7N2F

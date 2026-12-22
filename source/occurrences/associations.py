@@ -112,7 +112,7 @@ leads=[
  ('MED','62220','geosciences8120444','Sasa, North Macedonia. Verify the section and paragenetic stage.')
 ]
 leads.extend(('Paper',key,fieldwork.papers[key][0],fieldwork.papers[key][6])
-             for key in ('Shulu-S1','Hadamengou','Koka','Blagodatnoye','Ulug-Sair','Dobroe','Konduyak','Pervomaiskoe','Prokop','Svetlinsk'))
+             for key in ('Corrida','Taymet','Shulu-S1','Hadamengou','Koka','Blagodatnoye','Ulug-Sair','Dobroe','Konduyak','Pervomaiskoe','Prokop','Svetlinsk'))
 links=defaultdict(list);audits=[];unique=set()
 obs=list(rows('Vugg-inclusions.csv'))
 checks={(r['source'],r['locator']):r for r in rows('Vugg-broth-checks.csv')}
@@ -206,7 +206,7 @@ cross={(v['study'],v['locator']):v for v in rows('Vugg-growth-chemistry.csv')}
 def trace():
     for c in rows('Vugg-inclusion-chemistry.csv'):
         k=c['source']
-        if k not in ('min12040410','min16010099','min14121224','min13010011','min15030278','min9100572','min12060712','min14010086','min10010037'):continue
+        if k not in ('min11020144','min12040410','min16010099','min14121224','min13010011','min15030278','min9100572','min12060712','min14010086','min10010037'):continue
         v=cross.get((k,c['locator']),{})
         if not v:assert k=='min14121224' or (k=='min14010086' and c['sample'].startswith('KNM-3'))
         s=registry[k]
@@ -230,5 +230,5 @@ manifest['input_sha256']['marine.xlsx']=review(catalog,registry['Vent'],write,sh
 manifest['input_sha256']['bc-geology.json']=sha('bc-geology.json')
 manifest['input_sha256'].update({k:sha(k) for k in ('literature/pulang24.pdf','MED_export.csv','tbl_locality.csv','mrds.zip')})
 manifest['supplement_sha256']=sha('supplement.gz')
-manifest['output_sha256'].update({k:sha(out/k) for k in ('Vugg-vent-review.csv','Vugg-vent-held.csv','Vugg-paragenesis.csv','Vugg-growth-chemistry.csv','Vugg-growth-review.csv','Vugg-fluid-audit.csv','Vugg-study-localities.csv','Vugg-feldspar-family.csv')})
+manifest['output_sha256'].update({k:sha(out/k) for k in ('Vugg-copper-audit.csv','Vugg-Corrida.csv','Vugg-noble-gases.csv','Vugg-90-search.csv','Vugg-screen-inputs.csv','Vugg-screen-hits.csv','Vugg-vent-review.csv','Vugg-vent-held.csv','Vugg-paragenesis.csv','Vugg-growth-chemistry.csv','Vugg-growth-review.csv','Vugg-fluid-audit.csv','Vugg-study-localities.csv','Vugg-feldspar-family.csv')})
 Path('network-manifest.json').write_text(json.dumps(manifest,indent=2)+'\n',encoding='utf8')

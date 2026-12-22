@@ -11,7 +11,7 @@ def build(index,sites,raw,terms,registry,ref,pul,audits,write,sha):
         if t:rocks[code].append((cid,mid,[' '.join(p.split()) for p in re.split(r'[\r\n]+',t) if p.strip()]))
     growth=defaultdict(list)
     rows=[];studyrows=[];sources={};inputs={}
-    pdf={'Rosia':'literature/enargite.pdf','tsumeb':'literature/tsumeb.pdf','Sims-Erebus':'literature/erebus22.pdf'}
+    pdf={'Taymet-Cu':'literature/tay22.pdf','Rosia':'literature/enargite.pdf','tsumeb':'literature/tsumeb.pdf','Sims-Erebus':'literature/erebus22.pdf'}
     def locality(src,code,study='',scope=''):
         nonlocal i,r,paper,limit,material
         i=index[src,code];r=sites[i];paper=study;limit=scope
@@ -23,9 +23,9 @@ def build(index,sites,raw,terms,registry,ref,pul,audits,write,sha):
                 d=PdfReader(path)
                 sources[study]={5:' '.join(d.pages[4].extract_text().split())}
                 return
-            assert inputs[path] in {f['sha256'] for f in registry[study]['files']}
+            assert inputs[path] in {f['sha256'] for f in registry['Taymet-textures' if study=='Taymet-Cu' else study]['files']}
             d=PdfReader(path)
-            sources[study]={j:' '.join(d.pages[j-1].extract_text().split()) for j in ([4,5,6,9,14,15,16,17,23] if study=='Rosia' else [2])}
+            sources[study]={j:' '.join(d.pages[j-1].extract_text().split()) for j in ([4,5,6,9,14,15,16,17,23] if study=='Rosia' else [7] if study=='Taymet-Cu' else [2])}
             return
         if src!='BC' and study not in sources:
             sources[study]={}
@@ -44,6 +44,9 @@ def build(index,sites,raw,terms,registry,ref,pul,audits,write,sha):
         elif paper=='Sims-Erebus':
             path=pdf[paper];url=fieldwork.erebus;p=sources[paper][loc]
             pin='Sims et al. · p. 239 · Fig. 2 · BSE and Ca maps'
+        elif paper=='Taymet-Cu':
+            path=pdf[paper];url=registry['Taymet-textures']['url'];p=sources[paper][loc]
+            pin='Lesnov et al. (2025) · p. 84 · PDF p. 7'
         elif paper in pdf:
             path=pdf[paper];url=registry[paper]['url'];p=sources[paper][loc]
             pin=f'ETH manuscript p. {loc}' if paper=='Rosia' else 'Abstract p. 79 · PDF p. 2'
@@ -56,7 +59,11 @@ def build(index,sites,raw,terms,registry,ref,pul,audits,write,sha):
         order='unordered' if kind in ['Shared stage','Rim contact','Mixed order','Enclosed grain','Conflicting descriptions'] else 'tentative' if kind in ('Tentative','Typical sequence','Overlapping stages') else 'earlier to later'
         ident=f'{src}/{code}/{len(growth[i])+1:02}'
         digest=hashlib.sha256(p.encode()).hexdigest()
-        assert len(p)>30 and (a.replace('native_','') in p.lower() or b.replace('native_','') in p.lower())
+        if paper=='Taymet-Cu':
+            stems=dict(native_copper='мед',quartz='кварц',datolite='датолит',calcite='кальцит',
+                       feldspar='полевого',cuprite='куприт',chrysocolla='хризоколл',malachite='малахит')
+            assert all(stems[k] in p.lower() for k in (a,b))
+        else:assert len(p)>30 and (a.replace('native_','') in p.lower() or b.replace('native_','') in p.lower())
         generation=dict(id=ident,a=a,b=b,kind=kind,order=order,context=context,early=early,late=late,
                         pin=pin,url=url,model=model,study=paper,limit=limit)
         growth[i].append(generation)
@@ -97,6 +104,26 @@ def build(index,sites,raw,terms,registry,ref,pul,audits,write,sha):
         edge('wolframite',b,'Replacement',('4.1.1',1),'Scheelite is the dominant replacement product. Pyrite and calcite also replace parts of the earlier laths.','Earlier laths','Replacement','Fig. 3a–b')
     edge('quartz','calcite','Stage order',('6',1),'The dominant gangue changes from quartz to calcite through the vein history.','Early gangue','Late fill','§4.1.2 ¶13')
     edge('scheelite','calcite','Stage order',('6',2),'Early scheelite and late calcite mark opposite ends of the reported cooling history.','Early','Late','§5.3 · Table 1')
+    locality('Paper','Corrida','min11020144',
+        'Only quartz hosts the reported fluids. Table 6 totals 58 measurements versus 55 inclusions in §4.2. Quartz types overlap in temperature. No thermal group is identified for the Raman inclusion.')
+    edge('sphalerite','acanthite','Fracture fill',('4.1',5),'Acanthite grows around sphalerite and enters its fractures.',extra='Fig. 4e–f')
+    edge('sphalerite','naumannite','Fracture fill',('4.1',5),'Naumannite grows around and penetrates sphalerite along fractures.',extra='Fig. 4e–f')
+    edge('chalcopyrite','sphalerite','Enclosed grain',('4.1',5),'Fine chalcopyrite occurs inside some sphalerite. No order assigned.',extra='Fig. 3c')
+    edge('galena','acanthite','Overgrowth',('4.1',6),'Fig. 3a identifies acanthite growth on galena. Fig. 3b also shows enclosed tablets. Direction limited to the coating.',extra='Fig. 3a caption, compare 3b')
+    edge('clausthalite','naumannite','Shared stage',('4.1',6),'The authors pair these selenides in grey quartz. Their relative order is open.')
+    edge('quartz','feldspar','Shared stage',('5',2),'Light quartz occurs with adularia in the earliest aggregate type. No order within that aggregate.','Type 1','Adularia',extra='Fig. 2a–b and §4.1 ¶2')
+    edge('quartz','galena','Shared stage',('5',2),'Galena predominates in the second quartz assemblage. The type sequence follows the authors’ model.','Type 2','Type 2 assemblage',extra='Fig. 2c–d')
+    for k in ('clausthalite','naumannite'):
+        edge(k,'quartz','Enclosed grain',('4.1',6),k.capitalize()+' is dispersed in grey quartz. The Type 3 assignment follows the grey quartz description in §5 ¶2.','', 'Type 3',extra='§4.1 ¶7 and §5 ¶2')
+    edge('anglesite','acanthite','Shared stage',('5',1),'These occur together in the third association. Acanthite is also reported in the first association. No universal order.','Association 3','Association 3')
+    locality('Paper','Taymet','Taymet-Cu',
+        'Same deposit and 700 kg specimen context. Separate fragments. Bulk copper gas cannot date the grains or characterize the pore fluids. Late hydrothermal versus surface oxidation remains open.')
+    for k,name in [('quartz','Quartz'),('datolite','Datolite'),('calcite','Calcite'),('feldspar','K-feldspar')]:
+        edge(k,'native_copper','Enclosed grain',7,name+' occurs as solid inclusions in the copper. No crystallization order assigned.',extra='Conclusion 2')
+    for k in ('chrysocolla','malachite'):
+        edge('calcite',k,'Fracture fill',7,k.capitalize()+' fills cleavage cracks in calcite. A deformation twin control is less certain.',extra='Left column before conclusions · Fig. 5d')
+    edge('cuprite','chrysocolla','Replacement',7,'The authors identify chrysocolla replacing cuprite locally.',extra='Left column before conclusions · Fig. 5c')
+    edge('cuprite','malachite','Tentative',7,'Rare veinlets and cuprite-lined pores suggest earlier cuprite. Malachite is discussed together with chrysocolla.',extra='Left column before conclusions')
     locality('Paper','Bytiz-19','min12121539',
              'Table 1 names quartz generations. Mixed P/PS classifications are preserved. Q-3 cuts Q-2 and both cut Q-1. Q-4 occurs in Q-1 cavities and at dolomite veinlet margins. No relative age is assigned within substage 5.')
     edge('arsenopyrite','quartz','Shared stage',('5.2.1',1),'The earliest vein includes arsenopyrite and the first quartz.','Early vein','Q-1','§2 ¶7')
@@ -330,7 +357,7 @@ def build(index,sites,raw,terms,registry,ref,pul,audits,write,sha):
                 vein=pul[v[8]]['vein']
                 related=[e for e in related if e['early']=='Vein '+vein]
                 assert related
-            elif study=='min14111166' or (study=='min12121539' and host=='quartz'):
+            elif study in ('min11020144','min14111166') or (study=='min12121539' and host=='quartz'):
                 stage=v[9].split(' · ')[1]
                 related=[e for e in related if (e['early'] if e['a']==host else e['late'])==stage]
                 assert related

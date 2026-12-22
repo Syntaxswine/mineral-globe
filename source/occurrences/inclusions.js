@@ -29,7 +29,7 @@ function renderHostUncertainty(inspect){
   '<div class="holdSources">'+link(source.esm2_url,'ESM2 · Sheet2, rows 64–72')+link(source.esm1_url,'ESM1 · Flincs, column C')+
     link(source.methods_url,'Scharrer et al. · methods')+'</div>'+
   '<details id="labSearch"><summary>Search for the Urberg lab records · '+catalog.labSearch.length+' checks</summary>'+
-  '<p>No independent host key located in the public material checked on 21 December 2026. The nine spectra still need a laboratory record or author confirmation.</p>'+
+  '<p>No independent host key located in the public material checked on 22 December 2026. The nine spectra still need a laboratory record or author confirmation.</p>'+
   '<div class="labRows">'+catalog.labSearch.map(r=>'<div><strong>'+link(r.url,r.source)+'</strong><small>'+esc(r.locator)+'</small><p>'+esc(r.finding)+'</p></div>').join('')+'</div>'+
   '<details id="labFiles"><summary>Chip and spectrum identifiers for follow-up</summary><pre>'+
     esc(spectra.map(r=>[r.chip,r.spectrum,r.cells,r.host_label].join(' · ')).join('\n'))+'</pre></details></details>'
@@ -118,13 +118,13 @@ function openReadingAudit(startOnHolds=false){
  refreshAudit()
 }
 function openHostSearch(){
- const latest=catalog.recentSearch
+ const latest=catalog.openReview
  const saved=document.createDocumentFragment()
  const body=$('modalBody'),position=body.querySelector('.scroll').scrollTop
  saved.append(...body.childNodes)
- $('modalTitle').textContent='Mineral search · 21 December 2026'
+ $('modalTitle').textContent='Mineral search · 22 December 2026'
  body.innerHTML='<div class="auditNav"><button class="inlineButton" id="searchBack">← Return to inclusion studies</button>'+
-  '<select id="searchBatch" aria-label="Mineral search group"><option value="latest">Latest '+latest.length+' minerals</option><option value="previous">Earlier '+catalog.hostSearch.length+' · current results</option></select></div>'+
+  '<select id="searchBatch" aria-label="Mineral search group"><option value="latest">Latest '+latest.length+' minerals</option><option value="batch101">Earlier 101 · current results</option><option value="previous">Earlier '+catalog.hostSearch.length+' · current results</option></select></div>'+
   '<p id="searchIntro"></p>'+
   '<div class="studySearch"><select id="searchStatus" aria-label="Search outcome"><option value="">All outcomes</option><option value="chemistry">With chemical or isotope data</option><option value="host specific">Host specific</option><option value="pooled only">Pooled only</option><option value="no linked study">Still open</option><option value="leads">Open with archive matches</option></select>'+
   '<input type="search" id="find" aria-label="Search mineral review" placeholder="Mineral, source or evidence"></div>'+
@@ -136,7 +136,7 @@ function openHostSearch(){
    $('coverage').scrollTop=0
  }
  function render(){
-   const rows=$('searchBatch').value==='latest'?latest:catalog.hostSearch
+   const rows=$('searchBatch').value==='latest'?latest:$('searchBatch').value==='batch101'?catalog.recentSearch:catalog.hostSearch
    const linked=rows.filter(r=>Number(r.observations)>0)
    const pooled=linked.filter(r=>r.result==='pooled only')
    $('searchIntro').textContent=(linked.length-pooled.length)+' host-specific · '+pooled.length+' pooled only · '+(rows.length-linked.length)+' still open. Archive matches show where a name appears. Only reviewed studies contribute to the host totals.'
@@ -149,7 +149,7 @@ function openHostSearch(){
      const pages=catalog.archivePages[r.vugg_id]||[]
      const jump=count?'<button class="inlineButton" data-host="'+esc(r.vugg_id)+'">'+name+' ↗</button>':name
      return '<tr><td>'+jump+'</td><td>'+esc(r.result)+(count?'<small>'+count+(count===1?' observation':' observations')+'</small>':'')+
-       '</td><td>'+esc(r.review_note)+(count?'<small>'+r.source_codes.split(' | ').map(code=>link(registry[code].url,code)).join(' · ')+'</small>':'')+
+       '</td><td>'+esc(r.review_note)+(r.articles_with_name!=null?'<small>105 articles screened · '+r.articles_with_name+' with name · '+r.blocks_with_fluid_term+' passages with fluid terms. Name matches alone do not identify the host.</small>':'')+(count?'<small>'+r.source_codes.split(' | ').map(code=>link(registry[code].url,code)).join(' · ')+'</small>':'')+
        (r.review_url?'<small>'+link(r.review_url,'Review source')+'</small>':'')+
        (pages.length?'<details class="archiveHits"><summary>Archive name matches · '+pages.length+'</summary><small>Unverified. Check the enclosing mineral, sample and phase.</small><div>'+pages.map(([t,u])=>link(u,t)).join('')+'</div></details>':'')+
        '<details><summary>Search phrase</summary><small>'+esc(r.query)+'</small></details></td></tr>'
@@ -184,7 +184,7 @@ function openStudies(initial,sourceOnly='',locators=null){
  '<div class="scroll"><table id="studyTable"><thead><tr><th>Host &amp; locality</th><th>Sample &amp; source</th><th>Evidence</th><th>Th °C / salinity</th><th>Observations</th></tr></thead><tbody id="studyList"></tbody></table></div>'+
  '<div class="auditLinks"><button class="inlineButton" id="showAudit">Check '+catalog.readingAudit.length+' audited readings ↗</button>'+
  '<button class="inlineButton" id="showHolds">Host uncertainty ↗</button>'+
- '<button class="inlineButton" id="showSearch">Review '+catalog.recentSearch.length+' mineral searches ↗</button></div>'+
+ '<button class="inlineButton" id="showSearch">Review '+catalog.openReview.length+' mineral searches ↗</button></div>'+
  '<small id="studyFoot">Rows include groups and repeat analyses. Th is homogenization temperature. Salinity uses wt% NaCl equivalent unless qualified. Gas, peak areas and models cannot establish a complete broth.</small>')
  $('showAudit').onclick=()=>openReadingAudit()
  $('showHolds').onclick=()=>openReadingAudit(true)
@@ -215,13 +215,14 @@ function openStudies(initial,sourceOnly='',locators=null){
    const need=items[row.k].need,missing=need.filter(s=>!fields.has(s))
    const status=fields.size&&need.length?'<div class="measurement">Vugg ingredient labels · '+(need.length-missing.length)+' of '+need.length+
     '<small class="caution">'+(missing.length?'Missing from the elemental or ion results · '+esc(missing.join(', ')):'All labels present. Check units and speciation.')+'</small><small>Exact names in this record only. No inferred compounds.</small></div>':''
-   body.innerHTML=status+row.chemistry.map(([symbol,unit,raw,quality,role,limit,uncertainty,method])=>{
+   body.innerHTML=status+row.chemistry.map(([symbol,unit,raw,quality,role,limit,uncertainty,method],index)=>{
      const short=v=>typeof v==='number'||/^-?\d+\.\d{7,}$/.test(String(v))?esc(Number(Number(v).toPrecision(6))):physical(v)
      const err=String(uncertainty??'').replace(/^±/,'')
+     const copper=row.src==='Taymet-Cu'
      const origin=trace.get(symbol)
      const check=origin?'<small class="trace">'+link(origin.original_page,origin.printed_location)+
         (origin.original_cell!==String(raw)?' · Printed '+esc(origin.original_cell):'')+
-        (origin.interpretation!==row.flag?'<br>'+esc(origin.interpretation):'')+'</small>':''
+        (origin.interpretation!==row.flag?'<br>'+esc(origin.interpretation):'')+'</small>':copper?'<small class="trace">'+link(registry[row.src].download+'#page='+(index<7?192:193),'Table 1 · p. '+(index<7?190:191)+' · entry '+(index<7?index+1:index-6))+'</small>':''
      const extra=(limit!==''&&limit!=null?' · LOD '+short(limit):'')+(quality==='reported'&&err!==''&&Number.isFinite(Number(err))?' · ± '+short(err):'')
      return '<div class="measurement"><b>'+esc(symbol)+'</b> '+short(raw)+' '+esc(unit)+
        (quality==='reported'?'':'<small class="caution">'+esc(quality)+'</small>')+

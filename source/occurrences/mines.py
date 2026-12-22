@@ -111,7 +111,7 @@ with (out/'Vugg-mines.csv').open('w',encoding='utf-8-sig',newline='') as f, (out
         rows.append([x,y,name,alias,primary,secondary,status,code,method,area,ore,gangue,start,end,tertiary])
         extra=['','','','']
         if local:
-            if src not in ('NODD','ON','QLD','PE','TAS','WLS','AFR','MEA','LAC','ASI','EUR','NEU','VIC'):extra[0],primary=primary,''
+            if src not in ('NODD','ON','QLD','PE','TAS','WLS','AFR','MEA','LAC','ASI','EUR','NEU','VIC','IEQ'):extra[0],primary=primary,''
             for j,role in enumerate(('Significant','Associated','Alteration'),1):
                 extra[j]=', '.join(s for field,s,pos in local.get('fields',[]) if field==role)
         w.writerow([src,code,name,country,area,x,y,len(pts),status,method,primary,secondary,tertiary,ore,gangue,start,end,url,ref,*extra])
@@ -172,9 +172,9 @@ assert any(r[2]=='Escondida' and r[3]=='Chile' and 'Copper' in r[5] for r in row
 assert any(r[2]=='Tronoh Mine' and r[4]=='Tin' for r in rows)
 with (out/'Vugg-mine-coverage.csv').open('w',encoding='utf-8-sig',newline='') as f:
     w=csv.writer(f)
-    w.writerow('region_label MRDS_producer_at_entry MRDS_past_producer WU_annual_mined_tonnes WU_other_annual mapped_positions no_commodity BC NODD WA BC_with_annual_subset ON QLD PE TAS WLS AFR MEA LAC ASI EUR NEU VIC'.split())
+    w.writerow('region_label MRDS_producer_at_entry MRDS_past_producer WU_annual_mined_tonnes WU_other_annual mapped_positions no_commodity BC NODD WA BC_with_annual_subset ON QLD PE TAS WLS AFR MEA LAC ASI EUR NEU VIC IEQ'.split())
     for region,c in sorted(places.items()):
-        w.writerow([region or 'Unspecified',*[c[k] for k in ('Producer','Past Producer','Mined tonnes','Other annual data','positions','unlisted','BC','NODD','WA','BC annual','ON','QLD','PE','TAS','WLS','AFR','MEA','LAC','ASI','EUR','NEU','VIC')]])
+        w.writerow([region or 'Unspecified',*[c[k] for k in ('Producer','Past Producer','Mined tonnes','Other annual data','positions','unlisted','BC','NODD','WA','BC annual','ON','QLD','PE','TAS','WLS','AFR','MEA','LAC','ASI','EUR','NEU','VIC','IEQ')]])
 with (out/'Vugg-mine-review.csv').open('w',encoding='utf-8-sig',newline='') as f:
     w=csv.writer(f)
     w.writerow('source id name country points_lon_lat source_url reason'.split())
@@ -187,7 +187,7 @@ manifest=dict(source_sha256=sources,urls=[mrds,doi],records=len(rows),sites_with
               exclusions=reasons,counts=counts,annual_fields=Counter(v[1] for v in history),
               US=places['United States'],unknown=places[''],annual_countries=len(set(d['country'] for d in details.values())),
               years=[min(v[0] for v in history),max(v[0] for v in history)],annual_rows=len(history),
-              export_sha256={p.name:sha(p) for mask in ['Vugg-mine*.csv','Vugg-BC-production.csv','Vugg-regional-*.csv','Vugg-Peru-production.csv','Vugg-facilities.csv'] for p in out.glob(mask)})
+              export_sha256={p.name:sha(p) for mask in ['Vugg-mine*.csv','Vugg-BC-production.csv','Vugg-regional-*.csv','Vugg-Peru-production.csv','Vugg-facilities.csv','Vugg-Ireland.csv'] for p in out.glob(mask)})
 Path('mine-manifest.json').write_text(json.dumps(manifest,indent=2)+'\n',encoding='utf8')
 payload=dict(rows=rows,details=details,regional=accepted,extra=coords,references={k:refs[k] for k in sorted(used)})
 data=json.dumps(payload,ensure_ascii=False,separators=(',',':'),allow_nan=False).encode()

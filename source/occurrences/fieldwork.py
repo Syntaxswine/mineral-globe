@@ -10,6 +10,12 @@ pdf_url='https://www.whoi.edu/science/MCG/groundwater/pubs/PDF/Sims%20Ac.pdf'
 pul_pdf='https://mdpi-res.com/d_attachment/minerals/minerals-14-00176/article_deploy/minerals-14-00176.pdf'
 north='https://www.mindat.org/loc-440334.html'
 papers={
+ 'Corrida':('min11020144','Corrida · Chukotka (regional reference)','Russia',-175.9,66.3,'https://mdpi-res.com/d_attachment/minerals/minerals-11-00144/article_deploy/minerals-11-00144.pdf#page=2',
+   'Approx. 145 km east of Egvekinot per p. 2, from https://www.geonames.org/4031742/egvekinot.html rounded to 0.1°. Inset axes on p. 3 appear transposed. Assemblage per §4.1 and §5. No surveyed position.',
+   'quartz feldspar pyrite arsenopyrite sphalerite chalcopyrite native_gold acanthite galena native_silver naumannite clausthalite jarosite anglesite pyrargyrite'),
+ 'Taymet':('Taymet-Cu','Taymet · river headwaters reference','Russia',88.294,52.432,'https://ru.wikipedia.org/wiki/%D0%A2%D0%B0%D0%B9%D0%BC%D0%B5%D1%82',
+   'Headwaters reference only. Lesnov et al. (2025), p. 79 locates the deposit on the Taymet–Pyzas divide. See p. 84 and Fig. 5 for textures. No mine coordinates or fragment match.',
+   'native_copper quartz datolite calcite feldspar cuprite chrysocolla malachite'),
  'Shulu-S1':('min12040410','Shulu Sag · S1 core (approximate)','China',115.0,37.4,'https://mdpi-res.com/d_attachment/minerals/minerals-12-00410/article_deploy/minerals-12-00410.pdf#page=3',
    'Core reference estimated to 0.1° from the star and frame of Fig. 1a. No surveyed collar. §3.1 ¶1–2 and Fig. 3 describe the beds.',
    'halite anhydrite'),
@@ -60,7 +66,7 @@ def register(sites,extra,raw,member,registry,write):
         i=len(sites)+len(extra)
         extra.append([x,y,name,country,'Paper',code,url,locate,where])
         for k in keys.split():
-            term='Anorthoclase' if k=='feldspar' else k.replace('_',' ').title()
+            term=('Adularia' if code=='Corrida' else 'K-feldspar' if code=='Taymet' else 'Anorthoclase') if k=='feldspar' else k.replace('_',' ').title()
             raw[i].append(member(k,term,'Published assemblage',code))
             records.append([code,name,country,x,y,where,k,term,locate,url,study])
     write('Vugg-study-localities.csv','record_id name country approx_lon approx_lat position_source mineral published_name locator citation study',records)

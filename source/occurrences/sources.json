@@ -2900,8 +2900,8 @@
     "files": [
       {
         "file": "pass101.py",
-        "bytes": 26679,
-        "sha256": "a58a30f843b859392d1562f2102ab1a54d299558b69db177879eb61c2b9bdc01"
+        "bytes": 27372,
+        "sha256": "71795ba66bce00831e43732ee82a865272f6b27b696f44f200026b7c8545ccf9"
       },
       {
         "file": "literature\\bort101.pdf",
@@ -2920,8 +2920,8 @@
     "files": [
       {
         "file": "pass101.py",
-        "bytes": 26679,
-        "sha256": "a58a30f843b859392d1562f2102ab1a54d299558b69db177879eb61c2b9bdc01"
+        "bytes": 27372,
+        "sha256": "71795ba66bce00831e43732ee82a865272f6b27b696f44f200026b7c8545ccf9"
       },
       {
         "file": "literature\\bort101.pdf",
@@ -2940,8 +2940,8 @@
     "files": [
       {
         "file": "pass101.py",
-        "bytes": 26679,
-        "sha256": "a58a30f843b859392d1562f2102ab1a54d299558b69db177879eb61c2b9bdc01"
+        "bytes": 27372,
+        "sha256": "71795ba66bce00831e43732ee82a865272f6b27b696f44f200026b7c8545ccf9"
       },
       {
         "file": "literature\\anth101.pdf",
@@ -2960,8 +2960,8 @@
     "files": [
       {
         "file": "pass101.py",
-        "bytes": 26679,
-        "sha256": "a58a30f843b859392d1562f2102ab1a54d299558b69db177879eb61c2b9bdc01"
+        "bytes": 27372,
+        "sha256": "71795ba66bce00831e43732ee82a865272f6b27b696f44f200026b7c8545ccf9"
       },
       {
         "file": "literature\\kaz101.pdf",
@@ -2980,8 +2980,8 @@
     "files": [
       {
         "file": "pass101.py",
-        "bytes": 26679,
-        "sha256": "a58a30f843b859392d1562f2102ab1a54d299558b69db177879eb61c2b9bdc01"
+        "bytes": 27372,
+        "sha256": "71795ba66bce00831e43732ee82a865272f6b27b696f44f200026b7c8545ccf9"
       },
       {
         "file": "literature\\kaz101.pdf",
@@ -3005,8 +3005,8 @@
     "files": [
       {
         "file": "pass101.py",
-        "bytes": 26679,
-        "sha256": "a58a30f843b859392d1562f2102ab1a54d299558b69db177879eb61c2b9bdc01"
+        "bytes": 27372,
+        "sha256": "71795ba66bce00831e43732ee82a865272f6b27b696f44f200026b7c8545ccf9"
       },
       {
         "file": "literature\\boss101b.pdf",
@@ -3030,8 +3030,8 @@
     "files": [
       {
         "file": "pass101.py",
-        "bytes": 26679,
-        "sha256": "a58a30f843b859392d1562f2102ab1a54d299558b69db177879eb61c2b9bdc01"
+        "bytes": 27372,
+        "sha256": "71795ba66bce00831e43732ee82a865272f6b27b696f44f200026b7c8545ccf9"
       },
       {
         "file": "literature\\atom101-28.jpg",
@@ -3075,8 +3075,8 @@
     "files": [
       {
         "file": "pass101.py",
-        "bytes": 26679,
-        "sha256": "a58a30f843b859392d1562f2102ab1a54d299558b69db177879eb61c2b9bdc01"
+        "bytes": 27372,
+        "sha256": "71795ba66bce00831e43732ee82a865272f6b27b696f44f200026b7c8545ccf9"
       },
       {
         "file": "literature\\scor101.pdf",
@@ -3095,8 +3095,8 @@
     "files": [
       {
         "file": "pass101.py",
-        "bytes": 26679,
-        "sha256": "a58a30f843b859392d1562f2102ab1a54d299558b69db177879eb61c2b9bdc01"
+        "bytes": 27372,
+        "sha256": "71795ba66bce00831e43732ee82a865272f6b27b696f44f200026b7c8545ccf9"
       },
       {
         "file": "literature\\otavi101.pdf",
@@ -3115,8 +3115,8 @@
     "files": [
       {
         "file": "pass101.py",
-        "bytes": 26679,
-        "sha256": "a58a30f843b859392d1562f2102ab1a54d299558b69db177879eb61c2b9bdc01"
+        "bytes": 27372,
+        "sha256": "71795ba66bce00831e43732ee82a865272f6b27b696f44f200026b7c8545ccf9"
       },
       {
         "file": "literature\\otavi101.pdf",
@@ -3135,8 +3135,8 @@
     "files": [
       {
         "file": "pass101.py",
-        "bytes": 26679,
-        "sha256": "a58a30f843b859392d1562f2102ab1a54d299558b69db177879eb61c2b9bdc01"
+        "bytes": 27372,
+        "sha256": "71795ba66bce00831e43732ee82a865272f6b27b696f44f200026b7c8545ccf9"
       },
       {
         "file": "literature\\bor101.pdf",
@@ -3270,5 +3270,170 @@
       }
     ],
     "download": "https://mdpi-res.com/d_attachment/minerals/minerals-16-00099/article_deploy/minerals-16-00099.xml"
+  },
+  "Taymet-Cu": {
+    "place": "Taymet · Gornaya Shoria",
+    "country": "Russia",
+    "title": "Tomilenko et al. (2023) · Volatiles from a native copper nugget, Taymet · pp. 189–191",
+    "url": "https://www.igm.nsc.ru/images/Institute_science_events/2023_01_Ultramaf/Ultramafit-mafit-2023.pdf#page=191",
+    "lookup": "Table 1 · native copper · pp. 190–191 (PDF 192–193) · Figs. 1–2. Companion textures only, Lesnov et al. (2025) https://doi.org/10.19110/1994-5655-2025-3-78-86",
+    "files": [
+      {
+        "file": "literature/ultra23.pdf",
+        "bytes": 12629844,
+        "sha256": "64484081288b46df146471791f81f1022df5033a5a15647665c3bef7487e6db9"
+      }
+    ],
+    "download": "https://www.igm.nsc.ru/images/Institute_science_events/2023_01_Ultramaf/Ultramafit-mafit-2023.pdf"
+  },
+  "Taymet-textures": {
+    "place": "Taymet · Gornaya Shoria",
+    "country": "Russia",
+    "title": "Lesnov et al. (2025) · Taymet native copper nugget",
+    "url": "https://doi.org/10.19110/1994-5655-2025-3-78-86",
+    "lookup": "pp. 79–84 · Fig. 5 and conclusion 2. Separate mineralogy study.",
+    "files": [
+      {
+        "file": "literature/tay22.pdf",
+        "bytes": 2119987,
+        "sha256": "785af9c9029cff325a67c8d28effde0d8c64645236538f539949eee25565253a"
+      }
+    ],
+    "download": "https://journals.rcsi.science/1994-5655/article/download/296309/272911"
+  },
+  "MH-Goldfield": {
+    "place": "Goldfield",
+    "country": "United States",
+    "title": "Manning & Hofstra (2017) · Fluid inclusion noble gas data · USGS",
+    "url": "https://doi.org/10.5066/F7ST7N2F",
+    "lookup": "ManningAndHofstra_NobleGasData_3.csv · line including header · SampleID and MinSpec",
+    "files": [
+      {
+        "file": "literature/tonopah.json",
+        "bytes": 15055,
+        "sha256": "e7a91f1edccb110ece9fd360a227cde96e84560de50dc832f6490f0535775a8b"
+      },
+      {
+        "file": "literature\\ManningAndHofstra_NobleGasData_3.csv",
+        "bytes": 4677,
+        "sha256": "6599c5b4bc539af0e683dd16dabb41abf0b0c2cbd5c04151627a39af21dea399"
+      },
+      {
+        "file": "literature\\ManningAndHofstra_DataDictionary_3.csv",
+        "bytes": 3417,
+        "sha256": "9c1cde43a7f3d0ae2659068d3192ba5e33b39c45e2cb29c53fbbe1f2c99320f2"
+      }
+    ],
+    "download": "https://www.sciencebase.gov/catalog/file/get/58d139ffe4b0236b68f67460?f=__disk__04%2Fa1%2Fb7%2F04a1b7b72efa370a819a3aba535cb074e0a934c2"
+  },
+  "MH-Tonopah": {
+    "place": "Tonopah",
+    "country": "United States",
+    "title": "Manning & Hofstra (2017) · Fluid inclusion noble gas data · USGS",
+    "url": "https://doi.org/10.5066/F7ST7N2F",
+    "lookup": "ManningAndHofstra_NobleGasData_3.csv · line including header · SampleID and MinSpec",
+    "files": [
+      {
+        "file": "literature/tonopah.json",
+        "bytes": 15055,
+        "sha256": "e7a91f1edccb110ece9fd360a227cde96e84560de50dc832f6490f0535775a8b"
+      },
+      {
+        "file": "literature\\ManningAndHofstra_NobleGasData_3.csv",
+        "bytes": 4677,
+        "sha256": "6599c5b4bc539af0e683dd16dabb41abf0b0c2cbd5c04151627a39af21dea399"
+      },
+      {
+        "file": "literature\\ManningAndHofstra_DataDictionary_3.csv",
+        "bytes": 3417,
+        "sha256": "9c1cde43a7f3d0ae2659068d3192ba5e33b39c45e2cb29c53fbbe1f2c99320f2"
+      }
+    ],
+    "download": "https://www.sciencebase.gov/catalog/file/get/58d139ffe4b0236b68f67460?f=__disk__04%2Fa1%2Fb7%2F04a1b7b72efa370a819a3aba535cb074e0a934c2"
+  },
+  "MH-Bingham": {
+    "place": "Bingham",
+    "country": "United States",
+    "title": "Manning & Hofstra (2017) · Fluid inclusion noble gas data · USGS",
+    "url": "https://doi.org/10.5066/F7ST7N2F",
+    "lookup": "ManningAndHofstra_NobleGasData_3.csv · line including header · SampleID and MinSpec",
+    "files": [
+      {
+        "file": "literature/tonopah.json",
+        "bytes": 15055,
+        "sha256": "e7a91f1edccb110ece9fd360a227cde96e84560de50dc832f6490f0535775a8b"
+      },
+      {
+        "file": "literature\\ManningAndHofstra_NobleGasData_3.csv",
+        "bytes": 4677,
+        "sha256": "6599c5b4bc539af0e683dd16dabb41abf0b0c2cbd5c04151627a39af21dea399"
+      },
+      {
+        "file": "literature\\ManningAndHofstra_DataDictionary_3.csv",
+        "bytes": 3417,
+        "sha256": "9c1cde43a7f3d0ae2659068d3192ba5e33b39c45e2cb29c53fbbe1f2c99320f2"
+      }
+    ],
+    "download": "https://www.sciencebase.gov/catalog/file/get/58d139ffe4b0236b68f67460?f=__disk__04%2Fa1%2Fb7%2F04a1b7b72efa370a819a3aba535cb074e0a934c2"
+  },
+  "MH-Butte": {
+    "place": "Butte",
+    "country": "United States",
+    "title": "Manning & Hofstra (2017) · Fluid inclusion noble gas data · USGS",
+    "url": "https://doi.org/10.5066/F7ST7N2F",
+    "lookup": "ManningAndHofstra_NobleGasData_3.csv · line including header · SampleID and MinSpec",
+    "files": [
+      {
+        "file": "literature/tonopah.json",
+        "bytes": 15055,
+        "sha256": "e7a91f1edccb110ece9fd360a227cde96e84560de50dc832f6490f0535775a8b"
+      },
+      {
+        "file": "literature\\ManningAndHofstra_NobleGasData_3.csv",
+        "bytes": 4677,
+        "sha256": "6599c5b4bc539af0e683dd16dabb41abf0b0c2cbd5c04151627a39af21dea399"
+      },
+      {
+        "file": "literature\\ManningAndHofstra_DataDictionary_3.csv",
+        "bytes": 3417,
+        "sha256": "9c1cde43a7f3d0ae2659068d3192ba5e33b39c45e2cb29c53fbbe1f2c99320f2"
+      }
+    ],
+    "download": "https://www.sciencebase.gov/catalog/file/get/58d139ffe4b0236b68f67460?f=__disk__04%2Fa1%2Fb7%2F04a1b7b72efa370a819a3aba535cb074e0a934c2"
+  },
+  "min11020144": {
+    "place": "Corrida, Chukotka",
+    "country": "Russia",
+    "title": "Kolova et al. (2021) · Au‐Ag‐S‐Se‐Cl‐Br Mineralization at the Corrida Deposit (Russia) and Physicochemical Conditions of Ore Formation",
+    "url": "https://doi.org/10.3390/min11020144",
+    "lookup": "Table 6 pp. 10–11 · Figures 5b and 6 · §4.2 and §5 ¶2",
+    "files": [
+      {
+        "file": "literature\\min11020144.xml",
+        "bytes": 205279,
+        "sha256": "43e29b26e354cd0262ce20a797708219d97f70f554bc60aac202a93bcc0680a9"
+      },
+      {
+        "file": "literature\\corrida.pdf",
+        "bytes": 8451399,
+        "sha256": "e986002de11af9e9b308583b08da981cedfd127dc0d0ae007f0f1ce89f7d1f6c"
+      }
+    ],
+    "download": "https://mdpi-res.com/d_attachment/minerals/minerals-11-00144/article_deploy/minerals-11-00144.xml"
+  },
+  "IR83": {
+    "place": "Locality unreported",
+    "country": "Unspecified",
+    "title": "Plumlee, Hackbarth & Campbell (1983) · Applications of infra-red microscopy to ore deposit research",
+    "url": "https://cms.eas.ualberta.ca/pacrofi/wp-content/uploads/sites/29/2024/06/Pacrofi_Vol16_1983c.pdf#page=61",
+    "lookup": "GSA Abstracts with Programs 15 p. 662 via Fluid Inclusion Research 16 · PDF p. 61",
+    "files": [
+      {
+        "file": "literature\\tennantite83.pdf",
+        "bytes": 12831259,
+        "sha256": "dd6e8ede98655f28ea813a73501b0f702d90f7cc7c2a4c43fe20b0ec49598c0b"
+      }
+    ],
+    "download": "https://cms.eas.ualberta.ca/pacrofi/wp-content/uploads/sites/29/2024/06/Pacrofi_Vol16_1983c.pdf"
   }
 }
