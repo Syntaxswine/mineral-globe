@@ -10,6 +10,24 @@ pdf_url='https://www.whoi.edu/science/MCG/groundwater/pubs/PDF/Sims%20Ac.pdf'
 pul_pdf='https://mdpi-res.com/d_attachment/minerals/minerals-14-00176/article_deploy/minerals-14-00176.pdf'
 north='https://www.mindat.org/loc-440334.html'
 papers={
+ 'Ulug-Sair':('min12060712','Ulug-Sair · Aldan-Maadyr cluster','Russia',90.92,51.37,'https://mdpi-res.com/d_attachment/minerals/minerals-12-00712/article_deploy/minerals-12-00712.pdf#page=3',
+   'Approximate from Fig. 1, Us symbol and map ticks. Covers multiple veins. §4.1, Figs. 3–7 and §4.2 ¶9.',
+   'quartz pyrite galena chalcopyrite native_gold chalcocite hessite acanthite naumannite bornite hematite'),
+ 'Dobroe':('min13010011','Dobroe · Yenisei Ridge (regional estimate)','Russia',93,59,'https://www.mindat.org/loc-427185.html',
+   'Whole-degree estimate only. Fig. 1 and §2 locate the deposit about 12 km west of Sovetsky. §2 ¶9–10, Figs. 2–3.',
+   'quartz pyrite arsenopyrite chalcopyrite galena native_gold native_bismuth'),
+ 'Konduyak':('min15030278','Konduyak · Ayakhta cluster','Russia',94.08078,59.23514,'https://www.mindat.org/loc-453021.html',
+   'Deposit reference only. Figs. 1–2 and §2 ¶4. Multiple drill and exploration samples.',
+   'quartz pyrite arsenopyrite native_gold'),
+ 'Pervomaiskoe':('min9100572','Pervomaiskoe · Dzhida Mo stockwork','Russia',103.34444,50.31556,'https://www.mindat.org/loc-333441.html',
+   'Estimated locality in Buryatia. Figs. 1–2 and 5–6, §5 and Table 3. High and low grades do not specify ages.',
+   'quartz molybdenite fluorite pyrite chalcopyrite wulfenite beryl albite'),
+ 'Prokop':('min14010086','Krupka · Prokop Stock, Knötel','Czechia',13.86917,50.69556,'https://www.mindat.org/loc-33905.html',
+   'Prokop adit reference only. §4.1 ¶2, Fig. 2 and Table 1. Excludes the Martin adit and other sample localities.',
+   'quartz molybdenite cassiterite fluorite wolframite'),
+ 'Svetlinsk':('min10010037','Svetlinsk · South Urals','Russia',60.41667,54.28333,'https://www.mdpi.com/2075-163X/10/1/37',
+   'Deposit coordinates in §1 ¶3 rounded to arcminutes. Stage interpretation in §2 ¶7–8 and Fig. 4.',
+   'quartz pyrite scheelite native_gold'),
  'ZKN002':('min14020176','North Pulang · ZKN002 (section reference)','China',99.99,28.04889,north,
    'North Ore Section reference only · no surveyed collar. Xu et al. §§4–5, Figs. 2–4, Tables 1–2. Type a, b and c assemblages both vary and overlap.',
    'quartz calcite sphalerite galena chalcopyrite pyrite epidote'),
@@ -30,7 +48,7 @@ def register(sites,extra,raw,member,registry,write):
         i=len(sites)+len(extra)
         extra.append([x,y,name,country,'Paper',code,url,locate,where])
         for k in keys.split():
-            term='Anorthoclase' if k=='feldspar' else k.title()
+            term='Anorthoclase' if k=='feldspar' else k.replace('_',' ').title()
             raw[i].append(member(k,term,'Published assemblage',code))
             records.append([code,name,country,x,y,where,k,term,locate,url,study])
     write('Vugg-study-localities.csv','record_id name country approx_lon approx_lat position_source mineral published_name locator citation study',records)

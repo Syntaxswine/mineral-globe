@@ -8,6 +8,8 @@ const associations=(()=>{
  const count=(n,s)=>fmt(n)+' '+s+(n===1?'':'s')
  const fields=(ids,k)=>net.terms[ids.find(j=>net.terms[j][0]===k)]
  const baseline=a=>({a,b:'',area:'',feed:'',rule:'',order:'',scope:'',q:'',leads:false})
+ // Evidence filters operate on source + locator. Shared locality or sample labels alone are insufficient.
+ const studyIndex=new Map(catalog.trapped.map((t,i)=>[t[1]+'|'+t[2],i]))
  const byMine=new Map(),regionalIndex=new Map(),reviewed=new Map()
  const matches=(e,o)=>(e.a===o.a&&e.b===o.b)||(e.a===o.b&&e.b===o.a)
  const sequence=(i,o)=>net.growth[i]?.filter(e=>matches(e,o))||[]
@@ -251,7 +253,7 @@ const associations=(()=>{
   display('Paragenesis · growth sequences','<div id="netView"><div id="growth">'+
    '<div class="netActions"><button class="inlineButton" id="growthBack">← Associations</button><span>'+s.claims+' observations · '+s.sites+' records · '+s.pairs+' pairs</span><button class="inlineButton" id="growthAll">Show all sites</button></div>'+
    '<small>Selected studies and BC survey reports only. → earlier to later · ⇢ tentative · + no order. Each observation applies to its stated site and generations.</small>'+
-   '<div class="growthFilters"><input type="search" id="growthQuery" aria-label="Search observations" placeholder="Mineral, stage, site or ID"><select id="growthKind" aria-label="Evidence type"></select><select id="growthFluid" aria-label="Fluid evidence"><option value="">All observations</option><option value="host">With host readings</option><option value="stage">With named host stages</option><option value="primary">Primary in named stage</option></select></div>'+
+   '<div class="growthFilters"><input type="search" id="growthQuery" aria-label="Search observations" placeholder="Mineral, site, stage or sample"><select id="growthKind" aria-label="Evidence type"></select><select id="growthFluid" aria-label="Fluid evidence"><option value="">All observations</option><option value="host">With host readings</option><option value="measured">With numerical chemistry</option><option value="individual">Individual chemistry</option><option value="bulk">Bulk chemistry</option><option value="stage">With named host stages</option><option value="primary">Primary in named stage</option></select></div>'+
    '<div class="growthLayout"><section><div id="growthCount"></div><div id="growthList"></div></section><section id="growthDetail" aria-live="polite"></section></div></div></div>')
   $('growthBack').onclick=()=>open(view||baseline(key))
   $('growthAll').onclick=()=>growthView({})
@@ -260,12 +262,28 @@ const associations=(()=>{
   for(const k of Object.keys(s.kinds).sort())kind.add(new Option(k,k))
   query.value=state.q||'';kind.value=state.kind||'';fluid.value=state.fluid||''
   let visible=[]
+  const indexFor=(e,t)=>studyIndex.get(e.study+'|'+t[1])
+  function selected(e){
+   return (e.chemistry||[]).filter(t=>{
+    const i=indexFor(e,t),[method,level]=catalog.hostInfo[i]
+    switch(fluid.value){
+     case 'primary':return !!t[3]&&t[2]==='primary'
+     case 'stage':return !!t[3]
+     case 'individual':if(level!=='individual')return false;break
+     case 'bulk':if(!/bulk|pooled/i.test(level+' '+method))return false;break
+     case 'measured':break
+     default:return true
+    }
+    return catalog.analytes[i]?.some(c=>c[3]==='reported')
+   })
+  }
   function selectClaim({i,e}){
    state.id=e.id
    for(const b of list.querySelectorAll('button'))b.setAttribute('aria-pressed',String(b.dataset.event===e.id))
    const r=row(i),o={...baseline(e.a),b:e.b,feed:r[4],q:r[5]}
    const node=(k,t)=>'<div><strong>'+esc(label(k))+'</strong><small>'+esc(t||'')+'</small></div>'
-   const hosts=[...new Set((e.chemistry||[]).map(t=>t[0]))]
+   const readings=selected(e)
+   const hosts=[...new Set(readings.map(t=>t[0]))]
    detail.innerHTML='<div class="netActions"><strong>'+esc(r[2])+'</strong><button class="inlineButton" id="growthLocate">Locate ↗</button></div>'+
     '<small>'+esc(r[3])+' · '+link(url(r),r[4]==='BC'?r[5]:r[4]+' '+r[5])+'</small>'+
     (r[8]?'<small>'+link(r[8],'Position source')+' · '+esc(r[7])+'</small>':'')+
@@ -276,10 +294,12 @@ const associations=(()=>{
     '<div class="growthChem"><strong>Fluid evidence</strong><small>'+esc(hosts.length||e.study==='Sims-Erebus'?e.limit:'No host reading linked to this observation. Fluid composition and trapping time remain unverified.')+'</small>'+
     (e.study==='min14020176'?'<button class="inlineButton" id="allPulang">All 8 summaries · 65 analyses ↗</button>':'')+
     hosts.map(k=>{
-     const rows=e.chemistry.filter(t=>t[0]===k)
+     const rows=readings.filter(t=>t[0]===k)
+     const methods=[...new Set(rows.map(t=>catalog.hostInfo[indexFor(e,t)][0]))]
      const checks=net.checks.filter(t=>t.source===e.study&&t.vugg_id===k&&rows.some(x=>x[1]===t.locator))
      const missing=[...new Set(checks.map(t=>t.missing_labels).filter(Boolean))]
      return '<button class="inlineButton" data-stage="'+k+'">'+esc(label(k))+' · '+esc(rows[0][3]||(e.study==='min14020176'?e.early+' · order unknown':'unresolved stage'))+' · '+count(rows.length,'row')+' ↗</button>'+
+       '<small>'+esc(methods.join(' / '))+'</small>'+
        '<small>'+esc([...new Set(rows.map(t=>t[2]))].join(' / '))+' · '+esc(rows[0][1]+(rows.length>1?' … '+rows.at(-1)[1]:''))+'</small>'+
        (checks.length?'<small>'+count(checks.length,'ingredient check')+' · '+checks.filter(t=>t.matching_readings).length+' with matching labels'+(missing.length?' · missing '+esc(missing.join(' / ')):'')+'</small>':'<small>No eligible ingredient comparison for these rows.</small>')
     }).join('')+'<small>Model ingredients span all localities. A matching label alone cannot identify a precursor fluid.</small>'+
@@ -292,7 +312,7 @@ const associations=(()=>{
     if(b.id==='allPulang')openStudies('quartz','min14020176')
     else if(b.dataset.stage){
      const k=b.dataset.stage
-     openStudies(k,e.study,new Set(e.chemistry.filter(t=>t[0]===k).map(t=>t[1])))
+     openStudies(k,e.study,new Set(readings.filter(t=>t[0]===k).map(t=>t[1])))
     }else{
      showInputs(b.dataset.inputs)
     }
@@ -306,8 +326,9 @@ const associations=(()=>{
    const tokens=normalize(query.value).trim().split(/\s+/)
    visible=all.filter(({i,e})=>{
     if(kind.value&&kind.value!==e.kind)return false
-    if(fluid.value&&!e.chemistry?.some(t=>fluid.value==='host'||t[3]&&(fluid.value==='stage'||t[2]==='primary')))return false
-    const text=normalize([...row(i).slice(2,6),e.id,shortEdge(e),e.early,e.late,e.kind,e.model,e.context,e.study,e.pin].join(' '))
+    const linked=selected(e)
+    if(fluid.value&&!linked.length)return false
+    const text=normalize([...row(i).slice(2,6),e.id,shortEdge(e),e.early,e.late,e.kind,e.model,e.context,e.study,e.pin,...linked.map(t=>catalog.trapped[indexFor(e,t)][3])].join(' '))
     return tokens.every(t=>text.includes(t))
    })
    $('growthCount').textContent=count(visible.length,'observation')+(scope?' · limited to selection':' · all sites')

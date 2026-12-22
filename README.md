@@ -6,6 +6,9 @@ Spin the globe by dragging. Zoom with the wheel or two fingers. Gold dots show o
 
 ## Start with a sample
 
+- In **Growth sequences**, search **ALR-Py** and select **Bulk chemistry**. Check the two substage II quartz extracts against [Ulug-Sair Table 4](https://www.mdpi.com/2075-163X/12/6/712). ALR-Py identifies a vein. The paper describes the separates as quartz powder.
+- Search **Dobroe** with **Individual chemistry** to see 45 quartz Raman rows with retained gas results. Select **With host readings** to include the flagged gas analysis and the separate bulk measurements.
+- In **Mines & quarries → Explore**, search **AFR-COD004** to see copper and cobalt at Etoile Mine in DR Congo. The survey assigns an assumed active status for 2018. Use the original commodity rows and location codes to check the source.
 - Select **Feldspar → Visit Erebus crystal**. The nineteen Antarctic reports include a volcanic anorthoclase occurrence plus eighteen localities with named feldspars. **See included grains** opens two textural observations. Enclosed magmatic melt and aqueous fluids have different origins. The simulator formula stays separate from the broader map.
 - Open **Mineral associations → Growth sequences** and search **ZKN002**. The eight North Pulang quartz summaries cover 65 analyses. Choose a vein to filter the readings or open all eight. Follow the parent IDs into Table 4 for isotope comparisons. The point represents the ore section. Individual sample depths and surveyed collar coordinates remain unresolved.
 - Search **Bytíz** or **Pohled** to compare crosscutting and replacement in Czech veins. **Xiaorequanzi** distinguishes later quartz-hosted inclusion populations from older massive sulfides.
@@ -13,9 +16,11 @@ Spin the globe by dragging. Zoom with the wheel or two fingers. Gold dots show o
 
 ## Coverage
 
-The public snapshot includes **214,109 mine and quarry records**, of which **65,274** have an identified country outside the US. One has no country. Survey coverage is uneven. Records can overlap across inventories. An abandoned or historic working may lack evidence of production. Blank commodities and dates remain unknown.
+The public snapshot includes **217,331 mine and quarry records**, of which **68,496** have an identified country outside the US. One has no country. Survey coverage is uneven. Records can overlap across inventories. An abandoned or historic working may lack evidence of production. Blank commodities and dates remain unknown.
 
-There are **116 reviewed growth observations across 58 mineral pairs and 32 records**. Each arrow has a local scope. A plus sign leaves the order unresolved. Some claims share a source passage. The 231 study links include 131 rows with an identifiable host stage. Trapping can occur after host growth. No simulator recipes were changed.
+There are **167 reviewed growth observations across 82 mineral pairs and 38 records**. Each arrow has a local scope. A plus sign leaves the order unresolved. Some claims share a source passage. The 362 growth links include 200 rows with an identifiable host stage. Trapping can occur after host growth. No simulator recipes were changed.
+
+The current update adds 3,222 historical mine records across 147 country and territory labels. Six new study sites add 51 growth observations. The 83 new inclusion rows include 46 individual gas analyses at Dobroe, quartz leachates at Krupka and separate bulk samples from Russia. Of the 565 new analyte fields, 451 have numerical values and 114 carry qualifiers only. The historical inclusion library now covers 94 of 184 simulator entries, including five with only pooled host evidence. Ninety entries still have no linked study.
 
 The [build manifest](provenance.json) contains the public counts and checksums. [Full research methods](Vugg-methods.md) describe the larger local edition. Three bulk inventories remain local pending redistribution clearance. British Columbia survey interpretations are available as original research notes with approximate locality references. The public site omits BC MINFILE bulk fields and production histories, the Ontario Mineral Inventory and the Nordic deposit inventory. It does not bundle the raw literature, government databases or the local evidence ZIP.
 
@@ -23,6 +28,8 @@ The [build manifest](provenance.json) contains the public counts and checksums. 
 
 | File | How to use it |
 | --- | --- |
+| [Facility commodities](Vugg-facilities.csv) | Check individual USGS rows, country, survey dates and site status. Coordinates held for review are explicitly labeled. |
+| [Inclusion chemistry audit](Vugg-fluid-audit.csv) | Check 565 new analyte fields and 376 previously imported Svetlinsk fields against sample IDs, claim links, table locations, units, qualifiers, source URLs and file hashes. |
 | [Growth observations](Vugg-paragenesis.csv) | Start with the claim ID, citation and figure, paragraph or page. Compare the mineral generation and scope to the reported texture. |
 | [Growth and chemistry](Vugg-growth-chemistry.csv) | Join on claim ID and check the inclusion host, sample, study locator, classification and limitations. A single row can support several related observations. |
 | [ZKN002 crosswalk](Vugg-growth-review.csv) | Inspect the source row spans, sample prefixes, salinities, temperatures and isotope links. |
@@ -50,4 +57,6 @@ This is a noncommercial research compilation. No ownership of source datasets is
 - [Natural Earth](https://www.naturalearthdata.com/) relief and country geometry. [USGS MRDS](https://mrdata.usgs.gov/mrds/) historical records. [Jasansky et al.](https://doi.org/10.5281/zenodo.7369478) annual series under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 - Mineral Occurrences from [Mineral Resources Tasmania](https://www.mrt.tas.gov.au/products/digital_data) ©State of Tasmania, [CC BY 3.0 Australia](https://creativecommons.org/licenses/by/3.0/au/). Contains [Natural Resources Wales](https://datamap.gov.wales/layers/geonode%3Anrw_metal_mines) information licensed under the [Open Government Licence v3.0](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/).
 - [Queensland MINOCC](https://www.data.qld.gov.au/dataset/ds000004) © State of Queensland and [Western Australia MINEDEX DMIRS-001](https://catalogue.data.wa.gov.au/dataset/minedex-dmirs-001) © State of Western Australia, CC BY 4.0. [Peru INGEMMET](https://www.datosabiertos.gob.pe/dataset/yacimientos-mineros) under Open Data Commons Attribution.
+- USGS historical facilities from [Africa](https://doi.org/10.5066/P97EQWXP), [Asia and the Pacific](https://pubs.usgs.gov/of/2010/1254/), [Europe](https://pubs.usgs.gov/of/2010/1257/), [northern and central Eurasia](https://pubs.usgs.gov/of/2010/1255/), [Latin America and Canada](https://pubs.usgs.gov/of/2006/1375/) and [the Middle East](https://pubs.usgs.gov/of/2006/1135/). See the [methods](Vugg-methods.md) for selection rules, field names and exclusions.
+- Tables from [Ulug-Sair](https://doi.org/10.3390/min12060712), [Dobroe](https://doi.org/10.3390/min13010011), [Konduyak](https://doi.org/10.3390/min15030278), [Pervomaiskoe](https://doi.org/10.3390/min9100572), [Krupka](https://doi.org/10.3390/min14010086) and [Svetlinsk](https://doi.org/10.3390/min10010037) were selected, transcribed, linked and qualified under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The [source registry](Vugg-sources.csv) gives author credits and fingerprints.
 - [Scharrer et al.](https://doi.org/10.17632/3chygmtkmr.1) under CC BY-NC 3.0. Individual PANGAEA and other chemistry sources are listed with their references in the guide and research methods.

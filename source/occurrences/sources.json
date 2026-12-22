@@ -501,12 +501,17 @@
     "country": "Czechia",
     "title": "Krejčí Kotlánová et al. (2024) · Fluid Evolution of Greisens from Krupka Sn-W Ore District, Bohemian Massif (Czech Republic)",
     "url": "https://doi.org/10.3390/min14010086",
-    "lookup": "Published XML · tr from 1 including header rows · CC BY 4.0",
+    "lookup": "Published XML · tr from 1 including header rows · CC BY 4.0 · Tables 5–6 p. 19 · §4.4–5",
     "files": [
       {
         "file": "literature\\min14010086.xml",
         "bytes": 268019,
         "sha256": "808e52b6f348aea4f2f0158863e26de014cc712d6fc594638844184df80391d7"
+      },
+      {
+        "file": "literature\\map14-00086.pdf",
+        "bytes": 14347477,
+        "sha256": "aaff66c357c835ec1c5db04a98a4db1575dd838ffef2fb5178aba924d359d1aa"
       }
     ],
     "download": "https://mdpi-res.com/d_attachment/minerals/minerals-14-00086/article_deploy/minerals-14-00086.xml"
@@ -3140,5 +3145,85 @@
       }
     ],
     "download": "https://pubs.usgs.gov/pp/0440jj/report.pdf#page=30"
+  },
+  "min13010011": {
+    "place": "Dobroe, Yenisei Ridge",
+    "country": "Russia",
+    "title": "Shaparenko et al. (2022) · Parameters for the Formation of the Dobroe Gold Deposit (Yenisei Ridge, Russia): Evidence from Fluid Inclusions and S–C Isotopes",
+    "url": "https://doi.org/10.3390/min13010011",
+    "lookup": "Table 2 p. 10 and Table 3 · gas phase and separate crushed samples",
+    "files": [
+      {
+        "file": "literature\\min13010011.xml",
+        "bytes": 212700,
+        "sha256": "cde4f8f398641fba4fef7910108055f32db5fa3ff52e406f29c69aefa2feded9"
+      },
+      {
+        "file": "literature\\map13-00011.pdf",
+        "bytes": 5291316,
+        "sha256": "d91086dbd3b4a99e70d12992272310907d0b264fe838ee47ad5ffdc1819c3859"
+      }
+    ],
+    "download": "https://mdpi-res.com/d_attachment/minerals/minerals-13-00011/article_deploy/minerals-13-00011.xml"
+  },
+  "min15030278": {
+    "place": "Konduyak, Yenisei Ridge",
+    "country": "Russia",
+    "title": "Shaparenko et al. (2025) · The Composition of Volatiles in Quartz and Pyrite from the Konduyak Gold Deposit (Yenisei Ridge, Russia)",
+    "url": "https://doi.org/10.3390/min15030278",
+    "lookup": "Table 1 · GC–MS after impact, §§3.1, 3.3 and 4",
+    "files": [
+      {
+        "file": "literature\\min15030278.xml",
+        "bytes": 150237,
+        "sha256": "d73525614e7fcaa487d609747348136155ed59431e368db3bdf5b240d482a57d"
+      },
+      {
+        "file": "literature\\map15-00278.pdf",
+        "bytes": 4972737,
+        "sha256": "5bb5a2f5d7e9078f334c69dbb451c037a7c88d5ce25d5d8deb778ec4fd3d1b75"
+      }
+    ],
+    "download": "https://mdpi-res.com/d_attachment/minerals/minerals-15-00278/article_deploy/minerals-15-00278.xml"
+  },
+  "min9100572": {
+    "place": "Pervomaiskoe, Dzhida",
+    "country": "Russia",
+    "title": "Damdinova et al. (2019) · Age, Conditions of Formation, and Fluid Composition of the Pervomaiskoe Molybdenum Deposit (Dzhidinskoe Ore Field, South-Western Transbaikalia, Russia)",
+    "url": "https://doi.org/10.3390/min9100572",
+    "lookup": "Table 5 p. 13 · two vein grades, compare §7 with §9(5)",
+    "files": [
+      {
+        "file": "literature\\min9100572.xml",
+        "bytes": 128903,
+        "sha256": "91e5a62fe58a137622835beecb5af079f0327933761319a16162ec5f60ac6981"
+      },
+      {
+        "file": "literature\\map09-00572.pdf",
+        "bytes": 3777401,
+        "sha256": "f0a0765eb56ccbdc38e7791b3487bdb89df3f51a6a2fa48e9b98ea2e85b43ef6"
+      }
+    ],
+    "download": "https://mdpi-res.com/d_attachment/minerals/minerals-09-00572/article_deploy/minerals-09-00572.xml"
+  },
+  "min12060712": {
+    "place": "Ulug-Sair, Tuva",
+    "country": "Russia",
+    "title": "Kuzhuget et al. (2022) · The Ulug-Sair Gold Occurrence (Western Tuva, Russia): Mineralogy, Ore Genesis, and S-O Isotope Systematics",
+    "url": "https://doi.org/10.3390/min12060712",
+    "lookup": "Tables 3–4 pp. 14–19 · §§3 and 4.2, quartz separates",
+    "files": [
+      {
+        "file": "literature\\min12060712.xml",
+        "bytes": 210852,
+        "sha256": "7ea14bca9183a00b2f487f09a5921445021ed20055753ab6121a5ca2ece23b86"
+      },
+      {
+        "file": "literature\\map12-00712.pdf",
+        "bytes": 7025895,
+        "sha256": "35531e3741072ff6176dcbcc89dc24ae23dfda03379efa714ec75da6bd56cb8a"
+      }
+    ],
+    "download": "https://mdpi-res.com/d_attachment/minerals/minerals-12-00712/article_deploy/minerals-12-00712.xml"
   }
 }

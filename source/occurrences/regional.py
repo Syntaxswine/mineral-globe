@@ -1,7 +1,7 @@
 """Compile regional source facts. Read BC with minfile.cjs first. No network used."""
 import csv,json,hashlib,re
 import mine_expansion
-import tas_wales
+import tas_wales,facilities
 from pathlib import Path
 from collections import defaultdict,Counter
 from urllib.parse import quote_plus
@@ -118,9 +118,11 @@ def generate():
     prepare_bc();prepare_nordic();exclusions=prepare_wa()
     mine_expansion.register(put,links,goods)
     tas_wales.register(put,links)
+    facilities.register(put,links)
     print(Counter(r['source'] for r in records.values()),exclusions)
     return records
 def finish(accepted):
+    facilities.export(out,records,accepted)
     mine_expansion.series_csv(out,accepted)
     with (out/'Vugg-BC-production.csv').open('w',encoding='utf-8-sig',newline='')as f:
         w=csv.writer(f)

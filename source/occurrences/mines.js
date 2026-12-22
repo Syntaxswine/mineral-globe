@@ -5,16 +5,16 @@ const mineLayer=(()=>{
  const DOI='https://doi.org/10.5281/zenodo.7369478'
  const norm=t=>String(t).normalize('NFD').replace(/\p{M}/gu,'').toLowerCase()
  const empty=()=>({query:'',commodity:'',region:'',kind:'',same:'',source:''})
- const inventories={'':'All mine sources',BC:'BC MINFILE',TAS:'Tasmania MRT',WLS:'Wales · NRW',ON:'Ontario OMI',PE:'Peru INGEMMET',QLD:'Queensland MINOCC',WA:'WA MINEDEX',NODD:'Nordic surveys',MRDS:'USGS MRDS',WU:'Jasansky et al.'}
+ const inventories={'':'All mine sources',AFR:'Africa · USGS',ASI:'Asia & Pacific · USGS',EUR:'Europe · USGS',NEU:'Northern & Central Eurasia · USGS',LAC:'Latin America & Canada · USGS',MEA:'Middle East · USGS',BC:'BC MINFILE',TAS:'Tasmania MRT',WLS:'Wales · NRW',ON:'Ontario OMI',PE:'Peru INGEMMET',QLD:'Queensland MINOCC',WA:'WA MINEDEX',NODD:'Nordic surveys',MRDS:'USGS MRDS',WU:'Jasansky et al.'}
  const source=r=>data.regional[r[7]]?.source||(data.details[r[7]]?'WU':'MRDS')
  if(publicAtlas)for(const k of ['BC','ON','NODD'])delete inventories[k]
  const evidence={'':'Any evidence',annual:'Annual data',mined:'Ore or coal tonnes mined',other:'Other annual streams',reported:'Peru production entries',producer:'Producer / operating at entry',past:'Past producer at entry',abandoned:'Abandoned at entry',care:'Care and maintenance',disused:'Disused (Wales)'}
- const states={disused:['Disused'],producer:['Producer','Producing Mine','Operating Mine','Operating','Active mine','Produccion','Activa','Fully Operating','Occasionally Operating'],past:['Past Producer','Past Producing Mine','Past Producing Mine (Low Tonnage)'],abandoned:['Abandoned Mine','Abandonada','Abandoned'],care:['Care And Maintenance','Care and Maintenance']}
+ const states={disused:['Disused'],producer:['Active','Producer','Producing Mine','Operating Mine','Operating','Active mine','Produccion','Activa','Fully Operating','Occasionally Operating'],past:['Past Producer','Past Producing Mine','Past Producing Mine (Low Tonnage)'],abandoned:['Abandoned Mine','Abandonada','Abandoned'],care:['C&M','Care And Maintenance','Care and Maintenance']}
  const annual=r=>!!(data.details[r[7]]||data.regional[r[7]]?.history?.length)
  const mined=r=>r[6]==='Mined tonnes'||data.regional[r[7]]?.history?.some(v=>v[1]==='Mined'&&v[3]>0)
  const product=r=>[r[4],r[5]].filter(Boolean).join(' · ')||'No listed commodity'
  const names=r=>source(r)==='WU'?r[5]||r[4]:product(r)
- const status=r=>source(r)==='WU'?(r[6]==='Mined tonnes'?'Ore or coal mined':'Other annual data'):inventories[source(r)]+' · '+r[6]+' at entry'+(annual(r)?' · annual data':'')
+ const status=r=>source(r)==='WU'?(r[6]==='Mined tonnes'?'Ore or coal mined':'Other annual data'):inventories[source(r)]+' · '+r[6]+(data.regional[r[7]]?.facility?' · '+data.regional[r[7]].dated:' at entry')+(annual(r)?' · annual data':'')
  let marks,data,loading,options=empty(),result=[],locations=[],vectors,owner,shown=[],regionNames,commodityNames,words,terms,linked,forKey,applied
  const prepare=async()=>{
   const bytes=Uint8Array.from(atob(minePayload()),c=>c.charCodeAt(0))
@@ -28,7 +28,8 @@ const mineLayer=(()=>{
   terms=rows.map(r=>{
    regions.add(r[3]||'Unspecified')
    const names=new Set()
-   for(const raw of product(r).split(/, | · /)){
+   const facility=data.regional[r[7]]?.facility
+   for(const raw of facility?facility.map(t=>t[2]).filter(Boolean):product(r).split(/, | · /)){
     const k=norm(raw.trim())
     if(qualifiers.has(k))continue
     if(!goods.has(k))goods.set(k,raw)
@@ -40,7 +41,7 @@ const mineLayer=(()=>{
   commodityNames=Array.from(goods.entries()).sort((a,b)=>a[1].localeCompare(b[1]))
   words=rows.map(r=>{
    const v=data.regional[r[7]]
-   return norm([r[2],r[3],r[9],r[7],r[4],r[5],r[6],r[10],r[11],data.details[r[7]]?.aliases,v?.aliases,v?.project,v?.target,v?.deposit,v?.raw,v?.locality,v?.fields?.map(t=>t[1]).join(' ')].join(' '))
+   return norm([r[2],r[3],r[9],r[7],r[4],r[5],r[6],r[10],r[11],data.details[r[7]]?.aliases,v?.aliases,v?.project,v?.target,v?.deposit,v?.raw,v?.locality,v?.facility&&v.dated,v?.facility?.map(t=>t[3]).join(' '),v?.fields?.map(t=>t[1]).join(' ')].join(' '))
   })
   owner=new Int32Array(rows.length+extra.length)
   vectors=new Float32Array(owner.length*3)
@@ -165,6 +166,12 @@ const mineLayer=(()=>{
     '<p>'+esc([area,country].filter(Boolean).join(', '))+'<br>'+Number(y.toFixed(5))+'°, '+Number(x.toFixed(5))+'°</p>'
   if(v){
    html+='<em>'+esc(names(r))+'</em><small>'+esc(kind)+' at entry · listed commodities. Recovery requires separate evidence.</small>'
+   if(v.facility){
+    html+='<small>'+esc(id+' · '+v.dated)+' · Historical survey. One position may represent multiple workings.</small>'+
+      '<details id="facilityRows"'+(v.facility.length>1?' open':'')+'><summary>Commodity rows · '+v.facility.length+'</summary>'+
+      v.facility.map(([row,title,good,form,status,precision,note])=>'<p>'+esc([good,form].filter(Boolean).join(' · '))+'</p><small>'+
+       esc([title!==name?title:'',row,status,precision?'Position code '+precision:'',note].filter(Boolean).join(' · '))+'</small>').join('')+'</details>'
+   }
    if(v.history?.length)html+='<button class="mineAction" id="mineYears">Annual data · '+v.history.at(-1)[0]+'–'+v.history[0][0]+' ↗</button>'
    if(v.series?.length)html+='<details id="mineReported"><summary>Production entries · '+v.series.length+'</summary><small>INGEMMET · PRODUCCION. Original units and periods. Entries may overlap or span years. No totals inferred.</small>'+
     v.series.map(([n,,,,,,line])=>'<p>'+esc(line)+'</p><small>Source line '+n+'</small>').join('')+'</details>'
@@ -256,6 +263,12 @@ const mineLayer=(()=>{
    $('mineTotal').textContent=fmt(found.length)+(found.length===1?' record':' records')+' · '+fmt(count)+' with annual data'
    $('mineMap').disabled=!found.length
    const context={
+    AFR:'USGS Africa · 2017–18. One point per facility ID. Assumed active is a survey label. Consult individual commodity rows for conflicting statuses and representative positions.',
+    MEA:'USGS Middle East · 2006 report. Historical mines and quarries with numeric positions only.',
+    ASI:'USGS Asia and Pacific · 2007. Positions are historical and can represent mining areas.',
+    NEU:'USGS Northern and Central Eurasia · 2007. Unnamed facilities use a locality label. A location can have several commodities.',
+    EUR:'USGS Europe · 2006–08. Historical commodity records may overlap at a mine.',
+    LAC:'USGS Latin America and Canada · 2004–05 survey data. Includes joint mine and plant sites.',
     TAS:'Tasmania · mines, quarries and alluvial workings by status. Abandoned entries may have no production evidence. Only explicit gangue fields enter the network.',
     WLS:'Natural Resources Wales · centres of disused metal mines. Blank ore and operating dates remain unknown. Codes are shown as reported.',
     QLD:'Queensland · 15,350 of 16,287 records are abandoned. Source dates range from 1967 to 2020, with two undated. Current operation is unverified.',

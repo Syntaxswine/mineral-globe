@@ -53,7 +53,7 @@ def build(index,sites,raw,terms,registry,ref,pul,audits,write,sha):
             p=sources[paper]['sec'+section.replace('.','dot'),j]
             pin=f'§{section} ¶{j}'
         if extra:pin+=' · '+extra
-        order='unordered' if kind in ['Shared stage','Rim contact','Mixed order'] else 'tentative' if kind=='Tentative' else 'earlier to later'
+        order='unordered' if kind in ['Shared stage','Rim contact','Mixed order','Enclosed grain'] else 'tentative' if kind=='Tentative' else 'earlier to later'
         ident=f'{src}/{code}/{len(growth[i])+1:02}'
         digest=hashlib.sha256(p.encode()).hexdigest()
         assert len(p)>30 and (a.replace('native_','') in p.lower() or b in p.lower())
@@ -207,6 +207,65 @@ def build(index,sites,raw,terms,registry,ref,pul,audits,write,sha):
     lad('arsenopyrite','pyrite','Stage order','In this reconstruction gold accompanies both stages.','2','3')
     lad('pyrite','magnetite','Stage order','Minor magnetite recurs after the pyrite-bearing stage.','3','4 · minor')
     lad('magnetite','chalcopyrite','Stage order','Traces of chalcopyrite and gold close this reconstruction.','4 · minor','5 · traces')
+    locality('Paper','Ulug-Sair','min12060712',
+        'Tables 3–4 refer to quartz. Vein IDs can cover many inclusions. Bulk chemistry cannot be assigned to a particular inclusion or to adjacent ore minerals.')
+    for b in ('chalcopyrite','pyrite','galena'):
+        edge('quartz',b,'Shared stage',('4.1',6),'Early ore veins carry these minerals together. Only chalcopyrite is specifically described in pockets in the quartz.','I','I','Fig. 5')
+    edge('native_gold','pyrite','Shared stage',('4.1',7),'Intergrown gold and pyrite. The later overgrowing alloy is electrum and is kept separate.','I','I','Fig. 6')
+    for a in ('pyrite','chalcopyrite'):
+        edge(a,'hessite','Stage order',('4.1',6),'The authors place the sulfide assemblage before the telluride-bearing veins. Earlier sulfides can recur.','I','II','§4.1 ¶1,9 · Fig. 3')
+    edge('quartz','hessite','Stage order',('4.1',1),'Quartz of early ore veins predates hessite in the telluride substage. Quartz also recurs in that substage.','I','II','¶6,9 · Fig. 3')
+    for b in ('acanthite','hessite'):
+        edge('quartz',b,'Shared stage',('4.2',9),'Veins 40 and 41 only. Mineralization and inclusions were described together. The order within these veins is unclear.','II','II','Fig. 9')
+    edge('quartz','native_gold','Shared stage',('4.1',9),'Gold occurs with quartz in second-substage veins. Its relationship to individual inclusions is unknown.','II','II','Fig. 7')
+    edge('hessite','chalcocite','Enclosed grain',('4.1',11),'Micron-scale hessite occurs inside chalcocite. The geometry alone cannot rule out later exsolution.','II','II','Fig. 7')
+    edge('naumannite','bornite','Enclosed grain',('4.1',15),'Fine intergrowths with tiemannite occur inside bornite. No independent age established.','II','II','Fig. 7')
+    edge('native_gold','hematite','Stage order',('4.1',1),'The model places the chlorite–hematite–quartz assemblage after the productive substages.','II','Post-ore','¶9 · Fig. 3')
+
+    locality('Paper','Svetlinsk','min10010037',
+        'Only the matching Q generation is linked. Tables 3–4 contain separate gas and elemental analyses. The trapping age of each inclusion is unclassified.')
+    for gen,where in [('Q1a','marble'),('Q1b','metaterrigenic rocks')]:
+        edge('quartz','pyrite','Shared stage',('2',7),'Early quartz in '+where+' belongs to the disseminated stage. Pyrite recurs later.',gen,'Disseminated','Fig. 4')
+        edge('quartz','scheelite','Stage order',('2',7),'The early quartz in '+where+' predates the scheelite-bearing vein stage.',gen,'Vein stage','Fig. 4d')
+    edge('pyrite','scheelite','Crosscut',('2',7),'The scheelite-bearing veins cut disseminated pyrite in the photographed exposure.','Disseminated','Vein stage','Fig. 4d')
+    for b in ('pyrite','scheelite'):
+        edge('quartz',b,'Shared stage',('2',7),'Associated in the second-stage veins. No internal order assigned.','Q2','Vein stage','Fig. 4d')
+    edge('quartz','native_gold','Crosscut',('2',8),'Fractures in pre-existing vein quartz received the productive gold–telluride assemblage. Gold also occurs earlier.','Q2','Main ore','¶7 · Fig. 4')
+    edge('quartz','native_gold','Shared stage',('2',7),'The authors assign milky Q3 to the productive stage, which contains several separate pulses.','Q3','Main ore','¶8 · Fig. 4')
+    edge('scheelite','quartz','Stage order',('2',7),'Second-stage scheelite precedes the productive milky quartz generation.','Vein stage','Q3')
+    edge('native_gold','quartz','Stage order',('2',7),'Late clear quartz follows the ore sequence. Q3 chemistry is inapplicable here.','Main ore','Q4')
+
+    locality('Paper','Prokop','min14010086',
+        'Only Table 1 sample and rock matches at Prokop Stock. Table 5 gases and Table 6 leachates are separate measurements. KR-11 has poor charge balance. Later inclusions can postdate the host.')
+    for mineral,samples in [('molybdenite','KNM-1, KR-8 and KR-11'),('fluorite','KR-8 and KR-12'),('cassiterite','KR-10'),('wolframite','KNM-1, KR-8, KR-10 and KR-12')]:
+        edge('quartz',mineral,'Shared stage',('4.1',2),'The greisen assemblage includes both in '+samples+'. Grain order is unresolved.','Greisen','Greisen','Table 1 · Fig. 2')
+    for a,b in [('molybdenite','quartz'),('cassiterite','quartz'),('wolframite','fluorite'),('quartz','fluorite'),('fluorite','quartz')]:
+        edge(a,b,'Crosscut',('4.1',2),'Hydrothermal veins cut mineralized greisen at Prokop. The relationship applies to rock generations, not a photographed contact between the two grains.','Greisen','Hydrothermal vein','Table 1 · Fig. 2')
+    edge('quartz','fluorite','Shared stage',('4.1',2),'KR-12 has distinct greisen and vein entries. These minerals share the vein entry.','Hydrothermal vein','Hydrothermal vein','Table 1 · KR-12')
+
+    locality('Paper','Dobroe','min13010011',
+        'Ore body 5 only. Table 2 combines primary and pseudosecondary gas analyses without quartz generation per row. Table 3 separates bulk samples. No assignment to a specific gold pulse.')
+    for a in ('pyrite','arsenopyrite'):
+        for b in ('chalcopyrite','galena'):
+            edge(a,b,'Stage order',('2',9),'Two sulfide associations are distinguished. Order within each group is unresolved.','Early sulfides','Late sulfides','Fig. 3')
+    edge('arsenopyrite','native_gold','Shared stage',('2',10),'Early gold intergrows with arsenopyrite and also occurs inside it. The same pairing recurs later.','Early sulfides','Early gold','Fig. 3a–c')
+    edge('arsenopyrite','native_gold','Stage order',('2',10),'The later gold-bearing assemblage rims arsenopyrite at its boundary with quartz.','Early sulfides','Late gold','Fig. 3e')
+    edge('quartz','native_gold','Rim contact',('2',10),'Late gold occurs at the quartz boundary. The quartz generation involved is unspecified.','Boundary','Late gold','Fig. 3e')
+    for b in ('galena','native_bismuth'):
+        edge('native_gold',b,'Shared stage',('2',10),'A late aggregate at the quartz–arsenopyrite contact. Its constituents have no assigned internal order.','Late gold','Late sulfides','Fig. 3e–f')
+
+    locality('Paper','Pervomaiskoe','min9100572',
+        'Quartz hosts both groups of individual inclusions. Table 5 gives group statistics only. §9(5) contradicts §7 for Mo. Neither vein grade implies an age.')
+    edge('quartz','molybdenite','Shared stage',('5',1),'Both rich and poor stockwork veinlets contain molybdenite and quartz. No age order between grades is reported.','Stockwork','Stockwork','Fig. 5')
+    edge('molybdenite','fluorite','Shared stage',('5',1),'BSE panel e shows fluorite accompanying molybdenite and aikinite.','Stockwork','Stockwork','Fig. 6e')
+    edge('molybdenite','beryl','Shared stage',('5',4),'Beryl touches molybdenite in panel d. Grain contact alone cannot establish order.','Stockwork','Stockwork','Fig. 6d')
+    edge('wulfenite','molybdenite','Enclosed grain',('5',4),'Wulfenite within a layered molybdenite aggregate. Timing relative to the enclosing layers is unknown.','Stockwork','Stockwork','Fig. 6b')
+    edge('chalcopyrite','pyrite','Enclosed grain',('5',4),'The BSE image shows small chalcopyrite inclusions within pyrite. The mechanism is unresolved.','Stockwork','Stockwork','Fig. 6f')
+    edge('quartz','albite','Shared stage',('5',3),'Albite is a minor vein mineral. The authors give no individual age order.','Stockwork','Stockwork','Table 3')
+    locality('Paper','Konduyak','min15030278',
+        'Bulk GC–MS separates only. A matching drill interval does not date trapping. Table 1 labels one interval 510/88.7 while Figs. 6–7 use 510/88.5.')
+    for b in ('pyrite','arsenopyrite'):
+        edge('quartz',b,'Shared stage',('2',4),'Sulfides occur as small disseminations and veinlets in the quartz bodies. Internal timing is unresolved.','Ore veins','Ore veins','Fig. 2')
     write('Vugg-paragenesis.csv','claim site_source record_id site country record_url mineral_a generation_a mineral_b generation_b order evidence model observation locator citation input input_sha256 passage_sha256 linked_study chemistry_limit',rows)
     for site,claims in growth.items():
         study=claims[0]['study']
@@ -219,7 +278,17 @@ def build(index,sites,raw,terms,registry,ref,pul,audits,write,sha):
             if not related:continue
             stage=''
             vein=''
-            if study=='min14020176':
+            if study in ('min10010037','min12060712','min14010086'):
+                sample,stage,*_=v[9].split(' · ')
+                if study=='min10010037':stage=stage.split()[0]
+                related=[e for e in related if (e['early'] if e['a']==host else e['late'])==stage]
+                if study=='min12060712':
+                    # A vein-specific association takes precedence over the general substage.
+                    related=[e for e in related if 'Fig. 9' not in e['pin'] or sample=='US-40 / US-41']
+                elif study=='min14010086' and stage=='Greisen' and host=='quartz':
+                    related=[e for e in related if e['kind']!='Shared stage' or sample in e['context']]
+                assert related,(study,v[9],stage)
+            elif study=='min14020176':
                 vein=pul[v[8]]['vein']
                 related=[e for e in related if e['early']=='Vein '+vein]
                 assert related

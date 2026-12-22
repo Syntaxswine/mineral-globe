@@ -1,20 +1,29 @@
 {
-  "mine_records": 214109,
-  "positions": 214470,
-  "non_US": 65274,
+  "mine_records": 217331,
+  "positions": 217692,
+  "non_US": 68496,
   "excluded_inventories": [
     "BC",
     "NODD",
     "ON"
   ],
+  "audits": {
+    "Vugg-fluid-audit.csv": "17f0a550c0a1a0c995c89ddbb0245378cb046e66474eefe578eb88f73b7963d5",
+    "Vugg-growth-chemistry.csv": "f85fd6dd63e4b2901eff84612e501386430be98c3ef92803347d51bbb3fface2",
+    "Vugg-paragenesis.csv": "c165c7f5145bb27efc20499a319d39bec677281b68f99b8829d986a4c56a23cd",
+    "Vugg-facilities.csv": "ab27d3246a3362e0296883788aa3fb4363b3503882988b493145efa8280b69c8",
+    "Vugg-regional-sources.csv": "40659f8f05c1dd09f56448a699bea28368b3f32e6b68963a70f2af171573aad2",
+    "Vugg-sources.csv": "8d2bed1b381e92ddcb6738c7607acc8e23abc14f0ee5acd97d7800f0302aea00",
+    "Vugg-study-localities.csv": "fd2cb2efca3170fc7efb136d82af855f77dacb4439df5ac5182d75126d436972"
+  },
   "network": {
     "minerals": 184,
     "connected": 180,
     "pairs": 12849,
-    "votes": 1920032,
-    "records": 155007,
-    "members": 544285,
-    "multi": 100693,
+    "votes": 1920158,
+    "records": 155013,
+    "members": 544324,
+    "multi": 100699,
     "mine_multi": 23798,
     "membership_records": {
       "MRDS": 60296,
@@ -26,7 +35,7 @@
       "ODP": 2763,
       "BC": 20,
       "TAS": 1117,
-      "Paper": 4
+      "Paper": 10
     },
     "multi_by_source": {
       "MRDS": 36860,
@@ -37,39 +46,40 @@
       "ODP": 2211,
       "BC": 20,
       "TAS": 574,
-      "Paper": 4
+      "Paper": 10
     },
-    "study_links": 991,
-    "unique_study_rows": 983,
-    "study_sites": 23,
-    "strict_pairs": 10453,
+    "study_links": 1122,
+    "unique_study_rows": 1114,
+    "study_sites": 29,
+    "strict_pairs": 10459,
     "sources": 10,
     "growth": {
-      "sites": 32,
-      "claims": 116,
-      "pairs": 58,
+      "sites": 38,
+      "claims": 167,
+      "pairs": 82,
       "kinds": {
-        "Stage order": 39,
-        "Shared stage": 18,
+        "Stage order": 52,
+        "Shared stage": 44,
         "Replacement": 21,
         "Overgrowth": 10,
         "Enclosure": 2,
-        "Crosscut": 14,
+        "Crosscut": 21,
         "Mixed order": 2,
         "Coating": 5,
         "Cement": 1,
-        "Rim contact": 1,
-        "Tentative": 3
+        "Rim contact": 2,
+        "Tentative": 3,
+        "Enclosed grain": 4
       },
-      "study_rows": 231,
-      "staged": 131
+      "study_rows": 362,
+      "staged": 200
     }
   },
-  "archive_sha256": "b0bacc6cb88e13ed5f9b68327098848385a8eb45eee3020ae15780f2a453cdf7",
+  "archive_sha256": "3d852388c450a7a203670a28c4a6e9a5944e0d1772a04368ec99447427fc1d56",
   "payload_sha256": {
-    "mines.gz": "98996d14b0c98fd9fb0d81b6aa64920db9e8ca5912160232b7c9a15b54c1ec16",
-    "network.gz": "0f138afe5b6029d4f28438045a7518e64d71691264b70f669e0fcf6dc5e33772",
-    "catalog.gz": "8ec777133c83fe8d37c54a446c634d7ad4e453271f7a83a2d70ef3c42f535494",
-    "supplement.gz": "4d9f76f65abd8f1993838c7380d720763673f5a1af5da4139d23aa9a403a07d6"
+    "mines.gz": "11d70904fd831c54f855e7ba7cd948e5a42c3cc7872c1fad271ad1c85296c790",
+    "network.gz": "09a5d11b38ce2d8019781cf33e7141c9d97c121dcb1c4972314d598b969f6d2e",
+    "catalog.gz": "83b2a7651970a3df58e51f9b711de192b81b1bb2ba71f5a4df7e7ba3163b566e",
+    "supplement.gz": "5cdff4a36a5b8e93f2930ecc85661958456bcef674b20fe4560bad92a494daa6"
   }
 }

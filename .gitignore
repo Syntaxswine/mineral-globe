@@ -37,6 +37,10 @@
 !/source/occurrences/mine_expansion.py
 !/source/occurrences/mines.py
 !/source/occurrences/tas_wales.py
+!/source/occurrences/facilities.py
+!/source/occurrences/fluid_tables.py
+!/Vugg-facilities.csv
+!/Vugg-fluid-audit.csv
 !/source/occurrences/ontario_tiles.py
 !/source/occurrences/build.cjs
 !/source/occurrences/public_release.py

@@ -295,3 +295,10 @@ wales-source22.json,dfa015179a8c9de07254b2b9d2d1f9f1f8f87acbb58bd14b2c0527a24fc2
 tas-source22.json,34b9bf3814a925e79943088db77cdb19772f83cd64bda0fdd30bb37dd8abdd7e,4881262,"https://data.stategrowth.tas.gov.au/ags/rest/services/MRT/Mineral_Resources_Tasmania_OGC/MapServer/3/query?where=1%3D1&outFields=GID,DEPOSIT_ID,DEPOSIT_NAME,REPORT_REFERENCES,DETAILS,ALIAS,PARENT_ID,TYPE,DEPOSIT_TYPE,COMMODITIES,LOCALITY,LOCATION_ACCURACY,LOCATION_METHOD,OPERATIONAL_STATUS,STATUS_DATE,DEPOSIT_SIZE,ORE_DESCRIPTION,GANGUE&outSR=4326&returnGeometry=true&f=json"
 tas-count22.json,743c3bb693770f0bfc72632e4a611f7998287a9861b60867fc7cf198ab392f3d,14,https://data.stategrowth.tas.gov.au/ags/rest/services/MRT/Mineral_Resources_Tasmania_OGC/MapServer/3/query?where=1%3D1&returnCountOnly=true&f=json
 tas-meta22.json,039843e6487a591113a2a0452db2c93f557008c708cff45496518534306ce0ba,30406,https://data.stategrowth.tas.gov.au/ags/rest/services/MRT/Mineral_Resources_Tasmania_OGC/MapServer/3?f=pjson
+afdb22.json,77d394244b4f59c0bba981b651e34af0da57af2eadc68120cad1d0aa2292316a,37343,https://www.sciencebase.gov/catalog/item/607611a9d34e018b3201cbbf?format=json
+Africa_GIS.gdb.zip,bd00e2a1d8d0a6cbb37bb9179c6828170ae7bd37c1e6af40219b24404455be67,138139197,https://www.sciencebase.gov/catalog/file/get/607611a9d34e018b3201cbbf?f=__disk__30%2F8a%2Fb1%2F308ab140de2e0a1384172068209374d19ae4a65a
+asia22.zip,7c73418902e1cc9de5117315f1eba00c6709fb970f9f3e97591b7f04fc48767f,156597,https://pubs.usgs.gov/of/2010/1254/ASIA_DD/asia_shape.zip
+eur22.zip,cc19f2552529acba9ed0cdee824980e6d36ad1b99b40fbdcded7739aee4186b1,163021,https://pubs.usgs.gov/of/2010/1257/EUROPE_DD/eur_shape.zip
+nceu22.zip,653b7da0d5f644cfd57a6d16e4fc4afc2df054da3313431b6824e9a00b6faa7f,83921,https://pubs.usgs.gov/of/2010/1255/NCEURA_DD/nceura_shape.zip
+lat22.zip,b85422141d885e9857c523cc30fe407dec6f54c790a105ecb695f1fb8b6f4bff,111516,https://pubs.usgs.gov/of/2006/1375/zip/OF1375_MinOps_LAC.zip
+af06.xls,e2b80961aa517bcf0fa3e27247f9502871e05f45e1d5619bf1acff51e53b0305,467456,https://pubs.usgs.gov/of/2006/1135/table1.xls

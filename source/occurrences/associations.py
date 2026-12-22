@@ -110,6 +110,8 @@ leads=[
  ('MED','68257','Rosia','Roșia Poieni, Romania. Check each host and sample ID.'),
  ('MED','62220','geosciences8120444','Sasa, North Macedonia. Verify the section and paragenetic stage.')
 ]
+leads.extend(('Paper',key,fieldwork.papers[key][0],fieldwork.papers[key][6])
+             for key in ('Ulug-Sair','Dobroe','Konduyak','Pervomaiskoe','Prokop','Svetlinsk'))
 links=defaultdict(list);audits=[];unique=set()
 obs=list(rows('Vugg-inclusions.csv'))
 checks={(r['source'],r['locator']):r for r in rows('Vugg-broth-checks.csv')}
@@ -144,6 +146,12 @@ for src,code,source,note in leads:
     for tid in raw[i]:
         k=terms[tid][0]
         matched=[v for v in obs if v['source']==source and v['vugg_id']==k and v['reporting_level']!='pooled hosts']
+        if source=='min14010086':
+            # Table 1 and §4.4. The sample number alone can cover two lithologies.
+            names={('Greisen','quartz'):{'KR-8','KR-11','KR-12','KNM-1'},('Greisen','fluorite'):{'KR-8'},
+                   ('Greisen','cassiterite'):{'KR-10'},('Hydrothermal vein','quartz'):{'KR-12'},
+                   ('Hydrothermal vein','fluorite'):{'KR-12'}}
+            matched=[v for v in matched if v['sample'].split(' · ')[0] in names.get((v['sample'].split(' · ')[1],k),set())]
         if source=='BlackForest':matched=[v for v in matched if bf.get(v['locator'],('',))[0]==code]
         if not matched:continue
         links[i].append([k,source,len(matched),note,[v['locator']for v in matched]])
@@ -191,6 +199,21 @@ stats=dict(minerals=len(total),connected=len({k for p in pairs for k in p}),pair
 from growth import build
 pul=fieldwork.pulang(obs,write,sha)
 growth,stats['growth'],evidence=build(index,sites,raw,terms,registry,ref,pul,audits,write,sha)
+# Release the reported cells separately from the local archive. Include qualified
+# values and the Martin-adit analyses even though they have no Prokop growth link.
+cross={(v['study'],v['locator']):v for v in rows('Vugg-growth-chemistry.csv')}
+def trace():
+    for c in rows('Vugg-inclusion-chemistry.csv'):
+        k=c['source']
+        if k not in ('min13010011','min15030278','min9100572','min12060712','min14010086','min10010037'):continue
+        v=cross.get((k,c['locator']),{})
+        if not v:assert k=='min14010086' and c['sample'].startswith('KNM-3')
+        s=registry[k]
+        doc,=[f for f in s['files'] if f['file'].endswith('.xml')]
+        yield [k,c['locator'],c['sample'],c['vugg_id'],v.get('host_stage','unlinked'),v.get('claims',''),
+               *[c[x]for x in ('classification','method','evidence_type','analyte','reported_text','unit','qualifier','numeric_value','detection_limit_as_printed','absolute_uncertainty_as_printed','qualifications')],
+               c['source_url'],s['download'],doc['sha256']]
+write('Vugg-fluid-audit.csv','study locator sample host host_stage claims classification method evidence_type analyte printed unit qualifier numeric_value detection_limit uncertainty_or_sd qualifications citation input_url xml_sha256',trace())
 family=fieldwork.feldspars(catalog,write)
 addition=dict(papers=[r for r in extra if r[4]=='Paper'],family=family,pulang=pul)
 Path('supplement.gz').write_bytes(gzip.compress(json.dumps(addition,ensure_ascii=False,separators=(',',':')).encode(),mtime=0))
@@ -203,5 +226,5 @@ manifest['input_sha256'].update(evidence)
 manifest['input_sha256']['bc-geology.json']=sha('bc-geology.json')
 manifest['input_sha256'].update({k:sha(k) for k in ('literature/pulang24.pdf','MED_export.csv','tbl_locality.csv','mrds.zip')})
 manifest['supplement_sha256']=sha('supplement.gz')
-manifest['output_sha256'].update({k:sha(out/k) for k in ('Vugg-paragenesis.csv','Vugg-growth-chemistry.csv','Vugg-growth-review.csv','Vugg-study-localities.csv','Vugg-feldspar-family.csv')})
+manifest['output_sha256'].update({k:sha(out/k) for k in ('Vugg-paragenesis.csv','Vugg-growth-chemistry.csv','Vugg-growth-review.csv','Vugg-fluid-audit.csv','Vugg-study-localities.csv','Vugg-feldspar-family.csv')})
 Path('network-manifest.json').write_text(json.dumps(manifest,indent=2)+'\n',encoding='utf8')

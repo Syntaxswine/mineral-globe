@@ -82,7 +82,42 @@ def check():
                 assert stage==link['generation_a' if v['host']==link['mineral_a'] else 'generation_b']
             expected.add((claim,v['host'],v['locator'],v['classification'],'' if stage=='unresolved' else stage))
     assert sum(staged.values())==growth['staged']
-    assert staged=={'primary':49,'pseudosecondary':67,'secondary':7,'mixed':7,'unclassified':1}
+    assert staged=={'primary':64,'pseudosecondary':74,'secondary':17,'mixed':7,'unclassified':29,'bulk analysis':7,'primary or pseudosecondary':2}
+    # Verify the public cell crosswalk against the complete chemical archive and claim graph.
+    ledger=list(table('Vugg-fluid-audit.csv'))
+    assert len(ledger)==941
+    new=[v for v in ledger if v['study']!='min10010037']
+    assert len(new)==565 and sum(bool(v['numeric_value']) for v in new)==451
+    assert len({(v['study'],v['locator']) for v in new})==74
+    linked={(v['study'],v['locator']):v for v in chemistry}
+    checks={(v['source'],v['locator']) for v in table('Vugg-broth-checks.csv')}
+    raw={(v['source'],v['locator'],v['analyte']):v for v in table('Vugg-inclusion-chemistry.csv')}
+    for v in ledger:
+        key=(v['study'],v['locator'])
+        c=raw[(*key,v['analyte'])]
+        assert v['printed']==c['reported_text'] and v['host']==c['vugg_id']
+        assert all(v[k]==c[k] for k in ('method','sample','qualifier','numeric_value','unit','evidence_type'))
+        assert v['xml_sha256']==meta['input_sha256']['literature/'+key[0]+'.xml']
+        if key in linked:assert v['claims']==linked[key]['claims']
+        else:assert v['sample'].startswith('KNM-3') and not v['claims']
+        if v['evidence_type']=='diluted leachate' or key[0]=='min9100572':assert key not in checks
+        if v['qualifier']!='reported':assert not v['numeric_value']
+    assert raw['min12060712','Table 4 · column 4','Na']['numeric_value']=='12.91'
+    assert raw['min13010011','Table 2 · tr 36','N2']['qualifier']=='gas total conflict'
+    assert raw['min9100572','Table 5 · tr 3 and 10','Mo']['qualifier']=='text conflict'
+    assert linked['min14010086','Table 6 · column 4']['host_stage']=='Hydrothermal vein'
+    assert linked['min14010086','Table 6 · column 3']['host_stage']=='Greisen'
+    assert 'Paper/Ulug-Sair/08' not in linked['min12060712','Table 4 · column 4']['claims']
+    # A commodity field does not make a facility a mineral association.
+    facilities=list(table('Vugg-facilities.csv'))
+    codes={v['site_id']for v in facilities if v['map_status']=='mapped'}
+    held={v['site_id'] for v in facilities if v['map_status']!='mapped'}
+    assert len(facilities)==3519 and len(codes)==3222 and len(held)==4 and not codes&held
+    assert len({(v['site_id'],v['row'])for v in facilities})==len(facilities)
+    assert {v['id']for v in table('Vugg-mine-review.csv')}>=held
+    assert {v['id']for v in table('Vugg-mines.csv')if v['source'] in ('AFR','NEU','ASI','EUR','MEA','LAC')}==codes
+    assert not any(k in codes for _,k in lookup)
+    assert {v['commodity']for v in facilities if v['site_id']=='AFR-COD004'}=={'Cobalt','Copper'}
     positions={r[0]:j for j,r in enumerate(net['records'])}
     for key,events in net['growth'].items():
         for e in events:
