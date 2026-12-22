@@ -44,6 +44,13 @@
 !/Vugg-vent-review.csv
 !/Vugg-vent-held.csv
 !/source/occurrences/vent_audit.py
+!/source/occurrences/victoria.py
+!/source/occurrences/water_check.py
+!/source/occurrences/bc_check.cjs
+!/source/occurrences/regional_check.py
+!/Vugg-water-check.csv
+!/Vugg-regional-check.csv
+!/Vugg-Victoria.csv
 !/source/occurrences/ontario_tiles.py
 !/source/occurrences/build.cjs
 !/source/occurrences/public_release.py

@@ -6,6 +6,10 @@ Spin the globe by dragging. Zoom with the wheel or two fingers. Gold dots show o
 
 ## Start with a sample
 
+- Search **Shulu** in **Growth sequences** and select **Individual chemistry**. Open the halite readings to compare 39 primary inclusion analyses. In [Tables 3 and 4](https://www.mdpi.com/2075-163X/12/4/410), 1-2-4 has K of 15,692.79 mg/L. Sodium supplied the calibration.
+- Search **14HB70** to see how Stage III quartz at [Hadamengou](https://www.mdpi.com/2075-163X/16/1/99) links to the gold assemblage. The liquid measurements came from diluted extracts. Search **Kola** in the quartz inclusion browser for measurements at room temperature and after heating.
+- In **Mines & quarries → Explore**, select **Victoria · MINSITE** and search **VIC-361023**. Compare Brandy Creek’s listed commodities, mineral names, reported production fields and survey references.
+
 - In **Growth sequences**, search **ALR-Py** and select **Bulk chemistry**. Check the two substage II quartz extracts against [Ulug-Sair Table 4](https://www.mdpi.com/2075-163X/12/6/712). ALR-Py identifies a vein. The paper describes the separates as quartz powder.
 - Search **Dobroe** with **Individual chemistry** to see 45 quartz Raman rows with retained gas results. Select **With host readings** to include the flagged gas analysis and the separate bulk measurements.
 - In **Mines & quarries → Explore**, search **AFR-COD004** to see copper and cobalt at Etoile Mine in DR Congo. The survey assigns an assumed active status for 2018. Use the original commodity rows and location codes to check the source.
@@ -16,9 +20,11 @@ Spin the globe by dragging. Zoom with the wheel or two fingers. Gold dots show o
 
 ## Coverage
 
-The public snapshot includes **217,331 mine and quarry records**, of which **68,496** have an identified country outside the US. One has no country. Survey coverage is uneven. Records can overlap across inventories. An abandoned or historic working may lack evidence of production. Blank commodities and dates remain unknown.
+The public snapshot includes **234,447 mine and quarry records**, of which **85,612** have an identified country outside the US. One has no country. Survey coverage is uneven. Records can overlap across inventories. An abandoned or historic working may lack evidence of production. Blank commodities and dates remain unknown.
 
-There are **167 reviewed growth observations across 82 mineral pairs and 38 records**. Each arrow has a local scope. A plus sign leaves the order unresolved. Some claims share a source passage. The 362 growth links include 200 rows with an identifiable host stage. Trapping can occur after host growth. No simulator recipes were changed.
+There are **202 reviewed growth observations across 88 mineral pairs and 42 records**. Each arrow has a local scope. A plus sign leaves the order unresolved. Some claims share a source passage. The 449 growth links include 215 rows with an identifiable host stage. Trapping can occur after host growth. No simulator recipes were changed.
+
+This release adds **17,116 Victorian production centres** and **35 growth observations** from China, Eritrea and Russia. Of the 68 new inclusion records, 39 concern halite, 19 report Raman measurements of quartz inclusions and ten describe pooled quartz extracts. All 470 chemical fields retain source locators. Twenty remain flagged without numerical values.
 
 The expansion at [692ace5](https://github.com/Syntaxswine/mineral-globe/commit/692ace54e2eddbd48890bdd1df7978fde634acfb) added 3,222 historical mine records across 147 country and territory labels. Six new study sites add 51 growth observations. The 83 new inclusion rows include 46 individual gas analyses at Dobroe, quartz leachates at Krupka and separate bulk samples from Russia. Of the 565 new analyte fields, 451 have numerical values and 114 carry qualifiers only. The historical inclusion library now covers 94 of 184 simulator entries, including five with only pooled host evidence. Ninety entries still have no linked study.
 
@@ -28,8 +34,11 @@ The [build manifest](provenance.json) contains the public counts and checksums. 
 
 | File | How to use it |
 | --- | --- |
+| [Victoria source rows](Vugg-Victoria.csv) | Compare all 17,116 SITEIDs with the source features and reference IDs. Preserve the semicolon-delimited production strings and original zeroes. |
+| [Regional checks](Vugg-regional-check.csv) | Reconcile the local BC, Nordic and Ontario inventories and the Victorian additions with the [source register](Vugg-regional-sources.csv). |
+| [Water checks](Vugg-water-check.csv) | Check 146,209 records and 917,451 positive values across six sources. The separate vent check covers the remaining 4,209 records. |
 | [Facility commodities](Vugg-facilities.csv) | Check individual USGS rows, country, survey dates and site status. Coordinates held for review are explicitly labeled. |
-| [Inclusion chemistry audit](Vugg-fluid-audit.csv) | Check 565 new analyte fields and 376 previously imported Svetlinsk fields against sample IDs, claim links, table locations, units, qualifiers, source URLs and file hashes. |
+| [Inclusion chemistry audit](Vugg-fluid-audit.csv) | Check 1,411 analyte fields from selected studies against sample IDs, claim links, table locations, units, qualifiers, source URLs and file hashes. |
 | [Vent counts](Vugg-vent-review.csv) and [held rows](Vugg-vent-held.csv) | Reconcile 44 MARHYS proxies. The 27 Guaymas Basin rows with out-of-range latitude affect 12 ingredient counts. |
 | [Growth observations](Vugg-paragenesis.csv) | Start with the claim ID, citation and figure, paragraph or page. Compare the mineral generation and scope to the reported texture. |
 | [Growth and chemistry](Vugg-growth-chemistry.csv) | Join on claim ID and check the inclusion host, sample, study locator, classification and limitations. A single row can support several related observations. |
@@ -54,6 +63,7 @@ The rebuild verifies all four existing embedded payloads against provenance.json
 
 This is a noncommercial research compilation. No ownership of source datasets is asserted. Terms follow each source. The globe selects, rounds, regroups and links observations and preserves source names and IDs. Use **Guide & sources** in the app to find individual papers and data providers.
 
+- [Mines and Mineral Occurrence Sites](https://discover.data.vic.gov.au/dataset/mines-and-mineral-occurrence-sites) © State of Victoria under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Filtered to production centres, reprojected by the survey service and indexed by SITEID. A production-centre classification leaves current operation unknown.
 - Historical MED locality data via [Morrison et al. (2023)](https://doi.org/10.1093/pnasnexus/pgad110) and [their research repository](https://github.com/PrabhuLab/Mineral-Association-Analysis), with Mindat locality references. The adapted MED selection and derived associations retain [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).
 - [Natural Earth](https://www.naturalearthdata.com/) relief and country geometry. [USGS MRDS](https://mrdata.usgs.gov/mrds/) historical records. [Jasansky et al.](https://doi.org/10.5281/zenodo.7369478) annual series under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 - Mineral Occurrences from [Mineral Resources Tasmania](https://www.mrt.tas.gov.au/products/digital_data) ©State of Tasmania, [CC BY 3.0 Australia](https://creativecommons.org/licenses/by/3.0/au/). Contains [Natural Resources Wales](https://datamap.gov.wales/layers/geonode%3Anrw_metal_mines) information licensed under the [Open Government Licence v3.0](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/).

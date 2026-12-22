@@ -13,8 +13,8 @@ papers={
  'min12060712':('Ulug-Sair, Tuva','12-00712','Tables 3–4 pp. 14–19 · §§3 and 4.2, quartz separates')}
 kr='min14010086'
 def table(k,n):
-    t=tables(k)[1][n-1]
-    assert t.findtext('label').strip('. ')==f'Table {n}'
+    # Some JATS exports put the isotope table before Tables 1 and 2.
+    t,=[el for el in tables(k)[1] if el.findtext('label').strip('. ')==f'Table {n}']
     return grid(t)
 def num(r,key,v,unit,role,**kw):
     reading(r,key,v,unit,role,value=float(v.replace(',','')) if ',' in v and not kw.get('qual') else None,**kw)
@@ -31,6 +31,54 @@ def collect():
     krupka()
     ulug()
     pervomaiskoe()
+    shulu()
+    kola()
+    hadamengou()
+def shulu():
+    k='min12040410'
+    register(k,'Shulu Sag · S1 core','China','Tables 3–4 · Number · §§3.1–3.2 and 5.1 · no link to Table 2 temperatures')
+    for n,size in [(3,18),(4,25)]:
+        t=table(k,n)
+        assert len(t)==size and t[1][2:]==['Li','B','Mg','K','Ca','Rb','Sr']
+        for j,line in enumerate(t[2:],3):
+            assert len(line)==9 and line[1].startswith(str(n-2)+'-')
+            row=record('halite',k,f'Table {n} · tr {j}',line[1],'Primary halite · sample '+str(n-2)+' · calculated ion contents in mg/L',
+                       'LA-ICP-MS',kind='primary',level='individual',basis='§5.1 ¶1 · banded or chevron crystals',
+                       flag='§3.2 ¶3 uses Na at 68 g/L as the internal standard. Neither Na nor Cl is an independent result here. Dashes lack a numerical limit. Table 2 is a separate thermal summary.')
+            for name,x in zip(t[1][2:],line[2:]):
+                num(row,name,x,'mg/L','elemental analysis',qual='unresolved dash' if x=='-' else '')
+def kola():
+    k='min14121224'
+    register(k,'Kola Superdeep Borehole · SD-3','Russia','Table 1 · depth and tr · §2 ¶5 and §3 ¶1–2')
+    t=table(k,1)
+    assert len(t)==22 and t[0][1:]==['CO2','N2','H2O'] and '140' in t[14][2]
+    for j,line in enumerate(t,1):
+        if j in (1,2,15):continue
+        mode='Room temperature' if j<15 else 'Heated to 140 °C'
+        assert abs(sum(map(float,line[1:]))-100)<0.21
+        row=record('quartz',k,f'Table 1 · tr {j}',line[0]+' m · '+mode,
+                   'Dense carbon dioxide inclusion · gas phase at analysis · mol%', 'Raman · gas phase',level='individual',
+                   flag='Heating is an analytical treatment. Depth can repeat and does not identify a grain. Do not pair rows between treatments or reconstruct an aqueous fluid. Zero as printed, detection limit unassigned.')
+        for name,x in zip(t[0][1:],line[1:]):
+            reading(row,name,x,'mol%','gas phase',qual='zero as printed' if x=='0.0' else '')
+def hadamengou():
+    k='min16010099'
+    register(k,'Hadamengou · Wulashan','China','Table 2 · XML t002 · §4.1 ¶2 and §5.1.3')
+    t=table(k,2)
+    assert len(t)==23 and [r[0] for r in t[3:9]]==['H2O','CH4','CO2','O2','N2','CO']
+    assert [r[0] for r in t[11:19]]==['Na+','K+','Mg2+','Ca2+','F−','Cl−','NO3−','SO42−']
+    for col in range(1,11):
+        assert t[1][col]=='Quartz' and t[2][col] in ('I','II','III')
+        assert abs(sum(float(r[col]) for r in t[3:9])-100)<.02
+        row=record('quartz',k,f'Table 2 · column {col+1}',t[0][col]+' · Stage '+t[2][col],
+                   'Thermal decrepitation · gas mol% and diluted aqueous extract ×10⁻⁶ as printed',
+                   'Gas and ion chromatography',level='bulk sample',kind='bulk analysis',
+                   flag='§4.1 ¶2 describes pooled release and dilution. Retain the published scale without converting to fluid concentrations. Derived ratios, pH, Eh and fugacity omitted.')
+        for j in (*range(3,9),*range(11,19)):
+            gas=j<9
+            x=t[j][col]
+            reading(row,t[j][0],x,'mol%' if gas else '10⁻⁶ as printed','bulk gas' if gas else 'diluted leachate',
+                    method='Gas chromatography' if gas else 'Ion chromatography',qual='unresolved dash' if x=='-' else '',detail=f'tr {j+1}')
 def dobroe():
     k='min13010011'
     t=table(k,2)

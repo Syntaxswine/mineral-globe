@@ -5,7 +5,7 @@ const mineLayer=(()=>{
  const DOI='https://doi.org/10.5281/zenodo.7369478'
  const norm=t=>String(t).normalize('NFD').replace(/\p{M}/gu,'').toLowerCase()
  const empty=()=>({query:'',commodity:'',region:'',kind:'',same:'',source:''})
- const inventories={'':'All mine sources',AFR:'Africa · USGS',ASI:'Asia & Pacific · USGS',EUR:'Europe · USGS',NEU:'Northern & Central Eurasia · USGS',LAC:'Latin America & Canada · USGS',MEA:'Middle East · USGS',BC:'BC MINFILE',TAS:'Tasmania MRT',WLS:'Wales · NRW',ON:'Ontario OMI',PE:'Peru INGEMMET',QLD:'Queensland MINOCC',WA:'WA MINEDEX',NODD:'Nordic surveys',MRDS:'USGS MRDS',WU:'Jasansky et al.'}
+ const inventories={'':'All mine sources',AFR:'Africa · USGS',ASI:'Asia & Pacific · USGS',EUR:'Europe · USGS',NEU:'Northern & Central Eurasia · USGS',LAC:'Latin America & Canada · USGS',MEA:'Middle East · USGS',BC:'BC MINFILE',VIC:'Victoria · MINSITE',TAS:'Tasmania MRT',WLS:'Wales · NRW',ON:'Ontario OMI',PE:'Peru INGEMMET',QLD:'Queensland MINOCC',WA:'WA MINEDEX',NODD:'Nordic surveys',MRDS:'USGS MRDS',WU:'Jasansky et al.'}
  const source=r=>data.regional[r[7]]?.source||(data.details[r[7]]?'WU':'MRDS')
  if(publicAtlas)for(const k of ['BC','ON','NODD'])delete inventories[k]
  const evidence={'':'Any evidence',annual:'Annual data',mined:'Ore or coal tonnes mined',other:'Other annual streams',reported:'Peru production entries',producer:'Producer / operating at entry',past:'Past producer at entry',abandoned:'Abandoned at entry',care:'Care and maintenance',disused:'Disused (Wales)'}
@@ -166,6 +166,11 @@ const mineLayer=(()=>{
     '<p>'+esc([area,country].filter(Boolean).join(', '))+'<br>'+Number(y.toFixed(5))+'°, '+Number(x.toFixed(5))+'°</p>'
   if(v){
    html+='<em>'+esc(names(r))+'</em><small>'+esc(kind)+' at entry · listed commodities. Recovery requires separate evidence.</small>'
+   if(v.production){
+    const [commodity,amount,units]=v.production
+    html+=attr('PROD_COMM · production commodity',commodity)+attr('PROD · as printed',amount)+attr('PROD_UNITS',units)+
+     '<small>Victorian production centre. '+(commodity?'Original fields may contain multiple entries or zeros. No total inferred.':'No production commodity supplied.')+' Current operation unknown.</small>'
+   }
    if(v.facility){
     html+='<small>'+esc(id+' · '+v.dated)+' · Historical survey. One position may represent multiple workings.</small>'+
       '<details id="facilityRows"'+(v.facility.length>1?' open':'')+'><summary>Commodity rows · '+v.facility.length+'</summary>'+
@@ -270,6 +275,7 @@ const mineLayer=(()=>{
     EUR:'USGS Europe · 2006–08. Historical commodity records may overlap at a mine.',
     LAC:'USGS Latin America and Canada · 2004–05 survey data. Includes joint mine and plant sites.',
     TAS:'Tasmania · mines, quarries and alluvial workings by status. Abandoned entries may have no production evidence. Only explicit gangue fields enter the network.',
+    VIC:'Victoria · production centres only. Operating dates and current activity unknown. Primary and secondary commodities are listed separately from production fields.',
     WLS:'Natural Resources Wales · centres of disused metal mines. Blank ore and operating dates remain unknown. Codes are shown as reported.',
     QLD:'Queensland · 15,350 of 16,287 records are abandoned. Source dates range from 1967 to 2020, with two undated. Current operation is unverified.',
     PE:'Peru · 68 of 358 public mines have reported output. Select “Peru production entries” to see the original units and periods on the site cards.',

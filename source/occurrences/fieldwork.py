@@ -10,6 +10,18 @@ pdf_url='https://www.whoi.edu/science/MCG/groundwater/pubs/PDF/Sims%20Ac.pdf'
 pul_pdf='https://mdpi-res.com/d_attachment/minerals/minerals-14-00176/article_deploy/minerals-14-00176.pdf'
 north='https://www.mindat.org/loc-440334.html'
 papers={
+ 'Shulu-S1':('min12040410','Shulu Sag · S1 core (approximate)','China',115.0,37.4,'https://mdpi-res.com/d_attachment/minerals/minerals-12-00410/article_deploy/minerals-12-00410.pdf#page=3',
+   'Core reference estimated to 0.1° from the star and frame of Fig. 1a. No surveyed collar. §3.1 ¶1–2 and Fig. 3 describe the beds.',
+   'halite anhydrite'),
+ 'Hadamengou':('min16010099','Hadamengou · Wulashan gold district','China',109.63611,40.75278,'https://www.mindat.org/loc-143886.html',
+   'MED 143886 deposit reference only. §§2.2, 3.4 ¶1–5 and Figs. 3–4. No assignment to a particular vein position.',
+   'quartz pyrite molybdenite chalcopyrite galena sphalerite native_gold calcite'),
+ 'Koka':('min9040201','Koka · Zara gold project','Eritrea',37.97111,16.49972,'https://www.mindat.org/loc-426047.html',
+   'Koka project reference only. §3 ¶5 and Fig. 3 describe both stages. Table 2 samples lack surveyed positions.',
+   'quartz pyrite chalcopyrite galena sphalerite native_gold'),
+ 'Blagodatnoye':('min11101090','Blagodatnoye · Yenisei Ridge','Russia',92.95,60.06,'https://www.mindat.org/loc-251607.html',
+   'MED 251607 deposit reference only. §2 ¶4–6 distinguishes early, ore and post-ore assemblages. The drill positions remain unknown.',
+   'quartz pyrite arsenopyrite native_gold galena sphalerite chalcopyrite fluorite'),
  'Ulug-Sair':('min12060712','Ulug-Sair · Aldan-Maadyr cluster','Russia',90.92,51.37,'https://mdpi-res.com/d_attachment/minerals/minerals-12-00712/article_deploy/minerals-12-00712.pdf#page=3',
    'Approximate from Fig. 1, Us symbol and map ticks. Covers multiple veins. §4.1, Figs. 3–7 and §4.2 ¶9.',
    'quartz pyrite galena chalcopyrite native_gold chalcocite hessite acanthite naumannite bornite hematite'),

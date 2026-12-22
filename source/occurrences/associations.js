@@ -1,6 +1,6 @@
 // Source IDs, rather than proximity, define shared records.
 const associations=(()=>{
- const names={...title,BC:'BC MINFILE',NODD:'Nordic deposits',TAS:'Mineral Resources Tasmania'}
+ const names={...title,BC:'BC MINFILE',NODD:'Nordic deposits',TAS:'Mineral Resources Tasmania',VIC:'Victoria · MINSITE'}
  if(publicAtlas)names.BC='BC · literature only'
  const row=i=>i<sites.length?sites[i]:net.extra[i-sites.length]
  const outside=r=>!['United States','Unspecified','Unknown',''].includes(r[3])

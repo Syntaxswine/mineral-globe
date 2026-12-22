@@ -17,8 +17,8 @@ m['regional']={k:v for k,v in m['regional'].items() if k not in removed}
 m['rows']=[r for r in m['rows'] if r[7] not in removed]
 assert all(m['rows'][p[0]][7] in m['details'] for p in m['extra'])
 assert not any(r[7].startswith(('BC-','ON-','NODD-')) for r in m['rows'])
-assert len(m['rows'])==217331
-assert sum(r[3] not in ('United States','') for r in m['rows'])==68496
+assert len(m['rows'])==234447
+assert sum(r[3] not in ('United States','') for r in m['rows'])==85612
 store('mines.gz',m)
 base=json.loads(Path('catalog.json').read_bytes())['sites']
 n=read('network.gz')
@@ -64,7 +64,7 @@ def project():
         pairs=len(pairs),strict_pairs=len(strict),sources=len(roles),votes=votes,connected=len({x for p in pairs for x in p}),
         study_sites=len(leads),study_links=sum(r[2]for v in leads.values()for r in v),
         unique_study_rows=len({(src,loc) for v in leads.values() for _,src,_,_,allowed in v for loc in allowed}))
-    assert sum(len(v) for v in growth.values())==stats['growth']['claims']==167
+    assert sum(len(v) for v in growth.values())==stats['growth']['claims']==202
     assert all(row[4]!='NODD' for row in extra)
     assert not any(mine and i>=len(base) and extra[i-len(base)][4] in skip for i,mine,ids in records)
     return dict(terms=terms,records=records,extra=extra,growth=growth,leads=leads,checks=n['checks'],stats=stats)
@@ -72,7 +72,7 @@ public=project()
 store('network.gz',public)
 subprocess.run(['node','build.cjs','--public'],check=True)
 manifest=dict(mine_records=len(m['rows']),positions=len(m['rows'])+len(m['extra']),non_US=sum(r[3] not in ('United States','') for r in m['rows']),excluded_inventories=sorted(skip),
-    audits={name:sha(Path('../..')/name) for name in ('Vugg-fluid-audit.csv','Vugg-vent-review.csv','Vugg-vent-held.csv','Vugg-growth-chemistry.csv','Vugg-paragenesis.csv','Vugg-facilities.csv','Vugg-regional-sources.csv','Vugg-sources.csv','Vugg-study-localities.csv')},
+    audits={name:sha(Path('../..')/name) for name in ('Vugg-fluid-audit.csv','Vugg-vent-review.csv','Vugg-vent-held.csv','Vugg-water-check.csv','Vugg-regional-check.csv','Vugg-Victoria.csv','Vugg-growth-chemistry.csv','Vugg-paragenesis.csv','Vugg-facilities.csv','Vugg-regional-sources.csv','Vugg-sources.csv','Vugg-study-localities.csv')},
     network=public['stats'],archive_sha256=sha('../../index.html'),
     payload_sha256={k:sha((out if k in ('network.gz','mines.gz') else Path('.'))/k)for k in ['mines.gz','network.gz','catalog.gz','supplement.gz']})
 Path('../../provenance.json').write_text(json.dumps(manifest,indent=2)+'\n',encoding='utf8')

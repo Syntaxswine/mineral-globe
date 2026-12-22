@@ -43,6 +43,47 @@ def check_vent_counts():
         assert r['mapped_positive']==vents[k]['positive_records'] and r['reported_field_and_unit']==vents[k]['reported_field_and_unit'],k
     print('Reconciled MARHYS proxies',len(review),'with exclusions for',sum(bool(r['excluded_excel_rows']) for r in review))
 
+def check_new_cells(ledger):
+    """Read physical XML cells by table label, independent of the expansion parser."""
+    from xml.etree import ElementTree as et
+    docs={}
+    seen=set()
+    for r in ledger:
+        k=r['study']
+        if k not in ('min12040410','min14121224','min16010099'):continue
+        if k not in docs:
+            root=et.parse('literature/'+k+'.xml')
+            docs[k]={el.findtext('label'):[[(''.join(td.itertext())).strip() for td in tr for _ in range(int(td.get("colspan",1)))] for tr in el.findall('.//tr')]
+                     for el in root.findall('.//table-wrap')}
+        title,where=r['locator'].split(' · ')
+        t=docs[k][title]
+        n=int(where.split()[-1])-1
+        name=r['analyte']
+        if k=='min16010099':
+            assert title=='Table 2' and where.startswith('column ')
+            assert t[1][n]=='Quartz' and r['sample']==t[0][n]+' · Stage '+t[2][n]
+            assert r['host_stage']=='Stage '+t[2][n] and r['classification']=='bulk analysis'
+            i,=[j for j,v in enumerate(t) if v[0]==name]
+            assert r['unit']==('mol%' if 3<=i<=8 else '10⁻⁶ as printed')
+            assert r['method']==('Gas chromatography' if i<9 else 'Ion chromatography')
+            value=t[i][n]
+        elif k=='min12040410':
+            assert r['host']=='halite' and r['classification']=='primary' and r['unit']=='mg/L'
+            assert t[n][1]==r['sample'] and name not in ('Na','Cl')
+            assert len(t[1])==7 and len(t[n])==9
+            value=t[n][2+t[1].index(name)]  # Sample and Number span both header rows.
+        else:
+            assert r['host']=='quartz' and not r['claims'] and r['unit']=='mol%'
+            assert r['sample']==t[n][0]+' m · '+('Room temperature' if n<14 else 'Heated to 140 °C')
+            value=t[n][t[0].index(name)]
+        ident=k,title,n,name
+        assert ident not in seen and r['printed']==value,ident
+        seen.add(ident)
+        if value in ('-','0.0'):assert not r['numeric_value']
+        else:assert float(r['numeric_value'])==float(value.replace(',',''))
+    assert len(seen)==470
+    print('Matched new XML cells',len(seen))
+
 def check():
     meta=json.loads(Path('network-manifest.json').read_bytes())
     for base,pairs in [(Path('.'),meta['input_sha256']),(p,meta['output_sha256'])]:
@@ -68,6 +109,7 @@ def check():
         assert not masks[k]&flag
         masks[k]|=flag
         if not v['caution']:strict[k]|=flag
+        if key[0]=='VIC':assert v['field']=='Associated' and 'MIN_ASS' in v['field_locator'] and v['in_mine_overlay']=='1'
         if key[0] in ('BC','NODD','Paper','TAS'):assert v['field_locator']
         if key[0]=='TAS':assert v['field']=='Gangue' and 'GANGUE' in v['field_locator']
         assert key[0]!='WA' and v['field'] and v['record_url']
@@ -132,11 +174,12 @@ def check():
                 assert stage==link['generation_a' if v['host']==link['mineral_a'] else 'generation_b']
             expected.add((claim,v['host'],v['locator'],v['classification'],'' if stage=='unresolved' else stage))
     assert sum(staged.values())==growth['staged']
-    assert staged=={'primary':64,'pseudosecondary':74,'secondary':17,'mixed':7,'unclassified':29,'bulk analysis':7,'primary or pseudosecondary':2}
+    assert staged=={'primary':64,'pseudosecondary':74,'secondary':17,'mixed':7,'unclassified':34,'bulk analysis':17,'primary or pseudosecondary':2}
     # Verify the public cell crosswalk against the complete chemical archive and claim graph.
     ledger=list(table('Vugg-fluid-audit.csv'))
-    assert len(ledger)==941
-    new=[v for v in ledger if v['study']!='min10010037']
+    assert len(ledger)==1411
+    check_new_cells(ledger)
+    new=[v for v in ledger if v['study'] not in ('min10010037','min12040410','min16010099','min14121224')]
     assert len(new)==565 and sum(bool(v['numeric_value']) for v in new)==451
     assert len({(v['study'],v['locator']) for v in new})==74
     linked={(v['study'],v['locator']):v for v in chemistry}
@@ -149,7 +192,7 @@ def check():
         assert all(v[k]==c[k] for k in ('method','sample','qualifier','numeric_value','unit','evidence_type'))
         assert v['xml_sha256']==meta['input_sha256']['literature/'+key[0]+'.xml']
         if key in linked:assert v['claims']==linked[key]['claims']
-        else:assert v['sample'].startswith('KNM-3') and not v['claims']
+        else:assert (key[0]=='min14121224' or v['sample'].startswith('KNM-3')) and not v['claims']
         if v['evidence_type']=='diluted leachate' or key[0]=='min9100572':assert key not in checks
         if v['qualifier']!='reported':assert not v['numeric_value']
     assert raw['min12060712','Table 4 · column 4','Na']['numeric_value']=='12.91'

@@ -69,7 +69,7 @@ for i,ids in sorted(raw.items()):
     assert len(ids)==len(set(terms[j][0]for j in ids))
     assert (src,code) not in index
     index[src,code]=i
-    records.append([i,int(src in ('BC','NODD','TAS') or (src=='MRDS' and code in mines)),ids])
+    records.append([i,int(src in ('BC','NODD','TAS','VIC') or (src=='MRDS' and code in mines)),ids])
 assert not any(src=='WA' for src,k in index)
 assert not any(('MRDS',k) in index for k in held)
 def members():
@@ -107,11 +107,12 @@ leads=[
  ('MED','16608','Lusaka-S7','Star Zinc Mine, Zambia. Keep the S7 data tied to their own sample IDs.'),
  ('MED','1764','BlackForest','Urberg Gottesehre. Only named ESM1 records and single ESM2 matches by host, base sample and inclusion label. Chip identity needs verification.'),
  ('MED','1765','BlackForest','Wieden, Tannenboden. Only named ESM1 records and single ESM2 matches by host, base sample and inclusion label. Chip identity needs verification.'),
+ ('MED','203392','min14121224','Kola Superdeep Borehole. Depth alone does not identify a grain or a growth stage.'),
  ('MED','68257','Rosia','Roșia Poieni, Romania. Check each host and sample ID.'),
  ('MED','62220','geosciences8120444','Sasa, North Macedonia. Verify the section and paragenetic stage.')
 ]
 leads.extend(('Paper',key,fieldwork.papers[key][0],fieldwork.papers[key][6])
-             for key in ('Ulug-Sair','Dobroe','Konduyak','Pervomaiskoe','Prokop','Svetlinsk'))
+             for key in ('Shulu-S1','Hadamengou','Koka','Blagodatnoye','Ulug-Sair','Dobroe','Konduyak','Pervomaiskoe','Prokop','Svetlinsk'))
 links=defaultdict(list);audits=[];unique=set()
 obs=list(rows('Vugg-inclusions.csv'))
 checks={(r['source'],r['locator']):r for r in rows('Vugg-broth-checks.csv')}
@@ -205,9 +206,9 @@ cross={(v['study'],v['locator']):v for v in rows('Vugg-growth-chemistry.csv')}
 def trace():
     for c in rows('Vugg-inclusion-chemistry.csv'):
         k=c['source']
-        if k not in ('min13010011','min15030278','min9100572','min12060712','min14010086','min10010037'):continue
+        if k not in ('min12040410','min16010099','min14121224','min13010011','min15030278','min9100572','min12060712','min14010086','min10010037'):continue
         v=cross.get((k,c['locator']),{})
-        if not v:assert k=='min14010086' and c['sample'].startswith('KNM-3')
+        if not v:assert k=='min14121224' or (k=='min14010086' and c['sample'].startswith('KNM-3'))
         s=registry[k]
         doc,=[f for f in s['files'] if f['file'].endswith('.xml')]
         yield [k,c['locator'],c['sample'],c['vugg_id'],v.get('host_stage','unlinked'),v.get('claims',''),
@@ -223,6 +224,7 @@ Path('network.gz').write_bytes(gzip.compress(json.dumps(payload,ensure_ascii=Fal
 manifest=dict(stats=stats,input_sha256={k:sha(k) for k in ('catalog.json','sources.json','regional.json','mine-manifest.json','../../Vugg-inclusions.csv','../../Vugg-broth-checks.csv','../../Vugg-inclusion-chemistry.csv')},
    output_sha256={k.name:sha(k)for k in out.glob('Vugg-associa*.csv')},network_sha256=sha('network.gz'))
 manifest['input_sha256'].update(evidence)
+manifest['input_sha256']['literature/min14121224.xml']=sha('literature/min14121224.xml')
 from vent_audit import review
 manifest['input_sha256']['marine.xlsx']=review(catalog,registry['Vent'],write,sha)
 manifest['input_sha256']['bc-geology.json']=sha('bc-geology.json')

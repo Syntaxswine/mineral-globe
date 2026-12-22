@@ -1,32 +1,35 @@
 {
-  "mine_records": 217331,
-  "positions": 217692,
-  "non_US": 68496,
+  "mine_records": 234447,
+  "positions": 234808,
+  "non_US": 85612,
   "excluded_inventories": [
     "BC",
     "NODD",
     "ON"
   ],
   "audits": {
-    "Vugg-fluid-audit.csv": "17f0a550c0a1a0c995c89ddbb0245378cb046e66474eefe578eb88f73b7963d5",
+    "Vugg-fluid-audit.csv": "915b0d054fe1502e3f700ec43e1beb84b068241ea1e3425a13e31b99eb1e3516",
     "Vugg-vent-review.csv": "be27678d1be882623b688abf1d674d5f5ad79b5c4aecfde90f2c7814d33356dc",
     "Vugg-vent-held.csv": "eef849fd03dae6103d8bd3fba02f664333b04a5d1ead15a4b1ee992c84da526b",
-    "Vugg-growth-chemistry.csv": "469b69ab52243ec3f36277a94330d8aa4d61b89686524ad914d49c953a2ae5db",
-    "Vugg-paragenesis.csv": "ad6a8ea7f1c95e830a5b9c1fc653bcc95083f6a57999f4d89203070eb63b2f3e",
+    "Vugg-water-check.csv": "9febacf575593ebe5515e8eac842223c1d63396b9387daf26def11e994c86049",
+    "Vugg-regional-check.csv": "2c02fc1ec77d7399dc1c994ba14026446bd007a070b6e7c1361cd9ace177cfb0",
+    "Vugg-Victoria.csv": "2c19125b656ec8b0f76a8ce9108a0e641028282f7e90f92cc927ffbce6f477f3",
+    "Vugg-growth-chemistry.csv": "33f78dca0768e1bbeb3d4be1d7a851b8bd08021c078c99e0b0c55e491ba7cfc8",
+    "Vugg-paragenesis.csv": "621598e89071f16d29beb19a2b48f006ed7e733d5a550b8fa24179c21221d893",
     "Vugg-facilities.csv": "ab27d3246a3362e0296883788aa3fb4363b3503882988b493145efa8280b69c8",
-    "Vugg-regional-sources.csv": "40659f8f05c1dd09f56448a699bea28368b3f32e6b68963a70f2af171573aad2",
-    "Vugg-sources.csv": "f03e0f2fde2bf71e8efe867bbca51595cd64b4b43f2a812d510604cdd2092168",
-    "Vugg-study-localities.csv": "80a286b17c445a2c98ddad031e7505bcb890aec68a8671919f42f28d74cc4e71"
+    "Vugg-regional-sources.csv": "766a90985552c5805142c719ff84502427ce892a9fe0038c5e9b85ace061022e",
+    "Vugg-sources.csv": "df8fb832e74a23a81a0b7e30a33aa41315515d3242af5df16010975c69c9db3e",
+    "Vugg-study-localities.csv": "fe4749418286422ce729ba7c3514b0f0b118d4c845b5136432629daddc8e7f5f"
   },
   "network": {
     "minerals": 184,
     "connected": 180,
     "pairs": 12849,
-    "votes": 1920158,
-    "records": 155013,
-    "members": 544324,
-    "multi": 100699,
-    "mine_multi": 23798,
+    "votes": 1927605,
+    "records": 167569,
+    "members": 560635,
+    "multi": 102802,
+    "mine_multi": 25897,
     "membership_records": {
       "MRDS": 60296,
       "VMS": 1048,
@@ -37,7 +40,8 @@
       "ODP": 2763,
       "BC": 20,
       "TAS": 1117,
-      "Paper": 10
+      "VIC": 12552,
+      "Paper": 14
     },
     "multi_by_source": {
       "MRDS": 36860,
@@ -48,20 +52,21 @@
       "ODP": 2211,
       "BC": 20,
       "TAS": 574,
-      "Paper": 10
+      "VIC": 2099,
+      "Paper": 14
     },
-    "study_links": 1122,
-    "unique_study_rows": 1114,
-    "study_sites": 29,
-    "strict_pairs": 10459,
-    "sources": 10,
+    "study_links": 1228,
+    "unique_study_rows": 1220,
+    "study_sites": 34,
+    "strict_pairs": 10461,
+    "sources": 11,
     "growth": {
-      "sites": 38,
-      "claims": 167,
-      "pairs": 82,
+      "sites": 42,
+      "claims": 202,
+      "pairs": 88,
       "kinds": {
-        "Stage order": 50,
-        "Shared stage": 45,
+        "Stage order": 63,
+        "Shared stage": 67,
         "Replacement": 21,
         "Overgrowth": 7,
         "Enclosed grain": 6,
@@ -75,15 +80,15 @@
         "Typical sequence": 1,
         "Overlapping stages": 1
       },
-      "study_rows": 362,
-      "staged": 200
+      "study_rows": 449,
+      "staged": 215
     }
   },
-  "archive_sha256": "3050a73ba0f605c1bca409156b47e3262ed772e54bb388e8cb98fd4e005389cb",
+  "archive_sha256": "190ef325718be895ebae3b5b4e8bcceb81b8a4d228c9ea098db7fdcc3303afc8",
   "payload_sha256": {
-    "mines.gz": "11d70904fd831c54f855e7ba7cd948e5a42c3cc7872c1fad271ad1c85296c790",
-    "network.gz": "c7ced6cdd66caf7b404d0f52fe9865563b382824d46dbf134650d2df286d2fc5",
-    "catalog.gz": "83b2a7651970a3df58e51f9b711de192b81b1bb2ba71f5a4df7e7ba3163b566e",
-    "supplement.gz": "96f862c985273489b1caa36fa947e21e35c4f600eed7ddb20f48eaf45696ded1"
+    "mines.gz": "df81f6af97e72f2b165b7c956823835bd895d3461d0ef57c3735b6fcfd449e61",
+    "network.gz": "35e6b59697351f3417c018a08f8d22bc034bddb46b699e55b7e2e58958cd8ded",
+    "catalog.gz": "49a0bf0fce10ca9f724eaa13ad70e045fd356a3f8e22ed49c701724975d1d1b6",
+    "supplement.gz": "cac435034664350e1480f5e9a81d4666a528cc36530b0bb5a3dc8948942d3de6"
   }
 }

@@ -56,7 +56,7 @@ def build(index,sites,raw,terms,registry,ref,pul,audits,write,sha):
         order='unordered' if kind in ['Shared stage','Rim contact','Mixed order','Enclosed grain','Conflicting descriptions'] else 'tentative' if kind in ('Tentative','Typical sequence','Overlapping stages') else 'earlier to later'
         ident=f'{src}/{code}/{len(growth[i])+1:02}'
         digest=hashlib.sha256(p.encode()).hexdigest()
-        assert len(p)>30 and (a.replace('native_','') in p.lower() or b in p.lower())
+        assert len(p)>30 and (a.replace('native_','') in p.lower() or b.replace('native_','') in p.lower())
         generation=dict(id=ident,a=a,b=b,kind=kind,order=order,context=context,early=early,late=late,
                         pin=pin,url=url,model=model,study=paper,limit=limit)
         growth[i].append(generation)
@@ -267,6 +267,39 @@ def build(index,sites,raw,terms,registry,ref,pul,audits,write,sha):
         'Bulk GC–MS separates only. A matching drill interval does not date trapping. Table 1 labels one interval 510/88.7 while Figs. 6–7 use 510/88.5.')
     for b in ('pyrite','arsenopyrite'):
         edge('quartz',b,'Shared stage',('2',4),'Sulfides occur as small disseminations and veinlets in the quartz bodies. Internal timing is unresolved.','Ore veins','Ore veins','Fig. 2')
+    locality('Paper','Shulu-S1','min12040410',
+        'Tables 3 and 4 measure halite inclusions. The neighboring anhydrite was not analyzed in those tables. No link to individual Table 2 temperatures.')
+    edge('halite','anhydrite','Shared stage',('3.1',1),'Columnar anhydrite occurs in transparent halite beds. Both minerals also occur in the thin clastic interbeds. The sequence within a bed remains unresolved.','S1 beds','S1 beds','Fig. 3 · §3.1 ¶2')
+    locality('Paper','Hadamengou','min16010099',
+        'Table 2 groups quartz samples by stage. Bulk release mixes inclusions. Aqueous extracts were diluted and cannot supply original brine concentrations.')
+    edge('quartz','pyrite','Shared stage',('3.4',2),'Sparse cubic pyrite occurs in milky quartz veins.','Stage I','Stage I','Fig. 3g · Fig. 4a')
+    edge('quartz','molybdenite','Stage order',('3.4',3),'Molybdenite-bearing veins occur along the centers or edges of veins from the first stage. The stage sequence supplies the order.','Stage I','Stage II','§3.4 ¶1–2 · Fig. 3g')
+    for b in ('molybdenite','pyrite'):
+        edge('quartz',b,'Shared stage',('3.4',3),'Fine sulfides occur in the second quartz veins. Timing within that interval is unresolved.','Stage II','Stage II','Fig. 3g')
+    for b in ('pyrite','chalcopyrite','galena','sphalerite','native_gold'):
+        edge('quartz',b,'Shared stage',('3.4',4),'The main gold stage contains smoky quartz and polymetallic sulfide aggregates. No individual contact is assigned.','Stage III','Stage III','Figs. 3h–i, 4c–d')
+    edge('molybdenite','native_gold','Stage order',('3.4',4),'Molybdenite marks Stage II. The main gold assemblage follows. Scarce earlier gold is possible.','Stage II','Stage III','§3.4 ¶2–3')
+    for a in ('quartz','pyrite','native_gold'):
+        edge(a,'calcite','Stage order',('3.4',5),'Late carbonate veins cut or enclose earlier mineralized bodies. Calcite dominates the carbonate fraction. Timing applies to veins, without assuming individual grain contacts.','Stage III','Stage IV','§3.4 ¶4 · Fig. 3i')
+    edge('quartz','calcite','Shared stage',('3.4',5),'Terminal veins contain quartz and carbonate. No quartz fluid data for this fourth stage in Table 2.','Stage IV','Stage IV','Fig. 3i')
+    locality('Paper','Koka','min9040201',
+        'Table 2 reports quartz extracts. Use ion columns only. Gas fractions require reconciliation with their printed units. The analyses cannot resolve individual grains.')
+    for b in ('pyrite','chalcopyrite','galena','sphalerite','native_gold'):
+        edge('quartz',b,'Shared stage',('3',5),'The first veins carry sulfides and gold. Gold between quartz and pyrite provides no internal growth order.','Stage I','Stage I','Fig. 3a–g')
+    for a in ('galena','sphalerite','native_gold'):
+        edge(a,'quartz','Stage order',('3',5),'The authors distinguish the first gold-bearing assemblage from the following sulfide-poor milky veins.','Stage I','Stage II','Fig. 3a–h')
+    for b in ('chalcopyrite','pyrite'):
+        edge('quartz',b,'Shared stage',('3',5),'Small amounts of sulfides recur in the milky quartz veins.','Stage II','Stage II','Fig. 3h')
+    locality('Paper','Blagodatnoye','min11101090',
+        'Table 2 Raman measurements and supplementary volatile peak areas are separate. Neither depth nor an inclusion type establishes the host generation. No assignment to a specific pulse.')
+    edge('quartz','pyrite','Shared stage',('2',4),'Early pyrite accompanies quartz in the barren schists. Both minerals recur.','Pre-ore','Pre-ore')
+    edge('pyrite','native_gold','Stage order',('2',5),'The pyrite of the barren stage predates gold-bearing mineralization. Ore-stage pyrite recurs.','Pre-ore','Ore','§2 ¶4')
+    for a in ('quartz','arsenopyrite','pyrite'):
+        edge(a,'native_gold','Shared stage',('2',5),'Quartz veins host the ore assemblage. Native gold intergrows with sulfides. Their internal growth order remains open.','Ore','Ore')
+    for b in ('galena','sphalerite','chalcopyrite'):
+        edge('native_gold',b,'Stage order',('2',5),'Early gold recrystallized in the waning base-metal assemblage. This order concerns the original gold generation.','Early gold','Waning ore')
+    edge('quartz','fluorite','Shared stage',('2',6),'Some late quartz–carbonate veinlets carry fluorite.','Post-ore','Post-ore')
+    edge('native_gold','fluorite','Stage order',('2',6),'Fluorite-bearing post-ore veinlets follow the gold-bearing interval.','Ore','Post-ore','§2 ¶5')
     write('Vugg-paragenesis.csv','claim site_source record_id site country record_url mineral_a generation_a mineral_b generation_b order evidence model observation locator citation input input_sha256 passage_sha256 linked_study chemistry_limit',rows)
     for site,claims in growth.items():
         study=claims[0]['study']
@@ -279,7 +312,11 @@ def build(index,sites,raw,terms,registry,ref,pul,audits,write,sha):
             if not related:continue
             stage=''
             vein=''
-            if study in ('min10010037','min12060712','min14010086'):
+            if study in ('min16010099','min9040201'):
+                stage=v[9].split(' · ')[1]
+                related=[e for e in related if (e['early'] if e['a']==host else e['late'])==stage]
+                assert related and host=='quartz'
+            elif study in ('min10010037','min12060712','min14010086'):
                 sample,stage,*_=v[9].split(' · ')
                 if study=='min10010037':stage=stage.split()[0]
                 related=[e for e in related if (e['early'] if e['a']==host else e['late'])==stage]

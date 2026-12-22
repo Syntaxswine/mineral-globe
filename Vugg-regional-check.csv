@@ -1,0 +1,5 @@
+﻿source,checked_sites,other_checks,locators_in_Vugg_regional_sources,source_url
+BC,2107,12776 mineral fields and 42991 production entries,minfile-bc.accdb and bc-input.json,https://minfile.gov.bc.ca/publish/minfilepc.zip#MinFile-pc.accdb
+ON,1135,227 KMZ tiles from three producer indexes,ont0.kml through ont2.kml and ontario/*.kmz,https://www.geologyontario.mndm.gov.on.ca/mines/data/google/MDI/files/PRODUCING%20MINE/doc.kml
+NODD,1230,310 with secondary commodities. Includes both commodity columns,nodd-*.json,https://gtkdata.gtk.fi/arcgis/rest/services/Nodd/NordicMineralDepositAndMines_20260220/MapServer/3/query?where=1%3D1&outFields=*&returnGeometry=true&outSR=4326&f=json
+VIC,17116,17168 MIN_ASS terms and 4634 populated PROD_COMM fields,vic-minsite*.geojson,https://discover.data.vic.gov.au/api/3/action/package_show?id=mines-and-mineral-occurrence-sites
