@@ -15,9 +15,10 @@ const manifest=JSON.parse(fs.readFileSync(path.resolve(__dirname,'../../provenan
   const problems=[]
   page.on('pageerror',e=>problems.push(e.message))
   page.setDefaultTimeout(18000)
-  const response=await page.goto(target,{timeout:100000})
-  const bytes=target.startsWith('file:')?fs.readFileSync(new URL(target)):await response.body()
+  // Chromium may evict this large document before the inspector can return the response body.
+  const bytes=target.startsWith('file:')?fs.readFileSync(new URL(target)):await (await page.request.get(target,{timeout:100000,failOnStatusCode:true})).body()
   assert.equal(crypto.createHash('sha256').update(bytes).digest('hex'),manifest.archive_sha256)
+  await page.goto(target,{timeout:100000})
   const id=x=>page.locator('#'+x),click=x=>id(x).click(),pick=(x,k)=>id(x).selectOption(k)
   await id('loading').waitFor({state:'hidden'})
   assert.equal(await page.locator('#mineral option').count(),184)
