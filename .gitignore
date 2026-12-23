@@ -66,6 +66,11 @@
 !/Vugg-Naica-water.csv
 !/Vugg-Pennines.csv
 !/Vugg-Machow.csv
+!/Vugg-Grimsel-elements.csv
+!/Vugg-Grimsel-path.csv
+!/Vugg-Grimsel-ratios.csv
+!/source/occurrences/grimsel.py
+!/source/occurrences/grimsel.js
 !/Vugg-broth-audit.csv
 !/Vugg-broth-ratios.csv
 !/Vugg-Australia.csv

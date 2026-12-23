@@ -3520,5 +3520,60 @@
       }
     ],
     "download": "https://www.garciaruiz.net/Naica/Naica/Literatura_files/supplementary.pdf"
+  },
+  "Zingg25": {
+    "place": "Zinggenstock · ZINGG 2",
+    "country": "Switzerland",
+    "title": "Gnos et al. (2025) · Grimsel · Zinggenstock · ZINGG 2",
+    "url": "https://doi.org/10.1186/s00015-025-00484-9",
+    "lookup": "Fig. 1 and Tables 2, 3 (Oberaar only), 5 · pp. 12, 13, 16 · https://d-nb.info/137407666X/34",
+    "files": [
+      {
+        "file": "literature/grimsel/gnos25.xml",
+        "bytes": 228518,
+        "sha256": "a311e3fa376162b5d7e0c143accb872211ed0c7a03db54c534c4857d11d16de9"
+      },
+      {
+        "file": "literature/grimsel/gnos25.pdf",
+        "bytes": 6098868,
+        "sha256": "63c1ac8da7759019b7a14395a9d947afa89a7b888e4e2d8b9a7cae729c73b28d"
+      }
+    ],
+    "download": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12162807/fullTextXML"
+  },
+  "Oberaar25": {
+    "place": "Oberaar · GRIM 3 + 4",
+    "country": "Switzerland",
+    "title": "Gnos et al. (2025) · Grimsel · Oberaar · GRIM 3 + 4",
+    "url": "https://doi.org/10.1186/s00015-025-00484-9",
+    "lookup": "Fig. 1 and Tables 2, 3 (Oberaar only), 5 · pp. 12, 13, 16 · https://d-nb.info/137407666X/34",
+    "files": [
+      {
+        "file": "literature/grimsel/gnos25.xml",
+        "bytes": 228518,
+        "sha256": "a311e3fa376162b5d7e0c143accb872211ed0c7a03db54c534c4857d11d16de9"
+      },
+      {
+        "file": "literature/grimsel/gnos25.pdf",
+        "bytes": 6098868,
+        "sha256": "63c1ac8da7759019b7a14395a9d947afa89a7b888e4e2d8b9a7cae729c73b28d"
+      }
+    ],
+    "download": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12162807/fullTextXML"
+  },
+  "Gerstenegg16": {
+    "place": "Gerstenegg · Grimsel",
+    "country": "Switzerland",
+    "title": "Rauchenstein-Martinek et al. (2016) · Geofluids",
+    "url": "https://doi.org/10.1111/gfl.12194",
+    "lookup": "Tables 1, 4 · pp. 880, 890–891. Entrapment p. 895. Check on thesis values only.",
+    "files": [
+      {
+        "file": "literature/grimsel/gfl16.pdf",
+        "bytes": 3884300,
+        "sha256": "e75b6d3c27d43cf0bf3d2d7012dd06d5157be2643982562149c35c6fbbb2a9ff"
+      }
+    ],
+    "download": "https://www.research-collection.ethz.ch/server/api/core/bitstreams/390fdf7a-28cd-479c-b564-092b7943e8d9/content"
   }
 }

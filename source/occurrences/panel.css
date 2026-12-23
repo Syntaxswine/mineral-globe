@@ -186,3 +186,28 @@ label{min-height:24px;font-size:14px}label i{width:10px;height:10px;border-radiu
 .ratioTrack b{background:#ffcd87;width:10px;height:10px;top:-4px;transform:rotate(45deg);border-radius:1px;outline:1px solid #172735}
 .stepRail{display:flex;gap:6px;flex-wrap:wrap}.stepRail button{font-size:13px;flex:auto}#walkDetail article{margin:8px 0}
 @media(max-width:720px){.reviewTop,.recipeLayout{grid-template-columns:minmax(0,1fr);gap:6px}#recipeList{height:20dvh}#recipeDetail{height:36dvh;padding:8px 10px}#recipeList small{display:inline;margin-left:8px}#walkDetail{height:34dvh}.stepRail button{font-size:12px;padding:5px 7px}#brothView select,#track{font-size:16px}}
+
+#grView{font-size:14px;line-height:1.45;font-variant-numeric:tabular-nums}
+#grView .scroll{max-height:27dvh}
+#grView td,#grView th{white-space:nowrap}
+#grView small{display:block;color:#aec7dc;font-size:12px}
+#grView .grTabs button,.cleftOpen{color:#b4ffea;font-weight:600;text-align:center}
+#grView .grTabs button{padding:10px 6px}
+#netView button.cleftOpen{height:auto;white-space:normal;border:1px solid #438578;background:#152f32;box-shadow:none;padding:8px 12px;width:100%;margin-top:4px}
+#grView .grTabs{margin:9px 0}
+.grLine{display:grid;grid-template-columns:65px 60px 1fr minmax(180px,1.4fr) 1fr;gap:8px;align-items:center;padding:7px;border-bottom:1px solid #253c51}
+.grLine span:last-child{text-align:right}
+.grHead{font-size:12px;color:#abc4d9}.grHead span:nth-child(4){text-align:center}
+.grScale{position:relative;height:16px;border-inline:1px solid #557288;background:linear-gradient(#324c61,#324c61) center / 100% 1px no-repeat}
+.grScale::before,.grScale i{position:absolute;left:50%;height:100%;background:#ffcb85;content:"";width:2px}
+.grScale i{top:4px;margin-left:-4px;border-radius:100%;width:8px;height:8px;background:#87eedf;outline:1px solid #081421}
+.grGrid{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:16px;margin:10px 0}
+.grGrid svg{display:block;width:100%;height:auto;stroke:none;fill:#c8e1f4;font-size:13px}
+.grCard{border:1px solid #2f4a60;background:#112334;border-radius:9px;padding:14px}
+.grCard>strong{font-size:16px;color:#a5f8e6}
+@media(max-width:740px){
+ .grGrid{grid-template-columns:minmax(0,1fr);gap:8px}
+ .grLine{grid-template-columns:42px 39px 1fr 1fr;font-size:11px;gap:4px;padding:5px 0}
+ .grLine>:nth-child(4){grid-column:1/-1;grid-row:2;margin-inline:6px}
+ #grView{font-size:13px}#grView .stepRail button{font-size:12px;padding:6px}
+}

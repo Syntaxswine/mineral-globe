@@ -112,7 +112,7 @@ leads=[
  ('MED','62220','geosciences8120444','Sasa, North Macedonia. Verify the section and paragenetic stage.')
 ]
 leads.extend(('Paper',key,fieldwork.papers[key][0],fieldwork.papers[key][6])
-             for key in ('Machow','Savda','Gerstenegg','Nenthead','Naica','Corrida','Taymet','Shulu-S1','Hadamengou','Koka','Blagodatnoye','Ulug-Sair','Dobroe','Konduyak','Pervomaiskoe','Prokop','Svetlinsk'))
+             for key in ('Zingg25','Oberaar25','Machow','Savda','Gerstenegg','Nenthead','Naica','Corrida','Taymet','Shulu-S1','Hadamengou','Koka','Blagodatnoye','Ulug-Sair','Dobroe','Konduyak','Pervomaiskoe','Prokop','Svetlinsk'))
 links=defaultdict(list);audits=[];unique=set()
 obs=list(rows('Vugg-inclusions.csv'))
 checks={(r['source'],r['locator']):r for r in rows('Vugg-broth-checks.csv')}
@@ -218,8 +218,8 @@ def trace():
                c['source_url'],s['download'],doc['sha256']]
 write('Vugg-fluid-audit.csv','study locator sample host host_stage claims classification method evidence_type analyte printed unit qualifier numeric_value detection_limit uncertainty_or_sd qualifications citation input_url xml_sha256',trace())
 family=fieldwork.feldspars(catalog,write)
-import broth
-addition=dict(machow=list(rows('Vugg-Machow.csv')),broth=broth.build(catalog,registry,rows,write),papers=[r for r in extra if r[4]=='Paper'],family=family,pulang=pul)
+import broth,grimsel
+addition=dict(grimsel=grimsel.build(catalog,registry,rows,write),machow=list(rows('Vugg-Machow.csv')),broth=broth.build(catalog,registry,rows,write),papers=[r for r in extra if r[4]=='Paper'],family=family,pulang=pul)
 Path('supplement.gz').write_bytes(gzip.compress(json.dumps(addition,ensure_ascii=False,separators=(',',':')).encode(),mtime=0))
 print(json.dumps(stats,indent=2))
 payload=dict(extra=extra,terms=terms,records=records,leads=links,stats=stats,growth=growth,checks=list(checks.values()))
@@ -233,5 +233,5 @@ manifest['input_sha256']['marine.xlsx']=review(catalog,registry['Vent'],write,sh
 manifest['input_sha256']['bc-geology.json']=sha('bc-geology.json')
 manifest['input_sha256'].update({k:sha(k) for k in ('literature/pulang24.pdf','MED_export.csv','tbl_locality.csv','mrds.zip')})
 manifest['supplement_sha256']=sha('supplement.gz')
-manifest['output_sha256'].update({k:sha(out/k) for k in ('Vugg-Machow.csv','Vugg-broth-ratios.csv','Vugg-anchor-chemistry.csv','Vugg-Naica-water.csv','Vugg-Pennines.csv','Vugg-broth-audit.csv','Vugg-copper-audit.csv','Vugg-Corrida.csv','Vugg-noble-gases.csv','Vugg-90-search.csv','Vugg-screen-inputs.csv','Vugg-screen-hits.csv','Vugg-vent-review.csv','Vugg-vent-held.csv','Vugg-paragenesis.csv','Vugg-growth-chemistry.csv','Vugg-growth-review.csv','Vugg-fluid-audit.csv','Vugg-study-localities.csv','Vugg-feldspar-family.csv')})
+manifest['output_sha256'].update({k:sha(out/k) for k in ('Vugg-Grimsel-elements.csv','Vugg-Grimsel-path.csv','Vugg-Grimsel-ratios.csv','Vugg-Machow.csv','Vugg-broth-ratios.csv','Vugg-anchor-chemistry.csv','Vugg-Naica-water.csv','Vugg-Pennines.csv','Vugg-broth-audit.csv','Vugg-copper-audit.csv','Vugg-Corrida.csv','Vugg-noble-gases.csv','Vugg-90-search.csv','Vugg-screen-inputs.csv','Vugg-screen-hits.csv','Vugg-vent-review.csv','Vugg-vent-held.csv','Vugg-paragenesis.csv','Vugg-growth-chemistry.csv','Vugg-growth-review.csv','Vugg-fluid-audit.csv','Vugg-study-localities.csv','Vugg-feldspar-family.csv')})
 Path('network-manifest.json').write_text(json.dumps(manifest,indent=2)+'\n',encoding='utf8')

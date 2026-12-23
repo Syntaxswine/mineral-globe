@@ -69,13 +69,14 @@ const associations=(()=>{
   const [i,mine,ids]=record,r=row(i),src=r[4]
   const locator=r[7]||(src==='Case'?cases[r[5]].locator:registry[src].lookup)
   return '<strong>'+esc(r[2])+'</strong><small>'+esc(r[3])+' · '+r[1]+'°, '+r[0]+'°</small>'+
-    fieldText(fields(ids,o.a))+fieldText(fields(ids,o.b))+
+    fieldText(fields(ids,o.a))+(o.b?fieldText(fields(ids,o.b)):'')+
     (src==='MED'&&r[5]==='142692'?'<small class="gold">Combined historical name. The North Pulang section has a separate study record.</small><button class="inlineButton" data-paper="ZKN002">Review ZKN002 ↗</button>':'')+
     '<small>'+esc(locator)+'</small><div class="netActions">'+link(url(r),names[src]+' · '+r[5])+
     (mine?'<button class="inlineButton" data-net-jump="'+esc(r[5])+'">Mine record ↗</button>':'')+'</div>'+
     sequence(i,o).map(e=>'<button class="inlineButton growthJump" data-growth="'+i+'" data-claim="'+esc(e.id)+'">'+esc(shortEdge(e))+' · '+e.kind+' ↗</button>').join('')+studyLinks(record,o)
  }
  function card(record){
+  if(mapped.o.cleft)return '<h3>GRIMSEL · QUARTZ</h3>'+evidence(record,mapped.o)+'<button class="inlineButton siteNetwork" id="cleftReturn">Back to Grimsel ↗</button>'
   return '<h3>SHARED RECORD</h3>'+evidence(record,mapped.o)+'<button class="inlineButton siteNetwork" id="netReturn">Back to associations ↗</button>'
  }
  function clear(){
@@ -86,7 +87,7 @@ const associations=(()=>{
  function summary(){
   if(!mapped)return
   const {o,points}=mapped
-  const text=label(o.a)+' + '+label(o.b)+' · '+count(points.length,'record')
+  const text=o.cleft?'Grimsel · 3 study sites':label(o.a)+' + '+label(o.b)+' · '+count(points.length,'record')
   $('summary').textContent='▲ '+text
   $('pairLegend').hidden=false
   $('pairLegend').innerHTML='▲ '+esc(text)+' <button class="inlineButton" id="removeNet">Clear</button>'
@@ -387,6 +388,7 @@ const associations=(()=>{
    showInputs(d.netBroth)
    backButton()
   }else if(d.netJump)mineLayer.jump(d.netJump)
+  else if(e.target.id==='cleftReturn')mapped.o.cleft()
   else if(e.target.id==='netReturn')open(mapped.o)
  })
  function showInputs(k){
@@ -416,6 +418,15 @@ const associations=(()=>{
   const i=[...reviewed.keys()].find(i=>net.growth[i].some(e=>e.id===id))
   growthView(id?{sites:[i],id}:{})
  }
- return {claims,inspectClaim,load,summary,card,mineButton,points:()=>mapped?.points||[],regionalMatches:k=>regionalIndex.get(k)||[],
+ async function clefts(code,restore){
+  await load()
+  const list=net.records.filter(([i])=>row(i)[4]==='Paper'&&['Gerstenegg','Zingg25','Oberaar25'].includes(row(i)[5]))
+  list.sort(([a],[b])=>Number(row(b)[5]===code)-Number(row(a)[5]===code))
+  map({...baseline('quartz'),cleft:restore},list)
+  stack=list.map(rec=>make(row(rec[0]),3,rec))
+  zoom=44
+  show(0,true)
+ }
+ return {clefts,claims,inspectClaim,load,summary,card,mineButton,points:()=>mapped?.points||[],regionalMatches:k=>regionalIndex.get(k)||[],
   change:k=>{if(mapped&&k!==mapped.o.a)clear()}}
 })()

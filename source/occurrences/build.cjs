@@ -28,7 +28,7 @@ const script=[
   'const assets=["data:image/jpeg;base64,'+base64('../earth.jpg')+'"],lines='+read('../lines.json')+',registry='+read('sources.json')+';',
   'const minePayload=()=>"'+base64('mines.gz')+'";',
   'const networkPayload=()=>"'+base64('network.gz')+'";',
-  scene,read('browser.js'),read('mines.js'),read('associations.js'),"choose('fluorite')",read('inclusions.js'),read('broth.js'),read('../controls.js').replace('Math.min(14,','Math.min(44,'),
+  scene,read('browser.js'),read('mines.js'),read('associations.js'),"choose('fluorite')",read('inclusions.js'),read('broth.js'),read('grimsel.js'),read('../controls.js').replace('Math.min(14,','Math.min(44,'),
   '})().catch(err=>{document.getElementById("loading").textContent=err.message;console.error(err)})'
 ].join('\n')
 new Function(script)

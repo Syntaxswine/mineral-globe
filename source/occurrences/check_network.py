@@ -16,14 +16,14 @@ def check_pdf_pages(claims):
         if not path.endswith('.pdf'):continue
         if path not in readers:readers[path]=PdfReader(path)
         printed=int(re.search(r'\bp\. (\d+)',c['locator'])[1])
-        page=printed-{'Taymet-Cu':77,'Sims-Erebus':234,'tsumeb':77,'Machow25':0,'Gerstenegg':-11,'Rosia':0}[c['linked_study']]
+        page=printed-{'Taymet-Cu':77,'Sims-Erebus':234,'tsumeb':77,'Machow25':0,'Zingg25':0,'Gerstenegg':-11,'Rosia':0}[c['linked_study']]
         assert 1<=page<=len(readers[path].pages)
         if (path,page) not in pages:
             content=readers[path].pages[page-1].extract_text()
             pages[path,page]=hashlib.sha256(' '.join(content.split()).encode()).hexdigest()
         assert pages[path,page]==c['passage_sha256'],c['claim']
         checked+=1
-    assert checked==32
+    assert checked==48
     print('PDF passage hashes',checked,'claims across',len(pages),'pages')
 
 def check_vent_counts():
@@ -249,7 +249,58 @@ def check_broths():
     assert {r['id'] for r in table('Vugg-mines.csv') if r['source']=='GA'}==set(aus)
     print('Checked 41 scenarios, 858 settings, 103 paired ratios, 997 source fields, 80 Machów rows, 75 mine-water cells and 483 GA entries')
 
+def check_grimsel():
+    import pdfplumber
+    samples=list(table('Vugg-Grimsel-elements.csv'))
+    paths={v['population']:v for v in table('Vugg-Grimsel-path.csv')}
+    assert len(paths)==10 and len(samples)==64
+    assert Counter(v['qualifier'] for v in samples)=={'reported':46,'below detection':14,'calibration':4}
+    # Independent of the XML parser. Match the mean and SD sequences in the printed edition.
+    with pdfplumber.open('literature/grimsel/gnos25.pdf') as d:
+        means=d.pages[12].extract_text()
+        formation=d.pages[15].extract_text()
+        for pop in ['O1','O2','O3','O4']:
+            block=[v for v in samples if v['population']==pop]
+            assert ' '.join(v['element']for v in block)=='Li B Na Al Cl K Ca Mn Fe As Rb Sr Ba Pb Th U'
+            seq='Pop. '+pop+' average '+' '.join(v['printed_mean'] for v in block)+'\nstdev '+' '.join(v['printed_sd'] for v in block)
+            assert seq in means
+        for pop,row in paths.items():
+            key=row['site']+' '+(pop[:3] if pop.startswith('Z3b') else pop)+' '
+            assert any(line.startswith(key) and row['T5_C']+' '+row['P5_MPa'] in line for line in formation.splitlines())
+    chemistry={(v['locator'],v['analyte']):v for v in table('Vugg-inclusion-chemistry.csv') if v['source']=='Oberaar25'}
+    assert len(chemistry)==64
+    for v in samples:
+        r=chemistry[v['locator'],v['element']]
+        assert [r[k] for k in ['reported_text','absolute_uncertainty_as_printed','qualifier','numeric_value']]==[v[k] for k in ['printed_mean','printed_sd','qualifier','numeric_value']]
+    expected={('Z1','0','29','True')}
+    assert {(k,v['first_step'],v['last_step'],v['event_in_both_ranges']) for k,v in paths.items() if v['first_step']}==expected
+    assert paths['Z2b']['Th_C']=='' and paths['Z2b']['Th_printed_C']=='228 (230 / 234 L)'
+    assert (paths['O3']['P2_MPa'],paths['O3']['P5_MPa'])==('279 ± 18','271 ± 18')
+    assert [k for k,v in paths.items()if v['classification']=='primary']==['Z3a']
+    original={(v['locator'],v['numerator']):v for v in table('Vugg-broth-ratios.csv') if v['study']=='Gerstenegg'}
+    assert len(original)==35
+    combinations=list(table('Vugg-Grimsel-ratios.csv'))
+    assert len({(v['population'],v['numerator']) for v in combinations})==len(combinations)==52
+    assert Counter(v['group']for v in combinations if v['ratio'])=={'core':12,'rim':12,'west':11,'Oberaar':6}
+    for v in combinations:
+        k=v['numerator']
+        if v['study']=='Oberaar25':
+            assert v['printed_Ca']==chemistry[v['locator'],'Ca']['reported_text']
+            if k!='Mg':assert v['printed_a']==chemistry[v['locator'],k]['reported_text']
+            assert bool(v['ratio'])==(k!='Mg' and v['population'] in ('O1','O3'))
+        elif v['ratio']:
+            assert original[v['locator'],k]['reported_ratio']==v['ratio']
+            assert math.isclose(float(v['check_ratio']),float(v['check_a'])/float(v['check_Ca']))
+            assert (float(v['check_ratio'])<float(v['model_ratio']))==(k=='Mg')
+        else:assert (v['population'],k)==('C3','Mg')
+        if v['ratio']:
+            q=float(v['printed_a'].replace(',',''))/float(v['printed_Ca'].replace(',',''))
+            assert q==float(v['ratio']) and (q<float(v['model_ratio']))==(k=='Mg')
+            assert math.isclose(q*float(v['Ca_needed_fixed_a']),float(v['model_a']))
+        else:assert v['held_reason'] and not v['Ca_needed_fixed_a']
+    print('Grimsel · 10 populations, 64 element and SD pairs, 41 ratios, 11 held comparisons')
 def check():
+    check_grimsel()
     check_broths()
     meta=json.loads(Path('network-manifest.json').read_bytes())
     for base,pairs in [(Path('.'),meta['input_sha256']),(p,meta['output_sha256'])]:
@@ -340,7 +391,7 @@ def check():
                 assert stage==link['generation_a' if v['host']==link['mineral_a'] else 'generation_b']
             expected.add((claim,v['host'],v['locator'],v['classification'],'' if stage=='unresolved' else stage))
     assert sum(staged.values())==growth['staged']
-    assert staged=={'primary':64,'pseudosecondary':74,'secondary':17,'mixed':7,'unclassified':58,'bulk analysis':17,'primary or pseudosecondary':2}
+    assert staged=={'primary':65,'pseudosecondary':79,'secondary':17,'mixed':7,'unclassified':58,'bulk analysis':17,'primary or pseudosecondary':2}
     # Verify the public cell crosswalk against the complete chemical archive and claim graph.
     ledger=list(table('Vugg-fluid-audit.csv'))
     assert len(ledger)==1414

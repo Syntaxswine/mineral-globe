@@ -7,7 +7,7 @@ const reviewBroths=(()=>{
  const short=n=>Number(n.toPrecision(4))
  const model=r=>String(r.model)+({T_C:' °C',pressure_kbar:' kbar',salinity:' ‰'}[r.field]||'')
  const finding=s=>({'Ratio outside':'Ratio outside sample range','Ratio inside':'Ratio within sample range','Measured label':'Element measured','Consistent':'Within reported range','Excluded':'Excluded','Other sites':'Other studies only'}[s]||s)
- const level=s=>s==='Consistent'?'good':s==='Ratio outside'||s==='Outside range'||s==='Review zero'?'warning':s==='Measured label'||s==='Ratio inside'?'measured':s==='Mine water'||s==='Indirect'?'indirect':'neutral'
+ const level=s=>s==='Consistent'||s==='Opening supported'?'good':s==='Unit conflict'||s==='Ratio outside'||s==='Outside range'||s==='Review zero'?'warning':s==='Measured label'||s==='Ratio inside'?'measured':s==='Mine water'||s==='Indirect'?'indirect':'neutral'
  const audit='https://github.com/Syntaxswine/mineral-globe/blob/main/Vugg-broth-'
  const back=(text,run)=>{
   const b=document.createElement('button')
@@ -32,6 +32,7 @@ const reviewBroths=(()=>{
   display('Precursor broths','<div id="netView"><div id="brothView">'+
    '<div class="reviewTop"><select id="recipeChoice" aria-label="Vugg scenario"></select><select id="recipeFilter" aria-label="Filter findings"></select></div>'+
    '<div class="netActions"><strong>'+esc(current.scope)+'</strong><span>'+scoped+' of '+all.length+' fields with local or regional inclusion data</span></div>'+
+   (id==='grimsel_alpine_cleft'?'<button class="cleftOpen" id="grimselOpen">Compare the three clefts · chemistry, pressure and salinity →</button>':'')+
    '<details><summary>Model anchor · '+esc(id)+'</summary><p>'+esc(s.anchor)+'</p><small>Target hosts · '+esc(s.expects_species?.map(label).join(', ')||'None specified')+'</small></details>'+
    '<div class="recipeLayout"><section id="recipeList" aria-label="Initial fields"></section><section id="recipeDetail" aria-live="polite"></section></div>'+
    '<div class="netActions">'+(route?'<button class="inlineButton" id="brothPath">Step through the sequence ↗</button>':'')+
@@ -60,7 +61,8 @@ const reviewBroths=(()=>{
    }
    if(selected.offsetTop<buttons.scrollTop||selected.offsetTop+selected.offsetHeight>buttons.scrollTop+buttons.clientHeight)buttons.scrollTop=selected.offsetTop-15
    const matches=r.hits.length?r.hits:r.example?[r.example]:[]
-   const src=registry[current.source]
+   const sourceKey=r.hits.length?trapped[r.hits[0][0]][1]:current.source
+   const src=registry[sourceKey]
    const row=([i,v,u,role])=>{
     const [k,source,locator,sample,timing]=trapped[i]
     const ratio=r.ratios.find(a=>a[0]===i)
@@ -72,7 +74,7 @@ const reviewBroths=(()=>{
     (r.converted!==''?'<small>Vugg water activity uses '+esc(r.model)+' ‰ ÷ 10 = '+esc(r.converted)+' wt% NaCl equivalent. Scenario notes can use different conventions. '+link(units,'Conversion code')+'</small>':'')+
     compare(r,s.initial)+
     (r.water.length?'<div class="waterSamples">'+r.water.map(([sample,v,u])=>'<div>'+esc(sample.split('-').join(' m · '))+'<strong>'+esc(v+' '+u)+'</strong></div>').join('')+'</div><small>Table DR4 · p. 11</small>':'')+
-    (src&&r.status!=='Other sites'&&r.status!=='Unknown'?'<div class="netActions">'+link(src.url,current.source)+(src.download?link(src.download,'Original tables'):'')+'</div>':'')+
+    (src&&r.status!=='Other sites'&&r.status!=='Unknown'?'<div class="netActions">'+link(src.url,sourceKey)+(src.download?link(src.download,'Original tables'):'')+'</div>':'')+
     (matches.length?'<div class="netActions">'+(r.hits.length?matches.length+' linked '+(matches.length===1?'row':'rows'):'One example from '+fmt(r.context)+' other readings')+' · select to inspect</div><div class="brothSamples">'+matches.map(row).join('')+'</div>':'')+
     (r.hits.length&&r.context?'<small>'+fmt(r.context)+' analogues outside this study omitted.</small>':'')
    detail.scrollTop=0
@@ -84,6 +86,7 @@ const reviewBroths=(()=>{
   for(const [i,b] of Array.from(buttons.children).entries())b.onclick=()=>render(shown[i])
   render(shown.find(r=>r.field===field)||shown[0])
   for(const b of document.querySelectorAll('[data-mine-ref]'))b.onclick=()=>mineLayer.jump(b.dataset.mineRef)
+  if($('grimselOpen'))$('grimselOpen').onclick=()=>grimselView(['T_C','pressure_kbar'].includes(field)?'path':field==='salinity'?'salt':'ratio','all','Z1',()=>open(id,field,filter))
   if(route)$('brothPath').onclick=()=>walk(route,0,()=>open(id,field,filter))
  }
  // Hand-reviewed partial sequences. An edge can be visited from both ends.
@@ -93,7 +96,8 @@ const reviewBroths=(()=>{
    ['Early calcite I',[1,3]],['First heulandite and stilbite',[1,2,3,4]],['Chalcedony overgrowth',[2,4,5]],['Calcite II',[5,6,8]],['Second heulandite and stilbite',[6,7,8,9]],['Late calcite III and powellite',[7,9,10]],['Terminal apophyllite',[11,12]]]],
   Koka:['Koka · Eritrea','Two vein stages. The published fluid extracts pool inclusions.',[['Gold-bearing quartz and sulfides',[1,2,3,4,5]],['Milky quartz with minor sulfides',[6,7,8,9,10]]]],
   Taymet:['Taymet · Russia','One replacement texture. The tentative malachite interpretation is separate.',[['Cuprite',[7]],['Replacement by chrysocolla',[7]]]],
-  Gerstenegg:['Gerstenegg · Switzerland','Mineral overgrowth. The quartz trails have a separate relative order.',[['Euhedral quartz',[1]],['Pink fluorite on quartz',[1]]]]
+  Gerstenegg:['Gerstenegg · Switzerland','Table 3.1 summarizes the fissure. The quartz trails have a separate relative order. Pink fluorite overgrows quartz.',[['Quartz and adularia',[1,6]],['Calcite',[6,7]],['Fluorite',[7,1]]]],
+  Zingg25:['Zinggenstock · Switzerland','Fluid populations in Table 5 order. Associated minerals share a row. The paper assigns no deformation event to Z2a in this table.',[['Z1 · D1',[1,2,3]],['Z2a',[4,5]],['Z2b · D2',[6,7,8]],['Z3a · D3',[9,10]],['Z3b1 · D3',[11,12]],['Z3b2 · D3',[13,14]]]]
  }
  for(const [letter,chip] of Object.entries({A:'KM-GE-6 core',B:'KM-GE-6 rim',C:'KM-GE-11 west',D:'KM-GE 20.1 centre'})){
   tracks[letter]=['Grimsel · '+chip,'Quartz inclusion trails from older to younger within this series only. B occurs on both menus. No correlation to fluorite growth.',Array.from({length:letter==='D'?6:3},(_,i)=>[letter+(i+1),[]])]
@@ -106,6 +110,7 @@ const reviewBroths=(()=>{
   display('Growth sequences','<div id="netView"><div id="walk">'+
     '<div class="netActions"><button id="walkBack" class="inlineButton">← '+(restore?'Return':'All observations')+'</button><span>Step '+(step+1)+' of '+steps.length+'</span></div>'+
     '<select id="track" aria-label="Reviewed sequence"></select><p>'+esc(note)+'</p>'+
+    (['A','B','C','D','Gerstenegg','Zingg25'].includes(track)?'<button id="walkClefts" class="inlineButton">Compare Grimsel samples ↗</button>':'')+
     '<div class="stepRail">'+steps.map(([t],i)=>'<button data-step="'+i+'" aria-pressed="'+(step===i)+'">'+(i+1)+' · '+esc(t)+'</button>').join('')+'</div>'+
     '<div class="netActions"><button id="earlier" '+(step?'':'disabled')+'>← Earlier</button><strong>'+esc(title)+'</strong><button id="later" '+(step+1<steps.length?'':'disabled')+'>Later →</button></div>'+
     '<div id="walkDetail">'+observations.map(e=>'<article><strong>'+esc(label(e.a)+(e.order==='unordered'?' + ':' → ')+label(e.b))+'</strong> · '+esc(e.kind)+'<p>'+esc(e.context)+'</p>'+
@@ -113,6 +118,7 @@ const reviewBroths=(()=>{
     trail.map(([[k,source,locator,sample],i])=>'<article><strong>'+esc(sample)+'</strong><p>'+esc(catalog.analytes[i].filter(c=>c[3]==='reported').map(c=>c[0]+' '+c[2]).join(' · '))+' ppm</p><div class="netActions">'+link(registry[source].download,locator)+'<button class="inlineButton" data-trail="'+i+'">All fields and flags ↗</button></div></article>').join('')+'</div></div></div>')
   for(const [id,[t]] of Object.entries(tracks))$('track').add(new Option(t,id))
   $('track').value=track;$('track').onchange=()=>walk($('track').value,0,restore)
+  if($('walkClefts'))$('walkClefts').onclick=()=>grimselView(track==='Zingg25'?'path':'ratio',({A:'core',B:'rim',C:'west'})[track]||'all',track==='Zingg25'?title.split(' ')[0]:'Z1',repeat)
   $('walkBack').onclick=restore||(()=>associations.inspectClaim())
   $('earlier').onclick=()=>go(step-1);$('later').onclick=()=>go(step+1)
   for(const b of document.querySelectorAll('[data-step]'))b.onclick=()=>go(Number(b.dataset.step))

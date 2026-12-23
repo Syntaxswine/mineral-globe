@@ -6,7 +6,7 @@ from pathlib import Path
 # Explicit locality matches. No automatic inference from country or nearby coordinates.
 scopes={
  'naica_geothermal':('Naica07','Cave of Crystals · primary growth bands','10111567 10181941'),
- 'grimsel_alpine_cleft':('Gerstenegg','Regional analogue · Gerstenegg fissure in Grimsel granodiorite',''),
+ 'grimsel_alpine_cleft':('Gerstenegg','Grimsel · Zinggenstock opening, Gerstenegg chemistry, Oberaar salinity',''),
  'reactivated_fluorite_vein':('PennineAlston','Regional analogue · Alston Block, multiple workings. Weardale-style scenario.',''),
  'deccan_zeolite':('min9060351','Regional analogue · Savda quarry complex, distinct from Nashik. Late apophyllite only.',''),
  'supergene_oxidation':('tsumeb','Same mine · second oxidation zone. Check the intended zone separately.','10304790')}
@@ -51,6 +51,9 @@ def build(catalog,registry,rows,write):
             for host in targets:
                 for evidence in candidates[host,field]:
                     v=studies[evidence[0]]
+                    if source=='Gerstenegg' and v['source'] in ('Zingg25','Oberaar25'):
+                        if v['source']=='Oberaar25' and field=='salinity':hits.append(evidence)
+                        continue
                     if v['source']==source and (source!='min9060351' or host=='apophyllite'):
                         hits.append(evidence)
                     elif evidence[3]!='crush leachate' and v['source']!=source:
@@ -62,6 +65,17 @@ def build(catalog,registry,rows,write):
             if is_control:
                 status='Control'
                 note='Model setting outside the chemical comparison.'
+            elif source=='Gerstenegg' and field in ('T_C','pressure_kbar'):
+                i=index['Zingg25','Tables 2, 5 · Z1']
+                obs,unit=('450 ± 15','°C') if field=='T_C' else ('440 ± 20','MPa')
+                assert obs in studies[i]['observation'] and float(obs.split()[0])==round(model*(100 if field=='pressure_kbar' else 1),8)
+                hits=[[i,obs,unit,'Formation estimate']]
+                status='Opening supported'
+                note='Gnos et al. Table 5 · Zinggenstock Z1. The initial setting matches the central formation estimate. 4.4 kbar equals 440 MPa. The 200 °C homogenization measurement is a different quantity.'
+            elif source=='Gerstenegg' and field=='salinity':
+                assert len(hits)==4 and converted==.2
+                status='Unit conflict'
+                note='Scenario text gives ~1–3 wt%. The activity calculation implies 0.2 wt%. The younger Oberaar cleft gives 2.89–9.21 wt% equivalent. Z1 reports mol%, which cannot be compared directly.'
             elif source=='Naica07' and field=='T_C':
                 assert len(hits)==31 and all(studies[h[0]]['classification']=='primary' for h in hits)
                 status='Consistent' if 47<=model<=61 else 'Outside range'
@@ -129,7 +143,7 @@ def build(catalog,registry,rows,write):
             meta=registry.get(src,{})
             loc=v.get('locator','Table DR4 p. 11' if src=='Naica07' else 'pp. 32–33, 67' if src=='Gerstenegg' else '')
             unit=example[2] if example else cells[0]['unit'] if cells else ''
-            audit.append([scenario,revision,' | '.join(targets),field,model,converted,units if converted!='' else '',status,scope,source,
+            audit.append([scenario,revision,' | '.join(targets),field,model,converted,units if converted!='' else '',status,scope,src if hits else source,
                 len(hits),len(cells),len(context),src,loc,v.get('vugg_id',''),v.get('sample',''),v.get('classification',''),v.get('method',''),printed,unit,
                 note,meta.get('url',''),' | '.join(f['sha256'] for f in meta.get('files',[])),ids])
             review.append(dict(field=field,ratios=ratios,denominator=denominator,model=model,status=status,note=note,converted=converted,hits=hits,

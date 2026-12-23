@@ -41,9 +41,12 @@ def swiss():
                     th=data.pop('Th')
                     ice=data.pop('Tm')
                     assert ice and bool(th)==(fia not in (['B3','C2','C3'] if n==153 else ['B2']))
+                    # The follow-up explicitly identifies only the A and B rows of its wide menu in Fig. 5B–C.
+                    kind=({'A':'pseudosecondary','B':'secondary'}.get(letter) if n==153 else None)
                     row=record('quartz','Gerstenegg',f'Appendix A p. {n-11} · PDF {n} · {menu} · {fia}',groups[letter]+' · '+fia,
                         'Tm ice '+ice+' °C · '+menu+' menu · '+', '.join(f'{k} {v}' for k,v in data.items() if v)+' ppm',
                         'LA-ICP-MS',level='assemblage average',th=th,
+                        kind=kind or 'unclassified',basis='Rauchenstein-Martinek et al. (2016) Fig. 5B–C and Table 4 · https://doi.org/10.1111/gfl.12194' if kind else '',
                         flag='Trail order only within each series. B labels recur across menus. Na used for standardization. Blanks unknown. Th excludes calculated thermometers.')
                     for key,raw in data.items():
                         reading(row,key,raw,'ppm','elemental analysis',qual='calibration' if key=='Na' else '')
@@ -184,3 +187,5 @@ def collect(write):
             for data in fields:
                 yield [*[row[k] for k in 'source record mineral sample classification method level'.split()],*data,row['flag'],s['url'],s['download'],s['files'][0]['sha256']]
     write('Vugg-anchor-chemistry.csv','study locator host sample classification method level field unit printed qualifier numeric_value type note citation input_url sha256'.split(),audit())
+    import grimsel
+    grimsel.collect()
