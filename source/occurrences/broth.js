@@ -28,10 +28,12 @@ const reviewBroths=(()=>{
   const priority=r=>({'Consistent':0,'Ratio outside':1,'Ratio inside':2,'Measured label':3,'Indirect':4,'Mine water':5,'Excluded':6,'Other sites':7,'Unknown':8,'Control':9}[r.status]??0)
   const list=[...all].sort((a,b)=>priority(a)-priority(b))
   const scoped=all.filter(r=>r.hits.length).length
+  const sal=salinityAudit.rows.find(v=>v.id===id)
   const route={deccan_zeolite:'Savda',grimsel_alpine_cleft:'A'}[id]
   display('Precursor broths','<div id="netView"><div id="brothView">'+
    '<div class="reviewTop"><select id="recipeChoice" aria-label="Vugg scenario"></select><select id="recipeFilter" aria-label="Filter findings"></select></div>'+
    '<div class="netActions"><strong>'+esc(current.scope)+'</strong><span>'+scoped+' of '+all.length+' fields with local or regional inclusion data</span></div>'+
+   '<div class="netActions"><button id="saltOpen" class="inlineButton">Salinity units · all 41 scenarios ↗</button><span>'+(!sal.explicit?'Inherited · ':'')+sal.baseline.ppt+'‰ → '+sal.baseline.wt+' wt% · '+esc(sal.finding)+'</span></div>'+
    (id==='grimsel_alpine_cleft'?'<button class="cleftOpen" id="grimselOpen">Compare the three clefts · chemistry, pressure and salinity →</button>':'')+
    '<details><summary>Model anchor · '+esc(id)+'</summary><p>'+esc(s.anchor)+'</p><small>Target hosts · '+esc(s.expects_species?.map(label).join(', ')||'None specified')+'</small></details>'+
    '<div class="recipeLayout"><section id="recipeList" aria-label="Initial fields"></section><section id="recipeDetail" aria-live="polite"></section></div>'+
@@ -86,6 +88,7 @@ const reviewBroths=(()=>{
   for(const [i,b] of Array.from(buttons.children).entries())b.onclick=()=>render(shown[i])
   render(shown.find(r=>r.field===field)||shown[0])
   for(const b of document.querySelectorAll('[data-mine-ref]'))b.onclick=()=>mineLayer.jump(b.dataset.mineRef)
+  $('saltOpen').onclick=()=>showSalinity(id,()=>open(id,field,filter))
   if($('grimselOpen'))$('grimselOpen').onclick=()=>grimselView(['T_C','pressure_kbar'].includes(field)?'path':field==='salinity'?'salt':'ratio','all','Z1',()=>open(id,field,filter))
   if(route)$('brothPath').onclick=()=>walk(route,0,()=>open(id,field,filter))
  }

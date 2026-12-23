@@ -1,6 +1,6 @@
 """Make the public globe from the verified local build. Exclude three bulk inventories."""
 from pathlib import Path
-import hashlib,json,gzip,subprocess,itertools
+import csv,hashlib,json,gzip,subprocess,itertools
 from collections import Counter
 read=lambda f:json.loads(gzip.decompress(Path(f).read_bytes()))
 out=Path('release')
@@ -8,6 +8,23 @@ out.mkdir(exist_ok=True)
 def store(f,data):
     (out/f).write_bytes(gzip.compress(json.dumps(data,separators=(',',':'),ensure_ascii=False).encode(),compresslevel=6,mtime=0))
 def sha(f):return hashlib.sha256(Path(f).read_bytes()).hexdigest()
+
+# Count the inherited default once, independently of the explicitly authored broth settings.
+def csv_rows(name):
+    with (Path('../..')/name).open(encoding='utf-8-sig',newline='') as f:
+        return list(csv.DictReader(f))
+authored={r['scenario']:r for r in csv_rows('Vugg-broth-audit.csv') if r['initial_field']=='salinity'}
+salt=csv_rows('Vugg-salinity-audit.csv')
+assert len(salt)==41 and len(authored)==40
+assert {s['scenario'] for s in salt}==set(authored)|{'pulse'}
+for s in salt:
+    if s['scenario']=='pulse':
+        assert s['input_type']=='inherited' and float(s['engine_per_mille'])==5
+        continue
+    a=authored[s['scenario']]
+    assert s['input_type']=='explicit' and a['revision']==s['revision']
+    assert float(a['model_value'])==float(s['engine_per_mille'])
+    assert float(a['activity_proxy_wt_pct'])==float(s['activity_proxy_wt_pct'])
 
 skip={'BC','ON','NODD'}
 m=read('mines.gz')
@@ -72,7 +89,7 @@ public=project()
 store('network.gz',public)
 subprocess.run(['node','build.cjs','--public'],check=True)
 manifest=dict(mine_records=len(m['rows']),positions=len(m['rows'])+len(m['extra']),non_US=sum(r[3] not in ('United States','') for r in m['rows']),excluded_inventories=sorted(skip),
-    audits={name:sha(Path('../..')/name) for name in ('Vugg-Grimsel-salinity.json','Vugg-Grimsel-elements.csv','Vugg-Grimsel-path.csv','Vugg-Grimsel-ratios.csv','Vugg-Machow.csv','Vugg-broth-ratios.csv','Vugg-anchor-chemistry.csv','Vugg-Naica-water.csv','Vugg-Pennines.csv','Vugg-broth-audit.csv','Vugg-Australia.csv','Vugg-copper-audit.csv','Vugg-Corrida.csv','Vugg-noble-gases.csv','Vugg-90-search.csv','Vugg-screen-inputs.csv','Vugg-screen-hits.csv','Vugg-Ireland.csv','Vugg-fluid-audit.csv','Vugg-vent-review.csv','Vugg-vent-held.csv','Vugg-water-check.csv','Vugg-regional-check.csv','Vugg-Victoria.csv','Vugg-growth-chemistry.csv','Vugg-paragenesis.csv','Vugg-facilities.csv','Vugg-regional-sources.csv','Vugg-sources.csv','Vugg-study-localities.csv')},
+    audits={name:sha(Path('../..')/name) for name in ('Vugg-salinity-replays.json','Vugg-salinity-followup.json','Vugg-salinity-audit.csv','Vugg-salinity-events.csv','Vugg-Grimsel-salinity.json','Vugg-Grimsel-elements.csv','Vugg-Grimsel-path.csv','Vugg-Grimsel-ratios.csv','Vugg-Machow.csv','Vugg-broth-ratios.csv','Vugg-anchor-chemistry.csv','Vugg-Naica-water.csv','Vugg-Pennines.csv','Vugg-broth-audit.csv','Vugg-Australia.csv','Vugg-copper-audit.csv','Vugg-Corrida.csv','Vugg-noble-gases.csv','Vugg-90-search.csv','Vugg-screen-inputs.csv','Vugg-screen-hits.csv','Vugg-Ireland.csv','Vugg-fluid-audit.csv','Vugg-vent-review.csv','Vugg-vent-held.csv','Vugg-water-check.csv','Vugg-regional-check.csv','Vugg-Victoria.csv','Vugg-growth-chemistry.csv','Vugg-paragenesis.csv','Vugg-facilities.csv','Vugg-regional-sources.csv','Vugg-sources.csv','Vugg-study-localities.csv')},
     network=public['stats'],archive_sha256=sha('../../index.html'),
     payload_sha256={k:sha((out if k in ('network.gz','mines.gz') else Path('.'))/k)for k in ['mines.gz','network.gz','catalog.gz','supplement.gz']})
 Path('../../provenance.json').write_text(json.dumps(manifest,indent=2)+'\n',encoding='utf8')

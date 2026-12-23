@@ -8,6 +8,10 @@
     "ON"
   ],
   "audits": {
+    "Vugg-salinity-replays.json": "f362383b475ae5633dbe8756c0d3e82cbd149f1bb2e1d7b5dd1182d52d28fff5",
+    "Vugg-salinity-followup.json": "348588d7561efa5c318055c0adac2be9fac99df7c729297ae394a0b70c5c1030",
+    "Vugg-salinity-audit.csv": "22327f7a22a9c9c80cecdcd848702763ba704d6e870701c2d4fe262d0b53592f",
+    "Vugg-salinity-events.csv": "1672ab5fceb3ac9456d619ec5c9ea1e46d618fe2c669b3c7f3cbf80503146e7f",
     "Vugg-Grimsel-salinity.json": "8b543c9058fad401de232682bb52f04a61bb43388a9c4e9bbc13be3cc89f17a0",
     "Vugg-Grimsel-elements.csv": "c35dbd1336c361046b63a481702949f3e9a590a1331d0fcdea87793b7fa7a6b0",
     "Vugg-Grimsel-path.csv": "8a9be231953cb50e36afe57588897711dcf872eaf9ae131245f46aef1c4b46fc",
@@ -103,7 +107,7 @@
       "staged": 245
     }
   },
-  "archive_sha256": "11dd83f92fa78cd0a7d02b58f29f1cbe8e3a45962dbb41ba794a90d7bb31e50e",
+  "archive_sha256": "41b9b94aeae968aaeb2ff219daa9f7d024931d589e2ab4207e116e8b756a1a72",
   "payload_sha256": {
     "mines.gz": "f695383e35d24a2077b2682a56c9718c577027b54772e9ee5edfcd29da4f3c19",
     "network.gz": "5c43a9b389ecb0095eb4f3f957bb38c37f15ea9c4d660340767e5a7896c84787",

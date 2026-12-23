@@ -1,0 +1,657 @@
+{
+  "revision": "da1d0b9e0f2845a2d16e503883e3e7144be84174",
+  "game_sha256": "99e9e73d743205370f5e5d4c85ba83e7547fb1b0ee85f814fca2f1491d5f3001",
+  "scenarios_sha256": "4b7bc4d31446196af9c1e454c21b54d5db713f558b7a382db4a6fcb3c5c18b59",
+  "rows": [
+    {
+      "id": "naica_geothermal",
+      "seed": 7,
+      "steps": 320,
+      "specHash": "0ff333ba9a9c7f3fe0ed61033960a6f9c13246a103a921f3c512db57fc9c0d11",
+      "explicit": true,
+      "temperature": 56,
+      "baseline": {
+        "ppt": 4,
+        "wt": 0.4,
+        "aw": 0.9976,
+        "status": "temperature-extrapolation",
+        "changes": [],
+        "activityCalls": 237838,
+        "initiativeCalls": 2142,
+        "counts": {
+          "selenite": 1,
+          "celestine": 6
+        }
+      },
+      "controlRepeat": true,
+      "test": {
+        "ppt": 40,
+        "wt": 4,
+        "aw": 0.977,
+        "status": "temperature-extrapolation",
+        "changes": [],
+        "activityCalls": 237838,
+        "initiativeCalls": 2142,
+        "counts": {
+          "selenite": 1,
+          "celestine": 6
+        }
+      },
+      "calls": {
+        "step": 1,
+        "index": 0,
+        "before": [
+          "selenite",
+          1.32930639309,
+          21.2687994192,
+          21.2687994192
+        ],
+        "after": [
+          "selenite",
+          1.2749740336,
+          21.0889435165,
+          20.0889435165
+        ]
+      },
+      "crystals": {
+        "step": 1,
+        "index": 0,
+        "before": [
+          "selenite",
+          1,
+          1,
+          6.98481435565
+        ],
+        "after": [
+          "selenite",
+          1,
+          1,
+          5.83238776297
+        ]
+      },
+      "finalGrowthChanged": true,
+      "countsChanged": []
+    },
+    {
+      "id": "sicily_solfifera",
+      "seed": 7,
+      "steps": 200,
+      "specHash": "36e83454447df981bc0c7f3d64f8582f698d2fdec466cf7249e45a52b0c30c15",
+      "explicit": true,
+      "temperature": 30,
+      "baseline": {
+        "ppt": 5,
+        "wt": 0.5,
+        "aw": 0.997,
+        "status": "calibrated-proxy",
+        "changes": [],
+        "activityCalls": 764,
+        "initiativeCalls": 2143,
+        "counts": {
+          "native_sulfur": 4,
+          "celestine": 6,
+          "selenite": 1,
+          "calcite": 1,
+          "strontianite": 4
+        }
+      },
+      "controlRepeat": true,
+      "test": {
+        "ppt": 50,
+        "wt": 5,
+        "aw": 0.97,
+        "status": "calibrated-proxy",
+        "changes": [],
+        "activityCalls": 764,
+        "initiativeCalls": 2143,
+        "counts": {
+          "native_sulfur": 4,
+          "celestine": 6,
+          "selenite": 1,
+          "calcite": 1,
+          "strontianite": 4
+        }
+      },
+      "calls": {
+        "step": 15,
+        "index": 5,
+        "before": [
+          "selenite",
+          1.3867246403,
+          21.4511079482,
+          23.4511079482
+        ],
+        "after": [
+          "selenite",
+          1.31263319956,
+          21.2143941978,
+          23.2143941978
+        ]
+      },
+      "crystals": {
+        "step": 15,
+        "index": 5,
+        "before": [
+          "selenite",
+          15,
+          1,
+          11.0916040327
+        ],
+        "after": [
+          "selenite",
+          15,
+          1,
+          8.96659611413
+        ]
+      },
+      "finalGrowthChanged": true,
+      "countsChanged": []
+    },
+    {
+      "id": "supergene_oxidation",
+      "seed": 7,
+      "steps": 200,
+      "specHash": "eda03a3a03d88f55d885df5b3d23dc4fbd1459d3f12ea2da142c0c6c776f6e71",
+      "explicit": true,
+      "temperature": 35,
+      "baseline": {
+        "ppt": 2,
+        "wt": 0.2,
+        "aw": 0.9988,
+        "status": "calibrated-proxy",
+        "changes": [],
+        "activityCalls": 1712,
+        "initiativeCalls": 8790,
+        "counts": {
+          "adamite": 1,
+          "mimetite": 1,
+          "duftite": 2,
+          "malachite": 1,
+          "cerussite": 4,
+          "goethite": 2,
+          "wulfenite": 1,
+          "stolzite": 6,
+          "anglesite": 4,
+          "aurichalcite": 5,
+          "scorodite": 8,
+          "ferrimolybdite": 6,
+          "conichalcite": 4,
+          "brochantite": 5,
+          "smithsonite": 1,
+          "azurite": 4,
+          "powellite": 4,
+          "lepidocrocite": 1,
+          "cuprite": 1,
+          "selenite": 1,
+          "caledonite": 2,
+          "olivenite": 4,
+          "raspite": 1,
+          "erythrite": 1,
+          "annabergite": 2,
+          "pyromorphite": 6,
+          "plumbogummite": 4,
+          "vanadinite": 6,
+          "descloizite": 6,
+          "jarosite": 6
+        }
+      },
+      "controlRepeat": true,
+      "test": {
+        "ppt": 20,
+        "wt": 2,
+        "aw": 0.989,
+        "status": "calibrated-proxy",
+        "changes": [],
+        "activityCalls": 1712,
+        "initiativeCalls": 8790,
+        "counts": {
+          "adamite": 1,
+          "mimetite": 1,
+          "duftite": 2,
+          "malachite": 1,
+          "cerussite": 4,
+          "goethite": 2,
+          "wulfenite": 1,
+          "stolzite": 6,
+          "anglesite": 4,
+          "aurichalcite": 5,
+          "scorodite": 8,
+          "ferrimolybdite": 6,
+          "conichalcite": 4,
+          "brochantite": 5,
+          "smithsonite": 1,
+          "azurite": 4,
+          "powellite": 4,
+          "lepidocrocite": 1,
+          "cuprite": 1,
+          "selenite": 1,
+          "caledonite": 2,
+          "olivenite": 4,
+          "raspite": 1,
+          "erythrite": 1,
+          "annabergite": 2,
+          "pyromorphite": 6,
+          "plumbogummite": 4,
+          "vanadinite": 6,
+          "descloizite": 6,
+          "jarosite": 6
+        }
+      },
+      "calls": {
+        "step": 70,
+        "index": 43,
+        "before": [
+          "selenite",
+          1.23261537878,
+          20.943367242,
+          20.943367242
+        ],
+        "after": [
+          "selenite",
+          1.20854575641,
+          20.8584184159,
+          20.8584184159
+        ]
+      },
+      "crystals": {
+        "step": 70,
+        "index": 53,
+        "before": [
+          "selenite",
+          70,
+          1,
+          8.09204401368
+        ],
+        "after": [
+          "selenite",
+          70,
+          1,
+          7.25472859379
+        ]
+      },
+      "state": {
+        "step": 160,
+        "index": 2,
+        "before": 0.101633892656,
+        "after": 0.101633892657
+      },
+      "finalGrowthChanged": true,
+      "countsChanged": []
+    },
+    {
+      "id": "grimsel_alpine_cleft",
+      "seed": 7,
+      "steps": 200,
+      "specHash": "9ba40441e66fc95ddf730c21719a0d63dadad929b6807d3002a1f4ff63664359",
+      "explicit": true,
+      "temperature": 450,
+      "baseline": {
+        "ppt": 2,
+        "wt": 0.2,
+        "aw": 0.9988,
+        "status": "temperature-extrapolation",
+        "changes": [],
+        "activityCalls": 0,
+        "initiativeCalls": 2946,
+        "counts": {
+          "feldspar": 2,
+          "albite": 2,
+          "titanite": 3,
+          "apatite": 6,
+          "quartz": 4,
+          "epidote": 5,
+          "hematite": 2,
+          "apophyllite": 2,
+          "fluorite": 1,
+          "calcite": 1
+        }
+      },
+      "controlRepeat": true,
+      "test": {
+        "ppt": 20,
+        "wt": 2,
+        "aw": 0.989,
+        "status": "temperature-extrapolation",
+        "changes": [],
+        "activityCalls": 0,
+        "initiativeCalls": 2946,
+        "counts": {
+          "feldspar": 2,
+          "albite": 2,
+          "titanite": 3,
+          "apatite": 6,
+          "quartz": 4,
+          "epidote": 5,
+          "hematite": 2,
+          "apophyllite": 2,
+          "fluorite": 1,
+          "calcite": 1
+        }
+      },
+      "finalGrowthChanged": false,
+      "countsChanged": []
+    },
+    {
+      "id": "naica_geothermal",
+      "seed": 289,
+      "steps": 320,
+      "specHash": "0ff333ba9a9c7f3fe0ed61033960a6f9c13246a103a921f3c512db57fc9c0d11",
+      "explicit": true,
+      "temperature": 56,
+      "baseline": {
+        "ppt": 4,
+        "wt": 0.4,
+        "aw": 0.9976,
+        "status": "temperature-extrapolation",
+        "changes": [],
+        "activityCalls": 237838,
+        "initiativeCalls": 2086,
+        "counts": {
+          "selenite": 1,
+          "celestine": 6
+        }
+      },
+      "controlRepeat": true,
+      "test": {
+        "ppt": 40,
+        "wt": 4,
+        "aw": 0.977,
+        "status": "temperature-extrapolation",
+        "changes": [],
+        "activityCalls": 237838,
+        "initiativeCalls": 2086,
+        "counts": {
+          "selenite": 1,
+          "celestine": 6
+        }
+      },
+      "calls": {
+        "step": 1,
+        "index": 0,
+        "before": [
+          "selenite",
+          1.32930639309,
+          21.2687994192,
+          21.2687994192
+        ],
+        "after": [
+          "selenite",
+          1.2749740336,
+          21.0889435165,
+          20.0889435165
+        ]
+      },
+      "crystals": {
+        "step": 1,
+        "index": 0,
+        "before": [
+          "selenite",
+          1,
+          1,
+          7.00415046557
+        ],
+        "after": [
+          "selenite",
+          1,
+          1,
+          5.84853360238
+        ]
+      },
+      "finalGrowthChanged": true,
+      "countsChanged": []
+    },
+    {
+      "id": "sicily_solfifera",
+      "seed": 289,
+      "steps": 200,
+      "specHash": "36e83454447df981bc0c7f3d64f8582f698d2fdec466cf7249e45a52b0c30c15",
+      "explicit": true,
+      "temperature": 30,
+      "baseline": {
+        "ppt": 5,
+        "wt": 0.5,
+        "aw": 0.997,
+        "status": "calibrated-proxy",
+        "changes": [],
+        "activityCalls": 764,
+        "initiativeCalls": 2115,
+        "counts": {
+          "native_sulfur": 4,
+          "celestine": 6,
+          "selenite": 1,
+          "calcite": 1,
+          "strontianite": 4
+        }
+      },
+      "controlRepeat": true,
+      "test": {
+        "ppt": 50,
+        "wt": 5,
+        "aw": 0.97,
+        "status": "calibrated-proxy",
+        "changes": [],
+        "activityCalls": 764,
+        "initiativeCalls": 2115,
+        "counts": {
+          "native_sulfur": 4,
+          "celestine": 6,
+          "selenite": 1,
+          "calcite": 1,
+          "strontianite": 4
+        }
+      },
+      "calls": {
+        "step": 15,
+        "index": 6,
+        "before": [
+          "selenite",
+          1.3867246403,
+          21.4511079482,
+          23.4511079482
+        ],
+        "after": [
+          "selenite",
+          1.31263319956,
+          21.2143941978,
+          23.2143941978
+        ]
+      },
+      "crystals": {
+        "step": 15,
+        "index": 6,
+        "before": [
+          "selenite",
+          15,
+          1,
+          14.9582573694
+        ],
+        "after": [
+          "selenite",
+          15,
+          1,
+          12.0924486672
+        ]
+      },
+      "finalGrowthChanged": true,
+      "countsChanged": []
+    },
+    {
+      "id": "supergene_oxidation",
+      "seed": 289,
+      "steps": 200,
+      "specHash": "eda03a3a03d88f55d885df5b3d23dc4fbd1459d3f12ea2da142c0c6c776f6e71",
+      "explicit": true,
+      "temperature": 35,
+      "baseline": {
+        "ppt": 2,
+        "wt": 0.2,
+        "aw": 0.9988,
+        "status": "calibrated-proxy",
+        "changes": [],
+        "activityCalls": 1714,
+        "initiativeCalls": 8925,
+        "counts": {
+          "adamite": 2,
+          "mimetite": 2,
+          "duftite": 2,
+          "malachite": 1,
+          "cerussite": 4,
+          "goethite": 1,
+          "wulfenite": 1,
+          "anglesite": 4,
+          "conichalcite": 4,
+          "ferrimolybdite": 6,
+          "stolzite": 5,
+          "scorodite": 7,
+          "brochantite": 5,
+          "powellite": 4,
+          "smithsonite": 1,
+          "azurite": 4,
+          "aurichalcite": 4,
+          "lepidocrocite": 1,
+          "cuprite": 1,
+          "selenite": 2,
+          "caledonite": 2,
+          "olivenite": 4,
+          "erythrite": 1,
+          "annabergite": 1,
+          "raspite": 1,
+          "pyromorphite": 6,
+          "plumbogummite": 3,
+          "vanadinite": 6,
+          "descloizite": 4,
+          "jarosite": 7
+        }
+      },
+      "controlRepeat": true,
+      "test": {
+        "ppt": 20,
+        "wt": 2,
+        "aw": 0.989,
+        "status": "calibrated-proxy",
+        "changes": [],
+        "activityCalls": 1714,
+        "initiativeCalls": 8925,
+        "counts": {
+          "adamite": 2,
+          "mimetite": 2,
+          "duftite": 2,
+          "malachite": 1,
+          "cerussite": 4,
+          "goethite": 1,
+          "wulfenite": 1,
+          "anglesite": 4,
+          "conichalcite": 4,
+          "ferrimolybdite": 6,
+          "stolzite": 5,
+          "scorodite": 7,
+          "brochantite": 5,
+          "powellite": 4,
+          "smithsonite": 1,
+          "azurite": 4,
+          "aurichalcite": 4,
+          "lepidocrocite": 1,
+          "cuprite": 1,
+          "selenite": 2,
+          "caledonite": 2,
+          "olivenite": 4,
+          "erythrite": 1,
+          "annabergite": 1,
+          "raspite": 1,
+          "pyromorphite": 6,
+          "plumbogummite": 3,
+          "vanadinite": 6,
+          "descloizite": 4,
+          "jarosite": 7
+        }
+      },
+      "calls": {
+        "step": 70,
+        "index": 44,
+        "before": [
+          "selenite",
+          1.23272318163,
+          20.943743997,
+          20.943743997
+        ],
+        "after": [
+          "selenite",
+          1.20865145417,
+          20.8587951105,
+          20.8587951105
+        ]
+      },
+      "crystals": {
+        "step": 70,
+        "index": 53,
+        "before": [
+          "selenite",
+          70,
+          1,
+          6.97667039716
+        ],
+        "after": [
+          "selenite",
+          70,
+          1,
+          6.25503833973
+        ]
+      },
+      "finalGrowthChanged": true,
+      "countsChanged": []
+    },
+    {
+      "id": "grimsel_alpine_cleft",
+      "seed": 289,
+      "steps": 200,
+      "specHash": "9ba40441e66fc95ddf730c21719a0d63dadad929b6807d3002a1f4ff63664359",
+      "explicit": true,
+      "temperature": 450,
+      "baseline": {
+        "ppt": 2,
+        "wt": 0.2,
+        "aw": 0.9988,
+        "status": "temperature-extrapolation",
+        "changes": [],
+        "activityCalls": 0,
+        "initiativeCalls": 3006,
+        "counts": {
+          "feldspar": 2,
+          "albite": 2,
+          "titanite": 4,
+          "apatite": 6,
+          "quartz": 4,
+          "epidote": 10,
+          "hematite": 1,
+          "apophyllite": 2,
+          "fluorite": 1,
+          "calcite": 1
+        }
+      },
+      "controlRepeat": true,
+      "test": {
+        "ppt": 20,
+        "wt": 2,
+        "aw": 0.989,
+        "status": "temperature-extrapolation",
+        "changes": [],
+        "activityCalls": 0,
+        "initiativeCalls": 3006,
+        "counts": {
+          "feldspar": 2,
+          "albite": 2,
+          "titanite": 4,
+          "apatite": 6,
+          "quartz": 4,
+          "epidote": 10,
+          "hematite": 1,
+          "apophyllite": 2,
+          "fluorite": 1,
+          "calcite": 1
+        }
+      },
+      "finalGrowthChanged": false,
+      "countsChanged": []
+    }
+  ]
+}

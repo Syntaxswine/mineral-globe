@@ -4,9 +4,13 @@
 
 Spin the globe by dragging. Zoom with the wheel or two fingers. Gold dots show occurrence reports, squares show mines and quarries, diamonds show fluid analogues, and triangles mark filtered associations. A mineral occurrence alone does not establish extraction.
 
+[Rock Bot’s roadmap](ROADMAP.md) describes a future atlas of geological arguments, with a hypothesis workbench and linked geological, evidence and model timelines.
+
 ## Check a precursor broth
 
 Open **Check precursor broths** and pick a scenario. Every initial field has a finding. Select a field, then a reading to open the source, method and sample. The [audit](Vugg-broth-audit.csv) covers 858 settings in 41 scenarios. Five scenarios have a reviewed local or regional study. No complete recipe is verified.
+
+**[Compare salinity in all 41 scenarios](https://syntaxswine.github.io/mineral-globe/#salinity).** Each row shows the effective ‰, the water-activity proxy in wt% NaCl equivalent, the source wording and a controlled replay. Ten settings have corresponding wt% labels, including a scaled setting, a historical label and an analogue. With seed 42, changing the initial number tenfold changed selenite growth in Naica, Sicily and Tsumeb. **Tsumeb alone has both a wt% label and a growth difference.** Final counts by mineral matched in all 38 paired trials. Seeds 7 and 289 reproduced the three growth differences and Grimsel’s unchanged result. Three concentrated brines exceeded the chosen trial limit. No recipes changed. Read the [methods and limits](Vugg-methods.md#salinity-across-41-scenarios) before interpreting the results.
 
 - **Naica, Mexico** has two conditional matches. The initial 56 °C falls within the authors’ 54 ± 7 °C growth estimate. The [water-activity calculation](https://github.com/Syntaxswine/Vugg-Simulator/blob/da1d0b9e0f2845a2d16e503883e3e7144be84174/js/20a-chemistry-activity.ts#L231-L262) converts 4 ‰ to 0.4 wt%, within the reported freezing range. [Five mine waters](Vugg-Naica-water.csv) provide context only.
 - **[Grimsel, Switzerland](https://syntaxswine.github.io/mineral-globe/#grimsel)** opens at 450 °C and 440 MPa, matching the Zinggenstock Z1 estimate. None of the nine other populations overlaps the model path in both dimensions. At Gerstenegg all four element ratios disagree in both core and rim. Oberaar supplies six more comparisons from a younger fissure. The [salinity test](https://syntaxswine.github.io/mineral-globe/#grimsel-salinity) recovers 1, 2 and 3 wt% when entered as 10, 20 and 30 ‰. Grimsel stores 2 ‰, which recovers 0.2 wt%. A salinity-only change to 20 ‰ left the 200-step quartz trajectory and all 3,021 initiative calls unchanged at seed 42.
@@ -55,6 +59,7 @@ The [build manifest](provenance.json) contains the public counts and checksums. 
 
 | File | How to use it |
 | --- | --- |
+| [All scenarios](Vugg-salinity-audit.csv), [event ledger](Vugg-salinity-events.csv), [replays](Vugg-salinity-replays.json) and [additional seeds](Vugg-salinity-followup.json) | Trace each salinity convention, first growth difference and event to the pinned code. |
 | [Salinity test](source/occurrences/salinity.cjs), [inputs and results](Vugg-Grimsel-salinity.json) and [methods](Vugg-methods.md#grimsel-salinity-round-trip) | Check how concentrations, water activity, saturation and growth initiative respond to the unit convention. The two simulated runs are separate from the Swiss measurements. |
 | [Grimsel path](Vugg-Grimsel-path.csv), [elements](Vugg-Grimsel-elements.csv) and [ratios](Vugg-Grimsel-ratios.csv) | Inspect ten thermal populations, 64 mean and standard deviation pairs, 41 paired mass ratios and 11 held comparisons. The 2016 repeat is counted once with the thesis. |
 | [Machów, Poland](Vugg-Machow.csv) | Compare 80 rows with the source images. Select **Strontianite** on the globe to inspect the 20 held measurements. The remaining 60 give celestine its first numerical analyte results here. |
@@ -93,9 +98,12 @@ To repeat the salinity experiment, use the same Node, Git, Playwright and Chromi
 
 ```sh
 node salinity.cjs /path/to/Vugg-Simulator
+node scenario-salinity.cjs /path/to/Vugg-Simulator
+node scenario-salinity.cjs /path/to/Vugg-Simulator --confirm
+node salinity-review.cjs /path/to/Vugg-Simulator
 ```
 
-The default run compares the simulation to the saved results. The optional `--write` flag regenerates the JSON after the assertions pass.
+These commands compare the controlled solutions, 41 scenarios, targeted repeat seeds and two CSVs with the saved results. Allow several minutes for the replays. The final command checks the pinned revision, source lines and event rules without rerunning the game. Use `--write` on each command in order only to deliberately regenerate its output.
 
 ## Attribution and scope
 

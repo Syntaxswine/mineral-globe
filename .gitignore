@@ -5,6 +5,14 @@
 !/.gitattributes
 !/.nojekyll
 !/README.md
+!/ROADMAP.md
+!/Vugg-salinity-audit.csv
+!/Vugg-salinity-events.csv
+!/Vugg-salinity-replays.json
+!/Vugg-salinity-followup.json
+!/source/occurrences/scenario-salinity.cjs
+!/source/occurrences/salinity-review.cjs
+!/source/occurrences/salinity.js
 !/index.html
 !/provenance.json
 !/Vugg-paragenesis.csv

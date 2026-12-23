@@ -13,7 +13,7 @@ const read = name => execFileSync('git', ['-C', process.argv[2], 'show', revisio
 const digest = data => createHash('sha256').update(data).digest('hex')
 const html = read('index.html')
 const recipe = read('data/scenarios.json5')
-async function run() {
+async function run(task=page=>page.evaluate(probe)) {
  const dir=fs.mkdtempSync(path.join(tmpdir(),'grimsel-audit-'))
  const file=path.join(dir,'index.html')
  let browser
@@ -29,7 +29,7 @@ async function run() {
     Number.isFinite(sulfateSaturationIndex('selenite',{Ca:1000,S:1000},25)),null,{timeout:15000})
   const embedded=await page.evaluate(async()=> (await (await fetch('./data/scenarios.json5')).text()))
   assert.equal(digest(embedded),digest(recipe),'bundled scenario asset differs from Git')
-  const results=await page.evaluate(probe)
+  const results=await task(page)
   assert.deepEqual(errors,[])
   return results
  } finally {
@@ -144,7 +144,8 @@ function verify({initial,rows,baseline,authored,comparison}){
   controls:'Separate 25 C, 0.001 kbar probes. Gypsum with Ca and sulfate-S each 1000 mg/kg. Halite with Na and Cl each 20000 mg/kg. pH 7.',
   initial,baseline,rows,run}
 }
-run().then(data=>{
+module.exports={run,revision,html,recipe,digest,read}
+if(require.main===module)run().then(data=>{
  const report=verify(data)
  const file=path.resolve(__dirname,'../../Vugg-Grimsel-salinity.json')
  const output=JSON.stringify(report,(k,v)=>typeof v==='number'?Number(v.toPrecision(11)):v,2)+'\n'
