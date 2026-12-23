@@ -1,0 +1,3052 @@
+{
+  "revision": "da1d0b9e0f2845a2d16e503883e3e7144be84174",
+  "game_sha256": "99e9e73d743205370f5e5d4c85ba83e7547fb1b0ee85f814fca2f1491d5f3001",
+  "scenarios_sha256": "4b7bc4d31446196af9c1e454c21b54d5db713f558b7a382db4a6fcb3c5c18b59",
+  "scenario": "supergene_oxidation",
+  "end_step": 70,
+  "units": "Salinity in mass per mille. Ca and sulfate-S in model ppm, sulfur by mass of S. Thickness in micrometres.",
+  "history": "SHA-256 of ordered step-end T, P, ionic strength, initiative tuples and crystal tuples at 12 significant digits. Prefix through 69 and full through 70.",
+  "links": {
+    "note": "https://github.com/Syntaxswine/Vugg-Simulator/blob/da1d0b9e0f2845a2d16e503883e3e7144be84174/data/locality_chemistry.json#L934",
+    "input": "https://github.com/Syntaxswine/Vugg-Simulator/blob/da1d0b9e0f2845a2d16e503883e3e7144be84174/data/scenarios.json5#L1878-L1892",
+    "event": "https://github.com/Syntaxswine/Vugg-Simulator/blob/da1d0b9e0f2845a2d16e503883e3e7144be84174/data/scenarios.json5#L1929",
+    "handler": "https://github.com/Syntaxswine/Vugg-Simulator/blob/da1d0b9e0f2845a2d16e503883e3e7144be84174/js/70i-supergene.ts#L94-L143",
+    "loading": "https://github.com/Syntaxswine/Vugg-Simulator/blob/da1d0b9e0f2845a2d16e503883e3e7144be84174/js/70-events.ts#L910-L953",
+    "assignment": "https://github.com/Syntaxswine/Vugg-Simulator/blob/da1d0b9e0f2845a2d16e503883e3e7144be84174/js/20-chemistry-fluid.ts#L123",
+    "water": "https://github.com/Syntaxswine/Vugg-Simulator/blob/da1d0b9e0f2845a2d16e503883e3e7144be84174/js/20a-chemistry-activity.ts#L231-L268",
+    "ions": "https://github.com/Syntaxswine/Vugg-Simulator/blob/da1d0b9e0f2845a2d16e503883e3e7144be84174/js/20a-chemistry-activity.ts#L144-L201",
+    "reservoirs": "https://github.com/Syntaxswine/Vugg-Simulator/blob/da1d0b9e0f2845a2d16e503883e3e7144be84174/js/20c-chemistry-redox.ts#L535-L539",
+    "mass": "https://github.com/Syntaxswine/Vugg-Simulator/blob/da1d0b9e0f2845a2d16e503883e3e7144be84174/js/20a-chemistry-activity.ts#L109-L112",
+    "saturation": "https://github.com/Syntaxswine/Vugg-Simulator/blob/da1d0b9e0f2845a2d16e503883e3e7144be84174/js/40b-supersat-sulfate-Ksp.ts#L54-L91",
+    "gate": "https://github.com/Syntaxswine/Vugg-Simulator/blob/da1d0b9e0f2845a2d16e503883e3e7144be84174/js/40b-supersat-sulfate-Ksp.ts#L148-L171",
+    "phase": "https://github.com/Syntaxswine/Vugg-Simulator/blob/da1d0b9e0f2845a2d16e503883e3e7144be84174/js/24-pressure-science.ts#L264-L292",
+    "sigma": "https://github.com/Syntaxswine/Vugg-Simulator/blob/da1d0b9e0f2845a2d16e503883e3e7144be84174/js/40-supersat-sulfate.ts#L454-L458",
+    "birth": "https://github.com/Syntaxswine/Vugg-Simulator/blob/da1d0b9e0f2845a2d16e503883e3e7144be84174/js/90-nucleation-sulfate.ts#L184-L201",
+    "local": "https://github.com/Syntaxswine/Vugg-Simulator/blob/da1d0b9e0f2845a2d16e503883e3e7144be84174/js/85b-simulator-nucleate.ts#L1520-L1545",
+    "growth": "https://github.com/Syntaxswine/Vugg-Simulator/blob/da1d0b9e0f2845a2d16e503883e3e7144be84174/js/60-engines-sulfate.ts#L489-L509",
+    "initiative": "https://github.com/Syntaxswine/Vugg-Simulator/blob/da1d0b9e0f2845a2d16e503883e3e7144be84174/js/43-initiative.ts#L220-L241",
+    "allocation": "https://github.com/Syntaxswine/Vugg-Simulator/blob/da1d0b9e0f2845a2d16e503883e3e7144be84174/js/85b-simulator-nucleate.ts#L1762-L1831",
+    "scale": "https://github.com/Syntaxswine/Vugg-Simulator/blob/da1d0b9e0f2845a2d16e503883e3e7144be84174/js/85b-simulator-nucleate.ts#L1378-L1395",
+    "demand": "https://github.com/Syntaxswine/Vugg-Simulator/blob/da1d0b9e0f2845a2d16e503883e3e7144be84174/js/19-mineral-stoichiometry.ts#L682-L690",
+    "formula": "https://github.com/Syntaxswine/Vugg-Simulator/blob/da1d0b9e0f2845a2d16e503883e3e7144be84174/js/19-mineral-stoichiometry.ts#L223",
+    "pool": "https://github.com/Syntaxswine/Vugg-Simulator/blob/da1d0b9e0f2845a2d16e503883e3e7144be84174/js/19-mineral-stoichiometry.ts#L771-L775",
+    "budget": "https://github.com/Syntaxswine/Vugg-Simulator/blob/da1d0b9e0f2845a2d16e503883e3e7144be84174/js/19-mineral-stoichiometry.ts#L1065-L1153",
+    "commit": "https://github.com/Syntaxswine/Vugg-Simulator/blob/da1d0b9e0f2845a2d16e503883e3e7144be84174/js/85-simulator.ts#L1005-L1022"
+  },
+  "file_sha256": {
+    "data/locality_chemistry.json": "0a787cbc84ef008ff93d56ed6cf3fba211fd81bb8efffa7e35fa4f08120fd3cc",
+    "data/scenarios.json5": "4b7bc4d31446196af9c1e454c21b54d5db713f558b7a382db4a6fcb3c5c18b59",
+    "js/70i-supergene.ts": "12a6af555c3930136d3f83736ec5ea67a0a5fa644e9ed2d9f0fd4f6899f6735f",
+    "js/70-events.ts": "71ad0f8307cdd5538f51a176c4ef61dfb75dfc04b4b32627db2d896219fc18a5",
+    "js/20-chemistry-fluid.ts": "ef9c8ec76c98a9d7322273e4573de5b1408cfa44339b2a50adcf5f11e2a69da6",
+    "js/20a-chemistry-activity.ts": "86ba4008b3c1ffd289d5db5c39dbea0b5cd22000e6f8a7805b4a353be7b24a96",
+    "js/20c-chemistry-redox.ts": "3800c4b52e12a035f5fe7ceefc03585619ec5c6f2d35312f0529a0d037f302cc",
+    "js/40b-supersat-sulfate-Ksp.ts": "463cf292a61d9259c076d8b91abbdaf263154a32a410864772eecb06e8b53248",
+    "js/24-pressure-science.ts": "d3847e9d61d0d7531530dfcf0713ba387553ec3694e70d57cd8e41b5ce8c1bb7",
+    "js/40-supersat-sulfate.ts": "95ba3b16ce41b4da4ce4c8b3a68ca7a1acecbd3d4bfc438e409f2bc258746548",
+    "js/90-nucleation-sulfate.ts": "7970b8b475aa994cb0916b15b867f00e24ad7a45b98b4ee224c33cdcc346ac74",
+    "js/85b-simulator-nucleate.ts": "d6da98ff8e6d36a23291bd53a1a992f8ef0e69863407eccdeccb1f41de5db3ba",
+    "js/60-engines-sulfate.ts": "fc0cf1332232929a3bfe5c5e61c1663d3371af6c14d4f9a763aed70dc49867b9",
+    "js/43-initiative.ts": "0c37aec12fe42018d40ddce6ba10f3d63e00efaf51d95b214467e45d8f6a3c97",
+    "js/19-mineral-stoichiometry.ts": "2d3e5414d486dc9759005cfb439f8eaebe865b65b0dd9bf21a8e149c74ca4c64",
+    "js/85-simulator.ts": "1e6cb6f7a930097541ad35cd3a7e700bb6740bf8404261e12d5d03a114c0c70e"
+  },
+  "rows": [
+    {
+      "seed": 42,
+      "field": 2,
+      "hydration": 2,
+      "parsed": 2,
+      "opening": {
+        "temperature_C": 35,
+        "pressure_kbar": 0.05,
+        "pH": 6.8,
+        "salinity_per_mille": 2,
+        "concentration": 1,
+        "Ca": 120,
+        "S_total": 50,
+        "sulfate_S": 36.4185761921,
+        "explicitPools": false,
+        "Pb": 60,
+        "Na": 30,
+        "Cl": 20,
+        "O2": 1.8
+      },
+      "scale": 5,
+      "firstEvaluation": {
+        "step": 1,
+        "SI": -1.41924220034,
+        "admissible": false
+      },
+      "beforeEvent": {
+        "temperature_C": 25,
+        "pressure_kbar": 0.05,
+        "pH": 6.56847291265,
+        "salinity_per_mille": 2,
+        "concentration": 1,
+        "Ca": 214.735185495,
+        "S_total": 130,
+        "sulfate_S": 116.418576192,
+        "explicitPools": true,
+        "Pb": 100,
+        "Na": 30,
+        "Cl": 20,
+        "O2": 0.6
+      },
+      "afterEvent": {
+        "temperature_C": 50,
+        "pressure_kbar": 0.05,
+        "pH": 6.56847291265,
+        "salinity_per_mille": 2,
+        "concentration": 1,
+        "Ca": 564.735185495,
+        "S_total": 480,
+        "sulfate_S": 466.418576192,
+        "explicitPools": true,
+        "Pb": 100,
+        "Na": 30,
+        "Cl": 20,
+        "O2": 1.5
+      },
+      "firstAdmissible": 70,
+      "nucleation": {
+        "step": 70,
+        "id": 56,
+        "sigma": 1.23254203133,
+        "threshold": 1,
+        "vertex": 466,
+        "ring": 3,
+        "bulk": {
+          "temperature_C": 50,
+          "pressure_kbar": 0.05,
+          "pH": 6.38265530413,
+          "salinity_per_mille": 2,
+          "concentration": 3,
+          "Ca": 564.735185495,
+          "S_total": 480,
+          "sulfate_S": 466.418576192,
+          "explicitPools": true,
+          "Pb": 100,
+          "Na": 30,
+          "Cl": 20,
+          "O2": 1.8
+        }
+      },
+      "aw": {
+        "value": 0.9988,
+        "wt": 0.2,
+        "status": "temperature-extrapolation",
+        "temperatureExact_C": "50.00000000000011",
+        "uncertainty": 0.02
+      },
+      "concentrationProbe": {
+        "value": 10,
+        "SI": 0.0909028062326
+      },
+      "system": {
+        "local": {
+          "temperature_C": 50,
+          "pressure_kbar": 0.05,
+          "pH": 6.38265530413,
+          "salinity_per_mille": 2,
+          "concentration": 1,
+          "Ca": 564.735184088,
+          "S_total": 479.998588344,
+          "sulfate_S": 466.417164013,
+          "explicitPools": true,
+          "Pb": 98.0736872264,
+          "Na": 30,
+          "Cl": 19.9999999992,
+          "O2": 1.49999924286
+        },
+        "I": 0.0941522739458,
+        "Ca": {
+          "molal": 0.0140901992038,
+          "gamma": 0.37971863868,
+          "activity": 0.0053503112604
+        },
+        "sulfate": {
+          "molal": 0.0145437219836,
+          "gamma": 0.37971863868,
+          "activity": 0.00552252231295
+        },
+        "logKsp": -4.6214292113,
+        "SI": 0.0909028062326,
+        "anhydriteSI": -0.0155512330005,
+        "omega": 1.23282889904,
+        "admissible": true,
+        "phase": "gypsum",
+        "boundary_C": 58.645
+      },
+      "engine": {
+        "step": 70,
+        "id": 56,
+        "raw_um": 1.75063431552,
+        "draws": [
+          [
+            0.7,
+            1.3,
+            1.25316224541
+          ]
+        ]
+      },
+      "initiative": {
+        "sigma": 1.23282889904,
+        "base": 20.9441134319,
+        "final": 20.9441134319,
+        "active": [
+          "cerussite",
+          "selenite"
+        ]
+      },
+      "competition": {
+        "scaling": 1,
+        "requested_um": 8.7531715776,
+        "demand": {
+          "Ca": 0.0280661693464,
+          "S_sulfate": 0.0224571369995
+        },
+        "group": [
+          "cerussite",
+          "selenite"
+        ]
+      },
+      "capacity": {
+        "pool": "S_sulfate",
+        "perUm": {
+          "Ca": 0.0032064,
+          "S": 0.0025656
+        },
+        "controls": {
+          "unchanged": {
+            "Ca": 564.735184088,
+            "S": 466.417164013,
+            "concentration": 1,
+            "accepted_um": 8.7531715776,
+            "limit": null
+          },
+          "tenfoldConcentration": {
+            "Ca": 564.735184088,
+            "S": 466.417164013,
+            "concentration": 10,
+            "accepted_um": 8.7531715776,
+            "limit": null
+          },
+          "tenfoldBoth": {
+            "Ca": 5647.35184088,
+            "S": 4664.17164013,
+            "concentration": 1,
+            "accepted_um": 8.7531715776,
+            "limit": null
+          },
+          "halfCaDemand": {
+            "Ca": 0.0140330846732,
+            "S": 466.417164013,
+            "concentration": 1,
+            "accepted_um": 4.3765857888,
+            "limit": "Ca"
+          },
+          "halfSulfateDemand": {
+            "Ca": 564.735184088,
+            "S": 0.0112285684997,
+            "concentration": 1,
+            "accepted_um": 4.3765857888,
+            "limit": "S_sulfate"
+          }
+        }
+      },
+      "preDebitProbe": {
+        "I": 0.0941439685958,
+        "SI": 0.0909249295971,
+        "alteredSI": 0.0909249295971
+      },
+      "booking": {
+        "before": {
+          "temperature_C": 50,
+          "pressure_kbar": 0.05,
+          "pH": 6.38265530413,
+          "salinity_per_mille": 2,
+          "concentration": 1,
+          "Ca": 564.735184088,
+          "S_total": 479.998588344,
+          "sulfate_S": 466.417164013,
+          "explicitPools": true,
+          "Pb": 97.6434700979,
+          "Na": 30,
+          "Cl": 19.9999999992,
+          "O2": 1.49999924286
+        },
+        "requested_um": 8.7531715776,
+        "accepted_um": 8.7531715776,
+        "after": {
+          "temperature_C": 50,
+          "pressure_kbar": 0.05,
+          "pH": 6.38265530413,
+          "salinity_per_mille": 2,
+          "concentration": 1,
+          "Ca": 564.707117918,
+          "S_total": 479.976131207,
+          "sulfate_S": 466.394706876,
+          "explicitPools": true,
+          "Pb": 97.6434700979,
+          "Na": 30,
+          "Cl": 19.9999999992,
+          "O2": 1.49999924286
+        },
+        "cap": null
+      },
+      "growth_um": 8.7531715776,
+      "hydrationLookups": 76,
+      "observedPpt": [
+        2
+      ],
+      "prior_sha256": "7a8dd61351cede43a50b81eae26ff7042aebfb80528662d42e06da4166d29883",
+      "through_70_sha256": "83afa770f604d251046510ed6a05610b953ab64b5728b9fa8b8d8a6c6ca8787d"
+    },
+    {
+      "seed": 42,
+      "field": 20,
+      "hydration": 20,
+      "parsed": 2,
+      "opening": {
+        "temperature_C": 35,
+        "pressure_kbar": 0.05,
+        "pH": 6.8,
+        "salinity_per_mille": 20,
+        "concentration": 1,
+        "Ca": 120,
+        "S_total": 50,
+        "sulfate_S": 36.4185761921,
+        "explicitPools": false,
+        "Pb": 60,
+        "Na": 30,
+        "Cl": 20,
+        "O2": 1.8
+      },
+      "scale": 5,
+      "firstEvaluation": {
+        "step": 1,
+        "SI": -1.4278066845,
+        "admissible": false
+      },
+      "beforeEvent": {
+        "temperature_C": 25,
+        "pressure_kbar": 0.05,
+        "pH": 6.56847291265,
+        "salinity_per_mille": 20,
+        "concentration": 1,
+        "Ca": 214.735185495,
+        "S_total": 130,
+        "sulfate_S": 116.418576192,
+        "explicitPools": true,
+        "Pb": 100,
+        "Na": 30,
+        "Cl": 20,
+        "O2": 0.6
+      },
+      "afterEvent": {
+        "temperature_C": 50,
+        "pressure_kbar": 0.05,
+        "pH": 6.56847291265,
+        "salinity_per_mille": 20,
+        "concentration": 1,
+        "Ca": 564.735185495,
+        "S_total": 480,
+        "sulfate_S": 466.418576192,
+        "explicitPools": true,
+        "Pb": 100,
+        "Na": 30,
+        "Cl": 20,
+        "O2": 1.5
+      },
+      "firstAdmissible": 70,
+      "nucleation": {
+        "step": 70,
+        "id": 56,
+        "sigma": 1.20847384124,
+        "threshold": 1,
+        "vertex": 466,
+        "ring": 3,
+        "bulk": {
+          "temperature_C": 50,
+          "pressure_kbar": 0.05,
+          "pH": 6.38265530413,
+          "salinity_per_mille": 20,
+          "concentration": 3,
+          "Ca": 564.735185495,
+          "S_total": 480,
+          "sulfate_S": 466.418576192,
+          "explicitPools": true,
+          "Pb": 100,
+          "Na": 30,
+          "Cl": 20,
+          "O2": 1.8
+        }
+      },
+      "aw": {
+        "value": 0.989,
+        "wt": 2,
+        "status": "temperature-extrapolation",
+        "temperatureExact_C": "50.00000000000011",
+        "uncertainty": 0.02
+      },
+      "concentrationProbe": {
+        "value": 10,
+        "SI": 0.0823383220683
+      },
+      "system": {
+        "local": {
+          "temperature_C": 50,
+          "pressure_kbar": 0.05,
+          "pH": 6.38265530413,
+          "salinity_per_mille": 20,
+          "concentration": 1,
+          "Ca": 564.735184088,
+          "S_total": 479.998588344,
+          "sulfate_S": 466.417164013,
+          "explicitPools": true,
+          "Pb": 98.0736872264,
+          "Na": 30,
+          "Cl": 19.9999999992,
+          "O2": 1.49999924286
+        },
+        "I": 0.0941522739458,
+        "Ca": {
+          "molal": 0.0140901992038,
+          "gamma": 0.37971863868,
+          "activity": 0.0053503112604
+        },
+        "sulfate": {
+          "molal": 0.0145437219836,
+          "gamma": 0.37971863868,
+          "activity": 0.00552252231295
+        },
+        "logKsp": -4.6214292113,
+        "SI": 0.0823383220683,
+        "anhydriteSI": -0.0155512330005,
+        "omega": 1.20875510721,
+        "admissible": true,
+        "phase": "gypsum",
+        "boundary_C": 57.91
+      },
+      "engine": {
+        "step": 70,
+        "id": 56,
+        "raw_um": 1.56962411335,
+        "draws": [
+          [
+            0.7,
+            1.3,
+            1.25316224541
+          ]
+        ]
+      },
+      "initiative": {
+        "sigma": 1.20875510721,
+        "base": 20.8591644863,
+        "final": 20.8591644863,
+        "active": [
+          "cerussite",
+          "selenite"
+        ]
+      },
+      "competition": {
+        "scaling": 1,
+        "requested_um": 7.84812056676,
+        "demand": {
+          "Ca": 0.0251642137853,
+          "S_sulfate": 0.0201351381261
+        },
+        "group": [
+          "cerussite",
+          "selenite"
+        ]
+      },
+      "capacity": {
+        "pool": "S_sulfate",
+        "perUm": {
+          "Ca": 0.0032064,
+          "S": 0.0025656
+        },
+        "controls": {
+          "unchanged": {
+            "Ca": 564.735184088,
+            "S": 466.417164013,
+            "concentration": 1,
+            "accepted_um": 7.84812056676,
+            "limit": null
+          },
+          "tenfoldConcentration": {
+            "Ca": 564.735184088,
+            "S": 466.417164013,
+            "concentration": 10,
+            "accepted_um": 7.84812056676,
+            "limit": null
+          },
+          "tenfoldBoth": {
+            "Ca": 5647.35184088,
+            "S": 4664.17164013,
+            "concentration": 1,
+            "accepted_um": 7.84812056676,
+            "limit": null
+          },
+          "halfCaDemand": {
+            "Ca": 0.0125821068926,
+            "S": 466.417164013,
+            "concentration": 1,
+            "accepted_um": 3.92406028338,
+            "limit": "Ca"
+          },
+          "halfSulfateDemand": {
+            "Ca": 564.735184088,
+            "S": 0.010067569063,
+            "concentration": 1,
+            "accepted_um": 3.92406028338,
+            "limit": "S_sulfate"
+          }
+        }
+      },
+      "preDebitProbe": {
+        "I": 0.0941439685958,
+        "SI": 0.0823604454328,
+        "alteredSI": 0.0823604454328
+      },
+      "booking": {
+        "before": {
+          "temperature_C": 50,
+          "pressure_kbar": 0.05,
+          "pH": 6.38265530413,
+          "salinity_per_mille": 20,
+          "concentration": 1,
+          "Ca": 564.735184088,
+          "S_total": 479.998588344,
+          "sulfate_S": 466.417164013,
+          "explicitPools": true,
+          "Pb": 97.6434700979,
+          "Na": 30,
+          "Cl": 19.9999999992,
+          "O2": 1.49999924286
+        },
+        "requested_um": 7.84812056676,
+        "accepted_um": 7.84812056676,
+        "after": {
+          "temperature_C": 50,
+          "pressure_kbar": 0.05,
+          "pH": 6.38265530413,
+          "salinity_per_mille": 20,
+          "concentration": 1,
+          "Ca": 564.710019874,
+          "S_total": 479.978453206,
+          "sulfate_S": 466.397028875,
+          "explicitPools": true,
+          "Pb": 97.6434700979,
+          "Na": 30,
+          "Cl": 19.9999999992,
+          "O2": 1.49999924286
+        },
+        "cap": null
+      },
+      "growth_um": 7.84812056676,
+      "hydrationLookups": 76,
+      "observedPpt": [
+        20
+      ],
+      "prior_sha256": "7a8dd61351cede43a50b81eae26ff7042aebfb80528662d42e06da4166d29883",
+      "through_70_sha256": "cf2f9479bfafbe3925c9783bc09867311b546a5d024d9e7ce9f50666c47d1b05"
+    },
+    {
+      "seed": 42,
+      "field": 20,
+      "hydration": 2,
+      "parsed": 2,
+      "opening": {
+        "temperature_C": 35,
+        "pressure_kbar": 0.05,
+        "pH": 6.8,
+        "salinity_per_mille": 20,
+        "concentration": 1,
+        "Ca": 120,
+        "S_total": 50,
+        "sulfate_S": 36.4185761921,
+        "explicitPools": false,
+        "Pb": 60,
+        "Na": 30,
+        "Cl": 20,
+        "O2": 1.8
+      },
+      "scale": 5,
+      "firstEvaluation": {
+        "step": 1,
+        "SI": -1.41924220034,
+        "admissible": false
+      },
+      "beforeEvent": {
+        "temperature_C": 25,
+        "pressure_kbar": 0.05,
+        "pH": 6.56847291265,
+        "salinity_per_mille": 20,
+        "concentration": 1,
+        "Ca": 214.735185495,
+        "S_total": 130,
+        "sulfate_S": 116.418576192,
+        "explicitPools": true,
+        "Pb": 100,
+        "Na": 30,
+        "Cl": 20,
+        "O2": 0.6
+      },
+      "afterEvent": {
+        "temperature_C": 50,
+        "pressure_kbar": 0.05,
+        "pH": 6.56847291265,
+        "salinity_per_mille": 20,
+        "concentration": 1,
+        "Ca": 564.735185495,
+        "S_total": 480,
+        "sulfate_S": 466.418576192,
+        "explicitPools": true,
+        "Pb": 100,
+        "Na": 30,
+        "Cl": 20,
+        "O2": 1.5
+      },
+      "firstAdmissible": 70,
+      "nucleation": {
+        "step": 70,
+        "id": 56,
+        "sigma": 1.23254203133,
+        "threshold": 1,
+        "vertex": 466,
+        "ring": 3,
+        "bulk": {
+          "temperature_C": 50,
+          "pressure_kbar": 0.05,
+          "pH": 6.38265530413,
+          "salinity_per_mille": 20,
+          "concentration": 3,
+          "Ca": 564.735185495,
+          "S_total": 480,
+          "sulfate_S": 466.418576192,
+          "explicitPools": true,
+          "Pb": 100,
+          "Na": 30,
+          "Cl": 20,
+          "O2": 1.8
+        }
+      },
+      "aw": {
+        "value": 0.9988,
+        "wt": 0.2,
+        "status": "temperature-extrapolation",
+        "temperatureExact_C": "50.00000000000011",
+        "uncertainty": 0.02
+      },
+      "concentrationProbe": {
+        "value": 10,
+        "SI": 0.0909028062326
+      },
+      "system": {
+        "local": {
+          "temperature_C": 50,
+          "pressure_kbar": 0.05,
+          "pH": 6.38265530413,
+          "salinity_per_mille": 20,
+          "concentration": 1,
+          "Ca": 564.735184088,
+          "S_total": 479.998588344,
+          "sulfate_S": 466.417164013,
+          "explicitPools": true,
+          "Pb": 98.0736872264,
+          "Na": 30,
+          "Cl": 19.9999999992,
+          "O2": 1.49999924286
+        },
+        "I": 0.0941522739458,
+        "Ca": {
+          "molal": 0.0140901992038,
+          "gamma": 0.37971863868,
+          "activity": 0.0053503112604
+        },
+        "sulfate": {
+          "molal": 0.0145437219836,
+          "gamma": 0.37971863868,
+          "activity": 0.00552252231295
+        },
+        "logKsp": -4.6214292113,
+        "SI": 0.0909028062326,
+        "anhydriteSI": -0.0155512330005,
+        "omega": 1.23282889904,
+        "admissible": true,
+        "phase": "gypsum",
+        "boundary_C": 57.91
+      },
+      "engine": {
+        "step": 70,
+        "id": 56,
+        "raw_um": 1.75063431552,
+        "draws": [
+          [
+            0.7,
+            1.3,
+            1.25316224541
+          ]
+        ]
+      },
+      "initiative": {
+        "sigma": 1.23282889904,
+        "base": 20.9441134319,
+        "final": 20.9441134319,
+        "active": [
+          "cerussite",
+          "selenite"
+        ]
+      },
+      "competition": {
+        "scaling": 1,
+        "requested_um": 8.7531715776,
+        "demand": {
+          "Ca": 0.0280661693464,
+          "S_sulfate": 0.0224571369995
+        },
+        "group": [
+          "cerussite",
+          "selenite"
+        ]
+      },
+      "capacity": {
+        "pool": "S_sulfate",
+        "perUm": {
+          "Ca": 0.0032064,
+          "S": 0.0025656
+        },
+        "controls": {
+          "unchanged": {
+            "Ca": 564.735184088,
+            "S": 466.417164013,
+            "concentration": 1,
+            "accepted_um": 8.7531715776,
+            "limit": null
+          },
+          "tenfoldConcentration": {
+            "Ca": 564.735184088,
+            "S": 466.417164013,
+            "concentration": 10,
+            "accepted_um": 8.7531715776,
+            "limit": null
+          },
+          "tenfoldBoth": {
+            "Ca": 5647.35184088,
+            "S": 4664.17164013,
+            "concentration": 1,
+            "accepted_um": 8.7531715776,
+            "limit": null
+          },
+          "halfCaDemand": {
+            "Ca": 0.0140330846732,
+            "S": 466.417164013,
+            "concentration": 1,
+            "accepted_um": 4.3765857888,
+            "limit": "Ca"
+          },
+          "halfSulfateDemand": {
+            "Ca": 564.735184088,
+            "S": 0.0112285684997,
+            "concentration": 1,
+            "accepted_um": 4.3765857888,
+            "limit": "S_sulfate"
+          }
+        }
+      },
+      "preDebitProbe": {
+        "I": 0.0941439685958,
+        "SI": 0.0909249295971,
+        "alteredSI": 0.0909249295971
+      },
+      "booking": {
+        "before": {
+          "temperature_C": 50,
+          "pressure_kbar": 0.05,
+          "pH": 6.38265530413,
+          "salinity_per_mille": 20,
+          "concentration": 1,
+          "Ca": 564.735184088,
+          "S_total": 479.998588344,
+          "sulfate_S": 466.417164013,
+          "explicitPools": true,
+          "Pb": 97.6434700979,
+          "Na": 30,
+          "Cl": 19.9999999992,
+          "O2": 1.49999924286
+        },
+        "requested_um": 8.7531715776,
+        "accepted_um": 8.7531715776,
+        "after": {
+          "temperature_C": 50,
+          "pressure_kbar": 0.05,
+          "pH": 6.38265530413,
+          "salinity_per_mille": 20,
+          "concentration": 1,
+          "Ca": 564.707117918,
+          "S_total": 479.976131207,
+          "sulfate_S": 466.394706876,
+          "explicitPools": true,
+          "Pb": 97.6434700979,
+          "Na": 30,
+          "Cl": 19.9999999992,
+          "O2": 1.49999924286
+        },
+        "cap": null
+      },
+      "growth_um": 8.7531715776,
+      "hydrationLookups": 76,
+      "observedPpt": [
+        20
+      ],
+      "prior_sha256": "7a8dd61351cede43a50b81eae26ff7042aebfb80528662d42e06da4166d29883",
+      "through_70_sha256": "83afa770f604d251046510ed6a05610b953ab64b5728b9fa8b8d8a6c6ca8787d"
+    },
+    {
+      "seed": 42,
+      "field": 2,
+      "hydration": 20,
+      "parsed": 2,
+      "opening": {
+        "temperature_C": 35,
+        "pressure_kbar": 0.05,
+        "pH": 6.8,
+        "salinity_per_mille": 2,
+        "concentration": 1,
+        "Ca": 120,
+        "S_total": 50,
+        "sulfate_S": 36.4185761921,
+        "explicitPools": false,
+        "Pb": 60,
+        "Na": 30,
+        "Cl": 20,
+        "O2": 1.8
+      },
+      "scale": 5,
+      "firstEvaluation": {
+        "step": 1,
+        "SI": -1.4278066845,
+        "admissible": false
+      },
+      "beforeEvent": {
+        "temperature_C": 25,
+        "pressure_kbar": 0.05,
+        "pH": 6.56847291265,
+        "salinity_per_mille": 2,
+        "concentration": 1,
+        "Ca": 214.735185495,
+        "S_total": 130,
+        "sulfate_S": 116.418576192,
+        "explicitPools": true,
+        "Pb": 100,
+        "Na": 30,
+        "Cl": 20,
+        "O2": 0.6
+      },
+      "afterEvent": {
+        "temperature_C": 50,
+        "pressure_kbar": 0.05,
+        "pH": 6.56847291265,
+        "salinity_per_mille": 2,
+        "concentration": 1,
+        "Ca": 564.735185495,
+        "S_total": 480,
+        "sulfate_S": 466.418576192,
+        "explicitPools": true,
+        "Pb": 100,
+        "Na": 30,
+        "Cl": 20,
+        "O2": 1.5
+      },
+      "firstAdmissible": 70,
+      "nucleation": {
+        "step": 70,
+        "id": 56,
+        "sigma": 1.20847384124,
+        "threshold": 1,
+        "vertex": 466,
+        "ring": 3,
+        "bulk": {
+          "temperature_C": 50,
+          "pressure_kbar": 0.05,
+          "pH": 6.38265530413,
+          "salinity_per_mille": 2,
+          "concentration": 3,
+          "Ca": 564.735185495,
+          "S_total": 480,
+          "sulfate_S": 466.418576192,
+          "explicitPools": true,
+          "Pb": 100,
+          "Na": 30,
+          "Cl": 20,
+          "O2": 1.8
+        }
+      },
+      "aw": {
+        "value": 0.989,
+        "wt": 2,
+        "status": "temperature-extrapolation",
+        "temperatureExact_C": "50.00000000000011",
+        "uncertainty": 0.02
+      },
+      "concentrationProbe": {
+        "value": 10,
+        "SI": 0.0823383220683
+      },
+      "system": {
+        "local": {
+          "temperature_C": 50,
+          "pressure_kbar": 0.05,
+          "pH": 6.38265530413,
+          "salinity_per_mille": 2,
+          "concentration": 1,
+          "Ca": 564.735184088,
+          "S_total": 479.998588344,
+          "sulfate_S": 466.417164013,
+          "explicitPools": true,
+          "Pb": 98.0736872264,
+          "Na": 30,
+          "Cl": 19.9999999992,
+          "O2": 1.49999924286
+        },
+        "I": 0.0941522739458,
+        "Ca": {
+          "molal": 0.0140901992038,
+          "gamma": 0.37971863868,
+          "activity": 0.0053503112604
+        },
+        "sulfate": {
+          "molal": 0.0145437219836,
+          "gamma": 0.37971863868,
+          "activity": 0.00552252231295
+        },
+        "logKsp": -4.6214292113,
+        "SI": 0.0823383220683,
+        "anhydriteSI": -0.0155512330005,
+        "omega": 1.20875510721,
+        "admissible": true,
+        "phase": "gypsum",
+        "boundary_C": 58.645
+      },
+      "engine": {
+        "step": 70,
+        "id": 56,
+        "raw_um": 1.56962411335,
+        "draws": [
+          [
+            0.7,
+            1.3,
+            1.25316224541
+          ]
+        ]
+      },
+      "initiative": {
+        "sigma": 1.20875510721,
+        "base": 20.8591644863,
+        "final": 20.8591644863,
+        "active": [
+          "cerussite",
+          "selenite"
+        ]
+      },
+      "competition": {
+        "scaling": 1,
+        "requested_um": 7.84812056676,
+        "demand": {
+          "Ca": 0.0251642137853,
+          "S_sulfate": 0.0201351381261
+        },
+        "group": [
+          "cerussite",
+          "selenite"
+        ]
+      },
+      "capacity": {
+        "pool": "S_sulfate",
+        "perUm": {
+          "Ca": 0.0032064,
+          "S": 0.0025656
+        },
+        "controls": {
+          "unchanged": {
+            "Ca": 564.735184088,
+            "S": 466.417164013,
+            "concentration": 1,
+            "accepted_um": 7.84812056676,
+            "limit": null
+          },
+          "tenfoldConcentration": {
+            "Ca": 564.735184088,
+            "S": 466.417164013,
+            "concentration": 10,
+            "accepted_um": 7.84812056676,
+            "limit": null
+          },
+          "tenfoldBoth": {
+            "Ca": 5647.35184088,
+            "S": 4664.17164013,
+            "concentration": 1,
+            "accepted_um": 7.84812056676,
+            "limit": null
+          },
+          "halfCaDemand": {
+            "Ca": 0.0125821068926,
+            "S": 466.417164013,
+            "concentration": 1,
+            "accepted_um": 3.92406028338,
+            "limit": "Ca"
+          },
+          "halfSulfateDemand": {
+            "Ca": 564.735184088,
+            "S": 0.010067569063,
+            "concentration": 1,
+            "accepted_um": 3.92406028338,
+            "limit": "S_sulfate"
+          }
+        }
+      },
+      "preDebitProbe": {
+        "I": 0.0941439685958,
+        "SI": 0.0823604454328,
+        "alteredSI": 0.0823604454328
+      },
+      "booking": {
+        "before": {
+          "temperature_C": 50,
+          "pressure_kbar": 0.05,
+          "pH": 6.38265530413,
+          "salinity_per_mille": 2,
+          "concentration": 1,
+          "Ca": 564.735184088,
+          "S_total": 479.998588344,
+          "sulfate_S": 466.417164013,
+          "explicitPools": true,
+          "Pb": 97.6434700979,
+          "Na": 30,
+          "Cl": 19.9999999992,
+          "O2": 1.49999924286
+        },
+        "requested_um": 7.84812056676,
+        "accepted_um": 7.84812056676,
+        "after": {
+          "temperature_C": 50,
+          "pressure_kbar": 0.05,
+          "pH": 6.38265530413,
+          "salinity_per_mille": 2,
+          "concentration": 1,
+          "Ca": 564.710019874,
+          "S_total": 479.978453206,
+          "sulfate_S": 466.397028875,
+          "explicitPools": true,
+          "Pb": 97.6434700979,
+          "Na": 30,
+          "Cl": 19.9999999992,
+          "O2": 1.49999924286
+        },
+        "cap": null
+      },
+      "growth_um": 7.84812056676,
+      "hydrationLookups": 76,
+      "observedPpt": [
+        2
+      ],
+      "prior_sha256": "7a8dd61351cede43a50b81eae26ff7042aebfb80528662d42e06da4166d29883",
+      "through_70_sha256": "cf2f9479bfafbe3925c9783bc09867311b546a5d024d9e7ce9f50666c47d1b05"
+    },
+    {
+      "seed": 7,
+      "field": 2,
+      "hydration": 2,
+      "parsed": 2,
+      "opening": {
+        "temperature_C": 35,
+        "pressure_kbar": 0.05,
+        "pH": 6.8,
+        "salinity_per_mille": 2,
+        "concentration": 1,
+        "Ca": 120,
+        "S_total": 50,
+        "sulfate_S": 36.4185761921,
+        "explicitPools": false,
+        "Pb": 60,
+        "Na": 30,
+        "Cl": 20,
+        "O2": 1.8
+      },
+      "scale": 5,
+      "firstEvaluation": {
+        "step": 1,
+        "SI": -1.41924220034,
+        "admissible": false
+      },
+      "beforeEvent": {
+        "temperature_C": 25,
+        "pressure_kbar": 0.05,
+        "pH": 6.56847291265,
+        "salinity_per_mille": 2,
+        "concentration": 1,
+        "Ca": 214.835530934,
+        "S_total": 130,
+        "sulfate_S": 116.418576192,
+        "explicitPools": true,
+        "Pb": 100,
+        "Na": 30,
+        "Cl": 20,
+        "O2": 0.6
+      },
+      "afterEvent": {
+        "temperature_C": 50,
+        "pressure_kbar": 0.05,
+        "pH": 6.56847291265,
+        "salinity_per_mille": 2,
+        "concentration": 1,
+        "Ca": 564.835530934,
+        "S_total": 480,
+        "sulfate_S": 466.418576192,
+        "explicitPools": true,
+        "Pb": 100,
+        "Na": 30,
+        "Cl": 20,
+        "O2": 1.5
+      },
+      "firstAdmissible": 70,
+      "nucleation": {
+        "step": 70,
+        "id": 54,
+        "sigma": 1.23260742765,
+        "threshold": 1,
+        "vertex": 813,
+        "ring": 6,
+        "bulk": {
+          "temperature_C": 50,
+          "pressure_kbar": 0.05,
+          "pH": 6.38265530413,
+          "salinity_per_mille": 2,
+          "concentration": 3,
+          "Ca": 564.835530934,
+          "S_total": 480,
+          "sulfate_S": 466.418576192,
+          "explicitPools": true,
+          "Pb": 100,
+          "Na": 30,
+          "Cl": 20,
+          "O2": 1.8
+        }
+      },
+      "aw": {
+        "value": 0.9988,
+        "wt": 0.2,
+        "status": "temperature-extrapolation",
+        "temperatureExact_C": "50.00000000000011",
+        "uncertainty": 0.02
+      },
+      "concentrationProbe": {
+        "value": 10,
+        "SI": 0.0908275819212
+      },
+      "system": {
+        "local": {
+          "temperature_C": 50,
+          "pressure_kbar": 0.05,
+          "pH": 6.38265530413,
+          "salinity_per_mille": 2,
+          "concentration": 1,
+          "Ca": 564.830744336,
+          "S_total": 479.999993471,
+          "sulfate_S": 466.418569176,
+          "explicitPools": true,
+          "Pb": 99.9803514887,
+          "Na": 30,
+          "Cl": 19.9999999991,
+          "O2": 1.49999945219
+        },
+        "I": 0.0942086117431,
+        "Ca": {
+          "molal": 0.0140925834415,
+          "gamma": 0.379653062905,
+          "activity": 0.00535029246781
+        },
+        "sulfate": {
+          "molal": 0.0145437657991,
+          "gamma": 0.379653062905,
+          "activity": 0.00552158523179
+        },
+        "logKsp": -4.6214292113,
+        "SI": 0.0908275819212,
+        "anhydriteSI": -0.0156264573119,
+        "omega": 1.23261537878,
+        "admissible": true,
+        "phase": "gypsum",
+        "boundary_C": 58.645
+      },
+      "engine": {
+        "step": 70,
+        "id": 54,
+        "raw_um": 1.61840880274,
+        "draws": [
+          [
+            0.7,
+            1.3,
+            1.15957423742
+          ]
+        ]
+      },
+      "initiative": {
+        "sigma": 1.23261537878,
+        "base": 20.943367242,
+        "final": 20.943367242,
+        "active": [
+          "selenite"
+        ]
+      },
+      "competition": {
+        "scaling": 1,
+        "requested_um": 8.09204401368,
+        "demand": {
+          "Ca": 0.0259463299255,
+          "S_sulfate": 0.0207609481215
+        },
+        "group": [
+          "selenite"
+        ]
+      },
+      "capacity": {
+        "pool": "S_sulfate",
+        "perUm": {
+          "Ca": 0.0032064,
+          "S": 0.0025656
+        },
+        "controls": {
+          "unchanged": {
+            "Ca": 564.830744336,
+            "S": 466.418569176,
+            "concentration": 1,
+            "accepted_um": 8.09204401368,
+            "limit": null
+          },
+          "tenfoldConcentration": {
+            "Ca": 564.830744336,
+            "S": 466.418569176,
+            "concentration": 10,
+            "accepted_um": 8.09204401368,
+            "limit": null
+          },
+          "tenfoldBoth": {
+            "Ca": 5648.30744336,
+            "S": 4664.18569176,
+            "concentration": 1,
+            "accepted_um": 8.09204401368,
+            "limit": null
+          },
+          "halfCaDemand": {
+            "Ca": 0.0129731649627,
+            "S": 466.418569176,
+            "concentration": 1,
+            "accepted_um": 4.04602200684,
+            "limit": "Ca"
+          },
+          "halfSulfateDemand": {
+            "Ca": 564.830744336,
+            "S": 0.0103804740607,
+            "concentration": 1,
+            "accepted_um": 4.04602200684,
+            "limit": "S_sulfate"
+          }
+        }
+      },
+      "preDebitProbe": {
+        "I": 0.0942086117431,
+        "SI": 0.0908275819212,
+        "alteredSI": 0.0908275819212
+      },
+      "booking": {
+        "before": {
+          "temperature_C": 50,
+          "pressure_kbar": 0.05,
+          "pH": 6.38265530413,
+          "salinity_per_mille": 2,
+          "concentration": 1,
+          "Ca": 564.830744336,
+          "S_total": 479.999993471,
+          "sulfate_S": 466.418569176,
+          "explicitPools": true,
+          "Pb": 99.9803514887,
+          "Na": 30,
+          "Cl": 19.9999999991,
+          "O2": 1.49999945219
+        },
+        "requested_um": 8.09204401368,
+        "accepted_um": 8.09204401368,
+        "after": {
+          "temperature_C": 50,
+          "pressure_kbar": 0.05,
+          "pH": 6.38265530413,
+          "salinity_per_mille": 2,
+          "concentration": 1,
+          "Ca": 564.804798006,
+          "S_total": 479.979232523,
+          "sulfate_S": 466.397808228,
+          "explicitPools": true,
+          "Pb": 99.9803514887,
+          "Na": 30,
+          "Cl": 19.9999999991,
+          "O2": 1.49999945219
+        },
+        "cap": null
+      },
+      "growth_um": 8.09204401368,
+      "hydrationLookups": 76,
+      "observedPpt": [
+        2
+      ],
+      "prior_sha256": "c4ba6bf193943eb274da292b504acc8c463ad577ff5703a22e3c33cd271cbab2",
+      "through_70_sha256": "63894abc8aac3b4e0b8ad4f7ce6bced5ebe298511001e06f3f794c0d0a2e48db"
+    },
+    {
+      "seed": 7,
+      "field": 20,
+      "hydration": 20,
+      "parsed": 2,
+      "opening": {
+        "temperature_C": 35,
+        "pressure_kbar": 0.05,
+        "pH": 6.8,
+        "salinity_per_mille": 20,
+        "concentration": 1,
+        "Ca": 120,
+        "S_total": 50,
+        "sulfate_S": 36.4185761921,
+        "explicitPools": false,
+        "Pb": 60,
+        "Na": 30,
+        "Cl": 20,
+        "O2": 1.8
+      },
+      "scale": 5,
+      "firstEvaluation": {
+        "step": 1,
+        "SI": -1.4278066845,
+        "admissible": false
+      },
+      "beforeEvent": {
+        "temperature_C": 25,
+        "pressure_kbar": 0.05,
+        "pH": 6.56847291265,
+        "salinity_per_mille": 20,
+        "concentration": 1,
+        "Ca": 214.835530934,
+        "S_total": 130,
+        "sulfate_S": 116.418576192,
+        "explicitPools": true,
+        "Pb": 100,
+        "Na": 30,
+        "Cl": 20,
+        "O2": 0.6
+      },
+      "afterEvent": {
+        "temperature_C": 50,
+        "pressure_kbar": 0.05,
+        "pH": 6.56847291265,
+        "salinity_per_mille": 20,
+        "concentration": 1,
+        "Ca": 564.835530934,
+        "S_total": 480,
+        "sulfate_S": 466.418576192,
+        "explicitPools": true,
+        "Pb": 100,
+        "Na": 30,
+        "Cl": 20,
+        "O2": 1.5
+      },
+      "firstAdmissible": 70,
+      "nucleation": {
+        "step": 70,
+        "id": 54,
+        "sigma": 1.20853796055,
+        "threshold": 1,
+        "vertex": 813,
+        "ring": 6,
+        "bulk": {
+          "temperature_C": 50,
+          "pressure_kbar": 0.05,
+          "pH": 6.38265530413,
+          "salinity_per_mille": 20,
+          "concentration": 3,
+          "Ca": 564.835530934,
+          "S_total": 480,
+          "sulfate_S": 466.418576192,
+          "explicitPools": true,
+          "Pb": 100,
+          "Na": 30,
+          "Cl": 20,
+          "O2": 1.8
+        }
+      },
+      "aw": {
+        "value": 0.989,
+        "wt": 2,
+        "status": "temperature-extrapolation",
+        "temperatureExact_C": "50.00000000000011",
+        "uncertainty": 0.02
+      },
+      "concentrationProbe": {
+        "value": 10,
+        "SI": 0.0822630977569
+      },
+      "system": {
+        "local": {
+          "temperature_C": 50,
+          "pressure_kbar": 0.05,
+          "pH": 6.38265530413,
+          "salinity_per_mille": 20,
+          "concentration": 1,
+          "Ca": 564.830744336,
+          "S_total": 479.999993471,
+          "sulfate_S": 466.418569176,
+          "explicitPools": true,
+          "Pb": 99.9803514887,
+          "Na": 30,
+          "Cl": 19.9999999991,
+          "O2": 1.49999945219
+        },
+        "I": 0.0942086117431,
+        "Ca": {
+          "molal": 0.0140925834415,
+          "gamma": 0.379653062905,
+          "activity": 0.00535029246781
+        },
+        "sulfate": {
+          "molal": 0.0145437657991,
+          "gamma": 0.379653062905,
+          "activity": 0.00552158523179
+        },
+        "logKsp": -4.6214292113,
+        "SI": 0.0822630977569,
+        "anhydriteSI": -0.0156264573119,
+        "omega": 1.20854575641,
+        "admissible": true,
+        "phase": "gypsum",
+        "boundary_C": 57.91
+      },
+      "engine": {
+        "step": 70,
+        "id": 54,
+        "raw_um": 1.45094571876,
+        "draws": [
+          [
+            0.7,
+            1.3,
+            1.15957423742
+          ]
+        ]
+      },
+      "initiative": {
+        "sigma": 1.20854575641,
+        "base": 20.8584184159,
+        "final": 20.8584184159,
+        "active": [
+          "selenite"
+        ]
+      },
+      "competition": {
+        "scaling": 1,
+        "requested_um": 7.25472859379,
+        "demand": {
+          "Ca": 0.0232615617631,
+          "S_sulfate": 0.0186127316802
+        },
+        "group": [
+          "selenite"
+        ]
+      },
+      "capacity": {
+        "pool": "S_sulfate",
+        "perUm": {
+          "Ca": 0.0032064,
+          "S": 0.0025656
+        },
+        "controls": {
+          "unchanged": {
+            "Ca": 564.830744336,
+            "S": 466.418569176,
+            "concentration": 1,
+            "accepted_um": 7.25472859379,
+            "limit": null
+          },
+          "tenfoldConcentration": {
+            "Ca": 564.830744336,
+            "S": 466.418569176,
+            "concentration": 10,
+            "accepted_um": 7.25472859379,
+            "limit": null
+          },
+          "tenfoldBoth": {
+            "Ca": 5648.30744336,
+            "S": 4664.18569176,
+            "concentration": 1,
+            "accepted_um": 7.25472859379,
+            "limit": null
+          },
+          "halfCaDemand": {
+            "Ca": 0.0116307808816,
+            "S": 466.418569176,
+            "concentration": 1,
+            "accepted_um": 3.6273642969,
+            "limit": "Ca"
+          },
+          "halfSulfateDemand": {
+            "Ca": 564.830744336,
+            "S": 0.00930636584012,
+            "concentration": 1,
+            "accepted_um": 3.6273642969,
+            "limit": "S_sulfate"
+          }
+        }
+      },
+      "preDebitProbe": {
+        "I": 0.0942086117431,
+        "SI": 0.0822630977569,
+        "alteredSI": 0.0822630977569
+      },
+      "booking": {
+        "before": {
+          "temperature_C": 50,
+          "pressure_kbar": 0.05,
+          "pH": 6.38265530413,
+          "salinity_per_mille": 20,
+          "concentration": 1,
+          "Ca": 564.830744336,
+          "S_total": 479.999993471,
+          "sulfate_S": 466.418569176,
+          "explicitPools": true,
+          "Pb": 99.9803514887,
+          "Na": 30,
+          "Cl": 19.9999999991,
+          "O2": 1.49999945219
+        },
+        "requested_um": 7.25472859379,
+        "accepted_um": 7.25472859379,
+        "after": {
+          "temperature_C": 50,
+          "pressure_kbar": 0.05,
+          "pH": 6.38265530413,
+          "salinity_per_mille": 20,
+          "concentration": 1,
+          "Ca": 564.807482774,
+          "S_total": 479.981380739,
+          "sulfate_S": 466.399956444,
+          "explicitPools": true,
+          "Pb": 99.9803514887,
+          "Na": 30,
+          "Cl": 19.9999999991,
+          "O2": 1.49999945219
+        },
+        "cap": null
+      },
+      "growth_um": 7.25472859379,
+      "hydrationLookups": 76,
+      "observedPpt": [
+        20
+      ],
+      "prior_sha256": "c4ba6bf193943eb274da292b504acc8c463ad577ff5703a22e3c33cd271cbab2",
+      "through_70_sha256": "7339b5597079be5ebbdfcf7e10184ab4f3e088860ceeea87ee6755e2995229b2"
+    },
+    {
+      "seed": 7,
+      "field": 20,
+      "hydration": 2,
+      "parsed": 2,
+      "opening": {
+        "temperature_C": 35,
+        "pressure_kbar": 0.05,
+        "pH": 6.8,
+        "salinity_per_mille": 20,
+        "concentration": 1,
+        "Ca": 120,
+        "S_total": 50,
+        "sulfate_S": 36.4185761921,
+        "explicitPools": false,
+        "Pb": 60,
+        "Na": 30,
+        "Cl": 20,
+        "O2": 1.8
+      },
+      "scale": 5,
+      "firstEvaluation": {
+        "step": 1,
+        "SI": -1.41924220034,
+        "admissible": false
+      },
+      "beforeEvent": {
+        "temperature_C": 25,
+        "pressure_kbar": 0.05,
+        "pH": 6.56847291265,
+        "salinity_per_mille": 20,
+        "concentration": 1,
+        "Ca": 214.835530934,
+        "S_total": 130,
+        "sulfate_S": 116.418576192,
+        "explicitPools": true,
+        "Pb": 100,
+        "Na": 30,
+        "Cl": 20,
+        "O2": 0.6
+      },
+      "afterEvent": {
+        "temperature_C": 50,
+        "pressure_kbar": 0.05,
+        "pH": 6.56847291265,
+        "salinity_per_mille": 20,
+        "concentration": 1,
+        "Ca": 564.835530934,
+        "S_total": 480,
+        "sulfate_S": 466.418576192,
+        "explicitPools": true,
+        "Pb": 100,
+        "Na": 30,
+        "Cl": 20,
+        "O2": 1.5
+      },
+      "firstAdmissible": 70,
+      "nucleation": {
+        "step": 70,
+        "id": 54,
+        "sigma": 1.23260742765,
+        "threshold": 1,
+        "vertex": 813,
+        "ring": 6,
+        "bulk": {
+          "temperature_C": 50,
+          "pressure_kbar": 0.05,
+          "pH": 6.38265530413,
+          "salinity_per_mille": 20,
+          "concentration": 3,
+          "Ca": 564.835530934,
+          "S_total": 480,
+          "sulfate_S": 466.418576192,
+          "explicitPools": true,
+          "Pb": 100,
+          "Na": 30,
+          "Cl": 20,
+          "O2": 1.8
+        }
+      },
+      "aw": {
+        "value": 0.9988,
+        "wt": 0.2,
+        "status": "temperature-extrapolation",
+        "temperatureExact_C": "50.00000000000011",
+        "uncertainty": 0.02
+      },
+      "concentrationProbe": {
+        "value": 10,
+        "SI": 0.0908275819212
+      },
+      "system": {
+        "local": {
+          "temperature_C": 50,
+          "pressure_kbar": 0.05,
+          "pH": 6.38265530413,
+          "salinity_per_mille": 20,
+          "concentration": 1,
+          "Ca": 564.830744336,
+          "S_total": 479.999993471,
+          "sulfate_S": 466.418569176,
+          "explicitPools": true,
+          "Pb": 99.9803514887,
+          "Na": 30,
+          "Cl": 19.9999999991,
+          "O2": 1.49999945219
+        },
+        "I": 0.0942086117431,
+        "Ca": {
+          "molal": 0.0140925834415,
+          "gamma": 0.379653062905,
+          "activity": 0.00535029246781
+        },
+        "sulfate": {
+          "molal": 0.0145437657991,
+          "gamma": 0.379653062905,
+          "activity": 0.00552158523179
+        },
+        "logKsp": -4.6214292113,
+        "SI": 0.0908275819212,
+        "anhydriteSI": -0.0156264573119,
+        "omega": 1.23261537878,
+        "admissible": true,
+        "phase": "gypsum",
+        "boundary_C": 57.91
+      },
+      "engine": {
+        "step": 70,
+        "id": 54,
+        "raw_um": 1.61840880274,
+        "draws": [
+          [
+            0.7,
+            1.3,
+            1.15957423742
+          ]
+        ]
+      },
+      "initiative": {
+        "sigma": 1.23261537878,
+        "base": 20.943367242,
+        "final": 20.943367242,
+        "active": [
+          "selenite"
+        ]
+      },
+      "competition": {
+        "scaling": 1,
+        "requested_um": 8.09204401368,
+        "demand": {
+          "Ca": 0.0259463299255,
+          "S_sulfate": 0.0207609481215
+        },
+        "group": [
+          "selenite"
+        ]
+      },
+      "capacity": {
+        "pool": "S_sulfate",
+        "perUm": {
+          "Ca": 0.0032064,
+          "S": 0.0025656
+        },
+        "controls": {
+          "unchanged": {
+            "Ca": 564.830744336,
+            "S": 466.418569176,
+            "concentration": 1,
+            "accepted_um": 8.09204401368,
+            "limit": null
+          },
+          "tenfoldConcentration": {
+            "Ca": 564.830744336,
+            "S": 466.418569176,
+            "concentration": 10,
+            "accepted_um": 8.09204401368,
+            "limit": null
+          },
+          "tenfoldBoth": {
+            "Ca": 5648.30744336,
+            "S": 4664.18569176,
+            "concentration": 1,
+            "accepted_um": 8.09204401368,
+            "limit": null
+          },
+          "halfCaDemand": {
+            "Ca": 0.0129731649627,
+            "S": 466.418569176,
+            "concentration": 1,
+            "accepted_um": 4.04602200684,
+            "limit": "Ca"
+          },
+          "halfSulfateDemand": {
+            "Ca": 564.830744336,
+            "S": 0.0103804740607,
+            "concentration": 1,
+            "accepted_um": 4.04602200684,
+            "limit": "S_sulfate"
+          }
+        }
+      },
+      "preDebitProbe": {
+        "I": 0.0942086117431,
+        "SI": 0.0908275819212,
+        "alteredSI": 0.0908275819212
+      },
+      "booking": {
+        "before": {
+          "temperature_C": 50,
+          "pressure_kbar": 0.05,
+          "pH": 6.38265530413,
+          "salinity_per_mille": 20,
+          "concentration": 1,
+          "Ca": 564.830744336,
+          "S_total": 479.999993471,
+          "sulfate_S": 466.418569176,
+          "explicitPools": true,
+          "Pb": 99.9803514887,
+          "Na": 30,
+          "Cl": 19.9999999991,
+          "O2": 1.49999945219
+        },
+        "requested_um": 8.09204401368,
+        "accepted_um": 8.09204401368,
+        "after": {
+          "temperature_C": 50,
+          "pressure_kbar": 0.05,
+          "pH": 6.38265530413,
+          "salinity_per_mille": 20,
+          "concentration": 1,
+          "Ca": 564.804798006,
+          "S_total": 479.979232523,
+          "sulfate_S": 466.397808228,
+          "explicitPools": true,
+          "Pb": 99.9803514887,
+          "Na": 30,
+          "Cl": 19.9999999991,
+          "O2": 1.49999945219
+        },
+        "cap": null
+      },
+      "growth_um": 8.09204401368,
+      "hydrationLookups": 76,
+      "observedPpt": [
+        20
+      ],
+      "prior_sha256": "c4ba6bf193943eb274da292b504acc8c463ad577ff5703a22e3c33cd271cbab2",
+      "through_70_sha256": "63894abc8aac3b4e0b8ad4f7ce6bced5ebe298511001e06f3f794c0d0a2e48db"
+    },
+    {
+      "seed": 7,
+      "field": 2,
+      "hydration": 20,
+      "parsed": 2,
+      "opening": {
+        "temperature_C": 35,
+        "pressure_kbar": 0.05,
+        "pH": 6.8,
+        "salinity_per_mille": 2,
+        "concentration": 1,
+        "Ca": 120,
+        "S_total": 50,
+        "sulfate_S": 36.4185761921,
+        "explicitPools": false,
+        "Pb": 60,
+        "Na": 30,
+        "Cl": 20,
+        "O2": 1.8
+      },
+      "scale": 5,
+      "firstEvaluation": {
+        "step": 1,
+        "SI": -1.4278066845,
+        "admissible": false
+      },
+      "beforeEvent": {
+        "temperature_C": 25,
+        "pressure_kbar": 0.05,
+        "pH": 6.56847291265,
+        "salinity_per_mille": 2,
+        "concentration": 1,
+        "Ca": 214.835530934,
+        "S_total": 130,
+        "sulfate_S": 116.418576192,
+        "explicitPools": true,
+        "Pb": 100,
+        "Na": 30,
+        "Cl": 20,
+        "O2": 0.6
+      },
+      "afterEvent": {
+        "temperature_C": 50,
+        "pressure_kbar": 0.05,
+        "pH": 6.56847291265,
+        "salinity_per_mille": 2,
+        "concentration": 1,
+        "Ca": 564.835530934,
+        "S_total": 480,
+        "sulfate_S": 466.418576192,
+        "explicitPools": true,
+        "Pb": 100,
+        "Na": 30,
+        "Cl": 20,
+        "O2": 1.5
+      },
+      "firstAdmissible": 70,
+      "nucleation": {
+        "step": 70,
+        "id": 54,
+        "sigma": 1.20853796055,
+        "threshold": 1,
+        "vertex": 813,
+        "ring": 6,
+        "bulk": {
+          "temperature_C": 50,
+          "pressure_kbar": 0.05,
+          "pH": 6.38265530413,
+          "salinity_per_mille": 2,
+          "concentration": 3,
+          "Ca": 564.835530934,
+          "S_total": 480,
+          "sulfate_S": 466.418576192,
+          "explicitPools": true,
+          "Pb": 100,
+          "Na": 30,
+          "Cl": 20,
+          "O2": 1.8
+        }
+      },
+      "aw": {
+        "value": 0.989,
+        "wt": 2,
+        "status": "temperature-extrapolation",
+        "temperatureExact_C": "50.00000000000011",
+        "uncertainty": 0.02
+      },
+      "concentrationProbe": {
+        "value": 10,
+        "SI": 0.0822630977569
+      },
+      "system": {
+        "local": {
+          "temperature_C": 50,
+          "pressure_kbar": 0.05,
+          "pH": 6.38265530413,
+          "salinity_per_mille": 2,
+          "concentration": 1,
+          "Ca": 564.830744336,
+          "S_total": 479.999993471,
+          "sulfate_S": 466.418569176,
+          "explicitPools": true,
+          "Pb": 99.9803514887,
+          "Na": 30,
+          "Cl": 19.9999999991,
+          "O2": 1.49999945219
+        },
+        "I": 0.0942086117431,
+        "Ca": {
+          "molal": 0.0140925834415,
+          "gamma": 0.379653062905,
+          "activity": 0.00535029246781
+        },
+        "sulfate": {
+          "molal": 0.0145437657991,
+          "gamma": 0.379653062905,
+          "activity": 0.00552158523179
+        },
+        "logKsp": -4.6214292113,
+        "SI": 0.0822630977569,
+        "anhydriteSI": -0.0156264573119,
+        "omega": 1.20854575641,
+        "admissible": true,
+        "phase": "gypsum",
+        "boundary_C": 58.645
+      },
+      "engine": {
+        "step": 70,
+        "id": 54,
+        "raw_um": 1.45094571876,
+        "draws": [
+          [
+            0.7,
+            1.3,
+            1.15957423742
+          ]
+        ]
+      },
+      "initiative": {
+        "sigma": 1.20854575641,
+        "base": 20.8584184159,
+        "final": 20.8584184159,
+        "active": [
+          "selenite"
+        ]
+      },
+      "competition": {
+        "scaling": 1,
+        "requested_um": 7.25472859379,
+        "demand": {
+          "Ca": 0.0232615617631,
+          "S_sulfate": 0.0186127316802
+        },
+        "group": [
+          "selenite"
+        ]
+      },
+      "capacity": {
+        "pool": "S_sulfate",
+        "perUm": {
+          "Ca": 0.0032064,
+          "S": 0.0025656
+        },
+        "controls": {
+          "unchanged": {
+            "Ca": 564.830744336,
+            "S": 466.418569176,
+            "concentration": 1,
+            "accepted_um": 7.25472859379,
+            "limit": null
+          },
+          "tenfoldConcentration": {
+            "Ca": 564.830744336,
+            "S": 466.418569176,
+            "concentration": 10,
+            "accepted_um": 7.25472859379,
+            "limit": null
+          },
+          "tenfoldBoth": {
+            "Ca": 5648.30744336,
+            "S": 4664.18569176,
+            "concentration": 1,
+            "accepted_um": 7.25472859379,
+            "limit": null
+          },
+          "halfCaDemand": {
+            "Ca": 0.0116307808816,
+            "S": 466.418569176,
+            "concentration": 1,
+            "accepted_um": 3.6273642969,
+            "limit": "Ca"
+          },
+          "halfSulfateDemand": {
+            "Ca": 564.830744336,
+            "S": 0.00930636584012,
+            "concentration": 1,
+            "accepted_um": 3.6273642969,
+            "limit": "S_sulfate"
+          }
+        }
+      },
+      "preDebitProbe": {
+        "I": 0.0942086117431,
+        "SI": 0.0822630977569,
+        "alteredSI": 0.0822630977569
+      },
+      "booking": {
+        "before": {
+          "temperature_C": 50,
+          "pressure_kbar": 0.05,
+          "pH": 6.38265530413,
+          "salinity_per_mille": 2,
+          "concentration": 1,
+          "Ca": 564.830744336,
+          "S_total": 479.999993471,
+          "sulfate_S": 466.418569176,
+          "explicitPools": true,
+          "Pb": 99.9803514887,
+          "Na": 30,
+          "Cl": 19.9999999991,
+          "O2": 1.49999945219
+        },
+        "requested_um": 7.25472859379,
+        "accepted_um": 7.25472859379,
+        "after": {
+          "temperature_C": 50,
+          "pressure_kbar": 0.05,
+          "pH": 6.38265530413,
+          "salinity_per_mille": 2,
+          "concentration": 1,
+          "Ca": 564.807482774,
+          "S_total": 479.981380739,
+          "sulfate_S": 466.399956444,
+          "explicitPools": true,
+          "Pb": 99.9803514887,
+          "Na": 30,
+          "Cl": 19.9999999991,
+          "O2": 1.49999945219
+        },
+        "cap": null
+      },
+      "growth_um": 7.25472859379,
+      "hydrationLookups": 76,
+      "observedPpt": [
+        2
+      ],
+      "prior_sha256": "c4ba6bf193943eb274da292b504acc8c463ad577ff5703a22e3c33cd271cbab2",
+      "through_70_sha256": "7339b5597079be5ebbdfcf7e10184ab4f3e088860ceeea87ee6755e2995229b2"
+    },
+    {
+      "seed": 289,
+      "field": 2,
+      "hydration": 2,
+      "parsed": 2,
+      "opening": {
+        "temperature_C": 35,
+        "pressure_kbar": 0.05,
+        "pH": 6.8,
+        "salinity_per_mille": 2,
+        "concentration": 1,
+        "Ca": 120,
+        "S_total": 50,
+        "sulfate_S": 36.4185761921,
+        "explicitPools": false,
+        "Pb": 60,
+        "Na": 30,
+        "Cl": 20,
+        "O2": 1.8
+      },
+      "scale": 5,
+      "firstEvaluation": {
+        "step": 1,
+        "SI": -1.41924220034,
+        "admissible": false
+      },
+      "beforeEvent": {
+        "temperature_C": 25,
+        "pressure_kbar": 0.05,
+        "pH": 6.56847291265,
+        "salinity_per_mille": 2,
+        "concentration": 1,
+        "Ca": 214.694132868,
+        "S_total": 130,
+        "sulfate_S": 116.418576192,
+        "explicitPools": true,
+        "Pb": 100,
+        "Na": 30,
+        "Cl": 20,
+        "O2": 0.6
+      },
+      "afterEvent": {
+        "temperature_C": 50,
+        "pressure_kbar": 0.05,
+        "pH": 6.56847291265,
+        "salinity_per_mille": 2,
+        "concentration": 1,
+        "Ca": 564.694132868,
+        "S_total": 480,
+        "sulfate_S": 466.418576192,
+        "explicitPools": true,
+        "Pb": 100,
+        "Na": 30,
+        "Cl": 20,
+        "O2": 1.5
+      },
+      "firstAdmissible": 70,
+      "nucleation": {
+        "step": 70,
+        "id": 54,
+        "sigma": 1.23251527687,
+        "threshold": 1,
+        "vertex": 17,
+        "ring": 0,
+        "bulk": {
+          "temperature_C": 50,
+          "pressure_kbar": 0.05,
+          "pH": 6.38265530413,
+          "salinity_per_mille": 2,
+          "concentration": 3,
+          "Ca": 564.694132868,
+          "S_total": 480,
+          "sulfate_S": 466.418576192,
+          "explicitPools": true,
+          "Pb": 100,
+          "Na": 30,
+          "Cl": 20,
+          "O2": 1.8
+        }
+      },
+      "aw": {
+        "value": 0.9988,
+        "wt": 0.2,
+        "status": "temperature-extrapolation",
+        "temperatureExact_C": "50.00000000000008",
+        "uncertainty": 0.02
+      },
+      "concentrationProbe": {
+        "value": 10,
+        "SI": 0.090865563061
+      },
+      "system": {
+        "local": {
+          "temperature_C": 50,
+          "pressure_kbar": 0.05,
+          "pH": 6.38265530413,
+          "salinity_per_mille": 2,
+          "concentration": 1,
+          "Ca": 564.694132724,
+          "S_total": 479.976535332,
+          "sulfate_S": 466.395111524,
+          "explicitPools": true,
+          "Pb": 98.7770418655,
+          "Na": 30,
+          "Cl": 19.9581526441,
+          "O2": 1.49999999929
+        },
+        "I": 0.0941466946454,
+        "Ca": {
+          "molal": 0.0140891749682,
+          "gamma": 0.379725135751,
+          "activity": 0.0053500138774
+        },
+        "sulfate": {
+          "molal": 0.0145430343475,
+          "gamma": 0.379725135751,
+          "activity": 0.00552235569183
+        },
+        "logKsp": -4.6214292113,
+        "SI": 0.090865563061,
+        "anhydriteSI": -0.015588476172,
+        "omega": 1.23272318163,
+        "admissible": true,
+        "phase": "gypsum",
+        "boundary_C": 58.645
+      },
+      "engine": {
+        "step": 70,
+        "id": 54,
+        "raw_um": 1.39533407943,
+        "draws": [
+          [
+            0.7,
+            1.3,
+            0.999280253379
+          ]
+        ]
+      },
+      "initiative": {
+        "sigma": 1.23272318163,
+        "base": 20.943743997,
+        "final": 20.943743997,
+        "active": [
+          "selenite"
+        ]
+      },
+      "competition": {
+        "scaling": 1,
+        "requested_um": 6.97667039716,
+        "demand": {
+          "Ca": 0.0223699959615,
+          "S_sulfate": 0.017899345571
+        },
+        "group": [
+          "selenite"
+        ]
+      },
+      "capacity": {
+        "pool": "S_sulfate",
+        "perUm": {
+          "Ca": 0.0032064,
+          "S": 0.0025656
+        },
+        "controls": {
+          "unchanged": {
+            "Ca": 564.694132724,
+            "S": 466.395111524,
+            "concentration": 1,
+            "accepted_um": 6.97667039716,
+            "limit": null
+          },
+          "tenfoldConcentration": {
+            "Ca": 564.694132724,
+            "S": 466.395111524,
+            "concentration": 10,
+            "accepted_um": 6.97667039716,
+            "limit": null
+          },
+          "tenfoldBoth": {
+            "Ca": 5646.94132724,
+            "S": 4663.95111524,
+            "concentration": 1,
+            "accepted_um": 6.97667039716,
+            "limit": null
+          },
+          "halfCaDemand": {
+            "Ca": 0.0111849979807,
+            "S": 466.395111524,
+            "concentration": 1,
+            "accepted_um": 3.48833519858,
+            "limit": "Ca"
+          },
+          "halfSulfateDemand": {
+            "Ca": 564.694132724,
+            "S": 0.00894967278548,
+            "concentration": 1,
+            "accepted_um": 3.48833519858,
+            "limit": "S_sulfate"
+          }
+        }
+      },
+      "preDebitProbe": {
+        "I": 0.0941466946454,
+        "SI": 0.090865563061,
+        "alteredSI": 0.090865563061
+      },
+      "booking": {
+        "before": {
+          "temperature_C": 50,
+          "pressure_kbar": 0.05,
+          "pH": 6.38265530413,
+          "salinity_per_mille": 2,
+          "concentration": 1,
+          "Ca": 564.694132724,
+          "S_total": 479.976535332,
+          "sulfate_S": 466.395111524,
+          "explicitPools": true,
+          "Pb": 98.7770418655,
+          "Na": 30,
+          "Cl": 19.9581526441,
+          "O2": 1.49999999929
+        },
+        "requested_um": 6.97667039716,
+        "accepted_um": 6.97667039716,
+        "after": {
+          "temperature_C": 50,
+          "pressure_kbar": 0.05,
+          "pH": 6.38265530413,
+          "salinity_per_mille": 2,
+          "concentration": 1,
+          "Ca": 564.671762728,
+          "S_total": 479.958635987,
+          "sulfate_S": 466.377212179,
+          "explicitPools": true,
+          "Pb": 98.7770418655,
+          "Na": 30,
+          "Cl": 19.9581526441,
+          "O2": 1.49999999929
+        },
+        "cap": null
+      },
+      "growth_um": 6.97667039716,
+      "hydrationLookups": 76,
+      "observedPpt": [
+        2
+      ],
+      "prior_sha256": "b2384850aa7ae17a6923d8cf019d91146825301c6367f37314d1db53922f017c",
+      "through_70_sha256": "ff5524d14c07dd86a5d5e92642813f208bbd01790376cda67b1cf7adace8c72c"
+    },
+    {
+      "seed": 289,
+      "field": 20,
+      "hydration": 20,
+      "parsed": 2,
+      "opening": {
+        "temperature_C": 35,
+        "pressure_kbar": 0.05,
+        "pH": 6.8,
+        "salinity_per_mille": 20,
+        "concentration": 1,
+        "Ca": 120,
+        "S_total": 50,
+        "sulfate_S": 36.4185761921,
+        "explicitPools": false,
+        "Pb": 60,
+        "Na": 30,
+        "Cl": 20,
+        "O2": 1.8
+      },
+      "scale": 5,
+      "firstEvaluation": {
+        "step": 1,
+        "SI": -1.4278066845,
+        "admissible": false
+      },
+      "beforeEvent": {
+        "temperature_C": 25,
+        "pressure_kbar": 0.05,
+        "pH": 6.56847291265,
+        "salinity_per_mille": 20,
+        "concentration": 1,
+        "Ca": 214.694132868,
+        "S_total": 130,
+        "sulfate_S": 116.418576192,
+        "explicitPools": true,
+        "Pb": 100,
+        "Na": 30,
+        "Cl": 20,
+        "O2": 0.6
+      },
+      "afterEvent": {
+        "temperature_C": 50,
+        "pressure_kbar": 0.05,
+        "pH": 6.56847291265,
+        "salinity_per_mille": 20,
+        "concentration": 1,
+        "Ca": 564.694132868,
+        "S_total": 480,
+        "sulfate_S": 466.418576192,
+        "explicitPools": true,
+        "Pb": 100,
+        "Na": 30,
+        "Cl": 20,
+        "O2": 1.5
+      },
+      "firstAdmissible": 70,
+      "nucleation": {
+        "step": 70,
+        "id": 54,
+        "sigma": 1.20844760922,
+        "threshold": 1,
+        "vertex": 17,
+        "ring": 0,
+        "bulk": {
+          "temperature_C": 50,
+          "pressure_kbar": 0.05,
+          "pH": 6.38265530413,
+          "salinity_per_mille": 20,
+          "concentration": 3,
+          "Ca": 564.694132868,
+          "S_total": 480,
+          "sulfate_S": 466.418576192,
+          "explicitPools": true,
+          "Pb": 100,
+          "Na": 30,
+          "Cl": 20,
+          "O2": 1.8
+        }
+      },
+      "aw": {
+        "value": 0.989,
+        "wt": 2,
+        "status": "temperature-extrapolation",
+        "temperatureExact_C": "50.00000000000008",
+        "uncertainty": 0.02
+      },
+      "concentrationProbe": {
+        "value": 10,
+        "SI": 0.0823010788968
+      },
+      "system": {
+        "local": {
+          "temperature_C": 50,
+          "pressure_kbar": 0.05,
+          "pH": 6.38265530413,
+          "salinity_per_mille": 20,
+          "concentration": 1,
+          "Ca": 564.694132724,
+          "S_total": 479.976535332,
+          "sulfate_S": 466.395111524,
+          "explicitPools": true,
+          "Pb": 98.7770418655,
+          "Na": 30,
+          "Cl": 19.9581526441,
+          "O2": 1.49999999929
+        },
+        "I": 0.0941466946454,
+        "Ca": {
+          "molal": 0.0140891749682,
+          "gamma": 0.379725135751,
+          "activity": 0.0053500138774
+        },
+        "sulfate": {
+          "molal": 0.0145430343475,
+          "gamma": 0.379725135751,
+          "activity": 0.00552235569183
+        },
+        "logKsp": -4.6214292113,
+        "SI": 0.0823010788968,
+        "anhydriteSI": -0.015588476172,
+        "omega": 1.20865145417,
+        "admissible": true,
+        "phase": "gypsum",
+        "boundary_C": 57.91
+      },
+      "engine": {
+        "step": 70,
+        "id": 54,
+        "raw_um": 1.25100766795,
+        "draws": [
+          [
+            0.7,
+            1.3,
+            0.999280253379
+          ]
+        ]
+      },
+      "initiative": {
+        "sigma": 1.20865145417,
+        "base": 20.8587951105,
+        "final": 20.8587951105,
+        "active": [
+          "selenite"
+        ]
+      },
+      "competition": {
+        "scaling": 1,
+        "requested_um": 6.25503833973,
+        "demand": {
+          "Ca": 0.0200561549325,
+          "S_sulfate": 0.0160479263644
+        },
+        "group": [
+          "selenite"
+        ]
+      },
+      "capacity": {
+        "pool": "S_sulfate",
+        "perUm": {
+          "Ca": 0.0032064,
+          "S": 0.0025656
+        },
+        "controls": {
+          "unchanged": {
+            "Ca": 564.694132724,
+            "S": 466.395111524,
+            "concentration": 1,
+            "accepted_um": 6.25503833973,
+            "limit": null
+          },
+          "tenfoldConcentration": {
+            "Ca": 564.694132724,
+            "S": 466.395111524,
+            "concentration": 10,
+            "accepted_um": 6.25503833973,
+            "limit": null
+          },
+          "tenfoldBoth": {
+            "Ca": 5646.94132724,
+            "S": 4663.95111524,
+            "concentration": 1,
+            "accepted_um": 6.25503833973,
+            "limit": null
+          },
+          "halfCaDemand": {
+            "Ca": 0.0100280774663,
+            "S": 466.395111524,
+            "concentration": 1,
+            "accepted_um": 3.12751916986,
+            "limit": "Ca"
+          },
+          "halfSulfateDemand": {
+            "Ca": 564.694132724,
+            "S": 0.0080239631822,
+            "concentration": 1,
+            "accepted_um": 3.12751916986,
+            "limit": "S_sulfate"
+          }
+        }
+      },
+      "preDebitProbe": {
+        "I": 0.0941466946454,
+        "SI": 0.0823010788968,
+        "alteredSI": 0.0823010788968
+      },
+      "booking": {
+        "before": {
+          "temperature_C": 50,
+          "pressure_kbar": 0.05,
+          "pH": 6.38265530413,
+          "salinity_per_mille": 20,
+          "concentration": 1,
+          "Ca": 564.694132724,
+          "S_total": 479.976535332,
+          "sulfate_S": 466.395111524,
+          "explicitPools": true,
+          "Pb": 98.7770418655,
+          "Na": 30,
+          "Cl": 19.9581526441,
+          "O2": 1.49999999929
+        },
+        "requested_um": 6.25503833973,
+        "accepted_um": 6.25503833973,
+        "after": {
+          "temperature_C": 50,
+          "pressure_kbar": 0.05,
+          "pH": 6.38265530413,
+          "salinity_per_mille": 20,
+          "concentration": 1,
+          "Ca": 564.674076569,
+          "S_total": 479.960487406,
+          "sulfate_S": 466.379063598,
+          "explicitPools": true,
+          "Pb": 98.7770418655,
+          "Na": 30,
+          "Cl": 19.9581526441,
+          "O2": 1.49999999929
+        },
+        "cap": null
+      },
+      "growth_um": 6.25503833973,
+      "hydrationLookups": 76,
+      "observedPpt": [
+        20
+      ],
+      "prior_sha256": "b2384850aa7ae17a6923d8cf019d91146825301c6367f37314d1db53922f017c",
+      "through_70_sha256": "9642b3cf0fe09208cbbc8d56772f96941d32204d58ef47333a5e3b994251527f"
+    },
+    {
+      "seed": 289,
+      "field": 20,
+      "hydration": 2,
+      "parsed": 2,
+      "opening": {
+        "temperature_C": 35,
+        "pressure_kbar": 0.05,
+        "pH": 6.8,
+        "salinity_per_mille": 20,
+        "concentration": 1,
+        "Ca": 120,
+        "S_total": 50,
+        "sulfate_S": 36.4185761921,
+        "explicitPools": false,
+        "Pb": 60,
+        "Na": 30,
+        "Cl": 20,
+        "O2": 1.8
+      },
+      "scale": 5,
+      "firstEvaluation": {
+        "step": 1,
+        "SI": -1.41924220034,
+        "admissible": false
+      },
+      "beforeEvent": {
+        "temperature_C": 25,
+        "pressure_kbar": 0.05,
+        "pH": 6.56847291265,
+        "salinity_per_mille": 20,
+        "concentration": 1,
+        "Ca": 214.694132868,
+        "S_total": 130,
+        "sulfate_S": 116.418576192,
+        "explicitPools": true,
+        "Pb": 100,
+        "Na": 30,
+        "Cl": 20,
+        "O2": 0.6
+      },
+      "afterEvent": {
+        "temperature_C": 50,
+        "pressure_kbar": 0.05,
+        "pH": 6.56847291265,
+        "salinity_per_mille": 20,
+        "concentration": 1,
+        "Ca": 564.694132868,
+        "S_total": 480,
+        "sulfate_S": 466.418576192,
+        "explicitPools": true,
+        "Pb": 100,
+        "Na": 30,
+        "Cl": 20,
+        "O2": 1.5
+      },
+      "firstAdmissible": 70,
+      "nucleation": {
+        "step": 70,
+        "id": 54,
+        "sigma": 1.23251527687,
+        "threshold": 1,
+        "vertex": 17,
+        "ring": 0,
+        "bulk": {
+          "temperature_C": 50,
+          "pressure_kbar": 0.05,
+          "pH": 6.38265530413,
+          "salinity_per_mille": 20,
+          "concentration": 3,
+          "Ca": 564.694132868,
+          "S_total": 480,
+          "sulfate_S": 466.418576192,
+          "explicitPools": true,
+          "Pb": 100,
+          "Na": 30,
+          "Cl": 20,
+          "O2": 1.8
+        }
+      },
+      "aw": {
+        "value": 0.9988,
+        "wt": 0.2,
+        "status": "temperature-extrapolation",
+        "temperatureExact_C": "50.00000000000008",
+        "uncertainty": 0.02
+      },
+      "concentrationProbe": {
+        "value": 10,
+        "SI": 0.090865563061
+      },
+      "system": {
+        "local": {
+          "temperature_C": 50,
+          "pressure_kbar": 0.05,
+          "pH": 6.38265530413,
+          "salinity_per_mille": 20,
+          "concentration": 1,
+          "Ca": 564.694132724,
+          "S_total": 479.976535332,
+          "sulfate_S": 466.395111524,
+          "explicitPools": true,
+          "Pb": 98.7770418655,
+          "Na": 30,
+          "Cl": 19.9581526441,
+          "O2": 1.49999999929
+        },
+        "I": 0.0941466946454,
+        "Ca": {
+          "molal": 0.0140891749682,
+          "gamma": 0.379725135751,
+          "activity": 0.0053500138774
+        },
+        "sulfate": {
+          "molal": 0.0145430343475,
+          "gamma": 0.379725135751,
+          "activity": 0.00552235569183
+        },
+        "logKsp": -4.6214292113,
+        "SI": 0.090865563061,
+        "anhydriteSI": -0.015588476172,
+        "omega": 1.23272318163,
+        "admissible": true,
+        "phase": "gypsum",
+        "boundary_C": 57.91
+      },
+      "engine": {
+        "step": 70,
+        "id": 54,
+        "raw_um": 1.39533407943,
+        "draws": [
+          [
+            0.7,
+            1.3,
+            0.999280253379
+          ]
+        ]
+      },
+      "initiative": {
+        "sigma": 1.23272318163,
+        "base": 20.943743997,
+        "final": 20.943743997,
+        "active": [
+          "selenite"
+        ]
+      },
+      "competition": {
+        "scaling": 1,
+        "requested_um": 6.97667039716,
+        "demand": {
+          "Ca": 0.0223699959615,
+          "S_sulfate": 0.017899345571
+        },
+        "group": [
+          "selenite"
+        ]
+      },
+      "capacity": {
+        "pool": "S_sulfate",
+        "perUm": {
+          "Ca": 0.0032064,
+          "S": 0.0025656
+        },
+        "controls": {
+          "unchanged": {
+            "Ca": 564.694132724,
+            "S": 466.395111524,
+            "concentration": 1,
+            "accepted_um": 6.97667039716,
+            "limit": null
+          },
+          "tenfoldConcentration": {
+            "Ca": 564.694132724,
+            "S": 466.395111524,
+            "concentration": 10,
+            "accepted_um": 6.97667039716,
+            "limit": null
+          },
+          "tenfoldBoth": {
+            "Ca": 5646.94132724,
+            "S": 4663.95111524,
+            "concentration": 1,
+            "accepted_um": 6.97667039716,
+            "limit": null
+          },
+          "halfCaDemand": {
+            "Ca": 0.0111849979807,
+            "S": 466.395111524,
+            "concentration": 1,
+            "accepted_um": 3.48833519858,
+            "limit": "Ca"
+          },
+          "halfSulfateDemand": {
+            "Ca": 564.694132724,
+            "S": 0.00894967278548,
+            "concentration": 1,
+            "accepted_um": 3.48833519858,
+            "limit": "S_sulfate"
+          }
+        }
+      },
+      "preDebitProbe": {
+        "I": 0.0941466946454,
+        "SI": 0.090865563061,
+        "alteredSI": 0.090865563061
+      },
+      "booking": {
+        "before": {
+          "temperature_C": 50,
+          "pressure_kbar": 0.05,
+          "pH": 6.38265530413,
+          "salinity_per_mille": 20,
+          "concentration": 1,
+          "Ca": 564.694132724,
+          "S_total": 479.976535332,
+          "sulfate_S": 466.395111524,
+          "explicitPools": true,
+          "Pb": 98.7770418655,
+          "Na": 30,
+          "Cl": 19.9581526441,
+          "O2": 1.49999999929
+        },
+        "requested_um": 6.97667039716,
+        "accepted_um": 6.97667039716,
+        "after": {
+          "temperature_C": 50,
+          "pressure_kbar": 0.05,
+          "pH": 6.38265530413,
+          "salinity_per_mille": 20,
+          "concentration": 1,
+          "Ca": 564.671762728,
+          "S_total": 479.958635987,
+          "sulfate_S": 466.377212179,
+          "explicitPools": true,
+          "Pb": 98.7770418655,
+          "Na": 30,
+          "Cl": 19.9581526441,
+          "O2": 1.49999999929
+        },
+        "cap": null
+      },
+      "growth_um": 6.97667039716,
+      "hydrationLookups": 76,
+      "observedPpt": [
+        20
+      ],
+      "prior_sha256": "b2384850aa7ae17a6923d8cf019d91146825301c6367f37314d1db53922f017c",
+      "through_70_sha256": "ff5524d14c07dd86a5d5e92642813f208bbd01790376cda67b1cf7adace8c72c"
+    },
+    {
+      "seed": 289,
+      "field": 2,
+      "hydration": 20,
+      "parsed": 2,
+      "opening": {
+        "temperature_C": 35,
+        "pressure_kbar": 0.05,
+        "pH": 6.8,
+        "salinity_per_mille": 2,
+        "concentration": 1,
+        "Ca": 120,
+        "S_total": 50,
+        "sulfate_S": 36.4185761921,
+        "explicitPools": false,
+        "Pb": 60,
+        "Na": 30,
+        "Cl": 20,
+        "O2": 1.8
+      },
+      "scale": 5,
+      "firstEvaluation": {
+        "step": 1,
+        "SI": -1.4278066845,
+        "admissible": false
+      },
+      "beforeEvent": {
+        "temperature_C": 25,
+        "pressure_kbar": 0.05,
+        "pH": 6.56847291265,
+        "salinity_per_mille": 2,
+        "concentration": 1,
+        "Ca": 214.694132868,
+        "S_total": 130,
+        "sulfate_S": 116.418576192,
+        "explicitPools": true,
+        "Pb": 100,
+        "Na": 30,
+        "Cl": 20,
+        "O2": 0.6
+      },
+      "afterEvent": {
+        "temperature_C": 50,
+        "pressure_kbar": 0.05,
+        "pH": 6.56847291265,
+        "salinity_per_mille": 2,
+        "concentration": 1,
+        "Ca": 564.694132868,
+        "S_total": 480,
+        "sulfate_S": 466.418576192,
+        "explicitPools": true,
+        "Pb": 100,
+        "Na": 30,
+        "Cl": 20,
+        "O2": 1.5
+      },
+      "firstAdmissible": 70,
+      "nucleation": {
+        "step": 70,
+        "id": 54,
+        "sigma": 1.20844760922,
+        "threshold": 1,
+        "vertex": 17,
+        "ring": 0,
+        "bulk": {
+          "temperature_C": 50,
+          "pressure_kbar": 0.05,
+          "pH": 6.38265530413,
+          "salinity_per_mille": 2,
+          "concentration": 3,
+          "Ca": 564.694132868,
+          "S_total": 480,
+          "sulfate_S": 466.418576192,
+          "explicitPools": true,
+          "Pb": 100,
+          "Na": 30,
+          "Cl": 20,
+          "O2": 1.8
+        }
+      },
+      "aw": {
+        "value": 0.989,
+        "wt": 2,
+        "status": "temperature-extrapolation",
+        "temperatureExact_C": "50.00000000000008",
+        "uncertainty": 0.02
+      },
+      "concentrationProbe": {
+        "value": 10,
+        "SI": 0.0823010788968
+      },
+      "system": {
+        "local": {
+          "temperature_C": 50,
+          "pressure_kbar": 0.05,
+          "pH": 6.38265530413,
+          "salinity_per_mille": 2,
+          "concentration": 1,
+          "Ca": 564.694132724,
+          "S_total": 479.976535332,
+          "sulfate_S": 466.395111524,
+          "explicitPools": true,
+          "Pb": 98.7770418655,
+          "Na": 30,
+          "Cl": 19.9581526441,
+          "O2": 1.49999999929
+        },
+        "I": 0.0941466946454,
+        "Ca": {
+          "molal": 0.0140891749682,
+          "gamma": 0.379725135751,
+          "activity": 0.0053500138774
+        },
+        "sulfate": {
+          "molal": 0.0145430343475,
+          "gamma": 0.379725135751,
+          "activity": 0.00552235569183
+        },
+        "logKsp": -4.6214292113,
+        "SI": 0.0823010788968,
+        "anhydriteSI": -0.015588476172,
+        "omega": 1.20865145417,
+        "admissible": true,
+        "phase": "gypsum",
+        "boundary_C": 58.645
+      },
+      "engine": {
+        "step": 70,
+        "id": 54,
+        "raw_um": 1.25100766795,
+        "draws": [
+          [
+            0.7,
+            1.3,
+            0.999280253379
+          ]
+        ]
+      },
+      "initiative": {
+        "sigma": 1.20865145417,
+        "base": 20.8587951105,
+        "final": 20.8587951105,
+        "active": [
+          "selenite"
+        ]
+      },
+      "competition": {
+        "scaling": 1,
+        "requested_um": 6.25503833973,
+        "demand": {
+          "Ca": 0.0200561549325,
+          "S_sulfate": 0.0160479263644
+        },
+        "group": [
+          "selenite"
+        ]
+      },
+      "capacity": {
+        "pool": "S_sulfate",
+        "perUm": {
+          "Ca": 0.0032064,
+          "S": 0.0025656
+        },
+        "controls": {
+          "unchanged": {
+            "Ca": 564.694132724,
+            "S": 466.395111524,
+            "concentration": 1,
+            "accepted_um": 6.25503833973,
+            "limit": null
+          },
+          "tenfoldConcentration": {
+            "Ca": 564.694132724,
+            "S": 466.395111524,
+            "concentration": 10,
+            "accepted_um": 6.25503833973,
+            "limit": null
+          },
+          "tenfoldBoth": {
+            "Ca": 5646.94132724,
+            "S": 4663.95111524,
+            "concentration": 1,
+            "accepted_um": 6.25503833973,
+            "limit": null
+          },
+          "halfCaDemand": {
+            "Ca": 0.0100280774663,
+            "S": 466.395111524,
+            "concentration": 1,
+            "accepted_um": 3.12751916986,
+            "limit": "Ca"
+          },
+          "halfSulfateDemand": {
+            "Ca": 564.694132724,
+            "S": 0.0080239631822,
+            "concentration": 1,
+            "accepted_um": 3.12751916986,
+            "limit": "S_sulfate"
+          }
+        }
+      },
+      "preDebitProbe": {
+        "I": 0.0941466946454,
+        "SI": 0.0823010788968,
+        "alteredSI": 0.0823010788968
+      },
+      "booking": {
+        "before": {
+          "temperature_C": 50,
+          "pressure_kbar": 0.05,
+          "pH": 6.38265530413,
+          "salinity_per_mille": 2,
+          "concentration": 1,
+          "Ca": 564.694132724,
+          "S_total": 479.976535332,
+          "sulfate_S": 466.395111524,
+          "explicitPools": true,
+          "Pb": 98.7770418655,
+          "Na": 30,
+          "Cl": 19.9581526441,
+          "O2": 1.49999999929
+        },
+        "requested_um": 6.25503833973,
+        "accepted_um": 6.25503833973,
+        "after": {
+          "temperature_C": 50,
+          "pressure_kbar": 0.05,
+          "pH": 6.38265530413,
+          "salinity_per_mille": 2,
+          "concentration": 1,
+          "Ca": 564.674076569,
+          "S_total": 479.960487406,
+          "sulfate_S": 466.379063598,
+          "explicitPools": true,
+          "Pb": 98.7770418655,
+          "Na": 30,
+          "Cl": 19.9581526441,
+          "O2": 1.49999999929
+        },
+        "cap": null
+      },
+      "growth_um": 6.25503833973,
+      "hydrationLookups": 76,
+      "observedPpt": [
+        2
+      ],
+      "prior_sha256": "b2384850aa7ae17a6923d8cf019d91146825301c6367f37314d1db53922f017c",
+      "through_70_sha256": "9642b3cf0fe09208cbbc8d56772f96941d32204d58ef47333a5e3b994251527f"
+    }
+  ]
+}

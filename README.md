@@ -8,6 +8,8 @@ Spin the globe by dragging. Zoom with the wheel or two fingers. Gold dots show o
 
 ## Check a precursor broth
 
+**[Trace Tsumeb’s first selenite layer](https://syntaxswine.github.io/mineral-globe/#tsumeb).** The saturation calculation diverges at step 1. Growth diverges at the dry-season recharge at step 70. Switching only the gypsum water-activity term reproduces the difference at three seeds. The budget accepts the entire growth request in both cases. The [game-team handoff](Tsumeb-handoff.md) preserves the findings for the pinned simulator with [12 replays](Vugg-Tsumeb.json) and [60 mine-water records](Vugg-Tsumeb-water.csv). The intended geological salinity remains open.
+
 Open **Check precursor broths** and pick a scenario. Every initial field has a finding. Select a field, then a reading to open the source, method and sample. The [audit](Vugg-broth-audit.csv) covers 858 settings in 41 scenarios. Five scenarios have a reviewed local or regional study. No complete recipe is verified.
 
 **[Compare salinity in all 41 scenarios](https://syntaxswine.github.io/mineral-globe/#salinity).** Each row shows the effective ‰, the water-activity proxy in wt% NaCl equivalent, the source wording and a controlled replay. Ten settings have corresponding wt% labels, including a scaled setting, a historical label and an analogue. With seed 42, changing the initial number tenfold changed selenite growth in Naica, Sicily and Tsumeb. **Tsumeb alone has both a wt% label and a growth difference.** Final counts by mineral matched in all 38 paired trials. Seeds 7 and 289 reproduced the three growth differences and Grimsel’s unchanged result. Three concentrated brines exceeded the chosen trial limit. No recipes changed. Read the [methods and limits](Vugg-methods.md#salinity-across-41-scenarios) before interpreting the results.
@@ -101,9 +103,10 @@ node salinity.cjs /path/to/Vugg-Simulator
 node scenario-salinity.cjs /path/to/Vugg-Simulator
 node scenario-salinity.cjs /path/to/Vugg-Simulator --confirm
 node salinity-review.cjs /path/to/Vugg-Simulator
+node tsumeb.cjs /path/to/Vugg-Simulator --check
 ```
 
-These commands compare the controlled solutions, 41 scenarios, targeted repeat seeds and two CSVs with the saved results. Allow several minutes for the replays. The final command checks the pinned revision, source lines and event rules without rerunning the game. Use `--write` on each command in order only to deliberately regenerate its output.
+These commands compare the controlled solutions, 41 scenarios, targeted repeat seeds and two CSVs with the saved results. Allow several minutes for the replays. The review command checks the pinned revision, source lines and event rules. The Tsumeb check verifies the saved results. Omit `--check` for a full Tsumeb replay. Use `--write` only to deliberately regenerate an output.
 
 ## Attribution and scope
 

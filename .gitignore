@@ -6,6 +6,12 @@
 !/.nojekyll
 !/README.md
 !/ROADMAP.md
+!/Vugg-Tsumeb.json
+!/Vugg-Tsumeb-water.csv
+!/Tsumeb-handoff.md
+!/source/occurrences/tsumeb.cjs
+!/source/occurrences/tsumeb-water.py
+!/source/occurrences/tsumeb.js
 !/Vugg-salinity-audit.csv
 !/Vugg-salinity-events.csv
 !/Vugg-salinity-replays.json
