@@ -58,6 +58,7 @@ function showSalinity(selected='supergene_oxidation',back=null,unit='',effect=''
   const otherSeeds=r.followup.map(t=>'<p>Seed '+t.seed+' · '+esc(t.outcome)+(t.crystals?' · step '+t.crystals.step+' · '+esc(title(t.crystals.before?.[0]||t.crystals.after[0])):'')+'<small>'+(t.countsChanged.length?'Counts differ for '+esc(t.countsChanged.map(title).join(', ')):'Final counts by mineral match')+'</small></p>').join('')
   right.innerHTML='<div class="netActions"><strong>'+esc(title(r.id))+(locality[r.id]?' · '+locality[r.id]:'')+'</strong><button class="inlineButton" id="saltRecipe">Open recipe ↗</button></div>'+
     (r.id==='supergene_oxidation'?'<button class="cleftOpen" id="tsOpen">Trace step 70 · selenite and the dry-season recharge →</button>':'')+
+    (['naica_geothermal','sicily_solfifera'].includes(r.id)?'<button class="cleftOpen" id="seOpen">Trace selenite · step '+r.crystals.step+' to '+r.steps+' →</button>':'')+
     summary+'<p><strong class="gold">'+esc(r.label)+'</strong> · '+esc(r.finding)+'</p><p>'+esc(r.reason)+'</p>'+
     '<div class="grMatter"><strong>'+(r.explicit?'Initial':'Inherited')+' · '+a.ppt+'‰ → '+a.wt+' wt%</strong><small>NaCl equivalent for water activity · '+a.aw+' at '+r.temperature+' °C · '+esc(a.status.replaceAll('-',' '))+'</small></div>'+
     '<div class="netActions">'+linkTo(r.field,r.explicit?'Initial field':'Fluid block')+r.refs.map(k=>linkTo(k)).join(' ')+linkTo('a231-268','Activity code')+'</div>'+
@@ -71,6 +72,7 @@ function showSalinity(selected='supergene_oxidation',back=null,unit='',effect=''
     (r.id==='grimsel_alpine_cleft'?'<button class="inlineButton" id="saltGrimsel">Check the 1–3 wt% round trip ↗</button>':'')
   right.scrollTop=0
   $('saltRecipe').onclick=()=>reviewBroths.open(selected,'salinity')
+  if($('seOpen'))$('seOpen').onclick=()=>showSelenite(r.id,restore)
   if($('tsOpen'))$('tsOpen').onclick=()=>showTsumeb(restore)
   if($('saltGrimsel'))$('saltGrimsel').onclick=()=>grimselView('salt','all','Z1',restore)
  }
@@ -97,6 +99,8 @@ function showSalinity(selected='supergene_oxidation',back=null,unit='',effect=''
 function openSalinityLink(){
  if(location.hash==='#salinity')showSalinity()
  if(location.hash==='#tsumeb')showTsumeb()
+ if(location.hash==='#selenite'||location.hash==='#naica-split')showSelenite('naica_geothermal')
+ if(location.hash==='#sicily-split')showSelenite('sicily_solfifera')
 }
 window.addEventListener('hashchange',openSalinityLink)
 openSalinityLink()

@@ -6,6 +6,10 @@
 !/.nojekyll
 !/README.md
 !/ROADMAP.md
+!/Vugg-Selenite.json
+!/Selenite-handoff.md
+!/source/occurrences/selenite.cjs
+!/source/occurrences/selenite.js
 !/Vugg-Tsumeb.json
 !/Vugg-Tsumeb-water.csv
 !/Tsumeb-handoff.md

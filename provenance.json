@@ -8,6 +8,8 @@
     "ON"
   ],
   "audits": {
+    "Vugg-Selenite.json": "325264a33eecc1e8e4e18434f01913ce4a43152a598fb08b6e139f991bb2e3e3",
+    "Selenite-handoff.md": "4941c1a37f9dc1843193425d2ec20fa5c3af9721741c04a650dd4bef6c72b33b",
     "Vugg-Tsumeb.json": "e0ab348e48a4c5fd058abb917d2a54ac8b270dfee482d0f5b93e36e7de5e4924",
     "Vugg-Tsumeb-water.csv": "122af0db723d922758b3e0ce57cfa5fd68ecbfc6fe8733a37be7c5c89f936504",
     "Tsumeb-handoff.md": "9262a53423372a4c8f369f7e7b3a888b48294c5a855c3c3d862b61e74f03276d",
@@ -110,7 +112,7 @@
       "staged": 245
     }
   },
-  "archive_sha256": "8302c8f330e881a5504f09af78882a8ab4b1667d0b2f0412011583fe18e9c81f",
+  "archive_sha256": "f551d8fc99ce0e5338e541f1704fdbe800722e5d8e8034077218fa13570d3e44",
   "payload_sha256": {
     "mines.gz": "f695383e35d24a2077b2682a56c9718c577027b54772e9ee5edfcd29da4f3c19",
     "network.gz": "5c43a9b389ecb0095eb4f3f957bb38c37f15ea9c4d660340767e5a7896c84787",

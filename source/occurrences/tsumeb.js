@@ -1,16 +1,17 @@
 // The site and water table are context. Every value in the causal trace is simulated.
-function showTsumeb(back=()=>showSalinity('supergene_oxidation')){
+function showTsumeb(back=()=>showSalinity('supergene_oxidation'),seed=42){
  const {tsumeb,waters}=tsumebData
  const repo='https://github.com/Syntaxswine/mineral-globe/blob/main/'
  const ref=(k,t)=>link(tsumeb.links[k],t)
  const n=(v,d=5)=>v.toFixed(d)
  const nav=(attr,options,chosen)=>options.map(([k,label])=>'<button data-ts-'+attr+'="'+k+'" aria-pressed="'+(chosen===k)+'">'+label+'</button>').join('')
  const table=(labels,rows)=>'<div class="scroll"><table><thead><tr>'+labels.map(v=>'<th>'+v+'</th>').join('')+'</tr></thead><tbody>'+rows.map(r=>'<tr>'+r.map(v=>'<td>'+esc(String(v))+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>'
- let seed=42,tab='split'
- display('Tsumeb · the first selenite layer','<div id="netView"><div id="grView"><div class="netActions"><button id="tsBack" class="inlineButton">← Salinity audit</button><span>Namibia · Vugg '+tsumeb.revision.slice(0,8)+' · simulated step 70</span></div>'+
+ let tab='split'
+ display('Tsumeb · the first selenite layer','<div id="netView"><div id="grView"><div class="netActions"><button id="tsBack" class="inlineButton">← Salinity audit</button><button id="tsCompare" class="inlineButton">Naica &amp; Sicily →</button><span>Namibia · Vugg '+tsumeb.revision.slice(0,8)+' · simulated step 70</span></div>'+
   '<div id="tsTabs" class="stepRail grTabs"></div><div id="tsSeed" class="stepRail"></div><div id="tsBody"></div>'+
   '<div class="netActions">'+link(repo+'Tsumeb-handoff.md','Game handoff')+link(repo+'Vugg-Tsumeb.json','12 replay records')+link(repo+'source/occurrences/tsumeb.cjs','Experiment code')+link(repo+'Vugg-Tsumeb-water.csv','60 mine waters')+'</div></div></div>')
  $('tsBack').onclick=back
+ $('tsCompare').onclick=()=>showSelenite('naica_geothermal',null,seed)
  function paint(){
   const rows=tsumeb.rows.filter(r=>r.seed===seed)
   const [a,b]=rows

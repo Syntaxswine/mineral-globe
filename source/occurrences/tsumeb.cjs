@@ -4,10 +4,10 @@ const fs=require('node:fs'),path=require('node:path'),assert=require('node:asser
 const {run,revision,recipe,html,read,digest}=require('./salinity.cjs')
 const root=path.resolve(__dirname,'../..')
 const eventStep=70
-function probe({seed,field,hydration,stop}){
- const factory=SCENARIOS.supergene_oxidation
+function probe({seed,field,hydration,stop,id='supergene_oxidation',complete=false}){
+ const factory=SCENARIOS[id]
  rng=new SeededRandom(seed)
- const {conditions,events}=factory()
+ const {conditions,events,defaultSteps}=factory()
  const parsed=conditions.fluid.salinity
  if(field!==parsed)conditions.fluid.salinity=field
  const snap=c=>{
@@ -18,14 +18,17 @@ function probe({seed,field,hydration,stop}){
  }
  const obs={seed,field,hydration,parsed,opening:snap(conditions),scale:timeScale}
  const history=[],calls=[],draws=[]
- const dry=events.find(e=>e.type==='supergene_dry_spell')
- const event=dry.apply_fn
- dry.apply_fn=function(c){
-  obs.beforeEvent=snap(c)
-  const result=event.apply(this,arguments)
-  obs.afterEvent=snap(c)
-  return result
+ const trigger=events.find(e=>e.step===stop)
+ if(trigger){
+  const event=trigger.apply_fn
+  trigger.apply_fn=function(c){
+   obs.beforeEvent=snap(c)
+   const result=event.apply(this,arguments)
+   obs.afterEvent=snap(c)
+   return result
+  }
  }
+ if(complete)Object.assign(obs,{id,stop,defaultSteps,event:trigger?.type||null})
  const aw=waterActivityAssessment,si=saturationIndex_selenite,engine=MINERAL_ENGINES.selenite
  const score=computeInitiative,allocate=computeGraduatedAllocations,budget=applyStoichiometricGrowthBudget
  const evalSystem=evaluateCaSO4System,uniform=rng.uniform
@@ -68,8 +71,7 @@ function probe({seed,field,hydration,stop}){
   }
   waterActivityAssessment=function(f,T){
    if(!inside)return aw(f,T)
-   if(!probing)lookups++
-   seen.add(f.salinity)
+   if(!probing){lookups++;seen.add(f.salinity)}
    const result=aw(field===hydration?f:{salinity:hydration},T)
    if(inEngine)obs.aw={value:result.value,wt:result.naclWeightPercentEquivalent,status:result.status,temperatureExact_C:String(T),uncertainty:result.uncertainty}
    return result
@@ -88,6 +90,8 @@ function probe({seed,field,hydration,stop}){
      obs.concentrationProbe={value:altered.concentration,SI:evalSystem(altered,T,P).gypsumSI}
     }finally{probing=false;inEngine=true}
    }
+   if(complete&&inEngine)obs.phaseAssessment={nominal:result.phase.nominalPhase,
+    aw:result.phase.waterActivity.value,uncertainty_C:result.phase.uncertaintyC}
    if(inEngine)obs.system={local:snap({fluid:f,temperature:T,pressure:P}),...species(f,T,P),
     SI:result.gypsumSI,anhydriteSI:result.anhydriteSI,omega:result.gypsumOmega,
     admissible:result.gypsumPrimaryAdmissible,phase:result.phase.phase,boundary_C:result.phase.boundaryC}
@@ -99,6 +103,7 @@ function probe({seed,field,hydration,stop}){
    return v
   }
   MINERAL_ENGINES.selenite=function(cr,c,step){
+   if(at>stop)return engine(cr,c,step)
    inEngine=true
    try{
     const result=engine(cr,c,step)
@@ -109,18 +114,19 @@ function probe({seed,field,hydration,stop}){
   computeInitiative=function(mineral,sigma,f,active){
    const result=score.apply(this,arguments)
    calls.push([result.mineral,result.sigma,result.baseInitiative,result.finalInitiative])
-   if(mineral==='selenite')obs.initiative={sigma,base:result.baseInitiative,final:result.finalInitiative,active:[...active]}
+   if(complete&&at===stop&&mineral==='selenite')obs.modifiers=result.modifiers.map(m=>[m.source,m.value])
+   if(at<=stop&&mineral==='selenite')obs.initiative={sigma,base:result.baseInitiative,final:result.finalInitiative,active:[...active]}
    return result
   }
   computeGraduatedAllocations=function(runs,f){
    const result=allocate.apply(this,arguments)
    const r=runs.find(r=>r.mineral==='selenite')
-   if(r)obs.competition={scaling:result.get(r.crystal_id)?.scaling??1,requested_um:r.desired_thickness_um,
+   if(r&&at<=stop)obs.competition={scaling:result.get(r.crystal_id)?.scaling??1,requested_um:r.desired_thickness_um,
     demand:r.debit_per_species,group:runs.map(x=>x.mineral)}
    return result
   }
   applyStoichiometricGrowthBudget=function(cr,z,c){
-   if(cr.mineral!=='selenite')return budget.apply(this,arguments)
+   if(cr.mineral!=='selenite'||at>stop)return budget.apply(this,arguments)
    obs.capacity=capacity(c,z)
    const altered=Object.assign(Object.create(Object.getPrototypeOf(c.fluid)),c.fluid,{concentration:10*c.fluid.concentration})
    probing=true
@@ -136,22 +142,22 @@ function probe({seed,field,hydration,stop}){
   const oldNuc=sim.nucleate
   sim.nucleate=function(m,pos,sigma){
    const result=oldNuc.apply(this,arguments)
-   if(m==='selenite'){
+   if(m==='selenite'&&at<=stop){
     const addr=this.wall_state.chemistryAddressForCrystal(result)
     obs.nucleation={step:this.step,id:result.crystal_id,sigma,threshold:MINERAL_GATES_selenite.sigma_crit,
      vertex:addr?.vertexIndex,ring:addr?.ringIdx,bulk:snap(this.conditions)}
    }
    return result
   }
-  for(let i=1;i<=stop;i++){
+  for(let i=1;i<=(complete?defaultSteps:stop);i++){
    at=i
    sim.run_step()
    const c=sim.conditions
+   if(i===stop)obs.growth_um=sim.crystals.find(x=>x.mineral==='selenite')?.total_growth_um
    history.push({step:i,state:[c.temperature,c.pressure,ionicStrength(c.fluid)],calls:calls.splice(0),
     crystals:sim.crystals.map(x=>[x.mineral,x.nucleation_step,x.zones.length,x.total_growth_um])})
   }
-  const crystal=sim.crystals.find(x=>x.mineral==='selenite')
-  obs.growth_um=crystal?.total_growth_um
+  if(complete)obs.finalSelenite=sim.crystals.filter(x=>x.mineral==='selenite').map(x=>[x.nucleation_step,x.zones.length,x.total_growth_um])
   obs.hydrationLookups=lookups
   obs.observedPpt=[...seen]
   return {obs,history}
@@ -295,4 +301,5 @@ async function main(){
  else assert.deepEqual(report,JSON.parse(fs.readFileSync(file,'utf8')))
  console.log('Verified the step-70 causal chain, 12 replays and 60 fixed-request budget tests.')
 }
-main().catch(e=>{console.error(e.stack.slice(0,1000));process.exitCode=1})
+module.exports={probe,rounded,sourcePaths,near}
+if(require.main===module)main().catch(e=>{console.error(e.stack.slice(0,1000));process.exitCode=1})
