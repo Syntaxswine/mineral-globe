@@ -1,0 +1,3463 @@
+{
+  "revision": "da1d0b9e0f2845a2d16e503883e3e7144be84174",
+  "game_sha256": "99e9e73d743205370f5e5d4c85ba83e7547fb1b0ee85f814fca2f1491d5f3001",
+  "scenarios_sha256": "4b7bc4d31446196af9c1e454c21b54d5db713f558b7a382db4a6fcb3c5c18b59",
+  "groups": [
+    {
+      "seed": 42,
+      "id": "naica_geothermal",
+      "rows": {
+        "original": {
+          "field": 4,
+          "lookup": 4,
+          "steps": 320,
+          "uses": 118919,
+          "activity": [
+            0.9976
+          ],
+          "firstStep": 1,
+          "first": [
+            [
+              1,
+              1,
+              1,
+              10.4784858064,
+              10.4784858064
+            ]
+          ],
+          "final": [
+            [
+              1,
+              1,
+              320,
+              2845.02298502,
+              4.77555140258
+            ]
+          ],
+          "firstCall": [
+            "selenite",
+            1.32930639309,
+            21.2687994192,
+            21.2687994192
+          ],
+          "firstBudget": [
+            1,
+            [
+              600,
+              500,
+              0,
+              1
+            ],
+            10.4784858064,
+            10.4784858064,
+            [
+              599.966401783,
+              499.973116397,
+              0,
+              1
+            ]
+          ],
+          "budgetCount": 320,
+          "allocationCount": 320,
+          "legacyFirst": "5dfaac1c087c0937bcb1561c684a8bee18a9b45226b775c279f744cfa4efdf76",
+          "legacyFull": "b7a718695e2b9f5679f6f366f2df70bab2dcb7d093a8ebc18d516c56c8d2f54e",
+          "sums": {
+            "selenite": "e96b993c84f7aca3881ebfba4f59dbeb62ed335bf1e2a5569242b2f9f9e497d5",
+            "inventory": "1be8b81cb5d01f2f9430d406e8f9c869f8207bbcebeb9857467cb21081776d51",
+            "budgets": "12fa4590289510e106114183c5a61e90f433c8806763de4ac70087843d311f87",
+            "competition": "3e57669ffed75913a2dd1ebbd5c480255fd238c32d89a993ed043a262d4cf333",
+            "calls": "6d16044f7ab61ebd957bba3c7064027b144d11c04ad808788b3d54710943a9e8",
+            "crystals": "034e3e8b6fa91a427f9e0f4356ac9b2d2067f9e8729d555c9aeb25df2ddb9d84",
+            "state": "ae0f9a7585c86ed2dd71f3c491b69b266e91e602f753998a0340818a46fb2a3e"
+          }
+        },
+        "tenfold": {
+          "field": 40,
+          "lookup": 40,
+          "steps": 320,
+          "uses": 118919,
+          "activity": [
+            0.977
+          ],
+          "firstStep": 1,
+          "first": [
+            [
+              1,
+              1,
+              1,
+              8.74963732461,
+              8.74963732461
+            ]
+          ],
+          "final": [
+            [
+              1,
+              1,
+              320,
+              2333.29701198,
+              3.58460707394
+            ]
+          ],
+          "firstCall": [
+            "selenite",
+            1.2749740336,
+            21.0889435165,
+            20.0889435165
+          ],
+          "firstBudget": [
+            1,
+            [
+              600,
+              500,
+              0,
+              1
+            ],
+            8.74963732461,
+            8.74963732461,
+            [
+              599.971945163,
+              499.97755193,
+              0,
+              1
+            ]
+          ],
+          "budgetCount": 320,
+          "allocationCount": 320,
+          "legacyFirst": "89ef6135a945b99f26d7838f4c1b16ffd12fbb4463ea9501f854b1333bef26be",
+          "legacyFull": "47b0c3261975f0c5f3cc9be91113bfee69ab82417719d5d9c612bc69b406b025",
+          "sums": {
+            "selenite": "015f9384d56877aa772cf68deb6c8e9d15e7e667ed1e82d24deff1225442b107",
+            "inventory": "1be8b81cb5d01f2f9430d406e8f9c869f8207bbcebeb9857467cb21081776d51",
+            "budgets": "196daaf4e36889dc1189933bd4be1dce699c4877f5b0fb42ce841befdb114552",
+            "competition": "cb6b9edde8c17831b30406cce81db23cbb2df8e887378f032102c244de92fb13",
+            "calls": "7416b929b55e42df4a852832ce95edd09a504fb01655ebd7d7a27cdec4dac675",
+            "crystals": "d5eff729b3089c7dfc495559a708fd87f65a466dcba29ea2037cb8212f6ead2e",
+            "state": "ae0f9a7585c86ed2dd71f3c491b69b266e91e602f753998a0340818a46fb2a3e"
+          }
+        },
+        "frozen": {
+          "field": 40,
+          "lookup": 4,
+          "steps": 320,
+          "uses": 118919,
+          "activity": [
+            0.9976
+          ],
+          "firstStep": 1,
+          "first": [
+            [
+              1,
+              1,
+              1,
+              10.4784858064,
+              10.4784858064
+            ]
+          ],
+          "final": [
+            [
+              1,
+              1,
+              320,
+              2845.02298502,
+              4.77555140258
+            ]
+          ],
+          "firstCall": [
+            "selenite",
+            1.32930639309,
+            21.2687994192,
+            21.2687994192
+          ],
+          "firstBudget": [
+            1,
+            [
+              600,
+              500,
+              0,
+              1
+            ],
+            10.4784858064,
+            10.4784858064,
+            [
+              599.966401783,
+              499.973116397,
+              0,
+              1
+            ]
+          ],
+          "budgetCount": 320,
+          "allocationCount": 320,
+          "legacyFirst": "5dfaac1c087c0937bcb1561c684a8bee18a9b45226b775c279f744cfa4efdf76",
+          "legacyFull": "b7a718695e2b9f5679f6f366f2df70bab2dcb7d093a8ebc18d516c56c8d2f54e",
+          "sums": {
+            "selenite": "e96b993c84f7aca3881ebfba4f59dbeb62ed335bf1e2a5569242b2f9f9e497d5",
+            "inventory": "1be8b81cb5d01f2f9430d406e8f9c869f8207bbcebeb9857467cb21081776d51",
+            "budgets": "12fa4590289510e106114183c5a61e90f433c8806763de4ac70087843d311f87",
+            "competition": "3e57669ffed75913a2dd1ebbd5c480255fd238c32d89a993ed043a262d4cf333",
+            "calls": "6d16044f7ab61ebd957bba3c7064027b144d11c04ad808788b3d54710943a9e8",
+            "crystals": "034e3e8b6fa91a427f9e0f4356ac9b2d2067f9e8729d555c9aeb25df2ddb9d84",
+            "state": "ae0f9a7585c86ed2dd71f3c491b69b266e91e602f753998a0340818a46fb2a3e"
+          }
+        },
+        "isolated": {
+          "field": 4,
+          "lookup": 40,
+          "steps": 320,
+          "uses": 118919,
+          "activity": [
+            0.977
+          ],
+          "firstStep": 1,
+          "first": [
+            [
+              1,
+              1,
+              1,
+              8.74963732461,
+              8.74963732461
+            ]
+          ],
+          "final": [
+            [
+              1,
+              1,
+              320,
+              2333.29701198,
+              3.58460707394
+            ]
+          ],
+          "firstCall": [
+            "selenite",
+            1.2749740336,
+            21.0889435165,
+            20.0889435165
+          ],
+          "firstBudget": [
+            1,
+            [
+              600,
+              500,
+              0,
+              1
+            ],
+            8.74963732461,
+            8.74963732461,
+            [
+              599.971945163,
+              499.97755193,
+              0,
+              1
+            ]
+          ],
+          "budgetCount": 320,
+          "allocationCount": 320,
+          "legacyFirst": "89ef6135a945b99f26d7838f4c1b16ffd12fbb4463ea9501f854b1333bef26be",
+          "legacyFull": "47b0c3261975f0c5f3cc9be91113bfee69ab82417719d5d9c612bc69b406b025",
+          "sums": {
+            "selenite": "015f9384d56877aa772cf68deb6c8e9d15e7e667ed1e82d24deff1225442b107",
+            "inventory": "1be8b81cb5d01f2f9430d406e8f9c869f8207bbcebeb9857467cb21081776d51",
+            "budgets": "196daaf4e36889dc1189933bd4be1dce699c4877f5b0fb42ce841befdb114552",
+            "competition": "cb6b9edde8c17831b30406cce81db23cbb2df8e887378f032102c244de92fb13",
+            "calls": "7416b929b55e42df4a852832ce95edd09a504fb01655ebd7d7a27cdec4dac675",
+            "crystals": "d5eff729b3089c7dfc495559a708fd87f65a466dcba29ea2037cb8212f6ead2e",
+            "state": "ae0f9a7585c86ed2dd71f3c491b69b266e91e602f753998a0340818a46fb2a3e"
+          }
+        }
+      },
+      "differencesByArm": {
+        "intervention": {
+          "selenite": {
+            "step": 1,
+            "index": 0,
+            "before": [
+              1,
+              1,
+              1,
+              10.4784858064,
+              10.4784858064
+            ],
+            "after": [
+              1,
+              1,
+              1,
+              8.74963732461,
+              8.74963732461
+            ]
+          },
+          "budgets": {
+            "step": 1,
+            "index": 0,
+            "before": [
+              1,
+              [
+                600,
+                500,
+                0,
+                1
+              ],
+              10.4784858064,
+              10.4784858064,
+              [
+                599.966401783,
+                499.973116397,
+                0,
+                1
+              ]
+            ],
+            "after": [
+              1,
+              [
+                600,
+                500,
+                0,
+                1
+              ],
+              8.74963732461,
+              8.74963732461,
+              [
+                599.971945163,
+                499.97755193,
+                0,
+                1
+              ]
+            ]
+          },
+          "competition": {
+            "step": 1,
+            "index": 0,
+            "before": [
+              1,
+              21.2687994192,
+              10.4784858064,
+              1,
+              [
+                "selenite"
+              ]
+            ],
+            "after": [
+              1,
+              20.0889435165,
+              8.74963732461,
+              1,
+              [
+                "selenite"
+              ]
+            ]
+          },
+          "calls": {
+            "step": 1,
+            "index": 0,
+            "before": [
+              "selenite",
+              1.32930639309,
+              21.2687994192,
+              21.2687994192
+            ],
+            "after": [
+              "selenite",
+              1.2749740336,
+              21.0889435165,
+              20.0889435165
+            ]
+          },
+          "crystals": {
+            "step": 1,
+            "index": 0,
+            "before": [
+              "selenite",
+              1,
+              1,
+              10.4784858064
+            ],
+            "after": [
+              "selenite",
+              1,
+              1,
+              8.74963732461
+            ]
+          }
+        },
+        "necessity": {},
+        "sufficiency": {}
+      }
+    },
+    {
+      "seed": 42,
+      "id": "sicily_solfifera",
+      "rows": {
+        "original": {
+          "field": 5,
+          "lookup": 5,
+          "steps": 200,
+          "uses": 337,
+          "activity": [
+            0.997
+          ],
+          "firstStep": 15,
+          "first": [
+            [
+              5,
+              15,
+              1,
+              13.7528616494,
+              13.7528616494
+            ]
+          ],
+          "final": [
+            [
+              5,
+              15,
+              10,
+              111.669722687,
+              8.81397881952
+            ]
+          ],
+          "firstCall": [
+            "selenite",
+            1.3867246403,
+            21.4511079482,
+            23.4511079482
+          ],
+          "firstBudget": [
+            5,
+            [
+              800,
+              500,
+              400,
+              1
+            ],
+            13.7528616494,
+            13.7528616494,
+            [
+              799.955902824,
+              499.964715658,
+              399.964715658,
+              1
+            ]
+          ],
+          "budgetCount": 10,
+          "allocationCount": 10,
+          "legacyFirst": "5fe9fda7cf29bba47ba23216f5f4f8bf37486911ed3e786c7b3ccb761a1b3321",
+          "legacyFull": "20d3219e6dc5e5425addf08717684095a608cf5c0e1cbf8c85559472fdddf4dc",
+          "sums": {
+            "selenite": "f19591161d993764b02bf3d8ad4b88c5cb673e78f14f31ca4a54decd416f8687",
+            "inventory": "a3390461b2ba0d2e73c00d13526a92b8d66bc8a022673ee1fc02612e8ad069b0",
+            "budgets": "924cfbd56f1d9285811cfe9b76d287e417c43f060d3568bfb2f135bfb5d149b6",
+            "competition": "9c95dc8a6a80dfd65cd74d64a9fa8771d36e51320f750f2ed1ebc71353c824af",
+            "calls": "09f1945783fca696e14f6c489e8757e16360e3f47f88aae7df4a2255a653d672",
+            "crystals": "c729dfca108e4cd13d93c69427cf1ed3a9046f707a963bd1efd67eb24748d044",
+            "state": "9cdc5aa6ea75553f8e7703d608f0154a0952d6ca1858a74d5079cdcdf1c9f28b"
+          }
+        },
+        "tenfold": {
+          "field": 50,
+          "lookup": 50,
+          "steps": 200,
+          "uses": 337,
+          "activity": [
+            0.97
+          ],
+          "firstStep": 15,
+          "first": [
+            [
+              5,
+              15,
+              1,
+              11.1179911815,
+              11.1179911815
+            ]
+          ],
+          "final": [
+            [
+              5,
+              15,
+              10,
+              84.0078466122,
+              0.855089074063
+            ]
+          ],
+          "firstCall": [
+            "selenite",
+            1.31263319956,
+            21.2143941978,
+            23.2143941978
+          ],
+          "firstBudget": [
+            5,
+            [
+              800,
+              500,
+              400,
+              1
+            ],
+            11.1179911815,
+            11.1179911815,
+            [
+              799.964351273,
+              499.971475682,
+              399.971475682,
+              1
+            ]
+          ],
+          "budgetCount": 10,
+          "allocationCount": 10,
+          "legacyFirst": "7b09c8f485e3948e9cf6b8a9708cbdf436fa70cdc707a880c653827c09a50612",
+          "legacyFull": "bb208a7f0862cf1ffcae889dba3b5567319f461f5416d94c67ad94971b3099a5",
+          "sums": {
+            "selenite": "4f939625dd4118f3c86ee70e1ce1bf132a91906e674de8c377b2199c8264d00e",
+            "inventory": "a3390461b2ba0d2e73c00d13526a92b8d66bc8a022673ee1fc02612e8ad069b0",
+            "budgets": "1e40df0b0e16453b3ef075e8c54d6f4a55b9fc11b8611ed83f46b2d2399c62db",
+            "competition": "d74be66542ec5da580763e88c56fcc22e2725afdc5f2d2cf77d9ca9362f12c40",
+            "calls": "70b64cb7644cca0a93577691556a90c86e59b540e0741e20e663c7847311e52b",
+            "crystals": "9d67cfcb2375471d7129d55b9fca688335beb25b7e3c638ff7a174e94f12a675",
+            "state": "9cdc5aa6ea75553f8e7703d608f0154a0952d6ca1858a74d5079cdcdf1c9f28b"
+          }
+        },
+        "frozen": {
+          "field": 50,
+          "lookup": 5,
+          "steps": 200,
+          "uses": 337,
+          "activity": [
+            0.997
+          ],
+          "firstStep": 15,
+          "first": [
+            [
+              5,
+              15,
+              1,
+              13.7528616494,
+              13.7528616494
+            ]
+          ],
+          "final": [
+            [
+              5,
+              15,
+              10,
+              111.669722687,
+              8.81397881952
+            ]
+          ],
+          "firstCall": [
+            "selenite",
+            1.3867246403,
+            21.4511079482,
+            23.4511079482
+          ],
+          "firstBudget": [
+            5,
+            [
+              800,
+              500,
+              400,
+              1
+            ],
+            13.7528616494,
+            13.7528616494,
+            [
+              799.955902824,
+              499.964715658,
+              399.964715658,
+              1
+            ]
+          ],
+          "budgetCount": 10,
+          "allocationCount": 10,
+          "legacyFirst": "5fe9fda7cf29bba47ba23216f5f4f8bf37486911ed3e786c7b3ccb761a1b3321",
+          "legacyFull": "20d3219e6dc5e5425addf08717684095a608cf5c0e1cbf8c85559472fdddf4dc",
+          "sums": {
+            "selenite": "f19591161d993764b02bf3d8ad4b88c5cb673e78f14f31ca4a54decd416f8687",
+            "inventory": "a3390461b2ba0d2e73c00d13526a92b8d66bc8a022673ee1fc02612e8ad069b0",
+            "budgets": "924cfbd56f1d9285811cfe9b76d287e417c43f060d3568bfb2f135bfb5d149b6",
+            "competition": "9c95dc8a6a80dfd65cd74d64a9fa8771d36e51320f750f2ed1ebc71353c824af",
+            "calls": "09f1945783fca696e14f6c489e8757e16360e3f47f88aae7df4a2255a653d672",
+            "crystals": "c729dfca108e4cd13d93c69427cf1ed3a9046f707a963bd1efd67eb24748d044",
+            "state": "9cdc5aa6ea75553f8e7703d608f0154a0952d6ca1858a74d5079cdcdf1c9f28b"
+          }
+        },
+        "isolated": {
+          "field": 5,
+          "lookup": 50,
+          "steps": 200,
+          "uses": 337,
+          "activity": [
+            0.97
+          ],
+          "firstStep": 15,
+          "first": [
+            [
+              5,
+              15,
+              1,
+              11.1179911815,
+              11.1179911815
+            ]
+          ],
+          "final": [
+            [
+              5,
+              15,
+              10,
+              84.0078466122,
+              0.855089074063
+            ]
+          ],
+          "firstCall": [
+            "selenite",
+            1.31263319956,
+            21.2143941978,
+            23.2143941978
+          ],
+          "firstBudget": [
+            5,
+            [
+              800,
+              500,
+              400,
+              1
+            ],
+            11.1179911815,
+            11.1179911815,
+            [
+              799.964351273,
+              499.971475682,
+              399.971475682,
+              1
+            ]
+          ],
+          "budgetCount": 10,
+          "allocationCount": 10,
+          "legacyFirst": "7b09c8f485e3948e9cf6b8a9708cbdf436fa70cdc707a880c653827c09a50612",
+          "legacyFull": "bb208a7f0862cf1ffcae889dba3b5567319f461f5416d94c67ad94971b3099a5",
+          "sums": {
+            "selenite": "4f939625dd4118f3c86ee70e1ce1bf132a91906e674de8c377b2199c8264d00e",
+            "inventory": "a3390461b2ba0d2e73c00d13526a92b8d66bc8a022673ee1fc02612e8ad069b0",
+            "budgets": "1e40df0b0e16453b3ef075e8c54d6f4a55b9fc11b8611ed83f46b2d2399c62db",
+            "competition": "d74be66542ec5da580763e88c56fcc22e2725afdc5f2d2cf77d9ca9362f12c40",
+            "calls": "70b64cb7644cca0a93577691556a90c86e59b540e0741e20e663c7847311e52b",
+            "crystals": "9d67cfcb2375471d7129d55b9fca688335beb25b7e3c638ff7a174e94f12a675",
+            "state": "9cdc5aa6ea75553f8e7703d608f0154a0952d6ca1858a74d5079cdcdf1c9f28b"
+          }
+        }
+      },
+      "differencesByArm": {
+        "intervention": {
+          "selenite": {
+            "step": 15,
+            "index": 0,
+            "before": [
+              5,
+              15,
+              1,
+              13.7528616494,
+              13.7528616494
+            ],
+            "after": [
+              5,
+              15,
+              1,
+              11.1179911815,
+              11.1179911815
+            ]
+          },
+          "budgets": {
+            "step": 15,
+            "index": 0,
+            "before": [
+              5,
+              [
+                800,
+                500,
+                400,
+                1
+              ],
+              13.7528616494,
+              13.7528616494,
+              [
+                799.955902824,
+                499.964715658,
+                399.964715658,
+                1
+              ]
+            ],
+            "after": [
+              5,
+              [
+                800,
+                500,
+                400,
+                1
+              ],
+              11.1179911815,
+              11.1179911815,
+              [
+                799.964351273,
+                499.971475682,
+                399.971475682,
+                1
+              ]
+            ]
+          },
+          "competition": {
+            "step": 15,
+            "index": 0,
+            "before": [
+              5,
+              23.4511079482,
+              13.7528616494,
+              1,
+              [
+                "selenite"
+              ]
+            ],
+            "after": [
+              5,
+              23.2143941978,
+              11.1179911815,
+              1,
+              [
+                "selenite"
+              ]
+            ]
+          },
+          "calls": {
+            "step": 15,
+            "index": 3,
+            "before": [
+              "selenite",
+              1.3867246403,
+              21.4511079482,
+              23.4511079482
+            ],
+            "after": [
+              "selenite",
+              1.31263319956,
+              21.2143941978,
+              23.2143941978
+            ]
+          },
+          "crystals": {
+            "step": 15,
+            "index": 4,
+            "before": [
+              "selenite",
+              15,
+              1,
+              13.7528616494
+            ],
+            "after": [
+              "selenite",
+              15,
+              1,
+              11.1179911815
+            ]
+          }
+        },
+        "necessity": {},
+        "sufficiency": {}
+      }
+    },
+    {
+      "seed": 42,
+      "id": "supergene_oxidation",
+      "rows": {
+        "original": {
+          "field": 2,
+          "lookup": 2,
+          "steps": 200,
+          "uses": 856,
+          "activity": [
+            0.9988
+          ],
+          "firstStep": 70,
+          "first": [
+            [
+              56,
+              70,
+              1,
+              8.7531715776,
+              8.7531715776
+            ]
+          ],
+          "final": [
+            [
+              56,
+              70,
+              131,
+              454.161621145,
+              3.40622794172
+            ]
+          ],
+          "firstCall": [
+            "selenite",
+            1.23282889904,
+            20.9441134319,
+            20.9441134319
+          ],
+          "firstBudget": [
+            56,
+            [
+              564.735184088,
+              479.998588344,
+              466.417164013,
+              1
+            ],
+            8.7531715776,
+            8.7531715776,
+            [
+              564.707117918,
+              479.976131207,
+              466.394706876,
+              1
+            ]
+          ],
+          "budgetCount": 131,
+          "allocationCount": 131,
+          "legacyFirst": "83afa770f604d251046510ed6a05610b953ab64b5728b9fa8b8d8a6c6ca8787d",
+          "legacyFull": "f71c36d3dc3abf0b018bdb4e0b70587586665844daa261d81db8f53879e1211c",
+          "sums": {
+            "selenite": "c5aefd3981a5764d8de2fb9d0feafa25e0f13d46ac3e054eb52743579581e8ed",
+            "inventory": "a6ca5aae2ae6bb444d48814417343dcc73ded9b8fc8d540e6d4d03c7064402d6",
+            "budgets": "df921c7cba05135a657dfcdfd0521d72b3a4fa67ed5bc6e5672077afb2729b7f",
+            "competition": "d0163d6bf19965920517c81c5015c2eff81b97778986b085469bd08793a2d1fb",
+            "calls": "83826bd422d959d215ac064972e3163677aa87bb27506ae8c51175f3718a5c4b",
+            "crystals": "25056cb8967aca9a96cda256f43a489a8d9f8880f668eb29a90f48c92a3dd216",
+            "state": "7aeb314d18bc951918e4fe4b8beab003bcf725cfa96ea0a718c1a785bf74c827"
+          }
+        },
+        "tenfold": {
+          "field": 20,
+          "lookup": 20,
+          "steps": 200,
+          "uses": 856,
+          "activity": [
+            0.989
+          ],
+          "firstStep": 70,
+          "first": [
+            [
+              56,
+              70,
+              1,
+              7.84812056676,
+              7.84812056676
+            ]
+          ],
+          "final": [
+            [
+              56,
+              70,
+              131,
+              367.71471571,
+              2.7437681894
+            ]
+          ],
+          "firstCall": [
+            "selenite",
+            1.20875510721,
+            20.8591644863,
+            20.8591644863
+          ],
+          "firstBudget": [
+            56,
+            [
+              564.735184088,
+              479.998588344,
+              466.417164013,
+              1
+            ],
+            7.84812056676,
+            7.84812056676,
+            [
+              564.710019874,
+              479.978453206,
+              466.397028875,
+              1
+            ]
+          ],
+          "budgetCount": 131,
+          "allocationCount": 131,
+          "legacyFirst": "cf2f9479bfafbe3925c9783bc09867311b546a5d024d9e7ce9f50666c47d1b05",
+          "legacyFull": "1fd15bf78714d1c38379e5e0658849bea8bd7a6246a6225c714302e91159ee89",
+          "sums": {
+            "selenite": "e95b476bbac417520d54829793dbb5cd5e8536aac02ee84a8efb244ce8f41bee",
+            "inventory": "cd097488452d2caef321d43431273d2c580da4a0b72d7bc01a825323a65e1acc",
+            "budgets": "b53cdf799e8e069a282f7c8e2cf0f71c5db3383ee0c0238085d329de2577c7e9",
+            "competition": "d0150c6ba34516c19482d98fc5440e8ba6d15526723e1e9008343d16343739d1",
+            "calls": "512bc437986e26097ce69ffa00a59a6caf18ed635f81af7457ff9c8fb2b00604",
+            "crystals": "1e1bbd7077f2d88ed555ef863e06ca5abb515756693ea979b49f424dae6fc154",
+            "state": "bf377538addb657299bf192b866de56799147abb17ced3626242de529d3db7d2"
+          }
+        },
+        "frozen": {
+          "field": 20,
+          "lookup": 2,
+          "steps": 200,
+          "uses": 856,
+          "activity": [
+            0.9988
+          ],
+          "firstStep": 70,
+          "first": [
+            [
+              56,
+              70,
+              1,
+              8.7531715776,
+              8.7531715776
+            ]
+          ],
+          "final": [
+            [
+              56,
+              70,
+              131,
+              454.161621145,
+              3.40622794172
+            ]
+          ],
+          "firstCall": [
+            "selenite",
+            1.23282889904,
+            20.9441134319,
+            20.9441134319
+          ],
+          "firstBudget": [
+            56,
+            [
+              564.735184088,
+              479.998588344,
+              466.417164013,
+              1
+            ],
+            8.7531715776,
+            8.7531715776,
+            [
+              564.707117918,
+              479.976131207,
+              466.394706876,
+              1
+            ]
+          ],
+          "budgetCount": 131,
+          "allocationCount": 131,
+          "legacyFirst": "83afa770f604d251046510ed6a05610b953ab64b5728b9fa8b8d8a6c6ca8787d",
+          "legacyFull": "f71c36d3dc3abf0b018bdb4e0b70587586665844daa261d81db8f53879e1211c",
+          "sums": {
+            "selenite": "c5aefd3981a5764d8de2fb9d0feafa25e0f13d46ac3e054eb52743579581e8ed",
+            "inventory": "a6ca5aae2ae6bb444d48814417343dcc73ded9b8fc8d540e6d4d03c7064402d6",
+            "budgets": "df921c7cba05135a657dfcdfd0521d72b3a4fa67ed5bc6e5672077afb2729b7f",
+            "competition": "d0163d6bf19965920517c81c5015c2eff81b97778986b085469bd08793a2d1fb",
+            "calls": "83826bd422d959d215ac064972e3163677aa87bb27506ae8c51175f3718a5c4b",
+            "crystals": "25056cb8967aca9a96cda256f43a489a8d9f8880f668eb29a90f48c92a3dd216",
+            "state": "7aeb314d18bc951918e4fe4b8beab003bcf725cfa96ea0a718c1a785bf74c827"
+          }
+        },
+        "isolated": {
+          "field": 2,
+          "lookup": 20,
+          "steps": 200,
+          "uses": 856,
+          "activity": [
+            0.989
+          ],
+          "firstStep": 70,
+          "first": [
+            [
+              56,
+              70,
+              1,
+              7.84812056676,
+              7.84812056676
+            ]
+          ],
+          "final": [
+            [
+              56,
+              70,
+              131,
+              367.71471571,
+              2.7437681894
+            ]
+          ],
+          "firstCall": [
+            "selenite",
+            1.20875510721,
+            20.8591644863,
+            20.8591644863
+          ],
+          "firstBudget": [
+            56,
+            [
+              564.735184088,
+              479.998588344,
+              466.417164013,
+              1
+            ],
+            7.84812056676,
+            7.84812056676,
+            [
+              564.710019874,
+              479.978453206,
+              466.397028875,
+              1
+            ]
+          ],
+          "budgetCount": 131,
+          "allocationCount": 131,
+          "legacyFirst": "cf2f9479bfafbe3925c9783bc09867311b546a5d024d9e7ce9f50666c47d1b05",
+          "legacyFull": "1fd15bf78714d1c38379e5e0658849bea8bd7a6246a6225c714302e91159ee89",
+          "sums": {
+            "selenite": "e95b476bbac417520d54829793dbb5cd5e8536aac02ee84a8efb244ce8f41bee",
+            "inventory": "cd097488452d2caef321d43431273d2c580da4a0b72d7bc01a825323a65e1acc",
+            "budgets": "b53cdf799e8e069a282f7c8e2cf0f71c5db3383ee0c0238085d329de2577c7e9",
+            "competition": "d0150c6ba34516c19482d98fc5440e8ba6d15526723e1e9008343d16343739d1",
+            "calls": "512bc437986e26097ce69ffa00a59a6caf18ed635f81af7457ff9c8fb2b00604",
+            "crystals": "1e1bbd7077f2d88ed555ef863e06ca5abb515756693ea979b49f424dae6fc154",
+            "state": "bf377538addb657299bf192b866de56799147abb17ced3626242de529d3db7d2"
+          }
+        }
+      },
+      "differencesByArm": {
+        "intervention": {
+          "selenite": {
+            "step": 70,
+            "index": 0,
+            "before": [
+              56,
+              70,
+              1,
+              8.7531715776,
+              8.7531715776
+            ],
+            "after": [
+              56,
+              70,
+              1,
+              7.84812056676,
+              7.84812056676
+            ]
+          },
+          "inventory": {
+            "step": 193,
+            "index": 0,
+            "before": 583.803923016,
+            "after": 583.803923017
+          },
+          "budgets": {
+            "step": 70,
+            "index": 0,
+            "before": [
+              56,
+              [
+                564.735184088,
+                479.998588344,
+                466.417164013,
+                1
+              ],
+              8.7531715776,
+              8.7531715776,
+              [
+                564.707117918,
+                479.976131207,
+                466.394706876,
+                1
+              ]
+            ],
+            "after": [
+              56,
+              [
+                564.735184088,
+                479.998588344,
+                466.417164013,
+                1
+              ],
+              7.84812056676,
+              7.84812056676,
+              [
+                564.710019874,
+                479.978453206,
+                466.397028875,
+                1
+              ]
+            ]
+          },
+          "competition": {
+            "step": 70,
+            "index": 0,
+            "before": [
+              56,
+              20.9441134319,
+              8.7531715776,
+              1,
+              [
+                "cerussite",
+                "selenite"
+              ]
+            ],
+            "after": [
+              56,
+              20.8591644863,
+              7.84812056676,
+              1,
+              [
+                "cerussite",
+                "selenite"
+              ]
+            ]
+          },
+          "calls": {
+            "step": 70,
+            "index": 4,
+            "before": [
+              "selenite",
+              1.23282889904,
+              20.9441134319,
+              20.9441134319
+            ],
+            "after": [
+              "selenite",
+              1.20875510721,
+              20.8591644863,
+              20.8591644863
+            ]
+          },
+          "crystals": {
+            "step": 70,
+            "index": 55,
+            "before": [
+              "selenite",
+              70,
+              1,
+              8.7531715776
+            ],
+            "after": [
+              "selenite",
+              70,
+              1,
+              7.84812056676
+            ]
+          },
+          "state": {
+            "step": 186,
+            "index": 2,
+            "before": 0.101141256789,
+            "after": 0.10114125679
+          }
+        },
+        "necessity": {},
+        "sufficiency": {}
+      }
+    },
+    {
+      "seed": 7,
+      "id": "naica_geothermal",
+      "rows": {
+        "original": {
+          "field": 4,
+          "lookup": 4,
+          "steps": 320,
+          "uses": 118919,
+          "activity": [
+            0.9976
+          ],
+          "firstStep": 1,
+          "first": [
+            [
+              1,
+              1,
+              1,
+              6.98481435565,
+              6.98481435565
+            ]
+          ],
+          "final": [
+            [
+              1,
+              1,
+              320,
+              2809.20127709,
+              7.52561759928
+            ]
+          ],
+          "firstCall": [
+            "selenite",
+            1.32930639309,
+            21.2687994192,
+            21.2687994192
+          ],
+          "firstBudget": [
+            1,
+            [
+              600,
+              500,
+              0,
+              1
+            ],
+            6.98481435565,
+            6.98481435565,
+            [
+              599.977603891,
+              499.98207976,
+              0,
+              1
+            ]
+          ],
+          "budgetCount": 320,
+          "allocationCount": 320,
+          "legacyFirst": "24635ea8fcdf34da1dea5f9d91e51c07772f5fa681068769912fe5c94e8e4d5f",
+          "legacyFull": "7aa8de3ef56d1cef3ea0f250673226222d2b5af2cdaed7daf0127c637c26d6fd",
+          "sums": {
+            "selenite": "ff3eb58f271ac4fa036807f338e4274a2bbab4481a80db438d1fcf4607d8c404",
+            "inventory": "1be8b81cb5d01f2f9430d406e8f9c869f8207bbcebeb9857467cb21081776d51",
+            "budgets": "b89b01c134a2ac277962715d0c7cbe1cf253eaf868f913288a932b2f48fe76da",
+            "competition": "c46562de2e59b6bfdc56b529d66c6541e3dcd52b65108e1a96728589f37e4a5d",
+            "calls": "d8a749ac13cebfdf63f94ac01c4388172f0426b842d6a13b2cdc10bb347c412e",
+            "crystals": "8e09ccbd56fe7b99e06cf842c784b8ef16bbdc4c5d41615b0175ab1118add09b",
+            "state": "a41ace8827a129f973031d71d3be352a57b711d25481d40afbf08171947b2f25"
+          }
+        },
+        "tenfold": {
+          "field": 40,
+          "lookup": 40,
+          "steps": 320,
+          "uses": 118919,
+          "activity": [
+            0.977
+          ],
+          "firstStep": 1,
+          "first": [
+            [
+              1,
+              1,
+              1,
+              5.83238776297,
+              5.83238776297
+            ]
+          ],
+          "final": [
+            [
+              1,
+              1,
+              320,
+              2302.99139507,
+              5.64744939091
+            ]
+          ],
+          "firstCall": [
+            "selenite",
+            1.2749740336,
+            21.0889435165,
+            20.0889435165
+          ],
+          "firstBudget": [
+            1,
+            [
+              600,
+              500,
+              0,
+              1
+            ],
+            5.83238776297,
+            5.83238776297,
+            [
+              599.981299032,
+              499.985036426,
+              0,
+              1
+            ]
+          ],
+          "budgetCount": 320,
+          "allocationCount": 320,
+          "legacyFirst": "e23ac4bbb80a8af460280181d22de6f04ddfec40f93f542b329bbb8b564e032c",
+          "legacyFull": "4738d44b6efdf63b8149f5c85f4fb5631cb4e31c7b94f8f89c909edf117dc0e4",
+          "sums": {
+            "selenite": "6e77989f5ab1382a13dbe8ee749cc15e6d6d3f5fa254a88637cfb49c3c888fd0",
+            "inventory": "1be8b81cb5d01f2f9430d406e8f9c869f8207bbcebeb9857467cb21081776d51",
+            "budgets": "7b977cb7151fe1786ec476ab193369b3949588fedc7f95e44e05726f0df30b14",
+            "competition": "96f90325ec0df00c09f7a0d1e4bac2c86edf2d67f90bde08a96b330e7c4ab76c",
+            "calls": "8ec5cbcf47be157c53de2f1aa0e1e021cc3965756585934bb82a80d646ef043c",
+            "crystals": "3294a74eb8c64cc3ef8c82a9064f95eed9d086db2c83e15b7ebcc67f7fc51c33",
+            "state": "a41ace8827a129f973031d71d3be352a57b711d25481d40afbf08171947b2f25"
+          }
+        },
+        "frozen": {
+          "field": 40,
+          "lookup": 4,
+          "steps": 320,
+          "uses": 118919,
+          "activity": [
+            0.9976
+          ],
+          "firstStep": 1,
+          "first": [
+            [
+              1,
+              1,
+              1,
+              6.98481435565,
+              6.98481435565
+            ]
+          ],
+          "final": [
+            [
+              1,
+              1,
+              320,
+              2809.20127709,
+              7.52561759928
+            ]
+          ],
+          "firstCall": [
+            "selenite",
+            1.32930639309,
+            21.2687994192,
+            21.2687994192
+          ],
+          "firstBudget": [
+            1,
+            [
+              600,
+              500,
+              0,
+              1
+            ],
+            6.98481435565,
+            6.98481435565,
+            [
+              599.977603891,
+              499.98207976,
+              0,
+              1
+            ]
+          ],
+          "budgetCount": 320,
+          "allocationCount": 320,
+          "legacyFirst": "24635ea8fcdf34da1dea5f9d91e51c07772f5fa681068769912fe5c94e8e4d5f",
+          "legacyFull": "7aa8de3ef56d1cef3ea0f250673226222d2b5af2cdaed7daf0127c637c26d6fd",
+          "sums": {
+            "selenite": "ff3eb58f271ac4fa036807f338e4274a2bbab4481a80db438d1fcf4607d8c404",
+            "inventory": "1be8b81cb5d01f2f9430d406e8f9c869f8207bbcebeb9857467cb21081776d51",
+            "budgets": "b89b01c134a2ac277962715d0c7cbe1cf253eaf868f913288a932b2f48fe76da",
+            "competition": "c46562de2e59b6bfdc56b529d66c6541e3dcd52b65108e1a96728589f37e4a5d",
+            "calls": "d8a749ac13cebfdf63f94ac01c4388172f0426b842d6a13b2cdc10bb347c412e",
+            "crystals": "8e09ccbd56fe7b99e06cf842c784b8ef16bbdc4c5d41615b0175ab1118add09b",
+            "state": "a41ace8827a129f973031d71d3be352a57b711d25481d40afbf08171947b2f25"
+          }
+        },
+        "isolated": {
+          "field": 4,
+          "lookup": 40,
+          "steps": 320,
+          "uses": 118919,
+          "activity": [
+            0.977
+          ],
+          "firstStep": 1,
+          "first": [
+            [
+              1,
+              1,
+              1,
+              5.83238776297,
+              5.83238776297
+            ]
+          ],
+          "final": [
+            [
+              1,
+              1,
+              320,
+              2302.99139507,
+              5.64744939091
+            ]
+          ],
+          "firstCall": [
+            "selenite",
+            1.2749740336,
+            21.0889435165,
+            20.0889435165
+          ],
+          "firstBudget": [
+            1,
+            [
+              600,
+              500,
+              0,
+              1
+            ],
+            5.83238776297,
+            5.83238776297,
+            [
+              599.981299032,
+              499.985036426,
+              0,
+              1
+            ]
+          ],
+          "budgetCount": 320,
+          "allocationCount": 320,
+          "legacyFirst": "e23ac4bbb80a8af460280181d22de6f04ddfec40f93f542b329bbb8b564e032c",
+          "legacyFull": "4738d44b6efdf63b8149f5c85f4fb5631cb4e31c7b94f8f89c909edf117dc0e4",
+          "sums": {
+            "selenite": "6e77989f5ab1382a13dbe8ee749cc15e6d6d3f5fa254a88637cfb49c3c888fd0",
+            "inventory": "1be8b81cb5d01f2f9430d406e8f9c869f8207bbcebeb9857467cb21081776d51",
+            "budgets": "7b977cb7151fe1786ec476ab193369b3949588fedc7f95e44e05726f0df30b14",
+            "competition": "96f90325ec0df00c09f7a0d1e4bac2c86edf2d67f90bde08a96b330e7c4ab76c",
+            "calls": "8ec5cbcf47be157c53de2f1aa0e1e021cc3965756585934bb82a80d646ef043c",
+            "crystals": "3294a74eb8c64cc3ef8c82a9064f95eed9d086db2c83e15b7ebcc67f7fc51c33",
+            "state": "a41ace8827a129f973031d71d3be352a57b711d25481d40afbf08171947b2f25"
+          }
+        }
+      },
+      "differencesByArm": {
+        "intervention": {
+          "selenite": {
+            "step": 1,
+            "index": 0,
+            "before": [
+              1,
+              1,
+              1,
+              6.98481435565,
+              6.98481435565
+            ],
+            "after": [
+              1,
+              1,
+              1,
+              5.83238776297,
+              5.83238776297
+            ]
+          },
+          "budgets": {
+            "step": 1,
+            "index": 0,
+            "before": [
+              1,
+              [
+                600,
+                500,
+                0,
+                1
+              ],
+              6.98481435565,
+              6.98481435565,
+              [
+                599.977603891,
+                499.98207976,
+                0,
+                1
+              ]
+            ],
+            "after": [
+              1,
+              [
+                600,
+                500,
+                0,
+                1
+              ],
+              5.83238776297,
+              5.83238776297,
+              [
+                599.981299032,
+                499.985036426,
+                0,
+                1
+              ]
+            ]
+          },
+          "competition": {
+            "step": 1,
+            "index": 0,
+            "before": [
+              1,
+              21.2687994192,
+              6.98481435565,
+              1,
+              [
+                "selenite"
+              ]
+            ],
+            "after": [
+              1,
+              20.0889435165,
+              5.83238776297,
+              1,
+              [
+                "selenite"
+              ]
+            ]
+          },
+          "calls": {
+            "step": 1,
+            "index": 0,
+            "before": [
+              "selenite",
+              1.32930639309,
+              21.2687994192,
+              21.2687994192
+            ],
+            "after": [
+              "selenite",
+              1.2749740336,
+              21.0889435165,
+              20.0889435165
+            ]
+          },
+          "crystals": {
+            "step": 1,
+            "index": 0,
+            "before": [
+              "selenite",
+              1,
+              1,
+              6.98481435565
+            ],
+            "after": [
+              "selenite",
+              1,
+              1,
+              5.83238776297
+            ]
+          }
+        },
+        "necessity": {},
+        "sufficiency": {}
+      }
+    },
+    {
+      "seed": 7,
+      "id": "sicily_solfifera",
+      "rows": {
+        "original": {
+          "field": 5,
+          "lookup": 5,
+          "steps": 200,
+          "uses": 337,
+          "activity": [
+            0.997
+          ],
+          "firstStep": 15,
+          "first": [
+            [
+              6,
+              15,
+              1,
+              11.0916040327,
+              11.0916040327
+            ]
+          ],
+          "final": [
+            [
+              6,
+              15,
+              10,
+              123.3025375,
+              13.7088948002
+            ]
+          ],
+          "firstCall": [
+            "selenite",
+            1.3867246403,
+            21.4511079482,
+            23.4511079482
+          ],
+          "firstBudget": [
+            6,
+            [
+              800,
+              500,
+              400,
+              1
+            ],
+            11.0916040327,
+            11.0916040327,
+            [
+              799.964435881,
+              499.971543381,
+              399.971543381,
+              1
+            ]
+          ],
+          "budgetCount": 10,
+          "allocationCount": 10,
+          "legacyFirst": "de4db38a6592cbe7d1355241fce0f6d40f65a3a78cb811a570c43915e83720be",
+          "legacyFull": "ef9dd20977571d4b7bec71caba95bd3e75384dbe86f1cb294190dc30578537a3",
+          "sums": {
+            "selenite": "60a7405d82c1997a477fcb9dc832329cf484c8a8cc095c672f28eb90101fe573",
+            "inventory": "a3390461b2ba0d2e73c00d13526a92b8d66bc8a022673ee1fc02612e8ad069b0",
+            "budgets": "bdce5adf94b6ff2d098f7da2ba915d6f6b758f79bd0ba2d49de4d662734420c1",
+            "competition": "ae04e433720869f07701da880509ceea6ae0b81e498ee364d918ddb359196b6c",
+            "calls": "f6b435d714e435046aa538a9c555a6cca7fb7096f90ca687214bbeae7c199e53",
+            "crystals": "a3e1e05525874f687d9e5e60eaa7af4365ba1c4a5734a5ac109cc019ef469077",
+            "state": "9cdc5aa6ea75553f8e7703d608f0154a0952d6ca1858a74d5079cdcdf1c9f28b"
+          }
+        },
+        "tenfold": {
+          "field": 50,
+          "lookup": 50,
+          "steps": 200,
+          "uses": 337,
+          "activity": [
+            0.97
+          ],
+          "firstStep": 15,
+          "first": [
+            [
+              6,
+              15,
+              1,
+              8.96659611413,
+              8.96659611413
+            ]
+          ],
+          "final": [
+            [
+              6,
+              15,
+              10,
+              99.683420724,
+              11.0831118018
+            ]
+          ],
+          "firstCall": [
+            "selenite",
+            1.31263319956,
+            21.2143941978,
+            23.2143941978
+          ],
+          "firstBudget": [
+            6,
+            [
+              800,
+              500,
+              400,
+              1
+            ],
+            8.96659611413,
+            8.96659611413,
+            [
+              799.971249506,
+              499.976995301,
+              399.976995301,
+              1
+            ]
+          ],
+          "budgetCount": 10,
+          "allocationCount": 10,
+          "legacyFirst": "d2ade087d31aad701b530f5fa04a3323d12f4a5dbdcb49cfe47bc8e870c807e1",
+          "legacyFull": "8a19694388d77871c8af843f4305b8290ff52f876c5b204e9f7f87b1d5edbb57",
+          "sums": {
+            "selenite": "180e3f9fc5d6178efa8cb39c3b93245b4658f6e0adafa6eca5b3fd5ef8054bea",
+            "inventory": "a3390461b2ba0d2e73c00d13526a92b8d66bc8a022673ee1fc02612e8ad069b0",
+            "budgets": "352632b0e4c4b7e5c2a5e73752479f9414e4337fbcd8c19e027e74dbca4a1a32",
+            "competition": "0310852f8213cad82c986dee9c002997f86105b2e06e286d7e2325d42ef4ca25",
+            "calls": "690eac56aac477b30782e3cdb133ebae3ecea40c093c4643a02330c8dbdde9e8",
+            "crystals": "3066dfa9e09b293300caea966df7dc0db405880d37613f06389f73c4ed4b9f16",
+            "state": "9cdc5aa6ea75553f8e7703d608f0154a0952d6ca1858a74d5079cdcdf1c9f28b"
+          }
+        },
+        "frozen": {
+          "field": 50,
+          "lookup": 5,
+          "steps": 200,
+          "uses": 337,
+          "activity": [
+            0.997
+          ],
+          "firstStep": 15,
+          "first": [
+            [
+              6,
+              15,
+              1,
+              11.0916040327,
+              11.0916040327
+            ]
+          ],
+          "final": [
+            [
+              6,
+              15,
+              10,
+              123.3025375,
+              13.7088948002
+            ]
+          ],
+          "firstCall": [
+            "selenite",
+            1.3867246403,
+            21.4511079482,
+            23.4511079482
+          ],
+          "firstBudget": [
+            6,
+            [
+              800,
+              500,
+              400,
+              1
+            ],
+            11.0916040327,
+            11.0916040327,
+            [
+              799.964435881,
+              499.971543381,
+              399.971543381,
+              1
+            ]
+          ],
+          "budgetCount": 10,
+          "allocationCount": 10,
+          "legacyFirst": "de4db38a6592cbe7d1355241fce0f6d40f65a3a78cb811a570c43915e83720be",
+          "legacyFull": "ef9dd20977571d4b7bec71caba95bd3e75384dbe86f1cb294190dc30578537a3",
+          "sums": {
+            "selenite": "60a7405d82c1997a477fcb9dc832329cf484c8a8cc095c672f28eb90101fe573",
+            "inventory": "a3390461b2ba0d2e73c00d13526a92b8d66bc8a022673ee1fc02612e8ad069b0",
+            "budgets": "bdce5adf94b6ff2d098f7da2ba915d6f6b758f79bd0ba2d49de4d662734420c1",
+            "competition": "ae04e433720869f07701da880509ceea6ae0b81e498ee364d918ddb359196b6c",
+            "calls": "f6b435d714e435046aa538a9c555a6cca7fb7096f90ca687214bbeae7c199e53",
+            "crystals": "a3e1e05525874f687d9e5e60eaa7af4365ba1c4a5734a5ac109cc019ef469077",
+            "state": "9cdc5aa6ea75553f8e7703d608f0154a0952d6ca1858a74d5079cdcdf1c9f28b"
+          }
+        },
+        "isolated": {
+          "field": 5,
+          "lookup": 50,
+          "steps": 200,
+          "uses": 337,
+          "activity": [
+            0.97
+          ],
+          "firstStep": 15,
+          "first": [
+            [
+              6,
+              15,
+              1,
+              8.96659611413,
+              8.96659611413
+            ]
+          ],
+          "final": [
+            [
+              6,
+              15,
+              10,
+              99.683420724,
+              11.0831118018
+            ]
+          ],
+          "firstCall": [
+            "selenite",
+            1.31263319956,
+            21.2143941978,
+            23.2143941978
+          ],
+          "firstBudget": [
+            6,
+            [
+              800,
+              500,
+              400,
+              1
+            ],
+            8.96659611413,
+            8.96659611413,
+            [
+              799.971249506,
+              499.976995301,
+              399.976995301,
+              1
+            ]
+          ],
+          "budgetCount": 10,
+          "allocationCount": 10,
+          "legacyFirst": "d2ade087d31aad701b530f5fa04a3323d12f4a5dbdcb49cfe47bc8e870c807e1",
+          "legacyFull": "8a19694388d77871c8af843f4305b8290ff52f876c5b204e9f7f87b1d5edbb57",
+          "sums": {
+            "selenite": "180e3f9fc5d6178efa8cb39c3b93245b4658f6e0adafa6eca5b3fd5ef8054bea",
+            "inventory": "a3390461b2ba0d2e73c00d13526a92b8d66bc8a022673ee1fc02612e8ad069b0",
+            "budgets": "352632b0e4c4b7e5c2a5e73752479f9414e4337fbcd8c19e027e74dbca4a1a32",
+            "competition": "0310852f8213cad82c986dee9c002997f86105b2e06e286d7e2325d42ef4ca25",
+            "calls": "690eac56aac477b30782e3cdb133ebae3ecea40c093c4643a02330c8dbdde9e8",
+            "crystals": "3066dfa9e09b293300caea966df7dc0db405880d37613f06389f73c4ed4b9f16",
+            "state": "9cdc5aa6ea75553f8e7703d608f0154a0952d6ca1858a74d5079cdcdf1c9f28b"
+          }
+        }
+      },
+      "differencesByArm": {
+        "intervention": {
+          "selenite": {
+            "step": 15,
+            "index": 0,
+            "before": [
+              6,
+              15,
+              1,
+              11.0916040327,
+              11.0916040327
+            ],
+            "after": [
+              6,
+              15,
+              1,
+              8.96659611413,
+              8.96659611413
+            ]
+          },
+          "budgets": {
+            "step": 15,
+            "index": 0,
+            "before": [
+              6,
+              [
+                800,
+                500,
+                400,
+                1
+              ],
+              11.0916040327,
+              11.0916040327,
+              [
+                799.964435881,
+                499.971543381,
+                399.971543381,
+                1
+              ]
+            ],
+            "after": [
+              6,
+              [
+                800,
+                500,
+                400,
+                1
+              ],
+              8.96659611413,
+              8.96659611413,
+              [
+                799.971249506,
+                499.976995301,
+                399.976995301,
+                1
+              ]
+            ]
+          },
+          "competition": {
+            "step": 15,
+            "index": 0,
+            "before": [
+              6,
+              23.4511079482,
+              11.0916040327,
+              1,
+              [
+                "selenite"
+              ]
+            ],
+            "after": [
+              6,
+              23.2143941978,
+              8.96659611413,
+              1,
+              [
+                "selenite"
+              ]
+            ]
+          },
+          "calls": {
+            "step": 15,
+            "index": 5,
+            "before": [
+              "selenite",
+              1.3867246403,
+              21.4511079482,
+              23.4511079482
+            ],
+            "after": [
+              "selenite",
+              1.31263319956,
+              21.2143941978,
+              23.2143941978
+            ]
+          },
+          "crystals": {
+            "step": 15,
+            "index": 5,
+            "before": [
+              "selenite",
+              15,
+              1,
+              11.0916040327
+            ],
+            "after": [
+              "selenite",
+              15,
+              1,
+              8.96659611413
+            ]
+          }
+        },
+        "necessity": {},
+        "sufficiency": {}
+      }
+    },
+    {
+      "seed": 7,
+      "id": "supergene_oxidation",
+      "rows": {
+        "original": {
+          "field": 2,
+          "lookup": 2,
+          "steps": 200,
+          "uses": 856,
+          "activity": [
+            0.9988
+          ],
+          "firstStep": 70,
+          "first": [
+            [
+              54,
+              70,
+              1,
+              8.09204401368,
+              8.09204401368
+            ]
+          ],
+          "final": [
+            [
+              54,
+              70,
+              131,
+              469.785605933,
+              4.61830212237
+            ]
+          ],
+          "firstCall": [
+            "selenite",
+            1.23261537878,
+            20.943367242,
+            20.943367242
+          ],
+          "firstBudget": [
+            54,
+            [
+              564.830744336,
+              479.999993471,
+              466.418569176,
+              1
+            ],
+            8.09204401368,
+            8.09204401368,
+            [
+              564.804798006,
+              479.979232523,
+              466.397808228,
+              1
+            ]
+          ],
+          "budgetCount": 131,
+          "allocationCount": 131,
+          "legacyFirst": "63894abc8aac3b4e0b8ad4f7ce6bced5ebe298511001e06f3f794c0d0a2e48db",
+          "legacyFull": "69a378c596ed295a21da9d2d63d7fb18b80dd0664b8f3c03c123944ef05075c8",
+          "sums": {
+            "selenite": "61446767d255b36617d2a829e67da8c8198bb7cd727ee29a292d7b6a86f953d2",
+            "inventory": "b36c2b34eb2e7d43ac69c99ff550742fbe35eb2db460c9ede33ce7032d658156",
+            "budgets": "95018be725242b71c1387d5d89afcab3090b2463ab4698c6c703d0bf097c0533",
+            "competition": "3fec3657581e3fd9a03476260c72ad575caf73abadbb57c64b42b8b787c18d38",
+            "calls": "90c751a1c85847daeb7a59f5226f36514336ab89d1cc9c265c4e4de3dfc83cb1",
+            "crystals": "7a850a38fdb204139322abe43005b5ff89d2d5bbfd2ba2b7bbeb31ebd3a2b430",
+            "state": "05e31c04e376ab00b656f18135424945894e292ec9db5f2cb369952fe55d8edb"
+          }
+        },
+        "tenfold": {
+          "field": 20,
+          "lookup": 20,
+          "steps": 200,
+          "uses": 856,
+          "activity": [
+            0.989
+          ],
+          "firstStep": 70,
+          "first": [
+            [
+              54,
+              70,
+              1,
+              7.25472859379,
+              7.25472859379
+            ]
+          ],
+          "final": [
+            [
+              54,
+              70,
+              131,
+              383.823049034,
+              3.84241393147
+            ]
+          ],
+          "firstCall": [
+            "selenite",
+            1.20854575641,
+            20.8584184159,
+            20.8584184159
+          ],
+          "firstBudget": [
+            54,
+            [
+              564.830744336,
+              479.999993471,
+              466.418569176,
+              1
+            ],
+            7.25472859379,
+            7.25472859379,
+            [
+              564.807482774,
+              479.981380739,
+              466.399956444,
+              1
+            ]
+          ],
+          "budgetCount": 131,
+          "allocationCount": 131,
+          "legacyFirst": "7339b5597079be5ebbdfcf7e10184ab4f3e088860ceeea87ee6755e2995229b2",
+          "legacyFull": "45b7d9556e7423cb61f43fb9eb963fc0c5ffde3d73d1470c06accec3005556dc",
+          "sums": {
+            "selenite": "26c0332f13ae337ec671f34844f3e588888ef6002b5c0785b002f4a7c2910ede",
+            "inventory": "0f4206e5b047150e6eb07114312cee59af869bdc8eed95ead99f0def357b3a7d",
+            "budgets": "33a283a0f8c17bcc7a361afe70ece9e779d273fd0b2f9dc41d9e56957cabcee1",
+            "competition": "8fd7c2de7b0a65ae890ce0057a63d6bd385e091625a1e31f24c7f415cc48ee15",
+            "calls": "da0930aa6ab7ae19c65e471c503b8ffd71a17ceb8cc5f084b6f4d55d202b3661",
+            "crystals": "9ffbacb660bc2882799011db27181ccd4c9ba5dd70948143bb10748a08a20822",
+            "state": "92f1480c5b48c767e916212a68dafc5a562eefbd9842e47344e7f66242ba2995"
+          }
+        },
+        "frozen": {
+          "field": 20,
+          "lookup": 2,
+          "steps": 200,
+          "uses": 856,
+          "activity": [
+            0.9988
+          ],
+          "firstStep": 70,
+          "first": [
+            [
+              54,
+              70,
+              1,
+              8.09204401368,
+              8.09204401368
+            ]
+          ],
+          "final": [
+            [
+              54,
+              70,
+              131,
+              469.785605933,
+              4.61830212237
+            ]
+          ],
+          "firstCall": [
+            "selenite",
+            1.23261537878,
+            20.943367242,
+            20.943367242
+          ],
+          "firstBudget": [
+            54,
+            [
+              564.830744336,
+              479.999993471,
+              466.418569176,
+              1
+            ],
+            8.09204401368,
+            8.09204401368,
+            [
+              564.804798006,
+              479.979232523,
+              466.397808228,
+              1
+            ]
+          ],
+          "budgetCount": 131,
+          "allocationCount": 131,
+          "legacyFirst": "63894abc8aac3b4e0b8ad4f7ce6bced5ebe298511001e06f3f794c0d0a2e48db",
+          "legacyFull": "69a378c596ed295a21da9d2d63d7fb18b80dd0664b8f3c03c123944ef05075c8",
+          "sums": {
+            "selenite": "61446767d255b36617d2a829e67da8c8198bb7cd727ee29a292d7b6a86f953d2",
+            "inventory": "b36c2b34eb2e7d43ac69c99ff550742fbe35eb2db460c9ede33ce7032d658156",
+            "budgets": "95018be725242b71c1387d5d89afcab3090b2463ab4698c6c703d0bf097c0533",
+            "competition": "3fec3657581e3fd9a03476260c72ad575caf73abadbb57c64b42b8b787c18d38",
+            "calls": "90c751a1c85847daeb7a59f5226f36514336ab89d1cc9c265c4e4de3dfc83cb1",
+            "crystals": "7a850a38fdb204139322abe43005b5ff89d2d5bbfd2ba2b7bbeb31ebd3a2b430",
+            "state": "05e31c04e376ab00b656f18135424945894e292ec9db5f2cb369952fe55d8edb"
+          }
+        },
+        "isolated": {
+          "field": 2,
+          "lookup": 20,
+          "steps": 200,
+          "uses": 856,
+          "activity": [
+            0.989
+          ],
+          "firstStep": 70,
+          "first": [
+            [
+              54,
+              70,
+              1,
+              7.25472859379,
+              7.25472859379
+            ]
+          ],
+          "final": [
+            [
+              54,
+              70,
+              131,
+              383.823049034,
+              3.84241393147
+            ]
+          ],
+          "firstCall": [
+            "selenite",
+            1.20854575641,
+            20.8584184159,
+            20.8584184159
+          ],
+          "firstBudget": [
+            54,
+            [
+              564.830744336,
+              479.999993471,
+              466.418569176,
+              1
+            ],
+            7.25472859379,
+            7.25472859379,
+            [
+              564.807482774,
+              479.981380739,
+              466.399956444,
+              1
+            ]
+          ],
+          "budgetCount": 131,
+          "allocationCount": 131,
+          "legacyFirst": "7339b5597079be5ebbdfcf7e10184ab4f3e088860ceeea87ee6755e2995229b2",
+          "legacyFull": "45b7d9556e7423cb61f43fb9eb963fc0c5ffde3d73d1470c06accec3005556dc",
+          "sums": {
+            "selenite": "26c0332f13ae337ec671f34844f3e588888ef6002b5c0785b002f4a7c2910ede",
+            "inventory": "0f4206e5b047150e6eb07114312cee59af869bdc8eed95ead99f0def357b3a7d",
+            "budgets": "33a283a0f8c17bcc7a361afe70ece9e779d273fd0b2f9dc41d9e56957cabcee1",
+            "competition": "8fd7c2de7b0a65ae890ce0057a63d6bd385e091625a1e31f24c7f415cc48ee15",
+            "calls": "da0930aa6ab7ae19c65e471c503b8ffd71a17ceb8cc5f084b6f4d55d202b3661",
+            "crystals": "9ffbacb660bc2882799011db27181ccd4c9ba5dd70948143bb10748a08a20822",
+            "state": "92f1480c5b48c767e916212a68dafc5a562eefbd9842e47344e7f66242ba2995"
+          }
+        }
+      },
+      "differencesByArm": {
+        "intervention": {
+          "selenite": {
+            "step": 70,
+            "index": 0,
+            "before": [
+              54,
+              70,
+              1,
+              8.09204401368,
+              8.09204401368
+            ],
+            "after": [
+              54,
+              70,
+              1,
+              7.25472859379,
+              7.25472859379
+            ]
+          },
+          "inventory": {
+            "step": 151,
+            "index": 0,
+            "before": 578.278237491,
+            "after": 578.278237492
+          },
+          "budgets": {
+            "step": 70,
+            "index": 0,
+            "before": [
+              54,
+              [
+                564.830744336,
+                479.999993471,
+                466.418569176,
+                1
+              ],
+              8.09204401368,
+              8.09204401368,
+              [
+                564.804798006,
+                479.979232523,
+                466.397808228,
+                1
+              ]
+            ],
+            "after": [
+              54,
+              [
+                564.830744336,
+                479.999993471,
+                466.418569176,
+                1
+              ],
+              7.25472859379,
+              7.25472859379,
+              [
+                564.807482774,
+                479.981380739,
+                466.399956444,
+                1
+              ]
+            ]
+          },
+          "competition": {
+            "step": 70,
+            "index": 0,
+            "before": [
+              54,
+              20.943367242,
+              8.09204401368,
+              1,
+              [
+                "selenite"
+              ]
+            ],
+            "after": [
+              54,
+              20.8584184159,
+              7.25472859379,
+              1,
+              [
+                "selenite"
+              ]
+            ]
+          },
+          "calls": {
+            "step": 70,
+            "index": 43,
+            "before": [
+              "selenite",
+              1.23261537878,
+              20.943367242,
+              20.943367242
+            ],
+            "after": [
+              "selenite",
+              1.20854575641,
+              20.8584184159,
+              20.8584184159
+            ]
+          },
+          "crystals": {
+            "step": 70,
+            "index": 53,
+            "before": [
+              "selenite",
+              70,
+              1,
+              8.09204401368
+            ],
+            "after": [
+              "selenite",
+              70,
+              1,
+              7.25472859379
+            ]
+          },
+          "state": {
+            "step": 160,
+            "index": 2,
+            "before": 0.101633892656,
+            "after": 0.101633892657
+          }
+        },
+        "necessity": {},
+        "sufficiency": {}
+      }
+    },
+    {
+      "seed": 289,
+      "id": "naica_geothermal",
+      "rows": {
+        "original": {
+          "field": 4,
+          "lookup": 4,
+          "steps": 320,
+          "uses": 118919,
+          "activity": [
+            0.9976
+          ],
+          "firstStep": 1,
+          "first": [
+            [
+              1,
+              1,
+              1,
+              7.00415046557,
+              7.00415046557
+            ]
+          ],
+          "final": [
+            [
+              1,
+              1,
+              320,
+              2813.69230469,
+              4.6867428741
+            ]
+          ],
+          "firstCall": [
+            "selenite",
+            1.32930639309,
+            21.2687994192,
+            21.2687994192
+          ],
+          "firstBudget": [
+            1,
+            [
+              600,
+              500,
+              0,
+              1
+            ],
+            7.00415046557,
+            7.00415046557,
+            [
+              599.977541892,
+              499.982030152,
+              0,
+              1
+            ]
+          ],
+          "budgetCount": 320,
+          "allocationCount": 320,
+          "legacyFirst": "6a43e1ebe29bbab555b120eb0f768ca6d4445794ddb8bb7e2aed94fff02390d3",
+          "legacyFull": "03a30c7d735787ba7afcd2cdb5e85c3af896f6a20b15ef8010f6e5f7214af2ca",
+          "sums": {
+            "selenite": "4bc22e55b8916f6dc2d2cb25b94e71cb94d09bc172b65f4f812dba28b0165d0b",
+            "inventory": "1be8b81cb5d01f2f9430d406e8f9c869f8207bbcebeb9857467cb21081776d51",
+            "budgets": "813e49acaf022f3288fdef4d5fb5f9fcb52f281f22b509a335d107b72ea04161",
+            "competition": "122d95fab10ca090b4e2cd258593d857706f845e0d062dfc3d2a5c78f1684a86",
+            "calls": "14114015260ea84ebdd032787e56f5c526525f87e9ff218c8b2dd0bde6f00ad2",
+            "crystals": "6d9946112e26ff2ee0380e4968901ee13dc8a5088fb815379a82571d931c6b89",
+            "state": "077e96518fa7e2cb7241bf30ac5b87b13f569e84c34c9e6c89fce74cd4d6e3f4"
+          }
+        },
+        "tenfold": {
+          "field": 40,
+          "lookup": 40,
+          "steps": 320,
+          "uses": 118919,
+          "activity": [
+            0.977
+          ],
+          "firstStep": 1,
+          "first": [
+            [
+              1,
+              1,
+              1,
+              5.84853360238,
+              5.84853360238
+            ]
+          ],
+          "final": [
+            [
+              1,
+              1,
+              320,
+              2306.90031179,
+              3.51641914725
+            ]
+          ],
+          "firstCall": [
+            "selenite",
+            1.2749740336,
+            21.0889435165,
+            20.0889435165
+          ],
+          "firstBudget": [
+            1,
+            [
+              600,
+              500,
+              0,
+              1
+            ],
+            5.84853360238,
+            5.84853360238,
+            [
+              599.981247262,
+              499.984995002,
+              0,
+              1
+            ]
+          ],
+          "budgetCount": 320,
+          "allocationCount": 320,
+          "legacyFirst": "3517ebf6d19fe7f6f7e794f87005dbac97cbf0317f803eb9f0c89395614f676f",
+          "legacyFull": "ee049b5916b37c2b78341d741122373a0ddeff07b548bbc0133c464545cc6c5b",
+          "sums": {
+            "selenite": "29d9f3a371025ca511a6d071ed05addc2476031a215e43186365a2f38d0affb6",
+            "inventory": "1be8b81cb5d01f2f9430d406e8f9c869f8207bbcebeb9857467cb21081776d51",
+            "budgets": "2b47150bb8b467866b6d78cff9ce0739ac765f71adc1e6fc3c44ab8dc05fd345",
+            "competition": "5308ff441e427aeeb9b8411b269058af69099a529a90623f0cf8d3cc7ef0fc86",
+            "calls": "abf1d6041197b096693bd7704d49e6252469c5dd2dfca5637e852d15fc51a687",
+            "crystals": "25ea853ac3f6c98087bbd5af2f0f21769abd0004da9a127dd96a1a59c25c5080",
+            "state": "077e96518fa7e2cb7241bf30ac5b87b13f569e84c34c9e6c89fce74cd4d6e3f4"
+          }
+        },
+        "frozen": {
+          "field": 40,
+          "lookup": 4,
+          "steps": 320,
+          "uses": 118919,
+          "activity": [
+            0.9976
+          ],
+          "firstStep": 1,
+          "first": [
+            [
+              1,
+              1,
+              1,
+              7.00415046557,
+              7.00415046557
+            ]
+          ],
+          "final": [
+            [
+              1,
+              1,
+              320,
+              2813.69230469,
+              4.6867428741
+            ]
+          ],
+          "firstCall": [
+            "selenite",
+            1.32930639309,
+            21.2687994192,
+            21.2687994192
+          ],
+          "firstBudget": [
+            1,
+            [
+              600,
+              500,
+              0,
+              1
+            ],
+            7.00415046557,
+            7.00415046557,
+            [
+              599.977541892,
+              499.982030152,
+              0,
+              1
+            ]
+          ],
+          "budgetCount": 320,
+          "allocationCount": 320,
+          "legacyFirst": "6a43e1ebe29bbab555b120eb0f768ca6d4445794ddb8bb7e2aed94fff02390d3",
+          "legacyFull": "03a30c7d735787ba7afcd2cdb5e85c3af896f6a20b15ef8010f6e5f7214af2ca",
+          "sums": {
+            "selenite": "4bc22e55b8916f6dc2d2cb25b94e71cb94d09bc172b65f4f812dba28b0165d0b",
+            "inventory": "1be8b81cb5d01f2f9430d406e8f9c869f8207bbcebeb9857467cb21081776d51",
+            "budgets": "813e49acaf022f3288fdef4d5fb5f9fcb52f281f22b509a335d107b72ea04161",
+            "competition": "122d95fab10ca090b4e2cd258593d857706f845e0d062dfc3d2a5c78f1684a86",
+            "calls": "14114015260ea84ebdd032787e56f5c526525f87e9ff218c8b2dd0bde6f00ad2",
+            "crystals": "6d9946112e26ff2ee0380e4968901ee13dc8a5088fb815379a82571d931c6b89",
+            "state": "077e96518fa7e2cb7241bf30ac5b87b13f569e84c34c9e6c89fce74cd4d6e3f4"
+          }
+        },
+        "isolated": {
+          "field": 4,
+          "lookup": 40,
+          "steps": 320,
+          "uses": 118919,
+          "activity": [
+            0.977
+          ],
+          "firstStep": 1,
+          "first": [
+            [
+              1,
+              1,
+              1,
+              5.84853360238,
+              5.84853360238
+            ]
+          ],
+          "final": [
+            [
+              1,
+              1,
+              320,
+              2306.90031179,
+              3.51641914725
+            ]
+          ],
+          "firstCall": [
+            "selenite",
+            1.2749740336,
+            21.0889435165,
+            20.0889435165
+          ],
+          "firstBudget": [
+            1,
+            [
+              600,
+              500,
+              0,
+              1
+            ],
+            5.84853360238,
+            5.84853360238,
+            [
+              599.981247262,
+              499.984995002,
+              0,
+              1
+            ]
+          ],
+          "budgetCount": 320,
+          "allocationCount": 320,
+          "legacyFirst": "3517ebf6d19fe7f6f7e794f87005dbac97cbf0317f803eb9f0c89395614f676f",
+          "legacyFull": "ee049b5916b37c2b78341d741122373a0ddeff07b548bbc0133c464545cc6c5b",
+          "sums": {
+            "selenite": "29d9f3a371025ca511a6d071ed05addc2476031a215e43186365a2f38d0affb6",
+            "inventory": "1be8b81cb5d01f2f9430d406e8f9c869f8207bbcebeb9857467cb21081776d51",
+            "budgets": "2b47150bb8b467866b6d78cff9ce0739ac765f71adc1e6fc3c44ab8dc05fd345",
+            "competition": "5308ff441e427aeeb9b8411b269058af69099a529a90623f0cf8d3cc7ef0fc86",
+            "calls": "abf1d6041197b096693bd7704d49e6252469c5dd2dfca5637e852d15fc51a687",
+            "crystals": "25ea853ac3f6c98087bbd5af2f0f21769abd0004da9a127dd96a1a59c25c5080",
+            "state": "077e96518fa7e2cb7241bf30ac5b87b13f569e84c34c9e6c89fce74cd4d6e3f4"
+          }
+        }
+      },
+      "differencesByArm": {
+        "intervention": {
+          "selenite": {
+            "step": 1,
+            "index": 0,
+            "before": [
+              1,
+              1,
+              1,
+              7.00415046557,
+              7.00415046557
+            ],
+            "after": [
+              1,
+              1,
+              1,
+              5.84853360238,
+              5.84853360238
+            ]
+          },
+          "budgets": {
+            "step": 1,
+            "index": 0,
+            "before": [
+              1,
+              [
+                600,
+                500,
+                0,
+                1
+              ],
+              7.00415046557,
+              7.00415046557,
+              [
+                599.977541892,
+                499.982030152,
+                0,
+                1
+              ]
+            ],
+            "after": [
+              1,
+              [
+                600,
+                500,
+                0,
+                1
+              ],
+              5.84853360238,
+              5.84853360238,
+              [
+                599.981247262,
+                499.984995002,
+                0,
+                1
+              ]
+            ]
+          },
+          "competition": {
+            "step": 1,
+            "index": 0,
+            "before": [
+              1,
+              21.2687994192,
+              7.00415046557,
+              1,
+              [
+                "selenite"
+              ]
+            ],
+            "after": [
+              1,
+              20.0889435165,
+              5.84853360238,
+              1,
+              [
+                "selenite"
+              ]
+            ]
+          },
+          "calls": {
+            "step": 1,
+            "index": 0,
+            "before": [
+              "selenite",
+              1.32930639309,
+              21.2687994192,
+              21.2687994192
+            ],
+            "after": [
+              "selenite",
+              1.2749740336,
+              21.0889435165,
+              20.0889435165
+            ]
+          },
+          "crystals": {
+            "step": 1,
+            "index": 0,
+            "before": [
+              "selenite",
+              1,
+              1,
+              7.00415046557
+            ],
+            "after": [
+              "selenite",
+              1,
+              1,
+              5.84853360238
+            ]
+          }
+        },
+        "necessity": {},
+        "sufficiency": {}
+      }
+    },
+    {
+      "seed": 289,
+      "id": "sicily_solfifera",
+      "rows": {
+        "original": {
+          "field": 5,
+          "lookup": 5,
+          "steps": 200,
+          "uses": 337,
+          "activity": [
+            0.997
+          ],
+          "firstStep": 15,
+          "first": [
+            [
+              7,
+              15,
+              1,
+              14.9582573694,
+              14.9582573694
+            ]
+          ],
+          "final": [
+            [
+              7,
+              15,
+              10,
+              113.425325987,
+              8.94592290165
+            ]
+          ],
+          "firstCall": [
+            "selenite",
+            1.3867246403,
+            21.4511079482,
+            23.4511079482
+          ],
+          "firstBudget": [
+            7,
+            [
+              800,
+              500,
+              400,
+              1
+            ],
+            14.9582573694,
+            14.9582573694,
+            [
+              799.952037844,
+              499.961623095,
+              399.961623095,
+              1
+            ]
+          ],
+          "budgetCount": 10,
+          "allocationCount": 10,
+          "legacyFirst": "e0723a48927b90b036ae5d85c453db563dceab960311c938c21eceeba3bfdde2",
+          "legacyFull": "d52ebffcc982e836213bb11133d104bbeff269cab4db90878464948394b1ebb1",
+          "sums": {
+            "selenite": "47019a19e1c15f90253cb90af51054218ed6f65d9d21239ef8955119de907d7a",
+            "inventory": "a3390461b2ba0d2e73c00d13526a92b8d66bc8a022673ee1fc02612e8ad069b0",
+            "budgets": "2cb6900a2b95d0e262d43ba8e43efc3fe160110cadd2de8d71d83de7979cd452",
+            "competition": "307c465b11a2e93c6eac03968dd92e04454b5d0da0e1d625a9be2fec65d0a6c9",
+            "calls": "49140e73e4f9768d5f619b86e370527fdf97084030c95546b7d7430ce6f1e5c3",
+            "crystals": "f1888d5ca9c0c22c5dfee05a569a0e964ee63ac05c50de76ee7f03d72c7d85e1",
+            "state": "9cdc5aa6ea75553f8e7703d608f0154a0952d6ca1858a74d5079cdcdf1c9f28b"
+          }
+        },
+        "tenfold": {
+          "field": 50,
+          "lookup": 50,
+          "steps": 200,
+          "uses": 337,
+          "activity": [
+            0.97
+          ],
+          "firstStep": 15,
+          "first": [
+            [
+              7,
+              15,
+              1,
+              12.0924486672,
+              12.0924486672
+            ]
+          ],
+          "final": [
+            [
+              7,
+              15,
+              10,
+              91.6978188204,
+              7.23241491179
+            ]
+          ],
+          "firstCall": [
+            "selenite",
+            1.31263319956,
+            21.2143941978,
+            23.2143941978
+          ],
+          "firstBudget": [
+            7,
+            [
+              800,
+              500,
+              400,
+              1
+            ],
+            12.0924486672,
+            12.0924486672,
+            [
+              799.961226773,
+              499.968975614,
+              399.968975614,
+              1
+            ]
+          ],
+          "budgetCount": 10,
+          "allocationCount": 10,
+          "legacyFirst": "944f3fae3f9ccb90c9ad544849dd565af8605ab0eaf900a1eafc6f6c3eaa4cea",
+          "legacyFull": "1f226cd9de6906c45b21903c711a5591f40c5c3838dae372523c815722d81126",
+          "sums": {
+            "selenite": "b6d1c7d23fa04ab6cbd8dabae274b930f0964ae624f8294a1119af7d183d5c63",
+            "inventory": "a3390461b2ba0d2e73c00d13526a92b8d66bc8a022673ee1fc02612e8ad069b0",
+            "budgets": "e1aa2bd053e23ae786b0a4a32478f76da8504aabdadb4385d4b09dabece0cbde",
+            "competition": "63806ad0429e95f315a4629a5cde8c6948cad02b3225c55f0dfb0caf21f7cba6",
+            "calls": "8a7c168ea74cc985f06b90c5c06385803803bc9571ffdabfde314fc64146e241",
+            "crystals": "e4830cfbdd149239cbbb39128639f6dbb8447fc694c684276180c9f1cffc91a3",
+            "state": "9cdc5aa6ea75553f8e7703d608f0154a0952d6ca1858a74d5079cdcdf1c9f28b"
+          }
+        },
+        "frozen": {
+          "field": 50,
+          "lookup": 5,
+          "steps": 200,
+          "uses": 337,
+          "activity": [
+            0.997
+          ],
+          "firstStep": 15,
+          "first": [
+            [
+              7,
+              15,
+              1,
+              14.9582573694,
+              14.9582573694
+            ]
+          ],
+          "final": [
+            [
+              7,
+              15,
+              10,
+              113.425325987,
+              8.94592290165
+            ]
+          ],
+          "firstCall": [
+            "selenite",
+            1.3867246403,
+            21.4511079482,
+            23.4511079482
+          ],
+          "firstBudget": [
+            7,
+            [
+              800,
+              500,
+              400,
+              1
+            ],
+            14.9582573694,
+            14.9582573694,
+            [
+              799.952037844,
+              499.961623095,
+              399.961623095,
+              1
+            ]
+          ],
+          "budgetCount": 10,
+          "allocationCount": 10,
+          "legacyFirst": "e0723a48927b90b036ae5d85c453db563dceab960311c938c21eceeba3bfdde2",
+          "legacyFull": "d52ebffcc982e836213bb11133d104bbeff269cab4db90878464948394b1ebb1",
+          "sums": {
+            "selenite": "47019a19e1c15f90253cb90af51054218ed6f65d9d21239ef8955119de907d7a",
+            "inventory": "a3390461b2ba0d2e73c00d13526a92b8d66bc8a022673ee1fc02612e8ad069b0",
+            "budgets": "2cb6900a2b95d0e262d43ba8e43efc3fe160110cadd2de8d71d83de7979cd452",
+            "competition": "307c465b11a2e93c6eac03968dd92e04454b5d0da0e1d625a9be2fec65d0a6c9",
+            "calls": "49140e73e4f9768d5f619b86e370527fdf97084030c95546b7d7430ce6f1e5c3",
+            "crystals": "f1888d5ca9c0c22c5dfee05a569a0e964ee63ac05c50de76ee7f03d72c7d85e1",
+            "state": "9cdc5aa6ea75553f8e7703d608f0154a0952d6ca1858a74d5079cdcdf1c9f28b"
+          }
+        },
+        "isolated": {
+          "field": 5,
+          "lookup": 50,
+          "steps": 200,
+          "uses": 337,
+          "activity": [
+            0.97
+          ],
+          "firstStep": 15,
+          "first": [
+            [
+              7,
+              15,
+              1,
+              12.0924486672,
+              12.0924486672
+            ]
+          ],
+          "final": [
+            [
+              7,
+              15,
+              10,
+              91.6978188204,
+              7.23241491179
+            ]
+          ],
+          "firstCall": [
+            "selenite",
+            1.31263319956,
+            21.2143941978,
+            23.2143941978
+          ],
+          "firstBudget": [
+            7,
+            [
+              800,
+              500,
+              400,
+              1
+            ],
+            12.0924486672,
+            12.0924486672,
+            [
+              799.961226773,
+              499.968975614,
+              399.968975614,
+              1
+            ]
+          ],
+          "budgetCount": 10,
+          "allocationCount": 10,
+          "legacyFirst": "944f3fae3f9ccb90c9ad544849dd565af8605ab0eaf900a1eafc6f6c3eaa4cea",
+          "legacyFull": "1f226cd9de6906c45b21903c711a5591f40c5c3838dae372523c815722d81126",
+          "sums": {
+            "selenite": "b6d1c7d23fa04ab6cbd8dabae274b930f0964ae624f8294a1119af7d183d5c63",
+            "inventory": "a3390461b2ba0d2e73c00d13526a92b8d66bc8a022673ee1fc02612e8ad069b0",
+            "budgets": "e1aa2bd053e23ae786b0a4a32478f76da8504aabdadb4385d4b09dabece0cbde",
+            "competition": "63806ad0429e95f315a4629a5cde8c6948cad02b3225c55f0dfb0caf21f7cba6",
+            "calls": "8a7c168ea74cc985f06b90c5c06385803803bc9571ffdabfde314fc64146e241",
+            "crystals": "e4830cfbdd149239cbbb39128639f6dbb8447fc694c684276180c9f1cffc91a3",
+            "state": "9cdc5aa6ea75553f8e7703d608f0154a0952d6ca1858a74d5079cdcdf1c9f28b"
+          }
+        }
+      },
+      "differencesByArm": {
+        "intervention": {
+          "selenite": {
+            "step": 15,
+            "index": 0,
+            "before": [
+              7,
+              15,
+              1,
+              14.9582573694,
+              14.9582573694
+            ],
+            "after": [
+              7,
+              15,
+              1,
+              12.0924486672,
+              12.0924486672
+            ]
+          },
+          "budgets": {
+            "step": 15,
+            "index": 0,
+            "before": [
+              7,
+              [
+                800,
+                500,
+                400,
+                1
+              ],
+              14.9582573694,
+              14.9582573694,
+              [
+                799.952037844,
+                499.961623095,
+                399.961623095,
+                1
+              ]
+            ],
+            "after": [
+              7,
+              [
+                800,
+                500,
+                400,
+                1
+              ],
+              12.0924486672,
+              12.0924486672,
+              [
+                799.961226773,
+                499.968975614,
+                399.968975614,
+                1
+              ]
+            ]
+          },
+          "competition": {
+            "step": 15,
+            "index": 0,
+            "before": [
+              7,
+              23.4511079482,
+              14.9582573694,
+              1,
+              [
+                "selenite"
+              ]
+            ],
+            "after": [
+              7,
+              23.2143941978,
+              12.0924486672,
+              1,
+              [
+                "selenite"
+              ]
+            ]
+          },
+          "calls": {
+            "step": 15,
+            "index": 6,
+            "before": [
+              "selenite",
+              1.3867246403,
+              21.4511079482,
+              23.4511079482
+            ],
+            "after": [
+              "selenite",
+              1.31263319956,
+              21.2143941978,
+              23.2143941978
+            ]
+          },
+          "crystals": {
+            "step": 15,
+            "index": 6,
+            "before": [
+              "selenite",
+              15,
+              1,
+              14.9582573694
+            ],
+            "after": [
+              "selenite",
+              15,
+              1,
+              12.0924486672
+            ]
+          }
+        },
+        "necessity": {},
+        "sufficiency": {}
+      }
+    },
+    {
+      "seed": 289,
+      "id": "supergene_oxidation",
+      "rows": {
+        "original": {
+          "field": 2,
+          "lookup": 2,
+          "steps": 200,
+          "uses": 857,
+          "activity": [
+            0.9988
+          ],
+          "firstStep": 70,
+          "first": [
+            [
+              54,
+              70,
+              1,
+              6.97667039716,
+              6.97667039716
+            ]
+          ],
+          "final": [
+            [
+              54,
+              70,
+              8,
+              31.8441635646,
+              0.638044953712
+            ],
+            [
+              58,
+              78,
+              123,
+              397.670725855,
+              2.72213918122
+            ]
+          ],
+          "firstCall": [
+            "selenite",
+            1.23272318163,
+            20.943743997,
+            20.943743997
+          ],
+          "firstBudget": [
+            54,
+            [
+              564.694132724,
+              479.976535332,
+              466.395111524,
+              1
+            ],
+            6.97667039716,
+            6.97667039716,
+            [
+              564.671762728,
+              479.958635987,
+              466.377212179,
+              1
+            ]
+          ],
+          "budgetCount": 131,
+          "allocationCount": 131,
+          "legacyFirst": "ff5524d14c07dd86a5d5e92642813f208bbd01790376cda67b1cf7adace8c72c",
+          "legacyFull": "eac8a7bd051335e7030d0979d536c497f444fb2b8aac56f3063c74641f8bd0ec",
+          "sums": {
+            "selenite": "13d6e904323e84f49a5d236132f42048d45640398eb919fcf13e56c93c6b93a4",
+            "inventory": "4ff2c8b76d5b0ed2486b3a70f043431db225c16118e7cee87716e5ab8fcbd1f1",
+            "budgets": "e62a7d0f07e54e46f3c9acee77edbc3db8c6e4f1341019d5979c0aed9b213159",
+            "competition": "eaa9416ae6db63f379eb11034ae50ba929474b9b21272c41e745567b5bd62985",
+            "calls": "10a322b787ecba310eecd064f535d03349e70d00b01c500ab2c874308146a195",
+            "crystals": "0acb8eef33792eec1920f933730266af6a04eaf0eadfa14070fc0fe8cb6c47fe",
+            "state": "ff712ec77e74a3bfafc295380d504aff9999427565e3715469937b064b6ac97a"
+          }
+        },
+        "tenfold": {
+          "field": 20,
+          "lookup": 20,
+          "steps": 200,
+          "uses": 857,
+          "activity": [
+            0.989
+          ],
+          "firstStep": 70,
+          "first": [
+            [
+              54,
+              70,
+              1,
+              6.25503833973,
+              6.25503833973
+            ]
+          ],
+          "final": [
+            [
+              54,
+              70,
+              8,
+              28.2153224139,
+              0.548712614698
+            ],
+            [
+              58,
+              78,
+              123,
+              315.901589939,
+              2.11211858051
+            ]
+          ],
+          "firstCall": [
+            "selenite",
+            1.20865145417,
+            20.8587951105,
+            20.8587951105
+          ],
+          "firstBudget": [
+            54,
+            [
+              564.694132724,
+              479.976535332,
+              466.395111524,
+              1
+            ],
+            6.25503833973,
+            6.25503833973,
+            [
+              564.674076569,
+              479.960487406,
+              466.379063598,
+              1
+            ]
+          ],
+          "budgetCount": 131,
+          "allocationCount": 131,
+          "legacyFirst": "9642b3cf0fe09208cbbc8d56772f96941d32204d58ef47333a5e3b994251527f",
+          "legacyFull": "b55e15672f6f872c6bc955a78de9a17979e18e05aa1114a357961152e44721e1",
+          "sums": {
+            "selenite": "0588113e810dcb8a49bd18398d4d5bbd7fae06d194a1b075cd4499a97caa55b1",
+            "inventory": "4ff2c8b76d5b0ed2486b3a70f043431db225c16118e7cee87716e5ab8fcbd1f1",
+            "budgets": "62dc5fa46132bf6ff28dd5fac665a251885a0fb6b02685d7ce7939643b6b90f3",
+            "competition": "ff2c316a779936838c7ee2fc2ae5b4200f01ae1a4e84197f6ffb9bd19d03089e",
+            "calls": "2014556ccfbb39a74264d45089df659dbc2a748e20c06ded716b1009240355a0",
+            "crystals": "6103d7998ced81ca1623d477e748188ef8724e7b641d2e68c752f4a94419f621",
+            "state": "ff712ec77e74a3bfafc295380d504aff9999427565e3715469937b064b6ac97a"
+          }
+        },
+        "frozen": {
+          "field": 20,
+          "lookup": 2,
+          "steps": 200,
+          "uses": 857,
+          "activity": [
+            0.9988
+          ],
+          "firstStep": 70,
+          "first": [
+            [
+              54,
+              70,
+              1,
+              6.97667039716,
+              6.97667039716
+            ]
+          ],
+          "final": [
+            [
+              54,
+              70,
+              8,
+              31.8441635646,
+              0.638044953712
+            ],
+            [
+              58,
+              78,
+              123,
+              397.670725855,
+              2.72213918122
+            ]
+          ],
+          "firstCall": [
+            "selenite",
+            1.23272318163,
+            20.943743997,
+            20.943743997
+          ],
+          "firstBudget": [
+            54,
+            [
+              564.694132724,
+              479.976535332,
+              466.395111524,
+              1
+            ],
+            6.97667039716,
+            6.97667039716,
+            [
+              564.671762728,
+              479.958635987,
+              466.377212179,
+              1
+            ]
+          ],
+          "budgetCount": 131,
+          "allocationCount": 131,
+          "legacyFirst": "ff5524d14c07dd86a5d5e92642813f208bbd01790376cda67b1cf7adace8c72c",
+          "legacyFull": "eac8a7bd051335e7030d0979d536c497f444fb2b8aac56f3063c74641f8bd0ec",
+          "sums": {
+            "selenite": "13d6e904323e84f49a5d236132f42048d45640398eb919fcf13e56c93c6b93a4",
+            "inventory": "4ff2c8b76d5b0ed2486b3a70f043431db225c16118e7cee87716e5ab8fcbd1f1",
+            "budgets": "e62a7d0f07e54e46f3c9acee77edbc3db8c6e4f1341019d5979c0aed9b213159",
+            "competition": "eaa9416ae6db63f379eb11034ae50ba929474b9b21272c41e745567b5bd62985",
+            "calls": "10a322b787ecba310eecd064f535d03349e70d00b01c500ab2c874308146a195",
+            "crystals": "0acb8eef33792eec1920f933730266af6a04eaf0eadfa14070fc0fe8cb6c47fe",
+            "state": "ff712ec77e74a3bfafc295380d504aff9999427565e3715469937b064b6ac97a"
+          }
+        },
+        "isolated": {
+          "field": 2,
+          "lookup": 20,
+          "steps": 200,
+          "uses": 857,
+          "activity": [
+            0.989
+          ],
+          "firstStep": 70,
+          "first": [
+            [
+              54,
+              70,
+              1,
+              6.25503833973,
+              6.25503833973
+            ]
+          ],
+          "final": [
+            [
+              54,
+              70,
+              8,
+              28.2153224139,
+              0.548712614698
+            ],
+            [
+              58,
+              78,
+              123,
+              315.901589939,
+              2.11211858051
+            ]
+          ],
+          "firstCall": [
+            "selenite",
+            1.20865145417,
+            20.8587951105,
+            20.8587951105
+          ],
+          "firstBudget": [
+            54,
+            [
+              564.694132724,
+              479.976535332,
+              466.395111524,
+              1
+            ],
+            6.25503833973,
+            6.25503833973,
+            [
+              564.674076569,
+              479.960487406,
+              466.379063598,
+              1
+            ]
+          ],
+          "budgetCount": 131,
+          "allocationCount": 131,
+          "legacyFirst": "9642b3cf0fe09208cbbc8d56772f96941d32204d58ef47333a5e3b994251527f",
+          "legacyFull": "b55e15672f6f872c6bc955a78de9a17979e18e05aa1114a357961152e44721e1",
+          "sums": {
+            "selenite": "0588113e810dcb8a49bd18398d4d5bbd7fae06d194a1b075cd4499a97caa55b1",
+            "inventory": "4ff2c8b76d5b0ed2486b3a70f043431db225c16118e7cee87716e5ab8fcbd1f1",
+            "budgets": "62dc5fa46132bf6ff28dd5fac665a251885a0fb6b02685d7ce7939643b6b90f3",
+            "competition": "ff2c316a779936838c7ee2fc2ae5b4200f01ae1a4e84197f6ffb9bd19d03089e",
+            "calls": "2014556ccfbb39a74264d45089df659dbc2a748e20c06ded716b1009240355a0",
+            "crystals": "6103d7998ced81ca1623d477e748188ef8724e7b641d2e68c752f4a94419f621",
+            "state": "ff712ec77e74a3bfafc295380d504aff9999427565e3715469937b064b6ac97a"
+          }
+        }
+      },
+      "differencesByArm": {
+        "intervention": {
+          "selenite": {
+            "step": 70,
+            "index": 0,
+            "before": [
+              54,
+              70,
+              1,
+              6.97667039716,
+              6.97667039716
+            ],
+            "after": [
+              54,
+              70,
+              1,
+              6.25503833973,
+              6.25503833973
+            ]
+          },
+          "budgets": {
+            "step": 70,
+            "index": 0,
+            "before": [
+              54,
+              [
+                564.694132724,
+                479.976535332,
+                466.395111524,
+                1
+              ],
+              6.97667039716,
+              6.97667039716,
+              [
+                564.671762728,
+                479.958635987,
+                466.377212179,
+                1
+              ]
+            ],
+            "after": [
+              54,
+              [
+                564.694132724,
+                479.976535332,
+                466.395111524,
+                1
+              ],
+              6.25503833973,
+              6.25503833973,
+              [
+                564.674076569,
+                479.960487406,
+                466.379063598,
+                1
+              ]
+            ]
+          },
+          "competition": {
+            "step": 70,
+            "index": 0,
+            "before": [
+              54,
+              20.943743997,
+              6.97667039716,
+              1,
+              [
+                "selenite"
+              ]
+            ],
+            "after": [
+              54,
+              20.8587951105,
+              6.25503833973,
+              1,
+              [
+                "selenite"
+              ]
+            ]
+          },
+          "calls": {
+            "step": 70,
+            "index": 44,
+            "before": [
+              "selenite",
+              1.23272318163,
+              20.943743997,
+              20.943743997
+            ],
+            "after": [
+              "selenite",
+              1.20865145417,
+              20.8587951105,
+              20.8587951105
+            ]
+          },
+          "crystals": {
+            "step": 70,
+            "index": 53,
+            "before": [
+              "selenite",
+              70,
+              1,
+              6.97667039716
+            ],
+            "after": [
+              "selenite",
+              70,
+              1,
+              6.25503833973
+            ]
+          }
+        },
+        "necessity": {},
+        "sufficiency": {}
+      }
+    }
+  ]
+}

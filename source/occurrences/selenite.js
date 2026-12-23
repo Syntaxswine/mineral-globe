@@ -9,10 +9,11 @@ function showSelenite(site,back=null,seed=42,tab='split'){
  const buttons=(key,options,selected)=>options.map(([v,t])=>'<button data-se-'+key+'="'+v+'" aria-pressed="'+(v===selected)+'">'+t+'</button>').join('')
  const table=(head,rows,cls='')=>'<div class="scroll"><table class="'+cls+'"><thead><tr>'+head.map(h=>'<th>'+esc(h)+'</th>').join('')+'</tr></thead><tbody>'+rows.map(row=>'<tr>'+row.map(x=>'<td>'+esc(String(x))+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>'
  display('Selenite · Naica and Sicily','<div id="netView"><div id="grView"><div id="seView">'+
-  '<div class="netActions"><button id="seBack" class="inlineButton">← Salinity audit</button><span>Vugg '+revision.slice(0,8)+' · 24 full replays</span><button id="seTsumeb" class="inlineButton">Tsumeb · step 70 →</button></div>'+
+  '<div class="netActions"><button id="seBack" class="inlineButton">← Salinity audit</button><button class="inlineButton" id="seMed">Three-site regression test →</button><button id="seTsumeb" class="inlineButton">Tsumeb · step 70 →</button></div>'+
   '<div id="seSites" class="stepRail grTabs"></div><div id="seSeeds" class="stepRail"></div><div id="seResult"></div><div class="stepRail" id="seTabs"></div><div id="seBody"></div>'+
   '<div class="netActions">'+link(repo+'Selenite-handoff.md','Game handoff')+link(repo+'Vugg-Selenite.json','Replay records')+link(repo+'source/occurrences/selenite.cjs','Checks')+link(repo+'source/occurrences/tsumeb.cjs','Shared probe')+'</div></div></div></div>')
  $('seBack').onclick=()=>back?back():showSalinity(site)
+ $('seMed').onclick=()=>showMediation(site,seed,()=>showSelenite(site,back,seed,tab))
  $('seTsumeb').onclick=()=>showTsumeb(()=>showSelenite(site,back,seed,tab),seed)
  function paint(){
   const {rows}=groups.find(g=>g.id===site&&g.seed===seed)
@@ -32,7 +33,7 @@ function showSelenite(site,back=null,seed=42,tab='split'){
    body.innerHTML='<p>Both inputs use parts per thousand (‰). Change the stored salinity and the '+src('saturation','gypsum hydration lookup')+' separately. Growth follows the lookup.</p>'+
    table(['Trial','Stored','Lookup','First μm','Final μm'],rows.map((r,i)=>[names[i],r.field+'‰',r.hydration+'‰',n(r.growth_um,4),n(last(r),3)]),'seCross')+
    '<p>Switching only the lookup reproduced the tenfold trial through all '+a.defaultSteps+' steps. Holding it fixed reproduced the original. Both comparisons matched the recorded temperature, pressure, ionic strength, initiative calls and crystal histories.</p>'+
-   '<small>One selenite crystal · '+a.finalSelenite[0][1]+' zones · final counts by mineral matched. '+(naica?'The phase assessment changed separately. See Saturation.':'The first gypsum pulse is at step 15. The opening fluid is undersaturated.')+'</small>'
+   '<small>Vugg '+revision.slice(0,8)+' · One selenite crystal · '+a.finalSelenite[0][1]+' zones · final counts by mineral matched. '+(naica?'The phase assessment changed separately. See Saturation.':'The first gypsum pulse is at step 15. The opening fluid is undersaturated.')+'</small>'
   }else if(tab==='chem'){
    body.innerHTML='<p>'+ (naica?'Gypsum is already supersaturated at the first step.':'Gypsum starts below saturation (SI '+n(a.firstEvaluation.SI)+' vs '+n(b.firstEvaluation.SI)+'). The '+src('sicilyDissolution','dissolution pulse')+' opens growth at step 15.')+
     ' The '+src('growth','growth law')+' uses the excess of σ over 1. Water activity enters σ squared.</p>'+

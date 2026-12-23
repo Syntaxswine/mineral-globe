@@ -19,6 +19,8 @@ const layout=read('../layout.html')
 const intro=layout.split('<aside>')[0].replaceAll('Mineral Atlas','Vugg · Mineral occurrences').replace('</style>',read('panel.css')+'</style>')
 const nav=layout.slice(layout.indexOf('<div id="controls">'),layout.indexOf('<dialog>'))
 const scene=read('../atlas.js').replace("['relief','porphyry','sediment','provinces','rocks','karst','worldKarst']","['relief']").replace('orient(-128,18)','orient(-35,28)').replace('0:276','0:310').replace('setupHeat()','').replace('drawFaults()','')
+const mediation=JSON.parse(read('../../Vugg-Mediation.json'))
+require('./mediation.cjs').checkArchive(mediation)
 const selenite=JSON.parse(read('../../Vugg-Selenite.json'))
 const tsumeb=JSON.parse(read('../../Vugg-Tsumeb.json'))
 const waters=read('../../Vugg-Tsumeb-water.csv').trimEnd().split(/\r?\n/).slice(1).map(line=>{
@@ -31,6 +33,7 @@ if(selenite.revision!==tsumeb.revision||selenite.groups.length!==6||selenite.gro
 const script=[
   '(async function(){',
   'const publicAtlas='+publicBuild+';',
+  'const mediationData='+JSON.stringify(mediation)+';',
   'const seleniteData='+JSON.stringify(selenite)+';',
   'const tsumebData='+JSON.stringify({tsumeb,waters})+';',
   'const salinityAudit='+JSON.stringify(require('./salinity-review.cjs'))+';',
@@ -41,7 +44,7 @@ const script=[
   'const assets=["data:image/jpeg;base64,'+base64('../earth.jpg')+'"],lines='+read('../lines.json')+',registry='+read('sources.json')+';',
   'const minePayload=()=>"'+base64('mines.gz')+'";',
   'const networkPayload=()=>"'+base64('network.gz')+'";',
-  scene,read('browser.js'),read('mines.js'),read('associations.js'),"choose('fluorite')",read('inclusions.js'),read('broth.js'),read('grimsel.js'),read('tsumeb.js'),read('selenite.js'),read('salinity.js'),read('../controls.js').replace('Math.min(14,','Math.min(44,'),
+  scene,read('browser.js'),read('mines.js'),read('associations.js'),"choose('fluorite')",read('inclusions.js'),read('broth.js'),read('grimsel.js'),read('tsumeb.js'),read('selenite.js'),read('mediation.js'),read('salinity.js'),read('../controls.js').replace('Math.min(14,','Math.min(44,'),
   '})().catch(err=>{document.getElementById("loading").textContent=err.message;console.error(err)})'
 ].join('\n')
 new Function(script)

@@ -88,7 +88,14 @@ const manifest=JSON.parse(fs.readFileSync(path.resolve(__dirname,'../../provenan
   assert.match(await id('seBody').innerText(),/91\.698/)
   await selenite('tab','field')
   assert.match(await id('seBody').innerText(),/Unit unresolved/)
+  await click('seMed')
+  assert.equal(await page.locator('[data-med-seed="289"]').getAttribute('aria-pressed'),'true')
+  assert.match(await id('medSummary').innerText(),/Sicily · 200 steps/)
+  await click('medBack')
   await click('seTsumeb')
+  await click('tsMed')
+  assert.match(await id('medSummary').innerText(),/Crystal #58 · born at step 78/)
+  await click('medBack')
   assert.equal(await page.locator('[data-ts-seed="289"]').getAttribute('aria-pressed'),'true')
   await click('tsBack')
   await click('seBack')
@@ -326,6 +333,20 @@ const manifest=JSON.parse(fs.readFileSync(path.resolve(__dirname,'../../provenan
     if(tab==='split'&&dest==='sicily-split'&&process.env.ATLAS_CAPTURE)await id('coverage').screenshot({path:'tmp/se-mobile.png'})
    }
    await click('seBack')
+  }
+  await page.evaluate(()=>{location.hash='mediation'})
+  await id('medSummary').waitFor()
+  assert.equal(await page.locator('#medSummary tbody tr').count(),4)
+  await page.locator('#medProof summary').tap()
+  assert.equal(await page.locator('#medProof tbody tr').count(),7)
+  if(process.env.ATLAS_CAPTURE)await id('coverage').screenshot({path:'tmp/med-mobile.png'})
+  for(const site of ['naica_geothermal','sicily_solfifera','supergene_oxidation']){
+   await page.locator('[data-med-site="'+site+'"]').tap()
+   for(const seed of [42,7,289]){
+    await page.locator('[data-med-seed="'+seed+'"]').tap()
+    assert.equal(await page.locator('.medPairs strong').allTextContents().then(v=>v.filter(t=>t==='7/7 histories match').length),2)
+    assert.ok(await id('coverage').evaluate(x=>x.scrollWidth<=x.clientWidth+2),'Mediation on mobile · '+site)
+   }
   }
   await page.evaluate(()=>{location.hash='tsumeb'})
   await id('tsBody').waitFor()

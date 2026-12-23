@@ -4,6 +4,8 @@
 
 [Inspect the four trials](https://syntaxswine.github.io/mineral-globe/#tsumeb) · [Download the records](Vugg-Tsumeb.json) · [Read the executable checks](source/occurrences/tsumeb.cjs) · [Compare all 41 scenarios](Vugg-methods.md#salinity-across-41-scenarios)
 
+**Full-duration follow-up.** The [permanent regression](Mediation.md) extends the original 70-step experiment below through step 200, including the second selenite crystal at seed 289. Its [separate receipt](Vugg-Mediation.json) preserves the original first-layer record and adds seven complete history comparisons.
+
 ## The decision for the game team
 
 Preserve the versioned observation before reconciling the labels. The [locality sodium note](https://github.com/Syntaxswine/Vugg-Simulator/blob/da1d0b9e0f2845a2d16e503883e3e7144be84174/data/locality_chemistry.json#L934) and [preserved value](https://github.com/Syntaxswine/Vugg-Simulator/blob/da1d0b9e0f2845a2d16e503883e3e7144be84174/data/locality_chemistry.json#L968) need an author decision. If the existing behavior was intended, document the proxy as 2‰ or 0.2 wt%. If 2 wt% was intended, its encoding is 20‰. Review the ion inventory and rebaseline the growth history before adopting that interpretation. Neither the observation of gypsum nor a visual preference for a blade thickness resolves the choice.

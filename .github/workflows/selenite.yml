@@ -1,0 +1,92 @@
+name: Selenite mediation
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/selenite.yml'
+      - 'source/occurrences/mediation*.cjs'
+      - 'source/occurrences/vugg-snapshot.cjs'
+      - 'Vugg-Mediation.json'
+      - 'Vugg-Selenite.json'
+      - 'Vugg-Tsumeb.json'
+  pull_request:
+    paths:
+      - '.github/workflows/selenite.yml'
+      - 'source/occurrences/mediation*.cjs'
+      - 'source/occurrences/vugg-snapshot.cjs'
+      - 'Vugg-Mediation.json'
+      - 'Vugg-Selenite.json'
+      - 'Vugg-Tsumeb.json'
+  workflow_dispatch:
+    inputs:
+      revision:
+        description: Public Vugg-Simulator commit SHA or main
+        required: true
+        type: string
+        default: main
+permissions:
+  contents: read
+jobs:
+  receipts:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38 # v6
+        with:
+          node-version: 24
+      - run: node --test source/occurrences/mediation.test.cjs
+      - name: Resolve one Vugg revision for all jobs
+        id: version
+        env:
+          TARGET: ${{ inputs.revision || 'da1d0b9e0f2845a2d16e503883e3e7144be84174' }}
+        run: |
+          if [[ "$TARGET" == main ]]; then
+            TARGET=$(git ls-remote https://github.com/Syntaxswine/Vugg-Simulator.git refs/heads/main | cut -f1)
+          fi
+          [[ "$TARGET" =~ ^[a-f0-9]{40}$ ]] || exit 1
+          echo "sha=$TARGET" >> "$GITHUB_OUTPUT"
+          echo "Vugg revision `$TARGET`" >> "$GITHUB_STEP_SUMMARY"
+    outputs:
+      sha: ${{ steps.version.outputs.sha }}
+  replay:
+    needs: receipts
+    if: github.event_name != 'pull_request'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 40
+    strategy:
+      fail-fast: false
+      matrix:
+        seed: ${{ fromJSON(github.event_name == 'workflow_dispatch' && '[42,7,289]' || '[289]') }}
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          repository: Syntaxswine/Vugg-Simulator
+          ref: ${{ needs.receipts.outputs.sha }}
+          path: vugg
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /index.html
+            /data/scenarios.json5
+      - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38 # v6
+        with:
+          node-version: 24
+      - name: Run isolated scenarios against the selected shipped game
+        env:
+          REVISION: ${{ needs.receipts.outputs.sha }}
+          SEED: ${{ matrix.seed }}
+          CHANNEL: chrome
+        run: |
+          set -o pipefail
+          test "$(git -C vugg rev-parse HEAD)" = "$REVISION"
+          npm install --no-audit --no-fund --ignore-scripts --no-save --prefix "$RUNNER_TEMP/pw" playwright@1.62.1
+          export NODE_PATH="$RUNNER_TEMP/pw/node_modules"
+          node source/occurrences/mediation.cjs vugg --ref "$REVISION" --seed "$SEED" | tee "$RUNNER_TEMP/mediation.log"
+          grep -q '^PASS sicily_solfifera ' "$RUNNER_TEMP/mediation.log"
+          grep '^PASS ' "$RUNNER_TEMP/mediation.log" >> "$GITHUB_STEP_SUMMARY"

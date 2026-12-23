@@ -257,3 +257,15 @@ label{min-height:24px;font-size:14px}label i{width:10px;height:10px;border-radiu
  #seTabs{display:grid;grid-template-columns:1fr 1fr}
  #seTabs button{text-align:center}
 }
+#coverage #medView table{min-width:0}
+#medView details{margin:12px 0;color:#bdcfe0}
+#medView summary{cursor:pointer;color:#80e7d3}
+.medPairs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:12px 0}
+.medPairs>div{padding:10px;background:#143634;border-radius:7px}
+.medPairs strong{color:#9ae9cf}
+@media(max-width:720px){
+ #coverage #medView th,#coverage #medView td{white-space:normal;font-size:12px;padding:5px 3px}
+ #coverage #medView td:last-child{white-space:nowrap}
+ .medPairs{gap:6px}
+ .medPairs>div{padding:7px}
+}

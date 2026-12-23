@@ -7,10 +7,11 @@ function showTsumeb(back=()=>showSalinity('supergene_oxidation'),seed=42){
  const nav=(attr,options,chosen)=>options.map(([k,label])=>'<button data-ts-'+attr+'="'+k+'" aria-pressed="'+(chosen===k)+'">'+label+'</button>').join('')
  const table=(labels,rows)=>'<div class="scroll"><table><thead><tr>'+labels.map(v=>'<th>'+v+'</th>').join('')+'</tr></thead><tbody>'+rows.map(r=>'<tr>'+r.map(v=>'<td>'+esc(String(v))+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>'
  let tab='split'
- display('Tsumeb · the first selenite layer','<div id="netView"><div id="grView"><div class="netActions"><button id="tsBack" class="inlineButton">← Salinity audit</button><button id="tsCompare" class="inlineButton">Naica &amp; Sicily →</button><span>Namibia · Vugg '+tsumeb.revision.slice(0,8)+' · simulated step 70</span></div>'+
+ display('Tsumeb · the first selenite layer','<div id="netView"><div id="grView"><div class="netActions"><button id="tsBack" class="inlineButton">← Salinity audit</button><button id="tsCompare" class="inlineButton">Naica &amp; Sicily →</button><button id="tsMed" class="inlineButton">Follow all 200 steps →</button></div>'+
   '<div id="tsTabs" class="stepRail grTabs"></div><div id="tsSeed" class="stepRail"></div><div id="tsBody"></div>'+
   '<div class="netActions">'+link(repo+'Tsumeb-handoff.md','Game handoff')+link(repo+'Vugg-Tsumeb.json','12 replay records')+link(repo+'source/occurrences/tsumeb.cjs','Experiment code')+link(repo+'Vugg-Tsumeb-water.csv','60 mine waters')+'</div></div></div>')
  $('tsBack').onclick=back
+ $('tsMed').onclick=()=>showMediation('supergene_oxidation',seed,()=>showTsumeb(back,seed))
  $('tsCompare').onclick=()=>showSelenite('naica_geothermal',null,seed)
  function paint(){
   const rows=tsumeb.rows.filter(r=>r.seed===seed)
@@ -40,7 +41,7 @@ function showTsumeb(back=()=>showSalinity('supergene_oxidation'),seed=42){
   if(tab==='split'){
    pane.innerHTML=head+'<p>The '+ref('note','locality note')+' says 2 wt%. Vugg reads the '+ref('input','stored 2')+' as 2‰, or 0.2 wt%. We varied the '+ref('saturation','gypsum hydration term')+' independently of the stored field.</p>'+
     table(['Stored','Gypsum lookup','Water activity','σ','Growth (μm)'],rows.map(r=>[r.field+'‰',r.hydration+'‰',n(r.aw.value,4),n(r.system.omega),n(r.growth_um)]))+
-    '<p>Growth follows the gypsum lookup in all four runs. At step '+a.firstEvaluation.step+', the saturation index already differs ('+n(a.firstEvaluation.SI)+' vs '+n(b.firstEvaluation.SI)+'). Both are below zero. Gypsum first becomes admissible at step '+a.firstAdmissible+'.</p><small>Each run starts fresh. The same seed fixes the random sequence. Agreement is limited to the recorded outputs through step 70. The trial leaves the recipe untouched.</small>'
+    '<p>Growth follows the gypsum lookup in all four runs. At step '+a.firstEvaluation.step+', the saturation index already differs ('+n(a.firstEvaluation.SI)+' vs '+n(b.firstEvaluation.SI)+'). Both are below zero. Gypsum first becomes admissible at step '+a.firstAdmissible+'.</p><small>Vugg '+tsumeb.revision.slice(0,8)+' · First-layer diagnostics stop at step 70. The full regression test follows every selenite crystal through step 200.</small>'
   }else if(tab==='path'){
    pane.innerHTML=head+'<p>The '+ref('event','dry-season recharge')+' adds 350 ppm each of Ca and sulfate-S. The '+ref('local','growth cell')+' contains '+n(local.Ca,3)+' and '+n(local.sulfate_S,3)+' ppm respectively. Ionic strength is '+n(c.I,6)+' mol/kg in both trials.</p>'+
     table(['Growth cell','2‰','20‰'],[pair('Ca activity',r=>r.system.Ca.activity,8),pair('SO₄ activity',r=>r.system.sulfate.activity,8),pair('Water activity',r=>r.aw.value,4),pair('Gypsum SI',r=>r.system.SI,7),pair('Saturation σ',r=>r.system.omega,7),pair('Initiative',r=>r.initiative.final),pair('Growth (μm)',r=>r.growth_um)])+

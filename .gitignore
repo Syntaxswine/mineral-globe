@@ -7,6 +7,14 @@
 !/README.md
 !/ROADMAP.md
 !/Vugg-Selenite.json
+!/.github/workflows/selenite.yml
+!/Vugg-Mediation.json
+!/Mediation.md
+!/source/occurrences/mediation.cjs
+!/source/occurrences/mediation-run.cjs
+!/source/occurrences/mediation.test.cjs
+!/source/occurrences/mediation.js
+!/source/occurrences/vugg-snapshot.cjs
 !/Selenite-handoff.md
 !/source/occurrences/selenite.cjs
 !/source/occurrences/selenite.js

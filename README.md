@@ -8,6 +8,8 @@ Spin the globe by dragging. Zoom with the wheel or two fingers. Gold dots show o
 
 ## Check a precursor broth
 
+**[Run the selenite regression](Mediation.md)** or [inspect the saved comparisons](https://syntaxswine.github.io/mineral-globe/#mediation). The four-way split now covers the full default durations of Tsumeb, Naica and Sicily. All 36 runs are tied to [the historical game and scenario hashes](Vugg-Mediation.json). For a new Vugg build, run the [GitHub workflow](https://github.com/Syntaxswine/mineral-globe/actions/workflows/selenite.yml) against the public commit SHA, or point the local command at the game repository.
+
 **[Compare Naica and Sicily](https://syntaxswine.github.io/mineral-globe/#selenite).** Both share Tsumeb’s gypsum hydration pathway. Across 24 full runs, changing the hydration lookup alone reproduced the recorded growth from a tenfold salinity trial. Naica’s phase assessment changed independently. The [game-team handoff](Selenite-handoff.md) links the [replay records](Vugg-Selenite.json), the Naica sulfur question and the limits of the Sicilian evidence.
 
 **[Trace Tsumeb’s first selenite layer](https://syntaxswine.github.io/mineral-globe/#tsumeb).** The saturation calculation diverges at step 1. Growth diverges at the dry-season recharge at step 70. Switching only the gypsum water-activity term reproduces the difference at three seeds. The budget accepts the entire growth request in both cases. The [game-team handoff](Tsumeb-handoff.md) preserves the findings for the pinned simulator with [12 replays](Vugg-Tsumeb.json) and [60 mine-water records](Vugg-Tsumeb-water.csv). The intended geological salinity remains open.
@@ -107,6 +109,8 @@ node scenario-salinity.cjs /path/to/Vugg-Simulator --confirm
 node salinity-review.cjs /path/to/Vugg-Simulator
 node tsumeb.cjs /path/to/Vugg-Simulator --check
 node selenite.cjs /path/to/Vugg-Simulator --check
+node --test mediation.test.cjs
+node mediation.cjs /path/to/Vugg-Simulator --ref HEAD
 ```
 
 These commands compare the controlled solutions, 41 scenarios, targeted repeat seeds and two CSVs with the saved results. Allow several minutes for the replays. The review command checks the pinned revision, source lines and event rules. The Tsumeb and Naica–Sicily checks verify the saved results. Omit `--check` to replay those experiments. Use `--write` only to deliberately regenerate an output.

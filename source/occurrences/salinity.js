@@ -98,6 +98,7 @@ function showSalinity(selected='supergene_oxidation',back=null,unit='',effect=''
 }
 function openSalinityLink(){
  if(location.hash==='#salinity')showSalinity()
+ if(location.hash==='#mediation')showMediation()
  if(location.hash==='#tsumeb')showTsumeb()
  if(location.hash==='#selenite'||location.hash==='#naica-split')showSelenite('naica_geothermal')
  if(location.hash==='#sicily-split')showSelenite('sicily_solfifera')

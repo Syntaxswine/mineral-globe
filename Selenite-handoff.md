@@ -2,7 +2,7 @@
 
 [Open the comparison](https://syntaxswine.github.io/mineral-globe/#selenite) · [Replay data](Vugg-Selenite.json) · [Executable checks](source/occurrences/selenite.cjs) · [Shared probe](source/occurrences/tsumeb.cjs) · [Tsumeb experiment](Tsumeb-handoff.md)
 
-**The same gypsum hydration term explains the observed growth response at all three localities.** At [Vugg da1d0b9e](https://github.com/Syntaxswine/Vugg-Simulator/commit/da1d0b9e0f2845a2d16e503883e3e7144be84174), changing only the water-activity input inside gypsum saturation reproduced the tenfold trial. Freezing that term while changing the stored number reproduced the original. For Naica and Sicily this held through all measured steps and all three seeds. Tsumeb’s earlier crossed tests stop at its first selenite layer at step 70.
+**The same gypsum hydration term explains the observed growth response at all three localities.** At [Vugg da1d0b9e](https://github.com/Syntaxswine/Vugg-Simulator/commit/da1d0b9e0f2845a2d16e503883e3e7144be84174), changing only the water-activity input inside gypsum saturation reproduced the tenfold trial. Freezing that term while changing the stored number reproduced the original. For Naica and Sicily this held through all measured steps and all three seeds. Tsumeb’s earlier crossed tests stop at its first selenite layer at step 70. The [permanent mediation test](Mediation.md) now follows all three sites through their default durations and checks local budgets and allocation histories.
 
 The game was read from Git and executed offline. All probes and substitutions were confined to browser memory. These findings describe the named revision. They do not establish a preferred salinity or a reason to rescale the recipes.
 
