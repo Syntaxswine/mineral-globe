@@ -84,5 +84,5 @@ def export(out,records,accepted):
         w.writerow('site_id map_status country_as_published longitude latitude year_or_edition type locator row name commodity form status precision note file source'.split())
         for code,r in records.items():
             for line in r.get('facility',[]):
-                w.writerow([code,'mapped' if code in accepted else 'held · country check',r['country'],r['lon'],r['lat'],
+                w.writerow([code,'mapped' if code in accepted else 'held · locality conflict' if code=='LAC-288' else 'held · country check',r['country'],r['lon'],r['lat'],
                             r['dated'],r['deposit'],r['locator'],*line,r['file'],r['url']])

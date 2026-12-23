@@ -3077,7 +3077,7 @@ LAC-270,mapped,Brazil,-43.353,-17.752,2005,Mine,Position 270 · SHP FID 269,Posi
 LAC-271,mapped,Brazil,-41.05,-21.633,2005,Mine,Position 271 · SHP FID 270,Position 271 · SHP FID 270,"São João da Barra, Rio de Janeiro State",Zirconium,,Active,,,lat22.zip,https://pubs.usgs.gov/of/2006/1375/
 LAC-272,mapped,Brazil,-40.833,-21.017,2005,Mine,Position 272 · SHP FID 271,Position 272 · SHP FID 271,"Itapemirim, Espírito Santo State",Zirconium,,Active,,,lat22.zip,https://pubs.usgs.gov/of/2006/1375/
 LAC-273,mapped,Brazil,-39.217,-17.35,2005,Mine,Position 273 · SHP FID 272,Position 273 · SHP FID 272,"Prado, Bahia State",Zirconium,,Active,,,lat22.zip,https://pubs.usgs.gov/of/2006/1375/
-LAC-288,mapped,Canada,-75.97,47.87,2005,Mine,Position 288 · SHP FID 287,Position 288 · SHP FID 287,"Jeffrey Mines at Asbestos, Québec",Asbestos,,Active,,,lat22.zip,https://pubs.usgs.gov/of/2006/1375/
+LAC-288,held · locality conflict,Canada,-75.97,47.87,2005,Mine,Position 288 · SHP FID 287,Position 288 · SHP FID 287,"Jeffrey Mines at Asbestos, Québec",Asbestos,,Active,,,lat22.zip,https://pubs.usgs.gov/of/2006/1375/
 LAC-289,mapped,Canada,-71.35,46.05,2005,Mine,Position 289 · SHP FID 288,Position 289 · SHP FID 288,"Black Lake, Québec",Asbestos,,Active,,,lat22.zip,https://pubs.usgs.gov/of/2006/1375/
 LAC-290,mapped,Canada,-71.5,46.142,2005,Mine,Position 290 · SHP FID 289,Position 290 · SHP FID 289,"Bell Mine, near Thetford Mines, Québec",Asbestos,,Active,,,lat22.zip,https://pubs.usgs.gov/of/2006/1375/
 LAC-307,mapped,Canada,-114.89,49.79,2005,Mine and Plant,Position 307 · SHP FID 306,Position 307 · SHP FID 306,Coal Mountain Mine located at 30km southeast of Sparwood,Coal,,Active,,,lat22.zip,https://pubs.usgs.gov/of/2006/1375/

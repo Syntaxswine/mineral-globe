@@ -5,11 +5,11 @@ const mineLayer=(()=>{
  const DOI='https://doi.org/10.5281/zenodo.7369478'
  const norm=t=>String(t).normalize('NFD').replace(/\p{M}/gu,'').toLowerCase()
  const empty=()=>({query:'',commodity:'',region:'',kind:'',same:'',source:''})
- const inventories={'':'All mine sources',AFR:'Africa · USGS',ASI:'Asia & Pacific · USGS',EUR:'Europe · USGS',NEU:'Northern & Central Eurasia · USGS',LAC:'Latin America & Canada · USGS',MEA:'Middle East · USGS',BC:'BC MINFILE',IEQ:'Ireland · GSI quarries',VIC:'Victoria · MINSITE',TAS:'Tasmania MRT',WLS:'Wales · NRW',ON:'Ontario OMI',PE:'Peru INGEMMET',QLD:'Queensland MINOCC',WA:'WA MINEDEX',NODD:'Nordic surveys',MRDS:'USGS MRDS',WU:'Jasansky et al.'}
+ const inventories={'':'All mine sources',PL:'Poland · Machów study',GA:'Australia · Geoscience Australia',AFR:'Africa · USGS',ASI:'Asia & Pacific · USGS',EUR:'Europe · USGS',NEU:'Northern & Central Eurasia · USGS',LAC:'Latin America & Canada · USGS',MEA:'Middle East · USGS',BC:'BC MINFILE',IEQ:'Ireland · GSI quarries',VIC:'Victoria · MINSITE',TAS:'Tasmania MRT',WLS:'Wales · NRW',ON:'Ontario OMI',PE:'Peru INGEMMET',QLD:'Queensland MINOCC',WA:'WA MINEDEX',NODD:'Nordic surveys',MRDS:'USGS MRDS',WU:'Jasansky et al.'}
  const source=r=>data.regional[r[7]]?.source||(data.details[r[7]]?'WU':'MRDS')
  if(publicAtlas)for(const k of ['BC','ON','NODD'])delete inventories[k]
  const evidence={'':'Any evidence',annual:'Annual data',mined:'Ore or coal tonnes mined',other:'Other annual streams',reported:'Peru production entries',producer:'Producer / operating at entry',past:'Past producer at entry',abandoned:'Abandoned at entry',care:'Care and maintenance',disused:'Disused (Wales)'}
- const states={disused:['Disused'],producer:['Active','Producer','Producing Mine','Operating Mine','Operating','Active mine','Produccion','Activa','Fully Operating','Occasionally Operating'],past:['Past Producer','Past Producing Mine','Past Producing Mine (Low Tonnage)'],abandoned:['Abandoned Mine','Abandonada','Abandoned'],care:['C&M','Care And Maintenance','Care and Maintenance']}
+ const states={disused:['Disused'],producer:['Active','Producer','Producing Mine','Operating Mine','Operating mine','Operating','Active mine','Produccion','Activa','Fully Operating','Occasionally Operating'],past:['Past Producer','Past Producing Mine','Past Producing Mine (Low Tonnage)'],abandoned:['Abandoned Mine','Abandonada','Abandoned'],care:['C&M','Care And Maintenance','Care and maintenance','Care and Maintenance']}
  const annual=r=>!!(data.details[r[7]]||data.regional[r[7]]?.history?.length)
  const mined=r=>r[6]==='Mined tonnes'||data.regional[r[7]]?.history?.some(v=>v[1]==='Mined'&&v[3]>0)
  const product=r=>[r[4],r[5]].filter(Boolean).join(' · ')||'No listed commodity'
@@ -29,7 +29,7 @@ const mineLayer=(()=>{
    regions.add(r[3]||'Unspecified')
    const names=new Set()
    const facility=data.regional[r[7]]?.facility
-   for(const raw of facility?facility.map(t=>t[2]).filter(Boolean):product(r).split(/, | · /)){
+   for(const raw of facility?facility.map(t=>t[2]).filter(Boolean):source(r)==='GA'?[r[4]]:product(r).split(/, | · /)){
     const k=norm(raw.trim())
     if(qualifiers.has(k))continue
     if(!goods.has(k))goods.set(k,raw)
@@ -166,6 +166,8 @@ const mineLayer=(()=>{
     '<p>'+esc([area,country].filter(Boolean).join(', '))+'<br>'+Number(y.toFixed(5))+'°, '+Number(x.toFixed(5))+'°</p>'
   if(v){
    html+='<em>'+esc(names(r))+'</em><small>'+esc(kind)+' at entry · listed commodities. Recovery requires separate evidence.</small>'
+   if(v.source==='PL')html+='<button class="mineAction" data-machow>Check 80 inclusion records ↗</button>'+link('https://www.mindat.org/loc-2569.html','Position reference')
+   if(v.source==='GA')html+='<small>2025 survey · map legend group. Parentheses indicate the category scope. Individual commodities, production amounts and present status need independent evidence.</small>'+link('https://doi.org/10.26186/150821','Australian Operating Mines Map')
    if(v.quarry){
     html+='<small>Quarry Directory 2014 · activity in 2012 only. Annual output text may repeat. No total calculated.</small>'+
       '<details id="quarryRows" open><summary>Directory rows · '+v.quarry.length+'</summary>'+
@@ -189,7 +191,7 @@ const mineLayer=(()=>{
    html+=attr('Position accuracy · source field',v.accuracy)+attr('Report references',v.references)
    if(v.mined!=null)html+=attr('Cumulative MINED_MT',v.mined+' Mt · total mined material')
    if(match)html+='<p class="mineRegional">'+esc(label(key)+' · '+match[0]+' field · '+match[1])+'</p>'
-   html+=attr('Source commodity list',v.raw)+attr('Project',v.project)+attr('Target group',v.target)+attr('Source extract',v.extract)+attr('Operation',method)+attr('Mining period',v.years)+attr('Deposit',v.deposit)+attr('Host rocks',v.rocks)
+   html+=attr(v.source==='GA'?'Map legend group':'Source commodity list',v.raw)+attr('Project',v.project)+attr('Target group',v.target)+attr('Source extract',v.extract)+attr('Operation',method)+attr('Mining period',v.years)+attr('Deposit',v.deposit)+attr('Host rocks',v.rocks)
    for(const field of new Set(v.fields?.map(t=>t[0])||[]))html+=attr(field+' minerals',v.fields.filter(t=>t[0]===field).map(t=>t[1]).join(', '))
    html+=attr('Other names',v.aliases)+'<small>'+esc(v.locator)+'</small>'+link(v.url,'Original record')
   }else if(d){
@@ -280,6 +282,8 @@ const mineLayer=(()=>{
     EUR:'USGS Europe · 2006–08. Historical commodity records may overlap at a mine.',
     LAC:'USGS Latin America and Canada · 2004–05 survey data. Includes joint mine and plant sites.',
     TAS:'Tasmania · mines, quarries and alluvial workings by status. Abandoned entries may have no production evidence. Only explicit gangue fields enter the network.',
+    PL:'Machów only · former sulfur mine. See the study for celestine inclusions. Other minerals are not verified products.',
+    GA:'Geoscience Australia · 2025 map. Only operating and care and maintenance layers. Commodity groups are legend categories. State records may overlap.',
     IEQ:'Geological Survey Ireland · Quarry Directory 2014. Status refers to 2012. Repeated products and outputs can refer to one quarry. Current activity unknown.',
     VIC:'Victoria · production centres only. Operating dates and current activity unknown. Primary and secondary commodities are listed separately from production fields.',
     WLS:'Natural Resources Wales · centres of disused metal mines. Blank ore and operating dates remain unknown. Codes are shown as reported.',

@@ -4,6 +4,15 @@
 
 Spin the globe by dragging. Zoom with the wheel or two fingers. Gold dots show occurrence reports, squares show mines and quarries, diamonds show fluid analogues, and triangles mark filtered associations. A mineral occurrence alone does not establish extraction.
 
+## Check a precursor broth
+
+Open **Check precursor broths** and pick a scenario. Every initial field has a finding. Select a field, then a reading to open the source, method and sample. The [audit](Vugg-broth-audit.csv) covers 858 settings in 41 scenarios. Five scenarios have a reviewed local or regional study. No complete recipe is verified.
+
+- **Naica, Mexico** has two conditional matches. The initial 56 °C falls within the authors’ 54 ± 7 °C growth estimate. The [water-activity calculation](https://github.com/Syntaxswine/Vugg-Simulator/blob/da1d0b9e0f2845a2d16e503883e3e7144be84174/js/20a-chemistry-activity.ts#L231-L262) converts 4 ‰ to 0.4 wt%, within the reported freezing range. [Five mine waters](Vugg-Naica-water.csv) provide context only.
+- **Grimsel, Switzerland** merits review. The model K/Ca ratio is 0.15. Nine paired quartz assemblage analyses give 0.58–4.97. Mg/Ca, Cl/Ca and Sr/Ca also lie outside their respective sample ranges. The fissure contains multiple generations. Use **Step through the sequence** to inspect each quartz series.
+- **North Pennines, England** has K/Na and Cl/Na inside the ranges of 34 Alston Block extracts. The extracts can mix inclusions. [Paired calculations](Vugg-broth-ratios.csv) retain each host, sample, numerator and denominator.
+- In **Mineral associations → Growth sequences → Step through growth**, follow the two zeolite generations at Savda, India. Open an observation to inspect the source passage locator and linked fluid rows.
+
 ## Start with a sample
 
 - In **Growth sequences**, search **Taymet** and choose **Bulk chemistry**. The [copper extract](Vugg-copper-audit.csv) has eight top-level entries and eleven components. The trapping stage is unknown.
@@ -24,15 +33,17 @@ Spin the globe by dragging. Zoom with the wheel or two fingers. Gold dots show o
 
 ## Coverage
 
-The public snapshot includes **234,658 mine and quarry records**, of which **85,823** have an identified country outside the US. One has no country. Survey coverage is uneven. Records can overlap across inventories. An abandoned or historic working may lack evidence of production. Blank commodities and dates remain unknown.
+The public snapshot includes **235,141 mine and quarry records**, of which **86,306** have an identified country outside the US. One has no country. Survey coverage is uneven. Records can overlap across inventories. An abandoned or historic working may lack evidence of production. Blank commodities and dates remain unknown.
 
-There are **220 reviewed growth observations across 104 mineral pairs and 44 records**. Each arrow has a local scope. A plus sign leaves the order unresolved. Some claims share a source passage. The 466 growth links include 231 rows with an identifiable host stage. Trapping can occur after host growth. No simulator recipes were changed.
+There are **239 reviewed growth observations across 117 mineral pairs and 47 records**. Each arrow has a local scope. A plus sign leaves the order unresolved. Some claims share a source passage. The 500 growth links include 239 rows with an identifiable host stage. Trapping can occur after host growth. No simulator recipes were changed.
 
-Of **184 simulator entries**, 91 have host-specific observations, eight have only pooled evidence and 85 still lack a linked study. Just 31 have numeric analyte data of any kind. The [90-mineral review](Vugg-90-search.csv) adds native copper gas chemistry from Russia, a tennantite observation without chemistry and mixed USGS extracts involving bismuthinite, marcasite and chalcocite. None establishes a dissolved broth. Search results include incomplete coverage and the [reasons for exclusions](Vugg-screen-hits.csv).
+Of **184 simulator entries**, 91 have host-specific observations, eight have only pooled evidence and 85 still lack a linked study. Just 32 have numeric analyte data of any kind. The [90-mineral review](Vugg-90-search.csv) adds native copper gas chemistry from Russia, a tennantite observation without chemistry and mixed USGS extracts involving bismuthinite, marcasite and chalcocite. None establishes a dissolved broth. Search results include incomplete coverage and the [reasons for exclusions](Vugg-screen-hits.csv).
 
-This release adds 211 Irish quarry records, 18 growth observations at two Russian deposits, and 36 inclusion records. Of the 134 additional chemical fields, 116 have numerical results. Gas extracts, ratios and thermal summaries remain separate.
+This release adds 201 inclusion records from Switzerland, England, Mexico and Poland. Of 1,093 added analyte fields, 1,002 are numerical. These include 254 element results, 443 extract results, 170 published ratios, 118 modeled salt fractions and 17 methane fractions. It adds 19 growth observations and 484 mine records, including 483 Australian sites. The historical Québec position LAC-288 is withheld for a locality conflict.
 
-The previous release added **17,116 Victorian production centres** and **35 growth observations** from China, Eritrea and Russia. Of the 68 new inclusion records, 39 concern halite, 19 report Raman measurements of quartz inclusions and ten describe pooled quartz extracts. All 470 chemical fields retain source locators. Twenty remain flagged without numerical values.
+The preceding release added 211 Irish quarry records, 18 growth observations at two Russian deposits, and 36 inclusion records. Of the 134 additional chemical fields, 116 have numerical results. Gas extracts, ratios and thermal summaries remain separate.
+
+An earlier release added **17,116 Victorian production centres** and **35 growth observations** from China, Eritrea and Russia. Of the 68 new inclusion records, 39 concern halite, 19 report Raman measurements of quartz inclusions and ten describe pooled quartz extracts. All 470 chemical fields retain source locators. Twenty remain flagged without numerical values.
 
 The expansion at [692ace5](https://github.com/Syntaxswine/mineral-globe/commit/692ace54e2eddbd48890bdd1df7978fde634acfb) added 3,222 historical mine records across 147 country and territory labels. Six new study sites add 51 growth observations. The 83 new inclusion rows include 46 individual gas analyses at Dobroe, quartz leachates at Krupka and separate bulk samples from Russia. Of the 565 new analyte fields, 451 have numerical values and 114 carry qualifiers only.
 
@@ -42,6 +53,9 @@ The [build manifest](provenance.json) contains the public counts and checksums. 
 
 | File | How to use it |
 | --- | --- |
+| [Machów, Poland](Vugg-Machow.csv) | Compare 80 rows with the source images. Select **Strontianite** on the globe to inspect the 20 held measurements. The remaining 60 give celestine its first numerical analyte results here. |
+| [Regional chemistry](Vugg-anchor-chemistry.csv) and [Pennine locations](Vugg-Pennines.csv) | Check raw values and qualifiers against the page or supplemental table, sample, mineral, grid and file digest. |
+| [Australian mines](Vugg-Australia.csv) | Check the layer, OBJECTID, map legend group and status for each site. |
 | [90 minerals](Vugg-90-search.csv), [105 article fingerprints](Vugg-screen-inputs.csv) and [passage reviews](Vugg-screen-hits.csv) | Check the fixed cohort, name patterns, source locators and reasons for holding back results. |
 | [Taymet copper](Vugg-copper-audit.csv) and [Corrida quartz](Vugg-Corrida.csv) | Compare the published groups with the figure captions. Both papers use different counts in text and tables. |
 | [USGS noble gases](Vugg-noble-gases.csv) | Inspect the 31 fractions by SampleID and MinSpec. Mixtures retain gas data separately from individual hosts. |
@@ -75,6 +89,8 @@ The rebuild verifies all four existing embedded payloads against provenance.json
 
 This is a noncommercial research compilation. No ownership of source datasets is asserted. Terms follow each source. The globe selects, rounds, regroups and links observations and preserves source names and IDs. Use **Guide & sources** in the app to find individual papers and data providers.
 
+- [Machów study](https://doi.org/10.24425/agp.2024.152664) © 2025 Jan Parafiniuk, Arkadiusz Gąsiński and Andrzej Kozłowski, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Tables 1–2 transcribed, joined by sample and inclusion ID, and annotated.
+- © Commonwealth of Australia (Geoscience Australia) 2026. [Australian Operating Mines Map 2025](https://doi.org/10.26186/150821), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Filtered and reformatted from operating and care and maintenance layers. Group labels may include commodities absent at a given mine.
 - [Quarry Directory 2014](https://data.gov.ie/en_GB/dataset/the-quarry-directory-2014-ireland-roi-itm). Contains Irish Public Sector Data (Geological Survey Ireland) licensed under a Creative Commons Attribution 4.0 International (CC BY 4.0) licence. Selected fields, grouped rows and transformed coordinates. The directory excludes mines and records historical quarry status.
 - [Mines and Mineral Occurrence Sites](https://discover.data.vic.gov.au/dataset/mines-and-mineral-occurrence-sites) © State of Victoria under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Filtered to production centres, reprojected by the survey service and indexed by SITEID. A production-centre classification leaves current operation unknown.
 - Historical MED locality data via [Morrison et al. (2023)](https://doi.org/10.1093/pnasnexus/pgad110) and [their research repository](https://github.com/PrabhuLab/Mineral-Association-Analysis), with Mindat locality references. The adapted MED selection and derived associations retain [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).

@@ -30,6 +30,7 @@ function choose(k){
  $('needs').innerHTML=active.parent?'Transforms from <button class="inlineButton" data-key="'+active.parent+'">'+esc(label(active.parent))+' ↗</button>':esc(active.need.join('  +  '))
  $('chem').hidden=!!active.parent
  $('direct').textContent=active.trapped.length?fmt(active.trapped.length)+' inclusion rows ↗':'No host study here yet'
+ $('machow').hidden=!['celestine','strontianite'].includes(k)
  $('direct').disabled=!active.trapped.length
  $('recipes').textContent=active.scenarios.length?active.scenarios.length+' scenarios ↗':'All scenarios ↗'
  $('source').replaceChildren();$('waterSource').replaceChildren()
@@ -207,6 +208,6 @@ $('recipes').onclick=()=>{
  (active.scenarios.length?'<p>Scenarios listing this target</p>':'<p>No authored target for this entry. Browse all 41 scenarios below.</p>')+
  list.map((id,i)=>{
  const s=scenarios[id],r=s.initial
- return '<details '+(i===0?'open':'')+'><summary>'+esc(id)+'</summary><p>'+esc(s.anchor)+'</p><p>'+esc(r.temperature_C)+' °C · '+esc(r.pressure_kbar)+' kbar</p><p>'+esc(Object.entries(r.fluid).map(([k,v])=>k+' '+v).join(' · '))+'</p><ul>'+s.sources.map(t=>'<li>'+esc(t)+'</li>').join('')+'</ul></details>'
+ return '<details '+(i===0?'open':'')+'><summary>'+esc(id)+'</summary><button class="inlineButton" data-recipe="'+esc(id)+'">Check this broth ↗</button><p>'+esc(s.anchor)+'</p><p>'+esc(r.temperature_C)+' °C · '+esc(r.pressure_kbar)+' kbar</p><p>'+esc(Object.entries(r.fluid).map(([k,v])=>k+' '+v).join(' · '))+'</p><ul>'+s.sources.map(t=>'<li>'+esc(t)+'</li>').join('')+'</ul></details>'
  }).join('')+link(registry.Vugg.url,'Pinned source files'))
 }

@@ -256,11 +256,15 @@ const associations=(()=>{
   const claims=[...reviewed.keys()].flatMap(i=>net.growth[i].map(e=>({i,e})))
   const all=claims.filter(({i,e})=>(!scope||scope.includes(i))&&(!pair||matches(e,pair)))
   display('Paragenesis · growth sequences','<div id="netView"><div id="growth">'+
-   '<div class="netActions"><button class="inlineButton" id="growthBack">← Associations</button><span>'+s.claims+' observations · '+s.sites+' records · '+s.pairs+' pairs</span><button class="inlineButton" id="growthAll">Show all sites</button></div>'+
+   '<div class="netActions"><button class="inlineButton" id="growthBack">← Associations</button><span>'+s.claims+' observations · '+s.sites+' records · '+s.pairs+' pairs</span><button class="inlineButton" id="stepGrowth">Step through growth ↗</button><button class="inlineButton" id="growthAll">Show all sites</button></div>'+
    '<small>Selected studies and BC survey reports only. → earlier to later · ⇢ tentative, typical or overlapping · + no order. Each observation applies to its stated site and generations.</small>'+
    '<div class="growthFilters"><input type="search" id="growthQuery" aria-label="Search observations" placeholder="Mineral, site, stage or sample"><select id="growthKind" aria-label="Evidence type"></select><select id="growthFluid" aria-label="Fluid evidence"><option value="">All observations</option><option value="host">With host readings</option><option value="measured">With numerical chemistry</option><option value="individual">Individual chemistry</option><option value="bulk">Bulk chemistry</option><option value="stage">With named host stages</option><option value="primary">Primary in named stage</option></select></div>'+
    '<div class="growthLayout"><section><div id="growthCount"></div><div id="growthList"></div></section><section id="growthDetail" aria-live="polite"></section></div></div></div>')
   $('growthBack').onclick=()=>open(view||baseline(key))
+  $('stepGrowth').onclick=()=>{
+   const site=state.id?.split('/')[1]
+   reviewBroths.walk(['Savda','Gerstenegg','Koka','Taymet'].includes(site)?site:'Savda',0,()=>growthView(state))
+  }
   $('growthAll').onclick=()=>growthView({})
   const query=$('growthQuery'),kind=$('growthKind'),fluid=$('growthFluid'),list=$('growthList'),detail=$('growthDetail')
   kind.add(new Option('All relationships',''))
@@ -402,6 +406,16 @@ const associations=(()=>{
   catch(err){display('Network unavailable','<p>'+esc(err.message)+'</p>');console.error(err)}
   finally{el.disabled=false;el.textContent='Mineral associations ↗'}
  }
- return {load,summary,card,mineButton,points:()=>mapped?.points||[],regionalMatches:k=>regionalIndex.get(k)||[],
+ async function claims(code,numbers){
+  await load()
+  const i=[...reviewed.keys()].find(j=>row(j)[4]==='Paper'&&row(j)[5]===code)
+  return numbers.map(n=>net.growth[i].find(e=>e.id==='Paper/'+code+'/'+String(n).padStart(2,'0')))
+ }
+ async function inspectClaim(id){
+  await load()
+  const i=[...reviewed.keys()].find(i=>net.growth[i].some(e=>e.id===id))
+  growthView(id?{sites:[i],id}:{})
+ }
+ return {claims,inspectClaim,load,summary,card,mineButton,points:()=>mapped?.points||[],regionalMatches:k=>regionalIndex.get(k)||[],
   change:k=>{if(mapped&&k!==mapped.o.a)clear()}}
 })()

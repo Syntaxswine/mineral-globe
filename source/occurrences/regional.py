@@ -1,7 +1,7 @@
 """Compile regional source facts. Read BC with minfile.cjs first. No network used."""
 import csv,json,hashlib,re
 import mine_expansion
-import tas_wales,facilities,victoria,ireland
+import tas_wales,facilities,victoria,ireland,ga_mines
 from pathlib import Path
 from collections import defaultdict,Counter
 from urllib.parse import quote_plus
@@ -119,11 +119,18 @@ def generate():
     mine_expansion.register(put,links,goods)
     tas_wales.register(put,links)
     facilities.register(put,links)
+    links['literature/machow25.pdf']='https://journals.pan.pl/Content/134914/e42%20Parafiniuk%20et%20al.pdf'
+    put('PL-Machow','PL',21.64354,50.54108,'Poland','Tarnobrzeg','Machów Mine','Past Producer',
+        'Sulfur','','Open pit','https://doi.org/10.24425/agp.2024.152664','Native sulphur',file='literature/machow25.pdf',
+        locator='Parafiniuk et al. (2025) p. 2 · closed 1992',position='Approximate mine reference · https://www.mindat.org/loc-2569.html',
+        dated='Closed 1992',references='Tables 1 and 2 concern celestine inclusions. No recovery of celestine inferred.')
+    ga_mines.register(put,links)
     ireland.register(put,links)
     victoria.register(put,links)
     print(Counter(r['source'] for r in records.values()),exclusions)
     return records
 def finish(accepted):
+    ga_mines.export(out,accepted)
     facilities.export(out,records,accepted)
     mine_expansion.series_csv(out,accepted)
     with (out/'Vugg-BC-production.csv').open('w',encoding='utf-8-sig',newline='')as f:

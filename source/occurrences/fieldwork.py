@@ -10,6 +10,21 @@ pdf_url='https://www.whoi.edu/science/MCG/groundwater/pubs/PDF/Sims%20Ac.pdf'
 pul_pdf='https://mdpi-res.com/d_attachment/minerals/minerals-14-00176/article_deploy/minerals-14-00176.pdf'
 north='https://www.mindat.org/loc-440334.html'
 papers={
+ 'Machow':('Machow25','Machów · former sulfur mine','Poland',21.64354,50.54108,'https://www.mindat.org/loc-2569.html',
+   'Mine reference only. Mineralogy p. 2 and Text-figs. 13–14. MG-6, MG-7 and MG-8 are held apart from single-host chemistry. No strontianite assignment.',
+   'strontianite celestine native_sulfur'),
+ 'Gerstenegg':('Gerstenegg','Gerstenegg · Grimsel power station fissure','Switzerland',8.32349,46.57842,'https://www.mindat.org/loc-134532.html',
+   'Approximate fissure reference only. ETH thesis pp. 27, 94 and 141–143. No elevation assigned due to inconsistent altitude descriptions. Distinguish the upper, central and lower parts.',
+   'quartz fluorite feldspar calcite epidote albite titanite apatite'),
+ 'Savda':('min9060351','Savda quarries · Jalgaon','India',75.45,20+59/60,'https://doi.org/10.3390/min9060351',
+   'Quarry complex per §1. Tables 2–3 locate the JAL series at Savda. Table 5 reports host groups. The assemblage varies across cavities.',
+   'calcite chalcedony heulandite stilbite powellite apophyllite quartz'),
+ 'Nenthead':('PennineAlston','Nenthead · North Pennines','United Kingdom',-2.33196,54.78729,'https://ars.els-cdn.com/content/image/1-s2.0-S0169136818308989-mmc1.docx',
+   'ESM 1 rows 19, 34, 41, 43, 50 only. Approximate centre of NY 787 436 (EPSG 27700 E378750 N543650 to WGS84). Grid cell, no shaft identification. Preserve AL96-19 case variants.',
+   'fluorite quartz calcite sphalerite barite'),
+ 'Naica':('Naica07','Naica mine · Cave of Crystals study','Mexico',-105.50051,27.86694,'https://mrdata.usgs.gov/mrds/show-mrds.php?dep_id=10111567',
+   'MRDS 10111567 mine reference only. DR7–9 and DR2 refer to cave gypsum (selenite). DR11 shows separate material near the cave at level 290. No assignment to mine water.',
+   'selenite anhydrite'),
  'Corrida':('min11020144','Corrida · Chukotka (regional reference)','Russia',-175.9,66.3,'https://mdpi-res.com/d_attachment/minerals/minerals-11-00144/article_deploy/minerals-11-00144.pdf#page=2',
    'Approx. 145 km east of Egvekinot per p. 2, from https://www.geonames.org/4031742/egvekinot.html rounded to 0.1°. Inset axes on p. 3 appear transposed. Assemblage per §4.1 and §5. No surveyed position.',
    'quartz feldspar pyrite arsenopyrite sphalerite chalcopyrite native_gold acanthite galena native_silver naumannite clausthalite jarosite anglesite pyrargyrite'),
@@ -66,7 +81,8 @@ def register(sites,extra,raw,member,registry,write):
         i=len(sites)+len(extra)
         extra.append([x,y,name,country,'Paper',code,url,locate,where])
         for k in keys.split():
-            term=('Adularia' if code=='Corrida' else 'K-feldspar' if code=='Taymet' else 'Anorthoclase') if k=='feldspar' else k.replace('_',' ').title()
+            term=('Adularia' if code in ('Corrida','Gerstenegg') else 'K-feldspar' if code=='Taymet' else 'Anorthoclase') if k=='feldspar' else k.replace('_',' ').title()
+            if code=='Naica' and k=='selenite':term='Gypsum · selenite habit'
             raw[i].append(member(k,term,'Published assemblage',code))
             records.append([code,name,country,x,y,where,k,term,locate,url,study])
     write('Vugg-study-localities.csv','record_id name country approx_lon approx_lat position_source mineral published_name locator citation study',records)

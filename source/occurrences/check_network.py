@@ -16,14 +16,14 @@ def check_pdf_pages(claims):
         if not path.endswith('.pdf'):continue
         if path not in readers:readers[path]=PdfReader(path)
         printed=int(re.search(r'\bp\. (\d+)',c['locator'])[1])
-        page=printed-{'Taymet-Cu':77,'Sims-Erebus':234,'tsumeb':77,'Rosia':0}[c['linked_study']]
+        page=printed-{'Taymet-Cu':77,'Sims-Erebus':234,'tsumeb':77,'Machow25':0,'Gerstenegg':-11,'Rosia':0}[c['linked_study']]
         assert 1<=page<=len(readers[path].pages)
         if (path,page) not in pages:
             content=readers[path].pages[page-1].extract_text()
             pages[path,page]=hashlib.sha256(' '.join(content.split()).encode()).hexdigest()
         assert pages[path,page]==c['passage_sha256'],c['claim']
         checked+=1
-    assert checked==25
+    assert checked==32
     print('PDF passage hashes',checked,'claims across',len(pages),'pages')
 
 def check_vent_counts():
@@ -142,7 +142,115 @@ def check_host_pass(obs,chemistry,ledger):
         assert math.dist(itm,(a['X_ITM'],a['Y_ITM']))<2
     print('Checked 90-host screen, Taymet, Corrida, USGS gas extracts and Irish quarries')
 
+def check_broths():
+    import zipfile,xml.etree.ElementTree as et
+    import pypdfium2 as pdf
+    from pyproj import Transformer
+    # Compare against the previous independent simulator export, including empty host lists,
+    # authored zeros, nonchemical controls, and original JavaScript field names.
+    audit=list(table('Vugg-broth-audit.csv'))
+    entries={(r['scenario'],r['initial_field']):r for r in audit}
+    assert len(entries)==len(audit)==858
+    saved={v['scenario']:v for v in table('Vugg-broths.csv')}
+    assert len(saved)==41
+    for scenario,v in saved.items():
+        fields=json.loads(v['initial_model_fluid_json'])
+        fields.update(T_C=v['initial_T_C'],pressure_kbar=v['initial_pressure_kbar'])
+        assert fields.keys()=={f for s,f in entries if s==scenario}
+        for f,n in fields.items():
+            entry=entries[scenario,f]
+            assert entry['revision']==v['revision'] and entry['model_value']==str(n)
+            if entry['example_host']:assert entry['example_host'] in v['target_minerals'].split(', ')
+            if f=='salinity':assert math.isclose(float(entry['activity_proxy_wt_pct']),float(n)/10)
+    assert {(s,k)for (s,k),a in entries.items()if a['finding']=='Consistent'}=={('naica_geothermal','T_C'),('naica_geothermal','salinity')}
+    assert entries['grimsel_alpine_cleft','Na']['finding']=='Excluded'
+    raw=list(table('Vugg-anchor-chemistry.csv'))
+    cells={(c['study'],c['locator'],c['field']):c for c in raw}
+    assert len(cells)==len(raw)==997
+    assert sum(r['type']=='elemental analysis' and bool(r['numeric_value']) for r in raw)==254
+    assert sum(r['type']=='crush leachate' and bool(r['numeric_value']) for r in raw)==443
+    for v in raw:
+        if v['type']!='thermal':assert bool(v['numeric_value'])==(v['qualifier']=='reported')
+    paired=defaultdict(list)
+    for v in table('Vugg-broth-ratios.csv'):
+        s,k=v['scenario'],v['numerator']
+        pair=[]
+        for c,f in [('a',k),('b',v['denominator'])]:
+            r=cells[v['study'],v['locator'],f]
+            assert (r['host'],r['sample'],r['unit'],r['qualifier'],r['printed'])==(v['host'],v['sample'],v['common_unit'],'reported',v['reported_'+c])
+            assert v['model_'+c]==entries[s,f]['model_value']
+            pair.append(float(r['numeric_value']))
+        assert float(v['reported_ratio'])==pair[0]/pair[1]
+        assert float(v['model_ratio'])==float(v['model_a'])/float(v['model_b'])
+        paired[s,k,float(v['model_ratio'])].append(pair[0]/pair[1])
+    assert len(paired)==6 and sum(map(len,paired.values()))==103
+    for (s,k,target),values in paired.items():
+        inside=min(values)<=target<=max(values)
+        assert entries[s,k]['finding']==('Ratio inside' if inside else 'Ratio outside')
+    # Re-read the printed supplement independently of the tabular PDF parser.
+    doc=pdf.PdfDocument('literature/machow25.pdf')
+    raw_pl=list(table('Vugg-Machow.csv'))
+    assert len(raw_pl)==80 and sum(v['host_decision']=='held' for v in raw_pl)==20
+    assert sum(bool(v['gas_locator'])for v in raw_pl)==20
+    for page,fields in [(7,['salt_wt_pct_NaCl_eq','NaCl_pct_of_salt','CaCl2_pct_of_salt']),(9,['CH4_vol_pct','assumed_N2_vol_pct'])]:
+        words=' '.join(doc[page-1].get_textpage().get_text_range().split())
+        series=defaultdict(list)
+        for obs in raw_pl:
+            if obs[fields[0]]:series[obs['sample']].extend([obs['inclusion'],*(obs[k] for k in fields)])
+        for mg,values in series.items():assert ' '.join([mg,*values]) in words
+    retained={v['locator'] for v in raw_pl if v['sample'] not in ('MG-6','MG-7','MG-8')}
+    assert retained=={v['locator']for v in table('Vugg-inclusions.csv') if v['source']=='Machow25'}
+    assert {v['sample'].split(' · ')[0] for v in table('Vugg-growth-chemistry.csv') if v['study']=='Machow25'}=={'MG-14'}
+    chem_pl=[v for v in table('Vugg-inclusion-chemistry.csv') if v['source']=='Machow25']
+    assert Counter(v['qualifier'] for v in chem_pl)=={'reported':135,'assumed residual':17,'check column sum':2}
+    assert {v['reported_text'] for v in chem_pl if v['qualifier']=='check column sum'}=={'74','36'}
+    assert not any(v['source']=='Machow25'for v in table('Vugg-broth-checks.csv'))
+    doc=pdf.PdfDocument('literature/naica07.pdf')
+    printed=doc[8].get_textpage().get_text_range().split('temperatures')[1].split('Solid inclusions')[0]
+    assert [r['printed'] for r in raw if r['study']=='Naica07' and r['field']=='Th_as_printed']==re.findall(r'\d+,\d+',printed)
+    water=list(table('Vugg-Naica-water.csv'))
+    page=' '.join(doc[10].get_textpage().get_text_range().split())
+    assert len(water)==75 and sum(r['qualifier']=='upper limit' for r in water)==4
+    for i in range(0,len(water),5):
+        batch=water[i:i+5]
+        assert ' '.join(r['printed'] for r in batch) in page
+        assert ' '.join(r['depth_m_year'] for r in batch) in page
+    doc=pdf.PdfDocument('literature/swiss85.pdf')
+    for page,menu in [(153,'wide'),(154,'Au')]:
+        words=' '.join(doc[page-1].get_textpage().get_text_range().split())
+        subset=[r for r in raw if r['study']=='Gerstenegg' and menu in r['locator'] and r['type']!='thermal']
+        for pos in {r['locator']for r in subset}:
+            # Compare the whole nonblank ppm sequence. The wide halogens are in another table.
+            block=[r for r in subset if r['locator']==pos]
+            seq=' '.join(r['printed']for r in block if r['printed'] and r['field'] not in ('Cl','Br'))
+            assert pos.split()[-1]+' '+seq in words,pos
+            if menu=='wide':
+                assert re.search(pos.split()[-1]+' '+block[-2]['printed']+r' \d+ '+block[-1]['printed']+' ',words)
+    tables=et.fromstring(zipfile.ZipFile('literature/orege1.docx').read('word/document.xml')).findall('.//{*}tbl')
+    pennines=list(table('Vugg-Pennines.csv'))
+    assert len(pennines)==85
+    for v in pennines:
+        n,j=map(int,re.findall(r'\d+',v['locator']))
+        tr=tables[n-1].findall('{*}tr')[j-1]
+        actual=[''.join(c.itertext()).strip() for c in tr.findall('{*}tc')]
+        expected=list(v.values())[3:6]+list(v.values())[8:-2]
+        if n==1:del expected[8]
+        assert actual==expected,(n,j,actual,expected)
+    nent=[v for v in table('Vugg-association-study-links.csv') if v['record_id']=='Nenthead']
+    assert len(nent)==5 and all(v['sample'].endswith(' · Nenthead · NY 787 436') for v in nent)
+    assert math.dist(Transformer.from_crs(27700,4326,always_xy=True).transform(378750,543650),(-2.33196,54.78729))<.0001
+    aus={r['site_id']:r for r in table('Vugg-Australia.csv')}
+    assert len(aus)==483
+    for i,tag in [(0,'operating'),(2,'care')]:
+        for feature in json.loads(Path('ga-'+tag+'.json').read_bytes())['features']:
+            a=feature['attributes']
+            site=aus[f"GA-{i}-{a['objectid']}"]
+            assert all(str(v)==site[k] for k,v in a.items()) and site['map_status']=='mapped'
+    assert {r['id'] for r in table('Vugg-mines.csv') if r['source']=='GA'}==set(aus)
+    print('Checked 41 scenarios, 858 settings, 103 paired ratios, 997 source fields, 80 Machów rows, 75 mine-water cells and 483 GA entries')
+
 def check():
+    check_broths()
     meta=json.loads(Path('network-manifest.json').read_bytes())
     for base,pairs in [(Path('.'),meta['input_sha256']),(p,meta['output_sha256'])]:
         for k,v in pairs.items():assert hashlib.sha256((base/k).read_bytes()).hexdigest()==v,k
@@ -232,7 +340,7 @@ def check():
                 assert stage==link['generation_a' if v['host']==link['mineral_a'] else 'generation_b']
             expected.add((claim,v['host'],v['locator'],v['classification'],'' if stage=='unresolved' else stage))
     assert sum(staged.values())==growth['staged']
-    assert staged=={'primary':64,'pseudosecondary':74,'secondary':17,'mixed':7,'unclassified':50,'bulk analysis':17,'primary or pseudosecondary':2}
+    assert staged=={'primary':64,'pseudosecondary':74,'secondary':17,'mixed':7,'unclassified':58,'bulk analysis':17,'primary or pseudosecondary':2}
     # Verify the public cell crosswalk against the complete chemical archive and claim graph.
     ledger=list(table('Vugg-fluid-audit.csv'))
     assert len(ledger)==1414
@@ -264,7 +372,7 @@ def check():
     facilities=list(table('Vugg-facilities.csv'))
     codes={v['site_id']for v in facilities if v['map_status']=='mapped'}
     held={v['site_id'] for v in facilities if v['map_status']!='mapped'}
-    assert len(facilities)==3519 and len(codes)==3222 and len(held)==4 and not codes&held
+    assert len(facilities)==3519 and len(codes)==3221 and 'LAC-288' in held and len(held)==5 and not codes&held
     assert len({(v['site_id'],v['row'])for v in facilities})==len(facilities)
     assert {v['id']for v in table('Vugg-mine-review.csv')}>=held
     assert {v['id']for v in table('Vugg-mines.csv')if v['source'] in ('AFR','NEU','ASI','EUR','MEA','LAC')}==codes

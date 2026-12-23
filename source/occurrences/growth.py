@@ -11,7 +11,7 @@ def build(index,sites,raw,terms,registry,ref,pul,audits,write,sha):
         if t:rocks[code].append((cid,mid,[' '.join(p.split()) for p in re.split(r'[\r\n]+',t) if p.strip()]))
     growth=defaultdict(list)
     rows=[];studyrows=[];sources={};inputs={}
-    pdf={'Taymet-Cu':'literature/tay22.pdf','Rosia':'literature/enargite.pdf','tsumeb':'literature/tsumeb.pdf','Sims-Erebus':'literature/erebus22.pdf'}
+    pdf={'Machow25':'literature/machow25.pdf','Gerstenegg':'literature/swiss85.pdf','Taymet-Cu':'literature/tay22.pdf','Rosia':'literature/enargite.pdf','tsumeb':'literature/tsumeb.pdf','Sims-Erebus':'literature/erebus22.pdf'}
     def locality(src,code,study='',scope=''):
         nonlocal i,r,paper,limit,material
         i=index[src,code];r=sites[i];paper=study;limit=scope
@@ -25,7 +25,7 @@ def build(index,sites,raw,terms,registry,ref,pul,audits,write,sha):
                 return
             assert inputs[path] in {f['sha256'] for f in registry['Taymet-textures' if study=='Taymet-Cu' else study]['files']}
             d=PdfReader(path)
-            sources[study]={j:' '.join(d.pages[j-1].extract_text().split()) for j in ([4,5,6,9,14,15,16,17,23] if study=='Rosia' else [7] if study=='Taymet-Cu' else [2])}
+            sources[study]={j:' '.join(d.pages[j-1].extract_text().split()) for j in ([38,105] if study=='Gerstenegg' else [4,5,6,9,14,15,16,17,23] if study=='Rosia' else [7] if study=='Taymet-Cu' else [2])}
             return
         if src!='BC' and study not in sources:
             sources[study]={}
@@ -49,7 +49,7 @@ def build(index,sites,raw,terms,registry,ref,pul,audits,write,sha):
             pin='Lesnov et al. (2025) · p. 84 · PDF p. 7'
         elif paper in pdf:
             path=pdf[paper];url=registry[paper]['url'];p=sources[paper][loc]
-            pin=f'ETH manuscript p. {loc}' if paper=='Rosia' else 'Abstract p. 79 · PDF p. 2'
+            pin=f'Mineralogy p. {loc}' if paper=='Machow25' else f'ETH thesis p. {loc-11} · PDF p. {loc} · Gerstenegg' if paper=='Gerstenegg' else f'ETH manuscript p. {loc}' if paper=='Rosia' else 'Abstract p. 79 · PDF p. 2'
         else:
             path='literature/'+paper+'.xml';url=registry[paper]['url']
             section,j=loc
@@ -327,6 +327,28 @@ def build(index,sites,raw,terms,registry,ref,pul,audits,write,sha):
         edge('native_gold',b,'Stage order',('2',5),'Early gold recrystallized in the waning base-metal assemblage. This order concerns the original gold generation.','Early gold','Waning ore')
     edge('quartz','fluorite','Shared stage',('2',6),'Some late quartz–carbonate veinlets carry fluorite.','Post-ore','Post-ore')
     edge('native_gold','fluorite','Stage order',('2',6),'Fluorite-bearing post-ore veinlets follow the gold-bearing interval.','Ore','Post-ore','§2 ¶5')
+    locality('Paper','Machow','Machow25',
+        'Mine-level comparison only. The 20 inclusion rows on the intergrown samples in Text-fig. 13 are held separately. No salt or gas result assigned to strontianite or native sulfur.')
+    edge('strontianite','celestine','Stage order',2,'The authors describe older strontianite in the lower intergrown part of the pale-blue wedges. This order applies only to that habit.','Older intergrowth component','Pale-blue wedges','also Text-fig. 13')
+    edge('native_sulfur','celestine','Enclosed grain',2,'Prismatic celestine encloses native sulfur. The occurrence alone leaves the relative growth order unresolved.','Enclosed sulfur','Prismatic','also Text-fig. 14')
+    locality('Paper','Gerstenegg','Gerstenegg',
+        'Quartz trail chronology is local to each chip. A trail can cut an older crystal. These measurements cannot date or establish the fluid of fluorite or adularia.')
+    edge('quartz','fluorite','Overgrowth',105,'Pink fluorite sits on euhedral quartz in the fissure.','Euhedral quartz','Pink fluorite','also p. 27')
+    for b in ('quartz','epidote','albite'):
+        edge('feldspar',b,'Shared stage',105,'Lower eastern fissure. Adularia intergrows with small quartz, epidote and albite. No order within this group.','Adularia','Lower fissure','Fig. 4.2B for quartz')
+    edge('titanite','apatite','Shared stage',38,'Both recrystallize in the altered lower fissure. No order given.','Lower fissure','Lower fissure')
+    locality('Paper','Savda','min9060351',
+        'General quarry sequence from §4.2.7. Table 5 separates calcite generations. Fluid trapping time remains unresolved. The other cavities need not show every phase.')
+    for mineral in ('heulandite','stilbite'):
+        edge('calcite',mineral,'Stage order',('4.2.7',1),'Early twins precede the first small zeolites.','Cal I','Zeolites I')
+        edge(mineral,'chalcedony','Overgrowth',('4.2.7',1),'A silica coating covers the first zeolites.','Zeolites I','Cha')
+    edge('chalcedony','calcite','Stage order',('4.2.7',1),'A second calcite generation follows the silica coating.','Cha','Cal II','also §4.1 ¶4')
+    for mineral in ('heulandite','stilbite'):
+        edge('calcite',mineral,'Stage order',('4.2.7',1),'Larger second-generation zeolites end the burial stage.','Cal II','Zeolites II')
+        edge(mineral,'calcite','Stage order',('4.2.7',1),'Late hydrothermal calcite follows the second zeolites.','Zeolites II','Cal III','also §5.7 ¶5')
+    edge('calcite','powellite','Shared stage',('4.2.7',1),'Both late minerals belong to stage III. Internal order left open.','Cal III','Stage III')
+    for mineral,phase in [('calcite','Cal III'),('powellite','Stage III')]:
+        edge(mineral,'apophyllite','Stage order',('4.2.7',1),'Apophyllite closes the general sequence. Individual specimens can have multiple apophyllite generations (Table 2, JAL-16B).',phase,'Apo')
     write('Vugg-paragenesis.csv','claim site_source record_id site country record_url mineral_a generation_a mineral_b generation_b order evidence model observation locator citation input input_sha256 passage_sha256 linked_study chemistry_limit',rows)
     for site,claims in growth.items():
         study=claims[0]['study']
@@ -339,7 +361,15 @@ def build(index,sites,raw,terms,registry,ref,pul,audits,write,sha):
             if not related:continue
             stage=''
             vein=''
-            if study in ('min16010099','min9040201'):
+            if study=='Machow25':
+                # MG-14 is explicitly the sulfur-bearing crystal. Intergrowths are outside this index.
+                if not v[9].startswith('MG-14 · '):continue
+                related=[e for e in related if e['a']=='native_sulfur']
+            elif study=='min9060351':
+                stage=v[9].split(' · ')[1]
+                related=[e for e in related if (e['early'] if e['a']==host else e['late'])==stage]
+                assert related
+            elif study in ('min16010099','min9040201'):
                 stage=v[9].split(' · ')[1]
                 related=[e for e in related if (e['early'] if e['a']==host else e['late'])==stage]
                 assert related and host=='quartz'

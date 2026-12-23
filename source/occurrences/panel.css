@@ -31,7 +31,7 @@ label{min-height:24px;font-size:14px}label i{width:10px;height:10px;border-radiu
 #studyTable th:nth-child(1){width:16%}#studyTable th:nth-child(2){width:19%}#studyTable th:nth-child(3){width:16%}#studyTable th:nth-child(4){width:15%}
 #studyTable small{margin:3px 0;color:#a7bfd1;font-size:12px}#studyTable small.caution{color:#e6bb82}
 #totals{padding:2px 0 8px;color:#b4ccde}#totals strong{color:#81e7d1}
-#library{width:100%;height:32px;color:#92e9d9;border-color:#326059;font-size:13px;margin-top:10px}
+#brothReview,#library{width:100%;height:32px;color:#92e9d9;border-color:#326059;font-size:13px;margin-top:10px}
 #studyFoot{color:#adc5d5}
 .studySearch{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,3.06fr);align-items:center;gap:7px}
 .studySearch select,.studySearch input{min-width:0;width:100%}
@@ -162,3 +162,27 @@ label{min-height:24px;font-size:14px}label i{width:10px;height:10px;border-radiu
 .growthChem{margin:14px 0 10px;border-top:1px solid #30435a;padding-top:12px}.growthChem [data-stage]{display:block;margin-top:9px;text-align:left}
 @media(max-width:790px){.growthFilters{grid-template-columns:repeat(2,minmax(0,1fr))}#growthQuery{grid-column:1/-1;font-size:16px;height:32px}.growthLayout{grid-template-columns:minmax(0,1fr);gap:10px}#growthList{height:21dvh}#growthDetail{padding:5px 12px}.growthPath{gap:5px;margin:10px 0}}
 @media(max-width:790px){.netLayout{grid-template-columns:minmax(0,1fr);gap:6px}.netFilters{grid-template-columns:repeat(2,minmax(0,1fr))}#netGraph{aspect-ratio:1.3;max-width:440px;margin:auto}.netNode,.netHub{padding:5px 2px;font-size:11px}.netNode span{font-size:10px}#netView select{font-size:12px}#netList{max-height:48dvh}#coverage:has(#netView) h2{font-size:15px}#netFind{font-size:16px}}
+#machow[hidden]{display:none}#machow{margin-top:8px}#machowFilter{margin:10px 0!important}
+#brothReview{background:#183d40;color:#9ff0d9}
+#brothView,#walk{font-size:14px;line-height:1.45}
+#brothView details{font-size:13px;margin:8px 0;color:#bdcfe0}#brothView summary{cursor:pointer}
+.reviewTop,.recipeLayout{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:14px;margin:12px 0}
+#recipeList,#recipeDetail,#walkDetail{position:relative;overflow:auto;scrollbar-width:thin;height:46dvh;padding-right:5px}
+#recipeList button,.brothSamples button,.stepRail button{height:auto;box-shadow:none;white-space:normal;overflow-wrap:anywhere;text-align:left;background:#142537;border:1px solid transparent;border-radius:8px;padding:8px 12px;margin-bottom:5px}
+#recipeList button,.brothSamples button{display:block;width:100%;font-size:14px}
+#recipeList button:hover,.brothSamples button:hover,.stepRail button:hover{background:#23394a}
+#recipeList button[aria-pressed=true],.stepRail button[aria-pressed=true]{background:#1b403f;border-color:#60c8ae}
+#recipeList span,.waterSamples strong{float:right}
+#brothView .good{color:#8ef1be}#brothView .warning{color:#ffbc86}#brothView .measured{color:#7edafc}#brothView .indirect{color:#d6b3ff}#brothView .neutral{color:#bacbdd}
+#recipeDetail,#walkDetail article,.ratio{padding:12px 16px;border:1px solid #34485e;border-radius:12px;overflow-wrap:anywhere;background:#102032}
+#recipeDetail>.netActions:first-child strong{font-size:17px}
+#recipeDetail small,.brothSamples small,#recipeList small{display:block;font-size:12px}
+.brothSamples button{background:#192f43;font-size:13px}
+#recipeDetail a,#walkDetail a{font-size:13px}
+.waterSamples div{background:#193147;margin-top:4px;padding:6px 10px;border-radius:6px}
+.ratio{background:#112b38;margin:10px 0;color:#9ce5ec}
+.ratioTrack{height:2px;background:#4c6879;position:relative;margin:16px 6px}
+.ratioTrack i,.ratioTrack b{position:absolute;top:-3px;width:8px;height:8px;background:#81e2ea;border-radius:100%;margin-left:-4px}
+.ratioTrack b{background:#ffcd87;width:10px;height:10px;top:-4px;transform:rotate(45deg);border-radius:1px;outline:1px solid #172735}
+.stepRail{display:flex;gap:6px;flex-wrap:wrap}.stepRail button{font-size:13px;flex:auto}#walkDetail article{margin:8px 0}
+@media(max-width:720px){.reviewTop,.recipeLayout{grid-template-columns:minmax(0,1fr);gap:6px}#recipeList{height:20dvh}#recipeDetail{height:36dvh;padding:8px 10px}#recipeList small{display:inline;margin-left:8px}#walkDetail{height:34dvh}.stepRail button{font-size:12px;padding:5px 7px}#brothView select,#track{font-size:16px}}
