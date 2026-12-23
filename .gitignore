@@ -68,6 +68,8 @@
 !/Vugg-Machow.csv
 !/Vugg-Grimsel-elements.csv
 !/Vugg-Grimsel-path.csv
+!/Vugg-Grimsel-salinity.json
+!/source/occurrences/salinity.cjs
 !/Vugg-Grimsel-ratios.csv
 !/source/occurrences/grimsel.py
 !/source/occurrences/grimsel.js

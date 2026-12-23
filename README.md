@@ -9,7 +9,7 @@ Spin the globe by dragging. Zoom with the wheel or two fingers. Gold dots show o
 Open **Check precursor broths** and pick a scenario. Every initial field has a finding. Select a field, then a reading to open the source, method and sample. The [audit](Vugg-broth-audit.csv) covers 858 settings in 41 scenarios. Five scenarios have a reviewed local or regional study. No complete recipe is verified.
 
 - **Naica, Mexico** has two conditional matches. The initial 56 °C falls within the authors’ 54 ± 7 °C growth estimate. The [water-activity calculation](https://github.com/Syntaxswine/Vugg-Simulator/blob/da1d0b9e0f2845a2d16e503883e3e7144be84174/js/20a-chemistry-activity.ts#L231-L262) converts 4 ‰ to 0.4 wt%, within the reported freezing range. [Five mine waters](Vugg-Naica-water.csv) provide context only.
-- **[Grimsel, Switzerland](https://syntaxswine.github.io/mineral-globe/#grimsel)** opens at 450 °C and 440 MPa, matching the Zinggenstock Z1 estimate. None of the nine other populations overlaps the model path in both dimensions. At Gerstenegg all four element ratios disagree in both core and rim. Oberaar supplies six more comparisons from a younger fissure. Check the salinity units first. Vugg describes about 1–3 wt% while its water-activity code implies 0.2 wt%.
+- **[Grimsel, Switzerland](https://syntaxswine.github.io/mineral-globe/#grimsel)** opens at 450 °C and 440 MPa, matching the Zinggenstock Z1 estimate. None of the nine other populations overlaps the model path in both dimensions. At Gerstenegg all four element ratios disagree in both core and rim. Oberaar supplies six more comparisons from a younger fissure. The [salinity test](https://syntaxswine.github.io/mineral-globe/#grimsel-salinity) recovers 1, 2 and 3 wt% when entered as 10, 20 and 30 ‰. Grimsel stores 2 ‰, which recovers 0.2 wt%. A salinity-only change to 20 ‰ left the 200-step quartz trajectory and all 3,021 initiative calls unchanged at seed 42.
 - **North Pennines, England** has K/Na and Cl/Na inside the ranges of 34 Alston Block extracts. The extracts can mix inclusions. [Paired calculations](Vugg-broth-ratios.csv) retain each host, sample, numerator and denominator.
 - In **Mineral associations → Growth sequences → Step through growth**, follow the two zeolite generations at Savda, India. Open an observation to inspect the source passage locator and linked fluid rows.
 
@@ -55,6 +55,7 @@ The [build manifest](provenance.json) contains the public counts and checksums. 
 
 | File | How to use it |
 | --- | --- |
+| [Salinity test](source/occurrences/salinity.cjs), [inputs and results](Vugg-Grimsel-salinity.json) and [methods](Vugg-methods.md#grimsel-salinity-round-trip) | Check how concentrations, water activity, saturation and growth initiative respond to the unit convention. The two simulated runs are separate from the Swiss measurements. |
 | [Grimsel path](Vugg-Grimsel-path.csv), [elements](Vugg-Grimsel-elements.csv) and [ratios](Vugg-Grimsel-ratios.csv) | Inspect ten thermal populations, 64 mean and standard deviation pairs, 41 paired mass ratios and 11 held comparisons. The 2016 repeat is counted once with the thesis. |
 | [Machów, Poland](Vugg-Machow.csv) | Compare 80 rows with the source images. Select **Strontianite** on the globe to inspect the 20 held measurements. The remaining 60 give celestine its first numerical analyte results here. |
 | [Regional chemistry](Vugg-anchor-chemistry.csv) and [Pennine locations](Vugg-Pennines.csv) | Check raw values and qualifiers against the page or supplemental table, sample, mineral, grid and file digest. |
@@ -87,6 +88,14 @@ node build.cjs --rebuild
 ```
 
 The rebuild verifies all four existing embedded payloads against provenance.json before reusing them. The public smoke test expects the released HTML checksum. Run `node public-check.cjs` with Playwright and Chromium installed. It can also accept a live URL. For a deliberate data refresh, the import scripts in this directory require the original local research files described in the methods. Running `python public_release.py` from those inputs regenerates the filtered page and manifest. Never substitute the local HTML for the public page.
+
+To repeat the salinity experiment, use the same Node, Git, Playwright and Chromium setup. From `source/occurrences`, point the script at a Vugg repository containing commit `da1d0b9e0f2845a2d16e503883e3e7144be84174`. It reads that Git object directly. The working branch can differ. With Microsoft Edge installed, set `CHANNEL=msedge` instead of installing Chromium.
+
+```sh
+node salinity.cjs /path/to/Vugg-Simulator
+```
+
+The default run compares the simulation to the saved results. The optional `--write` flag regenerates the JSON after the assertions pass.
 
 ## Attribution and scope
 

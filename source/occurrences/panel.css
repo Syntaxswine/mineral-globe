@@ -211,3 +211,16 @@ label{min-height:24px;font-size:14px}label i{width:10px;height:10px;border-radiu
  .grLine>:nth-child(4){grid-column:1/-1;grid-row:2;margin-inline:6px}
  #grView{font-size:13px}#grView .stepRail button{font-size:12px;padding:6px}
 }
+
+#grRoundTrip{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:4px}
+#grRoundTrip b{display:block;font-size:20px;letter-spacing:-.3px;color:#a5f8e6}
+#grRoundTrip .grLow{background:#291f1a;border-color:#714a30}
+#grRoundTrip .grLow strong,#grRoundTrip .grLow b{color:#ffc18c}
+#grRoundTrip .grOK{background:#102d30;border-color:#31736c}
+.grMatter{padding:9px 12px;background:#172737;border-left:3px solid #89ade6;border-radius:4px}
+#grControls table{min-width:0}
+@media(max-width:550px){
+ #grRoundTrip{gap:5px}#grRoundTrip .grCard{padding:9px}
+ #grRoundTrip strong,#grRoundTrip b{font-size:14px}
+ #grRoundTrip .grCard p{font-size:12px}
+}

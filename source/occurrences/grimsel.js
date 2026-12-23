@@ -1,12 +1,12 @@
 // Three clefts, separated by study and analytical population. Numeric work is exported in the two CSVs.
-function grimselView(tab='ratio',group='all',pop='Z1',back=()=>reviewBroths.open('grimsel_alpine_cleft')){
+function grimselView(tab='ratio',group='all',pop='Z1',back=()=>reviewBroths.open('grimsel_alpine_cleft'),wt=2){
  const g=supplement.grimsel,fluid=scenarios.grimsel_alpine_cleft.initial.fluid
  const current=g.populations.find(r=>r.pop===pop)
  const num=v=>Number(String(v).replaceAll(',','')),sig=x=>Number(x.toPrecision(4))
  const choices={ratio:'Element ratios',path:'Temperature & pressure',salt:'Salinity & units'}
  const groups={all:'Gerstenegg · all 9',core:'Core · A',rim:'Rim · B',west:'West · C',Oberaar:'Oberaar · O'}
  const csv='https://github.com/Syntaxswine/mineral-globe/blob/main/Vugg-Grimsel-'
- const go=(t=tab,k=group,p=pop)=>grimselView(t,k,p,back)
+ const go=(t=tab,k=group,p=pop)=>grimselView(t,k,p,back,wt)
  const inspect=(code,loc,name)=>'<button class="inlineButton" data-gr-study="'+esc(code)+'" data-gr-loc="'+esc(loc)+'">'+esc(name)+' ↗</button>'
  const site=tab==='ratio'?(group==='Oberaar'?'Oberaar25':'Gerstenegg'):tab==='salt'?'Oberaar25':current.code
  function ratios(){
@@ -62,18 +62,42 @@ function grimselView(tab='ratio',group='all',pop='Z1',back=()=>reviewBroths.open
    '<small>Table 5 estimates compared with authored steps 0–199 before reactions. Named D1–D3 events are reference points. No fit to a geological timescale is assumed. The pressure and temperature limits are compared separately, without a joint probability model.</small>'
  }
  function salt(){
-  return '<div class="grGrid"><div class="grCard"><strong>Vugg · unit conflict</strong><p>The scenario describes about 1–3 wt% NaCl equivalent. The activity code reads the initial 2 as parts per thousand.</p><p class="gold">2 ‰ ÷ 10 = 0.2 wt%</p>'+link(supplement.broth.units,'Water activity code')+'</div>'+
-   '<div class="grCard"><strong>Zinggenstock · Z1</strong><p>96.9 mol% water, 1.6 mol% NaCl and 1.5 mol% CO₂. A mole fraction cannot be read directly as a weight fraction. CO₂ does not determine the carbonate ion setting.</p>'+inspect('Zingg25',g.populations[0].locator,'Inspect Z1')+'</div></div>'+
+  const a=saltAudit,run=a.run
+  const [encoded,raw]=a.rows.filter(d=>d.wt===wt)
+  const sample=(d,ok)=>'<div class="grCard '+(ok?'grOK':'grLow')+'"><strong>'+(ok?'Convert wt% to ‰':'Copy the number directly')+'</strong>'+
+   '<p>salinity = '+d.ppt+' ‰ &nbsp; → &nbsp; a<sub>w</sub> = '+d.aw.toFixed(4)+'</p>'+
+   '<b>'+d.recovered+' wt% recovered</b><small>'+(ok?'Matches the reference solution':'One tenth of the reference'+(wt===2?' · Grimsel setting':''))+'</small></div>'
+  const delta=(label,key,n)=>'<tr><td>'+label+'</td><td>'+encoded[key].toFixed(n)+'</td><td>'+raw[key].toFixed(n)+'</td></tr>'
+  const file='https://github.com/Syntaxswine/mineral-globe/blob/main/'
+  return '<div class="netActions"><strong>NaCl in water · 25 °C</strong><div class="stepRail">'+[1,2,3].map(w=>'<button data-gr-wt="'+w+'" aria-pressed="'+(w===wt)+'">'+w+' wt%</button>').join('')+'</div></div>'+
+   '<div class="grGrid" id="grRoundTrip">'+sample(encoded,true)+sample(raw,false)+'</div>'+
+   '<p>Grimsel describes 1–3 wt% and stores 2. The lookup reads 2 ‰ and returns 0.9988, equivalent to 0.2 wt%. The same value at 450 °C is a temperature extrapolation. The source table covers 15–50 °C.</p>'+
+   '<div class="grMatter"><strong>'+10*wt+' g NaCl + '+(1000-10*wt)+' g water</strong> · '+encoded.mNa.toFixed(5)+' mol/kg water · '+(100*encoded.xNaCl).toFixed(4)+' mol% NaCl before dissociation'+
+   '<small>Both tests keep Na and Cl fixed. Vugg derives ionic strength from the individual ions and reads water activity directly from bulk salinity. There is no automatic conversion between the two inputs.</small></div>'+
+   '<p><strong>Grimsel · seed '+run.seed+'</strong> &nbsp; Changing only 2 ‰ to 20 ‰ in memory left quartz supersaturation unchanged across '+run.steps+' steps. All '+fmt(run.initiativeCalls)+' initiative calls matched, including '+run.quartzCalls+' for quartz. The final mineral lists matched across '+run.crystals+' crystals.</p>'+
+   '<details id="grControls"><summary>Where salinity does affect growth calculations</summary>'+
+   '<p>A separate gypsum control isolates the water term 2 log₁₀(a<sub>w</sub>) at fixed ion concentrations. This affects the saturation index, supersaturation and initiative. Anhydrite has no hydration term. The halite control responds directly to bulk salinity.</p>'+
+   '<div class="scroll"><table><thead><tr><th>Control at 25 °C</th><th>'+encoded.ppt+' ‰</th><th>'+raw.ppt+' ‰</th></tr></thead><tbody>'+
+   delta('Gypsum saturation index','gypsumSI',6)+delta('Gypsum supersaturation','gypsumSigma',5)+delta('Gypsum initiative','initiative',5)+delta('Anhydrite saturation index','anhydriteSI',6)+delta('Halite supersaturation','haliteSigma',8)+
+   '</tbody></table></div><small>These separate test fluids are synthetic. No gypsum or halite growth is inferred at Grimsel.</small></details>'+
+   '<div class="netActions">'+link(file+'source/occurrences/salinity.cjs','Run the test')+link(file+'Vugg-Grimsel-salinity.json','Six results & hashes')+link(supplement.broth.units,'Vugg lookup')+link(a.reference,'Reference table 3')+'</div>'+
+   '<details><summary>Compare the Swiss measurements</summary><p><strong>Zinggenstock · Z1</strong> · 96.9 mol% water, 1.6 mol% NaCl and 1.5 mol% CO₂. This mixture is different from the binary reference solutions. CO₂ alone cannot determine carbonate ion activity. '+inspect('Zingg25',g.populations[0].locator,'Inspect Z1')+'</p>'+
    '<p>Oberaar · Table 2 reports two NaCl estimates in wt%. The LA-ICP-MS quantification uses the thermal estimate, so their agreement is not independent confirmation.</p>'+
    '<div class="scroll"><table><thead><tr><th>Population</th><th>Thermometry</th><th>Range</th><th>LA-ICP-MS</th><th>NaCl mol%</th></tr></thead><tbody>'+g.populations.filter(d=>d.salt).map(d=>'<tr><td>'+inspect(d.code,d.locator,d.pop)+'</td><td>'+d.salt+'</td><td>'+d.saltRange+'</td><td>'+d.saltLA+'</td><td>'+d.NaCl+'</td></tr>').join('')+'</tbody></table></div>'+
    '<p>Gerstenegg · 10.2 wt% salinity, 185 ± 3 °C homogenization, 330–350 °C and 220–320 MPa estimated entrapment. These site estimates cannot fill the missing Z1 chemistry.</p>'+
-   link(registry.Gerstenegg16.download+'#page=4','2016 · Table 1')+' · '+link(registry.Gerstenegg16.download+'#page=19','Entrapment · p. 895')
+   link(registry.Gerstenegg16.download+'#page=4','2016 · Table 1')+' · '+link(registry.Gerstenegg16.download+'#page=19','Entrapment · p. 895')+'</details>'
  }
  display('Grimsel · Three Alpine clefts','<div id="netView"><div id="grView"><div class="netActions"><button class="inlineButton" id="grBack">← Return</button><strong>Opening conditions supported · full broth unverified</strong><button class="inlineButton" id="grMap">Map the clefts ↗</button></div>'+
   '<div class="stepRail grTabs">'+Object.entries(choices).map(([k,v])=>'<button data-gr-tab="'+k+'" aria-pressed="'+(tab===k)+'">'+v+'</button>').join('')+'</div>'+
   (tab==='path'?path():tab==='ratio'?ratios():salt())+
   '<div class="netActions">'+link(g.scenario,'Vugg scenario')+(tab==='path'?link(g.trend,'Trend code'):'')+
   (tab==='ratio'&&group!=='Oberaar'?link(registry.Gerstenegg16.download+'#page=13','Gerstenegg · Fig. 5'):link(g.pdf+'#page='+(tab==='path'?16:tab==='ratio'?13:12),'Gnos et al. 2025'))+link(csv+(tab==='ratio'?'ratios':'path')+'.csv','Audit CSV')+'</div></div></div>')
+ for(const b of $('grView').querySelectorAll('[data-gr-wt]'))b.onclick=()=>{
+  const expanded=$('grControls').open
+  grimselView(tab,group,pop,back,Number(b.dataset.grWt))
+  $('grControls').open=expanded
+  $('grView').querySelector('[data-gr-wt][aria-pressed=true]').focus({preventScroll:true})
+ }
  $('grBack').onclick=back
  $('grMap').onclick=()=>associations.clefts(site,()=>go())
  for(const b of $('grView').querySelectorAll('button[data-gr-tab]'))b.onclick=()=>go(b.dataset.grTab)
@@ -89,6 +113,7 @@ function grimselView(tab='ratio',group='all',pop='Z1',back=()=>reviewBroths.open
 
 function openGrimselLink(){
  if(location.hash==='#grimsel')grimselView()
+ if(location.hash==='#grimsel-salinity')grimselView('salt')
 }
 window.addEventListener('hashchange',openGrimselLink)
 openGrimselLink()

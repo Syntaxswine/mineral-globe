@@ -8,6 +8,7 @@
     "ON"
   ],
   "audits": {
+    "Vugg-Grimsel-salinity.json": "8b543c9058fad401de232682bb52f04a61bb43388a9c4e9bbc13be3cc89f17a0",
     "Vugg-Grimsel-elements.csv": "c35dbd1336c361046b63a481702949f3e9a590a1331d0fcdea87793b7fa7a6b0",
     "Vugg-Grimsel-path.csv": "8a9be231953cb50e36afe57588897711dcf872eaf9ae131245f46aef1c4b46fc",
     "Vugg-Grimsel-ratios.csv": "694f4838bf24d53607890a313ed02d6b34fc769cc07389c8bf4a61c75ac3d4d2",
@@ -102,7 +103,7 @@
       "staged": 245
     }
   },
-  "archive_sha256": "58e0ac8a6ceeab61082d3abe9f575bf1fef0a7d8a9e491dccec8fcb50dfcfbc5",
+  "archive_sha256": "11dd83f92fa78cd0a7d02b58f29f1cbe8e3a45962dbb41ba794a90d7bb31e50e",
   "payload_sha256": {
     "mines.gz": "f695383e35d24a2077b2682a56c9718c577027b54772e9ee5edfcd29da4f3c19",
     "network.gz": "5c43a9b389ecb0095eb4f3f957bb38c37f15ea9c4d660340767e5a7896c84787",

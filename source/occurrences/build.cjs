@@ -22,6 +22,7 @@ const scene=read('../atlas.js').replace("['relief','porphyry','sediment','provin
 const script=[
   '(async function(){',
   'const publicAtlas='+publicBuild+';',
+  'const saltAudit='+read('../../Vugg-Grimsel-salinity.json')+';',
   'const bytes=Uint8Array.from(atob("'+base64('catalog.gz')+'"),c=>c.charCodeAt(0));',
   'const catalog=await new Response(new Blob([bytes]).stream().pipeThrough(new DecompressionStream("gzip"))).json();',
   'const supplement=await new Response(new Blob([Uint8Array.from(atob("'+base64('supplement.gz')+'"),c=>c.charCodeAt(0))]).stream().pipeThrough(new DecompressionStream("gzip"))).json();',

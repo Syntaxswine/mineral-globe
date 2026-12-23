@@ -23,6 +23,8 @@ const manifest=JSON.parse(fs.readFileSync(path.resolve(__dirname,'../../provenan
   await id('loading').waitFor({state:'hidden'})
   assert.equal(await page.locator('#mineral option').count(),184)
   await id('grView').waitFor()
+  await page.evaluate(()=>{location.hash='grimsel-salinity'})
+  await id('grRoundTrip').waitFor()
   await click('closeScope')
   await click('brothReview')
   assert.equal(await page.locator('#recipeChoice option').count(),41)
@@ -63,6 +65,14 @@ const manifest=JSON.parse(fs.readFileSync(path.resolve(__dirname,'../../provenan
   assert.match(await id('grView').innerText(),/Scalar withheld/)
   await grim('tab','salt')
   assert.match(await id('grView').innerText(),/0.2 wt%/)
+  for(const w of [1,3,2]){
+   await grim('wt',String(w))
+   assert.equal(await page.locator('#grRoundTrip b').allTextContents().then(t=>t.join('|')),w+' wt% recovered|'+(w/10)+' wt% recovered')
+  }
+  assert.match(await id('grRoundTrip').innerText(),/0.9890[\s\S]+0.9988/)
+  if(process.env.ATLAS_CAPTURE)await id('coverage').screenshot({path:'tmp/gr-salt.png'})
+  await page.locator('#grControls summary').click()
+  assert.match(await id('grControls').innerText(),/28.78625[\s\S]*28.87167/)
   await click('grMap')
   await id('record').getByText('Oberaar · GRIM 3 + 4',{exact:true}).waitFor()
   await click('cleftReturn');assert.match(await id('grView').innerText(),/0.2 wt%/);await click('grBack')
@@ -220,6 +230,7 @@ const manifest=JSON.parse(fs.readFileSync(path.resolve(__dirname,'../../provenan
   await id('grimselOpen').tap()
   for(const k of ['ratio','path','salt']){
    await grim('tab',k)
+   if(k==='salt'){await grim('wt','3');await page.locator('#grControls summary').tap()}
    assert.ok(await id('coverage').evaluate(x=>x.scrollWidth<=x.clientWidth+2),'Grimsel on mobile · '+k)
   }
   await click('grBack')
