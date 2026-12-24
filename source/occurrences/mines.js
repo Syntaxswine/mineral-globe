@@ -5,16 +5,18 @@ const mineLayer=(()=>{
  const DOI='https://doi.org/10.5281/zenodo.7369478'
  const norm=t=>String(t).normalize('NFD').replace(/\p{M}/gu,'').toLowerCase()
  const empty=()=>({query:'',commodity:'',region:'',kind:'',same:'',source:''})
- const inventories={'':'All mine sources',PL:'Poland · Machów study',GA:'Australia · Geoscience Australia',AFR:'Africa · USGS',ASI:'Asia & Pacific · USGS',EUR:'Europe · USGS',NEU:'Northern & Central Eurasia · USGS',LAC:'Latin America & Canada · USGS',MEA:'Middle East · USGS',BC:'BC MINFILE',IEQ:'Ireland · GSI quarries',VIC:'Victoria · MINSITE',TAS:'Tasmania MRT',WLS:'Wales · NRW',ON:'Ontario OMI',PE:'Peru INGEMMET',QLD:'Queensland MINOCC',WA:'WA MINEDEX',NODD:'Nordic surveys',MRDS:'USGS MRDS',WU:'Jasansky et al.'}
+ const inventories={'':'All mine sources',ES:'Spain · IGME BDMIN',QCQ:'Québec · SIGÉOM quarries',QCN:'Québec · SIGÉOM nonmetal mines',QCM:'Québec · SIGÉOM metallic ore bodies',FGE:'France · Grand Est quarries',PL:'Poland · Machów study',GA:'Australia · Geoscience Australia',AFR:'Africa · USGS',ASI:'Asia & Pacific · USGS',EUR:'Europe · USGS',NEU:'Northern & Central Eurasia · USGS',LAC:'Latin America & Canada · USGS',MEA:'Middle East · USGS',BC:'BC MINFILE',IEQ:'Ireland · GSI quarries',VIC:'Victoria · MINSITE',TAS:'Tasmania MRT',WLS:'Wales · NRW',ON:'Ontario OMI',PE:'Peru INGEMMET',QLD:'Queensland MINOCC',WA:'WA MINEDEX',NODD:'Nordic surveys',MRDS:'USGS MRDS',WU:'Jasansky et al.'}
  const source=r=>data.regional[r[7]]?.source||(data.details[r[7]]?'WU':'MRDS')
  if(publicAtlas)for(const k of ['BC','ON','NODD'])delete inventories[k]
- const evidence={'':'Any evidence',annual:'Annual data',mined:'Ore or coal tonnes mined',other:'Other annual streams',reported:'Peru production entries',producer:'Producer / operating at entry',past:'Past producer at entry',abandoned:'Abandoned at entry',care:'Care and maintenance',disused:'Disused (Wales)'}
- const states={disused:['Disused'],producer:['Active','Producer','Producing Mine','Operating Mine','Operating mine','Operating','Active mine','Produccion','Activa','Fully Operating','Occasionally Operating'],past:['Past Producer','Past Producing Mine','Past Producing Mine (Low Tonnage)'],abandoned:['Abandoned Mine','Abandonada','Abandoned'],care:['C&M','Care And Maintenance','Care and maintenance','Care and Maintenance']}
+ const evidence={'':'Any evidence',annual:'Annual data',mined:'Ore or coal tonnes mined',other:'Other annual streams',reported:'Peru production entries',producer:'Producer / operating at entry',past:'Past producer at entry',closed:'Closed at entry',abandoned:'Abandoned at entry',care:'Care and maintenance',disused:'Disused (Wales)'}
+ const states={closed:['CF Fermée','MF Mine fermée','Mine fermée'],disused:['Disused'],producer:['Activa continua','Activa intermitente','CA Carrière activ','Active quarry','MA Mine active','Mine active','Active','Producer','Producing Mine','Operating Mine','Operating mine','Operating','Active mine','Produccion','Activa','Fully Operating','Occasionally Operating'],past:['Past Producer','Past Producing Mine','Past Producing Mine (Low Tonnage)'],abandoned:['Abandoned Mine','Abandonada','Abandoned'],care:['C&M','Care And Maintenance','Care and maintenance','Care and Maintenance']}
+ const sourceStates={'Activa continua':'Continuously active','Activa intermitente':'Intermittently active','Abandonada':'Abandoned','CA Carrière activ':'Active quarry','CF Fermée':'Closed quarry','MA Mine active':'Active mine','MF Mine fermée':'Closed mine','Mine active':'Active mine','Mine fermée':'Closed mine'}
+ const stateLabel=(v,kind)=>v?.sourceRow&&sourceStates[kind]?sourceStates[kind]+' · '+kind:kind
  const annual=r=>!!(data.details[r[7]]||data.regional[r[7]]?.history?.length)
  const mined=r=>r[6]==='Mined tonnes'||data.regional[r[7]]?.history?.some(v=>v[1]==='Mined'&&v[3]>0)
  const product=r=>[r[4],r[5]].filter(Boolean).join(' · ')||'No listed commodity'
  const names=r=>source(r)==='WU'?r[5]||r[4]:product(r)
- const status=r=>source(r)==='WU'?(r[6]==='Mined tonnes'?'Ore or coal mined':'Other annual data'):inventories[source(r)]+' · '+r[6]+(data.regional[r[7]]?.facility?' · '+data.regional[r[7]].dated:' at entry')+(annual(r)?' · annual data':'')
+ const status=r=>source(r)==='WU'?(r[6]==='Mined tonnes'?'Ore or coal mined':'Other annual data'):inventories[source(r)]+' · '+stateLabel(data.regional[r[7]],r[6])+(data.regional[r[7]]?.facility?' · '+data.regional[r[7]].dated:' at entry')+(annual(r)?' · annual data':'')
  let marks,data,loading,options=empty(),result=[],locations=[],vectors,owner,shown=[],regionNames,commodityNames,words,terms,linked,forKey,applied
  const prepare=async()=>{
   const bytes=Uint8Array.from(atob(minePayload()),c=>c.charCodeAt(0))
@@ -41,7 +43,7 @@ const mineLayer=(()=>{
   commodityNames=Array.from(goods.entries()).sort((a,b)=>a[1].localeCompare(b[1]))
   words=rows.map(r=>{
    const v=data.regional[r[7]]
-   return norm([r[2],r[3],r[9],r[7],r[4],r[5],r[6],r[10],r[11],data.details[r[7]]?.aliases,v?.aliases,v?.project,v?.target,v?.deposit,v?.raw,v?.locality,v?.facility&&v.dated,v?.facility?.map(t=>t[3]).join(' '),v?.fields?.map(t=>t[1]).join(' ')].join(' '))
+   return norm([r[2],r[3],r[9],r[7],r[4],r[5],r[6],r[10],r[11],data.details[r[7]]?.aliases,v?.aliases,v?.project,v?.target,v?.deposit,v?.raw,v?.locality,v?.sourceRow?[v.uses,v.geode,v.unit,v.ageLow,v.ageHigh,v.locator,v.body,v.references,v.material,v.position,r[8],stateLabel(v,r[6])].join(' '):'',v?.facility&&v.dated,v?.facility?.map(t=>t[3]).join(' '),v?.fields?.map(t=>t[1]).join(' ')].join(' '))
   })
   owner=new Int32Array(rows.length+extra.length)
   vectors=new Float32Array(owner.length*3)
@@ -72,10 +74,13 @@ const mineLayer=(()=>{
  }
  function select(o){
   sameRecords()
+  const exact=o.query.trim().toUpperCase()
+  const exactWorking=Object.hasOwn(data.regional,exact)&&data.regional[exact].sourceRow
   const q=norm(o.query.trim()).split(/\s+/).filter(Boolean)
   const list=[]
   for(let i=0;i<data.rows.length;i++){
    const r=data.rows[i]
+   if(exactWorking&&r[7]!==exact)continue
    if(o.region==='outside'&&(!r[3]||r[3]==='United States'))continue
    if(o.region&&o.region!=='outside'&&o.region!==(r[3]||'Unspecified'))continue
    if(o.source&&o.source!==source(r))continue
@@ -165,7 +170,26 @@ const mineLayer=(()=>{
   let html='<h3 class="'+(annual(r)?'mineAnnual':v?'mineRegional':'mineOld')+'">'+(v?inventories[v.source]:d?'ANNUAL DATA':'USGS · HISTORICAL')+'</h3><strong>'+esc(name||'Unnamed site')+'</strong>'+
     '<p>'+esc([area,country].filter(Boolean).join(', '))+'<br>'+Number(y.toFixed(5))+'°, '+Number(x.toFixed(5))+'°</p>'
   if(v){
-   html+='<em>'+esc(names(r))+'</em><small>'+esc(kind)+' at entry · listed commodities. Recovery requires separate evidence.</small>'
+   html+='<em>'+esc(names(r))+'</em><small>'+esc(stateLabel(v,kind))+' at entry · listed commodities. Recovery requires separate evidence.</small>'
+   if(v.sourceRow){
+    html+='<small class="mineRegional">'+esc(id)+'</small>'
+    if(v.source==='ES'){
+     html+='<small>Municipality and BDMIN code identify the entry. The source supplies no working name. Geological ages describe the mapped geology.</small>'+
+      attr('Uses · Usos',v.uses)+attr('Geological zone · GEODE',v.geode)+attr('Geotectonic unit',v.unit)+
+      attr('Edad inferior',v.ageLow)+attr('Edad superior',v.ageHigh)
+    }else if(v.source==='FGE'){
+     html+='<small>Grand Est regional inventory. The point represents the quarry footprint. The resource class can include alternatives.</small>'+
+      attr('Material type · TypMatExtr',v.material)+attr('Category · Cat',v.category)
+    }else if(v.source==='QCM'){
+     html+='<small>One ore body. A deposit may have several entries. Mineral codes and listed elements do not establish recovery.</small>'+
+      attr('Parent deposit · NUMR_GITE',v.body)+attr('Principal substances',primary)+attr('Secondary substances',second)+
+      attr('MINR codes · as reported',v.mineralCodes)
+    }else if(v.source==='QCN'){
+     html+='<small>SIGÉOM nonmetallic mine · MINR1–5 list minerals at the site. Check the cited reports for extraction.</small>'
+     if(id==='QCN-6504')html+='<small>Independent pit-centre record. USGS LAC-288 remains withheld for a conflicting location.</small>'
+    }else if(v.source==='QCQ')html+='<small>Stone quarry · abbreviated status and material fields retained from SIGÉOM.</small>'
+    html+=attr('Boundary check · approximate',v.screen)+'<small>'+esc(v.file)+' · data row '+fmt(v.sourceRow)+'</small>'
+   }
    if(v.source==='PL')html+='<button class="mineAction" data-machow>Check 80 inclusion records ↗</button>'+link('https://www.mindat.org/loc-2569.html','Position reference')
    if(v.source==='GA')html+='<small>2025 survey · map legend group. Parentheses indicate the category scope. Individual commodities, production amounts and present status need independent evidence.</small>'+link('https://doi.org/10.26186/150821','Australian Operating Mines Map')
    if(v.quarry){
@@ -193,7 +217,8 @@ const mineLayer=(()=>{
    if(match)html+='<p class="mineRegional">'+esc(label(key)+' · '+match[0]+' field · '+match[1])+'</p>'
    html+=attr(v.source==='GA'?'Map legend group':'Source commodity list',v.raw)+attr('Project',v.project)+attr('Target group',v.target)+attr('Source extract',v.extract)+attr('Operation',method)+attr('Mining period',v.years)+attr('Deposit',v.deposit)+attr('Host rocks',v.rocks)
    for(const field of new Set(v.fields?.map(t=>t[0])||[]))html+=attr(field+' minerals',v.fields.filter(t=>t[0]===field).map(t=>t[1]).join(', '))
-   html+=attr('Other names',v.aliases)+'<small>'+esc(v.locator)+'</small>'+link(v.url,'Original record')
+   html+=attr('Other names',v.aliases)+'<small>'+esc(v.locator)+'</small>'+link(v.url,v.sourceRow&&!v.url.includes('/query?')&&!v.url.includes('I1103_index')?'Source inventory':'Original record')
+   if(v.sourceRow)html+='<br>'+link('https://syntaxswine.github.io/mineral-globe/#mine/'+id,'Link to this point')
   }else if(d){
    const years=d.history.map(v=>v[0])
    html+='<em>'+esc(second||primary)+'</em><small>Facility products · '+esc(d.kind)+'</small>'+
@@ -275,6 +300,11 @@ const mineLayer=(()=>{
    $('mineTotal').textContent=fmt(found.length)+(found.length===1?' record':' records')+' · '+fmt(count)+' with annual data'
    $('mineMap').disabled=!found.length
    const context={
+    ES:'IGME · historical industrial rock and mineral workings. 135 positions held for review. 286 lack province labels. Search English or Spanish terms. A combined commodity label leaves the mineral uncertain.',
+    QCQ:'SIGÉOM · Québec stone quarries. Original status codes CA, CF and CI retained. Some positions represent properties or samples.',
+    QCN:'SIGÉOM · active and closed nonmetal mines. MINR fields describe the locality. Extraction of each mineral is unverified.',
+    QCM:'SIGÉOM · 346 active or closed ore bodies at 318 deposits. Separate bodies can share a name or position. Element symbols do not establish native minerals.',
+    FGE:'DREAL · Grand Est only. One interior point per quarry footprint. Material classes can be broad. No reported capacity is counted as production.',
     AFR:'USGS Africa · 2017–18. One point per facility ID. Assumed active is a survey label. Consult individual commodity rows for conflicting statuses and representative positions.',
     MEA:'USGS Middle East · 2006 report. Historical mines and quarries with numeric positions only.',
     ASI:'USGS Asia and Pacific · 2007. Positions are historical and can represent mining areas.',
@@ -291,7 +321,7 @@ const mineLayer=(()=>{
     PE:'Peru · 68 of 358 public mines have reported output. Select “Peru production entries” to see the original units and periods on the site cards.',
     ON:'Ontario · Producing and past producing categories only, including 720 low-tonnage past producers. The commodity list does not establish recovered amounts.'
    }
-   $('mineHint').textContent=same.value?'Only mineral fields on the same USGS, MINFILE, Tasmanian or Nordic record count. Commodity lists cannot establish a mineral association.':
+   $('mineHint').textContent=same.value?'Only linked mineral fields count. The new Spanish, Québec and Grand Est records are searchable through names and commodities. They are excluded from this mineral network filter.':
      context[feed.value]||'USGS status is historical. Annual figures can include estimates. A site listing alone cannot confirm recovery of each product.'
    showPage()
   }
@@ -321,12 +351,25 @@ const mineLayer=(()=>{
   if(e.target.id==='mineYears')history(inspected.row)
   if(e.target.id==='mineReturn')directory()
  })
- async function jump(id){
+ async function jump(id,fromLink=false){
   if(!await ready())return
+  if(fromLink&&location.hash!=='#mine/'+id)return
   const i=data.rows.findIndex(r=>r[7]===id)
   if(i<0)return
-  modal.close();options={...empty(),query:id};toggle.checked=true;filters()
+  modal.close()
+  if(fromLink){
+   associations.change('')
+   $('occ').checked=$('water').checked=false
+   options={...empty(),source:source(data.rows[i])}
+  }else options={...empty(),query:id}
+  toggle.checked=true;filters()
+  if(small())fold(true)
   stack=[marker(i)];zoom=Math.max(zoom,5);show(0,true)
  }
- return {refresh,draw,hits,card,jump}
+ function followMine(){
+  const id=/^#mine\/((?:ES|QCQ|QCN|QCM|FGE)-\d+)$/.exec(location.hash)?.[1]
+  if(id)jump(id,true)
+ }
+ window.addEventListener('hashchange',followMine)
+ return {refresh,draw,hits,card,jump,followMine}
 })()

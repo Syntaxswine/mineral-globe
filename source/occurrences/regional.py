@@ -1,6 +1,6 @@
 """Compile regional source facts. Read BC with minfile.cjs first. No network used."""
 import csv,json,hashlib,re
-import mine_expansion
+import mine_expansion,workings
 import tas_wales,facilities,victoria,ireland,ga_mines
 from pathlib import Path
 from collections import defaultdict,Counter
@@ -127,9 +127,11 @@ def generate():
     ga_mines.register(put,links)
     ireland.register(put,links)
     victoria.register(put,links)
+    workings.register(put,links)
     print(Counter(r['source'] for r in records.values()),exclusions)
     return records
 def finish(accepted):
+    assert Counter(r['source'] for r in accepted.values() if r['source'] in workings.COUNTS)==workings.COUNTS
     ga_mines.export(out,accepted)
     facilities.export(out,records,accepted)
     mine_expansion.series_csv(out,accepted)

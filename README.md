@@ -6,6 +6,20 @@ Spin the globe by dragging. Zoom with the wheel or two fingers. Gold dots show o
 
 [Rock Bot’s roadmap](ROADMAP.md) describes a future atlas of geological arguments, with a hypothesis workbench and linked geological, evidence and model timelines.
 
+## Explore international workings
+
+Open **Mines & quarries → Explore** and select a survey. Search in the source language or use an English commodity label. The 19,021 new entries count source records. One deposit can have several ore bodies, and surveys can overlap.
+
+| Open on the globe | What to inspect |
+| --- | --- |
+| [Corvera de Asturias, Spain](https://syntaxswine.github.io/mineral-globe/#mine/ES-0028091) | Compare the combined *Flúor / Fluorita* label, room-and-pillar method and uses. The Middle Triassic fields describe geological context. |
+| [Jeffrey mine, Québec](https://syntaxswine.github.io/mineral-globe/#mine/QCN-6504) | SIGÉOM locates the centre of the pit and lists chrysotile. The conflicting USGS position stays withheld. |
+| [Éléonore, Québec](https://syntaxswine.github.io/mineral-globe/#mine/QCM-16) | Follow body 16 to parent deposit 78 and compare the gold listing with the original mineral codes. |
+| [Rimouski-Est, Québec](https://syntaxswine.github.io/mineral-globe/#mine/QCQ-14) | Inspect the stone quarry’s sandstone listing and survey position reference. |
+| [Koenigsmacker, France](https://syntaxswine.github.io/mineral-globe/#mine/FGE-0006203939) | Inspect a mapped footprint in Grand Est. The survey’s “gypsum and/or anhydrite” class leaves the material ambiguous. |
+
+[Mapped rows](Vugg-workings.csv) and [135 positions held for review](Vugg-workings-review.csv) link back to [source files and checksums](Vugg-regional-sources.csv). See the [selection and boundary checks](Vugg-methods.md#international-workings) for source dates and limitations. The new listings provide no annual extraction totals or verified growth associations.
+
 ## Check a precursor broth
 
 **[Run the selenite regression](Mediation.md)** or [inspect the saved comparisons](https://syntaxswine.github.io/mineral-globe/#mediation). The four-way split now covers the full default durations of Tsumeb, Naica and Sicily. All 36 runs are tied to [the historical game and scenario hashes](Vugg-Mediation.json). For a new Vugg build, run the [GitHub workflow](https://github.com/Syntaxswine/mineral-globe/actions/workflows/selenite.yml) against the public commit SHA, or point the local command at the game repository.
@@ -43,7 +57,7 @@ Open **Check precursor broths** and pick a scenario. Every initial field has a f
 
 ## Coverage
 
-The public snapshot includes **235,141 mine and quarry records**, of which **86,306** have an identified country outside the US. One has no country. Survey coverage is uneven. Records can overlap across inventories. An abandoned or historic working may lack evidence of production. Blank commodities and dates remain unknown.
+The public snapshot includes **254,162 mine and quarry records**, of which **105,327** have an identified country outside the US. One has no country. Survey coverage is uneven. Records can overlap across inventories. An abandoned or historic working may lack evidence of production. Blank commodities and dates remain unknown.
 
 There are **255 reviewed growth observations across 123 mineral pairs and 48 records**. Each arrow has a local scope. A plus sign leaves the order unresolved. Some claims share a source passage. The 506 growth links include 245 rows with an identifiable host stage. Trapping can occur after host growth. No simulator recipes were changed.
 
@@ -91,11 +105,12 @@ The [build manifest](provenance.json) contains the public counts and checksums. 
 
 ## Rebuild and test
 
-The single-page application runs from disk in a recent WebGL 2 browser with gzip decompression support. It makes no data requests during use. Source links open online. The public distribution contains its own four compressed payloads. To rebuild the interface from a clean checkout, run the following with Node 22 or later.
+The single-page application runs from disk in a recent WebGL 2 browser with gzip decompression support. It makes no data requests during use. Source links open online. The public distribution contains its own four compressed payloads. To rebuild the interface and check the mine export from a clean checkout, use Node 22 or later and Python 3.10 or later.
 
 ```sh
 cd source/occurrences
 node build.cjs --rebuild
+python check_workings.py
 ```
 
 The rebuild verifies all four existing embedded payloads against provenance.json before reusing them. The public smoke test expects the released HTML checksum. Run `node public-check.cjs` with Playwright and Chromium installed. It can also accept a live URL. For a deliberate data refresh, the import scripts in this directory require the original local research files described in the methods. Running `python public_release.py` from those inputs regenerates the filtered page and manifest. Never substitute the local HTML for the public page.

@@ -102,6 +102,10 @@
 !/Vugg-broth-audit.csv
 !/Vugg-broth-ratios.csv
 !/Vugg-Australia.csv
+!/Vugg-workings.csv
+!/Vugg-workings-review.csv
+!/source/occurrences/workings.py
+!/source/occurrences/check_workings.py
 !/source/occurrences/ireland.py
 !/source/occurrences/ga_mines.py
 !/source/occurrences/anchors.py
