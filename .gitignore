@@ -107,6 +107,12 @@
 !/Vugg-Sweden.csv
 !/Vugg-Sweden-sources.csv
 !/Vugg-Spain-review.csv
+!/Vugg-Spain-UTM.csv
+!/Vugg-South-Australia.csv
+!/source/occurrences/utm.py
+!/source/occurrences/stations.csv
+!/source/occurrences/sarig.py
+!/source/occurrences/check_stations.py
 !/source/occurrences/inventory_inputs.py
 !/source/occurrences/mine_surveys.py
 !/source/occurrences/spain_review.py

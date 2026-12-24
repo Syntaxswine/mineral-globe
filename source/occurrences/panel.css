@@ -258,6 +258,8 @@ label{min-height:24px;font-size:14px}label i{width:10px;height:10px;border-radiu
  #seTabs button{text-align:center}
 }
 #esAudit{overflow-wrap:anywhere}
+.esProof{background:#102736;border:1px solid #325265;border-radius:8px;padding:12px;margin:9px 0;overflow-wrap:anywhere}
+.esProof .mineActions{flex-wrap:wrap;gap:8px 16px}
 #esAudit .esSelectors,.esPositions{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin-top:10px}
 #esAudit select,#esAudit input,.esSelectors>*,.esPositions>*{min-width:0;width:100%}
 #esAudit input{height:36px;align-self:center;background:#0f2031;border:1px solid #304659;border-radius:6px;color:white;padding:8px}

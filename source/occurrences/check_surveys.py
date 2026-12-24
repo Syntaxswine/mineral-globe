@@ -6,6 +6,7 @@ from collections import Counter, defaultdict
 from pathlib import Path
 
 from inventory_inputs import INPUTS
+import check_stations
 
 BASE = Path(__file__).resolve().parent
 ROOT = BASE.parent.parent
@@ -15,24 +16,26 @@ def table(filename):
         return list(csv.DictReader(fp))
 
 def verify_public(data,rows,manifest):
-    for name in ('Vugg-France.csv','Vugg-Sweden.csv','Vugg-Sweden-sources.csv','Vugg-Spain-review.csv'):
+    for name in ('Vugg-France.csv','Vugg-Sweden.csv','Vugg-Sweden-sources.csv','Vugg-Spain-review.csv','Vugg-Spain-UTM.csv','Vugg-South-Australia.csv'):
         assert hashlib.sha256((ROOT/name).read_bytes()).hexdigest()==manifest['audits'][name]
     reg = data['regional']
     review = table('Vugg-Spain-review.csv')
     assert len(review)==len(data['spain'])==len({r['site_id'] for r in review})==135
-    assert Counter(r['decision'] for r in review)=={'restored':2,'east candidate':49,'sheet only':21,'conflict':63}
+    assert Counter(r['decision'] for r in review)=={'restored':2,'reprojected':47,'UTM conflict':2,'sheet only':21,'conflict':63}
+    check_stations.verify_public(table,rows,data)
     for a,b in zip(review,data['spain']):
         code = a['site_id']
         assert a=={k:str(v) for k,v in b.items()}
-        assert (a['decision']=='restored')==(code in rows)==(code in reg)==(a['original']=='111')
-        assert (a['decision']=='east candidate')==(a['plus6']=='111')==bool(a['candidate_lon'])
+        assert (a['decision']=='restored')==(a['original']=='111')
+        assert (a['decision'] in ('restored','reprojected'))==(code in rows)==(code in reg)
+        assert (a['decision'] in ('reprojected','UTM conflict'))==(a['plus6']=='111')==bool(a['candidate_lon'])
         if a['candidate_lon']:
             assert abs(float(a['candidate_lon'])-float(a['longitude'])-6)<1e-10
-        if code in rows:
+        if a['decision']=='restored':
             assert rows[code][:2]==[float(a['longitude']),float(a['latitude'])]
         assert a['minus6']!='111' and a['reverse_sign']!='111'
     assert {a['site_id'] for a in table('Vugg-workings-review.csv')}=={
-        a['site_id'] for a in review if a['decision']!='restored'}
+        a['site_id'] for a in review if a['decision'] not in ('restored','reprojected')}
     bibliography = table('Vugg-Sweden-sources.csv')
     refs = defaultdict(list)
     for a in bibliography:
@@ -109,6 +112,7 @@ def verify_sources():
             town = str(int(p.within(areas[a['town_code']]))) if a['town_code'] else '?'
             grid = any(p.within(s) for s in sheets[int(a['sheet'])])
             assert a[op]==str(int(pv))+town+str(int(grid))
+    check_stations.verify_sources(table,areas,sheets)
     db = sqlite3.connect(':memory:')
     try:
         with zipfile.ZipFile(BASE/'sgu.zip') as z:
@@ -151,4 +155,4 @@ def verify_sources():
             assert all(br[j]['properties'][k]==v for k,v in raw.items())
             point = raw['X'],raw['Y']
         assert point==(float(a['longitude']),float(a['latitude']))
-    print('Verified 18 additional source files, all 540 longitude tests, ore rows, references and quarry locations.')
+    print('Verified 35 additional source files, all 540 longitude tests, ore rows, references and quarry locations.')

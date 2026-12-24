@@ -13,7 +13,7 @@ from pathlib import Path
 
 BASE = Path(__file__).resolve().parent
 ROOT = BASE.parent.parent
-COUNTS = {'ES':16728,'QCQ':1169,'QCN':431,'QCM':346,'FGE':349}
+COUNTS = {'ES':16775,'QCQ':1169,'QCN':431,'QCM':346,'FGE':349}
 QC = {'QCQ':'sigeom-stone.csv','QCN':'sigeom-nonmetal.csv','QCM':'sigeom-metal.csv'}
 
 def table(name):
@@ -34,9 +34,9 @@ def verify_public():
     data = json.loads(gzip.decompress(blob))
     del html,blob
     rows = {r[7]:r for r in data['rows']}
-    assert len(rows)==len(data['rows'])==manifest['mine_records']==255356
-    assert len(rows)+len(data['extra'])==manifest['positions']==255717
-    assert sum(r[3] not in ('United States','') for r in rows.values())==manifest['non_US']==106521
+    assert len(rows)==len(data['rows'])==manifest['mine_records']==260814
+    assert len(rows)+len(data['extra'])==manifest['positions']==261175
+    assert sum(r[3] not in ('United States','') for r in rows.values())==manifest['non_US']==111979
     assert 'LAC-288' not in rows and 'QCN-6504' in rows
     check_surveys.verify_public(data,rows,manifest)
     regional = data['regional']
@@ -44,7 +44,8 @@ def verify_public():
     mapped = table('Vugg-workings.csv')
     held = table('Vugg-workings-review.csv')
     assert Counter(r['source'] for r in mapped)==COUNTS
-    assert len(held)==133 and all(r['source']=='ES' for r in held)
+    corrected = {a["site_id"]:a for a in table("Vugg-Spain-UTM.csv") if a["pair_match"]=="yes"}
+    assert len(held)==86 and all(r['source']=='ES' for r in held)
     assert {r['site_id'] for r in mapped}=={k for k,v in regional.items() if v['source'] in COUNTS}
     assert len({r['site_id'] for r in mapped+held})==len(mapped)+len(held)
     deposits = set()
@@ -52,11 +53,16 @@ def verify_public():
         code,source = a['site_id'],a['source']
         fields = json.loads(a['source_fields_json'])
         is_map = a['decision']=='mapped'
-        assert is_map==(float(a['boundary_gap_degrees'])<=0.05 or code in ('ES-0134025','ES-0134026'))==(code in rows)==(code in regional)
+        assert is_map==(float(a['boundary_gap_degrees'])<=0.05 or code in corrected or code in ('ES-0134025','ES-0134026'))==(code in rows)==(code in regional)
         x,y = float(a['longitude']),float(a['latitude'])
         if source=='ES':
             assert code=='ES-'+fields['Codigo_roca']
-            assert (x,y)==(fields['X'],fields['Y'])
+            if code in corrected:
+                u = corrected[code]
+                assert (x,y)==(float(u['printed_lon']),float(u['printed_lat']))
+                assert (fields['X'],fields['Y'])==(float(u['published_lon']),float(u['published_lat']))
+            else:
+                assert (x,y)==(fields['X'],fields['Y'])
             assert a['status']==fields['Estado_Explotacion'] in ('Activa continua','Activa intermitente','Abandonada')
             assert a['source_materials']==(fields['Sustancia'] or '').strip()
             assert 'Codigo_roca%3D%27'+fields['Codigo_roca']+'%27' in a['source_url']
@@ -87,7 +93,7 @@ def verify_public():
             assert v['body']==fields['NUMR_GITE']
             assert v.get('mineralCodes','')==', '.join(fields[k] for k in fields if k.startswith('MINR'))
     assert len(deposits)==318
-    print('Public HTML and both tables agree. 19,023 mapped, 133 held, 318 metallic parent deposits.')
+    print('Public HTML and both tables agree. 19,070 mapped, 86 held, 318 metallic parent deposits.')
     return mapped+held
 
 def verify_sources(audit):
@@ -123,6 +129,7 @@ def verify_sources(audit):
     meta,_,wkb,cols = shapes('ne-admin1.zip')
     outlines = dict(zip(cols[list(meta['fields']).index('iso_3166_2')],sh.from_wkb(wkb)))
     outlines['ES'] = sh.union_all([p for k,p in outlines.items() if k.startswith('ES-')])
+    corrected = {r['site_id'] for r in table('Vugg-Spain-UTM.csv') if r['pair_match']=='yes'}
     for row in audit:
         j = int(row['data_row'])
         a = source.pop((row['input'],j))
@@ -132,9 +139,12 @@ def verify_sources(audit):
         if row['source']=='FGE':
             x,y = to_lambert.transform(point.x,point.y)
             assert sh.from_wkb(polygons[j-1]).contains(sh.Point(x,y))
+        if row['site_id'] in corrected:
+            assert outlines[row['boundary_id']].distance(point)<0.05
+            point = sh.Point(a['X'],a['Y'])
         gap = outlines[row['boundary_id']].distance(point)
         assert abs(gap-float(row['boundary_gap_degrees']))<1e-6
-        assert (gap<=0.05 or row['site_id'] in ('ES-0134025','ES-0134026'))==(row['decision']=='mapped')
+        assert (gap<=0.05 or row['site_id'] in corrected or row['site_id'] in ('ES-0134025','ES-0134026'))==(row['decision']=='mapped')
     assert not source
     print('All 29 input fingerprints and 19,156 source rows reconciled. Checked 349 points inside the original footprints.')
 

@@ -1,0 +1,50 @@
+site_id,report,page,station,sheet,easting,northing,place,material,status,also_page,note
+ES-0178001,huesca,182,44,178,264250,4710550,Puertolas,Zahorra,EB,,BDMIN says gravel. The report uses an aggregate term.
+ES-0211001,huesca,182,58,211,264700,4701200,Ainsa,Grava-Arena,EA,,
+ES-0211003,huesca,182,60,211,263750,4700800,Ainsa-Sobrabe,Margas,IND,,Inventory marks an indication.
+ES-0249001,huesca,184,114,249,254000,4673100,Alquezar,Caliza,EI,,
+ES-0249002,huesca,184,112,249,254010,4673600,Alquezar,Caliza,EI,,
+ES-0249004,huesca,183,92,249,256300,4679100,Barcabo,Grava-arena,EB,,
+ES-0249005,huesca,183,79,249,259100,4688900,Ainsa-Sobrar.,Caliza,EB,,
+ES-0249006,huesca,183,87,249,254900,4682700,Barcabo,Caliza,EB,81,Report lists limestone twice. BDMIN lists gravel and sand.
+ES-0249009,huesca,184,113,249,264000,4673350,Naval,Yeso,EB,,
+ES-0287001,huesca,185,166,287,263350,4655700,Barbastro,Yeso,EB,,
+ES-0287002,huesca,185,165,287,260000,4655750,Barbastro,Yeso,EB,,
+ES-0287003,huesca,185,170,287,257050,4655200,Barbastro,Yeso,IND,,Inventory marks an indication.
+ES-0287014,huesca,185,167,286,263450,4655700,Barbastro,Arcilla,EB,60,Inventory prints sheet 286. The clay table on PDF p. 60 gives 287 at the same station and coordinates.
+ES-0287015,huesca,184,128,287,263650,4669300,Hoz de Barb.,Caliza,EB,,Report uses a shorter locality name.
+ES-0357001,lleida,159,88,357,256100,4623600,Alcolea de Cinca,Arcilla,EB,,
+ES-0357002,lleida,159,78,357,253000,4625400,Alcolea de Cinca,Arcilla,EA,,
+ES-0357005,lleida,159,89,357,258300,4622900,Alcolea de Cinca,Arcilla,EA,,
+ES-0357007,lleida,159,82,357,252700,4625000,Alcolea de Cinca,Arcilla,EA,,
+ES-0357008,lleida,159,83,357,253300,4624900,Alcolea de Cinca,Arcilla,EA,,
+ES-0357010,lleida,159,81,357,250800,4624700,Villanueva de Sigena,Arcilla,EA,,
+ES-0386001,lleida,160,130,386,255425,4604400,Ballobar,Arcilla,EB,,
+ES-0386002,lleida,161,154,386,257900,4599925,Candasnos,Grava-Arena,EB,,
+ES-0386007,lleida,160,105,386,257300,4617000,Ontiñena,Arcilla,IN,,Inventory marks an indication.
+ES-0414001,lleida,161,179,414,258000,4590350,Candasnos,Arcilla,IN,,Inventory marks an indication.
+ES-0414003,lleida,161,167,414,251650,4595900,Candasnos,Yeso,EB,111,
+ES-0414004,lleida,161,172,414,220000,4595300,Peñalba,Yeso,EB,111,Both tables print 220000 E. Map p. 153 places 172 near 167. The eastings disagree by 29.62 km. Station link provisional.
+ES-0469001,tortosa,166,63,469,259550,4559100,Maella,Grava-Arena,EI,112,
+ES-0469002,tortosa,167,94,469,258100,4553800,Maella,Arena,EB,,
+ES-0469004,tortosa,167,103,469,256800,4549600,Mazaleón,Arena,EB,,
+ES-0469005,tortosa,167,125,469,258200,4546250,Mazaleón,Arena,EB,,
+ES-0469006,tortosa,167,127,469,258650,4545100,Mazaleón,Grava-Arena,EI,112,
+ES-0495006,tortosa,169,223,495,257550,4530021,Valderrobres,Grava-Arena,EB,112,Both tables end in 021. The reconstructed northing ends in 025. Station link provisional.
+ES-0495007,tortosa,169,218,495,256250,4531600,La Portellada,Grava-Arena,EI,112,BDMIN lists gravel alone.
+ES-0495008,tortosa,168,175,495,252050,4537200,La Fresneda,Aren-Marga,EB,,
+ES-0495009,tortosa,168,163,495,252050,4540800,Valjunquero,Aren-Marga,EB,,
+ES-0495010,tortosa,168,154,495,253550,4541500,Valdeltormo,Aren-Marga,EB,,
+ES-0495011,tortosa,167,137,495,257025,4542450,Mazaleón,Grava-Arena,EB,112,
+ES-0495012,tortosa,168,155,495,257025,4541425,Mazaleón,Grava-Arena,EA,112,
+ES-0495013,tortosa,168,162,495,248050,4541200,Valjunquero,Aren-Marga,EB,,
+ES-0520001,tortosa,170,277,520,258160,4522860,Valderrobres,Caliza,EB,,
+ES-0520003,tortosa,170,288,520,257470,4522000,Valderrobres,Arcilla,Ind.,,Inventory marks an indication.
+ES-0520007,tortosa,170,298,520,253820,4521710,Fuentespalda,Bauxita,EB,,
+ES-0520008,tortosa,170,295,520,254080,4521760,Fuentespalda,Bauxita,EB,,Report lists bauxite. BDMIN lists clay.
+ES-0520009,tortosa,171,301,520,254290,4521690,Fuentespalda,Bauxita,EB,,
+ES-0520010,tortosa,170,287,520,254500,4522090,Fuentespalda,Bauxita,EB,,
+ES-0520011,tortosa,170,283,520,254580,4522370,Fuentespalda,Bauxita,EB,,
+ES-0520012,tortosa,170,278,520,254860,4522500,Fuentespalda,Bauxita,Ind.,,Inventory marks an indication.
+ES-0520013,tortosa,171,307,520,252930,4520750,Fuentespalda,Bauxita,Ind.,,Inventory marks an indication.
+ES-0520015,tortosa,170,272,520,248410,4524080,Rafales,Arcilla,EA,,

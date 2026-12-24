@@ -6,6 +6,7 @@ from pathlib import Path
 import unicodedata
 import xml.etree.ElementTree as ET
 import zipfile
+import utm
 
 import numpy as np
 import shapely as sh
@@ -74,6 +75,7 @@ def review(results, pending, put, hits):
             controls['east'] += on_sheet(sh.Point(x+6,y),n)
     assert controls=={'tested':16726,'raw':15979,'east':0}
     audit = []
+    zone = utm.reconcile(results)
     for code,(args,kw) in pending.items():
         row = results[code]
         a = json.loads(row[-1])
@@ -84,14 +86,33 @@ def review(results, pending, put, hits):
         assert len(idx)<=1
         mid,name,town = towns[next(iter(idx))] if idx else ('','',None)
         assert town is None or town.is_valid
-        def flags(z):
-            p = sh.Point(z,y)
+        def flags(z,lat=y):
+            p = sh.Point(z,lat)
             return (int(border.contains(p)),int(town.contains(p)) if town is not None else '?',int(on_sheet(p,n)))
         original,east,west,mirror = [flags(z) for z in (x,x+6,x-6,-x)]
         assert (1,1,1) not in (west,mirror)
         decision = ('restored' if original==(1,1,1) else 'east candidate' if east==(1,1,1)
                     else 'sheet only' if original[2] else 'conflict')
-        if decision=='restored':
+        u = zone.get(code)
+        assert bool(u)==(decision=='east candidate')
+        if u:
+            px,py = u['printed_lon'],u['printed_lat']
+            u.update(published_lon=x,published_lat=y,bdmin_url=row[18],bdmin_material=row[12],
+                     printed_checks=''.join(map(str,flags(px,py))),printed_at=located(sh.Point(px,py)))
+            if u['pair_match']=='yes':
+                assert u['printed_checks']=='111', (code,u)
+                decision = 'reprojected'
+                # Keep the original X/Y in source_fields_json and the first-pass boundary gap.
+                row[1] = 'mapped'
+                row[6:8] = px,py
+                row[17] += ' · '+u['report']+'.pdf p. '+u['page']+' station '+u['station']+' · inferred ED50 / 31N'
+                kw['locator'] = row[17]
+                put(*args[:2],px,py,*args[4:],**kw,screen='UTM reconstruction · IGN '+mid[-5:]+' · sheet '+str(n))
+                hits['ES'] += 1
+            else:
+                decision = 'UTM conflict'
+                row[1] = 'held · '+decision
+        elif decision=='restored':
             row[1] = 'mapped'
             put(*args,**kw,screen='IGN municipality '+mid[-5:]+' and IGME sheet '+str(n)+' · original point restored')
             hits['ES'] += 1
@@ -104,11 +125,15 @@ def review(results, pending, put, hits):
             province_code=province,town_code=mid,town_name=name,sheet=n,
             sheet_features=' | '.join(str(fid)+' '+title for fid,title,_ in sheets[n]),
             original=mask(original),plus6=mask(east),minus6=mask(west),reverse_sign=mask(mirror),
-            candidate_lon=round(x+6,8) if decision=='east candidate' else '',
+            candidate_lon=round(x+6,8) if u else '',
             original_gap_deg=row[14],input=row[15],data_row=row[16],source_url=row[18]))
-    assert Counter(t['decision'] for t in audit)=={'restored':2,'east candidate':49,'sheet only':21,'conflict':63}
+    assert Counter(t['decision'] for t in audit)=={'restored':2,'reprojected':47,'UTM conflict':2,'sheet only':21,'conflict':63}
     with Path('../../Vugg-Spain-review.csv').open('w',encoding='utf-8-sig',newline='') as fp:
         writer = csv.DictWriter(fp,fieldnames=list(audit[0]),lineterminator='\n')
         writer.writeheader()
         writer.writerows(audit)
-    return audit
+    with Path('../../Vugg-Spain-UTM.csv').open('w',encoding='utf-8-sig',newline='') as fp:
+        writer = csv.DictWriter(fp,fieldnames=list(next(iter(zone.values()))),lineterminator='\n')
+        writer.writeheader()
+        writer.writerows(zone.values())
+    return audit,zone
