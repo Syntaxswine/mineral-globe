@@ -8,6 +8,12 @@ Spin the globe by dragging. Zoom with the wheel or two fingers. Gold dots show o
 
 ## Follow the survey evidence
 
+Explore [Ayala/Aiara before and after Maroño Dam](https://syntaxswine.github.io/mineral-globe/#overlaps/CVC-1115). Compare the 1970 map, pre- and post-dam photographs, rural parcels and a terrain profile. The valley flooded. Both recorded points appear on land, and the original quarry floor is still unknown. [Map and water evidence](Vugg-Ayala.csv) · [methods and limits](Vugg-methods.md#ayala-and-the-shoreline).
+
+The [235-station review](Vugg-Spain-overlaps.csv) checks 274 possible pairings. Look at [El Picón](https://syntaxswine.github.io/mineral-globe/#overlaps/CVC-1453), where the same name and coordinates accompany conflicting activity labels. [Sierra Negra](https://syntaxswine.github.io/mineral-globe/#overlaps/CVC-1221) has one close candidate. All records retain separate identities.
+
+Choose **Portugal · DGEG quarry licences** to explore [851 registrations](Vugg-methods.md#portuguese-quarry-licences). [Registration 5324](https://syntaxswine.github.io/mineral-globe/#mine/PTQ-5324) combines four source features under one marker. The [decision table](Vugg-Portugal.csv) covers all 1,510 source features, including excluded categories. Production and excavation boundaries remain unknown.
+
 Two further BDMIN records have a clear survey correction. [Cabrillanes](https://syntaxswine.github.io/mineral-globe/#spain-review/ES-0101003) lost 200,000 m of northing. [Alcalá de la Vega](https://syntaxswine.github.io/mineral-globe/#spain-review/ES-0612006) gained 100,000 m of easting. Compare the scans with [neighboring station checks](Vugg-methods.md#two-further-station-recoveries).
 
 Select **15 · Survey leads** in the [Spanish review](https://syntaxswine.github.io/mineral-globe/#spain-review/ES-0086016) to compare original coordinates, survey entries and competing codes. The [15 comparisons](Vugg-Spain-leads.csv) leave identity open. Ten lead to separately mappable survey stations. The [Basque-Cantabrian inventory](Vugg-CVC-workings.csv) adds 1,434 historical records, with nearby BDMIN points flagged. Try [fluorite in Irun](https://syntaxswine.github.io/mineral-globe/#mine/CVC-331).
@@ -89,7 +95,7 @@ Open **Check precursor broths** and pick a scenario. Every initial field has a f
 
 ## Coverage
 
-The public snapshot includes **262,624 mine and quarry records**, of which **113,789** have an identified country outside the US. One has no country. Survey coverage is uneven. Records can overlap across inventories. An abandoned or historic working may lack evidence of production. Blank commodities and dates remain unknown.
+The public snapshot includes **263,475 mine and quarry records**, of which **114,640** have an identified country outside the US. One has no country. Survey coverage is uneven. Records can overlap across inventories. An abandoned or historic working may lack evidence of production. Blank commodities and dates remain unknown.
 
 There are **255 reviewed growth observations across 123 mineral pairs and 48 records**. Each arrow has a local scope. A plus sign leaves the order unresolved. Some claims share a source passage. The 506 growth links include 245 rows with an identifiable host stage. Trapping can occur after host growth. No simulator recipes were changed.
 

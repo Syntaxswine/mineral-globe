@@ -34,9 +34,9 @@ def verify_public():
     data = json.loads(gzip.decompress(blob))
     del html,blob
     rows = {r[7]:r for r in data['rows']}
-    assert len(rows)==len(data['rows'])==manifest['mine_records']==262624
-    assert len(rows)+len(data['extra'])==manifest['positions']==263155
-    assert sum(r[3] not in ('United States','') for r in rows.values())==manifest['non_US']==113789
+    assert len(rows)==len(data['rows'])==manifest['mine_records']==263475
+    assert len(rows)+len(data['extra'])==manifest['positions']==264006
+    assert sum(r[3] not in ('United States','') for r in rows.values())==manifest['non_US']==114640
     assert 'LAC-288' not in rows and 'QCN-6504' in rows
     check_surveys.verify_public(data,rows,manifest)
     regional = data['regional']

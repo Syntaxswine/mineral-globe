@@ -112,6 +112,12 @@
 !/Vugg-Castilla-Leon.csv
 !/Vugg-Cantabrian.csv
 !/Vugg-Spain-leads.csv
+!/Vugg-Ayala.csv
+!/Vugg-Spain-overlaps.csv
+!/Vugg-Portugal.csv
+!/source/occurrences/portugal.py
+!/source/occurrences/overlaps.py
+!/source/occurrences/check_overlaps.py
 !/Vugg-CVC-workings.csv
 !/Vugg-Canada-900A.csv
 !/source/occurrences/canada.py

@@ -6,6 +6,7 @@ from pathlib import Path
 import re
 import subprocess
 import shapely as sh
+import overlaps
 from inventory_inputs import INPUTS
 
 STATES={'EA':'Activa continua','EI':'Activa intermitente','EB':'Abandonada'}
@@ -101,6 +102,7 @@ def register(cvc,results,pending,put,located,on_sheet,tr,save,norm,spellings):
                 dated='December 2009 survey',position='ED50 / 30N inferred · PENR2009 · IGN '+ine,
                 cvcPoint=[*pair,s['sheet'],s['state'],s['nearest_working'],s['distance_m']])
     save('Vugg-CVC-workings.csv',stations)
+    overlaps.register(stations,results,pairs,tree,keys,save,cvc,main,norm,spellings,STATES)
     reviews={}
     for note in notes:
         key=note['site_id']

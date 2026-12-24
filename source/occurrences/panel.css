@@ -291,3 +291,29 @@ label{min-height:24px;font-size:14px}label i{width:10px;height:10px;border-radiu
  .medPairs{gap:6px}
  .medPairs>div{padding:7px}
 }
+
+.ayFrame{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr;aspect-ratio:1;position:relative;overflow:hidden;background:#0b1b27;border-radius:6px}
+.ayFrame img{width:100%;height:100%;min-width:0;min-height:0;display:block}
+.ayFrame img:only-of-type{grid-area:1/1/3/3}
+.ayFrame svg{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.ayPair,.ayKeys{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}
+.ayKeys{font-weight:600;font-size:13px;color:#ffca63;margin-bottom:10px}
+.ayKeys span+span{color:#62fff1}
+#ayMaps{margin:6px 0}
+#ovBody .mineActions{flex-wrap:wrap;gap:8px 14px}
+#ovBody table{table-layout:fixed;width:100%}
+#ovBody th:first-child{width:23%}
+#ptArea{display:block;max-width:100%;margin:6px auto;background:#0b1b27;border-radius:8px}
+
+#coverage #ovBody table{min-width:0}
+#coverage #ovBody td,#coverage #ovBody th{white-space:normal}
+#ovBody small{display:block;margin:8px 0;line-height:1.45}
+#ovBody .esProof>strong{display:block;margin:10px 0 6px}
+@media(max-width:650px){
+ #coverage #ovBody td,#coverage #ovBody th{font-size:12px;padding:6px 2px}
+ #esAudit .mineActions{flex-wrap:wrap}
+}
+
+#ptArea{width:220px;height:auto;stroke:none}
+#ovBody .esProof>svg{height:auto;stroke:none}
+.ayFrame svg{stroke:none}
