@@ -103,6 +103,15 @@
 !/Vugg-broth-ratios.csv
 !/Vugg-Australia.csv
 !/Vugg-workings.csv
+!/Vugg-France.csv
+!/Vugg-Sweden.csv
+!/Vugg-Sweden-sources.csv
+!/Vugg-Spain-review.csv
+!/source/occurrences/inventory_inputs.py
+!/source/occurrences/mine_surveys.py
+!/source/occurrences/spain_review.py
+!/source/occurrences/check_surveys.py
+!/source/occurrences/spain.js
 !/Vugg-workings-review.csv
 !/source/occurrences/workings.py
 !/source/occurrences/check_workings.py

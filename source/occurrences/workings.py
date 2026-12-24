@@ -7,6 +7,8 @@ import unicodedata
 from collections import Counter
 from pathlib import Path
 from urllib.parse import quote
+import spain_review
+from inventory_inputs import INPUTS
 
 import pyogrio
 import shapely as sh
@@ -19,7 +21,7 @@ QC_WEB = 'https://www.donneesquebec.ca/recherche/dataset/indices-gites-et-giseme
 FR = 'https://www.data.gouv.fr/api/1/datasets/carrieres-en-activite-dans-le-grand-est/'
 NE = 'https://naturalearth.s3.amazonaws.com/10m_cultural/ne_10m_admin_1_states_provinces.zip'
 ARCHIVES = ('sigeom-stone.csv', 'sigeom-nonmetal.csv', 'sigeom-metal.csv')
-COUNTS = dict(ES=16726, QCQ=1169, QCN=431, QCM=346, FGE=349)
+COUNTS = dict(ES=16728, QCQ=1169, QCN=431, QCM=346, FGE=349)
 # These labels are for searching commodity lists. They do not assign a mineral to a specimen.
 SPANISH = dict(line.split('=', 1) for line in """Alabastro=Alabaster
 Aluminio=Aluminum
@@ -346,6 +348,9 @@ def grand_est(emit, links):
              dated='DREAL Grand Est · catalogue '+catalog['last_update'][:10],material=a['TypMatExtr'],category=a['Cat'])
 
 def register(put,links):
+    global review_rows
+    pending = {}
+    links.update(INPUTS)
     geo,provinces = boundaries(links)
     results = {}
     hits = Counter()
@@ -364,10 +369,15 @@ def register(put,links):
             hits[src] += 1
             put(code,src,x,y,country,area,name,status,primary,secondary,method,url,raw,file=path,
                 screen=check+' · '+boundary, sourceRow=j, **{k:v for k,v in info.items() if v})
+        else:
+            assert src=='ES'
+            pending[code] = ((code,src,x,y,country,area,name,status,primary,secondary,method,url,raw),
+                             dict(file=path,sourceRow=j,**{k:v for k,v in info.items() if v}))
     spain(emit,links,provinces)
+    review_rows = spain_review.review(results,pending,put,hits)
     quebec(emit,links)
     grand_est(emit,links)
-    assert hits == COUNTS and len(results) == sum(hits.values())+135
+    assert hits == COUNTS and len(results) == sum(hits.values())+133
     header = ('site_id decision source name country area longitude latitude status primary_labels secondary_labels '
               'method source_materials boundary_id boundary_gap_degrees input data_row locator source_url source_fields_json').split()
     for filename, mapped in [('Vugg-workings.csv',True),('Vugg-workings-review.csv',False)]:

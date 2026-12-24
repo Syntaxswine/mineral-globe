@@ -257,6 +257,26 @@ label{min-height:24px;font-size:14px}label i{width:10px;height:10px;border-radiu
  #seTabs{display:grid;grid-template-columns:1fr 1fr}
  #seTabs button{text-align:center}
 }
+#esAudit{overflow-wrap:anywhere}
+#esAudit .esSelectors,.esPositions{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin-top:10px}
+#esAudit select,#esAudit input,.esSelectors>*,.esPositions>*{min-width:0;width:100%}
+#esAudit input{height:36px;align-self:center;background:#0f2031;border:1px solid #304659;border-radius:6px;color:white;padding:8px}
+#coverage #esDetail table{min-width:0;table-layout:fixed}
+#esDetail small{display:block;margin:8px 0;line-height:1.45}
+.esPositions section{background:#122838;border-radius:8px;padding:10px}
+.esPositions section+section{background:#342c25}
+.esPositions strong{font-size:14px;display:block;margin-bottom:8px}
+#esReview{display:block;margin:7px 0}
+#sguReferences summary{color:#92ecca;cursor:pointer}
+@media(max-width:650px){
+ #esAudit .esSelectors,.esPositions{grid-template-columns:minmax(0,1fr)}
+ #coverage #esDetail td,#coverage #esDetail th{font-size:12px;padding:6px 2px}
+ #esAudit .mineActions{margin-top:0}
+}
+.esPlace{display:flex;gap:7px;align-items:center;flex-wrap:wrap;padding:14px 0 6px}
+.esPlace strong{font-size:19px;color:#ebf7ff}
+.esPlace span{margin-left:auto;font-size:13px}
+#esDetail .esPositions button{margin:10px 0 0}
 #coverage #medView table{min-width:0}
 #medView details{margin:12px 0;color:#bdcfe0}
 #medView summary{cursor:pointer;color:#80e7d3}
