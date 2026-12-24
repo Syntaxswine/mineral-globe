@@ -5,7 +5,7 @@ const mineLayer=(()=>{
  const DOI='https://doi.org/10.5281/zenodo.7369478'
  const norm=t=>String(t).normalize('NFD').replace(/\p{M}/gu,'').toLowerCase()
  const empty=()=>({query:'',commodity:'',region:'',kind:'',same:'',source:''})
- const inventories={'':'All mine sources',SA:'South Australia · SARIG',SGU:'Sweden · SGU ore history',BFC:'France · Bourgogne-Franche-Comté',BRE:'France · Brittany',ES:'Spain · IGME BDMIN',QCQ:'Québec · SIGÉOM quarries',QCN:'Québec · SIGÉOM nonmetal mines',QCM:'Québec · SIGÉOM metallic ore bodies',FGE:'France · Grand Est quarries',PL:'Poland · Machów study',GA:'Australia · Geoscience Australia',AFR:'Africa · USGS',ASI:'Asia & Pacific · USGS',EUR:'Europe · USGS',NEU:'Northern & Central Eurasia · USGS',LAC:'Latin America & Canada · USGS',MEA:'Middle East · USGS',BC:'BC MINFILE',IEQ:'Ireland · GSI quarries',VIC:'Victoria · MINSITE',TAS:'Tasmania MRT',WLS:'Wales · NRW',ON:'Ontario OMI',PE:'Peru INGEMMET',QLD:'Queensland MINOCC',WA:'WA MINEDEX',NODD:'Nordic surveys',MRDS:'USGS MRDS',WU:'Jasansky et al.'}
+ const inventories={'':'All mine sources',NSM:'Nova Scotia · producers',NSO:'Nova Scotia · abandoned openings',SA:'South Australia · SARIG',SGU:'Sweden · SGU ore history',BFC:'France · Bourgogne-Franche-Comté',BRE:'France · Brittany',ES:'Spain · IGME BDMIN',QCQ:'Québec · SIGÉOM quarries',QCN:'Québec · SIGÉOM nonmetal mines',QCM:'Québec · SIGÉOM metallic ore bodies',FGE:'France · Grand Est quarries',PL:'Poland · Machów study',GA:'Australia · Geoscience Australia',AFR:'Africa · USGS',ASI:'Asia & Pacific · USGS',EUR:'Europe · USGS',NEU:'Northern & Central Eurasia · USGS',LAC:'Latin America & Canada · USGS',MEA:'Middle East · USGS',BC:'BC MINFILE',IEQ:'Ireland · GSI quarries',VIC:'Victoria · MINSITE',TAS:'Tasmania MRT',WLS:'Wales · NRW',ON:'Ontario OMI',PE:'Peru INGEMMET',QLD:'Queensland MINOCC',WA:'WA MINEDEX',NODD:'Nordic surveys',MRDS:'USGS MRDS',WU:'Jasansky et al.'}
  const source=r=>data.regional[r[7]]?.source||(data.details[r[7]]?'WU':'MRDS')
  if(publicAtlas)for(const k of ['BC','ON','NODD'])delete inventories[k]
  const evidence={'':'Any evidence',annual:'Annual data',mined:'Ore or coal tonnes mined',other:'Other annual streams',reported:'Peru production entries',producer:'Producer / operating at entry',past:'Past producer at entry',closed:'Closed at entry',historic:'Historical · SGU',oreRecord:'Positive ore tonnage · SGU',abandoned:'Abandoned at entry',care:'Care and maintenance',disused:'Disused (Wales)'}
@@ -22,6 +22,13 @@ const mineLayer=(()=>{
   const bytes=Uint8Array.from(atob(minePayload()),c=>c.charCodeAt(0))
   data=await new Response(new Blob([bytes]).stream().pipeThrough(new DecompressionStream('gzip'))).json()
   const {rows,extra}=data
+  // Append after inventory rows so the existing secondary-position indices stay stable.
+  for(const [key,x,y,town,county,type,goods,raw,origin,quality] of data.openings){
+   const id='NSO-'+key.toUpperCase()
+   rows.push([x,y,[town,type].filter(Boolean).join(' · '),'Canada',goods,'','Abandoned',id,type||'','Nova Scotia','','','','',''])
+   data.regional[id]={source:'NSO',locality:county,raw,origin,quality,locator:'DP ME 10 v10 · d010nssh · ShaftID '+key,
+    url:'https://gesner.novascotia.ca/amosearch/singlereport.aspx?ShaftID='+key}
+  }
   marks=Uint8Array.from(rows,r=>annual(r)?2:data.regional[r[7]]?1:0)
   await associations.load()
   const regions=new Set(),goods=new Map()
@@ -43,7 +50,7 @@ const mineLayer=(()=>{
   commodityNames=Array.from(goods.entries()).sort((a,b)=>a[1].localeCompare(b[1]))
   words=rows.map(r=>{
    const v=data.regional[r[7]]
-   return norm([r[2],r[3],r[9],r[7],r[4],r[5],r[6],r[10],r[11],data.details[r[7]]?.aliases,v?.aliases,v?.products,v?.bss,v?.saGrid&&[r[8],v.saOre,v.saHost,v.saDistrict,v.saMajor,v.locator].join(' '),v?.district,v?.oreForm,v?.hostAge,v?.mineralAge,v?.project,v?.target,v?.deposit,v?.raw,v?.locality,v?.sourceRow?[v.uses,v.geode,v.unit,v.ageLow,v.ageHigh,v.locator,v.body,v.references,v.material,v.position,r[8],stateLabel(v,r[6])].join(' '):'',v?.facility&&v.dated,v?.facility?.map(t=>t[3]).join(' '),v?.fields?.map(t=>t[1]).join(' ')].join(' '))
+   return norm([r[2],r[3],r[9],r[7],r[4],r[5],r[6],r[10],r[11],data.details[r[7]]?.aliases,v?.aliases,v?.nsMinerals,data.survey86[r[7]]?.note,v?.products,v?.bss,v?.saGrid&&[r[8],v.saOre,v.saHost,v.saDistrict,v.saMajor,v.locator].join(' '),v?.district,v?.oreForm,v?.hostAge,v?.mineralAge,v?.project,v?.target,v?.deposit,v?.raw,v?.locality,v?.sourceRow?[v.uses,v.geode,v.unit,v.ageLow,v.ageHigh,v.locator,v.body,v.references,v.material,v.position,r[8],stateLabel(v,r[6])].join(' '):'',v?.facility&&v.dated,v?.facility?.map(t=>t[3]).join(' '),v?.fields?.map(t=>t[1]).join(' ')].join(' '))
   })
   owner=new Int32Array(rows.length+extra.length)
   vectors=new Float32Array(owner.length*3)
@@ -80,6 +87,7 @@ const mineLayer=(()=>{
   const list=[]
   for(let i=0;i<data.rows.length;i++){
    const r=data.rows[i]
+   if((o.source==='NSO')!==r[7].startsWith('NSO-'))continue
    if(exactWorking&&r[7]!==exact)continue
    if(o.region==='outside'&&(!r[3]||r[3]==='United States'))continue
    if(o.region&&o.region!=='outside'&&o.region!==(r[3]||'Unspecified'))continue
@@ -109,7 +117,7 @@ const mineLayer=(()=>{
   const text=[options.query.trim(),options.region==='outside'?'Outside US':options.region,
     options.commodity&&commodityNames.find(([v])=>v===options.commodity)[1],
     options.source&&inventories[options.source],options.kind&&evidence[options.kind],options.same&&label(key)+' · '+(options.same==='any'?'same record':options.same)].filter(Boolean).join(' · ')
-  const count=fmt(result.length)+(result.length===1?' mine record':' mine records')
+  const count=fmt(result.length)+(options.source==='NSO'?(result.length===1?' opening':' openings'):result.length===1?' mine record':' mine records')
   note.innerHTML='<span class="mineCount">'+esc(count)+'</span> · '+(esc(text)||'all regions')+
    '<br><span class="mineOld">■</span> USGS &nbsp; <span class="mineRegional">■</span> Regional &nbsp; <span class="mineAnnual">■</span> Annual data'+
    (text?' &nbsp; <button id="mineClear" class="inlineButton">Reset</button>':'')+
@@ -173,6 +181,17 @@ const mineLayer=(()=>{
     '<p>'+esc([area,country].filter(Boolean).join(', '))+'<br>'+Number(y.toFixed(5))+'°, '+Number(x.toFixed(5))+'°</p>'
   if(v){
    html+='<em>'+esc(names(r))+'</em><small>'+esc(stateLabel(v,kind))+' at entry · listed commodities. Recovery requires separate evidence.</small>'
+   if(v.source==='NSM'){
+    html+=attr('County',v.locality)+attr('Reported minerals',v.nsMinerals)+
+     '<small>'+v.nsPoints.length+' survey position'+(v.nsPoints.length===1?'':'s')+' · one producer report · '+esc(v.dated)+'</small>'+
+     v.nsPoints.map(([a,b,c])=>'<button class="inlineButton" data-nspoint="'+c+'">'+(a===x&&b===y?'● ':'')+'Coorid '+c+' · '+b.toFixed(5)+'°, '+a.toFixed(5)+'° ↗</button>').join('')+
+     '<br>'+link('https://github.com/Syntaxswine/mineral-globe/blob/main/Vugg-Nova-Scotia.csv','All producer positions')
+   }
+   if(v.source==='NSO'){
+    html+='<small class="gold">Abandoned opening · excluded from mine counts. Multiple openings may belong to one site. No access or safety assurance.</small>'+
+     attr('County',v.locality)+attr('Position source',v.origin)+attr('Quality field',v.quality||'0 · unknown')+
+     link('https://github.com/Syntaxswine/mineral-globe/blob/main/Vugg-Nova-openings.csv','Opening register')
+   }
    if(v.source==='SA'){
     html+='<small class="mineRegional">'+esc(id)+' · '+esc(method)+' · '+v.saRows+' SARIG feature'+(v.saRows===1?'':'s')+'</small>'+
      attr('Deposit class',v.saClass)+attr('Major commodity codes',v.saMajor)+attr('Geological province',v.saDistrict)+
@@ -214,7 +233,10 @@ const mineLayer=(()=>{
    if(v.sourceRow){
     html+='<small class="mineRegional">'+esc(id)+'</small>'
     if(v.source==='ES'){
-     const u=data.utm[id]
+     const u=data.utm[id],s=data.survey86[id],card=data.cyl[id]
+     if(s)html+='<small class="gold">'+esc(s.linkage+' · '+s.action+' · '+s.basis)+'</small><small>'+esc(s.note)+'</small>'+link(s.report_url,'Station '+s.station+' · PDF p. '+s.page)
+     else if(card)html+='<small>BDMIN code match only. Survey fields may differ.</small>'+link(card.url,'Castilla y León · card '+card.station)
+     for(const [num,page,url] of data.cvc.links[id]||[])if(s?.report!=='cvc')html+='<small>Original point shares rounded metres with a 2009 survey station under ED50 / 30N. Identity unconfirmed.</small>'+link(url,'CVC · station '+num+' · PDF p. '+page)
      if(u)html+='<small class="gold">Reconstructed · ED50 / zone 31N inferred</small>'+attr('1996 station '+u.station,u.place+' · '+u.material+' · '+u.status)+
       (u.note?'<small class="gold">'+esc(u.note)+'</small>':'')+link(u.report_url,'Survey table · PDF p. '+u.page)
      if(data.spain.some(a=>a.site_id===id))html+='<button id="esRestored" class="mineAction">Review position evidence ↗</button>'
@@ -262,7 +284,7 @@ const mineLayer=(()=>{
    html+=attr(v.source==='GA'?'Map legend group':'Source commodity list',v.raw)+attr('Project',v.project)+attr('Target group',v.target)+attr('Source extract',v.extract)+attr('Operation',method)+attr('Mining period',v.source==='SGU'?'':v.years)+attr('Deposit',v.deposit)+attr('Host rocks',v.rocks)
    for(const field of new Set(v.fields?.map(t=>t[0])||[]))html+=attr(field+' minerals',v.fields.filter(t=>t[0]===field).map(t=>t[1]).join(', '))
    html+=attr(v.source==='SGU'?'Included workings':'Other names',v.aliases)+'<small>'+esc(v.locator)+'</small>'+link(v.url,v.source==='BRE'||v.sourceRow&&!v.url.includes('/query?')&&!v.url.includes('I1103_index')?'Source inventory':'Original record')
-   if(v.sourceRow||['SA','SGU','BFC','BRE'].includes(v.source))html+='<br>'+link('https://syntaxswine.github.io/mineral-globe/#mine/'+id,'Link to this point')
+   if(v.sourceRow||['NSO','SA','SGU','BFC','BRE'].includes(v.source))html+='<br>'+link('https://syntaxswine.github.io/mineral-globe/#mine/'+id,'Link to this point')
   }else if(d){
    const years=d.history.map(v=>v[0])
    html+='<em>'+esc(second||primary)+'</em><small>Facility products · '+esc(d.kind)+'</small>'+
@@ -316,7 +338,7 @@ const mineLayer=(()=>{
    '<select id="mineKind" aria-label="Production evidence"></select><select id="mineSame" aria-label="Selected mineral on record"></select><select id="mineFeed" aria-label="Mine inventory"></select></div>'+
    '<button id="esReview" class="inlineButton">Spain · review 135 flagged positions ↗</button><small id="mineHint"></small><div class="mineActions"><button class="mineAction" id="mineMap">Map results</button><button class="inlineButton" id="mineReset">Clear filters</button><span id="mineTotal"></span></div>'+
    '<div id="mineList"></div><div class="mineActions"><button class="inlineButton" id="minePrev">← Previous</button><span id="minePage"></span><button class="inlineButton" id="mineNext">Next →</button></div></div>')
-  $('esReview').onclick=()=>spainView.open(data.spain,data.utm,'ES-0414004',true)
+  $('esReview').onclick=()=>spainView.open(data,'ES-0414004',true)
   const query=$('mineQuery'),good=$('mineGood'),country=$('mineRegion'),kind=$('mineKind'),same=$('mineSame')
   const fill=(el,list)=>{for(const [v,t] of list)el.add(new Option(t,v))}
   fill(good,[['','All listed commodities'],...commodityNames])
@@ -342,14 +364,16 @@ const mineLayer=(()=>{
    draft={query:query.value,commodity:good.value,region:country.value,kind:kind.value,same:same.value,source:feed.value}
    found=select(draft);page=0
    const count=found.reduce((n,i)=>n+Number(annual(data.rows[i])),0)
-   $('mineTotal').textContent=fmt(found.length)+(found.length===1?' record':' records')+' · '+fmt(count)+' with annual data'
+   $('mineTotal').textContent=fmt(found.length)+(feed.value==='NSO'?(found.length===1?' opening':' openings'):(found.length===1?' record':' records')+' · '+fmt(count)+' with annual data')
    $('mineMap').disabled=!found.length
    const context={
+    NSM:'Nova Scotia · 5 producer and 181 past producer reports. All 356 survey positions are mapped. Search commodity or mineral names. Reported minerals may be associated with the deposit.',
+    NSO:'Nova Scotia · separate inventory of abandoned openings. Multiple openings may belong to one mine. Search by type, locality or ShaftID. Locations are approximate. No access implied.',
     SA:'SARIG · 2,243 mines, 1,975 quarries, 813 pits or cuts and 380 diggings. Search operation type or host rock. One deposit per number. Status at inventory date. 111 unclear or ineligible and 10 outside the regional screen omitted.',
     SGU:'SGU · survey of mines and mining areas. A period can omit earlier working. Tonnes of ore and waste are cumulative. The positive ore filter excludes one zero and nine missing values.',
     BFC:'DREAL · quarries in operation on 2 February 2026. Permitted amounts only. One position withheld for a department mismatch.',
     BRE:'BRGM · active quarries in the 2017 Brittany inventory. 212 source entries represent 211 positions. Combined rows retain both source numbers.',
-    ES:'IGME · historical industrial rock and mineral workings. 2 originals restored, 47 UTM reconstructions and 86 held. 286 lack province labels. Search English or Spanish terms. A combined commodity label leaves the mineral uncertain.',
+    ES:'IGME · historical industrial rock and mineral workings. 2 originals restored, 47 UTM reconstructions, 12 further survey matches and 74 held. 286 lack province labels. Search English or Spanish terms. A combined commodity label leaves the mineral uncertain.',
     QCQ:'SIGÉOM · Québec stone quarries. Original status codes CA, CF and CI retained. Some positions represent properties or samples.',
     QCN:'SIGÉOM · active and closed nonmetal mines. MINR fields describe the locality. Extraction of each mineral is unverified.',
     QCM:'SIGÉOM · 346 active or closed ore bodies at 318 deposits. Separate bodies can share a name or position. Element symbols do not establish native minerals.',
@@ -370,7 +394,7 @@ const mineLayer=(()=>{
     PE:'Peru · 68 of 358 public mines have reported output. Select “Peru production entries” to see the original units and periods on the site cards.',
     ON:'Ontario · Producing and past producing categories only, including 720 low-tonnage past producers. The commodity list does not establish recovered amounts.'
    }
-   $('mineHint').textContent=same.value?'Only linked mineral fields count. The new Spanish, Québec and Grand Est records are searchable through names and commodities. They are excluded from this mineral network filter.':
+   $('mineHint').textContent=same.value?'Only linked mineral fields count. The Spanish, Nova Scotia, Québec and Grand Est records are searchable through names and commodities. They are excluded from this mineral network filter.':
      context[feed.value]||'USGS status is historical. Annual figures can include estimates. A site listing alone cannot confirm recovery of each product.'
    showPage()
   }
@@ -397,9 +421,15 @@ const mineLayer=(()=>{
  browse.onclick=async()=>{if(await ready()){note.hidden=!toggle.checked;directory()}}
  toggle.onchange=async()=>{if(!toggle.checked||await ready())filters()}
  $('record').addEventListener('click',e=>{
+  if(e.target.dataset.nspoint){
+   const r=inspected.row
+   const pt=data.regional[r[7]].nsPoints.find(p=>p[2]===Number(e.target.dataset.nspoint))
+   stack=[make([...pt.slice(0,2),...r.slice(2)],2,inspected.info)]
+   zoom=Math.max(zoom,8);show(0,true)
+  }
   if(e.target.id==='mineYears')history(inspected.row)
   if(e.target.id==='mineReturn')directory()
-  if(e.target.id==='esRestored')spainView.open(data.spain,data.utm,inspected.row[7],true)
+  if(e.target.id==='esRestored')spainView.open(data,inspected.row[7],true)
  })
  async function jump(id,fromLink=false){
   if(!await ready())return
@@ -420,9 +450,9 @@ const mineLayer=(()=>{
   const review=/^#spain-review(?:\/(ES-\d{7}))?$/.exec(location.hash)
   if(review&&await ready()&&location.hash===review[0]){
    note.hidden=!toggle.checked
-   return spainView.open(data.spain,data.utm,review[1]||'ES-0414004',true)
+   return spainView.open(data,review[1]||'ES-0414004',true)
   }
-  const id=/^#mine\/((?:ES|QCQ|QCN|QCM|FGE|SA|SGU|BFC|BRE)-\d+)$/.exec(location.hash)?.[1]
+  const id=/^#mine\/((?:ES|QCQ|QCN|QCM|FGE|SA|SGU|BFC|BRE)-\d+|NS[MO]-[A-Z0-9-]+)$/.exec(location.hash)?.[1]
   if(id)jump(id,true)
  }
  window.addEventListener('hashchange',followMine)

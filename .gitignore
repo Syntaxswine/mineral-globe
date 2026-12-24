@@ -108,6 +108,15 @@
 !/Vugg-Sweden-sources.csv
 !/Vugg-Spain-review.csv
 !/Vugg-Spain-UTM.csv
+!/Vugg-Spain-surveys.csv
+!/Vugg-Castilla-Leon.csv
+!/Vugg-Cantabrian.csv
+!/Vugg-Nova-Scotia.csv
+!/Vugg-Nova-openings.csv
+!/source/occurrences/survey86.py
+!/source/occurrences/nova.py
+!/source/occurrences/survey_stations.csv
+!/source/occurrences/check_nova_surveys.py
 !/Vugg-South-Australia.csv
 !/source/occurrences/utm.py
 !/source/occurrences/stations.csv

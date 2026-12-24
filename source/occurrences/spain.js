@@ -1,16 +1,17 @@
 // Preview a coordinate hypothesis without adding it to the mine inventory.
 const spainView=(()=>{
  const verdicts={
+  'survey match':['12 · Survey matches','The survey supports a mapped position. Five original points retain their coordinates and seven use the printed metres. Check the station link and any conflicting labels below.'],
   'reprojected':['47 · UTM matches','The printed pair matches the reconstructed metres. Reprojecting the station in zone 31N puts it inside the province, municipality and sheet. Only the reconstructed location enters mine counts.'],
   'UTM conflict':['2 · UTM conflicts','The report and the inverse calculation disagree. The working stays out of the inventory. Compare the printed station with the six-degree estimate.'],
   'restored':['2 · Restored unchanged','The original point falls inside the named municipality, province and expected sheet. The coarse outline missed this location. This verifies geographic consistency only.'],
-  'sheet only':['21 · Sheet only','The sheet fits. The published province does not. Check the locality assignment against the field card.'],
-  'conflict':['63 · Other conflicts','The original misses the named province and expected sheet. No tested longitude change satisfies all three checks. Recover the field coordinates and sheet reference.']
+  'sheet only':['17 · Sheet only','The sheet fits. The published province does not. Check the locality assignment against the field card.'],
+  'conflict':['55 · Other conflicts','The original misses the named province and expected sheet. No tested longitude change satisfies all three checks. Recover the field coordinates and sheet reference.']
  }
  const docs='https://github.com/Syntaxswine/mineral-globe/blob/main/'
- const status=a=>({'restored':'Original restored','reprojected':'Mapped · reconstructed','UTM conflict':'UTM conflict · held','sheet only':'Sheet matches only','conflict':'Unresolved'})[a.decision]
+ const status=a=>({'survey match':'Mapped · survey match','restored':'Original restored','reprojected':'Mapped · reconstructed','UTM conflict':'UTM conflict · held','sheet only':'Sheet matches only','conflict':'Unresolved'})[a.decision]
  const coord=(a,east)=>a.latitude+'°, '+(east?a.candidate_lon:a.longitude)+'°'
- let all=[],stations={},current,filter='',query=''
+ let data,all=[],stations={},current,filter='',query=''
  function proof(u){
   if(!u)return ''
   const source=u.report_url.split('#')[0]+'#page='
@@ -26,12 +27,32 @@ const spainView=(()=>{
    '<div class="mineActions">'+link(u.report_url,'Station table · p. '+u.page)+(u.also_page?link(source+u.also_page,'Also p. '+u.also_page):'')+link(source+u.map_page,'Map · p. '+u.map_page)+link(docs+'Vugg-Spain-UTM.csv','All 49 calculations')+'</div>'+
    (u.pair_match==='no'?'<button class="inlineButton" id="esPrinted">Preview printed pair in 31N ↗</button>':'')+'</div>'
  }
- function open(rows,zone,id,reset=false){
-  stations=zone
+ function nearby(a){
+  const n=data.cvc.leads[a.site_id]
+  if(!n||a.decision==='restored')return ''
+  return '<div class="esProof"><strong>Nearby survey station · identity unresolved</strong><small>Nearest entry in the 2009 Basque-Cantabrian annex · '+n.near_cvc_m+' m between rounded UTM pairs, assuming ED50 / 30N. '+
+   (n.other_codes?'Its metres match '+esc(n.other_codes)+'. ':'')+'Distance alone cannot identify a working.</small>'+
+   link(n.near_cvc_url,'Annex 1 · station '+n.near_cvc)+link(docs+'Vugg-Cantabrian.csv','All 2,076 stations')+'</div>'
+ }
+ function evidence(s){
+  if(!s)return ''
+  return '<div class="esProof"><strong>'+esc(s.municipality)+' · station '+s.station+'</strong>'+
+   '<small>'+esc([s.linkage,s.material,s.state,'sheet '+s.printed_sheet].join(' · '))+'</small>'+
+   '<table><thead><tr><th>UTM zone</th><th>East (m)</th><th>North (m)</th></tr></thead><tbody>'+
+   '<tr><td>Survey '+s.zone+'N</td><td>'+s.easting+'</td><td>'+s.northing+'</td></tr>'+
+   '<tr><td>Inverse '+s.inverse_zone+'N</td><td>'+s.recovered_e+'</td><td>'+s.recovered_n+'</td></tr></tbody></table>'+
+   '<small>'+esc(s.basis+' · PENR2009 · '+s.station_lat+'°, '+s.station_lon+'° · '+(s.station_at||'No matching municipality')+' · sheet '+(s.station_sheets||'unknown'))+'</small>'+
+   '<p class="gold">'+esc(s.note)+'</p><small>Decision · '+esc(s.action)+'. Inverse metres are rounded from the published point. The checks below use the original BDMIN labels.</small>'+
+   '<div class="mineActions">'+link(s.report_url,esc(s.report)+' · PDF p. '+s.page)+link(docs+'Vugg-Spain-surveys.csv','All 86 follow-ups')+'</div></div>'
+ }
+ function open(payload,id,reset=false){
+  data=payload
+  const rows=data.spain
+  stations=data.utm
   all=rows
   if(reset){filter='';query=''}
   display('Spanish coordinate review',
-   '<div id="esAudit"><div class="mineActions"><button class="inlineButton" id="esMines">← Mine search</button><span>135 reviewed · 49 mapped · 86 held</span></div>'+
+   '<div id="esAudit"><div class="mineActions"><button class="inlineButton" id="esMines">← Mine search</button><span>135 reviewed · 61 mapped · 74 held</span></div>'+
    '<div class="esSelectors"><select id="esFilter" aria-label="Coordinate outcome"></select><input id="esQuery" type="search" placeholder="Town, code or material" aria-label="Search Spanish positions"></div>'+
    '<div class="esSelectors"><select id="esPick" aria-label="Spanish working"></select><div class="mineActions"><button id="esPrev" class="inlineButton">← Previous</button><span id="esCount"></span><button id="esNext" class="inlineButton">Next →</button></div></div>'+
    '<div id="esDetail" aria-live="polite"></div></div>')
@@ -45,7 +66,7 @@ const spainView=(()=>{
   function update(){
    filter=f.value;query=q.value
    const parts=norm(query).trim().split(/\s+/)
-   matches=rows.filter(a=>(!filter||a.decision===filter)&&parts.every(t=>norm([a.site_id,a.town,a.province,a.substance,a.raw_at].join(' ')).includes(t)))
+   matches=rows.filter(a=>(!filter||a.decision===filter)&&parts.every(t=>norm([a.site_id,a.town,a.province,a.substance,a.raw_at,data.survey86[a.site_id]?.municipality,data.survey86[a.site_id]?.station].join(' ')).includes(t)))
    pick.replaceChildren()
    for(const a of matches)pick.add(new Option(a.site_id+' · '+a.town,a.site_id))
    pick.disabled=!matches.length
@@ -59,19 +80,19 @@ const spainView=(()=>{
    const body=$('esDetail')
    if(!a){body.innerHTML='<p>No positions match these filters.</p>';return}
    id=a.site_id;current=a
-   const u=stations[id]
+   const u=stations[id],s=data.survey86[id],kept=s?.action==='retain coordinates'
    const row=(title,bits)=>'<tr><td>'+title+'</td>'+[...bits].map(t=>'<td class="'+(t==='1'?'mineRegional':'')+'">'+({'1':'Inside','0':'Outside','?':'Unknown'})[t]+'</td>').join('')+'</tr>'
    body.innerHTML='<div class="esPlace"><strong>'+esc(a.town)+'</strong> · '+esc(a.province)+' · '+esc(a.substance||'Material unlisted')+' <span class="'+(a.decision==='restored'?'mineRegional':'gold')+'">'+esc(status(a))+'</span></div>'+
-    '<div class="esPositions"><section><small>Original · '+esc(a.raw_at||'No municipality at point')+'</small><strong>'+coord(a,false)+'</strong><button class="mineAction" id="esOriginal">'+(a.decision==='restored'?'Visit working':'Inspect source position')+' ↗</button></section>'+
-    (a.decision==='reprojected'?'<section><small>Mapped · station '+u.station+'</small><strong>'+u.printed_lat+'°, '+u.printed_lon+'°</strong><button class="mineAction" id="esVisit">Visit working ↗</button></section>':a.candidate_lon!==''?'<section><small>+6° hypothesis · excluded from inventory</small><strong>'+coord(a,true)+'</strong><button class="mineAction" id="esCandidate">Preview candidate ↗</button></section>':'')+'</div>'+
-    '<p>'+verdicts[a.decision][1]+'</p>'+proof(u)+'<table><thead><tr><th>Longitude</th><th>Province</th><th>Town</th><th>Sheet</th></tr></thead><tbody>'+
+    '<div class="esPositions"><section><small>Original · '+esc(a.raw_at||'No municipality at point')+'</small><strong>'+coord(a,false)+'</strong><button class="mineAction" id="esOriginal">'+(a.decision==='restored'||kept?'Visit working':'Inspect source position')+' ↗</button></section>'+
+    (s?.action==='use station metres'?'<section><small>Mapped · '+esc(s.municipality)+'</small><strong>'+s.station_lat+'°, '+s.station_lon+'°</strong><button class="mineAction" id="esVisit">Visit working ↗</button></section>':a.decision==='reprojected'?'<section><small>Mapped · station '+u.station+'</small><strong>'+u.printed_lat+'°, '+u.printed_lon+'°</strong><button class="mineAction" id="esVisit">Visit working ↗</button></section>':a.candidate_lon!==''?'<section><small>+6° hypothesis · excluded from inventory</small><strong>'+coord(a,true)+'</strong><button class="mineAction" id="esCandidate">Preview candidate ↗</button></section>':'')+'</div>'+
+    '<p>'+verdicts[a.decision][1]+'</p>'+proof(u)+evidence(s)+nearby(a)+'<table><thead><tr><th>Longitude</th><th>Province</th><th>Town</th><th>Sheet</th></tr></thead><tbody>'+
     row('Original',a.original)+row('6° east',a.plus6)+row('6° west',a.minus6)+row('Sign reversed',a.reverse_sign)+(u?row('UTM 31N',u.printed_checks):'')+'</tbody></table>'+
     '<small>IGN · '+esc(a.town_name?a.town_name+' '+a.town_code:'Municipal name unresolved')+' · IGME sheet '+a.sheet+' · FID '+esc(a.sheet_features)+'</small>'+
     '<small>Sheet number inferred from the first four digits. This worked for 15,979 of 16,726 previously mapped positions. Only the four longitude tests keep latitude fixed.</small>'+
     '<small>'+esc(a.input)+' · row '+a.data_row+' · original boundary gap '+a.original_gap_deg+'°</small>'+
     '<small>Obra derivada de Unidades administrativas 2026 CC BY 4.0 ign.es · Hojas 50 ©CN Instituto Geológico y Minero de España (IGME) · AngelPrieto</small>'+
     '<div class="mineActions">'+link(a.source_url,'BDMIN row')+link(docs+'Vugg-Spain-review.csv','Review table')+link(docs+'Vugg-methods.md#spanish-coordinate-review','Methods')+link('https://syntaxswine.github.io/mineral-globe/#spain-review/'+a.site_id,'This review')+'</div>'
-   $('esOriginal').onclick=()=>a.decision==='restored'?mineLayer.jump(id):preview(false)
+   $('esOriginal').onclick=()=>a.decision==='restored'||kept?mineLayer.jump(id):preview(false)
    if($('esVisit'))$('esVisit').onclick=()=>mineLayer.jump(id)
    if($('esPrinted'))$('esPrinted').onclick=()=>preview('printed')
    if($('esCandidate'))$('esCandidate').onclick=()=>preview(true)
@@ -102,7 +123,7 @@ const spainView=(()=>{
  }
  $('record').addEventListener('click',e=>{
   if(e.target.id==='esSwitch')preview(!inspected.info.east)
-  if(e.target.id==='esReturn')open(all,stations,current.site_id)
+  if(e.target.id==='esReturn')open(data,current.site_id)
  })
  return {open,card}
 })()

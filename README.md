@@ -10,7 +10,15 @@ Spin the globe by dragging. Zoom with the wheel or two fingers. Gold dots show o
 
 [Inspect the 135 Spanish positions](https://syntaxswine.github.io/mineral-globe/#spain-review/ES-0414004) under **Mines & quarries → Explore → Spain**. Two originals passed the boundary review. Another **47** now have exact metre matches to 1996 station tables. Their map positions use an inferred ED50 / UTM zone 31N conversion. [Fuentespalda](https://syntaxswine.github.io/mineral-globe/#mine/ES-0520008) shows why matching a position still leaves a disagreement about the material.
 
-**86 remain withheld.** [Peñalba](https://syntaxswine.github.io/mineral-globe/#spain-review/ES-0414004) and [Valderrobres](https://syntaxswine.github.io/mineral-globe/#spain-review/ES-0495006) disagree with the printed pairs. Compare the published point, six-degree estimate and printed UTM position, then open the source page. [All 49 calculations](Vugg-Spain-UTM.csv) · [Decision table](Vugg-Spain-review.csv) · [Map check and methods](Vugg-methods.md#spanish-coordinate-review)
+The [follow-up on the remaining 86](Vugg-Spain-surveys.csv) brings **12 more** onto the map. [Buñol](https://syntaxswine.github.io/mineral-globe/#spain-review/ES-0721009) shows the 200,000 m easting discrepancy. [Medina de Pomar](https://syntaxswine.github.io/mineral-globe/#spain-review/ES-0110060) keeps the original coordinates with a different municipality. Check original labels, published metres, the inverse calculation and each decision against the linked PDF page. [2,460 regional cards](Vugg-Castilla-Leon.csv) · [2,076 Basque-Cantabrian stations](Vugg-Cantabrian.csv)
+
+**74 remain withheld.** [Peñalba](https://syntaxswine.github.io/mineral-globe/#spain-review/ES-0414004) and [Valderrobres](https://syntaxswine.github.io/mineral-globe/#spain-review/ES-0495006) disagree with the printed pairs. Compare the published point, six-degree estimate and printed UTM position, then open the source page. [All 49 calculations](Vugg-Spain-UTM.csv) · [Decision table](Vugg-Spain-review.csv) · [Map check and methods](Vugg-methods.md#spanish-coordinate-review)
+
+## Explore Nova Scotia
+
+Select **Nova Scotia · producers** to browse [186 producer reports, with 356 positions](Vugg-Nova-Scotia.csv). Visit [Wittenburg Slate Quarry](https://syntaxswine.github.io/mineral-globe/#mine/NSM-E03-093), [Wallace sandstone quarry](https://syntaxswine.github.io/mineral-globe/#mine/NSM-E14-029) or switch among seven positions for [Coxheath](https://syntaxswine.github.io/mineral-globe/#mine/NSM-K01-001). The provincial mineral list does not establish recovery of every listed mineral.
+
+Select **Nova Scotia · abandoned openings** for the [8,619 opening records](Vugg-Nova-openings.csv). A mine can have many shafts, pits or adits. These are separate from mine counts. [Source dates, licence and checks](Vugg-methods.md#nova-scotia)
 
 ## Explore South Australian workings
 
@@ -24,7 +32,7 @@ Spin the globe by dragging. Zoom with the wheel or two fingers. Gold dots show o
 
 ## Explore international workings
 
-Open **Mines & quarries → Explore** and select a survey. Search in the source language or use an English commodity label. The Spain, Québec and Grand Est inventories contain 19,070 source records. One deposit can have several ore bodies, and surveys can overlap.
+Open **Mines & quarries → Explore** and select a survey. Search in the source language or use an English commodity label. The Spain, Québec and Grand Est inventories contain 19,082 source records. One deposit can have several ore bodies, and surveys can overlap.
 
 | Open on the globe | What to inspect |
 | --- | --- |
@@ -34,7 +42,7 @@ Open **Mines & quarries → Explore** and select a survey. Search in the source 
 | [Rimouski-Est, Québec](https://syntaxswine.github.io/mineral-globe/#mine/QCQ-14) | Inspect the stone quarry’s sandstone listing and survey position reference. |
 | [Koenigsmacker, France](https://syntaxswine.github.io/mineral-globe/#mine/FGE-0006203939) | Inspect a mapped footprint in Grand Est. The survey’s “gypsum and/or anhydrite” class leaves the material ambiguous. |
 
-[Mapped rows](Vugg-workings.csv) and [86 Spanish positions held for review](Vugg-workings-review.csv) link back to [source files and checksums](Vugg-regional-sources.csv). See the [selection and boundary checks](Vugg-methods.md#international-workings) for source dates and limitations. The new listings provide no annual extraction totals or verified growth associations.
+[Mapped rows](Vugg-workings.csv) and [74 Spanish positions held for review](Vugg-workings-review.csv) link back to [source files and checksums](Vugg-regional-sources.csv). See the [selection and boundary checks](Vugg-methods.md#international-workings) for source dates and limitations. The new listings provide no annual extraction totals or verified growth associations.
 
 ## Check a precursor broth
 
@@ -73,7 +81,7 @@ Open **Check precursor broths** and pick a scenario. Every initial field has a f
 
 ## Coverage
 
-The public snapshot includes **260,814 mine and quarry records**, of which **111,979** have an identified country outside the US. One has no country. Survey coverage is uneven. Records can overlap across inventories. An abandoned or historic working may lack evidence of production. Blank commodities and dates remain unknown.
+The public snapshot includes **261,012 mine and quarry records**, of which **112,177** have an identified country outside the US. One has no country. Survey coverage is uneven. Records can overlap across inventories. An abandoned or historic working may lack evidence of production. Blank commodities and dates remain unknown.
 
 There are **255 reviewed growth observations across 123 mineral pairs and 48 records**. Each arrow has a local scope. A plus sign leaves the order unresolved. Some claims share a source passage. The 506 growth links include 245 rows with an identifiable host stage. Trapping can occur after host growth. No simulator recipes were changed.
 

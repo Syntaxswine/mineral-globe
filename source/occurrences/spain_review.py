@@ -7,6 +7,7 @@ import unicodedata
 import xml.etree.ElementTree as ET
 import zipfile
 import utm
+import survey86
 
 import numpy as np
 import shapely as sh
@@ -76,6 +77,7 @@ def review(results, pending, put, hits):
     assert controls=={'tested':16726,'raw':15979,'east':0}
     audit = []
     zone = utm.reconcile(results)
+    cards,receipts,cvc = survey86.reconcile(results,pending,zone,located,sheets)
     for code,(args,kw) in pending.items():
         row = results[code]
         a = json.loads(row[-1])
@@ -116,6 +118,18 @@ def review(results, pending, put, hits):
             row[1] = 'mapped'
             put(*args,**kw,screen='IGN municipality '+mid[-5:]+' and IGME sheet '+str(n)+' · original point restored')
             hits['ES'] += 1
+        elif code in receipts and receipts[code]['accepted_ine']:
+            s = receipts[code]
+            decision = 'survey match'
+            px,py = (x,y) if s['action']=='retain coordinates' else (s['station_lon'],s['station_lat'])
+            area = {'09':'BURGOS','47':'VALLADOLID','43':'TARRAGONA'}.get(s['accepted_ine'][:2],row[5])
+            row[1],row[3],row[5] = 'mapped',s['municipality']+' · '+code[3:],area
+            row[6:8] = px,py
+            row[17] += ' · '+s['report']+'.pdf p. '+s['page']+' station '+s['station']
+            kw['locator'] = row[17]
+            put(code,'ES',px,py,'Spain',area,row[3],*args[7:],**kw,
+                screen=s['action']+' · IGN '+s['accepted_ine']+' · '+s['linkage'])
+            hits['ES'] += 1
         else:
             row[1] = 'held · '+decision
         def mask(values):
@@ -127,7 +141,8 @@ def review(results, pending, put, hits):
             original=mask(original),plus6=mask(east),minus6=mask(west),reverse_sign=mask(mirror),
             candidate_lon=round(x+6,8) if u else '',
             original_gap_deg=row[14],input=row[15],data_row=row[16],source_url=row[18]))
-    assert Counter(t['decision'] for t in audit)=={'restored':2,'reprojected':47,'UTM conflict':2,'sheet only':21,'conflict':63}
+    assert Counter(t['decision'] for t in audit)=={'restored':2,'reprojected':47,'UTM conflict':2,'sheet only':17,'conflict':55,'survey match':12}
+    survey86.export(audit,receipts,zone,cvc)
     with Path('../../Vugg-Spain-review.csv').open('w',encoding='utf-8-sig',newline='') as fp:
         writer = csv.DictWriter(fp,fieldnames=list(audit[0]),lineterminator='\n')
         writer.writeheader()
@@ -136,4 +151,4 @@ def review(results, pending, put, hits):
         writer = csv.DictWriter(fp,fieldnames=list(next(iter(zone.values()))),lineterminator='\n')
         writer.writeheader()
         writer.writerows(zone.values())
-    return audit,zone
+    return audit,zone,receipts,cards,cvc

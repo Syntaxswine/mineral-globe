@@ -259,8 +259,8 @@ const manifest=JSON.parse(fs.readFileSync(path.resolve(__dirname,'../../provenan
   assert.equal(await page.locator('#record [data-net-jump]').count(),0)
   await click('removeNet')
   await click('mineBrowse');await click('mineReset')
-  assert.match(await id('mineTotal').innerText(),/260,814 records · 1,014 with annual data/)
-  await pick('mineRegion','outside');assert.match(await id('mineTotal').innerText(),/111,979 records/)
+  assert.match(await id('mineTotal').innerText(),/261,012 records · 1,014 with annual data/)
+  await pick('mineRegion','outside');assert.match(await id('mineTotal').innerText(),/112,177 records/)
   for(const feed of ['ON','BC','NODD'])assert.equal(await page.locator('#mineFeed option[value='+feed+']').count(),0)
   for(const [source,n] of [['MEA',190],['EUR',616],['LAC',382],['NEU',464],['ASI',691],['AFR',878]]){
    await pick('mineFeed',source);assert.ok((await id('mineTotal').innerText()).startsWith(n+' records'))
@@ -271,7 +271,7 @@ const manifest=JSON.parse(fs.readFileSync(path.resolve(__dirname,'../../provenan
   assert.match(await id('record').innerText(),/Assumed Active/)
   await click('mineReturn');await click('mineReset')
   for(const [src,n,code,rx] of [
-   ['ES','16,775','ES-0028091',/Fluorine \/ fluorite[\s\S]+Cementos[\s\S]+TRIASICO MEDIO[\s\S]+Cámaras y pilares/],
+   ['ES','16,787','ES-0028091',/Fluorine \/ fluorite[\s\S]+Cementos[\s\S]+TRIASICO MEDIO[\s\S]+Cámaras y pilares/],
    ['QCQ','1,169','QCQ-14',/Rimouski-Est[\s\S]+Sandstone[\s\S]+Grès/],
    ['QCN','431','QCN-6504',/JEFFREY[\s\S]+Chrysotile[\s\S]+LAC-288 remains withheld[\s\S]+CENTRE DE LA FOSSE/],
    ['QCM','346','QCM-16',/Éléonore[\s\S]+Gold[\s\S]+NUMR_GITE[\s\S]+78[\s\S]+PO, Au, AS, PY, QZ/],
@@ -281,9 +281,9 @@ const manifest=JSON.parse(fs.readFileSync(path.resolve(__dirname,'../../provenan
    assert.ok((await id('mineTotal').innerText()).startsWith(n+' records · 0 with annual data'),src)
    if(src==='ES'){
     await pick('mineKind','abandoned')
-    assert.match(await id('mineTotal').innerText(),/10,970 records/)
+    assert.match(await id('mineTotal').innerText(),/10,979 records/)
     await pick('mineKind','producer')
-    assert.match(await id('mineTotal').innerText(),/5,805 records/)
+    assert.match(await id('mineTotal').innerText(),/5,808 records/)
     await pick('mineKind','')
     await pick('mineGood','fluorine / fluorite')
     assert.match(await id('mineTotal').innerText(),/231 records/)
@@ -349,6 +349,22 @@ const manifest=JSON.parse(fs.readFileSync(path.resolve(__dirname,'../../provenan
    assert.match(await id('record').innerText(),rx)
    await click('mineReturn');await click('mineReset')
   }
+  await pick('mineFeed','NSM')
+  assert.match(await id('mineTotal').innerText(),/^186 records · 0 with annual data/)
+  await id('mineQuery').fill('NSM-K01-001')
+  await page.locator('.mineItem').click()
+  const coords=page.locator('#record [data-nspoint]')
+  assert.equal(await coords.count(),7)
+  await coords.last().click()
+  assert.match(await coords.last().innerText(),/● Coorid/)
+  await click('mineReturn');await click('mineReset')
+  await pick('mineFeed','NSO')
+  assert.equal(await id('mineTotal').innerText(),'8,619 openings')
+  await id('mineQuery').fill('NSO-ARD-1-001')
+  await page.locator('.mineItem').click()
+  assert.match(await id('record').innerText(),/Gold[\s\S]+excluded from mine counts/)
+  assert.match(await id('summary').textContent(),/1 opening/)
+  await click('mineReturn');await click('mineReset')
   await click('esReview')
   assert.equal(await id('esPick').inputValue(),'ES-0414004')
   assert.match(await id('esDetail').innerText(),/Peñalba[\s\S]+Villaseco del Pan[\s\S]+0\.00041963/)
@@ -370,7 +386,23 @@ const manifest=JSON.parse(fs.readFileSync(path.resolve(__dirname,'../../provenan
   await click('esVisit')
   assert.match(await id('record').innerText(),/ED50[\s\S]+Bauxita/)
   await click('esRestored')
-  for(const [outcome,n] of [['reprojected',47],['UTM conflict',2],['conflict',63],['sheet only',21],['restored',2]]){
+  await pick('esPick','ES-0085026')
+  assert.match(await id('esDetail').innerText(),/identity unresolved[\s\S]+ES-0085040/)
+  await pick('esPick','ES-0110060')
+  assert.match(await id('esDetail').innerText(),/Medina de Pomar[\s\S]+1266/)
+  await pick('esPick','ES-0520002')
+  assert.match(await id('esDetail').innerText(),/257990[\s\S]+527990[\s\S]+indication/)
+  assert.equal(await id('esVisit').count(),0)
+  await pick('esPick','ES-0721009')
+  assert.match(await id('esDetail').innerText(),/689820[\s\S]+489820/)
+  await click('esVisit')
+  assert.match(await id('record').innerText(),/Buñol[\s\S]+inferred ED50/)
+  await click('esRestored')
+  await pick('esPick','ES-0398028')
+  await click('esOriginal')
+  assert.match(await id('record').innerText(),/Villafranca de Duero[\s\S]+Card Municipio/)
+  await click('esRestored')
+  for(const [outcome,n] of [['survey match',12],['reprojected',47],['UTM conflict',2],['conflict',55],['sheet only',17],['restored',2]]){
    await pick('esFilter',outcome)
    assert.equal(await page.locator('#esPick option').count(),n)
   }
@@ -479,7 +511,7 @@ const manifest=JSON.parse(fs.readFileSync(path.resolve(__dirname,'../../provenan
   assert.ok(await id('detail').evaluate(x=>x.scrollWidth<=x.clientWidth+2),'Spanish working on mobile')
   if(process.env.ATLAS_CAPTURE)await page.screenshot({path:'tmp/bdmin-mobile.png'})
   assert.equal(await id('occ').isChecked(),false)
-  assert.match(await id('summary').textContent(),/16,775 mine records/)
+  assert.match(await id('summary').textContent(),/16,787 mine records/)
   await click('mineReturn')
   assert.equal(await id('mineFeed').inputValue(),'ES')
   assert.ok(await id('coverage').evaluate(x=>x.scrollWidth<=x.clientWidth+2),'Mines on mobile')
@@ -491,6 +523,11 @@ const manifest=JSON.parse(fs.readFileSync(path.resolve(__dirname,'../../provenan
   assert.equal(await page.locator('#esPick option').count(),2)
   await id('esNext').tap()
   assert.equal(await id('esPick').inputValue(),'ES-0134026')
+  for(const code of ['NSM-E03-093','NSO-ARD-1-001']){
+   await page.evaluate(v=>{location.hash='mine/'+v},code)
+   await page.locator('#record a[href$="#mine/'+code+'"]').waitFor()
+   assert.ok(await id('detail').evaluate(x=>x.scrollWidth<=x.clientWidth+2),'Nova Scotia on mobile')
+  }
   await page.evaluate(()=>{location.hash='mine/SA-9056'})
   await page.locator('#record a[href$="#mine/SA-9056"]').waitFor()
   assert.match(await id('record').innerText(),/PORT NEILL NO.1/)

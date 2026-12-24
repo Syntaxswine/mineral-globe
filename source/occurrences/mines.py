@@ -145,7 +145,8 @@ with (out/'Vugg-mines.csv').open('w',encoding='utf-8-sig',newline='') as f, (out
     accepted={}
     for code,local in regional.generate().items():
         minerals=', '.join(s for field,s,pos in local.get('fields',[]) if field=='Ore')
-        if add(local['source'],code,local['name'],local['country'],local['area'],[(local['lon'],local['lat'])],
+        positions = [(x,y) for x,y,_ in local['nsPoints']] if 'nsPoints' in local else [(local['lon'],local['lat'])]
+        if add(local['source'],code,local['name'],local['country'],local['area'],positions,
                local['status'],local['method'],local['primary'],local['secondary'],'',minerals,
                ', '.join(s for field,s,pos in local.get('fields',[]) if field=='Gangue'),'','',
                local['url'],local['locator'],local):accepted[code]=local
@@ -192,9 +193,10 @@ manifest=dict(source_sha256=sources,urls=[mrds,doi],records=len(rows),sites_with
               exclusions=reasons,counts=counts,annual_fields=Counter(v[1] for v in history),
               US=places['United States'],unknown=places[''],annual_countries=len(set(d['country'] for d in details.values())),
               years=[min(v[0] for v in history),max(v[0] for v in history)],annual_rows=len(history),
-              export_sha256={p.name:sha(p) for mask in ['Vugg-mine*.csv','Vugg-BC-production.csv','Vugg-regional-*.csv','Vugg-Peru-production.csv','Vugg-facilities.csv','Vugg-Ireland.csv','Vugg-Australia.csv','Vugg-workings.csv','Vugg-workings-review.csv','Vugg-France.csv','Vugg-Sweden.csv','Vugg-Sweden-sources.csv','Vugg-Spain-review.csv','Vugg-Spain-UTM.csv','Vugg-South-Australia.csv'] for p in out.glob(mask)})
+              export_sha256={p.name:sha(p) for mask in ['Vugg-mine*.csv','Vugg-BC-production.csv','Vugg-regional-*.csv','Vugg-Peru-production.csv','Vugg-facilities.csv','Vugg-Ireland.csv','Vugg-Australia.csv','Vugg-workings.csv','Vugg-workings-review.csv','Vugg-France.csv','Vugg-Sweden.csv','Vugg-Sweden-sources.csv','Vugg-Spain-review.csv','Vugg-Spain-surveys.csv','Vugg-Castilla-Leon.csv','Vugg-Cantabrian.csv','Vugg-Nova-Scotia.csv','Vugg-Nova-openings.csv','Vugg-Spain-UTM.csv','Vugg-South-Australia.csv'] for p in out.glob(mask)})
 Path('mine-manifest.json').write_text(json.dumps(manifest,indent=2)+'\n',encoding='utf8')
-payload=dict(utm=regional.workings.zone_rows,spain=regional.workings.review_rows,rows=rows,details=details,regional=accepted,extra=coords,references={k:refs[k] for k in sorted(used)})
+payload=dict(cvc=regional.workings.cvc_rows,survey86=regional.workings.survey_rows,cyl=regional.workings.card_rows,
+             openings=regional.mine_surveys.nova.openings,utm=regional.workings.zone_rows,spain=regional.workings.review_rows,rows=rows,details=details,regional=accepted,extra=coords,references={k:refs[k] for k in sorted(used)})
 data=json.dumps(payload,ensure_ascii=False,separators=(',',':'),allow_nan=False).encode()
 Path('mines.gz').write_bytes(gzip.compress(data,compresslevel=5,mtime=0))
 print(json.dumps(manifest,indent=2),len(data),Path('mines.gz').stat().st_size)

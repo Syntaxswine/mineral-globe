@@ -1,0 +1,26 @@
+site_id,report,page,station,easting,northing,zone,printed_sheet,municipality,material,state,accepted_ine,note
+ES-0370021,cylmap-1401-1500,64,1464,319241,4603476,30,370,Pedrosa del Rey,Caliza,Abandonada,47113,Both town names agree. Card province Valladolid fits the point. BDMIN says León. Sheet 371 differs from both labels.
+ES-0398028,cylmap-1601-1700,78,1678,305962,4590805,30,399,Villafranca de Duero,"Arena, Grava",Activa intermitente,47204,Card Municipio and BDMIN sheet fit. Población says Sieteiglesias de Travancos. BDMIN says Sieteiglesias de Tormes. Card sheet 399 differs.
+ES-0400133,cylmap-1701-1800,45,1745,366210,4591578,30,403,Aldea de San Miguel,Arena,Activa continua,47006,Card Municipio and BDMIN sheet fit. Card Población and BDMIN say Torreadrada. Card sheet 403 differs.
+ES-0343081,cylmap-1301-1400,13,1313,372578,4532185,30,343,Dueñas,Grava,Abandonada,,Card repeats the metres but labels Dueñas in Segovia. BDMIN gives Palencia. Neither the town nor sheet fits.
+ES-0347033,cylmap-1301-1400,40,1340,428000,4623250,30,347,Espeja de San Marcelino,"Arena, Grava, Caliza",Abandonada,,Card repeats the metres with Burgos instead of Soria. Neither the town nor sheet fits.
+ES-0374090,cylmap-1501-1600,21,1521,404375,4707991,30,374,Padilla de Duero,Grava,Activa continua,,Same metres project to Sotresgudo. Neither the town nor sheet fits.
+ES-0375168,cylmap-1601-1700,77,1677,429770,4594916,30,398,Valtiendas,"Grava, Arena",Activa intermitente,,Card municipality fits but neither sheet fits and BDMIN names a different town.
+ES-0110060,cvc,30,1266,465851,4757934,30,110,Medina de Pomar,Grava/ Arena,EB,09209,The original point and sheet fit Medina de Pomar in Burgos. BDMIN names Pomar de Valdivia in Palencia. The gravel and sand station and abandoned status agree.
+ES-0083044,sid79279,122,329,422000,4764800,30,83,Campoo de Yuso,Ofita,EB,39017,BDMIN reverses to zero easting. Northing and town agree with the abandoned ofita station. Compare Keuper and construction use on pp. 70 and 81.
+ES-0145011,lleida,162,196,274275,4584625,31,415,Mequinenza,Grava-Arena,EB,50165,Both metres survive. Change of zone places station in the named town on sheet 415. Prefix 145 transposes digits.
+ES-0249008,huesca,184,115,253900,4672950,31,249,Alquézar,Caliza,EB,22024,Both metres survive. Zone 31 places the limestone station on the right sheet in Alquézar. BDMIN says Viacamp y Litera.
+ES-0469003,tortosa,167,102,257200,4550000,31,469,Mazaleón,Arena,EB,44147,Same easting. Printed northing is 50000 m higher. Use the station pair in zone 31.
+ES-0520002,tortosa,170,284,257990,4522510,31,520,Valderrobres,Arcilla,Ind.,,Swapping the first easting digits fits the clay station but the table lists an indication and BDMIN an intermittent working. Check identity and dates.
+ES-0521013,tortosa,170,279,281700,4520250,31,521,Roquetes,Grava-Arena,EB,43133,Original point already preserves both metres in zone 31. Station and sheet support Roquetes in Tarragona. BDMIN says Lanzuela in Teruel.
+ES-0721009,sid65699,114,219,689820,4366770,30,721,Buñol,Caliza,Aband.,46077,Same northing. Station easting is 200000 m higher. Same pattern at Turís.
+ES-0721013,sid65699,115,235,708670,4367770,30,721,Chiva,Caliza,Aband.,46111,Same easting. BDMIN reverses to 4637770 m northing with two digits transposed.
+ES-0721021,sid65699,115,223,699020,4359020,30,721,Turís,Grava,Activa,46248,Same northing. Station easting is 200000 m higher. Same pattern at Buñol.
+ES-0211002,huesca,182,59,264000,4701150,31,211,Labuerda,Arenisca,EB,,Printed pair misses the named municipality in zone 31. Check historical boundary.
+ES-0287004,huesca,185,156,255600,4658950,31,287,Barbastro,Caliza,EB,,Printed pair places the station in Castillazuelo. Check historical boundary.
+ES-0357006,lleida,159,90,262100,4623200,31,357,Ontiñena,Grava-Arena,EA,,Printed pair places the station in Alcolea de Cinca. Check historical boundary.
+ES-0520005,tortosa,170,273,255760,4524060,31,520,Fuentespalda,Conglomer.,EI,,Printed pair places the station in Valderrobres. Check historical boundary.
+ES-0413040,lleida,161,190,711350,4285100,30,413,Quinto,Alabastro,EB,,Station repeats the suspect northing. A tempting 4585100 is unprinted.
+ES-0692004,sid65699,113,177,607300,4375800,30,692,Castillejo de Iniesta,Caliza,IN,,Town and status disagree with the active Benisoda record.
+ES-0071021,sid20552,137,045,592100,4775100,29,71,Friol,Granito,Activa,,Metres match but town and status conflict with the abandoned Sobrado record.
+ES-0358008,lleida,159,86,288050,4623550,31,358,Almacellas,Arcilla,EI,,Northing alone cannot distinguish clay stations. Easting differs by 33000 m in zone 31.
