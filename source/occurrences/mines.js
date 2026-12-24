@@ -5,13 +5,13 @@ const mineLayer=(()=>{
  const DOI='https://doi.org/10.5281/zenodo.7369478'
  const norm=t=>String(t).normalize('NFD').replace(/\p{M}/gu,'').toLowerCase()
  const empty=()=>({query:'',commodity:'',region:'',kind:'',same:'',source:''})
- const inventories={'':'All mine sources',NSM:'Nova Scotia · producers',NSO:'Nova Scotia · abandoned openings',SA:'South Australia · SARIG',SGU:'Sweden · SGU ore history',BFC:'France · Bourgogne-Franche-Comté',BRE:'France · Brittany',ES:'Spain · IGME BDMIN',QCQ:'Québec · SIGÉOM quarries',QCN:'Québec · SIGÉOM nonmetal mines',QCM:'Québec · SIGÉOM metallic ore bodies',FGE:'France · Grand Est quarries',PL:'Poland · Machów study',GA:'Australia · Geoscience Australia',AFR:'Africa · USGS',ASI:'Asia & Pacific · USGS',EUR:'Europe · USGS',NEU:'Northern & Central Eurasia · USGS',LAC:'Latin America & Canada · USGS',MEA:'Middle East · USGS',BC:'BC MINFILE',IEQ:'Ireland · GSI quarries',VIC:'Victoria · MINSITE',TAS:'Tasmania MRT',WLS:'Wales · NRW',ON:'Ontario OMI',PE:'Peru INGEMMET',QLD:'Queensland MINOCC',WA:'WA MINEDEX',NODD:'Nordic surveys',MRDS:'USGS MRDS',WU:'Jasansky et al.'}
+ const inventories={'':'All mine sources',CVC:'Spain · Basque-Cantabrian survey',CAN:'Canada · NRCan 900A',NSM:'Nova Scotia · producers',NSO:'Nova Scotia · abandoned openings',SA:'South Australia · SARIG',SGU:'Sweden · SGU ore history',BFC:'France · Bourgogne-Franche-Comté',BRE:'France · Brittany',ES:'Spain · IGME BDMIN',QCQ:'Québec · SIGÉOM quarries',QCN:'Québec · SIGÉOM nonmetal mines',QCM:'Québec · SIGÉOM metallic ore bodies',FGE:'France · Grand Est quarries',PL:'Poland · Machów study',GA:'Australia · Geoscience Australia',AFR:'Africa · USGS',ASI:'Asia & Pacific · USGS',EUR:'Europe · USGS',NEU:'Northern & Central Eurasia · USGS',LAC:'Latin America & Canada · USGS',MEA:'Middle East · USGS',BC:'BC MINFILE',IEQ:'Ireland · GSI quarries',VIC:'Victoria · MINSITE',TAS:'Tasmania MRT',WLS:'Wales · NRW',ON:'Ontario OMI',PE:'Peru INGEMMET',QLD:'Queensland MINOCC',WA:'WA MINEDEX',NODD:'Nordic surveys',MRDS:'USGS MRDS',WU:'Jasansky et al.'}
  const source=r=>data.regional[r[7]]?.source||(data.details[r[7]]?'WU':'MRDS')
  if(publicAtlas)for(const k of ['BC','ON','NODD'])delete inventories[k]
  const evidence={'':'Any evidence',annual:'Annual data',mined:'Ore or coal tonnes mined',other:'Other annual streams',reported:'Peru production entries',producer:'Producer / operating at entry',past:'Past producer at entry',closed:'Closed at entry',historic:'Historical · SGU',oreRecord:'Positive ore tonnage · SGU',abandoned:'Abandoned at entry',care:'Care and maintenance',disused:'Disused (Wales)'}
  const states={historic:['Historic'],closed:['Closed mine','CF Fermée','MF Mine fermée','Mine fermée'],disused:['Disused'],producer:['Activa continua','Activa intermitente','CA Carrière activ','Active quarry','MA Mine active','Mine active','Active','Producer','Producing Mine','Operating Mine','Operating mine','Operating','Active mine','Active Mine','Produccion','Activa','Fully Operating','Occasionally Operating'],past:['Past Producer','Past Producing Mine','Past Producing Mine (Low Tonnage)'],abandoned:['Abandoned Mine','Abandonada','Abandoned'],care:['Care/ Maintenance','C&M','Care And Maintenance','Care and maintenance','Care and Maintenance']}
  const sourceStates={'Activa continua':'Continuously active','Activa intermitente':'Intermittently active','Abandonada':'Abandoned','CA Carrière activ':'Active quarry','CF Fermée':'Closed quarry','MA Mine active':'Active mine','MF Mine fermée':'Closed mine','Mine active':'Active mine','Mine fermée':'Closed mine'}
- const stateLabel=(v,kind)=>v?.sourceRow&&sourceStates[kind]?sourceStates[kind]+' · '+kind:kind
+ const stateLabel=(v,kind)=>(v?.sourceRow||v?.cvcPoint)&&sourceStates[kind]?sourceStates[kind]+' · '+kind:kind
  const annual=r=>!!(data.details[r[7]]||data.regional[r[7]]?.history?.length)
  const mined=r=>r[6]==='Mined tonnes'||data.regional[r[7]]?.history?.some(v=>v[1]==='Mined'&&v[3]>0)
  const product=r=>[r[4],r[5]].filter(Boolean).join(' · ')||'No listed commodity'
@@ -82,7 +82,7 @@ const mineLayer=(()=>{
  function select(o){
   sameRecords()
   const exact=o.query.trim().toUpperCase()
-  const exactWorking=Object.hasOwn(data.regional,exact)&&(data.regional[exact].sourceRow||['SA','SGU','BFC','BRE'].includes(data.regional[exact].source))
+  const exactWorking=Object.hasOwn(data.regional,exact)&&(data.regional[exact].sourceRow||['SA','SGU','BFC','BRE','CVC'].includes(data.regional[exact].source))
   const q=norm(o.query.trim()).split(/\s+/).filter(Boolean)
   const list=[]
   for(let i=0;i<data.rows.length;i++){
@@ -181,6 +181,27 @@ const mineLayer=(()=>{
     '<p>'+esc([area,country].filter(Boolean).join(', '))+'<br>'+Number(y.toFixed(5))+'°, '+Number(x.toFixed(5))+'°</p>'
   if(v){
    html+='<em>'+esc(names(r))+'</em><small>'+esc(stateLabel(v,kind))+' at entry · listed commodities. Recovery requires separate evidence.</small>'
+   if(v.source==='CVC'){
+    const [e,n,sheet,state,other,distance]=v.cvcPoint
+    html+='<small class="mineRegional">'+esc(id)+' · sheet '+sheet+' · '+state+'</small>'+
+     attr('Survey metres',e+' E · '+n+' N')+attr('Nearest original BDMIN point',other+' · '+distance+' m')+
+     (distance<=250?'<small class="gold">Possible overlap within 250 m. These sources may describe one working.</small>':'')+
+     '<small>Municipality and station number label this survey entry. Material comes from the printed coordinate line. Consult the scan for wrapped labels.</small>'+
+     link('https://github.com/Syntaxswine/mineral-globe/blob/main/Vugg-CVC-workings.csv','Review the survey decisions')
+    for(const a of Object.values(data.cvc.reviews))if('CVC-'+a.station===id)
+     html+='<button class="mineAction" data-lead="'+a.site_id+'">Compare disputed '+a.site_id+' ↗</button>'
+   }
+   if(v.source==='CAN'){
+    html+=attr('Operation group',v.canGroup)+
+     '<details id="canEditions" open><summary>Map 900A · '+v.canHistory.length+' linked editions</summary>'+
+     '<small>Earlier entries are comparisons by name, province and location. An absent year leaves activity unknown. Listings give products, not tonnage.</small>'+
+     v.canHistory.slice().reverse().map(([year,row,goods,method,offset])=>{
+       const edition=year-1950
+       const suffix=({71:'st',72:'nd',73:'rd'})[edition]||'th'
+       const url='https://ftp.maps.canada.ca/pub/nrcan_rncan/Mining-industry_Industrie-miniere/900A_and_top_100/SHP/900A_'+edition+suffix+'_'+year+'_shape.zip'
+       return '<p>'+link(url,year+' · row '+row)+'<br>'+esc(goods)+'</p><small>'+esc(method)+(year<2025?' · '+offset+' m from 2025 position':' · mapped')+'</small>'
+     }).join('')+'</details>'+link('https://github.com/Syntaxswine/mineral-globe/blob/main/Vugg-Canada-900A.csv','All 1,601 edition rows')
+   }
    if(v.source==='NSM'){
     html+=attr('County',v.locality)+attr('Reported minerals',v.nsMinerals)+
      '<small>'+v.nsPoints.length+' survey position'+(v.nsPoints.length===1?'':'s')+' · one producer report · '+esc(v.dated)+'</small>'+
@@ -284,7 +305,7 @@ const mineLayer=(()=>{
    html+=attr(v.source==='GA'?'Map legend group':'Source commodity list',v.raw)+attr('Project',v.project)+attr('Target group',v.target)+attr('Source extract',v.extract)+attr('Operation',method)+attr('Mining period',v.source==='SGU'?'':v.years)+attr('Deposit',v.deposit)+attr('Host rocks',v.rocks)
    for(const field of new Set(v.fields?.map(t=>t[0])||[]))html+=attr(field+' minerals',v.fields.filter(t=>t[0]===field).map(t=>t[1]).join(', '))
    html+=attr(v.source==='SGU'?'Included workings':'Other names',v.aliases)+'<small>'+esc(v.locator)+'</small>'+link(v.url,v.source==='BRE'||v.sourceRow&&!v.url.includes('/query?')&&!v.url.includes('I1103_index')?'Source inventory':'Original record')
-   if(v.sourceRow||['NSO','SA','SGU','BFC','BRE'].includes(v.source))html+='<br>'+link('https://syntaxswine.github.io/mineral-globe/#mine/'+id,'Link to this point')
+   if(v.sourceRow||['CVC','NSO','SA','SGU','BFC','BRE'].includes(v.source))html+='<br>'+link('https://syntaxswine.github.io/mineral-globe/#mine/'+id,'Link to this point')
   }else if(d){
    const years=d.history.map(v=>v[0])
    html+='<em>'+esc(second||primary)+'</em><small>Facility products · '+esc(d.kind)+'</small>'+
@@ -367,13 +388,15 @@ const mineLayer=(()=>{
    $('mineTotal').textContent=fmt(found.length)+(feed.value==='NSO'?(found.length===1?' opening':' openings'):(found.length===1?' record':' records')+' · '+fmt(count)+' with annual data')
    $('mineMap').disabled=!found.length
    const context={
+    CVC:'IGME 2009 · 1,434 historical stations. 265 share BDMIN metres and are omitted, 213 need a location check and 164 are indications. Nearby points may represent one working.',
+    CAN:'Natural Resources Canada · Map 900A, 2025. Seven processing-only entries omitted. Open a record to compare earlier listings from 2018 onward. No production quantities inferred.',
     NSM:'Nova Scotia · 5 producer and 181 past producer reports. All 356 survey positions are mapped. Search commodity or mineral names. Reported minerals may be associated with the deposit.',
     NSO:'Nova Scotia · separate inventory of abandoned openings. Multiple openings may belong to one mine. Search by type, locality or ShaftID. Locations are approximate. No access implied.',
     SA:'SARIG · 2,243 mines, 1,975 quarries, 813 pits or cuts and 380 diggings. Search operation type or host rock. One deposit per number. Status at inventory date. 111 unclear or ineligible and 10 outside the regional screen omitted.',
     SGU:'SGU · survey of mines and mining areas. A period can omit earlier working. Tonnes of ore and waste are cumulative. The positive ore filter excludes one zero and nine missing values.',
     BFC:'DREAL · quarries in operation on 2 February 2026. Permitted amounts only. One position withheld for a department mismatch.',
     BRE:'BRGM · active quarries in the 2017 Brittany inventory. 212 source entries represent 211 positions. Combined rows retain both source numbers.',
-    ES:'IGME · historical industrial rock and mineral workings. 2 originals restored, 47 UTM reconstructions, 12 further survey matches and 74 held. 286 lack province labels. Search English or Spanish terms. A combined commodity label leaves the mineral uncertain.',
+    ES:'IGME · historical industrial rock and mineral workings. 2 originals restored, 47 UTM reconstructions, 14 further survey matches and 72 held. 286 lack province labels. Search English or Spanish terms. A combined commodity label leaves the mineral uncertain.',
     QCQ:'SIGÉOM · Québec stone quarries. Original status codes CA, CF and CI retained. Some positions represent properties or samples.',
     QCN:'SIGÉOM · active and closed nonmetal mines. MINR fields describe the locality. Extraction of each mineral is unverified.',
     QCM:'SIGÉOM · 346 active or closed ore bodies at 318 deposits. Separate bodies can share a name or position. Element symbols do not establish native minerals.',
@@ -421,6 +444,7 @@ const mineLayer=(()=>{
  browse.onclick=async()=>{if(await ready()){note.hidden=!toggle.checked;directory()}}
  toggle.onchange=async()=>{if(!toggle.checked||await ready())filters()}
  $('record').addEventListener('click',e=>{
+  if(e.target.dataset.lead)spainView.open(data,e.target.dataset.lead,true)
   if(e.target.dataset.nspoint){
    const r=inspected.row
    const pt=data.regional[r[7]].nsPoints.find(p=>p[2]===Number(e.target.dataset.nspoint))
@@ -452,7 +476,7 @@ const mineLayer=(()=>{
    note.hidden=!toggle.checked
    return spainView.open(data,review[1]||'ES-0414004',true)
   }
-  const id=/^#mine\/((?:ES|QCQ|QCN|QCM|FGE|SA|SGU|BFC|BRE)-\d+|NS[MO]-[A-Z0-9-]+)$/.exec(location.hash)?.[1]
+  const id=/^#mine\/((?:ES|QCQ|QCN|QCM|FGE|SA|SGU|BFC|BRE|CVC)-\d+|CAN-2025-\d{3}|NS[MO]-[A-Z0-9-]+)$/.exec(location.hash)?.[1]
   if(id)jump(id,true)
  }
  window.addEventListener('hashchange',followMine)

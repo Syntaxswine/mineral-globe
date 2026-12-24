@@ -1,4 +1,6 @@
 site_id,report,page,station,easting,northing,zone,printed_sheet,municipality,material,state,accepted_ine,note
+ES-0101003,sid168052,191,139,726900,4759350,29,101,Cabrillanes,Caliza,EB,24029,BDMIN in zone 29N recovers 4559350 N. The printed northing is 200000 m higher. Stations 137 and 140 match the flanking codes exactly. Station 138 differs from its own BDMIN easting by 25 m.
+ES-0612006,sid168053,204,90,628700,4433900,30,612,Alcalá de la Vega,Calizas,Aband.,16008,BDMIN recovers 728700 E. The printed easting is 100000 m lower. Stations 85 to 89 and 91 match the six surrounding codes in both axes.
 ES-0370021,cylmap-1401-1500,64,1464,319241,4603476,30,370,Pedrosa del Rey,Caliza,Abandonada,47113,Both town names agree. Card province Valladolid fits the point. BDMIN says León. Sheet 371 differs from both labels.
 ES-0398028,cylmap-1601-1700,78,1678,305962,4590805,30,399,Villafranca de Duero,"Arena, Grava",Activa intermitente,47204,Card Municipio and BDMIN sheet fit. Población says Sieteiglesias de Travancos. BDMIN says Sieteiglesias de Tormes. Card sheet 399 differs.
 ES-0400133,cylmap-1701-1800,45,1745,366210,4591578,30,403,Aldea de San Miguel,Arena,Activa continua,47006,Card Municipio and BDMIN sheet fit. Card Población and BDMIN say Torreadrada. Card sheet 403 differs.

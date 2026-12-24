@@ -1,5 +1,18 @@
 """Frozen input names for the second review of Spanish positions and the Swedish and French additions."""
 INPUTS = {
+    "sid168052.pdf": "https://info.igme.es/SidPDF/168000/052/168052_0000001.pdf",
+    "sid168053.pdf": "https://info.igme.es/SidPDF/168000/053/168053_0000001.pdf",
+    "can900.json": "https://open.canada.ca/data/api/3/action/package_show?id=000183ed-8864-42f0-ae43-c4313a860720",
+    "can900.zip": "https://ftp.maps.canada.ca/pub/nrcan_rncan/Mining-industry_Industrie-miniere/900A_and_top_100/900A.gdb.zip",
+    "can2018.zip": "https://ftp.maps.canada.ca/pub/nrcan_rncan/Mining-industry_Industrie-miniere/900A_and_top_100/SHP/900A_68th_2018_shape.zip",
+    "can2019.zip": "https://ftp.maps.canada.ca/pub/nrcan_rncan/Mining-industry_Industrie-miniere/900A_and_top_100/SHP/900A_69th_2019_shape.zip",
+    "can2020.zip": "https://ftp.maps.canada.ca/pub/nrcan_rncan/Mining-industry_Industrie-miniere/900A_and_top_100/SHP/900A_70th_2020_shape.zip",
+    "can2021.zip": "https://ftp.maps.canada.ca/pub/nrcan_rncan/Mining-industry_Industrie-miniere/900A_and_top_100/SHP/900A_71st_2021_shape.zip",
+    "can2022.zip": "https://ftp.maps.canada.ca/pub/nrcan_rncan/Mining-industry_Industrie-miniere/900A_and_top_100/SHP/900A_72nd_2022_shape.zip",
+    "can2023.zip": "https://ftp.maps.canada.ca/pub/nrcan_rncan/Mining-industry_Industrie-miniere/900A_and_top_100/SHP/900A_73rd_2023_shape.zip",
+    "can2024.zip": "https://ftp.maps.canada.ca/pub/nrcan_rncan/Mining-industry_Industrie-miniere/900A_and_top_100/SHP/900A_74th_2024_shape.zip",
+    "can2025.zip": "https://ftp.maps.canada.ca/pub/nrcan_rncan/Mining-industry_Industrie-miniere/900A_and_top_100/SHP/900A_75th_2025_shape.zip",
+    "cvc-main.pdf": "https://info.igme.es/SidPDF/149000/36/149036_0000001.pdf",
     "cvc.pdf": "https://info.igme.es/SidPDF/149000/36/149036_0000002.pdf",
     "cylmap-0001-0100.pdf": "https://info.igme.es/cartografiadigital/datos/rocasindustriales/pdfs/CastillaLeon_InventarioExplotaciones/0001-0100.pdf",
     "cylmap-0101-0200.pdf": "https://info.igme.es/cartografiadigital/datos/rocasindustriales/pdfs/CastillaLeon_InventarioExplotaciones/0101-0200.pdf",

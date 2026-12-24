@@ -111,6 +111,13 @@
 !/Vugg-Spain-surveys.csv
 !/Vugg-Castilla-Leon.csv
 !/Vugg-Cantabrian.csv
+!/Vugg-Spain-leads.csv
+!/Vugg-CVC-workings.csv
+!/Vugg-Canada-900A.csv
+!/source/occurrences/canada.py
+!/source/occurrences/cantabrian.py
+!/source/occurrences/lead_notes.csv
+!/source/occurrences/check_leads.py
 !/Vugg-Nova-Scotia.csv
 !/Vugg-Nova-openings.csv
 !/source/occurrences/survey86.py

@@ -77,7 +77,7 @@ def review(results, pending, put, hits):
     assert controls=={'tested':16726,'raw':15979,'east':0}
     audit = []
     zone = utm.reconcile(results)
-    cards,receipts,cvc = survey86.reconcile(results,pending,zone,located,sheets)
+    cards,receipts,cvc = survey86.reconcile(results,pending,zone,located,sheets,put,on_sheet,norm,spellings)
     for code,(args,kw) in pending.items():
         row = results[code]
         a = json.loads(row[-1])
@@ -141,7 +141,7 @@ def review(results, pending, put, hits):
             original=mask(original),plus6=mask(east),minus6=mask(west),reverse_sign=mask(mirror),
             candidate_lon=round(x+6,8) if u else '',
             original_gap_deg=row[14],input=row[15],data_row=row[16],source_url=row[18]))
-    assert Counter(t['decision'] for t in audit)=={'restored':2,'reprojected':47,'UTM conflict':2,'sheet only':17,'conflict':55,'survey match':12}
+    assert Counter(t['decision'] for t in audit)=={'restored':2,'reprojected':47,'UTM conflict':2,'sheet only':17,'conflict':53,'survey match':14}
     survey86.export(audit,receipts,zone,cvc)
     with Path('../../Vugg-Spain-review.csv').open('w',encoding='utf-8-sig',newline='') as fp:
         writer = csv.DictWriter(fp,fieldnames=list(audit[0]),lineterminator='\n')

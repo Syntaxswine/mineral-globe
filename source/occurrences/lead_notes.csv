@@ -1,0 +1,16 @@
+site_id,station,main_page,verdict,assessment
+ES-0085024,1055,122,competing working,Station 1055 is intermittent. BDMIN lists continuous operation. Card 34 (Vivanco ES-0085038) also lists continuously worked limestone closer to the disputed point. Seek a concession number.
+ES-0085025,1040,67,competing working,Both list abandoned sand for natural aggregate. ES-0085015 already lists the same use and status in Valle de Mena. The survey does not give a BDMIN code. Seek pit outlines or the field card.
+ES-0085026,971,135,occupied pair,The printed pair belongs to ES-0085040 on card 37 (Tras Ocejas). The station includes marl as well as limestone. Check for duplicate inventory visits.
+ES-0085027,1016,135,material or use conflict,The substance is blank but the BDMIN use is fine ceramics. The survey says crushed limestone aggregate. ES-0085042 occupies this pair. Nearby clay on card 36 is a separate entry.
+ES-0085028,1016,135,occupied pair,Abandoned limestone for crushing fits. Card 35 explicitly identifies El Carel as ES-0085042 at these metres. Check whether this is a duplicate visit.
+ES-0085029,1043,201,status conflict,Station 1043 is a marl indication. BDMIN lists intermittent working for cement with no substance. No operation identity established.
+ES-0086016,1115,130,possible locality correction,Abandoned construction limestone and sheet 86 agree. Both positions fall in Ayala/Aiara. The 179 m separation and missing identifier leave the quarry identity unresolved. Seek the Basque quarry inventory or a field sketch.
+ES-0086017,1112,49,material or use conflict,The nearest station is clay in Ayala/Aiara. BDMIN specifies construction limestone. Check the Urduña boundary and early quarry files.
+ES-0087026,1053,144,locality conflict,The limestone station is in Zeanuri. The point is in Dima and BDMIN names Aramaio. Three different municipalities remain.
+ES-0111001,1214,144,possible locality correction,The station matches the BDMIN town and crushed limestone use but is across the boundary from the original point. Check a quarry footprint before moving the point.
+ES-0111002,1244,263,material or use conflict,The abandoned gypsum station cannot confirm continuous clay extraction for ceramics. Triassic age alone is inconclusive.
+ES-0134022,1838,67,material or use conflict,Station 1838 is gravel. The disputed working is limestone. Even ES-0134070 at the station metres says limestone. Coordinates alone cannot settle identity.
+ES-0169025,1966,63,material or use conflict,The active gravel station is on sheet 140. BDMIN lists sandstone on sheet 169. Check the La Rioja inventory.
+ES-0170048,2034,65,status conflict,The survey lists abandoned gravel in Bernedo. BDMIN lists continuous operation in Haro. The published point falls in Kripan. Seek a dated concession plan.
+ES-0279009,1232,91,locality conflict,The station is Cretaceous sandstone for crushing on sheet 112. The disputed record describes Jurassic construction stone on sheet 279. Seek the original Soria survey.

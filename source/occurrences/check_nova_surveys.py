@@ -14,8 +14,8 @@ BASE = Path(__file__).resolve().parent
 def verify_public(table,rows,data):
     checked = table('Vugg-Spain-surveys.csv')
     assert len(checked)==len({a['site_id'] for a in checked})==86
-    assert Counter(a['action'] for a in checked)=={'hold':74,'retain coordinates':5,'use station metres':7}
-    assert len(data['survey86'])==25
+    assert Counter(a['action'] for a in checked)=={'hold':72,'retain coordinates':5,'use station metres':9}
+    assert len(data['survey86'])==27
     for a in checked:
         key = a['site_id']
         assert (a['action']!='hold')==(key in rows)==bool(a['accepted_ine'])
@@ -134,4 +134,4 @@ def verify_sources(table,areas,sheets):
             assert ' '.join(line.split()) in ' '.join(pages[int(a['page'])-1].split())
         del datum
     assert not source
-    print('Checked both Nova Scotia feature selections, card IDs, all seven card pairs and 25 survey transformations.')
+    print('Checked both Nova Scotia feature selections, card IDs, all seven card pairs and 27 survey transformations.')

@@ -6,6 +6,7 @@ from collections import Counter, defaultdict
 from pathlib import Path
 
 from inventory_inputs import INPUTS
+import check_leads
 import check_nova_surveys
 import check_stations
 
@@ -17,12 +18,13 @@ def table(filename):
         return list(csv.DictReader(fp))
 
 def verify_public(data,rows,manifest):
-    for name in ('Vugg-France.csv','Vugg-Sweden.csv','Vugg-Sweden-sources.csv','Vugg-Spain-review.csv','Vugg-Spain-surveys.csv','Vugg-Castilla-Leon.csv','Vugg-Cantabrian.csv','Vugg-Nova-Scotia.csv','Vugg-Nova-openings.csv','Vugg-Spain-UTM.csv','Vugg-South-Australia.csv'):
+    for name in ('Vugg-France.csv','Vugg-Sweden.csv','Vugg-Sweden-sources.csv','Vugg-Spain-review.csv','Vugg-Spain-surveys.csv','Vugg-Castilla-Leon.csv','Vugg-Cantabrian.csv','Vugg-Spain-leads.csv','Vugg-CVC-workings.csv','Vugg-Canada-900A.csv','Vugg-Nova-Scotia.csv','Vugg-Nova-openings.csv','Vugg-Spain-UTM.csv','Vugg-South-Australia.csv'):
         assert hashlib.sha256((ROOT/name).read_bytes()).hexdigest()==manifest['audits'][name]
     reg = data['regional']
     review = table('Vugg-Spain-review.csv')
     assert len(review)==len(data['spain'])==len({r['site_id'] for r in review})==135
-    assert Counter(r['decision'] for r in review)=={'restored':2,'reprojected':47,'UTM conflict':2,'sheet only':17,'conflict':55,'survey match':12}
+    assert Counter(r['decision'] for r in review)=={'restored':2,'reprojected':47,'UTM conflict':2,'sheet only':17,'conflict':53,'survey match':14}
+    check_leads.verify_public(table,rows,data)
     check_nova_surveys.verify_public(table,rows,data)
     check_stations.verify_public(table,rows,data)
     for a,b in zip(review,data['spain']):
@@ -114,6 +116,7 @@ def verify_sources():
             town = str(int(p.within(areas[a['town_code']]))) if a['town_code'] else '?'
             grid = any(p.within(s) for s in sheets[int(a['sheet'])])
             assert a[op]==str(int(pv))+town+str(int(grid))
+    check_leads.verify_sources(table,areas,sheets)
     check_nova_surveys.verify_sources(table,areas,sheets)
     check_stations.verify_sources(table,areas,sheets)
     db = sqlite3.connect(':memory:')

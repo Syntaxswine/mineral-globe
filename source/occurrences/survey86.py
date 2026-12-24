@@ -8,6 +8,7 @@ import subprocess
 from tempfile import TemporaryDirectory
 import zipfile
 import pyproj
+import cantabrian
 import shapely as sh
 from inventory_inputs import INPUTS
 
@@ -32,7 +33,7 @@ def index_cards(results):
     save('Vugg-Castilla-Leon.csv',list(cards.values()))
     return cards
 
-def cantabrian(results,pending,tr):
+def index_annex(results,pending,tr):
     """Annex 1, in map order. Match rounded metres only. No proximity joins."""
     pages = subprocess.check_output(['pdftotext','-layout','-enc','UTF-8','cvc.pdf','-']).decode().split('\f')
     inverse = {}
@@ -71,11 +72,11 @@ def cantabrian(results,pending,tr):
     assert links['ES-0110060'][0][:2]==['1266',30]
     return dict(links=links,leads=leads)
 
-def reconcile(results,pending,zone,located,sheets):
+def reconcile(results,pending,zone,located,sheets,put,on_sheet,norm,spellings):
     cards = index_cards(results)
     with open('survey_stations.csv',encoding='utf8',newline='') as fp:
         stations = list(csv.DictReader(fp))
-    assert len(stations)==len({s['site_id'] for s in stations})==25
+    assert len(stations)==len({s['site_id'] for s in stations})==27
     receipts = {}
     with TemporaryDirectory(dir='.') as tmp, zipfile.ZipFile('penr2009.zip') as arc:
         grid = Path(tmp,'PENR2009.gsb')
@@ -84,7 +85,7 @@ def reconcile(results,pending,zone,located,sheets):
             f'+proj=pipeline +step +inv +proj=utm +zone={z} +ellps=intl '
             f'+step +proj=hgridshift +grids=./{grid.absolute().relative_to(Path.cwd()).as_posix()} +step +proj=unitconvert +xy_in=rad +xy_out=deg')
             for z in (29,30,31)}
-        cvc = cantabrian(results,pending,tr[30])
+        cvc = index_annex(results,pending,tr[30])
         for s in stations:
             code = s['site_id']
             card = cards.get(code)
@@ -94,7 +95,7 @@ def reconcile(results,pending,zone,located,sheets):
             assert code in pending and code not in zone
             x,y = results[code][6:8]
             e,n,z = (int(s[k]) for k in ('easting','northing','zone'))
-            inverse_zone = z if code in ('ES-0521013','ES-0071021','ES-0358008') else 30
+            inverse_zone = z if code in ('ES-0101003','ES-0521013','ES-0071021','ES-0358008') else 30
             raw = tr[inverse_zone].transform(x,y,direction='INVERSE',errcheck=True)
             a,b = map(round,raw)
             if card:assert (a,b)==(e,n) and z==30
@@ -118,6 +119,7 @@ def reconcile(results,pending,zone,located,sheets):
                 report_url=INPUTS[path]+'#page='+s['page'],inverse_zone=inverse_zone,
                 recovered_e=a,recovered_n=b,delta_e=e-a,delta_n=n-b,station_lon=round(lon,8),
                 station_lat=round(lat,8),station_at=at,station_sheets=' | '.join(map(str,maps)),action=action)
+        cantabrian.register(cvc,results,pending,put,located,on_sheet,tr[30],save,norm,spellings)
         del tr
     assert len(cards.keys() & pending.keys())==7
     return cards,receipts,cvc
@@ -138,7 +140,7 @@ def export(audit,receipts,zone,cvc):
         if key in cvc['leads']:
             record.update(cvc['leads'][key])
             if key not in receipts and not u:
-                record['note']='Nearby CVC station only. No exact pair or direct identifier. Check a field card before assigning the locality.'
+                record['note']=cvc['reviews'][key]['assessment']
         record.update({k:r[k] for k in ('decision','town','province','substance','longitude','latitude','raw_at','input','data_row','source_url')})
         rows[key] = record
     assert len(rows)==86 and receipts.keys()<=rows.keys()

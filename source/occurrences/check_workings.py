@@ -13,7 +13,7 @@ from pathlib import Path
 
 BASE = Path(__file__).resolve().parent
 ROOT = BASE.parent.parent
-COUNTS = {'ES':16787,'QCQ':1169,'QCN':431,'QCM':346,'FGE':349}
+COUNTS = {'ES':16789,'QCQ':1169,'QCN':431,'QCM':346,'FGE':349}
 QC = {'QCQ':'sigeom-stone.csv','QCN':'sigeom-nonmetal.csv','QCM':'sigeom-metal.csv'}
 
 def table(name):
@@ -34,9 +34,9 @@ def verify_public():
     data = json.loads(gzip.decompress(blob))
     del html,blob
     rows = {r[7]:r for r in data['rows']}
-    assert len(rows)==len(data['rows'])==manifest['mine_records']==261012
-    assert len(rows)+len(data['extra'])==manifest['positions']==261543
-    assert sum(r[3] not in ('United States','') for r in rows.values())==manifest['non_US']==112177
+    assert len(rows)==len(data['rows'])==manifest['mine_records']==262624
+    assert len(rows)+len(data['extra'])==manifest['positions']==263155
+    assert sum(r[3] not in ('United States','') for r in rows.values())==manifest['non_US']==113789
     assert 'LAC-288' not in rows and 'QCN-6504' in rows
     check_surveys.verify_public(data,rows,manifest)
     regional = data['regional']
@@ -46,7 +46,7 @@ def verify_public():
     assert Counter(r['source'] for r in mapped)==COUNTS
     corrected = {a["site_id"]:a for a in table("Vugg-Spain-UTM.csv") if a["pair_match"]=="yes"}
     matched = {k:s for k,s in data['survey86'].items() if s['accepted_ine']}
-    assert len(held)==74 and all(r['source']=='ES' for r in held)
+    assert len(held)==72 and all(r['source']=='ES' for r in held)
     assert {r['site_id'] for r in mapped}=={k for k,v in regional.items() if v['source'] in COUNTS}
     assert len({r['site_id'] for r in mapped+held})==len(mapped)+len(held)
     deposits = set()
@@ -98,7 +98,7 @@ def verify_public():
             assert v['body']==fields['NUMR_GITE']
             assert v.get('mineralCodes','')==', '.join(fields[k] for k in fields if k.startswith('MINR'))
     assert len(deposits)==318
-    print('Public HTML and both tables agree. 19,082 mapped, 74 held, 318 metallic parent deposits.')
+    print('Public HTML and both tables agree. 19,084 mapped, 72 held, 318 metallic parent deposits.')
     return mapped+held
 
 def verify_sources(audit):
