@@ -74,14 +74,14 @@ FK,Falkland Islands (Malvinas),,0,0,,No rows,country-list,0,0,0,0,0
 FO,Faroe Islands,,0,0,,No rows,country-list,0,0,0,0,0
 FJ,Fiji,Fiji,4,0,ASI 2 · PAC 1 · MRDS 1,Multiple inventories,country-list,4,5,7,1,4
 FI,Finland,Finland,87,0,MRDS 61 · EUR 21 · WU 4 · PH 1,Multiple inventories,country-list,86,26,44,0,26
-FR,France,France,8508,6722,IGN 5334 · ICPE 2078 · FGE 349 · BFC 274 · MRDS 242 · BRE 211 · EUR 16 · PH 4,Multiple inventories,country-list,8359,108,111,0,108
+FR,France,France,8508,6722,IGN 5334 · ICPE 2078 · FGE 349 · BFC 274 · MRDS 242 · BRE 211 · EUR 16 · PH 4,Multiple inventories,country-list,8360,108,111,0,108
 GF,French Guiana,French Guiana,91,88,IGN 91,Single inventory,country-list,171,6,6,0,6
 PF,French Polynesia,French Polynesia,1,0,PH 1,Single inventory,country-list,1,0,0,0,0
 TF,French Southern Territories,,0,0,,No rows,country-list,0,0,0,0,0
 GA,Gabon,Gabon,9,0,MRDS 6 · AFR 3,Multiple inventories,country-list,9,4,4,0,4
 GM,Gambia,,0,0,,No rows,country-list,0,0,0,0,0
 GE,Georgia,Georgia,26,0,NEU 17 · MRDS 9,Multiple inventories,country-list,26,10,12,0,10
-DE,Germany,Germany,129,0,EUR 65 · MRDS 64,Multiple inventories,country-list,142,76,83,0,76
+DE,Germany,Germany,129,0,EUR 65 · MRDS 64,Multiple inventories,country-list,150,76,83,0,76
 GH,Ghana,Ghana,42,0,AFR 18 · MRDS 16 · WU 8,Multiple inventories,country-list,42,24,24,0,24
 GI,Gibraltar,Gibraltar,2,2,GAZ 2,Single inventory,country-list,1,0,0,0,0
 GR,Greece,Greece,81,0,EUR 42 · MRDS 39,Multiple inventories,country-list,76,32,37,0,32
@@ -108,7 +108,7 @@ IQ,Iraq,Iraq,22,0,MRDS 19 · MEA 2 · PH 1,Multiple inventories,country-list,22,
 IE,Ireland,Ireland,230,42,IEQ 211 · MRDS 12 · WU 3 · EUR 3 · PH 1,Multiple inventories,country-list,226,5,8,0,5
 IM,Isle of Man,Isle of Man,28,2,ISL 28,Single inventory,country-list,23,0,0,0,0
 IL,Israel,Israel,16,2,MRDS 11 · PH 4 · MEA 1,Multiple inventories,country-list,10,21,21,0,21
-IT,Italy,Italy,106,0,MRDS 68 · EUR 38,Multiple inventories,country-list,105,27,36,0,27
+IT,Italy,Italy,106,0,MRDS 68 · EUR 38,Multiple inventories,country-list,111,27,36,0,27
 JM,Jamaica,Jamaica,183,0,MRDS 177 · WU 3 · LAC 3,Multiple inventories,country-list,179,7,7,0,7
 JP,Japan,Japan,419,0,MRDS 230 · NEA 159 · ASI 29 · PH 1,Multiple inventories,country-list,412,45,46,0,45
 JE,Jersey,Jersey,3,0,ISL 3,Single inventory,country-list,3,0,0,0,0
@@ -213,7 +213,7 @@ SD,Sudan,Sudan,25,0,AFR 17 · MRDS 8,Multiple inventories,country-list,25,24,24,
 SR,Suriname,Suriname,35,0,MRDS 30 · LAC 3 · WU 2,Multiple inventories,country-list,33,7,9,0,7
 SJ,Svalbard and Jan Mayen,,0,0,,No rows,country-list,1,0,0,0,0
 SE,Sweden,Sweden,830,0,SGU 707 · MRDS 77 · EUR 41 · WU 5,Multiple inventories,country-list,815,25,44,0,25
-CH,Switzerland,Switzerland,1,0,EUR 1,Single inventory,country-list,3,27,29,0,27
+CH,Switzerland,Switzerland,1610,0,CHQ 1609 · EUR 1,Multiple inventories,country-list,1597,27,29,0,27
 SY,Syrian Arab Republic,Syria,10,0,MRDS 6 · MEA 2 · PH 2,Multiple inventories,country-list,10,17,17,0,17
 TW,"Taiwan, Province of China",Taiwan,16,0,MRDS 15 · ASI 1,Multiple inventories,country-list,16,8,8,0,8
 TJ,Tajikistan,Tajikistan,44,0,NEU 33 · MRDS 10 · WU 1,Multiple inventories,country-list,45,59,74,0,59

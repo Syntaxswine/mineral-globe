@@ -152,4 +152,4 @@ def verify(data,rows,table):
             d=ions[int(a['locator'].split()[-1])-1]
             assert a['reported_text']==d[a['analyte']] and a['sample']==d['sample'] and not a['numeric_value']
         assert not any(r['source']=='Kohler07' for r in table('Vugg-broth-checks.csv'))
-    print('Reconciled 6,380 facility IDs, 2,069 position exceptions, 4,464 Latvian features, Greenland survey references and 17 grouped fluid rows.')
+    print('Reconciled 6,380 facility IDs, 2,084 position exceptions, 4,464 Latvian features, Greenland survey references and 17 grouped fluid rows.')

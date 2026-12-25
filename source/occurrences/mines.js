@@ -5,7 +5,7 @@ const mineLayer=(()=>{
  const DOI='https://doi.org/10.5281/zenodo.7369478'
  const norm=t=>String(t).normalize('NFD').replace(/\p{M}/gu,'').toLowerCase()
  const empty=()=>({query:'',commodity:'',region:'',kind:'',same:'',source:''})
- const inventories={'':'All mine sources',AFG:'Afghanistan · historical production',PAC:'Pacific · quarries and Tuvatu',NSW:'Australia · NSW geological survey',TW:'Satellite · mining land only',SB:'Solomon Islands · Gold Ridge',IGN:'France and overseas · IGN BD TOPO®',NEA:'Northeast Asia · USGS & partner surveys',GAZ:'GeoNames · named features only',ISL:'Islands · Man, Channel Islands & Guadeloupe',PH:'World · USGS phosphate review',CAF:'Central African Republic · IPIS',COD:'DR Congo · IPIS',ICPE:'France · 2019 quarry register',YTQ:'Mayotte · 2024 quarry map',LV:'Latvia · yearbook areas',GL:'Greenland · survey references',KUK:'Russia · Kukulbey tungsten mines',PTQ:'Portugal · DGEG quarry licences',CVC:'Spain · Basque-Cantabrian survey',CAN:'Canada · NRCan 900A',NSM:'Nova Scotia · producers',NSO:'Nova Scotia · abandoned openings',SA:'South Australia · SARIG',SGU:'Sweden · SGU ore history',BFC:'France · Bourgogne-Franche-Comté',BRE:'France · Brittany',ES:'Spain · IGME BDMIN',QCQ:'Québec · SIGÉOM quarries',QCN:'Québec · SIGÉOM nonmetal mines',QCM:'Québec · SIGÉOM metallic ore bodies',FGE:'France · Grand Est quarries',PL:'Poland · Machów study',GA:'Australia · Geoscience Australia',AFR:'Africa · USGS',ASI:'Asia & Pacific · USGS',EUR:'Europe · USGS',NEU:'Northern & Central Eurasia · USGS',LAC:'Latin America & Canada · USGS',MEA:'Middle East · USGS',BC:'BC MINFILE',IEQ:'Ireland · GSI quarries',VIC:'Victoria · MINSITE',TAS:'Tasmania MRT',WLS:'Wales · NRW',ON:'Ontario OMI',PE:'Peru INGEMMET',QLD:'Queensland MINOCC',WA:'WA MINEDEX',NODD:'Nordic surveys',MRDS:'USGS MRDS',WU:'Jasansky et al.'}
+ const inventories={'':'All mine sources',CHQ:'Switzerland · swisstopo',AFG:'Afghanistan · historical production',PAC:'Pacific · quarries and Tuvatu',NSW:'Australia · NSW geological survey',TW:'Satellite · mining land only',SB:'Solomon Islands · Gold Ridge',IGN:'France and overseas · IGN BD TOPO®',NEA:'Northeast Asia · USGS & partner surveys',GAZ:'GeoNames · named features only',ISL:'Islands · Man, Channel Islands & Guadeloupe',PH:'World · USGS phosphate review',CAF:'Central African Republic · IPIS',COD:'DR Congo · IPIS',ICPE:'France · 2019 quarry register',YTQ:'Mayotte · 2024 quarry map',LV:'Latvia · yearbook areas',GL:'Greenland · survey references',KUK:'Russia · Kukulbey tungsten mines',PTQ:'Portugal · DGEG quarry licences',CVC:'Spain · Basque-Cantabrian survey',CAN:'Canada · NRCan 900A',NSM:'Nova Scotia · producers',NSO:'Nova Scotia · abandoned openings',SA:'South Australia · SARIG',SGU:'Sweden · SGU ore history',BFC:'France · Bourgogne-Franche-Comté',BRE:'France · Brittany',ES:'Spain · IGME BDMIN',QCQ:'Québec · SIGÉOM quarries',QCN:'Québec · SIGÉOM nonmetal mines',QCM:'Québec · SIGÉOM metallic ore bodies',FGE:'France · Grand Est quarries',PL:'Poland · Machów study',GA:'Australia · Geoscience Australia',AFR:'Africa · USGS',ASI:'Asia & Pacific · USGS',EUR:'Europe · USGS',NEU:'Northern & Central Eurasia · USGS',LAC:'Latin America & Canada · USGS',MEA:'Middle East · USGS',BC:'BC MINFILE',IEQ:'Ireland · GSI quarries',VIC:'Victoria · MINSITE',TAS:'Tasmania MRT',WLS:'Wales · NRW',ON:'Ontario OMI',PE:'Peru INGEMMET',QLD:'Queensland MINOCC',WA:'WA MINEDEX',NODD:'Nordic surveys',MRDS:'USGS MRDS',WU:'Jasansky et al.'}
  const tw=r=>r[7].startsWith('TW-')
  const source=r=>tw(r)?'TW':data.regional[r[7]]?.source||(data.details[r[7]]?'WU':'MRDS')
  if(publicAtlas)for(const k of ['BC','ON','NODD'])delete inventories[k]
@@ -60,7 +60,7 @@ const mineLayer=(()=>{
   words=rows.map(r=>{
    if(tw(r))return norm([r[7],r[2],r[3],data.pointCode(r),...data.tw.byKey.get(r[7])[5].map(t=>t[0])].join(' '))
    const v=data.regional[r[7]]
-   return norm([r[2],r[3],r[9],r[7],r[4],r[5],r[6],r[10],r[11],data.details[r[7]]?.aliases,v?.aliases,v?.af?.minerals,v?.af&&v.references,v?.nsw&&[v.nsw.map,v.nsw.alt,v.nsw.occurrence,v.nsw.notes.join(' '),v.nsw.products.map(a=>a[1]).join(' '),v.nswMethod,r[8]].join(' '),v?.nsMinerals,v?.ign?.cleabs,v?.ign?.insee,v?.ign?.nature,v?.ign?.detail,v?.ign?.source_ids,v?.nea?.map_key,v?.nea?.model,v?.gaz?.comparison_island,v?.island?.map(t=>t.grid_or_pixel),v?.phosphate?.minerals,v?.phosphate?.deposit_type,v?.phosphate?.mrds,v?.phosphate?.masmils,data.survey86[r[7]]?.note,v?.products,v?.bss,v?.saGrid&&[r[8],v.saOre,v.saHost,v.saDistrict,v.saMajor,v.locator].join(' '),v?.district,v?.oreForm,v?.hostAge,v?.mineralAge,v?.project,v?.target,v?.deposit,v?.raw,v?.locality,v?.sourceRow?[v.uses,v.geode,v.unit,v.ageLow,v.ageHigh,v.locator,v.body,v.references,v.material,v.position,r[8],stateLabel(v,r[6])].join(' '):'',v?.facility&&v.dated,v?.facility?.map(t=>t[3]).join(' '),v?.fields?.map(t=>t[1]).join(' ')].join(' '))
+   return norm([r[2],r[3],r[9],r[7],r[4],r[5],r[6],r[10],r[11],data.details[r[7]]?.aliases,v?.aliases,v?.swiss&&[v.swiss.minerals,v.swiss.theme,v.swiss.ob,v.swiss.ed,v.swiss.bfs],v?.af?.minerals,v?.af&&v.references,v?.nsw&&[v.nsw.map,v.nsw.alt,v.nsw.occurrence,v.nsw.notes.join(' '),v.nsw.products.map(a=>a[1]).join(' '),v.nswMethod,r[8]].join(' '),v?.nsMinerals,v?.ign?.cleabs,v?.ign?.insee,v?.ign?.nature,v?.ign?.detail,v?.ign?.source_ids,v?.nea?.map_key,v?.nea?.model,v?.gaz?.comparison_island,v?.island?.map(t=>t.grid_or_pixel),v?.phosphate?.minerals,v?.phosphate?.deposit_type,v?.phosphate?.mrds,v?.phosphate?.masmils,data.survey86[r[7]]?.note,v?.products,v?.bss,v?.saGrid&&[r[8],v.saOre,v.saHost,v.saDistrict,v.saMajor,v.locator].join(' '),v?.district,v?.oreForm,v?.hostAge,v?.mineralAge,v?.project,v?.target,v?.deposit,v?.raw,v?.locality,v?.sourceRow?[v.uses,v.geode,v.unit,v.ageLow,v.ageHigh,v.locator,v.body,v.references,v.material,v.position,r[8],stateLabel(v,r[6])].join(' '):'',v?.facility&&v.dated,v?.facility?.map(t=>t[3]).join(' '),v?.fields?.map(t=>t[1]).join(' ')].join(' '))
   })
   owner=new Int32Array(rows.length+extra.length)
   vectors=new Float32Array(owner.length*3)
@@ -92,7 +92,7 @@ const mineLayer=(()=>{
  function select(o){
   sameRecords()
   const exact=o.query.trim().toUpperCase()
-  const exactWorking=o.source==='TW'?data.tw.byKey.has(exact):Object.hasOwn(data.regional,exact)&&(data.regional[exact].sourceRow||['AFG','SA','SGU','BFC','BRE','CVC','IGN'].includes(data.regional[exact].source))
+  const exactWorking=o.source==='TW'?data.tw.byKey.has(exact):Object.hasOwn(data.regional,exact)&&(data.regional[exact].sourceRow||['CHQ','AFG','SA','SGU','BFC','BRE','CVC','IGN'].includes(data.regional[exact].source))
   const q=norm(o.query.trim()).split(/\s+/).filter(Boolean)
   const list=[]
   for(let i=0;i<data.rows.length;i++){
@@ -229,6 +229,43 @@ const mineLayer=(()=>{
   $('pacList').onclick=e=>{if(e.target.dataset.pacsite)jump(e.target.dataset.pacsite)}
   $('pacQuery').oninput=$('pacArea').onchange=$('pacFilter').onchange=render
   render()
+ }
+ function swissCard(v,id){
+  const t=v.swiss,a=data.alpine
+  const sibling=(title,ids)=>!ids?'':'<small>'+esc(title)+'</small>'+ids.split(' ').map(k=>
+   '<button class="mineAction" data-swiss="'+esc(k)+'">'+esc(data.regional[k].name+' · '+data.regional[k].swiss.theme)+' ↗</button>').join('')
+  return '<h4>Switzerland · '+esc(t.theme)+'</h4>'+
+   (id==='CHQ-80149'?'<p>Specimen extraction since 1958 as reported in 2018. The metal group is a geological classification. The study rules out commercial metal extraction.</p>'+
+    '<button class="mineAction" id="chFluids">Quartz · the altered inclusion ↗</button>'+
+    link(a.quarry,'Raber & Roth · §1')+' · '+link(a.geotope,'Geotope 096 · p. 1'):'')+
+   '<small class="gold">Source snapshot · '+esc(t.item_date)+'. Status can be historical. Materials and associated species do not establish sale or recovery.</small>'+
+   attr('Municipality · January 2026',v.area+' · BFS '+t.bfs+' · canton '+t.canton)+
+   attr('Object / extraction ID',(t.ob||'—')+' / '+(t.ed||'—'))+
+   attr('Published status and method',[t.status,t.method].filter(Boolean).join(' · '))+
+   attr('LV95 · metres east / north',t.east+' / '+t.north)+attr('Extraction perimeter · ID then geometry',t.perimeter)+
+   (t.perimeter?link(chDocs+'Vugg-Swiss-perimeters.csv','Perimeter audit'):'')+
+   (t.related||t.coincident?'<p>Related records can represent multiple faces or materials. No identity inferred.</p>':'')+
+   sibling('Same object number',t.related)+sibling('Same metre cell',t.coincident)+
+   (t.minerals?'<details><summary>Minerals reported here</summary><p>'+esc(t.minerals)+'</p></details>':'')+
+   (t.object_url?link(t.object_url,'Published object link')+' · ':'')+link(chDocs+'Vugg-Swiss.csv','All 2,562 features')+
+   '<small>'+esc(a.credit)+'</small>'
+ }
+ const chDocs='https://github.com/Syntaxswine/mineral-globe/blob/main/'
+ function alpineStudy(){
+  const a=data.alpine
+  display('Lengenbach · a cavity used twice','<div class="mineDirectory atlasAudit"><div class="mineActions">'+
+   '<button id="chBack" class="inlineButton">← Specimen quarry</button>'+link(chDocs+'Vugg-Lengenbach.csv','All observations')+'</div>'+
+   '<h3>When does an inclusion date the fluid?</h3>'+
+   '<p>Stalder studied about 100 measurements across three quartz crystals at Lengenbach. The quarry marker gives locality context. No face, pocket or individual analysis ID is known.</p>'+
+   '<div class="worldTotals"><div><strong>Type 1</strong><small>5–22 wt% NaCl equivalent</small></div><div><strong>Type 2</strong><small>Halite cube · no salinity assigned</small></div><div><strong>Type 3</strong><small>160–240 °C homogenization</small></div></div>'+
+   '<p id="chRelation">In figure 4d the shape and position point to type 1, but the contents resemble type 3. The author infers that later fluid modified this cavity. Types 1 and 2 grade into each other. The numbering alone gives no three-step growth sequence.</p>'+
+   '<small class="gold">Population ranges cannot reconstruct a complete broth or be paired into individual inclusions. The type 3 salinity sentence omits the percent basis.</small>'+
+   '<div id="chRows">'+a.readings.map(r=>'<article><strong>'+esc(r.field+' · '+r.population)+'</strong>'+
+    (r.unit?'<p>'+esc((r.low!==''?r.low+'–':r.high!==''?'up to ':'')+r.high+' '+r.unit)+'</p>':'')+
+    '<p>'+esc(r.observation)+'</p><small class="gold">'+esc(r.limit)+'</small><small>'+esc(r.method)+'</small>'+
+    link(r.source,'Stalder 1976 · p. '+r.page+' · '+r.locator)+'</article>').join('')+'</div>'+
+    link(a.readings[0].doi,'Original article · Persée')+'</div>')
+  $('chBack').onclick=()=>jump('CHQ-80149')
  }
  function afOpen(id){
   afghanView.card(data,id,directory,g=>{
@@ -625,6 +662,7 @@ const mineLayer=(()=>{
       (m.support?link(m.support,'SCHWENK 2024 · page 67'):'')+
       '<button class="mineAction" data-facility-id="'+m.facility+'">Yearbook · '+esc(m.facility)+' ↗</button>'
    }
+   if(v.swiss)html+=swissCard(v,id)
    if(v.af){
     const a=v.af
     html+='<h4>Afghanistan · historical evidence</h4><p>'+esc(a.note||'Source status describes a historical report. No current activity inferred.')+'</p>'+
@@ -798,10 +836,10 @@ const mineLayer=(()=>{
    html+=attr('Position accuracy · source field',v.accuracy)+attr('Report references',v.references)
    if(v.mined!=null)html+=attr('Cumulative MINED_MT',v.mined+' Mt · total mined material')
    if(match)html+='<p class="mineRegional">'+esc(label(key)+' · '+match[0]+' field · '+match[1])+'</p>'
-   html+=attr(v.source==='GA'?'Map legend group':'Source commodity list',v.raw)+attr('Project',v.project)+attr('Target group',v.target)+attr('Source extract',v.extract)+attr('Operation',method)+attr('Mining period',v.source==='SGU'?'':v.years)+attr('Deposit',v.deposit)+attr('Host rocks',v.rocks)
+   html+=attr(v.swiss?'Source group or lithology':v.source==='GA'?'Map legend group':'Source commodity list',v.raw)+attr('Project',v.project)+attr('Target group',v.target)+attr('Source extract',v.extract)+attr('Operation',method)+attr('Mining period',v.source==='SGU'?'':v.years)+attr('Deposit',v.deposit)+attr('Host rocks',v.rocks)
    for(const field of new Set(v.fields?.map(t=>t[0])||[]))html+=attr(field+' minerals',v.fields.filter(t=>t[0]===field).map(t=>t[1]).join(', '))
-   html+=attr(v.source==='SGU'?'Included workings':'Other names',v.aliases)+'<small>'+esc(v.locator)+'</small>'+link(v.url,v.source==='BRE'||v.sourceRow&&!v.url.includes('/query?')&&!v.url.includes('I1103_index')?'Source inventory':'Original record')
-   if(v.sourceRow||['AFG','NSW','PAC','SB','CVC','NSO','SA','SGU','BFC','BRE','ICPE','YTQ','ISL','NEA','GAZ','IGN','CAF','COD'].includes(v.source))html+='<br>'+link('https://syntaxswine.github.io/mineral-globe/#mine/'+id,'Link to this point')
+   html+=attr(v.source==='SGU'?'Included workings':'Other names',v.aliases)+'<small>'+esc(v.locator)+'</small>'+link(v.url,v.swiss?'Survey download':v.source==='BRE'||v.sourceRow&&!v.url.includes('/query?')&&!v.url.includes('I1103_index')?'Source inventory':'Original record')
+   if(v.sourceRow||['CHQ','AFG','NSW','PAC','SB','CVC','NSO','SA','SGU','BFC','BRE','ICPE','YTQ','ISL','NEA','GAZ','IGN','CAF','COD'].includes(v.source))html+='<br>'+link('https://syntaxswine.github.io/mineral-globe/#mine/'+id,'Link to this point')
   }else if(d){
    const years=d.history.map(v=>v[0])
    html+='<em>'+esc(second||primary)+'</em><small>Facility products · '+esc(d.kind)+'</small>'+
@@ -918,6 +956,7 @@ const mineLayer=(()=>{
     KUK:'Three historical tungsten workings. Markers are centres of study areas. No pit positions or current operating status.',
     PTQ:'Portugal · 851 DGEG cadastral numbers under Pedreira, covering 878 features. Licence areas only. Three source features lack material labels. No production inferred.',
     CAN:'Natural Resources Canada · Map 900A, 2025. Seven processing-only entries omitted. Open a record to compare earlier listings from 2018 onward. No production quantities inferred.',
+    CHQ:'Bundesamt für Landestopografie swisstopo · 11 surveys. 1,609 features across 753 municipalities. Status at source. Repeated IDs and overlapping sites retained.',
     AFG:'Orris & Bliss · 2002. 91 records with working evidence. Associated minerals are not necessarily products. Regional use only, at 1:1,000,000 or smaller scale. Historical names and statuses retained.',
     NSW:'Geological Survey of NSW · CC BY 4.0 · 9,177 survey records include 143 linked occurrence references. Status at entry. Search “distinct positions”, “tied commodity ranks” or “occurrence reference only”.',
     PAC:'Six approximate quarry records from report figures, including two positions for Q3, and one Fiji property reference. See the Pacific register for unplaced accounts.',
@@ -980,6 +1019,8 @@ const mineLayer=(()=>{
  $('record').addEventListener('click',e=>{
   if(e.target.dataset.footkey)return jump(e.target.dataset.footkey,false,+e.target.dataset.footpos)
   if(e.target.dataset.phPeer)return jump(e.target.dataset.phPeer)
+  if(e.target.id==='chFluids')return alpineStudy()
+  if(e.target.dataset.swiss)return jump(e.target.dataset.swiss)
   if(e.target.id==='afGo')return afOpen()
   if(e.target.id==='afPockets')return afghanView.fluids(data,()=>afOpen(),jump)
   if(e.target.id==='bhOpen')return brokenHill()
@@ -1043,6 +1084,7 @@ const mineLayer=(()=>{
    const k=af[1]?data.afghan.grid[Number(af[1])-1]?.[1]:undefined
    if(!af[1]||k)return afOpen(k)
   }
+  if(location.hash==='#lengenbach'&&await ready())return alpineStudy()
   if(location.hash==='#nilaw'&&await ready())return afghanView.fluids(data,()=>afOpen(),jump)
   const land=/^#footprints(?:\/([A-Z]{2}))?$/.exec(location.hash)
   if(land&&await ready())return returnToMines('tw:'+(data.tw.stats.has(land[1])?land[1]:''))
@@ -1061,7 +1103,7 @@ const mineLayer=(()=>{
    note.hidden=!toggle.checked
    return spainView.open(data,review[1]||'ES-0414004',true)
   }
-  const id=/^#mine\/((?:ES|QCQ|QCN|QCM|FGE|SA|SGU|BFC|BRE|CVC|PTQ|KUK|GL|LV|CAF|COD|ICPE|YTQ|PH|ISL|NEA|GAZ|IGN|TW|SB|PAC|NSW|AFG)-\d+|CAN-2025-\d{3}|NS[MO]-[A-Z0-9-]+)$/.exec(location.hash)?.[1]
+  const id=/^#mine\/((?:ES|QCQ|QCN|QCM|FGE|SA|SGU|BFC|BRE|CVC|PTQ|KUK|GL|LV|CAF|COD|ICPE|YTQ|PH|ISL|NEA|GAZ|IGN|TW|SB|PAC|NSW|AFG|CHQ)-\d+|CAN-2025-\d{3}|NS[MO]-[A-Z0-9-]+)$/.exec(location.hash)?.[1]
   if(id)jump(id,true)
  }
  window.addEventListener('hashchange',followMine)

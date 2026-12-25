@@ -6,6 +6,12 @@ Spin the globe by dragging. Zoom with the wheel or two fingers. Gold dots show o
 
 [Rock Bot’s roadmap](ROADMAP.md) describes a future atlas of geological arguments, with a hypothesis workbench and linked geological, evidence and model timelines.
 
+## Switzerland · from quarry to inclusion
+
+Open [Lengenbach](https://syntaxswine.github.io/mineral-globe/#mine/CHQ-80149) and choose **Quartz · the altered inclusion**. An older cavity appears to contain a later fluid. Follow [the ten observations](Vugg-Lengenbach.csv) to the 1976 article. The quarry supplied mineral specimens. Its antimony classification does not imply commercial metal extraction.
+
+Eleven surveys from **Bundesamt für Landestopografie swisstopo** and Georesources Switzerland Group contribute [1,609 working records](Vugg-Swiss.csv) across 753 municipalities. At [Untervaz](https://syntaxswine.github.io/mineral-globe/#mine/CHQ-90004), compare two extraction IDs and their [perimeter checks](Vugg-Swiss-perimeters.csv). Shared references and coincident positions remain visible. [Methods and permissions](Vugg-methods.md#switzerland-and-malta) also explain why 63 verified Maltese record-to-geometry links add no public markers.
+
 ## Afghanistan · mines, satellite evidence and pegmatite fluids
 
 [Compare Afghan survey cells](https://syntaxswine.github.io/mineral-globe/#afghanistan/545) or [inspect two different counts for the same clay square](https://syntaxswine.github.io/mineral-globe/#afghanistan/460). The USGS survey has 1,069 observations in 1,013 distinct one-kilometre squares. They stay separate from the 100 Afghanistan-labelled records, which include 91 historical references screened from [1,079 entries](Vugg-Afghanistan.csv). [Survey sources and exclusions](Vugg-methods.md#afghanistan--working-evidence-survey-cells-and-trapped-fluids) · [cell register](Vugg-Afghanistan-grid.csv) · [archived geometry](Afghanistan-grid.zip).
@@ -69,7 +75,7 @@ The [survey register](Vugg-islands.csv) preserves 73 references behind 36 map re
 
 [Compare source labels, map positions and yearbook records](https://syntaxswine.github.io/mineral-globe/#coverage). Of 249 countries and territories, **193** have a public inventory label, **197** have mapped interiors and **162** have 2024 yearbook listings. Kosovo has a separate supplemental row. The [country register](Vugg-country-coverage.csv) has **42** reference labels empty across all three views. **43** remain on the gap list after the [boundary review](Vugg-IGN-boundaries.csv) rules out the apparent Monaco point. No area is marked complete.
 
-[Search the 2024 USGS yearbook](https://syntaxswine.github.io/mineral-globe/#yearbook) by company, locality, commodity or facility ID. [7,964 commodity entries](Vugg-Yearbook.csv) cover 6,380 IDs. Two have reviewed positions in [Greenland](Vugg-Greenland.csv), 14 in [Latvia](Vugg-Latvia.csv), one at [Gold Ridge](https://syntaxswine.github.io/mineral-globe/#mine/SB-1) and one at [Tuvatu](https://syntaxswine.github.io/mineral-globe/#mine/PAC-7). The other 6,362 remain unplaced in this inventory. Compare [2,069 map exceptions](Vugg-point-review.csv) with the [selection and location rules](Vugg-methods.md#world-coverage-by-source-label).
+[Search the 2024 USGS yearbook](https://syntaxswine.github.io/mineral-globe/#yearbook) by company, locality, commodity or facility ID. [7,964 commodity entries](Vugg-Yearbook.csv) cover 6,380 IDs. Two have reviewed positions in [Greenland](Vugg-Greenland.csv), 14 in [Latvia](Vugg-Latvia.csv), one at [Gold Ridge](https://syntaxswine.github.io/mineral-globe/#mine/SB-1) and one at [Tuvatu](https://syntaxswine.github.io/mineral-globe/#mine/PAC-7). The other 6,362 remain unplaced in this inventory. Compare [2,084 map exceptions](Vugg-point-review.csv) with the [selection and location rules](Vugg-methods.md#world-coverage-by-source-label).
 
 [Inspect Ivigtut’s 17 fluid groups](https://syntaxswine.github.io/mineral-globe/#ivigtut). Quartz overgrew siderite fragments, but we cannot link that event to a specific leachate. The [reported concentrations](Vugg-Ivigtut.csv) depend on average salinity. The indexed table is preserved for checking against the original PDF, which remains unavailable locally.
 
@@ -164,7 +170,7 @@ Open **Check precursor broths** and pick a scenario. Every initial field has a f
 
 ## Coverage
 
-The public snapshot includes **284,812 mine and quarry records**, of which **135,949** carry an identified geographic label other than United States, including separately listed territories. One has no country. Survey coverage is uneven. Records can overlap across inventories. An abandoned or historic working may lack evidence of production. Blank commodities and dates remain unknown.
+The public snapshot includes **286,421 mine and quarry records**, of which **137,558** carry an identified geographic label other than United States, including separately listed territories. One has no country. Survey coverage is uneven. Records can overlap across inventories. An abandoned or historic working may lack evidence of production. Blank commodities and dates remain unknown.
 
 There are **280 reviewed growth observations across 134 mineral pairs and 52 records**. Each arrow has a local scope. A plus sign leaves the order unresolved. Some claims share a source passage. The 529 growth links include 245 rows with an identifiable host stage. Trapping can occur after host growth. No simulator recipes were changed.
 

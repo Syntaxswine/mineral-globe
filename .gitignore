@@ -234,6 +234,10 @@
 !/Afghanistan-grid.zip
 !/Vugg-Nilaw.csv
 !/Vugg-Kulam-Nilaw.csv
+!/source/occurrences/swiss.py
+!/source/occurrences/check_swiss.py
+!/Vugg-Swiss*.csv
+!/Vugg-Lengenbach.csv
 !/source/occurrences/afghanistan.py
 !/source/occurrences/check_afghanistan.py
 !/source/occurrences/afghanistan.js
