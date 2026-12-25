@@ -1,5 +1,17 @@
 """Frozen inputs to the regional inventories and Spanish survey reviews."""
 INPUTS = {
+    "literature/coal/WoCQI_v1_1.xls": "https://pubs.usgs.gov/of/2010/1196/data/WoCQI_v1_1.xls",
+    "literature/coal/WoCQI_ADD_v1.xls": "https://pubs.usgs.gov/of/2010/1196/data/WoCQI_ADD_v1.xls",
+    "literature/coal/of2010-1196.pdf": "https://pubs.usgs.gov/of/2010/1196/pdf/of2010-1196.pdf",
+    "literature/coal/readme.htm": "https://pubs.usgs.gov/of/2001/ofr-01-104/fsucoal/html/readme.htm",
+    "literature/coal/appx_b.htm": "https://pubs.usgs.gov/of/2001/ofr-01-104/fsucoal/html/appx_b.htm",
+    "literature/coal/coal_pt.htm": "https://pubs.usgs.gov/of/2001/ofr-01-104/fsucoal/metadata/html/coal_pt.htm",
+    "literature/coal/coal_pt.gen": "https://pubs.usgs.gov/of/2001/ofr-01-104/fsucoal/export/ascii/coal_pt.gen",
+    "literature/coal/fsucoal.apr": "https://pubs.usgs.gov/of/2001/ofr-01-104/fsucoal/views/fsucoal.apr",
+    "literature/coal/coal_pt.csv": "https://pubs.usgs.gov/of/2001/ofr-01-104/fsucoal/export/ascii/coal_pt.csv",
+    "literature/coal/coal_pt.shp": "https://pubs.usgs.gov/of/2001/ofr-01-104/fsucoal/views/shapes/coal_pt.shp",
+    "literature/coal/kharkiv.pdf": "https://repository.kpi.kharkov.ua/server/api/core/bitstreams/1f402b1e-4bcd-4df3-8c24-d1e479aaf4a3/content",
+    "literature/coal/shcherban.pdf": "https://www.sav.sk/journals/uploads/08011408GC_85_36_3_369-373_Shcherban.pdf",
     "literature/nea/gn-CW.zip": "https://download.geonames.org/export/dump/CW.zip",
     "literature/nea/gn-CX.zip": "https://download.geonames.org/export/dump/CX.zip",
     "literature/nea/gn-HK.zip": "https://download.geonames.org/export/dump/HK.zip",

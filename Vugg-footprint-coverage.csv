@@ -11,7 +11,7 @@ AG,Antigua and Barbuda,0,0,0
 AR,Argentina,247,240,8
 AM,Armenia,98,96,5
 AW,Aruba,0,0,0
-AU,Australia,3985,2188,6275
+AU,Australia,3985,2188,6276
 AT,Austria,12,11,1
 AZ,Azerbaijan,58,58,0
 BS,Bahamas,0,0,0
@@ -42,11 +42,11 @@ CA,Canada,1862,1623,355
 KY,Cayman Islands,0,0,0
 CF,Central African Republic,0,0,0
 TD,Chad,0,0,0
-CL,Chile,881,817,134
-CN,China,30865,30819,51
+CL,Chile,881,816,135
+CN,China,30865,30809,64
 CX,Christmas Island,14,14,0
 CC,Cocos (Keeling) Islands,0,0,0
-CO,Colombia,213,203,10
+CO,Colombia,213,203,11
 KM,Comoros,0,0,0
 CG,Congo,11,11,0
 CD,"Congo, The Democratic Republic of the",417,364,87
@@ -56,7 +56,7 @@ HR,Croatia,4,4,0
 CU,Cuba,151,150,1
 CW,Curaçao,0,0,0
 CY,Cyprus,21,19,3
-CZ,Czechia,67,66,1
+CZ,Czechia,67,63,6
 CI,Côte d'Ivoire,25,21,5
 DK,Denmark,0,0,0
 DJ,Djibouti,0,0,0
@@ -99,10 +99,10 @@ HM,Heard Island and McDonald Islands,0,0,0
 VA,Holy See (Vatican City State),0,0,0
 HN,Honduras,10,7,3
 HK,Hong Kong,0,0,0
-HU,Hungary,113,110,3
+HU,Hungary,113,109,4
 IS,Iceland,0,0,0
-IN,India,1780,1690,114
-ID,Indonesia,2073,2031,54
+IN,India,1780,1689,115
+ID,Indonesia,2073,2031,55
 IR,"Iran, Islamic Republic of",242,239,3
 IQ,Iraq,1,1,0
 IE,Ireland,19,14,5
@@ -113,7 +113,7 @@ JM,Jamaica,139,133,6
 JP,Japan,144,142,2
 JE,Jersey,0,0,0
 JO,Jordan,105,105,0
-KZ,Kazakhstan,1099,1066,56
+KZ,Kazakhstan,1099,1064,62
 KE,Kenya,16,14,2
 KI,Kiribati,0,0,0
 KP,"Korea, Democratic People's Republic of",327,327,0
@@ -145,7 +145,7 @@ MX,Mexico,557,530,43
 FM,"Micronesia, Federated States of",0,0,0
 MD,"Moldova, Republic of",0,0,0
 MC,Monaco,0,0,0
-MN,Mongolia,554,548,6
+MN,Mongolia,554,547,8
 ME,Montenegro,16,14,2
 MS,Montserrat,0,0,0
 MA,Morocco,130,118,15
@@ -156,7 +156,7 @@ NR,Nauru,2,2,0
 NP,Nepal,0,0,0
 NL,Netherlands,1,1,0
 NC,New Caledonia,545,536,17
-NZ,New Zealand,157,145,15
+NZ,New Zealand,157,143,20
 NI,Nicaragua,20,20,0
 NE,Niger,18,15,3
 NG,Nigeria,0,0,0
@@ -180,7 +180,7 @@ PT,Portugal,27,18,9
 PR,Puerto Rico,7,5,3
 QA,Qatar,0,0,0
 RO,Romania,95,93,4
-RU,Russian Federation,4654,4553,116
+RU,Russian Federation,4654,4552,117
 RW,Rwanda,7,6,1
 RE,Réunion,0,0,0
 BL,Saint Barthélemy,0,0,0
@@ -195,7 +195,7 @@ SM,San Marino,0,0,0
 ST,Sao Tome and Principe,0,0,0
 SA,Saudi Arabia,46,42,4
 SN,Senegal,34,30,4
-RS,Serbia,55,48,9
+RS,Serbia,55,47,10
 SC,Seychelles,0,0,0
 SL,Sierra Leone,391,383,8
 SG,Singapore,0,0,0
@@ -238,7 +238,7 @@ UM,United States Minor Outlying Islands,0,0,0
 UY,Uruguay,4,4,0
 UZ,Uzbekistan,145,141,7
 VU,Vanuatu,0,0,0
-VE,"Venezuela, Bolivarian Republic of",196,185,11
+VE,"Venezuela, Bolivarian Republic of",196,185,13
 VN,Viet Nam,224,221,6
 VG,"Virgin Islands, British",0,0,0
 VI,"Virgin Islands, U.S.",0,0,0

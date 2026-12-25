@@ -356,7 +356,12 @@ label{min-height:24px;font-size:14px}label i{width:10px;height:10px;border-radiu
 #trGroups .worldTotals strong{font-size:15px}
 #trGroups details{padding:6px 0}
 #trSelect{max-width:100%}
-#foPanel{overflow-wrap:anywhere}
+#coalPanel,#foPanel{overflow-wrap:anywhere}
+.coalValues{display:grid;grid-template-columns:repeat(auto-fit,minmax(67px,1fr));gap:5px}
+.coalValues span{display:block;background:#172e3a;border-radius:5px;padding:3px 7px 7px;font-variant-numeric:tabular-nums}
+#coalPanel ol{padding-left:22px;line-height:1.55}
+#coalPanel button[aria-pressed=true]{color:#ffe6a1;border-bottom:1px solid currentColor}
+#coalPanel [hidden]{display:none}
 #foPanel button[aria-pressed=true]{color:#ffe6a1;border-bottom:1px solid currentColor}
 #foPanel .foTest{border-left:2px solid #547e83;padding-left:12px;margin:10px 0}
 #foPlot{width:100%;max-width:690px;height:auto;display:block;stroke:none}

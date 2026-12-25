@@ -50,6 +50,14 @@
 !/source/occurrences/minfile-reader/package.json
 !/source/occurrences/minfile-reader/package-lock.json
 !/source/occurrences/minfile.cjs
+!/source/occurrences/coal.py
+!/source/occurrences/coal.js
+!/source/occurrences/check_coal.py
+!/Vugg-Coal-samples.csv
+!/Vugg-Coal-archive.csv
+!/Vugg-Coal-Svalbard.csv
+!/Vugg-Donbas-cells.csv
+!/Vugg-Donbas-growth.csv
 !/source/occurrences/bc_growth.cjs
 !/source/occurrences/growth.py
 !/source/occurrences/fieldwork.py

@@ -6,6 +6,14 @@ Spin the globe by dragging. Zoom with the wheel or two fingers. Gold dots show o
 
 [Rock Bot’s roadmap](ROADMAP.md) describes a future atlas of geological arguments, with a hypothesis workbench and linked geological, evidence and model timelines.
 
+## From a coal sample to the mine record
+
+[Search the World Coal Quality Inventory](https://syntaxswine.github.io/mineral-globe/#coal) by field ID, lab number, operator, town or mine. The register links 1,017 of 2,017 sample rows to **539 groups in 39 countries**. The other 1,000 remain searchable with the reason each was held. Sample locations can be far from mine entrances. Use [the methods](Vugg-methods.md#coal-samples-and-donbas-fluids) to reproduce each grouping and assay basis.
+
+- [Krasnogorsk, Russia](https://syntaxswine.github.io/mineral-globe/#coal/M1152) has two rows for one field sample. Compare the lab IDs, chemistry and a 1.85 km location difference. The [earlier Soviet coal archive](https://syntaxswine.github.io/mineral-globe/#coal/archive) has 180 unlinked keys still to investigate.
+- [Nikitovka, Ukraine](https://syntaxswine.github.io/mineral-globe/#coal/donbas) has mercury mine byproduct samples 108 km apart in the register. Read the ore-field growth sequence and compare inclusions in quartz, calcite and fluorite. Their connection to any particular pit remains unknown.
+- [Svalbard and Antarctica](https://syntaxswine.github.io/mineral-globe/#coal/ice) show why both site type and location matter. Two Arctic mine names share one position in the workbooks. All 15 Antarctic coal samples are from outcrops.
+
 ## From a quarry face to a vanished fluid
 
 [Explore 31 Faroese quarry areas](https://syntaxswine.github.io/mineral-globe/#faroes) across nine islands. The [Depil area](https://syntaxswine.github.io/mineral-globe/#mine/FOQ-117) lies between two villages described in a geological survey. Its terrain includes the reported sample height. A dated face plan could test the match. The sample minerals remain separate from mined commodities.
@@ -52,7 +60,7 @@ Eleven surveys from **Bundesamt für Landestopografie swisstopo** and Georesourc
 
 ## Mining land and named operations
 
-[Explore satellite footprints](https://syntaxswine.github.io/mineral-globe/#footprints) or start with the [country comparison](https://syntaxswine.github.io/mineral-globe/#coverage). Tang & Werner mapped pits, waste rock, ponds and processing land. Of 74,548 original polygons, 73,913 passed our geometry and size screen. **69,798 have no public inventory position strictly inside.** Use this filter to look for gaps. One operation can have many outlines. A point just outside can still describe the same mine.
+[Explore satellite footprints](https://syntaxswine.github.io/mineral-globe/#footprints) or start with the [country comparison](https://syntaxswine.github.io/mineral-globe/#coverage). Tang & Werner mapped pits, waste rock, ponds and processing land. Of 74,548 original polygons, 73,913 passed our geometry and size screen. **69,775 have no public inventory position strictly inside.** Use this filter to look for gaps. One operation can have many outlines. A point just outside can still describe the same mine.
 
 - [Gold Ridge, Solomon Islands](https://syntaxswine.github.io/mineral-globe/#mine/SB-1) connects both USGS commodity rows to the operator’s plant coordinate. Compare the [nearby footprint](https://syntaxswine.github.io/mineral-globe/#mine/TW-17386) and two later overprints on early quartz, pyrite and gold.
 - [Guinea-Bissau](https://syntaxswine.github.io/mineral-globe/#mine/TW-57521) has one map lead. The Farim project report uses two UTM zones. The test pit and camp plans would help identify the land.
@@ -202,7 +210,7 @@ Open **Check precursor broths** and pick a scenario. Every initial field has a f
 
 ## Coverage
 
-The public snapshot includes **286,553 mine and quarry records**, of which **137,690** carry an identified geographic label other than United States, including separately listed territories. One has no country. Survey coverage is uneven. Records can overlap across inventories. An abandoned or historic working may lack evidence of production. Blank commodities and dates remain unknown.
+The public snapshot includes **287,092 mine and quarry records**, of which **138,229** carry an identified geographic label other than United States, including separately listed territories. One has no country. Survey coverage is uneven. Records can overlap across inventories. An abandoned or historic working may lack evidence of production. Blank commodities and dates remain unknown.
 
 There are **280 reviewed growth observations across 134 mineral pairs and 52 records**. Each arrow has a local scope. A plus sign leaves the order unresolved. Some claims share a source passage. The 529 growth links include 245 rows with an identifiable host stage. Trapping can occur after host growth. No simulator recipes were changed.
 
