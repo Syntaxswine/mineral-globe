@@ -340,3 +340,13 @@ label{min-height:24px;font-size:14px}label i{width:10px;height:10px;border-radiu
 .twLake td,.twLake th{text-align:right;padding:5px;border-bottom:1px solid #a6cbe332}
 .twLake th:first-child{text-align:left}
 .twLake tbody tr:nth-child(odd){background:#7cbbdc12}
+.afFilters,.afTwo{display:grid;gap:10px;align-items:start;grid-template-columns:1.4fr 1fr 1fr;margin:10px 0}
+.afTwo{grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:18px}
+.afAtlas select{font:inherit;font-size:13px;color:inherit;background:#0b1721;min-width:0;max-width:100%;height:38px;border:1px solid #537076;border-radius:7px}
+.afAtlas dl{display:grid;grid-template-columns:1.2fr 1fr;gap:8px;font-size:14px}
+.afAtlas dt,.afAtlas dd{border-bottom:1px solid #6e8b9a55;margin:0;padding-bottom:4px}
+.afAtlas dd{text-align:right;color:#ffce8e;font-variant-numeric:tabular-nums}
+.afAtlas .afTwo h3{margin:0 0 8px}
+.afAtlas .afWarn{border-left:3px solid #ffbb70;padding:9px 11px;background:#e2b76112;font-size:14px;line-height:1.45}
+#afMap svg{display:block;width:100%;height:auto;aspect-ratio:1;max-width:340px;margin:auto;stroke:none;fill:none;pointer-events:auto}
+@media(max-width:650px){.afFilters{grid-template-columns:repeat(2,minmax(0,1fr))}.afFilters input{grid-column:span 2}.afTwo{grid-template-columns:1fr}#afMap svg{max-width:244px}}

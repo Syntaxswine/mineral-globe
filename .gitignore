@@ -229,6 +229,14 @@
 !/Vugg-NSW*.csv
 !/Vugg-Broken-Hill.csv
 !/NSW-survey.zip
+!/Vugg-Afghanistan.csv
+!/Vugg-Afghanistan-grid.csv
+!/Afghanistan-grid.zip
+!/Vugg-Nilaw.csv
+!/Vugg-Kulam-Nilaw.csv
+!/source/occurrences/afghanistan.py
+!/source/occurrences/check_afghanistan.py
+!/source/occurrences/afghanistan.js
 !/source/occurrences/check_pacific.py
 !/Vugg-Pacific-*.csv
 !/Vugg-Tuvatu-*.csv

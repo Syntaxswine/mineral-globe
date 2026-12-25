@@ -2,9 +2,9 @@
   "footprints": 73913,
   "footprint_pairs": 11006,
   "separate_openings": 8619,
-  "mine_records": 284721,
-  "positions": 285253,
-  "non_US": 135858,
+  "mine_records": 284812,
+  "positions": 285344,
+  "non_US": 135949,
   "excluded_inventories": [
     "BC",
     "NODD",
@@ -48,7 +48,7 @@
     "Vugg-Kukulbey-mines.csv": "6ef0ab7a625d9ea2284227fb812b8be691507deb3b8c8300183a08cc51016748",
     "Vugg-Bukuka-trace.csv": "1712ab0e7f5c68d081ff5e5a4b2e53ccbc44ddcf7802ed406384c5d6d9934062",
     "Vugg-Kukulbey.csv": "3f32749a3a6305fd40e203719330f812d2db73068fd5511a19816e4d9b385e03",
-    "Vugg-country-coverage.csv": "963ae7dd91781a9a72b04084ab8953f42e28081b88c299f53f1f677402668e46",
+    "Vugg-country-coverage.csv": "45bbbcc552eafb2a92f3dff02ebecd08676a740e31e38de2b4342410758196a9",
     "Vugg-Greenland.csv": "f4fed0135f3fdad2580cca4347fe94126a18b4e6a55702ac6245c9461e0e758c",
     "Vugg-Latvia.csv": "539843f6123a5c53c2a7c748ce9fd6b3ba91aedc974f501cdcc880636ac4201c",
     "Vugg-IPIS-sites.csv": "b7859d7ee95df7b772cd68d8cd65b4fb901fc1aecfb1899cd94d789f93457f4d",
@@ -68,6 +68,11 @@
     "Vugg-NSW.csv": "f45aba3d7656cdc6a11c18a7b1249c58323eaef2e8c9dc09cfb51e84d53f580f",
     "Vugg-NSW-commodities.csv": "e4decb14a73caa4b5b5d2b5e0318bab7c5f7c3160af279b3144d30e3097d6cd3",
     "Vugg-Broken-Hill.csv": "9a7cdbc69647e696d4de80d29f74d79b8808716a9f52d348fb6b33b7e50aa61c",
+    "Vugg-Afghanistan.csv": "7422941f47baafd44acb03b29cfc5a385d7e1070dc1cc96548296ff0e07a30fa",
+    "Vugg-Afghanistan-grid.csv": "e6af16436bbb2f79d9c5ec42cd4ca01139172b669fac5c38440e0ae49ff90953",
+    "Afghanistan-grid.zip": "838dfdd39a815d02311ac710b0f5ccc0fb9825caf4c2fd59489a38c2ba307dd5",
+    "Vugg-Nilaw.csv": "74c2907769ffc12078bc548a2ac7f735c4a24516429bf3e443bfa664db5a2b65",
+    "Vugg-Kulam-Nilaw.csv": "13efdeecefc68cea3db3d51b3895dc58bd3e0861c9e2afe20ef235de906ec093",
     "NSW-survey.zip": "0573117f8c243e5fdeb910b554d766a5773a9acdbf1dc5729fa809c019a666ca",
     "Vugg-Pacific-locations.csv": "b5e6f25e3e8de74559110c3eee08e11a6a3b0ae4541124723c73fa3bc9d8a9c2",
     "Vugg-Pacific-register.csv": "f7418648bc8d67b0c763f07e519ce2b1df975636bef6d7759920e31a57789579",
@@ -117,7 +122,7 @@
     "Vugg-growth-chemistry.csv": "867bc0fc990fd46fb99763369e917165b79919db78315ee7a5a4a2b8b3c14be2",
     "Vugg-paragenesis.csv": "8061919732b5cb0bbc73080dc0f800d7c82d3a781588e032128405dbf22abfd9",
     "Vugg-facilities.csv": "ce38c905ebc56987f257735852cb518a683a453ab77a7e9991b4f00c75b44c52",
-    "Vugg-regional-sources.csv": "f0b146cd919a8b28bea9738e4f122e970d076a6c615666e88a697042ba34e4fa",
+    "Vugg-regional-sources.csv": "de86e69c01a3a2392eef221c3ec7cf8b5658c917f61f8a93a84e92202aa36c87",
     "Vugg-sources.csv": "6f2e6a915c912ac1c023b5f5e81156965ae60c8d0752b0171e27ab025b4357f8",
     "Vugg-study-localities.csv": "acc3816f2ad0dcfe6d1e1a661869884e99a233abc002aab77eacff49e42e9630"
   },
@@ -186,9 +191,9 @@
       "staged": 245
     }
   },
-  "archive_sha256": "8f99fea278110b7a29c371c37f38e26d4de1860a23b49f2cf4afad8eb233c85a",
+  "archive_sha256": "c5d0fcb573a5e22055d977a6cf818a90b88dc82d25fec925c1820f52c5d4084a",
   "payload_sha256": {
-    "mines.gz": "8707c70f6b7ee8d8507a96f5fe19f4d9e2cec853157e007e5fe9c3ca5a1bffab",
+    "mines.gz": "5237aba8b790fbd885a02542d56ab92337d782805492a01d7d9a602eccd06190",
     "network.gz": "39c6d88ba6fa856bc14112267292638eba2f4384bb1fc505f109eb8d593ce804",
     "catalog.gz": "811b1e3e6c5e28be52ff7f11be104adfd630598c47c04da34f4627cbefa71a35",
     "supplement.gz": "705fcff8b3211dd5a9a42904e378f16bbbc4ac22e81f0d7af833418d8cd14eca"

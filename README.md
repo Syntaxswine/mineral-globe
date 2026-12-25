@@ -6,6 +6,12 @@ Spin the globe by dragging. Zoom with the wheel or two fingers. Gold dots show o
 
 [Rock Bot’s roadmap](ROADMAP.md) describes a future atlas of geological arguments, with a hypothesis workbench and linked geological, evidence and model timelines.
 
+## Afghanistan · mines, satellite evidence and pegmatite fluids
+
+[Compare Afghan survey cells](https://syntaxswine.github.io/mineral-globe/#afghanistan/545) or [inspect two different counts for the same clay square](https://syntaxswine.github.io/mineral-globe/#afghanistan/460). The USGS survey has 1,069 observations in 1,013 distinct one-kilometre squares. They stay separate from the 100 Afghanistan-labelled records, which include 91 historical references screened from [1,079 entries](Vugg-Afghanistan.csv). [Survey sources and exclusions](Vugg-methods.md#afghanistan--working-evidence-survey-cells-and-trapped-fluids) · [cell register](Vugg-Afghanistan-grid.csv) · [archived geometry](Afghanistan-grid.zip).
+
+[Follow Kulam’s growth sequence](https://syntaxswine.github.io/mineral-globe/#mine/AFG-425) and [compare six Nilaw inclusion assemblages](https://syntaxswine.github.io/mineral-globe/#nilaw). The [67 table cells](Vugg-Nilaw.csv) preserve separate temperature corrections, an unresolved unit label and a missing group composition. [Study notes](Vugg-Kulam-Nilaw.csv) distinguish the reported Soviet sequence, later interpretation and Raman evidence. Page-image verification is pending. No recipe changes.
+
 ## Mining land and named operations
 
 [Explore satellite footprints](https://syntaxswine.github.io/mineral-globe/#footprints) or start with the [country comparison](https://syntaxswine.github.io/mineral-globe/#coverage). Tang & Werner mapped pits, waste rock, ponds and processing land. Of 74,548 original polygons, 73,913 passed our geometry and size screen. **69,798 have no public inventory position strictly inside.** Use this filter to look for gaps. One operation can have many outlines. A point just outside can still describe the same mine.
@@ -158,7 +164,7 @@ Open **Check precursor broths** and pick a scenario. Every initial field has a f
 
 ## Coverage
 
-The public snapshot includes **284,721 mine and quarry records**, of which **135,858** carry an identified geographic label other than United States, including separately listed territories. One has no country. Survey coverage is uneven. Records can overlap across inventories. An abandoned or historic working may lack evidence of production. Blank commodities and dates remain unknown.
+The public snapshot includes **284,812 mine and quarry records**, of which **135,949** carry an identified geographic label other than United States, including separately listed territories. One has no country. Survey coverage is uneven. Records can overlap across inventories. An abandoned or historic working may lack evidence of production. Blank commodities and dates remain unknown.
 
 There are **280 reviewed growth observations across 134 mineral pairs and 52 records**. Each arrow has a local scope. A plus sign leaves the order unresolved. Some claims share a source passage. The 529 growth links include 245 rows with an identifiable host stage. Trapping can occur after host growth. No simulator recipes were changed.
 

@@ -1,5 +1,5 @@
 ﻿code,name,source_label,public_records,no_commodity,by_inventory,gap,reference,point_records,yearbook_ids,yearbook_rows,placed_ids,unplaced_ids
-AF,Afghanistan,Afghanistan,9,0,MRDS 9,Single inventory,country-list,10,214,219,0,214
+AF,Afghanistan,Afghanistan,100,0,AFG 91 · MRDS 9,Multiple inventories,country-list,101,214,219,0,214
 AL,Albania,Albania,47,0,MRDS 25 · EUR 22,Multiple inventories,country-list,47,11,15,0,11
 DZ,Algeria,Algeria,147,0,MRDS 87 · AFR 57 · PH 3,Multiple inventories,country-list,142,48,50,0,48
 AS,American Samoa,,0,0,,No rows,country-list,0,0,0,0,0

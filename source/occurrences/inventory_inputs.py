@@ -1,5 +1,18 @@
 """Frozen inputs to the regional inventories and Spanish survey reviews."""
 INPUTS = {
+    "af-of02-110.xls": "https://pubs.usgs.gov/of/2002/0110/of02-110.xls",
+    "af-mines.pdf": "https://pubs.usgs.gov/of/2002/0110/pdf/of02-110.pdf",
+    "af-Afmetadata.txt": "https://pubs.usgs.gov/of/2002/0110/Afmetadata.txt",
+    "af-wfs.json": "https://api.sciencebase.gov/geoserver/ows?service=wfs&version=1.0.0&request=GetFeature&typeName=sb-5f4d718082ce4c3d1231919a:Afghanistan_Artisanal_and_Small_scale_Mining_Areas_v4&outputFormat=application%2Fjson&srsName=EPSG:4326",
+    "afgrid.cpg": "https://prod-is-usgs-sb-prod-publish.s3.amazonaws.com/5f4d718082ce4c3d1231919a/Afghanistan_Artisanal_and_Small_scale_Mining_Areas_v4.CPG",
+    "afgrid.dbf": "https://prod-is-usgs-sb-prod-publish.s3.amazonaws.com/5f4d718082ce4c3d1231919a/Afghanistan_Artisanal_and_Small_scale_Mining_Areas_v4.dbf",
+    "afgrid.prj": "https://prod-is-usgs-sb-prod-publish.s3.amazonaws.com/5f4d718082ce4c3d1231919a/Afghanistan_Artisanal_and_Small_scale_Mining_Areas_v4.prj",
+    "afgrid.sbn": "https://prod-is-usgs-sb-prod-publish.s3.amazonaws.com/5f4d718082ce4c3d1231919a/Afghanistan_Artisanal_and_Small_scale_Mining_Areas_v4.sbn",
+    "afgrid.sbx": "https://prod-is-usgs-sb-prod-publish.s3.amazonaws.com/5f4d718082ce4c3d1231919a/Afghanistan_Artisanal_and_Small_scale_Mining_Areas_v4.sbx",
+    "afgrid.shp": "https://prod-is-usgs-sb-prod-publish.s3.amazonaws.com/5f4d718082ce4c3d1231919a/Afghanistan_Artisanal_and_Small_scale_Mining_Areas_v4.shp",
+    "afgrid.shx": "https://prod-is-usgs-sb-prod-publish.s3.amazonaws.com/5f4d718082ce4c3d1231919a/Afghanistan_Artisanal_and_Small_scale_Mining_Areas_v4.shx",
+    "afgrid.txt": "https://www.sciencebase.gov/catalog/file/get/5f4d718082ce4c3d1231919a?f=__disk__29%2F96%2F1d%2F29961d96dbf6fd158150438cd2c9f56872c8d606",
+    "afgrid.xml": "https://www.sciencebase.gov/catalog/file/get/5f4d718082ce4c3d1231919a?f=__disk__ce%2F72%2Fb0%2Fce72b0a9e0134256dc016f9a165698d494f0e2d6",
     "gs-cap.xml": "https://gs.geoscience.nsw.gov.au/geoserver/ows?service=wfs&version=2.0.0&request=GetCapabilities",
     "gs-terms.html": "https://www.resources.nsw.gov.au/geological-survey/minview",
     "gs-guide.pdf": "https://www.resources.nsw.gov.au/sites/default/files/2022-11/user-guide-using-web-services-wms-and-wfs.pdf",

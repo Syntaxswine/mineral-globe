@@ -134,6 +134,9 @@ def generate():
     islands.register(put,mine_surveys.table)
     phosphate.register(put,mine_surveys.table)
     field_registers.register(put,mine_surveys.table,records)
+    import afghanistan
+    global afghan
+    afghan=afghanistan.register(put,mine_surveys.table)
     import gsnsw
     gsnsw.register(put,mine_surveys.table)
     import pacific
