@@ -45,6 +45,7 @@ const mineResearch=(()=>{
      (data.tw.stats.has(r.code)?'<button class="inlineButton" data-tw="'+r.code+'">'+num(data.tw.stats.get(r.code).all)+' land footprints · '+num(data.tw.stats.get(r.code).empty)+' without a position inside ↗</button>':'')+
      (data.osm.stats.has(r.code)?(data.osm.stats.get(r.code).shown?'<button class="inlineButton" data-osm="'+r.code+'">'+num(data.osm.stats.get(r.code).shown)+' community outlines ↗</button>':'')+
       '<small>'+link('https://www.openstreetmap.org/copyright','© OpenStreetMap contributors')+' · '+(data.osm.stats.get(r.code).total?(data.osm.stats.get(r.code).total-data.osm.stats.get(r.code).shown)+' held for boundary review':'No quarry polygons in this extract')+'</small>':'')+
+     (r.code==='FO'?'<button class="inlineButton" data-faroes="1">Quarries, growth and Lopra fluids ↗</button><small>31 mapped areas · 11 points outside the generalized coast. Faroese Environment Agency, Umhvørvisstovan.</small>':'')+
      (data.pacific.some(p=>p.code===r.code)?'<button class="inlineButton" data-pacarea="'+r.code+'">Quarry accounts · '+data.pacific.filter(p=>p.code===r.code&&!p.site).length+' unplaced ↗</button>':'')+
      (r.code==='CH'?'<small>swisstopo · 1,609 point records across 11 themes. Multiple materials and faces may share one site. 29 perimeter checks.</small>'+
       link(docs+'Vugg-Swiss.csv','Screened features')+' · '+link('#mine/CHQ-80149','Lengenbach quarry'):'')+
@@ -61,6 +62,7 @@ const mineResearch=(()=>{
      (r.unplaced_ids?' · '+num(r.unplaced_ids)+' yearbook IDs without positions':'')+'</small></article>').join('')
   }
   $('gapRows').onclick=e=>{
+   if(e.target.dataset.faroes)return back('fo')
    if(e.target.dataset.osm)return back('osm:'+e.target.dataset.osm)
    if(e.target.dataset.pacarea)return back('pac:'+e.target.dataset.pacarea)
    const {iso,land,yb,tw}=e.target.dataset

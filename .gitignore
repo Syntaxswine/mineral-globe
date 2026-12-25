@@ -257,6 +257,12 @@
 !/Vugg-Island-review.csv
 !/source/occurrences/island_licences.py
 !/source/occurrences/check_island_licences.py
+!/source/occurrences/faroes.py
+!/source/occurrences/faroes.js
+!/source/occurrences/check_faroes.py
+!/Vugg-Faroes*.csv
+!/Vugg-Faroes.geojson
+!/Vugg-Lopra*.csv
 !/Vugg-Upolu.csv
 !/Vugg-OSM-extracts.csv
 !/Vugg-OSM-review.csv

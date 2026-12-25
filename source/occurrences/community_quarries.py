@@ -63,6 +63,12 @@ def prepare(registry,features):
     world=[dict(code=k,source_label=k) for k in {r['extract'] for r in registry}]
     _,changes,held=yearbook.spatial(pts,world)
     assert len(changes)==len(held)
+    import faroes
+    fine=faroes.community_review(current,changes)
+    assert {x['osm'] for x in fine if x['coarse']=='miss'}=={r['id'] for r in held if r['source_code']=='FO'}
+    for item in fine:
+        if item['coarse']=='miss':del changes[item['osm']]
+    held=[r for r in held if r['id'] in changes]
     records=[]
     for key,f in current.items():
         p=f['properties']
@@ -77,7 +83,7 @@ def prepare(registry,features):
                 if not sh.geometry.shape(before['geometry']).equals(sh.geometry.shape(f['geometry'])):changed.append('outline')
                 trace='Changed '+', '.join(changed) if changed else 'Same outline and selected tags'
         records.append(dict(**p,trace=trace,shape=f['geometry']['coordinates']))
-    return dict(records=records,extracts=registry),held
+    return dict(records=records,extracts=registry,faroes=fine),held
 
 def render(features):
     return json.dumps(dict(type='FeatureCollection',attribution=CREDIT,licence=LICENCE,
@@ -90,4 +96,5 @@ def build(table):
     (OUT/GEO).write_bytes(render(features).encode())
     table('Vugg-OSM-extracts.csv',registry)
     table('Vugg-OSM-review.csv',held)
+    table('Vugg-Faroes-OSM.csv',payload['faroes'])
     return payload

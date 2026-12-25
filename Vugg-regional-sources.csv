@@ -346,6 +346,14 @@ mb-sj-pyr.html,1941de80ee901a81c8d50f824f434d932dbf89416c79a9e6f14cdbc44522d002,
 mb-sj-raw.json,7b52bc953644cf738d210e5504784fdf3f8ed8f1915eedf8376a895272daa03a,56572,https://geodata.npolar.no/arcgis/rest/services/Temadata/G_Geologi_Svalbard_S250_S750/MapServer/0/query?where=1%3D1&outFields=*&returnGeometry=true&f=json
 mb-sj-site.html,47f35788bae88384a305672b3ea19b9ea1d94995974a3e49b89492b7be99e6be,40020,https://svalbardmuseum.no/en/barentsburg
 mb-sj-skan.html,43bb930ec961b9212b350ca4a2e9fbcaaac9a3690e4b6bb9f4230d929b04b033,21697,https://nettarkiv.npolar.no/cruise-handbook.npolar.no/en/isfjorden/skansbukta.html
+fo-land.zip,86d51a93c29f585702dfbb6174ba71d510efe7dfae40eca33698ff2e43881d1f,15347741,https://cdn.foroyakort.fo/geodata/vector/lendiskort/FGDB/lendiskort_fgdb.zip
+fo-bygdir.zip,cdbb3a5aa69569e770248e869fadbbece1293b8ffab45fe20fc370b49f23a0a8,25214,https://cdn.foroyakort.fo/geodata/vector/bygdir/FGDB/bygdir_fgdb.zip
+fo-terms.html,b8a0dabfdb2ad2967289f0a0a6fe9135a1195808df03f8b46c90c25239ce2277,8876,https://www.foroyakort.fo/um-foeroyakort/terms-and-conditions-in-english
+fo-gis.html,ef87a65b814e81500aff31f1d6e57b8ba374b63eec63a279aa0b14d867a6e3d1,38510,https://www.foroyakort.fo/tak-datur-nidur/tak-nidur-strikukort/
+fo-dtm.tif,c30eac4363b97ad7745ea2f2ab04d3f0263ff3984c39fe68abd6fa84a6bd9fb2,69197879,https://cdn.foroyakort.fo/geodata/raster/DTM/FO_DTM_2009_10m.tif
+fo-dtm.html,9f23b1e4c25144b39f14046ce71ddd807dc99c1455a607c0ac2aba1ea48af4f8,10714,https://www.foroyakort.fo/tak-datur-nidur/dtm-og-dsm-haeddarmodell
+fo-geus.pdf,f2ea15caaae3574c71f62fc86171d8d3c7247e11cfd2aa6908e997afb584f32d,9062283,https://eng.geus.dk/media/14100/nr9_p001-156.pdf
+fo-well.pdf,7107ca48f6d256029a095e5115048c50d05da8518ab3c469ec15707bc88004d7,18347245,https://data.geus.dk/pure-pdf/Lopra_well_1_Geological_Well_Completion_Report_w_Appendix_A-D.pdf
 ws-FO.osm.pbf,1d25c037a27e5cfdbdb4492ba5ce50c4efe8e82beca306ad04e03df7930ebe74,7646698,https://download.geofabrik.de/europe/faroe-islands-260101.osm.pbf
 ws-WF.osm.pbf,89307f0dde36ce78b63a41322c6a45fdb1407bccd5635d746e31eac88685ca82,609464,https://download.geofabrik.de/australia-oceania/wallis-et-futuna-260101.osm.pbf
 ws-TK.osm.pbf,dece756c75dc0214beb475833c5ecabda06d1c1507d3c43ab519f475e24c7f0b,138079,https://download.geofabrik.de/australia-oceania/tokelau-260101.osm.pbf

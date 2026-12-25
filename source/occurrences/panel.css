@@ -356,4 +356,19 @@ label{min-height:24px;font-size:14px}label i{width:10px;height:10px;border-radiu
 #trGroups .worldTotals strong{font-size:15px}
 #trGroups details{padding:6px 0}
 #trSelect{max-width:100%}
+#foPanel{overflow-wrap:anywhere}
+#foPanel button[aria-pressed=true]{color:#ffe6a1;border-bottom:1px solid currentColor}
+#foPanel .foTest{border-left:2px solid #547e83;padding-left:12px;margin:10px 0}
+#foPlot{width:100%;max-width:690px;height:auto;display:block;stroke:none}
+.foGrid path{stroke:#769097;opacity:.34;stroke-width:1}
+.foGrid text{fill:#dce3de;text-anchor:middle;font:12px system-ui}
+#foPlot g[data-symbol]{cursor:pointer}
+#foPlot g[data-symbol] circle{stroke:#132f3a;stroke-width:1.5}
+#foPlot g[data-symbol]:focus circle,#foPlot g[data-symbol][aria-pressed=true] circle{stroke:white;stroke-width:3}
+.foLegend,.foRead{display:flex;align-items:center;gap:15px;flex-wrap:wrap;margin:10px 0}
+.foRead{padding:12px;background:#0b1721;border:1px solid #466976;border-radius:8px;font-variant-numeric:tabular-nums}
+.foRead select{background:#122d39;color:#e4f4ef;border:1px solid #51747c;padding:6px}
+.foLegend span{color:#c3a8ee;font-size:13px}
+.foLegend span:first-child{color:#76dcca}
+.foLegend span:nth-child(2){color:#ffbb80}
 #record svg.osmSketch{display:block;width:min(260px,100%);height:auto;stroke:none;margin:10px auto}

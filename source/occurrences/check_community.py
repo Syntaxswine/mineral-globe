@@ -25,11 +25,11 @@ def verify(data,rows,table,manifest):
     assert seen==Counter({x['file']:int(x['polygons']) for x in src})
     held={x['id']:x for x in table('Vugg-OSM-review.csv')}
     mapped={p['id']:p for p in data['osm']['records']}
-    assert len(old)==34 and len(now)==245 and len(mapped)==214 and len(held)==31
+    assert len(old)==34 and len(now)==245 and len(mapped)==223 and len(held)==22
     assert old.keys()<=now.keys() and now.keys()==held.keys()|mapped.keys()
     assert not (set(rows)|set(data['regional']))&now.keys()
-    assert sum(not x['units'] for x in held.values())==26
-    assert Counter(x['units'].split(' / ')[0] for x in held.values())=={'':26,'NG':4,'CH':1}
+    assert sum(not x['units'] for x in held.values())==17
+    assert Counter(x['units'].split(' / ')[0] for x in held.values())=={'':17,'NG':4,'CH':1}
     for key,p in mapped.items():
         assert now[key]['properties']=={k:v for k,v in p.items() if k not in ('trace','shape')}
         assert now[key]['geometry']['coordinates']==p['shape']
@@ -37,10 +37,10 @@ def verify(data,rows,table,manifest):
             assert (key not in old)==(p['trace']=='Only in December')
             if key in old:
                 assert ('outline' in p['trace'] and p['trace'].startswith('Changed'))==(old[key]['geometry']!=now[key]['geometry'])
-    assert Counter(p['trace'] for p in mapped.values())=={'':174,'Only in December':7,'Changed outline':2,'Changed name':1,'Same outline and selected tags':30}
+    assert Counter(p['trace'] for p in mapped.values())=={'':183,'Only in December':7,'Changed outline':2,'Changed name':1,'Same outline and selected tags':30}
     assert sum('China Harbour' in x['name'] for x in mapped.values())==3
-    assert sum(bool(x['name']) for x in mapped.values())==29
-    print('Community layer · 279 dated objects, 245 latest, 214 visible, 31 held, no inventory transfers.')
+    assert sum(bool(x['name']) for x in mapped.values())==30
+    print('Community layer · 279 dated objects, 245 latest, 223 visible, 22 held, no inventory transfers.')
 
 def sources(table):
     import community_quarries as q

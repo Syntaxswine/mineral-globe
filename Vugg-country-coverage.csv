@@ -71,7 +71,7 @@ EE,Estonia,Estonia,7,0,EUR 4 · MRDS 2 · PH 1,Multiple inventories,country-list
 SZ,Eswatini,Swaziland,11,0,MRDS 7 · AFR 4,Multiple inventories,country-list,11,10,10,0,10
 ET,Ethiopia,Ethiopia,45,0,AFR 34 · MRDS 11,Multiple inventories,country-list,41,32,51,0,32
 FK,Falkland Islands (Malvinas),,0,0,,No rows,country-list,0,0,0,0,0
-FO,Faroe Islands,,0,0,,No rows,country-list,0,0,0,0,0
+FO,Faroe Islands,Faroe Islands,31,31,FOQ 31,Single inventory,country-list,20,0,0,0,0
 FJ,Fiji,Fiji,4,0,ASI 2 · PAC 1 · MRDS 1,Multiple inventories,country-list,4,5,7,1,4
 FI,Finland,Finland,87,0,MRDS 61 · EUR 21 · WU 4 · PH 1,Multiple inventories,country-list,86,26,44,0,26
 FR,France,France,8508,6722,IGN 5334 · ICPE 2078 · FGE 349 · BFC 274 · MRDS 242 · BRE 211 · EUR 16 · PH 4,Multiple inventories,country-list,8360,108,111,0,108

@@ -1,0 +1,13 @@
+﻿host,population,property,value,unit,review,source,page,url
+quartz,Aqueous · pooled,ice onset,≈ −32,°C,Other ions suggested. No individual ion concentrations.,Konnerup-Madsen (2006),120,https://eng.geus.dk/media/14100/nr9_p001-156.pdf#page=120
+quartz,Aqueous · pooled,final ice melt,−0.9 to −0.1,°C,Two core levels combined.,Konnerup-Madsen (2006),120,https://eng.geus.dk/media/14100/nr9_p001-156.pdf#page=120
+quartz,Aqueous · pooled,salinity,0.167–1.49,wt% NaCl equivalent,Derived from final ice melting. Printed mean 0.62.,Konnerup-Madsen (2006),120,https://eng.geus.dk/media/14100/nr9_p001-156.pdf#page=120
+quartz,Aqueous · pooled,homogenisation,94–150,°C,Minimum temperatures under the paper’s interpretation.,Konnerup-Madsen (2006),120,https://eng.geus.dk/media/14100/nr9_p001-156.pdf#page=120
+quartz,A,mean homogenisation,108,°C,Proposed population. No assignment to a particular depth.,Konnerup-Madsen (2006),120,https://eng.geus.dk/media/14100/nr9_p001-156.pdf#page=120
+quartz,B,mean homogenisation,141,°C,Three clathrate indications. Volatile identity unconfirmed.,Konnerup-Madsen (2006),120,https://eng.geus.dk/media/14100/nr9_p001-156.pdf#page=120
+calcite,Aqueous · few measurements,final ice melt,−0.7 to −0.2,°C,"Most inclusions on healed fractures, likely secondary.",Konnerup-Madsen (2006),121,https://eng.geus.dk/media/14100/nr9_p001-156.pdf#page=121
+calcite,Aqueous · few measurements,salinity,0.33–1.16,wt% NaCl equivalent,Derived. Figure 2 shows a field only.,Konnerup-Madsen (2006),121,https://eng.geus.dk/media/14100/nr9_p001-156.pdf#page=121
+calcite,Aqueous · few measurements,homogenisation,101–186,°C,Upper end possibly affected by stretching.,Konnerup-Madsen (2006),121,https://eng.geus.dk/media/14100/nr9_p001-156.pdf#page=121
+both,Hydrocarbon,fluorescence,orange-yellow to green,,No successful runs. No relative chronology resolved.,Konnerup-Madsen (2006),121,https://eng.geus.dk/media/14100/nr9_p001-156.pdf#page=121
+both,Abstract,salinity,0.2–1.4,wt% NaCl equivalent,Summary differs from the host-specific text.,Konnerup-Madsen (2006),119,https://eng.geus.dk/media/14100/nr9_p001-156.pdf#page=119
+both,Abstract,liquid homogenisation,90–150,°C,Summary excludes the high calcite tail.,Konnerup-Madsen (2006),119,https://eng.geus.dk/media/14100/nr9_p001-156.pdf#page=119

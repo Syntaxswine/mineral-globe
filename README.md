@@ -6,11 +6,19 @@ Spin the globe by dragging. Zoom with the wheel or two fingers. Gold dots show o
 
 [Rock Bot’s roadmap](ROADMAP.md) describes a future atlas of geological arguments, with a hypothesis workbench and linked geological, evidence and model timelines.
 
+## From a quarry face to a vanished fluid
+
+[Explore 31 Faroese quarry areas](https://syntaxswine.github.io/mineral-globe/#faroes) across nine islands. The [Depil area](https://syntaxswine.github.io/mineral-globe/#mine/FOQ-117) lies between two villages described in a geological survey. Its terrain includes the reported sample height. A dated face plan could test the match. The sample minerals remain separate from mined commodities.
+
+[Search 348 surface observations](https://syntaxswine.github.io/mineral-globe/#faroes/sites) including 14 quarry rows. Compare [42 borehole intervals](https://syntaxswine.github.io/mineral-globe/#faroes/cores) with [alternative growth sequences](https://syntaxswine.github.io/mineral-globe/#faroes/growth). At [Lopra](https://syntaxswine.github.io/mineral-globe/#lopra), select any of 20 quartz symbols to read its estimated salinity and homogenisation temperature. The equal-weight figure mean differs from the printed mean. The [methods](Vugg-methods.md#faroe-islands) preserve both.
+
+Data from the Faroese Environment Agency, Umhvørvisstovan: Lendiskort, Bygdir, FO_DTM_2009_10m, downloaded 25 December 2026. [Terms](https://www.foroyakort.fo/um-foeroyakort/terms-and-conditions-in-english) · [Quarry outlines](Vugg-Faroes.geojson) · [Source register](Vugg-regional-sources.csv)
+
 ## Where the road reports lead
 
 [Explore Saleimoa](https://syntaxswine.github.io/mineral-globe/#mine/PAC-9) on Upolu, Samoa. A [2017 road plan, Figure 2.2](https://documents1.worldbank.org/curated/en/918821522279532603/pdf/171201-CRWCR-ESIA-P126504.pdf#page=28) marks four quarries. The grid locates each symbol, whose width represents about two kilometres. The [location register](Vugg-Upolu.csv) preserves pixels, controls and the runway cross-check. Saleimoa and Alafua have matching aviation accounts. Seven later accounts still need site plans.
 
-[Browse community quarry outlines](https://syntaxswine.github.io/mineral-globe/#quarries) or [compare Samoa](https://syntaxswine.github.io/mineral-globe/#quarries/WS). The separate layer shows 214 latest available outlines from a 20-area pilot. Six areas have community outlines and no inventory label. Each shape links to its edit history. A new outline can represent an old quarry. [31 features await boundary checks](Vugg-OSM-review.csv).
+[Browse community quarry outlines](https://syntaxswine.github.io/mineral-globe/#quarries) or [compare Samoa](https://syntaxswine.github.io/mineral-globe/#quarries/WS). The separate layer shows 223 latest available outlines from a 20-area pilot. Five areas have community outlines and no inventory label. Each shape links to its edit history. A new outline can represent an old quarry. [22 features await boundary checks](Vugg-OSM-review.csv).
 
 [© OpenStreetMap contributors](https://www.openstreetmap.org/copyright) · [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/) · [Dated Geofabrik extracts](Vugg-OSM-extracts.csv) · [Download the complete community layer](Vugg-OSM-quarries.geojson) · [Methods](Vugg-methods.md#community-quarry-outlines)
 
@@ -20,7 +28,7 @@ Spin the globe by dragging. Zoom with the wheel or two fingers. Gold dots show o
 
 [Explore a Timor-Leste licence](https://syntaxswine.github.io/mineral-globe/#mine/TLM-7). All [seven outlines](Vugg-Timor-areas.csv) preserve the source vertex order. Ten awards share seven coordinate panels. The yearbook’s unnamed river workings remain unassigned. In Mauritius, a [surveyed property](https://syntaxswine.github.io/mineral-globe/#mine/MUS-1) includes a quarry and processing works. Its centroid cannot locate an individual working face.
 
-[Review all 14 decisions](Vugg-Island-review.csv) or [check the grids and original tables](Vugg-methods.md#three-island-inventories). Samoa brings coverage to **202 of 249** reference labels. A licence or application establishes a documentary lead. Evidence of extraction is a separate question.
+[Review all 14 decisions](Vugg-Island-review.csv) or [check the grids and original tables](Vugg-methods.md#three-island-inventories). The Faroese areas bring coverage to **203 of 249** reference labels. A licence or application establishes a documentary lead. Evidence of extraction is a separate question.
 
 ## Svalbard, the Maltese quarries and Trepča
 
@@ -97,9 +105,9 @@ The [survey register](Vugg-islands.csv) preserves 73 references behind 36 map re
 
 [Inspect Tuvatu’s trapped fluids](https://syntaxswine.github.io/mineral-globe/#tuvatu). Search **00TV-134bF** to compare stage 3 quartz with stage 4 sphalerite in the same sample ID. [62 table lines](Vugg-Tuvatu-inclusions.csv) contain 46 salinities expressed as wt% NaCl equivalent. [Five stages](Vugg-Tuvatu-stages.csv) follow the authors’ interpretation. Fluorite stays outside the chronology. [The location and table audit](Vugg-methods.md#tuvatu-fiji) explains why the Fiji property reference cannot locate individual samples.
 
-[Compare source labels, map positions and yearbook records](https://syntaxswine.github.io/mineral-globe/#coverage). Of 249 countries and territories, **202** have a public inventory label, **204** have mapped interiors and **162** have 2024 yearbook listings. Kosovo has a separate supplemental row. The [country register](Vugg-country-coverage.csv) has **41** reference labels empty across all three views. **42** remain on the gap list after the [boundary review](Vugg-IGN-boundaries.csv) rules out the apparent Monaco point. No area is marked complete.
+[Compare source labels, map positions and yearbook records](https://syntaxswine.github.io/mineral-globe/#coverage). Of 249 countries and territories, **203** have a public inventory label, **205** have mapped interiors and **162** have 2024 yearbook listings. Kosovo has a separate supplemental row. The [country register](Vugg-country-coverage.csv) has **40** reference labels empty across all three views. **41** remain on the gap list after the [boundary review](Vugg-IGN-boundaries.csv) rules out the apparent Monaco point. No area is marked complete.
 
-[Search the 2024 USGS yearbook](https://syntaxswine.github.io/mineral-globe/#yearbook) by company, locality, commodity or facility ID. [7,964 commodity entries](Vugg-Yearbook.csv) cover 6,380 IDs. Two have reviewed positions in [Greenland](Vugg-Greenland.csv), 14 in [Latvia](Vugg-Latvia.csv), one at [Gold Ridge](https://syntaxswine.github.io/mineral-globe/#mine/SB-1) and one at [Tuvatu](https://syntaxswine.github.io/mineral-globe/#mine/PAC-7). Four have [Trinidad application references](Vugg-Trinidad-notices.csv). The other 6,358 remain unplaced in this inventory. Compare [2,086 map exceptions](Vugg-point-review.csv) with the [selection and location rules](Vugg-methods.md#world-coverage-by-source-label).
+[Search the 2024 USGS yearbook](https://syntaxswine.github.io/mineral-globe/#yearbook) by company, locality, commodity or facility ID. [7,964 commodity entries](Vugg-Yearbook.csv) cover 6,380 IDs. Two have reviewed positions in [Greenland](Vugg-Greenland.csv), 14 in [Latvia](Vugg-Latvia.csv), one at [Gold Ridge](https://syntaxswine.github.io/mineral-globe/#mine/SB-1) and one at [Tuvatu](https://syntaxswine.github.io/mineral-globe/#mine/PAC-7). Four have [Trinidad application references](Vugg-Trinidad-notices.csv). The other 6,358 remain unplaced in this inventory. Compare [2,097 map exceptions](Vugg-point-review.csv) with the [selection and location rules](Vugg-methods.md#world-coverage-by-source-label).
 
 [Inspect Ivigtut’s 17 fluid groups](https://syntaxswine.github.io/mineral-globe/#ivigtut). Quartz overgrew siderite fragments, but we cannot link that event to a specific leachate. The [reported concentrations](Vugg-Ivigtut.csv) depend on average salinity. The indexed table is preserved for checking against the original PDF, which remains unavailable locally.
 
@@ -194,7 +202,7 @@ Open **Check precursor broths** and pick a scenario. Every initial field has a f
 
 ## Coverage
 
-The public snapshot includes **286,522 mine and quarry records**, of which **137,659** carry an identified geographic label other than United States, including separately listed territories. One has no country. Survey coverage is uneven. Records can overlap across inventories. An abandoned or historic working may lack evidence of production. Blank commodities and dates remain unknown.
+The public snapshot includes **286,553 mine and quarry records**, of which **137,690** carry an identified geographic label other than United States, including separately listed territories. One has no country. Survey coverage is uneven. Records can overlap across inventories. An abandoned or historic working may lack evidence of production. Blank commodities and dates remain unknown.
 
 There are **280 reviewed growth observations across 134 mineral pairs and 52 records**. Each arrow has a local scope. A plus sign leaves the order unresolved. Some claims share a source passage. The 529 growth links include 245 rows with an identifiable host stage. Trapping can occur after host growth. No simulator recipes were changed.
 
