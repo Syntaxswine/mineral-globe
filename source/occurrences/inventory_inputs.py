@@ -1,5 +1,15 @@
 """Frozen inputs to the regional inventories and Spanish survey reviews."""
 INPUTS = {
+    "gs-cap.xml": "https://gs.geoscience.nsw.gov.au/geoserver/ows?service=wfs&version=2.0.0&request=GetCapabilities",
+    "gs-terms.html": "https://www.resources.nsw.gov.au/geological-survey/minview",
+    "gs-guide.pdf": "https://www.resources.nsw.gov.au/sites/default/files/2022-11/user-guide-using-web-services-wms-and-wfs.pdf",
+    "gs-mine-hits.xml": "https://gs.geoscience.nsw.gov.au/geoserver/ows?service=wfs&version=2.0.0&request=GetFeature&typeNames=erl:MineView&resultType=hits",
+    "gs-occ-hits.xml": "https://gs.geoscience.nsw.gov.au/geoserver/ows?service=wfs&version=2.0.0&request=GetFeature&typeNames=erl:MineralOccurrenceView&resultType=hits",
+    "gs-com-hits.xml": "https://gs.geoscience.nsw.gov.au/geoserver/ows?service=wfs&version=2.0.0&request=GetFeature&typeNames=erl:CommodityResourceView&resultType=hits",
+    "gs-mine.json": "https://gs.geoscience.nsw.gov.au/geoserver/ows?service=wfs&version=2.0.0&request=GetFeature&typeNames=erl:MineView&outputFormat=application%2Fjson",
+    "gs-occ.json": "https://gs.geoscience.nsw.gov.au/geoserver/ows?service=wfs&version=2.0.0&request=GetFeature&typeNames=erl:MineralOccurrenceView&outputFormat=application%2Fjson",
+    "gs-com.json": "https://gs.geoscience.nsw.gov.au/geoserver/ows?service=wfs&version=2.0.0&request=GetFeature&typeNames=erl:CommodityResourceView&outputFormat=application%2Fjson",
+    "gs-carr.json": "https://api.crossref.org/works/10.3749/canmin.46.1.73",
     "prif.pdf": "https://www.theprif.org/sites/theprif.org/files/documents/PRIF-Aggregates-Report_final.pdf",
     "pac-runways.csv": "https://raw.githubusercontent.com/davidmegginson/ourairports-data/0923161ce2b82aa6eb3f6342c404ecd1ea5d0874/runways.csv",
     "pac-vav.pdf": "https://tongaairports.com/wp-content/uploads/2013/10/1.-Vavau-EMP-Report.pdf",

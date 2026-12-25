@@ -40,7 +40,7 @@ def verify(data,rows,table):
             code=d['point_code']
         assert not code or code in world
         spatial[code]+=1
-    assert spatial['']==data['pointUnassigned']==1226
+    assert spatial['']==data['pointUnassigned']==1253
     for code,d in world.items():
         assert (d['point_records'],d['yearbook_rows'],d['yearbook_ids'],d['placed_ids'],d['unplaced_ids'])==(
             spatial[code],n[code],len(ids[code]),len(placed[code]),len(ids[code]-placed[code]))
@@ -152,4 +152,4 @@ def verify(data,rows,table):
             d=ions[int(a['locator'].split()[-1])-1]
             assert a['reported_text']==d[a['analyte']] and a['sample']==d['sample'] and not a['numeric_value']
         assert not any(r['source']=='Kohler07' for r in table('Vugg-broth-checks.csv'))
-    print('Reconciled 6,380 facility IDs, 2,042 position exceptions, 4,464 Latvian features, Greenland survey references and 17 grouped fluid rows.')
+    print('Reconciled 6,380 facility IDs, 2,069 position exceptions, 4,464 Latvian features, Greenland survey references and 17 grouped fluid rows.')

@@ -224,6 +224,11 @@
 !/source/occurrences/associations.js
 !/source/occurrences/mines.js
 !/source/occurrences/pacific.py
+!/source/occurrences/gsnsw.py
+!/source/occurrences/check_gsnsw.py
+!/Vugg-NSW*.csv
+!/Vugg-Broken-Hill.csv
+!/NSW-survey.zip
 !/source/occurrences/check_pacific.py
 !/Vugg-Pacific-*.csv
 !/Vugg-Tuvatu-*.csv

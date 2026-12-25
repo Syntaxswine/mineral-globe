@@ -10,7 +10,7 @@ const mineResearch=(()=>{
    '<h3>Three views of public coverage</h3><div class="worldTotals">'+
    [['public_records','Source labels'],['point_records','Map interiors'],['yearbook_ids','Yearbook IDs']].map(([key,t])=>'<div><strong>'+count(key)+' / 249</strong><small>'+t+'</small></div>').join('')+'</div>'+
    '<p>Counts overlap. A blank means no evidence in that view. Kosovo (XK) appears separately from the 249 reference labels. No country is certified complete. The only map hit in Monaco belongs to La Turbie, France. The boundary review keeps Monaco on the research list.</p>'+
-   '<p>Separate satellite screen · 73,913 land footprints, including 69,871 with no public position inside. A dump, plant or pond can have its own outline. These counts never add mines to the three totals.</p>'+
+   '<p>Separate satellite screen · 73,913 land footprints, including 69,798 with no public position inside. A dump, plant or pond can have its own outline. These counts never add mines to the three totals.</p>'+
    link(docs+'Vugg-footprint-coverage.csv','Satellite comparison by area')+
    '<details><summary>How to read the three counts</summary><p>Labels follow the inventory, sometimes a parent country. One blank label and one joint Russia–Kazakhstan entry have no single country. MRDS is historical, WU is annual production. GeoNames (GAZ) points identify named features. They still need independent review.</p>'+
    '<p>Map counts test only the first coordinate against Natural Earth 1:10m map units. '+num(data.pointUnassigned)+' records have no single listed interior. Coastlines, borders and coordinates can differ. This check leaves all original names and points intact.</p>'+
