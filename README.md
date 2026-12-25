@@ -6,6 +6,12 @@ Spin the globe by dragging. Zoom with the wheel or two fingers. Gold dots show o
 
 [Rock Bot’s roadmap](ROADMAP.md) describes a future atlas of geological arguments, with a hypothesis workbench and linked geological, evidence and model timelines.
 
+## World coverage and the Bukuka archive
+
+[Browse 249 countries and territories](https://syntaxswine.github.io/mineral-globe/#coverage) by number of records, contributing inventories and missing commodities. [The public register](Vugg-country-coverage.csv) has **160 labels with records and 89 without**. A blank can reflect the reporting geography. No country is marked complete.
+
+[Follow pit 18 at Bukuka](https://syntaxswine.github.io/mineral-globe/#bukuka). A 1964 figure identifies **sample 3/56** from pit 18. The 2019 quartz sample Buk-4 shares a mineral association, but the paper gives no working number. Compare [the archive](Vugg-Bukuka-trace.csv), [three historical tungsten workings](Vugg-Kukulbey-mines.csv) and [23 inclusion groups](Vugg-Kukulbey.csv) with the [evidence and limitations](Vugg-methods.md#bukuka-and-the-kukulbey-district). Gas identifications are qualitative. The pins represent study areas.
+
 ## Follow the survey evidence
 
 Explore [Ayala/Aiara before and after Maroño Dam](https://syntaxswine.github.io/mineral-globe/#overlaps/CVC-1115). Compare the 1970 map, pre- and post-dam photographs, rural parcels and a terrain profile. The valley flooded. Both recorded points appear on land, and the original quarry floor is still unknown. [Map and water evidence](Vugg-Ayala.csv) · [methods and limits](Vugg-methods.md#ayala-and-the-shoreline).
@@ -95,9 +101,9 @@ Open **Check precursor broths** and pick a scenario. Every initial field has a f
 
 ## Coverage
 
-The public snapshot includes **263,475 mine and quarry records**, of which **114,640** have an identified country outside the US. One has no country. Survey coverage is uneven. Records can overlap across inventories. An abandoned or historic working may lack evidence of production. Blank commodities and dates remain unknown.
+The public snapshot includes **263,478 mine and quarry records**, of which **114,643** have an identified country outside the US. One has no country. Survey coverage is uneven. Records can overlap across inventories. An abandoned or historic working may lack evidence of production. Blank commodities and dates remain unknown.
 
-There are **255 reviewed growth observations across 123 mineral pairs and 48 records**. Each arrow has a local scope. A plus sign leaves the order unresolved. Some claims share a source passage. The 506 growth links include 245 rows with an identifiable host stage. Trapping can occur after host growth. No simulator recipes were changed.
+There are **272 reviewed growth observations across 128 mineral pairs and 51 records**. Each arrow has a local scope. A plus sign leaves the order unresolved. Some claims share a source passage. The 529 growth links include 245 rows with an identifiable host stage. Trapping can occur after host growth. No simulator recipes were changed.
 
 Of **184 simulator entries**, 91 have host-specific observations, eight have only pooled evidence and 85 still lack a linked study. Just 32 have numeric analyte data of any kind. The [90-mineral review](Vugg-90-search.csv) adds native copper gas chemistry from Russia, a tennantite observation without chemistry and mixed USGS extracts involving bismuthinite, marcasite and chalcocite. None establishes a dissolved broth. Search results include incomplete coverage and the [reasons for exclusions](Vugg-screen-hits.csv).
 

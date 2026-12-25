@@ -317,3 +317,9 @@ label{min-height:24px;font-size:14px}label i{width:10px;height:10px;border-radiu
 #ptArea{width:220px;height:auto;stroke:none}
 #ovBody .esProof>svg{height:auto;stroke:none}
 .ayFrame svg{stroke:none}
+
+.atlasAudit article,.atlasAudit details{padding:10px 0;border-top:1px solid #80949c55;overflow-wrap:anywhere}
+.atlasAudit article strong{margin-right:8px}
+.atlasAudit summary{cursor:pointer;color:#9cddce;line-height:1.55}
+.atlasAudit small{display:block;margin:5px 0}
+.atlasAudit input{min-width:0;width:100%;box-sizing:border-box;color:inherit;background:#0b1721;border:1px solid #537076;border-radius:5px;padding:8px}

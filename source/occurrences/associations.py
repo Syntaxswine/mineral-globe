@@ -112,7 +112,7 @@ leads=[
  ('MED','62220','geosciences8120444','Sasa, North Macedonia. Verify the section and paragenetic stage.')
 ]
 leads.extend(('Paper',key,fieldwork.papers[key][0],fieldwork.papers[key][6])
-             for key in ('Zingg25','Oberaar25','Machow','Savda','Gerstenegg','Nenthead','Naica','Corrida','Taymet','Shulu-S1','Hadamengou','Koka','Blagodatnoye','Ulug-Sair','Dobroe','Konduyak','Pervomaiskoe','Prokop','Svetlinsk'))
+             for key in ('Zingg25','Oberaar25','Machow','Savda','Gerstenegg','Nenthead','Naica','Corrida','Taymet','Shulu-S1','Hadamengou','Koka','Blagodatnoye','Ulug-Sair','Dobroe','Konduyak','Pervomaiskoe','Prokop','Svetlinsk','Bukuka','Belukha-East','Antonovogora'))
 links=defaultdict(list);audits=[];unique=set()
 obs=list(rows('Vugg-inclusions.csv'))
 checks={(r['source'],r['locator']):r for r in rows('Vugg-broth-checks.csv')}

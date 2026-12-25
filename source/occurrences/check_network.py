@@ -16,14 +16,18 @@ def check_pdf_pages(claims):
         if not path.endswith('.pdf'):continue
         if path not in readers:readers[path]=PdfReader(path)
         printed=int(re.search(r'\bp\. (\d+)',c['locator'])[1])
-        page=printed-{'Taymet-Cu':77,'Sims-Erebus':234,'tsumeb':77,'Machow25':0,'Zingg25':0,'Gerstenegg':-11,'Rosia':0}[c['linked_study']]
+        page=printed-{'Taymet-Cu':77,'Sims-Erebus':234,'tsumeb':77,'Machow25':0,'Zingg25':0,'Gerstenegg':-11,'Rosia':0,'Ontoev64':133,'Bukuka19':89,'Belukha19':89,'Anton19':89}[c['linked_study']]
         assert 1<=page<=len(readers[path].pages)
         if (path,page) not in pages:
-            content=readers[path].pages[page-1].extract_text()
+            if '/kukulbey/' in path:
+                import subprocess
+                content=subprocess.check_output(['pdftotext','-layout','-enc','UTF-8','-f',str(page),'-l',str(page),path,'-'],
+                                                stderr=subprocess.DEVNULL).decode().replace(chr(26),'-')
+            else:content=readers[path].pages[page-1].extract_text()
             pages[path,page]=hashlib.sha256(' '.join(content.split()).encode()).hexdigest()
         assert pages[path,page]==c['passage_sha256'],c['claim']
         checked+=1
-    assert checked==48
+    assert checked==65
     print('PDF passage hashes',checked,'claims across',len(pages),'pages')
 
 def check_vent_counts():

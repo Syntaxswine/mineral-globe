@@ -146,6 +146,13 @@
 !/source/occurrences/ireland.py
 !/source/occurrences/ga_mines.py
 !/source/occurrences/anchors.py
+!/source/occurrences/kukulbey.py
+!/source/occurrences/kukulbey.js
+!/source/occurrences/check_kukulbey.py
+!/Vugg-Kukulbey-mines.csv
+!/Vugg-Bukuka-trace.csv
+!/Vugg-Kukulbey.csv
+!/Vugg-country-coverage.csv
 !/source/occurrences/broth.py
 !/source/occurrences/broth.js
 !/source/occurrences/ontario_tiles.py

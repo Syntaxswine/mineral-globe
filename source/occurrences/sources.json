@@ -3226,6 +3226,66 @@
     ],
     "download": "https://mdpi-res.com/d_attachment/minerals/minerals-12-00712/article_deploy/minerals-12-00712.xml"
   },
+  "Bukuka19": {
+    "place": "Bukuka",
+    "country": "Russia",
+    "title": "Redina, Mokrushnikov & Redin (2019) · Kukulbey · 10.18799/24131830/2019/9/2258",
+    "url": "https://earchive.tpu.ru/jspui/bitstream/11683/56000/1/bulletin_tpu-2019-v330-i9-08.pdf#page=7",
+    "lookup": "p. 96, count data lines from 1. Sample context pp. 94, 96–97.",
+    "files": [
+      {
+        "file": "literature/kukulbey/redina19.pdf",
+        "bytes": 2388787,
+        "sha256": "9f448afa66852cb57be897a8e4c730fd9cf41597a2cd1ed4427c6cf3bb45b9a8"
+      }
+    ],
+    "download": "https://earchive.tpu.ru/jspui/bitstream/11683/56000/1/bulletin_tpu-2019-v330-i9-08.pdf"
+  },
+  "Belukha19": {
+    "place": "Belukha",
+    "country": "Russia",
+    "title": "Redina, Mokrushnikov & Redin (2019) · Kukulbey · 10.18799/24131830/2019/9/2258",
+    "url": "https://earchive.tpu.ru/jspui/bitstream/11683/56000/1/bulletin_tpu-2019-v330-i9-08.pdf#page=7",
+    "lookup": "p. 96, count data lines from 1. Sample context pp. 94, 96–97.",
+    "files": [
+      {
+        "file": "literature/kukulbey/redina19.pdf",
+        "bytes": 2388787,
+        "sha256": "9f448afa66852cb57be897a8e4c730fd9cf41597a2cd1ed4427c6cf3bb45b9a8"
+      }
+    ],
+    "download": "https://earchive.tpu.ru/jspui/bitstream/11683/56000/1/bulletin_tpu-2019-v330-i9-08.pdf"
+  },
+  "Anton19": {
+    "place": "Antonovogora",
+    "country": "Russia",
+    "title": "Redina, Mokrushnikov & Redin (2019) · Kukulbey · 10.18799/24131830/2019/9/2258",
+    "url": "https://earchive.tpu.ru/jspui/bitstream/11683/56000/1/bulletin_tpu-2019-v330-i9-08.pdf#page=7",
+    "lookup": "p. 96, count data lines from 1. Sample context pp. 94, 96–97.",
+    "files": [
+      {
+        "file": "literature/kukulbey/redina19.pdf",
+        "bytes": 2388787,
+        "sha256": "9f448afa66852cb57be897a8e4c730fd9cf41597a2cd1ed4427c6cf3bb45b9a8"
+      }
+    ],
+    "download": "https://earchive.tpu.ru/jspui/bitstream/11683/56000/1/bulletin_tpu-2019-v330-i9-08.pdf"
+  },
+  "Ontoev64": {
+    "place": "Bukuka and Belukha",
+    "country": "Russia",
+    "title": "D. O. Ontoev (1964) · Fersman Museum Transactions 15, 134–153",
+    "url": "https://fmm.ru/images/e/e4/TMM_1964_15_Ontoev.pdf#page=4",
+    "lookup": "pp. 135–137, Fig. 2 and text on bismuthinite generations",
+    "files": [
+      {
+        "file": "literature/kukulbey/ontoev64.pdf",
+        "bytes": 2540290,
+        "sha256": "178fdd56cfee266c20e2d200f62f32db9e5daa48eb0225aef2b90e8dfdb03748"
+      }
+    ],
+    "download": "https://fmm.ru/images/e/e4/TMM_1964_15_Ontoev.pdf"
+  },
   "min12040410": {
     "place": "Shulu Sag · S1 core",
     "country": "China",

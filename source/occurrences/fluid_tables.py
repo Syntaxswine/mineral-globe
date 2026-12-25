@@ -31,6 +31,8 @@ def collect():
     krupka()
     ulug()
     pervomaiskoe()
+    import kukulbey
+    kukulbey.collect()
     shulu()
     kola()
     hadamengou()

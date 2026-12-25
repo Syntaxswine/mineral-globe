@@ -3,7 +3,7 @@ from pathlib import Path
 import re,json,hashlib,xml.etree.ElementTree as et
 from collections import Counter,defaultdict
 from pypdf import PdfReader
-import fieldwork
+import fieldwork,kukulbey
 
 def build(index,sites,raw,terms,registry,ref,pul,audits,write,sha):
     rocks=defaultdict(list)
@@ -12,6 +12,9 @@ def build(index,sites,raw,terms,registry,ref,pul,audits,write,sha):
     growth=defaultdict(list)
     rows=[];studyrows=[];sources={};inputs={}
     pdf={'Zingg25':'literature/grimsel/gnos25.pdf','Machow25':'literature/machow25.pdf','Gerstenegg':'literature/swiss85.pdf','Taymet-Cu':'literature/tay22.pdf','Rosia':'literature/enargite.pdf','tsumeb':'literature/tsumeb.pdf','Sims-Erebus':'literature/erebus22.pdf'}
+    east={s[2]:kukulbey.red for s in kukulbey.sites}
+    east['Ontoev64']=kukulbey.on
+    pdf.update({k:(kukulbey.base/v).as_posix() for k,v in east.items()})
     def locality(src,code,study='',scope=''):
         nonlocal i,r,paper,limit,material
         i=index[src,code];r=sites[i];paper=study;limit=scope
@@ -19,6 +22,10 @@ def build(index,sites,raw,terms,registry,ref,pul,audits,write,sha):
         path='minfile-bc.accdb' if src=='BC' else pdf.get(study,'literature/'+study+'.xml')
         if path not in inputs:inputs[path]=sha(path)
         if study in pdf:
+            if study in east:
+                assert inputs[path]==registry[study]['files'][0]['sha256']
+                sources[study]={j:kukulbey.passage(east[study],j) for j in ([3,4] if study=='Ontoev64' else [5,7,8])}
+                return
             if study=='Sims-Erebus':
                 d=PdfReader(path)
                 sources[study]={5:' '.join(d.pages[4].extract_text().split())}
@@ -41,6 +48,10 @@ def build(index,sites,raw,terms,registry,ref,pul,audits,write,sha):
             ((cid,mid,ps),)=rocks[code]
             path='minfile-bc.accdb';url=ref(r);p=ps[loc-1]
             pin=f'Capsule geology ¶{loc} · C08_ID {cid} · MINFILE_ID {mid}'
+        elif paper in east:
+            path=pdf[paper];url=kukulbey.url(east[paper],loc);p=sources[paper][loc]
+            credit,offset=('Ontoev (1964)',133) if paper=='Ontoev64' else ('Redina et al. (2019)',89)
+            pin=f'{credit} · p. {loc+offset} · PDF p. {loc}'
         elif paper=='Sims-Erebus':
             path=pdf[paper];url=fieldwork.erebus;p=sources[paper][loc]
             pin='Sims et al. · p. 239 · Fig. 2 · BSE and Ca maps'
@@ -59,7 +70,11 @@ def build(index,sites,raw,terms,registry,ref,pul,audits,write,sha):
         order='unordered' if kind in ['Shared stage','Rim contact','Mixed order','Enclosed grain','Conflicting descriptions'] else 'tentative' if kind in ('Tentative','Typical sequence','Overlapping stages') else 'earlier to later'
         ident=f'{src}/{code}/{len(growth[i])+1:02}'
         digest=hashlib.sha256(p.encode()).hexdigest()
-        if paper=='Taymet-Cu':
+        if paper in east:
+            stems=dict(quartz='кварц',beryl='берилл',topaz='топаз',bismuthinite='висмутин',wolframite='вольфрамит',
+                       sphalerite='сфалерит',pyrite='пирит',chalcopyrite='халькопирит',galena='галенит',molybdenite='молибденит')
+            assert all(stems[k] in p.lower() for k in (a,b)),(a,b,loc)
+        elif paper=='Taymet-Cu':
             stems=dict(native_copper='мед',quartz='кварц',datolite='датолит',calcite='кальцит',
                        feldspar='полевого',cuprite='куприт',chrysocolla='хризоколл',malachite='малахит')
             assert all(stems[k] in p.lower() for k in (a,b))
@@ -357,6 +372,27 @@ def build(index,sites,raw,terms,registry,ref,pul,audits,write,sha):
     edge('calcite','powellite','Shared stage',('4.2.7',1),'Both late minerals belong to stage III. Internal order left open.','Cal III','Stage III')
     for mineral,phase in [('calcite','Cal III'),('powellite','Stage III')]:
         edge(mineral,'apophyllite','Stage order',('4.2.7',1),'Apophyllite closes the general sequence. Individual specimens can have multiple apophyllite generations (Table 2, JAL-16B).',phase,'Apo')
+    for _,key,study,*_ in kukulbey.sites:
+        locality('Paper',key,study,'Same sample block only. Ranges summarize groups. Host growth timing unresolved. No assignment to a numbered pit.')
+        for (_,src,sample,num,roman,rock),other in zip(kukulbey.blocks,
+                ('wolframite','beryl','galena','bismuthinite','topaz','molybdenite','pyrite')):
+            if src!=study:continue
+            note=' Prose uses '+roman+' on p. 94.' if study=='Bukuka19' and num in ('1','2') else ''
+            edge('quartz',other,'Shared stage',7,sample+' • '+rock+'. Internal order open.'+note,
+                 sample,sample,'Table notes • association '+num)
+        if study!='Anton19':
+            early,late=('beryl','Buk-1') if study=='Bukuka19' else ('topaz','Bel-1–2')
+            edge(early,'quartz','Tentative',8,'Authors suggest that wolframite-bearing quartz veins followed the greisens. This district model cannot time an individual fluid.',
+                 'Greisen','Vein quartz','Discussion • right column')
+    locality('Paper','Bukuka','Ontoev64','Pooled Bukuka and Belukha textures. No linkage to pit 18, Fig. 2 samples or 2019 inclusion groups.')
+    for b in ('quartz','pyrite','sphalerite','chalcopyrite'):
+        edge('bismuthinite',b,'Stage order',3,'Prismatic bismuthinite II predates the bulk of the cementing quartz and sulfides. Earlier occurrences remain possible.',
+             'Bismuthinite II','Main cement','Final paragraph')
+    locality('Paper','Belukha-East','Ontoev64','Proposed sequence especially evident in lower Belukha levels. No specimen match to modern fluids.')
+    for a,b in [('quartz','sphalerite'),('sphalerite','pyrite'),('pyrite','bismuthinite'),('bismuthinite','chalcopyrite')]:
+        edge(a,b,'Tentative',4,'Proposed late sequence after quartz and wolframite. Pyrrhotite intervenes between pyrite and bismuthinite III.',
+             'Bismuthinite III' if a=='bismuthinite' else a.title(),'Bismuthinite III' if b=='bismuthinite' else b.title(),
+             'First paragraph below Fig. 2')
     write('Vugg-paragenesis.csv','claim site_source record_id site country record_url mineral_a generation_a mineral_b generation_b order evidence model observation locator citation input input_sha256 passage_sha256 linked_study chemistry_limit',rows)
     for site,claims in growth.items():
         study=claims[0]['study']
@@ -365,11 +401,14 @@ def build(index,sites,raw,terms,registry,ref,pul,audits,write,sha):
         for v in audits:
             if v[:2]!=[src,code] or v[6]!=study:continue
             host=v[5]
-            related=[e for e in claims if host in (e['a'],e['b'])]
+            related=[e for e in claims if e['study']==study and host in (e['a'],e['b'])]
             if not related:continue
             stage=''
             vein=''
-            if study=='Zingg25':
+            if study in east:
+                related=[e for e in related if e['kind']=='Shared stage' and e['early']==v[9]]
+                assert len(related)==1
+            elif study=='Zingg25':
                 stage=v[9].split(' · ')[0]
                 related=[e for e in related if e['early']==stage]
                 assert related and host=='quartz'

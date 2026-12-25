@@ -80,6 +80,16 @@ papers={
    'Volcano reference only · Sims et al. pp. 238–240, Fig. 2. Anorthoclase is a Na–K feldspar in phonolitic magma. Melt inclusions are separate from aqueous inclusion chemistry.',
    'feldspar apatite magnetite')
 }
+import kukulbey
+for _,key,study,box,bounds,name,*_ in kukulbey.sites:
+    minerals={'Bukuka':'beryl molybdenite galena bismuthinite sphalerite chalcopyrite',
+              'Belukha-East':'topaz molybdenite chalcopyrite bismuthinite sphalerite',
+              'Antonovogora':''}[key]
+    note='Redina et al. Fig. 1 box '+box+' centre, km scale. Deposit assemblages pp. 94, 96–97. No pit assignment.'
+    if key!='Antonovogora':
+        note+=' Includes broader sulfide assemblages from Ontoev (1964) pp. 136–137. Same specimen unresolved. '+kukulbey.url(kukulbey.on,3)
+    papers[key]=(study,name+' · Kukulbey','Russia',*kukulbey.centre(bounds),kukulbey.url(kukulbey.red,4),
+                 note,'quartz wolframite pyrite '+minerals)
 def register(sites,extra,raw,member,registry,write):
     records=[]
     for code,(study,name,country,x,y,where,locate,keys) in papers.items():

@@ -1,5 +1,12 @@
 """Frozen inputs to the regional inventories and Spanish survey reviews."""
 INPUTS = {
+    "literature/kukulbey/ontoev64.pdf": "https://fmm.ru/images/e/e4/TMM_1964_15_Ontoev.pdf",
+    "literature/kukulbey/redina19.pdf": "https://earchive.tpu.ru/jspui/bitstream/11683/56000/1/bulletin_tpu-2019-v330-i9-08.pdf",
+    "literature/kukulbey/museum20.pdf": "https://fmm.ru/images/6/60/Kasatkin_1_2020-2_rus.pdf",
+    "literature/kukulbey/review25.pdf": "https://journal-vniispk.ru/0016-7770/article/download/285856/263435",
+    "literature/kukulbey/tungsten88.pdf": "https://stacks.cdc.gov/view/cdc/220202/cdc_220202_DS1.pdf",
+    "literature/kukulbey/country-list.csv": "https://raw.githubusercontent.com/datasets/country-list/main/data.csv",
+    "literature/kukulbey/country-package.yml": "https://raw.githubusercontent.com/datasets/country-list/main/datapackage.yml",
     "ay-mdt5.tif": "https://servicios.idee.es/wcs-inspire/mdt?SERVICE=WCS&VERSION=2.0.1&REQUEST=GetCoverage&COVERAGEID=Elevacion25830_5&SUBSET=X(494900,495300)&SUBSET=Y(4766000,4766400)&FORMAT=image/tiff",
     "ay-plan.pdf": "https://www.chcantabrico.es/documents/20143/83486/sequia_anexo1.pdf/53b48d3f-8489-3796-9b00-e52980be476d",
     "marono.pdf": "https://www.euskadi.eus/contenidos/informacion/plan_hidrologico_2022_2027/eu_def/adjuntos/Anejo-01_Masas-artificiales-y-muy-modificadas_20221129.pdf",
