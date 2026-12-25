@@ -50,7 +50,7 @@ CO,Colombia,Colombia,679,0,MRDS 654 · LAC 17 · WU 4 · PH 4,Multiple inventori
 KM,Comoros,,0,0,,No rows,country-list,0,0,0,0,0
 CG,Congo,Congo (Brazzaville),3,0,MRDS 2 · AFR 1,Multiple inventories,country-list,3,15,23,0,15
 CD,"Congo, The Democratic Republic of the",Congo (Kinshasa),3569,4,COD 3468 · AFR 48 · MRDS 42 · WU 11,Multiple inventories,country-list,3570,105,161,0,105
-CK,Cook Islands,,0,0,,No rows,country-list,0,0,0,0,0
+CK,Cook Islands,Cook Islands,2,0,PAC 2,Single inventory,country-list,2,0,0,0,0
 CR,Costa Rica,Costa Rica,135,0,MRDS 130 · LAC 5,Multiple inventories,country-list,132,4,4,0,4
 HR,Croatia,Croatia,5,0,EUR 3 · MRDS 2,Multiple inventories,country-list,5,32,34,0,32
 CU,Cuba,Cuba,235,0,MRDS 223 · LAC 11 · WU 1,Multiple inventories,country-list,234,6,8,0,6
@@ -72,7 +72,7 @@ SZ,Eswatini,Swaziland,11,0,MRDS 7 · AFR 4,Multiple inventories,country-list,11,
 ET,Ethiopia,Ethiopia,45,0,AFR 34 · MRDS 11,Multiple inventories,country-list,41,32,51,0,32
 FK,Falkland Islands (Malvinas),,0,0,,No rows,country-list,0,0,0,0,0
 FO,Faroe Islands,,0,0,,No rows,country-list,0,0,0,0,0
-FJ,Fiji,Fiji,3,0,ASI 2 · MRDS 1,Multiple inventories,country-list,3,5,7,0,5
+FJ,Fiji,Fiji,4,0,ASI 2 · PAC 1 · MRDS 1,Multiple inventories,country-list,4,5,7,1,4
 FI,Finland,Finland,87,0,MRDS 61 · EUR 21 · WU 4 · PH 1,Multiple inventories,country-list,86,26,44,0,26
 FR,France,France,8508,6722,IGN 5334 · ICPE 2078 · FGE 349 · BFC 274 · MRDS 242 · BRE 211 · EUR 16 · PH 4,Multiple inventories,country-list,8359,108,111,0,108
 GF,French Guiana,French Guiana,91,88,IGN 91,Single inventory,country-list,171,6,6,0,6
@@ -160,7 +160,7 @@ NZ,New Zealand,New Zealand,150,0,MRDS 132 · ASI 15 · WU 3,Multiple inventories
 NI,Nicaragua,Nicaragua,40,0,MRDS 38 · LAC 2,Multiple inventories,country-list,41,5,5,0,5
 NE,Niger,Niger,12,0,MRDS 7 · AFR 5,Multiple inventories,country-list,13,8,9,0,8
 NG,Nigeria,Nigeria,38,0,AFR 33 · MRDS 5,Multiple inventories,country-list,37,81,89,0,81
-NU,Niue,,0,0,,No rows,country-list,0,0,0,0,0
+NU,Niue,Niue,2,0,PAC 2,Single inventory,country-list,2,0,0,0,0
 NF,Norfolk Island,,0,0,,No rows,country-list,0,0,0,0,0
 MK,North Macedonia,Macedonia,13,0,EUR 7 · MRDS 6,Multiple inventories,country-list,13,19,27,0,19
 MP,Northern Mariana Islands,Northern Mariana Islands,2,0,PH 2,Single inventory,country-list,1,0,0,0,0
@@ -222,7 +222,7 @@ TH,Thailand,Thailand,164,0,MRDS 133 · ASI 29 · PH 2,Multiple inventories,count
 TL,Timor-Leste,,0,0,,No rows,country-list,0,1,1,0,1
 TG,Togo,Togo,7,0,AFR 4 · MRDS 2 · PH 1,Multiple inventories,country-list,7,9,10,0,9
 TK,Tokelau,,0,0,,No rows,country-list,0,0,0,0,0
-TO,Tonga,,0,0,,No rows,country-list,0,0,0,0,0
+TO,Tonga,Tonga,2,0,PAC 2,Single inventory,country-list,2,0,0,0,0
 TT,Trinidad and Tobago,,0,0,,No rows,country-list,0,5,5,0,5
 TN,Tunisia,Tunisia,59,2,MRDS 39 · AFR 11 · PH 9,Multiple inventories,country-list,62,16,16,0,16
 TM,Turkmenistan,Turkmenistan,38,0,NEU 37 · MRDS 1,Multiple inventories,country-list,37,13,14,0,13

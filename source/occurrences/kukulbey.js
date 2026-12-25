@@ -42,12 +42,14 @@ const mineResearch=(()=>{
      '<div class="worldTotals">'+[['iso','public_records','by label'],['land','point_records','by map'],['yb','yearbook_ids','yearbook IDs']].map(([k,n,t])=>
       r[n]?'<button class="inlineButton" data-'+k+'="'+r.code+'">'+num(r[n])+' '+t+' ↗</button>':'<small>0 '+t+'</small>').join('')+'</div>'+
      (data.tw.stats.has(r.code)?'<button class="inlineButton" data-tw="'+r.code+'">'+num(data.tw.stats.get(r.code).all)+' land footprints · '+num(data.tw.stats.get(r.code).empty)+' without a position inside ↗</button>':'')+
+     (data.pacific.some(p=>p.code===r.code)?'<button class="inlineButton" data-pacarea="'+r.code+'">Quarry accounts · '+data.pacific.filter(p=>p.code===r.code&&!p.site).length+' unplaced ↗</button>':'')+
      (r.code==='MC'?'<small class="gold">Only map hit · La Turbie, France. Monaco still needs a source.</small>'+link(docs+'Vugg-IGN-boundaries.csv','Check the commune'):'')+
      (/^GAZ [0-9]+$/.test(r.by_inventory)?'<small class="gold">GeoNames only · verify extraction and identity</small>':'')+
      '<small>'+esc(r.by_inventory)+(r.no_commodity?' · '+num(r.no_commodity)+' without commodity labels':'')+
      (r.unplaced_ids?' · '+num(r.unplaced_ids)+' yearbook IDs without positions':'')+'</small></article>').join('')
   }
   $('gapRows').onclick=e=>{
+   if(e.target.dataset.pacarea)return back('pac:'+e.target.dataset.pacarea)
    const {iso,land,yb,tw}=e.target.dataset
    if(tw)back('tw:'+tw)
    if(iso)back(all.find(r=>r.code===iso).source_label)

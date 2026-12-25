@@ -1,5 +1,16 @@
 """Frozen inputs to the regional inventories and Spanish survey reviews."""
 INPUTS = {
+    "prif.pdf": "https://www.theprif.org/sites/theprif.org/files/documents/PRIF-Aggregates-Report_final.pdf",
+    "pac-runways.csv": "https://raw.githubusercontent.com/davidmegginson/ourairports-data/0923161ce2b82aa6eb3f6342c404ecd1ea5d0874/runways.csv",
+    "pac-vav.pdf": "https://tongaairports.com/wp-content/uploads/2013/10/1.-Vavau-EMP-Report.pdf",
+    "pac-apw.pdf": "https://www.tongaairports.com/wp-content/uploads/2014/05/17_04_20-SAIP-APW-Draft-ESMP-V6_4-For-Bid-Package.pdf",
+    "pac-sam.pdf": "https://www.adb.org/sites/default/files/project-documents/47358/47358-002-esmr-en_1.pdf",
+    "pac-adb.pdf": "https://www.adb.org/sites/default/files/linked-documents/53045-003-sd-04.pdf",
+    "pac-tong.pdf": "https://documents1.worldbank.org/curated/en/763161633703225409/pdf/Environmental-and-Social-Management-Plan-Roads-Tonga-Climate-Resilient-Transport-Project-II-P176208.pdf",
+    "pac-final.pdf": "https://www.tongaairports.com/wp-content/uploads/2014/05/PAIP-TBU-EMP_V7_20151203-Final.pdf",
+    "pac-port.pdf": "https://spasamoa.ws/new/wp-content/uploads/2025/03/47358-002-esmr-en_5-1.pdf",
+    "pac-tu.pdf": "https://www.eps.mcgill.ca/~courses/c561/Scherbarth%20and%20Spry%202006.pdf",
+    "pac-f24.pdf": "https://minedocs.com/26/Tuvatu-TR-06242024.pdf",
     "allied11.pdf": "https://data.fca.org.uk/artefacts/NSM/data-migration/27164084.pdf",
     "farim23.pdf": "https://itafos.com/site/assets/files/1898/farim-ni-43-101-report-final-jun26.pdf",
     "buk-pits.html": "https://research-journal.org/archive/11-77-2018-november/ximicheskij-sostav-vod-texnogennyx-vodoemov-vostochnogo-zabajkalya",

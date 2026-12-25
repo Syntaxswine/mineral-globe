@@ -21,11 +21,11 @@ def verify(data,rows,table):
         n[code]+=1
         ids[code].add(fid)
         if line['site']:
-            assert code in ('GL','LV','SB')
+            assert code in ('GL','LV','SB','FJ')
             assert data['regional'][line['site']][code.lower()]['facility']==fid
             placed[code].add(fid)
     assert sum(map(len,ids.values()))==6380 and len(ids)==163
-    assert dict(placed)=={'GL':{'GRL0001','GRL0003'},'LV':set(y.latvia.placements),'SB':{'SLB0002'}}
+    assert dict(placed)=={'GL':{'GRL0001','GRL0003'},'LV':set(y.latvia.placements),'SB':{'SLB0002'},'FJ':{'FJI0004'}}
     assert not any(k in rows for k in set().union(*ids.values()))
     bylabel={r['source_label']:code for code,r in world.items() if r['source_label']}
     exceptions={r['id']:r for r in table('Vugg-point-review.csv')}
@@ -46,7 +46,7 @@ def verify(data,rows,table):
             spatial[code],n[code],len(ids[code]),len(placed[code]),len(ids[code]-placed[code]))
     assert spatial['GL']==6 and spatial['PR']==517
     assert n['LV']==33 and world['LV']['public_records']==spatial['LV']==14
-    assert sum(not (d['public_records'] or d['point_records'] or d['yearbook_ids']) for d in world.values())==45
+    assert sum(not (d['public_records'] or d['point_records'] or d['yearbook_ids']) for d in world.values())==42
     lv=table('Vugg-Latvia.csv')
     areas=table('Vugg-Latvia-areas.csv')
     assert len(lv)==33 and {r['facility']:r['note'] for r in lv}==data['latvia']

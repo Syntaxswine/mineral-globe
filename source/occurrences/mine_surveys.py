@@ -18,7 +18,7 @@ from workings import ELEMENTS, features, read
 OUT = Path('../..')
 METALS = dict(ELEMENTS,REE='Rare earth elements',PGE='Platinum group elements',Th='Thorium',
               andalusite='Andalusite',graphite='Graphite')
-COUNTS = {'SGU':707,'BFC':274,'BRE':211,'SA':5411,'NSM':186,'CAN':176,'CVC':1434,'PTQ':851,'KUK':3,'GL':3,'LV':14,'CAF':360,'COD':3468,'ICPE':2078,'YTQ':3,'PH':229,'ISL':36,'NEA':326,'GAZ':34,'IGN':5507,'SB':1}
+COUNTS = {'SGU':707,'BFC':274,'BRE':211,'SA':5411,'NSM':186,'CAN':176,'CVC':1434,'PTQ':851,'KUK':3,'GL':3,'LV':14,'CAF':360,'COD':3468,'ICPE':2078,'YTQ':3,'PH':229,'ISL':36,'NEA':326,'GAZ':34,'IGN':5507,'SB':1,'PAC':7}
 
 def labels(value):
     return ', '.join(METALS[k] for k in (value or '').replace(',',' ').split())

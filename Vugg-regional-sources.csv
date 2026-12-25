@@ -315,6 +315,17 @@ vic-minsite.geojson,ad510f76554f9664a5e7dd7034d5c52957861e830bdc31971e8bb8c341ab
 vic-minsite-5000.geojson,592b9a1b8d43344ca3dac313fec0c962a77bd3854c4c8722d951080a8e03df6b,6617876,https://opendata.maps.vic.gov.au/geoserver/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=open-data-platform%3Aminsite&outputFormat=application%2Fjson&srsName=EPSG%3A4326&count=20000&sortBy=siteid&startIndex=5000
 vic-minsite-10000.geojson,392ba800626b7dcf96c563aa1840ba6164140ad63294d53fc7c5172ccae305b8,6575268,https://opendata.maps.vic.gov.au/geoserver/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=open-data-platform%3Aminsite&outputFormat=application%2Fjson&srsName=EPSG%3A4326&count=20000&sortBy=siteid&startIndex=10000
 vic-minsite-15000.geojson,b40d4d688e883be551e7ef7225674e41dc88b9a73a271e730157d6b09e322cbe,4965280,https://opendata.maps.vic.gov.au/geoserver/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=open-data-platform%3Aminsite&outputFormat=application%2Fjson&srsName=EPSG%3A4326&count=20000&sortBy=siteid&startIndex=15000
+prif.pdf,a8f706ad879a23f73566bdfa3f278cd4e453a1ef9ac30a669a21d21930e0a02b,16645784,https://www.theprif.org/sites/theprif.org/files/documents/PRIF-Aggregates-Report_final.pdf
+pac-runways.csv,1c3d2d12f96784f2efd2b749d8134af9f2a4142c908f68bf28ccc9bb9a3e2e7f,4093481,https://raw.githubusercontent.com/davidmegginson/ourairports-data/0923161ce2b82aa6eb3f6342c404ecd1ea5d0874/runways.csv
+pac-vav.pdf,f6f2901b58b6c8861c36f4cafbf1ade76430240c242d2a148a9369d9ea798582,1293085,https://tongaairports.com/wp-content/uploads/2013/10/1.-Vavau-EMP-Report.pdf
+pac-apw.pdf,24194c15808e179388dc4cdffba7f741328ce4a6ea4071a608257b6e36e01305,5201962,https://www.tongaairports.com/wp-content/uploads/2014/05/17_04_20-SAIP-APW-Draft-ESMP-V6_4-For-Bid-Package.pdf
+pac-sam.pdf,34256a40be02e565d7242b45abd352ccb32f8296b3a4036672e77dad38e77261,1767641,https://www.adb.org/sites/default/files/project-documents/47358/47358-002-esmr-en_1.pdf
+pac-adb.pdf,56059a07185ef618550670828dc1ddc923dd82267ffd2e6010afba46db3e003d,1276294,https://www.adb.org/sites/default/files/linked-documents/53045-003-sd-04.pdf
+pac-tong.pdf,df3c0be89ae95ee456a560dcbb605abcd0059e7ab5964ceeb5d4489b739cee63,3108512,https://documents1.worldbank.org/curated/en/763161633703225409/pdf/Environmental-and-Social-Management-Plan-Roads-Tonga-Climate-Resilient-Transport-Project-II-P176208.pdf
+pac-final.pdf,54eee136b2aaa10fa87f67479a1c29cb64413c4e12c4d8073deafb41a2dfb4e6,10755043,https://www.tongaairports.com/wp-content/uploads/2014/05/PAIP-TBU-EMP_V7_20151203-Final.pdf
+pac-port.pdf,954bf619c5059bd8af63c1696d1ba6a7908d76075c8fe6b39656a2845e81286f,1410123,https://spasamoa.ws/new/wp-content/uploads/2025/03/47358-002-esmr-en_5-1.pdf
+pac-tu.pdf,491746643f84426a5a7c78ce06a8024a771b1e8631307b74f7af5dfde15e7ad8,856718,https://www.eps.mcgill.ca/~courses/c561/Scherbarth%20and%20Spry%202006.pdf
+pac-f24.pdf,41a88fde45df744234a8f9b982ff3e58c0f68304688c7331af15d94a308409af,13100432,https://minedocs.com/26/Tuvatu-TR-06242024.pdf
 allied11.pdf,4cd6ef857718cd444a9a6d867f799fe13d09ef03b7f511b998a6d7beb1442662,6558363,https://data.fca.org.uk/artefacts/NSM/data-migration/27164084.pdf
 farim23.pdf,c5222a038c827e2d912333b2931a00935287d3ae0d1e341ed3b987a3409d6723,23616865,https://itafos.com/site/assets/files/1898/farim-ni-43-101-report-final-jun26.pdf
 buk-pits.html,ae5965acdf142c8300b228c22dd573552097e5dd1f0a4a7d97bff5e66e9ca06f,1160749,https://research-journal.org/archive/11-77-2018-november/ximicheskij-sostav-vod-texnogennyx-vodoemov-vostochnogo-zabajkalya

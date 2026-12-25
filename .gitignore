@@ -223,6 +223,10 @@
 !/source/occurrences/inclusions.js
 !/source/occurrences/associations.js
 !/source/occurrences/mines.js
+!/source/occurrences/pacific.py
+!/source/occurrences/check_pacific.py
+!/Vugg-Pacific-*.csv
+!/Vugg-Tuvatu-*.csv
 !/source/occurrences/panel.html
 !/source/occurrences/panel.css
 node_modules/
