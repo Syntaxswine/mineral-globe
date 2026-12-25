@@ -3,7 +3,7 @@ from pathlib import Path
 import re,json,hashlib,xml.etree.ElementTree as et
 from collections import Counter,defaultdict
 from pypdf import PdfReader
-import fieldwork,kukulbey
+import fieldwork,kukulbey,ivigtut
 
 def build(index,sites,raw,terms,registry,ref,pul,audits,write,sha):
     rocks=defaultdict(list)
@@ -12,6 +12,7 @@ def build(index,sites,raw,terms,registry,ref,pul,audits,write,sha):
     growth=defaultdict(list)
     rows=[];studyrows=[];sources={};inputs={}
     pdf={'Zingg25':'literature/grimsel/gnos25.pdf','Machow25':'literature/machow25.pdf','Gerstenegg':'literature/swiss85.pdf','Taymet-Cu':'literature/tay22.pdf','Rosia':'literature/enargite.pdf','tsumeb':'literature/tsumeb.pdf','Sims-Erebus':'literature/erebus22.pdf'}
+    pdf['Ivigtut99']=ivigtut.pdf.as_posix()
     east={s[2]:kukulbey.red for s in kukulbey.sites}
     east['Ontoev64']=kukulbey.on
     pdf.update({k:(kukulbey.base/v).as_posix() for k,v in east.items()})
@@ -22,6 +23,10 @@ def build(index,sites,raw,terms,registry,ref,pul,audits,write,sha):
         path='minfile-bc.accdb' if src=='BC' else pdf.get(study,'literature/'+study+'.xml')
         if path not in inputs:inputs[path]=sha(path)
         if study in pdf:
+            if study=='Ivigtut99':
+                assert inputs[path]==registry[study]['files'][0]['sha256']
+                sources[study]=ivigtut.pages()
+                return
             if study in east:
                 assert inputs[path]==registry[study]['files'][0]['sha256']
                 sources[study]={j:kukulbey.passage(east[study],j) for j in ([3,4] if study=='Ontoev64' else [5,7,8])}
@@ -48,6 +53,9 @@ def build(index,sites,raw,terms,registry,ref,pul,audits,write,sha):
             ((cid,mid,ps),)=rocks[code]
             path='minfile-bc.accdb';url=ref(r);p=ps[loc-1]
             pin=f'Capsule geology ¶{loc} · C08_ID {cid} · MINFILE_ID {mid}'
+        elif paper=='Ivigtut99':
+            path=pdf[paper];url=ivigtut.paper+'#page='+str(loc);p=sources[paper][loc]
+            pin=f'Pauly & Bailey (1999) · p. {loc-1} · PDF p. {loc}'
         elif paper in east:
             path=pdf[paper];url=kukulbey.url(east[paper],loc);p=sources[paper][loc]
             credit,offset=('Ontoev (1964)',133) if paper=='Ontoev64' else ('Redina et al. (2019)',89)
@@ -393,6 +401,17 @@ def build(index,sites,raw,terms,registry,ref,pul,audits,write,sha):
         edge(a,b,'Tentative',4,'Proposed late sequence after quartz and wolframite. Pyrrhotite intervenes between pyrite and bismuthinite III.',
              'Bismuthinite III' if a=='bismuthinite' else a.title(),'Bismuthinite III' if b=='bismuthinite' else b.title(),
              'First paragraph below Fig. 2')
+    locality('Paper','Ivigtut','Ivigtut99','No match between these textures and the separate crush-leach samples. Siderite and quartz recur.')
+    edge('siderite','quartz','Overgrowth',31,'Quartz grows over cleavage fragments in the siderite–quartz unit.',
+         'Cleavage fragments','Overgrowth','Fig. 17 and paragraph before Breccias')
+    for sulfide in ('sphalerite','chalcopyrite','galena','pyrite'):
+        edge('siderite',sulfide,'Shared stage',31,'Associated in the siderite–quartz unit. Relative timing within the unit is unresolved.',
+             'Siderite–quartz','Siderite–quartz','Paragraph before Breccias')
+    edge('fluorite','topaz','Shared stage',5,'Fluorite accompanies topaz in the fluorite–topaz unit. No internal order assigned.',
+         'Stage 2','Stage 2','Abstract, second stage')
+    for mineral in ('fluorite','topaz'):
+        edge('siderite',mineral,'Stage order',5,'The authors place the siderite network of the first stage before the second-stage fluorite–topaz unit.',
+             'Stage 1 network','Stage 2','Abstract, stages 1–2')
     write('Vugg-paragenesis.csv','claim site_source record_id site country record_url mineral_a generation_a mineral_b generation_b order evidence model observation locator citation input input_sha256 passage_sha256 linked_study chemistry_limit',rows)
     for site,claims in growth.items():
         study=claims[0]['study']

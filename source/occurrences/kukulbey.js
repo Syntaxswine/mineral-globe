@@ -4,27 +4,46 @@ const mineResearch=(()=>{
  const button=(id,name)=>'<button class="inlineButton" id="'+id+'">'+esc(name)+'</button>'
  const num=n=>n.toLocaleString('en-US')
  function countries(data,back){
-  const all=data.world,zero=all.filter(r=>!r.public_records).length
-  display('Mine coverage','<div class="mineDirectory atlasAudit">'+button('gapBack','← Mine search')+
-   '<h3>Public inventories</h3><strong>'+num(all.length-zero)+' of '+all.length+' countries and territories have records</strong>'+
-   '<p>Counts follow the country label in each source. A zero means no indexed records under that label. Inventories overlap, and some territories sit under a parent country. No country is certified complete.</p>'+
+  const all=data.world, base=all.filter(r=>r.code!=='XK'),count=k=>base.filter(r=>r[k]).length
+  display('Mine coverage','<div class="mineDirectory atlasAudit"><div class="mineActions">'+button('gapBack','← Mine search')+
+   button('findReports','Search 2024 yearbook ↗')+button('ivGo','Ivigtut fluids ↗')+'</div>'+
+   '<h3>Three views of public coverage</h3><div class="worldTotals">'+
+   [['public_records','Source labels'],['point_records','Map interiors'],['yearbook_ids','Yearbook IDs']].map(([key,t])=>'<div><strong>'+count(key)+' / 249</strong><small>'+t+'</small></div>').join('')+'</div>'+
+   '<p>Counts overlap. A blank means no evidence in that view. Kosovo (XK) appears separately from the 249 reference labels. No country is certified complete.</p>'+
+   '<details><summary>How to read the three counts</summary><p>Labels follow the inventory, sometimes a parent country. One blank label and one joint Russia–Kazakhstan entry have no single country. MRDS is historical, WU is annual production.</p>'+
+   '<p>Map counts test only the first coordinate against Natural Earth 1:10m map units. '+num(data.pointUnassigned)+' records have no single listed interior. Coastlines, borders and coordinates can differ. This check leaves all original names and points intact.</p>'+
+   '<p>The USGS 2024 yearbook lists facilities and groups of workings, often without a precise locality. Only reviewed positions enter the globe. The source-label button searches the current edition. Map counts always use public data. Separate openings are excluded.</p>'+
+   link(docs+'Vugg-country-coverage.csv','Country register')+' · '+link(docs+'Vugg-point-review.csv','Position differences')+'</details>'+
    '<div class="mineSelectors"><input id="gapFind" aria-label="Find country or territory" placeholder="Country, territory or code"><select aria-label="Coverage" id="gapFilter"><option value="">All areas</option>'+
-   ['No rows','Single inventory','Multiple inventories'].map(t=>'<option value="'+t+'">'+t+' · '+all.filter(r=>r.gap===t).length+'</option>').join('')+
-   '<option value="missing">Missing commodities</option></select></div><small id="gapCount"></small>'+
-   '<p>Opening a country searches the current globe edition. One blank and one joint Russia–Kazakhstan record remain unassigned. Separate mine openings are excluded. MRDS covers historical records, WU covers annual production. Other codes identify survey and publication sources. '+
-   link(docs+'Vugg-country-coverage.csv','Coverage CSV')+'</p><div id="gapRows"></div></div>')
+   ['No rows','Single inventory','Multiple inventories'].map(t=>'<option value="'+t+'">'+(t==='No rows'?'No source label':t)+' · '+all.filter(r=>r.gap===t).length+'</option>').join('')+
+   '<option value="inside">Points without a source label</option><option value="new">Yearbook only</option><option value="none">No evidence in any view</option><option value="missing">Missing commodities</option></select></div><small id="gapCount"></small><div id="gapRows"></div></div>')
   $('gapBack').onclick=()=>back()
+  $('findReports').onclick=()=>yearbookView.open(data,back)
+  $('ivGo').onclick=()=>yearbookView.fluids(data,back)
   const norm=t=>t.normalize('NFD').replace(/\p{M}/gu,'').toLowerCase()
   const update=()=>{
    const q=norm($('gapFind').value.trim()),f=$('gapFilter').value
-   const rows=all.filter(r=>norm([r.name,r.source_label,r.code].join(' ')).includes(q)&&
-    (!f||(f==='missing'?r.no_commodity:r.gap===f))).sort((a,b)=>a.public_records-b.public_records||a.name.localeCompare(b.name))
-   $('gapCount').textContent=rows.length+' areas · '+num(rows.reduce((n,r)=>n+r.public_records,0))+' records · fewest first'
+   const rows=all.filter(r=>{
+    if(!norm([r.name,r.source_label,r.code].join(' ')).includes(q))return false
+    if(f==='missing')return r.no_commodity
+    if(f==='inside')return !r.public_records&&r.point_records
+    if(f==='new'||f==='none')return !r.public_records&&!r.point_records&&(f==='new')===!!r.yearbook_ids
+    return !f||r.gap===f
+   }).sort((a,b)=>a.public_records-b.public_records||a.name.localeCompare(b.name))
+   const total=k=>num(rows.reduce((n,r)=>n+r[k],0))
+   $('gapCount').textContent=rows.length+' areas · '+total('public_records')+' records by label · '+total('point_records')+' by map · '+total('yearbook_ids')+' yearbook IDs'
    $('gapRows').innerHTML=rows.map(r=>'<article><strong>'+esc(r.name)+' · '+r.code+'</strong>'+
-     (r.public_records?'<button class="inlineButton" data-iso="'+r.code+'">'+num(r.public_records)+' records ↗</button><small>'+esc(r.by_inventory)+
-      (r.no_commodity?' · '+num(r.no_commodity)+' without commodity labels':'')+'</small>':'<small>No rows under this label</small>')+'</article>').join('')
+     '<div class="worldTotals">'+[['iso','public_records','by label'],['land','point_records','by map'],['yb','yearbook_ids','yearbook IDs']].map(([k,n,t])=>
+      r[n]?'<button class="inlineButton" data-'+k+'="'+r.code+'">'+num(r[n])+' '+t+' ↗</button>':'<small>0 '+t+'</small>').join('')+'</div>'+
+     '<small>'+esc(r.by_inventory)+(r.no_commodity?' · '+num(r.no_commodity)+' without commodity labels':'')+
+     (r.unplaced_ids?' · '+num(r.unplaced_ids)+' yearbook IDs awaiting position review':'')+'</small></article>').join('')
   }
-  $('gapRows').onclick=e=>{const r=all.find(r=>r.code===e.target.dataset.iso);if(r)back(r.source_label)}
+  $('gapRows').onclick=e=>{
+   const {iso,land,yb}=e.target.dataset
+   if(iso)back(all.find(r=>r.code===iso).source_label)
+   if(land)back('@'+land)
+   if(yb)yearbookView.open(data,back,yb)
+  }
   $('gapFilter').onchange=$('gapFind').oninput=update
   update()
  }

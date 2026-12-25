@@ -1,8 +1,8 @@
 {
   "separate_openings": 8619,
-  "mine_records": 263478,
-  "positions": 264009,
-  "non_US": 114643,
+  "mine_records": 263481,
+  "positions": 264012,
+  "non_US": 114646,
   "excluded_inventories": [
     "BC",
     "NODD",
@@ -29,7 +29,7 @@
     "Vugg-anchor-chemistry.csv": "30531e4bec26afacc9150744b2824bd4b28150990e16c0503fefe205a393d029",
     "Vugg-Naica-water.csv": "ff0b5778e621301ca9e09d69900bc50d77c4083be7afba2e3da2b253e39e5059",
     "Vugg-Pennines.csv": "42873c01c1c3eb907753b03cb7ca733bc636d29a6b5d32e3261e1e2132302db4",
-    "Vugg-broth-audit.csv": "1232c2fce2865c53740208b73edaa50f0c7b6dc11f4b55d3962a6d0f8abf3fa1",
+    "Vugg-broth-audit.csv": "55caf35e91959f6e8381df312dcae6c92285ee35aa32a877968dd9945231dc06",
     "Vugg-Australia.csv": "16c252fdef2d49d23a6f78475f4c7404b7b60279e5e8b89f45f49b882a7345a8",
     "Vugg-workings.csv": "5ff9e78a09a8876c4eadec1a535f5d37c2f4dffd6e93211bc3f9e290e138995b",
     "Vugg-workings-review.csv": "00542f83abc90fb38cb8743defed8803c809c69bca58a8a73dc55d060f3777cc",
@@ -46,7 +46,11 @@
     "Vugg-Kukulbey-mines.csv": "6ef0ab7a625d9ea2284227fb812b8be691507deb3b8c8300183a08cc51016748",
     "Vugg-Bukuka-trace.csv": "1712ab0e7f5c68d081ff5e5a4b2e53ccbc44ddcf7802ed406384c5d6d9934062",
     "Vugg-Kukulbey.csv": "3f32749a3a6305fd40e203719330f812d2db73068fd5511a19816e4d9b385e03",
-    "Vugg-country-coverage.csv": "b18c71b381ebee0b5f29e933715d77d81b30d04b30ee86d05b49e874c51020f2",
+    "Vugg-country-coverage.csv": "f6bbf445437a30dfc9b48218bfc4cbd370cf992031e72056825728a765556082",
+    "Vugg-Greenland.csv": "f4fed0135f3fdad2580cca4347fe94126a18b4e6a55702ac6245c9461e0e758c",
+    "Vugg-Yearbook.csv": "67c8f9fe18902b015573d9ba02ef8e64b79bb4215770cc3e7fefb30fa8c96609",
+    "Vugg-point-review.csv": "894b7c8a299329000a1d126b459caf80d080eaafcd3f3142e27bf23d57aa49b3",
+    "Vugg-Ivigtut.csv": "a2d3fd53f83a2f1dabe3525fd9ecb38e09cb1f4a7c7c953bd7ac2bbc8ee3623f",
     "Vugg-Portugal.csv": "f35e682bdc093ba7106762d185519aa527a49394ebbac33feec63868ab918b9e",
     "Vugg-CVC-workings.csv": "58a55827bd26d2ae06b638095426a35267f7aed61980d7885241d585e1fa0d65",
     "Vugg-Canada-900A.csv": "f7d05eb7d437a98ea7e543bfcf0b1410aed3112082f40a6746960b125c83b02a",
@@ -68,20 +72,20 @@
     "Vugg-regional-check.csv": "2c02fc1ec77d7399dc1c994ba14026446bd007a070b6e7c1361cd9ace177cfb0",
     "Vugg-Victoria.csv": "2c19125b656ec8b0f76a8ce9108a0e641028282f7e90f92cc927ffbce6f477f3",
     "Vugg-growth-chemistry.csv": "867bc0fc990fd46fb99763369e917165b79919db78315ee7a5a4a2b8b3c14be2",
-    "Vugg-paragenesis.csv": "92641cf6c17eb6c6cabf991d59fbd5959fe1f7eb918b138787d671cca92ff3ba",
+    "Vugg-paragenesis.csv": "8061919732b5cb0bbc73080dc0f800d7c82d3a781588e032128405dbf22abfd9",
     "Vugg-facilities.csv": "ce38c905ebc56987f257735852cb518a683a453ab77a7e9991b4f00c75b44c52",
-    "Vugg-regional-sources.csv": "f9ba03f7c8cf45bdceccb7bdb4baa4d4188027272276670488e9407daab9a92e",
-    "Vugg-sources.csv": "07fc4de9aeea0d1aef7c931fa733dc77a501621234ffba7219ca9e8577d0ce0c",
-    "Vugg-study-localities.csv": "f949ef696bc6b23b678bbdd3ac56af4eab47043cadd690bd5e71761c58e606e6"
+    "Vugg-regional-sources.csv": "1686cb67970904a639b194c951fddeca9e07f8791cffcb00412032cb2a5ad4ee",
+    "Vugg-sources.csv": "6f2e6a915c912ac1c023b5f5e81156965ae60c8d0752b0171e27ab025b4357f8",
+    "Vugg-study-localities.csv": "acc3816f2ad0dcfe6d1e1a661869884e99a233abc002aab77eacff49e42e9630"
   },
   "network": {
     "minerals": 184,
     "connected": 180,
     "pairs": 12854,
-    "votes": 1927889,
-    "records": 167584,
-    "members": 560714,
-    "multi": 102813,
+    "votes": 1927925,
+    "records": 167585,
+    "members": 560723,
+    "multi": 102814,
     "mine_multi": 25897,
     "membership_records": {
       "MRDS": 60296,
@@ -95,7 +99,7 @@
       "TAS": 1117,
       "VIC": 12552,
       "KUK": 3,
-      "Paper": 26
+      "Paper": 27
     },
     "multi_by_source": {
       "MRDS": 36860,
@@ -107,22 +111,22 @@
       "BC": 20,
       "TAS": 574,
       "VIC": 2099,
-      "Paper": 25
+      "Paper": 26
     },
-    "study_links": 1402,
-    "unique_study_rows": 1394,
-    "study_sites": 46,
+    "study_links": 1413,
+    "unique_study_rows": 1405,
+    "study_sites": 47,
     "strict_pairs": 10476,
     "sources": 12,
     "growth": {
-      "sites": 51,
-      "claims": 272,
-      "pairs": 128,
+      "sites": 52,
+      "claims": 280,
+      "pairs": 134,
       "kinds": {
-        "Stage order": 79,
-        "Shared stage": 97,
+        "Stage order": 81,
+        "Shared stage": 102,
         "Replacement": 22,
-        "Overgrowth": 11,
+        "Overgrowth": 12,
         "Enclosed grain": 14,
         "Fracture fill": 4,
         "Tentative": 11,
@@ -139,11 +143,11 @@
       "staged": 245
     }
   },
-  "archive_sha256": "a8a6c21fb31efceb6baf9fec2a118363565107a536f7751f7c402c4f60c0aa2e",
+  "archive_sha256": "d330173544c3796014173635c920df93893450ed00757c70bded7c1adf1c14be",
   "payload_sha256": {
-    "mines.gz": "5fc91369f355ece17646c20c121d8a7e0751954762ccd84cf7b5abaf80643c2b",
-    "network.gz": "fa4204f7308e91be1f4104202b182afc5a1fba60336fb705c0e101ccefce340f",
-    "catalog.gz": "3fe6391ed4099dcb4c2d45fe2c4f9117cb8678920c8ba5a20f9070204d3b176c",
-    "supplement.gz": "cee680b9c5898e38f96f46c149b19b0504728eb41955a6f26922ab28100cc84a"
+    "mines.gz": "5d5086acbcd91f64e6567b93c318273a4da344f7f6cb8540e9eca732226a6e34",
+    "network.gz": "39c6d88ba6fa856bc14112267292638eba2f4384bb1fc505f109eb8d593ce804",
+    "catalog.gz": "811b1e3e6c5e28be52ff7f11be104adfd630598c47c04da34f4627cbefa71a35",
+    "supplement.gz": "705fcff8b3211dd5a9a42904e378f16bbbc4ac22e81f0d7af833418d8cd14eca"
   }
 }

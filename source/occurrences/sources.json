@@ -3286,6 +3286,36 @@
     ],
     "download": "https://fmm.ru/images/e/e4/TMM_1964_15_Ontoev.pdf"
   },
+  "Ivigtut99": {
+    "place": "Ivigtut",
+    "country": "Greenland",
+    "title": "Pauly & Bailey (1999) · Meddelelser om Grønland Geoscience 37",
+    "url": "https://tidsskrift.dk/meddrgroenland_geosci/article/download/140693/185078#page=9",
+    "lookup": "p. 8 deposit area. pp. 4 and 30 paragenesis. pp. 46–47 earlier fluid evidence.",
+    "files": [
+      {
+        "file": "literature/greenland/iv99.pdf",
+        "bytes": 29246554,
+        "sha256": "f596c223b64da22123b5393528c6f2d203eeb793d05d2135f65183be67c6f383"
+      }
+    ],
+    "download": "https://tidsskrift.dk/meddrgroenland_geosci/article/download/140693/185078"
+  },
+  "Kohler07": {
+    "place": "Ivigtut",
+    "country": "Greenland",
+    "title": "Köhler, J. (2007) · Universität Tübingen · Volatile in alkalinen Systemen · ch. 5, Table 3",
+    "url": "https://tobias-lib.ub.uni-tuebingen.de/xmlui/bitstream/handle/10900/49121/pdf/Dissertation_J_Koehler.pdf?isAllowed=y&sequence=1",
+    "lookup": "Table 3, count from first data row. Local checksum covers the transcription script only. Original PDF file unavailable.",
+    "files": [
+      {
+        "file": "ivigtut.py",
+        "bytes": 5410,
+        "sha256": "d4e14b86f3ee5d5a958b588d91ad76d86e6038bc82a2c2c111c3a206dbf18dea"
+      }
+    ],
+    "download": "https://tobias-lib.ub.uni-tuebingen.de/xmlui/bitstream/handle/10900/49121/pdf/Dissertation_J_Koehler.pdf?isAllowed=y&sequence=1"
+  },
   "min12040410": {
     "place": "Shulu Sag · S1 core",
     "country": "China",

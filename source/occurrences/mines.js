@@ -5,7 +5,7 @@ const mineLayer=(()=>{
  const DOI='https://doi.org/10.5281/zenodo.7369478'
  const norm=t=>String(t).normalize('NFD').replace(/\p{M}/gu,'').toLowerCase()
  const empty=()=>({query:'',commodity:'',region:'',kind:'',same:'',source:''})
- const inventories={'':'All mine sources',KUK:'Russia · Kukulbey tungsten mines',PTQ:'Portugal · DGEG quarry licences',CVC:'Spain · Basque-Cantabrian survey',CAN:'Canada · NRCan 900A',NSM:'Nova Scotia · producers',NSO:'Nova Scotia · abandoned openings',SA:'South Australia · SARIG',SGU:'Sweden · SGU ore history',BFC:'France · Bourgogne-Franche-Comté',BRE:'France · Brittany',ES:'Spain · IGME BDMIN',QCQ:'Québec · SIGÉOM quarries',QCN:'Québec · SIGÉOM nonmetal mines',QCM:'Québec · SIGÉOM metallic ore bodies',FGE:'France · Grand Est quarries',PL:'Poland · Machów study',GA:'Australia · Geoscience Australia',AFR:'Africa · USGS',ASI:'Asia & Pacific · USGS',EUR:'Europe · USGS',NEU:'Northern & Central Eurasia · USGS',LAC:'Latin America & Canada · USGS',MEA:'Middle East · USGS',BC:'BC MINFILE',IEQ:'Ireland · GSI quarries',VIC:'Victoria · MINSITE',TAS:'Tasmania MRT',WLS:'Wales · NRW',ON:'Ontario OMI',PE:'Peru INGEMMET',QLD:'Queensland MINOCC',WA:'WA MINEDEX',NODD:'Nordic surveys',MRDS:'USGS MRDS',WU:'Jasansky et al.'}
+ const inventories={'':'All mine sources',GL:'Greenland · survey references',KUK:'Russia · Kukulbey tungsten mines',PTQ:'Portugal · DGEG quarry licences',CVC:'Spain · Basque-Cantabrian survey',CAN:'Canada · NRCan 900A',NSM:'Nova Scotia · producers',NSO:'Nova Scotia · abandoned openings',SA:'South Australia · SARIG',SGU:'Sweden · SGU ore history',BFC:'France · Bourgogne-Franche-Comté',BRE:'France · Brittany',ES:'Spain · IGME BDMIN',QCQ:'Québec · SIGÉOM quarries',QCN:'Québec · SIGÉOM nonmetal mines',QCM:'Québec · SIGÉOM metallic ore bodies',FGE:'France · Grand Est quarries',PL:'Poland · Machów study',GA:'Australia · Geoscience Australia',AFR:'Africa · USGS',ASI:'Asia & Pacific · USGS',EUR:'Europe · USGS',NEU:'Northern & Central Eurasia · USGS',LAC:'Latin America & Canada · USGS',MEA:'Middle East · USGS',BC:'BC MINFILE',IEQ:'Ireland · GSI quarries',VIC:'Victoria · MINSITE',TAS:'Tasmania MRT',WLS:'Wales · NRW',ON:'Ontario OMI',PE:'Peru INGEMMET',QLD:'Queensland MINOCC',WA:'WA MINEDEX',NODD:'Nordic surveys',MRDS:'USGS MRDS',WU:'Jasansky et al.'}
  const source=r=>data.regional[r[7]]?.source||(data.details[r[7]]?'WU':'MRDS')
  if(publicAtlas)for(const k of ['BC','ON','NODD'])delete inventories[k]
  const evidence={'':'Any evidence',annual:'Annual data',mined:'Ore or coal tonnes mined',other:'Other annual streams',reported:'Peru production entries',producer:'Producer / operating at entry',past:'Past producer at entry',closed:'Closed at entry',historic:'Historical · SGU',oreRecord:'Positive ore tonnage · SGU',abandoned:'Abandoned at entry',care:'Care and maintenance',disused:'Disused (Wales)'}
@@ -22,6 +22,10 @@ const mineLayer=(()=>{
   const bytes=Uint8Array.from(atob(minePayload()),c=>c.charCodeAt(0))
   data=await new Response(new Blob([bytes]).stream().pipeThrough(new DecompressionStream('gzip'))).json()
   const {rows,extra}=data
+  const labelCode=new Map(data.world.filter(r=>r.source_label).map(r=>[r.source_label,r.code]))
+  const namesByCode=new Map(data.world.map(r=>[r.code,r.name]))
+  data.pointCode=r=>/^(BC|ON|NODD|NSO)-/.test(r[7])?'':(data.pointChanges[r[7]]??labelCode.get(r[3])??'')
+  data.areaName=code=>namesByCode.get(code)||code
   // Append after inventory rows so the existing secondary-position indices stay stable.
   for(const [key,x,y,town,county,type,goods,raw,origin,quality] of data.openings){
    const id='NSO-'+key.toUpperCase()
@@ -90,7 +94,7 @@ const mineLayer=(()=>{
    if((o.source==='NSO')!==r[7].startsWith('NSO-'))continue
    if(exactWorking&&r[7]!==exact)continue
    if(o.region==='outside'&&(!r[3]||r[3]==='United States'))continue
-   if(o.region&&o.region!=='outside'&&o.region!==(r[3]||'Unspecified'))continue
+   if(o.region&&o.region!=='outside'&&(o.region[0]==='@'?o.region.slice(1)!==data.pointCode(r):o.region!==(r[3]||'Unspecified')))continue
    if(o.source&&o.source!==source(r))continue
    if(o.kind==='oreRecord'&&!(data.regional[r[7]]?.oreProduction>0)||
       o.kind==='mined'&&!mined(r)||o.kind==='other'&&(!annual(r)||mined(r))||
@@ -114,7 +118,7 @@ const mineLayer=(()=>{
    for(let j=data.rows.length;j<owner.length;j++)if(picked.has(owner[j]))locations.push(j)
    applied=state
   }
-  const text=[options.query.trim(),options.region==='outside'?'Outside US':options.region,
+  const text=[options.query.trim(),options.region==='outside'?'Outside US':options.region.startsWith('@')?'Map · '+data.areaName(options.region.slice(1)):options.region,
     options.commodity&&commodityNames.find(([v])=>v===options.commodity)[1],
     options.source&&inventories[options.source],options.kind&&evidence[options.kind],options.same&&label(key)+' · '+(options.same==='any'?'same record':options.same)].filter(Boolean).join(' · ')
   const count=fmt(result.length)+(options.source==='NSO'?(result.length===1?' opening':' openings'):result.length===1?' mine record':' mine records')
@@ -179,6 +183,10 @@ const mineLayer=(()=>{
   const d=data.details[id],v=data.regional[id],match=linked.get(id)
   let html='<h3 class="'+(annual(r)?'mineAnnual':v?'mineRegional':'mineOld')+'">'+(v?inventories[v.source]:d?'ANNUAL DATA':'USGS · HISTORICAL')+'</h3><strong>'+esc(name||'Unnamed site')+'</strong>'+
     '<p>'+esc([area,country].filter(Boolean).join(', '))+'<br>'+Number(y.toFixed(5))+'°, '+Number(x.toFixed(5))+'°</p>'
+  if(Object.hasOwn(data.pointChanges,id)){
+   const code=data.pointChanges[id]
+   html+='<small class="gold">'+esc(code?'Map interior · '+data.areaName(code)+' · source label retained':'No single listed map interior at the primary point. Source position retained.')+'</small>'
+  }
   if(v){
    html+='<em>'+esc(names(r))+'</em><small>'+esc(stateLabel(v,kind))+' at entry · listed commodities. Recovery requires separate evidence.</small>'
    if(v.source==='CVC'){
@@ -191,6 +199,11 @@ const mineLayer=(()=>{
     if(data.cvc.overlaps[id])html+='<button class="mineAction" data-overlap="'+id+'">Compare nearby records'+(id==='CVC-1115'?' &amp; historical maps':'')+' ↗</button>'
     for(const a of Object.values(data.cvc.reviews))if('CVC-'+a.station===id)
      html+='<button class="mineAction" data-lead="'+a.site_id+'">Compare disputed '+a.site_id+' ↗</button>'
+   }
+   if(v.gl){
+    html+='<p>'+esc(v.position)+'</p><small>'+esc(v.gl.qualification)+'</small>'
+    if(v.gl.related)html+=link(v.gl.related,'Check second source')
+    html+=v.gl.facility?'<button class="mineAction" data-facility-id="'+v.gl.facility+'">Yearbook · '+esc(v.gl.facility)+' ↗</button>':'<button class="mineAction" id="ivFluids">Read inclusion chemistry ↗</button>'
    }
    if(v.kuk)html+='<p>'+esc(v.kuk.evidence)+'</p><small>'+esc(v.position)+'</small><button class="mineAction" data-kuk="'+id+'">Inspect archive and inclusion groups ↗</button>'
    if(v.source==='PTQ'){
@@ -370,8 +383,9 @@ const mineLayer=(()=>{
    '<input type="search" id="mineQuery" aria-label="Find a mine or mineral" placeholder="Try Antamina, Grasberg or chalcopyrite">'+
    '<div class="mineSelectors"><select id="mineGood" aria-label="Listed commodity"></select><select id="mineRegion" aria-label="Mine country or area"></select>'+
    '<select id="mineKind" aria-label="Production evidence"></select><select id="mineSame" aria-label="Selected mineral on record"></select><select id="mineFeed" aria-label="Mine inventory"></select></div>'+
-   '<button id="worldReview" class="inlineButton">World coverage ↗</button><button id="kukReview" class="inlineButton">Bukuka · pit 18 ↗</button><button id="esReview" class="inlineButton">Spain · review 135 flagged positions ↗</button><button class="inlineButton" id="overlaps">Spain · compare 235 possible overlaps ↗</button><small id="mineHint"></small><div class="mineActions"><button class="mineAction" id="mineMap">Map results</button><button class="inlineButton" id="mineReset">Clear filters</button><span id="mineTotal"></span></div>'+
+   '<button id="yrReports" class="inlineButton">2024 yearbook ↗</button><button id="worldReview" class="inlineButton">World coverage ↗</button><button id="kukReview" class="inlineButton">Bukuka · pit 18 ↗</button><button id="esReview" class="inlineButton">Spain · review 135 flagged positions ↗</button><button class="inlineButton" id="overlaps">Spain · compare 235 possible overlaps ↗</button><small id="mineHint"></small><div class="mineActions"><button class="mineAction" id="mineMap">Map results</button><button class="inlineButton" id="mineReset">Clear filters</button><span id="mineTotal"></span></div>'+
    '<div id="mineList"></div><div class="mineActions"><button class="inlineButton" id="minePrev">← Previous</button><span id="minePage"></span><button class="inlineButton" id="mineNext">Next →</button></div></div>')
+  $('yrReports').onclick=()=>yearbookView.open(data,returnToMines)
   $('worldReview').onclick=()=>mineResearch.countries(data,returnToMines)
   $('kukReview').onclick=()=>mineResearch.view(data,'KUK-1',directory)
   $('overlaps').onclick=()=>spainView.overlapView(data)
@@ -379,7 +393,7 @@ const mineLayer=(()=>{
   const query=$('mineQuery'),good=$('mineGood'),country=$('mineRegion'),kind=$('mineKind'),same=$('mineSame')
   const fill=(el,list)=>{for(const [v,t] of list)el.add(new Option(t,v))}
   fill(good,[['','All listed commodities'],...commodityNames])
-  fill(country,[['','All countries & areas'],['outside','Outside the US'],...regionNames.map(k=>[k,k])])
+  fill(country,[['','All countries & areas'],['outside','Outside the US'],...regionNames.map(k=>[k,k]),...data.world.filter(r=>r.point_records).map(r=>['@'+r.code,'Map · '+r.name])])
   fill(kind,Object.entries(evidence))
   const roles=publicAtlas?['ore','gangue']:['ore','gangue','significant','associated','alteration']
   fill(same,[['','All mines'],['any',label(key)+' · any role'],...roles.map(t=>[t,label(key)+' · '+t])])
@@ -405,6 +419,7 @@ const mineLayer=(()=>{
    $('mineMap').disabled=!found.length
    const context={
     CVC:'IGME 2009 · 1,434 historical stations. 265 share BDMIN metres and are omitted, 213 need a location check and 164 are indications. Nearby points may represent one working.',
+    GL:'Three Greenland study areas. Ivigtut has conflicting published coordinates. Points are approximate.',
     KUK:'Three historical tungsten workings. Markers are centres of study areas. No pit positions or current operating status.',
     PTQ:'Portugal · 851 DGEG cadastral numbers under Pedreira, covering 878 features. Licence areas only. Three source features lack material labels. No production inferred.',
     CAN:'Natural Resources Canada · Map 900A, 2025. Seven processing-only entries omitted. Open a record to compare earlier listings from 2018 onward. No production quantities inferred.',
@@ -435,7 +450,7 @@ const mineLayer=(()=>{
     PE:'Peru · 68 of 358 public mines have reported output. Select “Peru production entries” to see the original units and periods on the site cards.',
     ON:'Ontario · Producing and past producing categories only, including 720 low-tonnage past producers. The commodity list does not establish recovered amounts.'
    }
-   $('mineHint').textContent=same.value?'Only linked mineral fields count. The Spanish, Nova Scotia, Québec and Grand Est records are searchable through names and commodities. They are excluded from this mineral network filter.':
+   $('mineHint').textContent=country.value.startsWith('@')?'Public primary positions strictly inside Natural Earth map units. Original country labels remain on each card.':same.value?'Only linked mineral fields count. The Spanish, Nova Scotia, Québec and Grand Est records are searchable through names and commodities. They are excluded from this mineral network filter.':
      context[feed.value]||'USGS status is historical. Annual figures can include estimates. A site listing alone cannot confirm recovery of each product.'
    showPage()
   }
@@ -462,6 +477,8 @@ const mineLayer=(()=>{
  browse.onclick=async()=>{if(await ready()){note.hidden=!toggle.checked;directory()}}
  toggle.onchange=async()=>{if(!toggle.checked||await ready())filters()}
  $('record').addEventListener('click',e=>{
+  if(e.target.dataset.facilityId)yearbookView.open(data,returnToMines,'GL',e.target.dataset.facilityId)
+  if(e.target.id==='ivFluids')yearbookView.fluids(data,returnToMines)
   if(e.target.dataset.kuk)mineResearch.view(data,e.target.dataset.kuk,directory)
   if(e.target.dataset.overlap)spainView.overlapView(data,e.target.dataset.overlap)
   if(e.target.dataset.lead)spainView.open(data,e.target.dataset.lead,true)
@@ -499,6 +516,9 @@ const mineLayer=(()=>{
   }
  }
  async function followMine(){
+  const yr=/^#yearbook(?:\/([A-Z]{2}))?$/.exec(location.hash)
+  if(yr&&await ready())return yearbookView.open(data,returnToMines,yr[1]||'')
+  if(location.hash==='#ivigtut'&&await ready())return yearbookView.fluids(data,returnToMines)
   if(location.hash==='#bukuka'&&await ready())return mineResearch.view(data,'KUK-1',directory)
   if(location.hash==='#coverage'&&await ready())return mineResearch.countries(data,returnToMines)
   const comparison=/^#overlaps(?:\/(CVC-\d+))?$/.exec(location.hash)
@@ -508,7 +528,7 @@ const mineLayer=(()=>{
    note.hidden=!toggle.checked
    return spainView.open(data,review[1]||'ES-0414004',true)
   }
-  const id=/^#mine\/((?:ES|QCQ|QCN|QCM|FGE|SA|SGU|BFC|BRE|CVC|PTQ|KUK)-\d+|CAN-2025-\d{3}|NS[MO]-[A-Z0-9-]+)$/.exec(location.hash)?.[1]
+  const id=/^#mine\/((?:ES|QCQ|QCN|QCM|FGE|SA|SGU|BFC|BRE|CVC|PTQ|KUK|GL)-\d+|CAN-2025-\d{3}|NS[MO]-[A-Z0-9-]+)$/.exec(location.hash)?.[1]
   if(id)jump(id,true)
  }
  window.addEventListener('hashchange',followMine)

@@ -90,6 +90,10 @@ for _,key,study,box,bounds,name,*_ in kukulbey.sites:
         note+=' Includes broader sulfide assemblages from Ontoev (1964) pp. 136–137. Same specimen unresolved. '+kukulbey.url(kukulbey.on,3)
     papers[key]=(study,name+' · Kukulbey','Russia',*kukulbey.centre(bounds),kukulbey.url(kukulbey.red,4),
                  note,'quartz wolframite pyrite '+minerals)
+papers['Ivigtut']=('Ivigtut99','Ivigtut · cryolite deposit','Greenland',-48.183333,61.2,
+   'https://tidsskrift.dk/meddrgroenland_geosci/article/download/140693/185078#page=9',
+   'Pauly & Bailey 1999, pp. 4, 8, 30. Granite intrusion reference only. No claim of a surveyed pit or sample point.',
+   'quartz siderite fluorite topaz barite galena sphalerite chalcopyrite pyrite')
 def register(sites,extra,raw,member,registry,write):
     records=[]
     for code,(study,name,country,x,y,where,locate,keys) in papers.items():

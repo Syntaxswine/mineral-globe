@@ -1,5 +1,14 @@
 """Frozen inputs to the regional inventories and Spanish survey reviews."""
 INPUTS = {
+    "ne-units.zip": "https://naturalearth.s3.amazonaws.com/10m_cultural/ne_10m_admin_0_map_units.zip",
+    "literature/greenland/geus18.pdf": "https://data.geus.dk/pure-pdf/32571_GEUS-R_2018_25_opt.pdf",
+    "literature/greenland/white.pdf": "https://naalakkersuisut.gl/-/media/horinger/2015/hudson/hvidboeger/godkendt-vurdering-af-virkninger-paa-miljoet-vvm---engelsk.pdf",
+    "literature/greenland/ruby.pdf": "https://naalakkersuisut.gl/-/media/horinger/2013/tng_qeq/materiale/eia-eng.pdf",
+    "yb22.json": "https://www.sciencebase.gov/catalog/item/6a8490171ba49b3133cd8055?format=json",
+    "2024_MYBv3_metadata.xml": "https://www.sciencebase.gov/catalog/file/get/6a8490171ba49b3133cd8055?f=__disk__56%2F06%2Fce%2F5606ce0dbe32e2ae952385d93b5c634eca508a3a",
+    "2024MYBv3_Facilities_table.csv": "https://www.sciencebase.gov/catalog/file/get/6a8490171ba49b3133cd8055?f=__disk__81%2F38%2Feb%2F8138ebd0356ad02efcda21627f8d94f7ef108ae7",
+    "literature/greenland/iv91.pdf": "https://data.geus.dk/pure-pdf/21339_GGU_Open_File_Report_91_4.pdf",
+    "literature/greenland/iv99.pdf": "https://tidsskrift.dk/meddrgroenland_geosci/article/download/140693/185078",
     "literature/kukulbey/ontoev64.pdf": "https://fmm.ru/images/e/e4/TMM_1964_15_Ontoev.pdf",
     "literature/kukulbey/redina19.pdf": "https://earchive.tpu.ru/jspui/bitstream/11683/56000/1/bulletin_tpu-2019-v330-i9-08.pdf",
     "literature/kukulbey/museum20.pdf": "https://fmm.ru/images/6/60/Kasatkin_1_2020-2_rus.pdf",

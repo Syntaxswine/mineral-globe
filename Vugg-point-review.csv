@@ -1,0 +1,1980 @@
+﻿id,name,source_country,source_code,longitude,latitude,point_code,reason,units
+COM00271.00,Cockatoo Island,Australia,AU,123.6091835,-16.0939142,,no interior match,
+COM00541.00,Hinatuan,Philippines,PH,125.71540571679,9.7768953370481,,no interior match,
+COM00665.00,Koolan Island,Australia,AU,123.7573596,-16.131541,,no interior match,
+COM00747.00,Los Pelambres,Chile,CL,-70.4874838323284,-31.7156913325971,AR,different label,AR / ARG / Argentina
+COM00751.00,Lubambe,Zambia,ZM,27.7676654,-12.2970041,CD,different label,CD / COD / Democratic Republic of the Congo
+COM00992.00,Pit Bajau Bulungan Kaltara,Indonesia,ID,117.816614707331,3.49581390068691,,no interior match,
+COM01200.00,Sissingue,Cote D'Ivoire,CI,-6.1831141,10.4318505,ML,different label,ML / MLI / Mali
+COM01300.00,Tujuh Bukit,Indonesia,ID,114.03946044462,-8.6243409714191,,no interior match,
+WA-S0001209,Cheyne Bay,Australia,AU,118.754008,-34.546384,,no interior match,
+WA-S0001330,Koolan Group,Australia,AU,123.738107,-16.133014,,no interior match,
+WA-S0001602,Cockatoo Island Stage 3 (and seawall),Australia,AU,123.608019,-16.098391,,no interior match,
+WA-S0001893,Cockburn Sound Dredging Group,Australia,AU,115.661703,-32.07609,,no interior match,
+WA-S0002104,Sams Creek - Point Samson,Australia,AU,117.186524,-20.619536,,no interior match,
+WA-S0004017,East Middle Intercourse Island Borrow Quarry,Australia,AU,116.669425,-20.666433,,no interior match,
+WA-S0004242,L'Haridon Bight North,Australia,AU,113.850259,-26.115348,,no interior match,
+WA-S0004400,Point Samson / RWAC,Australia,AU,117.169715,-20.641067,,no interior match,
+WA-S0005024,West Success Bank Stage 2,Australia,AU,115.661703,-32.07609,,no interior match,
+WA-S0005529,Denmark - Ocean Beach,Australia,AU,117.326865,-35.031752,,no interior match,
+WA-S0005537,Old Coast Rd Dawesville Lot 22 / WA Limestone,Australia,AU,115.646213,-32.657107,,no interior match,
+WA-S0005639,Cape Range - Rifle Range Rd,Australia,AU,114.113824,-22.022474,,no interior match,
+WA-S0017727,Onslow Aggregate (08),Australia,AU,114.91693,-21.692517,,no interior match,
+WA-S0018424,Cheyne Bay (70),Australia,AU,118.754611,-34.546796,,no interior match,
+WA-S0018846,Sams Creek / North,Australia,AU,117.187781,-20.620576,,no interior match,
+WA-S0019578,Ocean Beach Stage 1,Australia,AU,117.325763,-35.031794,,no interior match,
+WA-S0019880,Barramundi West,Australia,AU,123.757013,-16.134114,,no interior match,
+WA-S0019881,Acacia East,Australia,AU,123.745706,-16.126584,,no interior match,
+WA-S0019882,Acacia,Australia,AU,123.742854,-16.123966,,no interior match,
+WA-S0019883,Barramundi East,Australia,AU,123.767448,-16.1377,,no interior match,
+WA-S0020981,Koolan Main,Australia,AU,123.738107,-16.133014,,no interior match,
+WA-S0022054,Roberts Rd Robinson Lot 66 / Albany Industrial,Australia,AU,117.836643,-35.034193,,no interior match,
+WA-S0022055,Roberts Rd Robinson Lot 67 / AD Contractors,Australia,AU,117.839299,-35.035332,,no interior match,
+WA-S0022439,Cockatoo Borrow Pit 1,Australia,AU,123.614313,-16.095783,,no interior match,
+WA-S0022440,Cockatoo Borrow Pit 2,Australia,AU,123.616708,-16.096863,,no interior match,
+WA-S0022441,Cockatoo Borrow Pit 3,Australia,AU,123.617212,-16.100474,,no interior match,
+WA-S0022442,Cockatoo Borrow Pit 4,Australia,AU,123.615106,-16.100304,,no interior match,
+WA-S0022443,Cockatoo Borrow Pit 5,Australia,AU,123.622507,-16.100462,,no interior match,
+WA-S0022444,Cockatoo Borrow Pit 6,Australia,AU,123.624307,-16.099373,,no interior match,
+WA-S0023275,Cape Preston Quarry 1,Australia,AU,116.20721,-20.842756,,no interior match,
+WA-S0023353,Airport Borrow Pit,Australia,AU,123.782213,-16.126535,,no interior match,
+WA-S0024946,Hearson Cove,Australia,AU,116.79429,-20.632297,,no interior match,
+WA-S0027829,Reserve 41955 JRMWAM8585 / Water Corporation,Australia,AU,115.156711,-34.334687,,no interior match,
+WA-S0027830,Reserve 21425 JRMWAM8586 / AMR Shire,Australia,AU,115.151831,-34.341407,,no interior match,
+WA-S0028654,Scott River Rd Scott River Lot 10,Australia,AU,115.191411,-34.307587,,no interior match,
+WA-S0028815,Mullet,Australia,AU,123.737895,-16.119105,,no interior match,
+WA-S0028817,Barramundi - Koolan ,Australia,AU,123.761014,-16.136891,,no interior match,
+WA-S0028821,Barramundi East - North Pit,Australia,AU,123.765786,-16.134509,,no interior match,
+WA-S0028911,Reserve 39434 Davies St Lot 852 / Shire of Augusta Margaret River,Australia,AU,115.173431,-34.315537,,no interior match,
+WA-S0029414,West Ballast Island,Australia,AU,123.797156,-16.167303,,no interior match,
+WA-S0029415,East Ballast Island,Australia,AU,123.803254,-16.170677,,no interior match,
+WA-S0030430,Reserve 39548 Port Dr Minyirr Lot 2050 / Shire of Broome,Australia,AU,122.207175,-17.991594,,no interior match,
+WA-S0224195,Acacia Scree,Australia,AU,123.743589,-16.122264,,no interior match,
+WA-S0224644,Gun Island Guano (Houtman Abrolhos),Australia,AU,113.859852,-28.886331,,no interior match,
+WA-S0229305,Cockatoo Island Stage 1,Australia,AU,123.600024,-16.094226,,no interior match,
+WA-S0229306,Cockatoo Island Stage 2,Australia,AU,123.603917,-16.096242,,no interior match,
+WA-S0229307,Cockatoo Island Stage 4 (and embankment),Australia,AU,123.611488,-16.100017,,no interior match,
+WA-S0230562,Success Bank,Australia,AU,115.702189,-32.088867,,no interior match,
+WA-S0230563,Parmelia Bank,Australia,AU,115.710691,-32.126282,,no interior match,
+WA-S0230775,Oldfield Borrow Pit 3,Australia,AU,120.55018,-33.912279,,no interior match,
+WA-S0230821,Reserve 39668 Lot 7553 Parry Beach 4 / Shire of Denmark,Australia,AU,117.150175,-35.048021,,no interior match,
+WA-S0230822,Reserve 39668 Lot 7553 Parry Beach 5 / Shire of Denmark,Australia,AU,117.150276,-35.046304,,no interior match,
+WA-S0230906,Frenchmans Bay Road Lot 364 Torndirrup,Australia,AU,117.844231,-35.055427,,no interior match,
+WA-S0230924,Limeburners Point,Australia,AU,117.89748,-35.080538,,no interior match,
+WA-S0231043,Cockatoo Island Resources Group,Australia,AU,123.611488,-16.100017,,no interior match,
+WA-S0231869,William Bay Limesand,Australia,AU,117.19432,-35.011849,,no interior match,
+WA-S0233603,Useless Loop Borrow Pit A,Australia,AU,113.393931,-26.104063,,no interior match,
+WA-S0233605,Useless Loop Borrow Pit H,Australia,AU,113.412086,-26.138286,,no interior match,
+WA-S0233606,Useless Loop Borrow Pit P,Australia,AU,113.397923,-26.157207,,no interior match,
+WA-S0233607,Useless Inlet Borrow Pit iA,Australia,AU,113.370185,-26.210289,,no interior match,
+WA-S0233609,Useless Inlet Borrow Pit iJ,Australia,AU,113.364122,-26.335032,,no interior match,
+WA-S0241409,Johnston Rd Scott River Lot 448,Australia,AU,115.233111,-34.305687,,no interior match,
+WA-S0245629,Murray Rd Quallilup Lake Lot 502 / Triple M,Australia,AU,121.52171,-33.821087,,no interior match,
+WA-S0245630,Murray Rd Quallilup Lake Lot 502 Pit 2  / Triple M,Australia,AU,121.52651,-33.820587,,no interior match,
+QLD-544552,MIDDLE BANKS (BORAL),Australia,AU,153.3231047,-27.1961368,,no interior match,
+QLD-544553,YULE BANKS (BOWEN),Australia,AU,153.3429915,-27.0949701,,no interior match,
+QLD-544554,SPITFIRE BANKS (BOWEN),Australia,AU,153.2822853,-27.0228806,,no interior match,
+QLD-544555,MIDDLE BANKS (MAR CON),Australia,AU,153.3130227,-27.2006736,,no interior match,
+QLD-544556,YULE BANKS (MAR CON),Australia,AU,153.3479776,-27.0769,,no interior match,
+QLD-544557,SPITFIRE BANKS (MAR CON),Australia,AU,153.2923887,-27.0318861,,no interior match,
+QLD-544558,SOUTH WEST SPIT (HANSON),Australia,AU,153.2119561,-27.1494007,,no interior match,
+QLD-544562,WESTERN BANKS (MT&B),Australia,AU,153.2623755,-27.1312584,,no interior match,
+QLD-544594,MORETON BAY (PORT),Australia,AU,153.2520422,-27.0229361,,no interior match,
+QLD-544636,CENTRAL BANKS (MT&B),Australia,AU,153.312931,-27.1672667,,no interior match,
+QLD-38101,HOWICK ISLAND,Australia,AU,144.9828649,-14.5094061,,no interior match,
+QLD-38118,NOBLE ISLAND,Australia,AU,144.7668094,-14.5038339,,no interior match,
+QLD-38147,UNNAMED 593953,Australia,AU,144.7677455,-14.5029394,,no interior match,
+QLD-38203,ROCKY ISLAND,Australia,AU,143.416297,-12.589322,,no interior match,
+QLD-44297,BOLT HEAD GRID,Australia,AU,143.0879631,-12.2567893,,no interior match,
+QLD-45363,LADY LUCK,Australia,AU,142.4450298,-10.7176212,,no interior match,
+QLD-45384,GOODS ISLAND,Australia,AU,142.1600972,-10.5632892,,no interior match,
+QLD-45385,HAMMOND ISLAND,Australia,AU,142.2121194,-10.545008,,no interior match,
+QLD-45441,PORTLOCK ISLAND,Australia,AU,142.3583083,-10.1167323,,no interior match,
+QLD-45443,CADZOW'S WORKINGS,Australia,AU,142.3947437,-10.7169462,,no interior match,
+QLD-45444,EMBLEY'S,Australia,AU,142.3938215,-10.7151448,,no interior match,
+QLD-45445,UNNAMED 526152,Australia,AU,142.3965548,-10.7133226,,no interior match,
+QLD-45449,THURSDAY ISLAND,Australia,AU,142.2232181,-10.5784212,,no interior match,
+QLD-45455,UNNAMED 280328,Australia,AU,142.171032,-10.5551115,,no interior match,
+QLD-482249,THE BUTLER,Australia,AU,146.8371346,-19.1667966,,no interior match,
+QLD-482258,UNNAMED 827808,Australia,AU,146.8365679,-19.1643563,,no interior match,
+QLD-486737,MUD ISLAND CORALLINE LIMESTONE,Australia,AU,153.2522421,-27.3229806,,no interior match,
+QLD-493321,MARBLE ISLAND,Australia,AU,150.1522319,-21.973358,,no interior match,
+QLD-493333,MORTAR ISLAND,Australia,AU,150.1564514,-21.9704441,,no interior match,
+QLD-493456,IRON ISLAND,Australia,AU,150.1544069,-21.9836976,,no interior match,
+QLD-493524,IRON KNOB,Australia,AU,150.0797945,-22.1510788,,no interior match,
+QLD-494191,DUDGEON POINT 1,Australia,AU,149.2286919,-21.271544,,no interior match,
+QLD-496108,BEN LOMOND HILL,Australia,AU,148.448701,-20.1478835,,no interior match,
+QLD-507662,COCKLE BAY QUARRY,Australia,AU,146.8292256,-19.1728272,,no interior match,
+QLD-578290,HOLBOURNE ISLAND,Australia,AU,148.3569962,-19.7292662,,no interior match,
+QLD-578295,EAST REPULSE ISLAND,Australia,AU,148.8807475,-20.6051759,,no interior match,
+PE-TA1M044,Pucamarca,Peru,PE,-69.8055376,-17.8194498,CL,different label,CL / CHL / Chile
+WLS-M0776,LINNEY HEAD,United Kingdom,GB,-5.05661707,51.61937983,,no interior match,
+WLS-M0781,ADIT W of Rhoscryman Mawr,United Kingdom,GB,-4.56656791,53.38461329,,no interior match,
+WLS-M0778,GADAIR,United Kingdom,GB,-4.56625495,53.40440059,,no interior match,
+WLS-M0767,RAMSEY HEAD,United Kingdom,GB,-5.31981547,51.86415505,,no interior match,
+WLS-M0763,ST ELVIS,United Kingdom,GB,-5.17774655,51.86350425,,no interior match,
+WLS-M0779,PENBRYN YR EGLWYS,United Kingdom,GB,-4.56603867,53.40080878,,no interior match,
+WLS-M0807,OGOF FAWR,United Kingdom,GB,-4.27736429,53.40396975,,no interior match,
+WLS-M1028,ASSHETON,United Kingdom,GB,-4.49234308,52.80714165,,no interior match,
+WLS-M0812,ADIT at Ogo'r Sant,United Kingdom,GB,-4.30344762,53.41335887,,no interior match,
+WLS-M0764,Mine near Stacen y Brenhin,United Kingdom,GB,-5.16910987,51.86463686,,no interior match,
+WLS-M1127,YR HORON,United Kingdom,GB,-4.06599291,52.54559774,,no interior match,
+WLS-M0789,ADIT on coast NW of Mynachdy,United Kingdom,GB,-4.55267746,53.4037927,,no interior match,
+WLS-M0817,PORTH HELYGEN,United Kingdom,GB,-4.27213734,53.39058348,,no interior match,
+WLS-M1034,PENRHYN,United Kingdom,GB,-4.48943034,52.80810199,,no interior match,
+WLS-M0780,PORTH YR HWCH,United Kingdom,GB,-4.57038368,53.39801791,,no interior match,
+WLS-M0827,HAFNANT,United Kingdom,GB,-3.85929105,53.33839587,,no interior match,
+WLS-M0648,WORKINGS at Morfa Bychan,United Kingdom,GB,-4.11096306,52.37306523,,no interior match,
+WLS-M0816,UNNAMED on cliff SW Tyllau D,United Kingdom,GB,-4.28352033,53.4065493,,no interior match,
+WLS-M0775,DALE,United Kingdom,GB,-5.18436397,51.68973533,,no interior match,
+WLS-M0766,PORTHLESAU,United Kingdom,GB,-5.30724142,51.88601531,,no interior match,
+WLS-M0774,LOWER MINES,United Kingdom,GB,-5.08573213,51.70766022,,no interior match,
+WLS-M1319,FLATHOLM ISLAND,United Kingdom,GB,-3.11492763,51.37874024,,no interior match,
+WLS-M0792,TY GWYN,United Kingdom,GB,-4.37329381,53.42457748,,no interior match,
+WLS-M0782,TALDRWST,United Kingdom,GB,-4.56469829,53.40353494,,no interior match,
+WLS-M0654,NEWQUAY,United Kingdom,GB,-4.36386109,52.21450881,,no interior match,
+WLS-M0655,LLANGRANOG,United Kingdom,GB,-4.43914834,52.17250996,,no interior match,
+WLS-M0259,LEVEL NW of ABERGELE,United Kingdom,GB,-3.59763741,53.29004714,,no interior match,
+WLS-M1321,SULLY ISLAND,United Kingdom,GB,-3.19871445,51.39589696,,no interior match,
+WLS-M0932,TRWYN Y TAL,United Kingdom,GB,-4.43482475,52.99895659,,no interior match,
+WLS-M0765,MORFA COMMON CLIFFS,United Kingdom,GB,-5.22649361,51.87476807,,no interior match,
+TAS-2723,Cliff,Australia,AU,145.1572257,-41.9203478,,no interior match,
+TAS-8700,Unnamed,Australia,AU,147.3085018,-42.8338894,,no interior match,
+TAS-8832,Unnamed,Australia,AU,147.2737514,-42.7921207,,no interior match,
+TAS-8880,Unnamed,Australia,AU,147.3145051,-42.8347031,,no interior match,
+TAS-8885,Unnamed,Australia,AU,147.3326443,-42.8674403,,no interior match,
+TAS-8821,Unnamed,Australia,AU,147.3023724,-42.8064394,,no interior match,
+TAS-7931,Salmon Farm Road,Australia,AU,145.3077151,-42.1687145,,no interior match,
+TAS-9019,Unnamed,Australia,AU,147.340249,-43.0445211,,no interior match,
+TAS-4052,Ventenat Point,Australia,AU,147.1901872,-43.3519325,,no interior match,
+TAS-147,Whittling Office Bay,Australia,AU,148.1493182,-40.3434736,,no interior match,
+TAS-760,Five Mile Bluff,Australia,AU,146.8752562,-41.0265739,,no interior match,
+TAS-9003,Unnamed,Australia,AU,146.9934779,-43.1896726,,no interior match,
+TAS-9026,Unnamed,Australia,AU,147.0659053,-43.2151106,,no interior match,
+TAS-4048,Sheepwash Bay A,Australia,AU,147.2750253,-43.2846756,,no interior match,
+TAS-9178,Peacock Dolerite,Australia,AU,147.0254752,-43.3962099,,no interior match,
+TAS-9184,Unnamed,Australia,AU,147.0013842,-43.4271881,,no interior match,
+TAS-9194,Unnamed,Australia,AU,147.1523375,-43.2759001,,no interior match,
+TAS-8709,Unnamed,Australia,AU,147.3608208,-42.8673264,,no interior match,
+TAS-8823,Unnamed,Australia,AU,147.2999247,-42.8060856,,no interior match,
+TAS-8877,Unnamed,Australia,AU,147.4063678,-42.9706889,,no interior match,
+TAS-8886,Unnamed,Australia,AU,147.3194907,-42.8338539,,no interior match,
+TAS-8915,Unnamed,Australia,AU,147.6705266,-42.8999714,,no interior match,
+TAS-84,Sea Elephant Rocks,Australia,AU,144.1682802,-39.814035,,no interior match,
+TAS-131,Rooks River Mouth,Australia,AU,148.161155,-40.3471392,,no interior match,
+TAS-144,Dover Point,Australia,AU,148.2444868,-40.3325789,,no interior match,
+TAS-6071,Trousers Point Pit,Australia,AU,148.049531,-40.2101862,,no interior match,
+TAS-3612,Coal Head,Australia,AU,145.4324027,-42.3134113,,no interior match,
+TAS-3701,Unnamed,Australia,AU,148.269091,-42.2972914,,no interior match,
+TAS-3859,Triffetts Point,Australia,AU,147.2789399,-42.7902891,,no interior match,
+TAS-3870,Risdon,Australia,AU,147.3195138,-42.8338592,,no interior match,
+TAS-3921,Surges Bay,Australia,AU,146.9976983,-43.2143191,,no interior match,
+TAS-8091,Unnamed,Australia,AU,148.2505118,-42.1005821,,no interior match,
+TAS-3976,Black Jack Ridge South,Australia,AU,147.0383146,-43.1952226,,no interior match,
+TAS-3992,Lymington,Australia,AU,147.040655,-43.1981934,,no interior match,
+TAS-4009,Unnamed,Australia,AU,146.1392491,-43.3254396,,no interior match,
+TAS-4049,Sheepwash Bay B,Australia,AU,147.2744151,-43.2860278,,no interior match,
+TAS-4055,Slacks Point,Australia,AU,147.0013944,-43.33138,,no interior match,
+TAS-4077,Rocky Boat Harbour,Australia,AU,146.6113724,-43.5603319,,no interior match,
+TAS-3901,Dunalley,Australia,AU,147.8321669,-42.9231344,,no interior match,
+TAS-3934,Forsters Rivulet A,Australia,AU,147.0752391,-43.1962848,,no interior match,
+TAS-3945,Unnamed,Australia,AU,147.0198367,-43.1449803,,no interior match,
+TAS-11852,Joe Page Bay B,Australia,AU,146.0738816,-43.3252891,,no interior match,
+TAS-11853,Joe Page Bay C,Australia,AU,146.0751066,-43.3258393,,no interior match,
+TAS-4008,Joe Page Bay A,Australia,AU,146.0726593,-43.3245589,,no interior match,
+TAS-3979,Black Jack Ridge West,Australia,AU,147.0356053,-43.1926121,,no interior match,
+TAS-3940,Wheatleys Bay,Australia,AU,147.0214544,-43.1993692,,no interior match,
+TAS-3949,Kubes Rivulet,Australia,AU,147.0223152,-43.1972079,,no interior match,
+TAS-3944,Unnamed,Australia,AU,147.0198413,-43.159388,,no interior match,
+TAS-96,Babel Island,Australia,AU,148.3343972,-39.9351722,,no interior match,
+TAS-154,Deep Bay,Australia,AU,148.2021795,-40.33663,,no interior match,
+TAS-8971,Unnamed,Australia,AU,146.9687881,-43.1952247,,no interior match,
+TAS-8972,Unnamed,Australia,AU,146.9711494,-43.1990074,,no interior match,
+TAS-8973,Unnamed,Australia,AU,146.9976982,-43.2152196,,no interior match,
+TAS-9098,Unnamed,Australia,AU,147.1134856,-43.2457795,,no interior match,
+TAS-9232,Ketchum Bay,Australia,AU,146.1099096,-43.526733,,no interior match,
+TAS-9045,Unnamed,Australia,AU,147.2542356,-43.1314624,,no interior match,
+TAS-9051,Unnamed,Australia,AU,147.0770989,-43.1972741,,no interior match,
+TAS-9052,Unnamed,Australia,AU,147.065436,-43.2137602,,no interior match,
+TAS-9053,Unnamed,Australia,AU,147.0515512,-43.2167388,,no interior match,
+TAS-9054,Unnamed,Australia,AU,147.2645812,-43.0299528,,no interior match,
+TAS-9088,Unnamed,Australia,AU,147.425372,-43.0413548,,no interior match,
+TAS-9095,Unnamed,Australia,AU,147.116041,-43.2422651,,no interior match,
+TAS-9099,Unnamed,Australia,AU,147.1031606,-43.2442585,,no interior match,
+TAS-9100,Unnamed,Australia,AU,147.1174657,-43.2401025,,no interior match,
+TAS-9027,Unnamed,Australia,AU,147.1207073,-43.2412698,,no interior match,
+TAS-9034,Unnamed,Australia,AU,147.3351347,-43.0455268,,no interior match,
+TAS-9035,Unnamed,Australia,AU,147.3342812,-43.0443586,,no interior match,
+TAS-9040,Unnamed,Australia,AU,147.3329494,-43.0432819,,no interior match,
+TAS-9134,Unnamed,Australia,AU,147.8719399,-43.0245958,,no interior match,
+TAS-9185,Unnamed,Australia,AU,147.0038431,-43.4325907,,no interior match,
+TAS-9186,Unnamed,Australia,AU,147.0176372,-43.4073769,,no interior match,
+TAS-9195,Unnamed,Australia,AU,147.002628,-43.3331809,,no interior match,
+TAS-8911,Unnamed,Australia,AU,147.8284671,-42.9213602,,no interior match,
+TAS-8916,Unnamed,Australia,AU,147.6783904,-42.9010957,,no interior match,
+TAS-8920,Unnamed,Australia,AU,147.8364763,-42.9183303,,no interior match,
+TAS-8927,Unnamed,Australia,AU,147.5130194,-42.8556691,,no interior match,
+TAS-3932,Black Jack Ridge Central,Australia,AU,147.0376982,-43.1936019,,no interior match,
+TAS-3941,Unnamed,Australia,AU,147.0321598,-43.1936036,,no interior match,
+TAS-3954,Petcheys Bay,Australia,AU,147.0112367,-43.1909061,,no interior match,
+TAS-3978,Black Jack Ridge East,Australia,AU,147.0352359,-43.1921619,,no interior match,
+TAS-3985,Randalls Bay,Australia,AU,147.1307152,-43.2385573,,no interior match,
+TAS-4005,Bathurst Channel,Australia,AU,146.0360793,-43.3291188,,no interior match,
+TAS-6049,Trousers Point Pit,Australia,AU,148.0423986,-40.2048451,,no interior match,
+TAS-4050,Lunawanna,Australia,AU,147.2215066,-43.3718256,,no interior match,
+TAS-6337,Doctors Rocks No. 8,Australia,AU,145.7859349,-41.0121395,,no interior match,
+TAS-3604,Coles Bay,Australia,AU,148.2757715,-42.1472655,,no interior match,
+TAS-3708,Unnamed,Australia,AU,148.2611536,-42.2946772,,no interior match,
+TAS-3795,Fossil Cliffs,Australia,AU,148.0784822,-42.5721201,,no interior match,
+TAS-6073,Unnamed,Australia,AU,144.7257647,-40.6484034,,no interior match,
+TAS-6074,Unnamed,Australia,AU,144.7268548,-40.6511272,,no interior match,
+TAS-6075,Western Plain,Australia,AU,145.2535722,-40.7260579,,no interior match,
+TAS-6490,Unnamed,Australia,AU,146.8137773,-41.1373856,,no interior match,
+TAS-3866,Domain,Australia,AU,147.3326638,-42.8674117,,no interior match,
+TAS-6494,Unnamed,Australia,AU,146.864334,-41.1319566,,no interior match,
+TAS-8092,Unnamed,Australia,AU,148.2517868,-42.096374,,no interior match,
+TAS-8096,Unnamed,Australia,AU,148.3165182,-42.127892,,no interior match,
+TAS-8102,Unnamed,Australia,AU,148.2759288,-42.1472637,,no interior match,
+TAS-8103,Unnamed,Australia,AU,148.2963041,-42.145234,,no interior match,
+TAS-8104,Unnamed,Australia,AU,148.2505444,-42.0953068,,no interior match,
+TAS-7903,Unnamed,Australia,AU,145.3274394,-42.1529731,,no interior match,
+TAS-7904,Unnamed,Australia,AU,145.3365172,-42.1658937,,no interior match,
+TAS-7905,Unnamed,Australia,AU,145.3337012,-42.1449588,,no interior match,
+TAS-2722,Packers Creek Tin Mining Co. Open Cut,Australia,AU,145.1584026,-41.9213573,,no interior match,
+AFR-DZA049,Khanguet Mine,Algeria,DZ,8.30407,35.395469,TN,different label,TN / TUN / Tunisia
+AFR-BDI021,Ryamukona Mine,Burundi,BI,29.61341,-2.742348,RW,different label,RW / RWA / Rwanda
+AFR-COD006,Frontier Mine,Congo (Kinshasa),CD,28.47,-12.72778,ZM,different label,ZM / ZMB / Zambia
+AFR-KEN006,Mine at Kilifi,Kenya,KE,39.906892,-3.525499,,no interior match,
+AFR-NAM001,"Atlantic 1, Mining License Area 47",Namibia,NA,15.811944,-28.526389,,no interior match,
+AFR-NAM003,"Elizabeth Bay Mine, Mining License Area 45, offshore",Namibia,NA,15.20225,-26.927868,,no interior match,
+AFR-NAM013,"Mining Area 1, Mining License Area 43",Namibia,NA,16.281099,-28.497757,,no interior match,
+AFR-NAM014,Mining licenses near Luderitz Bay,Namibia,NA,14.98339,-26.513886,,no interior match,
+AFR-NGA042,Mines in Lagos State,Nigeria,NG,3.386471,6.427151,,no interior match,
+AFR-SOM001,Berbera,Somalia,SO,45.007309,10.420615,,unlisted unit,-99 / SOL / Somaliland
+AFR-SOM005,Mine in Sanaag and various other locations,Somalia,SO,46.253207,9.981018,,unlisted unit,-99 / SOL / Somaliland
+AFR-ZMB025,Lubambe Copper Mine,Zambia,ZM,27.765612,-12.29413,CD,different label,CD / COD / Democratic Republic of the Congo
+ASI-197,Cockatoo Island open pit iron ore mine,Australia,AU,123.62,-16.1,,no interior match,
+ASI-714,Mine at Manavalakurichi,India,IN,77.31,8.13,,no interior match,
+ASI-853,"Mine at Pomalaa, South Sulawesi and on Gebe Island",Indonesia,ID,121.6,-4.05,,no interior match,
+ASI-855,"Mine at Pomalaa, South Sulawesi and on Gebe Island",Indonesia,ID,129.33,-0.08,,no interior match,
+ASI-1013,Mine at Sanakham,Laos,LA,101.67,17.9,TH,different label,TH / THA / Thailand
+ASI-1027,Mine at Tha Kect District,Laos,LA,104.8,17.4,TH,different label,TH / THA / Thailand
+ASI-1031,Quarry at Tha Kect District,Laos,LA,104.8,17.4,TH,different label,TH / THA / Thailand
+ASI-1033,Quarry at Tha Kect District,Laos,LA,104.8,17.4,TH,different label,TH / THA / Thailand
+ASI-1182,Mine at Musan,"Korea, North",KP,129.21,42.23,CN,different label,CN / CHN / China
+ASI-1275,Tagana-an Nickel Project,Philippines,PH,125.71,9.77,,no interior match,
+ASI-1276,SR Nickel Project - Tubay Mine,Philippines,PH,125.53,9.16,,no interior match,
+ASI-1280,Berong Nickel Project,Philippines,PH,118.21,9.47,,no interior match,
+ASI-1282,Rio Tuba Nickel Project,Philippines,PH,117.44,8.5,,no interior match,
+ASI-1283,South Dinagat Project,Philippines,PH,125.62,9.84,,no interior match,
+EUR-250,Marine salt: Pag Island,Croatia,HR,15.07,44.43,,no interior match,
+EUR-258,Mine at Troulli,Cyprus,CY,33.62,35.04,,unlisted unit,-99 / CNM / Cyprus No Mans Area
+EUR-311,Quarry at Fur,Denmark,DK,9.01,56.83,,no interior match,
+EUR-357,Mine at Tornio,Finland,FI,24.18,65.78,,no interior match,
+EUR-753,Xylokeratia,Greece,GR,24.36,36.66,,no interior match,
+EUR-754,Xylokeratia,Greece,GR,24.36,36.66,,no interior match,
+EUR-823,Mine at Sto Stefano,Italy,IT,9.42,41.2,,no interior match,
+EUR-849,Surface mine at Campiglia,Italy,IT,9.8,44.07,,no interior match,
+EUR-997,Mine at South Limburg,Netherlands,NL,6.01,50.95,DE,different label,DE / DEU / Germany
+EUR-1012,Mine at Longyearbyen,Norway,NO,15.6,78.2,SJ,different label,SJ / NSV / Svalbard
+EUR-1016,Mine at Narvik,Norway,NO,17.44,68.44,,no interior match,
+EUR-1017,Mine at Hammerfall,Norway,NO,15.54,67.39,,no interior match,
+EUR-1041,More og Romsdal Mine,Norway,NO,8.65,62.98,,no interior match,
+EUR-1043,Bjorntvedt Mine,Norway,NO,9.69,59.06,,no interior match,
+EUR-1047,Glaerum Mine,Norway,NO,8.65,62.98,,no interior match,
+EUR-1069,Mine at Stjernoy,Norway,NO,7.52,57.98,,no interior match,
+EUR-1071,Mine at Narvik,Norway,NO,17.44,68.44,,no interior match,
+EUR-1075,Lefdal Mine,Norway,NO,5.38,61.93,,no interior match,
+EUR-1076,Mine at Stranda,Norway,NO,6.94,62.31,,no interior match,
+EUR-1093,Mine at Tana,Norway,NO,28.3,70.47,,no interior match,
+EUR-1096,Mine at Kragero,Norway,NO,9.42,58.87,,no interior match,
+EUR-1156,Lubin Mine,Poland,PL,14.43,53.87,,no interior match,
+NEU-292,Kirovskoye deposit,Moldova,MD,26.69,48.27,RO,different label,RO / ROU / Romania
+NEU-435,Chukotsk Autonomous Oblast' (unnamed mine),Russia,RU,177.5,64.72,,no interior match,
+NEU-813,Baysunskoye and Shargunskoye deposits,Uzbekistan,UZ,67.31,37.2,AF,different label,AF / AFG / Afghanistan
+NEU-837,Almalyk mining-metallurgical complex; Altyn-Topkan and Uchkulach deposits,Uzbekistan,UZ,69.56,40.71,TJ,different label,TJ / TJK / Tajikistan
+LAC-417,"Caribou Mine in Bathurst, New Brunswick",Canada,CA,-65.754,47.958,,no interior match,
+LAC-596,Empresa Geominera Oriente in Holguin Province,Cuba,CU,-75.75,20.8,,no interior match,
+MEA-495,Bandar Abbas,Iran,IR,56.277222,27.186388,,no interior match,
+MEA-1343,"Madenli, Dogankuzu and Mortas",Turkey,TR,35.95,36.4833,,no interior match,
+MEA-1403,Mersin province,Turkey,TR,34.6442,36.7328,,no interior match,
+MEA-1405,Cayeli Mine,Turkey,TR,39.7269,41.05,,no interior match,
+MEA-1438,Cayeli Mine,Turkey,TR,39.7269,41.05,,no interior match,
+GA-0-586,Christmas Island,Australia,AU,105.65,-10.492,CX,different label,CX / CXR / Christmas Island
+GA-0-658,Koolan Island,Australia,AU,123.740184,-16.127535,,no interior match,
+GA-2-593,Cockatoo Island,Australia,AU,123.607113,-16.094966,,no interior match,
+IEQ-35,Ballyvodock Pit,Ireland,IE,-8.19947489121057,51.88676433907337,,no interior match,
+IEQ-65,Loughanmore Pit,Ireland,IE,-6.250598891110668,53.991119928054374,,no interior match,
+IEQ-212,Abbeytown Quarry,Ireland,IE,-8.52281995506929,54.21467234219436,,no interior match,
+ES-0002004,"Vicedo, O · 0002004",Spain,ES,-7.63690221,43.74089089,,no interior match,
+ES-0002024,"Vicedo, O · 0002024",Spain,ES,-7.63726188,43.74255189,,no interior match,
+ES-0010003,Castropol · 0010003,Spain,ES,-7.03476884,43.50537017,,no interior match,
+ES-0013006,Gozón · 0013006,Spain,ES,-5.94160425,43.59546595,,no interior match,
+ES-0013025,Gozón · 0013025,Spain,ES,-5.91997447,43.60110783,,no interior match,
+ES-0021001,Arteixo · 0021001,Spain,ES,-8.49452136,43.35216116,,no interior match,
+ES-0021007,Ferrol · 0021007,Spain,ES,-8.26390429,43.47626252,,no interior match,
+ES-0021021,Ares · 0021021,Spain,ES,-8.29492511,43.44556347,,no interior match,
+ES-0021026,"Coruña, A · 0021026",Spain,ES,-8.45605179,43.36687845,,no interior match,
+ES-0021028,Arteixo · 0021028,Spain,ES,-8.49475353,43.34797504,,no interior match,
+ES-0025003,Castropol · 0025003,Spain,ES,-7.04074993,43.48298965,,no interior match,
+ES-0025004,Castropol · 0025004,Spain,ES,-7.03944336,43.48936015,,no interior match,
+ES-0033097,Val de San Vicente · 0033097,Spain,ES,-4.47643636,43.38880309,,no interior match,
+ES-0036013,Santoña · 0036013,Spain,ES,-3.44343814,43.44191309,,no interior match,
+ES-0036061,Escalante · 0036061,Spain,ES,-3.49324354,43.43173388,,no interior match,
+ES-0043001,Ponteceso · 0043001,Spain,ES,-8.97002747,43.26295559,,no interior match,
+ES-0043016,Ponteceso · 0043016,Spain,ES,-8.94469689,43.24705281,,no interior match,
+ES-0045019,Bergondo · 0045019,Spain,ES,-8.21521898,43.32842637,,no interior match,
+ES-0092001,Fisterra · 0092001,Spain,ES,-9.27284414,42.88742247,,no interior match,
+ES-0093006,Cee · 0093006,Spain,ES,-9.15470198,42.92110617,,no interior match,
+ES-0145007,Sallent de Gállego · 0145007,Spain,ES,-0.42342673,42.80148063,FR,different label,FR / FXX / France
+ES-0151001,Boiro · 0151001,Spain,ES,-8.86208419,42.60669971,,no interior match,
+ES-0151009,Ribeira · 0151009,Spain,ES,-9.02636598,42.52932976,,no interior match,
+ES-0262005,"Neves, As · 0262005",Spain,ES,-8.39071654,42.08410298,PT,different label,PT / PRX / Portugal
+ES-0262008,"Neves, As · 0262008",Spain,ES,-8.45197824,42.08568152,PT,different label,PT / PRX / Portugal
+ES-0298001,"Guarda, A · 0298001",Spain,ES,-8.87671589,41.8832997,,no interior match,
+ES-0724042,Campos · 0724042,Spain,ES,2.98607093,39.34715324,,no interior match,
+ES-0724043,Campos · 0724043,Spain,ES,2.98607093,39.34715324,,no interior match,
+ES-0798009,Sant Antoni de Portmany · 0798009,Spain,ES,1.43925246,38.90366408,,no interior match,
+ES-0798036,San José · 0798036,Spain,ES,1.24481943,38.85945491,,no interior match,
+ES-0798037,San José · 0798037,Spain,ES,1.24481943,38.85945491,,no interior match,
+ES-0798038,San José · 0798038,Spain,ES,1.26401275,38.8583,,no interior match,
+ES-0798051,San José · 0798051,Spain,ES,1.25398128,38.85427591,,no interior match,
+ES-0798055,San José · 0798055,Spain,ES,1.34622921,38.85325738,,no interior match,
+ES-0798056,San José · 0798056,Spain,ES,1.342563,38.85382716,,no interior match,
+ES-0798062,Eivissa · 0798062,Spain,ES,1.42706736,38.88465906,,no interior match,
+ES-0798063,Eivissa · 0798063,Spain,ES,1.43077034,38.88403306,,no interior match,
+ES-0799002,Santa Eulalia del Río · 0799002,Spain,ES,1.52148727,38.94143517,,no interior match,
+ES-0799003,Santa Eulalia del Río · 0799003,Spain,ES,1.52262818,38.92704132,,no interior match,
+ES-0825004,Formentera · 0825004,Spain,ES,1.50714905,38.65366682,,no interior match,
+ES-0825005,Formentera · 0825005,Spain,ES,1.50714905,38.65366682,,no interior match,
+ES-0848002,Benidorm · 0848002,Spain,ES,-0.10278286,38.52957408,,no interior match,
+ES-0848010,Benidorm · 0848010,Spain,ES,-0.096733,38.53483876,,no interior match,
+ES-0977015,Cartagena · 0977015,Spain,ES,-0.95876829,37.56050633,,no interior match,
+ES-0977053,Cartagena · 0977053,Spain,ES,-1.07024084,37.58215497,,no interior match,
+ES-0997060,Aguilas · 0997060,Spain,ES,-1.57879183,37.40165544,,no interior match,
+ES-1032003,Mojácar · 1032003,Spain,ES,-1.85130789,37.08926995,,no interior match,
+ES-1046020,Níjar · 1046020,Spain,ES,-2.00439162,36.8428756,,no interior match,
+ES-1046022,Níjar · 1046022,Spain,ES,-2.00125231,36.85747046,,no interior match,
+ES-1047011,Sanlúcar de Barrameda · 1047011,Spain,ES,-6.3405453,36.82036242,,no interior match,
+ES-1053003,Málaga · 1053003,Spain,ES,-4.31548684,36.71601712,,no interior match,
+ES-1053044,Málaga · 1053044,Spain,ES,-4.32563677,36.71765331,,no interior match,
+ES-1053045,Málaga · 1053045,Spain,ES,-4.33091684,36.71542201,,no interior match,
+ES-1053046,Málaga · 1053046,Spain,ES,-4.33292891,36.71652627,,no interior match,
+ES-1053047,Málaga · 1053047,Spain,ES,-4.32247789,36.71430812,,no interior match,
+ES-1053049,Málaga · 1053049,Spain,ES,-4.34082453,36.7140579,,no interior match,
+ES-1056042,Gualchos · 1056042,Spain,ES,-3.37475826,36.71477312,,no interior match,
+ES-1056046,Sorvilán · 1056046,Spain,ES,-3.27089746,36.75055372,,no interior match,
+ES-1059010,Almería · 1059010,Spain,ES,-2.42895527,36.81401453,,no interior match,
+ES-1060018,Níjar · 1060018,Spain,ES,-2.07001377,36.7769528,,no interior match,
+ES-1067005,Málaga · 1067005,Spain,ES,-4.46621333,36.65987504,,no interior match,
+ES-1089001,San Cristóbal de la Laguna · 1089001,Spain,ES,-16.34413403,28.54738927,,no interior match,
+ES-1089010,San Cristóbal de la Laguna · 1089010,Spain,ES,-16.35342028,28.55263982,,no interior match,
+ES-1089011,San Cristóbal de la Laguna · 1089011,Spain,ES,-16.35342704,28.552369,,no interior match,
+ES-1093001,Garachico · 1093001,Spain,ES,-16.78488081,28.37607687,,no interior match,
+ES-1093017,Icod de Los Vinos · 1093017,Spain,ES,-16.71978382,28.38552326,,no interior match,
+ES-1095016,Pájara · 1095016,Spain,ES,-14.14064204,28.18608382,,no interior match,
+ES-1099072,Fasnia · 1099072,Spain,ES,-16.41073059,28.21886787,,no interior match,
+ES-1101065,San Nicolás de Tolentino · 1101065,Spain,ES,-15.80939622,28.00646347,,no interior match,
+ES-1101071,Santa María de Guía · 1101071,Spain,ES,-15.64323171,28.16328638,,no interior match,
+ES-1101080,Agaete · 1101080,Spain,ES,-15.73993757,28.04872954,,no interior match,
+ES-1101081,Agaete · 1101081,Spain,ES,-15.73597684,28.0512873,,no interior match,
+ES-1106002,Adeje · 1106002,Spain,ES,-16.74419315,28.09308175,,no interior match,
+ES-1106026,Adeje · 1106026,Spain,ES,-16.74109391,28.08768829,,no interior match,
+ES-1106028,Adeje · 1106028,Spain,ES,-16.75035543,28.0984451,,no interior match,
+ES-1106045,Guía de Isora · 1106045,Spain,ES,-16.80022256,28.1630734,,no interior match,
+ES-1106046,Guía de Isora · 1106046,Spain,ES,-16.7993921,28.16638725,,no interior match,
+ES-1114014,Mogán · 1114014,Spain,ES,-15.71606447,27.78585052,,no interior match,
+CVC-20,Escalante · 20,Spain,ES,-3.49162285,43.4305694,,no interior match,
+CVC-24,Gorliz · 24,Spain,ES,-2.95003001,43.42750983,,no interior match,
+CVC-50,Barrika · 50,Spain,ES,-2.96301293,43.41085673,,no interior match,
+CVC-70,Mundaka · 70,Spain,ES,-2.70096292,43.4019147,,no interior match,
+CVC-90,Ibarrangelu · 90,Spain,ES,-2.67901223,43.3960023,,no interior match,
+CVC-101,Busturia · 101,Spain,ES,-2.69533427,43.39154473,,no interior match,
+CVC-203,Zierbena · 203,Spain,ES,-3.10743711,43.36128893,,no interior match,
+CVC-248,Irun · 248,Spain,ES,-1.7654942,43.34160048,FR,different label,FR / FXX / France
+CVC-309,Lezo · 309,Spain,ES,-1.90662366,43.32791018,,no interior match,
+QCQ-75,Carrière de la Baie des Oies,Canada,CA,-58.57102,51.179938,,no interior match,
+QCQ-95,Carrière Cascades Silica,Canada,CA,-73.952615,45.333233,,no interior match,
+QCQ-97,Carrière Chromasco,Canada,CA,-73.925189,45.313013,,no interior match,
+QCQ-98,Carrière de la Baie de Brador,Canada,CA,-57.255326,51.50231,,no interior match,
+QCQ-105,Carrière Silice Madeleine - Sandy Hook,Canada,CA,-61.765247,47.269026,,no interior match,
+QCQ-176,Carrière Saint-Vincent-de-Paul,Canada,CA,-73.659722,45.605879,,no interior match,
+QCQ-187,Carrière Gosselin,Canada,CA,-71.083914,46.852847,,no interior match,
+QCQ-196,Carrière Citadelle,Canada,CA,-71.169159,46.867911,,no interior match,
+QCQ-199,Carrière Boischâtel,Canada,CA,-71.137819,46.891576,,no interior match,
+QCQ-204,Carrière Lacouline,Canada,CA,-71.024429,46.968727,,no interior match,
+QCQ-205,Carrière Gravel,Canada,CA,-71.018146,46.971196,,no interior match,
+QCQ-206,Carrière Laplante (Daniel Lachance),Canada,CA,-71.016289,46.976367,,no interior match,
+QCQ-207,Carrière Baker,Canada,CA,-71.013783,46.979651,,no interior match,
+QCQ-226,Carrière d'Argile de Deschaillons,Canada,CA,-72.125612,46.554955,,no interior match,
+QCQ-242,Carrière Ra-1933-E No 20,Canada,CA,-70.880913,48.356632,,no interior match,
+QCQ-447,Carrière du Cap-De-L'Enfer,Canada,CA,-64.950418,48.178415,,no interior match,
+QCQ-612,Carrière de Pointe-Noire,Canada,CA,-66.507396,50.148712,,no interior match,
+QCQ-616,Carrière de Pointe Au Minerai,Canada,CA,-64.95949,50.27099,,no interior match,
+QCQ-617,Carrière de Sheldrake,Canada,CA,-64.889169,50.268953,,no interior match,
+QCQ-748,Carrière de Pointe à  Bourdeau,Canada,CA,-66.735938,48.012961,,no interior match,
+QCQ-793,Carrière de Cacouna,Canada,CA,-69.512857,47.93607,,no interior match,
+QCQ-844,Carrière Becca - La Sleigh,Canada,CA,-63.629336,50.256566,,no interior match,
+QCQ-845,Carrière de la Station De Ski,Canada,CA,-63.820756,50.309758,,no interior match,
+QCQ-846,Carrière Route du Dépotoir,Canada,CA,-63.802318,50.311532,,no interior match,
+QCQ-872,Carrière de Rivière Des Rapides,Canada,CA,-66.45579,50.271593,,no interior match,
+QCQ-885,Carrière Alouette,Canada,CA,-66.441682,50.154793,,no interior match,
+QCQ-887,Carrière de Baie-Johan-Beetz,Canada,CA,-62.803273,50.292963,,no interior match,
+QCQ-915,Carrière de Pointe Noire,Canada,CA,-65.557016,50.276682,,no interior match,
+QCQ-925,Carrière de Godbout,Canada,CA,-67.580579,49.324194,,no interior match,
+QCQ-941,Carrière de Baie Des Anglais,Canada,CA,-68.135697,49.242857,,no interior match,
+QCQ-1064,Carrière Haselton,Canada,CA,-72.191805,45.008262,US,different label,US / USA / United States of America
+QCQ-1067,Carrière Berry Et Redicker,Canada,CA,-72.181019,45.006961,US,different label,US / USA / United States of America
+QCQ-1117,Carrière de Pointe-Au-Pic,Canada,CA,-70.14997,47.62855,,no interior match,
+QCQ-1118,Carrière Cap-À-L'Aigle,Canada,CA,-70.100953,47.666246,,no interior match,
+QCQ-1121,Carrière Cap aux Rets,Canada,CA,-70.475347,47.432841,,no interior match,
+QCQ-1173,Carrière Baie Sainte-Catherine,Canada,CA,-69.78081,48.052137,,no interior match,
+QCQ-1174,Carrière de L'Anse À Jean,Canada,CA,-69.722377,48.124659,,no interior match,
+QCQ-1175,Carrière de Pointe Hubert,Canada,CA,-69.759672,48.07937,,no interior match,
+QCQ-1257,Carrière de L'Église,Canada,CA,-69.232656,48.567241,,no interior match,
+QCQ-1259,Carrière de Forestville,Canada,CA,-69.050461,48.740659,,no interior match,
+QCQ-1263,Carrière du Centre Marin,Canada,CA,-69.41335,48.319717,,no interior match,
+QCQ-1264,Carrière de L'Anse À Boucher,Canada,CA,-69.391024,48.346092,,no interior match,
+QCQ-1265,Carrière Pelchat Ltée,Canada,CA,-69.389006,48.373449,,no interior match,
+QCQ-1301,Carrière Bhérer et Associés,Canada,CA,-70.115541,47.663208,,no interior match,
+QCQ-1302,Carrière Quai de Pointe-Au-Pic,Canada,CA,-70.142681,47.625149,,no interior match,
+QCQ-1350,Carrière d'Argile de Lakeside,Canada,CA,-73.810319,45.449478,,no interior match,
+QCQ-1366,Carrière 1999-02,Canada,CA,-59.26394,50.713173,,no interior match,
+QCQ-1368,Carrière 1999-91,Canada,CA,-58.98002,50.812122,,no interior match,
+QCQ-1421,Saint-Joseph-du-Lac,Canada,CA,-73.969528,45.504519,,no interior match,
+QCQ-1596,Rivière de l'Anse Muddy,Canada,CA,-61.305082,50.196449,,no interior match,
+QCQ-1597,Chemin du Cinquième,Canada,CA,-61.867869,50.221592,,no interior match,
+QCN-6674,CARRIÈRE BECCA ET POINTE-AUX-MORTS-SUD,Canada,CA,-63.629209,50.256558,,no interior match,
+QCM-5031,Mine de la Plage Moisie-Ouest,Canada,CA,-66.184223,50.199668,,no interior match,
+QCM-5032,Mine de la Rivière Moisie,Canada,CA,-66.037446,50.2275,,no interior match,
+FGE-0006201991,LA ROCHE BLANCHE,France,FR,6.0512244,49.4541764,LU,different label,LU / LUX / Luxembourg
+FGE-0006203912,SURSCHISTE,France,FR,6.7874959,49.1584276,DE,different label,DE / DEU / Germany
+FGE-0006203967,CIMALUX (anc. ciments lux),France,FR,5.9912913,49.4510241,LU,different label,LU / LUX / Luxembourg
+FGE-0006700088,GRAVIERES DE LAUTERBOURG Neue Stuecker,France,FR,8.1931174,48.9646995,DE,different label,DE / DEU / Germany
+FGE-0006700256,KIBAG KIES BASEL (carrrière site 1),France,FR,7.5434681,47.5675989,CH,different label,CH / CHE / Switzerland
+SA-259,LIPSONS COVE,Australia,AU,136.2596967,-34.26537343,,no interior match,
+SA-351,BROTHERS ISLAND,Australia,AU,135.3738338,-34.59385843,,no interior match,
+SA-353,BICKERS ISLAND,Australia,AU,135.9546897,-34.74228043,,no interior match,
+SA-509,MORRISON BEACH,Australia,AU,137.6664083,-35.74025743,,no interior match,
+SA-5007,CAMPBELL AND CARVER,Australia,AU,135.8435497,-34.81646443,,no interior match,
+SA-515,WESTERN RIVER,Australia,AU,136.9640285,-35.68274543,,no interior match,
+SA-533,CUTTLEFISH,Australia,AU,138.0168213,-35.73308453,,no interior match,
+SA-510,TIPPINS,Australia,AU,138.0182333,-35.73542453,,no interior match,
+SA-1458,ROPERS,Australia,AU,138.1217043,-35.63915053,,no interior match,
+SA-5453,ECLIPSE,Australia,AU,138.4692542,-35.21915253,,no interior match,
+SA-7299,WALLAROO FLUX,Australia,AU,137.6049355,-33.93646743,,no interior match,
+SA-7190,GREAT BRITAIN,Australia,AU,137.6107615,-33.93246743,,no interior match,
+SA-6580,BLACKFELLOWS CAVES,Australia,AU,140.4650677,-37.94726164,,no interior match,
+SA-7374,CARRICKALINGA,Australia,AU,138.3338083,-35.40478253,,no interior match,
+SA-7278,TICKERA NO.5,Australia,AU,137.8377124,-33.65257643,,no interior match,
+SA-8253,TICKERA NO.1,Australia,AU,137.7376874,-33.74648643,,no interior match,
+SA-8946,PORT BROUGHTON,Australia,AU,137.8294604,-33.65736343,,no interior match,
+SA-10381,DOUGLAS POINT,Australia,AU,140.5712907,-38.01997964,,no interior match,
+SA-523,CHAPMANS,Australia,AU,137.6242224,-35.64726643,,no interior match,
+SA-524,THE BLUFF,Australia,AU,137.6184914,-35.63747643,,no interior match,
+SA-522,FREESTONE HILL,Australia,AU,137.4148594,-35.60360443,,no interior match,
+SA-7437,MARZEC,Australia,AU,138.8807452,-35.50288653,,no interior match,
+SA-5164,POINT TURTON,Australia,AU,137.3489884,-34.93306543,,no interior match,
+SA-6656,PEARCE,Australia,AU,137.7610205,-32.59043143,,no interior match,
+SA-6575,SOUTHEND,Australia,AU,140.1146198,-37.57678464,,no interior match,
+SA-7059,BORLACE,Australia,AU,137.5970565,-33.94060143,,no interior match,
+SA-8077,HUMMOCK HILL,Australia,AU,137.5916275,-33.03739943,,no interior match,
+SA-8526,CARRISONS,Australia,AU,140.6269057,-38.03891564,,no interior match,
+SA-10460,STOKES BAY,Australia,AU,137.1580404,-35.63732643,,no interior match,
+SA-338,BILLY LIGHTS,Australia,AU,135.8906427,-34.74943843,,no interior match,
+SA-332,HARDER,Australia,AU,135.4646338,-34.62610143,,no interior match,
+SA-521,DOVER FARMS,Australia,AU,137.6005214,-35.64286843,,no interior match,
+SA-496,BAIRD BAY,Australia,AU,134.375759,-33.17470433,,no interior match,
+SA-7436,CAMERONS,Australia,AU,138.8970132,-35.50733953,,no interior match,
+SA-3492,TOLDEROL,Australia,AU,139.1359081,-35.37133153,,no interior match,
+SA-4920,BURGESS,Australia,AU,137.5832154,-35.64265443,,no interior match,
+SA-4835,R.T. NITSCHKE,Australia,AU,138.2290683,-34.35743743,,no interior match,
+SA-7368,NORMANVILLE,Australia,AU,138.3162213,-35.43407553,,no interior match,
+SA-8028,WEBBS,Australia,AU,138.2500923,-34.41253953,,no interior match,
+SGU-1880301,Mälby gruvor,Sweden,SE,18.86547976,60.00548351,,no interior match,
+SGU-3820407,Raggarön,Sweden,SE,18.61022498,60.20693911,,no interior match,
+SGU-3820602,Koxut,Sweden,SE,18.42193937,60.24113474,,no interior match,
+SGU-3820701,Westerlunds gruva,Sweden,SE,18.61829547,60.27781426,,no interior match,
+SGU-4800503,Stora Utterviksgruvan,Sweden,SE,16.90322708,58.62153038,,no interior match,
+SGU-4800505,Malmbergsgruvan,Sweden,SE,16.82584646,58.62440395,,no interior match,
+SGU-5630401,Fångö gruva,Sweden,SE,16.94363476,58.1958572,,no interior match,
+SGU-8820301,Solstads koppargruva,Sweden,SE,16.54973793,57.57176303,,no interior match,
+SGU-8830401,Skälö gruvor,Sweden,SE,16.61792212,57.59423993,,no interior match,
+SGU-22800101,Gånsvik,Sweden,SE,18.06285712,62.61177082,,no interior match,
+SGU-22810401,Ås,Sweden,SE,17.4656188,62.44251408,,no interior match,
+SGU-22840701,Ulvöns gruvfält,Sweden,SE,18.64173149,63.01235623,,no interior match,
+SGU-22840702,Trysunda,Sweden,SE,18.80992426,63.13952523,,no interior match,
+SGU-25060203,Nasafjäll,Sweden,SE,15.40356342,66.47492309,NO,different label,NO / NOW / Norway
+SGU-25800301,Hindersön,Sweden,SE,22.58053357,65.58576732,,no interior match,
+BRE-3,Le Roz,France,FR,-4.319572,48.328057,,no interior match,
+BRE-92,LOURTOUE,France,FR,-2.471346,48.640793,,no interior match,
+CAN-2025-010,Pugwash,Canada,CA,-63.654914,45.843819,,no interior match,
+PTQ-431,VALE DA MOZ- A,Portugal,PT,-8.94577718,38.49773454,,no interior match,
+PTQ-432,VALE DA MOZ-B,Portugal,PT,-8.95132382,38.493735,,no interior match,
+PTQ-5364,LANCHEIRA,Portugal,PT,-6.96600491,38.13491827,ES,different label,ES / ESP / Spain
+NSM-D16-002,Moosehead Gold Mine (Shiers Point),Canada,CA,-62.2468264524,44.9453553855,,no interior match,
+NSM-E14-029,Wallace Quarries Ltd. Sandstone Quarry,Canada,CA,-63.4657788399,45.8108819061,,no interior match,
+NSM-F04-004,Isaac's Harbour Au District,Canada,CA,-61.6409259241,45.1702977675,,no interior match,
+NSM-F10-031,Robertson Cove (Barra Head) Limestone Deposit,Canada,CA,-60.7750450384,45.6929172521,,no interior match,
+NSM-K03-051,Finlay Point Coal Deposit,Canada,CA,-61.4650775746,46.1353130217,,no interior match,
+NSM-K03-052,Mabou Mines Coal Deposit,Canada,CA,-61.4685501208,46.1188621211,,no interior match,
+NSM-O16-002,Cranberry Head Au Mine (Cream Pot Mine),Canada,CA,-66.1680457728,43.8987387881,,no interior match,
+NSM-F04-002,Wine Harbour Au District,Canada,CA,-61.847602875,45.0749646961,,no interior match,
+NSM-D10-001,Clam Harbour Gold Mine,Canada,CA,-62.9133837342,44.7356878381,,no interior match,
+NSM-K01-012,"Ingraham Mine Ba, Fe Occurrence",Canada,CA,-60.4501888134,46.1382420465,,no interior match,
+NSM-F15-051,Irish Cove Limestone Deposit,Canada,CA,-60.6772636453,45.8183961382,,no interior match,
+10233686,Rainbow Falls Quarry,United States,US,-132.34764,56.41835,,no interior match,
+10000030,Lime Point Barite,United States,US,-132.63512,55.05528,,no interior match,
+10000061,Corbin Mine,United States,US,-132.6518,55.2289,,no interior match,
+10000080,Grindall Mining and Smelting Co.,United States,US,-132.32541,55.52334,,no interior match,
+10000086,Mount Andrew Mine,United States,US,-132.30458,55.51501,,no interior match,
+10000105,Rich Hill Mine,United States,US,-132.3393,55.51917,,no interior match,
+10000112,Uncle Sam Mine,United States,US,-132.36013,55.53029,,no interior match,
+10000128,It Mining Co.,United States,US,-132.46709,55.57751,,no interior match,
+10000282,Helen S,United States,US,-133.06798,56.56974,,no interior match,
+10000287,Hattie,United States,US,-133.04798,56.53168,,no interior match,
+10000288,Maid of Mexico,United States,US,-133.03687,56.56474,,no interior match,
+10000296,Castle and Company,United States,US,-133.45992,56.13473,,no interior match,
+10000297,Castle Island,United States,US,-133.16466,56.65252,,no interior match,
+10000371,Reynolds-Alaska Development Co.,United States,US,-146.6306,60.88265,,no interior match,
+10000409,Rossness & Larson,United States,US,-150.59253,59.55949,,no interior match,
+10000410,Nuka Bays Mining Company,United States,US,-150.62059,59.55338,,no interior match,
+10000448,Indian Creek,United States,US,-149.49873,60.98481,,no interior match,
+10000415,Charles Frank,United States,US,-150.58947,59.56255,,no interior match,
+10000463,Billings Creek,United States,US,-148.61926,60.81622,,no interior match,
+10000468,Reef,United States,US,-151.82253,59.20946,,no interior match,
+10000487,Claim Point,United States,US,-151.82253,59.20946,,no interior match,
+10000807,Sealy-Davis Mine,United States,US,-146.57034,61.13126,,no interior match,
+10000809,Three-In-One Mine,United States,US,-146.56228,61.13181,,no interior match,
+10000988,Barry Arm,United States,US,-148.1526,61.09956,,no interior match,
+10001274,Gastineau Channel Placer Claims,United States,US,-134.33117,58.26225,,no interior match,
+10001577,Goldstream,United States,US,-131.63066,55.30474,,no interior match,
+10001684,Cape Kubugakli Placer,United States,US,-155.0825,57.87937,,no interior match,
+10001780,Swede Creek,United States,US,-163.69936,64.56738,,no interior match,
+10002091,Lower Snake River,United States,US,-165.44299,64.50567,,no interior match,
+10002095,Inner Submarine Beach Placer,United States,US,-165.44771,64.50511,,no interior match,
+10002101,Nome Offshore Placer deposits,United States,US,-165.50299,64.49928,,no interior match,
+10002225,Pacific Beach Sands Gold-Platinum-Titanium Placer,United States,US,-137.6963,58.67164,,no interior match,
+10002226,"Unnamed (Gulf of Alaska coast:  Includes Topsy Creek, Dagelet River, and Oregon King Consolidated claims)",United States,US,-137.45212,58.5397,,no interior match,
+10002275,Unnamed (Francis Island),United States,US,-136.17902,58.62584,,no interior match,
+10002276,Smith prospect,United States,US,-136.14319,58.59167,,no interior match,
+10002282,Unnamed (Brady Glacier outwash),United States,US,-136.61208,58.34971,,no interior match,
+10002297,Mary Lou,United States,US,-160.51048,55.3073,,no interior match,
+10002317,Cape Alitak Beach,United States,US,-154.30242,56.84937,,no interior match,
+10002348,Hirst-Chichagof Gold Mine,United States,US,-136.10592,57.68471,,no interior match,
+10002371,Cobol Gold Mine,United States,US,-135.87007,57.49332,,no interior match,
+10002408,Carroll Creek Placer,United States,US,-133.75946,57.85642,,no interior match,
+10002409,Boulder Creek Placer,United States,US,-133.74446,57.83447,,no interior match,
+10002467,Logan Beach,United States,US,-139.5942,59.81969,,no interior match,
+10002468,Khantaak Beach,United States,US,-139.76114,59.6108,,no interior match,
+10002649,Wanberg Gold Mine,United States,US,-153.81745,57.45633,,no interior match,
+10002657,Dry Spruce Island,United States,US,-153.02441,57.95247,,no interior match,
+10003428,Capitol Hill,United States,US,-148.1526,61.09956,,no interior match,
+10003489,Tugidak Island,United States,US,-154.7224,56.39936,,no interior match,
+10003491,Sitkanak Island,United States,US,-154.23629,56.61131,,no interior match,
+10003659,Alaska Garnet,United States,US,-132.36268,56.57364,,no interior match,
+10003922,Anda Peninsula,Philippines,PH,120.9193,14.65017,,no interior match,
+10004345,Municipal Pit,Argentina,AR,-57.61724,-30.26546,UY,different label,UY / URY / Uruguay
+10004352,Itati Pit,Argentina,AR,-58.26505,-27.25381,PY,different label,PY / PRY / Paraguay
+10004374,Etchepare and Gualeguay Pits,Argentina,AR,-58.1814,-32.43796,UY,different label,UY / URY / Uruguay
+10004379,Colon Pit,Argentina,AR,-58.16168,-32.15046,UY,different label,UY / URY / Uruguay
+10004386,Moras Pit,Argentina,AR,-58.10389,-32.81823,UY,different label,UY / URY / Uruguay
+10004392,Puerto Nuevo Pit,Argentina,AR,-58.17251,-31.88296,UY,different label,UY / URY / Uruguay
+10004395,Entrerriana Pit,Argentina,AR,-58.11612,-32.19712,UY,different label,UY / URY / Uruguay
+10004399,"Peter, Puerto Campichuelo, and Fluvial Colon Pits",Argentina,AR,-58.13473,-32.68129,UY,different label,UY / URY / Uruguay
+10004400,Moras Pit,Argentina,AR,-58.12917,-32.77268,UY,different label,UY / URY / Uruguay
+10005012,Sand Pits Se of Posadas,Argentina,AR,-55.8511,-27.39547,PY,different label,PY / PRY / Paraguay
+10005014,Sand Pits W of San Ignacio,Argentina,AR,-55.57582,-27.25769,PY,different label,PY / PRY / Paraguay
+10005015,Sand Pits Nw of San Ignacio,Argentina,AR,-55.60998,-27.1888,PY,different label,PY / PRY / Paraguay
+10005017,Sand Pits Nw of Puerto Oro Verde,Argentina,AR,-55.13332,-26.85408,PY,different label,PY / PRY / Paraguay
+10005020,Sand Pits Nw of Puerto Paranay,Argentina,AR,-54.87108,-26.65047,PY,different label,PY / PRY / Paraguay
+10005026,Eldorado Sand Pit,Argentina,AR,-54.56581,-25.56409,BR,different label,BR / BRA / Brazil
+10005029,Sand Pits Sw of Puerto Iguazu,Argentina,AR,-54.56581,-25.56409,BR,different label,BR / BRA / Brazil
+10006572,Rio Abuna Placer,Bolivia,BO,-66.49949,-9.83127,BR,different label,BR / BRA / Brazil
+10008210,Indian Head Area,Canada,CA,-58.49896,48.49987,,no interior match,
+10008256,Storgangen Mine,Norway,NO,6.5027,57.99885,,no interior match,
+10011786,Darreh Hos Prospect,Somalia,SO,44.91775,9.984,,unlisted unit,-99 / SOL / Somaliland
+10011801,Mait Island Guano Mine,Somalia,SO,47.21772,11.20055,,no interior match,
+10011825,Mur Bakayale Mine,Somalia,SO,44.86776,10.01733,,unlisted unit,-99 / SOL / Somaliland
+10011875,Dalan Prospect,Somalia,SO,48.81769,11.08388,,unlisted unit,-99 / SOL / Somaliland
+10021449,Timna Mine,Israel,IL,34.96728,31.35758,PS,different label,PS / WEB / West Bank
+10021450,Makhtesh Mine,Israel,IL,34.96728,31.35758,PS,different label,PS / WEB / West Bank
+10021451,Nahal Zin Mine,Israel,IL,34.96728,31.35758,PS,different label,PS / WEB / West Bank
+10021452,Oron Mine,Israel,IL,34.96728,31.35758,PS,different label,PS / WEB / West Bank
+10021462,Hijo Mine,Philippines,PH,122.98616,11.07436,,no interior match,
+10021463,Placer Mine,Philippines,PH,122.98616,11.07436,,no interior match,
+10021464,Siana Mine,Philippines,PH,122.98616,11.07436,,no interior match,
+10021465,Bully Bueno Mine,Philippines,PH,122.98616,11.07436,,no interior match,
+10021466,Amacan Mine,Philippines,PH,122.98616,11.07436,,no interior match,
+10021467,Dizon Mine,Philippines,PH,122.98616,11.07436,,no interior match,
+10021468,Lepanto Mine,Philippines,PH,122.98616,11.07436,,no interior match,
+10021469,Tapian Mine,Philippines,PH,122.98616,11.07436,,no interior match,
+10021470,Rio Tuba Mine,Philippines,PH,122.98616,11.07436,,no interior match,
+10021532,Dead Sea Works Mine,Israel,IL,34.96728,31.35758,PS,different label,PS / WEB / West Bank
+10021611,Bu-Duck Project Mine,"Korea, South",KR,126.499,37.3318,,no interior match,
+10021640,King Island Mines,Australia,AU,144.08187,-40.06277,,no interior match,
+10021852,Spottiswood and Company Quarry,United States,US,-74.01624,40.06668,,no interior match,
+10021869,Mitchell's Quarry,United States,US,-73.99956,40.00002,,no interior match,
+10021882,Woodcliff Lake Sandstone,United States,US,-74.03429,40.01779,,no interior match,
+10022154,Boten,Laos,LA,101.66643,21.18285,CN,different label,CN / CHN / China
+10022320,Kerr Point,New Zealand,NZ,173.0105,-34.39655,,no interior match,
+10022321,Parengarenga,New Zealand,NZ,172.95689,-34.52488,,no interior match,
+10022330,Glorit,New Zealand,NZ,174.4299,-36.48488,,no interior match,
+10022338,Thames,New Zealand,NZ,175.54127,-37.12517,,no interior match,
+10022368,Plimmerton,New Zealand,NZ,174.52339,-41.08488,,no interior match,
+10022371,Tarakohe,New Zealand,NZ,172.89869,-40.82458,,no interior match,
+10022381,Cape Foulwind,New Zealand,NZ,171.46839,-41.75733,,no interior match,
+10022428,Greenhills,New Zealand,NZ,168.26437,-46.54901,,no interior match,
+10022647,Unknown,United States,US,-131.50176,55.28307,,no interior match,
+10023649,Pass Island,Canada,CA,-56.18224,47.48318,,no interior match,
+10023368,Naco,Mexico,MX,-109.93398,31.33348,US,different label,US / USA / United States of America
+10023382,Main Pass Sulfur Mine,United States,US,-88.77227,29.27526,,no interior match,
+10023523,Shawei,China,CN,112.99948,21.51619,,no interior match,
+10023577,San Clemente,Mexico,MX,-111.91736,28.66689,,no interior match,
+10023599,Yavaros,Mexico,MX,-109.51728,26.7003,,no interior match,
+10024253,"Santa Rosa 13, Cantera",Peru,PE,-76.27055,-13.78669,,no interior match,
+10024413,Haikou,China,CN,110.41621,20.08297,,no interior match,
+10024520,Pomala Deposit,Indonesia,ID,120.99933,-3.99801,,no interior match,
+10024968,Minninup Hind-Dune,Australia,AU,115.56601,-33.3793,,no interior match,
+10029596,Red Rock,United States,US,-122.43077,37.92879,,no interior match,
+10037858,Unnamed-Beach Between Richmond River and 2 Miles S. of Evans Head,Australia,AU,153.42913,-29.15977,,no interior match,
+10037875,Ozette Beach Placer,United States,US,-124.69298,48.20895,,no interior match,
+10037877,Sunset Creek Placer,United States,US,-124.6727,47.98867,,no interior match,
+10038027,Union Gold Bluff Mining Co.,United States,US,-124.07059,41.38927,,no interior match,
+10038103,Kodiak Is. West Coast Beaches,United States,US,-154.56911,57.1327,,no interior match,
+10038193,Qeqertarssuatsiaq Area,Denmark,DK,-49.99808,63.00002,GL,different label,GL / GRL / Greenland
+10038197,Queen of Beauty Mine,New Zealand,NZ,175.53154,-37.12989,,no interior match,
+10038207,Round Hill-Orepuki,New Zealand,NZ,167.72493,-46.50594,,no interior match,
+10038235,Faeo Grube,Norway,NO,5.10115,59.39055,,no interior match,
+10038320,Babadori Stream,Sierra Leone,SL,-13.27471,8.46129,,no interior match,
+10038656,Teshio - Gawa,Japan,JP,141.74847,44.88164,,no interior match,
+10038699,St John,Egypt,EG,36.14409,23.62206,,no interior match,
+10038734,Tow Hill,Canada,CA,-131.83839,54.07361,,no interior match,
+10039022,Cordzal River,United States,US,-66.7328,18.45065,PR,different label,PR / PRI / Puerto Rico
+10039032,Lavaderos Beach,Chile,CL,-74.28285,-47.98119,,no interior match,
+10039038,Parama,Argentina,AR,-68.21589,-53.14809,,no interior match,
+10039066,Guadaiza River,Spain,ES,-5.24823,36.28269,,no interior match,
+10039241,Stare Cikatove,Serbia,RS,21.00186,42.49873,XK,different label,XK / KOS / Kosovo
+10039283,Guanajibo,United States,US,-67.18281,17.95068,,no interior match,
+10039287,Kenyon Creek,Canada,CA,-141.0025,62.49973,US,different label,US / USA / United States of America
+10039365,Mindanao Chromite,Philippines,PH,124.23257,8.25079,,no interior match,
+10040042,Fuji,Japan,JP,134.93216,34.63202,,no interior match,
+10040043,Daito Mine,Japan,JP,134.93216,34.63202,,no interior match,
+10047741,Boundary Red Mountain Mine,United States,US,-121.63152,48.99509,CA,different label,CA / CAN / Canada
+10048035,Johnson Point Placer,United States,US,-124.67603,47.967,,no interior match,
+10048086,C.W.T. Mine,United States,US,-111.0942,31.0942,MX,different label,MX / MEX / Mexico
+10048952,San Marcos Island,Mexico,MX,-112.10068,27.21694,,no interior match,
+10049333,San Hilario,Mexico,MX,-110.6673,24.48371,,no interior match,
+10052778,Bolon Island,United States,US,-124.1012,43.71452,,no interior match,
+10053777,Gravel Pit,United States,US,-124.04871,44.62563,,no interior match,
+10054767,Gravel Pit,United States,US,-124.27591,43.39702,,no interior match,
+10056017,O.K.,United States,US,-119.48284,48.9929,CA,different label,CA / CAN / Canada
+10056647,Unidentified Sand and Gravel Quarry,United States,US,-65.49944,18.12566,PR,different label,PR / PRI / Puerto Rico
+10056648,Metropolis Quarry Inc.'s Aggregate Quarry,United States,US,-65.70778,18.36454,PR,different label,PR / PRI / Puerto Rico
+10056649,Unidentified Sand and Gravel Quarry,United States,US,-66.30502,17.97289,PR,different label,PR / PRI / Puerto Rico
+10056650,Las Americas Development's Sand and Gravel Quarry,United States,US,-66.30224,17.97289,PR,different label,PR / PRI / Puerto Rico
+10056651,San Juan Cement Co.'s Sand and Gravel Workings,United States,US,-66.29529,18.39232,PR,different label,PR / PRI / Puerto Rico
+10056652,Unidentified Limestone Workings,United States,US,-66.25224,18.42704,PR,different label,PR / PRI / Puerto Rico
+10056653,Unidentified Sand and Gravel Operation,United States,US,-66.25918,18.42843,PR,different label,PR / PRI / Puerto Rico
+10056654,Unidentified Limestone Quarry,United States,US,-66.33974,18.43259,PR,different label,PR / PRI / Puerto Rico
+10056655,Unidentified Sand and Gravel Mine,United States,US,-66.25224,18.37704,PR,different label,PR / PRI / Puerto Rico
+10056656,Unidentified Sand and Gravel Location,United States,US,-66.25029,18.37621,PR,different label,PR / PRI / Puerto Rico
+10056657,Unidentified Sand Quarry,United States,US,-66.21335,18.29649,PR,different label,PR / PRI / Puerto Rico
+10056658,Unidentified Aggregate Quarry,United States,US,-66.13835,18.35343,PR,different label,PR / PRI / Puerto Rico
+10056659,Unidentified Aggregate Quarries,United States,US,-66.13585,18.33565,PR,different label,PR / PRI / Puerto Rico
+10056660,Unidentified Sand and Gravel Quarry,United States,US,-66.14113,18.30622,PR,different label,PR / PRI / Puerto Rico
+10056661,Unidentified Aggregate Quarry,United States,US,-66.13724,18.33871,PR,different label,PR / PRI / Puerto Rico
+10056662,Unidentified Volcanic Rock Quarry,United States,US,-66.22307,18.36454,PR,different label,PR / PRI / Puerto Rico
+10056663,Unidentified Sand and Gravel Quarry,United States,US,-66.24529,18.37843,PR,different label,PR / PRI / Puerto Rico
+10056664,Unidentified Limestone Quarry,United States,US,-66.24252,18.41871,PR,different label,PR / PRI / Puerto Rico
+10056665,Unidentified Sand and Gravel Quarry,United States,US,-66.15918,18.45065,PR,different label,PR / PRI / Puerto Rico
+10056666,"Levitt Homes, Inc.'s Limestone Quarries",United States,US,-66.19668,18.41732,PR,different label,PR / PRI / Puerto Rico
+10056667,Unidentified Aggregate Quarry,United States,US,-66.05502,18.24788,PR,different label,PR / PRI / Puerto Rico
+10056668,Productos Agregados De Gurabo's Sand and Gravel Operation,United States,US,-66.01056,18.22566,PR,different label,PR / PRI / Puerto Rico
+10056669,Unidentified Sand and Gravel Operation,United States,US,-66.01612,18.25622,PR,different label,PR / PRI / Puerto Rico
+10056670,Cantera Carraizo's Aggregate Workings,United States,US,-66.01834,18.33593,PR,different label,PR / PRI / Puerto Rico
+10056671,Unidentified Quartz Diorite Quarry,United States,US,-66.11613,18.33676,PR,different label,PR / PRI / Puerto Rico
+10056672,Unidentified Sand and Gravel Quarry,United States,US,-66.06613,18.30622,PR,different label,PR / PRI / Puerto Rico
+10056673,Mora Development Corp.'s Limestone Operation,United States,US,-66.05362,18.37009,PR,different label,PR / PRI / Puerto Rico
+10056674,Unidentified Sand and Gravel Quarry,United States,US,-66.89531,18.38398,PR,different label,PR / PRI / Puerto Rico
+10056675,Cantera Hipodromo's Volcanic Sand Working,United States,US,-66.91059,18.37982,PR,different label,PR / PRI / Puerto Rico
+10056676,Unidentified Sand and Gravel Quarry,United States,US,-65.88973,18.17983,PR,different label,PR / PRI / Puerto Rico
+10056677,"Rafeal Colon Homs, Inc.'s Aggregate Workings",United States,US,-65.94528,18.19649,PR,different label,PR / PRI / Puerto Rico
+10056678,Unidentified Sand and Gravel Quarry,United States,US,-65.96612,18.17566,PR,different label,PR / PRI / Puerto Rico
+10056679,Unidentified Sand and Gravel Workings,United States,US,-65.93695,18.20899,PR,different label,PR / PRI / Puerto Rico
+10056680,Unidentified Sand and Gravel Quarry,United States,US,-65.96612,18.16316,PR,different label,PR / PRI / Puerto Rico
+10056681,Las Piedras Construction's Aggregate Workings,United States,US,-65.90778,18.23399,PR,different label,PR / PRI / Puerto Rico
+10056682,San Lorenzo Sand and Gravel's Quarry,United States,US,-65.97028,18.17288,PR,different label,PR / PRI / Puerto Rico
+10056683,Unidentified Aggregate Quarry,United States,US,-65.95084,18.35815,PR,different label,PR / PRI / Puerto Rico
+10056684,Unidentified Sand Quarry,United States,US,-65.91334,18.05484,PR,different label,PR / PRI / Puerto Rico
+10056685,Unidentified Stone Quarry,United States,US,-65.94112,18.009,PR,different label,PR / PRI / Puerto Rico
+10056686,Salva Concrete's Sand and Gravel Quarry,United States,US,-66.6828,18.30899,PR,different label,PR / PRI / Puerto Rico
+10056687,Unidentified Limestone Quarry,United States,US,-66.65225,18.01178,PR,different label,PR / PRI / Puerto Rico
+10056688,Unidentified Limestone Quarry,United States,US,-66.62864,18.45343,PR,different label,PR / PRI / Puerto Rico
+10056689,Unidentified Limestone Quarry,United States,US,-66.74669,18.44648,PR,different label,PR / PRI / Puerto Rico
+10056690,Unidentified Sand Quarry,United States,US,-66.5328,18.46732,PR,different label,PR / PRI / Puerto Rico
+10056691,Unidentified Limestone Quarry,United States,US,-66.59364,18.02095,PR,different label,PR / PRI / Puerto Rico
+10056692,Unidentified Sand and Gravel Workings,United States,US,-66.38557,17.99789,PR,different label,PR / PRI / Puerto Rico
+10056693,Unidentified Aggregate Workings,United States,US,-66.4578,18.07567,PR,different label,PR / PRI / Puerto Rico
+10056694,Unidentified Sand and Gravel Quarry,United States,US,-66.47447,18.04234,PR,different label,PR / PRI / Puerto Rico
+10056695,Unidentified Sand Quarry,United States,US,-66.4189,18.46315,PR,different label,PR / PRI / Puerto Rico
+10056696,"Productora De Agregados, Inc.'s Limestone Quarry",United States,US,-66.41946,18.43593,PR,different label,PR / PRI / Puerto Rico
+10056697,Unidentified Silica Quarry,United States,US,-66.41752,18.45065,PR,different label,PR / PRI / Puerto Rico
+10056698,Unidentified Silica Quarry,United States,US,-66.41335,18.47426,PR,different label,PR / PRI / Puerto Rico
+10056699,Unidentified Limestone Workings,United States,US,-66.49114,18.45898,PR,different label,PR / PRI / Puerto Rico
+10056700,Unidentified Limestone Quarry,United States,US,-66.4464,18.43926,PR,different label,PR / PRI / Puerto Rico
+10056701,Unidentified Sand and Gravel Quarry,United States,US,-66.4689,18.45343,PR,different label,PR / PRI / Puerto Rico
+10056702,Unidentified Sand and Gravel Quarry,United States,US,-66.46057,18.33399,PR,different label,PR / PRI / Puerto Rico
+10056703,Unidentified Limestone Quarry,United States,US,-66.47308,18.36732,PR,different label,PR / PRI / Puerto Rico
+10056704,Unidentified Sand and Gravel Quarry,United States,US,-65.83834,18.07984,PR,different label,PR / PRI / Puerto Rico
+10056705,Unidentified Granodiorite Quarry,United States,US,-65.86889,18.16177,PR,different label,PR / PRI / Puerto Rico
+10056706,Unidentified Aggregate Quarry,United States,US,-65.83973,18.21455,PR,different label,PR / PRI / Puerto Rico
+10056707,Cantera Las Lomas's Aggregate Workings,United States,US,-67.12226,18.19844,PR,different label,PR / PRI / Puerto Rico
+10056708,Unidentified Sand and Gravel Quarry,United States,US,-67.09948,18.134,PR,different label,PR / PRI / Puerto Rico
+10056709,Unidentified Limestone Quarry,United States,US,-67.10781,18.08428,PR,different label,PR / PRI / Puerto Rico
+10056710,Unidentified Sand and Gravel Quarry,United States,US,-67.01365,18.07873,PR,different label,PR / PRI / Puerto Rico
+10056711,Sabana Grande Aggregates' Sand and Gravel Quarry,United States,US,-67.00226,18.07428,PR,different label,PR / PRI / Puerto Rico
+10056712,Gravero Mayaguezano Sand and Gravel Quarry,United States,US,-67.03559,18.28955,PR,different label,PR / PRI / Puerto Rico
+10056713,Unidentified Sand and Gravel Quarry,United States,US,-67.11337,18.28399,PR,different label,PR / PRI / Puerto Rico
+10056714,Gravero Mayaguezano Sand and Gravel Quarry,United States,US,-67.03698,18.29233,PR,different label,PR / PRI / Puerto Rico
+10056715,Unidentified Sand and Gravel Quarry,United States,US,-67.0967,18.28399,PR,different label,PR / PRI / Puerto Rico
+10056716,Unidentified Limestone Quarry,United States,US,-67.04809,18.45343,PR,different label,PR / PRI / Puerto Rico
+10056717,Unidentified Sand Quarry,United States,US,-67.07865,18.50898,PR,different label,PR / PRI / Puerto Rico
+10056718,Unidentified Sand Quarry,United States,US,-67.04254,18.51454,PR,different label,PR / PRI / Puerto Rico
+10056719,Cantera Montegrande's Quarry,United States,US,-67.12865,18.08123,PR,different label,PR / PRI / Puerto Rico
+10056720,Unidentified Aggregate Workings,United States,US,-67.13865,18.12484,PR,different label,PR / PRI / Puerto Rico
+10056721,Cantera Medina Inc.'s Limestone Quarry,United States,US,-67.1292,18.45482,PR,different label,PR / PRI / Puerto Rico
+10056722,Unidentified Limestone Working,United States,US,-67.14531,18.43954,PR,different label,PR / PRI / Puerto Rico
+10056723,Unidentified Aggregate Quarry,United States,US,-67.13559,17.98123,PR,different label,PR / PRI / Puerto Rico
+10056724,Unidentified Stone Working,United States,US,-67.19115,18.30899,PR,different label,PR / PRI / Puerto Rico
+10056725,Unidentified Sand and Gravel Quarry,United States,US,-66.98004,18.46676,PR,different label,PR / PRI / Puerto Rico
+10056726,Unidentified Aggregate Quarry,United States,US,-66.88559,18.45759,PR,different label,PR / PRI / Puerto Rico
+10056727,Unidentified Sand and Gravel Quarry,United States,US,-66.88559,17.97289,PR,different label,PR / PRI / Puerto Rico
+10056728,Unidentified Sand and Gravel Quarry,United States,US,-66.97587,18.06734,PR,different label,PR / PRI / Puerto Rico
+10056729,Unidentified Aggregate Quarry,United States,US,-66.94115,18.0965,PR,different label,PR / PRI / Puerto Rico
+10056730,Unidentified Limestone Quarry,United States,US,-66.76753,18.44787,PR,different label,PR / PRI / Puerto Rico
+10056731,Unidentified Limestone Quarry,United States,US,-66.76558,18.44648,PR,different label,PR / PRI / Puerto Rico
+10056732,Unidentified Limestone Quarry,United States,US,-66.76058,18.42982,PR,different label,PR / PRI / Puerto Rico
+10056733,Unidentified Sand and Gravel Quarry,United States,US,-66.87308,18.49232,,no interior match,
+10056743,Unidentified Sand and Gravel Quarry,United States,US,-66.56058,18.45898,PR,different label,PR / PRI / Puerto Rico
+10056744,Unidentified Silica Quarry,United States,US,-66.44668,18.45065,PR,different label,PR / PRI / Puerto Rico
+10056745,Unidentified Stone Quarry,United States,US,-66.67447,18.26316,PR,different label,PR / PRI / Puerto Rico
+10056746,Unidentified Sand and Gravel Quarry,United States,US,-66.43002,18.40065,PR,different label,PR / PRI / Puerto Rico
+10056747,Unidentified Sand and Gravel Quarry,United States,US,-66.46057,18.34093,PR,different label,PR / PRI / Puerto Rico
+10056748,Empresas Terrassa's Sand and Gravel Quarry,United States,US,-66.32446,18.45065,PR,different label,PR / PRI / Puerto Rico
+10056749,Marmoles Paonazzo's Quarry,United States,US,-66.0814,18.24233,PR,different label,PR / PRI / Puerto Rico
+10056750,Cantera Perez Inc.'s Stone Quarry,United States,US,-65.84112,18.16316,PR,different label,PR / PRI / Puerto Rico
+10056751,Unidentified Sand and Gravel Quarry,United States,US,-65.91334,18.17566,PR,different label,PR / PRI / Puerto Rico
+10056752,Unidentified Sand and Gravel Quarry,United States,US,-65.81889,18.10344,PR,different label,PR / PRI / Puerto Rico
+10056753,Unidentified Limestone Quarry,United States,US,-66.76614,18.43537,PR,different label,PR / PRI / Puerto Rico
+10056754,Rio Construction's Sand and Gravel Quarry,United States,US,-66.1189,18.33398,PR,different label,PR / PRI / Puerto Rico
+10056755,Productos Agregados De Gurabo's Sand and Gravel Quarry,United States,US,-66.2689,18.42287,PR,different label,PR / PRI / Puerto Rico
+10056756,Unidentified Sand and Gravel Mine,United States,US,-66.26613,18.42287,PR,different label,PR / PRI / Puerto Rico
+10056757,Unidentified Sand and Gravel Quarry,United States,US,-65.89667,18.08261,PR,different label,PR / PRI / Puerto Rico
+10056758,Unidentified Sand and Gravel Workings,United States,US,-66.20502,18.25483,PR,different label,PR / PRI / Puerto Rico
+10056759,Unidentified Sand and Gravel Workings,United States,US,-67.08698,18.14234,PR,different label,PR / PRI / Puerto Rico
+10056760,Unidentified Limestone Quarry,United States,US,-67.01615,18.46315,PR,different label,PR / PRI / Puerto Rico
+10056773,Unidentified Sand and Gravel Pit,United States,US,-66.56114,17.97178,,no interior match,
+10056774,Unidentified Limestone Quarry,United States,US,-66.91698,18.45037,PR,different label,PR / PRI / Puerto Rico
+10056775,Unidentified Gravel Pit,United States,US,-66.41418,17.97928,PR,different label,PR / PRI / Puerto Rico
+10056776,Unidentified Gravel Pit,United States,US,-66.41363,17.969,PR,different label,PR / PRI / Puerto Rico
+10056777,Unidentified Gravel Pit,United States,US,-66.4089,17.99317,PR,different label,PR / PRI / Puerto Rico
+10056778,Unidentified Gravel Pit,United States,US,-66.40224,17.99984,PR,different label,PR / PRI / Puerto Rico
+10056779,Unidentified Limestone Quarry,United States,US,-66.24029,17.98456,PR,different label,PR / PRI / Puerto Rico
+10056780,Unidentified Limestone Quarry,United States,US,-66.23502,17.98178,PR,different label,PR / PRI / Puerto Rico
+10056781,Unidentified Limestone Quarry,United States,US,-66.23474,17.98039,PR,different label,PR / PRI / Puerto Rico
+10056782,Unidentified Aggregate Quarry,United States,US,-66.23085,17.96789,PR,different label,PR / PRI / Puerto Rico
+10056783,Unidentified Andesite Quarry,United States,US,-66.19029,17.9865,PR,different label,PR / PRI / Puerto Rico
+10056784,Unidentified Aggregate Quarry,United States,US,-66.48003,18.21483,PR,different label,PR / PRI / Puerto Rico
+10056785,Unidentified Tuff Quarry,United States,US,-66.48225,18.21344,PR,different label,PR / PRI / Puerto Rico
+10056786,Unidentified Diorite Quarry,United States,US,-66.48975,18.19205,PR,different label,PR / PRI / Puerto Rico
+10056787,Unidentified Tuff Quarry,United States,US,-66.40668,18.19594,PR,different label,PR / PRI / Puerto Rico
+10056788,Unidentified Limestone Quarry,United States,US,-67.01754,18.46898,PR,different label,PR / PRI / Puerto Rico
+10056789,Unidentified Limestone Quarry,United States,US,-67.01754,18.47037,PR,different label,PR / PRI / Puerto Rico
+10056790,Unidentified Quarry,United States,US,-67.10504,18.38315,PR,different label,PR / PRI / Puerto Rico
+10056791,Unidentified Limestone Quarry,United States,US,-66.87004,18.00761,PR,different label,PR / PRI / Puerto Rico
+10056792,Unidentified Stone Quarry,United States,US,-66.85948,18.10428,PR,different label,PR / PRI / Puerto Rico
+10056794,Unidentified Stone Quarry,United States,US,-66.71086,18.17372,PR,different label,PR / PRI / Puerto Rico
+10056795,Unidentified Diorite Quarry,United States,US,-66.64225,18.21927,PR,different label,PR / PRI / Puerto Rico
+10056796,Unidentified Limestone Quarry,United States,US,-67.10615,18.08484,PR,different label,PR / PRI / Puerto Rico
+10056797,Sierra Bermeja,United States,US,-67.10781,17.99511,PR,different label,PR / PRI / Puerto Rico
+10056798,Ponce Quarry,United States,US,-66.63808,18.02623,PR,different label,PR / PRI / Puerto Rico
+10056799,Arenal,United States,US,-66.75114,18.46509,PR,different label,PR / PRI / Puerto Rico
+10056800,Unidentified Aggregate Quarry,United States,US,-66.26279,18.2026,PR,different label,PR / PRI / Puerto Rico
+10056801,Unidentified Limestone Quarry,United States,US,-66.32279,18.23122,PR,different label,PR / PRI / Puerto Rico
+10056802,Unidentified Limestone Quarry,United States,US,-66.32168,18.23372,PR,different label,PR / PRI / Puerto Rico
+10056803,Unidentified Aggregate Quarry,United States,US,-66.28418,18.12872,PR,different label,PR / PRI / Puerto Rico
+10056804,Unidentified Chalk Quarry,United States,US,-67.1342,18.48204,PR,different label,PR / PRI / Puerto Rico
+10056805,Unidentified Chalk Quarry,United States,US,-67.12781,18.47065,PR,different label,PR / PRI / Puerto Rico
+10056806,Foso De Prestamo ?,United States,US,-67.13865,18.46232,PR,different label,PR / PRI / Puerto Rico
+10056807,Unidentified Chalk Quarry,United States,US,-67.15504,18.46398,PR,different label,PR / PRI / Puerto Rico
+10056808,Unidentified Chalk Quarry,United States,US,-67.12642,18.45621,PR,different label,PR / PRI / Puerto Rico
+10056809,Canteras Aguadilla - 1,United States,US,-67.14531,18.44482,PR,different label,PR / PRI / Puerto Rico
+10056810,Canteras Aguadilla - 2,United States,US,-67.14615,18.44371,PR,different label,PR / PRI / Puerto Rico
+10056811,Unidentified Quarry,United States,US,-67.15226,18.41009,PR,different label,PR / PRI / Puerto Rico
+10056812,Unidentified Quarry,United States,US,-67.14642,18.40648,PR,different label,PR / PRI / Puerto Rico
+10056813,Unidentified Quarry,United States,US,-67.14726,18.40509,PR,different label,PR / PRI / Puerto Rico
+10056814,Unidentified Quarry,United States,US,-67.15726,18.39954,PR,different label,PR / PRI / Puerto Rico
+10056815,Unidentified Quarry,United States,US,-67.16254,18.39843,PR,different label,PR / PRI / Puerto Rico
+10056816,Unidentified Quarry,United States,US,-67.16642,18.39343,PR,different label,PR / PRI / Puerto Rico
+10056817,Unidentified Quarry,United States,US,-67.16837,18.39259,PR,different label,PR / PRI / Puerto Rico
+10056818,Unidentified  Quarry,United States,US,-67.20976,18.38593,PR,different label,PR / PRI / Puerto Rico
+10056819,Unidentified Sand and Gravel Quarry,United States,US,-67.14087,18.44565,PR,different label,PR / PRI / Puerto Rico
+10056820,Unidentified Quarry,United States,US,-67.1492,18.41398,PR,different label,PR / PRI / Puerto Rico
+10056821,Unidentified Quarry,United States,US,-67.11309,18.42954,PR,different label,PR / PRI / Puerto Rico
+10056822,Unidentified Quarry,United States,US,-67.18865,18.37649,PR,different label,PR / PRI / Puerto Rico
+10056823,Unidentified Quarry,United States,US,-67.13865,18.40926,PR,different label,PR / PRI / Puerto Rico
+10056824,Unidentified Quarry,United States,US,-67.16865,18.38371,PR,different label,PR / PRI / Puerto Rico
+10056825,Unidentified Quarry,United States,US,-67.16642,18.39343,PR,different label,PR / PRI / Puerto Rico
+10056826,Unidentified Quarry,United States,US,-67.22142,18.37844,PR,different label,PR / PRI / Puerto Rico
+10056827,Rio Grande De Loiza Sand Workings,United States,US,-66.01334,18.22566,PR,different label,PR / PRI / Puerto Rico
+10056828,Rio Turabo Sand Quarry,United States,US,-66.04946,18.18816,PR,different label,PR / PRI / Puerto Rico
+10056829,Unidentified Limestone Quarry,United States,US,-66.04946,18.20344,PR,different label,PR / PRI / Puerto Rico
+10056831,Unidentified Limestone Quarry,United States,US,-66.08002,18.22566,PR,different label,PR / PRI / Puerto Rico
+10056832,Unidentified Limestone Quarry,United States,US,-66.6028,18.48676,PR,different label,PR / PRI / Puerto Rico
+10056833,Unidentified Limestone Quarry,United States,US,-66.61419,18.48454,PR,different label,PR / PRI / Puerto Rico
+10056834,Unidentified Limestone Quarry,United States,US,-66.56336,18.44176,PR,different label,PR / PRI / Puerto Rico
+10056835,Unidentified Limestone Quarry,United States,US,-66.51975,18.46343,PR,different label,PR / PRI / Puerto Rico
+10056836,Unidentified Limestone Quarry,United States,US,-66.50169,18.45648,PR,different label,PR / PRI / Puerto Rico
+10056837,Unidentified Limestone Quarry,United States,US,-66.60614,18.46176,PR,different label,PR / PRI / Puerto Rico
+10056838,Unidentified Limestone Quarry,United States,US,-66.54725,18.45509,PR,different label,PR / PRI / Puerto Rico
+10056839,Unidentified Sand Quarry,United States,US,-66.5828,18.43426,PR,different label,PR / PRI / Puerto Rico
+10056840,Unidentified Sand Quarry,United States,US,-66.55141,18.48482,PR,different label,PR / PRI / Puerto Rico
+10056841,Unidentified Sand Quarry,United States,US,-66.5453,18.48759,,no interior match,
+10056842,Unidentified Sand Quarry,United States,US,-66.50364,18.47759,PR,different label,PR / PRI / Puerto Rico
+10056843,Unidentified Sand and Gravel Quarry,United States,US,-66.69669,18.48454,PR,different label,PR / PRI / Puerto Rico
+10056844,Unidentified Sand and Gravel Quarry,United States,US,-66.69336,18.48343,PR,different label,PR / PRI / Puerto Rico
+10056845,Unidentified Sand and Gravel Quarry,United States,US,-66.67197,18.48509,PR,different label,PR / PRI / Puerto Rico
+10056846,Unidentified Sand and Gravel Quarry,United States,US,-66.73641,18.47426,PR,different label,PR / PRI / Puerto Rico
+10056847,Unidentified Limestone Quarry,United States,US,-66.7378,18.45871,PR,different label,PR / PRI / Puerto Rico
+10056848,Unidentified Limestone Quarry,United States,US,-66.73864,18.45926,PR,different label,PR / PRI / Puerto Rico
+10056849,Unidentified Limestone Quarry,United States,US,-66.72503,18.47176,PR,different label,PR / PRI / Puerto Rico
+10056850,Unidentified Limestone Quarry,United States,US,-66.74086,18.47509,PR,different label,PR / PRI / Puerto Rico
+10056851,Unidentified Limestone Quarry,United States,US,-66.73753,18.45259,PR,different label,PR / PRI / Puerto Rico
+10056852,Unidentified Limestone Quarry,United States,US,-66.72891,18.44732,PR,different label,PR / PRI / Puerto Rico
+10056853,Unidentified Limestone Quarry,United States,US,-66.62919,18.48065,PR,different label,PR / PRI / Puerto Rico
+10056854,Unidentified Limestone Quarry,United States,US,-66.66586,18.45593,PR,different label,PR / PRI / Puerto Rico
+10056855,Unidentified Limestone Quarry,United States,US,-66.63503,18.44954,PR,different label,PR / PRI / Puerto Rico
+10056856,Unidentified Limestone Quarry,United States,US,-66.69447,18.43815,PR,different label,PR / PRI / Puerto Rico
+10056857,Unidentified Limestone Quarry,United States,US,-66.68586,18.44259,PR,different label,PR / PRI / Puerto Rico
+10056858,Unidentified Limestone Quarry,United States,US,-66.6803,18.44065,PR,different label,PR / PRI / Puerto Rico
+10056859,Unidentified Limestone Quarry,United States,US,-66.63503,18.44954,PR,different label,PR / PRI / Puerto Rico
+10056860,Unidentified Aggregate Quarry,United States,US,-66.03807,18.00373,PR,different label,PR / PRI / Puerto Rico
+10056861,Unidentified Aggregate Quarry,United States,US,-66.03002,18.03289,PR,different label,PR / PRI / Puerto Rico
+10056862,Unidentified Diorite Quarry,United States,US,-66.06002,18.0115,PR,different label,PR / PRI / Puerto Rico
+10056863,Unidentified Diorite Quarry,United States,US,-66.05918,18.01484,PR,different label,PR / PRI / Puerto Rico
+10056864,Unidentified Aggregate Quarry,United States,US,-66.08835,17.98567,PR,different label,PR / PRI / Puerto Rico
+10056865,Unidentified Limestone Quarry,United States,US,-66.19196,18.10234,PR,different label,PR / PRI / Puerto Rico
+10056866,Unidentified Limestone Quarry,United States,US,-66.24585,18.15038,PR,different label,PR / PRI / Puerto Rico
+10056867,Unidentified Limestone Quarry,United States,US,-66.13752,18.20816,PR,different label,PR / PRI / Puerto Rico
+10056868,Unidentified Limestone Quarry,United States,US,-66.16557,18.12899,PR,different label,PR / PRI / Puerto Rico
+10056869,Unidentified Limestone Quarry,United States,US,-66.16474,18.12844,PR,different label,PR / PRI / Puerto Rico
+10056870,Unidentified Siltstone Quarry,United States,US,-66.12057,18.37398,PR,different label,PR / PRI / Puerto Rico
+10056871,Unidentified Siltstone Quarry,United States,US,-66.05028,18.37093,PR,different label,PR / PRI / Puerto Rico
+10056872,Unidentified Limestone Quarry,United States,US,-66.03389,18.37037,PR,different label,PR / PRI / Puerto Rico
+10056873,Unidentified Limestone Quarry,United States,US,-66.03195,18.36898,PR,different label,PR / PRI / Puerto Rico
+10056874,Unidentified Limestone Quarry,United States,US,-66.02667,18.36843,PR,different label,PR / PRI / Puerto Rico
+10056875,Unidentified Limestone Quarry,United States,US,-66.01667,18.37176,PR,different label,PR / PRI / Puerto Rico
+10056876,Unidentified Aggregate Quarry,United States,US,-66.02778,18.37426,PR,different label,PR / PRI / Puerto Rico
+10056877,Unidentified Siltstone Quarry,United States,US,-66.01251,18.36398,PR,different label,PR / PRI / Puerto Rico
+10056878,Unidentified Siltstone Quarry,United States,US,-66.00612,18.36509,PR,different label,PR / PRI / Puerto Rico
+10056879,Unidentified Siltstone Quarry,United States,US,-66.00473,18.36509,PR,different label,PR / PRI / Puerto Rico
+10056880,Unidentified Aggregate Quarry,United States,US,-66.00417,18.35843,PR,different label,PR / PRI / Puerto Rico
+10056881,Unidentified Aggregate Quarry,United States,US,-66.00251,18.35815,PR,different label,PR / PRI / Puerto Rico
+10056882,Unidentified Sand and Gravel Quarry,United States,US,-66.00195,18.36065,PR,different label,PR / PRI / Puerto Rico
+10056883,Unidentified Sand and Gravel Quarry,United States,US,-66.00473,18.35982,PR,different label,PR / PRI / Puerto Rico
+10056884,Unidentified Sand and Gravel Quarry,United States,US,-66.00917,18.35898,PR,different label,PR / PRI / Puerto Rico
+10056885,Unidentified Sand and Gravel Quarry,United States,US,-66.00084,18.34621,PR,different label,PR / PRI / Puerto Rico
+10056886,Unidentified Aggregate Quarry,United States,US,-66.01473,18.34787,PR,different label,PR / PRI / Puerto Rico
+10056887,Unidentified Aggregate Quarry,United States,US,-66.01056,18.33843,PR,different label,PR / PRI / Puerto Rico
+10056888,Unidentified Aggregate Quarry,United States,US,-66.01862,18.33148,PR,different label,PR / PRI / Puerto Rico
+10056889,Unidentified Aggregate Quarry,United States,US,-66.04445,18.33009,PR,different label,PR / PRI / Puerto Rico
+10056890,Unidentified Aggregate Quarry,United States,US,-66.03889,18.27455,PR,different label,PR / PRI / Puerto Rico
+10056891,Unidentified Aggregate Quarry,United States,US,-66.07835,18.31982,PR,different label,PR / PRI / Puerto Rico
+10056893,Unidentified Quarry,United States,US,-66.36002,18.04484,PR,different label,PR / PRI / Puerto Rico
+10056894,Unidentified Limestone Quarry,United States,US,-66.33168,18.01456,PR,different label,PR / PRI / Puerto Rico
+10056895,Unidentified Quarry,United States,US,-66.36002,18.0415,PR,different label,PR / PRI / Puerto Rico
+10056896,Unidentified Stone Quarry,United States,US,-65.99695,18.38676,PR,different label,PR / PRI / Puerto Rico
+10056897,Unidentified Stone Quarry,United States,US,-65.99306,18.38815,PR,different label,PR / PRI / Puerto Rico
+10056898,Unidentified Stone Quarry,United States,US,-65.99251,18.38954,PR,different label,PR / PRI / Puerto Rico
+10056899,Unidentified Stone Quarry,United States,US,-65.99167,18.38954,PR,different label,PR / PRI / Puerto Rico
+10056900,Unidentified Stone Quarry,United States,US,-65.99028,18.39065,PR,different label,PR / PRI / Puerto Rico
+10056901,Unidentified Stone Quarry,United States,US,-65.98834,18.39204,PR,different label,PR / PRI / Puerto Rico
+10056902,Unidentified Stone Quarry,United States,US,-65.98723,18.39259,PR,different label,PR / PRI / Puerto Rico
+10056903,Unidentified Stone Quarry,United States,US,-65.98612,18.39259,PR,different label,PR / PRI / Puerto Rico
+10056904,Unidentified Quarry,United States,US,-65.96973,18.37982,PR,different label,PR / PRI / Puerto Rico
+10056905,Unidentified Sand and Gravel Pit,United States,US,-65.96112,18.37593,PR,different label,PR / PRI / Puerto Rico
+10056906,Unidentified Sand and Gravel Pit,United States,US,-65.96001,18.37759,PR,different label,PR / PRI / Puerto Rico
+10056907,Unidentified Sand and Gravel Pit,United States,US,-65.94695,18.38537,PR,different label,PR / PRI / Puerto Rico
+10056908,Unidentified Sand and Gravel Pit,United States,US,-65.92723,18.38676,PR,different label,PR / PRI / Puerto Rico
+10056909,Unidentified Sand and Gravel Pit,United States,US,-65.91945,18.38648,PR,different label,PR / PRI / Puerto Rico
+10056910,Unidentified Sand and Gravel Pit,United States,US,-65.90417,18.38759,PR,different label,PR / PRI / Puerto Rico
+10056911,Unidentified Sand and Gravel Pit,United States,US,-65.96251,18.39509,PR,different label,PR / PRI / Puerto Rico
+10056912,Unidentified Sand and Gravel Pit,United States,US,-65.89278,18.42343,PR,different label,PR / PRI / Puerto Rico
+10056913,Unidentified Basalt Quarry,United States,US,-65.89084,18.37871,PR,different label,PR / PRI / Puerto Rico
+10056914,Unidentified Mudstone Quarry,United States,US,-65.90806,18.37759,PR,different label,PR / PRI / Puerto Rico
+10056915,Unidentified Limestone Quarry,United States,US,-65.88973,18.40287,PR,different label,PR / PRI / Puerto Rico
+10056916,Unidentified Limestone Quarry,United States,US,-65.94723,18.40509,PR,different label,PR / PRI / Puerto Rico
+10056917,Unidentified Limestone Quarry,United States,US,-65.89084,18.40787,PR,different label,PR / PRI / Puerto Rico
+10056918,Unidentified Sand and Gravel Workings,United States,US,-65.99917,18.35871,PR,different label,PR / PRI / Puerto Rico
+10056919,Unidentified Sand and Gravel Workings,United States,US,-65.99695,18.36093,PR,different label,PR / PRI / Puerto Rico
+10056920,Unidentified Sand and Gravel Workings,United States,US,-65.99362,18.36009,PR,different label,PR / PRI / Puerto Rico
+10056921,Unidentified Sand and Gravel Workings,United States,US,-65.98112,18.36232,PR,different label,PR / PRI / Puerto Rico
+10056922,Unidentified Sand and Gravel Workings,United States,US,-65.96389,18.37454,PR,different label,PR / PRI / Puerto Rico
+10056923,Unidentified Sand and Gravel Workings,United States,US,-65.95362,18.37371,PR,different label,PR / PRI / Puerto Rico
+10056924,Unidentified Aggregate Quarry,United States,US,-65.98112,18.36454,PR,different label,PR / PRI / Puerto Rico
+10056925,Unidentified Aggregate Quarry,United States,US,-65.96695,18.37037,PR,different label,PR / PRI / Puerto Rico
+10056926,Unidentified Aggregate Quarry,United States,US,-65.95667,18.34343,PR,different label,PR / PRI / Puerto Rico
+10056927,Unidentified Sand and Gravel Workings,United States,US,-65.99889,18.36065,PR,different label,PR / PRI / Puerto Rico
+10056928,Unidentified Sand and Gravel Workings,United States,US,-65.99084,18.36232,PR,different label,PR / PRI / Puerto Rico
+10056929,Unidentified Sand and Gravel Quarry,United States,US,-65.97667,18.36482,PR,different label,PR / PRI / Puerto Rico
+10056930,Unidentified Aggregate Quarry,United States,US,-65.74945,18.37843,PR,different label,PR / PRI / Puerto Rico
+10056931,Unidentified Aggregate Quarry,United States,US,-65.71306,18.37204,PR,different label,PR / PRI / Puerto Rico
+10056932,Unidentified Aggregate Quarry,United States,US,-65.67195,18.34732,PR,different label,PR / PRI / Puerto Rico
+10056933,Unidentified Aggregate Quarry,United States,US,-65.6425,18.35926,PR,different label,PR / PRI / Puerto Rico
+10056934,Unidentified Aggregate Quarry,United States,US,-65.63861,18.35259,PR,different label,PR / PRI / Puerto Rico
+10056935,Unidentified Aggregate Quarry,United States,US,-65.64083,18.33843,PR,different label,PR / PRI / Puerto Rico
+10056936,Unidentified Quarry,United States,US,-65.6275,18.30259,,no interior match,
+10056937,Unidentified Aggregate Quarry,United States,US,-65.68584,18.36898,PR,different label,PR / PRI / Puerto Rico
+10056938,Unidentified Sand Pit,United States,US,-65.70778,18.37371,PR,different label,PR / PRI / Puerto Rico
+10056939,Unidentified Sand Pit,United States,US,-65.66778,18.36426,PR,different label,PR / PRI / Puerto Rico
+10056940,Unidentified Stone Quarry,United States,US,-65.89778,18.23399,PR,different label,PR / PRI / Puerto Rico
+10056941,Laguna Tortuguero Area Silica Sand,United States,US,-66.44085,18.46509,PR,different label,PR / PRI / Puerto Rico
+10056942,Unidentified Limestone Quarry,United States,US,-66.42168,18.38871,PR,different label,PR / PRI / Puerto Rico
+10056943,Unidentified Limestone Quarry,United States,US,-66.41779,18.41732,PR,different label,PR / PRI / Puerto Rico
+10056944,Unidentified Limestone Quarry,United States,US,-66.38446,18.45287,PR,different label,PR / PRI / Puerto Rico
+10056945,Unidentified Limestone Quarry,United States,US,-66.38835,18.44009,PR,different label,PR / PRI / Puerto Rico
+10056946,Unidentified Limestone Quarry,United States,US,-66.44946,18.43843,PR,different label,PR / PRI / Puerto Rico
+10056947,Unidentified Limestone Quarry,United States,US,-66.47947,18.42926,PR,different label,PR / PRI / Puerto Rico
+10056948,Unidentified Limestone Quarry,United States,US,-66.47975,18.43065,PR,different label,PR / PRI / Puerto Rico
+10056949,Unidentified Limestone Quarry,United States,US,-66.48086,18.42982,PR,different label,PR / PRI / Puerto Rico
+10056950,Unidentified Limestone Quarry,United States,US,-66.4189,18.44259,PR,different label,PR / PRI / Puerto Rico
+10056951,Unidentified Limestone Quarry,United States,US,-66.43863,18.44148,PR,different label,PR / PRI / Puerto Rico
+10056952,Unidentified Limestone Quarry,United States,US,-66.4803,18.43037,PR,different label,PR / PRI / Puerto Rico
+10056953,Unidentified Limestone Quarry,United States,US,-66.4803,18.42954,PR,different label,PR / PRI / Puerto Rico
+10056954,Unidentified Limestone Quarry,United States,US,-66.49364,18.43482,PR,different label,PR / PRI / Puerto Rico
+10056955,Unidentified Aggregate Quarry,United States,US,-67.11754,18.15678,PR,different label,PR / PRI / Puerto Rico
+10056956,Unidentified Quarry,United States,US,-67.16476,18.22566,PR,different label,PR / PRI / Puerto Rico
+10056957,Unidentified Quarry,United States,US,-67.13754,18.19122,PR,different label,PR / PRI / Puerto Rico
+10056958,Unidentified Limestone Quarry,United States,US,-66.26418,18.47787,PR,different label,PR / PRI / Puerto Rico
+10056959,Unidentified Sand and Gravel Workings,United States,US,-66.25057,18.37954,PR,different label,PR / PRI / Puerto Rico
+10056961,Unidentified Granodiorite Quarry,United States,US,-65.84695,18.16372,PR,different label,PR / PRI / Puerto Rico
+10056962,Unidentified Aggregate Quarry,United States,US,-65.77695,18.15399,PR,different label,PR / PRI / Puerto Rico
+10056963,Unidentified Aggregate Quarry,United States,US,-65.78278,18.15122,PR,different label,PR / PRI / Puerto Rico
+10056964,Unidentified Aggregate Quarry,United States,US,-65.80612,18.14705,PR,different label,PR / PRI / Puerto Rico
+10056965,Unidentified Aggregate Quarry,United States,US,-65.81278,18.17538,PR,different label,PR / PRI / Puerto Rico
+10056966,Unidentified Limestone Quarry,United States,US,-66.61503,18.03011,PR,different label,PR / PRI / Puerto Rico
+10056967,Unidentified Limestone Quarry,United States,US,-66.52586,18.05345,PR,different label,PR / PRI / Puerto Rico
+10056968,Unidentified Limestone Quarry,United States,US,-66.50447,18.03039,PR,different label,PR / PRI / Puerto Rico
+10056969,Unidentified Limestone Quarry,United States,US,-66.58641,18.06123,PR,different label,PR / PRI / Puerto Rico
+10056970,Unidentified Limestone Quarry,United States,US,-66.5853,18.06039,PR,different label,PR / PRI / Puerto Rico
+10056971,Unidentified Limestone Quarry,United States,US,-66.57808,18.06234,PR,different label,PR / PRI / Puerto Rico
+10056972,Unidentified Limestone Quarry,United States,US,-66.56947,18.064,PR,different label,PR / PRI / Puerto Rico
+10056973,Unidentified Aggregate Quarry,United States,US,-65.59277,18.23066,PR,different label,PR / PRI / Puerto Rico
+10056974,Unidentified Aggregate Quarry,United States,US,-65.61111,18.23205,PR,different label,PR / PRI / Puerto Rico
+10056975,Unidentified Aggregate Quarry,United States,US,-65.62111,18.24177,PR,different label,PR / PRI / Puerto Rico
+10056976,Unidentified Stone Quarry,United States,US,-66.1389,18.34509,PR,different label,PR / PRI / Puerto Rico
+10056977,Unidentified Stone Quarry,United States,US,-66.21113,18.35315,PR,different label,PR / PRI / Puerto Rico
+10056978,Unidentified Stone Quarry,United States,US,-66.22252,18.35565,PR,different label,PR / PRI / Puerto Rico
+10056979,Unidentified Aggregate Quarry,United States,US,-65.65167,18.22177,PR,different label,PR / PRI / Puerto Rico
+10056980,Unidentified Aggregate Quarry,United States,US,-65.63333,18.23899,PR,different label,PR / PRI / Puerto Rico
+10056981,Unidentified Gravel Quarry,United States,US,-65.88806,18.07123,PR,different label,PR / PRI / Puerto Rico
+10056982,Guayabal Quarry,United States,US,-66.49808,18.08817,PR,different label,PR / PRI / Puerto Rico
+10056983,Emajagual Cu-Mn,United States,US,-66.45836,18.08011,PR,different label,PR / PRI / Puerto Rico
+10056984,Cerro De Las Cuevas Caves,United States,US,-66.47503,18.08734,PR,different label,PR / PRI / Puerto Rico
+10056988,Unidentified Gravel Quarry,United States,US,-66.4903,18.03261,PR,different label,PR / PRI / Puerto Rico
+10056989,Unidentified Limestone Quarry,United States,US,-66.45808,18.07511,PR,different label,PR / PRI / Puerto Rico
+10056990,Unidentified Aggregate Quarry,United States,US,-66.49586,18.06095,PR,different label,PR / PRI / Puerto Rico
+10056991,Unidentified Limestone Quarry,United States,US,-66.37752,18.01706,PR,different label,PR / PRI / Puerto Rico
+10056992,Unidentified Limestone Quarry,United States,US,-66.37696,18.01761,PR,different label,PR / PRI / Puerto Rico
+10056993,Guayabal Cu,United States,US,-66.45947,18.08261,PR,different label,PR / PRI / Puerto Rico
+10056994,Unidentified Sand and Gravel Pit,United States,US,-66.70336,18.28455,PR,different label,PR / PRI / Puerto Rico
+10056995,Unidentified Sand and Gravel Pit,United States,US,-66.6953,18.30427,PR,different label,PR / PRI / Puerto Rico
+10056996,Unidentified Limestone Quarry,United States,US,-66.73947,18.29372,PR,different label,PR / PRI / Puerto Rico
+10056997,Unidentified Siltstone Quarry,United States,US,-66.11918,18.38121,PR,different label,PR / PRI / Puerto Rico
+10056998,Unidentified Siltstone Quarry,United States,US,-66.03862,18.38065,PR,different label,PR / PRI / Puerto Rico
+10056999,Unidentified Siltstone Quarry,United States,US,-66.03389,18.37898,PR,different label,PR / PRI / Puerto Rico
+10057000,Unidentified Siltstone Quarry,United States,US,-66.03167,18.38065,PR,different label,PR / PRI / Puerto Rico
+10057001,Unidentified Siltstone Quarry,United States,US,-66.02695,18.38287,PR,different label,PR / PRI / Puerto Rico
+10057002,Unidentified Siltstone Quarry,United States,US,-66.00639,18.38926,PR,different label,PR / PRI / Puerto Rico
+10057003,Unidentified Siltstone Quarry,United States,US,-66.02167,18.39176,PR,different label,PR / PRI / Puerto Rico
+10057004,Cueva De Las Losetas,United States,US,-67.84394,18.094,,no interior match,
+10057005,Cueva Del Lirio,United States,US,-67.84978,18.08511,,no interior match,
+10057006,Cueva Del Basurero,United States,US,-67.85006,18.08373,,no interior match,
+10057007,Cueva De La Casa De Erickson,United States,US,-67.86783,18.06511,PR,different label,PR / PRI / Puerto Rico
+10057008,Cueva De La Playa Brava,United States,US,-67.87533,18.05956,PR,different label,PR / PRI / Puerto Rico
+10057009,Cueva De Dona Gena Arriba,United States,US,-67.90283,18.06261,,no interior match,
+10057010,Cueva Del Limon,United States,US,-67.90533,18.06456,,no interior match,
+10057011,Cueva Negra,United States,US,-67.93894,18.08817,,no interior match,
+10057012,Cueva De La Cucaracha,United States,US,-67.93811,18.09011,,no interior match,
+10057013,Cueva Del Esquelito,United States,US,-67.93561,18.10067,,no interior match,
+10057014,Cueva Del Capitan,United States,US,-67.9345,18.10623,,no interior match,
+10057015,Cueva El Gato,United States,US,-67.93117,18.11539,,no interior match,
+10057016,Cueva De Espinal,United States,US,-67.92117,18.11817,,no interior match,
+10057017,Cueva Del Toro,United States,US,-67.87811,18.1165,,no interior match,
+10057018,Cueva Del Norte,United States,US,-67.85922,18.12206,,no interior match,
+10057019,Unidentified Granodiorite Quarry,United States,US,-65.83834,18.09899,PR,different label,PR / PRI / Puerto Rico
+10057020,Unidentified Tonalite Quarry,United States,US,-65.87167,18.04123,PR,different label,PR / PRI / Puerto Rico
+10057021,Unidentified Diorite Quarry,United States,US,-65.85445,18.04373,PR,different label,PR / PRI / Puerto Rico
+10057022,Unidentified Diorite Quarry,United States,US,-65.85334,18.04539,PR,different label,PR / PRI / Puerto Rico
+10057023,Unidentified Granodiorite Quarry,United States,US,-65.84501,18.03456,PR,different label,PR / PRI / Puerto Rico
+10057024,Unidentified Diorite Quarry,United States,US,-65.84584,18.02706,PR,different label,PR / PRI / Puerto Rico
+10057025,Unidentified Tonalite Quarry,United States,US,-65.84778,18.04317,PR,different label,PR / PRI / Puerto Rico
+10057026,Unidentified,United States,US,-66.17779,18.42259,PR,different label,PR / PRI / Puerto Rico
+10057027,Unidentified,United States,US,-66.2489,18.41787,PR,different label,PR / PRI / Puerto Rico
+10057028,Unidentified Chalk Quarry,United States,US,-66.17585,18.41204,PR,different label,PR / PRI / Puerto Rico
+10057029,Unidentified Chalk Quarry,United States,US,-66.17307,18.41371,PR,different label,PR / PRI / Puerto Rico
+10057030,Unidentified Limestone Quarry,United States,US,-67.14115,18.08734,PR,different label,PR / PRI / Puerto Rico
+10057031,Cascajo,United States,US,-67.15587,18.0015,PR,different label,PR / PRI / Puerto Rico
+10057065,Rio Segovia,Honduras,HN,-85.35689,14.24227,NI,different label,NI / NIC / Nicaragua
+10057070,Las Flores Deposits,Honduras,HN,-89.19144,14.77696,GT,different label,GT / GTM / Guatemala
+10057085,Unnamed Sand Quarry,Panama,PA,-79.71314,8.71393,,no interior match,
+10057086,Unnamed Sand Quarry,Panama,PA,-79.72287,8.70226,,no interior match,
+10057087,Unnamed Coral Quarry,Panama,PA,-79.89426,9.39361,,no interior match,
+10057101,Unnamed Sand Quarry,Panama,PA,-79.71287,8.67254,,no interior match,
+10057133,Unnamed Sand Quarry,Panama,PA,-79.71231,9.50333,,no interior match,
+10057134,Unnamed Sand Quarry,Panama,PA,-79.72814,8.71143,,no interior match,
+10057139,Unnamed Sand Quarry,Panama,PA,-80.29455,7.88619,,no interior match,
+10057149,Unnamed Sand Quarry,Panama,PA,-80.24205,7.84452,,no interior match,
+10057155,Unnamed Sand Quarry,Panama,PA,-79.75731,8.67504,,no interior match,
+10057190,El Brujo Mine,El Salvador,SV,-89.4445,14.4167,GT,different label,GT / GTM / Guatemala
+10057240,San Carlos Mine,Guatemala,GT,-89.31062,14.49864,HN,different label,HN / HND / Honduras
+10057245,La Bazlena Mine,Guatemala,GT,-89.32506,14.4803,HN,different label,HN / HND / Honduras
+10057617,Unidentified Mine,Chile,CL,-67.02113,-22.9667,AR,different label,AR / ARG / Argentina
+10057814,Rakelmar,Chile,CL,-70.25455,-22.45422,,no interior match,
+10057819,Tomoyo,Chile,CL,-70.25622,-22.44255,,no interior match,
+10057829,Julia-Latorre-Blanche-Dominga-Guadalupe,Chile,CL,-70.24955,-22.40088,,no interior match,
+10057916,Unidentified Mine,Chile,CL,-70.19455,-22.01423,,no interior match,
+10058192,Sancarron,Chile,CL,-69.96618,-29.58079,AR,different label,AR / ARG / Argentina
+10058500,Quebrada San Ramon,Chile,CL,-70.46621,-25.38083,,no interior match,
+10058593,Cascabeles,Chile,CL,-70.44121,-25.2475,,no interior match,
+10060593,Polvo De Oro,Venezuela,VE,-60.29934,7.85867,GY,different label,GY / GUY / Guyana
+10060622,Rio Tacutu,Brazil,BR,-59.74934,2.08481,GY,different label,GY / GUY / Guyana
+10060806,Rio Tromai,Brazil,BR,-45.81572,-1.26501,,no interior match,
+10061180,Lake Washington Mine,United States,US,-89.80841,29.38359,,no interior match,
+10061182,Caillou Isle Mine,United States,US,-90.4826,29.08805,,no interior match,
+10061186,Grand Isle Block 18 Mine,United States,US,-89.94008,29.16027,,no interior match,
+10061187,Grand Isle Block 16 Mine,United States,US,-89.94008,29.19027,,no interior match,
+10061194,Lake Pelto Mine,United States,US,-90.28009,29.16027,,no interior match,
+10061612,Unnamed Copper Mine,United Kingdom,GB,-64.43274,18.45064,VG,different label,VG / VGB / British Virgin Islands
+10061766,Ponto Do Funil,Brazil,BR,-36.61554,-10.58116,,no interior match,
+10061777,"Atalhos, Barra Do Itapoana",Brazil,BR,-40.94889,-21.29743,,no interior match,
+10061901,Unnamed Limestone Quarry,Haiti,HT,-73.37297,19.82004,,no interior match,
+10062300,Ocean Cay,"Bahamas, The",BS,-79.21645,25.41706,,no interior match,
+10062302,Bonaire Salt,Netherlands,NL,-70.26401,12.07903,,no interior match,
+10069630,Tagburos,Philippines,PH,118.71603,9.75063,,no interior match,
+10063103,Unnamed Pit,United States,US,-100.96733,29.35413,MX,different label,MX / MEX / Mexico
+10063105,Laredo Ready Mix Pit,United States,US,-99.52479,27.50892,MX,different label,MX / MEX / Mexico
+10063106,Dolores Ranch Pit,United States,US,-99.72535,27.68086,MX,different label,MX / MEX / Mexico
+10063475,Bog Cave,Jamaica,JM,-76.46028,18.18262,,no interior match,
+10063545,Pigeon Island,Jamaica,JM,-77.07502,17.79848,,no interior match,
+10063546,Great Salt Pond,Jamaica,JM,-76.89112,17.91848,,no interior match,
+10063615,Cousins Cove Cave,Jamaica,JM,-78.24977,18.43873,,no interior match,
+10069670,Roxas,Philippines,PH,118.3327,10.3339,,no interior match,
+10063720,Chinapintza District,Ecuador,EC,-78.56646,-3.9982,PE,different label,PE / PER / Peru
+10063985,Marowijne River Suction Dredge,Suriname,SR,-54.10504,5.38102,GF,different label,GF / GUF / French Guiana
+10063986,Papatamkondre Quarry,Suriname,SR,-54.06977,5.45212,,no interior match,
+10063993,Platina Creek,Suriname,SR,-54.04921,3.26808,GF,different label,GF / GUF / French Guiana
+10064854,Esperance,France,FR,-54.30172,4.63606,GF,different label,GF / GUF / French Guiana
+10064856,Chantiers Pepita-Victoire-Babinsky-Joyeuse,France,FR,-53.29003,4.83105,GF,different label,GF / GUF / French Guiana
+10064859,Adieu-Vat,France,FR,-53.00586,4.86883,GF,different label,GF / GUF / French Guiana
+10064862,Sapokay,France,FR,-52.65918,3.4939,GF,different label,GF / GUF / French Guiana
+10064863,Kokoye-St Jean,France,FR,-54.17088,4.07554,GF,different label,GF / GUF / French Guiana
+10064864,Crique Boulanger,France,FR,-52.36112,4.60578,GF,different label,GF / GUF / French Guiana
+10064868,Elysee Pi,France,FR,-54.04338,4.69467,GF,different label,GF / GUF / French Guiana
+10064869,Crique Sparouine,France,FR,-54.17088,5.14937,GF,different label,GF / GUF / French Guiana
+10064871,Imperatrice,France,FR,-52.40085,4.08109,GF,different label,GF / GUF / French Guiana
+10064872,Bouba-Soula,France,FR,-54.17755,3.85249,GF,different label,GF / GUF / French Guiana
+10064879,Mana River At Mouth of Tamanoir.,France,FR,-53.7581,5.14492,GF,different label,GF / GUF / French Guiana
+10064880,Devez-Changement,France,FR,-52.41668,4.55245,GF,different label,GF / GUF / French Guiana
+10064887,Matroni,France,FR,-52.21861,4.14858,GF,different label,GF / GUF / French Guiana
+10064888,Crique Desirade,France,FR,-53.92393,4.74827,GF,different label,GF / GUF / French Guiana
+10064889,Trop Tot,France,FR,-53.95671,4.83466,GF,different label,GF / GUF / French Guiana
+10064892,Crique Animal,France,FR,-53.77949,4.73161,GF,different label,GF / GUF / French Guiana
+10064931,Crique Pauline,France,FR,-54.22978,4.55578,GF,different label,GF / GUF / French Guiana
+10064913,Ile De Cayenne Quarry,France,FR,-52.32251,4.9116,GF,different label,GF / GUF / French Guiana
+10064918,Carre De Renner 2,France,FR,-52.85947,5.2988,GF,different label,GF / GUF / French Guiana
+10064920,Sainte-Marie-Aux-Mines,France,FR,-52.43335,4.51023,GF,different label,GF / GUF / French Guiana
+10064921,Crique Plomb,France,FR,-52.99613,5.11437,GF,different label,GF / GUF / French Guiana
+10064923,Crique Voltaire,France,FR,-54.1331,5.11437,GF,different label,GF / GUF / French Guiana
+10064924,Crique Janvier,France,FR,-54.13699,5.1427,GF,different label,GF / GUF / French Guiana
+10064925,Crique Bastien,France,FR,-54.22977,5.26574,GF,different label,GF / GUF / French Guiana
+10064926,Crique William,France,FR,-54.01032,4.8405,GF,different label,GF / GUF / French Guiana
+10064927,Crique Aimara,France,FR,-54.43366,4.92326,GF,different label,GF / GUF / French Guiana
+10064928,Maroni Between Langa Tabiki and Saut Bondi,France,FR,-54.46255,4.83466,GF,different label,GF / GUF / French Guiana
+10064929,Crique Courant,France,FR,-54.42255,4.96076,GF,different label,GF / GUF / French Guiana
+10064930,Crique Citron,France,FR,-54.28672,4.55273,GF,different label,GF / GUF / French Guiana
+10064932,Crique Petit Lezard,France,FR,-54.00921,4.79272,GF,different label,GF / GUF / French Guiana
+10064933,Crique Esperance,France,FR,-54.31728,4.6519,GF,different label,GF / GUF / French Guiana
+10064934,Crique Bernard,France,FR,-53.90004,4.72522,GF,different label,GF / GUF / French Guiana
+10064935,Crique Tobie,France,FR,-53.90643,4.68801,GF,different label,GF / GUF / French Guiana
+10064936,Crique Tablon,France,FR,-53.91949,4.67051,GF,different label,GF / GUF / French Guiana
+10064937,Crique Bonne Entente,France,FR,-53.85838,4.9891,GF,different label,GF / GUF / French Guiana
+10064938,Crique Mousse,France,FR,-53.96004,5.02493,GF,different label,GF / GUF / French Guiana
+10064939,Crique Cambrouze,France,FR,-53.23781,3.62945,GF,different label,GF / GUF / French Guiana
+10064940,Crique Limonade and Its Tributaries,France,FR,-53.19086,3.56001,GF,different label,GF / GUF / French Guiana
+10064941,Cent-Sous,France,FR,-53.3042,3.67806,GF,different label,GF / GUF / French Guiana
+10064942,Crique Fosse,France,FR,-52.80169,4.93021,GF,different label,GF / GUF / French Guiana
+10064943,Crique Diable,France,FR,-52.96447,4.85966,GF,different label,GF / GUF / French Guiana
+10064944,Crique National,France,FR,-52.73862,4.68716,GF,different label,GF / GUF / French Guiana
+10064945,Crique Grand Bagot,France,FR,-52.6339,4.55717,GF,different label,GF / GUF / French Guiana
+10064946,Crique Petit Bagot,France,FR,-52.66585,4.57551,GF,different label,GF / GUF / French Guiana
+10064947,Maraudeur,France,FR,-53.75754,3.57751,GF,different label,GF / GUF / French Guiana
+10064948,Courcibo River Basin,France,FR,-53.03475,4.92049,GF,different label,GF / GUF / French Guiana
+10064955,Quarry At Malgaches,France,FR,-54.01115,5.49435,GF,different label,GF / GUF / French Guiana
+10064956,Clay Pits Near Saint Maurice,France,FR,-54.02643,5.47296,GF,different label,GF / GUF / French Guiana
+10064957,Crique Serpent,France,FR,-54.15227,5.22353,GF,different label,GF / GUF / French Guiana
+10064959,Bicade,France,FR,-53.84171,3.30474,GF,different label,GF / GUF / French Guiana
+10064960,Bostok,France,FR,-53.99977,3.39863,GF,different label,GF / GUF / French Guiana
+10064961,Crique Tigre,France,FR,-53.16586,4.9491,GF,different label,GF / GUF / French Guiana
+10064962,Sainte Anne,France,FR,-53.10975,4.80716,GF,different label,GF / GUF / French Guiana
+10064963,Cokioco,France,FR,-53.4992,4.91799,GF,different label,GF / GUF / French Guiana
+10064964,Crique Popote,France,FR,-53.2842,3.70417,GF,different label,GF / GUF / French Guiana
+10064965,Patience,France,FR,-53.31698,3.82305,GF,different label,GF / GUF / French Guiana
+10064969,Crique Eau-Claire,France,FR,-53.6956,3.85444,GF,different label,GF / GUF / French Guiana
+10064970,Petit Inini,France,FR,-53.66587,3.7625,GF,different label,GF / GUF / French Guiana
+10064976,Central Bief,France,FR,-52.51668,4.48246,GF,different label,GF / GUF / French Guiana
+10064978,Topaze,France,FR,-54.01699,4.71244,GF,different label,GF / GUF / French Guiana
+10069687,Needle Hill,China,CN,114.14944,22.38278,HK,different label,HK / HKG / Hong Kong S.A.R.
+10065502,Faia,Brazil,BR,-65.45335,-9.69184,BO,different label,BO / BOL / Bolivia
+10069688,Ma On Shan,China,CN,114.24943,22.41611,HK,different label,HK / HKG / Hong Kong S.A.R.
+10066160,Lepanto,Costa Rica,CR,-85.02301,9.95942,,no interior match,
+10066161,Jicaral,Costa Rica,CR,-85.14356,10.0011,,no interior match,
+10067307,Lost River Tin Mine,United States,US,-167.17004,65.17398,,no interior match,
+10069730,Dae-Deok,"Korea, South",KR,128.26565,34.89862,,no interior match,
+10069733,Ungnam,"Korea, South",KR,128.61564,35.18193,,no interior match,
+10067722,Granite Rock Quarry No. Ak-048,United States,US,-72.13644,41.30082,,no interior match,
+10067723,Gneiss Rock Quarry No. Ak-047,United States,US,-72.13839,41.30138,,no interior match,
+10067887,Old Clay Deposit N. of Solomons Is.,United States,US,-76.45827,38.32337,,no interior match,
+10067938,Mackall Building Stone Quarry,United States,US,-76.50077,38.39504,,no interior match,
+10069737,Kohung,"Korea, South",KR,127.24901,34.59863,,no interior match,
+10068043,Leete Island Granite Rock Quarry,United States,US,-72.72369,41.26638,,no interior match,
+10068044,Sachem Head Granite Gneiss Rock Quarry,United States,US,-72.70758,41.24499,,no interior match,
+10069738,Buyung,"Korea, South",KR,127.999,34.6653,,no interior match,
+10068676,Bauxite - Vietnam,Vietnam,VN,106.30113,16.6592,LA,different label,LA / LAO / Laos
+10069746,Dong-Seong,"Korea, South",KR,128.59064,35.05694,,no interior match,
+10069747,Majin,"Korea, South",KR,128.59897,35.16527,,no interior match,
+10069244,"Gag Island Ni Project-Irian Barat, Indonesia",Indonesia,ID,129.9158,-0.49836,,no interior match,
+10069601,Aringay Beach,Philippines,PH,120.31598,16.41667,,no interior match,
+10069642,Basay,Philippines,PH,122.63261,9.41734,,no interior match,
+10069646,Nonoc Island,Philippines,PH,125.61588,9.85064,,no interior match,
+10070078,"Le Nickel S.A. Mines Thio, Kouaoua, Poro, New Caledonia",France,FR,164.99854,-20.99691,NC,different label,NC / NCL / New Caledonia
+10073022,Celdran Mine,Spain,ES,-0.74819,37.64924,,no interior match,
+10073023,Coto Ponce Mine,Spain,ES,-0.74819,37.64924,,no interior match,
+10073071,Black Angel,Denmark,DK,-51.2975,70.36694,GL,different label,GL / GRL / Greenland
+10073119,Cartagena Mines,Spain,ES,-0.74819,37.64924,,no interior match,
+10073163,Kisnica Mine,Serbia,RS,21.35185,42.59872,XK,different label,XK / KOS / Kosovo
+10073167,Stari Trg Mine,Serbia,RS,20.9352,42.93205,XK,different label,XK / KOS / Kosovo
+10073620,A R Whitten and Son Inc,United States,US,-68.11878,44.383,,no interior match,
+10073741,Joppa Pit and Mill,United States,US,-76.35048,39.40141,,no interior match,
+10074448,West Hills Pit and Mill,United States,US,-73.43205,40.93444,,no interior match,
+10074590,Mcpherson Pit,United States,US,-76.19577,36.29757,,no interior match,
+10074641,O.B.C. Mine,United States,US,-75.85409,36.1148,,no interior match,
+10076214,Chickahominy Pit,United States,US,-76.88357,37.25895,,no interior match,
+10076238,Horsley Pit,United States,US,-76.50467,37.2495,,no interior match,
+10076509,Calif. Peat Co.,United States,US,-121.61686,38.02934,,no interior match,
+10076510,Calif. Peat Co.,United States,US,-121.58686,38.02934,,no interior match,
+10076965,Limekeln Creek,United States,US,-121.51933,36.00801,,no interior match,
+10077414,Casey,United States,US,-122.32272,37.59019,,no interior match,
+10077439,Unnamed Location,United States,US,-122.41271,37.26685,,no interior match,
+10078087,Villazon Mine,Bolivia,BO,-65.59943,-22.09754,AR,different label,AR / ARG / Argentina
+10079661,"Noumea, New Caledonia",France,FR,166.44851,-22.2802,NC,different label,NC / NCL / New Caledonia
+10079531,Ras Malaab Gypsum Quarry,Egypt,EG,32.95142,29.16588,,no interior match,
+10079638,"Dunwich, Australia",Australia,AU,153.89858,-27.57984,,no interior match,
+10079642,"Fraser Island, Australia",Australia,AU,153.24862,-24.6633,,no interior match,
+10079652,"Surprise Ii, New Caledonia",France,FR,164.6652,-21.26358,,no interior match,
+10079653,"Si Reis I, New Caledonia",France,FR,164.68186,-21.28024,,no interior match,
+10079660,"Boakaine, New Caledonia",France,FR,165.88185,-21.44691,NC,different label,NC / NCL / New Caledonia
+10079704,"Cutter Cove, Chile",Chile,CL,-72.42772,-53.34645,,no interior match,
+10079714,Argolla,Chile,CL,-70.36289,-18.83763,,no interior match,
+10079741,Bandurrias,Chile,CL,-70.25455,-22.40755,,no interior match,
+10081081,Christmas Island Operations,Australia,AU,105.71547,-10.41932,,no interior match,
+10081108,Isao-Piu Copper Project,Philippines,PH,121.99929,13.00034,,no interior match,
+10081110,Bu-Craamine,Western Sahara,EH,-13.13502,24.66165,MA,different label,MA / MAR / Morocco
+10082418,Searle Mine,United States,US,-73.99956,40.00002,,no interior match,
+10084398,Eggemoggin Silver Mine (1876),United States,US,-68.6926,44.29861,,no interior match,
+10084400,"Deer Isle Mine (1870s, 1907-1910?)",United States,US,-68.7312,44.21888,,no interior match,
+10084417,Riverside Mine,United States,US,-69.05959,44.1684,,no interior match,
+10084423,Black Island,United States,US,-68.3451,44.17479,,no interior match,
+10084542,Jewels Island,United States,US,-70.09248,43.6819,,no interior match,
+10084844,Djebel Onk,Algeria,DZ,8.08507,34.49923,TN,different label,TN / TUN / Tunisia
+10084913,Koolan Island Mine,Australia,AU,123.23257,-16.13031,,no interior match,
+10085031,Pulmoddai Deposit,Sri Lanka,LK,80.9503,8.95069,,no interior match,
+10085234,Koolan Island Mine,Australia,AU,123.73812,-16.12587,,no interior match,
+10085265,Cgmc Moneo Mine,France,FR,165.4833,-21.14856,NC,different label,NC / NCL / New Caledonia
+10085266,Group Pentecoast Mine,France,FR,165.4,-21.35,NC,different label,NC / NCL / New Caledonia
+10085268,Montegnat Mines,France,FR,165.4,-21.37,NC,different label,NC / NCL / New Caledonia
+10085269,Nepoui Mine,France,FR,164.68333,-21.28333,,no interior match,
+10085510,Rio Caliente,United States,US,-66.29807,18.21316,PR,different label,PR / PRI / Puerto Rico
+10085516,Beatriz,United States,US,-66.06196,18.18399,PR,different label,PR / PRI / Puerto Rico
+10085521,La Caridad Prospect,United States,US,-65.94389,18.23844,PR,different label,PR / PRI / Puerto Rico
+10085525,Island Queen Mine,United States,US,-65.83334,18.19038,PR,different label,PR / PRI / Puerto Rico
+10085536,Juana Diaz Mine,United States,US,-66.46475,18.0715,PR,different label,PR / PRI / Puerto Rico
+10085969,Tajo De Montenegro,Guatemala,GT,-89.33006,14.46086,HN,different label,HN / HND / Honduras
+10086042,El Porvenir,Honduras,HN,-87.76196,13.70201,SV,different label,SV / SLV / El Salvador
+10099702,Kuryong,"Korea, South",KR,128.6323,35.13194,,no interior match,
+10099707,Kosung,"Korea, South",KR,128.59897,35.16527,,no interior match,
+10094032,Heckman,United States,US,-131.61871,55.2928,,no interior match,
+10097487,Happy Jack Copper Mining Co,United States,US,-147.73641,60.18372,,no interior match,
+10097491,Kern Cr.,United States,US,-149.08928,60.9101,,no interior match,
+10097536,Spruce Creek Placer,United States,US,-133.33387,57.59531,,no interior match,
+10097537,Blacksand Island Beach,United States,US,-139.50223,59.41663,,no interior match,
+10097588,Mokta,Cote D'Ivoire,CI,-4.99856,5.13455,,no interior match,
+10098439,Kuroki Mine,Japan,JP,134.93216,34.63202,,no interior match,
+10098758,Julio Cesar,Mexico,MX,-115.06744,29.36685,,no interior match,
+10098835,City of Astoria,United States,US,-123.76263,46.20868,,no interior match,
+10099174,Schoolhousec Reek Sand Pit,United States,US,-124.03872,44.87257,,no interior match,
+10099375,Loco Cantera,Peru,PE,-70.37289,-18.34043,CL,different label,CL / CHL / Chile
+10099397,Macapa,Venezuela,VE,-60.60796,6.83901,GY,different label,GY / GUY / Guyana
+10099500,Crique Sacoura,France,FR,-54.33255,5.16242,GF,different label,GF / GUF / French Guiana
+10099501,Crique Grand Lezard,France,FR,-54.02504,4.82411,GF,different label,GF / GUF / French Guiana
+10099502,Crique Deux Gueules,France,FR,-53.95393,4.86411,GF,different label,GF / GUF / French Guiana
+10099503,Crique Campi,France,FR,-52.81586,4.82855,GF,different label,GF / GUF / French Guiana
+10099504,Quarry On Saint Anne Crique,France,FR,-53.8356,5.53323,GF,different label,GF / GUF / French Guiana
+10099505,Sursaut,France,FR,-53.13975,4.96076,GF,different label,GF / GUF / French Guiana
+10099506,Crique Saint-Leon,France,FR,-53.40976,3.84916,GF,different label,GF / GUF / French Guiana
+10099510,Lennox,Chile,CL,-66.83246,-55.2482,,no interior match,
+10099608,Tin Pot Lead,Australia,AU,148.24844,-40.49615,,no interior match,
+10099671,Kho Kram,Thailand,TH,100.73313,12.66699,,no interior match,
+10100227,"Poum, New Caledonia",France,FR,164.03188,-20.24695,NC,different label,NC / NCL / New Caledonia
+10100261,Sungei Besi,Malaysia,MY,100.99981,3.50124,,no interior match,
+10100487,Hercules Mine,United States,US,-68.74822,44.42937,,no interior match,
+10100490,Emerson & North Castine,United States,US,-68.77144,44.40854,,no interior match,
+10100522,Lubec Lead Mine,United States,US,-67.05297,44.83731,,no interior match,
+10100553,Gatti Prospect,United States,US,-66.73391,18.13095,PR,different label,PR / PRI / Puerto Rico
+10100575,"Chacpar, Mina",Peru,PE,-72.3663,-9.51463,BR,different label,BR / BRA / Brazil
+10100866,Permis Lopez,France,FR,-52.23973,4.44246,GF,different label,GF / GUF / French Guiana
+10100928,Big Harbor Mine,United States,US,-132.97125,55.37194,,no interior match,
+10100930,Copper City Mine,United States,US,-132.61568,55.13444,,no interior match,
+10100935,Granite Gold Mining Co.,United States,US,-148.2137,60.9715,,no interior match,
+10100940,Castle Island Mine,United States,US,-133.16299,56.65252,,no interior match,
+10100942,Hirst-Chichagof Mine,United States,US,-136.11036,57.68582,,no interior match,
+10100959,Cliff Mine,United States,US,-146.56589,61.12209,,no interior match,
+10100997,Present (First) Beach,United States,US,-165.42937,64.49928,,no interior match,
+10100998,Goldwin Gold-Silver Mine,United States,US,-136.33511,57.99221,,no interior match,
+10101376,Porum-Do Mine,"Korea, South",KR,126.20789,37.65123,,no interior match,
+10102181,Bridge Street Shaft,United States,US,-73.99956,40.00002,,no interior match,
+10103540,Red Top Mine,United States,US,-117.17832,48.99653,CA,different label,CA / CAN / Canada
+10103632,Lituya Bay,United States,US,-137.68546,58.6497,,no interior match,
+10103716,Gabahusuhusu Creek,Papua New Guinea,PG,150.41544,-10.39753,,no interior match,
+10103719,Aicoupai,France,FR,-52.46224,4.08831,GF,different label,GF / GUF / French Guiana
+10104317,Unidentified Sand and Gravel Quarry,United States,US,-66.67836,18.48454,PR,different label,PR / PRI / Puerto Rico
+10104318,Unidentified Limestone Quarry,United States,US,-66.73864,18.45259,PR,different label,PR / PRI / Puerto Rico
+10104319,Unidentified Limestone Quarry,United States,US,-66.7403,18.46482,PR,different label,PR / PRI / Puerto Rico
+10104320,Unidentified Limestone Quarry,United States,US,-66.65891,18.48621,PR,different label,PR / PRI / Puerto Rico
+10104321,Unidentified Limestone Quarry,United States,US,-66.72725,18.44787,PR,different label,PR / PRI / Puerto Rico
+10104310,Unidentified Limestone Quarry,United States,US,-66.07446,18.22288,PR,different label,PR / PRI / Puerto Rico
+10104311,Unidentified Limestone Quarry,United States,US,-66.61586,18.48648,PR,different label,PR / PRI / Puerto Rico
+10104312,Unidentified Limestone Quarry,United States,US,-66.55391,18.46259,PR,different label,PR / PRI / Puerto Rico
+10104313,Unidentified Limestone Quarry,United States,US,-66.53864,18.45204,PR,different label,PR / PRI / Puerto Rico
+10104314,Unidentified Limestone Quarry,United States,US,-66.59836,18.45815,PR,different label,PR / PRI / Puerto Rico
+10104315,Unidentified Sand Quarry,United States,US,-66.55141,18.48204,PR,different label,PR / PRI / Puerto Rico
+10104316,Unidentified Sand and Gravel Quarry,United States,US,-66.74447,18.47509,PR,different label,PR / PRI / Puerto Rico
+10104322,Unidentified Limestone Quarry,United States,US,-66.63641,18.46121,PR,different label,PR / PRI / Puerto Rico
+10104323,Unidentified Limestone Quarry,United States,US,-66.65614,18.44898,PR,different label,PR / PRI / Puerto Rico
+10104324,Unidentified Limestone Quarry,United States,US,-66.68558,18.44148,PR,different label,PR / PRI / Puerto Rico
+10104325,Unidentified Limestone Quarry,United States,US,-66.63475,18.43093,PR,different label,PR / PRI / Puerto Rico
+10104326,Unidentified Diorite Quarry,United States,US,-66.06029,18.009,PR,different label,PR / PRI / Puerto Rico
+10104327,Unidentified Aggregate Quarry,United States,US,-66.09613,17.98289,PR,different label,PR / PRI / Puerto Rico
+10104328,Unidentified Limestone Quarry,United States,US,-66.15585,18.12122,PR,different label,PR / PRI / Puerto Rico
+10104329,Unidentified Limestone Quarry,United States,US,-66.13418,18.21066,PR,different label,PR / PRI / Puerto Rico
+10104330,Unidentified Siltstone Quarry,United States,US,-66.1239,18.37287,PR,different label,PR / PRI / Puerto Rico
+10104331,Unidentified Stone Quarry,United States,US,-65.97445,18.2476,PR,different label,PR / PRI / Puerto Rico
+10104332,Unidentified Limestone Quarry,United States,US,-66.45613,18.38315,PR,different label,PR / PRI / Puerto Rico
+10104333,Unidentified Limestone Quarry,United States,US,-66.39613,18.45787,PR,different label,PR / PRI / Puerto Rico
+10104334,Unidentified Limestone Quarry,United States,US,-66.38946,18.43843,PR,different label,PR / PRI / Puerto Rico
+10104335,Unidentified Limestone Quarry,United States,US,-66.48058,18.42898,PR,different label,PR / PRI / Puerto Rico
+10104336,Unidentified Limestone Quarry,United States,US,-66.38835,18.43982,PR,different label,PR / PRI / Puerto Rico
+10104337,Unidentified Limestone Quarry,United States,US,-66.47919,18.42954,PR,different label,PR / PRI / Puerto Rico
+10104338,Unidentified Limestone Quarry,United States,US,-66.48141,18.42954,PR,different label,PR / PRI / Puerto Rico
+10104339,Unidentified Aggregate Quarry,United States,US,-67.08781,18.21455,PR,different label,PR / PRI / Puerto Rico
+10104340,Foso De Prestamo Quarry,United States,US,-66.33224,18.48176,,no interior match,
+10104341,Unidentified Aggregate Quarry,United States,US,-65.77223,18.15399,PR,different label,PR / PRI / Puerto Rico
+10104342,Unidentified Aggregate Quarry,United States,US,-65.78723,18.15205,PR,different label,PR / PRI / Puerto Rico
+10104343,Unidentified Limestone Quarry,United States,US,-66.59891,18.04761,PR,different label,PR / PRI / Puerto Rico
+10104344,Unidentified Limestone Quarry,United States,US,-66.58641,18.02428,PR,different label,PR / PRI / Puerto Rico
+10104345,Unidentified Limestone Quarry,United States,US,-66.58475,18.01984,PR,different label,PR / PRI / Puerto Rico
+10104346,Unidentified Limestone Quarry,United States,US,-66.58253,18.0615,PR,different label,PR / PRI / Puerto Rico
+10104347,Unidentified,United States,US,-66.6128,18.04984,PR,different label,PR / PRI / Puerto Rico
+10104348,Unidentified Aggregate Quarry,United States,US,-65.61527,18.24233,PR,different label,PR / PRI / Puerto Rico
+10104349,Unidentified Stone Quarry,United States,US,-66.19807,18.34759,PR,different label,PR / PRI / Puerto Rico
+10104350,Unidentified Aggregate Quarry,United States,US,-65.65195,18.2201,PR,different label,PR / PRI / Puerto Rico
+10104351,Unidentified Diorite Quarry,United States,US,-65.64166,18.2276,PR,different label,PR / PRI / Puerto Rico
+10104352,Unidentified Sand and Gravel Pit,United States,US,-66.72253,18.25483,PR,different label,PR / PRI / Puerto Rico
+10104353,Unidentified Tuff Quarry,United States,US,-66.69808,18.30594,PR,different label,PR / PRI / Puerto Rico
+10104354,Unidentified Siltstone Quarry,United States,US,-66.12224,18.37815,PR,different label,PR / PRI / Puerto Rico
+10104355,Unidentified Siltstone Quarry,United States,US,-66.03195,18.37898,PR,different label,PR / PRI / Puerto Rico
+10104356,Unidentified Siltstone Quarry,United States,US,-66.02084,18.38315,PR,different label,PR / PRI / Puerto Rico
+10104357,Unidentified Siltstone Quarry,United States,US,-66.01584,18.39204,PR,different label,PR / PRI / Puerto Rico
+10104358,Cueva Al Lado Del Faro,United States,US,-67.84422,18.08789,,no interior match,
+10104359,Cueva De Los Pajaros,United States,US,-67.85006,18.06845,,no interior match,
+10104360,Cueva Caigo O No Caigo,United States,US,-67.89172,18.05623,PR,different label,PR / PRI / Puerto Rico
+10104361,Cueva Del Mangle,United States,US,-67.93811,18.08345,,no interior match,
+10104362,Cueva Del Diamante,United States,US,-67.93672,18.09706,,no interior match,
+10104363,Cueva De La Esperanza,United States,US,-67.93422,18.11345,,no interior match,
+10104364,Cueva Del Rifle,United States,US,-67.88644,18.11456,PR,different label,PR / PRI / Puerto Rico
+10104365,Cueva De Frio,United States,US,-67.85061,18.114,,no interior match,
+10104366,Unidentified Tonalite Quarry,United States,US,-65.86945,18.04095,PR,different label,PR / PRI / Puerto Rico
+10104367,Unidentified Tonalite Quarry,United States,US,-65.83223,18.03484,,no interior match,
+10104368,Unidentified Tonalite Quarry,United States,US,-65.84334,18.02567,PR,different label,PR / PRI / Puerto Rico
+10104369,Terrazo Chip Quarry,United States,US,-66.20307,18.41009,PR,different label,PR / PRI / Puerto Rico
+10104370,Unidentified,United States,US,-66.19696,18.41537,PR,different label,PR / PRI / Puerto Rico
+10104371,Unidentified Limestone Quarry,United States,US,-67.12559,18.08178,PR,different label,PR / PRI / Puerto Rico
+10104373,San Rafael Mine,Guatemala,GT,-89.32478,14.48086,HN,different label,HN / HND / Honduras
+10104497,Atlas Ii,Chile,CL,-70.21288,-22.10088,,no interior match,
+10104578,Desembocadura Rio Loa,Chile,CL,-70.08288,-21.46424,,no interior match,
+10105124,"Xiriqui, Volta Redonda, Mutum Rio Mau",Brazil,BR,-59.86601,4.46802,GY,different label,GY / GUY / Guyana
+10105246,Unnamed Amethyst 22,Uruguay,UY,-56.60915,-30.27767,BR,different label,BR / BRA / Brazil
+10105326,Saint Maurice Quarry,France,FR,-54.03365,5.4724,GF,different label,GF / GUF / French Guiana
+10105467,Millstone Quartz Monzonite Rock Quarry,United States,US,-72.16507,41.30777,,no interior match,
+10105483,Brooklyn Granite Gneiss Quarry,United States,US,-72.75814,41.2686,,no interior match,
+10105506,Hoadly Neck Granite Gneiss Rock Quarries,United States,US,-72.7348,41.25777,,no interior match,
+10106257,Palawan,Philippines,PH,118.73269,9.73396,,no interior match,
+10106584,Outer Submarine Beach Placer,United States,US,-165.4477,64.50345,,no interior match,
+10106607,Fluvial Colon Pit,Argentina,AR,-58.13389,-32.6299,UY,different label,UY / URY / Uruguay
+10106609,Dayli Pit,Argentina,AR,-58.14224,-31.94657,UY,different label,UY / URY / Uruguay
+10106610,Moras and Salvia Pits,Argentina,AR,-58.08778,-32.20296,UY,different label,UY / URY / Uruguay
+10106619,Sand Pits Nw of Puerto Mineral,Argentina,AR,-55.14443,-26.93491,PY,different label,PY / PRY / Paraguay
+10106692,Arad Mine,Israel,IL,34.96728,31.35758,PS,different label,PS / WEB / West Bank
+10106711,Taharoa,New Zealand,NZ,174.70486,-38.17044,,no interior match,
+10106962,Unidentified Sand and Gravel Quarry,United States,US,-66.24252,18.36732,PR,different label,PR / PRI / Puerto Rico
+10106963,Unidentified Limestone Quarries,United States,US,-66.0864,18.31898,PR,different label,PR / PRI / Puerto Rico
+10106964,Unidentified Sand and Gravel Quarry,United States,US,-65.92445,18.22149,PR,different label,PR / PRI / Puerto Rico
+10106965,Unidentified Sand and Gravel Quarry,United States,US,-65.97445,18.14649,PR,different label,PR / PRI / Puerto Rico
+10106966,Unidentified Limestone Quarry,United States,US,-66.66058,18.45343,PR,different label,PR / PRI / Puerto Rico
+10106967,Jocarlrick Quarries Corp.'s Limestone Quarry,United States,US,-66.41946,18.43565,PR,different label,PR / PRI / Puerto Rico
+10106968,Unidentified Sand and Gravel Quarry,United States,US,-66.49391,18.37982,PR,different label,PR / PRI / Puerto Rico
+10106969,Unidentified Stone Working,United States,US,-67.01198,18.06734,PR,different label,PR / PRI / Puerto Rico
+10106970,Unidentified Aggregate Quarry,United States,US,-67.03281,18.29788,PR,different label,PR / PRI / Puerto Rico
+10106971,Unidentified Aggregate Working,United States,US,-67.22865,18.37566,PR,different label,PR / PRI / Puerto Rico
+10106972,Unidentified Volcanic Sand Working,United States,US,-67.20504,18.30066,PR,different label,PR / PRI / Puerto Rico
+10106973,Unidentified Limestone Quarry,United States,US,-66.78558,18.44509,PR,different label,PR / PRI / Puerto Rico
+10106975,Unidentified Silica Sand Mine,United States,US,-66.32863,18.45482,PR,different label,PR / PRI / Puerto Rico
+10106976,Unidentified Sand and Gravel Pit,United States,US,-65.95584,18.37732,PR,different label,PR / PRI / Puerto Rico
+10106977,Unidentified Sand and Gravel Quarry,United States,US,-65.83834,18.07984,PR,different label,PR / PRI / Puerto Rico
+10107083,Name Unknown,Netherlands,NL,-68.82398,12.06597,CW,different label,CW / CUW / Curaçao
+10107155,Hopedale Pit,United States,US,-100.50594,28.73498,MX,different label,MX / MEX / Mexico
+10107208,Paquera,Costa Rica,CR,-84.923,9.83303,,no interior match,
+10107483,Keystone Mine,United States,US,-65.89778,18.23399,PR,different label,PR / PRI / Puerto Rico
+10109590,Zorras River,Chile,CL,-74.38956,-43.26767,,no interior match,
+10109591,Catiao Beach,Chile,CL,-74.21956,-42.90766,,no interior match,
+10109593,Camboa River,Chile,CL,-73.78288,-42.49765,,no interior match,
+10109597,Misamis Chromite,Philippines,PH,124.33257,8.53409,,no interior match,
+10109636,O.K. Mine,United States,US,-119.48506,48.9929,CA,different label,CA / CAN / Canada
+10110049,Unidentified Gravel Quarry,United States,US,-65.91862,18.00984,PR,different label,PR / PRI / Puerto Rico
+10110050,Unidentified Gravel Pit,United States,US,-66.39974,18.00178,PR,different label,PR / PRI / Puerto Rico
+10110183,Saint-Leon,France,FR,-53.36309,3.87332,GF,different label,GF / GUF / French Guiana
+10110184,Bois-Canon,France,FR,-53.7031,3.77778,GF,different label,GF / GUF / French Guiana
+10110185,Ipoucin,France,FR,-52.4114,4.15469,GF,different label,GF / GUF / French Guiana
+10110186,Alikoto,France,FR,-52.83613,3.18003,GF,different label,GF / GUF / French Guiana
+10110187,Espoir,France,FR,-53.66087,3.71945,GF,different label,GF / GUF / French Guiana
+10110188,Felix,France,FR,-53.37837,3.8886,GF,different label,GF / GUF / French Guiana
+10110189,Crique Ouany,France,FR,-51.87334,4.1258,GF,different label,GF / GUF / French Guiana
+10110314,Unnamed Gravel Pit,United States,US,-77.05274,38.39504,,no interior match,
+10110637,Red Rock,United States,US,-122.43077,37.92934,,no interior match,
+10110638,Calif. Peat Co.,United States,US,-121.5952,38.04934,,no interior match,
+10110639,Calif. Peat Co.,United States,US,-121.62492,38.04879,,no interior match,
+10111559,Roche Lois Plateau,Haiti,HT,-73.09963,18.46733,,no interior match,
+10111915,Daniels Creek,United States,US,-163.75325,64.57492,,no interior match,
+10112018,Goldengate Creek,United States,US,-165.05325,64.44929,,no interior match,
+10112024,Koyana Creek,United States,US,-163.67765,64.57292,,no interior match,
+10112061,Sonora Creek,United States,US,-165.93248,64.55487,,no interior match,
+10112094,Bima Offshore Dredge,United States,US,-165.41996,64.49928,,no interior match,
+10112154,Bluff,United States,US,-163.76435,64.56872,,no interior match,
+10112401,Bird Point,United States,US,-149.36511,60.92734,,no interior match,
+10112446,Sutter Creek,United States,US,-133.46016,56.15033,,no interior match,
+10112814,Justice Creeks Beach Sands,United States,US,-137.75994,58.708,,no interior match,
+10112819,Rainbow Creek,United States,US,-149.64153,61.00093,,no interior match,
+10112922,Bligh Island,United States,US,-146.74754,60.87539,,no interior match,
+10112903,Lime Point,United States,US,-132.63099,55.05532,,no interior match,
+10112915,Tatsuda Quarry,United States,US,-131.62117,55.33084,,no interior match,
+10113125,Cat Island,United States,US,-131.25174,55.01644,,no interior match,
+10117041,Pacifica Quarry and Mill,United States,US,-122.49995,37.6168,,no interior match,
+10118028,Gebe Island,Indonesia,ID,128.99916,0.00129,,no interior match,
+10118970,Dolomitic Marble Quarry No. 1,United States,US,-73.34265,41.01689,,no interior match,
+10121176,Palmer Quarry,United States,US,-68.87997,44.08165,,no interior match,
+10121218,North East Quarry,United States,US,-75.94134,39.60172,,no interior match,
+10121472,Hardwood Island Quarry,United States,US,-67.66043,44.51384,,no interior match,
+10121512,Clark Mine,United States,US,-68.31465,44.28055,,no interior match,
+10121594,"Sherwood Quarries, Upper",United States,US,-68.66877,44.14685,,no interior match,
+10121751,Round Pond Quarry,United States,US,-69.45049,43.94575,,no interior match,
+10126964,Newark Pit,United States,US,-79.12163,43.0664,CA,different label,CA / CAN / Canada
+10127508,Southwest Oregon Beach Sands,United States,US,-124.6012,43.3165,,no interior match,
+10128448,Unnamed Pit,United States,US,-124.27589,43.397,,no interior match,
+10128513,Unnamed Pit,United States,US,-124.04871,44.6256,,no interior match,
+10128892,Schoolhouse Creek Sand Pit,United States,US,-124.03872,44.87259,,no interior match,
+10130278,Parker Brothers Oyster Shell Dredge,United States,US,-96.75027,28.31278,,no interior match,
+10130731,Israel Continental Oil Co. Ltd,United States,US,-118.60944,48.99595,CA,different label,CA / CAN / Canada
+10130820,Lone Star Industries Mine No 22,United States,US,-77.11909,37.31866,,no interior match,
+10131372,Reynolds Quarry,United States,US,-122.65264,47.5979,,no interior match,
+10131394,Mayer City Pit,United States,US,-122.62626,48.5484,,no interior match,
+10131435,Limestone Point Quarry,United States,US,-123.10738,48.6223,,no interior match,
+10131631,Verbeck Bros,United States,US,-119.46007,48.99294,CA,different label,CA / CAN / Canada
+10131760,Olivine Hill,United States,US,-122.68436,48.5501,,no interior match,
+10131919,Alaska Barge Co. Quarry,United States,US,-123.04158,48.6759,,no interior match,
+10131975,Maury Island Pit,United States,US,-122.40682,47.3734,,no interior match,
+10132007,Henry Island Deposit No. 1,United States,US,-123.17548,48.614,,no interior match,
+10132076,Unnamed Pit,United States,US,-123.42093,46.2026,,no interior match,
+10132941,Gravera Iturregui,United States,US,-66.00115,18.35895,PR,different label,PR / PRI / Puerto Rico
+10133043,Arena Santiago,United States,US,-65.99695,18.22506,PR,different label,PR / PRI / Puerto Rico
+10133053,Maarmorilik Black Angel,Denmark,DK,-51.2224,71.1086,GL,different label,GL / GRL / Greenland
+10133242,Gravero Sabana,United States,US,-66.99698,18.07317,PR,different label,PR / PRI / Puerto Rico
+10133299,Springfield Crusher & Mine,United States,US,-64.7809,17.69931,,no interior match,
+10133316,Cantera Cueva,United States,US,-67.01698,18.47095,PR,different label,PR / PRI / Puerto Rico
+10133727,Point Highfield Quarry,United States,US,-132.38795,56.48725,,no interior match,
+10133757,Kafan Mine,Armenia,AM,46.40134,39.1985,AZ,different label,AZ / AZE / Azerbaijan
+10133870,Jiayinhe Gold Mine,China,CN,130.79868,48.19808,RU,different label,RU / RUS / Russia
+10133953,Penarroya,Spain,ES,-0.75819,37.59924,,no interior match,
+10133963,Itea,Greece,GR,22.42673,38.42386,,no interior match,
+10134094,Hoc Chong Seng Suction,Thailand,TH,98.24986,8.91739,,no interior match,
+10134148,Groote Eylandt,Australia,AU,136.83227,-13.99719,,no interior match,
+10134202,Aokam Thai Ltd,Thailand,TH,98.24986,7.8341,,no interior match,
+10134219,P'Ohang,"Korea, South",KR,129.43224,35.99857,,no interior match,
+10134225,Trepca,Serbia,RS,20.91887,42.93672,XK,different label,XK / KOS / Kosovo
+10134334,El Romeral,Chile,CL,-71.41625,-29.94747,,no interior match,
+10134408,Chenkit Mines,Thailand,TH,99.46653,9.25066,,no interior match,
+10134543,Kouaoua Areasln,France,FR,165.33183,-21.28021,NC,different label,NC / NCL / New Caledonia
+10134595,Blondeau Pit,United States,US,-146.37896,61.1343,,no interior match,
+10134700,Thio Mine,France,FR,166.18,-21.615,NC,different label,NC / NCL / New Caledonia
+10134705,Mines De Zellidja Bou Beker,Morocco,MA,-1.70936,34.48827,DZ,different label,DZ / DZA / Algeria
+10134768,Hurricane Island Quarries,United States,US,-68.89077,44.03555,,no interior match,
+10134908,Arenero Amhro,United States,US,-66.90088,18.47455,PR,different label,PR / PRI / Puerto Rico
+10134928,Homestake,United States,US,-163.73935,64.57712,,no interior match,
+10135072,Point Roberts Marina Pit,United States,US,-123.06658,48.9776,,no interior match,
+10135214,Nimba/Yekepa,Liberia,LR,-8.46548,7.58495,GN,different label,GN / GIN / Guinea
+10135326,Cantera Montesito,United States,US,-67.02778,18.17756,PR,different label,PR / PRI / Puerto Rico
+10135512,Martha Hillwaihi,New Zealand,NZ,175.71492,-36.82987,,no interior match,
+10135538,Cantera Dorado,United States,US,-66.28636,18.41035,PR,different label,PR / PRI / Puerto Rico
+10135855,Mobile Dredge,United States,US,-88.04333,30.68852,,no interior match,
+10136585,Corbin,United States,US,-132.6512,55.23143,,no interior match,
+10136840,Sutter Creek Pit No. 1,United States,US,-133.45186,56.14973,,no interior match,
+10136859,Klawock Pit,United States,US,-133.09762,55.54972,,no interior match,
+10136895,Claim Point,United States,US,-151.82193,59.20636,,no interior match,
+10136901,Frank,United States,US,-150.58694,59.56869,,no interior match,
+10137039,Port Houghton,United States,US,-133.23521,57.29975,,no interior match,
+10137044,Lower Mendenhall River Pit,United States,US,-134.60062,58.36365,,no interior match,
+10137084,Logan Beach,United States,US,-139.59946,59.80529,,no interior match,
+10137226,Nine Mile Pit,United States,US,-132.34354,56.34975,,no interior match,
+10137247,Granite,United States,US,-148.21229,60.97176,,no interior match,
+10139396,Mcnears Quarry & Mill,United States,US,-122.45745,37.981,,no interior match,
+10142842,No Name Lake Pit,United States,US,-81.35264,24.69732,,no interior match,
+10143134,Milford Quarry,United States,US,-72.0662,41.22499,,no interior match,
+10143423,Quarry,United States,US,-72.16981,41.32029,,no interior match,
+10143441,Robert's Carl Farm Quarry,United States,US,-82.90818,27.66641,,no interior match,
+10143465,Minton Pit,United States,US,-80.31651,27.45862,,no interior match,
+10144315,Pahopaku Sand Pit,United States,US,-157.27085,21.16582,,no interior match,
+10160536,Daniels Creek Bluff,United States,US,-163.73655,64.56602,,no interior match,
+10145177,Mackall Building Stone Quarry,United States,US,-76.50076,38.39504,,no interior match,
+10145395,Main Pass Block 299,United States,US,-88.77445,29.26086,,no interior match,
+10145476,Stonington Quarries,United States,US,-68.67047,44.14605,,no interior match,
+10145703,Kathy L Dredge,United States,US,-90.07449,30.27553,,no interior match,
+10145711,Moose Island Quarry,United States,US,-68.68107,44.14915,,no interior match,
+10145715,Merrill Quarry,United States,US,-68.67077,44.13995,,no interior match,
+10145745,Deer Isle Quarry,United States,US,-68.69657,44.28805,,no interior match,
+10145834,Havre De Grace Quarry,United States,US,-76.09134,39.55002,,no interior match,
+10145918,Cundell Island Quarry,United States,US,-68.87857,44.06465,,no interior match,
+10145938,George Gins Quarry,United States,US,-68.86687,44.04415,,no interior match,
+10146107,Sanilac County Road Commission Pit,United States,US,-82.04842,43.4278,CA,different label,CA / CAN / Canada
+10146539,Love Point Dredge & Terminal,United States,US,-76.30435,39.03173,,no interior match,
+10150875,O.B.C. Mine,United States,US,-75.85405,36.11478,,no interior match,
+10151016,Sand Pit,United States,US,-75.79905,36.07478,,no interior match,
+10151331,West Hills Pit,United States,US,-73.43205,40.9261,,no interior match,
+10152343,Butler,United States,US,-124.58729,42.8548,,no interior match,
+10155586,Tuff Quarry,United States,US,-123.11845,47.4417,,no interior match,
+10155663,Red Cross Quarry,United States,US,-122.97267,48.6781,,no interior match,
+10156051,Mats Mats Quarry and Plant,United States,US,-122.68295,47.9556,,no interior match,
+10156434,Fidelity,United States,US,-117.76422,48.99405,CA,different label,CA / CAN / Canada
+10157077,Gravero Retiro,United States,US,-67.01448,18.07897,PR,different label,PR / PRI / Puerto Rico
+10157144,Cayaguax Sand and Gravel,United States,US,-66.96258,18.17736,PR,different label,PR / PRI / Puerto Rico
+10157269,Cantero Bravo,United States,US,-67.10668,18.08457,PR,different label,PR / PRI / Puerto Rico
+10157466,H S Truman Airport Project,United States,US,-64.97253,18.34375,VI,different label,VI / VIR / United States Virgin Islands
+10157516,Cantera Barranquita,United States,US,-66.32226,18.23206,PR,different label,PR / PRI / Puerto Rico
+10157588,Cantero Cacao,United States,US,-66.93558,18.44705,PR,different label,PR / PRI / Puerto Rico
+10157629,Jocarlrick Quarry,United States,US,-66.41946,18.43675,PR,different label,PR / PRI / Puerto Rico
+10157708,Cantera Las Carolinas,United States,US,-66.07136,18.25006,PR,different label,PR / PRI / Puerto Rico
+10157719,Cantera Avila,United States,US,-66.76387,18.43485,PR,different label,PR / PRI / Puerto Rico
+10157742,Planta Carbonato Calizo,United States,US,-66.47757,18.36255,PR,different label,PR / PRI / Puerto Rico
+10157763,Arenero Jayuya,United States,US,-66.61587,18.21596,PR,different label,PR / PRI / Puerto Rico
+10157785,Cantera Vega Baja,United States,US,-66.41946,18.44255,PR,different label,PR / PRI / Puerto Rico
+10158373,Camamu,Brazil,BR,-39.0322,-13.93099,,no interior match,
+10158430,Mykonos Mykobar,Greece,GR,25.40167,37.39886,,no interior match,
+10158774,Twin Lakes Pit,United States,US,-134.47701,58.33305,,no interior match,
+10158792,White River,United States,US,-142.27176,60.05655,,no interior match,
+10158798,Tagu Mines,Burma,MM,99.33313,12.66702,TH,different label,TH / THA / Thailand
+10158919,Taungpila Mine,Burma,MM,99.09984,14.50014,TH,different label,TH / THA / Thailand
+10159175,Nern Mee,Thailand,TH,99.83312,11.8171,,no interior match,
+10159212,Bou Skour,Morocco,MA,-6.84829,34.03276,,no interior match,
+10159275,Sethasup Karnrae Co.,Thailand,TH,98.24986,7.8508,,no interior match,
+10159313,Chiwefwe Mine,Zambia,ZM,29.27132,-13.37734,CD,different label,CD / COD / Democratic Republic of the Congo
+10159372,Trader Gravel Co. Pit,United States,US,-76.63857,38.14894,,no interior match,
+10160207,Daniels Beach,United States,US,-163.76015,64.57242,,no interior match,
+10160853,Khantaak Island,United States,US,-139.75785,59.61219,,no interior match,
+10160877,Ham Island,United States,US,-131.92262,56.22055,,no interior match,
+10160883,"Lituya Bay, South Beach",United States,US,-137.49652,58.5594,,no interior match,
+10160914,Rock and Road Quarry,United States,US,-132.91857,56.68034,,no interior match,
+10160987,Granite Creek Pit,United States,US,-135.37837,57.10391,,no interior match,
+10161075,"Lituya Bay, North Beach",United States,US,-137.76964,58.7136,,no interior match,
+10161078,Castle Island Barite Mill,United States,US,-133.16438,56.65394,,no interior match,
+10161111,Norman Tate Landing,United States,US,-132.97688,56.78724,,no interior match,
+10161130,Southwest Neets Bay Quarry,United States,US,-131.66849,55.76645,,no interior match,
+10161203,Tacoma,United States,US,-132.3312,55.52083,,no interior match,
+10161214,Herman,United States,US,-160.50242,55.29924,,no interior match,
+10161223,Lituya Beach Sands,United States,US,-137.67713,58.6219,,no interior match,
+10161372,Sutter Creek Pit No. 2,United States,US,-133.45326,56.15003,,no interior match,
+10161413,Hirst Chichagof,United States,US,-136.10623,57.68441,,no interior match,
+10162992,Point Molate,United States,US,-122.42105,37.9474,,no interior match,
+10166360,Central Region Gravel Pumps,Thailand,TH,99.83312,11.8337,,no interior match,
+10167273,Waterford Quarry,United States,US,-72.1289,41.31139,,no interior match,
+10167385,Quarries,United States,US,-72.09871,41.11329,,no interior match,
+10168246,Big Pine Quarry,United States,US,-81.34564,24.67682,,no interior match,
+10168602,Peanut Island Limestone Quarry,United States,US,-80.0456,26.45505,,no interior match,
+10169956,Black Island Quarries,United States,US,-68.33855,44.18275,,no interior match,
+10170116,Lake Washington Mine,United States,US,-89.78788,29.36196,,no interior match,
+10170230,Dredge Greenville,United States,US,-90.05838,30.34803,,no interior match,
+10170438,Manchester Crushed Stone,United States,US,-70.74945,42.54997,,no interior match,
+10170837,Pine Hill Pit,United States,US,-70.01773,41.62807,,no interior match,
+10174402,Winzinger Pit,United States,US,-75.46632,39.72922,,no interior match,
+10175996,Belgrade Quarry,United States,US,-75.24884,34.8684,,no interior match,
+10177965,Kilchis River Pit and Plant,United States,US,-124.05124,45.74979,,no interior match,
+10180091,Strawberry Bay,United States,US,-122.73566,48.5687,,no interior match,
+10180113,Sheridan Pit,United States,US,-122.63844,47.5781,,no interior match,
+10180180,Kramer Quarry,United States,US,-123.04564,47.1504,,no interior match,
+10180240,Humphrey Head Quarry,United States,US,-122.87207,48.5626,,no interior match,
+10180295,Red Top,United States,US,-117.3233,48.99566,CA,different label,CA / CAN / Canada
+10180352,Unnamed Pit,United States,US,-122.83454,47.3292,,no interior match,
+10180357,Skagit County Rd. Dept.,United States,US,-122.58406,48.4345,,no interior match,
+10180449,Forty Ninth Parallel,United States,US,-119.49227,48.99985,CA,different label,CA / CAN / Canada
+10181409,Cantera Los Cocos,United States,US,-66.91728,18.45065,PR,different label,PR / PRI / Puerto Rico
+10181421,Cantera Coto Norte,United States,US,-66.44586,18.43985,PR,different label,PR / PRI / Puerto Rico
+10181429,Cantera De Puerto Rico,United States,US,-66.08866,18.31785,PR,different label,PR / PRI / Puerto Rico
+10181474,Gravero Orama,United States,US,-66.61727,18.21256,PR,different label,PR / PRI / Puerto Rico
+10181476,Arenero Sanson,United States,US,-66.70447,18.28816,PR,different label,PR / PRI / Puerto Rico
+10181604,Fajardo Sand & Gravel,United States,US,-65.65695,18.30625,PR,different label,PR / PRI / Puerto Rico
+10181668,Gravero Los Llanos,United States,US,-66.96338,18.37375,PR,different label,PR / PRI / Puerto Rico
+10181757,Best & Ramirez & Carbo,United States,US,-67.11388,18.27816,PR,different label,PR / PRI / Puerto Rico
+10181815,Cantera Beatriz,United States,US,-66.11336,18.14126,PR,different label,PR / PRI / Puerto Rico
+10181854,Cantera Cacao,United States,US,-65.96555,18.35455,PR,different label,PR / PRI / Puerto Rico
+10181869,Planta Candelaria,United States,US,-66.20116,18.41005,PR,different label,PR / PRI / Puerto Rico
+10181885,Best 1,United States,US,-67.11448,18.27256,PR,different label,PR / PRI / Puerto Rico
+10181949,Cantera Ramos,United States,US,-66.13866,18.34005,PR,different label,PR / PRI / Puerto Rico
+10182089,Ropes Hill Mine,United States,US,-64.85333,17.71738,VI,different label,VI / VIR / United States Virgin Islands
+10182408,Manaka,Guyana,GY,-57.03538,5.22131,SR,different label,SR / SUR / Suriname
+10182816,Baritex,Chile,CL,-70.41766,-21.01698,,no interior match,
+10182916,Tiebaghi Massif,France,FR,164.20685,-20.45944,NC,different label,NC / NCL / New Caledonia
+10183015,Nonoc,Philippines,PH,125.68251,9.68395,,no interior match,
+10183098,Baltim,Egypt,EG,31.08479,31.54908,,no interior match,
+10183105,Huai Chang Han,Thailand,TH,99.83312,11.8171,,no interior match,
+10183372,Nern Sai,Thailand,TH,99.83312,11.8171,,no interior match,
+10183406,Omasdang Dinagat Island,Philippines,PH,125.66591,9.83394,,no interior match,
+10183421,Barka River Basin,Ethiopia,ET,37.70122,15.08024,ER,different label,ER / ERI / Eritrea
+10183518,Kivumines/Bishasha,Congo (Kinshasa),CD,29.23459,-1.66497,RW,different label,RW / RWA / Rwanda
+10183521,Namakwa Sands,South Africa,ZA,17.86833,-31.37155,,no interior match,
+10184385,Unnamed Pit,United States,US,-123.05938,48.99981,CA,different label,CA / CAN / Canada
+10184611,Peluk Creek,United States,US,-165.35326,64.48928,,no interior match,
+10184929,Eldorado Creek,United States,US,-163.76765,64.58402,,no interior match,
+10185272,Mobile Mine,United States,US,-88.04333,30.68852,,no interior match,
+10185379,Big Harbor,United States,US,-132.96681,55.37082,,no interior match,
+10185412,Barry Arm Antimony,United States,US,-148.1504,61.09926,,no interior match,
+10185483,The Cemetery Quarry,United States,US,-132.37964,56.45535,,no interior match,
+10185523,Topsy Creek Beach Sands,United States,US,-137.46322,58.545,,no interior match,
+10185541,April,United States,US,-134.42011,58.30445,,no interior match,
+10185581,Helen S.,United States,US,-133.06127,56.56694,,no interior match,
+10185589,Erickson Pit,United States,US,-132.93518,56.73694,,no interior match,
+10185591,Borrow Area-B,United States,US,-135.36867,57.05301,,no interior match,
+10185636,Castle & Co.,United States,US,-133.45876,56.13283,,no interior match,
+10185777,Chilkat Pit,United States,US,-135.43539,59.20535,,no interior match,
+10185962,Calder,United States,US,-133.46297,56.17503,,no interior match,
+10189784,San Francisco Bay Dredge,United States,US,-122.21794,37.61181,,no interior match,
+10191847,Sacher Hill Sachem Head ? Quarry,United States,US,-72.70122,41.24939,,no interior match,
+10191865,Hatch Quarry,United States,US,-82.91238,27.9564,,no interior match,
+10191998,Quarry,United States,US,-71.8917,41.34109,,no interior match,
+10192326,Quarry,United States,US,-71.9256,41.34329,,no interior match,
+10192379,Tavernier Pit,United States,US,-80.45812,25.0801,,no interior match,
+10193984,Unknown,United States,US,-90.21319,30.18354,,no interior match,
+10194222,Wildcat Quarry,United States,US,-69.19748,43.98055,,no interior match,
+10194247,Sprucehead Quarry,United States,US,-69.11548,43.99555,,no interior match,
+10194287,Dix Island Quarry,United States,US,-69.06858,44.00885,,no interior match,
+10194322,Verde Antique Quarry,United States,US,-68.63576,44.25935,,no interior match,
+10194483,North Castine Mine,United States,US,-68.77187,44.41245,,no interior match,
+10202777,Vowell Construction Company Pit,United States,US,-106.46976,31.75435,MX,different label,MX / MEX / Mexico
+10203392,Laredo Brick Plant,United States,US,-99.51675,27.5161,MX,different label,MX / MEX / Mexico
+10204054,Singer Placer,United States,US,-118.52674,48.99545,CA,different label,CA / CAN / Canada
+10204177,Bray& Sons Mill,United States,US,-118.22363,48.99765,CA,different label,CA / CAN / Canada
+10204447,Boundry Red Mountain Mine,United States,US,-121.63264,48.99481,CA,different label,CA / CAN / Canada
+10204655,Weathers Pit,United States,US,-122.56313,47.2687,,no interior match,
+10204876,Will Pit,United States,US,-123.10955,47.4573,,no interior match,
+10205915,Arenero San Miguel,United States,US,-66.62307,18.20126,PR,different label,PR / PRI / Puerto Rico
+10205958,Curacao Phosphate Mine,Netherlands,NL,-68.92954,12.16096,CW,different label,CW / CUW / Curaçao
+10206005,Gravero Emanuelli,United States,US,-66.40116,17.98847,PR,different label,PR / PRI / Puerto Rico
+10206023,Cantero Naranjo,United States,US,-66.47027,18.06847,PR,different label,PR / PRI / Puerto Rico
+10206085,Gravero Pastrana,United States,US,-66.01135,18.33845,PR,different label,PR / PRI / Puerto Rico
+10206141,Arenero Del Turabo,United States,US,-66.00585,18.22066,PR,different label,PR / PRI / Puerto Rico
+10206199,Arenero Hernandez,United States,US,-66.81007,18.49175,PR,different label,PR / PRI / Puerto Rico
+10206214,Gravero Berrios,United States,US,-65.94805,18.25286,PR,different label,PR / PRI / Puerto Rico
+10206350,Gravero Coto Laurel,United States,US,-66.54447,18.05147,PR,different label,PR / PRI / Puerto Rico
+10206378,Cantera Caimital Bajo,United States,US,-67.14028,18.44205,PR,different label,PR / PRI / Puerto Rico
+10206404,Gravero Tanama,United States,US,-66.70507,18.42095,PR,different label,PR / PRI / Puerto Rico
+10206407,Cantera San Jose,United States,US,-67.12558,18.19986,PR,different label,PR / PRI / Puerto Rico
+10206440,Cantero Martino,United States,US,-66.57757,18.05957,PR,different label,PR / PRI / Puerto Rico
+10206585,Planta No 2 Santos Aggregates,United States,US,-66.64977,18.40645,PR,different label,PR / PRI / Puerto Rico
+10206596,Pard,,,-109.108,42.44087,US,source has no single label,US / USA / United States of America
+10206610,Arenero Ponce Fantauzzi,United States,US,-67.24008,18.36626,PR,different label,PR / PRI / Puerto Rico
+10206694,Chavara Kmml,India,IN,76.50041,9.0007,,no interior match,
+10206725,Tynagh,Ireland,IE,-9.04765,53.26583,,no interior match,
+10206741,Yaguki Mine,Japan,JP,140.99867,37.07862,,no interior match,
+10206810,Loyangchia Iron Deposit,China,CN,118.49932,24.49929,,no interior match,
+10206928,Manavalakurichi,India,IN,77.00041,8.33406,,no interior match,
+10207052,Deva Mine,Serbia,RS,20.35185,42.34875,XK,different label,XK / KOS / Kosovo
+10207147,Thung Wa,Thailand,TH,99.59983,7.11777,,no interior match,
+10207264,Lao Cai,Vietnam,VN,103.99971,22.99938,CN,different label,CN / CHN / China
+10207404,Conakry,Guinea,GN,-13.7086,9.50094,,no interior match,
+10207523,Diebel Klak,Morocco,MA,-6.84829,34.03276,,no interior match,
+10207752,Idku,Egypt,EG,30.25149,31.24911,,no interior match,
+10207830,Salt Island,United States,US,-174.64404,52.17145,,no interior match,
+10207928,Nyamalilo,Uganda,UG,29.50129,-0.28168,CD,different label,CD / COD / Democratic Republic of the Congo
+10208039,Dredge A-306,United States,US,-90.06118,30.34523,,no interior match,
+10208041,Unknown,Ethiopia,ET,38.88121,15.08024,ER,different label,ER / ERI / Eritrea
+10208091,Ampangadiatany,Madagascar,MG,49.21775,-19.41351,,no interior match,
+10208106,Zelmu,Morocco,MA,-2.55001,32.10089,DZ,different label,DZ / DZA / Algeria
+10208294,Gravero Terrassa,United States,US,-66.23416,18.37005,PR,different label,PR / PRI / Puerto Rico
+10208696,Gene Farland,United States,US,-163.67045,64.56872,,no interior match,
+10209401,Meadow Grove Pit,United States,US,-134.59782,58.36085,,no interior match,
+10209415,Pasagshak Pit,United States,US,-152.45383,57.46332,,no interior match,
+10209442,Broome Pit,United States,US,-132.38104,56.45395,,no interior match,
+10209518,Schlosser,United States,US,-146.43003,60.77519,,no interior match,
+10209600,Corner Bay,United States,US,-135.1103,57.74143,,no interior match,
+10209628,Copper City,United States,US,-132.61259,55.13392,,no interior match,
+10209737,Point Howard Silver,United States,US,-135.07703,58.30304,,no interior match,
+10209803,A-J Mill Reclaim,United States,US,-134.39641,58.29555,,no interior match,
+10209905,Washington,United States,US,-131.76006,55.14974,,no interior match,
+10209922,Reynolds-Alaska,United States,US,-146.62894,60.88539,,no interior match,
+10210041,Middleton Beach Placers,United States,US,-146.34552,59.40786,,no interior match,
+10210130,Richie Pit,United States,US,-132.35744,56.36785,,no interior match,
+10210141,Rich Hill,United States,US,-132.3465,55.52583,,no interior match,
+10210160,Kern Creek,United States,US,-149.08591,60.91064,,no interior match,
+10258335,Traitors Cove,United States,US,-131.62679,55.69975,,no interior match,
+10216035,Dade Pit No. 12,United States,US,-80.18311,25.78368,,no interior match,
+10216125,Bellview Pit,United States,US,-87.1769,30.42773,,no interior match,
+10216224,Traprock Quarry,United States,US,-73.18644,41.10889,,no interior match,
+10216323,Unnamed Limestone Quarry,United States,US,-83.98411,29.68215,,no interior match,
+10218235,"Sherwood Quarries, Lower",United States,US,-68.66857,44.14465,,no interior match,
+10218360,Dredge Albatross,United States,US,-90.06819,30.24943,,no interior match,
+10218392,Starboard Quarry,United States,US,-67.39902,44.61074,,no interior match,
+10218489,Old Iron Mine,United States,US,-69.78801,43.84636,,no interior match,
+10218521,Lime Quarry,United States,US,-69.84501,43.81166,,no interior match,
+10218582,St. Helena Island Quarry,United States,US,-68.64627,44.13415,,no interior match,
+10218593,Maine Red Granite Company Quarry,United States,US,-67.156,45.13184,,no interior match,
+10218632,Crotch Island Quarry,United States,US,-68.66827,44.14135,,no interior match,
+10218641,Benvenue Quarry,United States,US,-68.67547,44.14435,,no interior match,
+10218681,Latty Brothers Quarry,United States,US,-68.65077,44.14305,,no interior match,
+10218684,Penobscot Unit,United States,US,-68.75497,44.42135,,no interior match,
+10223233,Clemente Sand Wash,United States,US,-75.51632,39.65422,,no interior match,
+10227437,No. 1 Pit & Plant,United States,US,-99.51755,27.49811,MX,different label,MX / MEX / Mexico
+10227926,Lone Star Industries Mine No 20,United States,US,-77.22829,37.32926,,no interior match,
+10228068,Jordan M K Estate Mine No 1,United States,US,-76.49907,37.25366,,no interior match,
+10228074,Lake Creek Pit,United States,US,-124.3227,48.27618,,no interior match,
+10228440,Gedney Hat Island Pit,United States,US,-122.32184,48.01151,,no interior match,
+10228501,Beekman Pit,United States,US,-123.07544,47.3512,,no interior match,
+10228736,Reef Point,United States,US,-122.71936,48.5426,,no interior match,
+10228780,Cliff Island Deposit,United States,US,-123.01437,48.5901,,no interior match,
+10228972,Sonny's Excavation Pit,United States,US,-122.72017,48.9979,CA,different label,CA / CAN / Canada
+10229105,Unnamed Pit,United States,US,-122.64047,48.9937,CA,different label,CA / CAN / Canada
+10229111,Langdon Deposit South Part,United States,US,-122.88127,48.6629,,no interior match,
+10230077,Arenero Isabela,United States,US,-67.03168,18.51205,PR,different label,PR / PRI / Puerto Rico
+10230328,Arenero Tallaboa,United States,US,-66.74417,18.02177,PR,different label,PR / PRI / Puerto Rico
+10230350,Cantera Mendez,United States,US,-66.07026,18.22456,PR,different label,PR / PRI / Puerto Rico
+10230484,Cantera Ballaja,United States,US,-67.14088,18.08757,PR,different label,PR / PRI / Puerto Rico
+10230600,Cantera Sumidero,United States,US,-66.13306,18.21236,PR,different label,PR / PRI / Puerto Rico
+10230619,Gravero Del Oeste,United States,US,-67.14338,18.14097,PR,different label,PR / PRI / Puerto Rico
+10230647,Sandy Point Pits,United States,US,-64.89113,17.68818,VI,different label,VI / VIR / United States Virgin Islands
+10231006,Ayala Deposit,Philippines,PH,121.9393,6.97091,,no interior match,
+10231013,Cikatova Deposit,Serbia,RS,20.86856,42.88202,XK,different label,XK / KOS / Kosovo
+10231040,Tumbagaan Island,Philippines,PH,120.29933,5.36107,,no interior match,
+10231246,Kambauk Mine,Burma,MM,97.49988,14.9168,,no interior match,
+10231425,Imotski Pomgard,Bosnia and Herzegovina,BA,17.21862,43.44877,HR,different label,HR / HRV / Croatia
+10231431,Nern Kai Khia,Thailand,TH,99.83312,11.8171,,no interior match,
+10231463,Puray Project,Philippines,PH,120.7493,14.70016,,no interior match,
+10231680,Algiers,Algeria,DZ,3.00181,36.83251,,no interior match,
+10231752,Quseir,Egypt,EG,34.33467,26.1661,,no interior match,
+10231816,Chelsan,"Korea, North",KP,123.99904,39.77692,,no interior match,
+10231901,Sln Nickel Mine,France,FR,166.43181,-22.26357,,no interior match,
+10231964,Ouinne,France,FR,166.66521,-21.99688,NC,different label,NC / NCL / New Caledonia
+10232057,Gargaresh,Libya,LY,12.96839,32.86594,,no interior match,
+10232060,Oyama/Naoetsu,Japan,JP,140.88196,36.91533,,no interior match,
+10232222,Nakety,France,FR,165.99853,-21.49691,NC,different label,NC / NCL / New Caledonia
+10232229,Pella East Mine,Namibia,NA,19.06158,-29.0566,ZA,different label,ZA / ZAF / South Africa
+10232333,Zequeira Quarry,United States,US,-65.95005,18.35815,PR,different label,PR / PRI / Puerto Rico
+10232342,Cantera Marueno,United States,US,-66.65087,18.05237,PR,different label,PR / PRI / Puerto Rico
+10232508,Siam Barite,Thailand,TH,100.43311,9.43394,,no interior match,
+10232830,Laidlaw Pit No. 3,United States,US,-88.04333,30.68852,,no interior match,
+10232879,Flamingo Dredge,United States,US,-88.01393,30.64192,,no interior match,
+10233102,Swede Creek,United States,US,-163.70105,64.56742,,no interior match,
+10233423,Pierre Dredge,United States,US,-88.04333,30.68852,,no interior match,
+10233614,El Capitan Marble Co.,United States,US,-133.34216,56.16783,,no interior match,
+10233707,Fairweather River Beach Sands,United States,US,-137.85774,58.7497,,no interior match,
+10233760,Cape Alitak,United States,US,-154.31302,56.84717,,no interior match,
+10233787,Olsen Quarry,United States,US,-132.91017,56.67054,,no interior match,
+10233803,It,United States,US,-132.47071,55.57863,,no interior match,
+10233806,A and J Pit,United States,US,-134.39091,58.29005,,no interior match,
+10233964,Erickson Quarry,United States,US,-132.92828,56.72334,,no interior match,
+10234006,Brady Glacier Outwash,United States,US,-136.62428,58.34551,,no interior match,
+10234027,Cape Kubugakli,United States,US,-155.0761,57.88267,,no interior match,
+10234243,Sealey-Davis,United States,US,-146.57006,61.12739,,no interior match,
+10234303,Zimovia Hwy-6 Mile Quarry,United States,US,-132.34354,56.39145,,no interior match,
+10236493,Pacific Beach Mining & Dredging Co,United States,US,-118.4556,33.96112,,no interior match,
+10237927,Morro Rock Quarry,United States,US,-120.86708,35.36887,,no interior match,
+10239779,Fej Hassen,Algeria,DZ,3.00181,36.83251,,no interior match,
+10240253,Dade Quarry No. 8,United States,US,-80.18311,25.78368,,no interior match,
+10240352,Leete Island Quarry,United States,US,-72.72512,41.26829,,no interior match,
+10240934,Manawainui Quarry,United States,US,-156.06334,21.12633,,no interior match,
+10242241,Golding's Quarry,United States,US,-69.77081,43.77496,,no interior match,
+10242249,High Isle Quarry,United States,US,-69.06078,44.01415,,no interior match,
+10242331,Black Island Mine,United States,US,-68.34685,44.18025,,no interior match,
+10242347,Moose-A-Bec Granite Quarry,United States,US,-67.55492,44.50214,,no interior match,
+10242358,Houle Pit,United States,US,-70.16612,43.46856,,no interior match,
+10242376,Ryan-Parker Quarry,United States,US,-68.66997,44.13915,,no interior match,
+10242498,Fort Fairfield Marl Pit,United States,US,-67.7993,46.84164,CA,different label,CA / CAN / Canada
+10242760,Basin Quarry,United States,US,-69.84381,43.80716,,no interior match,
+10242796,Emerson Mine,United States,US,-68.77327,44.40995,,no interior match,
+10242905,Trott Cove Mine,United States,US,-69.80111,43.93856,,no interior match,
+10243166,Joppa Pit and Mill,United States,US,-76.35045,39.40142,,no interior match,
+10247439,Eagle Mine,United States,US,-108.21501,31.75204,MX,different label,MX / MEX / Mexico
+10248731,Boyd Pit,United States,US,-76.81029,34.9695,,no interior match,
+10250500,"C & G Construction, Inc., Pit",United States,US,-71.33278,41.44998,,no interior match,
+10251709,Del Rio Pit and Plant,United States,US,-100.96729,29.35414,MX,different label,MX / MEX / Mexico
+10252494,Pit No. 3,United States,US,-76.48297,37.24726,,no interior match,
+10252637,Blossom Brothers Pit,United States,US,-122.59904,47.6195,,no interior match,
+10252664,Mcneil Island Gravel Pit,United States,US,-122.65563,47.197,,no interior match,
+10252688,Sucia Island Quarries,United States,US,-122.90657,48.7573,,no interior match,
+10252865,Imperial Lime Co. Quarry,United States,US,-123.00187,48.6581,,no interior match,
+10252966,Lone Star Mine,United States,US,-118.60356,48.99598,CA,different label,CA / CAN / Canada
+10253170,Gravel Pit,United States,US,-122.56654,47.6873,,no interior match,
+10254903,Gravero Palo Seco,United States,US,-65.91915,18.00927,PR,different label,PR / PRI / Puerto Rico
+10254941,Gravero Jacaguas,United States,US,-66.53057,18.05287,PR,different label,PR / PRI / Puerto Rico
+10255051,Cantera Perez,United States,US,-65.84775,18.16376,PR,different label,PR / PRI / Puerto Rico
+10255157,Cantera San Isidro,United States,US,-65.89025,18.40425,PR,different label,PR / PRI / Puerto Rico
+10255194,Cantera Santana,United States,US,-66.65277,18.44395,PR,different label,PR / PRI / Puerto Rico
+10255221,Gravero Roig,United States,US,-65.87695,18.06507,PR,different label,PR / PRI / Puerto Rico
+10255231,Picheto Flores Sand & Gravel,United States,US,-67.11778,18.27376,PR,different label,PR / PRI / Puerto Rico
+10255258,Planta Arena,United States,US,-65.94055,18.19986,PR,different label,PR / PRI / Puerto Rico
+10255299,Cantera Ferrer Quarry,United States,US,-66.13836,18.34595,PR,different label,PR / PRI / Puerto Rico
+10255340,Cantero San Antonio,United States,US,-66.13636,18.33535,PR,different label,PR / PRI / Puerto Rico
+10255356,Arenero Morovis,United States,US,-66.44116,18.31566,PR,different label,PR / PRI / Puerto Rico
+10255406,Sand & Aggregates Plant & Quarry,United States,US,-66.32026,18.44875,PR,different label,PR / PRI / Puerto Rico
+10255412,Brenero De Rio Abajo,United States,US,-66.70387,18.28646,PR,different label,PR / PRI / Puerto Rico
+10255424,Cantera Yavrel,United States,US,-66.06056,18.01127,PR,different label,PR / PRI / Puerto Rico
+10255546,Gravero Arenas Del Rio,United States,US,-66.00025,18.25006,PR,different label,PR / PRI / Puerto Rico
+10255570,Gravero Pedrito,United States,US,-66.47027,18.35145,PR,different label,PR / PRI / Puerto Rico
+10255584,Jose Antonio Moreno Concentrator,Chile,CL,-70.56955,-25.3975,,no interior match,
+10255854,Evans Head,Australia,AU,153.41527,-29.17974,,no interior match,
+10255950,Petit Mineurs Small Miners,France,FR,167.01521,-22.23018,NC,different label,NC / NCL / New Caledonia
+10255972,Rezende,Zimbabwe,ZW,32.70962,-18.88025,MZ,different label,MZ / MOZ / Mozambique
+10255987,Oman Chromite,Oman,OM,56.75093,24.41605,,no interior match,
+10256065,Atlas,Philippines,PH,120.79931,10.50056,,no interior match,
+10256074,Venturi Asmara,Ethiopia,ET,37.51123,15.01635,ER,different label,ER / ERI / Eritrea
+10256189,Chavara Irel,India,IN,76.50041,8.9507,,no interior match,
+10256216,Moneocgmc,France,FR,165.48183,-21.14692,NC,different label,NC / NCL / New Caledonia
+10256299,Ouansimi,Morocco,MA,-6.84829,34.03276,,no interior match,
+10256524,Gravero Sureste,United States,US,-66.29366,17.98927,PR,different label,PR / PRI / Puerto Rico
+10257778,Outer Submarine Beach,United States,US,-165.46997,64.51178,,no interior match,
+10257782,Gull Dredge,United States,US,-88.00503,30.58332,,no interior match,
+10258164,Lituya Bay Beach Placer,United States,US,-137.68543,58.6219,,no interior match,
+10258243,McGraw's Granite Creek Quarry,United States,US,-135.37887,57.10391,,no interior match,
+10258295,Labouchere Bay Pit No. 2,United States,US,-133.62828,56.30613,,no interior match,
+10258306,Sealy-Davis,United States,US,-146.56866,61.12929,,no interior match,
+10258349,Coronation Island,United States,US,-134.34498,55.91391,,no interior match,
+10258401,Marble Island,United States,US,-133.46516,55.99442,,no interior match,
+10258442,Girdwood State Pit,United States,US,-149.14701,60.93984,,no interior match,
+10258471,Five Mile Pit,United States,US,-132.92688,56.72334,,no interior match,
+10258476,Falls Creek Quarry,United States,US,-132.92407,56.68304,,no interior match,
+10258486,Carlanna Creek Quarry,United States,US,-131.69897,55.35944,,no interior match,
+10258513,Labouchere Bay,United States,US,-133.61018,56.29553,,no interior match,
+10258612,Rarem Association,United States,US,-137.69383,58.6694,,no interior match,
+10258676,Nuka Bay,United States,US,-150.61923,59.55279,,no interior match,
+10258718,Goldwin,United States,US,-136.33675,57.99411,,no interior match,
+10258759,Castle Island Mine,United States,US,-133.16438,56.65394,,no interior match,
+10258790,Neka Bay,United States,US,-135.55203,58.01642,,no interior match,
+10262365,Casey,United States,US,-122.32275,37.59021,,no interior match,
+10264602,Millstone Quarry,United States,US,-72.16451,41.30779,,no interior match,
+10264715,Coralles Quarry,United States,US,-67.13028,18.45485,PR,different label,PR / PRI / Puerto Rico
+10264755,Brookman Quarry,United States,US,-64.88553,18.33395,VI,different label,VI / VIR / United States Virgin Islands
+10264783,Grassy Key Pit,United States,US,-80.98593,24.75652,,no interior match,
+10264905,Hoadley Hoadly Neck Quarries,United States,US,-72.73422,41.26059,,no interior match,
+10266796,Bay Sainte Elaine Dome,United States,US,-90.6645,29.16217,,no interior match,
+10266821,Golden Circle Mine,United States,US,-68.15935,44.48024,,no interior match,
+10266942,Deer Isle Mine Prospect,United States,US,-68.73407,44.22215,,no interior match,
+10267149,Clark Island Quarry,United States,US,-69.17908,43.98435,,no interior match,
+10267340,Black Island Quarries,United States,US,-68.34045,44.17855,,no interior match,
+10267395,Minerva Cove Quarry,United States,US,-67.54462,44.50914,,no interior match,
+10271481,American Mine,United States,US,-108.21201,31.75154,MX,different label,MX / MEX / Mexico
+10273312,Trask Pit,United States,US,-77.94002,34.06323,,no interior match,
+10275634,Dolores Ranch Pit,United States,US,-99.72535,27.6809,MX,different label,MX / MEX / Mexico
+10276493,Unnamed Gravel Pit,United States,US,-77.05278,38.39504,,no interior match,
+10278404,Lummi Island Quarry,United States,US,-122.63096,48.6798,,no interior match,
+10278705,Cantera Matoc,United States,US,-66.24886,18.41815,PR,different label,PR / PRI / Puerto Rico
+10278741,Cantera Caribe,United States,US,-67.13948,18.44425,PR,different label,PR / PRI / Puerto Rico
+10278768,Cantera La Rita,United States,US,-66.56887,18.06347,PR,different label,PR / PRI / Puerto Rico
+10278807,Canarico Mine,United States,US,-66.48367,18.08177,PR,different label,PR / PRI / Puerto Rico
+10278890,Cantera Rivera,United States,US,-66.45977,18.08127,PR,different label,PR / PRI / Puerto Rico
+10279008,Cantera Rio Hondo,United States,US,-66.16026,18.41125,PR,different label,PR / PRI / Puerto Rico
+10279029,Gravero Las Bombas,United States,US,-66.13136,18.34035,PR,different label,PR / PRI / Puerto Rico
+10279295,Gravero Gravarena,United States,US,-66.48087,18.36255,PR,different label,PR / PRI / Puerto Rico
+10279323,Arenero La Duente,United States,US,-67.15168,18.25566,PR,different label,PR / PRI / Puerto Rico
+10279355,Cantera Guzman,United States,US,-66.76137,18.42875,PR,different label,PR / PRI / Puerto Rico
+10279386,Ma Petit Island,Burma,MM,98.66655,9.91729,TH,different label,TH / THA / Thailand
+10279412,Kechaung Mine,Burma,MM,97.49988,14.75012,,no interior match,
+10279463,Anchieta,Brazil,BR,-40.54888,-20.79744,,no interior match,
+10279473,Palauk Area Mines,Burma,MM,99.49983,12.66702,TH,different label,TH / THA / Thailand
+10279531,Naco,Mexico,MX,-109.94895,31.33485,US,different label,US / USA / United States of America
+10279589,Krasnooktyabrsk,Kazakhstan,KZ,61.16791,51.33124,RU,different label,RU / RUS / Russia
+10279624,Laft,Iran,IR,55.76767,26.89917,,no interior match,
+10279665,Manavalakkurichi Area Beach Depos,India,IN,77.30039,8.13078,,no interior match,
+10279724,Olympias,Greece,GR,23.83507,40.59875,,no interior match,
+10279830,West Turgay,Kazakhstan,KZ,62.50123,53.89789,RU,different label,RU / RUS / Russia
+10279834,Viliki Majdan,Bosnia and Herzegovina,BA,19.33523,44.33201,RS,different label,RS / SRS / Serbia
+10279915,Condestable,Peru,PE,-76.79974,-12.99782,,no interior match,
+10279966,Leposavicu Complex,Serbia,RS,20.91857,42.93202,XK,different label,XK / KOS / Kosovo
+10280026,Esperanza,Bolivia,BO,-69.23764,-16.3119,PE,different label,PE / PER / Peru
+10280185,Surigao Nickel Project,Philippines,PH,125.36922,9.52067,,no interior match,
+10280193,Tambao Mine,Burkina Faso,BF,0.50149,14.85049,NE,different label,NE / NER / Niger
+10280230,Chintinging Iron Mine,China,CN,121.49921,29.49892,,no interior match,
+10280476,Mostaganem,Algeria,DZ,0.00317,35.89929,,no interior match,
+10280489,Elba Area,Egypt,EG,36.16821,22.91632,,no interior match,
+10280546,Ismail Taght,Algeria,DZ,2.69819,36.69922,,no interior match,
+10280736,Narai Dredge,Thailand,TH,98.16657,8.33405,,no interior match,
+10280976,Stonington Quarry,United States,US,-68.60746,44.13965,,no interior match,
+10281117,Cantera La Monserrate,United States,US,-67.12508,18.14207,PR,different label,PR / PRI / Puerto Rico
+10281236,Arenero Calabazas,United States,US,-65.90635,18.05847,PR,different label,PR / PRI / Puerto Rico
+10281917,Ryan Creek,United States,US,-163.80045,64.57792,,no interior match,
+10282462,Cliff Mine,United States,US,-146.56366,61.12239,,no interior match,
+10282470,Sand Point,United States,US,-160.51492,55.30984,,no interior match,
+10282528,Erwin Pit No. 2,United States,US,-134.58922,58.36145,,no interior match,
+10282558,Steelhead Creek Beach Sands,United States,US,-137.55632,58.5853,,no interior match,
+10282587,View Cove,United States,US,-133.0143,55.08142,,no interior match,
+10282650,Boulder Creek,United States,US,-133.74166,57.83305,,no interior match,
+10282738,Cube,United States,US,-146.53536,61.13069,,no interior match,
+10282794,Smiley's Cannery Quarry,United States,US,-131.69757,55.35834,,no interior match,
+10282817,Harvey Lake,United States,US,-133.03247,56.56364,,no interior match,
+10282872,Sudnikovick Quarry,United States,US,-135.40197,57.10801,,no interior match,
+10282898,Marble and Orr Islands,United States,US,-133.42685,55.95802,,no interior match,
+10283042,Goldstream,United States,US,-131.63427,55.30584,,no interior match,
+10283083,Radio,United States,US,-136.14373,57.69001,,no interior match,
+10283086,Point Astley,United States,US,-133.63525,57.70975,,no interior match,
+10283088,Salmon Creek Pit,United States,US,-134.47281,58.33165,,no interior match,
+10283095,State Pit 74179 Adl,United States,US,-132.35744,56.35805,,no interior match,
+10283119,Alaska Homestake Mine,United States,US,-148.2701,61.08266,,no interior match,
+10285507,Angel Island Dredge,United States,US,-122.45105,37.8499,,no interior match,
+10285524,Pebbly Beach Quarry,United States,US,-118.30589,33.31894,,no interior match,
+10286490,Unnamed Location,United States,US,-122.41274,37.26681,,no interior match,
+10286500,Ideal Cement Co.,United States,US,-122.18774,37.59181,,no interior match,
+10288705,Clarks Sand Co. Pensacola Mine,United States,US,-87.2653,30.39133,,no interior match,
+10288809,Big Pine Key Quarry,United States,US,-81.34454,24.66902,,no interior match,
+10289444,Shoreline Washed Sandstone,United States,US,-72.59532,41.27919,,no interior match,
+10291277,Dredge Chickasaw,United States,US,-90.06148,30.34603,,no interior match,
+10291317,Minerva Cove Quarry,United States,US,-67.53932,44.51434,,no interior match,
+10291323,Look Brothers Quarry,United States,US,-67.56352,44.63244,,no interior match,
+10291373,Pentagoet Mine,United States,US,-68.77187,44.41245,,no interior match,
+10291493,Calvin Ames Quarry,United States,US,-68.65046,44.15685,,no interior match,
+10298462,Bolon Island,United States,US,-124.1012,43.7145,,no interior match,
+10300779,Hayes Pit,United States,US,-76.50577,37.24726,,no interior match,
+10301202,Chickahominy Pit,United States,US,-76.88358,37.25896,,no interior match,
+10301572,Cascade Tracts,United States,US,-122.93684,47.4084,,no interior match,
+10302009,Elkins Pit,United States,US,-122.74205,48.0256,,no interior match,
+10302048,Waterman Quarry,United States,US,-122.57453,47.5756,,no interior match,
+10302062,Beacon Point,United States,US,-122.66906,48.5673,,no interior match,
+10302104,Reid Harbor Quarries,United States,US,-123.19068,48.6687,,no interior match,
+10302941,Arenero Forester-Aguadilla,United States,US,-67.04198,18.51535,PR,different label,PR / PRI / Puerto Rico
+10302961,Cantera Jayuya,United States,US,-66.76057,18.42845,PR,different label,PR / PRI / Puerto Rico
+10303014,Planta No 1 Juan Diaz,United States,US,-66.47257,18.07347,PR,different label,PR / PRI / Puerto Rico
+10303084,Cantera Collores,United States,US,-66.54117,18.09487,PR,different label,PR / PRI / Puerto Rico
+10303224,Arenero Bermudez,United States,US,-67.01008,18.50895,,no interior match,
+10303405,Vega Baja Sand Plant,United States,US,-66.43366,18.44455,PR,different label,PR / PRI / Puerto Rico
+10303514,Arena Tesoro Escondido,United States,US,-65.96055,18.21596,PR,different label,PR / PRI / Puerto Rico
+10303635,Cantera Diaz,United States,US,-66.01725,18.33235,PR,different label,PR / PRI / Puerto Rico
+10303640,Los Cocos Mine,United States,US,-66.24666,18.37705,PR,different label,PR / PRI / Puerto Rico
+10303785,Cutter Cove,Chile,CL,-73.49944,-53.16482,,no interior match,
+10303788,Kankoy Yomra,Turkey,TR,39.90152,40.96521,,no interior match,
+10303799,Ino-Capayang,Philippines,PH,121.89928,13.20031,,no interior match,
+10303842,Pomalaa - Aneka Tambang,Indonesia,ID,120.99933,-3.99801,,no interior match,
+10303879,Karathuri Mines,Burma,MM,99.08314,9.91729,TH,different label,TH / THA / Thailand
+10303955,"Lautin, Municipality of Baybay, L",Philippines,PH,124.79923,10.68385,,no interior match,
+10303951,Cia National Grafite,Brazil,BR,-40.11558,-20.46415,,no interior match,
+10303956,Phangnga Suction Boats,Thailand,TH,98.16657,8.50073,,no interior match,
+10304138,Stari Trg,Serbia,RS,20.83517,42.91542,XK,different label,XK / KOS / Kosovo
+10304156,Nern Paw,Thailand,TH,99.83312,11.8171,,no interior match,
+10304248,Kai Thi Thee Point,Thailand,TH,100.8031,12.71532,,no interior match,
+10304253,Basay,Philippines,PH,122.75257,9.26069,,no interior match,
+10304319,Pachaung Mine,Burma,MM,97.49988,14.75012,,no interior match,
+10304393,Medaw Kanbay Mine,Burma,MM,97.66658,14.83341,,no interior match,
+10304560,Marampa,Sierra Leone,SL,-13.2986,8.70099,,no interior match,
+10304642,Asmaradebara,Ethiopia,ET,38.75121,15.00025,ER,different label,ER / ERI / Eritrea
+10304778,Swartkoppies Mine,Namibia,NA,19.05158,-29.0566,ZA,different label,ZA / ZAF / South Africa
+10304782,Minamata,Japan,JP,130.06567,32.1155,,no interior match,
+10304857,Le Kouif,Algeria,DZ,8.33176,35.49809,TN,different label,TN / TUN / Tunisia
+10305104,Azegurazegour,Morocco,MA,-6.84829,34.03276,,no interior match,
+10305708,New England Quarry,United States,US,-67.54372,44.50854,,no interior match,
+10306254,Leisey Shell - Leisey Shell Pit,United States,US,-82.49153,27.70558,,no interior match,
+10306264,Caloosa Shell Corp. - Concord Pit,United States,US,-82.4932,27.69864,,no interior match,
+10306288,Henry Fischer and Son Sand Co. -Yellow Sand Pit,United States,US,-80.39564,27.76558,,no interior match,
+10306409,Upper Keys Marine Constr. - Noel Pit,United States,US,-80.41647,25.10873,,no interior match,
+10306420,F&W Mines - Hwy 520 Mine,United States,US,-80.75065,28.51833,,no interior match,
+10306814,Golden Circle Mine,United States,US,-68.15563,44.47693,,no interior match,
+10306869,Jonesport Mine,United States,US,-67.55535,44.61316,,no interior match,
+10306871,Young's Point Prospect,United States,US,-67.0956,44.88927,,no interior match,
+10306873,Eagle Island,United States,US,-67.75421,44.50127,,no interior match,
+10306885,Johnson Silver and Copper Mine,United States,US,-67.19515,44.65431,,no interior match,
+10306887,Denbow Point Mine,United States,US,-67.10227,44.8907,,no interior match,
+10307225,Unnamed (on Salt Island),United States,US,-174.64234,52.16895,,no interior match,
+10307245,Yakataga (between Cape Yakataga and White River),United States,US,-142.32476,60.05795,,no interior match,
+10307246,Yakataga (east of White River),United States,US,-142.13415,60.03155,,no interior match,
+10307814,Unnamed (Gulf of Alaska coast),United States,US,-137.66213,58.6097,,no interior match,
+10307886,Middleton Island,United States,US,-146.36712,59.40776,,no interior match,
+10308052,Unnamed (along Harvey Creek),United States,US,-133.06587,56.56674,,no interior match,
+10308262,Koyana Creek,United States,US,-163.67025,64.57032,,no interior match,
+10308263,Eldorado Creek,United States,US,-163.76725,64.58232,,no interior match,
+10308292,Bluff,United States,US,-163.75925,64.57032,,no interior match,
+10308293,Bluff,United States,US,-163.75225,64.57032,,no interior match,
+10308314,Ryan Creek,United States,US,-163.80025,64.57832,,no interior match,
+10308481,"Unnamed  (Gulf of Alaska beaches, Yakutat quadrangle segment)",United States,US,-139.62224,59.44968,,no interior match,
+10308683,Alaska Garnet,United States,US,-132.36285,56.57375,,no interior match,
+10308918,Lituya Bay Gold Mining Co.,United States,US,-137.76214,58.7067,,no interior match,
+10308966,Submarine Beach,United States,US,-165.47177,64.51108,,no interior match,
+10308982,Castle Island,United States,US,-133.16488,56.65274,,no interior match,
+10309009,Daniels Creek,United States,US,-163.75225,64.57332,,no interior match,
+10309034,Yakutat Beach,United States,US,-139.74825,59.49968,,no interior match,
+10400558,Frontier,Congo (Kinshasa),CD,28.4745,-12.7278,ZM,different label,ZM / ZMB / Zambia
+60000168,San Antonio Del Rio Placers,Bolivia,BO,-65.33276,-9.74794,BR,different label,BR / BRA / Brazil
+60000534,Vatomandry-Area,Madagascar,MG,49.01776,-19.34681,,no interior match,
+60000589,Kosovo Mines,Serbia,RS,21.05185,42.46543,XK,different label,XK / KOS / Kosovo
+60000606,Surigao District,Philippines,PH,125.61591,9.85064,,no interior match,
+60000607,Orsk Combine,"Russia, Kazakhstan",,58.58459,51.21467,RU,source has no single label,RU / RUS / Russia
+60000619,Canala-Bogota Mining District,France,FR,166.19852,-21.51361,,no interior match,
+60000621,Kaala-Gomen Mining District,France,FR,164.36524,-20.61364,NC,different label,NC / NCL / New Caledonia
+60000622,Kouaoua (Nmc) Mining District,France,FR,165.74852,-21.39691,NC,different label,NC / NCL / New Caledonia
+60000623,Kouaoua (Sln) Mining District,France,FR,165.74852,-21.44691,NC,different label,NC / NCL / New Caledonia
+60000624,Moneo Mining District,France,FR,165.48183,-21.14692,NC,different label,NC / NCL / New Caledonia
+60000625,Nakety (Cgmc) Mining District,France,FR,166.09852,-21.5302,NC,different label,NC / NCL / New Caledonia
+60000626,Nakety (Noumea Nickel) Mining District,France,FR,166.03182,-21.5469,NC,different label,NC / NCL / New Caledonia
+60000627,Nepoui Mining District,France,FR,164.71523,-21.3136,,no interior match,
+60000628,N'Goye Mining District,France,FR,166.44851,-21.83019,NC,different label,NC / NCL / New Caledonia
+60000629,Ouaco Mining District,France,FR,164.48184,-20.74693,NC,different label,NC / NCL / New Caledonia
+60000630,Ouinne Mining District,France,FR,166.66521,-21.96359,NC,different label,NC / NCL / New Caledonia
+60000632,Poro Mining District,France,FR,166.13182,-21.7136,NC,different label,NC / NCL / New Caledonia
+60000633,Port Bouquet Mining District,France,FR,166.29852,-21.44691,,no interior match,
+60000635,Poya Mining District,France,FR,165.14853,-21.34691,NC,different label,NC / NCL / New Caledonia
+60000636,Thio-Ningua Mining District,France,FR,166.18182,-21.6802,NC,different label,NC / NCL / New Caledonia
+60000637,Thio-Plateau Mining District,France,FR,166.16522,-21.6136,NC,different label,NC / NCL / New Caledonia
+60000638,Thio-Mission Mining District,France,FR,166.24852,-21.6302,NC,different label,NC / NCL / New Caledonia
+60000707,Christmas Island,Australia,AU,105.66638,-10.49741,CX,different label,CX / CXR / Christmas Island
+60000762,Umgababa Deposit,South Africa,ZA,30.85147,-30.12973,,no interior match,
+60000790,Barrytown,New Zealand,NZ,171.3148,-42.2298,,no interior match,
+60000791,North Stradbroke Island,Australia,AU,153.44861,-25.57989,,no interior match,
+60000809,Pulmoddai Deposit,Sri Lanka,LK,80.9503,8.95069,,no interior match,
+60000832,Umbababa,South Africa,ZA,30.85147,-30.12973,,no interior match,
+60000861,Cape Morgan Deposit,South Africa,ZA,28.36824,-32.69638,,no interior match,
+60000862,Pulmoddai,Sri Lanka,LK,80.9503,8.95069,,no interior match,
+60001088,Kara-Bagaz-Gol Gulf,Turkmenistan,TM,53.50121,40.99835,,no interior match,
+60001478,St. Elie,France,FR,-53.2836,4.66414,GF,different label,GF / GUF / French Guiana
+60001545,Fortaleza,Brazil,BR,-38.53752,-3.6899,,no interior match,
+60001695,Surigao District,Philippines,PH,125.61591,9.85064,,no interior match,
+60001852,Kouaoua,France,FR,165.74852,-21.39691,NC,different label,NC / NCL / New Caledonia

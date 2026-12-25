@@ -39,9 +39,11 @@ for key,p in zip(extra_ids,m['extra']):
     p[0]=positions[key]
 assert not any(r[7].startswith(('BC-','ON-','NODD-')) for r in m['rows'])
 import kukulbey
-assert m['world']==kukulbey.coverage(m['rows'])
-assert len(m['rows'])==263478
-assert sum(r[3] not in ('United States','') for r in m['rows'])==114643
+original=kukulbey.coverage(m['rows'])
+assert [{k:r[k] for k in original[0]} for r in m['world'][:-1]]==original
+assert m['world'][-1]['code']=='XK' and sum(r['yearbook_rows'] for r in m['world'])==7964
+assert len(m['rows'])==263481
+assert sum(r[3] not in ('United States','') for r in m['rows'])==114646
 store('mines.gz',m)
 base=json.loads(Path('catalog.json').read_bytes())['sites']
 n=read('network.gz')
@@ -87,7 +89,7 @@ def project():
         pairs=len(pairs),strict_pairs=len(strict),sources=len(roles),votes=votes,connected=len({x for p in pairs for x in p}),
         study_sites=len(leads),study_links=sum(r[2]for v in leads.values()for r in v),
         unique_study_rows=len({(src,loc) for v in leads.values() for _,src,_,_,allowed in v for loc in allowed}))
-    assert sum(len(v) for v in growth.values())==stats['growth']['claims']==272
+    assert sum(len(v) for v in growth.values())==stats['growth']['claims']==280
     assert all(row[4]!='NODD' for row in extra)
     assert not any(mine and i>=len(base) and extra[i-len(base)][4] in skip for i,mine,ids in records)
     return dict(terms=terms,records=records,extra=extra,growth=growth,leads=leads,checks=n['checks'],stats=stats)
@@ -95,7 +97,7 @@ public=project()
 store('network.gz',public)
 subprocess.run(['node','build.cjs','--public'],check=True)
 manifest=dict(separate_openings=len(m['openings']),mine_records=len(m['rows']),positions=len(m['rows'])+len(m['extra']),non_US=sum(r[3] not in ('United States','') for r in m['rows']),excluded_inventories=sorted(skip),
-    audits={name:sha(Path('../..')/name) for name in ('Vugg-Mediation.json','Mediation.md','Vugg-Selenite.json','Selenite-handoff.md','Vugg-Tsumeb.json','Vugg-Tsumeb-water.csv','Tsumeb-handoff.md','Vugg-salinity-replays.json','Vugg-salinity-followup.json','Vugg-salinity-audit.csv','Vugg-salinity-events.csv','Vugg-Grimsel-salinity.json','Vugg-Grimsel-elements.csv','Vugg-Grimsel-path.csv','Vugg-Grimsel-ratios.csv','Vugg-Machow.csv','Vugg-broth-ratios.csv','Vugg-anchor-chemistry.csv','Vugg-Naica-water.csv','Vugg-Pennines.csv','Vugg-broth-audit.csv','Vugg-Australia.csv','Vugg-workings.csv','Vugg-workings-review.csv','Vugg-France.csv','Vugg-Sweden.csv','Vugg-Sweden-sources.csv','Vugg-Spain-review.csv','Vugg-Spain-surveys.csv','Vugg-Castilla-Leon.csv','Vugg-Cantabrian.csv','Vugg-Spain-leads.csv','Vugg-Ayala.csv','Vugg-Spain-overlaps.csv','Vugg-Kukulbey-mines.csv','Vugg-Bukuka-trace.csv','Vugg-Kukulbey.csv','Vugg-country-coverage.csv','Vugg-Portugal.csv','Vugg-CVC-workings.csv','Vugg-Canada-900A.csv','Vugg-Nova-Scotia.csv','Vugg-Nova-openings.csv','Vugg-Spain-UTM.csv','Vugg-South-Australia.csv','Vugg-copper-audit.csv','Vugg-Corrida.csv','Vugg-noble-gases.csv','Vugg-90-search.csv','Vugg-screen-inputs.csv','Vugg-screen-hits.csv','Vugg-Ireland.csv','Vugg-fluid-audit.csv','Vugg-vent-review.csv','Vugg-vent-held.csv','Vugg-water-check.csv','Vugg-regional-check.csv','Vugg-Victoria.csv','Vugg-growth-chemistry.csv','Vugg-paragenesis.csv','Vugg-facilities.csv','Vugg-regional-sources.csv','Vugg-sources.csv','Vugg-study-localities.csv')},
+    audits={name:sha(Path('../..')/name) for name in ('Vugg-Mediation.json','Mediation.md','Vugg-Selenite.json','Selenite-handoff.md','Vugg-Tsumeb.json','Vugg-Tsumeb-water.csv','Tsumeb-handoff.md','Vugg-salinity-replays.json','Vugg-salinity-followup.json','Vugg-salinity-audit.csv','Vugg-salinity-events.csv','Vugg-Grimsel-salinity.json','Vugg-Grimsel-elements.csv','Vugg-Grimsel-path.csv','Vugg-Grimsel-ratios.csv','Vugg-Machow.csv','Vugg-broth-ratios.csv','Vugg-anchor-chemistry.csv','Vugg-Naica-water.csv','Vugg-Pennines.csv','Vugg-broth-audit.csv','Vugg-Australia.csv','Vugg-workings.csv','Vugg-workings-review.csv','Vugg-France.csv','Vugg-Sweden.csv','Vugg-Sweden-sources.csv','Vugg-Spain-review.csv','Vugg-Spain-surveys.csv','Vugg-Castilla-Leon.csv','Vugg-Cantabrian.csv','Vugg-Spain-leads.csv','Vugg-Ayala.csv','Vugg-Spain-overlaps.csv','Vugg-Kukulbey-mines.csv','Vugg-Bukuka-trace.csv','Vugg-Kukulbey.csv','Vugg-country-coverage.csv','Vugg-Greenland.csv','Vugg-Yearbook.csv','Vugg-point-review.csv','Vugg-Ivigtut.csv','Vugg-Portugal.csv','Vugg-CVC-workings.csv','Vugg-Canada-900A.csv','Vugg-Nova-Scotia.csv','Vugg-Nova-openings.csv','Vugg-Spain-UTM.csv','Vugg-South-Australia.csv','Vugg-copper-audit.csv','Vugg-Corrida.csv','Vugg-noble-gases.csv','Vugg-90-search.csv','Vugg-screen-inputs.csv','Vugg-screen-hits.csv','Vugg-Ireland.csv','Vugg-fluid-audit.csv','Vugg-vent-review.csv','Vugg-vent-held.csv','Vugg-water-check.csv','Vugg-regional-check.csv','Vugg-Victoria.csv','Vugg-growth-chemistry.csv','Vugg-paragenesis.csv','Vugg-facilities.csv','Vugg-regional-sources.csv','Vugg-sources.csv','Vugg-study-localities.csv')},
     network=public['stats'],archive_sha256=sha('../../index.html'),
     payload_sha256={k:sha((out if k in ('network.gz','mines.gz') else Path('.'))/k)for k in ['mines.gz','network.gz','catalog.gz','supplement.gz']})
 Path('../../provenance.json').write_text(json.dumps(manifest,indent=2)+'\n',encoding='utf8')

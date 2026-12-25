@@ -33,6 +33,8 @@ def collect():
     pervomaiskoe()
     import kukulbey
     kukulbey.collect()
+    import ivigtut
+    ivigtut.collect()
     shulu()
     kola()
     hadamengou()

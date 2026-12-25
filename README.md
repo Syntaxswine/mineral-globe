@@ -8,7 +8,11 @@ Spin the globe by dragging. Zoom with the wheel or two fingers. Gold dots show o
 
 ## World coverage and the Bukuka archive
 
-[Browse 249 countries and territories](https://syntaxswine.github.io/mineral-globe/#coverage) by number of records, contributing inventories and missing commodities. [The public register](Vugg-country-coverage.csv) has **160 labels with records and 89 without**. A blank can reflect the reporting geography. No country is marked complete.
+[Compare source labels, map positions and yearbook records](https://syntaxswine.github.io/mineral-globe/#coverage). Of 249 countries and territories, **161** have a public inventory label, **169** have mapped interiors and **162** have 2024 yearbook listings. Kosovo has a separate supplemental row. The [country register](Vugg-country-coverage.csv) has **69** reference labels without evidence in any of the three views. None are marked complete.
+
+[Search the 2024 USGS yearbook](https://syntaxswine.github.io/mineral-globe/#yearbook) by company, locality, commodity or facility ID. [7,964 commodity entries](Vugg-Yearbook.csv) cover 6,380 IDs. Two have reviewed positions in [Greenland](Vugg-Greenland.csv). The other 6,378 remain unplaced in this inventory. Compare [1,979 map exceptions](Vugg-point-review.csv) with the [selection and location rules](Vugg-methods.md#world-coverage-by-source-label).
+
+[Inspect Ivigtut’s 17 fluid groups](https://syntaxswine.github.io/mineral-globe/#ivigtut). Quartz overgrew siderite fragments, but we cannot link that event to a specific leachate. The [reported concentrations](Vugg-Ivigtut.csv) depend on average salinity. The indexed table is preserved for checking against the original PDF, which remains unavailable locally.
 
 [Follow pit 18 at Bukuka](https://syntaxswine.github.io/mineral-globe/#bukuka). A 1964 figure identifies **sample 3/56** from pit 18. The 2019 quartz sample Buk-4 shares a mineral association, but the paper gives no working number. Compare [the archive](Vugg-Bukuka-trace.csv), [three historical tungsten workings](Vugg-Kukulbey-mines.csv) and [23 inclusion groups](Vugg-Kukulbey.csv) with the [evidence and limitations](Vugg-methods.md#bukuka-and-the-kukulbey-district). Gas identifications are qualitative. The pins represent study areas.
 
@@ -101,9 +105,9 @@ Open **Check precursor broths** and pick a scenario. Every initial field has a f
 
 ## Coverage
 
-The public snapshot includes **263,478 mine and quarry records**, of which **114,643** have an identified country outside the US. One has no country. Survey coverage is uneven. Records can overlap across inventories. An abandoned or historic working may lack evidence of production. Blank commodities and dates remain unknown.
+The public snapshot includes **263,481 mine and quarry records**, of which **114,646** have an identified country outside the US. One has no country. Survey coverage is uneven. Records can overlap across inventories. An abandoned or historic working may lack evidence of production. Blank commodities and dates remain unknown.
 
-There are **272 reviewed growth observations across 128 mineral pairs and 51 records**. Each arrow has a local scope. A plus sign leaves the order unresolved. Some claims share a source passage. The 529 growth links include 245 rows with an identifiable host stage. Trapping can occur after host growth. No simulator recipes were changed.
+There are **280 reviewed growth observations across 134 mineral pairs and 52 records**. Each arrow has a local scope. A plus sign leaves the order unresolved. Some claims share a source passage. The 529 growth links include 245 rows with an identifiable host stage. Trapping can occur after host growth. No simulator recipes were changed.
 
 Of **184 simulator entries**, 91 have host-specific observations, eight have only pooled evidence and 85 still lack a linked study. Just 32 have numeric analyte data of any kind. The [90-mineral review](Vugg-90-search.csv) adds native copper gas chemistry from Russia, a tennantite observation without chemistry and mixed USGS extracts involving bismuthinite, marcasite and chalcocite. None establishes a dissolved broth. Search results include incomplete coverage and the [reasons for exclusions](Vugg-screen-hits.csv).
 

@@ -34,10 +34,12 @@ def verify_public():
     data = json.loads(gzip.decompress(blob))
     del html,blob
     rows = {r[7]:r for r in data['rows']}
-    assert len(rows)==len(data['rows'])==manifest['mine_records']==263478
-    assert len(rows)+len(data['extra'])==manifest['positions']==264009
-    assert sum(r[3] not in ('United States','') for r in rows.values())==manifest['non_US']==114643
+    assert len(rows)==len(data['rows'])==manifest['mine_records']==263481
+    assert len(rows)+len(data['extra'])==manifest['positions']==264012
+    assert sum(r[3] not in ('United States','') for r in rows.values())==manifest['non_US']==114646
     assert 'LAC-288' not in rows and 'QCN-6504' in rows
+    import check_yearbook
+    check_yearbook.verify(data,rows,table)
     import check_kukulbey
     check_kukulbey.verify(data,rows,table)
     check_surveys.verify_public(data,rows,manifest)

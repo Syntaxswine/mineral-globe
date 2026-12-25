@@ -147,6 +147,14 @@
 !/source/occurrences/ga_mines.py
 !/source/occurrences/anchors.py
 !/source/occurrences/kukulbey.py
+!/source/occurrences/yearbook.py
+!/source/occurrences/ivigtut.py
+!/Vugg-Ivigtut.csv
+!/source/occurrences/yearbook.js
+!/source/occurrences/check_yearbook.py
+!/Vugg-Greenland.csv
+!/Vugg-Yearbook.csv
+!/Vugg-point-review.csv
 !/source/occurrences/kukulbey.js
 !/source/occurrences/check_kukulbey.py
 !/Vugg-Kukulbey-mines.csv

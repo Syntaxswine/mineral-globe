@@ -141,6 +141,7 @@ def black_forest():
     assert sum(bool(ref)for _,ref,_ in found.values())==7
     return found
 bf=black_forest()
+leads.append(('Paper','Ivigtut','Kohler07','Same district and hosts. Distinct publication. Includes surrounding rocks. No cross-study specimen or growth-stage link.'))
 for src,code,source,note in leads:
     i=index[src,code];r=sites[i]
     assert r[3]==registry[source]['country']

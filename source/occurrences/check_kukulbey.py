@@ -31,7 +31,7 @@ def verify(data,rows,table):
         assert v['host']==r['host'] and v['sample']==claim['generation_a']==claim['generation_b']==r['sample']
         assert v['study']==claim['linked_study'] and v['in_broth_checks']=='0'
     world=table('Vugg-country-coverage.csv')
-    assert len(world)==len({r['code'] for r in world})==249
+    assert len(world)==len({r['code'] for r in world})==250
     assert [{key:str(value) for key,value in d.items()} for d in data['world']]==world
     labels=Counter(r[3] for r in rows.values())
     assert labels.pop('')==labels.pop('Russia, Kazakhstan')==1
@@ -41,11 +41,13 @@ def verify(data,rows,table):
     for r in world:
         assert sum(int(v.split()[-1]) for v in r['by_inventory'].split(' · ') if v)==int(r['public_records'])
     if '--sources' in sys.argv:
-        assert k.coverage(rows.values())==data['world']
+        original=k.coverage(rows.values())
+        assert [{f:r[f] for f in original[0]} for r in data['world'][:-1]]==original
+        assert data['world'][-1]['code']=='XK' and data['world'][-1]['public_records']==0
         assert k.fluids()==data['kuk'] and k.trace()==data['trace']
         for d in work:
             assert d['sha256']==k.sha('tungsten88.pdf') and d['map_sha256']==k.sha(k.red)
         assert 'карьер 18' in k.passage(k.on,4)
         assert '3/56' in k.passage(k.on,4)
         assert '56077' in k.passage('museum20.pdf',4)
-    print('Verified 249 coverage rows, 3 working areas, 20 archive entries and 23 sample-block links.')
+    print('Verified 249 country-list entries plus XK, 3 working areas, 20 archive entries and 23 sample-block links.')

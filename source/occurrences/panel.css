@@ -323,3 +323,12 @@ label{min-height:24px;font-size:14px}label i{width:10px;height:10px;border-radiu
 .atlasAudit summary{cursor:pointer;color:#9cddce;line-height:1.55}
 .atlasAudit small{display:block;margin:5px 0}
 .atlasAudit input{min-width:0;width:100%;box-sizing:border-box;color:inherit;background:#0b1721;border:1px solid #537076;border-radius:5px;padding:8px}
+
+.worldTotals,.ivIons{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px;margin:9px 0}
+.worldTotals>*{overflow-wrap:anywhere;min-width:0;line-height:1.4}
+.worldTotals .inlineButton{white-space:normal;text-align:left}
+.ivIons span,.ybReceipt{padding:9px;background:#88dbc50b;border:1px solid #8bbcaf30;border-radius:6px;font-size:13px}
+.ivIons b{display:block;color:#a2e6c9}
+.atlasAudit h3{margin-top:14px}
+.atlasAudit .mineSelectors{margin:12px 0}
+@media(max-width:560px){.ivIons{grid-template-columns:repeat(2,minmax(0,1fr))}.worldTotals{gap:4px}.worldTotals .inlineButton{font-size:12px;padding:6px 3px}}
