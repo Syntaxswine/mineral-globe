@@ -1,5 +1,14 @@
 """Frozen inputs to the regional inventories and Spanish survey reviews."""
 INPUTS = {
+    "literature/phosphate/OF02-156A.xls": "https://pubs.usgs.gov/of/2002/0156/OF02-156A.xls",
+    "literature/phosphate/OF02-156B.xls": "https://pubs.usgs.gov/of/2002/0156/OF02-156B.xls",
+    "literature/phosphate/phos.met": "https://pubs.usgs.gov/of/2002/0156/phos.met",
+    "literature/phosphate/saipan.pdf": "https://pubs.usgs.gov/pp/0280a/report.pdf",
+    "literature/phosphate/enderbury.pdf": "https://pubs.usgs.gov/journal/1975/vol3issue4/report.pdf",
+    "literature/phosphate/saipan11.pdf": "https://pubs.usgs.gov/of/2011/1234/pdf/ofr2011-1234-map.pdf",
+    "literature/phosphate/fais-fsm.html": "https://tci.gov.fm/civilaviation/fais.html",
+    "literature/phosphate/fais-field.html": "https://www.intangible.org/Features/micronesia/text/Yap12.html",
+    "literature/phosphate/bees06.json": "https://api.crossref.org/works/10.1016/j.lithos.2006.03.006",
     "buk-fund.html": "https://www.zabarchives.ru/funds/Fund?fund=00000000-0200-0000-0000-020000049519",
     "buk-opisi.html": "https://www.zabarchives.ru/funds/Inventory?fund=00000000-0200-0000-0000-020000049519",
     "buk-op1.html": "https://www.zabarchives.ru/funds/Units?inventoryuid=00000000-0200-0000-0000-020000049540",

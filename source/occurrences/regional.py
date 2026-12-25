@@ -129,7 +129,8 @@ def generate():
     victoria.register(put,links)
     workings.register(put,links)
     mine_surveys.register(put)
-    import field_registers
+    import field_registers, phosphate
+    phosphate.register(put,mine_surveys.table)
     field_registers.register(put,mine_surveys.table,records)
     print(Counter(r['source'] for r in records.values()),exclusions)
     return records

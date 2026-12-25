@@ -259,12 +259,12 @@ const manifest=JSON.parse(fs.readFileSync(path.resolve(__dirname,'../../provenan
   assert.equal(await page.locator('#record [data-net-jump]').count(),0)
   await click('removeNet')
   await click('mineBrowse');await click('mineReset')
-  assert.match(await id('mineTotal').innerText(),/269,404 records · 1,014 with annual data/)
+  assert.match(await id('mineTotal').innerText(),/269,633 records · 1,014 with annual data/)
   await click('worldReview')
   await pick('gapFilter','No rows')
-  assert.match(await id('gapCount').innerText(),/86 areas · 0 records/)
+  assert.match(await id('gapCount').innerText(),/80 areas · 0 records/)
   await pick('gapFilter','none')
-  assert.match(await id('gapCount').innerText(),/68 areas/)
+  assert.match(await id('gapCount').innerText(),/63 areas/)
   await pick('gapFilter','new')
   assert.match(await id('gapCount').innerText(),/8 areas/)
   await pick('gapFilter','')
@@ -307,7 +307,7 @@ const manifest=JSON.parse(fs.readFileSync(path.resolve(__dirname,'../../provenan
   await pick('gapFilter','')
   await id('gapFind').fill('russia')
   await page.locator('[data-iso="RU"]').click()
-  assert.match(await id('mineTotal').innerText(),/859 records/)
+  assert.match(await id('mineTotal').innerText(),/881 records/)
   await pick('mineFeed','KUK')
   assert.match(await id('mineTotal').innerText(),/^3 records/)
   await click('kukReview')
@@ -331,7 +331,7 @@ const manifest=JSON.parse(fs.readFileSync(path.resolve(__dirname,'../../provenan
   assert.match(await id('growthDetail').innerText(),/Buk-4/)
   await click('closeScope')
   await click('mineBrowse');await click('mineReset')
-  await pick('mineRegion','outside');assert.match(await id('mineTotal').innerText(),/120,569 records/)
+  await pick('mineRegion','outside');assert.match(await id('mineTotal').innerText(),/120,770 records/)
   for(const feed of ['ON','BC','NODD'])assert.equal(await page.locator('#mineFeed option[value='+feed+']').count(),0)
   for(const [source,n] of [['MEA',190],['EUR',616],['LAC',382],['NEU',464],['ASI',691],['AFR',878]]){
    await pick('mineFeed',source);assert.ok((await id('mineTotal').innerText()).startsWith(n+' records'))
@@ -388,6 +388,11 @@ const manifest=JSON.parse(fs.readFileSync(path.resolve(__dirname,'../../provenan
   assert.match(await id('mineTotal').innerText(),/^0 records/)
   await click('mineReset')
   for(const [feed,total,idCode,rx] of [
+   ['PH',229,'PH-1070',/PH-1071[\s\S]+Yukspor[\s\S]+nepheline[\s\S]+2911–2915[\s\S]+5–20 wt% salt/],
+   ['PH',229,'PH-1090',/Kimovsk Mine Combine|Kirovsk Mine/],
+   ['PH',229,'PH-1496',/3.1°, -171.083333°[\s\S]+carbonate replaced[\s\S]+bone fragments/],
+   ['PH',229,'PH-1544',/7°, 145.716667°[\s\S]+Magpi[\s\S]+88,000 metric tons/],
+   ['PH',229,'PH-1522',/9.75°, 140.51666°[\s\S]+excavation scar[\s\S]+Airfield reference/i],
    ['CAF',360,'CAF-00051',/cafmine00051[\s\S]+2020-08-16 · gold · remote[\s\S]+2019-04-23 · diamond · on-site/],
    ['COD','3,468','COD-00307',/codmine00307[\s\S]+2014-02-11 · gold[\s\S]+2009-01-01 · cassiterite/],
    ['ICPE','2,078','ICPE-0003201199',/No listed commodity[\s\S]+48205[\s\S]+33530[\s\S]+800000 unit unlisted/],
@@ -416,6 +421,19 @@ const manifest=JSON.parse(fs.readFileSync(path.resolve(__dirname,'../../provenan
    await id('mineQuery').fill(idCode)
    await page.locator('.mineItem').click()
    assert.match(await id('record').innerText(),rx)
+   if(feed==='PH'){
+    await page.locator('#phSource summary').click()
+    assert.match(await id('phSource').innerText(),/Part A[\s\S]+Part B/)
+    assert.equal(await page.locator('#phSource a').count(),2)
+    if(idCode==='PH-1090'){
+     assert.match(await id('phCompare').innerText(),/TC00008/)
+     assert.match(await id('phCompare').innerText(),/Kimovsk Mine Combine/)
+     await page.locator('[data-ph-peer="10056350"]').click()
+     await page.locator('[data-ph-peer="PH-1090"]').click()
+     assert.match(await id('record').innerText(),/Kimovsk/)
+    }
+    if(idCode==='PH-1070')assert.match(await id('phSource').innerText(),/capacity:  *14 Mtpa/)
+   }
    if(feed==='CAF'||feed==='COD'){
     assert.match(await id('record').innerText(),/International Peace Information Service vzw/)
     await page.locator('#fieldHistory summary').last().click()

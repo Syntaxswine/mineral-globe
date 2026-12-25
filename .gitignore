@@ -158,6 +158,11 @@
 !/Vugg-IPIS-sites.csv
 !/Vugg-ICPE.csv
 !/Vugg-Mayotte.csv
+!/Vugg-phosphate.csv
+!/Vugg-phosphate-links.csv
+!/Vugg-phosphate-studies.csv
+!/source/occurrences/phosphate.py
+!/source/occurrences/check_phosphate.py
 !/Vugg-Bukuka-catalogue.csv
 !/source/occurrences/field_registers.py
 !/source/occurrences/check_field_registers.py

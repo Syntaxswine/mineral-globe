@@ -315,6 +315,15 @@ vic-minsite.geojson,ad510f76554f9664a5e7dd7034d5c52957861e830bdc31971e8bb8c341ab
 vic-minsite-5000.geojson,592b9a1b8d43344ca3dac313fec0c962a77bd3854c4c8722d951080a8e03df6b,6617876,https://opendata.maps.vic.gov.au/geoserver/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=open-data-platform%3Aminsite&outputFormat=application%2Fjson&srsName=EPSG%3A4326&count=20000&sortBy=siteid&startIndex=5000
 vic-minsite-10000.geojson,392ba800626b7dcf96c563aa1840ba6164140ad63294d53fc7c5172ccae305b8,6575268,https://opendata.maps.vic.gov.au/geoserver/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=open-data-platform%3Aminsite&outputFormat=application%2Fjson&srsName=EPSG%3A4326&count=20000&sortBy=siteid&startIndex=10000
 vic-minsite-15000.geojson,b40d4d688e883be551e7ef7225674e41dc88b9a73a271e730157d6b09e322cbe,4965280,https://opendata.maps.vic.gov.au/geoserver/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=open-data-platform%3Aminsite&outputFormat=application%2Fjson&srsName=EPSG%3A4326&count=20000&sortBy=siteid&startIndex=15000
+literature/phosphate/OF02-156A.xls,d985411e3d5abb9be2726c6e8f0878605534315a15d6ed442d9bf994c4ec11ad,509952,https://pubs.usgs.gov/of/2002/0156/OF02-156A.xls
+literature/phosphate/OF02-156B.xls,4c797eb39bbf20fe0b5f2430541dcd85cb92284aecda73e49cfc7a36cde3ecb1,532992,https://pubs.usgs.gov/of/2002/0156/OF02-156B.xls
+literature/phosphate/phos.met,6aec0c76f31f1d5b4c9cb3cd5cb382677e298561b59953956dc16b5837158ac3,13756,https://pubs.usgs.gov/of/2002/0156/phos.met
+literature/phosphate/saipan.pdf,c786bd7c05335a4dd2f9092e386aba69c9c9c101003ffe750d2e9513bd4a0646,9021948,https://pubs.usgs.gov/pp/0280a/report.pdf
+literature/phosphate/enderbury.pdf,e44fc5fa8674064025c1c9268bbc32c8a8f6ff3cada844d01da21380fc7c732b,25262386,https://pubs.usgs.gov/journal/1975/vol3issue4/report.pdf
+literature/phosphate/saipan11.pdf,7f8c2dd4151ada957e4b9844ad61271d9c18b990c6ec73e8d229eb55929aab75,17706600,https://pubs.usgs.gov/of/2011/1234/pdf/ofr2011-1234-map.pdf
+literature/phosphate/fais-fsm.html,4e059315738e3c884d4ea189d88c6528ac17feb2fbe2b35b27f360475b7d6937,19415,https://tci.gov.fm/civilaviation/fais.html
+literature/phosphate/fais-field.html,7fb121e8f8575e2ddd30a8565a0fe79586de9db48fa79a6f14f7696ed9b77cfb,35043,https://www.intangible.org/Features/micronesia/text/Yap12.html
+literature/phosphate/bees06.json,5f33fb230617f29b02bd3c9654613e220427c3c3d43ae57fa41e315aea1b144f,2708,https://api.crossref.org/works/10.1016/j.lithos.2006.03.006
 buk-fund.html,d2d497725cf19b3ab09558b194fbc9643e76ba1a919188245e81ba8c3f33c9a0,5939,https://www.zabarchives.ru/funds/Fund?fund=00000000-0200-0000-0000-020000049519
 buk-opisi.html,7a0d47163004fab258276bd945b7832993767da5b8dc73cf438866471cbc444b,6986,https://www.zabarchives.ru/funds/Inventory?fund=00000000-0200-0000-0000-020000049519
 buk-op1.html,141d70ce53c1f43fa635080bfb063ad9dec1dd480644dff7326c68bfcbf4adcc,3344,https://www.zabarchives.ru/funds/Units?inventoryuid=00000000-0200-0000-0000-020000049540

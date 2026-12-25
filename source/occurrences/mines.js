@@ -5,7 +5,7 @@ const mineLayer=(()=>{
  const DOI='https://doi.org/10.5281/zenodo.7369478'
  const norm=t=>String(t).normalize('NFD').replace(/\p{M}/gu,'').toLowerCase()
  const empty=()=>({query:'',commodity:'',region:'',kind:'',same:'',source:''})
- const inventories={'':'All mine sources',CAF:'Central African Republic · IPIS',COD:'DR Congo · IPIS',ICPE:'France · 2019 quarry register',YTQ:'Mayotte · 2024 quarry map',LV:'Latvia · yearbook areas',GL:'Greenland · survey references',KUK:'Russia · Kukulbey tungsten mines',PTQ:'Portugal · DGEG quarry licences',CVC:'Spain · Basque-Cantabrian survey',CAN:'Canada · NRCan 900A',NSM:'Nova Scotia · producers',NSO:'Nova Scotia · abandoned openings',SA:'South Australia · SARIG',SGU:'Sweden · SGU ore history',BFC:'France · Bourgogne-Franche-Comté',BRE:'France · Brittany',ES:'Spain · IGME BDMIN',QCQ:'Québec · SIGÉOM quarries',QCN:'Québec · SIGÉOM nonmetal mines',QCM:'Québec · SIGÉOM metallic ore bodies',FGE:'France · Grand Est quarries',PL:'Poland · Machów study',GA:'Australia · Geoscience Australia',AFR:'Africa · USGS',ASI:'Asia & Pacific · USGS',EUR:'Europe · USGS',NEU:'Northern & Central Eurasia · USGS',LAC:'Latin America & Canada · USGS',MEA:'Middle East · USGS',BC:'BC MINFILE',IEQ:'Ireland · GSI quarries',VIC:'Victoria · MINSITE',TAS:'Tasmania MRT',WLS:'Wales · NRW',ON:'Ontario OMI',PE:'Peru INGEMMET',QLD:'Queensland MINOCC',WA:'WA MINEDEX',NODD:'Nordic surveys',MRDS:'USGS MRDS',WU:'Jasansky et al.'}
+ const inventories={'':'All mine sources',PH:'World · USGS phosphate review',CAF:'Central African Republic · IPIS',COD:'DR Congo · IPIS',ICPE:'France · 2019 quarry register',YTQ:'Mayotte · 2024 quarry map',LV:'Latvia · yearbook areas',GL:'Greenland · survey references',KUK:'Russia · Kukulbey tungsten mines',PTQ:'Portugal · DGEG quarry licences',CVC:'Spain · Basque-Cantabrian survey',CAN:'Canada · NRCan 900A',NSM:'Nova Scotia · producers',NSO:'Nova Scotia · abandoned openings',SA:'South Australia · SARIG',SGU:'Sweden · SGU ore history',BFC:'France · Bourgogne-Franche-Comté',BRE:'France · Brittany',ES:'Spain · IGME BDMIN',QCQ:'Québec · SIGÉOM quarries',QCN:'Québec · SIGÉOM nonmetal mines',QCM:'Québec · SIGÉOM metallic ore bodies',FGE:'France · Grand Est quarries',PL:'Poland · Machów study',GA:'Australia · Geoscience Australia',AFR:'Africa · USGS',ASI:'Asia & Pacific · USGS',EUR:'Europe · USGS',NEU:'Northern & Central Eurasia · USGS',LAC:'Latin America & Canada · USGS',MEA:'Middle East · USGS',BC:'BC MINFILE',IEQ:'Ireland · GSI quarries',VIC:'Victoria · MINSITE',TAS:'Tasmania MRT',WLS:'Wales · NRW',ON:'Ontario OMI',PE:'Peru INGEMMET',QLD:'Queensland MINOCC',WA:'WA MINEDEX',NODD:'Nordic surveys',MRDS:'USGS MRDS',WU:'Jasansky et al.'}
  const source=r=>data.regional[r[7]]?.source||(data.details[r[7]]?'WU':'MRDS')
  if(publicAtlas)for(const k of ['BC','ON','NODD'])delete inventories[k]
  const evidence={'':'Any evidence',surveyOn:'IPIS · includes on-site',surveyOff:'IPIS · remote only',surveyChange:'IPIS · different primary minerals',annual:'Annual data',mined:'Ore or coal tonnes mined',other:'Other annual streams',reported:'Peru production entries',producer:'Producer / operating at entry',past:'Past producer at entry',closed:'Closed at entry',historic:'Historical · SGU',oreRecord:'Positive ore tonnage · SGU',abandoned:'Abandoned at entry',care:'Care and maintenance',disused:'Disused (Wales)'}
@@ -54,7 +54,7 @@ const mineLayer=(()=>{
   commodityNames=Array.from(goods.entries()).sort((a,b)=>a[1].localeCompare(b[1]))
   words=rows.map(r=>{
    const v=data.regional[r[7]]
-   return norm([r[2],r[3],r[9],r[7],r[4],r[5],r[6],r[10],r[11],data.details[r[7]]?.aliases,v?.aliases,v?.nsMinerals,data.survey86[r[7]]?.note,v?.products,v?.bss,v?.saGrid&&[r[8],v.saOre,v.saHost,v.saDistrict,v.saMajor,v.locator].join(' '),v?.district,v?.oreForm,v?.hostAge,v?.mineralAge,v?.project,v?.target,v?.deposit,v?.raw,v?.locality,v?.sourceRow?[v.uses,v.geode,v.unit,v.ageLow,v.ageHigh,v.locator,v.body,v.references,v.material,v.position,r[8],stateLabel(v,r[6])].join(' '):'',v?.facility&&v.dated,v?.facility?.map(t=>t[3]).join(' '),v?.fields?.map(t=>t[1]).join(' ')].join(' '))
+   return norm([r[2],r[3],r[9],r[7],r[4],r[5],r[6],r[10],r[11],data.details[r[7]]?.aliases,v?.aliases,v?.nsMinerals,v?.phosphate?.minerals,v?.phosphate?.deposit_type,v?.phosphate?.mrds,v?.phosphate?.masmils,data.survey86[r[7]]?.note,v?.products,v?.bss,v?.saGrid&&[r[8],v.saOre,v.saHost,v.saDistrict,v.saMajor,v.locator].join(' '),v?.district,v?.oreForm,v?.hostAge,v?.mineralAge,v?.project,v?.target,v?.deposit,v?.raw,v?.locality,v?.sourceRow?[v.uses,v.geode,v.unit,v.ageLow,v.ageHigh,v.locator,v.body,v.references,v.material,v.position,r[8],stateLabel(v,r[6])].join(' '):'',v?.facility&&v.dated,v?.facility?.map(t=>t[3]).join(' '),v?.fields?.map(t=>t[1]).join(' ')].join(' '))
   })
   owner=new Int32Array(rows.length+extra.length)
   vectors=new Float32Array(owner.length*3)
@@ -181,6 +181,24 @@ const mineLayer=(()=>{
   const links=urls.split(/\s+;\s+/).filter(u=>/^https?:\/\/[^\s"<>]+$/i.test(u))
   return '<small>'+esc(id)+' · '+esc(source)+'</small>'+links.map((u,i)=>link(u,'Source report'+(links.length>1?' '+(i+1):''))).join(' ')
  }
+ function referencesFor(id){
+  const ph=id.startsWith('PH-')
+  if(!ph&&!/^\d+$/.test(id))return ''
+  const matches=data.phLinks.filter(t=>ph?t.site===id:t.dep_id===id)
+  if(!matches.length)return ''
+  return '<details id="phCompare" open><summary>USGS identifier check · '+matches.length+'</summary>'+
+    '<small class="gold">A shared reference can point to a plant, a district or a conflicting locality. Distances compare the original coordinates. Keep the records separate.</small>'+
+    matches.map(t=>{
+     const peer=ph?(t.public_mrds==='yes'?t.dep_id:''):t.site
+     const label=ph?[t.mrds_name,t.country,t.status].filter(Boolean).join(' · '):'Deposit '+t.deposit+' · '+t.workbook_name
+     const loc=t.raw_km!==''?' · '+fmt(Math.round(t.raw_km*10)/10)+' km':''
+     return '<p>'+esc(label||t.decision)+'</p><small>'+esc('B sheet '+t.column+t.workbook_row+' · '+t.token+' → '+(t.dep_id?'MRDS '+t.dep_id+' · '+t.field+' '+t.identifier:t.decision)+loc)+'</small>'+
+       (peer?'<button class="mineAction" data-ph-peer="'+esc(peer)+'">Inspect '+esc(peer)+' ↗</button>':
+         (t.dep_id?'<small>Linked record off map</small>':''))+
+       (ph&&t.url?link(t.url,'MRDS source'):'')
+    }).join('')+
+    link('https://github.com/Syntaxswine/mineral-globe/blob/main/Vugg-phosphate-links.csv','Review all identifier checks')+'</details>'
+ }
  function card(r,i){
   if(i?.review)return spainView.card(i)
   sameRecords()
@@ -190,7 +208,7 @@ const mineLayer=(()=>{
     '<p>'+esc([area,country].filter(Boolean).join(', '))+'<br>'+Number(y.toFixed(5))+'°, '+Number(x.toFixed(5))+'°</p>'
   if(Object.hasOwn(data.pointChanges,id)){
    const code=data.pointChanges[id]
-   html+='<small class="gold">'+esc(code?'Map interior · '+data.areaName(code)+' · source label retained':'No single listed map interior at the primary point. Source position retained.')+'</small>'
+   html+='<small class="gold">'+esc(code?'Map interior · '+data.areaName(code)+' · source label retained':v?.phosphate?'The survey landmark falls outside the simplified map outline.':'No single listed map interior at the primary point. Source position retained.')+'</small>'
   }
   if(v){
    html+='<em>'+esc(names(r))+'</em><small>'+esc(stateLabel(v,kind))+' at entry · listed commodities. Recovery requires separate evidence.</small>'
@@ -204,6 +222,34 @@ const mineLayer=(()=>{
     if(data.cvc.overlaps[id])html+='<button class="mineAction" data-overlap="'+id+'">Compare nearby records'+(id==='CVC-1115'?' &amp; historical maps':'')+' ↗</button>'
     for(const a of Object.values(data.cvc.reviews))if('CVC-'+a.station===id)
      html+='<button class="mineAction" data-lead="'+a.site_id+'">Compare disputed '+a.site_id+' ↗</button>'
+   }
+   if(v.phosphate){
+    const p=v.phosphate,n=p.sheet_row
+    const studies=data.phosphateStudies.filter(t=>t.deposits.split(' ').includes(String(p.deposit)))
+    html+='<p class="mineRegional">USGS · 2002 · '+esc(id)+'</p>'+
+     '<small>Historical inventory. Each point can represent several workings. Mixed commodity codes do not establish recovery.</small>'+
+     attr('Production evidence · B sheet '+p.evidence_column+n,({M:p.status,N:p.annual,O:p.cumulative})[p.evidence_column])+
+     (p.same_point?'<small class="gold">Same published position as '+esc(p.same_point)+'. Separate entries may overlap.</small>':'')
+    if(p.decision==='Survey landmark')html+='<small class="gold">'+esc(p.placement)+'. The workbook point was withheld.</small>'+
+     attr('Original latitude and longitude · B sheet I–J',p.source_lat+'°, '+p.source_lon+'°')
+    for(const t of studies){
+     html+='<details class="phStudy" open><summary>'+esc(t.scope+' · '+t.method)+'</summary>'+
+       '<p>'+esc(t.finding)+'</p><small class="gold">'+esc(t.limit)+'</small>'+
+       link(t.url,t.locator)+(t.also?' · '+link(t.also,t.also.includes('doi.org')?'DOI':'Second map'):'')+
+       (t.verification==='online text only'?'<small>Online text checked. No local PDF.</small>':'')+'</details>'
+    }
+    html+='<details id="phSource"><summary>Compare both sheets · row '+n+'</summary>'+
+     '<small>Part A · geology. A mineral listed at a deposit may never have been mined.</small>'+
+     attr('G–H · deposit and phosphorite',[p.deposit_type,p.phosphorite].filter(Boolean).join(' · '))+
+     attr('N · minerals',p.minerals)+
+     '<small>Part B · original entries. Annual fields can contain capacities or forecasts. Do not add these figures.</small>'+
+     attr('B · country as printed',p.country)+attr('E–F · deposit and site',[p.region,p.name].filter(Boolean).join(' · '))+
+     attr('K · position note',p.location_note)+attr('M · status',p.status)+attr('N · annual',p.annual)+
+     attr('O · cumulative',p.cumulative)+attr('S · comments',p.comments)+attr('T · location references',p.location_refs)+
+     attr('U · sources',p.references)+attr('V · MASMILS',p.masmils)+attr('W · MRDS',p.mrds)+
+     link(v.url+'OF02-156A.xls','Geology · XLS')+' · '+link(v.url+'OF02-156B.xls','Economics · XLS')+'</details>'+
+     link('https://github.com/Syntaxswine/mineral-globe/blob/main/Vugg-phosphate.csv','All 1,635 decisions')+
+     (studies.length?' · '+link('https://github.com/Syntaxswine/mineral-globe/blob/main/Vugg-phosphate-studies.csv','Study notes'):'')
    }
    if(v.survey){
     const s=v.survey,visits=v.observations
@@ -408,7 +454,7 @@ const mineLayer=(()=>{
     attr('Ore minerals',ore)+attr('Gangue',gangue)+attr('Operation',method)+attr('First production',first)+attr('Last production',last)+
     '<small>USGS MRDS · '+esc(id)+'</small>'+link('https://mrdata.usgs.gov/mrds/show-mrds.php?dep_id='+id,'Original record')
   }
-  return html+associations.mineButton(id)+'<button id="mineReturn" class="inlineButton">Explore mines ↗</button>'
+  return html+referencesFor(id)+associations.mineButton(id)+'<button id="mineReturn" class="inlineButton">Explore mines ↗</button>'
  }
  function bcHistory(r,v){
   display(r[2]+' · MINFILE','<div class="mineDirectory"><p>'+esc(v.locator)+' · British Columbia. Mined and milled tonnages can overlap. Recovery is listed separately in grams or kilograms. Blank years remain unknown.</p>'+
@@ -482,6 +528,7 @@ const mineLayer=(()=>{
     CAF:'Source: IPIS – International Peace Information Service vzw · 360 sites. Partial field and remote surveys. Coordinates reflect the latest location only.',
     COD:'Source: IPIS – International Peace Information Service vzw · 3,468 sites. Includes third-party reports. One border conflict remains off the map.',
     ICPE:'France · September 2019. Facility locations with precise coordinate flags. Activities can have different statuses. Mineral and production unconfirmed.',
+    PH:'USGS OF 02-156 · reported mining or output. Approximate positions. Three markers use independent survey landmarks. Evidence ranges from deposit to district.',
     YTQ:'Mayotte · three green symbols digitized from slide 18. The northern quarry names cannot be individually assigned from this map.',
     LV:'Latvia · Yearbook facilities with an overlapping licence and extraction limit. The point identifies the area only.',
     GL:'Three Greenland study areas. Ivigtut has conflicting published coordinates. Points are approximate.',
@@ -544,6 +591,7 @@ const mineLayer=(()=>{
  browse.onclick=async()=>{if(await ready()){note.hidden=!toggle.checked;directory()}}
  toggle.onchange=async()=>{if(!toggle.checked||await ready())filters()}
  $('record').addEventListener('click',e=>{
+  if(e.target.dataset.phPeer)return jump(e.target.dataset.phPeer)
   if(e.target.dataset.facilityId)yearbookView.open(data,returnToMines,e.target.dataset.facilityId.startsWith('LVA')?'LV':'GL',e.target.dataset.facilityId)
   if(e.target.id==='ivFluids')yearbookView.fluids(data,returnToMines)
   if(e.target.dataset.kuk)mineResearch.view(data,e.target.dataset.kuk,directory)
@@ -595,7 +643,7 @@ const mineLayer=(()=>{
    note.hidden=!toggle.checked
    return spainView.open(data,review[1]||'ES-0414004',true)
   }
-  const id=/^#mine\/((?:ES|QCQ|QCN|QCM|FGE|SA|SGU|BFC|BRE|CVC|PTQ|KUK|GL|LV|CAF|COD|ICPE|YTQ)-\d+|CAN-2025-\d{3}|NS[MO]-[A-Z0-9-]+)$/.exec(location.hash)?.[1]
+  const id=/^#mine\/((?:ES|QCQ|QCN|QCM|FGE|SA|SGU|BFC|BRE|CVC|PTQ|KUK|GL|LV|CAF|COD|ICPE|YTQ|PH)-\d+|CAN-2025-\d{3}|NS[MO]-[A-Z0-9-]+)$/.exec(location.hash)?.[1]
   if(id)jump(id,true)
  }
  window.addEventListener('hashchange',followMine)
