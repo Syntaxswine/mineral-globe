@@ -129,7 +129,8 @@ def generate():
     victoria.register(put,links)
     workings.register(put,links)
     mine_surveys.register(put)
-    import field_registers, phosphate, islands
+    import field_registers, phosphate, islands, nea
+    nea.register(put,mine_surveys.table)
     islands.register(put,mine_surveys.table)
     phosphate.register(put,mine_surveys.table)
     field_registers.register(put,mine_surveys.table,records)

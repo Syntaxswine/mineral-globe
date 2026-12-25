@@ -523,6 +523,20 @@ NSM-F04-002,Wine Harbour Au District,Canada,CA,-61.847602875,45.0749646961,,no i
 NSM-D10-001,Clam Harbour Gold Mine,Canada,CA,-62.9133837342,44.7356878381,,no interior match,
 NSM-K01-012,"Ingraham Mine Ba, Fe Occurrence",Canada,CA,-60.4501888134,46.1382420465,,no interior match,
 NSM-F15-051,Irish Cove Limestone Deposit,Canada,CA,-60.6772636453,45.8183961382,,no interior match,
+GAZ-12402449,Forbes’ Quarry,Gibraltar,GI,-5.34615,36.1469,ES,different label,ES / ESP / Spain
+GAZ-7869909,Hawaiian Limestone Quarries,Guam,GU,144.83283,13.45836,,no interior match,
+GAZ-7870751,USN Orote Quarry,Guam,GU,144.64063,13.43909,,no interior match,
+GAZ-1559863,JP Bauxite Mine,Palau,PW,134.51267,7.52281,,no interior match,
+GAZ-7670691,JP Terrestrial Phosphatic Rock Mining WW2,Palau,PW,131.1244,3.009,,no interior match,
+GAZ-7670872,Terrestrial Phosphatic Rock Mining WW2,Palau,PW,132.2218,5.331,,no interior match,
+GAZ-7671035,DE-JP-US Rock Phosphate Mining 1909-1954,Palau,PW,134.128,6.89,,no interior match,
+GAZ-7732774,Ngaraard Quarry,Palau,PW,134.64001,7.64799,,no interior match,
+GAZ-3748734,Puzzolano Quarry,Saint Vincent and the Grenadines,VC,-61.24187,13.16578,,no interior match,
+GAZ-7602043,Phosphate Rock Mining 1900s,Tuvalu,TV,179.47,-10.788,,no interior match,
+GAZ-7576000,Guano Digging Area - 1860+,United States Minor Outlying Islands,UM,-160.00064,-0.37215,,no interior match,
+GAZ-7576020,old Guano Digging Area,United States Minor Outlying Islands,UM,-176.47923,0.1975,US,different label,US / FQI / Baker Island
+GAZ-7576052,old Guano Digging Area,United States Minor Outlying Islands,UM,-176.61883,0.81253,,no interior match,
+GAZ-7576397,Rock Phosphate Mining Area 1890s,United States Minor Outlying Islands,UM,-75.0095,18.40588,US,different label,US / BQI / Navassa Island
 ISL-10,Pooil Vaaish Quarry · Poyllvaaish,Isle of Man,IM,-4.681371,54.071249,,no interior match,
 ISL-12,Cronk-Y-Scotty Quarry · Ballagarraghyn,Isle of Man,IM,-4.522455,54.374058,,no interior match,
 ISL-21,Bradda Head workings,Isle of Man,IM,-4.776037,54.092476,,no interior match,

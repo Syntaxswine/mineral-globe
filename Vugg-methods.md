@@ -265,6 +265,54 @@ The following leads combine similar names with tungsten records in the public gl
 | KUK-3 | [MRDS 10304442, Antonovogorsk Mine](https://mrdata.usgs.gov/mrds/show-mrds.php?dep_id=10304442) | 116.2491, 50.53118 | 62 | Follow the MRDS citation to Smirnov, *Ore Deposits of the U.S.S.R.*, vol. 3 (1977), pp. 205–207. |
 | KUK-3 | NEU-611, Antonovogorsk | 116.33, 50.55 | 57 | Compare underground workings and mill locations with the deposit area. |
 
+### Northeast Asia and named mine features
+
+[Decisions for 1,765 entries](Vugg-NE-Asia.csv) · [Field and archival notes](Vugg-NE-Asia-studies.csv) · [Wunugetushan measurements](Vugg-Wunugetushan.csv) · [GeoNames review](Vugg-gazetteer.csv) · [Country screen](Vugg-gazetteer-coverage.csv) · [Importer](source/occurrences/nea.py) · [Release checks](source/occurrences/check_nea.py)
+
+#### Workings and districts
+
+The USGS, Russian Academy of Sciences and regional partners compiled [Open-File Report 03-220](https://pubs.usgs.gov/of/2003/of03-220/). It covers selected deposits in eastern Russia, Mongolia, China, South Korea and Japan. The [introduction](https://pubs.usgs.gov/of/2003/of03-220/TEXT_FILES/introduction.pdf) defines the scope. Retain the source’s country field and interpret Korea as South Korea in this survey. Survey dates and terms such as “present” refer to the source account. These are historical references with possible overlap across and within inventories.
+
+Read [1,674 lodes](https://pubs.usgs.gov/of/2003/of03-220/DATABASE/lode_deposits.txt) and [91 placer districts](https://pubs.usgs.gov/of/2003/of03-220/DATABASE/placer_districts.txt) by splitting on CR CR LF, then tabs. Vertical tabs occur within fields. Record the SHA-256 of the original bytes excluding the line terminator. Decode as Windows-1252 for inspection. Compare composite map key, name, both coordinate representations, commodity lists, model, size and country with the same row plus one in each paired workbook. Of 1,765 text descriptions, 1,673 are longer than their spreadsheet counterpart. The workbooks can cut off evidence mid-word. The main record links to the complete text, with a 1-based field and zero-based character offset to the search hit. The hit is a locator, not the entire justification. Read surrounding sentences, particularly for owner estimates and nearby mines.
+
+The screen searches grade, tonnage, production and description fields for mining, adits, recovery, workings and related terms. The manual exceptions in the importer flag exploration, negative wording, neighbouring operations and combined resource figures. The 1,373 records without a selected mining observation remain open to review. The survey itself is not a mine census. L979 entered through independent operating evidence. L960 and L962 supply context for existing Kukulbey entries. A textual DMS conversion diverges from the decimal value in 17 components across 16 records, sometimes because of fused digits. Hold four would-be markers on this basis and three more where the supplied decimal point misses its country. No coordinates have been repaired.
+
+The 326 markers comprise 281 lode references and 45 district references. Japan accounts for 159, Russia 107, Mongolia 46, China eight and South Korea six. Of the lodes, three have unconfirmed output and four have underground workings with no confirmed extraction here. [Kumsan](https://syntaxswine.github.io/mineral-globe/#mine/NEA-150) warns that the claimed tungsten concentrate output was unconfirmed. A district may span numerous operations. For example, Dambuki A/B and Zeiya-Selemdzha A/B/C repeat district figures. No reported tonnes enter the annual series. The two source commodity fields are retained separately and common symbols expanded for search. Presence on this list does not prove recovery.
+
+#### Bukuka and mineral growth
+
+The [lode bibliography](https://pubs.usgs.gov/of/2003/of03-220/TEXT_FILES/lode_references.pdf#page=10) identifies Gaivoronsky’s 1995 chapter on Bukuka in volume 1, book 1, pp. 146–148. The [Russian locality index](https://geo.web.ru/druza/e-Bu.htm) independently lists the citation under Букука. The chapter itself and a pit plan remain unverified. The same bibliography lists two Druzhinin entries dated 1968. A surname and year cannot distinguish them. Six bibliography leads are on the Bukuka card. The seventh citation in the survey line, Scheglov and others 1978, remains a text reference only.
+
+L962 (map M-50-26) describes two stockwork bodies and a vein field. Its nominal deposit coordinate is about 4.5 km from the centre of the regional study box used for KUK-1. Keep both reference frames. L962 and nearby L960 report sulfides overprinting quartz–wolframite mineralization. This relation is useful for paragenesis and a poor basis for identifying a particular pit. In Russia, L1282 distinguishes two gold generations by fineness. L1024 describes replacement of breccia at different depths without sequencing those alteration products against each other.
+
+Ten lode summaries explicitly mention fluid inclusions. Two have ambiguous temperature strings, preserved verbatim. The beryl at [Khargait 1](https://syntaxswine.github.io/mineral-globe/#mine/NEA-470) and the unspecified host at Kuranakh have mine cards. Other locality-only observations remain in the field notes. These are literature summaries without demonstrated links to an individual broth.
+
+#### Wunugetushan
+
+See [the mine card](https://syntaxswine.github.io/mineral-globe/#mine/NEA-979). The [2019 disclosure](https://static.cninfo.com.cn/finalpage/2019-08-29/1206659836.PDF#page=158) names the copper and molybdenum mining licence. [PDF page 237](https://static.cninfo.com.cn/finalpage/2019-08-29/1206659836.PDF#page=237) reports open-pit operation and scale. The marker is the historical L979 deposit position. It does not locate a specimen. The 51 wt% NaCl and 1.12 g/cm³ in that survey have no population or sample match to the later paper.
+
+[Lu et al. 2023](https://doi.org/10.3389/feart.2023.1121856) §3 describes two molybdenum vein stages followed by a copper assemblage. Sections 4 and 5 give the THMS600 method, quartz host and Raman observations. The stage names in [Supplement 1](https://doi.org/10.3389/feart.2023.1121856.s003) remain as printed. No row-level primary or secondary assignment is inferred. [Supplement 2](https://doi.org/10.3389/feart.2023.1121856.s004) concerns melts. Both local files match their Figshare file sizes and provider MD5 digests. Full SHA-256 fingerprints are in the [register](Vugg-regional-sources.csv).
+
+The first Word table has 225 physical rows. Row 2 has eight cells across nine grid columns. The merged cell spans two columns for the melting header, then two for salinity in the data rows. Read the eight physical cells in order. The row fingerprint hashes their UTF-8 texts, with internal whitespace collapsed, joined by one tab. Rows 3–222 contain 220 measurements under 43 labels. Rows 26 and 123 repeat rows 25 and 121 respectively. There is no distinct inclusion identifier to establish duplication. Preserve all rows. Do not count them as 220 independent samples.
+
+| Stage | Carbonic | Liquid rich | Vapour rich | Daughter mineral | Total |
+|---|---:|---:|---:|---:|---:|
+| Early Mo | 6 | 21 | 0 | 0 | 27 |
+| Late Mo | 0 | 15 | 43 | 50 | 108 |
+| Cu | 0 | 50 | 26 | 9 | 85 |
+
+The early carbonic rows give 6.6–7.9 °C in the melting field and 4.1–6.4 wt% NaCl equivalent in the salinity field. The text instead reports 4.1–6.4 °C for clathrate melting. The early liquid rows all report 560 °C while the prose reaches 570 °C. The card flags the other range conflicts for late Mo and Cu. Inspect the rows before reuse. Raman detections and a hematite daughter mineral do not quantify dissolved species. See Fig. 6B’s late Mo label alongside the early-only CO₂ discussion. No row is used to alter a simulator recipe.
+
+#### GeoNames coverage screen
+
+[GeoNames](https://www.geonames.org/) supplies place names and feature codes under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). These are filtered and annotated extracts. The [schema](https://download.geonames.org/export/dump/readme.txt) and [feature definitions](https://download.geonames.org/export/dump/featureCodes_en.txt) distinguish mining areas, abandoned mines, mineral-specific mines and quarries. Archive hashes, line numbers, original IDs and modification dates are preserved. The individual downloads can change.
+
+The fixed cohort is the 59 labels with no evidence in any view at commit 663a0f5. Of 83,157 features, 44 matched the explicit code list. Exclude five mining-area labels, two dredging basins, a boating installation, one ambiguous borrow pit and one historical coastal reference. The remaining 34 named features cover ten labels. Select **Gazetteer labels only** to review these separately. A gold feature code is stronger material evidence than an inference from a name. Neither demonstrates a production quantity. No generic quarry material is assigned. A zero hit says nothing about historical extraction.
+
+The coarse geographic screen requires an interior or a boundary within 0.025 degrees for most named features. Five small-island positions use a same-file island comparison within 0.01 degrees on both axes. This is a gross placement check only. The unbuffered world check still flags 14 of the new names. Forbes’ Quarry has a Gibraltar label and a Spain interior in the simplified geometry. The [Gibraltar government](https://www.gibraltar.gov.gi/press-releases/the-gibraltar-1-neanderthal-skull-from-1848-continues-to-reveal-its-secrets-2312023-8786) also names the quarry. Baker and Navassa have UM labels and US map codes. No sovereignty inference is intended.
+
+[Rogers, Atoll Research Bulletin 360, p. 20](https://repository.si.edu/server/api/core/bitstreams/5fde38bb-4f49-4374-a070-5116537f292c/content) discusses shipments from Niulakita and the lack of adequate working records. This was checked in public text, without a local PDF. For Angaur, [USGS pp. 85–87](https://pubs.usgs.gov/wri/1983/4140/report.pdf#page=101) links former pits to ponds and describes 1955 as the end of mining. The gazetteer label ends in 1954. Neither resolves individual pit identity.
+
 ### Island survey positions and Manx fluids
 
 [Island register](Vugg-islands.csv) · [Inclusion populations](Vugg-Manx-fluids.csv) · [Growth observations](Vugg-Manx-growth.csv) · [Importer](source/occurrences/islands.py) · [Checks](source/occurrences/check_islands.py)
@@ -297,17 +345,17 @@ Compare MFI-09/10 with MFI-24/25 on [p. 734](https://www.iapetusgeo.com/_files/u
 
 | Evidence view | Of 249 | Rule |
 |---|---:|---|
-| Inventory country label | 174 | One row per public inventory ID. Preserve the source geography, including parent-country labels. |
-| Map interior | 181 | Test only the first position of each ID for strict interior containment. |
+| Inventory country label | 184 | One row per public inventory ID. Preserve the source geography, including parent-country labels. |
+| Map interior | 188 | Test only the first position of each ID for strict interior containment. |
 | USGS 2024 yearbook | 162 | Count distinct provider IDs. Descriptions can cover entire districts. |
 
-The 269,667 assigned public records include 2,999 without any of the three commodity fields. One blank label (MRDS 10206596, Pard) and one joint Russia–Kazakhstan record (MRDS 60000607, Orsk Combine) remain outside individual source-label totals. Under the 249 original labels, 75 have no rows, 43 have a single inventory and 131 have several. BC, Ontario and Nordic bulk layers and Nova Scotia’s separate openings are excluded. MRDS denotes historical production records and WU the annual production compilation.
+The 270,027 assigned public records include 3,021 without any of the three commodity fields. One blank label (MRDS 10206596, Pard) and one joint Russia–Kazakhstan record (MRDS 60000607, Orsk Combine) remain outside individual source-label totals. Under the 249 original labels, 65 have no rows, 53 have a single inventory and 131 have several. BC, Ontario and Nordic bulk layers and Nova Scotia’s separate openings are excluded. MRDS denotes historical production records and WU the annual production compilation.
 
-**What the map adds.** [Natural Earth 1:10m map units](https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-admin-0-details/) supply 298 WGS84 geometries. The importer reads ISO_A2_EH, repairs invalid geometry before testing and accepts exactly one interior hit with a listed code. There is no buffer, coastal snapping or point correction. Across the 249 labels and XK, 268,473 public records have a usable map code. [The 1,988-row review](Vugg-point-review.csv) lists every exception, including 790 different labels, two records lacking a single source label, 1,190 points without an interior match and six in unlisted units. It preserves the unit name, code, GU_A3, source label and position. Border disagreement and generalized coastlines are review leads. No political or identity ruling is implied.
+**What the map adds.** [Natural Earth 1:10m map units](https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-admin-0-details/) supply 298 WGS84 geometries. The importer reads ISO_A2_EH, repairs invalid geometry before testing and accepts exactly one interior hit with a listed code. There is no buffer, coastal snapping or point correction. Across the 249 labels and XK, 268,822 public records have a usable map code. [The 2,002-row review](Vugg-point-review.csv) lists every exception, including 793 different labels, two records lacking a single source label, 1,201 points without an interior match and six in unlisted units. It preserves the unit name, code, GU_A3, source label and position. Border disagreement and generalized coastlines are review leads. No political or identity ruling is implied.
 
 For example, 511 Puerto Rico interiors have United States labels and six have explicit Puerto Rico labels, and three Greenland interiors have Denmark labels. Filter **Map · Greenland** to compare them with the three new study references. The two historical Black Angel records, 10073071 and 10133053, disagree spatially. Keep them separate pending original working-level evidence.
 
-**Search priorities.** Fifty-nine reference labels have no rows in any of the three views. Eight have only yearbook evidence. These are Lebanon, Malta, Mauritius, Qatar, Réunion, Solomon Islands, Timor-Leste and Trinidad and Tobago. No view establishes country completeness. A zero says nothing about extraction history.
+**Search priorities.** Forty-nine reference labels have no rows in any of the three views. Eight have only yearbook evidence. These are Lebanon, Malta, Mauritius, Qatar, Réunion, Solomon Islands, Timor-Leste and Trinidad and Tobago. No view establishes country completeness. A zero says nothing about extraction history.
 
 ### International facilities without coordinates
 
@@ -419,7 +467,7 @@ Project to LKS-92 / Latvia TM (EPSG:3059), intersect the reviewed pair and take 
 
 Choose **Mines & quarries → Explore**. Search by site name or source ID, or filter by listed commodity, region and evidence. For a worked example, choose **Jasansky et al.**, search **Antamina** in Peru and open **Annual data**. Compare the mass of the ore with the individual commodity series. Annual values can have different reporting periods and sources even within a single year. The filter for ore or coal tonnage tests the facility as a whole. Selecting copper alongside that filter does not establish the mass of copper extracted.
 
-The public edition includes 269,669 records and 270,200 plotted positions. The larger local edition includes 274,141 source records and 274,672 plotted positions. The United States label accounts for 148,862 records, other identified regions for 125,278, and one record lacks a country. There are 2,574 records with annual data. There is no global completeness estimate. Sources can duplicate a mine, group several pits together, or disagree on products and status. Multiple positions from a facility share one history. The offline browser lists that facility once, centers its first point when opened from search and plots every supplied position. Display thinning at small scales leaves overlapping records selectable.
+The public edition includes 270,029 records and 270,560 plotted positions. The larger local edition includes 274,501 source records and 275,032 plotted positions. The United States label accounts for 148,862 records, other identified regions for 125,638, and one record lacks a country. There are 2,574 records with annual data. There is no global completeness estimate. Sources can duplicate a mine, group several pits together, or disagree on products and status. Multiple positions from a facility share one history. The offline browser lists that facility once, centers its first point when opened from search and plots every supplied position. Display thinning at small scales leaves overlapping records selectable.
 
 | Layer | Included records | How to verify |
 | --- | --- | --- |

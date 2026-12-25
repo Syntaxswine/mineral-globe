@@ -10,13 +10,13 @@ const mineResearch=(()=>{
    '<h3>Three views of public coverage</h3><div class="worldTotals">'+
    [['public_records','Source labels'],['point_records','Map interiors'],['yearbook_ids','Yearbook IDs']].map(([key,t])=>'<div><strong>'+count(key)+' / 249</strong><small>'+t+'</small></div>').join('')+'</div>'+
    '<p>Counts overlap. A blank means no evidence in that view. Kosovo (XK) appears separately from the 249 reference labels. No country is certified complete.</p>'+
-   '<details><summary>How to read the three counts</summary><p>Labels follow the inventory, sometimes a parent country. One blank label and one joint Russia–Kazakhstan entry have no single country. MRDS is historical, WU is annual production.</p>'+
+   '<details><summary>How to read the three counts</summary><p>Labels follow the inventory, sometimes a parent country. One blank label and one joint Russia–Kazakhstan entry have no single country. MRDS is historical, WU is annual production. GeoNames (GAZ) points identify named features. They still need independent review.</p>'+
    '<p>Map counts test only the first coordinate against Natural Earth 1:10m map units. '+num(data.pointUnassigned)+' records have no single listed interior. Coastlines, borders and coordinates can differ. This check leaves all original names and points intact.</p>'+
    '<p>The USGS 2024 yearbook lists facilities and groups of workings, often without a precise locality. Only reviewed positions enter the globe. The source-label button searches the current edition. Map counts always use public data. Separate openings are excluded.</p>'+
    link(docs+'Vugg-country-coverage.csv','Country register')+' · '+link(docs+'Vugg-point-review.csv','Position differences')+'</details>'+
    '<div class="mineSelectors"><input id="gapFind" aria-label="Find country or territory" placeholder="Country, territory or code"><select aria-label="Coverage" id="gapFilter"><option value="">All areas</option>'+
    ['No rows','Single inventory','Multiple inventories'].map(t=>'<option value="'+t+'">'+(t==='No rows'?'No source label':t)+' · '+all.filter(r=>r.gap===t).length+'</option>').join('')+
-   '<option value="inside">Points without a source label</option><option value="new">Yearbook only</option><option value="none">No evidence in any view</option><option value="missing">Missing commodities</option></select></div><small id="gapCount"></small><div id="gapRows"></div></div>')
+   '<option value="gazOnly">Gazetteer labels only</option><option value="inside">Points without a source label</option><option value="new">Yearbook only</option><option value="none">No evidence in any view</option><option value="missing">Missing commodities</option></select></div><small id="gapCount"></small><div id="gapRows"></div></div>')
   $('gapBack').onclick=()=>back()
   $('findReports').onclick=()=>yearbookView.open(data,back)
   $('ivGo').onclick=()=>yearbookView.fluids(data,back)
@@ -25,6 +25,7 @@ const mineResearch=(()=>{
    const q=norm($('gapFind').value.trim()),f=$('gapFilter').value
    const rows=all.filter(r=>{
     if(!norm([r.name,r.source_label,r.code].join(' ')).includes(q))return false
+    if(f==='gazOnly')return /^GAZ [0-9]+$/.test(r.by_inventory)
     if(f==='missing')return r.no_commodity
     if(f==='inside')return !r.public_records&&r.point_records
     if(f==='new'||f==='none')return !r.public_records&&!r.point_records&&(f==='new')===!!r.yearbook_ids
@@ -35,6 +36,7 @@ const mineResearch=(()=>{
    $('gapRows').innerHTML=rows.map(r=>'<article><strong>'+esc(r.name)+' · '+r.code+'</strong>'+
      '<div class="worldTotals">'+[['iso','public_records','by label'],['land','point_records','by map'],['yb','yearbook_ids','yearbook IDs']].map(([k,n,t])=>
       r[n]?'<button class="inlineButton" data-'+k+'="'+r.code+'">'+num(r[n])+' '+t+' ↗</button>':'<small>0 '+t+'</small>').join('')+'</div>'+
+     (/^GAZ [0-9]+$/.test(r.by_inventory)?'<small class="gold">GeoNames only · verify extraction and identity</small>':'')+
      '<small>'+esc(r.by_inventory)+(r.no_commodity?' · '+num(r.no_commodity)+' without commodity labels':'')+
      (r.unplaced_ids?' · '+num(r.unplaced_ids)+' yearbook IDs without positions':'')+'</small></article>').join('')
   }
@@ -74,7 +76,14 @@ const mineResearch=(()=>{
    button('kukBack','← Mine search')+Object.keys(keys).filter(k=>k!==code).map(k=>button(k,data.regional[k].name)).join('')+'</div>'+
    '<h3>Historical tungsten working</h3><strong>'+esc(m.aliases)+'</strong><p>'+esc(m.evidence)+'</p><small>'+esc(m.position)+'</small>'+
    '<div class="mineActions">'+button('kukMap','Show study area')+link(m.url,'Mining p. 37')+link(m.map_url,'Fig. 1')+'</div>'+
+   data.neaStudies.filter(t=>t.site===code&&t.key.startsWith('growth-')).map(t=>
+    '<article><strong>'+esc(t.material)+'</strong><p>'+esc(t.evidence)+'</p><small>'+esc(t.limit)+'</small>'+link(t.url,t.locator)+'</article>').join('')+
    overlaps(data,m)+(sample?'<h3>Pit 18 · sample link unresolved</h3><p>Ontoev ties bismuthinite sample <b>3/56</b> to pit 18. Buk-4 has bismuthinite too, but its fluids were measured in vein quartz. The 1964 account describes stockwork stringers. Neither mineral nor deposit fixes the location.</p>'+
+    '<details id="bukukaSurvey"><summary>2003 survey · Soviet and later sources</summary>'+
+    '<p>The M-50-26 deposit entry places the field at 51°11′ N, 116°37′ E. That is about 4.5 km from the centre of the 2019 study box. Neither point identifies a pit.</p>'+
+    data.neaStudies.filter(t=>t.site===code&&t.key.startsWith('bib-')).map(t=>
+     '<article><strong>'+esc(t.material)+'</strong><p>'+esc(t.evidence)+'</p><small>'+esc(t.limit)+'</small>'+link(t.url,t.locator)+'</article>').join('')+
+    link(docs+'Vugg-NE-Asia-studies.csv','Bibliographic and geological notes')+'</details>'+
     '<details id="bukukaCatalogue"><summary>Reserve report 309229 · archive Р-153</summary>'+
     '<p>Catalogue leads only. The stop decision, last ore production and administrative liquidation may have different dates.</p>'+
     data.findingAids.map(a=>'<article><strong>'+esc(a.reference)+'</strong>'+link(a.url,a.locator)+

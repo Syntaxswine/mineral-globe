@@ -159,6 +159,13 @@
 !/Vugg-ICPE.csv
 !/Vugg-Mayotte.csv
 !/Vugg-islands.csv
+!/Vugg-NE-Asia.csv
+!/Vugg-gazetteer.csv
+!/Vugg-gazetteer-coverage.csv
+!/Vugg-Wunugetushan.csv
+!/Vugg-NE-Asia-studies.csv
+!/source/occurrences/nea.py
+!/source/occurrences/check_nea.py
 !/Vugg-Manx-fluids.csv
 !/Vugg-Manx-growth.csv
 !/source/occurrences/islands.py

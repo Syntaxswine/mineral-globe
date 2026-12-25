@@ -6,6 +6,14 @@ Spin the globe by dragging. Zoom with the wheel or two fingers. Gold dots show o
 
 [Rock Bot’s roadmap](ROADMAP.md) describes a future atlas of geological arguments, with a hypothesis workbench and linked geological, evidence and model timelines.
 
+## Northeast Asia and the next ten geographic leads
+
+Open [Wunugetushan](https://syntaxswine.github.io/mineral-globe/#mine/NEA-979) to inspect [220 quartz inclusion rows](Vugg-Wunugetushan.csv) by mineralization stage and inclusion type. The source table and article disagree on several ranges. Two repeated rows are flagged. The globe preserves both sources and leaves the precursor broth open.
+
+The [Northeast Asia survey review](Vugg-NE-Asia.csv) adds 281 lode and 45 placer district records. Seven lodes lack confirmed output. Explore [Khargait beryl](https://syntaxswine.github.io/mineral-globe/#mine/NEA-470), [Kharga gold generations](https://syntaxswine.github.io/mineral-globe/#mine/NEA-1282) and [Bukuka’s Soviet bibliography](https://syntaxswine.github.io/mineral-globe/#bukuka). See [the geological notes](Vugg-NE-Asia-studies.csv) and [methods](Vugg-methods.md#northeast-asia-and-named-mine-features).
+
+The **Gazetteer labels only** filter isolates 34 named features across ten previously uncovered labels. [Decisions](Vugg-gazetteer.csv) and [59 country extracts](Vugg-gazetteer-coverage.csv) use [GeoNames](https://www.geonames.org/) under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), filtered and annotated here. Their identities and operating histories still need review.
+
 ## Four more island inventories
 
 [Balladoole](https://syntaxswine.github.io/mineral-globe/#mine/ISL-34) separates an abandoned quarry from a mineralized foreshore about 361 m away. Compare [26 Manx fluid entries](Vugg-Manx-fluids.csv) and [seven growth observations](Vugg-Manx-growth.csv). The original and later quartz summaries disagree on temperature limits. Secondary inclusions remain distinct from potential growth fluids.
@@ -28,9 +36,9 @@ The [survey register](Vugg-islands.csv) preserves 73 references behind 36 map re
 
 [Explore the 33 Latvian listings](https://syntaxswine.github.io/mineral-globe/#yearbook/LV) or inspect [Caunes](https://syntaxswine.github.io/mineral-globe/#mine/LV-2). The clay quarry appears under a different deposit name in the licence register. Compare both polygons and the [operator’s evidence](Vugg-methods.md#latvian-working-areas).
 
-[Compare source labels, map positions and yearbook records](https://syntaxswine.github.io/mineral-globe/#coverage). Of 249 countries and territories, **174** have a public inventory label, **181** have mapped interiors and **162** have 2024 yearbook listings. Kosovo has a separate supplemental row. The [country register](Vugg-country-coverage.csv) has **59** reference labels without evidence in any of the three views. None are marked complete.
+[Compare source labels, map positions and yearbook records](https://syntaxswine.github.io/mineral-globe/#coverage). Of 249 countries and territories, **184** have a public inventory label, **188** have mapped interiors and **162** have 2024 yearbook listings. Kosovo has a separate supplemental row. The [country register](Vugg-country-coverage.csv) has **49** reference labels without evidence in any of the three views. None are marked complete.
 
-[Search the 2024 USGS yearbook](https://syntaxswine.github.io/mineral-globe/#yearbook) by company, locality, commodity or facility ID. [7,964 commodity entries](Vugg-Yearbook.csv) cover 6,380 IDs. Two have reviewed positions in [Greenland](Vugg-Greenland.csv) and 14 in [Latvia](Vugg-Latvia.csv). The other 6,364 remain unplaced in this inventory. Compare [1,988 map exceptions](Vugg-point-review.csv) with the [selection and location rules](Vugg-methods.md#world-coverage-by-source-label).
+[Search the 2024 USGS yearbook](https://syntaxswine.github.io/mineral-globe/#yearbook) by company, locality, commodity or facility ID. [7,964 commodity entries](Vugg-Yearbook.csv) cover 6,380 IDs. Two have reviewed positions in [Greenland](Vugg-Greenland.csv) and 14 in [Latvia](Vugg-Latvia.csv). The other 6,364 remain unplaced in this inventory. Compare [2,002 map exceptions](Vugg-point-review.csv) with the [selection and location rules](Vugg-methods.md#world-coverage-by-source-label).
 
 [Inspect Ivigtut’s 17 fluid groups](https://syntaxswine.github.io/mineral-globe/#ivigtut). Quartz overgrew siderite fragments, but we cannot link that event to a specific leachate. The [reported concentrations](Vugg-Ivigtut.csv) depend on average salinity. The indexed table is preserved for checking against the original PDF, which remains unavailable locally.
 
@@ -125,7 +133,7 @@ Open **Check precursor broths** and pick a scenario. Every initial field has a f
 
 ## Coverage
 
-The public snapshot includes **269,669 mine and quarry records**, of which **120,806** carry an identified geographic label other than United States, including separately listed territories. One has no country. Survey coverage is uneven. Records can overlap across inventories. An abandoned or historic working may lack evidence of production. Blank commodities and dates remain unknown.
+The public snapshot includes **270,029 mine and quarry records**, of which **121,166** carry an identified geographic label other than United States, including separately listed territories. One has no country. Survey coverage is uneven. Records can overlap across inventories. An abandoned or historic working may lack evidence of production. Blank commodities and dates remain unknown.
 
 There are **280 reviewed growth observations across 134 mineral pairs and 52 records**. Each arrow has a local scope. A plus sign leaves the order unresolved. Some claims share a source passage. The 529 growth links include 245 rows with an identifiable host stage. Trapping can occur after host growth. No simulator recipes were changed.
 

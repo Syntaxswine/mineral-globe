@@ -1,0 +1,60 @@
+﻿code,country,features,hits,plotted,held,source,archive_sha256
+AS,American Samoa,996,0,0,0,https://download.geonames.org/export/dump/AS.zip,f650694e8976298bc04a558a65c6b9347a0949d09ddb627ca20e9e24c36cfc9c
+AD,Andorra,3267,1,1,0,https://download.geonames.org/export/dump/AD.zip,2b66d345c53cf78a787007c0d0f08bad3d60a552d4ed97dd451c32572b4de7ad
+AI,Anguilla,235,0,0,0,https://download.geonames.org/export/dump/AI.zip,060cc5f5a0e6977ba0fd368b9393a48ee9544ec3defe40587339199e3322a175
+AQ,Antarctica,18571,0,0,0,https://download.geonames.org/export/dump/AQ.zip,3bda2f7b15f0cb977627a99691f122d0a5e15b5be9440eff208acabe0372e45c
+AW,Aruba,488,0,0,0,https://download.geonames.org/export/dump/AW.zip,3ac3b521533e9107803c02939d4a6eba94fc092f94a461a78ce38365aefab88f
+BH,Bahrain,1515,0,0,0,https://download.geonames.org/export/dump/BH.zip,76811ab7524689bdc7b460363a6db76cd555815d7ad2ac400d6b75137ea6859c
+BJ,Benin,5978,1,1,0,https://download.geonames.org/export/dump/BJ.zip,46b0f54a09400da8be42bebc24e3c70af27cd88ad9873806dbf6a07a9e5abd84
+BM,Bermuda,677,0,0,0,https://download.geonames.org/export/dump/BM.zip,0496c9f9bffef76a86ca5b5c6ceddcc47ed94935bc7c548dbd735acab2cfb3b4
+BQ,"Bonaire, Sint Eustatius and Saba",517,0,0,0,https://download.geonames.org/export/dump/BQ.zip,a9035df43c5d7ae5638af76faf1949bcb9210f81e67dabe76875c2b1223670e5
+BV,Bouvet Island,48,0,0,0,https://download.geonames.org/export/dump/BV.zip,3e7625b27ccc2543e1a018c5039ee31789b326d0993a8d80918b1b70ee5e9b16
+IO,British Indian Ocean Territory,123,0,0,0,https://download.geonames.org/export/dump/IO.zip,8b9a7fa235f5c288eb07e41b4a48c0cac766cdfd45dfe1e6df4102fb67872ec6
+BN,Brunei Darussalam,1226,0,0,0,https://download.geonames.org/export/dump/BN.zip,b644f607e031e3b93f18a6e946b3e24b6416432b4959ba61a1049fd29464489e
+KY,Cayman Islands,380,0,0,0,https://download.geonames.org/export/dump/KY.zip,8d9242b7c69e6d5aa5412ce2c63747a9d1ffd3ff32348f447cf7305eaad0a2b4
+CC,Cocos (Keeling) Islands,60,0,0,0,https://download.geonames.org/export/dump/CC.zip,1f6ee6b51eb4c2fb7b04f6f804b0aea25ac890cf90361fc55c99e45bbe3e1402
+KM,Comoros,1133,0,0,0,https://download.geonames.org/export/dump/KM.zip,59d1b9172fb5db5b83589935d8526c02d7d17ec53cbfbbe3b45f930d6e27dde2
+CK,Cook Islands,805,0,0,0,https://download.geonames.org/export/dump/CK.zip,121074084c5ae095a28be1ac33eb085bcc9d7cd7fad58d8c80802a91e9dd6507
+DM,Dominica,464,0,0,0,https://download.geonames.org/export/dump/DM.zip,0bb499052d6c180ee0563a6171b2fe3e90daf7d88cd8a688d3ea8fa203bf8999
+GQ,Equatorial Guinea,4398,0,0,0,https://download.geonames.org/export/dump/GQ.zip,39346179456eebcfc553fa5dd31009b9eaebe6460fd91a82454695caf8d59c06
+FK,Falkland Islands (Malvinas),1128,0,0,0,https://download.geonames.org/export/dump/FK.zip,762dcc79e7872843b076d590f072142c7ee331948e00887291638dfc34e449a6
+FO,Faroe Islands,1902,0,0,0,https://download.geonames.org/export/dump/FO.zip,c8ddc3795d60676bcab1cb0686c2bf79d900e48a8a2e7bf67c782b2f48e2b0ac
+TF,French Southern Territories,1650,0,0,0,https://download.geonames.org/export/dump/TF.zip,af24e76ec7ed52d1d597a0c7ed5e8d719451954d6c0390d87d0a135554ac5b8b
+GM,Gambia,2413,0,0,0,https://download.geonames.org/export/dump/GM.zip,1d17291deb328b3b1f92d47f9b862f73337526e0cd055f6c71ea1613657fd4c1
+GI,Gibraltar,267,2,2,0,https://download.geonames.org/export/dump/GI.zip,c8bb1be4b55b45902fd08e8b6894d0bd94f2d9f33e9fee0d28f5411dcb631e9f
+GD,Grenada,792,0,0,0,https://download.geonames.org/export/dump/GD.zip,8f709272cded87d5e63bc12ea38b771ff1bbafcdc4e44155930c9ea2e973ade6
+GU,Guam,1222,5,5,0,https://download.geonames.org/export/dump/GU.zip,bb405ea9d7f6f895501a398885690a25e4954d8136f0f73093f10fd7ee37726b
+GW,Guinea-Bissau,6948,0,0,0,https://download.geonames.org/export/dump/GW.zip,1280fce4697aa81e81694558e63b0141b0b08d279c9fd17fe4fe122f705e6673
+HM,Heard Island and McDonald Islands,97,0,0,0,https://download.geonames.org/export/dump/HM.zip,d03fe28bfcb698ba66dc0479a1bf17e4079fb451f6e4461281c3b3854589f8b0
+VA,Holy See (Vatican City State),130,0,0,0,https://download.geonames.org/export/dump/VA.zip,153ef86c33ccd7d8c7864762fe433305102a6107d3764b5deb0cf39057da1718
+KW,Kuwait,1004,0,0,0,https://download.geonames.org/export/dump/KW.zip,762f426158898792d3359dd2a7fa5c3b3231dd2e43ca59d900fc26645e972325
+LI,Liechtenstein,1847,4,4,0,https://download.geonames.org/export/dump/LI.zip,d7dbe06b32b1282a13611862b92f613bbf5f4dfcbd45844994bf62d5e8a7e55b
+MO,Macao,180,0,0,0,https://download.geonames.org/export/dump/MO.zip,1a4a005b6b1795c9b54af8b67092a3b65e542d169b541d3b56b130a27c2076c2
+MV,Maldives,1773,0,0,0,https://download.geonames.org/export/dump/MV.zip,89c6fa71f984bb78dcd8446c580c4d3ab8ebc81f36cc827cd59350b86a2d1e65
+MQ,Martinique,3180,0,0,0,https://download.geonames.org/export/dump/MQ.zip,18aa530f1947ec070f98fb891f42851371ace411edf910dce0eb4ef137a8e6cf
+MC,Monaco,112,0,0,0,https://download.geonames.org/export/dump/MC.zip,2f5dbdee70e10f8b1299f2553141b90cd62c6b6fb7aa67e203d9621de5a88076
+MS,Montserrat,308,0,0,0,https://download.geonames.org/export/dump/MS.zip,d8b2666800dbfbc8b14a85e3ee9ae05400d7cd15601f12ac4ef89fb6e4fcde01
+NU,Niue,325,0,0,0,https://download.geonames.org/export/dump/NU.zip,22013ed890e04579c625420208ed55a80ae6eb6d40582a643aa9a81043d2092c
+NF,Norfolk Island,81,0,0,0,https://download.geonames.org/export/dump/NF.zip,1a60957f9a15015787b9acf14ce648f906259e648c48fc8d798b7419d5945bcc
+PW,Palau,831,19,12,7,https://download.geonames.org/export/dump/PW.zip,0225efd473c428d0ef15b15b0f3489b6c016da5a3df5867b19915d1d1b706e13
+PN,Pitcairn,45,0,0,0,https://download.geonames.org/export/dump/PN.zip,f5b7e1e90fdf27a15a188fcc693a38d7254f266148f5b12d089c50d5754084a0
+BL,Saint Barthélemy,133,0,0,0,https://download.geonames.org/export/dump/BL.zip,0ea5e4381f13f87a48f0ee4bfffd4f1426941085f42029012742dcdf6f128f5a
+SH,"Saint Helena, Ascension and Tristan da Cunha",665,0,0,0,https://download.geonames.org/export/dump/SH.zip,452ea852747a5470d3e2cf6c634ca30395b691997a31d0f00d3c2f2167ffbcf8
+KN,Saint Kitts and Nevis,545,0,0,0,https://download.geonames.org/export/dump/KN.zip,28c50b3e5aca2bd65b5f1df3e40c2cdfab62ad63f3d96f6094dfafe7656c2a5c
+LC,Saint Lucia,1540,0,0,0,https://download.geonames.org/export/dump/LC.zip,1be3daa8162a88f2e00caafd94daab67338d3dc150568ec90176128f723deb15
+MF,Saint Martin (French part),230,0,0,0,https://download.geonames.org/export/dump/MF.zip,b389529178502439c83d2665187091baa74e752ca0092a61c3741ee47d975615
+PM,Saint Pierre and Miquelon,522,0,0,0,https://download.geonames.org/export/dump/PM.zip,95a468fb38e615321e2e4be3db72e3e6939b4874e5e618a57ff7831ff5a08580
+VC,Saint Vincent and the Grenadines,691,1,1,0,https://download.geonames.org/export/dump/VC.zip,7c3fd53243e5007fbd5ff24091a4dd27fee2ff48d602e5bcef352ba3792914e6
+WS,Samoa,931,0,0,0,https://download.geonames.org/export/dump/WS.zip,5b35ab52dec83770453d2374bd0f8b9b85aaa23ac6c3eab127cc40ebc7e1a49a
+SM,San Marino,71,0,0,0,https://download.geonames.org/export/dump/SM.zip,dbfcfa7e26a5c969bd3042e1f1cd0c4e5184b10df3614b32be1f38288c0d77c9
+ST,Sao Tome and Principe,1301,0,0,0,https://download.geonames.org/export/dump/ST.zip,76e53597635789d788c17704e709baae91a1f143ac7910a7ca008e3ad1dd1be5
+SG,Singapore,1979,3,3,0,https://download.geonames.org/export/dump/SG.zip,c9277122bcc2b14fcae2a7011a615c2903eb5c364706554665f27cc7c7612172
+SX,Sint Maarten (Dutch part),200,0,0,0,https://download.geonames.org/export/dump/SX.zip,aa2f20f78eb831b6ccc03fc76bb1f0776ac6480d376947a34cc194524f23234e
+GS,South Georgia and the South Sandwich Islands,814,0,0,0,https://download.geonames.org/export/dump/GS.zip,d367e933ba3c342c5c04ca17eaf80494090ef38c2bef52dae0d53569a0f8d130
+TK,Tokelau,118,0,0,0,https://download.geonames.org/export/dump/TK.zip,bc0c2871f843d5faac10d7cbd40f719aa8539d682bdb5542d78cfed89265def2
+TO,Tonga,772,0,0,0,https://download.geonames.org/export/dump/TO.zip,b235bcd010cf6919f7abf24d5c04069fcbd90358ee01b352bfab68600574b9d2
+TC,Turks and Caicos Islands,619,0,0,0,https://download.geonames.org/export/dump/TC.zip,f05c42a6e47362d709d49eac77e80d11b3ec9d5650db165b44e07d4e576f2be2
+TV,Tuvalu,356,2,1,1,https://download.geonames.org/export/dump/TV.zip,853b276aeaec24fdab295ef7c3adda178003d11418e6e92bd033b0ef8dacbc47
+UM,United States Minor Outlying Islands,279,6,4,2,https://download.geonames.org/export/dump/UM.zip,d32bd89ae7cae1eb080d8d283a9888e872238f0df65d893a625f74dcf4bb9540
+WF,Wallis and Futuna,628,0,0,0,https://download.geonames.org/export/dump/WF.zip,f1eb1550965ae12922f9b3782878cfca3f58f7e3aec2efaf9ce3051e62475cfc
+AX,Åland Islands,3647,0,0,0,https://download.geonames.org/export/dump/AX.zip,450eb17da29013cde955e98a86f4174de14c4756cd66b01c3c5be62a2f0832d3

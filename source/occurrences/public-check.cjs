@@ -259,12 +259,15 @@ const manifest=JSON.parse(fs.readFileSync(path.resolve(__dirname,'../../provenan
   assert.equal(await page.locator('#record [data-net-jump]').count(),0)
   await click('removeNet')
   await click('mineBrowse');await click('mineReset')
-  assert.match(await id('mineTotal').innerText(),/269,669 records · 1,014 with annual data/)
+  assert.match(await id('mineTotal').innerText(),/270,029 records · 1,014 with annual data/)
   await click('worldReview')
   await pick('gapFilter','No rows')
-  assert.match(await id('gapCount').innerText(),/76 areas · 0 records/)
+  assert.match(await id('gapCount').innerText(),/66 areas · 0 records/)
+  await pick('gapFilter','gazOnly')
+  assert.match(await id('gapCount').innerText(),/10 areas · 34 records/)
+  assert.match(await id('gapRows').innerText(),/Palau[\s\S]+GeoNames only/)
   await pick('gapFilter','none')
-  assert.match(await id('gapCount').innerText(),/59 areas/)
+  assert.match(await id('gapCount').innerText(),/49 areas/)
   await pick('gapFilter','new')
   assert.match(await id('gapCount').innerText(),/8 areas/)
   await pick('gapFilter','')
@@ -307,13 +310,17 @@ const manifest=JSON.parse(fs.readFileSync(path.resolve(__dirname,'../../provenan
   await pick('gapFilter','')
   await id('gapFind').fill('russia')
   await page.locator('[data-iso="RU"]').click()
-  assert.match(await id('mineTotal').innerText(),/881 records/)
+  assert.match(await id('mineTotal').innerText(),/988 records/)
   await pick('mineFeed','KUK')
   assert.match(await id('mineTotal').innerText(),/^3 records/)
   await click('kukReview')
   assert.match(await id('modalBody').innerText(),/3\/56/)
   assert.match(await id('modalBody').textContent(),/CO2±CH printed|CH printed without a subscript/)
-  assert.equal(await page.locator('.atlasAudit summary').count(),17)
+  assert.equal(await page.locator('.atlasAudit summary').count(),18)
+  await page.locator('#bukukaSurvey summary').click()
+  assert.equal(await page.locator('#bukukaSurvey article').count(),6)
+  assert.match(await id('bukukaSurvey').innerText(),/M-50-26[\s\S]+Gaivoronsky 1995[\s\S]+146–148/)
+  await page.locator('#bukukaSurvey summary').click()
   await page.locator('#bukukaCatalogue summary').click()
   assert.equal(await page.locator('#bukukaCatalogue article').count(),7)
   assert.match(await id('bukukaCatalogue').innerText(),/309229[\s\S]+7858[\s\S]+23 February 1960[\s\S]+inventory 2/)
@@ -331,7 +338,7 @@ const manifest=JSON.parse(fs.readFileSync(path.resolve(__dirname,'../../provenan
   assert.match(await id('growthDetail').innerText(),/Buk-4/)
   await click('closeScope')
   await click('mineBrowse');await click('mineReset')
-  await pick('mineRegion','outside');assert.match(await id('mineTotal').innerText(),/120,806 records/)
+  await pick('mineRegion','outside');assert.match(await id('mineTotal').innerText(),/121,166 records/)
   for(const feed of ['ON','BC','NODD'])assert.equal(await page.locator('#mineFeed option[value='+feed+']').count(),0)
   for(const [source,n] of [['MEA',190],['EUR',616],['LAC',382],['NEU',464],['ASI',691],['AFR',878]]){
    await pick('mineFeed',source);assert.ok((await id('mineTotal').innerText()).startsWith(n+' records'))
@@ -396,6 +403,12 @@ const manifest=JSON.parse(fs.readFileSync(path.resolve(__dirname,'../../provenan
    ['CAF',360,'CAF-00051',/cafmine00051[\s\S]+2020-08-16 · gold · remote[\s\S]+2019-04-23 · diamond · on-site/],
    ['COD','3,468','COD-00307',/codmine00307[\s\S]+2014-02-11 · gold[\s\S]+2009-01-01 · cassiterite/],
    ['ICPE','2,078','ICPE-0003201199',/No listed commodity[\s\S]+48205[\s\S]+33530[\s\S]+800000 unit unlisted/],
+   ['NEA',326,'NEA-979',/Wunugetushan[\s\S]+Raman[\s\S]+220 table rows[\s\S]+43 sample labels/],
+   ['NEA',326,'NEA-150',/Kumsan[\s\S]+1950–52[\s\S]+unconfirmed/],
+   ['NEA',326,'NEA-470',/Khargait 1[\s\S]+Beryl[\s\S]+240–308/],
+   ['NEA',326,'NEA-10065',/Dambuki-Part A[\s\S]+Never sum/],
+   ['GAZ',34,'GAZ-7602043',/Name only[\s\S]+Niulakita[\s\S]+1889–1902/],
+   ['GAZ',34,'GAZ-7671035',/Angaur[\s\S]+1955/],
    ['ISL',36,'ISL-34',/SC 245682[\s\S]+SC 243679[\s\S]+Growth and alteration[\s\S]+15.2–16.9 wt%/],
    ['ISL',36,'ISL-36',/23,069 t[\s\S]+Baillif boundary/],
    ['ISL',36,'ISL-9',/SC 267 702[\s\S]+SC 269 101 · withheld/],
@@ -424,6 +437,13 @@ const manifest=JSON.parse(fs.readFileSync(path.resolve(__dirname,'../../provenan
    await id('mineQuery').fill(idCode)
    await page.locator('.mineItem').click()
    assert.match(await id('record').innerText(),rx)
+   if(idCode==='NEA-979'){
+    assert.equal(await page.locator('.wuGroup').count(),8)
+    await page.locator('.wuGroup summary').first().click()
+    assert.match(await id('record').innerText(),/Z561-3 · row 3[\s\S]+5.9 wt%[\s\S]+Clathrate 6.9 °C/)
+    await page.locator('.neaSource summary').click()
+    assert.match(await id('record').innerText(),/Weishi, 1994[\s\S]+row 980/)
+   }
    if(idCode==='ISL-34'){
     const ps=page.locator('.manxFluid').filter({hasText:'15.2–16.9 wt%'}).first()
     await ps.locator('summary').click()

@@ -34,10 +34,12 @@ def verify_public():
     data = json.loads(gzip.decompress(blob))
     del html,blob
     rows = {r[7]:r for r in data['rows']}
-    assert len(rows)==len(data['rows'])==manifest['mine_records']==269669
-    assert len(rows)+len(data['extra'])==manifest['positions']==270200
-    assert sum(r[3] not in ('United States','') for r in rows.values())==manifest['non_US']==120806
+    assert len(rows)==len(data['rows'])==manifest['mine_records']==270029
+    assert len(rows)+len(data['extra'])==manifest['positions']==270560
+    assert sum(r[3] not in ('United States','') for r in rows.values())==manifest['non_US']==121166
     assert 'LAC-288' not in rows and 'QCN-6504' in rows
+    import check_nea
+    check_nea.verify(data,rows,table)
     import check_islands
     check_islands.verify(data,rows,table)
     import check_phosphate
