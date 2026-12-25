@@ -259,7 +259,7 @@ const manifest=JSON.parse(fs.readFileSync(path.resolve(__dirname,'../../provenan
   assert.equal(await page.locator('#record [data-net-jump]').count(),0)
   await click('removeNet')
   await click('mineBrowse');await click('mineReset')
-  assert.match(await id('mineTotal').innerText(),/286,421 records · 1,014 with annual data/)
+  assert.match(await id('mineTotal').innerText(),/286,459 records · 1,014 with annual data/)
   await click('viewFootprints')
   assert.match(await id('mineTotal').innerText(),/^73,913 land footprints/)
   assert.ok(await id('mineGood').isDisabled())
@@ -286,7 +286,7 @@ const manifest=JSON.parse(fs.readFileSync(path.resolve(__dirname,'../../provenan
   await page.getByText(/1,609 point records/).waitFor()
   await id('gapFind').fill('')
   await pick('gapFilter','landOnly')
-  assert.match(await id('gapCount').innerText(),/4 areas/)
+  assert.match(await id('gapCount').innerText(),/2 areas/)
   await page.locator('[data-tw="GW"]').click()
   assert.equal(await id('mineRegion').inputValue(),'@GW')
   await click('mineMap')
@@ -335,6 +335,40 @@ const manifest=JSON.parse(fs.readFileSync(path.resolve(__dirname,'../../provenan
   await click('tuOpen')
   assert.match(await id('tuCount').innerText(),/62 lines/)
   await click('tuMine')
+  await page.evaluate(()=>{location.hash='mine/NPI-28'})
+  await page.locator('#record a[href$="#mine/NPI-28"]').waitFor()
+  assert.match(await id('record').innerText(),/Pyramiden[\s\S]*1926[\s\S]*1998[\s\S]*Norwegian Polar Institute/)
+  await page.evaluate(()=>{location.hash='mine/QRY-55'})
+  await page.locator('#record a[href$="#mine/QRY-55"]').waitFor()
+  assert.match(await id('record').innerText(),/Tal-Warda[\s\S]*451481[\s\S]*32633/)
+  await page.evaluate(()=>{location.hash='trepca'})
+  await id('trSelect').waitFor()
+  assert.equal(await page.locator('#trGroups article').count(),4)
+  assert.match(await id('trGroups').innerText(),/19.8 to 20.6[\s\S]*2.6 to 4.2[\s\S]*25.8 to 26.2/)
+  async function assertTrRanges(n){
+   const ranges=page.locator('#trGroups .trBar')
+   assert.equal(await ranges.count(),n)
+   assert.ok(await ranges.evaluateAll(nodes=>nodes.every(el=>{
+    const r=el.getBoundingClientRect(),axis=el.parentElement.getBoundingClientRect()
+    const [lo,hi]=el.closest('article').querySelector('.worldTotals strong').textContent.split(' to ').map(Number)
+    return getComputedStyle(el).transform==='none'&&Math.abs(r.width-(axis.width-1)*(hi-lo)/30)<0.1&&
+     Math.abs(r.left-axis.left-(axis.width-1)*lo/30)<0.1
+   })))
+  }
+  await assertTrRanges(3)
+  if(process.env.ATLAS_CAPTURE)await id('coverage').screenshot({path:'tmp/tr-study.png'})
+  await pick('trSelect','T2a')
+  assert.equal(await page.locator('#trGroups article').count(),3)
+  await page.locator('#trGroups summary').first().click()
+  assert.match(await id('trGroups').innerText(),/duplicates T2[\s\S]*52 to 89/)
+  assert.match(await id('trGrowth').innerText(),/pink carbonate[\s\S]*yellow carbonate[\s\S]*white carbonate/)
+  await page.locator('[data-tr="10134225"]').click()
+  await click('trOpen')
+  await pick('trSelect','')
+  assert.equal(await page.locator('#trGroups article').count(),15)
+  await assertTrRanges(13)
+  await page.locator('[data-tr="10073167"]').click()
+  await id('trOpen').waitFor()
   await page.evaluate(()=>{location.hash='mine/CHQ-90004'})
   await page.locator('[data-swiss="CHQ-90017"]').first().waitFor()
   assert.match(await id('record').innerText(),/Untervaz[\s\S]*1376[\s\S]*inside[\s\S]*swisstopo/)
@@ -412,9 +446,9 @@ const manifest=JSON.parse(fs.readFileSync(path.resolve(__dirname,'../../provenan
   await click('mineReturn');await click('mineReset')
   await click('worldReview')
   await pick('gapFilter','No rows')
-  assert.match(await id('gapCount').innerText(),/57 areas · 0 records/)
+  assert.match(await id('gapCount').innerText(),/51 areas · 0 records/)
   await pick('gapFilter','gazOnly')
-  assert.match(await id('gapCount').innerText(),/10 areas · 34 records/)
+  assert.match(await id('gapCount').innerText(),/13 areas · 42 records/)
   assert.match(await id('gapRows').innerText(),/Palau[\s\S]+GeoNames only/)
   await pick('gapFilter','none')
   assert.match(await id('gapCount').innerText(),/42 areas/)
@@ -422,7 +456,7 @@ const manifest=JSON.parse(fs.readFileSync(path.resolve(__dirname,'../../provenan
   assert.match(await id('gapRows').innerText(),/Monaco still needs a source/)
   assert.match(await id('gapCount').innerText(),/43 areas/)
   await pick('gapFilter','new')
-  assert.match(await id('gapCount').innerText(),/6 areas/)
+  assert.match(await id('gapCount').innerText(),/3 areas/)
   await pick('gapFilter','')
   await id('gapFind').fill('Latvia')
   assert.match(await id('gapRows').innerText(),/19 yearbook IDs without positions/)
@@ -495,7 +529,7 @@ const manifest=JSON.parse(fs.readFileSync(path.resolve(__dirname,'../../provenan
   assert.match(await id('growthDetail').innerText(),/Buk-4/)
   await click('closeScope')
   await click('mineBrowse');await click('mineReset')
-  await pick('mineRegion','outside');assert.match(await id('mineTotal').innerText(),/137,558 records/)
+  await pick('mineRegion','outside');assert.match(await id('mineTotal').innerText(),/137,596 records/)
   for(const feed of ['ON','BC','NODD'])assert.equal(await page.locator('#mineFeed option[value='+feed+']').count(),0)
   for(const [source,n] of [['MEA',190],['EUR',616],['LAC',382],['NEU',464],['ASI',691],['AFR',878]]){
    await pick('mineFeed',source);assert.ok((await id('mineTotal').innerText()).startsWith(n+' records'))
@@ -568,8 +602,8 @@ const manifest=JSON.parse(fs.readFileSync(path.resolve(__dirname,'../../provenan
    ['NEA',326,'NEA-150',/Kumsan[\s\S]+1950–52[\s\S]+unconfirmed/],
    ['NEA',326,'NEA-470',/Khargait 1[\s\S]+Beryl[\s\S]+240–308/],
    ['NEA',326,'NEA-10065',/Dambuki-Part A[\s\S]+Never sum/],
-   ['GAZ',34,'GAZ-7602043',/Name only[\s\S]+Niulakita[\s\S]+1889–1902/],
-   ['GAZ',34,'GAZ-7671035',/Angaur[\s\S]+1955/],
+   ['GAZ',43,'GAZ-7602043',/Name only[\s\S]+Niulakita[\s\S]+1889–1902/],
+   ['GAZ',43,'GAZ-7671035',/Angaur[\s\S]+1955/],
    ['ISL',36,'ISL-34',/SC 245682[\s\S]+SC 243679[\s\S]+Growth and alteration[\s\S]+15.2–16.9 wt%/],
    ['ISL',36,'ISL-36',/23,069 t[\s\S]+Baillif boundary/],
    ['ISL',36,'ISL-9',/SC 267 702[\s\S]+SC 269 101 · withheld/],
@@ -938,7 +972,7 @@ const manifest=JSON.parse(fs.readFileSync(path.resolve(__dirname,'../../provenan
   await pick('afHost','4')
   assert.match(await id('afDetail').innerText(),/0,225132/)
   assert.ok(await id('coverage').evaluate(x=>x.scrollWidth<=x.clientWidth+2),'Nilaw on mobile')
-  for(const code of ['CHQ-80149','AFG-425','TW-36484','SB-1','NSW-181600','NSW-103288','PAC-1','PAC-4','PAC-7','PTQ-5324','NSM-E03-093','NSO-ARD-1-001','CAN-2025-131','CVC-331']){
+  for(const code of ['NPI-75','QRY-7','CHQ-80149','AFG-425','TW-36484','SB-1','NSW-181600','NSW-103288','PAC-1','PAC-4','PAC-7','PTQ-5324','NSM-E03-093','NSO-ARD-1-001','CAN-2025-131','CVC-331']){
    await page.evaluate(v=>{location.hash='mine/'+v},code)
    await page.locator('#record a[href$="#mine/'+code+'"]').waitFor()
    assert.ok(await id('detail').evaluate(x=>x.scrollWidth<=x.clientWidth+2),'Inventory card on mobile')

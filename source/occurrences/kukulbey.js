@@ -45,7 +45,9 @@ const mineResearch=(()=>{
      (data.pacific.some(p=>p.code===r.code)?'<button class="inlineButton" data-pacarea="'+r.code+'">Quarry accounts · '+data.pacific.filter(p=>p.code===r.code&&!p.site).length+' unplaced ↗</button>':'')+
      (r.code==='CH'?'<small>swisstopo · 1,609 point records across 11 themes. Multiple materials and faces may share one site. 29 perimeter checks.</small>'+
       link(docs+'Vugg-Swiss.csv','Screened features')+' · '+link('#mine/CHQ-80149','Lengenbach quarry'):'')+
-     (r.code==='MT'?'<small class="gold">Malta · '+data.alpine.mt.pairs+' licensed quarry IDs linked to '+data.alpine.mt.valid+' valid geometries locally. CC BY-NC-ND 4.0. No licensed shapes or points included.</small>'+
+     (r.code==='XK'?link('#trepca','Compare breccia fluids and carbonate growth'):'')+
+     (r.code==='SJ'?'<small>© Norwegian Polar Institute · 3 mine and 24 abandoned mine symbols. Svalbard only. Jan Mayen remains unrepresented.</small>'+link('#mine/NPI-28','Pyramiden · district history'):'')+
+     (r.code==='MT'?'<small class="gold">Malta · '+data.alpine.mt.pairs+' licensed quarry IDs linked to '+data.alpine.mt.valid+' valid geometries locally. CC BY-NC-ND 4.0. No licensed shapes or points included. Tal-Warda comes from an independent paper.</small>'+
       link(data.alpine.malta,'Source metadata')+' · '+link(docs+'source/occurrences/swiss.py','Linkage check'):'')+
      (r.code==='MC'?'<small class="gold">Only map hit · La Turbie, France. Monaco still needs a source.</small>'+link(docs+'Vugg-IGN-boundaries.csv','Check the commune'):'')+
      (/^GAZ [0-9]+$/.test(r.by_inventory)?'<small class="gold">GeoNames only · verify extraction and identity</small>':'')+

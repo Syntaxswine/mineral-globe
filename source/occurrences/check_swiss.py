@@ -55,7 +55,7 @@ def verify(data,rows,table,manifest):
         ('1','5','22','wt% NaCl equivalent'),('1','','0.82','g/cm³'),
         ('3','6.5','9.5','NaCl equivalent'),('3','160','240','°C')]
     assert a['mt']['pairs']==a['mt']['valid']==63 and a['mt']['max_delta']<1e-6
-    assert not any(row[3]=='Malta' for row in rows.values())
+    assert all(t['url'].startswith('https://www.um.edu.mt/') for t in data['regional'].values() if t['country']=='Malta')
 
 def sources(table):
     import shapely as sh

@@ -23,7 +23,7 @@ def verify(data,rows,table):
     assert {t['entry'] for t in survey if 'unconfirmed' in t['decision']}=={
         'L13','L150','L567','L902','L1521','L1643','L1647'}
     pts={t['site']:t for t in survey+gaz if t['site']}
-    assert len(pts)==360 and set(pts)=={k for k in rows if k.startswith(('NEA-','GAZ-'))}
+    assert len(pts)==369 and set(pts)=={k for k in rows if k.startswith(('NEA-','GAZ-'))}
     for k,t in pts.items():
         v=data['regional'][k]
         assert rows[k][2]==t['name']
@@ -32,10 +32,10 @@ def verify(data,rows,table):
         if k.startswith('NEA-'):assert t['angle_check']=='agree'
     assert Counter(r['code'] for r in survey if r['site'])=={'JP':159,'CN':8,'MN':46,'KR':6,'RU':107}
     assert Counter(r['entry'][0] for r in survey if r['site'])=={'L':281,'P':45}
-    assert len(gaz)==44 and len(coverage)==len({t['code'] for t in coverage})==59
-    assert sum(int(t['features']) for t in coverage)==83157
+    assert len(gaz)==57 and len(coverage)==len({t['code'] for t in coverage})==73
+    assert sum(int(t['features']) for t in coverage)==151261
     assert {t['id'] for t in gaz if t['site']}=={k[4:] for k in pts if k.startswith('GAZ-')}
-    assert len({t['country'] for t in gaz if t['site']})==10
+    assert len({t['country'] for t in gaz if t['site']})==14
     for q in coverage:
         group=[r for r in gaz if r['country']==q['code']]
         assert int(q['hits'])==len(group)==int(q['plotted'])+int(q['held'])
@@ -97,4 +97,4 @@ def verify(data,rows,table):
     assert 'Bukukinsky deposit' in pages[9] and '146-148' in pages[9]
     filing=nea.documents('wucn.pdf')
     assert 'C1000002008093210000700' in filing[157] and '目前矿山露天开采' in filing[236]
-    print('Verified 1,765 Northeast Asia decisions, 59 gazetteers and 220 physical inclusion rows.')
+    print('Verified 1,765 Northeast Asia decisions, 73 gazetteers and 220 physical inclusion rows.')

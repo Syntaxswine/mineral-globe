@@ -98,7 +98,7 @@ HT,Haiti,Haiti,23,0,MRDS 23,Single inventory,country-list,21,0,0,0,0
 HM,Heard Island and McDonald Islands,,0,0,,No rows,country-list,0,0,0,0,0
 VA,Holy See (Vatican City State),,0,0,,No rows,country-list,0,0,0,0,0
 HN,Honduras,Honduras,97,0,MRDS 91 · LAC 4 · WU 2,Multiple inventories,country-list,98,2,4,0,2
-HK,Hong Kong,,0,0,,No rows,country-list,2,0,0,0,0
+HK,Hong Kong,Hong Kong,2,1,GAZ 1 · QRY 1,Multiple inventories,country-list,4,0,0,0,0
 HU,Hungary,Hungary,21,0,MRDS 11 · EUR 10,Multiple inventories,country-list,21,49,58,0,49
 IS,Iceland,Iceland,2,0,EUR 2,Single inventory,country-list,2,1,1,0,1
 IN,India,India,425,0,MRDS 296 · ASI 103 · WU 22 · PH 4,Multiple inventories,country-list,420,367,695,0,367
@@ -122,7 +122,7 @@ KW,Kuwait,,0,0,,No rows,country-list,0,0,0,0,0
 KG,Kyrgyzstan,Kyrgyzstan,31,0,NEU 24 · MRDS 5 · WU 2,Multiple inventories,country-list,31,14,21,0,14
 LA,Lao People's Democratic Republic,Laos,60,0,MRDS 38 · ASI 21 · WU 1,Multiple inventories,country-list,56,39,45,0,39
 LV,Latvia,Latvia,14,0,LV 14,Single inventory,country-list,14,33,33,14,19
-LB,Lebanon,,0,0,,No rows,country-list,0,5,5,0,5
+LB,Lebanon,Lebanon,5,5,GAZ 5,Single inventory,country-list,5,5,5,0,5
 LS,Lesotho,Lesotho,13,0,AFR 11 · MRDS 2,Multiple inventories,country-list,13,16,16,0,16
 LR,Liberia,Liberia,16,0,MRDS 11 · AFR 4 · WU 1,Multiple inventories,country-list,15,6,6,0,6
 LY,Libya,Libya,17,0,MRDS 13 · AFR 4,Multiple inventories,country-list,16,3,3,0,3
@@ -135,7 +135,7 @@ MW,Malawi,Malawi,13,0,AFR 12 · MRDS 1,Multiple inventories,country-list,13,13,1
 MY,Malaysia,Malaysia,93,0,MRDS 80 · ASI 11 · WU 1 · PH 1,Multiple inventories,country-list,92,34,40,0,34
 MV,Maldives,,0,0,,No rows,country-list,0,0,0,0,0
 ML,Mali,Mali,11,0,AFR 7 · WU 3 · MRDS 1,Multiple inventories,country-list,12,10,10,0,10
-MT,Malta,,0,0,,No rows,country-list,0,2,2,0,2
+MT,Malta,Malta,1,0,QRY 1,Single inventory,country-list,1,2,2,0,2
 MH,Marshall Islands,Marshall Islands,1,0,PH 1,Single inventory,country-list,1,0,0,0,0
 MQ,Martinique,Martinique,16,15,IGN 16,Single inventory,country-list,16,0,0,0,0
 MR,Mauritania,Mauritania,17,1,AFR 7 · MRDS 7 · WU 2 · PH 1,Multiple inventories,country-list,17,11,13,0,11
@@ -178,7 +178,7 @@ PN,Pitcairn,,0,0,,No rows,country-list,0,0,0,0,0
 PL,Poland,Poland,56,0,EUR 37 · MRDS 14 · WU 3 · PL 1 · PH 1,Multiple inventories,country-list,55,17,26,0,17
 PT,Portugal,Portugal,881,3,PTQ 851 · MRDS 16 · EUR 12 · WU 2,Multiple inventories,country-list,880,21,28,0,21
 PR,Puerto Rico,Puerto Rico,6,0,PH 6,Single inventory,country-list,517,0,0,0,0
-QA,Qatar,,0,0,,No rows,country-list,0,5,6,0,5
+QA,Qatar,Qatar,1,1,GAZ 1,Single inventory,country-list,1,5,6,0,5
 RO,Romania,Romania,23,0,EUR 18 · MRDS 5,Multiple inventories,country-list,24,97,106,0,97
 RU,Russian Federation,Russia,988,1,MRDS 607 · NEU 177 · NEA 107 · WU 72 · PH 22 · KUK 3,Multiple inventories,country-list,991,189,230,0,189
 RW,Rwanda,Rwanda,26,0,AFR 25 · MRDS 1,Multiple inventories,country-list,28,30,34,0,30
@@ -211,7 +211,7 @@ ES,Spain,Spain,18384,99,ES 16789 · CVC 1434 · MRDS 112 · EUR 44 · PH 3 · WU
 LK,Sri Lanka,Sri Lanka,18,0,MRDS 13 · ASI 5,Multiple inventories,country-list,15,23,28,0,23
 SD,Sudan,Sudan,25,0,AFR 17 · MRDS 8,Multiple inventories,country-list,25,24,24,0,24
 SR,Suriname,Suriname,35,0,MRDS 30 · LAC 3 · WU 2,Multiple inventories,country-list,33,7,9,0,7
-SJ,Svalbard and Jan Mayen,,0,0,,No rows,country-list,1,0,0,0,0
+SJ,Svalbard and Jan Mayen,Svalbard and Jan Mayen,27,0,NPI 27,Single inventory,country-list,26,0,0,0,0
 SE,Sweden,Sweden,830,0,SGU 707 · MRDS 77 · EUR 41 · WU 5,Multiple inventories,country-list,815,25,44,0,25
 CH,Switzerland,Switzerland,1610,0,CHQ 1609 · EUR 1,Multiple inventories,country-list,1597,27,29,0,27
 SY,Syrian Arab Republic,Syria,10,0,MRDS 6 · MEA 2 · PH 2,Multiple inventories,country-list,10,17,17,0,17
@@ -248,4 +248,4 @@ YE,Yemen,Yemen,5,0,MEA 5,Single inventory,country-list,5,27,36,0,27
 ZM,Zambia,Zambia,67,0,AFR 34 · MRDS 27 · WU 6,Multiple inventories,country-list,66,46,92,0,46
 ZW,Zimbabwe,Zimbabwe,230,0,MRDS 162 · AFR 63 · WU 4 · PH 1,Multiple inventories,country-list,229,69,103,0,69
 AX,Åland Islands,,0,0,,No rows,country-list,0,0,0,0,0
-XK,Kosovo,,0,0,,No rows,Natural Earth supplemental unit,9,19,27,0,19
+XK,Kosovo,Kosovo,2,2,GAZ 2,Single inventory,Natural Earth supplemental unit,11,19,27,0,19

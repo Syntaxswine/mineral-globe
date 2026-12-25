@@ -144,7 +144,7 @@ def coverage(rows):
     from collections import Counter,defaultdict
     with (base/'country-list.csv').open(encoding='utf-8-sig') as f:
         names={r['Name']:r['Code'] for r in csv.DictReader(f)}
-    lookup={**names,**aliases}
+    lookup={**names,**aliases,'Kosovo':'XK'}
     counts=defaultdict(Counter)
     labels={}
     for r in rows:
@@ -156,9 +156,9 @@ def coverage(rows):
         source='MRDS' if key.isdigit() else 'WU' if key.startswith('COM') else key.split('-')[0]
         counts[iso][source]+=1
         if not (r[4] or r[5] or r[14]):counts[iso]['missing']+=1
-    assert len(set(names.values()))==249 and set(counts)<=set(names.values())
+    assert len(set(names.values()))==249 and set(counts)<=set(names.values())|{'XK'}
     world=[]
-    for name,iso in sorted(names.items()):
+    for name,iso in sorted(names.items())+[('Kosovo','XK')]:
         buckets=counts[iso]
         missing=buckets.pop('missing',0)
         n=sum(buckets.values())

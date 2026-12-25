@@ -18,6 +18,7 @@ from inventory_inputs import INPUTS
 
 ROOT='literature/nea/'
 CODES='AS AD AI AQ AW BH BJ BM BQ BV IO BN KY CC KM CK DM GQ FK FO TF GM GI GD GU GW HM VA KW LI MO MV MQ MC MS NU NF PW PN BL SH KN LC MF PM VC WS SM ST SG SX GS TK TO TC TV UM WF AX'.split()
+FOLLOWUP='CX CW HK LB MT MU PS QA SJ TL TT VG VI XK'.split()
 LOOK=re.compile(r'\b(?:production|produce[ds]?|producing|yielded|work(?:ed|ings)|mine[ds]?|mining|recover(?:ed|y)|extract(?:ed|ion)|quarr(?:y|ies)|exploited|output|excavated|operat(?:ed|ing)|dredged|adits?|shafts?)\b',re.I)
 # Manual exclusions from the lexical screen. References to a nearby working,
 # an ore district, exploration, a test or production + reserves alone do not suffice.
@@ -45,7 +46,7 @@ def documents(name):
 def countries():
     meta,_,wkb,attr=pyogrio.raw.read('/vsizip/'+Path('ne-units.zip').resolve().as_posix(),columns=['ISO_A2_EH'])
     assert meta['crs']=='EPSG:4326'
-    keys=set(COUNTRIES.values())|set('AD BJ LI GI PW GU UM VC SG TV'.split())
+    keys=set(COUNTRIES.values())|set('AD BJ LI GI PW GU UM VC SG TV HK LB MT QA XK SJ'.split())
     result={k:sh.union_all(sh.make_valid(sh.from_wkb(wkb[attr[0]==k]))) for k in keys}
     for g in result.values():sh.prepare(g)
     return result
@@ -256,7 +257,8 @@ def gazetteer(put,table,land):
     assert set(GAZCODES)<=set(t.split('\t')[0] for t in Path(ROOT+'geo-code.txt').read_text('utf8').splitlines())
     names={r['Code']:r['Name'] for r in csv.DictReader(Path('literature/kukulbey/country-list.csv').open(encoding='utf-8-sig'))}
     review=[];counts=[]
-    for cc in CODES:
+    names['XK']='Kosovo'
+    for cc in CODES+FOLLOWUP:
         file='gn-'+cc+'.zip'
         path=ROOT+file
         with zipfile.ZipFile(path) as z:
@@ -277,6 +279,9 @@ def gazetteer(put,table,land):
             other=ISLANDS.get(uid,'')
             link=''
             reason=HELD.get(uid,'Mining area · possible overlap' if key=='L.MNA' else '')
+            if cc=='MT':
+                assert not land[cc].covers(sh.Point(lon,lat))
+                reason='No land match · shared coordinate' if uid in ('2563366','2563367') else 'No land match · coastal review'
             if other:
                 q=rows[ids[other]].decode().split('\t')
                 assert q[7]=='ISL' and abs(lat-float(q[4]))<.01 and abs(lon-float(q[5]))<.01

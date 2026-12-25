@@ -134,6 +134,9 @@ def generate():
     islands.register(put,mine_surveys.table)
     phosphate.register(put,mine_surveys.table)
     field_registers.register(put,mine_surveys.table,records)
+    import survey_gaps
+    global followup
+    followup=survey_gaps.register(put,mine_surveys.table)
     import swiss
     global alpine
     alpine=swiss.register(put,mine_surveys.table)

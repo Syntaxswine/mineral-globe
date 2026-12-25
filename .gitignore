@@ -234,6 +234,11 @@
 !/Afghanistan-grid.zip
 !/Vugg-Nilaw.csv
 !/Vugg-Kulam-Nilaw.csv
+!/Vugg-Arctic*.csv
+!/Vugg-Trepca*.csv
+!/Vugg-Quarry-samples.csv
+!/source/occurrences/survey_gaps.py
+!/source/occurrences/check_gaps.py
 !/source/occurrences/swiss.py
 !/source/occurrences/check_swiss.py
 !/Vugg-Swiss*.csv

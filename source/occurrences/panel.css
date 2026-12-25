@@ -350,3 +350,9 @@ label{min-height:24px;font-size:14px}label i{width:10px;height:10px;border-radiu
 .afAtlas .afWarn{border-left:3px solid #ffbb70;padding:9px 11px;background:#e2b76112;font-size:14px;line-height:1.45}
 #afMap svg{display:block;width:100%;height:auto;aspect-ratio:1;max-width:340px;margin:auto;stroke:none;fill:none;pointer-events:auto}
 @media(max-width:650px){.afFilters{grid-template-columns:repeat(2,minmax(0,1fr))}.afFilters input{grid-column:span 2}.afTwo{grid-template-columns:1fr}#afMap svg{max-width:244px}}
+.trLegend{font-size:12px;margin:16px 0 4px;color:#97c5d7}
+.trAxis{height:12px;border-radius:2px;background:repeating-linear-gradient(to right,#365266 0 1px,transparent 1px 16.66667%),#1d3042;margin:10px 0;position:relative;border-right:1px solid #365266}
+.trAxis .trBar{display:block;transform:none;box-sizing:border-box;position:absolute;top:1px;bottom:1px;border-radius:3px;background:#e3b353;border:1px solid #ffd389;min-width:2px}
+#trGroups .worldTotals strong{font-size:15px}
+#trGroups details{padding:6px 0}
+#trSelect{max-width:100%}

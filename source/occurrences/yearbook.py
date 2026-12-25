@@ -128,8 +128,7 @@ def build(rows,table):
     from kukulbey import coverage
     visible=[r for r in rows if not r[7].startswith(('BC-','ON-','NODD-'))]
     world=coverage(visible)
-    world.append(dict(code='XK',name='Kosovo',source_label='',public_records=0,no_commodity=0,
-                      by_inventory='',gap='No rows'))
+    assert world[-1]['code']=='XK'
     count,changes,review=spatial(visible,world)
     yb=entries()
     by_area=defaultdict(list)

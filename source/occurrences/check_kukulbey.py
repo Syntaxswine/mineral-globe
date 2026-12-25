@@ -36,14 +36,14 @@ def verify(data,rows,table):
     labels=Counter(r[3] for r in rows.values())
     assert labels.pop('')==labels.pop('Russia, Kazakhstan')==1
     assert {r['source_label']:int(r['public_records']) for r in world if r['source_label']}==labels
-    assert sum(int(r['public_records'])==0 for r in world)==57
+    assert sum(int(r['public_records'])==0 for r in world)==51
     assert sum(int(r['no_commodity']) for r in world)==sum(r[3] in labels and not (r[4] or r[5] or r[14]) for r in rows.values())
     for r in world:
         assert sum(int(v.split()[-1]) for v in r['by_inventory'].split(' · ') if v)==int(r['public_records'])
     if '--sources' in sys.argv:
         original=k.coverage(rows.values())
-        assert [{f:r[f] for f in original[0]} for r in data['world'][:-1]]==original
-        assert data['world'][-1]['code']=='XK' and data['world'][-1]['public_records']==0
+        assert [{f:r[f] for f in original[0]} for r in data['world']]==original
+        assert data['world'][-1]['code']=='XK' and data['world'][-1]['public_records']==2
         assert k.fluids()==data['kuk'] and k.trace()==data['trace']
         for d in work:
             assert d['sha256']==k.sha('tungsten88.pdf') and d['map_sha256']==k.sha(k.red)

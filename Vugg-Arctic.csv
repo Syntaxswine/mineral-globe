@@ -1,0 +1,209 @@
+﻿site,decision,feature,object_id,code,kind,name,raw_remark,material,basis,accuracy,east,north,longitude,latitude,file,url,credit
+NPI-1,inside,1,1,402,Mine abandoned,Tunheim,C,Coal,C interpreted as coal · district context,good,625801.5865000002,8269458.577100001,19.21386751631331,74.47470430683626,mb-sj-closed.json,https://geodata.npolar.no/arcgis/rest/services/Temadata/G_Geologi_Svalbard_S250_S750/MapServer/0/query?where=GEO_CODE%3D402&outFields=*&outSR=4326&f=pjson,© Norwegian Polar Institute
+,excluded category,2,2,703,Research or weather station,,,,,,,,,,,,© Norwegian Polar Institute
+,excluded category,3,3,703,Research or weather station,,,,,,,,,,,,© Norwegian Polar Institute
+,excluded category,4,4,430,Resource occurrence,,,,,,,,,,,,© Norwegian Polar Institute
+,excluded category,5,5,430,Resource occurrence,,,,,,,,,,,,© Norwegian Polar Institute
+,excluded category,6,6,430,Resource occurrence,,,,,,,,,,,,© Norwegian Polar Institute
+,excluded category,7,7,430,Resource occurrence,,,,,,,,,,,,© Norwegian Polar Institute
+,excluded category,8,8,430,Resource occurrence,,,,,,,,,,,,© Norwegian Polar Institute
+,excluded category,9,9,430,Resource occurrence,,,,,,,,,,,,© Norwegian Polar Institute
+,excluded category,10,10,430,Resource occurrence,,,,,,,,,,,,© Norwegian Polar Institute
+,excluded category,11,11,430,Resource occurrence,,,,,,,,,,,,© Norwegian Polar Institute
+,excluded category,12,12,430,Resource occurrence,,,,,,,,,,,,© Norwegian Polar Institute
+,excluded category,13,13,430,Resource occurrence,,,,,,,,,,,,© Norwegian Polar Institute
+,excluded category,14,14,430,Resource occurrence,,,,,,,,,,,,© Norwegian Polar Institute
+,excluded category,15,15,430,Resource occurrence,,,,,,,,,,,,© Norwegian Polar Institute
+,excluded category,16,16,430,Resource occurrence,,,,,,,,,,,,© Norwegian Polar Institute
+,excluded category,17,17,430,Resource occurrence,,,,,,,,,,,,© Norwegian Polar Institute
+,excluded category,18,18,430,Resource occurrence,,,,,,,,,,,,© Norwegian Polar Institute
+,excluded category,19,19,430,Resource occurrence,,,,,,,,,,,,© Norwegian Polar Institute
+,excluded category,20,20,430,Resource occurrence,,,,,,,,,,,,© Norwegian Polar Institute
+,excluded category,21,21,430,Resource occurrence,,,,,,,,,,,,© Norwegian Polar Institute
+,excluded category,22,22,430,Resource occurrence,,,,,,,,,,,,© Norwegian Polar Institute
+,excluded category,23,23,430,Resource occurrence,,,,,,,,,,,,© Norwegian Polar Institute
+,excluded category,24,24,430,Resource occurrence,,,,,,,,,,,,© Norwegian Polar Institute
+,excluded category,25,25,430,Resource occurrence,,,,,,,,,,,,© Norwegian Polar Institute
+,excluded category,26,26,430,Resource occurrence,,,,,,,,,,,,© Norwegian Polar Institute
+,excluded category,27,27,430,Resource occurrence,,,,,,,,,,,,© Norwegian Polar Institute
+NPI-28,inside,28,28,402,Mine abandoned,Pyramiden,C,Coal,C interpreted as coal · district context,good,529017.8815000001,8733354.0916,16.323087516880314,78.66894142069121,mb-sj-closed.json,https://geodata.npolar.no/arcgis/rest/services/Temadata/G_Geologi_Svalbard_S250_S750/MapServer/0/query?where=GEO_CODE%3D402&outFields=*&outSR=4326&f=pjson,© Norwegian Polar Institute
+,excluded category,29,29,702,Settlement or mining place abandoned,,,,,,,,,,,,© Norwegian Polar Institute
+NPI-30,inside,30,30,402,Mine abandoned,Skansbukta,gps,Gypsum,Polar Institute history,good,523215.81909999996,8718040.9888,16.046109507940802,78.53281618889295,mb-sj-closed.json,https://geodata.npolar.no/arcgis/rest/services/Temadata/G_Geologi_Svalbard_S250_S750/MapServer/0/query?where=GEO_CODE%3D402&outFields=*&outSR=4326&f=pjson,© Norwegian Polar Institute
+,excluded category,31,31,403,Prospect or test pit,,,,,,,,,,,,© Norwegian Polar Institute
+,excluded category,32,32,702,Settlement or mining place abandoned,,,,,,,,,,,,© Norwegian Polar Institute
+,excluded category,33,33,403,Prospect or test pit,,,,,,,,,,,,© Norwegian Polar Institute
+,excluded category,34,34,403,Prospect or test pit,,,,,,,,,,,,© Norwegian Polar Institute
+,excluded category,35,35,403,Prospect or test pit,,,,,,,,,,,,© Norwegian Polar Institute
+,excluded category,36,36,403,Prospect or test pit,,,,,,,,,,,,© Norwegian Polar Institute
+NPI-37,inside,37,37,401,Mine,Longyearbyen Gruve 7,C,Coal,C interpreted as coal · district context,exact,523704.2396999998,8675837.032499999,16.034488850621113,78.1546400308259,mb-sj-mines.json,https://geodata.npolar.no/arcgis/rest/services/Temadata/G_Geologi_Svalbard_S250_S750/MapServer/0/query?where=GEO_CODE%3D401&outFields=*&outSR=4326&f=pjson,© Norwegian Polar Institute
+,excluded category,38,38,500,Volcanic feature,,,,,,,,,,,,© Norwegian Polar Institute
+,excluded category,39,39,500,Volcanic feature,,,,,,,,,,,,© Norwegian Polar Institute
+,excluded category,40,40,430,Resource occurrence,,,,,,,,,,,,© Norwegian Polar Institute
+,excluded category,41,41,500,Volcanic feature,,,,,,,,,,,,© Norwegian Polar Institute
+,excluded category,42,42,430,Resource occurrence,,,,,,,,,,,,© Norwegian Polar Institute
+,excluded category,43,43,430,Resource occurrence,,,,,,,,,,,,© Norwegian Polar Institute
+,excluded category,44,44,500,Volcanic feature,,,,,,,,,,,,© Norwegian Polar Institute
+,excluded category,45,45,500,Volcanic feature,,,,,,,,,,,,© Norwegian Polar Institute
+,excluded category,46,46,500,Volcanic feature,,,,,,,,,,,,© Norwegian Polar Institute
+,excluded category,47,47,430,Resource occurrence,,,,,,,,,,,,© Norwegian Polar Institute
+,excluded category,48,48,430,Resource occurrence,,,,,,,,,,,,© Norwegian Polar Institute
+,excluded category,49,49,500,Volcanic feature,,,,,,,,,,,,© Norwegian Polar Institute
+,excluded category,50,50,500,Volcanic feature,,,,,,,,,,,,© Norwegian Polar Institute
+,excluded category,51,51,500,Volcanic feature,,,,,,,,,,,,© Norwegian Polar Institute
+,excluded category,52,52,500,Volcanic feature,,,,,,,,,,,,© Norwegian Polar Institute
+,excluded category,53,53,500,Volcanic feature,,,,,,,,,,,,© Norwegian Polar Institute
+,excluded category,54,54,430,Resource occurrence,,,,,,,,,,,,© Norwegian Polar Institute
+,excluded category,55,55,702,Settlement or mining place abandoned,,,,,,,,,,,,© Norwegian Polar Institute
+,excluded category,56,56,403,Prospect or test pit,,,,,,,,,,,,© Norwegian Polar Institute
+,excluded category,57,57,701,Settlement,,,,,,,,,,,,© Norwegian Polar Institute
+,excluded category,58,58,721,Airfield,,,,,,,,,,,,© Norwegian Polar Institute
+NPI-59,inside,59,59,402,Mine abandoned,Ny-Ålesund,C,Coal,C interpreted as coal · district context,good,434542.3901000004,8762000.636500001,11.94943998315839,78.913233315944,mb-sj-closed.json,https://geodata.npolar.no/arcgis/rest/services/Temadata/G_Geologi_Svalbard_S250_S750/MapServer/0/query?where=GEO_CODE%3D402&outFields=*&outSR=4326&f=pjson,© Norwegian Polar Institute
+NPI-60,inside,60,60,402,Mine abandoned,Ny-Ålesund,C,Coal,C interpreted as coal · district context,good,433909.98060000036,8762538.3537,11.918701578420093,78.91774693451093,mb-sj-closed.json,https://geodata.npolar.no/arcgis/rest/services/Temadata/G_Geologi_Svalbard_S250_S750/MapServer/0/query?where=GEO_CODE%3D402&outFields=*&outSR=4326&f=pjson,© Norwegian Polar Institute
+NPI-61,inside,61,61,402,Mine abandoned,Ny-Ålesund,C,Coal,C interpreted as coal · district context,good,433186.2605999997,8762271.186099999,11.885688411549452,78.91501273058695,mb-sj-closed.json,https://geodata.npolar.no/arcgis/rest/services/Temadata/G_Geologi_Svalbard_S250_S750/MapServer/0/query?where=GEO_CODE%3D402&outFields=*&outSR=4326&f=pjson,© Norwegian Polar Institute
+,excluded category,62,62,403,Prospect or test pit,,,,,,,,,,,,© Norwegian Polar Institute
+,excluded category,63,63,430,Resource occurrence,,,,,,,,,,,,© Norwegian Polar Institute
+,excluded category,64,64,430,Resource occurrence,,,,,,,,,,,,© Norwegian Polar Institute
+NPI-65,inside,65,65,402,Mine abandoned,Copper Camp,Cu,Copper,Element symbol · product unverified,good,449617.341,8714597.070999999,12.736665700439646,78.49508053902976,mb-sj-closed.json,https://geodata.npolar.no/arcgis/rest/services/Temadata/G_Geologi_Svalbard_S250_S750/MapServer/0/query?where=GEO_CODE%3D402&outFields=*&outSR=4326&f=pjson,© Norwegian Polar Institute
+,excluded category,66,66,430,Resource occurrence,,,,,,,,,,,,© Norwegian Polar Institute
+,excluded category,67,67,403,Prospect or test pit,,,,,,,,,,,,© Norwegian Polar Institute
+,excluded category,68,68,403,Prospect or test pit,,,,,,,,,,,,© Norwegian Polar Institute
+,excluded category,69,69,403,Prospect or test pit,,,,,,,,,,,,© Norwegian Polar Institute
+,excluded category,70,70,403,Prospect or test pit,,,,,,,,,,,,© Norwegian Polar Institute
+NPI-71,inside,71,71,402,Mine abandoned,Advent City,C,Coal,C interpreted as coal · district context,good,514318.41280000005,8688772.359499998,15.63100559585251,78.27173061241896,mb-sj-closed.json,https://geodata.npolar.no/arcgis/rest/services/Temadata/G_Geologi_Svalbard_S250_S750/MapServer/0/query?where=GEO_CODE%3D402&outFields=*&outSR=4326&f=pjson,© Norwegian Polar Institute
+NPI-72,inside,72,72,402,Mine abandoned,Moskushamn,C,Coal,C interpreted as coal · district context,good,517429.30950000044,8687613.858,15.767417191591422,78.26101773200561,mb-sj-closed.json,https://geodata.npolar.no/arcgis/rest/services/Temadata/G_Geologi_Svalbard_S250_S750/MapServer/0/query?where=GEO_CODE%3D402&outFields=*&outSR=4326&f=pjson,© Norwegian Polar Institute
+,excluded category,73,73,702,Settlement or mining place abandoned,,,,,,,,,,,,© Norwegian Polar Institute
+,excluded category,74,74,702,Settlement or mining place abandoned,,,,,,,,,,,,© Norwegian Polar Institute
+NPI-75,coastal review,75,75,402,Mine abandoned,Grumant,C,Coal,C interpreted as coal · district context,good,502721.2307000002,8677389.2828,15.118908703383864,78.17040078222163,mb-sj-closed.json,https://geodata.npolar.no/arcgis/rest/services/Temadata/G_Geologi_Svalbard_S250_S750/MapServer/0/query?where=GEO_CODE%3D402&outFields=*&outSR=4326&f=pjson,© Norwegian Polar Institute
+NPI-76,inside,76,76,402,Mine abandoned,Longyearbyen Gruve 3,C,Coal,C interpreted as coal · district context,good,507594.5039999997,8683574.7212,15.333390757967226,78.2256557599851,mb-sj-closed.json,https://geodata.npolar.no/arcgis/rest/services/Temadata/G_Geologi_Svalbard_S250_S750/MapServer/0/query?where=GEO_CODE%3D402&outFields=*&outSR=4326&f=pjson,© Norwegian Polar Institute
+,excluded category,77,77,720,Airport,,,,,,,,,,,,© Norwegian Polar Institute
+NPI-78,inside,78,78,402,Mine abandoned,Longyearbyen Gruve 3,C,Coal,C interpreted as coal · district context,good,510356.05929999985,8684772.010499999,15.455024445633224,78.23621701527176,mb-sj-closed.json,https://geodata.npolar.no/arcgis/rest/services/Temadata/G_Geologi_Svalbard_S250_S750/MapServer/0/query?where=GEO_CODE%3D402&outFields=*&outSR=4326&f=pjson,© Norwegian Polar Institute
+,excluded category,79,79,701,Settlement,,,,,,,,,,,,© Norwegian Polar Institute
+NPI-80,inside,80,80,402,Mine abandoned,Longyearbyen Gruve 2,C,Coal,C interpreted as coal · district context,good,514892.4519999996,8682035.469700001,15.652988642933657,78.2113129039567,mb-sj-closed.json,https://geodata.npolar.no/arcgis/rest/services/Temadata/G_Geologi_Svalbard_S250_S750/MapServer/0/query?where=GEO_CODE%3D402&outFields=*&outSR=4326&f=pjson,© Norwegian Polar Institute
+NPI-81,inside,81,81,402,Mine abandoned,Longyearbyen nye Gruve 2,C,Coal,C interpreted as coal · district context,good,514080.8033999996,8681192.257100001,15.617013364307114,78.20383674611054,mb-sj-closed.json,https://geodata.npolar.no/arcgis/rest/services/Temadata/G_Geologi_Svalbard_S250_S750/MapServer/0/query?where=GEO_CODE%3D402&outFields=*&outSR=4326&f=pjson,© Norwegian Polar Institute
+NPI-82,inside,82,82,402,Mine abandoned,Longyearbyen Gruve 4,C,Coal,C interpreted as coal · district context,good,513016.642,8680105.549800001,15.569921871128598,78.19419660844497,mb-sj-closed.json,https://geodata.npolar.no/arcgis/rest/services/Temadata/G_Geologi_Svalbard_S250_S750/MapServer/0/query?where=GEO_CODE%3D402&outFields=*&outSR=4326&f=pjson,© Norwegian Polar Institute
+NPI-83,inside,83,83,402,Mine abandoned,Longyearbyen nye Gruve 1,C,Coal,C interpreted as coal · district context,good,512889.6001000004,8681088.4509,15.564775039517809,78.20301440147341,mb-sj-closed.json,https://geodata.npolar.no/arcgis/rest/services/Temadata/G_Geologi_Svalbard_S250_S750/MapServer/0/query?where=GEO_CODE%3D402&outFields=*&outSR=4326&f=pjson,© Norwegian Polar Institute
+NPI-84,inside,84,84,402,Mine abandoned,Longyearbyen Gruve 1,C,Coal,C interpreted as coal · district context,good,513318.7555999998,8682193.2903,15.584060857614606,78.21287596744848,mb-sj-closed.json,https://geodata.npolar.no/arcgis/rest/services/Temadata/G_Geologi_Svalbard_S250_S750/MapServer/0/query?where=GEO_CODE%3D402&outFields=*&outSR=4326&f=pjson,© Norwegian Polar Institute
+NPI-85,inside,85,85,402,Mine abandoned,Longyearbyen Gruve 5,C,Coal,C interpreted as coal · district context,good,517157.21609999985,8678361.758000001,15.750216810023337,78.17815417612402,mb-sj-closed.json,https://geodata.npolar.no/arcgis/rest/services/Temadata/G_Geologi_Svalbard_S250_S750/MapServer/0/query?where=GEO_CODE%3D402&outFields=*&outSR=4326&f=pjson,© Norwegian Polar Institute
+NPI-86,inside,86,86,402,Mine abandoned,Longyearbyen Gruve 6,C,Coal,C interpreted as coal · district context,good,520914.47250000015,8677492.6177,15.913888577538408,78.169888613396,mb-sj-closed.json,https://geodata.npolar.no/arcgis/rest/services/Temadata/G_Geologi_Svalbard_S250_S750/MapServer/0/query?where=GEO_CODE%3D402&outFields=*&outSR=4326&f=pjson,© Norwegian Polar Institute
+,excluded category,87,87,722,Heliport,,,,,,,,,,,,© Norwegian Polar Institute
+,excluded category,88,88,701,Settlement,,,,,,,,,,,,© Norwegian Polar Institute
+NPI-89,inside,89,89,402,Mine abandoned,Barentsburg,C,Coal,C interpreted as coal · district context,good,482812.8598999996,8665901.364100002,14.2554034996744,78.06650948230083,mb-sj-closed.json,https://geodata.npolar.no/arcgis/rest/services/Temadata/G_Geologi_Svalbard_S250_S750/MapServer/0/query?where=GEO_CODE%3D402&outFields=*&outSR=4326&f=pjson,© Norwegian Polar Institute
+NPI-90,inside,90,90,401,Mine,Barentsburg Grøndalen,C,Coal,C interpreted as coal · district context,exact,484813.86950000003,8661650.3547,14.344147404859838,78.0286355160006,mb-sj-mines.json,https://geodata.npolar.no/arcgis/rest/services/Temadata/G_Geologi_Svalbard_S250_S750/MapServer/0/query?where=GEO_CODE%3D401&outFields=*&outSR=4326&f=pjson,© Norwegian Polar Institute
+,excluded category,91,91,403,Prospect or test pit,,,,,,,,,,,,© Norwegian Polar Institute
+NPI-92,inside,92,92,401,Mine,Svea Nord,C,Coal,C interpreted as coal · district context,exact,540580.3713999996,8652963.094500002,16.74096516832423,77.946151788582,mb-sj-mines.json,https://geodata.npolar.no/arcgis/rest/services/Temadata/G_Geologi_Svalbard_S250_S750/MapServer/0/query?where=GEO_CODE%3D401&outFields=*&outSR=4326&f=pjson,© Norwegian Polar Institute
+NPI-93,inside,93,93,402,Mine abandoned,Sveagruva / Svea Vest,C,Coal,C interpreted as coal · district context,good,539936.3131999997,8648093.9547,16.707265143848325,77.90271101766774,mb-sj-closed.json,https://geodata.npolar.no/arcgis/rest/services/Temadata/G_Geologi_Svalbard_S250_S750/MapServer/0/query?where=GEO_CODE%3D402&outFields=*&outSR=4326&f=pjson,© Norwegian Polar Institute
+,excluded category,94,94,701,Settlement,,,,,,,,,,,,© Norwegian Polar Institute
+,excluded category,95,95,721,Airfield,,,,,,,,,,,,© Norwegian Polar Institute
+,excluded category,96,96,430,Resource occurrence,,,,,,,,,,,,© Norwegian Polar Institute
+,excluded category,97,97,430,Resource occurrence,,,,,,,,,,,,© Norwegian Polar Institute
+NPI-98,coastal review,98,98,402,Mine abandoned,Sinkholmen,Zn,Zinc,Element symbol · product unverified,good,482192.5097000003,8630341.2364,14.248293395776427,77.74782591274028,mb-sj-closed.json,https://geodata.npolar.no/arcgis/rest/services/Temadata/G_Geologi_Svalbard_S250_S750/MapServer/0/query?where=GEO_CODE%3D402&outFields=*&outSR=4326&f=pjson,© Norwegian Polar Institute
+,excluded category,99,99,403,Prospect or test pit,,,,,,,,,,,,© Norwegian Polar Institute
+,excluded category,100,100,403,Prospect or test pit,,,,,,,,,,,,© Norwegian Polar Institute
+,excluded category,101,101,430,Resource occurrence,,,,,,,,,,,,© Norwegian Polar Institute
+NPI-102,inside,102,102,402,Mine abandoned,Calypsobyen,C,Coal,C interpreted as coal · district context,good,487806.9140999997,8609451.7392,14.49290262591683,77.56119099245677,mb-sj-closed.json,https://geodata.npolar.no/arcgis/rest/services/Temadata/G_Geologi_Svalbard_S250_S750/MapServer/0/query?where=GEO_CODE%3D402&outFields=*&outSR=4326&f=pjson,© Norwegian Polar Institute
+,excluded category,103,103,702,Settlement or mining place abandoned,,,,,,,,,,,,© Norwegian Polar Institute
+,excluded category,104,104,403,Prospect or test pit,,,,,,,,,,,,© Norwegian Polar Institute
+,excluded category,105,105,403,Prospect or test pit,,,,,,,,,,,,© Norwegian Polar Institute
+,excluded category,106,106,403,Prospect or test pit,,,,,,,,,,,,© Norwegian Polar Institute
+,excluded category,107,107,430,Resource occurrence,,,,,,,,,,,,© Norwegian Polar Institute
+,excluded category,108,108,703,Research or weather station,,,,,,,,,,,,© Norwegian Polar Institute
+,excluded category,109,109,430,Resource occurrence,,,,,,,,,,,,© Norwegian Polar Institute
+,excluded category,110,110,430,Resource occurrence,,,,,,,,,,,,© Norwegian Polar Institute
+,excluded category,111,111,430,Resource occurrence,,,,,,,,,,,,© Norwegian Polar Institute
+,excluded category,112,112,430,Resource occurrence,,,,,,,,,,,,© Norwegian Polar Institute
+,excluded category,113,113,403,Prospect or test pit,,,,,,,,,,,,© Norwegian Polar Institute
+,excluded category,114,114,430,Resource occurrence,,,,,,,,,,,,© Norwegian Polar Institute
+,excluded category,115,115,430,Resource occurrence,,,,,,,,,,,,© Norwegian Polar Institute
+,excluded category,116,116,430,Resource occurrence,,,,,,,,,,,,© Norwegian Polar Institute
+,excluded category,117,117,430,Resource occurrence,,,,,,,,,,,,© Norwegian Polar Institute
+,excluded category,118,118,430,Resource occurrence,,,,,,,,,,,,© Norwegian Polar Institute
+,excluded category,119,119,430,Resource occurrence,,,,,,,,,,,,© Norwegian Polar Institute
+,excluded category,120,120,530,Thermal spring,,,,,,,,,,,,© Norwegian Polar Institute
+,excluded category,121,121,530,Thermal spring,,,,,,,,,,,,© Norwegian Polar Institute
+,excluded category,122,122,722,Heliport,,,,,,,,,,,,© Norwegian Polar Institute
+,excluded category,123,123,722,Heliport,,,,,,,,,,,,© Norwegian Polar Institute
+NPI-124,inside,124,124,402,Mine abandoned,Kapp Heer,C,Coal,C interpreted as coal · district context,good,482343.7368000001,8668380.350000001,14.233676717829441,78.08866623047227,mb-sj-closed.json,https://geodata.npolar.no/arcgis/rest/services/Temadata/G_Geologi_Svalbard_S250_S750/MapServer/0/query?where=GEO_CODE%3D402&outFields=*&outSR=4326&f=pjson,© Norwegian Polar Institute
+,excluded category,125,125,403,Prospect or test pit,,,,,,,,,,,,© Norwegian Polar Institute
+,excluded category,126,126,331,Pingo,,,,,,,,,,,,© Norwegian Polar Institute
+,excluded category,127,127,331,Pingo,,,,,,,,,,,,© Norwegian Polar Institute
+,excluded category,128,128,331,Pingo,,,,,,,,,,,,© Norwegian Polar Institute
+,excluded category,129,129,331,Pingo,,,,,,,,,,,,© Norwegian Polar Institute
+,excluded category,130,130,331,Pingo,,,,,,,,,,,,© Norwegian Polar Institute
+,excluded category,131,131,331,Pingo,,,,,,,,,,,,© Norwegian Polar Institute
+,excluded category,132,132,331,Pingo,,,,,,,,,,,,© Norwegian Polar Institute
+,excluded category,133,133,331,Pingo,,,,,,,,,,,,© Norwegian Polar Institute
+,excluded category,134,134,331,Pingo,,,,,,,,,,,,© Norwegian Polar Institute
+,excluded category,135,135,331,Pingo,,,,,,,,,,,,© Norwegian Polar Institute
+,excluded category,136,136,331,Pingo,,,,,,,,,,,,© Norwegian Polar Institute
+,excluded category,137,137,331,Pingo,,,,,,,,,,,,© Norwegian Polar Institute
+,excluded category,138,138,331,Pingo,,,,,,,,,,,,© Norwegian Polar Institute
+,excluded category,139,139,331,Pingo,,,,,,,,,,,,© Norwegian Polar Institute
+,excluded category,140,140,331,Pingo,,,,,,,,,,,,© Norwegian Polar Institute
+,excluded category,141,141,331,Pingo,,,,,,,,,,,,© Norwegian Polar Institute
+,excluded category,142,142,331,Pingo,,,,,,,,,,,,© Norwegian Polar Institute
+,excluded category,143,143,331,Pingo,,,,,,,,,,,,© Norwegian Polar Institute
+,excluded category,144,144,331,Pingo,,,,,,,,,,,,© Norwegian Polar Institute
+,excluded category,145,145,331,Pingo,,,,,,,,,,,,© Norwegian Polar Institute
+,excluded category,146,146,331,Pingo,,,,,,,,,,,,© Norwegian Polar Institute
+,excluded category,147,147,331,Pingo,,,,,,,,,,,,© Norwegian Polar Institute
+,excluded category,148,148,331,Pingo,,,,,,,,,,,,© Norwegian Polar Institute
+,excluded category,149,149,331,Pingo,,,,,,,,,,,,© Norwegian Polar Institute
+,excluded category,150,150,331,Pingo,,,,,,,,,,,,© Norwegian Polar Institute
+,excluded category,151,151,331,Pingo,,,,,,,,,,,,© Norwegian Polar Institute
+,excluded category,152,152,331,Pingo,,,,,,,,,,,,© Norwegian Polar Institute
+,excluded category,153,153,331,Pingo,,,,,,,,,,,,© Norwegian Polar Institute
+,excluded category,154,154,331,Pingo,,,,,,,,,,,,© Norwegian Polar Institute
+,excluded category,155,155,331,Pingo,,,,,,,,,,,,© Norwegian Polar Institute
+,excluded category,156,156,331,Pingo,,,,,,,,,,,,© Norwegian Polar Institute
+,excluded category,157,157,331,Pingo,,,,,,,,,,,,© Norwegian Polar Institute
+,excluded category,158,158,331,Pingo,,,,,,,,,,,,© Norwegian Polar Institute
+,excluded category,159,159,331,Pingo,,,,,,,,,,,,© Norwegian Polar Institute
+,excluded category,160,160,331,Pingo,,,,,,,,,,,,© Norwegian Polar Institute
+,excluded category,161,161,331,Pingo,,,,,,,,,,,,© Norwegian Polar Institute
+,excluded category,162,162,331,Pingo,,,,,,,,,,,,© Norwegian Polar Institute
+,excluded category,163,163,331,Pingo,,,,,,,,,,,,© Norwegian Polar Institute
+,excluded category,164,164,331,Pingo,,,,,,,,,,,,© Norwegian Polar Institute
+,excluded category,165,165,331,Pingo,,,,,,,,,,,,© Norwegian Polar Institute
+,excluded category,166,166,331,Pingo,,,,,,,,,,,,© Norwegian Polar Institute
+,excluded category,167,167,331,Pingo,,,,,,,,,,,,© Norwegian Polar Institute
+,excluded category,168,168,331,Pingo,,,,,,,,,,,,© Norwegian Polar Institute
+,excluded category,169,169,331,Pingo,,,,,,,,,,,,© Norwegian Polar Institute
+,excluded category,170,170,331,Pingo,,,,,,,,,,,,© Norwegian Polar Institute
+,excluded category,171,171,331,Pingo,,,,,,,,,,,,© Norwegian Polar Institute
+,excluded category,172,172,331,Pingo,,,,,,,,,,,,© Norwegian Polar Institute
+,excluded category,173,173,331,Pingo,,,,,,,,,,,,© Norwegian Polar Institute
+,excluded category,174,174,404,Test well for hydrocarbons,,,,,,,,,,,,© Norwegian Polar Institute
+,excluded category,175,175,404,Test well for hydrocarbons,,,,,,,,,,,,© Norwegian Polar Institute
+,excluded category,176,176,404,Test well for hydrocarbons,,,,,,,,,,,,© Norwegian Polar Institute
+,excluded category,177,177,404,Test well for hydrocarbons,,,,,,,,,,,,© Norwegian Polar Institute
+,excluded category,178,178,404,Test well for hydrocarbons,,,,,,,,,,,,© Norwegian Polar Institute
+,excluded category,179,179,404,Test well for hydrocarbons,,,,,,,,,,,,© Norwegian Polar Institute
+,excluded category,180,180,404,Test well for hydrocarbons,,,,,,,,,,,,© Norwegian Polar Institute
+,excluded category,181,181,404,Test well for hydrocarbons,,,,,,,,,,,,© Norwegian Polar Institute
+,excluded category,182,182,404,Test well for hydrocarbons,,,,,,,,,,,,© Norwegian Polar Institute
+,excluded category,183,183,404,Test well for hydrocarbons,,,,,,,,,,,,© Norwegian Polar Institute
+,excluded category,184,184,404,Test well for hydrocarbons,,,,,,,,,,,,© Norwegian Polar Institute
+,excluded category,185,185,404,Test well for hydrocarbons,,,,,,,,,,,,© Norwegian Polar Institute
+,excluded category,186,186,404,Test well for hydrocarbons,,,,,,,,,,,,© Norwegian Polar Institute
+,excluded category,187,187,404,Test well for hydrocarbons,,,,,,,,,,,,© Norwegian Polar Institute
+,excluded category,188,188,404,Test well for hydrocarbons,,,,,,,,,,,,© Norwegian Polar Institute
+,excluded category,189,189,530,Thermal spring,,,,,,,,,,,,© Norwegian Polar Institute
+,excluded category,190,190,530,Thermal spring,,,,,,,,,,,,© Norwegian Polar Institute
+,excluded category,191,191,530,Thermal spring,,,,,,,,,,,,© Norwegian Polar Institute
+,excluded category,192,192,530,Thermal spring,,,,,,,,,,,,© Norwegian Polar Institute
+,excluded category,193,193,530,Thermal spring,,,,,,,,,,,,© Norwegian Polar Institute
+,excluded category,194,194,530,Thermal spring,,,,,,,,,,,,© Norwegian Polar Institute
+,excluded category,195,195,530,Thermal spring,,,,,,,,,,,,© Norwegian Polar Institute
+,excluded category,196,196,530,Thermal spring,,,,,,,,,,,,© Norwegian Polar Institute
+,excluded category,197,197,530,Thermal spring,,,,,,,,,,,,© Norwegian Polar Institute
+,excluded category,198,198,530,Thermal spring,,,,,,,,,,,,© Norwegian Polar Institute
+,excluded category,199,199,530,Thermal spring,,,,,,,,,,,,© Norwegian Polar Institute
+,excluded category,200,200,530,Thermal spring,,,,,,,,,,,,© Norwegian Polar Institute
+,excluded category,201,201,530,Thermal spring,,,,,,,,,,,,© Norwegian Polar Institute
+,excluded category,202,202,530,Thermal spring,,,,,,,,,,,,© Norwegian Polar Institute
+,excluded category,203,203,530,Thermal spring,,,,,,,,,,,,© Norwegian Polar Institute
+,excluded category,204,204,530,Thermal spring,,,,,,,,,,,,© Norwegian Polar Institute
+,excluded category,205,205,530,Thermal spring,,,,,,,,,,,,© Norwegian Polar Institute
+,excluded category,206,206,530,Thermal spring,,,,,,,,,,,,© Norwegian Polar Institute
+,excluded category,207,207,530,Thermal spring,,,,,,,,,,,,© Norwegian Polar Institute
+,excluded category,208,208,530,Thermal spring,,,,,,,,,,,,© Norwegian Polar Institute
