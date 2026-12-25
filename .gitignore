@@ -164,6 +164,17 @@
 !/Vugg-gazetteer-coverage.csv
 !/Vugg-Wunugetushan.csv
 !/Vugg-NE-Asia-studies.csv
+!/Vugg-footprints.csv
+!/Vugg-footprint-coverage.csv
+!/Vugg-footprint-points.csv
+!/Vugg-footprint-sources.csv
+!/Vugg-footprint-studies.csv
+!/Vugg-Bukuka-lakes.csv
+!/Vugg-Batu-Hijau.csv
+!/source/occurrences/footprints.py
+!/source/occurrences/footprint_cases.py
+!/source/occurrences/check_footprints.py
+!/source/occurrences/footprints.js
 !/Vugg-IGN.csv
 !/Vugg-IGN-boundaries.csv
 !/Vugg-IGN-Turbie.csv

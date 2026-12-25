@@ -1,5 +1,11 @@
 """Frozen inputs to the regional inventories and Spanish survey reviews."""
 INPUTS = {
+    "allied11.pdf": "https://data.fca.org.uk/artefacts/NSM/data-migration/27164084.pdf",
+    "farim23.pdf": "https://itafos.com/site/assets/files/1898/farim-ni-43-101-report-final-jun26.pdf",
+    "buk-pits.html": "https://research-journal.org/archive/11-77-2018-november/ximicheskij-sostav-vod-texnogennyx-vodoemov-vostochnogo-zabajkalya",
+    "buk-pits.jpg": "https://research-journal.org/media/images/articles/0bckj7g06-02-2019-16-36-19.jpg",
+    "chechel21.pdf": "https://earchive.tpu.ru/bitstream/11683/64277/1/thesis_tpu-2021-02.pdf",
+    "indo11.pdf": "https://www.iagi.or.id/web/digital/10/2011_IAGI_Makassar_Fluid-Inclusion-and-Sulfur.pdf",
     "literature/ign/somat.pdf": "https://www.alpes-maritimes.gouv.fr/contenu/telechargement/47438/372188/file/APA_17192%2026052023_SOMAT%20.pdf",
     "literature/ign/lots.json.gz": "https://cadastre.data.gouv.fr/data/etalab-cadastre/2023-07-01/geojson/communes/06/06150/cadastre-06150-parcelles.json.gz",
     "literature/ign/communes.json": "https://data.geopf.fr/wfs/ows?SERVICE=WFS&VERSION=2.0.0&REQUEST=GetFeature&TYPENAMES=BDTOPO_V3%3Acommune&outputFormat=application%2Fjson&srsName=CRS%3A84&CQL_FILTER=code_insee+IN+%28%2706150%27%2C%2708053%27%2C%2708214%27%2C%2717034%27%2C%2729019%27%2C%2729137%27%2C%272B281%27%2C%2744211%27%2C%2754321%27%2C%2757038%27%2C%2757240%27%2C%2757260%27%2C%2757529%27%2C%2757537%27%2C%2757638%27%2C%2757731%27%2C%2759101%27%2C%2764504%27%2C%2767261%27%2C%2767443%27%2C%2768182%27%2C%2773290%27%2C%2776305%27%2C%2776351%27%2C%2776533%27%2C%2785288%27%2C%2797104%27%2C%2797109%27%2C%2797414%27%2C%2797415%27%2C%2797416%27%29&sortBy=code_insee",

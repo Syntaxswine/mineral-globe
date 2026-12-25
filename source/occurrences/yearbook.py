@@ -13,7 +13,7 @@ source='2024MYBv3_Facilities_table.csv'
 units='ne-units.zip'
 folder=Path('literature/greenland')
 doi='https://doi.org/10.5066/P1KEQASH'
-placements={'GRL0001':'GL-1','GRL0003':'GL-2',**latvia.placements}
+placements={'SLB0002':'SB-1','GRL0001':'GL-1','GRL0003':'GL-2',**latvia.placements}
 # Local codes are deterministic and only link within this edition.
 fields={
  'entry':'Global Entry','facility':'USGS Facility ID','country':'Country (Short Form) or Locality',
@@ -89,6 +89,8 @@ def register(put,table):
         -48.183333,61.2,'61°12′N, 48°11′W','Cryolite',
         'Deposit area only. GGU 91/4 gives 61°14′N, 48°10′W for the pit, outside the mapped coastline. Pit location unresolved.',
         'Pauly & Bailey pp. 5 and 8 report 133 tons extracted in 1856 and galena recovered at the Copenhagen refinery in 1937–64. GGU dates regular mining from 1858 with interruptions until 1987.',link('iv91.pdf',6))
+    import footprint_cases
+    footprint_cases.register(put)
     latvia.register(put,table,entries())
     table('Vugg-Greenland.csv',gl)
     table('Vugg-Ivigtut.csv',ivigtut.groups())

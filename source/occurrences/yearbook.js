@@ -47,6 +47,7 @@ const yearbookView=(()=>{
     '<p>'+join(list.flatMap(r=>[r.commodity,r.type,r.phase,r.form,r.descriptor]))+'</p>'+
     '<small>'+esc(d.place)+'</small>'+
     (d.code==='LV'?'<p>'+esc(data.latvia[d.facility])+'</p>'+link(docs+'Vugg-Latvia.csv','Latvia review'):'')+
+    (d.site==='SB-1'?'<p>Plant reference only · separate from the pit locations</p>':'')+
     (d.site?'<button class="mineAction" data-yearsite="'+d.site+'">Reviewed area on globe ↗</button>':'<small>'+(d.code==='LV'?'Reviewed · unresolved':'Position unreviewed')+' · no pin from this listing</small>')+
     '<details><summary>Source entries · '+list.length+'</summary>'+list.map(r=>
      '<div class="ybReceipt"><strong>'+join([r.entry,'CSV record '+r.record])+'</strong>'+

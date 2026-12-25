@@ -21,11 +21,11 @@ def verify(data,rows,table):
         n[code]+=1
         ids[code].add(fid)
         if line['site']:
-            assert code in ('GL','LV')
+            assert code in ('GL','LV','SB')
             assert data['regional'][line['site']][code.lower()]['facility']==fid
             placed[code].add(fid)
     assert sum(map(len,ids.values()))==6380 and len(ids)==163
-    assert dict(placed)=={'GL':{'GRL0001','GRL0003'},'LV':set(y.latvia.placements)}
+    assert dict(placed)=={'GL':{'GRL0001','GRL0003'},'LV':set(y.latvia.placements),'SB':{'SLB0002'}}
     assert not any(k in rows for k in set().union(*ids.values()))
     bylabel={r['source_label']:code for code,r in world.items() if r['source_label']}
     exceptions={r['id']:r for r in table('Vugg-point-review.csv')}
@@ -152,4 +152,4 @@ def verify(data,rows,table):
             d=ions[int(a['locator'].split()[-1])-1]
             assert a['reported_text']==d[a['analyte']] and a['sample']==d['sample'] and not a['numeric_value']
         assert not any(r['source']=='Kohler07' for r in table('Vugg-broth-checks.csv'))
-    print('Reconciled 6,380 facility IDs, 1,979 position exceptions, 4,464 Latvian features, Greenland survey references and 17 grouped fluid rows.')
+    print('Reconciled 6,380 facility IDs, 2,042 position exceptions, 4,464 Latvian features, Greenland survey references and 17 grouped fluid rows.')

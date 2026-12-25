@@ -1,8 +1,10 @@
 {
+  "footprints": 73913,
+  "footprint_pairs": 10828,
   "separate_openings": 8619,
-  "mine_records": 275536,
-  "positions": 276067,
-  "non_US": 126673,
+  "mine_records": 275537,
+  "positions": 276068,
+  "non_US": 126674,
   "excluded_inventories": [
     "BC",
     "NODD",
@@ -46,7 +48,7 @@
     "Vugg-Kukulbey-mines.csv": "6ef0ab7a625d9ea2284227fb812b8be691507deb3b8c8300183a08cc51016748",
     "Vugg-Bukuka-trace.csv": "1712ab0e7f5c68d081ff5e5a4b2e53ccbc44ddcf7802ed406384c5d6d9934062",
     "Vugg-Kukulbey.csv": "3f32749a3a6305fd40e203719330f812d2db73068fd5511a19816e4d9b385e03",
-    "Vugg-country-coverage.csv": "5006871086b3bc4ef3c07e3845f96b0274d674e88d2ad0c819ecca8349f0340e",
+    "Vugg-country-coverage.csv": "73137ca818b87c33ea1e1b06a0aa5b424edb0b300d7c5bbc85b83db3e0a793b1",
     "Vugg-Greenland.csv": "f4fed0135f3fdad2580cca4347fe94126a18b4e6a55702ac6245c9461e0e758c",
     "Vugg-Latvia.csv": "539843f6123a5c53c2a7c748ce9fd6b3ba91aedc974f501cdcc880636ac4201c",
     "Vugg-IPIS-sites.csv": "b7859d7ee95df7b772cd68d8cd65b4fb901fc1aecfb1899cd94d789f93457f4d",
@@ -56,6 +58,13 @@
     "Vugg-islands.csv": "fc8a0081c1131258a8b4a62f26c6fef1de770c358dc95eaf55e4b2c6df3deff3",
     "Vugg-IGN-boundaries.csv": "a608c2a2bd56dbbb1797335740877b3c57e0e0de6b39a8b23187f6828d907dd8",
     "Vugg-IGN-Turbie.csv": "86227ff89fc97773583b8b603c665c0d4541bcc35d8c67f251c0b7fb1c0ec692",
+    "Vugg-footprints.csv": "a7dd34c05ce9e34b865f44ae3cc542c4dc343c53dd1e046d2434e56f33cfcd85",
+    "Vugg-footprint-coverage.csv": "b4485095230f6cc03c616ed31ae07f2c3ffcde02f8b47a257faafca4563206cd",
+    "Vugg-footprint-points.csv": "12b744d6c0e4904cc62a7a8fa8cff181ff260ba83a8af4e65b3e7003194cd968",
+    "Vugg-footprint-sources.csv": "7553871af9b435ed47ab3512b31c714c72faeccd2435346b60cfad5c0d3a54a8",
+    "Vugg-footprint-studies.csv": "37efc97d429912d01b2d112f4864a2d299716b3880e23725e4bd082de9ccee3c",
+    "Vugg-Bukuka-lakes.csv": "61e22aa9ff8d1648a39e1021ef39a55950ba27b942bf492381029fe0e23c31f9",
+    "Vugg-Batu-Hijau.csv": "5181cd2dcebce44c91ebbc57030305f214a08819e281d0cb773cfaf5dbd42754",
     "Vugg-IGN.csv": "c62060e4ae33ecbdf5834b7c3eafde8f2039f197e7be377bfa0b69a45dd29956",
     "Vugg-IGN-links.csv": "2f68ceefe3f312fd3aa50cc15eeddb5ad2b0c632831e613ab61921813319653f",
     "Vugg-IGN-studies.csv": "6332d4b7a53e809e4a6875f1e393400ca9a41750da9c28f4cb633880292ad77c",
@@ -74,7 +83,7 @@
     "Vugg-phosphate-links.csv": "98967de1882c0e62375b2c60ba246ffc7c3172155c888b7a354daf975c75f206",
     "Vugg-Bukuka-catalogue.csv": "6bbbe3358bc98be4da9fe807971820fbed933d6e4ce3b16f47c7b5276db23eeb",
     "Vugg-Latvia-areas.csv": "a706ea57e59f34726fd43c53460b0c25666ee74af79cae5a297daaa2ae0e88a4",
-    "Vugg-Yearbook.csv": "bd6169cdc00e42532c4cc525f3e67a151dcdb7d9eb71ff50b591c2bd9c29949d",
+    "Vugg-Yearbook.csv": "d3758be52b38aa86423ad83e819a95bbb4b365e59f89ced3f01f70c599acc2aa",
     "Vugg-point-review.csv": "dd9199af1d6ea899f96cfb72bc81e3392ec6f080ffee1e399a3ea57646b74b71",
     "Vugg-Ivigtut.csv": "a2d3fd53f83a2f1dabe3525fd9ecb38e09cb1f4a7c7c953bd7ac2bbc8ee3623f",
     "Vugg-Portugal.csv": "f35e682bdc093ba7106762d185519aa527a49394ebbac33feec63868ab918b9e",
@@ -100,7 +109,7 @@
     "Vugg-growth-chemistry.csv": "867bc0fc990fd46fb99763369e917165b79919db78315ee7a5a4a2b8b3c14be2",
     "Vugg-paragenesis.csv": "8061919732b5cb0bbc73080dc0f800d7c82d3a781588e032128405dbf22abfd9",
     "Vugg-facilities.csv": "ce38c905ebc56987f257735852cb518a683a453ab77a7e9991b4f00c75b44c52",
-    "Vugg-regional-sources.csv": "fb7334f911ceb9885aa023cab70e947c60f48950675836bf64eac93d4327c9a6",
+    "Vugg-regional-sources.csv": "d57a171c62e7ceb0dbbd836f0ac89d42f4e5a5579312978663f995533ca5b92f",
     "Vugg-sources.csv": "6f2e6a915c912ac1c023b5f5e81156965ae60c8d0752b0171e27ab025b4357f8",
     "Vugg-study-localities.csv": "acc3816f2ad0dcfe6d1e1a661869884e99a233abc002aab77eacff49e42e9630"
   },
@@ -169,9 +178,9 @@
       "staged": 245
     }
   },
-  "archive_sha256": "69f077bd5a8140512303a01f540b82c2801d6960a7f6890a57ab9802b3306bdc",
+  "archive_sha256": "770e953eddfbc07bd7a7301a8c8be77561346284aa7f5aae8c69d9ddab89cae8",
   "payload_sha256": {
-    "mines.gz": "ac1c7694ae4c7d7718591aa0c190502ac56fb17fe12fa2a21e57b4902475a5a3",
+    "mines.gz": "a0e6c50090cc6d9342396d9a13c7a0214d5b2260d6104f3ebf4c97eb55fd66b6",
     "network.gz": "39c6d88ba6fa856bc14112267292638eba2f4384bb1fc505f109eb8d593ce804",
     "catalog.gz": "811b1e3e6c5e28be52ff7f11be104adfd630598c47c04da34f4627cbefa71a35",
     "supplement.gz": "705fcff8b3211dd5a9a42904e378f16bbbc4ac22e81f0d7af833418d8cd14eca"

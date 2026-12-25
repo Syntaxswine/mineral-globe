@@ -202,7 +202,7 @@ SG,Singapore,Singapore,3,2,GAZ 3,Single inventory,country-list,3,0,0,0,0
 SX,Sint Maarten (Dutch part),,0,0,,No rows,country-list,0,0,0,0,0
 SK,Slovakia,Slovakia,19,0,MRDS 10 · EUR 9,Multiple inventories,country-list,19,60,67,0,60
 SI,Slovenia,Slovenia,6,0,EUR 6,Single inventory,country-list,6,49,63,0,49
-SB,Solomon Islands,,0,0,,No rows,country-list,0,5,7,0,5
+SB,Solomon Islands,Solomon Islands,1,0,SB 1,Single inventory,country-list,1,5,7,1,4
 SO,Somalia,Somalia,8,0,MRDS 5 · AFR 3,Multiple inventories,country-list,2,12,17,0,12
 ZA,South Africa,South Africa,724,2,MRDS 447 · AFR 189 · WU 80 · PH 8,Multiple inventories,country-list,722,174,304,0,174
 GS,South Georgia and the South Sandwich Islands,,0,0,,No rows,country-list,0,0,0,0,0
