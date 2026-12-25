@@ -34,14 +34,16 @@ def verify_public():
     data = json.loads(gzip.decompress(blob))
     del html,blob
     rows = {r[7]:r for r in data['rows']}
-    assert len(rows)==len(data['rows'])==manifest['mine_records']==286459
-    assert len(rows)+len(data['extra'])==manifest['positions']==286991
-    assert sum(r[3] not in ('United States','') for r in rows.values())==manifest['non_US']==137596
+    assert len(rows)==len(data['rows'])==manifest['mine_records']==286518
+    assert len(rows)+len(data['extra'])==manifest['positions']==287050
+    assert sum(r[3] not in ('United States','') for r in rows.values())==manifest['non_US']==137655
     assert 'LAC-288' not in rows and 'QCN-6504' in rows
     import check_afghanistan
     check_afghanistan.verify(data,rows,table,manifest)
     import check_swiss
     check_swiss.verify(data,rows,table,manifest)
+    import check_island_licences
+    check_island_licences.verify(data,rows,table,manifest)
     import check_gaps
     check_gaps.verify(data,rows,table,manifest)
     import check_gsnsw
@@ -195,5 +197,7 @@ if __name__=='__main__':
         check_swiss.sources(table)
         import check_gaps
         check_gaps.sources(table)
+        import check_island_licences
+        check_island_licences.sources(table)
         import check_pacific
         check_pacific.sources(table)

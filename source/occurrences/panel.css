@@ -334,7 +334,7 @@ label{min-height:24px;font-size:14px}label i{width:10px;height:10px;border-radiu
 .atlasAudit .pacFields{grid-template-columns:repeat(3,minmax(0,1fr))}
 @media(max-width:720px){.atlasAudit .pacFields{grid-template-columns:repeat(2,minmax(0,1fr))}.pacFields input{grid-column:1/-1}}
 @media(max-width:560px){.ivIons{grid-template-columns:repeat(2,minmax(0,1fr))}.worldTotals{gap:4px}.worldTotals .inlineButton{font-size:12px;padding:6px 3px}}
-#record svg.twShape{display:block;height:auto;aspect-ratio:1;stroke:none;width:min(100%,235px);margin:10px auto;background:#0c2030;border-radius:8px;border:1px solid #94cde432}
+#record svg.twShape,#record #lvArea,#record #tlArea{display:block;height:auto;aspect-ratio:1;stroke:none;width:min(100%,235px);margin:10px auto;background:#0c2030;border-radius:8px;border:1px solid #94cde432}
 .twNote{padding:9px 0;border-bottom:1px solid #b7cbe22b;overflow-wrap:anywhere}
 .twLake{width:100%;border-collapse:collapse;font-size:13px;font-variant-numeric:tabular-nums;margin:12px 0}
 .twLake td,.twLake th{text-align:right;padding:5px;border-bottom:1px solid #a6cbe332}

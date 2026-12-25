@@ -46,7 +46,7 @@ def documents(name):
 def countries():
     meta,_,wkb,attr=pyogrio.raw.read('/vsizip/'+Path('ne-units.zip').resolve().as_posix(),columns=['ISO_A2_EH'])
     assert meta['crs']=='EPSG:4326'
-    keys=set(COUNTRIES.values())|set('AD BJ LI GI PW GU UM VC SG TV HK LB MT QA XK SJ'.split())
+    keys=set(COUNTRIES.values())|set('AD BJ LI GI PW GU UM VC SG TV HK LB MT QA XK SJ TT TL MU'.split())
     result={k:sh.union_all(sh.make_valid(sh.from_wkb(wkb[attr[0]==k]))) for k in keys}
     for g in result.values():sh.prepare(g)
     return result

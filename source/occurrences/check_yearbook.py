@@ -21,11 +21,11 @@ def verify(data,rows,table):
         n[code]+=1
         ids[code].add(fid)
         if line['site']:
-            assert code in ('GL','LV','SB','FJ')
+            assert code in ('GL','LV','SB','FJ','TT')
             assert data['regional'][line['site']][code.lower()]['facility']==fid
             placed[code].add(fid)
     assert sum(map(len,ids.values()))==6380 and len(ids)==163
-    assert dict(placed)=={'GL':{'GRL0001','GRL0003'},'LV':set(y.latvia.placements),'SB':{'SLB0002'},'FJ':{'FJI0004'}}
+    assert dict(placed)=={'GL':{'GRL0001','GRL0003'},'LV':set(y.latvia.placements),'SB':{'SLB0002'},'FJ':{'FJI0004'},'TT':set(y.island_licences.PLACEMENTS)}
     assert not any(k in rows for k in set().union(*ids.values()))
     bylabel={r['source_label']:code for code,r in world.items() if r['source_label']}
     exceptions={r['id']:r for r in table('Vugg-point-review.csv')}

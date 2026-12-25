@@ -139,7 +139,7 @@ MT,Malta,Malta,1,0,QRY 1,Single inventory,country-list,1,2,2,0,2
 MH,Marshall Islands,Marshall Islands,1,0,PH 1,Single inventory,country-list,1,0,0,0,0
 MQ,Martinique,Martinique,16,15,IGN 16,Single inventory,country-list,16,0,0,0,0
 MR,Mauritania,Mauritania,17,1,AFR 7 · MRDS 7 · WU 2 · PH 1,Multiple inventories,country-list,17,11,13,0,11
-MU,Mauritius,,0,0,,No rows,country-list,0,8,8,0,8
+MU,Mauritius,Mauritius,1,0,MUS 1,Single inventory,country-list,1,8,8,0,8
 YT,Mayotte,Mayotte,16,13,IGN 13 · YTQ 3,Multiple inventories,country-list,16,0,0,0,0
 MX,Mexico,Mexico,1574,1,MRDS 1489 · WU 35 · LAC 31 · PH 19,Multiple inventories,country-list,1579,98,124,0,98
 FM,"Micronesia, Federated States of","Micronesia, Federated States of",1,0,PH 1,Single inventory,country-list,1,0,0,0,0
@@ -219,11 +219,11 @@ TW,"Taiwan, Province of China",Taiwan,16,0,MRDS 15 · ASI 1,Multiple inventories
 TJ,Tajikistan,Tajikistan,44,0,NEU 33 · MRDS 10 · WU 1,Multiple inventories,country-list,45,59,74,0,59
 TZ,"Tanzania, United Republic of",Tanzania,39,0,AFR 18 · MRDS 15 · WU 5 · PH 1,Multiple inventories,country-list,39,25,29,0,25
 TH,Thailand,Thailand,164,0,MRDS 133 · ASI 29 · PH 2,Multiple inventories,country-list,157,58,60,0,58
-TL,Timor-Leste,,0,0,,No rows,country-list,0,1,1,0,1
+TL,Timor-Leste,Timor-Leste,7,7,TLM 7,Single inventory,country-list,7,1,1,0,1
 TG,Togo,Togo,7,0,AFR 4 · MRDS 2 · PH 1,Multiple inventories,country-list,7,9,10,0,9
 TK,Tokelau,,0,0,,No rows,country-list,0,0,0,0,0
 TO,Tonga,Tonga,2,0,PAC 2,Single inventory,country-list,2,0,0,0,0
-TT,Trinidad and Tobago,,0,0,,No rows,country-list,0,5,5,0,5
+TT,Trinidad and Tobago,Trinidad and Tobago,51,0,TTM 51,Single inventory,country-list,51,5,5,4,1
 TN,Tunisia,Tunisia,59,2,MRDS 39 · AFR 11 · PH 9,Multiple inventories,country-list,62,16,16,0,16
 TM,Turkmenistan,Turkmenistan,38,0,NEU 37 · MRDS 1,Multiple inventories,country-list,37,13,14,0,13
 TC,Turks and Caicos Islands,,0,0,,No rows,country-list,0,0,0,0,0

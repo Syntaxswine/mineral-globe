@@ -17,6 +17,11 @@ const yearbookView=(()=>{
   cache=[...byId.values()].map(list=>({list,d:list[0],text:norm(list.map(r=>[...Object.values(r),data.latvia[r.facility],data.regional[r.site]?.lv?.local_name].join(' ')).join(' '))}))
   return cache
  }
+ function islandReview(v){
+  return '<p>'+esc(v.note)+'</p>'+link(v.url,'Compare report · p. '+v.page)+' · '+
+   link(docs+'Vugg-Island-review.csv','Review decisions')+
+   (v.candidate?'<button class="mineAction" data-yearsite="'+v.candidate+'">Candidate property only ↗</button>':'')
+ }
  function open(data,back,area='',query=''){
   const all=facilities(data), size=25
   display('Mines · 2024 yearbook','<div class="mineDirectory atlasAudit">'+
@@ -46,10 +51,11 @@ const yearbookView=(()=>{
     '<article><small>'+join([d.country,d.facility])+'</small><strong>'+esc(d.name)+'</strong>'+
     '<p>'+join(list.flatMap(r=>[r.commodity,r.type,r.phase,r.form,r.descriptor]))+'</p>'+
     '<small>'+esc(d.place)+'</small>'+
+    (data.islandReviews[d.facility]?islandReview(data.islandReviews[d.facility]):'')+
     (d.code==='LV'?'<p>'+esc(data.latvia[d.facility])+'</p>'+link(docs+'Vugg-Latvia.csv','Latvia review'):'')+
     (d.site==='PAC-7'?'<p>Property centre from the 2024 technical report · no pit or sample coordinates</p>':'')+
     (d.site==='SB-1'?'<p>Plant reference only · separate from the pit locations</p>':'')+
-    (d.site?'<button class="mineAction" data-yearsite="'+d.site+'">Reviewed area on globe ↗</button>':'<small>'+(d.code==='LV'?'Reviewed · unresolved':'Position unreviewed')+' · no pin from this listing</small>')+
+    (d.site?'<button class="mineAction" data-yearsite="'+d.site+'">Reviewed area on globe ↗</button>':'<small>'+(data.islandReviews[d.facility]?'Reviewed · unplaced':d.code==='LV'?'Reviewed · unresolved':'Position unreviewed')+' · no pin from this listing</small>')+
     '<details><summary>Source entries · '+list.length+'</summary>'+list.map(r=>
      '<div class="ybReceipt"><strong>'+join([r.entry,'CSV record '+r.record])+'</strong>'+
      '<p>'+join([r.group,r.commodity,r.type,r.phase,r.form,r.descriptor])+'</p>'+

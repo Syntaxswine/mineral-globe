@@ -1,6 +1,7 @@
 """Independent labels, point containment and non-spatial yearbook evidence.
 Run from source/occurrences. No town-centre geocoding or automatic same-name joins.
 """
+import island_licences
 import csv, hashlib, json, ivigtut, latvia
 from collections import Counter, defaultdict
 from pathlib import Path
@@ -13,7 +14,7 @@ source='2024MYBv3_Facilities_table.csv'
 units='ne-units.zip'
 folder=Path('literature/greenland')
 doi='https://doi.org/10.5066/P1KEQASH'
-placements={'FJI0004':'PAC-7','SLB0002':'SB-1','GRL0001':'GL-1','GRL0003':'GL-2',**latvia.placements}
+placements={'FJI0004':'PAC-7','SLB0002':'SB-1','GRL0001':'GL-1','GRL0003':'GL-2',**latvia.placements,**island_licences.PLACEMENTS}
 # Local codes are deterministic and only link within this edition.
 fields={
  'entry':'Global Entry','facility':'USGS Facility ID','country':'Country (Short Form) or Locality',
@@ -146,5 +147,5 @@ def build(rows,table):
     table('Vugg-point-review.csv',review)
     table('Vugg-Yearbook.csv',yb)
     keys=[*fields,'code','record','site']
-    return dict(ignExceptions=[t for t in review if t["id"].startswith("IGN-")],latvia=latvia.notes(),ivigtut=ivigtut.groups(),world=world,pointChanges=changes,pointUnassigned=count[''],
+    return dict(islandReviews={r['facility']:r for r in island_licences.reviews()},ignExceptions=[t for t in review if t["id"].startswith("IGN-")],latvia=latvia.notes(),ivigtut=ivigtut.groups(),world=world,pointChanges=changes,pointUnassigned=count[''],
                 yearbook=dict(keys=keys,rows=[[r[k] for k in keys] for r in yb],source=doi))

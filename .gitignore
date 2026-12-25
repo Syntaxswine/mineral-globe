@@ -251,6 +251,12 @@
 !/Vugg-Tuvatu-*.csv
 !/source/occurrences/panel.html
 !/source/occurrences/panel.css
+!/Vugg-Trinidad-notices.csv
+!/Vugg-Timor-areas.csv
+!/Vugg-St-Julien.csv
+!/Vugg-Island-review.csv
+!/source/occurrences/island_licences.py
+!/source/occurrences/check_island_licences.py
 node_modules/
 .git/
 __pycache__/

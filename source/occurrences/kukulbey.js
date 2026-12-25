@@ -46,6 +46,9 @@ const mineResearch=(()=>{
      (r.code==='CH'?'<small>swisstopo · 1,609 point records across 11 themes. Multiple materials and faces may share one site. 29 perimeter checks.</small>'+
       link(docs+'Vugg-Swiss.csv','Screened features')+' · '+link('#mine/CHQ-80149','Lengenbach quarry'):'')+
      (r.code==='XK'?link('#trepca','Compare breccia fluids and carbonate growth'):'')+
+     (r.code==='TT'?'<small>Mining applications only. The four linked yearbook positions are operator references.</small>'+link('#mine/TTM-10','Tumbason Road · compare editions'):'')+
+     (r.code==='MU'?'<small>One property plan. None of the eight yearbook groups has a unique position.</small>'+link('#mine/MUS-1','St Julien · survey'):'')+
+     (r.code==='TL'?'<small>Seven licence areas from ten awards. Individual production unknown.</small>'+link('#mine/TLM-7','Hera · inspect vertices'):'')+
      (r.code==='SJ'?'<small>© Norwegian Polar Institute · 3 mine and 24 abandoned mine symbols. Svalbard only. Jan Mayen remains unrepresented.</small>'+link('#mine/NPI-28','Pyramiden · district history'):'')+
      (r.code==='MT'?'<small class="gold">Malta · '+data.alpine.mt.pairs+' licensed quarry IDs linked to '+data.alpine.mt.valid+' valid geometries locally. CC BY-NC-ND 4.0. No licensed shapes or points included. Tal-Warda comes from an independent paper.</small>'+
       link(data.alpine.malta,'Source metadata')+' · '+link(docs+'source/occurrences/swiss.py','Linkage check'):'')+
