@@ -1,5 +1,12 @@
 """Frozen inputs to the regional inventories and Spanish survey reviews."""
 INPUTS = {
+    "lv-licencu_apjomi.json": "https://geoserver.lvgmc.lv/geoserver/ZDz/ows?service=WFS&version=2.0.0&request=GetFeature&typeNames=ZDz:geoserver_licencu_apjomi&outputFormat=application/json&srsName=EPSG:4326",
+    "lv-limitu_apjomi.json": "https://geoserver.lvgmc.lv/geoserver/ZDz/ows?service=WFS&version=2.0.0&request=GetFeature&typeNames=ZDz:geoserver_limitu_apjomi&outputFormat=application/json&srsName=EPSG:4326",
+    "lv-units.zip": "https://data.gov.lv/dati/dataset/e3d606f2-6d38-444d-b767-119fdcc435fe/resource/49c1b275-efd5-4784-af87-5182397bd453/download/territorial_units_lv_1.2m_2024.01.01..zip",
+    "lv-schwenk.pdf": "https://schwenk.lv/wp-content/uploads/2025/11/SCHWENK_ILGTSPEJAS_PARSKATS_2024.pdf",
+    "lv-meta1.json": "https://data.gov.lv/dati/api/3/action/package_show?id=derigo-izraktenu-ieguves-limiti",
+    "lv-meta3.json": "https://data.gov.lv/dati/api/3/action/package_show?id=zemes-dzilu-izmantosanas-licences-derigo-izraktenu-ieguvei",
+    "lv-meta4.json": "https://data.gov.lv/dati/api/3/action/package_show?id=robezas",
     "ne-units.zip": "https://naturalearth.s3.amazonaws.com/10m_cultural/ne_10m_admin_0_map_units.zip",
     "literature/greenland/geus18.pdf": "https://data.geus.dk/pure-pdf/32571_GEUS-R_2018_25_opt.pdf",
     "literature/greenland/white.pdf": "https://naalakkersuisut.gl/-/media/horinger/2015/hudson/hvidboeger/godkendt-vurdering-af-virkninger-paa-miljoet-vvm---engelsk.pdf",

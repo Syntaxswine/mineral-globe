@@ -36,7 +36,7 @@ const mineResearch=(()=>{
      '<div class="worldTotals">'+[['iso','public_records','by label'],['land','point_records','by map'],['yb','yearbook_ids','yearbook IDs']].map(([k,n,t])=>
       r[n]?'<button class="inlineButton" data-'+k+'="'+r.code+'">'+num(r[n])+' '+t+' ↗</button>':'<small>0 '+t+'</small>').join('')+'</div>'+
      '<small>'+esc(r.by_inventory)+(r.no_commodity?' · '+num(r.no_commodity)+' without commodity labels':'')+
-     (r.unplaced_ids?' · '+num(r.unplaced_ids)+' yearbook IDs awaiting position review':'')+'</small></article>').join('')
+     (r.unplaced_ids?' · '+num(r.unplaced_ids)+' yearbook IDs without positions':'')+'</small></article>').join('')
   }
   $('gapRows').onclick=e=>{
    const {iso,land,yb}=e.target.dataset

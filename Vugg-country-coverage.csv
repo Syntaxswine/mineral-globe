@@ -121,7 +121,7 @@ KR,"Korea, Republic of","Korea, South",98,0,MRDS 91 · ASI 7,Multiple inventorie
 KW,Kuwait,,0,0,,No rows,country-list,0,0,0,0,0
 KG,Kyrgyzstan,Kyrgyzstan,31,0,NEU 24 · MRDS 5 · WU 2,Multiple inventories,country-list,31,14,21,0,14
 LA,Lao People's Democratic Republic,Laos,60,0,MRDS 38 · ASI 21 · WU 1,Multiple inventories,country-list,56,39,45,0,39
-LV,Latvia,,0,0,,No rows,country-list,0,33,33,0,33
+LV,Latvia,Latvia,14,0,LV 14,Single inventory,country-list,14,33,33,14,19
 LB,Lebanon,,0,0,,No rows,country-list,0,5,5,0,5
 LS,Lesotho,Lesotho,13,0,AFR 11 · MRDS 2,Multiple inventories,country-list,13,16,16,0,16
 LR,Liberia,Liberia,16,0,MRDS 11 · AFR 4 · WU 1,Multiple inventories,country-list,15,6,6,0,6

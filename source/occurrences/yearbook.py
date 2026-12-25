@@ -1,7 +1,7 @@
 """Independent labels, point containment and non-spatial yearbook evidence.
 Run from source/occurrences. No town-centre geocoding or automatic same-name joins.
 """
-import csv, hashlib, json, ivigtut
+import csv, hashlib, json, ivigtut, latvia
 from collections import Counter, defaultdict
 from pathlib import Path
 from inventory_inputs import INPUTS
@@ -13,7 +13,7 @@ source='2024MYBv3_Facilities_table.csv'
 units='ne-units.zip'
 folder=Path('literature/greenland')
 doi='https://doi.org/10.5066/P1KEQASH'
-placements={'GRL0001':'GL-1','GRL0003':'GL-2'}
+placements={'GRL0001':'GL-1','GRL0003':'GL-2',**latvia.placements}
 # Local codes are deterministic and only link within this edition.
 fields={
  'entry':'Global Entry','facility':'USGS Facility ID','country':'Country (Short Form) or Locality',
@@ -89,6 +89,7 @@ def register(put,table):
         -48.183333,61.2,'61°12′N, 48°11′W','Cryolite',
         'Deposit area only. GGU 91/4 gives 61°14′N, 48°10′W for the pit, outside the mapped coastline. Pit location unresolved.',
         'Pauly & Bailey pp. 5 and 8 report 133 tons extracted in 1856 and galena recovered at the Copenhagen refinery in 1937–64. GGU dates regular mining from 1858 with interruptions until 1987.',link('iv91.pdf',6))
+    latvia.register(put,table,entries())
     table('Vugg-Greenland.csv',gl)
     table('Vugg-Ivigtut.csv',ivigtut.groups())
 
@@ -144,5 +145,5 @@ def build(rows,table):
     table('Vugg-point-review.csv',review)
     table('Vugg-Yearbook.csv',yb)
     keys=[*fields,'code','record','site']
-    return dict(ivigtut=ivigtut.groups(),world=world,pointChanges=changes,pointUnassigned=count[''],
+    return dict(latvia=latvia.notes(),ivigtut=ivigtut.groups(),world=world,pointChanges=changes,pointUnassigned=count[''],
                 yearbook=dict(keys=keys,rows=[[r[k] for k in keys] for r in yb],source=doi))

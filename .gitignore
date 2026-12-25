@@ -153,6 +153,9 @@
 !/source/occurrences/yearbook.js
 !/source/occurrences/check_yearbook.py
 !/Vugg-Greenland.csv
+!/Vugg-Latvia.csv
+!/Vugg-Latvia-areas.csv
+!/source/occurrences/latvia.py
 !/Vugg-Yearbook.csv
 !/Vugg-point-review.csv
 !/source/occurrences/kukulbey.js

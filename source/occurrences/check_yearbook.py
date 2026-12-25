@@ -21,11 +21,11 @@ def verify(data,rows,table):
         n[code]+=1
         ids[code].add(fid)
         if line['site']:
-            assert data['regional'][line['site']]['gl']['facility']==fid
-            assert code=='GL'
+            assert code in ('GL','LV')
+            assert data['regional'][line['site']][code.lower()]['facility']==fid
             placed[code].add(fid)
     assert sum(map(len,ids.values()))==6380 and len(ids)==163
-    assert dict(placed)=={'GL':{'GRL0001','GRL0003'}}
+    assert dict(placed)=={'GL':{'GRL0001','GRL0003'},'LV':set(y.latvia.placements)}
     assert not any(k in rows for k in set().union(*ids.values()))
     bylabel={r['source_label']:code for code,r in world.items() if r['source_label']}
     exceptions={r['id']:r for r in table('Vugg-point-review.csv')}
@@ -45,8 +45,71 @@ def verify(data,rows,table):
         assert (d['point_records'],d['yearbook_rows'],d['yearbook_ids'],d['placed_ids'],d['unplaced_ids'])==(
             spatial[code],n[code],len(ids[code]),len(placed[code]),len(ids[code]-placed[code]))
     assert spatial['GL']==6 and spatial['PR']==511
-    assert n['LV']==33 and world['LV']['public_records']==spatial['LV']==0
+    assert n['LV']==33 and world['LV']['public_records']==spatial['LV']==14
     assert sum(not (d['public_records'] or d['point_records'] or d['yearbook_ids']) for d in world.values())==69
+    lv=table('Vugg-Latvia.csv')
+    areas=table('Vugg-Latvia-areas.csv')
+    assert len(lv)==33 and {r['facility']:r['note'] for r in lv}==data['latvia']
+    assert len(areas)==len({r['feature'] for r in areas})==4464
+    assert Counter(r['kind'] for r in areas)=={'licence':504,'limit':3960}
+    assert len({r['deposit'] for r in areas})==1352
+    assert sum(r['geometry_valid']=='False' for r in areas)==32
+    assert [r['feature'] for r in areas if r['in_broad_range']=='False']==['geoserver_limitu_apjomi.192157']
+    bysite=defaultdict(dict)
+    for r in areas:
+        assert r['sha256']==src[r['file']]['sha256']
+        assert bool(r['selected_wkt'])==bool(r['company'])==bool(r['selected_for'])
+        if r['selected_for']:
+            assert r['geometry_valid']==r['in_broad_range']=='True'
+            assert r['start']<='2024.01.01' and r['end']>='2024.12.31'
+            group=bysite[r['selected_for']]
+            assert r['kind'] not in group
+            group[r['kind']]=r
+    assert set(bysite)==placed['LV'] and len(bysite)==14
+    for r in lv:
+        fid=r['facility']
+        z,=[v for v in raw if v['facility']==fid]
+        assert (r['name'],r['site'],r['entry'],r['record'])==(z['name'],z['site'],z['entry'],z['record'])
+        if not r['site']:
+            assert not (r['longitude'] or r['latitude'] or r['licence'] or r['limit'])
+            continue
+        assert float(r['parish_share'])>.9 and len(bysite[fid])==2
+        x,y0=map(float,(r['longitude'],r['latitude']))
+        assert rows[r['site']][:4]==[x,y0,r['local_name'],'Latvia']
+        d=data['regional'][r['site']]
+        assert {k:str(v) for k,v in d['lv'].items()}==r
+        assert 0<d['lvMap']['overlap']<=100 and all(0<t<220 for t in d['lvMap']['marker'])
+        for kind,a in bysite[fid].items():
+            assert a['feature'].split('.')[-1]==r[kind]
+            assert (a['material'],a['company'],a['deposit'])==(r['material'],r['holder'],r['deposit'])
+            assert float(a['west'])<x<float(a['east']) and float(a['south'])<y0<float(a['north'])
+    assert rows['LV-2'][4]=='Clays' and data['regional']['LV-2']['lv']['deposit']=='B250'
+    assert rows['LV-36'][4]=='Dolomite' and 'LV-31' not in rows
+    if '--sources' in sys.argv:
+        import shapely as sh,json,subprocess
+        snapshot={}
+        for a in areas:
+            file=a['file']
+            if file not in snapshot:snapshot[file]=json.loads(Path(file).read_bytes())['features']
+            feature=snapshot[file][int(a['ordinal'])-1]
+            orig=feature['properties']
+            assert feature['id']==a['feature'] and orig['numurs']==a['deposit'] and orig['nosaukums']==a['name']
+            assert orig['izrakteni']==a['material'] and orig['beigu_datums']==a['end'] and orig['sakuma_datums']==a['start']
+            assert str(orig['ir_derigs'])==a['valid_flag'] and str(orig.get('licence_id',orig.get('limits_id')))==a['document_id']
+            shape=sh.geometry.shape(feature['geometry'])
+            assert tuple(float(a[k]) for k in ['west','south','east','north'])==shape.bounds
+            assert str(shape.is_valid)==a['geometry_valid']
+            if a['selected_for']:
+                point=rows[y.placements[a['selected_for']]]
+                assert orig['adresats_nosaukums']==a['company'] and shape.contains(sh.Point(*point[:2]))
+                assert sh.equals_exact(shape,sh.from_wkt(a['selected_wkt']),0)
+        pdf=subprocess.check_output(['pdftotext','-f','67','-l','67','-layout','-enc','UTF-8','lv-schwenk.pdf','-']).decode()
+        assert 'Māla karjers Caunes atrodas māla atradnē Brocēni II' in pdf and '46,97 ha' in pdf
+        rebuilt={}
+        y.latvia.register(lambda *args,**kwargs:None,lambda name,items:rebuilt.update({name:items}),y.entries())
+        for name,items in rebuilt.items():
+            for actual,expected in zip(table(name),items,strict=True):
+                assert all(value==('' if expected.get(k) is None else str(expected[k])) for k,value in actual.items())
     sites=table('Vugg-Greenland.csv')
     assert {r['site'] for r in sites}=={'GL-1','GL-2','GL-3'}
     for r in sites:
@@ -89,4 +152,4 @@ def verify(data,rows,table):
             d=ions[int(a['locator'].split()[-1])-1]
             assert a['reported_text']==d[a['analyte']] and a['sample']==d['sample'] and not a['numeric_value']
         assert not any(r['source']=='Kohler07' for r in table('Vugg-broth-checks.csv'))
-    print('Reconciled 6,380 facility IDs, 1,979 position exceptions, Greenland survey references and 17 grouped fluid rows.')
+    print('Reconciled 6,380 facility IDs, 1,979 position exceptions, 4,464 Latvian features, Greenland survey references and 17 grouped fluid rows.')

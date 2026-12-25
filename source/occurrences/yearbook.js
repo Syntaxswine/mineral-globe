@@ -14,7 +14,7 @@ const yearbookView=(()=>{
    if(!byId.has(d.facility))byId.set(d.facility,[])
    byId.get(d.facility).push(d)
   }
-  cache=[...byId.values()].map(list=>({list,d:list[0],text:norm(list.map(r=>Object.values(r).join(' ')).join(' '))}))
+  cache=[...byId.values()].map(list=>({list,d:list[0],text:norm(list.map(r=>[...Object.values(r),data.latvia[r.facility],data.regional[r.site]?.lv?.local_name].join(' ')).join(' '))}))
   return cache
  }
  function open(data,back,area='',query=''){
@@ -46,7 +46,8 @@ const yearbookView=(()=>{
     '<article><small>'+join([d.country,d.facility])+'</small><strong>'+esc(d.name)+'</strong>'+
     '<p>'+join(list.flatMap(r=>[r.commodity,r.type,r.phase,r.form,r.descriptor]))+'</p>'+
     '<small>'+esc(d.place)+'</small>'+
-    (d.site?'<button class="mineAction" data-yearsite="'+d.site+'">Reviewed area on globe ↗</button>':'<small>Position unreviewed · no pin from this listing</small>')+
+    (d.code==='LV'?'<p>'+esc(data.latvia[d.facility])+'</p>'+link(docs+'Vugg-Latvia.csv','Latvia review'):'')+
+    (d.site?'<button class="mineAction" data-yearsite="'+d.site+'">Reviewed area on globe ↗</button>':'<small>'+(d.code==='LV'?'Reviewed · unresolved':'Position unreviewed')+' · no pin from this listing</small>')+
     '<details><summary>Source entries · '+list.length+'</summary>'+list.map(r=>
      '<div class="ybReceipt"><strong>'+join([r.entry,'CSV record '+r.record])+'</strong>'+
      '<p>'+join([r.group,r.commodity,r.type,r.phase,r.form,r.descriptor])+'</p>'+
