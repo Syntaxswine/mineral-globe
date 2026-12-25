@@ -134,6 +134,9 @@ def generate():
     islands.register(put,mine_surveys.table)
     phosphate.register(put,mine_surveys.table)
     field_registers.register(put,mine_surveys.table,records)
+    import ign
+    global french_studies
+    french_studies=ign.register(put,mine_surveys.table,records)
     print(Counter(r['source'] for r in records.values()),exclusions)
     return records
 def finish(accepted):

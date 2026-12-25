@@ -6,6 +6,14 @@ Spin the globe by dragging. Zoom with the wheel or two fingers. Gold dots show o
 
 [Rock Bot’s roadmap](ROADMAP.md) describes a future atlas of geological arguments, with a hypothesis workbench and linked geological, evidence and model timelines.
 
+## French quarries, historic mines and vanished fluids
+
+[La Cruelle](https://syntaxswine.github.io/mineral-globe/#mine/IGN-73939889) shows why the world map alone can mislead. The simplified point falls in Monaco. The commune boundary and [31 cadastral parcels](Vugg-IGN-Turbie.csv) support a French limestone quarry. The operator’s head office is in Monaco. Both the map marker and an older low-precision reference fall inside parcel A347.
+
+[Compare 5,507 IGN references](Vugg-IGN.csv) with [1,755 links to other inventories](Vugg-IGN-links.csv). Ten share administrative IDs. The rest are spatial leads. The French layer distinguishes mapped extents from approximate locations. Explore [Fond Canonville in Martinique](https://syntaxswine.github.io/mineral-globe/#mine/IGN-2479452107) or [Saint-Pierre’s possible Fauteuil quarry](https://syntaxswine.github.io/mineral-globe/#mine/IGN-1500026030). Source [IGN BD TOPO®](https://www.data.gouv.fr/datasets/bd-topo-r), 25 December 2026, Licence Ouverte 2.0.
+
+At [La Lucette](https://syntaxswine.github.io/mineral-globe/#mine/IGN-97822497), the Georges vein records a striking difference between the gas and the bulk fluid. L8-1.2 has 99.7 mol% CO₂ in the gas and 4.1 mol% in the whole inclusion. Compare [17 Raman rows](Vugg-IGN-Raman.csv) with a separate study’s [thermal groups](Vugg-IGN-thermal.csv) and [salinity calculations](Vugg-IGN-bulk.csv). Both host assignments survive a conflict between text and table. [Study notes](Vugg-IGN-studies.csv) and [methods](Vugg-methods.md#french-mapping-and-mineral-evidence) preserve the limitations.
+
 ## Northeast Asia and the next ten geographic leads
 
 Open [Wunugetushan](https://syntaxswine.github.io/mineral-globe/#mine/NEA-979) to inspect [220 quartz inclusion rows](Vugg-Wunugetushan.csv) by mineralization stage and inclusion type. The source table and article disagree on several ranges. Two repeated rows are flagged. The globe preserves both sources and leaves the precursor broth open.
@@ -36,9 +44,9 @@ The [survey register](Vugg-islands.csv) preserves 73 references behind 36 map re
 
 [Explore the 33 Latvian listings](https://syntaxswine.github.io/mineral-globe/#yearbook/LV) or inspect [Caunes](https://syntaxswine.github.io/mineral-globe/#mine/LV-2). The clay quarry appears under a different deposit name in the licence register. Compare both polygons and the [operator’s evidence](Vugg-methods.md#latvian-working-areas).
 
-[Compare source labels, map positions and yearbook records](https://syntaxswine.github.io/mineral-globe/#coverage). Of 249 countries and territories, **184** have a public inventory label, **188** have mapped interiors and **162** have 2024 yearbook listings. Kosovo has a separate supplemental row. The [country register](Vugg-country-coverage.csv) has **49** reference labels without evidence in any of the three views. None are marked complete.
+[Compare source labels, map positions and yearbook records](https://syntaxswine.github.io/mineral-globe/#coverage). Of 249 countries and territories, **189** have a public inventory label, **193** have mapped interiors and **162** have 2024 yearbook listings. Kosovo has a separate supplemental row. The [country register](Vugg-country-coverage.csv) has **45** reference labels empty across all three views. **46** remain on the gap list after the [boundary review](Vugg-IGN-boundaries.csv) rules out the apparent Monaco point. No area is marked complete.
 
-[Search the 2024 USGS yearbook](https://syntaxswine.github.io/mineral-globe/#yearbook) by company, locality, commodity or facility ID. [7,964 commodity entries](Vugg-Yearbook.csv) cover 6,380 IDs. Two have reviewed positions in [Greenland](Vugg-Greenland.csv) and 14 in [Latvia](Vugg-Latvia.csv). The other 6,364 remain unplaced in this inventory. Compare [2,002 map exceptions](Vugg-point-review.csv) with the [selection and location rules](Vugg-methods.md#world-coverage-by-source-label).
+[Search the 2024 USGS yearbook](https://syntaxswine.github.io/mineral-globe/#yearbook) by company, locality, commodity or facility ID. [7,964 commodity entries](Vugg-Yearbook.csv) cover 6,380 IDs. Two have reviewed positions in [Greenland](Vugg-Greenland.csv) and 14 in [Latvia](Vugg-Latvia.csv). The other 6,364 remain unplaced in this inventory. Compare [2,042 map exceptions](Vugg-point-review.csv) with the [selection and location rules](Vugg-methods.md#world-coverage-by-source-label).
 
 [Inspect Ivigtut’s 17 fluid groups](https://syntaxswine.github.io/mineral-globe/#ivigtut). Quartz overgrew siderite fragments, but we cannot link that event to a specific leachate. The [reported concentrations](Vugg-Ivigtut.csv) depend on average salinity. The indexed table is preserved for checking against the original PDF, which remains unavailable locally.
 
@@ -133,7 +141,7 @@ Open **Check precursor broths** and pick a scenario. Every initial field has a f
 
 ## Coverage
 
-The public snapshot includes **270,029 mine and quarry records**, of which **121,166** carry an identified geographic label other than United States, including separately listed territories. One has no country. Survey coverage is uneven. Records can overlap across inventories. An abandoned or historic working may lack evidence of production. Blank commodities and dates remain unknown.
+The public snapshot includes **275,536 mine and quarry records**, of which **126,673** carry an identified geographic label other than United States, including separately listed territories. One has no country. Survey coverage is uneven. Records can overlap across inventories. An abandoned or historic working may lack evidence of production. Blank commodities and dates remain unknown.
 
 There are **280 reviewed growth observations across 134 mineral pairs and 52 records**. Each arrow has a local scope. A plus sign leaves the order unresolved. Some claims share a source passage. The 529 growth links include 245 rows with an identifiable host stage. Trapping can occur after host growth. No simulator recipes were changed.
 

@@ -164,6 +164,17 @@
 !/Vugg-gazetteer-coverage.csv
 !/Vugg-Wunugetushan.csv
 !/Vugg-NE-Asia-studies.csv
+!/Vugg-IGN.csv
+!/Vugg-IGN-boundaries.csv
+!/Vugg-IGN-Turbie.csv
+!/Vugg-IGN-links.csv
+!/Vugg-IGN-studies.csv
+!/Vugg-IGN-Raman.csv
+!/Vugg-IGN-thermal.csv
+!/Vugg-IGN-bulk.csv
+!/source/occurrences/ign.py
+!/source/occurrences/lucette.py
+!/source/occurrences/check_ign.py
 !/source/occurrences/nea.py
 !/source/occurrences/check_nea.py
 !/Vugg-Manx-fluids.csv

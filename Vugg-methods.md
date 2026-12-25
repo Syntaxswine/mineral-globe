@@ -265,6 +265,53 @@ The following leads combine similar names with tungsten records in the public gl
 | KUK-3 | [MRDS 10304442, Antonovogorsk Mine](https://mrdata.usgs.gov/mrds/show-mrds.php?dep_id=10304442) | 116.2491, 50.53118 | 62 | Follow the MRDS citation to Smirnov, *Ore Deposits of the U.S.S.R.*, vol. 3 (1977), pp. 205–207. |
 | KUK-3 | NEU-611, Antonovogorsk | 116.33, 50.55 | 57 | Compare underground workings and mill locations with the deposit area. |
 
+### French mapping and mineral evidence
+
+[IGN decisions](Vugg-IGN.csv) · [Inventory comparisons](Vugg-IGN-links.csv) · [Commune checks](Vugg-IGN-boundaries.csv) · [La Turbie parcels](Vugg-IGN-Turbie.csv) · [Studies and locators](Vugg-IGN-studies.csv) · [Rebuild](source/occurrences/ign.py) · [Fluid tables](source/occurrences/lucette.py) · [Checks](source/occurrences/check_ign.py)
+
+#### Map coverage and overlaps
+
+[IGN BD TOPO®](https://www.data.gouv.fr/datasets/bd-topo-r), 25 December 2026 WFS snapshot, Licence Ouverte 2.0. The [source register](Vugg-regional-sources.csv) records the URLs, byte counts and SHA-256 digests. Select *Zone d’activité ou d’intérêt* by nature Carrière or Mine, request longitude first and sort on CLEABS. The server caps the response at 5,000. The second page supplies 538 more rows. Feature numbers in each file start at 1. Hash the complete feature as unescaped UTF-8 JSON, sorted keys and compact separators. Strip SURFACTI and leading zeros for the public key. The full key and a live WFS query remain on each card. The live edition can change.
+
+The [July 2026 contents guide](https://data.geopf.fr/annexes/ressources/documentation/DC_BDTOPO_3-5.pdf#page=208) specifies selection rules including active quarries over 3 ha. [Mine selection](https://data.geopf.fr/annexes/ressources/documentation/DC_BDTOPO_3-5.pdf#page=220) includes open workings over 10 ha and former mines on older maps. The guide excludes underground mines yet lists an underground subtype. Retain the actual subtype. Shafts, workings and entire districts can overlap or be separate features of the same operation.
+
+Exclude five records with no INSEE commune code, one projected quarry and 25 possible ancillary sites, spoil tips and other ambiguous names listed in the importer. Map **4,429 quarry and 1,078 mine references**. Of these, 1,629 have both an explicit former subtype and the service flag *En service*. Neither field establishes current production. Generic mine or quarry tags supply no commodity. Only explicit sand, gravel and slate subtypes or the five documented case studies supply a material.
+
+| Reference area from the commune code | Added |
+|---|---:|
+| France, including Corsica | 5,334 |
+| French Guiana | 91 |
+| Guadeloupe | 25 |
+| Réunion | 24 |
+| Martinique | 16 |
+| Mayotte | 13 |
+| Saint Pierre and Miquelon | 3 |
+| Saint Martin (French part) | 1 |
+
+[IGN pp. 23–24](https://data.geopf.fr/annexes/ressources/documentation/DC_BDTOPO_3-5.pdf#page=24) defines *fictif* for polygons. Withhold area and outline when it is true. This covers 1,962 mapped references, including [Gros Chêne](https://syntaxswine.github.io/mineral-globe/#mine/IGN-357616667), where the polygon is much larger than the usual 25 m² square. Use the centre for placeholders if internal, otherwise a point on the surface. For 3,545 mapped extents choose an interior point and recheck containment after rounding to seven decimal places. Areas and simplified diagrams use Lambert-93 in mainland France and Corsica, and the corresponding UTM zones listed in the importer elsewhere. The surface represents a mapped zone. It need not coincide with the face, entrance or permit.
+
+Compare ICPE, Grand Est, Bourgogne-Franche-Comté and Brittany points to zones in Lambert-93 within 100 m. For placeholders measure to the centre. Prioritize an explicit ICPE number, including leading zeros, over spatial tests. This yields ten shared identifiers, 1,367 other point-in-zone matches and 378 other proximity leads. Three of the ten shared identifiers lie outside their mapped zone. [One is 4.29 m away](https://syntaxswine.github.io/mineral-globe/#mine/IGN-13174139). All 1,755 comparisons are navigable in both directions. IDs are administrative evidence. No pair is merged or counted as proof of a shared production history.
+
+#### Monaco and La Turbie
+
+All 40 new positions flagged by the world screen lie inside their listed IGN communes on the more detailed layer, including 19 with no simplified interior and 21 with different labels. This is a within-provider check. Preserve the original point, both tests and distance to the commune boundary. Monaco’s only simplified hit is [La Cruelle](https://syntaxswine.github.io/mineral-globe/#mine/IGN-73939889), 339.9 m inside La Turbie. The world filter **Gaps after boundary review** includes Monaco alongside 45 labels with three empty views. Other apparent hits still need review.
+
+The [2023 SOMAT authorization, PDF 11](https://www.alpes-maritimes.gouv.fr/contenu/telechargement/47438/372188/file/APA_17192%2026052023_SOMAT%20.pdf#page=11) separates the Monaco head office from the French quarry. [PDF 13](https://www.alpes-maritimes.gouv.fr/contenu/telechargement/47438/372188/file/APA_17192%2026052023_SOMAT%20.pdf#page=13) identifies limestone and 31 parcels in section A. All 31 resolve in [Etalab’s July 2023 cadastre](https://cadastre.data.gouv.fr/data/etalab-cadastre/2023-07-01/geojson/communes/06/06150/cadastre-06150-parcelles.json.gz). Compare the [cadastral plan on PDF 72](https://www.alpes-maritimes.gouv.fr/contenu/telechargement/47438/372188/file/APA_17192%2026052023_SOMAT%20.pdf#page=72). The whole parcels cover 76.6% of the mapped IGN zone. The 25.4823 ha permission includes parts of lots and unnumbered ground. The diagram shows full cadastral lots for comparison only.
+
+The 2019 ICPE rows for S3IC 0064.01566, items 4 and 5, share one low-precision point at 1053500 E, 6304745 N. It lies 53.86 m from the new marker. Both are inside the mapped zone and parcel 061500000A0347. This supports the site identification. The original ICPE rows stay off the map. No capacity enters production totals.
+
+#### La Lucette and Salsigne
+
+[La Lucette](https://syntaxswine.github.io/mineral-globe/#mine/IGN-97822497) links two collections at deposit scale. [Pochon 2017, PDF 165–176](https://theses.hal.science/tel-01755499/file/POCHON_Anthony.pdf#page=165) credits Fanny Gouazou for the inclusion work and reports ten BRGM samples from the Georges vein. Two sections were selected. Keep Q1, Q3 and Q3b assignments at the described group level. Do not assume a sample crosswalk to the Paris collections in [Cheval-Garabédian et al. 2023](https://doi.org/10.1016/j.oregeorev.2023.105728).
+
+* [17 representative rows](Vugg-IGN-Raman.csv) from [Table 4.2](https://theses.hal.science/tel-01755499/file/POCHON_Anthony.pdf#page=176) preserve 15 columns, including three Raman gas species, five bulk values, density and thermal events. Position words by column on the rendered PDF page and compare nonempty values independently with Poppler. An asterisk means decrepitation. Preserve blanks, dashes, n.o., n.d., bounds and approximate quantities. Never normalize missing components. L1-2.2.7 sums to 97.0 mol% in the gas columns. L8-3.7 gives 79.5 mol% CO₂ although Table 4.1 starts the group at 79.9. L8-1.2 gives 99.7 mol% CO₂ in gas and 4.1 in bulk.
+* [Ten thermal summaries](Vugg-IGN-thermal.csv) reproduce Table 1 on PDF 68 of the [2023 pre-proof](https://insu.hal.science/insu-04267666/file/1-s2.0-S0169136823004444-main.pdf#page=68). Counts are per column. Section 6.1 reverses the table’s 305 and 312 °C host assignments. Primary stibnite contains aqueous inclusions with 11 ice-melting measurements but only two final homogenizations. Leave the late secondary scheelite rows separate.
+* [Five calculated bulk compositions](Vugg-IGN-bulk.csv) reproduce [Table 2](https://insu.hal.science/insu-04267666/file/1-s2.0-S0169136823004444-main.pdf#page=70). All five H₂O and CO₂ pairs sum to 1.00 under a mol% heading. Keep the printed values. The two blue 300 °C entries borrow a value from the two-phase family. The 2023 authors used ice melting and warn of high bias in carbonic fluids. With x the positive depression in °C, replay [Bodnar’s equation in BGS CR/06/129, PDF 97](https://nora.nerc.ac.uk/id/eprint/510717/1/CR06129N.pdf#page=97) as 1.78x − 0.0442x² + 0.000557x³. Four agree to one decimal. For L8C-3 the displayed −4 °C gives 6.448448 wt% NaCl equivalent versus 6.5 printed, above the stated limit of 5. Input rounding may affect the last digit.
+
+The [2024 comment](https://doi.org/10.1016/j.oregeorev.2024.106185) challenges the pressure history and extrapolation from collection specimens. Growth notes remain scoped to their own figures and stage systems. At [Salsigne](https://syntaxswine.github.io/mineral-globe/#mine/IGN-2002871550), [Benchekroun and Moine, pp. 24–25](https://www.semineral.es/websem/PdfServlet?archivo=Bol_Soc_Esp_Min_18_1.pdf&mod=archivos&subMod=publicaciones#page=35) distinguish early carbonic fluids, a late Bi–Au fracture association with 5 wt% NaCl and later calcium-bearing fluids. These are study summaries. No evidence assigns them to a specific marker or verifies a starting fluid.
+
+The separate French study tables do not enter the simulator-wide host or association counts. File digests cover the original bytes. Page digests hash whitespace-collapsed UTF-8 Poppler layout text, or the HTML for Fournel. Cell digests preserve tab-separated values in source order. For Table 1 include the n row. The SOMAT scan was read visually and uses the whole file fingerprint. No Vugg files changed.
+
 ### Northeast Asia and named mine features
 
 [Decisions for 1,765 entries](Vugg-NE-Asia.csv) · [Field and archival notes](Vugg-NE-Asia-studies.csv) · [Wunugetushan measurements](Vugg-Wunugetushan.csv) · [GeoNames review](Vugg-gazetteer.csv) · [Country screen](Vugg-gazetteer-coverage.csv) · [Importer](source/occurrences/nea.py) · [Release checks](source/occurrences/check_nea.py)
@@ -345,13 +392,13 @@ Compare MFI-09/10 with MFI-24/25 on [p. 734](https://www.iapetusgeo.com/_files/u
 
 | Evidence view | Of 249 | Rule |
 |---|---:|---|
-| Inventory country label | 184 | One row per public inventory ID. Preserve the source geography, including parent-country labels. |
-| Map interior | 188 | Test only the first position of each ID for strict interior containment. |
+| Inventory country label | 189 | One row per public inventory ID. Preserve the source geography, including parent-country labels. |
+| Map interior | 193 | Test only the first position of each ID for strict interior containment. |
 | USGS 2024 yearbook | 162 | Count distinct provider IDs. Descriptions can cover entire districts. |
 
-The 270,027 assigned public records include 3,021 without any of the three commodity fields. One blank label (MRDS 10206596, Pard) and one joint Russia–Kazakhstan record (MRDS 60000607, Orsk Combine) remain outside individual source-label totals. Under the 249 original labels, 65 have no rows, 53 have a single inventory and 131 have several. BC, Ontario and Nordic bulk layers and Nova Scotia’s separate openings are excluded. MRDS denotes historical production records and WU the annual production compilation.
+The 275,534 assigned public records include 7,824 without any of the three commodity fields. One blank label (MRDS 10206596, Pard) and one joint Russia–Kazakhstan record (MRDS 60000607, Orsk Combine) remain outside individual source-label totals. Under the 249 original labels, 60 have no rows, 56 have a single inventory and 133 have several. BC, Ontario and Nordic bulk layers and Nova Scotia’s separate openings are excluded. MRDS denotes historical production records and WU the annual production compilation.
 
-**What the map adds.** [Natural Earth 1:10m map units](https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-admin-0-details/) supply 298 WGS84 geometries. The importer reads ISO_A2_EH, repairs invalid geometry before testing and accepts exactly one interior hit with a listed code. There is no buffer, coastal snapping or point correction. Across the 249 labels and XK, 268,822 public records have a usable map code. [The 2,002-row review](Vugg-point-review.csv) lists every exception, including 793 different labels, two records lacking a single source label, 1,201 points without an interior match and six in unlisted units. It preserves the unit name, code, GU_A3, source label and position. Border disagreement and generalized coastlines are review leads. No political or identity ruling is implied.
+**What the map adds.** [Natural Earth 1:10m map units](https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-admin-0-details/) supply 298 WGS84 geometries. The importer reads ISO_A2_EH, repairs invalid geometry before testing and accepts exactly one interior hit with a listed code. There is no buffer, coastal snapping or point correction. Across the 249 labels and XK, 274,310 public records have a usable map code. [The 2,042-row review](Vugg-point-review.csv) lists every exception, including 814 different labels, two records lacking a single source label, 1,220 points without an interior match and six in unlisted units. It preserves the unit name, code, GU_A3, source label and position. Border disagreement and generalized coastlines are review leads. No political or identity ruling is implied.
 
 For example, 511 Puerto Rico interiors have United States labels and six have explicit Puerto Rico labels, and three Greenland interiors have Denmark labels. Filter **Map · Greenland** to compare them with the three new study references. The two historical Black Angel records, 10073071 and 10133053, disagree spatially. Keep them separate pending original working-level evidence.
 
@@ -467,12 +514,13 @@ Project to LKS-92 / Latvia TM (EPSG:3059), intersect the reviewed pair and take 
 
 Choose **Mines & quarries → Explore**. Search by site name or source ID, or filter by listed commodity, region and evidence. For a worked example, choose **Jasansky et al.**, search **Antamina** in Peru and open **Annual data**. Compare the mass of the ore with the individual commodity series. Annual values can have different reporting periods and sources even within a single year. The filter for ore or coal tonnage tests the facility as a whole. Selecting copper alongside that filter does not establish the mass of copper extracted.
 
-The public edition includes 270,029 records and 270,560 plotted positions. The larger local edition includes 274,501 source records and 275,032 plotted positions. The United States label accounts for 148,862 records, other identified regions for 125,638, and one record lacks a country. There are 2,574 records with annual data. There is no global completeness estimate. Sources can duplicate a mine, group several pits together, or disagree on products and status. Multiple positions from a facility share one history. The offline browser lists that facility once, centers its first point when opened from search and plots every supplied position. Display thinning at small scales leaves overlapping records selectable.
+The public edition includes 275,536 records and 276,067 plotted positions. The larger local edition includes 280,008 source records and 280,539 plotted positions. The United States label accounts for 148,862 records, other identified regions for 131,145, and one record lacks a country. There are 2,574 records with annual data. There is no global completeness estimate. Sources can duplicate a mine, group several pits together, or disagree on products and status. Multiple positions from a facility share one history. The offline browser lists that facility once, centers its first point when opened from search and plots every supplied position. Display thinning at small scales leaves overlapping records selectable.
 
 | Layer | Included records | How to verify |
 | --- | --- | --- |
 | South Australia | 5,411 records | [SARIG deposit numbers, geology and exclusions](#south-australia) |
 | Central African Republic and DR Congo | 3,828 sites | [IPIS observation histories](#field-histories-in-central-africa) · one further site held. |
+| IGN France and overseas | 5,507 map features | [Boundary checks and links](#french-mapping-and-mineral-evidence) · includes approximate references. |
 | France and Mayotte | 2,081 records | [ICPE 2019 and Mayotte map](#france-and-mayotte) · distinct administrative and mapped sources. |
 | Latvia | 14 facility areas | [Licences and extraction limits](#latvian-working-areas) · 19 unresolved listings. |
 | Greenland | 3 study references | [Greenland mines](#greenland-mines-and-ivigtut-fluids) · two yearbook IDs and one historical deposit. |

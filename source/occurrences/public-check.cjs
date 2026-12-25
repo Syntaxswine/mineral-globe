@@ -259,17 +259,20 @@ const manifest=JSON.parse(fs.readFileSync(path.resolve(__dirname,'../../provenan
   assert.equal(await page.locator('#record [data-net-jump]').count(),0)
   await click('removeNet')
   await click('mineBrowse');await click('mineReset')
-  assert.match(await id('mineTotal').innerText(),/270,029 records · 1,014 with annual data/)
+  assert.match(await id('mineTotal').innerText(),/275,536 records · 1,014 with annual data/)
   await click('worldReview')
   await pick('gapFilter','No rows')
-  assert.match(await id('gapCount').innerText(),/66 areas · 0 records/)
+  assert.match(await id('gapCount').innerText(),/61 areas · 0 records/)
   await pick('gapFilter','gazOnly')
   assert.match(await id('gapCount').innerText(),/10 areas · 34 records/)
   assert.match(await id('gapRows').innerText(),/Palau[\s\S]+GeoNames only/)
   await pick('gapFilter','none')
-  assert.match(await id('gapCount').innerText(),/49 areas/)
+  assert.match(await id('gapCount').innerText(),/45 areas/)
+  await pick('gapFilter','unresolved')
+  assert.match(await id('gapRows').innerText(),/Monaco still needs a source/)
+  assert.match(await id('gapCount').innerText(),/46 areas/)
   await pick('gapFilter','new')
-  assert.match(await id('gapCount').innerText(),/8 areas/)
+  assert.match(await id('gapCount').innerText(),/7 areas/)
   await pick('gapFilter','')
   await id('gapFind').fill('Latvia')
   assert.match(await id('gapRows').innerText(),/19 yearbook IDs without positions/)
@@ -338,7 +341,7 @@ const manifest=JSON.parse(fs.readFileSync(path.resolve(__dirname,'../../provenan
   assert.match(await id('growthDetail').innerText(),/Buk-4/)
   await click('closeScope')
   await click('mineBrowse');await click('mineReset')
-  await pick('mineRegion','outside');assert.match(await id('mineTotal').innerText(),/121,166 records/)
+  await pick('mineRegion','outside');assert.match(await id('mineTotal').innerText(),/126,673 records/)
   for(const feed of ['ON','BC','NODD'])assert.equal(await page.locator('#mineFeed option[value='+feed+']').count(),0)
   for(const [source,n] of [['MEA',190],['EUR',616],['LAC',382],['NEU',464],['ASI',691],['AFR',878]]){
    await pick('mineFeed',source);assert.ok((await id('mineTotal').innerText()).startsWith(n+' records'))
@@ -403,6 +406,10 @@ const manifest=JSON.parse(fs.readFileSync(path.resolve(__dirname,'../../provenan
    ['CAF',360,'CAF-00051',/cafmine00051[\s\S]+2020-08-16 · gold · remote[\s\S]+2019-04-23 · diamond · on-site/],
    ['COD','3,468','COD-00307',/codmine00307[\s\S]+2014-02-11 · gold[\s\S]+2009-01-01 · cassiterite/],
    ['ICPE','2,078','ICPE-0003201199',/No listed commodity[\s\S]+48205[\s\S]+33530[\s\S]+800000 unit unlisted/],
+   ['IGN','5,507','IGN-97822497',/Lucette[\s\S]+Georges vein[\s\S]+99.7 mol%[\s\S]+305 and 312/],
+   ['IGN','5,507','IGN-73939889',/La Cruelle[\s\S]+Limestone[\s\S]+339.9 m inside[\s\S]+A347/],
+   ['IGN','5,507','IGN-13174139',/Source ID/],
+   ['IGN','5,507','IGN-356894803',/Approximate reference only[\s\S]+Galena/],
    ['NEA',326,'NEA-979',/Wunugetushan[\s\S]+Raman[\s\S]+220 table rows[\s\S]+43 sample labels/],
    ['NEA',326,'NEA-150',/Kumsan[\s\S]+1950–52[\s\S]+unconfirmed/],
    ['NEA',326,'NEA-470',/Khargait 1[\s\S]+Beryl[\s\S]+240–308/],
@@ -420,6 +427,13 @@ const manifest=JSON.parse(fs.readFileSync(path.resolve(__dirname,'../../provenan
   ]){
    await pick('mineFeed',feed)
    assert.match(await id('mineTotal').innerText(),new RegExp('^'+total+' records · 0 with annual data'))
+   if(idCode==='IGN-97822497'){
+    for(const [k,v] of [['ignArea','3,545'],['ignCentre','1,962'],['ignID','10']]){
+     await pick('mineKind',k)
+     assert.ok((await id('mineTotal').innerText()).startsWith(v+' records'),k)
+    }
+    await pick('mineKind','')
+   }
    if(feed==='SGU'){
     for(const [k,v] of [['oreRecord',697],['producer',14],['closed',273],['historic',420]]){
      await pick('mineKind',k)
@@ -437,6 +451,22 @@ const manifest=JSON.parse(fs.readFileSync(path.resolve(__dirname,'../../provenan
    await id('mineQuery').fill(idCode)
    await page.locator('.mineItem').click()
    assert.match(await id('record').innerText(),rx)
+   if(idCode==='IGN-97822497'){
+    await id('ignMap').waitFor()
+    await page.locator('.ignGas summary').first().click()
+    assert.match(await id('record').innerText(),/L1-2.2.7[\s\S]+decrepitation[\s\S]+L8-3.7/)
+    await page.locator('#ignTemps summary').click()
+    assert.match(await id('ignTemps').innerText(),/Stibnite[\s\S]+195 °C · n=2/)
+    await page.locator('#ignBulk summary').click()
+    assert.match(await id('ignBulk').innerText(),/L8C-3[\s\S]+6.4484/)
+   }
+   if(idCode==='IGN-73939889')assert.equal(await page.locator('#turbieMap path').count(),32)
+   if(idCode==='IGN-356894803')assert.equal(await page.locator('#ignMap').count(),0)
+   if(idCode==='IGN-13174139'){
+    await page.locator('[data-ph-peer="ICPE-0006101410"]').click()
+    await page.locator('[data-ph-peer="IGN-13174139"]').click()
+    assert.match(await id('record').innerText(),/Source ID/)
+   }
    if(idCode==='NEA-979'){
     assert.equal(await page.locator('.wuGroup').count(),8)
     await page.locator('.wuGroup summary').first().click()

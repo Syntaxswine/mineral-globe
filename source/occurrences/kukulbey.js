@@ -9,14 +9,14 @@ const mineResearch=(()=>{
    button('findReports','Search 2024 yearbook ↗')+button('ivGo','Ivigtut fluids ↗')+'</div>'+
    '<h3>Three views of public coverage</h3><div class="worldTotals">'+
    [['public_records','Source labels'],['point_records','Map interiors'],['yearbook_ids','Yearbook IDs']].map(([key,t])=>'<div><strong>'+count(key)+' / 249</strong><small>'+t+'</small></div>').join('')+'</div>'+
-   '<p>Counts overlap. A blank means no evidence in that view. Kosovo (XK) appears separately from the 249 reference labels. No country is certified complete.</p>'+
+   '<p>Counts overlap. A blank means no evidence in that view. Kosovo (XK) appears separately from the 249 reference labels. No country is certified complete. The only map hit in Monaco belongs to La Turbie, France. The boundary review keeps Monaco on the research list.</p>'+
    '<details><summary>How to read the three counts</summary><p>Labels follow the inventory, sometimes a parent country. One blank label and one joint Russia–Kazakhstan entry have no single country. MRDS is historical, WU is annual production. GeoNames (GAZ) points identify named features. They still need independent review.</p>'+
    '<p>Map counts test only the first coordinate against Natural Earth 1:10m map units. '+num(data.pointUnassigned)+' records have no single listed interior. Coastlines, borders and coordinates can differ. This check leaves all original names and points intact.</p>'+
    '<p>The USGS 2024 yearbook lists facilities and groups of workings, often without a precise locality. Only reviewed positions enter the globe. The source-label button searches the current edition. Map counts always use public data. Separate openings are excluded.</p>'+
    link(docs+'Vugg-country-coverage.csv','Country register')+' · '+link(docs+'Vugg-point-review.csv','Position differences')+'</details>'+
    '<div class="mineSelectors"><input id="gapFind" aria-label="Find country or territory" placeholder="Country, territory or code"><select aria-label="Coverage" id="gapFilter"><option value="">All areas</option>'+
    ['No rows','Single inventory','Multiple inventories'].map(t=>'<option value="'+t+'">'+(t==='No rows'?'No source label':t)+' · '+all.filter(r=>r.gap===t).length+'</option>').join('')+
-   '<option value="gazOnly">Gazetteer labels only</option><option value="inside">Points without a source label</option><option value="new">Yearbook only</option><option value="none">No evidence in any view</option><option value="missing">Missing commodities</option></select></div><small id="gapCount"></small><div id="gapRows"></div></div>')
+   '<option value="gazOnly">Gazetteer labels only</option><option value="inside">Points without a source label</option><option value="new">Yearbook only</option><option value="none">Empty in all three views</option><option value="unresolved">Gaps after boundary review</option><option value="missing">Missing commodities</option></select></div><small id="gapCount"></small><div id="gapRows"></div></div>')
   $('gapBack').onclick=()=>back()
   $('findReports').onclick=()=>yearbookView.open(data,back)
   $('ivGo').onclick=()=>yearbookView.fluids(data,back)
@@ -25,6 +25,7 @@ const mineResearch=(()=>{
    const q=norm($('gapFind').value.trim()),f=$('gapFilter').value
    const rows=all.filter(r=>{
     if(!norm([r.name,r.source_label,r.code].join(' ')).includes(q))return false
+    if(f==='unresolved')return !r.public_records&&!r.yearbook_ids&&(!r.point_records||r.code==='MC')
     if(f==='gazOnly')return /^GAZ [0-9]+$/.test(r.by_inventory)
     if(f==='missing')return r.no_commodity
     if(f==='inside')return !r.public_records&&r.point_records
@@ -36,6 +37,7 @@ const mineResearch=(()=>{
    $('gapRows').innerHTML=rows.map(r=>'<article><strong>'+esc(r.name)+' · '+r.code+'</strong>'+
      '<div class="worldTotals">'+[['iso','public_records','by label'],['land','point_records','by map'],['yb','yearbook_ids','yearbook IDs']].map(([k,n,t])=>
       r[n]?'<button class="inlineButton" data-'+k+'="'+r.code+'">'+num(r[n])+' '+t+' ↗</button>':'<small>0 '+t+'</small>').join('')+'</div>'+
+     (r.code==='MC'?'<small class="gold">Only map hit · La Turbie, France. Monaco still needs a source.</small>'+link(docs+'Vugg-IGN-boundaries.csv','Check the commune'):'')+
      (/^GAZ [0-9]+$/.test(r.by_inventory)?'<small class="gold">GeoNames only · verify extraction and identity</small>':'')+
      '<small>'+esc(r.by_inventory)+(r.no_commodity?' · '+num(r.no_commodity)+' without commodity labels':'')+
      (r.unplaced_ids?' · '+num(r.unplaced_ids)+' yearbook IDs without positions':'')+'</small></article>').join('')

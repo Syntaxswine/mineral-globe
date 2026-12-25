@@ -145,5 +145,5 @@ def build(rows,table):
     table('Vugg-point-review.csv',review)
     table('Vugg-Yearbook.csv',yb)
     keys=[*fields,'code','record','site']
-    return dict(latvia=latvia.notes(),ivigtut=ivigtut.groups(),world=world,pointChanges=changes,pointUnassigned=count[''],
+    return dict(ignExceptions=[t for t in review if t["id"].startswith("IGN-")],latvia=latvia.notes(),ivigtut=ivigtut.groups(),world=world,pointChanges=changes,pointUnassigned=count[''],
                 yearbook=dict(keys=keys,rows=[[r[k] for k in keys] for r in yb],source=doi))

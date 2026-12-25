@@ -5,10 +5,10 @@ const mineLayer=(()=>{
  const DOI='https://doi.org/10.5281/zenodo.7369478'
  const norm=t=>String(t).normalize('NFD').replace(/\p{M}/gu,'').toLowerCase()
  const empty=()=>({query:'',commodity:'',region:'',kind:'',same:'',source:''})
- const inventories={'':'All mine sources',NEA:'Northeast Asia · USGS & partner surveys',GAZ:'GeoNames · named features only',ISL:'Islands · Man, Channel Islands & Guadeloupe',PH:'World · USGS phosphate review',CAF:'Central African Republic · IPIS',COD:'DR Congo · IPIS',ICPE:'France · 2019 quarry register',YTQ:'Mayotte · 2024 quarry map',LV:'Latvia · yearbook areas',GL:'Greenland · survey references',KUK:'Russia · Kukulbey tungsten mines',PTQ:'Portugal · DGEG quarry licences',CVC:'Spain · Basque-Cantabrian survey',CAN:'Canada · NRCan 900A',NSM:'Nova Scotia · producers',NSO:'Nova Scotia · abandoned openings',SA:'South Australia · SARIG',SGU:'Sweden · SGU ore history',BFC:'France · Bourgogne-Franche-Comté',BRE:'France · Brittany',ES:'Spain · IGME BDMIN',QCQ:'Québec · SIGÉOM quarries',QCN:'Québec · SIGÉOM nonmetal mines',QCM:'Québec · SIGÉOM metallic ore bodies',FGE:'France · Grand Est quarries',PL:'Poland · Machów study',GA:'Australia · Geoscience Australia',AFR:'Africa · USGS',ASI:'Asia & Pacific · USGS',EUR:'Europe · USGS',NEU:'Northern & Central Eurasia · USGS',LAC:'Latin America & Canada · USGS',MEA:'Middle East · USGS',BC:'BC MINFILE',IEQ:'Ireland · GSI quarries',VIC:'Victoria · MINSITE',TAS:'Tasmania MRT',WLS:'Wales · NRW',ON:'Ontario OMI',PE:'Peru INGEMMET',QLD:'Queensland MINOCC',WA:'WA MINEDEX',NODD:'Nordic surveys',MRDS:'USGS MRDS',WU:'Jasansky et al.'}
+ const inventories={'':'All mine sources',IGN:'France and overseas · IGN BD TOPO®',NEA:'Northeast Asia · USGS & partner surveys',GAZ:'GeoNames · named features only',ISL:'Islands · Man, Channel Islands & Guadeloupe',PH:'World · USGS phosphate review',CAF:'Central African Republic · IPIS',COD:'DR Congo · IPIS',ICPE:'France · 2019 quarry register',YTQ:'Mayotte · 2024 quarry map',LV:'Latvia · yearbook areas',GL:'Greenland · survey references',KUK:'Russia · Kukulbey tungsten mines',PTQ:'Portugal · DGEG quarry licences',CVC:'Spain · Basque-Cantabrian survey',CAN:'Canada · NRCan 900A',NSM:'Nova Scotia · producers',NSO:'Nova Scotia · abandoned openings',SA:'South Australia · SARIG',SGU:'Sweden · SGU ore history',BFC:'France · Bourgogne-Franche-Comté',BRE:'France · Brittany',ES:'Spain · IGME BDMIN',QCQ:'Québec · SIGÉOM quarries',QCN:'Québec · SIGÉOM nonmetal mines',QCM:'Québec · SIGÉOM metallic ore bodies',FGE:'France · Grand Est quarries',PL:'Poland · Machów study',GA:'Australia · Geoscience Australia',AFR:'Africa · USGS',ASI:'Asia & Pacific · USGS',EUR:'Europe · USGS',NEU:'Northern & Central Eurasia · USGS',LAC:'Latin America & Canada · USGS',MEA:'Middle East · USGS',BC:'BC MINFILE',IEQ:'Ireland · GSI quarries',VIC:'Victoria · MINSITE',TAS:'Tasmania MRT',WLS:'Wales · NRW',ON:'Ontario OMI',PE:'Peru INGEMMET',QLD:'Queensland MINOCC',WA:'WA MINEDEX',NODD:'Nordic surveys',MRDS:'USGS MRDS',WU:'Jasansky et al.'}
  const source=r=>data.regional[r[7]]?.source||(data.details[r[7]]?'WU':'MRDS')
  if(publicAtlas)for(const k of ['BC','ON','NODD'])delete inventories[k]
- const evidence={'':'Any evidence',surveyOn:'IPIS · includes on-site',surveyOff:'IPIS · remote only',surveyChange:'IPIS · different primary minerals',annual:'Annual data',mined:'Ore or coal tonnes mined',other:'Other annual streams',reported:'Peru production entries',producer:'Producer / operating at entry',past:'Past producer at entry',closed:'Closed at entry',historic:'Historical · SGU',oreRecord:'Positive ore tonnage · SGU',abandoned:'Abandoned at entry',care:'Care and maintenance',disused:'Disused (Wales)'}
+ const evidence={'':'Any evidence',ignArea:'IGN · mapped zones',ignCentre:'IGN · reference points only',ignID:'IGN · shared administrative IDs',surveyOn:'IPIS · includes on-site',surveyOff:'IPIS · remote only',surveyChange:'IPIS · different primary minerals',annual:'Annual data',mined:'Ore or coal tonnes mined',other:'Other annual streams',reported:'Peru production entries',producer:'Producer / operating at entry',past:'Past producer at entry',closed:'Closed at entry',historic:'Historical · SGU',oreRecord:'Positive ore tonnage · SGU',abandoned:'Abandoned at entry',care:'Care and maintenance',disused:'Disused (Wales)'}
  const states={historic:['Historic'],closed:['Closed mine','CF Fermée','MF Mine fermée','Mine fermée'],disused:['Disused'],producer:['Activa continua','Activa intermitente','CA Carrière activ','Active quarry','MA Mine active','Mine active','Active','Producer','Producing Mine','Operating Mine','Operating mine','Operating','Active mine','Active Mine','Produccion','Activa','Fully Operating','Occasionally Operating'],past:['Past Producer','Past Producing Mine','Past Producing Mine (Low Tonnage)'],abandoned:['Abandoned Mine','Abandonada','Abandoned'],care:['Care/ Maintenance','C&M','Care And Maintenance','Care and maintenance','Care and Maintenance']}
  const sourceStates={'Activa continua':'Continuously active','Activa intermitente':'Intermittently active','Abandonada':'Abandoned','CA Carrière activ':'Active quarry','CF Fermée':'Closed quarry','MA Mine active':'Active mine','MF Mine fermée':'Closed mine','Mine active':'Active mine','Mine fermée':'Closed mine'}
  const stateLabel=(v,kind)=>(v?.sourceRow||v?.cvcPoint)&&sourceStates[kind]?sourceStates[kind]+' · '+kind:kind
@@ -54,7 +54,7 @@ const mineLayer=(()=>{
   commodityNames=Array.from(goods.entries()).sort((a,b)=>a[1].localeCompare(b[1]))
   words=rows.map(r=>{
    const v=data.regional[r[7]]
-   return norm([r[2],r[3],r[9],r[7],r[4],r[5],r[6],r[10],r[11],data.details[r[7]]?.aliases,v?.aliases,v?.nsMinerals,v?.nea?.map_key,v?.nea?.model,v?.gaz?.comparison_island,v?.island?.map(t=>t.grid_or_pixel),v?.phosphate?.minerals,v?.phosphate?.deposit_type,v?.phosphate?.mrds,v?.phosphate?.masmils,data.survey86[r[7]]?.note,v?.products,v?.bss,v?.saGrid&&[r[8],v.saOre,v.saHost,v.saDistrict,v.saMajor,v.locator].join(' '),v?.district,v?.oreForm,v?.hostAge,v?.mineralAge,v?.project,v?.target,v?.deposit,v?.raw,v?.locality,v?.sourceRow?[v.uses,v.geode,v.unit,v.ageLow,v.ageHigh,v.locator,v.body,v.references,v.material,v.position,r[8],stateLabel(v,r[6])].join(' '):'',v?.facility&&v.dated,v?.facility?.map(t=>t[3]).join(' '),v?.fields?.map(t=>t[1]).join(' ')].join(' '))
+   return norm([r[2],r[3],r[9],r[7],r[4],r[5],r[6],r[10],r[11],data.details[r[7]]?.aliases,v?.aliases,v?.nsMinerals,v?.ign?.cleabs,v?.ign?.insee,v?.ign?.nature,v?.ign?.detail,v?.ign?.source_ids,v?.nea?.map_key,v?.nea?.model,v?.gaz?.comparison_island,v?.island?.map(t=>t.grid_or_pixel),v?.phosphate?.minerals,v?.phosphate?.deposit_type,v?.phosphate?.mrds,v?.phosphate?.masmils,data.survey86[r[7]]?.note,v?.products,v?.bss,v?.saGrid&&[r[8],v.saOre,v.saHost,v.saDistrict,v.saMajor,v.locator].join(' '),v?.district,v?.oreForm,v?.hostAge,v?.mineralAge,v?.project,v?.target,v?.deposit,v?.raw,v?.locality,v?.sourceRow?[v.uses,v.geode,v.unit,v.ageLow,v.ageHigh,v.locator,v.body,v.references,v.material,v.position,r[8],stateLabel(v,r[6])].join(' '):'',v?.facility&&v.dated,v?.facility?.map(t=>t[3]).join(' '),v?.fields?.map(t=>t[1]).join(' ')].join(' '))
   })
   owner=new Int32Array(rows.length+extra.length)
   vectors=new Float32Array(owner.length*3)
@@ -86,7 +86,7 @@ const mineLayer=(()=>{
  function select(o){
   sameRecords()
   const exact=o.query.trim().toUpperCase()
-  const exactWorking=Object.hasOwn(data.regional,exact)&&(data.regional[exact].sourceRow||['SA','SGU','BFC','BRE','CVC'].includes(data.regional[exact].source))
+  const exactWorking=Object.hasOwn(data.regional,exact)&&(data.regional[exact].sourceRow||['SA','SGU','BFC','BRE','CVC','IGN'].includes(data.regional[exact].source))
   const q=norm(o.query.trim()).split(/\s+/).filter(Boolean)
   const list=[]
   for(let i=0;i<data.rows.length;i++){
@@ -96,6 +96,10 @@ const mineLayer=(()=>{
    if(o.region==='outside'&&(!r[3]||r[3]==='United States'))continue
    if(o.region&&o.region!=='outside'&&(o.region[0]==='@'?o.region.slice(1)!==data.pointCode(r):o.region!==(r[3]||'Unspecified')))continue
    if(o.source&&o.source!==source(r))continue
+   if(o.kind.startsWith('ign')){
+    const v=data.regional[r[7]]
+    if(!v?.ign||(o.kind==='ignID'?!v.ignNear.some(t=>t[1]==='Source ID'):v.ign.fictif!==(o.kind==='ignCentre')))continue
+   }
    if(o.kind.startsWith('survey')){
     const s=data.regional[r[7]]?.survey
     if(!s||(o.kind==='surveyOn'?!s.onsite:o.kind==='surveyOff'?s.onsite:!s.different_primary))continue
@@ -234,6 +238,94 @@ const mineLayer=(()=>{
    link('https://doi.org/'+raw[0].doi,'Article and figures')+' · '+
    link('https://github.com/Syntaxswine/mineral-globe/blob/main/Vugg-Wunugetushan.csv','Cell register')
  }
+ function frenchEvidence(v,id){
+  const a=v.ign, f=data.french, base='https://github.com/Syntaxswine/mineral-globe/blob/main/Vugg-IGN'
+  let h=''
+  if(a){
+   const map=v.ignMap
+   h+='<p class="mineRegional">'+esc(id+' · '+a.nature+' · '+a.insee)+'</p>'+
+    (map?'<svg id="ignMap" role="img" aria-label="North up map of the activity zone with the atlas position marked" viewBox="0 0 220 150" style="display:block;width:100%;max-width:300px;background:#09242d">'+
+        '<path d="'+esc(map.shape)+'" fill="#29736a" stroke="#84e1c9" fill-rule="evenodd"/>'+
+        '<circle cx="'+map.pin[0]+'" cy="'+map.pin[1]+'" r="3.8" fill="#ffdb83" stroke="#07151c"/></svg>'+
+        '<small>North up · map width '+esc(map.width)+' m · '+Number(a.extent_m2).toLocaleString('en-US')+' m² mapped. This boundary can include several workings.</small>':
+        '<small class="gold">Approximate reference only. IGN flags the shape as a placeholder. No footprint or area inferred.</small>')+
+    attr('IGN category',a.detail||a.nature)+attr('Commodity basis',a.basis)+attr('Object state',a.state)+
+    '<small class="gold">Object state does not establish production. '+(a.detail.startsWith('Ancienne')&&a.state==='En service'?'The historic subtype and service flag coexist.':'')+'</small>'+
+    attr('Acquisition',a.acquisition)+attr('Source ID',a.source_ids)+attr('Mapping source',a.sources)+
+    attr('Record updated',a.modified?.slice(0,10))+attr('Confirmation field',a.confirmed?.slice(0,10))
+   const checked=f.boundaries[id]
+   if(checked)h+='<p class="mineRegional">Municipal boundary check</p>'+
+     '<small>'+esc(checked.commune+' · '+checked.distance_to_edge_m+' m inside the commune. The simplified world map '+(checked.map_code?'assigns '+checked.map_code:'misses this point')+'.')+'</small>'+
+     link(base+'-boundaries.csv','Check the boundary tests')
+   if(id==='IGN-73939889'){
+    const t=f.turbie
+    h+='<p class="mineRegional">La Turbie, France · A347</p>'+
+     '<small class="gold">The permit places the quarry in France. The operator’s registered office is in Monaco.</small>'+
+     '<svg id="turbieMap" role="img" aria-label="La Turbie zone, cadastral parcels and the two references in A347" viewBox="0 0 220 150" style="display:block;width:100%;max-width:320px;background:#09242d">'+
+     '<path d="'+esc(t.foot.shape)+'" fill="#29736a" fill-rule="evenodd" stroke="#84e1c9"/>'+
+     t.lots.map(([n,d])=>'<path d="'+esc(d)+'" fill="'+(n==='347'?'#986942':'none')+'" stroke="#f8dbb0" stroke-width=".55" fill-rule="evenodd"/>').join('')+
+     '<circle cx="'+t.held[0]+'" cy="'+t.held[1]+'" r="3.3" stroke="white" fill="none"/>'+
+     '<circle cx="'+t.foot.pin[0]+'" cy="'+t.foot.pin[1]+'" r="3.3" fill="#ffdb83"/></svg>'+
+     '<small>IGN marker in gold · 2019 ICPE reference in white. Both fall in parcel A347. The older reference 0064.01566 lacks precision and stays off the globe.</small>'+
+     '<p>'+t.overlap+'% of the mapped zone overlaps the 31 whole parcels. Only parts of some lots are authorized. The 25.4823 ha permission also covers unnumbered ground.</p>'+
+     link(t.order+'#page=11','2023 operator and site')+link(t.order+'#page=13','Limestone and parcels')+link(t.order+'#page=72','Annex 1 · actual limits')+
+     link(base+'-Turbie.csv','Etalab cadastre · July 2023 comparison')
+   }
+   const notes=f.studies.filter(t=>t.site===id)
+   if(id==='IGN-97822497')h+=lucette(f,base)
+   if(notes.length)h+='<p class="mineRegional">Local evidence · '+notes.length+' notes</p>'+
+    notes.map(t=>'<details class="phStudy"'+(notes.length<5?' open':'')+'><summary>'+esc(t.kind+' · '+t.subject)+'</summary>'+
+       '<p>'+esc(t.evidence)+'</p><small class="gold">'+esc(t.limit)+'</small>'+link(t.source,t.locator)+'</details>').join('')+
+    link(base+'-studies.csv','Evidence notes and page fingerprints')
+   h+='<details class="phStudy"><summary>IGN source and fingerprint</summary><small style="overflow-wrap:anywhere">'+esc(a.feature_sha256)+'</small>'+
+    link(base+'.csv','All decisions')+link('https://www.data.gouv.fr/datasets/bd-topo-r','IGN BD TOPO® · Licence Ouverte 2.0')+
+    link('https://data.geopf.fr/annexes/ressources/documentation/DC_BDTOPO_3-5.pdf#page=24','IGN geometry rules')+'</details>'
+  }
+  if(v.ignNear?.length){
+   h+='<p class="mineRegional">Compare IGN and quarry registers</p><small>Only “Source ID” shares an administrative reference. Location alone cannot identify an operation. Distances use a mapped zone or a placeholder centre.</small>'
+   for(const [peer,kind,m,inside] of v.ignNear){
+    const p=data.regional[peer]
+    h+='<button class="mineAction" data-ph-peer="'+esc(peer)+'">'+esc(peer+' · '+kind+' · '+(inside?'within zone':m?m+' m':'<1 m'))+' ↗</button>'+
+      '<small>'+esc(p.name)+'</small>'
+   }
+   h+=link(base+'-links.csv','All comparisons within 100 m and ID links')
+  }
+  return h
+ }
+ function lucette(f,base){
+  const src=(t,label)=>link(t.source,label+' · PDF '+t.pdf_page)
+  let h='<p class="mineRegional">Georges vein · quartz · 2017</p>'+
+   '<small>BRGM collection · 17 representative inclusions. Raman gas composition and bulk values have different denominators. Quartz generation is unresolved per row.</small>'+
+   '<p>L8-1.2 · CO₂ in gas 99.7 mol% · bulk CO₂ 4.1 mol%</p>'+
+   '<small class="gold">Original signs retained. A blank is shown as —. n.o. means not observed. n.d. has no numeric assignment. L1-2.2.7 sums to 97 mol% in the gas columns. L8-3.7 disagrees with the summary range.</small>'
+  for(const [family,title] of [['Lc-w','Three phases'],['Lw-c','Two phases'],['Lc','Carbonic']]){
+   const group=f.Raman.filter(t=>t.family===family)
+   h+='<details class="phStudy ignGas"><summary>'+title+' · '+family+' · '+group.length+'</summary>'
+   for(const t of group)h+='<p>'+esc(t.sample+' · row '+t.row)+'</p>'+
+     attr('Raman gas · mol %','CO₂ '+t.volatile_CO2+' · N₂ '+t.volatile_N2+' · CH₄ '+t.volatile_CH4)+
+     attr('Bulk · mol %','H₂O '+t.bulk_H2O+' · CO₂ '+t.bulk_CO2+' · N₂ '+t.bulk_N2+' · CH₄ '+t.bulk_CH4+' · NaCl '+t.bulk_NaCl)+
+     attr('Melting · °C','CO₂ '+(t.Tm_CO2_C||'—')+' · Ice '+(t.Tm_ice_C||'—')+' · Clathrate '+(t.Tm_clathrate_C||'—'))+
+     attr('Th CO₂ · °C',t.Th_CO2_C||'—')+attr('Final event',t.thermal_event+(t.Th_column_C&&t.Th_column_C!=='n.o.'?' · '+t.Th_column_C+' °C':''))+
+     attr('Density',t.density_g_cm3+' g/cm³')
+   h+=src(group[0],'Pochon · Table 4.2')+'</details>'
+  }
+  h+=link(base+'-Raman.csv','Sample cells and qualifiers')+'<p class="mineRegional">Separate collections · 2023</p>'+
+    '<small class="gold">No crosswalk to the BRGM samples. Table 1 and §6.1 swap the 305 and 312 °C host assignments. Table 2 reports mol% but every H₂O + CO₂ pair sums to 1.00. Units unresolved.</small>'+
+    '<details class="phStudy" id="ignTemps"><summary>Quartz, scheelite and stibnite · 10 groups</summary>'
+  for(const t of f.thermal){
+   const show=k=>t[k+'_n']==='-'?'—':t[k+'_C']+' °C · n='+t[k+'_n']
+   h+='<p>'+esc(t.phase+' · '+t.method)+'</p>'+attr('Ice',show('Tm_ice'))+attr('Clathrate',show('Tm_clathrate'))+
+    attr('Th CO₂',show('Th_CO2'))+attr('Th',show('Th'))+attr('Conflict',t.caution)
+  }
+  h+=src(f.thermal[0],'Table 1')+link(base+'-thermal.csv','Counts and temperatures')+'</details>'+
+    '<details class="phStudy" id="ignBulk"><summary>5 quartz rows · check the salinity calculation</summary>'+
+    '<small>Estimates from microthermometry. Replayed from printed ice temperatures. Clathrate formation may raise apparent salinity. L5 homogenization values use a different inclusion family.</small>'
+  for(const t of f.bulk)h+='<p>'+esc(t.sample+' · stage '+t.stage)+'</p>'+attr('Th',t.Th_C+' °C · '+t.Th_basis)+
+    attr('Bulk as printed','H₂O '+t.H2O+' · CO₂ '+t.CO2)+attr('Ice',t.Tm_ice_C+' °C')+
+    attr('NaCl equivalent',t.salinity_wt_pct_NaCl+' wt% · calculated '+Number(t.ice_replay).toFixed(4))+
+    (t.rounded_match?'':'<small class="gold">Rounding differs. Above the 5 wt% limit stated in §6.2.</small>')
+  return h+src(f.bulk[0],'Table 2')+link(f.bulk[0].formula,'Bodnar equation in BGS report')+link(base+'-bulk.csv','Inputs and calculations')+'</details>'
+ }
  function surveyEvidence(v,id){
   const base='https://github.com/Syntaxswine/mineral-globe/blob/main/Vugg-'
   let html=''
@@ -294,6 +386,7 @@ const mineLayer=(()=>{
     for(const a of Object.values(data.cvc.reviews))if('CVC-'+a.station===id)
      html+='<button class="mineAction" data-lead="'+a.site_id+'">Compare disputed '+a.site_id+' ↗</button>'
    }
+   if(v.ign||v.ignNear)html+=frenchEvidence(v,id)
    if(v.gaz||v.nea)html+=surveyEvidence(v,id)
    if(v.island){
     const base='https://github.com/Syntaxswine/mineral-globe/blob/main/Vugg-'
@@ -543,7 +636,7 @@ const mineLayer=(()=>{
    html+=attr(v.source==='GA'?'Map legend group':'Source commodity list',v.raw)+attr('Project',v.project)+attr('Target group',v.target)+attr('Source extract',v.extract)+attr('Operation',method)+attr('Mining period',v.source==='SGU'?'':v.years)+attr('Deposit',v.deposit)+attr('Host rocks',v.rocks)
    for(const field of new Set(v.fields?.map(t=>t[0])||[]))html+=attr(field+' minerals',v.fields.filter(t=>t[0]===field).map(t=>t[1]).join(', '))
    html+=attr(v.source==='SGU'?'Included workings':'Other names',v.aliases)+'<small>'+esc(v.locator)+'</small>'+link(v.url,v.source==='BRE'||v.sourceRow&&!v.url.includes('/query?')&&!v.url.includes('I1103_index')?'Source inventory':'Original record')
-   if(v.sourceRow||['CVC','NSO','SA','SGU','BFC','BRE','ICPE','YTQ','ISL','NEA','GAZ','CAF','COD'].includes(v.source))html+='<br>'+link('https://syntaxswine.github.io/mineral-globe/#mine/'+id,'Link to this point')
+   if(v.sourceRow||['CVC','NSO','SA','SGU','BFC','BRE','ICPE','YTQ','ISL','NEA','GAZ','IGN','CAF','COD'].includes(v.source))html+='<br>'+link('https://syntaxswine.github.io/mineral-globe/#mine/'+id,'Link to this point')
   }else if(d){
    const years=d.history.map(v=>v[0])
    html+='<em>'+esc(second||primary)+'</em><small>Facility products · '+esc(d.kind)+'</small>'+
@@ -635,6 +728,7 @@ const mineLayer=(()=>{
     COD:'Source: IPIS – International Peace Information Service vzw · 3,468 sites. Includes third-party reports. One border conflict remains off the map.',
     ICPE:'France · September 2019. Facility locations with precise coordinate flags. Activities can have different statuses. Mineral and production unconfirmed.',
     PH:'USGS OF 02-156 · reported mining or output. Approximate positions. Three markers use independent survey landmarks. Evidence ranges from deposit to district.',
+    IGN:'IGN BD TOPO® · 25 Dec 2026 · Licence Ouverte 2.0. Mapped zones and reference points may overlap permits. No production or current status inferred.',
     NEA:'2003 Northeast Asia survey · historical deposits and placer districts with evidence of workings. Repeated tonnages are not additive.',
     GAZ:'GeoNames · CC BY 4.0 · named features in ten previously uncovered areas. Positions and labels are provisional. These entries alone cannot establish production.',
     ISL:'Island surveys · approximate positions. The Manx evidence panels compare nearby geology. Guadeloupe uses the 2014 production map.',
@@ -752,7 +846,7 @@ const mineLayer=(()=>{
    note.hidden=!toggle.checked
    return spainView.open(data,review[1]||'ES-0414004',true)
   }
-  const id=/^#mine\/((?:ES|QCQ|QCN|QCM|FGE|SA|SGU|BFC|BRE|CVC|PTQ|KUK|GL|LV|CAF|COD|ICPE|YTQ|PH|ISL|NEA|GAZ)-\d+|CAN-2025-\d{3}|NS[MO]-[A-Z0-9-]+)$/.exec(location.hash)?.[1]
+  const id=/^#mine\/((?:ES|QCQ|QCN|QCM|FGE|SA|SGU|BFC|BRE|CVC|PTQ|KUK|GL|LV|CAF|COD|ICPE|YTQ|PH|ISL|NEA|GAZ|IGN)-\d+|CAN-2025-\d{3}|NS[MO]-[A-Z0-9-]+)$/.exec(location.hash)?.[1]
   if(id)jump(id,true)
  }
  window.addEventListener('hashchange',followMine)
