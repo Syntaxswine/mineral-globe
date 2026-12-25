@@ -17,11 +17,22 @@ def verify(data,rows,table,manifest):
     geo=dataset('Tuvatu-stages')
     fluids=dataset('Tuvatu-inclusions')
     assert reg==as_csv(data['pacific'])
-    assert Counter(r['code'] for r in reg)=={'WS':9,'TO':37,'NU':2,'CK':3}
-    assert len(set(r['ref'] for r in reg))==51 and sum(not r['site'] for r in reg)==42
+    assert Counter(r['code'] for r in reg)=={'WS':13,'TO':37,'NU':2,'CK':3}
+    assert len(set(r['ref'] for r in reg))==55 and sum(not r['site'] for r in reg)==40
     assert len([r for r in reg if r['locator'].startswith('p. 176, Table 36')])==15
-    assert not any(r['site'] for r in reg if r['code']=='WS' or 'Q2' in r['name'])
-    assert {r['site'] for r in reg if r['site']}=={'PAC-'+str(i) for i in range(1,7)}
+    assert not any(r['site'] for r in reg if r['ref'] in {'P45','P46','P47','P48','P49','P50','P51'} or 'Q2' in r['name'])
+    assert {r['site'] for r in reg if r['site']}=={'PAC-'+str(i) for i in range(1,12) if i!=7}
+    assert [r['site'] for r in reg[42:44]]==['PAC-9','PAC-10']
+    assert [r['site'] for r in reg[51:]]==['PAC-'+str(i) for i in range(8,12)]
+    ws=dataset('Upolu')
+    assert len(ws)==4
+    for t in ws:
+        k=t['site']
+        assert [t]==as_csv([data['regional'][k]['upolu']])
+        assert k not in data['pointChanges'] and rows[k][3]=='Samoa'
+        assert rows[k][:2]==[float(t['lon']),float(t['lat'])]
+        assert int(t['symbol_half_width_m'])>=935
+        assert int(t['midpoint_offset_m'])==290 and int(t['max_grid_residual_m'])==55
     extra=[(data['rows'][i][7],x,y) for i,x,y in data['extra'] if data['rows'][i][7].startswith('PAC-')]
     assert extra==[('PAC-6',-175.151,-21.213)]
     assert len(loc)==7
@@ -43,10 +54,11 @@ def verify(data,rows,table,manifest):
     assert fluids[5]['Th_C']=='498>499 (3)' and fluids[26]['Th_C']=='361–382 (3)' and not fluids[26]['type_origin']
     assert {r['host'] for r in fluids if r['stage']=='?'}=={'Fluorite'}
     assert len({r['line_sha256'] for r in fluids})==62
-    print('Pacific · seven records, eight positions, 42 unplaced accounts and 62 Tuvatu lines checked.')
+    print('Pacific · 11 records, 12 positions, 40 unplaced accounts and 62 Tuvatu lines checked.')
 
 def sources(table):
-    import pacific
+    import pacific,upolu
+    assert as_csv(upolu.locate())==table('Vugg-Upolu.csv')
     assert as_csv(pacific.coordinates())==table('Vugg-Pacific-locations.csv')
     assert as_csv(pacific.inclusions())==table('Vugg-Tuvatu-inclusions.csv')
     assert as_csv(pacific.journal())==table('Vugg-Pacific-register.csv')
@@ -67,4 +79,8 @@ def sources(table):
     assert 'No quarrying has been undertaken' in page('pac-port.pdf',27)
     assert 'abandoned Quarry site Q1' in page('pac-final.pdf',18)
     assert '300m3/day' in page('pac-adb.pdf',35).replace('\n','')
+    for name,i,term in [('ws-taylor.pdf',28,'Figure 2.2'),('ws-taylor.pdf',29,'Saleimoa and Ulia'),
+        ('ws-ecr.pdf',50,'two quarries in Laulii'),('ws-ln.pdf',141,'(unpublished)'),
+        ('pac-apw.pdf',29,'6 basalt quarries'),('pac-sam.pdf',28,'51 acres')]:
+        assert term in ' '.join(page(name,i).split()),term
     print('Reconciled 62 lines independently in PDF reading order and checked field-report anchors.')

@@ -190,7 +190,7 @@ LC,Saint Lucia,,0,0,,No rows,country-list,0,0,0,0,0
 MF,Saint Martin (French part),Saint Martin (French part),1,1,IGN 1,Single inventory,country-list,1,0,0,0,0
 PM,Saint Pierre and Miquelon,Saint Pierre and Miquelon,3,3,IGN 3,Single inventory,country-list,3,0,0,0,0
 VC,Saint Vincent and the Grenadines,Saint Vincent and the Grenadines,1,1,GAZ 1,Single inventory,country-list,0,0,0,0,0
-WS,Samoa,,0,0,,No rows,country-list,0,0,0,0,0
+WS,Samoa,Samoa,4,0,PAC 4,Single inventory,country-list,4,0,0,0,0
 SM,San Marino,,0,0,,No rows,country-list,0,0,0,0,0
 ST,Sao Tome and Principe,,0,0,,No rows,country-list,0,0,0,0,0
 SA,Saudi Arabia,Saudi Arabia,15,0,MRDS 12 · WU 2 · MEA 1,Multiple inventories,country-list,15,33,49,0,33

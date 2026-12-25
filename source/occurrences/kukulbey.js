@@ -18,7 +18,7 @@ const mineResearch=(()=>{
    link(docs+'Vugg-country-coverage.csv','Country register')+' · '+link(docs+'Vugg-point-review.csv','Position differences')+'</details>'+
    '<div class="mineSelectors"><input id="gapFind" aria-label="Find country or territory" placeholder="Country, territory or code"><select aria-label="Coverage" id="gapFilter"><option value="">All areas</option>'+
    ['No rows','Single inventory','Multiple inventories'].map(t=>'<option value="'+t+'">'+(t==='No rows'?'No source label':t)+' · '+all.filter(r=>r.gap===t).length+'</option>').join('')+
-   '<option value="landOnly">Satellite footprints, no inventory label</option><option value="gazOnly">Gazetteer labels only</option><option value="inside">Points without a source label</option><option value="new">Yearbook only</option><option value="none">Empty in all three views</option><option value="unresolved">Gaps after boundary review</option><option value="missing">Missing commodities</option></select></div><small id="gapCount"></small><div id="gapRows"></div></div>')
+   '<option value="community">Community outlines, no inventory label</option><option value="landOnly">Satellite footprints, no inventory label</option><option value="gazOnly">Gazetteer labels only</option><option value="inside">Points without a source label</option><option value="new">Yearbook only</option><option value="none">Empty in all three views</option><option value="unresolved">Gaps after boundary review</option><option value="missing">Missing commodities</option></select></div><small id="gapCount"></small><div id="gapRows"></div></div>')
   $('viewFootprints').onclick=()=>back('tw:')
   $('gapBack').onclick=()=>back()
   $('findReports').onclick=()=>yearbookView.open(data,back)
@@ -28,6 +28,7 @@ const mineResearch=(()=>{
    const q=norm($('gapFind').value.trim()),f=$('gapFilter').value
    const rows=all.filter(r=>{
     if(!norm([r.name,r.source_label,r.code].join(' ')).includes(q))return false
+    if(f==='community')return !r.public_records&&data.osm.stats.get(r.code)?.shown
     if(f==='landOnly')return !r.public_records&&data.tw.stats.has(r.code)
     if(f==='unresolved')return !r.public_records&&!r.yearbook_ids&&(!r.point_records||r.code==='MC')
     if(f==='gazOnly')return /^GAZ [0-9]+$/.test(r.by_inventory)
@@ -42,6 +43,8 @@ const mineResearch=(()=>{
      '<div class="worldTotals">'+[['iso','public_records','by label'],['land','point_records','by map'],['yb','yearbook_ids','yearbook IDs']].map(([k,n,t])=>
       r[n]?'<button class="inlineButton" data-'+k+'="'+r.code+'">'+num(r[n])+' '+t+' ↗</button>':'<small>0 '+t+'</small>').join('')+'</div>'+
      (data.tw.stats.has(r.code)?'<button class="inlineButton" data-tw="'+r.code+'">'+num(data.tw.stats.get(r.code).all)+' land footprints · '+num(data.tw.stats.get(r.code).empty)+' without a position inside ↗</button>':'')+
+     (data.osm.stats.has(r.code)?(data.osm.stats.get(r.code).shown?'<button class="inlineButton" data-osm="'+r.code+'">'+num(data.osm.stats.get(r.code).shown)+' community outlines ↗</button>':'')+
+      '<small>'+link('https://www.openstreetmap.org/copyright','© OpenStreetMap contributors')+' · '+(data.osm.stats.get(r.code).total?(data.osm.stats.get(r.code).total-data.osm.stats.get(r.code).shown)+' held for boundary review':'No quarry polygons in this extract')+'</small>':'')+
      (data.pacific.some(p=>p.code===r.code)?'<button class="inlineButton" data-pacarea="'+r.code+'">Quarry accounts · '+data.pacific.filter(p=>p.code===r.code&&!p.site).length+' unplaced ↗</button>':'')+
      (r.code==='CH'?'<small>swisstopo · 1,609 point records across 11 themes. Multiple materials and faces may share one site. 29 perimeter checks.</small>'+
       link(docs+'Vugg-Swiss.csv','Screened features')+' · '+link('#mine/CHQ-80149','Lengenbach quarry'):'')+
@@ -58,6 +61,7 @@ const mineResearch=(()=>{
      (r.unplaced_ids?' · '+num(r.unplaced_ids)+' yearbook IDs without positions':'')+'</small></article>').join('')
   }
   $('gapRows').onclick=e=>{
+   if(e.target.dataset.osm)return back('osm:'+e.target.dataset.osm)
    if(e.target.dataset.pacarea)return back('pac:'+e.target.dataset.pacarea)
    const {iso,land,yb,tw}=e.target.dataset
    if(tw)back('tw:'+tw)

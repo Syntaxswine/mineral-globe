@@ -142,6 +142,8 @@ def journal():
                            ('Olo',15,'Development consent referenced. No production quantity.')]:
         add('WS',name,'Samoa Ports · March 2025','pac-port.pdf',page,'Monitoring report, PDF '+str(page),note,
             review='Seek quarry boundaries. No village, school or crusher location substituted.')
+    import upolu
+    upolu.review(add,out)
     return out
 
 def stages():
@@ -234,4 +236,6 @@ def register(put,table):
     check.append([round(lon,6),round(lat,6),'Tuvatu','Fiji','','','','PAC-7'])
     hits,changed,_=yearbook.spatial(check,targets)
     assert not changed and hits=={'CK':2,'NU':2,'TO':3,'FJ':1}
+    import upolu
+    upolu.register(put,table)
     return books

@@ -5,9 +5,56 @@ const mineLayer=(()=>{
  const DOI='https://doi.org/10.5281/zenodo.7369478'
  const norm=t=>String(t).normalize('NFD').replace(/\p{M}/gu,'').toLowerCase()
  const empty=()=>({query:'',commodity:'',region:'',kind:'',same:'',source:''})
- const inventories={'':'All mine sources',TTM:'Trinidad and Tobago · applications',TLM:'Timor-Leste · licences',MUS:'Mauritius · property plan',NPI:'Svalbard · polar survey',QRY:'Malta and Hong Kong · sample sites',CHQ:'Switzerland · swisstopo',AFG:'Afghanistan · historical production',PAC:'Pacific · quarries and Tuvatu',NSW:'Australia · NSW geological survey',TW:'Satellite · mining land only',SB:'Solomon Islands · Gold Ridge',IGN:'France and overseas · IGN BD TOPO®',NEA:'Northeast Asia · USGS & partner surveys',GAZ:'GeoNames · named features only',ISL:'Islands · Man, Channel Islands & Guadeloupe',PH:'World · USGS phosphate review',CAF:'Central African Republic · IPIS',COD:'DR Congo · IPIS',ICPE:'France · 2019 quarry register',YTQ:'Mayotte · 2024 quarry map',LV:'Latvia · yearbook areas',GL:'Greenland · survey references',KUK:'Russia · Kukulbey tungsten mines',PTQ:'Portugal · DGEG quarry licences',CVC:'Spain · Basque-Cantabrian survey',CAN:'Canada · NRCan 900A',NSM:'Nova Scotia · producers',NSO:'Nova Scotia · abandoned openings',SA:'South Australia · SARIG',SGU:'Sweden · SGU ore history',BFC:'France · Bourgogne-Franche-Comté',BRE:'France · Brittany',ES:'Spain · IGME BDMIN',QCQ:'Québec · SIGÉOM quarries',QCN:'Québec · SIGÉOM nonmetal mines',QCM:'Québec · SIGÉOM metallic ore bodies',FGE:'France · Grand Est quarries',PL:'Poland · Machów study',GA:'Australia · Geoscience Australia',AFR:'Africa · USGS',ASI:'Asia & Pacific · USGS',EUR:'Europe · USGS',NEU:'Northern & Central Eurasia · USGS',LAC:'Latin America & Canada · USGS',MEA:'Middle East · USGS',BC:'BC MINFILE',IEQ:'Ireland · GSI quarries',VIC:'Victoria · MINSITE',TAS:'Tasmania MRT',WLS:'Wales · NRW',ON:'Ontario OMI',PE:'Peru INGEMMET',QLD:'Queensland MINOCC',WA:'WA MINEDEX',NODD:'Nordic surveys',MRDS:'USGS MRDS',WU:'Jasansky et al.'}
+ const inventories={'':'All mine sources',OSM:'Community · quarry outlines',TTM:'Trinidad and Tobago · applications',TLM:'Timor-Leste · licences',MUS:'Mauritius · property plan',NPI:'Svalbard · polar survey',QRY:'Malta and Hong Kong · sample sites',CHQ:'Switzerland · swisstopo',AFG:'Afghanistan · historical production',PAC:'Pacific · quarries and Tuvatu',NSW:'Australia · NSW geological survey',TW:'Satellite · mining land only',SB:'Solomon Islands · Gold Ridge',IGN:'France and overseas · IGN BD TOPO®',NEA:'Northeast Asia · USGS & partner surveys',GAZ:'GeoNames · named features only',ISL:'Islands · Man, Channel Islands & Guadeloupe',PH:'World · USGS phosphate review',CAF:'Central African Republic · IPIS',COD:'DR Congo · IPIS',ICPE:'France · 2019 quarry register',YTQ:'Mayotte · 2024 quarry map',LV:'Latvia · yearbook areas',GL:'Greenland · survey references',KUK:'Russia · Kukulbey tungsten mines',PTQ:'Portugal · DGEG quarry licences',CVC:'Spain · Basque-Cantabrian survey',CAN:'Canada · NRCan 900A',NSM:'Nova Scotia · producers',NSO:'Nova Scotia · abandoned openings',SA:'South Australia · SARIG',SGU:'Sweden · SGU ore history',BFC:'France · Bourgogne-Franche-Comté',BRE:'France · Brittany',ES:'Spain · IGME BDMIN',QCQ:'Québec · SIGÉOM quarries',QCN:'Québec · SIGÉOM nonmetal mines',QCM:'Québec · SIGÉOM metallic ore bodies',FGE:'France · Grand Est quarries',PL:'Poland · Machów study',GA:'Australia · Geoscience Australia',AFR:'Africa · USGS',ASI:'Asia & Pacific · USGS',EUR:'Europe · USGS',NEU:'Northern & Central Eurasia · USGS',LAC:'Latin America & Canada · USGS',MEA:'Middle East · USGS',BC:'BC MINFILE',IEQ:'Ireland · GSI quarries',VIC:'Victoria · MINSITE',TAS:'Tasmania MRT',WLS:'Wales · NRW',ON:'Ontario OMI',PE:'Peru INGEMMET',QLD:'Queensland MINOCC',WA:'WA MINEDEX',NODD:'Nordic surveys',MRDS:'USGS MRDS',WU:'Jasansky et al.'}
+ const osm=r=>r[7].startsWith('OSM-')
+ const osmCredit=()=>link('https://www.openstreetmap.org/copyright','© OpenStreetMap contributors')+' · '+link('https://opendatacommons.org/licenses/odbl/1-0/','ODbL 1.0')
+ function osmSketch(p){
+  // Local tangent approximation, north up. Keep islands, holes and scale in the same frame.
+  const project=([x,y])=>[(x-p.lon)*111320*Math.cos(p.lat*Math.PI/180),(p.lat-y)*111320]
+  const rings=p.shape.flat().map(r=>r.map(project)),pts=rings.flat()
+  const bounds=i=>[Math.min(...pts.map(a=>a[i])),Math.max(...pts.map(a=>a[i]))]
+  const [x0,x1]=bounds(0),[y0,y1]=bounds(1)
+  const k=Math.min(224/(x1-x0),140/(y1-y0)),x=120-k*(x0+x1)/2,y=80-k*(y0+y1)/2
+  const path=rings.map(r=>'M'+r.map(([a,b])=>(x+a*k).toFixed(2)+','+(y+b*k).toFixed(2)).join('L')+'Z').join('')
+  const m=10**Math.floor(Math.log10(70/k)),bar=[5,2,1].find(v=>v*m*k<=70)*m
+  return '<svg class="osmSketch" viewBox="0 0 240 192" role="img" aria-label="North-up quarry outline and interior display point">'+
+    '<rect width="240" height="192" rx="10" fill="#101f2c"/><path fill-rule="evenodd" fill="#335c68" stroke="#8be3da" d="'+path+'"/>'+
+    '<circle cx="'+x+'" cy="'+y+'" r="3.8" fill="#ffd68e" stroke="#152336"/>'+
+    '<path d="M12 171v6h'+bar*k+'v-6" fill="none" stroke="#c3dae4"/><text x="'+(19+bar*k)+'" y="180" fill="#c3dae4" font-size="12">≈ '+bar+' m</text>'+
+    '<text x="199" y="180" fill="#c3dae4" font-size="12">N ↑</text></svg>'
+ }
+ function osmCard(p){
+  const file=data.osm.extracts.find(t=>t.file===p.file)
+  const path=(p.id[4]==='W'?'way/':'relation/')+p.id.slice(5)
+  return '<h3>Community map · '+esc(p.extract)+'</h3><strong>'+esc(p.name||'Unnamed quarry outline')+'</strong>'+
+    '<p>'+osmCredit()+'</p>'+osmSketch(p)+
+    '<small>Interior display point · '+p.lat.toFixed(5)+'°, '+p.lon.toFixed(5)+'°</small>'+
+    '<p>'+esc(data.areaName(p.extract))+' · '+fmt(p.square_m)+' m² mapped · '+esc(p.utc.slice(0,10))+'</p>'+
+    '<p class="gold">Community land use. The outline may include yards and inactive ground. No independent confirmation of a mine, production or permit.</p>'+
+    ['landuse','resource','operator','disused','abandoned','product','quarry','start_date','end_date'].filter(k=>p[k]).map(k=>'<small>'+esc(k+' = '+p[k])+'</small>').join('')+
+    (p.trace?'<p>January → December 2026 · '+esc(p.trace)+'. Map edits do not date excavation.</p>':'')+
+    '<p>'+link('https://www.openstreetmap.org/'+path+'/history',path+' · edit history')+' · '+link(file.url,'Dated Geofabrik PBF')+'</p>'+
+    '<p>'+pacFile('OSM-extracts','Source hashes')+' · '+pacFile('OSM-review','Held features')+' · '+link('https://github.com/Syntaxswine/mineral-globe/blob/main/Vugg-OSM-quarries.geojson','Download ODbL layer')+'</p>'+
+    link('https://syntaxswine.github.io/mineral-globe/#mine/'+p.id,'Link to this outline')+
+    '<button class="mineAction" data-osm-area="'+p.extract+'">Browse this extract ↗</button>'
+ }
+ const leads={P43:['687980253'],P45:['687980253','1374000276'],P47:['1409610513','1455046354','1455046355'],P55:['806877521','1378270511']}
+ function compareQuarry(r){
+  const ids=(leads[r.ref]||[]).map(k=>'OSM-W'+k)
+  return (r.compare?' · '+link(r.compare,'Compare report'):'')+(!ids.length?'':'<details><summary>Names to check · '+ids.length+'</summary>'+
+    '<small>Similar site or operator names only. No identity inferred.</small>'+ids.map(id=>'<button class="inlineButton" data-osm-key="'+id+'">'+esc(data.osm.byKey.get(id).name)+' · '+id.slice(5)+' ↗</button>').join('')+'<p>'+osmCredit()+'</p></details>')
+ }
+ function upolu(v,id){
+  const p=v.upolu
+  return '<p class="gold">Map symbol · about '+p.symbol_half_width_m+' m from centre to edge</p>'+
+   data.pacific.filter(t=>t.site===id).map(t=>'<small>'+esc(t.edition)+'</small><p>'+esc(t.observation)+'</p>'+link(t.url,t.locator)+compareQuarry(t)).join('')+
+   '<details><summary>Read the printed grid</summary><p>Four corners fit the grid. The largest discrepancy at five other crossings is '+p.max_grid_residual_m+' m. WGS 84 / UTM 2S is inferred.</p>'+
+   '<p>The airport symbol falls '+p.midpoint_offset_m+' m from the runway midpoint. Neither check bounds the error of the quarry marker.</p>'+
+   pacFile('Upolu','Grid, symbols and runway check')+(v.aviation?' · '+link(v.aviation,'Basalt assessment'):'')+'</details>'+
+   '<button class="mineAction" data-pacarea="WS">Review all Samoa accounts ↗</button>'
+ }
  const tw=r=>r[7].startsWith('TW-')
- const source=r=>tw(r)?'TW':data.regional[r[7]]?.source||(data.details[r[7]]?'WU':'MRDS')
+ const source=r=>osm(r)?'OSM':tw(r)?'TW':data.regional[r[7]]?.source||(data.details[r[7]]?'WU':'MRDS')
  if(publicAtlas)for(const k of ['BC','ON','NODD'])delete inventories[k]
  const evidence={'':'Any evidence',ignArea:'IGN · mapped zones',ignCentre:'IGN · reference points only',ignID:'IGN · shared administrative IDs',surveyOn:'IPIS · includes on-site',surveyOff:'IPIS · remote only',surveyChange:'IPIS · different primary minerals',annual:'Annual data',mined:'Ore or coal tonnes mined',other:'Other annual streams',reported:'Peru production entries',producer:'Producer / operating at entry',past:'Past producer at entry',closed:'Closed at entry',historic:'Historical · SGU',oreRecord:'Positive ore tonnage · SGU',abandoned:'Abandoned at entry',care:'Care and maintenance',disused:'Disused (Wales)'}
  const states={historic:['Historic'],closed:['Closed mine','CF Fermée','MF Mine fermée','Mine fermée'],disused:['Disused'],producer:['Activa continua','Activa intermitente','CA Carrière activ','Active quarry','MA Mine active','Mine active','Active','Producer','Producing Mine','Operating Mine','Operating mine','Operating','Active mine','Active Mine','Produccion','Activa','Fully Operating','Occasionally Operating'],past:['Past Producer','Past Producing Mine','Past Producing Mine (Low Tonnage)'],abandoned:['Abandoned Mine','Abandonada','Abandoned'],care:['Care/ Maintenance','C&M','Care And Maintenance','Care and maintenance','Care and Maintenance']}
@@ -16,8 +63,8 @@ const mineLayer=(()=>{
  const annual=r=>!!(data.details[r[7]]||data.regional[r[7]]?.history?.length)
  const mined=r=>r[6]==='Mined tonnes'||data.regional[r[7]]?.history?.some(v=>v[1]==='Mined'&&v[3]>0)
  const product=r=>[r[4],r[5]].filter(Boolean).join(' · ')||'No listed commodity'
- const names=r=>tw(r)?'Mapped land use':source(r)==='WU'?r[5]||r[4]:product(r)
- const status=r=>tw(r)?'Operation unresolved':source(r)==='WU'?(r[6]==='Mined tonnes'?'Ore or coal mined':'Other annual data'):inventories[source(r)]+' · '+stateLabel(data.regional[r[7]],r[6])+(data.regional[r[7]]?.facility?' · '+data.regional[r[7]].dated:' at entry')+(annual(r)?' · annual data':'')
+ const names=r=>osm(r)?'Mapped quarry area':tw(r)?'Mapped land use':source(r)==='WU'?r[5]||r[4]:product(r)
+ const status=r=>osm(r)?'Community map · '+data.osm.byKey.get(r[7]).utc.slice(0,10):tw(r)?'Operation unresolved':source(r)==='WU'?(r[6]==='Mined tonnes'?'Ore or coal mined':'Other annual data'):inventories[source(r)]+' · '+stateLabel(data.regional[r[7]],r[6])+(data.regional[r[7]]?.facility?' · '+data.regional[r[7]].dated:' at entry')+(annual(r)?' · annual data':'')
  let marks,data,loading,options=empty(),result=[],locations=[],vectors,owner,shown=[],regionNames,commodityNames,words,terms,linked,forKey,applied
  const prepare=async()=>{
   const bytes=Uint8Array.from(atob(minePayload()),c=>c.charCodeAt(0))
@@ -25,7 +72,7 @@ const mineLayer=(()=>{
   const {rows,extra}=data
   const labelCode=new Map(data.world.filter(r=>r.source_label).map(r=>[r.source_label,r.code]))
   const namesByCode=new Map(data.world.map(r=>[r.code,r.name]))
-  data.pointCode=r=>tw(r)?data.tw.byKey.get(r[7])[3]:/^(BC|ON|NODD|NSO)-/.test(r[7])?'':(data.pointChanges[r[7]]??labelCode.get(r[3])??'')
+  data.pointCode=r=>osm(r)?data.osm.byKey.get(r[7]).extract:tw(r)?data.tw.byKey.get(r[7])[3]:/^(BC|ON|NODD|NSO)-/.test(r[7])?'':(data.pointChanges[r[7]]??labelCode.get(r[3])??'')
   data.areaName=code=>namesByCode.get(code)||code
   // Append after inventory rows so the existing secondary-position indices stay stable.
   for(const [key,x,y,town,county,type,goods,raw,origin,quality] of data.openings){
@@ -35,15 +82,26 @@ const mineLayer=(()=>{
     url:'https://gesner.novascotia.ca/amosearch/singlereport.aspx?ShaftID='+key}
   }
   data.tw=footprintView.index(data)
+  data.osm.byKey=new Map()
+  data.osm.stats=new Map()
+  for(const a of data.osm.extracts){
+   const last=data.osm.stats.get(a.extract)
+   if(!last||last.utc<a.utc)data.osm.stats.set(a.extract,{total:a.polygons,shown:0,utc:a.utc})
+  }
+  for(const p of data.osm.records){
+   data.osm.byKey.set(p.id,p)
+   data.osm.stats.get(p.extract).shown++
+   rows.push([p.lon,p.lat,p.name||'Unnamed quarry outline',data.areaName(p.extract),'','','Community map',p.id])
+  }
   data.tw.rowIndex=new Map()
   rows.forEach((r,i)=>data.tw.rowIndex.set(r[7],i))
-  marks=Uint8Array.from(rows,r=>tw(r)?3:annual(r)?2:data.regional[r[7]]?1:0)
+  marks=Uint8Array.from(rows,r=>tw(r)||osm(r)?3:annual(r)?2:data.regional[r[7]]?1:0)
   await associations.load()
   const regions=new Set(),goods=new Map()
   // Index the original commodity lists separately from the ore and gangue fields.
   const qualifiers=new Set(['construction','crushed/broken','dimension','general','high calcium','ultra pure','free','light weight','industrial'])
   terms=rows.map(r=>{
-   if(tw(r))return []
+   if(tw(r)||osm(r))return []
    regions.add(r[3]||'Unspecified')
    const names=new Set()
    const facility=data.regional[r[7]]?.facility
@@ -58,6 +116,7 @@ const mineLayer=(()=>{
   regionNames=Array.from(regions).sort()
   commodityNames=Array.from(goods.entries()).sort((a,b)=>a[1].localeCompare(b[1]))
   words=rows.map(r=>{
+   if(osm(r)){const p=data.osm.byKey.get(r[7]);return norm([p.id,p.name,p.extract,r[3],p.operator,p.resource,p.trace].join(' '))}
    if(tw(r))return norm([r[7],r[2],r[3],data.pointCode(r),...data.tw.byKey.get(r[7])[5].map(t=>t[0])].join(' '))
    const v=data.regional[r[7]]
    return norm([r[2],r[3],r[9],r[7],r[4],r[5],r[6],r[10],r[11],data.details[r[7]]?.aliases,v?.aliases,v?.archive?.note,v?.sampleSite?.note,v?.tt?.facility,v?.mu?.candidate,v?.tl?.description,v?.swiss&&[v.swiss.minerals,v.swiss.theme,v.swiss.ob,v.swiss.ed,v.swiss.bfs],v?.af?.minerals,v?.af&&v.references,v?.nsw&&[v.nsw.map,v.nsw.alt,v.nsw.occurrence,v.nsw.notes.join(' '),v.nsw.products.map(a=>a[1]).join(' '),v.nswMethod,r[8]].join(' '),v?.nsMinerals,v?.ign?.cleabs,v?.ign?.insee,v?.ign?.nature,v?.ign?.detail,v?.ign?.source_ids,v?.nea?.map_key,v?.nea?.model,v?.gaz?.comparison_island,v?.island?.map(t=>t.grid_or_pixel),v?.phosphate?.minerals,v?.phosphate?.deposit_type,v?.phosphate?.mrds,v?.phosphate?.masmils,data.survey86[r[7]]?.note,v?.products,v?.bss,v?.saGrid&&[r[8],v.saOre,v.saHost,v.saDistrict,v.saMajor,v.locator].join(' '),v?.district,v?.oreForm,v?.hostAge,v?.mineralAge,v?.project,v?.target,v?.deposit,v?.raw,v?.locality,v?.sourceRow?[v.uses,v.geode,v.unit,v.ageLow,v.ageHigh,v.locator,v.body,v.references,v.material,v.position,r[8],stateLabel(v,r[6])].join(' '):'',v?.facility&&v.dated,v?.facility?.map(t=>t[3]).join(' '),v?.fields?.map(t=>t[1]).join(' ')].join(' '))
@@ -92,11 +151,12 @@ const mineLayer=(()=>{
  function select(o){
   sameRecords()
   const exact=o.query.trim().toUpperCase()
-  const exactWorking=o.source==='TW'?data.tw.byKey.has(exact):Object.hasOwn(data.regional,exact)&&(data.regional[exact].sourceRow||['NPI','QRY','CHQ','AFG','SA','SGU','BFC','BRE','CVC','IGN'].includes(data.regional[exact].source))
+  const exactWorking=o.source==='OSM'?data.osm.byKey.has(exact):o.source==='TW'?data.tw.byKey.has(exact):Object.hasOwn(data.regional,exact)&&(data.regional[exact].sourceRow||['PAC','NPI','QRY','CHQ','AFG','SA','SGU','BFC','BRE','CVC','IGN'].includes(data.regional[exact].source))
   const q=norm(o.query.trim()).split(/\s+/).filter(Boolean)
   const list=[]
   for(let i=0;i<data.rows.length;i++){
    const r=data.rows[i]
+   if((o.source==='OSM')!==osm(r))continue
    if((o.source==='TW')!==tw(r))continue
    if(o.source==='TW'&&o.kind){
     const inside=data.tw.byKey.get(r[7])[5].length
@@ -149,9 +209,9 @@ const mineLayer=(()=>{
   const text=[options.query.trim(),options.region==='outside'?'Outside US':options.region.startsWith('@')?'Map · '+data.areaName(options.region.slice(1)):options.region,
     options.commodity&&commodityNames.find(([v])=>v===options.commodity)[1],
     options.source&&inventories[options.source],options.kind&&(evidence[options.kind]||landEvidence[options.kind]),options.same&&label(key)+' · '+(options.same==='any'?'same record':options.same)].filter(Boolean).join(' · ')
-  const count=fmt(result.length)+(options.source==='TW'?(result.length===1?' footprint':' footprints'):options.source==='NSO'?(result.length===1?' opening':' openings'):result.length===1?' mine record':' mine records')
+  const count=fmt(result.length)+(options.source==='OSM'?(result.length===1?' quarry outline':' quarry outlines'):options.source==='TW'?(result.length===1?' footprint':' footprints'):options.source==='NSO'?(result.length===1?' opening':' openings'):result.length===1?' mine record':' mine records')
   note.innerHTML='<span class="mineCount">'+esc(count)+'</span> · '+(esc(text)||'all regions')+
-   (options.source==='TW'?'<br><span style="color:#72e8f5">■</span> '+footprintView.intro:'<br><span class="mineOld">■</span> USGS &nbsp; <span class="mineRegional">■</span> Regional &nbsp; <span class="mineAnnual">■</span> Annual data')+
+   (options.source==='OSM'?'<br>'+osmCredit()+' · Geofabrik':options.source==='TW'?'<br><span style="color:#72e8f5">■</span> '+footprintView.intro:'<br><span class="mineOld">■</span> USGS &nbsp; <span class="mineRegional">■</span> Regional &nbsp; <span class="mineAnnual">■</span> Annual data')+
    (text?' &nbsp; <button id="mineClear" class="inlineButton">Reset</button>':'')+
    (options.source==='TW'?'':'<br>Partial coverage · records may repeat.')+
    (result.some(i=>data.regional[data.rows[i][7]]?.survey)?'<br>Source: IPIS – International Peace Information Service vzw':'')
@@ -166,7 +226,8 @@ const mineLayer=(()=>{
   const size=locations.length>5000?5:7,cols=Math.ceil(w/size)+1
   const painted=new Uint8Array(cols*(Math.ceil(h/size)+1))
   // Draw annual data last, with larger squares. Keep all projected points pickable.
-  for(let pass=options.source==='TW'?3:0;pass<(options.source==='TW'?4:3);pass++){
+  const overlay=['OSM','TW'].includes(options.source)
+  for(let pass=overlay?3:0;pass<(overlay?4:3);pass++){
    ctx.fillStyle=['#d8a2ff','#8defa1','#ff769f','#72e8f5'][pass]
    const side=[3.3,4.4,6,4.5][pass]+(locations.length<200?3:Math.min(2,zoom/6))
    ctx.strokeStyle='#120b23bb';ctx.lineWidth=1
@@ -223,10 +284,11 @@ const mineLayer=(()=>{
    const hits=rows.filter(r=>(!code||code===r.code)&&(!f||!!r.site===(f==='mapped'))&&pacNorm(Object.values(r).join(' ')).includes(text))
    $('pacCount').textContent=pacTotal(hits.length,'account')+' · '+hits.filter(r=>!r.site).length+' unplaced · '+pacTotal(new Set(hits.filter(r=>r.site).map(r=>r.site)).size,'mapped record')
    $('pacList').innerHTML=hits.map(r=>'<article><small>'+esc(r.ref+' · '+data.areaName(r.code)+' · '+r.edition)+'</small><strong>'+esc(r.name)+'</strong>'+
-    '<p>'+esc(r.observation)+'</p><small>'+esc(r.decision)+'</small>'+link(r.url,r.locator)+' · '+
+    '<p>'+esc(r.observation)+'</p><small>'+esc(r.decision)+'</small>'+link(r.url,r.locator)+compareQuarry(r)+' · '+
     (r.site?'<button class="inlineButton" data-pacsite="'+r.site+'">'+r.site+' · map ↗</button>':'<span class="gold">Unplaced</span>')+'</article>').join('')
   }
-  $('pacList').onclick=e=>{if(e.target.dataset.pacsite)jump(e.target.dataset.pacsite)}
+  $('pacList').onclick=e=>{if(e.target.dataset.osmKey)return jump(e.target.dataset.osmKey)
+   if(e.target.dataset.pacsite)jump(e.target.dataset.pacsite)}
   $('pacQuery').oninput=$('pacArea').onchange=$('pacFilter').onchange=render
   render()
  }
@@ -621,6 +683,7 @@ const mineLayer=(()=>{
  }
  function card(r,i){
   if(i?.review)return spainView.card(i)
+  if(osm(r))return osmCard(data.osm.byKey.get(r[7]))
   if(tw(r))return footprintView.card(data,r[7])
   sameRecords()
   const [x,y,name,country,primary,second,kind,id,method,area,ore,gangue,first,last,third]=r
@@ -802,6 +865,7 @@ const mineLayer=(()=>{
    if(v.fj)html+='<p class="gold">'+esc(v.position)+'</p><p>The 2024 report dates first production to June 2023 and the first gold pour to October. The USGS lists gold and silver separately.</p>'+
     link(v.fj.production,'2024 technical report · PDF 15')+'<button class="mineAction" id="tuOpen">Growth stages and fluid inclusions ↗</button>'+
     '<button class="inlineButton" data-facility-id="FJI0004">Yearbook · FJI0004 ↗</button>'
+   if(v.upolu)html+=upolu(v,id)
    if(v.pac){
     const notes=data.pacific.filter(t=>t.site===id)
     html+='<p class="gold">'+esc(v.position)+'</p>'+
@@ -1012,16 +1076,19 @@ const mineLayer=(()=>{
   fill(good,[['','All listed commodities'],...commodityNames])
   function switchFeed(source){
    const footprint=source==='TW'
-   if(footprint===good.disabled&&country.options.length)return
-   good.disabled=same.disabled=footprint
+   const community=source==='OSM',mode=community?'community':footprint?'land':'mines'
+   if(country.dataset.mode===mode)return
+   country.dataset.mode=mode
+   good.disabled=same.disabled=footprint||community
+   kind.disabled=community
    good.value=same.value=''
    country.replaceChildren()
    kind.replaceChildren()
    fill(kind,Object.entries(footprint?landEvidence:evidence))
    kind.setAttribute('aria-label',footprint?'Position within footprint':'Production evidence')
-   fill(country,footprint?[['','All footprint locations'],['outside','Mapped outside the US'],...data.world.filter(r=>data.tw.stats.has(r.code)).map(r=>['@'+r.code,r.name]),['@','Unresolved map unit']]:
+   fill(country,community?[['','All mapped extracts'],...data.world.filter(r=>data.osm.stats.get(r.code)?.shown).map(r=>['@'+r.code,r.name])]:footprint?[['','All footprint locations'],['outside','Mapped outside the US'],...data.world.filter(r=>data.tw.stats.has(r.code)).map(r=>['@'+r.code,r.name]),['@','Unresolved map unit']]:
     [['','All countries & areas'],['outside','Outside the US'],...regionNames.map(k=>[k,k]),...data.world.filter(r=>r.point_records).map(r=>['@'+r.code,'Map · '+r.name])])
-   query.placeholder=footprint?'Footprint ID, map unit or linked record':'Try Antamina, Grasberg or chalcopyrite'
+   query.placeholder=community?'Way or relation ID, name, tag or edit':footprint?'Footprint ID, map unit or linked record':'Try Antamina, Grasberg or chalcopyrite'
   }
   const roles=publicAtlas?['ore','gangue']:['ore','gangue','significant','associated','alteration']
   fill(same,[['','All mines'],['any',label(key)+' · any role'],...roles.map(t=>[t,label(key)+' · '+t])])
@@ -1043,7 +1110,7 @@ const mineLayer=(()=>{
    draft={query:query.value,commodity:good.value,region:country.value,kind:kind.value,same:same.value,source:feed.value}
    found=select(draft);page=0
    const count=found.reduce((n,i)=>n+Number(annual(data.rows[i])),0)
-   $('mineTotal').textContent=fmt(found.length)+(feed.value==='TW'?(found.length===1?' land footprint':' land footprints'):feed.value==='NSO'?(found.length===1?' opening':' openings'):(found.length===1?' record':' records')+' · '+fmt(count)+' with annual data')
+   $('mineTotal').textContent=fmt(found.length)+(feed.value==='OSM'?(found.length===1?' outline':' outlines'):feed.value==='TW'?(found.length===1?' land footprint':' land footprints'):feed.value==='NSO'?(found.length===1?' opening':' openings'):(found.length===1?' record':' records')+' · '+fmt(count)+' with annual data')
    $('mineMap').disabled=!found.length
    const context={
     CVC:'IGME 2009 · 1,434 historical stations. 265 share BDMIN metres and are omitted, 213 need a location check and 164 are indications. Nearby points may represent one working.',
@@ -1069,7 +1136,7 @@ const mineLayer=(()=>{
     CHQ:'Bundesamt für Landestopografie swisstopo · 11 surveys. 1,609 features across 753 municipalities. Status at source. Repeated IDs and overlapping sites retained.',
     AFG:'Orris & Bliss · 2002. 91 records with working evidence. Associated minerals are not necessarily products. Regional use only, at 1:1,000,000 or smaller scale. Historical names and statuses retained.',
     NSW:'Geological Survey of NSW · CC BY 4.0 · 9,177 survey records include 143 linked occurrence references. Status at entry. Search “distinct positions”, “tied commodity ranks” or “occurrence reference only”.',
-    PAC:'Six approximate quarry records from report figures, including two positions for Q3, and one Fiji property reference. See the Pacific register for unplaced accounts.',
+    PAC:'Ten approximate quarry records from report figures, including two positions for Q3, and one Fiji property reference. See the Pacific register for unplaced accounts.',
     NSM:'Nova Scotia · 5 producer and 181 past producer reports. All 356 survey positions are mapped. Search commodity or mineral names. Reported minerals may be associated with the deposit.',
     NSO:'Nova Scotia · separate inventory of abandoned openings. Multiple openings may belong to one mine. Search by type, locality or ShaftID. Locations are approximate. No access implied.',
     SA:'SARIG · 2,243 mines, 1,975 quarries, 813 pits or cuts and 380 diggings. Search operation type or host rock. One deposit per number. Status at inventory date. 111 unclear or ineligible and 10 outside the regional screen omitted.',
@@ -1101,6 +1168,7 @@ const mineLayer=(()=>{
      context[feed.value]||'USGS status is historical. Annual figures can include estimates. A site listing alone cannot confirm recovery of each product.'
    if(!$('mineHint').textContent.includes('Source: IPIS')&&found.some(i=>data.regional[data.rows[i][7]]?.survey))
     $('mineHint').textContent+=' Source: IPIS – International Peace Information Service vzw.'
+   if(feed.value==='OSM')$('mineHint').innerHTML=osmCredit()+' · Geofabrik · 20 areas checked. Interior points only. No verified output. '+pacFile('OSM-review','31 held')
    showPage()
   }
   function restore(o){switchFeed(o.source);query.value=o.query;good.value=o.commodity;country.value=o.region;kind.value=o.kind;same.value=o.same;feed.value=o.source;update()}
@@ -1127,6 +1195,8 @@ const mineLayer=(()=>{
  browse.onclick=async()=>{if(await ready()){note.hidden=!toggle.checked;directory()}}
  toggle.onchange=async()=>{if(!toggle.checked||await ready())filters()}
  $('record').addEventListener('click',e=>{
+  if(e.target.dataset.osmArea)return returnToMines('osm:'+e.target.dataset.osmArea)
+  if(e.target.dataset.osmKey)return jump(e.target.dataset.osmKey)
   if(e.target.dataset.footkey)return jump(e.target.dataset.footkey,false,+e.target.dataset.footpos)
   if(e.target.dataset.phPeer)return jump(e.target.dataset.phPeer)
   if(e.target.id==='trOpen')return trepca()
@@ -1169,13 +1239,18 @@ const mineLayer=(()=>{
    associations.change('')
    $('occ').checked=$('water').checked=false
    options={...empty(),source:source(data.rows[i])}
-  }else options={...empty(),query:id,source:tw(data.rows[i])?'TW':''}
+  }else options={...empty(),query:id,source:osm(data.rows[i])?'OSM':tw(data.rows[i])?'TW':''}
   toggle.checked=true;filters()
   if(small())fold(true)
   stack=[marker(index)];zoom=Math.max(zoom,5);show(0,true)
  }
  function returnToMines(region){
   if(region?.startsWith('pac:'))return pacific(region.slice(4))
+  if(region?.startsWith('osm:')){
+   options={...empty(),source:'OSM',region:region==='osm:'?'':'@'+region.slice(4)}
+   if(toggle.checked)filters()
+   return directory()
+  }
   if(region?.startsWith('tw:')){
    options={...empty(),source:'TW',region:region==='tw:'?'':'@'+region.slice(3)}
    if(toggle.checked)filters()
@@ -1190,6 +1265,8 @@ const mineLayer=(()=>{
   }
  }
  async function followMine(){
+  const community=/^#quarries(?:\/([A-Z]{2}))?$/.exec(location.hash)
+  if(community&&await ready())return returnToMines('osm:'+(data.osm.stats.get(community[1])?.shown?community[1]:''))
   const af=/^#afghanistan(?:\/(\d+))?$/.exec(location.hash)
   if(af&&await ready()){
    const k=af[1]?data.afghan.grid[Number(af[1])-1]?.[1]:undefined
@@ -1215,7 +1292,7 @@ const mineLayer=(()=>{
    note.hidden=!toggle.checked
    return spainView.open(data,review[1]||'ES-0414004',true)
   }
-  const id=/^#mine\/((?:ES|QCQ|QCN|QCM|FGE|SA|SGU|BFC|BRE|CVC|PTQ|KUK|GL|LV|CAF|COD|ICPE|YTQ|PH|ISL|NEA|GAZ|IGN|TW|SB|PAC|NSW|AFG|CHQ|NPI|QRY|TTM|TLM|MUS)-\d+|CAN-2025-\d{3}|NS[MO]-[A-Z0-9-]+)$/.exec(location.hash)?.[1]
+  const id=/^#mine\/((?:ES|QCQ|QCN|QCM|FGE|SA|SGU|BFC|BRE|CVC|PTQ|KUK|GL|LV|CAF|COD|ICPE|YTQ|PH|ISL|NEA|GAZ|IGN|TW|SB|PAC|NSW|AFG|CHQ|NPI|QRY|TTM|TLM|MUS)-\d+|OSM-[WR]\d+|CAN-2025-\d{3}|NS[MO]-[A-Z0-9-]+)$/.exec(location.hash)?.[1]
   if(id)jump(id,true)
  }
  window.addEventListener('hashchange',followMine)

@@ -257,6 +257,13 @@
 !/Vugg-Island-review.csv
 !/source/occurrences/island_licences.py
 !/source/occurrences/check_island_licences.py
+!/Vugg-Upolu.csv
+!/Vugg-OSM-extracts.csv
+!/Vugg-OSM-review.csv
+!/Vugg-OSM-quarries.geojson
+!/source/occurrences/community_quarries.py
+!/source/occurrences/upolu.py
+!/source/occurrences/check_community.py
 node_modules/
 .git/
 __pycache__/

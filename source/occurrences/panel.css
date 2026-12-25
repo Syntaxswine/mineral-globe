@@ -356,3 +356,4 @@ label{min-height:24px;font-size:14px}label i{width:10px;height:10px;border-radiu
 #trGroups .worldTotals strong{font-size:15px}
 #trGroups details{padding:6px 0}
 #trSelect{max-width:100%}
+#record svg.osmSketch{display:block;width:min(260px,100%);height:auto;stroke:none;margin:10px auto}
