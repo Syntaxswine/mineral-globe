@@ -259,14 +259,14 @@ const manifest=JSON.parse(fs.readFileSync(path.resolve(__dirname,'../../provenan
   assert.equal(await page.locator('#record [data-net-jump]').count(),0)
   await click('removeNet')
   await click('mineBrowse');await click('mineReset')
-  assert.match(await id('mineTotal').innerText(),/263,495 records · 1,014 with annual data/)
+  assert.match(await id('mineTotal').innerText(),/269,404 records · 1,014 with annual data/)
   await click('worldReview')
   await pick('gapFilter','No rows')
-  assert.match(await id('gapCount').innerText(),/88 areas · 0 records/)
+  assert.match(await id('gapCount').innerText(),/86 areas · 0 records/)
   await pick('gapFilter','none')
-  assert.match(await id('gapCount').innerText(),/69 areas/)
+  assert.match(await id('gapCount').innerText(),/68 areas/)
   await pick('gapFilter','new')
-  assert.match(await id('gapCount').innerText(),/9 areas/)
+  assert.match(await id('gapCount').innerText(),/8 areas/)
   await pick('gapFilter','')
   await id('gapFind').fill('Latvia')
   assert.match(await id('gapRows').innerText(),/19 yearbook IDs without positions/)
@@ -313,7 +313,11 @@ const manifest=JSON.parse(fs.readFileSync(path.resolve(__dirname,'../../provenan
   await click('kukReview')
   assert.match(await id('modalBody').innerText(),/3\/56/)
   assert.match(await id('modalBody').textContent(),/CO2±CH printed|CH printed without a subscript/)
-  assert.equal(await page.locator('.atlasAudit summary').count(),16)
+  assert.equal(await page.locator('.atlasAudit summary').count(),17)
+  await page.locator('#bukukaCatalogue summary').click()
+  assert.equal(await page.locator('#bukukaCatalogue article').count(),6)
+  assert.match(await id('bukukaCatalogue').innerText(),/309229[\s\S]+23 February 1960[\s\S]+inventory 2/)
+  await page.locator('#bukukaCatalogue summary').click()
   await click('KUK-2')
   assert.equal(await page.locator('.atlasAudit summary').count(),6)
   assert.match(await id('compare-10255453').innerText(),/≈6 km/)
@@ -327,7 +331,7 @@ const manifest=JSON.parse(fs.readFileSync(path.resolve(__dirname,'../../provenan
   assert.match(await id('growthDetail').innerText(),/Buk-4/)
   await click('closeScope')
   await click('mineBrowse');await click('mineReset')
-  await pick('mineRegion','outside');assert.match(await id('mineTotal').innerText(),/114,660 records/)
+  await pick('mineRegion','outside');assert.match(await id('mineTotal').innerText(),/120,569 records/)
   for(const feed of ['ON','BC','NODD'])assert.equal(await page.locator('#mineFeed option[value='+feed+']').count(),0)
   for(const [source,n] of [['MEA',190],['EUR',616],['LAC',382],['NEU',464],['ASI',691],['AFR',878]]){
    await pick('mineFeed',source);assert.ok((await id('mineTotal').innerText()).startsWith(n+' records'))
@@ -373,7 +377,21 @@ const manifest=JSON.parse(fs.readFileSync(path.resolve(__dirname,'../../provenan
    if(src==='ES'&&process.env.ATLAS_CAPTURE)await id('detail').screenshot({path:'tmp/bdmin.png'})
    await click('mineReturn');await click('mineReset')
   }
+  await pick('mineKind','surveyChange')
+  assert.match(await id('mineTotal').innerText(),/^203 records/)
+  await pick('mineKind','surveyOff')
+  assert.match(await id('mineTotal').innerText(),/^196 records/)
+  await pick('mineKind','surveyOn')
+  assert.match(await id('mineTotal').innerText(),/^3,632 records/)
+  await pick('mineKind','')
+  await id('mineQuery').fill('codmine02871')
+  assert.match(await id('mineTotal').innerText(),/^0 records/)
+  await click('mineReset')
   for(const [feed,total,idCode,rx] of [
+   ['CAF',360,'CAF-00051',/cafmine00051[\s\S]+2020-08-16 · gold · remote[\s\S]+2019-04-23 · diamond · on-site/],
+   ['COD','3,468','COD-00307',/codmine00307[\s\S]+2014-02-11 · gold[\s\S]+2009-01-01 · cassiterite/],
+   ['ICPE','2,078','ICPE-0003201199',/No listed commodity[\s\S]+48205[\s\S]+33530[\s\S]+800000 unit unlisted/],
+   ['YTQ',3,'YTQ-3',/Phonolite[\s\S]+boundary[\s\S]+75 of 144[\s\S]+224 m/],
    ['SA','5,411','SA-3000',/OLYMPIC DAM[\s\S]+Copper[\s\S]+4 SARIG features[\s\S]+GDA2020/],
    ['SGU',707,'SGU-20800303',/Falu gruva[\s\S]+11\.61759954 Mt[\s\S]+4\.33881545 Mt[\s\S]+0\.45000415%/],
    ['BRE',211,'BRE-136',/La Lande du Moulin[\s\S]+2017[\s\S]+136 and 184/],
@@ -398,6 +416,11 @@ const manifest=JSON.parse(fs.readFileSync(path.resolve(__dirname,'../../provenan
    await id('mineQuery').fill(idCode)
    await page.locator('.mineItem').click()
    assert.match(await id('record').innerText(),rx)
+   if(feed==='CAF'||feed==='COD'){
+    assert.match(await id('record').innerText(),/International Peace Information Service vzw/)
+    await page.locator('#fieldHistory summary').last().click()
+    assert.ok((await id('fieldHistory').innerText()).includes('CSV record'))
+   }
    if(feed==='SGU'){
     await page.locator('#sguReferences summary').click()
     assert.match(await id('sguReferences').innerText(),/referenser/)

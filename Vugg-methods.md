@@ -237,6 +237,10 @@ The 19 Antarctic family reports include 18 MED records and the published Erebus 
 
 **Decision.** Keep 3/56, 56077 and Buk-4 separate. A numbered plan could locate pit 18. Resolving the sample link also requires a field record connecting the published sample code to a working or a surveyed position. Buk-4 remains a lead even if both points can be placed in the same ore zone.
 
+**Can the old plans be located?** The [six catalogue checks](Vugg-Bukuka-catalogue.csv) narrow the search. On [Rosgeolfond catalogue page 12186](https://reports.geologyscience.ru/reports_full_list.php?npage=12186), look for 309229, dated 1955, even if the pagination changes. Shchegolikhin and Yatsevilo report the wolframite reserve calculation as of 1 July 1955 on sheet M-50-30. The [linked document record](https://www.rfgf.ru/catalog/docview.php?did=82715170fd3dafeb7a1f88d8f8b792fa) was unreachable. The catalogue does not establish whether drawings survive.
+
+The [Zabaykalsky regional archive](https://www.zabarchives.ru/funds/Fund?fund=00000000-0200-0000-0000-020000049519) lists Bukuka mine records under ГАЗК, фонд Р-153. Its historical note dates the decision to cease extraction to 23 February 1960 and liquidation to June 1960. Neither date identifies the final day ore was mined. [Inventory 1](https://www.zabarchives.ru/funds/Inventory?fund=00000000-0200-0000-0000-020000049519) ends in 1955. Inventory 2 covers 1942–60 and lists production, planning and several exploration parties. The two public unit lists returned headings only. No file number, plan or field notebook was recovered. Look for pit numbers and dated surveys first, then require a separate field key to the 2019 specimens. A specimen number ending in /56 does not by itself prove a sampling year. To repeat the catalogue text hashes, strip tags to spaces, decode HTML entities and collapse whitespace in the referenced row or history paragraph.
+
 **What was measured?** [Redina et al., p. 96, table](https://earchive.tpu.ru/jspui/bitstream/11683/56000/1/bulletin_tpu-2019-v330-i9-08.pdf#page=7) ([DOI](https://doi.org/10.18799/24131830/2019/9/2258)) contributes [23 groups](Vugg-Kukulbey.csv) from 18 quartz, four beryl and one topaz rows. Count data lines from one. The seven visually checked merged sample blocks end at rows 2, 8, 12, 15, 20, 21 and 23. No row from a shared cell is attributed to either specimen individually. Buk-1 is association 1 in the table and II in the text. The Buk-2 pair is 2 and I respectively. Use the sample and host to compare the descriptions. Association numbers do not supply a time sequence.
 
 - The primary two-phase Buk-4 quartz group reports homogenization at 340–350 °C and 9.2–10.5 wt% NaCl equivalent. The pseudosecondary group gives 205–245 °C and 5–6.5 wt%. Row 14 is a separate CO₂-bearing population with no salinity reported. These are group ranges, with no assumed midpoint or inferred pressure correction.
@@ -265,17 +269,17 @@ The following leads combine similar names with tungsten records in the public gl
 
 | Evidence view | Of 249 | Rule |
 |---|---:|---|
-| Original country label | 162 | One row per public inventory ID. Preserve the source geography, including parent-country labels. |
-| Map interior | 170 | Test only the first position of each ID for strict interior containment. |
+| Original country label | 164 | One row per public inventory ID. Preserve the source geography, including parent-country labels. |
+| Map interior | 172 | Test only the first position of each ID for strict interior containment. |
 | USGS 2024 yearbook | 162 | Count distinct provider IDs. Descriptions can cover entire districts. |
 
-The 263,493 assigned public records include 894 without any of the three commodity fields. One blank label (MRDS 10206596, Pard) and one joint Russia–Kazakhstan record (MRDS 60000607, Orsk Combine) remain outside individual source-label totals. Under the 249 original labels, 87 have no rows, 33 have a single inventory and 129 have several. BC, Ontario and Nordic bulk layers and Nova Scotia’s separate openings are excluded. MRDS denotes historical production records and WU the annual production compilation.
+The 269,402 assigned public records include 2,976 without any of the three commodity fields. One blank label (MRDS 10206596, Pard) and one joint Russia–Kazakhstan record (MRDS 60000607, Orsk Combine) remain outside individual source-label totals. Under the 249 original labels, 85 have no rows, 35 have a single inventory and 129 have several. BC, Ontario and Nordic bulk layers and Nova Scotia’s separate openings are excluded. MRDS denotes historical production records and WU the annual production compilation.
 
-**What the map adds.** [Natural Earth 1:10m map units](https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-admin-0-details/) supply 298 WGS84 geometries. The importer reads ISO_A2_EH, repairs invalid geometry before testing and accepts exactly one interior hit with a listed code. There is no buffer, coastal snapping or point correction. Across the 249 labels and XK, 262,308 public records have a usable map code. [The 1,979-row review](Vugg-point-review.csv) lists every exception, including 790 different labels, two records lacking a single source label, 1,181 points without an interior match and six in unlisted units. It preserves the unit name, code, GU_A3, source label and position. Border disagreement and generalized coastlines are review leads. No political or identity ruling is implied.
+**What the map adds.** [Natural Earth 1:10m map units](https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-admin-0-details/) supply 298 WGS84 geometries. The importer reads ISO_A2_EH, repairs invalid geometry before testing and accepts exactly one interior hit with a listed code. There is no buffer, coastal snapping or point correction. Across the 249 labels and XK, 268,217 public records have a usable map code. [The 1,979-row review](Vugg-point-review.csv) lists every exception, including 790 different labels, two records lacking a single source label, 1,181 points without an interior match and six in unlisted units. It preserves the unit name, code, GU_A3, source label and position. Border disagreement and generalized coastlines are review leads. No political or identity ruling is implied.
 
 For example, 511 Puerto Rico interiors have United States labels, and three Greenland interiors have Denmark labels. Filter **Map · Greenland** to compare them with the three new study references. The two historical Black Angel records, 10073071 and 10133053, disagree spatially. Keep them separate pending original working-level evidence.
 
-**Search priorities.** Sixty-nine reference labels have no rows in any of the three views. Nine have only yearbook evidence. These are Central African Republic, Lebanon, Malta, Mauritius, Qatar, Réunion, Solomon Islands, Timor-Leste and Trinidad and Tobago. No view establishes country completeness. A zero says nothing about extraction history.
+**Search priorities.** Sixty-eight reference labels have no rows in any of the three views. Eight have only yearbook evidence. These are Lebanon, Malta, Mauritius, Qatar, Réunion, Solomon Islands, Timor-Leste and Trinidad and Tobago. No view establishes country completeness. A zero says nothing about extraction history.
 
 ### International facilities without coordinates
 
@@ -286,6 +290,46 @@ The USGS National Minerals Information Center’s [2024 Minerals Yearbook, volum
 The result covers 6,380 IDs under 163 yearbook labels including Kosovo. Search by name, commodity, locality, operator or ID. Count CSV records from 1 including the header. Use **Global Entry** as the row key and **USGS Facility ID** to see all products for that facility. An entry can group multiple mines. Within an ID, two names and one location description vary in capitalization. Fifteen IDs have differing statuses across entries even after folding case. Each product keeps its original strings, status, currentness date, operator, locality notes and footnotes. The two Data Source columns, ownership and capacity notes are available in the cited original row. Actual production cannot be inferred from capacity, status or a commodity listing.
 
 The yearbook has no coordinate columns. Two IDs have reviewed Greenland reference positions and 14 have reviewed areas in Latvia. The remaining 6,364 ID links are open, including possible overlaps with mapped inventories. They are excluded from the pin total. Do not substitute town, province or country centres.
+
+### Field histories in Central Africa
+
+Source: IPIS – International Peace Information Service vzw. [Open data and methodology](https://ipisresearch.be/home/maps-data/open-data/) · [public downloads](https://ipisresearch.be/nl/home/maps-data/open-data/open-data-download-page/) · [ODC-By 1.0](https://opendatacommons.org/licenses/by/1-0/). The globe selects the site, survey and mineral fields. The source catalogue, geographic extent and observation dates do not imply nationwide coverage.
+
+| Survey | Source rows | Site IDs | On map | Survey dates as supplied |
+| --- | ---: | ---: | ---: | --- |
+| [Central African Republic](https://ipisresearch.be/wp-content/uploads/2026/11/261117_caf_mines_dictionary_en.pdf) | 914 | 360 | 360 | 2019-03-28 to 2021-06-03 |
+| [DR Congo](https://ipisresearch.be/wp-content/uploads/2026/10/261023_cod_mines_dictionary_en.pdf) | 7,419 | 3,469 | 3,468 | 2009-01-01 to 2026-03-02 |
+
+**Reconstruct a survey.** Follow a [site](Vugg-IPIS-sites.csv) by pcode to all its [observations](Vugg-IPIS-visits.csv). On the download page use the respective CSV buttons. Use the file name and the survey id to find the record. The CSV ordinal starts at 1 for the header. The dictionaries (pp. 3–7) distinguish visit id from site pcode. The files use hexadecimal point geometries despite the WKT description. We check SRID 4326 and both coordinates to within half a decimal rounding step. IPIS repeats the most recent location on previous observations. Plot one point per pcode. Keep 3,354 GPS and 474 approximate positions distinguishable. The GPS flag cannot tell us whether a particular report was collected at the mine.
+
+**Read a history.** The two files together have 7,021 on-site rows and 1,312 remote rows. The 1,724 third-party rows overlap these categories. A blank is missing information. Thirty-eight additional rows share a date and pcode with another observation. Preserve all of them. Descending numeric ID within a date is a display convention. Dates such as January 1 need independent confirmation before inferring daily changes. Use the evidence filter for on-site coverage, remote-only sites, or differing primary minerals. Of the mapped sites, 196 have only remote reports, four lack commodities and 203 have multiple nonblank primary descriptions. Work units mean active chantiers in the Central African Republic and active pits or tunnels in DR Congo.
+
+[CAF-00051, Pama-Drol](https://syntaxswine.github.io/mineral-globe/#mine/CAF-00051) lists diamond in an on-site report and gold followed by diamond in a later remote report. [COD-00307, Ruzirantaka](https://syntaxswine.github.io/mineral-globe/#mine/COD-00307) lists cassiterite before a later gold report. The filter compares distinct nonblank m1 and m1_specify combinations. The commodity search pools products across dates, keeping each original m1/m2/m3 and specification field in the history. No processing into element grades, paragenesis, measured concentrations or production is justified.
+
+**Identity and geography.** CAF-00002 and CAF-00005 share one point. CAF-00004 and CAF-00008 share another. Both 00004 and 00005 are called Drol. Keep the survey codes intact. COD-02871, Nabuyengeri, is labelled Uvira, Sud-Kivu. The position falls inside the generalized Burundi polygon. Preserve the survey and position in the register, hold the pin, and seek a finer boundary and independent locality check. There is no automatic link to other mine inventories.
+
+### France and Mayotte
+
+**French quarry records.** The [ICPE archive](https://www.data.gouv.fr/datasets/base-des-installations-classees-icpe), published under Licence Ouverte by Christian Quest from the French classified-installations register and Géorisques, contains [activity details](https://data.cquest.org/icpe/icpe_detail.json.gz) and [archived geography](https://data.cquest.org/icpe/archives/). Use 28 September 2019 for both extracts. [The 4,697-row audit](Vugg-ICPE.csv) preserves every detail item under [heading 2510](https://aida.ineris.fr/reglementation/2510-exploitation-carriere-autre-extraction-materiaux). Detail record, nested item and GeoJSON feature ordinals start at 1. Rejoin the 52,284 detail objects and 51,200 geographic features by original S3IC identifier. The geographical release does not cover the overseas records. Treat its locations as administrative installations that can span workings.
+
+| Decision in order | Distinct S3IC identifiers |
+| --- | ---: |
+| Only subdivisions outside 1, 1a and 1b, or unspecified | 188 |
+| Numeric match to a Grand Est or Bourgogne-Franche-Comté AIOT identifier | 583 |
+| No geographic record for the identifier | 126 |
+| Address, municipality centroid or initial position | 1,175 |
+| Establishment names disagree after quote and dash normalization, or are withheld | 3 |
+| Construction | 8 |
+| Outside the strict map interior | 4 |
+| [Mapped](https://syntaxswine.github.io/mineral-globe/#mine/ICPE-0003201199) | 2,078 |
+
+The 4,165 decisions count IDs. Some objects have several clauses. Selection requires a quarry subdivision in the 1 family. The 583 ID candidates use the digits of S3IC without its dot and with leading zeros normalized. They are suppressed to avoid possible duplication. No historical details are transferred to modern sites. The 2017 Brittany survey uses a separate ID system and overlaps may remain. Verify each selected “Coordonnées précises” point from Lambert-93 metres to within 0.00000501° per coordinate. Keep the overall establishment status separate from individual rows. At 179 mapped facilities, selected quarry rows carry both operating and stopped statuses. An authorisation volume may lack units. Broad industrial classes, company names and permit amounts do not establish commodity or output. All 2,078 therefore have blank commodity fields.
+
+**Mayotte.** [COPIL 2, 6 November 2024, slide 18](https://www.mayotte.developpement-durable.gouv.fr/IMG/pdf/copil_2_src_06112024_vdef_1_.pdf#page=18) counts 19 sites in CARMA and distinguishes three authorized workings in green. [The three map references](Vugg-Mayotte.csv) exclude the other symbols. The two northern basalt sites are listed as IBS at Miangani and ETPC at Koungou. The green symbols lack individual operator names. Keep both working identities unresolved. The one green phonolite symbol corresponds to [M’tsamoudou](https://syntaxswine.github.io/mineral-globe/#mine/YTQ-3) by the published legend and list. Its estimated location is close enough to a commune boundary to make parcel attribution unsafe.
+
+[Registration code](source/occurrences/mayotte.py) extracts the 507 × 719 embedded JPEG with Poppler and measures green pixel centroids. Fit a north-up scale and two offsets in RGM04 / UTM zone 38S (EPSG:4471) against the main island shoreline from the [French administrative API](https://geo.api.gouv.fr/decoupage-administratif/communes), all 17 commune contours. Compare land and water colour along local coast normals every 170 m. A 78-pixel scale bar agrees with 5 km. On the second island excluded from fitting, 75 of 144 transects yield usable edges. The 90th percentile absolute offset at those edges is 224 m. This is a conditional alignment check. Individual symbol placement can add further uncertainty. Interpret as working areas, with uncertainty of hundreds of metres.
+
+[Survey importer](source/occurrences/field_registers.py) · [recount and source checks](source/occurrences/check_field_registers.py) · [source URLs, sizes and fingerprints](Vugg-regional-sources.csv).
 
 ### Latvian working areas
 
@@ -320,11 +364,13 @@ Project to LKS-92 / Latvia TM (EPSG:3059), intersect the reviewed pair and take 
 
 Choose **Mines & quarries → Explore**. Search by site name or source ID, or filter by listed commodity, region and evidence. For a worked example, choose **Jasansky et al.**, search **Antamina** in Peru and open **Annual data**. Compare the mass of the ore with the individual commodity series. Annual values can have different reporting periods and sources even within a single year. The filter for ore or coal tonnage tests the facility as a whole. Selecting copper alongside that filter does not establish the mass of copper extracted.
 
-The public edition includes 263,495 records and 264,026 plotted positions. The larger local edition includes 267,967 source records and 268,498 plotted positions. The US accounts for 148,834 records, other identified regions for 119,132, and one record lacks a country. There are 2,574 records with annual data. There is no global completeness estimate. Sources can duplicate a mine, group several pits together, or disagree on products and status. Multiple positions from a facility share one history. The offline browser lists that facility once, centers its first point when opened from search and plots every supplied position. Display thinning at small scales leaves overlapping records selectable.
+The public edition includes 269,404 records and 269,935 plotted positions. The larger local edition includes 273,876 source records and 274,407 plotted positions. The US accounts for 148,834 records, other identified regions for 125,041, and one record lacks a country. There are 2,574 records with annual data. There is no global completeness estimate. Sources can duplicate a mine, group several pits together, or disagree on products and status. Multiple positions from a facility share one history. The offline browser lists that facility once, centers its first point when opened from search and plots every supplied position. Display thinning at small scales leaves overlapping records selectable.
 
 | Layer | Included records | How to verify |
 | --- | --- | --- |
 | South Australia | 5,411 records | [SARIG deposit numbers, geology and exclusions](#south-australia) |
+| Central African Republic and DR Congo | 3,828 sites | [IPIS observation histories](#field-histories-in-central-africa) · one further site held. |
+| France and Mayotte | 2,081 records | [ICPE 2019 and Mayotte map](#france-and-mayotte) · distinct administrative and mapped sources. |
 | Latvia | 14 facility areas | [Licences and extraction limits](#latvian-working-areas) · 19 unresolved listings. |
 | Greenland | 3 study references | [Greenland mines](#greenland-mines-and-ivigtut-fluids) · two yearbook IDs and one historical deposit. |
 | Russia · Kukulbey | 3 historical tungsten workings | [Area references and mining evidence](#bukuka-and-the-kukulbey-district) |
@@ -448,7 +494,7 @@ The public and local builds share **19,084 records across Spain, Québec and Gra
 
 **Reproduce.** Join [the mapped table](Vugg-workings.csv) or the review table to [the source register](Vugg-regional-sources.csv) on `input = file`. Data rows count from 1 after the header, within the named CSV, feature page or shapefile. The last column preserves selected original fields in JSON, with blank Québec fields omitted. The working ID identifies a source entry, never a cross-survey physical mine. Long IDs with leading zeros should be imported as text.
 
-From `source/occurrences`, run `python check_workings.py` against the shipped page, manifest and both exports with Python 3.10 or later. The optional `--sources` pass requires rasterio, pyogrio, Shapely 2, pyproj, pypdf, NumPy, Poppler’s pdftotext and the 29 original and 128 additional inputs beside the script. It checks each fingerprint, reselects the eligible rows, reconciles the exported source fields and recomputes the boundary and footprint checks. Live downloads may have changed since the snapshot. [The importer](source/occurrences/workings.py) contains the search glosses and coordinate processing.
+From `source/occurrences`, run `python check_workings.py` against the shipped page, manifest and both exports with Python 3.10 or later. The optional `--sources` pass requires rasterio, pyogrio, Shapely 2, pyproj, pypdf, NumPy, Pillow, Poppler’s pdftotext and pdfimages and the 29 original and 143 additional inputs beside the script. It checks each fingerprint, reselects the eligible rows, reconciles the exported source fields and recomputes the boundary and footprint checks. Live downloads may have changed since the snapshot. [The importer](source/occurrences/workings.py) contains the search glosses and coordinate processing.
 
 ### Spanish coordinate review
 

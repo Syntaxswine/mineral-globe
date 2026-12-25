@@ -75,6 +75,11 @@ const mineResearch=(()=>{
    '<h3>Historical tungsten working</h3><strong>'+esc(m.aliases)+'</strong><p>'+esc(m.evidence)+'</p><small>'+esc(m.position)+'</small>'+
    '<div class="mineActions">'+button('kukMap','Show study area')+link(m.url,'Mining p. 37')+link(m.map_url,'Fig. 1')+'</div>'+
    overlaps(data,m)+(sample?'<h3>Pit 18 · sample link unresolved</h3><p>Ontoev ties bismuthinite sample <b>3/56</b> to pit 18. Buk-4 has bismuthinite too, but its fluids were measured in vein quartz. The 1964 account describes stockwork stringers. Neither mineral nor deposit fixes the location.</p>'+
+    '<details id="bukukaCatalogue"><summary>Reserve report 309229 · archive Р-153</summary>'+
+    '<p>Catalogue leads only. The stop decision, last ore production and administrative liquidation may have different dates.</p>'+
+    data.findingAids.map(a=>'<article><strong>'+esc(a.reference)+'</strong>'+link(a.url,a.locator)+
+     '<p>'+esc(a.finding)+'</p><small>'+esc(a.qualification)+'</small></article>').join('')+
+    link(docs+'Vugg-Bukuka-catalogue.csv','Check six catalogue references')+'</details>'+
     data.trace.filter(r=>['Bukuka • pits 18 and 19','3/56','56077 • 1953','Buk-4','Bukuka'].includes(r.item)&&r.locator!=='p. 93 • Fig. 1 II').map(cite).join('')+
     '<details><summary>All '+data.trace.length+' archival entries</summary>'+data.trace.map(cite).join('')+'</details>'+
     link(docs+'Vugg-Bukuka-trace.csv','Archive register'):'')+

@@ -5,10 +5,10 @@ const mineLayer=(()=>{
  const DOI='https://doi.org/10.5281/zenodo.7369478'
  const norm=t=>String(t).normalize('NFD').replace(/\p{M}/gu,'').toLowerCase()
  const empty=()=>({query:'',commodity:'',region:'',kind:'',same:'',source:''})
- const inventories={'':'All mine sources',LV:'Latvia · yearbook areas',GL:'Greenland · survey references',KUK:'Russia · Kukulbey tungsten mines',PTQ:'Portugal · DGEG quarry licences',CVC:'Spain · Basque-Cantabrian survey',CAN:'Canada · NRCan 900A',NSM:'Nova Scotia · producers',NSO:'Nova Scotia · abandoned openings',SA:'South Australia · SARIG',SGU:'Sweden · SGU ore history',BFC:'France · Bourgogne-Franche-Comté',BRE:'France · Brittany',ES:'Spain · IGME BDMIN',QCQ:'Québec · SIGÉOM quarries',QCN:'Québec · SIGÉOM nonmetal mines',QCM:'Québec · SIGÉOM metallic ore bodies',FGE:'France · Grand Est quarries',PL:'Poland · Machów study',GA:'Australia · Geoscience Australia',AFR:'Africa · USGS',ASI:'Asia & Pacific · USGS',EUR:'Europe · USGS',NEU:'Northern & Central Eurasia · USGS',LAC:'Latin America & Canada · USGS',MEA:'Middle East · USGS',BC:'BC MINFILE',IEQ:'Ireland · GSI quarries',VIC:'Victoria · MINSITE',TAS:'Tasmania MRT',WLS:'Wales · NRW',ON:'Ontario OMI',PE:'Peru INGEMMET',QLD:'Queensland MINOCC',WA:'WA MINEDEX',NODD:'Nordic surveys',MRDS:'USGS MRDS',WU:'Jasansky et al.'}
+ const inventories={'':'All mine sources',CAF:'Central African Republic · IPIS',COD:'DR Congo · IPIS',ICPE:'France · 2019 quarry register',YTQ:'Mayotte · 2024 quarry map',LV:'Latvia · yearbook areas',GL:'Greenland · survey references',KUK:'Russia · Kukulbey tungsten mines',PTQ:'Portugal · DGEG quarry licences',CVC:'Spain · Basque-Cantabrian survey',CAN:'Canada · NRCan 900A',NSM:'Nova Scotia · producers',NSO:'Nova Scotia · abandoned openings',SA:'South Australia · SARIG',SGU:'Sweden · SGU ore history',BFC:'France · Bourgogne-Franche-Comté',BRE:'France · Brittany',ES:'Spain · IGME BDMIN',QCQ:'Québec · SIGÉOM quarries',QCN:'Québec · SIGÉOM nonmetal mines',QCM:'Québec · SIGÉOM metallic ore bodies',FGE:'France · Grand Est quarries',PL:'Poland · Machów study',GA:'Australia · Geoscience Australia',AFR:'Africa · USGS',ASI:'Asia & Pacific · USGS',EUR:'Europe · USGS',NEU:'Northern & Central Eurasia · USGS',LAC:'Latin America & Canada · USGS',MEA:'Middle East · USGS',BC:'BC MINFILE',IEQ:'Ireland · GSI quarries',VIC:'Victoria · MINSITE',TAS:'Tasmania MRT',WLS:'Wales · NRW',ON:'Ontario OMI',PE:'Peru INGEMMET',QLD:'Queensland MINOCC',WA:'WA MINEDEX',NODD:'Nordic surveys',MRDS:'USGS MRDS',WU:'Jasansky et al.'}
  const source=r=>data.regional[r[7]]?.source||(data.details[r[7]]?'WU':'MRDS')
  if(publicAtlas)for(const k of ['BC','ON','NODD'])delete inventories[k]
- const evidence={'':'Any evidence',annual:'Annual data',mined:'Ore or coal tonnes mined',other:'Other annual streams',reported:'Peru production entries',producer:'Producer / operating at entry',past:'Past producer at entry',closed:'Closed at entry',historic:'Historical · SGU',oreRecord:'Positive ore tonnage · SGU',abandoned:'Abandoned at entry',care:'Care and maintenance',disused:'Disused (Wales)'}
+ const evidence={'':'Any evidence',surveyOn:'IPIS · includes on-site',surveyOff:'IPIS · remote only',surveyChange:'IPIS · different primary minerals',annual:'Annual data',mined:'Ore or coal tonnes mined',other:'Other annual streams',reported:'Peru production entries',producer:'Producer / operating at entry',past:'Past producer at entry',closed:'Closed at entry',historic:'Historical · SGU',oreRecord:'Positive ore tonnage · SGU',abandoned:'Abandoned at entry',care:'Care and maintenance',disused:'Disused (Wales)'}
  const states={historic:['Historic'],closed:['Closed mine','CF Fermée','MF Mine fermée','Mine fermée'],disused:['Disused'],producer:['Activa continua','Activa intermitente','CA Carrière activ','Active quarry','MA Mine active','Mine active','Active','Producer','Producing Mine','Operating Mine','Operating mine','Operating','Active mine','Active Mine','Produccion','Activa','Fully Operating','Occasionally Operating'],past:['Past Producer','Past Producing Mine','Past Producing Mine (Low Tonnage)'],abandoned:['Abandoned Mine','Abandonada','Abandoned'],care:['Care/ Maintenance','C&M','Care And Maintenance','Care and maintenance','Care and Maintenance']}
  const sourceStates={'Activa continua':'Continuously active','Activa intermitente':'Intermittently active','Abandonada':'Abandoned','CA Carrière activ':'Active quarry','CF Fermée':'Closed quarry','MA Mine active':'Active mine','MF Mine fermée':'Closed mine','Mine active':'Active mine','Mine fermée':'Closed mine'}
  const stateLabel=(v,kind)=>(v?.sourceRow||v?.cvcPoint)&&sourceStates[kind]?sourceStates[kind]+' · '+kind:kind
@@ -96,6 +96,10 @@ const mineLayer=(()=>{
    if(o.region==='outside'&&(!r[3]||r[3]==='United States'))continue
    if(o.region&&o.region!=='outside'&&(o.region[0]==='@'?o.region.slice(1)!==data.pointCode(r):o.region!==(r[3]||'Unspecified')))continue
    if(o.source&&o.source!==source(r))continue
+   if(o.kind.startsWith('survey')){
+    const s=data.regional[r[7]]?.survey
+    if(!s||(o.kind==='surveyOn'?!s.onsite:o.kind==='surveyOff'?s.onsite:!s.different_primary))continue
+   }
    if(o.kind==='oreRecord'&&!(data.regional[r[7]]?.oreProduction>0)||
       o.kind==='mined'&&!mined(r)||o.kind==='other'&&(!annual(r)||mined(r))||
       o.kind==='annual'&&!annual(r)||o.kind==='reported'&&!data.regional[r[7]]?.series?.length||
@@ -125,7 +129,8 @@ const mineLayer=(()=>{
   note.innerHTML='<span class="mineCount">'+esc(count)+'</span> · '+(esc(text)||'all regions')+
    '<br><span class="mineOld">■</span> USGS &nbsp; <span class="mineRegional">■</span> Regional &nbsp; <span class="mineAnnual">■</span> Annual data'+
    (text?' &nbsp; <button id="mineClear" class="inlineButton">Reset</button>':'')+
-   '<br>Partial coverage · records may repeat.'
+   '<br>Partial coverage · records may repeat.'+
+   (result.some(i=>data.regional[data.rows[i][7]]?.survey)?'<br>Source: IPIS – International Peace Information Service vzw':'')
   if($('mineClear'))$('mineClear').onclick=()=>{options=empty();filters()}
   $('summary').textContent=$('summary').textContent.includes('off or empty')?count:$('summary').textContent+' + '+count
  }
@@ -199,6 +204,43 @@ const mineLayer=(()=>{
     if(data.cvc.overlaps[id])html+='<button class="mineAction" data-overlap="'+id+'">Compare nearby records'+(id==='CVC-1115'?' &amp; historical maps':'')+' ↗</button>'
     for(const a of Object.values(data.cvc.reviews))if('CVC-'+a.station===id)
      html+='<button class="mineAction" data-lead="'+a.site_id+'">Compare disputed '+a.site_id+' ↗</button>'
+   }
+   if(v.survey){
+    const s=v.survey,visits=v.observations
+    const peer={'CAF-00002':'CAF-00005','CAF-00005':'CAF-00002','CAF-00004':'CAF-00008','CAF-00008':'CAF-00004'}[id]
+    if(peer)html+='<small class="gold">Shares its published point with '+peer+'. Separate survey IDs retained. Physical identity unresolved.</small>'
+    const mineral=(a,k)=>[a[k],a[k+'_specify']].filter(Boolean).join(' · ')||'—'
+    html+='<p>'+esc(s.pcode)+' · '+s.observations+(s.observations===1?' observation':' observations')+'</p>'+
+     '<small>'+s.onsite+' on-site · '+(s.observations-s.onsite)+' remote · '+s.third_party+' by third parties</small>'+
+     '<small class="gold">'+esc(v.position)+'. The marker cannot reconstruct older survey positions.</small>'+
+     '<small>Products above combine all reports. A change in the first mineral listed can reflect a different observer, access or reporting method.</small>'+
+     '<section id="fieldHistory" aria-label="Mine observation history">'+
+     visits.map((a,j)=>'<details '+(!j?'open':'')+'><summary>'+esc(a.visit_date+' · '+(a.m1||'unlisted')+' · '+(a.visit_onsite==='1'?'on-site':'remote'))+'</summary>'+
+       '<small>'+esc(a.source==='ipis'?'IPIS survey':'Third-party survey')+' · ID '+esc(a.id)+' · CSV record '+a.record+'</small>'+
+       attr('Primary · second · third',[1,2,3].map(t=>mineral(a,'m'+t)).join(' / '))+
+       attr('Reported origin',a.mineral_origin)+attr('Extraction method',a.exploitation)+
+       attr(v.source==='CAF'?'Active work areas':'Active pits and tunnels',a.work_units)+'</details>').join('')+'</section>'+
+     '<small>Dates as supplied. A January 1 date may have limited precision. Same-day reports stay separate. Dashes mean no entry.</small>'+
+     '<p>'+esc(s.attribution)+'</p>'+link(s.dictionary,'Field definitions')+' · '+
+     link('https://opendatacommons.org/licenses/by/1-0/','ODC-By 1.0')+' · '+
+     link('https://github.com/Syntaxswine/mineral-globe/blob/main/Vugg-IPIS-visits.csv','Observation register')
+   }
+   if(v.icpe){
+    const d=v.icpe
+    html+='<p>ICPE · 28 September 2019</p><small>S3IC '+esc(d.id)+' · '+esc(d.status)+' · INSEE '+esc(d.insee)+'</small>'+
+     '<small>Géorisques feature '+d.geo+' · Lambert-93 '+d.x+' E, '+d.y+' N · '+esc(d.comparison)+' name match</small>'+
+     '<div id="icpeRows">'+d.entries.map(a=>'<p>2510-'+esc(a.section)+' · '+esc(a.status)+'</p><small>'+
+       esc(['Detail record '+d.detail+' / item '+a.item,a.authorised,a.regime,a.volume==null?'':[a.volume,a.unit||'unit unlisted'].filter(x=>x!==''&&x!=null).join(' ')].filter(Boolean).join(' · '))+'</small>').join('')+'</div>'+
+     '<small class="gold">The register classifies quarry activities at this facility. Amounts are administrative limits. The mineral, working face, actual output and current operation are unverified.</small>'+
+     link('https://github.com/Syntaxswine/mineral-globe/blob/main/Vugg-ICPE.csv','Compare all 2510 entries')
+   }
+   if(v.mayotte){
+    const a=v.mayotte
+    html+='<p>'+esc(a.note)+'</p><small class="gold">'+esc(v.position)+'. Do not use this point for parcel identification.</small>'+
+      attr('Slide 18 · image pixel from upper left',a.pixel_x+' / '+a.pixel_y)+
+      '<small>Scale from coastline fit · '+a.metres_per_pixel.toFixed(1)+' m per pixel. '+a.holdout_edges+' of '+a.holdout_attempts+
+      ' test locations had a detectable shore edge. 90% of these offsets were within '+a.holdout_p90_m+' m. This measures map alignment only.</small>'+
+      link('https://github.com/Syntaxswine/mineral-globe/blob/main/Vugg-Mayotte.csv','See marker calculations')
    }
    if(v.lv){
     const m=v.lv,a=v.lvMap
@@ -349,7 +391,7 @@ const mineLayer=(()=>{
    html+=attr(v.source==='GA'?'Map legend group':'Source commodity list',v.raw)+attr('Project',v.project)+attr('Target group',v.target)+attr('Source extract',v.extract)+attr('Operation',method)+attr('Mining period',v.source==='SGU'?'':v.years)+attr('Deposit',v.deposit)+attr('Host rocks',v.rocks)
    for(const field of new Set(v.fields?.map(t=>t[0])||[]))html+=attr(field+' minerals',v.fields.filter(t=>t[0]===field).map(t=>t[1]).join(', '))
    html+=attr(v.source==='SGU'?'Included workings':'Other names',v.aliases)+'<small>'+esc(v.locator)+'</small>'+link(v.url,v.source==='BRE'||v.sourceRow&&!v.url.includes('/query?')&&!v.url.includes('I1103_index')?'Source inventory':'Original record')
-   if(v.sourceRow||['CVC','NSO','SA','SGU','BFC','BRE'].includes(v.source))html+='<br>'+link('https://syntaxswine.github.io/mineral-globe/#mine/'+id,'Link to this point')
+   if(v.sourceRow||['CVC','NSO','SA','SGU','BFC','BRE','ICPE','YTQ','CAF','COD'].includes(v.source))html+='<br>'+link('https://syntaxswine.github.io/mineral-globe/#mine/'+id,'Link to this point')
   }else if(d){
    const years=d.history.map(v=>v[0])
    html+='<em>'+esc(second||primary)+'</em><small>Facility products · '+esc(d.kind)+'</small>'+
@@ -437,6 +479,10 @@ const mineLayer=(()=>{
    $('mineMap').disabled=!found.length
    const context={
     CVC:'IGME 2009 · 1,434 historical stations. 265 share BDMIN metres and are omitted, 213 need a location check and 164 are indications. Nearby points may represent one working.',
+    CAF:'Source: IPIS – International Peace Information Service vzw · 360 sites. Partial field and remote surveys. Coordinates reflect the latest location only.',
+    COD:'Source: IPIS – International Peace Information Service vzw · 3,468 sites. Includes third-party reports. One border conflict remains off the map.',
+    ICPE:'France · September 2019. Facility locations with precise coordinate flags. Activities can have different statuses. Mineral and production unconfirmed.',
+    YTQ:'Mayotte · three green symbols digitized from slide 18. The northern quarry names cannot be individually assigned from this map.',
     LV:'Latvia · Yearbook facilities with an overlapping licence and extraction limit. The point identifies the area only.',
     GL:'Three Greenland study areas. Ivigtut has conflicting published coordinates. Points are approximate.',
     KUK:'Three historical tungsten workings. Markers are centres of study areas. No pit positions or current operating status.',
@@ -471,6 +517,8 @@ const mineLayer=(()=>{
    }
    $('mineHint').textContent=country.value.startsWith('@')?'Public primary positions strictly inside Natural Earth map units. Original country labels remain on each card.':same.value?'Only linked mineral fields count. The Spanish, Nova Scotia, Québec and Grand Est records are searchable through names and commodities. They are excluded from this mineral network filter.':
      context[feed.value]||'USGS status is historical. Annual figures can include estimates. A site listing alone cannot confirm recovery of each product.'
+   if(!$('mineHint').textContent.includes('Source: IPIS')&&found.some(i=>data.regional[data.rows[i][7]]?.survey))
+    $('mineHint').textContent+=' Source: IPIS – International Peace Information Service vzw.'
    showPage()
   }
   function restore(o){query.value=o.query;good.value=o.commodity;country.value=o.region;kind.value=o.kind;same.value=o.same;feed.value=o.source;update()}
@@ -547,7 +595,7 @@ const mineLayer=(()=>{
    note.hidden=!toggle.checked
    return spainView.open(data,review[1]||'ES-0414004',true)
   }
-  const id=/^#mine\/((?:ES|QCQ|QCN|QCM|FGE|SA|SGU|BFC|BRE|CVC|PTQ|KUK|GL|LV)-\d+|CAN-2025-\d{3}|NS[MO]-[A-Z0-9-]+)$/.exec(location.hash)?.[1]
+  const id=/^#mine\/((?:ES|QCQ|QCN|QCM|FGE|SA|SGU|BFC|BRE|CVC|PTQ|KUK|GL|LV|CAF|COD|ICPE|YTQ)-\d+|CAN-2025-\d{3}|NS[MO]-[A-Z0-9-]+)$/.exec(location.hash)?.[1]
   if(id)jump(id,true)
  }
  window.addEventListener('hashchange',followMine)

@@ -8,9 +8,15 @@ Spin the globe by dragging. Zoom with the wheel or two fingers. Gold dots show o
 
 ## World coverage and the Bukuka archive
 
+[Two archive leads at Bukuka](https://syntaxswine.github.io/mineral-globe/#bukuka) identify the 1955 reserve report and the mine’s records in Chita. [Six catalogue references](Vugg-Bukuka-catalogue.csv) document the search. A pit plan and the modern sample key remain outstanding.
+
+[Follow Pama-Drol from diamonds to a later gold report](https://syntaxswine.github.io/mineral-globe/#mine/CAF-00051), or [compare three surveys at Ruzirantaka](https://syntaxswine.github.io/mineral-globe/#mine/COD-00307). Source: IPIS – International Peace Information Service vzw. [Open data](https://ipisresearch.be/home/maps-data/open-data/) under [ODC-By 1.0](https://opendatacommons.org/licenses/by/1-0/). The [3,829 site IDs](Vugg-IPIS-sites.csv) connect to [8,333 field and remote reports](Vugg-IPIS-visits.csv). One point is held for a border check. Use the IPIS evidence filters to explore on-site coverage and 203 changes in primary mineral descriptions.
+
+[France and Mayotte](Vugg-methods.md#france-and-mayotte) add [2,078 historical regulatory locations](Vugg-ICPE.csv) and [three approximate quarry positions](Vugg-Mayotte.csv). The [northern basalt markers](https://syntaxswine.github.io/mineral-globe/#mine/YTQ-1) have unresolved operator identities.
+
 [Explore the 33 Latvian listings](https://syntaxswine.github.io/mineral-globe/#yearbook/LV) or inspect [Caunes](https://syntaxswine.github.io/mineral-globe/#mine/LV-2). The clay quarry appears under a different deposit name in the licence register. Compare both polygons and the [operator’s evidence](Vugg-methods.md#latvian-working-areas).
 
-[Compare source labels, map positions and yearbook records](https://syntaxswine.github.io/mineral-globe/#coverage). Of 249 countries and territories, **162** have a public inventory label, **170** have mapped interiors and **162** have 2024 yearbook listings. Kosovo has a separate supplemental row. The [country register](Vugg-country-coverage.csv) has **69** reference labels without evidence in any of the three views. None are marked complete.
+[Compare source labels, map positions and yearbook records](https://syntaxswine.github.io/mineral-globe/#coverage). Of 249 countries and territories, **164** have a public inventory label, **172** have mapped interiors and **162** have 2024 yearbook listings. Kosovo has a separate supplemental row. The [country register](Vugg-country-coverage.csv) has **68** reference labels without evidence in any of the three views. None are marked complete.
 
 [Search the 2024 USGS yearbook](https://syntaxswine.github.io/mineral-globe/#yearbook) by company, locality, commodity or facility ID. [7,964 commodity entries](Vugg-Yearbook.csv) cover 6,380 IDs. Two have reviewed positions in [Greenland](Vugg-Greenland.csv) and 14 in [Latvia](Vugg-Latvia.csv). The other 6,364 remain unplaced in this inventory. Compare [1,979 map exceptions](Vugg-point-review.csv) with the [selection and location rules](Vugg-methods.md#world-coverage-by-source-label).
 
@@ -107,7 +113,7 @@ Open **Check precursor broths** and pick a scenario. Every initial field has a f
 
 ## Coverage
 
-The public snapshot includes **263,495 mine and quarry records**, of which **114,660** have an identified country outside the US. One has no country. Survey coverage is uneven. Records can overlap across inventories. An abandoned or historic working may lack evidence of production. Blank commodities and dates remain unknown.
+The public snapshot includes **269,404 mine and quarry records**, of which **120,569** have an identified country outside the US. One has no country. Survey coverage is uneven. Records can overlap across inventories. An abandoned or historic working may lack evidence of production. Blank commodities and dates remain unknown.
 
 There are **280 reviewed growth observations across 134 mineral pairs and 52 records**. Each arrow has a local scope. A plus sign leaves the order unresolved. Some claims share a source passage. The 529 growth links include 245 rows with an identifiable host stage. Trapping can occur after host growth. No simulator recipes were changed.
 

@@ -129,6 +129,8 @@ def generate():
     victoria.register(put,links)
     workings.register(put,links)
     mine_surveys.register(put)
+    import field_registers
+    field_registers.register(put,mine_surveys.table,records)
     print(Counter(r['source'] for r in records.values()),exclusions)
     return records
 def finish(accepted):
