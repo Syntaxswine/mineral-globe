@@ -1,5 +1,16 @@
 """Frozen inputs to the regional inventories and Spanish survey reviews."""
 INPUTS = {
+    "literature/islands/dmq10.pdf": "https://nora.nerc.ac.uk/id/eprint/14554/1/DMQ_2010.pdf",
+    "literature/islands/dmq20.pdf": "https://www.bgs.ac.uk/mineralsuk/download/directory-of-mines-and-quarries-2020/?wpdmdl=486",
+    "literature/islands/iom.html": "https://webapps.bgs.ac.uk/memoirs/docs/B06265.html",
+    "literature/islands/jersey89.html": "https://webapps.bgs.ac.uk/memoirs/docs/B01754.html",
+    "literature/islands/man13.pdf": "https://www.iapetusgeo.com/_files/ugd/783771_a0451ca959164c24a2955178fbcfef98.pdf",
+    "literature/islands/gp-dir.html": "https://www.guadeloupe.developpement-durable.gouv.fr/les-carrieres-autorisees-a1201.html",
+    "literature/islands/gp2015.jpg": "https://www.guadeloupe.developpement-durable.gouv.fr/IMG/jpg/Carrieres_V3.jpg",
+    "literature/islands/gp23.pdf": "https://www.guadeloupe.developpement-durable.gouv.fr/IMG/pdf/2023-_liste_des_carrieres_autorisee_gpe-2_5_.pdf",
+    "literature/islands/gp14.pdf": "https://www.guadeloupe.developpement-durable.gouv.fr/IMG/pdf/2014-06-27_AM_PEX_de_Petit_Havre.pdf",
+    "literature/islands/gp-communes.json": "https://geo.api.gouv.fr/departements/971/communes?format=geojson&geometry=contour",
+    "literature/islands/buk-info.html": "https://nedradv.ru/nedradv/ru/find_place?obj=82e0738e5eece7020df2249a67e117c1",
     "literature/phosphate/OF02-156A.xls": "https://pubs.usgs.gov/of/2002/0156/OF02-156A.xls",
     "literature/phosphate/OF02-156B.xls": "https://pubs.usgs.gov/of/2002/0156/OF02-156B.xls",
     "literature/phosphate/phos.met": "https://pubs.usgs.gov/of/2002/0156/phos.met",

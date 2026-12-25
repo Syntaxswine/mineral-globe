@@ -8,7 +8,7 @@ from collections import Counter,defaultdict
 def verify(data,rows,table):
     sources={r['file']:r for r in table('Vugg-regional-sources.csv')}
     reg=data['regional']
-    assert table('Vugg-Bukuka-catalogue.csv')==data['findingAids'] and len(data['findingAids'])==6
+    assert table('Vugg-Bukuka-catalogue.csv')==data['findingAids'] and len(data['findingAids'])==7
     for aid in data['findingAids']:
         assert aid['sha256']==sources[aid['file']]['sha256'] and aid['url']==sources[aid['file']]['input_or_query']
     if '--sources' in sys.argv:

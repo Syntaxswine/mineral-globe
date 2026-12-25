@@ -110,6 +110,9 @@ with (out/'Vugg-mines.csv').open('w',encoding='utf-8-sig',newline='') as f, (out
             import phosphate
             n=int(code[3:])
             assert (x,y)==phosphate.LANDMARKS[n][:2] if n in phosphate.LANDMARKS else phosphate.inside(alias,x,y)
+        elif src=='ISL':
+            # islands.register independently checks the finer map units.
+            assert code.startswith('ISL-') and len(pts)==1
         elif not plausible(alias,pts):
             held.append([src,code,name,country,json.dumps(pts),url,'Country check over 0.5 degrees'])
             reasons[(src if local else 'MRDS' if src=='USGS MRDS' else 'WU')+' country check']+=1
@@ -188,9 +191,9 @@ assert any(r[2]=='Escondida' and r[3]=='Chile' and 'Copper' in r[5] for r in row
 assert any(r[2]=='Tronoh Mine' and r[4]=='Tin' for r in rows)
 with (out/'Vugg-mine-coverage.csv').open('w',encoding='utf-8-sig',newline='') as f:
     w=csv.writer(f)
-    w.writerow('region_label MRDS_producer_at_entry MRDS_past_producer WU_annual_mined_tonnes WU_other_annual mapped_positions no_commodity BC NODD WA BC_with_annual_subset ON QLD PE TAS WLS AFR MEA LAC ASI EUR NEU VIC IEQ GA PL ES QCQ QCN QCM FGE SGU BFC BRE SA NSM CAN CVC PTQ KUK GL LV CAF COD ICPE YTQ PH'.split())
+    w.writerow('region_label MRDS_producer_at_entry MRDS_past_producer WU_annual_mined_tonnes WU_other_annual mapped_positions no_commodity BC NODD WA BC_with_annual_subset ON QLD PE TAS WLS AFR MEA LAC ASI EUR NEU VIC IEQ GA PL ES QCQ QCN QCM FGE SGU BFC BRE SA NSM CAN CVC PTQ KUK GL LV CAF COD ICPE YTQ PH ISL'.split())
     for region,c in sorted(places.items()):
-        w.writerow([region or 'Unspecified',*[c[k] for k in ('Producer','Past Producer','Mined tonnes','Other annual data','positions','unlisted','BC','NODD','WA','BC annual','ON','QLD','PE','TAS','WLS','AFR','MEA','LAC','ASI','EUR','NEU','VIC','IEQ','GA','PL','ES','QCQ','QCN','QCM','FGE','SGU','BFC','BRE','SA','NSM','CAN','CVC','PTQ','KUK','GL','LV','CAF','COD','ICPE','YTQ','PH')]])
+        w.writerow([region or 'Unspecified',*[c[k] for k in ('Producer','Past Producer','Mined tonnes','Other annual data','positions','unlisted','BC','NODD','WA','BC annual','ON','QLD','PE','TAS','WLS','AFR','MEA','LAC','ASI','EUR','NEU','VIC','IEQ','GA','PL','ES','QCQ','QCN','QCM','FGE','SGU','BFC','BRE','SA','NSM','CAN','CVC','PTQ','KUK','GL','LV','CAF','COD','ICPE','YTQ','PH','ISL')]])
 with (out/'Vugg-mine-review.csv').open('w',encoding='utf-8-sig',newline='') as f:
     w=csv.writer(f)
     w.writerow('source id name country points_lon_lat source_url reason'.split())
@@ -207,7 +210,7 @@ manifest=dict(source_sha256=sources,urls=[mrds,doi],records=len(rows),sites_with
               exclusions=reasons,counts=counts,annual_fields=Counter(v[1] for v in history),
               US=places['United States'],unknown=places[''],annual_countries=len(set(d['country'] for d in details.values())),
               years=[min(v[0] for v in history),max(v[0] for v in history)],annual_rows=len(history),
-              export_sha256={p.name:sha(p) for mask in ['Vugg-mine*.csv','Vugg-BC-production.csv','Vugg-regional-*.csv','Vugg-Peru-production.csv','Vugg-facilities.csv','Vugg-Ireland.csv','Vugg-Australia.csv','Vugg-workings.csv','Vugg-workings-review.csv','Vugg-France.csv','Vugg-Sweden.csv','Vugg-Sweden-sources.csv','Vugg-Spain-review.csv','Vugg-Spain-surveys.csv','Vugg-Castilla-Leon.csv','Vugg-Cantabrian.csv','Vugg-Spain-leads.csv','Vugg-Ayala.csv','Vugg-Spain-overlaps.csv','Vugg-Kukulbey-mines.csv','Vugg-Bukuka-trace.csv','Vugg-Kukulbey.csv','Vugg-country-coverage.csv','Vugg-Greenland.csv','Vugg-Latvia.csv','Vugg-IPIS-sites.csv','Vugg-IPIS-visits.csv','Vugg-ICPE.csv','Vugg-Mayotte.csv','Vugg-phosphate.csv','Vugg-phosphate-studies.csv','Vugg-phosphate-links.csv','Vugg-Bukuka-catalogue.csv','Vugg-Latvia-areas.csv','Vugg-Yearbook.csv','Vugg-point-review.csv','Vugg-Ivigtut.csv','Vugg-Portugal.csv','Vugg-CVC-workings.csv','Vugg-Canada-900A.csv','Vugg-Nova-Scotia.csv','Vugg-Nova-openings.csv','Vugg-Spain-UTM.csv','Vugg-South-Australia.csv'] for p in out.glob(mask)})
+              export_sha256={p.name:sha(p) for mask in ['Vugg-mine*.csv','Vugg-BC-production.csv','Vugg-regional-*.csv','Vugg-Peru-production.csv','Vugg-facilities.csv','Vugg-Ireland.csv','Vugg-Australia.csv','Vugg-workings.csv','Vugg-workings-review.csv','Vugg-France.csv','Vugg-Sweden.csv','Vugg-Sweden-sources.csv','Vugg-Spain-review.csv','Vugg-Spain-surveys.csv','Vugg-Castilla-Leon.csv','Vugg-Cantabrian.csv','Vugg-Spain-leads.csv','Vugg-Ayala.csv','Vugg-Spain-overlaps.csv','Vugg-Kukulbey-mines.csv','Vugg-Bukuka-trace.csv','Vugg-Kukulbey.csv','Vugg-country-coverage.csv','Vugg-Greenland.csv','Vugg-Latvia.csv','Vugg-IPIS-sites.csv','Vugg-IPIS-visits.csv','Vugg-ICPE.csv','Vugg-Mayotte.csv','Vugg-islands.csv','Vugg-Manx-fluids.csv','Vugg-Manx-growth.csv','Vugg-phosphate.csv','Vugg-phosphate-studies.csv','Vugg-phosphate-links.csv','Vugg-Bukuka-catalogue.csv','Vugg-Latvia-areas.csv','Vugg-Yearbook.csv','Vugg-point-review.csv','Vugg-Ivigtut.csv','Vugg-Portugal.csv','Vugg-CVC-workings.csv','Vugg-Canada-900A.csv','Vugg-Nova-Scotia.csv','Vugg-Nova-openings.csv','Vugg-Spain-UTM.csv','Vugg-South-Australia.csv'] for p in out.glob(mask)})
 Path('mine-manifest.json').write_text(json.dumps(manifest,indent=2)+'\n',encoding='utf8')
 import field_registers
 payload=dict(**comparisons,phLinks=phLinks,phosphateStudies=phosphate.readings(),findingAids=field_registers.bukuka_aids(),kuk=kukulbey.fluids(),trace=kukulbey.trace(),cvc=regional.workings.cvc_rows,survey86=regional.workings.survey_rows,cyl=regional.workings.card_rows,

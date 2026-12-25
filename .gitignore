@@ -158,6 +158,11 @@
 !/Vugg-IPIS-sites.csv
 !/Vugg-ICPE.csv
 !/Vugg-Mayotte.csv
+!/Vugg-islands.csv
+!/Vugg-Manx-fluids.csv
+!/Vugg-Manx-growth.csv
+!/source/occurrences/islands.py
+!/source/occurrences/check_islands.py
 !/Vugg-phosphate.csv
 !/Vugg-phosphate-links.csv
 !/Vugg-phosphate-studies.csv

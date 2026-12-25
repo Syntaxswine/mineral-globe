@@ -79,7 +79,7 @@ const mineResearch=(()=>{
     '<p>Catalogue leads only. The stop decision, last ore production and administrative liquidation may have different dates.</p>'+
     data.findingAids.map(a=>'<article><strong>'+esc(a.reference)+'</strong>'+link(a.url,a.locator)+
      '<p>'+esc(a.finding)+'</p><small>'+esc(a.qualification)+'</small></article>').join('')+
-    link(docs+'Vugg-Bukuka-catalogue.csv','Check six catalogue references')+'</details>'+
+    link(docs+'Vugg-Bukuka-catalogue.csv','Check seven catalogue references')+'</details>'+
     data.trace.filter(r=>['Bukuka • pits 18 and 19','3/56','56077 • 1953','Buk-4','Bukuka'].includes(r.item)&&r.locator!=='p. 93 • Fig. 1 II').map(cite).join('')+
     '<details><summary>All '+data.trace.length+' archival entries</summary>'+data.trace.map(cite).join('')+'</details>'+
     link(docs+'Vugg-Bukuka-trace.csv','Archive register'):'')+

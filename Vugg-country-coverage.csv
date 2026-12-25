@@ -87,10 +87,10 @@ GI,Gibraltar,,0,0,,No rows,country-list,0,0,0,0,0
 GR,Greece,Greece,81,0,EUR 42 · MRDS 39,Multiple inventories,country-list,76,32,37,0,32
 GL,Greenland,Greenland,3,0,GL 3,Single inventory,country-list,6,2,3,2,0
 GD,Grenada,,0,0,,No rows,country-list,0,0,0,0,0
-GP,Guadeloupe,,0,0,,No rows,country-list,0,0,0,0,0
+GP,Guadeloupe,Guadeloupe,4,0,ISL 4,Single inventory,country-list,2,0,0,0,0
 GU,Guam,,0,0,,No rows,country-list,0,0,0,0,0
 GT,Guatemala,Guatemala,108,0,MRDS 103 · LAC 3 · WU 2,Multiple inventories,country-list,106,6,8,0,6
-GG,Guernsey,,0,0,,No rows,country-list,0,0,0,0,0
+GG,Guernsey,Guernsey,1,0,ISL 1,Single inventory,country-list,1,0,0,0,0
 GN,Guinea,Guinea,28,0,MRDS 16 · AFR 7 · WU 5,Multiple inventories,country-list,28,13,13,0,13
 GW,Guinea-Bissau,,0,0,,No rows,country-list,0,0,0,0,0
 GY,Guyana,Guyana,436,0,MRDS 424 · LAC 10 · WU 2,Multiple inventories,country-list,439,19,20,0,19
@@ -106,12 +106,12 @@ ID,Indonesia,Indonesia,133,0,WU 62 · MRDS 42 · ASI 29,Multiple inventories,cou
 IR,"Iran, Islamic Republic of",Iran,295,0,MRDS 173 · MEA 122,Multiple inventories,country-list,293,108,128,0,108
 IQ,Iraq,Iraq,22,0,MRDS 19 · MEA 2 · PH 1,Multiple inventories,country-list,22,4,4,0,4
 IE,Ireland,Ireland,230,42,IEQ 211 · MRDS 12 · WU 3 · EUR 3 · PH 1,Multiple inventories,country-list,226,5,8,0,5
-IM,Isle of Man,,0,0,,No rows,country-list,0,0,0,0,0
+IM,Isle of Man,Isle of Man,28,2,ISL 28,Single inventory,country-list,23,0,0,0,0
 IL,Israel,Israel,16,2,MRDS 11 · PH 4 · MEA 1,Multiple inventories,country-list,10,21,21,0,21
 IT,Italy,Italy,106,0,MRDS 68 · EUR 38,Multiple inventories,country-list,104,27,36,0,27
 JM,Jamaica,Jamaica,183,0,MRDS 177 · WU 3 · LAC 3,Multiple inventories,country-list,179,7,7,0,7
 JP,Japan,Japan,260,0,MRDS 230 · ASI 29 · PH 1,Multiple inventories,country-list,253,45,46,0,45
-JE,Jersey,,0,0,,No rows,country-list,0,0,0,0,0
+JE,Jersey,Jersey,3,0,ISL 3,Single inventory,country-list,3,0,0,0,0
 JO,Jordan,Jordan,17,0,MRDS 7 · MEA 6 · PH 4,Multiple inventories,country-list,17,45,47,0,45
 KZ,Kazakhstan,Kazakhstan,196,0,MRDS 94 · NEU 69 · WU 26 · PH 7,Multiple inventories,country-list,194,168,193,0,168
 KE,Kenya,Kenya,17,0,AFR 9 · MRDS 8,Multiple inventories,country-list,16,16,20,0,16

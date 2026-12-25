@@ -20,7 +20,7 @@ def regions():
     import pyogrio, shapely as sh
     meta,_,geo,attrs=pyogrio.raw.read('/vsizip/'+Path('ne-units.zip').resolve().as_posix(),columns=['ISO_A2_EH'])
     assert meta['crs']=='EPSG:4326'
-    land={k:sh.union_all(sh.from_wkb(geo[attrs[0]==k])) for k in ['CF','CD','FR','YT']}
+    land={k:sh.union_all(sh.from_wkb(geo[attrs[0]==k])) for k in ['CF','CD','FR','YT','JE','GG','IM','GP']}
     for g in land.values():sh.prepare(g)
     return land
 
@@ -173,7 +173,9 @@ def bukuka_aids():
     out=[]
     def add(file,section,uid,terms,summary,limit):
         text=Path(file).read_text('utf8')
-        if section=='history':
+        if section=='Горно-геологические условия':
+            part,=[p for p in text.splitlines() if '7858' in p and '1344' in p]
+        elif section=='history':
             part,=[p for p in re.findall(r'<p>(.*?)</p>',text,re.S) if '23 февраля' in p]
         else:
             rows=re.findall(r'<tr\b[^>]*>(.*?)</tr>',text,re.S)
@@ -181,12 +183,16 @@ def bukuka_aids():
             part=rows[section-1]
         flat=' '.join(html.unescape(re.sub(r'<[^>]*>',' ',part)).split())
         assert all(key in flat for key in terms),(file,section)
-        out.append(dict(reference=uid,locator='История' if section=='history' else 'HTML table row '+str(section),
+        out.append(dict(reference=uid,locator=section if isinstance(section,str) and section!='history' else 'История' if section=='history' else 'HTML table row '+str(section),
                         finding=summary,qualification=limit,url=INPUTS[file],file=file,sha256=digest(file),
                         text_sha256=hashlib.sha256(flat.encode('utf8')).hexdigest()))
     add('buk-report.html',2,'Росгеолфонд · 309229 / 1955',['309229','Щеголихин','Яцевило','Букукинского','1.07.1955','M-50-30'],
         'Yu. I. Shchegolikhin and V. V. Yatsevilo • GKZ wolframite reserve calculation as of 1 July 1955 • sheet M-50-30.',
         'Catalogue only. Seek drawings and sections, if present. This predates the 1964 publication and cannot identify the modern samples.')
+    add('literature/islands/buk-info.html','Горно-геологические условия','Недра ДВ · 7858 / ГКЗ 1344',
+        ['Щеголихин','Яцевило','1 июля 1955','инв. № 7858','протокол № 1344 от 23.08.1956'],
+        'A second index cites inventory 7858 and USSR GKZ approval protocol 1344 of 23 August 1956. Authors, subject and reserve date suggest the report catalogued as 309229.',
+        'Secondary synopsis. The inventory system is unspecified. Seek annexed plans under both numbers. No pit or sample key verified.')
     add('buk-fund.html','history','ГАЗК · Р-153',['23 февраля 1960','июне 1960','Букука'],
         'The regional finding aid dates the decision to stop mining to 23 February 1960 and liquidation to June 1960.',
         'Administrative milestones. The last extraction date and the conflicting 1959 closure account are unresolved.')

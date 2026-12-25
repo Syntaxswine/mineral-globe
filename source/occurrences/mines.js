@@ -5,7 +5,7 @@ const mineLayer=(()=>{
  const DOI='https://doi.org/10.5281/zenodo.7369478'
  const norm=t=>String(t).normalize('NFD').replace(/\p{M}/gu,'').toLowerCase()
  const empty=()=>({query:'',commodity:'',region:'',kind:'',same:'',source:''})
- const inventories={'':'All mine sources',PH:'World · USGS phosphate review',CAF:'Central African Republic · IPIS',COD:'DR Congo · IPIS',ICPE:'France · 2019 quarry register',YTQ:'Mayotte · 2024 quarry map',LV:'Latvia · yearbook areas',GL:'Greenland · survey references',KUK:'Russia · Kukulbey tungsten mines',PTQ:'Portugal · DGEG quarry licences',CVC:'Spain · Basque-Cantabrian survey',CAN:'Canada · NRCan 900A',NSM:'Nova Scotia · producers',NSO:'Nova Scotia · abandoned openings',SA:'South Australia · SARIG',SGU:'Sweden · SGU ore history',BFC:'France · Bourgogne-Franche-Comté',BRE:'France · Brittany',ES:'Spain · IGME BDMIN',QCQ:'Québec · SIGÉOM quarries',QCN:'Québec · SIGÉOM nonmetal mines',QCM:'Québec · SIGÉOM metallic ore bodies',FGE:'France · Grand Est quarries',PL:'Poland · Machów study',GA:'Australia · Geoscience Australia',AFR:'Africa · USGS',ASI:'Asia & Pacific · USGS',EUR:'Europe · USGS',NEU:'Northern & Central Eurasia · USGS',LAC:'Latin America & Canada · USGS',MEA:'Middle East · USGS',BC:'BC MINFILE',IEQ:'Ireland · GSI quarries',VIC:'Victoria · MINSITE',TAS:'Tasmania MRT',WLS:'Wales · NRW',ON:'Ontario OMI',PE:'Peru INGEMMET',QLD:'Queensland MINOCC',WA:'WA MINEDEX',NODD:'Nordic surveys',MRDS:'USGS MRDS',WU:'Jasansky et al.'}
+ const inventories={'':'All mine sources',ISL:'Islands · Man, Channel Islands & Guadeloupe',PH:'World · USGS phosphate review',CAF:'Central African Republic · IPIS',COD:'DR Congo · IPIS',ICPE:'France · 2019 quarry register',YTQ:'Mayotte · 2024 quarry map',LV:'Latvia · yearbook areas',GL:'Greenland · survey references',KUK:'Russia · Kukulbey tungsten mines',PTQ:'Portugal · DGEG quarry licences',CVC:'Spain · Basque-Cantabrian survey',CAN:'Canada · NRCan 900A',NSM:'Nova Scotia · producers',NSO:'Nova Scotia · abandoned openings',SA:'South Australia · SARIG',SGU:'Sweden · SGU ore history',BFC:'France · Bourgogne-Franche-Comté',BRE:'France · Brittany',ES:'Spain · IGME BDMIN',QCQ:'Québec · SIGÉOM quarries',QCN:'Québec · SIGÉOM nonmetal mines',QCM:'Québec · SIGÉOM metallic ore bodies',FGE:'France · Grand Est quarries',PL:'Poland · Machów study',GA:'Australia · Geoscience Australia',AFR:'Africa · USGS',ASI:'Asia & Pacific · USGS',EUR:'Europe · USGS',NEU:'Northern & Central Eurasia · USGS',LAC:'Latin America & Canada · USGS',MEA:'Middle East · USGS',BC:'BC MINFILE',IEQ:'Ireland · GSI quarries',VIC:'Victoria · MINSITE',TAS:'Tasmania MRT',WLS:'Wales · NRW',ON:'Ontario OMI',PE:'Peru INGEMMET',QLD:'Queensland MINOCC',WA:'WA MINEDEX',NODD:'Nordic surveys',MRDS:'USGS MRDS',WU:'Jasansky et al.'}
  const source=r=>data.regional[r[7]]?.source||(data.details[r[7]]?'WU':'MRDS')
  if(publicAtlas)for(const k of ['BC','ON','NODD'])delete inventories[k]
  const evidence={'':'Any evidence',surveyOn:'IPIS · includes on-site',surveyOff:'IPIS · remote only',surveyChange:'IPIS · different primary minerals',annual:'Annual data',mined:'Ore or coal tonnes mined',other:'Other annual streams',reported:'Peru production entries',producer:'Producer / operating at entry',past:'Past producer at entry',closed:'Closed at entry',historic:'Historical · SGU',oreRecord:'Positive ore tonnage · SGU',abandoned:'Abandoned at entry',care:'Care and maintenance',disused:'Disused (Wales)'}
@@ -54,7 +54,7 @@ const mineLayer=(()=>{
   commodityNames=Array.from(goods.entries()).sort((a,b)=>a[1].localeCompare(b[1]))
   words=rows.map(r=>{
    const v=data.regional[r[7]]
-   return norm([r[2],r[3],r[9],r[7],r[4],r[5],r[6],r[10],r[11],data.details[r[7]]?.aliases,v?.aliases,v?.nsMinerals,v?.phosphate?.minerals,v?.phosphate?.deposit_type,v?.phosphate?.mrds,v?.phosphate?.masmils,data.survey86[r[7]]?.note,v?.products,v?.bss,v?.saGrid&&[r[8],v.saOre,v.saHost,v.saDistrict,v.saMajor,v.locator].join(' '),v?.district,v?.oreForm,v?.hostAge,v?.mineralAge,v?.project,v?.target,v?.deposit,v?.raw,v?.locality,v?.sourceRow?[v.uses,v.geode,v.unit,v.ageLow,v.ageHigh,v.locator,v.body,v.references,v.material,v.position,r[8],stateLabel(v,r[6])].join(' '):'',v?.facility&&v.dated,v?.facility?.map(t=>t[3]).join(' '),v?.fields?.map(t=>t[1]).join(' ')].join(' '))
+   return norm([r[2],r[3],r[9],r[7],r[4],r[5],r[6],r[10],r[11],data.details[r[7]]?.aliases,v?.aliases,v?.nsMinerals,v?.island?.map(t=>t.grid_or_pixel),v?.phosphate?.minerals,v?.phosphate?.deposit_type,v?.phosphate?.mrds,v?.phosphate?.masmils,data.survey86[r[7]]?.note,v?.products,v?.bss,v?.saGrid&&[r[8],v.saOre,v.saHost,v.saDistrict,v.saMajor,v.locator].join(' '),v?.district,v?.oreForm,v?.hostAge,v?.mineralAge,v?.project,v?.target,v?.deposit,v?.raw,v?.locality,v?.sourceRow?[v.uses,v.geode,v.unit,v.ageLow,v.ageHigh,v.locator,v.body,v.references,v.material,v.position,r[8],stateLabel(v,r[6])].join(' '):'',v?.facility&&v.dated,v?.facility?.map(t=>t[3]).join(' '),v?.fields?.map(t=>t[1]).join(' ')].join(' '))
   })
   owner=new Int32Array(rows.length+extra.length)
   vectors=new Float32Array(owner.length*3)
@@ -222,6 +222,40 @@ const mineLayer=(()=>{
     if(data.cvc.overlaps[id])html+='<button class="mineAction" data-overlap="'+id+'">Compare nearby records'+(id==='CVC-1115'?' &amp; historical maps':'')+' ↗</button>'
     for(const a of Object.values(data.cvc.reviews))if('CVC-'+a.station===id)
      html+='<button class="mineAction" data-lead="'+a.site_id+'">Compare disputed '+a.site_id+' ↗</button>'
+   }
+   if(v.island){
+    const base='https://github.com/Syntaxswine/mineral-globe/blob/main/Vugg-'
+    html+='<p class="mineRegional">'+esc(id)+' · survey history</p>'
+    for(const a of v.island){
+     html+='<small class="'+(a.decision==='held'?'gold':'')+'">'+
+      esc([a.status,a.grid_or_pixel,a.display==='yes'?'displayed':a.decision==='held'?'withheld':'comparison'].join(' · '))+
+      (a.note?'<br>'+esc(a.note):'')+'</small>'+link(a.url,a.locator)
+    }
+    if(v.island.filter(t=>t.decision==='plotted').length>1)
+     html+='<small>Probable match by name, material and grid. Continuity of operation is unverified.</small>'
+    html+='<p>'+link(base+'islands.csv','All references and withheld locations')+'</p>'
+    const readings=v.manx.filter(t=>t.host),sequence=v.manx.filter(t=>t.earlier)
+    if(v.manx.length){
+     html+='<p class="mineRegional">Evidence from the surrounding geology</p><small class="gold">'+
+      esc(id==='ISL-34'?'The lower foreshore at SC 243679 is separate from this quarry. Stages describe the breccia.':'Locality comparison only. No sample is assigned to this working.')+'</small>'
+     if(sequence.length)html+='<details class="phStudy" open><summary>Growth and alteration · '+sequence.length+' observations</summary>'+
+      sequence.map(t=>'<p>'+esc(t.earlier+' → '+t.later)+'</p><small>'+esc(t.basis)+'</small>'+link(t.url,t.author+' · '+t.locator)).join('')+
+      '<p>'+link(base+'Manx-growth.csv','Review all growth observations')+'</p></details>'
+     if(readings.length){
+      html+='<small>Th is homogenization temperature. Salt values are NaCl equivalents. Range endpoints are unpaired. Secondary fluids may be much younger.</small>'
+      if(id==='ISL-34')html+='<small class="gold">Quartz pods · the 2015 synthesis gives different temperature limits. The two studies overlap.</small>'
+      for(const t of readings){
+       html+='<details class="phStudy manxFluid"><summary>'+esc(t.stage+' · '+t.host+' · '+t.wt_pct_NaCl_eq+' wt%')+'</summary>'+
+        '<p>'+esc(t.population+' · '+t.timing)+'</p>'+
+        attr('Th',t.Th_C+' °C'+(t.n_Th?' · n = '+t.n_Th:''))+
+        (t.Tm_ice_C?attr('Ice melting',t.Tm_ice_C+' °C'+(t.n_ice?' · n = '+t.n_ice:'')):'')+
+        attr('Salinity',t.wt_pct_NaCl_eq+' wt% NaCl eq.')+attr('Carbonic phase',t.carbonic_phase)+
+        '<small>'+esc(t.id+' · '+t.method)+'</small><small class="gold">'+esc(t.qualification)+'</small>'+
+        link(t.url,t.author+' · '+t.locator)+' · '+link('https://doi.org/'+t.doi,'DOI')+'</details>'
+      }
+      html+='<p>'+link(base+'Manx-fluids.csv','All Manx populations and source limits')+'</p>'
+     }
+    }
    }
    if(v.phosphate){
     const p=v.phosphate,n=p.sheet_row
@@ -437,7 +471,7 @@ const mineLayer=(()=>{
    html+=attr(v.source==='GA'?'Map legend group':'Source commodity list',v.raw)+attr('Project',v.project)+attr('Target group',v.target)+attr('Source extract',v.extract)+attr('Operation',method)+attr('Mining period',v.source==='SGU'?'':v.years)+attr('Deposit',v.deposit)+attr('Host rocks',v.rocks)
    for(const field of new Set(v.fields?.map(t=>t[0])||[]))html+=attr(field+' minerals',v.fields.filter(t=>t[0]===field).map(t=>t[1]).join(', '))
    html+=attr(v.source==='SGU'?'Included workings':'Other names',v.aliases)+'<small>'+esc(v.locator)+'</small>'+link(v.url,v.source==='BRE'||v.sourceRow&&!v.url.includes('/query?')&&!v.url.includes('I1103_index')?'Source inventory':'Original record')
-   if(v.sourceRow||['CVC','NSO','SA','SGU','BFC','BRE','ICPE','YTQ','CAF','COD'].includes(v.source))html+='<br>'+link('https://syntaxswine.github.io/mineral-globe/#mine/'+id,'Link to this point')
+   if(v.sourceRow||['CVC','NSO','SA','SGU','BFC','BRE','ICPE','YTQ','ISL','CAF','COD'].includes(v.source))html+='<br>'+link('https://syntaxswine.github.io/mineral-globe/#mine/'+id,'Link to this point')
   }else if(d){
    const years=d.history.map(v=>v[0])
    html+='<em>'+esc(second||primary)+'</em><small>Facility products · '+esc(d.kind)+'</small>'+
@@ -529,6 +563,7 @@ const mineLayer=(()=>{
     COD:'Source: IPIS – International Peace Information Service vzw · 3,468 sites. Includes third-party reports. One border conflict remains off the map.',
     ICPE:'France · September 2019. Facility locations with precise coordinate flags. Activities can have different statuses. Mineral and production unconfirmed.',
     PH:'USGS OF 02-156 · reported mining or output. Approximate positions. Three markers use independent survey landmarks. Evidence ranges from deposit to district.',
+    ISL:'Island surveys · approximate positions. The Manx evidence panels compare nearby geology. Guadeloupe uses the 2014 production map.',
     YTQ:'Mayotte · three green symbols digitized from slide 18. The northern quarry names cannot be individually assigned from this map.',
     LV:'Latvia · Yearbook facilities with an overlapping licence and extraction limit. The point identifies the area only.',
     GL:'Three Greenland study areas. Ivigtut has conflicting published coordinates. Points are approximate.',
@@ -643,7 +678,7 @@ const mineLayer=(()=>{
    note.hidden=!toggle.checked
    return spainView.open(data,review[1]||'ES-0414004',true)
   }
-  const id=/^#mine\/((?:ES|QCQ|QCN|QCM|FGE|SA|SGU|BFC|BRE|CVC|PTQ|KUK|GL|LV|CAF|COD|ICPE|YTQ|PH)-\d+|CAN-2025-\d{3}|NS[MO]-[A-Z0-9-]+)$/.exec(location.hash)?.[1]
+  const id=/^#mine\/((?:ES|QCQ|QCN|QCM|FGE|SA|SGU|BFC|BRE|CVC|PTQ|KUK|GL|LV|CAF|COD|ICPE|YTQ|PH|ISL)-\d+|CAN-2025-\d{3}|NS[MO]-[A-Z0-9-]+)$/.exec(location.hash)?.[1]
   if(id)jump(id,true)
  }
  window.addEventListener('hashchange',followMine)

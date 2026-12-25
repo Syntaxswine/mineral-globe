@@ -315,6 +315,17 @@ vic-minsite.geojson,ad510f76554f9664a5e7dd7034d5c52957861e830bdc31971e8bb8c341ab
 vic-minsite-5000.geojson,592b9a1b8d43344ca3dac313fec0c962a77bd3854c4c8722d951080a8e03df6b,6617876,https://opendata.maps.vic.gov.au/geoserver/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=open-data-platform%3Aminsite&outputFormat=application%2Fjson&srsName=EPSG%3A4326&count=20000&sortBy=siteid&startIndex=5000
 vic-minsite-10000.geojson,392ba800626b7dcf96c563aa1840ba6164140ad63294d53fc7c5172ccae305b8,6575268,https://opendata.maps.vic.gov.au/geoserver/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=open-data-platform%3Aminsite&outputFormat=application%2Fjson&srsName=EPSG%3A4326&count=20000&sortBy=siteid&startIndex=10000
 vic-minsite-15000.geojson,b40d4d688e883be551e7ef7225674e41dc88b9a73a271e730157d6b09e322cbe,4965280,https://opendata.maps.vic.gov.au/geoserver/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=open-data-platform%3Aminsite&outputFormat=application%2Fjson&srsName=EPSG%3A4326&count=20000&sortBy=siteid&startIndex=15000
+literature/islands/dmq10.pdf,05d9642f003b5ae6c3f226545c76f7cc44b45fd3a52a9981744cd0387dbefca0,5603908,https://nora.nerc.ac.uk/id/eprint/14554/1/DMQ_2010.pdf
+literature/islands/dmq20.pdf,80cb7c9bc2a7daa53561d43d35f9bee74ed3a22afc68e36b8c582c372d68e592,10983812,https://www.bgs.ac.uk/mineralsuk/download/directory-of-mines-and-quarries-2020/?wpdmdl=486
+literature/islands/iom.html,a0c8237c5ea1d63305b999a5496739548c919f62227bf16a606407c3fffa620b,883272,https://webapps.bgs.ac.uk/memoirs/docs/B06265.html
+literature/islands/jersey89.html,1ed12ce9ed04f8f8db4dd161e8438cc2546bc3c2f4a078d7b749358805432f25,313429,https://webapps.bgs.ac.uk/memoirs/docs/B01754.html
+literature/islands/man13.pdf,12a7f6e80d029b3d620b6c72c5d16cf6926fcce8c4864b830852167efcfa8c51,10885096,https://www.iapetusgeo.com/_files/ugd/783771_a0451ca959164c24a2955178fbcfef98.pdf
+literature/islands/gp-dir.html,b74655bd32b83f660fe776737d7d7f2d9c367eebdb93499e2977821e637ae68e,67315,https://www.guadeloupe.developpement-durable.gouv.fr/les-carrieres-autorisees-a1201.html
+literature/islands/gp2015.jpg,7baf321164eb54cd3df551ca9df55dee33182b87573938f8fab3411ef5d8f376,130241,https://www.guadeloupe.developpement-durable.gouv.fr/IMG/jpg/Carrieres_V3.jpg
+literature/islands/gp23.pdf,eed7c2b378bb74781503dd47806062e86b23e0296888e66506d3d73061e18ccc,91904,https://www.guadeloupe.developpement-durable.gouv.fr/IMG/pdf/2023-_liste_des_carrieres_autorisee_gpe-2_5_.pdf
+literature/islands/gp14.pdf,8bd5edd322a42de33400a73c4f8a95b879a3b89ecc7aa4c302444953e7b9aa0c,122833,https://www.guadeloupe.developpement-durable.gouv.fr/IMG/pdf/2014-06-27_AM_PEX_de_Petit_Havre.pdf
+literature/islands/gp-communes.json,0dc556baa19490a062078fbf7b3c2e8fda2ca7a7158298be8f39e1bd5e94afd9,916952,https://geo.api.gouv.fr/departements/971/communes?format=geojson&geometry=contour
+literature/islands/buk-info.html,c0e6b28e436f30d28de9f95c859281a5091587147e9558231bcb00ae1f7ead61,62896,https://nedradv.ru/nedradv/ru/find_place?obj=82e0738e5eece7020df2249a67e117c1
 literature/phosphate/OF02-156A.xls,d985411e3d5abb9be2726c6e8f0878605534315a15d6ed442d9bf994c4ec11ad,509952,https://pubs.usgs.gov/of/2002/0156/OF02-156A.xls
 literature/phosphate/OF02-156B.xls,4c797eb39bbf20fe0b5f2430541dcd85cb92284aecda73e49cfc7a36cde3ecb1,532992,https://pubs.usgs.gov/of/2002/0156/OF02-156B.xls
 literature/phosphate/phos.met,6aec0c76f31f1d5b4c9cb3cd5cb382677e298561b59953956dc16b5837158ac3,13756,https://pubs.usgs.gov/of/2002/0156/phos.met
