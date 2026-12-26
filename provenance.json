@@ -74,6 +74,7 @@
     "Vugg-Island-review.csv": "17eaf5117404622f87a89378df6fd6db1b922f8005b9d2320df3fe7275846e1e",
     "Vugg-Faroes.geojson": "83e8904de7ce7c103e7eb3587ce1a2cb20b05b38efd57fe1e626097371b7a11f",
     "Vugg-Faroes.csv": "68af4c0963fcf0bac77c83baf71528b2c0add73cc266ffa7abc178812f39b83d",
+    "Vugg-Solotvyno-archive.json": "c64782d95513d6a713891c5b7ba16aeb4c80dc9655d0a6fd63074ce47af61d08",
     "Vugg-Poland-overlap.json": "4dcaec138bf3d641a72323542ef86f872d5315572bf6424e739e229a2564674e",
     "Vugg-Poland-extraction.csv": "a8ca25b94bca561cea935cade3839a8889cc97f0f5005c1a1ca2f396150bad9c",
     "Vugg-Poland-fields.csv": "8a34d68185377642c1e0ee4b8aeb318f7d016ad907c8610651024f0f6178b51c",
@@ -326,7 +327,7 @@
       "staged": 245
     }
   },
-  "archive_sha256": "821be50becfdbfc921949dc60ec31d49390a898086f6578d0a2d203619c13c41",
+  "archive_sha256": "12617d4b4ef9338edee7bbd67e8862344a3d67789d899887897461d84cfe04c0",
   "payload_sha256": {
     "mines.gz": "e27022538b106e419300651d4f09e4bbef71da976222c862a08e27a5d959bcc7",
     "network.gz": "39c6d88ba6fa856bc14112267292638eba2f4384bb1fc505f109eb8d593ce804",

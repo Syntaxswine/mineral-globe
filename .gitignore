@@ -326,6 +326,8 @@
 !/Vugg-Poland-overlap.json
 !/source/occurrences/poland_overlap.py
 !/Vugg-Solotvyno.csv
+!/Vugg-Solotvyno-archive.json
+!/source/occurrences/solotvyno_archive.py
 !/Vugg-Carpathian-*.csv
 !/source/occurrences/chile.js
 !/source/occurrences/escondida.py

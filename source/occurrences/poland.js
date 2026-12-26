@@ -2,7 +2,7 @@
 // Keep them distinct from time series and from the Ukrainian sample study.
 const polandView=(()=>{
  const repo='https://github.com/Syntaxswine/mineral-globe/blob/main/Vugg-'
- const pages={survey:'Poland',overlap:'Overlap',solotvyno:'Solotvyno',ions:'Brine notebook',growth:'Growth',comparison:'Compare'}
+ const pages={survey:'Poland',overlap:'Overlap',solotvyno:'Solotvyno',ions:'Brine notebook',growth:'Growth',comparison:'Compare',archive:'Archive'}
  const go=(to,label,on=false)=>'<button class="inlineButton" data-pl="'+esc(to)+'"'+(on?' aria-pressed="true"':'')+'>'+esc(label)+'</button>'
  const locate=k=>go('map/'+k,'Locate '+k+' ↗')
  const doc=(t,title)=>link(repo+t+'.csv',title)
@@ -79,6 +79,7 @@ const polandView=(()=>{
    p.sites.map(a=>'<article><b>'+esc(a.mine+' · '+a.name)+'</b><p>'+esc((a.start?a.start+'–'+a.completion+' · ':'')+a.decision)+'</p>'+(a.site?locate(a.site):'')+'</article>').join('')+
    link(s.url,'Numbered plan and Table 1')+' · '+doc('Solotvyno','Position register')+
    '<p>Table 1 ends extraction at mines 7, 8 and 9 in 1953, 2007 and 2008. Stoeckl and colleagues discuss later activity and flooding around 2010. Completion, flooding and abandonment may differ.</p>'+
+   '<p>A separate Ukrainian table gives 1963–2008 for mine 9 operations and 2010 for liquidation. The 2021 extraction table starts in 1975. What happened between 1963 and 1975 remains open.</p>'+go('archive','Compare histories and report numbers')+
    '<p>We used the printed graticule around Figure 1. Its distance scale disagrees with that grid. Treat these positions as approximate mine areas. Sample collection points are unknown.</p>'+
    link(s.map_url,'Stoeckl et al. · map')+' · '+link(s.map_url.replace('#page=2','#page=3'),'Historical account')+
    '<h3>Which mine yielded the brines?</h3><p>Table 1 in the 2011 halite study places samples 14, 15, 18, 27 and 28 in mine 9. Sample 3 from mine 8 supplies crystal textures only.</p>'+go('ions','Follow mine 9 →')
@@ -94,6 +95,32 @@ const polandView=(()=>{
    }).join('')+link(sampleLink,'Table 1 · host and location')+' · '+link(rows[0].url,'Table 3 · chemical determinations')+
    rows.filter(r=>r.source==='Prose').map(r=>'<p>'+link(r.url,'p. '+(244+r.page))+' · '+esc(r.category+' · '+r.ion+' '+r.g_L+' g/L')+'</p>').join('')+
    (sample==='27'?'<p>Two low-Mg readings were reinterpreted as secondary. An irregular inclusion in clear salt provides a separate comparison. Keep all three apart from the accepted primary population.</p>':sample==='28'?'<p>The authors question the 17.5 g/L sulfate reading. The two secondary readings and their stated mean come from another inclusion.</p>':'')
+ }
+ function archive(){
+  const a=solotvynoArchive
+  const study=(year,page,label)=>link(a.sources[year].url+'#page='+page,label)
+  const r=a.range_audit
+  const ranges=(key,label)=>'<article><b>'+esc(label)+'</b><p>'+r[key].map((v,i)=>labels[i]+' '+v.join('–')).join(' · ')+'</p></article>'
+  return '<h3>Where did the ranges change?</h3><p>Solotvyno mine 9 and Mukachevo 6-T together. Seventeen printed sample means reproduce by rounding the individual readings to one decimal, half up. Sample 28 has a single magnesium reading. All concentrations are in g/L.</p>'+
+   ranges('individual','38 primary determinations')+ranges('by_sample','Six sample summaries per ion')+
+   ranges('abstract_245_summary_267','Abstract and English summary')+ranges('text_257','Main text')+
+   '<p>Only the sulfate span in the prose matches the sample summaries. The original tables do not explain the other endpoints. Keep the printed values and the recalculation separate.</p>'+
+   [1,13,15,23].map(i=>study('2011',i,'p. '+(244+i))).join(' · ')+
+   '<h3>Follow a sample</h3><p>Of 17 samples in Table 1, six have Table 3 ion data. The authors explicitly excluded four hopper samples. They could have trapped surface water with a different composition from the brine at the basin floor.</p>'+
+   '<p>A · no rhythms, B · rhythmic, C · rhythmic fragments, D · microrhythms. These are fabric descriptions. Ion readings have no band identifiers.</p>'+
+   a.table1_pp250_251.map(s=>'<article><b>'+esc(s.site+' · sample '+s.sample)+'</b><p>'+esc(s.habit+(s.fabric?' · '+s.fabric:'')+' · '+s.evidence)+'</p>'+
+    link(s.url,'p. '+s.page)+(s.evidence==='ions in Table 3'?' '+go('sample/'+s.sample,'See ion readings'):'')+'</article>').join('')+
+   '<h3>Operating years and closure</h3><p>The Ukrainian study lists operation and liquidation separately. Dates here follow Table 2. The timeline in the Solotvyno tab follows the 2021 extraction table.</p>'+
+   a.table2_p244.map(v=>'<article><b>Mine '+v.mine+' · '+esc(v.operations.replace(' ',' and '))+'</b><p>Liquidation · '+(v.liquidation||'unreported')+(v.levels?' · levels '+esc(v.levels):'')+'</p></article>').join('')+
+   '<p>* The extra levels at 7 and 8 were planned and never built. Mines 3 and 4 have shared cells for the geometry. Mine 9 has 18 chambers on one level. The 2015 table labels −81 m as the floor at both 8 and 9.</p>'+
+   study('2015',12,'Table 2 · p. 244')+' · '+study('2015',3,'Fig. 1 · working outlines')+
+   '<h3>Floor or roof at mine 9?</h3><p>The Lviv account dates operations to 1975. It places the roof at −81 m and the floor at −146 m. The elevations differ by 65 m, although both studies report chambers 68 m high. A dated section with survey control could clarify which surfaces were measured.</p>'+
+   '<p>Three shafts serve this one working. None of the five halite samples has a confirmed shaft or chamber. The Lviv authors describe flooding of the pumps in December 2008. A 2010 liquidation date can coexist with that event.</p>'+
+   study('Lviv',4,'p. 75 · operation')+' · '+study('Lviv',5,'p. 76 · shaft diagram and levels')+
+   '<h3>Eleven reports to find</h3><p>These are catalogue numbers cited in the bibliography. The underlying files remain unexamined. The 1973 natural brine report concerns a different type of evidence from brines trapped in crystals.</p>'+
+   a.reports_cited_only.map(t=>'<article><b>'+esc(t.number+' · '+t.lead+' '+t.year)+'</b><p>'+esc(t.subject)+'</p>'+link(t.url,'Citation · p. '+t.page)+'</article>').join('')+
+   '<p>The 1983 book by Kityk and colleagues remains the lead for the earlier seven-count aggregate. The mine, sample list and individual readings remain open.</p>'+
+   study('2011',14,'1983 comparison')+' · '+study('2015',16,'Book citation')+' · '+link(repo+'Solotvyno-archive.json','Audit data')
  }
  function comparison(p){
   const groups=new Map()
@@ -115,7 +142,8 @@ const polandView=(()=>{
   if(overlap)body='<h3>Two records, one patch of ground</h3><p>632 pairs share at least 1 m². In 85 pairs the overlap exceeds 90% of the smaller deposit.</p><label>Compare deposits <select id="pgPairs" style="max-width:100%;width:100%;padding:6px"></select></label><nav>'+go('prev','← Previous')+go('next','Next →')+'</nav><div id="pgDiagram"></div>'
   if(k==='survey')body=survey(p)
   if(k==='solotvyno')body=salt(p)
-  if(k==='comparison')body=comparison(p)
+  if(k==='archive')body=archive()
+  if(k==='comparison')body=comparison(p)+'<p>The prose ranges for K and Mg differ from the Table 3 summaries.</p>'+go('archive','Check ranges and sample selection')
   if(k==='growth')body='<h3>Read the growth evidence</h3>'+p.events.map(t=>'<article><small>'+esc(t.site+(t.sample?' · '+t.sample:'')+' · '+t.kind)+'</small><p><b>'+esc(t.a+(t.kind==='order'?' → ':' · ')+t.b)+'</b></p><p>'+esc(t.reading)+'</p>'+link(t.url,t.locator)+'</article>').join('')+go('ions','Check the chemistry')
   if(k==='ions')body='<h3>Primary halite · 2011 study</h3><p>Galamay and Bukowski used ultramicrochemical analysis to measure dissolved ions. Na and Cl could not be reliably determined. The authors report 10–17% error with two or three repeats. A single determination can have much larger error. Each bar is a determination on a 0–65 g/L scale. The paper gives no key pairing ions across the columns.</p>'+
    link(p.fluids[0].url.replace('#page=15','#page=11'),'Method · p. 255')+'<p><label>Sample <select id="pgSample">'+[14,15,18,27,28,1].map(i=>'<option value="'+i+'">'+(i===1?'Mukachevo 6-T · 1':'Mine 9 · '+i)+'</option>').join('')+'</select></label></p><div id="pgPanel"></div>'+go('comparison','Check the pooled means')+' '+locate('SLT-9')
@@ -126,6 +154,12 @@ const polandView=(()=>{
   $('pgBook').onclick=e=>{
    const to=e.target.closest('[data-pl]')?.dataset.pl
    if(!to)return
+   if(to.startsWith('sample/')){
+    open(data,'ions',jump,back)
+    $('pgSample').value=to.split('/')[1]
+    readings(p)
+    return
+   }
    if(to==='back')return back()
    if(to==='prev'||to==='next')return move(to==='prev'?-1:1)
    if(to.startsWith('dir/'))return back(to.slice(4),'PGI')

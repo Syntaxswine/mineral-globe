@@ -1,0 +1,401 @@
+{
+  "sources": {
+    "Lviv": {
+      "file": "poland/lnu2021.pdf",
+      "url": "https://publications.lnu.edu.ua/bulletins/index.php/geology/article/viewFile/11473/11825",
+      "sha256": "e3f03b0d7b17431ed2e91ca66005ee9173e690faaf8339ddfc212edf2cf5bd88"
+    },
+    "2015": {
+      "file": "poland/igs2015.pdf",
+      "url": "https://transactions.igs-nas.org.ua/pdf2015/2015_st_233-250_Shekhunova.pdf",
+      "sha256": "68101d13f9f3e1f4ce7b063bfa02234e1c1484419b5ec154c2a78ec7f12d50bd"
+    },
+    "2011": {
+      "file": "poland/agh225.pdf",
+      "url": "https://journals.agh.edu.pl/geol/article/download/225/151",
+      "sha256": "98bd26dfaca4e6fcd1b45e3023a847e3da546cbd93ecc5810a1d9d62e6864bb0"
+    }
+  },
+  "mine9": "3 Sól z gatunku „extra” z wyd³u¿onymi kryszta³ami halitu relikty „³ódeczek” (hopper) – Solotvyno, kopalna nr 9 Solotvyno, mine no. 9 8 Sól z gatunku „extra” z wyd³u¿onymi kryszta³ami halitu relikty „³ódeczek” (hopper) – 9 Niestandardowa sól (szeœcienne kryszta³y halitu o wym. 1–1.5 cm) szewron (A, B) B – 650 10 Sól II gatunku (szeœcienne kryszta³y halitu o wym. 1 cm) szewron (A, B) B – 700–850 11 Niestandardowa sól (szeœcienne kryszta³y halitu o wym. 1–2 cm) szewron (A) – 13 Niestandardowa sól (szeœcienne kryszta³y halitu o wym. 1.5 cm) szewron (A, B) B – 150–250 14 Niestandardowa sól (szeœcienne kryszta³y halitu o wym. 3–5 cm) szewron (B, C, A) B – 400–1150 C – 250–500 15 Niestandardowa sól (szeœcienne kryszta³y halitu o wym. 1–1.5 cm) szewron (A) – 18 Niestandardowa sól (szeœcienne kryszta³y halitu o wym. 1–1.5 cm) szewron (A) – 22 Sól z gatunku „extra” (szeœcienne kryszta³y halitu o wym. 1.5 cm) szewron (A, D) – 27 Sól zanieczyszczona materia³em terygenicznym w soli „extra” (szeœcienny halitu o wym. 1–1.5 cm) szewron (A, B) B – 550–800 28 Niestandardowa sól (szeœcienne kryszta³y halitu o wym. 2–3 cm) szewron (C, A, B) B – 400–1150 C – 250–1500 29 Sól z gatunku „extra” (szeœcienne kryszta³y halitu o wym. 1–2 cm) szewron (A, D) – 30 Sól z gatunku „extra” (szeœcienne kryszta³y halitu o wym. 1.5 cm) szewron (A, D) – 34 Sól z gatunku „extra” z wyd³u¿onymi kryszta³ami halitu relikty „³ódeczek” (hopper) – 116 Sól z gatunku „extra” z wyd³u¿onymi kryszta³ami halitu relikty „³ódeczek” (hopper) – Mukachevo, otw. 6-T Mukachevo, borehole 6-T 1 Sól bia³a (szeœcienne kryszta³y halitu o wym. 3–5 cm) szewron (A, C, B) B – 150–300 C – 600–700 ",
+  "reports_cited_only": [
+    {
+      "number": "5572",
+      "lead": "Ivanov",
+      "year": 1947,
+      "pages": 44,
+      "subject": "1946 exploration · gas at mine 7, above chamber I (p. 246)",
+      "page": 248,
+      "url": "https://transactions.igs-nas.org.ua/pdf2015/2015_st_233-250_Shekhunova.pdf#page=16"
+    },
+    {
+      "number": "14676",
+      "lead": "Elizarov",
+      "year": 1955,
+      "pages": 71,
+      "subject": "1948–49 exploration · structure and early drilling",
+      "page": 248,
+      "url": "https://transactions.igs-nas.org.ua/pdf2015/2015_st_233-250_Shekhunova.pdf#page=16"
+    },
+    {
+      "number": "18253/1",
+      "lead": "Vasilyev",
+      "year": 1957,
+      "pages": 258,
+      "subject": "1954–56 exploration · borehole records",
+      "page": 248,
+      "url": "https://transactions.igs-nas.org.ua/pdf2015/2015_st_233-250_Shekhunova.pdf#page=16"
+    },
+    {
+      "number": "18253/2",
+      "lead": "Korostashovets",
+      "year": 1957,
+      "pages": 251,
+      "subject": "Hydrogeology · companion report",
+      "page": 248,
+      "url": "https://transactions.igs-nas.org.ua/pdf2015/2015_st_233-250_Shekhunova.pdf#page=16"
+    },
+    {
+      "number": "28255",
+      "lead": "Ivanchenko",
+      "year": 1967,
+      "pages": 212,
+      "subject": "Mine 8 · further exploration of the working field in 1966–67",
+      "page": 248,
+      "url": "https://transactions.igs-nas.org.ua/pdf2015/2015_st_233-250_Shekhunova.pdf#page=16"
+    },
+    {
+      "number": "32263",
+      "lead": "Shupikov",
+      "year": 1970,
+      "pages": 120,
+      "subject": "1967–70 exploration · check borehole codes against Table 1",
+      "page": 250,
+      "url": "https://transactions.igs-nas.org.ua/pdf2015/2015_st_233-250_Shekhunova.pdf#page=18"
+    },
+    {
+      "number": "35329",
+      "lead": "Frolov",
+      "year": 1973,
+      "pages": 83,
+      "subject": "1971–73 natural brines · keep separate from inclusions",
+      "page": 249,
+      "url": "https://transactions.igs-nas.org.ua/pdf2015/2015_st_233-250_Shekhunova.pdf#page=17"
+    },
+    {
+      "number": "37578/5",
+      "lead": "Zaets",
+      "year": 1975,
+      "pages": 37,
+      "subject": "Regional rock salt history · issue 40, volume 6",
+      "page": 248,
+      "url": "https://transactions.igs-nas.org.ua/pdf2015/2015_st_233-250_Shekhunova.pdf#page=16"
+    },
+    {
+      "number": "44825",
+      "lead": "Soloshenko",
+      "year": 1982,
+      "pages": 49,
+      "subject": "Engineering survey for extension of mine 9",
+      "page": 249,
+      "url": "https://transactions.igs-nas.org.ua/pdf2015/2015_st_233-250_Shekhunova.pdf#page=17"
+    },
+    {
+      "number": "49345",
+      "lead": "Selyanchin",
+      "year": 1986,
+      "pages": 210,
+      "subject": "1977–86 northern sector exploration",
+      "page": 249,
+      "url": "https://transactions.igs-nas.org.ua/pdf2015/2015_st_233-250_Shekhunova.pdf#page=17"
+    },
+    {
+      "number": "55852",
+      "lead": "Selyanchin",
+      "year": 1995,
+      "pages": 328,
+      "subject": "1992–95 deep horizons of mine 8",
+      "page": 249,
+      "url": "https://transactions.igs-nas.org.ua/pdf2015/2015_st_233-250_Shekhunova.pdf#page=17"
+    }
+  ],
+  "table2_p244": [
+    {
+      "mine": 1,
+      "operations": "1778-1781",
+      "liquidation": "",
+      "levels": ""
+    },
+    {
+      "mine": 2,
+      "operations": "1781-1789",
+      "liquidation": "1870",
+      "levels": "1"
+    },
+    {
+      "mine": 3,
+      "operations": "1790-1905",
+      "liquidation": "1908",
+      "levels": "1"
+    },
+    {
+      "mine": 4,
+      "operations": "1799-1905",
+      "liquidation": "1908",
+      "levels": ""
+    },
+    {
+      "mine": 5,
+      "operations": "1804-1850",
+      "liquidation": "1895",
+      "levels": "2"
+    },
+    {
+      "mine": 6,
+      "operations": "1804-1810",
+      "liquidation": "1930",
+      "levels": "1"
+    },
+    {
+      "mine": 7,
+      "operations": "1809-1953 1923-1953",
+      "liquidation": "1955",
+      "levels": "2+1*"
+    },
+    {
+      "mine": 8,
+      "operations": "1886-2006",
+      "liquidation": "2007",
+      "levels": "4+1*"
+    },
+    {
+      "mine": 9,
+      "operations": "1963-2008",
+      "liquidation": "2010",
+      "levels": "1"
+    }
+  ],
+  "table1_pp250_251": [
+    {
+      "site": "SLT-8",
+      "sample": "3",
+      "habit": "hopper remnant",
+      "fabric": "",
+      "evidence": "hopper excluded p. 257",
+      "page": 250,
+      "url": "https://journals.agh.edu.pl/geol/article/download/225/151#page=6"
+    },
+    {
+      "site": "SLT-9",
+      "sample": "8",
+      "habit": "hopper remnant",
+      "fabric": "",
+      "evidence": "hopper excluded p. 257",
+      "page": 250,
+      "url": "https://journals.agh.edu.pl/geol/article/download/225/151#page=6"
+    },
+    {
+      "site": "SLT-9",
+      "sample": "9",
+      "habit": "chevron",
+      "fabric": "A, B",
+      "evidence": "no Table 3 values",
+      "page": 250,
+      "url": "https://journals.agh.edu.pl/geol/article/download/225/151#page=6"
+    },
+    {
+      "site": "SLT-9",
+      "sample": "10",
+      "habit": "chevron",
+      "fabric": "A, B",
+      "evidence": "no Table 3 values",
+      "page": 250,
+      "url": "https://journals.agh.edu.pl/geol/article/download/225/151#page=6"
+    },
+    {
+      "site": "SLT-9",
+      "sample": "11",
+      "habit": "chevron",
+      "fabric": "A",
+      "evidence": "no Table 3 values",
+      "page": 250,
+      "url": "https://journals.agh.edu.pl/geol/article/download/225/151#page=6"
+    },
+    {
+      "site": "SLT-9",
+      "sample": "13",
+      "habit": "chevron",
+      "fabric": "A, B",
+      "evidence": "no Table 3 values",
+      "page": 250,
+      "url": "https://journals.agh.edu.pl/geol/article/download/225/151#page=6"
+    },
+    {
+      "site": "SLT-9",
+      "sample": "14",
+      "habit": "chevron",
+      "fabric": "B, C, A",
+      "evidence": "ions in Table 3",
+      "page": 250,
+      "url": "https://journals.agh.edu.pl/geol/article/download/225/151#page=6"
+    },
+    {
+      "site": "SLT-9",
+      "sample": "15",
+      "habit": "chevron",
+      "fabric": "A",
+      "evidence": "ions in Table 3",
+      "page": 250,
+      "url": "https://journals.agh.edu.pl/geol/article/download/225/151#page=6"
+    },
+    {
+      "site": "SLT-9",
+      "sample": "18",
+      "habit": "chevron",
+      "fabric": "A",
+      "evidence": "ions in Table 3",
+      "page": 250,
+      "url": "https://journals.agh.edu.pl/geol/article/download/225/151#page=6"
+    },
+    {
+      "site": "SLT-9",
+      "sample": "22",
+      "habit": "chevron",
+      "fabric": "A, D",
+      "evidence": "no Table 3 values",
+      "page": 250,
+      "url": "https://journals.agh.edu.pl/geol/article/download/225/151#page=6"
+    },
+    {
+      "site": "SLT-9",
+      "sample": "27",
+      "habit": "chevron",
+      "fabric": "A, B",
+      "evidence": "ions in Table 3",
+      "page": 250,
+      "url": "https://journals.agh.edu.pl/geol/article/download/225/151#page=6"
+    },
+    {
+      "site": "SLT-9",
+      "sample": "28",
+      "habit": "chevron",
+      "fabric": "C, A, B",
+      "evidence": "ions in Table 3",
+      "page": 250,
+      "url": "https://journals.agh.edu.pl/geol/article/download/225/151#page=6"
+    },
+    {
+      "site": "SLT-9",
+      "sample": "29",
+      "habit": "chevron",
+      "fabric": "A, D",
+      "evidence": "no Table 3 values",
+      "page": 251,
+      "url": "https://journals.agh.edu.pl/geol/article/download/225/151#page=7"
+    },
+    {
+      "site": "SLT-9",
+      "sample": "30",
+      "habit": "chevron",
+      "fabric": "A, D",
+      "evidence": "no Table 3 values",
+      "page": 251,
+      "url": "https://journals.agh.edu.pl/geol/article/download/225/151#page=7"
+    },
+    {
+      "site": "SLT-9",
+      "sample": "34",
+      "habit": "hopper remnant",
+      "fabric": "",
+      "evidence": "hopper excluded p. 257",
+      "page": 251,
+      "url": "https://journals.agh.edu.pl/geol/article/download/225/151#page=7"
+    },
+    {
+      "site": "SLT-9",
+      "sample": "116",
+      "habit": "hopper remnant",
+      "fabric": "",
+      "evidence": "hopper excluded p. 257",
+      "page": 251,
+      "url": "https://journals.agh.edu.pl/geol/article/download/225/151#page=7"
+    },
+    {
+      "site": "Mukachevo 6-T",
+      "sample": "1",
+      "habit": "chevron",
+      "fabric": "A, C, B",
+      "evidence": "ions in Table 3",
+      "page": 251,
+      "url": "https://journals.agh.edu.pl/geol/article/download/225/151#page=7"
+    }
+  ],
+  "range_audit": {
+    "ions": [
+      "K",
+      "Mg",
+      "SO4"
+    ],
+    "unit": "g/L",
+    "individual": [
+      [
+        "10.2",
+        "18.7"
+      ],
+      [
+        "29.6",
+        "61.5"
+      ],
+      [
+        "20.9",
+        "40.4"
+      ]
+    ],
+    "by_sample": [
+      [
+        "11.1",
+        "17.8"
+      ],
+      [
+        "32.4",
+        "58.3"
+      ],
+      [
+        "22.4",
+        "39.0"
+      ]
+    ],
+    "mine9_equal_weight": [
+      "15.36",
+      "45.6",
+      "32.08"
+    ],
+    "abstract_245_summary_267": [
+      [
+        "10.6",
+        "17.6"
+      ],
+      [
+        "31.4",
+        "58.3"
+      ],
+      [
+        "22.4",
+        "39.0"
+      ]
+    ],
+    "text_257": [
+      [
+        "11.6",
+        "17.8"
+      ],
+      [
+        "31.4",
+        "58.3"
+      ],
+      [
+        "22.4",
+        "39.0"
+      ]
+    ]
+  }
+}

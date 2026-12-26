@@ -61,7 +61,41 @@ The [2011 paper by Galamay and Bukowski, Table 1](https://journals.agh.edu.pl/ge
 
 [Ten growth observations](Vugg-Carpathian-growth.csv) include three orders. Sample 14 records chevron growth followed by dissolution and a series of nine rhythms followed by four more variable ones. The daily interpretation depends on modern analogues. No ion result is attributed to a specific band. The third sequence comes from the [Lubin district abstract, p. 1226](https://goldschmidtabstracts.info/2011/1226.pdf). It reports secondary inclusions in late cracks, pooling three mines. The abstract supplies no mine-specific ion results. Context and author interpretations remain separate from order.
 
+### Reading the archive
+
+[The interactive audit](https://syntaxswine.github.io/mineral-globe/#poland/archive) and [source register](Vugg-Solotvyno-archive.json) compare three papers. The map still has one area reference per mapped mine. This audit adds neither shafts as mines nor new assays.
+
+#### Where do the numbers diverge?
+
+[Table 1 on pp. 250–251](https://journals.agh.edu.pl/geol/article/download/225/151#page=6) lists 17 specimens. The 2011 authors say on [p. 257](https://journals.agh.edu.pl/geol/article/download/225/151#page=13) that they excluded primary hopper inclusions from samples 3, 8, 34 and 116. Surface brine could differ from brine at the basin floor. In particular, **sample 8 belongs to mine 9**. Mine 8 supplied sample 3. Seven other specimens lack Table 3 results. Do not infer why they are absent. The six specimens with primary ion values have chevron fabric.
+
+| Basis across both localities, g/L | K | Mg | Sulfate |
+|---|---:|---:|---:|
+| [Abstract, p. 245](https://journals.agh.edu.pl/geol/article/download/225/151#page=1) and [English summary, p. 267](https://journals.agh.edu.pl/geol/article/download/225/151#page=23) | 10.6–17.6 | 31.4–58.3 | 22.4–39.0 |
+| [Main text, p. 257](https://journals.agh.edu.pl/geol/article/download/225/151#page=13) | 11.6–17.8 | 31.4–58.3 | 22.4–39.0 |
+| [Table 3](https://journals.agh.edu.pl/geol/article/download/225/151#page=15), 17 printed means plus one singleton | 11.1–17.8 | 32.4–58.3 | 22.4–39.0 |
+| Same table, 38 individual primary determinations | 10.2–18.7 | 29.6–61.5 | 20.9–40.4 |
+
+Each printed sample mean reproduces to one decimal place using half-up rounding on the listed determinations. A simple average over the five mine 9 sample summaries gives 15.36, 45.6 and 32.08 g/L in the order above. Neither summary basis reproduces the K or Mg ranges in full. This finding concerns consistency of reporting. It cannot remove measurement uncertainty.
+
+The older entry is for Solotvyno at locality scale. Find **Китык В.И. и др., Галогенные формации Украины: Закарпатский прогиб**, Наукова думка, Киев, 1983, 168 pp. [The 2011 bibliography](https://journals.agh.edu.pl/geol/article/download/225/151#page=20) and [the Ukrainian bibliography, p. 248](https://transactions.igs-nas.org.ua/pdf2015/2015_st_233-250_Shekhunova.pdf#page=16) identify the book. We have the 2011 transcription of the aggregate for count 7 and no underlying sample list. Do not equate that count with mine 7.
+
+#### The mine plan and the time axis
+
+[Shekhunova and colleagues, 2015, Fig. 1 and Table 2](https://transactions.igs-nas.org.ua/pdf2015/2015_st_233-250_Shekhunova.pdf#page=12) distinguish fields, underground workings, drainage and the years of operation and liquidation. Their [Fig. 1c](https://transactions.igs-nas.org.ua/pdf2015/2015_st_233-250_Shekhunova.pdf#page=3) supports the relative arrangement of mines 7–9. It does not locate individual samples. The operating table has separate date strings for mine 7, shared geometry cells for mines 3 and 4, and an asterisk for unbuilt levels at 7 and 8. The blank level entry for 4 in this transcription reflects the shared cell. It says nothing about how many levels mine 4 had independently.
+
+- Mine 7 has operating periods ending in 1953, flooding in 1953 on p. 243, and liquidation and the end of local drainage service in 1955 on pp. 244–245. The account of activity until 1970 remains unexplained.
+- Mine 8 has 1886–2006 for operation and 2007 for liquidation in the 2015 table. The [2021 Lviv account, p. 73](https://publications.lnu.edu.ua/bulletins/index.php/geology/article/viewFile/11473/11825#page=2) describes a halt and flooding in 2010. The [regional environmental inspectorate](https://zak.dei.gov.ua/post/176) gives 1886 and 1975 as the respective starts for 8 and 9, while the [Tysa basin authority, §1](https://buvrtysa.gov.ua/newsite/?p=11146) gives 1986 and 1975 for commissioning. Retain the discrepancy for 8.
+- Mine 9 has **1963–2008** under operating years and **2010** for liquidation in 2015. The [Lviv paper, pp. 75–76](https://publications.lnu.edu.ua/bulletins/index.php/geology/article/viewFile/11473/11825#page=4) gives **1975** for operations and December 2008 for pump flooding. A start of construction in 1963 would be speculation. Seek the commissioning record and first annual output.
+- Three shaft depths of 430, 430 and 583.5 m refer to the main, ventilation and skip shafts. They are different quantities from the elevations in the chamber table. Both studies give a single worked level and 68 m chamber height. The 2015 table gives a floor at −81 m. [Fig. 3 and accompanying text, p. 76](https://publications.lnu.edu.ua/bulletins/index.php/geology/article/viewFile/11473/11825#page=5) give a floor at −146 m and roof at −81 m, a difference of 65 m. We cannot assign a common datum, infer a corrected elevation or place a specimen from this. Seek a dated surveyed section with labeled roof and floor, then an actual sampling log.
+
+#### What to retrieve next
+
+[Eleven report numbers](Vugg-Solotvyno-archive.json) follow the bilingual citations on pp. 248–250. The references are verified in the published bibliography only. Keep the two suffixes of 18253 separate. For mine 9, prioritize Soloshenko 1982, **44825**, the engineering survey of its extension. For mine 8, compare **28255** with **55852**. For earlier workings seek the 1946 field report **5572** and the 2009 central-area 1:500 plan by Korolchuk. The natural brines in Frolov 1973, **35329**, cannot stand in for ancient liquid inclusions. Also check [Table 1 on p. 237](https://transactions.igs-nas.org.ua/pdf2015/2015_st_233-250_Shekhunova.pdf#page=5) against **32263**. The survey years 1967–70 are paired with 1979 borehole suffixes, and the following 1971–73 line has 1970 suffixes. Expanding those printed ranges into individual point records would be unwarranted.
+
 ### Reproduction
+
+[solotvyno_archive.py](source/occurrences/solotvyno_archive.py) records three direct downloads, local paths and hashes independently of the inventory files. Run `python solotvyno_archive.py` against those files and the published chemical CSV to check the archive register. Use `--write` to regenerate it before the browser build. The checks cover the printed sample key, means, ranges, date cells, chamber values and citation numbers. The interpretations and references to other works need human review.
 
 The [input register](Vugg-regional-sources.csv) contains paths under `poland/`, retrieval URLs and SHA-256 fingerprints. Live survey services change. Check the fingerprints before claiming an exact replay. From `source/occurrences`, [poland.py](source/occurrences/poland.py) and [solotvyno.py](source/occurrences/solotvyno.py) run within `python mines.py`. With the registered inputs restored, run `python poland_overlap.py` after producing the field register and before `node build.cjs` and `python public_release.py`.
 

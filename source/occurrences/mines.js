@@ -1359,7 +1359,7 @@ const mineLayer=(()=>{
   }
  }
  async function followMine(){
-  const plPage=/^#poland(?:\/(survey|overlap|solotvyno|growth|ions|comparison))?$/.exec(location.hash)
+  const plPage=/^#poland(?:\/(survey|overlap|solotvyno|growth|ions|comparison|archive))?$/.exec(location.hash)
   if(plPage&&await ready())return polandView.open(data,plPage[1]||'survey',jump,directory)
   const clPage=/^#chile(?:\/(survey|escondida|chemistry|plot|access|FAENA-\d+))?$/.exec(location.hash)
   if(clPage&&await ready())return chileView.open(data,clPage[1]||'survey',jump,directory)

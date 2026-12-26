@@ -15,6 +15,12 @@ def verify(data,rows,table,manifest):
         name='Vugg-'+stem+'.csv'
         assert digest(ROOT/name)==manifest['audits'][name]
     import json
+    import solotvyno_archive as archive
+    f=archive.FILE
+    assert digest(ROOT/f)==manifest['audits'][f]
+    history=json.loads((ROOT/f).read_bytes())
+    archive.verify(history)
+    assert json.loads((ROOT/'index.html').read_bytes().split(b'const solotvynoArchive=',1)[1].split(b';',1)[0])==history
     f='Vugg-Poland-overlap.json'
     assert digest(ROOT/f)==manifest['audits'][f]
     overlap=json.loads((ROOT/f).read_bytes())
@@ -152,6 +158,8 @@ def sources(table):
     def rows(f,values):
         assert [{k:str(v) for k,v in a.items()} for a in values]==table(f)
     sl.study(rows)
+    import json, solotvyno_archive as archive
+    assert archive.replay()==json.loads((ROOT/archive.FILE).read_bytes())
     assert 'Na+' in sl.page(sl.G,11) and 'Cl' in sl.page(sl.G,11)
     assert '9 rytmów' in sl.page(sl.G,17) and '4 rytmy' in sl.page(sl.G,17)
     assert 'late cracks' in sl.page(sl.L,1)

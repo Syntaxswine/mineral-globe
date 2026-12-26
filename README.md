@@ -8,7 +8,7 @@ Spin the globe by dragging. Zoom with the wheel or two fingers. Gold dots show o
 
 ## Poland and Ukraine · where did this sample come from?
 
-[Explore 7,342 Polish deposit records](https://syntaxswine.github.io/mineral-globe/#poland) linked to working history or annual extraction. [Compare 632 overlapping pairs](https://syntaxswine.github.io/mineral-globe/#poland/overlap) and see why two deposits sharing a map point can report different output. The [Solotvyno mine histories](https://syntaxswine.github.io/mineral-globe/#poland/solotvyno) lead to [five halite samples from mine 9](https://syntaxswine.github.io/mineral-globe/#poland/ions). Choose sample 27 to see which magnesium measurements the authors reclassified. [Methods and registers](Vugg-Poland.md) include the conflicting potassium summaries.
+[Explore 7,342 Polish deposit records](https://syntaxswine.github.io/mineral-globe/#poland) linked to working history or annual extraction. [Compare 632 overlapping pairs](https://syntaxswine.github.io/mineral-globe/#poland/overlap) and see why two deposits sharing a map point can report different output. The [Solotvyno mine histories](https://syntaxswine.github.io/mineral-globe/#poland/solotvyno) lead to [five halite samples from mine 9](https://syntaxswine.github.io/mineral-globe/#poland/ions). Choose sample 27 to see which magnesium measurements the authors reclassified. [Compare the reported ranges](https://syntaxswine.github.io/mineral-globe/#poland/archive) and trace the floor and roof conflict at mine 9. [Methods and registers](Vugg-Poland.md) include the conflicting potassium summaries.
 
 ## Chile · one operation can have many workings
 
