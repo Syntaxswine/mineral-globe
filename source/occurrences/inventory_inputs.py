@@ -1,5 +1,16 @@
 """Frozen inputs to the regional inventories and Spanish survey reviews."""
 INPUTS = {
+    "cx-wa-service.json": "https://services.slip.wa.gov.au/public/rest/services/SLIP_Public_Services/Industry_and_Mining/MapServer?f=json",
+    "cx-wa.json": "https://services.slip.wa.gov.au/public/rest/services/SLIP_Public_Services/Industry_and_Mining/MapServer/0/query?where=longitude%20BETWEEN%20105.50%20AND%20105.78&outFields=site_code,site_title,site_commo,site_type_,site_sub_t,site_stage,target_com,commodity,proj_code,proj_title,latitude,longitude,web_link,extract_da,confidenti,point_conf&returnGeometry=true&outSR=4326&orderByFields=site_code&f=json",
+    "cx-tenements.json": "https://services.slip.wa.gov.au/public/rest/services/SLIP_Public_Services/Industry_and_Mining/MapServer/3/query?geometry=105.49%2C-10.61%2C105.77%2C-10.36&geometryType=esriGeometryEnvelope&inSR=4326&spatialRel=esriSpatialRelIntersects&outFields=*&returnGeometry=true&outSR=4326&f=json",
+    "cx-expired.json": "https://services.slip.wa.gov.au/public/rest/services/SLIP_Public_Services/Industry_and_Mining/MapServer/15/query?geometry=105.49%2C-10.61%2C105.77%2C-10.36&geometryType=esriGeometryEnvelope&inSR=4326&spatialRel=esriSpatialRelIntersects&outFields=*&returnGeometry=true&outSR=4326&f=json",
+    "cx-tenure-meta.json": "https://services.slip.wa.gov.au/public/rest/services/SLIP_Public_Services/Industry_and_Mining/MapServer/3?f=json",
+    "cx-acker.pdf": "https://geodocsget.dmirs.wa.gov.au/api/GeoDocsGet?filekey=cc8ef0bc-4c0b-4fc5-b1c2-2bc0bfeead52-ap48s84ukmb95zipf3bprcdg5n80m6vg7r6ref01",
+    "cx-trueman.pdf": "https://digital.library.adelaide.edu.au/server/api/core/bitstreams/65447039-1a9a-4093-bf84-3c11dccb291f/content",
+    "cx-licence.pdf": "https://www.cirp.com.au/wp-content/uploads/2019/12/licence.pdf",
+    "cx-south21.pdf": "https://cirp.com.au/wp-content/uploads/2022/03/PRL-2021-EPBC2012_6653-Compliance-Report-FINAL.pdf",
+    "cx-shire.pdf": "https://www.wa.gov.au/system/files/2021-11/LST_Shire_of_Christmas_Island.pdf",
+    "cx-park.pdf": "https://www.ga.gov.au/bigobj/GA20957.pdf",
     "literature/finn/municipal.json": "https://geo.stat.fi/geoserver/tilastointialueet/wfs?service=WFS&request=GetFeature&version=2.0.0&typeNames=tilastointialueet%3Akunta1000k_2026&outputFormat=application%2Fjson&srsName=EPSG%3A3067",
     "literature/finn/contour230.json": "https://kartor.regeringen.ax/arcgis/rest/services/Topografi/Hojd/MapServer/12/query?where=1%3D1&geometryType=esriGeometryEnvelope&geometry=134867%2C6692540%2C135707%2C6693380&inSR=3067&spatialRel=esriSpatialRelIntersects&outFields=OBJECTID%2Cmtk_id%2Ckorkeusarvo&f=json",
     "literature/finn/contour242.json": "https://kartor.regeringen.ax/arcgis/rest/services/Topografi/Hojd/MapServer/12/query?where=1%3D1&geometryType=esriGeometryEnvelope&geometry=121790%2C6710967%2C122630%2C6711807&inSR=3067&spatialRel=esriSpatialRelIntersects&outFields=OBJECTID%2Cmtk_id%2Ckorkeusarvo&f=json",

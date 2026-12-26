@@ -44,7 +44,7 @@ CF,Central African Republic,Central African Republic,360,0,CAF 360,Single invent
 TD,Chad,Chad,2,0,AFR 2,Single inventory,country-list,2,14,14,0,14
 CL,Chile,Chile,3495,0,MRDS 3424 · WU 35 · LAC 31 · WQC 4 · PH 1,Multiple inventories,country-list,3474,91,129,0,91
 CN,China,China,827,4,MRDS 428 · WQC 274 · ASI 51 · WU 37 · PH 29 · NEA 8,Multiple inventories,country-list,823,349,391,0,349
-CX,Christmas Island,,0,0,,No rows,country-list,2,0,0,0,0
+CX,Christmas Island,Christmas Island,2,0,CX 2,Single inventory,country-list,3,0,0,0,0
 CC,Cocos (Keeling) Islands,,0,0,,No rows,country-list,0,0,0,0,0
 CO,Colombia,Colombia,687,0,MRDS 654 · LAC 17 · WQC 8 · WU 4 · PH 4,Multiple inventories,country-list,687,17,20,0,17
 KM,Comoros,,0,0,,No rows,country-list,0,0,0,0,0

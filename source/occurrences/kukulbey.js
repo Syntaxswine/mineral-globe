@@ -93,10 +93,22 @@ const mineResearch=(()=>{
   const sample=code==='KUK-1'
   const cite=d=>'<article><strong>'+esc(d.item)+'</strong> · '+link(d.page_url,d.locator)+
     '<p>'+esc(d.evidence)+'</p><small>'+esc(d.limit)+'</small></article>'
+  function compare(r){
+   const v=data.kukProse[r.table_row-1]
+   const panels=data.kukPanels.filter(t=>t.candidate_table_row===r.table_row)
+   return '<div class="kukProse" data-row="'+v.table_row+'"><p><b>Text · '+esc(v.locator)+'</b></p>'+
+    (v.prose_Th_C?'<p>Homogenization · '+esc(v.prose_Th_C)+' °C in text · '+(v.table_Th_C==='н.о.'?'<strong>undetermined in table</strong>':esc(v.table_Th_C)+' °C in table')+'</p>':'')+
+    (v.inferred_chloride_cations?'<p>Inferred chloride system · '+esc(v.inferred_chloride_cations)+'</p>':'')+
+    '<p>'+esc(v.note)+'</p>'+link(v.page_url,'Read paragraph')+(v.continued?' · '+link(v.continued,'Continuation'):'')+
+    panels.map(t=>'<article class="kukPhoto">'+link(t.image,'Fig. 3 '+t.panel+' · row '+t.grid_row+', column '+t.grid_column)+
+     '<p>'+esc([t.gas_label,t.solid_label].filter(Boolean).join(' · '))+'</p><small>'+t.scale_bar_um+' µm scale bar · '+esc(t.host)+' · '+
+     (t.phase_caption_en===t.phase_caption_ru?esc(t.phase_caption_en):esc('Russian '+t.phase_caption_ru+' / English '+t.phase_caption_en))+
+     '</small> '+link(t.caption,'Check captions')+'</article>').join('')+'</div>'
+  }
   const readings=rows.map(r=>'<details><summary>'+esc('Row '+r.table_row+' · '+r.sample+' · '+r.timing+' '+r.host+' · '+r.phase)+'</summary>'+
     '<p>'+esc(r.assemblage)+' · table '+r.association_table+(r.association_prose?' · prose '+esc(r.association_prose):'')+'</p>'+
     '<strong>Raman · '+esc(r.Raman_gas)+'</strong><p>'+esc([['Th_C','Th','°C'],['wt_pct_NaCl_eq','Salinity','wt% NaCl eq.'],['Teu_minus_C','Eutectic','−°C'],['Tice_minus_C','Ice melt','−°C'],['Th_CO2_C','CO₂ Th','°C'],['pressure_bar_estimate','Estimated pressure','bar']].filter(([k])=>r[k]!=='н.о.').map(([k,t,u])=>t+' '+r[k]+' '+u).join(' · '))+'</p>'+
-    '<small>'+esc(r.qualification)+'</small><div class="mineActions">'+link(r.table_url,'Table p. 96')+link(r.context_url,'Context p. '+r.context_page)+'</div></details>').join('')
+    '<small>'+esc(r.qualification)+'</small>'+compare(r)+'<div class="mineActions">'+link(r.table_url,'Table p. 96')+link(r.context_url,'Context p. '+r.context_page)+'</div></details>').join('')
   display(m.name+' · Kukulbey','<div class="mineDirectory atlasAudit"><div class="mineActions">'+
    button('kukBack','← Mine search')+Object.keys(keys).filter(k=>k!==code).map(k=>button(k,data.regional[k].name)).join('')+'</div>'+
    '<h3>Historical tungsten working</h3><strong>'+esc(m.aliases)+'</strong><p>'+esc(m.evidence)+'</p><small>'+esc(m.position)+'</small>'+
@@ -119,6 +131,8 @@ const mineResearch=(()=>{
     '<details><summary>All '+data.trace.length+' archival entries</summary>'+data.trace.map(cite).join('')+'</details>'+
     link(docs+'Vugg-Bukuka-trace.csv','Archive register'):'')+
    '<h3>2019 · '+rows.length+' inclusion groups</h3><p>Each line is a group, sometimes spanning two specimens. Ranges use decimal commas. Ice and eutectic columns use the printed minus-degree convention. Undetermined fields are omitted. Raman gases are qualitative, ± marks qualified presence.</p>'+
+   '<p>Expand a group to compare the table with the text and photographs. The chloride systems are interpretations of freezing behaviour. Photographs show candidate groups, with no individual analysis number or working location.</p>'+
+   link(docs+'Vugg-Kukulbey-prose.csv','Paragraph audit')+' · '+link(docs+'Vugg-Kukulbey-panels.csv','12 panel readings')+
    button('kukGrowth',sample?'Open Buk-4 growth evidence ↗':'Open growth evidence ↗')+readings+link(docs+'Vugg-Kukulbey.csv','All readings and source fingerprints')+'</div>')
   $('kukBack').onclick=()=>back()
   $('kukGrowth').onclick=()=>associations.inspectClaim('Paper/'+keys[code]+(sample?'/04':'/01'))

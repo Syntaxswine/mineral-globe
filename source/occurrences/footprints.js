@@ -70,6 +70,7 @@ const footprintView=(()=>{
    '<h3>'+num(links.length)+(links.length===1?' position':' positions')+' inside</h3>'+
    (links.length?'<p>'+num(distinct)+' inventory '+(distinct===1?'ID':'IDs')+'. Location alone cannot tell us which operations made this footprint.</p>':
    '<p>No public position falls strictly inside. A mine may be listed elsewhere, or this could be ancillary land.</p>')+
+   (Object.hasOwn(data.christmas.labels,id)?christmasView.card('mine/'+id):'')+
    cases(data,id)+
    links.map(([key,n])=>{
     const r=data.rows[data.tw.rowIndex.get(key)]

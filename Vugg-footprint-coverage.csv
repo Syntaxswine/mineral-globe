@@ -44,7 +44,7 @@ CF,Central African Republic,0,0,0
 TD,Chad,0,0,0
 CL,Chile,881,816,135
 CN,China,30865,30809,64
-CX,Christmas Island,14,14,0
+CX,Christmas Island,14,13,1
 CC,Cocos (Keeling) Islands,0,0,0
 CO,Colombia,213,203,11
 KM,Comoros,0,0,0
@@ -249,4 +249,4 @@ ZM,Zambia,244,220,31
 ZW,Zimbabwe,589,551,43
 AX,Åland Islands,0,0,0
 XK,Kosovo,30,30,0
-,No single listed interior,217,207,27
+,No single listed interior,217,206,28

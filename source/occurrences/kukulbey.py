@@ -69,6 +69,70 @@ def fluids():
             table_page_sha256=fingerprint(red,7),pdf_sha256=sha(red)))
     assert len(entries)==23 and entries[7]['Raman_gas']=='CO2±CH'
     return entries
+# Re-read the original printed columns, figure labels and caption independently.
+# Chemical systems inferred from eutectics are not concentrations or direct ion measurements.
+def interpretation():
+    notes=[
+        (6,'right · veins II','Na, Fe','290–310','Gas includes methane and carbon dioxide, with rare nitrogen. Prose II corresponds to table association 1.'),
+        (6,'right · veins II','Na, K','220–250','Carbon dioxide dominates, with methane. The cation change is an interpretation from eutectic temperatures.'),
+        (6,'left · greisen I','Na, K','350–390','Text reports liquid homogenization. The table Th cell is undetermined. The greisen discussion on p. 97 also lists the higher interval.'),
+        (6,'left · greisen I','','250–280','Editorial link to the pseudosecondary group by host, timing and interval. No separate cation assignment in this paragraph.'),
+        (6,'left · beryl','Na dominant','240–320','Prose lists methane and carbon dioxide with rare nitrogen and hydrogen.'),
+        (6,'left · beryl','','250–280','CO₂ to gas at 28–30 °C. Calculated CO₂ density 0.34–0.42 g/cm³. Total Th is a different measurement.'),
+        (6,'left · beryl','','','Inclusions cracked during heating. The text tentatively suggests silicates and an unidentified dark phase. No usable Th.'),
+        (6,'left · beryl','','140–190','The prose names methane as a minor gas. The table ends with CH and no subscript. Retain both readings.'),
+        (6,'right · veins III','K, Na','285–325','Gas description includes carbon dioxide, methane and hydrogen sulfide, with rare nitrogen and hydrogen. No VL panel identified for this group.'),
+        (6,'right · veins III','','295–310','CO₂ to gas at 14–27 °C. Calculated CO₂ density 0.15–0.27 g/cm³. The English caption calls this VL, the Russian caption and table VLC.'),
+        (6,'right · veins III','','365–390','The figure labels NaCl/KCl beside a solid. The table gives 43.8–46.4 wt% NaCl equivalent. Neither establishes the Na to K ratio.'),
+        (6,'right · veins III','K, Na','190–260','Methane and carbon dioxide. The text presents the eutectic endpoints in decreasing order.'),
+        (6,'right · veins IV to p. 96 left','K, Na','340–350','CO₂ dominant, with methane and hydrogen sulfide and rare nitrogen and hydrogen. Text continues over the page break.'),
+        (7,'left · veins IV','','','The authors describe a liquid CO₂ rim forming on cooling in some VL inclusions. The table distinguishes VLC. CO₂ Th −7 to −6 °C, calculated density about 0.08 g/cm³. No independent total Th given here.'),
+        (7,'left · veins IV to right','K, Na','205–245','The authors infer the chlorides from similar eutectic temperatures. The ice interval and salinity continue in the next column.'),
+        (7,'right · greisen to p. 97 left','Na, K','285–325','The prose qualifies H₂S as occasional. Table gives H₂S without a qualifier.'),
+        (8,'left · greisen','','300–320','CO₂ to gas at 9–12 °C, calculated density 0.13–0.14 g/cm³. The prose describes liquid CO₂ forming on cooling in a subset of VL.'),
+        (8,'left · greisen','','310–330','VLS with methane and carbon dioxide. The photograph also labels NaCl/KCl.'),
+        (8,'left · greisen','Na, K, Fe','240–260','Eutectic range and cations are discussed for pseudosecondary quartz inclusions.'),
+        (8,'left · topaz','','290–350','The prose says H₂S is rare. Table and panel use an unqualified plus sign.'),
+        (8,'left · veins','','300–360','Carbon dioxide and methane in primary quartz inclusions. This is a vein group, distinct from greisen quartz.'),
+        (8,'left · AG-1 to right','K, Na, Mg','220–285','The prose gives −9 to −8 °C for the eutectic where the table says undetermined. Only an inferred chloride system.'),
+        (8,'right · AG-1','','240–260','The CO₂ homogenization and about 0.09 g/cm³ calculated density distinguish the carbonic group. The paragraph does not explicitly assign the VLC code.'),
+    ]
+    # Cyrillic panel letters, printed scale bars (not inclusion diameters) and annotations.
+    panels=[
+        (6,'а',20,'CO₂ gas + liquid',''),
+        (7,'б',30,'CO₂+CH₄','Silicate phase?'),
+        (7,'в',30,'CO₂+CH₄','Ore mineral?'),
+        (1,'г',20,'CH₄+CO₂±N₂',''),
+        (10,'д',15,'CO₂ gas + liquid',''),
+        (11,'е',25,'CO₂+CH₄+H₂S±N₂','NaCl/KCl'),
+        (13,'ж',20,'CO₂+CH₄+H₂S±N₂±H₂',''),
+        (14,'з',20,'CO₂ gas + liquid',''),
+        (18,'и',20,'CO₂+CH₄','NaCl/KCl'),
+        (20,'к',15,'CO₂+CH₄+H₂S',''),
+        (21,'л',30,'CO₂+CH₄',''),
+        (22,'м',15,'CO₂±CH₄',''),
+    ]
+    readings=fluids()
+    assert len(notes)==len(readings)
+    prose=[]
+    for v,(n,loc,ions,temp,text) in zip(readings,notes):
+        end=7 if v['table_row'] in (13,15) else 8 if v['table_row']==16 else 0
+        prose.append(dict(table_row=v['table_row'],study=v['study'],sample=v['sample'],host=v['host'],
+            timing=v['timing'],phase=v['phase'],table_Th_C=v['Th_C'],prose_Th_C=temp,
+            inferred_chloride_cations=ions,note=text,locator=f'p. {89+n} · {loc}',page_url=url(red,n),
+            page_sha256=fingerprint(red,n),continued=url(red,end) if end else '',
+            continued_sha256=fingerprint(red,end) if end else '',table_url=v['table_url'],pdf_sha256=v['pdf_sha256']))
+    figures=[]
+    for j,(row,letter,bar,gas,solid) in enumerate(panels):
+        v=readings[row-1]
+        assert v['timing']=='primary'
+        figures.append(dict(panel=letter,grid_row=j//3+1,grid_column=j%3+1,scale_bar_um=bar,
+            gas_label=gas,solid_label=solid,deposit=v['deposit'],host=v['host'],phase_table=v['phase'],
+            phase_caption_ru=v['phase'],phase_caption_en='VL' if letter=='д' else v['phase'],
+            candidate_table_row=row,scope='Group comparison only. No individual sample, measurement or pit assignment.',
+            image=url(red,9),caption=url(red,10),caption_sha256=fingerprint(red,10),pdf_sha256=sha(red)))
+    return prose,figures
+
 def collect():
     import international as m
     from followup import record,reading
