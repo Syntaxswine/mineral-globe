@@ -1,7 +1,7 @@
 // One geographical reference, a map sheet, a licence and a reporting unit are different things.
 const recordView=(()=>{
  const repo='https://github.com/Syntaxswine/mineral-globe/blob/main/Vugg-'
- const titles={askar:'Bahrain',oman:'Oman and Cyprus',kg:'Kyrgyz licences',kumtor:'Kumtor',fluid:'Inclusion gas',growth:'Gold textures',us:'MSHA',nc:'New Caledonia',cagou:'Cagou growth',dzhida:'Dzhida fluids',gb:'UK yearbook',pennines:'Pennine fluids',coasts:'Quarry histories'}
+ const titles={hebron:'West Bank',halite:'Halite brines',askar:'Bahrain',oman:'Oman and Cyprus',kg:'Kyrgyz licences',kumtor:'Kumtor',fluid:'Inclusion gas',growth:'Gold textures',us:'MSHA',nc:'New Caledonia',cagou:'Cagou growth',dzhida:'Dzhida fluids',gb:'UK yearbook',pennines:'Pennine fluids',coasts:'Quarry histories'}
  const go=(k,l,on=false)=>'<button class="inlineButton" data-shelf="'+esc(k)+'" aria-pressed="'+on+'">'+esc(l)+'</button>'
  const pick=(id,label,pairs,v='')=>'<label>'+label+'<select id="'+id+'">'+pairs.map(([key,t])=>'<option value="'+esc(key)+'"'+(v===key?' selected':'')+'>'+esc(t)+'</option>').join('')+'</select></label>'
  const options=v=>[...new Set(v)].sort().map(t=>[t,t])
@@ -454,11 +454,92 @@ const recordView=(()=>{
    '<p>116 inclusions underlie the summaries. Individual signals and detection limits in the research supplement remain unchecked.</p>'+
    '<h3>Quartz generations</h3>'+seq('Bani Umar North')+sources)
  }
+ function hebron(data,focus){
+  const rows=data.rows, initial=rows.find(r=>r.site===focus)||rows.find(r=>r.site==='HBQ-63-096')
+  const sheet='https://github.com/Syntaxswine/mineral-globe/blob/main/Vugg-Hebron-'
+  const badge=r=>r.proposal|| (r.page===37?'Overview only':'No single plan match')
+  function diagram(site){
+   const all=site.page===37,local=all?rows:rows.filter(r=>r.page===site.page)
+   const W=306,H=all?290:209
+   const bounds=k=>[Math.min(...local.map(r=>r[k])),Math.max(...local.map(r=>r[k]))]
+   const [x,X]=bounds('easting_m'),[y,Y]=bounds('northing_m')
+   const scale=Math.min((W-40)/(X-x),(H-50)/(Y-y))
+   const xx=r=>(W/2+(r.easting_m-(x+X)/2)*scale).toFixed(1)
+   const yy=r=>((H-16)/2-(r.northing_m-(y+Y)/2)*scale).toFixed(1)
+   const bar=all?2000:X-x>2100?500:250
+   const palette={'Open space':'#74d8bd',Development:'#81afff','Overview only':'#bf9ce5','No single plan match':'#ff975f'}
+   return '<svg id="hbPlot" role="img" aria-label="Quarry symbols in their relative UTM positions, north up. Selected point ringed in gold." viewBox="0 0 '+W+' '+H+'" style="display:block;width:100%;background:#0d1c27;border-radius:6px">'+
+    [1,2,3,4,5].map(i=>'<path stroke="#24414b" stroke-dasharray="2 4" d="M'+i*51+' 0V'+(H-25)+'"/>').join('')+
+    local.map(r=>'<circle fill="'+palette[badge(r)]+'" r="'+(all?1.55:3.1)+'" cx="'+xx(r)+'" cy="'+yy(r)+'"><title>'+r.site+' · '+badge(r)+'</title></circle>').join('')+
+    '<circle fill="none" stroke="#ffd168" stroke-width="2" r="7" cx="'+xx(site)+'" cy="'+yy(site)+'"/>'+
+    '<path stroke="#bce0e2" d="M13 '+(H-17)+'v4h'+(bar*scale).toFixed(1)+'v-4M286 26V9l-4 7m4-7 4 7" fill="none"/>'+
+    '<g fill="#cbe6ea" font-size="11"><text x="'+(18+bar*scale)+'" y="'+(H-10)+'">'+bar+' m</text><text x="282" y="40">N</text></g></svg>'+
+    '<small>Gold ring · selection. <span style="color:#74d8bd">Green · open space</span> and <span style="color:#81afff">blue · development</span> are proposals. Orange · unresolved. '+(all?'Purple · outside clusters. All 305 shown.':local.length+' symbols in this map, including any filtered out.')+'</small>'
+  }
+  $('shBody').innerHTML='<h3>Southern West Bank · limestone quarries</h3>'+
+   '<p>305 symbols in a 2009/10 study. Two satellite dates place each map frame within 10 m of the other fit. The original symbol positions and their accuracy on the ground remain uncertain.</p>'+
+   '<div id="shFilters">'+pick('hbArea','Area',all('All mapped areas',rows.map(r=>r.area)))+
+   pick('hbProposal','Rehabilitation plan',all('Any proposal or gap',rows.map(badge)))+query('Area, HBQ reference or exact plan number')+'</div>'+box+
+   '<details><summary>Why do the Injas counts differ?</summary><p>The text counts 97 within three clusters. Fig. 4.13.b has 110 symbols and Fig. 7.5.b describes 97 open-space and 13 development proposals inside. Its caption separately identifies 13 outside. Table 6.1 reports 292 across the whole study, 13 fewer than our count. Keep the disagreement visible.</p>'+
+   '<p>Labels can repeat. Search 107 to compare Irbea and Beit Fajjar. The plan match uses the arrangement of symbols across each pair of maps. The survey does not establish operator identity, legal status or implementation.</p>'+
+   link(data.source+'#page=148','Injas plan')+' · '+link(data.source+'#page=134','Table 6.1')+'</details><p>'+
+   link(sheet+'quarries.csv','Map and plan matches')+' · '+link(sheet+'fit.csv','Seven map fits')+'</p>'
+  list(rows,(r,q)=>(!$('hbArea').value||r.area===$('hbArea').value)&&(!$('hbProposal').value||badge(r)===$('hbProposal').value)&&
+    (!q||normalize(r.area+' '+r.site).includes(q)&&!/^[0-9]+$/.test(q)||r.plan_label===q),
+   r=>r.area+' · '+r.site,r=>{
+    const m=data.controls.find(a=>a.map_page===r.page)
+    return '<h3>'+r.site+' · '+r.area+'</h3>'+diagram(r)+
+     '<p class="gold">'+badge(r)+(r.plan_label?' · label '+r.plan_label:'')+'</p>'+
+     (r.plan_page?'<p>Candidate plan dot at ('+r.plan_x+', '+r.plan_y+'). Offset after alignment '+r.residual_px+' plan px. '+(r.plan_label?'Labels only identify a place on this plan.':'Label reading withheld.')+' '+link(data.source+'#page='+r.plan_page,'Plan · PDF '+r.plan_page)+'</p>':
+       '<p>'+(r.page===37?'The overview is coarser. No individual rehabilitation decision was assigned.':'No one-to-one plan match. The quarry symbol also appears in the contour map.')+'</p>')+
+     '<nav>'+go('map/'+r.site,'Locate on globe')+link(r.url,'Fig. '+r.figure+' · PDF '+r.page)+'</nav>'+
+     '<small>Map pixel '+r.x+', '+r.y+' · from upper left. '+(r.page===37?'Photo on PDF page 35 shares this outline. ':'')+'UTM 36N · '+Math.round(r.easting_m)+' E, '+Math.round(r.northing_m)+' N. Frame shift '+Math.round(10*Math.hypot(m.oct_x-m.feb_x,m.oct_y-m.feb_y))+' m. Contains modified Copernicus Sentinel data (2017).</small>'
+   },initial)
+ }
+ function halite(focus){
+  const d=brineStudy,lake=focus==='core',i=(Number(focus)||1)-1
+  const nav='<nav>'+d.groups.map((g,k)=>go('halite/'+(k+1),g.key,k===i&&!lake)).join('')+go('halite/core','Core 5017-1-A',lake)+'</nav>'
+  const source=link(repo+'Halite-cells.csv','Cell register')+' · '+link(d.doi,'Weldeghebriel et al. 2020')
+  if(lake){
+   const rows=d.core.map((v,j)=>[j+1,...v]),stages=['MIS 7c','MIS 7a','MIS 5e','MIS 5c']
+   const pairs=stages.map(stage=>[stage,rows.filter(t=>t[1]===stage)])
+   $('shBody').innerHTML=nav+'<h3>Dead Sea · 1,745 inclusion rows</h3>'+
+    '<p class="gold">Sound speed was measured. Density was derived at 25 °C and 1 atm. Sodium and magnesium are reconstructions using pore water and evaporation modelling.</p>'+
+    '<table><tr><th>Stage</th><th>Rows</th><th>Sound speed · m/s</th></tr>'+
+    pairs.map(([stage,rr])=>{const v=rr.map(t=>+t[4]);return '<tr><td>'+stage+'</td><td>'+rr.length+'</td><td>'+Math.min(...v)+'–'+Math.max(...v)+'</td></tr>'}).join('')+
+    '</table><div id="shFilters">'+pick('hlStage','Marine isotope stage',[['','All stages'],...stages.map(s=>[s,s])])+query('Data row or exact depth in metres')+'</div>'+box+
+    '<small>Guillerm et al. (2024) · PANGAEA 969418 · CC BY 4.0. Data rows preserve repeats. Core water is separate from the modern laser study.</small>'+
+    '<p>'+link(d.pangaea,'Source data')+' · '+link(d.paper,'2023 reconstruction')+' · '+link(repo+'Halite-core.csv','Row register')+'</p>'
+   list(rows,(r,q)=>(!$('hlStage').value||r[1]===$('hlStage').value)&&(!q||q===String(r[0])||q===r[2]),
+     r=>'Row '+r[0]+' · '+r[1]+' · '+r[2]+' m',r=>'<h3>'+r[3]+' ka BP · '+r[2]+' m</h3><p>Measured '+r[4]+' m/s → density '+r[5]+' g/cm³</p>'+
+      '<p>Modelled Na '+r[6]+' and Mg '+r[7]+' mmol/L. Relative volume '+r[8]+'.</p><p>Observed halite thickness '+r[12]+' m. Model '+r[9]+' m (−'+r[10]+', +'+r[11]+' m at 1σ).</p>'+
+      '<small>Signed model outputs retained. Negative computed thickness is not an observed negative layer. Age and depth can repeat across rows.</small>')
+   return
+  }
+  const g=d.groups[i],rows=d.laser.filter(t=>t[0]===g.key)
+  $('shBody').innerHTML=nav+'<h3>'+g.site+'</h3><p>'+g.period+' · '+rows.length+' laser rows</p><p>'+g.growth+' '+g.locator+'</p>'+
+   (i===3?'<p class="gold">23 stated, 22 transcribed. Both available readings jump from 15 to 17. Inclusion 16 is unresolved.</p>':'')+
+   '<div id="shFilters">'+query('Inclusion number')+pick('hlDepth','Depth below halite surface',[['','All depth classes'],['S','Shallow'],['I','Intermediate'],['D','Deep']])+'</div>'+box+
+   '<small>Mg is the internal standard. Sulfate is calculated from sulfur. Less-than signs preserve detection limits. The host contributes Na and K. Table 3 does not provide a sodium result.</small><p>'+source+'</p>'
+  list(rows,(r,q)=>(!q||r[1]===q)&&(!$('hlDepth').value||r[3]===$('hlDepth').value),r=>r[0]+'_'+r[1]+' · '+r[2]+' µm',r=>{
+   return '<h3>'+r[0]+'_'+r[1]+'</h3><small>'+r[2]+' µm · depth class '+r[3]+' · laser quality '+(r[4]?r[4]+' / 5':'4 or 5 stars, unresolved')+'</small>'+
+   '<p class="gold">Mg fixed at '+r[5]+' mmol/kg H₂O · '+g.calibration+'</p>'+
+   '<table><tr><th>Analyte</th><th>Inclusion</th>'+(i?'':'<th>Brine</th>')+'<th>Per kg H₂O</th></tr>'+
+   d.columns.slice(1).map((field,j)=>{
+    const [name,unit]=field.split('_')
+    return '<tr><td>'+name+'</td><td>'+esc(r[j+6])+'</td>'+(i?'':'<td>'+(d.ICP[name]??'—')+'</td>')+'<td>'+(unit==='umol'?'µmol':'mmol')+'</td></tr>'
+   }).join('')+'</table>'+
+   (i?'':'<p>Brine shows selected same-site ICP-OES results. Dashes omit comparisons. K in the 12 rounded inclusion rows averages 210.8 vs 180 mmol/kg in water. Table 3 gives 12% error, §4.5 gives 15%. The rounded rows imply +17.1%.</p>')+
+   link(d.pdf+'#page='+(i<2?41:42),'Table 3 · '+r[0]+'_'+r[1])
+  })
+ }
  function open(data,key,jump,back,sheet){
   const [area,...tail]=key.split('/')
   const focus=tail.join('/')
   display('Mines, licences and analytical records','<style>#shBook{overflow-wrap:anywhere}#shBook article{border-top:1px solid #8dcabc52;padding:10px 0;margin-top:10px}#shBook small,#shBook select,#shBook input{display:block;margin:6px 0}#shBook input,#shBook select{padding:7px;width:100%;min-width:0}#shBook summary{cursor:pointer}#shBook nav{display:flex;flex-wrap:wrap;gap:4px;margin:10px 0}#shBook button[aria-pressed=true]{color:#ffd888;border-color:#ffd888}#shBook table{font-size:12px;width:100%;text-align:left;margin:10px 0;border-collapse:collapse}#shBook tr{border-bottom:1px solid #92acb73b}#shBook td,#shBook th{padding:5px 2px}#shBook th{color:#a1ddd6}</style><section id="shBook">'+go('back','← Mine directory')+
-   '<nav>'+Object.entries(titles).map(([k,t])=>go(k,t,k===area)).join('')+'</nav><div id="shBody"></div><p>'+link(repo+(['askar','oman'].includes(area)?'From-Askar':['gb','pennines'].includes(area)?'BritPits':['nc','cagou','coasts','dzhida'].includes(area)?'Coasts':'Registers')+'.md','Methods and limits')+'</p></section>')
+   '<nav>'+Object.entries(titles).map(([k,t])=>go(k,t,k===area)).join('')+'</nav><div id="shBody"></div><p>'+link(repo+(['hebron','halite'].includes(area)?'Hebron':['askar','oman'].includes(area)?'From-Askar':['gb','pennines'].includes(area)?'BritPits':['nc','cagou','coasts','dzhida'].includes(area)?'Coasts':'Registers')+'.md','Methods and limits')+'</p></section>')
+  if(area==='hebron')hebron(data.hebron,focus)
+  if(area==='halite')halite(focus)
   if(area==='askar')askar(data.askar)
   if(area==='oman')oman(focus)
   if(area==='gb')britain(data.british,focus)

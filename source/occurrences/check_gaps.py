@@ -17,7 +17,7 @@ def verify(data,rows,table,manifest):
     assert {k:world[k]['public_records'] for k in ('SJ','MT','HK','QA','LB','XK')}==dict(
         SJ=27,MT=1,HK=2,QA=1,LB=5,XK=2)
     assert sum(1 for k,t in world.items() if k!='XK' and t['point_records'])==233
-    assert sum(1 for k,t in world.items() if k!='XK' and t['public_records'])==235
+    assert sum(1 for k,t in world.items() if k!='XK' and t['public_records'])==236
     assert {k for k,t in world.items() if not (t['point_records'] or t['public_records']) and t['yearbook_ids']}==set()
     gaz=table('Vugg-gazetteer.csv')
     assert Counter(g['country'] for g in gaz if g['site'] and g['country'] in ('MT','HK','QA','LB','XK'))==dict(

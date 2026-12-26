@@ -168,7 +168,7 @@ NO,Norway,Norway,71,0,MRDS 35 · EUR 34 · PH 2,Multiple inventories,country-lis
 OM,Oman,Oman,8,0,MEA 4 · MRDS 4,Multiple inventories,country-list,7,34,38,0,34
 PK,Pakistan,Pakistan,24,0,MRDS 13 · ASI 10 · PH 1,Multiple inventories,country-list,24,36,40,0,36
 PW,Palau,Palau,12,8,GAZ 12,Single inventory,country-list,7,0,0,0,0
-PS,"Palestine, State of",,0,0,,No rows,country-list,6,0,0,0,0
+PS,"Palestine, State of","Palestine, State of",305,0,HBQ 305,Single inventory,country-list,311,0,0,0,0
 PA,Panama,Panama,109,0,MRDS 109,Single inventory,country-list,100,1,3,0,1
 PG,Papua New Guinea,Papua New Guinea,49,0,MRDS 36 · ASI 8 · WU 5,Multiple inventories,country-list,48,10,20,0,10
 PY,Paraguay,Paraguay,25,0,MRDS 25,Single inventory,country-list,32,0,0,0,0

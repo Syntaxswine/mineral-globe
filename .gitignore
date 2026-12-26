@@ -401,6 +401,14 @@
 !/Vugg-BritPits.md
 !/Vugg-Pennine-*.csv
 !/Vugg-Pennine-study.json
+!/source/occurrences/hebron.py
+!/source/occurrences/brine_audit.py
+!/Vugg-Halite-*.csv
+!/Vugg-Halite-study.json
+!/source/occurrences/hebron_fit.py
+!/source/occurrences/check_hebron.py
+!/Vugg-Hebron-*.csv
+!/Vugg-Hebron.md
 !/Vugg-Coasts.md
 !/Vugg-Wallis-review.csv
 !/Vugg-NC-sites.csv

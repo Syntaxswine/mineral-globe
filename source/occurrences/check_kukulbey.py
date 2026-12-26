@@ -36,7 +36,7 @@ def verify(data,rows,table):
     labels=Counter(r[3] for r in rows.values())
     assert labels.pop('')==labels.pop('Russia, Kazakhstan')==1
     assert {r['source_label']:int(r['public_records']) for r in world if r['source_label']}==labels
-    assert sum(int(r['public_records'])==0 for r in world)==14
+    assert sum(int(r['public_records'])==0 for r in world)==13
     assert sum(int(r['no_commodity']) for r in world)==sum(r[3] in labels and not (r[4] or r[5] or r[14]) for r in rows.values())
     for r in world:
         assert sum(int(v.split()[-1]) for v in r['by_inventory'].split(' · ') if v)==int(r['public_records'])

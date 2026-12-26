@@ -470,7 +470,10 @@ label{min-height:24px;font-size:14px}label i{width:10px;height:10px;border-radiu
 .foLegend span:first-child{color:#76dcca}
 .foLegend span:nth-child(2){color:#ffbb80}
 #record svg.osmSketch{display:block;width:min(260px,100%);height:auto;stroke:none;margin:10px auto}
-#bhDiagram,#omBins svg{display:block;margin:12px auto;width:100%;max-width:460px;height:auto;stroke:none;fill:#d5e5ec;background:#0a1d2a;font:12px system-ui;pointer-events:auto}
+#coverage #shBook #shBody table{min-width:0}
+#coverage #shBook #shBody label{display:block;min-width:0;margin-top:8px}
+#coverage #shBook #shBody input[type=search]{height:auto;min-height:34px;appearance:auto}
+#bhDiagram,#omBins svg,#hbPlot{display:block;margin:12px auto;width:100%;max-width:460px;height:auto;stroke:none;fill:#d5e5ec;background:#0a1d2a;font:12px system-ui;pointer-events:auto}
 #coverage #omPane table{width:100%;min-width:0;font-size:13px;font-variant-numeric:tabular-nums}
 #coverage #omPane th,#coverage #omPane td{white-space:normal;overflow-wrap:anywhere;padding:5px}
 #omPane nav button[aria-pressed=true]{background:#19414a;border-color:#87c7be;color:white}

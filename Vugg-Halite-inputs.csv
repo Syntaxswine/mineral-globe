@@ -1,0 +1,5 @@
+﻿file,source,sha256,bytes
+west30/elmeta.xml,https://api.elsevier.com/content/article/PII:S0009254120303016?httpAccept=text/xml,6fc6934fe28251fddac55a86f8747e75e0c60b8e54bf51393c4a7bd565e5fa46,1901
+west30/chemref.json,https://api.crossref.org/works/10.1016/j.chemgeo.2020.119762,90eefe580fc4a2b0bfb841adb74a555539ac8dd5f1104c546ffddf8224c0e5dd,26512
+west30/deadreg.html,https://doi.pangaea.de/10.1594/PANGAEA.969418,b1d7f16ec407477d5246477bdc5afa6e073f138ef0bab2a167a432905b200a95,128926
+west30/deadtab.tab,https://doi.pangaea.de/10.1594/PANGAEA.969418?format=textfile,e7b7b43fe5945ca4297a90c06cc2245f0e36d4d310a72139384e5629d6e8628e,140127

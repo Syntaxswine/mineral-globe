@@ -1207,6 +1207,16 @@ sigeom-nonmetal.csv,8366cb5dade5992a4b9042d86f625ab5b3779aa3b81a00cb47180a156aa2
 sigeom-metal.csv,bffdbe63edc73ba3070f2fdcac2fff71d02d4d4542b433f6e34a7acca517d914,3310464,https://gq.mines.gouv.qc.ca/documents/SIGEOM/TOUTQC/FRA/CSV/SIGEOM_QC_Indices_gites_mines_et_carrieres_CSV/Substances%20metalliques.csv
 grand-est.json,95c6abb792d70e7a148eeec5d2d4b03111d8d27559eb5ae4bc9d75054f64d763,17749,https://www.data.gouv.fr/api/1/datasets/carrieres-en-activite-dans-le-grand-est/
 grand-est.zip,8145e5ea226fdb7151abbf4254e9317bb133b30048b0f2d51a5b0544f6a5f787,420677,https://atom.geo-ide.developpement-durable.gouv.fr/atomArchive/GetResource?id=acf4be34-7537-484b-bbaf-37619ee8ecdb&dataType=dataset
+west30/psthesis.html,3a19ebbf0dfff559db51c7b50ac4c9335b0d8673da1885c7cb3c4d6cc0f3c7f4,84204,https://art.torvergata.it/handle/2108/1256
+west30/abuk.pdf,46075a5546c1b73195876fcffab9364b22c7c436ff431eff00ecbe4ab8d19838,40225957,https://art.torvergata.it/bitstream/2108/1256/1/MOTASEM%20ABUKHALAF%20Tesi.pdf
+west30/psmap.html,896eebdab51e0095686c8911afbb82c4c109b2c797717bcf21f8aff9343507cb,97949,https://geomolg.ps/Geocortex/Essentials/REST/sites/A3/map/mapservices
+west30/qmore.html,0461f73a9acb7678ae9f31e9dbe19123d83f2f510a6b77d229ed6366615cbdd7,10870,https://geomolg.ps/Geocortex/Essentials/REST/sites/A3/map/mapservices/130/layers/3
+west30/q3.json,5350d216bd85c7df18dcf66b9257114af99f04e5ffdbdfff3f4d425cf4a8db79,80,https://orthophotos.geomolg.ps/adaptor/rest/services/MiscellaneousLayers_02/MapServer/3?f=pjson
+west30/scene17.json,fd04a72c109a7c54c9f5ae406281b84f97ca548be559ab95fe853959e5fba100,2072001,"https://earth-search.aws.element84.com/v1/search?collections=sentinel-2-l2a&bbox=35.17,31.55,35.18,31.59&limit=100&datetime=2017-01-01T00:00:00Z/2017-12-31T23:59:59Z"
+west30/octY.tif,fc926c611394f1ab8383c89ac3c70abce1eb347dc23e7e77e6e5f30946d6a4ef,222811191,https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/36/R/YV/2017/10/S2B_36RYV_20171023_0_L2A/B04.tif
+west30/octN.tif,9832fb6dc1a794dad714ae6c5456c780187ce4ad8f11e6ad15cc777c44c19374,75910025,https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/36/S/YA/2017/10/S2B_36SYA_20171023_0_L2A/B04.tif
+west30/febY.tif,5a097bb80a3e9a21f1d1d2ade659c09f8648ec39c190b800f3d709a84e1a9c8c,229003534,https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/36/R/YV/2017/2/S2A_36RYV_20170220_0_L2A/B04.tif
+west30/febN.tif,187b57f837aa2623a479ad597bfc65d36e7141495536c6d523472d3899e033f9,237821927,https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/36/S/YA/2017/2/S2A_36SYA_20170220_0_L2A/B04.tif
 gulf29/bqeia.pdf,3f633887957ce676fa220fbc25d66aa2110a77053405900787f93e3f511b7194,5374371,https://www.nexi.go.jp/environment/info/pdf/eia_17-042_04.pdf
 gulf29/alba.pdf,917a4171c20030f0d149d2d5779ebd055df888d2661d1315e7a254deb61f0ce2,12381806,https://www.albasmelter.com/uploads/ESIA_Report_of_Reduction_Line_6_and_PS5.pdf
 gulf29/nihr.pdf,4d160d2156558062bcdd9bd343b36175863321ee7070f48e08859520a011e0a4,2741193,https://www.nihr.org.bh/EN/MediaHandler/GenericHandler/documents/download/NIHR_2019_En.pdf
