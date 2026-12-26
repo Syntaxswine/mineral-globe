@@ -38,7 +38,7 @@ const mineResearch=(()=>{
     return !f||r.gap===f
    }).sort((a,b)=>a.public_records-b.public_records||a.name.localeCompare(b.name))
    const total=k=>num(rows.reduce((n,r)=>n+r[k],0))
-   $('gapCount').textContent=rows.length+' areas · '+total('public_records')+' records by label · '+total('point_records')+' by map · '+total('yearbook_ids')+' yearbook IDs'
+   $('gapCount').textContent=rows.length+(rows.length===1?' area · ':' areas · ')+total('public_records')+' records by label · '+total('point_records')+' by map · '+total('yearbook_ids')+' yearbook IDs'
    $('gapRows').innerHTML=rows.map(r=>'<article><strong>'+esc(r.name)+' · '+r.code+'</strong>'+
      '<div class="worldTotals">'+[['iso','public_records','by label'],['land','point_records','by map'],['yb','yearbook_ids','yearbook IDs']].map(([k,n,t])=>
       r[n]?'<button class="inlineButton" data-'+k+'="'+r.code+'">'+num(r[n])+' '+t+' ↗</button>':'<small>0 '+t+'</small>').join('')+'</div>'+

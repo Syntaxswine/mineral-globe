@@ -56,6 +56,10 @@
 !/Vugg-Aruba-lots.csv
 !/Vugg-Aruba-shipments.csv
 !/Vugg-Polar-*.csv
+!/Vugg-Gulf-*.csv
+!/source/occurrences/gulf.py
+!/source/occurrences/gulf.js
+!/source/occurrences/check_gulf.py
 !/Vugg-Atlantic-*.csv
 !/source/occurrences/sthelena.py
 !/source/occurrences/sthelena.js

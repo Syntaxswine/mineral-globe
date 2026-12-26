@@ -65,7 +65,7 @@ DO,Dominican Republic,Dominican Republic,47,0,MRDS 44 · WU 2 · LAC 1,Multiple 
 EC,Ecuador,Ecuador,125,0,MRDS 125,Single inventory,country-list,124,9,12,0,9
 EG,Egypt,Egypt,166,0,MRDS 134 · AFR 25 · PH 6 · WU 1,Multiple inventories,country-list,160,41,45,0,41
 SV,El Salvador,El Salvador,10,0,MRDS 8 · LAC 2,Multiple inventories,country-list,10,2,2,0,2
-GQ,Equatorial Guinea,,0,0,,No rows,country-list,0,0,0,0,0
+GQ,Equatorial Guinea,Equatorial Guinea,2,0,BKO 2,Single inventory,country-list,1,0,0,0,0
 ER,Eritrea,Eritrea,2,0,AFR 2,Single inventory,country-list,6,6,9,0,6
 EE,Estonia,Estonia,617,0,EGT 610 · EUR 4 · MRDS 2 · PH 1,Multiple inventories,country-list,609,11,12,0,11
 SZ,Eswatini,Swaziland,11,0,MRDS 7 · AFR 4,Multiple inventories,country-list,11,10,10,0,10
@@ -192,7 +192,7 @@ PM,Saint Pierre and Miquelon,Saint Pierre and Miquelon,3,3,IGN 3,Single inventor
 VC,Saint Vincent and the Grenadines,Saint Vincent and the Grenadines,1,1,GAZ 1,Single inventory,country-list,0,0,0,0,0
 WS,Samoa,Samoa,4,0,PAC 4,Single inventory,country-list,4,0,0,0,0
 SM,San Marino,,0,0,,No rows,country-list,0,0,0,0,0
-ST,Sao Tome and Principe,,0,0,,No rows,country-list,0,0,0,0,0
+ST,Sao Tome and Principe,Sao Tome and Principe,6,2,INEA 6,Single inventory,country-list,5,0,0,0,0
 SA,Saudi Arabia,Saudi Arabia,15,0,MRDS 12 · WU 2 · MEA 1,Multiple inventories,country-list,15,33,49,0,33
 SN,Senegal,Senegal,10,0,MRDS 4 · AFR 3 · PH 3,Multiple inventories,country-list,10,12,14,0,12
 RS,Serbia,Serbia,51,0,EUR 29 · MRDS 21 · WQC 1,Multiple inventories,country-list,43,23,35,0,23

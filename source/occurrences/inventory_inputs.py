@@ -1,5 +1,14 @@
 """Frozen inputs to the regional inventories and Spanish survey reviews."""
 INPUTS = {
+    "st22.pdf": "https://www.eib.org/attachments/registers/160030937.pdf",
+    "gqg.pdf": "https://www.redalyc.org/journal/2235/223569573003/223569573003.pdf",
+    "gqb.pdf": "https://www.redalyc.org/journal/2235/223574524006/223574524006.pdf",
+    "st25.pdf": "https://www.telanon.info/wp-content/uploads/2025/09/Acordao.pdf",
+    "stwb.pdf": "https://documents1.worldbank.org/curated/en/099841506192425069/pdf/IDU-cf0850b7-50cd-4e4f-b53e-66095fddee3d.pdf",
+    "st-gn.zip": "https://download.geonames.org/export/dump/ST.zip",
+    "gq19.pdf": "https://oa.upm.es/54688/1/Rocas_y_Minerales_Industriales_Guinea_Ecuatorial.pdf",
+    "stgas.pdf": "https://www.pure.ed.ac.uk/ws/portalfiles/portal/11821888/Noble.pdf",
+    "cmnyos.pdf": "https://dicames.online/jspui/bitstream/20.500.12177/7790/1/ENSET_EBO_BC_21_0358.pdf",
     "sh20.pdf": "https://www.sainthelena.gov.sh/documents/St-Helena-Island-Map-2020.pdf",
     "sh19.pdf": "https://www.sainthelena.gov.sh/documents/2019_89_Report_Dec_19-191204-1.pdf",
     "sh12.pdf": "https://sainthelenaisland.info/historicenvironmentrecord2012.pdf",

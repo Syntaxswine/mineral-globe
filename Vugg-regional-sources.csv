@@ -315,6 +315,15 @@ vic-minsite.geojson,ad510f76554f9664a5e7dd7034d5c52957861e830bdc31971e8bb8c341ab
 vic-minsite-5000.geojson,592b9a1b8d43344ca3dac313fec0c962a77bd3854c4c8722d951080a8e03df6b,6617876,https://opendata.maps.vic.gov.au/geoserver/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=open-data-platform%3Aminsite&outputFormat=application%2Fjson&srsName=EPSG%3A4326&count=20000&sortBy=siteid&startIndex=5000
 vic-minsite-10000.geojson,392ba800626b7dcf96c563aa1840ba6164140ad63294d53fc7c5172ccae305b8,6575268,https://opendata.maps.vic.gov.au/geoserver/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=open-data-platform%3Aminsite&outputFormat=application%2Fjson&srsName=EPSG%3A4326&count=20000&sortBy=siteid&startIndex=10000
 vic-minsite-15000.geojson,b40d4d688e883be551e7ef7225674e41dc88b9a73a271e730157d6b09e322cbe,4965280,https://opendata.maps.vic.gov.au/geoserver/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=open-data-platform%3Aminsite&outputFormat=application%2Fjson&srsName=EPSG%3A4326&count=20000&sortBy=siteid&startIndex=15000
+st22.pdf,3c4e6927bb19abf9a65bce22f1690a9671eb5c29471de7680f282fcee3555647,20107144,https://www.eib.org/attachments/registers/160030937.pdf
+gqg.pdf,98de3e7e52858cf31da6df9eb3b16b5e121627adc2a34f2d23468827d40b01ee,831823,https://www.redalyc.org/journal/2235/223569573003/223569573003.pdf
+gqb.pdf,b0eafdd7ea0dfd6f08729fee6d0f4850bce856489b83fa28a01bda692487535c,257779,https://www.redalyc.org/journal/2235/223574524006/223574524006.pdf
+st25.pdf,98647af62b221b94eac49cf8de19b80ac6d443a058266e45dd30ea73bb9b4234,264895,https://www.telanon.info/wp-content/uploads/2025/09/Acordao.pdf
+stwb.pdf,ff7374e968820b7f2253a1df94d8c220b0598aabf6bcca94852c9a7a10177b89,10131531,https://documents1.worldbank.org/curated/en/099841506192425069/pdf/IDU-cf0850b7-50cd-4e4f-b53e-66095fddee3d.pdf
+st-gn.zip,f59c10b6ae42cf7a6fbb937e53bc5ab5101d33921981564c7f3a2948f26cd7a2,46147,https://download.geonames.org/export/dump/ST.zip
+gq19.pdf,2872ed5e4b36bb4f50f82a3a80d7a90b75e75f93e79885941b01f83a4bace19c,4736889,https://oa.upm.es/54688/1/Rocas_y_Minerales_Industriales_Guinea_Ecuatorial.pdf
+stgas.pdf,cbb74bcd34ca93e4e3f94627286e75817127083d4444b30b8342eb72c170b1e5,2554201,https://www.pure.ed.ac.uk/ws/portalfiles/portal/11821888/Noble.pdf
+cmnyos.pdf,bf4ca8fa76e63efdba04f4d65dca6d68f72ce2b7801827d8e6148b2c4001d577,19865675,https://dicames.online/jspui/bitstream/20.500.12177/7790/1/ENSET_EBO_BC_21_0358.pdf
 sh20.pdf,4ae0f477782bd3c372b2b14e8ae58423c27d5608468f5d0df501c241e6cdd714,3544334,https://www.sainthelena.gov.sh/documents/St-Helena-Island-Map-2020.pdf
 sh19.pdf,8cacbe58b41d3f5ba93e4ccb7ab869a3f64ff7b8270cfd82adc6aaa08e18cccf,830700,https://www.sainthelena.gov.sh/documents/2019_89_Report_Dec_19-191204-1.pdf
 sh12.pdf,9ce4d6afbefa4a7d26d8c3cd45703933cfd8aaa10a628c5c80d35ff6d457dc8c,28521850,https://sainthelenaisland.info/historicenvironmentrecord2012.pdf
