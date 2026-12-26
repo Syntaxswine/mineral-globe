@@ -1,0 +1,96 @@
+﻿site,district,fid,utm_zone,boundary_m,comparison,result,world,survey
+BTM-1,Samtse,12,45,1460.1,Samtse,same,BT,https://nsdi.systems.gov.bt/server/rest/services/Hosted/Location_of_Mines_in_the_Country__view/FeatureServer/0/query?objectIds=1&outFields=*&outSR=4326&f=pjson
+BTM-2,Samtse,12,45,1757.6,Samtse,same,BT,https://nsdi.systems.gov.bt/server/rest/services/Hosted/Location_of_Mines_in_the_Country__view/FeatureServer/0/query?objectIds=2&outFields=*&outSR=4326&f=pjson
+BTM-3,Samtse,12,45,207.3,Samtse,same,BT,https://nsdi.systems.gov.bt/server/rest/services/Hosted/Location_of_Mines_in_the_Country__view/FeatureServer/0/query?objectIds=3&outFields=*&outSR=4326&f=pjson
+BTM-4,Samtse,12,45,2260.4,Samtse,same,BT,https://nsdi.systems.gov.bt/server/rest/services/Hosted/Location_of_Mines_in_the_Country__view/FeatureServer/0/query?objectIds=4&outFields=*&outSR=4326&f=pjson
+BTM-5,Samtse,12,45,2490.0,Samtse,same,BT,https://nsdi.systems.gov.bt/server/rest/services/Hosted/Location_of_Mines_in_the_Country__view/FeatureServer/0/query?objectIds=5&outFields=*&outSR=4326&f=pjson
+BTM-6,Haa,5,45,8373.5,Haa,same,BT,https://nsdi.systems.gov.bt/server/rest/services/Hosted/Location_of_Mines_in_the_Country__view/FeatureServer/0/query?objectIds=6&outFields=*&outSR=4326&f=pjson
+BTM-7,Chhukha,2,45,4821.2,Chukha,spelling,BT,https://nsdi.systems.gov.bt/server/rest/services/Hosted/Location_of_Mines_in_the_Country__view/FeatureServer/0/query?objectIds=7&outFields=*&outSR=4326&f=pjson
+BTM-8,Dagana,3,45,1065.1,Sarpang,different district,BT,https://nsdi.systems.gov.bt/server/rest/services/Hosted/Location_of_Mines_in_the_Country__view/FeatureServer/0/query?objectIds=8&outFields=*&outSR=4326&f=pjson
+BTM-9,Dagana,3,45,151.3,Sarpang,different district,BT,https://nsdi.systems.gov.bt/server/rest/services/Hosted/Location_of_Mines_in_the_Country__view/FeatureServer/0/query?objectIds=9&outFields=*&outSR=4326&f=pjson
+BTM-10,Chhukha,2,45,7136.7,Chukha,spelling,BT,https://nsdi.systems.gov.bt/server/rest/services/Hosted/Location_of_Mines_in_the_Country__view/FeatureServer/0/query?objectIds=10&outFields=*&outSR=4326&f=pjson
+BTM-11,Chhukha,2,45,2306.6,Chukha,spelling,BT,https://nsdi.systems.gov.bt/server/rest/services/Hosted/Location_of_Mines_in_the_Country__view/FeatureServer/0/query?objectIds=11&outFields=*&outSR=4326&f=pjson
+BTM-12,Chhukha,2,45,2754.8,Chukha,spelling,BT,https://nsdi.systems.gov.bt/server/rest/services/Hosted/Location_of_Mines_in_the_Country__view/FeatureServer/0/query?objectIds=12&outFields=*&outSR=4326&f=pjson
+BTM-13,Chhukha,2,45,2967.7,Chukha,spelling,BT,https://nsdi.systems.gov.bt/server/rest/services/Hosted/Location_of_Mines_in_the_Country__view/FeatureServer/0/query?objectIds=13&outFields=*&outSR=4326&f=pjson
+BTM-14,Samdrup Jongkhar,11,46,10176.3,Samdrup Jongkhar,same,BT,https://nsdi.systems.gov.bt/server/rest/services/Hosted/Location_of_Mines_in_the_Country__view/FeatureServer/0/query?objectIds=14&outFields=*&outSR=4326&f=pjson
+BTM-15,Pemagatshel,9,46,5706.4,Samdrup Jongkhar,different district,BT,https://nsdi.systems.gov.bt/server/rest/services/Hosted/Location_of_Mines_in_the_Country__view/FeatureServer/0/query?objectIds=15&outFields=*&outSR=4326&f=pjson
+BTM-16,Pemagatshel,9,46,8087.6,Samdrup Jongkhar,different district,BT,https://nsdi.systems.gov.bt/server/rest/services/Hosted/Location_of_Mines_in_the_Country__view/FeatureServer/0/query?objectIds=16&outFields=*&outSR=4326&f=pjson
+BTM-17,Samdrup Jongkhar,11,46,3802.8,Samdrup Jongkhar,same,IN,https://nsdi.systems.gov.bt/server/rest/services/Hosted/Location_of_Mines_in_the_Country__view/FeatureServer/0/query?objectIds=17&outFields=*&outSR=4326&f=pjson
+BTM-18,Samdrup Jongkhar,11,46,4470.4,Samdrup Jongkhar,same,BT,https://nsdi.systems.gov.bt/server/rest/services/Hosted/Location_of_Mines_in_the_Country__view/FeatureServer/0/query?objectIds=18&outFields=*&outSR=4326&f=pjson
+BTM-19,Samtse,12,45,3393.3,Samtse,same,BT,https://nsdi.systems.gov.bt/server/rest/services/Hosted/Location_of_Mines_in_the_Country__view/FeatureServer/0/query?objectIds=19&outFields=*&outSR=4326&f=pjson
+BTM-20,Samtse,12,45,4135.4,Samtse,same,BT,https://nsdi.systems.gov.bt/server/rest/services/Hosted/Location_of_Mines_in_the_Country__view/FeatureServer/0/query?objectIds=20&outFields=*&outSR=4326&f=pjson
+BTM-21,Samtse,12,45,3676.6,Samtse,same,BT,https://nsdi.systems.gov.bt/server/rest/services/Hosted/Location_of_Mines_in_the_Country__view/FeatureServer/0/query?objectIds=21&outFields=*&outSR=4326&f=pjson
+BTM-22,Samtse,12,45,3077.8,Samtse,same,BT,https://nsdi.systems.gov.bt/server/rest/services/Hosted/Location_of_Mines_in_the_Country__view/FeatureServer/0/query?objectIds=22&outFields=*&outSR=4326&f=pjson
+BTM-23,Samtse,12,45,4167.6,Samtse,same,BT,https://nsdi.systems.gov.bt/server/rest/services/Hosted/Location_of_Mines_in_the_Country__view/FeatureServer/0/query?objectIds=23&outFields=*&outSR=4326&f=pjson
+BTM-24,Thimphu,14,45,3993.8,Thimpu,spelling,BT,https://nsdi.systems.gov.bt/server/rest/services/Hosted/Location_of_Mines_in_the_Country__view/FeatureServer/0/query?objectIds=24&outFields=*&outSR=4326&f=pjson
+BTM-25,Thimphu,14,45,2866.3,Paro,different district,BT,https://nsdi.systems.gov.bt/server/rest/services/Hosted/Location_of_Mines_in_the_Country__view/FeatureServer/0/query?objectIds=25&outFields=*&outSR=4326&f=pjson
+BTM-26,Thimphu,14,45,2564.1,Paro,different district,BT,https://nsdi.systems.gov.bt/server/rest/services/Hosted/Location_of_Mines_in_the_Country__view/FeatureServer/0/query?objectIds=26&outFields=*&outSR=4326&f=pjson
+BTM-27,Paro,8,45,6151.2,Paro,same,BT,https://nsdi.systems.gov.bt/server/rest/services/Hosted/Location_of_Mines_in_the_Country__view/FeatureServer/0/query?objectIds=27&outFields=*&outSR=4326&f=pjson
+BTM-28,Pemagatshel,9,46,5677.5,Pemagatshel,same,BT,https://nsdi.systems.gov.bt/server/rest/services/Hosted/Location_of_Mines_in_the_Country__view/FeatureServer/0/query?objectIds=28&outFields=*&outSR=4326&f=pjson
+BTM-29,Samdrup Jongkhar,11,46,3823.8,Samdrup Jongkhar,same,BT,https://nsdi.systems.gov.bt/server/rest/services/Hosted/Location_of_Mines_in_the_Country__view/FeatureServer/0/query?objectIds=29&outFields=*&outSR=4326&f=pjson
+BTQ-1,Trongsa,17,46,11515.4,Trongsa,same,BT,https://nsdi.systems.gov.bt/server/rest/services/Hosted/Quarry_Location_view/FeatureServer/0/query?objectIds=1&outFields=*&outSR=4326&f=pjson
+BTQ-2,Trongsa,17,46,10767.3,Trongsa,same,BT,https://nsdi.systems.gov.bt/server/rest/services/Hosted/Quarry_Location_view/FeatureServer/0/query?objectIds=2&outFields=*&outSR=4326&f=pjson
+BTQ-3,Samtse,12,45,468.0,Samtse,same,IN,https://nsdi.systems.gov.bt/server/rest/services/Hosted/Quarry_Location_view/FeatureServer/0/query?objectIds=3&outFields=*&outSR=4326&f=pjson
+BTQ-4,Samtse,12,45,2895.5,Samtse,same,BT,https://nsdi.systems.gov.bt/server/rest/services/Hosted/Quarry_Location_view/FeatureServer/0/query?objectIds=4&outFields=*&outSR=4326&f=pjson
+BTQ-5,Samtse,12,45,3062.5,Samtse,same,BT,https://nsdi.systems.gov.bt/server/rest/services/Hosted/Quarry_Location_view/FeatureServer/0/query?objectIds=5&outFields=*&outSR=4326&f=pjson
+BTQ-7,Samtse,12,45,2090.4,Samtse,same,BT,https://nsdi.systems.gov.bt/server/rest/services/Hosted/Quarry_Location_view/FeatureServer/0/query?objectIds=7&outFields=*&outSR=4326&f=pjson
+BTQ-8,Bumthang,1,46,11552.4,Bumthang,same,BT,https://nsdi.systems.gov.bt/server/rest/services/Hosted/Quarry_Location_view/FeatureServer/0/query?objectIds=8&outFields=*&outSR=4326&f=pjson
+BTQ-9,Paro,8,45,793.7,Paro,same,BT,https://nsdi.systems.gov.bt/server/rest/services/Hosted/Quarry_Location_view/FeatureServer/0/query?objectIds=9&outFields=*&outSR=4326&f=pjson
+BTQ-10,Haa,5,45,9395.4,Haa,same,BT,https://nsdi.systems.gov.bt/server/rest/services/Hosted/Quarry_Location_view/FeatureServer/0/query?objectIds=10&outFields=*&outSR=4326&f=pjson
+BTQ-11,Wangdue Phodrang,19,46,9637.1,Wangdue Phodrang,same,BT,https://nsdi.systems.gov.bt/server/rest/services/Hosted/Quarry_Location_view/FeatureServer/0/query?objectIds=11&outFields=*&outSR=4326&f=pjson
+BTQ-12,Bumthang,1,46,11581.0,Bumthang,same,BT,https://nsdi.systems.gov.bt/server/rest/services/Hosted/Quarry_Location_view/FeatureServer/0/query?objectIds=12&outFields=*&outSR=4326&f=pjson
+BTQ-13,Samdrup Jongkhar,11,46,7539.6,Samdrup Jongkhar,same,BT,https://nsdi.systems.gov.bt/server/rest/services/Hosted/Quarry_Location_view/FeatureServer/0/query?objectIds=13&outFields=*&outSR=4326&f=pjson
+BTQ-14,Dagana,3,45,1196.0,Sarpang,different district,BT,https://nsdi.systems.gov.bt/server/rest/services/Hosted/Quarry_Location_view/FeatureServer/0/query?objectIds=14&outFields=*&outSR=4326&f=pjson
+BTQ-15,Dagana,3,45,214.5,Chukha,different district,BT,https://nsdi.systems.gov.bt/server/rest/services/Hosted/Quarry_Location_view/FeatureServer/0/query?objectIds=15&outFields=*&outSR=4326&f=pjson
+BTQ-16,Samtse,12,45,1090.9,Samtse,same,IN,https://nsdi.systems.gov.bt/server/rest/services/Hosted/Quarry_Location_view/FeatureServer/0/query?objectIds=16&outFields=*&outSR=4326&f=pjson
+BTQ-17,Samtse,12,45,1638.4,Samtse,same,BT,https://nsdi.systems.gov.bt/server/rest/services/Hosted/Quarry_Location_view/FeatureServer/0/query?objectIds=17&outFields=*&outSR=4326&f=pjson
+BTQ-18,Chhukha,2,45,1676.4,Chukha,spelling,BT,https://nsdi.systems.gov.bt/server/rest/services/Hosted/Quarry_Location_view/FeatureServer/0/query?objectIds=18&outFields=*&outSR=4326&f=pjson
+BTQ-19,Samtse,12,45,842.2,Samtse,same,IN,https://nsdi.systems.gov.bt/server/rest/services/Hosted/Quarry_Location_view/FeatureServer/0/query?objectIds=19&outFields=*&outSR=4326&f=pjson
+BTQ-20,Chhukha,2,45,339.8,Sarpang,different district,BT,https://nsdi.systems.gov.bt/server/rest/services/Hosted/Quarry_Location_view/FeatureServer/0/query?objectIds=20&outFields=*&outSR=4326&f=pjson
+BTQ-21,Chhukha,2,45,8177.8,Chukha,spelling,BT,https://nsdi.systems.gov.bt/server/rest/services/Hosted/Quarry_Location_view/FeatureServer/0/query?objectIds=21&outFields=*&outSR=4326&f=pjson
+BTQ-22,Samtse,12,45,1778.2,Samtse,same,BT,https://nsdi.systems.gov.bt/server/rest/services/Hosted/Quarry_Location_view/FeatureServer/0/query?objectIds=22&outFields=*&outSR=4326&f=pjson
+BTQ-23,Chhukha,2,45,3003.9,Chukha,spelling,BT,https://nsdi.systems.gov.bt/server/rest/services/Hosted/Quarry_Location_view/FeatureServer/0/query?objectIds=23&outFields=*&outSR=4326&f=pjson
+BTQ-24,Chhukha,2,45,7502.3,Chukha,spelling,BT,https://nsdi.systems.gov.bt/server/rest/services/Hosted/Quarry_Location_view/FeatureServer/0/query?objectIds=24&outFields=*&outSR=4326&f=pjson
+BTQ-25,Chhukha,2,45,7887.4,Chukha,spelling,BT,https://nsdi.systems.gov.bt/server/rest/services/Hosted/Quarry_Location_view/FeatureServer/0/query?objectIds=25&outFields=*&outSR=4326&f=pjson
+BTQ-26,Chhukha,2,45,7686.4,Chukha,spelling,BT,https://nsdi.systems.gov.bt/server/rest/services/Hosted/Quarry_Location_view/FeatureServer/0/query?objectIds=26&outFields=*&outSR=4326&f=pjson
+BTQ-27,Pemagatshel,9,46,8889.9,Samdrup Jongkhar,different district,BT,https://nsdi.systems.gov.bt/server/rest/services/Hosted/Quarry_Location_view/FeatureServer/0/query?objectIds=27&outFields=*&outSR=4326&f=pjson
+BTQ-28,Tashigang,15,46,3835.1,Trashigang,spelling,BT,https://nsdi.systems.gov.bt/server/rest/services/Hosted/Quarry_Location_view/FeatureServer/0/query?objectIds=28&outFields=*&outSR=4326&f=pjson
+BTQ-29,Mongar,7,46,486.5,Mongar,same,BT,https://nsdi.systems.gov.bt/server/rest/services/Hosted/Quarry_Location_view/FeatureServer/0/query?objectIds=29&outFields=*&outSR=4326&f=pjson
+BTQ-30,Tashigang,15,46,2448.0,Trashiyangtse,different district,BT,https://nsdi.systems.gov.bt/server/rest/services/Hosted/Quarry_Location_view/FeatureServer/0/query?objectIds=30&outFields=*&outSR=4326&f=pjson
+BTQ-31,Pemagatshel,9,46,4144.5,Samdrup Jongkhar,different district,BT,https://nsdi.systems.gov.bt/server/rest/services/Hosted/Quarry_Location_view/FeatureServer/0/query?objectIds=31&outFields=*&outSR=4326&f=pjson
+BTQ-32,Mongar,7,46,15444.1,Mongar,same,BT,https://nsdi.systems.gov.bt/server/rest/services/Hosted/Quarry_Location_view/FeatureServer/0/query?objectIds=32&outFields=*&outSR=4326&f=pjson
+BTQ-33,Tashigang,15,46,1837.5,Trashigang,spelling,BT,https://nsdi.systems.gov.bt/server/rest/services/Hosted/Quarry_Location_view/FeatureServer/0/query?objectIds=33&outFields=*&outSR=4326&f=pjson
+BTQ-34,Tashi Yangtse,16,46,5034.2,Trashiyangtse,spelling,BT,https://nsdi.systems.gov.bt/server/rest/services/Hosted/Quarry_Location_view/FeatureServer/0/query?objectIds=34&outFields=*&outSR=4326&f=pjson
+BTQ-35,Samdrup Jongkhar,11,46,34.1,Pemagatshel,different district,BT,https://nsdi.systems.gov.bt/server/rest/services/Hosted/Quarry_Location_view/FeatureServer/0/query?objectIds=35&outFields=*&outSR=4326&f=pjson
+BTQ-36,Samtse,12,45,5548.7,Samtse,same,BT,https://nsdi.systems.gov.bt/server/rest/services/Hosted/Quarry_Location_view/FeatureServer/0/query?objectIds=36&outFields=*&outSR=4326&f=pjson
+BTQ-37,Samtse,12,45,5599.6,Samtse,same,BT,https://nsdi.systems.gov.bt/server/rest/services/Hosted/Quarry_Location_view/FeatureServer/0/query?objectIds=37&outFields=*&outSR=4326&f=pjson
+BTQ-38,Thimphu,14,45,3961.4,Paro,different district,BT,https://nsdi.systems.gov.bt/server/rest/services/Hosted/Quarry_Location_view/FeatureServer/0/query?objectIds=38&outFields=*&outSR=4326&f=pjson
+BTQ-39,Paro,8,45,6696.0,Paro,same,BT,https://nsdi.systems.gov.bt/server/rest/services/Hosted/Quarry_Location_view/FeatureServer/0/query?objectIds=39&outFields=*&outSR=4326&f=pjson
+BTQ-40,Chhukha,2,45,546.7,Chukha,spelling,BT,https://nsdi.systems.gov.bt/server/rest/services/Hosted/Quarry_Location_view/FeatureServer/0/query?objectIds=40&outFields=*&outSR=4326&f=pjson
+BTQ-41,Chhukha,2,45,2456.0,Chukha,spelling,BT,https://nsdi.systems.gov.bt/server/rest/services/Hosted/Quarry_Location_view/FeatureServer/0/query?objectIds=41&outFields=*&outSR=4326&f=pjson
+BTQ-42,Thimphu,14,45,8475.8,Thimpu,spelling,BT,https://nsdi.systems.gov.bt/server/rest/services/Hosted/Quarry_Location_view/FeatureServer/0/query?objectIds=42&outFields=*&outSR=4326&f=pjson
+BTQ-43,Paro,8,45,4791.5,Paro,same,BT,https://nsdi.systems.gov.bt/server/rest/services/Hosted/Quarry_Location_view/FeatureServer/0/query?objectIds=43&outFields=*&outSR=4326&f=pjson
+BTQ-44,Thimphu,14,45,9116.4,Thimpu,spelling,BT,https://nsdi.systems.gov.bt/server/rest/services/Hosted/Quarry_Location_view/FeatureServer/0/query?objectIds=44&outFields=*&outSR=4326&f=pjson
+BTQ-45,Thimphu,14,45,2825.6,Paro,different district,BT,https://nsdi.systems.gov.bt/server/rest/services/Hosted/Quarry_Location_view/FeatureServer/0/query?objectIds=45&outFields=*&outSR=4326&f=pjson
+BTQ-46,Paro,8,45,1701.0,Paro,same,BT,https://nsdi.systems.gov.bt/server/rest/services/Hosted/Quarry_Location_view/FeatureServer/0/query?objectIds=46&outFields=*&outSR=4326&f=pjson
+BTQ-47,Paro,8,45,1816.3,Paro,same,BT,https://nsdi.systems.gov.bt/server/rest/services/Hosted/Quarry_Location_view/FeatureServer/0/query?objectIds=47&outFields=*&outSR=4326&f=pjson
+BTQ-48,Paro,8,45,6909.5,Paro,same,BT,https://nsdi.systems.gov.bt/server/rest/services/Hosted/Quarry_Location_view/FeatureServer/0/query?objectIds=48&outFields=*&outSR=4326&f=pjson
+BTQ-49,Paro,8,45,1742.8,Paro,same,BT,https://nsdi.systems.gov.bt/server/rest/services/Hosted/Quarry_Location_view/FeatureServer/0/query?objectIds=49&outFields=*&outSR=4326&f=pjson
+BTQ-50,Thimphu,14,45,2391.4,Paro,different district,BT,https://nsdi.systems.gov.bt/server/rest/services/Hosted/Quarry_Location_view/FeatureServer/0/query?objectIds=50&outFields=*&outSR=4326&f=pjson
+BTQ-51,Wangdue Phodrang,19,46,12651.9,Wangdue Phodrang,same,BT,https://nsdi.systems.gov.bt/server/rest/services/Hosted/Quarry_Location_view/FeatureServer/0/query?objectIds=51&outFields=*&outSR=4326&f=pjson
+BTQ-52,Bumthang,1,46,10203.0,Bumthang,same,BT,https://nsdi.systems.gov.bt/server/rest/services/Hosted/Quarry_Location_view/FeatureServer/0/query?objectIds=52&outFields=*&outSR=4326&f=pjson
+BTQ-53,Wangdue Phodrang,19,46,7907.6,Wangdue Phodrang,same,BT,https://nsdi.systems.gov.bt/server/rest/services/Hosted/Quarry_Location_view/FeatureServer/0/query?objectIds=53&outFields=*&outSR=4326&f=pjson
+BTQ-54,Bumthang,1,46,9698.1,Bumthang,same,BT,https://nsdi.systems.gov.bt/server/rest/services/Hosted/Quarry_Location_view/FeatureServer/0/query?objectIds=54&outFields=*&outSR=4326&f=pjson
+BTQ-55,Wangdue Phodrang,19,46,546.8,Wangdue Phodrang,same,BT,https://nsdi.systems.gov.bt/server/rest/services/Hosted/Quarry_Location_view/FeatureServer/0/query?objectIds=55&outFields=*&outSR=4326&f=pjson
+BTQ-56,Bumthang,1,46,10320.3,Bumthang,same,BT,https://nsdi.systems.gov.bt/server/rest/services/Hosted/Quarry_Location_view/FeatureServer/0/query?objectIds=56&outFields=*&outSR=4326&f=pjson
+BTQ-57,Wangdue Phodrang,19,46,3820.7,Wangdue Phodrang,same,BT,https://nsdi.systems.gov.bt/server/rest/services/Hosted/Quarry_Location_view/FeatureServer/0/query?objectIds=57&outFields=*&outSR=4326&f=pjson
+BTQ-58,Wangdue Phodrang,19,46,12905.6,Wangdue Phodrang,same,BT,https://nsdi.systems.gov.bt/server/rest/services/Hosted/Quarry_Location_view/FeatureServer/0/query?objectIds=58&outFields=*&outSR=4326&f=pjson
+BTQ-59,Wangdue Phodrang,19,46,1907.5,Wangdue Phodrang,same,BT,https://nsdi.systems.gov.bt/server/rest/services/Hosted/Quarry_Location_view/FeatureServer/0/query?objectIds=59&outFields=*&outSR=4326&f=pjson
+BTQ-60,Wangdue Phodrang,19,46,3493.4,Wangdue Phodrang,same,BT,https://nsdi.systems.gov.bt/server/rest/services/Hosted/Quarry_Location_view/FeatureServer/0/query?objectIds=60&outFields=*&outSR=4326&f=pjson
+BTQ-61,Wangdue Phodrang,19,46,12015.8,Wangdue Phodrang,same,BT,https://nsdi.systems.gov.bt/server/rest/services/Hosted/Quarry_Location_view/FeatureServer/0/query?objectIds=61&outFields=*&outSR=4326&f=pjson
+BTQ-62,Wangdue Phodrang,19,46,9234.1,Wangdue Phodrang,same,BT,https://nsdi.systems.gov.bt/server/rest/services/Hosted/Quarry_Location_view/FeatureServer/0/query?objectIds=62&outFields=*&outSR=4326&f=pjson
+BTQ-63,Wangdue Phodrang,19,46,1322.0,Wangdue Phodrang,same,BT,https://nsdi.systems.gov.bt/server/rest/services/Hosted/Quarry_Location_view/FeatureServer/0/query?objectIds=63&outFields=*&outSR=4326&f=pjson
+BTQ-64,Wangdue Phodrang,19,46,2442.6,Wangdue Phodrang,same,BT,https://nsdi.systems.gov.bt/server/rest/services/Hosted/Quarry_Location_view/FeatureServer/0/query?objectIds=64&outFields=*&outSR=4326&f=pjson
+BTQ-65,Wangdue Phodrang,19,46,10678.6,Wangdue Phodrang,same,BT,https://nsdi.systems.gov.bt/server/rest/services/Hosted/Quarry_Location_view/FeatureServer/0/query?objectIds=65&outFields=*&outSR=4326&f=pjson
+BTQ-66,Wangdue Phodrang,19,45,11716.6,Wangdue Phodrang,same,BT,https://nsdi.systems.gov.bt/server/rest/services/Hosted/Quarry_Location_view/FeatureServer/0/query?objectIds=66&outFields=*&outSR=4326&f=pjson
+BTQ-67,Paro,8,45,1034.8,Paro,same,BT,https://nsdi.systems.gov.bt/server/rest/services/Hosted/Quarry_Location_view/FeatureServer/0/query?objectIds=67&outFields=*&outSR=4326&f=pjson

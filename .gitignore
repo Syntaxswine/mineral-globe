@@ -496,6 +496,12 @@
 !/source/occurrences/chita.js
 !/source/occurrences/chita.py
 !/source/occurrences/check_chita.py
+!/Vugg-Druk.md
+!/Vugg-Druk-*.csv
+!/source/occurrences/druk.py
+!/source/occurrences/druk_studies.py
+!/source/occurrences/druk.js
+!/source/occurrences/check_druk.py
 node_modules/
 .git/
 __pycache__/

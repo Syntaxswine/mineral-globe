@@ -84,6 +84,7 @@ const mineResearch=(()=>{
      (r.code==='GM'?'<small class="gold">Wassu · a laterite quarry is documented east of the circles. The submitted coordinates land west of them. Position withheld.</small>'+link(docs+'Vugg-Fagaalu.md#wassu-in-the-gambia','Check the two bearings'):'')+
      (r.code==='AS'?'<small>One approximate platform at Faga’alu · no island-wide inventory.</small>'+link('#shore/tutuila','Trace the cut'):'')+
      (r.code==='RU'?link('#registers/chita','Chita archive and inclusion groups'):'')+
+     (r.code==='BT'?'<small>95 surveyed area centres. Four fall across the generalized India outline. Both detailed maps place them in Bhutan.</small>'+link('#registers/druk','Review leases, output and map differences'):'')+
      (r.code==='WF'?'<small>One basalt quarry in Sigave. Separate Tuatafa permits remain unconfirmed.</small>'+link('#registers/matapu','Review the Matapu inspection'):'')+
      (r.code==='NZ'?link('#registers/qmap','Survey points and coast check')+' · '+link('#registers/hauraki','Hauraki fluids'):'')+
      (r.code==='CZ'?'<small>ČGS · mined deposits and a separate register of workings. Fourteen border checks.</small>'+link('#registers/czech','Inspect a deposit')+' · '+link('#registers/former','Review old workings'):'')+

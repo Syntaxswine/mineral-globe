@@ -21,12 +21,14 @@ def verify(data,rows,table):
         n[code]+=1
         ids[code].add(fid)
         if line['site']:
-            assert code in ('GL','LV','SB','FJ','TT','KG','NC','GB')
+            assert code in ('GL','LV','SB','FJ','TT','KG','NC','GB','BT')
             v=data['regional'][line['site']]
-            assert (v['bp'][7] if code=='GB' else v[code.lower()]['facility'])==fid
+            if code=='BT':
+                assert y.druk.PLACEMENTS[fid]==line['site'] and v['country']=='Bhutan'
+            else:assert (v['bp'][7] if code=='GB' else v[code.lower()]['facility'])==fid
             placed[code].add(fid)
     assert sum(map(len,ids.values()))==6380 and len(ids)==163
-    assert dict(placed)=={'GB':set(y.britpits.PLACED),'NC':set(y.survey_coasts.MATCHES),'KG':{'KGZ0018'},'GL':{'GRL0001','GRL0003'},'LV':set(y.latvia.placements),'SB':{'SLB0002'},'FJ':{'FJI0004'},'TT':set(y.island_licences.PLACEMENTS)}
+    assert dict(placed)=={'BT':{'BTN0012','BTN0020','BTN0021'},'GB':set(y.britpits.PLACED),'NC':set(y.survey_coasts.MATCHES),'KG':{'KGZ0018'},'GL':{'GRL0001','GRL0003'},'LV':set(y.latvia.placements),'SB':{'SLB0002'},'FJ':{'FJI0004'},'TT':set(y.island_licences.PLACEMENTS)}
     assert not any(k in rows for k in set().union(*ids.values()))
     bylabel={r['source_label']:code for code,r in world.items() if r['source_label']}
     exceptions={r['id']:r for r in table('Vugg-point-review.csv')}
@@ -176,4 +178,4 @@ def verify(data,rows,table):
             d=ions[int(a['locator'].split()[-1])-1]
             assert a['reported_text']==d[a['analyte']] and a['sample']==d['sample'] and not a['numeric_value']
         assert not any(r['source']=='Kohler07' for r in table('Vugg-broth-checks.csv'))
-    print('Reconciled 6,380 facility IDs, 2,353 position exceptions, 4,464 Latvian features, Greenland survey references and 17 grouped fluid rows.')
+    print('Reconciled 6,380 facility IDs, 2,357 position exceptions, 4,464 Latvian features, Greenland survey references and 17 grouped fluid rows.')

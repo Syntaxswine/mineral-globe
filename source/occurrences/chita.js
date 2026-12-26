@@ -22,7 +22,7 @@ function chitaView(d,focus,{go,repo,pick,list,normalize,query,all,box}){
   root.innerHTML=head+'<h3>Two plans. Still no sample key.</h3><p>The 1915 mine plan and the 1913 exploration plan each occupy one sheet. The catalogue supplies the titles. The drawings remain unseen.</p>'+
    first.map(t=>article(esc(t.plan_title),t.dates+' · Ф '+t.fond+' / '+t.inventory+' / '+t.case+' · '+esc(t.note),link(t.url,'Chita catalogue · row '+t.row))).join('')+
    '<small>Ontoev tied 3/56 to pit 18. Buk-4 contains bismuthinite, which also occurs elsewhere. No link from either plan to the modern vein quartz.</small>'+
-   '<nav>'+go('map/KUK-1','Bukuka on globe')+jump('258')+route('growth','Compare stages')+'</nav>'+
+   '<nav>'+go('map/KUK-1','Bukuka on globe')+jump('258')+go('druk/archive','Mine files and closure')+route('growth','Compare stages')+'</nav>'+
    '<h3>Where to look next</h3>'+clips(d.notes.slice(0,4))+papers(d.events.filter(r=>r.category==='archive'&&r.deposit==='Bukuka'))+
    '<details><summary>Five catalogues · 10,227 rows checked</summary>'+rows(d.archive.map(v=>['Ф '+v.fond,v.entries+' rows · '+v.mining_leads+' keyword leads']))+
    '25 title hits for Букук. Fourteen related files, two spelling variants and nine land or settlement matches kept out. '+

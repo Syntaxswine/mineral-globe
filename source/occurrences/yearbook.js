@@ -52,6 +52,7 @@ const yearbookView=(()=>{
     '<p>'+join(list.flatMap(r=>[r.commodity,r.type,r.phase,r.form,r.descriptor]))+'</p>'+
     '<small>'+esc(d.place)+'</small>'+
     (data.islandReviews[d.facility]?islandReview(data.islandReviews[d.facility]):'')+
+    (d.code==='BT'?'<p>'+esc(data.druk.facilities.find(r=>r.facility===d.facility).reason)+'</p>'+link('#registers/druk/facilities/'+d.facility,'Bhutan operation review'):'')+
     (d.code==='LV'?'<p>'+esc(data.latvia[d.facility])+'</p>'+link(docs+'Vugg-Latvia.csv','Latvia review'):'')+
     (d.site==='PAC-7'?'<p>Property centre from the 2024 technical report · no pit or sample coordinates</p>':'')+
     (d.site==='SB-1'?'<p>Plant reference only · separate from the pit locations</p>':'')+

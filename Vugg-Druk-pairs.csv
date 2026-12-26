@@ -1,0 +1,27 @@
+﻿first,second,name,other,metres,bearing,match
+BTM-2,BTM-4,Chunaikhola Dolomite Mine,Penden Limestone Mine,693.9,45.76,under 1 km
+BTM-4,BTM-5,Penden Limestone Mine,Titi Limestone Mine,964.4,81.57,under 1 km
+BTM-4,BTQ-5,Penden Limestone Mine,Pugli II Stone Quarry,965.1,328.3,under 1 km
+BTM-8,BTQ-14,Khanuekhola Quartzite Mine,Balambas Stone Quarry,819.0,79.78,under 1 km
+BTM-10,BTQ-26,Omchina Quartzite Mine,Suntalakha Stone Quarry,718.4,25.37,under 1 km
+BTM-12,BTQ-23,Serina Talc Mine,Sersang Stone Quarry,341.9,39.26,under 1 km
+BTM-18,BTM-29,Tshophangma Coal Mine,Mujuwa Coal Mine,646.8,123.43,under 1 km
+BTM-19,BTM-22,Dapper Quartzite Mine,Tinpawa Quartzite Mine,948.9,153.39,under 1 km
+BTM-21,BTM-23,Noonpani Quartzite Mine,Titaley Quartzite Mine,532.2,65.21,under 1 km
+BTM-25,BTM-26,Gidaphu Top Marble Mine,Khariphu Limestone Mine,932.0,226.58,under 1 km
+BTQ-4,BTQ-5,Pugli Stone Quarry,Pugli II Stone Quarry,323.9,56.49,under 1 km
+BTQ-17,BTQ-22,Dareydara Stone Quarry,Lower Pakheydara,489.1,46.83,under 1 km
+BTQ-24,BTQ-25,Chengkha Stone Quarry,Lower Omchina Stone Quarry,493.3,96.61,under 1 km
+BTQ-24,BTQ-26,Chengkha Stone Quarry,Suntalakha Stone Quarry,940.9,138.97,under 1 km
+BTQ-25,BTQ-26,Lower Omchina Stone Quarry,Suntalakha Stone Quarry,665.3,168.94,under 1 km
+BTQ-36,BTQ-37,Digla Stone Quarry,Thumkey Stone Quarry,770.1,313.31,under 1 km
+BTQ-39,BTQ-48,Chudadempa Stone Quarry,Phurbana Stone Quarry,699.5,152.11,under 1 km
+BTQ-42,BTQ-44,Dozim Stone Quarry,Geerza Stone Quarry,784.0,323.2,under 1 km
+BTQ-45,BTQ-50,Gidaphu Stone Quarry,Upper Gidaphu Stone Quarry,472.1,290.24,under 1 km
+BTQ-46,BTQ-47,Lomekha Stone Quarry,Lomekha West Stone Quarry,180.5,252.27,under 1 km
+BTQ-46,BTQ-49,Lomekha Stone Quarry,Tshongkha Stone Quarry,958.2,207.47,under 1 km
+BTQ-47,BTQ-49,Lomekha West Stone Quarry,Tshongkha Stone Quarry,839.8,198.76,under 1 km
+BTQ-58,BTQ-61,Jungomlo Stone Quarry,Razawog Stone Quarry,972.5,336.17,under 1 km
+BTQ-59,BTQ-63,Nyerechhu Stone Quarry,Taksha Stone Quarry,602.1,91.44,under 1 km
+BTQ-59,BTQ-64,Nyerechhu Stone Quarry,Taksha Stone Quarry,536.5,265.45,under 1 km
+BTQ-63,BTQ-64,Taksha Stone Quarry,Taksha Stone Quarry,1137.1,268.62,same label
