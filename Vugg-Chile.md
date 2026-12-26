@@ -26,6 +26,12 @@ Each held row receives the first applicable reason in [decision()](source/occurr
 
 Ñuble has no candidate under these six types. All 14 Aysén records have the Argentine transformation described below. Neither result establishes absence of mining. The largest mapped groups are Coquimbo (4,206), Atacama (3,636) and Valparaíso (1,459). Copper dominates the filtered register (9,053). Quarry coverage is thin.
 
+### Does an access point identify a working?
+
+[Review the 911 components](https://syntaxswine.github.io/mineral-globe/#chile/access) in the [access register](Vugg-Chile-access.csv). Under the [survey service](https://arcgisawa.sernageomin.cl/server/rest/services/Instalaciones_WGS84/FeatureServer/2), the 911 installations belong to 528 operation IDs. Compare only on `id_faena`. 481 have a mapped sibling under that key, 20 at exactly the same coordinates. The other 430 span 254 operations with no mapped sibling here. Shared management and even identical coordinates cannot identify an individual opening.
+
+Eight names suggest a possible open pit or quarry despite an access or component term such as *Pozo* or *Portal*. These words could also occur in place names. Start with the two Pudahuel pumicite leads, 1312400028 and 1312400042. Seek an explicit extraction classification or a plan showing the working and access separately. All 911 stay outside the plotted count.
+
 ### Replaying the grid
 
 | ArcGIS operation suffix | EPSG operation | Rows | Nominal operation accuracy |

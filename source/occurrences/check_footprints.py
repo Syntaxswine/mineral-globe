@@ -14,11 +14,11 @@ def verify(data,rows,table,manifest):
     matches=table('Vugg-footprint-points.csv')
     counts=table('Vugg-footprint-coverage.csv')
     raw=table('Vugg-footprint-studies.csv')
-    assert len(audit)==74548 and len(matches)==manifest['footprint_pairs']==11767
+    assert len(audit)==74548 and len(matches)==manifest['footprint_pairs']==11809
     assert len(data['foot'])==manifest['footprints']==73913
     assert len(counts)==251 and len(raw)==17
     assert not any(k.startswith('TW-') for k in rows)
-    assert len({r['record'] for r in matches})==11554
+    assert len({r['record'] for r in matches})==11596
     positions=defaultdict(list)
     for r in data['rows']:positions[r[7]].append(r[:2])
     for i,x,y in data['extra']:positions[data['rows'][i][7]].append([x,y])
@@ -27,7 +27,7 @@ def verify(data,rows,table,manifest):
         k,n=r['record'],int(r['position'])
         assert n>=1 and positions[k][n-1]==[float(r['longitude']),float(r['latitude'])]
         pairs[r['footprint']].append([k,n])
-    assert len(pairs)==4429 and sum(int(r['position'])>1 for r in matches)==192
+    assert len(pairs)==4459 and sum(int(r['position'])>1 for r in matches)==192
     assert pairs['TW-36484']==[['COM00104.00',1]]
     assert pairs['TW-42503']==[['COM01195.00',1]]
     agg=defaultdict(Counter)
@@ -64,7 +64,7 @@ def verify(data,rows,table,manifest):
     assert len(data['lakes'])==48 and sum(x['reading']=='not determined' for x in data['lakes'])==2
     if '--sources' in sys.argv:
         verify_raw(rows,positions,seen,audit,table,data)
-    print('Checked 74,548 land decisions, 11,767 interior links, 251 comparison rows, Gold Ridge and separate water sources.')
+    print('Checked 74,548 land decisions, 11,809 interior links, 251 comparison rows, Gold Ridge and separate water sources.')
 
 
 def verify_raw(rows,positions,seen,audit,table,data):

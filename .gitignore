@@ -317,6 +317,16 @@
 !/source/occurrences/check_brazil.py
 !/source/occurrences/chile.py
 !/source/occurrences/check_chile.py
+!/source/occurrences/check_poland.py
+!/source/occurrences/poland.py
+!/source/occurrences/poland.js
+!/source/occurrences/solotvyno.py
+!/Vugg-Poland-*.csv
+!/Vugg-Poland.md
+!/Vugg-Poland-overlap.json
+!/source/occurrences/poland_overlap.py
+!/Vugg-Solotvyno.csv
+!/Vugg-Carpathian-*.csv
 !/source/occurrences/chile.js
 !/source/occurrences/escondida.py
 !/Vugg-Chile-*.csv

@@ -1,7 +1,7 @@
 // Chilean working IDs and the deposit-scale record at Escondida.
 const chileView=(()=>{
  const repo='https://github.com/Syntaxswine/mineral-globe/blob/main/Vugg-Chile'
- const pages={survey:'Survey',escondida:'Escondida',chemistry:'Trapped fluids',plot:'Read the plots'}
+ const pages={survey:'Survey',access:'Access review',escondida:'Escondida',chemistry:'Trapped fluids',plot:'Read the plots'}
  const go=(to,label,on=false)=>'<button class="inlineButton" data-cl="'+esc(to)+'"'+(on?' aria-pressed="true"':'')+'>'+esc(label)+'</button>'
  const count=x=>x.toLocaleString('en-US')
  const openPit=()=>go('map/CLM-210100070','Locate the main pit ↗')
@@ -23,6 +23,22 @@ const chileView=(()=>{
    '<p>No qualifying points in Ñuble or Aysén. All mapped points fall within the named commune and region on the 2023 DPA map. A matching commune cannot identify the exact pit.</p>'+
    '<details><summary>5,864 held · first reason per record</summary>'+Object.entries(b.outcomes).filter(([k])=>k!=='mapped').sort((a,c)=>c[1]-a[1]).map(([k,n])=>'<p>'+esc(k)+' · '+count(n)+'</p>').join('')+'</details>'+
    '<h3>Why hold Escondida Norte?</h3>'+go('escondida','Compare the pits and follow the quartz →')
+ }
+ function access(b){
+  return '<h3>Does the name identify an entrance?</h3><p>911 held records belong to 528 operation IDs. Of these records, 481 share a parent with a mapped working. Twenty are at exactly the same coordinates. These are leads for comparing mine plans.</p>'+
+   '<p>Eight open pits or quarries contain Pozo or Portal. The word may belong to a place name. Check the working plan before counting a separate excavation.</p>'+
+   '<p><label>Show <select id="clSet"><option value="names">Eight possible place names</option><option value="same">Exact position</option><option value="parent">Mapped parent group</option><option value="none">No mapped sibling</option><option value="all">All 911</option></select></label></p>'+
+   '<label>Find by name, ID or commune <input id="clFind" type="search"></label><div id="clHits"></div>'+link(repo+'-access.csv','All component links and source queries')
+ }
+ function matches(b,offset){
+  const norm=s=>s.toLowerCase().normalize('NFD').replace(/\p{M}/gu,'')
+  const query=norm($('clFind').value.trim()),filter=$('clSet').value
+  const rows=b.access.filter(a=>(filter==='all'||(filter==='names'?a[5].startsWith('open'):filter==='same'?a[11]:filter==='parent'?a[9]>0:!a[9]))&&norm(a.join(' ')).includes(query))
+  $('clHits').innerHTML='<p>'+rows.length+(rows.length===1?' record':' records')+'</p>'+rows.slice(offset,offset+12).map(([id,op,kind,name,term,,status,resource,commune,n,metres,same])=>
+   '<article><b>'+esc(name)+'</b><small>'+esc(kind+' · '+status+' · '+commune+' · '+resource)+'</small><p>'+esc(id+' · '+term+' · faena '+op)+'</p>'+
+   (n?'<p>'+esc(n+' mapped in group · nearest '+metres+' m'+(same?' · same position as '+same:''))+'</p>'+go('FAENA-'+op,'View mapped group'):'<p>No mapped working under this parent.</p>')+
+   link('https://arcgisawa.sernageomin.cl/server/rest/services/Instalaciones_WGS84/FeatureServer/2/query?where=id_instalacion%3D%27'+id+'%27&outFields=id_instalacion,nombre_instalacion,id_faena,tipo_instalacion,estado_instalacion&f=html','Installation query')+'</article>').join('')+
+   (offset>0?go('offset/'+(offset-12),'← Previous'):'')+(rows.length>offset+12?go('offset/'+(offset+12),'Next →'):'')
  }
  function family(data,k){
   const op=k.slice(6),members=Object.entries(data.regional).filter(([,v])=>v.clm?.op===op)
@@ -66,13 +82,15 @@ const chileView=(()=>{
  const css='<style>#clBook nav,.clCells,.clRegions,.clEnds{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0}#clBook [aria-pressed=true]{color:#ffda93;border-color:#cca357}#clBook article{border-left:2px solid #569899;padding:5px 0 6px 12px;margin:16px 0}#clBook article b,#clBook small{display:block;margin:5px 0}#clBook article p{margin:5px 0}.clCells span{padding:5px 8px;border-radius:4px;background:#83b7b421}.clBar,.clTrack{height:6px;background:#559b98;position:relative;margin:14px 0}.clBar i{display:block;width:69.42%;height:6px;background:#dbb577}.clTrack{margin:20px 6px 0;background:#9bbece}.clTrack i{position:absolute;top:-6px;width:4px;height:18px;transform:translateX(-50%);background:#111;border:1px solid #fff}.clTrack .red{background:#ff5656;top:-2px}.clEnds{justify-content:space-between;font-size:12px}#clVariable{max-width:100%;padding:6px}</style>'
  function open(data,k,jump,back){
   const b=data.chile
-  const body=k==='survey'?survey(b,data):k==='escondida'?study(b):k==='chemistry'?chemistry(b):k==='plot'?
+  const body=k==='survey'?survey(b,data):k==='access'?access(b):k==='escondida'?study(b):k==='chemistry'?chemistry(b):k==='plot'?
    '<h3>What do the lines mean?</h3><label>Figure variable <select id="clVariable">'+Object.entries(variables).map(([v,label])=>'<option value="'+v+'">'+esc(label)+'</option>').join('')+'</select></label><div id="clGraph"></div>':family(data,k)
   display('Chile · the Escondida record',css+'<section id="clBook">'+go('back','← Mine directory')+'<nav>'+Object.entries(pages).map(([key,title])=>go(key,title,key===k)).join('')+'</nav>'+body+'<p>'+link(repo+'.md','Methods and sources')+' · '+['installations','pits','growth','fluids','plots'].map(n=>link(repo+'-'+n+'.csv',n+' CSV')).join(' · ')+'</p></section>')
   if(k==='plot'){$('clVariable').onchange=()=>plot(b);plot(b)}
+  if(k==='access'){$('clFind').oninput=$('clSet').onchange=()=>matches(b,0);matches(b,0)}
   $('clBook').onclick=e=>{
    const to=e.target.closest('[data-cl]')?.dataset.cl
    if(!to)return
+   if(to.startsWith('offset/')){matches(b,Number(to.slice(7)));$('clFind').scrollIntoView({block:'center'});return}
    if(to==='back')return back()
    if(to.startsWith('dir/'))return back(to.slice(4),'CLM')
    if(to.startsWith('map/'))return jump(to.slice(4))

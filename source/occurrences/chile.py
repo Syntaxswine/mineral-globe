@@ -188,5 +188,34 @@ def register(put,table):
             accuracy=a['accuracy'],utm=[east,north,datum,zone],delta=round(a['residual']*1000,4)))
     table('Vugg-Chile-installations.csv',audit)
     import escondida
-    return dict(states=Counter(a['place'][1] for a in kept),
+    return dict(access=components(items,table),states=Counter(a['place'][1] for a in kept),
                 outcomes=Counter(a['decision'] for a in items),**escondida.study(items,table))
+
+def components(items,table):
+    # A faena ID is explicit parentage only. It never identifies a particular pit.
+    parents=defaultdict(list)
+    for a in items:
+        if a['decision']=='mapped':parents[a['id_faena']].append(a)
+    result=[]
+    for a in items:
+        if a['decision']!='access or component':continue
+        name=a['nombre_instalacion'].strip()
+        text=unicodedata.normalize('NFD',name.lower()).encode('ascii','ignore').decode()
+        term=re.search(r'\b(?:portal|chimenea|tunel|acceso|ventilac|boca ?mina|boca |entrada|salida|ingreso|rampa|camino|transporte|pozo|piques?)',text)[0].strip()
+        op=a['id_faena']
+        site=a['id_instalacion']
+        group=parents[op]
+        kind=a['tipo_instalacion']
+        same=[p for p in group if a['x']==p['x'] and a['y']==p['y']]
+        cue='open working with possible place name' if kind!='MINA SUBTERRANEA' and term in ('pozo','portal') else 'review component'
+        result.append(dict(installation_id=site,operation_id=op,kind=kind,name=name,matched_term=term,review=cue,
+            status=a['estado_instalacion'],resource=a['recurso_principal_instalacion'],commune=a['comuna_instalacion'],
+            polygon_commune=a['place'][2],mapped_siblings=len(group),
+            mapped_ids=' | '.join('CLM-'+p['id_instalacion'] for p in group),
+            exact_xy_siblings=' | '.join('CLM-'+p['id_instalacion'] for p in same),
+            nearest_sibling_m=round(min(GEOD.inv(a['x'],a['y'],p['x'],p['y'])[2] for p in group),1) if group else '',
+            file=a['file'],objectid=a['OBJECTID'],url=QUERY+site+DETAIL))
+    assert len(result)==911
+    table('Vugg-Chile-access.csv',result)
+    return [[a[k] for k in ('installation_id','operation_id','kind','name','matched_term','review','status','resource',
+        'commune','mapped_siblings','nearest_sibling_m','exact_xy_siblings')] for a in result]
