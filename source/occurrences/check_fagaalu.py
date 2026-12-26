@@ -94,6 +94,7 @@ def check(root):
     assert np.max(np.linalg.norm(np.array(results[1:])-results[0],axis=2))<10
     print('Largest change (m) from omitting a roof for arrow and platform',
           np.linalg.norm(np.array(results[1:])-results[0],axis=2).max(axis=0))
+    return A, results
 
 
 if __name__=='__main__':

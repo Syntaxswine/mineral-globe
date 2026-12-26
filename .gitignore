@@ -310,6 +310,8 @@
 !/Vugg-island-cases.md
 !/Vugg-Fagaalu.md
 !/source/occurrences/check_fagaalu.py
+!/source/occurrences/quarry_checks.py
+!/source/occurrences/check_quarry_field.py
 !/Vugg-island-cases.csv
 !/Vugg-Shore-*.csv
 !/source/occurrences/island_field.py

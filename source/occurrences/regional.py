@@ -150,6 +150,9 @@ def generate():
     import faroes
     global faroe_studies
     faroe_studies=faroes.build(put,mine_surveys.table)
+    import quarry_checks
+    global quarry_field
+    quarry_field=quarry_checks.register(put,mine_surveys.table)
     import island_field
     global shore_data
     shore_data=island_field.register(put,mine_surveys.table)

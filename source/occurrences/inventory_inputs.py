@@ -1,5 +1,14 @@
 """Frozen inputs to the regional inventories and Spanish survey reviews."""
 INPUTS = {
+    "fagaalu/fa12.tif": "https://coastalimagery.blob.core.windows.net/digitalcoast/American_Samoa_2012_1417/TUT_ANU/2LNK532419.tif",
+    "fagaalu/faDEM12.tif": "https://noaa-nos-coastal-lidar-pds.s3.us-east-1.amazonaws.com/dem/AmSam_DEM_2012_8543/Tutuila/2S_05338420.tif",
+    "fagaalu/faDEM22.tif": "https://noaa-nos-coastal-lidar-pds.s3.us-east-1.amazonaws.com/dem/NGS_Tutuila_AS_Topobathy_2022_10093/2022_530000e_8425000n_dem.tif",
+    "fagaalu/noaa0.xml": "https://chs.coast.noaa.gov/htdata/raster2/imagery/American_Samoa_2012_1417/2012_4BandImagery_m1417_met.xml",
+    "fagaalu/noaa1.xml": "https://chs.coast.noaa.gov/htdata/raster5/elevation/NGS_Tutuila_AS_Topobathy_2022_10093/2022_ngs_topobathy_dem_tutuila_m10093_met.xml",
+    "fagaalu/noaa2.xml": "https://chs.coast.noaa.gov/htdata/raster2/elevation/AmSam_DEM_2012_8543/2012_AmSam_DEM_m8543_met.xml",
+    "fagaalu/report.pdf": "https://library.oarcloud.noaa.gov/noaa_documents.lib/NOS/NCCOS/TM_NOS_NCCOS/nos_nccos_201.pdf",
+    "fagaalu/storms.pdf": "https://repository.library.noaa.gov/view/noaa/56142/noaa_56142_DS1.pdf",
+    "fagaalu/plan.pdf": "https://repository.library.noaa.gov/view/noaa/989/noaa_989_DS1.pdf",
     "kygeo.pdf": "https://conservation.ky/wp-content/uploads/2025/08/Appendix-E-Attachment-E-%E2%80%93-Geo-Environmental-%E2%80%93-Assessment-of-Alternatives.pdf",
     "kycpa.pdf": "https://www.planning.ky/wp-content/uploads/meetings/Mcpa2523.pdf",
     "bmenv.pdf": "https://planning.gov.bm/wp-content/uploads/2018/11/State-of-the-Environment.pdf",

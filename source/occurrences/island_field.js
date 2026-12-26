@@ -4,7 +4,7 @@ const shoreView=(()=>{
  const csv=(...keys)=>'<small>'+keys.map(k=>link(repo+'Vugg-Shore-'+k+'.csv',k+' CSV')).join(' · ')+'</small>'
  const go=(k,t,on=false)=>'<button class="inlineButton" data-shore="'+esc(k)+'"'+(on?' aria-pressed="true"':'')+'>'+esc(t)+'</button>'
  const card=k=>go(k,'Open field evidence ↗')
- const pages={cayman:'Grand Cayman',bermuda:'Bermuda',larga:'Larga Cave'}
+ const pages={cayman:'Grand Cayman',bermuda:'Bermuda',larga:'Larga Cave',tutuila:'Tutuila'}
  const coords=r=>r.lat+'° N · '+Math.abs(r.lon)+'° W'
  const css=`<style>
  #shoreBook{line-height:1.45;font-size:14px;overflow-wrap:anywhere}
@@ -84,11 +84,57 @@ const shoreView=(()=>{
    d.readings.filter(t=>group.includes(t.id)).map(reading).join('')+
    '<details><summary>Numbers absent from S2 · '+other.length+' readings</summary>'+other.map(reading).join('')+'</details>'+csv('readings','means')
  }
+ function section(d,east){
+  const slices=[2012,2022].map(year=>d.profiles.filter(p=>p.east_m===east&&p.year===year))
+  const [a,b]=slices
+  const x=i=>42+2.3*i
+  const y=h=>213-1.24*h
+  const legend=['#ffca86','#7ce0d2']
+  const paths=slices.map((s,n)=>'<polyline fill="none" stroke="'+legend[n]+'" stroke-width="2.3" points="'+s.map((p,i)=>x(i)+','+y(p.above_south_m).toFixed(2)).join(' ')+'" />').join('')
+  return '<svg viewBox="0 0 480 248" role="img" aria-label="Relative height from north at left to south at right. Each survey starts at its own southern reference height.">'+
+   [0,40,80,120,160].map(h=>'<path d="M42 '+y(h)+'H456" stroke="#264554"/><text x="34" y="'+(y(h)+4)+'" text-anchor="end">'+h+'</text>').join('')+paths+
+   '<g id="faCursor"><path d="M0 12V223" stroke="#f4eed6" stroke-dasharray="2 3"/><circle r="4" fill="'+legend[0]+'"/><circle r="3.2" fill="'+legend[1]+'"/></g>'+
+   '<text x="42" y="239">North</text><text x="247" y="239" text-anchor="middle">180 m</text><text x="456" y="239" text-anchor="end">South</text></svg>'+
+   '<label>Inspect one metre at a time<input id="faMeter" type="range" min="0" max="180" value="105" style="display:block;width:100%;margin:10px 0;accent-color:#80ead3"></label>'+
+   '<div id="faAt"></div><div class="tape">'+link(a[0].url,'2012 grid · 4 MB')+link(b[0].url,'2022 grid · 95 MB')+'</div>'
+ }
+ function wireProfile(d){
+  const east=Number($('faLine').value)
+  $('faProfile').innerHTML=section(d,east)
+  const meter=$('faMeter'),c=$('faCursor')
+  const pair=[2012,2022].map(y=>d.profiles.filter(r=>r.east_m===east&&r.year===y))
+  meter.oninput=()=>{
+   const i=Number(meter.value),p=pair.map(s=>s[i])
+   c.setAttribute('transform','translate('+(42+2.3*i)+',0)')
+   c.querySelectorAll('circle').forEach((el,k)=>el.setAttribute('cy',213-1.24*p[k].above_south_m))
+   $('faAt').innerHTML='<small>'+i+' m from north · '+p[0].north_m+' m N</small>'+p.map((v,j)=>
+    '<div style="color:'+(j?'#7ce0d2':'#ffca86')+'">'+v.year+' · '+v.above_south_m.toFixed(1)+' m above south end</div><small>Row '+v.row+' · col '+v.col+' · '+v.height_m.toFixed(3)+' m · '+v.datum+'</small>').join('')
+  }
+  meter.oninput()
+ }
+ function tutuila(d){
+  const [arrow,p]=d.alignment.slice(4)
+  return '<h3>Faga’alu · an aggregate quarry on Tutuila</h3>'+
+   '<p>American Samoa · The 2012 field plan separates the excavation platform from the processing yard. An aerial photograph shows the cut, switchback and stockpiles. One working is mapped.</p>'+
+   '<div class="tape">'+go('point/ASQ-1/1','Show quarry ↗')+link(p.plan,'Field plan · Fig. 2')+link(p.url,'2012 aerial tile · 75 MB')+'</div>'+
+   '<h3>Across the cut</h3><p>Choose a north–south line. Each curve measures relief above its own southern endpoint. The two grids use different height references. Subtracting the absolute heights would give a misleading excavation depth.</p>'+
+   '<label>Grid easting · metres, UTM 2S<select id="faLine">'+[190,210,230].map((x,i)=>'<option value="533'+x+'.5" '+(i===1?'selected':'')+'>533'+x+'.5 · '+['West','Middle','East'][i]+'</option>').join('')+
+   '</select></label><div id="faProfile"></div><small>Grid numbers count from zero. The original precision is shown for replay. Height differences can reflect changes in coverage, vegetation or processing.</small>'+
+   '<h3>Why the arrow matters</h3><p class="line">The screen readout lies '+arrow.readout_difference_m+' m from the arrow after matching four roofs to the 2012 photo. An earlier station map gave 66.7 m. The readout’s target remains unknown.</p>'+
+   '<p>The two platform estimates differ by '+p.station_fit_difference_m+' m. Both fits use the same four roofs east of the quarry. This agreement describes repeatability. Neither the platform nor the marker is a surveyed boundary.</p>'+
+   '<details><summary>Show four landmark matches</summary>'+d.alignment.slice(0,4).map(r=>'<small>'+esc(r.feature)+' · photo col '+r.photo_col+', row '+r.photo_row+' · residual '+r.roof_residual_m+' m</small>').join('')+
+   '<p>QRY is a stream gauge. WS01 and WS03 are sampling stations either side of the quarry. None is used as the mine point.</p></details>'+
+   link(repo+'Vugg-Fagaalu.md','Compare the two locations and sources')+csv('alignment','profiles')
+ }
  function open(data,k,jump,back){
   const tab=k.startsWith('BMQ-')?'bermuda':k.startsWith('group/')?'larga':pages[k]?k:'cayman'
   display('Quarry walls and cave waters',css+'<section id="shoreBook">'+go('back','← Mine directory')+
    '<nav aria-label="Island field studies">'+Object.entries(pages).map(([v,n])=>go(v,n,v===tab)).join('')+'</nav>'+
-   ({cayman,bermuda,larga})[tab](data.shore,k)+'<small>'+link(repo+'Vugg-methods.md#quarry-walls-and-cave-waters','Sources and replay methods')+'</small></section>')
+   ({cayman,bermuda,larga,tutuila})[tab](tab==='tutuila'?data.quarryField:data.shore,k)+'<small>'+link(repo+'Vugg-methods.md#quarry-walls-and-cave-waters','Sources and replay methods')+'</small></section>')
+  if(tab==='tutuila'){
+   $('faLine').onchange=()=>wireProfile(data.quarryField)
+   wireProfile(data.quarryField)
+  }
   if($('shoreChoose'))$('shoreChoose').onchange=e=>open(data,'group/'+e.target.value,jump,back)
   if(k.startsWith('group/'))$('shoreChoose').scrollIntoView({block:'start'})
   $('shoreBook').onclick=e=>{

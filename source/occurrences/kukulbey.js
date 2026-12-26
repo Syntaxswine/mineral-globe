@@ -3,6 +3,27 @@ const mineResearch=(()=>{
  const docs='https://github.com/Syntaxswine/mineral-globe/blob/main/'
  const button=(id,name)=>'<button class="inlineButton" id="'+id+'">'+esc(name)+'</button>'
  const num=n=>n.toLocaleString('en-US')
+ function district(data){
+  const cells=data.quarryField.district
+  const keys=[...new Set(cells.map(r=>r.sample))]
+  const lake=(code,other)=>{
+   const profile=cells.filter(r=>r.sample===code)
+   const val=f=>profile.find(r=>r.field===f).printed
+   const prior=f=>data.lakes.find(r=>r.sample===other&&r.field===f).printed
+   return '<article><strong>'+esc(profile[0].location)+' · '+code+'</strong><p>Dissertation · pH '+val('pH')+' · sulfate '+val('SO4')+' mg/L<br>2018 paper · '+other+' · pH '+prior('pH')+' · sulfate '+prior('SO4')+' mg/L</p></article>'
+  }
+  return '<details id="bkWaters"><summary>Trace the two pits and nine water samples · 2020 thesis</summary>'+
+   '<p>Chechel gives sample codes for both slopes. The samples differ from those printed in 2018. The codes alone cannot establish a date sequence or identify pit 18.</p>'+
+   lake('БК-15-8','1-В')+lake('БК-02-12','1-С')+
+   '<p>Review needed · 211 numerical values from indexed text. The full PDF mirror returned HTTP 410. An original page check is still needed. These are district waters. No quartz inclusion is linked.</p>'+
+   keys.map(key=>{
+    const sample=cells.filter(r=>r.sample===key)
+    return '<details><summary>'+esc(key+' · '+sample[0].location)+'</summary>'+
+     [0,13].map(j=>'<p><b>Table '+sample[j].table+' · '+(j?'trace elements':'water properties')+'</b></p><small>'+
+      sample.slice(j,j===0?13:28).map(c=>esc(c.field+' '+c.printed+(c.value?' '+c.unit:''))).join(' · ')+'</small>').join('')+'</details>'
+   }).join('')+'<p>Dash means not determined. The flag н.о. is retained without a numerical value. Methods are described for the study in §1.2.</p>'+
+   link(docs+'Vugg-Shore-district.csv','Inspect the sample and table indices')+'</details>'
+ }
  function countries(data,back){
   const all=data.world, base=all.filter(r=>r.code!=='XK'),count=k=>base.filter(r=>r[k]).length
   display('Mine coverage','<div class="mineDirectory atlasAudit"><div class="mineActions">'+button('gapBack','← Mine search')+
@@ -56,6 +77,8 @@ const mineResearch=(()=>{
      (r.code==='SJ'?'<small>© Norwegian Polar Institute · 3 mine and 24 abandoned mine symbols. Svalbard only. Jan Mayen remains unrepresented.</small>'+link('#mine/NPI-28','Pyramiden · district history'):'')+
      (r.code==='MT'?'<small class="gold">Malta · '+data.alpine.mt.pairs+' licensed quarry IDs linked to '+data.alpine.mt.valid+' valid geometries locally. CC BY-NC-ND 4.0. No licensed shapes or points included. Tal-Warda comes from an independent paper.</small>'+
       link(data.alpine.malta,'Source metadata')+' · '+link(docs+'source/occurrences/swiss.py','Linkage check'):'')+
+     (r.code==='GM'?'<small class="gold">Wassu · a laterite quarry is documented east of the circles. The submitted coordinates land west of them. Position withheld.</small>'+link(docs+'Vugg-Fagaalu.md#wassu-in-the-gambia','Check the two bearings'):'')+
+     (r.code==='AS'?'<small>One approximate platform at Faga’alu · no island-wide inventory.</small>'+link('#shore/tutuila','Trace the cut'):'')+
      (r.code==='MC'?'<small class="gold">Only map hit · La Turbie, France. Monaco still needs a source.</small>'+link(docs+'Vugg-IGN-boundaries.csv','Check the commune'):'')+
      (/^GAZ [0-9]+$/.test(r.by_inventory)?'<small class="gold">GeoNames only · verify extraction and identity</small>':'')+
      '<small>'+esc(r.by_inventory)+(r.no_commodity?' · '+num(r.no_commodity)+' without commodity labels':'')+
@@ -116,7 +139,7 @@ const mineResearch=(()=>{
    data.neaStudies.filter(t=>t.site===code&&t.key.startsWith('growth-')).map(t=>
     '<article><strong>'+esc(t.material)+'</strong><p>'+esc(t.evidence)+'</p><small>'+esc(t.limit)+'</small>'+link(t.url,t.locator)+'</article>').join('')+
    overlaps(data,m)+(sample?'<h3>Pit 18 · sample link unresolved</h3><p>Ontoev ties bismuthinite sample <b>3/56</b> to pit 18. Buk-4 has bismuthinite too, but its fluids were measured in vein quartz. The 1964 account describes stockwork stringers. Neither mineral nor deposit fixes the location.</p>'+
-    footprintView.lake(data)+
+    footprintView.lake(data)+district(data)+
     '<details id="bukukaSurvey"><summary>2003 survey · Soviet and later sources</summary>'+
     '<p>The M-50-26 deposit entry places the field at 51°11′ N, 116°37′ E. That is about 4.5 km from the centre of the 2019 study box. Neither point identifies a pit.</p>'+
     data.neaStudies.filter(t=>t.site===code&&t.key.startsWith('bib-')).map(t=>

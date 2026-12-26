@@ -2,7 +2,7 @@
 AF,Afghanistan,Afghanistan,119,0,AFG 91 · WQC 19 · MRDS 9,Multiple inventories,country-list,120,214,219,0,214
 AL,Albania,Albania,47,0,MRDS 25 · EUR 22,Multiple inventories,country-list,47,11,15,0,11
 DZ,Algeria,Algeria,147,0,MRDS 87 · AFR 57 · PH 3,Multiple inventories,country-list,142,48,50,0,48
-AS,American Samoa,,0,0,,No rows,country-list,0,0,0,0,0
+AS,American Samoa,American Samoa,1,0,ASQ 1,Single inventory,country-list,1,0,0,0,0
 AD,Andorra,Andorra,1,1,GAZ 1,Single inventory,country-list,1,0,0,0,0
 AO,Angola,Angola,14,0,AFR 8 · MRDS 5 · PH 1,Multiple inventories,country-list,14,26,26,0,26
 AI,Anguilla,,0,0,,No rows,country-list,0,0,0,0,0

@@ -8,7 +8,9 @@ Spin the globe by dragging. Zoom with the wheel or two fingers. Gold dots show o
 
 ## Water in the quarry
 
-[Check the position of Faga’alu quarry in American Samoa](Vugg-Fagaalu.md). The working is documented. A photo readout falls about 67 m from the arrow’s estimated position. This lead remains outside the mapped totals.
+[Walk six elevation profiles at Faga’alu quarry](https://syntaxswine.github.io/mineral-globe/#shore/tutuila). The two image fits place the platform 9.7 m apart. The globe now maps one approximate working in American Samoa. [Compare the evidence](Vugg-Fagaalu.md) with the coordinates withheld for Wassu in The Gambia.
+
+[Compare the two Bukuka pit lakes](https://syntaxswine.github.io/mineral-globe/#bukuka) with nine water samples from a 2020 dissertation. The [252 fields](Vugg-Shore-district.csv) await visual review of the thesis pages. The water codes do not locate the 2019 quartz.
 
 [Explore 11 Cayman quarry areas](https://syntaxswine.github.io/mineral-globe/#shore) and [four exposures in three Bermuda quarries](https://syntaxswine.github.io/mineral-globe/#shore/bermuda). Two separate satellite dates check the Grand Cayman locations. In Bermuda, compare two walls in the same quarry or follow two generations of cement in the Government Quarry section.
 
@@ -185,7 +187,7 @@ The [survey register](Vugg-islands.csv) preserves 73 references behind 36 map re
 
 [Inspect Tuvatu’s trapped fluids](https://syntaxswine.github.io/mineral-globe/#tuvatu). Search **00TV-134bF** to compare stage 3 quartz with stage 4 sphalerite in the same sample ID. [62 table lines](Vugg-Tuvatu-inclusions.csv) contain 46 salinities expressed as wt% NaCl equivalent. [Five stages](Vugg-Tuvatu-stages.csv) follow the authors’ interpretation. Fluorite stays outside the chronology. [The location and table audit](Vugg-methods.md#tuvatu-fiji) explains why the Fiji property reference cannot locate individual samples.
 
-[Compare source labels, map positions and yearbook records](https://syntaxswine.github.io/mineral-globe/#coverage). Of 249 countries and territories, **216** have a public inventory label, **218** have mapped interiors and **162** have 2024 yearbook listings. Kosovo has a separate supplemental row. The [country register](Vugg-country-coverage.csv) has **28** reference labels empty across all three views. **29** remain on the gap list after the [boundary review](Vugg-IGN-boundaries.csv) rules out the apparent Monaco point. No area is marked complete.
+[Compare source labels, map positions and yearbook records](https://syntaxswine.github.io/mineral-globe/#coverage). Of 249 countries and territories, **219** have a public inventory label, **221** have mapped interiors and **162** have 2024 yearbook listings. Kosovo has a separate supplemental row. The [country register](Vugg-country-coverage.csv) has **25** reference labels empty across all three views. **26** remain on the gap list after the [boundary review](Vugg-IGN-boundaries.csv) rules out the apparent Monaco point. No area is marked complete.
 
 [Search the 2024 USGS yearbook](https://syntaxswine.github.io/mineral-globe/#yearbook) by company, locality, commodity or facility ID. [7,964 commodity entries](Vugg-Yearbook.csv) cover 6,380 IDs. Two have reviewed positions in [Greenland](Vugg-Greenland.csv), 14 in [Latvia](Vugg-Latvia.csv), one at [Gold Ridge](https://syntaxswine.github.io/mineral-globe/#mine/SB-1) and one at [Tuvatu](https://syntaxswine.github.io/mineral-globe/#mine/PAC-7). Four have [Trinidad application references](Vugg-Trinidad-notices.csv). The other 6,358 remain unplaced in this inventory. Compare [2,133 map exceptions](Vugg-point-review.csv) with the [selection and location rules](Vugg-methods.md#world-coverage-by-source-label).
 
@@ -282,7 +284,7 @@ Open **Check precursor broths** and pick a scenario. Every initial field has a f
 
 ## Coverage
 
-The public snapshot includes **288,056 mine and quarry records**, of which **139,193** carry an identified geographic label other than United States, including separately listed territories. One has no country. Survey coverage is uneven. Records can overlap across inventories. An abandoned or historic working may lack evidence of production. Blank commodities and dates remain unknown.
+The public snapshot includes **288,057 mine and quarry records**, of which **139,194** carry an identified geographic label other than United States, including separately listed territories. One has no country. Survey coverage is uneven. Records can overlap across inventories. An abandoned or historic working may lack evidence of production. Blank commodities and dates remain unknown.
 
 There are **280 reviewed growth observations across 134 mineral pairs and 52 records**. Each arrow has a local scope. A plus sign leaves the order unresolved. Some claims share a source passage. The 529 growth links include 245 rows with an identifiable host stage. Trapping can occur after host growth. No simulator recipes were changed.
 
