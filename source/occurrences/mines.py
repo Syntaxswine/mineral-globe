@@ -113,7 +113,7 @@ with (out/'Vugg-mines.csv').open('w',encoding='utf-8-sig',newline='') as f, (out
         elif src=='IGN':
             # Check overseas codes and local geometry in ign.features.
             assert code.startswith('IGN-') and len(pts)==1
-        elif src in ('NEA','GAZ','NPI','QRY','TTM','TLM','MUS','FOQ','WQC','AWM','AQP','DMQ','GTK','AXH','EGT','CX'):
+        elif src in ('GMS','FKQ','ISP','NEA','GAZ','NPI','QRY','TTM','TLM','MUS','FOQ','WQC','AWM','AQP','DMQ','GTK','AXH','EGT','CX'):
             # Individual imports apply finer map-unit tests and labelled island checks.
             assert code.startswith(src+'-') and len(pts)==1
         elif src=='PAC':
@@ -246,7 +246,7 @@ manifest=dict(source_sha256=sources,urls=[mrds,doi],records=len(rows),sites_with
 Path('mine-manifest.json').write_text(json.dumps(manifest,indent=2)+'\n',encoding='utf8')
 import field_registers, nea
 import gsnsw
-payload=dict(poland=regional.poland_data,chile=regional.chile_data,brazil=regional.brazil_data,quarryField=regional.quarry_field,shore=regional.shore_data,caribbean=regional.caribbean_data,gulf=regional.gulf_data,atlantic=regional.atlantic,bissau=regional.bissau_data,christmas=regional.christmas_data,kukProse=kuk_prose,kukPanels=kuk_panels,estonia=regional.estonian,finland=regional.finnish,antilles=regional.antilles_studies,polar=regional.polar_studies,aruba=regional.aruba_studies,coal=regional.coal_studies,faroes=regional.faroe_studies,osm=osm,followup=regional.followup,alpine=regional.alpine,afghan=regional.afghan,brokenHill=gsnsw.broken_hill(),pacific=regional.pacific_reports,foot=foot,footnotes=footnotes,batu=batu,lakes=lakes,**comparisons,french=regional.french_studies,neaStudies=nea.studies(),wunu=nea.wunu(),phLinks=phLinks,phosphateStudies=phosphate.readings(),findingAids=field_registers.bukuka_aids(),kuk=kukulbey.fluids(),trace=kukulbey.trace(),cvc=regional.workings.cvc_rows,survey86=regional.workings.survey_rows,cyl=regional.workings.card_rows,
+payload=dict(frontier=regional.frontier_data,poland=regional.poland_data,chile=regional.chile_data,brazil=regional.brazil_data,quarryField=regional.quarry_field,shore=regional.shore_data,caribbean=regional.caribbean_data,gulf=regional.gulf_data,atlantic=regional.atlantic,bissau=regional.bissau_data,christmas=regional.christmas_data,kukProse=kuk_prose,kukPanels=kuk_panels,estonia=regional.estonian,finland=regional.finnish,antilles=regional.antilles_studies,polar=regional.polar_studies,aruba=regional.aruba_studies,coal=regional.coal_studies,faroes=regional.faroe_studies,osm=osm,followup=regional.followup,alpine=regional.alpine,afghan=regional.afghan,brokenHill=gsnsw.broken_hill(),pacific=regional.pacific_reports,foot=foot,footnotes=footnotes,batu=batu,lakes=lakes,**comparisons,french=regional.french_studies,neaStudies=nea.studies(),wunu=nea.wunu(),phLinks=phLinks,phosphateStudies=phosphate.readings(),findingAids=field_registers.bukuka_aids(),kuk=kukulbey.fluids(),trace=kukulbey.trace(),cvc=regional.workings.cvc_rows,survey86=regional.workings.survey_rows,cyl=regional.workings.card_rows,
              openings=regional.mine_surveys.nova.openings,utm=regional.workings.zone_rows,spain=regional.workings.review_rows,rows=rows,details=details,regional=accepted,extra=coords,references={k:refs[k] for k in sorted(used)})
 data=json.dumps(payload,ensure_ascii=False,separators=(',',':'),allow_nan=False).encode()
 Path('mines.gz').write_bytes(gzip.compress(data,compresslevel=5,mtime=0))

@@ -150,6 +150,9 @@ def generate():
     import faroes
     global faroe_studies
     faroe_studies=faroes.build(put,mine_surveys.table)
+    import survey_frontiers
+    global frontier_data
+    frontier_data=survey_frontiers.register(put,mine_surveys.table)
     import poland
     global poland_data
     poland_data=poland.register(put,mine_surveys.table)

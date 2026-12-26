@@ -24,7 +24,8 @@ def verify(data,rows,table,manifest):
     assert data['regional']['ASQ-1']['shore']=='tutuila'
     labels={r['code']:r for r in data['world']}
     assert labels['AS']['public_records']==labels['AS']['point_records']==1
-    assert labels['GM']['public_records']==labels['GM']['point_records']==0
+    assert labels['GM']['public_records']==labels['GM']['point_records']==17
+    assert all('Wassu' not in r[2] for r in rows.values() if r[3]=='Gambia')
     # Derive the headline counts separately. The supplemental unit is outside the denominator.
     base = [r for code,r in labels.items() if code!='XK']
     lab,inside,books = [sum(bool(r[k]) for r in base) for k in ('public_records','point_records','yearbook_ids')]

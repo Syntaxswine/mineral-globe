@@ -144,6 +144,7 @@ const polandView=(()=>{
   if(k==='solotvyno')body=salt(p)
   if(k==='archive')body=archive()
   if(k==='comparison')body=comparison(p)+'<p>The prose ranges for K and Mg differ from the Table 3 summaries.</p>'+go('archive','Check ranges and sample selection')
+  if(k==='comparison')body+='<button class="mineAction" data-frontier="brine">Recalculate Zbudza · 32 rows ↗</button>'
   if(k==='growth')body='<h3>Read the growth evidence</h3>'+p.events.map(t=>'<article><small>'+esc(t.site+(t.sample?' · '+t.sample:'')+' · '+t.kind)+'</small><p><b>'+esc(t.a+(t.kind==='order'?' → ':' · ')+t.b)+'</b></p><p>'+esc(t.reading)+'</p>'+link(t.url,t.locator)+'</article>').join('')+go('ions','Check the chemistry')
   if(k==='ions')body='<h3>Primary halite · 2011 study</h3><p>Galamay and Bukowski used ultramicrochemical analysis to measure dissolved ions. Na and Cl could not be reliably determined. The authors report 10–17% error with two or three repeats. A single determination can have much larger error. Each bar is a determination on a 0–65 g/L scale. The paper gives no key pairing ions across the columns.</p>'+
    link(p.fluids[0].url.replace('#page=15','#page=11'),'Method · p. 255')+'<p><label>Sample <select id="pgSample">'+[14,15,18,27,28,1].map(i=>'<option value="'+i+'">'+(i===1?'Mukachevo 6-T · 1':'Mine 9 · '+i)+'</option>').join('')+'</select></label></p><div id="pgPanel"></div>'+go('comparison','Check the pooled means')+' '+locate('SLT-9')

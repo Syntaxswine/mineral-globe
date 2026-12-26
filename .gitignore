@@ -324,6 +324,14 @@
 !/Vugg-Poland-*.csv
 !/Vugg-Poland.md
 !/Vugg-Poland-overlap.json
+!/Vugg-Frontier.csv
+!/Vugg-Frontier-samples.csv
+!/Vugg-Frontier.md
+!/Vugg-Zbudza.json
+!/source/occurrences/survey_frontiers.py
+!/source/occurrences/check_frontiers.py
+!/source/occurrences/zbudza.py
+!/source/occurrences/frontier.js
 !/source/occurrences/poland_overlap.py
 !/Vugg-Solotvyno.csv
 !/Vugg-Solotvyno-archive.json

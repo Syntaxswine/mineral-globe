@@ -1,0 +1,1975 @@
+{
+  "rows": [
+    {
+      "table": 1,
+      "row": 1,
+      "borehole": "P-2",
+      "sample": "3",
+      "depth": "513.8",
+      "authors": "Galamay et al. (2004)",
+      "ions": [
+        {
+          "printed": "5.3(2)",
+          "n": 2,
+          "values": [
+            5.3
+          ]
+        },
+        {
+          "printed": "21.2(4)",
+          "n": 4,
+          "values": [
+            21.2
+          ]
+        },
+        {
+          "printed": "11.0(3)",
+          "n": 3,
+          "values": [
+            11.0
+          ]
+        }
+      ],
+      "jaenecke": [
+        6.4,
+        82.7,
+        10.9
+      ]
+    },
+    {
+      "table": 1,
+      "row": 2,
+      "borehole": "P-2",
+      "sample": "1",
+      "depth": "540.3",
+      "authors": "Galamay et al. (2004)",
+      "ions": [
+        {
+          "printed": "3.5(2)",
+          "n": 2,
+          "values": [
+            3.5
+          ]
+        },
+        {
+          "printed": "16.2(3)",
+          "n": 3,
+          "values": [
+            16.2
+          ]
+        },
+        {
+          "printed": "11.9(1)",
+          "n": 1,
+          "values": [
+            11.9
+          ]
+        }
+      ],
+      "jaenecke": [
+        5.4,
+        79.8,
+        14.8
+      ]
+    },
+    {
+      "table": 1,
+      "row": 3,
+      "borehole": "P-3",
+      "sample": "6",
+      "depth": "550.0",
+      "authors": "Galamay et al. (2004)",
+      "ions": [
+        {
+          "printed": "8.5(2)",
+          "n": 2,
+          "values": [
+            8.5
+          ]
+        },
+        {
+          "printed": "24.5(2)",
+          "n": 2,
+          "values": [
+            24.5
+          ]
+        },
+        {
+          "printed": "13.3(2)",
+          "n": 2,
+          "values": [
+            13.3
+          ]
+        }
+      ],
+      "jaenecke": [
+        8.7,
+        80.3,
+        11.0
+      ]
+    },
+    {
+      "table": 1,
+      "row": 4,
+      "borehole": "P-3",
+      "sample": "5",
+      "depth": "571.3",
+      "authors": "Galamay et al. (2004)",
+      "ions": [
+        {
+          "printed": "9.8(4)",
+          "n": 4,
+          "values": [
+            9.8
+          ]
+        },
+        {
+          "printed": "29.9(2)",
+          "n": 2,
+          "values": [
+            29.9
+          ]
+        },
+        {
+          "printed": "14.2(3)",
+          "n": 3,
+          "values": [
+            14.2
+          ]
+        }
+      ],
+      "jaenecke": [
+        8.3,
+        81.8,
+        9.8
+      ]
+    },
+    {
+      "table": 1,
+      "row": 5,
+      "borehole": "P-3",
+      "sample": "4",
+      "depth": "591.6",
+      "authors": "Galamay et al. (2004)",
+      "ions": [
+        {
+          "printed": "9.2(3)",
+          "n": 3,
+          "values": [
+            9.2
+          ]
+        },
+        {
+          "printed": "27.1(3)",
+          "n": 3,
+          "values": [
+            27.1
+          ]
+        },
+        {
+          "printed": "13.6(2)",
+          "n": 2,
+          "values": [
+            13.6
+          ]
+        }
+      ],
+      "jaenecke": [
+        8.6,
+        81.1,
+        10.3
+      ]
+    },
+    {
+      "table": 1,
+      "row": 6,
+      "borehole": "P-6",
+      "sample": "12",
+      "depth": "543.3",
+      "authors": "Galamay et al. (2004)",
+      "ions": [
+        {
+          "printed": "9.6(4)",
+          "n": 4,
+          "values": [
+            9.6
+          ]
+        },
+        {
+          "printed": "21.8(3)",
+          "n": 3,
+          "values": [
+            21.8
+          ]
+        },
+        {
+          "printed": "18.3(4)",
+          "n": 4,
+          "values": [
+            18.3
+          ]
+        }
+      ],
+      "jaenecke": [
+        10.1,
+        74.1,
+        15.7
+      ]
+    },
+    {
+      "table": 1,
+      "row": 7,
+      "borehole": "P-6",
+      "sample": "10",
+      "depth": "546.5",
+      "authors": "Galamay et al. (2004)",
+      "ions": [
+        {
+          "printed": "15.1(5)",
+          "n": 5,
+          "values": [
+            15.1
+          ]
+        },
+        {
+          "printed": "37.0(2)",
+          "n": 2,
+          "values": [
+            37.0
+          ]
+        },
+        {
+          "printed": "16.7(3)",
+          "n": 3,
+          "values": [
+            16.7
+          ]
+        }
+      ],
+      "jaenecke": [
+        10.2,
+        80.6,
+        9.2
+      ]
+    },
+    {
+      "table": 1,
+      "row": 8,
+      "borehole": "P-6",
+      "sample": "9",
+      "depth": "549.8",
+      "authors": "Galamay et al. (2004)",
+      "ions": [
+        {
+          "printed": "19.9(4)",
+          "n": 4,
+          "values": [
+            19.9
+          ]
+        },
+        {
+          "printed": "37.1(1)",
+          "n": 1,
+          "values": [
+            37.1
+          ]
+        },
+        {
+          "printed": "25.1(4)",
+          "n": 4,
+          "values": [
+            25.1
+          ]
+        }
+      ],
+      "jaenecke": [
+        12.5,
+        74.7,
+        12.8
+      ]
+    },
+    {
+      "table": 1,
+      "row": 9,
+      "borehole": "P-6",
+      "sample": "8",
+      "depth": "559.4",
+      "authors": "Galamay et al. (2004)",
+      "ions": [
+        {
+          "printed": "8.8(4)",
+          "n": 4,
+          "values": [
+            8.8
+          ]
+        },
+        {
+          "printed": "22.0(5)",
+          "n": 5,
+          "values": [
+            22.0
+          ]
+        },
+        {
+          "printed": "18.3(3)",
+          "n": 3,
+          "values": [
+            18.3
+          ]
+        }
+      ],
+      "jaenecke": [
+        9.3,
+        74.9,
+        15.8
+      ]
+    },
+    {
+      "table": 1,
+      "row": 10,
+      "borehole": "P-7",
+      "sample": "28",
+      "depth": "539.7",
+      "authors": "Galamay et al. (2004)",
+      "ions": [
+        {
+          "printed": "16.7(4)",
+          "n": 4,
+          "values": [
+            16.7
+          ]
+        },
+        {
+          "printed": "40.9(3)",
+          "n": 3,
+          "values": [
+            40.9
+          ]
+        },
+        {
+          "printed": "26.4(4)",
+          "n": 4,
+          "values": [
+            26.4
+          ]
+        }
+      ],
+      "jaenecke": [
+        9.8,
+        77.5,
+        12.7
+      ]
+    },
+    {
+      "table": 1,
+      "row": 11,
+      "borehole": "P-7",
+      "sample": "14",
+      "depth": "591.0",
+      "authors": "Galamay et al. (2004)",
+      "ions": [
+        {
+          "printed": "12.5(4)",
+          "n": 4,
+          "values": [
+            12.5
+          ]
+        },
+        {
+          "printed": "24.9(4)",
+          "n": 4,
+          "values": [
+            24.9
+          ]
+        },
+        {
+          "printed": "21.2(3)",
+          "n": 3,
+          "values": [
+            21.2
+          ]
+        }
+      ],
+      "jaenecke": [
+        11.4,
+        72.9,
+        15.7
+      ]
+    },
+    {
+      "table": 1,
+      "row": 12,
+      "borehole": "P-8",
+      "sample": "18",
+      "depth": "544.9",
+      "authors": "Galamay et al. (2004)",
+      "ions": [
+        {
+          "printed": "9.7(2)",
+          "n": 2,
+          "values": [
+            9.7
+          ]
+        },
+        {
+          "printed": "28.0(2)",
+          "n": 2,
+          "values": [
+            28.0
+          ]
+        },
+        {
+          "printed": "16.7(3)",
+          "n": 3,
+          "values": [
+            16.7
+          ]
+        }
+      ],
+      "jaenecke": [
+        8.5,
+        79.5,
+        12.0
+      ]
+    },
+    {
+      "table": 1,
+      "row": 13,
+      "borehole": "P-8",
+      "sample": "15",
+      "depth": "590.0",
+      "authors": "Galamay et al. (2004)",
+      "ions": [
+        {
+          "printed": "7.6(2)",
+          "n": 2,
+          "values": [
+            7.6
+          ]
+        },
+        {
+          "printed": "28.4(2)",
+          "n": 2,
+          "values": [
+            28.4
+          ]
+        },
+        {
+          "printed": "13.3(3)",
+          "n": 3,
+          "values": [
+            13.3
+          ]
+        }
+      ],
+      "jaenecke": [
+        6.9,
+        83.2,
+        9.9
+      ]
+    },
+    {
+      "table": 1,
+      "row": 14,
+      "borehole": "P-8",
+      "sample": "13",
+      "depth": "646.4",
+      "authors": "Galamay et al. (2004)",
+      "ions": [
+        {
+          "printed": "10.2(3)",
+          "n": 3,
+          "values": [
+            10.2
+          ]
+        },
+        {
+          "printed": "29.4(2)",
+          "n": 2,
+          "values": [
+            29.4
+          ]
+        },
+        {
+          "printed": "12.3(4)",
+          "n": 4,
+          "values": [
+            12.3
+          ]
+        }
+      ],
+      "jaenecke": [
+        8.9,
+        82.4,
+        8.7
+      ]
+    },
+    {
+      "table": 1,
+      "row": 15,
+      "borehole": "Ep-2",
+      "sample": "71",
+      "depth": "189.5",
+      "authors": "Galamay & Karoli (1997) via Table 1",
+      "ions": [
+        {
+          "printed": "5.1(2)",
+          "n": 2,
+          "values": [
+            5.1
+          ]
+        },
+        {
+          "printed": "13.9(3)",
+          "n": 3,
+          "values": [
+            13.9
+          ]
+        },
+        {
+          "printed": "8.7(3)",
+          "n": 3,
+          "values": [
+            8.7
+          ]
+        }
+      ],
+      "jaenecke": [
+        9.0,
+        78.6,
+        12.4
+      ]
+    },
+    {
+      "table": 1,
+      "row": 16,
+      "borehole": "Ep-2",
+      "sample": "70",
+      "depth": "191.8",
+      "authors": "Galamay & Karoli (1997) via Table 1",
+      "ions": [
+        {
+          "printed": "4.8(2)",
+          "n": 2,
+          "values": [
+            4.8
+          ]
+        },
+        {
+          "printed": "13.4(3)",
+          "n": 3,
+          "values": [
+            13.4
+          ]
+        },
+        {
+          "printed": "8.8(2)",
+          "n": 2,
+          "values": [
+            8.8
+          ]
+        }
+      ],
+      "jaenecke": [
+        8.7,
+        78.3,
+        13.0
+      ]
+    },
+    {
+      "table": 1,
+      "row": 17,
+      "borehole": "Ep-2",
+      "sample": "68",
+      "depth": "195.5",
+      "authors": "Galamay & Karoli (1997) via Table 1",
+      "ions": [
+        {
+          "printed": "3.9(2)",
+          "n": 2,
+          "values": [
+            3.9
+          ]
+        },
+        {
+          "printed": "13.0(3)",
+          "n": 3,
+          "values": [
+            13.0
+          ]
+        },
+        {
+          "printed": "8.5(3)",
+          "n": 3,
+          "values": [
+            8.5
+          ]
+        }
+      ],
+      "jaenecke": [
+        7.4,
+        79.4,
+        13.1
+      ]
+    },
+    {
+      "table": 1,
+      "row": 18,
+      "borehole": "Ep-2",
+      "sample": "65",
+      "depth": "204.5",
+      "authors": "Galamay & Karoli (1997) via Table 1",
+      "ions": [
+        {
+          "printed": "5.5(2)",
+          "n": 2,
+          "values": [
+            5.5
+          ]
+        },
+        {
+          "printed": "16.7(3)",
+          "n": 3,
+          "values": [
+            16.7
+          ]
+        },
+        {
+          "printed": "9.1(3)",
+          "n": 3,
+          "values": [
+            9.1
+          ]
+        }
+      ],
+      "jaenecke": [
+        8.3,
+        80.6,
+        11.1
+      ]
+    },
+    {
+      "table": 1,
+      "row": 19,
+      "borehole": "Ep-2",
+      "sample": "63",
+      "depth": "211.5",
+      "authors": "Galamay & Karoli (1997) via Table 1",
+      "ions": [
+        {
+          "printed": "5.2(2)",
+          "n": 2,
+          "values": [
+            5.2
+          ]
+        },
+        {
+          "printed": "12.9(3)",
+          "n": 3,
+          "values": [
+            12.9
+          ]
+        },
+        {
+          "printed": "9.4(3)",
+          "n": 3,
+          "values": [
+            9.4
+          ]
+        }
+      ],
+      "jaenecke": [
+        9.6,
+        76.4,
+        14.1
+      ]
+    },
+    {
+      "table": 1,
+      "row": 20,
+      "borehole": "Ep-2",
+      "sample": "61",
+      "depth": "217.5",
+      "authors": "Galamay & Karoli (1997) via Table 1",
+      "ions": [
+        {
+          "printed": "4.5(3)",
+          "n": 3,
+          "values": [
+            4.5
+          ]
+        },
+        {
+          "printed": "11.4(2)",
+          "n": 2,
+          "values": [
+            11.4
+          ]
+        },
+        {
+          "printed": "8.3(2)",
+          "n": 2,
+          "values": [
+            8.3
+          ]
+        }
+      ],
+      "jaenecke": [
+        9.4,
+        76.5,
+        14.1
+      ]
+    },
+    {
+      "table": 1,
+      "row": 21,
+      "borehole": "Ep-2",
+      "sample": "59",
+      "depth": "225.8",
+      "authors": "Galamay & Karoli (1997) via Table 1",
+      "ions": [
+        {
+          "printed": "4.4(3)",
+          "n": 3,
+          "values": [
+            4.4
+          ]
+        },
+        {
+          "printed": "13.5(3)",
+          "n": 3,
+          "values": [
+            13.5
+          ]
+        },
+        {
+          "printed": "8.6(2)",
+          "n": 2,
+          "values": [
+            8.6
+          ]
+        }
+      ],
+      "jaenecke": [
+        7.9,
+        79.4,
+        12.8
+      ]
+    },
+    {
+      "table": 1,
+      "row": 22,
+      "borehole": "Ep-2",
+      "sample": "57",
+      "depth": "232.0",
+      "authors": "Galamay & Karoli (1997) via Table 1",
+      "ions": [
+        {
+          "printed": "4.8(2)",
+          "n": 2,
+          "values": [
+            4.8
+          ]
+        },
+        {
+          "printed": "12.8(2)",
+          "n": 2,
+          "values": [
+            12.8
+          ]
+        },
+        {
+          "printed": "9.0(3)",
+          "n": 3,
+          "values": [
+            9.0
+          ]
+        }
+      ],
+      "jaenecke": [
+        9.0,
+        77.3,
+        13.7
+      ]
+    },
+    {
+      "table": 1,
+      "row": 23,
+      "borehole": "Ep-2",
+      "sample": "56",
+      "depth": "236.4",
+      "authors": "Galamay & Karoli (1997) via Table 1",
+      "ions": [
+        {
+          "printed": "5.1(2)",
+          "n": 2,
+          "values": [
+            5.1
+          ]
+        },
+        {
+          "printed": "12.4(2)",
+          "n": 2,
+          "values": [
+            12.4
+          ]
+        },
+        {
+          "printed": "8.8(3)",
+          "n": 3,
+          "values": [
+            8.8
+          ]
+        }
+      ],
+      "jaenecke": [
+        9.8,
+        76.5,
+        13.7
+      ]
+    },
+    {
+      "table": 1,
+      "row": 24,
+      "borehole": "Ep-2",
+      "sample": "55",
+      "depth": "238.4",
+      "authors": "Galamay & Karoli (1997) via Table 1",
+      "ions": [
+        {
+          "printed": "5.2(2)",
+          "n": 2,
+          "values": [
+            5.2
+          ]
+        },
+        {
+          "printed": "13.0(2)",
+          "n": 2,
+          "values": [
+            13.0
+          ]
+        },
+        {
+          "printed": "9.8(2)",
+          "n": 2,
+          "values": [
+            9.8
+          ]
+        }
+      ],
+      "jaenecke": [
+        9.5,
+        76.0,
+        14.5
+      ]
+    },
+    {
+      "table": 1,
+      "row": 25,
+      "borehole": "Ep-2",
+      "sample": "54",
+      "depth": "239.2",
+      "authors": "Galamay & Karoli (1997) via Table 1",
+      "ions": [
+        {
+          "printed": "4.7(2)",
+          "n": 2,
+          "values": [
+            4.7
+          ]
+        },
+        {
+          "printed": "12.1(3)",
+          "n": 3,
+          "values": [
+            12.1
+          ]
+        },
+        {
+          "printed": "8.6(3)",
+          "n": 3,
+          "values": [
+            8.6
+          ]
+        }
+      ],
+      "jaenecke": [
+        9.3,
+        76.9,
+        13.8
+      ]
+    },
+    {
+      "table": 1,
+      "row": 26,
+      "borehole": "Ep-2",
+      "sample": "53",
+      "depth": "241.0",
+      "authors": "Galamay & Karoli (1997) via Table 1",
+      "ions": [
+        {
+          "printed": "4.5(2)",
+          "n": 2,
+          "values": [
+            4.5
+          ]
+        },
+        {
+          "printed": "13.3(2)",
+          "n": 2,
+          "values": [
+            13.3
+          ]
+        },
+        {
+          "printed": "9.7(3)",
+          "n": 3,
+          "values": [
+            9.7
+          ]
+        }
+      ],
+      "jaenecke": [
+        8.2,
+        77.5,
+        14.3
+      ]
+    },
+    {
+      "table": 1,
+      "row": 27,
+      "borehole": "Ep-2",
+      "sample": "52",
+      "depth": "243.5",
+      "authors": "Galamay & Karoli (1997) via Table 1",
+      "ions": [
+        {
+          "printed": "4.5(3)",
+          "n": 3,
+          "values": [
+            4.5
+          ]
+        },
+        {
+          "printed": "12,6(2)",
+          "n": 2,
+          "values": [
+            12.6
+          ]
+        },
+        {
+          "printed": "9.6(3)",
+          "n": 3,
+          "values": [
+            9.6
+          ]
+        }
+      ],
+      "jaenecke": [
+        8.5,
+        76.7,
+        14.8
+      ]
+    },
+    {
+      "table": 1,
+      "row": 28,
+      "borehole": "Ep-2",
+      "sample": "50",
+      "depth": "246.0",
+      "authors": "Galamay & Karoli (1997) via Table 1",
+      "ions": [
+        {
+          "printed": "3.3(2)",
+          "n": 2,
+          "values": [
+            3.3
+          ]
+        },
+        {
+          "printed": "11.0(2)",
+          "n": 2,
+          "values": [
+            11.0
+          ]
+        },
+        {
+          "printed": "8.2(2)",
+          "n": 2,
+          "values": [
+            8.2
+          ]
+        }
+      ],
+      "jaenecke": [
+        7.3,
+        78.0,
+        14.7
+      ]
+    },
+    {
+      "table": 1,
+      "row": 29,
+      "borehole": "Ep-2",
+      "sample": "56",
+      "depth": "236.4",
+      "authors": "Kovalevich & Petrichenko (1997) via Table 1",
+      "ions": [
+        {
+          "printed": "4.4(3)",
+          "n": 3,
+          "values": [
+            4.4
+          ]
+        },
+        {
+          "printed": "17.6(2)",
+          "n": 2,
+          "values": [
+            17.6
+          ]
+        },
+        {
+          "printed": "11.7(3)",
+          "n": 3,
+          "values": [
+            11.7
+          ]
+        }
+      ],
+      "jaenecke": [
+        6.2,
+        80.3,
+        13.5
+      ]
+    },
+    {
+      "table": 1,
+      "row": 30,
+      "borehole": "Ep-2",
+      "sample": "55",
+      "depth": "238.4",
+      "authors": "Kovalevich & Petrichenko (1997) via Table 1",
+      "ions": [
+        {
+          "printed": "5.4(3)",
+          "n": 3,
+          "values": [
+            5.4
+          ]
+        },
+        {
+          "printed": "17.7(3)",
+          "n": 3,
+          "values": [
+            17.7
+          ]
+        },
+        {
+          "printed": "14.0(3)",
+          "n": 3,
+          "values": [
+            14.0
+          ]
+        }
+      ],
+      "jaenecke": [
+        7.3,
+        77.2,
+        15.5
+      ]
+    },
+    {
+      "table": 1,
+      "row": 31,
+      "borehole": "Ep-2",
+      "sample": "54",
+      "depth": "239.2",
+      "authors": "Kovalevich & Petrichenko (1997) via Table 1",
+      "ions": [
+        {
+          "printed": "5.2(4)",
+          "n": 4,
+          "values": [
+            5.2
+          ]
+        },
+        {
+          "printed": "17.3(3)",
+          "n": 3,
+          "values": [
+            17.3
+          ]
+        },
+        {
+          "printed": "13.7",
+          "n": null,
+          "values": [
+            13.7
+          ]
+        }
+      ],
+      "jaenecke": [
+        7.2,
+        77.3,
+        15.5
+      ]
+    },
+    {
+      "table": 1,
+      "row": 32,
+      "borehole": "Zb-1",
+      "sample": "—",
+      "depth": "132.0",
+      "authors": "Kovalevich & Petrichenko (1997) via Table 1",
+      "ions": [
+        {
+          "printed": "6.2(3)",
+          "n": 3,
+          "values": [
+            6.2
+          ]
+        },
+        {
+          "printed": "22.8(2)",
+          "n": 2,
+          "values": [
+            22.8
+          ]
+        },
+        {
+          "printed": "10.3(4)",
+          "n": 4,
+          "values": [
+            10.3
+          ]
+        }
+      ],
+      "jaenecke": [
+        7.1,
+        83.4,
+        9.5
+      ]
+    },
+    {
+      "table": 2,
+      "row": 1,
+      "borehole": "P-6",
+      "sample": "29",
+      "depth": "459.1",
+      "authors": "Galamay et al. (2004)",
+      "ions": [
+        {
+          "printed": "5.8-18.2(4)",
+          "n": 4,
+          "values": [
+            5.8,
+            18.2
+          ]
+        },
+        {
+          "printed": "13.3",
+          "n": null,
+          "values": [
+            13.3
+          ]
+        },
+        {
+          "printed": "11.6",
+          "n": null,
+          "values": [
+            11.6
+          ]
+        }
+      ],
+      "jaenecke": []
+    },
+    {
+      "table": 2,
+      "row": 2,
+      "borehole": "P-6",
+      "sample": "25",
+      "depth": "473.5",
+      "authors": "Galamay et al. (2004)",
+      "ions": [
+        {
+          "printed": "5.0-15.0(6)",
+          "n": 6,
+          "values": [
+            5.0,
+            15.0
+          ]
+        },
+        {
+          "printed": "37.8",
+          "n": null,
+          "values": [
+            37.8
+          ]
+        },
+        {
+          "printed": "13.6",
+          "n": null,
+          "values": [
+            13.6
+          ]
+        }
+      ],
+      "jaenecke": []
+    },
+    {
+      "table": 2,
+      "row": 3,
+      "borehole": "P-6",
+      "sample": "24",
+      "depth": "480.7",
+      "authors": "Galamay et al. (2004)",
+      "ions": [
+        {
+          "printed": "5.8-13.7(5)",
+          "n": 5,
+          "values": [
+            5.8,
+            13.7
+          ]
+        },
+        {
+          "printed": "40.8",
+          "n": null,
+          "values": [
+            40.8
+          ]
+        },
+        {
+          "printed": "14.2",
+          "n": null,
+          "values": [
+            14.2
+          ]
+        }
+      ],
+      "jaenecke": []
+    },
+    {
+      "table": 2,
+      "row": 4,
+      "borehole": "P-6",
+      "sample": "20",
+      "depth": "505.3",
+      "authors": "Galamay et al. (2004)",
+      "ions": [
+        {
+          "printed": "9.7-11.4(3)",
+          "n": 3,
+          "values": [
+            9.7,
+            11.4
+          ]
+        },
+        {
+          "printed": "12.9-17.9(3)",
+          "n": 3,
+          "values": [
+            12.9,
+            17.9
+          ]
+        },
+        {
+          "printed": "12.8",
+          "n": null,
+          "values": [
+            12.8
+          ]
+        }
+      ],
+      "jaenecke": []
+    },
+    {
+      "table": 2,
+      "row": 5,
+      "borehole": "P-6",
+      "sample": "12",
+      "depth": "534.3",
+      "authors": "Galamay et al. (2004)",
+      "ions": [
+        {
+          "printed": "5.4-6.1(2)",
+          "n": 2,
+          "values": [
+            5.4,
+            6.1
+          ]
+        },
+        {
+          "printed": "18.0",
+          "n": null,
+          "values": [
+            18.0
+          ]
+        },
+        {
+          "printed": "4.1-10.2(3)",
+          "n": 3,
+          "values": [
+            4.1,
+            10.2
+          ]
+        }
+      ],
+      "jaenecke": []
+    },
+    {
+      "table": 2,
+      "row": 6,
+      "borehole": "P-6",
+      "sample": "10",
+      "depth": "546.5",
+      "authors": "Galamay et al. (2004)",
+      "ions": [
+        {
+          "printed": "4.8-8.9(2)",
+          "n": 2,
+          "values": [
+            4.8,
+            8.9
+          ]
+        },
+        {
+          "printed": "24.3",
+          "n": null,
+          "values": [
+            24.3
+          ]
+        },
+        {
+          "printed": "7.0-8.6(3)",
+          "n": 3,
+          "values": [
+            7.0,
+            8.6
+          ]
+        }
+      ],
+      "jaenecke": []
+    },
+    {
+      "table": 2,
+      "row": 7,
+      "borehole": "P-6",
+      "sample": "9",
+      "depth": "549.8",
+      "authors": "Galamay et al. (2004)",
+      "ions": [
+        {
+          "printed": "3.9-9.4(11)",
+          "n": 11,
+          "values": [
+            3.9,
+            9.4
+          ]
+        },
+        {
+          "printed": "12.7-25.1(5)",
+          "n": 5,
+          "values": [
+            12.7,
+            25.1
+          ]
+        },
+        {
+          "printed": "11.3-15.5(5)",
+          "n": 5,
+          "values": [
+            11.3,
+            15.5
+          ]
+        }
+      ],
+      "jaenecke": []
+    },
+    {
+      "table": 2,
+      "row": 8,
+      "borehole": "P-6",
+      "sample": "8",
+      "depth": "559.4",
+      "authors": "Galamay et al. (2004)",
+      "ions": [
+        {
+          "printed": "4.7-19.2(3)",
+          "n": 3,
+          "values": [
+            4.7,
+            19.2
+          ]
+        },
+        {
+          "printed": "17.0",
+          "n": null,
+          "values": [
+            17.0
+          ]
+        },
+        {
+          "printed": "9.7",
+          "n": null,
+          "values": [
+            9.7
+          ]
+        }
+      ],
+      "jaenecke": []
+    },
+    {
+      "table": 2,
+      "row": 9,
+      "borehole": "P-7",
+      "sample": "34",
+      "depth": "502.2",
+      "authors": "Galamay et al. (2004)",
+      "ions": [
+        {
+          "printed": "10.5-18.8(5)",
+          "n": 5,
+          "values": [
+            10.5,
+            18.8
+          ]
+        },
+        {
+          "printed": "10.9-33.7(5)",
+          "n": 5,
+          "values": [
+            10.9,
+            33.7
+          ]
+        },
+        {
+          "printed": "3.2-26.0(4)",
+          "n": 4,
+          "values": [
+            3.2,
+            26.0
+          ]
+        }
+      ],
+      "jaenecke": []
+    },
+    {
+      "table": 2,
+      "row": 10,
+      "borehole": "P-7",
+      "sample": "32",
+      "depth": "526.9",
+      "authors": "Galamay et al. (2004)",
+      "ions": [
+        {
+          "printed": "6.1-10.7(3)",
+          "n": 3,
+          "values": [
+            6.1,
+            10.7
+          ]
+        },
+        {
+          "printed": "30.4",
+          "n": null,
+          "values": [
+            30.4
+          ]
+        },
+        {
+          "printed": "12.4-15.3(2)",
+          "n": 2,
+          "values": [
+            12.4,
+            15.3
+          ]
+        }
+      ],
+      "jaenecke": []
+    },
+    {
+      "table": 2,
+      "row": 11,
+      "borehole": "P-7",
+      "sample": "31",
+      "depth": "533.5",
+      "authors": "Galamay et al. (2004)",
+      "ions": [
+        {
+          "printed": "9.6-12.6(3)",
+          "n": 3,
+          "values": [
+            9.6,
+            12.6
+          ]
+        },
+        {
+          "printed": "26.0",
+          "n": null,
+          "values": [
+            26.0
+          ]
+        },
+        {
+          "printed": "6.1",
+          "n": null,
+          "values": [
+            6.1
+          ]
+        }
+      ],
+      "jaenecke": []
+    },
+    {
+      "table": 2,
+      "row": 12,
+      "borehole": "P-7",
+      "sample": "29",
+      "depth": "536.2",
+      "authors": "Galamay et al. (2004)",
+      "ions": [
+        {
+          "printed": "3.6",
+          "n": null,
+          "values": [
+            3.6
+          ]
+        },
+        {
+          "printed": "18.9",
+          "n": null,
+          "values": [
+            18.9
+          ]
+        },
+        {
+          "printed": "8.7",
+          "n": null,
+          "values": [
+            8.7
+          ]
+        }
+      ],
+      "jaenecke": []
+    },
+    {
+      "table": 2,
+      "row": 13,
+      "borehole": "P-7",
+      "sample": "28",
+      "depth": "539.75",
+      "authors": "Galamay et al. (2004)",
+      "ions": [
+        {
+          "printed": "5.4-10.9(9)",
+          "n": 9,
+          "values": [
+            5.4,
+            10.9
+          ]
+        },
+        {
+          "printed": "19.4-21.5(3)",
+          "n": 3,
+          "values": [
+            19.4,
+            21.5
+          ]
+        },
+        {
+          "printed": "7.8-14.5(4)",
+          "n": 4,
+          "values": [
+            7.8,
+            14.5
+          ]
+        }
+      ],
+      "jaenecke": []
+    },
+    {
+      "table": 2,
+      "row": 14,
+      "borehole": "P-7",
+      "sample": "14",
+      "depth": "591.0",
+      "authors": "Galamay et al. (2004)",
+      "ions": [
+        {
+          "printed": "6.7",
+          "n": null,
+          "values": [
+            6.7
+          ]
+        },
+        {
+          "printed": "33.1",
+          "n": null,
+          "values": [
+            33.1
+          ]
+        },
+        {
+          "printed": "13.2",
+          "n": null,
+          "values": [
+            13.2
+          ]
+        }
+      ],
+      "jaenecke": []
+    },
+    {
+      "table": 2,
+      "row": 15,
+      "borehole": "P-7",
+      "sample": "13",
+      "depth": "599.7",
+      "authors": "Galamay et al. (2004)",
+      "ions": [
+        {
+          "printed": "3.8-5.5(3)",
+          "n": 3,
+          "values": [
+            3.8,
+            5.5
+          ]
+        },
+        {
+          "printed": "22.5",
+          "n": null,
+          "values": [
+            22.5
+          ]
+        },
+        {
+          "printed": "12.4",
+          "n": null,
+          "values": [
+            12.4
+          ]
+        }
+      ],
+      "jaenecke": []
+    }
+  ],
+  "thermal": [
+    {
+      "sample": "71",
+      "depth": "169.5",
+      "cells": [
+        "19.0",
+        "19.5",
+        "19.5",
+        "20.0",
+        "21.5",
+        "21.5",
+        "22.0",
+        "23.0",
+        "23.0",
+        "23.5",
+        "24.0",
+        "24.5",
+        "24.5",
+        "25.5",
+        "25.5",
+        "26.0",
+        "26.0"
+      ]
+    },
+    {
+      "sample": "70",
+      "depth": "191.8",
+      "cells": [
+        "16.0",
+        "17.5",
+        "17.5",
+        "18.5",
+        "19.0",
+        "19.0",
+        "19.5"
+      ]
+    },
+    {
+      "sample": "68",
+      "depth": "195.5",
+      "cells": [
+        "20.5",
+        "21.0",
+        "21.0",
+        "21.0",
+        "21.0",
+        "22.0",
+        "22.0",
+        "22.0",
+        "23.0",
+        "23.0"
+      ]
+    },
+    {
+      "sample": "65",
+      "depth": "204.5",
+      "cells": [
+        "18.0",
+        "19.0",
+        "19.0",
+        "19.5",
+        "19.5",
+        "19.5",
+        "20.0",
+        "20.0",
+        "20.0",
+        "20.5"
+      ]
+    },
+    {
+      "sample": "63",
+      "depth": "211.5",
+      "cells": [
+        "17.0",
+        "17.0",
+        "18.0",
+        "18.0",
+        "19.5",
+        "20.0",
+        "20.0",
+        "20.5"
+      ]
+    },
+    {
+      "sample": "61",
+      "depth": "217.5",
+      "cells": [
+        "19.5",
+        "20.2",
+        "20.0",
+        "21.5",
+        "21.5",
+        "22.0",
+        "22,5",
+        "22.5",
+        "23.0",
+        "23.0",
+        "23.0",
+        "23.0",
+        "23.5",
+        "23.5",
+        "24.0",
+        "25.0",
+        "25.0",
+        "25.0",
+        "25.0"
+      ]
+    },
+    {
+      "sample": "59",
+      "depth": "225.8",
+      "cells": [
+        "18.5",
+        "21.0",
+        "22.5",
+        "22.5",
+        "23.0",
+        "23.0",
+        "23.0"
+      ]
+    },
+    {
+      "sample": "56",
+      "depth": "236.4",
+      "cells": [
+        "17.5",
+        "18.0",
+        "18.0",
+        "18.0",
+        "18.0",
+        "19.0",
+        "19.0"
+      ]
+    },
+    {
+      "sample": "54",
+      "depth": "239.2",
+      "cells": [
+        "15.0",
+        "15.5",
+        "15.5",
+        "15.5",
+        "16.0",
+        "16.0",
+        "17.5",
+        "17.5",
+        "17.5",
+        "18.0",
+        "18.0",
+        "18.5",
+        "18.5",
+        "19.0",
+        "19.0"
+      ]
+    },
+    {
+      "sample": "53",
+      "depth": "241.0",
+      "cells": [
+        "19.0",
+        "19.5",
+        "19.5",
+        "20.0",
+        "20.5",
+        "21.0",
+        "21.0",
+        "21.0",
+        "21.5",
+        "21.5",
+        "22.5",
+        "23.0",
+        "23.0",
+        "23.0",
+        "23.5",
+        "23.5"
+      ]
+    },
+    {
+      "sample": "52",
+      "depth": "243.5",
+      "cells": [
+        "19.5",
+        "21.5",
+        "22.0",
+        "22.0",
+        "23.5",
+        "23.5",
+        "23.5",
+        "23.5",
+        "23.5",
+        "24.0",
+        "24.0",
+        "24.0",
+        "24.0"
+      ]
+    },
+    {
+      "sample": "50",
+      "depth": "246.0",
+      "cells": [
+        "17.5",
+        "18.5",
+        "18.5",
+        "18.5",
+        "20.5",
+        "20.5",
+        "21.5",
+        "21.5",
+        "21.5",
+        "21.5",
+        "21.5",
+        "22.0",
+        "22.5",
+        "22.5",
+        "22.5",
+        "22.5",
+        "23.5",
+        "24.0"
+      ]
+    }
+  ],
+  "growth": [
+    [
+      "P-8 · 561.6–561.8 m",
+      "Fig. 2A",
+      "Milky chevron halite",
+      "Overlying halite arenites",
+      "Superposition. The upper grains could be reworked."
+    ],
+    [
+      "P-6 · 559.4 m",
+      "Fig. 2B",
+      "Chevron axis",
+      "Outward growth zones",
+      "Cubic inclusions increase in size away from the axis. Compare primary and secondary #8 by depth only."
+    ],
+    [
+      "P-6 · 543.3 m",
+      "Fig. 2C",
+      "Growth bands",
+      "Tectonic bending",
+      "The figure depth agrees with Table 1. The secondary table gives another depth for #12."
+    ],
+    [
+      "P-8 · 636.3 m",
+      "Fig. 2D",
+      "Zoned chevron",
+      "Cross-cutting cracks",
+      "Authors connect large irregular secondary inclusions to the cracks."
+    ],
+    [
+      "P-6 · 480.7 m",
+      "Fig. 2E and p. 271",
+      "Primary cubic zoning",
+      "Irregular secondary overprint",
+      "Compare Table 2 #24 by depth. The figure has no sample ID."
+    ],
+    [
+      "Transformed chevrons",
+      "p. 271",
+      "Cracks or secondary cavities",
+      "Gypsum and anhydrite",
+      "Association only. No order between the two sulfates or assignment to a specific ion cell."
+    ]
+  ],
+  "scenarios": {
+    "All rows": [
+      7.284375,
+      20.18125,
+      12.721875,
+      8.584375,
+      78.49375,
+      12.91875
+    ],
+    "Exclude later block 56–54": [
+      7.52069,
+      20.455172,
+      12.67931,
+      8.758621,
+      78.517241,
+      12.72069
+    ],
+    "Exclude first block 56–54": [
+      7.52069,
+      20.975862,
+      13.1,
+      8.486207,
+      78.703448,
+      12.806897
+    ]
+  },
+  "normalized": [
+    8.82209,
+    78.635655,
+    12.542255
+  ],
+  "ionOrder": [
+    "K⁺",
+    "Mg²⁺",
+    "SO₄²⁻"
+  ],
+  "basis": "g/L solution · separate primary inclusions · secondary ranges or individual results",
+  "normalizedBasis": "2K, Mg, SO4 (%) · divide unrounded all-row mean by 78.1966, 24.305, 96.06 respectively and close to 100",
+  "thermalBasis": "Ep-2 Table 3, °C, 10 columns per printed line, artificial bubble nucleation",
+  "later": [
+    7.3,
+    20.2,
+    12.7,
+    8.8,
+    78.6,
+    12.6
+  ],
+  "sha256": "06881f9c25e3ed27e87cac1dd2215fa10c813fc2cd03bdab08417f63044bff70",
+  "source": "https://bibliotekanauki.pl/articles/191589.pdf",
+  "target": "https://journals.agh.edu.pl/geol/article/download/225/151#page=14",
+  "target_sha256": "98bd26dfaca4e6fcd1b45e3023a847e3da546cbd93ecc5810a1d9d62e6864bb0"
+}
