@@ -40,7 +40,7 @@ def verify_public(table,rows,data):
     locations = defaultdict(list)
     for i,x,y in data['extra']:
         key = data['rows'][i][7]
-        assert key in data['details'] or key in ('PAC-6','INEA-2') or key.startswith('NSM-')
+        assert key in data['details'] or key in ('PAC-6','INEA-2','SKN-10') or key.startswith('NSM-')
         locations[key].append([x,y])
     features = defaultdict(list)
     for a in table('Vugg-Nova-Scotia.csv'):

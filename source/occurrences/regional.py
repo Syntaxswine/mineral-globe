@@ -150,6 +150,9 @@ def generate():
     import faroes
     global faroe_studies
     faroe_studies=faroes.build(put,mine_surveys.table)
+    import caribbean
+    global caribbean_data
+    caribbean_data=caribbean.register(put,mine_surveys.table)
     import gulf
     global gulf_data
     gulf_data=gulf.register(put,mine_surveys.table)

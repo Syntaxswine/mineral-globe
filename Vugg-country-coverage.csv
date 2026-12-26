@@ -86,7 +86,7 @@ GH,Ghana,Ghana,42,0,AFR 18 · MRDS 16 · WU 8,Multiple inventories,country-list,
 GI,Gibraltar,Gibraltar,2,2,GAZ 2,Single inventory,country-list,1,0,0,0,0
 GR,Greece,Greece,81,0,EUR 42 · MRDS 39,Multiple inventories,country-list,76,32,37,0,32
 GL,Greenland,Greenland,3,0,GL 3,Single inventory,country-list,6,2,3,2,0
-GD,Grenada,,0,0,,No rows,country-list,0,0,0,0,0
+GD,Grenada,Grenada,4,3,CLQ 4,Single inventory,country-list,3,0,0,0,0
 GP,Guadeloupe,Guadeloupe,29,24,IGN 25 · ISL 4,Multiple inventories,country-list,25,0,0,0,0
 GU,Guam,Guam,5,4,GAZ 5,Single inventory,country-list,3,0,0,0,0
 GT,Guatemala,Guatemala,108,0,MRDS 103 · LAC 3 · WU 2,Multiple inventories,country-list,106,6,8,0,6
@@ -147,7 +147,7 @@ MD,"Moldova, Republic of",Moldova,2,0,NEU 2,Single inventory,country-list,1,4,7,
 MC,Monaco,,0,0,,No rows,country-list,1,0,0,0,0
 MN,Mongolia,Mongolia,84,0,NEA 46 · WQC 17 · ASI 13 · MRDS 6 · WU 2,Multiple inventories,country-list,84,19,31,0,19
 ME,Montenegro,Montenegro,4,0,EUR 2 · MRDS 2,Multiple inventories,country-list,4,2,3,0,2
-MS,Montserrat,,0,0,,No rows,country-list,0,0,0,0,0
+MS,Montserrat,Montserrat,1,0,MSA 1,Single inventory,country-list,1,0,0,0,0
 MA,Morocco,Morocco,105,0,MRDS 57 · AFR 40 · PH 8,Multiple inventories,country-list,100,58,64,0,58
 MZ,Mozambique,Mozambique,32,0,AFR 18 · MRDS 11 · WU 2 · WQC 1,Multiple inventories,country-list,33,21,26,0,21
 MM,Myanmar,Burma,62,0,MRDS 60 · ASI 2,Multiple inventories,country-list,53,302,305,0,302
@@ -185,11 +185,11 @@ RW,Rwanda,Rwanda,26,0,AFR 25 · MRDS 1,Multiple inventories,country-list,28,30,3
 RE,Réunion,Réunion,24,21,IGN 24,Single inventory,country-list,16,11,11,0,11
 BL,Saint Barthélemy,,0,0,,No rows,country-list,0,0,0,0,0
 SH,"Saint Helena, Ascension and Tristan da Cunha","Saint Helena, Ascension and Tristan da Cunha",5,1,SHQ 5,Single inventory,country-list,5,0,0,0,0
-KN,Saint Kitts and Nevis,,0,0,,No rows,country-list,0,0,0,0,0
-LC,Saint Lucia,,0,0,,No rows,country-list,0,0,0,0,0
+KN,Saint Kitts and Nevis,Saint Kitts and Nevis,11,0,SKN 11,Single inventory,country-list,9,0,0,0,0
+LC,Saint Lucia,Saint Lucia,11,11,CLQ 11,Single inventory,country-list,11,0,0,0,0
 MF,Saint Martin (French part),Saint Martin (French part),1,1,IGN 1,Single inventory,country-list,1,0,0,0,0
 PM,Saint Pierre and Miquelon,Saint Pierre and Miquelon,3,3,IGN 3,Single inventory,country-list,3,0,0,0,0
-VC,Saint Vincent and the Grenadines,Saint Vincent and the Grenadines,1,1,GAZ 1,Single inventory,country-list,0,0,0,0,0
+VC,Saint Vincent and the Grenadines,Saint Vincent and the Grenadines,8,8,CLQ 7 · GAZ 1,Multiple inventories,country-list,5,0,0,0,0
 WS,Samoa,Samoa,4,0,PAC 4,Single inventory,country-list,4,0,0,0,0
 SM,San Marino,,0,0,,No rows,country-list,0,0,0,0,0
 ST,Sao Tome and Principe,Sao Tome and Principe,6,2,INEA 6,Single inventory,country-list,5,0,0,0,0

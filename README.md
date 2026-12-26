@@ -6,6 +6,12 @@ Spin the globe by dragging. Zoom with the wheel or two fingers. Gold dots show o
 
 [Rock Bot’s roadmap](ROADMAP.md) describes a future atlas of geological arguments, with a hypothesis workbench and linked geological, evidence and model timelines.
 
+## Eastern Caribbean
+
+[Follow two conflicting Indian Castle quarry numbers](https://syntaxswine.github.io/mineral-globe/#caribbean) from the field map to the two island supply tables. [Inspect 22 mapped quarry areas](https://syntaxswine.github.io/mineral-globe/#caribbean/land) on Grenada, Saint Lucia and Saint Vincent or [trace sand mining in Lower Belham Valley](https://syntaxswine.github.io/mineral-globe/#caribbean/valley). These sources add **34 entries at 35 positions**. No individual excavation count follows from a mapped patch, paired marks or a valley shared by several firms.
+
+[Compare fluid populations in quartz](https://syntaxswine.github.io/mineral-globe/#caribbean/brines) from Montserrat and Italy. Three populations in the same Montserrat core sample report 6.2, 150 and 2,700 ppm copper. [Methods and unresolved questions](Vugg-methods.md#eastern-caribbean) preserve a disagreement between the table and text for Cu, Zn and Pb, the sample-name mismatch, an unusual potassium entry and the different basis of the Japanese estimates.
+
 ## Gulf of Guinea
 
 [Compare the two JAA markers](https://syntaxswine.github.io/mineral-globe/#gulf/INEA-2) or [search Bioko’s concessions](https://syntaxswine.github.io/mineral-globe/#gulf/bioko). Seven symbols on São Tomé and two field references on Bioko add **eight quarry records at nine positions**. The map preserves both JAA symbols under one label. The 24 numbered Bioko concessions remain separate from the field sites. Two coastal positions are flagged for review.
@@ -169,9 +175,9 @@ The [survey register](Vugg-islands.csv) preserves 73 references behind 36 map re
 
 [Inspect Tuvatu’s trapped fluids](https://syntaxswine.github.io/mineral-globe/#tuvatu). Search **00TV-134bF** to compare stage 3 quartz with stage 4 sphalerite in the same sample ID. [62 table lines](Vugg-Tuvatu-inclusions.csv) contain 46 salinities expressed as wt% NaCl equivalent. [Five stages](Vugg-Tuvatu-stages.csv) follow the authors’ interpretation. Fluorite stays outside the chronology. [The location and table audit](Vugg-methods.md#tuvatu-fiji) explains why the Fiji property reference cannot locate individual samples.
 
-[Compare source labels, map positions and yearbook records](https://syntaxswine.github.io/mineral-globe/#coverage). Of 249 countries and territories, **212** have a public inventory label, **213** have mapped interiors and **162** have 2024 yearbook listings. Kosovo has a separate supplemental row. The [country register](Vugg-country-coverage.csv) has **32** reference labels empty across all three views. **33** remain on the gap list after the [boundary review](Vugg-IGN-boundaries.csv) rules out the apparent Monaco point. No area is marked complete.
+[Compare source labels, map positions and yearbook records](https://syntaxswine.github.io/mineral-globe/#coverage). Of 249 countries and territories, **216** have a public inventory label, **218** have mapped interiors and **162** have 2024 yearbook listings. Kosovo has a separate supplemental row. The [country register](Vugg-country-coverage.csv) has **28** reference labels empty across all three views. **29** remain on the gap list after the [boundary review](Vugg-IGN-boundaries.csv) rules out the apparent Monaco point. No area is marked complete.
 
-[Search the 2024 USGS yearbook](https://syntaxswine.github.io/mineral-globe/#yearbook) by company, locality, commodity or facility ID. [7,964 commodity entries](Vugg-Yearbook.csv) cover 6,380 IDs. Two have reviewed positions in [Greenland](Vugg-Greenland.csv), 14 in [Latvia](Vugg-Latvia.csv), one at [Gold Ridge](https://syntaxswine.github.io/mineral-globe/#mine/SB-1) and one at [Tuvatu](https://syntaxswine.github.io/mineral-globe/#mine/PAC-7). Four have [Trinidad application references](Vugg-Trinidad-notices.csv). The other 6,358 remain unplaced in this inventory. Compare [2,128 map exceptions](Vugg-point-review.csv) with the [selection and location rules](Vugg-methods.md#world-coverage-by-source-label).
+[Search the 2024 USGS yearbook](https://syntaxswine.github.io/mineral-globe/#yearbook) by company, locality, commodity or facility ID. [7,964 commodity entries](Vugg-Yearbook.csv) cover 6,380 IDs. Two have reviewed positions in [Greenland](Vugg-Greenland.csv), 14 in [Latvia](Vugg-Latvia.csv), one at [Gold Ridge](https://syntaxswine.github.io/mineral-globe/#mine/SB-1) and one at [Tuvatu](https://syntaxswine.github.io/mineral-globe/#mine/PAC-7). Four have [Trinidad application references](Vugg-Trinidad-notices.csv). The other 6,358 remain unplaced in this inventory. Compare [2,133 map exceptions](Vugg-point-review.csv) with the [selection and location rules](Vugg-methods.md#world-coverage-by-source-label).
 
 [Inspect Ivigtut’s 17 fluid groups](https://syntaxswine.github.io/mineral-globe/#ivigtut). Quartz overgrew siderite fragments, but we cannot link that event to a specific leachate. The [reported concentrations](Vugg-Ivigtut.csv) depend on average salinity. The indexed table is preserved for checking against the original PDF, which remains unavailable locally.
 
@@ -266,7 +272,7 @@ Open **Check precursor broths** and pick a scenario. Every initial field has a f
 
 ## Coverage
 
-The public snapshot includes **288,008 mine and quarry records**, of which **139,145** carry an identified geographic label other than United States, including separately listed territories. One has no country. Survey coverage is uneven. Records can overlap across inventories. An abandoned or historic working may lack evidence of production. Blank commodities and dates remain unknown.
+The public snapshot includes **288,042 mine and quarry records**, of which **139,179** carry an identified geographic label other than United States, including separately listed territories. One has no country. Survey coverage is uneven. Records can overlap across inventories. An abandoned or historic working may lack evidence of production. Blank commodities and dates remain unknown.
 
 There are **280 reviewed growth observations across 134 mineral pairs and 52 records**. Each arrow has a local scope. A plus sign leaves the order unresolved. Some claims share a source passage. The 529 growth links include 245 rows with an identifiable host stage. Trapping can occur after host growth. No simulator recipes were changed.
 
