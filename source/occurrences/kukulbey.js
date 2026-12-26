@@ -83,6 +83,8 @@ const mineResearch=(()=>{
       link(data.alpine.malta,'Source metadata')+' · '+link(docs+'source/occurrences/swiss.py','Linkage check'):'')+
      (r.code==='GM'?'<small class="gold">Wassu · a laterite quarry is documented east of the circles. The submitted coordinates land west of them. Position withheld.</small>'+link(docs+'Vugg-Fagaalu.md#wassu-in-the-gambia','Check the two bearings'):'')+
      (r.code==='AS'?'<small>One approximate platform at Faga’alu · no island-wide inventory.</small>'+link('#shore/tutuila','Trace the cut'):'')+
+     (r.code==='CZ'?'<small>ČGS · mined deposits and a separate register of workings. Fourteen border checks.</small>'+link('#registers/czech','Inspect a deposit'):'')+
+     (r.code==='IO'?'<small>Atoll reference for reef removal by 1972.</small>'+link('#registers/diego','Read the letter'):'')+
      (r.code==='TK'?'<small>The coarse map misses the inhabited motu. Two observed and two historical areas.</small>'+link('#registers/islands','Compare survey evidence'):'')+
      (r.code==='TF'?'<small>Two historical island references. No individual pit positions.</small>'+link('#registers/islands/TFA-1','Check the phosphate history'):'')+
      (r.code==='MC'?'<small class="gold">Only map hit · La Turbie, France. Monaco still needs a source.</small>'+link(docs+'Vugg-IGN-boundaries.csv','Check the commune'):'')+

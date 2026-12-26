@@ -43,7 +43,7 @@ The first group includes other jurisdictions, crown dependencies and coastal cas
 
 The [screening code](source/occurrences/britpits.py) gives the exact terms and precedence. This is a text screen. It can miss a real quarry named solely for a farm or retain an incidental use of the word pit. No operating date, mineral species or production quantity follows from the title. The 60,155 material clues use the immediate wording of the name and are searchable via the BritPits evidence filter. Commodity filters use only the separately linked products. The other 142,566 mapped UK index records have blank product fields.
 
-The new points create 605 additional strict [satellite polygon intersections](Vugg-footprint-points.csv) and give 74 previously empty polygons a public position. Compare the 68,533 still empty worldwide. A historical point in a recent polygon does not prove that the same operator or even the same working was present when the image was taken.
+The new points create 605 additional strict [satellite polygon intersections](Vugg-footprint-points.csv) and give 74 previously empty polygons a public position. Compare the 68,522 still empty worldwide. A historical point in a recent polygon does not prove that the same operator or even the same working was present when the image was taken.
 
 ## How the 449 yearbook IDs fare
 

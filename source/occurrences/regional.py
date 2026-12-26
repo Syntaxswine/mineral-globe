@@ -150,8 +150,9 @@ def generate():
     import faroes
     global faroe_studies
     faroe_studies=faroes.build(put,mine_surveys.table)
-    import island_histories, sayan
-    global coast36, sayan_study
+    import island_histories, sayan, czech
+    global coast36, sayan_study, czech_study
+    czech_study=czech.register(put,links,mine_surveys.table)
     coast36=island_histories.register(put,links,mine_surveys.table)
     sayan_study=sayan.register(mine_surveys.table)
     import lombardy, cocos, gorno

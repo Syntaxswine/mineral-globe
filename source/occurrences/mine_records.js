@@ -1,7 +1,7 @@
 // One geographical reference, a map sheet, a licence and a reporting unit are different things.
 const recordView=(()=>{
  const repo='https://github.com/Syntaxswine/mineral-globe/blob/main/Vugg-'
- const titles={islands:'Island surveys',sayan:'Sayan and Kultuma',lombardy:'Lombardy plans',gorno:'Gorno fluids',latvia:'Baltic records',tin:'Vysokogorskoe',kola:'Kola and Tuva',macao:'Macao',maldives:'Maldives',brunei:'Brunei',malaysia:'Malaysia',hebron:'West Bank',halite:'Halite brines',askar:'Bahrain',oman:'Oman and Cyprus',kg:'Kyrgyz licences',kumtor:'Kumtor',fluid:'Inclusion gas',growth:'Gold textures',us:'MSHA',nc:'New Caledonia',cagou:'Cagou growth',dzhida:'Dzhida fluids',gb:'UK yearbook',pennines:'Pennine fluids',coasts:'Quarry histories'}
+ const titles={czech:'Czech deposits',trebic:'Třebíč fluids',diego:'Diego Garcia',islands:'Island surveys',sayan:'Sayan and Kultuma',lombardy:'Lombardy plans',gorno:'Gorno fluids',latvia:'Baltic records',tin:'Vysokogorskoe',kola:'Kola and Tuva',macao:'Macao',maldives:'Maldives',brunei:'Brunei',malaysia:'Malaysia',hebron:'West Bank',halite:'Halite brines',askar:'Bahrain',oman:'Oman and Cyprus',kg:'Kyrgyz licences',kumtor:'Kumtor',fluid:'Inclusion gas',growth:'Gold textures',us:'MSHA',nc:'New Caledonia',cagou:'Cagou growth',dzhida:'Dzhida fluids',gb:'UK yearbook',pennines:'Pennine fluids',coasts:'Quarry histories'}
  const go=(k,l,on=false)=>'<button class="inlineButton" data-shelf="'+esc(k)+'" aria-pressed="'+on+'">'+esc(l)+'</button>'
  const pick=(id,label,pairs,v='')=>'<label>'+label+'<select id="'+id+'">'+pairs.map(([key,t])=>'<option value="'+esc(key)+'"'+(v===key?' selected':'')+'>'+esc(t)+'</option>').join('')+'</select></label>'
  const options=v=>[...new Set(v)].sort().map(t=>[t,t])
@@ -9,7 +9,7 @@ const recordView=(()=>{
  const normalize=x=>x.normalize('NFKC').toLowerCase().replace(/ё/g,'е').replace(/\s+/g,' ').trim()
  const query=label=>'<label>'+label+'<input id="shSearch" type="search" autocomplete="off"></label>'
  // Reuse the same list for every filter, rendering only one detail and up to 100 options.
- function list(rows,filter,name,detail,current){
+ function list(rows,filter,name,detail,current,after){
   const o=$('shList')
   let page=0,found=[]
   function render(){
@@ -19,7 +19,7 @@ const recordView=(()=>{
     (found.length>100?'<nav>'+go('prev','← 100')+go('more','100 →')+'</nav>':'')+'<div id="shDetail"></div>':'<p>No matching records. Clear a filter or try part of the name.</p>'
    if(!found.length)return
    const sel=$('shItem')
-   sel.onchange=()=>{$('shDetail').innerHTML=detail(found[+sel.value])}
+   sel.onchange=()=>{$('shDetail').innerHTML=detail(found[+sel.value]);if(after)after()}
    sel.onchange()
   }
   function update(){
@@ -1007,6 +1007,87 @@ const recordView=(()=>{
   $('shFilters').addEventListener('input',plot)
   plot()
  }
+ function czech(data,focus){
+  const {deposits,districts,services}=data.czech
+  const site=k=>data.regional['CZB-'+k]
+  const dds=k=>data.regional['CZO-'+k].dd
+  const lookup=(feed,oid)=>services[feed]+'/query?where='+ (feed==='cs'?'OBJECTID':'objectid')+'%3D'+oid+'&outFields=*&returnGeometry=false&f=pjson'
+  const keys=Object.keys(deposits).sort((a,b)=>site(a).name.localeCompare(site(b).name,'cs'))
+  const here=deposits[focus]?focus:'3071221'
+  $('shBody').innerHTML='<style>#czPlan{display:block;width:100%;height:auto;pointer-events:auto;stroke:none;background:#092129;border:1px solid #345760;border-radius:8px}#czPlan circle{cursor:pointer}#czPlan circle:hover{fill:white}#czPlan text{font:12px system-ui;fill:#badbd3}#shBook #czPick button{float:none;transform:none}</style>'+
+   '<h3>What lies inside a Czech deposit?</h3><p>1,012 deposit IDs with a history of extraction. A deposit can span several workings. Different IDs can cover the same ground.</p>'+
+   '<nav>'+go('czech/3071221','Odra · shared ground',here==='3071221')+go('czech/3240500','Hamr · four districts',here==='3240500')+'</nav>'+
+   '<div id="shFilters">'+query('Deposit, material, number or archive reference')+
+   pick('czGate','Compare',['All deposits','Fourteen border conflicts','Overlapping deposit IDs at DD points','No DD points','Marker outside intersecting districts','No district intersection'].map((t,i)=>[String(i),t]),'0')+'</div>'+box+
+   '<small>Česká geologická služba · B and DD · '+link('https://creativecommons.org/licenses/by/4.0/','CC BY 4.0')+'. Adapted geometry and English search terms. ČÚZK · RÚIAN state and mining districts.</small>'+
+   '<details><summary>Read the selection rules</summary><p>All 2,245 drawings agree across two ČGS services on drawing number and nine other fields. Excluded 414 unmined and 97 borehole deposit IDs. The separate DD layer covers 30,966 entries, including exploratory works and non-workings. 89 positions are withheld. Choose the separate DD source in the mine directory to search the other 30,877.</p><p>District intersections start at 1 m². Tiny slivers can result from projection or drawing precision. 195 of the 969 districts lack an overlap with a selected deposit. Permitted ground and deposit geometry alone give no extraction volume.</p>'+
+   link(repo+'Czech-deposits.csv','Drawings')+' · '+link(repo+'Czech-observations.csv','All DD rows')+' · '+link(repo+'Czech-districts.csv','Districts')+' · '+link(repo+'Czech-intersections.csv','Intersections')+'</details>'
+  function detail(k){
+   const s=site(k), z=deposits[k], [world,edge,inside,hits]=z.comparison
+   const points=z.dd.map(dds), rings=z.rings, coords=rings.flat(), cs=Math.cos(s.lat*Math.PI/180)
+   const bounds=j=>[Math.min(...coords.map(p=>p[j])),Math.max(...coords.map(p=>p[j]))]
+   const [w,e]=bounds(0),[a,b]=bounds(1), scale=Math.min(368/((e-w)*cs),208/(b-a))
+   const X=x=>(200+(x-(w+e)/2)*cs*scale).toFixed(2),Y=y=>(122-(y-(a+b)/2)*scale).toFixed(2)
+   const trace=rs=>rs.map(r=>'M'+r.map(([x,y])=>X(x)+' '+Y(y)).join('L')+'Z').join('')
+   const overlaps=[...new Set(points.flatMap(r=>r[14]))].filter(v=>v!==k)
+   const paths=hits.map(([n])=>'<path d="'+trace(districts[n].outline)+'" fill="none" stroke="#f6c976" stroke-dasharray="5 3" stroke-width="1.6"/>').join('')
+   const map='<svg id="czPlan" viewBox="0 0 400 246" aria-label="Deposit, district edges and survey points. North up.">'+
+    '<path d="'+trace(rings)+'" fill-rule="evenodd" fill="#205457" stroke="#8de0cf" stroke-width="1.8"/>'+paths+
+    points.map(d=>'<circle data-dd="'+d[0]+'" cx="'+X(d[1])+'" cy="'+Y(d[2])+'" r="3.1" stroke="#092129" stroke-width=".7" fill="'+(d[14].length>1?'#ffa796':'#def8ff')+'"><title>'+esc(d[3])+'</title></circle>').join('')+
+    '<path pointer-events="none" transform="translate('+X(s.lon)+' '+Y(s.lat)+')" d="M-6 0L0 -6L6 0L0 6Z" fill="#f5da85" stroke="#08212b"/><text x="12" y="19">↑ N</text></svg>'
+   return '<section id="czPick"><h3>'+esc(s.name)+'</h3><p>B '+k+' · '+esc(s.status)+' · '+esc(s.method)+'</p>'+
+    '<small>'+esc(s.raw)+' · '+esc(z.minerals||'No mineral field')+'</small>'+map+
+    '<small>Teal deposit · gold district edges · diamond reference point. White dots lie in one deposit, coral dots in several. Simplified outlines, north up.</small>'+
+    '<p>'+z.dd.length+' DD points inside · '+hits.length+' intersecting districts. '+(inside.length?'Reference point inside '+inside.join(', ')+'.':'Reference point outside all districts.')+'</p>'+
+    (world==='CZ'?'':'<p class="gold">World map · '+esc(data.areaName(world))+'. RÚIAN places the point '+fmt(edge)+' m inside Czechia.</p>')+
+    (points.length?pick('czPoint','Choose a dot or a DD observation',points.map(d=>[String(d[0]),d[0]+' · '+d[3]]))+'<div id="czObs"></div>':'')+
+    (overlaps.length?'<p>The same observation can appear inside other B outlines. This does not identify a shared operation.</p><nav>'+overlaps.map(n=>go('czech/'+n,n)).join('')+'</nav>':'')+
+    go('map/CZB-'+k,'Deposit on globe ↗')+
+    (hits.length?'<h4>District shares</h4><small>Percentages use each entire area as denominator. Values rounded to 0% can represent slivers.</small>'+
+     [...hits].sort((a,b)=>b[1]-a[1]).map(([n,m,p,q])=>'<article>'+link(districts[n].url,n+' · '+districts[n].name)+'<small>'+esc(districts[n].mineral||'Unlisted')+' · '+fmt(m)+' m² · '+p+'% of deposit · '+q+'% of district</small></article>').join(''):'')+
+    '<h4>Drawing numbers · cross-check</h4>'+z.drawings.map(([gf,id,archive,other])=>'<p>'+link(lookup('ca',id),gf)+' · '+link(lookup('cs',other),'Second service')+'<small>'+esc(archive||'No archive code')+'</small></p>').join('')+'</section>'
+  }
+  const gate=k=>{
+   const z=deposits[k],[world,,inside,hits]=z.comparison
+   return [true,world!=='CZ',z.dd.some(n=>dds(n)[14].length>1),!z.dd.length,!inside.length&&hits.length>0,!hits.length][+$('czGate').value]
+  }
+  const body=$('shBody')
+  function choose(){
+   const t=$('czPoint')
+   if(!t)return
+   const d=dds(t.value)
+   body.querySelectorAll('[data-dd]').forEach(el=>{const on=el.dataset.dd===t.value;el.setAttribute('r',on?6:3.1);el.setAttribute('stroke',on?'#ffdf7b':'#092129');el.setAttribute('stroke-width',on?2:.7);if(on)el.parentNode.appendChild(el)})
+   $('czObs').innerHTML='<p>'+esc(d[6])+' · '+esc(d[4])+' · '+esc(d[7]||'Unlisted')+'</p><small>'+esc(d[12]||'No archive code')+'</small>'+go('map/CZO-'+d[0],'DD '+d[0]+' on globe ↗')+' · '+link(lookup('cd',d[11]),'ČGS record')
+  }
+  body.onclick=e=>{if(e.target.dataset.dd){$('czPoint').value=e.target.dataset.dd;choose()}}
+  body.onchange=e=>{if(e.target.id==='czPoint')choose()}
+  list(keys,(k,q)=>gate(k)&&normalize([k,site(k).name,site(k).raw,site(k).primary,site(k).secondary,deposits[k].minerals,deposits[k].drawings.flat()].join(' ')).includes(q),
+   k=>site(k).name+' · '+k,detail,here,choose)
+ }
+ function trebic(d,focus){
+  const row=d.readings[+focus-1]||d.readings[0]
+  const bars=d.readings.map(r=>{
+   const [lo,hi]=r.Th_tot_C?r.Th_tot_C.split('–').map(Number):[317,317]
+   const active=r===row
+   return '<button data-shelf="trebic/'+r.row+'" aria-pressed="'+active+'"><strong>'+r.sample+' · '+r.host+' · '+r.origin+'</strong><small style="margin:3px 0">'+(r.Th_tot_C||'317 · decrepitation')+' °C</small><i style="display:block;border-radius:3px;height:6px;margin-left:'+((lo-150)/2.5)+'%;width:'+Math.max(1,(hi-lo)/2.5)+'%;background:'+(r.Th_tot_C?active?'#f6d68e':'#77cfc5':'#ff9485')+'"></i></button>'
+  }).join('')
+  $('shBody').innerHTML='<style>#czThermal button{display:block;float:none;transform:none;text-align:left;padding:7px 10px;width:100%;height:auto;border-radius:6px;margin:3px 0;font-size:12px}#czThermal i{position:static;transform:none;float:none;border:none;min-width:0}</style>'+
+   '<h3>Svatoslav · what was trapped?</h3><p>Buriánek, Dolníček & Novák (2016) · Třebíč Pluton. Raman analysis detected methane in bubbles. The composition ranges below come from modeling.</p>'+
+   '<small>Choose a Table 6 row · total homogenization from 150 to 400 °C. The coral tick marks decrepitation. P primary · PS pseudosecondary · S secondary · ? uncertain.</small>'+
+   '<div id="czThermal">'+bars+'</div><article id="czReading">'+link(row.url,row.locator)+'<p>'+row.sample+' · '+row.rock+' · '+row.host+' · '+row.phase+'</p>'+
+   '<p>'+(row.Th_tot_C?'Th '+row.Th_tot_C:'Decrepitation 317 · no Th')+' °C · freezing '+row.Tf_C+' · eutectic '+row.Te_C+' · ice melt '+row.Tm_ice_C+' · clathrate melt '+row.Tm_clathrate_C+'</p>'+
+   '<small>'+row.method+' · all temperatures in °C. n.d. undetermined · n.a. authors report no clathrate-forming gas.</small><p class="gold">'+row.identity+'</p>'+
+   link(row.url.replace('page=17','page=4'),'Table 1 and methods')+' · '+link(row.url.replace('page=17','page=16'),'§4.4 and Figure 10')+'</article>'+
+   d.evidence.map(r=>'<article><b>'+esc(r.kind)+' · '+esc(r.group)+'</b><p>'+esc(r.observation)+'</p><small>'+esc(r.limit)+'</small>'+link(r.url,r.locator)+'</article>').join('')+
+   link(repo+'Trebic-inclusions.csv','All measurements')+' · '+link(repo+'Trebic-evidence.csv','Gas and growth evidence')
+ }
+ function diego(d){
+  $('shBody').innerHTML='<h3>Diego Garcia · which excavation?</h3><p>'+esc(d.observation)+'</p>'+
+   link(d.url,d.locator)+' · '+link(d.transcript,'Transcript and photographs')+
+   '<p class="gold">'+esc(d.position)+'</p>'+go('map/IOR-1','Show atoll ↗')+'<p>'+esc(d.limit)+'</p>'+
+   '<article><b>Three different kinds of ground</b><p>The '+link(d.construction,'construction history')+' describes land borrow pits, shelf material and dredge fill. '+link(d.lagoon,'Hamylton and East (2012)')+' compare lagoon depths. Neither ties a particular photographed pit or a lagoon channel to the road works described in the letter.</p>'+
+   link('https://www.geonames.org/1282575/','GeoNames · CC BY 4.0')+' · '+link(repo+'Diego-Garcia.csv','Source record')+'</article>'
+ }
  function islands(d,focus){
   const r=d.find(t=>t.site===focus)||d[0]
   const tk=r.country==='TK'
@@ -1098,7 +1179,10 @@ const recordView=(()=>{
   const [area,...tail]=key.split('/')
   const focus=tail.join('/')
   display('Mines, licences and analytical records','<style>#shBook{overflow-wrap:anywhere}#shBook article{border-top:1px solid #8dcabc52;padding:10px 0;margin-top:10px}#shBook small,#shBook select,#shBook input{display:block;margin:6px 0}#shBook input,#shBook select{padding:7px;width:100%;min-width:0}#shBook summary{cursor:pointer}#shBook nav{display:flex;flex-wrap:wrap;gap:4px;margin:10px 0}#shBook button[aria-pressed=true]{color:#ffd888;border-color:#ffd888}#shBook table{font-size:12px;width:100%;text-align:left;margin:10px 0;border-collapse:collapse}#shBook tr{border-bottom:1px solid #92acb73b}#shBook td,#shBook th{padding:5px 2px}#shBook th{color:#a1ddd6}</style><section id="shBook">'+go('back','← Mine directory')+
-   '<nav>'+Object.entries(titles).map(([k,t])=>go(k,t,k===area)).join('')+'</nav><div id="shBody"></div><p>'+link(repo+(['islands','sayan'].includes(area)?'Island-histories':['lombardy','gorno'].includes(area)?'Lombardy':['latvia','tin'].includes(area)?'Baltic':['kola','macao','maldives'].includes(area)?'Littoral':['brunei','malaysia'].includes(area)?'Brunei':['hebron','halite'].includes(area)?'Hebron':['askar','oman'].includes(area)?'From-Askar':['gb','pennines'].includes(area)?'BritPits':['nc','cagou','coasts','dzhida'].includes(area)?'Coasts':'Registers')+'.md','Methods and limits')+'</p></section>')
+   '<nav>'+Object.entries(titles).map(([k,t])=>go(k,t,k===area)).join('')+'</nav><div id="shBody"></div><p>'+link(repo+(['czech','trebic','diego'].includes(area)?'Czech':['islands','sayan'].includes(area)?'Island-histories':['lombardy','gorno'].includes(area)?'Lombardy':['latvia','tin'].includes(area)?'Baltic':['kola','macao','maldives'].includes(area)?'Littoral':['brunei','malaysia'].includes(area)?'Brunei':['hebron','halite'].includes(area)?'Hebron':['askar','oman'].includes(area)?'From-Askar':['gb','pennines'].includes(area)?'BritPits':['nc','cagou','coasts','dzhida'].includes(area)?'Coasts':'Registers')+'.md','Methods and limits')+'</p></section>')
+  if(area==='czech')czech(data,focus)
+  if(area==='diego')diego(data.czech.diego)
+  if(area==='trebic')trebic(data.czech.trebic,focus)
   if(area==='sayan')sayan(data.sayan,focus)
   if(area==='islands')islands(data.island36,focus)
   if(area==='lombardy')lombardy(data,focus)

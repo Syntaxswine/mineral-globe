@@ -440,6 +440,17 @@
 !/source/occurrences/lombardy.py
 !/source/occurrences/istat.py
 !/source/occurrences/gorno.py
+!/source/occurrences/czech.py
+!/source/occurrences/check_czech.py
+!/Vugg-Czech.md
+!/Vugg-Czech-districts.csv
+!/Vugg-Czech-intersections.csv
+!/Vugg-Czech-controls.csv
+!/Vugg-Czech-deposits.csv
+!/Vugg-Czech-observations.csv
+!/Vugg-Trebic-inclusions.csv
+!/Vugg-Trebic-evidence.csv
+!/Vugg-Diego-Garcia.csv
 !/source/occurrences/check_lombardy.py
 !/Vugg-Lombardy-*.csv
 !/Vugg-Cocos-*.csv

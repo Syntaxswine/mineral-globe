@@ -1,0 +1,4 @@
+﻿file,sha256,bytes,url
+czstat37.json,725201cd4825e18b56b9e982d42c12a11da1b9432d17855d686a2ec26987345e,5479210,https://ags.cuzk.gov.cz/arcgis/rest/services/RUIAN/MapServer/19/query?where=1%3D1&outFields=*&outSR=5514&f=geojson
+czperm37.json,511aa134b494440802c6dff717fdfa0b88569ea525fe288a309b9664db2b06ba,1059697,https://ags.cuzk.gov.cz/arcgis/rest/services/RUIAN/MapServer/22/query?where=1%3D1&outFields=*&outSR=5514&f=geojson
+czcount37.json,1c37058a977e5088d7f2acabd107bcc5e51b2d8f09d22bed4918eec9cda1a6a0,3908,https://ags.cuzk.gov.cz/arcgis/rest/services/RUIAN/MapServer/22/query?where=1%3D1&returnIdsOnly=true&f=json
