@@ -384,6 +384,17 @@
 !/source/occurrences/check_community.py
 !/Vugg-Brunei*.csv
 !/Vugg-Brunei.md
+!/source/occurrences/survey_coasts.py
+!/source/occurrences/check_coasts.py
+!/Vugg-Coasts.md
+!/Vugg-Wallis-review.csv
+!/Vugg-NC-sites.csv
+!/Vugg-NC-titles.csv
+!/Vugg-NC-titles.geojson
+!/Vugg-Dzhida-extracts.csv
+!/Vugg-Dzhida-thermal.csv
+!/Vugg-Cagou-Dzhida-growth.csv
+!/Vugg-Titano.csv
 !/source/occurrences/check_brunei.py
 node_modules/
 .git/

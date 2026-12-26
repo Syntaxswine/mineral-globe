@@ -1,0 +1,10 @@
+﻿row,deposit,host,type,Th_C,ice_C,eutectic_C,accelerated_C,solid_C,NaCl_eq_wt_pct,salt_systems
+1,Inkur,Quartz,–,≥343…195,−4.2…−10.6,−52…−50…−49.2,−23.4…−23,,6.7–14.6,CaCl2-MgCl2-H2O | CaCl2-KCl-H2O | CaCl-H2O | NaCl-KCl-H2O
+2,Inkur,Fluorite,–,≥265…195,−7…−3.8,‐55 … ‐49,−24…−23.2,184…187,6.2–10.5,CaCl2-NaCl-H2O | CaCl-H2O | NaCl-KCl-H2O
+3,Inkur,Hubnerite,–,≥278…245,−3.2…−3.1,,,,5.1–5.3,
+4,Inkur,Muscovite,–,≥202…167,−3.5,,,,5.7,
+5,Kholtoson,Quartz,Homogenious,≥344…210,−7.2…−2.9,−38…−36 | −50…−49 | −55,,,4.8–10.7,MgCl-KCl-H2O | NaCl-FeCl2-H2O | FeCl3-H2O | CaCl2-KCl-H2O | CaCl-H2O | CaCl2-NaCl-H2O
+6,Kholtoson,Quartz,Heterogenious a · vapor dominated,≥413…350,,,,,,
+7,Kholtoson,Quartz,Heterogenious b · liquid dominated,≥400…370,~−4.4,−48…47?,,,~7,CaCl-H2O
+8,Kholtoson,Fluorite,–,≥272…260,−3.9…−3.7,−49…−48,,,6‐6.3,CaCl-H2O
+9,Kholtoson,Hubnerite,–,≥290…250,−6.5…−5.7,−55…54,,,8.8–9.9,CaCl2-NaCl-H2O

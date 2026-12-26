@@ -1,7 +1,7 @@
 // One geographical reference, a map sheet, a licence and a reporting unit are different things.
 const recordView=(()=>{
  const repo='https://github.com/Syntaxswine/mineral-globe/blob/main/Vugg-'
- const titles={kg:'Kyrgyz licences',kumtor:'Kumtor',fluid:'Inclusion gas',growth:'Gold textures',us:'MSHA'}
+ const titles={kg:'Kyrgyz licences',kumtor:'Kumtor',fluid:'Inclusion gas',growth:'Gold textures',us:'MSHA',nc:'New Caledonia',cagou:'Cagou growth',dzhida:'Dzhida fluids',coasts:'Quarry histories'}
  const go=(k,l,on=false)=>'<button class="inlineButton" data-shelf="'+esc(k)+'" aria-pressed="'+on+'">'+esc(l)+'</button>'
  const pick=(id,label,pairs,v='')=>'<label>'+label+'<select id="'+id+'">'+pairs.map(([key,t])=>'<option value="'+esc(key)+'"'+(v===key?' selected':'')+'>'+esc(t)+'</option>').join('')+'</select></label>'
  const options=v=>[...new Set(v)].sort().map(t=>[t,t])
@@ -160,11 +160,124 @@ const recordView=(()=>{
     (reports.length?'<details><summary>Annual source lines · '+reports.length+'</summary><table><tr><th>Line</th><th>Year</th><th>Unit</th><th>Hours</th><th>Coal</th></tr>'+reports.map(a=>'<tr>'+a.slice(1).map(v=>'<td>'+esc(String(v))+'</td>').join('')+'</tr>').join('')+'</table></details>':'')+'</article>'
   },current)
  }
+ function ncView(d,focus){
+  const {items,area,links,paths,sources}=d
+  const isTitle=id=>/^C[12]-/.test(id)
+  const dataset=id=>isTitle(id)?id.slice(0,2):({NCM:'M0',NCP:'M1',NCQ:'Q0',NCR:'R0'})[id.slice(0,3)]
+  const group={M0:'Mining centres',Q0:'Quarry permits',R0:'Historical and rehabilitation sites',M1:'Metallurgical plants',C1:'Expired titles',C2:'Concessions'}
+  const idKey=k=>k==='R0'?'objectid':k[0]==='C'?'OBJECTID_1':'FID'
+  const geo=new Map(paths),allIDs=[...Object.keys(items),...Object.keys(area)]
+  const code=allIDs.includes(focus)?focus:'NCM-26'
+  const label=id=>id+' · '+(items[id]||area[id])[0]
+  const choice=id=>go('nc/'+id,label(id))
+  const status=id=>items[id]?.[9]||area[id][6]
+  const relations=id=>isTitle(id)?area[id][7]:(links[id]||[])
+  const endBefore=id=>items[id]?.[6]&&items[id][6]<'2026-12-26'
+  function sketch(id){
+   const v=items[id],poly=geo.get(id)
+   if(!v&&!poly)return '<p>Outline withheld pending geometry review. No spatial comparisons.</p>'
+   const a=poly?.flat()||[],xs=a.map(x=>x[0]),ys=a.map(x=>x[1])
+   const cx=v?v[10]:(Math.min(...xs)+Math.max(...xs))/2
+   const cy=v?v[11]:(Math.min(...ys)+Math.max(...ys))/2
+   const metres=v?6500:Math.max(350,Math.max(...xs)-Math.min(...xs),(Math.max(...ys)-Math.min(...ys))*1.5)*1.19
+   const px=x=>+(164+(x-cx)*328/metres).toFixed(2)
+   const py=y=>+(110-(y-cy)*328/metres).toFixed(2)
+   const matches=new Set(relations(id))
+   const visible=(x,y)=>Math.abs(x-cx)<metres*.5&&Math.abs(y-cy)<metres*.334
+   let land='',hit='',dots=''
+   for(const [key,rings] of paths){
+    const main=key===id||matches.has(key)
+    if(!main&&!rings.some(r=>r.some(p=>visible(...p))))continue
+    const path=rings.map(r=>'M'+r.map(p=>px(p[0])+','+py(p[1])).join('L')+'Z').join('')
+    const paint=main?'#ffd286':key.startsWith('C2')?'#64ded6':'#918eb7'
+    const tag='<path d="'+path+'" stroke="'+paint+'" fill="'+paint+'" fill-rule="evenodd" fill-opacity="'+(main?.18:.055)+'" stroke-width="'+(main?1.45:.63)+'"><title>'+esc(label(key))+'</title></path>'
+    if(main)hit+=tag
+    else land+=tag
+   }
+   for(const [key,t] of Object.entries(items)){
+    const x=t[10],y=t[11]
+    if(!visible(x,y)||key===id)continue
+    dots+='<circle cx="'+px(x)+'" cy="'+py(y)+'" r="'+(matches.has(key)?3:1.8)+'" fill="'+(matches.has(key)?'#ffd286':'#b7cadb')+'"><title>'+esc(label(key))+'</title></circle>'
+   }
+   const ruler=metres>5500?1000:metres>1900?500:metres>650?100:50
+   return '<svg viewBox="0 0 328 220" aria-label="Survey plan, north up" role="img" style="display:block;margin:.6em 0;background:#091823;width:100%;border:1px solid #386071">'+
+    '<path d="M0 55H328M0 110H328M0 165H328M82 0V220M164 0V220M246 0V220" stroke="#84aaaf20"/>'+land+hit+dots+
+    (v?'<circle cx="164" cy="110" r="8" stroke="white" fill="none"/><circle cx="164" cy="110" r="4" fill="#ffc65b"/>':'')+
+    '<path d="M306 40V18l-4 8m4-8l4 8M13 200v5h'+Math.round(ruler*328/metres)+'v-5" stroke="white" fill="none"/>'+
+    '<g font-family="sans-serif" font-size="10" fill="white"><text x="302" y="14">N</text><text x="13" y="195">'+ruler+' m</text></g></svg>'+
+    '<small>Lambert NC · gold shows selection and containment. Teal shows concessions, violet expired titles. Dots include context sites. Metre-rounded sketch. A title boundary does not locate the excavation.</small>'
+  }
+  $('shBody').innerHTML='<h3>New Caledonia · sites and titles</h3><p>Compare reported locations with the cadastre. An overlap can suggest what to check next. It cannot establish a shared identity or date.</p><div id="shFilters">'+
+   pick('shKind','Inventory',[['','All six layers'],...Object.entries(group)],dataset(code))+
+   query('Name, commune, reference or ID')+
+   pick('shGate','Check',[['','All decisions'],['join','Spatial matches'],['yb','Yearbook links'],['old','Quarry end before 26 Dec 2026'],['mapped','On globe'],['check shoreline','Check shoreline'],['review','Check title geometry'],['context only','Historical context only']])+
+   '</div>'+box+'<p>Gouvernement de la Nouvelle-Calédonie · DIMENC / SMC, Cadastre minier de Nouvelle-Calédonie and Fonds Nickel, 2018. '+link(repo+'NC-sites.csv','Sites')+' · '+link(repo+'NC-titles.csv','Title ledger')+'</p>'
+  list(allIDs,(id,q)=>{
+   const r=$('shGate').value,s=$('shKind').value
+   if(s&&s!==dataset(id))return false
+   if(r&&!(r==='join'?relations(id).length:r==='yb'?items[id]?.[8]:r==='old'?endBefore(id):r===status(id)))return false
+   return !q||normalize(id+' '+(items[id]||area[id]).join(' ')).includes(q)
+  },label,id=>{
+   const k=dataset(id),v=items[id],pair=relations(id)
+   const src=sources[k]+'/query?where='+idKey(k)+'%3D'+id.split('-')[1]+'&outFields=*&outSR=4326&f=pjson'
+   const ref='<small>'+esc(group[k])+' · '+esc(idKey(k))+' '+id.split('-')[1]+' · '+esc(status(id))+'</small>'
+   const edges=isTitle(id)?Object.keys(d.edges).filter(ref=>d.edges[ref].includes(id)):(d.edges[id]||[])
+   const nearby=(edges.length?'<h3>Boundary review</h3><p>Within one metre of a title edge. Excluded from containment. Both adjacent titles stay open for review.</p>'+edges.map(choice).join(' '):'')+'<h3>'+(isTitle(id)?'Reported points inside':'Title polygons containing this point')+'</h3>'+(pair.length?pair.map(choice).join(' '):'<p>No confirmed containment among the accepted polygons.</p>')
+   if(!v){
+    const [name,kind,no,place,start,end]=area[id]
+    return '<h3>'+esc(name||id)+'</h3>'+ref+'<p>'+esc([place,kind,no].filter(Boolean).join(' · '))+'</p><p>'+esc([start,end].filter(Boolean).join(' to '))+'</p>'+link(src,'Source polygon')+sketch(id)+(geo.has(id)?nearby:'')
+   }
+   const [name,place,state,material,num,begin,end,note,facility,flag]=v
+   return '<h3>'+esc(name)+'</h3>'+ref+'<p>'+esc([place,state,material,facility?'Cobalt':''].filter(Boolean).join(' · '))+'</p><p>'+esc([num,begin,end].filter(Boolean).join(' · '))+'</p>'+
+    (endBefore(id)?'<p class="gold">Listed end precedes 26 Dec 2026. Renewal and current extraction are unknown.</p>':'')+
+    '<small>'+esc(note)+'</small>'+
+    (facility?'<p>'+esc(facility)+' · 2024 USGS report · '+(id==='NCM-26'?'inactive':'assumed active')+'</p>':'')+
+    (flag==='mapped'?go('map/'+id,'Open on globe ↗'):flag==='check shoreline'?'<p>Held outside the generalized coastline pending confirmation.</p>':flag==='context only'?'<p>The name does not explicitly identify a mine or quarry. These records can include prospecting tracks, access routes and erosion sites.</p>':'<p>Processing location, excluded from extraction points.</p>')+
+    (id==='NCM-26'?go('cagou','Cagou pit · growth sequence ↗'):'')+link(src,'Service row')+sketch(id)+nearby
+  },code)
+ }
+ function coasts(d){
+  $('shBody').innerHTML='<h3>Which quarries can we place?</h3><p>San Marino · historic stone extraction. Modern uses help locate two sites. No working boundary is known.</p>'+
+   d.titano.map(r=>'<article><b>'+esc(r.name)+'</b><p>'+esc(r.work)+' · '+esc(r.point)+'</p>'+link(r.guide,r.locator)+' · '+link(r.source,'Site reference')+(r.lat?'<p>'+go('map/'+r.id,'Open '+r.id+' ↗')+'</p>':'')+'</article>').join('')+
+   '<article><b>Wallis and Futuna</b><p>The 2010 review used earlier maps and territorial feedback. Its coordinate note and the published X and Y fields disagree. Under a trial UTM 1S conversion, all 12 positions fall on the detailed island map. Two basalt records sit just 3.6 m apart and a third ID describes crushing. The original grid and two site identities still need verification. No pins added.</p>'+link('https://infoterre.brgm.fr/rapports/RP-59237-FR.pdf#page=113','BRGM · Tables 19–20')+' · '+link(repo+'Wallis-review.csv','12 leads · indexed text only')+'</article>'
+ }
+ function stages(d,site){
+  return d.growth.filter(r=>r.deposit===site).map(r=>'<article><small>'+esc(r.id+' · '+r.evidence)+'</small><b>'+esc(r.earlier)+' → '+esc(r.later)+'</b><p>'+esc(r.observation)+'</p>'+link(r.url,'PDF '+r.page+' · '+r.anchor)+'</article>').join('')
+ }
+ function cagou(d){
+  $('shBody').innerHTML='<h3>Cagou · formerly pit 207</h3><p>The authors locate a collapse breccia at this pit on Koniambo. The centre marker is a reference for the mining operation only.</p>'+go('nc/NCM-26','Koniambo centre and title ↗')+
+   link(d.cagouURL+'#page=7','Figure 3 · pit and former number')+stages(d,'Cagou')+
+   '<h3>Why there is no broth here</h3><p>The authors describe tiny single-phase inclusions. The temperature discussion uses this texture and oxygen isotopes. No directly measured inclusion salinity or dissolved composition follows.</p>'+link(d.cagouURL+'#page=17','Interpretation · PDF 17')
+ }
+ function dzhida(d,focus){
+  const rows=d.dzhida,thermal=d.thermal
+  $('shBody').innerHTML='<h3>Dzhida · what does Ca/Na mean?</h3><p>Each line averages two water extractions from quartz. The Agilent 4100 MP-AES measured the bulk extract. No single trapped droplet or growth stage is identified.</p>'+
+   '<div id="shFilters">'+query('Sample, specimen or deposit')+'</div>'+box+'<p>'+link(repo+'Dzhida-extracts.csv','Ratio audit')+' · '+link(repo+'Dzhida-thermal.csv','Thermal table')+'</p>'
+  list(rows,(r,q)=>normalize([r.sample,r.specimen,r.deposit].join(' ').replace(/[‐−]/g,'-')).includes(q.replace(/[‐−]/g,'-')),r=>r.deposit+' · '+r.specimen+' / '+r.sample,r=>{
+   const cite=(p,l)=>link(d.dzhidaURL+'#page='+p,l)
+   const form=(v,k)=>'<tr><th>'+v+'</th><td>'+esc(String(k))+'</td></tr>'
+   const matches=thermal.filter(t=>t.deposit===r.deposit)
+   return '<h3>'+esc(r.specimen)+' · '+esc(r.sample)+'</h3>'+cite(22,'Table 7 · row '+r.row)+' · '+cite(5,'Method')+
+    (r.row>=8?'<p class="gold">Khol-25 appears twice with different sample numbers and compositions. Keep both.</p>':'')+
+    '<p>Mean reported wt.%</p><table>'+['Fe','Ca','Mg','Na','K'].map(k=>form(k,r[k])).join('')+'</table>'+
+    '<h3>Three readings of one ratio</h3><table>'+form('Printed Ca/Na',r.Ca_Na_printed)+form('Mass',r.mass)+form('Moles',r.moles)+form('Charge equivalents',r.equivalents)+'</table>'+
+    '<p>Equivalent ratio range '+r.eq_low+'–'+r.eq_high+' if Ca and Na were rounded to 0.01. This is a rounding test, not analytical uncertainty.</p>'+
+    '<small>Ca ÷ Na × (22.98976928 ÷ 40.078) × 2, assuming Ca²⁺ and Na⁺. All nine fit this convention within rounding. None fit mass or mole ratios. The authors do not define the ratio basis here.</small>'+
+    '<h3>'+r.deposit+' · separate trapping groups</h3><p>Table 6 does not assign a specimen number. Keep these groups separate from the bulk reading.</p>'+
+    matches.map(t=>'<details><summary>'+esc(t.host+' · '+t.type+' · '+(t.NaCl_eq_wt_pct?t.NaCl_eq_wt_pct+' wt.% NaCl eq.':'salinity absent'))+'</summary><p>'+esc('Th '+t.Th_C+' °C · ice '+(t.ice_C||'–')+' · eutectic '+(t.eutectic_C||'–')+' · solid '+(t.solid_C||'–')+' °C')+'</p><small>'+esc(t.salt_systems||'Salt system not assigned')+'</small></details>').join('')+
+    '<p>Preserve the printed signs and bounds. Several salt formulas and endpoints look incomplete. No silent correction.</p>'+cite(18,'Table 6 · read the original')+
+    '<h3>Local growth evidence</h3>'+stages(d,r.deposit)+'<p>Across deposits, the earlier ordering on page 2 differs from the authors’ near-simultaneous interpretation on page 22.</p>'+cite(2,'Earlier scheme')+' · '+cite(22,'Discussion')
+  },rows[Number(focus)-1]||rows[0])
+ }
  function open(data,key,jump,back,sheet){
   const [area,...tail]=key.split('/')
   const focus=tail.join('/')
   display('Mines, licences and analytical records','<style>#shBook{overflow-wrap:anywhere}#shBook article{border-top:1px solid #8dcabc52;padding:10px 0;margin-top:10px}#shBook small,#shBook select,#shBook input{display:block;margin:6px 0}#shBook input,#shBook select{padding:7px;width:100%;min-width:0}#shBook summary{cursor:pointer}#shBook nav{display:flex;flex-wrap:wrap;gap:4px;margin:10px 0}#shBook button[aria-pressed=true]{color:#ffd888;border-color:#ffd888}#shBook table{font-size:12px;width:100%;text-align:left;margin:10px 0;border-collapse:collapse}#shBook tr{border-bottom:1px solid #92acb73b}#shBook td,#shBook th{padding:5px 2px}#shBook th{color:#a1ddd6}</style><section id="shBook">'+go('back','← Mine directory')+
-   '<nav>'+Object.entries(titles).map(([k,t])=>go(k,t,k===area)).join('')+'</nav><div id="shBody"></div><p>'+link(repo+'Registers.md','Methods and limits')+'</p></section>')
+   '<nav>'+Object.entries(titles).map(([k,t])=>go(k,t,k===area)).join('')+'</nav><div id="shBody"></div><p>'+link(repo+(['nc','cagou','coasts','dzhida'].includes(area)?'Coasts':'Registers')+'.md','Methods and limits')+'</p></section>')
+  if(area==='nc')ncView(data.coasts.nc,focus)
+  if(area==='cagou')cagou(data.coasts)
+  if(area==='coasts')coasts(data.coasts)
+  if(area==='dzhida')dzhida(data.coasts,focus)
   if(area==='us')ms(data.msha,focus)
   if(area==='kg')kg(data.tien,focus)
   if(area==='growth')growth(data.tien)

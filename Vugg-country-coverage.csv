@@ -155,7 +155,7 @@ NA,Namibia,Namibia,75,0,MRDS 40 · AFR 27 · PH 5 · WU 3,Multiple inventories,c
 NR,Nauru,Nauru,5,0,MRDS 4 · PH 1,Multiple inventories,country-list,5,2,2,0,2
 NP,Nepal,Nepal,3,0,ASI 3,Single inventory,country-list,3,5,8,0,5
 NL,Netherlands,Netherlands,10,0,EUR 7 · MRDS 3,Multiple inventories,country-list,6,12,18,0,12
-NC,New Caledonia,New Caledonia,27,0,ASI 25 · WU 2,Multiple inventories,country-list,56,23,42,0,23
+NC,New Caledonia,New Caledonia,158,58,NCQ 62 · NCM 42 · NCR 27 · ASI 25 · WU 2,Multiple inventories,country-list,187,23,42,11,12
 NZ,New Zealand,New Zealand,161,0,MRDS 132 · ASI 15 · WQC 11 · WU 3,Multiple inventories,country-list,148,9,16,0,9
 NI,Nicaragua,Nicaragua,40,0,MRDS 38 · LAC 2,Multiple inventories,country-list,41,5,5,0,5
 NE,Niger,Niger,12,0,MRDS 7 · AFR 5,Multiple inventories,country-list,13,8,9,0,8
@@ -191,7 +191,7 @@ MF,Saint Martin (French part),Saint Martin (French part),1,1,IGN 1,Single invent
 PM,Saint Pierre and Miquelon,Saint Pierre and Miquelon,3,3,IGN 3,Single inventory,country-list,3,0,0,0,0
 VC,Saint Vincent and the Grenadines,Saint Vincent and the Grenadines,8,8,CLQ 7 · GAZ 1,Multiple inventories,country-list,5,0,0,0,0
 WS,Samoa,Samoa,4,0,PAC 4,Single inventory,country-list,4,0,0,0,0
-SM,San Marino,,0,0,,No rows,country-list,0,0,0,0,0
+SM,San Marino,San Marino,2,0,SMR 2,Single inventory,country-list,2,0,0,0,0
 ST,Sao Tome and Principe,Sao Tome and Principe,6,2,INEA 6,Single inventory,country-list,5,0,0,0,0
 SA,Saudi Arabia,Saudi Arabia,15,0,MRDS 12 · WU 2 · MEA 1,Multiple inventories,country-list,15,33,49,0,33
 SN,Senegal,Senegal,10,0,MRDS 4 · AFR 3 · PH 3,Multiple inventories,country-list,10,12,14,0,12

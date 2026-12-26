@@ -150,6 +150,9 @@ def generate():
     import faroes
     global faroe_studies
     faroe_studies=faroes.build(put,mine_surveys.table)
+    import survey_coasts
+    global coasts
+    coasts=survey_coasts.register(put)
     import steppe
     steppe.place(put)
     import msha
