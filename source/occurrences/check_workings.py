@@ -34,9 +34,9 @@ def verify_public():
     data = json.loads(gzip.decompress(blob))
     del html,blob
     rows = {r[7]:r for r in data['rows']}
-    assert len(rows)==len(data['rows'])==manifest['mine_records']==296653
-    assert len(rows)+len(data['extra'])==manifest['positions']==297197
-    assert sum(r[3] not in ('United States','') for r in rows.values())==manifest['non_US']==147790
+    assert len(rows)==len(data['rows'])==manifest['mine_records']==307887
+    assert len(rows)+len(data['extra'])==manifest['positions']==308431
+    assert sum(r[3] not in ('United States','') for r in rows.values())==manifest['non_US']==159024
     assert 'LAC-288' not in rows and 'QCN-6504' in rows
     import check_afghanistan
     check_afghanistan.verify(data,rows,table,manifest)
@@ -62,6 +62,8 @@ def verify_public():
     check_island_field.verify(data,rows,table,manifest)
     import check_brazil
     check_brazil.verify(data,rows,table,manifest)
+    import check_chile
+    check_chile.verify(data,rows,table,manifest)
     import check_quarry_field
     check_quarry_field.verify(data,rows,table,manifest)
     import check_caribbean
@@ -245,6 +247,8 @@ if __name__=='__main__':
         check_island_field.sources(table)
         import check_brazil
         check_brazil.sources(table)
+        import check_chile
+        check_chile.sources(table)
         import check_quarry_field
         check_quarry_field.sources(table)
         import check_gulf

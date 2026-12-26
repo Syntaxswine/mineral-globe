@@ -315,6 +315,12 @@
 !/source/occurrences/brazil.py
 !/source/occurrences/brazil_fluids.py
 !/source/occurrences/check_brazil.py
+!/source/occurrences/chile.py
+!/source/occurrences/check_chile.py
+!/source/occurrences/chile.js
+!/source/occurrences/escondida.py
+!/Vugg-Chile-*.csv
+!/Vugg-Chile.md
 !/source/occurrences/brazil.js
 !/Vugg-Brazil-*.csv
 !/Vugg-Brazil.md
