@@ -8,6 +8,8 @@ Spin the globe by dragging. Zoom with the wheel or two fingers. Gold dots show o
 
 ## Water in the quarry
 
+[Check the position of Faga’alu quarry in American Samoa](Vugg-Fagaalu.md). The working is documented. A photo readout falls about 67 m from the arrow’s estimated position. This lead remains outside the mapped totals.
+
 [Explore 11 Cayman quarry areas](https://syntaxswine.github.io/mineral-globe/#shore) and [four exposures in three Bermuda quarries](https://syntaxswine.github.io/mineral-globe/#shore/bermuda). Two separate satellite dates check the Grand Cayman locations. In Bermuda, compare two walls in the same quarry or follow two generations of cement in the Government Quarry section.
 
 [Audit the water trapped in Larga Cave calcite](https://syntaxswine.github.io/mineral-globe/#shore/larga). Of 30 published summaries, 28 can be reproduced arithmetically from individual readings with the same leading sample number. Inspect the two exceptions and [the replay method](Vugg-methods.md#quarry-walls-and-cave-waters). No water isotope reading establishes a broth’s salinity.
