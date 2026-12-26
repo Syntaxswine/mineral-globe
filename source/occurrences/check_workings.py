@@ -34,9 +34,9 @@ def verify_public():
     data = json.loads(gzip.decompress(blob))
     del html,blob
     rows = {r[7]:r for r in data['rows']}
-    assert len(rows)==len(data['rows'])==manifest['mine_records']==287140
-    assert len(rows)+len(data['extra'])==manifest['positions']==287672
-    assert sum(r[3] not in ('United States','') for r in rows.values())==manifest['non_US']==138277
+    assert len(rows)==len(data['rows'])==manifest['mine_records']==287357
+    assert len(rows)+len(data['extra'])==manifest['positions']==287889
+    assert sum(r[3] not in ('United States','') for r in rows.values())==manifest['non_US']==138494
     assert 'LAC-288' not in rows and 'QCN-6504' in rows
     import check_afghanistan
     check_afghanistan.verify(data,rows,table,manifest)
@@ -58,6 +58,8 @@ def verify_public():
     check_aruba.verify(data,rows,table,manifest)
     import check_polar
     check_polar.verify(data,rows,table,manifest)
+    import check_finland
+    check_finland.verify(data,rows,table,manifest)
     import check_antilles
     check_antilles.verify(data,rows,table,manifest)
     import check_coal
@@ -221,6 +223,8 @@ if __name__=='__main__':
         check_aruba.sources(table)
         import check_polar
         check_polar.sources(table)
+        import check_finland
+        check_finland.sources(table)
         import check_antilles
         check_antilles.sources(table)
         import check_coal

@@ -357,6 +357,30 @@ label{min-height:24px;font-size:14px}label i{width:10px;height:10px;border-radiu
 #trGroups details{padding:6px 0}
 #trSelect{max-width:100%}
 
+#fiPanel{font-variant-numeric:tabular-nums;line-height:1.48;overflow-wrap:anywhere}
+#fiPanel .inlineButton{margin:3px 11px 3px 0}
+#fiPanel :is(b,h3){display:block;font-size:inherit;line-height:1.32;color:#e0f2fa;margin:6px 0;text-transform:none;letter-spacing:normal}
+#fiPanel h3{font-size:18px}
+#fiPanel p{margin:8px 0}
+#fiPanel :is(small,label){color:#b5cdd9;display:block;font-size:12px}
+#fiPanel article,#fiPanel details{margin:10px 0;border-top:1px solid #355064;padding-top:10px}
+#fiPanel summary{color:#9bdaea;cursor:pointer}
+#fiPanel button[aria-pressed=true]{color:#ffd287;border-bottom:1px solid currentColor}
+#fiPanel select{width:100%;display:block;max-width:100%;margin:3px 0 10px;padding:7px;border:1px solid #436473;background:#122d3e;color:#edfbff;font-size:14px}
+#fiPanel :is(.fiFlex,.fiTons,.fiSelect,#fiCells){display:flex;flex-wrap:wrap;gap:6px}
+#fiPanel .fiFlex{gap:2px;align-items:baseline}
+#fiPanel :is(.fiTons,.fiSelect,#fiCells){display:grid;grid-template-columns:1fr 1fr}
+#fiPanel :is(.fiBounds,.fiTons span){background:#162e40;padding:9px;font-size:12px;color:#bdd1d9}
+#fiPanel .fiBounds{border-left:2px solid #62cdbd}
+#fiPanel .fiTons b,#fiPanel .fiBounds b{font-size:14px;margin:1px 0}
+#fiPanel .fiSelect{grid-template-columns:minmax(92px,1fr) minmax(0,3fr)}
+#fiPanel #fiCells{grid-template-columns:repeat(auto-fit,minmax(92px,1fr))}
+#fiPanel #fiCells button{font-size:12px;background:#1a3c50;color:#d8e7ea;padding:6px 4px;border:1px solid transparent;border-radius:4px}
+#fiPanel #fiCells button[aria-pressed=true]{border-color:#ebc47b}
+#fiPanel #fiCells span,#fiPanel .fiNum{color:#8de2d4}
+#fiPlot{width:100%;display:block;height:auto;fill:none;stroke:none;pointer-events:auto}
+#fiPlot g{cursor:pointer}
+@media(max-width:530px){#fiPanel .fiTons span{padding:6px}#fiPanel .fiSelect{grid-template-columns:1fr}#fiPanel .fiSelect select{margin-bottom:4px}}
 #dmPanel{line-height:1.55;overflow-wrap:anywhere;font-variant-numeric:tabular-nums}
 #dmPanel b,#dmPanel h3{font-size:inherit;letter-spacing:normal;text-transform:none;color:#e9f6fc}
 #dmPanel h3{font-size:17px;margin:10px 0}

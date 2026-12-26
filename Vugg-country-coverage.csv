@@ -73,7 +73,7 @@ ET,Ethiopia,Ethiopia,45,0,AFR 34 · MRDS 11,Multiple inventories,country-list,41
 FK,Falkland Islands (Malvinas),,0,0,,No rows,country-list,0,0,0,0,0
 FO,Faroe Islands,Faroe Islands,31,31,FOQ 31,Single inventory,country-list,20,0,0,0,0
 FJ,Fiji,Fiji,4,0,ASI 2 · PAC 1 · MRDS 1,Multiple inventories,country-list,4,5,7,1,4
-FI,Finland,Finland,87,0,MRDS 61 · EUR 21 · WU 4 · PH 1,Multiple inventories,country-list,86,26,44,0,26
+FI,Finland,Finland,298,0,GTK 211 · MRDS 61 · EUR 21 · WU 4 · PH 1,Multiple inventories,country-list,291,26,44,0,26
 FR,France,France,8510,6722,IGN 5334 · ICPE 2078 · FGE 349 · BFC 274 · MRDS 242 · BRE 211 · EUR 16 · PH 4 · WQC 2,Multiple inventories,country-list,8362,108,111,0,108
 GF,French Guiana,French Guiana,91,88,IGN 91,Single inventory,country-list,171,6,6,0,6
 PF,French Polynesia,French Polynesia,1,0,PH 1,Single inventory,country-list,1,0,0,0,0
@@ -247,5 +247,5 @@ EH,Western Sahara,Western Sahara,1,0,MRDS 1,Single inventory,country-list,0,0,0,
 YE,Yemen,Yemen,5,0,MEA 5,Single inventory,country-list,5,27,36,0,27
 ZM,Zambia,Zambia,70,0,AFR 34 · MRDS 27 · WU 6 · WQC 3,Multiple inventories,country-list,69,46,92,0,46
 ZW,Zimbabwe,Zimbabwe,231,0,MRDS 162 · AFR 63 · WU 4 · PH 1 · WQC 1,Multiple inventories,country-list,230,69,103,0,69
-AX,Åland Islands,,0,0,,No rows,country-list,0,0,0,0,0
+AX,Åland Islands,Åland Islands,6,0,GTK 3 · AXH 3,Multiple inventories,country-list,1,0,0,0,0
 XK,Kosovo,Kosovo,2,2,GAZ 2,Single inventory,Natural Earth supplemental unit,11,19,27,0,19

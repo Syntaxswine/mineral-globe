@@ -56,6 +56,10 @@
 !/Vugg-Aruba-lots.csv
 !/Vugg-Aruba-shipments.csv
 !/Vugg-Polar-*.csv
+!/Vugg-Finland-*.csv
+!/source/occurrences/finland.py
+!/source/occurrences/finland.js
+!/source/occurrences/check_finland.py
 !/Vugg-Antilles-*.csv
 !/source/occurrences/antilles.py
 !/source/occurrences/antilles.js
