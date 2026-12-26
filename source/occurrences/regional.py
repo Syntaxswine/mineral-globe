@@ -151,7 +151,9 @@ def generate():
     global faroe_studies
     faroe_studies=faroes.build(put,mine_surveys.table)
     import latvian_balance
-    global baltic
+    global baltic,tin
+    import vysokogorskoe
+    tin=vysokogorskoe.build(mine_surveys.table)
     baltic=latvian_balance.register(put,links,mine_surveys.table)
     import littoral
     global shore_areas

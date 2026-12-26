@@ -102,6 +102,20 @@ URL = {
     "lt.pdf": "https://epublications.vu.lt/object/elaba%3A225943018/225943018.pdf",
 }
 
+URL.update(
+    {
+        "review/rename.html": "https://www.sam.gov.lv/lv/jaunums/latvijas-autocelu-uzturetajs-klust-par-lau-infra-grupa-paplasinot-darbibu-infrastrukturas-sektora",
+        "review/ogre.pdf": "https://www.ogresnovads.lv/lv/media/106229/download?attachment=",
+        "review/jelgava.pdf": "https://www.jelgavasnovads.lv/lv/media/6461/download?attachment=",
+        "review/vvd.html": "https://registri.vvd.gov.lv/izsniegtas-atlaujas-un-licences/zemes-dzilu-izmantosanas-licences/zemes-dzilu-izmantosanas-licences/?collapsed=false&p=388&s=1",
+        "review/meta0.json": "https://data.gov.lv/dati/api/3/action/package_show?id=derigo-izraktenu-buvmaterialu-izejvielu-kudras-sapropela-un-dziedniecibas-dunu-krajumi",
+        "review/meta1.json": "https://data.gov.lv/dati/api/3/action/package_show?id=derigo-izraktenu-iznemot-pazemes-udenu-atradnes-pases",
+        "review/meta2.json": "https://data.gov.lv/dati/api/3/action/package_show?id=derigo-izraktenu-buvmaterialu-izejvielu-kudras-sapropela-un-dziedniecibas-dunu-atradnes",
+        "review/krajumi.json": "https://geoserver.lvgmc.lv/geoserver/ZDz/ows?service=WFS&version=2.0.0&request=GetFeature&typeNames=ZDz:geoserver_krajumi&outputFormat=application/json&srsName=EPSG:4326",
+        "review/pases_krajumu_sadalijumi.json": "https://geoserver.lvgmc.lv/geoserver/ZDz/ows?service=WFS&version=2.0.0&request=GetFeature&typeNames=ZDz:geoserver_pases_krajumu_sadalijumi&outputFormat=application/json&srsName=EPSG:4326",
+        "review/tin.pdf": "https://journals.rcsi.science/0016-7770/article/download/231648/209624",
+    }
+)
 import pyproj, shapely as sh, pyogrio, zipfile
 
 
@@ -113,7 +127,7 @@ def fieldname(s):
     return norm(re.sub(r"\b(purvs|purvi|iegula)\b", "", s.casefold().split("(")[0]))
 
 
-def lookup(y):
+def lookup(y, complete=False):
     path = (base / f"{y}.zip").resolve()
     with zipfile.ZipFile(path) as z:
         (layer,) = [s for s in z.namelist() if s.endswith(".shp")]
@@ -142,11 +156,13 @@ def lookup(y):
     for f in features:
         a = f["properties"]
         num = a["numurs"]
-        if not areas[num]:
+        if not complete and not areas[num]:
             continue
         lon, lat = f["geometry"]["coordinates"]
         pos = sh.Point(*tr.transform(lon, lat))
         hits = tree.query(pos, predicate="within")
+        if complete and len(hits) == 1:
+            f["unit"] = units[hits[0]]
         f["parish"] = [cols[1][k] for k in hits]
         f["district"] = [cols[4][k] for k in hits]
         f["atvk"] = [cols[0][k] for k in hits]
@@ -340,6 +356,12 @@ def register(put, links, write):
         "place": 23,
         "zero": 4,
     }
+    import reserve_review
+
+    reviews, features_used, second, shapes = reserve_review.review(reports)
+    write("Vugg-Baltic-review.csv", reviews)
+    write("Vugg-Baltic-areas.csv", features_used)
+    plans = reserve_review.plans(shapes)
     ledger = []
     cells = []
     groups = defaultdict(list)
@@ -369,6 +391,15 @@ def register(put, links, write):
                 if "pagast" in r["address"] or f["parish"] == f["district"]
                 else "municipality only"
             )
+        if "second" in r:
+            code, f, method, features = r["second"]
+            position = (
+                "reported parish or equivalent"
+                if "pagast" in r["address"] or f["parish"] == f["district"]
+                else "municipality only"
+            )
+        else:
+            method = r["out"]
         data = []
         page_note, note = notes.get((y, p, i), (0, ""))
         ny = 2017 if (y, p, i) == (2016, 99, 5) else y
@@ -407,14 +438,15 @@ def register(put, links, write):
         ledger.append(
             dict(
                 **fields,
-                decision=r["out"],
+                decision=method,
                 site="LVB-" + code if code else "",
                 materials=pack(dict.fromkeys(english[k] for k in active)),
                 base_key=r["match"],
                 considered=pack(sorted(z["properties"]["numurs"] for z in r["fs"])),
                 same_administration=pack(sorted(z["properties"]["numurs"] for z in r["inside"])),
                 administrative_match=position,
-                year_overlap_features=pack(features),
+                year_overlap_features=pack(features) if method == "good" else "",
+                review_features=pack(features) if "second" in r else "",
                 caveat=note,
                 see_also=link(ny, page_note) if note else "",
                 first_page=link(y, p),
@@ -427,7 +459,7 @@ def register(put, links, write):
             no=r["num"],
             data=data,
             deposit=code,
-            status=r["out"],
+            status=method,
             basis=position,
             features=features,
             note=note,
@@ -453,7 +485,7 @@ def register(put, links, write):
                     source=link(y, {2016: 184, 2017: 175, 2018: 166}[y]),
                 )
             )
-    assert len(groups) == 555
+    assert len(groups) == 589
     for num, items in sorted(groups.items()):
         _, first, f, _ = items[0]
         lon, lat = f["geometry"]["coordinates"]
@@ -510,6 +542,11 @@ def register(put, links, write):
     for suffix, rows in [("accounts", ledger), ("cells", cells), ("deposits", points), ("totals", annual)]:
         write("Vugg-Baltic-" + suffix + ".csv", rows)
     return dict(
+        reviews=second,
+        plans=plans,
+        sources={
+            name: URL["review/" + name] for name in ("ogre.pdf", "jelgava.pdf", "vvd.html", "rename.html")
+        },
         accounts=book,
         labels=english,
         units={k: unit(k) for k in english},

@@ -714,6 +714,7 @@ const mineLayer=(()=>{
   if(id==='GAZ-7602043')html+='<p>Niulakita · a field review cites phosphate shipments in 1889–1902. The excavations are poorly documented.</p>'+
     link('https://repository.si.edu/server/api/core/bitstreams/5fde38bb-4f49-4374-a070-5116537f292c/content','Rogers · Atoll Research Bulletin 360 · Niulakita, p. 20')
   if(id==='NEA-979')html+=wunu()
+  if(id==='NEA-654')html+='<button class="mineAction" data-sh="tin">Explore quartz inclusion extracts ↗</button>'
   return html
  }
  function card(r,i){
@@ -744,8 +745,10 @@ const mineLayer=(()=>{
      (['BGP-837','BGP-5940'].includes(id)?'<button class="inlineButton" data-sh="pennines/17">Rogerley · fluid evidence ↗</button>':'')+
      '<small>'+esc(data.british.credit)+' · '+link('https://www.bgs.ac.uk/datasets/britpits/','Open index')+'</small>'
    }else html+='<em>'+esc(names(r))+'</em><small>'+esc(stateLabel(v,kind))+(v.br?'':' at entry')+' · listed commodities. Recovery requires separate evidence.</small>'
-   if(id==='LVB-B2884')html+='<p class="gold">Border check · all three Latvian parish maps place the point in Ērģeme. The coarse world map assigns it to Estonia.</p>'
+   if(id==='LVB-B2884'||id==='LVB-B1118')html+='<p class="gold">Border check · all three Latvian parish maps place the point in Ērģeme. The coarse world map assigns it to Estonia.</p>'
    if(v.lvb){
+    const reviewed=v.lvb.find(k=>data.baltic.reviews[k]&&data.baltic.accounts[k].status!=='good')
+    if(reviewed)html+='<button class="mineAction" data-sh="latvia/'+reviewed+'">Compare point and registered areas ↗</button>'
     html+='<p class="gold">Deposit point. The accounts support extraction at deposit scale. Individual working faces remain unresolved.</p>'+
      '<button class="mineAction" data-sh="latvia/'+v.lvb[0]+'">Read the extraction accounts ↗</button>'+
      (v.lvOther?'<small>Related yearbook area · '+esc(v.lvOther)+' · same register code, different spatial scale.</small>':'')
@@ -1468,7 +1471,7 @@ const mineLayer=(()=>{
   }
  }
  async function followMine(){
-  const sheetPage=/^#registers(?:\/(latvia(?:\/(?:totals|growth|calcite|201[678]-\d+-\d+))?|kola(?:\/(?:tuva|growth|totals))?|macao|maldives(?:\/(?:stations|[A-W]))?|brunei(?:\/(?:coal|trade))?|malaysia(?:\/(?:growth|bau|heat))?|hebron(?:\/HBQ-\d{2}-\d{3})?|halite(?:\/(?:core|[1-4]))?|askar|oman(?:\/(?:[1-4]|calcite|thermal))?|gb(?:\/GBR\d{4})?|pennines(?:\/(?:[1-9]|[12]\d))?|nc(?:\/(?:NC[MQRP]|C[12])-\d+)?|cagou|coasts|dzhida(?:\/[1-9])?|kg(?:\/(?:26|25|all|cancel|issued)\/\d+)?|us(?:\/\d{7})?|kumtor|fluid(?:\/(?:[1-9]|1[012]))?|growth))?$/.exec(location.hash)
+  const sheetPage=/^#registers(?:\/(tin(?:\/growth)?|latvia(?:\/(?:totals|growth|calcite|201[678]-\d+-\d+))?|kola(?:\/(?:tuva|growth|totals))?|macao|maldives(?:\/(?:stations|[A-W]))?|brunei(?:\/(?:coal|trade))?|malaysia(?:\/(?:growth|bau|heat))?|hebron(?:\/HBQ-\d{2}-\d{3})?|halite(?:\/(?:core|[1-4]))?|askar|oman(?:\/(?:[1-4]|calcite|thermal))?|gb(?:\/GBR\d{4})?|pennines(?:\/(?:[1-9]|[12]\d))?|nc(?:\/(?:NC[MQRP]|C[12])-\d+)?|cagou|coasts|dzhida(?:\/[1-9])?|kg(?:\/(?:26|25|all|cancel|issued)\/\d+)?|us(?:\/\d{7})?|kumtor|fluid(?:\/(?:[1-9]|1[012]))?|growth))?$/.exec(location.hash)
   if(sheetPage&&await ready())return shelf(sheetPage[1]||'kg')
   const areaPage=/^#areas(?:\/(surveys|fluids|history|matrix))?$/.exec(location.hash)
   if(areaPage&&await ready())return areaView.open(data,areaPage[1]||'surveys',jump,directory)

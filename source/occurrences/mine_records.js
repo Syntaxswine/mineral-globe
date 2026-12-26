@@ -1,7 +1,7 @@
 // One geographical reference, a map sheet, a licence and a reporting unit are different things.
 const recordView=(()=>{
  const repo='https://github.com/Syntaxswine/mineral-globe/blob/main/Vugg-'
- const titles={latvia:'Baltic records',kola:'Kola and Tuva',macao:'Macao',maldives:'Maldives',brunei:'Brunei',malaysia:'Malaysia',hebron:'West Bank',halite:'Halite brines',askar:'Bahrain',oman:'Oman and Cyprus',kg:'Kyrgyz licences',kumtor:'Kumtor',fluid:'Inclusion gas',growth:'Gold textures',us:'MSHA',nc:'New Caledonia',cagou:'Cagou growth',dzhida:'Dzhida fluids',gb:'UK yearbook',pennines:'Pennine fluids',coasts:'Quarry histories'}
+ const titles={latvia:'Baltic records',tin:'Vysokogorskoe',kola:'Kola and Tuva',macao:'Macao',maldives:'Maldives',brunei:'Brunei',malaysia:'Malaysia',hebron:'West Bank',halite:'Halite brines',askar:'Bahrain',oman:'Oman and Cyprus',kg:'Kyrgyz licences',kumtor:'Kumtor',fluid:'Inclusion gas',growth:'Gold textures',us:'MSHA',nc:'New Caledonia',cagou:'Cagou growth',dzhida:'Dzhida fluids',gb:'UK yearbook',pennines:'Pennine fluids',coasts:'Quarry histories'}
  const go=(k,l,on=false)=>'<button class="inlineButton" data-shelf="'+esc(k)+'" aria-pressed="'+on+'">'+esc(l)+'</button>'
  const pick=(id,label,pairs,v='')=>'<label>'+label+'<select id="'+id+'">'+pairs.map(([key,t])=>'<option value="'+esc(key)+'"'+(v===key?' selected':'')+'>'+esc(t)+'</option>').join('')+'</select></label>'
  const options=v=>[...new Set(v)].sort().map(t=>[t,t])
@@ -454,6 +454,79 @@ const recordView=(()=>{
    '<p>116 inclusions underlie the summaries. Individual signals and detection limits in the research supplement remain unchecked.</p>'+
    '<h3>Quartz generations</h3>'+seq('Bani Umar North')+sources)
  }
+ const reviewNames={reserve:'Point inside reserve',passport:'Dated deposit passport',licence:'Licence and passport',limit:'Operator and limit',sector:'Named sector',renamed:'Renamed company'}
+ function reserveSketch(d,v){
+  const plan=d.plans[v.deposit]
+  if(!plan||!reviewNames[v.status])return ''
+  const legend={krajumi:['Reserve','#60d9bd'],pases:['Passport','#ffca74'],limitu:['Limit','#dda1ff'],licencu:['Licence','#dda1ff']}
+  const drawings=new Set(),keys=new Set()
+  const details=v.features.map(fid=>{
+   const [kind,index,gap,start,end]=plan.keys[fid]
+   keys.add(kind)
+   drawings.add('<path fill-rule="evenodd" d="'+plan.paths[index]+'" fill="'+legend[kind][1]+'" fill-opacity=".13" stroke="'+legend[kind][1]+'" stroke-width="1.5" '+(kind==='pases'?'stroke-dasharray="4 3"':'')+'/>')
+   return '<li>'+esc(legend[kind][0])+' '+esc(fid.split('.').at(-1))+(start?' · '+esc(start)+' – '+esc(end):'')+' · '+(gap>0?fmt(gap)+' m outside':'point within or touching area')+'</li>'
+  }).join('')
+  const points=Object.entries(plan.points).map(([code,[x,y]])=>{
+   const c=code===v.deposit?'#fff':'#ff956f',side=x>234
+   return '<circle cx="'+x+'" cy="'+y+'" r="4" fill="'+c+'" stroke="#0a1d26" stroke-width="1.6"/>'+
+    '<text x="'+(x+(side?-7:7))+'" y="'+(y+4)+'" text-anchor="'+(side?'end':'start')+'" fill="'+c+'" stroke="#07171f" stroke-width="3" paint-order="stroke">'+esc(code)+'</text>'
+  }).join('')
+  const [w,m]=plan.bar
+  return '<figure class="lvPlan"><svg viewBox="0 0 320 190" role="img" aria-label="Deposit reference points and registered areas, north up">'+
+   [...drawings].join('')+points+'<path d="M14 166v6h'+w+'v-6" stroke="#bed6db" fill="none"/><text x="14" y="186" fill="#bed6db">'+m+' m</text><text x="304" y="181" text-anchor="end" fill="#bed6db">Grid N ↑</text></svg>'+
+   '<figcaption>'+[...keys].map(key=>'<span style="color:'+legend[key][1]+'">'+legend[key][0]+'</span>').join(' · ')+' · simplified, EPSG:3059</figcaption></figure>'+
+   '<small>Shapes can coincide. These outlines describe registered areas. The quarry face can move within a deposit.</small>'+
+   '<details><summary>View '+v.features.length+' area records</summary><ul>'+details+'</ul>'+link(repo+'Baltic-areas.csv','Feature IDs, geometry tests and sources')+'</details>'
+ }
+ function whyHere(d,k,v){
+  const review=d.reviews[k]
+  if(!review)return ''
+  const [first,all,near,result]=review,src=d.sources,n=v.deposit
+  const how={
+   reserve:'The reference point lies inside a reserve area for each debited material and category. The reserve file gives no historical permit date.',
+   passport:'Each debited material and category has intersecting reserve and passport areas in the reported jurisdiction. The passport dates overlap this year. A deposit passport describes reserves and gives no authority to extract.',
+   licence:'The account and state licence 8/63P name Gneiss. The company and dates link its deposit passport to B21. The B1865 point lies inside the B21 grade A area. B21’s own marker is 862 m outside. The 2021 municipal decision concerns proposed reclamation. It does not establish flooding.',
+   sector:'The account specifies sector 2, SANDRS and licence CS09ZD0164. B2109 has the same operator and start date. The licence and passport overlap. The report gives a 2019 expiry and the register gives 2020. Reserve 332249 has invalid geometry and is excluded.',
+   limit:'The spelling changes from Deviņzieda to Deviņziedu. Latvijas valsts meži, the parish, both grade A materials and the 17 June 2018 expiry agree. The limit and permit start dates differ.',
+   renamed:'Mazie Kangari II appears as Mazie Kangari 2. The Ministry connects the old company name to LAU Infra Grupa. Reserve and passport polygons overlap. A separate sector VI retains its own code.'
+  }
+  const receipts=n==='B21'?link(src['vvd.html'],'State register · search 8/63P if pages shift')+' · '+link(src['jelgava.pdf']+'#page=37','Jelgava §28 · parcel 54860010401'):
+    n==='B809'?link(src['rename.html'],'Ministry · company name change'):
+    ['B2298','B2164','B2330','B2730'].includes(n)?link(src['ogre.pdf']+'#page=36','Ogre · page 36, deposit '+n.slice(1)):''
+  const intro=first==='good'?'Other same-name points exist here. The original licence or limit test selected this code.':'Original gap · '+esc(first)+'.'
+  return '<section class="lvEvidence"><strong>'+esc(reviewNames[v.status]||'Point register review')+'</strong><p>'+intro+' '+esc(how[v.status]||result)+'</p>'+
+   (receipts?'<p>'+receipts+'</p>':'')+reserveSketch(d,v)+
+   '<small>Name candidates · '+esc(all.join(', ')||'none')+'<br>In the historical jurisdiction · '+esc(near.join(', ')||'none')+'</small></section>'
+ }
+ function tinStudy(d,mode){
+  const target=$('shBody')
+  const nav='<nav>'+go('tin','Three quartz extracts',mode!=='growth')+go('tin/growth','Geological sequence',mode==='growth')+
+   go('map/NEA-654','Deposit on globe ↗')+'</nav>'
+  const head=nav+'<h3>Vysokogorskoe · tin in quartz-hosted fluids</h3><p>Russian Far East · '+link('https://doi.org/'+d.doi,'Sokolova et al. (2023)')+
+   '. The map uses the regional tin deposit in record L654. Individual specimens have no coordinates here.</p>'
+  if(mode==='growth'){
+   target.innerHTML=head+'<p>Reported relations can overlap. The last two entries describe competing interpretations of fluid history.</p>'+
+    d.growth.map((t,i)=>'<article class="ltStage"><small>'+esc(t.basis)+'</small><strong>'+esc(t.subject)+(i<6?' → ':' · ')+esc(t.related)+'</strong><p>'+esc(t.qualification)+'</p>'+link(t.source,'p. '+t.page+' · '+t.locator)+'</article>').join('')+link(repo+'Vysokogorskoe-growth.csv','Timing evidence')
+   return
+  }
+  target.innerHTML=head+'<p>One gram of quartz per extraction. Heating opened inclusions together. The table cannot place a concentration in a single fluid generation.</p>'+
+   pick('snElement','Compare a component',d.rows.map(([name])=>[name,name]),'Sn')+'<article id="snPlot"></article>'+
+   '<p class="gold">Identity conflict · Table 2 prints 3а/ВС. The sample description and melt table use 3б/ВС. The third extract remains unassigned.</p>'+
+   '<p>'+link(d.url+'#page=4','Sample description')+' · '+link(d.url+'#page=11','Table 1 · melts')+' · '+link(d.url+'#page=14','Table 2 · fluids')+'</p>'+
+   '<details><summary>From quartz to a concentration</summary><p>The laboratory opened inclusions at 500 °C under helium. That temperature describes preparation. A gas chromatograph measured the water released. Analysts used 7 mL of water and 15 minutes of ultrasound, subtracted blanks and normalised to released water.</p><p>HCO₃ is a calculated deficit. The major rows use g/kg H₂O and the traces use mg/kg H₂O. Neither is ppm of whole fluid. The table separates no daughters, alteration or trapping events.</p>'+link(d.url+'#page=7','Methods · pp. 706–707')+'</details>'+
+   '<details><summary>All 105 table cells</summary><div class="lvScroll"><table><thead><tr><th>Row</th>'+d.samples.map(k=>'<th>'+esc(k)+'</th>').join('')+'</tr></thead><tbody>'+
+   d.rows.map(([name,unit,,values],i)=>((i===0||i===8)?'<tr><th colspan="4">'+esc(unit)+'</th></tr>':'')+'<tr><td>'+esc(name)+'</td>'+values.map(x=>'<td>'+esc(x)+'</td>').join('')+'</tr>').join('')+'</tbody></table></div><small>н.п.о. · below detection. Less-than signs mark upper limits.</small></details><p>'+link(repo+'Vysokogorskoe-cells.csv','Cell register and methods')+'</p>'
+  const plot=()=>{
+   const i=d.rows.findIndex(t=>t[0]===$('snElement').value)
+   const [name,unit,method,values]=d.rows[i],max=Math.max(0,...values.filter(x=>Number.isFinite(+x)).map(Number))
+   $('snPlot').innerHTML='<strong>'+esc(name)+' · '+unit+'</strong><small>'+esc(method)+' · Table 2, row '+(i+1)+'</small>'+
+    values.map((value,j)=>'<p>'+esc(d.samples[j])+' · '+['Phase II','Phase I tentative','Suffix unresolved'][j]+'<br><b>'+esc(value)+'</b>'+
+    (Number.isFinite(+value)?'<span class="snMeter"><span style="width:'+100*(+value)/max+'%"></span></span>':value[0]==='<'?' · upper bound':' · below detection')+'</p>').join('')+
+    '<small>Linear bars use the largest reported number for this component. Limits have no bar.</small>'
+  }
+  $('snElement').onchange=plot
+  plot()
+ }
  function baltic(data,mode){
   const d=data.baltic,b=balticStudy,view=$('shBody')
   const nav='<nav>'+go('latvia','Site accounts',!['totals','calcite','growth'].includes(mode))+
@@ -511,17 +584,18 @@ const recordView=(()=>{
     }).join('')+link(repo+'Baltic-totals.csv','Comparison register')
    return
   }
-  const stages={good:'Deposit match',name:'No supported base name',place:'Location unresolved','date or material':'Year or material unresolved',zero:'Zero extraction'}
+  const stages={good:'Original licence or limit',added:'All new links',held:'Still held',...reviewNames,name:'Initial name gap',place:'Location unresolved','date or material':'Year or material unresolved',zero:'Zero extraction'}
   const entries=Object.entries(d.accounts)
   const current=entries.find(([k])=>k===(mode||'2017-25-3'))||entries[0]
-  view.innerHTML=nav+'<h3>Latvia · what left the ground?</h3><p>1,450 site accounts · 555 deposit points · 156 rows held. A debit records extraction in a balance year. Corrections and late reports can shift the year. Positions represent deposits, with no claim about individual faces.</p>'+
+  view.innerHTML=nav+'<h3>Latvia · what left the ground?</h3><p>1,450 site accounts · 589 deposit points · 70 held accounts. A second review linked 86 accounts. The agency reports reserve geometry for about 40% of its records. A debit records extraction in a balance year. Corrections and late reports can shift the year. Positions represent deposits, with no claim about individual faces.</p>'+
+   '<nav>'+go('latvia/2017-34-6','Kalnciems II · two points')+go('latvia/2017-35-6','Lauciņi · two namesakes')+'</nav>'+
    '<div id="shFilters">'+query('Deposit, parish, account or code')+pick('lbYear','Report',[['','All years'],['2016','2016'],['2017','2017'],['2018','2018']])+
    pick('lbCheck','Decision',[['','All decisions'],...Object.entries(stages)])+
    pick('lbKind','Material debited',[['','All materials'],...Object.entries(d.labels)])+'</div><small id="shCount"></small><div id="shList"></div>'+
-   '<p>'+link(repo+'Baltic-accounts.csv','Decisions')+' · '+link(repo+'Baltic-cells.csv','4,400 lines')+' · '+link(repo+'Baltic-deposits.csv','Positions')+'</p>'
+   '<p>'+link(repo+'Baltic-accounts.csv','Decisions')+' · '+link(repo+'Baltic-cells.csv','4,400 lines')+' · '+link(repo+'Baltic-deposits.csv','Positions')+' · '+link(repo+'Baltic-review.csv','156 follow-ups')+'</p>'
   const fold=x=>normalize(x).normalize('NFD').replace(/[\u0300-\u036f]/g,'')
-  list(entries,([k,v],q)=>fold(k+' '+v.label+' '+v.deposit).includes(fold(q))&&(!$('lbYear').value||k.startsWith($('lbYear').value))&&
-   (!$('lbCheck').value||$('lbCheck').value===v.status)&&(!$('lbKind').value||v.data.some(t=>t[0]===$('lbKind').value&&+t[2]<0)),
+  list(entries,([k,v],q)=>fold([k,v.label,v.deposit,...(d.reviews[k]?.[1]||[])].join(' ')).includes(fold(q))&&(!$('lbYear').value||k.startsWith($('lbYear').value))&&
+   (!$('lbCheck').value||$('lbCheck').value===v.status||($('lbCheck').value==='held'&&!v.deposit)||($('lbCheck').value==='added'&&reviewNames[v.status]))&&(!$('lbKind').value||v.data.some(t=>t[0]===$('lbKind').value&&+t[2]<0)),
    ([k,v])=>k.slice(0,4)+' · '+v.label+' · '+k.slice(5),([k,v])=>{
     const site=data.regional['LVB-'+v.deposit],year=k.slice(0,4)
     const pages=v.loc.map(([p,i])=>link(d.reports[year]+'#page='+p,'p. '+p+' · grid row '+i)).join(' + ')
@@ -531,10 +605,11 @@ const recordView=(()=>{
      '<div class="lvScroll"><table><thead><tr><th>Material</th><th>Open</th><th>Debit</th><th>Other</th><th>Close</th></tr></thead><tbody>'+detail+'</tbody></table></div>'+
      '<small>Signed values. Opening + debit + other = closing. Losses are included and zero here.</small>'+
      (v.note?'<p class="gold">'+esc(v.note)+' '+link(d.reports[v.see[0]]+'#page='+v.see[1],v.see[0]+' p. '+v.see[1])+'</p>':'')+
+     whyHere(d,k,v)+
      (site?'<p>'+esc(site.name)+' · '+esc(v.deposit)+' · '+esc(v.basis)+'</p><nav>'+go('map/LVB-'+v.deposit,'Find the deposit ↗')+
       (site.lvOther?go('map/'+site.lvOther,'Related yearbook area ↗'):'')+'</nav>'+
       '<details><summary>Check the location</summary><p>'+esc(site.locator)+' · '+site.lat+'° N, '+site.lon+'° E</p><small>'+esc(v.features.join(', '))+'</small>'+
-      '<p>The deposit name and historical jurisdiction agree. The register shows overlapping dates for the material. This cannot identify an operator or working face.</p>'+link(repo+'Latvia-areas.csv','Area register')+'</details>'+
+      (reviewNames[v.status]?'<p>Evidence for the deposit as a whole. This does not locate the working face.</p>'+link(repo+'Baltic-review.csv','Second review'):'<p>The deposit name and historical jurisdiction agree. The register shows overlapping dates for the material. This cannot identify an operator or working face.</p>'+link(repo+'Latvia-areas.csv','Area register'))+'</details>'+
       '<p>Accounts for this deposit</p><nav>'+site.lvb.map(x=>go('latvia/'+x,x,x===k)).join('')+'</nav>':'<p class="gold">Held · '+esc(stages[v.status])+'. See the decision table for candidates.</p>')+'</article>'
    },current)
  }
@@ -839,7 +914,8 @@ const recordView=(()=>{
   const [area,...tail]=key.split('/')
   const focus=tail.join('/')
   display('Mines, licences and analytical records','<style>#shBook{overflow-wrap:anywhere}#shBook article{border-top:1px solid #8dcabc52;padding:10px 0;margin-top:10px}#shBook small,#shBook select,#shBook input{display:block;margin:6px 0}#shBook input,#shBook select{padding:7px;width:100%;min-width:0}#shBook summary{cursor:pointer}#shBook nav{display:flex;flex-wrap:wrap;gap:4px;margin:10px 0}#shBook button[aria-pressed=true]{color:#ffd888;border-color:#ffd888}#shBook table{font-size:12px;width:100%;text-align:left;margin:10px 0;border-collapse:collapse}#shBook tr{border-bottom:1px solid #92acb73b}#shBook td,#shBook th{padding:5px 2px}#shBook th{color:#a1ddd6}</style><section id="shBook">'+go('back','← Mine directory')+
-   '<nav>'+Object.entries(titles).map(([k,t])=>go(k,t,k===area)).join('')+'</nav><div id="shBody"></div><p>'+link(repo+(area==='latvia'?'Baltic':['kola','macao','maldives'].includes(area)?'Littoral':['brunei','malaysia'].includes(area)?'Brunei':['hebron','halite'].includes(area)?'Hebron':['askar','oman'].includes(area)?'From-Askar':['gb','pennines'].includes(area)?'BritPits':['nc','cagou','coasts','dzhida'].includes(area)?'Coasts':'Registers')+'.md','Methods and limits')+'</p></section>')
+   '<nav>'+Object.entries(titles).map(([k,t])=>go(k,t,k===area)).join('')+'</nav><div id="shBody"></div><p>'+link(repo+(['latvia','tin'].includes(area)?'Baltic':['kola','macao','maldives'].includes(area)?'Littoral':['brunei','malaysia'].includes(area)?'Brunei':['hebron','halite'].includes(area)?'Hebron':['askar','oman'].includes(area)?'From-Askar':['gb','pennines'].includes(area)?'BritPits':['nc','cagou','coasts','dzhida'].includes(area)?'Coasts':'Registers')+'.md','Methods and limits')+'</p></section>')
+  if(area==='tin')tinStudy(data.tin,focus)
   if(area==='latvia')baltic(data,focus)
   if(area==='kola')kola(northernStudy,focus)
   if(area==='macao'||area==='maldives')littoral(data.littoral,area,focus)

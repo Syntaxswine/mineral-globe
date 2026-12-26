@@ -429,6 +429,9 @@
 !/source/occurrences/kola.py
 !/Vugg-Kola.json
 !/Vugg-Kola-*.csv
+!/source/occurrences/reserve_review.py
+!/source/occurrences/vysokogorskoe.py
+!/Vugg-Vysokogorskoe-*.csv
 !/source/occurrences/littoral.py
 !/source/occurrences/check_littoral.py
 !/Vugg-Littoral-*.csv

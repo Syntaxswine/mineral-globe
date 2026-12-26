@@ -1216,6 +1216,16 @@ baltic33/2018.pdf,c5bf3078ea2aafdf5709fdd041783f3c28b83b9bec4f9323098f1f9acff1be
 baltic33/fields.json,559013a4e746d6030d07c37bfec9ed1f5e7922cc14c1bf00c6ff7c45550d8cf4,2519848,https://geoserver.lvgmc.lv/geoserver/ZDz/ows?service=WFS&version=2.0.0&request=GetFeature&typeNames=ZDz:geoserver_atradnes&outputFormat=application/json&srsName=EPSG:4326
 baltic33/meta.json,99af18b73fb39d3f16295a3b0e325e71767a9c788074c24ad04b628dabb4a77a,7002,https://data.gov.lv/dati/api/3/action/package_show?id=dergo-izrakteu-atradnes
 baltic33/lt.pdf,210b8d350080c290d6ef30eada717d081ae753fa4abc409f502c9311821cec3e,24329195,https://epublications.vu.lt/object/elaba%3A225943018/225943018.pdf
+baltic33/review/rename.html,4e10f554f0d6df542329f630ff1ee9f340ddab30a3551ead8a27a90e9889bfdc,231596,https://www.sam.gov.lv/lv/jaunums/latvijas-autocelu-uzturetajs-klust-par-lau-infra-grupa-paplasinot-darbibu-infrastrukturas-sektora
+baltic33/review/ogre.pdf,bb758f489dac7a6fc9c0e16a92c715f1ede05ea62cd7e55511c2c1f35f6b0d85,5368920,https://www.ogresnovads.lv/lv/media/106229/download?attachment=
+baltic33/review/jelgava.pdf,481151f4769322259c3764975f2befe153d92652a95e8b65226df1a64380c5d1,807038,https://www.jelgavasnovads.lv/lv/media/6461/download?attachment=
+baltic33/review/vvd.html,69c9c8e3748c57fe65cbfce39d91f33d468aa273d9e570a01d40686c52b4a4ae,39987,https://registri.vvd.gov.lv/izsniegtas-atlaujas-un-licences/zemes-dzilu-izmantosanas-licences/zemes-dzilu-izmantosanas-licences/?collapsed=false&p=388&s=1
+baltic33/review/meta0.json,6751e8abb6991e0834961b51631d52dddf8bee7cc011b5b21393a1361035c7b7,4160,https://data.gov.lv/dati/api/3/action/package_show?id=derigo-izraktenu-buvmaterialu-izejvielu-kudras-sapropela-un-dziedniecibas-dunu-krajumi
+baltic33/review/meta1.json,8c1dfc9b9baf9eb19af52b9924ce462a84d81c3fea2c183fff486cb2570d5128,4008,https://data.gov.lv/dati/api/3/action/package_show?id=derigo-izraktenu-iznemot-pazemes-udenu-atradnes-pases
+baltic33/review/meta2.json,870489034c9ca4c4e3d0ab4530ca68d8212564f4bd5ae08959c62eb023503412,3950,https://data.gov.lv/dati/api/3/action/package_show?id=derigo-izraktenu-buvmaterialu-izejvielu-kudras-sapropela-un-dziedniecibas-dunu-atradnes
+baltic33/review/krajumi.json,53f3db492171dd0822256ac6aab22aa276d1720b4b5ff749985fdc5335dcec97,9063322,https://geoserver.lvgmc.lv/geoserver/ZDz/ows?service=WFS&version=2.0.0&request=GetFeature&typeNames=ZDz:geoserver_krajumi&outputFormat=application/json&srsName=EPSG:4326
+baltic33/review/pases_krajumu_sadalijumi.json,d6066be04f2f732e4e0c28b0086f5eef999d1863b73d127d18fd9c5821915cae,3437221,https://geoserver.lvgmc.lv/geoserver/ZDz/ows?service=WFS&version=2.0.0&request=GetFeature&typeNames=ZDz:geoserver_pases_krajumu_sadalijumi&outputFormat=application/json&srsName=EPSG:4326
+baltic33/review/tin.pdf,ad98888891af582759f2e6a6fea5c136afb58a93d43927260e9d60aa75da3bdf,1825210,https://journals.rcsi.science/0016-7770/article/download/231648/209624
 gaps-shore/Islands.rar,87c7c52502e21a4fdb6716e59d2e1ea83e8912779f016d2caf102ac0d08dfe69,4706591,https://readme.onemap.mv/Datashare/Islands.rar
 gaps-shore/Reefs.rar,e4c65281565e2495f489082645800a60ced1439eb51ad02f20cdabe011682653,1867225,https://readme.onemap.mv/Datashare/Reefs.rar
 gaps-shore/old.pdf,927c633ac81204bc8dfb5bf5ade28cfe1fa8b2c15429ce3e624cb126a149a8ec,3772201,https://images.bo.dsaj.gov.mo/bo/i/84/15/bo-i-15-84.pdf

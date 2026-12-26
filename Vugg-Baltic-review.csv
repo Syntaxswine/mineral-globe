@@ -1,0 +1,157 @@
+﻿account,initial,printed_key,search_key,field_ids,same_unit,requirements,decision,deposit,features,unit_id
+2016-40-4,name,kalnciems ii,kalnciemsii,B1865 | B21,B1865 | B21,Dolomīts A,licence,B21,geoserver_krajumi.724903 | geoserver_pases_krajumu_sadalijumi.398096,LV0540286
+2016-41-4,name,lauciņi,lauciņi,B15 | B2298,B2298,Dolomīts A,reserve,B2298,geoserver_krajumi.336853,LV0741448
+2016-41-5,place,piekalni,piekalni,B17673 | B2164,B2164,Dolomīts A,reserve,B2164,geoserver_krajumi.938404 | geoserver_krajumi.938406,LV0741448
+2016-42-4,name,jaunsmilktiņ as,jaunsmilktiņas,B2711,B2711,Dolomīts A,passport,B2711,geoserver_krajumi.333970 | geoserver_pases_krajumu_sadalijumi.397366,LV0321458
+2016-42-5,name,jaunsmilktiņ as 1,jaunsmilktiņas1,B2829,B2829,Dolomīts A,passport,B2829,geoserver_krajumi.130323052 | geoserver_krajumi.336464 | geoserver_pases_krajumu_sadalijumi.398012 | geoserver_pases_krajumu_sadalijumi.398013 | geoserver_pases_krajumu_sadalijumi.398014 | geoserver_pases_krajumu_sadalijumi.398016,LV0321458
+2016-46-3,name,bāle bērziņi,bālebērziņi2,B2109,B2109,Kvarca smilts A,sector,B2109,geoserver_licencu_apjomi.867319 | geoserver_pases_krajumu_sadalijumi.397052,LV0964762
+2016-47-7,date or material,aizkraukle kreisais krasts,aizkrauklekreisaiskrasts,B52,B52,Smilts-grants A,Smilts-grants A lacks an eligible reserve area,,,
+2016-49-4,name,lauciņi,lauciņi,B15 | B2298,B2298,Smilts-grants A,reserve,B2298,geoserver_krajumi.336854,LV0741448
+2016-49-6,place,kalna ruņģi,kalnaruņģi,B2355,,Smilts-grants N,jurisdiction,,,
+2016-55-6,place,zīleskalns,zīleskalns,B2357,,Smilts A,jurisdiction,,,
+2016-60-5,name,vītolēni i,vītolēnii,B1197,B1197,Smilts A,Smilts A lacks an eligible reserve area,,,
+2016-60-7,name,priežukalni,priežukalni,,,Smilts A,no matching point name,,,
+2016-67-7,name,spāre ii,spāreii,B2098,B2098,Smilts A,reserve,B2098,geoserver_krajumi.333811,LV0880254
+2016-68-6,name,pededzes,pededzes,B2318,B2318,Smilts A,Smilts A lacks an eligible reserve area,,,
+2016-73-4,date or material,čiksti,čiksti,B1735,B1735,Smilts-grants A | Smilts A,Smilts-grants A lacks an eligible reserve area + Smilts A lacks an eligible reserve area,,,
+2016-75-4,date or material,lepekši,lepekši,B881,B881,Smilts-grants A | Smilts-grants N | Smilts A | Smilts N,Smilts-grants A outside with no overlapping passport for year + Smilts A outside with no overlapping passport for year,,,
+2016-79-5,name,deviņzieda kalns,deviņziedukalns,B482,B482,Smilts-grants A | Smilts A,limit,B482,geoserver_limitu_apjomi.188574 | geoserver_limitu_apjomi.188575,LV0380256
+2016-80-4,date or material,švākas,švākas,B1184,B1184,Smilts-grants A | Smilts A,passport,B1184,geoserver_krajumi.1009067 | geoserver_krajumi.1009080 | geoserver_krajumi.335018 | geoserver_krajumi.335019 | geoserver_pases_krajumu_sadalijumi.398160,LV0967148
+2016-81-4,name,kraukļi,kraukļi,B145,B145,Smilts A,passport,B145,geoserver_krajumi.333831 | geoserver_pases_krajumu_sadalijumi.398109,LV0700827
+2016-86-4,name,krūziņi,krūziņi,,,Smilts-grants A | Smilts A,no matching point name,,,
+2016-87-3,date or material,zaļumi,zaļumi,B2579,B2579,Smilts-grants N | Smilts N,passport,B2579,geoserver_krajumi.329948 | geoserver_krajumi.329949 | geoserver_krajumi.329950 | geoserver_krajumi.812685 | geoserver_pases_krajumu_sadalijumi.397131,LV0705554
+2016-87-5,date or material,garkalne,garkalne,B162,B162,Smilts-grants A | Smilts A,passport,B162,geoserver_krajumi.735931 | geoserver_krajumi.735933 | geoserver_krajumi.736018 | geoserver_krajumi.736020 | geoserver_krajumi.949969 | geoserver_krajumi.949974 | geoserver_pases_krajumu_sadalijumi.398111 | geoserver_pases_krajumu_sadalijumi.398112,LV0806000
+2016-88-4,date or material,ālande ii stūrmaņi,ālandeiistūrmaņi,B2032,B2032,Smilts-grants A | Smilts A | Smilts N,Smilts-grants A outside with no overlapping passport for year + Smilts A outside with no overlapping passport for year,,,
+2016-89-6,place,medņi,medņi,B1413 | B1748 | B2086 | B2219 | B2233 | B2913 | B388,B2233,Smilts N,reserve,B2233,geoserver_krajumi.335651,LV0641060
+2016-91-4,date or material,ranka,ranka,B609,B609,Smilts-grants A | Smilts A,Smilts-grants A lacks an eligible reserve area + Smilts A lacks an eligible reserve area,,,
+2016-93-4,date or material,censoņi 1,censoņi1,B2790,B2790,Smilts-grants A | Smilts A,passport,B2790,geoserver_krajumi.727877 | geoserver_krajumi.727879 | geoserver_krajumi.727881 | geoserver_krajumi.727883 | geoserver_krajumi.727885 | geoserver_krajumi.727887 | geoserver_pases_krajumu_sadalijumi.397828 | geoserver_pases_krajumu_sadalijumi.397829 | geoserver_pases_krajumu_sadalijumi.397830,LV0440890
+2016-94-4,name,ozoli,ozoli,B1123 | B1658,B1658,Smilts-grants A,reserve,B1658,geoserver_krajumi.1061840,LV0321080
+2016-100-5,date or material,ievkalni,ievkalni,B2791,B2791,Smilts-grants A | Smilts A,passport,B2791,geoserver_krajumi.335791 | geoserver_krajumi.335793 | geoserver_pases_krajumu_sadalijumi.397702,LV0620260
+2016-102-5,date or material,renda 1979 g,renda1979g,B1686,B1686,Smilts-grants A,reserve,B1686,geoserver_krajumi.330869,LV0620280
+2016-104-3,name,akmensdzirna vas,akmensdzirnavas,B2845,B2845,Smilts-grants A | Smilts A,passport,B2845,geoserver_krajumi.330018 | geoserver_krajumi.330019 | geoserver_krajumi.330020 | geoserver_krajumi.330021 | geoserver_krajumi.336995 | geoserver_krajumi.336997 | geoserver_pases_krajumu_sadalijumi.398030,LV0741044
+2016-104-6,name,īsiņi 2006 g,īsiņi2006gads,B2330,B2330,Smilts-grants A | Smilts A,passport,B2330,geoserver_krajumi.758526 | geoserver_krajumi.758528 | geoserver_krajumi.758783 | geoserver_krajumi.758785 | geoserver_krajumi.758787 | geoserver_krajumi.758789 | geoserver_krajumi.758791 | geoserver_pases_krajumu_sadalijumi.398557,LV0741044
+2016-105-4,date or material,jaunjelgavas 1 meža kvartāls,jaunjelgavas1mežakvartāls,B2730,B2730,Smilts-grants A | Smilts A,passport,B2730,geoserver_krajumi.335776 | geoserver_krajumi.335778 | geoserver_pases_krajumu_sadalijumi.873551 | geoserver_pases_krajumu_sadalijumi.873553,LV0741044
+2016-106-5,name,grantsbedres,grantsbedres,B1993,B1993,Smilts-grants A | Smilts A,passport,B1993,geoserver_krajumi.333237 | geoserver_krajumi.734825 | geoserver_pases_krajumu_sadalijumi.398190 | geoserver_pases_krajumu_sadalijumi.398191 | geoserver_pases_krajumu_sadalijumi.398192,LV0800870
+2016-107-4,date or material,kalnāji,kalnāji,B17807 | B2277,B2277,Smilts-grants A,Smilts-grants A lacks an eligible reserve area,,,
+2016-109-5,place,saules iela,saulesiela,B2575,,Smilts-grants A,jurisdiction,,,
+2016-109-6,name,vidus zemturi,viduszemturi,B2331,B2331,Smilts-grants A | Smilts A,reserve,B2331,geoserver_krajumi.337456 | geoserver_krajumi.337458,LV0700270
+2016-113-5,place,meņģele,meņģele,B2190,,Smilts A,jurisdiction,,,
+2016-116-6,name,jaunsmilktiņa s 1,jaunsmilktiņas1,B2829,B2829,Smilts-grants A,passport,B2829,geoserver_krajumi.130323028 | geoserver_krajumi.336462 | geoserver_pases_krajumu_sadalijumi.398014 | geoserver_pases_krajumu_sadalijumi.398018,LV0321458
+2016-120-6,name,ismeri lipuški 1990 g,ismerilipuški1990g,B1880,B1880,Smilts-grants A,reserve,B1880,geoserver_krajumi.332107,LV0780276
+2016-122-6,date or material,kankuļi 1980 g,kankuļi1980g,B730,B730,Smilts A,passport,B730,geoserver_krajumi.330523 | geoserver_krajumi.729577 | geoserver_pases_krajumu_sadalijumi.398143,LV0766370
+2016-126-4,name,ridāji,ridāji,B2398,B2398,Smilts-grants A | Smilts A,reserve,B2398,geoserver_krajumi.338170 | geoserver_krajumi.338171,LV0661435
+2016-130-4,name,mazie kangari ii,maziekangari2,B809,B809,Smilts-grants A | Smilts A,renamed,B809,geoserver_krajumi.1605301 | geoserver_krajumi.1605316 | geoserver_krajumi.1605374 | geoserver_krajumi.1605414 | geoserver_pases_krajumu_sadalijumi.987123,LV0801642
+2016-133-4,date or material,lankaskalns,lankaskalns,B1128,B1128,Smilts-grants A | Smilts A,reserve,B1128,geoserver_krajumi.839744 | geoserver_krajumi.839746 | geoserver_krajumi.839793 | geoserver_krajumi.839795 | geoserver_pases_krajumu_sadalijumi.397745,LV0941674
+2016-133-5,date or material,paltnieki,paltnieki,B1814,B1814,Smilts-grants A | Smilts A,Smilts-grants A lacks an eligible reserve area + Smilts A lacks an eligible reserve area,,,
+2016-134-4,name,akmeņlauki,akmeņlauki,B2977,,Smilts-grants A | Smilts A,jurisdiction,,,
+2016-135-5,name,vecāpas,vecāpas,B2327,B2327,Smilts-grants A,reserve,B2327,geoserver_krajumi.337445,LV0880254
+2016-136-5,date or material,efejas,efejas,B2288,B2288,Smilts-grants A | Smilts A,Smilts-grants A lacks an eligible reserve area + Smilts A lacks an eligible reserve area,,,
+2016-136-7,name,kažoki 1992 g,kažoki1992g,,,Smilts A,no matching point name,,,
+2016-137-4,date or material,lejiņas,lejiņas,B2317,B2317,Smilts-grants A,reserve,B2317,geoserver_krajumi.336943,LV0900258
+2016-140-5,name,ziemeļdreimaņ i,ziemeļdreimaņi,B903,B903,Smilts A,passport,B903,geoserver_krajumi.334511 | geoserver_pases_krajumu_sadalijumi.397427,LV0900284
+2016-141-6,name,omuļi,omuļi,B1118,B1118,Smilts-grants A,reserve,B1118,geoserver_krajumi.335541 | geoserver_krajumi.878858,LV0940252
+2016-150-6,date or material,morozi,morozi,B1679,B1679,Smilts-grants A | Smilts N,reserve,B1679,geoserver_krajumi.330860 | geoserver_krajumi.331628 | geoserver_krajumi.868369 | geoserver_krajumi.88684683 | geoserver_krajumi.892201 | geoserver_krajumi.892208,LV0681864
+2016-156-5,name,puikules tēvgāršas,puikulestēvgāršas,,,Kūdra A,no matching point name,,,
+2016-156-7,name,siguldas,siguldas,,,Kūdra A,no matching point name,,,
+2016-158-4,place,lutinānu,lutinānu,K16857,,Kūdra A,jurisdiction,,,
+2016-171-4,place,rūjas,rūjas,B17838 | K16819,K16819,Kūdra A,passport,K16819,geoserver_krajumi.351575 | geoserver_krajumi.351690 | geoserver_krajumi.734537 | geoserver_krajumi.877490 | geoserver_pases_krajumu_sadalijumi.398624,LV0961694
+2016-172-8,date or material,ķirmenieku dadžu,ķirmeniekudadžu,K11461,K11461,Kūdra A,passport,K11461,geoserver_krajumi.349794 | geoserver_krajumi.351572 | geoserver_pases_krajumu_sadalijumi.398371,LV0840262
+2016-173-8,name,geidas,geidas,K16813,K16813,Kūdra N,passport,K16813,geoserver_krajumi.351754 | geoserver_pases_krajumu_sadalijumi.398445,LV0941876
+2016-175-6,date or material,sīļu,sīļu,K14756 | K16836,K16836,Kūdra A,reserve,K16836,geoserver_krajumi.351608,LV0900278
+2016-176-3,name,strēļu ēgeru slocenes,strēļuēgeruslocenes,,,Kūdra A,no matching point name,,,
+2016-177-4,name,knovu,knovu,K16245,K16245,Kūdra A,Kūdra A lacks an eligible reserve area,,,
+2017-34-6,name,kalnciems ii,kalnciemsii,B1865 | B21,B1865 | B21,Dolomīts A,licence,B21,geoserver_krajumi.724903 | geoserver_pases_krajumu_sadalijumi.398096,LV0540286
+2017-35-6,name,lauciņi,lauciņi,B15 | B2298,B2298,Dolomīts A,reserve,B2298,geoserver_krajumi.336853,LV0741448
+2017-39-3,name,bāle bērziņi,bālebērziņi2,B2109,B2109,Kvarca smilts A,sector,B2109,geoserver_licencu_apjomi.867319 | geoserver_pases_krajumu_sadalijumi.397052,LV0964762
+2017-41-3,date or material,aizkraukle kreisais krasts,aizkrauklekreisaiskrasts,B52,B52,Smilts-grants A,Smilts-grants A lacks an eligible reserve area,,,
+2017-42-3,zero,grantiņi,grantiņi,B2066 | B2275 | B2284 | B2609,B2284,,zero debit,,,
+2017-42-5,place,kalna ruņģi,kalnaruņģi,B2355,,Smilts-grants N,jurisdiction,,,
+2017-43-4,name,kloneiši,kloneiši,B244,B244,Smilts-grants A,Smilts-grants A outside with no overlapping passport for year,,,
+2017-47-5,place,zīleskalns,zīleskalns,B2357,,Smilts A,jurisdiction,,,
+2017-52-3,name,vītolēni i,vītolēnii,B1197,B1197,Smilts A,Smilts A lacks an eligible reserve area,,,
+2017-52-5,name,priežukalni,priežukalni,,,Smilts A,no matching point name,,,
+2017-52-8,name,laimdotas,laimdotas,B2004,B2004,Smilts A,Smilts A lacks an eligible reserve area,,,
+2017-64-5,date or material,čiksti,čiksti,B1735,B1735,Smilts-grants A | Smilts A,Smilts-grants A lacks an eligible reserve area + Smilts A lacks an eligible reserve area,,,
+2017-68-7,name,uplandi,uplandi,,,Smilts-grants A | Smilts A,no matching point name,,,
+2017-71-5,name,deviņzieda kalns,deviņziedukalns,B482,B482,Smilts-grants A | Smilts A,limit,B482,geoserver_limitu_apjomi.188574 | geoserver_limitu_apjomi.188575,LV0380256
+2017-71-6,date or material,rubuļeva,rubuļeva,B1221,B1221,Smilts-grants A | Smilts A,reserve,B1221,geoserver_krajumi.332319 | geoserver_krajumi.332321 | geoserver_krajumi.507382150 | geoserver_krajumi.507382152 | geoserver_krajumi.821475 | geoserver_krajumi.821477,LV0380248
+2017-72-4,name,gobas 1990 g,gobas1990g,B1793,B1793,Smilts A,reserve,B1793,geoserver_krajumi.338321,LV0964746
+2017-72-5,date or material,švākas,švākas,B1184,B1184,Smilts-grants A | Smilts A,passport,B1184,geoserver_krajumi.1009067 | geoserver_krajumi.1009080 | geoserver_krajumi.335018 | geoserver_krajumi.335019 | geoserver_pases_krajumu_sadalijumi.398160,LV0967148
+2017-78-5,name,krūziņi,krūziņi,,,Smilts-grants A | Smilts A,no matching point name,,,
+2017-79-6,date or material,garkalne,garkalne,B162,B162,Smilts-grants A | Smilts A,passport,B162,geoserver_krajumi.735931 | geoserver_krajumi.735933 | geoserver_krajumi.736018 | geoserver_krajumi.736020 | geoserver_krajumi.949969 | geoserver_krajumi.949974 | geoserver_pases_krajumu_sadalijumi.398111 | geoserver_pases_krajumu_sadalijumi.398112,LV0806000
+2017-82-6,date or material,ranka,ranka,B609,B609,Smilts-grants A | Smilts A,Smilts-grants A lacks an eligible reserve area + Smilts A lacks an eligible reserve area,,,
+2017-84-4,date or material,censoņi 1,censoņi1,B2790,B2790,Smilts-grants A | Smilts A,passport,B2790,geoserver_krajumi.727877 | geoserver_krajumi.727879 | geoserver_krajumi.727881 | geoserver_krajumi.727883 | geoserver_krajumi.727885 | geoserver_krajumi.727887 | geoserver_pases_krajumu_sadalijumi.397828 | geoserver_pases_krajumu_sadalijumi.397829 | geoserver_pases_krajumu_sadalijumi.397830,LV0440890
+2017-88-4,name,rūķīši jēkabpils rajons,rūķīšijēkabpilsrajons,,,Smilts-grants A | Smilts A,no matching point name,,,
+2017-92-4,date or material,ievkalni,ievkalni,B2791,B2791,Smilts-grants A | Smilts A,passport,B2791,geoserver_krajumi.335791 | geoserver_krajumi.335793 | geoserver_pases_krajumu_sadalijumi.397702,LV0620260
+2017-96-4,name,īsiņi 2006 g,īsiņi2006gads,B2330,B2330,Smilts-grants A,passport,B2330,geoserver_krajumi.758526 | geoserver_krajumi.758783 | geoserver_krajumi.758787 | geoserver_krajumi.758789 | geoserver_pases_krajumu_sadalijumi.398557,LV0741044
+2017-96-5,date or material,jaunjelgavas 1 meža kvartāls,jaunjelgavas1mežakvartāls,B2730,B2730,Smilts-grants A | Smilts A,passport,B2730,geoserver_krajumi.335776 | geoserver_krajumi.335778 | geoserver_pases_krajumu_sadalijumi.873551 | geoserver_pases_krajumu_sadalijumi.873553,LV0741044
+2017-97-5,name,grantsbedres,grantsbedres,B1993,B1993,Smilts-grants A | Smilts A,passport,B1993,geoserver_krajumi.333237 | geoserver_krajumi.734825 | geoserver_pases_krajumu_sadalijumi.398190 | geoserver_pases_krajumu_sadalijumi.398191 | geoserver_pases_krajumu_sadalijumi.398192,LV0800870
+2017-97-6,name,lauciņi,lauciņi,B15 | B2298,B2298,Smilts-grants A,reserve,B2298,geoserver_krajumi.336854,LV0741448
+2017-101-6,place,saules iela,saulesiela,B2575,,Smilts-grants A,jurisdiction,,,
+2017-102-3,name,vidus zemturi,viduszemturi,B2331,B2331,Smilts A,reserve,B2331,geoserver_krajumi.337458,LV0700270
+2017-105-6,place,meņģele,meņģele,B2190,,Smilts A,jurisdiction,,,
+2017-106-6,place,skudras,skudras,B151 | B2101 | B306,B2101,Smilts A,passport,B2101,geoserver_krajumi.333826 | geoserver_pases_krajumu_sadalijumi.398680,LV0740292
+2017-107-4,name,smilgas,smilgas,B17503 | B2064,B2064,Smilts A,Smilts A lacks an eligible reserve area,,,
+2017-113-6,name,ismeri lipuški 1990 g,ismerilipuški1990g,B1880,B1880,Smilts-grants A,reserve,B1880,geoserver_krajumi.332107,LV0780276
+2017-114-5,place,lipuški,lipuški,B2657 | B273,B2657,Smilts-grants A | Smilts A,Smilts-grants A lacks an eligible reserve area + Smilts A lacks an eligible reserve area,,,
+2017-119-4,name,ridāji,ridāji,B2398,B2398,Smilts-grants A | Smilts A,reserve,B2398,geoserver_krajumi.338170 | geoserver_krajumi.338171,LV0661435
+2017-119-6,zero,armēņi,armēņi,B2795,B2795,,zero debit,,,
+2017-122-5,name,mazie kangari ii,maziekangari2,B809,B809,Smilts-grants A | Smilts A,renamed,B809,geoserver_krajumi.1605301 | geoserver_krajumi.1605316 | geoserver_krajumi.1605374 | geoserver_krajumi.1605414 | geoserver_pases_krajumu_sadalijumi.987123,LV0801642
+2017-124-5,date or material,lankaskalns,lankaskalns,B1128,B1128,Smilts-grants A | Smilts A,reserve,B1128,geoserver_krajumi.839744 | geoserver_krajumi.839746 | geoserver_krajumi.839793 | geoserver_krajumi.839795 | geoserver_pases_krajumu_sadalijumi.397745,LV0941674
+2017-124-6,date or material,paltnieki,paltnieki,B1814,B1814,Smilts-grants A | Smilts A,Smilts-grants A lacks an eligible reserve area + Smilts A lacks an eligible reserve area,,,
+2017-125-5,name,akmeņlauki,akmeņlauki,B2977,,Smilts-grants A | Smilts A,jurisdiction,,,
+2017-126-6,name,lāčkalni,lāčkalni,,,Smilts-grants A | Smilts A,no matching point name,,,
+2017-127-4,name,vecāpas,vecāpas,B2327,B2327,Smilts-grants A,reserve,B2327,geoserver_krajumi.337445,LV0880254
+2017-127-6,name,kažoki 1992 g,kažoki1992g,,,Smilts A,no matching point name,,,
+2017-132-4,name,omuļi,omuļi,B1118,B1118,Smilts-grants A,reserve,B1118,geoserver_krajumi.335541 | geoserver_krajumi.878858,LV0940252
+2017-137-4,zero,vaivari vaivariņi,vaivarivaivariņi,B2272,B2272,,zero debit,,,
+2017-140-5,date or material,morozi,morozi,B1679,B1679,Smilts-grants A | Smilts N,reserve,B1679,geoserver_krajumi.330860 | geoserver_krajumi.331628 | geoserver_krajumi.868369 | geoserver_krajumi.88684683 | geoserver_krajumi.892201 | geoserver_krajumi.892208,LV0681864
+2017-143-3,date or material,vaiti,vaiti,B2287,B2287,Aleirīts A,passport,B2287,geoserver_krajumi.336812 | geoserver_pases_krajumu_sadalijumi.398247,LV0460894
+2017-145-3,name,aizkraukle s,aizkraukles,K16821,K16821,Kūdra A,passport,K16821,geoserver_krajumi.350227 | geoserver_krajumi.351011 | geoserver_krajumi.351731 | geoserver_krajumi.880667 | geoserver_krajumi.919189 | geoserver_krajumi.919844 | geoserver_krajumi.919857 | geoserver_krajumi.991619 | geoserver_pases_krajumu_sadalijumi.397545,LV0320244
+2017-146-6,name,siguldas,siguldas,,,Kūdra A,no matching point name,,,
+2017-148-4,place,lutinānu,lutinānu,K16857,,Kūdra A,jurisdiction,,,
+2017-162-4,place,rūjas,rūjas,B17838 | K16819,K16819,Kūdra A,passport,K16819,geoserver_krajumi.351575 | geoserver_krajumi.351690 | geoserver_krajumi.734537 | geoserver_krajumi.877490 | geoserver_pases_krajumu_sadalijumi.398624,LV0961694
+2017-163-6,name,lejasbrīvni eki,lejasbrīvnieki,BK2910,BK2910,Kūdra N,reserve,BK2910,geoserver_krajumi.740261,LV0801231
+2017-164-5,date or material,ķirmenieku dadžu,ķirmeniekudadžu,K11461,K11461,Kūdra A,passport,K11461,geoserver_krajumi.349794 | geoserver_krajumi.351572 | geoserver_pases_krajumu_sadalijumi.398371,LV0840262
+2017-167-4,date or material,sīļu,sīļu,K14756 | K16836,K16836,Kūdra A,reserve,K16836,geoserver_krajumi.351608,LV0900278
+2017-167-5,name,strēļu ēgeru slocenes,strēļuēgeruslocenes,,,Kūdra A,no matching point name,,,
+2017-168-5,name,knovu,knovu,K16245,K16245,Kūdra A,Kūdra A lacks an eligible reserve area,,,
+2018-35-5,name,kalnciems ii,kalnciemsii,B1865 | B21,B1865 | B21,Dolomīts A,licence,B21,geoserver_krajumi.724903 | geoserver_pases_krajumu_sadalijumi.398786,LV0540286
+2018-40-3,name,bāle bērziņi,bālebērziņi2,B2109,B2109,Kvarca smilts A,sector,B2109,geoserver_licencu_apjomi.867319 | geoserver_pases_krajumu_sadalijumi.397052,LV0964762
+2018-42-7,place,kalna ruņģi,kalnaruņģi,B2355,,Smilts-grants N,jurisdiction,,,
+2018-43-5,name,kloneiši,kloneiši,B244,B244,Smilts-grants A,Smilts-grants A outside with no overlapping passport for year,,,
+2018-43-7,zero,ķeikas,ķeikas,B2050,B2050,,zero debit,,,
+2018-51-5,name,vītolēni i,vītolēnii,B1197,B1197,Smilts A,Smilts A lacks an eligible reserve area,,,
+2018-51-7,name,priežukalni,priežukalni,,,Smilts A,no matching point name,,,
+2018-66-4,name,uplandi,uplandi,,,Smilts-grants A | Smilts A,no matching point name,,,
+2018-69-4,name,deviņzieda kalns,deviņziedukalns,B482,B482,Smilts-grants A | Smilts A,limit,B482,geoserver_limitu_apjomi.188574 | geoserver_limitu_apjomi.188575,LV0380256
+2018-70-4,date or material,švākas,švākas,B1184,B1184,Smilts-grants A | Smilts A,passport,B1184,geoserver_krajumi.1009067 | geoserver_krajumi.1009080 | geoserver_krajumi.335018 | geoserver_krajumi.335019 | geoserver_pases_krajumu_sadalijumi.398160,LV0967148
+2018-75-7,name,krūziņi,krūziņi,,,Smilts-grants A | Smilts A,no matching point name,,,
+2018-80-6,name,luķes 2011 g,luķes2011g,,,Smilts-grants A | Smilts A,no matching point name,,,
+2018-90-4,date or material,ievkalni,ievkalni,B2791,B2791,Smilts-grants A | Smilts A,passport,B2791,geoserver_krajumi.335791 | geoserver_krajumi.335793 | geoserver_pases_krajumu_sadalijumi.397702,LV0620260
+2018-92-5,name,īsiņi 2006 g,īsiņi2006gads,B2330,B2330,Smilts-grants A | Smilts A,passport,B2330,geoserver_krajumi.758526 | geoserver_krajumi.758528 | geoserver_krajumi.758783 | geoserver_krajumi.758785 | geoserver_krajumi.758787 | geoserver_krajumi.758789 | geoserver_krajumi.758791 | geoserver_pases_krajumu_sadalijumi.398557,LV0741044
+2018-93-5,name,grantsbedres,grantsbedres,B1993,B1993,Smilts-grants A | Smilts A,passport,B1993,geoserver_krajumi.333237 | geoserver_krajumi.734825 | geoserver_pases_krajumu_sadalijumi.398190 | geoserver_pases_krajumu_sadalijumi.398191 | geoserver_pases_krajumu_sadalijumi.398192,LV0800870
+2018-98-4,place,saules iela,saulesiela,B2575,,Smilts-grants A,jurisdiction,,,
+2018-98-7,date or material,dauģēni,dauģēni,B1218,B1218,Smilts A,reserve,B1218,geoserver_krajumi.330590 | geoserver_krajumi.330591 | geoserver_krajumi.330593 | geoserver_krajumi.333863 | geoserver_krajumi.336688 | geoserver_krajumi.336690 | geoserver_krajumi.880859 | geoserver_krajumi.880889,LV0961031
+2018-101-4,place,meņģele,meņģele,B2190,,Smilts A,jurisdiction,,,
+2018-107-5,name,ismeri lipuški 1990 g,ismerilipuški1990g,B1880,B1880,Smilts-grants A | Smilts A,reserve,B1880,geoserver_krajumi.332107 | geoserver_krajumi.332109,LV0780276
+2018-108-3,place,lipuški,lipuški,B2657 | B273,B2657,Smilts-grants A | Smilts A,Smilts-grants A lacks an eligible reserve area + Smilts A lacks an eligible reserve area,,,
+2018-110-4,date or material,zīlāni,zīlāni,B719,B719,Smilts-grants A,passport,B719,geoserver_krajumi.1064738 | geoserver_krajumi.1064761 | geoserver_krajumi.1064765 | geoserver_krajumi.1064767 | geoserver_krajumi.1064789 | geoserver_krajumi.1064795 | geoserver_krajumi.331550 | geoserver_pases_krajumu_sadalijumi.398134 | geoserver_pases_krajumu_sadalijumi.398135 | geoserver_pases_krajumu_sadalijumi.398137 | geoserver_pases_krajumu_sadalijumi.398138 | geoserver_pases_krajumu_sadalijumi.398139 | geoserver_pases_krajumu_sadalijumi.398141 | geoserver_pases_krajumu_sadalijumi.398142,LV0766370
+2018-112-5,place,unguriņi,unguriņi,B1205,,Smilts-grants A | Smilts A,jurisdiction,,,
+2018-115-6,name,mazie kangari ii,maziekangari2,B809,B809,Smilts A,renamed,B809,geoserver_krajumi.1605316 | geoserver_krajumi.1605414 | geoserver_pases_krajumu_sadalijumi.398810 | geoserver_pases_krajumu_sadalijumi.987123,LV0801642
+2018-117-5,date or material,lankaskalns,lankaskalns,B1128,B1128,Smilts-grants A | Smilts A,reserve,B1128,geoserver_krajumi.839744 | geoserver_krajumi.839746 | geoserver_krajumi.839793 | geoserver_krajumi.839795 | geoserver_pases_krajumu_sadalijumi.397745,LV0941674
+2018-118-4,name,akmeņlauki,akmeņlauki,B2977,,Smilts-grants A | Smilts A,jurisdiction,,,
+2018-119-4,name,lāčkalni,lāčkalni,,,Smilts-grants A | Smilts A,no matching point name,,,
+2018-132-5,date or material,morozi,morozi,B1679,B1679,Smilts-grants A | Smilts N,reserve,B1679,geoserver_krajumi.330860 | geoserver_krajumi.331628 | geoserver_krajumi.868369 | geoserver_krajumi.88684683 | geoserver_krajumi.892201 | geoserver_krajumi.892208,LV0681864
+2018-132-6,date or material,naumki ii,naumkiii,B1665,B1665,Smilts A,Smilts A lacks an eligible reserve area,,,
+2018-133-4,name,šuškova i,šuškovai,B1520,B1520,Smilts-grants N,passport,B1520,geoserver_krajumi.338562 | geoserver_pases_krajumu_sadalijumi.398818,LV0681884
+2018-140-5,name,cerības atvk problēma,cerībasatvkproblēma,,,Kūdra A,no matching point name,,,
+2018-140-6,name,ērgļu atvk problēma,ērgļuatvkproblēma,,,Kūdra A,no matching point name,,,
+2018-141-4,place,lutinānu,lutinānu,K16857,,Kūdra A,jurisdiction,,,
+2018-155-4,place,rūjas,rūjas,B17838 | K16819,K16819,Kūdra A,passport,K16819,geoserver_krajumi.351575 | geoserver_krajumi.351690 | geoserver_krajumi.734537 | geoserver_krajumi.877490 | geoserver_pases_krajumu_sadalijumi.398624,LV0961694
+2018-155-7,name,lejasbrīvnie ki,lejasbrīvnieki,BK2910,BK2910,Kūdra N,reserve,BK2910,geoserver_krajumi.740261,LV0801231
+2018-156-6,date or material,ķirmenieku dadžu,ķirmeniekudadžu,K11461,K11461,Kūdra A,passport,K11461,geoserver_krajumi.349794 | geoserver_krajumi.351572 | geoserver_pases_krajumu_sadalijumi.398371,LV0840262
+2018-157-7,name,geidas,geidas,K16813,K16813,Kūdra N,passport,K16813,geoserver_krajumi.351754 | geoserver_pases_krajumu_sadalijumi.398445,LV0941876
+2018-159-6,date or material,sīļu,sīļu,K14756 | K16836,K16836,Kūdra A,reserve,K16836,geoserver_krajumi.351608,LV0900278
+2018-160-4,name,strēļu ēgeru slocenes,strēļuēgeruslocenes,,,Kūdra A,no matching point name,,,
+2018-161-5,name,knovu,knovu,K16245,K16245,Kūdra A,Kūdra A lacks an eligible reserve area,,,
