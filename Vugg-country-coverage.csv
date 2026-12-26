@@ -67,7 +67,7 @@ EG,Egypt,Egypt,166,0,MRDS 134 · AFR 25 · PH 6 · WU 1,Multiple inventories,cou
 SV,El Salvador,El Salvador,10,0,MRDS 8 · LAC 2,Multiple inventories,country-list,10,2,2,0,2
 GQ,Equatorial Guinea,,0,0,,No rows,country-list,0,0,0,0,0
 ER,Eritrea,Eritrea,2,0,AFR 2,Single inventory,country-list,6,6,9,0,6
-EE,Estonia,Estonia,7,0,EUR 4 · MRDS 2 · PH 1,Multiple inventories,country-list,7,11,12,0,11
+EE,Estonia,Estonia,617,0,EGT 610 · EUR 4 · MRDS 2 · PH 1,Multiple inventories,country-list,609,11,12,0,11
 SZ,Eswatini,Swaziland,11,0,MRDS 7 · AFR 4,Multiple inventories,country-list,11,10,10,0,10
 ET,Ethiopia,Ethiopia,45,0,AFR 34 · MRDS 11,Multiple inventories,country-list,41,32,51,0,32
 FK,Falkland Islands (Malvinas),,0,0,,No rows,country-list,0,0,0,0,0
@@ -180,7 +180,7 @@ PT,Portugal,Portugal,882,3,PTQ 851 · MRDS 16 · EUR 12 · WU 2 · WQC 1,Multipl
 PR,Puerto Rico,Puerto Rico,6,0,PH 6,Single inventory,country-list,517,0,0,0,0
 QA,Qatar,Qatar,1,1,GAZ 1,Single inventory,country-list,1,5,6,0,5
 RO,Romania,Romania,34,0,EUR 18 · WQC 11 · MRDS 5,Multiple inventories,country-list,35,97,106,0,97
-RU,Russian Federation,Russia,997,1,MRDS 607 · NEU 177 · NEA 107 · WU 72 · PH 22 · WQC 9 · KUK 3,Multiple inventories,country-list,1000,189,230,0,189
+RU,Russian Federation,Russia,997,1,MRDS 607 · NEU 177 · NEA 107 · WU 72 · PH 22 · WQC 9 · KUK 3,Multiple inventories,country-list,1002,189,230,0,189
 RW,Rwanda,Rwanda,26,0,AFR 25 · MRDS 1,Multiple inventories,country-list,28,30,34,0,30
 RE,Réunion,Réunion,24,21,IGN 24,Single inventory,country-list,16,11,11,0,11
 BL,Saint Barthélemy,,0,0,,No rows,country-list,0,0,0,0,0

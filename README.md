@@ -6,6 +6,12 @@ Spin the globe by dragging. Zoom with the wheel or two fingers. Gold dots show o
 
 [Rock Bot’s roadmap](ROADMAP.md) describes a future atlas of geological arguments, with a hypothesis workbench and linked geological, evidence and model timelines.
 
+## Estonia · nineteen years of extraction
+
+[Follow Otisaare through the reports](https://syntaxswine.github.io/mineral-globe/#estonia/area/EGT-17565) or [search 19,716 entries](https://syntaxswine.github.io/mineral-globe/#estonia/entry/18657). Of 915 areas in the Estonian survey register, 610 link to reported extraction and 305 remain off the globe. The reports include older workings whose positions are still unknown. A printed [0,0 at Käina II](https://syntaxswine.github.io/mineral-globe/#estonia/entry/3581) means less than 0.05 thousand tonnes. A blank gives no amount.
+
+[Compare 13 historical mine inventories](https://syntaxswine.github.io/mineral-globe/#estonia/plans) and their missing plan sheets. At [Kalana](https://syntaxswine.github.io/mineral-globe/#estonia/kalana), vein calcite and early sphalerite have overlapping homogenization temperatures. The reported salinities depend on host, method and reference salt. [Reproduce the checks](Vugg-methods.md#estonia).
+
 ## Finland and Åland
 
 [Inspect a mine](https://syntaxswine.github.io/mineral-globe/#finland/mine/GTK-159), [compare 26 possible overlaps](https://syntaxswine.github.io/mineral-globe/#finland/nearby) or [follow the Södö iron workings](https://syntaxswine.github.io/mineral-globe/#finland/islands/AXH-1277). GTK contributes 214 mine IDs and Åland’s heritage register adds three historical extraction areas. The records retain reported products, deposit geology, conflicts between map layers and projects with no evidence of extraction.
@@ -86,7 +92,7 @@ Eleven surveys from **Bundesamt für Landestopografie swisstopo** and Georesourc
 
 ## Mining land and named operations
 
-[Explore satellite footprints](https://syntaxswine.github.io/mineral-globe/#footprints) or start with the [country comparison](https://syntaxswine.github.io/mineral-globe/#coverage). Tang & Werner mapped pits, waste rock, ponds and processing land. Of 74,548 original polygons, 73,913 passed our geometry and size screen. **69,750 have no public inventory position strictly inside.** Use this filter to look for gaps. One operation can have many outlines. A point just outside can still describe the same mine.
+[Explore satellite footprints](https://syntaxswine.github.io/mineral-globe/#footprints) or start with the [country comparison](https://syntaxswine.github.io/mineral-globe/#coverage). Tang & Werner mapped pits, waste rock, ponds and processing land. Of 74,548 original polygons, 73,913 passed our geometry and size screen. **69,746 have no public inventory position strictly inside.** Use this filter to look for gaps. One operation can have many outlines. A point just outside can still describe the same mine.
 
 - [Gold Ridge, Solomon Islands](https://syntaxswine.github.io/mineral-globe/#mine/SB-1) connects both USGS commodity rows to the operator’s plant coordinate. Compare the [nearby footprint](https://syntaxswine.github.io/mineral-globe/#mine/TW-17386) and two later overprints on early quartz, pyrite and gold.
 - [Guinea-Bissau](https://syntaxswine.github.io/mineral-globe/#mine/TW-57521) has one map lead. The Farim project report uses two UTM zones. The test pit and camp plans would help identify the land.
@@ -236,7 +242,7 @@ Open **Check precursor broths** and pick a scenario. Every initial field has a f
 
 ## Coverage
 
-The public snapshot includes **287,357 mine and quarry records**, of which **138,494** carry an identified geographic label other than United States, including separately listed territories. One has no country. Survey coverage is uneven. Records can overlap across inventories. An abandoned or historic working may lack evidence of production. Blank commodities and dates remain unknown.
+The public snapshot includes **287,967 mine and quarry records**, of which **139,104** carry an identified geographic label other than United States, including separately listed territories. One has no country. Survey coverage is uneven. Records can overlap across inventories. An abandoned or historic working may lack evidence of production. Blank commodities and dates remain unknown.
 
 There are **280 reviewed growth observations across 134 mineral pairs and 52 records**. Each arrow has a local scope. A plus sign leaves the order unresolved. Some claims share a source passage. The 529 growth links include 245 rows with an identifiable host stage. Trapping can occur after host growth. No simulator recipes were changed.
 
