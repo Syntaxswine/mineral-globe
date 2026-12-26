@@ -1,0 +1,20 @@
+﻿id,reported_lon,east_test,lat,code,county,inside_county,inside_land,decision
+6600006,-144.834167,144.834167,13.461667,GU,010,True,False,facility
+6600010,-144.919722,144.919722,13.548889,GU,010,True,True,county mismatch
+6600011,-144.887222,144.887222,13.511944,GU,010,True,True,county mismatch
+6600012,-144.8525,144.8525,13.611111,GU,010,True,True,county mismatch
+6600013,-144.899167,144.899167,13.525,GU,010,True,True,county mismatch
+6600015,-144.826667,144.826667,13.455833,GU,010,True,False,county mismatch
+6600017,-144.823611,144.823611,13.697222,GU,010,False,False,county mismatch
+6600018,-144.899167,144.899167,13.523333,GU,010,True,True,county mismatch
+6600020,-144.774167,144.774167,13.485,GU,010,True,True,county mismatch
+6600024,-144.829167,144.829167,13.501111,GU,010,True,True,county mismatch
+6900001,-145.748611,145.748611,15.115833,MP,085,False,False,county mismatch
+6900002,-145.649722,145.649722,14.996389,MP,120,True,True,county mismatch
+6900003,-145.727222,145.727222,15.111667,MP,110,True,True,county mismatch
+6900004,-145.796389,145.796389,15.258056,MP,110,True,True,county mismatch
+6900005,-145.724444,145.724444,15.157778,MP,085,False,True,county mismatch
+6900007,-145.728889,145.728889,15.157778,MP,110,True,True,county mismatch
+6900008,-145.260278,145.260278,14.169722,MP,100,True,True,county mismatch
+6900011,-145.794167,145.794167,15.256944,MP,110,True,True,county mismatch
+6900015,-145.796944,145.796944,15.258333,MP,110,True,True,county mismatch

@@ -330,6 +330,16 @@
 !/Vugg-Zbudza.json
 !/Vugg-Area-surveys.csv
 !/Vugg-Areas.md
+!/Vugg-MSHA.csv
+!/Vugg-MSHA-longitudes.csv
+!/Vugg-MSHA-years.csv.gz
+!/Vugg-Kyrgyzstan.csv
+!/Vugg-Tien-Shan.json
+!/Vugg-Registers.md
+!/source/occurrences/msha.py
+!/source/occurrences/steppe.py
+!/source/occurrences/mine_records.js
+!/source/occurrences/check_registers.py
 !/Vugg-Urals.json
 !/source/occurrences/area_surveys.py
 !/source/occurrences/areas.js

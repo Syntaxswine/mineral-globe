@@ -427,7 +427,7 @@ def check():
     facilities=list(table('Vugg-facilities.csv'))
     codes={v['site_id']for v in facilities if v['map_status']=='mapped'}
     held={v['site_id'] for v in facilities if v['map_status']!='mapped'}
-    assert len(facilities)==3519 and len(codes)==3221 and 'LAC-288' in held and len(held)==5 and not codes&held
+    assert len(facilities)==3519 and len(codes)==3220 and {'LAC-288','NEU-258'}<=held and len(held)==6 and not codes&held
     assert len({(v['site_id'],v['row'])for v in facilities})==len(facilities)
     assert {v['id']for v in table('Vugg-mine-review.csv')}>=held
     assert {v['id']for v in table('Vugg-mines.csv')if v['source'] in ('AFR','NEU','ASI','EUR','MEA','LAC')}==codes
@@ -470,7 +470,9 @@ def check():
     assert sum(v[3]=='Antarctica' for v in app['family'])==18
     assert sum(v[5]=='Erebus'for v in app['papers'])==1
     assert sum(v['country']=='Antarctica' and v['mineral']=='fluorite' for v in table('Vugg-association-members.csv'))==2
-    assert not any(float(v['latitude'])<-60 for v in table('Vugg-mines.csv'))
+    south=[v for v in table('Vugg-mines.csv') if float(v['latitude'])<-60]
+    assert {v['id'] for v in south}=={f'AQP-{i}' for i in range(1,12)}
+    assert all(v['source']=='AQP' and not v['primary_commodity'] and not v['secondary_or_facility_products'] for v in south)
     entries=list(table('Vugg-Peru-production.csv'))
     assert len(entries)==len({(v['site_id'],v['source_line'])for v in entries})==146
     assert len({v['site_id'] for v in entries})==68

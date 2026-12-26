@@ -119,7 +119,7 @@ KI,Kiribati,Kiribati,2,0,PH 2,Single inventory,country-list,1,0,0,0,0
 KP,"Korea, Democratic People's Republic of","Korea, North",69,0,WQC 46 · ASI 18 · MRDS 5,Multiple inventories,country-list,67,36,43,0,36
 KR,"Korea, Republic of","Korea, South",115,0,MRDS 91 · WQC 11 · ASI 7 · NEA 6,Multiple inventories,country-list,104,33,38,0,33
 KW,Kuwait,Kuwait,5,0,ARE 5,Single inventory,country-list,5,0,0,0,0
-KG,Kyrgyzstan,Kyrgyzstan,31,0,NEU 24 · MRDS 5 · WU 2,Multiple inventories,country-list,31,14,21,0,14
+KG,Kyrgyzstan,Kyrgyzstan,31,0,NEU 23 · MRDS 5 · WU 2 · KTR 1,Multiple inventories,country-list,31,14,21,1,13
 LA,Lao People's Democratic Republic,Laos,60,0,MRDS 38 · ASI 21 · WU 1,Multiple inventories,country-list,56,39,45,0,39
 LV,Latvia,Latvia,14,0,LV 14,Single inventory,country-list,14,33,33,14,19
 LB,Lebanon,Lebanon,5,5,GAZ 5,Single inventory,country-list,5,5,5,0,5
@@ -141,7 +141,7 @@ MQ,Martinique,Martinique,16,15,IGN 16,Single inventory,country-list,16,0,0,0,0
 MR,Mauritania,Mauritania,17,1,AFR 7 · MRDS 7 · WU 2 · PH 1,Multiple inventories,country-list,17,11,13,0,11
 MU,Mauritius,Mauritius,1,0,MUS 1,Single inventory,country-list,1,8,8,0,8
 YT,Mayotte,Mayotte,16,13,IGN 13 · YTQ 3,Multiple inventories,country-list,16,0,0,0,0
-MX,Mexico,Mexico,1575,1,MRDS 1489 · WU 35 · LAC 31 · PH 19 · WQC 1,Multiple inventories,country-list,1580,98,124,0,98
+MX,Mexico,Mexico,1575,1,MRDS 1489 · WU 35 · LAC 31 · PH 19 · WQC 1,Multiple inventories,country-list,1588,98,124,0,98
 FM,"Micronesia, Federated States of","Micronesia, Federated States of",1,0,PH 1,Single inventory,country-list,1,0,0,0,0
 MD,"Moldova, Republic of",Moldova,2,0,NEU 2,Single inventory,country-list,1,4,7,0,4
 MC,Monaco,,0,0,,No rows,country-list,1,0,0,0,0
@@ -177,7 +177,7 @@ PH,Philippines,Philippines,192,0,MRDS 155 · ASI 29 · WU 7 · WQC 1,Multiple in
 PN,Pitcairn,Pitcairn,1,0,ARE 1,Single inventory,country-list,0,0,0,0,0
 PL,Poland,Poland,7399,0,PGI 7342 · EUR 37 · MRDS 14 · WU 3 · PL 1 · PH 1 · WQC 1,Multiple inventories,country-list,7381,17,26,0,17
 PT,Portugal,Portugal,882,3,PTQ 851 · MRDS 16 · EUR 12 · WU 2 · WQC 1,Multiple inventories,country-list,881,21,28,0,21
-PR,Puerto Rico,Puerto Rico,6,0,PH 6,Single inventory,country-list,517,0,0,0,0
+PR,Puerto Rico,Puerto Rico,58,0,MSH 52 · PH 6,Multiple inventories,country-list,569,0,0,0,0
 QA,Qatar,Qatar,1,1,GAZ 1,Single inventory,country-list,1,5,6,0,5
 RO,Romania,Romania,34,0,EUR 18 · WQC 11 · MRDS 5,Multiple inventories,country-list,35,97,106,0,97
 RU,Russian Federation,Russia,997,1,MRDS 607 · NEU 177 · NEA 107 · WU 72 · PH 22 · WQC 9 · KUK 3,Multiple inventories,country-list,1002,189,230,0,189
@@ -233,7 +233,7 @@ UG,Uganda,Uganda,19,1,AFR 10 · MRDS 7 · PH 2,Multiple inventories,country-list
 UA,Ukraine,Ukraine,76,0,MRDS 29 · NEU 27 · WU 12 · WQC 5 · SLT 3,Multiple inventories,country-list,86,35,36,0,35
 AE,United Arab Emirates,United Arab Emirates,3,0,MEA 3,Single inventory,country-list,3,13,13,0,13
 GB,United Kingdom,United Kingdom,1543,628,WLS 1459 · EUR 42 · MRDS 32 · WQC 10,Multiple inventories,country-list,1512,449,455,0,449
-US,United States,United States,148862,36,MRDS 148665 · WU 169 · PH 28,Multiple inventories,country-list,147851,0,0,0,0
+US,United States,United States,179368,50,MRDS 148665 · MSH 30506 · WU 169 · PH 28,Multiple inventories,country-list,178332,0,0,0,0
 UM,United States Minor Outlying Islands,United States Minor Outlying Islands,4,0,GAZ 4,Single inventory,country-list,0,0,0,0,0
 UY,Uruguay,Uruguay,218,0,MRDS 216 · LAC 2,Multiple inventories,country-list,229,8,8,0,8
 UZ,Uzbekistan,Uzbekistan,57,0,NEU 39 · MRDS 18,Multiple inventories,country-list,55,37,43,0,37
@@ -241,7 +241,7 @@ VU,Vanuatu,Vanuatu,1,0,MRDS 1,Single inventory,country-list,1,0,0,0,0
 VE,"Venezuela, Bolivarian Republic of",Venezuela,402,0,MRDS 376 · WQC 13 · LAC 9 · WU 2 · PH 2,Multiple inventories,country-list,400,18,18,0,18
 VN,Viet Nam,Vietnam,54,0,ASI 36 · MRDS 18,Multiple inventories,country-list,52,51,75,0,51
 VG,"Virgin Islands, British","Virgin Islands, British",1,0,ISP 1,Single inventory,country-list,1,0,0,0,0
-VI,"Virgin Islands, U.S.",,0,0,,No rows,country-list,4,0,0,0,0
+VI,"Virgin Islands, U.S.","Virgin Islands, U.S.",3,0,MSH 3,Single inventory,country-list,7,0,0,0,0
 WF,Wallis and Futuna,,0,0,,No rows,country-list,0,0,0,0,0
 EH,Western Sahara,Western Sahara,1,0,MRDS 1,Single inventory,country-list,0,0,0,0,0
 YE,Yemen,Yemen,5,0,MEA 5,Single inventory,country-list,5,27,36,0,27
