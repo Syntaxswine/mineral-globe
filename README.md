@@ -8,7 +8,11 @@ Spin the globe by dragging. Zoom with the wheel or two fingers. Gold dots show o
 
 ## Water in the quarry
 
-[Read the Cayman and Bermuda case notes](Vugg-island-cases.md). A field visit found machinery working beside water. A closed excavation at the same pond also held water. Follow the difference through 23 source locators, three proposals, overlapping parcels and a depot that retained its quarry name after extraction stopped. These cases add no map points.
+[Explore 11 Cayman quarry areas](https://syntaxswine.github.io/mineral-globe/#shore) and [four exposures in three Bermuda quarries](https://syntaxswine.github.io/mineral-globe/#shore/bermuda). Two separate satellite dates check the Grand Cayman locations. In Bermuda, compare two walls in the same quarry or follow two generations of cement in the Government Quarry section.
+
+[Audit the water trapped in Larga Cave calcite](https://syntaxswine.github.io/mineral-globe/#shore/larga). Of 30 published summaries, 28 can be reproduced arithmetically from individual readings with the same leading sample number. Inspect the two exceptions and [the replay method](Vugg-methods.md#quarry-walls-and-cave-waters). No water isotope reading establishes a broth’s salinity.
+
+[Read the Cayman and Bermuda case notes](Vugg-island-cases.md). A field visit found machinery working beside water. A closed excavation at the same pond also held water. Follow the difference through 23 source locators, three proposals, overlapping parcels and a depot that retained its quarry name after extraction stopped. The proposals remain separate from the mapped areas.
 
 ## Eastern Caribbean
 
@@ -276,7 +280,7 @@ Open **Check precursor broths** and pick a scenario. Every initial field has a f
 
 ## Coverage
 
-The public snapshot includes **288,042 mine and quarry records**, of which **139,179** carry an identified geographic label other than United States, including separately listed territories. One has no country. Survey coverage is uneven. Records can overlap across inventories. An abandoned or historic working may lack evidence of production. Blank commodities and dates remain unknown.
+The public snapshot includes **288,056 mine and quarry records**, of which **139,193** carry an identified geographic label other than United States, including separately listed territories. One has no country. Survey coverage is uneven. Records can overlap across inventories. An abandoned or historic working may lack evidence of production. Blank commodities and dates remain unknown.
 
 There are **280 reviewed growth observations across 134 mineral pairs and 52 records**. Each arrow has a local scope. A plus sign leaves the order unresolved. Some claims share a source passage. The 529 growth links include 245 rows with an identifiable host stage. Trapping can occur after host growth. No simulator recipes were changed.
 

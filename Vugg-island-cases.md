@@ -2,7 +2,7 @@
 
 A field team on Grand Cayman recorded excavators working beside water. Elsewhere beside the same pond, a management plan describes a closed quarry that remains flooded. Water alone cannot tell us when excavation stopped.
 
-**Placement decision.** These [23 source locators](Vugg-island-cases.csv) add no map points. They separate field observations, plans, parcel numbers, proposed quantities and dated administrative decisions. The [coverage table](Vugg-country-coverage.csv) counts mapped records. A zero there can coexist with evidence of extraction here.
+**Placement update.** The [registered Figure 6](Vugg-Shore-cores.csv) and [Bermuda field coordinates](Vugg-Shore-walls.csv) now supply area and wall locations. See the [methods and uncertainty](Vugg-methods.md#quarry-walls-and-cave-waters). No proposal, depot address or unnamed water sample was added as a separate working. The [23 original source locators](Vugg-island-cases.csv) are retained. They separate field observations, plans, parcel numbers, proposed quantities and dated administrative decisions. The [coverage table](Vugg-country-coverage.csv) counts mapped records. A zero there can coexist with evidence of extraction here.
 
 ## Grand Cayman
 
@@ -27,7 +27,7 @@ A field team on Grand Cayman recorded excavators working beside water. Elsewhere
 * The [2005 environment report, printed p. 54, right column](https://planning.gov.bm/wp-content/uploads/2018/11/State-of-the-Environment.pdf#page=77) describes blasting and extraction at Government Quarry in Hamilton Parish, discussing Walsingham limestone and road gravel. [The next page](https://planning.gov.bm/wp-content/uploads/2018/11/State-of-the-Environment.pdf#page=78) also names Wilkinson’s Quarry near Admiral’s Cave. Keep the two names separate. [The waste chapter](https://planning.gov.bm/wp-content/uploads/2018/11/State-of-the-Environment.pdf#page=204) places the Government Quarry recycling project at Bailey’s Bay.
 * The [15 July 2022 ministerial statement](https://www.gov.bm/articles/government-quarry-depot-feasibility-study) describes the depot’s mandate, which includes quarry, fleet, asphalt and recycling functions. A [22 July addendum, R1–R2](https://www2.gov.bm/media/019d84b2-3432-71e2-83fd-e9d639df6f0b#page=1) and [R4–R5](https://www2.gov.bm/media/019d84b2-3432-71e2-83fd-e9d639df6f0b#page=2) explicitly state there was no extraction at the time. The continuing depot name alone cannot establish active quarrying. Neither document fixes the final extraction date.
 
-**Next evidence to seek.** Match the historical working to a dated quarry plan or blasting survey before placing it. An address for the present depot could mark an office or plant.
+**Next evidence to seek.** Seek a dated quarry plan or blasting survey to delimit the historical working around the published fossil exposure. An address for the present depot could mark an office or plant.
 
 ## Replay
 

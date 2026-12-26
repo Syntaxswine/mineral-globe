@@ -309,6 +309,10 @@
 !/Vugg-Island-review.csv
 !/Vugg-island-cases.md
 !/Vugg-island-cases.csv
+!/Vugg-Shore-*.csv
+!/source/occurrences/island_field.py
+!/source/occurrences/island_field.js
+!/source/occurrences/check_island_field.py
 !/source/occurrences/check_island_cases.py
 !/source/occurrences/island_licences.py
 !/source/occurrences/check_island_licences.py

@@ -2,9 +2,9 @@
   "footprints": 73913,
   "footprint_pairs": 11088,
   "separate_openings": 8619,
-  "mine_records": 288042,
-  "positions": 288576,
-  "non_US": 139179,
+  "mine_records": 288056,
+  "positions": 288600,
+  "non_US": 139193,
   "excluded_inventories": [
     "BC",
     "NODD",
@@ -48,7 +48,7 @@
     "Vugg-Kukulbey-mines.csv": "6ef0ab7a625d9ea2284227fb812b8be691507deb3b8c8300183a08cc51016748",
     "Vugg-Bukuka-trace.csv": "1712ab0e7f5c68d081ff5e5a4b2e53ccbc44ddcf7802ed406384c5d6d9934062",
     "Vugg-Kukulbey.csv": "3f32749a3a6305fd40e203719330f812d2db73068fd5511a19816e4d9b385e03",
-    "Vugg-country-coverage.csv": "45b9ad61005ba7e113391850485893f065e9502265afbc5ab7c902bd3f2f8751",
+    "Vugg-country-coverage.csv": "ba83b546678949773d756207a0ed5eab0e466eaba3e4b69bb9c738162a98f5d9",
     "Vugg-Greenland.csv": "f4fed0135f3fdad2580cca4347fe94126a18b4e6a55702ac6245c9461e0e758c",
     "Vugg-Latvia.csv": "539843f6123a5c53c2a7c748ce9fd6b3ba91aedc974f501cdcc880636ac4201c",
     "Vugg-IPIS-sites.csv": "b7859d7ee95df7b772cd68d8cd65b4fb901fc1aecfb1899cd94d789f93457f4d",
@@ -74,6 +74,12 @@
     "Vugg-Island-review.csv": "17eaf5117404622f87a89378df6fd6db1b922f8005b9d2320df3fe7275846e1e",
     "Vugg-Faroes.geojson": "83e8904de7ce7c103e7eb3587ce1a2cb20b05b38efd57fe1e626097371b7a11f",
     "Vugg-Faroes.csv": "68af4c0963fcf0bac77c83baf71528b2c0add73cc266ffa7abc178812f39b83d",
+    "Vugg-Shore-cores.csv": "819cf2a7620fde24637aee3fe88119c1c5f7dfa3c7ee557f46263156849f5343",
+    "Vugg-Shore-controls.csv": "e02ccd51b704de1f099870f56dde9f5d07abbf0a8858e3f85f338a47d453e646",
+    "Vugg-Shore-walls.csv": "7fee76c5c989d493cc0fefd9e7abda8f7be060e3b1051cdcd34b4d9d51615e77",
+    "Vugg-Shore-sections.csv": "d1ec5bc03aade601f9609dafb4cecf7cb603be090a8356214f01de692c487246",
+    "Vugg-Shore-readings.csv": "505fd4765eab1f180fdf9ec968cccff68e5145962ecaab8efc015f37a36b6601",
+    "Vugg-Shore-means.csv": "eef5dcd3154497768a39a3d953f80c33758fba7428a4d403b3781103302f49e4",
     "Vugg-Caribbean-sites.csv": "f402dbc57dddba31ca625cb52eabc8270a87f540053e80e88b2227b931ddded5",
     "Vugg-Caribbean-patches.csv": "136ac6faa217036fdcbcd968435793bb3ea95d38691e699b0276f8b6fa76a76e",
     "Vugg-Caribbean-shore.csv": "27bd5cc3e1680c0e1062c5937942b91b275314b122282b66bba7332f6209070d",
@@ -233,7 +239,7 @@
     "Vugg-growth-chemistry.csv": "867bc0fc990fd46fb99763369e917165b79919db78315ee7a5a4a2b8b3c14be2",
     "Vugg-paragenesis.csv": "8061919732b5cb0bbc73080dc0f800d7c82d3a781588e032128405dbf22abfd9",
     "Vugg-facilities.csv": "ce38c905ebc56987f257735852cb518a683a453ab77a7e9991b4f00c75b44c52",
-    "Vugg-regional-sources.csv": "d11f2df1df3d08c47068d3551c623dfe30690a56056308c456946aebcbc883df",
+    "Vugg-regional-sources.csv": "44edab6bcac0404263d5372171ab181539deafb3d872878afb0d7ca747aff22b",
     "Vugg-sources.csv": "6f2e6a915c912ac1c023b5f5e81156965ae60c8d0752b0171e27ab025b4357f8",
     "Vugg-study-localities.csv": "acc3816f2ad0dcfe6d1e1a661869884e99a233abc002aab77eacff49e42e9630"
   },
@@ -302,9 +308,9 @@
       "staged": 245
     }
   },
-  "archive_sha256": "04c83441abaf0e94ee42b71f880ac49920b80db35e34f35b3222be46b3933830",
+  "archive_sha256": "63c02cee856eeb97de97d5b581bbdfe7d4f9fad610884775723314412626ad55",
   "payload_sha256": {
-    "mines.gz": "f8b3e56fbf7da9eab4d2bfcf90fd2f448431d1833e5132c6a2aff24f26810aa1",
+    "mines.gz": "f46dbac89c5303fb23f752efe359b91f795b29b95ce977a0a32821a35d879126",
     "network.gz": "39c6d88ba6fa856bc14112267292638eba2f4384bb1fc505f109eb8d593ce804",
     "catalog.gz": "811b1e3e6c5e28be52ff7f11be104adfd630598c47c04da34f4627cbefa71a35",
     "supplement.gz": "705fcff8b3211dd5a9a42904e378f16bbbc4ac22e81f0d7af833418d8cd14eca"
