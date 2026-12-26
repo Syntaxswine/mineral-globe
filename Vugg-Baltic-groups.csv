@@ -1,0 +1,4 @@
+﻿panel,host,setting,sections,size_um,vapour_liquid_pct,salinity_min,salinity_max,unit,reported_peaks_C,figure_sum,method,results
+a,Calcite,Inter- and intra-particle cement,2,5–30,<5,0.35,23.18,wt% · NaCl–H₂O model,70–75,38,https://epublications.vu.lt/object/elaba%3A225943018/225943018.pdf#page=6,https://epublications.vu.lt/object/elaba%3A225943018/225943018.pdf#page=9
+b,Calcite,Spar in vugs,6,5–35,5–10,0.71,23.18,wt% · NaCl–H₂O model,90–100 and 120–140,139,https://epublications.vu.lt/object/elaba%3A225943018/225943018.pdf#page=6,https://epublications.vu.lt/object/elaba%3A225943018/225943018.pdf#page=9
+c,Calcite,Veins,6,5–35,5–20,0.35,21.47,wt% · NaCl–H₂O model,120–130,111,https://epublications.vu.lt/object/elaba%3A225943018/225943018.pdf#page=6,https://epublications.vu.lt/object/elaba%3A225943018/225943018.pdf#page=9

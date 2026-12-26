@@ -1,7 +1,7 @@
 // One geographical reference, a map sheet, a licence and a reporting unit are different things.
 const recordView=(()=>{
  const repo='https://github.com/Syntaxswine/mineral-globe/blob/main/Vugg-'
- const titles={kola:'Kola and Tuva',macao:'Macao',maldives:'Maldives',brunei:'Brunei',malaysia:'Malaysia',hebron:'West Bank',halite:'Halite brines',askar:'Bahrain',oman:'Oman and Cyprus',kg:'Kyrgyz licences',kumtor:'Kumtor',fluid:'Inclusion gas',growth:'Gold textures',us:'MSHA',nc:'New Caledonia',cagou:'Cagou growth',dzhida:'Dzhida fluids',gb:'UK yearbook',pennines:'Pennine fluids',coasts:'Quarry histories'}
+ const titles={latvia:'Baltic records',kola:'Kola and Tuva',macao:'Macao',maldives:'Maldives',brunei:'Brunei',malaysia:'Malaysia',hebron:'West Bank',halite:'Halite brines',askar:'Bahrain',oman:'Oman and Cyprus',kg:'Kyrgyz licences',kumtor:'Kumtor',fluid:'Inclusion gas',growth:'Gold textures',us:'MSHA',nc:'New Caledonia',cagou:'Cagou growth',dzhida:'Dzhida fluids',gb:'UK yearbook',pennines:'Pennine fluids',coasts:'Quarry histories'}
  const go=(k,l,on=false)=>'<button class="inlineButton" data-shelf="'+esc(k)+'" aria-pressed="'+on+'">'+esc(l)+'</button>'
  const pick=(id,label,pairs,v='')=>'<label>'+label+'<select id="'+id+'">'+pairs.map(([key,t])=>'<option value="'+esc(key)+'"'+(v===key?' selected':'')+'>'+esc(t)+'</option>').join('')+'</select></label>'
  const options=v=>[...new Set(v)].sort().map(t=>[t,t])
@@ -454,6 +454,90 @@ const recordView=(()=>{
    '<p>116 inclusions underlie the summaries. Individual signals and detection limits in the research supplement remain unchecked.</p>'+
    '<h3>Quartz generations</h3>'+seq('Bani Umar North')+sources)
  }
+ function baltic(data,mode){
+  const d=data.baltic,b=balticStudy,view=$('shBody')
+  const nav='<nav>'+go('latvia','Site accounts',!['totals','calcite','growth'].includes(mode))+
+   go('latvia/totals','National totals',mode==='totals')+go('latvia/calcite','Lithuanian fluids',mode==='calcite')+
+   go('latvia/growth','Calcite growth',mode==='growth')+'</nav>'
+  const lt='<p>Silurian carbonates in Lithuania · '+link('https://doi.org/'+b.doi,'Kaminskaite-Baranauskiene et al. (2025)')+'. The study has no sample link to the Latvian quarries.</p>'
+  if(mode==='growth'){
+   view.innerHTML=nav+'<h3>How did a cavity fill?</h3>'+lt+
+    '<p>The study describes two spar habits and two temperature peaks. A link between them is a hypothesis. Salinity remains pooled across the vug population.</p>'+
+    b.growth.map((e,i)=>'<article class="ltStage"><small>'+esc(e.evidence)+'</small><strong>'+esc(e.earlier)+' → '+esc(e.later)+'</strong><p>'+esc(e.scope)+'</p>'+
+     link(e.source,'p. '+e.page+' · '+e.locator)+'</article>').join('')+link(repo+'Baltic-growth.csv','Growth register')
+   return
+  }
+  if(mode==='calcite'){
+   view.innerHTML=nav+'<h3>Calcite · three trapping settings</h3>'+lt+
+    '<p>Read the bars against the authors’ 70–140 °C summary. The three panels imply 288 counts. <b>24 fall in bins wholly clear of that range</b>, even setting aside bins that touch its ends.</p>'+
+    pick('ltType','Trapping setting',b.groups.map(g=>[g.panel,g.setting]),'b')+
+    '<article id="ltRead"></article><p>'+link(b.source+'#page=3','Fig. 4 · histograms')+' · '+link(b.source+'#page=9','§5.1 · reported ranges')+'</p>'+
+    '<details><summary>From ice melting to salinity</summary><p>Fourteen sections. Leica DM4P and LINKAM THMS600, cycling each transition about two or three times. Melting data are converted with the Bodnar (1993) NaCl–H₂O model. These are inferred NaCl-equivalent mass fractions. Individual ion concentrations and pairings with temperature are unavailable.</p>'+
+    '<p>The authors interpret these inclusions as primary. Their general vapour/liquid range of 5–20% conflicts with the grain-cement description below 5%. The paper supplies no individual measurement file here.</p>'+
+    link(b.source+'#page=6','Methods · §2.5')+' · '+link(repo+'Baltic-bins.csv','Bar measurements')+' · '+link(repo+'Baltic-groups.csv','Group data')+'</details>'
+   const redraw=()=>{
+    const g=b.groups.find(t=>t.panel===$('ltType').value)
+    const bars=b.bins.filter(t=>t.panel===g.panel),max=Math.max(...bars.map(t=>t.frequency))
+    const count=bars.filter(t=>t.clear_of_text_range).reduce((a,t)=>a+t.frequency,0)
+    const w=296/bars.length
+    const chart=bars.map((t,i)=>{
+     const h=t.frequency*95/max,x=12+w*i
+     return '<g><title>'+t.low_C+'–'+t.high_C+' °C · '+t.frequency+'</title><rect x="'+(x+1)+'" y="'+(117-h)+'" width="'+(w-2)+'" height="'+h+'" fill="'+(t.clear_of_text_range?'#ffbb66':'#77cbbb')+'"/>'+
+      '<text x="'+(x+w/2)+'" y="'+(111-h)+'">'+t.frequency+'</text>'+
+      (i%2===0?'<text x="'+x+'" y="134">'+t.low_C+'</text>':'')+'</g>'
+    }).join('')
+    $('ltRead').innerHTML='<strong>'+esc(g.setting)+' · '+g.sections+' sections</strong><p>Salinity <b>'+g.salinity_min+'–'+g.salinity_max+' wt% NaCl equivalent</b><br>Reported peaks '+esc(g.reported_peaks_C)+' °C</p>'+
+     '<small>Size '+g.size_um+' μm · vapour/liquid '+esc(g.vapour_liquid_pct)+'%</small>'+
+     '<svg class="ltBars" viewBox="0 0 320 146" role="img" aria-label="Inclusion frequency by temperature. Exact bins in table below"><g fill="#d5ebe7" font-size="10" text-anchor="middle">'+chart+
+     '<path d="M12 117H308" stroke="#92acb7"/><text x="308" y="134">'+bars.at(-1).high_C+'</text></g></svg>'+
+     '<small>Homogenization temperature (°C) · '+(bars[0].high_C-bars[0].low_C)+' °C bins. Each panel has its own scale.</small>'+
+     '<p>Fig. 4'+g.panel+' · '+g.figure_sum+' counts · <b class="gold">'+count+' outside the text range</b> in amber. Frequencies come from bar heights, with no invented inclusion IDs.</p>'+
+     '<details><summary>Check all '+bars.length+' bins</summary><table><thead><tr><th>°C</th><th>Count</th><th>From pixels</th></tr></thead><tbody>'+
+     bars.map(t=>'<tr><td>'+t.low_C+'–'+t.high_C+'</td><td>'+t.frequency+'</td><td>'+t.estimated_frequency+'</td></tr>').join('')+'</tbody></table></details>'
+   }
+   $('ltType').onchange=redraw
+   redraw();return
+  }
+  if(mode==='totals'){
+   view.innerHTML=nav+'<h3>Does the national comparison add up?</h3><p>37 of 38 material totals agree. The 2017 limestone comparison differs by <b>30,000 m³</b>.</p>'+
+    '<article><strong>Kūmas · 2017 · thousand m³</strong><p>57,149.57 opening − 588.75 extraction = 56,560.82 closing. The 2018 account opens at 56,560.82. Both national comparison pages print 558.75 for 2017.</p>'+
+    go('latvia/2017-25-3','Read the site row')+' '+link(d.reports[2017]+'#page=175','2017 p. 175')+' · '+link(d.reports[2018]+'#page=166','2018 p. 166')+'</article>'+
+    '<p>Thousand m³ for rock and sediment. Thousand tonnes for peat, mud and sapropel at the stated moisture. The site sum includes held rows.</p>'+
+    [2016,2017,2018].map(y=>{
+     const a=d.totals.filter(t=>t.year===y)
+     return '<details '+(y===2017?'open':'')+'><summary>'+y+' · '+a.length+' materials</summary><table><thead><tr><th>Material</th><th>Site sum</th><th>Summary</th></tr></thead><tbody>'+
+      a.map(t=>'<tr class="'+(+t.difference?'gold':'')+'"><td>'+esc(t.material)+(t.unit.startsWith('kt')?'<small>'+esc(t.unit)+'</small>':'')+'</td><td>'+t.site_debits+'</td><td>'+t.national_comparison+'</td></tr>').join('')+
+      '</tbody></table>'+link(a[0].source,'Comparison table · '+y)+'</details>'
+    }).join('')+link(repo+'Baltic-totals.csv','Comparison register')
+   return
+  }
+  const stages={good:'Deposit match',name:'No supported base name',place:'Location unresolved','date or material':'Year or material unresolved',zero:'Zero extraction'}
+  const entries=Object.entries(d.accounts)
+  const current=entries.find(([k])=>k===(mode||'2017-25-3'))||entries[0]
+  view.innerHTML=nav+'<h3>Latvia · what left the ground?</h3><p>1,450 site accounts · 555 deposit points · 156 rows held. A debit records extraction in a balance year. Corrections and late reports can shift the year. Positions represent deposits, with no claim about individual faces.</p>'+
+   '<div id="shFilters">'+query('Deposit, parish, account or code')+pick('lbYear','Report',[['','All years'],['2016','2016'],['2017','2017'],['2018','2018']])+
+   pick('lbCheck','Decision',[['','All decisions'],...Object.entries(stages)])+
+   pick('lbKind','Material debited',[['','All materials'],...Object.entries(d.labels)])+'</div><small id="shCount"></small><div id="shList"></div>'+
+   '<p>'+link(repo+'Baltic-accounts.csv','Decisions')+' · '+link(repo+'Baltic-cells.csv','4,400 lines')+' · '+link(repo+'Baltic-deposits.csv','Positions')+'</p>'
+  const fold=x=>normalize(x).normalize('NFD').replace(/[\u0300-\u036f]/g,'')
+  list(entries,([k,v],q)=>fold(k+' '+v.label+' '+v.deposit).includes(fold(q))&&(!$('lbYear').value||k.startsWith($('lbYear').value))&&
+   (!$('lbCheck').value||$('lbCheck').value===v.status)&&(!$('lbKind').value||v.data.some(t=>t[0]===$('lbKind').value&&+t[2]<0)),
+   ([k,v])=>k.slice(0,4)+' · '+v.label+' · '+k.slice(5),([k,v])=>{
+    const site=data.regional['LVB-'+v.deposit],year=k.slice(0,4)
+    const pages=v.loc.map(([p,i])=>link(d.reports[year]+'#page='+p,'p. '+p+' · grid row '+i)).join(' + ')
+    const detail=v.data.map(([c,a,b,l,z,e],j)=>'<tr><td>'+esc(d.labels[c])+' · '+'AN'[j%2]+'</td><td>'+a+'</td><td class="'+(+b<0?'gold':'')+'">'+b+'</td><td>'+z+'</td><td>'+e+'</td></tr>').join('')
+    return '<article><strong>'+esc(v.label)+'</strong><p>'+year+' · no. '+esc(v.no)+' · '+pages+'</p>'+
+     '<small>'+esc(d.units[v.data[0][0]])+' · A explored, N estimated</small>'+
+     '<div class="lvScroll"><table><thead><tr><th>Material</th><th>Open</th><th>Debit</th><th>Other</th><th>Close</th></tr></thead><tbody>'+detail+'</tbody></table></div>'+
+     '<small>Signed values. Opening + debit + other = closing. Losses are included and zero here.</small>'+
+     (v.note?'<p class="gold">'+esc(v.note)+' '+link(d.reports[v.see[0]]+'#page='+v.see[1],v.see[0]+' p. '+v.see[1])+'</p>':'')+
+     (site?'<p>'+esc(site.name)+' · '+esc(v.deposit)+' · '+esc(v.basis)+'</p><nav>'+go('map/LVB-'+v.deposit,'Find the deposit ↗')+
+      (site.lvOther?go('map/'+site.lvOther,'Related yearbook area ↗'):'')+'</nav>'+
+      '<details><summary>Check the location</summary><p>'+esc(site.locator)+' · '+site.lat+'° N, '+site.lon+'° E</p><small>'+esc(v.features.join(', '))+'</small>'+
+      '<p>The deposit name and historical jurisdiction agree. The register shows overlapping dates for the material. This cannot identify an operator or working face.</p>'+link(repo+'Latvia-areas.csv','Area register')+'</details>'+
+      '<p>Accounts for this deposit</p><nav>'+site.lvb.map(x=>go('latvia/'+x,x,x===k)).join('')+'</nav>':'<p class="gold">Held · '+esc(stages[v.status])+'. See the decision table for candidates.</p>')+'</article>'
+   },current)
+ }
  function kola(d,mode){
   const nav='<nav class="bnTabs">'+go('kola','Kola assays',!mode)+go('kola/totals','Salinity',mode==='totals')+go('kola/growth','Growth',mode==='growth')+go('kola/tuva','Tuva ranges',mode==='tuva')+'</nav>'
   const head='<h3>Russia · what did the inclusions preserve?</h3>'+nav
@@ -755,7 +839,8 @@ const recordView=(()=>{
   const [area,...tail]=key.split('/')
   const focus=tail.join('/')
   display('Mines, licences and analytical records','<style>#shBook{overflow-wrap:anywhere}#shBook article{border-top:1px solid #8dcabc52;padding:10px 0;margin-top:10px}#shBook small,#shBook select,#shBook input{display:block;margin:6px 0}#shBook input,#shBook select{padding:7px;width:100%;min-width:0}#shBook summary{cursor:pointer}#shBook nav{display:flex;flex-wrap:wrap;gap:4px;margin:10px 0}#shBook button[aria-pressed=true]{color:#ffd888;border-color:#ffd888}#shBook table{font-size:12px;width:100%;text-align:left;margin:10px 0;border-collapse:collapse}#shBook tr{border-bottom:1px solid #92acb73b}#shBook td,#shBook th{padding:5px 2px}#shBook th{color:#a1ddd6}</style><section id="shBook">'+go('back','← Mine directory')+
-   '<nav>'+Object.entries(titles).map(([k,t])=>go(k,t,k===area)).join('')+'</nav><div id="shBody"></div><p>'+link(repo+(['kola','macao','maldives'].includes(area)?'Littoral':['brunei','malaysia'].includes(area)?'Brunei':['hebron','halite'].includes(area)?'Hebron':['askar','oman'].includes(area)?'From-Askar':['gb','pennines'].includes(area)?'BritPits':['nc','cagou','coasts','dzhida'].includes(area)?'Coasts':'Registers')+'.md','Methods and limits')+'</p></section>')
+   '<nav>'+Object.entries(titles).map(([k,t])=>go(k,t,k===area)).join('')+'</nav><div id="shBody"></div><p>'+link(repo+(area==='latvia'?'Baltic':['kola','macao','maldives'].includes(area)?'Littoral':['brunei','malaysia'].includes(area)?'Brunei':['hebron','halite'].includes(area)?'Hebron':['askar','oman'].includes(area)?'From-Askar':['gb','pennines'].includes(area)?'BritPits':['nc','cagou','coasts','dzhida'].includes(area)?'Coasts':'Registers')+'.md','Methods and limits')+'</p></section>')
+  if(area==='latvia')baltic(data,focus)
   if(area==='kola')kola(northernStudy,focus)
   if(area==='macao'||area==='maldives')littoral(data.littoral,area,focus)
   if(area==='brunei')brunei(focus)

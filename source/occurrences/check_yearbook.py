@@ -57,7 +57,11 @@ def verify(data,rows,table):
         assert (d['point_records'],d['yearbook_rows'],d['yearbook_ids'],d['placed_ids'],d['unplaced_ids'])==(
             spatial[code],n[code],len(ids[code]),len(placed[code]),len(ids[code]-placed[code]))
     assert spatial['GL']==6 and spatial['PR']==569
-    assert n['LV']==33 and world['LV']['public_records']==spatial['LV']==14
+    # Keep 14 placed yearbook facilities separate from the deposit reference points.
+    assert n['LV']==33 and sum(k.startswith('LV-') for k in rows)==14
+    assert sum(k.startswith('LVB-') for k in rows)==555
+    assert world['LV']['public_records']==569 and spatial['LV']==568
+    assert {k:r['point_code'] for k,r in exceptions.items() if k.startswith('LVB-')}=={'LVB-B2884':'EE'}
     assert sum(not (d['public_records'] or d['point_records'] or d['yearbook_ids']) for d in world.values())==9
     lv=table('Vugg-Latvia.csv')
     areas=table('Vugg-Latvia-areas.csv')
@@ -164,4 +168,4 @@ def verify(data,rows,table):
             d=ions[int(a['locator'].split()[-1])-1]
             assert a['reported_text']==d[a['analyte']] and a['sample']==d['sample'] and not a['numeric_value']
         assert not any(r['source']=='Kohler07' for r in table('Vugg-broth-checks.csv'))
-    print('Reconciled 6,380 facility IDs, 2,229 position exceptions, 4,464 Latvian features, Greenland survey references and 17 grouped fluid rows.')
+    print('Reconciled 6,380 facility IDs, 2,230 position exceptions, 4,464 Latvian features, Greenland survey references and 17 grouped fluid rows.')

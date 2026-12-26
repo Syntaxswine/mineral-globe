@@ -2,15 +2,23 @@
   "footprints": 73913,
   "footprint_pairs": 14076,
   "separate_openings": 8619,
-  "mine_records": 488933,
-  "positions": 489477,
-  "non_US": 309564,
+  "mine_records": 489488,
+  "positions": 490032,
+  "non_US": 310119,
   "excluded_inventories": [
     "BC",
     "NODD",
     "ON"
   ],
   "audits": {
+    "Vugg-Baltic-study.json": "9b5c8e77f7c342d894f60410ac6b32d6efc702007e406d24ebb7e5abe78d9b4e",
+    "Vugg-Baltic-bins.csv": "810538c23efc2d08b60dbe7a06e140a0313d3345f9bd85365d6851948a94834b",
+    "Vugg-Baltic-groups.csv": "941a96b67e0771527b9857433b45fd1661911e4f04eccedd99d6c3cca9142eaf",
+    "Vugg-Baltic-growth.csv": "c45612c363edf6bad91ce0e31c2ea31a041c727cd8cfa159d8c9924ad080d795",
+    "Vugg-Baltic-accounts.csv": "3d6a69262d966152e1070d67f5500466aade06e3ce50e966e325a69f96194d55",
+    "Vugg-Baltic-cells.csv": "ec88fd3cff73e51baabfb5dd36e49da943095c46e59e27b2f66508593719e58a",
+    "Vugg-Baltic-deposits.csv": "625dc2f27b0e85b5d08cac37d6a8016275a237e66397ac735cce893c715f6475",
+    "Vugg-Baltic-totals.csv": "54bc37f51654776e118563f5bd4d80647548bfb26c1267ae684472e2012457fb",
     "Vugg-Kola.json": "d9d6b7fcd0078bc6225a3de02ae5965784865e916508ef7f957bd6a2f312dcb0",
     "Vugg-Kola-cells.csv": "5e6e59996447c4a1553d5d57f330067ac40e5d716cc92dd20c251e136e8197eb",
     "Vugg-Kola-growth.csv": "c0ac3da18e23077e49929e94114e2713db79197d592cb7f60a4fc794478136dc",
@@ -89,7 +97,7 @@
     "Vugg-Kukulbey-mines.csv": "6ef0ab7a625d9ea2284227fb812b8be691507deb3b8c8300183a08cc51016748",
     "Vugg-Bukuka-trace.csv": "1712ab0e7f5c68d081ff5e5a4b2e53ccbc44ddcf7802ed406384c5d6d9934062",
     "Vugg-Kukulbey.csv": "3f32749a3a6305fd40e203719330f812d2db73068fd5511a19816e4d9b385e03",
-    "Vugg-country-coverage.csv": "32289b40f2a2eb36d0421c8742db3f64bc43eb774a707f57da9414ad80494224",
+    "Vugg-country-coverage.csv": "db9a55d8e5fbac6aac97e6158f03c92c1406f819a47a7c21db5c23b9a03f3a3e",
     "Vugg-Greenland.csv": "f4fed0135f3fdad2580cca4347fe94126a18b4e6a55702ac6245c9461e0e758c",
     "Vugg-Latvia.csv": "539843f6123a5c53c2a7c748ce9fd6b3ba91aedc974f501cdcc880636ac4201c",
     "Vugg-IPIS-sites.csv": "b7859d7ee95df7b772cd68d8cd65b4fb901fc1aecfb1899cd94d789f93457f4d",
@@ -298,7 +306,7 @@
     "Vugg-Bukuka-catalogue.csv": "6bbbe3358bc98be4da9fe807971820fbed933d6e4ce3b16f47c7b5276db23eeb",
     "Vugg-Latvia-areas.csv": "a706ea57e59f34726fd43c53460b0c25666ee74af79cae5a297daaa2ae0e88a4",
     "Vugg-Yearbook.csv": "8444cf955246fde8a14b7a036ff53ca798ab3b6101fd89f6a0a04ece44905a41",
-    "Vugg-point-review.csv": "8973f7ff2f7f8e28e74590b68d0b126eaa621399dd73803ed327265c9019e8ea",
+    "Vugg-point-review.csv": "276ef1c044622e542de14df7c6176f7ade41908ff404972ee6f1d69a55563081",
     "Vugg-Ivigtut.csv": "a2d3fd53f83a2f1dabe3525fd9ecb38e09cb1f4a7c7c953bd7ac2bbc8ee3623f",
     "Vugg-Portugal.csv": "f35e682bdc093ba7106762d185519aa527a49394ebbac33feec63868ab918b9e",
     "Vugg-CVC-workings.csv": "58a55827bd26d2ae06b638095426a35267f7aed61980d7885241d585e1fa0d65",
@@ -323,7 +331,7 @@
     "Vugg-growth-chemistry.csv": "867bc0fc990fd46fb99763369e917165b79919db78315ee7a5a4a2b8b3c14be2",
     "Vugg-paragenesis.csv": "8061919732b5cb0bbc73080dc0f800d7c82d3a781588e032128405dbf22abfd9",
     "Vugg-facilities.csv": "a739a14588a91bdad6bd8badcf9d5add732610f7ed71b51251249db3dedaa9ca",
-    "Vugg-regional-sources.csv": "88f5c5936fe416b12951486feac44b36ba6ca84cd594c2086c17bab252029736",
+    "Vugg-regional-sources.csv": "3ab1f641110ab919c0a648ead9dadeb28c6a42a71221228f1a42d839a756de85",
     "Vugg-sources.csv": "6f2e6a915c912ac1c023b5f5e81156965ae60c8d0752b0171e27ab025b4357f8",
     "Vugg-study-localities.csv": "acc3816f2ad0dcfe6d1e1a661869884e99a233abc002aab77eacff49e42e9630"
   },
@@ -392,9 +400,9 @@
       "staged": 245
     }
   },
-  "archive_sha256": "c0e40c8fbd977a250bf56229ca8ac1e97eebfc5ec5e1b67782286910cfaa306b",
+  "archive_sha256": "c20e834fd2af55146ea11682c18cb63d6ee5a0ed022479f47f013be8ee161a6f",
   "payload_sha256": {
-    "mines.gz": "92f3dcfe678aac23afcf6c6e8ec28a1f2954af098b860aae9a71b3dbc7b0427e",
+    "mines.gz": "7d7dc78ec987f0c09fdca3cb70375fcad029f8e0149495f285dccc9269b7f7c7",
     "network.gz": "39c6d88ba6fa856bc14112267292638eba2f4384bb1fc505f109eb8d593ce804",
     "catalog.gz": "811b1e3e6c5e28be52ff7f11be104adfd630598c47c04da34f4627cbefa71a35",
     "supplement.gz": "705fcff8b3211dd5a9a42904e378f16bbbc4ac22e81f0d7af833418d8cd14eca"

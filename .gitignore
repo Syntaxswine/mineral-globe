@@ -420,6 +420,12 @@
 !/Vugg-Dzhida-thermal.csv
 !/Vugg-Cagou-Dzhida-growth.csv
 !/Vugg-Titano.csv
+!/source/occurrences/latvian_balance.py
+!/source/occurrences/check_baltic.py
+!/source/occurrences/silurian.py
+!/Vugg-Baltic-*.csv
+!/Vugg-Baltic-study.json
+!/Vugg-Baltic.md
 !/source/occurrences/kola.py
 !/Vugg-Kola.json
 !/Vugg-Kola-*.csv

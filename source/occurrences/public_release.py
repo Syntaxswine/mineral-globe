@@ -42,8 +42,8 @@ import kukulbey
 original=kukulbey.coverage(m['rows'])
 assert [{k:r[k] for k in original[0]} for r in m['world']]==original
 assert m['world'][-1]['code']=='XK' and sum(r['yearbook_rows'] for r in m['world'])==7964
-assert len(m['rows'])==488933
-assert sum(r[3] not in ('United States','') for r in m['rows'])==309564
+assert len(m['rows'])==489488
+assert sum(r[3] not in ('United States','') for r in m['rows'])==310119
 store('mines.gz',m)
 base=json.loads(Path('catalog.json').read_bytes())['sites']
 n=read('network.gz')
@@ -97,7 +97,7 @@ public=project()
 store('network.gz',public)
 subprocess.run(['node','build.cjs','--public'],check=True)
 manifest=dict(footprints=len(m['foot']),footprint_pairs=sum(len(v[5]) for v in m['foot']),separate_openings=len(m['openings']),mine_records=len(m['rows']),positions=len(m['rows'])+len(m['extra']),non_US=sum(r[3] not in ('United States','') for r in m['rows']),excluded_inventories=sorted(skip),
-    audits={name:sha(Path('../..')/name) for name in ('Vugg-Kola.json','Vugg-Kola-cells.csv','Vugg-Kola-growth.csv','Vugg-Kola-tuva.csv','Vugg-Kola-checks.csv','Vugg-Kola-sources.csv','Vugg-Littoral.md','Vugg-Littoral-sites.csv','Vugg-Littoral-grid.csv','Vugg-Littoral-stations.csv','Vugg-Brunei.md','Vugg-Brunei.csv','Vugg-Brunei-inputs.csv','Vugg-Brunei-area.csv','Vugg-Brunei-sources.csv','Vugg-Brunei-trade.csv',
+    audits={name:sha(Path('../..')/name) for name in ('Vugg-Baltic-study.json','Vugg-Baltic-bins.csv','Vugg-Baltic-groups.csv','Vugg-Baltic-growth.csv','Vugg-Baltic-accounts.csv','Vugg-Baltic-cells.csv','Vugg-Baltic-deposits.csv','Vugg-Baltic-totals.csv','Vugg-Kola.json','Vugg-Kola-cells.csv','Vugg-Kola-growth.csv','Vugg-Kola-tuva.csv','Vugg-Kola-checks.csv','Vugg-Kola-sources.csv','Vugg-Littoral.md','Vugg-Littoral-sites.csv','Vugg-Littoral-grid.csv','Vugg-Littoral-stations.csv','Vugg-Brunei.md','Vugg-Brunei.csv','Vugg-Brunei-inputs.csv','Vugg-Brunei-area.csv','Vugg-Brunei-sources.csv','Vugg-Brunei-trade.csv',
                'Vugg-Malaysia-Raman.csv','Vugg-Malaysia-spectra.csv','Vugg-Malaysia-thermal.csv','Vugg-Malaysia-growth.csv','Vugg-Malaysia-study.json',
                'Vugg-Hebron.md','Vugg-Hebron-marks.csv','Vugg-Hebron-plans.csv','Vugg-Hebron-quarries.csv','Vugg-Hebron-fit.csv',
                'Vugg-Halite-laser.csv','Vugg-Halite-cells.csv','Vugg-Halite-inputs.csv','Vugg-Halite-growth.csv','Vugg-Halite-core.csv','Vugg-Halite-study.json',
