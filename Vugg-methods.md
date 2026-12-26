@@ -231,6 +231,10 @@ The 19 Antarctic family reports include 18 MED records and the published Erebus 
 
 ### Bukuka and the Kukulbey district
 
+[Read the Transbaikalia follow-up](Vugg-Chita.md) or [inspect the original catalogue addresses](https://syntaxswine.github.io/mineral-globe/#registers/chita). Fond 210, inventory 1, cases 2130 and 2131 identify two one-sheet plans. Their contents remain unverified. The 1959 merger points to Р-1908 as another source for technical drawings. No sample or pit identity has been added.
+
+The separate [deposit register](Vugg-Chita-passports.csv) retains 1,606 search rows under 1,600 distinct IDs. Strict polygon interiors, keyword hits and shared positions are comparisons only. The [15 growth interpretations](Vugg-Chita-chronology.csv), [45 thermal groups](Vugg-Chita-readings.csv) and [117 bulk field summaries](Vugg-Chita-chemistry.csv) stay in the Transbaikalia register, outside the earlier network and recipe totals. See the [source fingerprints](Vugg-Chita-sources.csv) for the exact editions.
+
 [Inspect the study groups and historical records](https://syntaxswine.github.io/mineral-globe/#bukuka) or start from [the 20-entry archive register](Vugg-Bukuka-trace.csv). All three working IDs are new local identifiers. They refer to historical tungsten mining areas. They carry no current operational status, pit coordinates or estimates of production.
 
 **What connects to pit 18?** [Ontoev, 1964, p. 135](https://fmm.ru/images/e/e4/TMM_1964_15_Ontoev.pdf#page=2) describes bismuthinite in stockwork quartz stringers at Bukuka. [Fig. 2, p. 137](https://fmm.ru/images/e/e4/TMM_1964_15_Ontoev.pdf#page=4) identifies group IV, column 11 as 3/56 from pit 18. Column 10 is 10/55 from pit 1. The other twelve columns concern veins. The figure gives semiquantitative spectra of solid bismuthinite. Its column numbers establish specimen provenance only within that figure. No gas or fluid chemistry is inferred from those spectra.

@@ -83,6 +83,7 @@ const mineResearch=(()=>{
       link(data.alpine.malta,'Source metadata')+' · '+link(docs+'source/occurrences/swiss.py','Linkage check'):'')+
      (r.code==='GM'?'<small class="gold">Wassu · a laterite quarry is documented east of the circles. The submitted coordinates land west of them. Position withheld.</small>'+link(docs+'Vugg-Fagaalu.md#wassu-in-the-gambia','Check the two bearings'):'')+
      (r.code==='AS'?'<small>One approximate platform at Faga’alu · no island-wide inventory.</small>'+link('#shore/tutuila','Trace the cut'):'')+
+     (r.code==='RU'?link('#registers/chita','Chita archive and inclusion groups'):'')+
      (r.code==='WF'?'<small>One basalt quarry in Sigave. Separate Tuatafa permits remain unconfirmed.</small>'+link('#registers/matapu','Review the Matapu inspection'):'')+
      (r.code==='NZ'?link('#registers/qmap','Survey points and coast check')+' · '+link('#registers/hauraki','Hauraki fluids'):'')+
      (r.code==='CZ'?'<small>ČGS · mined deposits and a separate register of workings. Fourteen border checks.</small>'+link('#registers/czech','Inspect a deposit')+' · '+link('#registers/former','Review old workings'):'')+
@@ -149,7 +150,7 @@ const mineResearch=(()=>{
    data.neaStudies.filter(t=>t.site===code&&t.key.startsWith('growth-')).map(t=>
     '<article><strong>'+esc(t.material)+'</strong><p>'+esc(t.evidence)+'</p><small>'+esc(t.limit)+'</small>'+link(t.url,t.locator)+'</article>').join('')+
    overlaps(data,m)+(sample?'<h3>Pit 18 · sample link unresolved</h3><p>Ontoev ties bismuthinite sample <b>3/56</b> to pit 18. Buk-4 has bismuthinite too, but its fluids were measured in vein quartz. The 1964 account describes stockwork stringers. Neither mineral nor deposit fixes the location.</p>'+
-    footprintView.lake(data)+district(data)+
+    link('#registers/chita','1913 and 1915 plans · technical projects Р-1908')+footprintView.lake(data)+district(data)+
     '<details id="bukukaSurvey"><summary>2003 survey · Soviet and later sources</summary>'+
     '<p>The M-50-26 deposit entry places the field at 51°11′ N, 116°37′ E. That is about 4.5 km from the centre of the 2019 study box. Neither point identifies a pit.</p>'+
     data.neaStudies.filter(t=>t.site===code&&t.key.startsWith('bib-')).map(t=>

@@ -491,6 +491,11 @@
 !/source/occurrences/malaya.py
 !/Vugg-Malaysia-*.csv
 !/Vugg-Malaysia-study.json
+!/Vugg-Chita.md
+!/Vugg-Chita-*.csv
+!/source/occurrences/chita.js
+!/source/occurrences/chita.py
+!/source/occurrences/check_chita.py
 node_modules/
 .git/
 __pycache__/

@@ -66,6 +66,8 @@ def verify_public(original=False):
     check_frontiers.verify(data,rows,table,manifest)
     import check_areas
     check_areas.verify(data,rows,table,manifest)
+    import check_chita
+    check_chita.verify(data,rows,table,manifest,original)
     import check_lagoon
     check_lagoon.verify(data,rows,table,manifest,original)
     import check_bytiz

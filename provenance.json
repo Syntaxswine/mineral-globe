@@ -11,6 +11,21 @@
     "ON"
   ],
   "audits": {
+    "Vugg-Chita-passports.csv": "be16d51304766495307a312eb726e85d504b29f758575f1551d7f038be3dfec8",
+    "Vugg-Chita-tungsten.csv": "c6e66f4d6ae1a04d7976daedc852c6ae5f7fface6601a1dca9407ce2a7f9c286",
+    "Vugg-Chita-details.csv": "93fe46e9820bbdddd4a672a84fbffb963a59845f33681b360c0f0e7f8f8b39e5",
+    "Vugg-Chita-queries.csv": "58d7e0ad3da5d837fb61f8ab354ef1710b80e073d182fd5df5d6dae12e25950d",
+    "Vugg-Chita-interiors.csv": "171af4bdd7fda019d3dd64912580f806e81a2b661a3e615012ea5fd0640c6c50",
+    "Vugg-Chita-bearings.csv": "a43339f290a16ec4b9f32da13131efc32fe9ff1be8e8ce39d857836ba9bd61b6",
+    "Vugg-Chita-distances.csv": "f2858dd0368006ab03da46815b7c4185546befdcfcf4f723b26d235bc2938136",
+    "Vugg-Chita-titles.csv": "35b02ae01b851a42b5342bcf5676075f903ad874e003bc40b6db4133d9e08e94",
+    "Vugg-Chita-cases.csv": "bf0e95a8ee9aebc65984c6c8cce9251c8416bdbe92dc96e831f522887ab60579",
+    "Vugg-Chita-inventories.csv": "71e68b159bf0bc2054e5d9937f056fa03e7b40c6e71f25f61a26bda2c0fe15c5",
+    "Vugg-Chita-chronology.csv": "5a2d896a92212d29fb624f12dc9676501a1d6912dada9d5ba0a8afc077cc6ef9",
+    "Vugg-Chita-readings.csv": "951a27122cc172dc35503c481fbbe49b3864feae2a6c74adec2f6b827d84f2fe",
+    "Vugg-Chita-chemistry.csv": "7a7475bd3dff11a113d4c079802a02125e61cf1444f0536322e551fe008713c1",
+    "Vugg-Chita-documents.csv": "bd213e1670f1ed358da50be6434355e59b2cbfd76232a6349078a5133300ebf6",
+    "Vugg-Chita-sources.csv": "b32c30afc1b718621145b51df57def5463776fc742556b0303c92334887f6c6f",
     "Vugg-Matapu-controls.csv": "2f1effb6ead8f580748c53189bb40c3600634e562e284abd0b8e24ebeea29211",
     "Vugg-Matapu-zones.csv": "d977ef45c45f1a251aa15d2b5d6aed479a5716c7c71813cf533cd5a1769ce36a",
     "Vugg-Matapu-headlands.csv": "6baa6bcc767845a4a3438b376977b85f5387a7ef0c467943136a19336c54226a",
@@ -446,9 +461,9 @@
       "staged": 245
     }
   },
-  "archive_sha256": "060dc8950af4cab1db4dcde21c59ff519df0199560e0fa90ef9661c43b341efc",
+  "archive_sha256": "7302f78e93f0ad9193bd0a5323262cbe3a211e49be758e263a8d0920fac64787",
   "payload_sha256": {
-    "mines.gz": "46ad23087251a75bddda30637c19b8564fd5e57974101a30e627eabe8545db71",
+    "mines.gz": "f8e9fddbb503963f7783c26f30274e3787c47c0cd1521c4e47939d5a23d0c532",
     "network.gz": "39c6d88ba6fa856bc14112267292638eba2f4384bb1fc505f109eb8d593ce804",
     "catalog.gz": "811b1e3e6c5e28be52ff7f11be104adfd630598c47c04da34f4627cbefa71a35",
     "supplement.gz": "705fcff8b3211dd5a9a42904e378f16bbbc4ac22e81f0d7af833418d8cd14eca"

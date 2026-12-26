@@ -6,6 +6,12 @@ Spin the globe by dragging. Zoom with the wheel or two fingers. Gold dots show o
 
 [Rock Bot’s roadmap](ROADMAP.md) describes a future atlas of geological arguments, with a hypothesis workbench and linked geological, evidence and model timelines.
 
+## Bukuka and the Transbaikalia archives
+
+[Find the mine and exploration plan references](https://syntaxswine.github.io/mineral-globe/#registers/chita) and follow the archive trail to the Soviet combine. The titles survive in the catalogue. Pit 18 still lacks a link to the 2019 samples.
+
+[Search 1,600 deposit passports](https://syntaxswine.github.io/mineral-globe/#registers/chita/passports), [compare the working and river at Delmachik](https://syntaxswine.github.io/mineral-globe/#registers/chita/compare) or [inspect dissolved chemistry across three gold deposits](https://syntaxswine.github.io/mineral-globe/#registers/chita/bulk/Na). The [research notes and source register](Vugg-Chita.md) trace 15 growth interpretations, 45 thermal groups and 117 bulk summaries. Eight means outside their reported ranges remain flagged.
+
 ## Futuna and New Zealand
 
 [Follow a basalt quarry through an inspection and revised plans](https://syntaxswine.github.io/mineral-globe/#registers/matapu). Pointe de Matapu is the first reviewed working for Wallis and Futuna. Two extraction zones share one project. The permit limit is separate from actual production.
