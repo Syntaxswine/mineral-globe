@@ -1,0 +1,62 @@
+﻿id,sample,key,reported,calculated,low,high,result,url
+R01,S3/B,Q,2.85,2.85156,2.850653,2.852464,reproduced,https://hrcak.srce.hr/en/file/86354#page=15
+R01,S3/B,K_Na,0.13,0.12913,0.129076,0.129175,reproduced,https://hrcak.srce.hr/en/file/86354#page=15
+R01,S3/B,Br_Cl_x1000,3.65,3.59885,3.538655,3.659049,rounding compatible,https://hrcak.srce.hr/en/file/86354#page=15
+R01,S3/B,SO4_Cl,0.19,0.1911,0.191027,0.19117,reproduced,https://hrcak.srce.hr/en/file/86354#page=15
+R02,S6/B,Q,9.66,9.65534,9.652939,9.657743,reproduced,https://hrcak.srce.hr/en/file/86354#page=15
+R02,S6/B,K_Na,0.14,0.14283,0.142774,0.142885,reproduced,https://hrcak.srce.hr/en/file/86354#page=15
+R02,S6/B,Br_Cl_x1000,5.03,4.98132,4.924435,5.038211,rounding compatible,https://hrcak.srce.hr/en/file/86354#page=15
+R02,S6/B,SO4_Cl,0.14,0.13936,0.139299,0.139428,reproduced,https://hrcak.srce.hr/en/file/86354#page=15
+R03,S5/A,Q,1.08,1.07802,1.077907,1.078143,reproduced,https://hrcak.srce.hr/en/file/86354#page=15
+R03,S5/A,K_Na,0.08,0.08192,0.081891,0.081952,reproduced,https://hrcak.srce.hr/en/file/86354#page=15
+R03,S5/A,Br_Cl_x1000,2.78,2.77417,2.744577,2.803766,rounding compatible,https://hrcak.srce.hr/en/file/86354#page=15
+R03,S5/A,SO4_Cl,1.05,1.05005,1.049993,1.050114,reproduced,https://hrcak.srce.hr/en/file/86354#page=15
+R04,S7/B,Q,1.61,1.61329,1.612954,1.613628,reproduced,https://hrcak.srce.hr/en/file/86354#page=15
+R04,S7/B,K_Na,0.10,0.10011,0.100059,0.100158,reproduced,https://hrcak.srce.hr/en/file/86354#page=15
+R04,S7/B,Br_Cl_x1000,5.13,5.13144,5.086195,5.176682,reproduced,https://hrcak.srce.hr/en/file/86354#page=15
+R04,S7/B,SO4_Cl,0.50,0.49577,0.495701,0.495836,reproduced,https://hrcak.srce.hr/en/file/86354#page=15
+R05,S6/A,Q,2.02,2.02418,2.023722,2.024628,reproduced,https://hrcak.srce.hr/en/file/86354#page=15
+R05,S6/A,K_Na,2.77,2.76794,2.76752,2.768362,reproduced,https://hrcak.srce.hr/en/file/86354#page=15
+R05,S6/A,SO4_Cl,3.36,3.36428,3.363249,3.365316,reproduced,https://hrcak.srce.hr/en/file/86354#page=15
+R06,S5/B,Q,7.11,7.11458,7.113592,7.115569,reproduced,https://hrcak.srce.hr/en/file/86354#page=15
+R06,S5/B,K_Na,1.72,1.7193,1.718978,1.719627,reproduced,https://hrcak.srce.hr/en/file/86354#page=15
+R06,S5/B,SO4_Cl,2.77,2.773,2.772297,2.773697,reproduced,https://hrcak.srce.hr/en/file/86354#page=15
+R07,S7/A,Q,2.14,2.13763,2.137141,2.138116,reproduced,https://hrcak.srce.hr/en/file/86354#page=15
+R07,S7/A,K_Na,2.57,2.57106,2.570297,2.571826,reproduced,https://hrcak.srce.hr/en/file/86354#page=15
+R07,S7/A,SO4_Cl,9.38,9.37437,9.367859,9.380893,rounding compatible,https://hrcak.srce.hr/en/file/86354#page=15
+R08,S3/A,Q,2.52,2.51594,2.515287,2.516595,reproduced,https://hrcak.srce.hr/en/file/86354#page=15
+R08,S3/A,K_Na,1.23,1.23286,1.232645,1.233082,reproduced,https://hrcak.srce.hr/en/file/86354#page=15
+R08,S3/A,SO4_Cl,2.37,2.36514,2.36439,2.365897,reproduced,https://hrcak.srce.hr/en/file/86354#page=15
+R09,S9/B,Q,2.43,2.43221,2.43145,2.43297,reproduced,https://hrcak.srce.hr/en/file/86354#page=15
+R09,S9/B,K_Na,0.42,0.41745,0.417361,0.41753,reproduced,https://hrcak.srce.hr/en/file/86354#page=15
+R09,S9/B,Br_Cl_x1000,3.30,3.29977,3.257329,3.342218,reproduced,https://hrcak.srce.hr/en/file/86354#page=15
+R09,S9/B,SO4_Cl,0.03,0.02598,0.025932,0.026019,reproduced,https://hrcak.srce.hr/en/file/86354#page=15
+R10,77a,Q,2.91,2.90757,2.906464,2.908683,reproduced,https://hrcak.srce.hr/en/file/86354#page=15
+R10,77a,K_Na,0.33,0.32514,0.325049,0.325228,reproduced,https://hrcak.srce.hr/en/file/86354#page=15
+R10,77a,Br_Cl_x1000,3.85,3.87034,3.809639,3.931055,rounding compatible,https://hrcak.srce.hr/en/file/86354#page=15
+R10,77a,SO4_Cl,0.07,0.07463,0.07456,0.07469,reproduced,https://hrcak.srce.hr/en/file/86354#page=15
+R11,S9/A,Q,5.91,5.91001,5.908841,5.911176,reproduced,https://hrcak.srce.hr/en/file/86354#page=15
+R11,S9/A,K_Na,0.14,0.14317,0.143124,0.143221,reproduced,https://hrcak.srce.hr/en/file/86354#page=15
+R11,S9/A,Br_Cl_x1000,3.32,3.29504,3.250367,3.339716,rounding compatible,https://hrcak.srce.hr/en/file/86354#page=15
+R11,S9/A,SO4_Cl,0.19,0.18755,0.187497,0.187603,reproduced,https://hrcak.srce.hr/en/file/86354#page=15
+R12,S10,Q,8.23,8.23168,8.230093,8.233277,reproduced,https://hrcak.srce.hr/en/file/86354#page=15
+R12,S10,K_Na,0.10,0.09848,0.098435,0.098532,reproduced,https://hrcak.srce.hr/en/file/86354#page=15
+R12,S10,Br_Cl_x1000,4.29,4.25496,4.213073,4.296859,rounding compatible,https://hrcak.srce.hr/en/file/86354#page=15
+R12,S10,SO4_Cl,0.12,0.1173,0.117257,0.11735,reproduced,https://hrcak.srce.hr/en/file/86354#page=15
+R13,S8/B,Q,1.37,1.37302,1.372797,1.373248,reproduced,https://hrcak.srce.hr/en/file/86354#page=15
+R13,S8/B,K_Na,0.06,0.06301,0.062987,0.063037,reproduced,https://hrcak.srce.hr/en/file/86354#page=15
+R13,S8/B,Br_Cl_x1000,2.52,2.52903,2.503161,2.554905,rounding compatible,https://hrcak.srce.hr/en/file/86354#page=15
+R13,S8/B,SO4_Cl,0.29,0.2895,0.289463,0.28953,reproduced,https://hrcak.srce.hr/en/file/86354#page=15
+R14,S8/A,Q,0.85,0.85047,0.850379,0.850552,reproduced,https://hrcak.srce.hr/en/file/86354#page=15
+R14,S8/A,K_Na,0.26,0.26086,0.260775,0.260952,reproduced,https://hrcak.srce.hr/en/file/86354#page=15
+R14,S8/A,SO4_Cl,6.94,6.94134,6.940347,6.942329,reproduced,https://hrcak.srce.hr/en/file/86354#page=15
+I01,,Q,9.7,10.27639,10.263614,10.289538,unresolved,https://www.academia.edu/2952456/Ore_forming_fluids_in_the_Grubler_orebody_Idrija_mercury_deposit_Slovenia
+I01,,Cl_SO4,4.3,4.31579,4.304158,4.327473,reproduced,https://www.academia.edu/2952456/Ore_forming_fluids_in_the_Grubler_orebody_Idrija_mercury_deposit_Slovenia
+I01,,Na_K,9.3,9.41791,9.340741,9.496241,rounding compatible,https://www.academia.edu/2952456/Ore_forming_fluids_in_the_Grubler_orebody_Idrija_mercury_deposit_Slovenia
+I02,,Q,7.0,7.21821,7.214499,7.221934,unresolved,https://www.academia.edu/2952456/Ore_forming_fluids_in_the_Grubler_orebody_Idrija_mercury_deposit_Slovenia
+I02,,Cl_SO4,3.2,3.19407,3.191246,3.196898,reproduced,https://www.academia.edu/2952456/Ore_forming_fluids_in_the_Grubler_orebody_Idrija_mercury_deposit_Slovenia
+I02,,Na_K,16.7,16.64557,16.534591,16.757962,rounding compatible,https://www.academia.edu/2952456/Ore_forming_fluids_in_the_Grubler_orebody_Idrija_mercury_deposit_Slovenia
+I02,,Na_Li,515.5,438.33333,375.571429,526.2,rounding compatible,https://www.academia.edu/2952456/Ore_forming_fluids_in_the_Grubler_orebody_Idrija_mercury_deposit_Slovenia
+I03,,Q,3.0,2.92814,2.923721,2.932874,unresolved,https://www.academia.edu/2952456/Ore_forming_fluids_in_the_Grubler_orebody_Idrija_mercury_deposit_Slovenia
+I03,,Cl_SO4,34.7,35.95455,35.539326,36.37931,unresolved,https://www.academia.edu/2952456/Ore_forming_fluids_in_the_Grubler_orebody_Idrija_mercury_deposit_Slovenia
+I03,,Na_K,12.0,11.98361,11.878049,12.090909,reproduced,https://www.academia.edu/2952456/Ore_forming_fluids_in_the_Grubler_orebody_Idrija_mercury_deposit_Slovenia

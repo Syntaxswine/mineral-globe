@@ -1,0 +1,213 @@
+﻿code,name,eid,mapped,held,pits,rights,metal,coal,missing_material,coverage
+1,Ajdovščina,110200000110265167,30,10,30,0,0,0,0,working evidence
+2,Beltinci,110200000110265241,11,3,8,3,0,0,0,working evidence
+3,Bled,110200000110265324,9,1,8,1,0,0,0,working evidence
+4,Bohinj,110200000110265597,52,1,45,5,2,0,0,working evidence
+5,Borovnica,110200000110265670,4,3,4,0,0,0,0,working evidence
+6,Bovec,110200000110265753,23,2,21,1,1,0,1,working evidence
+7,Brda,110200000110265837,18,0,18,0,0,0,0,working evidence
+8,Brezovica,110200000110265910,38,4,38,0,0,0,0,working evidence
+9,Brežice,110200000110266058,55,13,47,7,0,1,0,working evidence
+10,Tišina,110200000110266132,19,5,19,0,0,0,1,working evidence
+11,Celje,110200000110266215,15,4,12,3,0,0,0,working evidence
+12,Cerklje na Gorenjskem,110200000110266306,6,0,6,0,0,0,0,working evidence
+13,Cerknica,110200000110266488,51,6,45,5,1,0,0,working evidence
+14,Cerkno,110200000110266561,52,4,49,2,1,0,0,working evidence
+15,Črenšovci,110200000110266645,6,1,6,0,0,0,0,working evidence
+16,Črna na Koroškem,110200000110266728,34,5,29,1,4,0,0,working evidence
+17,Črnomelj,110200000110266991,27,8,19,7,0,1,0,working evidence
+18,Destrnik,110200000110267023,6,0,5,1,0,0,0,working evidence
+19,Divača,110200000110267296,20,3,13,7,0,0,0,working evidence
+20,Dobrepolje,110200000110267379,3,4,2,1,0,0,0,working evidence
+21,Dobrova-Polhov Gradec,110200000110267452,70,9,69,1,0,0,2,working evidence
+22,Dol pri Ljubljani,110200000110267536,1,1,1,0,0,0,0,working evidence
+23,Domžale,110200000110267619,7,0,7,0,0,0,0,working evidence
+24,Dornava,110200000110267700,7,0,7,0,0,0,0,working evidence
+25,Dravograd,110200000110267882,14,2,10,4,0,0,0,working evidence
+26,Duplek,110200000110267965,7,0,6,1,0,0,0,working evidence
+27,Gorenja vas-Poljane,110200000110268005,80,5,71,8,1,0,0,working evidence
+28,Gorišnica,110200000110268187,3,2,3,0,0,0,0,working evidence
+29,Gornja Radgona,110200000110268260,0,0,0,0,0,0,0,no mapped record
+30,Gornji Grad,110200000110268344,31,5,29,2,0,0,0,working evidence
+31,Gornji Petrovci,110200000110268427,9,0,9,0,0,0,0,working evidence
+32,Grosuplje,110200000110268690,40,11,35,5,0,0,0,working evidence
+33,Šalovci,110200000110268773,3,0,3,0,0,0,0,working evidence
+34,Hrastnik,110200000110268856,22,4,18,3,0,1,0,working evidence
+35,Hrpelje-Kozina,110200000110277097,9,3,9,0,0,0,0,working evidence
+36,Idrija,110200000110268930,136,14,130,5,1,0,0,working evidence
+37,Ig,110200000110269078,21,3,21,0,0,0,0,working evidence
+38,Ilirska Bistrica,110200000110277170,31,2,27,3,0,1,0,working evidence
+39,Ivančna Gorica,110200000110269151,64,17,62,2,0,0,0,working evidence
+40,Izola,110200000110269235,0,0,0,0,0,0,0,no mapped record
+41,Jesenice,110200000110277253,16,4,15,0,1,0,0,working evidence
+42,Juršinci,110200000110269318,9,0,9,0,0,0,0,working evidence
+43,Kamnik,110200000110277337,105,15,96,9,0,0,0,working evidence
+44,Kanal,110200000110269409,13,4,10,3,0,0,0,working evidence
+45,Kidričevo,110200000110277410,40,4,24,16,0,0,0,working evidence
+46,Kobarid,110200000110269581,22,4,21,1,0,0,0,working evidence
+47,Kobilje,110200000110277501,2,0,2,0,0,0,0,working evidence
+48,Kočevje,110200000110269664,79,7,69,9,0,1,0,working evidence
+49,Komen,110200000110277683,7,4,6,1,0,0,0,working evidence
+50,Koper,110200000110277766,23,4,14,9,0,0,0,working evidence
+51,Kozje,110200000110269748,34,12,32,2,0,0,0,working evidence
+52,Kranj,110200000110277840,23,1,23,0,0,0,0,working evidence
+53,Kranjska Gora,110200000110277923,32,1,32,0,0,0,0,working evidence
+54,Krško,110200000110269821,54,15,43,11,0,0,0,working evidence
+55,Kungota,110200000110270084,0,0,0,0,0,0,0,no mapped record
+56,Kuzma,110200000110278061,0,0,0,0,0,0,0,no mapped record
+57,Laško,110200000110278145,56,13,52,2,1,1,0,working evidence
+58,Lenart,110200000110270167,6,0,6,0,0,0,0,working evidence
+59,Lendava,110200000110278228,20,8,19,1,0,0,0,working evidence
+60,Litija,110200000110270241,73,16,69,0,4,0,0,working evidence
+61,Ljubljana,110200000110278491,37,7,33,4,0,0,0,working evidence
+62,Ljubno,110200000110270324,50,1,46,4,0,0,0,working evidence
+63,Ljutomer,110200000110278574,25,8,22,3,0,0,0,working evidence
+64,Logatec,110200000110270597,53,7,51,2,0,0,0,working evidence
+65,Loška dolina,110200000110278657,14,4,13,1,0,0,0,working evidence
+66,Loški Potok,110200000110270670,25,7,25,0,0,0,0,working evidence
+67,Luče,110200000110270753,26,4,25,1,0,0,0,working evidence
+68,Lukovica,110200000110278731,37,3,30,4,3,0,0,working evidence
+69,Majšperk,110200000110270837,14,1,13,1,0,0,0,working evidence
+70,Maribor,110200000110278814,2,3,0,2,0,0,0,rights only
+71,Medvode,110200000110278905,31,4,30,0,1,0,0,working evidence
+72,Mengeš,110200000110270910,8,1,8,0,0,0,0,working evidence
+73,Metlika,110200000110279036,14,5,12,2,0,0,0,working evidence
+74,Mežica,110200000110271058,12,2,10,0,1,1,0,working evidence
+75,Miren-Kostanjevica,110200000110279119,5,2,5,0,0,0,0,working evidence
+76,Mislinja,110200000110271132,48,6,44,4,0,0,0,working evidence
+77,Moravče,110200000110271215,27,5,22,5,0,0,0,working evidence
+78,Moravske Toplice,110200000110271306,17,1,15,2,0,0,0,working evidence
+79,Mozirje,110200000110279200,30,3,29,0,1,0,0,working evidence
+80,Murska Sobota,110200000110271488,23,2,18,5,0,0,0,working evidence
+81,Muta,110200000110279382,0,1,0,0,0,0,0,no mapped record
+82,Naklo,110200000110279465,5,0,3,2,0,0,0,working evidence
+83,Nazarje,110200000110279549,13,3,13,0,0,0,0,working evidence
+84,Nova Gorica,110200000110271561,23,5,20,3,0,0,0,working evidence
+85,Novo mesto,110200000110279622,45,6,43,1,0,1,0,working evidence
+86,Odranci,110200000110271645,1,0,1,0,0,0,0,working evidence
+87,Ormož,110200000110271728,17,8,8,9,0,0,0,working evidence
+88,Osilnica,110200000110279895,8,1,8,0,0,0,0,working evidence
+89,Pesnica,110200000110271991,0,0,0,0,0,0,0,no mapped record
+90,Piran,110200000110279978,1,2,0,0,0,1,0,working evidence
+91,Pivka,110200000110280042,14,2,14,0,0,0,0,working evidence
+92,Podčetrtek,110200000110272023,15,6,12,2,1,0,0,working evidence
+93,Podvelka,110200000110280125,0,0,0,0,0,0,0,no mapped record
+94,Postojna,110200000110272296,29,4,28,1,0,0,0,working evidence
+95,Preddvor,110200000110272379,12,4,12,0,0,0,0,working evidence
+96,Ptuj,110200000110280398,4,1,4,0,0,0,0,working evidence
+97,Puconci,110200000110280471,13,1,12,1,0,0,0,working evidence
+98,Rače-Fram,110200000110272452,7,2,6,1,0,0,0,working evidence
+99,Radeče,110200000110280554,20,6,20,0,0,0,0,working evidence
+100,Radenci,110200000110272536,7,0,7,0,0,0,0,working evidence
+101,Radlje ob Dravi,110200000110272619,2,1,0,2,0,0,0,rights only
+102,Radovljica,110200000110272700,19,8,13,5,1,0,0,working evidence
+103,Ravne na Koroškem,110200000110272882,12,2,11,0,1,0,0,working evidence
+104,Ribnica,110200000110272965,36,10,33,3,0,0,0,working evidence
+105,Rogašovci,110200000110273187,8,0,5,3,0,0,0,working evidence
+106,Rogaška Slatina,110200000110273260,16,3,10,5,0,1,0,working evidence
+107,Rogatec,110200000110273005,9,1,9,0,0,0,8,working evidence
+108,Ruše,110200000110273344,2,0,0,2,0,0,0,rights only
+109,Semič,110200000110273427,32,6,25,7,0,0,0,working evidence
+110,Sevnica,110200000110273690,91,25,77,8,2,4,0,working evidence
+111,Sežana,110200000110273773,32,3,15,17,0,0,0,working evidence
+112,Slovenj Gradec,110200000110273856,41,5,37,2,0,2,0,working evidence
+113,Slovenska Bistrica,110200000110273930,20,1,14,6,0,0,0,working evidence
+114,Slovenske Konjice,110200000110274078,47,5,43,2,1,1,0,working evidence
+115,Starše,110200000110274151,6,0,5,1,0,0,0,working evidence
+116,Sveti Jurij ob Ščavnici,110200000110274235,4,0,4,0,0,0,0,working evidence
+117,Šenčur,110200000110274318,13,2,13,0,0,0,0,working evidence
+118,Šentilj,110200000110274409,0,1,0,0,0,0,0,no mapped record
+119,Šentjernej,110200000110274581,15,1,11,4,0,0,0,working evidence
+120,Šentjur,110200000110274664,42,3,36,6,0,0,0,working evidence
+121,Škocjan,110200000110274748,12,4,9,3,0,0,0,working evidence
+122,Škofja Loka,110200000110274821,38,6,33,4,1,0,0,working evidence
+123,Škofljica,110200000110275042,36,5,35,0,1,0,0,working evidence
+124,Šmarje pri Jelšah,110200000110275125,8,5,5,3,0,0,0,working evidence
+125,Šmartno ob Paki,110200000110275398,7,1,6,1,0,0,0,working evidence
+126,Šoštanj,110200000110275471,27,8,27,0,0,0,0,working evidence
+127,Štore,110200000110275554,9,7,9,0,0,0,0,working evidence
+128,Tolmin,110200000110275638,53,6,53,0,0,0,0,working evidence
+129,Trbovlje,110200000110275711,12,3,11,0,0,1,0,working evidence
+130,Trebnje,110200000110275802,20,6,17,3,0,0,0,working evidence
+131,Tržič,110200000110275984,42,5,40,0,2,0,0,working evidence
+132,Turnišče,110200000110276016,9,1,8,1,0,0,0,working evidence
+133,Velenje,110200000110276107,36,7,27,6,2,1,0,working evidence
+134,Velike Lašče,110200000110276289,57,10,56,0,1,0,0,working evidence
+135,Videm,110200000110280638,6,0,4,2,0,0,0,working evidence
+136,Vipava,110200000110276362,19,2,19,0,0,0,0,working evidence
+137,Vitanje,110200000110280711,17,2,9,8,0,0,0,working evidence
+138,Vodice,110200000110276446,1,1,1,0,0,0,0,working evidence
+139,Vojnik,110200000110280802,20,1,20,0,0,0,0,working evidence
+140,Vrhnika,110200000110276529,34,5,28,6,0,0,0,working evidence
+141,Vuzenica,110200000110280984,3,1,0,2,1,0,0,working evidence
+142,Zagorje ob Savi,110200000110276792,78,11,74,2,1,1,0,working evidence
+143,Zavrč,110200000110281016,3,0,3,0,0,0,0,working evidence
+144,Zreče,110200000110276875,30,8,24,5,0,1,0,working evidence
+146,Železniki,110200000110281289,39,4,36,2,1,0,0,working evidence
+147,Žiri,110200000110276958,9,0,7,2,0,0,0,working evidence
+148,Benedikt,110200000214276243,7,0,7,0,0,0,0,working evidence
+149,Bistrica ob Sotli,110200000214276326,10,7,9,1,0,0,0,working evidence
+150,Bloke,110200000214276599,23,4,23,0,0,0,0,working evidence
+151,Braslovče,110200000214276672,9,0,9,0,0,0,0,working evidence
+152,Cankova,110200000214276755,2,0,2,0,0,0,0,working evidence
+153,Cerkvenjak,110200000214276839,4,0,4,0,0,0,0,working evidence
+154,Dobje,110200000214276912,2,0,2,0,0,0,0,working evidence
+155,Dobrna,110200000214277050,21,3,21,0,0,0,0,working evidence
+156,Dobrovnik,110200000214277134,3,0,1,2,0,0,0,working evidence
+157,Dolenjske Toplice,110200000214277217,16,0,15,1,0,0,0,working evidence
+158,Grad,110200000214277308,6,0,6,0,0,0,0,working evidence
+159,Hajdina,110200000214277480,5,0,5,0,0,0,0,working evidence
+160,Hoče-Slivnica,110200000214277563,7,0,6,1,0,0,0,working evidence
+161,Hodoš,110200000214277647,1,0,1,0,0,0,0,working evidence
+162,Horjul,110200000214277720,16,1,15,1,0,0,0,working evidence
+163,Jezersko,110200000214277993,21,3,20,1,0,0,0,working evidence
+164,Komenda,110200000214278025,1,0,1,0,0,0,0,working evidence
+165,Kostel,110200000214278298,14,1,14,0,0,0,0,working evidence
+166,Križevci,110200000214278371,28,2,26,2,0,0,0,working evidence
+167,Lovrenc na Pohorju,110200000214278454,0,1,0,0,0,0,0,no mapped record
+168,Markovci,110200000214280195,6,1,5,1,0,0,0,working evidence
+169,Miklavž na Dravskem polju,110200000214280278,3,0,3,0,0,0,0,working evidence
+170,Mirna Peč,110200000214278538,4,2,3,1,0,0,0,working evidence
+171,Oplotnica,110200000214278611,8,1,5,3,0,0,0,working evidence
+172,Podlehnik,110200000214278702,1,0,1,0,0,0,0,working evidence
+173,Polzela,110200000214280351,13,3,8,5,0,0,0,working evidence
+174,Prebold,110200000214278884,8,2,7,0,1,0,0,working evidence
+175,Prevalje,110200000214280435,12,4,10,0,0,2,0,working evidence
+176,Razkrižje,110200000214278967,4,0,4,0,0,0,0,working evidence
+177,Ribnica na Pohorju,110200000214280518,2,0,0,2,0,0,0,rights only
+178,Selnica ob Dravi,110200000214279007,3,0,0,3,0,0,0,rights only
+179,Sodražica,110200000214280609,15,1,12,3,0,0,0,working evidence
+180,Solčava,110200000214279189,20,1,19,1,0,0,0,working evidence
+181,Sveta Ana,110200000214280781,10,1,10,0,0,0,0,working evidence
+182,Sveti Andraž v Slov. goricah,110200000214280864,0,0,0,0,0,0,0,no mapped record
+183,Šempeter-Vrtojba,110200000214279262,2,2,2,0,0,0,0,working evidence
+184,Tabor,110200000214279346,7,0,7,0,0,0,0,working evidence
+185,Trnovska vas,110200000214279429,0,0,0,0,0,0,0,no mapped record
+186,Trzin,110200000214279692,1,0,1,0,0,0,0,working evidence
+187,Velika Polana,110200000214280948,1,1,1,0,0,0,0,working evidence
+188,Veržej,110200000214279775,6,0,6,0,0,0,0,working evidence
+189,Vransko,110200000214281086,19,2,19,0,0,0,0,working evidence
+190,Žalec,110200000214281243,15,3,5,5,2,3,0,working evidence
+191,Žetale,110200000214279858,3,0,3,0,0,0,0,working evidence
+192,Žirovnica,110200000214281169,11,0,10,0,1,0,0,working evidence
+193,Žužemberk,110200000214279932,11,5,10,1,0,0,0,working evidence
+194,Šmartno pri Litiji,110200000214282647,64,11,50,14,0,0,0,working evidence
+195,Apače,110200000214364379,27,1,22,5,0,0,0,working evidence
+196,Cirkulane,110200000214364452,0,0,0,0,0,0,0,no mapped record
+197,Kostanjevica na Krki,110200000214364536,4,3,4,0,0,0,0,working evidence
+198,Makole,110200000214364619,4,0,4,0,0,0,0,working evidence
+199,Mokronog-Trebelno,110200000214364700,24,7,22,2,0,0,0,working evidence
+200,Poljčane,110200000214364882,20,6,12,7,0,1,0,working evidence
+201,Renče-Vogrsko,110200000240634530,6,3,0,6,0,0,0,rights only
+202,Središče ob Dravi,110200000214336328,9,0,9,0,0,0,0,working evidence
+203,Straža,110200000214336591,1,0,1,0,0,0,0,working evidence
+204,Sveta Trojica v Slovenskih goricah,110200000214336674,7,0,7,0,0,0,0,working evidence
+205,Sveti Tomaž,110200000214336757,6,0,6,0,0,0,0,working evidence
+206,Šmarješke Toplice,110200000214336831,10,2,10,0,0,0,0,working evidence
+207,Gorje,110200000240634613,30,0,30,0,0,0,0,working evidence
+208,Log-Dragomer,110200000240634704,3,0,3,0,0,0,0,working evidence
+209,Rečica ob Savinji,110200000240634886,9,1,7,2,0,0,0,working evidence
+210,Sveti Jurij v Slovenskih goricah,110200000240634969,5,0,5,0,0,0,0,working evidence
+211,Šentrupert,110200000240635008,13,3,9,3,1,0,0,working evidence
+212,Mirna,110200000240635180,7,3,4,2,0,1,0,working evidence
+213,Ankaran,110200000240635263,2,0,2,0,0,0,0,working evidence
