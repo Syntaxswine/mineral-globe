@@ -31,7 +31,7 @@ meta,_,raw,attrs=pyogrio.raw.read('/vsizip/'+Path(countries).resolve().as_posix(
 geo=dict(zip(meta['fields'],attrs))
 labels=geo['ADMIN']
 regions=dict(zip(labels,sh.from_wkb(raw)))
-names={'Palestine, State of':['Palestine'],'Sao Tome and Principe':['São Tomé and Principe'],'Saint Helena, Ascension and Tristan da Cunha':['Saint Helena'],'United States':['United States of America','Puerto Rico','United States Virgin Islands','Guam','American Samoa','Northern Mariana Islands'],
+names={'Brunei Darussalam':['Brunei'],'Palestine, State of':['Palestine'],'Sao Tome and Principe':['São Tomé and Principe'],'Saint Helena, Ascension and Tristan da Cunha':['Saint Helena'],'United States':['United States of America','Puerto Rico','United States Virgin Islands','Guam','American Samoa','Northern Mariana Islands'],
     'Russia, Kazakhstan':['Russia','Kazakhstan'],'Korea, North':['North Korea'],'Korea, South':['South Korea'],
     'Congo (Kinshasa)':['Democratic Republic of the Congo'],'Congo (Brazzaville)':['Republic of the Congo'],
     'Macedonia':['North Macedonia'],'Czech Republic':['Czechia'],'Tanzania':['United Republic of Tanzania'],

@@ -150,6 +150,8 @@ def generate():
     import faroes
     global faroe_studies
     faroe_studies=faroes.build(put,mine_surveys.table)
+    import brooketon
+    brooketon.register(put,links)
     import hebron
     global west_bank
     links.update(hebron.FILES)

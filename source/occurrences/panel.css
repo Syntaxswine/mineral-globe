@@ -485,3 +485,16 @@ label{min-height:24px;font-size:14px}label i{width:10px;height:10px;border-radiu
 @media(max-width:600px){
  #coverage #pnChart :is(th,td),#coverage #shDetail :is(th,td){font-size:12px;padding:6px 3px;overflow-wrap:anywhere}
 }
+
+#shBook .bnTabs .inlineButton{border:1px solid #97cacf4d;border-radius:5px;padding:7px 10px;min-height:34px}
+#shBook .bnTabs button[aria-pressed=true]{background:#ffd88812;border-color:#ffd88888}
+#shBook .bnPlot{margin:12px 0 16px;padding:10px;background:#051420;border-radius:8px}
+#shBook .bnPlot figcaption{font-size:12px;color:#c5d5e1;line-height:1.5}
+#shBook .bnPlot div{display:grid;grid-template-columns:44px 1fr 60px;align-items:center;gap:4px;font-size:12px;margin-top:8px}
+#shBook .bnPlot div>span:last-child{text-align:right;font-variant-numeric:tabular-nums}
+#shBook .bnPlot .bnBar{display:block;height:8px;background:#44627562}
+#shBook .bnPlot b{background:#90dfd1;height:100%;display:block}
+#shBook #bnMix div{grid-template-columns:65px 1fr 21px}
+#shBook #bnMix .bnGroup{display:grid;grid-template-columns:repeat(10,1fr);gap:3px}
+#shBook #bnMix .bnBar{height:33px}
+#shBook #bnMix small{margin-bottom:0}

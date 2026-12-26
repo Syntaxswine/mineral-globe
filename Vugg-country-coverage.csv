@@ -31,7 +31,7 @@ BW,Botswana,Botswana,33,0,AFR 17 · MRDS 15 · WQC 1,Multiple inventories,countr
 BV,Bouvet Island,,0,0,,No rows,country-list,0,0,0,0,0
 BR,Brazil,Brazil,10019,6,SGB 8596 · MRDS 1255 · LAC 102 · WU 52 · PH 9 · WQC 5,Multiple inventories,country-list,9977,103,109,0,103
 IO,British Indian Ocean Territory,,0,0,,No rows,country-list,0,0,0,0,0
-BN,Brunei Darussalam,,0,0,,No rows,country-list,0,0,0,0,0
+BN,Brunei Darussalam,Brunei Darussalam,1,0,BNC 1,Single inventory,country-list,1,0,0,0,0
 BG,Bulgaria,Bulgaria,48,0,EUR 29 · MRDS 19,Multiple inventories,country-list,48,21,33,0,21
 BF,Burkina Faso,Burkina Faso,15,0,AFR 9 · MRDS 5 · PH 1,Multiple inventories,country-list,14,13,15,0,13
 BI,Burundi,Burundi,28,0,AFR 28,Single inventory,country-list,27,41,45,0,41

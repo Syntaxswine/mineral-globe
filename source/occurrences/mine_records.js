@@ -1,7 +1,7 @@
 // One geographical reference, a map sheet, a licence and a reporting unit are different things.
 const recordView=(()=>{
  const repo='https://github.com/Syntaxswine/mineral-globe/blob/main/Vugg-'
- const titles={hebron:'West Bank',halite:'Halite brines',askar:'Bahrain',oman:'Oman and Cyprus',kg:'Kyrgyz licences',kumtor:'Kumtor',fluid:'Inclusion gas',growth:'Gold textures',us:'MSHA',nc:'New Caledonia',cagou:'Cagou growth',dzhida:'Dzhida fluids',gb:'UK yearbook',pennines:'Pennine fluids',coasts:'Quarry histories'}
+ const titles={brunei:'Brunei',malaysia:'Malaysia',hebron:'West Bank',halite:'Halite brines',askar:'Bahrain',oman:'Oman and Cyprus',kg:'Kyrgyz licences',kumtor:'Kumtor',fluid:'Inclusion gas',growth:'Gold textures',us:'MSHA',nc:'New Caledonia',cagou:'Cagou growth',dzhida:'Dzhida fluids',gb:'UK yearbook',pennines:'Pennine fluids',coasts:'Quarry histories'}
  const go=(k,l,on=false)=>'<button class="inlineButton" data-shelf="'+esc(k)+'" aria-pressed="'+on+'">'+esc(l)+'</button>'
  const pick=(id,label,pairs,v='')=>'<label>'+label+'<select id="'+id+'">'+pairs.map(([key,t])=>'<option value="'+esc(key)+'"'+(v===key?' selected':'')+'>'+esc(t)+'</option>').join('')+'</select></label>'
  const options=v=>[...new Set(v)].sort().map(t=>[t,t])
@@ -454,6 +454,110 @@ const recordView=(()=>{
    '<p>116 inclusions underlie the summaries. Individual signals and detection limits in the research supplement remain unchecked.</p>'+
    '<h3>Quartz generations</h3>'+seq('Bani Umar North')+sources)
  }
+ function brunei(mode){
+  const d=borneoStudy,a=d.area
+  const nav='<nav class="bnTabs">'+go('brunei','Area',!mode)+go('brunei/coal','Solid coal',mode==='coal')+go('brunei/trade','Trade',mode==='trade')+'</nav>'
+  const url=(f,t,p='')=>link(d.links[f]+(p?'#page='+p:''),t)
+  const head='<h3>Brunei · locating Brooketon</h3>'+nav
+  if(mode==='trade'){
+   const total=(rows,key)=>rows.reduce((t,r)=>t+(parseInt(r[key].replaceAll(',',''))||0),0)
+   $('shBody').innerHTML=head+'<p>Sales, exports and production measure different things. This table includes other workings. The atlas keeps it separate from mine output.</p>'+
+    '<small>Ooi (1995), Table 10 after Wilford (1961) p. 161. Indexed text only. Two column totals need a scan check.</small>'+
+    '<table><tr><th>1883–1941</th><th>Rows¹</th><th>Table total</th></tr>'+
+    [['Sales · long tons','sales_long_tons','597,575'],['Exports · long tons','exports_long_tons','315,396'],['Straits dollars','export_Straits_dollars','2,683,100']].map(([k,f,t])=>'<tr><td>'+k+'</td><td>'+fmt(total(d.trade,f))+'</td><td>'+t+'</td></tr>').join('')+
+    '</table><small>¹ Sum of numeric cells across the full period. Missing or dashed entries contribute no measurement. A mismatch could arise in the indexed text.</small>'+
+    '<div id="shFilters">'+query('Year')+pick('bnExport','Export series',[['','All entries'],['joint','Both collieries named'],['late','After 1924']])+'</div>'+box
+   list(d.trade,(r,q)=>r.year.includes(q)&&(!$('bnExport').value||($('bnExport').value==='joint'?r.exports_long_tons.includes('(a)'):+r.year>1924)),
+    r=>r.year+' · '+r.half+' half · row '+r.row,r=>'<h3>'+r.year+' · Brunei</h3><p>Sales · '+r.sales_long_tons+' long tons<br>Exports · '+r.exports_long_tons+' long tons<br>Export value · '+r.export_Straits_dollars+' Straits dollars</p>'+
+    (r.exports_long_tons.includes('(a)')?'<p class="gold">(a) Brooketon and Buang Tawar together. No split given.</p>':'')+
+    (r.year==='1893'?'<p>(c) The two listed destinations add to 10,759, short of the sales entry by 106. The note need not cover all sales.</p>':r.year==='1909'?'<p>(d) Approximate sales, incomplete records.</p>':r.year==='1938'?'<p>(b) Production of 464 tons is reported separately.</p>':+r.year>1924?'<p>A later export cannot establish which mine operated that year.</p>':'')+
+    '<small>N.A. means unavailable. Dashes are preserved. The 1883 export fields are unclear in the merged block.</small>'+link(r.source,'Table 10 · '+r.half+' row '+r.row)+' · '+link(repo+'Brunei-trade.csv','Values and footnote marks'),d.trade.find(r=>r.year==='1906'))
+   return
+  }
+  if(mode==='coal'){
+   $('shBody').innerHTML=head+'<p>As-received coal analyses. The four components should sum to about 100%. Sulfur is separate. None is fluid chemistry.</p>'+
+    '<div id="shFilters">'+query('Field or zone')+pick('bnCheck','Sum',all('Any result',d.coal.map(v=>v.check)))+'</div>'+box
+   list(d.coal,(r,q)=>normalize(r.field+' '+r.zone).includes(q)&&(!$('bnCheck').value||r.check===$('bnCheck').value),r=>r.row+' · '+r.field+' · '+r.check,
+   r=>'<h3>'+esc(r.field)+' · '+esc(r.zone)+'</h3><table>'+['Moisture','Ash','Volatile matter','Fixed carbon','Total sulfur'].map((s,i)=>'<tr><td>'+s+' · %</td><td>'+r[['moisture_ar_pct','ash_ar_pct','volatile_ar_pct','fixed_c_ar_pct','total_s_ar_pct'][i]]+'</td></tr>').join('')+
+    '</table><p>Four-part sum · '+(r.proximate_sum_pct?r.proximate_sum_pct+'%':'incomplete')+'<br>Heating value · '+r.heat_ar_kcal_kg+' kcal/kg</p>'+
+    (r.row==='1'?'<small>The text gives sulfur at 0.36% on an unknown basis. No sample key connects it to this row.</small>':'')+
+    (r.row==='6'?'<small>Ingei has zone B here but D on the preceding map.</small>':'')+
+    url('jogmec.pdf','Fig. 3.6-5 · row '+r.row,170)+' · '+link(repo+'Brunei.csv','All ten assays'))
+   return
+  }
+  $('shBody').innerHTML=head+'<p>Why place a coal mine here? The '+url('str.pdf','Muara visitor map',1)+' puts a mine cart northeast of the roundabout. A '+url('tunnel.html','2009 report')+' describes a tunnel nearby. A '+url('er.html','2011 field visit')+' describes ruins north of the junction. The explorers were unsure whether an opening was a shaft.</p>'+
+   '<p class="gold">Approximate area only. The marker uses the rounded centre of candidate reserve 6057. No entrance, workings boundary or surviving structure is verified.</p>'+go('map/'+a.site,'Open Brooketon on the globe ↗')+
+   '<article><h3>Which reserve fits?</h3><p>Two of '+a.window_features+' gazette features in the Muara search window list the Museums Department. Compare their nearest distance to the roundabout road line.</p>'+
+   '<table><tr><th>Reserve</th><th>Area · ha</th><th>Gap · m</th></tr>'+
+   [['6057',a.candidate_m2,a.gap_m],['2066',a.other_m2,a.other_gap_m]].map(([id,area,gap])=>'<tr><td>'+id+'</td><td>'+(area/10000).toFixed(3)+'</td><td>'+gap+'</td></tr>').join('')+
+   '</table><figure class="bnPlot"><figcaption>Distance to roundabout line · metres</figcaption>'+
+   [['6057',a.gap_m],['2066',a.other_gap_m]].map(([k,gap])=>'<div><span>'+k+'</span><span class="bnBar"><b style="width:'+100*gap/1300+'%"></b></span><span>'+fmt(Math.round(gap))+' m</span></div>').join('')+
+   '</figure><p>The '+url('ms.pdf','2006 order',3)+' lists 62.205 acres or 25.173 ha. GR 6057 is '+Math.abs(a.relative_pct).toFixed(2)+'% smaller. Its plan field is blank. The '+url('mmn18.pdf','minister’s reply',210)+' gives 62 acres and 25.7 ha, which are not equivalent.</p>'+
+   '<small>Road geometry checks the landmark. The two sources locate its centre '+a.junction_check_m.toFixed(1)+' m apart. That is not mine accuracy. The farthest candidate vertex is '+a.farthest_vertex_m+' m from the marker.</small>'+
+   link('https://geoportal.survey.gov.bn/map','Survey Department · search Gazette 6057')+' · '+link('https://www.openstreetmap.org/way/157482417/history/13','© OpenStreetMap contributors')+' · '+link(repo+'Brunei-area.csv','Calculation')+
+   '</article><article><h3>Still unplaced</h3><p>Buang Tawar on Berambang Island supplied steam launches. The published locality does not locate a pit. Buli Hill and Kianggeh are separate leads.</p>'+url('jogmec.pdf','JOGMEC pp. 144–146',166)+' · '+link(repo+'Brunei-sources.csv','Queries and fingerprints')+'</article>'
+ }
+ function malaysia(mode){
+  const d=borneoStudy,m=d.meta
+  const nav='<nav class="bnTabs">'+go('malaysia','Raman',!mode)+go('malaysia/heat','Thermal',mode==='heat')+go('malaysia/growth','Growth',mode==='growth')+go('malaysia/bau','Bau fluids',mode==='bau')+'</nav>'
+  const head='<h3>Malaysia · quartz and trapped fluids</h3>'+nav
+  const sites=(rows)=>pick('mySite','Locality',all('All localities',rows.map(r=>r.site)))
+  const site=r=>!$('mySite').value||r.site===$('mySite').value
+  const ref=(p,label)=>link(d.links['pen.pdf']+'#page='+p,label)
+  if(mode==='bau'){
+   $('shBody').innerHTML=head+'<p>Bau district · Sarawak, Borneo. These preliminary ranges apply to different materials. They do not describe a single inclusion cooling.</p>'+
+    '<article><h3>Calcic skarn and Type 2 veins</h3><p>Primary inclusions in quartz contain liquid, vapour and daughter minerals. Cubes were identified as halite. The paper leaves the needle-like phase unnamed here.</p><strong>Thᵥ 280–315 °C · Thₛ 185–190 °C</strong><p>The authors suggest some magmatic input. They found no KCl or K–Fe–Cl daughter phases to establish a large contribution.</p></article>'+
+    '<article><h3>Crosscutting quartz</h3><p>The later quartz contains submicron liquid and vapour inclusions. No temperature is assigned to this generation.</p></article>'+
+    '<article><h3>Carbonate replacement</h3><strong>Th 210–240 °C · ice melting −2.6 to −1.0 °C</strong><p>The authors describe low salinity. The NaCl equivalents discussed for US analogues are excluded.</p></article>'+
+    link(d.links['bau.pdf']+'#page=13','Percival et al. (1990) · p. 13, both columns')+' · '+go('malaysia/growth','Check the order ↗')
+   return
+  }
+  if(mode==='growth'){
+   $('shBody').innerHTML=head+'<p>Read each pair locally. Coexisting minerals have no implied order. A vein type at Bau is unrelated to an inclusion type in Penjom.</p>'+
+    '<div id="shFilters">'+sites(d.growth)+query('Mineral, texture or sample')+'</div>'+box
+   list(d.growth,(r,q)=>site(r)&&normalize([r.earlier,r.later,r.observation,r.locator].join(' ')).includes(q),
+    r=>r.id+' · '+r.site+' · '+r.later,r=>'<h3>'+esc(r.site)+' · '+r.id+'</h3><p><strong>'+esc(r.earlier)+' → '+esc(r.later)+'</strong></p><p>'+esc(r.observation)+'</p><small class="gold">'+esc(r.limit)+'</small>'+link(r.source,r.locator)+' · '+link(repo+'Malaysia-growth.csv','Growth register'))
+   return
+  }
+  if(mode==='heat'){
+   $('shBody').innerHTML=head+'<p>Tables 1 and 2 give 58 rows without Raman identifiers. Tersang repeats ten Th values. At Penjom, §5 says only Type III underwent freezing tests. Table 2 puts nine salinities under Type I.</p>'+
+    '<div id="shFilters">'+sites(d.heating)+pick('myType','Inclusion type',all('Any type',d.heating.map(r=>r.type)))+query('Table row or note')+'</div>'+box
+   list(d.heating,(r,q)=>site(r)&&(!$('myType').value||r.type===$('myType').value)&&(String(r.row)===q||normalize(r.caution).includes(q)),
+    r=>r.site+' · '+r.type+' · row '+r.row,r=>'<h3>'+r.site+' · type '+r.type+'</h3><p>First melt · '+r.Tf_C+' °C<br>Freezing point depression as printed · '+r.FPD_C+' °C<br>Homogenisation · '+r.Th_C+' °C</p>'+
+    '<p>Salinity · wt% NaCl equivalent<br>Printed · '+r.reported_wt_pct+'<br>Calculated · '+(r.calculated_wt_pct||'unavailable')+'</p>'+
+    '<small>nd means no data here. The calculation uses the absolute freezing depression in the Table 1 polynomial. Extra digits show the arithmetic.</small>'+
+    (r.caution?'<p class="gold">'+r.caution+'</p>':'')+
+    (r.site==='Penjom'?'<small>Type I values span 4.30–8.68 in Table 2. §5 reports 4.34–9.34.</small>':r.site==='Tersang'?'<small>Table 1 reaches 9.21. §5 stops at 8.95.</small>':'')+
+    link(r.source,'Table '+r.table+' · row '+r.row)+' · '+link(repo+'Malaysia-thermal.csv','Calculation register'),d.heating.find(r=>r.table===2&&r.row===19))
+   return
+  }
+  const colors=['#90dfd1','#e2b96a','#bcabf2']
+  const mix=[1,2,5]
+  const bars=['Tersang','Selinsing','Penjom'].map(place=>{
+   const rows=d.samples.filter(r=>r.site===place)
+   return '<div><span>'+place+'</span><span class="bnGroup">'+rows.map(r=>'<span class="bnBar" title="'+esc(r.sample)+'">'+
+    mix.map((j,k)=>'<b style="background:'+colors[k]+';height:'+r.printed[j]+'%"></b>').join('')+'</span>').join('')+'</span><span>'+rows.length+'</span></div>'
+  }).join('')
+  $('shBody').innerHTML=head+'<p>Type I inclusions in quartz. Gas-phase mole percentages omit the water and dissolved salts needed for a broth. Sample codes join the two sources. Neither assigns a growth band to each analysis.</p>'+
+   '<figure class="bnPlot" id="bnMix"><figcaption>Each bar is one analysis · Table 3 order</figcaption>'+bars+
+   '<small>'+mix.map((g,i)=>'<span style="color:'+colors[i]+'">'+m.gases[g]+'</span>').join(' · ')+'　Full gas composition</small></figure>'+
+   '<div id="shFilters">'+sites(d.samples)+pick('myGas','Reported composition',[['','All gas mixtures'],['CH4','Includes methane'],['N2','Includes nitrogen'],['nd','Workbook non-detection']])+query('Raman sample code')+'</div>'+box
+  list(d.samples,(r,q)=>{
+   const g=$('myGas').value
+   return site(r)&&normalize(r.sample).includes(q)&&(!g||(g==='nd'?r.workbook.includes('nd'):r.printed[m.gases.indexOf(g)]>0))
+  },r=>r.sample+' · '+r.site,r=>{
+   const col=i=>String.fromCharCode(65+i)+r.xls
+   const portion=mix.map((i,k)=>r.printed[i]?'<span style="color:'+colors[k]+'">'+m.gases[i]+' '+r.printed[i]+'%</span>':'').filter(Boolean)
+   return '<h3>'+r.sample+' · '+r.site+'</h3><strong>'+portion.join(' · ')+'</strong><p>Dilor SuperLabram · 514.5 nm · Geoscience Australia</p>'+
+    (r.workbook.includes('nd')?'<p class="gold">CO₂ at O27 is nd, meaning not detected. The article prints 0. E27 contains 635 at the 1285 cm⁻¹ band. F27 is blank. Keep the lab result as reported.</p>':'')+
+    '<small>Both composition columns use mol%. GASRATIO · 16 November 2010.</small><table><tr><th>Gas</th><th>Table 3</th><th>S1</th><th>Cell</th></tr>'+
+    m.gases.map((g,i)=>'<tr><td>'+g+'</td><td>'+r.printed[i]+'</td><td>'+(r.workbook[i]==='nd'?'nd':Number(r.workbook[i].toFixed(6)))+'</td><td>'+col(13+i)+'</td></tr>').join('')+'</table>'+
+    '<details><summary>Raman bands · '+r.signals.filter(v=>v!=='').length+' entries</summary><small>Column labels give the shift in cm⁻¹. The sheet does not specify a unit for the entries below. A blank is not a zero.</small>'+
+    '<table><tr><th>Gas</th><th>cm⁻¹</th><th>Entry</th><th>Cell</th></tr>'+m.channels.map((g,i)=>'<tr><td>'+g+'</td><td>'+m.shifts[i]+'</td><td>'+(r.signals[i]===''?'blank':r.signals[i])+'</td><td>'+col(i+3)+'</td></tr>').join('')+'</table></details>'+
+    '<p>'+ref(13,'Table 3 · row '+r.row)+' · '+link(m.archive,'Lab workbook (ZIP)')+' · '+link(repo+'Malaysia-Raman.csv','Cell register')+'</p>'+
+    (r.site==='Penjom'?'<small>COM00973.00 is a Penjom processing reference. No sample position is inferred from the plant.</small>':'')
+  },d.samples.find(r=>r.sample==='PEN-1'))
+ }
  function hebron(data,focus){
   const rows=data.rows, initial=rows.find(r=>r.site===focus)||rows.find(r=>r.site==='HBQ-63-096')
   const sheet='https://github.com/Syntaxswine/mineral-globe/blob/main/Vugg-Hebron-'
@@ -537,7 +641,9 @@ const recordView=(()=>{
   const [area,...tail]=key.split('/')
   const focus=tail.join('/')
   display('Mines, licences and analytical records','<style>#shBook{overflow-wrap:anywhere}#shBook article{border-top:1px solid #8dcabc52;padding:10px 0;margin-top:10px}#shBook small,#shBook select,#shBook input{display:block;margin:6px 0}#shBook input,#shBook select{padding:7px;width:100%;min-width:0}#shBook summary{cursor:pointer}#shBook nav{display:flex;flex-wrap:wrap;gap:4px;margin:10px 0}#shBook button[aria-pressed=true]{color:#ffd888;border-color:#ffd888}#shBook table{font-size:12px;width:100%;text-align:left;margin:10px 0;border-collapse:collapse}#shBook tr{border-bottom:1px solid #92acb73b}#shBook td,#shBook th{padding:5px 2px}#shBook th{color:#a1ddd6}</style><section id="shBook">'+go('back','← Mine directory')+
-   '<nav>'+Object.entries(titles).map(([k,t])=>go(k,t,k===area)).join('')+'</nav><div id="shBody"></div><p>'+link(repo+(['hebron','halite'].includes(area)?'Hebron':['askar','oman'].includes(area)?'From-Askar':['gb','pennines'].includes(area)?'BritPits':['nc','cagou','coasts','dzhida'].includes(area)?'Coasts':'Registers')+'.md','Methods and limits')+'</p></section>')
+   '<nav>'+Object.entries(titles).map(([k,t])=>go(k,t,k===area)).join('')+'</nav><div id="shBody"></div><p>'+link(repo+(['brunei','malaysia'].includes(area)?'Brunei':['hebron','halite'].includes(area)?'Hebron':['askar','oman'].includes(area)?'From-Askar':['gb','pennines'].includes(area)?'BritPits':['nc','cagou','coasts','dzhida'].includes(area)?'Coasts':'Registers')+'.md','Methods and limits')+'</p></section>')
+  if(area==='brunei')brunei(focus)
+  if(area==='malaysia')malaysia(focus)
   if(area==='hebron')hebron(data.hebron,focus)
   if(area==='halite')halite(focus)
   if(area==='askar')askar(data.askar)

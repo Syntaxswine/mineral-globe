@@ -34,9 +34,9 @@ def verify_public():
     data = json.loads(gzip.decompress(blob))
     del html,blob
     rows = {r[7]:r for r in data['rows']}
-    assert len(rows)==len(data['rows'])==manifest['mine_records']==488927
-    assert len(rows)+len(data['extra'])==manifest['positions']==489471
-    assert sum(r[3] not in ('United States','') for r in rows.values())==manifest['non_US']==309558
+    assert len(rows)==len(data['rows'])==manifest['mine_records']==488928
+    assert len(rows)+len(data['extra'])==manifest['positions']==489472
+    assert sum(r[3] not in ('United States','') for r in rows.values())==manifest['non_US']==309559
     assert 'LAC-288' not in rows and 'QCN-6504' in rows
     import check_afghanistan
     check_afghanistan.verify(data,rows,table,manifest)
@@ -66,6 +66,8 @@ def verify_public():
     check_frontiers.verify(data,rows,table,manifest)
     import check_areas
     check_areas.verify(data,rows,table,manifest)
+    import check_brunei
+    check_brunei.public(data,rows,table,manifest)
     import check_hebron
     check_hebron.verify(data,rows,table,manifest)
     import check_bahrain
@@ -267,6 +269,8 @@ if __name__=='__main__':
         check_frontiers.sources(table)
         import check_areas
         check_areas.sources(table)
+        import check_brunei
+        check_brunei.sources()
         import check_hebron
         check_hebron.sources(table)
         import check_bahrain

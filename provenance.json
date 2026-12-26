@@ -2,15 +2,26 @@
   "footprints": 73913,
   "footprint_pairs": 14076,
   "separate_openings": 8619,
-  "mine_records": 488927,
-  "positions": 489471,
-  "non_US": 309558,
+  "mine_records": 488928,
+  "positions": 489472,
+  "non_US": 309559,
   "excluded_inventories": [
     "BC",
     "NODD",
     "ON"
   ],
   "audits": {
+    "Vugg-Brunei.md": "982671f328b1e351730001c961b6ccdcc3cf1573f235b31d827fc6709071cfea",
+    "Vugg-Brunei.csv": "181c8b8f63bdd53a65f27f83515369b8d080d9d6099d6f73f07e1d9fba9927f2",
+    "Vugg-Brunei-inputs.csv": "7befdfe371e9efc0047ca5dd300e6883f35d02064401d1971dc8cae4a5d32ea4",
+    "Vugg-Brunei-area.csv": "958517633425d393e16985083c05f448c7c4a9d60a3e22ec4ef42a94503e37e7",
+    "Vugg-Brunei-sources.csv": "441d2e60eba02aa62cf08c8dacf311fdf3c58001ff4f1c22368fd9faaa0b150b",
+    "Vugg-Brunei-trade.csv": "1130caf30c2a18422081bb011c3d5bfefe23da044729bad4604f227cfcc6d9c9",
+    "Vugg-Malaysia-Raman.csv": "613df47775b14fcb9745f58d0442f3ab4ea720877c16de10cfa8bf82ed3f083e",
+    "Vugg-Malaysia-spectra.csv": "b8783ec00e91dbbedc50bc06a3da5abdbd23441d082d8eeaf89b71b275ddb810",
+    "Vugg-Malaysia-thermal.csv": "6081df106d4f3c5686751d0f4b0092b3400ee33acb5e9028752f929d60ff5bb6",
+    "Vugg-Malaysia-growth.csv": "f79b547a717ad7ab25e9c89dfd517cba9e79381916569d4a5b7eb693e6c95b74",
+    "Vugg-Malaysia-study.json": "2aa78f910cb33905ef902f40ac4d0a0ae13222c6481f3b969eb40a62adc2676f",
     "Vugg-Hebron.md": "bd9b29d46e451217bc31a6cfc84de359a31b951ddf3cd9da955384c92f046cdc",
     "Vugg-Hebron-marks.csv": "8f36fae29fdd36077261c8854ea0a15d7283fdd762fe0194aa86933b3f647b09",
     "Vugg-Hebron-plans.csv": "1c2f96c0ad2012df56b07ea47dc990773295e9e1c7840db7ac8d075dc50fa029",
@@ -68,7 +79,7 @@
     "Vugg-Kukulbey-mines.csv": "6ef0ab7a625d9ea2284227fb812b8be691507deb3b8c8300183a08cc51016748",
     "Vugg-Bukuka-trace.csv": "1712ab0e7f5c68d081ff5e5a4b2e53ccbc44ddcf7802ed406384c5d6d9934062",
     "Vugg-Kukulbey.csv": "3f32749a3a6305fd40e203719330f812d2db73068fd5511a19816e4d9b385e03",
-    "Vugg-country-coverage.csv": "b83dfbd2264ee9e2c143e900f310c6a69eb3a2180d3b79b459257a8e0b312578",
+    "Vugg-country-coverage.csv": "66ade32c744485e7c9b7f0ce83db920a0f9381c06087b11ddfe7819faec9875c",
     "Vugg-Greenland.csv": "f4fed0135f3fdad2580cca4347fe94126a18b4e6a55702ac6245c9461e0e758c",
     "Vugg-Latvia.csv": "539843f6123a5c53c2a7c748ce9fd6b3ba91aedc974f501cdcc880636ac4201c",
     "Vugg-IPIS-sites.csv": "b7859d7ee95df7b772cd68d8cd65b4fb901fc1aecfb1899cd94d789f93457f4d",
@@ -302,7 +313,7 @@
     "Vugg-growth-chemistry.csv": "867bc0fc990fd46fb99763369e917165b79919db78315ee7a5a4a2b8b3c14be2",
     "Vugg-paragenesis.csv": "8061919732b5cb0bbc73080dc0f800d7c82d3a781588e032128405dbf22abfd9",
     "Vugg-facilities.csv": "a739a14588a91bdad6bd8badcf9d5add732610f7ed71b51251249db3dedaa9ca",
-    "Vugg-regional-sources.csv": "08cc2f334942b924dd6eb415900058417e2c0c09704ebf78c6e0412fa146672f",
+    "Vugg-regional-sources.csv": "fbce550e9404257d834c9427b5a0d50ba1a667048aae0e18654e9b3dd4b86dc2",
     "Vugg-sources.csv": "6f2e6a915c912ac1c023b5f5e81156965ae60c8d0752b0171e27ab025b4357f8",
     "Vugg-study-localities.csv": "acc3816f2ad0dcfe6d1e1a661869884e99a233abc002aab77eacff49e42e9630"
   },
@@ -371,9 +382,9 @@
       "staged": 245
     }
   },
-  "archive_sha256": "2878c4fa470a4e4a3a6347b280bb29b831c341f2531d8e085f3a0f8234bb9a67",
+  "archive_sha256": "b81f5b3d5e8c28f247539b8474373ef19c39f342f82775d81654e6a3d8161934",
   "payload_sha256": {
-    "mines.gz": "f61c28a83c8f0b13453232c25019d5c8a52676cf9f106cfbecb84edadb670dda",
+    "mines.gz": "f6ed8910d12ea0a0a3422273182e719bde824e89b33f9a618929da2e9d3a89b8",
     "network.gz": "39c6d88ba6fa856bc14112267292638eba2f4384bb1fc505f109eb8d593ce804",
     "catalog.gz": "811b1e3e6c5e28be52ff7f11be104adfd630598c47c04da34f4627cbefa71a35",
     "supplement.gz": "705fcff8b3211dd5a9a42904e378f16bbbc4ac22e81f0d7af833418d8cd14eca"

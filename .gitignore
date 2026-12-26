@@ -419,6 +419,10 @@
 !/Vugg-Cagou-Dzhida-growth.csv
 !/Vugg-Titano.csv
 !/source/occurrences/check_brunei.py
+!/source/occurrences/brooketon.py
+!/source/occurrences/malaya.py
+!/Vugg-Malaysia-*.csv
+!/Vugg-Malaysia-study.json
 node_modules/
 .git/
 __pycache__/
