@@ -83,6 +83,8 @@ const mineResearch=(()=>{
       link(data.alpine.malta,'Source metadata')+' · '+link(docs+'source/occurrences/swiss.py','Linkage check'):'')+
      (r.code==='GM'?'<small class="gold">Wassu · a laterite quarry is documented east of the circles. The submitted coordinates land west of them. Position withheld.</small>'+link(docs+'Vugg-Fagaalu.md#wassu-in-the-gambia','Check the two bearings'):'')+
      (r.code==='AS'?'<small>One approximate platform at Faga’alu · no island-wide inventory.</small>'+link('#shore/tutuila','Trace the cut'):'')+
+     (r.code==='WF'?'<small>One basalt quarry in Sigave. Separate Tuatafa permits remain unconfirmed.</small>'+link('#registers/matapu','Review the Matapu inspection'):'')+
+     (r.code==='NZ'?link('#registers/qmap','Survey points and coast check')+' · '+link('#registers/hauraki','Hauraki fluids'):'')+
      (r.code==='CZ'?'<small>ČGS · mined deposits and a separate register of workings. Fourteen border checks.</small>'+link('#registers/czech','Inspect a deposit')+' · '+link('#registers/former','Review old workings'):'')+
      (r.code==='IO'?'<small>Atoll reference for reef removal by 1972.</small>'+link('#registers/diego','Read the letter'):'')+
      (r.code==='TK'?'<small>The coarse map misses the inhabited motu. Two observed and two historical areas.</small>'+link('#registers/islands','Compare survey evidence'):'')+

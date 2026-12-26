@@ -1,7 +1,7 @@
 // One geographical reference, a map sheet, a licence and a reporting unit are different things.
 const recordView=(()=>{
  const repo='https://github.com/Syntaxswine/mineral-globe/blob/main/Vugg-'
- const titles={former:'Czech district review',bytiz:'Bytíz · shaft 19',czech:'Czech deposits',trebic:'Třebíč fluids',diego:'Diego Garcia',islands:'Island surveys',sayan:'Sayan and Kultuma',lombardy:'Lombardy plans',gorno:'Gorno fluids',latvia:'Baltic records',tin:'Vysokogorskoe',kola:'Kola and Tuva',macao:'Macao',maldives:'Maldives',brunei:'Brunei',malaysia:'Malaysia',hebron:'West Bank',halite:'Halite brines',askar:'Bahrain',oman:'Oman and Cyprus',kg:'Kyrgyz licences',kumtor:'Kumtor',fluid:'Inclusion gas',growth:'Gold textures',us:'MSHA',nc:'New Caledonia',cagou:'Cagou growth',dzhida:'Dzhida fluids',gb:'UK yearbook',pennines:'Pennine fluids',coasts:'Quarry histories'}
+ const titles={matapu:'Matapu · Futuna',qmap:'New Zealand',hauraki:'Hauraki fluids',former:'Czech district review',bytiz:'Bytíz · shaft 19',czech:'Czech deposits',trebic:'Třebíč fluids',diego:'Diego Garcia',islands:'Island surveys',sayan:'Sayan and Kultuma',lombardy:'Lombardy plans',gorno:'Gorno fluids',latvia:'Baltic records',tin:'Vysokogorskoe',kola:'Kola and Tuva',macao:'Macao',maldives:'Maldives',brunei:'Brunei',malaysia:'Malaysia',hebron:'West Bank',halite:'Halite brines',askar:'Bahrain',oman:'Oman and Cyprus',kg:'Kyrgyz licences',kumtor:'Kumtor',fluid:'Inclusion gas',growth:'Gold textures',us:'MSHA',nc:'New Caledonia',cagou:'Cagou growth',dzhida:'Dzhida fluids',gb:'UK yearbook',pennines:'Pennine fluids',coasts:'Quarry histories'}
  const go=(k,l,on=false)=>'<button class="inlineButton" data-shelf="'+esc(k)+'" aria-pressed="'+on+'">'+esc(l)+'</button>'
  const pick=(id,label,pairs,v='')=>'<label>'+label+'<select id="'+id+'">'+pairs.map(([key,t])=>'<option value="'+esc(key)+'"'+(v===key?' selected':'')+'>'+esc(t)+'</option>').join('')+'</select></label>'
  const options=v=>[...new Set(v)].sort().map(t=>[t,t])
@@ -1265,11 +1265,95 @@ const recordView=(()=>{
   $('syCloud').onclick=e=>{const t=e.target.closest('circle');if(t){$('syNumber').value=t.dataset.fi;plot()}}
   plot()
  }
+ function matapu(m,focus){
+  const {zones,stats,events,names,ties}=m
+  const ring=(z,top)=>JSON.parse(top?z.upper_pixels:z.lower_pixels).map(p=>p.join(',')).join(' ')
+  const key=focus==='plan'
+  const graph=(top)=>{
+   const cs=top?'200 168 1060 510':'699 220 500 205'
+   const road=top?'M206 350L484 285L759 250L969 258L1070 307L1203 487':'M690 297L954 252L1010 249L1090 292L1189 390'
+   return '<svg role="img" aria-label="The two planned zones on the inland side of RT1" style="width:100%;height:auto;display:block;stroke:none;background:#0d1d2a;border-radius:6px" viewBox="'+cs+'">'+
+    '<path d="'+road+'" stroke="#657987" stroke-width="'+(top?30:12)+'" fill="none"/>'+
+    zones.map((z,i)=>'<polygon points="'+ring(z,top)+'" fill="'+(i?'#77d4c8':'#efbd72')+'" stroke="#f4eddc" stroke-width="2"/>').join('')+
+    '<g fill="#0b2330" font-size="'+(top?37:17)+'" font-weight="700">'+(top?'<text x="389" y="412">2</text><text x="934" y="365">1</text>':'<text x="798" y="329">2</text><text x="1020" y="308">1</text>')+'</g>'+
+    (top?'<path d="M396 595v16m0 -8h582m0 -8v16" stroke="#fff" stroke-width="3"/><text x="686" y="650" fill="white" text-anchor="middle" font-size="31">150 m</text>':'')+'</svg>'
+  }
+  $('shBody').innerHTML='<h3>Pointe de Matapu · Futuna</h3><p>One basalt quarry for the Leava wharf, two zones on the 2022 plan. The operator appears as ETMF and Eiffage. Orders using Makapu refer back to the same permit.</p>'+
+   '<nav>'+go('matapu','Inspection & orders',!key)+go('matapu/plan','Compare plans',key)+go('map/WFM-853','Locate on globe')+'</nav>'+
+   graph(!key)+'<small>RT1 in grey · amber Matapu 1 · teal Matapu 2. Redrawn from the '+(key?'lower':'upper')+' panel of '+link(events[6].url,'order 2022-108, p. 22691')+'. Road schematic.</small>'+
+   '<p class="gold">The 2021 notice orders work outside the approved limits to stop. These later plans cannot tell us the shape of the excavation.</p>'+
+   (key?'<h4>Same zones, different outlines</h4>'+graph(true)+
+    '<table><thead><tr><th>Area estimate</th><th>Upper scale</th><th>Lower fit</th></tr></thead><tbody>'+zones.map(z=>'<tr><th>'+z.zone+'</th><td>'+fmt(z.upper_m2)+' m²</td><td>'+fmt(z.lower_m2)+' m²</td></tr>').join('')+'</tbody></table>'+
+    '<p>The upper panel has a 150 m scale. The lower one uses a fit to French aerial photography. The two estimates for zone 2 disagree. Neither measures extraction.</p>'+
+    '<p>Marker at the approximate centre of zone 1. The 12 controls give '+stats.rms+' m RMS error, up to '+stats.maximum+' m. Omitting one control moves the marker by up to '+zones[0].max_shift_m+' m. These checks measure how the images align. Survey accuracy is unknown.</p>'+
+    '<details><summary>Check the control points</summary><small>'+link(zones[0].control,'IGN aerial reference')+' · '+link(repo+'Matapu-controls.csv','Pixel pairs')+'</small><table><tr><th>Feature</th><th>Fit</th><th>Omitted</th></tr>'+ties.map(t=>'<tr><td>'+esc(t.feature)+'</td><td>'+t.residual_m+' m</td><td>'+t.omit_one_residual_m+' m</td></tr>').join('')+'</table></details>'+
+    '<h4>Two headlands share the name</h4><p>The permit names Tavai. The road bend and rocky bay match the northern headland. Distances are from the marker.</p>'+
+    names.map(t=>'<small>'+link(t.url,'GeoNames '+t.id)+' · '+t.lat+', '+t.lon+' · '+fmt(t.metres)+' m</small>').join('')+
+    '<p>Tuatafa in Alo has a separate operator and two permits. Its trial coordinates stay outside the inventory.</p>'+link(repo+'Coasts.md#tuatafa-on-futuna','Review Tuatafa'):
+    '<h4>How the evidence changed</h4>'+events.map(r=>'<article><strong>'+esc(r.date)+'</strong><p>'+esc(r.evidence)+'</p>'+link(r.url,r.locator)+'</article>').join(''))
+ }
+ function qmap(data,focus){
+  const n=data.nz,rows=Object.entries(data.regional).filter(([id,v])=>v.qmap).map(([id,v])=>({id,...v,shore:n.shore[id]}))
+  const current=rows.find(v=>v.id==='NZQ-'+(focus||'M1777'))
+  const hits=id=>n.near.filter(t=>[t.site,t.candidate].includes(id))
+  const nearby=new Set(n.near.flatMap(t=>[t.site,t.candidate]))
+  const detail=v=>{
+   const [uuid,source,rock,sym,date,unit]=v.qmap,[coast,island,num,dist]=v.shore
+   const others=hits(v.id)
+   return '<article><h3>'+esc(v.name)+'</h3><p>'+esc(v.raw)+' · '+esc([v.primary,v.secondary].filter(Boolean).join(', '))+'</p>'+
+    '<nav>'+go('map/'+v.id,'Show on globe')+go('hauraki','Hauraki fluids ↗')+'</nav>'+
+    '<p>GNS lists a positional accuracy of 500 m. '+(date?'Map capture year '+new Date(date).getUTCFullYear()+'. ':'')+'The symbol records a map classification. Present activity and the individual mine name are unknown.</p>'+
+    '<p><strong>Geological context</strong> · '+esc(rock||'unknown')+' · '+esc(sym||'')+'</p><small>Inferred from the geological map. A rock unit is not a measured ore assemblage.</small>'+
+    '<p>World map · '+esc(data.pointChanges[v.id]===undefined?'New Zealand':'no interior hit')+'</p><p class="'+(dist?'gold':'')+'">Topo50 · '+(dist?fmt(Math.round(dist))+' m outside':'inside')+' · '+esc(island||'unnamed island')+' · '+num+'</p>'+
+    (v.id==='NZQ-M1549'?'<small>The survey calls this a former sand dredge. An offshore position is plausible. No name has been assigned.</small>':'')+
+    '<h4>Within 500 m</h4>'+(others.length?'<small>First positions only. Proximity alone cannot establish identity.</small>'+others.map(t=>{
+     const same=t.site===v.id,k=same?t.candidate:t.site
+     return '<nav>'+go('map/'+k,(same?t.other_label:k)+' · '+t.metres+' m')+'</nav>'
+    }).join(''):'<p>No other New Zealand inventory point in this test.</p>')+
+    '<small>'+esc(source)+'</small><small>'+esc(uuid)+'</small>'+link(v.url,'GNS feature')+' · '+link(repo+'QMAP-resources.csv','Source table')+'</article>'
+  }
+  $('shBody').innerHTML='<h3>New Zealand · 1,117 working symbols</h3>'+
+   '<p>GNS Science mapped 1,857 resources. We excluded 740, including 44 mineral localities classified broadly as mines. The 2023 edition includes one Chatham Islands quarry.</p>'+
+   '<nav>'+go('qmap/M1777','Waihi vicinity')+go('qmap/C3','Chatham Islands')+go('qmap/M1549','Offshore dredge')+go('hauraki','Veins & fluids')+'</nav>'+
+   '<div id="shFilters">'+query('ID, rock, code, commodity or source')+pick('nztype','Working class',all('All types',rows.map(x=>x.method)))+
+   pick('nzgate','Location review',[['','All positions'],['coast','Outside Topo50'],['world','Outside world map'],['near','Within 500 m of another record']])+'</div>'+box+
+   '<small>GNS Science · Crown copyright · 1:250,000 Geological Map of New Zealand, 4th edition · '+link('https://creativecommons.org/licenses/by/4.0/','CC BY 4.0')+' · LINZ coastlines. Coordinates transformed and source codes grouped here.</small>'
+  list(rows,(v,q)=>{
+   const g=$('nzgate').value,t=$('nztype').value
+   return (!t||v.method===t)&&(!g||(g==='coast'?v.shore[0]==='outside':g==='world'?Object.hasOwn(data.pointChanges,v.id):nearby.has(v.id)))&&normalize([v.name,v.id,v.raw,v.primary,v.secondary,...v.qmap].join(' ')).includes(q)
+  },v=>v.name+' · '+v.raw,detail,current)
+ }
+ function hauraki({chem,events},focus){
+  const section=focus||'chem'
+  const guide=chem.filter(t=>t.kind==='LA-ICP-MS')
+  const bar=(t,l,h,color)=>'<div style="margin:10px 0">'+esc(t.population)+' · '+esc(t.value)+' ppm'+
+    '<div style="background:#2c495b;margin-top:5px"><div style="height:12px;background:'+color+';margin-left:'+100*l/14000+'%;width:'+100*(h-l)/14000+'%"></div></div></div>'
+  const main=section==='chem'?'<h4>How much sodium did the inclusions hold?</h4>'+
+   bar(guide[0],260,10200,'#7bd0c8')+bar(guide[1],9700,13700,'#c69ee8')+
+   '<small>0–14,000 ppm Na · individual inclusions measured by LA-ICP-MS, reported here as ranges. Amethyst is quartz. The authors report these host groups separately.</small>'+
+   '<p class="gold">The ranges overlap. The abstract does not say which vein supplied either extreme or whether Na and Sb extremes occurred together.</p>'+
+   guide.map(r=>'<article><strong>'+esc(r.measurement+' · '+r.population)+'</strong><p>'+esc(r.value+(r.value==='below detection'?'':' '+r.unit))+'</p><small>'+esc(r.limit)+' '+link(r.source,r.locator)+'</small></article>').join(''):
+   section==='growth'?events.map(r=>'<article><strong>'+esc(r.kind)+'</strong><p>'+esc(r.observation)+'</p><small>'+esc(r.limit)+'</small>'+link(r.source,r.locator)+'</article>').join(''):
+   section==='models'?'<p>Deep reservoir temperatures are geothermometer estimates. They cannot be substituted for individual homogenization readings.</p>'+
+   chem.filter(t=>t.kind==='Derived').map(t=>'<article>'+esc(t.population+' · '+t.measurement)+'<p>'+esc(t.value+' '+t.unit+' · '+t.limit)+'</p>'+link(t.source,t.locator)+'</article>').join(''):
+   '<p>Temperature in °C. Salinity in wt% NaCl equivalent. The Maria vein temperature assumes hydrostatic boiling. Martha quartz and amethyst preserve different populations.</p>'+
+   chem.filter(t=>t.kind==='Thermal').map(t=>{
+    const s=chem.find(a=>a.kind==='Salinity'&&a.population===t.population)
+    return '<article><strong>'+esc(t.population)+'</strong><p>'+esc(t.measurement+' · '+t.value+' °C')+'</p>'+esc('Salinity · '+s.value+' wt%')+'<small>'+esc(t.limit)+'</small>'+link(t.source,t.locator)+'</article>'
+   }).join('')
+  $('shBody').innerHTML='<h3>Hauraki · quartz and amethyst</h3>'+
+   '<nav>'+[['chem','Elements'],['thermal','Fluid populations'],['models','Models'],['growth','Growth evidence']].map(([k,t])=>go('hauraki/'+k,t,section===k)).join('')+'</nav>'+
+   '<small>Southern Hauraki goldfield · New Zealand. Two published abstracts. No individual analyses, simulator inputs or mine identities have been reconstructed.</small>'+
+   main+'<nav>'+go('qmap/M1777','Waihi vicinity')+go('map/COM01350.00','Waihi operation')+'</nav><small>Nearby map records give regional context. Neither position locates a fluid sample.</small>'
+ }
  function open(data,key,jump,back,sheet){
   const [area,...tail]=key.split('/')
   const focus=tail.join('/')
   display('Mines, licences and analytical records','<style>#shBook{overflow-wrap:anywhere}#shBook article{border-top:1px solid #8dcabc52;padding:10px 0;margin-top:10px}#shBook small,#shBook select,#shBook input{display:block;margin:6px 0}#shBook input,#shBook select{padding:7px;width:100%;min-width:0}#shBook summary{cursor:pointer}#shBook nav{display:flex;flex-wrap:wrap;gap:4px;margin:10px 0}#shBook button[aria-pressed=true]{color:#ffd888;border-color:#ffd888}#shBook table{font-size:12px;width:100%;text-align:left;margin:10px 0;border-collapse:collapse}#shBook tr{border-bottom:1px solid #92acb73b}#shBook td,#shBook th{padding:5px 2px}#shBook th{color:#a1ddd6}</style><section id="shBook">'+go('back','← Mine directory')+
-   '<nav>'+Object.entries(titles).map(([k,t])=>go(k,t,k===area)).join('')+'</nav><div id="shBody"></div><p>'+link(repo+(['bytiz','former'].includes(area)?'Bytiz':['czech','trebic','diego'].includes(area)?'Czech':['islands','sayan'].includes(area)?'Island-histories':['lombardy','gorno'].includes(area)?'Lombardy':['latvia','tin'].includes(area)?'Baltic':['kola','macao','maldives'].includes(area)?'Littoral':['brunei','malaysia'].includes(area)?'Brunei':['hebron','halite'].includes(area)?'Hebron':['askar','oman'].includes(area)?'From-Askar':['gb','pennines'].includes(area)?'BritPits':['nc','cagou','coasts','dzhida'].includes(area)?'Coasts':'Registers')+'.md','Methods and limits')+'</p></section>')
+   '<nav>'+Object.entries(titles).map(([k,t])=>go(k,t,k===area)).join('')+'</nav><div id="shBody"></div><p>'+link(repo+(['matapu','qmap','hauraki'].includes(area)?'Matapu':['bytiz','former'].includes(area)?'Bytiz':['czech','trebic','diego'].includes(area)?'Czech':['islands','sayan'].includes(area)?'Island-histories':['lombardy','gorno'].includes(area)?'Lombardy':['latvia','tin'].includes(area)?'Baltic':['kola','macao','maldives'].includes(area)?'Littoral':['brunei','malaysia'].includes(area)?'Brunei':['hebron','halite'].includes(area)?'Hebron':['askar','oman'].includes(area)?'From-Askar':['gb','pennines'].includes(area)?'BritPits':['nc','cagou','coasts','dzhida'].includes(area)?'Coasts':'Registers')+'.md','Methods and limits')+'</p></section>')
+  if(area==='matapu')matapu(data.matapu,focus)
+  if(area==='qmap')qmap(data,focus)
+  if(area==='hauraki')hauraki(data.nz.study,focus)
   if(area==='former')former(data.former,focus)
   if(area==='bytiz')bytiz(data.former,focus)
   if(area==='czech')czech(data,focus)

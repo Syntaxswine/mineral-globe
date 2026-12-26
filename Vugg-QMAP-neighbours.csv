@@ -1,0 +1,85 @@
+﻿site,candidate,other_label,metres,materials,other_materials,comparison,status
+NZQ-M1080,10022358,Waerengi-O-Kuri,177.16,Limestone,"Limestone, General",another inventory,proximity only
+NZQ-M1192,ASI-1158,Taharoa iron ore mine,425.76,Aggregate,Iron Ore,another inventory,proximity only
+NZQ-M1203,10022353,Ongaroto,121.64,Aggregate,Perlite,another inventory,proximity only
+NZQ-M122,10022413,Middlemarch,323.52,Di,Diatomite,another inventory,proximity only
+NZQ-M129,10022403,Hazelburn,221.14,Limestone,"Limestone, General",another inventory,proximity only
+NZQ-M1329,NZQ-M1330,QMAP M1330 · pit working,478.11,Aggregate,Aggregate,within QMAP,proximity only
+NZQ-M1466,10106713,Huanui,180.1,Aggregate,"Limestone, General",another inventory,proximity only
+NZQ-M150,10106722,Gordons Valley,256.35,Limestone,"Limestone, General",another inventory,proximity only
+NZQ-M153,10022404,Sutherland,277.27,Limestone,"Limestone, General",another inventory,proximity only
+NZQ-M1547,10022330,Glorit,328.53,Silica sand,"Silica, Quartz",another inventory,proximity only
+NZQ-M1565,NZQ-M1566,QMAP M1566 · mine closed,353.51,Gold,Gold,within QMAP,proximity only
+NZQ-M1566,NZQ-M1567,QMAP M1567 · mine closed,430.23,Gold,Gold,within QMAP,proximity only
+NZQ-M1567,10022338,Thames,328.47,Gold,Gold,another inventory,proximity only
+NZQ-M1604,10022324,Maungaparerua,392.7,Clay,Brick Clay,another inventory,proximity only
+NZQ-M1625,10022323,Te Pene,224.29,Clay,Brick Clay,another inventory,proximity only
+NZQ-M1691,10022342,Huntly,494.28,Clay,Kaolin,another inventory,proximity only
+NZQ-M1694,WQC-1041,Renown,492.18,Coal,Coal,another inventory,proximity only
+NZQ-M1721,10106709,Turiwiri,259.3,Limestone,"Limestone, General",another inventory,proximity only
+NZQ-M1725,ASI-1152,Huntly East underground mine,329.74,Coal,Coal,another inventory,proximity only
+NZQ-M1745,10022340,Karangahake,424.76,Gold,Gold,another inventory,proximity only
+NZQ-M1759,10022340,Karangahake,173.6,Gold,Gold,another inventory,proximity only
+NZQ-M1777,COM01350.00,Waihi,89.1,Gold,Gold,another inventory,proximity only
+NZQ-M1777,10022341,Waihi,151.82,Gold,Gold,another inventory,proximity only
+NZQ-M1777,ASI-1156,Mine at Waihi,484.4,Gold,Gold,another inventory,proximity only
+NZQ-M1777,ASI-1161,Mine at Waihi,484.4,Gold,Silver,another inventory,proximity only
+NZQ-M1780,10022339,Golden Cross,414.41,Gold,Gold,another inventory,proximity only
+NZQ-M1781,10106710,Waikato North Head,274.02,Iron,Iron,another inventory,proximity only
+NZQ-M1798,10022335,Mercer,248.85,Sand,"Silica, Quartz",another inventory,proximity only
+NZQ-M1805,10022331,Dairy Flat,347.17,Limestone,"Limestone, General",another inventory,proximity only
+NZQ-M1828,NZQ-M1829,QMAP M1829 · pit closed,490.32,Aggregate,Clay,within QMAP,proximity only
+NZQ-M1830,10022326,Pokapu,249.73,Limestone,"Limestone, General",another inventory,proximity only
+NZQ-M1832,10022336,Kopuku,190.15,Coal,Kaolin,another inventory,proximity only
+NZQ-M20,NZQ-M21,QMAP M21 · mine closed,447.16,Gold,Gold,within QMAP,proximity only
+NZQ-M282,NZQ-M283,QMAP M283 · mine closed,398.85,Sand,Coal,within QMAP,proximity only
+NZQ-M290,NZQ-M291,QMAP M291 · quarry working,363.62,Lignite,Clay,within QMAP,proximity only
+NZQ-M32,10022428,Greenhills,214.65,Serpentine,Stone,another inventory,proximity only
+NZQ-M322,10022401,Mt Somers,420.67,Limestone,"Limestone, General",another inventory,proximity only
+NZQ-M325,10106720,Whites Stream,248.14,Limestone,"Limestone, General",another inventory,proximity only
+NZQ-M342,10022398,Harpers Hill,387.42,Ben,Bentonite,another inventory,proximity only
+NZQ-M392,NZQ-M393,QMAP M393 · pit closed,427.18,Ja,Ja,within QMAP,proximity only
+NZQ-M393,NZQ-M394,QMAP M394 · pit closed,427.22,Ja,Ja,within QMAP,proximity only
+NZQ-M395,10022394,Cheviot,277.2,Limestone,"Limestone, General",another inventory,proximity only
+NZQ-M410,10106719,Waikari,245.62,Aggregate,"Limestone, General",another inventory,proximity only
+NZQ-M414,10022391,Ross,474.83,Gold,Gold,another inventory,proximity only
+NZQ-M421,10022396,Loburn,276.2,Aggregate,"Limestone, General",another inventory,proximity only
+NZQ-M431,NZQ-M433,QMAP M433 · former dredge,499.95,Gold,Gold,within QMAP,proximity only
+NZQ-M441,10022389,Rimu-Kaniere,258.11,Gold,Gold,another inventory,proximity only
+NZQ-M449,10022393,Waiau,204.4,Aggregate,"Limestone, General",another inventory,proximity only
+NZQ-M46,10022418,Elmtree Creek,261.48,Limestone,"Limestone, General",another inventory,proximity only
+NZQ-M462,10022387,Stillwater,317.65,Limestone,"Limestone, General",another inventory,proximity only
+NZQ-M502,10022384,Globe Hill,94.63,Gold,Gold,another inventory,proximity only
+NZQ-M507,10022383,Crushington,351.75,Gold,Gold,another inventory,proximity only
+NZQ-M508,10022383,Crushington,392.74,Gold,Gold,another inventory,proximity only
+NZQ-M514,NZQ-M515,QMAP M515 · mine closed,483.7,Coal,Coal,within QMAP,proximity only
+NZQ-M516,ASI-1157,Reefton gold project,304.08,Coal,Gold,another inventory,proximity only
+NZQ-M516,10038198,Boatmans' Creek and Maimai Stream,363.69,Coal,Gold,another inventory,proximity only
+NZQ-M519,NZQ-M521,QMAP M521 · mine closed,353.86,Coal,Coal,within QMAP,proximity only
+NZQ-M525,10022378,Lake Grassmere,124.38,Salt,Halite,another inventory,proximity only
+NZQ-M526,NZQ-M527,QMAP M527 · mine closed,251.73,Gold,Gold,within QMAP,proximity only
+NZQ-M532,NZQ-M533,QMAP M533 · mine closed,270.01,Coal,Coal,within QMAP,proximity only
+NZQ-M538,WQC-1051,Giles Creek,270.39,Coal,Coal,another inventory,proximity only
+NZQ-M551,NZQ-M552,QMAP M552 · pit working,456.16,Limestone,Aggregate,within QMAP,proximity only
+NZQ-M552,10106718,Little Totara River,340.76,Aggregate,"Silica, Quartz",another inventory,proximity only
+NZQ-M571,10022381,Cape Foulwind,195.11,Limestone,"Limestone, General",another inventory,proximity only
+NZQ-M584,NZQ-M585,QMAP M585 · mine closed,327.54,Coal,Coal,within QMAP,proximity only
+NZQ-M588,NZQ-M589,QMAP M589 · mine closed,398.43,Coal,Coal,within QMAP,proximity only
+NZQ-M597,10022369,Pakohe,393.2,Aggregate,"Limestone, General",another inventory,proximity only
+NZQ-M628,10022367,Paraparaumu,322.57,Glauc,"Stone, Crushed/Broken",another inventory,proximity only
+NZQ-M63,10106725,Winton,337.2,Limestone,"Limestone, General",another inventory,proximity only
+NZQ-M635,NZQ-M716,QMAP M716 · quarry working,481.06,Sand,Mar,within QMAP,proximity only
+NZQ-M662,10106717,Collins Valley,289.73,Serpentine,Stone,another inventory,proximity only
+NZQ-M664,10022374,Cobb,195.92,Asb,Asbestos,another inventory,proximity only
+NZQ-M666,10098096,Cobb,275.12,Talc,Magnesite,another inventory,proximity only
+NZQ-M672,10022366,Weraiti,206.15,Limestone,"Limestone, General",another inventory,proximity only
+NZQ-M684,NZQ-M685,QMAP M685 · mine closed,424.16,Gold,Gold,within QMAP,proximity only
+NZQ-M688,10106716,Mt Burnett,224.72,Coal,Dolomite,another inventory,proximity only
+NZQ-M689,10106716,Mt Burnett,447.48,Aggregate,Dolomite,another inventory,proximity only
+NZQ-M69,10022424,Landslip Hill,219.88,Silica sand,"Silica, Quartz",another inventory,proximity only
+NZQ-M695,10022363,Porangahau,234.69,Ben,Bentonite,another inventory,proximity only
+NZQ-M718,10106715,Mauriceville,189.73,Limestone,"Limestone, General",another inventory,proximity only
+NZQ-M740,NZQ-M741,QMAP M741 · pit working,367.37,Aggregate,Aggregate,within QMAP,proximity only
+NZQ-M773,10106714,Waipawa,463.47,Aggregate,"Limestone, General",another inventory,proximity only
+NZQ-M79,10022420,Balfour,260.87,Limestone,"Limestone, General",another inventory,proximity only
+NZQ-M99,NZQ-M100,QMAP M100 · mine closed,403.14,Tungsten,Gold,within QMAP,proximity only

@@ -156,7 +156,7 @@ NR,Nauru,Nauru,5,0,MRDS 4 · PH 1,Multiple inventories,country-list,5,2,2,0,2
 NP,Nepal,Nepal,3,0,ASI 3,Single inventory,country-list,3,5,8,0,5
 NL,Netherlands,Netherlands,10,0,EUR 7 · MRDS 3,Multiple inventories,country-list,6,12,18,0,12
 NC,New Caledonia,New Caledonia,158,58,NCQ 62 · NCM 42 · NCR 27 · ASI 25 · WU 2,Multiple inventories,country-list,187,23,42,11,12
-NZ,New Zealand,New Zealand,161,0,MRDS 132 · ASI 15 · WQC 11 · WU 3,Multiple inventories,country-list,148,9,16,0,9
+NZ,New Zealand,New Zealand,1278,0,NZQ 1117 · MRDS 132 · ASI 15 · WQC 11 · WU 3,Multiple inventories,country-list,1168,9,16,0,9
 NI,Nicaragua,Nicaragua,40,0,MRDS 38 · LAC 2,Multiple inventories,country-list,41,5,5,0,5
 NE,Niger,Niger,12,0,MRDS 7 · AFR 5,Multiple inventories,country-list,13,8,9,0,8
 NG,Nigeria,Nigeria,42,0,AFR 33 · MRDS 5 · WQC 4,Multiple inventories,country-list,41,81,89,0,81
@@ -242,7 +242,7 @@ VE,"Venezuela, Bolivarian Republic of",Venezuela,402,0,MRDS 376 · WQC 13 · LAC
 VN,Viet Nam,Vietnam,54,0,ASI 36 · MRDS 18,Multiple inventories,country-list,52,51,75,0,51
 VG,"Virgin Islands, British","Virgin Islands, British",1,0,ISP 1,Single inventory,country-list,1,0,0,0,0
 VI,"Virgin Islands, U.S.","Virgin Islands, U.S.",3,0,MSH 3,Single inventory,country-list,7,0,0,0,0
-WF,Wallis and Futuna,,0,0,,No rows,country-list,0,0,0,0,0
+WF,Wallis and Futuna,Wallis and Futuna,1,0,WFM 1,Single inventory,country-list,1,0,0,0,0
 EH,Western Sahara,Western Sahara,1,0,MRDS 1,Single inventory,country-list,0,0,0,0,0
 YE,Yemen,Yemen,5,0,MEA 5,Single inventory,country-list,5,27,36,0,27
 ZM,Zambia,Zambia,70,0,AFR 34 · MRDS 27 · WU 6 · WQC 3,Multiple inventories,country-list,69,46,92,0,46

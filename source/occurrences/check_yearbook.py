@@ -41,7 +41,7 @@ def verify(data,rows,table):
             code=d['point_code']
         assert not code or code in world
         spatial[code]+=1
-    assert spatial['']==data['pointUnassigned']==1368
+    assert spatial['']==data['pointUnassigned']==1465
     assert spatial['AX']==1 and world['AX']['public_records']==6
     assert spatial['DM']==10 and {k for k in exceptions if k.startswith('DMQ-')}=={'DMQ-2','DMQ-9','DMQ-10','DMQ-12'}
     assert spatial['AQ']==10 and {k for k in exceptions if k.startswith('AQP-')}=={'AQP-11'}
@@ -62,7 +62,15 @@ def verify(data,rows,table):
     assert sum(k.startswith('LVB-') for k in rows)==589
     assert world['LV']['public_records']==603 and spatial['LV']==601
     assert {k:r['point_code'] for k,r in exceptions.items() if k.startswith('LVB-')}=={'LVB-B2884':'EE','LVB-B1118':'EE'}
-    assert sum(not (d['public_records'] or d['point_records'] or d['yearbook_ids']) for d in world.values())==5
+    empty={k for k,d in world.items() if not (d['public_records'] or d['point_records'] or d['yearbook_ids'])}
+    missing={k for k,d in world.items() if not d['public_records']}
+    assert empty=={'BV','GS','HM','VA'} and missing==empty|{'MC'}
+    priority=methods.split('**Search priorities.**',1)[1].split('\n',1)[0]
+    assert all('('+k+')' in priority for k in missing)
+    readme=(Path(__file__).resolve().parents[2]/'README.md').read_text(encoding='utf8')
+    assert f'**{len(empty)}** reference labels empty across all three views' in readme
+    assert f'**{len(missing)}** remain on the gap list after' in readme
+    assert world['WF']['public_records']==world['WF']['point_records']==1 and world['WF']['yearbook_ids']==0
     lv=table('Vugg-Latvia.csv')
     areas=table('Vugg-Latvia-areas.csv')
     assert len(lv)==33 and {r['facility']:r['note'] for r in lv}==data['latvia']
@@ -168,4 +176,4 @@ def verify(data,rows,table):
             d=ions[int(a['locator'].split()[-1])-1]
             assert a['reported_text']==d[a['analyte']] and a['sample']==d['sample'] and not a['numeric_value']
         assert not any(r['source']=='Kohler07' for r in table('Vugg-broth-checks.csv'))
-    print('Reconciled 6,380 facility IDs, 2,256 position exceptions, 4,464 Latvian features, Greenland survey references and 17 grouped fluid rows.')
+    print('Reconciled 6,380 facility IDs, 2,353 position exceptions, 4,464 Latvian features, Greenland survey references and 17 grouped fluid rows.')

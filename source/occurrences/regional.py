@@ -150,6 +150,10 @@ def generate():
     import faroes
     global faroe_studies
     faroe_studies=faroes.build(put,mine_surveys.table)
+    import matapu,qmap
+    global matapu_study,nz_study
+    matapu_study=matapu.register(put,links,mine_surveys.table)
+    nz_study=qmap.register(put,links,mine_surveys.table)
     import island_histories, sayan, czech, bytiz
     global coast36, sayan_study, czech_study, former_study
     former_study=bytiz.register(put,links,mine_surveys.table)

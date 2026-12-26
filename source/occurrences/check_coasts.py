@@ -55,7 +55,9 @@ def sources(table):
     from pypdf import PdfReader
     import survey_coasts as sc
     src=[r for r in table('Vugg-regional-sources.csv') if r['file'].startswith('cores27/')]
-    assert len(src)==38,len(src)
+    # The Matapu test also registers the earlier Wallis and Futuna boundary.
+    assert len(src)==len({r['file'] for r in src})==39,len(src)
+    assert any(r['file']=='cores27/wf.json' for r in src)
     for r in src:assert sha256(Path(r['file']).read_bytes()).hexdigest()==r['sha256']
     def read(f):return json.loads((NC/(f+'.json')).read_bytes())
     points=table('Vugg-NC-sites.csv')

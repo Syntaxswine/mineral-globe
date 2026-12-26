@@ -446,6 +446,15 @@
 !/source/occurrences/czech_grid.py
 !/source/occurrences/bytiz.py
 !/source/occurrences/check_bytiz.py
+!/source/occurrences/check_lagoon.py
+!/source/occurrences/matapu.py
+!/source/occurrences/qmap.py
+!/source/occurrences/qmap_shore.py
+!/source/occurrences/hauraki.py
+!/Vugg-Matapu.md
+!/Vugg-QMAP-*.csv
+!/Vugg-Hauraki-*.csv
+!/Vugg-Matapu-*.csv
 !/Vugg-Bytiz.md
 !/Vugg-Bytiz-archive.csv
 !/Vugg-Czech-offsets.csv

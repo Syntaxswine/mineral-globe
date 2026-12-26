@@ -1,0 +1,13 @@
+﻿feature,plan_x,plan_y,IGN_x,IGN_y,residual_m,omit_one_residual_m
+west ledge tip,313,203,168,692,3.72,4.55
+roof at west promontory,426,185,254,675,1.2,1.39
+smaller roof,493,247,308,726,2.38,2.7
+north side of west rock,513,13,325,534,2.46,3.36
+northeast corner of west rock,565,21,366,541,1.71,2.28
+notch east of western rock,544,111,352,612,2.98,3.5
+rock at east end of bay,1015,158,715,649,9.17,10.83
+outer right ledge tip,1272,274,937,746,1.83,2.39
+wall bend,1148,263,837,742,4.78,5.76
+wall end,1170,342,850,799,3.05,3.84
+western roof below join,146,569,33,978,2.21,9.65
+detached southeast rock tip,1317,423,981,858,6.64,10.21
