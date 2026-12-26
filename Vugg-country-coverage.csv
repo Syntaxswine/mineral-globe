@@ -29,7 +29,7 @@ BQ,"Bonaire, Sint Eustatius and Saba",,0,0,,No rows,country-list,0,0,0,0,0
 BA,Bosnia and Herzegovina,Bosnia and Herzegovina,32,0,MRDS 16 · EUR 15 · WU 1,Multiple inventories,country-list,30,7,10,0,7
 BW,Botswana,Botswana,33,0,AFR 17 · MRDS 15 · WQC 1,Multiple inventories,country-list,33,13,15,0,13
 BV,Bouvet Island,,0,0,,No rows,country-list,0,0,0,0,0
-BR,Brazil,Brazil,1423,1,MRDS 1255 · LAC 102 · WU 52 · PH 9 · WQC 5,Multiple inventories,country-list,1419,103,109,0,103
+BR,Brazil,Brazil,10019,6,SGB 8596 · MRDS 1255 · LAC 102 · WU 52 · PH 9 · WQC 5,Multiple inventories,country-list,9977,103,109,0,103
 IO,British Indian Ocean Territory,,0,0,,No rows,country-list,0,0,0,0,0
 BN,Brunei Darussalam,,0,0,,No rows,country-list,0,0,0,0,0
 BG,Bulgaria,Bulgaria,48,0,EUR 29 · MRDS 19,Multiple inventories,country-list,48,21,33,0,21
@@ -93,7 +93,7 @@ GT,Guatemala,Guatemala,108,0,MRDS 103 · LAC 3 · WU 2,Multiple inventories,coun
 GG,Guernsey,Guernsey,1,0,ISL 1,Single inventory,country-list,1,0,0,0,0
 GN,Guinea,Guinea,28,0,MRDS 16 · AFR 7 · WU 5,Multiple inventories,country-list,28,13,13,0,13
 GW,Guinea-Bissau,Guinea-Bissau,26,0,DGGM 24 · GW 2,Multiple inventories,country-list,24,0,0,0,0
-GY,Guyana,Guyana,436,0,MRDS 424 · LAC 10 · WU 2,Multiple inventories,country-list,439,19,20,0,19
+GY,Guyana,Guyana,436,0,MRDS 424 · LAC 10 · WU 2,Multiple inventories,country-list,444,19,20,0,19
 HT,Haiti,Haiti,23,0,MRDS 23,Single inventory,country-list,21,0,0,0,0
 HM,Heard Island and McDonald Islands,,0,0,,No rows,country-list,0,0,0,0,0
 VA,Holy See (Vatican City State),,0,0,,No rows,country-list,0,0,0,0,0
@@ -235,7 +235,7 @@ AE,United Arab Emirates,United Arab Emirates,3,0,MEA 3,Single inventory,country-
 GB,United Kingdom,United Kingdom,1543,628,WLS 1459 · EUR 42 · MRDS 32 · WQC 10,Multiple inventories,country-list,1512,449,455,0,449
 US,United States,United States,148862,36,MRDS 148665 · WU 169 · PH 28,Multiple inventories,country-list,147851,0,0,0,0
 UM,United States Minor Outlying Islands,United States Minor Outlying Islands,4,0,GAZ 4,Single inventory,country-list,0,0,0,0,0
-UY,Uruguay,Uruguay,218,0,MRDS 216 · LAC 2,Multiple inventories,country-list,228,8,8,0,8
+UY,Uruguay,Uruguay,218,0,MRDS 216 · LAC 2,Multiple inventories,country-list,229,8,8,0,8
 UZ,Uzbekistan,Uzbekistan,57,0,NEU 39 · MRDS 18,Multiple inventories,country-list,55,37,43,0,37
 VU,Vanuatu,Vanuatu,1,0,MRDS 1,Single inventory,country-list,1,0,0,0,0
 VE,"Venezuela, Bolivarian Republic of",Venezuela,402,0,MRDS 376 · WQC 13 · LAC 9 · WU 2 · PH 2,Multiple inventories,country-list,400,18,18,0,18

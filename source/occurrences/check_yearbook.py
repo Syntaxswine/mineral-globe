@@ -40,7 +40,7 @@ def verify(data,rows,table):
             code=d['point_code']
         assert not code or code in world
         spatial[code]+=1
-    assert spatial['']==data['pointUnassigned']==1300
+    assert spatial['']==data['pointUnassigned']==1332
     assert spatial['AX']==1 and world['AX']['public_records']==6
     assert spatial['DM']==10 and {k for k in exceptions if k.startswith('DMQ-')}=={'DMQ-2','DMQ-9','DMQ-10','DMQ-12'}
     assert spatial['AQ']==10 and {k for k in exceptions if k.startswith('AQP-')}=={'AQP-11'}

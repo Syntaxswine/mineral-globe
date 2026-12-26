@@ -312,6 +312,12 @@
 !/source/occurrences/check_fagaalu.py
 !/source/occurrences/quarry_checks.py
 !/source/occurrences/check_quarry_field.py
+!/source/occurrences/brazil.py
+!/source/occurrences/brazil_fluids.py
+!/source/occurrences/check_brazil.py
+!/source/occurrences/brazil.js
+!/Vugg-Brazil-*.csv
+!/Vugg-Brazil.md
 !/Vugg-island-cases.csv
 !/Vugg-Shore-*.csv
 !/source/occurrences/island_field.py
