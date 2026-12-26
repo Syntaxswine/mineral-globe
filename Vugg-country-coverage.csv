@@ -184,7 +184,7 @@ RU,Russian Federation,Russia,997,1,MRDS 607 · NEU 177 · NEA 107 · WU 72 · PH
 RW,Rwanda,Rwanda,26,0,AFR 25 · MRDS 1,Multiple inventories,country-list,28,30,34,0,30
 RE,Réunion,Réunion,24,21,IGN 24,Single inventory,country-list,16,11,11,0,11
 BL,Saint Barthélemy,,0,0,,No rows,country-list,0,0,0,0,0
-SH,"Saint Helena, Ascension and Tristan da Cunha",,0,0,,No rows,country-list,0,0,0,0,0
+SH,"Saint Helena, Ascension and Tristan da Cunha","Saint Helena, Ascension and Tristan da Cunha",5,1,SHQ 5,Single inventory,country-list,5,0,0,0,0
 KN,Saint Kitts and Nevis,,0,0,,No rows,country-list,0,0,0,0,0
 LC,Saint Lucia,,0,0,,No rows,country-list,0,0,0,0,0
 MF,Saint Martin (French part),Saint Martin (French part),1,1,IGN 1,Single inventory,country-list,1,0,0,0,0

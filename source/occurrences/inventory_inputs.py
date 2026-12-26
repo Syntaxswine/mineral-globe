@@ -1,5 +1,17 @@
 """Frozen inputs to the regional inventories and Spanish survey reviews."""
 INPUTS = {
+    "sh20.pdf": "https://www.sainthelena.gov.sh/documents/St-Helena-Island-Map-2020.pdf",
+    "sh19.pdf": "https://www.sainthelena.gov.sh/documents/2019_89_Report_Dec_19-191204-1.pdf",
+    "sh12.pdf": "https://sainthelenaisland.info/historicenvironmentrecord2012.pdf",
+    "shwharf.pdf": "https://www.sainthelena.gov.sh/app/uploads/2017/08/Permanent-Wharf-Planning-Statement.pdf",
+    "sh72.pdf": "https://pubs.usgs.gov/pp/0440jj/report.pdf",
+    "sh25.pdf": "https://www.sainthelena.gov.sh/documents/2025_14_Report_PJ_Press.pdf",
+    "shar14.pdf": "https://www.sainthelena.gov.sh/app/uploads/2017/08/Annual-Environmental-Report-2013-14.pdf",
+    "sh21.pdf": "https://www.sainthelena.gov.sh/documents/01-2021-Annex-A-Satellite-Earth-Station-Horse-Point.pdf",
+    "sha70.pdf": "https://cms.eas.ualberta.ca/pacrofi/wp-content/uploads/sites/29/2024/06/Pacrofi_Vol3_1970a.pdf",
+    "sh26.pdf": "https://www.sainthelena.gov.sh/app/uploads/2026/10/09-2026-Sitting-Two-Containers-at-Horse-Point-Quarry-Longwood-North.pdf",
+    "sh94.pdf": "https://www.arlis.org/docs/vol1/AK_Heritage/USGS/Circular/11/Circular-1107.pdf",
+    "shtr.html": "https://www.tristandc.com/thatchedhousebuilding.php",
     "gw-sdep25.pdf": "https://www.afdb.org/sites/default/files/sustain-africa_sdep-gb-esia-update_20082025_cc_0.pdf",
     "gw-intro15.pdf": "https://www.dfc.gov/sites/default/files/esia/2015/gbminerals/02_Vol_1_Introduction_to_the_ESIA.pdf",
     "gw-esia15.pdf": "https://www.dfc.gov/sites/default/files/esia/2015/gbminerals/04_Vol_2_Impact_Assessment.pdf",
