@@ -430,6 +430,15 @@
 !/Vugg-Kola.json
 !/Vugg-Kola-*.csv
 !/source/occurrences/reserve_review.py
+!/source/occurrences/cocos.py
+!/source/occurrences/lombardy.py
+!/source/occurrences/istat.py
+!/source/occurrences/gorno.py
+!/source/occurrences/check_lombardy.py
+!/Vugg-Lombardy-*.csv
+!/Vugg-Cocos-*.csv
+!/Vugg-Gorno-*.csv
+!/Vugg-Lombardy.md
 !/source/occurrences/vysokogorskoe.py
 !/Vugg-Vysokogorskoe-*.csv
 !/source/occurrences/littoral.py

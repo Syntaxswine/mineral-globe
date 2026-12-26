@@ -57,7 +57,7 @@ const script=[
 new Function(script)
 if(!nav||!intro.includes('id="map"')||scene.includes('setupHeat()'))throw Error('Unexpected parent template')
 let panel=read('panel.html').replace('<!--NAV-->',nav).replace('<!--CC-BY-->',base64('mrt-attribution.png'))
-if(publicBuild)panel=panel.replace('493,994','489,522').replace('314,625','310,153')
+if(publicBuild)panel=panel.replace('497,229','492,757').replace('317,860','313,388')
  .replace(/<a href="https:\/\/data\.ontario\.ca.*?covers selected producer categories\./,'Bulk BC, Ontario and Nordic inventories are excluded from this public edition.')
  .replace(/<p>Green squares.*?<\/p>/,'<p>Green squares mark regional mine records. BC growth reviews use approximate reference positions and source links.</p>')
  .replace(/Nordic data from .*?breakdown assumed\. /,'').replace(/Nordic data from .*?tonnages\. /,'')

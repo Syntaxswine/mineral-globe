@@ -6,6 +6,14 @@ Spin the globe by dragging. Zoom with the wheel or two fingers. Gold dots show o
 
 [Rock Bot’s roadmap](ROADMAP.md) describes a future atlas of geological arguments, with a hypothesis workbench and linked geological, evidence and model timelines.
 
+## A quarry can become a lake in parts
+
+[Turn the outlines on and off at quarry 1862](https://syntaxswine.github.io/mineral-globe/#registers/lombardy/1862). The Lombardy register still lists it as active. One part is mapped as reclaimed as lake. [Compare 4071](https://syntaxswine.github.io/mineral-globe/#registers/lombardy/4071), whose polygon crosses a regional boundary. Regione Lombardia’s [Catasto cave](Vugg-Lombardy.md) adds **3,234 quarry records**. Another 83 IDs have only planning or permit evidence.
+
+[Inspect Gorno’s 111 individual inclusions](https://syntaxswine.github.io/mineral-globe/#registers/gorno) in sphalerite and fluorite. Click a point to find the sample, source cells and salinity calculation. [Compare the Raman bands](https://syntaxswine.github.io/mineral-globe/#registers/gorno/raman) and [follow the four stages](https://syntaxswine.github.io/mineral-globe/#registers/gorno/growth). The study has no established link to the quarry IDs.
+
+[Turtle Beach](https://syntaxswine.github.io/mineral-globe/#mine/CKI-9) adds the first Cocos (Keeling) Islands source label. The [coastal survey review](Vugg-Lombardy.md#turtle-beach--extraction-on-a-shoreline) keeps two West Island reserve positions unresolved.
+
 ## When the other point lies inside the reserve
 
 [Compare two Kalnciems II markers](https://syntaxswine.github.io/mineral-globe/#registers/latvia/2017-34-6). Company, licence and deposit passport support B21. Its schematic point is 862 m outside the mapped A reserve, while the B1865 marker is inside. [See Lauciņi](https://syntaxswine.github.io/mineral-globe/#registers/latvia/2017-35-6) for a different case, where the parish separates the namesakes. The [follow-up](Vugg-Baltic.md) traces 86 account links across 45 deposits and 170 areas. It adds 34 deposit markers.
@@ -259,7 +267,7 @@ The [survey register](Vugg-islands.csv) preserves 73 references behind 36 map re
 
 [Explore 34 extraction references in nine previously blank areas](https://syntaxswine.github.io/mineral-globe/#frontiers) or [recalculate the Zbudza brine comparison](https://syntaxswine.github.io/mineral-globe/#frontiers/brine). The [field notebook](Vugg-Frontier.md) keeps the 23 withheld leads, alternative locations and source files traceable.
 
-[Compare source labels, map positions and yearbook records](https://syntaxswine.github.io/mineral-globe/#coverage). Of 249 countries and territories, **239** have a public inventory label, **236** have mapped interiors and **162** have 2024 yearbook listings. Kosovo has a separate supplemental row. The [country register](Vugg-country-coverage.csv) has **9** reference labels empty across all three views. **10** remain on the gap list after the [boundary review](Vugg-IGN-boundaries.csv) rules out the apparent Monaco point. No area is marked complete.
+[Compare source labels, map positions and yearbook records](https://syntaxswine.github.io/mineral-globe/#coverage). Of 249 countries and territories, **240** have a public inventory label, **236** have mapped interiors and **162** have 2024 yearbook listings. Kosovo has a separate supplemental row. The [country register](Vugg-country-coverage.csv) has **8** reference labels empty across all three views. **9** remain on the gap list after the [boundary review](Vugg-IGN-boundaries.csv) rules out the apparent Monaco point. No area is marked complete.
 
 [Search the 2024 USGS yearbook](https://syntaxswine.github.io/mineral-globe/#yearbook) by company, locality, commodity or facility ID. [7,964 commodity entries](Vugg-Yearbook.csv) cover 6,380 IDs. Two have reviewed positions in [Greenland](Vugg-Greenland.csv), 14 in [Latvia](Vugg-Latvia.csv), one at [Gold Ridge](https://syntaxswine.github.io/mineral-globe/#mine/SB-1) and one at [Tuvatu](https://syntaxswine.github.io/mineral-globe/#mine/PAC-7). Four have [Trinidad application references](Vugg-Trinidad-notices.csv). [Kumtor](https://syntaxswine.github.io/mineral-globe/#registers/kumtor) now has a checked mine area. [New Caledonia](https://syntaxswine.github.io/mineral-globe/#registers/nc) has 11 reviewed operation-level links. [BritPits](Vugg-BritPits.md) provides 84 UK placements. The other 6,262 remain unplaced in this inventory. Compare [2,231 map exceptions](Vugg-point-review.csv) with the [selection and location rules](Vugg-methods.md#world-coverage-by-source-label).
 
@@ -356,7 +364,7 @@ Open **Check precursor broths** and pick a scenario. Every initial field has a f
 
 ## Coverage
 
-The public snapshot includes **489,522 mine and quarry records**, of which **310,153** carry an identified geographic label other than United States, including separately listed territories. One has no country. Survey coverage is uneven. Records can overlap across inventories. An abandoned or historic working may lack evidence of production. Blank commodities and dates remain unknown.
+The public snapshot includes **492,757 mine and quarry records**, of which **313,388** carry an identified geographic label other than United States, including separately listed territories. One has no country. Survey coverage is uneven. Records can overlap across inventories. An abandoned or historic working may lack evidence of production. Blank commodities and dates remain unknown.
 
 There are **280 reviewed growth observations across 134 mineral pairs and 52 records**. Each arrow has a local scope. A plus sign leaves the order unresolved. Some claims share a source passage. The 529 growth links include 245 rows with an identifiable host stage. Trapping can occur after host growth. No simulator recipes were changed.
 

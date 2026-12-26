@@ -34,9 +34,9 @@ def verify_public(original=False):
     data = json.loads(gzip.decompress(blob))
     del html,blob
     rows = {r[7]:r for r in data['rows']}
-    assert len(rows)==len(data['rows'])==manifest['mine_records']==489522
-    assert len(rows)+len(data['extra'])==manifest['positions']==490066
-    assert sum(r[3] not in ('United States','') for r in rows.values())==manifest['non_US']==310153
+    assert len(rows)==len(data['rows'])==manifest['mine_records']==492757
+    assert len(rows)+len(data['extra'])==manifest['positions']==493301
+    assert sum(r[3] not in ('United States','') for r in rows.values())==manifest['non_US']==313388
     assert 'LAC-288' not in rows and 'QCN-6504' in rows
     import check_afghanistan
     check_afghanistan.verify(data,rows,table,manifest)
@@ -66,6 +66,8 @@ def verify_public(original=False):
     check_frontiers.verify(data,rows,table,manifest)
     import check_areas
     check_areas.verify(data,rows,table,manifest)
+    import check_lombardy
+    check_lombardy.verify(data,rows,table,manifest,original)
     import check_baltic
     check_baltic.verify(data,rows,table,manifest,original)
     import check_littoral

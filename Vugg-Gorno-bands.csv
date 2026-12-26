@@ -1,0 +1,10 @@
+﻿species,shift_cm_inverse,panel,note,source,compare
+CH₄,2915,B1a,Vapour spectrum,https://ars.els-cdn.com/content/image/1-s2.0-S0169136825002975-mmc2.pdf#page=12,https://air.unimi.it/bitstream/2434/1175395/2/2025%20Giorno%20et%20al%20-%20Gorno-compressed.pdf#page=15
+CH₄,3014,B1c,Vapour spectrum,https://ars.els-cdn.com/content/image/1-s2.0-S0169136825002975-mmc2.pdf#page=12,https://air.unimi.it/bitstream/2434/1175395/2/2025%20Giorno%20et%20al%20-%20Gorno-compressed.pdf#page=15
+H₂S,2581,B1b,Vapour spectrum,https://ars.els-cdn.com/content/image/1-s2.0-S0169136825002975-mmc2.pdf#page=12,https://air.unimi.it/bitstream/2434/1175395/2/2025%20Giorno%20et%20al%20-%20Gorno-compressed.pdf#page=15
+H₂S,2588,B1b,Vapour spectrum,https://ars.els-cdn.com/content/image/1-s2.0-S0169136825002975-mmc2.pdf#page=12,https://air.unimi.it/bitstream/2434/1175395/2/2025%20Giorno%20et%20al%20-%20Gorno-compressed.pdf#page=15
+Benzene,3067,B1c,Vapour spectrum,https://ars.els-cdn.com/content/image/1-s2.0-S0169136825002975-mmc2.pdf#page=12,https://air.unimi.it/bitstream/2434/1175395/2/2025%20Giorno%20et%20al%20-%20Gorno-compressed.pdf#page=15
+H₂,4157,B1d,Vapour spectrum,https://ars.els-cdn.com/content/image/1-s2.0-S0169136825002975-mmc2.pdf#page=12,https://air.unimi.it/bitstream/2434/1175395/2/2025%20Giorno%20et%20al%20-%20Gorno-compressed.pdf#page=15
+H₂,4163,B1d,Vapour spectrum,https://ars.els-cdn.com/content/image/1-s2.0-S0169136825002975-mmc2.pdf#page=12,https://air.unimi.it/bitstream/2434/1175395/2/2025%20Giorno%20et%20al%20-%20Gorno-compressed.pdf#page=15
+H₂O,3229,B1a,Water phase differs between caption and main text,https://ars.els-cdn.com/content/image/1-s2.0-S0169136825002975-mmc2.pdf#page=12,https://air.unimi.it/bitstream/2434/1175395/2/2025%20Giorno%20et%20al%20-%20Gorno-compressed.pdf#page=15
+H₂O,3448,B1a,Water phase differs between caption and main text,https://ars.els-cdn.com/content/image/1-s2.0-S0169136825002975-mmc2.pdf#page=12,https://air.unimi.it/bitstream/2434/1175395/2/2025%20Giorno%20et%20al%20-%20Gorno-compressed.pdf#page=15

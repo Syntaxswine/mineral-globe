@@ -514,3 +514,5 @@ label{min-height:24px;font-size:14px}label i{width:10px;height:10px;border-radiu
 #shBook .ltPlan path.ltReef{stroke:#59b6ec;stroke-width:1.25;fill:#123962}
 #shBook .ltPlan path.ltLand{stroke:#87bcb3;stroke-width:.7;fill:#8bc6ac}
 #shBook .ltPlan+button{margin-bottom:8px}
+
+#shBook svg.study35{stroke:none;pointer-events:auto;display:block;width:100%;height:auto;max-height:none;margin:12px 0 5px;background:#0f202b;border-radius:8px}#shBook svg.study35 text{font:11px system-ui;fill:#c9dfe6}#goPlot g[data-go]{cursor:pointer;opacity:.86}#goPlot g[data-go]:hover{stroke:white;stroke-width:2;opacity:1}#loPlan article{margin-top:4px;padding-top:5px}

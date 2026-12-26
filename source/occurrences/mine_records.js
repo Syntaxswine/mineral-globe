@@ -1,7 +1,7 @@
 // One geographical reference, a map sheet, a licence and a reporting unit are different things.
 const recordView=(()=>{
  const repo='https://github.com/Syntaxswine/mineral-globe/blob/main/Vugg-'
- const titles={latvia:'Baltic records',tin:'Vysokogorskoe',kola:'Kola and Tuva',macao:'Macao',maldives:'Maldives',brunei:'Brunei',malaysia:'Malaysia',hebron:'West Bank',halite:'Halite brines',askar:'Bahrain',oman:'Oman and Cyprus',kg:'Kyrgyz licences',kumtor:'Kumtor',fluid:'Inclusion gas',growth:'Gold textures',us:'MSHA',nc:'New Caledonia',cagou:'Cagou growth',dzhida:'Dzhida fluids',gb:'UK yearbook',pennines:'Pennine fluids',coasts:'Quarry histories'}
+ const titles={lombardy:'Lombardy plans',gorno:'Gorno fluids',latvia:'Baltic records',tin:'Vysokogorskoe',kola:'Kola and Tuva',macao:'Macao',maldives:'Maldives',brunei:'Brunei',malaysia:'Malaysia',hebron:'West Bank',halite:'Halite brines',askar:'Bahrain',oman:'Oman and Cyprus',kg:'Kyrgyz licences',kumtor:'Kumtor',fluid:'Inclusion gas',growth:'Gold textures',us:'MSHA',nc:'New Caledonia',cagou:'Cagou growth',dzhida:'Dzhida fluids',gb:'UK yearbook',pennines:'Pennine fluids',coasts:'Quarry histories'}
  const go=(k,l,on=false)=>'<button class="inlineButton" data-shelf="'+esc(k)+'" aria-pressed="'+on+'">'+esc(l)+'</button>'
  const pick=(id,label,pairs,v='')=>'<label>'+label+'<select id="'+id+'">'+pairs.map(([key,t])=>'<option value="'+esc(key)+'"'+(v===key?' selected':'')+'>'+esc(t)+'</option>').join('')+'</select></label>'
  const options=v=>[...new Set(v)].sort().map(t=>[t,t])
@@ -910,11 +910,110 @@ const recordView=(()=>{
    link(d.pdf+'#page='+(i<2?41:42),'Table 3 · '+r[0]+'_'+r[1])
   })
  }
+ function lombardy(data,focus){
+  const types={ATT:'Active quarry',CES:'Closed quarry',PUB:'Public works',ULT:'Extraction complete',FAL:'Extraction in groundwater',REC:'Reclaimed',LAG:'Reclaimed as lake',AUT:'Authorisation',ATE:'Planning area',SOS:'SOS',XXX:'Other'}
+  const land={ATT:'#edc182',CES:'#dfac82',PUB:'#efd3aa',ULT:'#f0b886',FAL:'#ada6e6',REC:'#78c99e',LAG:'#53cef7',AUT:'#adb5bf',ATE:'#a3a6bb'}
+  const rows=data.rows.filter(r=>r[7].startsWith('LOM-'))
+  const current=rows.find(r=>r[7]==='LOM-'+focus)||rows.find(r=>r[7]==='LOM-1862')
+  const group=r=>data.regional[r[7]].lom
+  const theme=(r,gate)=>gate==='flags'?group(r)[2]:gate==='equal'?group(r)[3]:
+    gate==='archive'?r[6]==='Archived quarry':group(r)[6].some(([i,,t])=>i!==11&&t===gate)
+  const base='https://www.cartografia.servizirl.it/arcgis4/rest/services/CATMC/Cave_Miniere_Read/MapServer/'
+  $('shBody').innerHTML='<h3>Where did the quarry lake form?</h3><p>3,234 Lombardy quarry IDs. The region mapped lake reclamation under 26 IDs. Nine still carry an active status. A lake polygon describes a particular area, and water levels today remain unknown.</p>'+
+   '<div id="shFilters">'+pick('loGate','Show',[['','All quarry IDs'],['LAG','Reclaimed as lake'],['FAL','Extraction in groundwater'],['flags','Layer and status disagree'],['equal','Shared geometry'],['archive','Archived working only']])+
+   query('Code, material, province or municipality')+'</div>'+box+
+   '<p>Regione Lombardia · '+link('undefined','Catasto cave')+' · '+link('https://creativecommons.org/licenses/by/4.0/','CC BY 4.0')+'. Translated, grouped and simplified. 83 permit or planning IDs are held in the '+link(repo+'Lombardy-quarries.csv','decision table')+'.</p>'+
+   go('gorno','Gorno · a separate fluid study ↗')+go('map/CKI-9','Cocos · beach extraction ↗')
+  list(rows,(r,q)=>(!$('loGate').value||theme(r,$('loGate').value))&&normalize([r[2],r[4],r[7],r[9],data.regional[r[7]].place35?.[0],data.regional[r[7]].raw].join(' ')).includes(q),
+   r=>r[2]+' · '+r[9],r=>{
+    const id=r[7],v=data.regional[id],[state,start,warning,shared,xy,scale,marks]=group(r)
+    const ordered=marks.slice().sort((a,b)=>b[3]-a[3])
+    const colour=t=>land[t]||'#bab9bd'
+    const lake=marks.some(([i])=>i===7)
+    return '<h3>'+esc(r[2])+'</h3><small>'+esc(r[9])+' · '+esc(v.raw||'Material unknown')+' · '+esc(r[4]||'No specific product')+'</small>'+
+     '<p>STATO · '+esc(state)+' ('+(state==='Attiva'?'active':'closed')+')'+(start?' · '+esc(start):'')+'</p>'+
+     (v.place35?'<p>Marker · '+esc(v.place35[0])+' · '+v.place35[2]+' m from its boundary</p>'+
+      '<small>Municipal areas within the selected polygon · m²<br>'+esc(v.place35[1]).split(' | ').join('<br>')+'<br>'+link(repo+'Lombardy-municipal.csv','Istat · January 2026')+'</small>'+
+      (v.place35[3]==='CH'?'<p class="gold">Swiss on the coarse map, Italian on the municipal map.</p>':'')+
+      (id==='LOM-4071'?'<p class="gold">Romagnese is in Lombardy. The marker falls across the regional boundary in Emilia-Romagna.</p>':''):'')+
+     (warning?'<p class="gold">Layer and status disagree. The map class and STATO give opposite answers. Current activity is unresolved.</p>':'')+
+     (shared?'<p class="gold">At least one identical geometry with CAVA '+esc(shared)+'. Site identity is open.</p>':'')+
+     (lake?'<p>Blue marks land classified as reclaimed as lake. The gold point locates the quarry record. The two can be separated.</p>':'')+
+     '<div id="loPlan"><svg class="study35" viewBox="0 0 320 228" role="img" aria-label="Quarry plans, north up. Highlight individual features using the buttons below.">'+
+     ordered.map(([i,oid,t,a,date,path])=>'<path data-oid="'+oid+'" fill-rule="evenodd" fill="'+colour(t)+'" fill-opacity="'+(t==='LAG'?'.74':'.15')+'" stroke="'+colour(t)+'" stroke-width="1.3" '+(i===11?'stroke-dasharray="4 3"':'')+' d="'+path+'"/>').join('')+
+     '<circle cx="'+xy[0]+'" cy="'+xy[1]+'" r="4" stroke="#162a36" fill="#ffda74"/><path d="M12 209v5h100v-5" stroke="#badadb" fill="none"/><text x="119" y="217">'+scale+' m</text><text x="285" y="217">N ↑</text></svg>'+
+     '<small>North up · dashed outlines are archived. Select any object to isolate it. The scale and outlines are approximate.</small>'+
+     '<button class="inlineButton" data-lo="all" aria-pressed="true">All outlines</button>'+
+     marks.map(([i,oid,t,a,date])=>'<article><button class="inlineButton" data-lo="'+oid+'" aria-pressed="false"><span style="color:'+colour(t)+'">■</span> '+(types[t]||'Unclassified')+' · '+oid+'</button>'+
+      '<small>'+a.toLocaleString('en-US')+' m² · '+link(base+i+'/query?objectIds='+oid+'&outFields=*&f=pjson','Layer '+i+' · '+(t||'no theme'))+(date?' · archived '+date:'')+'</small></article>').join('')+
+     '</div><p>'+esc(v.locator)+' · interior marker. Overlapping areas cannot be summed.</p>'+go('map/'+id,'Show on globe ↗')+
+     link('https://syntaxswine.github.io/mineral-globe/#registers/lombardy/'+id.slice(4),'Link to this plan')
+   },current)
+  $('shDetail')?.closest('#shList').addEventListener('click',e=>{
+   const button=e.target.closest('[data-lo]')
+   if(!button)return
+   const k=button.dataset.lo
+   $('loPlan').querySelectorAll('[data-oid]').forEach(p=>p.style.display=k==='all'||k===p.dataset.oid?'':'none')
+   $('loPlan').querySelectorAll('[data-lo]').forEach(b=>b.setAttribute('aria-pressed',String(b===button)))
+  })
+ }
+ function gorno(d,mode){
+  const nav='<nav>'+go('gorno','111 inclusions',!mode)+go('gorno/raman','Raman bands',mode==='raman')+go('gorno/growth','Growth',mode==='growth')+go('lombardy','Quarry plans')+'</nav>'
+  const head=nav+'<h3>Gorno · fluids in two hosts</h3><p>'+link('https://doi.org/10.1016/j.oregeorev.2025.106737','Giorno et al. (2025)')+' · Lombardian Alps. District samples have no established link to the quarry IDs.</p>'
+  if(mode==='growth'){
+   $('shBody').innerHTML=head+'<p>Four stages across several mineralized areas. Local textures can overlap. Stage 3 and stage 4 both belong to the ore story. No stage number is assigned to a particular inclusion here.</p>'+
+    d.stages.map(r=>'<article><b>Stage '+r.stage+' · '+r.kind+'</b><p>'+esc(r.claim)+'</p>'+link(r.source,r.locator)+'</article>').join('')
+   return
+  }
+  if(mode==='raman'){
+   $('shBody').innerHTML=head+'<p>Micro-Raman detected methane in 11 of 20 primary inclusions tested. The spectra have no individual A3 key here. Band positions give evidence of presence, without concentrations.</p>'+
+    '<table><tr><th>Species</th><th>cm⁻¹</th><th>Panel</th></tr>'+d.bands.map(b=>'<tr><td>'+b.species+'</td><td>'+b.shift_cm_inverse+'</td><td>'+link(b.source,b.panel)+'</td></tr>').join('')+
+    '</table><p class="gold">Figure B1a describes a vapour spectrum. The main text discusses water bands in liquid. Phase attribution stays open.</p>'+link(d.paper+'#page=15','§4.2.3')+' · '+link(d.methods+'#page=6','Appendix §1.5')
+   return
+  }
+  const domains={p:'Primary',s:'Secondary',uc:'Undetermined cluster',isoc:'Isolated cluster',pr:'Undefined code'}
+  const match=(r,q)=>!q||normalize([r.sign,r.sample,r.area,r.row].join(' ')).includes(q)
+  const host=r=>r.host==='Sphalerite'
+  const filter=(r,q)=>match(r,q)&&(!$('goHost').value||r.host===$('goHost').value)&&(!$('goDomain').value||r.domain===$('goDomain').value)
+  $('shBody').innerHTML=head+'<p>111 of 370 inclusions yielded usable results. Table A3 contains 41 labelled blocks. The paper reports 42 assemblages. Six rows use an undefined “pr” code.</p>'+
+   '<div id="shFilters">'+pick('goHost','Host',all('Both hosts',d.values.map(r=>r.host)))+pick('goDomain','Texture',[['','All domains'],...Object.entries(domains).map(([k,v])=>[k,k+' · '+v])])+query('Area, sample, sign or row')+'</div>'+
+   '<div id="goPlot"></div>'+box+'<p>Salt systems differ across populations. The authors give a combined NaCl + CaCl₂ equivalent for ore fluids and a NaCl equivalent for later fluids. Table A3 lacks a per-row model column. No value here verifies a precursor broth.</p>'+
+   link(d.paper+'#page=14','Study §4.2')+' · '+link(d.methods+'#page=6','Methods §1.4')+' · '+link(d.book,'Original A1 + A3 workbook')
+  function plot(){
+   const rows=d.values.filter(r=>filter(r,normalize($('shSearch').value)))
+   const y=a=>172-a*5.6,x=t=>36+(t-50)*2.62
+   $('goPlot').innerHTML='<svg class="study35" viewBox="0 0 320 207" role="img" aria-label="Homogenization temperature against tabulated salinity. Gold circles are sphalerite, turquoise squares fluorite.">'+
+    '<text x="36" y="15">Salinity · reported value</text>'+
+    [0,5,10,15,20,25].map(a=>'<path d="M36 '+y(a)+'h262" stroke="#43606b"/><text x="9" y="'+(y(a)+4)+'">'+a+'</text>').join('')+
+    [50,75,100,125,150].map(t=>'<text x="'+x(t)+'" y="187" text-anchor="middle">'+t+'</text>').join('')+
+    '<text x="37" y="202">Homogenization temperature · °C</text>'+
+    rows.map(r=>'<g data-go="'+r.row+'" transform="translate('+x(r.th_C)+' '+y(r.salinity)+')"><title>'+esc(r.sign)+'</title>'+
+     (host(r)?'<circle r="3.4" fill="#ffc879"/>':'<rect x="-3" y="-3" width="6" height="6" fill="#6de4dc"/>')+'</g>').join('')+
+    '</svg><small><span style="color:#ffc879">● Sphalerite</span> · <span style="color:#6de4dc">■ Fluorite</span> · click a symbol to inspect its row. Some values overlap.</small>'
+   $('goPlot').onclick=e=>{
+    const key=e.target.closest('[data-go]')?.dataset.go
+    if(!key)return
+    $('shSearch').value=rows.find(r=>String(r.row)===key).sign
+    $('shSearch').dispatchEvent(new Event('input',{bubbles:true}))
+   }
+  }
+  list(d.values,filter,r=>'A3 · '+r.row+' · '+r.sign,r=>{
+   const label=r.table_A1?'A1 row '+r.table_A1+' · '+esc(r.sampling_point):'No exact A1 label for AC37A (2). AC37A is a candidate only.'
+   return '<h3>'+esc(r.sample)+' · '+esc(r.area)+'</h3><p>'+r.host+' · '+r.domain+' · '+domains[r.domain]+'</p>'+
+    '<small>'+label+'<br>Chip '+esc(r.chip??'unlisted')+' · FIA '+esc(r.fia)+' · inclusion '+r.inclusion+' · A3 header row '+r.block+'</small>'+
+    '<table>'+[['I','Freeze °C',r.freeze_C],['J','Eutectic °C',r.te_C],['K','Hydrohalite °C',r.hh_C],['L','Ice °C',r.ice_C],['M','Salinity',r.salinity],['N','Homogenization °C',r.th_C]].map(([c,l,a])=>'<tr><th>'+c+r.row+'</th><td>'+l+'</td><td>'+(a==null?'—':+a.toFixed(5))+'</td></tr>').join('')+'</table>'+
+    '<small>— means unreported. M is rounded here.</small><p>Ice-only test · '+r.binary_test.toFixed(5)+' wt% NaCl equivalent. '+(r.same_to_1e_7?'Matches M to 10⁻⁷.':'Differs from M.')+' Agreement cannot establish the actual fluid composition.</p>'+link(d.formula,'IODP Eq. 2')+' · '+link(repo+'Gorno-values.csv','Full rows')
+  })
+  $('shFilters').addEventListener('input',plot)
+  plot()
+ }
  function open(data,key,jump,back,sheet){
   const [area,...tail]=key.split('/')
   const focus=tail.join('/')
   display('Mines, licences and analytical records','<style>#shBook{overflow-wrap:anywhere}#shBook article{border-top:1px solid #8dcabc52;padding:10px 0;margin-top:10px}#shBook small,#shBook select,#shBook input{display:block;margin:6px 0}#shBook input,#shBook select{padding:7px;width:100%;min-width:0}#shBook summary{cursor:pointer}#shBook nav{display:flex;flex-wrap:wrap;gap:4px;margin:10px 0}#shBook button[aria-pressed=true]{color:#ffd888;border-color:#ffd888}#shBook table{font-size:12px;width:100%;text-align:left;margin:10px 0;border-collapse:collapse}#shBook tr{border-bottom:1px solid #92acb73b}#shBook td,#shBook th{padding:5px 2px}#shBook th{color:#a1ddd6}</style><section id="shBook">'+go('back','← Mine directory')+
-   '<nav>'+Object.entries(titles).map(([k,t])=>go(k,t,k===area)).join('')+'</nav><div id="shBody"></div><p>'+link(repo+(['latvia','tin'].includes(area)?'Baltic':['kola','macao','maldives'].includes(area)?'Littoral':['brunei','malaysia'].includes(area)?'Brunei':['hebron','halite'].includes(area)?'Hebron':['askar','oman'].includes(area)?'From-Askar':['gb','pennines'].includes(area)?'BritPits':['nc','cagou','coasts','dzhida'].includes(area)?'Coasts':'Registers')+'.md','Methods and limits')+'</p></section>')
+   '<nav>'+Object.entries(titles).map(([k,t])=>go(k,t,k===area)).join('')+'</nav><div id="shBody"></div><p>'+link(repo+(['lombardy','gorno'].includes(area)?'Lombardy':['latvia','tin'].includes(area)?'Baltic':['kola','macao','maldives'].includes(area)?'Littoral':['brunei','malaysia'].includes(area)?'Brunei':['hebron','halite'].includes(area)?'Hebron':['askar','oman'].includes(area)?'From-Askar':['gb','pennines'].includes(area)?'BritPits':['nc','cagou','coasts','dzhida'].includes(area)?'Coasts':'Registers')+'.md','Methods and limits')+'</p></section>')
+  if(area==='lombardy')lombardy(data,focus)
+  if(area==='gorno')gorno(data.gorno,focus)
   if(area==='tin')tinStudy(data.tin,focus)
   if(area==='latvia')baltic(data,focus)
   if(area==='kola')kola(northernStudy,focus)

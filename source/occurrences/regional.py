@@ -150,6 +150,11 @@ def generate():
     import faroes
     global faroe_studies
     faroe_studies=faroes.build(put,mine_surveys.table)
+    import lombardy, cocos, gorno
+    global gorno_study
+    lombardy.register(put,links,mine_surveys.table)
+    cocos.register(put,links,mine_surveys.table)
+    gorno_study=gorno.register(links,mine_surveys.table)
     import latvian_balance
     global baltic,tin
     import vysokogorskoe
