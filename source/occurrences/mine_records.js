@@ -1,7 +1,7 @@
 // One geographical reference, a map sheet, a licence and a reporting unit are different things.
 const recordView=(()=>{
  const repo='https://github.com/Syntaxswine/mineral-globe/blob/main/Vugg-'
- const titles={lombardy:'Lombardy plans',gorno:'Gorno fluids',latvia:'Baltic records',tin:'Vysokogorskoe',kola:'Kola and Tuva',macao:'Macao',maldives:'Maldives',brunei:'Brunei',malaysia:'Malaysia',hebron:'West Bank',halite:'Halite brines',askar:'Bahrain',oman:'Oman and Cyprus',kg:'Kyrgyz licences',kumtor:'Kumtor',fluid:'Inclusion gas',growth:'Gold textures',us:'MSHA',nc:'New Caledonia',cagou:'Cagou growth',dzhida:'Dzhida fluids',gb:'UK yearbook',pennines:'Pennine fluids',coasts:'Quarry histories'}
+ const titles={islands:'Island surveys',sayan:'Sayan and Kultuma',lombardy:'Lombardy plans',gorno:'Gorno fluids',latvia:'Baltic records',tin:'Vysokogorskoe',kola:'Kola and Tuva',macao:'Macao',maldives:'Maldives',brunei:'Brunei',malaysia:'Malaysia',hebron:'West Bank',halite:'Halite brines',askar:'Bahrain',oman:'Oman and Cyprus',kg:'Kyrgyz licences',kumtor:'Kumtor',fluid:'Inclusion gas',growth:'Gold textures',us:'MSHA',nc:'New Caledonia',cagou:'Cagou growth',dzhida:'Dzhida fluids',gb:'UK yearbook',pennines:'Pennine fluids',coasts:'Quarry histories'}
  const go=(k,l,on=false)=>'<button class="inlineButton" data-shelf="'+esc(k)+'" aria-pressed="'+on+'">'+esc(l)+'</button>'
  const pick=(id,label,pairs,v='')=>'<label>'+label+'<select id="'+id+'">'+pairs.map(([key,t])=>'<option value="'+esc(key)+'"'+(v===key?' selected':'')+'>'+esc(t)+'</option>').join('')+'</select></label>'
  const options=v=>[...new Set(v)].sort().map(t=>[t,t])
@@ -922,7 +922,7 @@ const recordView=(()=>{
   $('shBody').innerHTML='<h3>Where did the quarry lake form?</h3><p>3,234 Lombardy quarry IDs. The region mapped lake reclamation under 26 IDs. Nine still carry an active status. A lake polygon describes a particular area, and water levels today remain unknown.</p>'+
    '<div id="shFilters">'+pick('loGate','Show',[['','All quarry IDs'],['LAG','Reclaimed as lake'],['FAL','Extraction in groundwater'],['flags','Layer and status disagree'],['equal','Shared geometry'],['archive','Archived working only']])+
    query('Code, material, province or municipality')+'</div>'+box+
-   '<p>Regione Lombardia · '+link('undefined','Catasto cave')+' · '+link('https://creativecommons.org/licenses/by/4.0/','CC BY 4.0')+'. Translated, grouped and simplified. 83 permit or planning IDs are held in the '+link(repo+'Lombardy-quarries.csv','decision table')+'.</p>'+
+   '<p>Regione Lombardia · '+link('https://geodati.gov.it/geoportale/visualizzazione-metadati/scheda-metadati?metadataid=r_lombar:c3967615-07dc-4dc2-9048-e0756084234c','Catasto cave')+' · '+link('https://creativecommons.org/licenses/by/4.0/','CC BY 4.0')+'. Translated, grouped and simplified. 83 permit or planning IDs are held in the '+link(repo+'Lombardy-quarries.csv','decision table')+'.</p>'+
    go('gorno','Gorno · a separate fluid study ↗')+go('map/CKI-9','Cocos · beach extraction ↗')
   list(rows,(r,q)=>(!$('loGate').value||theme(r,$('loGate').value))&&normalize([r[2],r[4],r[7],r[9],data.regional[r[7]].place35?.[0],data.regional[r[7]].raw].join(' ')).includes(q),
    r=>r[2]+' · '+r[9],r=>{
@@ -1007,11 +1007,100 @@ const recordView=(()=>{
   $('shFilters').addEventListener('input',plot)
   plot()
  }
+ function islands(d,focus){
+  const r=d.find(t=>t.site===focus)||d[0]
+  const tk=r.country==='TK'
+  $('shBody').innerHTML='<h3>Where did people dig?</h3><p>Six locality references. One marker may cover several places where material was taken.</p>'+
+   '<nav>'+d.map(t=>go('islands/'+t.site,t.name.split(' · ')[0],r===t)).join('')+'</nav>'+
+   '<article id="islandProof"><small>'+r.site+' · '+esc(r.area)+'</small><strong>'+esc(r.name)+'</strong>'+
+   '<p>'+esc(r.material)+' · '+esc(r.period)+'</p><p>'+esc(r.evidence)+'</p><small class="gold">'+esc(r.limit)+'</small>'+
+   link(r.url,r.locator)+'<h3>How to read the marker</h3><p>'+esc(r.control)+'</p>'+
+   '<table><tr><th>Anchor</th><td>'+esc(r.anchor)+'</td></tr><tr><th>Reference</th><td>'+r.latitude+'°, '+r.longitude+'°</td></tr>'+
+   '<tr><th>GeoNames</th><td>'+link('https://www.geonames.org/'+r.gazetteer+'/',r.label+' · '+r.gazetteer)+'</td></tr>'+
+   '<tr><th>Island polygon</th><td>'+link(r.geometry_url,(r.island_name||'Unnamed')+' · '+r.island_id)+'</td></tr></table>'+
+   (r.inside_island?'<small>Inside the finer island polygon. This supports the locality only.</small>':
+    '<p class="gold">NN2 falls '+r.outside_m+' m outside the finer polygon. The field coordinate stays where it was reported.</p>')+
+   '<small>'+link(r.control_page,tk?'Survey cross-check':'TAAF account')+' · '+esc(r.linework)+' · '+link('https://creativecommons.org/licenses/by/4.0/','GeoNames CC BY 4.0')+'</small>'+
+   go('map/'+r.site,'Locate '+r.site+' ↗')+'</article><p>'+link(repo+'Island-workings.csv','Six location checks')+'</p>'
+ }
+ function sayan(d,mode){
+  const el=$('shBody')
+  const nav='<nav>'+go('sayan','15 inclusions',!mode)+go('sayan/growth','Growth diagram',mode==='growth')+
+   go('sayan/positions','Three positions',mode==='positions')+go('sayan/kultuma','Kultuma gases',mode==='kultuma')+'</nav>'
+  const zun='<h3>Zun-Kholba · Eastern Sayan</h3>'
+  if(mode==='positions'){
+   el.innerHTML=nav+zun+'<p>Underground gold extraction is documented. The operator dates industrial production at Kholbinsky to 1986. The study dates mining at this deposit to 1992. The two accounts may cover different operations.</p>'+
+    link(d.operator,'Z.GOLD')+' · '+link(d.mine.replace('page=5','page=3'),'Discovery in 1955')+' · '+link(d.mine,'Underground samples')+
+    '<p class="gold">The MRDS name is a candidate. No position has been used to place the samples.</p>'+
+    d.pairs.map(r=>'<article>'+link(r.first_url,r.first)+'<small>'+r.lat1.toFixed(5)+'°, '+r.lon1.toFixed(5)+'°</small>'+
+     link(r.second_url,r.second)+'<small>'+r.lat2.toFixed(5)+'°, '+r.lon2.toFixed(5)+'°</small><strong>'+r.distance_km+' km apart</strong></article>').join('')+
+    '<p>'+go('map/10304328','See the original MRDS point ↗')+'</p>'+link(repo+'Sayan-positions.csv','All coordinate pairs')
+   return
+  }
+  if(mode==='growth'){
+   const groups=Array.from({length:19},(_,i)=>d.bars.filter(t=>t.row===i+1))
+   el.innerHTML=nav+zun+'<p>Read across each row to see where the authors placed its mineral in Table 2. Select a row to check the original marks.</p>'+
+    '<div id="syBars"><div><b>Mineral</b><span>Pre-ore</span><span>Ore stage</span></div>'+
+    groups.map((g,i)=>'<button data-sy="'+i+'" aria-pressed="false"><b>'+esc(g[0].mineral)+'</b><span>'+
+      g.map(r=>'<i class="'+(r.stage==='Pre-ore'?'syPre':'syOre')+'" style="left:'+((r.left_pt-149)/4)+'%;width:'+((r.right_pt-r.left_pt)/4)+'%"></i>').join('')+
+      '<em>'+g.map(r=>r.stage).join(', ')+'</em></span></button>').join('')+'</div>'+
+    '<p id="syRead" aria-live="polite"></p><small>Horizontal extent follows the printed graphic. No calibrated dates or durations.</small>'+
+    '<p class="gold">The text calls the third, Bi–Te assemblage the oldest. The diagram places its minerals to the right of the base-metal group. Their relative timing remains open.</p>'+
+    link(d.prose,'Compare p. 13')+' · '+link(d.bars[0].url,'Table 2')+' · '+link(repo+'Sayan-bars.csv','23 bar positions')
+   const choose=j=>{
+    for(const b of $('syBars').querySelectorAll('button'))b.setAttribute('aria-pressed',String(+b.dataset.sy===j))
+    const g=groups[j]
+    $('syRead').textContent='Row '+g[0].row+' · '+g[0].printed+' · '+g.map(t=>t.stage+' '+t.left_pt+'–'+t.right_pt).join(' / ')+' PDF points from left'
+   }
+   $('syBars').onclick=e=>{const b=e.target.closest('button');if(b)choose(+b.dataset.sy)}
+   choose(13)
+   return
+  }
+  if(mode==='kultuma'){
+   el.innerHTML=nav+'<h3>Kultuma · Eastern Transbaikalia</h3><p>Separate district. Fourteen groups in quartz from five samples, summarized by microthermometry and Raman spectroscopy.</p>'+
+    '<p class="gold">Four pressure ranges differ by 1,000× between Table 3 and the text. Both say bar. Neither is converted here.</p>'+
+    pick('syGroup','Table 3 · data column',d.groups.map(r=>[String(r.column),r.column+' · '+r.sample+' · '+r.type+' · '+r.origin]),'5')+
+    '<article id="syGas"></article><small>± marks a variable component. A dash is the paper’s non-detection symbol. No concentration or zero is inferred. Solid identifications can be tentative or foreign to the fluid.</small>'+
+    link(repo+'Sayan-Kultuma.csv','All 14 columns')
+   const show=()=>{
+    const r=d.groups[+$('syGroup').value-1]
+    $('syGas').innerHTML='<strong>'+esc(r.assemblage)+'</strong><p>'+r.origin+' · '+r.type+' in quartz</p>'+
+     '<table>'+[['Gas',r.gas],['Solid',r.solid],['Th · °C',r.Th_C],['Table · bar',r.printed_bar],['Prose · bar',r.prose_bar||'—']].map(([k,v])=>'<tr><th>'+k+'</th><td>'+esc(v)+'</td></tr>').join('')+'</table>'+
+     '<p>'+esc(r.note)+'</p>'+link(r.url,r.locator)+' · '+link(r.context,'Read the text')
+   }
+   $('syGroup').onchange=show;show()
+   return
+  }
+  el.innerHTML=nav+zun+'<p>Only 15 inclusions survived in a condition suitable for these measurements. They came from grey quartz on the 1,490 m level.</p>'+
+   '<small>Each dot is one inclusion. Temperature is homogenization. Salinity is wt% NaCl equivalent. Select a dot or table row.</small>'+
+   '<div id="syCloud"></div>'+pick('syNumber','Table 6 · inclusion',d.readings.map(t=>[String(t.number),t.number+' · '+t.sample+' · '+t.homogenization_C+' °C']),'9')+
+   '<article id="syDetail"></article><p>Reported low group · 168–275 °C in the table, 168–280 °C in the text. Deformation may have affected it. The authors excluded this group from pressure calculations.</p>'+
+   '<small>The eutectic temperatures suggest iron chloride to the authors. The NaCl equivalent does not measure sodium. No recipe match is implied.</small>'+
+   link(d.readings[0].url.replace('page=21','page=22'),'Interpretation')+' · '+link(d.readings[0].url.replace('page=21','page=25'),'Pressure model')+' · '+link(repo+'Sayan-fluids.csv','Full table')
+  const plot=()=>{
+   const r=d.readings[+$('syNumber').value-1]
+   $('syCloud').innerHTML='<svg viewBox="0 0 320 211" role="img" aria-label="NaCl equivalent versus homogenization temperature. Salinity overlaps between four hotter and eleven cooler inclusions.">'+
+    '<rect width="320" height="211" rx="12" fill="#091d27"/>'+
+    [0,2,4,6,8,10].map(v=>'<path d="M32 '+(170-14*v)+'h269" stroke="#22414e"/><text x="10" y="'+(174-14*v)+'">'+v+'</text>').join('')+
+    [160,220,280,340].map(v=>'<text text-anchor="middle" x="'+(32+1.44*(v-160))+'" y="190">'+v+'°</text>').join('')+
+    '<text x="11" y="16">wt%</text><text x="101" y="16" fill="#8ee5d6">● Low · 11</text><text x="213" y="16" fill="#ffc777">● High · 4</text>'+
+    d.readings.map(t=>'<circle data-fi="'+t.number+'" cx="'+(32+1.44*(t.homogenization_C-160))+'" cy="'+(170-14*t.NaCl_eq_wt_pct)+'" r="'+(t===r?6:4.6)+'" fill="'+(t.mode==='High'?'#ffc777':'#8ee5d6')+'" stroke="'+(t===r?'white':'#163a42')+'" stroke-width="'+(t===r?2.6:1)+'"><title>'+t.sample+' · '+t.homogenization_C+' °C · '+t.NaCl_eq_wt_pct+' wt%</title></circle>').join('')+'</svg>'
+   $('syDetail').innerHTML='<strong>'+r.sample+' · '+r.mode+' group</strong><p>'+r.homogenization_C+' °C · '+r.NaCl_eq_wt_pct+' wt% NaCl equivalent</p>'+
+    '<small>Ice melting '+r.ice_C+' °C · eutectic '+(r.eutectic_C==null?'unreported':r.eutectic_C+' °C')+'</small>'+
+    (r.calculated_kbar?'<p>'+r.calculated_kbar+' kbar calculated using 388 °C and an H₂O–NaCl model.</p>':'<p>No pressure calculated.</p>')+
+    link(r.url,r.locator)+' · '+link(d.mine,'Linkam THMSG-600')
+  }
+  $('syNumber').onchange=plot
+  $('syCloud').onclick=e=>{const t=e.target.closest('circle');if(t){$('syNumber').value=t.dataset.fi;plot()}}
+  plot()
+ }
  function open(data,key,jump,back,sheet){
   const [area,...tail]=key.split('/')
   const focus=tail.join('/')
   display('Mines, licences and analytical records','<style>#shBook{overflow-wrap:anywhere}#shBook article{border-top:1px solid #8dcabc52;padding:10px 0;margin-top:10px}#shBook small,#shBook select,#shBook input{display:block;margin:6px 0}#shBook input,#shBook select{padding:7px;width:100%;min-width:0}#shBook summary{cursor:pointer}#shBook nav{display:flex;flex-wrap:wrap;gap:4px;margin:10px 0}#shBook button[aria-pressed=true]{color:#ffd888;border-color:#ffd888}#shBook table{font-size:12px;width:100%;text-align:left;margin:10px 0;border-collapse:collapse}#shBook tr{border-bottom:1px solid #92acb73b}#shBook td,#shBook th{padding:5px 2px}#shBook th{color:#a1ddd6}</style><section id="shBook">'+go('back','← Mine directory')+
-   '<nav>'+Object.entries(titles).map(([k,t])=>go(k,t,k===area)).join('')+'</nav><div id="shBody"></div><p>'+link(repo+(['lombardy','gorno'].includes(area)?'Lombardy':['latvia','tin'].includes(area)?'Baltic':['kola','macao','maldives'].includes(area)?'Littoral':['brunei','malaysia'].includes(area)?'Brunei':['hebron','halite'].includes(area)?'Hebron':['askar','oman'].includes(area)?'From-Askar':['gb','pennines'].includes(area)?'BritPits':['nc','cagou','coasts','dzhida'].includes(area)?'Coasts':'Registers')+'.md','Methods and limits')+'</p></section>')
+   '<nav>'+Object.entries(titles).map(([k,t])=>go(k,t,k===area)).join('')+'</nav><div id="shBody"></div><p>'+link(repo+(['islands','sayan'].includes(area)?'Island-histories':['lombardy','gorno'].includes(area)?'Lombardy':['latvia','tin'].includes(area)?'Baltic':['kola','macao','maldives'].includes(area)?'Littoral':['brunei','malaysia'].includes(area)?'Brunei':['hebron','halite'].includes(area)?'Hebron':['askar','oman'].includes(area)?'From-Askar':['gb','pennines'].includes(area)?'BritPits':['nc','cagou','coasts','dzhida'].includes(area)?'Coasts':'Registers')+'.md','Methods and limits')+'</p></section>')
+  if(area==='sayan')sayan(data.sayan,focus)
+  if(area==='islands')islands(data.island36,focus)
   if(area==='lombardy')lombardy(data,focus)
   if(area==='gorno')gorno(data.gorno,focus)
   if(area==='tin')tinStudy(data.tin,focus)

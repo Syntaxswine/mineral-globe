@@ -42,8 +42,8 @@ import kukulbey
 original=kukulbey.coverage(m['rows'])
 assert [{k:r[k] for k in original[0]} for r in m['world']]==original
 assert m['world'][-1]['code']=='XK' and sum(r['yearbook_rows'] for r in m['world'])==7964
-assert len(m['rows'])==492757
-assert sum(r[3] not in ('United States','') for r in m['rows'])==313388
+assert len(m['rows'])==492763
+assert sum(r[3] not in ('United States','') for r in m['rows'])==313394
 # Supplemental municipal names and shares for the featured quarry polygon only.
 municipal=csv_rows('Vugg-Lombardy-municipal.csv')
 assert len(municipal)==3234 and {r['site'] for r in municipal}=={k for k in m['regional'] if k.startswith('LOM-')}
@@ -104,7 +104,7 @@ public=project()
 store('network.gz',public)
 subprocess.run(['node','build.cjs','--public'],check=True)
 manifest=dict(footprints=len(m['foot']),footprint_pairs=sum(len(v[5]) for v in m['foot']),separate_openings=len(m['openings']),mine_records=len(m['rows']),positions=len(m['rows'])+len(m['extra']),non_US=sum(r[3] not in ('United States','') for r in m['rows']),excluded_inventories=sorted(skip),
-    audits={name:sha(Path('../..')/name) for name in ('Vugg-Lombardy-municipal.csv','Vugg-Lombardy-features.csv','Vugg-Lombardy-quarries.csv','Vugg-Cocos-controls.csv','Vugg-Cocos-reserves.csv','Vugg-Gorno-values.csv','Vugg-Gorno-bands.csv','Vugg-Gorno-stages.csv','Vugg-Vysokogorskoe-cells.csv','Vugg-Vysokogorskoe-growth.csv','Vugg-Baltic-review.csv','Vugg-Baltic-areas.csv','Vugg-Baltic-study.json','Vugg-Baltic-bins.csv','Vugg-Baltic-groups.csv','Vugg-Baltic-growth.csv','Vugg-Baltic-accounts.csv','Vugg-Baltic-cells.csv','Vugg-Baltic-deposits.csv','Vugg-Baltic-totals.csv','Vugg-Kola.json','Vugg-Kola-cells.csv','Vugg-Kola-growth.csv','Vugg-Kola-tuva.csv','Vugg-Kola-checks.csv','Vugg-Kola-sources.csv','Vugg-Littoral.md','Vugg-Littoral-sites.csv','Vugg-Littoral-grid.csv','Vugg-Littoral-stations.csv','Vugg-Brunei.md','Vugg-Brunei.csv','Vugg-Brunei-inputs.csv','Vugg-Brunei-area.csv','Vugg-Brunei-sources.csv','Vugg-Brunei-trade.csv',
+    audits={name:sha(Path('../..')/name) for name in ('Vugg-Island-workings.csv','Vugg-Sayan-positions.csv','Vugg-Sayan-fluids.csv','Vugg-Sayan-bars.csv','Vugg-Sayan-Kultuma.csv','Vugg-Lombardy-municipal.csv','Vugg-Lombardy-features.csv','Vugg-Lombardy-quarries.csv','Vugg-Cocos-controls.csv','Vugg-Cocos-reserves.csv','Vugg-Gorno-values.csv','Vugg-Gorno-bands.csv','Vugg-Gorno-stages.csv','Vugg-Vysokogorskoe-cells.csv','Vugg-Vysokogorskoe-growth.csv','Vugg-Baltic-review.csv','Vugg-Baltic-areas.csv','Vugg-Baltic-study.json','Vugg-Baltic-bins.csv','Vugg-Baltic-groups.csv','Vugg-Baltic-growth.csv','Vugg-Baltic-accounts.csv','Vugg-Baltic-cells.csv','Vugg-Baltic-deposits.csv','Vugg-Baltic-totals.csv','Vugg-Kola.json','Vugg-Kola-cells.csv','Vugg-Kola-growth.csv','Vugg-Kola-tuva.csv','Vugg-Kola-checks.csv','Vugg-Kola-sources.csv','Vugg-Littoral.md','Vugg-Littoral-sites.csv','Vugg-Littoral-grid.csv','Vugg-Littoral-stations.csv','Vugg-Brunei.md','Vugg-Brunei.csv','Vugg-Brunei-inputs.csv','Vugg-Brunei-area.csv','Vugg-Brunei-sources.csv','Vugg-Brunei-trade.csv',
                'Vugg-Malaysia-Raman.csv','Vugg-Malaysia-spectra.csv','Vugg-Malaysia-thermal.csv','Vugg-Malaysia-growth.csv','Vugg-Malaysia-study.json',
                'Vugg-Hebron.md','Vugg-Hebron-marks.csv','Vugg-Hebron-plans.csv','Vugg-Hebron-quarries.csv','Vugg-Hebron-fit.csv',
                'Vugg-Halite-laser.csv','Vugg-Halite-cells.csv','Vugg-Halite-inputs.csv','Vugg-Halite-growth.csv','Vugg-Halite-core.csv','Vugg-Halite-study.json',

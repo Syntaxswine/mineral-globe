@@ -431,6 +431,12 @@
 !/Vugg-Kola-*.csv
 !/source/occurrences/reserve_review.py
 !/source/occurrences/cocos.py
+!/source/occurrences/island_histories.py
+!/source/occurrences/sayan.py
+!/source/occurrences/check_sayan.py
+!/Vugg-Sayan-*.csv
+!/Vugg-Island-workings.csv
+!/Vugg-Island-histories.md
 !/source/occurrences/lombardy.py
 !/source/occurrences/istat.py
 !/source/occurrences/gorno.py

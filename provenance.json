@@ -2,15 +2,20 @@
   "footprints": 73913,
   "footprint_pairs": 14076,
   "separate_openings": 8619,
-  "mine_records": 492757,
-  "positions": 493301,
-  "non_US": 313388,
+  "mine_records": 492763,
+  "positions": 493307,
+  "non_US": 313394,
   "excluded_inventories": [
     "BC",
     "NODD",
     "ON"
   ],
   "audits": {
+    "Vugg-Island-workings.csv": "873bec953db23a071a7672d060743573cf52380fa0c066097143b80cdedca234",
+    "Vugg-Sayan-positions.csv": "cd665defd67bf378e89b9ff1e2a38a5aab81488c705d06380c6f029cc99adb2b",
+    "Vugg-Sayan-fluids.csv": "145f622f1aa79893d0aa7dd182a3c1150fa405347bf2689056d1b96d0eb65ae8",
+    "Vugg-Sayan-bars.csv": "9cde3c82d265c53370a873febf088f2894083afc24db6312aae4f021ed02b7c1",
+    "Vugg-Sayan-Kultuma.csv": "d20d8f736f7303bcd2a4f19e6f63c2c95d6a0d50b03cb36d6cd838fd687997da",
     "Vugg-Lombardy-municipal.csv": "f38ed07882df2f1172986ee27dc85a099532dd5668bbf713be41e5a4cbd03413",
     "Vugg-Lombardy-features.csv": "db4ce47342c2b1a351572d8f46e9b45f7dd82edbe8ceda10617dcdf3204ddb4b",
     "Vugg-Lombardy-quarries.csv": "6919c46189c91f8654f41edd4d8e33edec968dd1013610a19a8a03ebabe9037f",
@@ -109,7 +114,7 @@
     "Vugg-Kukulbey-mines.csv": "6ef0ab7a625d9ea2284227fb812b8be691507deb3b8c8300183a08cc51016748",
     "Vugg-Bukuka-trace.csv": "1712ab0e7f5c68d081ff5e5a4b2e53ccbc44ddcf7802ed406384c5d6d9934062",
     "Vugg-Kukulbey.csv": "3f32749a3a6305fd40e203719330f812d2db73068fd5511a19816e4d9b385e03",
-    "Vugg-country-coverage.csv": "90d497fe840cdeaf6155996ef108618ec60026fb6d124de5a8862d9c0af660c8",
+    "Vugg-country-coverage.csv": "4ed24680f4523a0ed52045a035899724c426a208863e68480cdccff76c576def",
     "Vugg-Greenland.csv": "f4fed0135f3fdad2580cca4347fe94126a18b4e6a55702ac6245c9461e0e758c",
     "Vugg-Latvia.csv": "539843f6123a5c53c2a7c748ce9fd6b3ba91aedc974f501cdcc880636ac4201c",
     "Vugg-IPIS-sites.csv": "b7859d7ee95df7b772cd68d8cd65b4fb901fc1aecfb1899cd94d789f93457f4d",
@@ -318,7 +323,7 @@
     "Vugg-Bukuka-catalogue.csv": "6bbbe3358bc98be4da9fe807971820fbed933d6e4ce3b16f47c7b5276db23eeb",
     "Vugg-Latvia-areas.csv": "a706ea57e59f34726fd43c53460b0c25666ee74af79cae5a297daaa2ae0e88a4",
     "Vugg-Yearbook.csv": "8444cf955246fde8a14b7a036ff53ca798ab3b6101fd89f6a0a04ece44905a41",
-    "Vugg-point-review.csv": "c6444397824243bdd78c50674833d3f00be1c6c16880e90e35c2f3c7f16df334",
+    "Vugg-point-review.csv": "fbec3d4037f1523963ef042ed67978427d927ddaa23ebea13fe0cfe4016f7412",
     "Vugg-Ivigtut.csv": "a2d3fd53f83a2f1dabe3525fd9ecb38e09cb1f4a7c7c953bd7ac2bbc8ee3623f",
     "Vugg-Portugal.csv": "f35e682bdc093ba7106762d185519aa527a49394ebbac33feec63868ab918b9e",
     "Vugg-CVC-workings.csv": "58a55827bd26d2ae06b638095426a35267f7aed61980d7885241d585e1fa0d65",
@@ -343,7 +348,7 @@
     "Vugg-growth-chemistry.csv": "867bc0fc990fd46fb99763369e917165b79919db78315ee7a5a4a2b8b3c14be2",
     "Vugg-paragenesis.csv": "8061919732b5cb0bbc73080dc0f800d7c82d3a781588e032128405dbf22abfd9",
     "Vugg-facilities.csv": "a739a14588a91bdad6bd8badcf9d5add732610f7ed71b51251249db3dedaa9ca",
-    "Vugg-regional-sources.csv": "58d35538ed830a965744913051e931b921f2cfa7aa37408c1cad568d4cf18055",
+    "Vugg-regional-sources.csv": "db94ae4390cfd259146c415b971a07e6e314f12f26d94ba2407ba6d3bc917576",
     "Vugg-sources.csv": "6f2e6a915c912ac1c023b5f5e81156965ae60c8d0752b0171e27ab025b4357f8",
     "Vugg-study-localities.csv": "acc3816f2ad0dcfe6d1e1a661869884e99a233abc002aab77eacff49e42e9630"
   },
@@ -412,9 +417,9 @@
       "staged": 245
     }
   },
-  "archive_sha256": "265bfd75337c2b80e70c3d339b1efdb291e43b1602cb298c20114b7490232bf0",
+  "archive_sha256": "916f7b64e7d92cbcce475aef63bf8f1862141375a7538c3095053665a3bf6755",
   "payload_sha256": {
-    "mines.gz": "ebf9be01bd8e1d0ae63708092df23d7e564f99df27625ff405317d18cf203ac8",
+    "mines.gz": "f64e281d41fb94b8626f48b315ea4fc36aed32fc0b359af61382e1743f7c01a4",
     "network.gz": "39c6d88ba6fa856bc14112267292638eba2f4384bb1fc505f109eb8d593ce804",
     "catalog.gz": "811b1e3e6c5e28be52ff7f11be104adfd630598c47c04da34f4627cbefa71a35",
     "supplement.gz": "705fcff8b3211dd5a9a42904e378f16bbbc4ac22e81f0d7af833418d8cd14eca"

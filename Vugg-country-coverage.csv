@@ -77,7 +77,7 @@ FI,Finland,Finland,298,0,GTK 211 · MRDS 61 · EUR 21 · WU 4 · PH 1,Multiple i
 FR,France,France,8510,6722,IGN 5334 · ICPE 2078 · FGE 349 · BFC 274 · MRDS 242 · BRE 211 · EUR 16 · PH 4 · WQC 2,Multiple inventories,country-list,8362,108,111,0,108
 GF,French Guiana,French Guiana,91,88,IGN 91,Single inventory,country-list,171,6,6,0,6
 PF,French Polynesia,French Polynesia,1,0,PH 1,Single inventory,country-list,1,0,0,0,0
-TF,French Southern Territories,,0,0,,No rows,country-list,0,0,0,0,0
+TF,French Southern Territories,French Southern Territories,2,0,TFA 2,Single inventory,country-list,0,0,0,0,0
 GA,Gabon,Gabon,9,0,MRDS 6 · AFR 3,Multiple inventories,country-list,9,4,4,0,4
 GM,Gambia,Gambia,17,0,GMS 17,Single inventory,country-list,17,0,0,0,0
 GE,Georgia,Georgia,27,0,NEU 17 · MRDS 9 · WQC 1,Multiple inventories,country-list,27,10,12,0,10
@@ -221,7 +221,7 @@ TZ,"Tanzania, United Republic of",Tanzania,39,0,AFR 18 · MRDS 15 · WU 5 · PH 
 TH,Thailand,Thailand,164,0,MRDS 133 · ASI 29 · PH 2,Multiple inventories,country-list,157,58,60,0,58
 TL,Timor-Leste,Timor-Leste,7,7,TLM 7,Single inventory,country-list,7,1,1,0,1
 TG,Togo,Togo,7,0,AFR 4 · MRDS 2 · PH 1,Multiple inventories,country-list,7,9,10,0,9
-TK,Tokelau,,0,0,,No rows,country-list,0,0,0,0,0
+TK,Tokelau,Tokelau,4,0,TKS 4,Single inventory,country-list,0,0,0,0,0
 TO,Tonga,Tonga,2,0,PAC 2,Single inventory,country-list,2,0,0,0,0
 TT,Trinidad and Tobago,Trinidad and Tobago,51,0,TTM 51,Single inventory,country-list,51,5,5,4,1
 TN,Tunisia,Tunisia,59,2,MRDS 39 · AFR 11 · PH 9,Multiple inventories,country-list,62,16,16,0,16

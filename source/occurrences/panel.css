@@ -516,3 +516,24 @@ label{min-height:24px;font-size:14px}label i{width:10px;height:10px;border-radiu
 #shBook .ltPlan+button{margin-bottom:8px}
 
 #shBook svg.study35{stroke:none;pointer-events:auto;display:block;width:100%;height:auto;max-height:none;margin:12px 0 5px;background:#0f202b;border-radius:8px}#shBook svg.study35 text{font:11px system-ui;fill:#c9dfe6}#goPlot g[data-go]{cursor:pointer;opacity:.86}#goPlot g[data-go]:hover{stroke:white;stroke-width:2;opacity:1}#loPlan article{margin-top:4px;padding-top:5px}
+
+#shBook #syCloud svg{display:block;stroke:none;pointer-events:auto;width:100%;height:auto;max-height:none;margin:10px 0;fill:#cce3e7;font:11px system-ui}
+#syCloud circle{cursor:pointer;pointer-events:all}
+#syCloud circle:hover{stroke:white;stroke-width:2}
+#syBars{margin:12px 0;font-size:12px;display:flow-root}
+#shBook #syBars button{float:none;position:relative;margin:1px 0;height:auto;white-space:normal;box-shadow:none}
+#shBook #syBars b,#shBook #syBars span,#shBook #syBars i{transform:none;float:none;letter-spacing:0;margin:0}
+#shBook #syBars b{display:block;color:inherit;font-size:12px;text-align:left}
+#shBook #syBars>div span{position:static;background:none;color:inherit;width:auto;height:auto;display:block}
+#shBook #syBars button span{width:100%;border-radius:0;inset:auto}
+#shBook #syBars button i{display:block}
+#syBars>div,#syBars>button{display:grid;align-items:center;width:100%;grid-template-columns:38% 62%;text-align:left;border:1px solid transparent;padding:3px 0;font:inherit;color:#b5d4da;background:none;border-radius:5px}
+#syBars>div{grid-template-columns:38% 19% 43%;font-size:10px;color:#8ae2d5}
+#syBars b{padding:0 4px;font-weight:500}
+#syBars>button{cursor:pointer;min-height:26px;border-bottom-color:#244451}
+#syBars>button:hover,#syBars>button[aria-pressed=true]{background:#173a49}
+#syBars button span{position:relative;display:block;height:16px;background:linear-gradient(90deg,#304350 30%,#0f2934 30%)}
+#syBars i{position:absolute;height:6px;top:5px;border-radius:2px;background:#8ae2d5}
+#syBars .syPre{background:#b2becb}
+#syBars button:last-child i{background:#ffce79}
+#syBars em{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}

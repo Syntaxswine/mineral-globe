@@ -1,0 +1,4 @@
+﻿first,lon1,lat1,second,lon2,lat2,distance_km,first_url,second_url,decision
+MRDS 10304328 · Zun-Kholbin,100.63298,51.94777,OFR 03-220 · N-47-13,101.233333333333,52.1333333333333,46.08,https://mrdata.usgs.gov/mrds/show-mrds.php?dep_id=10304328,https://pubs.usgs.gov/of/2003/of03-220/DATABASE/lode_deposits.txt,Hold identity and location. No samples placed.
+MRDS 10304328 · Zun-Kholbin,100.63298,51.94777,Yakubchuk · p. 156,101.04,52.15,35.86,https://mrdata.usgs.gov/mrds/show-mrds.php?dep_id=10304328,https://www.geokniga.org/bookfiles/geokniga-metallogeniyazolotavgeodinamikecentralnoyazii.pdf#page=156,Hold identity and location. No samples placed.
+OFR 03-220 · N-47-13,101.233333333333,52.1333333333333,Yakubchuk · p. 156,101.04,52.15,13.37,https://pubs.usgs.gov/of/2003/of03-220/DATABASE/lode_deposits.txt,https://www.geokniga.org/bookfiles/geokniga-metallogeniyazolotavgeodinamikecentralnoyazii.pdf#page=156,Hold identity and location. No samples placed.
