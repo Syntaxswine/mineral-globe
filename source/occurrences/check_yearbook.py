@@ -40,13 +40,21 @@ def verify(data,rows,table):
             code=d['point_code']
         assert not code or code in world
         spatial[code]+=1
-    assert spatial['']==data['pointUnassigned']==1266
+    assert spatial['']==data['pointUnassigned']==1268
+    assert {k for k in exceptions if k.startswith('AWM-')}=={'AWM-22','AWM-23'}
+    assert spatial['AW']==21 and world['AW']['public_records']==23
+    # Reconcile the displayed totals independently of the source-label join.
+    methods=(Path(__file__).resolve().parents[2]/'Vugg-methods.md').read_text(encoding='utf8')
+    for count,label in [(sum(r['public_records'] for r in world.values()),'assigned public records'),
+                        (sum(r['no_commodity'] for r in world.values()),'without any of the three commodity fields'),
+                        (len(rows)-spatial[''],'public records have a usable map code')]:
+        assert f'{count:,} {label}' in methods
     for code,d in world.items():
         assert (d['point_records'],d['yearbook_rows'],d['yearbook_ids'],d['placed_ids'],d['unplaced_ids'])==(
             spatial[code],n[code],len(ids[code]),len(placed[code]),len(ids[code]-placed[code]))
     assert spatial['GL']==6 and spatial['PR']==517
     assert n['LV']==33 and world['LV']['public_records']==spatial['LV']==14
-    assert sum(not (d['public_records'] or d['point_records'] or d['yearbook_ids']) for d in world.values())==40
+    assert sum(not (d['public_records'] or d['point_records'] or d['yearbook_ids']) for d in world.values())==39
     lv=table('Vugg-Latvia.csv')
     areas=table('Vugg-Latvia-areas.csv')
     assert len(lv)==33 and {r['facility']:r['note'] for r in lv}==data['latvia']

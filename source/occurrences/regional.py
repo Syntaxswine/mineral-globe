@@ -150,6 +150,9 @@ def generate():
     import faroes
     global faroe_studies
     faroe_studies=faroes.build(put,mine_surveys.table)
+    import aruba
+    global aruba_studies
+    aruba_studies=aruba.register(put,mine_surveys.table)
     import coal
     global coal_studies
     coal_studies=coal.register(put,mine_surveys.table)

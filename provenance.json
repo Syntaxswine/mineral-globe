@@ -2,9 +2,9 @@
   "footprints": 73913,
   "footprint_pairs": 11047,
   "separate_openings": 8619,
-  "mine_records": 287092,
-  "positions": 287624,
-  "non_US": 138229,
+  "mine_records": 287115,
+  "positions": 287647,
+  "non_US": 138252,
   "excluded_inventories": [
     "BC",
     "NODD",
@@ -48,7 +48,7 @@
     "Vugg-Kukulbey-mines.csv": "6ef0ab7a625d9ea2284227fb812b8be691507deb3b8c8300183a08cc51016748",
     "Vugg-Bukuka-trace.csv": "1712ab0e7f5c68d081ff5e5a4b2e53ccbc44ddcf7802ed406384c5d6d9934062",
     "Vugg-Kukulbey.csv": "3f32749a3a6305fd40e203719330f812d2db73068fd5511a19816e4d9b385e03",
-    "Vugg-country-coverage.csv": "4a9e52ea06bc0385009ec98380e3e08796368f4e648633b0b2ed175bd83f2d86",
+    "Vugg-country-coverage.csv": "a4ceeaf92158b4ff722c437507dbe7269966633634de68d5096fa29a19485fb3",
     "Vugg-Greenland.csv": "f4fed0135f3fdad2580cca4347fe94126a18b4e6a55702ac6245c9461e0e758c",
     "Vugg-Latvia.csv": "539843f6123a5c53c2a7c748ce9fd6b3ba91aedc974f501cdcc880636ac4201c",
     "Vugg-IPIS-sites.csv": "b7859d7ee95df7b772cd68d8cd65b4fb901fc1aecfb1899cd94d789f93457f4d",
@@ -74,6 +74,11 @@
     "Vugg-Island-review.csv": "17eaf5117404622f87a89378df6fd6db1b922f8005b9d2320df3fe7275846e1e",
     "Vugg-Faroes.geojson": "83e8904de7ce7c103e7eb3587ce1a2cb20b05b38efd57fe1e626097371b7a11f",
     "Vugg-Faroes.csv": "68af4c0963fcf0bac77c83baf71528b2c0add73cc266ffa7abc178812f39b83d",
+    "Vugg-Aruba-marks.csv": "6ab80f82df3f64ec8ac13945fe46ccfcda5e915ef822ecb2efaf7ee046a65d22",
+    "Vugg-Aruba-controls.csv": "bf682010abbb42a339e8ed61df040c35481a44ea771b8724feea133cbfc6fe0d",
+    "Vugg-Aruba-survey.csv": "49144833ef881f74babc72de9bab7c4ad43c45ca5f393d1256b98123970be33a",
+    "Vugg-Aruba-lots.csv": "c2f6b29411cc05bc5f6bfe89dcccefb8d62537c94118b52ab92e42af451ddc67",
+    "Vugg-Aruba-shipments.csv": "32f36978ae851c8769b3bdf2dbd5ac9f8e44f067e0966e32fdc737e407cc1b94",
     "Vugg-Coal-samples.csv": "713ec6c365fc21e0d91fa954d1023e87ac17414210963b264210e6a96d22d29b",
     "Vugg-Coal-archive.csv": "f2cc4da01f973bac8a1681130f858f1697684ff61a0da46fae1974a0393fedae",
     "Vugg-Coal-Svalbard.csv": "5a6a54ebf4559ad0dede49c7755e989806e9fdfbcab5e2de6322dd2b6e34ae95",
@@ -127,7 +132,7 @@
     "Vugg-Bukuka-catalogue.csv": "6bbbe3358bc98be4da9fe807971820fbed933d6e4ce3b16f47c7b5276db23eeb",
     "Vugg-Latvia-areas.csv": "a706ea57e59f34726fd43c53460b0c25666ee74af79cae5a297daaa2ae0e88a4",
     "Vugg-Yearbook.csv": "9090e06fb9e534f63063c31b70e4606e1c5a1ccbc099548399ca67d07a64ebf3",
-    "Vugg-point-review.csv": "6dbbf3c994961a54c83dc05d30db2a3f12ed7a664165bddb7fc8d29db68cb6ad",
+    "Vugg-point-review.csv": "234abc118d786ffa4d08247846dc525aebc10da0cbf466c0815ad6b14e6d7614",
     "Vugg-Ivigtut.csv": "a2d3fd53f83a2f1dabe3525fd9ecb38e09cb1f4a7c7c953bd7ac2bbc8ee3623f",
     "Vugg-Portugal.csv": "f35e682bdc093ba7106762d185519aa527a49394ebbac33feec63868ab918b9e",
     "Vugg-CVC-workings.csv": "58a55827bd26d2ae06b638095426a35267f7aed61980d7885241d585e1fa0d65",
@@ -152,7 +157,7 @@
     "Vugg-growth-chemistry.csv": "867bc0fc990fd46fb99763369e917165b79919db78315ee7a5a4a2b8b3c14be2",
     "Vugg-paragenesis.csv": "8061919732b5cb0bbc73080dc0f800d7c82d3a781588e032128405dbf22abfd9",
     "Vugg-facilities.csv": "ce38c905ebc56987f257735852cb518a683a453ab77a7e9991b4f00c75b44c52",
-    "Vugg-regional-sources.csv": "63930fd6ecb472a01da0f33834c968941ec7d930ce1f74a8a6b19cad3f6b7459",
+    "Vugg-regional-sources.csv": "d577dc4584fd9837f8a59b05d335de36b3385117d604b5728330e62447d266b9",
     "Vugg-sources.csv": "6f2e6a915c912ac1c023b5f5e81156965ae60c8d0752b0171e27ab025b4357f8",
     "Vugg-study-localities.csv": "acc3816f2ad0dcfe6d1e1a661869884e99a233abc002aab77eacff49e42e9630"
   },
@@ -221,9 +226,9 @@
       "staged": 245
     }
   },
-  "archive_sha256": "d4f245a981bd3318b4d0c3775ffd20d597491182f6213e11c33084195df55db6",
+  "archive_sha256": "c28f11bca6cd68ca30915e0a5e27756c314c581ee32e0e036fdfa6e478da9ede",
   "payload_sha256": {
-    "mines.gz": "3f794781d8c51ac5cebc03a2c1107d58f6a168b00bc3398716c38141bc9a32c4",
+    "mines.gz": "090342aa773330869b23564551fad954d632e6181a914905f0d74b2a7bc825f8",
     "network.gz": "39c6d88ba6fa856bc14112267292638eba2f4384bb1fc505f109eb8d593ce804",
     "catalog.gz": "811b1e3e6c5e28be52ff7f11be104adfd630598c47c04da34f4627cbefa71a35",
     "supplement.gz": "705fcff8b3211dd5a9a42904e378f16bbbc4ac22e81f0d7af833418d8cd14eca"

@@ -50,6 +50,15 @@
 !/source/occurrences/minfile-reader/package.json
 !/source/occurrences/minfile-reader/package-lock.json
 !/source/occurrences/minfile.cjs
+!/Vugg-Aruba-marks.csv
+!/Vugg-Aruba-controls.csv
+!/Vugg-Aruba-survey.csv
+!/Vugg-Aruba-lots.csv
+!/Vugg-Aruba-shipments.csv
+!/source/occurrences/aruba.py
+!/source/occurrences/aruba_scan.py
+!/source/occurrences/aruba.js
+!/source/occurrences/check_aruba.py
 !/source/occurrences/coal.py
 !/source/occurrences/coal.js
 !/source/occurrences/check_coal.py
