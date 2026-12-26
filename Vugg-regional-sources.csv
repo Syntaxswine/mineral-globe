@@ -813,6 +813,7 @@ ws-LI.osm.pbf,38c281920dcf599754a1e58f399b88c35d18b40dff932bd4dd926aa1a79cda76,3
 ws-PW.osm.pbf,bf0761ab94361cc077c785815a2dab6d843740e38880bfaa7345927776b36652,814652,https://download.geofabrik.de/australia-oceania/palau-260101.osm.pbf
 ws-TV.osm.pbf,b9aa04acf5e2e36280cb98c45966a409141ea98f6139a098872b697e7030d47d,349671,https://download.geofabrik.de/australia-oceania/tuvalu-260101.osm.pbf
 ws-BJ.osm.pbf,adb6d175a6768caafc0cf54f9575bc61a1bdc0b5b01cf69716b1a195ec376ff1,46832967,https://download.geofabrik.de/africa/benin-260101.osm.pbf
+ws-SK.osm.pbf,778f8faad0007b213d60448d1159c37d44b121a9bf2b2659e8220e6ec80fb863,350618016,https://download.geofabrik.de/europe/slovakia/slovakia-261225.osm.pbf
 ws-WS2.osm.pbf,52cf24d063404fa94f4ed9ab471cd6421ba257593fb050b9241093911a5167d4,3479359,https://download.geofabrik.de/australia-oceania/samoa-261224.osm.pbf
 ws-taylor.pdf,1fc9d79eecbf1be7714e171aa1b2d592f4f25e8ef4a5aab35f606ca3ec2a1102,7468454,https://documents1.worldbank.org/curated/en/918821522279532603/pdf/171201-CRWCR-ESIA-P126504.pdf
 ws-ecr.pdf,5f7a4e5f7bde39544366f6b8e8dc6969d3b7bf44e0eb29cd3d70db2016cf0d77,12885967,https://lta.gov.ws/wp-content/uploads/2025/03/ECR-SSP-ESIA-FINAL-Ver-4rev3-CLEAN-3rdDec2024_For-Disclosure.pdf
@@ -1207,6 +1208,8 @@ sigeom-nonmetal.csv,8366cb5dade5992a4b9042d86f625ab5b3779aa3b81a00cb47180a156aa2
 sigeom-metal.csv,bffdbe63edc73ba3070f2fdcac2fff71d02d4d4542b433f6e34a7acca517d914,3310464,https://gq.mines.gouv.qc.ca/documents/SIGEOM/TOUTQC/FRA/CSV/SIGEOM_QC_Indices_gites_mines_et_carrieres_CSV/Substances%20metalliques.csv
 grand-est.json,95c6abb792d70e7a148eeec5d2d4b03111d8d27559eb5ae4bc9d75054f64d763,17749,https://www.data.gouv.fr/api/1/datasets/carrieres-en-activite-dans-le-grand-est/
 grand-est.zip,8145e5ea226fdb7151abbf4254e9317bb133b30048b0f2d51a5b0544f6a5f787,420677,https://atom.geo-ide.developpement-durable.gouv.fr/atomArchive/GetResource?id=acf4be34-7537-484b-bbaf-37619ee8ecdb&dataType=dataset
+tatry44/gn.zip,d800c78785f1ad701b5a9a4b1b1b879246b6be2ce4b898aa031f5d0ae6af2899,12837043,https://opendata.skgeodesy.sk/static/INSPIRE/Geographical_names/inspire_gn_gpkg.zip
+tatry44/lnba.xlsx,043045655a7f9449b44526a5a823afb58e42322da4271bfaa36efc071a8dc151,35062,https://www.hbu.sk/files/documents/loziska-nevyhradenych-nerastov/obu-ba-evidencia-lnn-k-20_02_2025.xlsx
 adria43/eksploatacijska_polja3765.json,361efccaecd48c396c8776684f330843442e0e96bc9e8e7da6f6807de258ad45,2010328,https://jisms.gospodarstvo.gov.hr/nipp/wfs?service=WFS&request=GetFeature&version=2.0.0&typeNames=jisms:eksploatacijska_polja&srsName=EPSG:3765&outputFormat=application/json
 sava42/p2_3794.json,fee076d8c42248bc2f3599f5a93ddac6a7079b48c1136a066ab47572339bcc58,36005,https://gis.geo-zs.si/server/rest/services/MS/MsGeoPsilomelanD96_Pro/FeatureServer/2/query?where=1%3D1&outFields=*&outSR=3794&returnGeometry=true&orderByFields=OBJECTID&resultOffset=0&resultRecordCount=1500&f=json
 sava42/p6_3794.json,1d2d7367a0dd7566d19547178ec92ae5ce33f6d9425bf46f2079ee9556e1bacb,70658,https://gis.geo-zs.si/server/rest/services/MS/MsGeoPsilomelanD96_Pro/FeatureServer/6/query?where=1%3D1&outFields=*&outSR=3794&returnGeometry=true&orderByFields=OBJECTID&resultOffset=0&resultRecordCount=1500&f=json

@@ -1,0 +1,29 @@
+﻿source,sample,other_id,other_sample,spelling,other_group,other_host,elevation_m,comparison,action
+5-12.11,Te-II-3,6-13.20,Te-II/3,punctuation only,Terezia,Quartz,555,compatible labels,review only
+5-12.11,Te-II-3,6-13.21,Te-II/3,punctuation only,Terezia,Sphalerite,555,host differs,review only
+5-12.16,Bi-17/89,6-14.2,Bi-17/89,exact,Bieber,Sphalerite,480,host differs,review only
+5-12.16,Bi-17/89,6-14.11,Bi-17/89,exact,Bieber,Sphalerite,315,host differs,review only
+5-12.17,Bi-8/89,6-14.4,Bi-8/89,exact,Bieber,Quartz,430,compatible labels,review only
+5-12.17,Bi-8/89,6-14.6,Bi-8/89,exact,Bieber,Sphalerite,430,host differs,review only
+5-12.18,Bi-9/89,6-14.5,Bi-9/89,exact,Bieber,Quartz,430,host differs,review only
+5-12.19,Bi-37/89,6-14.7,Bi-37/89,exact,Bieber,Quartz,315,compatible labels,review only
+5-12.20,Bi-47/89,6-14.9,Bi-47/89,exact,Bieber,Quartz,315,compatible labels,review only
+5-12.20,Bi-47/89,6-14.10,Bi-47/89,exact,Bieber,Sphalerite,315,host differs,review only
+5-12.21,Bi-53/89,6-14.15,Bi-53/89,exact,Bieber,Sphalerite,240,host differs,review only
+5-12.21,Bi-53/89,6-14.16,Bi-53/89,exact,Bieber,Quartz,240,compatible labels,review only
+5-12.23,Bi-14/89,6-14.34,Bi-14/89,exact,Viliam,Quartz,490,group differs,review only
+5-12.23,Bi-14/89,6-14.35,Bi-14/89,exact,Viliam,Sphalerite,490,host differs,review only
+5-12.24,Bi-16/89,6-14.26,Bi-16/89,exact,Spitaler,Quartz,480,compatible labels,review only
+7-col2,Bi-8/89,5-12.17,Bi-8/89,exact,Bieber,Quartz,,host unspecified in Table 7,review only
+7-col2,Bi-8/89,6-14.4,Bi-8/89,exact,Bieber,Quartz,430,host unspecified in Table 7,review only
+7-col2,Bi-8/89,6-14.6,Bi-8/89,exact,Bieber,Sphalerite,430,host unspecified in Table 7,review only
+7-col3,Bi-17/89,5-12.16,Bi-17/89,exact,Bieber,Quartz,,host unspecified in Table 7,review only
+7-col3,Bi-17/89,6-14.2,Bi-17/89,exact,Bieber,Sphalerite,480,host unspecified in Table 7,review only
+7-col3,Bi-17/89,6-14.11,Bi-17/89,exact,Bieber,Sphalerite,315,host unspecified in Table 7,review only
+7-col4,Bi-37/89,5-12.19,Bi-37/89,exact,Bieber,Quartz,,host unspecified in Table 7,review only
+7-col4,Bi-37/89,6-14.7,Bi-37/89,exact,Bieber,Quartz,315,host unspecified in Table 7,review only
+7-col5,Bi-16/89,5-12.24,Bi-16/89,exact,Spitaler,Quartz,,host unspecified in Table 7,review only
+7-col5,Bi-16/89,6-14.26,Bi-16/89,exact,Spitaler,Quartz,480,host unspecified in Table 7,review only
+7-col6,Te-II-3,5-12.11,Te-II-3,exact,Terezia,Quartz,,host unspecified in Table 7,review only
+7-col6,Te-II-3,6-13.20,Te-II/3,punctuation only,Terezia,Quartz,555,host unspecified in Table 7,review only
+7-col6,Te-II-3,6-13.21,Te-II/3,punctuation only,Terezia,Sphalerite,555,host unspecified in Table 7,review only

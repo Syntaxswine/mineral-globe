@@ -150,6 +150,8 @@ def generate():
     import faroes
     global faroe_studies
     faroe_studies=faroes.build(put,mine_surveys.table)
+    import tatry
+    tatry.register(put,links,mine_surveys.table)
     import adria
     adria.register(put,links,mine_surveys.table)
     import sava

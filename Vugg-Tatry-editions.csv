@@ -1,0 +1,598 @@
+﻿prior,current,name,unit,year_2021,year_2022,year_2023,year_2024
+SK2024.66.1.3,SK2025.62.1.3,"Gemer- ORR , s.r.o. DP Rožňava III (Mária Baňa)",kt,same,same,same,same
+SK2024.66.1.4,SK2025.62.1.4,"BSP - servis, s.r.o. Bratislava, DP Ochtiná I.",kt,neither numeric,same,neither numeric,same
+SK2024.66.1.5,SK2025.62.1.5,"ORTAC, s.r.o. Kremnica, DP Kremnica",kt,same,neither numeric,neither numeric,same
+SK2024.66.1.6,SK2025.62.1.6,"Slovenská banská, spol. s r.o. Hodruša - Hámre, DP Banská Hodruša, Banská Štiavnica VII",kt,same,same,same,same
+SK2024.69.1.3,SK2025.65.1.3,Buková,kt,same,same,same,same
+SK2024.69.1.4,SK2025.65.1.4,Čierne Klačany,kt,same,same,same,same
+SK2024.69.1.5,SK2025.65.1.5,Dechtice I,kt,neither numeric,neither numeric,neither numeric,neither numeric
+SK2024.69.1.6,SK2025.65.1.6,Devín,kt,same,same,same,same
+SK2024.69.1.7,SK2025.65.1.7,Dolný Lopašov,kt,same,same,same,same
+SK2024.69.1.8,SK2025.65.1.8,Hont.Trsťany-Hrondín - ALAS,kt,same,same,same,same
+SK2024.69.1.9,SK2025.65.1.9,Horné Túrovce,kt,same,same,same,same
+SK2024.69.1.10,SK2025.65.1.10,Hostie,kt,neither numeric,same,neither numeric,neither numeric
+SK2024.69.1.12,SK2025.65.1.12,Hubina,kt,same,same,same,same
+SK2024.69.1.13,SK2025.65.1.13,Jelenec,kt,neither numeric,neither numeric,neither numeric,neither numeric
+SK2024.69.1.14,SK2025.65.1.14,Lančár,kt,same,same,same,same
+SK2024.69.1.15,SK2025.65.1.15,Lošonec,kt,same,same,same,same
+SK2024.69.1.16,SK2025.65.1.16,Obyce,kt,same,same,same,same
+SK2024.69.1.17,SK2025.65.1.17,Pernek,kt,neither numeric,neither numeric,neither numeric,neither numeric
+SK2024.69.1.18,SK2025.65.1.18,Prašník I.,kt,neither numeric,neither numeric,neither numeric,neither numeric
+SK2024.69.1.19,SK2025.65.1.19,Rybník nad Hronom,kt,same,same,same,same
+SK2024.69.1.20,SK2025.65.1.20,Sološnica,kt,same,same,same,same
+SK2024.69.1.21,SK2025.65.1.21,Trstín,kt,same,same,same,same
+SK2024.69.1.22,SK2025.65.1.23,Žirany,kt,same,same,same,same
+SK2024.69.1.23,SK2025.65.1.24,Ložisko nevyhradeného nerastu,kt,neither numeric,neither numeric,neither numeric,neither numeric
+SK2024.69.1.24,SK2025.65.1.25,Bátovce - EVA URBANOVÁ ŠPECIÁL TRANS,kt,same,neither numeric,neither numeric,neither numeric
+SK2024.69.1.25,SK2025.65.1.26,"Horné Jabloňovce - Anton Streicher, Klátová Nová Ves",kt,neither numeric,neither numeric,neither numeric,neither numeric
+SK2024.69.1.26,SK2025.65.1.27,"Machulince II - Ondrejka Miloš, KAM- ON, Machulince",kt,neither numeric,neither numeric,neither numeric,neither numeric
+SK2024.69.1.27,SK2025.65.1.28,"Machulince III - Ondrejka Miloš, KAM- ON, Machulince",kt,same,same,same,same
+SK2024.69.1.28,SK2025.65.1.29,"Opatovce Kamenné Vráta, IMA INVEST s.r.o.",kt,same,neither numeric,neither numeric,neither numeric
+SK2024.69.1.29,SK2025.65.1.30,"Opatovce Kamenné Vráta I, IMA INVEST s.r.o.",kt,neither numeric,neither numeric,neither numeric,same
+SK2024.69.1.30,SK2025.65.1.31,"Opatovce Kamenné Vráta, Ondrejka Miloš, KAM-ON",kt,same,same,same,same
+SK2024.69.1.31,SK2025.65.1.32,"Obyce - KAMEŇ ZM, s.r.o., Martin nad Žitavou",kt,neither numeric,neither numeric,same,neither numeric
+SK2024.69.1.32,SK2025.65.1.33,"Obyce II - KAMEŇ ZM, s.r.o., Martin nad Žitavou",kt,same,same,same,same
+SK2024.69.1.33,SK2025.65.1.34,"Obyce-Osná Dolina - Ondrejka Miloš, KAM-ON",kt,same,same,same,same
+SK2024.69.1.35,SK2025.65.1.36,"Turecký vrch - Vojenské lesy a majetky SR, š.p.",kt,same,same,same,same
+SK2024.69.1.36,SK2025.65.1.37,Hontianske Trsťany - ALAS,kt,neither numeric,neither numeric,neither numeric,same
+SK2024.69.1.37,SK2025.65.1.38,"Žirany - DOPRAVEX,s.r.o.",kt,neither numeric,neither numeric,same,same
+SK2024.70.1.3,SK2025.66.1.3,B. Bystrica - Šalková,kt,neither numeric,neither numeric,neither numeric,neither numeric
+SK2024.70.1.4,SK2025.66.1.4,Badín I - Skalica,kt,neither numeric,same,same,same
+SK2024.70.1.5,SK2025.66.1.5,Beluša (Mojtín),kt,same,same,same,same
+SK2024.70.1.6,SK2025.66.1.6,Braväcovo,kt,same,same,same,same
+SK2024.70.1.7,SK2025.66.1.7,Breziny,kt,same,same,same,same
+SK2024.70.1.8,SK2025.66.1.8,Bulhary,kt,same,same,same,same
+SK2024.70.1.9,SK2025.66.1.9,Bystričany,kt,neither numeric,neither numeric,neither numeric,neither numeric
+SK2024.70.1.10,SK2025.66.1.10,Bzenica,kt,same,same,same,same
+SK2024.70.1.11,SK2025.66.1.11,Čachtice,kt,same,same,same,same
+SK2024.70.1.12,SK2025.66.1.12,Čamovce,kt,same,same,same,same
+SK2024.70.1.13,SK2025.66.1.13,Čierny Balog,kt,same,same,same,same
+SK2024.70.1.14,SK2025.66.1.14,Detva - Piešť,kt,neither numeric,same,same,same
+SK2024.70.1.15,SK2025.66.1.15,Dobrá Niva,kt,same,same,same,same
+SK2024.70.1.16,SK2025.66.1.16,Dolný Kamenec,kt,same,same,same,same
+SK2024.70.1.17,SK2025.66.1.17,Hliník nad Hronom,kt,neither numeric,same,same,same
+SK2024.70.1.18,SK2025.66.1.18,Horná Mičiná,kt,same,same,same,same
+SK2024.70.1.19,SK2025.66.1.19,Horná Štubňa,kt,same,same,same,same
+SK2024.70.1.20,SK2025.66.1.20,Horné Pršany,kt,neither numeric,neither numeric,neither numeric,neither numeric
+SK2024.70.1.21,SK2025.66.1.21,Horné Srnie I.,kt,same,same,same,same
+SK2024.70.1.22,SK2025.66.1.22,Horné Vestenice,kt,same,same,same,same
+SK2024.70.1.23,SK2025.66.1.23,Horný Tisovník,kt,same,same,same,same
+SK2024.70.1.24,SK2025.66.1.24,Hradište,kt,same,same,same,same
+SK2024.70.1.25,SK2025.66.1.25,Hrádok,kt,neither numeric,neither numeric,neither numeric,neither numeric
+SK2024.70.1.26,SK2025.66.1.26,Jablonové,kt,same,same,same,same
+SK2024.70.1.27,SK2025.66.1.27,Klížske Hradište,kt,same,same,same,same
+SK2024.70.1.28,SK2025.66.1.28,Králiky,kt,neither numeric,neither numeric,neither numeric,neither numeric
+SK2024.70.1.29,SK2025.66.1.29,Kraľovany - Bystrička,kt,same,same,same,same
+SK2024.70.1.30,SK2025.66.1.30,Kraľovany II.,kt,neither numeric,neither numeric,neither numeric,neither numeric
+SK2024.70.1.31,SK2025.66.1.31,Krnča,kt,same,same,same,same
+SK2024.70.1.32,SK2025.66.1.32,Krnča II.,kt,same,same,same,same
+SK2024.70.1.33,SK2025.66.1.33,Krnišov,kt,same,same,same,same
+SK2024.70.1.34,SK2025.66.1.34,Krupina I.,kt,same,same,same,same
+SK2024.70.1.35,SK2025.66.1.35,Liptovská Porúbka,kt,same,same,same,same
+SK2024.70.1.36,SK2025.66.1.36,Liptovské Kľačany,kt,same,same,same,same
+SK2024.70.1.37,SK2025.66.1.37,Lúky pod Makytou,kt,neither numeric,neither numeric,same,same
+SK2024.70.1.38,SK2025.66.1.38,Malá Lehota (KSR),kt,neither numeric,neither numeric,neither numeric,neither numeric
+SK2024.70.1.39,SK2025.66.1.39,Malá Lehota I.,kt,same,same,same,same
+SK2024.70.1.40,SK2025.66.1.40,Môťová,kt,same,same,same,same
+SK2024.70.1.41,SK2025.66.1.41,Nová Baňa - Háj,kt,neither numeric,neither numeric,neither numeric,neither numeric
+SK2024.70.1.42,SK2025.66.1.42,Pliešovce,kt,same,same,same,same
+SK2024.70.1.43,SK2025.66.1.43,"Podhradie (AKE, s.r.o.)",kt,same,same,same,same
+SK2024.70.1.44,SK2025.66.1.44,Podlužany I.,kt,same,same,same,same
+SK2024.70.1.45,SK2025.66.1.45,Rajec - Šuja,kt,same,same,same,same
+SK2024.70.1.46,SK2025.66.1.46,Rakša,kt,neither numeric,neither numeric,neither numeric,neither numeric
+SK2024.70.1.47,SK2025.66.1.47,Ráztočno,kt,same,same,same,same
+SK2024.70.1.48,SK2025.66.1.48,Rožňové Mitice,kt,same,same,same,same
+SK2024.70.1.49,SK2025.66.1.49,Ružomberok II.,kt,same,same,same,same
+SK2024.70.1.50,SK2025.66.1.50,Ružomberok III.,kt,same,same,same,same
+SK2024.70.1.51,SK2025.66.1.51,Ružomberok IV.,kt,same,same,same,same
+SK2024.70.1.52,SK2025.66.1.52,Sása,kt,neither numeric,same,same,same
+SK2024.70.1.53,SK2025.66.1.53,Stožok,kt,same,same,same,same
+SK2024.70.1.54,SK2025.66.1.54,Stráňavy - Polom,kt,same,same,same,same
+SK2024.70.1.55,SK2025.66.1.55,"Súľovce (TOVO EU, s.r.o.)",kt,neither numeric,neither numeric,neither numeric,neither numeric
+SK2024.71.1.1,SK2025.67.1.3,Šiatorská Bukovina,kt,same,same,same,same
+SK2024.71.1.2,SK2025.67.1.4,Šumiac - Červená Skala,kt,same,same,same,same
+SK2024.71.1.3,SK2025.67.1.5,Tekovská Breznica,kt,same,same,same,same
+SK2024.71.1.4,SK2025.67.1.6,Tuhár,kt,same,same,same,same
+SK2024.71.1.5,SK2025.67.1.7,Tunežice,kt,same,same,same,same
+SK2024.71.1.6,SK2025.67.1.8,Turie,kt,neither numeric,neither numeric,neither numeric,neither numeric
+SK2024.71.1.7,SK2025.67.1.9,Turie I.,kt,neither numeric,neither numeric,neither numeric,neither numeric
+SK2024.71.1.8,SK2025.67.1.10,Veľká Čierna,kt,same,same,same,same
+SK2024.71.1.9,SK2025.67.1.11,Veľká Čierna I.,kt,same,same,same,same
+SK2024.71.1.10,SK2025.67.1.12,Vígľaš - Podrohy,kt,same,same,same,same
+SK2024.71.1.11,SK2025.67.1.13,Vígľaš I.,kt,same,same,same,same
+SK2024.71.1.12,SK2025.67.1.14,Vrícko,kt,same,same,same,same
+SK2024.71.1.13,SK2025.67.1.15,Vrútky,kt,same,same,same,same
+SK2024.71.1.14,SK2025.67.1.16,Závada,kt,same,same,same,same
+SK2024.71.1.15,SK2025.67.1.17,Zuberec,kt,same,same,same,same
+SK2024.71.1.16,SK2025.67.1.18,Žarnovica,kt,neither numeric,same,same,same
+SK2024.72.1.3,SK2025.68.1.3,Badín Pod Vandekovcom,kt,neither numeric,same,same,same
+SK2024.72.1.4,SK2025.68.1.4,Bulhary (Smrečiny),kt,neither numeric,same,same,same
+SK2024.72.1.5,SK2025.68.1.5,Cigeľ - Košariská,kt,neither numeric,neither numeric,neither numeric,neither numeric
+SK2024.72.1.6,SK2025.68.1.6,Čakanovce,kt,same,same,same,neither numeric
+SK2024.72.1.7,SK2025.68.1.7,Čavoj (Lom pod Končinou),kt,same,same,same,same
+SK2024.72.1.8,SK2025.68.1.8,Dubná Skala,kt,same,same,same,same
+SK2024.72.1.9,SK2025.68.1.9,Fiľakovo - Chrastie,kt,same,same,same,same
+SK2024.72.1.10,SK2025.68.1.10,Hliník nad Hronom,kt,neither numeric,neither numeric,same,same
+SK2024.72.1.11,SK2025.68.1.11,Horná Mičiná - Markov,kt,same,same,same,same
+SK2024.72.1.12,SK2025.68.1.12,Horná Mičiná - Ťarbaška,kt,same,same,same,same
+SK2024.72.1.13,SK2025.68.1.13,Horné Vestenice,kt,neither numeric,neither numeric,neither numeric,neither numeric
+SK2024.72.1.14,SK2025.68.1.14,Horný Tisovník - Medokyšné,kt,same,same,same,same
+SK2024.72.1.15,SK2025.68.1.15,Horný Tisovník - OL,kt,neither numeric,neither numeric,neither numeric,neither numeric
+SK2024.72.1.16,SK2025.68.1.16,Horný Tisovník - Páleniská,kt,neither numeric,neither numeric,neither numeric,neither numeric
+SK2024.72.1.17,SK2025.68.1.17,Iliaš,kt,same,same,same,same
+SK2024.72.1.18,SK2025.68.1.18,Janova Lehota,kt,same,same,same,neither numeric
+SK2024.72.1.19,SK2025.68.1.19,Jastrabá,kt,neither numeric,same,same,neither numeric
+SK2024.72.1.20,SK2025.68.1.20,Kamenec pod Vtáčnikom,kt,neither numeric,neither numeric,neither numeric,neither numeric
+SK2024.72.1.21,SK2025.68.1.21,Klížske Hradište,kt,same,same,same,same
+SK2024.72.1.22,SK2025.68.1.22,Kolárovice,kt,same,same,same,same
+SK2024.72.1.23,SK2025.68.1.23,Krásna Hôrka,kt,neither numeric,neither numeric,same,same
+SK2024.72.1.24,SK2025.68.1.24,Krnišov - Tepličky,kt,same,same,same,same
+SK2024.72.1.25,SK2025.68.1.25,Krupina I. Hanišberg,kt,same,same,same,same
+SK2024.72.1.26,SK2025.68.1.26,Krnča,kt,neither numeric,neither numeric,neither numeric,same
+SK2024.72.1.27,SK2025.68.1.27,Lehota p/Vt. (Lancast SK),kt,neither numeric,neither numeric,neither numeric,neither numeric
+SK2024.72.1.28,SK2025.68.1.28,Lom nad Lazmi,kt,same,same,same,same
+SK2024.72.1.29,SK2025.68.1.29,Lopušné Pažite,kt,same,same,same,same
+SK2024.72.1.30,SK2025.68.1.30,Ludrová - Biela Púť,kt,same,same,same,same
+SK2024.72.1.31,SK2025.68.1.31,Malý Kolačín,kt,neither numeric,neither numeric,neither numeric,neither numeric
+SK2024.72.1.32,SK2025.68.1.32,Medzibrod - Zadná dolina,kt,same,same,same,same
+SK2024.72.1.33,SK2025.68.1.33,Michalková - Šúplatka,kt,same,same,same,same
+SK2024.72.1.34,SK2025.68.1.34,Milošová,kt,neither numeric,neither numeric,neither numeric,neither numeric
+SK2024.72.1.35,SK2025.68.1.35,Modrovka - Ježovec,kt,same,same,same,same
+SK2024.72.1.36,SK2025.68.1.36,Mojtín,kt,neither numeric,neither numeric,neither numeric,neither numeric
+SK2024.72.1.37,SK2025.68.1.37,Mýtna - Hrby,kt,same,same,same,same
+SK2024.72.1.38,SK2025.68.1.38,Nitrianske Rudno (B a B Plus),kt,same,same,same,same
+SK2024.72.1.39,SK2025.68.1.39,Nová Baňa (Čičerka),kt,neither numeric,neither numeric,neither numeric,neither numeric
+SK2024.72.1.40,SK2025.68.1.40,Nová Baňa (Pod Sedlovou skalou),kt,same,same,same,same
+SK2024.72.1.41,SK2025.68.1.41,Nová Baňa (Štamproch),kt,neither numeric,neither numeric,neither numeric,neither numeric
+SK2024.72.1.42,SK2025.68.1.42,Nová Baňa (Zaller),kt,same,same,same,same
+SK2024.72.1.43,SK2025.68.1.43,Párnica,kt,same,same,same,same
+SK2024.72.1.44,SK2025.68.1.44,Pliešovce,kt,same,same,same,same
+SK2024.72.1.45,SK2025.68.1.45,Podbiel - Za Pálenicou,kt,same,same,same,same
+SK2024.72.1.46,SK2025.68.1.46,Podhradie - Rúbanisko (Ducký),kt,neither numeric,neither numeric,neither numeric,neither numeric
+SK2024.72.1.47,SK2025.68.1.47,Podhradie (AKE s.r.o.),kt,same,same,same,same
+SK2024.72.1.48,SK2025.68.1.48,Podhradie- Ľ.Lazy (Z.Ducký),kt,neither numeric,neither numeric,neither numeric,neither numeric
+SK2024.72.1.49,SK2025.68.1.49,Podlužany - Zlobiny (Prefa-stav),kt,same,same,same,same
+SK2024.72.1.50,SK2025.68.1.50,Podrečany,kt,neither numeric,neither numeric,neither numeric,neither numeric
+SK2024.72.1.51,SK2025.68.1.51,Pohronská Polhora (Borovniak),kt,same,same,same,same
+SK2024.72.1.52,SK2025.68.1.52,Poniky (Borovie),kt,neither numeric,neither numeric,same,same
+SK2024.72.1.53,SK2025.68.1.53,"Rajec, p.č.2749/4až9, lok.Baranová",kt,same,same,same,same
+SK2024.72.1.54,SK2025.68.1.54,Rajecká Lesná - Úsypy,kt,same,same,same,same
+SK2024.72.1.55,SK2025.68.1.55,Ratka (Láza),kt,neither numeric,neither numeric,neither numeric,neither numeric
+SK2024.72.1.56,SK2025.68.1.56,Ratka (Chrastie),kt,same,neither numeric,same,neither numeric
+SK2024.72.1.57,SK2025.68.1.57,Ráztoka,kt,same,same,same,same
+SK2024.72.1.58,SK2025.68.1.58,Roveň,kt,neither numeric,neither numeric,neither numeric,neither numeric
+SK2024.73.1.1,SK2025.69.1.3,Ružomberok III,kt,same,same,same,same
+SK2024.73.1.2,SK2025.69.1.4,Sebechleby,kt,same,same,same,same
+SK2024.73.1.3,SK2025.69.1.5,Sedliacka Dubová,kt,neither numeric,neither numeric,neither numeric,neither numeric
+SK2024.73.1.4,SK2025.69.1.6,"Sedliacka Dubová, Dubová Skalka",kt,neither numeric,neither numeric,neither numeric,neither numeric
+SK2024.73.1.5,SK2025.69.1.7,Sklené,kt,same,same,same,same
+SK2024.73.1.6,SK2025.69.1.8,Snežnica,kt,neither numeric,neither numeric,neither numeric,neither numeric
+SK2024.73.1.7,SK2025.69.1.9,Stožok,kt,neither numeric,same,same,same
+SK2024.73.1.8,SK2025.69.1.10,Šalková (Kôcová),kt,neither numeric,neither numeric,neither numeric,neither numeric
+SK2024.73.1.9,SK2025.69.1.11,Šávoľ,kt,neither numeric,neither numeric,neither numeric,neither numeric
+SK2024.73.1.10,SK2025.69.1.12,Terchová - Lom Kýčera,kt,same,same,same,same
+SK2024.73.1.11,SK2025.69.1.13,Trebeľovce - Láza,kt,same,same,same,same
+SK2024.73.1.12,SK2025.69.1.14,Trstená,kt,same,same,same,same
+SK2024.73.1.13,SK2025.69.1.15,Tuhár,kt,same,same,same,same
+SK2024.73.1.14,SK2025.69.1.16,Uhrovské Podhradie,kt,neither numeric,neither numeric,neither numeric,neither numeric
+SK2024.73.1.15,SK2025.69.1.17,Ústie nad Priehradou,kt,same,same,same,same
+SK2024.73.1.16,SK2025.69.1.18,Veľká Lehota,kt,same,same,same,same
+SK2024.73.1.17,SK2025.69.1.19,Veľké Dravce - Čičirinec,kt,same,same,same,same
+SK2024.73.1.18,SK2025.69.1.20,Veľké Rovné,kt,neither numeric,neither numeric,neither numeric,neither numeric
+SK2024.73.1.19,SK2025.69.1.21,Voznica,kt,neither numeric,neither numeric,neither numeric,neither numeric
+SK2024.73.1.20,SK2025.69.1.22,Vtáčnik (mimo DP),kt,same,same,same,same
+SK2024.73.1.21,SK2025.69.1.23,Vyšehradné I.,kt,neither numeric,neither numeric,neither numeric,neither numeric
+SK2024.73.1.22,SK2025.69.1.24,Vyšehradné II.,kt,neither numeric,neither numeric,neither numeric,neither numeric
+SK2024.73.1.23,SK2025.69.1.25,Zaježová - Dubina,kt,same,same,same,same
+SK2024.73.1.24,SK2025.69.1.26,Závada - Velušovce,kt,same,same,same,same
+SK2024.73.1.25,SK2025.69.1.27,Zuberec,kt,same,same,same,same
+SK2024.73.1.26,SK2025.69.1.28,Zvolenská Slatina Malý Korčík,kt,neither numeric,neither numeric,neither numeric,neither numeric
+SK2024.73.1.27,SK2025.69.1.29,Zvolenská Slatina Na Dieli,kt,same,same,same,same
+SK2024.74.1.3,SK2025.70.1.3,Brehov,kt,same,same,same,same
+SK2024.74.1.4,SK2025.70.1.4,Brekov,kt,same,same,same,same
+SK2024.74.1.5,SK2025.70.1.5,Čoltovo I.,kt,same,same,same,same
+SK2024.74.1.6,SK2025.70.1.6,Fintice,kt,same,same,same,same
+SK2024.74.1.7,SK2025.70.1.7,Fintice I,kt,same,same,same,same
+SK2024.74.1.8,SK2025.70.1.8,Honce,kt,same,same,same,same
+SK2024.74.1.9,SK2025.70.1.9,Hosťovce,kt,same,same,same,same
+SK2024.74.1.10,SK2025.70.1.10,Hranovnica,kt,same,same,same,same
+SK2024.74.1.11,SK2025.70.1.11,Hubošovce,kt,same,same,same,same
+SK2024.74.1.12,SK2025.70.1.12,Husiná,kt,same,same,same,same
+SK2024.74.1.13,SK2025.70.1.13,Husiná I.,kt,neither numeric,same,same,same
+SK2024.74.1.14,SK2025.70.1.14,Jarabina,kt,same,same,same,same
+SK2024.74.1.15,SK2025.70.1.15,Juskova Voľa,kt,neither numeric,same,same,same
+SK2024.74.1.16,SK2025.70.1.16,Konrádovce,kt,neither numeric,same,same,same
+SK2024.74.1.17,SK2025.70.1.17,Košice IV - Hradová,kt,same,same,same,same
+SK2024.74.1.18,SK2025.70.1.18,Kvetnica,kt,neither numeric,neither numeric,neither numeric,neither numeric
+SK2024.74.1.19,SK2025.70.1.19,Ladmovce,kt,neither numeric,same,neither numeric,neither numeric
+SK2024.74.1.20,SK2025.70.1.20,Ladmovce I,kt,same,same,same,same
+SK2024.74.1.21,SK2025.70.1.21,Lipovník,kt,neither numeric,neither numeric,neither numeric,neither numeric
+SK2024.74.1.22,SK2025.70.1.22,Malá Vieska,kt,same,same,same,same
+SK2024.74.1.23,SK2025.70.1.23,Mokrá Lúka,kt,neither numeric,same,neither numeric,neither numeric
+SK2024.74.1.24,SK2025.70.1.24,Muráň I.,kt,neither numeric,neither numeric,neither numeric,neither numeric
+SK2024.74.1.25,SK2025.70.1.25,Okružná - Borovník,kt,same,same,same,same
+SK2024.74.1.26,SK2025.70.1.26,Olcnava,kt,same,same,same,same
+SK2024.74.1.27,SK2025.70.1.27,Rimavská Baňa,kt,neither numeric,same,same,same
+SK2024.74.1.28,SK2025.70.1.28,Ruskov,kt,same,same,same,same
+SK2024.74.1.29,SK2025.70.1.29,Ruskov I.,kt,same,same,same,same
+SK2024.74.1.30,SK2025.70.1.30,Sedlice,kt,same,same,same,same
+SK2024.74.1.31,SK2025.70.1.31,Sedlice I,kt,same,same,same,same
+SK2024.74.1.32,SK2025.70.1.32,Slanec,kt,same,same,same,same
+SK2024.74.1.33,SK2025.70.1.33,Spišská Nová Ves IV.,kt,same,same,same,same
+SK2024.74.1.34,SK2025.70.1.34,Spišské Tomášovce,kt,neither numeric,neither numeric,neither numeric,neither numeric
+SK2024.74.1.35,SK2025.70.1.35,Svätuše,kt,same,same,same,same
+SK2024.74.1.36,SK2025.70.1.36,Trebejov,kt,same,same,same,same
+SK2024.74.1.37,SK2025.70.1.37,Vechec,kt,same,same,same,same
+SK2024.74.1.38,SK2025.70.1.38,Vyšná Šebastová,kt,same,same,same,same
+SK2024.74.1.39,SK2025.70.1.39,Vyšný Klátov I.,kt,neither numeric,same,same,neither numeric
+SK2024.74.1.40,SK2025.70.1.40,Záhradné,kt,same,same,same,same
+SK2024.74.1.41,SK2025.70.1.41,Zemplínske Hámre,kt,same,same,same,same
+SK2024.75.1.3,SK2025.71.1.3,Bačkov,kt,same,same,same,same
+SK2024.75.1.4,SK2025.71.1.4,Brehov,kt,same,same,same,same
+SK2024.75.1.5,SK2025.71.1.5,Brestov,kt,same,neither numeric,same,same
+SK2024.75.1.6,SK2025.71.1.6,Červenica,kt,neither numeric,neither numeric,neither numeric,neither numeric
+SK2024.75.1.7,SK2025.71.1.7,Čoltovo,kt,neither numeric,neither numeric,same,same
+SK2024.75.1.8,SK2025.71.1.8,Dargov (Barvínkov),kt,same,same,same,same
+SK2024.75.1.9,SK2025.71.1.9,Ďurkov - Strahuľka,kt,neither numeric,neither numeric,neither numeric,same
+SK2024.75.1.10,SK2025.71.1.10,Hnilčík,kt,same,same,same,same
+SK2024.75.1.11,SK2025.71.1.11,Honce,kt,neither numeric,same,same,same
+SK2024.75.1.12,SK2025.71.1.12,Hranovnica,kt,same,same,same,same
+SK2024.75.1.13,SK2025.71.1.13,Husiná (Cicka),kt,same,same,same,same
+SK2024.75.1.14,SK2025.71.1.14,Husiná (Hôrka),kt,same,same,same,same
+SK2024.75.1.15,SK2025.71.1.15,Husiná (Kopačog),kt,same,same,same,same
+SK2024.75.1.16,SK2025.71.1.16,Jelšava - Podbreziny,kt,neither numeric,same,same,same
+SK2024.75.1.17,SK2025.71.1.17,Jovsa,kt,same,same,same,same
+SK2024.75.1.18,SK2025.71.1.18,Kecerovský Lipovec,kt,neither numeric,neither numeric,neither numeric,neither numeric
+SK2024.75.1.19,SK2025.71.1.19,Kolibabovce - Orechová,kt,same,same,same,same
+SK2024.75.1.20,SK2025.71.1.20,Konrádovce,kt,neither numeric,same,same,same
+SK2024.75.1.21,SK2025.71.1.21,Malina,kt,neither numeric,same,same,same
+SK2024.75.1.22,SK2025.71.1.22,Markuška,kt,same,same,same,neither numeric
+SK2024.75.1.23,SK2025.71.1.23,Mošurov,kt,neither numeric,same,neither numeric,same
+SK2024.75.1.24,SK2025.71.1.24,Nižné Slovinky,kt,neither numeric,neither numeric,neither numeric,neither numeric
+SK2024.75.1.25,SK2025.71.1.25,Pčolinné,kt,same,same,same,same
+SK2024.75.1.26,SK2025.71.1.26,Poľanovce,kt,same,same,same,same
+SK2024.75.1.27,SK2025.71.1.27,Rakovnica,kt,neither numeric,neither numeric,neither numeric,neither numeric
+SK2024.75.1.28,SK2025.71.1.28,Rudňany,kt,neither numeric,neither numeric,neither numeric,neither numeric
+SK2024.75.1.29,SK2025.71.1.29,Spišská Teplica,kt,neither numeric,neither numeric,neither numeric,same
+SK2024.75.1.30,SK2025.71.1.30,Spišský Hrhov,kt,neither numeric,neither numeric,neither numeric,neither numeric
+SK2024.75.1.31,SK2025.71.1.31,Šandal,kt,same,same,same,same
+SK2024.75.1.32,SK2025.71.1.32,Tatranská Kotlina,kt,same,same,same,same
+SK2024.75.1.33,SK2025.71.1.33,Toporec,kt,same,same,neither numeric,same
+SK2024.75.1.34,SK2025.71.1.34,Toporec - Basy,kt,same,same,same,same
+SK2024.75.1.35,SK2025.71.1.35,Vechec - Bodor,kt,neither numeric,neither numeric,neither numeric,neither numeric
+SK2024.75.1.36,SK2025.71.1.36,Vinné (Lancoška),kt,same,same,same,same
+SK2024.75.1.37,SK2025.71.1.37,Vyšný Orlík,kt,same,same,same,same
+SK2024.75.1.38,SK2025.71.1.38,Vyšný Slavkov,kt,same,same,same,same
+SK2024.75.1.39,SK2025.71.1.39,Žehňa,kt,same,same,same,same
+SK2024.75.1.40,SK2025.71.1.40,Žilková,kt,same,same,same,same
+SK2024.76.1.3,SK2025.72.1.3,Hlohovec I.,kt,neither numeric,neither numeric,neither numeric,neither numeric
+SK2024.76.1.4,SK2025.72.1.4,Okoč a Okoč I.,kt,same,same,same,same
+SK2024.76.1.5,SK2025.72.1.5,Šoporňa,kt,same,same,same,same
+SK2024.76.1.6,SK2025.72.1.6,Veľký Grob a Veľký Grob I,kt,same,same,same,same
+SK2024.76.1.7,SK2025.72.1.7,Volkovce,kt,neither numeric,same,neither numeric,neither numeric
+SK2024.76.1.8,SK2025.72.1.8,Vysoká pri Morave III.-časť A,kt,same,same,same,same
+SK2024.76.2.3,SK2025.72.2.3,"Alekšince - Lahne II, SEGNIS spol. s r.o.",kt,same,same,same,same
+SK2024.76.2.4,SK2025.72.2.4,"Borovce - Betón Borovce, s.r.o., Borovce",kt,neither numeric,neither numeric,neither numeric,neither numeric
+SK2024.76.2.5,SK2025.72.2.5,"Borský Mikuláš - TK-SAND, s.r.o.",kt,neither numeric,neither numeric,neither numeric,neither numeric
+SK2024.76.2.6,SK2025.72.2.6,"Borský Peter - SAND, s.r.o.",kt,same,same,same,same
+SK2024.76.2.7,SK2025.72.2.7,"Čakany - ZEDA Bratislava, s.r.o.",kt,same,same,same,same
+SK2024.76.2.8,SK2025.72.2.8,"Čečínska Potôň - BEL TRADE, spol. s r.o.",kt,same,same,same,same
+SK2024.76.2.9,SK2025.72.2.9,"Čečínska Potôň - časť C-MEUM, a.s., BA",kt,neither numeric,same,same,same
+SK2024.76.2.10,SK2025.72.2.10,"Čečínska Potôň - GOBIO, s.r.o.",kt,neither numeric,neither numeric,neither numeric,neither numeric
+SK2024.76.2.11,SK2025.72.2.11,Čečínska Potôň - IKRA s.r.o.,kt,neither numeric,same,same,same
+SK2024.76.2.12,SK2025.72.2.12,"Červeník - ALAS SLOVAKIA, s.r.o.",kt,same,same,same,same
+SK2024.76.2.13,SK2025.72.2.13,"Čierna Voda II - Štrkopiesky Čierna Voda, s.r.o",kt,neither numeric,same,same,same
+SK2024.76.2.14,SK2025.72.2.14,Ducové - Nové Lúky - ZAPA BETON SK s.r.o.,kt,neither numeric,same,same,same
+SK2024.76.2.15,SK2025.72.2.15,"Dunaj - SVP š.p., OZ Bratislava",kt,same,same,same,same
+SK2024.76.2.16,SK2025.72.2.16,"Dunajský Klátov - ŠKOLSKÉ HOSPODÁRSTVO-BÚŠLAK,spol.s r.o.",kt,same,same,same,same
+SK2024.76.2.17,SK2025.72.2.17,Eliášovce - CENO s.r.o.,kt,neither numeric,same,same,same
+SK2024.76.2.18,SK2025.72.2.18,Farná - Ivánka pri Dunaji - Trelling spol. s r.o.,kt,neither numeric,neither numeric,neither numeric,neither numeric
+SK2024.76.2.19,SK2025.72.2.19,"Gajary - SAZAN, s.r.o.",kt,same,same,same,same
+SK2024.76.2.20,SK2025.72.2.20,Gbely - Adamov - PD Gbely a.s.,kt,neither numeric,neither numeric,neither numeric,same
+SK2024.76.2.21,SK2025.72.2.21,Horná Seč - ANTECO s.r.o.,kt,same,same,same,same
+SK2024.77.1.3,SK2025.73.1.3,"Horný Chotár - Salka - E.Urbanová, Želiezovce",kt,same,same,same,same
+SK2024.77.1.4,SK2025.73.1.4,Hrubá Borša - Štrkopiesky HB s.r.o.,kt,same,same,same,same
+SK2024.77.1.5,SK2025.73.1.5,Hviezdoslavov - Malá Paka - PD Nádej,kt,neither numeric,neither numeric,neither numeric,neither numeric
+SK2024.77.1.6,SK2025.73.1.6,Jánošíková - LORISTONE s.r.o.,kt,neither numeric,neither numeric,same,same
+SK2024.77.1.7,SK2025.73.1.7,Jelka - BUILDHOUSE s.r.o.,kt,neither numeric,same,same,same
+SK2024.77.1.8,SK2025.73.1.8,"Jur nad Hronom, Zlatner, spol.s r.o., Levice",kt,neither numeric,neither numeric,neither numeric,neither numeric
+SK2024.77.1.9,SK2025.73.1.9,"Kalnica - Schnierer Dušan, Kalná n/H",kt,neither numeric,neither numeric,neither numeric,neither numeric
+SK2024.77.1.10,SK2025.73.1.10,"Kalnica - ViOn, a.s.",kt,same,same,same,same
+SK2024.77.1.11,SK2025.73.1.11,"Komjatice - ALAS SLOVAKIA, s.r.o.",kt,neither numeric,same,same,same
+SK2024.77.1.12,SK2025.73.1.12,"Kopčany - SAZAN, s.r.o.",kt,same,same,same,same
+SK2024.77.1.13,SK2025.73.1.13,"Kostolné Kračany - AGROMEL, spol. s r.o.",kt,neither numeric,neither numeric,neither numeric,neither numeric
+SK2024.77.1.14,SK2025.73.1.14,"Madunice - ZAPA beton SK s.r.o. (Super tank, spol. s r.o.)",kt,neither numeric,neither numeric,neither numeric,neither numeric
+SK2024.77.1.15,SK2025.73.1.15,"Moravský sv. Ján - FOP Vrablec, s.r.o.",kt,neither numeric,neither numeric,neither numeric,neither numeric
+SK2024.77.1.16,SK2025.73.1.16,"Moravský sv. Ján - Gergelík-SAND, sr.o.",kt,same,same,same,same
+SK2024.77.1.17,SK2025.73.1.17,"Moravský sv. Ján - Gergelík I -SAND, sr.o.",kt,same,same,same,same
+SK2024.77.1.18,SK2025.73.1.18,"Moravský sv. Ján - Král Jozef, Veľké Leváre",kt,neither numeric,neither numeric,neither numeric,neither numeric
+SK2024.77.1.19,SK2025.73.1.19,"Most pri Bratislave - TRELLING spol. s r.o., TN",kt,neither numeric,same,same,same
+SK2024.77.1.20,SK2025.73.1.20,Most na Ostrove - ZAPA beton SK s.r.o.,kt,same,same,neither numeric,neither numeric
+SK2024.77.1.21,SK2025.73.1.21,Nemčinany - Obec Nemčiňany,kt,neither numeric,neither numeric,neither numeric,neither numeric
+SK2024.77.1.22,SK2025.73.1.22,"Nemčiňany - VODOSTAV PLUS s.r.o., Zl. Moravce",kt,same,same,same,same
+SK2024.77.1.23,SK2025.73.1.23,Nesvady - Mesto Nesvady,kt,same,same,same,same
+SK2024.77.1.24,SK2025.73.1.24,Nesvady - AGRO BUILDING,kt,neither numeric,same,same,same
+SK2024.77.1.25,SK2025.73.1.25,Nová Ves pri Dunaji - BAU-RENT spol. s r.o. (BAU-beton s.,kt,same,same,same,same
+SK2024.77.1.26,SK2025.73.1.26,Nové Zámky - AGROSPOL AQUA s.r.o.,kt,same,same,same,same
+SK2024.77.1.27,SK2025.73.1.27,Nové Zámky - DARAMAT s.r.o.,kt,neither numeric,neither numeric,same,same
+SK2024.77.1.28,SK2025.73.1.28,Nové Osady - DOPRAVEX kameňolomy s.r.o.,kt,neither numeric,neither numeric,neither numeric,neither numeric
+SK2024.77.1.29,SK2025.73.1.29,Nové Osady - Danucem Slovensko a.s.,kt,same,same,same,same
+SK2024.77.1.30,SK2025.73.1.30,"Nové Košariská - ALAS SLOVAKIA, s.r.o., BA",kt,neither numeric,same,same,same
+SK2024.78.1.3,SK2025.74.1.3,Nový Svet - ILKA s.r.o.,kt,same,same,same,same
+SK2024.78.1.4,SK2025.74.1.4,Oľdza - AGRIPENT spol. s r.o.,kt,neither numeric,same,same,same
+SK2024.78.1.5,SK2025.74.1.5,Oľdza - LS a.s.,kt,same,same,same,same
+SK2024.78.1.6,SK2025.74.1.6,"Ostrov - Slovenské štrkopiesky, s.r.o., V. S.",kt,same,same,same,same
+SK2024.78.1.7,SK2025.74.1.7,"Podlužany - EKOFORM spol. s r.o., LV",kt,neither numeric,same,same,same
+SK2024.78.1.8,SK2025.74.1.8,Podunajské Biskupice - A-Z STAV s.r.o.,kt,neither numeric,same,same,same
+SK2024.78.1.9,SK2025.74.1.9,Podunajské Biskupice - Danucem Slovensko a.s.,kt,neither numeric,same,same,same
+SK2024.78.1.10,SK2025.74.1.10,"Podunajské Biskupice - SEHRING Bratislava, s.r.o.",kt,same,same,same,same
+SK2024.78.1.11,SK2025.74.1.11,"Pusté Úľany - Rybník - NIBES s.r.o., Bratislava",kt,same,same,same,same
+SK2024.78.1.12,SK2025.74.1.12,"Rastice - BEST PLACE a.s., (Váhostav - SK, a.s.)",kt,same,same,same,same
+SK2024.78.1.13,SK2025.74.1.13,"Reca - Talapka Cyril, Senec",kt,same,same,same,same
+SK2024.78.1.14,SK2025.74.1.14,"Šoporňa - MARKO GAS s.r.o., Bratislava",kt,neither numeric,same,same,same
+SK2024.78.1.15,SK2025.74.1.15,Šoporňa - SEEDSTAR AGRO s.r.o.,kt,neither numeric,same,same,same
+SK2024.78.1.16,SK2025.74.1.16,"Šoriakoš - Mostová - DELTA Stone, s.r.o.",kt,same,same,same,same
+SK2024.78.1.17,SK2025.74.1.17,Trávnik I. - ACT Trávnik s.r.o.,kt,same,same,same,same
+SK2024.78.1.18,SK2025.74.1.18,Veľké Kosihy - KISA s.r.o.,kt,neither numeric,same,same,same
+SK2024.78.1.19,SK2025.74.1.19,Veľký Grob - Čadíky - ILKA s.r.o.,kt,same,same,same,same
+SK2024.78.1.20,SK2025.74.1.20,"Vinodol - Slovenské štrkopiesky, s.r.o.",kt,neither numeric,neither numeric,same,same
+SK2024.78.1.21,SK2025.74.1.21,"Vrakúň - GAMOTA TRADING, s. r.o.",kt,same,same,same,same
+SK2024.78.1.22,SK2025.74.1.22,"Zemianske Šúrovce - Števík Igor, Šúrovce",kt,same,same,same,same
+SK2024.78.1.23,SK2025.74.1.23,"Záhorská Ves - SAZAN, s.r.o.",kt,same,same,same,same
+SK2024.78.1.24,SK2025.74.1.24,"Želiezovce - Chmelík I., Chmelík II. a Pasienok pri mlyne - AX STAVAS, s.r.o., PD",kt,same,same,same,same
+SK2024.79.1.3,SK2025.75.1.3,Beckov I.,kt,neither numeric,neither numeric,neither numeric,neither numeric
+SK2024.79.1.4,SK2025.75.1.4,Beluša I.,kt,neither numeric,neither numeric,neither numeric,neither numeric
+SK2024.79.1.5,SK2025.75.1.5,Čamovce,kt,neither numeric,neither numeric,neither numeric,neither numeric
+SK2024.79.1.6,SK2025.75.1.6,Dubnica nad Váhom,kt,same,same,same,same
+SK2024.79.1.7,SK2025.75.1.7,Horné Strháre,kt,neither numeric,same,same,same
+SK2024.79.1.8,SK2025.75.1.8,Kalinovo III. - Ceriny,kt,same,same,same,same
+SK2024.79.1.9,SK2025.75.1.9,Malá Bytča,kt,same,same,same,same
+SK2024.79.1.10,SK2025.75.1.10,Palúdzka,kt,same,same,same,same
+SK2024.79.1.11,SK2025.75.1.11,Sučany,kt,same,same,same,same
+SK2024.79.1.12,SK2025.75.1.12,Uľanka,kt,same,same,same,same
+SK2024.79.1.13,SK2025.75.1.13,Vrútky I. Lipovec,kt,same,same,same,same
+SK2024.79.2.3,SK2025.75.1.17,Beckov - Kopané,kt,neither numeric,neither numeric,neither numeric,neither numeric
+SK2024.79.2.4,SK2025.75.1.18,Beckov II.- Zelená voda I.,kt,neither numeric,neither numeric,neither numeric,neither numeric
+SK2024.79.2.5,SK2025.75.1.19,Blažovce,kt,same,same,same,same
+SK2024.79.2.6,SK2025.75.1.20,Bolešov - Pri Váhu,kt,neither numeric,neither numeric,neither numeric,same
+SK2024.79.2.7,SK2025.75.1.21,Brunovce,kt,same,same,same,same
+SK2024.79.2.8,SK2025.75.1.22,Čakanovce,kt,neither numeric,same,same,same
+SK2024.79.2.9,SK2025.75.1.23,Čierny Balog Frúdličky,kt,neither numeric,neither numeric,neither numeric,neither numeric
+SK2024.79.2.10,SK2025.75.1.24,Dubnica n/V - Pažiť,kt,neither numeric,neither numeric,neither numeric,neither numeric
+SK2024.79.2.11,SK2025.75.1.25,"Dulov, lok.Dolné Prúdy",kt,neither numeric,same,same,same
+SK2024.79.2.12,SK2025.75.1.27,Stredné Plachtince,kt,same,same,same,same
+SK2024.79.2.13,SK2025.75.1.28,Holiša - Krutkova pustatina,kt,neither numeric,neither numeric,neither numeric,same
+SK2024.79.2.14,SK2025.75.1.29,Horovce - Sihoť,kt,neither numeric,neither numeric,neither numeric,neither numeric
+SK2024.79.2.15,SK2025.75.1.30,Hrušov (pieskovňa),kt,same,same,same,same
+SK2024.79.2.16,SK2025.75.1.31,Chrenovec - Brusno,kt,neither numeric,neither numeric,neither numeric,neither numeric
+SK2024.79.2.17,SK2025.75.1.32,Ivančiná,kt,same,same,same,same
+SK2024.79.2.18,SK2025.75.1.33,Ivachnová,kt,same,neither numeric,neither numeric,neither numeric
+SK2024.79.2.19,SK2025.75.1.34,"Kľúčové za Váhom, k.ú. Kľúčové",kt,same,same,same,same
+SK2024.79.2.20,SK2025.75.1.35,Kočovce,kt,same,same,same,same
+SK2024.79.2.21,SK2025.75.1.36,"Kotešová (p.č.1904/2, 3)",kt,same,same,same,same
+SK2024.79.2.22,SK2025.75.1.37,"Kotešová (p.č.1907/4, 5 ...)",kt,neither numeric,neither numeric,neither numeric,neither numeric
+SK2024.79.2.23,SK2025.75.1.38,Kotešová p.č. 1920/5 lok. Važina,kt,neither numeric,same,same,same
+SK2024.79.2.24,SK2025.75.1.39,Krivosúd-Bodovka,kt,same,same,same,same
+SK2024.79.2.25,SK2025.75.1.40,Liptovský Ján,kt,same,same,same,same
+SK2024.79.2.26,SK2025.75.1.41,Lisková,kt,neither numeric,neither numeric,neither numeric,neither numeric
+SK2024.79.2.29,SK2025.75.1.44,Nitra nad Ipľom,kt,same,same,neither numeric,neither numeric
+SK2024.79.2.30,SK2025.75.1.45,Nozdrkovce,kt,neither numeric,neither numeric,neither numeric,neither numeric
+SK2024.79.2.31,SK2025.75.1.46,Očkov,kt,neither numeric,neither numeric,neither numeric,neither numeric
+SK2024.79.2.32,SK2025.75.1.47,Opatová (okr. TN) Za kanálom,kt,neither numeric,neither numeric,neither numeric,neither numeric
+SK2024.79.2.33,SK2025.75.1.48,Opatovce (okr. TN) JUH 1 a JUH 2,kt,same,same,same,same
+SK2024.79.2.34,SK2025.75.1.49,Oravská Poruba Zábrež,kt,same,same,same,same
+SK2024.79.2.35,SK2025.75.1.50,Panické Dravce,kt,same,same,same,neither numeric
+SK2024.79.2.36,SK2025.75.1.51,Panické Dravce I,kt,same,same,same,neither numeric
+SK2024.79.2.37,SK2025.75.1.52,Plevník-Drienové (p.č.1708/1),kt,neither numeric,neither numeric,neither numeric,neither numeric
+SK2024.79.2.38,SK2025.75.1.53,Považany,kt,neither numeric,neither numeric,neither numeric,neither numeric
+SK2024.79.2.39,SK2025.75.1.54,"Považská Teplá (p.č.1716, 1723) a Považská Bystrica (p.č. 6121/48)",kt,neither numeric,neither numeric,neither numeric,neither numeric
+SK2024.79.2.40,SK2025.75.1.55,Považské Podhr. (p.č.769/29) Prúdy,kt,neither numeric,neither numeric,neither numeric,neither numeric
+SK2024.79.2.41,SK2025.75.1.56,Považské Podhradie III.,kt,neither numeric,neither numeric,neither numeric,neither numeric
+SK2024.79.2.42,SK2025.75.1.57,"Predmier ( p.č. 1119/25,61,64)",kt,neither numeric,neither numeric,neither numeric,neither numeric
+SK2024.79.2.43,SK2025.75.1.58,Predmier ( p.č. 1119/27),kt,same,same,same,same
+SK2024.79.2.44,SK2025.75.1.59,Prejta lok. Sihoť,kt,same,same,same,same
+SK2024.79.2.45,SK2025.75.1.60,Pruské,kt,same,same,same,same
+SK2024.79.2.46,SK2025.75.1.61,"Rakoľuby, KN C 5289/1,2,3",kt,neither numeric,neither numeric,neither numeric,neither numeric
+SK2024.79.2.47,SK2025.75.1.62,"Rozvadze, KN C 397/2",kt,neither numeric,neither numeric,neither numeric,neither numeric
+SK2024.79.2.48,SK2025.75.1.63,"Sigoť, k.ú. Lednické Rovne",kt,neither numeric,neither numeric,same,neither numeric
+SK2024.79.2.49,SK2025.75.1.64,Sučany - Malé Diele,kt,same,same,same,same
+SK2024.79.2.50,SK2025.75.1.66,Sučany I,kt,neither numeric,neither numeric,neither numeric,neither numeric
+SK2024.79.2.51,SK2025.75.1.67,Sučany II,kt,neither numeric,neither numeric,neither numeric,neither numeric
+SK2024.79.2.52,SK2025.75.1.68,Sučany III,kt,neither numeric,neither numeric,neither numeric,neither numeric
+SK2024.79.2.53,SK2025.75.1.69,Turany - Drevina,kt,neither numeric,neither numeric,neither numeric,neither numeric
+SK2024.79.2.54,SK2025.75.1.70,Turany - Záblatie,kt,neither numeric,neither numeric,neither numeric,neither numeric
+SK2024.79.2.55,SK2025.75.1.71,Turany II - Drevina,kt,neither numeric,same,same,same
+SK2024.79.2.56,SK2025.75.1.72,Uľanka - Harmančok,kt,neither numeric,same,same,same
+SK2024.79.2.57,SK2025.75.1.73,Varín,kt,neither numeric,neither numeric,neither numeric,neither numeric
+SK2024.79.2.58,SK2025.75.1.74,Važec - Podkopy,kt,neither numeric,neither numeric,neither numeric,neither numeric
+SK2024.79.2.59,SK2025.75.1.75,Veličná,kt,neither numeric,neither numeric,neither numeric,neither numeric
+SK2024.79.2.60,SK2025.75.1.76,"Veľká Bytča, 3108/6 ...",kt,neither numeric,neither numeric,neither numeric,neither numeric
+SK2024.79.2.61,SK2025.75.1.77,Veľká nad Ipľom,kt,same,same,same,same
+SK2024.79.2.62,SK2025.75.1.78,Vrútky Lipovec,kt,same,same,same,same
+SK2024.79.2.63,SK2025.75.1.79,Vrútky Lipovec - Záblatie,kt,neither numeric,same,same,same
+SK2024.79.2.64,SK2025.75.1.80,Východná,kt,neither numeric,neither numeric,neither numeric,neither numeric
+SK2024.79.2.65,SK2025.75.1.81,"Za Váhom, k.ú. Hloža Podhorie",kt,same,same,same,same
+SK2024.80.1.3,SK2025.76.1.3,Batizovce,kt,neither numeric,neither numeric,neither numeric,neither numeric
+SK2024.80.1.4,SK2025.76.1.4,Batizovce I,kt,neither numeric,neither numeric,neither numeric,neither numeric
+SK2024.80.1.5,SK2025.76.1.5,Beša,kt,neither numeric,neither numeric,neither numeric,neither numeric
+SK2024.80.1.6,SK2025.76.1.6,Čaňa,kt,same,same,same,same
+SK2024.80.1.7,SK2025.76.1.7,Kraľovce,kt,same,same,same,same
+SK2024.80.1.8,SK2025.76.1.8,Milhosť,kt,same,same,same,same
+SK2024.80.1.9,SK2025.76.1.9,Plaveč I,kt,neither numeric,neither numeric,neither numeric,neither numeric
+SK2024.80.2.3,SK2025.76.2.3,Abovce II - Pasienky,kt,same,same,same,same
+SK2024.80.2.4,SK2025.76.2.4,Biel - Viničný vrch,kt,neither numeric,neither numeric,neither numeric,neither numeric
+SK2024.80.2.5,SK2025.76.2.5,Drienovec,kt,same,same,neither numeric,neither numeric
+SK2024.80.2.6,SK2025.76.2.6,Dubinné,kt,same,same,same,same
+SK2024.80.2.7,SK2025.76.2.7,Gerlachov - Juh,kt,same,same,same,neither numeric
+SK2024.80.2.8,SK2025.76.2.8,Gortva,kt,neither numeric,neither numeric,neither numeric,neither numeric
+SK2024.80.2.9,SK2025.76.2.9,Kechnec,kt,same,same,same,same
+SK2024.80.2.10,SK2025.76.2.10,Kráľovský Chlmec - Ungvári,kt,same,same,same,same
+SK2024.80.2.11,SK2025.76.2.11,Levoča-Baláš,kt,neither numeric,neither numeric,neither numeric,same
+SK2024.80.2.12,SK2025.76.2.12,Milhosť,kt,same,same,same,same
+SK2024.80.2.13,SK2025.76.2.13,Orkucany - Buchanec,kt,same,same,same,neither numeric
+SK2024.80.2.14,SK2025.76.2.14,Orkucany B&S s.r.o.,kt,same,same,same,same
+SK2024.80.2.15,SK2025.76.2.15,Orkucany-Ražňany II,kt,neither numeric,same,same,same
+SK2024.80.2.16,SK2025.76.2.16,Pečovská Nová Ves,kt,neither numeric,neither numeric,neither numeric,neither numeric
+SK2024.80.2.17,SK2025.76.2.17,Holumnica,kt,neither numeric,same,same,same
+SK2024.80.2.18,SK2025.76.2.18,Rakúsy,kt,neither numeric,neither numeric,neither numeric,neither numeric
+SK2024.80.2.19,SK2025.76.2.19,Rudňany-odkalisko,kt,neither numeric,neither numeric,neither numeric,neither numeric
+SK2024.80.2.20,SK2025.76.2.20,Strážske,kt,neither numeric,neither numeric,neither numeric,neither numeric
+SK2024.80.2.21,SK2025.76.2.21,Svätuše - Čikoška II.-ZPS,kt,same,same,same,same
+SK2024.80.2.22,SK2025.76.2.22,Šarišské Michaľany - SVIP,kt,neither numeric,neither numeric,neither numeric,neither numeric
+SK2024.80.2.23,SK2025.76.2.23,Veľká Lomnica I,kt,neither numeric,same,same,same
+SK2024.81.1.3,SK2025.77.1.3,DP Boleráz,kt,same,same,same,same
+SK2024.81.1.4,SK2025.77.1.4,DP Borský Jur,kt,neither numeric,neither numeric,neither numeric,neither numeric
+SK2024.81.1.5,SK2025.77.1.5,DP Borský Jur I.,kt,neither numeric,neither numeric,neither numeric,neither numeric
+SK2024.81.1.6,SK2025.77.1.6,DP Devínska Nová Ves II.,kt,neither numeric,neither numeric,neither numeric,neither numeric
+SK2024.81.1.7,SK2025.77.1.7,DP Gbely I.,kt,neither numeric,neither numeric,neither numeric,neither numeric
+SK2024.81.1.8,SK2025.77.1.8,DP Machulince I.,kt,neither numeric,neither numeric,neither numeric,neither numeric
+SK2024.81.1.9,SK2025.77.1.9,DP Myjava I.,kt,same,same,same,same
+SK2024.81.1.10,SK2025.77.1.10,DP Pezinok I.,kt,same,same,same,same
+SK2024.81.1.11,SK2025.77.1.11,DP Zlaté Moravce II.,kt,same,same,same,same
+SK2024.81.1.12,SK2025.77.1.12,LNN Dubník - Bakoš,kt,neither numeric,neither numeric,neither numeric,neither numeric
+SK2024.81.1.13,SK2025.77.1.13,LNN Gbely,kt,neither numeric,neither numeric,neither numeric,neither numeric
+SK2024.81.1.14,SK2025.77.1.14,LNN Malá nad Hronom,kt,neither numeric,neither numeric,neither numeric,neither numeric
+SK2024.81.1.15,SK2025.77.1.15,LNN Pezinok,kt,same,same,same,same
+SK2024.82.1.3,SK2025.78.1.3,Ilava,kt,neither numeric,neither numeric,neither numeric,neither numeric
+SK2024.82.1.4,SK2025.78.1.4,Lučenec I.,kt,neither numeric,neither numeric,neither numeric,neither numeric
+SK2024.82.1.5,SK2025.78.1.5,Lučenec II.,kt,same,same,same,same
+SK2024.82.1.6,SK2025.78.1.6,Martin,kt,neither numeric,neither numeric,same,same
+SK2024.82.1.7,SK2025.78.1.7,Nitrianske Pravno,kt,neither numeric,neither numeric,same,same
+SK2024.82.1.8,SK2025.78.1.8,Poltár II.,kt,neither numeric,neither numeric,neither numeric,neither numeric
+SK2024.82.1.9,SK2025.78.1.9,Poltár VI.,kt,neither numeric,neither numeric,neither numeric,neither numeric
+SK2024.82.1.10,SK2025.78.1.10,Preseľany,kt,neither numeric,neither numeric,neither numeric,neither numeric
+SK2024.82.1.11,SK2025.78.1.11,Ružomberok,kt,neither numeric,neither numeric,same,same
+SK2024.82.1.12,SK2025.78.1.12,Sučany,kt,neither numeric,neither numeric,neither numeric,neither numeric
+SK2024.82.1.13,SK2025.78.1.13,Trenčianska Turná,kt,neither numeric,neither numeric,neither numeric,neither numeric
+SK2024.82.1.14,SK2025.78.1.14,Vidiná,kt,same,same,same,same
+SK2024.82.1.15,SK2025.78.1.15,Zelené,kt,neither numeric,same,neither numeric,same
+SK2024.82.1.16,SK2025.78.1.16,Zvolen,kt,neither numeric,neither numeric,neither numeric,neither numeric
+SK2024.82.2.3,SK2025.78.2.3,Hliník nad Hronom,kt,neither numeric,neither numeric,neither numeric,neither numeric
+SK2024.82.2.4,SK2025.78.2.4,Maštinec,kt,neither numeric,neither numeric,neither numeric,neither numeric
+SK2024.83.1.3,SK2025.79.1.3,Behynce,kt,neither numeric,neither numeric,neither numeric,neither numeric
+SK2024.83.1.4,SK2025.79.1.4,Bystré,kt,neither numeric,neither numeric,neither numeric,neither numeric
+SK2024.83.1.5,SK2025.79.1.5,Čemerné,kt,neither numeric,neither numeric,neither numeric,neither numeric
+SK2024.83.1.6,SK2025.79.1.6,Drienov,kt,same,same,same,same
+SK2024.83.1.7,SK2025.79.1.7,Močarmany,kt,same,same,same,same
+SK2024.83.1.8,SK2025.79.1.8,Mokrá Lúka I.,kt,neither numeric,neither numeric,neither numeric,neither numeric
+SK2024.83.1.9,SK2025.79.1.9,Nová Ľubovňa,kt,neither numeric,neither numeric,neither numeric,neither numeric
+SK2024.83.1.10,SK2025.79.1.10,Sabinov,kt,neither numeric,neither numeric,neither numeric,neither numeric
+SK2024.83.1.11,SK2025.79.1.11,Smižany,kt,neither numeric,neither numeric,neither numeric,neither numeric
+SK2024.83.1.12,SK2025.79.1.12,Spišské Podhradie,kt,neither numeric,neither numeric,neither numeric,neither numeric
+SK2024.83.1.13,SK2025.79.1.13,Spišské Vlachy,kt,neither numeric,neither numeric,neither numeric,neither numeric
+SK2024.83.1.14,SK2025.79.1.14,Tisinec,kt,neither numeric,neither numeric,neither numeric,neither numeric
+SK2024.84.1.3,SK2025.80.1.3,Borinka-Prepadlé,kt,neither numeric,neither numeric,neither numeric,neither numeric
+SK2024.84.1.4,SK2025.80.1.4,Cajla,kt,neither numeric,neither numeric,neither numeric,neither numeric
+SK2024.84.1.5,SK2025.80.1.5,Dechtice,kt,same,same,same,same
+SK2024.84.1.6,SK2025.80.1.6,Jablonica,kt,same,same,same,same
+SK2024.84.1.7,SK2025.80.1.7,Pernek,kt,neither numeric,neither numeric,neither numeric,neither numeric
+SK2024.84.1.8,SK2025.80.1.8,Plavecké Podhradie,kt,neither numeric,neither numeric,neither numeric,neither numeric
+SK2024.84.1.9,SK2025.80.1.9,PODBRANČ I.,kt,same,same,same,same
+SK2024.84.1.10,SK2025.80.1.10,Pohranice,kt,same,same,same,same
+SK2024.84.1.11,SK2025.80.1.11,Rohožník IV.,kt,neither numeric,neither numeric,neither numeric,neither numeric
+SK2024.84.1.12,SK2025.80.1.12,Sološnica I.,kt,same,same,same,same
+SK2024.84.1.13,SK2025.80.1.13,Žirany,kt,same,same,same,same
+SK2024.85.1.3,SK2025.81.1.3,Čachtice,kt,neither numeric,neither numeric,neither numeric,neither numeric
+SK2024.85.1.4,SK2025.81.1.4,Horné Sŕnie I.,kt,same,same,same,same
+SK2024.85.1.5,SK2025.81.1.5,Hloža Podhorie (Ladce II),kt,same,same,same,same
+SK2024.85.1.6,SK2025.81.1.6,Ružiná,kt,same,same,same,same
+SK2024.85.2.3,SK2025.81.2.3,Demjata,kt,same,same,same,same
+SK2024.85.2.4,SK2025.81.2.4,Drienovec - ČVBS,kt,same,same,same,same
+SK2024.85.2.5,SK2025.81.2.5,Dvorníky,kt,same,same,same,same
+SK2024.85.2.6,SK2025.81.2.6,Skrabské,kt,same,same,same,same
+SK2024.86.1.3,SK2025.82.1.3,Dechtice,kt,neither numeric,neither numeric,neither numeric,neither numeric
+SK2024.86.1.4,SK2025.82.1.4,Jablonica,kt,neither numeric,neither numeric,neither numeric,neither numeric
+SK2024.86.2.3,SK2025.82.2.3,Ladmovce II.,kt,same,same,same,same
+SK2024.86.2.4,SK2025.82.2.4,Oreské,kt,same,same,same,same
+SK2024.87.1.3,SK2025.83.1.3,Čachtice,kt,same,same,same,year unclear
+SK2024.87.1.4,SK2025.83.1.4,Horné Sŕnie I.,kt,neither numeric,neither numeric,neither numeric,year unclear
+SK2024.87.1.5,SK2025.83.1.5,Lietavská Lúčka,kt,same,same,same,year unclear
+SK2024.87.1.6,SK2025.83.1.6,Lietavská Svinná,kt,same,same,same,year unclear
+SK2024.87.1.7,SK2025.83.1.7,Nové Mesto nad Váhom,kt,neither numeric,neither numeric,neither numeric,year unclear
+SK2024.87.1.8,SK2025.83.1.8,Rožňové Mitice,kt,neither numeric,neither numeric,neither numeric,year unclear
+SK2024.87.1.9,SK2025.83.1.9,Selce,kt,same,same,same,year unclear
+SK2024.87.1.10,SK2025.83.1.10,Stráňavy Polom,kt,same,same,same,year unclear
+SK2024.87.1.11,SK2025.83.1.11,Trenčianske Mitice I.,kt,neither numeric,same,same,year unclear
+SK2024.88.1.3,SK2025.84.1.3,Rohožník III,kt,same,same,same,same
+SK2024.88.2.3,SK2025.84.2.3,Hosťovce,kt,same,same,same,same
+SK2024.88.2.4,SK2025.84.2.4,Jaklovce,kt,same,same,same,same
+SK2024.88.2.5,SK2025.84.2.5,Markušovce,kt,same,same,same,same
+SK2024.88.2.6,SK2025.84.2.6,Slavec,kt,same,same,same,same
+SK2024.88.2.7,SK2025.84.2.7,Tisovec,kt,same,same,same,same
+SK2024.88.2.8,SK2025.84.2.8,Včeláre,kt,same,same,same,same
+SK2024.89.1.3,SK2025.85.1.3,Bažantnica - SAZAN,kt,same,same,same,same
+SK2024.89.1.4,SK2025.85.1.4,Borský Peter - NAJPI a.s.,kt,same,same,same,same
+SK2024.89.1.5,SK2025.85.1.5,Borský Peter I - LESSAND,kt,neither numeric,neither numeric,same,same
+SK2024.89.1.6,SK2025.85.1.6,Chtelnica,kt,neither numeric,neither numeric,neither numeric,neither numeric
+SK2024.89.1.7,SK2025.85.1.7,Levice III.- Zlatý Onyx,kt,neither numeric,neither numeric,same,same
+SK2024.89.1.8,SK2025.85.1.8,Šajdíkove Humence,kt,same,same,same,same
+SK2024.89.1.9,SK2025.85.1.9,Šaštín,kt,same,same,same,same
+SK2024.89.1.10,SK2025.85.1.10,CHLÚ Mýtne Ludany-Šikloš,kt,neither numeric,neither numeric,neither numeric,neither numeric
+SK2024.90.1.3,SK2025.86.1.3,Banská Štiavnica I,kt,neither numeric,same,same,same
+SK2024.90.1.4,SK2025.86.1.4,Bartošova Lehôtka,kt,neither numeric,same,same,same
+SK2024.90.1.5,SK2025.86.1.5,Bartošova Lehôtka I,kt,same,same,same,same
+SK2024.90.1.6,SK2025.86.1.6,Bartošova Lehôtka II,kt,neither numeric,same,same,same
+SK2024.90.1.7,SK2025.86.1.7,Dolná Ves,kt,neither numeric,same,same,same
+SK2024.90.1.8,SK2025.86.1.8,Dúbravica,kt,neither numeric,neither numeric,neither numeric,neither numeric
+SK2024.90.1.9,SK2025.86.1.9,Gregorova Vieska,kt,neither numeric,neither numeric,neither numeric,neither numeric
+SK2024.90.1.10,SK2025.86.1.10,Hliník nad Hronom I,kt,same,same,same,same
+SK2024.90.1.11,SK2025.86.1.11,Jastrabá,kt,same,same,same,same
+SK2024.90.1.12,SK2025.86.1.12,Kalinovo,kt,neither numeric,neither numeric,neither numeric,neither numeric
+SK2024.90.1.13,SK2025.86.1.13,Kalinovo IV,kt,neither numeric,same,same,same
+SK2024.90.1.14,SK2025.86.1.14,Kopernica II,kt,same,same,same,same
+SK2024.90.1.15,SK2025.86.1.15,Kopernica III,kt,same,same,same,same
+SK2024.90.1.16,SK2025.86.1.16,Kopernica IV,kt,same,same,same,same
+SK2024.90.1.17,SK2025.86.1.17,Kopernica V,kt,neither numeric,same,same,same
+SK2024.90.1.18,SK2025.86.1.18,Lehôtka pod Brehmi,kt,same,same,same,same
+SK2024.90.1.19,SK2025.86.1.19,Lieskovec,kt,neither numeric,neither numeric,neither numeric,same
+SK2024.90.1.20,SK2025.86.1.20,Lietavská Svinná,kt,neither numeric,neither numeric,neither numeric,neither numeric
+SK2024.90.1.21,SK2025.86.1.21,Ludrová,kt,neither numeric,same,same,same
+SK2024.90.1.22,SK2025.86.1.22,Lutila,kt,same,same,same,same
+SK2024.90.1.23,SK2025.86.1.23,Lutila I,kt,same,same,same,same
+SK2024.90.1.24,SK2025.86.1.24,Lutila II,kt,neither numeric,same,same,same
+SK2024.90.1.25,SK2025.86.1.25,Malé Krštenany,kt,same,same,same,one numeric
+SK2024.90.1.26,SK2025.86.1.26,Malé Krštenany I.,kt,same,same,same,one numeric
+SK2024.90.1.27,SK2025.86.1.27,Močiar,kt,neither numeric,neither numeric,neither numeric,neither numeric
+SK2024.90.1.28,SK2025.86.1.28,Pinciná,kt,same,same,same,same
+SK2024.90.1.29,SK2025.86.1.29,Poltár IV. H Prievrana,kt,neither numeric,neither numeric,neither numeric,neither numeric
+SK2024.90.1.30,SK2025.86.1.30,Poltár V. - Petrovec,kt,same,same,same,same
+SK2024.90.1.31,SK2025.86.1.31,Pondelok,kt,neither numeric,neither numeric,neither numeric,neither numeric
+SK2024.90.1.32,SK2025.86.1.32,Rajec - Šuja,kt,same,same,same,same
+SK2024.90.1.33,SK2025.86.1.33,Rožňové Mitice,kt,same,same,same,same
+SK2024.90.1.34,SK2025.86.1.34,Stará Halíč,kt,neither numeric,same,same,same
+SK2024.90.1.35,SK2025.86.1.35,Stará Kremnička,kt,same,same,same,same
+SK2024.90.1.36,SK2025.86.1.36,Stará Kremnička II.,kt,neither numeric,neither numeric,neither numeric,same
+SK2024.90.1.37,SK2025.86.1.37,Stará Kremnička III,kt,neither numeric,neither numeric,same,same
+SK2024.90.1.38,SK2025.86.1.38,Stráňavy - Polom,kt,same,same,same,same
+SK2024.90.1.39,SK2025.86.1.39,Točnica I,kt,neither numeric,neither numeric,neither numeric,neither numeric
+SK2024.90.1.40,SK2025.86.1.40,Tomášovce,kt,same,same,same,same
+SK2024.90.1.42,SK2025.86.1.41,Trenčianske Mitice I.,kt,neither numeric,neither numeric,neither numeric,neither numeric
+SK2024.90.1.43,SK2025.86.1.42,Tuhár,kt,neither numeric,neither numeric,neither numeric,neither numeric
+SK2024.90.1.44,SK2025.86.1.43,Veľká nad Ipľom,kt,neither numeric,neither numeric,neither numeric,same
+SK2024.91.1.3,SK2025.87.1.3,Brezina,kt,neither numeric,neither numeric,neither numeric,neither numeric
+SK2024.91.1.4,SK2025.87.1.4,Kučín,kt,same,same,same,same
+SK2024.91.1.5,SK2025.87.1.5,Majerovce,kt,neither numeric,same,same,same
+SK2024.91.1.6,SK2025.87.1.6,Michaľany,kt,same,same,same,same
+SK2024.91.1.7,SK2025.87.1.7,Nižný Hrabovec,kt,same,same,same,same
+SK2024.91.1.8,SK2025.87.1.8,Pozdišovce,kt,neither numeric,neither numeric,neither numeric,neither numeric
+SK2024.91.1.9,SK2025.87.1.9,Pusté Čemerné I,kt,neither numeric,neither numeric,neither numeric,neither numeric
+SK2024.91.1.10,SK2025.87.1.10,Rudník,kt,same,same,same,same
+SK2024.91.1.11,SK2025.87.1.11,Ťahanovce,kt,same,same,same,same
+SK2024.91.1.12,SK2025.87.1.12,Brezina I,kt,same,same,same,same
+SK2024.91.1.13,SK2025.87.1.13,Trnava pri Laborci,kt,neither numeric,neither numeric,neither numeric,neither numeric
+SK2024.91.1.14,SK2025.87.1.14,Rudník II,kt,same,same,same,same
+SK2024.91.1.15,SK2025.87.1.15,Šemša,kt,neither numeric,neither numeric,neither numeric,neither numeric
+SK2024.91.1.16,SK2025.87.1.16,Žarnov,kt,same,same,same,same
+SK2024.91.1.17,SK2025.87.1.17,Veľká Tŕňa - ČVBS,kt,same,same,same,same
+SK2024.91.1.18,SK2025.87.1.18,Hnúšťa - Mútnik,kt,same,same,same,same
+SK2024.91.1.19,SK2025.87.1.19,Silická Brezová I,kt,neither numeric,neither numeric,neither numeric,neither numeric
+SK2024.91.1.20,SK2025.87.1.20,Spišské Podhradie I (Dreveník),kt,same,same,same,same
+SK2024.91.1.21,SK2025.87.1.21,Spišská Nová Ves I (Šafárka),kt,same,same,same,same
+SK2024.91.1.22,SK2025.87.1.22,Švedlár,kt,neither numeric,neither numeric,neither numeric,neither numeric
+SK2024.91.1.23,SK2025.87.1.23,Vyšné Ružbachy,kt,neither numeric,neither numeric,neither numeric,neither numeric
+SK2024.91.2.3,SK2025.87.2.3,Červenica,ct,same,same,same,same
+SK2024.91.2.4,SK2025.87.2.4,Gemerská Hôrka,kt,same,same,same,same
+SK2024.91.2.5,SK2025.87.2.5,Gemerská Poloma,kt,same,same,same,same
+SK2024.91.2.6,SK2025.87.2.6,Mútnik,kt,same,same,same,same
+SK2024.91.2.7,SK2025.87.2.7,Rudňany,kt,same,same,same,same
+SK2024.91.2.8,SK2025.87.2.8,Spišská Nová Ves,kt,same,same,same,same

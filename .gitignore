@@ -498,6 +498,13 @@
 !/source/occurrences/check_chita.py
 !/Vugg-Velenje.svg
 !/source/occurrences/sava_surface.py
+!/Vugg-Tatry.md
+!/Vugg-Tatry-*.csv
+!/source/occurrences/tatry.py
+!/source/occurrences/tatry_studies.py
+!/source/occurrences/tatry_ladislav.py
+!/source/occurrences/tatry.js
+!/source/occurrences/check_tatry.py
 !/Vugg-Adria.md
 !/Vugg-Adria-*.csv
 !/source/occurrences/adria.py

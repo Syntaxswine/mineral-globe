@@ -498,6 +498,7 @@ INPUTS = {
     "ws-PW.osm.pbf": "https://download.geofabrik.de/australia-oceania/palau-260101.osm.pbf",
     "ws-TV.osm.pbf": "https://download.geofabrik.de/australia-oceania/tuvalu-260101.osm.pbf",
     "ws-BJ.osm.pbf": "https://download.geofabrik.de/africa/benin-260101.osm.pbf",
+    "ws-SK.osm.pbf": "https://download.geofabrik.de/europe/slovakia/slovakia-261225.osm.pbf",
     "ws-WS2.osm.pbf": "https://download.geofabrik.de/australia-oceania/samoa-261224.osm.pbf",
     "ws-taylor.pdf": "https://documents1.worldbank.org/curated/en/918821522279532603/pdf/171201-CRWCR-ESIA-P126504.pdf",
     "ws-ecr.pdf": "https://lta.gov.ws/wp-content/uploads/2025/03/ECR-SSP-ESIA-FINAL-Ver-4rev3-CLEAN-3rdDec2024_For-Disclosure.pdf",
