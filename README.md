@@ -273,6 +273,8 @@ The [survey register](Vugg-islands.csv) preserves 73 references behind 36 map re
 
 [Explore 34 extraction references in nine previously blank areas](https://syntaxswine.github.io/mineral-globe/#frontiers) or [recalculate the Zbudza brine comparison](https://syntaxswine.github.io/mineral-globe/#frontiers/brine). The [field notebook](Vugg-Frontier.md) keeps the 23 withheld leads, alternative locations and source files traceable.
 
+[Review 54 former mining leads](https://syntaxswine.github.io/mineral-globe/#registers/former) and [explore the evidence at shaft 19](https://syntaxswine.github.io/mineral-globe/#registers/bytiz). The [field notes](Vugg-Bytiz.md) trace 20 former extraction references, a correction to the national-grid comparison, 561 grouped inclusion measurements, direct Raman observations and 18 DIAMO archive entries. The archive plans and museum sample cards remain unexamined.
+
 [Compare Czech deposits and mining districts](https://syntaxswine.github.io/mineral-globe/#registers/czech) or follow [a DD point inside four IDs](https://syntaxswine.github.io/mineral-globe/#mine/CZO-30274). The 1,012 deposits with reported extraction remain separate from the 30,966 survey observations. [Read the 1972 letter](https://syntaxswine.github.io/mineral-globe/#registers/diego) supporting an atoll reference for Diego Garcia. [Inspect the eight Svatoslav groups](https://syntaxswine.github.io/mineral-globe/#registers/trebic) and compare gas detection, modeling and disputed sample names. [Sources and selection rules](Vugg-Czech.md) include ČGS data adapted under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) and ČÚZK RÚIAN area comparisons.
 
 [Compare source labels, map positions and yearbook records](https://syntaxswine.github.io/mineral-globe/#coverage). Of 249 countries and territories, **243** have a public inventory label, **236** have mapped interiors and **162** have 2024 yearbook listings. Kosovo has a separate supplemental row. The [country register](Vugg-country-coverage.csv) has **5** reference labels empty across all three views. **6** remain on the gap list after the [boundary review](Vugg-IGN-boundaries.csv) rules out the apparent Monaco point. No area is marked complete.
@@ -372,7 +374,7 @@ Open **Check precursor broths** and pick a scenario. Every initial field has a f
 
 ## Coverage
 
-The public snapshot includes **493,776 mine and quarry records**, of which **314,407** carry an identified geographic label other than United States, including separately listed territories. One has no country. Survey coverage is uneven. Records can overlap across inventories. An abandoned or historic working may lack evidence of production. Blank commodities and dates remain unknown.
+The public snapshot includes **493,796 mine and quarry records**, of which **314,427** carry an identified geographic label other than United States, including separately listed territories. One has no country. Survey coverage is uneven. Records can overlap across inventories. An abandoned or historic working may lack evidence of production. Blank commodities and dates remain unknown.
 
 There are **280 reviewed growth observations across 134 mineral pairs and 52 records**. Each arrow has a local scope. A plus sign leaves the order unresolved. Some claims share a source passage. The 529 growth links include 245 rows with an identifiable host stage. Trapping can occur after host growth. No simulator recipes were changed.
 

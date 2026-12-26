@@ -53,11 +53,11 @@ def verify(data, rows, table, manifest, original):
         assert ' | '.join(a[14])==r['inside_B']
         for n in a[14]:
             reverse[n].append(i)
-    assert Counter(len(d[-1]) for d in dd.values())=={0:27862,1:2414,2:436,4:165}
-    assert len(reverse)==202 and all(deposits[n]['dd']==reverse[n] for n in deposits)
-    assert len(districts)==len(study['districts'])==969 and sum(not r['deposits'] for r in districts)==195
-    assert len(compare)==1353 and len({r['site'] for r in compare})==1012
-    assert sum(bool(r['district']) for r in compare)==1062
+    assert Counter(len(d[-1]) for d in dd.values())=={0:27844,1:2432,2:436,4:165}
+    assert len(reverse)==200 and all(deposits[n]['dd']==reverse[n] for n in deposits)
+    assert len(districts)==len(study['districts'])==969 and sum(not r['deposits'] for r in districts)==188
+    assert len(compare)==1326 and len({r['site'] for r in compare})==1012
+    assert sum(bool(r['district']) for r in compare)==1036
     edges = {(n, d['comparison'][0]) for n,d in deposits.items() if d['comparison'][0]!='CZ'}
     assert Counter(w for n,w in edges)=={'PL':8,'DE':6}
     assert len({r['site'] for r in compare if not r['inside_districts'] and r['district']})==99

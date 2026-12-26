@@ -260,9 +260,9 @@ const manifest=JSON.parse(fs.readFileSync(path.resolve(__dirname,'../../provenan
   assert.equal(await page.locator('#record [data-net-jump]').count(),0)
   await click('removeNet')
   await click('mineBrowse');await click('mineReset')
-  assert.match(await id('mineTotal').innerText(),/493,776 records · 2,213 with annual series/)
-  assert.equal(await page.locator('p').filter({hasText:'493,776 records include 314,407 outside the US'}).count(),1)
-  for(const [src,n] of [['CZB','1,012'],['IOR',1],['TKS',4],['TFA',2],['CKI',1],['LOM','3,234'],['MOQ',1],['MVR',4],['LVB',589]]){
+  assert.match(await id('mineTotal').innerText(),/493,796 records · 2,213 with annual series/)
+  assert.equal(await page.locator('p').filter({hasText:'493,796 records include 314,427 outside the US'}).count(),1)
+  for(const [src,n] of [['CZU',20],['CZB','1,012'],['IOR',1],['TKS',4],['TFA',2],['CKI',1],['LOM','3,234'],['MOQ',1],['MVR',4],['LVB',589]]){
    await pick('mineFeed',src)
    assert.ok((await id('mineTotal').innerText()).startsWith(n+' record'))
   }
@@ -332,6 +332,35 @@ const manifest=JSON.parse(fs.readFileSync(path.resolve(__dirname,'../../provenan
   assert.match(await id('ltRead').innerText(),/38 counts[\s\S]*4 outside/)
   await tabSh('latvia/growth')
   assert.equal(await page.locator('.ltStage').count(),8)
+  await tabSh('former')
+  assert.match(await id('shCount').innerText(),/^54 records/)
+  assert.match(await id('klukArea').innerText(),/65\.40 ha[\s\S]+46\.46 m²[\s\S]+75\.6%/)
+  if(process.env.WA_PROOF)await id('klukArea').screenshot({path:'tmp/wake34/kluk.png'})
+  for(const [gate,n] of [['0',195],['2',30],['3',13],['4',5],['5',25]]){
+   await pick('oldGate',gate)
+   assert.ok((await id('shCount').innerText()).startsWith(n+' records'))
+  }
+  await tabSh('former/1-0033')
+  assert.match(await id('shDetail').innerText(),/U5213600[\s\S]+Shaft 19/)
+  await tabSh('bytiz')
+  assert.equal(await page.locator('#btGas svg').count(),2)
+  assert.match(await id('btGas').innerText(),/N₂ 68%[\s\S]+CH₄ 58%/)
+  if(process.env.WA_PROOF)await id('btGas').screenshot({path:'tmp/wake34/btgas.png'})
+  await tabSh('bytiz/thermal')
+  assert.match(await id('shCount').innerText(),/^67 records/)
+  await pick('btHost','Ac')
+  assert.match(await id('shCount').innerText(),/^11 records/)
+  await tabSh('bytiz/bulk')
+  assert.match(await id('shCount').innerText(),/^15 records/)
+  await id('shSearch').fill('2149')
+  assert.match(await id('btModel').innerText(),/28\.8[\s\S]*29\.1/)
+  await tabSh('bytiz/isotopes')
+  assert.match(await id('shBody').innerText(),/Quartz-r[\s\S]*19.4/)
+  await tabSh('bytiz/growth')
+  assert.equal(await page.locator('#shBook .btEvent').count(),14)
+  await tabSh('bytiz/archive')
+  assert.equal(await page.locator('.btArchive').count(),18)
+  assert.match(await id('shBody').innerText(),/47 · JD Bytíz[\s\S]*342 · Příbram/)
   await tabSh('czech')
   assert.match(await id('shCount').innerText(),/^1,012 records/)
   assert.equal(await page.locator('#czPlan circle').count(),151)
@@ -339,7 +368,7 @@ const manifest=JSON.parse(fs.readFileSync(path.resolve(__dirname,'../../provenan
   await pick('czPoint','30274')
   assert.match(await id('czObs').innerText(),/DD 30274 on globe/)
   if(process.env.WA_PROOF)await id('czPlan').screenshot({path:'tmp/wake34/odra.png'})
-  for(const [gate,count] of [['1',14],['3',810],['4',99],['5',291]]){
+  for(const [gate,count] of [['1',14],['3',812],['4',99],['5',290]]){
    await pick('czGate',gate)
    assert.ok((await id('shCount').innerText()).startsWith(count+' records'))
   }
@@ -1216,7 +1245,7 @@ const manifest=JSON.parse(fs.readFileSync(path.resolve(__dirname,'../../provenan
   await page.evaluate(()=>{location.hash='mine/NPI-28'})
   await page.locator('#record a[href$="#mine/NPI-28"]').waitFor()
   assert.match(await id('record').innerText(),/Pyramiden[\s\S]*1926[\s\S]*1998[\s\S]*Norwegian Polar Institute/)
-  for(const [key,re] of [['CZB-3071221',/151 DD points/],['CZO-30274',/4 qualifying deposit/],['IOR-1',/Atoll reference/],['CZB-3022100',/inside Czechia/]]){
+  for(const [key,re] of [['CZU-5213600',/level 20 inclusions/],['CZU-3004000',/numbered excavation/],['CZB-3071221',/151 DD points/],['CZO-30274',/4 qualifying deposit/],['IOR-1',/Atoll reference/],['CZB-3022100',/inside Czechia/]]){
    await page.evaluate(key=>{location.hash='mine/'+key},key)
    await page.locator('#record a[href$="#mine/'+key+'"]').waitFor()
    assert.match(await id('record').innerText(),re)
@@ -1476,7 +1505,7 @@ const manifest=JSON.parse(fs.readFileSync(path.resolve(__dirname,'../../provenan
   assert.match(await id('growthDetail').innerText(),/Buk-4/)
   await click('closeScope')
   await click('mineBrowse');await click('mineReset')
-  await pick('mineRegion','outside');assert.match(await id('mineTotal').innerText(),/314,407 records/)
+  await pick('mineRegion','outside');assert.match(await id('mineTotal').innerText(),/314,427 records/)
   for(const feed of ['ON','BC','NODD'])assert.equal(await page.locator('#mineFeed option[value='+feed+']').count(),0)
   for(const [source,n] of [['MEA',190],['EUR',616],['LAC',382],['NEU',463],['ASI',691],['AFR',878]]){
    await pick('mineFeed',source);assert.ok((await id('mineTotal').innerText()).startsWith(n+' records'))
@@ -1816,7 +1845,7 @@ const manifest=JSON.parse(fs.readFileSync(path.resolve(__dirname,'../../provenan
   await tabSh('askar')
   assert.ok(await id('bhDiagram').evaluate(e=>e.getBoundingClientRect().height>160),'Readable Bahrain chart')
   assert.ok(await id('coverage').evaluate(x=>x.scrollWidth<=x.clientWidth+2),'Bahrain mobile')
-  for(const area of ['czech','czech/3240500','trebic','trebic/8','diego','islands','islands/TKS-4','sayan','sayan/growth','sayan/positions','sayan/kultuma','lombardy','gorno','gorno/raman','gorno/growth','tin','tin/growth','latvia','latvia/2017-25-3','latvia/2017-34-6','latvia/2017-35-6','latvia/calcite','latvia/growth','latvia/totals','macao','maldives','maldives/stations','kola','kola/totals','kola/tuva','kola/growth','brunei','brunei/trade','brunei/coal','malaysia','malaysia/heat','malaysia/growth','malaysia/bau','hebron','halite','halite/core']){
+  for(const area of ['former','former/1-0033','bytiz','bytiz/thermal','bytiz/bulk','bytiz/isotopes','bytiz/growth','bytiz/archive','czech','czech/3240500','trebic','trebic/8','diego','islands','islands/TKS-4','sayan','sayan/growth','sayan/positions','sayan/kultuma','lombardy','gorno','gorno/raman','gorno/growth','tin','tin/growth','latvia','latvia/2017-25-3','latvia/2017-34-6','latvia/2017-35-6','latvia/calcite','latvia/growth','latvia/totals','macao','maldives','maldives/stations','kola','kola/totals','kola/tuva','kola/growth','brunei','brunei/trade','brunei/coal','malaysia','malaysia/heat','malaysia/growth','malaysia/bau','hebron','halite','halite/core']){
    await tabSh(area)
    if(area==='sayan/growth')assert.ok(await id('syBars').evaluate(el=>el.getBoundingClientRect().height>460))
    if(area==='latvia/2017-34-6')assert.ok(await page.locator('.lvPlan svg').evaluate(el=>el.getBoundingClientRect().height>120))

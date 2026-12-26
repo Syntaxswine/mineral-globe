@@ -134,6 +134,7 @@ def polygon(geom):
 
 
 def deposits(put, table):
+    import czech_grid as grid
     cross = {}
     for a, _, f, i in rows('cs'):
         if a['SUBREGISTR_KOD'] == 'B - Výhradní ložisko':
@@ -152,7 +153,7 @@ def deposits(put, table):
                    check_objectid=b['OBJECTID'], check_id_sur_loz=b['ID_SUR_LOZ'],
                    url=query('ca','objectid',a['objectid']))
         audit.append(rec)
-        groups[a['cis_loz']].append((rec, geom))
+        groups[a['cis_loz']].append((rec,grid.drawings()[a['cislo_gf']][1]))
     assert not cross and len(groups)==1523 and len(audit)==2245
     shapes, records = [], {}
     for number, parts in sorted(groups.items()):
@@ -161,12 +162,13 @@ def deposits(put, table):
         key = row['site']
         if not key:
             continue
-        geom = sh.union_all([polygon(g) for r,g in parts])
+        native = sh.union_all([g for r,g in parts])
+        geom = grid.project(native)
         largest = max(sh.get_parts(geom), key=lambda x:x.area)
         point = largest.representative_point()
         x, y = round(point.x,7), round(point.y,7)
         assert geom.contains(sh.Point(x,y)) and 12 < x < 19 and 48 < y < 52
-        shapes.append(geom)
+        shapes.append(native)
         tag, mode = row['tezba'].split(' ',1)
         status = {'dřívější':'Former', 'současná':'Current in register', 'občasná':'Occasional'}[tag]
         raw = row['surovina']
@@ -179,7 +181,7 @@ def deposits(put, table):
         assert sketch
         drawings = []
         for r, g in parts:
-            r.update(marker_lon=x,marker_lat=y,marker_inside_drawing=polygon(g).contains(sh.Point(x,y)))
+            r.update(marker_lon=x,marker_lat=y,marker_inside_drawing=g.contains(sh.Point(*grid.forward(x,y))))
             drawings.append([r['cislo_gf'],r['objectid'],r['signatury'],r['check_objectid']])
         records[number] = dict(rings=sketch, drawings=drawings, dd=[], status=row['tezba'], minerals=row['nerost'])
         put(key, 'CZB', x,y, 'Czech Republic','',row['nazev_loz'], status, goods[0], ', '.join(goods[1:]),
@@ -206,7 +208,7 @@ def observations(records, shapes, table):
             continue
         x,y = tr.transform(g['x'],g['y'])
         assert 12 < x < 19 and 48 < y < 52
-        positions.append([x,y])
+        positions.append([g['x'],g['y']])
         r.update(longitude=round(x,7),latitude=round(y,7))
         shown.append(r)
     assert len(set(r['id_dd'] for r in obs))==30966 and len(shown)==30877
@@ -315,7 +317,8 @@ CONTROLS = {
 }
 
 
-def controls():
+def controls(native=True):
+    import czech_grid as grid
     import shapely.ops
     import csv
     changes = {}
@@ -339,15 +342,16 @@ def controls():
     areas, links, grouped, markers = [],[],defaultdict(list),{}
     for a,g,_,_ in rows('ca'):
         if a['tezba']!='dosud netěženo' and 'z vrtu' not in a['tezba']:
-            grouped['CZB-'+a['cis_loz']].append(polygon(g))
+            grouped['CZB-'+a['cis_loz']].append(grid.drawings()[a['cislo_gf']][1] if native else polygon(g))
     reverse = defaultdict(list)
     for key,parts in sorted(grouped.items()):
         geom = sh.union_all(parts)
-        pos = max(sh.get_parts(geom),key=lambda x:x.area).representative_point()
+        display = grid.project(geom) if native else geom
+        pos = max(sh.get_parts(display),key=lambda x:x.area).representative_point()
         x,y = round(pos.x,7), round(pos.y,7)
         point = sh.Point(*project(x,y))
         assert country.contains(point)
-        body = shapely.ops.transform(project,geom)
+        body = geom if native else shapely.ops.transform(project,geom)
         assert body.is_valid
         inside = [districts[j][0]['cislo'] for j in sorted(index.query(point,predicate='within'))]
         matches = []
@@ -391,11 +395,10 @@ def augment(data,table):
         data['czech']['deposits'][k[4:]]['comparison']=item
 
 
-def next_districts():
+def next_districts(previous=None):
     """Compare areas without a CZB intersection to excluded B deposits. Keep every candidate."""
     import csv
-    with open('../../Vugg-Czech-districts.csv',encoding='utf-8-sig') as f:
-        districts = {r['number']:r for r in csv.DictReader(f) if not r['deposits']}
+    districts = {r['number']:r for r in (previous or controls(False)[1]) if not r['deposits']}
     project = Transformer.from_crs(4326,5514,always_xy=True).transform
     groups = defaultdict(list)
     for a,g,_,_ in rows('ca'):

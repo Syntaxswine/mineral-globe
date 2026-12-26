@@ -1,7 +1,7 @@
 // One geographical reference, a map sheet, a licence and a reporting unit are different things.
 const recordView=(()=>{
  const repo='https://github.com/Syntaxswine/mineral-globe/blob/main/Vugg-'
- const titles={czech:'Czech deposits',trebic:'Třebíč fluids',diego:'Diego Garcia',islands:'Island surveys',sayan:'Sayan and Kultuma',lombardy:'Lombardy plans',gorno:'Gorno fluids',latvia:'Baltic records',tin:'Vysokogorskoe',kola:'Kola and Tuva',macao:'Macao',maldives:'Maldives',brunei:'Brunei',malaysia:'Malaysia',hebron:'West Bank',halite:'Halite brines',askar:'Bahrain',oman:'Oman and Cyprus',kg:'Kyrgyz licences',kumtor:'Kumtor',fluid:'Inclusion gas',growth:'Gold textures',us:'MSHA',nc:'New Caledonia',cagou:'Cagou growth',dzhida:'Dzhida fluids',gb:'UK yearbook',pennines:'Pennine fluids',coasts:'Quarry histories'}
+ const titles={former:'Czech district review',bytiz:'Bytíz · shaft 19',czech:'Czech deposits',trebic:'Třebíč fluids',diego:'Diego Garcia',islands:'Island surveys',sayan:'Sayan and Kultuma',lombardy:'Lombardy plans',gorno:'Gorno fluids',latvia:'Baltic records',tin:'Vysokogorskoe',kola:'Kola and Tuva',macao:'Macao',maldives:'Maldives',brunei:'Brunei',malaysia:'Malaysia',hebron:'West Bank',halite:'Halite brines',askar:'Bahrain',oman:'Oman and Cyprus',kg:'Kyrgyz licences',kumtor:'Kumtor',fluid:'Inclusion gas',growth:'Gold textures',us:'MSHA',nc:'New Caledonia',cagou:'Cagou growth',dzhida:'Dzhida fluids',gb:'UK yearbook',pennines:'Pennine fluids',coasts:'Quarry histories'}
  const go=(k,l,on=false)=>'<button class="inlineButton" data-shelf="'+esc(k)+'" aria-pressed="'+on+'">'+esc(l)+'</button>'
  const pick=(id,label,pairs,v='')=>'<label>'+label+'<select id="'+id+'">'+pairs.map(([key,t])=>'<option value="'+esc(key)+'"'+(v===key?' selected':'')+'>'+esc(t)+'</option>').join('')+'</select></label>'
  const options=v=>[...new Set(v)].sort().map(t=>[t,t])
@@ -1007,6 +1007,96 @@ const recordView=(()=>{
   $('shFilters').addEventListener('input',plot)
   plot()
  }
+ function former(f,focus){
+  const groups=new Map()
+  for(const r of f.audit){
+   if(!groups.has(r.district))groups.set(r.district,[])
+   groups.get(r.district).push(r)
+  }
+  const options=[...groups.values()],cur=groups.get(focus)||groups.get('7-0199')
+  const byId=new Map(f.cards.map(t=>[t.site,t]))
+  const isOld=g=>g[0].review.startsWith('54')
+  $('shBody').innerHTML='<h3>Where did extraction take place?</h3><p>The last comparison found 54 districts without a B deposit. Testing in the original Czech grid adds five small B contacts. Thirty of the 54 intersect a former object in the U register. One object can cross several districts.</p>'+
+   '<nav>'+go('former/7-0199','Poděbrady · flooded pits')+go('former/1-0033','Bytíz · shaft 19')+go('former/7-0966','Stéblová · two districts')+go('czech','B deposits')+'</nav>'+
+   '<div id="shFilters">'+query('District, material, deposit or number')+pick('oldGate','Show',[['0','All 195 earlier gaps'],['1','Original 54 leads'],['2','Among 54 · former objects'],['3','Among 54 · no geometry found'],['4','Among 54 · new B contact'],['5','Touches a mapped former deposit']],isOld(cur)?'1':'0')+'</div>'+box+
+   '<details><summary>How to read these intersections</summary><p>The deposits, survey points and districts now use their original S-JTSK grid. Testing every B deposit again at the same 1 m² threshold kept 988 intersections, removed 74 and added 48. Tiny contacts can reflect the different dates and scales of the maps.</p>'+
+   '<p>ČGS subregister U covers former objects. B covers exclusive deposits. Other registers can include cancelled or forecast resources, boreholes or negative exploration. Every comparison below is geographic. Check the original geometry and field history before treating two records as a single excavation.</p>'+
+   link(repo+'Czech-grid.csv','Earlier and current areas')+' · '+link(repo+'Czech-followup.csv','All 195 decisions')+' · '+link(repo+'Czech-former.csv','20 former references')+'</details>'
+  function kluk(){
+   const w=f.wet,ratio=v=>100*v/w.area
+   const v=[['U3004000 only',w.first-w.common,'#70cabd'],['Both',w.common,'#fff3c9'],['U3004001 only',w.second-w.common,'#edbc73'],['Neither',w.area-w.union,'#38546b']]
+   return '<article id="klukArea"><b>Four pits worked out, a fifth nearing exhaustion</b><p>The February 2010 filing describes dredging below the water table. Earlier excavations formed lakes. The proposed extension and projected tonnages do not establish later output.</p>'+
+    link(f.urls['kluk38.pdf']+'#page=7','Lakes and decision DP-188/77')+' · '+link(f.urls['kluk38.pdf']+'#page=10','Working method and pit count')+
+    '<p>The 1977 district covered 98 ha. The current outline measures '+(w.area/10000).toFixed(2)+' ha. The reason for the change is open.</p>'+
+    '<svg viewBox="0 0 320 21" style="display:block;width:100%;height:auto;stroke:none" aria-label="Shares of the present district">'+v.map(([name,n,color],i)=>'<rect y="0" height="20" x="'+(3.2*ratio(v.slice(0,i).reduce((s,t)=>s+t[1],0)))+'" width="'+3.2*ratio(n)+'" fill="'+color+'"/>').join('')+'</svg>'+
+    '<table>'+v.map(([name,n,color])=>'<tr><td style="color:'+(color==='#38546b'?'#9eb7cc':color)+'">'+name+'</td><td>'+n.toFixed(2)+' m²</td><td>'+ratio(n).toFixed(3)+'%</td></tr>').join('')+'</table>'+
+    '<p class="gold">Combined coverage '+ratio(w.union).toFixed(1)+'%. No numbered pit is assigned to a U polygon.</p>'+link(f.urls['kluke38.html'],'CENIA filing STC1232')+' · '+link(f.urls['dp38.html'],'District register')+'</article>'
+  }
+  function detail(rows){
+   const d=rows[0]
+   const mapped=d.linked_refs?d.linked_refs.split(' | '):[]
+   return '<h3>'+esc(d.name)+' · '+esc(d.district)+'</h3><small>'+esc(d.resource)+' · '+link(d.district_url,'District file')+'</small>'+
+    (d.district==='7-0199'?kluk():'')+(d.district==='1-0033'?go('bytiz','Go below ground · level 20 ↗'):'')+
+    (d.native_B?'<p class="gold">B contact in the original grid. Check the share before inferring identity.</p>':'')+
+    (d.deposit?'<table><thead><tr><th>Source ID</th><th>District</th><th>Deposit</th></tr></thead><tbody>'+rows.map(t=>'<tr><td>'+link(t.reference,t.deposit)+'<small>'+esc(t.decision)+'</small></td><td>'+t.district_pct+'%</td><td>'+t.deposit_pct+'%</td></tr>').join('')+'</tbody></table><small>Columns give the common area as a share of each whole geometry. Shares can overlap.</small>':'<p>No register polygon reaches the 1 m² reporting floor. The district listing cannot establish extraction.</p>')+
+    mapped.map(k=>{const m=byId.get(k)
+     return '<article><b>'+esc(m.area)+'</b><p>'+esc(m.limit)+'</p><small>'+esc(m.point)+(m.inside_district?'':' · marker outside district '+esc(m.district))+'</small>'+go('map/'+k,'Open '+m.deposit+' ↗')+' · '+link(m.source,'Survey drawing')+'</article>'
+    }).join('')+(!mapped.length&&d.deposit?'<p>No new mine marker assigned from this comparison.</p>':'')
+  }
+  list(options,(g,q)=>{
+   const d=g[0],old=isOld(g)
+   return [true,old,old&&d.registers.includes('U'),old&&!d.registers,old&&d.native_B,d.linked_refs][+$('oldGate').value]&&normalize([d.district,d.resource,d.name,g.map(t=>t.deposit).join(' ')].join(' ')).includes(q)
+  },g=>g[0].district+' · '+g[0].name,detail,cur)
+ }
+ function bytiz(f,focus){
+  const b=f.bt,p=n=>f.urls['bt38.pdf']+'#page='+n
+  const header='<h3>Bytíz · level 20</h3><p>Vein Bt23C cuts the gold-bearing vein 900–950 m down. The Prague National Museum holds the studied material. Shaft 19 locates the surface, and the underground sample coordinates remain unknown.</p>'+
+   '<nav>'+go('map/CZU-5213600','Shaft on globe')+go('map/CZO-5944','Survey DD 5944')+go('former/1-0033','District')+'</nav>'+
+   '<nav>'+[['','Raman gas'],['thermal','Thermal groups'],['bulk','Individual models'],['isotopes','Isotopes'],['growth','Growth order'],['archive','Archive']].map(([k,t])=>go('bytiz'+(k?'/'+k:''),t,k===focus)).join('')+'</nav>'
+  const end='<article>'+link(p(5),'Ulmanová et al. · samples')+' · '+link(p(6),'Methods')+' · '+link(f.urls['d38.pdf']+'#page=2','Dubenec · shaft 19 dump')+'<small>The dump and the sampled vein are separate evidence. No simulator recipe has been assigned.</small></article>'
+  const tr=(a,z)=>'<tr><th>'+esc(a)+'</th><td>'+esc(z||'—')+'</td></tr>'
+  const cite=r=>link(r.url,'Table '+r.table+' · row '+r.row)+' · '+link(repo+'Bytiz-table'+r.table+'.csv','Export')
+  function gas(){
+   const colors=['#7dcfc6','#f0bc70','#cd99cf']
+   const single=b.gas.filter(v=>v.reported_n===1)
+   return '<article id="btGas"><b>One quartz crystal, two different bubbles</b><p>In the centre, nitrogen dominates. At the edge, methane does. Each bar represents one analysis of gas in a growth zone. Two bubbles cannot define a deposit-wide trend.</p>'+
+    '<small>Raman · mol% of the gas phase</small>'+
+    single.slice(1).map(t=>'<p>'+esc(t.context)+'</p><svg viewBox="0 0 300 24" style="display:block;stroke:none;width:100%;height:auto">'+[t.CO2,t.N2,t.CH4].map((x,j,v)=>'<rect x="'+3*v.slice(0,j).reduce((s,i)=>s+Number(i),0)+'" width="'+3*x+'" height="24" fill="'+colors[j]+'"/>').join('')+'</svg><table><tr>'+['CO₂','N₂','CH₄'].map((x,i)=>'<td style="color:'+colors[i]+'">'+x+' '+[t.CO2,t.N2,t.CH4][i]+'%</td>').join('')+'</tr></table>').join('')+
+    link(p(17),'§4.2.3 · crystal and Figure 7')+'</article><p>Calibrated Raman peak areas give non-aqueous proportions. Ranges below span observations. Their endpoints need not occur together.</p>'+
+    b.gas.filter(t=>!single.slice(1).includes(t)).map(t=>'<article><b>'+esc(t.host+' · '+t.type+' · '+t.context)+'</b><p>CO₂ '+esc(t.CO2)+' · N₂ '+esc(t.N2)+' · CH₄ '+esc(t.CH4)+' mol%</p><small>'+esc(t.limit)+'</small>'+link(t.url,'§4.2.3')+'</article>').join('')+link(repo+'Bytiz-Raman.csv','Raman comparisons')
+  }
+  function bulk(t){
+   const a=b.thermal[+t.candidate_rows-1]
+   return '<article id="btModel"><b>FI '+t.inclusion+' · trail '+t.trail+'</b><p>Carbonic homogenization '+t.Th_carbonic+' °C · CO₂ melting '+t.Tm_CO2+' °C</p>'+
+    '<table>'+tr('X(H₂O)',t.X_H2O)+tr('X(CO₂)',t.X_CO2)+tr('X(CH₄)',t.X_CH4)+tr('X(N₂)',t.X_N2)+tr('Sum',t.sum_X)+tr('Density',t.density+' g/cm³')+'</table>'+
+    '<p>These are calculated bulk mole fractions. Raman constrained the non-aqueous phase. The authors estimated an invisible water film ('+t.vol_H2O+' vol%).</p>'+cite(t)+' · '+link(p(20),'Water correction')+
+    '<p>Candidate by trail and type C · '+a.sample+' · '+a.host+' · '+a.generation+' · '+a.Th_carbonic+' °C. Table 6 gives no sample code.</p>'+cite(a)+
+    (t.trail==='3'?'<p class="gold">Trail 3 · Table 3 gives two measurements up to 29.1 °C. The two entries in Table 6 reach 28.8 °C. No value corrected.</p>':'')+'</article>'
+  }
+  function thermal(t){
+   return '<article><b>'+esc([t.sample,t.host,t.type,t.generation].join(' · '))+'</b><p>'+t.n+' measurements · '+(t.trail?'trail '+t.trail:'no trail column')+'</p>'+
+    '<table>'+[['Total Th',t.Th_total],['Carbonic Th',t.Th_carbonic],['CO₂ melting',t.Tm_CO2],['Initial melting',t.Ti],['Hydrohalite',t.Tm_hydrohalite],['Ice',t.Tm_ice],['Clathrate',t.Tm_clathrate],['Fill fraction',t.F],['Salinity',t.salinity]].map(a=>tr(...a)).join('')+'</table><small>Temperatures in °C · salinity in wt% NaCl equivalent · dashes indicate blank or unavailable fields. P primary, PS pseudosecondary, S secondary. A question mark preserves uncertainty.</small>'+cite(t)+'</article>'
+  }
+  if(focus==='archive'){
+   $('shBody').innerHTML=header+'<h3>Where to look for the level plan</h3><p>DIAMO archive 640000010 · Start with fonds 47 for JD Bytíz in Dubenec, then Příbram fonds 5. Compare the block maps and surveying drawings against the original museum labels. The catalogue lists the files. The plans and accession cards remain unseen.</p>'+
+    '<small>Collection and finding-aid numbers are different systems. Dates describe archive coverage. They do not date the extraction of a particular sample.</small>'+
+    f.archive.map(x=>'<article class="btArchive"><small>'+esc(x.series)+'</small><b>'+link(x.source,x.number+' · '+x.subject)+'</b><p>'+esc(x.span)+(x.aid_year?' · aid prepared '+x.aid_year:'')+'</p></article>').join('')+
+    link(repo+'Bytiz-archive.csv','Archive locators')+' · '+link('https://www.diamo.cz/archiv-diamo/fondy-sbirky','DIAMO collections')+end
+   return
+  }
+  if(focus==='thermal'||focus==='bulk'){
+   const model=focus==='bulk',items=model?b.bulk:b.thermal
+   $('shBody').innerHTML=header+(model?'<p>15 carbonic inclusion models. These overlap the grouped thermal evidence.</p>':'<p>130 plus 431 measurements across 67 groups reconcile to the 561 inclusions in the methods. Ac and AC are different reported classes.</p>')+
+    '<div id="shFilters">'+query(model?'Inclusion ID or trail':'Sample or mineral')+(!model?pick('btHost','Reported class',[['','All classes'],...options(items.map(r=>r.type))]):'')+'</div>'+box+end
+   list(items,(r,q)=>(model||!$('btHost').value||r.type===$('btHost').value)&&normalize([r.inclusion,r.sample,r.host,r.trail].join(' ')).includes(q),
+    r=>model?'FI '+r.inclusion+' · trail '+r.trail:r.table+'.'+r.row+' · '+[r.sample,r.host,r.type,r.generation].join(' · '),model?bulk:thermal,items[0])
+   return
+  }
+  $('shBody').innerHTML=header+(focus==='growth'?'<p>Replacement, overgrowth and crosscutting constrain local order. The minerals on one side of an arrow need not be ordered. The final three examples come from other veins.</p>'+
+   b.growth.map(t=>'<article class="btEvent"><small>'+esc(t.locality+' · '+t.sample)+'</small><b>'+esc(t.earlier)+' → '+esc(t.later)+'</b><p>'+esc(t.process)+'</p>'+link(t.url,t.locator)+'</article>').join('')+link(repo+'Bytiz-growth.csv','Growth evidence'):
+   focus==='isotopes'?'<p>Mineral measurements and calculated fluid ranges in ‰. Carbon uses V-PDB and oxygen uses V-SMOW. A dash is an absent value. The authors excluded one rim outlier.</p>'+
+   b.stable.map(t=>'<article><b>'+esc(t.sample+' · '+t.mineral+' · stage '+t.stage)+'</b><table>'+tr('Mineral δ¹³C',t.d13C_mineral)+tr('Mineral δ¹⁸O',t.d18O_mineral)+tr('Temperature',t.temp+' °C')+tr('Fluid δ¹³C',t.d13C_fluid_calc)+tr('Fluid δ¹⁸O',t.d18O_fluid_calc)+'</table>'+cite(t)+'</article>').join(''):gas())+end
+ }
  function czech(data,focus){
   const {deposits,districts,services}=data.czech
   const site=k=>data.regional['CZB-'+k]
@@ -1016,11 +1106,11 @@ const recordView=(()=>{
   const here=deposits[focus]?focus:'3071221'
   $('shBody').innerHTML='<style>#czPlan{display:block;width:100%;height:auto;pointer-events:auto;stroke:none;background:#092129;border:1px solid #345760;border-radius:8px}#czPlan circle{cursor:pointer}#czPlan circle:hover{fill:white}#czPlan text{font:12px system-ui;fill:#badbd3}#shBook #czPick button{float:none;transform:none}</style>'+
    '<h3>What lies inside a Czech deposit?</h3><p>1,012 deposit IDs with a history of extraction. A deposit can span several workings. Different IDs can cover the same ground.</p>'+
-   '<nav>'+go('czech/3071221','Odra · shared ground',here==='3071221')+go('czech/3240500','Hamr · four districts',here==='3240500')+'</nav>'+
+   '<nav>'+go('former','Follow 54 district leads')+go('bytiz','Bytíz · level 20')+go('czech/3071221','Odra · shared ground',here==='3071221')+go('czech/3240500','Hamr · four districts',here==='3240500')+'</nav>'+
    '<div id="shFilters">'+query('Deposit, material, number or archive reference')+
    pick('czGate','Compare',['All deposits','Fourteen border conflicts','Overlapping deposit IDs at DD points','No DD points','Marker outside intersecting districts','No district intersection'].map((t,i)=>[String(i),t]),'0')+'</div>'+box+
    '<small>Česká geologická služba · B and DD · '+link('https://creativecommons.org/licenses/by/4.0/','CC BY 4.0')+'. Adapted geometry and English search terms. ČÚZK · RÚIAN state and mining districts.</small>'+
-   '<details><summary>Read the selection rules</summary><p>All 2,245 drawings agree across two ČGS services on drawing number and nine other fields. Excluded 414 unmined and 97 borehole deposit IDs. The separate DD layer covers 30,966 entries, including exploratory works and non-workings. 89 positions are withheld. Choose the separate DD source in the mine directory to search the other 30,877.</p><p>District intersections start at 1 m². Tiny slivers can result from projection or drawing precision. 195 of the 969 districts lack an overlap with a selected deposit. Permitted ground and deposit geometry alone give no extraction volume.</p>'+
+   '<details><summary>Read the selection rules</summary><p>All 2,245 drawings agree across two ČGS services on drawing number and nine other fields. Excluded 414 unmined and 97 borehole deposit IDs. The separate DD layer covers 30,966 entries, including exploratory works and non-workings. 89 positions are withheld. Choose the separate DD source in the mine directory to search the other 30,877.</p><p>District intersections start at 1 m². Tiny slivers can result from projection or drawing precision. 188 of the 969 districts lack an overlap with a selected deposit. Permitted ground and deposit geometry alone give no extraction volume.</p>'+
    link(repo+'Czech-deposits.csv','Drawings')+' · '+link(repo+'Czech-observations.csv','All DD rows')+' · '+link(repo+'Czech-districts.csv','Districts')+' · '+link(repo+'Czech-intersections.csv','Intersections')+'</details>'
   function detail(k){
    const s=site(k), z=deposits[k], [world,edge,inside,hits]=z.comparison
@@ -1179,7 +1269,9 @@ const recordView=(()=>{
   const [area,...tail]=key.split('/')
   const focus=tail.join('/')
   display('Mines, licences and analytical records','<style>#shBook{overflow-wrap:anywhere}#shBook article{border-top:1px solid #8dcabc52;padding:10px 0;margin-top:10px}#shBook small,#shBook select,#shBook input{display:block;margin:6px 0}#shBook input,#shBook select{padding:7px;width:100%;min-width:0}#shBook summary{cursor:pointer}#shBook nav{display:flex;flex-wrap:wrap;gap:4px;margin:10px 0}#shBook button[aria-pressed=true]{color:#ffd888;border-color:#ffd888}#shBook table{font-size:12px;width:100%;text-align:left;margin:10px 0;border-collapse:collapse}#shBook tr{border-bottom:1px solid #92acb73b}#shBook td,#shBook th{padding:5px 2px}#shBook th{color:#a1ddd6}</style><section id="shBook">'+go('back','← Mine directory')+
-   '<nav>'+Object.entries(titles).map(([k,t])=>go(k,t,k===area)).join('')+'</nav><div id="shBody"></div><p>'+link(repo+(['czech','trebic','diego'].includes(area)?'Czech':['islands','sayan'].includes(area)?'Island-histories':['lombardy','gorno'].includes(area)?'Lombardy':['latvia','tin'].includes(area)?'Baltic':['kola','macao','maldives'].includes(area)?'Littoral':['brunei','malaysia'].includes(area)?'Brunei':['hebron','halite'].includes(area)?'Hebron':['askar','oman'].includes(area)?'From-Askar':['gb','pennines'].includes(area)?'BritPits':['nc','cagou','coasts','dzhida'].includes(area)?'Coasts':'Registers')+'.md','Methods and limits')+'</p></section>')
+   '<nav>'+Object.entries(titles).map(([k,t])=>go(k,t,k===area)).join('')+'</nav><div id="shBody"></div><p>'+link(repo+(['bytiz','former'].includes(area)?'Bytiz':['czech','trebic','diego'].includes(area)?'Czech':['islands','sayan'].includes(area)?'Island-histories':['lombardy','gorno'].includes(area)?'Lombardy':['latvia','tin'].includes(area)?'Baltic':['kola','macao','maldives'].includes(area)?'Littoral':['brunei','malaysia'].includes(area)?'Brunei':['hebron','halite'].includes(area)?'Hebron':['askar','oman'].includes(area)?'From-Askar':['gb','pennines'].includes(area)?'BritPits':['nc','cagou','coasts','dzhida'].includes(area)?'Coasts':'Registers')+'.md','Methods and limits')+'</p></section>')
+  if(area==='former')former(data.former,focus)
+  if(area==='bytiz')bytiz(data.former,focus)
   if(area==='czech')czech(data,focus)
   if(area==='diego')diego(data.czech.diego)
   if(area==='trebic')trebic(data.czech.trebic,focus)
