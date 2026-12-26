@@ -1,5 +1,9 @@
 """Frozen inputs to the regional inventories and Spanish survey reviews."""
 INPUTS = {
+    "gw-sdep25.pdf": "https://www.afdb.org/sites/default/files/sustain-africa_sdep-gb-esia-update_20082025_cc_0.pdf",
+    "gw-intro15.pdf": "https://www.dfc.gov/sites/default/files/esia/2015/gbminerals/02_Vol_1_Introduction_to_the_ESIA.pdf",
+    "gw-esia15.pdf": "https://www.dfc.gov/sites/default/files/esia/2015/gbminerals/04_Vol_2_Impact_Assessment.pdf",
+    "gw-undp.pdf": "https://digitallibrary.un.org/nanna/record/207085/files/DP_UN_GBS-86-006_1-EN.pdf?registerDownload=1&version=1&withMetadata=0&withWatermark=0",
     "cx-wa-service.json": "https://services.slip.wa.gov.au/public/rest/services/SLIP_Public_Services/Industry_and_Mining/MapServer?f=json",
     "cx-wa.json": "https://services.slip.wa.gov.au/public/rest/services/SLIP_Public_Services/Industry_and_Mining/MapServer/0/query?where=longitude%20BETWEEN%20105.50%20AND%20105.78&outFields=site_code,site_title,site_commo,site_type_,site_sub_t,site_stage,target_com,commodity,proj_code,proj_title,latitude,longitude,web_link,extract_da,confidenti,point_conf&returnGeometry=true&outSR=4326&orderByFields=site_code&f=json",
     "cx-tenements.json": "https://services.slip.wa.gov.au/public/rest/services/SLIP_Public_Services/Industry_and_Mining/MapServer/3/query?geometry=105.49%2C-10.61%2C105.77%2C-10.36&geometryType=esriGeometryEnvelope&inSR=4326&spatialRel=esriSpatialRelIntersects&outFields=*&returnGeometry=true&outSR=4326&f=json",

@@ -56,6 +56,10 @@
 !/Vugg-Aruba-lots.csv
 !/Vugg-Aruba-shipments.csv
 !/Vugg-Polar-*.csv
+!/Vugg-Bissau-*.csv
+!/source/occurrences/bissau.py
+!/source/occurrences/bissau.js
+!/source/occurrences/check_bissau.py
 !/Vugg-Christmas-*.csv
 !/Vugg-Kukulbey-prose.csv
 !/Vugg-Kukulbey-panels.csv

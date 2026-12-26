@@ -51,7 +51,7 @@ def context():
         'Do not shift the drill collars into zone 28 or assign them to this feature without the original field grid.')
     add('TW-57521','farim23.pdf',64,'Farim • site visit • p. 35','What to verify',
         'The site visit separates planned pits from a test pit, stockpiles and other infrastructure.',
-        'Obtain the test pit and camp survey plans. The satellite polygon may be ancillary land. Guinea-Bissau stays open.')
+        'The 2015 water survey locates a trial cut within this outline. Check the dated plans before attributing the wider land or the later excavation.')
     add('KUK-1','chechel21.pdf',8,'Chechel (2021) • Fig. 2а, key 2а','Two mapped pits',
         'The Bukuka panel marks К.1 and К.2 as pits, distinct from the adit symbols. К.1 appears to the right and slightly higher on the page than К.2.',
         'No coordinate grid, pit 18 key or Buk-4 sample ID. These labels cannot yet be matched to the 2018 lake samples or the 1964 numbering.')

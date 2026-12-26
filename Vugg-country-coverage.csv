@@ -92,7 +92,7 @@ GU,Guam,Guam,5,4,GAZ 5,Single inventory,country-list,3,0,0,0,0
 GT,Guatemala,Guatemala,108,0,MRDS 103 · LAC 3 · WU 2,Multiple inventories,country-list,106,6,8,0,6
 GG,Guernsey,Guernsey,1,0,ISL 1,Single inventory,country-list,1,0,0,0,0
 GN,Guinea,Guinea,28,0,MRDS 16 · AFR 7 · WU 5,Multiple inventories,country-list,28,13,13,0,13
-GW,Guinea-Bissau,,0,0,,No rows,country-list,0,0,0,0,0
+GW,Guinea-Bissau,Guinea-Bissau,26,0,DGGM 24 · GW 2,Multiple inventories,country-list,24,0,0,0,0
 GY,Guyana,Guyana,436,0,MRDS 424 · LAC 10 · WU 2,Multiple inventories,country-list,439,19,20,0,19
 HT,Haiti,Haiti,23,0,MRDS 23,Single inventory,country-list,21,0,0,0,0
 HM,Heard Island and McDonald Islands,,0,0,,No rows,country-list,0,0,0,0,0

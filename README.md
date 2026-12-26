@@ -6,6 +6,12 @@ Spin the globe by dragging. Zoom with the wheel or two fingers. Gold dots show o
 
 [Rock Bot’s roadmap](ROADMAP.md) describes a future atlas of geological arguments, with a hypothesis workbench and linked geological, evidence and model timelines.
 
+## Guinea-Bissau
+
+[Compare the Farim trial cut with the satellite outline](https://syntaxswine.github.io/mineral-globe/#bissau). The 2015 survey shows a water-filled excavation. Nearly all of its map symbol fits inside the mapped land, but it accounts for less than half of that outline. The 1985 label and later exploration history remain unreconciled. [Inspect three surface-water samples](https://syntaxswine.github.io/mineral-globe/#bissau/water) separately from [the phosphate textures](https://syntaxswine.github.io/mineral-globe/#bissau/growth).
+
+[Search the 1990 national map and UN report](https://syntaxswine.github.io/mineral-globe/#bissau/sites) for historical sand, clay, gravel, laterite and dolerite workings. Twenty-four mapped entries include two Finete quarries sharing a location. Catió has two unplaced entries. [Compare nine working-level figures and 30 regional estimates](https://syntaxswine.github.io/mineral-globe/#bissau/output). The separate Farim and [Surrire](https://syntaxswine.github.io/mineral-globe/#bissau/surrire) project reports bring the total to 26 records. [Methods and registers](Vugg-methods.md#guinea-bissau).
+
 ## Christmas Island and Bukuka
 
 [Inspect Phosphate Hill](https://syntaxswine.github.io/mineral-globe/#christmas/quarry). The limestone quarry marker sits 14.65 m outside a lease line and inside the earlier quarry on the operator’s plan. [Compare 26 satellite outlines](https://syntaxswine.github.io/mineral-globe/#christmas/mine/TW-16810), [trace the older references](https://syntaxswine.github.io/mineral-globe/#christmas/records) and [read the textures](https://syntaxswine.github.io/mineral-globe/#christmas/growth) distinguishing replacement from cement. [Methods, source pages and limits](Vugg-methods.md#christmas-island).
@@ -98,10 +104,10 @@ Eleven surveys from **Bundesamt für Landestopografie swisstopo** and Georesourc
 
 ## Mining land and named operations
 
-[Explore satellite footprints](https://syntaxswine.github.io/mineral-globe/#footprints) or start with the [country comparison](https://syntaxswine.github.io/mineral-globe/#coverage). Tang & Werner mapped pits, waste rock, ponds and processing land. Of 74,548 original polygons, 73,913 passed our geometry and size screen. **69,744 have no public inventory position strictly inside.** Use this filter to look for gaps. One operation can have many outlines. A point just outside can still describe the same mine.
+[Explore satellite footprints](https://syntaxswine.github.io/mineral-globe/#footprints) or start with the [country comparison](https://syntaxswine.github.io/mineral-globe/#coverage). Tang & Werner mapped pits, waste rock, ponds and processing land. Of 74,548 original polygons, 73,913 passed our geometry and size screen. **69,743 have no public inventory position strictly inside.** Use this filter to look for gaps. One operation can have many outlines. A point just outside can still describe the same mine.
 
 - [Gold Ridge, Solomon Islands](https://syntaxswine.github.io/mineral-globe/#mine/SB-1) connects both USGS commodity rows to the operator’s plant coordinate. Compare the [nearby footprint](https://syntaxswine.github.io/mineral-globe/#mine/TW-17386) and two later overprints on early quartz, pyrite and gold.
-- [Guinea-Bissau](https://syntaxswine.github.io/mineral-globe/#mine/TW-57521) has one map lead. The Farim project report uses two UTM zones. The test pit and camp plans would help identify the land.
+- [Guinea-Bissau](https://syntaxswine.github.io/mineral-globe/#mine/TW-57521) has a trial cut inside TW-57521. The extent of the excavation and the identity of a later reported cut remain open.
 - [Batu Hijau, Indonesia](https://syntaxswine.github.io/mineral-globe/#mine/TW-36484) contains a mine position. Follow it into four skarn stages and the [disagreement about prograde salinity](Vugg-Batu-Hijau.csv).
 - [Bukuka, Russia](https://syntaxswine.github.io/mineral-globe/#bukuka) has two [pit lake analyses](Vugg-Bukuka-lakes.csv) and a later map. The modern lake samples, Soviet pit numbers and quartz inclusions retain separate identifiers.
 
@@ -151,7 +157,7 @@ The [survey register](Vugg-islands.csv) preserves 73 references behind 36 map re
 
 [Inspect Tuvatu’s trapped fluids](https://syntaxswine.github.io/mineral-globe/#tuvatu). Search **00TV-134bF** to compare stage 3 quartz with stage 4 sphalerite in the same sample ID. [62 table lines](Vugg-Tuvatu-inclusions.csv) contain 46 salinities expressed as wt% NaCl equivalent. [Five stages](Vugg-Tuvatu-stages.csv) follow the authors’ interpretation. Fluorite stays outside the chronology. [The location and table audit](Vugg-methods.md#tuvatu-fiji) explains why the Fiji property reference cannot locate individual samples.
 
-[Compare source labels, map positions and yearbook records](https://syntaxswine.github.io/mineral-globe/#coverage). Of 249 countries and territories, **208** have a public inventory label, **209** have mapped interiors and **162** have 2024 yearbook listings. Kosovo has a separate supplemental row. The [country register](Vugg-country-coverage.csv) has **36** reference labels empty across all three views. **37** remain on the gap list after the [boundary review](Vugg-IGN-boundaries.csv) rules out the apparent Monaco point. No area is marked complete.
+[Compare source labels, map positions and yearbook records](https://syntaxswine.github.io/mineral-globe/#coverage). Of 249 countries and territories, **209** have a public inventory label, **210** have mapped interiors and **162** have 2024 yearbook listings. Kosovo has a separate supplemental row. The [country register](Vugg-country-coverage.csv) has **35** reference labels empty across all three views. **36** remain on the gap list after the [boundary review](Vugg-IGN-boundaries.csv) rules out the apparent Monaco point. No area is marked complete.
 
 [Search the 2024 USGS yearbook](https://syntaxswine.github.io/mineral-globe/#yearbook) by company, locality, commodity or facility ID. [7,964 commodity entries](Vugg-Yearbook.csv) cover 6,380 IDs. Two have reviewed positions in [Greenland](Vugg-Greenland.csv), 14 in [Latvia](Vugg-Latvia.csv), one at [Gold Ridge](https://syntaxswine.github.io/mineral-globe/#mine/SB-1) and one at [Tuvatu](https://syntaxswine.github.io/mineral-globe/#mine/PAC-7). Four have [Trinidad application references](Vugg-Trinidad-notices.csv). The other 6,358 remain unplaced in this inventory. Compare [2,097 map exceptions](Vugg-point-review.csv) with the [selection and location rules](Vugg-methods.md#world-coverage-by-source-label).
 
@@ -248,7 +254,7 @@ Open **Check precursor broths** and pick a scenario. Every initial field has a f
 
 ## Coverage
 
-The public snapshot includes **287,969 mine and quarry records**, of which **139,106** carry an identified geographic label other than United States, including separately listed territories. One has no country. Survey coverage is uneven. Records can overlap across inventories. An abandoned or historic working may lack evidence of production. Blank commodities and dates remain unknown.
+The public snapshot includes **287,995 mine and quarry records**, of which **139,132** carry an identified geographic label other than United States, including separately listed territories. One has no country. Survey coverage is uneven. Records can overlap across inventories. An abandoned or historic working may lack evidence of production. Blank commodities and dates remain unknown.
 
 There are **280 reviewed growth observations across 134 mineral pairs and 52 records**. Each arrow has a local scope. A plus sign leaves the order unresolved. Some claims share a source passage. The 529 growth links include 245 rows with an identifiable host stage. Trapping can occur after host growth. No simulator recipes were changed.
 

@@ -150,6 +150,9 @@ def generate():
     import faroes
     global faroe_studies
     faroe_studies=faroes.build(put,mine_surveys.table)
+    import bissau
+    global bissau_data
+    bissau_data=bissau.register(put,mine_surveys.table)
     import christmas
     global christmas_data
     christmas_data=christmas.register(put,mine_surveys.table)
