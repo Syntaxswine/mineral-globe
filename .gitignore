@@ -498,6 +498,12 @@
 !/source/occurrences/check_chita.py
 !/Vugg-Velenje.svg
 !/source/occurrences/sava_surface.py
+!/Vugg-Adria.md
+!/Vugg-Adria-*.csv
+!/source/occurrences/adria.py
+!/source/occurrences/adria_studies.py
+!/source/occurrences/adria.js
+!/source/occurrences/check_adria.py
 !/Vugg-Sava.md
 !/Vugg-Sava-*.csv
 !/source/occurrences/sava.py

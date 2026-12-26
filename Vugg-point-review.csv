@@ -601,6 +601,17 @@ FOQ-116,Vágur · quarry area 116,Faroe Islands,FO,-6.833022,61.470685,,no inter
 FOQ-137,Sørvágur · quarry area 137,Faroe Islands,FO,-7.320581,62.075606,,no interior match,
 FOQ-140,Oyri · quarry area 140,Faroe Islands,FO,-6.968427,62.185491,,no interior match,
 FOQ-9720,Nólsoy · quarry area 9720,Faroe Islands,FO,-6.667633,62.002901,,no interior match,
+HRE-51,ANTENAL,Croatia,HR,13.5872263,45.3172691,,no interior match,
+HRE-106,ŽAGANJ DOLAC,Croatia,HR,16.859637,43.2840995,,no interior match,
+HRE-239,BREZINA,Croatia,HR,16.1206214,46.3849169,SI,different label,SI / SVN / Slovenia
+HRE-285,LAMJANA,Croatia,HR,15.2061298,44.0447393,,no interior match,
+HRE-452,BIJELI VIR,Croatia,HR,17.660897,43.0159439,BA,different label,BA / BHF / Bosnia and Herzegovina
+HRE-540,IVAN DOL,Croatia,HR,18.0586231,42.7136035,BA,different label,BA / BHF / Bosnia and Herzegovina
+HRE-656,MALA BURINA,Croatia,HR,17.0319108,43.1165915,,no interior match,
+HRE-659,RENKO ŠPERAC,Croatia,HR,16.709281,43.4301121,,no interior match,
+HRE-706,KRAVLJI RT,Croatia,HR,13.5231773,45.4154284,,no interior match,
+HRE-740,METERIZE,Croatia,HR,16.0943394,45.1302332,BA,different label,BA / BHF / Bosnia and Herzegovina
+HRE-815,BEAVEC-VOZ,Croatia,HR,14.5901363,45.2302073,,no interior match,
 SIR-9,Gorče pri Libeličah,Slovenia,SI,14.97129317,46.6177325,AT,different label,AT / AUT / Austria
 SIR-201,Bizeljsko,Slovenia,SI,15.68690714,46.01365446,HR,different label,HR / HRV / Croatia
 SIR-346,Gorče pri Libeličah – širitev,Slovenia,SI,14.96994737,46.61969343,AT,different label,AT / AUT / Austria
