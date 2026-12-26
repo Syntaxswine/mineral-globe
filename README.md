@@ -6,6 +6,10 @@ Spin the globe by dragging. Zoom with the wheel or two fingers. Gold dots show o
 
 [Rock Bot’s roadmap](ROADMAP.md) describes a future atlas of geological arguments, with a hypothesis workbench and linked geological, evidence and model timelines.
 
+## Futuna · extraction and processing plans
+
+[Compare the two Tuatafa orders](Vugg-Coasts.md#tuatafa-on-futuna). One project has a basalt quarry permit and a separate processing site. The plans repeat the same quantities. The [trial locations](Vugg-Tuatafa-review.csv) stay outside the mine count pending evidence of operation.
+
 ## Southern West Bank and halite brines
 
 [Inspect 305 historical quarry symbols](https://syntaxswine.github.io/mineral-globe/#registers/hebron) and compare the survey with proposed land uses. The photographs have approximate positions derived from two dates of Sentinel-2 imagery. The source reports 292 quarries in one table. [The audit](Vugg-Hebron.md) keeps both counts, the duplicated label 107, unpaired symbols and the original map references.
