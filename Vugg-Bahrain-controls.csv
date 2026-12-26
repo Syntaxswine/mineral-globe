@@ -1,0 +1,17 @@
+﻿axis,pixel,utm_m,residual_m,leave_out_residual_m,source
+E,160.5,454000,3.309,6.173,https://www.nexi.go.jp/environment/info/pdf/eia_17-042_04.pdf#page=33
+E,322,456000,-2.205,-3.087,https://www.nexi.go.jp/environment/info/pdf/eia_17-042_04.pdf#page=33
+E,484,458000,-1.543,-1.879,https://www.nexi.go.jp/environment/info/pdf/eia_17-042_04.pdf#page=33
+E,646,460000,-0.882,-1.029,https://www.nexi.go.jp/environment/info/pdf/eia_17-042_04.pdf#page=33
+E,808,462000,-0.221,-0.269,https://www.nexi.go.jp/environment/info/pdf/eia_17-042_04.pdf#page=33
+E,970,464000,0.44,0.616,https://www.nexi.go.jp/environment/info/pdf/eia_17-042_04.pdf#page=33
+E,1132,466000,1.102,2.057,https://www.nexi.go.jp/environment/info/pdf/eia_17-042_04.pdf#page=33
+N,102.5,2892000,0.0,0.0,https://www.nexi.go.jp/environment/info/pdf/eia_17-042_04.pdf#page=33
+N,264.5,2890000,0.0,0.0,https://www.nexi.go.jp/environment/info/pdf/eia_17-042_04.pdf#page=33
+N,426.5,2888000,0.0,-0.0,https://www.nexi.go.jp/environment/info/pdf/eia_17-042_04.pdf#page=33
+N,588.5,2886000,0.0,0.0,https://www.nexi.go.jp/environment/info/pdf/eia_17-042_04.pdf#page=33
+N,750.5,2884000,0.0,-0.0,https://www.nexi.go.jp/environment/info/pdf/eia_17-042_04.pdf#page=33
+N,912.5,2882000,0.0,0.0,https://www.nexi.go.jp/environment/info/pdf/eia_17-042_04.pdf#page=33
+N,1074.5,2880000,0.0,0.0,https://www.nexi.go.jp/environment/info/pdf/eia_17-042_04.pdf#page=33
+N,1236.5,2878000,0.0,-0.0,https://www.nexi.go.jp/environment/info/pdf/eia_17-042_04.pdf#page=33
+N,1398.5,2876000,0.0,-0.0,https://www.nexi.go.jp/environment/info/pdf/eia_17-042_04.pdf#page=33

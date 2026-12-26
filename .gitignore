@@ -386,6 +386,13 @@
 !/Vugg-Brunei.md
 !/source/occurrences/survey_coasts.py
 !/source/occurrences/check_coasts.py
+!/source/occurrences/bahrain.py
+!/source/occurrences/oman.py
+!/source/occurrences/check_bahrain.py
+!/Vugg-Bahrain-*.csv
+!/Vugg-Oman-*.csv
+!/Vugg-From-Askar.md
+!/Vugg-Oman-study.json
 !/source/occurrences/britpits.py
 !/source/occurrences/check_britpits.py
 !/source/occurrences/pennine_fluids.py

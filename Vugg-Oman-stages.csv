@@ -1,0 +1,49 @@
+﻿region,order_column,stage,mineral,mark,locator,source
+Oman,1,Melt,Plagioclase,present,Table 2 · Plagioclase · generation 1,https://www.sciencedirect.com/science/article/pii/S0016703721006578#t0010
+Oman,2,Magmatic–hydrothermal,Albite,present,Table 2 · Albite · generation 2,https://www.sciencedirect.com/science/article/pii/S0016703721006578#t0010
+Oman,3,Spilite,Albite,present,Table 2 · Albite · generation 3,https://www.sciencedirect.com/science/article/pii/S0016703721006578#t0010
+Oman,1,Melt,K-feldspar,rare,Table 2 · K-feldspar · generation 1,https://www.sciencedirect.com/science/article/pii/S0016703721006578#t0010
+Oman,1,Melt,Amphibole,melt,Table 2 · Amphibole · generation 1,https://www.sciencedirect.com/science/article/pii/S0016703721006578#t0010
+Oman,1,Melt,Ilmenite,present,Table 2 · Ilmenite · generation 1,https://www.sciencedirect.com/science/article/pii/S0016703721006578#t0010
+Oman,1,Melt,Apatite,present,Table 2 · Apatite · generation 1,https://www.sciencedirect.com/science/article/pii/S0016703721006578#t0010
+Oman,2,Magmatic–hydrothermal,Apatite,present,Table 2 · Apatite · generation 2,https://www.sciencedirect.com/science/article/pii/S0016703721006578#t0010
+Oman,3,Spilite,Apatite,present,Table 2 · Apatite · generation 3,https://www.sciencedirect.com/science/article/pii/S0016703721006578#t0010
+Oman,1,Melt,White Qz*,melt,Table 2 · White Qz* · generation 1,https://www.sciencedirect.com/science/article/pii/S0016703721006578#t0010
+Oman,2,Magmatic–hydrothermal,Med.-grey Qz*,brine,Table 2 · Med.-grey Qz* · generation 2,https://www.sciencedirect.com/science/article/pii/S0016703721006578#t0010
+Oman,3,Spilite,Dark Qz*,LV,Table 2 · Dark Qz* · generation 3,https://www.sciencedirect.com/science/article/pii/S0016703721006578#t0010
+Oman,4,Epidosite,Dark Qz*,LV,Table 2 · Dark Qz* · generation 4,https://www.sciencedirect.com/science/article/pii/S0016703721006578#t0010
+Oman,5,Prehnite and quartz,Twinned Qz*,LV,Table 2 · Twinned Qz* · generation 5,https://www.sciencedirect.com/science/article/pii/S0016703721006578#t0010
+Oman,6,Quartz and hematite ± pyrite,Dark Qz*,LV,Table 2 · Dark Qz* · generation 6,https://www.sciencedirect.com/science/article/pii/S0016703721006578#t0010
+Oman,7,Calcite and quartz,Dark Qz*,LV,Table 2 · Dark Qz* · generation 7,https://www.sciencedirect.com/science/article/pii/S0016703721006578#t0010
+Oman,3,Spilite,Epidote,present,Table 2 · Epidote · generation 3,https://www.sciencedirect.com/science/article/pii/S0016703721006578#t0010
+Oman,4,Epidosite,Epidote,LV,Table 2 · Epidote · generation 4,https://www.sciencedirect.com/science/article/pii/S0016703721006578#t0010
+Oman,3,Spilite,Titanite,LV,Table 2 · Titanite · generation 3,https://www.sciencedirect.com/science/article/pii/S0016703721006578#t0010
+Oman,4,Epidosite,Titanite,present,Table 2 · Titanite · generation 4,https://www.sciencedirect.com/science/article/pii/S0016703721006578#t0010
+Oman,3,Spilite,Rutile,present,Table 2 · Rutile · generation 3,https://www.sciencedirect.com/science/article/pii/S0016703721006578#t0010
+Oman,1,Melt,Magnetite,present,Table 2 · Magnetite · generation 1,https://www.sciencedirect.com/science/article/pii/S0016703721006578#t0010
+Oman,3,Spilite,Magnetite,present,Table 2 · Magnetite · generation 3,https://www.sciencedirect.com/science/article/pii/S0016703721006578#t0010
+Oman,3,Spilite,Hematite,present,Table 2 · Hematite · generation 3,https://www.sciencedirect.com/science/article/pii/S0016703721006578#t0010
+Oman,4,Epidosite,Hematite,present,Table 2 · Hematite · generation 4,https://www.sciencedirect.com/science/article/pii/S0016703721006578#t0010
+Oman,6,Quartz and hematite ± pyrite,Hematite,present,Table 2 · Hematite · generation 6,https://www.sciencedirect.com/science/article/pii/S0016703721006578#t0010
+Oman,7,Calcite and quartz,Hematite,present,Table 2 · Hematite · generation 7,https://www.sciencedirect.com/science/article/pii/S0016703721006578#t0010
+Oman,3,Spilite,Actinolite,LV,Table 2 · Actinolite · generation 3,https://www.sciencedirect.com/science/article/pii/S0016703721006578#t0010
+Oman,6,Quartz and hematite ± pyrite,Chlorite,present,Table 2 · Chlorite · generation 6,https://www.sciencedirect.com/science/article/pii/S0016703721006578#t0010
+Oman,5,Prehnite and quartz,Prehnite,present,Table 2 · Prehnite · generation 5,https://www.sciencedirect.com/science/article/pii/S0016703721006578#t0010
+Oman,6,Quartz and hematite ± pyrite,Pyrite,present,Table 2 · Pyrite · generation 6,https://www.sciencedirect.com/science/article/pii/S0016703721006578#t0010
+Cyprus,1,Melt,Plagioclase,present,Table 3 · Plagioclase · generation 1,https://www.sciencedirect.com/science/article/pii/S0016703721006578#t0015
+Cyprus,3,Spilite,Albite,present,Table 3 · Albite · generation 3,https://www.sciencedirect.com/science/article/pii/S0016703721006578#t0015
+Cyprus,1,Melt,K-feldspar,rare,Table 3 · K-feldspar · generation 1,https://www.sciencedirect.com/science/article/pii/S0016703721006578#t0015
+Cyprus,1,Melt,Amphibole,present,Table 3 · Amphibole · generation 1,https://www.sciencedirect.com/science/article/pii/S0016703721006578#t0015
+Cyprus,1,Melt,Ilmenite,present,Table 3 · Ilmenite · generation 1,https://www.sciencedirect.com/science/article/pii/S0016703721006578#t0015
+Cyprus,1,Melt,Apatite,present,Table 3 · Apatite · generation 1,https://www.sciencedirect.com/science/article/pii/S0016703721006578#t0015
+Cyprus,2,Magmatic–hydrothermal,Apatite,present,Table 3 · Apatite · generation 2,https://www.sciencedirect.com/science/article/pii/S0016703721006578#t0015
+Cyprus,3,Spilite,Apatite,present,Table 3 · Apatite · generation 3,https://www.sciencedirect.com/science/article/pii/S0016703721006578#t0015
+Cyprus,1,Melt,White Qz*,melt,Table 3 · White Qz* · generation 1,https://www.sciencedirect.com/science/article/pii/S0016703721006578#t0015
+Cyprus,2,Magmatic–hydrothermal,Med. grey Qz*,brine,Table 3 · Med. grey Qz* · generation 2,https://www.sciencedirect.com/science/article/pii/S0016703721006578#t0015
+Cyprus,3,Spilite,Dark Qz*,LV,Table 3 · Dark Qz* · generation 3,https://www.sciencedirect.com/science/article/pii/S0016703721006578#t0015
+Cyprus,4,Epidosite,Dark Qz*,LV,Table 3 · Dark Qz* · generation 4,https://www.sciencedirect.com/science/article/pii/S0016703721006578#t0015
+Cyprus,4,Epidosite,Epidote,LV,Table 3 · Epidote · generation 4,https://www.sciencedirect.com/science/article/pii/S0016703721006578#t0015
+Cyprus,3,Spilite,Hematite,present,Table 3 · Hematite · generation 3,https://www.sciencedirect.com/science/article/pii/S0016703721006578#t0015
+Cyprus,4,Epidosite,Hematite,present,Table 3 · Hematite · generation 4,https://www.sciencedirect.com/science/article/pii/S0016703721006578#t0015
+Cyprus,3,Spilite,Actinolite,present,Table 3 · Actinolite · generation 3,https://www.sciencedirect.com/science/article/pii/S0016703721006578#t0015
+Cyprus,3,Spilite,Chlorite,present,Table 3 · Chlorite · generation 3,https://www.sciencedirect.com/science/article/pii/S0016703721006578#t0015

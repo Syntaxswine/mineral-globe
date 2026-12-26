@@ -1207,6 +1207,15 @@ sigeom-nonmetal.csv,8366cb5dade5992a4b9042d86f625ab5b3779aa3b81a00cb47180a156aa2
 sigeom-metal.csv,bffdbe63edc73ba3070f2fdcac2fff71d02d4d4542b433f6e34a7acca517d914,3310464,https://gq.mines.gouv.qc.ca/documents/SIGEOM/TOUTQC/FRA/CSV/SIGEOM_QC_Indices_gites_mines_et_carrieres_CSV/Substances%20metalliques.csv
 grand-est.json,95c6abb792d70e7a148eeec5d2d4b03111d8d27559eb5ae4bc9d75054f64d763,17749,https://www.data.gouv.fr/api/1/datasets/carrieres-en-activite-dans-le-grand-est/
 grand-est.zip,8145e5ea226fdb7151abbf4254e9317bb133b30048b0f2d51a5b0544f6a5f787,420677,https://atom.geo-ide.developpement-durable.gouv.fr/atomArchive/GetResource?id=acf4be34-7537-484b-bbaf-37619ee8ecdb&dataType=dataset
+gulf29/bqeia.pdf,3f633887957ce676fa220fbc25d66aa2110a77053405900787f93e3f511b7194,5374371,https://www.nexi.go.jp/environment/info/pdf/eia_17-042_04.pdf
+gulf29/alba.pdf,917a4171c20030f0d149d2d5779ebd055df888d2661d1315e7a254deb61f0ce2,12381806,https://www.albasmelter.com/uploads/ESIA_Report_of_Reduction_Line_6_and_PS5.pdf
+gulf29/nihr.pdf,4d160d2156558062bcdd9bd343b36175863321ee7070f48e08859520a011e0a4,2741193,https://www.nihr.org.bh/EN/MediaHandler/GenericHandler/documents/download/NIHR_2019_En.pdf
+gulf29/bhland.html,9be2d6ee08e40fef26c448be5295c90cc7e2cee43524892fa1e4d41d34926fd6,88365,https://www.tenderboard.gov.bh/tenderdetails/?id=560%2F2024%2FBTB+%28MUN-CMS-37-2024-M1%29
+gulf29/bq.html,ce3234cdbb500a0247dc317d1bf5b15bd21b7814f65adbaf305d40ea2c920d87,11452,https://www.nationalquarry.net/
+gulf29/jid.json,16e5fd5dfdb2ac0825a811d782ed47dc3b55e4eebc384aa80d14540ab11d3fdb,3863,https://api.crossref.org/works/10.1111/aae.12026
+gulf29/omanCross.json,c31a718fed814fa483c9705e23379b399d5126deec4ff92cd201adb76a679007,35344,https://api.crossref.org/works/10.1016/j.gca.2021.11.012
+gulf29/oman.xml,432b8b983d70b0260ba74c0a881f1b928369a10510e822a91f887b330993ea33,2102,https://api.elsevier.com/content/article/PII:S0016703721006578?httpAccept=text/xml
+gulf29/jabal.pdf,b4421742a1923d864a85bdc294b2bfb754a96fd66171cdb6f8355713ffb31bcb,21709366,https://wiredspace.wits.ac.za/server/api/core/bitstreams/7e092d50-bf36-4c26-808b-cc8a2649c068/content
 pits28/min.json,f5aabf9a393ede3844be6156d9fa9245f99a850f336e560b1e1527a6f858d0d9,15736,https://map.bgs.ac.uk/arcgis/rest/services/GeoIndex_Onshore/minerals_wms/MapServer?f=pjson
 pits28/about.html,c80ab4793315d6b3e5c0f37021394fd30e301ff71cc5a025516721fa745e1576,190485,https://www.bgs.ac.uk/datasets/britpits/
 pits28/license.html,0993e48d31fff32f165ebeceec7c2b7de2f1ed00d327d4df5e9ad4378c8771ff,184970,https://www.bgs.ac.uk/technologies/web-map-services-wms/geoindex-wms-services/

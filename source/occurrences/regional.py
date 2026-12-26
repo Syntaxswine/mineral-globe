@@ -150,6 +150,10 @@ def generate():
     import faroes
     global faroe_studies
     faroe_studies=faroes.build(put,mine_surveys.table)
+    import bahrain
+    global askar
+    links.update(bahrain.FILES)
+    askar=bahrain.register(put,mine_surveys.table)
     import britpits
     global british
     links.update(britpits.URLS)

@@ -470,6 +470,13 @@ label{min-height:24px;font-size:14px}label i{width:10px;height:10px;border-radiu
 .foLegend span:first-child{color:#76dcca}
 .foLegend span:nth-child(2){color:#ffbb80}
 #record svg.osmSketch{display:block;width:min(260px,100%);height:auto;stroke:none;margin:10px auto}
+#bhDiagram,#omBins svg{display:block;margin:12px auto;width:100%;max-width:460px;height:auto;stroke:none;fill:#d5e5ec;background:#0a1d2a;font:12px system-ui;pointer-events:auto}
+#coverage #omPane table{width:100%;min-width:0;font-size:13px;font-variant-numeric:tabular-nums}
+#coverage #omPane th,#coverage #omPane td{white-space:normal;overflow-wrap:anywhere;padding:5px}
+#omPane nav button[aria-pressed=true]{background:#19414a;border-color:#87c7be;color:white}
+.omRate{display:grid;grid-template-columns:41% minmax(0,1fr) 51px;align-items:center;gap:5px;margin:5px 0;font-size:12px;font-variant-numeric:tabular-nums}
+.omRate span+span{height:8px;border-radius:1px}
+#coverage #omPane .omRate b{text-align:right;white-space:nowrap;font:600 12px/1.5 system-ui;letter-spacing:0;font-variant-numeric:tabular-nums}
 #pnChart svg{height:auto;max-width:480px;margin:10px auto;stroke:none;fill:none;pointer-events:auto}
 #coverage #pnChart table,#coverage #shDetail table{min-width:0;width:100%}
 @media(max-width:600px){

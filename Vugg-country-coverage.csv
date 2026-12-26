@@ -15,7 +15,7 @@ AU,Australia,Australia,76835,614,WA 21746 · VIC 17116 · QLD 16287 · NSW 9177 
 AT,Austria,Austria,40,0,EUR 22 · MRDS 18,Multiple inventories,country-list,40,42,45,0,42
 AZ,Azerbaijan,Azerbaijan,27,0,NEU 24 · MRDS 3,Multiple inventories,country-list,28,9,16,0,9
 BS,Bahamas,"Bahamas, The",2,0,MRDS 2,Single inventory,country-list,1,0,0,0,0
-BH,Bahrain,,0,0,,No rows,country-list,0,0,0,0,0
+BH,Bahrain,Bahrain,2,1,BHR 2,Single inventory,country-list,2,0,0,0,0
 BD,Bangladesh,Bangladesh,1,0,ASI 1,Single inventory,country-list,1,3,3,0,3
 BB,Barbados,Barbados,1,0,MRDS 1,Single inventory,country-list,1,0,0,0,0
 BY,Belarus,Belarus,3,0,NEU 3,Single inventory,country-list,8,3,3,0,3

@@ -1,7 +1,7 @@
 // One geographical reference, a map sheet, a licence and a reporting unit are different things.
 const recordView=(()=>{
  const repo='https://github.com/Syntaxswine/mineral-globe/blob/main/Vugg-'
- const titles={kg:'Kyrgyz licences',kumtor:'Kumtor',fluid:'Inclusion gas',growth:'Gold textures',us:'MSHA',nc:'New Caledonia',cagou:'Cagou growth',dzhida:'Dzhida fluids',gb:'UK yearbook',pennines:'Pennine fluids',coasts:'Quarry histories'}
+ const titles={askar:'Bahrain',oman:'Oman and Cyprus',kg:'Kyrgyz licences',kumtor:'Kumtor',fluid:'Inclusion gas',growth:'Gold textures',us:'MSHA',nc:'New Caledonia',cagou:'Cagou growth',dzhida:'Dzhida fluids',gb:'UK yearbook',pennines:'Pennine fluids',coasts:'Quarry histories'}
  const go=(k,l,on=false)=>'<button class="inlineButton" data-shelf="'+esc(k)+'" aria-pressed="'+on+'">'+esc(l)+'</button>'
  const pick=(id,label,pairs,v='')=>'<label>'+label+'<select id="'+id+'">'+pairs.map(([key,t])=>'<option value="'+esc(key)+'"'+(v===key?' selected':'')+'>'+esc(t)+'</option>').join('')+'</select></label>'
  const options=v=>[...new Set(v)].sort().map(t=>[t,t])
@@ -354,11 +354,113 @@ const recordView=(()=>{
     '<h3>Local growth evidence</h3>'+stages(d,r.deposit)+'<p>Across deposits, the earlier ordering on page 2 differs from the authors’ near-simultaneous interpretation on page 22.</p>'+cite(2,'Earlier scheme')+' · '+cite(22,'Discussion')
   },rows[Number(focus)-1]||rows[0])
  }
+ function askar(d){
+  const [q,l]=d.labels
+  const offset=Math.round(Math.hypot(q.easting-l.easting,q.northing-l.northing))
+  const x=e=>125+(e-460000)/16,y=n=>28+(2880000-n)/16
+  const point=(a,name,color)=>'<circle cx="'+x(a.easting)+'" cy="'+y(a.northing)+'" r="4" fill="'+color+'"/><text x="'+(x(a.easting)+10)+'" y="'+(y(a.northing)+3)+'">'+name+'</text>'
+  $('shBody').innerHTML='<h3>When a quarry becomes a landfill</h3><p>The Askar landfill occupies quarry ground. A 2017 survey labels another quarry about '+fmt(offset)+' m south of the landfill label. The two references may cover more than one pit or parts of the same operation.</p>'+
+   '<svg id="bhDiagram" viewBox="0 0 310 257" role="img" aria-label="The landfill label lies north of the quarry. The company marker lies 308 metres from the southern label.">'+
+    '<path d="M0 28H310M0 90.5H310M0 153H310M0 215.5H310M125 0V253" stroke="#597080" opacity=".5"/>'+
+    '<text x="10" y="15">North ↑</text><text x="9" y="87">2879 km N</text><text x="126" y="247">460 km E</text>'+
+    d.labels.map(a=>'<rect x="'+(x(a.easting)-a.text_width_m/32)+'" y="'+(y(a.northing)-a.text_height_m/32)+'" width="'+a.text_width_m/16+'" height="'+a.text_height_m/16+'" fill="#7edacc33"/>').join('')+
+    point(l,'Askar landfill','#88e7d9')+point(q,'Quarry','#88e7d9')+point({easting:459824,northing:2876864},'Company pin','#ffcd60')+
+    '<path d="M12 229h62.5" stroke="#fff" stroke-width="2"/><text x="13" y="244">1 km</text></svg>'+
+    '<small>UTM 39N · The shading is the space occupied by the printed words. No lease, face or landfill perimeter is implied.</small>'+
+    d.labels.map(a=>'<article><b>'+a.label+' · '+a.site+'</b><p>'+a.easting+' E · '+a.northing+' N<br>'+fmt(a.marker_offset_m)+' m to the company marker</p>'+go('map/'+a.site,'Find on globe ↗')+'</article>').join('')+
+    link(q.url,'Environment Arabia · Fig. 3.2 ↗')+' · '+link(repo+'Bahrain-controls.csv','16 grid checks')+
+    '<h3>Follow the records</h3>'+d.events.map(r=>'<article><b>'+esc(r.event)+' · '+esc(r.scope)+'</b><p>'+esc(r.note)+'</p>'+link(r.url,r.locator+' ↗')+'</article>').join('')+
+    '<p>One source label now has coverage. The island-wide quarry count remains unknown.</p>'
+ }
+ function oman(focus){
+  const d=omanStudy,calc=focus==='calcite',thermal=focus==='thermal',n=Number(focus)||1
+  const groups=[...new Set(d.chemistry.map(r=>r.group))]
+  const selected=groups[n-1],rows=d.chemistry.filter(r=>r.group===selected)
+  const a=rows[0],t=d.thermal[a.thermal_context-1]
+  const sources='<p>'+link(d.reference,'Richter & Diamond (2022)')+' · '+link('https://creativecommons.org/licenses/by/4.0/','CC BY 4.0')+' · '+link(d.archive,'Supplement 4 ↗')+'</p>'
+  const switcher='<nav>'+go('oman','Bani Umar North',!calc&&!thermal)+go('oman/thermal','Oman and Cyprus · 37 rows',thermal)+go('oman/calcite','Wadi Bani Awf · calcite',calc)+'</nav>'
+  const seq=site=>d.growth.filter(r=>r.site===site).map(r=>'<article><b>'+esc(r.earlier)+' → '+esc(r.later)+'</b><p>'+esc(r.limit)+'</p><small>'+esc(r.sample)+' · '+link(r.source,r.locator)+'</small></article>').join('')
+  const th=v=>String(v).replace('^{1}','¹').replace('^{2}','²')
+  const wrap=body=>{$('shBody').innerHTML=switcher+'<section id="omPane">'+body+'</section>'}
+  if(calc){
+   wrap('<h3>Why is the later water hotter?</h3><p>Wadi Bani Awf, Oman · a different study and host. Primary inclusions formed with calcite. Secondary inclusions follow fractures. Compare their homogenization temperatures.</p>'+
+    pick('omSample','Show sample',[['','All three samples'],...[15,17,20].map(i=>['AS_20_'+i,'AS_20_'+i])])+'<div id="omBins"></div>'+
+    '<small>Ten-degree bins read from Fig. 8. Summary temperatures are the authors’ values across all samples. Endpoints and individual readings cannot be recovered exactly from the bars.</small>'+
+    '<p>One final ice melt at −1 °C gives 1.7 wt% NaCl equivalent in a binary model. A eutectic observation at −58 to −55 °C suggests calcium chloride too. Neither observation is assigned here to a specific sample, bin or event.</p>'+
+    '<p>Linkam THMS 600 · accuracy ±0.2 °C below zero, ±2 °C above. The individual table S4 remains unchecked.</p>'+
+    link(d.paper+'#page=11','Scharf et al. (2025) · §4.7')+' · '+link(d.paper+'#page=12','Histogram ↗')+' · '+link(repo+'Oman-bins.csv','Counts')+
+    '<h3>Veins cutting veins</h3>'+seq('Wadi Bani Awf'))
+   $('omSample').onchange=()=>{
+    const hits=d.bins.filter(r=>!$('omSample').value||r.sample===$('omSample').value)
+    const colors={AS_20_15:'#ee9b9d',AS_20_17:'#ffd971',AS_20_20:'#7fd9d4'}
+    let boxes=''
+    const sum=rs=>rs.reduce((s,r)=>s+r.count,0)
+    for(const lo of new Set(hits.map(r=>r.bin_start_C))){
+     let j=0
+     for(const r of hits.filter(z=>z.bin_start_C===lo)){
+      boxes+='<rect x="'+(19+(lo-120)*1.83)+'" y="'+(100-32*(j+r.count))+'" width="16" height="'+32*r.count+'" fill="'+colors[r.sample]+'"><title>'+r.sample+' · '+lo+'–'+(lo+10)+' °C · '+r.count+'</title></rect>'
+      j+=r.count
+     }
+    }
+    $('omBins').innerHTML='<p>'+['Primary','Secondary'].map(s=>s+' · '+sum(hits.filter(z=>z.origin===s))).join('　')+'</p>'+
+     '<svg viewBox="0 0 310 133" role="img" aria-label="Th by sample. Values below."><text x="20" y="16">Primary · 142 °C</text><text x="162" y="16">Secondary · 225 °C</text>'+
+      '<path d="M15 36H302M15 68H302M15 100H302M145 26V109" stroke="#516776"/><text x="3" y="40">2</text><text x="3" y="72">1</text>'+boxes+
+      [120,150,180,210,240,270].map(v=>'<text text-anchor="middle" x="'+(18+(v-120)*1.83)+'" y="119">'+v+'</text>').join('')+'</svg>'+
+     '<table><tr><th>Sample</th><th>Th bin °C</th><th>Count</th></tr>'+hits.map(r=>'<tr><th style="color:'+colors[r.sample]+'">'+r.sample+'</th><td>'+r.bin_start_C+'–'+r.bin_end_C+'</td><td>'+r.count+'</td></tr>').join('')+'</table>'
+   }
+   $('omSample').onchange()
+   return
+  }
+  if(thermal){
+   wrap('<h3>Which generation trapped it?</h3><p>Table 4 · reported thermal ranges. A row can summarize multiple inclusions. A star on a sample marks Cyprus.</p>'+
+    '<div id="shFilters">'+query('Sample, host or stage')+pick('omPlace','Region',[['','Both'],['Oman','Oman'],['Cyprus','Cyprus']])+
+    pick('omHost','Inclusion host',[['','Any'],...options(['Epidote','Quartz','Calcite'])])+'</div>'+box+
+    '<p>NaCl equivalent comes from phase changes. A dash remains unreported. P, PS and S mean primary, pseudosecondary and secondary. Hom and Het describe trapping. PEM indicates possible change after trapping.</p>'+
+    '<h3>Read the mineral sequence</h3><small>Regional columns in publication order. They do not place every mineral at the same outcrop. Quartz tones refer to cathodoluminescence. Blank cells carry no inference of absence.</small>'+
+    ['Oman','Cyprus'].map(area=>{
+     const p=d.stages.filter(r=>r.region===area)
+     return '<details><summary>'+area+' · '+(area==='Oman'?'Semail':'Troodos')+'</summary>'+
+      [...new Set(p.map(r=>r.order_column))].sort().map(j=>{
+       const subset=p.filter(r=>r.order_column===j)
+       return '<p><b>'+j+' · '+esc(subset[0].stage)+'</b><br>'+subset.map(r=>esc(r.mineral)+(r.mark==='present'?'':' ('+r.mark+')')).join(', ')+'</p>'
+      }).join('')+seq(area==='Oman'?'Semail':'Troodos')+link(p[0].source,'Table '+(area==='Oman'?2:3))+'</details>'
+    }).join('')+sources)
+   list(d.thermal,(r,q)=>normalize([r.sample,r.stage,r.host].join(' ')).includes(q)&&
+      (!$('omPlace').value||r.region===$('omPlace').value)&&(!$('omHost').value||r.host===$('omHost').value),
+    r=>r.row+' · '+r.sample+' · '+r.host,
+    r=>'<h3>'+esc(r.region+' · '+r.stage)+'</h3><p>'+esc(r.context+' · '+r.host+' · '+r.origin+' · '+r.trapping)+'</p>'+
+     '<table>'+[['Phases',r.phases],['Vapour fraction',r.vapour_fraction],['Melting °C · '+r.transition,th(r.melting_C)],['wt% NaCl eq.',r.salinity_wt_NaCl_eq],['Th °C · '+r.mode,th(r.Th_C)]].map(([k,v])=>'<tr><th>'+esc(k)+'</th><td>'+esc(v)+'</td></tr>').join('')+'</table>'+
+     (r.note?'<p class="gold">'+esc(r.note)+'</p>':'')+link(r.source,r.locator+' ↗')+' · '+link(repo+'Oman-thermal.csv','Thermal rows'),d.thermal[1])
+   return
+  }
+  const ratio=group=>{
+   const read=el=>Number(d.chemistry.find(r=>r.group===group&&r.element===el).central)
+   return read('K')/read('Na')
+  }
+  wrap('<h3>Four fluids in one quartz sample</h3><p>Bani Umar North, Oman · LR17-BUN-Ta. The early brine and vapour coexist. Spilite and epidosite alteration follow. Choose a population to inspect its chemistry.</p>'+
+   '<nav>'+groups.map((s,i)=>go('oman/'+(i+1),s,i===n-1)).join('')+'</nav>'+
+   '<div id="omPanel"><h3>'+selected+' · '+a.count+' inclusions</h3>'+
+   '<table><tr><th>Table 4 · wt% NaCl equivalent</th><td>'+t.salinity_wt_NaCl_eq+'</td></tr><tr><th>Table 5 · wt% total dissolved solids</th><td>'+a.TDS_wt_pct+'</td></tr>'+
+   '<tr><th>Table 4 · transition °C</th><td>'+(t.mode==='unset'?'Unreported':th(t.Th_C)+' '+t.mode)+'</td></tr><tr><th>Table 5 · temperature °C</th><td>'+a.temperature_C+'</td></tr></table>'+
+   '<small>Compare populations only. Thermal row '+t.row+' cannot be paired inclusion by inclusion with Table 5. The authors mark the later two temperature ranges as pressure-based trapping estimates. ² marks partial homogenization with halite left over.</small>'+
+   '<h3>Potassium relative to sodium</h3>'+groups.map(g=>'<div class="omRate"><span>'+g+'</span><span style="width:'+Math.round(230*ratio(g))+'%;background:'+(g===selected?'#ffcd67':'#6fc4c4')+'"></span><b>'+ratio(g).toFixed(3)+'</b></div>').join('')+
+   '<small>K ÷ Na in mol/kg water. Each bar divides the two reported group values. These are molar ratios, unsuitable for direct comparisons with mass ratios.</small>'+
+   '<h3>What was measured?</h3><p>LA-ICP-MS determined element ratios. The authors reconstructed concentrations using thermal and salt models. Raman supplied the CO₂ observations. Values below are group summaries.</p>'+
+   '<table><tr><th>Field</th><th>mol/kg H₂O</th><th>1 SD</th></tr>'+rows.map(r=>'<tr><th>'+r.element+'</th><td>'+esc(r.central.replace(' ^{(Calc.)}',' (calc.)'))+'</td><td>'+esc(r.one_sd)+'</td></tr>').join('')+'</table>'+
+   '<small>Dashes are unavailable. CO₂ is qualitative. Starred chloride uses charge balance. The authors discuss chloride balancing for brines too.</small>'+
+   (n===4?'<p class="gold">Fe was below detection. The best reported limit is 7.0 × 10⁻⁴ mol/kg. The tabulated 4.0 × 10⁻⁶ is an equilibrium estimate at 300 °C. The Mg exponent is malformed in the HTML. Both are excluded from measured values. CO₂ was not detected.</p>':
+   n===2?'<p class="gold">Li, B, Ca, Br and Ba each have just one detection among four vapour inclusions. Their individual identities are unavailable.</p>':'')+
+   link(t.source,'Table 4 ↗')+' · '+link(a.source,'Table 5 ↗')+' · '+link(repo+'Oman-chemistry.csv','Cell register')+'</div>'+
+   '<p>116 inclusions underlie the summaries. Individual signals and detection limits in the research supplement remain unchecked.</p>'+
+   '<h3>Quartz generations</h3>'+seq('Bani Umar North')+sources)
+ }
  function open(data,key,jump,back,sheet){
   const [area,...tail]=key.split('/')
   const focus=tail.join('/')
   display('Mines, licences and analytical records','<style>#shBook{overflow-wrap:anywhere}#shBook article{border-top:1px solid #8dcabc52;padding:10px 0;margin-top:10px}#shBook small,#shBook select,#shBook input{display:block;margin:6px 0}#shBook input,#shBook select{padding:7px;width:100%;min-width:0}#shBook summary{cursor:pointer}#shBook nav{display:flex;flex-wrap:wrap;gap:4px;margin:10px 0}#shBook button[aria-pressed=true]{color:#ffd888;border-color:#ffd888}#shBook table{font-size:12px;width:100%;text-align:left;margin:10px 0;border-collapse:collapse}#shBook tr{border-bottom:1px solid #92acb73b}#shBook td,#shBook th{padding:5px 2px}#shBook th{color:#a1ddd6}</style><section id="shBook">'+go('back','← Mine directory')+
-   '<nav>'+Object.entries(titles).map(([k,t])=>go(k,t,k===area)).join('')+'</nav><div id="shBody"></div><p>'+link(repo+(['gb','pennines'].includes(area)?'BritPits':['nc','cagou','coasts','dzhida'].includes(area)?'Coasts':'Registers')+'.md','Methods and limits')+'</p></section>')
+   '<nav>'+Object.entries(titles).map(([k,t])=>go(k,t,k===area)).join('')+'</nav><div id="shBody"></div><p>'+link(repo+(['askar','oman'].includes(area)?'From-Askar':['gb','pennines'].includes(area)?'BritPits':['nc','cagou','coasts','dzhida'].includes(area)?'Coasts':'Registers')+'.md','Methods and limits')+'</p></section>')
+  if(area==='askar')askar(data.askar)
+  if(area==='oman')oman(focus)
   if(area==='gb')britain(data.british,focus)
   if(area==='pennines')pennines(focus)
   if(area==='nc')ncView(data.coasts.nc,focus)
