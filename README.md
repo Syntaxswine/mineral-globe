@@ -6,6 +6,8 @@ Spin the globe by dragging. Zoom with the wheel or two fingers. Gold dots show o
 
 [Rock Bot’s roadmap](ROADMAP.md) describes a future atlas of geological arguments, with a hypothesis workbench and linked geological, evidence and model timelines.
 
+[Brunei research notes](Vugg-Brunei.md) trace two historical coal workings, a bilingual site listing and ten analyses. Both workings still need locations. The atlas keeps Brunei open in the [country gap table](Vugg-country-coverage.csv).
+
 ## Poland and Ukraine · where did this sample come from?
 
 [Explore 7,342 Polish deposit records](https://syntaxswine.github.io/mineral-globe/#poland) linked to working history or annual extraction. [Compare 632 overlapping pairs](https://syntaxswine.github.io/mineral-globe/#poland/overlap) and see why two deposits sharing a map point can report different output. The [Solotvyno mine histories](https://syntaxswine.github.io/mineral-globe/#poland/solotvyno) lead to [five halite samples from mine 9](https://syntaxswine.github.io/mineral-globe/#poland/ions). Choose sample 27 to see which magnesium measurements the authors reclassified. [Compare the reported ranges](https://syntaxswine.github.io/mineral-globe/#poland/archive) and trace the floor and roof conflict at mine 9. [Methods and registers](Vugg-Poland.md) include the conflicting potassium summaries.

@@ -382,6 +382,9 @@
 !/source/occurrences/community_quarries.py
 !/source/occurrences/upolu.py
 !/source/occurrences/check_community.py
+!/Vugg-Brunei*.csv
+!/Vugg-Brunei.md
+!/source/occurrences/check_brunei.py
 node_modules/
 .git/
 __pycache__/

@@ -1,0 +1,11 @@
+pdf_page,figure,row,field,zone,moisture_ar_pct,ash_ar_pct,volatile_ar_pct,fixed_c_ar_pct,total_s_ar_pct,heat_ar_kcal_kg,proximate_sum_pct,check
+170,3.6-5,1,Brooketon,A,11.5,1.6,40.2,46.7,n.a.,"6,890",100.0,closes
+170,3.6-5,2,Kianggeh Valley,B,n.a.,n.a.,n.a.,n.a.,1.2,n.a.,,incomplete
+170,3.6-5,3,Kianggeh Valley,B,n.a.,n.a.,n.a.,n.a.,1.1,n.a.,,incomplete
+170,3.6-5,4,Kianggeh Valley,B,12.8,2.5,39.8,46.7,2.3,n.a.,101.8,review
+170,3.6-5,5,Kianggeh Valley,B,10.6,5.1,41.8,44.9,1.2,n.a.,102.4,review
+170,3.6-5,6,Ingei River,B,9.4,2.2,44.1,44.3,1.88,"5,272",100.0,closes
+170,3.6-5,7,Tutong Valley,C & D,14.3,3.6,39.4,42.7,2.21,"5,500",100.0,closes
+170,3.6-5,8,Tutong Valley,C & D,9.5,4.2,3.7,47.6,0.72,"6,220",65.0,review
+170,3.6-5,9,Topi River,D,7.4,1.9,43,47.7,0.82,"6,728",100.0,closes
+170,3.6-5,10,Topi River,D,6.8,1.5,45.1,46.6,0.36,"6,961",100.0,closes
