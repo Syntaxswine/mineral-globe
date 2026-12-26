@@ -328,6 +328,13 @@
 !/Vugg-Frontier-samples.csv
 !/Vugg-Frontier.md
 !/Vugg-Zbudza.json
+!/Vugg-Area-surveys.csv
+!/Vugg-Areas.md
+!/Vugg-Urals.json
+!/source/occurrences/area_surveys.py
+!/source/occurrences/areas.js
+!/source/occurrences/check_areas.py
+!/source/occurrences/urals.py
 !/source/occurrences/survey_frontiers.py
 !/source/occurrences/check_frontiers.py
 !/source/occurrences/zbudza.py

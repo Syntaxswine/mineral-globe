@@ -5,7 +5,7 @@ const mineLayer=(()=>{
  const DOI='https://doi.org/10.5281/zenodo.7369478'
  const norm=t=>String(t).normalize('NFD').replace(/\p{M}/gu,'').toLowerCase()
  const empty=()=>({query:'',commodity:'',region:'',kind:'',same:'',source:''})
- const inventories={'':'All mine sources',GMS:'Gambia · field surveys',FKQ:'Falklands · BGS',ISP:'Caribbean · salt and copper',PGI:'Poland · PIG-PIB',SLT:'Ukraine · Solotvyno',CLM:'Chile · SERNAGEOMIN',SGB:'Brazil · Geological Survey',ASQ:'American Samoa · Faga’alu',KYQ:'Cayman Islands · quarry areas',BMQ:'Bermuda · quarry walls',CLQ:'Caribbean · land cover',SKN:'St Kitts and Nevis · survey',MSA:'Montserrat · sand mining',INEA:'São Tomé · INEA',BKO:'Bioko · field studies',SHQ:'Saint Helena · quarry areas',DGGM:'Guinea-Bissau · 1990 map',GW:'Guinea-Bissau · project surveys',CX:'Christmas Island · MINEDEX',EGT:'Estonia · extraction reports',GTK:'Finland · GTK mines',AXH:'Åland · extraction areas',DMQ:'Dominica · quarries',AQP:'Antarctica · aggregate',AWM:'Aruba · 1912 markings',WQC:'World · coal sample groups',FOQ:'Faroe Islands · quarry areas',OSM:'Community · quarry outlines',TTM:'Trinidad and Tobago · applications',TLM:'Timor-Leste · licences',MUS:'Mauritius · property plan',NPI:'Svalbard · polar survey',QRY:'Malta and Hong Kong · sample sites',CHQ:'Switzerland · swisstopo',AFG:'Afghanistan · historical production',PAC:'Pacific · quarries and Tuvatu',NSW:'Australia · NSW geological survey',TW:'Satellite · mining land only',SB:'Solomon Islands · Gold Ridge',IGN:'France and overseas · IGN BD TOPO®',NEA:'Northeast Asia · USGS & partner surveys',GAZ:'GeoNames · named features only',ISL:'Islands · Man, Channel Islands & Guadeloupe',PH:'World · USGS phosphate review',CAF:'Central African Republic · IPIS',COD:'DR Congo · IPIS',ICPE:'France · 2019 quarry register',YTQ:'Mayotte · 2024 quarry map',LV:'Latvia · yearbook areas',GL:'Greenland · survey references',KUK:'Russia · Kukulbey tungsten mines',PTQ:'Portugal · DGEG quarry licences',CVC:'Spain · Basque-Cantabrian survey',CAN:'Canada · NRCan 900A',NSM:'Nova Scotia · producers',NSO:'Nova Scotia · abandoned openings',SA:'South Australia · SARIG',SGU:'Sweden · SGU ore history',BFC:'France · Bourgogne-Franche-Comté',BRE:'France · Brittany',ES:'Spain · IGME BDMIN',QCQ:'Québec · SIGÉOM quarries',QCN:'Québec · SIGÉOM nonmetal mines',QCM:'Québec · SIGÉOM metallic ore bodies',FGE:'France · Grand Est quarries',PL:'Poland · Machów study',GA:'Australia · Geoscience Australia',AFR:'Africa · USGS',ASI:'Asia & Pacific · USGS',EUR:'Europe · USGS',NEU:'Northern & Central Eurasia · USGS',LAC:'Latin America & Canada · USGS',MEA:'Middle East · USGS',BC:'BC MINFILE',IEQ:'Ireland · GSI quarries',VIC:'Victoria · MINSITE',TAS:'Tasmania MRT',WLS:'Wales · NRW',ON:'Ontario OMI',PE:'Peru INGEMMET',QLD:'Queensland MINOCC',WA:'WA MINEDEX',NODD:'Nordic surveys',MRDS:'USGS MRDS',WU:'Jasansky et al.'}
+ const inventories={'':'All mine sources',ARE:'Islands and Kuwait · area surveys',GMS:'Gambia · field surveys',FKQ:'Falklands · BGS',ISP:'Caribbean · salt and copper',PGI:'Poland · PIG-PIB',SLT:'Ukraine · Solotvyno',CLM:'Chile · SERNAGEOMIN',SGB:'Brazil · Geological Survey',ASQ:'American Samoa · Faga’alu',KYQ:'Cayman Islands · quarry areas',BMQ:'Bermuda · quarry walls',CLQ:'Caribbean · land cover',SKN:'St Kitts and Nevis · survey',MSA:'Montserrat · sand mining',INEA:'São Tomé · INEA',BKO:'Bioko · field studies',SHQ:'Saint Helena · quarry areas',DGGM:'Guinea-Bissau · 1990 map',GW:'Guinea-Bissau · project surveys',CX:'Christmas Island · MINEDEX',EGT:'Estonia · extraction reports',GTK:'Finland · GTK mines',AXH:'Åland · extraction areas',DMQ:'Dominica · quarries',AQP:'Antarctica · aggregate',AWM:'Aruba · 1912 markings',WQC:'World · coal sample groups',FOQ:'Faroe Islands · quarry areas',OSM:'Community · quarry outlines',TTM:'Trinidad and Tobago · applications',TLM:'Timor-Leste · licences',MUS:'Mauritius · property plan',NPI:'Svalbard · polar survey',QRY:'Malta and Hong Kong · sample sites',CHQ:'Switzerland · swisstopo',AFG:'Afghanistan · historical production',PAC:'Pacific · quarries and Tuvatu',NSW:'Australia · NSW geological survey',TW:'Satellite · mining land only',SB:'Solomon Islands · Gold Ridge',IGN:'France and overseas · IGN BD TOPO®',NEA:'Northeast Asia · USGS & partner surveys',GAZ:'GeoNames · named features only',ISL:'Islands · Man, Channel Islands & Guadeloupe',PH:'World · USGS phosphate review',CAF:'Central African Republic · IPIS',COD:'DR Congo · IPIS',ICPE:'France · 2019 quarry register',YTQ:'Mayotte · 2024 quarry map',LV:'Latvia · yearbook areas',GL:'Greenland · survey references',KUK:'Russia · Kukulbey tungsten mines',PTQ:'Portugal · DGEG quarry licences',CVC:'Spain · Basque-Cantabrian survey',CAN:'Canada · NRCan 900A',NSM:'Nova Scotia · producers',NSO:'Nova Scotia · abandoned openings',SA:'South Australia · SARIG',SGU:'Sweden · SGU ore history',BFC:'France · Bourgogne-Franche-Comté',BRE:'France · Brittany',ES:'Spain · IGME BDMIN',QCQ:'Québec · SIGÉOM quarries',QCN:'Québec · SIGÉOM nonmetal mines',QCM:'Québec · SIGÉOM metallic ore bodies',FGE:'France · Grand Est quarries',PL:'Poland · Machów study',GA:'Australia · Geoscience Australia',AFR:'Africa · USGS',ASI:'Asia & Pacific · USGS',EUR:'Europe · USGS',NEU:'Northern & Central Eurasia · USGS',LAC:'Latin America & Canada · USGS',MEA:'Middle East · USGS',BC:'BC MINFILE',IEQ:'Ireland · GSI quarries',VIC:'Victoria · MINSITE',TAS:'Tasmania MRT',WLS:'Wales · NRW',ON:'Ontario OMI',PE:'Peru INGEMMET',QLD:'Queensland MINOCC',WA:'WA MINEDEX',NODD:'Nordic surveys',MRDS:'USGS MRDS',WU:'Jasansky et al.'}
  const osm=r=>r[7].startsWith('OSM-')
  const osmCredit=()=>link('https://www.openstreetmap.org/copyright','© OpenStreetMap contributors')+' · '+link('https://opendatacommons.org/licenses/odbl/1-0/','ODbL 1.0')
  function osmSketch(p){
@@ -24,19 +24,19 @@ const mineLayer=(()=>{
     '<text x="199" y="180" fill="#c3dae4" font-size="12">N ↑</text></svg>'
  }
  function osmCard(p){
-  const file=data.osm.extracts.find(t=>t.file===p.file)
+  const files=p.files.map(f=>data.osm.extracts.find(t=>t.file===f))
   const path=(p.id[4]==='W'?'way/':'relation/')+p.id.slice(5)
-  return '<h3>Community map · '+esc(p.extract)+'</h3><strong>'+esc(p.name||'Unnamed quarry outline')+'</strong>'+
+  return '<h3>Community map · '+esc(p.region)+'</h3><strong>'+esc(p.name||'Unnamed quarry outline')+'</strong>'+
     '<p>'+osmCredit()+'</p>'+osmSketch(p)+
     '<small>Interior display point · '+p.lat.toFixed(5)+'°, '+p.lon.toFixed(5)+'°</small>'+
-    '<p>'+esc(data.areaName(p.extract))+' · '+fmt(p.square_m)+' m² mapped · '+esc(p.utc.slice(0,10))+'</p>'+
+    '<p>'+esc(data.areaName(p.region))+' · '+fmt(p.square_m)+' m² mapped · '+esc(p.utc.slice(0,10))+'</p>'+
     '<p class="gold">Community land use. The outline may include yards and inactive ground. No independent confirmation of a mine, production or permit.</p>'+
     ['landuse','resource','operator','disused','abandoned','product','quarry','start_date','end_date'].filter(k=>p[k]).map(k=>'<small>'+esc(k+' = '+p[k])+'</small>').join('')+
     (p.trace?'<p>January → December 2026 · '+esc(p.trace)+'. Map edits do not date excavation.</p>':'')+
-    '<p>'+link('https://www.openstreetmap.org/'+path+'/history',path+' · edit history')+' · '+link(file.url,'Dated Geofabrik PBF')+'</p>'+
+    '<p>'+link('https://www.openstreetmap.org/'+path+'/history',path+' · edit history')+' · '+files.map(f=>link(f.url,'Geofabrik PBF · '+f.extract)).join(' · ')+'</p>'+
     '<p>'+pacFile('OSM-extracts','Source hashes')+' · '+pacFile('OSM-review','Held features')+' · '+link('https://github.com/Syntaxswine/mineral-globe/blob/main/Vugg-OSM-quarries.geojson','Download ODbL layer')+'</p>'+
     faroeView.community(data,p)+link('https://syntaxswine.github.io/mineral-globe/#mine/'+p.id,'Link to this outline')+
-    '<button class="mineAction" data-osm-area="'+p.extract+'">Browse this extract ↗</button>'
+    '<button class="mineAction" data-osm-area="'+p.region+'">Browse this area ↗</button>'
  }
  const leads={P43:['687980253'],P45:['687980253','1374000276'],P47:['1409610513','1455046354','1455046355'],P55:['806877521','1378270511']}
  function compareQuarry(r){
@@ -72,7 +72,7 @@ const mineLayer=(()=>{
   const {rows,extra}=data
   const labelCode=new Map(data.world.filter(r=>r.source_label).map(r=>[r.source_label,r.code]))
   const namesByCode=new Map(data.world.map(r=>[r.code,r.name]))
-  data.pointCode=r=>osm(r)?data.osm.byKey.get(r[7]).extract:tw(r)?data.tw.byKey.get(r[7])[3]:/^(BC|ON|NODD|NSO)-/.test(r[7])?'':(data.pointChanges[r[7]]??labelCode.get(r[3])??'')
+  data.pointCode=r=>osm(r)?data.osm.byKey.get(r[7]).region:tw(r)?data.tw.byKey.get(r[7])[3]:/^(BC|ON|NODD|NSO)-/.test(r[7])?'':(data.pointChanges[r[7]]??labelCode.get(r[3])??'')
   data.areaName=code=>namesByCode.get(code)||code
   // Append after inventory rows so the existing secondary-position indices stay stable.
   for(const [key,x,y,town,county,type,goods,raw,origin,quality] of data.openings){
@@ -85,13 +85,15 @@ const mineLayer=(()=>{
   data.osm.byKey=new Map()
   data.osm.stats=new Map()
   for(const a of data.osm.extracts){
-   const last=data.osm.stats.get(a.extract)
-   if(!last||last.utc<a.utc)data.osm.stats.set(a.extract,{total:a.polygons,shown:0,utc:a.utc})
+   for(const code of data.osm.joint[a.extract]||[a.extract]){
+    data.osm.stats.set(code,{total:data.osm.heldBy[code]||0,shown:0,shared:data.osm.joint[a.extract]?a.extract:''})
+   }
   }
   for(const p of data.osm.records){
    data.osm.byKey.set(p.id,p)
-   data.osm.stats.get(p.extract).shown++
-   rows.push([p.lon,p.lat,p.name||'Unnamed quarry outline',data.areaName(p.extract),'','','Community map',p.id])
+   data.osm.stats.get(p.region).shown++
+   data.osm.stats.get(p.region).total++
+   rows.push([p.lon,p.lat,p.name||'Unnamed quarry outline',data.areaName(p.region),'','','Community map',p.id])
   }
   data.tw.rowIndex=new Map()
   rows.forEach((r,i)=>data.tw.rowIndex.set(r[7],i))
@@ -116,7 +118,7 @@ const mineLayer=(()=>{
   regionNames=Array.from(regions).sort()
   commodityNames=Array.from(goods.entries()).sort((a,b)=>a[1].localeCompare(b[1]))
   words=rows.map(r=>{
-   if(osm(r)){const p=data.osm.byKey.get(r[7]);return norm([p.id,p.name,p.extract,r[3],p.operator,p.resource,p.trace].join(' '))}
+   if(osm(r)){const p=data.osm.byKey.get(r[7]);return norm([p.id,p.name,p.region,r[3],p.operator,p.resource,p.product,p.trace].join(' '))}
    if(tw(r))return norm([r[7],r[2],r[3],data.pointCode(r),...data.tw.byKey.get(r[7])[5].map(t=>t[0])].join(' '))
    const v=data.regional[r[7]]
    return norm([r[2],r[3],r[9],r[7],r[4],r[5],r[6],r[10],r[11],data.details[r[7]]?.aliases,v?.aliases,v?.pgi&&[v.raw,v.pgi.doc,v.pgi.field,v.pgi.yes?'PL-YIELD':'PL-DASH',v.pgi.archive?'PL-ARCHIVE':'PL-SURVEY',v.pgi.rows.map(a=>'PGI-'+a.group+' STATE-'+a.state).join(' ')].join(' '),v?.clm&&[v.raw,'FAENA-'+v.clm.op+'!','ZONE-'+v.clm.code.slice(0,2),v.clm.kind,v.position,r[8]].join(' '),v?.br&&[v.raw,v.locator,v.position,v.br.face,r[8],v.project,v.rocks,'UF-'+v.area.slice(-2)].join(' '),v?.archive?.note,v?.sampleSite?.note,v?.tt?.facility,v?.mu?.candidate,v?.tl?.description,v?.swiss&&[v.swiss.minerals,v.swiss.theme,v.swiss.ob,v.swiss.ed,v.swiss.bfs],v?.af?.minerals,v?.af&&v.references,v?.nsw&&[v.nsw.map,v.nsw.alt,v.nsw.occurrence,v.nsw.notes.join(' '),v.nsw.products.map(a=>a[1]).join(' '),v.nswMethod,r[8]].join(' '),v?.nsMinerals,v?.ign?.cleabs,v?.ign?.insee,v?.ign?.nature,v?.ign?.detail,v?.ign?.source_ids,v?.nea?.map_key,v?.nea?.model,v?.gaz?.comparison_island,v?.island?.map(t=>t.grid_or_pixel),v?.phosphate?.minerals,v?.phosphate?.deposit_type,v?.phosphate?.mrds,v?.phosphate?.masmils,data.survey86[r[7]]?.note,v?.products,v?.bss,v?.saGrid&&[r[8],v.saOre,v.saHost,v.saDistrict,v.saMajor,v.locator].join(' '),v?.district,v?.oreForm,v?.hostAge,v?.mineralAge,v?.project,v?.target,v?.deposit,v?.raw,v?.locality,v?.sourceRow?[v.uses,v.geode,v.unit,v.ageLow,v.ageHigh,v.locator,v.body,v.references,v.material,v.position,r[8],stateLabel(v,r[6])].join(' '):'',v?.facility&&v.dated,v?.facility?.map(t=>t[3]).join(' '),v?.fields?.map(t=>t[1]).join(' ')].join(' '))
@@ -151,7 +153,7 @@ const mineLayer=(()=>{
  function select(o){
   sameRecords()
   const exact=o.query.trim().toUpperCase()
-  const exactWorking=o.source==='OSM'?data.osm.byKey.has(exact):o.source==='TW'?data.tw.byKey.has(exact):Object.hasOwn(data.regional,exact)&&(data.regional[exact].sourceRow||['GMS','ISP','FKQ','PGI','SLT','CLM','SGB','ASQ','KYQ','BMQ','CLQ','SKN','MSA','INEA','BKO','SHQ','DGGM','GW','CX','EGT','GTK','AXH','DMQ','AQP','AWM','WQC','FOQ','PAC','NPI','QRY','CHQ','AFG','SA','SGU','BFC','BRE','CVC','IGN'].includes(data.regional[exact].source))
+  const exactWorking=o.source==='OSM'?data.osm.byKey.has(exact):o.source==='TW'?data.tw.byKey.has(exact):Object.hasOwn(data.regional,exact)&&(data.regional[exact].sourceRow||['ARE','GMS','ISP','FKQ','PGI','SLT','CLM','SGB','ASQ','KYQ','BMQ','CLQ','SKN','MSA','INEA','BKO','SHQ','DGGM','GW','CX','EGT','GTK','AXH','DMQ','AQP','AWM','WQC','FOQ','PAC','NPI','QRY','CHQ','AFG','SA','SGU','BFC','BRE','CVC','IGN'].includes(data.regional[exact].source))
   const q=norm(o.query.trim()).split(/\s+/).filter(Boolean)
   // Long bare numbers can be MRDS IDs. Never match a suffix of another inventory's longer ID.
   const number=/^\d{8,}$/.test(exact)?new RegExp('(?:^|[^0-9])'+exact+'(?![0-9])'):null
@@ -870,6 +872,7 @@ const mineLayer=(()=>{
    if(v.fj)html+='<p class="gold">'+esc(v.position)+'</p><p>The 2024 report dates first production to June 2023 and the first gold pour to October. The USGS lists gold and silver separately.</p>'+
     link(v.fj.production,'2024 technical report · PDF 15')+'<button class="mineAction" id="tuOpen">Growth stages and fluid inclusions ↗</button>'+
     '<button class="inlineButton" data-facility-id="FJI0004">Yearbook · FJI0004 ↗</button>'
+   if(v.areaSurvey)html+=areaView.card(data,id)
    if(v.frontier)html+=frontierView.card(data,id)
    if(v.slt||v.pgi)html+=polandView.card(data,v,id)
    if(v.clm)html+=chileView.card(v,id)
@@ -1030,7 +1033,7 @@ const mineLayer=(()=>{
    html+=attr(v.arctic?'Source remark':v.swiss?'Source group or lithology':v.source==='GA'?'Map legend group':'Source commodity list',v.raw)+attr('Project',v.project)+attr('Target group',v.target)+attr('Source extract',v.extract)+attr('Operation',method)+attr('Mining period',v.source==='SGU'?'':v.years)+attr('Deposit',v.deposit)+attr('Host rocks',v.rocks)
    for(const field of new Set(v.fields?.map(t=>t[0])||[]))html+=attr(field+' minerals',v.fields.filter(t=>t[0]===field).map(t=>t[1]).join(', '))
    html+=attr(v.source==='SGU'?'Included workings':'Other names',v.aliases)+'<small>'+esc(v.locator)+'</small>'+link(v.url,v.arctic||v.swiss?'Survey download':v.source==='BRE'||v.sourceRow&&!v.url.includes('/query?')&&!v.url.includes('I1103_index')?'Source inventory':'Original record')
-   if(v.sourceRow||['GMS','ISP','FKQ','PGI','SLT','CLM','SGB','ASQ','KYQ','BMQ','CLQ','SKN','MSA','INEA','BKO','SHQ','DGGM','GW','CX','EGT','GTK','AXH','DMQ','AQP','AWM','WQC','FOQ','NPI','QRY','CHQ','AFG','NSW','PAC','SB','CVC','NSO','SA','SGU','BFC','BRE','ICPE','YTQ','ISL','NEA','GAZ','IGN','CAF','COD'].includes(v.source))html+='<br>'+link('https://syntaxswine.github.io/mineral-globe/#mine/'+id,'Link to this point')
+   if(v.sourceRow||['ARE','GMS','ISP','FKQ','PGI','SLT','CLM','SGB','ASQ','KYQ','BMQ','CLQ','SKN','MSA','INEA','BKO','SHQ','DGGM','GW','CX','EGT','GTK','AXH','DMQ','AQP','AWM','WQC','FOQ','NPI','QRY','CHQ','AFG','NSW','PAC','SB','CVC','NSO','SA','SGU','BFC','BRE','ICPE','YTQ','ISL','NEA','GAZ','IGN','CAF','COD'].includes(v.source))html+='<br>'+link('https://syntaxswine.github.io/mineral-globe/#mine/'+id,'Link to this point')
   }else if(d){
    const years=d.history.map(v=>v[0])
    html+='<em>'+esc(second||primary)+'</em><small>Facility products · '+esc(d.kind)+'</small>'+
@@ -1083,12 +1086,13 @@ const mineLayer=(()=>{
    '<input type="search" id="mineQuery" aria-label="Find a mine or mineral" placeholder="Try Antamina, Grasberg or chalcopyrite">'+
    '<div class="mineSelectors"><select id="mineGood" aria-label="Listed commodity"></select><select id="mineRegion" aria-label="Mine country or area"></select>'+
    '<select id="mineKind" aria-label="Production evidence"></select><select id="mineSame" aria-label="Selected mineral on record"></select><select id="mineFeed" aria-label="Mine inventory"></select></div>'+
-   footprintView.browse+'<button id="yrReports" class="inlineButton">2024 yearbook ↗</button><button id="worldReview" class="inlineButton">World coverage ↗</button><button id="afReview" class="inlineButton">Afghanistan · 1 km² cells ↗</button><button id="fReview" class="inlineButton">Gambia, Falklands, Caribbean and Slovak brines ↗</button><button id="plReview" class="inlineButton">Poland · extraction and Carpathian salt ↗</button><button id="clReview" class="inlineButton">Chile · mine plans and Escondida fluids ↗</button><button id="brReview" class="inlineButton">Brazil · mines and quartz fluids ↗</button><button id="shoreReview" class="inlineButton">Quarry walls and cave waters ↗</button><button id="caribReview" class="inlineButton">Caribbean quarries · volcanic brines ↗</button><button id="gulfReview" class="inlineButton">Gulf of Guinea quarries · Cameroon fluids ↗</button><button id="shReview" class="inlineButton">Saint Helena quarries · Ascension inclusions ↗</button><button id="gwReview" class="inlineButton">Guinea-Bissau · Farim and the 1990 map ↗</button><button id="cxReview" class="inlineButton">Christmas Island · quarry plans ↗</button><button id="eeReview" class="inlineButton">Estonia · annual extraction ↗</button><button id="fiReview" class="inlineButton">Finland · Åland and Pampalo ↗</button><button id="dmReview" class="inlineButton">Dominica · quarries and Antilles fluids ↗</button><button id="aqReview" class="inlineButton">Antarctica · quarries and fluids ↗</button><button id="awReview" class="inlineButton">Aruba · veins and assays ↗</button><button id="wqcReview" class="inlineButton">Coal samples · Donbas fluids ↗</button><button id="foReview" class="inlineButton">Faroe Islands · mineral growth ↗</button><button id="pacReview" class="inlineButton">Pacific · quarry register ↗</button><button id="kukReview" class="inlineButton">Bukuka · pit 18 ↗</button><button id="esReview" class="inlineButton">Spain · review 135 flagged positions ↗</button><button class="inlineButton" id="overlaps">Spain · compare 235 possible overlaps ↗</button><small id="mineHint"></small><div class="mineActions"><button class="mineAction" id="mineMap">Map results</button><button class="inlineButton" id="mineReset">Clear filters</button><span id="mineTotal"></span></div>'+
+   footprintView.browse+'<button id="yrReports" class="inlineButton">2024 yearbook ↗</button><button id="worldReview" class="inlineButton">World coverage ↗</button><button id="afReview" class="inlineButton">Afghanistan · 1 km² cells ↗</button><button id="areaReview" class="inlineButton">Island quarries, Kuwait and Urals fluids ↗</button><button id="fReview" class="inlineButton">Gambia, Falklands, Caribbean and Slovak brines ↗</button><button id="plReview" class="inlineButton">Poland · extraction and Carpathian salt ↗</button><button id="clReview" class="inlineButton">Chile · mine plans and Escondida fluids ↗</button><button id="brReview" class="inlineButton">Brazil · mines and quartz fluids ↗</button><button id="shoreReview" class="inlineButton">Quarry walls and cave waters ↗</button><button id="caribReview" class="inlineButton">Caribbean quarries · volcanic brines ↗</button><button id="gulfReview" class="inlineButton">Gulf of Guinea quarries · Cameroon fluids ↗</button><button id="shReview" class="inlineButton">Saint Helena quarries · Ascension inclusions ↗</button><button id="gwReview" class="inlineButton">Guinea-Bissau · Farim and the 1990 map ↗</button><button id="cxReview" class="inlineButton">Christmas Island · quarry plans ↗</button><button id="eeReview" class="inlineButton">Estonia · annual extraction ↗</button><button id="fiReview" class="inlineButton">Finland · Åland and Pampalo ↗</button><button id="dmReview" class="inlineButton">Dominica · quarries and Antilles fluids ↗</button><button id="aqReview" class="inlineButton">Antarctica · quarries and fluids ↗</button><button id="awReview" class="inlineButton">Aruba · veins and assays ↗</button><button id="wqcReview" class="inlineButton">Coal samples · Donbas fluids ↗</button><button id="foReview" class="inlineButton">Faroe Islands · mineral growth ↗</button><button id="pacReview" class="inlineButton">Pacific · quarry register ↗</button><button id="kukReview" class="inlineButton">Bukuka · pit 18 ↗</button><button id="esReview" class="inlineButton">Spain · review 135 flagged positions ↗</button><button class="inlineButton" id="overlaps">Spain · compare 235 possible overlaps ↗</button><small id="mineHint"></small><div class="mineActions"><button class="mineAction" id="mineMap">Map results</button><button class="inlineButton" id="mineReset">Clear filters</button><span id="mineTotal"></span></div>'+
    '<div id="mineList"></div><div class="mineActions"><button class="inlineButton" id="minePrev">← Previous</button><span id="minePage"></span><button class="inlineButton" id="mineNext">Next →</button></div></div>')
   $('viewFootprints').onclick=()=>restore({...empty(),source:'TW'})
   $('yrReports').onclick=()=>yearbookView.open(data,returnToMines)
   $('worldReview').onclick=()=>mineResearch.countries(data,returnToMines)
   $('afReview').onclick=()=>afOpen(options.asm)
+  $('areaReview').onclick=()=>areaView.open(data,'surveys',jump,directory)
   $('fReview').onclick=()=>frontierView.open(data,'sites',jump,directory)
   $('plReview').onclick=()=>polandView.open(data,'survey',jump,directory)
   $('clReview').onclick=()=>chileView.open(data,'survey',jump,directory)
@@ -1231,7 +1235,7 @@ const mineLayer=(()=>{
      context[feed.value]||'USGS status is historical. Annual figures can include estimates. A site listing alone cannot confirm recovery of each product.'
    if(!$('mineHint').textContent.includes('Source: IPIS')&&found.some(i=>data.regional[data.rows[i][7]]?.survey))
     $('mineHint').textContent+=' Source: IPIS – International Peace Information Service vzw.'
-   if(feed.value==='OSM')$('mineHint').innerHTML=osmCredit()+' · Geofabrik · 20 areas checked. Interior points only. No verified output. '+pacFile('OSM-review','22 held')
+   if(feed.value==='OSM')$('mineHint').innerHTML=osmCredit()+' · Geofabrik · 36 extracts. Shared downloads split by map interior. No verified output. '+pacFile('OSM-review','87 held')
    showPage()
   }
   function restore(o){switchFeed(o.source);query.value=o.query;good.value=o.commodity;country.value=o.region;kind.value=o.kind;same.value=o.same;feed.value=o.source;update()}
@@ -1258,6 +1262,8 @@ const mineLayer=(()=>{
  browse.onclick=async()=>{if(await ready()){note.hidden=!toggle.checked;directory()}}
  toggle.onchange=async()=>{if(!toggle.checked||await ready())filters()}
  $('record').addEventListener('click',e=>{
+  const area=e.target.closest('[data-area-study]')?.dataset.areaStudy
+  if(area)return areaView.open(data,area,jump,directory)
   const fr=e.target.closest('[data-frontier]')?.dataset.frontier
   if(fr)return frontierView.open(data,fr,jump,directory)
   const pl=e.target.closest('[data-pl]')?.dataset.pl
@@ -1363,6 +1369,8 @@ const mineLayer=(()=>{
   }
  }
  async function followMine(){
+  const areaPage=/^#areas(?:\/(surveys|fluids|history|matrix))?$/.exec(location.hash)
+  if(areaPage&&await ready())return areaView.open(data,areaPage[1]||'surveys',jump,directory)
   const fPage=/^#frontiers(?:\/(sites|brine|growth|heat))?$/.exec(location.hash)
   if(fPage&&await ready())return frontierView.open(data,fPage[1]||'sites',jump,directory)
   const plPage=/^#poland(?:\/(survey|overlap|solotvyno|growth|ions|comparison|archive))?$/.exec(location.hash)
@@ -1424,7 +1432,7 @@ const mineLayer=(()=>{
    note.hidden=!toggle.checked
    return spainView.open(data,review[1]||'ES-0414004',true)
   }
-  const id=/^#mine\/(GMS-[BC]?\d+|(?:FKQ|ISP|PGI|SLT|CLM|SGB|EGT|GTK|AXH|DMQ|AQP|AWM|WQC|FOQ|ES|QCQ|QCN|QCM|FGE|SA|SGU|BFC|BRE|CVC|PTQ|KUK|GL|LV|CAF|COD|ICPE|YTQ|PH|ISL|NEA|GAZ|IGN|TW|SB|PAC|NSW|AFG|CHQ|NPI|QRY|TTM|TLM|MUS)-\d+|KYQ-\d+|ASQ-1|BMQ-[123]|CLQ-\d+|SKN-\d+|MSA-1|INEA-[1-6]|BKO-[12]|SHQ-[1-5]|DGGM-\d+|GW-[FS]|CX-S\d+|OSM-[WR]\d+|CAN-2025-\d{3}|NS[MO]-[A-Z0-9-]+)$/.exec(location.hash)?.[1]
+  const id=/^#mine\/(GMS-[BC]?\d+|(?:ARE|FKQ|ISP|PGI|SLT|CLM|SGB|EGT|GTK|AXH|DMQ|AQP|AWM|WQC|FOQ|ES|QCQ|QCN|QCM|FGE|SA|SGU|BFC|BRE|CVC|PTQ|KUK|GL|LV|CAF|COD|ICPE|YTQ|PH|ISL|NEA|GAZ|IGN|TW|SB|PAC|NSW|AFG|CHQ|NPI|QRY|TTM|TLM|MUS)-\d+|KYQ-\d+|ASQ-1|BMQ-[123]|CLQ-\d+|SKN-\d+|MSA-1|INEA-[1-6]|BKO-[12]|SHQ-[1-5]|DGGM-\d+|GW-[FS]|CX-S\d+|OSM-[WR]\d+|CAN-2025-\d{3}|NS[MO]-[A-Z0-9-]+)$/.exec(location.hash)?.[1]
   if(id)jump(id,true)
  }
  window.addEventListener('hashchange',followMine)

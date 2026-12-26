@@ -47,7 +47,7 @@ CN,China,China,827,4,MRDS 428 · WQC 274 · ASI 51 · WU 37 · PH 29 · NEA 8,Mu
 CX,Christmas Island,Christmas Island,2,0,CX 2,Single inventory,country-list,3,0,0,0,0
 CC,Cocos (Keeling) Islands,,0,0,,No rows,country-list,0,0,0,0,0
 CO,Colombia,Colombia,687,0,MRDS 654 · LAC 17 · WQC 8 · WU 4 · PH 4,Multiple inventories,country-list,687,17,20,0,17
-KM,Comoros,,0,0,,No rows,country-list,0,0,0,0,0
+KM,Comoros,Comoros,3,0,ARE 3,Single inventory,country-list,2,0,0,0,0
 CG,Congo,Congo (Brazzaville),3,0,MRDS 2 · AFR 1,Multiple inventories,country-list,3,15,23,0,15
 CD,"Congo, The Democratic Republic of the",Congo (Kinshasa),3569,4,COD 3468 · AFR 48 · MRDS 42 · WU 11,Multiple inventories,country-list,3570,105,161,0,105
 CK,Cook Islands,Cook Islands,2,0,PAC 2,Single inventory,country-list,2,0,0,0,0
@@ -118,7 +118,7 @@ KE,Kenya,Kenya,17,0,AFR 9 · MRDS 8,Multiple inventories,country-list,16,16,20,0
 KI,Kiribati,Kiribati,2,0,PH 2,Single inventory,country-list,1,0,0,0,0
 KP,"Korea, Democratic People's Republic of","Korea, North",69,0,WQC 46 · ASI 18 · MRDS 5,Multiple inventories,country-list,67,36,43,0,36
 KR,"Korea, Republic of","Korea, South",115,0,MRDS 91 · WQC 11 · ASI 7 · NEA 6,Multiple inventories,country-list,104,33,38,0,33
-KW,Kuwait,,0,0,,No rows,country-list,0,0,0,0,0
+KW,Kuwait,Kuwait,5,0,ARE 5,Single inventory,country-list,5,0,0,0,0
 KG,Kyrgyzstan,Kyrgyzstan,31,0,NEU 24 · MRDS 5 · WU 2,Multiple inventories,country-list,31,14,21,0,14
 LA,Lao People's Democratic Republic,Laos,60,0,MRDS 38 · ASI 21 · WU 1,Multiple inventories,country-list,56,39,45,0,39
 LV,Latvia,Latvia,14,0,LV 14,Single inventory,country-list,14,33,33,14,19
@@ -161,7 +161,7 @@ NI,Nicaragua,Nicaragua,40,0,MRDS 38 · LAC 2,Multiple inventories,country-list,4
 NE,Niger,Niger,12,0,MRDS 7 · AFR 5,Multiple inventories,country-list,13,8,9,0,8
 NG,Nigeria,Nigeria,42,0,AFR 33 · MRDS 5 · WQC 4,Multiple inventories,country-list,41,81,89,0,81
 NU,Niue,Niue,2,0,PAC 2,Single inventory,country-list,2,0,0,0,0
-NF,Norfolk Island,,0,0,,No rows,country-list,0,0,0,0,0
+NF,Norfolk Island,Norfolk Island,1,0,ARE 1,Single inventory,country-list,1,0,0,0,0
 MK,North Macedonia,Macedonia,13,0,EUR 7 · MRDS 6,Multiple inventories,country-list,13,19,27,0,19
 MP,Northern Mariana Islands,Northern Mariana Islands,2,0,PH 2,Single inventory,country-list,1,0,0,0,0
 NO,Norway,Norway,71,0,MRDS 35 · EUR 34 · PH 2,Multiple inventories,country-list,58,17,19,0,17
@@ -174,7 +174,7 @@ PG,Papua New Guinea,Papua New Guinea,49,0,MRDS 36 · ASI 8 · WU 5,Multiple inve
 PY,Paraguay,Paraguay,25,0,MRDS 25,Single inventory,country-list,32,0,0,0,0
 PE,Peru,Peru,1817,2,MRDS 1356 · PE 358 · LAC 63 · WU 37 · WQC 2 · PH 1,Multiple inventories,country-list,1814,44,74,0,44
 PH,Philippines,Philippines,192,0,MRDS 155 · ASI 29 · WU 7 · WQC 1,Multiple inventories,country-list,155,84,104,0,84
-PN,Pitcairn,,0,0,,No rows,country-list,0,0,0,0,0
+PN,Pitcairn,Pitcairn,1,0,ARE 1,Single inventory,country-list,0,0,0,0,0
 PL,Poland,Poland,7399,0,PGI 7342 · EUR 37 · MRDS 14 · WU 3 · PL 1 · PH 1 · WQC 1,Multiple inventories,country-list,7381,17,26,0,17
 PT,Portugal,Portugal,882,3,PTQ 851 · MRDS 16 · EUR 12 · WU 2 · WQC 1,Multiple inventories,country-list,881,21,28,0,21
 PR,Puerto Rico,Puerto Rico,6,0,PH 6,Single inventory,country-list,517,0,0,0,0
