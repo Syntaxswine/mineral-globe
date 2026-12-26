@@ -232,7 +232,7 @@ TR,Türkiye,Turkey,197,1,MRDS 150 · MEA 44 · WU 1 · PH 1 · WQC 1,Multiple in
 UG,Uganda,Uganda,19,1,AFR 10 · MRDS 7 · PH 2,Multiple inventories,country-list,18,29,35,0,29
 UA,Ukraine,Ukraine,76,0,MRDS 29 · NEU 27 · WU 12 · WQC 5 · SLT 3,Multiple inventories,country-list,86,35,36,0,35
 AE,United Arab Emirates,United Arab Emirates,3,0,MEA 3,Single inventory,country-list,3,13,13,0,13
-GB,United Kingdom,United Kingdom,1543,628,WLS 1459 · EUR 42 · MRDS 32 · WQC 10,Multiple inventories,country-list,1512,449,455,0,449
+GB,United Kingdom,United Kingdom,144193,143194,BGP 142650 · WLS 1459 · EUR 42 · MRDS 32 · WQC 10,Multiple inventories,country-list,144162,449,455,84,365
 US,United States,United States,179368,50,MRDS 148665 · MSH 30506 · WU 169 · PH 28,Multiple inventories,country-list,178332,0,0,0,0
 UM,United States Minor Outlying Islands,United States Minor Outlying Islands,4,0,GAZ 4,Single inventory,country-list,0,0,0,0,0
 UY,Uruguay,Uruguay,218,0,MRDS 216 · LAC 2,Multiple inventories,country-list,229,8,8,0,8

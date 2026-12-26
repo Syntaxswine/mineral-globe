@@ -6,6 +6,14 @@ Spin the globe by dragging. Zoom with the wheel or two fingers. Gold dots show o
 
 [Rock Bot’s roadmap](ROADMAP.md) describes a future atlas of geological arguments, with a hypothesis workbench and linked geological, evidence and model timelines.
 
+## UK mines and the waters of the North Pennines
+
+[Inspect 449 UK yearbook decisions](https://syntaxswine.github.io/mineral-globe/#registers/gb) or go straight to [Rogerley Mine](https://syntaxswine.github.io/mineral-globe/#mine/BGP-837). The open index adds **142,650 mapped records**. Another 116,050 references remain in the [full review table](Vugg-BritPits.csv.gz). Seventeen of the 84 yearbook links carry an activity disagreement.
+
+[Compare the trapped fluids](https://syntaxswine.github.io/mineral-globe/#registers/pennines/18) at Hilton and Rogerley with Vugg's starting concentrations. The [source notes](Vugg-BritPits.md) trace 29 inclusion analyses, 47 ratios and 14 local growth observations. Eight quartz analyses report inconsistent sodium concentrations in wt% and ppm.
+
+Contains British Geological Survey materials © UKRI 2026. [BritPits index](https://www.bgs.ac.uk/datasets/britpits/) · [Open Government Licence](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/).
+
 ## Mine sites, title boundaries and fluid chemistry
 
 [Explore New Caledonia](https://syntaxswine.github.io/mineral-globe/#registers/nc) to compare 640 locations and 3,343 mining titles, including historical permits. Only 131 of those locations enter the point inventory. Three mining centres lie too close to shared title edges to assign. [Cagou pit](https://syntaxswine.github.io/mineral-globe/#registers/cagou) has a documented growth sequence but no measured inclusion salinity in this study.
@@ -162,7 +170,7 @@ Eleven surveys from **Bundesamt für Landestopografie swisstopo** and Georesourc
 
 ## Mining land and named operations
 
-[Explore satellite footprints](https://syntaxswine.github.io/mineral-globe/#footprints) or start with the [country comparison](https://syntaxswine.github.io/mineral-globe/#coverage). Tang & Werner mapped pits, waste rock, ponds and processing land. Of 74,548 original polygons, 73,913 passed our geometry and size screen. **68,607 have no public inventory position strictly inside.** Use this filter to look for gaps. One operation can have many outlines. A point just outside can still describe the same mine.
+[Explore satellite footprints](https://syntaxswine.github.io/mineral-globe/#footprints) or start with the [country comparison](https://syntaxswine.github.io/mineral-globe/#coverage). Tang & Werner mapped pits, waste rock, ponds and processing land. Of 74,548 original polygons, 73,913 passed our geometry and size screen. **68,533 have no public inventory position strictly inside.** Use this filter to look for gaps. One operation can have many outlines. A point just outside can still describe the same mine.
 
 - [Gold Ridge, Solomon Islands](https://syntaxswine.github.io/mineral-globe/#mine/SB-1) connects both USGS commodity rows to the operator’s plant coordinate. Compare the [nearby footprint](https://syntaxswine.github.io/mineral-globe/#mine/TW-17386) and two later overprints on early quartz, pyrite and gold.
 - [Guinea-Bissau](https://syntaxswine.github.io/mineral-globe/#mine/TW-57521) has a trial cut inside TW-57521. The extent of the excavation and the identity of a later reported cut remain open.
@@ -219,7 +227,7 @@ The [survey register](Vugg-islands.csv) preserves 73 references behind 36 map re
 
 [Compare source labels, map positions and yearbook records](https://syntaxswine.github.io/mineral-globe/#coverage). Of 249 countries and territories, **234** have a public inventory label, **232** have mapped interiors and **162** have 2024 yearbook listings. Kosovo has a separate supplemental row. The [country register](Vugg-country-coverage.csv) has **13** reference labels empty across all three views. **14** remain on the gap list after the [boundary review](Vugg-IGN-boundaries.csv) rules out the apparent Monaco point. No area is marked complete.
 
-[Search the 2024 USGS yearbook](https://syntaxswine.github.io/mineral-globe/#yearbook) by company, locality, commodity or facility ID. [7,964 commodity entries](Vugg-Yearbook.csv) cover 6,380 IDs. Two have reviewed positions in [Greenland](Vugg-Greenland.csv), 14 in [Latvia](Vugg-Latvia.csv), one at [Gold Ridge](https://syntaxswine.github.io/mineral-globe/#mine/SB-1) and one at [Tuvatu](https://syntaxswine.github.io/mineral-globe/#mine/PAC-7). Four have [Trinidad application references](Vugg-Trinidad-notices.csv). [Kumtor](https://syntaxswine.github.io/mineral-globe/#registers/kumtor) now has a checked mine area. [New Caledonia](https://syntaxswine.github.io/mineral-globe/#registers/nc) has 11 reviewed operation-level links. The other 6,346 remain unplaced in this inventory. Compare [2,228 map exceptions](Vugg-point-review.csv) with the [selection and location rules](Vugg-methods.md#world-coverage-by-source-label).
+[Search the 2024 USGS yearbook](https://syntaxswine.github.io/mineral-globe/#yearbook) by company, locality, commodity or facility ID. [7,964 commodity entries](Vugg-Yearbook.csv) cover 6,380 IDs. Two have reviewed positions in [Greenland](Vugg-Greenland.csv), 14 in [Latvia](Vugg-Latvia.csv), one at [Gold Ridge](https://syntaxswine.github.io/mineral-globe/#mine/SB-1) and one at [Tuvatu](https://syntaxswine.github.io/mineral-globe/#mine/PAC-7). Four have [Trinidad application references](Vugg-Trinidad-notices.csv). [Kumtor](https://syntaxswine.github.io/mineral-globe/#registers/kumtor) now has a checked mine area. [New Caledonia](https://syntaxswine.github.io/mineral-globe/#registers/nc) has 11 reviewed operation-level links. [BritPits](Vugg-BritPits.md) provides 84 UK placements. The other 6,262 remain unplaced in this inventory. Compare [2,228 map exceptions](Vugg-point-review.csv) with the [selection and location rules](Vugg-methods.md#world-coverage-by-source-label).
 
 [Inspect Ivigtut’s 17 fluid groups](https://syntaxswine.github.io/mineral-globe/#ivigtut). Quartz overgrew siderite fragments, but we cannot link that event to a specific leachate. The [reported concentrations](Vugg-Ivigtut.csv) depend on average salinity. The indexed table is preserved for checking against the original PDF, which remains unavailable locally.
 
@@ -314,7 +322,7 @@ Open **Check precursor broths** and pick a scenario. Every initial field has a f
 
 ## Coverage
 
-The public snapshot includes **345,970 mine and quarry records**, of which **166,601** carry an identified geographic label other than United States, including separately listed territories. One has no country. Survey coverage is uneven. Records can overlap across inventories. An abandoned or historic working may lack evidence of production. Blank commodities and dates remain unknown.
+The public snapshot includes **488,620 mine and quarry records**, of which **309,251** carry an identified geographic label other than United States, including separately listed territories. One has no country. Survey coverage is uneven. Records can overlap across inventories. An abandoned or historic working may lack evidence of production. Blank commodities and dates remain unknown.
 
 There are **280 reviewed growth observations across 134 mineral pairs and 52 records**. Each arrow has a local scope. A plus sign leaves the order unresolved. Some claims share a source passage. The 529 growth links include 245 rows with an identifiable host stage. Trapping can occur after host growth. No simulator recipes were changed.
 

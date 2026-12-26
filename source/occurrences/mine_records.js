@@ -1,7 +1,7 @@
 // One geographical reference, a map sheet, a licence and a reporting unit are different things.
 const recordView=(()=>{
  const repo='https://github.com/Syntaxswine/mineral-globe/blob/main/Vugg-'
- const titles={kg:'Kyrgyz licences',kumtor:'Kumtor',fluid:'Inclusion gas',growth:'Gold textures',us:'MSHA',nc:'New Caledonia',cagou:'Cagou growth',dzhida:'Dzhida fluids',coasts:'Quarry histories'}
+ const titles={kg:'Kyrgyz licences',kumtor:'Kumtor',fluid:'Inclusion gas',growth:'Gold textures',us:'MSHA',nc:'New Caledonia',cagou:'Cagou growth',dzhida:'Dzhida fluids',gb:'UK yearbook',pennines:'Pennine fluids',coasts:'Quarry histories'}
  const go=(k,l,on=false)=>'<button class="inlineButton" data-shelf="'+esc(k)+'" aria-pressed="'+on+'">'+esc(l)+'</button>'
  const pick=(id,label,pairs,v='')=>'<label>'+label+'<select id="'+id+'">'+pairs.map(([key,t])=>'<option value="'+esc(key)+'"'+(v===key?' selected':'')+'>'+esc(t)+'</option>').join('')+'</select></label>'
  const options=v=>[...new Set(v)].sort().map(t=>[t,t])
@@ -244,6 +244,91 @@ const recordView=(()=>{
  function stages(d,site){
   return d.growth.filter(r=>r.deposit===site).map(r=>'<article><small>'+esc(r.id+' · '+r.evidence)+'</small><b>'+esc(r.earlier)+' → '+esc(r.later)+'</b><p>'+esc(r.observation)+'</p>'+link(r.url,'PDF '+r.page+' · '+r.anchor)+'</article>').join('')
  }
+ function britain(d,focus){
+  const rows=Object.values(d.book),current=d.book[focus]||d.book.GBR0030
+  const risk=r=>r.site&&r.status==='Assumed active'&&r.bgs_status!=='Active'
+  const book='https://www.bgs.ac.uk/mineralsuk/download/directory-of-mines-and-quarries-2020/?wpdmdl=486'
+  $('shBody').innerHTML='<h3>BritPits · does the yearbook identify the working?</h3>'+
+   '<p>264,550 service entries reduce to 258,700 BGS references. The mine directory maps 142,650 with working names or reviewed links. '+fmt(d.stats['context only'])+' names need more context, '+fmt(d.stats['other use'])+' suggest other uses and '+fmt(d.stats['check jurisdiction or shoreline'])+' need a shoreline or jurisdiction check.</p>'+
+   '<small>'+esc(d.credit)+' · '+link('https://www.bgs.ac.uk/datasets/britpits/','Open index')+' · '+link('https://github.com/Syntaxswine/mineral-globe/raw/main/Vugg-BritPits.csv.gz','All references · CSV.gz')+'</small>'+
+   '<p>Check all 449 UK yearbook IDs. The 84 placements match a name, settlement, operator and directory grid. A change of status does not erase a location.</p>'+
+   '<div id="shFilters">'+query('Name, operator, product, BGS or USGS ID')+
+   pick('shGate','Link evidence',[['','All decisions'],['risk','Assumed active but index differs'],...options(rows.map(r=>r.decision))])+'</div>'+box+
+   '<p>'+link(repo+'British-yearbook.csv','Review table')+'</p>'
+  list(rows,(r,q)=>normalize(Object.values(r).join(' ')).includes(q)&&(!$('shGate').value||($('shGate').value==='risk'?risk(r):$('shGate').value===r.decision)),
+    r=>r.yearbook_name+' · '+r.facility,r=>{
+     const ids=r.grid_references.split('|').filter(Boolean)
+     const page=r.pdf_page||r.directory_checks.split('.')[0]
+     return '<h3>'+esc(r.yearbook_name)+'</h3><p>'+esc(r.operator)+'<br>'+esc(r.commodity.replaceAll('|',' · '))+'</p>'+
+      '<p>'+esc(r.facility+' · '+r.status)+' · '+link('https://doi.org/10.5066/P1KEQASH','USGS 2024')+'</p>'+
+      '<small>'+esc(r.entry_ids.replaceAll('|',' · '))+'</small>'+
+      '<h3>'+esc(r.decision)+'</h3><p>'+fmt(r.index_name_count)+' normalized index name matches · '+ids.length+' candidate references in printed grid cells</p>'+
+      (ids.length?'<p>BGS '+esc(ids.join(' · '))+'</p>':'')+
+      (page?link(book+'#page='+page,'2020 directory · PDF page.column '+r.directory_checks.replaceAll('|',', ')):'')+
+      (r.site?'<p>'+esc(r.operator_check)+' · '+(r.grid_cell_m===1?'Irish grid pair agrees exactly':'Inside the printed 100 m grid square')+'</p>'+
+          '<p class="'+(risk(r)?'gold':'')+'">BGS · '+esc(r.bgs_status)+'<br>USGS · '+esc(r.status)+'</p>'+
+          (risk(r)?'<small>Check the dates and operating reports before inferring activity.</small>':'')+go('map/'+r.site,'Open '+r.site+' ↗'):'<p>Location held. A missing exact match can reflect another spelling or edition.</p>')+
+      (r.facility==='GBR0030'?go('pennines/17','Compare Rogerley inclusions ↗'):'')
+    },current)
+ }
+ function pennineChart(d,site){
+  const pts=d.ratios.filter(r=>!site||r.sample===site)
+  const colors={NQ1011:'#82d7cb',NQ1040:'#acbcff'}
+  const px=v=>v===0?51:85+50*Math.log10(v/.001)
+  const txt=(x,y,t,c='#c4d5df')=>'<text x="'+x+'" y="'+y+'" font-size="10" fill="'+c+'" text-anchor="middle">'+esc(t)+'</text>'
+  const groups=['Mg','Mn','Fe','Cu','Zn','Sr','Ba','Pb']
+  const keys=[0,.001,.01,.1,1,10]
+  let svg=keys.map(v=>txt(px(v),16,String(v))+'<path d="M'+px(v)+' 23v200" stroke="#97b8c14a"/>').join('')
+  let rows='',inside=[],high=[],low=[]
+  groups.forEach((element,j)=>{
+   const y=37+24*j,A=pts.filter(t=>t.element===element),v=A.map(r=>r.observed_ratio),x=A[0]?.model_ratio
+   svg+=txt(19,y+3,element+'/K')+'<path d="M43 '+y+'H292" stroke="#97b8c126"/>'
+   if(!v.length)return
+   const a=Math.min(...v),b=Math.max(...v)
+   ;(x<a?low:x>b?high:inside).push(element)
+   svg+='<path d="M'+px(a)+' '+y+'H'+px(b)+'" stroke="#badacf" stroke-width="1.8"/>'+
+    A.map(r=>'<circle cx="'+px(r.observed_ratio)+'" cy="'+(y+(r.sample==='NQ1011'?3:-3))+'" r="2.8" fill="'+colors[r.sample]+'"><title>Row '+r.row+' · '+r.observed_ratio+'</title></circle>').join('')+
+    '<path d="M'+px(x)+' '+(y-5)+'l5 5-5 5-5-5Z" fill="#ffcf62"><title>Model · '+x+'</title></path>'
+   const f=n=>Number(n.toPrecision(3))
+   rows+='<tr><th>'+element+'/K</th><td>'+v.length+'</td><td>'+f(a)+(a===b?'':'–'+f(b))+'</td><td>'+f(x)+'</td></tr>'
+  })
+  return '<p><span style="color:#acbcff">● Hilton</span> · <span style="color:#82d7cb">● Rogerley</span> · <span style="color:#ffcf62">◆ Vugg</span></p>'+
+    '<svg viewBox="0 0 310 224" role="img" aria-label="Fluorite inclusion mass ratios relative to potassium and model values. See the table for values." style="width:100%;display:block;background:#11232e">'+svg+'</svg>'+
+    '<small>Log scale with zero shown separately. Each dot uses two numbers from one analysis. Lines span the observations, without error bars.</small>'+
+    '<table><tr><th>Ratio</th><th>n</th><th>Observed</th><th>Vugg</th></tr>'+rows+'</table>'+
+    (inside.length?'<p>Model inside the observed span · '+inside.join(', ')+'</p>':'')+
+    '<p>Model above · '+high.join(', ')+'<br>Model below · '+low.join(', ')+'</p>'+
+    '<small>All relative to K. Non-detections and interference are omitted. A range can span a model value without a close individual match. The analyses do not identify the initial fluid or a reaction path.</small>'
+ }
+ function pennines(focus){
+  const d=pennineStudy,rows=d.samples
+  const cite=(page,text)=>link(d.pdf+'#page='+page,text)
+  const tr=(key,val)=>'<tr><th>'+esc(key)+'</th><td>'+esc(String(val))+'</td></tr>'
+  const amount=v=>v==='n.d.'?'not detected':v==='n.a.'?'not analysed':v.startsWith('m.i')?'matrix interference':v+' ppm'
+  $('shBody').innerHTML='<h3>North Pennines · trapped fluids</h3>'+
+   '<p>Bouch et al. · 29 laser ablation analyses. Select a table row to compare its sodium conversion and trace metals. An ordinal identifies the printed row. No crystal generation or individual droplet ID is supplied.</p>'+
+   '<div id="shFilters">'+query('Sample, host or mine')+pick('shGate','Evidence',[['','All rows'],['problem','Sodium basis differs'],['Fluorite','Fluorite · compare recipe'],['Quartz','Quartz'],['Barite','Barite']])+'</div>'+box+
+   '<h3>Does the recipe fit either mine?</h3>'+pick('pnSite','Fluorite population',[['','Both mines · eight rows'],['NQ1040','Hilton · five rows'],['NQ1011','Rogerley · three rows']])+'<div id="pnChart"></div>'+
+   '<p>Next test · measure potassium and metals in growth zones with known order at each mine. This could distinguish an earlier fluid from later mixing.</p>'+
+   '<h3>Growth textures at separate sites</h3><p>Repeated cycles can reverse a local order. The images have no demonstrated link to the individual analytical rows.</p>'+
+   [...new Set(d.growth.map(g=>g.site))].map(name=>'<details><summary>'+esc(name)+'</summary>'+d.growth.filter(g=>g.site===name).map(g=>'<article><b>'+esc(g.previous+' → '+g.next)+'</b><p>'+esc(g.note)+'</p>'+cite(g.caption,'Caption '+g.figure)+' · '+cite(g.plate,'Plate '+g.figure)+'</article>').join('')+'</details>').join('')+
+   '<p>'+link(repo+'Pennine-fluids.csv','Measurements')+' · '+link(repo+'Pennine-growth.csv','Textures')+' · '+link(repo+'Pennine-ratios.csv','Ratios')+'</p>'
+  $('pnSite').onchange=()=>{$('pnChart').innerHTML=pennineChart(d,$('pnSite').value)}
+  $('pnSite').onchange()
+  list(rows,(r,q)=>normalize([r.sample,r.host,r.locality,r.sample==='NQ1011'?'Rogerley':''].join(' ')).includes(q)&&(!$('shGate').value||($('shGate').value==='problem'?r.basis_conflict:r.host===$('shGate').value)),
+    r=>'Row '+r.row+' · '+r.sample+' · '+r.host,r=>{
+     const ratios=d.ratios.filter(t=>t.row===r.row)
+     return '<h3>'+esc(r.locality+' · '+r.host)+'</h3>'+cite(22,'Table 3 · row '+r.row)+' · '+cite(6,'Method')+
+     '<p>193 nm laser · Agilent 7500c ICP-MS'+(r.reaction_cell?' · starred reaction cell run':'')+'. The authors estimated sodium by microthermometry and used it to calibrate the other elements.</p>'+
+     (r.sample==='NQ1011'?'<p>Table 1 spells this Rogerley. The study grid is about 376 m from the mine index point and 85 m from a quarry point. Neither locates the specimen.</p>'+cite(20,'Table 1')+go('gb/GBR0030','Rogerley yearbook ↗')+go('map/BGP-5940','Nearby quarry ↗'):'')+
+     '<h3>Check the Na/K mass ratio</h3><table>'+tr('Sodium wt%',r.Na_wt_pct)+tr('Printed estimate',fmt(r.Na_ppm)+' ppm')+tr('wt% × 10,000',fmt(r.from_wt_ppm)+' ppm')+tr('Printed Na/K',r.Na_K)+tr('From printed ppm',r.printed_ppm_over_K)+tr('From wt%',r.wt_ppm_over_K)+'</table>'+
+     (r.basis_conflict?'<p class="gold">All eight Small Cleugh rows agree with 77,500 ppm within ratio rounding. Each printed estimate is 75,000 ppm. Calibration remains uncertain. No values rescaled.</p>':'')+
+     '<table>'+d.elements.map(k=>tr(k,amount(r[k]))).join('')+'</table>'+
+     (r.host==='Fluorite'?'<h3>Reactivated fluorite vein</h3><p>A regional comparison to the archived Vugg starting values. Same-row ratios to K cancel a shared concentration scale. Timing, evolution and trapping remain unresolved.</p>'+
+       '<table><tr><th>Ratio</th><th>Inclusion</th><th>Model</th></tr>'+ratios.map(t=>'<tr><th>'+t.element+'/K</th><td>'+Number(t.observed_ratio.toPrecision(4))+'</td><td>'+Number(t.model_ratio.toPrecision(4))+'</td></tr>').join('')+'</table>'+
+       '<small>Numerical pairs only. '+link(repo+'broth-audit.csv','Initial values · '+d.revision.slice(0,7))+'</small>':'<p>This host is outside the fluorite comparison.</p>')
+    },rows[(+focus||17)-1])
+ }
  function cagou(d){
   $('shBody').innerHTML='<h3>Cagou · formerly pit 207</h3><p>The authors locate a collapse breccia at this pit on Koniambo. The centre marker is a reference for the mining operation only.</p>'+go('nc/NCM-26','Koniambo centre and title ↗')+
    link(d.cagouURL+'#page=7','Figure 3 · pit and former number')+stages(d,'Cagou')+
@@ -273,7 +358,9 @@ const recordView=(()=>{
   const [area,...tail]=key.split('/')
   const focus=tail.join('/')
   display('Mines, licences and analytical records','<style>#shBook{overflow-wrap:anywhere}#shBook article{border-top:1px solid #8dcabc52;padding:10px 0;margin-top:10px}#shBook small,#shBook select,#shBook input{display:block;margin:6px 0}#shBook input,#shBook select{padding:7px;width:100%;min-width:0}#shBook summary{cursor:pointer}#shBook nav{display:flex;flex-wrap:wrap;gap:4px;margin:10px 0}#shBook button[aria-pressed=true]{color:#ffd888;border-color:#ffd888}#shBook table{font-size:12px;width:100%;text-align:left;margin:10px 0;border-collapse:collapse}#shBook tr{border-bottom:1px solid #92acb73b}#shBook td,#shBook th{padding:5px 2px}#shBook th{color:#a1ddd6}</style><section id="shBook">'+go('back','← Mine directory')+
-   '<nav>'+Object.entries(titles).map(([k,t])=>go(k,t,k===area)).join('')+'</nav><div id="shBody"></div><p>'+link(repo+(['nc','cagou','coasts','dzhida'].includes(area)?'Coasts':'Registers')+'.md','Methods and limits')+'</p></section>')
+   '<nav>'+Object.entries(titles).map(([k,t])=>go(k,t,k===area)).join('')+'</nav><div id="shBody"></div><p>'+link(repo+(['gb','pennines'].includes(area)?'BritPits':['nc','cagou','coasts','dzhida'].includes(area)?'Coasts':'Registers')+'.md','Methods and limits')+'</p></section>')
+  if(area==='gb')britain(data.british,focus)
+  if(area==='pennines')pennines(focus)
   if(area==='nc')ncView(data.coasts.nc,focus)
   if(area==='cagou')cagou(data.coasts)
   if(area==='coasts')coasts(data.coasts)

@@ -32,6 +32,7 @@ if(waters.length!==60||tsumeb.rows.length!==12||tsumeb.revision!==require('./sal
 if(selenite.revision!==tsumeb.revision||selenite.groups.length!==6||selenite.groups.some(g=>g.rows.length!==4))throw Error('Incomplete selenite comparison')
 const script=[
   '(async function(){',
+  'const pennineStudy='+JSON.stringify(JSON.parse(read('../../Vugg-Pennine-study.json')))+';',
   'const publicAtlas='+publicBuild+';',
   'const mediationData='+JSON.stringify(mediation)+';',
   'const seleniteData='+JSON.stringify(selenite)+';',
@@ -51,7 +52,7 @@ const script=[
 new Function(script)
 if(!nav||!intro.includes('id="map"')||scene.includes('setupHeat()'))throw Error('Unexpected parent template')
 let panel=read('panel.html').replace('<!--NAV-->',nav).replace('<!--CC-BY-->',base64('mrt-attribution.png'))
-if(publicBuild)panel=panel.replace('350,442','345,970').replace('171,073','166,601')
+if(publicBuild)panel=panel.replace('493,092','488,620').replace('313,723','309,251')
  .replace(/<a href="https:\/\/data\.ontario\.ca.*?covers selected producer categories\./,'Bulk BC, Ontario and Nordic inventories are excluded from this public edition.')
  .replace(/<p>Green squares.*?<\/p>/,'<p>Green squares mark regional mine records. BC growth reviews use approximate reference positions and source links.</p>')
  .replace(/Nordic data from .*?breakdown assumed\. /,'').replace(/Nordic data from .*?tonnages\. /,'')

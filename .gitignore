@@ -386,6 +386,14 @@
 !/Vugg-Brunei.md
 !/source/occurrences/survey_coasts.py
 !/source/occurrences/check_coasts.py
+!/source/occurrences/britpits.py
+!/source/occurrences/check_britpits.py
+!/source/occurrences/pennine_fluids.py
+!/Vugg-BritPits.csv.gz
+!/Vugg-British-yearbook.csv
+!/Vugg-BritPits.md
+!/Vugg-Pennine-*.csv
+!/Vugg-Pennine-study.json
 !/Vugg-Coasts.md
 !/Vugg-Wallis-review.csv
 !/Vugg-NC-sites.csv

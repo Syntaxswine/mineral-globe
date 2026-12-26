@@ -14,8 +14,8 @@ source='2024MYBv3_Facilities_table.csv'
 units='ne-units.zip'
 folder=Path('literature/greenland')
 doi='https://doi.org/10.5066/P1KEQASH'
-import survey_coasts
-placements={**survey_coasts.MATCHES,'KGZ0018':'KTR-1','FJI0004':'PAC-7','SLB0002':'SB-1','GRL0001':'GL-1','GRL0003':'GL-2',**latvia.placements,**island_licences.PLACEMENTS}
+import survey_coasts, britpits
+placements={**britpits.PLACED,**survey_coasts.MATCHES,'KGZ0018':'KTR-1','FJI0004':'PAC-7','SLB0002':'SB-1','GRL0001':'GL-1','GRL0003':'GL-2',**latvia.placements,**island_licences.PLACEMENTS}
 # Local codes are deterministic and only link within this edition.
 fields={
  'entry':'Global Entry','facility':'USGS Facility ID','country':'Country (Short Form) or Locality',

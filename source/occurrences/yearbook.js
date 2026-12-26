@@ -55,7 +55,7 @@ const yearbookView=(()=>{
     (d.code==='LV'?'<p>'+esc(data.latvia[d.facility])+'</p>'+link(docs+'Vugg-Latvia.csv','Latvia review'):'')+
     (d.site==='PAC-7'?'<p>Property centre from the 2024 technical report · no pit or sample coordinates</p>':'')+
     (d.site==='SB-1'?'<p>Plant reference only · separate from the pit locations</p>':'')+
-    (d.site?'<button class="mineAction" data-yearsite="'+d.site+'">Reviewed area on globe ↗</button>':'<small>'+(data.islandReviews[d.facility]?'Reviewed · unplaced':d.code==='LV'?'Reviewed · unresolved':'Position unreviewed')+' · no pin from this listing</small>')+
+    (d.site?'<button class="mineAction" data-yearsite="'+d.site+'">Reviewed area on globe ↗</button>':'<small>'+(data.islandReviews[d.facility]?'Reviewed · unplaced':d.code==='GB'?esc(data.british.book[d.facility].decision):d.code==='LV'?'Reviewed · unresolved':'Position unreviewed')+' · no pin from this listing</small>')+
     '<details><summary>Source entries · '+list.length+'</summary>'+list.map(r=>
      '<div class="ybReceipt"><strong>'+join([r.entry,'CSV record '+r.record])+'</strong>'+
      '<p>'+join([r.group,r.commodity,r.type,r.phase,r.form,r.descriptor])+'</p>'+

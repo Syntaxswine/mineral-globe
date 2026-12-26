@@ -470,3 +470,8 @@ label{min-height:24px;font-size:14px}label i{width:10px;height:10px;border-radiu
 .foLegend span:first-child{color:#76dcca}
 .foLegend span:nth-child(2){color:#ffbb80}
 #record svg.osmSketch{display:block;width:min(260px,100%);height:auto;stroke:none;margin:10px auto}
+#pnChart svg{height:auto;max-width:480px;margin:10px auto;stroke:none;fill:none;pointer-events:auto}
+#coverage #pnChart table,#coverage #shDetail table{min-width:0;width:100%}
+@media(max-width:600px){
+ #coverage #pnChart :is(th,td),#coverage #shDetail :is(th,td){font-size:12px;padding:6px 3px;overflow-wrap:anywhere}
+}

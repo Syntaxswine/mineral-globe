@@ -55,7 +55,9 @@ def verify(data,rows,table,manifest):
         ('1','5','22','wt% NaCl equivalent'),('1','','0.82','g/cm³'),
         ('3','6.5','9.5','NaCl equivalent'),('3','160','240','°C')]
     assert a['mt']['pairs']==a['mt']['valid']==63 and a['mt']['max_delta']<1e-6
-    assert all(t['url'].startswith('https://www.um.edu.mt/') for t in data['regional'].values() if t['country']=='Malta')
+    # The common point row carries geography even for compact inventories.
+    malta=[t for k,t in data['regional'].items() if rows[k][3]=='Malta']
+    assert malta and all(t['country']=='Malta' and t['url'].startswith('https://www.um.edu.mt/') for t in malta)
 
 def sources(table):
     import shapely as sh

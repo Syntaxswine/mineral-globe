@@ -34,6 +34,7 @@ const reviewBroths=(()=>{
    '<div class="reviewTop"><select id="recipeChoice" aria-label="Vugg scenario"></select><select id="recipeFilter" aria-label="Filter findings"></select></div>'+
    '<div class="netActions"><strong>'+esc(current.scope)+'</strong><span>'+scoped+' of '+all.length+' fields with local or regional inclusion data</span></div>'+
    '<div class="netActions"><button id="saltOpen" class="inlineButton">Salinity units · all 41 scenarios ↗</button><span>'+(!sal.explicit?'Inherited · ':'')+sal.baseline.ppt+'‰ → '+sal.baseline.wt+' wt% · '+esc(sal.finding)+'</span></div>'+
+   (id==='reactivated_fluorite_vein'?'<p>New regional evidence supplements this archived audit. Compare eight fluorite analyses before reading the older field classifications.</p><button class="cleftOpen" id="pnBroth">North Pennines · compare metals to K ↗</button>':'')+
    (id==='grimsel_alpine_cleft'?'<button class="cleftOpen" id="grimselOpen">Compare the three clefts · chemistry, pressure and salinity →</button>':'')+
    '<details><summary>Model anchor · '+esc(id)+'</summary><p>'+esc(s.anchor)+'</p><small>Target hosts · '+esc(s.expects_species?.map(label).join(', ')||'None specified')+'</small></details>'+
    '<div class="recipeLayout"><section id="recipeList" aria-label="Initial fields"></section><section id="recipeDetail" aria-live="polite"></section></div>'+
@@ -89,6 +90,7 @@ const reviewBroths=(()=>{
   render(shown.find(r=>r.field===field)||shown[0])
   for(const b of document.querySelectorAll('[data-mine-ref]'))b.onclick=()=>mineLayer.jump(b.dataset.mineRef)
   $('saltOpen').onclick=()=>showSalinity(id,()=>open(id,field,filter))
+  if($('pnBroth'))$('pnBroth').onclick=()=>mineLayer.openRegisters('pennines/18')
   if($('grimselOpen'))$('grimselOpen').onclick=()=>grimselView(['T_C','pressure_kbar'].includes(field)?'path':field==='salinity'?'salt':'ratio','all','Z1',()=>open(id,field,filter))
   if(route)$('brothPath').onclick=()=>walk(route,0,()=>open(id,field,filter))
  }
