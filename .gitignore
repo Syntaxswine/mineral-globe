@@ -307,6 +307,9 @@
 !/Vugg-Timor-areas.csv
 !/Vugg-St-Julien.csv
 !/Vugg-Island-review.csv
+!/Vugg-island-cases.md
+!/Vugg-island-cases.csv
+!/source/occurrences/check_island_cases.py
 !/source/occurrences/island_licences.py
 !/source/occurrences/check_island_licences.py
 !/source/occurrences/faroes.py

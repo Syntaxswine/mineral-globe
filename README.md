@@ -6,6 +6,10 @@ Spin the globe by dragging. Zoom with the wheel or two fingers. Gold dots show o
 
 [Rock Bot’s roadmap](ROADMAP.md) describes a future atlas of geological arguments, with a hypothesis workbench and linked geological, evidence and model timelines.
 
+## Water in the quarry
+
+[Read the Cayman and Bermuda case notes](Vugg-island-cases.md). A field visit found machinery working beside water. A closed excavation at the same pond also held water. Follow the difference through 23 source locators, three proposals, overlapping parcels and a depot that retained its quarry name after extraction stopped. These cases add no map points.
+
 ## Eastern Caribbean
 
 [Follow two conflicting Indian Castle quarry numbers](https://syntaxswine.github.io/mineral-globe/#caribbean) from the field map to the two island supply tables. [Inspect 22 mapped quarry areas](https://syntaxswine.github.io/mineral-globe/#caribbean/land) on Grenada, Saint Lucia and Saint Vincent or [trace sand mining in Lower Belham Valley](https://syntaxswine.github.io/mineral-globe/#caribbean/valley). These sources add **34 entries at 35 positions**. No individual excavation count follows from a mapped patch, paired marks or a valley shared by several firms.
