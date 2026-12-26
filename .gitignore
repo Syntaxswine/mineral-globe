@@ -55,6 +55,11 @@
 !/Vugg-Aruba-survey.csv
 !/Vugg-Aruba-lots.csv
 !/Vugg-Aruba-shipments.csv
+!/Vugg-Polar-*.csv
+!/source/occurrences/polar_quarries.py
+!/source/occurrences/ice_register.py
+!/source/occurrences/polar_quarries.js
+!/source/occurrences/check_polar.py
 !/source/occurrences/aruba.py
 !/source/occurrences/aruba_scan.py
 !/source/occurrences/aruba.js

@@ -6,7 +6,7 @@ AS,American Samoa,,0,0,,No rows,country-list,0,0,0,0,0
 AD,Andorra,Andorra,1,1,GAZ 1,Single inventory,country-list,1,0,0,0,0
 AO,Angola,Angola,14,0,AFR 8 · MRDS 5 · PH 1,Multiple inventories,country-list,14,26,26,0,26
 AI,Anguilla,,0,0,,No rows,country-list,0,0,0,0,0
-AQ,Antarctica,,0,0,,No rows,country-list,0,0,0,0,0
+AQ,Antarctica,Antarctica,11,0,AQP 11,Single inventory,country-list,10,0,0,0,0
 AG,Antigua and Barbuda,Antigua and Barbuda,1,0,MRDS 1,Single inventory,country-list,1,0,0,0,0
 AR,Argentina,Argentina,1047,0,MRDS 1022 · LAC 14 · WU 10 · PH 1,Multiple inventories,country-list,1030,35,48,0,35
 AM,Armenia,Armenia,23,0,NEU 12 · MRDS 7 · WQC 4,Multiple inventories,country-list,22,7,14,0,7

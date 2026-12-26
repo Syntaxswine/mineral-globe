@@ -357,6 +357,24 @@ label{min-height:24px;font-size:14px}label i{width:10px;height:10px;border-radiu
 #trGroups details{padding:6px 0}
 #trSelect{max-width:100%}
 
+#aqPanel{font-variant-numeric:tabular-nums;line-height:1.55;overflow-wrap:anywhere}
+#aqPanel article{border-top:1px solid #3b5664;padding:9px 0}
+#aqPanel p{margin:6px 0 10px}
+#aqPanel small{display:block;color:#b5cfd8}
+#aqPanel summary{cursor:pointer;color:#9cdbec}
+#aqPanel .inlineButton{margin-right:8px}
+.aqSpread{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px;margin-bottom:12px}
+#aqPanel svg{width:100%;height:auto;display:block;background-color:#102834;stroke:none;fill:none;pointer-events:auto}
+#aqPanel b{letter-spacing:normal;text-transform:none;font-size:inherit}
+#aqSketch{background-image:linear-gradient(#31505d66 1px,transparent 1px),linear-gradient(90deg,#31505d66 1px,transparent 1px);background-size:20% 18%;border:1px solid #436776}
+#aqSketch polygon{fill:#376979;stroke:#8cd9e1;stroke-width:6}
+#aqSketch g{cursor:pointer}
+#aqSketch .lead polygon{fill:none;stroke-dasharray:16 8}
+#aqSketch .lit polygon,#aqSketch g:hover polygon{fill:#94672f;stroke:#ffd78e}
+#aqSketch text{font:600 45px system-ui;text-anchor:middle;paint-order:stroke;stroke:#102834;stroke-width:10;fill:white}
+#aqBars{max-width:520px;margin:0 auto}
+#aqBars text{text-anchor:middle;fill:#e4f3f7;font:10px system-ui}
+@media(max-width:560px){.aqSpread{display:block}#aqSketch{max-width:245px;margin:auto}#aqPanel .awTabs{gap:3px}}
 #awPanel{overflow-wrap:anywhere;line-height:1.55;font-variant-numeric:tabular-nums}
 .awTabs{display:flex;flex-wrap:wrap;gap:5px;margin:8px 0 12px}
 .awTabs button[aria-pressed=true]{color:#ffe6a1;border-bottom:1px solid currentColor}

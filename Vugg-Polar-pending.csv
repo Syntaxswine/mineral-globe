@@ -1,0 +1,10 @@
+﻿label,area_m2,volume_m3,limit,locator,source,sketch
+Twin Lake Expansion,,,Historical map label without its own Table 4-1 row. Do not merge into GR-3.,Fig. 5-1,https://documents.ats.aq/EIES/EIA/02309enMCST2101_IEE.pdf#page=9,"717,499 727,480 753,467 784,466 854,488 878,516 874,541 831,563 783,550 727,524"
+Davis quarry,,,Historical extraction on Heidemann Bay confirmed. Need georeferenced face. No station proxy.,1996 plan and 2006 §2.3 · Figs. 1–2,https://documents.ats.aq/EIES/EIA/9241enIEE_Australia_Quarrying_Davis_Casey_2006.pdf#page=10,
+Casey GPS,,,"D. Wilkins, AADC · CC BY 4.0. 10 Feb 2013 bounds only, S 66.282–66.281, E 110.519–110.521. Face vertices unavailable here.",10.4225/15/59d1ba52473f7 · geo.box,https://data.aad.gov.au/metadata/records/fulldisplay/casey_quarry_feb2013,
+Boulder Clay 1,18000,15750,Proposed source area. Require site-specific extraction evidence.,MZS Final CEE · p. 39 §2.4.5 Table 2.6 row 1,https://documents.ats.aq/EIA/01877enFINAL_CEE.pdf#page=63,
+Boulder Clay 2,80000,70000,Proposed source area. Require site-specific extraction evidence.,MZS Final CEE · p. 39 §2.4.5 Table 2.6 row 2,https://documents.ats.aq/EIA/01877enFINAL_CEE.pdf#page=63,
+Boulder Clay 3,60000,52500,Proposed source area. Require site-specific extraction evidence.,MZS Final CEE · p. 39 §2.4.5 Table 2.6 row 3,https://documents.ats.aq/EIA/01877enFINAL_CEE.pdf#page=63,
+Boulder Clay 4,70000,61250,Proposed source area. Require site-specific extraction evidence.,MZS Final CEE · p. 39 §2.4.5 Table 2.6 row 4,https://documents.ats.aq/EIA/01877enFINAL_CEE.pdf#page=63,
+Boulder Clay 5,25000,21875,Proposed source area. Require site-specific extraction evidence.,MZS Final CEE · p. 39 §2.4.5 Table 2.6 row 5,https://documents.ats.aq/EIA/01877enFINAL_CEE.pdf#page=63,
+Boulder Clay 6,35000,30625,Proposed source area. Require site-specific extraction evidence.,MZS Final CEE · p. 39 §2.4.5 Table 2.6 row 6,https://documents.ats.aq/EIA/01877enFINAL_CEE.pdf#page=63,

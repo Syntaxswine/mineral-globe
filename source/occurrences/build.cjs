@@ -44,14 +44,14 @@ const script=[
   'const assets=["data:image/jpeg;base64,'+base64('../earth.jpg')+'"],lines='+read('../lines.json')+',registry='+read('sources.json')+';',
   'const minePayload=()=>"'+base64('mines.gz')+'";',
   'const networkPayload=()=>"'+base64('network.gz')+'";',
-  scene,read('browser.js'),read('spain.js'),read('footprints.js'),read('kukulbey.js'),read('yearbook.js'),read('afghanistan.js'),read('faroes.js'),read('coal.js'),read('aruba.js'),read('mines.js'),read('associations.js'),"choose('fluorite')",read('inclusions.js'),read('broth.js'),read('grimsel.js'),read('tsumeb.js'),read('selenite.js'),read('mediation.js'),read('salinity.js'),read('../controls.js').replace('Math.min(14,','Math.min(44,'),
+  scene,read('browser.js'),read('spain.js'),read('footprints.js'),read('kukulbey.js'),read('yearbook.js'),read('afghanistan.js'),read('faroes.js'),read('coal.js'),read('aruba.js'),read('polar_quarries.js'),read('mines.js'),read('associations.js'),"choose('fluorite')",read('inclusions.js'),read('broth.js'),read('grimsel.js'),read('tsumeb.js'),read('selenite.js'),read('mediation.js'),read('salinity.js'),read('../controls.js').replace('Math.min(14,','Math.min(44,'),
   'mineLayer.followMine()',
   '})().catch(err=>{document.getElementById("loading").textContent=err.message;console.error(err)})'
 ].join('\n')
 new Function(script)
 if(!nav||!intro.includes('id="map"')||scene.includes('setupHeat()'))throw Error('Unexpected parent template')
 let panel=read('panel.html').replace('<!--NAV-->',nav).replace('<!--CC-BY-->',base64('mrt-attribution.png'))
-if(publicBuild)panel=panel.replace('291,587','287,115').replace('142,724','138,252')
+if(publicBuild)panel=panel.replace('291,598','287,126').replace('142,735','138,263')
  .replace(/<a href="https:\/\/data\.ontario\.ca.*?covers selected producer categories\./,'Bulk BC, Ontario and Nordic inventories are excluded from this public edition.')
  .replace(/<p>Green squares.*?<\/p>/,'<p>Green squares mark regional mine records. BC growth reviews use approximate reference positions and source links.</p>')
  .replace(/Nordic data from .*?breakdown assumed\. /,'').replace(/Nordic data from .*?tonnages\. /,'')

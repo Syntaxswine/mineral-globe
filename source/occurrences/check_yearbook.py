@@ -40,7 +40,8 @@ def verify(data,rows,table):
             code=d['point_code']
         assert not code or code in world
         spatial[code]+=1
-    assert spatial['']==data['pointUnassigned']==1268
+    assert spatial['']==data['pointUnassigned']==1269
+    assert spatial['AQ']==10 and {k for k in exceptions if k.startswith('AQP-')}=={'AQP-11'}
     assert {k for k in exceptions if k.startswith('AWM-')}=={'AWM-22','AWM-23'}
     assert spatial['AW']==21 and world['AW']['public_records']==23
     # Reconcile the displayed totals independently of the source-label join.
@@ -54,7 +55,7 @@ def verify(data,rows,table):
             spatial[code],n[code],len(ids[code]),len(placed[code]),len(ids[code]-placed[code]))
     assert spatial['GL']==6 and spatial['PR']==517
     assert n['LV']==33 and world['LV']['public_records']==spatial['LV']==14
-    assert sum(not (d['public_records'] or d['point_records'] or d['yearbook_ids']) for d in world.values())==39
+    assert sum(not (d['public_records'] or d['point_records'] or d['yearbook_ids']) for d in world.values())==38
     lv=table('Vugg-Latvia.csv')
     areas=table('Vugg-Latvia-areas.csv')
     assert len(lv)==33 and {r['facility']:r['note'] for r in lv}==data['latvia']
