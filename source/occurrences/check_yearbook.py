@@ -41,7 +41,7 @@ def verify(data,rows,table):
             code=d['point_code']
         assert not code or code in world
         spatial[code]+=1
-    assert spatial['']==data['pointUnassigned']==1359
+    assert spatial['']==data['pointUnassigned']==1360
     assert spatial['AX']==1 and world['AX']['public_records']==6
     assert spatial['DM']==10 and {k for k in exceptions if k.startswith('DMQ-')}=={'DMQ-2','DMQ-9','DMQ-10','DMQ-12'}
     assert spatial['AQ']==10 and {k for k in exceptions if k.startswith('AQP-')}=={'AQP-11'}
@@ -58,7 +58,7 @@ def verify(data,rows,table):
             spatial[code],n[code],len(ids[code]),len(placed[code]),len(ids[code]-placed[code]))
     assert spatial['GL']==6 and spatial['PR']==569
     assert n['LV']==33 and world['LV']['public_records']==spatial['LV']==14
-    assert sum(not (d['public_records'] or d['point_records'] or d['yearbook_ids']) for d in world.values())==11
+    assert sum(not (d['public_records'] or d['point_records'] or d['yearbook_ids']) for d in world.values())==9
     lv=table('Vugg-Latvia.csv')
     areas=table('Vugg-Latvia-areas.csv')
     assert len(lv)==33 and {r['facility']:r['note'] for r in lv}==data['latvia']
@@ -164,4 +164,4 @@ def verify(data,rows,table):
             d=ions[int(a['locator'].split()[-1])-1]
             assert a['reported_text']==d[a['analyte']] and a['sample']==d['sample'] and not a['numeric_value']
         assert not any(r['source']=='Kohler07' for r in table('Vugg-broth-checks.csv'))
-    print('Reconciled 6,380 facility IDs, 2,228 position exceptions, 4,464 Latvian features, Greenland survey references and 17 grouped fluid rows.')
+    print('Reconciled 6,380 facility IDs, 2,229 position exceptions, 4,464 Latvian features, Greenland survey references and 17 grouped fluid rows.')

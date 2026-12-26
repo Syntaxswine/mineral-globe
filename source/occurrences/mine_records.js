@@ -1,7 +1,7 @@
 // One geographical reference, a map sheet, a licence and a reporting unit are different things.
 const recordView=(()=>{
  const repo='https://github.com/Syntaxswine/mineral-globe/blob/main/Vugg-'
- const titles={brunei:'Brunei',malaysia:'Malaysia',hebron:'West Bank',halite:'Halite brines',askar:'Bahrain',oman:'Oman and Cyprus',kg:'Kyrgyz licences',kumtor:'Kumtor',fluid:'Inclusion gas',growth:'Gold textures',us:'MSHA',nc:'New Caledonia',cagou:'Cagou growth',dzhida:'Dzhida fluids',gb:'UK yearbook',pennines:'Pennine fluids',coasts:'Quarry histories'}
+ const titles={kola:'Kola and Tuva',macao:'Macao',maldives:'Maldives',brunei:'Brunei',malaysia:'Malaysia',hebron:'West Bank',halite:'Halite brines',askar:'Bahrain',oman:'Oman and Cyprus',kg:'Kyrgyz licences',kumtor:'Kumtor',fluid:'Inclusion gas',growth:'Gold textures',us:'MSHA',nc:'New Caledonia',cagou:'Cagou growth',dzhida:'Dzhida fluids',gb:'UK yearbook',pennines:'Pennine fluids',coasts:'Quarry histories'}
  const go=(k,l,on=false)=>'<button class="inlineButton" data-shelf="'+esc(k)+'" aria-pressed="'+on+'">'+esc(l)+'</button>'
  const pick=(id,label,pairs,v='')=>'<label>'+label+'<select id="'+id+'">'+pairs.map(([key,t])=>'<option value="'+esc(key)+'"'+(v===key?' selected':'')+'>'+esc(t)+'</option>').join('')+'</select></label>'
  const options=v=>[...new Set(v)].sort().map(t=>[t,t])
@@ -454,6 +454,120 @@ const recordView=(()=>{
    '<p>116 inclusions underlie the summaries. Individual signals and detection limits in the research supplement remain unchecked.</p>'+
    '<h3>Quartz generations</h3>'+seq('Bani Umar North')+sources)
  }
+ function kola(d,mode){
+  const nav='<nav class="bnTabs">'+go('kola','Kola assays',!mode)+go('kola/totals','Salinity',mode==='totals')+go('kola/growth','Growth',mode==='growth')+go('kola/tuva','Tuva ranges',mode==='tuva')+'</nav>'
+  const head='<h3>Russia · what did the inclusions preserve?</h3>'+nav
+  const ref=(file,p,label)=>link(d.sources.find(v=>v.file===file).url+'#page='+p,label)
+  const caution='<p class="gold">Five bulk quartz extracts. The analyses combine inclusions and cannot isolate a growth generation. No simulator settings changed.</p>'
+  if(mode==='tuva'){
+   $('shBody').innerHTML=head+'<h3>Biche-Kadyr-Oos · Tuva</h3><p>Three quartz groups span 151 analyses. The authors pooled primary and pseudosecondary observations in the report. Table ranges are preserved in printed order.</p>'+
+    '<div id="shFilters">'+query('Sample or generation')+'</div>'+box+
+    '<p>Figure 7 labels CO₂ in both vein families. The text reports Raman CO₂ for the late veins. BKO-5 lacks CO₂ in the table entry. No code is assigned to either photograph here.</p>'+
+    ref('tuva.pdf',13,'Fig. 7 and Table 3')+' · '+link(repo+'Kola-tuva.csv','Range register')
+   list(d.tuva,(r,q)=>normalize(r.sample+' '+r.generation).includes(q),r=>r.sample+' · '+r.generation,r=>'<h3>'+r.sample+' · '+r.generation+' · n = '+r.n+'</h3><p>Quartz · '+r.phase+' · '+esc(r.fluid)+'</p>'+
+    '<table><thead><tr><th>Measurement</th><th>Table</th><th>Vein text</th></tr></thead><tbody>'+
+    '<tr><td>Th °C</td><td>'+r.Th_C+'</td><td>'+r.text_Th_C+'</td></tr><tr><td>wt% NaCl eq.</td><td>'+r.wt_NaCl_eq+'</td><td>'+r.text_salinity+'</td></tr>'+
+    '<tr><td>First melt °C</td><td>'+r.Teut_C+'</td><td>—</td></tr><tr><td>Ice melt °C</td><td>'+r.Tice_C+'</td><td>—</td></tr></tbody></table>'+
+    '<small>Text ranges refer to the vein family. Dashes indicate fields outside this comparison. Salt species are interpretations of melting behavior.</small><p>'+link(r.source,r.locator)+'</p>')
+   return
+  }
+  if(mode==='growth'){
+   $('shBody').innerHTML=head+'<h3>Three kinds of timing evidence</h3><p>Mineral replacement, deposition along cleavage and vein generations constrain different events. None of the bulk assays fixes an individual event.</p>'+
+    d.growth.map(r=>'<article class="klStep"><small>'+esc(r.site+' · '+r.relation)+'</small><p><strong>'+esc(r.earlier)+' → '+esc(r.later)+'</strong></p><p>'+esc(r.limit)+'</p>'+link(r.source,'Printed p. '+r.page)+'</article>').join('')+
+    '<p>The proposed pyrite to pyrrhotite reaction at Oleninskoe is discussed as one possible explanation. It is excluded from these six observations.</p>'+link(repo+'Kola-growth.csv','Evidence register')
+   return
+  }
+  if(mode==='totals'){
+   $('shBody').innerHTML=head+'<h3>Kola · eight-ion sum</h3>'+caution+'<p>Each entry uses grams per kilogram of water. These numbers cannot be read directly as wt% NaCl equivalent.</p>'+
+    '<table><thead><tr><th>Quartz</th><th>Ions</th><th>Printed</th><th>Δ</th></tr></thead><tbody id="klSums">'+d.checks.map(r=>'<tr><td>'+r.sample+'</td><td>'+r.ions+'</td><td>'+r.salinity+'</td><td>'+r.residual+'</td></tr>').join('')+'</tbody></table>'+
+    '<small>Δ = Cl + SO₄ + HCO₃ + F + Na + K + Ca + Mg − printed salinity. The largest absolute difference is 0.05 g/kg water. Gases and trace elements are outside this sum.</small>'+
+    '<h3>An unusual arsenic result</h3><p>AK-707 has 408,308 mg As/kg water in Table 7. Both Russian editions give the same number and the monograph discusses more than 400 g/kg. The source rock contains arsenopyrite. A bulk result alone cannot distinguish dissolved arsenic from other contributions.</p>'+
+    ref('ksc.pdf',91,'Discussion · p. 90')+' · '+ref('igem.pdf',130,'IGEM · p. 129')+' · '+link(repo+'Kola-checks.csv','Arithmetic')
+   return
+  }
+  $('shBody').innerHTML=head+caution+'<p>Oleninskoe, Pellapahk and Nyalm-1 · 190 fields across two Russian editions. The journal repeats 44 cells. Repeated values count once.</p>'+
+   '<div id="shFilters">'+pick('klSample','Quartz sample',all('All samples',d.cells.map(r=>r.sample)))+
+   pick('klField','Component',all('All 38 fields',d.cells.map(r=>r.field)))+query('Deposit, rock or sample')+'</div>'+box+
+   '<details><summary>Method and sample identity</summary><p>0.5 g quartz fractions, 0.25–0.5 mm, opened at 500 °C. This is the laboratory treatment temperature. Water was measured by gas chromatography. The extraction and instrument details cannot resolve mixing.</p>'+
+   '<p>AK-721 has three rock descriptions. The Russian tables give kyanite–muscovite schist. The prose names muscovite–quartz schist. The journal also uses AK-721 for slightly altered granite porphyry in Fig. 7. The assay stays with its printed column. The rock assignment is unresolved.</p>'+
+   ref('ksc.pdf',10,'Method · p. 9')+' · '+ref('ksc.pdf',88,'Samples · p. 87')+' · '+ref('kola.pdf',9,'Fig. 7')+'</details><p>'+link(repo+'Kola-cells.csv','Cell register')+'</p>'
+  list(d.cells,(r,q)=>(!$('klSample').value||r.sample===$('klSample').value)&&(!$('klField').value||r.field===$('klField').value)&&normalize([r.sample,r.printed_column,r.site,r.rock,r.field].join(' ')).includes(q),
+   r=>r.sample+' · '+r.field+' · '+r.printed+' '+r.unit,r=>'<h3>'+r.sample+' · '+r.site+'</h3><p>'+esc(r.rock)+'</p><p><strong>'+r.field+' · '+r.printed+' '+r.unit+'</strong></p><small>Decimal comma · '+r.method+'. '+(Number(r.printed.replace(',','.'))===0?'Printed zero. Detection status unknown.':'')+'</small>'+
+   (r.sample==='AK-721'?'<p class="gold">Conflicting rock labels. See sample identity below.</p>':'')+
+   '<p>'+link(r.book,'Table '+r.table+' · p. '+r.page+', row '+r.row+', column '+r.column)+'<br>'+link(r.proceedings,'IGEM · rock column '+r.column+', row '+r.proceedings_row)+' · '+r.proceedings_value+
+   (r.journal?'<br>'+link(r.journal,'Table 8 · row '+r.journal_row+', column '+r.column)+' · '+r.journal_value:'')+'</p>',d.cells.find(r=>r.field==='As'&&r.sample==='AK-707'))
+ }
+ function littoral(d,area,focus){
+  const url=(file,label,page)=>link(d.urls[file]+(page?'#page='+page:''),label)
+  const notes=link(repo+'Littoral-sites.csv','Five area records')
+  if(area==='macao'){
+   const m=d.mo
+   const g=d.grid.filter(r=>r.used)
+   const point=(x,y)=>[(x-22120)*2.5+6,(11161-y)*2.5+14]
+   const screen=g.map(r=>point(r.M_m,r.P_m))
+   const [cx,cy]=point(m.M,m.P)
+   const map='<svg viewBox="0 0 326 254" role="img" aria-label="Three survey coordinates bound an interior triangle used to place one symbol. The triangle does not trace the quarry.">'+
+    '<path fill="#6ac4bf20" stroke="#71cac3" stroke-dasharray="5 4" d="M'+screen.join('L')+'Z"/>'+
+    screen.map(([x,y],i)=>'<circle cx="'+x+'" cy="'+y+'" r="3" fill="#8ae5de"/><text x="'+(x+7)+'" y="'+(y+4)+'">'+g[i].label+'</text>').join('')+
+    '<circle cx="'+cx+'" cy="'+cy+'" r="6" fill="#ffd888"/><text x="'+(cx-12)+'" y="'+(cy+5)+'" text-anchor="end">A1</text>'+
+    '<path d="M196 223v5h100v-5" fill="none" stroke="#b7d3df"/><text x="246" y="217" text-anchor="middle">40 m</text><text x="18" y="27">N ↑</text></svg>'
+   $('shBody').innerHTML='<h3>Empimac · Seac Pai Van, Coloane</h3><p>The 1984 contract describes two adjoining areas. The public marker locates the quarry complex. The extraction face remains unplaced.</p>'+
+    go('map/MOQ-22603','Find the complex ↗')+
+    '<table><thead><tr><th>1984 terms</th><th>Area</th></tr></thead><tbody><tr><td>Industrial concession</td><td>33,814 m²</td></tr><tr><td>Adjoining extraction licence</td><td>≈100,000 m²</td></tr></tbody></table>'+
+    '<small>Stone and crushed aggregate. The contract includes processing, concrete and asphalt. Production and bedrock type remain unknown.</small>'+
+    '<p>'+url('old.pdf','93/84 · p. 723',5)+' · '+url('old.pdf','Special licence · p. 724',6)+'</p>'+
+    '<h3>Which land was registered?</h3><p>Registry 22603 links the 1972 deed and 1984 revision to the 2011 survey. Plan 715/1989 separates the old concession from later additions.</p>'+
+    '<table><thead><tr><th>Parcel</th><th>m²</th><th>Original land</th></tr></thead><tbody>'+Object.entries(m.lots).map(([k,v])=>'<tr><td>'+k+'</td><td>'+fmt(v)+'</td><td>'+(['A2','B3'].includes(k)?'Excluded':'Included')+'</td></tr>').join('')+'</tbody></table>'+
+    '<p>Five parcels total 33,814 m². The deed figure of 33,635 m² was revised after measurement.</p>'+
+    '<figure class="bnPlot ltPlan">'+map+'<figcaption>Enlargement of A1 · north up. The dashed triangle joins three numbered points inside or on the parcel. It is a construction for the marker, with no claim about the size of a working.</figcaption></figure>'+
+    '<p>Macao Grid · '+m.M+' m east, '+m.P+' m north. The mean converts to '+m.lon+'° E, '+m.lat+'° N after rounding.</p>'+
+    url('gaz.pdf','Registry and areas · p. 37',2)+' · '+url('gaz.pdf','Plan · p. 45',10)+' · '+url('gaz.pdf','Coordinate table · p. 46',11)+' · '+url('mp.html','EPSG:8433')+
+    '<details><summary>Inspect all 30 grid entries</summary><table><thead><tr><th>No.</th><th>M (m)</th><th>P (m)</th></tr></thead><tbody id="ltGrid">'+d.grid.map(r=>'<tr class="'+(r.used?'gold':'')+'"><td>'+r.label+'</td><td>'+r.M_m.toFixed(1)+'</td><td>'+r.P_m.toFixed(1)+'</td></tr>').join('')+'</tbody></table><small>Gold marks the three points used. C labels include centres of curvature. The rows cannot be connected in sequence as a perimeter.</small>'+link(repo+'Littoral-grid.csv','Grid and conversions')+'</details><p>'+notes+'</p>'
+   return
+  }
+  const ac=focus||'Galu',q=d.check
+  const head='<h3>North Malé · coral stone and sand</h3><nav class="bnTabs">'+go('maldives','Galu Falhu',ac==='Galu')+go('maldives/stations','Survey A–W',ac!=='Galu')+'</nav>'
+  const credit='<p><small>Selected modern outlines adapted from '+link('https://readme.onemap.mv/','OneMap')+' · '+esc(d.credit)+' · '+url('license.pdf','Data Usage License')+'</small></p>'
+  // Rounded UTM 43N positions of the four display symbols. The browser test
+  // checks the displayed labels. check_littoral reprojects each reference.
+  const pins={A:[336399,463615],C:[331510,461302],E:[333954,462071],Galu:[333404,464947]}
+  const xy=([x,y])=>[(x-330500)/25,(466900-y)/25].map(t=>+t.toFixed(2))
+  const base=d.outlines.slice().sort((a,b)=>b.id.localeCompare(a.id)).map(r=>'<path d="M'+r.xy.map(xy).join('L')+'Z" class="'+(r.id.startsWith('RF')?'ltReef':'ltLand')+'"><title>'+esc(r.id+' · '+(r.name||'Unnamed reef'))+'</title></path>').join('')
+  function map(k){
+   const marks=Object.entries(pins).map(([id,p])=>{
+    const [x,y]=xy(p)
+    return '<g data-pin="'+id+'" data-utm="'+p.join(',')+'"><circle cx="'+x+'" cy="'+y+'" r="4" fill="'+(id===k?'#ffd888':'#fff')+'"/>'+
+     (id===k?'<circle cx="'+x+'" cy="'+y+'" r="10" fill="none" stroke="#ffd888" stroke-width="2"/>':'')+
+     '<text x="'+(x+(id==='Galu'?21:-15))+'" y="'+(y-9)+'" text-anchor="'+(id==='Galu'?'start':'end')+'">'+(id==='Galu'?'Galu ?':id)+'</text></g>'
+   }).join('')
+   return '<figure class="bnPlot ltPlan"><svg viewBox="0 0 336 280" role="img" aria-label="North Malé. Galu Falhu candidate northwest of Malé. C west of Villingili, E northwest of Malé, A west of Hulhulé.">'+base+
+    '<text x="160" y="271">Malé</text><text x="20" y="260">Villingili</text><text x="9" y="101">Feydhoofinolhu</text>'+
+    '<text x="278" y="104" transform="rotate(74 278 104)">Hulhulé</text><text x="177" y="24">N ↑</text>'+
+    '<path d="M23 163v5h80v-5" fill="none" stroke="#b7d3df"/><text x="63" y="158" text-anchor="middle">2 km</text>'+marks+
+    '</svg><figcaption>Blue outlines show selected reefs. Pale green shows land. Dots represent broad localities. Modern coastlines have changed since the fieldwork.</figcaption></figure>'
+  }
+  if(ac==='Galu'){
+   $('shBody').innerHTML=head+map(ac)+go('map/MVR-Galu','Find the candidate reef ↗')+
+    '<p>Clark and Edwards describe coral and sand extraction for construction on Galu Falhu, 2.4 km northwest of Malé. Their 4 ha figure describes a rehabilitation experiment.</p>'+
+    url('art.pdf','1999 field report · p. 9',5)+' · '+url('art.pdf','Fig. 1 · map',3)+
+    '<h3>Where the names disagree</h3><p>The Coral Trait Database places Galu Falhu inside '+q.ref+' · '+q.label+'. OneMap gives that reef a different name. The survey’s nearby unmined comparison reef is a separate locality.</p>'+
+    '<table><tbody><tr><td>Malé reef to candidate · closest edges</td><td>'+fmt(q.shore_gap)+' m</td></tr><tr><td>Malé reef to database point</td><td>'+fmt(q.point_gap)+' m</td></tr><tr><td>Point inside reef edge</td><td>'+q.inset+' m</td></tr></tbody></table>'+
+    '<p class="gold">The paper gives no distance endpoints. Agreement at the edges supports the identification but cannot establish it. The map label and its leader in Fig. 1 also need checking.</p>'+
+    url('coral.html','Location 175')+' · '+url('coralref.html','Observation 118838')+' · '+url('clark95.html','1995 study')+' · '+notes+credit
+   return
+  }
+  $('shBody').innerHTML=head+'<p>11 mined flats and 12 unmined comparisons. Three area symbols use an island name and direction. Eight mined stations remain unplaced. Letters describe sampling areas, and several can share one working.</p>'+
+   '<div id="shFilters">'+pick('ltGate','Survey status',[['','All 23 stations'],['mined','Mined'],['Area only','Area symbol'],['Unplaced','Mined · unplaced'],['Comparison only','Unmined comparison']])+query('Station or locality')+'</div>'+box+
+   '<details><summary>How the symbols were placed</summary><p>For A, C and E, test a 0.001° grid on the named side of the island within 22.5° of the stated bearing. Keep points on the mapped reef outside the main land polygon. Use the candidate nearest their mean. The rule picks a display point. It cannot recover the historical reef edge or a sampling transect.</p>'+
+   '<p>The separate eight-site table in the FAO review uses numbers. No shared key links it to these letters.</p>'+url('faoc.html','Naseer · Table 1')+' · '+link(repo+'Littoral-stations.csv','Station register')+'</details>'+credit
+  list(d.stations,(r,s)=>{
+   const gate=$('ltGate').value
+   return (!gate||gate===r.decision||gate==='mined'&&r.mined)&&normalize(r.station+' '+r.locality+' '+r.reef).includes(s)
+  },r=>r.station+' · '+r.locality,r=>'<h3>'+r.station+' · '+esc(r.locality)+'</h3><p class="gold">'+(r.mined?'Mined (+)':'Unmined (−)')+' · '+r.decision+'</p>'+
+    '<p>'+esc(r.reason||'No mining marker. The comparison applies to the surveyed reef flat at the time of fieldwork.')+'</p>'+
+    (r.site?map(r.station)+go('map/'+r.site,'Show approximate area ↗')+'<small>'+r.island+' / '+r.reef+' · '+r.choices+' eligible grid '+(r.choices===1?'point':'points')+'</small>':'')+
+    '<p>'+url('fish.pdf','1992 · Table 1, p. 368',2)+' · '+url('fish.pdf','Fig. 1 · atoll groups',3)+'</p>',d.stations.find(r=>r.station===ac))
+ }
  function brunei(mode){
   const d=borneoStudy,a=d.area
   const nav='<nav class="bnTabs">'+go('brunei','Area',!mode)+go('brunei/coal','Solid coal',mode==='coal')+go('brunei/trade','Trade',mode==='trade')+'</nav>'
@@ -641,7 +755,9 @@ const recordView=(()=>{
   const [area,...tail]=key.split('/')
   const focus=tail.join('/')
   display('Mines, licences and analytical records','<style>#shBook{overflow-wrap:anywhere}#shBook article{border-top:1px solid #8dcabc52;padding:10px 0;margin-top:10px}#shBook small,#shBook select,#shBook input{display:block;margin:6px 0}#shBook input,#shBook select{padding:7px;width:100%;min-width:0}#shBook summary{cursor:pointer}#shBook nav{display:flex;flex-wrap:wrap;gap:4px;margin:10px 0}#shBook button[aria-pressed=true]{color:#ffd888;border-color:#ffd888}#shBook table{font-size:12px;width:100%;text-align:left;margin:10px 0;border-collapse:collapse}#shBook tr{border-bottom:1px solid #92acb73b}#shBook td,#shBook th{padding:5px 2px}#shBook th{color:#a1ddd6}</style><section id="shBook">'+go('back','← Mine directory')+
-   '<nav>'+Object.entries(titles).map(([k,t])=>go(k,t,k===area)).join('')+'</nav><div id="shBody"></div><p>'+link(repo+(['brunei','malaysia'].includes(area)?'Brunei':['hebron','halite'].includes(area)?'Hebron':['askar','oman'].includes(area)?'From-Askar':['gb','pennines'].includes(area)?'BritPits':['nc','cagou','coasts','dzhida'].includes(area)?'Coasts':'Registers')+'.md','Methods and limits')+'</p></section>')
+   '<nav>'+Object.entries(titles).map(([k,t])=>go(k,t,k===area)).join('')+'</nav><div id="shBody"></div><p>'+link(repo+(['kola','macao','maldives'].includes(area)?'Littoral':['brunei','malaysia'].includes(area)?'Brunei':['hebron','halite'].includes(area)?'Hebron':['askar','oman'].includes(area)?'From-Askar':['gb','pennines'].includes(area)?'BritPits':['nc','cagou','coasts','dzhida'].includes(area)?'Coasts':'Registers')+'.md','Methods and limits')+'</p></section>')
+  if(area==='kola')kola(northernStudy,focus)
+  if(area==='macao'||area==='maldives')littoral(data.littoral,area,focus)
   if(area==='brunei')brunei(focus)
   if(area==='malaysia')malaysia(focus)
   if(area==='hebron')hebron(data.hebron,focus)

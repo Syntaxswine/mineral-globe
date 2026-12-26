@@ -150,6 +150,9 @@ def generate():
     import faroes
     global faroe_studies
     faroe_studies=faroes.build(put,mine_surveys.table)
+    import littoral
+    global shore_areas
+    shore_areas=littoral.register(put,links,mine_surveys.table)
     import brooketon
     brooketon.register(put,links)
     import hebron

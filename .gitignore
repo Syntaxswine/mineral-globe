@@ -418,6 +418,13 @@
 !/Vugg-Dzhida-thermal.csv
 !/Vugg-Cagou-Dzhida-growth.csv
 !/Vugg-Titano.csv
+!/source/occurrences/kola.py
+!/Vugg-Kola.json
+!/Vugg-Kola-*.csv
+!/source/occurrences/littoral.py
+!/source/occurrences/check_littoral.py
+!/Vugg-Littoral-*.csv
+!/Vugg-Littoral.md
 !/source/occurrences/check_brunei.py
 !/source/occurrences/brooketon.py
 !/source/occurrences/malaya.py

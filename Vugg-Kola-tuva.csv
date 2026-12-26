@@ -1,0 +1,4 @@
+﻿sample,host,generation,phase,n,Th_C,Teut_C,Tice_C,wt_NaCl_eq,fluid,text_Th_C,text_salinity,locator,source
+BKO-4,Quartz,Early,VL,46,290–230,−23…−24,−3…−5.6,4.9–8.6,NaCl-KCl-H2O + CO2,250–292,4.9–8.6,Table 3 · data row 1,https://mdpi-res.com/d_attachment/minerals/minerals-13-01529/article_deploy/minerals-13-01529.pdf#page=13
+BKO-3,Quartz,Late,VL,55,225–255,−23,−4…−5.3,6–8.2,NaCl-KCl-H2O + CO2,225–258,8.2–9.3,Table 3 · data row 2,https://mdpi-res.com/d_attachment/minerals/minerals-13-01529/article_deploy/minerals-13-01529.pdf#page=13
+BKO-5,Quartz,Late,VL,50,230–253,−21…−22,−3…−6.1,4.9–9.5,NaCl-H2O,225–258,8.2–9.3,Table 3 · data row 3,https://mdpi-res.com/d_attachment/minerals/minerals-13-01529/article_deploy/minerals-13-01529.pdf#page=13

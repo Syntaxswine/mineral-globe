@@ -129,11 +129,11 @@ LY,Libya,Libya,17,0,MRDS 13 · AFR 4,Multiple inventories,country-list,16,3,3,0,
 LI,Liechtenstein,Liechtenstein,4,4,GAZ 4,Single inventory,country-list,4,0,0,0,0
 LT,Lithuania,Lithuania,3,0,EUR 3,Single inventory,country-list,3,10,10,0,10
 LU,Luxembourg,Luxembourg,2,0,MRDS 2,Single inventory,country-list,8,0,0,0,0
-MO,Macao,,0,0,,No rows,country-list,0,0,0,0,0
+MO,Macao,Macao,1,0,MOQ 1,Single inventory,country-list,1,0,0,0,0
 MG,Madagascar,Madagascar,64,0,AFR 38 · MRDS 25 · WU 1,Multiple inventories,country-list,62,42,48,0,42
 MW,Malawi,Malawi,13,0,AFR 12 · MRDS 1,Multiple inventories,country-list,13,13,14,0,13
 MY,Malaysia,Malaysia,93,0,MRDS 80 · ASI 11 · WU 1 · PH 1,Multiple inventories,country-list,92,34,40,0,34
-MV,Maldives,,0,0,,No rows,country-list,0,0,0,0,0
+MV,Maldives,Maldives,4,0,MVR 4,Single inventory,country-list,3,0,0,0,0
 ML,Mali,Mali,11,0,AFR 7 · WU 3 · MRDS 1,Multiple inventories,country-list,12,10,10,0,10
 MT,Malta,Malta,1,0,QRY 1,Single inventory,country-list,1,2,2,0,2
 MH,Marshall Islands,Marshall Islands,1,0,PH 1,Single inventory,country-list,1,0,0,0,0

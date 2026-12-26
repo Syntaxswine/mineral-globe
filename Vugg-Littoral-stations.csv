@@ -1,0 +1,24 @@
+﻿station,locality,mined,decision,reason,site,island,reef,choices,lon,lat,source
+A,Hulule airport W,True,Area only,Side of fringing reef. Survey position unknown.,MVR-A,LD0890,RF0574,4,73.526,4.193,https://mrc.gov.mv/assets/Uploads/An-analysis-of-fish-community-responses-to-coral-mining-in-the-Maldives.pdf#page=2
+B,Malé anchorage NW,True,Unplaced,The anchorage lacks a surveyed outline here. Keep separate from E.,,,,,,,https://mrc.gov.mv/assets/Uploads/An-analysis-of-fish-community-responses-to-coral-mining-in-the-Maldives.pdf#page=2
+C,Villingili W,True,Area only,Side of fringing reef. Survey position unknown.,MVR-C,LD0268,RF0560,1,73.482,4.172,https://mrc.gov.mv/assets/Uploads/An-analysis-of-fish-community-responses-to-coral-mining-in-the-Maldives.pdf#page=2
+D,Kurumba NW,False,Comparison only,,,,,,,,https://mrc.gov.mv/assets/Uploads/An-analysis-of-fish-community-responses-to-coral-mining-in-the-Maldives.pdf#page=2
+E,Malé NW,True,Area only,Side of fringing reef. Survey position unknown.,MVR-E,LD0442,RF0766,1,73.504,4.179,https://mrc.gov.mv/assets/Uploads/An-analysis-of-fish-community-responses-to-coral-mining-in-the-Maldives.pdf#page=2
+F,Malé anchorage SE,True,Unplaced,The anchorage lacks a surveyed outline here. Keep separate from E.,,,,,,,https://mrc.gov.mv/assets/Uploads/An-analysis-of-fish-community-responses-to-coral-mining-in-the-Maldives.pdf#page=2
+G,Education I W,True,Unplaced,Education Island remains unidentified. Opposite sides could share a reef.,,,,,,,https://mrc.gov.mv/assets/Uploads/An-analysis-of-fish-community-responses-to-coral-mining-in-the-Maldives.pdf#page=2
+H,Education I E,True,Unplaced,Education Island remains unidentified. Opposite sides could share a reef.,,,,,,,https://mrc.gov.mv/assets/Uploads/An-analysis-of-fish-community-responses-to-coral-mining-in-the-Maldives.pdf#page=2
+I,N ring W Gulhi,False,Comparison only,,,,,,,,https://mrc.gov.mv/assets/Uploads/An-analysis-of-fish-community-responses-to-coral-mining-in-the-Maldives.pdf#page=2
+J,S ring W Gulhi,False,Comparison only,,,,,,,,https://mrc.gov.mv/assets/Uploads/An-analysis-of-fish-community-responses-to-coral-mining-in-the-Maldives.pdf#page=2
+K,S ring NE Giraavaru,True,Unplaced,The island is known. The paper does not number the ring reef to its northeast.,,,,,,,https://mrc.gov.mv/assets/Uploads/An-analysis-of-fish-community-responses-to-coral-mining-in-the-Maldives.pdf#page=2
+L,N ring NE Giraavaru,True,Unplaced,The island is known. The paper does not number the ring reef to its northeast.,,,,,,,https://mrc.gov.mv/assets/Uploads/An-analysis-of-fish-community-responses-to-coral-mining-in-the-Maldives.pdf#page=2
+M,S ring WSW Dhiggiri,False,Comparison only,,,,,,,,https://mrc.gov.mv/assets/Uploads/An-analysis-of-fish-community-responses-to-coral-mining-in-the-Maldives.pdf#page=2
+N,N ring WSW Dhiggiri,False,Comparison only,,,,,,,,https://mrc.gov.mv/assets/Uploads/An-analysis-of-fish-community-responses-to-coral-mining-in-the-Maldives.pdf#page=2
+O,Reef rim S Muli,False,Comparison only,,,,,,,,https://mrc.gov.mv/assets/Uploads/An-analysis-of-fish-community-responses-to-coral-mining-in-the-Maldives.pdf#page=2
+P,Inner rim S Muli,False,Comparison only,,,,,,,,https://mrc.gov.mv/assets/Uploads/An-analysis-of-fish-community-responses-to-coral-mining-in-the-Maldives.pdf#page=2
+Q,N ring SW Bandidhoo,False,Comparison only,,,,,,,,https://mrc.gov.mv/assets/Uploads/An-analysis-of-fish-community-responses-to-coral-mining-in-the-Maldives.pdf#page=2
+R,S ring SW Bandidhoo,False,Comparison only,,,,,,,,https://mrc.gov.mv/assets/Uploads/An-analysis-of-fish-community-responses-to-coral-mining-in-the-Maldives.pdf#page=2
+S,N ring NE Himandhoo,False,Comparison only,,,,,,,,https://mrc.gov.mv/assets/Uploads/An-analysis-of-fish-community-responses-to-coral-mining-in-the-Maldives.pdf#page=2
+T,S ring NE Himandhoo,False,Comparison only,,,,,,,,https://mrc.gov.mv/assets/Uploads/An-analysis-of-fish-community-responses-to-coral-mining-in-the-Maldives.pdf#page=2
+U,N ring NE Fesdu,False,Comparison only,,,,,,,,https://mrc.gov.mv/assets/Uploads/An-analysis-of-fish-community-responses-to-coral-mining-in-the-Maldives.pdf#page=2
+V,S ring E Kuda Bandos,True,Unplaced,A direction from an island does not establish which ring reef was visited.,,,,,,,https://mrc.gov.mv/assets/Uploads/An-analysis-of-fish-community-responses-to-coral-mining-in-the-Maldives.pdf#page=2
+W,S ring W Bandos,True,Unplaced,A direction from an island does not establish which ring reef was visited.,,,,,,,https://mrc.gov.mv/assets/Uploads/An-analysis-of-fish-community-responses-to-coral-mining-in-the-Maldives.pdf#page=2
