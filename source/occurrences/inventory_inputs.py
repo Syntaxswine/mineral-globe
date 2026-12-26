@@ -1,5 +1,13 @@
 """Frozen inputs to the regional inventories and Spanish survey reviews."""
 INPUTS = {
+    "literature/antilles/dm13.pdf": "https://physicalplanning.gov.dm/images/QUAdominicaquarries2013.pdf",
+    "literature/antilles/approved.html": "https://physicalplanning.gov.dm/applications/planning-approved/approved-quarries.html",
+    "literature/antilles/plan.pdf": "https://nupdb.urbanpolicyplatform.org/storage/app/public/pdf/Oh1xNhKhZTHyAfKCRK78Zvn7uIWvNsiIesWddC2X.pdf",
+    "literature/antilles/road.pdf": "https://www.dvrp.gov.dm/publications/Environmental_social_impact_assessment.pdf",
+    "literature/antilles/rdr.html": "https://www.rdrincdominica.com/about-us",
+    "literature/antilles/haut.pdf": "https://hal.science/hal-03699400v1/file/S0377027321001992.pdf",
+    "literature/antilles/thesis.pdf": "https://theses.fr/2019CERG1043/document",
+    "literature/antilles/field.pdf": "https://rst2023-rennes.sciencesconf.org/486836/document",
     "literature/icefield/mcm21.pdf": "https://documents.ats.aq/EIES/EIA/02309enMCST2101_IEE.pdf",
     "literature/icefield/usgs14.json": "https://nimbus.cr.usgs.gov/arcgis/rest/services/Antarctica/USGS_EROS_Antarctica_Reference/MapServer/14/query?geometry=166.61%2C-77.86%2C166.7%2C-77.83&geometryType=esriGeometryEnvelope&inSR=4326&spatialRel=esriSpatialRelIntersects&outFields=*&outSR=4326&f=json",
     "literature/icefield/casey98.pdf": "https://transfer.data.aad.gov.au/aadc-maps/public/casey/casey_quarry_sep98.pdf",

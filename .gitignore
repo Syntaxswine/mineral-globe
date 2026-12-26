@@ -56,6 +56,10 @@
 !/Vugg-Aruba-lots.csv
 !/Vugg-Aruba-shipments.csv
 !/Vugg-Polar-*.csv
+!/Vugg-Antilles-*.csv
+!/source/occurrences/antilles.py
+!/source/occurrences/antilles.js
+!/source/occurrences/check_antilles.py
 !/source/occurrences/polar_quarries.py
 !/source/occurrences/ice_register.py
 !/source/occurrences/polar_quarries.js

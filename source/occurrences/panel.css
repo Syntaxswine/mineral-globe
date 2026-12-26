@@ -357,6 +357,37 @@ label{min-height:24px;font-size:14px}label i{width:10px;height:10px;border-radiu
 #trGroups details{padding:6px 0}
 #trSelect{max-width:100%}
 
+#dmPanel{line-height:1.55;overflow-wrap:anywhere;font-variant-numeric:tabular-nums}
+#dmPanel b,#dmPanel h3{font-size:inherit;letter-spacing:normal;text-transform:none;color:#e9f6fc}
+#dmPanel h3{font-size:17px;margin:10px 0}
+#dmPanel article{padding:10px 0;border-top:1px solid #375667}
+#dmPanel small{display:block;color:#b2ccdb}
+#dmPanel .inlineButton{margin:2px 9px 3px 0}
+#dmPanel p{margin:6px 0 10px}
+#dmPanel details{margin:12px 0}
+#dmPanel summary{cursor:pointer;color:#9bdaea}
+#dmPanel button[aria-pressed=true]{color:#ffda8b;border-bottom:1px solid currentColor}
+#dmPanel svg{height:auto;display:block;stroke:none;fill:none;width:100%;background-color:#102b3b;pointer-events:auto}
+#dmPanel svg g{cursor:pointer}
+#dmMap{max-width:188px;margin:auto;background-image:linear-gradient(#31505d66 1px,transparent 1px),linear-gradient(90deg,#31505d66 1px,transparent 1px);background-size:30px 30px}
+#dmMap g{stroke:#173344;fill:#a4eee6}
+#dmMap g.lit,#dmMap g:hover{fill:#ffd58c}
+#dmPanel #dmBars{max-width:538px;margin:auto}
+#dmBars text{font:12px system-ui;fill:#dff1eb;text-anchor:middle}
+.dmGrid,.dmTwo,.dmSpread,.dmChoices{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.dmSpread{grid-template-columns:minmax(124px,34%) 1fr;gap:18px}
+.dmGrid{grid-template-columns:repeat(4,1fr);margin:12px 0;gap:3px}
+.dmGrid button{text-align:left}
+.dmChoices{text-align:center;margin:10px auto}
+#dmPath{padding:15px;text-align:center;background:#102b3b}
+#dmPath>div{padding:8px;background:#264656;border-left:3px solid #f6c074}
+#dmPath>div:last-child{border-color:#80dbcc}
+#dmPath>span{color:#ffce88;font-size:18px}
+#dmPath .dmTwo b{background:#183746;padding:6px;margin-top:7px}
+.dmOx{display:grid;grid-template-columns:56px 1fr 42px;align-items:center;gap:6px;margin-top:4px;text-align:right}
+.dmOx span+span{background:#233f4d}
+.dmOx i{height:8px;background:#97decd;display:block}
+@media(max-width:560px){.dmSpread,.dmTwo{display:block}.dmGrid{grid-template-columns:1fr 1fr}#dmMap{max-width:142px}#dmPath .dmTwo b{display:block}#dmPanel .awTabs{gap:2px}}
 #aqPanel{font-variant-numeric:tabular-nums;line-height:1.55;overflow-wrap:anywhere}
 #aqPanel article{border-top:1px solid #3b5664;padding:9px 0}
 #aqPanel p{margin:6px 0 10px}
