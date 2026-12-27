@@ -41,7 +41,7 @@ At Torigatayama the address is in Suzaki. [Kochi Prefecture, section 5](https://
 
 ## When the nearest name is wrong
 
-The [2007 USGS Asia inventory](https://pubs.usgs.gov/of/2010/1254/) contributes 29 Japanese mine records. The [follow-up](Vugg-Gravel-positions.csv) displays 24 on the map and holds five. Ten name and material comparisons follow, plus a deliberately mismatched name in the last line. Both distance columns measure to the GSJ marker, first from the ASIA_DATA decimal fields and then separately from the degree and minute strings. All numbers are in metres. This is an audit queue. No earlier USGS coordinate was moved.
+The [2007 USGS Asia inventory](https://pubs.usgs.gov/of/2010/1254/) contributes 29 Japanese mine records. The [follow-up](Vugg-Gravel-positions.csv) displays 23 on the map and holds six. Ten name and material comparisons follow, plus a deliberately mismatched name in the last line. Both distance columns measure to the GSJ marker, first from the ASIA_DATA decimal fields and then separately from the degree and minute strings. All numbers are in metres. This is an audit queue. No earlier USGS coordinate was moved.
 
 | Position | Symbol | USGS name | Decimal to GSJ | DMS to GSJ |
 | --- | --- | --- | ---: | ---: |

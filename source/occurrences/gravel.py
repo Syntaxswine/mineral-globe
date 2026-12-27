@@ -9,7 +9,8 @@ D=Path(__file__).resolve().parent/'tsukumi64'
 def url(f):return (D/(f+'.url')).read_text().strip()
 HELD={968:('Bibai vs Hokuto',8231,2),979:('Nichinan, Miyazaki vs Tsukumi, Oita',596,90),
       980:('Hiroshima vs Kitakyushu, Fukuoka',0,80),981:('Ube vs Mine city',1497,74),
-      982:('Yamaguchi vs Mine city',1680,72)}
+      982:('Yamaguchi vs Mine city',1680,72),
+      995:('Aki ward vs Kawakita, Shobara. See Matsumoto p. 2 and Hida p. 62.',12113,0)}
 REJECT={'ASI-'+str(n):v[0]for n,v in HELD.items()}
 
 def grids(f):
@@ -143,8 +144,7 @@ def positions(controls):
     from naito import b,seq
     tr=fromstring(b('lime.html').decode()).xpath('//tr')
     cat={int(r['original']):r for r in tab('Naito-catalogue')}
-    leads={972:('Closer to Isa than Shigeyasu. Retain only a municipal reference.',1554,73),
-           995:('Aki ward vs the Shobara district symbol. Need operator evidence for the individual mine.',12113,0)}
+    leads={972:('Closer to Isa than Shigeyasu. Retain only a municipal reference.',1554,73)}
     for v,hits in controls:
         n=int(v['POSITION'])
         note,key,idx=HELD.get(n,leads.get(n,('',0,0)))

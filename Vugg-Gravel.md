@@ -2,7 +2,7 @@
 
 [Compare the first outline](https://syntaxswine.github.io/mineral-globe/#registers/gravel/curves/G1) · [Check Todaka](https://syntaxswine.github.io/mineral-globe/#registers/gravel/positions/ASI-979) · [Trace a quartz sample](https://syntaxswine.github.io/mineral-globe/#registers/gravel/takatori/M7-1-13) · [Revisit Bukuka](https://syntaxswine.github.io/mineral-globe/#registers/gravel/fluids/B13-1)
 
-Japan now has 12,013 public records under the source label and 11,759 under the separate interior test. Eleven of 45 Yearbook facilities have reviewed historical references covering 12 commodity entries. The other 34 remain open. The world total of 543,870 records includes repeated historical observations, registration areas, inventories of different dates and studies of the same operations. It cannot count distinct mines.
+Japan now has 12,012 public records under the source label and 11,758 under the separate interior test. Eleven of 45 Yearbook facilities have reviewed historical references covering 12 commodity entries. The other 34 remain open. The world total of 546,817 records includes repeated historical observations, registration areas, inventories of different dates and studies of the same operations. It cannot count distinct mines.
 
 ## A test of the grid
 
@@ -25,7 +25,7 @@ Among the original 398 matches, 38 become unresolved in the model. No cherry-pic
 
 **A second check gives a warning.** Treat 999999 as missing area. For the 1,319 usable pairs, divide absolute GRS80 geodesic area in square metres by 100 to obtain ares, then divide by the registered ares. The median ratio falls from 79.87 to 0.8044. In 492 cases the model still gives less than half or more than twice the reported area. Of these 492 warnings, 467 affect mapped references and 25 affect withheld codes. Each has a visible warning. Independent prefectural plans, particularly at G1, G590 and the G1188/G1212 collision, would distinguish a grid error from further transcription or boundary errors. Do not use the reconstruction for parcel boundaries.
 
-## Five positions withheld, one historical link
+## Six positions withheld, one historical link
 
 The [position check](Vugg-Gravel-positions.csv) screens 29 Japanese USGS 2007 mine positions against N03. It preserves DMS, decimals, precision code, operator, shapefile FID and the original place text. The [Limestone Association](https://www.limestone.gr.jp/introduction/member/) lists mines and contact addresses. Use the names and towns as controls. Offices do not give excavation coordinates.
 
@@ -37,7 +37,7 @@ The [position check](Vugg-Gravel-positions.csv) screens 29 Japanese USGS 2007 mi
 | ASI-981 Ube Isa | Ube vs Mine city | Row 74, GSJ-1497. |
 | ASI-982 Shuho | Yamaguchi city vs Mine city | Row 72, GSJ-1680. |
 
-All five original positions remain in the source and rejection tables. No replacement USGS pin was created. ASI-972 is in the expected municipality but closer to Isa than Shigeyasu. ASI-995 lands in Hiroshima’s Aki ward, 80 km from the broad Shokozan district symbol J12113. Both retain review flags. The subsequent [Nishiyama-higashi source check](Vugg-Nishiyama.md) finds stronger evidence against ASI-995. Do not use that coordinate for the mine or the samples.
+All six original positions remain in the source and rejection tables. No replacement USGS pin was created. ASI-972 is in the expected municipality but closer to Isa than Shigeyasu. ASI-995 lands in Hiroshima’s Aki ward, 80 km from the broad Shokozan district symbol J12113. The [Nishiyama-higashi source check](Vugg-Nishiyama.md) led to withholding ASI-995. ASI-972 remains under review. Do not use that coordinate for the mine or the samples.
 
 [Usuki sheet explanation, printed p. 58](https://www.gsj.jp/data/50KGM/PDF/GSJ_MAP_G050_14088_1968_D.pdf#page=64) identifies the Todaka-Tsukumi limestone operation and operator. It reports preparation in June 1958 and output in July 1959. The [operator’s chronology](https://www.todaka.co.jp/company/overview.html) instead distinguishes Suishozan in June 1958 from development of the second mine in May 1963 and extraction there in February 1964. The [2006 technical paper, pp. 624–625](https://www.jstage.jst.go.jp/article/shigentosozai/122/12/122_12_624/_pdf) names that second mine about 3 km west and explicitly connects Todaka-Tsukumi to Gomagara. Figure 1 separates the sections. [The operator](https://www.todaka.co.jp/work/todaka.html) also distinguishes the Kono-Yato face, opened in June 2004. JPN0173 now points to the historical GSJ-596 symbol for the operation. The earliest dates cannot be assigned to that face from these sources.
 

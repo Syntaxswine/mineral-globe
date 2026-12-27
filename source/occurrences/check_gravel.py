@@ -53,7 +53,11 @@ def verify(data,rows,table,manifest,original):
     assert sum(q<.5 or q>2 for q in ratios)==492
     for v in d['positions']:
         assert (v['decision']=='Withheld')==(v['id']in g.REJECT)==(v['id']not in rows)
-        if v['decision']=='Withheld':assert v['row_sha256']and v['note']==g.REJECT[v['id']]
+        if v['decision']=='Withheld':
+            assert v['note']==g.REJECT[v['id']]
+            if v['id']=='ASI-995':
+                assert v['comparison']=='J12113' and v['separation_m']=='80345.0' and not v['directory']
+            else:assert v['row_sha256']
     a={v['id']:v for v in d['takatori']}
     assert Counter(v['stage']for v in a.values()if v['kind']=='Crush leach')=={'1':84,'2':84,'3':56,'4':28}
     assert Counter(v['status']for v in a.values())=={'Reported':282,'Calculated':7,'Dash in table':23}

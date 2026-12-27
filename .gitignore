@@ -609,6 +609,11 @@
 !/source/occurrences/nishiyama.py
 !/Vugg-Nishiyama.md
 !/Vugg-Nishiyama-*.csv
+!/source/occurrences/namur.py
+!/source/occurrences/check_namur.py
+!/source/occurrences/namur.js
+!/Vugg-Namur.md
+!/Vugg-Namur-*.csv
 !/source/occurrences/gravel.py
 !/source/occurrences/check_gravel.py
 !/source/occurrences/gravel.js

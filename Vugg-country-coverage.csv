@@ -100,7 +100,7 @@ VA,Holy See (Vatican City State),,0,0,,No rows,country-list,0,0,0,0,0
 HN,Honduras,Honduras,99,0,MRDS 91 · LAC 4 · WU 2 · LMF 2,Multiple inventories,country-list,100,2,4,0,2
 HK,Hong Kong,Hong Kong,2,1,GAZ 1 · QRY 1,Multiple inventories,country-list,4,0,0,0,0
 HU,Hungary,Hungary,36,0,MRDS 11 · EUR 10 · WQC 9 · GCO 6,Multiple inventories,country-list,37,49,58,0,49
-IS,Iceland,Iceland,2,0,EUR 2,Single inventory,country-list,2,1,1,0,1
+IS,Iceland,Iceland,2950,516,VGN 2948 · EUR 2,Multiple inventories,country-list,2774,1,1,0,1
 IN,India,India,1410,0,GCO 491 · MRDS 296 · SWA 249 · GIO 238 · ASI 103 · WU 22 · WQC 7 · PH 4,Multiple inventories,country-list,1413,367,695,102,265
 ID,Indonesia,Indonesia,753,0,GCO 542 · SWA 68 · WU 62 · MRDS 42 · ASI 29 · GIO 6 · WQC 4,Multiple inventories,country-list,745,44,61,5,39
 IR,"Iran, Islamic Republic of",Iran,430,0,MRDS 173 · MEA 122 · SWA 92 · GIO 17 · GCO 15 · WQC 11,Multiple inventories,country-list,428,108,128,13,95
@@ -110,7 +110,7 @@ IM,Isle of Man,Isle of Man,28,2,ISL 28,Single inventory,country-list,23,0,0,0,0
 IL,Israel,Israel,16,2,MRDS 11 · PH 4 · MEA 1,Multiple inventories,country-list,10,21,21,0,21
 IT,Italy,Italy,3341,107,LOM 3234 · MRDS 68 · EUR 38 · GCO 1,Multiple inventories,country-list,3343,27,36,0,27
 JM,Jamaica,Jamaica,188,0,MRDS 177 · LMF 5 · WU 3 · LAC 3,Multiple inventories,country-list,184,7,7,0,7
-JP,Japan,Japan,12013,0,GSJ 10411 · JGR 1187 · MRDS 230 · NEA 159 · ASI 24 · PH 1 · GCO 1,Multiple inventories,country-list,11759,45,46,11,34
+JP,Japan,Japan,12012,0,GSJ 10411 · JGR 1187 · MRDS 230 · NEA 159 · ASI 23 · PH 1 · GCO 1,Multiple inventories,country-list,11758,45,46,11,34
 JE,Jersey,Jersey,3,0,ISL 3,Single inventory,country-list,3,0,0,0,0
 JO,Jordan,Jordan,17,0,MRDS 7 · MEA 6 · PH 4,Multiple inventories,country-list,17,45,47,0,45
 KZ,Kazakhstan,Kazakhstan,333,0,MRDS 94 · NEU 69 · KBA 40 · KTG 33 · WU 26 · GCO 21 · WQC 18 · KQS 15 · PH 7 · GIO 7 · KML 3,Multiple inventories,country-list,331,168,193,30,138

@@ -168,6 +168,8 @@ def generate():
     taiga.register(put,links,mine_surveys.table)
     import veld
     veld.register(put,links,mine_surveys.table)
+    import namur
+    namur.register(put,links,mine_surveys.table)
     import gravel
     gravel.register(put,links,mine_surveys.table)
     import naito

@@ -1,0 +1,477 @@
+﻿id,sheet,row,depth,sample,grain,fi,code,kind,Th_C,observation,fia,range_cell,salinity_wt_pct_NaCl_eq,basis,quality,review,initial,final,i3425,i3260,ratio,molality,g_per_kg_solvent,raman,freezing,file,source
+T3-3,Table. S3,3,1058,,2,,,L1-rich,243,,L_FIA 1,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-4,Table. S3,4,1058,,2,,,L1-rich,268,,L_FIA 1,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-5,Table. S3,5,1058,,2,,,L1-rich,248,,L_FIA 1,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-6,Table. S3,6,1290,,A2,,,L1-rich,260,,L_FIA 2,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-7,Table. S3,7,1290,,A2,,,L1-rich,244,,L_FIA 2,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-8,Table. S3,8,1290,,A2,,,L1-rich,170,,L_FIA 2,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-9,Table. S3,9,1290,,A1,,,L1-rich,296,,L_FIA,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-10,Table. S3,10,1290,,B3,,,L1-rich,219,,L_FIA,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-11,Table. S3,11,1290,,8,,,L1-rich,324,,L_FIA 3,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-12,Table. S3,12,1290,,8,,,L1-rich,290,,L_FIA 3,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-13,Table. S3,13,1290,,12,,,L1-rich,320,,L_FIA,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-14,Table. S3,14,1350,,1,,,L1-rich,157,Decrepitated at 286,L_FIA 4,146,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-15,Table. S3,15,1350,,1,,,L1-rich,247,,L_FIA 4,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-16,Table. S3,16,1350,,1,,,L1-rich,295,,L_FIA 4,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-17,Table. S3,17,1350,,1,,,L1-rich,295,,L_FIA 4,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-18,Table. S3,18,1350,,1,,,L1-rich,295,,L_FIA 4,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-19,Table. S3,19,1350,,1,,,L1-rich,176,,L_FIA 4,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-20,Table. S3,20,1350,,1,,,L1-rich,289,,L_FIA 4,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-21,Table. S3,21,1350,,1,,,L1-rich,269,,L_FIA 4,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-22,Table. S3,22,1350,,1,,,L1-rich,303,,L_FIA 4,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-23,Table. S3,23,1350,,2,,,L1-rich,146,,L_FIA,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-24,Table. S3,24,1350,,3,,,L1-rich,127,,L_FIA,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-25,Table. S3,25,1350,,3,,,L1-rich,534,,L_FIA,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-26,Table. S3,26,1500,,E6,,,L1-rich,160,,L_FIA,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-27,Table. S3,27,1500,,E6,,,L1-rich,273,,L_FIA,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-28,Table. S3,28,1500,,10,,,L1-rich,242,,L_FIA,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-29,Table. S3,29,1500,,5,,,L1-rich,272,,L_FIA,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-30,Table. S3,30,1500,,5,,,L1-rich,265,,L_FIA,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-31,Table. S3,31,1500,,8,,,L1-rich,304,,L_FIA 5,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-32,Table. S3,32,1500,,8,,,L1-rich,304,,L_FIA 5,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-33,Table. S3,33,1718,,6,,,L1-rich,335,,L_FIA 6,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-34,Table. S3,34,1718,,6,,,L1-rich,335,,L_FIA 6,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-35,Table. S3,35,1718,,6,,,L1-rich,261,,L_FIA 6,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-36,Table. S3,36,1718,,7,,,L1-rich,123,,L_FIA 7,195,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-37,Table. S3,37,1718,,7,,,L1-rich,318,,L_FIA 7,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-38,Table. S3,38,1718,,7,,,L1-rich,182,,L_FIA 7,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-39,Table. S3,39,1718,,7,,,L1-rich,223,,L_FIA 7,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-40,Table. S3,40,1718,,7,,,L1-rich,223,,L_FIA 7,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-41,Table. S3,41,1718,,7,,,L1-rich,218,,L_FIA 8,226,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-42,Table. S3,42,1718,,7,,,L1-rich,234,,L_FIA 8,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-43,Table. S3,43,1718,,7,,,L1-rich,238,,L_FIA 8,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-44,Table. S3,44,1718,,7,,,L1-rich,444,,L_FIA 8,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-45,Table. S3,45,1718,,7,,,L1-rich,235,,L_FIA 8,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-46,Table. S3,46,1718,,7,,,L1-rich,401,Decrepitated at 444,L_FIA 8,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-47,Table. S3,47,1718,,7,,,L1-rich,344,,L_FIA 9,137,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-48,Table. S3,48,1718,,7,,,L1-rich,207,,L_FIA 9,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-49,Table. S3,49,1718,,7,,,L1-rich,221,,L_FIA 9,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-50,Table. S3,50,1718,,7,,,L1-rich,238,,L_FIA 9,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-51,Table. S3,51,1730,,B2,,,L1-rich,218,,L_FIA,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-52,Table. S3,52,1730,,5,,,L1-rich,191,,L_FIA,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-53,Table. S3,53,1730,,2,,,L1-rich,233,,L_FIA,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-54,Table. S3,54,1730,,2,,,L1-rich,256,,L_FIA,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-55,Table. S3,55,1730,,3,,,L1-rich,190,,L_FIA,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-56,Table. S3,56,1730,,3,,,L1-rich,521,,L_FIA,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-57,Table. S3,57,1730,,4,,,L1-rich,510,,L_FIA,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-58,Table. S3,58,1290,,4,,,L1-rich,275,,L_FIA,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-59,Table. S3,59,1290,,5,,,L1-rich,180,,L_FIA 10,118,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-60,Table. S3,60,1290,,5,,,L1-rich,180,,L_FIA 10,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-61,Table. S3,61,1290,,5,,,L1-rich,240,,L_FIA 10,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-62,Table. S3,62,1290,,5,,,L1-rich,240,,L_FIA 10,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-63,Table. S3,63,1290,,5,,,L1-rich,298,,L_FIA 10,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-64,Table. S3,64,1290,,6,,,L1-rich,273,,L_FIA,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-65,Table. S3,65,1290,,6,,,L1-rich,291,,L_FIA,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-66,Table. S3,66,1500,,3,,,L1-rich,216,,L_FIA,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-67,Table. S3,67,1290,,3,,,L1-rich,177,,L_FIA,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-68,Table. S3,68,1730,,1,,,L1-rich,315,,L_FIA,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-69,Table. S3,69,1730,,1,,,L1-rich,247,,L_FIA,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-70,Table. S3,70,1058,,2,,,L2-rich,253,,L_FIA,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-71,Table. S3,71,1058,,3,,,L2-rich,305,,L_FIA,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-72,Table. S3,72,1058,,3,,,L2-rich,312,,L_FIA,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-73,Table. S3,73,1290,,B3,,,L2-rich,140,,L_FIA 11,155,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-74,Table. S3,74,1290,,B3,,,L2-rich,247,,L_FIA 11,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-75,Table. S3,75,1290,,B3,,,L2-rich,295,,L_FIA 11,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-76,Table. S3,76,1290,,B3,,,L2-rich,266,,L_FIA 11,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-77,Table. S3,77,1290,,B3,,,L2-rich,174,,L_FIA 11,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-78,Table. S3,78,1290,,3,,,L2-rich,291,,L_FIA 12,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-79,Table. S3,79,1290,,3,,,L2-rich,291,,L_FIA 12,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-80,Table. S3,80,1290,,3,,,L2-rich,295,,L_FIA 12,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-81,Table. S3,81,1290,,3,,,L2-rich,296,,L_FIA 12,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-82,Table. S3,82,1290,,5,,,L2-rich,220,,L_FIA,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-83,Table. S3,83,1290,,5,,,L2-rich,210,,L_FIA,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-84,Table. S3,84,1290,,11,,,L2-rich,294,,L_FIA,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-85,Table. S3,85,1350,,1,,,L2-rich,197,,L_FIA,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-86,Table. S3,86,1350,,3,,,L2-rich,115,,L_FIA,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-87,Table. S3,87,1500,,E6,,,L2-rich,246,,L_FIA 13,85,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-88,Table. S3,88,1500,,E6,,,L2-rich,257,,L_FIA 13,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-89,Table. S3,89,1500,,E6,,,L2-rich,187,,L_FIA 13,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-90,Table. S3,90,1500,,E6,,,L2-rich,272,,L_FIA 13,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-91,Table. S3,91,1500,,E6,,,L2-rich,196,,L_FIA 13,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-92,Table. S3,92,1500,,E6,,,L2-rich,195,,L_FIA 13,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-93,Table. S3,93,1500,,E6,,,L2-rich,162,,L_FIA 13,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-94,Table. S3,94,1500,,A1,,,L2-rich,220,,L_FIA,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-95,Table. S3,95,1500,,A1,,,L2-rich,241,,L_FIA,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-96,Table. S3,96,1500,,10,,,L2-rich,241,,L_FIA,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-97,Table. S3,97,1500,,10,,,L2-rich,192,,L_FIA 14,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-98,Table. S3,98,1500,,10,,,L2-rich,192,,L_FIA 14,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-99,Table. S3,99,1500,,10,,,L2-rich,192,,L_FIA 14,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-100,Table. S3,100,1500,,10,,,L2-rich,303,,L_FIA,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-101,Table. S3,101,1500,,10,,,L2-rich,194,,L_FIA,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-102,Table. S3,102,1500,,10,,,L2-rich,243,,L_FIA,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-103,Table. S3,103,1500,,10,,,L2-rich,231,,L_FIA,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-104,Table. S3,104,1500,,13,,,L2-rich,353,,L_FIA,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-105,Table. S3,105,1500,,5,,,L2-rich,>573,,L_FIA,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-106,Table. S3,106,1500,,9,,,L2-rich,369,,L_FIA,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-107,Table. S3,107,1500,,9,,,L2-rich,361,,L_FIA,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-108,Table. S3,108,1718,,1,,,L2-rich,178,,L_FIA,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-109,Table. S3,109,1718,,2,,,L2-rich,309,,L_FIA 15,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-110,Table. S3,110,1718,,2,,,L2-rich,265,,L_FIA 15,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-111,Table. S3,111,1718,,2,,,L2-rich,355,,L_FIA 15,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-112,Table. S3,112,1718,,2,,,L2-rich,337,,L_FIA 15,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-113,Table. S3,113,1718,,2,,,L2-rich,301,,L_FIA 15,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-114,Table. S3,114,1718,,2,,,L2-rich,344,,L_FIA 15,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-115,Table. S3,115,1718,,2,,,L2-rich,358,,L_FIA 15,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-116,Table. S3,116,1718,,2,,,L2-rich,348,,L_FIA 15,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-117,Table. S3,117,1718,,4,,,L2-rich,310,,L_FIA,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-118,Table. S3,118,1718,,4,,,L2-rich,272,,L_FIA,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-119,Table. S3,119,1718,,5,,,L2-rich,177,,L_FIA 16,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-120,Table. S3,120,1718,,5,,,L2-rich,178,,L_FIA 16,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-121,Table. S3,121,1718,,5,,,L2-rich,122,,L_FIA 16,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-122,Table. S3,122,1718,,5,,,L2-rich,220,,L_FIA 16,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-123,Table. S3,123,1718,,5,,,L2-rich,136,,L_FIA 16,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-124,Table. S3,124,1718,,5,,,L2-rich,223,,L_FIA 16,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-125,Table. S3,125,1718,,5,,,L2-rich,210,,L_FIA 16,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-126,Table. S3,126,1718,,5,,,L2-rich,223,,L_FIA 16,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-127,Table. S3,127,1718,,6,,,L2-rich,347,,L_FIA,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-128,Table. S3,128,1718,,6,,,L2-rich,249,,L_FIA,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-129,Table. S3,129,1718,,6,,,L2-rich,243,,L_FIA 17,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-130,Table. S3,130,1718,,6,,,L2-rich,228,,L_FIA 17,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-131,Table. S3,131,1718,,6,,,L2-rich,228,,L_FIA 17,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-132,Table. S3,132,1718,,6,,,L2-rich,228,,L_FIA 17,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-133,Table. S3,133,1718,,6,,,L2-rich,288,,L_FIA 17,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-134,Table. S3,134,1718,,6,,,L2-rich,462,,L_FIA 17,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-135,Table. S3,135,1718,,6,,,L2-rich,462,,L_FIA 17,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-136,Table. S3,136,1718,,7,,,L2-rich,188,,L_FIA 7,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-137,Table. S3,137,1718,,7,,,L2-rich,223,,L_FIA 7,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-138,Table. S3,138,1718,,7,,,L2-rich,237,,L_FIA 7,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-139,Table. S3,139,1718,,7,,,L2-rich,232,,L_FIA 18,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-140,Table. S3,140,1718,,7,,,L2-rich,278,,L_FIA 18,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-141,Table. S3,141,1718,,7,,,L2-rich,245,,L_FIA 18,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-142,Table. S3,142,1718,,7,,,L2-rich,257,,L_FIA 18,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-143,Table. S3,143,1718,,7,,,L2-rich,189,,L_FIA 18,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-144,Table. S3,144,1718,,7,,,L2-rich,232,,L_FIA 18,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-145,Table. S3,145,1718,,7,,,L2-rich,232,,L_FIA 18,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-146,Table. S3,146,1730,,B1,,,L2-rich,257,,L_FIA,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-147,Table. S3,147,1730,,5,,,L2-rich,173,,L_FIA,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-148,Table. S3,148,1730,,2,,,L2-rich,333,,L_FIA,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-149,Table. S3,149,1730,,2,,,L2-rich,225,,L_FIA,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-150,Table. S3,150,1730,,2,,,L2-rich,234,,L_FIA 19,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-151,Table. S3,151,1730,,2,,,L2-rich,158,,L_FIA 19,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-152,Table. S3,152,1730,,2,,,L2-rich,223,,L_FIA 19,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-153,Table. S3,153,1730,,2,,,L2-rich,211,,L_FIA 19,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-154,Table. S3,154,1730,,3,,,L2-rich,155,,L_FIA 20,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-155,Table. S3,155,1730,,3,,,L2-rich,155,,L_FIA 20,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-156,Table. S3,156,1730,,3,,,L2-rich,155,,L_FIA 20,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-157,Table. S3,157,1730,,3,,,L2-rich,155,,L_FIA 20,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-158,Table. S3,158,1730,,4,,,L2-rich,241,,L_FIA 21,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-159,Table. S3,159,1730,,4,,,L2-rich,260,,L_FIA 21,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-160,Table. S3,160,1730,,4,,,L2-rich,282,,L_FIA 21,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-161,Table. S3,161,1730,,4,,,L2-rich,440,,L_FIA 21,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-162,Table. S3,162,1730,,4,,,L2-rich,>573,,L_FIA 21,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-163,Table. S3,163,1730,,4,,,L2-rich,>573,,L_FIA 21,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-164,Table. S3,164,1290,,4,,,L2-rich,105,,L_FIA 21,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-165,Table. S3,165,1290,,5,,,L2-rich,261,,L_FIA 22,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-166,Table. S3,166,1290,,5,,,L2-rich,249,,L_FIA 22,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-167,Table. S3,167,1290,,5,,,L2-rich,298,,L_FIA 22,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-168,Table. S3,168,1290,,5,,,L2-rich,288,,L_FIA 22,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-169,Table. S3,169,1290,,5,,,L2-rich,233,,L_FIA 22,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-170,Table. S3,170,1290,,6,,,L2-rich,301,,L_FIA,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-171,Table. S3,171,1290,,7,,,L2-rich,204,,L_FIA,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-172,Table. S3,172,1500,,11,,,L2-rich,220,,L_FIA 33,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-173,Table. S3,173,1500,,11,,,L2-rich,193,,L_FIA 33,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-174,Table. S3,174,1500,,11,,,L2-rich,193,,L_FIA 33,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-175,Table. S3,175,1500,,11,,,L2-rich,193,,L_FIA 33,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-176,Table. S3,176,1500,,11,,,L2-rich,217,,L_FIA 33,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-177,Table. S3,177,1500,,1,,,L2-rich,277,,L_FIA,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-178,Table. S3,178,1730,,1,,,L2-rich,231,,L_FIA,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-179,Table. S3,179,1730,,6,,,L2-rich,406,,L_FIA,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-180,Table. S3,180,1730,,6,,,L2-rich,298,,L_FIA,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-181,Table. S3,181,1290,,B3,,,L3-rich,198,,L_FIA,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-182,Table. S3,182,1290,,A1,,,L3-rich,>573,,L_FIA,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-183,Table. S3,183,1290,,9,,,L3-rich,>573,,L_FIA,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-184,Table. S3,184,1350,,5,,,L3-rich,>573,,L_FIA,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-185,Table. S3,185,1500,,10,,,L3-rich,226,,L_FIA,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-186,Table. S3,186,1500,,10,,,L3-rich,191,,L_FIA,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-187,Table. S3,187,1500,,13,,,L3-rich,232,,L_FIA,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-188,Table. S3,188,1500,,13,,,L3-rich,269,,L_FIA,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-189,Table. S3,189,1500,,13,,,L3-rich,270,,L_FIA,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-190,Table. S3,190,1500,,13,,,L3-rich,295,,L_FIA,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-191,Table. S3,191,1500,,5,,,L3-rich,476,,L_FIA,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-192,Table. S3,192,1500,,8,,,L3-rich,264,,L_FIA,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-193,Table. S3,193,1718,,1,,,L3-rich,160,,L_FIA,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-194,Table. S3,194,1718,,5,,,L3-rich,182,,L_FIA,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-195,Table. S3,195,1718,,5,,,L3-rich,254,,L_FIA,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-196,Table. S3,196,1718,,6,,,L3-rich,137,,L_FIA,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-197,Table. S3,197,1718,,7,,,L3-rich,228,,L_FIA,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-198,Table. S3,198,1718,,7,,,L3-rich,204,,L_FIA,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-199,Table. S3,199,1730,,B2,,,L3-rich,413,,L_FIA,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-200,Table. S3,200,1730,,B2,,,L3-rich,225,,L_FIA,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-201,Table. S3,201,1290,,1,,,L3-rich,255,,L_FIA,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-202,Table. S3,202,1290,,2,,,L3-rich,267,,L_FIA,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-203,Table. S3,203,1290,,2,,,L3-rich,317,,L_FIA,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-204,Table. S3,204,1290,,4,,,L3-rich,191,,L_FIA,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-205,Table. S3,205,1290,,5,,,L3-rich,287,,L_FIA,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-206,Table. S3,206,1290,,5,,,L3-rich,270,,L_FIA,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-207,Table. S3,207,1290,,7,,,L3-rich,232,,L_FIA,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-208,Table. S3,208,1500,,2,,,L3-rich,313,,L_FIA,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-209,Table. S3,209,1500,,4,,,L3-rich,264,,L_FIA,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-210,Table. S3,210,1500,,11,,,L3-rich,204,,L_FIA,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-211,Table. S3,211,1058,,2,,,L3-rich,316,,L_FIA,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-212,Table. S3,212,1290,,4,,,L3-rich,261,,L_FIA,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-213,Table. S3,213,1730,,2,,,L3-rich,260,,L_FIA,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-214,Table. S3,214,1290,,10,,,M-brine,>573,,M_FIA,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-215,Table. S3,215,1290,,11,,,M-brine,>573,,M_FIA,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-216,Table. S3,216,1350,,5,,,M-brine,>573,,M_FIA,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-217,Table. S3,217,1500,,E6,,,M-brine,571,,M_FIA,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-218,Table. S3,218,1500,,7,,,M-brine,>573,Bluble dissapear at 479,M_FIA,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-219,Table. S3,219,1500,,10,,,M-brine,>573,,M_FIA,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-220,Table. S3,220,1500,,5,,,M-brine,>573,,M_FIA,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-221,Table. S3,221,1718,,3,,,M-brine,>573,,M_FIA 1,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-222,Table. S3,222,1718,,3,,,M-brine,>573,,M_FIA 1,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-223,Table. S3,223,1718,,3,,,M-brine,562,,M_FIA 1,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-224,Table. S3,224,1718,,4,,,M-brine,471,,M_FIA 2,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-225,Table. S3,225,1718,,4,,,M-brine,428,,M_FIA 2,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-226,Table. S3,226,1718,,4,,,M-brine,557,,M_FIA 2,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-227,Table. S3,227,1718,,5,,,M-brine,>573,,M_FIA 3,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-228,Table. S3,228,1718,,5,,,M-brine,>573,Bluble dissapear at 482,M_FIA 3,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-229,Table. S3,229,1718,,5,,,M-brine,>573,,M_FIA 3,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-230,Table. S3,230,1730,,4,,,M-brine,>573,,M_FIA,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-231,Table. S3,231,1350,,5,,,M-brine,>573,,M_FIA 4,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-232,Table. S3,232,1350,,5,,,M-brine,>573,,M_FIA 4,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-233,Table. S3,233,1350,,5,,,M-brine,>573,Bluble dissapear at 489,M_FIA 4,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-234,Table. S3,234,1350,,5,,,M-brine,>573,,M_FIA 4,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-235,Table. S3,235,1350,,5,,,M-brine,>573,,M_FIA 4,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-236,Table. S3,236,1350,,5,,,M-brine,>573,Bluble dissapear at 497,M_FIA 4,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-237,Table. S3,237,1058,,2,,,M-brine,>573,,M_FIA,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-238,Table. S3,238,1290,,14,,,M-brine,548,,M_FIA 5,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-239,Table. S3,239,1290,,14,,,M-brine,>573,,M_FIA 5,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-240,Table. S3,240,1290,,14,,,M-brine,>573,,M_FIA 5,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-241,Table. S3,241,1058,,2,,,S-brine,356,Bluble dissapear at 160,S_FIA,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-242,Table. S3,242,1058,,3,,,S-brine,287,Bluble dissapear at 215,S_FIA,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-243,Table. S3,243,1350,,2,,,S-brine,>573,,S_FIA,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-244,Table. S3,244,1350,,3,,,S-brine,570,,S_FIA,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-245,Table. S3,245,1350,,4,,,S-brine,478,,S_FIA,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-246,Table. S3,246,1500,,7,,,S-brine,287,Solid dissapear at 175,S_FIA,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-247,Table. S3,247,1500,,7,,,S-brine,565,,S_FIA,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-248,Table. S3,248,1500,,2,,,S-brine,246,Bluble dissapear at 175,S_FIA,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-249,Table. S3,249,1500,,10,,,S-brine,358,,S_FIA,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-250,Table. S3,250,1500,,13,,,S-brine,232,,S_FIA,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-251,Table. S3,251,1500,,13,,,S-brine,562,,S_FIA 1,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-252,Table. S3,252,1500,,13,,,S-brine,573,,S_FIA 1,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-253,Table. S3,253,1500,,13,,,S-brine,534,,S_FIA,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-254,Table. S3,254,1500,,5,,,S-brine,>573,,S_FIA 2,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-255,Table. S3,255,1500,,5,,,S-brine,477,,S_FIA 2,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-256,Table. S3,256,1500,,5,,,S-brine,449,,S_FIA 2,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-257,Table. S3,257,1500,,5,,,S-brine,345,,S_FIA 2,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-258,Table. S3,258,1718,,1,,,S-brine,323,Bubble dissapear at 227,S_FIA,,,,,S3 and S4 differ,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-259,Table. S3,259,1718,,1,,,S-brine,>573,Bubble dissapear at 328,S_FIA,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-260,Table. S3,260,1718,,1,,,S-brine,388,,S_FIA,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-261,Table. S3,261,1718,,2,,,S-brine,>573,,S_FIA,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-262,Table. S3,262,1718,,3,,,S-brine,230,,S_FIA 3,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-263,Table. S3,263,1718,,3,,,S-brine,515,Bubble dissapear at 303,S_FIA 3,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-264,Table. S3,264,1718,,6,,,S-brine,483,,S_FIA,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-265,Table. S3,265,1718,,7,,,S-brine,>573,,S_FIA 4,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-266,Table. S3,266,1718,,7,,,S-brine,441,,S_FIA 4,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-267,Table. S3,267,1718,,7,,,S-brine,444,,S_FIA 4,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-268,Table. S3,268,1718,,7,,,S-brine,265,,S_FIA 4,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-269,Table. S3,269,1730,,5,,,S-brine,457,,S_FIA,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-270,Table. S3,270,1730,,2,,,S-brine,558,,S_FIA,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-271,Table. S3,271,1730,,2,,,S-brine,434,,S_FIA 5,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-272,Table. S3,272,1730,,2,,,S-brine,>573,,S_FIA 5,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-273,Table. S3,273,1730,,2,,,S-brine,>573,,S_FIA 5,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-274,Table. S3,274,1730,,3,,,S-brine,514,,S_FIA,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-275,Table. S3,275,1730,,4,,,S-brine,445,,S_FIA 6,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-276,Table. S3,276,1730,,4,,,S-brine,366,Decrepitated at 457,S_FIA 6,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-277,Table. S3,277,1730,,4,,,S-brine,356,Bubble dissapear at 201,S_FIA 6,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-278,Table. S3,278,1730,,4,,,S-brine,502,,S_FIA 6,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-279,Table. S3,279,1730,,4,,,S-brine,488,,S_FIA 6,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-280,Table. S3,280,1730,,4,,,S-brine,525,,S_FIA 6,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-281,Table. S3,281,1730,,4,,,S-brine,>573,Bubble dissapear at 452,S_FIA 6,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-282,Table. S3,282,1730,,4,,,S-brine,472,,S_FIA 6,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-283,Table. S3,283,1730,,4,,,S-brine,531,,S_FIA 6,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-284,Table. S3,284,1730,,4,,,S-brine,552,,S_FIA 6,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-285,Table. S3,285,1350,,5,,,S-brine,>573,,S_FIA,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-286,Table. S3,286,1350,,1,,,S-brine,292,,S_FIA,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-287,Table. S3,287,1058,,3,,,S-brine,>573,,S_FIA,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-288,Table. S3,288,1058,,2,,,S-brine,356,,S_FIA,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-289,Table. S3,289,1058,,2,,,S-brine,>573,,S_FIA,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-290,Table. S3,290,1350,,1,,,S-brine,422,,S_FIA,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-291,Table. S3,291,1290,,13,,,S-brine,277,,S_FIA,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-292,Table. S3,292,1290,,12,,,S-brine,538, ,S_FIA,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-293,Table. S3,293,1290,,14,,,S-brine,476,,S_FIA,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-294,Table. S3,294,1058,,4,,,V-rich,314,,V_FIA 1,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-295,Table. S3,295,1058,,4,,,V-rich,335,,V_FIA 1,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-296,Table. S3,296,1058,,4,,,V-rich,340,,V_FIA 1,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-297,Table. S3,297,1058,,4,,,V-rich,334,,V_FIA 1,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-298,Table. S3,298,1058,,4,,,V-rich,315,,V_FIA 1,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-299,Table. S3,299,1058,,4,,,V-rich,423,,V_FIA 1,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-300,Table. S3,300,1058,,4,,,V-rich,423,,V_FIA 1,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-301,Table. S3,301,1290,,A1,,,V-rich,>573,,V_FIA,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-302,Table. S3,302,1290,,A1,,,V-rich,>573,,V_FIA,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-303,Table. S3,303,1500,,12,,,V-rich,283,,V_FIA,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-304,Table. S3,304,1500,,12,,,V-rich,581,,V_FIA,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-305,Table. S3,305,1500,,10,,,V-rich,581,,V_FIA 2,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-306,Table. S3,306,1500,,10,,,V-rich,563,,V_FIA 2,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-307,Table. S3,307,1500,,10,,,V-rich,581,,V_FIA 2,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-308,Table. S3,308,1500,,10,,,V-rich,327,,V_FIA 2,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-309,Table. S3,309,1500,,10,,,V-rich,366,,V_FIA 2,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-310,Table. S3,310,1500,,10,,,V-rich,298,,V_FIA 2,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-311,Table. S3,311,1718,,10,,,V-rich,581,,V_FIA 2,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-312,Table. S3,312,1718,,10,,,V-rich,581,,V_FIA 2,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-313,Table. S3,313,1718,,10,,,V-rich,439,,V_FIA 2,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-314,Table. S3,314,1718,,10,,,V-rich,447,,V_FIA 2,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-315,Table. S3,315,1718,,10,,,V-rich,406,,V_FIA 2,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-316,Table. S3,316,1718,,10,,,V-rich,406,,V_FIA 2,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-317,Table. S3,317,1730,,B2,,,V-rich,440,,V_FIA,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-318,Table. S3,318,1290,,14,,,V-rich,289,,V_FIA 3,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-319,Table. S3,319,1290,,14,,,V-rich,405,,V_FIA 3,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-320,Table. S3,320,1290,,14,,,V-rich,423,,V_FIA 3,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-321,Table. S3,321,1290,,15,,,V-rich,357,,V_FIA,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-322,Table. S3,322,1730,,10,,,V-rich,>573,,V_FIA 4,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-323,Table. S3,323,1730,,10,,,V-rich,492,,V_FIA 4,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-324,Table. S3,324,1730,,10,,,V-rich,>573,,V_FIA 4,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-325,Table. S3,325,1730,,10,,,V-rich,>573,,V_FIA 4,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-326,Table. S3,326,1730,,10,,,V-rich,371,,V_FIA 4,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-327,Table. S3,327,1350,,1,,,V-rich,521,,V_FIA,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-328,Table. S3,328,1350,,1,,,V-rich,>573,,V_FIA,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T3-329,Table. S3,329,1350,,1,,,V-rich,>573,,V_FIA,,,,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T4-3,Table. S4,3,1290,,10,,,M-brine,>573,,,,>71.06,Brine calculation,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T4-4,Table. S4,4,1290,,11,,,M-brine,>573,,,,>71.06,Brine calculation,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T4-5,Table. S4,5,1350,,5,,,M-brine,>573,,,,>71.06,Brine calculation,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T4-6,Table. S4,6,1500,,E6,,,M-brine,571,,,,69.75691309559124,Brine calculation,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T4-7,Table. S4,7,1500,,7,,,M-brine,>573,,,,>71.06,Brine calculation,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T4-8,Table. S4,8,1500,,10,,,M-brine,>573,,,,>71.06,Brine calculation,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T4-9,Table. S4,9,1500,,5,,,M-brine,>573,,,,>71.06,Brine calculation,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T4-10,Table. S4,10,1718,,3,,,M-brine,>573,,,,>71.06,Brine calculation,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T4-11,Table. S4,11,1718,,3,,,M-brine,>573,,,,>71.06,Brine calculation,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T4-12,Table. S4,12,1718,,3,,,M-brine,562,,,,68.46046755748081,Brine calculation,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T4-13,Table. S4,13,1718,,4,,,M-brine,471,,,,55.91476518098615,Brine calculation,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T4-14,Table. S4,14,1718,,4,,,M-brine,428,,,,50.608224885549156,Brine calculation,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T4-15,Table. S4,15,1718,,4,,,M-brine,557,,,,67.74226017312856,Brine calculation,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T4-16,Table. S4,16,1718,,5,,,M-brine,>573,,,,>71.06,Brine calculation,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T4-17,Table. S4,17,1718,,5,,,M-brine,>573,,,,>71.06,Brine calculation,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T4-18,Table. S4,18,1718,,5,,,M-brine,>573,,,,>71.06,Brine calculation,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T4-19,Table. S4,19,1730,,4,,,M-brine,>573,,,,>71.06,Brine calculation,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T4-20,Table. S4,20,1058,,2,,,S-brine,356,,,,42.964273807323075,Brine calculation,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T4-21,Table. S4,21,1058,,3,,,S-brine,287,,,,37.187153447965194,Brine calculation,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T4-22,Table. S4,22,1350,,2,,,S-brine,>573,,,,>71.06,Brine calculation,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T4-23,Table. S4,23,1350,,3,,,S-brine,570,,,,69.61267332272763,Brine calculation,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T4-24,Table. S4,24,1350,,4,,,S-brine,478,,,,56.824459666286245,Brine calculation,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T4-25,Table. S4,25,1500,,7,,,S-brine,287,,,,37.187153447965194,Brine calculation,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T4-26,Table. S4,26,1500,,7,,,S-brine,565,,,,68.89215069640314,Brine calculation,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T4-27,Table. S4,27,1500,,2,,,S-brine,246,,,,34.43165813116355,Brine calculation,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T4-28,Table. S4,28,1500,,10,,,S-brine,358,,,,43.15425323429787,Brine calculation,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T4-29,Table. S4,29,1500,,13,,,S-brine,562,,,,68.46046755748081,Brine calculation,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T4-30,Table. S4,30,1500,,13,,,S-brine,232,,,,33.5964244267331,Brine calculation,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T4-31,Table. S4,31,1500,,13,,,S-brine,573,,,,70.04550791170365,Brine calculation,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T4-32,Table. S4,32,1500,,13,,,S-brine,534,,,,64.4668842062843,Brine calculation,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T4-33,Table. S4,33,1500,,5,,,S-brine,>573,,,,>71.06,Brine calculation,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T4-34,Table. S4,34,1500,,5,,,S-brine,477,,,,56.69378431848336,Brine calculation,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T4-35,Table. S4,35,1500,,5,,,S-brine,449,,,,53.13646159373493,Brine calculation,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T4-36,Table. S4,36,1500,,5,,,S-brine,345,,,,41.94243770572121,Brine calculation,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T4-37,Table. S4,37,1718,,1,,,S-brine,328,,,,40.0150170899938,Brine calculation,,S3 and S4 differ,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T4-38,Table. S4,38,1718,,1,,,S-brine,>573,,,,>71.06,Brine calculation,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T4-39,Table. S4,39,1718,,1,,,S-brine,388,,,,46.15875869196123,Brine calculation,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T4-40,Table. S4,40,1718,,2,,,S-brine,>573,,,,>71.06,Brine calculation,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T4-41,Table. S4,41,1718,,3,,,S-brine,230,,,,33.48127810755406,Brine calculation,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T4-42,Table. S4,42,1718,,3,,,S-brine,515,,,,61.810752726519006,Brine calculation,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T4-43,Table. S4,43,1718,,6,,,S-brine,483,,,,57.481337890215585,Brine calculation,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T4-44,Table. S4,44,1718,,7,,,S-brine,>573,,,,>71.06,Brine calculation,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T4-45,Table. S4,45,1718,,7,,,S-brine,441,,,,52.1584798370548,Brine calculation,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T4-46,Table. S4,46,1718,,7,,,S-brine,444,,,,52.523123372767664,Brine calculation,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T4-47,Table. S4,47,1718,,7,,,S-brine,265,,,,35.649601648701434,Brine calculation,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T4-48,Table. S4,48,1730,,5,,,S-brine,457,,,,54.13204452612362,Brine calculation,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T4-49,Table. S4,49,1730,,2,,,S-brine,558,,,,67.88576376462586,Brine calculation,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T4-50,Table. S4,50,1730,,2,,,S-brine,434,,,,51.31762778015906,Brine calculation,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T4-51,Table. S4,51,1730,,2,,,S-brine,>573,,,,>71.06,Brine calculation,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T4-52,Table. S4,52,1730,,2,,,S-brine,>573,,,,>71.06,Brine calculation,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T4-53,Table. S4,53,1730,,3,,,S-brine,514,,,,61.67251529071923,Brine calculation,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T4-54,Table. S4,54,1730,,4,,,S-brine,445,,,,52.64523403663081,Brine calculation,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T4-55,Table. S4,55,1730,,4,,,S-brine,366,,,,43.92708661338404,Brine calculation,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T4-56,Table. S4,56,1730,,4,,,S-brine,356,,,,42.964273807323075,Brine calculation,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T4-57,Table. S4,57,1730,,4,,,S-brine,502,,,,60.0275365599685,Brine calculation,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T4-58,Table. S4,58,1730,,4,,,S-brine,488,,,,58.143903740700004,Brine calculation,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T4-59,Table. S4,59,1730,,4,,,S-brine,525,,,,63.20205124071777,Brine calculation,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T4-60,Table. S4,60,1730,,4,,,S-brine,>573,,,,>71.06,Brine calculation,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T4-61,Table. S4,61,1730,,4,,,S-brine,472,,,,56.04399494447266,Brine calculation,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T4-62,Table. S4,62,1730,,4,,,S-brine,531,,,,64.0440440925631,Brine calculation,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T4-63,Table. S4,63,1730,,4,,,S-brine,552,,,,67.02589786817677,Brine calculation,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T4-64,Table. S4,64,1350,,5,,,M-brine,>573,,,,>71.06,Brine calculation,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T4-65,Table. S4,65,1350,,5,,,M-brine,>573,,,,>71.06,Brine calculation,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T4-66,Table. S4,66,1350,,5,,,M-brine,>573,,,,>71.06,Brine calculation,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T4-67,Table. S4,67,1350,,5,,,M-brine,>573,,,,>71.06,Brine calculation,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T4-68,Table. S4,68,1350,,5,,,M-brine,>573,,,,>71.06,Brine calculation,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T4-69,Table. S4,69,1350,,5,,,M-brine,>573,,,,>71.06,Brine calculation,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T4-70,Table. S4,70,1350,,5,,,S-brine,>573,,,,>71.06,Brine calculation,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T4-71,Table. S4,71,1350,,1,,,S-brine,292,,,,37.55634754337524,Brine calculation,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T4-72,Table. S4,72,1058,,3,,,S-brine,>573,,,,>71.06,Brine calculation,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T4-73,Table. S4,73,1058,,2,,,S-brine,356,,,,42.964273807323075,Brine calculation,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T4-74,Table. S4,74,1058,,2,,,S-brine,>573,,,,>71.06,Brine calculation,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T4-75,Table. S4,75,1058,,2,,,M-brine,>573,,,,>71.06,Brine calculation,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T4-76,Table. S4,76,1350,,1,,,S-brine,422,,,,49.90948333099163,Brine calculation,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T4-77,Table. S4,77,1290,,13,,,S-brine,277,,,,36.470904824583116,Brine calculation,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T4-78,Table. S4,78,1290,,12,,,S-brine,538,,,,65.0324480639739,Brine calculation,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T4-79,Table. S4,79,1290,,14,,,S-brine,476,,,,56.56334607875259,Brine calculation,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T4-80,Table. S4,80,1290,,14,,,M-brine,548,,,,66.45433922537293,Brine calculation,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T4-81,Table. S4,81,1290,,14,,,M-brine,>573,,,,>71.06,Brine calculation,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T4-82,Table. S4,82,1290,,14,,,M-brine,>573,,,,>71.06,Brine calculation,,,,,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T5-3,Table. S5,3,1058,2,a,1,1058_2_a_1,L1-rich,248,,,,16.62102910339536,Raman,++,,,,4395.39,2601.88,1.6893131120574354,3.4104906552185357,199.34317879752342,16.62102910339536,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T5-4,Table. S5,4,1058,2,a,2,1058_2_a_2,L2-rich,316,,,,1.2623518942189533,Raman,+,,,,4504.56,4093.22,1.1004930103927961,0.218732412135191,12.784909489301915,1.2623518942189533,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T5-5,Table. S5,5,1290,4,a,1,1290_4_a_1,L2-rich,191,,,,0.71,Freezing,++,,-19,-0.4,2263.67,2122.16,1.0666820597881406,0.03545677328759478,2.072448398659915,0.20681622391392418,0.71,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T5-6,Table. S5,6,1290,4,a,2,1290_4_a_2,L2-rich,261,,,,0.71,Freezing,+,Raman omitted,-4,-0.4,925.11,909.97,1.0166379111399277,-0.2358125388749075,-13.783242897238344,-1.3975875787924945,0.71,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T5-7,Table. S5,7,1290,4,a,3,1290_4_a_3,L1-rich,275,,,,,,+,Raman omitted,,,908.53,924.75,0.9824601243579345,-0.4210766499053795,-24.611930186969435,-2.523296208829705,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T5-8,Table. S5,8,1290,4,a,4,1290_4_a_4,L1-rich,,,,,,,+,Raman omitted,,,306.63,349.44,0.8774896978021978,-0.9900793440934068,-57.87013766225963,-6.142479925077886,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T5-9,Table. S5,9,1290,4,a,5,1290_4_a_5,L1-rich,,,,,,,+,Raman omitted,,,149.15,170.71,0.8737039423583856,-1.0106004100521346,-59.06959396754727,-6.2777856458716625,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T5-10,Table. S5,10,1290,4,a,6,1290_4_a_6,L3-rich,105,,,,,,+,Raman omitted,,,358.56,358.57,0.9999721114426751,-0.32615117271383554,-19.063536045123687,-1.9434017131205983,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T5-11,Table. S5,11,1290,5,a,1,1290_5_a_1,L2-rich,287,,,,16.882061986722142,Raman,++,,,,6798,3996,1.7012012012012012,3.474931231231232,203.10973046546553,16.882061986722142,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T5-12,Table. S5,12,1290,5,a,2,1290_5_a_2,L1-rich,<200,,,,7.8774944292329065,Raman,+,,,,372.13,279.79,1.3300332392151255,1.4629781764895098,85.51107441581185,7.8774944292329065,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T5-13,Table. S5,13,1290,5,a,3,1290_5_a_3,L1-rich,<200,,,,,,+,Raman omitted,,,268.71,286.36,0.9383642966894816,-0.6601024933649953,-38.58299073718398,-4.013137937591534,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T5-14,Table. S5,14,1290,5,a,4,1290_5_a_4,L1-rich,270,,,,3.772317174413025,Raman,+,,,,670.45,566.32,1.1838713095069926,0.6706928203136044,39.20199534733018,3.772317174413025,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T5-15,Table. S5,15,1290,5,a,5,1290_5_a_5,L2-rich,,,,,0.8716129982444591,Raman,+,,,,492.5,452.71,1.0878929115769478,0.1504323164940038,8.792768899074522,0.8716129982444591,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T5-16,Table. S5,16,1290,5,a,6,1290_5_a_6,L3-rich,,,,,7.094118132362166,Raman,+++,,,,5332.22,4098.1,1.3011444327859252,1.3063835123593863,76.35811629740614,7.094118132362166,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T5-17,Table. S5,17,1290,5,a,7,1290_5_a_7,L3-rich,249,,,,6.13931612910963,Raman,++,,,,2929.55,2312.95,1.266585961650706,1.1190558637238173,65.40881523465713,6.13931612910963,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T5-18,Table. S5,18,1290,5,a,8,1290_5_a_8,L3-rich,298,,,,0.1655843753566897,Raman,++,,,,4994.94,4688.43,1.0653758294354398,0.028376221037746063,1.6585901196562576,0.1655843753566897,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T5-19,Table. S5,19,1290,5,a,9,1290_5_a_9,L3-rich,288,,,,,,+,Raman omitted,,,3396.16,3368.81,1.0081185938061215,-0.2819923504145381,-16.482452881729753,-1.6758676985503442,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T5-20,Table. S5,20,1290,5,b,1,1290_5_b_1,L1-rich,,,,,1.9296747625664818,Raman,++,,,,2758.51,2458.03,1.122244236237963,0.3366371069515024,19.676438901315315,1.9296747625664818,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T5-21,Table. S5,21,1290,5,c,1,1290_5_c_1,L2-rich,,,,,9.192482154797132,Raman,+,,,,220.44,159.78,1.379647014645137,1.7319146075854297,101.23040881336837,9.192482154797132,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T5-22,Table. S5,22,1290,5,c,2,1290_5_c_2,L1-rich,,,,,0.25742860624033564,Raman,+,,,,526.58,492.92,1.0682869431145015,0.0441562038464669,2.5809301148259904,0.25742860624033564,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T5-23,Table. S5,23,1290,5,c,3,1290_5_c_3,L1-rich,,,,,1.681195505409928,Raman,++,,,,1118.01,1003.5,1.1141106128550076,0.29254798804185445,17.099429901046392,1.681195505409928,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T5-24,Table. S5,24,1290,5,d,1,1290_5_d_1,L2-rich,,,,,4.435771138294653,Raman,+,,,,980.59,812.66,1.206642384268944,0.794125708168238,46.41664764243352,4.435771138294653,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T5-25,Table. S5,25,1290,2,a,1,1290_2_a_1,L2-rich,267,,,,0.53,Freezing,++,,-15,-0.3,5507.02,4683.29,1.1758870366772078,0.6274132710124736,36.67230569067908,3.5375022067601485,0.53,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T5-26,Table. S5,26,1290,2,a,2,1290_2_a_2,L2-rich,317,,,,1.74,Freezing,+++,,-14,-1,2748.38,2306.68,1.1914873324431652,0.7119762342414218,41.6150108914111,3.9952391676649412,1.74,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T5-27,Table. S5,27,1290,7,a,1,1290_7_a_1,L3-rich,232,,,,23.365094962752107,Raman,+++,,,,6980.99,3451.77,2.0224377638139273,5.2162261425297745,304.88841803086535,23.365094962752107,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T5-28,Table. S5,28,1290,7,a,2,1290_7_a_2,L3-rich,204,,,,22.722813324110852,Raman,+++,,,,4027.69,2025.79,1.9882070698344845,5.030675242744807,294.042967938434,22.722813324110852,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T5-29,Table. S5,29,1500,1,a,1,1500_1_a_1,L1-rich,272,,,,0.71,Freezing,+,,-2,-0.4,358.56,338.19,1.060232413731926,0.0004958218752779686,0.02898078860999727,0.002897994874822867,0.71,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T5-30,Table. S5,30,1500,1,a,2,1500_1_a_2,L3-rich,227,,,,2.0424628266265827,Raman,+,,,,303.77,269.79,1.1259498128173764,0.3567235553578705,20.85049181066753,2.0424628266265827,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T5-31,Table. S5,31,1500,1,a,3,1500_1_a_3,L2-rich,196,,,,3.39,Freezing,+++,,-8,-2,2857.83,2457.28,1.163005436905847,0.5575872712918342,32.59097600700771,3.1562328903004606,3.39,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T5-32,Table. S5,32,1500,9,a,1,1500_9_a_1,L3-rich,369,,,,1.377268649628884,Raman,++,,,,2830.11,2563,1.1042177136168554,0.23892253843152655,13.965022371322728,1.377268649628884,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T5-33,Table. S5,33,1500,9,a,2,1500_9_a_2,L3-rich,361,,,,0.33400966047839853,Raman,++,,,,1751.01,1635.36,1.0707183739360142,0.057336017757559254,3.3512902379293386,0.33400966047839853,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T5-34,Table. S5,34,1500,8,a,1,1500_8_a_1,L2-rich,264,,,,0.15440375117768382,Raman,++,,,,5874,5515.38,1.0650218117337336,0.02645723268387634,1.5464252503725722,0.15440375117768382,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T5-35,Table. S5,35,1730,6,a,1,1730_6_a_1,L2-rich,406,,,,20.077059239095775,Raman,+++,,,,1709.82,922.73,1.8530014197002371,4.297779495627107,251.2052115194044,20.077059239095775,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T5-36,Table. S5,36,1730,6,a,2,1730_6_a_2,L3-rich,298,,,,11.865064538652188,Raman,+,,,,452.79,304.9,1.4850442768120697,2.303231006887505,134.6238523525747,11.865064538652188,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T5-37,Table. S5,37,1350,1,a,1,1350_1_a_1,L1-rich,303,,,,0.18,Freezing,++,,-21,-0.1,5608.17,5069.32,1.106296307986081,0.2501897670693509,14.623591885203561,1.441282462004698,0.18,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T5-38,Table. S5,38,1290,1,a,1,1290_1_a_1,L2-rich,255,,,,1.74,Freezing,,,-6,-1,,,,,,,1.74,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T5-39,Table. S5,39,1290,3,a,1,1290_3_a_1,L3-rich,177,,,,1.05,Freezing,,,-14,-0.6,,,,,,,1.05,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T5-40,Table. S5,40,1290,6,a,1,1290_6_a_1,L1-rich,273,,,,9.21,Freezing,,,-21,-6,,,,,,,9.21,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T5-41,Table. S5,41,1350,1,b,1,1350_1_b_1,L1-rich,294,,,,1.4,Freezing,,,-15,-0.8,,,,,,,1.4,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T5-42,Table. S5,42,1350,1,c,1,1350_1_b_1,L1-rich,289,,,,4.96,Freezing,,,-6,-3,,,,,,,4.96,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T5-43,Table. S5,43,1350,1,d,1,1350_1_d_1,L1-rich,286,,,,0.18,Freezing,,,-19,-0.1,,,,,,,0.18,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T5-44,Table. S5,44,1500,2,a,1,1500_2_a_1,L2-rich,>300,,,,12.85,Freezing,,,-20,-9,,,,,,,12.85,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T5-45,Table. S5,45,1500,3,a,1,1500_3_a_1,L1-rich,216,Problably contains gas CO2 or H2S,,,,,,,-9,0.5,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T5-46,Table. S5,46,1500,4,a,1,1500_4_a_1,L2-rich,264,Problably contains gas CO2 or H2S,,,,,,,-27,2,,,,,,,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T5-47,Table. S5,47,1730,1,a,1,1730_1_a_1,L1-rich,>300,,,,18.63,Freezing,,,-25,-15,,,,,,,18.63,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T5-48,Table. S5,48,1730,1,a,2,1730_1_a_2,L1-rich,247,,,,1.4,Freezing,,,-19,-0.8,,,,,,,1.4,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T5-49,Table. S5,49,1730,1,a,3,1730_1_a_3,L1-rich,231,,,,1.05,Freezing,,,-8,-0.6,,,,,,,1.05,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T5-50,Table. S5,50,1058,4,a,1,1058-4-a-1,V-rich,314,,,,2.9775366691595058,Raman,+++,,,,5643.64,4877.81,1.1570028352887873,0.5250495689664012,30.689147306086152,2.9775366691595058,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T5-51,Table. S5,51,1058,4,a,2,1058-4-a-2,V-rich,335,,,,4.473394156583996,Raman,++,,,,2614.75,2164.63,1.2079431588770366,0.8011766870088648,46.82877735566815,4.473394156583996,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T5-52,Table. S5,52,1058,4,a,3,1058-4-a-3,V-rich,340,,,,4.517007796729074,Raman,++,,,,1846.87,1527.03,1.2094523355795237,0.8093573302423662,47.30693595266631,4.517007796729074,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T5-53,Table. S5,53,1058,4,a,4,1058-4-a-4,V-rich,334,,,,5.933042236809053,Raman,+,,,,4762.63,3782.23,1.2592121579068434,1.0790854231498352,63.07254298310787,5.933042236809053,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T5-54,Table. S5,54,1058,4,a,5,1058-4-a-5,V-rich,,,,,4.934744812597855,Raman,++,,,,1305.47,1066.58,1.2239775731778209,0.888092833167696,51.909026098651836,4.934744812597855,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T5-55,Table. S5,55,1058,4,a,6,1058-4-a-6,V-rich,,,,,4.7486874631526605,Raman,+++,,,,7472.53,6137.64,1.2174923912122573,0.852939255805162,49.854299501811724,4.7486874631526605,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T5-56,Table. S5,56,1058,4,a,7,1058-4-a-7,V-rich,315,,,,4.9717705923003805,Raman,++,,,,2554.09,2084.51,1.2252711668449658,0.8951048869998219,52.31888064513959,4.9717705923003805,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T5-57,Table. S5,57,1058,4,a,8,1058-4-a-8,V-rich,,50%V-50%L,,,13.42142741309033,Raman,++,,,,2582.17,1666.54,1.5494197559014486,2.6521847288393934,155.02019740066254,13.42142741309033,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T5-58,Table. S5,58,1058,4,a,9b,1058-4-a-9b,L-rich,,,,,4.78526869814789,Raman,++,,,,10471.06,8591.53,1.2187654585388166,0.8598400445555097,50.25765060426954,4.78526869814789,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T5-59,Table. S5,59,1058,4,b,1a,1058-4-b-1a,V-rich,423,,,,8.604044307629367,Raman,+++,,,,1889.4,1392.06,1.3572690832291712,1.610612792552046,94.14031772466709,8.604044307629367,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T5-60,Table. S5,60,1058,4,b,1b,1058-4-b-1b,V-rich,423,,,,4.9756951657610875,Raman,+,,,,1243.14,1014.47,1.2254083413013692,0.8958484548582026,52.362342186461944,4.9756951657610875,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T5-61,Table. S5,61,1718,10,a,1,1718-10-a-1,V-rich,,50%V-50%L,,,2.495041502439826,Raman,+++,,,,5104.33,4473.93,1.1409051996790294,0.43779072538014674,25.588867898469577,2.495041502439826,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T5-62,Table. S5,62,1718,10,a,3a,1718-10-a-3a,V-rich,>570,,,,23.312845173882344,Raman,+,,,,7647.82,3786.74,2.0196316620628827,5.201015387378063,303.9993493922478,23.312845173882344,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T5-63,Table. S5,63,1718,10,a,3b,1718-10-a-3b,V-rich,>570,,,,28.473276676320506,Raman,+,,,,9963.35,4300.91,2.3165678891211394,6.8105878997700495,398.0788627415594,28.473276676320506,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T5-64,Table. S5,64,1718,10,a,4,1718-10-a-4,V-rich,439,50%V-50%L,,,7.102045551845626,Raman,++,,,,1684.03,1293.98,1.301434334379202,1.3079549529359031,76.44996699910354,7.102045551845626,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T5-65,Table. S5,65,1718,10,a,5,1718-10-a-5,V-rich,447,,,,29.96191481015918,Raman,++,,,,2935.02,1217.67,2.410357486018379,7.318983788711226,427.7946024501712,29.96191481015918,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T5-66,Table. S5,66,1718,10,a,6,1718-10-a-6,L-rich,,,,,1.4285520681240826,Raman,+,,,,3506.92,3171.15,1.105882723932958,0.2479478933509931,14.492554366365548,1.4285520681240826,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T5-67,Table. S5,67,1718,10,b,1a,1718-10-b-1,V-rich,406,,,,6.45552998108885,Raman,++,,,,753.66,589.74,1.277952996235629,1.1806720113948517,69.01027906602909,6.45552998108885,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T5-68,Table. S5,68,1718,10,b,1b,1718-10-b-1b,V-rich,406,,,,8.77062787050157,Raman,+,,,,4776.78,3503.13,1.3635748601964528,1.6447938871808923,96.13820270572316,8.77062787050157,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T5-69,Table. S5,69,1718,10,b,2,1718-10-b-2,V-rich,,,,,3.015782853349644,Raman,++,,,,3177.78,2743.52,1.1582857059543945,0.5320034976963912,31.09560444035407,3.015782853349644,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T5-70,Table. S5,70,1718,10,b,4,1718-10-b-4,L-only,,,,,2.945266140109036,Raman,++,,,,2895.86,2505.24,1.1559211891874632,0.5191863981095635,30.346444969503985,2.945266140109036,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx
+T5-71,Table. S5,71,1718,10,b,5,1718-10-b-5,L-only,,,,,6.025183345752425,Raman,++,,,,5010.58,3968.77,1.2625019842419691,1.0969182557820183,64.11487205045897,6.025183345752425,,c2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0375650526000428-mmc2.xlsx

@@ -46,13 +46,13 @@ function gravelView(data,focus,{go,repo,pick,list,normalize,query,all,box}){
  if(tab==='members')return view('F1','All 1,473 source features retain their own date fields. Several can point to one curve. No operating year inferred.',r=>r.issue,member,r=>
    title(member(r))+note(r.issue)+grid([['SHP FID',r.fid],['Original line',r.ds_line],['DS record',r.record],['Date field',r.raw_date],['Converted date',r.date||'Unknown'],['Prefecture',r.pref],['Area number',r.number]])+
    join(nav('curves','G'+r.code,'Check geometry'),link(cat,'MLIT register')))
- if(tab==='positions')return view('ASI-979','USGS 2007 · Japan. Five of 29 mine positions conflict with the named locality. A district match alone does not confirm the working.',r=>r.decision,r=>r.id+' · '+r.name,r=>
+ if(tab==='positions')return view('ASI-979','USGS 2007 · Japan. Six of 29 mine positions conflict with the named locality. A district match alone does not confirm the working.',r=>r.decision,r=>r.id+' · '+r.name,r=>
    title(r.name)+note(r.decision+(r.note?' · '+r.note:''))+
    grid([['Operator',r.company],['Commodity',r.material],['Source locality',r.where],['Published',r.lon+', '+r.lat],['DMS',r.dms],['Precision code',r.precision],['N03 · 2025',r.hit],['Limestone directory',r.directory&&'Row '+r.directory+' · '+r.name_jp],['Distance to comparison',r.separation_m&&r.separation_m+' m']])+
    join(r.decision!=='Withheld'&&map(r.id),sheet(r.comparison),r.directory&&link('https://www.limestone.gr.jp/introduction/member/','Directory'),
-    r.id==='ASI-979'&&go('naito/facilities/JPN0173','Todaka history')))
+    r.id==='ASI-995'&&go('namur/jreadings/NH6','Nishiyama-higashi · quartz inclusions'),r.id==='ASI-979'&&go('naito/facilities/JPN0173','Todaka history')))
  const local=r=>join(map(r.site),r.site&&sheet('J'+r.site.slice(4)),r.locality==='Bukuka'&&go('fjord/archive/P17','Pit 18 evidence'),
-   r.locality==='Bukuka'&&csv('copies','Compare both PDFs'))
+   r.locality==='Bukuka'&&go('namur/archive/B305670','Look for the 1956 plans'),r.locality==='Bukuka'&&csv('copies','Compare both PDFs'))
  const uk='Pit 18 remains unresolved. The two copies share all 13 pages of normalized text. These are repeat checks of one study.'
  if(tab==='growth')return view('T1','Compare paragenesis, physical crosscuts and associations. Each source has a different scope.',r=>r.locality,r=>r.locality+' · '+(r.early||r.scope),r=>{
    const tak=r.locality==='Takatori',other=d.growth.filter(x=>x.locality===r.locality&&x!==r)

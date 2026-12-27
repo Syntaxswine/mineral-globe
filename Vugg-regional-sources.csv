@@ -1363,6 +1363,10 @@ baksan51/SI_INDOPAC_GIS_Data-Level_LayerPackages.zip,882e73ec01c35397fc10299a300
 veld48/cole_alt.xlsx,15b122166800b41ae4790ff5f5685b1dd1696e62f848fecf029c01929914c1f0,44575,https://data.mendeley.com/datasets/8hf9sb73tw/1/files/4b6fa840-0df1-4909-bc62-4c852241c4be/file_downloaded
 veld48/dmpr.xlsx,9cad2fa3d1f1090368f7ed6b211c81b819de813cc710ace5e6eded592e923794,351459,https://bit.ly/4cgGSYS
 veld48/kz2.xlsx,494ec7b30218e6af434bbd1f2cb896d1b08341b3f251f4a9d00a8507d2397d1a,822205,https://www.gov.kz/uploads/2023/5/15/95b89f4127973d8f5ba65d9f7261c90d_original.822205.xlsx
+nemunas65/ice.json,dfa9cedbe04999ae4682022088d061714eca116dfca6e2eb4da8fbdedd57920f,1873564,https://gagnaveita.vegagerdin.is/geoserver/gis/ows?service=WFS&version=1.0.0&request=GetFeature&typeName=gis:namur_2022_1&srsName=EPSG:4326&outputFormat=application/json
+nemunas65/ice.gml,8a59e6e3ded6b4d84fafbea41bb0753ed3c9731671020b8ca7499dbc2899a488,3057683,https://gagnaveita.vegagerdin.is/geoserver/gis/ows?service=WFS&version=1.0.0&request=GetFeature&typeName=gis:namur_2022_1
+nemunas65/coast.zip,86444179b76329db3387798f0c8fa3c2d6d8aef15c691b7b398e05bbede0854e,3536595,https://gis.natt.is/geoserver/IS_50V/ows?service=WFS&version=1.0.0&request=GetFeature&typeName=IS_50V:strandlina_flakar&outputFormat=SHAPE-ZIP
+nemunas65/areas.zip,ed65a74e19606a5fc844ba3bc2efb0e7f6cbc86722c2ceb7782dce53c8f4f897,4577999,https://gis.natt.is/geoserver/IS_50V/ows?service=WFS&version=1.0.0&request=GetFeature&typeName=IS_50V:mork_sveitarf_flakar&outputFormat=SHAPE-ZIP
 tsukumi64/c30a.zip,ed020dbf8889b7f5e153c4faefdebb54f4424a534b1cd8d8cc303b1e236f0b12,192010,https://nlftp.mlit.go.jp/ksj/gmlold/data/C30/C30-59L/C30-59L-48-01.0a_GML.zip
 tsukumi64/origin.zip,f635df59c2e0f661980048391d2c21dc682f99222712b43cf6539c06eb401b14,109533,https://nlftp.mlit.go.jp/ksj/old/data/C30/C30-59L/C30-59L-48-01.0.zip
 tsukumi64/c30.zip,2d804b4a48ac80df373fcfa7aa7b6f1c7b5c527c9732b23f1fe6c4289672f6b6,191547,https://nlftp.mlit.go.jp/ksj/gmlold/data/C30/C30-59L/C30-59L-48-01.0_GML.zip
