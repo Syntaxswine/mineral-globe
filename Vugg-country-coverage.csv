@@ -18,7 +18,7 @@ BS,Bahamas,"Bahamas, The",2,0,MRDS 2,Single inventory,country-list,1,0,0,0,0
 BH,Bahrain,Bahrain,2,1,BHR 2,Single inventory,country-list,2,0,0,0,0
 BD,Bangladesh,Bangladesh,12,0,QIN 7 · IPP 2 · ASI 1 · GIO 1 · GCO 1,Multiple inventories,country-list,12,3,3,0,3
 BB,Barbados,Barbados,1,0,MRDS 1,Single inventory,country-list,1,0,0,0,0
-BY,Belarus,Belarus,3,0,NEU 3,Single inventory,country-list,8,3,3,0,3
+BY,Belarus,Belarus,3,0,NEU 3,Single inventory,country-list,11,3,3,0,3
 BE,Belgium,Belgium,292,1,BEW 155 · BEF 123 · EUR 11 · MRDS 2 · PH 1,Multiple inventories,country-list,292,40,41,17,23
 BZ,Belize,Belize,2,0,LAC 2,Single inventory,country-list,2,0,0,0,0
 BJ,Benin,Benin,1,0,GAZ 1,Single inventory,country-list,1,0,0,0,0
@@ -121,13 +121,13 @@ KR,"Korea, Republic of","Korea, South",155,0,MRDS 91 · IPP 32 · WQC 11 · ASI 
 KW,Kuwait,Kuwait,5,0,ARE 5,Single inventory,country-list,5,0,0,0,0
 KG,Kyrgyzstan,Kyrgyzstan,36,0,NEU 23 · GCO 5 · MRDS 5 · WU 2 · KTR 1,Multiple inventories,country-list,36,14,21,2,12
 LA,Lao People's Democratic Republic,Laos,88,0,MRDS 38 · SWA 23 · ASI 21 · GCO 3 · GIO 2 · WU 1,Multiple inventories,country-list,84,39,45,1,38
-LV,Latvia,Latvia,603,0,LVB 589 · LV 14,Multiple inventories,country-list,601,33,33,14,19
+LV,Latvia,Latvia,603,0,LVB 589 · LV 14,Multiple inventories,country-list,607,33,33,14,19
 LB,Lebanon,Lebanon,5,5,GAZ 5,Single inventory,country-list,5,5,5,0,5
 LS,Lesotho,Lesotho,13,0,AFR 11 · MRDS 2,Multiple inventories,country-list,13,16,16,1,15
 LR,Liberia,Liberia,20,0,MRDS 11 · AFR 4 · GIO 4 · WU 1,Multiple inventories,country-list,19,6,6,1,5
 LY,Libya,Libya,17,0,MRDS 13 · AFR 4,Multiple inventories,country-list,16,3,3,0,3
 LI,Liechtenstein,Liechtenstein,4,4,GAZ 4,Single inventory,country-list,4,0,0,0,0
-LT,Lithuania,Lithuania,3,0,EUR 3,Single inventory,country-list,3,10,10,0,10
+LT,Lithuania,Lithuania,1979,1223,LTQ 1227 · LTP 749 · EUR 3,Multiple inventories,country-list,1970,10,10,3,7
 LU,Luxembourg,Luxembourg,2,0,MRDS 2,Single inventory,country-list,8,0,0,0,0
 MO,Macao,Macao,1,0,MOQ 1,Single inventory,country-list,1,0,0,0,0
 MG,Madagascar,Madagascar,64,0,AFR 38 · MRDS 25 · WU 1,Multiple inventories,country-list,62,42,48,1,41

@@ -1363,6 +1363,13 @@ baksan51/SI_INDOPAC_GIS_Data-Level_LayerPackages.zip,882e73ec01c35397fc10299a300
 veld48/cole_alt.xlsx,15b122166800b41ae4790ff5f5685b1dd1696e62f848fecf029c01929914c1f0,44575,https://data.mendeley.com/datasets/8hf9sb73tw/1/files/4b6fa840-0df1-4909-bc62-4c852241c4be/file_downloaded
 veld48/dmpr.xlsx,9cad2fa3d1f1090368f7ed6b211c81b819de813cc710ace5e6eded592e923794,351459,https://bit.ly/4cgGSYS
 veld48/kz2.xlsx,494ec7b30218e6af434bbd1f2cb896d1b08341b3f251f4a9d00a8507d2397d1a,822205,https://www.gov.kz/uploads/2023/5/15/95b89f4127973d8f5ba65d9f7261c90d_original.822205.xlsx
+nemunas67/PLOTAI_1.dbf,27cc782184b06057c74df8effcbaf5483ee8ecba31100c1240d6355a6234fdb1,252489358,https://www.geoportal.lt/download/opendata/GRPK/GRPK_Open_SHP.zip
+nemunas67/PLOTAI_1.shp,1a8a81ac8e9c1d2ea694909aeb54059f608e12f8eb271dd83342878370c20cdf,1072206784,https://www.geoportal.lt/download/opendata/GRPK/GRPK_Open_SHP.zip
+nemunas67/PLOTAI_1.shx,afa3cd5d0b37fff5e40e45b8b8cf27f7742751f8771361cdffad03aeaed124d9,5854916,https://www.geoportal.lt/download/opendata/GRPK/GRPK_Open_SHP.zip
+nemunas67/VIETOV_T.shp,9a4c99d652247d25c2c58b2b58ebd72729cb78431bc3d71969969d3f018861ca,1841884,https://www.geoportal.lt/download/opendata/GRPK/GRPK_Open_SHP.zip
+nemunas67/VIETOV_T.dbf,fb6e2c51cc86191eebf819fd16396b8a231bdeeb4a35188d43880a37c6c69166,14603134,https://www.geoportal.lt/download/opendata/GRPK/GRPK_Open_SHP.zip
+nemunas67/RIBOS.shp,dbda08abeec3b8bce30460203c16397107ff53efb17abc73dfd99735ec6b7998,7051636,https://www.geoportal.lt/download/opendata/GRPK/GRPK_Open_SHP.zip
+nemunas67/RIBOS.dbf,f93ac72c3a1cb3d44c4f879944622235ff3b3b9e932be5b0ac8bdcefe2cbef31,66606,https://www.geoportal.lt/download/opendata/GRPK/GRPK_Open_SHP.zip
 daugava66/be1.json,e95a0f65b33a46c3e4fb3172b84c0aa28c57f023e18cc8185993eec2e48abe24,622722,https://geoservices.wallonie.be/arcgis/rest/services/SOL_SOUS_SOL/SURFACES_CARRIERES_ACTIVES/MapServer/1/query?where=1%3D1&outFields=*&returnGeometry=true&f=json
 daugava66/be0.json,dada075fc12552f2e10018dd85543e2177ee20215ccb1e33b23e518947a518aa,593387,https://geoservices.wallonie.be/arcgis/rest/services/SOL_SOUS_SOL/SURFACES_CARRIERES_ACTIVES/MapServer/0/query?where=1%3D1&outFields=*&returnGeometry=true&f=json
 daugava66/commune.json,1150cc9e9bd00f87b338fe50225f7aaf5628d4db22c137428ae771d11ccf3c7b,24264833,https://geoservices.wallonie.be/arcgis/rest/services/LIMITES/LIMITES_ADMINISTRATIVES/MapServer/3/query?where=1%3D1&outFields=*&returnGeometry=true&f=json

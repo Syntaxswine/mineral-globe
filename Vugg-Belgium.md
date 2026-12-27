@@ -2,7 +2,7 @@
 
 Start with [Milieu, Tournai](https://syntaxswine.github.io/mineral-globe/#registers/belgium/wallonia/W4). The pale blue line follows the 2020 survey. The gold outline covers about 19 hectares more in 2022. The survey measures occupied land, so those hectares could include spoil, stockpiles, roads or plant. To estimate extraction we would need evidence of depth and use.
 
-This edition brings the globe to 547,095 public mine and quarry records, 365,942 outside the US. Belgium goes from 14 to 292 source records. The [country register](Vugg-country-coverage.csv) keeps the older EUR, MRDS and PH records. An operation can appear in multiple sources. No estimate of national completeness follows from the record count.
+The [d90fa74 edition](https://github.com/Syntaxswine/mineral-globe/commit/d90fa745d419a798d027ad6d1712c36566383d2a) brought the globe to 547,095 public mine and quarry records, 365,942 outside the US. Belgium goes from 14 to 292 source records. The [country register](Vugg-country-coverage.csv) keeps the older EUR, MRDS and PH records. An operation can appear in multiple sources. No estimate of national completeness follows from the record count.
 
 ## Two ways of mapping a working
 

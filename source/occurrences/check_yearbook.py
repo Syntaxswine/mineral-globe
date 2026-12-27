@@ -42,6 +42,10 @@ def verify(data,rows,table):
                 assert code=='NZ' and line['site']==y.waikato.PLACE[fid] and data['regional'][line['site']]['country']=='New Zealand'
                 placed[code].add(fid)
                 continue
+            if fid in y.nemunas.PLACE:
+                assert line['site']==y.nemunas.PLACE[fid] and code=='LT' and rows[line['site']][3]=='Lithuania'
+                placed[code].add(fid)
+                continue
             if fid in y.belgium.PLACE:
                 assert line['site']==y.belgium.PLACE[fid] and code=='BE' and rows[line['site']][3]=='Belgium'
                 placed[code].add(fid)
@@ -91,7 +95,7 @@ def verify(data,rows,table):
     assert sum(map(len,ids.values()))==6380 and len(ids)==163
     expected={'ZA':{k for k in y.veld.PLACEMENTS if k.startswith('ZAF')},'KZ':set(y.kalba.PLACEMENTS)|set(y.sary.PLACEMENTS)|set(y.turgai.PLACEMENTS)|{k for k in y.veld.PLACEMENTS if k.startswith('KAZ')},'RO':set(y.carpath.PLACEMENTS),'SK':set(y.tatry.PLACEMENTS),'HR':set(y.adria.PLACEMENTS),'SI':set(y.sava.PLACEMENTS),'BT':{'BTN0012','BTN0020','BTN0021'}|set(y.paro.PLACE),'GB':set(y.britpits.PLACED),'NC':set(y.survey_coasts.MATCHES),'KG':{'KGZ0018'},'GL':{'GRL0001','GRL0003'},'LV':set(y.latvia.placements),'SB':{'SLB0002'},'FJ':{'FJI0004'},'TT':set(y.island_licences.PLACEMENTS)}
     for code,group in ids.items():
-        matches=group & (y.belgium.PLACE.keys()|y.naito.PLACE.keys()|y.anas.PLACE.keys()|y.qin.PLACE.keys()|y.forge.PLACEMENTS.keys()|y.baksan.PLACEMENTS.keys()|y.waikato.PLACE.keys()|y.kafubu.PLACE.keys()|y.erz.PLACE.keys()|y.fjord.PLACE.keys()|y.kachin.PLACE.keys())
+        matches=group & (y.nemunas.PLACE.keys()|y.belgium.PLACE.keys()|y.naito.PLACE.keys()|y.anas.PLACE.keys()|y.qin.PLACE.keys()|y.forge.PLACEMENTS.keys()|y.baksan.PLACEMENTS.keys()|y.waikato.PLACE.keys()|y.kafubu.PLACE.keys()|y.erz.PLACE.keys()|y.fjord.PLACE.keys()|y.kachin.PLACE.keys())
         if matches:expected.setdefault(code,set()).update(matches)
     assert dict(placed)==expected
     assert not any(k in rows for k in set().union(*ids.values()))
@@ -110,9 +114,10 @@ def verify(data,rows,table):
         spatial[code]+=1
     assert spatial['']==data['pointUnassigned']==2405
     assert Counter(r['reason']for r in exceptions.values())=={'no interior match':2399,'unlisted unit':6,
-        'different label':973,'source has no single label':2}
+        'different label':982,'source has no single label':2}
     assert Counter(r['reason']for k,r in exceptions.items()if k.startswith('GSJ-'))=={'no interior match':137}
     assert Counter(r['reason']for k,r in exceptions.items()if k.startswith('JGR-'))=={'no interior match':110}
+    assert spatial['LT']==1970 and world['LT']['public_records']==1979
     assert spatial['BE']==292 and world['BE']['public_records']==292
     assert spatial['JP']==11758 and world['JP']['public_records']==12012
     assert spatial['IS']==2774 and world['IS']['public_records']==2950
@@ -136,7 +141,10 @@ def verify(data,rows,table):
     # Keep 14 placed yearbook facilities separate from the deposit reference points.
     assert n['LV']==33 and sum(k.startswith('LV-') for k in rows)==14
     assert sum(k.startswith('LVB-') for k in rows)==589
-    assert world['LV']['public_records']==603 and spatial['LV']==601
+    # The global outline moves two Latvian references into Estonia and gains six from Lithuania.
+    inbound=Counter(r['source_code'] for r in exceptions.values() if r['point_code']=='LV')
+    assert inbound=={'LT':6}
+    assert world['LV']['public_records']==603 and spatial['LV']==603-2+inbound['LT']
     assert {k:r['point_code'] for k,r in exceptions.items() if k.startswith('LVB-')}=={'LVB-B2884':'EE','LVB-B1118':'EE'}
     empty={k for k,d in world.items() if not (d['public_records'] or d['point_records'] or d['yearbook_ids'])}
     missing={k for k,d in world.items() if not d['public_records']}
@@ -252,4 +260,4 @@ def verify(data,rows,table):
             d=ions[int(a['locator'].split()[-1])-1]
             assert a['reported_text']==d[a['analyte']] and a['sample']==d['sample'] and not a['numeric_value']
         assert not any(r['source']=='Kohler07' for r in table('Vugg-broth-checks.csv'))
-    print('Reconciled 6,380 facility IDs, 2,414 position exceptions, 4,464 Latvian features, Greenland survey references and 17 grouped fluid rows.')
+    print(f'Reconciled {sum(map(len,ids.values())):,} facility IDs, {len(exceptions):,} position exceptions, {len(areas):,} Latvian features, Greenland survey references and 17 grouped fluid rows.')

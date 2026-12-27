@@ -168,6 +168,8 @@ def generate():
     taiga.register(put,links,mine_surveys.table)
     import veld
     veld.register(put,links,mine_surveys.table)
+    import nemunas
+    nemunas.register(put,links,mine_surveys.table)
     import belgium
     belgium.register(put,links,mine_surveys.table)
     import namur

@@ -609,6 +609,11 @@
 !/source/occurrences/nishiyama.py
 !/Vugg-Nishiyama.md
 !/Vugg-Nishiyama-*.csv
+!/source/occurrences/nemunas.py
+!/source/occurrences/check_nemunas.py
+!/source/occurrences/nemunas.js
+!/Vugg-Nemunas.md
+!/Vugg-Nemunas-*.csv
 !/source/occurrences/belgium.py
 !/source/occurrences/check_belgium.py
 !/source/occurrences/belgium.js
