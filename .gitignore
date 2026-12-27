@@ -498,8 +498,15 @@
 !/source/occurrences/check_chita.py
 !/Vugg-Velenje.svg
 !/source/occurrences/sava_surface.py
+!/Vugg-Turgai.md
+!/Vugg-Turgai-*.csv
 !/Vugg-Sary.md
 !/Vugg-Sary-*.csv
+!/source/occurrences/turgai.py
+!/source/occurrences/turgai_studies.py
+!/source/occurrences/vasilkov.py
+!/source/occurrences/turgai.js
+!/source/occurrences/check_turgai.py
 !/source/occurrences/sary.py
 !/source/occurrences/sary_studies.py
 !/source/occurrences/sary.js

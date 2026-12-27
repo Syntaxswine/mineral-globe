@@ -164,10 +164,12 @@ def facilities(data):
       260:'A zinc listing cannot be placed on a similarly named copper occurrence alone.',
       76:'The coordinate is for a concentrator.'}
     for f,group in book.items():
-        i=int(f[-3:]);site=PLACEMENTS.get(f,'')
+        import turgai
+        i=int(f[-3:]);site=PLACEMENTS.get(f,turgai.PLACEMENTS.get(f,''))
         def distinct(k):return ' | '.join(dict.fromkeys(v[k]for v in group if v[k]))
         note=flags.get(i,'Processing facilities excluded.'if i in (55,64,65,66)else'No reviewed placement in this release.')
-        if site:note=next(v['note']for v in data['sites']if v['site']==site)
+        if site.startswith('KTG-'):note='See Turgai register for scope, coordinate checks and limitations.'
+        elif site:note=next(v['note']for v in data['sites']if v['site']==site)
         yield dict(facility=f,name=distinct('name'),place=distinct('place'),operator=distinct('operator'),entries=distinct('entry'),
             commodities=' | '.join(r['commodity']+' · '+r['status']for r in group),site=site,candidates=extra.get(i,''),
             note=note,url=group[0]['source'])

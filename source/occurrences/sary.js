@@ -5,7 +5,7 @@ function saryView(d,focus,{go,repo,pick,list,normalize,query,all,box}){
  const small=t=>t?'<small class="gold">'+esc(t)+'</small>':''
  const grid=rows=>'<table><tbody>'+rows.filter(([,v])=>v!==''&&v!=null).map(([k,v])=>'<tr><th scope="row">'+esc(k)+'</th><td>'+esc(v)+'</td></tr>').join('')+'</tbody></table>'
  const head='<h3>Kazakhstan · mines and ore</h3><nav>'+nav('sites','References')+nav('facilities','USGS links')+nav('pits','Named pits')+nav('ore','Ore outlines')+nav('prospects','Map archive')+'</nav>'+
-  '<b>Turgai skarns and historical fluids</b><nav>'+nav('growth','Growth')+nav('thermal','Turgai inclusions')+nav('analyses','Historical fluids')+'</nav>'
+  '<b>Turgai skarns and historical fluids</b><nav>'+nav('growth','Growth')+nav('thermal','Turgai inclusions')+nav('analyses','Historical fluids')+go('turgai','Turgai & Vasilkovskoye')+'</nav>'
  function search(rows,intro,cat,title,detail,key,keys,initial){
   root.innerHTML=head+'<p>'+intro+'</p><div id="shFilters">'+query('Search this register')+pick('kzGroup','Group',all('All',rows.map(cat)))+'</div>'+box+
    '<p>'+(keys+' sources').split(' ').map(k=>link(repo+'Sary-'+k+'.csv',k+' CSV')).join(' · ')+'</p>'
@@ -16,7 +16,7 @@ function saryView(d,focus,{go,repo,pick,list,normalize,query,all,box}){
  const xy=r=>r.lon&&r.lat?(+r.lat).toFixed(5)+'°, '+(+r.lon).toFixed(5)+'°':''
  const layer=r=>d.layers.find(x=>x.layer===r.layer)
  const ref=k=>k.startsWith('KQS-')?d.sites.find(v=>v.site===k):d.prospects.find(v=>v.id===k)
- const jump=k=>!ref(k)?esc(k):nav((k.startsWith('KQS-')?'sites/':'prospects/')+k,k+' · '+ref(k).name)
+ const jump=k=>k.startsWith('KTG-')?go('turgai/sites/'+k,'Review '+k):!ref(k)?esc(k):nav((k.startsWith('KQS-')?'sites/':'prospects/')+k,k+' · '+ref(k).name)
  const links=k=>d.contacts.filter(c=>c.reference===k).map(c=>nav('ore/'+c.area,c.area+' · '+c.relation+' · '+c.edge_m+' m to edge')).join('')
  function sketch(r){
   // North up, local equirectangular for display only. Distances in contacts use UTM.
@@ -39,7 +39,7 @@ function saryView(d,focus,{go,repo,pick,list,normalize,query,all,box}){
   d.comparisons.filter(v=>v.site===r.site).map(v=>'<p>'+esc(v.label+' · '+v.gap_m+' m · '+v.decision)+jump(v.candidate)+'</p>').join('')+
   d.boundaries.filter(b=>b.file===r.file).map(b=>'<p>'+src(b)+esc(' · '+b.vertices+' vertices · '+b.check)+'</p>').join(''),
   'site','sites boundaries comparisons','KQS-10')
- if(tab==='facilities')return search(d.facilities,'13 of 168 USGS IDs linked at reference scale. 155 open. Name and distance alone cannot resolve identity.',r=>r.site?'Linked':'Open',r=>r.facility+' · '+r.name,r=>
+ if(tab==='facilities')return search(d.facilities,'20 of 168 USGS IDs linked at reference scale. 148 open. Name and distance alone cannot resolve identity.',r=>r.site?'Linked':'Open',r=>r.facility+' · '+r.name,r=>
   small(r.note)+grid([['USGS',r.entries],['Name',r.name],['Place',r.place],['Operator',r.operator],['Listings',r.commodities]])+src(r)+
   (r.site?jump(r.site):'')+(r.candidates?'<p>Leads and exclusions</p>'+r.candidates.split(' ').map(jump).join(''):''),'facility','facilities','KAZ0095')
  if(tab==='pits')return search(d.pits,'Zhilandy · 15 named pits. The plan locates waste dumps for 14. A missing dump in a later period cannot establish mine closure.',r=>r.note,r=>r.pit+' · '+r.listed,r=>
