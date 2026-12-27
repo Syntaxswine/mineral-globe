@@ -152,6 +152,8 @@ def generate():
     faroe_studies=faroes.build(put,mine_surveys.table)
     import forge
     forge.register(put,links,mine_surveys.table)
+    import kafubu
+    kafubu.register(put,links,mine_surveys.table)
     import erz
     erz.register(put,links,mine_surveys.table)
     import fjord

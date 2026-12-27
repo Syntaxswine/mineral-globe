@@ -14,10 +14,12 @@ def facilities(data):
         def values(k):return ' | '.join(dict.fromkeys(r[k]for r in group if r[k]))
         leads=[district(q) for q in CANDIDATES.get(i,[])]
         assert all(k in index for k in leads)
-        import forge
-        site=PLACEMENTS.get(fid,forge.PLACEMENTS.get(fid,''))
+        import forge,kafubu
+        site=PLACEMENTS.get(fid,forge.PLACEMENTS.get(fid,kafubu.PLACE.get(fid,'')))
         assert {r['site']for r in group}=={site}
-        if site.startswith('GIO-'):
+        if site.startswith('AFR-'):
+            note='USGS Africa operation reference. See Kafubu links for the independent comparison. South African survey leads remain separate.'
+        elif site.startswith('GIO-'):
             note='Global Energy Monitor iron reference. Check the project and status in the global register.'
         elif site:
             assert leads==[site] and index[site]['decision']=='Map'

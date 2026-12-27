@@ -498,6 +498,15 @@
 !/source/occurrences/check_chita.py
 !/Vugg-Velenje.svg
 !/source/occurrences/sava_surface.py
+!/Vugg-Kafubu.md
+!/Vugg-Kafubu-*.csv
+!/source/occurrences/kafubu.py
+!/source/occurrences/kafubu_studies.py
+!/source/occurrences/check_kafubu.py
+!/source/occurrences/kafubu.js
+!/source/occurrences/mine_columns.py
+!/source/occurrences/mine_columns.cjs
+!/source/occurrences/check_columns.cjs
 !/Vugg-Erz.md
 !/Vugg-Erz-*.csv
 !/source/occurrences/erz.py

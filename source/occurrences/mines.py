@@ -118,7 +118,7 @@ with (out/'Vugg-mines.csv').open('w',encoding='utf-8-sig',newline='') as f, (out
         elif src=='IGN':
             # Check overseas codes and local geometry in ign.features.
             assert code.startswith('IGN-') and len(pts)==1
-        elif src in ('BAY','SAX','LBG','KRN','DMF','SWA','KRE','NZA','NZG','CNP','IPP','GIO','GCO','ZAC','ZAD','KML','KTG','KQS','ROM','SKG','SKP','HRE','SIR','SIQ','SIM','SIC','BTM','BTQ','WFM','IOR','TKS','TFA','CKI','BGP','NCM','NCQ','NCR','SMR','KTR','MSH','ARE','GMS','FKQ','ISP','NEA','GAZ','NPI','QRY','TTM','TLM','MUS','FOQ','WQC','AWM','AQP','DMQ','GTK','AXH','EGT','CX'):
+        elif src in ('LMF','BAY','SAX','LBG','KRN','DMF','SWA','KRE','NZA','NZG','CNP','IPP','GIO','GCO','ZAC','ZAD','KML','KTG','KQS','ROM','SKG','SKP','HRE','SIR','SIQ','SIM','SIC','BTM','BTQ','WFM','IOR','TKS','TFA','CKI','BGP','NCM','NCQ','NCR','SMR','KTR','MSH','ARE','GMS','FKQ','ISP','NEA','GAZ','NPI','QRY','TTM','TLM','MUS','FOQ','WQC','AWM','AQP','DMQ','GTK','AXH','EGT','CX'):
             # Individual imports apply finer map-unit tests and labelled island checks.
             assert code.startswith(src+'-') and len(pts)==1
         elif src=='PAC':
@@ -264,6 +264,8 @@ payload=dict(matapu=regional.matapu_study,nz=regional.nz_study,former=regional.f
              openings=regional.mine_surveys.nova.openings,utm=regional.workings.zone_rows,spain=regional.workings.review_rows,rows=rows,details=details,regional=accepted,extra=coords,references={k:refs[k] for k in sorted(used)})
 import czech
 czech.augment(payload,regional.mine_surveys.table)
+import kafubu_studies
+payload['kafubu']=kafubu_studies.build(regional.mine_surveys.table)
 import erz_studies
 payload['erz']=erz_studies.build(regional.mine_surveys.table)
 import fjord_studies

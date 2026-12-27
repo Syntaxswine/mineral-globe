@@ -83,6 +83,10 @@ const mineResearch=(()=>{
       link(data.alpine.malta,'Source metadata')+' · '+link(docs+'source/occurrences/swiss.py','Linkage check'):'')+
      (r.code==='GM'?'<small class="gold">Wassu · a laterite quarry is documented east of the circles. The submitted coordinates land west of them. Position withheld.</small>'+link(docs+'Vugg-Fagaalu.md#wassu-in-the-gambia','Check the two bearings'):'')+
      (r.code==='AS'?'<small>One approximate platform at Faga’alu · no island-wide inventory.</small>'+link('#shore/tutuila','Trace the cut'):'')+
+     (data.kafubu.americas.some(t=>t.code===r.code)?link('#registers/kafubu/americas/'+data.kafubu.americas.find(t=>t.code===r.code).key,'USGS · 2013–15')+' · ':'')+
+     (data.kafubu.links.some(t=>t.code===r.code)?link('#registers/kafubu/links/'+data.kafubu.links.find(t=>t.code===r.code).facility,'African comparisons')+' · ':'')+
+     (r.code==='ZM'?link('#registers/kafubu/fluids','Emerald spectra')+' · ':'')+
+     (r.code==='RU'?link('#registers/kafubu/archive/Z','Bukuka shafts')+' · ':'')+
      (r.code==='DE'?link('#registers/erz/workings','Extraction surveys')+' · '+link('#registers/erz/historic','Historic areas')+' · '+link('#registers/erz/links','Yearbook'):'')+
      (r.code==='TJ'?link('#registers/erz/quartz','Pamir quartz'):'')+
      (['RU','MN'].includes(r.code)?link('#registers/erz/fluorite/'+(r.code==='RU'?'F11-6':'F10-1'),'Fluorite inclusions')+' · ':'')+

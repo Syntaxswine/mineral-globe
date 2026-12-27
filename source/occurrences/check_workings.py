@@ -31,12 +31,17 @@ def verify_public(original=False):
     assert sha(html)==manifest['archive_sha256']
     blob = base64.b64decode(html.split(b'const minePayload=()=>"',1)[1].split(b'"',1)[0],validate=True)
     assert sha(blob)==manifest['payload_sha256']['mines.gz']
+    import mine_columns
     data = json.loads(gzip.decompress(blob))
+    assert data['storage']==manifest['mine_encoding']==mine_columns.VERSION
+    mine_columns.decode(data)
+    assert len(data['regional'])==manifest['regional_records']
+    assert mine_columns.logical_digest(data)==manifest['logical_mines_sha256']
     del html,blob
     rows = {r[7]:r for r in data['rows']}
-    assert len(rows)==len(data['rows'])==manifest['mine_records']==530437
-    assert len(rows)+len(data['extra'])==manifest['positions']==530981
-    assert sum(r[3] not in ('United States','') for r in rows.values())==manifest['non_US']==349284
+    assert len(rows)==len(data['rows'])==manifest['mine_records']==531015
+    assert len(rows)+len(data['extra'])==manifest['positions']==531559
+    assert sum(r[3] not in ('United States','') for r in rows.values())==manifest['non_US']==349862
     assert 'LAC-288' not in rows and 'QCN-6504' in rows
     import check_afghanistan
     check_afghanistan.verify(data,rows,table,manifest)
@@ -66,6 +71,8 @@ def verify_public(original=False):
     check_frontiers.verify(data,rows,table,manifest)
     import check_areas
     check_areas.verify(data,rows,table,manifest)
+    import check_kafubu
+    check_kafubu.verify(data,rows,table,manifest,original)
     import check_erz
     check_erz.verify(data,rows,table,manifest,original)
     import check_fjord

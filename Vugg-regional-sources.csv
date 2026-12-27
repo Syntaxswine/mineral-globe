@@ -1210,6 +1210,9 @@ grand-est.json,95c6abb792d70e7a148eeec5d2d4b03111d8d27559eb5ae4bc9d75054f64d763,
 grand-est.zip,8145e5ea226fdb7151abbf4254e9317bb133b30048b0f2d51a5b0544f6a5f787,420677,https://atom.geo-ide.developpement-durable.gouv.fr/atomArchive/GetResource?id=acf4be34-7537-484b-bbaf-37619ee8ecdb&dataType=dataset
 forge49/giomt.geojson,3765ece79f10d73f15d58ba16431117748a343a96d1c34a00e54f4d27a395bc3,1355493,https://publicgemdata.nyc3.cdn.digitaloceanspaces.com/Current_maps/giomt/giomt_map_2026-09.geojson
 forge49/gcmt.geojson,56679de78a7405a513b13b364486bcd44b7bc63cc89c5f21ffb892b4fdaf7958,13354113,https://publicgemdata.nyc3.cdn.digitaloceanspaces.com/Current_maps/gcmt-smp/gcmt-smp_map_2026-08.geojson
+steppe56/lacdata.zip,6998f568f3385a78b02eb2d933a4495f631348ca1b8d3d9260b6bd91ea7df80d,87700,https://www.sciencebase.gov/catalog/file/get/5809354ee4b0f497e78f3f02
+steppe56/lac.json,eda96cfd2bc10ade674afbb18e512b5fec83a5aeb81ac8d03210bea492f02ef7,15346,https://www.sciencebase.gov/catalog/item/5809354ee4b0f497e78f3f02?format=json
+steppe56/1 FINAL MINFAC_LAC.xml,ae613040b68e7adce0feaf6c54f0768f5561b7df544e3c892855592d20439c9b,29679,https://www.sciencebase.gov/catalog/file/get/5809354ee4b0f497e78f3f02?f=__disk__37%2Fad%2Fce%2F37adce8dc7e49974a50207cb6d0fac613ae0d077
 erz55/by.zip,8858707f2288883f82a18606ea4d1d3a234ab4b94e33947bd065cefb76576c51,16625581,https://www.lfu.bayern.de/gdi/daten/geologie/rohstoff_gewinnungsstellen/rohstoff_gewinnungsstellen_gpkg.zip
 erz55/snq.json,5ed0b2500f548cd0ec29df4c9662fa5ae2ddc3cdd1c668b26ce809f422cfecb3,251439,https://luis.sachsen.de/arcgis/rest/services/geologie/rohstoffe/MapServer/11/query?where=1%3D1&outFields=*&returnGeometry=true&f=json
 erz55/sncross.json,2a8cfe5babb0d67c2802219d27452b15302e8c407ae06f7fd39a746c9b53e1ad,66752,"https://luis.sachsen.de/arcgis/rest/services/geologie/rohstoffe/FeatureServer/11/query?where=1%3D1&outFields=OBJECTID,BST_NAME,BST_NR,REF_STATUS,REF_R_GRUP&returnGeometry=true&outSR=4326&f=geojson"

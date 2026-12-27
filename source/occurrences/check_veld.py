@@ -25,7 +25,8 @@ def verify(data,rows,table,manifest,original):
         if r['site']:
             farms=[f for f in t['land']if f['series']=='D1'and f['code']==r['code']]
             assert len(farms)==1 and json.loads(farms[0]['intersections_ha']) and float(r['area_km2'])<=40
-    assert len(t['facilities'])==174 and sum(bool(r['site'])for r in t['facilities'])==47
+    assert len(t['facilities'])==174 and sum(bool(r['site'])for r in t['facilities'])==63
+    assert sum(r['site'].startswith('AFR-')for r in t['facilities'])==16
     assert sum(r['site'].startswith('GIO-')for r in t['facilities'])==2
     assert sum(int(r['count'])for r in t['facilities']if r['site'].startswith('ZAC-'))==87
     assert {r['id']for r in t['licenses']if r['decision']=='Area check'}=={'ML-24','ML-26','ML-49'}
