@@ -7,6 +7,7 @@
 !/README.md
 !/Vugg-Greenland-review.csv
 !/source/occurrences/check_greenland.py
+!/source/occurrences/mine_sections.py
 !/ROADMAP.md
 !/Vugg-Selenite.json
 !/.github/workflows/selenite.yml

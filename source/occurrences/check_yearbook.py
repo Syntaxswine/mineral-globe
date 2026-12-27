@@ -118,8 +118,8 @@ def verify(data,rows,table):
             code=d['point_code']
         assert not code or code in world
         spatial[code]+=1
-    assert spatial['']==data['pointUnassigned']==2417
-    assert Counter(r['reason']for r in exceptions.values())=={'no interior match':2411,'unlisted unit':6,
+    assert spatial['']==data['pointUnassigned']==2418
+    assert Counter(r['reason']for r in exceptions.values())=={'no interior match':2412,'unlisted unit':6,
         'different label':988,'source has no single label':2}
     assert Counter(r['reason']for k,r in exceptions.items()if k.startswith('GSJ-'))=={'no interior match':137}
     assert Counter(r['reason']for k,r in exceptions.items()if k.startswith('JGR-'))=={'no interior match':110}
@@ -143,7 +143,7 @@ def verify(data,rows,table):
     for code,d in world.items():
         assert (d['point_records'],d['yearbook_rows'],d['yearbook_ids'],d['placed_ids'],d['unplaced_ids'])==(
             spatial[code],n[code],len(ids[code]),len(placed[code]),len(ids[code]-placed[code]))
-    assert spatial['GL']==11 and spatial['PR']==569
+    assert spatial['GL']==13 and spatial['PR']==569
     # Keep 14 placed yearbook facilities separate from the deposit reference points.
     assert n['LV']==33 and sum(k.startswith('LV-') for k in rows)==14
     assert sum(k.startswith('LVB-') for k in rows)==589

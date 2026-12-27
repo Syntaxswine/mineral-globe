@@ -7,6 +7,7 @@ from collections import Counter
 from openpyxl import load_workbook
 from openpyxl.utils import get_column_letter as L
 from lxml.html import fromstring
+import mine_sections
 import csv,json,hashlib,re,math,subprocess,shutil
 from arctic_sites import D, page, study, url
 
@@ -241,6 +242,7 @@ def history(sites):
         1:'Island scale. Do not assume Qullissat.',
         4:'Overlapping dates as printed. Check the first end year.',
         5:'Historical operation. See the two published positions in the globe.',
+        10:'One mine, three historical symbols on Fig. 4. No exact link to a 1915 cut.',
         11:'The town and mine share a point in a separate inventory.',
         14:'Marble and Black Angel metal production are separate.',
         15:'SR243 gives 554,000 t. Bulletin 21 ends in 1962. Keep both discrepancies.',
@@ -326,11 +328,12 @@ def build():
     sale=text('koro.html')
     assert '26 апреля 2018' in sale and '62 634 000' in sale and 'Победитель аукциона Артель старателей «Дражник»' in sale
     assert 'только к метаинформации' in text('geo.html')
+    files.update(mine_sections.papers)
     sources=[dict(file=f,credit=credit,source=url(f),bytes=(D/f).stat().st_size,sha256=sha((D/f).read_bytes()),
                   retrieved_utc=(D/(f+'.time')).read_text())for f,credit in files.items()]
     return dict(sources=sources,sheets=sheets,archive=reg,related=related(sites),history=history(sites),sites=sites,controls=controls,
                 thermal=observations,excluded=omissions,runs=runs,analyses=assays,pairs=pairs,
-                paper=printed,counts=counts,stages=stages())
+                paper=printed,counts=counts,stages=stages(),**mine_sections.build())
 
 def compact(t):
     # The browser carries the complete cell crosswalk without redistributing raw instrument traces.

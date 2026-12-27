@@ -260,8 +260,8 @@ const manifest=JSON.parse(fs.readFileSync(path.resolve(__dirname,'../../provenan
   assert.equal(await page.locator('#record [data-net-jump]').count(),0)
   await click('removeNet')
   await click('mineBrowse');await click('mineReset')
-  assert.match(await id('mineTotal').innerText(),/561,673 records · 2,213 with annual series/)
-  assert.equal(await page.locator('p').filter({hasText:'561,673 records include 380,520 outside the US'}).count(),1)
+  assert.match(await id('mineTotal').innerText(),/561,676 records · 2,213 with annual series/)
+  assert.equal(await page.locator('p').filter({hasText:'561,676 records include 380,523 outside the US'}).count(),1)
   for(const [src,n] of [['XMI','1,112'],['XBA','5,047'],['XSA',171],['XDR',41],['MXN','4,282'],['MXD','1,259'],['MXB',685],['ZAC',223],['ZAD',16],['KML',3],['HRE',673],['SIQ','3,612'],['SIR',400],['SIM',44],['SIC',28],['BMA',71],['MCL',19],['BTM',29],['BTQ',66],['WFM',1],['NZQ','1,117'],['CZU',20],['CZB','1,012'],['IOR',1],['TKS',4],['TFA',2],['CKI',1],['LOM','3,234'],['MOQ',1],['MVR',4],['LVB',589]]){
    await pick('mineFeed',src)
    assert.ok((await id('mineTotal').innerText()).startsWith(n+' record'))
@@ -2208,7 +2208,7 @@ const manifest=JSON.parse(fs.readFileSync(path.resolve(__dirname,'../../provenan
   await click('ybBack')
   await id('gapFind').fill('Greenland')
   await page.locator('[data-land="GL"]').click()
-  assert.match(await id('mineTotal').innerText(),/^11 records/)
+  assert.match(await id('mineTotal').innerText(),/^13 records/)
   await click('worldReview')
   await click('ivGo')
   assert.equal(await page.locator('#ivList details').count(),17)
@@ -2264,7 +2264,7 @@ const manifest=JSON.parse(fs.readFileSync(path.resolve(__dirname,'../../provenan
   assert.match(await id('growthDetail').innerText(),/Buk-4/)
   await click('closeScope')
   await click('mineBrowse');await click('mineReset')
-  await pick('mineRegion','outside');assert.match(await id('mineTotal').innerText(),/380,520 records/)
+  await pick('mineRegion','outside');assert.match(await id('mineTotal').innerText(),/380,523 records/)
   for(const feed of ['ON','BC','NODD'])assert.equal(await page.locator('#mineFeed option[value='+feed+']').count(),0)
   for(const [source,n] of [['MEA',190],['EUR',616],['LAC',382],['NEU',463],['ASI',685],['AFR',878]]){
    await pick('mineFeed',source);assert.ok((await id('mineTotal').innerText()).startsWith(n+' records'))

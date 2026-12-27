@@ -44,8 +44,8 @@ import kukulbey
 original=kukulbey.coverage(m['rows'])
 assert [{k:r[k] for k in original[0]} for r in m['world']]==original
 assert m['world'][-1]['code']=='XK' and sum(r['yearbook_rows'] for r in m['world'])==7964
-assert len(m['rows'])==561673
-assert sum(r[3] not in ('United States','') for r in m['rows'])==380520
+assert len(m['rows'])==561676
+assert sum(r[3] not in ('United States','') for r in m['rows'])==380523
 # Supplemental municipal names and shares for the featured quarry polygon only.
 municipal=csv_rows('Vugg-Lombardy-municipal.csv')
 assert len(municipal)==3234 and {r['site'] for r in municipal}=={k for k in m['regional'] if k.startswith('LOM-')}

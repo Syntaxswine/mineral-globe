@@ -1,0 +1,8 @@
+﻿start,finish,from_lon,from_lat,to_lon,to_lat,metres,bearing_deg,note
+B,GR-01,-45.126317,60.285,-45.135,60.288333333333334,607.2,307.7,Historic deposit reference
+B,GR-05,-45.126317,60.285,-45.119,60.291,781.5,31.2,2023 deposit reference
+A,D,-45.12557,60.285412,-45.125658,60.285424,5.0,285.4,Old marks across plans. Do not force a one-to-one match.
+A,E,-45.12557,60.285412,-45.125381,60.285377,11.2,110.5,Both old Fig. 5 symbols lie close to A.
+A,F,-45.12557,60.285412,-45.124766,60.285449,44.7,84.7,Proposed entrance kept separate.
+A,C,-45.12557,60.285412,-45.126837,60.284745,102.2,223.3,"End marks, not a footprint length."
+GL-10,GL-11,-48.11808,60.8766,-48.12324,60.86928,862.5,199.0,Mine locality references. The 1990 paper measures from the main vein.
