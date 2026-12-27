@@ -43,7 +43,7 @@ KY,Cayman Islands,0,0,0
 CF,Central African Republic,0,0,0
 TD,Chad,0,0,0
 CL,Chile,881,696,624
-CN,China,30865,30156,887
+CN,China,30865,30146,907
 CX,Christmas Island,14,13,1
 CC,Cocos (Keeling) Islands,0,0,0
 CO,Colombia,213,186,52
@@ -145,12 +145,12 @@ MX,Mexico,557,504,99
 FM,"Micronesia, Federated States of",0,0,0
 MD,"Moldova, Republic of",0,0,0
 MC,Monaco,0,0,0
-MN,Mongolia,554,527,44
+MN,Mongolia,554,525,46
 ME,Montenegro,16,14,3
 MS,Montserrat,0,0,0
 MA,Morocco,130,118,15
 MZ,Mozambique,55,47,10
-MM,Myanmar,34,31,4
+MM,Myanmar,34,30,5
 NA,Namibia,112,97,18
 NR,Nauru,2,2,0
 NP,Nepal,0,0,0
@@ -170,10 +170,10 @@ PK,Pakistan,88,87,1
 PW,Palau,0,0,0
 PS,"Palestine, State of",0,0,0
 PA,Panama,17,17,0
-PG,Papua New Guinea,50,38,18
+PG,Papua New Guinea,50,38,20
 PY,Paraguay,0,0,0
 PE,Peru,774,693,129
-PH,Philippines,248,218,36
+PH,Philippines,248,216,41
 PN,Pitcairn,0,0,0
 PL,Poland,222,172,66
 PT,Portugal,27,18,9

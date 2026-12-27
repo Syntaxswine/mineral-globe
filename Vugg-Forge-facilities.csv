@@ -62,7 +62,7 @@ CAN0153,DSO mine in Schefferville,Canada,Tata Steel Minerals Canada Ltd.,"Scheff
 CHL0110,Cerro Negro Norte Mine,Chile,Compañía Minera del Pacífico S.A.,Atacama Region,FAC_CHL0110_01,GIO-100000128211,P100000128211,CMP Cerro Negro Norte Mine,Compania Minera del Pacifico SA [100.0%],Atacama Region,,,Operation reference,"Named operation in same jurisdiction. Review aliases, operator and scale across editions.",https://doi.org/10.5066/P1KEQASH
 CHL0112,Los Colorados Mine,Chile,Compañía Minera del Pacífico S.A.,Atacama Region,FAC_CHL0112_01,GIO-100000128215,P100000128215,CMP Los Colorados Mine,Compania Minera del Pacifico SA [100.0%],Atacama Region,,,Operation reference,"Named operation in same jurisdiction. Review aliases, operator and scale across editions.",https://doi.org/10.5066/P1KEQASH
 CHL0114,El Romeral Mine,Chile,Compañía Minera del Pacífico S.A.,Coquimbo Region,FAC_CHL0114_01,GIO-100000128213,P100000128213,CMP El Romeral Mines,Compania Minera del Pacifico SA [100.0%],Coquimbo Region,,,Operation reference,"Named operation in same jurisdiction. Review aliases, operator and scale across editions.",https://doi.org/10.5066/P1KEQASH
-CHN0109,Site in Changjiang,China,Hainan Mining Co. Ltd.,"Changjiang, Hainan Province",FAC_CHN0109_01 | FAC_CHN0109_02,,,,,,,,Unplaced,,https://doi.org/10.5066/P1KEQASH
+CHN0109,Site in Changjiang,China,Hainan Mining Co. Ltd.,"Changjiang, Hainan Province",FAC_CHN0109_01 | FAC_CHN0109_02,CNP-CHN0355,,,,,,,Prior placement,,https://doi.org/10.5066/P1KEQASH
 CHN0404,Site in Yangzhuang,China,Add New Energy Investment Holdings Group Ltd.,"Yangzhuang, Shandong Province",FAC_CHN0404_01,,,,,,,,Unplaced,,https://doi.org/10.5066/P1KEQASH
 CHN0405,Site in Anshan,China,Anshan Mining Co. Ltd.,"Anshan, Liaoning Province",FAC_CHN0405_01,,,,,,,,Unplaced,,https://doi.org/10.5066/P1KEQASH
 CHN0406,Site in Laiyuan,China,Aowei Holding Ltd.,"Laiyuan, Hebei Province",FAC_CHN0406_01,,,,,,,,Unplaced,,https://doi.org/10.5066/P1KEQASH
@@ -74,7 +74,7 @@ CHN0411,Site in Wuhan,China,China Baowu Steel Group Co. Ltd.,"Wuhan, Hubei Provi
 CHN0412,Site in Wuhan,China,China Hanking Holdings Ltd.,"Wuhan, Hubei Province",FAC_CHN0412_01,,,,,,,,Unplaced,,https://doi.org/10.5066/P1KEQASH
 CHN0413,Mines in multiple provinces,China,China Minmetals Corp.,Multiple provinces,FAC_CHN0413_01,,,,,,,,Unplaced,,https://doi.org/10.5066/P1KEQASH
 CHN0414,Maoling-Yanglongshan Mine,China,China Vanadium Titano-Magnetite Mining Co. Ltd.,"Huili, Sichuan Province",FAC_CHN0414_01,,,,,,,,Unplaced,,https://doi.org/10.5066/P1KEQASH
-CHN0415,Site in Qujiang,China,Guangdong Dabaoshan Mining Co. Ltd.,"Qujiang, Guangdong Province",FAC_CHN0415_01,,,,,,,,Unplaced,,https://doi.org/10.5066/P1KEQASH
+CHN0415,Site in Qujiang,China,Guangdong Dabaoshan Mining Co. Ltd.,"Qujiang, Guangdong Province",FAC_CHN0415_01,CNP-CHN0165,,,,,,,Prior placement,,https://doi.org/10.5066/P1KEQASH
 CHN0416,Site in Tangshan,China,Hebei Iron and Steel Group Co. Ltd. (HBIS),"Tangshan, Hebei Province",FAC_CHN0416_01,,,,,,,,Unplaced,,https://doi.org/10.5066/P1KEQASH
 CHN0417,Mines in multiple provinces,China,Huaxia Jianlong Mining Technology Co. Ltd.,Multiple provinces,FAC_CHN0417_01,,,,,,,,Unplaced,,https://doi.org/10.5066/P1KEQASH
 CHN0418,Site in Sunan Yugur,China,Jiuquan Iron & Steel (Group) Co. Ltd.,"Sunan Yugur, Zhangye, Gansu Province",FAC_CHN0418_01,,,,,,,,Unplaced,,https://doi.org/10.5066/P1KEQASH
@@ -87,7 +87,7 @@ CHN0424,Site in Zibo,China,Shandong Jinling Mining Co. Ltd.,"Zibo, Shandong Prov
 CHN0425,Site in Laiwu,China,Shandong Taishan Sunlight Group Co. Ltd.,"Laiwu, Shandong Province",FAC_CHN0425_01,,,,,,,,Unplaced,,https://doi.org/10.5066/P1KEQASH
 CHN0426,Site in Taiyuan,China,Taiyuan Iron and Steel (Group) Co. Ltd.,"Taiyuan, Shanxi Province",FAC_CHN0426_01,,,,,,,,Unplaced,,https://doi.org/10.5066/P1KEQASH
 CHN0427,Site in Changchun,China,Tonghua Iron & Steel Group Co. Ltd.,"Changchun, Jilin Province",FAC_CHN0427_01,,,,,,,,Unplaced,,https://doi.org/10.5066/P1KEQASH
-CHN0428,Site in Akto,China,Xinjiang Yaxing Mining Co. Ltd.,"Akto, Xinjiang Autonomous Region",FAC_CHN0428_01,,,,,,,,Unplaced,,https://doi.org/10.5066/P1KEQASH
+CHN0428,Site in Akto,China,Xinjiang Yaxing Mining Co. Ltd.,"Akto, Xinjiang Autonomous Region",FAC_CHN0428_01,CNP-CHN1788,,,,,,,Prior placement,,https://doi.org/10.5066/P1KEQASH
 CHN0430,Site in Fuyun,China,Zijin Mining (Group) Co. Ltd. (ZGC),"Fuyun, Altay, Xinjiang Autonomous Region",FAC_CHN0430_01,,,,,,,,Unplaced,,https://doi.org/10.5066/P1KEQASH
 COG0018,Mayoko Mine,Congo (Brazzaville),Sapro Mayoko S.A.,Niari Department,FAC_COG0018_01,,,,,,,,Unplaced,,https://doi.org/10.5066/P1KEQASH
 COG0054,Mines near Souanké,Congo (Brazzaville),Sangha Mining Development S.A.S.U.,Sangha Department,FAC_COG0054_01,,,,,,,,Unplaced,,https://doi.org/10.5066/P1KEQASH

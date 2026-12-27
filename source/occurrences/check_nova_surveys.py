@@ -38,9 +38,11 @@ def verify_public(table,rows,data):
             assert key not in rows
             assert all(a[k]==str(v) for k,v in data['cvc']['leads'][key].items())
     locations = defaultdict(list)
+    import qin
+    qin_pairs={qin.ref(k)for k in qin.MULTI}
     for i,x,y in data['extra']:
         key = data['rows'][i][7]
-        assert key in data['details'] or key in ('PAC-6','INEA-2','SKN-10','KYQ-1','KYQ-3','KYQ-4','KYQ-5','BMQ-1') or key.startswith('NSM-')
+        assert key in data['details'] or key in ('PAC-6','INEA-2','SKN-10','KYQ-1','KYQ-3','KYQ-4','KYQ-5','BMQ-1') or key.startswith('NSM-') or key in qin_pairs
         locations[key].append([x,y])
     features = defaultdict(list)
     for a in table('Vugg-Nova-Scotia.csv'):

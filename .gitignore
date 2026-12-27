@@ -605,6 +605,12 @@
 !/source/occurrences/yearbook_gaps.py
 !/Vugg-Yearbook-gaps.csv
 !/source/occurrences/kalba.py
+!/source/occurrences/qin.py
+!/source/occurrences/qin_studies.py
+!/source/occurrences/check_qin.py
+!/source/occurrences/qin.js
+!/Vugg-Qin.md
+!/Vugg-Qin-*.csv
 !/source/occurrences/kalba_studies.py
 !/source/occurrences/check_kalba.py
 !/source/occurrences/kalba.js

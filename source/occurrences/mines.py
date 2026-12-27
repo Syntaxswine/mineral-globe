@@ -121,6 +121,8 @@ with (out/'Vugg-mines.csv').open('w',encoding='utf-8-sig',newline='') as f, (out
         elif src in ('LMF','BAY','SAX','LBG','KRN','DMF','SWA','KRE','NZA','NZG','CNP','IPP','GIO','GCO','ZAC','ZAD','KML','KBA','KTG','KQS','ROM','SKG','SKP','HRE','SIR','SIQ','SIM','SIC','BTM','BTQ','WFM','IOR','TKS','TFA','CKI','BGP','NCM','NCQ','NCR','SMR','KTR','MSH','ARE','GMS','FKQ','ISP','NEA','GAZ','NPI','QRY','TTM','TLM','MUS','FOQ','WQC','AWM','AQP','DMQ','GTK','AXH','EGT','CX'):
             # Individual imports apply finer map-unit tests and labelled island checks.
             assert code.startswith(src+'-') and len(pts)==1
+        elif src=='QIN':
+            assert code.startswith('QIN-') and len(pts)==(2 if local.get('qin_points')else 1)
         elif src=='PAC':
             # pacific.register checks every reference against its own map unit.
             assert code.startswith('PAC-') and len(pts)==(2 if code=='PAC-6' else 1)
@@ -173,6 +175,7 @@ with (out/'Vugg-mines.csv').open('w',encoding='utf-8-sig',newline='') as f, (out
     for code,local in regional.generate().items():
         minerals=', '.join(s for field,s,pos in local.get('fields',[]) if field=='Ore')
         positions = [(x,y) for x,y,_ in local['nsPoints']] if 'nsPoints' in local else [(local['lon'],local['lat'])]
+        if local.get('qin_points'):positions=local['qin_points']
         if local.get('shore_points'):positions=local['shore_points']
         if local.get('skn_pair'):positions=local['skn_pair']
         if local.get('inea_pair'):positions=local['inea_pair']
@@ -209,9 +212,9 @@ assert any(r[2]=='Escondida' and r[3]=='Chile' and 'Copper' in r[5] for r in row
 assert any(r[2]=='Tronoh Mine' and r[4]=='Tin' for r in rows)
 with (out/'Vugg-mine-coverage.csv').open('w',encoding='utf-8-sig',newline='') as f:
     w=csv.writer(f)
-    w.writerow('region_label MRDS_producer_at_entry MRDS_past_producer WU_annual_mined_tonnes WU_other_annual mapped_positions no_commodity BC NODD WA BC_with_annual_subset ON QLD PE TAS WLS AFR MEA LAC ASI EUR NEU VIC IEQ GA PL ES QCQ QCN QCM FGE SGU BFC BRE SA NSM CAN CVC PTQ KUK GL LV CAF COD ICPE YTQ PH ISL NEA GAZ IGN SB PAC NSW AFG CHQ NPI QRY TTM TLM MUS FOQ WQC AWM AQP DMQ GTK AXH EGT CX DGGM GW SHQ INEA BKO CLQ SKN MSA KYQ BMQ ASQ SGB CLM PGI SLT BGP BHR HBQ MOQ MVR BNC LVB LOM CKI TKS TFA CZB IOR CZU WFM NZQ BTM BTQ GIO GCO ZAC ZAD KML KBA KTG KQS ROM SKG SKP HRE SIR SIQ SIM SIC'.split())
+    w.writerow('region_label MRDS_producer_at_entry MRDS_past_producer WU_annual_mined_tonnes WU_other_annual mapped_positions no_commodity BC NODD WA BC_with_annual_subset ON QLD PE TAS WLS AFR MEA LAC ASI EUR NEU VIC IEQ GA PL ES QCQ QCN QCM FGE SGU BFC BRE SA NSM CAN CVC PTQ KUK GL LV CAF COD ICPE YTQ PH ISL NEA GAZ IGN SB PAC NSW AFG CHQ NPI QRY TTM TLM MUS FOQ WQC AWM AQP DMQ GTK AXH EGT CX DGGM GW SHQ INEA BKO CLQ SKN MSA KYQ BMQ ASQ SGB CLM PGI SLT BGP BHR HBQ MOQ MVR BNC LVB LOM CKI TKS TFA CZB IOR CZU WFM NZQ BTM BTQ GIO GCO ZAC ZAD KML QIN KBA KTG KQS ROM SKG SKP HRE SIR SIQ SIM SIC'.split())
     for region,c in sorted(places.items()):
-        w.writerow([region or 'Unspecified',*[c[k] for k in ('Producer','Past Producer','Mined tonnes','Other annual data','positions','unlisted','BC','NODD','WA','BC annual','ON','QLD','PE','TAS','WLS','AFR','MEA','LAC','ASI','EUR','NEU','VIC','IEQ','GA','PL','ES','QCQ','QCN','QCM','FGE','SGU','BFC','BRE','SA','NSM','CAN','CVC','PTQ','KUK','GL','LV','CAF','COD','ICPE','YTQ','PH','ISL','NEA','GAZ','IGN','SB','PAC','NSW','AFG','CHQ','NPI','QRY','TTM','TLM','MUS','FOQ','WQC','AWM','AQP','DMQ','GTK','AXH','EGT','CX','DGGM','GW','SHQ','INEA','BKO','CLQ','SKN','MSA','KYQ','BMQ','ASQ','SGB','CLM','PGI','SLT','BGP','BHR','HBQ','MOQ','MVR','BNC','LVB','LOM','CKI','TKS','TFA','CZB','IOR','CZU','WFM','NZQ','BTM','BTQ','GIO','GCO','ZAC','ZAD','KML','KBA','KTG','KQS','ROM','SKG','SKP','HRE','SIR','SIQ','SIM','SIC')]])
+        w.writerow([region or 'Unspecified',*[c[k] for k in ('Producer','Past Producer','Mined tonnes','Other annual data','positions','unlisted','BC','NODD','WA','BC annual','ON','QLD','PE','TAS','WLS','AFR','MEA','LAC','ASI','EUR','NEU','VIC','IEQ','GA','PL','ES','QCQ','QCN','QCM','FGE','SGU','BFC','BRE','SA','NSM','CAN','CVC','PTQ','KUK','GL','LV','CAF','COD','ICPE','YTQ','PH','ISL','NEA','GAZ','IGN','SB','PAC','NSW','AFG','CHQ','NPI','QRY','TTM','TLM','MUS','FOQ','WQC','AWM','AQP','DMQ','GTK','AXH','EGT','CX','DGGM','GW','SHQ','INEA','BKO','CLQ','SKN','MSA','KYQ','BMQ','ASQ','SGB','CLM','PGI','SLT','BGP','BHR','HBQ','MOQ','MVR','BNC','LVB','LOM','CKI','TKS','TFA','CZB','IOR','CZU','WFM','NZQ','BTM','BTQ','GIO','GCO','ZAC','ZAD','KML','QIN','KBA','KTG','KQS','ROM','SKG','SKP','HRE','SIR','SIQ','SIM','SIC')]])
 with (out/'Vugg-mine-review.csv').open('w',encoding='utf-8-sig',newline='') as f:
     w=csv.writer(f)
     w.writerow('source id name country points_lon_lat source_url reason'.split())
@@ -264,6 +267,8 @@ payload=dict(matapu=regional.matapu_study,nz=regional.nz_study,former=regional.f
              openings=regional.mine_surveys.nova.openings,utm=regional.workings.zone_rows,spain=regional.workings.review_rows,rows=rows,details=details,regional=accepted,extra=coords,references={k:refs[k] for k in sorted(used)})
 import czech
 czech.augment(payload,regional.mine_surveys.table)
+import qin
+payload['qin']=qin.build(regional.mine_surveys.table)
 import kalba
 payload['kalba']=kalba.build(regional.mine_surveys.table)
 import azzer

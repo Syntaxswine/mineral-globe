@@ -30,7 +30,7 @@ def verify(data,rows,table,manifest,original):
         t[k]=table(file)
         assert w.sha((w.ROOT/file).read_bytes())==manifest['audits'][file]
     assert s.public(t)==data['waikato']
-    assert {k:len(v)for k,v in t.items()}==dict(zip(s.NAMES,[7300,28,1923,760,7,229,7,84,63,21,9,5,73]))
+    assert {k:len(v)for k,v in t.items()}==dict(zip(s.NAMES,[7300,28,1923,762,7,229,7,84,63,21,9,5,73]))
     sites={r['site']:r for r in t['quarries']if r['site']}
     assert set(sites)=={k for k in rows if k.startswith(('NZA-','NZG-'))}
     assert Counter(k[:3]for k in sites)=={'NZA':5132,'NZG':679}
@@ -43,7 +43,8 @@ def verify(data,rows,table,manifest,original):
     missing={r['child']for r in t['relations']if not r['from_ref']}
     assert missing=={'241','1549','2038','2431'} and not missing.intersection(r['q_index']for r in t['quarries'])
     assert len({v['number']for v in t['permits']})==1280
-    assert Counter(r['edition']for r in t['inside'])=={'NZP&M':369,'Mirror':391}
+    assert Counter(r['edition']for r in t['inside'])=={'NZP&M':370,'Mirror':392}
+    assert {(r['number'],r['edge_m'],r['edition']) for r in t['inside']if r['site']=='QIN-NZD02'}=={('51326','167.12',a) for a in ['NZP&M','Mirror']}
     assert {r['facility']:r['site']for r in t['review']if r['facility']}==w.PLACE
     assert [r['edge_m']for r in t['review'][:3]]==['558.63','558.63','67.44']
     assert any(r['site']=='IPP-NZL041' and r['number']=='52661' and r['edge_m']=='53.93'for r in t['inside'])

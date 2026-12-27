@@ -81,7 +81,7 @@ def register(put,links,table):
 
 def compare(rows,table):
     nz=[r for r in rows if r[3]=='New Zealand']
-    assert len(nz)==7145
+    assert len(nz)==7146
     geod=Geod(ellps='WGS84')
     out=[]
     # Only QMAP-to-QMAP and QMAP-to-other pairs enter this register.
