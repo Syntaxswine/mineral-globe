@@ -602,6 +602,14 @@
 !/source/occurrences/druk.js
 !/source/occurrences/check_druk.py
 !/source/occurrences/azzer.py
+!/source/occurrences/yearbook_gaps.py
+!/Vugg-Yearbook-gaps.csv
+!/source/occurrences/kalba.py
+!/source/occurrences/kalba_studies.py
+!/source/occurrences/check_kalba.py
+!/source/occurrences/kalba.js
+!/Vugg-Kalba.md
+!/Vugg-Kalba-*.csv
 !/source/occurrences/azzer_studies.py
 !/source/occurrences/check_azzer.py
 !/source/occurrences/azzer.js

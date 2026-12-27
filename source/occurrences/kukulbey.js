@@ -85,6 +85,7 @@ const mineResearch=(()=>{
      (r.code==='AS'?'<small>One approximate platform at Faga’alu · no island-wide inventory.</small>'+link('#shore/tutuila','Trace the cut'):'')+
      (data.kafubu.americas.some(t=>t.code===r.code)?link('#registers/kafubu/americas/'+data.kafubu.americas.find(t=>t.code===r.code).key,'USGS · 2013–15')+' · ':'')+
      (data.kafubu.links.some(t=>t.code===r.code)?link('#registers/kafubu/links/'+data.kafubu.links.find(t=>t.code===r.code).facility,'African comparisons')+' · ':'')+
+     (r.code==='KZ'?link('#registers/kalba/sites','Compare plans and fluids')+' · ':'')+
      (r.code==='ZA'?link('#registers/azzer/diamonds','2005 diamond mines')+' · ':'')+
      (r.code==='MA'?link('#registers/azzer/gas','Bou Azzer fluids')+' · ':'')+
      (r.code==='ZM'?link('#registers/kafubu/fluids','Emerald spectra')+' · ':'')+

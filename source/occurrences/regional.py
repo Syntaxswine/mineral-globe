@@ -168,6 +168,8 @@ def generate():
     taiga.register(put,links,mine_surveys.table)
     import veld
     veld.register(put,links,mine_surveys.table)
+    import kalba
+    kalba.register(put,links,mine_surveys.table)
     import turgai
     turgai.register(put,links,mine_surveys.table)
     import sary
