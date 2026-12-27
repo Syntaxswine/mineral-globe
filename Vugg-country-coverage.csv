@@ -141,7 +141,7 @@ MQ,Martinique,Martinique,16,15,IGN 16,Single inventory,country-list,16,0,0,0,0
 MR,Mauritania,Mauritania,22,1,AFR 7 · MRDS 7 · GIO 5 · WU 2 · PH 1,Multiple inventories,country-list,22,11,13,5,6
 MU,Mauritius,Mauritius,1,0,MUS 1,Single inventory,country-list,1,8,8,0,8
 YT,Mayotte,Mayotte,16,13,IGN 13 · YTQ 3,Multiple inventories,country-list,16,0,0,0,0
-MX,Mexico,Mexico,1675,1,MRDS 1489 · LMF 83 · WU 35 · LAC 31 · PH 19 · GIO 11 · GCO 6 · WQC 1,Multiple inventories,country-list,1688,98,124,5,93
+MX,Mexico,Mexico,7901,719,MXN 4282 · MRDS 1489 · MXD 1259 · MXB 685 · LMF 83 · WU 35 · LAC 31 · PH 19 · GIO 11 · GCO 6 · WQC 1,Multiple inventories,country-list,7911,98,124,5,93
 FM,"Micronesia, Federated States of","Micronesia, Federated States of",1,0,PH 1,Single inventory,country-list,1,0,0,0,0
 MD,"Moldova, Republic of",Moldova,2,0,NEU 2,Single inventory,country-list,1,4,7,0,4
 MC,Monaco,,0,0,,No rows,country-list,1,0,0,0,0
@@ -233,7 +233,7 @@ UG,Uganda,Uganda,19,1,AFR 10 · MRDS 7 · PH 2,Multiple inventories,country-list
 UA,Ukraine,Ukraine,146,0,GCO 55 · MRDS 29 · NEU 27 · GIO 15 · WU 12 · WQC 5 · SLT 3,Multiple inventories,country-list,156,35,36,4,31
 AE,United Arab Emirates,United Arab Emirates,3,0,MEA 3,Single inventory,country-list,3,13,13,0,13
 GB,United Kingdom,United Kingdom,144217,143194,BGP 142650 · WLS 1459 · EUR 42 · MRDS 32 · GCO 24 · WQC 10,Multiple inventories,country-list,144186,449,455,84,365
-US,United States,United States,181152,50,MRDS 148665 · MSH 30506 · GCO 1775 · WU 169 · PH 28 · GIO 9,Multiple inventories,country-list,180116,0,0,0,0
+US,United States,United States,181152,50,MRDS 148665 · MSH 30506 · GCO 1775 · WU 169 · PH 28 · GIO 9,Multiple inventories,country-list,180118,0,0,0,0
 UM,United States Minor Outlying Islands,United States Minor Outlying Islands,4,0,GAZ 4,Single inventory,country-list,0,0,0,0,0
 UY,Uruguay,Uruguay,220,0,MRDS 216 · LAC 2 · LMF 2,Multiple inventories,country-list,231,8,8,0,8
 UZ,Uzbekistan,Uzbekistan,62,0,NEU 39 · MRDS 18 · GCO 4 · GIO 1,Multiple inventories,country-list,60,37,43,0,37

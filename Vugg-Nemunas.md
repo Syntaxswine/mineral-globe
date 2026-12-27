@@ -6,7 +6,7 @@ The [ten historical entries](Vugg-Nemunas-history.csv) include 1 million tonnes 
 
 ## A national search
 
-The [coverage ledger](Vugg-country-coverage.csv) goes from three Lithuanian records to 1,979, including the three existing EUR references. The public globe now contains **549,071 records**, 367,918 outside the US. A polygon can be one piece of a working. Several sources can describe the same site.
+The [coverage ledger](Vugg-country-coverage.csv) goes from three Lithuanian records to 1,979, including the three existing EUR references. The public globe at [ce341f0](https://github.com/Syntaxswine/mineral-globe/commit/ce341f0) contained **549,071 records**, 367,918 outside the US. A polygon can be one piece of a working. Several sources can describe the same site.
 
 | Survey result | Areas | With contained names | Mapped |
 |---|---:|---:|---:|

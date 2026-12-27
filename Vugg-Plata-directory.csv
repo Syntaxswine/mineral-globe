@@ -1,0 +1,344 @@
+﻿id,area,code,activity,n,example_m,locator,source
+01-212221,Aguascalientes,212221,Minería de oro,2,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+01-212311,Aguascalientes,212311,Minería de piedra caliza,2,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+01-212319,Aguascalientes,212319,Minería de otras piedras dimensionadas,1,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+01-212321,Aguascalientes,212321,Minería de arena y grava para la construcción,8,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+01-212399,Aguascalientes,212399,Minería de otros minerales no metálicos,1,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+01-213119,Aguascalientes,213119,Otros servicios relacionados con la minería,4,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+02-211111,Baja California,211111,Extracción de petróleo y gas natural asociado,1,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+02-212210,Baja California,212210,Minería de hierro,1,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+02-212221,Baja California,212221,Minería de oro,2,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+02-212232,Baja California,212232,Minería de plomo y zinc,2,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+02-212311,Baja California,212311,Minería de piedra caliza,4,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+02-212319,Baja California,212319,Minería de otras piedras dimensionadas,1,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+02-212321,Baja California,212321,Minería de arena y grava para la construcción,16,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+02-212324,Baja California,212324,Minería de sílice,1,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+02-212391,Baja California,212391,Minería de sal,6,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+03-212221,Baja California Sur,212221,Minería de oro,1,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+03-212231,Baja California Sur,212231,Minería de cobre,2,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+03-212312,Baja California Sur,212312,Minería de mármol,2,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+03-212319,Baja California Sur,212319,Minería de otras piedras dimensionadas,1,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+03-212321,Baja California Sur,212321,Minería de arena y grava para la construcción,17,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+03-212391,Baja California Sur,212391,Minería de sal,4,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+03-212392,Baja California Sur,212392,Minería de piedra de yeso,2,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+03-212394,Baja California Sur,212394,Minería de roca fosfórica,2,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+04-211111,Campeche,211111,Extracción de petróleo y gas natural asociado,8,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+04-212110,Campeche,212110,Minería de carbón mineral,1,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+04-212311,Campeche,212311,Minería de piedra caliza,2,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+04-212321,Campeche,212321,Minería de arena y grava para la construcción,5,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+04-212391,Campeche,212391,Minería de sal,1,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+04-213111,Campeche,213111,Perforación de pozos petroleros y de gas,11,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+04-213119,Campeche,213119,Otros servicios relacionados con la minería,2,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+05-212110,Coahuila de Zaragoza,212110,Minería de carbón mineral,58,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+05-212210,Coahuila de Zaragoza,212210,Minería de hierro,3,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+05-212221,Coahuila de Zaragoza,212221,Minería de oro,1,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+05-212222,Coahuila de Zaragoza,212222,Minería de plata,4,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+05-212231,Coahuila de Zaragoza,212231,Minería de cobre,2,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+05-212232,Coahuila de Zaragoza,212232,Minería de plomo y zinc,3,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+05-212311,Coahuila de Zaragoza,212311,Minería de piedra caliza,14,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+05-212312,Coahuila de Zaragoza,212312,Minería de mármol,1,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+05-212321,Coahuila de Zaragoza,212321,Minería de arena y grava para la construcción,12,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+05-212324,Coahuila de Zaragoza,212324,Minería de sílice,1,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+05-212329,Coahuila de Zaragoza,212329,Minería de otras arcillas y de otros minerales refractarios,1,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+05-212391,Coahuila de Zaragoza,212391,Minería de sal,24,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+05-212392,Coahuila de Zaragoza,212392,Minería de piedra de yeso,3,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+05-212393,Coahuila de Zaragoza,212393,Minería de barita,7,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+05-212395,Coahuila de Zaragoza,212395,Minería de fluorita,11,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+05-212398,Coahuila de Zaragoza,212398,Minería de minerales no metálicos para productos químicos,2,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+05-212399,Coahuila de Zaragoza,212399,Minería de otros minerales no metálicos,4,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+05-213111,Coahuila de Zaragoza,213111,Perforación de pozos petroleros y de gas,2,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+05-213119,Coahuila de Zaragoza,213119,Otros servicios relacionados con la minería,20,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+06-212210,Colima,212210,Minería de hierro,7,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+06-212321,Colima,212321,Minería de arena y grava para la construcción,13,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+06-212391,Colima,212391,Minería de sal,14,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+06-212392,Colima,212392,Minería de piedra de yeso,2,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+06-213119,Colima,213119,Otros servicios relacionados con la minería,3,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+07-211111,Chiapas,211111,Extracción de petróleo y gas natural asociado,8,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+07-212222,Chiapas,212222,Minería de plata,1,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+07-212311,Chiapas,212311,Minería de piedra caliza,4,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+07-212321,Chiapas,212321,Minería de arena y grava para la construcción,30,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+07-212329,Chiapas,212329,Minería de otras arcillas y de otros minerales refractarios,15,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+08-211111,Chihuahua,211111,Extracción de petróleo y gas natural asociado,1,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+08-212221,Chihuahua,212221,Minería de oro,20,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+08-212222,Chihuahua,212222,Minería de plata,21,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+08-212231,Chihuahua,212231,Minería de cobre,5,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+08-212232,Chihuahua,212232,Minería de plomo y zinc,15,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+08-212311,Chihuahua,212311,Minería de piedra caliza,5,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+08-212312,Chihuahua,212312,Minería de mármol,1,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+08-212321,Chihuahua,212321,Minería de arena y grava para la construcción,10,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+08-212325,Chihuahua,212325,Minería de caolín,2,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+08-212391,Chihuahua,212391,Minería de sal,2,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+08-212392,Chihuahua,212392,Minería de piedra de yeso,1,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+08-212393,Chihuahua,212393,Minería de barita,1,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+08-212394,Chihuahua,212394,Minería de roca fosfórica,1,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+08-212395,Chihuahua,212395,Minería de fluorita,1,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+08-213119,Chihuahua,213119,Otros servicios relacionados con la minería,20,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+09-211111,Ciudad de México,211111,Extracción de petróleo y gas natural asociado,5,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+09-211112,Ciudad de México,211112,Extracción de gas natural no asociado,2,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+09-212210,Ciudad de México,212210,Minería de hierro,1,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+09-212221,Ciudad de México,212221,Minería de oro,4,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+09-212222,Ciudad de México,212222,Minería de plata,1,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+09-212231,Ciudad de México,212231,Minería de cobre,1,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+09-212232,Ciudad de México,212232,Minería de plomo y zinc,1,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+09-212311,Ciudad de México,212311,Minería de piedra caliza,1,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+09-212321,Ciudad de México,212321,Minería de arena y grava para la construcción,4,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+09-212392,Ciudad de México,212392,Minería de piedra de yeso,1,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+09-212393,Ciudad de México,212393,Minería de barita,2,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+09-212398,Ciudad de México,212398,Minería de minerales no metálicos para productos químicos,1,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+09-212399,Ciudad de México,212399,Minería de otros minerales no metálicos,2,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+09-213111,Ciudad de México,213111,Perforación de pozos petroleros y de gas,12,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+09-213119,Ciudad de México,213119,Otros servicios relacionados con la minería,5,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+10-212110,Durango,212110,Minería de carbón mineral,1,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+10-212210,Durango,212210,Minería de hierro,4,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+10-212221,Durango,212221,Minería de oro,13,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+10-212222,Durango,212222,Minería de plata,27,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+10-212232,Durango,212232,Minería de plomo y zinc,11,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+10-212311,Durango,212311,Minería de piedra caliza,3,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+10-212312,Durango,212312,Minería de mármol,3,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+10-212319,Durango,212319,Minería de otras piedras dimensionadas,4,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+10-212321,Durango,212321,Minería de arena y grava para la construcción,7,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+10-212329,Durango,212329,Minería de otras arcillas y de otros minerales refractarios,5,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+10-212395,Durango,212395,Minería de fluorita,1,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+10-212399,Durango,212399,Minería de otros minerales no metálicos,2,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+10-213119,Durango,213119,Otros servicios relacionados con la minería,27,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+11-211111,Guanajuato,211111,Extracción de petróleo y gas natural asociado,1,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+11-212222,Guanajuato,212222,Minería de plata,4,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+11-212311,Guanajuato,212311,Minería de piedra caliza,1,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+11-212319,Guanajuato,212319,Minería de otras piedras dimensionadas,12,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+11-212321,Guanajuato,212321,Minería de arena y grava para la construcción,26,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+11-212322,Guanajuato,212322,Minería de tezontle y tepetate,8,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+11-212324,Guanajuato,212324,Minería de sílice,5,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+11-212329,Guanajuato,212329,Minería de otras arcillas y de otros minerales refractarios,1,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+11-212395,Guanajuato,212395,Minería de fluorita,1,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+11-212399,Guanajuato,212399,Minería de otros minerales no metálicos,1,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+11-213119,Guanajuato,213119,Otros servicios relacionados con la minería,5,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+12-212221,Guerrero,212221,Minería de oro,4,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+12-212232,Guerrero,212232,Minería de plomo y zinc,2,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+12-212311,Guerrero,212311,Minería de piedra caliza,7,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+12-212312,Guerrero,212312,Minería de mármol,1,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+12-212319,Guerrero,212319,Minería de otras piedras dimensionadas,14,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+12-212321,Guerrero,212321,Minería de arena y grava para la construcción,79,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+12-212329,Guerrero,212329,Minería de otras arcillas y de otros minerales refractarios,30,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+12-212391,Guerrero,212391,Minería de sal,158,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+12-212392,Guerrero,212392,Minería de piedra de yeso,1,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+13-212222,Hidalgo,212222,Minería de plata,3,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+13-212231,Hidalgo,212231,Minería de cobre,4,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+13-212232,Hidalgo,212232,Minería de plomo y zinc,10,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+13-212291,Hidalgo,212291,Minería de manganeso,9,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+13-212311,Hidalgo,212311,Minería de piedra caliza,33,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+13-212312,Hidalgo,212312,Minería de mármol,6,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+13-212319,Hidalgo,212319,Minería de otras piedras dimensionadas,14,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+13-212321,Hidalgo,212321,Minería de arena y grava para la construcción,41,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+13-212322,Hidalgo,212322,Minería de tezontle y tepetate,5,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+13-212325,Hidalgo,212325,Minería de caolín,7,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+13-212329,Hidalgo,212329,Minería de otras arcillas y de otros minerales refractarios,3,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+13-212392,Hidalgo,212392,Minería de piedra de yeso,1,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+13-212394,Hidalgo,212394,Minería de roca fosfórica,2,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+13-212399,Hidalgo,212399,Minería de otros minerales no metálicos,2,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+13-213119,Hidalgo,213119,Otros servicios relacionados con la minería,4,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+14-211112,Jalisco,211112,Extracción de gas natural no asociado,1,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+14-212210,Jalisco,212210,Minería de hierro,3,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+14-212222,Jalisco,212222,Minería de plata,4,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+14-212231,Jalisco,212231,Minería de cobre,1,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+14-212232,Jalisco,212232,Minería de plomo y zinc,2,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+14-212311,Jalisco,212311,Minería de piedra caliza,13,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+14-212312,Jalisco,212312,Minería de mármol,4,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+14-212319,Jalisco,212319,Minería de otras piedras dimensionadas,4,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+14-212321,Jalisco,212321,Minería de arena y grava para la construcción,17,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+14-212322,Jalisco,212322,Minería de tezontle y tepetate,7,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+14-212325,Jalisco,212325,Minería de caolín,3,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+14-212393,Jalisco,212393,Minería de barita,2,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+14-212399,Jalisco,212399,Minería de otros minerales no metálicos,4,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+14-213119,Jalisco,213119,Otros servicios relacionados con la minería,3,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+15-212110,México,212110,Minería de carbón mineral,1,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+15-212221,México,212221,Minería de oro,1,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+15-212222,México,212222,Minería de plata,1,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+15-212231,México,212231,Minería de cobre,1,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+15-212232,México,212232,Minería de plomo y zinc,1,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+15-212311,México,212311,Minería de piedra caliza,13,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+15-212319,México,212319,Minería de otras piedras dimensionadas,22,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+15-212321,México,212321,Minería de arena y grava para la construcción,60,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+15-212322,México,212322,Minería de tezontle y tepetate,9,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+15-212325,México,212325,Minería de caolín,1,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+15-212329,México,212329,Minería de otras arcillas y de otros minerales refractarios,1,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+15-212398,México,212398,Minería de minerales no metálicos para productos químicos,1,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+15-213119,México,213119,Otros servicios relacionados con la minería,2,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+16-212210,Michoacán de Ocampo,212210,Minería de hierro,8,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+16-212231,Michoacán de Ocampo,212231,Minería de cobre,1,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+16-212311,Michoacán de Ocampo,212311,Minería de piedra caliza,4,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+16-212312,Michoacán de Ocampo,212312,Minería de mármol,1,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+16-212319,Michoacán de Ocampo,212319,Minería de otras piedras dimensionadas,8,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+16-212321,Michoacán de Ocampo,212321,Minería de arena y grava para la construcción,89,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+16-212322,Michoacán de Ocampo,212322,Minería de tezontle y tepetate,6,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+16-212324,Michoacán de Ocampo,212324,Minería de sílice,1,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+16-212329,Michoacán de Ocampo,212329,Minería de otras arcillas y de otros minerales refractarios,1,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+16-212392,Michoacán de Ocampo,212392,Minería de piedra de yeso,1,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+16-212399,Michoacán de Ocampo,212399,Minería de otros minerales no metálicos,2,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+16-213119,Michoacán de Ocampo,213119,Otros servicios relacionados con la minería,4,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+17-212311,Morelos,212311,Minería de piedra caliza,1,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+17-212319,Morelos,212319,Minería de otras piedras dimensionadas,2,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+17-212321,Morelos,212321,Minería de arena y grava para la construcción,21,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+17-212322,Morelos,212322,Minería de tezontle y tepetate,4,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+17-212392,Morelos,212392,Minería de piedra de yeso,2,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+18-212221,Nayarit,212221,Minería de oro,22,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+18-212222,Nayarit,212222,Minería de plata,2,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+18-212321,Nayarit,212321,Minería de arena y grava para la construcción,21,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+18-212394,Nayarit,212394,Minería de roca fosfórica,1,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+18-213119,Nayarit,213119,Otros servicios relacionados con la minería,1,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+19-211111,Nuevo León,211111,Extracción de petróleo y gas natural asociado,3,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+19-211112,Nuevo León,211112,Extracción de gas natural no asociado,1,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+19-212110,Nuevo León,212110,Minería de carbón mineral,3,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+19-212222,Nuevo León,212222,Minería de plata,2,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+19-212232,Nuevo León,212232,Minería de plomo y zinc,1,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+19-212311,Nuevo León,212311,Minería de piedra caliza,21,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+19-212312,Nuevo León,212312,Minería de mármol,1,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+19-212319,Nuevo León,212319,Minería de otras piedras dimensionadas,1,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+19-212321,Nuevo León,212321,Minería de arena y grava para la construcción,17,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+19-212323,Nuevo León,212323,Minería de feldespato,4,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+19-212324,Nuevo León,212324,Minería de sílice,3,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+19-212325,Nuevo León,212325,Minería de caolín,2,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+19-212329,Nuevo León,212329,Minería de otras arcillas y de otros minerales refractarios,1,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+19-212391,Nuevo León,212391,Minería de sal,1,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+19-212392,Nuevo León,212392,Minería de piedra de yeso,4,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+19-212393,Nuevo León,212393,Minería de barita,4,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+19-212394,Nuevo León,212394,Minería de roca fosfórica,1,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+19-212399,Nuevo León,212399,Minería de otros minerales no metálicos,3,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+20-211111,Oaxaca,211111,Extracción de petróleo y gas natural asociado,1,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+20-212222,Oaxaca,212222,Minería de plata,5,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+20-212311,Oaxaca,212311,Minería de piedra caliza,3,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+20-212312,Oaxaca,212312,Minería de mármol,1,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+20-212321,Oaxaca,212321,Minería de arena y grava para la construcción,18,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+20-212391,Oaxaca,212391,Minería de sal,6,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+20-212396,Oaxaca,212396,Minería de grafito,1,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+20-212399,Oaxaca,212399,Minería de otros minerales no metálicos,1,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+21-211111,Puebla,211111,Extracción de petróleo y gas natural asociado,1,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+21-212210,Puebla,212210,Minería de hierro,1,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+21-212299,Puebla,212299,Minería de otros minerales metálicos,1,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+21-212311,Puebla,212311,Minería de piedra caliza,62,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+21-212312,Puebla,212312,Minería de mármol,146,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+21-212319,Puebla,212319,Minería de otras piedras dimensionadas,299,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+21-212321,Puebla,212321,Minería de arena y grava para la construcción,44,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+21-212322,Puebla,212322,Minería de tezontle y tepetate,8,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+21-212323,Puebla,212323,Minería de feldespato,5,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+21-212324,Puebla,212324,Minería de sílice,1,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+21-212329,Puebla,212329,Minería de otras arcillas y de otros minerales refractarios,41,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+21-212391,Puebla,212391,Minería de sal,94,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+21-212392,Puebla,212392,Minería de piedra de yeso,39,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+21-212394,Puebla,212394,Minería de roca fosfórica,3,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+21-212398,Puebla,212398,Minería de minerales no metálicos para productos químicos,1,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+21-213111,Puebla,213111,Perforación de pozos petroleros y de gas,2,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+21-213119,Puebla,213119,Otros servicios relacionados con la minería,1,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+22-211111,Querétaro,211111,Extracción de petróleo y gas natural asociado,1,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+22-212221,Querétaro,212221,Minería de oro,1,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+22-212231,Querétaro,212231,Minería de cobre,1,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+22-212292,Querétaro,212292,Minería de mercurio y antimonio,2,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+22-212311,Querétaro,212311,Minería de piedra caliza,19,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+22-212312,Querétaro,212312,Minería de mármol,19,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+22-212319,Querétaro,212319,Minería de otras piedras dimensionadas,114,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+22-212321,Querétaro,212321,Minería de arena y grava para la construcción,25,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+22-212322,Querétaro,212322,Minería de tezontle y tepetate,7,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+22-212325,Querétaro,212325,Minería de caolín,2,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+22-213111,Querétaro,213111,Perforación de pozos petroleros y de gas,1,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+22-213119,Querétaro,213119,Otros servicios relacionados con la minería,1,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+23-212311,Quintana Roo,212311,Minería de piedra caliza,4,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+23-212321,Quintana Roo,212321,Minería de arena y grava para la construcción,6,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+24-211111,San Luis Potosí,211111,Extracción de petróleo y gas natural asociado,1,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+24-212221,San Luis Potosí,212221,Minería de oro,3,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+24-212222,San Luis Potosí,212222,Minería de plata,1,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+24-212231,San Luis Potosí,212231,Minería de cobre,2,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+24-212232,San Luis Potosí,212232,Minería de plomo y zinc,5,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+24-212311,San Luis Potosí,212311,Minería de piedra caliza,16,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+24-212319,San Luis Potosí,212319,Minería de otras piedras dimensionadas,5,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+24-212321,San Luis Potosí,212321,Minería de arena y grava para la construcción,40,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+24-212322,San Luis Potosí,212322,Minería de tezontle y tepetate,1,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+24-212324,San Luis Potosí,212324,Minería de sílice,3,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+24-212325,San Luis Potosí,212325,Minería de caolín,1,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+24-212392,San Luis Potosí,212392,Minería de piedra de yeso,9,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+24-212394,San Luis Potosí,212394,Minería de roca fosfórica,1,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+24-212395,San Luis Potosí,212395,Minería de fluorita,8,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+24-212396,San Luis Potosí,212396,Minería de grafito,1,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+24-213111,San Luis Potosí,213111,Perforación de pozos petroleros y de gas,3,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+24-213119,San Luis Potosí,213119,Otros servicios relacionados con la minería,6,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+25-212110,Sinaloa,212110,Minería de carbón mineral,2,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+25-212210,Sinaloa,212210,Minería de hierro,2,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+25-212221,Sinaloa,212221,Minería de oro,20,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+25-212222,Sinaloa,212222,Minería de plata,4,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+25-212231,Sinaloa,212231,Minería de cobre,4,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+25-212232,Sinaloa,212232,Minería de plomo y zinc,5,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+25-212299,Sinaloa,212299,Minería de otros minerales metálicos,1,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+25-212319,Sinaloa,212319,Minería de otras piedras dimensionadas,1,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+25-212321,Sinaloa,212321,Minería de arena y grava para la construcción,38,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+25-212391,Sinaloa,212391,Minería de sal,4,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+25-213119,Sinaloa,213119,Otros servicios relacionados con la minería,4,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+26-212110,Sonora,212110,Minería de carbón mineral,6,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+26-212210,Sonora,212210,Minería de hierro,1,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+26-212221,Sonora,212221,Minería de oro,38,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+26-212222,Sonora,212222,Minería de plata,5,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+26-212231,Sonora,212231,Minería de cobre,10,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+26-212232,Sonora,212232,Minería de plomo y zinc,3,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+26-212299,Sonora,212299,Minería de otros minerales metálicos,2,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+26-212311,Sonora,212311,Minería de piedra caliza,11,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+26-212321,Sonora,212321,Minería de arena y grava para la construcción,24,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+26-212324,Sonora,212324,Minería de sílice,6,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+26-212329,Sonora,212329,Minería de otras arcillas y de otros minerales refractarios,1,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+26-212391,Sonora,212391,Minería de sal,2,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+26-212392,Sonora,212392,Minería de piedra de yeso,1,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+26-212393,Sonora,212393,Minería de barita,3,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+26-212396,Sonora,212396,Minería de grafito,10,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+26-212399,Sonora,212399,Minería de otros minerales no metálicos,3,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+26-213111,Sonora,213111,Perforación de pozos petroleros y de gas,3,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+26-213119,Sonora,213119,Otros servicios relacionados con la minería,62,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+27-211111,Tabasco,211111,Extracción de petróleo y gas natural asociado,19,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+27-211112,Tabasco,211112,Extracción de gas natural no asociado,2,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+27-212321,Tabasco,212321,Minería de arena y grava para la construcción,13,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+27-212393,Tabasco,212393,Minería de barita,2,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+27-213111,Tabasco,213111,Perforación de pozos petroleros y de gas,24,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+27-213119,Tabasco,213119,Otros servicios relacionados con la minería,32,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+28-211111,Tamaulipas,211111,Extracción de petróleo y gas natural asociado,12,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+28-211112,Tamaulipas,211112,Extracción de gas natural no asociado,2,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+28-212232,Tamaulipas,212232,Minería de plomo y zinc,1,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+28-212311,Tamaulipas,212311,Minería de piedra caliza,2,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+28-212321,Tamaulipas,212321,Minería de arena y grava para la construcción,6,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+28-212391,Tamaulipas,212391,Minería de sal,5,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+28-212394,Tamaulipas,212394,Minería de roca fosfórica,1,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+28-213111,Tamaulipas,213111,Perforación de pozos petroleros y de gas,8,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+28-213119,Tamaulipas,213119,Otros servicios relacionados con la minería,5,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+29-212311,Tlaxcala,212311,Minería de piedra caliza,2,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+29-212319,Tlaxcala,212319,Minería de otras piedras dimensionadas,5,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+29-212321,Tlaxcala,212321,Minería de arena y grava para la construcción,5,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+29-212324,Tlaxcala,212324,Minería de sílice,2,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+30-211111,Veracruz de Ignacio de la Llave,211111,Extracción de petróleo y gas natural asociado,17,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+30-212110,Veracruz de Ignacio de la Llave,212110,Minería de carbón mineral,1,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+30-212311,Veracruz de Ignacio de la Llave,212311,Minería de piedra caliza,5,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+30-212312,Veracruz de Ignacio de la Llave,212312,Minería de mármol,6,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+30-212319,Veracruz de Ignacio de la Llave,212319,Minería de otras piedras dimensionadas,1,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+30-212321,Veracruz de Ignacio de la Llave,212321,Minería de arena y grava para la construcción,22,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+30-212322,Veracruz de Ignacio de la Llave,212322,Minería de tezontle y tepetate,1,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+30-212324,Veracruz de Ignacio de la Llave,212324,Minería de sílice,7,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+30-212325,Veracruz de Ignacio de la Llave,212325,Minería de caolín,7,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+30-212329,Veracruz de Ignacio de la Llave,212329,Minería de otras arcillas y de otros minerales refractarios,2,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+30-212391,Veracruz de Ignacio de la Llave,212391,Minería de sal,1,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+30-212393,Veracruz de Ignacio de la Llave,212393,Minería de barita,2,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+30-212397,Veracruz de Ignacio de la Llave,212397,Minería de azufre,1,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+30-213111,Veracruz de Ignacio de la Llave,213111,Perforación de pozos petroleros y de gas,13,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+30-213119,Veracruz de Ignacio de la Llave,213119,Otros servicios relacionados con la minería,9,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+31-212110,Yucatán,212110,Minería de carbón mineral,1,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+31-212311,Yucatán,212311,Minería de piedra caliza,4,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+31-212319,Yucatán,212319,Minería de otras piedras dimensionadas,2,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+31-212321,Yucatán,212321,Minería de arena y grava para la construcción,12,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+31-212391,Yucatán,212391,Minería de sal,23,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+32-212210,Zacatecas,212210,Minería de hierro,2,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+32-212221,Zacatecas,212221,Minería de oro,10,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+32-212222,Zacatecas,212222,Minería de plata,10,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+32-212231,Zacatecas,212231,Minería de cobre,5,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+32-212232,Zacatecas,212232,Minería de plomo y zinc,34,0.499,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+32-212299,Zacatecas,212299,Minería de otros minerales metálicos,2,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+32-212311,Zacatecas,212311,Minería de piedra caliza,2,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+32-212312,Zacatecas,212312,Minería de mármol,1,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+32-212319,Zacatecas,212319,Minería de otras piedras dimensionadas,8,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+32-212321,Zacatecas,212321,Minería de arena y grava para la construcción,29,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+32-212322,Zacatecas,212322,Minería de tezontle y tepetate,1,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+32-212324,Zacatecas,212324,Minería de sílice,4,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+32-212329,Zacatecas,212329,Minería de otras arcillas y de otros minerales refractarios,1,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+32-212399,Zacatecas,212399,Minería de otros minerales no metálicos,1,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip
+32-213119,Zacatecas,213119,Otros servicios relacionados con la minería,12,,conjunto_de_datos/denue_inegi_21_.csv,https://www.inegi.org.mx/contenidos/masiva/denue/denue_00_21_csv.zip

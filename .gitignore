@@ -614,6 +614,11 @@
 !/source/occurrences/nemunas.js
 !/Vugg-Nemunas.md
 !/Vugg-Nemunas-*.csv
+!/source/occurrences/plata.py
+!/source/occurrences/check_plata.py
+!/source/occurrences/plata.js
+!/Vugg-Plata.md
+!/Vugg-Plata-*.csv
 !/source/occurrences/belgium.py
 !/source/occurrences/check_belgium.py
 !/source/occurrences/belgium.js
