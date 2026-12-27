@@ -2,7 +2,7 @@
 
 [Open the register](https://syntaxswine.github.io/mineral-globe/#registers/namur/quarries/Q18956) · [Trace a chemistry discrepancy](https://syntaxswine.github.io/mineral-globe/#registers/namur/spectra/A171) · [Check Bukuka](https://syntaxswine.github.io/mineral-globe/#registers/namur/archive/B305670)
 
-The public map now contains **546,817 records**, including 365,664 outside the United States. This edition adds 2,948 Icelandic register points and removes [ASI-995 from the map](Vugg-Nishiyama.md). The [country ledger](Vugg-country-coverage.csv) keeps the source label, point-in-country count, missing material count and unplaced Yearbook IDs separate. Multiple entries can represent one working. None of these counts estimates the fraction of actual mines found.
+At [5a82479](https://github.com/Syntaxswine/mineral-globe/commit/5a82479b04d0381f29794482099ea4bc19d5e726) the public map contained **546,817 records**, including 365,664 outside the United States. This edition adds 2,948 Icelandic register points and removes [ASI-995 from the map](Vugg-Nishiyama.md). The [country ledger](Vugg-country-coverage.csv) keeps the source label, point-in-country count, missing material count and unplaced Yearbook IDs separate. Multiple entries can represent one working. None of these counts estimates the fraction of actual mines found.
 
 ## How to read Iceland
 

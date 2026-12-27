@@ -39,9 +39,9 @@ def verify_public(original=False):
     assert mine_columns.logical_digest(data)==manifest['logical_mines_sha256']
     del html,blob
     rows = {r[7]:r for r in data['rows']}
-    assert len(rows)==len(data['rows'])==manifest['mine_records']==546817
-    assert len(rows)+len(data['extra'])==manifest['positions']==547367
-    assert sum(r[3] not in ('United States','') for r in rows.values())==manifest['non_US']==365664
+    assert len(rows)==len(data['rows'])==manifest['mine_records']==547095
+    assert len(rows)+len(data['extra'])==manifest['positions']==547645
+    assert sum(r[3] not in ('United States','') for r in rows.values())==manifest['non_US']==365942
     assert 'LAC-288' not in rows and 'QCN-6504' in rows
     import check_afghanistan
     check_afghanistan.verify(data,rows,table,manifest)
@@ -71,6 +71,8 @@ def verify_public(original=False):
     check_frontiers.verify(data,rows,table,manifest)
     import check_areas
     check_areas.verify(data,rows,table,manifest)
+    import check_belgium
+    check_belgium.verify(data,rows,table,manifest,original)
     import check_namur
     check_namur.verify(data,rows,table,manifest,original)
     import check_gravel

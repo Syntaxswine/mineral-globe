@@ -46,7 +46,7 @@ function namurView(data,focus,{go,repo,pick,list,normalize,query,all,box}){
  if(tab==='archive')return view('B305670','Bukuka · finding aids only. No plan or specimen ledger retrieved. The pit 18 link to Buk-4 remains unresolved.',r=>r.year||'Undated',r=>r.accession+' · '+(r.year||'—')+' · '+r.author,r=>
   title(r.title)+note(r.note)+grid([['Accession',r.accession],['Year',r.year],['Author',r.author],['Subject',r.subject],['Material',r.commodity],['Location',r.location]])+
   join(['B305670','B122104'].includes(r.id)&&nav('archive',r.id==='B305670'?'B122104':'B305670','Compare the other accession'),
-    go('fjord/archive/P11','1956 · pit 18'),go('gravel/fluids/B13-1','2019 · Buk-4'),link(r.catalogue,'Catalogue target · unconfirmed')))
+    go('belgium/archive/B9','Check inventory 7858'),go('fjord/archive/P11','1956 · pit 18'),go('gravel/fluids/B13-1','2019 · Buk-4'),link(r.catalogue,'Catalogue target · unconfirmed')))
  function compare(r){
   if(!['A171','A172','A173'].includes(r.id))return ''
   const next=d.spectra.find(q=>q.id==='A'+(Number(r.row)+1))
