@@ -81,7 +81,7 @@ TF,French Southern Territories,French Southern Territories,2,0,TFA 2,Single inve
 GA,Gabon,Gabon,10,0,MRDS 6 · AFR 3 · GIO 1,Multiple inventories,country-list,10,4,4,0,4
 GM,Gambia,Gambia,17,0,GMS 17,Single inventory,country-list,17,0,0,0,0
 GE,Georgia,Georgia,29,0,NEU 17 · MRDS 9 · GCO 2 · WQC 1,Multiple inventories,country-list,29,10,12,0,10
-DE,Germany,Germany,13142,267,BAY 12158 · KRN 363 · SAX 258 · LBG 215 · EUR 65 · MRDS 64 · GCO 15 · WQC 4,Multiple inventories,country-list,13160,76,83,2,74
+DE,Germany,Germany,13142,267,BAY 12158 · KRN 363 · SAX 258 · LBG 215 · EUR 65 · MRDS 64 · GCO 15 · WQC 4,Multiple inventories,country-list,13166,76,83,2,74
 GH,Ghana,Ghana,42,0,AFR 18 · MRDS 16 · WU 8,Multiple inventories,country-list,42,24,24,1,23
 GI,Gibraltar,Gibraltar,2,2,GAZ 2,Single inventory,country-list,1,0,0,0,0
 GR,Greece,Greece,89,0,EUR 42 · MRDS 39 · GCO 8,Multiple inventories,country-list,84,32,37,0,32
@@ -128,7 +128,7 @@ LR,Liberia,Liberia,20,0,MRDS 11 · AFR 4 · GIO 4 · WU 1,Multiple inventories,c
 LY,Libya,Libya,17,0,MRDS 13 · AFR 4,Multiple inventories,country-list,16,3,3,0,3
 LI,Liechtenstein,Liechtenstein,4,4,GAZ 4,Single inventory,country-list,4,0,0,0,0
 LT,Lithuania,Lithuania,1979,1223,LTQ 1227 · LTP 749 · EUR 3,Multiple inventories,country-list,1970,10,10,3,7
-LU,Luxembourg,Luxembourg,2,0,MRDS 2,Single inventory,country-list,8,0,0,0,0
+LU,Luxembourg,Luxembourg,22,0,LUX 20 · MRDS 2,Multiple inventories,country-list,22,0,0,0,0
 MO,Macao,Macao,1,0,MOQ 1,Single inventory,country-list,1,0,0,0,0
 MG,Madagascar,Madagascar,64,0,AFR 38 · MRDS 25 · WU 1,Multiple inventories,country-list,62,42,48,1,41
 MW,Malawi,Malawi,17,0,AFR 12 · GCO 4 · MRDS 1,Multiple inventories,country-list,17,13,14,0,13

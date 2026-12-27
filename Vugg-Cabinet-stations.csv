@@ -1,0 +1,30 @@
+﻿row,sample,locality,sheet,lambert_x,lambert_y,trial_lon,trial_lat,reference_material,source
+1,QR1,Fumay,63/1-2,173.3,76.2,4.69371,49.99667,False,https://popups.uliege.be/0037-9395/index.php?file=1&id=2591&pid=2590#page=5
+2,QR2,Revin,63/1-2,170.2,69.5,4.65012,49.93654,True,https://popups.uliege.be/0037-9395/index.php?file=1&id=2591&pid=2590#page=5
+3,QR3,Mairupt,France,,,,,True,https://popups.uliege.be/0037-9395/index.php?file=1&id=2591&pid=2590#page=5
+4,QR4,Nohan,63/7-8,182.2,64.7,4.81687,49.89286,False,https://popups.uliege.be/0037-9395/index.php?file=1&id=2591&pid=2590#page=5
+5,QR5,Charmaie,63/7-8,184.6,65.2,4.85031,49.89722,False,https://popups.uliege.be/0037-9395/index.php?file=1&id=2591&pid=2590#page=5
+6,QR6,Rayères,63/7-8,184,66.3,4.84206,49.90714,False,https://popups.uliege.be/0037-9395/index.php?file=1&id=2591&pid=2590#page=5
+7,QR7,Ste Marie,65/1-2,226.5,68.3,5.43405,49.92116,True,https://popups.uliege.be/0037-9395/index.php?file=1&id=2591&pid=2590#page=5
+8,QR8,Serpont,65/3-4,220.2,71,5.34683,49.94621,False,https://popups.uliege.be/0037-9395/index.php?file=1&id=2591&pid=2590#page=5
+9,QR9,Remagne,65/1-2,229.8,74.5,5.48129,49.97646,False,https://popups.uliege.be/0037-9395/index.php?file=1&id=2591&pid=2590#page=5
+10,QR10,Lorette,65/1-2,229.8,75.15,5.48143,49.9823,False,https://popups.uliege.be/0037-9395/index.php?file=1&id=2591&pid=2590#page=5
+11,QR11,Moircy,65/1-2,230,77.3,5.48467,50.0016,False,https://popups.uliege.be/0037-9395/index.php?file=1&id=2591&pid=2590#page=5
+12,QR12,Bastogne,60/7-8,247.9,78.4,5.73459,50.0088,False,https://popups.uliege.be/0037-9395/index.php?file=1&id=2591&pid=2590#page=5
+13,QN13,Poix St Hubert,59/7-8,216.2,78.9,5.29247,50.01769,False,https://popups.uliege.be/0037-9395/index.php?file=1&id=2591&pid=2590#page=5
+14,QN14,Ortho,60/1-2,238.2,89.1,5.60177,50.10651,False,https://popups.uliege.be/0037-9395/index.php?file=1&id=2591&pid=2590#page=5
+15,QN15,Nisramont,60/3-4,242.9,92.9,5.66839,50.13995,False,https://popups.uliege.be/0037-9395/index.php?file=1&id=2591&pid=2590#page=5
+16,QN16,Martelange,65/7-8,248.6,59.1,5.73938,49.8352,False,https://popups.uliege.be/0037-9395/index.php?file=1&id=2591&pid=2590#page=5
+17,QS17,Regné,55/7-8,252.4,105.2,5.80459,50.24894,False,https://popups.uliege.be/0037-9395/index.php?file=1&id=2591&pid=2590#page=5
+18,QS18,Colanhan,55/7-8,253.2,107.2,5.81635,50.26678,False,https://popups.uliege.be/0037-9395/index.php?file=1&id=2591&pid=2590#page=5
+19,QS19,Bihain,55/7-8,253.5,103.9,5.81965,50.23707,False,https://popups.uliege.be/0037-9395/index.php?file=1&id=2591&pid=2590#page=5
+20,QS20,Ottré,55/7-8,255.2,104.85,5.84374,50.2453,False,https://popups.uliege.be/0037-9395/index.php?file=1&id=2591&pid=2590#page=5
+21,QS21A,Salm,55/5-6,259.9,107.4,5.91037,50.26737,False,https://popups.uliege.be/0037-9395/index.php?file=1&id=2591&pid=2590#page=5
+22,QS21B,Salm,55/5-6,259.5,106.1,5.90438,50.25576,False,https://popups.uliege.be/0037-9395/index.php?file=1&id=2591&pid=2590#page=5
+23,QS22,Bovigny,55/5-6,261.8,102.9,5.93568,50.22656,False,https://popups.uliege.be/0037-9395/index.php?file=1&id=2591&pid=2590#page=5
+24,QS23,Petit Thier,56/1-2,263,110.5,5.95477,50.29464,False,https://popups.uliege.be/0037-9395/index.php?file=1&id=2591&pid=2590#page=5
+25,QS24A,Recht,56/1-2,270.5,115,6.06144,50.3336,False,https://popups.uliege.be/0037-9395/index.php?file=1&id=2591&pid=2590#page=5
+26,QS24B,Recht,56/1-2,269,115.1,6.04041,50.33481,False,https://popups.uliege.be/0037-9395/index.php?file=1&id=2591&pid=2590#page=5
+27,QS25,Neidingen,56/3-4,275.2,109,6.12544,50.27869,False,https://popups.uliege.be/0037-9395/index.php?file=1&id=2591&pid=2590#page=5
+28,QS26,Lienne,55/3-4,247,,,,False,https://popups.uliege.be/0037-9395/index.php?file=1&id=2591&pid=2590#page=5
+29,QS27,Helle,43/7-8,275.5,139.15,6.13974,50.54961,True,https://popups.uliege.be/0037-9395/index.php?file=1&id=2591&pid=2590#page=5

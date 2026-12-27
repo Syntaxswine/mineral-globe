@@ -8,6 +8,13 @@
 !/Vugg-Greenland-review.csv
 !/source/occurrences/check_greenland.py
 !/source/occurrences/mine_sections.py
+!/source/occurrences/lux_sites.py
+!/source/occurrences/cabinet.py
+!/source/occurrences/cabinet.js
+!/source/occurrences/check_cabinet.py
+!/Vugg-Cabinet.md
+!/Vugg-Cabinet-*.csv
+!/Vugg-Cabinet.json
 !/ROADMAP.md
 !/Vugg-Selenite.json
 !/.github/workflows/selenite.yml

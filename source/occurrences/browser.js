@@ -15,6 +15,7 @@ const siteFor=s=>s[3]===true?fieldRows[s[0]]:sites[s[0]]
 let polarOnly=false
 $('credits').innerHTML=Object.values(registry).map(r=>'<p>'+link(r.url,r.title)+'</p><small>'+esc(r.lookup)+'</small>').join('')
 for(const k of ordered)$('mineral').add(new Option(label(k),k))
+let typeReports=[]
 let key,active,minerals=[],waters=[],visible=[],inspected=null,stack=[],cursor=0
 const cached=new WeakMap()
 function make(row,type,info){
@@ -82,7 +83,7 @@ function filters(){
 function drawRecords(){
  visible=[]
  mineLayer.draw()
- for(const [list,on,paint] of [[minerals,$('occ').checked,'#ffbe59'],[waters,$('water').checked,'#4ae8fa'],[associations.points(),true,'#85f5bf']]){
+ for(const [list,on,paint] of [[minerals,$('occ').checked,'#ffbe59'],[waters,$('water').checked,'#4ae8fa'],[associations.points(),true,'#85f5bf'],[typeReports,$('typeOn').checked,'#f0a3d4']]){
   if(!on)continue
   const cells=new Set(),size=list.length>4000?3.6:2.7
   const a=Math.max(2.1,Math.min(4.3,2+Math.log2(zoom+1)*.6))+(list.length<100?1.6:0)
@@ -96,7 +97,8 @@ function drawRecords(){
    const cell=Math.floor(x/size)*100000+Math.floor(y/size)
    if(cells.has(cell))continue
    cells.add(cell)
-   if(rec.type===3){ctx.moveTo(x,y-a*1.3);ctx.lineTo(x+a*1.2,y+a);ctx.lineTo(x-a*1.2,y+a);ctx.closePath()}
+   if(rec.type===4){ctx.moveTo(x+a*1.3,y);ctx.arc(x,y,a*1.3,0,Math.PI*2);ctx.moveTo(x+a*.53,y);ctx.arc(x,y,a*.53,0,-Math.PI*2,true)}
+   else if(rec.type===3){ctx.moveTo(x,y-a*1.3);ctx.lineTo(x+a*1.2,y+a);ctx.lineTo(x-a*1.2,y+a);ctx.closePath()}
    else if(rec.type){ctx.moveTo(x,y-a);ctx.lineTo(x+a,y);ctx.lineTo(x,y+a);ctx.lineTo(x-a,y);ctx.closePath()}
    else{ctx.moveTo(x+a,y);ctx.arc(x,y,a,0,Math.PI*2)}
   }
@@ -121,8 +123,8 @@ function show(n,fly=false){
  inspected=stack[cursor]
  if(small())fold(true)
  const {row,type,info}=inspected,[lon,lat,name]=row
- if(type===2||type===3){
-  $('record').innerHTML=(type===2?mineLayer.card(row,info):associations.card(info))+'<small>'+fmt(cursor+1)+' / '+fmt(stack.length)+' records in selection</small>'
+ if(type===2||type===3||type===4){
+  $('record').innerHTML=(type===4?cabinetView.marker(info):type===2?mineLayer.card(row,info):associations.card(info))+'<small>'+fmt(cursor+1)+' / '+fmt(stack.length)+' records in selection</small>'
  }else{
  const src=type?row[6]:row[4],ref=type?row[3]:row[5],r=registry[src]
  let url=r.url,extra='',note='',heading=type?'FLUID ANALOGUE':'MINERAL REPORT'

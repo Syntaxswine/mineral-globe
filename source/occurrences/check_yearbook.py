@@ -120,7 +120,7 @@ def verify(data,rows,table):
         spatial[code]+=1
     assert spatial['']==data['pointUnassigned']==2418
     assert Counter(r['reason']for r in exceptions.values())=={'no interior match':2412,'unlisted unit':6,
-        'different label':988,'source has no single label':2}
+        'different label':994,'source has no single label':2}
     assert Counter(r['reason']for k,r in exceptions.items()if k.startswith('GSJ-'))=={'no interior match':137}
     assert Counter(r['reason']for k,r in exceptions.items()if k.startswith('JGR-'))=={'no interior match':110}
     assert spatial['LT']==1970 and world['LT']['public_records']==1979

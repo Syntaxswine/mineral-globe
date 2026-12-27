@@ -1,0 +1,29 @@
+﻿site,name,longitude,latitude,label,world,national,commune,border_m,source
+LUX-62,Op der Heed,6.242171,49.517923,LU,LU,True,Dalheim,349.8,https://download.data.public.lu/resources/limites-administratives-du-grand-duche-de-luxembourg/20261205-041955/limadmin-shp.zip
+LUX-78,Penzerhuuscht,6.030647,49.975561,LU,LU,True,Parc Hosingen,8087.2,https://download.data.public.lu/resources/limites-administratives-du-grand-duche-de-luxembourg/20261205-041955/limadmin-shp.zip
+LUX-89,Iedert  (Folschette),5.904843,49.817012,LU,LU,True,Rambrouch,8551.4,https://download.data.public.lu/resources/limites-administratives-du-grand-duche-de-luxembourg/20261205-041955/limadmin-shp.zip
+LUX-101,Reckengerwald,6.046019,49.743656,LU,LU,True,Mersch,12086.2,https://download.data.public.lu/resources/limites-administratives-du-grand-duche-de-luxembourg/20261205-041955/limadmin-shp.zip
+LUX-110,Heselbierg,6.492923,49.738182,LU,DE,True,Rosport-Mompach,630.5,https://download.data.public.lu/resources/limites-administratives-du-grand-duche-de-luxembourg/20261205-041955/limadmin-shp.zip
+LUX-138,Ernzerberg,6.213433,49.767671,LU,LU,True,Larochette,11064.2,https://download.data.public.lu/resources/limites-administratives-du-grand-duche-de-luxembourg/20261205-041955/limadmin-shp.zip
+LUX-182,Schoosselt,6.009297,50.096643,LU,LU,True,Wincrange,5165.6,https://download.data.public.lu/resources/limites-administratives-du-grand-duche-de-luxembourg/20261205-041955/limadmin-shp.zip
+LUX-197,Janschleid,6.113987,50.112183,LU,DE,True,Clervaux,1084.4,https://download.data.public.lu/resources/limites-administratives-du-grand-duche-de-luxembourg/20261205-041955/limadmin-shp.zip
+LUX-252,Broderbour,6.18551,49.855437,LU,LU,True,Bettendorf,5978.7,https://download.data.public.lu/resources/limites-administratives-du-grand-duche-de-luxembourg/20261205-041955/limadmin-shp.zip
+LUX-419,Biergerkräiz,6.097862,49.649331,LU,LU,True,Kopstal,13595.0,https://download.data.public.lu/resources/limites-administratives-du-grand-duche-de-luxembourg/20261205-041955/limadmin-shp.zip
+LUX-810,Hein,6.361773,49.509099,LU,DE,True,Schengen,253.4,https://download.data.public.lu/resources/limites-administratives-du-grand-duche-de-luxembourg/20261205-041955/limadmin-shp.zip
+LUX-616,Mine de plomb de Longvilly-Allerborn,5.855279,50.030711,LU,LU,False,,270.7,https://download.data.public.lu/resources/limites-administratives-du-grand-duche-de-luxembourg/20261205-041955/limadmin-shp.zip
+LUX-630,Galerie de recherche,5.947656,49.914694,LU,LU,True,Lac de la Haute-Sûre,10745.6,https://download.data.public.lu/resources/limites-administratives-du-grand-duche-de-luxembourg/20261205-041955/limadmin-shp.zip
+LUX-631,Mine d'antimoine,5.956711,49.919979,LU,LU,True,Goesdorf,10875.3,https://download.data.public.lu/resources/limites-administratives-du-grand-duche-de-luxembourg/20261205-041955/limadmin-shp.zip
+LUX-648,Mine de cuivre,6.150484,49.967423,LU,DE,True,Putscheid,1073.0,https://download.data.public.lu/resources/limites-administratives-du-grand-duche-de-luxembourg/20261205-041955/limadmin-shp.zip
+LUX-806,Mierscherbierg,6.097512,49.7591,LU,LU,True,Mersch,16155.8,https://download.data.public.lu/resources/limites-administratives-du-grand-duche-de-luxembourg/20261205-041955/limadmin-shp.zip
+LUX-996,Stuppicht,6.178969,49.719435,LU,LU,True,Fischbach,16748.5,https://download.data.public.lu/resources/limites-administratives-du-grand-duche-de-luxembourg/20261205-041955/limadmin-shp.zip
+LUX-2,Galerie du Fléssen,6.154708,49.962425,LU,DE,True,Putscheid,1028.1,https://download.data.public.lu/resources/limites-administratives-du-grand-duche-de-luxembourg/20261205-041955/limadmin-shp.zip
+LUX-3,Galerie du Riedgerbësch,6.146921,49.95302,LU,LU,True,Putscheid,1995.3,https://download.data.public.lu/resources/limites-administratives-du-grand-duche-de-luxembourg/20261205-041955/limadmin-shp.zip
+LUX-4,Galerie du Mont-Saint-Nicolas,6.167628,49.951304,LU,DE,True,Putscheid,749.0,https://download.data.public.lu/resources/limites-administratives-du-grand-duche-de-luxembourg/20261205-041955/limadmin-shp.zip
+10255431,Rodange-Athus,5.98551,49.49885,LU,LU,True,Esch-sur-Alzette,1275.3,https://download.data.public.lu/resources/limites-administratives-du-grand-duche-de-luxembourg/20261205-041955/limadmin-shp.zip
+10304433,Arbed Mines,5.98551,49.49885,LU,LU,True,Esch-sur-Alzette,1275.3,https://download.data.public.lu/resources/limites-administratives-du-grand-duche-de-luxembourg/20261205-041955/limadmin-shp.zip
+FGE-0006201991,LA ROCHE BLANCHE,6.0512244,49.4541764,FR,LU,False,,328.1,https://download.data.public.lu/resources/limites-administratives-du-grand-duche-de-luxembourg/20261205-041955/limadmin-shp.zip
+FGE-0006203967,CIMALUX (anc. ciments lux),5.9912913,49.4510241,FR,LU,False,,313.7,https://download.data.public.lu/resources/limites-administratives-du-grand-duche-de-luxembourg/20261205-041955/limadmin-shp.zip
+IGN-10183086,Weisskaul,6.0515421,49.4539281,FR,LU,False,,359.1,https://download.data.public.lu/resources/limites-administratives-du-grand-duche-de-luxembourg/20261205-041955/limadmin-shp.zip
+IGN-53673459,Carrière · LONGLAVILLE,5.8115974,49.5365898,FR,LU,False,,334.6,https://download.data.public.lu/resources/limites-administratives-du-grand-duche-de-luxembourg/20261205-041955/limadmin-shp.zip
+IGN-343037905,Carrière · OTTANGE,5.9917364,49.4508894,FR,LU,False,,341.9,https://download.data.public.lu/resources/limites-administratives-du-grand-duche-de-luxembourg/20261205-041955/limadmin-shp.zip
+IGN-353520263,Mine Saint-Michel,5.9591282,49.4643118,FR,LU,False,,1086.3,https://download.data.public.lu/resources/limites-administratives-du-grand-duche-de-luxembourg/20261205-041955/limadmin-shp.zip
