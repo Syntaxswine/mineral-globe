@@ -16,7 +16,7 @@ function saryView(d,focus,{go,repo,pick,list,normalize,query,all,box}){
  const xy=r=>r.lon&&r.lat?(+r.lat).toFixed(5)+'°, '+(+r.lon).toFixed(5)+'°':''
  const layer=r=>d.layers.find(x=>x.layer===r.layer)
  const ref=k=>k.startsWith('KQS-')?d.sites.find(v=>v.site===k):d.prospects.find(v=>v.id===k)
- const jump=k=>k.startsWith('GIO-')?go('forge/projects/P'+k.slice(4),'Review '+k):k.startsWith('KML-')?go('veld/sites/'+k,'Review '+k):k.startsWith('KTG-')?go('turgai/sites/'+k,'Review '+k):!ref(k)?esc(k):nav((k.startsWith('KQS-')?'sites/':'prospects/')+k,k+' · '+ref(k).name)
+ const jump=k=>k.startsWith('NEU-')?go('baksan/legacy/N'+k.slice(4),'Review '+k):k.startsWith('GIO-')?go('forge/projects/P'+k.slice(4),'Review '+k):k.startsWith('KML-')?go('veld/sites/'+k,'Review '+k):k.startsWith('KTG-')?go('turgai/sites/'+k,'Review '+k):!ref(k)?esc(k):nav((k.startsWith('KQS-')?'sites/':'prospects/')+k,k+' · '+ref(k).name)
  const links=k=>d.contacts.filter(c=>c.reference===k).map(c=>nav('ore/'+c.area,c.area+' · '+c.relation+' · '+c.edge_m+' m to edge')).join('')
  function sketch(r){
   // North up, local equirectangular for display only. Distances in contacts use UTM.

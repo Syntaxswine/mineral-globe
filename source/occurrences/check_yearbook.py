@@ -21,6 +21,10 @@ def verify(data,rows,table):
         n[code]+=1
         ids[code].add(fid)
         if line['site']:
+            if fid in y.baksan.PLACEMENTS:
+                assert line['site']==y.baksan.PLACEMENTS[fid] and data['regional'][line['site']]['country']==world[code]['source_label']
+                placed[code].add(fid)
+                continue
             if fid in y.forge.PLACEMENTS:
                 assert line['site']==y.forge.PLACEMENTS[fid] and line['site'].startswith('GIO-')
                 assert data['regional'][line['site']]['country']==world[code]['source_label']
@@ -46,7 +50,7 @@ def verify(data,rows,table):
     assert sum(map(len,ids.values()))==6380 and len(ids)==163
     expected={'ZA':{k for k in y.veld.PLACEMENTS if k.startswith('ZAF')},'KZ':set(y.sary.PLACEMENTS)|set(y.turgai.PLACEMENTS)|{k for k in y.veld.PLACEMENTS if k.startswith('KAZ')},'RO':set(y.carpath.PLACEMENTS),'SK':set(y.tatry.PLACEMENTS),'HR':set(y.adria.PLACEMENTS),'SI':set(y.sava.PLACEMENTS),'BT':{'BTN0012','BTN0020','BTN0021'},'GB':set(y.britpits.PLACED),'NC':set(y.survey_coasts.MATCHES),'KG':{'KGZ0018'},'GL':{'GRL0001','GRL0003'},'LV':set(y.latvia.placements),'SB':{'SLB0002'},'FJ':{'FJI0004'},'TT':set(y.island_licences.PLACEMENTS)}
     for code,group in ids.items():
-        matches=group & y.forge.PLACEMENTS.keys()
+        matches=group & (y.forge.PLACEMENTS.keys()|y.baksan.PLACEMENTS.keys())
         if matches:expected.setdefault(code,set()).update(matches)
     assert dict(placed)==expected
     assert not any(k in rows for k in set().union(*ids.values()))

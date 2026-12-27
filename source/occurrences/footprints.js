@@ -50,7 +50,8 @@ const footprintView=(()=>{
     link(repo+'Vugg-Batu-Hijau.csv','Methods and ranges')
   }
   h+=notes(data,id)
-  if(id==='SB-1')h+=btn('TW-17386','Inspect the separate nearby outline')
+  if(id==='SB-1')h+=btn('TW-17386','Inspect the separate nearby outline')+btn('IPP-SLB002','Compare USGS mine reference · 2.75 km away')
+  if(id==='IPP-SLB002')h+='<p class="gold">This position is inside TW-17386. The independently reported plant is 2.75 km away, outside that outline. Neither identifies a particular pit.</p>'+btn('SB-1','Gold Ridge plant and growth sequence')
   if(id==='TW-17386')h+=btn('SB-1','Gold Ridge plant and growth sequence')
   if(h)h+=link(repo+'Vugg-footprint-studies.csv','Observation register')
   return h

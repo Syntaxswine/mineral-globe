@@ -164,11 +164,12 @@ def facilities(data):
       260:'A zinc listing cannot be placed on a similarly named copper occurrence alone.',
       76:'The coordinate is for a concentrator.'}
     for f,group in book.items():
-        import turgai,veld,forge
-        i=int(f[-3:]);site=PLACEMENTS.get(f,turgai.PLACEMENTS.get(f,veld.PLACEMENTS.get(f,forge.PLACEMENTS.get(f,''))))
+        import turgai,veld,forge,baksan
+        i=int(f[-3:]);site=PLACEMENTS.get(f,turgai.PLACEMENTS.get(f,veld.PLACEMENTS.get(f,forge.PLACEMENTS.get(f,baksan.PLACEMENTS.get(f,'')))))
         def distinct(k):return ' | '.join(dict.fromkeys(v[k]for v in group if v[k]))
         note=flags.get(i,'Processing facilities excluded.'if i in (55,64,65,66)else'No reviewed placement in this release.')
         if site.startswith('GIO-'):note='See the Global Energy Monitor iron register for an operation-level position and accuracy flag.'
+        elif site.startswith('NEU-'):note='USGS 2007 position shared with another named operation. Compare Kazzinc, area and different commodity lists in the Eurasia review.'
         elif site.startswith('KML-'):note='See the Kazakhstan mining license ledger for both languages and area checks.'
         elif site.startswith('KTG-'):note='See Turgai register for scope, coordinate checks and limitations.'
         elif site:note=next(v['note']for v in data['sites']if v['site']==site)

@@ -45,14 +45,14 @@ def verify(data,rows,table,manifest,original):
         assert rows[k][:2]==[float(t['longitude']),float(t['latitude'])]
         assert ', '.join(filter(None,rows[k][4:6]))==t['search']
     assert rows['NZQ-C3'][0]<0 and rows['NZQ-C3'][4]=='Limestone'
-    assert len(n['shore'])==1305
+    assert len(n['shore'])==1332
     coast=table('Vugg-QMAP-shore.csv')
     assert {t['site']:[t['topo50'],t['island'],int(t['objectid']),float(t['outside_m'])] for t in coast}==n['shore']
     assert sum(k in data['pointChanges'] for k in active)==97
     assert sum(n['shore'][k][0]=='outside' for k in active)==14
     assert n['shore']['NZQ-M1549'][3]==7318.26 and active['NZQ-M1549']['typename']=='former dredge'
     match('Vugg-QMAP-neighbours.csv',n['near'])
-    assert len(n['near'])==95 and sum(p['comparison']=='another inventory' for p in n['near'])==74
+    assert len(n['near'])==106 and sum(p['comparison']=='another inventory' for p in n['near'])==85
     assert [p['metres'] for p in n['near'] if p['site']=='NZQ-M1777' and p['candidate']=='COM01350.00']==[89.1]
     if original:
         from pyproj import Geod
@@ -79,4 +79,4 @@ def verify(data,rows,table,manifest,original):
                 d=geo.inv(lon,lat,x,y)[2]
                 if d<=500:distances[frozenset((k,other))]=round(d,2)
         assert distances=={frozenset((p['site'],p['candidate'])):p['metres'] for p in n['near']}
-    print('Futuna order chain, 1,857 GNS records, 1,305 shore tests, 95 proximity pairs and 25 Hauraki fields checked.')
+    print('Futuna order chain, 1,857 GNS records, 1,332 shore tests, 106 proximity pairs and 25 Hauraki fields checked.')

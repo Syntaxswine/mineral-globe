@@ -16,7 +16,8 @@ def verify(data,rows,table,manifest,original):
     for k,r in mapped.items():
         assert rows[k][:2]==[float(r['lon']),float(r['lat'])] and r['commodity']
     assert len(t['sites'])==24 and [bool(v['lat'])for v in t['boundaries']]==[False,True,False]
-    assert len(t['facilities'])==168 and {r['facility']:r['site']for r in t['facilities']if r['site']}=={**a.PLACEMENTS,**turgai.PLACEMENTS,**{k:v for k,v in {**veld.PLACEMENTS,**forge.PLACEMENTS}.items()if k.startswith('KAZ')}}
+    import baksan
+    assert len(t['facilities'])==168 and {r['facility']:r['site']for r in t['facilities']if r['site']}=={**a.PLACEMENTS,**turgai.PLACEMENTS,**{k:v for k,v in {**veld.PLACEMENTS,**forge.PLACEMENTS,**baksan.PLACEMENTS}.items()if k.startswith('KAZ')}}
     assert 'KAZ0161'not in a.PLACEMENTS and a.PLACEMENTS['KAZ0095']=='KQS-10'
     assert len(t['pits'])==15 and [r['pit']for r in t['pits']if not r['before']]==['Zhartas']
     assert Counter(r['period'][:4]for r in t['dumps'])=={'2026':29,'2030':27}

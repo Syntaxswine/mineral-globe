@@ -44,7 +44,7 @@ def verify(data,rows,table,manifest,original):
         assert z[0]=='inside'and z[2]==i
     links={r['facility']:r['site']for r in t['facilities']if r['project']}
     assert links==f.PLACEMENTS and len(set(links.values()))==len(links)==188
-    assert Counter(r['decision']for r in t['facilities'])=={'Operation reference':188,'Prior placement':11,'Unplaced':194}
+    assert Counter(r['decision']for r in t['facilities'])=={'Operation reference':188,'Prior placement':17,'Unplaced':188}
     book=table('Vugg-Yearbook.csv')
     assert sum(r['facility']in links for r in book)==305
     assert {r['facility']:r['site']for r in book if r['site'].startswith('GIO-')}==links

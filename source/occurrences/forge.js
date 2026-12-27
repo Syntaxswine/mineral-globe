@@ -39,7 +39,7 @@ function forgeView(d,focus,{go,repo,pick,list,normalize,query,all,box}){
      events.get(r.project).map(e=>'<h4>'+esc(e.layer+' #'+e.ordinal+' · '+e.status)+'</h4>'+grid([['Name',e.name],['Local name',e.other],['Reported area',e.country],['Owner',e.owner],['Parent',e.parent],['Geometry',e.geometry],['Latitude',e.lat],['Longitude',e.lon],['Map unit',e.geometry==='Point'?e.point_iso||'No match':''],['Method',e.mine_type],['Coalfield',e.coalfield],['Start',e.start],['End',e.end],['Capacity',e.capacity&&e.capacity+' '+(e.capacity_unit||'unit absent')],['Coal output · source value',e.output],['Output year',e.output_year]])).join('')
    },'project','projects events checks','P100000128505')
  }
- if(tab==='facilities')return search(d.facilities,'393 USGS facility IDs with an iron and steel entry. 188 new operation links and 11 earlier placements. Remaining IDs need independent evidence.',r=>r.decision,r=>r.facility+' · '+r.name,r=>
+ if(tab==='facilities')return search(d.facilities,'393 USGS facility IDs with an iron and steel entry. 188 operation links in this review, 17 placements from other reviews and 188 still open.',r=>r.decision,r=>r.facility+' · '+r.name,r=>
    grid([['USGS',r.name],['Operator',r.operator],['Place',r.place],['Country',r.country],['Decision',r.decision],['Tracker',r.tracker],['Owner',r.owner],['Region',r.division],['USGS rows',r.entries]])+
    note(r.note)+locate(r.site)+' '+link(r.url,'USGS source')+'<nav>'+project(r.project)+join(r.inspections,k=>nav('inspections/'+k,k))+'</nav>'+
    (r.other?'<p>Compare only</p><nav>'+join(r.other,project)+'</nav>':''),

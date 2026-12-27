@@ -14,11 +14,11 @@ def verify(data,rows,table,manifest):
     matches=table('Vugg-footprint-points.csv')
     counts=table('Vugg-footprint-coverage.csv')
     raw=table('Vugg-footprint-studies.csv')
-    assert len(audit)==74548 and len(matches)==manifest['footprint_pairs']==16529
+    assert len(audit)==74548 and len(matches)==manifest['footprint_pairs']==16808
     assert len(data['foot'])==manifest['footprints']==73913
     assert len(counts)==251 and len(raw)==17
     assert not any(k.startswith('TW-') for k in rows)
-    assert len({r['record'] for r in matches})==16297
+    assert len({r['record'] for r in matches})==16574
     positions=defaultdict(list)
     for r in data['rows']:positions[r[7]].append(r[:2])
     for i,x,y in data['extra']:positions[data['rows'][i][7]].append([x,y])
@@ -27,7 +27,7 @@ def verify(data,rows,table,manifest):
         k,n=r['record'],int(r['position'])
         assert n>=1 and positions[k][n-1]==[float(r['longitude']),float(r['latitude'])]
         pairs[r['footprint']].append([k,n])
-    assert len(pairs)==6761 and sum(int(r['position'])>1 for r in matches)==192
+    assert len(pairs)==6927 and sum(int(r['position'])>1 for r in matches)==192
     assert pairs['TW-36484']==[['COM00104.00',1]]
     assert pairs['TW-42503']==[['COM01195.00',1]]
     agg=defaultdict(Counter)
@@ -48,13 +48,15 @@ def verify(data,rows,table,manifest):
         seen[i]=f
     assert sketches==73732 and len(seen)==73913 and len(agg)==136
     assert seen[57521][3]=='GW' and seen[17386][3]=='SB'
-    assert seen[57521][5]==[['GW-F',1]] and not seen[17386][5]
+    assert seen[57521][5]==[['GW-F',1]] and seen[17386][5]==[['IPP-SLB002',1]]
     assert all(int(r['objectid'])==i and (i in seen)==(r['decision']=='mapped') for i,r in enumerate(audit,1))
     assert sum('intersection' in r['decision'] for r in audit)==627
     assert sum(r['decision']=='under 100 m²' for r in audit)==8
     assert {r['code'] for r in counts}=={r['code'] for r in data['world']}|{''}
     for r in counts:
         for name in ['polygons','no_points','positions']:assert int(r[name])==agg[r['code']][name]
+    from pyproj import Geod
+    assert round(Geod(ellps='WGS84').inv(*rows['SB-1'][:2],*rows['IPP-SLB002'][:2])[2],2)==2749.88
     assert rows['SB-1'][3:6]==['Solomon Islands','Gold','Silver']
     assert [r['commodity'] for r in table('Vugg-Yearbook.csv') if r['site']=='SB-1']==['Gold','Silver']
     for key,file in [('footnotes','footprint-studies'),('batu','Batu-Hijau'),('lakes','Bukuka-lakes')]:
@@ -64,7 +66,7 @@ def verify(data,rows,table,manifest):
     assert len(data['lakes'])==48 and sum(x['reading']=='not determined' for x in data['lakes'])==2
     if '--sources' in sys.argv:
         verify_raw(rows,positions,seen,audit,table,data)
-    print('Checked 74,548 land decisions, 16,529 interior links, 251 comparison rows, Gold Ridge and separate water sources.')
+    print('Checked 74,548 land decisions, 16,808 interior links, 251 comparison rows, Gold Ridge and separate water sources.')
 
 
 def verify_raw(rows,positions,seen,audit,table,data):

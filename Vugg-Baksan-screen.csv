@@ -1,0 +1,11 @@
+﻿inventory,category,count,scope,url
+CHN,Mineral Processing Plants,1479,Exclude,https://doi.org/10.5066/P9HK2K8I
+CHN,Mines and Quarries,811,Screen,https://doi.org/10.5066/P9HK2K8I
+CHN,Oil and Gas Refineries and (or) Petrochemical Complexes,16,Exclude,https://doi.org/10.5066/P9HK2K8I
+CHN,Oil and Gas Fields,103,Exclude,https://doi.org/10.5066/P9HK2K8I
+CHN,Brine,15,Exclude,https://doi.org/10.5066/P9HK2K8I
+INDOPAC,Mineral Processing Plants,639,Exclude,https://doi.org/10.5066/P13YRCDU
+INDOPAC,Oil and Gas Fields,131,Exclude,https://doi.org/10.5066/P13YRCDU
+INDOPAC,Brine,11,Exclude,https://doi.org/10.5066/P13YRCDU
+INDOPAC,Oil and Gas Refineries and (or) Petrochemical Complexes,38,Exclude,https://doi.org/10.5066/P13YRCDU
+INDOPAC,Mines and Quarries,754,Screen,https://doi.org/10.5066/P13YRCDU

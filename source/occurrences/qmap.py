@@ -81,7 +81,7 @@ def register(put,links,table):
 
 def compare(rows,table):
     nz=[r for r in rows if r[3]=='New Zealand']
-    assert len(nz)==1305
+    assert len(nz)==1332
     geod=Geod(ellps='WGS84')
     out=[]
     for i,a in enumerate(nz):
