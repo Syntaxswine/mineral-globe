@@ -21,9 +21,11 @@ def verify(data,rows,table):
         n[code]+=1
         ids[code].add(fid)
         if line['site']:
-            assert code in ('GL','LV','SB','FJ','TT','KG','NC','GB','BT','SI','HR','SK')
+            assert code in ('GL','LV','SB','FJ','TT','KG','NC','GB','BT','SI','HR','SK','RO')
             v=data['regional'][line['site']]
-            if code=='SK':
+            if code=='RO':
+                assert y.carpath.PLACEMENTS[fid]==line['site'] and v['country']=='Romania'
+            elif code=='SK':
                 assert y.tatry.PLACEMENTS[fid]==line['site'] and v['country']=='Slovakia'
             elif code=='HR':
                 assert y.adria.PLACEMENTS[fid]==line['site'] and v['country']=='Croatia'
@@ -34,7 +36,7 @@ def verify(data,rows,table):
             else:assert (v['bp'][7] if code=='GB' else v[code.lower()]['facility'])==fid
             placed[code].add(fid)
     assert sum(map(len,ids.values()))==6380 and len(ids)==163
-    assert dict(placed)=={'SK':set(y.tatry.PLACEMENTS),'HR':set(y.adria.PLACEMENTS),'SI':set(y.sava.PLACEMENTS),'BT':{'BTN0012','BTN0020','BTN0021'},'GB':set(y.britpits.PLACED),'NC':set(y.survey_coasts.MATCHES),'KG':{'KGZ0018'},'GL':{'GRL0001','GRL0003'},'LV':set(y.latvia.placements),'SB':{'SLB0002'},'FJ':{'FJI0004'},'TT':set(y.island_licences.PLACEMENTS)}
+    assert dict(placed)=={'RO':set(y.carpath.PLACEMENTS),'SK':set(y.tatry.PLACEMENTS),'HR':set(y.adria.PLACEMENTS),'SI':set(y.sava.PLACEMENTS),'BT':{'BTN0012','BTN0020','BTN0021'},'GB':set(y.britpits.PLACED),'NC':set(y.survey_coasts.MATCHES),'KG':{'KGZ0018'},'GL':{'GRL0001','GRL0003'},'LV':set(y.latvia.placements),'SB':{'SLB0002'},'FJ':{'FJI0004'},'TT':set(y.island_licences.PLACEMENTS)}
     assert not any(k in rows for k in set().union(*ids.values()))
     bylabel={r['source_label']:code for code,r in world.items() if r['source_label']}
     exceptions={r['id']:r for r in table('Vugg-point-review.csv')}

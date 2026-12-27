@@ -84,6 +84,7 @@ const mineResearch=(()=>{
      (r.code==='GM'?'<small class="gold">Wassu · a laterite quarry is documented east of the circles. The submitted coordinates land west of them. Position withheld.</small>'+link(docs+'Vugg-Fagaalu.md#wassu-in-the-gambia','Check the two bearings'):'')+
      (r.code==='AS'?'<small>One approximate platform at Faga’alu · no island-wide inventory.</small>'+link('#shore/tutuila','Trace the cut'):'')+
      (r.code==='RU'?link('#registers/chita','Chita archive and inclusion groups'):'')+
+     (r.code==='RO'?'<small>ANRMPSG omits precious ores and other categories. Area points are approximate.</small>'+link('#registers/carpath','Explore Romanian areas and fluid evidence'):'')+
      (r.code==='SK'?'<small>GKÚ named features and Bratislava permits are partial. See the separate reports for output.</small>'+link('#registers/tatry','Review names, parcels and production'):'')+
      (r.code==='HR'?'<small>Ministry of Economy · JISMS · 26 Dec 2026. Extraction fields include closed rights. Exploration and requests excluded.</small>'+link('#registers/adria','Review fields, scope and USGS links'):'')+
      (r.code==='SI'?'<small>GeoZS · rights, historical registers and surveyed pits. Seven missing coordinates. Coverage is incomplete.</small>'+link('#registers/sava','Compare sites, boundaries and evidence'):'')+

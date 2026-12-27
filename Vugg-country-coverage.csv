@@ -179,7 +179,7 @@ PL,Poland,Poland,7399,0,PGI 7342 · EUR 37 · MRDS 14 · WU 3 · PL 1 · PH 1 ·
 PT,Portugal,Portugal,882,3,PTQ 851 · MRDS 16 · EUR 12 · WU 2 · WQC 1,Multiple inventories,country-list,881,21,28,0,21
 PR,Puerto Rico,Puerto Rico,58,0,MSH 52 · PH 6,Multiple inventories,country-list,569,0,0,0,0
 QA,Qatar,Qatar,1,1,GAZ 1,Single inventory,country-list,1,5,6,0,5
-RO,Romania,Romania,34,0,EUR 18 · WQC 11 · MRDS 5,Multiple inventories,country-list,35,97,106,0,97
+RO,Romania,Romania,359,0,ROM 325 · EUR 18 · WQC 11 · MRDS 5,Multiple inventories,country-list,360,97,106,24,73
 RU,Russian Federation,Russia,997,1,MRDS 607 · NEU 177 · NEA 107 · WU 72 · PH 22 · WQC 9 · KUK 3,Multiple inventories,country-list,1002,189,230,0,189
 RW,Rwanda,Rwanda,26,0,AFR 25 · MRDS 1,Multiple inventories,country-list,28,30,34,0,30
 RE,Réunion,Réunion,24,21,IGN 24,Single inventory,country-list,16,11,11,0,11

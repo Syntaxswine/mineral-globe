@@ -1,0 +1,1935 @@
+﻿id,axis,field,unit,estimate,low_at_1pt,high_at_1pt,qualifier
+RF-T-r323,x,Th,°C,320,319.22,320.73,lower bound
+RF-T-r323,y,Salinity,wt% NaCl eq.,0.1818,0.15954,0.20415,plot estimate
+RF-T-r325,x,Th,°C,301.4,300.62,302.14,plot estimate
+RF-T-r325,y,Salinity,wt% NaCl eq.,0.001059,0,0.023364,plot estimate
+RF-T-r327,x,Th,°C,300,299.2,300.71,plot estimate
+RF-T-r327,y,Salinity,wt% NaCl eq.,0.001059,0,0.023364,plot estimate
+RF-T-r329,x,Th,°C,320,319.22,320.73,lower bound
+RF-T-r329,y,Salinity,wt% NaCl eq.,0.1818,0.15954,0.20415,plot estimate
+RF-T-r331,x,Th,°C,299.4,298.63,300.14,plot estimate
+RF-T-r331,y,Salinity,wt% NaCl eq.,0.001059,0,0.023364,plot estimate
+RF-T-r333,x,Th,°C,302.6,301.83,303.35,plot estimate
+RF-T-r333,y,Salinity,wt% NaCl eq.,0.001059,0,0.023364,plot estimate
+RF-T-r335,x,Th,°C,284.6,283.81,285.32,plot estimate
+RF-T-r335,y,Salinity,wt% NaCl eq.,0.001059,0,0.023364,plot estimate
+RF-T-r337,x,Th,°C,300.6,299.84,301.35,plot estimate
+RF-T-r337,y,Salinity,wt% NaCl eq.,0.001059,0,0.023364,plot estimate
+RF-T-r339,x,Th,°C,308.6,307.89,309.4,plot estimate
+RF-T-r339,y,Salinity,wt% NaCl eq.,0.001059,0,0.023364,plot estimate
+RF-T-r341,x,Th,°C,312.8,312.02,313.54,plot estimate
+RF-T-r341,y,Salinity,wt% NaCl eq.,0.1818,0.15954,0.20415,plot estimate
+RF-T-r343,x,Th,°C,300.1,299.34,300.85,plot estimate
+RF-T-r343,y,Salinity,wt% NaCl eq.,0.001059,0,0.023364,plot estimate
+RF-T-r345,x,Th,°C,301.7,300.98,302.49,plot estimate
+RF-T-r345,y,Salinity,wt% NaCl eq.,0.35,0.32773,0.37234,plot estimate
+RF-T-r347,x,Th,°C,302.2,301.48,302.99,plot estimate
+RF-T-r347,y,Salinity,wt% NaCl eq.,0.001059,0,0.023364,plot estimate
+RF-T-r349,x,Th,°C,306.9,306.18,307.69,plot estimate
+RF-T-r349,y,Salinity,wt% NaCl eq.,0.001059,0,0.023364,plot estimate
+RF-T-r351,x,Th,°C,301.4,300.62,302.14,plot estimate
+RF-T-r351,y,Salinity,wt% NaCl eq.,0.001059,0,0.023364,plot estimate
+RF-T-r353,x,Th,°C,293.2,292.43,293.94,plot estimate
+RF-T-r353,y,Salinity,wt% NaCl eq.,0.001059,0,0.023364,plot estimate
+RF-T-r355,x,Th,°C,295.9,295.14,296.65,plot estimate
+RF-T-r355,y,Salinity,wt% NaCl eq.,0.001059,0,0.023364,plot estimate
+RF-T-r357,x,Th,°C,309.3,308.53,310.04,plot estimate
+RF-T-r357,y,Salinity,wt% NaCl eq.,0.001059,0,0.023364,plot estimate
+RF-T-r359,x,Th,°C,320,319.22,320.73,lower bound
+RF-T-r359,y,Salinity,wt% NaCl eq.,0.001059,0,0.023364,plot estimate
+RF-T-r361,x,Th,°C,270.9,270.13,271.65,plot estimate
+RF-T-r361,y,Salinity,wt% NaCl eq.,0.001059,0,0.023364,plot estimate
+RF-T-r363,x,Th,°C,300.5,299.7,301.21,plot estimate
+RF-T-r363,y,Salinity,wt% NaCl eq.,0.001059,0,0.023364,plot estimate
+RF-T-r365,x,Th,°C,301.5,300.69,302.21,plot estimate
+RF-T-r365,y,Salinity,wt% NaCl eq.,0.001059,0,0.023364,plot estimate
+RF-T-r367,x,Th,°C,310.1,309.31,310.83,plot estimate
+RF-T-r367,y,Salinity,wt% NaCl eq.,0.001059,0,0.023364,plot estimate
+RF-T-r369,x,Th,°C,300.2,299.41,300.93,plot estimate
+RF-T-r369,y,Salinity,wt% NaCl eq.,0.001059,0,0.023364,plot estimate
+RF-T-r371,x,Th,°C,313.6,312.8,314.32,plot estimate
+RF-T-r371,y,Salinity,wt% NaCl eq.,0.001059,0,0.023364,plot estimate
+RF-T-r373,x,Th,°C,286.3,285.59,287.11,plot estimate
+RF-T-r373,y,Salinity,wt% NaCl eq.,0.001059,0,0.023364,plot estimate
+RF-T-r375,x,Th,°C,278.8,278.04,279.55,plot estimate
+RF-T-r375,y,Salinity,wt% NaCl eq.,0.001059,0,0.023364,plot estimate
+RF-T-r377,x,Th,°C,320,319.22,320.73,plot estimate
+RF-T-r377,y,Salinity,wt% NaCl eq.,5.261,5.2387,5.2833,plot estimate
+RF-T-r379,x,Th,°C,301.5,300.69,302.21,plot estimate
+RF-T-r379,y,Salinity,wt% NaCl eq.,4.96,4.9381,4.9827,plot estimate
+RF-T-r381,x,Th,°C,296,295.28,296.79,plot estimate
+RF-T-r381,y,Salinity,wt% NaCl eq.,5.261,5.2387,5.2833,plot estimate
+RF-T-r383,x,Th,°C,320,319.22,320.73,lower bound
+RF-T-r383,y,Salinity,wt% NaCl eq.,4.651,4.6291,4.6737,plot estimate
+RF-T-r385,x,Th,°C,297.9,297.13,298.65,plot estimate
+RF-T-r385,y,Salinity,wt% NaCl eq.,5.562,5.5394,5.584,plot estimate
+RF-T-r387,x,Th,°C,300,299.2,300.71,plot estimate
+RF-T-r387,y,Salinity,wt% NaCl eq.,0.001059,0,0.023364,plot estimate
+RF-T-r389,x,Th,°C,298.9,298.13,299.64,plot estimate
+RF-T-r389,y,Salinity,wt% NaCl eq.,0.001059,0,0.023364,plot estimate
+RF-T-r391,x,Th,°C,298.2,297.42,298.93,plot estimate
+RF-T-r391,y,Salinity,wt% NaCl eq.,0.001059,0,0.023364,plot estimate
+RF-T-r393,x,Th,°C,299.2,298.48,300,plot estimate
+RF-T-r393,y,Salinity,wt% NaCl eq.,0.001059,0,0.023364,plot estimate
+RF-T-r395,x,Th,°C,302.4,301.62,303.13,plot estimate
+RF-T-r395,y,Salinity,wt% NaCl eq.,0.001059,0,0.023364,plot estimate
+RF-T-r397,x,Th,°C,302.4,301.69,303.21,plot estimate
+RF-T-r397,y,Salinity,wt% NaCl eq.,0.1818,0.15954,0.20415,plot estimate
+RF-T-r399,x,Th,°C,303.7,302.97,304.49,plot estimate
+RF-T-r399,y,Salinity,wt% NaCl eq.,0.001059,0,0.023364,plot estimate
+RF-T-r401,x,Th,°C,320,319.22,320.73,lower bound
+RF-T-r401,y,Salinity,wt% NaCl eq.,0.001059,0,0.023364,plot estimate
+RF-T-r403,x,Th,°C,320,319.22,320.73,lower bound
+RF-T-r403,y,Salinity,wt% NaCl eq.,0.001059,0,0.023364,plot estimate
+RF-T-c178,x,Th,°C,281.2,280.42,281.94,plot estimate
+RF-T-c178,y,Salinity,wt% NaCl eq.,2.239,2.2167,2.2613,plot estimate
+RF-T-c180,x,Th,°C,282.8,282.06,283.58,plot estimate
+RF-T-c180,y,Salinity,wt% NaCl eq.,2.239,2.2167,2.2613,plot estimate
+RF-T-c182,x,Th,°C,283.9,283.13,284.65,plot estimate
+RF-T-c182,y,Salinity,wt% NaCl eq.,2.239,2.2167,2.2613,plot estimate
+RF-T-c184,x,Th,°C,280.1,279.36,280.87,plot estimate
+RF-T-c184,y,Salinity,wt% NaCl eq.,2.239,2.2167,2.2613,plot estimate
+RF-T-c186,x,Th,°C,280.3,279.57,281.09,plot estimate
+RF-T-c186,y,Salinity,wt% NaCl eq.,2.071,2.0485,2.0931,plot estimate
+RF-T-c188,x,Th,°C,280.1,279.36,280.87,plot estimate
+RF-T-c188,y,Salinity,wt% NaCl eq.,2.071,2.0485,2.0931,plot estimate
+RF-T-c190,x,Th,°C,280.2,279.43,280.94,plot estimate
+RF-T-c190,y,Salinity,wt% NaCl eq.,2.071,2.0485,2.0931,plot estimate
+RF-T-c192,x,Th,°C,280.5,279.71,281.23,plot estimate
+RF-T-c192,y,Salinity,wt% NaCl eq.,2.071,2.0485,2.0931,plot estimate
+RF-T-c194,x,Th,°C,282.2,281.42,282.94,plot estimate
+RF-T-c194,y,Salinity,wt% NaCl eq.,2.239,2.2167,2.2613,plot estimate
+RF-T-c196,x,Th,°C,281.1,280.35,281.87,plot estimate
+RF-T-c196,y,Salinity,wt% NaCl eq.,2.071,2.0485,2.0931,plot estimate
+RF-T-c198,x,Th,°C,280.5,279.71,281.23,plot estimate
+RF-T-c198,y,Salinity,wt% NaCl eq.,2.071,2.0485,2.0931,plot estimate
+RF-T-c200,x,Th,°C,279.3,278.57,280.09,plot estimate
+RF-T-c200,y,Salinity,wt% NaCl eq.,2.239,2.2167,2.2613,plot estimate
+RF-T-c202,x,Th,°C,279.2,278.43,279.95,plot estimate
+RF-T-c202,y,Salinity,wt% NaCl eq.,2.239,2.2167,2.2613,plot estimate
+RF-T-c204,x,Th,°C,280.8,280.07,281.58,plot estimate
+RF-T-c204,y,Salinity,wt% NaCl eq.,2.071,2.0485,2.0931,plot estimate
+RF-T-c206,x,Th,°C,283.1,282.35,283.86,plot estimate
+RF-T-c206,y,Salinity,wt% NaCl eq.,2.071,2.0485,2.0931,plot estimate
+RF-T-c208,x,Th,°C,254.5,253.71,255.23,plot estimate
+RF-T-c208,y,Salinity,wt% NaCl eq.,2.071,2.0485,2.0931,plot estimate
+RF-T-c210,x,Th,°C,255.8,255.06,256.58,plot estimate
+RF-T-c210,y,Salinity,wt% NaCl eq.,2.071,2.0485,2.0931,plot estimate
+RF-T-c212,x,Th,°C,233.2,232.41,233.93,plot estimate
+RF-T-c212,y,Salinity,wt% NaCl eq.,2.071,2.0485,2.0931,plot estimate
+RF-T-c214,x,Th,°C,300,299.23,300.75,lower bound
+RF-T-c214,y,Salinity,wt% NaCl eq.,2.569,2.5467,2.5913,plot estimate
+RF-T-c216,x,Th,°C,243.9,243.17,244.68,plot estimate
+RF-T-c216,y,Salinity,wt% NaCl eq.,2.071,2.0485,2.0931,plot estimate
+RF-T-c218,x,Th,°C,284.7,283.92,285.43,plot estimate
+RF-T-c218,y,Salinity,wt% NaCl eq.,1.911,1.8887,1.9333,plot estimate
+RF-T-c220,x,Th,°C,285.6,284.84,286.36,plot estimate
+RF-T-c220,y,Salinity,wt% NaCl eq.,2.239,2.2167,2.2613,plot estimate
+RF-T-c222,x,Th,°C,287.3,286.55,288.07,plot estimate
+RF-T-c222,y,Salinity,wt% NaCl eq.,2.071,2.0485,2.0931,plot estimate
+RF-T-c224,x,Th,°C,283.7,282.92,284.43,plot estimate
+RF-T-c224,y,Salinity,wt% NaCl eq.,2.071,2.0485,2.0931,plot estimate
+RF-T-c226,x,Th,°C,300,299.23,300.75,lower bound
+RF-T-c226,y,Salinity,wt% NaCl eq.,2.071,2.0485,2.0931,plot estimate
+RF-T-c228,x,Th,°C,296.7,295.96,297.47,plot estimate
+RF-T-c228,y,Salinity,wt% NaCl eq.,2.239,2.2167,2.2613,plot estimate
+RF-T-c230,x,Th,°C,303.6,302.87,304.38,plot estimate
+RF-T-c230,y,Salinity,wt% NaCl eq.,2.239,2.2167,2.2613,plot estimate
+RF-T-c232,x,Th,°C,268.7,267.96,269.47,plot estimate
+RF-T-c232,y,Salinity,wt% NaCl eq.,2.071,2.0485,2.0931,plot estimate
+RF-T-c234,x,Th,°C,285.9,285.13,286.64,plot estimate
+RF-T-c234,y,Salinity,wt% NaCl eq.,2.239,2.2167,2.2613,plot estimate
+RF-T-c236,x,Th,°C,254.8,254.07,255.58,plot estimate
+RF-T-c236,y,Salinity,wt% NaCl eq.,1.219,1.197,1.2416,plot estimate
+RF-T-c238,x,Th,°C,258.2,257.41,258.93,plot estimate
+RF-T-c238,y,Salinity,wt% NaCl eq.,1.049,1.0267,1.0713,plot estimate
+RF-T-c240,x,Th,°C,252.6,251.86,253.37,plot estimate
+RF-T-c240,y,Salinity,wt% NaCl eq.,1.049,1.0267,1.0713,plot estimate
+RF-T-c242,x,Th,°C,253.5,252.71,254.23,plot estimate
+RF-T-c242,y,Salinity,wt% NaCl eq.,1.219,1.197,1.2416,plot estimate
+RF-T-c244,x,Th,°C,254.1,253.35,254.87,plot estimate
+RF-T-c244,y,Salinity,wt% NaCl eq.,1.4,1.3778,1.4224,plot estimate
+RF-T-c246,x,Th,°C,253.4,252.64,254.16,plot estimate
+RF-T-c246,y,Salinity,wt% NaCl eq.,1.4,1.3778,1.4224,plot estimate
+RF-T-c248,x,Th,°C,257.6,256.84,258.36,plot estimate
+RF-T-c248,y,Salinity,wt% NaCl eq.,1.4,1.3778,1.4224,plot estimate
+RF-T-c250,x,Th,°C,254.1,253.35,254.87,plot estimate
+RF-T-c250,y,Salinity,wt% NaCl eq.,1.57,1.5481,1.5927,plot estimate
+RF-T-c252,x,Th,°C,253.5,252.71,254.23,plot estimate
+RF-T-c252,y,Salinity,wt% NaCl eq.,1.57,1.5481,1.5927,plot estimate
+RF-T-c254,x,Th,°C,251.9,251.15,252.66,plot estimate
+RF-T-c254,y,Salinity,wt% NaCl eq.,1.57,1.5481,1.5927,plot estimate
+RF-T-c256,x,Th,°C,253.7,252.93,254.44,plot estimate
+RF-T-c256,y,Salinity,wt% NaCl eq.,1.4,1.3778,1.4224,plot estimate
+RF-T-c258,x,Th,°C,254.5,253.71,255.23,plot estimate
+RF-T-c258,y,Salinity,wt% NaCl eq.,1.57,1.5481,1.5927,plot estimate
+RF-T-c260,x,Th,°C,254.2,253.43,254.94,plot estimate
+RF-T-c260,y,Salinity,wt% NaCl eq.,1.4,1.3778,1.4224,plot estimate
+RF-T-c262,x,Th,°C,257,256.28,257.79,plot estimate
+RF-T-c262,y,Salinity,wt% NaCl eq.,1.4,1.3778,1.4224,plot estimate
+RF-T-c264,x,Th,°C,253.3,252.57,254.09,plot estimate
+RF-T-c264,y,Salinity,wt% NaCl eq.,1.219,1.197,1.2416,plot estimate
+RF-T-c266,x,Th,°C,254.4,253.64,255.15,plot estimate
+RF-T-c266,y,Salinity,wt% NaCl eq.,1.4,1.3778,1.4224,plot estimate
+RF-T-c268,x,Th,°C,252.2,251.43,252.95,plot estimate
+RF-T-c268,y,Salinity,wt% NaCl eq.,1.219,1.197,1.2416,plot estimate
+RF-T-c270,x,Th,°C,253.2,252.43,253.94,plot estimate
+RF-T-c270,y,Salinity,wt% NaCl eq.,1.4,1.3778,1.4224,plot estimate
+RF-T-c272,x,Th,°C,256.3,255.56,257.08,plot estimate
+RF-T-c272,y,Salinity,wt% NaCl eq.,1.57,1.5481,1.5927,plot estimate
+RF-T-c274,x,Th,°C,249.9,249.15,250.67,plot estimate
+RF-T-c274,y,Salinity,wt% NaCl eq.,1.4,1.3778,1.4224,plot estimate
+RF-T-c276,x,Th,°C,252.3,251.57,253.09,plot estimate
+RF-T-c276,y,Salinity,wt% NaCl eq.,1.219,1.197,1.2416,plot estimate
+RF-T-c278,x,Th,°C,260,259.27,260.78,plot estimate
+RF-T-c278,y,Salinity,wt% NaCl eq.,0.8809,0.85855,0.90316,plot estimate
+RF-T-c280,x,Th,°C,197.9,197.15,198.66,plot estimate
+RF-T-c280,y,Salinity,wt% NaCl eq.,0.7001,0.67778,0.72239,plot estimate
+RF-T-c282,x,Th,°C,211.8,211.04,212.55,plot estimate
+RF-T-c282,y,Salinity,wt% NaCl eq.,0.8809,0.85855,0.90316,plot estimate
+RF-T-c284,x,Th,°C,235.1,234.33,235.85,plot estimate
+RF-T-c284,y,Salinity,wt% NaCl eq.,0.7001,0.67778,0.72239,plot estimate
+RF-T-c286,x,Th,°C,260,259.27,260.78,lower bound
+RF-T-c286,y,Salinity,wt% NaCl eq.,0.349,0.32667,0.37128,plot estimate
+RF-T-c288,x,Th,°C,260,259.27,260.78,lower bound
+RF-T-c288,y,Salinity,wt% NaCl eq.,0,0,0.022294,plot estimate
+RF-T-c290,x,Th,°C,253.1,252.36,253.87,plot estimate
+RF-T-c290,y,Salinity,wt% NaCl eq.,0.349,0.32667,0.37128,plot estimate
+RF-T-c292,x,Th,°C,260,259.27,260.78,lower bound
+RF-T-c292,y,Salinity,wt% NaCl eq.,0.349,0.32667,0.37128,plot estimate
+RF-T-c294,x,Th,°C,242,241.28,242.79,plot estimate
+RF-T-c294,y,Salinity,wt% NaCl eq.,0.001051,0,0.023355,plot estimate
+RF-T-c296,x,Th,°C,244,243.27,244.79,plot estimate
+RF-T-c296,y,Salinity,wt% NaCl eq.,0.001051,0,0.023355,plot estimate
+RF-T-c298,x,Th,°C,252.6,251.82,253.34,plot estimate
+RF-T-c298,y,Salinity,wt% NaCl eq.,0.001051,0,0.023355,plot estimate
+RF-T-c300,x,Th,°C,251.2,250.4,251.91,plot estimate
+RF-T-c300,y,Salinity,wt% NaCl eq.,0.001051,0,0.023355,plot estimate
+RF-T-c302,x,Th,°C,208,207.23,208.74,plot estimate
+RF-T-c302,y,Salinity,wt% NaCl eq.,0.001051,0,0.023355,plot estimate
+RF-T-c304,x,Th,°C,243.5,242.7,244.22,plot estimate
+RF-T-c304,y,Salinity,wt% NaCl eq.,0.001051,0,0.023355,plot estimate
+RF-T-c306,x,Th,°C,256.8,256.03,257.54,plot estimate
+RF-T-c306,y,Salinity,wt% NaCl eq.,5.261,5.2387,5.2833,plot estimate
+RF-T-c308,x,Th,°C,259.1,258.3,259.82,plot estimate
+RF-T-c308,y,Salinity,wt% NaCl eq.,5.261,5.2387,5.2833,plot estimate
+RF-T-c310,x,Th,°C,258,257.24,258.75,plot estimate
+RF-T-c310,y,Salinity,wt% NaCl eq.,5.41,5.388,5.4326,plot estimate
+RF-T-c312,x,Th,°C,256.3,255.53,257.04,plot estimate
+RF-T-c312,y,Salinity,wt% NaCl eq.,5.261,5.2387,5.2833,plot estimate
+RF-T-c314,x,Th,°C,295.3,294.49,296.01,plot estimate
+RF-T-c314,y,Salinity,wt% NaCl eq.,3.23,3.2079,3.2525,plot estimate
+RF-T-c316,x,Th,°C,298.7,297.92,299.43,plot estimate
+RF-T-c316,y,Salinity,wt% NaCl eq.,3.392,3.3698,3.4144,plot estimate
+RF-T-c318,x,Th,°C,292,291.22,292.73,plot estimate
+RF-T-c318,y,Salinity,wt% NaCl eq.,3.392,3.3698,3.4144,plot estimate
+RF-T-c320,x,Th,°C,293.2,292.43,293.94,plot estimate
+RF-T-c320,y,Salinity,wt% NaCl eq.,3.712,3.6893,3.7339,plot estimate
+RF-T-c322,x,Th,°C,297.2,296.49,298.01,plot estimate
+RF-T-c322,y,Salinity,wt% NaCl eq.,1.912,1.8897,1.9343,plot estimate
+RF-T-c324,x,Th,°C,292,291.22,292.73,plot estimate
+RF-T-c324,y,Salinity,wt% NaCl eq.,1.912,1.8897,1.9343,plot estimate
+RF-T-c326,x,Th,°C,289.8,289.08,290.6,plot estimate
+RF-T-c326,y,Salinity,wt% NaCl eq.,1.912,1.8897,1.9343,plot estimate
+RF-T-c328,x,Th,°C,289,288.23,289.74,plot estimate
+RF-T-c328,y,Salinity,wt% NaCl eq.,1.912,1.8897,1.9343,plot estimate
+RF-T-c330,x,Th,°C,292.3,291.57,293.09,plot estimate
+RF-T-c330,y,Salinity,wt% NaCl eq.,1.912,1.8897,1.9343,plot estimate
+RF-T-c332,x,Th,°C,291.5,290.79,292.31,plot estimate
+RF-T-c332,y,Salinity,wt% NaCl eq.,1.912,1.8897,1.9343,plot estimate
+RF-T-c334,x,Th,°C,292,291.22,292.73,plot estimate
+RF-T-c334,y,Salinity,wt% NaCl eq.,1.912,1.8897,1.9343,plot estimate
+RF-T-c336,x,Th,°C,291.5,290.79,292.31,plot estimate
+RF-T-c336,y,Salinity,wt% NaCl eq.,1.912,1.8897,1.9343,plot estimate
+RF-T-c338,x,Th,°C,291.3,290.51,292.02,plot estimate
+RF-T-c338,y,Salinity,wt% NaCl eq.,1.912,1.8897,1.9343,plot estimate
+RF-T-c340,x,Th,°C,294.5,293.78,295.3,plot estimate
+RF-T-c340,y,Salinity,wt% NaCl eq.,2.072,2.0495,2.0941,plot estimate
+RF-T-c342,x,Th,°C,291.7,290.93,292.45,plot estimate
+RF-T-c342,y,Salinity,wt% NaCl eq.,2.072,2.0495,2.0941,plot estimate
+RF-T-c344,x,Th,°C,275.9,275.19,276.7,plot estimate
+RF-T-c344,y,Salinity,wt% NaCl eq.,2.9,2.8778,2.9224,plot estimate
+RF-T-c346,x,Th,°C,291.8,291,292.52,plot estimate
+RF-T-c346,y,Salinity,wt% NaCl eq.,3.23,3.2079,3.2525,plot estimate
+RF-T-c348,x,Th,°C,286,285.23,286.75,plot estimate
+RF-T-c348,y,Salinity,wt% NaCl eq.,3.712,3.6893,3.7339,plot estimate
+RF-T-c350,x,Th,°C,293.7,292.93,294.44,plot estimate
+RF-T-c350,y,Salinity,wt% NaCl eq.,3.392,3.3698,3.4144,plot estimate
+RF-T-l299,x,Th,°C,254.8,254.07,255.58,plot estimate
+RF-T-l299,y,Salinity,wt% NaCl eq.,1.4,1.3778,1.4224,plot estimate
+RF-T-l303,x,Th,°C,254.6,253.85,255.37,plot estimate
+RF-T-l303,y,Salinity,wt% NaCl eq.,1.219,1.197,1.2416,plot estimate
+RF-T-l307,x,Th,°C,253.5,252.71,254.23,plot estimate
+RF-T-l307,y,Salinity,wt% NaCl eq.,1.219,1.197,1.2416,plot estimate
+RF-T-l311,x,Th,°C,255.8,255.06,256.58,plot estimate
+RF-T-l311,y,Salinity,wt% NaCl eq.,1.219,1.197,1.2416,plot estimate
+RF-T-l315,x,Th,°C,252.1,251.36,252.88,plot estimate
+RF-T-l315,y,Salinity,wt% NaCl eq.,1.219,1.197,1.2416,plot estimate
+RF-T-l319,x,Th,°C,265,264.25,265.77,lower bound
+RF-T-l319,y,Salinity,wt% NaCl eq.,1.219,1.197,1.2416,plot estimate
+RF-T-l323,x,Th,°C,257,256.28,257.79,plot estimate
+RF-T-l323,y,Salinity,wt% NaCl eq.,1.57,1.5481,1.5927,plot estimate
+RF-T-l327,x,Th,°C,255.1,254.35,255.87,plot estimate
+RF-T-l327,y,Salinity,wt% NaCl eq.,1.4,1.3778,1.4224,plot estimate
+RF-T-l331,x,Th,°C,258.3,257.56,259.07,plot estimate
+RF-T-l331,y,Salinity,wt% NaCl eq.,1.219,1.197,1.2416,plot estimate
+RF-T-l335,x,Th,°C,252.5,251.72,253.23,plot estimate
+RF-T-l335,y,Salinity,wt% NaCl eq.,1.4,1.3778,1.4224,plot estimate
+RF-T-l339,x,Th,°C,254.2,253.43,254.94,plot estimate
+RF-T-l339,y,Salinity,wt% NaCl eq.,1.4,1.3778,1.4224,plot estimate
+RF-T-l343,x,Th,°C,253,252.21,253.73,plot estimate
+RF-T-l343,y,Salinity,wt% NaCl eq.,1.049,1.0267,1.0713,plot estimate
+RF-T-l347,x,Th,°C,253.2,252.43,253.94,plot estimate
+RF-T-l347,y,Salinity,wt% NaCl eq.,1.049,1.0267,1.0713,plot estimate
+RF-T-l351,x,Th,°C,250.9,250.15,251.66,plot estimate
+RF-T-l351,y,Salinity,wt% NaCl eq.,1.049,1.0267,1.0713,plot estimate
+RF-T-l355,x,Th,°C,252.2,251.43,252.95,plot estimate
+RF-T-l355,y,Salinity,wt% NaCl eq.,0.8809,0.85856,0.90317,plot estimate
+RF-T-l359,x,Th,°C,253.6,252.85,254.37,plot estimate
+RF-T-l359,y,Salinity,wt% NaCl eq.,1.049,1.0267,1.0713,plot estimate
+RF-T-l363,x,Th,°C,253.3,252.57,254.09,plot estimate
+RF-T-l363,y,Salinity,wt% NaCl eq.,1.049,1.0267,1.0713,plot estimate
+RF-T-l367,x,Th,°C,253,252.21,253.73,plot estimate
+RF-T-l367,y,Salinity,wt% NaCl eq.,1.049,1.0267,1.0713,plot estimate
+RF-T-l371,x,Th,°C,253,252.21,253.73,plot estimate
+RF-T-l371,y,Salinity,wt% NaCl eq.,0.8809,0.85856,0.90317,plot estimate
+RF-T-l375,x,Th,°C,252.8,252.07,253.59,plot estimate
+RF-T-l375,y,Salinity,wt% NaCl eq.,0.8809,0.85856,0.90317,plot estimate
+RF-T-l379,x,Th,°C,253.8,253.07,254.58,plot estimate
+RF-T-l379,y,Salinity,wt% NaCl eq.,1.049,1.0267,1.0713,plot estimate
+RF-T-l383,x,Th,°C,254.5,253.71,255.23,plot estimate
+RF-T-l383,y,Salinity,wt% NaCl eq.,1.049,1.0267,1.0713,plot estimate
+RF-T-l387,x,Th,°C,254.9,254.14,255.65,plot estimate
+RF-T-l387,y,Salinity,wt% NaCl eq.,0.8809,0.85856,0.90317,plot estimate
+RF-T-l391,x,Th,°C,248.5,247.73,249.24,plot estimate
+RF-T-l391,y,Salinity,wt% NaCl eq.,1.049,1.0267,1.0713,plot estimate
+RF-T-l395,x,Th,°C,254.1,253.35,254.87,plot estimate
+RF-T-l395,y,Salinity,wt% NaCl eq.,1.049,1.0267,1.0713,plot estimate
+RF-T-l399,x,Th,°C,255.3,254.57,256.08,plot estimate
+RF-T-l399,y,Salinity,wt% NaCl eq.,0.8809,0.85856,0.90317,plot estimate
+RF-T-l403,x,Th,°C,253.6,252.86,254.37,plot estimate
+RF-T-l403,y,Salinity,wt% NaCl eq.,0.8809,0.85856,0.90317,plot estimate
+RF-T-l407,x,Th,°C,265,264.25,265.77,lower bound
+RF-T-l407,y,Salinity,wt% NaCl eq.,0.1808,0.1585,0.20311,plot estimate
+RF-T-l411,x,Th,°C,257.5,256.77,258.29,plot estimate
+RF-T-l411,y,Salinity,wt% NaCl eq.,0.8809,0.85856,0.90317,plot estimate
+RF-T-l415,x,Th,°C,262,261.26,262.78,plot estimate
+RF-T-l415,y,Salinity,wt% NaCl eq.,0.8809,0.85856,0.90317,plot estimate
+RF-T-l419,x,Th,°C,258.9,258.13,259.64,plot estimate
+RF-T-l419,y,Salinity,wt% NaCl eq.,0.8809,0.85856,0.90317,plot estimate
+RF-T-l423,x,Th,°C,257.1,256.35,257.86,plot estimate
+RF-T-l423,y,Salinity,wt% NaCl eq.,0.8809,0.85856,0.90317,plot estimate
+RF-T-l427,x,Th,°C,251.2,250.43,251.95,plot estimate
+RF-T-l427,y,Salinity,wt% NaCl eq.,1.049,1.0267,1.0713,plot estimate
+RF-T-l431,x,Th,°C,256.6,255.85,257.36,plot estimate
+RF-T-l431,y,Salinity,wt% NaCl eq.,1.049,1.0267,1.0713,plot estimate
+RF-T-l435,x,Th,°C,256.5,255.78,257.29,plot estimate
+RF-T-l435,y,Salinity,wt% NaCl eq.,0.8809,0.85856,0.90317,plot estimate
+RF-T-l439,x,Th,°C,238.7,237.97,239.48,plot estimate
+RF-T-l439,y,Salinity,wt% NaCl eq.,1.049,1.0267,1.0713,plot estimate
+RF-T-l443,x,Th,°C,257.7,256.92,258.43,plot estimate
+RF-T-l443,y,Salinity,wt% NaCl eq.,0.8809,0.85856,0.90317,plot estimate
+RF-T-l447,x,Th,°C,264.4,263.61,265.13,plot estimate
+RF-T-l447,y,Salinity,wt% NaCl eq.,0.8809,0.85856,0.90317,plot estimate
+RF-T-l451,x,Th,°C,248.4,247.66,249.17,plot estimate
+RF-T-l451,y,Salinity,wt% NaCl eq.,0.8809,0.85856,0.90317,plot estimate
+RF-T-l455,x,Th,°C,165,164.23,165.75,plot estimate
+RF-T-l455,y,Salinity,wt% NaCl eq.,0.8809,0.85856,0.90317,plot estimate
+RF-T-l459,x,Th,°C,265,264.25,265.77,plot estimate
+RF-T-l459,y,Salinity,wt% NaCl eq.,0,0,0.022305,plot estimate
+RF-T-l463,x,Th,°C,253,252.21,253.73,plot estimate
+RF-T-l463,y,Salinity,wt% NaCl eq.,1.219,1.197,1.2416,plot estimate
+RF-T-l467,x,Th,°C,253.3,252.57,254.09,plot estimate
+RF-T-l467,y,Salinity,wt% NaCl eq.,1.219,1.197,1.2416,plot estimate
+RF-T-l471,x,Th,°C,252,251.22,252.73,plot estimate
+RF-T-l471,y,Salinity,wt% NaCl eq.,1.4,1.3778,1.4224,plot estimate
+RF-T-l475,x,Th,°C,265,264.25,265.77,lower bound
+RF-T-l475,y,Salinity,wt% NaCl eq.,1.4,1.3778,1.4224,plot estimate
+RF-T-l479,x,Th,°C,252.8,252.07,253.59,plot estimate
+RF-T-l479,y,Salinity,wt% NaCl eq.,1.4,1.3778,1.4224,plot estimate
+RF-T-l483,x,Th,°C,253.2,252.43,253.94,plot estimate
+RF-T-l483,y,Salinity,wt% NaCl eq.,1.219,1.197,1.2416,plot estimate
+RF-T-l487,x,Th,°C,253.8,253.07,254.59,plot estimate
+RF-T-l487,y,Salinity,wt% NaCl eq.,1.219,1.197,1.2416,plot estimate
+RF-T-l491,x,Th,°C,209.3,208.54,210.06,plot estimate
+RF-T-l491,y,Salinity,wt% NaCl eq.,1.57,1.5481,1.5927,plot estimate
+RF-T-l497,x,Th,°C,208.5,207.76,209.28,plot estimate
+RF-T-l497,y,Salinity,wt% NaCl eq.,1.57,1.5481,1.5927,plot estimate
+RF-T-l503,x,Th,°C,207,206.27,207.78,plot estimate
+RF-T-l503,y,Salinity,wt% NaCl eq.,1.741,1.7184,1.763,plot estimate
+RF-T-l509,x,Th,°C,214,213.25,214.76,plot estimate
+RF-T-l509,y,Salinity,wt% NaCl eq.,1.57,1.5481,1.5927,plot estimate
+RF-T-l515,x,Th,°C,210.8,210.04,211.56,plot estimate
+RF-T-l515,y,Salinity,wt% NaCl eq.,1.57,1.5481,1.5927,plot estimate
+RF-T-l521,x,Th,°C,217.9,217.16,218.68,plot estimate
+RF-T-l521,y,Salinity,wt% NaCl eq.,1.741,1.7184,1.763,plot estimate
+RF-T-l527,x,Th,°C,231.5,230.77,232.29,plot estimate
+RF-T-l527,y,Salinity,wt% NaCl eq.,1.911,1.8887,1.9333,plot estimate
+RF-T-l533,x,Th,°C,217,216.24,217.75,plot estimate
+RF-T-l533,y,Salinity,wt% NaCl eq.,1.57,1.5481,1.5927,plot estimate
+RF-T-l539,x,Th,°C,210,209.26,210.77,plot estimate
+RF-T-l539,y,Salinity,wt% NaCl eq.,1.57,1.5481,1.5927,plot estimate
+RF-T-l545,x,Th,°C,209.2,208.47,209.99,plot estimate
+RF-T-l545,y,Salinity,wt% NaCl eq.,1.57,1.5481,1.5927,plot estimate
+RF-T-l551,x,Th,°C,209.4,208.62,210.13,plot estimate
+RF-T-l551,y,Salinity,wt% NaCl eq.,1.741,1.7184,1.763,plot estimate
+RF-T-l557,x,Th,°C,218.3,217.52,219.04,plot estimate
+RF-T-l557,y,Salinity,wt% NaCl eq.,1.57,1.5481,1.5927,plot estimate
+RF-T-l563,x,Th,°C,224.1,223.36,224.88,plot estimate
+RF-T-l563,y,Salinity,wt% NaCl eq.,1.741,1.7184,1.763,plot estimate
+RF-T-l569,x,Th,°C,235.5,234.76,236.28,plot estimate
+RF-T-l569,y,Salinity,wt% NaCl eq.,1.57,1.5481,1.5927,plot estimate
+RF-T-l575,x,Th,°C,232.6,231.84,233.35,plot estimate
+RF-T-l575,y,Salinity,wt% NaCl eq.,1.741,1.7184,1.763,plot estimate
+RF-T-l581,x,Th,°C,232.6,231.84,233.35,plot estimate
+RF-T-l581,y,Salinity,wt% NaCl eq.,1.741,1.7184,1.763,plot estimate
+RF-T-l587,x,Th,°C,227,226.21,227.73,plot estimate
+RF-T-l587,y,Salinity,wt% NaCl eq.,2.071,2.0485,2.0931,plot estimate
+RF-T-l593,x,Th,°C,225.5,224.72,226.23,plot estimate
+RF-T-l593,y,Salinity,wt% NaCl eq.,2.071,2.0485,2.0931,plot estimate
+RF-T-l599,x,Th,°C,225.3,224.57,226.09,plot estimate
+RF-T-l599,y,Salinity,wt% NaCl eq.,2.071,2.0485,2.0931,plot estimate
+RF-T-l605,x,Th,°C,227.7,226.93,228.44,plot estimate
+RF-T-l605,y,Salinity,wt% NaCl eq.,1.911,1.8887,1.9333,plot estimate
+RF-T-l611,x,Th,°C,227.6,226.85,228.37,plot estimate
+RF-T-l611,y,Salinity,wt% NaCl eq.,2.239,2.2166,2.2613,plot estimate
+RF-T-l617,x,Th,°C,241,240.25,241.76,plot estimate
+RF-T-l617,y,Salinity,wt% NaCl eq.,2.409,2.3869,2.4315,plot estimate
+RF-T-l623,x,Th,°C,198,197.22,198.73,plot estimate
+RF-T-l623,y,Salinity,wt% NaCl eq.,2.071,2.0485,2.0931,plot estimate
+RF-T-l629,x,Th,°C,227.3,226.57,228.08,plot estimate
+RF-T-l629,y,Salinity,wt% NaCl eq.,2.071,2.0485,2.0931,plot estimate
+RF-T-l635,x,Th,°C,228.6,227.85,229.37,plot estimate
+RF-T-l635,y,Salinity,wt% NaCl eq.,2.071,2.0485,2.0931,plot estimate
+RF-T-l641,x,Th,°C,213.4,212.68,214.19,plot estimate
+RF-T-l641,y,Salinity,wt% NaCl eq.,1.741,1.7184,1.763,plot estimate
+RF-T-l647,x,Th,°C,208.5,207.76,209.28,plot estimate
+RF-T-l647,y,Salinity,wt% NaCl eq.,1.741,1.7184,1.763,plot estimate
+RF-T-l653,x,Th,°C,210.5,209.76,211.27,plot estimate
+RF-T-l653,y,Salinity,wt% NaCl eq.,1.741,1.7184,1.763,plot estimate
+RF-T-l659,x,Th,°C,210.1,209.33,210.84,plot estimate
+RF-T-l659,y,Salinity,wt% NaCl eq.,1.741,1.7184,1.763,plot estimate
+RF-T-l665,x,Th,°C,204.2,203.42,204.93,plot estimate
+RF-T-l665,y,Salinity,wt% NaCl eq.,2.071,2.0485,2.0931,plot estimate
+RF-T-l671,x,Th,°C,228.6,227.85,229.37,plot estimate
+RF-T-l671,y,Salinity,wt% NaCl eq.,1.741,1.7184,1.763,plot estimate
+RF-T-l677,x,Th,°C,238.6,237.82,239.34,plot estimate
+RF-T-l677,y,Salinity,wt% NaCl eq.,1.741,1.7184,1.763,plot estimate
+RF-T-l683,x,Th,°C,240.8,240.03,241.55,plot estimate
+RF-T-l683,y,Salinity,wt% NaCl eq.,2.071,2.0485,2.0931,plot estimate
+RF-T-l689,x,Th,°C,240.4,239.68,241.19,plot estimate
+RF-T-l689,y,Salinity,wt% NaCl eq.,2.071,2.0485,2.0931,plot estimate
+RF-T-l695,x,Th,°C,237.1,236.33,237.84,plot estimate
+RF-T-l695,y,Salinity,wt% NaCl eq.,1.911,1.8887,1.9333,plot estimate
+RF-K-r427,x,Na,ppm,1.96e+04,19417,19786,plot estimate
+RF-K-r427,y,K,ppm,2272,2214.3,2331.9,plot estimate
+RF-K-r429,x,Na,ppm,1.828e+04,18109,18453,plot estimate
+RF-K-r429,y,K,ppm,3272,3188.1,3357.3,plot estimate
+RF-K-r431,x,Na,ppm,1.684e+04,16682,16999,plot estimate
+RF-K-r431,y,K,ppm,1.027e+04,10013,10544,plot estimate
+RF-K-r433,x,Na,ppm,2.111e+04,20911,21308,plot estimate
+RF-K-r433,y,K,ppm,2012,1961,2065.1,plot estimate
+RF-K-r435,x,Na,ppm,3126,3096.9,3155.8,plot estimate
+RF-K-r435,y,K,ppm,889.5,866.83,912.83,plot estimate
+RF-K-r437,x,Na,ppm,1731,1714.5,1747,plot estimate
+RF-K-r437,y,K,ppm,2727,2657,2798,plot estimate
+RF-K-c414,x,Na,ppm,7901,7826.6,7975.3,plot estimate
+RF-K-c414,y,K,ppm,644.7,628.24,661.58,plot estimate
+RF-K-c416,x,Na,ppm,8286,8208.7,8364.7,plot estimate
+RF-K-c416,y,K,ppm,1396,1360.5,1432.7,plot estimate
+RF-K-c418,x,Na,ppm,3855,3819.1,3891.6,plot estimate
+RF-K-c418,y,K,ppm,736.9,718.06,756.16,plot estimate
+RF-K-c420,x,Na,ppm,3731,3696.4,3766.6,plot estimate
+RF-K-c420,y,K,ppm,1063,1036.3,1091.3,plot estimate
+RF-K-c422,x,Na,ppm,4452,4410,4493.8,plot estimate
+RF-K-c422,y,K,ppm,923.7,900.1,947.87,plot estimate
+RF-K-c424,x,Na,ppm,5585,5532.8,5638,plot estimate
+RF-K-c424,y,K,ppm,1580,1539.9,1621.6,plot estimate
+RF-K-c426,x,Na,ppm,4765,4720.1,4809.7,plot estimate
+RF-K-c426,y,K,ppm,1981,1930.3,2032.8,plot estimate
+RF-K-c428,x,Na,ppm,4551,4508.4,4594.1,plot estimate
+RF-K-c428,y,K,ppm,665.4,648.4,682.81,plot estimate
+RF-K-c430,x,Na,ppm,1160,1149,1170.8,plot estimate
+RF-K-c430,y,K,ppm,579.3,564.53,594.48,plot estimate
+RF-K-c432,x,Na,ppm,1143,1131.8,1153.4,plot estimate
+RF-K-c432,y,K,ppm,623.1,607.22,639.44,plot estimate
+RF-K-c434,x,Na,ppm,1147,1135.9,1157.4,plot estimate
+RF-K-c434,y,K,ppm,614.1,598.43,630.19,plot estimate
+RF-K-c436,x,Na,ppm,1.967e+04,19485,19855,plot estimate
+RF-K-c436,y,K,ppm,2713,2644.1,2784.4,plot estimate
+RF-K-c438,x,Na,ppm,2.041e+04,20221,20605,plot estimate
+RF-K-c438,y,K,ppm,2295,2236,2354.7,plot estimate
+RF-K-c440,x,Na,ppm,2e+04,19815,20191,plot estimate
+RF-K-c440,y,K,ppm,1813,1766.5,1860.2,plot estimate
+RF-K-c442,x,Na,ppm,1.717e+04,17009,17332,plot estimate
+RF-K-c442,y,K,ppm,9391,9151.5,9637.2,plot estimate
+RF-K-c444,x,Na,ppm,1.054e+04,10440,10639,plot estimate
+RF-K-c444,y,K,ppm,2317,2257.8,2377.7,plot estimate
+RF-K-l817,x,Na,ppm,5725,5671.2,5779,plot estimate
+RF-K-l817,y,K,ppm,1207,1175.9,1238.3,plot estimate
+RF-K-l821,x,Na,ppm,5136,5087.8,5184.4,plot estimate
+RF-K-l821,y,K,ppm,988.7,963.46,1014.6,plot estimate
+RF-K-l825,x,Na,ppm,3669,3634.9,3704,plot estimate
+RF-K-l825,y,K,ppm,696.8,679.02,715.05,plot estimate
+RF-K-l829,x,Na,ppm,3209,3178.6,3239,plot estimate
+RF-K-l829,y,K,ppm,673.5,656.32,691.15,plot estimate
+RF-K-l833,x,Na,ppm,3872,3836,3908.9,plot estimate
+RF-K-l833,y,K,ppm,685.1,667.58,703.01,plot estimate
+RF-K-l837,x,Na,ppm,3828,3792.2,3864.3,plot estimate
+RF-K-l837,y,K,ppm,810.1,789.41,831.3,plot estimate
+RF-K-l841,x,Na,ppm,3825,3788.9,3860.9,plot estimate
+RF-K-l841,y,K,ppm,814,793.27,835.37,plot estimate
+RF-K-l845,x,Na,ppm,3209,3178.6,3239,plot estimate
+RF-K-l845,y,K,ppm,678.4,661.12,696.2,plot estimate
+RF-K-l849,x,Na,ppm,3089,3060.3,3118.4,plot estimate
+RF-K-l849,y,K,ppm,991.1,965.8,1017.1,plot estimate
+RF-K-l853,x,Na,ppm,4389,4348.1,4430.7,plot estimate
+RF-K-l853,y,K,ppm,1095,1067,1123.6,plot estimate
+RF-K-l857,x,Na,ppm,4358,4317.5,4399.6,plot estimate
+RF-K-l857,y,K,ppm,1175,1144.9,1205.6,plot estimate
+RF-K-l861,x,Na,ppm,4997,4950.5,5044.5,plot estimate
+RF-K-l861,y,K,ppm,1363,1327.8,1398.3,plot estimate
+RF-K-l865,x,Na,ppm,4385,4344.3,4426.8,plot estimate
+RF-K-l865,y,K,ppm,1084,1056.7,1112.7,plot estimate
+RF-K-l869,x,Na,ppm,4389,4348.1,4430.7,plot estimate
+RF-K-l869,y,K,ppm,1033,1006.6,1060,plot estimate
+RF-K-l873,x,Na,ppm,5811,5756.9,5866.3,plot estimate
+RF-K-l873,y,K,ppm,976.8,951.85,1002.4,plot estimate
+RF-K-l879,x,Na,ppm,5978,5921.8,6034.3,plot estimate
+RF-K-l879,y,K,ppm,2309,2249.7,2369,plot estimate
+RF-K-l885,x,Na,ppm,3119,3090.1,3148.8,plot estimate
+RF-K-l885,y,K,ppm,8147,7939.1,8360.4,plot estimate
+RF-K-l891,x,Na,ppm,5649,5596.6,5702.9,plot estimate
+RF-K-l891,y,K,ppm,3189,3107.9,3272.8,plot estimate
+RF-K-l897,x,Na,ppm,5776,5721.5,5830.2,plot estimate
+RF-K-l897,y,K,ppm,1074,1046.5,1102,plot estimate
+RF-K-l903,x,Na,ppm,5806,5751.9,5861.2,plot estimate
+RF-K-l903,y,K,ppm,991.1,965.83,1017.1,plot estimate
+RF-K-l909,x,Na,ppm,6236,6178,6295.4,plot estimate
+RF-K-l909,y,K,ppm,1619,1577.8,1661.5,plot estimate
+RF-K-l915,x,Na,ppm,6381,6321.4,6441.5,plot estimate
+RF-K-l915,y,K,ppm,1242,1210.7,1274.9,plot estimate
+RF-K-l921,x,Na,ppm,7755,7682.8,7828.8,plot estimate
+RF-K-l921,y,K,ppm,1030,1004.1,1057.4,plot estimate
+RF-K-l927,x,Na,ppm,6204,6145.4,6262.2,plot estimate
+RF-K-l927,y,K,ppm,1712,1668.5,1757,plot estimate
+RF-K-l933,x,Na,ppm,6253,6194.4,6312.1,plot estimate
+RF-K-l933,y,K,ppm,1580,1539.9,1621.6,plot estimate
+RF-K-l939,x,Na,ppm,6409,6349.4,6470,plot estimate
+RF-K-l939,y,K,ppm,1163,1133.8,1193.9,plot estimate
+RM-T-r647,x,Th,°C,193,192.28,193.67,plot estimate
+RM-T-r647,y,Salinity,wt% NaCl eq.,0.8842,0.81044,0.95805,plot estimate
+RM-T-r649,x,Th,°C,208,207.3,208.7,plot estimate
+RM-T-r649,y,Salinity,wt% NaCl eq.,0.8842,0.81044,0.95805,plot estimate
+RM-T-r651,x,Th,°C,255.7,254.99,256.38,plot estimate
+RM-T-r651,y,Salinity,wt% NaCl eq.,0.5362,0.46237,0.60997,plot estimate
+RM-T-r653,x,Th,°C,251.7,250.98,252.37,plot estimate
+RM-T-r653,y,Salinity,wt% NaCl eq.,0.5362,0.46237,0.60997,plot estimate
+RM-T-r655,x,Th,°C,250.7,249.98,251.37,plot estimate
+RM-T-r655,y,Salinity,wt% NaCl eq.,0.5362,0.46237,0.60997,plot estimate
+RM-T-r657,x,Th,°C,200,199.32,200.72,plot estimate
+RM-T-r657,y,Salinity,wt% NaCl eq.,0.1811,0.10726,0.25487,plot estimate
+RM-T-r659,x,Th,°C,200,199.32,200.72,plot estimate
+RM-T-r659,y,Salinity,wt% NaCl eq.,0.1811,0.10726,0.25487,plot estimate
+RM-T-r661,x,Th,°C,202,201.33,202.72,plot estimate
+RM-T-r661,y,Salinity,wt% NaCl eq.,0.1811,0.10726,0.25487,plot estimate
+RM-T-r663,x,Th,°C,210,209.27,210.67,plot estimate
+RM-T-r663,y,Salinity,wt% NaCl eq.,0.1811,0.10726,0.25487,plot estimate
+RM-T-r665,x,Th,°C,185,184.3,185.69,plot estimate
+RM-T-r665,y,Salinity,wt% NaCl eq.,0.1811,0.10726,0.25487,plot estimate
+RM-T-r667,x,Th,°C,186,185.3,186.69,plot estimate
+RM-T-r667,y,Salinity,wt% NaCl eq.,0.003506,0,0.077307,plot estimate
+RM-T-r669,x,Th,°C,246,245.34,246.73,plot estimate
+RM-T-r669,y,Salinity,wt% NaCl eq.,0.1811,0.10726,0.25487,plot estimate
+RM-T-r671,x,Th,°C,237,236.32,237.71,plot estimate
+RM-T-r671,y,Salinity,wt% NaCl eq.,0.003506,0,0.077307,plot estimate
+RM-T-r673,x,Th,°C,192,191.31,192.7,plot estimate
+RM-T-r673,y,Salinity,wt% NaCl eq.,0.003506,0,0.077307,plot estimate
+RM-T-r675,x,Th,°C,198,197.29,198.68,plot estimate
+RM-T-r675,y,Salinity,wt% NaCl eq.,1.403,1.3289,1.4765,plot estimate
+RM-T-r677,x,Th,°C,208.9,208.24,209.63,plot estimate
+RM-T-r677,y,Salinity,wt% NaCl eq.,1.403,1.3289,1.4765,plot estimate
+RM-T-r679,x,Th,°C,249.9,249.24,250.63,plot estimate
+RM-T-r679,y,Salinity,wt% NaCl eq.,1.403,1.3289,1.4765,plot estimate
+RM-T-r681,x,Th,°C,245,244.3,245.69,plot estimate
+RM-T-r681,y,Salinity,wt% NaCl eq.,1.403,1.3289,1.4765,plot estimate
+RM-T-r683,x,Th,°C,253.7,252.98,254.37,plot estimate
+RM-T-r683,y,Salinity,wt% NaCl eq.,2.574,2.5007,2.6483,plot estimate
+RM-T-r685,x,Th,°C,259.7,258.99,260.38,plot estimate
+RM-T-r685,y,Salinity,wt% NaCl eq.,2.574,2.5007,2.6483,plot estimate
+RM-T-r687,x,Th,°C,251.7,250.98,252.37,plot estimate
+RM-T-r687,y,Salinity,wt% NaCl eq.,2.738,2.664,2.8116,plot estimate
+RM-T-r689,x,Th,°C,252.7,251.98,253.37,plot estimate
+RM-T-r689,y,Salinity,wt% NaCl eq.,3.555,3.4809,3.6285,plot estimate
+RM-T-r691,x,Th,°C,260.7,259.99,261.39,plot estimate
+RM-T-r691,y,Salinity,wt% NaCl eq.,2.901,2.8275,2.9751,plot estimate
+RM-T-r693,x,Th,°C,248,247.27,248.66,plot estimate
+RM-T-r693,y,Salinity,wt% NaCl eq.,3.391,3.3175,3.4651,plot estimate
+RM-T-r695,x,Th,°C,250,249.28,250.67,plot estimate
+RM-T-r695,y,Salinity,wt% NaCl eq.,3.391,3.3175,3.4651,plot estimate
+RM-T-r697,x,Th,°C,250,249.28,250.67,plot estimate
+RM-T-r697,y,Salinity,wt% NaCl eq.,3.065,2.9908,3.1384,plot estimate
+RM-T-r699,x,Th,°C,256,255.29,256.68,plot estimate
+RM-T-r699,y,Salinity,wt% NaCl eq.,1.907,1.8331,1.9807,plot estimate
+RM-T-r701,x,Th,°C,224,223.26,224.66,plot estimate
+RM-T-r701,y,Salinity,wt% NaCl eq.,0.8842,0.81044,0.95805,plot estimate
+RM-T-r703,x,Th,°C,207,206.3,207.69,plot estimate
+RM-T-r703,y,Salinity,wt% NaCl eq.,1.055,0.98082,1.1284,plot estimate
+RM-T-r705,x,Th,°C,241.7,241.03,242.42,plot estimate
+RM-T-r705,y,Salinity,wt% NaCl eq.,3.065,2.9908,3.1384,plot estimate
+RM-T-r707,x,Th,°C,239.7,239.03,240.42,plot estimate
+RM-T-r707,y,Salinity,wt% NaCl eq.,3.555,3.4809,3.6285,plot estimate
+RM-T-r709,x,Th,°C,240.7,240.03,241.42,plot estimate
+RM-T-r709,y,Salinity,wt% NaCl eq.,3.555,3.4809,3.6285,plot estimate
+RM-T-r711,x,Th,°C,243.7,243.03,244.42,plot estimate
+RM-T-r711,y,Salinity,wt% NaCl eq.,3.391,3.3175,3.4651,plot estimate
+RM-T-r713,x,Th,°C,239.7,239.03,240.42,plot estimate
+RM-T-r713,y,Salinity,wt% NaCl eq.,1.907,1.8331,1.9807,plot estimate
+RM-T-r715,x,Th,°C,238.7,238.02,239.42,plot estimate
+RM-T-r715,y,Salinity,wt% NaCl eq.,3.555,3.4809,3.6285,plot estimate
+RM-T-r717,x,Th,°C,245.7,245.04,246.43,plot estimate
+RM-T-r717,y,Salinity,wt% NaCl eq.,3.065,2.9908,3.1384,plot estimate
+RM-T-r719,x,Th,°C,246.7,246.04,247.43,plot estimate
+RM-T-r719,y,Salinity,wt% NaCl eq.,3.065,2.9908,3.1384,plot estimate
+RM-T-r721,x,Th,°C,245.7,245.04,246.43,plot estimate
+RM-T-r721,y,Salinity,wt% NaCl eq.,3.228,3.1542,3.3018,plot estimate
+RM-T-r723,x,Th,°C,248.7,247.97,249.37,plot estimate
+RM-T-r723,y,Salinity,wt% NaCl eq.,3.065,2.9908,3.1384,plot estimate
+RM-T-r725,x,Th,°C,245.7,245.04,246.43,plot estimate
+RM-T-r725,y,Salinity,wt% NaCl eq.,3.391,3.3175,3.4651,plot estimate
+RM-T-r727,x,Th,°C,245.7,245.04,246.43,plot estimate
+RM-T-r727,y,Salinity,wt% NaCl eq.,3.555,3.4809,3.6285,plot estimate
+RM-T-r729,x,Th,°C,246.7,246.04,247.43,plot estimate
+RM-T-r729,y,Salinity,wt% NaCl eq.,3.065,2.9908,3.1384,plot estimate
+RM-T-r731,x,Th,°C,241,240.33,241.72,plot estimate
+RM-T-r731,y,Salinity,wt% NaCl eq.,4.187,4.113,4.2606,plot estimate
+RM-T-r733,x,Th,°C,233,232.31,233.7,plot estimate
+RM-T-r733,y,Salinity,wt% NaCl eq.,3.228,3.1542,3.3018,plot estimate
+RM-T-r735,x,Th,°C,248,247.27,248.66,plot estimate
+RM-T-r735,y,Salinity,wt% NaCl eq.,2.574,2.5007,2.6483,plot estimate
+RM-T-r737,x,Th,°C,248,247.27,248.66,plot estimate
+RM-T-r737,y,Salinity,wt% NaCl eq.,2.738,2.664,2.8116,plot estimate
+RM-T-r739,x,Th,°C,254,253.28,254.68,plot estimate
+RM-T-r739,y,Salinity,wt% NaCl eq.,1.907,1.8331,1.9807,plot estimate
+RM-T-r741,x,Th,°C,254,253.28,254.68,plot estimate
+RM-T-r741,y,Salinity,wt% NaCl eq.,1.907,1.8331,1.9807,plot estimate
+RM-T-r743,x,Th,°C,350,349.28,350.67,plot estimate
+RM-T-r743,y,Salinity,wt% NaCl eq.,5.415,5.3417,5.4893,plot estimate
+RM-T-r745,x,Th,°C,352,351.28,352.68,plot estimate
+RM-T-r745,y,Salinity,wt% NaCl eq.,5.415,5.3417,5.4893,plot estimate
+RM-T-r747,x,Th,°C,350,349.28,350.67,plot estimate
+RM-T-r747,y,Salinity,wt% NaCl eq.,5.565,5.4908,5.6384,plot estimate
+RM-T-r749,x,Th,°C,349,348.28,349.67,plot estimate
+RM-T-r749,y,Salinity,wt% NaCl eq.,5.11,5.0363,5.1839,plot estimate
+RM-T-r751,x,Th,°C,351,350.28,351.67,plot estimate
+RM-T-r751,y,Salinity,wt% NaCl eq.,5.266,5.1925,5.3401,plot estimate
+RM-T-r753,x,Th,°C,349,348.28,349.67,plot estimate
+RM-T-r753,y,Salinity,wt% NaCl eq.,4.656,4.5817,4.7293,plot estimate
+RM-T-r755,x,Th,°C,267.7,267.01,268.4,plot estimate
+RM-T-r755,y,Salinity,wt% NaCl eq.,1.907,1.8331,1.9807,plot estimate
+RM-T-r757,x,Th,°C,254.7,253.98,255.38,plot estimate
+RM-T-r757,y,Salinity,wt% NaCl eq.,2.077,2.0036,2.1512,plot estimate
+RM-T-r759,x,Th,°C,260.7,259.99,261.39,plot estimate
+RM-T-r759,y,Salinity,wt% NaCl eq.,1.907,1.8331,1.9807,plot estimate
+RM-T-r761,x,Th,°C,258.7,257.99,259.38,plot estimate
+RM-T-r761,y,Salinity,wt% NaCl eq.,2.077,2.0036,2.1512,plot estimate
+RM-T-r763,x,Th,°C,268,267.31,268.7,plot estimate
+RM-T-r763,y,Salinity,wt% NaCl eq.,1.907,1.8331,1.9807,plot estimate
+RM-T-r765,x,Th,°C,265,264.3,265.69,plot estimate
+RM-T-r765,y,Salinity,wt% NaCl eq.,1.907,1.8331,1.9807,plot estimate
+RM-T-r767,x,Th,°C,251.9,251.25,252.64,plot estimate
+RM-T-r767,y,Salinity,wt% NaCl eq.,1.907,1.8331,1.9807,plot estimate
+RM-T-r769,x,Th,°C,253.9,253.25,254.64,plot estimate
+RM-T-r769,y,Salinity,wt% NaCl eq.,1.907,1.8331,1.9807,plot estimate
+RM-T-r771,x,Th,°C,252.9,252.25,253.64,plot estimate
+RM-T-r771,y,Salinity,wt% NaCl eq.,1.907,1.8331,1.9807,plot estimate
+RM-T-r773,x,Th,°C,432.7,432.02,433.41,plot estimate
+RM-T-r773,y,Salinity,wt% NaCl eq.,8.008,7.934,8.0816,plot estimate
+RM-T-r775,x,Th,°C,432.7,432.02,433.41,plot estimate
+RM-T-r775,y,Salinity,wt% NaCl eq.,7.589,7.515,7.6626,plot estimate
+RM-T-r777,x,Th,°C,431.7,431.02,432.41,plot estimate
+RM-T-r777,y,Salinity,wt% NaCl eq.,7.731,7.6571,7.8047,plot estimate
+RM-T-r779,x,Th,°C,389.7,389.02,390.41,plot estimate
+RM-T-r779,y,Salinity,wt% NaCl eq.,13.73,13.651,13.799,plot estimate
+RM-T-r781,x,Th,°C,425.7,425.01,426.4,plot estimate
+RM-T-r781,y,Salinity,wt% NaCl eq.,7.17,7.0959,7.2435,plot estimate
+RM-T-r783,x,Th,°C,442.7,441.97,443.36,plot estimate
+RM-T-r783,y,Salinity,wt% NaCl eq.,7.731,7.6571,7.8047,plot estimate
+RM-T-r785,x,Th,°C,450,449.29,450.68,plot estimate
+RM-T-r785,y,Salinity,wt% NaCl eq.,10.74,10.661,10.809,plot estimate
+RM-T-r787,x,Th,°C,420,419.3,420.69,plot estimate
+RM-T-r787,y,Salinity,wt% NaCl eq.,10.11,10.036,10.184,plot estimate
+RM-T-r789,x,Th,°C,420,419.3,420.69,plot estimate
+RM-T-r789,y,Salinity,wt% NaCl eq.,10.11,10.036,10.184,plot estimate
+RM-T-r791,x,Th,°C,465,464.31,465.7,plot estimate
+RM-T-r791,y,Salinity,wt% NaCl eq.,9.989,9.9155,10.063,plot estimate
+RM-T-r793,x,Th,°C,405,404.28,405.67,plot estimate
+RM-T-r793,y,Salinity,wt% NaCl eq.,9.862,9.7878,9.9354,plot estimate
+RM-T-c1196,x,Th,°C,232,231.31,232.7,plot estimate
+RM-T-c1196,y,Salinity,wt% NaCl eq.,1.57,1.4958,1.6434,plot estimate
+RM-T-c1198,x,Th,°C,232,231.31,232.7,plot estimate
+RM-T-c1198,y,Salinity,wt% NaCl eq.,1.399,1.3253,1.4729,plot estimate
+RM-T-c1200,x,Th,°C,238,237.32,238.71,plot estimate
+RM-T-c1200,y,Salinity,wt% NaCl eq.,1.733,1.6591,1.8067,plot estimate
+RM-T-c1202,x,Th,°C,238,237.32,238.71,plot estimate
+RM-T-c1202,y,Salinity,wt% NaCl eq.,1.733,1.6591,1.8067,plot estimate
+RM-T-c1204,x,Th,°C,238,237.32,238.71,plot estimate
+RM-T-c1204,y,Salinity,wt% NaCl eq.,1.733,1.6591,1.8067,plot estimate
+RM-T-c1206,x,Th,°C,238,237.32,238.71,plot estimate
+RM-T-c1206,y,Salinity,wt% NaCl eq.,1.733,1.6591,1.8067,plot estimate
+RM-T-c1208,x,Th,°C,249,248.27,249.67,plot estimate
+RM-T-c1208,y,Salinity,wt% NaCl eq.,2.898,2.8239,2.9715,plot estimate
+RM-T-c1210,x,Th,°C,253,252.28,253.67,plot estimate
+RM-T-c1210,y,Salinity,wt% NaCl eq.,2.898,2.8239,2.9715,plot estimate
+RM-T-c1212,x,Th,°C,248,247.27,248.66,plot estimate
+RM-T-c1212,y,Salinity,wt% NaCl eq.,3.061,2.9873,3.1349,plot estimate
+RM-T-c1214,x,Th,°C,247.9,247.24,248.63,plot estimate
+RM-T-c1214,y,Salinity,wt% NaCl eq.,2.738,2.6641,2.8117,plot estimate
+RM-T-c1216,x,Th,°C,250.9,250.24,251.64,plot estimate
+RM-T-c1216,y,Salinity,wt% NaCl eq.,2.241,2.1669,2.3145,plot estimate
+RM-T-c1218,x,Th,°C,245,244.3,245.69,plot estimate
+RM-T-c1218,y,Salinity,wt% NaCl eq.,2.241,2.1669,2.3145,plot estimate
+RM-T-c1220,x,Th,°C,249.9,249.24,250.63,plot estimate
+RM-T-c1220,y,Salinity,wt% NaCl eq.,2.241,2.1669,2.3145,plot estimate
+RM-T-c1222,x,Th,°C,195,194.32,195.71,plot estimate
+RM-T-c1222,y,Salinity,wt% NaCl eq.,0.3551,0.2813,0.42891,plot estimate
+RM-T-c1224,x,Th,°C,248,247.27,248.66,plot estimate
+RM-T-c1224,y,Salinity,wt% NaCl eq.,2.074,2.0001,2.1477,plot estimate
+RM-T-c1226,x,Th,°C,251,250.28,251.67,plot estimate
+RM-T-c1226,y,Salinity,wt% NaCl eq.,2.074,2.0001,2.1477,plot estimate
+RM-T-c1228,x,Th,°C,232,231.31,232.7,plot estimate
+RM-T-c1228,y,Salinity,wt% NaCl eq.,0.5326,0.45882,0.60643,plot estimate
+RM-T-c1230,x,Th,°C,250,249.28,250.67,plot estimate
+RM-T-c1230,y,Salinity,wt% NaCl eq.,2.074,2.0001,2.1477,plot estimate
+RM-T-c1232,x,Th,°C,251,250.28,251.67,plot estimate
+RM-T-c1232,y,Salinity,wt% NaCl eq.,1.903,1.8296,1.9772,plot estimate
+RM-T-c1234,x,Th,°C,251,250.28,251.67,plot estimate
+RM-T-c1234,y,Salinity,wt% NaCl eq.,1.903,1.8296,1.9772,plot estimate
+RM-T-c1236,x,Th,°C,276,275.32,276.71,plot estimate
+RM-T-c1236,y,Salinity,wt% NaCl eq.,4.027,3.9532,4.1008,plot estimate
+RM-T-c1238,x,Th,°C,276,275.32,276.71,plot estimate
+RM-T-c1238,y,Salinity,wt% NaCl eq.,3.061,2.9873,3.1349,plot estimate
+RM-T-c1240,x,Th,°C,258,257.29,258.68,plot estimate
+RM-T-c1240,y,Salinity,wt% NaCl eq.,3.224,3.1506,3.2982,plot estimate
+RM-T-c1242,x,Th,°C,276,275.32,276.71,plot estimate
+RM-T-c1242,y,Salinity,wt% NaCl eq.,3.061,2.9873,3.1349,plot estimate
+RM-T-c1244,x,Th,°C,272,271.31,272.71,plot estimate
+RM-T-c1244,y,Salinity,wt% NaCl eq.,3.061,2.9873,3.1349,plot estimate
+RM-T-c1246,x,Th,°C,275,274.32,275.71,plot estimate
+RM-T-c1246,y,Salinity,wt% NaCl eq.,3.061,2.9873,3.1349,plot estimate
+RM-T-c1248,x,Th,°C,268,267.27,268.67,plot estimate
+RM-T-c1248,y,Salinity,wt% NaCl eq.,4.031,3.9567,4.1043,plot estimate
+RM-T-c1250,x,Th,°C,267,266.27,267.66,plot estimate
+RM-T-c1250,y,Salinity,wt% NaCl eq.,4.031,3.9567,4.1043,plot estimate
+RM-T-c1252,x,Th,°C,260,259.26,260.65,plot estimate
+RM-T-c1252,y,Salinity,wt% NaCl eq.,2.738,2.6641,2.8117,plot estimate
+RM-T-c1254,x,Th,°C,262,261.26,262.65,plot estimate
+RM-T-c1254,y,Salinity,wt% NaCl eq.,2.411,2.3374,2.485,plot estimate
+RM-T-c1256,x,Th,°C,261,260.26,261.65,plot estimate
+RM-T-c1256,y,Salinity,wt% NaCl eq.,2.411,2.3374,2.485,plot estimate
+RM-T-c1258,x,Th,°C,262,261.26,262.65,plot estimate
+RM-T-c1258,y,Salinity,wt% NaCl eq.,2.411,2.3374,2.485,plot estimate
+RM-T-c1260,x,Th,°C,251,250.28,251.67,plot estimate
+RM-T-c1260,y,Salinity,wt% NaCl eq.,2.237,2.1634,2.311,plot estimate
+RM-T-c1262,x,Th,°C,251,250.28,251.67,plot estimate
+RM-T-c1262,y,Salinity,wt% NaCl eq.,2.237,2.1634,2.311,plot estimate
+RM-T-c1264,x,Th,°C,238,237.32,238.71,plot estimate
+RM-T-c1264,y,Salinity,wt% NaCl eq.,2.571,2.4972,2.6448,plot estimate
+RM-T-c1266,x,Th,°C,238,237.32,238.71,plot estimate
+RM-T-c1266,y,Salinity,wt% NaCl eq.,2.237,2.1634,2.311,plot estimate
+RM-T-c1268,x,Th,°C,242,241.33,242.72,plot estimate
+RM-T-c1268,y,Salinity,wt% NaCl eq.,2.408,2.3338,2.4814,plot estimate
+RM-T-c1270,x,Th,°C,240,239.33,240.72,plot estimate
+RM-T-c1270,y,Salinity,wt% NaCl eq.,2.237,2.1634,2.311,plot estimate
+RM-T-c1272,x,Th,°C,205,204.33,205.72,plot estimate
+RM-T-c1272,y,Salinity,wt% NaCl eq.,0.1775,0.10368,0.25129,plot estimate
+RM-T-c1274,x,Th,°C,233,232.31,233.7,plot estimate
+RM-T-c1274,y,Salinity,wt% NaCl eq.,0.348,0.27417,0.42178,plot estimate
+RM-T-c1276,x,Th,°C,246,245.34,246.73,plot estimate
+RM-T-c1276,y,Salinity,wt% NaCl eq.,3.232,3.1577,3.3053,plot estimate
+RM-T-c1278,x,Th,°C,247,246.34,247.73,plot estimate
+RM-T-c1278,y,Salinity,wt% NaCl eq.,3.232,3.1577,3.3053,plot estimate
+RM-T-c1280,x,Th,°C,247,246.34,247.73,plot estimate
+RM-T-c1280,y,Salinity,wt% NaCl eq.,3.232,3.1577,3.3053,plot estimate
+RM-T-c1282,x,Th,°C,246,245.34,246.73,plot estimate
+RM-T-c1282,y,Salinity,wt% NaCl eq.,3.707,3.6335,3.7811,plot estimate
+RM-T-c1284,x,Th,°C,246,245.34,246.73,plot estimate
+RM-T-c1284,y,Salinity,wt% NaCl eq.,3.707,3.6335,3.7811,plot estimate
+RM-T-c1286,x,Th,°C,233,232.28,233.67,plot estimate
+RM-T-c1286,y,Salinity,wt% NaCl eq.,3.228,3.1542,3.3018,plot estimate
+RM-T-c1288,x,Th,°C,214.9,214.25,215.64,plot estimate
+RM-T-c1288,y,Salinity,wt% NaCl eq.,0.5362,0.46237,0.60998,plot estimate
+RM-T-c1290,x,Th,°C,215.9,215.25,216.64,plot estimate
+RM-T-c1290,y,Salinity,wt% NaCl eq.,0.5362,0.46237,0.60998,plot estimate
+RM-T-c1292,x,Th,°C,198,197.29,198.68,plot estimate
+RM-T-c1292,y,Salinity,wt% NaCl eq.,3.867,3.7933,3.9409,plot estimate
+RM-T-c1294,x,Th,°C,232,231.28,232.67,plot estimate
+RM-T-c1294,y,Salinity,wt% NaCl eq.,3.391,3.3175,3.4651,plot estimate
+RM-T-c1296,x,Th,°C,172.9,172.24,173.64,plot estimate
+RM-T-c1296,y,Salinity,wt% NaCl eq.,2.901,2.8274,2.9751,plot estimate
+RM-T-c1298,x,Th,°C,168,167.3,168.69,plot estimate
+RM-T-c1298,y,Salinity,wt% NaCl eq.,3.065,2.9908,3.1384,plot estimate
+RM-T-c1300,x,Th,°C,203,202.3,203.69,plot estimate
+RM-T-c1300,y,Salinity,wt% NaCl eq.,3.555,3.4809,3.6285,plot estimate
+RM-T-c1302,x,Th,°C,209.9,209.24,210.63,plot estimate
+RM-T-c1302,y,Salinity,wt% NaCl eq.,1.403,1.3288,1.4764,plot estimate
+RM-T-c1304,x,Th,°C,206,205.3,206.69,plot estimate
+RM-T-c1304,y,Salinity,wt% NaCl eq.,0.7066,0.63285,0.78045,plot estimate
+RM-T-c1306,x,Th,°C,235,234.28,235.67,plot estimate
+RM-T-c1306,y,Salinity,wt% NaCl eq.,2.241,2.1669,2.3145,plot estimate
+RM-T-c1308,x,Th,°C,215.9,215.25,216.64,plot estimate
+RM-T-c1308,y,Salinity,wt% NaCl eq.,3.391,3.3175,3.4651,plot estimate
+RM-T-c1310,x,Th,°C,347,346.31,347.7,plot estimate
+RM-T-c1310,y,Salinity,wt% NaCl eq.,4.957,4.8836,5.0312,plot estimate
+RM-T-c1312,x,Th,°C,347,346.31,347.7,plot estimate
+RM-T-c1312,y,Salinity,wt% NaCl eq.,4.801,4.7273,4.8749,plot estimate
+RM-T-c1314,x,Th,°C,347,346.31,347.7,plot estimate
+RM-T-c1314,y,Salinity,wt% NaCl eq.,4.957,4.8836,5.0312,plot estimate
+RM-T-c1316,x,Th,°C,347,346.31,347.7,plot estimate
+RM-T-c1316,y,Salinity,wt% NaCl eq.,4.957,4.8836,5.0312,plot estimate
+RM-T-c1318,x,Th,°C,356,355.32,356.72,plot estimate
+RM-T-c1318,y,Salinity,wt% NaCl eq.,6.591,6.5171,6.6647,plot estimate
+RM-T-c1320,x,Th,°C,359,358.33,359.72,plot estimate
+RM-T-c1320,y,Salinity,wt% NaCl eq.,7.308,7.2345,7.3821,plot estimate
+RM-T-c1322,x,Th,°C,358,357.33,358.72,plot estimate
+RM-T-c1322,y,Salinity,wt% NaCl eq.,6.591,6.5171,6.6647,plot estimate
+RM-T-c1324,x,Th,°C,362,361.34,362.73,plot estimate
+RM-T-c1324,y,Salinity,wt% NaCl eq.,7.45,7.3765,7.5241,plot estimate
+RM-T-c1326,x,Th,°C,268,267.27,268.67,plot estimate
+RM-T-c1326,y,Salinity,wt% NaCl eq.,2.07,1.9964,2.144,plot estimate
+RM-T-c1328,x,Th,°C,267,266.27,267.66,plot estimate
+RM-T-c1328,y,Salinity,wt% NaCl eq.,2.07,1.9964,2.144,plot estimate
+RM-T-c1330,x,Th,°C,268,267.27,268.67,plot estimate
+RM-T-c1330,y,Salinity,wt% NaCl eq.,2.241,2.1669,2.3145,plot estimate
+RM-T-c1332,x,Th,°C,267,266.27,267.66,plot estimate
+RM-T-c1332,y,Salinity,wt% NaCl eq.,2.07,1.9964,2.144,plot estimate
+RM-T-c1334,x,Th,°C,267,266.27,267.66,plot estimate
+RM-T-c1334,y,Salinity,wt% NaCl eq.,2.241,2.1669,2.3145,plot estimate
+RM-T-c1336,x,Th,°C,273,272.31,273.71,plot estimate
+RM-T-c1336,y,Salinity,wt% NaCl eq.,0.7031,0.62931,0.77691,plot estimate
+RM-T-c1338,x,Th,°C,247,246.34,247.73,plot estimate
+RM-T-c1338,y,Salinity,wt% NaCl eq.,1.903,1.8296,1.9772,plot estimate
+RM-T-c1340,x,Th,°C,260,259.29,260.68,plot estimate
+RM-T-c1340,y,Salinity,wt% NaCl eq.,0.1775,0.10368,0.25129,plot estimate
+RM-T-c1342,x,Th,°C,266,265.3,266.69,plot estimate
+RM-T-c1342,y,Salinity,wt% NaCl eq.,0.1775,0.10368,0.25129,plot estimate
+RM-T-c1344,x,Th,°C,200,199.29,200.68,plot estimate
+RM-T-c1344,y,Salinity,wt% NaCl eq.,1.225,1.1513,1.2989,plot estimate
+RM-T-c1346,x,Th,°C,204,203.3,204.69,plot estimate
+RM-T-c1346,y,Salinity,wt% NaCl eq.,1.225,1.1513,1.2989,plot estimate
+RM-T-c1348,x,Th,°C,203,202.3,203.69,plot estimate
+RM-T-c1348,y,Salinity,wt% NaCl eq.,1.225,1.1513,1.2989,plot estimate
+RM-T-c1350,x,Th,°C,201,200.29,201.68,plot estimate
+RM-T-c1350,y,Salinity,wt% NaCl eq.,1.225,1.1513,1.2989,plot estimate
+RM-T-c1352,x,Th,°C,203,202.3,203.69,plot estimate
+RM-T-c1352,y,Salinity,wt% NaCl eq.,1.225,1.1513,1.2989,plot estimate
+RM-T-c1354,x,Th,°C,203,202.3,203.69,plot estimate
+RM-T-c1354,y,Salinity,wt% NaCl eq.,1.225,1.1513,1.2989,plot estimate
+RM-T-c1356,x,Th,°C,203,202.3,203.69,plot estimate
+RM-T-c1356,y,Salinity,wt% NaCl eq.,1.225,1.1513,1.2989,plot estimate
+RM-T-c1358,x,Th,°C,425,424.31,425.7,plot estimate
+RM-T-c1358,y,Salinity,wt% NaCl eq.,13.93,13.861,14.008,plot estimate
+RM-T-c1360,x,Th,°C,261,260.29,261.69,plot estimate
+RM-T-c1360,y,Salinity,wt% NaCl eq.,15.47,15.395,15.543,plot estimate
+RM-T-c1362,x,Th,°C,425,424.31,425.7,plot estimate
+RM-T-c1362,y,Salinity,wt% NaCl eq.,13.18,13.108,13.256,plot estimate
+RM-T-c1364,x,Th,°C,422,421.3,422.7,plot estimate
+RM-T-c1364,y,Salinity,wt% NaCl eq.,14.15,14.074,14.221,plot estimate
+RM-T-c1366,x,Th,°C,224,223.3,224.69,plot estimate
+RM-T-c1366,y,Salinity,wt% NaCl eq.,15.77,15.693,15.841,plot estimate
+RM-T-c1368,x,Th,°C,423,422.31,423.7,plot estimate
+RM-T-c1368,y,Salinity,wt% NaCl eq.,14.15,14.074,14.221,plot estimate
+RM-T-c1370,x,Th,°C,425,424.31,425.7,plot estimate
+RM-T-c1370,y,Salinity,wt% NaCl eq.,14.46,14.386,14.534,plot estimate
+RM-T-c1372,x,Th,°C,425,424.31,425.7,plot estimate
+RM-T-c1372,y,Salinity,wt% NaCl eq.,14.36,14.287,14.435,plot estimate
+RM-T-c1374,x,Th,°C,239,238.32,239.71,plot estimate
+RM-T-c1374,y,Salinity,wt% NaCl eq.,15.96,15.885,16.033,plot estimate
+RM-T-l1527,x,Th,°C,237,236.32,237.71,plot estimate
+RM-T-l1527,y,Salinity,wt% NaCl eq.,1.399,1.3253,1.4729,plot estimate
+RM-T-l1531,x,Th,°C,234,233.32,234.71,plot estimate
+RM-T-l1531,y,Salinity,wt% NaCl eq.,1.222,1.1478,1.2954,plot estimate
+RM-T-l1535,x,Th,°C,234,233.32,234.71,plot estimate
+RM-T-l1535,y,Salinity,wt% NaCl eq.,1.222,1.1478,1.2954,plot estimate
+RM-T-l1539,x,Th,°C,242,241.33,242.72,plot estimate
+RM-T-l1539,y,Salinity,wt% NaCl eq.,1.051,0.97736,1.125,plot estimate
+RM-T-l1543,x,Th,°C,236,235.32,236.71,plot estimate
+RM-T-l1543,y,Salinity,wt% NaCl eq.,1.399,1.3253,1.4729,plot estimate
+RM-T-l1547,x,Th,°C,228,227.31,228.7,plot estimate
+RM-T-l1547,y,Salinity,wt% NaCl eq.,1.733,1.6591,1.8067,plot estimate
+RM-T-l1551,x,Th,°C,236,235.32,236.71,plot estimate
+RM-T-l1551,y,Salinity,wt% NaCl eq.,1.911,1.8367,1.9843,plot estimate
+RM-T-l1555,x,Th,°C,236,235.32,236.71,plot estimate
+RM-T-l1555,y,Salinity,wt% NaCl eq.,1.911,1.8367,1.9843,plot estimate
+RM-T-l1559,x,Th,°C,250,249.28,250.67,plot estimate
+RM-T-l1559,y,Salinity,wt% NaCl eq.,1.051,0.97735,1.125,plot estimate
+RM-T-l1565,x,Th,°C,264,263.3,264.69,plot estimate
+RM-T-l1565,y,Salinity,wt% NaCl eq.,1.051,0.97735,1.125,plot estimate
+RM-T-l1571,x,Th,°C,250,249.28,250.67,plot estimate
+RM-T-l1571,y,Salinity,wt% NaCl eq.,2.408,2.3338,2.4814,plot estimate
+RM-T-l1575,x,Th,°C,251,250.28,251.67,plot estimate
+RM-T-l1575,y,Salinity,wt% NaCl eq.,2.408,2.3338,2.4814,plot estimate
+RM-T-l1579,x,Th,°C,251,250.28,251.67,plot estimate
+RM-T-l1579,y,Salinity,wt% NaCl eq.,2.237,2.1634,2.311,plot estimate
+RM-T-l1583,x,Th,°C,246,245.34,246.73,plot estimate
+RM-T-l1583,y,Salinity,wt% NaCl eq.,2.067,1.993,2.1406,plot estimate
+RM-T-l1587,x,Th,°C,251,250.28,251.67,plot estimate
+RM-T-l1587,y,Salinity,wt% NaCl eq.,2.237,2.1634,2.311,plot estimate
+RM-T-l1591,x,Th,°C,250,249.28,250.67,plot estimate
+RM-T-l1591,y,Salinity,wt% NaCl eq.,1.911,1.8368,1.9844,plot estimate
+RM-T-l1595,x,Th,°C,251,250.28,251.67,plot estimate
+RM-T-l1595,y,Salinity,wt% NaCl eq.,1.911,1.8368,1.9844,plot estimate
+RM-T-l1599,x,Th,°C,251,250.28,251.67,plot estimate
+RM-T-l1599,y,Salinity,wt% NaCl eq.,1.911,1.8368,1.9844,plot estimate
+RM-T-l1603,x,Th,°C,251,250.28,251.67,plot estimate
+RM-T-l1603,y,Salinity,wt% NaCl eq.,2.571,2.4972,2.6448,plot estimate
+RM-T-l1607,x,Th,°C,252,251.28,252.67,plot estimate
+RM-T-l1607,y,Salinity,wt% NaCl eq.,2.571,2.4972,2.6448,plot estimate
+RM-T-l1611,x,Th,°C,252,251.28,252.67,plot estimate
+RM-T-l1611,y,Salinity,wt% NaCl eq.,2.571,2.4972,2.6448,plot estimate
+RM-T-l1615,x,Th,°C,251,250.28,251.67,plot estimate
+RM-T-l1615,y,Salinity,wt% NaCl eq.,2.571,2.4972,2.6448,plot estimate
+RM-T-l1619,x,Th,°C,251,250.28,251.67,plot estimate
+RM-T-l1619,y,Salinity,wt% NaCl eq.,2.571,2.4972,2.6448,plot estimate
+RM-T-l1623,x,Th,°C,251,250.28,251.67,plot estimate
+RM-T-l1623,y,Salinity,wt% NaCl eq.,2.571,2.4972,2.6448,plot estimate
+RM-T-l1627,x,Th,°C,251,250.28,251.67,plot estimate
+RM-T-l1627,y,Salinity,wt% NaCl eq.,2.571,2.4972,2.6448,plot estimate
+RM-T-l1631,x,Th,°C,251,250.28,251.67,plot estimate
+RM-T-l1631,y,Salinity,wt% NaCl eq.,2.571,2.4972,2.6448,plot estimate
+RM-T-l1635,x,Th,°C,268,267.31,268.7,plot estimate
+RM-T-l1635,y,Salinity,wt% NaCl eq.,2.408,2.3338,2.4814,plot estimate
+RM-T-l1639,x,Th,°C,261,260.29,261.69,plot estimate
+RM-T-l1639,y,Salinity,wt% NaCl eq.,2.408,2.3338,2.4814,plot estimate
+RM-T-l1643,x,Th,°C,261,260.29,261.69,plot estimate
+RM-T-l1643,y,Salinity,wt% NaCl eq.,2.408,2.3338,2.4814,plot estimate
+RM-T-l1647,x,Th,°C,262,261.3,262.69,plot estimate
+RM-T-l1647,y,Salinity,wt% NaCl eq.,2.074,2.0001,2.1477,plot estimate
+RM-T-l1651,x,Th,°C,264,263.3,264.69,plot estimate
+RM-T-l1651,y,Salinity,wt% NaCl eq.,2.074,2.0001,2.1477,plot estimate
+RM-T-l1655,x,Th,°C,268,267.31,268.7,plot estimate
+RM-T-l1655,y,Salinity,wt% NaCl eq.,2.237,2.1634,2.311,plot estimate
+RM-T-l1659,x,Th,°C,268,267.31,268.7,plot estimate
+RM-T-l1659,y,Salinity,wt% NaCl eq.,2.237,2.1634,2.311,plot estimate
+RM-T-l1663,x,Th,°C,262,261.3,262.69,plot estimate
+RM-T-l1663,y,Salinity,wt% NaCl eq.,2.237,2.1634,2.311,plot estimate
+RM-T-l1667,x,Th,°C,262,261.3,262.69,plot estimate
+RM-T-l1667,y,Salinity,wt% NaCl eq.,2.408,2.3338,2.4814,plot estimate
+RM-T-l1671,x,Th,°C,260,259.29,260.68,plot estimate
+RM-T-l1671,y,Salinity,wt% NaCl eq.,2.734,2.6606,2.8082,plot estimate
+RM-T-l1675,x,Th,°C,254,253.28,254.67,plot estimate
+RM-T-l1675,y,Salinity,wt% NaCl eq.,1.903,1.8296,1.9772,plot estimate
+RM-T-l1679,x,Th,°C,261,260.29,261.69,plot estimate
+RM-T-l1679,y,Salinity,wt% NaCl eq.,1.903,1.8296,1.9772,plot estimate
+RM-T-l1683,x,Th,°C,259,258.29,259.68,plot estimate
+RM-T-l1683,y,Salinity,wt% NaCl eq.,1.733,1.6592,1.8068,plot estimate
+RM-T-l1687,x,Th,°C,252,251.28,252.67,plot estimate
+RM-T-l1687,y,Salinity,wt% NaCl eq.,2.074,2.0001,2.1477,plot estimate
+RM-T-l1691,x,Th,°C,253,252.28,253.67,plot estimate
+RM-T-l1691,y,Salinity,wt% NaCl eq.,1.903,1.8296,1.9772,plot estimate
+RM-T-l1695,x,Th,°C,259,258.29,259.68,plot estimate
+RM-T-l1695,y,Salinity,wt% NaCl eq.,1.733,1.6592,1.8068,plot estimate
+RM-T-l1699,x,Th,°C,262,261.3,262.69,plot estimate
+RM-T-l1699,y,Salinity,wt% NaCl eq.,1.903,1.8296,1.9772,plot estimate
+RM-T-l1703,x,Th,°C,255,254.28,255.67,plot estimate
+RM-T-l1703,y,Salinity,wt% NaCl eq.,1.903,1.8296,1.9772,plot estimate
+RM-T-l1707,x,Th,°C,255,254.28,255.67,plot estimate
+RM-T-l1707,y,Salinity,wt% NaCl eq.,1.903,1.8296,1.9772,plot estimate
+RM-T-l1711,x,Th,°C,256,255.28,256.68,plot estimate
+RM-T-l1711,y,Salinity,wt% NaCl eq.,1.903,1.8296,1.9772,plot estimate
+RM-T-l1715,x,Th,°C,255,254.28,255.67,plot estimate
+RM-T-l1715,y,Salinity,wt% NaCl eq.,1.903,1.8296,1.9772,plot estimate
+RM-T-l1719,x,Th,°C,262,261.3,262.69,plot estimate
+RM-T-l1719,y,Salinity,wt% NaCl eq.,1.903,1.8296,1.9772,plot estimate
+RM-T-l1723,x,Th,°C,258,257.29,258.68,plot estimate
+RM-T-l1723,y,Salinity,wt% NaCl eq.,1.903,1.8296,1.9772,plot estimate
+RM-T-l1727,x,Th,°C,255,254.28,255.67,plot estimate
+RM-T-l1727,y,Salinity,wt% NaCl eq.,1.911,1.8368,1.9844,plot estimate
+RM-T-l1731,x,Th,°C,268,267.31,268.7,plot estimate
+RM-T-l1731,y,Salinity,wt% NaCl eq.,4.027,3.9532,4.1008,plot estimate
+RM-T-l1737,x,Th,°C,267,266.31,267.7,plot estimate
+RM-T-l1737,y,Salinity,wt% NaCl eq.,4.027,3.9532,4.1008,plot estimate
+RM-T-l1743,x,Th,°C,260,259.29,260.68,plot estimate
+RM-T-l1743,y,Salinity,wt% NaCl eq.,2.734,2.6605,2.8081,plot estimate
+RM-T-l1749,x,Th,°C,262,261.3,262.69,plot estimate
+RM-T-l1749,y,Salinity,wt% NaCl eq.,2.408,2.3338,2.4814,plot estimate
+RM-T-l1755,x,Th,°C,261,260.3,261.69,plot estimate
+RM-T-l1755,y,Salinity,wt% NaCl eq.,2.408,2.3338,2.4814,plot estimate
+RM-T-l1761,x,Th,°C,262,261.3,262.69,plot estimate
+RM-T-l1761,y,Salinity,wt% NaCl eq.,2.408,2.3338,2.4814,plot estimate
+RM-T-l1767,x,Th,°C,263,262.3,263.69,plot estimate
+RM-T-l1767,y,Salinity,wt% NaCl eq.,2.571,2.4972,2.6448,plot estimate
+RM-T-l1771,x,Th,°C,267,266.31,267.7,plot estimate
+RM-T-l1771,y,Salinity,wt% NaCl eq.,2.571,2.4972,2.6448,plot estimate
+RM-T-l1775,x,Th,°C,267,266.31,267.7,plot estimate
+RM-T-l1775,y,Salinity,wt% NaCl eq.,2.571,2.4972,2.6448,plot estimate
+RM-T-l1779,x,Th,°C,268,267.31,268.7,plot estimate
+RM-T-l1779,y,Salinity,wt% NaCl eq.,2.741,2.6676,2.8152,plot estimate
+RM-T-l1783,x,Th,°C,214,213.28,214.67,plot estimate
+RM-T-l1783,y,Salinity,wt% NaCl eq.,2.898,2.8239,2.9715,plot estimate
+RM-T-l1787,x,Th,°C,220,219.29,220.68,plot estimate
+RM-T-l1787,y,Salinity,wt% NaCl eq.,2.898,2.8239,2.9715,plot estimate
+RM-T-l1791,x,Th,°C,213,212.28,213.67,plot estimate
+RM-T-l1791,y,Salinity,wt% NaCl eq.,2.898,2.8239,2.9715,plot estimate
+RM-T-l1795,x,Th,°C,220,219.29,220.68,plot estimate
+RM-T-l1795,y,Salinity,wt% NaCl eq.,2.734,2.6605,2.8081,plot estimate
+RM-T-l1799,x,Th,°C,222,221.3,222.69,plot estimate
+RM-T-l1799,y,Salinity,wt% NaCl eq.,3.224,3.1506,3.2982,plot estimate
+RM-T-l1803,x,Th,°C,212,211.28,212.67,plot estimate
+RM-T-l1803,y,Salinity,wt% NaCl eq.,2.898,2.8239,2.9715,plot estimate
+RM-T-l1807,x,Th,°C,229,228.31,229.7,plot estimate
+RM-T-l1807,y,Salinity,wt% NaCl eq.,3.388,3.3139,3.4615,plot estimate
+RM-T-l1811,x,Th,°C,229,228.31,229.7,plot estimate
+RM-T-l1811,y,Salinity,wt% NaCl eq.,2.898,2.8239,2.9715,plot estimate
+RM-T-l1815,x,Th,°C,227,226.3,227.7,plot estimate
+RM-T-l1815,y,Salinity,wt% NaCl eq.,3.388,3.3139,3.4615,plot estimate
+RM-T-l1819,x,Th,°C,225,224.3,225.69,plot estimate
+RM-T-l1819,y,Salinity,wt% NaCl eq.,2.898,2.8239,2.9715,plot estimate
+RM-T-l1823,x,Th,°C,230,229.31,230.7,plot estimate
+RM-T-l1823,y,Salinity,wt% NaCl eq.,2.898,2.8239,2.9715,plot estimate
+RM-T-l1827,x,Th,°C,225,224.3,225.69,plot estimate
+RM-T-l1827,y,Salinity,wt% NaCl eq.,2.237,2.1633,2.3109,plot estimate
+RM-T-l1833,x,Th,°C,219,218.29,219.68,plot estimate
+RM-T-l1833,y,Salinity,wt% NaCl eq.,2.408,2.3338,2.4814,plot estimate
+RM-T-l1839,x,Th,°C,231,230.31,231.7,plot estimate
+RM-T-l1839,y,Salinity,wt% NaCl eq.,2.734,2.6605,2.8081,plot estimate
+RM-T-l1845,x,Th,°C,227,226.3,227.69,plot estimate
+RM-T-l1845,y,Salinity,wt% NaCl eq.,2.571,2.4971,2.6448,plot estimate
+RM-T-l1851,x,Th,°C,227,226.3,227.69,plot estimate
+RM-T-l1851,y,Salinity,wt% NaCl eq.,2.571,2.4971,2.6448,plot estimate
+RM-T-l1857,x,Th,°C,216,215.28,216.67,plot estimate
+RM-T-l1857,y,Salinity,wt% NaCl eq.,1.57,1.4957,1.6433,plot estimate
+RM-T-l1863,x,Th,°C,193,192.31,193.7,plot estimate
+RM-T-l1863,y,Salinity,wt% NaCl eq.,2.898,2.8239,2.9715,plot estimate
+RM-T-l1869,x,Th,°C,191,190.31,191.7,plot estimate
+RM-T-l1869,y,Salinity,wt% NaCl eq.,2.898,2.8239,2.9715,plot estimate
+RM-T-l1875,x,Th,°C,243,242.33,243.72,plot estimate
+RM-T-l1875,y,Salinity,wt% NaCl eq.,2.734,2.6605,2.8081,plot estimate
+RM-T-l1881,x,Th,°C,246,245.34,246.73,plot estimate
+RM-T-l1881,y,Salinity,wt% NaCl eq.,2.734,2.6605,2.8081,plot estimate
+RM-T-l1887,x,Th,°C,213,212.28,213.67,plot estimate
+RM-T-l1887,y,Salinity,wt% NaCl eq.,2.734,2.6605,2.8081,plot estimate
+RM-T-l1893,x,Th,°C,219,218.29,219.68,plot estimate
+RM-T-l1893,y,Salinity,wt% NaCl eq.,2.734,2.6605,2.8081,plot estimate
+RM-T-l1899,x,Th,°C,244,243.33,244.72,plot estimate
+RM-T-l1899,y,Salinity,wt% NaCl eq.,3.224,3.1506,3.2982,plot estimate
+RM-T-l1903,x,Th,°C,243,242.33,243.72,plot estimate
+RM-T-l1903,y,Salinity,wt% NaCl eq.,3.061,2.9873,3.1349,plot estimate
+RM-T-l1907,x,Th,°C,242,241.33,242.72,plot estimate
+RM-T-l1907,y,Salinity,wt% NaCl eq.,3.061,2.9873,3.1349,plot estimate
+RM-T-l1911,x,Th,°C,243,242.33,243.72,plot estimate
+RM-T-l1911,y,Salinity,wt% NaCl eq.,2.898,2.8239,2.9715,plot estimate
+RM-T-l1915,x,Th,°C,241,240.33,241.72,plot estimate
+RM-T-l1915,y,Salinity,wt% NaCl eq.,2.571,2.4971,2.6448,plot estimate
+RM-T-l1919,x,Th,°C,243,242.33,243.72,plot estimate
+RM-T-l1919,y,Salinity,wt% NaCl eq.,1.57,1.4957,1.6433,plot estimate
+RM-T-l1923,x,Th,°C,253,252.28,253.67,plot estimate
+RM-T-l1923,y,Salinity,wt% NaCl eq.,2.237,2.1633,2.3109,plot estimate
+RM-T-l1927,x,Th,°C,247,246.34,247.73,plot estimate
+RM-T-l1927,y,Salinity,wt% NaCl eq.,1.903,1.8295,1.9771,plot estimate
+RM-T-l1931,x,Th,°C,250,249.28,250.67,plot estimate
+RM-T-l1931,y,Salinity,wt% NaCl eq.,2.074,2,2.1476,plot estimate
+RM-T-l1935,x,Th,°C,247,246.34,247.73,plot estimate
+RM-T-l1935,y,Salinity,wt% NaCl eq.,2.237,2.1633,2.3109,plot estimate
+RM-T-l1939,x,Th,°C,239,238.33,239.72,plot estimate
+RM-T-l1939,y,Salinity,wt% NaCl eq.,3.224,3.1506,3.2982,plot estimate
+RM-T-l1943,x,Th,°C,244,243.33,244.72,plot estimate
+RM-T-l1943,y,Salinity,wt% NaCl eq.,3.551,3.4774,3.625,plot estimate
+RM-T-l1947,x,Th,°C,240,239.33,240.72,plot estimate
+RM-T-l1947,y,Salinity,wt% NaCl eq.,3.388,3.3139,3.4615,plot estimate
+RM-T-l1951,x,Th,°C,240,239.33,240.72,plot estimate
+RM-T-l1951,y,Salinity,wt% NaCl eq.,3.224,3.1506,3.2982,plot estimate
+RM-T-l1955,x,Th,°C,239,238.33,239.72,plot estimate
+RM-T-l1955,y,Salinity,wt% NaCl eq.,3.707,3.6336,3.7812,plot estimate
+RM-T-l1959,x,Th,°C,238,237.32,238.72,plot estimate
+RM-T-l1959,y,Salinity,wt% NaCl eq.,3.551,3.4774,3.625,plot estimate
+RM-T-l1963,x,Th,°C,242,241.33,242.72,plot estimate
+RM-T-l1963,y,Salinity,wt% NaCl eq.,3.224,3.1506,3.2982,plot estimate
+RM-T-l1967,x,Th,°C,243,242.33,243.72,plot estimate
+RM-T-l1967,y,Salinity,wt% NaCl eq.,3.061,2.9873,3.1349,plot estimate
+RM-T-l1971,x,Th,°C,229,228.31,229.7,plot estimate
+RM-T-l1971,y,Salinity,wt% NaCl eq.,2.898,2.8239,2.9715,plot estimate
+RM-T-l1975,x,Th,°C,237,236.32,237.71,plot estimate
+RM-T-l1975,y,Salinity,wt% NaCl eq.,3.061,2.9873,3.1349,plot estimate
+RM-T-l1979,x,Th,°C,238,237.32,238.71,plot estimate
+RM-T-l1979,y,Salinity,wt% NaCl eq.,3.061,2.9873,3.1349,plot estimate
+RM-T-l1983,x,Th,°C,230,229.31,230.7,plot estimate
+RM-T-l1983,y,Salinity,wt% NaCl eq.,1.733,1.6591,1.8067,plot estimate
+RM-T-l1987,x,Th,°C,231,230.31,231.7,plot estimate
+RM-T-l1987,y,Salinity,wt% NaCl eq.,1.399,1.3253,1.4729,plot estimate
+RM-T-l1991,x,Th,°C,233,232.31,233.7,plot estimate
+RM-T-l1991,y,Salinity,wt% NaCl eq.,1.399,1.3253,1.4729,plot estimate
+RM-T-l1995,x,Th,°C,234,233.32,234.71,plot estimate
+RM-T-l1995,y,Salinity,wt% NaCl eq.,1.733,1.6591,1.8067,plot estimate
+RM-T-l1999,x,Th,°C,233,232.31,233.7,plot estimate
+RM-T-l1999,y,Salinity,wt% NaCl eq.,1.399,1.3253,1.4729,plot estimate
+RM-T-l2003,x,Th,°C,233,232.31,233.7,plot estimate
+RM-T-l2003,y,Salinity,wt% NaCl eq.,1.399,1.3253,1.4729,plot estimate
+RM-T-l2007,x,Th,°C,233,232.31,233.7,plot estimate
+RM-T-l2007,y,Salinity,wt% NaCl eq.,1.57,1.4957,1.6433,plot estimate
+RM-T-l2011,x,Th,°C,242,241.33,242.72,plot estimate
+RM-T-l2011,y,Salinity,wt% NaCl eq.,0.8807,0.80687,0.95448,plot estimate
+RM-T-l2017,x,Th,°C,236,235.32,236.71,plot estimate
+RM-T-l2017,y,Salinity,wt% NaCl eq.,2.408,2.3338,2.4814,plot estimate
+RM-T-l2023,x,Th,°C,235,234.32,235.71,plot estimate
+RM-T-l2023,y,Salinity,wt% NaCl eq.,2.408,2.3338,2.4814,plot estimate
+RM-T-l2029,x,Th,°C,238,237.32,238.71,plot estimate
+RM-T-l2029,y,Salinity,wt% NaCl eq.,1.903,1.8295,1.9771,plot estimate
+RM-T-l2035,x,Th,°C,238,237.32,238.71,plot estimate
+RM-T-l2035,y,Salinity,wt% NaCl eq.,2.237,2.1633,2.3109,plot estimate
+RM-T-l2041,x,Th,°C,232,231.31,232.7,plot estimate
+RM-T-l2041,y,Salinity,wt% NaCl eq.,1.903,1.8295,1.9771,plot estimate
+RM-T-l2047,x,Th,°C,234,233.32,234.71,plot estimate
+RM-T-l2047,y,Salinity,wt% NaCl eq.,1.903,1.8295,1.9771,plot estimate
+RM-T-l2053,x,Th,°C,231,230.31,231.7,plot estimate
+RM-T-l2053,y,Salinity,wt% NaCl eq.,2.408,2.3338,2.4814,plot estimate
+RM-T-l2059,x,Th,°C,234,233.32,234.71,plot estimate
+RM-T-l2059,y,Salinity,wt% NaCl eq.,1.903,1.8295,1.9771,plot estimate
+RM-T-l2065,x,Th,°C,233,232.31,233.7,plot estimate
+RM-T-l2065,y,Salinity,wt% NaCl eq.,2.408,2.3338,2.4814,plot estimate
+RM-T-l2071,x,Th,°C,268,267.31,268.7,plot estimate
+RM-T-l2071,y,Salinity,wt% NaCl eq.,1.57,1.4957,1.6433,plot estimate
+RM-T-l2075,x,Th,°C,273,272.32,273.71,plot estimate
+RM-T-l2075,y,Salinity,wt% NaCl eq.,1.57,1.4957,1.6433,plot estimate
+RM-T-l2079,x,Th,°C,284,283.33,284.73,plot estimate
+RM-T-l2079,y,Salinity,wt% NaCl eq.,1.051,0.97735,1.125,plot estimate
+RM-T-l2083,x,Th,°C,273,272.32,273.71,plot estimate
+RM-T-l2083,y,Salinity,wt% NaCl eq.,1.051,0.97735,1.125,plot estimate
+RM-T-l2087,x,Th,°C,280,279.33,280.72,plot estimate
+RM-T-l2087,y,Salinity,wt% NaCl eq.,0.8807,0.80687,0.95448,plot estimate
+RM-T-l2091,x,Th,°C,291,290.28,291.67,plot estimate
+RM-T-l2091,y,Salinity,wt% NaCl eq.,0.348,0.27417,0.42178,plot estimate
+RM-T-l2095,x,Th,°C,271,270.31,271.7,plot estimate
+RM-T-l2095,y,Salinity,wt% NaCl eq.,1.051,0.97728,1.1249,plot estimate
+RM-T-l2099,x,Th,°C,299,298.29,299.68,plot estimate
+RM-T-l2099,y,Salinity,wt% NaCl eq.,0,0,0.073728,plot estimate
+RM-T-l2103,x,Th,°C,266,265.3,266.69,plot estimate
+RM-T-l2103,y,Salinity,wt% NaCl eq.,1.911,1.8367,1.9843,plot estimate
+RM-T-l2109,x,Th,°C,276,275.32,276.71,plot estimate
+RM-T-l2109,y,Salinity,wt% NaCl eq.,1.74,1.6662,1.8138,plot estimate
+RM-T-l2115,x,Th,°C,269,268.31,269.7,plot estimate
+RM-T-l2115,y,Salinity,wt% NaCl eq.,1.911,1.8367,1.9843,plot estimate
+RM-T-l2121,x,Th,°C,269,268.31,269.7,plot estimate
+RM-T-l2121,y,Salinity,wt% NaCl eq.,1.911,1.8367,1.9843,plot estimate
+RM-T-l2127,x,Th,°C,282,281.33,282.72,plot estimate
+RM-T-l2127,y,Salinity,wt% NaCl eq.,1.911,1.8367,1.9843,plot estimate
+RM-T-l2133,x,Th,°C,423,422.31,423.7,plot estimate
+RM-T-l2133,y,Salinity,wt% NaCl eq.,14.97,14.898,15.045,plot estimate
+RM-T-l2137,x,Th,°C,425,424.31,425.7,plot estimate
+RM-T-l2137,y,Salinity,wt% NaCl eq.,14.87,14.798,14.946,plot estimate
+RM-T-l2141,x,Th,°C,425,424.31,425.7,plot estimate
+RM-T-l2141,y,Salinity,wt% NaCl eq.,14.97,14.898,15.045,plot estimate
+RM-T-l2145,x,Th,°C,397,396.33,397.72,plot estimate
+RM-T-l2145,y,Salinity,wt% NaCl eq.,14.87,14.798,14.946,plot estimate
+RM-T-l2149,x,Th,°C,430,429.32,430.71,plot estimate
+RM-T-l2149,y,Salinity,wt% NaCl eq.,14.97,14.898,15.045,plot estimate
+RM-T-l2153,x,Th,°C,433,432.32,433.72,plot estimate
+RM-T-l2153,y,Salinity,wt% NaCl eq.,18.64,18.563,18.71,plot estimate
+RM-T-l2157,x,Th,°C,397,396.33,397.72,plot estimate
+RM-T-l2157,y,Salinity,wt% NaCl eq.,15.57,15.494,15.642,plot estimate
+RM-T-l2161,x,Th,°C,397,396.33,397.72,plot estimate
+RM-T-l2161,y,Salinity,wt% NaCl eq.,16.34,16.262,16.409,plot estimate
+RM-T-l2165,x,Th,°C,425,424.31,425.7,plot estimate
+RM-T-l2165,y,Salinity,wt% NaCl eq.,14.97,14.898,15.045,plot estimate
+RM-K-r796,x,Na,ppm,459.7,451.36,468.18,plot estimate
+RM-K-r796,y,K,ppm,270.6,261.66,279.95,plot estimate
+RM-K-r798,x,Na,ppm,639.7,628.07,651.49,plot estimate
+RM-K-r798,y,K,ppm,80.23,77.563,82.984,plot estimate
+RM-K-r800,x,Na,ppm,1.04e+04,10214,10595,plot estimate
+RM-K-r800,y,K,ppm,1801,1741.3,1863,plot estimate
+RM-K-r802,x,Na,ppm,8897,8735.6,9061.2,plot estimate
+RM-K-r802,y,K,ppm,1904,1840.3,1968.9,plot estimate
+RM-K-r804,x,Na,ppm,1.211e+04,11892,12335,plot estimate
+RM-K-r804,y,K,ppm,401.1,387.76,414.86,plot estimate
+RM-K-r806,x,Na,ppm,5604,5502.7,5707.8,plot estimate
+RM-K-r806,y,K,ppm,1301,1258,1346,plot estimate
+RM-K-r808,x,Na,ppm,1.61e+04,15808,16397,plot estimate
+RM-K-r808,y,K,ppm,4999,4833.1,5171,plot estimate
+RM-K-r809,x,Na,ppm,1.522e+04,14944,15501,plot estimate
+RM-K-r809,y,K,ppm,7289,7047.1,7539.7,plot estimate
+RM-K-r810,x,Na,ppm,3.098e+04,30421,31555,plot estimate
+RM-K-r810,y,K,ppm,2501,2418.2,2587.2,plot estimate
+RM-K-r812,x,Na,ppm,2.711e+04,26617,27610,plot estimate
+RM-K-r812,y,K,ppm,1501,1451.5,1552.9,plot estimate
+RM-K-r814,x,Na,ppm,2.769e+04,27185,28199,plot estimate
+RM-K-r814,y,K,ppm,4008,3874.5,4145.3,plot estimate
+RM-K-r816,x,Na,ppm,3.779e+04,37104,38487,plot estimate
+RM-K-r816,y,K,ppm,2203,2130.2,2279.1,plot estimate
+RM-K-c1406,x,Na,ppm,6305,6190.3,6421,plot estimate
+RM-K-c1406,y,K,ppm,669.3,647.07,692.3,plot estimate
+RM-K-c1408,x,Na,ppm,8696,8538.5,8856.8,plot estimate
+RM-K-c1408,y,K,ppm,169.7,164.1,175.57,plot estimate
+RM-K-c1410,x,Na,ppm,8293,8142.6,8446.2,plot estimate
+RM-K-c1410,y,K,ppm,99.92,96.598,103.35,plot estimate
+RM-K-c1412,x,Na,ppm,7006,6878.6,7135,plot estimate
+RM-K-c1412,y,K,ppm,1202,1161.7,1242.9,plot estimate
+RM-K-c1414,x,Na,ppm,6800,6676.2,6925.1,plot estimate
+RM-K-c1414,y,K,ppm,1600,1546.5,1654.6,plot estimate
+RM-K-c1416,x,Na,ppm,5196,5102.1,5292.3,plot estimate
+RM-K-c1416,y,K,ppm,950.8,919.23,983.48,plot estimate
+RM-K-c1418,x,Na,ppm,5805,5699.4,5911.9,plot estimate
+RM-K-c1418,y,K,ppm,1702,1645,1760,plot estimate
+RM-K-c1420,x,Na,ppm,6496,6378,6615.8,plot estimate
+RM-K-c1420,y,K,ppm,5292,5116.1,5473.7,plot estimate
+RM-K-c1422,x,Na,ppm,7798,7656.9,7942.4,plot estimate
+RM-K-c1422,y,K,ppm,998.4,965.2,1032.7,plot estimate
+RM-K-c1424,x,Na,ppm,280.1,274.97,285.22,plot estimate
+RM-K-c1424,y,K,ppm,39.95,38.619,41.319,plot estimate
+RM-K-c1426,x,Na,ppm,1.31e+04,12859,13338,plot estimate
+RM-K-c1426,y,K,ppm,2798,2705.2,2894.3,plot estimate
+RM-K-c1428,x,Na,ppm,1.39e+04,13651,14160,plot estimate
+RM-K-c1428,y,K,ppm,2996,2896.3,3098.8,plot estimate
+RM-K-c1430,x,Na,ppm,1.31e+04,12859,13338,plot estimate
+RM-K-c1430,y,K,ppm,2302,2225.7,2381.3,plot estimate
+RM-K-c1432,x,Na,ppm,1.681e+04,16504,17119,plot estimate
+RM-K-c1432,y,K,ppm,629.2,608.3,650.82,plot estimate
+RM-K-c1434,x,Na,ppm,1.01e+04,9914,10284,plot estimate
+RM-K-c1434,y,K,ppm,1499,1449.1,1550.4,plot estimate
+RM-K-c1436,x,Na,ppm,1.331e+04,13064,13551,plot estimate
+RM-K-c1436,y,K,ppm,3105,3001.8,3211.6,plot estimate
+RM-K-c1438,x,Na,ppm,1.189e+04,11674,12109,plot estimate
+RM-K-c1438,y,K,ppm,1.041e+04,10060,10764,plot estimate
+RM-K-c1440,x,Na,ppm,1.349e+04,13249,13743,plot estimate
+RM-K-c1440,y,K,ppm,1.341e+04,12964,13871,plot estimate
+RM-K-c1442,x,Na,ppm,1.371e+04,13460,13962,plot estimate
+RM-K-c1442,y,K,ppm,1.208e+04,11683,12500,plot estimate
+RM-K-c1444,x,Na,ppm,1.851e+04,18178,18856,plot estimate
+RM-K-c1444,y,K,ppm,9814,9488.4,10152,plot estimate
+RM-K-c1446,x,Na,ppm,2.431e+04,23870,24760,plot estimate
+RM-K-c1446,y,K,ppm,1.001e+04,9675.5,10352,plot estimate
+RM-K-c1448,x,Na,ppm,2.231e+04,21901,22717,plot estimate
+RM-K-c1448,y,K,ppm,8990,8691.4,9298.9,plot estimate
+RM-K-c1450,x,Na,ppm,2.351e+04,23086,23947,plot estimate
+RM-K-c1450,y,K,ppm,1.03e+04,9962.6,10659,plot estimate
+RM-K-c1452,x,Na,ppm,7.816e+04,76739,79600,plot estimate
+RM-K-c1452,y,K,ppm,8520,8237.3,8813.1,plot estimate
+RM-K-c1454,x,Na,ppm,7.747e+04,76066,78902,plot estimate
+RM-K-c1454,y,K,ppm,9704,9381.3,10037,plot estimate
+RM-K-c1456,x,Na,ppm,7589,7451.3,7729.1,plot estimate
+RM-K-c1456,y,K,ppm,771,745.37,797.47,plot estimate
+RM-K-c1458,x,Na,ppm,5092,5000.1,5186.5,plot estimate
+RM-K-c1458,y,K,ppm,450.9,435.91,466.38,plot estimate
+RM-K-c1460,x,Na,ppm,5.792e+04,56869,58989,plot estimate
+RM-K-c1460,y,K,ppm,3502,3385.4,3622.1,plot estimate
+RM-K-c1462,x,Na,ppm,4.289e+04,42109,43679,plot estimate
+RM-K-c1462,y,K,ppm,5292,5116.1,5473.7,plot estimate
+RM-K-c1464,x,Na,ppm,3.994e+04,39216,40678,plot estimate
+RM-K-c1464,y,K,ppm,5806,5612.9,6005.2,plot estimate
+RM-K-l2396,x,Na,ppm,5897,5790.3,6006.2,plot estimate
+RM-K-l2396,y,K,ppm,1499,1449.2,1550.5,plot estimate
+RM-K-l2400,x,Na,ppm,7798,7657,7942.4,plot estimate
+RM-K-l2400,y,K,ppm,2402,2321.9,2484.2,plot estimate
+RM-K-l2404,x,Na,ppm,8605,8448.7,8763.6,plot estimate
+RM-K-l2404,y,K,ppm,2597,2510.3,2685.8,plot estimate
+RM-K-l2408,x,Na,ppm,9297,9128,9468.3,plot estimate
+RM-K-l2408,y,K,ppm,2102,2032.2,2174.2,plot estimate
+RM-K-l2412,x,Na,ppm,8696,8538.5,8856.8,plot estimate
+RM-K-l2412,y,K,ppm,2900,2803.7,2999.7,plot estimate
+RM-K-l2416,x,Na,ppm,8804,8644.2,8966.4,plot estimate
+RM-K-l2416,y,K,ppm,2700,2610.2,2792.7,plot estimate
+RM-K-l2420,x,Na,ppm,8897,8735.8,9061.5,plot estimate
+RM-K-l2420,y,K,ppm,2200,2126.8,2275.5,plot estimate
+RM-K-l2424,x,Na,ppm,7398,7263.7,7534.5,plot estimate
+RM-K-l2424,y,K,ppm,2002,1935.4,2070.7,plot estimate
+RM-K-l2428,x,Na,ppm,7295,7162.3,7429.4,plot estimate
+RM-K-l2428,y,K,ppm,2200,2126.8,2275.5,plot estimate
+RM-K-l2432,x,Na,ppm,8007,7861.5,8154.5,plot estimate
+RM-K-l2432,y,K,ppm,2302,2225.9,2381.5,plot estimate
+RM-K-l2436,x,Na,ppm,2001,1964.9,2038.1,plot estimate
+RM-K-l2436,y,K,ppm,1299,1256,1343.8,plot estimate
+RM-K-l2440,x,Na,ppm,6896,6770.8,7023.2,plot estimate
+RM-K-l2440,y,K,ppm,2200,2126.8,2275.5,plot estimate
+RM-K-l2444,x,Na,ppm,9199,9032.2,9369,plot estimate
+RM-K-l2444,y,K,ppm,240.4,232.38,248.62,plot estimate
+RM-K-l2448,x,Na,ppm,7105,6976.1,7236.2,plot estimate
+RM-K-l2448,y,K,ppm,249.9,241.62,258.51,plot estimate
+RM-K-l2452,x,Na,ppm,8500,8345.5,8656.6,plot estimate
+RM-K-l2452,y,K,ppm,160.1,154.77,165.59,plot estimate
+RM-K-l2456,x,Na,ppm,7006,6878.6,7135,plot estimate
+RM-K-l2456,y,K,ppm,450.1,435.19,465.61,plot estimate
+RM-K-l2460,x,Na,ppm,1.04e+04,10215,10595,plot estimate
+RM-K-l2460,y,K,ppm,4201,4061.5,4345.4,plot estimate
+RM-K-l2464,x,Na,ppm,1.42e+04,13942,14461,plot estimate
+RM-K-l2464,y,K,ppm,1202,1161.7,1242.9,plot estimate
+RM-K-l2468,x,Na,ppm,1.11e+04,10901,11307,plot estimate
+RM-K-l2468,y,K,ppm,1299,1256,1343.8,plot estimate
+RM-K-l2472,x,Na,ppm,1.189e+04,11674,12109,plot estimate
+RM-K-l2472,y,K,ppm,270.2,261.22,279.48,plot estimate
+RM-K-l2476,x,Na,ppm,9.424e+04,92531,95981,plot estimate
+RM-K-l2476,y,K,ppm,6.121e+04,59172,63309,plot estimate
+RM-K-l2480,x,Na,ppm,1.273e+05,1.2497e+05,1.2963e+05,plot estimate
+RM-K-l2480,y,K,ppm,5.019e+04,48527,51919,plot estimate
+RM-K-l2484,x,Na,ppm,1.609e+04,15794,16383,plot estimate
+RM-K-l2484,y,K,ppm,5007,4841.1,5179.5,plot estimate
+RM-K-l2490,x,Na,ppm,1.521e+04,14931,15487,plot estimate
+RM-K-l2490,y,K,ppm,7301,7058.5,7551.9,plot estimate
+RM-K-l2496,x,Na,ppm,8.987e+04,88242,91532,plot estimate
+RM-K-l2496,y,K,ppm,4.05e+04,39158,41895,plot estimate
+RM-K-l2500,x,Na,ppm,1.457e+05,1.4307e+05,1.4841e+05,plot estimate
+RM-K-l2500,y,K,ppm,5.81e+04,56175,60101,plot estimate
+RM-K-l2504,x,Na,ppm,1.018e+05,99970,1.037e+05,plot estimate
+RM-K-l2504,y,K,ppm,3.545e+04,34271,36666,plot estimate
+RM-K-l2508,x,Na,ppm,1.201e+05,1.1792e+05,1.2232e+05,plot estimate
+RM-K-l2508,y,K,ppm,4.117e+04,39799,42581,plot estimate
+RM-K-l2512,x,Na,ppm,1.229e+04,12070,12520,plot estimate
+RM-K-l2512,y,K,ppm,7301,7058.7,7552.2,plot estimate
+RM-K-l2516,x,Na,ppm,6097,5986.9,6210.1,plot estimate
+RM-K-l2516,y,K,ppm,851.3,823.06,880.59,plot estimate
+RM-K-l2520,x,Na,ppm,4999,4908.7,5091.7,plot estimate
+RM-K-l2520,y,K,ppm,580.1,560.84,600.04,plot estimate
+RM-K-l2524,x,Na,ppm,5298,5201.8,5395.7,plot estimate
+RM-K-l2524,y,K,ppm,1400,1353.5,1448.1,plot estimate
+RM-K-l2528,x,Na,ppm,5196,5102.1,5292.3,plot estimate
+RM-K-l2528,y,K,ppm,851.3,823.06,880.59,plot estimate
+RM-K-l2532,x,Na,ppm,5097,5004.4,5191,plot estimate
+RM-K-l2532,y,K,ppm,938.6,907.38,970.81,plot estimate
+RM-K-l2536,x,Na,ppm,7205,7074.8,7338.6,plot estimate
+RM-K-l2536,y,K,ppm,660.7,638.71,683.36,plot estimate
+RM-K-l2542,x,Na,ppm,8293,8142.8,8446.4,plot estimate
+RM-K-l2542,y,K,ppm,730.7,706.41,755.79,plot estimate
+RM-K-l2548,x,Na,ppm,6195,6082.5,6309.3,plot estimate
+RM-K-l2548,y,K,ppm,810.8,783.87,838.67,plot estimate
+RM-K-l2554,x,Na,ppm,8897,8735.8,9061.5,plot estimate
+RM-K-l2554,y,K,ppm,1400,1353.5,1448.1,plot estimate
+RM-K-l2560,x,Na,ppm,7006,6878.6,7135,plot estimate
+RM-K-l2560,y,K,ppm,818.8,791.57,846.9,plot estimate
+RM-K-l2566,x,Na,ppm,3.028e+04,29734,30842,plot estimate
+RM-K-l2566,y,K,ppm,1.44e+04,13925,14899,plot estimate
+RM-K-l2570,x,Na,ppm,3.799e+04,37301,38691,plot estimate
+RM-K-l2570,y,K,ppm,5796,5603.5,5995.2,plot estimate
+RM-K-l2574,x,Na,ppm,5.158e+04,50642,52530,plot estimate
+RM-K-l2574,y,K,ppm,7691,7435.7,7955.5,plot estimate
+RM-K-l2578,x,Na,ppm,8.174e+04,80254,83246,plot estimate
+RM-K-l2578,y,K,ppm,3.133e+04,30288,32405,plot estimate
+RM-K-l2582,x,Na,ppm,9.083e+04,89180,92505,plot estimate
+RM-K-l2582,y,K,ppm,2.569e+04,24840,26576,plot estimate
+RM-K-l2586,x,Na,ppm,6.893e+04,67678,70201,plot estimate
+RM-K-l2586,y,K,ppm,1.768e+04,17091,18286,plot estimate
+RM-K-l2590,x,Na,ppm,1.539e+05,1.5109e+05,1.5672e+05,plot estimate
+RM-K-l2590,y,K,ppm,4.643e+04,44885,48023,plot estimate
+RM-Cs-r628,x,Na,ppm,640.1,628.54,651.87,plot estimate
+RM-Cs-r628,y,Cs,ppm,0.2709,0.26187,0.28017,plot estimate
+RM-Cs-r630,x,Na,ppm,1.039e+04,10205,10584,plot estimate
+RM-Cs-r630,y,Cs,ppm,2.805,2.7119,2.9014,plot estimate
+RM-Cs-r632,x,Na,ppm,8894,8733.4,9057.6,plot estimate
+RM-Cs-r632,y,Cs,ppm,3.603,3.4833,3.7267,plot estimate
+RM-Cs-r634,x,Na,ppm,1.203e+04,11810,12249,plot estimate
+RM-Cs-r634,y,Cs,ppm,3.409,3.2959,3.5263,plot estimate
+RM-Cs-r636,x,Na,ppm,1.222e+04,11998,12443,plot estimate
+RM-Cs-r636,y,Cs,ppm,4.812,4.652,4.9772,plot estimate
+RM-Cs-r638,x,Na,ppm,1.211e+04,11894,12335,plot estimate
+RM-Cs-r638,y,Cs,ppm,2.407,2.3275,2.4902,plot estimate
+RM-Cs-r640,x,Na,ppm,7506,7370.2,7643.8,plot estimate
+RM-Cs-r640,y,Cs,ppm,1.201,1.1608,1.2419,plot estimate
+RM-Cs-r642,x,Na,ppm,1.611e+04,15818,16405,plot estimate
+RM-Cs-r642,y,Cs,ppm,6.181,5.9754,6.393,plot estimate
+RM-Cs-r643,x,Na,ppm,1.521e+04,14931,15485,plot estimate
+RM-Cs-r643,y,Cs,ppm,23.98,23.182,24.802,plot estimate
+RM-Cs-r644,x,Na,ppm,2.769e+04,27186,28195,plot estimate
+RM-Cs-r644,y,Cs,ppm,8.417,8.1376,8.7064,plot estimate
+RM-Cs-c1138,x,Na,ppm,6301,6187.1,6416.7,plot estimate
+RM-Cs-c1138,y,Cs,ppm,1.997,1.9307,2.0657,plot estimate
+RM-Cs-c1140,x,Na,ppm,8694,8536.9,8853.8,plot estimate
+RM-Cs-c1140,y,Cs,ppm,5.708,5.518,5.9038,plot estimate
+RM-Cs-c1142,x,Na,ppm,8307,8157.3,8460,plot estimate
+RM-Cs-c1142,y,Cs,ppm,2.297,2.2204,2.3756,plot estimate
+RM-Cs-c1144,x,Na,ppm,6998,6871.9,7127,plot estimate
+RM-Cs-c1144,y,Cs,ppm,6.292,6.0831,6.5083,plot estimate
+RM-Cs-c1146,x,Na,ppm,7097,6968.7,7227.3,plot estimate
+RM-Cs-c1146,y,Cs,ppm,1.997,1.9307,2.0657,plot estimate
+RM-Cs-c1148,x,Na,ppm,6805,6682.2,6930.2,plot estimate
+RM-Cs-c1148,y,Cs,ppm,3.704,3.5808,3.8311,plot estimate
+RM-Cs-c1150,x,Na,ppm,5198,5103.9,5293.4,plot estimate
+RM-Cs-c1150,y,Cs,ppm,230,222.4,237.95,plot estimate
+RM-Cs-c1152,x,Na,ppm,5803,5698.5,5910.1,plot estimate
+RM-Cs-c1152,y,Cs,ppm,5.401,5.2212,5.5861,plot estimate
+RM-Cs-c1154,x,Na,ppm,6503,6385.1,6622.1,plot estimate
+RM-Cs-c1154,y,Cs,ppm,2.998,2.8988,3.1014,plot estimate
+RM-Cs-c1156,x,Na,ppm,7800,7659.3,7943.6,plot estimate
+RM-Cs-c1156,y,Cs,ppm,4.205,4.0649,4.349,plot estimate
+RM-Cs-c1158,x,Na,ppm,279.8,274.73,284.93,plot estimate
+RM-Cs-c1158,y,Cs,ppm,0.4594,0.44415,0.4752,plot estimate
+RM-Cs-c1160,x,Na,ppm,1.309e+04,12856,13333,plot estimate
+RM-Cs-c1160,y,Cs,ppm,12.02,11.617,12.429,plot estimate
+RM-Cs-c1162,x,Na,ppm,1.39e+04,13644,14151,plot estimate
+RM-Cs-c1162,y,Cs,ppm,12.99,12.56,13.438,plot estimate
+RM-Cs-c1164,x,Na,ppm,1.309e+04,12856,13333,plot estimate
+RM-Cs-c1164,y,Cs,ppm,5.993,5.7936,6.1986,plot estimate
+RM-Cs-c1166,x,Na,ppm,1.681e+04,16511,17124,plot estimate
+RM-Cs-c1166,y,Cs,ppm,9.984,9.652,10.327,plot estimate
+RM-Cs-c1168,x,Na,ppm,1.011e+04,9923.1,10291,plot estimate
+RM-Cs-c1168,y,Cs,ppm,6.892,6.663,7.1287,plot estimate
+RM-Cs-c1170,x,Na,ppm,1.33e+04,13060,13545,plot estimate
+RM-Cs-c1170,y,Cs,ppm,23.02,22.258,23.814,plot estimate
+RM-Cs-c1172,x,Na,ppm,1.189e+04,11677,12110,plot estimate
+RM-Cs-c1172,y,Cs,ppm,6.191,5.9851,6.4034,plot estimate
+RM-Cs-c1174,x,Na,ppm,1.351e+04,13268,13760,plot estimate
+RM-Cs-c1174,y,Cs,ppm,23.02,22.258,23.814,plot estimate
+RM-Cs-c1176,x,Na,ppm,1.37e+04,13455,13954,plot estimate
+RM-Cs-c1176,y,Cs,ppm,17.98,17.385,18.6,plot estimate
+RM-Cs-c1178,x,Na,ppm,1.851e+04,18179,18854,plot estimate
+RM-Cs-c1178,y,Cs,ppm,31.05,30.018,32.116,plot estimate
+RM-Cs-c1180,x,Na,ppm,2.349e+04,23063,23919,plot estimate
+RM-Cs-c1180,y,Cs,ppm,4.205,4.0649,4.349,plot estimate
+RM-Cs-c1182,x,Na,ppm,7.807e+04,76659,79504,plot estimate
+RM-Cs-c1182,y,Cs,ppm,75.06,72.565,77.637,plot estimate
+RM-Cs-c1184,x,Na,ppm,7.753e+04,76127,78952,plot estimate
+RM-Cs-c1184,y,Cs,ppm,87.17,84.272,90.163,plot estimate
+RM-Cs-c1186,x,Na,ppm,7591,7454.4,7731,plot estimate
+RM-Cs-c1186,y,Cs,ppm,8.121,7.8516,8.4004,plot estimate
+RM-Cs-c1188,x,Na,ppm,5094,5002.2,5187.9,plot estimate
+RM-Cs-c1188,y,Cs,ppm,6.903,6.6738,7.1403,plot estimate
+RM-Cs-c1190,x,Na,ppm,5.793e+04,56886,58998,plot estimate
+RM-Cs-c1190,y,Cs,ppm,0.9992,0.96602,1.0335,plot estimate
+RM-Cs-c1192,x,Na,ppm,3.994e+04,39223,40679,plot estimate
+RM-Cs-c1192,y,Cs,ppm,40.08,38.747,41.455,plot estimate
+RM-Cs-l1311,x,Na,ppm,5896,5789.2,6004,plot estimate
+RM-Cs-l1311,y,Cs,ppm,110,106.32,113.75,plot estimate
+RM-Cs-l1315,x,Na,ppm,7800,7659.3,7943.6,plot estimate
+RM-Cs-l1315,y,Cs,ppm,7.189,6.9506,7.4364,plot estimate
+RM-Cs-l1319,x,Na,ppm,8603,8447.8,8761.3,plot estimate
+RM-Cs-l1319,y,Cs,ppm,6.5,6.2841,6.7233,plot estimate
+RM-Cs-l1323,x,Na,ppm,9308,9139.7,9478.9,plot estimate
+RM-Cs-l1323,y,Cs,ppm,2.8,2.7074,2.8966,plot estimate
+RM-Cs-l1327,x,Na,ppm,8694,8536.9,8853.8,plot estimate
+RM-Cs-l1327,y,Cs,ppm,8.403,8.1241,8.692,plot estimate
+RM-Cs-l1331,x,Na,ppm,8801,8642.1,8962.9,plot estimate
+RM-Cs-l1331,y,Cs,ppm,5.707,5.5177,5.9034,plot estimate
+RM-Cs-l1335,x,Na,ppm,8894,8733.3,9057.4,plot estimate
+RM-Cs-l1335,y,Cs,ppm,5.507,5.3239,5.6961,plot estimate
+RM-Cs-l1339,x,Na,ppm,7401,7267.6,7537.4,plot estimate
+RM-Cs-l1339,y,Cs,ppm,4.301,4.1585,4.4492,plot estimate
+RM-Cs-l1343,x,Na,ppm,7298,7166.5,7432.5,plot estimate
+RM-Cs-l1343,y,Cs,ppm,3.097,2.9945,3.2039,plot estimate
+RM-Cs-l1347,x,Na,ppm,7994,7849.2,8140.6,plot estimate
+RM-Cs-l1347,y,Cs,ppm,6.607,6.3872,6.8337,plot estimate
+RM-Cs-l1351,x,Na,ppm,1999,1963.4,2036.2,plot estimate
+RM-Cs-l1351,y,Cs,ppm,5.507,5.3239,5.6961,plot estimate
+RM-Cs-l1355,x,Na,ppm,6901,6776.2,7027.7,plot estimate
+RM-Cs-l1355,y,Cs,ppm,6.191,5.9849,6.4032,plot estimate
+RM-Cs-l1359,x,Na,ppm,9194,9028.4,9363.5,plot estimate
+RM-Cs-l1359,y,Cs,ppm,3.802,3.6752,3.9321,plot estimate
+RM-Cs-l1363,x,Na,ppm,7097,6968.7,7227.3,plot estimate
+RM-Cs-l1363,y,Cs,ppm,4.205,4.065,4.3492,plot estimate
+RM-Cs-l1367,x,Na,ppm,8498,8344.9,8654.7,plot estimate
+RM-Cs-l1367,y,Cs,ppm,4.005,3.8716,4.1423,plot estimate
+RM-Cs-l1371,x,Na,ppm,6998,6871.8,7126.9,plot estimate
+RM-Cs-l1371,y,Cs,ppm,3.802,3.6753,3.9323,plot estimate
+RM-Cs-l1375,x,Na,ppm,1.039e+04,10205,10584,plot estimate
+RM-Cs-l1375,y,Cs,ppm,6.191,5.9851,6.4034,plot estimate
+RM-Cs-l1379,x,Na,ppm,1.419e+04,13934,14451,plot estimate
+RM-Cs-l1379,y,Cs,ppm,7.403,7.1569,7.6572,plot estimate
+RM-Cs-l1383,x,Na,ppm,1.111e+04,10907,11311,plot estimate
+RM-Cs-l1383,y,Cs,ppm,3.802,3.6752,3.9321,plot estimate
+RM-Cs-l1387,x,Na,ppm,1.189e+04,11677,12110,plot estimate
+RM-Cs-l1387,y,Cs,ppm,9.509,9.1927,9.8353,plot estimate
+RM-Cs-l1391,x,Na,ppm,9.422e+04,92522,95957,plot estimate
+RM-Cs-l1391,y,Cs,ppm,14.99,14.492,15.505,plot estimate
+RM-Cs-l1395,x,Na,ppm,1.273e+05,1.2501e+05,1.2965e+05,plot estimate
+RM-Cs-l1395,y,Cs,ppm,21.02,20.321,21.742,plot estimate
+RM-Cs-l1399,x,Na,ppm,1.61e+04,15804,16391,plot estimate
+RM-Cs-l1399,y,Cs,ppm,6.191,5.9851,6.4034,plot estimate
+RM-Cs-l1405,x,Na,ppm,1.519e+04,14918,15471,plot estimate
+RM-Cs-l1405,y,Cs,ppm,24.02,23.218,24.841,plot estimate
+RM-Cs-l1411,x,Na,ppm,1.457e+05,1.4304e+05,1.4835e+05,plot estimate
+RM-Cs-l1411,y,Cs,ppm,48,46.408,49.651,plot estimate
+RM-Cs-l1415,x,Na,ppm,1.019e+05,1.001e+05,1.0382e+05,plot estimate
+RM-Cs-l1415,y,Cs,ppm,20.02,19.354,20.707,plot estimate
+RM-Cs-l1419,x,Na,ppm,1.202e+05,1.18e+05,1.2238e+05,plot estimate
+RM-Cs-l1419,y,Cs,ppm,27,26.102,27.926,plot estimate
+RM-Cs-l1423,x,Na,ppm,6095,5984.8,6206.9,plot estimate
+RM-Cs-l1423,y,Cs,ppm,1.5,1.4503,1.5517,plot estimate
+RM-Cs-l1427,x,Na,ppm,5001,4911.1,5093.4,plot estimate
+RM-Cs-l1427,y,Cs,ppm,2.702,2.6123,2.7949,plot estimate
+RM-Cs-l1431,x,Na,ppm,5299,5203,5396.1,plot estimate
+RM-Cs-l1431,y,Cs,ppm,1.401,1.3546,1.4493,plot estimate
+RM-Cs-l1435,x,Na,ppm,5198,5103.8,5293.2,plot estimate
+RM-Cs-l1435,y,Cs,ppm,1.697,1.641,1.7557,plot estimate
+RM-Cs-l1439,x,Na,ppm,5098,5006.4,5192.2,plot estimate
+RM-Cs-l1439,y,Cs,ppm,2.202,2.1285,2.2773,plot estimate
+RM-Cs-l1443,x,Na,ppm,7197,7067,7329.3,plot estimate
+RM-Cs-l1443,y,Cs,ppm,0.9093,0.8791,0.94055,plot estimate
+RM-Cs-l1449,x,Na,ppm,8307,8157.2,8459.9,plot estimate
+RM-Cs-l1449,y,Cs,ppm,2.404,2.3237,2.4862,plot estimate
+RM-Cs-l1455,x,Na,ppm,8894,8733.2,9057.4,plot estimate
+RM-Cs-l1455,y,Cs,ppm,4.502,4.352,4.6562,plot estimate
+RM-Cs-l1461,x,Na,ppm,6998,6871.8,7126.9,plot estimate
+RM-Cs-l1461,y,Cs,ppm,1.8,1.7399,1.8615,plot estimate
+RM-Cs-l1467,x,Na,ppm,3.032e+04,29775,30881,plot estimate
+RM-Cs-l1467,y,Cs,ppm,61.06,59.031,63.157,plot estimate
+RM-Cs-l1471,x,Na,ppm,3.8e+04,37315,38700,plot estimate
+RM-Cs-l1471,y,Cs,ppm,22,21.268,22.755,plot estimate
+RM-Cs-l1475,x,Na,ppm,5.162e+04,50683,52564,plot estimate
+RM-Cs-l1475,y,Cs,ppm,48.95,47.323,50.63,plot estimate
+RM-Cs-l1479,x,Na,ppm,8.177e+04,80298,83278,plot estimate
+RM-Cs-l1479,y,Cs,ppm,89.9,86.917,92.992,plot estimate
+RM-Cs-l1483,x,Na,ppm,9.083e+04,89186,92496,plot estimate
+RM-Cs-l1483,y,Cs,ppm,47.08,45.512,48.693,plot estimate
+RM-Cs-l1487,x,Na,ppm,6.889e+04,67645,70156,plot estimate
+RM-Cs-l1487,y,Cs,ppm,41.07,39.704,42.479,plot estimate
+RM-Cs-l1491,x,Na,ppm,1.538e+05,1.5102e+05,1.5662e+05,plot estimate
+RM-Cs-l1491,y,Cs,ppm,87.03,84.134,90.016,plot estimate
+RM-Zn-c1382,x,Na,ppm,5904,5797.7,6012,plot estimate
+RM-Zn-c1382,y,Zn,ppm,84.03,81.243,86.921,plot estimate
+RM-Zn-c1384,x,Na,ppm,7802,7661.4,7944.4,plot estimate
+RM-Zn-c1384,y,Zn,ppm,24.99,24.163,25.852,plot estimate
+RM-Zn-c1386,x,Na,ppm,2001,1965.3,2037.9,plot estimate
+RM-Zn-c1386,y,Zn,ppm,9.992,9.6601,10.335,plot estimate
+RM-Zn-c1388,x,Na,ppm,6894,6770,7020.2,plot estimate
+RM-Zn-c1388,y,Zn,ppm,110.1,106.41,113.85,plot estimate
+RM-Zn-c1390,x,Na,ppm,5199,5105.4,5294,plot estimate
+RM-Zn-c1390,y,Zn,ppm,460.2,444.87,475.97,plot estimate
+RM-Zn-c1392,x,Na,ppm,1.351e+04,13263,13753,plot estimate
+RM-Zn-c1392,y,Zn,ppm,230.2,222.58,238.14,plot estimate
+RM-Zn-c1394,x,Na,ppm,1.37e+04,13449,13946,plot estimate
+RM-Zn-c1394,y,Zn,ppm,170.2,164.5,176,plot estimate
+RM-Zn-c1396,x,Na,ppm,1.851e+04,18179,18850,plot estimate
+RM-Zn-c1396,y,Zn,ppm,85.14,82.309,88.062,plot estimate
+RM-Zn-c1398,x,Na,ppm,2.35e+04,23079,23932,plot estimate
+RM-Zn-c1398,y,Zn,ppm,85.97,83.115,88.925,plot estimate
+RM-Zn-c1400,x,Na,ppm,4.287e+04,42096,43652,plot estimate
+RM-Zn-c1400,y,Zn,ppm,330.3,319.32,341.64,plot estimate
+RM-Zn-c1402,x,Na,ppm,3.998e+04,39262,40712,plot estimate
+RM-Zn-c1402,y,Zn,ppm,110.1,106.41,113.85,plot estimate
+RM-Zn-l2253,x,Na,ppm,9.437e+04,92674,96099,plot estimate
+RM-Zn-l2253,y,Zn,ppm,2698,2608.1,2790.4,plot estimate
+RM-Zn-l2257,x,Na,ppm,1.271e+05,1.2484e+05,1.2945e+05,plot estimate
+RM-Zn-l2257,y,Zn,ppm,2698,2608.1,2790.4,plot estimate
+RM-Zn-l2261,x,Na,ppm,8.972e+04,88108,91364,plot estimate
+RM-Zn-l2261,y,Zn,ppm,3698,3575,3824.9,plot estimate
+RM-Zn-l2265,x,Na,ppm,1.456e+05,1.43e+05,1.4829e+05,plot estimate
+RM-Zn-l2265,y,Zn,ppm,7295,7052.7,7545.7,plot estimate
+RM-Zn-l2269,x,Na,ppm,1.019e+05,1.0006e+05,1.0375e+05,plot estimate
+RM-Zn-l2269,y,Zn,ppm,4704,4547.3,4865.2,plot estimate
+RM-Zn-l2273,x,Na,ppm,1.202e+05,1.1807e+05,1.2243e+05,plot estimate
+RM-Zn-l2273,y,Zn,ppm,3698,3575,3824.9,plot estimate
+RM-Zn-l2277,x,Na,ppm,1.229e+04,12072,12518,plot estimate
+RM-Zn-l2277,y,Zn,ppm,570.3,551.32,589.86,plot estimate
+RM-Zn-l2281,x,Na,ppm,7201,7071.3,7332.6,plot estimate
+RM-Zn-l2281,y,Zn,ppm,32,30.936,33.099,plot estimate
+RM-Zn-l2287,x,Na,ppm,3.031e+04,29763,30863,plot estimate
+RM-Zn-l2287,y,Zn,ppm,850.7,822.41,879.9,plot estimate
+RM-Zn-l2291,x,Na,ppm,3.801e+04,37328,38707,plot estimate
+RM-Zn-l2291,y,Zn,ppm,579.6,560.37,599.54,plot estimate
+RM-Zn-l2295,x,Na,ppm,5.156e+04,50633,52504,plot estimate
+RM-Zn-l2295,y,Zn,ppm,190,183.74,196.58,plot estimate
+RM-Zn-l2299,x,Na,ppm,9.082e+04,89190,92486,plot estimate
+RM-Zn-l2299,y,Zn,ppm,1399,1352.4,1447,plot estimate
+RM-Zn-l2303,x,Na,ppm,6.885e+04,67611,70109,plot estimate
+RM-Zn-l2303,y,Zn,ppm,620.6,599.97,641.91,plot estimate
+RM-Zn-l2307,x,Na,ppm,1.537e+05,1.5094e+05,1.5652e+05,plot estimate
+RM-Zn-l2307,y,Zn,ppm,2400,2320,2482.1,plot estimate
+RM-Cu-r819,x,Na,ppm,1.609e+04,15800,16384,plot estimate
+RM-Cu-r819,y,Cu,ppm,250.1,241.82,258.72,plot estimate
+RM-Cu-r821,x,Na,ppm,1.519e+04,14917,15469,plot estimate
+RM-Cu-r821,y,Cu,ppm,260.1,251.44,269.02,plot estimate
+RM-Cu-c1468,x,Na,ppm,5904,5797.7,6011.9,plot estimate
+RM-Cu-c1468,y,Cu,ppm,2796,2703,2892,plot estimate
+RM-Cu-c1470,x,Na,ppm,7802,7661.3,7944.4,plot estimate
+RM-Cu-c1470,y,Cu,ppm,6.808,6.5821,7.0422,plot estimate
+RM-Cu-c1472,x,Na,ppm,8601,8446.5,8758.6,plot estimate
+RM-Cu-c1472,y,Cu,ppm,3.202,3.096,3.3124,plot estimate
+RM-Cu-c1474,x,Na,ppm,8798,8640,8959.2,plot estimate
+RM-Cu-c1474,y,Cu,ppm,1.602,1.549,1.6573,plot estimate
+RM-Cu-c1476,x,Na,ppm,7302,7170.7,7435.6,plot estimate
+RM-Cu-c1476,y,Cu,ppm,27.02,26.123,27.949,plot estimate
+RM-Cu-c1478,x,Na,ppm,7994,7850.6,8140.7,plot estimate
+RM-Cu-c1478,y,Cu,ppm,8.01,7.7441,8.2854,plot estimate
+RM-Cu-c1480,x,Na,ppm,2001,1965.3,2037.9,plot estimate
+RM-Cu-c1480,y,Cu,ppm,39.02,37.72,40.357,plot estimate
+RM-Cu-c1482,x,Na,ppm,6894,6770,7020.1,plot estimate
+RM-Cu-c1482,y,Cu,ppm,8.604,8.3183,8.8997,plot estimate
+RM-Cu-c1484,x,Na,ppm,5199,5105.4,5294,plot estimate
+RM-Cu-c1484,y,Cu,ppm,2100,2030.5,2172.4,plot estimate
+RM-Cu-c1486,x,Na,ppm,1.851e+04,18179,18850,plot estimate
+RM-Cu-c1486,y,Cu,ppm,709.1,685.51,733.43,plot estimate
+RM-Cu-c1488,x,Na,ppm,2.429e+04,23856,24738,plot estimate
+RM-Cu-c1488,y,Cu,ppm,340.1,328.8,351.78,plot estimate
+RM-Cu-c1490,x,Na,ppm,2.23e+04,21904,22713,plot estimate
+RM-Cu-c1490,y,Cu,ppm,270,261.02,279.27,plot estimate
+RM-Cu-c1492,x,Na,ppm,2.35e+04,23079,23932,plot estimate
+RM-Cu-c1492,y,Cu,ppm,991.1,958.18,1025.2,plot estimate
+RM-Cu-c1494,x,Na,ppm,7.758e+04,76182,78997,plot estimate
+RM-Cu-c1494,y,Cu,ppm,260.1,251.45,269.02,plot estimate
+RM-Cu-c1496,x,Na,ppm,4.287e+04,42095,43651,plot estimate
+RM-Cu-c1496,y,Cu,ppm,71.89,69.506,74.365,plot estimate
+RM-Cu-l2679,x,Na,ppm,9206,9040.2,9374.2,plot estimate
+RM-Cu-l2679,y,Cu,ppm,20.97,20.272,21.689,plot estimate
+RM-Cu-l2683,x,Na,ppm,7003,6877.1,7131.2,plot estimate
+RM-Cu-l2683,y,Cu,ppm,5.602,5.4157,5.7943,plot estimate
+RM-Cu-l2687,x,Na,ppm,1.189e+04,11679,12110,plot estimate
+RM-Cu-l2687,y,Cu,ppm,5.301,5.1247,5.4829,plot estimate
+RM-Cu-l2691,x,Na,ppm,1.351e+04,13262,13753,plot estimate
+RM-Cu-l2691,y,Cu,ppm,110.1,106.41,113.85,plot estimate
+RM-Cu-l2695,x,Na,ppm,1.37e+04,13449,13946,plot estimate
+RM-Cu-l2695,y,Cu,ppm,520.7,503.38,538.56,plot estimate
+RM-Cu-l2699,x,Na,ppm,9.437e+04,92674,96098,plot estimate
+RM-Cu-l2699,y,Cu,ppm,360.6,348.61,372.98,plot estimate
+RM-Cu-l2703,x,Na,ppm,1.271e+05,1.2483e+05,1.2945e+05,plot estimate
+RM-Cu-l2703,y,Cu,ppm,65,62.842,67.235,plot estimate
+RM-Cu-l2707,x,Na,ppm,8.972e+04,88108,91364,plot estimate
+RM-Cu-l2707,y,Cu,ppm,1011,977.01,1045.3,plot estimate
+RM-Cu-l2711,x,Na,ppm,1.456e+05,1.43e+05,1.4829e+05,plot estimate
+RM-Cu-l2711,y,Cu,ppm,1498,1448,1549.2,plot estimate
+RM-Cu-l2715,x,Na,ppm,1.019e+05,1.0006e+05,1.0375e+05,plot estimate
+RM-Cu-l2715,y,Cu,ppm,1700,1643.7,1758.6,plot estimate
+RM-Cu-l2719,x,Na,ppm,1.202e+05,1.1807e+05,1.2243e+05,plot estimate
+RM-Cu-l2719,y,Cu,ppm,179.8,173.86,186.01,plot estimate
+RM-Cu-l2723,x,Na,ppm,1.229e+04,12072,12518,plot estimate
+RM-Cu-l2723,y,Cu,ppm,84.04,81.245,86.924,plot estimate
+RM-Cu-l2727,x,Na,ppm,6103,5992.8,6214.3,plot estimate
+RM-Cu-l2727,y,Cu,ppm,15,14.503,15.517,plot estimate
+RM-Cu-l2731,x,Na,ppm,5003,4913.4,5094.9,plot estimate
+RM-Cu-l2731,y,Cu,ppm,24.04,23.238,24.862,plot estimate
+RM-Cu-l2735,x,Na,ppm,5199,5105.3,5293.9,plot estimate
+RM-Cu-l2735,y,Cu,ppm,6.297,6.0881,6.5136,plot estimate
+RM-Cu-l2739,x,Na,ppm,7201,7071.3,7332.6,plot estimate
+RM-Cu-l2739,y,Cu,ppm,35.05,33.884,36.252,plot estimate
+RM-Cu-l2745,x,Na,ppm,8307,8157.3,8458.8,plot estimate
+RM-Cu-l2745,y,Cu,ppm,9.212,8.906,9.5286,plot estimate
+RM-Cu-l2751,x,Na,ppm,8906,8745.9,9069.1,plot estimate
+RM-Cu-l2751,y,Cu,ppm,120.2,116.17,124.29,plot estimate
+RM-Cu-l2757,x,Na,ppm,3.801e+04,37327,38707,plot estimate
+RM-Cu-l2757,y,Cu,ppm,22.02,21.285,22.773,plot estimate
+RM-Cu-l2761,x,Na,ppm,5.156e+04,50632,52503,plot estimate
+RM-Cu-l2761,y,Cu,ppm,96.96,93.739,100.29,plot estimate
+RM-Cu-l2765,x,Na,ppm,9.082e+04,89190,92486,plot estimate
+RM-Cu-l2765,y,Cu,ppm,106.5,103.01,110.21,plot estimate
+PC-T-r305,x,Th,°C,475,474.21,475.75,plot estimate
+PC-T-r305,y,Salinity,wt% NaCl eq.,7.315,7.1465,7.4828,plot estimate
+PC-T-r307,x,Th,°C,480,479.22,480.76,lower bound
+PC-T-r307,y,Salinity,wt% NaCl eq.,9.745,9.5767,9.913,plot estimate
+PC-T-r309,x,Th,°C,457,456.19,457.73,plot estimate
+PC-T-r309,y,Salinity,wt% NaCl eq.,11.11,10.943,11.279,plot estimate
+PC-T-r311,x,Th,°C,461,460.19,461.73,plot estimate
+PC-T-r311,y,Salinity,wt% NaCl eq.,11.35,11.181,11.517,plot estimate
+PC-T-c26,x,Th,°C,461,460.19,461.73,plot estimate
+PC-T-c26,y,Salinity,wt% NaCl eq.,11.94,11.769,12.105,plot estimate
+PC-T-c28,x,Th,°C,420,419.21,420.75,plot estimate
+PC-T-c28,y,Salinity,wt% NaCl eq.,7.759,7.5912,7.9275,plot estimate
+PC-T-c30,x,Th,°C,459,458.22,459.76,plot estimate
+PC-T-c30,y,Salinity,wt% NaCl eq.,11.94,11.769,12.105,plot estimate
+PC-T-c32,x,Th,°C,420,419.21,420.75,plot estimate
+PC-T-c32,y,Salinity,wt% NaCl eq.,7.458,7.2895,7.6258,plot estimate
+PC-T-c34,x,Th,°C,437,436.21,437.75,plot estimate
+PC-T-c34,y,Salinity,wt% NaCl eq.,9.348,9.1797,9.5159,plot estimate
+PC-T-c36,x,Th,°C,398,397.19,398.73,plot estimate
+PC-T-c36,y,Salinity,wt% NaCl eq.,4.662,4.4938,4.8301,plot estimate
+PC-T-c38,x,Th,°C,432,431.19,432.74,plot estimate
+PC-T-c38,y,Salinity,wt% NaCl eq.,9.094,8.9256,9.2618,plot estimate
+PC-T-c40,x,Th,°C,450,449.21,450.76,lower bound
+PC-T-c40,y,Salinity,wt% NaCl eq.,11.71,11.546,11.883,plot estimate
+PC-T-c42,x,Th,°C,494,493.21,494.75,plot estimate
+PC-T-c42,y,Salinity,wt% NaCl eq.,16.23,16.065,16.402,plot estimate
+PC-T-c44,x,Th,°C,515,514.21,515.75,plot estimate
+PC-T-c44,y,Salinity,wt% NaCl eq.,17.79,17.622,17.958,plot estimate
+PC-T-c46,x,Th,°C,500,499.24,500.78,plot estimate
+PC-T-c46,y,Salinity,wt% NaCl eq.,15.57,15.398,15.735,plot estimate
+PC-T-c48,x,Th,°C,424,423.2,424.74,plot estimate
+PC-T-c48,y,Salinity,wt% NaCl eq.,7.871,7.7024,8.0387,plot estimate
+PC-T-c50,x,Th,°C,434.9,434.17,435.71,plot estimate
+PC-T-c50,y,Salinity,wt% NaCl eq.,8.951,8.7826,9.1189,plot estimate
+PC-T-c52,x,Th,°C,512,511.19,512.73,plot estimate
+PC-T-c52,y,Salinity,wt% NaCl eq.,19.05,18.885,19.221,plot estimate
+PC-T-c54,x,Th,°C,527.9,527.18,528.72,plot estimate
+PC-T-c54,y,Salinity,wt% NaCl eq.,21.05,20.886,21.223,plot estimate
+PC-T-c56,x,Th,°C,530,529.21,530.75,plot estimate
+PC-T-c56,y,Salinity,wt% NaCl eq.,23.12,22.951,23.288,plot estimate
+PC-T-c58,x,Th,°C,408,407.22,408.76,plot estimate
+PC-T-c58,y,Salinity,wt% NaCl eq.,5.424,5.2563,5.5926,plot estimate
+PC-T-c60,x,Th,°C,425,424.22,425.76,plot estimate
+PC-T-c60,y,Salinity,wt% NaCl eq.,7.315,7.1465,7.4828,plot estimate
+PC-T-c62,x,Th,°C,412,411.21,412.75,plot estimate
+PC-T-c62,y,Salinity,wt% NaCl eq.,10.11,9.942,10.278,plot estimate
+PC-T-c64,x,Th,°C,450,449.21,450.76,lower bound
+PC-T-c64,y,Salinity,wt% NaCl eq.,22.04,21.871,22.207,plot estimate
+PC-T-c66,x,Th,°C,445,444.2,445.74,plot estimate
+PC-T-c66,y,Salinity,wt% NaCl eq.,8.681,8.5125,8.8487,plot estimate
+PC-T-c68,x,Th,°C,411,410.2,411.74,plot estimate
+PC-T-c68,y,Salinity,wt% NaCl eq.,6.886,6.7177,7.054,plot estimate
+PC-T-c70,x,Th,°C,445,444.24,445.78,plot estimate
+PC-T-c70,y,Salinity,wt% NaCl eq.,40.19,40.019,40.355,plot estimate
+PC-T-c72,x,Th,°C,273,272.25,273.79,plot estimate
+PC-T-c72,y,Salinity,wt% NaCl eq.,37.04,36.874,37.21,plot estimate
+PC-T-c74,x,Th,°C,445,444.24,445.78,plot estimate
+PC-T-c74,y,Salinity,wt% NaCl eq.,42.97,42.799,43.135,plot estimate
+PC-T-c76,x,Th,°C,435,434.21,435.75,plot estimate
+PC-T-c76,y,Salinity,wt% NaCl eq.,39.93,39.765,40.101,plot estimate
+PC-T-c78,x,Th,°C,440,439.22,440.76,plot estimate
+PC-T-c78,y,Salinity,wt% NaCl eq.,37.41,37.239,37.575,plot estimate
+PC-T-c80,x,Th,°C,318,317.19,318.73,plot estimate
+PC-T-c80,y,Salinity,wt% NaCl eq.,3.884,3.7155,4.0518,plot estimate
+PC-T-c82,x,Th,°C,320,319.23,320.77,plot estimate
+PC-T-c82,y,Salinity,wt% NaCl eq.,3.725,3.5567,3.8929,plot estimate
+PC-T-c84,x,Th,°C,323,322.21,323.75,plot estimate
+PC-T-c84,y,Salinity,wt% NaCl eq.,3.725,3.5567,3.8929,plot estimate
+PC-T-c86,x,Th,°C,399,398.21,399.75,plot estimate
+PC-T-c86,y,Salinity,wt% NaCl eq.,4.805,4.6368,4.9731,plot estimate
+PC-T-c88,x,Th,°C,396.9,396.17,397.71,plot estimate
+PC-T-c88,y,Salinity,wt% NaCl eq.,4.503,4.335,4.6712,plot estimate
+PC-T-c90,x,Th,°C,396.9,396.17,397.71,plot estimate
+PC-T-c90,y,Salinity,wt% NaCl eq.,4.503,4.335,4.6712,plot estimate
+PC-T-c92,x,Th,°C,398,397.19,398.73,plot estimate
+PC-T-c92,y,Salinity,wt% NaCl eq.,4.344,4.176,4.5123,plot estimate
+PC-T-c94,x,Th,°C,398,397.19,398.73,plot estimate
+PC-T-c94,y,Salinity,wt% NaCl eq.,4.503,4.335,4.6712,plot estimate
+PC-T-c96,x,Th,°C,417,416.26,417.8,plot estimate
+PC-T-c96,y,Salinity,wt% NaCl eq.,8.546,8.3774,8.7137,plot estimate
+PC-T-c98,x,Th,°C,435,434.21,435.75,plot estimate
+PC-T-c98,y,Salinity,wt% NaCl eq.,8.546,8.3774,8.7137,plot estimate
+PC-T-c100,x,Th,°C,451,450.19,451.74,plot estimate
+PC-T-c100,y,Salinity,wt% NaCl eq.,8.943,8.7746,9.1108,plot estimate
+PC-T-c102,x,Th,°C,438,437.26,438.8,plot estimate
+PC-T-c102,y,Salinity,wt% NaCl eq.,8.943,8.7746,9.1108,plot estimate
+PC-T-c104,x,Th,°C,415,414.23,415.77,plot estimate
+PC-T-c104,y,Salinity,wt% NaCl eq.,6.306,6.1377,6.4739,plot estimate
+PC-T-c106,x,Th,°C,462,461.24,462.78,plot estimate
+PC-T-c106,y,Salinity,wt% NaCl eq.,12.06,11.888,12.224,plot estimate
+PC-T-c108,x,Th,°C,408,407.22,408.76,plot estimate
+PC-T-c108,y,Salinity,wt% NaCl eq.,5.123,4.9545,5.2907,plot estimate
+PC-T-c110,x,Th,°C,404.9,404.16,405.71,plot estimate
+PC-T-c110,y,Salinity,wt% NaCl eq.,4.805,4.6368,4.9731,plot estimate
+PC-T-c112,x,Th,°C,396.9,396.17,397.71,plot estimate
+PC-T-c112,y,Salinity,wt% NaCl eq.,4.805,4.6368,4.9731,plot estimate
+PC-T-c114,x,Th,°C,429.9,429.16,430.7,plot estimate
+PC-T-c114,y,Salinity,wt% NaCl eq.,8.284,8.1155,8.4518,plot estimate
+PC-T-c116,x,Th,°C,391,390.21,391.76,plot estimate
+PC-T-c116,y,Salinity,wt% NaCl eq.,3.725,3.5567,3.8929,plot estimate
+PC-T-c118,x,Th,°C,391,390.21,391.76,plot estimate
+PC-T-c118,y,Salinity,wt% NaCl eq.,3.725,3.5567,3.8929,plot estimate
+PC-T-c120,x,Th,°C,389,388.18,389.72,plot estimate
+PC-T-c120,y,Salinity,wt% NaCl eq.,3.725,3.5567,3.8929,plot estimate
+PC-T-c122,x,Th,°C,399,398.21,399.75,plot estimate
+PC-T-c122,y,Salinity,wt% NaCl eq.,3.725,3.5567,3.8929,plot estimate
+PC-T-c124,x,Th,°C,254,253.22,254.76,plot estimate
+PC-T-c124,y,Salinity,wt% NaCl eq.,29.97,29.805,30.142,plot estimate
+PC-T-c126,x,Th,°C,248,247.26,248.8,plot estimate
+PC-T-c126,y,Salinity,wt% NaCl eq.,36.96,36.794,37.131,plot estimate
+PC-T-c128,x,Th,°C,395,394.25,395.79,lower bound
+PC-T-c128,y,Salinity,wt% NaCl eq.,39.76,39.59,39.926,plot estimate
+PC-T-c130,x,Th,°C,415,414.19,415.73,plot estimate
+PC-T-c130,y,Salinity,wt% NaCl eq.,5.266,5.0974,5.4337,plot estimate
+PC-T-c132,x,Th,°C,429.9,429.16,430.7,plot estimate
+PC-T-c132,y,Salinity,wt% NaCl eq.,8.013,7.8453,8.1816,plot estimate
+PC-T-c134,x,Th,°C,430.9,430.18,431.72,plot estimate
+PC-T-c134,y,Salinity,wt% NaCl eq.,8.284,8.1155,8.4518,plot estimate
+PC-K-r154,x,Na,ppm,1.874e+04,18317,19164,plot estimate
+PC-K-r154,y,K,ppm,8305,8091.7,8524,plot estimate
+PC-K-r156,x,Na,ppm,2.043e+04,19974,20899,plot estimate
+PC-K-r156,y,K,ppm,8870,8642.2,9103.9,plot estimate
+PC-K-r158,x,Na,ppm,2.835e+04,27720,29003,plot estimate
+PC-K-r158,y,K,ppm,1.406e+04,13702,14434,plot estimate
+PC-K-r160,x,Na,ppm,2.964e+04,28978,30318,plot estimate
+PC-K-r160,y,K,ppm,9089,8855.6,9328.7,plot estimate
+PC-K-r162,x,Na,ppm,2.42e+04,23655,24750,plot estimate
+PC-K-r162,y,K,ppm,1.034e+04,10077,10615,plot estimate
+PC-K-r164,x,Na,ppm,1.189e+04,11627,12165,plot estimate
+PC-K-r164,y,K,ppm,5733,5585.6,5884,plot estimate
+PC-K-r166,x,Na,ppm,5.323e+04,52043,54451,plot estimate
+PC-K-r166,y,K,ppm,2.951e+04,28753,30290,plot estimate
+PC-K-r168,x,Na,ppm,4.486e+04,43854,45882,plot estimate
+PC-K-r168,y,K,ppm,2.71e+04,26402,27812,plot estimate
+PC-K-r170,x,Na,ppm,4.66e+04,45554,47662,plot estimate
+PC-K-r170,y,K,ppm,2.638e+04,25703,27076,plot estimate
+PC-K-r172,x,Na,ppm,3.74e+04,36565,38256,plot estimate
+PC-K-r172,y,K,ppm,2.262e+04,22042,23220,plot estimate
+PC-K-r174,x,Na,ppm,5.879e+04,57480,60139,plot estimate
+PC-K-r174,y,K,ppm,2.651e+04,25829,27209,plot estimate
+PC-K-r176,x,Na,ppm,7.545e+04,73765,77177,plot estimate
+PC-K-r176,y,K,ppm,1.697e+04,16531,17415,plot estimate
+PC-K-r178,x,Na,ppm,2.983e+04,29162,30511,plot estimate
+PC-K-r178,y,K,ppm,1.664e+04,16212,17078,plot estimate
+PC-K-r180,x,Na,ppm,2.182e+04,21328,22314,plot estimate
+PC-K-r180,y,K,ppm,1.05e+04,10226,10772,plot estimate
+PC-K-r182,x,Na,ppm,6.646e+04,64976,67982,plot estimate
+PC-K-r182,y,K,ppm,3.684e+04,35898,37816,plot estimate
+PC-K-r184,x,Na,ppm,2.514e+04,24573,25710,plot estimate
+PC-K-r184,y,K,ppm,1.524e+04,14850,15643,plot estimate
+PC-K-r186,x,Na,ppm,1.963e+04,19188,20076,plot estimate
+PC-K-r186,y,K,ppm,1.233e+04,12011,12653,plot estimate
+PC-K-r188,x,Na,ppm,1.114e+04,10889,11393,plot estimate
+PC-K-r188,y,K,ppm,3625,3531.8,3720.5,plot estimate
+PC-K-r190,x,Na,ppm,1.442e+04,14093,14745,plot estimate
+PC-K-r190,y,K,ppm,6588,6418.6,6761.5,plot estimate
+PC-K-r192,x,Na,ppm,2.271e+04,22202,23229,plot estimate
+PC-K-r192,y,K,ppm,8531,8311.8,8755.9,plot estimate
+PC-K-r194,x,Na,ppm,1.65e+04,16135,16881,plot estimate
+PC-K-r194,y,K,ppm,8572,8352.2,8798.4,plot estimate
+PC-K-r196,x,Na,ppm,2.492e+04,24366,25494,plot estimate
+PC-K-r196,y,K,ppm,1.118e+04,10895,11477,plot estimate
+PC-K-r198,x,Na,ppm,2.605e+04,25472,26650,plot estimate
+PC-K-r198,y,K,ppm,1.126e+04,10975,11562,plot estimate
+PC-K-r200,x,Na,ppm,2.145e+04,20970,21941,plot estimate
+PC-K-r200,y,K,ppm,8145,7935.3,8359.3,plot estimate
+PC-K-r202,x,Na,ppm,2.853e+04,27895,29186,plot estimate
+PC-K-r202,y,K,ppm,1.444e+04,14074,14826,plot estimate
+PC-K-r204,x,Na,ppm,1.429e+04,13975,14621,plot estimate
+PC-K-r204,y,K,ppm,3967,3865.3,4071.8,plot estimate
+PC-K-r206,x,Na,ppm,1.426e+04,13945,14590,plot estimate
+PC-K-r206,y,K,ppm,4717,4595.8,4841.3,plot estimate
+PC-K-r208,x,Na,ppm,2.122e+04,20750,21710,plot estimate
+PC-K-r208,y,K,ppm,6750,6577.1,6928.5,plot estimate
+PC-K-r210,x,Na,ppm,1.65e+04,16135,16881,plot estimate
+PC-K-r210,y,K,ppm,3797,3699.2,3896.9,plot estimate
+PC-K-r212,x,Na,ppm,1.4e+04,13682,14315,plot estimate
+PC-K-r212,y,K,ppm,5460,5319.8,5604.1,plot estimate
+PC-K-r214,x,Na,ppm,1.336e+04,13060,13664,plot estimate
+PC-K-r214,y,K,ppm,3004,2927.3,3083.7,plot estimate
+PC-K-r216,x,Na,ppm,8735,8539.3,8934.4,plot estimate
+PC-K-r216,y,K,ppm,4065,3960.6,4172.2,plot estimate
+PC-K-c10,x,Na,ppm,881.4,861.65,901.51,plot estimate
+PC-K-c10,y,K,ppm,929.8,905.94,954.34,plot estimate
+PC-K-c12,x,Na,ppm,721,704.88,737.49,plot estimate
+PC-K-c12,y,K,ppm,857.9,835.9,880.56,plot estimate
+PC-K-c14,x,Na,ppm,900.2,880.03,920.74,plot estimate
+PC-K-c14,y,K,ppm,458.5,446.67,470.54,plot estimate
+PC-K-c16,x,Na,ppm,774.7,757.41,792.45,plot estimate
+PC-K-c16,y,K,ppm,486.1,473.6,498.9,plot estimate
+PC-K-c18,x,Na,ppm,1.192e+05,1.1657e+05,1.2197e+05,plot estimate
+PC-K-c18,y,K,ppm,4.229e+04,41200,43401,plot estimate
+PC-K-c20,x,Na,ppm,1.136e+05,1.1105e+05,1.1618e+05,plot estimate
+PC-K-c20,y,K,ppm,3.371e+04,32840,34595,plot estimate
+PC-Cs-r2,x,Na+K,ppm,2.93e+04,29004,29600,plot estimate
+PC-Cs-r2,y,Cs,ppm,9.03,8.7988,9.2675,plot estimate
+PC-Cs-r4,x,Na+K,ppm,4.238e+04,41948,42810,plot estimate
+PC-Cs-r4,y,Cs,ppm,7.763,7.5642,7.9671,plot estimate
+PC-Cs-r6,x,Na+K,ppm,3.871e+04,38315,39102,plot estimate
+PC-Cs-r6,y,Cs,ppm,19.61,19.106,20.124,plot estimate
+PC-Cs-r8,x,Na+K,ppm,3.452e+04,34173,34875,plot estimate
+PC-Cs-r8,y,Cs,ppm,15.03,14.647,15.427,plot estimate
+PC-Cs-r10,x,Na+K,ppm,1.763e+04,17449,17807,plot estimate
+PC-Cs-r10,y,Cs,ppm,11.08,10.799,11.374,plot estimate
+PC-Cs-r12,x,Na+K,ppm,8.268e+04,81841,83523,plot estimate
+PC-Cs-r12,y,Cs,ppm,21.05,20.506,21.598,plot estimate
+PC-Cs-r14,x,Na+K,ppm,7.193e+04,71207,72670,plot estimate
+PC-Cs-r14,y,Cs,ppm,13.15,12.809,13.491,plot estimate
+PC-Cs-r16,x,Na+K,ppm,8.524e+04,84377,86111,plot estimate
+PC-Cs-r16,y,Cs,ppm,16.17,15.758,16.598,plot estimate
+PC-Cs-r18,x,Na+K,ppm,9.243e+04,91500,93380,plot estimate
+PC-Cs-r18,y,Cs,ppm,575.6,560.89,590.77,plot estimate
+PC-Cs-r20,x,Na+K,ppm,1.031e+05,1.021e+05,1.042e+05,plot estimate
+PC-Cs-r20,y,Cs,ppm,30.27,29.49,31.061,plot estimate
+PC-Cs-r22,x,Na+K,ppm,4.033e+04,39919,40739,plot estimate
+PC-Cs-r22,y,Cs,ppm,14.56,14.19,14.946,plot estimate
+PC-Cs-r24,x,Na+K,ppm,3.196e+04,31633,32283,plot estimate
+PC-Cs-r24,y,Cs,ppm,34.1,33.231,35.002,plot estimate
+PC-Cs-r26,x,Na+K,ppm,2.506e+04,24805,25315,plot estimate
+PC-Cs-r26,y,Cs,ppm,4.199,4.0917,4.3097,plot estimate
+PC-Cs-r28,x,Na+K,ppm,3.614e+04,35773,36508,plot estimate
+PC-Cs-r28,y,Cs,ppm,10.87,10.59,11.154,plot estimate
+PC-Cs-r30,x,Na+K,ppm,3.733e+04,36952,37711,plot estimate
+PC-Cs-r30,y,Cs,ppm,7.955,7.7508,8.1637,plot estimate
+PC-Cs-r32,x,Na+K,ppm,2.958e+04,29282,29884,plot estimate
+PC-Cs-r32,y,Cs,ppm,14.78,14.399,15.166,plot estimate
+PC-Cs-c0,x,Na+K,ppm,1.477e+04,14620,14920,plot estimate
+PC-Cs-c0,y,Cs,ppm,5.024,4.8949,5.1557,plot estimate
+PC-Cs-c2,x,Na+K,ppm,1.9e+04,18804,19191,plot estimate
+PC-Cs-c2,y,Cs,ppm,4.963,4.8357,5.0933,plot estimate
+PC-Cs-c4,x,Na+K,ppm,1.637e+04,16206,16539,plot estimate
+PC-Cs-c4,y,Cs,ppm,7.016,6.8363,7.2004,plot estimate
+PC-Pb-r247,x,Na+K,ppm,2.932e+04,29022,29623,plot estimate
+PC-Pb-r247,y,Pb,ppm,69.91,68.118,71.739,plot estimate
+PC-Pb-r249,x,Na+K,ppm,4.239e+04,41961,42830,plot estimate
+PC-Pb-r249,y,Pb,ppm,77.26,75.28,79.283,plot estimate
+PC-Pb-r251,x,Na+K,ppm,3.873e+04,38331,39125,plot estimate
+PC-Pb-r251,y,Pb,ppm,110,107.21,112.91,plot estimate
+PC-Pb-r253,x,Na+K,ppm,3.45e+04,34149,34857,plot estimate
+PC-Pb-r253,y,Pb,ppm,63.26,61.638,64.915,plot estimate
+PC-Pb-r255,x,Na+K,ppm,1.762e+04,17441,17802,plot estimate
+PC-Pb-r255,y,Pb,ppm,29.13,28.386,29.895,plot estimate
+PC-Pb-r257,x,Na+K,ppm,8.269e+04,81843,83538,plot estimate
+PC-Pb-r257,y,Pb,ppm,228.6,222.8,234.64,plot estimate
+PC-Pb-r259,x,Na+K,ppm,7.198e+04,71250,72726,plot estimate
+PC-Pb-r259,y,Pb,ppm,119,115.91,122.08,plot estimate
+PC-Pb-r261,x,Na+K,ppm,8.527e+04,84403,86151,plot estimate
+PC-Pb-r261,y,Pb,ppm,412.5,401.97,423.34,plot estimate
+PC-Pb-r263,x,Na+K,ppm,9.237e+04,91424,93318,plot estimate
+PC-Pb-r263,y,Pb,ppm,4533,4416.9,4651.7,plot estimate
+PC-Pb-r265,x,Na+K,ppm,1.032e+05,1.0213e+05,1.0424e+05,plot estimate
+PC-Pb-r265,y,Pb,ppm,160.6,156.45,164.76,plot estimate
+PC-Pb-r267,x,Na+K,ppm,3.194e+04,31618,32273,plot estimate
+PC-Pb-r267,y,Pb,ppm,42.51,41.423,43.626,plot estimate
+PC-Pb-r269,x,Na+K,ppm,3.613e+04,35765,36505,plot estimate
+PC-Pb-r269,y,Pb,ppm,47.21,46.001,48.447,plot estimate
+PC-Pb-r271,x,Na+K,ppm,3.73e+04,36919,37683,plot estimate
+PC-Pb-r271,y,Pb,ppm,59.37,57.851,60.927,plot estimate
+PC-Pb-r273,x,Na+K,ppm,2.958e+04,29275,29881,plot estimate
+PC-Pb-r273,y,Pb,ppm,37.81,36.846,38.805,plot estimate
+PC-Pb-r275,x,Na+K,ppm,1.898e+04,18783,19172,plot estimate
+PC-Pb-r275,y,Pb,ppm,38.19,37.209,39.187,plot estimate
+PC-Pb-r277,x,Na+K,ppm,2.03e+04,20092,20508,plot estimate
+PC-Pb-r277,y,Pb,ppm,40.49,39.451,41.549,plot estimate
+PC-Cu-r53,x,Na,ppm,1.875e+04,18551,18942,axis disputed
+PC-Cu-r53,y,Cu,ppm,1.055e+04,10276,10825,plot estimate
+PC-Cu-r55,x,Na,ppm,2.046e+04,20251,20678,axis disputed
+PC-Cu-r55,y,Cu,ppm,4965,4837.3,5095.6,plot estimate
+PC-Cu-r57,x,Na,ppm,2.833e+04,28039,28630,axis disputed
+PC-Cu-r57,y,Cu,ppm,8026,7820.2,8237.9,plot estimate
+PC-Cu-r59,x,Na,ppm,2.963e+04,29324,29942,axis disputed
+PC-Cu-r59,y,Cu,ppm,5434,5294,5576.8,plot estimate
+PC-Cu-r61,x,Na,ppm,2.42e+04,23946,24450,axis disputed
+PC-Cu-r61,y,Cu,ppm,4427,4313.5,4543.9,plot estimate
+PC-Cu-r63,x,Na,ppm,1.189e+04,11770,12018,axis disputed
+PC-Cu-r63,y,Cu,ppm,2466,2402.7,2531,plot estimate
+PC-Cu-r65,x,Na,ppm,5.322e+04,52664,53773,axis disputed
+PC-Cu-r65,y,Cu,ppm,2596,2528.9,2663.9,plot estimate
+PC-Cu-r67,x,Na,ppm,4.487e+04,44409,45344,axis disputed
+PC-Cu-r67,y,Cu,ppm,3564,3472.1,3657.5,plot estimate
+PC-Cu-r69,x,Na,ppm,4.666e+04,46174,47146,axis disputed
+PC-Cu-r69,y,Cu,ppm,3436,3347.3,3526.1,plot estimate
+PC-Cu-r71,x,Na,ppm,3.744e+04,37049,37829,axis disputed
+PC-Cu-r71,y,Cu,ppm,6320,6158,6486.9,plot estimate
+PC-Cu-r73,x,Na,ppm,5.878e+04,58166,59391,axis disputed
+PC-Cu-r73,y,Cu,ppm,3124,3043.7,3206.2,plot estimate
+PC-Cu-r75,x,Na,ppm,7.55e+04,74715,76288,axis disputed
+PC-Cu-r75,y,Cu,ppm,2472,2408.5,2537.1,plot estimate
+PC-Cu-r77,x,Na,ppm,2.983e+04,29525,30147,axis disputed
+PC-Cu-r77,y,Cu,ppm,1258,1225.8,1291.2,plot estimate
+PC-Cu-r79,x,Na,ppm,2.184e+04,21617,22072,axis disputed
+PC-Cu-r79,y,Cu,ppm,670.7,653.44,688.34,plot estimate
+PC-Cu-r81,x,Na,ppm,6.645e+04,65762,67147,axis disputed
+PC-Cu-r81,y,Cu,ppm,2946,2870.7,3024,plot estimate
+PC-Cu-r83,x,Na,ppm,2.513e+04,24873,25397,axis disputed
+PC-Cu-r83,y,Cu,ppm,664.2,647.1,681.66,plot estimate
+PC-Cu-r85,x,Na,ppm,1.964e+04,19439,19849,axis disputed
+PC-Cu-r85,y,Cu,ppm,2024,1972,2077.3,plot estimate
+PC-Cu-r87,x,Na,ppm,1.114e+04,11026,11259,axis disputed
+PC-Cu-r87,y,Cu,ppm,1324,1290.2,1359.1,plot estimate
+PC-Cu-r89,x,Na,ppm,1.334e+04,13204,13482,axis disputed
+PC-Cu-r89,y,Cu,ppm,941.2,917.06,966.04,plot estimate
+PC-Cu-r91,x,Na,ppm,1.442e+04,14275,14575,axis disputed
+PC-Cu-r91,y,Cu,ppm,120.2,117.13,123.38,plot estimate
+PC-Cu-r93,x,Na,ppm,1.485e+04,14698,15007,axis disputed
+PC-Cu-r93,y,Cu,ppm,2997,2920.1,3076.1,plot estimate
+PC-Cu-r95,x,Na,ppm,2.271e+04,22476,22950,axis disputed
+PC-Cu-r95,y,Cu,ppm,6351,6188,6518.5,plot estimate
+PC-Cu-r97,x,Na,ppm,1.652e+04,16345,16689,axis disputed
+PC-Cu-r97,y,Cu,ppm,5460,5319.9,5604,plot estimate
+PC-Cu-r99,x,Na,ppm,2.496e+04,24704,25224,axis disputed
+PC-Cu-r99,y,Cu,ppm,3225,3141.8,3309.6,plot estimate
+PC-Cu-r101,x,Na,ppm,2.608e+04,25811,26355,axis disputed
+PC-Cu-r101,y,Cu,ppm,1418,1381.3,1455.1,plot estimate
+PC-Cu-r103,x,Na,ppm,2.144e+04,21221,21668,axis disputed
+PC-Cu-r103,y,Cu,ppm,360.1,350.88,369.63,plot estimate
+PC-Cu-r105,x,Na,ppm,2.853e+04,28231,28826,axis disputed
+PC-Cu-r105,y,Cu,ppm,510.4,497.27,523.83,plot estimate
+PC-Cu-r107,x,Na,ppm,1.43e+04,14150,14448,axis disputed
+PC-Cu-r107,y,Cu,ppm,5636,5491.3,5784.6,plot estimate
+PC-Cu-r109,x,Na,ppm,1.228e+04,12155,12411,axis disputed
+PC-Cu-r109,y,Cu,ppm,5050,4920.7,5183.5,plot estimate
+PC-Cu-r111,x,Na,ppm,1.427e+04,14122,14420,axis disputed
+PC-Cu-r111,y,Cu,ppm,1503,1464.6,1542.8,plot estimate
+PC-Cu-r113,x,Na,ppm,2.121e+04,20995,21437,axis disputed
+PC-Cu-r113,y,Cu,ppm,1.113e+04,10842,11421,plot estimate
+PC-Cu-r115,x,Na,ppm,1.652e+04,16345,16689,axis disputed
+PC-Cu-r115,y,Cu,ppm,1421,1384.7,1458.7,plot estimate
+PC-Cu-r117,x,Na,ppm,1.401e+04,13863,14155,axis disputed
+PC-Cu-r117,y,Cu,ppm,5473,5332.9,5617.7,plot estimate
+PC-Cu-r119,x,Na,ppm,1.337e+04,13230,13509,axis disputed
+PC-Cu-r119,y,Cu,ppm,5150,5017.5,5285.5,plot estimate
+PC-Cu-r121,x,Na,ppm,8733,8642.9,8824.9,axis disputed
+PC-Cu-r121,y,Cu,ppm,2354,2293.8,2416.3,plot estimate
+PC-Cu-r123,x,Na,ppm,1.061e+04,10502,10723,axis disputed
+PC-Cu-r123,y,Cu,ppm,5038,4908.6,5170.8,plot estimate
+PC-Cu-r125,x,Na,ppm,7846,7764.7,7928.1,axis disputed
+PC-Cu-r125,y,Cu,ppm,3256,3172.6,3342,plot estimate

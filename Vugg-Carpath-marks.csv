@@ -1,0 +1,968 @@
+﻿id,panel,legend,match,candidates,legend_paths,coincident,flags,annotation,symbol,cmyk,x_pt,y_pt,path,parts
+RF-T-r323,RF-T,"RF-05-GH-203, Ass. 1",Unique legend style,"RF-05-GH-203, Ass. 1",r409,2,Hotter arrow · lower bound | Overplotted,c404,square,"[0.4582,0.008453,1.0,0.0]",4514.9003,845.0345,r323,1
+RF-T-r325,RF-T,"RF-05-GH-203, Ass. 1",Unique legend style,"RF-05-GH-203, Ass. 1",r409,2,Overplotted | On or near salinity baseline,,square,"[0.4582,0.008453,1.0,0.0]",4490.3533,853.1395,r325,1
+RF-T-r327,RF-T,"RF-05-GH-203, Ass. 1",Unique legend style,"RF-05-GH-203, Ass. 1",r409,2,Overplotted | On or near salinity baseline,,square,"[0.4582,0.008453,1.0,0.0]",4488.4724,853.1395,r327,1
+RF-T-r329,RF-T,"RF-05-GH-203, Ass. 1",Unique legend style,"RF-05-GH-203, Ass. 1",r409,2,Hotter arrow · lower bound | Overplotted,c404,square,"[0.4582,0.008453,1.0,0.0]",4514.9003,845.0345,r329,1
+RF-T-r331,RF-T,"RF-05-GH-203, Ass. 1",Unique legend style,"RF-05-GH-203, Ass. 1",r409,1,On or near salinity baseline,,square,"[0.4582,0.008453,1.0,0.0]",4487.7205,853.1395,r331,1
+RF-T-r333,RF-T,"RF-05-GH-203, Ass. 2",Unique legend style,"RF-05-GH-203, Ass. 2",r411,1,On or near salinity baseline,,square,"[0.011383,0.18497,0.97943,0.0]",4491.9514,853.1395,r333,1
+RF-T-r335,RF-T,"RF-05-GH-203, Ass. 2",Unique legend style,"RF-05-GH-203, Ass. 2",r411,1,On or near salinity baseline,,square,"[0.011383,0.18497,0.97943,0.0]",4468.1585,853.1395,r335,1
+RF-T-r337,RF-T,"RF-05-GH-203, Ass. 2",Unique legend style,"RF-05-GH-203, Ass. 2",r411,1,On or near salinity baseline,,square,"[0.011383,0.18497,0.97943,0.0]",4489.3203,853.1395,r337,1
+RF-T-r339,RF-T,"RF-05-GH-203, Ass. 2",Unique legend style,"RF-05-GH-203, Ass. 2",r411,1,On or near salinity baseline,,square,"[0.011383,0.18497,0.97943,0.0]",4499.9473,853.1395,r339,1
+RF-T-r341,RF-T,"RF-05-GH-203, Ass. 3",Unique legend style,"RF-05-GH-203, Ass. 3",r413,1,,,square,"[0.004364,0.46616,1.0,0.0]",4505.4011,845.0345,r341,1
+RF-T-r343,RF-T,"RF-05-GH-203, Ass. 3",Unique legend style,"RF-05-GH-203, Ass. 3",r413,1,On or near salinity baseline,,square,"[0.004364,0.46616,1.0,0.0]",4488.6601,853.1395,r343,1
+RF-T-r345,RF-T,"RF-05-GH-203, Ass. 3",Unique legend style,"RF-05-GH-203, Ass. 3",r413,1,,,square,"[0.004364,0.46616,1.0,0.0]",4490.824,837.494,r345,1
+RF-T-r347,RF-T,"RF-05-GH-203, Ass. 3",Unique legend style,"RF-05-GH-203, Ass. 3",r413,1,On or near salinity baseline,,square,"[0.004364,0.46616,1.0,0.0]",4491.4822,853.1395,r347,1
+RF-T-r349,RF-T,"RF-05-GH-203, Ass. 3",Unique legend style,"RF-05-GH-203, Ass. 3",r413,1,On or near salinity baseline,,square,"[0.004364,0.46616,1.0,0.0]",4497.6887,853.1395,r349,1
+RF-T-r351,RF-T,"RF-05-GH-203, Ass. 4",Unique legend style,"RF-05-GH-203, Ass. 4",r415,2,Overplotted | On or near salinity baseline,,square,"[0.0,0.74252,1.0,0.0]",4490.3533,853.1395,r351,1
+RF-T-r353,RF-T,"RF-05-GH-203, Ass. 4",Unique legend style,"RF-05-GH-203, Ass. 4",r415,1,On or near salinity baseline,,square,"[0.0,0.74252,1.0,0.0]",4479.5374,853.1395,r353,1
+RF-T-r355,RF-T,"RF-05-GH-203, Ass. 4",Unique legend style,"RF-05-GH-203, Ass. 4",r415,1,On or near salinity baseline,,square,"[0.0,0.74252,1.0,0.0]",4483.1126,853.1395,r355,1
+RF-T-r357,RF-T,"RF-05-GH-203, Ass. 4",Unique legend style,"RF-05-GH-203, Ass. 4",r415,1,On or near salinity baseline,,square,"[0.0,0.74252,1.0,0.0]",4500.791,853.1395,r357,1
+RF-T-r359,RF-T,"RF-05-GH-203, Ass. 5",Unique legend style,"RF-05-GH-203, Ass. 5",r417,3,Hotter arrow · lower bound | Overplotted | On or near salinity baseline,c402,square,"[0.68814,0.63687,0.16489,0.016602]",4514.9003,853.1395,r359,1
+RF-T-r361,RF-T,"RF-05-GH-203, Ass. 5",Unique legend style,"RF-05-GH-203, Ass. 5",r417,1,On or near salinity baseline,,square,"[0.68814,0.63687,0.16489,0.016602]",4450.1023,853.1395,r361,1
+RF-T-r363,RF-T,"RF-05-GH-203, Ass. 5",Unique legend style,"RF-05-GH-203, Ass. 5",r417,1,On or near salinity baseline,,square,"[0.68814,0.63687,0.16489,0.016602]",4489.1313,853.1395,r363,1
+RF-T-r365,RF-T,"RF-05-GH-203, Ass. 5",Unique legend style,"RF-05-GH-203, Ass. 5",r417,1,On or near salinity baseline,,square,"[0.68814,0.63687,0.16489,0.016602]",4490.4475,853.1395,r365,1
+RF-T-r367,RF-T,"RF-05-GH-203, Ass. 5",Unique legend style,"RF-05-GH-203, Ass. 5",r417,1,On or near salinity baseline,,square,"[0.68814,0.63687,0.16489,0.016602]",4501.8264,853.1395,r367,1
+RF-T-r369,RF-T,"RF-05-GH-203, Ass. 5",Unique legend style,"RF-05-GH-203, Ass. 5",r417,1,On or near salinity baseline,,square,"[0.68814,0.63687,0.16489,0.016602]",4488.7549,853.1395,r369,1
+RF-T-r371,RF-T,"RF-05-GH-203, Ass. 5",Unique legend style,"RF-05-GH-203, Ass. 5",r417,1,On or near salinity baseline,,square,"[0.68814,0.63687,0.16489,0.016602]",4506.4348,853.1395,r371,1
+RF-T-r373,RF-T,"RF-05-GH-203, Ass. 6",Unique legend style,"RF-05-GH-203, Ass. 6",r419,1,On or near salinity baseline,,square,"[1.0,1.0,0.13046,0.10764]",4470.5107,853.1395,r373,1
+RF-T-r375,RF-T,"RF-05-GH-203, Ass. 6",Unique legend style,"RF-05-GH-203, Ass. 6",r419,1,On or near salinity baseline,,square,"[1.0,1.0,0.13046,0.10764]",4460.5413,853.1395,r375,1
+RF-T-r377,RF-T,"RF-05-GH-203, Ass. 8",Unique legend style,"RF-05-GH-203, Ass. 8",r421,1,,,square,"[0.004089,0.51284,0.0,0.0]",4514.9003,617.319,r377,1
+RF-T-r379,RF-T,"RF-05-GH-203, Ass. 8",Unique legend style,"RF-05-GH-203, Ass. 8",r421,1,,,square,"[0.004089,0.51284,0.0,0.0]",4490.4475,630.7965,r379,1
+RF-T-r381,RF-T,"RF-05-GH-203, Ass. 8",Unique legend style,"RF-05-GH-203, Ass. 8",r421,1,,,square,"[0.004089,0.51284,0.0,0.0]",4483.2996,617.319,r381,1
+RF-T-r383,RF-T,"RF-05-GH-203, Ass. 8",Unique legend style,"RF-05-GH-203, Ass. 8",r421,1,Hotter arrow · lower bound,c400,square,"[0.004089,0.51284,0.0,0.0]",4514.9003,644.652,r383,1
+RF-T-r385,RF-T,"RF-05-GH-203, Ass. 8",Unique legend style,"RF-05-GH-203, Ass. 8",r421,1,,,square,"[0.004089,0.51284,0.0,0.0]",4485.7442,603.8401,r385,1
+RF-T-r387,RF-T,"RF-05-GH-203, Ass. 10",Unique legend style,"RF-05-GH-203, Ass. 10",r423,2,Overplotted | On or near salinity baseline,,square,"[0.0,0.98975,1.0,0.0]",4488.4724,853.1395,r387,1
+RF-T-r389,RF-T,"RF-05-GH-203, Ass. 10",Unique legend style,"RF-05-GH-203, Ass. 10",r423,1,On or near salinity baseline,,square,"[0.0,0.98975,1.0,0.0]",4487.0618,853.1395,r389,1
+RF-T-r391,RF-T,"RF-05-GH-203, Ass. 10",Unique legend style,"RF-05-GH-203, Ass. 10",r423,1,On or near salinity baseline,,square,"[0.0,0.98975,1.0,0.0]",4486.1206,853.1395,r391,1
+RF-T-r393,RF-T,"RF-05-GH-203, Ass. 10",Unique legend style,"RF-05-GH-203, Ass. 10",r423,1,On or near salinity baseline,,square,"[0.0,0.98975,1.0,0.0]",4487.5315,853.1395,r393,1
+RF-T-r395,RF-T,"RF-05-GH-203, Ass. 10",Unique legend style,"RF-05-GH-203, Ass. 10",r423,1,On or near salinity baseline,,square,"[0.0,0.98975,1.0,0.0]",4491.6702,853.1395,r395,1
+RF-T-r397,RF-T,"RF-05-GH-203, Ass. 11",Unique legend style,"RF-05-GH-203, Ass. 11",r425,1,,,square,"[0.84576,0.17978,1.0,0.047089]",4491.7644,845.0345,r397,1
+RF-T-r399,RF-T,"RF-05-GH-203, Ass. 11",Unique legend style,"RF-05-GH-203, Ass. 11",r425,1,On or near salinity baseline,,square,"[0.84576,0.17978,1.0,0.047089]",4493.4561,853.1395,r399,1
+RF-T-r401,RF-T,"RF-05-GH-203, Ass. 11",Unique legend style,"RF-05-GH-203, Ass. 11",r425,3,Hotter arrow · lower bound | Overplotted | On or near salinity baseline,c402,square,"[0.84576,0.17978,1.0,0.047089]",4514.9003,853.1395,r401,1
+RF-T-r403,RF-T,"RF-05-GH-203, Ass. 11",Unique legend style,"RF-05-GH-203, Ass. 11",r425,3,Hotter arrow · lower bound | Overplotted | On or near salinity baseline,c402,square,"[0.84576,0.17978,1.0,0.047089]",4514.9003,853.1395,r403,1
+RF-T-c178,RF-T,"RF-04-GH-54, Ass. 1",Unique legend style,"RF-04-GH-54, Ass. 1",c352,1,,,diamond,"[0.37357,0.081361,0.059358,0.0]",4463.6914,752.8074,c178,1
+RF-T-c180,RF-T,"RF-04-GH-54, Ass. 1",Unique legend style,"RF-04-GH-54, Ass. 1",c352,1,,,diamond,"[0.37357,0.081361,0.059358,0.0]",4465.855,752.8074,c180,1
+RF-T-c182,RF-T,"RF-04-GH-54, Ass. 1",Unique legend style,"RF-04-GH-54, Ass. 1",c352,1,,,diamond,"[0.37357,0.081361,0.059358,0.0]",4467.2666,752.8074,c182,1
+RF-T-c184,RF-T,"RF-04-GH-54, Ass. 1",Unique legend style,"RF-04-GH-54, Ass. 1",c352,1,,,diamond,"[0.37357,0.081361,0.059358,0.0]",4462.2818,752.8074,c184,1
+RF-T-c186,RF-T,"RF-04-GH-54, Ass. 2",Unique legend style,"RF-04-GH-54, Ass. 2",c354,1,,,diamond,"[0.004089,0.51284,0.0,0.0]",4462.564,760.3474,c186,1
+RF-T-c188,RF-T,"RF-04-GH-54, Ass. 2",Unique legend style,"RF-04-GH-54, Ass. 2",c354,1,,,diamond,"[0.004089,0.51284,0.0,0.0]",4462.2818,760.3474,c188,1
+RF-T-c190,RF-T,"RF-04-GH-54, Ass. 2",Unique legend style,"RF-04-GH-54, Ass. 2",c354,1,,,diamond,"[0.004089,0.51284,0.0,0.0]",4462.3765,760.3474,c190,1
+RF-T-c192,RF-T,"RF-04-GH-54, Ass. 2",Unique legend style,"RF-04-GH-54, Ass. 2",c354,2,Overplotted,,diamond,"[0.004089,0.51284,0.0,0.0]",4462.752,760.3474,c192,1
+RF-T-c194,RF-T,"RF-04-GH-54, Ass. 2",Unique legend style,"RF-04-GH-54, Ass. 2",c354,1,,,diamond,"[0.004089,0.51284,0.0,0.0]",4465.0088,752.8074,c194,1
+RF-T-c196,RF-T,"RF-04-GH-54, Ass. 2",Unique legend style,"RF-04-GH-54, Ass. 2",c354,1,,,diamond,"[0.004089,0.51284,0.0,0.0]",4463.5991,760.3474,c196,1
+RF-T-c198,RF-T,"RF-04-GH-54, Ass. 2",Unique legend style,"RF-04-GH-54, Ass. 2",c354,2,Overplotted,,diamond,"[0.004089,0.51284,0.0,0.0]",4462.752,760.3474,c198,1
+RF-T-c200,RF-T,"RF-04-GH-54, Ass. 3",Unique legend style,"RF-04-GH-54, Ass. 3",c356,1,,,diamond,"[0.17105,0.45216,0.0,0.0]",4461.2471,752.8074,c200,1
+RF-T-c202,RF-T,"RF-04-GH-54, Ass. 3",Unique legend style,"RF-04-GH-54, Ass. 3",c356,1,,,diamond,"[0.17105,0.45216,0.0,0.0]",4461.0596,752.8074,c202,1
+RF-T-c204,RF-T,"RF-04-GH-54, Ass. 3",Unique legend style,"RF-04-GH-54, Ass. 3",c356,1,,,diamond,"[0.17105,0.45216,0.0,0.0]",4463.2227,760.3474,c204,1
+RF-T-c206,RF-T,"RF-04-GH-54, Ass. 3",Unique legend style,"RF-04-GH-54, Ass. 3",c356,1,,,diamond,"[0.17105,0.45216,0.0,0.0]",4466.2315,760.3474,c206,1
+RF-T-c208,RF-T,"RF-04-GH-54, Ass. 4",Unique legend style,"RF-04-GH-54, Ass. 4",c358,1,,,diamond,"[0.025208,0.21167,0.42609,0.0]",4428.4258,760.3474,c208,1
+RF-T-c210,RF-T,"RF-04-GH-54, Ass. 4",Unique legend style,"RF-04-GH-54, Ass. 4",c358,1,,,diamond,"[0.025208,0.21167,0.42609,0.0]",4430.2119,760.3474,c210,1
+RF-T-c212,RF-T,"RF-04-GH-54, Ass. 4",Unique legend style,"RF-04-GH-54, Ass. 4",c358,1,,,diamond,"[0.025208,0.21167,0.42609,0.0]",4400.3071,760.3474,c212,1
+RF-T-c214,RF-T,"RF-04-GH-54, Ass. 4",Unique legend style,"RF-04-GH-54, Ass. 4",c358,1,Hotter arrow · lower bound,c398,diamond,"[0.025208,0.21167,0.42609,0.0]",4488.521,738.0095,c214,1
+RF-T-c216,RF-T,"RF-04-GH-54, Ass. 4",Unique legend style,"RF-04-GH-54, Ass. 4",c358,1,,,diamond,"[0.025208,0.21167,0.42609,0.0]",4414.5073,760.3474,c216,1
+RF-T-c218,RF-T,"RF-04-GH-54, Ass. 5",Unique legend style,"RF-04-GH-54, Ass. 5",c360,1,,,diamond,"[0.86612,0.66796,0.01471,0.000671]",4468.3003,767.511,c218,1
+RF-T-c220,RF-T,"RF-04-GH-54, Ass. 5",Unique legend style,"RF-04-GH-54, Ass. 5",c360,1,,,diamond,"[0.86612,0.66796,0.01471,0.000671]",4469.523,752.8074,c220,1
+RF-T-c222,RF-T,"RF-04-GH-54, Ass. 5",Unique legend style,"RF-04-GH-54, Ass. 5",c360,1,,,diamond,"[0.86612,0.66796,0.01471,0.000671]",4471.7798,760.3474,c222,1
+RF-T-c224,RF-T,"RF-04-GH-54, Ass. 5",Unique legend style,"RF-04-GH-54, Ass. 5",c360,1,,,diamond,"[0.86612,0.66796,0.01471,0.000671]",4466.9834,760.3474,c224,1
+RF-T-c226,RF-T,"RF-04-GH-54, Ass. 6",Unique legend style,"RF-04-GH-54, Ass. 6",c362,1,Hotter arrow · lower bound,c396,diamond,"[0.71661,0.093538,0.24192,0.0]",4488.521,760.3474,c226,1
+RF-T-c228,RF-T,"RF-04-GH-54, Ass. 6",Unique legend style,"RF-04-GH-54, Ass. 6",c362,1,,,diamond,"[0.71661,0.093538,0.24192,0.0]",4484.1929,752.8074,c228,1
+RF-T-c230,RF-T,"RF-04-GH-54, Ass. 6",Unique legend style,"RF-04-GH-54, Ass. 6",c362,1,,,diamond,"[0.71661,0.093538,0.24192,0.0]",4493.3154,752.8074,c230,1
+RF-T-c232,RF-T,"RF-04-GH-54, Ass. 6",Unique legend style,"RF-04-GH-54, Ass. 6",c362,1,,,diamond,"[0.71661,0.093538,0.24192,0.0]",4447.2349,760.3474,c232,1
+RF-T-c234,RF-T,"RF-04-GH-54, Ass. 6",Unique legend style,"RF-04-GH-54, Ass. 6",c362,1,,,diamond,"[0.71661,0.093538,0.24192,0.0]",4469.8989,752.8074,c234,1
+RF-T-c236,RF-T,"RF-05-GH-207b, Ass. 1",Unique legend style,"RF-05-GH-207b, Ass. 1",c364,1,,,triangle,"[0.4582,0.008453,1.0,0.0]",4428.897,798.5205,c236,1
+RF-T-c238,RF-T,"RF-05-GH-207b, Ass. 1",Unique legend style,"RF-05-GH-207b, Ass. 1",c364,1,,,triangle,"[0.4582,0.008453,1.0,0.0]",4433.3154,806.155,c238,1
+RF-T-c240,RF-T,"RF-05-GH-207b, Ass. 1",Unique legend style,"RF-05-GH-207b, Ass. 1",c364,1,,,triangle,"[0.4582,0.008453,1.0,0.0]",4425.98,806.155,c240,1
+RF-T-c242,RF-T,"RF-05-GH-207b, Ass. 1",Unique legend style,"RF-05-GH-207b, Ass. 1",c364,2,Overplotted,,triangle,"[0.4582,0.008453,1.0,0.0]",4427.1079,798.5205,c242,1
+RF-T-c244,RF-T,"RF-05-GH-207b, Ass. 2",Unique legend style,"RF-05-GH-207b, Ass. 2",c366,1,,,triangle,"[0.63696,0.56463,0.91427,0.63339]",4427.9561,790.415,c244,1
+RF-T-c246,RF-T,"RF-05-GH-207b, Ass. 2",Unique legend style,"RF-05-GH-207b, Ass. 2",c366,1,,,triangle,"[0.63696,0.56463,0.91427,0.63339]",4427.0156,790.415,c246,1
+RF-T-c248,RF-T,"RF-05-GH-207b, Ass. 2",Unique legend style,"RF-05-GH-207b, Ass. 2",c366,1,,,triangle,"[0.63696,0.56463,0.91427,0.63339]",4432.5635,790.415,c248,1
+RF-T-c250,RF-T,"RF-05-GH-207b, Ass. 2",Unique legend style,"RF-05-GH-207b, Ass. 2",c366,1,,,triangle,"[0.63696,0.56463,0.91427,0.63339]",4427.9561,782.7805,c250,1
+RF-T-c252,RF-T,"RF-05-GH-207b, Ass. 2",Unique legend style,"RF-05-GH-207b, Ass. 2",c366,1,,,triangle,"[0.63696,0.56463,0.91427,0.63339]",4427.1079,782.7805,c252,1
+RF-T-c254,RF-T,"RF-05-GH-207b, Ass. 2",Unique legend style,"RF-05-GH-207b, Ass. 2",c366,1,,,triangle,"[0.63696,0.56463,0.91427,0.63339]",4425.0405,782.7805,c254,1
+RF-T-c256,RF-T,"RF-05-GH-207b, Ass. 3",Unique legend style,"RF-05-GH-207b, Ass. 3",c368,1,,,triangle,"[0.25983,0.88855,1.0,0.23896]",4427.3916,790.415,c256,1
+RF-T-c258,RF-T,"RF-05-GH-207b, Ass. 3",Unique legend style,"RF-05-GH-207b, Ass. 3",c368,1,,,triangle,"[0.25983,0.88855,1.0,0.23896]",4428.4258,782.7805,c258,1
+RF-T-c260,RF-T,"RF-05-GH-207b, Ass. 3",Unique legend style,"RF-05-GH-207b, Ass. 3",c368,2,Overplotted,,triangle,"[0.25983,0.88855,1.0,0.23896]",4428.0493,790.415,c260,1
+RF-T-c262,RF-T,"RF-05-GH-207b, Ass. 3",Unique legend style,"RF-05-GH-207b, Ass. 3",c368,1,,,triangle,"[0.25983,0.88855,1.0,0.23896]",4431.812,790.415,c262,1
+RF-T-c264,RF-T,"RF-05-GH-207b, Ass. 4",Unique legend style,"RF-05-GH-207b, Ass. 4",c370,2,Overplotted,,triangle,"[0.38166,0.92789,0.3606,0.098116]",4426.9209,798.5205,c264,1
+RF-T-c266,RF-T,"RF-05-GH-207b, Ass. 4",Unique legend style,"RF-05-GH-207b, Ass. 4",c370,1,,,triangle,"[0.38166,0.92789,0.3606,0.098116]",4428.3321,790.415,c266,1
+RF-T-c268,RF-T,"RF-05-GH-207b, Ass. 4",Unique legend style,"RF-05-GH-207b, Ass. 4",c370,1,,,triangle,"[0.38166,0.92789,0.3606,0.098116]",4425.417,798.5205,c268,1
+RF-T-c270,RF-T,"RF-05-GH-207b, Ass. 4",Unique legend style,"RF-05-GH-207b, Ass. 4",c370,1,,,triangle,"[0.38166,0.92789,0.3606,0.098116]",4426.7324,790.415,c270,1
+RF-T-c272,RF-T,"RF-05-GH-207b, Ass. 4",Unique legend style,"RF-05-GH-207b, Ass. 4",c370,1,,,triangle,"[0.38166,0.92789,0.3606,0.098116]",4430.8706,782.7805,c272,1
+RF-T-c274,RF-T,"RF-05-GH-207b, Ass. 4",Unique legend style,"RF-05-GH-207b, Ass. 4",c370,1,,,triangle,"[0.38166,0.92789,0.3606,0.098116]",4422.4067,790.415,c274,1
+RF-T-c276,RF-T,"RF-05-GH-207b, Ass. 4",Unique legend style,"RF-05-GH-207b, Ass. 4",c370,1,,,triangle,"[0.38166,0.92789,0.3606,0.098116]",4425.6045,798.5205,c276,1
+RF-T-c278,RF-T,"RF-05-GH-207b, Ass. 5",Unique legend style,"RF-05-GH-207b, Ass. 5",c372,1,,,triangle,"[0.98193,0.96219,0.043458,0.004944]",4435.7622,813.6956,c278,1
+RF-T-c280,RF-T,"RF-05-GH-207b, Ass. 5",Unique legend style,"RF-05-GH-207b, Ass. 5",c372,1,,,triangle,"[0.98193,0.96219,0.043458,0.004944]",4353.7549,821.8,c280,1
+RF-T-c282,RF-T,"RF-05-GH-207b, Ass. 5",Unique legend style,"RF-05-GH-207b, Ass. 5",c372,1,,,triangle,"[0.98193,0.96219,0.043458,0.004944]",4372.0928,813.6956,c282,1
+RF-T-c284,RF-T,"RF-05-GH-207b, Ass. 5",Unique legend style,"RF-05-GH-207b, Ass. 5",c372,1,,,triangle,"[0.98193,0.96219,0.043458,0.004944]",4402.8462,821.8,c284,1
+RF-T-c286,RF-T,"RF-05-GH-207b, Ass. 6",Unique legend style,"RF-05-GH-207b, Ass. 6",c374,2,Hotter arrow · lower bound | Overplotted,c410,triangle,"[0.0,0.98975,1.0,0.0]",4435.7622,837.5415,c286,1
+RF-T-c288,RF-T,"RF-05-GH-207b, Ass. 6",Unique legend style,"RF-05-GH-207b, Ass. 6",c374,1,Hotter arrow · lower bound | On or near salinity baseline,c406,triangle,"[0.0,0.98975,1.0,0.0]",4435.7622,853.1875,c288,1
+RF-T-c290,RF-T,"RF-05-GH-207b, Ass. 6",Unique legend style,"RF-05-GH-207b, Ass. 6",c374,1,,,triangle,"[0.0,0.98975,1.0,0.0]",4426.6397,837.5415,c290,1
+RF-T-c292,RF-T,"RF-05-GH-207b, Ass. 6",Unique legend style,"RF-05-GH-207b, Ass. 6",c374,2,Hotter arrow · lower bound | Overplotted,c410,triangle,"[0.0,0.98975,1.0,0.0]",4435.7622,837.5415,c292,1
+RF-T-c294,RF-T,"RF-05-GH-225a, Ass. 1",Unique legend style,"RF-05-GH-225a, Ass. 1",c376,1,On or near salinity baseline,,circle,"[0.28992,1.0,1.0,0.37726]",4412.0144,853.1399,c294,1
+RF-T-c296,RF-T,"RF-05-GH-225a, Ass. 1",Unique legend style,"RF-05-GH-225a, Ass. 1",c376,1,On or near salinity baseline,,circle,"[0.28992,1.0,1.0,0.37726]",4414.6487,853.1399,c296,1
+RF-T-c298,RF-T,"RF-05-GH-225a, Ass. 1",Unique legend style,"RF-05-GH-225a, Ass. 1",c376,1,On or near salinity baseline,,circle,"[0.28992,1.0,1.0,0.37726]",4425.9329,853.1399,c298,1
+RF-T-c300,RF-T,"RF-05-GH-225a, Ass. 1",Unique legend style,"RF-05-GH-225a, Ass. 1",c376,1,On or near salinity baseline,,circle,"[0.28992,1.0,1.0,0.37726]",4424.0525,853.1399,c300,1
+RF-T-c302,RF-T,"RF-05-GH-225a, Ass. 1",Unique legend style,"RF-05-GH-225a, Ass. 1",c376,1,On or near salinity baseline,,circle,"[0.28992,1.0,1.0,0.37726]",4367.0613,853.1399,c302,1
+RF-T-c304,RF-T,"RF-05-GH-225a, Ass. 1",Unique legend style,"RF-05-GH-225a, Ass. 1",c376,1,On or near salinity baseline,,circle,"[0.28992,1.0,1.0,0.37726]",4413.8953,853.1399,c304,1
+RF-T-c306,RF-T,"RF-05-GH-225a, Ass. 2",Unique legend style,"RF-05-GH-225a, Ass. 2",c378,1,,,circle,"[0.85083,0.31745,0.48954,0.08069]",4431.4817,617.3186,c306,1
+RF-T-c308,RF-T,"RF-05-GH-225a, Ass. 2",Unique legend style,"RF-05-GH-225a, Ass. 2",c378,1,,,circle,"[0.85083,0.31745,0.48954,0.08069]",4434.4905,617.3186,c308,1
+RF-T-c310,RF-T,"RF-05-GH-225a, Ass. 2",Unique legend style,"RF-05-GH-225a, Ass. 2",c378,1,,,circle,"[0.85083,0.31745,0.48954,0.08069]",4433.0799,610.627,c310,1
+RF-T-c312,RF-T,"RF-05-GH-225a, Ass. 2",Unique legend style,"RF-05-GH-225a, Ass. 2",c378,1,,,circle,"[0.85083,0.31745,0.48954,0.08069]",4430.824,617.3186,c312,1
+RF-T-c314,RF-T,"RF-05-GH-225a, Ass. 3",Unique legend style,"RF-05-GH-225a, Ass. 3",c380,1,,,circle,"[1.0,1.0,0.13046,0.10764]",4482.2654,708.3664,c314,1
+RF-T-c316,RF-T,"RF-05-GH-225a, Ass. 3",Unique legend style,"RF-05-GH-225a, Ass. 3",c380,1,,,circle,"[1.0,1.0,0.13046,0.10764]",4486.7805,701.1094,c316,1
+RF-T-c318,RF-T,"RF-05-GH-225a, Ass. 4",Unique legend style,"RF-05-GH-225a, Ass. 4",c382,1,,,circle,"[0.74667,0.14527,0.13663,0.0]",4477.9402,701.1094,c318,1
+RF-T-c320,RF-T,"RF-05-GH-225a, Ass. 4",Unique legend style,"RF-05-GH-225a, Ass. 4",c382,1,,,circle,"[0.74667,0.14527,0.13663,0.0]",4479.5374,686.783,c320,1
+RF-T-c322,RF-T,"RF-05-GH-225a, Ass. 6",Unique legend style,"RF-05-GH-225a, Ass. 6",c384,1,,,circle,"[0.17609,0.0,0.060304,0.0]",4484.8997,767.4646,c322,1
+RF-T-c324,RF-T,"RF-05-GH-225a, Ass. 6",Unique legend style,"RF-05-GH-225a, Ass. 6",c384,2,Overplotted,,circle,"[0.17609,0.0,0.060304,0.0]",4477.9402,767.4646,c324,1
+RF-T-c326,RF-T,"RF-05-GH-225a, Ass. 6",Unique legend style,"RF-05-GH-225a, Ass. 6",c384,1,,,circle,"[0.17609,0.0,0.060304,0.0]",4475.1174,767.4646,c326,1
+RF-T-c328,RF-T,"RF-05-GH-225a, Ass. 6",Unique legend style,"RF-05-GH-225a, Ass. 6",c384,1,,,circle,"[0.17609,0.0,0.060304,0.0]",4473.9895,767.4646,c328,1
+RF-T-c330,RF-T,"RF-05-GH-225a, Ass. 8",Unique legend style,"RF-05-GH-225a, Ass. 8",c386,1,,,circle,"[0.20551,0.0,0.2775,0.0]",4478.4094,767.4646,c330,1
+RF-T-c332,RF-T,"RF-05-GH-225a, Ass. 8",Unique legend style,"RF-05-GH-225a, Ass. 8",c386,2,Overplotted,,circle,"[0.20551,0.0,0.2775,0.0]",4477.3757,767.4646,c332,1
+RF-T-c334,RF-T,"RF-05-GH-225a, Ass. 8",Unique legend style,"RF-05-GH-225a, Ass. 8",c386,2,Overplotted,,circle,"[0.20551,0.0,0.2775,0.0]",4477.9402,767.4646,c334,1
+RF-T-c336,RF-T,"RF-05-GH-225a, Ass. 8",Unique legend style,"RF-05-GH-225a, Ass. 8",c386,2,Overplotted,,circle,"[0.20551,0.0,0.2775,0.0]",4477.3757,767.4646,c336,1
+RF-T-c338,RF-T,"RF-05-GH-225a, Ass. 8",Unique legend style,"RF-05-GH-225a, Ass. 8",c386,1,,,circle,"[0.20551,0.0,0.2775,0.0]",4476.9988,767.4646,c338,1
+RF-T-c340,RF-T,"RF-05-GH-225a, Ass. 8",Unique legend style,"RF-05-GH-225a, Ass. 8",c386,1,,,circle,"[0.20551,0.0,0.2775,0.0]",4481.3245,760.3005,c340,1
+RF-T-c342,RF-T,"RF-05-GH-225a, Ass. 8",Unique legend style,"RF-05-GH-225a, Ass. 8",c386,1,,,circle,"[0.20551,0.0,0.2775,0.0]",4477.5637,760.3005,c342,1
+RF-T-c344,RF-T,"RF-05-GH-225a, Ass. 10",Unique legend style,"RF-05-GH-225a, Ass. 10",c388,1,,,circle,"[0.050996,0.0,0.48661,0.0]",4456.7801,723.165,c344,1
+RF-T-c346,RF-T,"RF-05-GH-225a, Ass. 10",Unique legend style,"RF-05-GH-225a, Ass. 10",c388,1,,,circle,"[0.050996,0.0,0.48661,0.0]",4477.657,708.3664,c346,1
+RF-T-c348,RF-T,"RF-05-GH-225a, Ass. 10",Unique legend style,"RF-05-GH-225a, Ass. 10",c388,1,,,circle,"[0.050996,0.0,0.48661,0.0]",4470.0393,686.783,c348,1
+RF-T-c350,RF-T,"RF-05-GH-225a, Ass. 10",Unique legend style,"RF-05-GH-225a, Ass. 10",c388,1,,,circle,"[0.050996,0.0,0.48661,0.0]",4480.1965,701.1094,c350,1
+RF-T-l299,RF-T,"RF-05-GH-207a, Ass. 1",Unique legend style,"RF-05-GH-207a, Ass. 1",l701,1,,,x,"[0.08072,0.0,0.91812,0.0]",4428.896,790.4141,l299,4
+RF-T-l303,RF-T,"RF-05-GH-207a, Ass. 1",Unique legend style,"RF-05-GH-207a, Ass. 1",l701,1,,,x,"[0.08072,0.0,0.91812,0.0]",4428.615,798.5201,l303,4
+RF-T-l307,RF-T,"RF-05-GH-207a, Ass. 1",Unique legend style,"RF-05-GH-207a, Ass. 1",l701,2,Overplotted,,x,"[0.08072,0.0,0.91812,0.0]",4427.109,798.5201,l307,4
+RF-T-l311,RF-T,"RF-05-GH-207a, Ass. 1",Unique legend style,"RF-05-GH-207a, Ass. 1",l701,1,,,x,"[0.08072,0.0,0.91812,0.0]",4430.213,798.5201,l311,4
+RF-T-l315,RF-T,"RF-05-GH-207a, Ass. 1",Unique legend style,"RF-05-GH-207a, Ass. 1",l701,1,,,x,"[0.08072,0.0,0.91812,0.0]",4425.323,798.5201,l315,4
+RF-T-l319,RF-T,"RF-05-GH-207a, Ass. 1",Unique legend style,"RF-05-GH-207a, Ass. 1",l701,1,Hotter arrow · lower bound,c392,x,"[0.08072,0.0,0.91812,0.0]",4442.344,798.5201,l319,4
+RF-T-l323,RF-T,"RF-05-GH-207a, Ass. 1",Unique legend style,"RF-05-GH-207a, Ass. 1",l701,1,,,x,"[0.08072,0.0,0.91812,0.0]",4431.812,782.7801,l323,4
+RF-T-l327,RF-T,"RF-05-GH-207a, Ass. 1",Unique legend style,"RF-05-GH-207a, Ass. 1",l701,1,,,x,"[0.08072,0.0,0.91812,0.0]",4429.272,790.4141,l327,4
+RF-T-l331,RF-T,"RF-05-GH-207a, Ass. 1",Unique legend style,"RF-05-GH-207a, Ass. 1",l701,1,,,x,"[0.08072,0.0,0.91812,0.0]",4433.504,798.5201,l331,4
+RF-T-l335,RF-T,"RF-05-GH-207a, Ass. 1",Unique legend style,"RF-05-GH-207a, Ass. 1",l701,1,,,x,"[0.08072,0.0,0.91812,0.0]",4425.793,790.4141,l335,4
+RF-T-l339,RF-T,"RF-05-GH-207a, Ass. 1",Unique legend style,"RF-05-GH-207a, Ass. 1",l701,2,Overplotted,,x,"[0.08072,0.0,0.91812,0.0]",4428.049,790.4141,l339,4
+RF-T-l343,RF-T,"RF-05-GH-207a, Ass. 2",Unique legend style,"RF-05-GH-207a, Ass. 2",l705,2,Overplotted,,x,"[0.0,0.97687,0.074342,0.0]",4426.4502,806.155,l343,4
+RF-T-l347,RF-T,"RF-05-GH-207a, Ass. 2",Unique legend style,"RF-05-GH-207a, Ass. 2",l705,1,,,x,"[0.0,0.97687,0.074342,0.0]",4426.7332,806.155,l347,4
+RF-T-l351,RF-T,"RF-05-GH-207a, Ass. 2",Unique legend style,"RF-05-GH-207a, Ass. 2",l705,1,,,x,"[0.0,0.97687,0.074342,0.0]",4423.7232,806.155,l351,4
+RF-T-l355,RF-T,"RF-05-GH-207a, Ass. 2",Unique legend style,"RF-05-GH-207a, Ass. 2",l705,1,,,x,"[0.0,0.97687,0.074342,0.0]",4425.4152,813.695,l355,4
+RF-T-l359,RF-T,"RF-05-GH-207a, Ass. 2",Unique legend style,"RF-05-GH-207a, Ass. 2",l705,1,,,x,"[0.0,0.97687,0.074342,0.0]",4427.2962,806.155,l359,4
+RF-T-l363,RF-T,"RF-05-GH-207a, Ass. 2",Unique legend style,"RF-05-GH-207a, Ass. 2",l705,1,,,x,"[0.0,0.97687,0.074342,0.0]",4426.9202,806.155,l363,4
+RF-T-l367,RF-T,"RF-05-GH-207a, Ass. 2",Unique legend style,"RF-05-GH-207a, Ass. 2",l705,2,Overplotted,,x,"[0.0,0.97687,0.074342,0.0]",4426.4492,806.155,l367,4
+RF-T-l371,RF-T,"RF-05-GH-207a, Ass. 3",Unique legend style,"RF-05-GH-207a, Ass. 3",l709,1,,,x,"[0.70605,0.097505,0.13797,0.0]",4426.4502,813.6951,l371,4
+RF-T-l375,RF-T,"RF-05-GH-207a, Ass. 3",Unique legend style,"RF-05-GH-207a, Ass. 3",l709,1,,,x,"[0.70605,0.097505,0.13797,0.0]",4426.2632,813.6951,l375,4
+RF-T-l379,RF-T,"RF-05-GH-207a, Ass. 3",Unique legend style,"RF-05-GH-207a, Ass. 3",l709,1,,,x,"[0.70605,0.097505,0.13797,0.0]",4427.5792,806.1551,l379,4
+RF-T-l383,RF-T,"RF-05-GH-207a, Ass. 3",Unique legend style,"RF-05-GH-207a, Ass. 3",l709,1,,,x,"[0.70605,0.097505,0.13797,0.0]",4428.4262,806.1551,l383,4
+RF-T-l387,RF-T,"RF-05-GH-207a, Ass. 3",Unique legend style,"RF-05-GH-207a, Ass. 3",l709,1,,,x,"[0.70605,0.097505,0.13797,0.0]",4428.9902,813.6951,l387,4
+RF-T-l391,RF-T,"RF-05-GH-207a, Ass. 3",Unique legend style,"RF-05-GH-207a, Ass. 3",l709,1,,,x,"[0.70605,0.097505,0.13797,0.0]",4420.5262,806.1551,l391,4
+RF-T-l395,RF-T,"RF-05-GH-207a, Ass. 3",Unique legend style,"RF-05-GH-207a, Ass. 3",l709,1,,,x,"[0.70605,0.097505,0.13797,0.0]",4427.9562,806.1551,l395,4
+RF-T-l399,RF-T,"RF-05-GH-207a, Ass. 3",Unique legend style,"RF-05-GH-207a, Ass. 3",l709,1,,,x,"[0.70605,0.097505,0.13797,0.0]",4429.5542,813.6951,l399,4
+RF-T-l403,RF-T,"RF-05-GH-207a, Ass. 3",Unique legend style,"RF-05-GH-207a, Ass. 3",l709,1,,,x,"[0.70605,0.097505,0.13797,0.0]",4427.2972,813.6951,l403,4
+RF-T-l407,RF-T,"RF-05-GH-207a, Ass. 4",Unique legend style,"RF-05-GH-207a, Ass. 4",l713,1,Hotter arrow · lower bound,c408,x,"[0.28992,1.0,1.0,0.37726]",4442.3442,845.0811,l407,4
+RF-T-l411,RF-T,"RF-05-GH-207a, Ass. 4",Unique legend style,"RF-05-GH-207a, Ass. 4",l713,1,,,x,"[0.28992,1.0,1.0,0.37726]",4432.4702,813.6951,l411,4
+RF-T-l415,RF-T,"RF-05-GH-207a, Ass. 4",Unique legend style,"RF-05-GH-207a, Ass. 4",l713,1,,,x,"[0.28992,1.0,1.0,0.37726]",4438.3942,813.6951,l415,4
+RF-T-l419,RF-T,"RF-05-GH-207a, Ass. 4",Unique legend style,"RF-05-GH-207a, Ass. 4",l713,1,,,x,"[0.28992,1.0,1.0,0.37726]",4434.2562,813.6951,l419,4
+RF-T-l423,RF-T,"RF-05-GH-207a, Ass. 4",Unique legend style,"RF-05-GH-207a, Ass. 4",l713,1,,,x,"[0.28992,1.0,1.0,0.37726]",4431.9052,813.6951,l423,4
+RF-T-l427,RF-T,"RF-05-GH-207a, Ass. 5",Unique legend style,"RF-05-GH-207a, Ass. 5",l717,1,,,x,"[0.86233,0.23035,1.0,0.094667]",4424.1001,806.155,l427,4
+RF-T-l431,RF-T,"RF-05-GH-207a, Ass. 5",Unique legend style,"RF-05-GH-207a, Ass. 5",l717,1,,,x,"[0.86233,0.23035,1.0,0.094667]",4431.2471,806.155,l431,4
+RF-T-l435,RF-T,"RF-05-GH-207a, Ass. 5",Unique legend style,"RF-05-GH-207a, Ass. 5",l717,1,,,x,"[0.86233,0.23035,1.0,0.094667]",4431.1521,813.695,l435,4
+RF-T-l439,RF-T,"RF-05-GH-207a, Ass. 5",Unique legend style,"RF-05-GH-207a, Ass. 5",l717,1,,,x,"[0.86233,0.23035,1.0,0.094667]",4407.6421,806.155,l439,4
+RF-T-l443,RF-T,"RF-05-GH-207a, Ass. 6",Unique legend style,"RF-05-GH-207a, Ass. 6",l721,1,,,x,"[0.43748,0.36359,0.36616,0.015106]",4432.6572,813.6951,l443,4
+RF-T-l447,RF-T,"RF-05-GH-207a, Ass. 6",Unique legend style,"RF-05-GH-207a, Ass. 6",l721,1,,,x,"[0.43748,0.36359,0.36616,0.015106]",4441.4972,813.6951,l447,4
+RF-T-l451,RF-T,"RF-05-GH-207a, Ass. 6",Unique legend style,"RF-05-GH-207a, Ass. 6",l721,1,,,x,"[0.43748,0.36359,0.36616,0.015106]",4420.4322,813.6951,l451,4
+RF-T-l455,RF-T,"RF-05-GH-207a, Ass. 6",Unique legend style,"RF-05-GH-207a, Ass. 6",l721,1,,,x,"[0.43748,0.36359,0.36616,0.015106]",4310.3072,813.6951,l455,4
+RF-T-l459,RF-T,"RF-05-GH-207a, Ass. 7",Unique legend style,"RF-05-GH-207a, Ass. 7",l725,1,On or near salinity baseline,,x,"[1.0,0.87402,0.32679,0.21558]",4442.3442,853.187,l459,4
+RF-T-l463,RF-T,"RF-05-GH-207a, Ass. 8",Unique legend style,"RF-05-GH-207a, Ass. 8",l729,1,,,x,"[0.79681,0.17115,0.77362,0.028382]",4426.4502,798.521,l463,4
+RF-T-l467,RF-T,"RF-05-GH-207a, Ass. 8",Unique legend style,"RF-05-GH-207a, Ass. 8",l729,2,Overplotted,,x,"[0.79681,0.17115,0.77362,0.028382]",4426.9212,798.521,l467,4
+RF-T-l471,RF-T,"RF-05-GH-207a, Ass. 8",Unique legend style,"RF-05-GH-207a, Ass. 8",l729,1,,,x,"[0.79681,0.17115,0.77362,0.028382]",4425.1342,790.415,l471,4
+RF-T-l475,RF-T,"RF-05-GH-207a, Ass. 8",Unique legend style,"RF-05-GH-207a, Ass. 8",l729,1,Hotter arrow · lower bound,c394,x,"[0.79681,0.17115,0.77362,0.028382]",4442.3442,790.415,l475,4
+RF-T-l479,RF-T,"RF-05-GH-207a, Ass. 8",Unique legend style,"RF-05-GH-207a, Ass. 8",l729,1,,,x,"[0.79681,0.17115,0.77362,0.028382]",4426.2632,790.415,l479,4
+RF-T-l483,RF-T,"RF-05-GH-207a, Ass. 8",Unique legend style,"RF-05-GH-207a, Ass. 8",l729,1,,,x,"[0.79681,0.17115,0.77362,0.028382]",4426.7342,798.521,l483,4
+RF-T-l487,RF-T,"RF-05-GH-207a, Ass. 8",Unique legend style,"RF-05-GH-207a, Ass. 8",l729,1,,,x,"[0.79681,0.17115,0.77362,0.028382]",4427.5802,798.521,l487,4
+RF-T-l491,RF-T,"RF-05-GH-234a, Ass. 1",Unique legend style,"RF-05-GH-234a, Ass. 1",l733,1,,,star,"[0.60397,1.0,0.15259,0.035431]",4368.8018,782.78,l491,6
+RF-T-l497,RF-T,"RF-05-GH-234a, Ass. 1",Unique legend style,"RF-05-GH-234a, Ass. 1",l733,1,,,star,"[0.60397,1.0,0.15259,0.035431]",4367.7678,782.78,l497,6
+RF-T-l503,RF-T,"RF-05-GH-234a, Ass. 1",Unique legend style,"RF-05-GH-234a, Ass. 1",l733,1,,,star,"[0.60397,1.0,0.15259,0.035431]",4365.7928,775.145,l503,6
+RF-T-l509,RF-T,"RF-05-GH-234a, Ass. 1",Unique legend style,"RF-05-GH-234a, Ass. 1",l733,1,,,star,"[0.60397,1.0,0.15259,0.035431]",4375.0088,782.78,l509,6
+RF-T-l515,RF-T,"RF-05-GH-234a, Ass. 1",Unique legend style,"RF-05-GH-234a, Ass. 1",l733,1,,,star,"[0.60397,1.0,0.15259,0.035431]",4370.7768,782.78,l515,6
+RF-T-l521,RF-T,"RF-05-GH-234a, Ass. 1",Unique legend style,"RF-05-GH-234a, Ass. 1",l733,1,,,star,"[0.60397,1.0,0.15259,0.035431]",4380.1808,775.145,l521,6
+RF-T-l527,RF-T,"RF-05-GH-234a, Ass. 1",Unique legend style,"RF-05-GH-234a, Ass. 1",l733,1,,,star,"[0.60397,1.0,0.15259,0.035431]",4398.1438,767.51,l527,6
+RF-T-l533,RF-T,"RF-05-GH-234a, Ass. 1",Unique legend style,"RF-05-GH-234a, Ass. 1",l733,1,,,star,"[0.60397,1.0,0.15259,0.035431]",4378.9588,782.78,l533,6
+RF-T-l539,RF-T,"RF-05-GH-234a, Ass. 1",Unique legend style,"RF-05-GH-234a, Ass. 1",l733,1,,,star,"[0.60397,1.0,0.15259,0.035431]",4369.7418,782.78,l539,6
+RF-T-l545,RF-T,"RF-05-GH-234a, Ass. 1",Unique legend style,"RF-05-GH-234a, Ass. 1",l733,1,,,star,"[0.60397,1.0,0.15259,0.035431]",4368.7078,782.78,l545,6
+RF-T-l551,RF-T,"RF-05-GH-234a, Ass. 1",Unique legend style,"RF-05-GH-234a, Ass. 1",l733,1,,,star,"[0.60397,1.0,0.15259,0.035431]",4368.8958,775.145,l551,6
+RF-T-l557,RF-T,"RF-05-GH-234a, Ass. 1",Unique legend style,"RF-05-GH-234a, Ass. 1",l733,1,,,star,"[0.60397,1.0,0.15259,0.035431]",4380.6518,782.78,l557,6
+RF-T-l563,RF-T,"RF-05-GH-234a, Ass. 2",Unique legend style,"RF-05-GH-234a, Ass. 2",l739,1,,,star,"[0.70605,0.097505,0.13797,0.0]",4388.3618,775.146,l563,6
+RF-T-l569,RF-T,"RF-05-GH-234a, Ass. 2",Unique legend style,"RF-05-GH-234a, Ass. 2",l739,1,,,star,"[0.70605,0.097505,0.13797,0.0]",4403.4098,782.781,l569,6
+RF-T-l575,RF-T,"RF-05-GH-234a, Ass. 2",Unique legend style,"RF-05-GH-234a, Ass. 2",l739,2,Overplotted,,star,"[0.70605,0.097505,0.13797,0.0]",4399.5538,775.146,l575,6
+RF-T-l581,RF-T,"RF-05-GH-234a, Ass. 2",Unique legend style,"RF-05-GH-234a, Ass. 2",l739,2,Overplotted,,star,"[0.70605,0.097505,0.13797,0.0]",4399.5538,775.146,l581,6
+RF-T-l587,RF-T,"RF-05-GH-234a, Ass. 3",Unique legend style,"RF-05-GH-234a, Ass. 3",l745,1,,,star,"[0.0,0.97687,0.074342,0.0]",4392.125,760.3479,l587,6
+RF-T-l593,RF-T,"RF-05-GH-234a, Ass. 3",Unique legend style,"RF-05-GH-234a, Ass. 3",l745,1,,,star,"[0.0,0.97687,0.074342,0.0]",4390.149,760.3479,l593,6
+RF-T-l599,RF-T,"RF-05-GH-234a, Ass. 3",Unique legend style,"RF-05-GH-234a, Ass. 3",l745,1,,,star,"[0.0,0.97687,0.074342,0.0]",4389.962,760.3479,l599,6
+RF-T-l605,RF-T,"RF-05-GH-234a, Ass. 3",Unique legend style,"RF-05-GH-234a, Ass. 3",l745,1,,,star,"[0.0,0.97687,0.074342,0.0]",4393.066,767.5109,l605,6
+RF-T-l611,RF-T,"RF-05-GH-234a, Ass. 3",Unique legend style,"RF-05-GH-234a, Ass. 3",l745,1,,,star,"[0.0,0.97687,0.074342,0.0]",4392.972,752.8079,l611,6
+RF-T-l617,RF-T,"RF-05-GH-234a, Ass. 3",Unique legend style,"RF-05-GH-234a, Ass. 3",l745,1,,,star,"[0.0,0.97687,0.074342,0.0]",4410.652,745.1739,l617,6
+RF-T-l623,RF-T,"RF-05-GH-234a, Ass. 3",Unique legend style,"RF-05-GH-234a, Ass. 3",l745,1,,,star,"[0.0,0.97687,0.074342,0.0]",4353.849,760.3479,l623,6
+RF-T-l629,RF-T,"RF-05-GH-234a, Ass. 3",Unique legend style,"RF-05-GH-234a, Ass. 3",l745,1,,,star,"[0.0,0.97687,0.074342,0.0]",4392.595,760.3479,l629,6
+RF-T-l635,RF-T,"RF-05-GH-234a, Ass. 3",Unique legend style,"RF-05-GH-234a, Ass. 3",l745,1,,,star,"[0.0,0.97687,0.074342,0.0]",4394.288,760.3479,l635,6
+RF-T-l641,RF-T,"RF-05-GH-234a, Ass. 4",Unique legend style,"RF-05-GH-234a, Ass. 4",l751,1,,,star,"[1.0,1.0,0.15442,0.16202]",4374.2559,775.146,l641,6
+RF-T-l647,RF-T,"RF-05-GH-234a, Ass. 4",Unique legend style,"RF-05-GH-234a, Ass. 4",l751,1,,,star,"[1.0,1.0,0.15442,0.16202]",4367.7679,775.146,l647,6
+RF-T-l653,RF-T,"RF-05-GH-234a, Ass. 4",Unique legend style,"RF-05-GH-234a, Ass. 4",l751,1,,,star,"[1.0,1.0,0.15442,0.16202]",4370.4009,775.146,l653,6
+RF-T-l659,RF-T,"RF-05-GH-234a, Ass. 4",Unique legend style,"RF-05-GH-234a, Ass. 4",l751,1,,,star,"[1.0,1.0,0.15442,0.16202]",4369.8379,775.146,l659,6
+RF-T-l665,RF-T,"RF-05-GH-234a, Ass. 4",Unique legend style,"RF-05-GH-234a, Ass. 4",l751,1,,,star,"[1.0,1.0,0.15442,0.16202]",4362.0309,760.348,l665,6
+RF-T-l671,RF-T,"RF-05-GH-234a, Ass. 6",Unique legend style,"RF-05-GH-234a, Ass. 6",l757,1,,,star,"[0.08072,0.0,0.91812,0.0]",4394.2881,775.146,l671,6
+RF-T-l677,RF-T,"RF-05-GH-234a, Ass. 6",Unique legend style,"RF-05-GH-234a, Ass. 6",l757,1,,,star,"[0.08072,0.0,0.91812,0.0]",4407.4541,775.146,l677,6
+RF-T-l683,RF-T,"RF-05-GH-234a, Ass. 6",Unique legend style,"RF-05-GH-234a, Ass. 6",l757,1,,,star,"[0.08072,0.0,0.91812,0.0]",4410.3691,760.348,l683,6
+RF-T-l689,RF-T,"RF-05-GH-234a, Ass. 6",Unique legend style,"RF-05-GH-234a, Ass. 6",l757,1,,,star,"[0.08072,0.0,0.91812,0.0]",4409.8981,760.348,l689,6
+RF-T-l695,RF-T,"RF-05-GH-234a, Ass. 6",Unique legend style,"RF-05-GH-234a, Ass. 6",l757,1,,,star,"[0.08072,0.0,0.91812,0.0]",4405.4791,767.511,l695,6
+RF-K-r427,RF-K,"RF-05-GH-203, Ass. 8",Unique legend style,"RF-05-GH-203, Ass. 8",r443,1,,,square,"[0.004089,0.51284,0.0,0.0]",5057.6626,731.196,r427,1
+RF-K-r429,RF-K,"RF-05-GH-203, Ass. 8",Unique legend style,"RF-05-GH-203, Ass. 8",r443,1,,,square,"[0.004089,0.51284,0.0,0.0]",5050.2546,717.0979,r429,1
+RF-K-r431,RF-K,"RF-05-GH-203, Ass. 8",Unique legend style,"RF-05-GH-203, Ass. 8",r443,1,Near contamination ring,c460,square,"[0.004089,0.51284,0.0,0.0]",5041.532,672.8306,r431,1
+RF-K-r433,RF-K,"RF-05-GH-203, Ass. 8",Unique legend style,"RF-05-GH-203, Ass. 8",r443,1,,,square,"[0.004089,0.51284,0.0,0.0]",5065.5393,735.895,r433,1
+RF-K-r435,RF-K,"RF-05-GH-207b, Ass. 5",Unique legend style,"RF-05-GH-207b, Ass. 5",r445,1,,,square,"[1.0,1.0,0.13046,0.10764]",4862.6062,767.4739,r435,1
+RF-K-r437,RF-K,"RF-05-GH-207b, Ass. 5",Unique legend style,"RF-05-GH-207b, Ass. 5",r445,1,Solid contamination ring,c463,square,"[1.0,1.0,0.13046,0.10764]",4799.7751,724.147,r437,1
+RF-K-c414,RF-K,"RF-04-GH-54, Ass. 2",Unique legend style,"RF-04-GH-54, Ass. 2",c446,1,,,diamond,"[0.004089,0.51284,0.0,0.0]",4961.1177,779.9264,c414,1
+RF-K-c416,RF-K,"RF-04-GH-54, Ass. 2",Unique legend style,"RF-04-GH-54, Ass. 2",c446,1,,,diamond,"[0.004089,0.51284,0.0,0.0]",4966.1831,750.0389,c416,1
+RF-K-c418,RF-K,"RF-05-GH-207b, Ass. 1",Unique legend style,"RF-05-GH-207b, Ass. 1",c448,1,,,triangle,"[0.4582,0.008453,1.0,0.0]",4884.8764,774.7574,c418,1
+RF-K-c420,RF-K,"RF-05-GH-207b, Ass. 1",Unique legend style,"RF-05-GH-207b, Ass. 1",c448,1,,,triangle,"[0.4582,0.008453,1.0,0.0]",4881.4077,760.5665,c420,1
+RF-K-c422,RF-K,"RF-05-GH-207b, Ass. 1",Unique legend style,"RF-05-GH-207b, Ass. 1",c448,1,,,triangle,"[0.4582,0.008453,1.0,0.0]",4900.1626,766.017,c422,1
+RF-K-c424,RF-K,"RF-05-GH-207b, Ass. 2",Unique legend style,"RF-05-GH-207b, Ass. 2",c450,1,,,triangle,"[0.81405,0.50124,0.89505,0.64962]",4924.2652,745.246,c424,1
+RF-K-c426,RF-K,"RF-05-GH-207b, Ass. 4",Unique legend style,"RF-05-GH-207b, Ass. 4",c452,1,,,triangle,"[0.60397,1.0,0.15259,0.035431]",4907.3833,736.5055,c426,1
+RF-K-c428,RF-K,"RF-05-GH-207b, Ass. 4",Unique legend style,"RF-05-GH-207b, Ass. 4",c452,1,,,triangle,"[0.60397,1.0,0.15259,0.035431]",4902.5083,778.7045,c428,1
+RF-K-c430,RF-K,"RF-05-GH-207b, Ass. 6",Unique legend style,"RF-05-GH-207b, Ass. 6",c454,1,,,triangle,"[0.0,0.98975,1.0,0.0]",4757.2471,784.0626,c430,1
+RF-K-c432,RF-K,"RF-05-GH-207b, Ass. 6",Unique legend style,"RF-05-GH-207b, Ass. 6",c454,1,,,triangle,"[0.0,0.98975,1.0,0.0]",4755.6524,781.243,c432,1
+RF-K-c434,RF-K,"RF-05-GH-207b, Ass. 6",Unique legend style,"RF-05-GH-207b, Ass. 6",c454,1,,,triangle,"[0.0,0.98975,1.0,0.0]",4756.0274,781.8065,c434,1
+RF-K-c436,RF-K,"RF-05-GH-225a, Ass. 2",Unique legend style,"RF-05-GH-225a, Ass. 2",c456,1,,,circle,"[0.85083,0.31745,0.48954,0.08069]",5058.0368,724.3345,c436,1
+RF-K-c438,RF-K,"RF-05-GH-225a, Ass. 2",Unique legend style,"RF-05-GH-225a, Ass. 2",c456,1,,,circle,"[0.85083,0.31745,0.48954,0.08069]",5061.9757,730.8191,c438,1
+RF-K-c440,RF-K,"RF-05-GH-225a, Ass. 2",Unique legend style,"RF-05-GH-225a, Ass. 2",c456,1,,,circle,"[0.85083,0.31745,0.48954,0.08069]",5059.8185,739.9365,c440,1
+RF-K-c442,RF-K,"RF-05-GH-225a, Ass. 2",Unique legend style,"RF-05-GH-225a, Ass. 2",c456,1,Solid contamination ring,c460,circle,"[0.85083,0.31745,0.48954,0.08069]",5043.5954,676.3086,c442,1
+RF-K-c444,RF-K,"RF-05-GH-225a, Ass. 10",Unique legend style,"RF-05-GH-225a, Ass. 10",c458,1,,,circle,"[0.050996,0.0,0.48661,0.0]",4991.736,730.4436,c444,1
+RF-K-l817,RF-K,"RF-05-GH-207a, Ass. 1",Unique legend style,"RF-05-GH-207a, Ass. 1",l945,1,,,x,"[0.08072,0.0,0.91812,0.0]",4926.8901,755.679,l817,4
+RF-K-l821,RF-K,"RF-05-GH-207a, Ass. 1",Unique legend style,"RF-05-GH-207a, Ass. 1",l945,1,,,x,"[0.08072,0.0,0.91812,0.0]",4915.3541,763.386,l821,4
+RF-K-l825,RF-K,"RF-05-GH-207a, Ass. 2",Unique legend style,"RF-05-GH-207a, Ass. 2",l949,1,,,x,"[0.0,0.97687,0.074342,0.0]",4879.626,776.9199,l825,4
+RF-K-l829,RF-K,"RF-05-GH-207a, Ass. 2",Unique legend style,"RF-05-GH-207a, Ass. 2",l949,1,,,x,"[0.0,0.97687,0.074342,0.0]",4865.372,778.2349,l829,4
+RF-K-l833,RF-K,"RF-05-GH-207a, Ass. 2",Unique legend style,"RF-05-GH-207a, Ass. 2",l949,1,,,x,"[0.0,0.97687,0.074342,0.0]",4885.346,777.5769,l833,4
+RF-K-l837,RF-K,"RF-05-GH-207a, Ass. 2",Unique legend style,"RF-05-GH-207a, Ass. 2",l949,1,,,x,"[0.0,0.97687,0.074342,0.0]",4884.127,771.0929,l837,4
+RF-K-l841,RF-K,"RF-05-GH-207a, Ass. 5",Unique legend style,"RF-05-GH-207a, Ass. 5",l953,1,,,x,"[0.86233,0.23035,1.0,0.094667]",4884.0332,770.9041,l841,4
+RF-K-l845,RF-K,"RF-05-GH-207a, Ass. 5",Unique legend style,"RF-05-GH-207a, Ass. 5",l953,1,,,x,"[0.86233,0.23035,1.0,0.094667]",4865.3722,777.9531,l845,4
+RF-K-l849,RF-K,"RF-05-GH-207a, Ass. 6",Unique legend style,"RF-05-GH-207a, Ass. 6",l957,1,,,x,"[0.24714,0.19553,0.20069,0.0]",4861.3398,763.292,l849,4
+RF-K-l853,RF-K,"RF-05-GH-207a, Ass. 8",Unique legend style,"RF-05-GH-207a, Ass. 8",l961,1,,,x,"[0.79681,0.17115,0.77362,0.028382]",4898.6621,759.438,l853,4
+RF-K-l857,RF-K,"RF-05-GH-207a, Ass. 8",Unique legend style,"RF-05-GH-207a, Ass. 8",l961,1,,,x,"[0.79681,0.17115,0.77362,0.028382]",4897.9121,756.712,l857,4
+RF-K-l861,RF-K,"RF-05-GH-207a, Ass. 8",Unique legend style,"RF-05-GH-207a, Ass. 8",l961,1,,,x,"[0.79681,0.17115,0.77362,0.028382]",4912.4471,750.979,l861,4
+RF-K-l865,RF-K,"RF-05-GH-207a, Ass. 8",Unique legend style,"RF-05-GH-207a, Ass. 8",l961,1,,,x,"[0.79681,0.17115,0.77362,0.028382]",4898.5681,759.814,l865,4
+RF-K-l869,RF-K,"RF-05-GH-207a, Ass. 8",Unique legend style,"RF-05-GH-207a, Ass. 8",l961,1,,,x,"[0.79681,0.17115,0.77362,0.028382]",4898.6621,761.693,l869,4
+RF-K-l873,RF-K,"RF-05-GH-234a, Ass. 1",Unique legend style,"RF-05-GH-234a, Ass. 1",l965,1,,,star,"[0.60397,1.0,0.15259,0.035431]",4928.4839,763.855,l873,6
+RF-K-l879,RF-K,"RF-05-GH-234a, Ass. 1",Unique legend style,"RF-05-GH-234a, Ass. 1",l965,1,,,star,"[0.60397,1.0,0.15259,0.035431]",4931.4839,730.584,l879,6
+RF-K-l885,RF-K,"RF-05-GH-234a, Ass. 1",Unique legend style,"RF-05-GH-234a, Ass. 1",l965,1,Solid contamination ring,c461,star,"[0.60397,1.0,0.15259,0.035431]",4862.3709,681.806,l885,6
+RF-K-l891,RF-K,"RF-05-GH-234a, Ass. 1",Unique legend style,"RF-05-GH-234a, Ass. 1",l965,1,Solid contamination ring,c462,star,"[0.60397,1.0,0.15259,0.035431]",4925.4819,718.084,l891,6
+RF-K-l897,RF-K,"RF-05-GH-234a, Ass. 1",Unique legend style,"RF-05-GH-234a, Ass. 1",l965,1,,,star,"[0.60397,1.0,0.15259,0.035431]",4927.8279,760.189,l897,6
+RF-K-l903,RF-K,"RF-05-GH-234a, Ass. 1",Unique legend style,"RF-05-GH-234a, Ass. 1",l965,1,,,star,"[0.60397,1.0,0.15259,0.035431]",4928.3909,763.291,l903,6
+RF-K-l909,RF-K,"RF-05-GH-234a, Ass. 2",Unique legend style,"RF-05-GH-234a, Ass. 2",l971,1,,,star,"[0.74667,0.14527,0.13663,0.0]",4935.9849,744.3069,l909,6
+RF-K-l915,RF-K,"RF-05-GH-234a, Ass. 2",Unique legend style,"RF-05-GH-234a, Ass. 2",l971,1,,,star,"[0.74667,0.14527,0.13663,0.0]",4938.4229,754.5509,l915,6
+RF-K-l921,RF-K,"RF-05-GH-234a, Ass. 6contaminated by solid",Unique legend style,"RF-05-GH-234a, Ass. 6contaminated by solid",l977,1,,,star,"[0.08072,0.0,0.91812,0.0]",4959.1479,761.7881,l921,6
+RF-K-l927,RF-K,"RF-05-GH-234a, Ass. 6contaminated by solid",Unique legend style,"RF-05-GH-234a, Ass. 6contaminated by solid",l977,1,,,star,"[0.08072,0.0,0.91812,0.0]",4935.4229,742.1441,l927,6
+RF-K-l933,RF-K,"RF-05-GH-234a, Ass. 6contaminated by solid",Unique legend style,"RF-05-GH-234a, Ass. 6contaminated by solid",l977,1,,,star,"[0.08072,0.0,0.91812,0.0]",4936.2669,745.2461,l933,6
+RF-K-l939,RF-K,"RF-05-GH-234a, Ass. 6contaminated by solid",Unique legend style,"RF-05-GH-234a, Ass. 6contaminated by solid",l977,1,,,star,"[0.08072,0.0,0.91812,0.0]",4938.8919,757.0891,l939,6
+RM-T-r647,RM-T,,Ambiguous style,"RM-02-KK-03, Ass. MTM_1920 | RM-99-11, Ass. 1i1",r823 r846,1,,,square,"[0.0,0.97687,0.074342,0.0]",4183.1487,1759.4216,r647,1
+RM-T-r649,RM-T,,Ambiguous style,"RM-02-KK-03, Ass. MTM_1920 | RM-99-11, Ass. 1i1",r823 r846,1,,,square,"[0.0,0.97687,0.074342,0.0]",4204.7522,1759.4216,r649,1
+RM-T-r651,RM-T,"RM-02-KK-03, Ass. MTM_27",Unique legend style,"RM-02-KK-03, Ass. MTM_27",r825,1,,,short dash,"[1.0,1.0,0.13046,0.10764]",4273.313,1764.138,r651,1
+RM-T-r653,RM-T,"RM-02-KK-03, Ass. MTM_27",Unique legend style,"RM-02-KK-03, Ass. MTM_27",r825,1,,,short dash,"[1.0,1.0,0.13046,0.10764]",4267.5505,1764.138,r653,1
+RM-T-r655,RM-T,"RM-02-KK-03, Ass. MTM_27",Unique legend style,"RM-02-KK-03, Ass. MTM_27",r825,1,,,short dash,"[1.0,1.0,0.13046,0.10764]",4266.1107,1764.138,r655,1
+RM-T-r657,RM-T,"RM-02-KK-03, Ass. MTM_26",Unique legend style,"RM-02-KK-03, Ass. MTM_26",r827,2,Overplotted,,dash,"[0.74667,0.14527,0.13663,0.0]",4193.2778,1768.9496,r657,1
+RM-T-r659,RM-T,"RM-02-KK-03, Ass. MTM_26",Unique legend style,"RM-02-KK-03, Ass. MTM_26",r827,2,Overplotted,,dash,"[0.74667,0.14527,0.13663,0.0]",4193.2778,1768.9496,r659,1
+RM-T-r661,RM-T,"RM-02-KK-03, Ass. MTM_26",Unique legend style,"RM-02-KK-03, Ass. MTM_26",r827,1,,,dash,"[0.74667,0.14527,0.13663,0.0]",4196.1587,1768.9496,r661,1
+RM-T-r663,RM-T,"RM-02-KK-03, Ass. MTM_26",Unique legend style,"RM-02-KK-03, Ass. MTM_26",r827,1,,,dash,"[0.74667,0.14527,0.13663,0.0]",4207.5845,1768.9496,r663,1
+RM-T-r665,RM-T,"RM-02-KK-03, Ass. MTM_26",Unique legend style,"RM-02-KK-03, Ass. MTM_26",r827,1,,,dash,"[0.74667,0.14527,0.13663,0.0]",4171.6719,1768.9496,r665,1
+RM-T-r667,RM-T,"RM-02-KK-03, Ass. MTM_26",Unique legend style,"RM-02-KK-03, Ass. MTM_26",r827,1,On or near salinity baseline,,dash,"[0.74667,0.14527,0.13663,0.0]",4173.1138,1771.3555,r667,1
+RM-T-r669,RM-T,"RM-02-KK-03, Ass. MTM_26",Unique legend style,"RM-02-KK-03, Ass. MTM_26",r827,1,,,dash,"[0.74667,0.14527,0.13663,0.0]",4259.4365,1768.9496,r669,1
+RM-T-r671,RM-T,"RM-02-KK-03, Ass. MTM_26",Unique legend style,"RM-02-KK-03, Ass. MTM_26",r827,1,On or near salinity baseline,,dash,"[0.74667,0.14527,0.13663,0.0]",4246.4736,1771.3555,r671,1
+RM-T-r673,RM-T,"RM-02-KK-03, Ass. MTM_26",Unique legend style,"RM-02-KK-03, Ass. MTM_26",r827,1,On or near salinity baseline,,dash,"[0.74667,0.14527,0.13663,0.0]",4181.7546,1771.3555,r673,1
+RM-T-r675,RM-T,"RM-02-KK-03, Ass. MTM_24",Unique legend style,"RM-02-KK-03, Ass. MTM_24",r829,1,,,square,"[0.20551,0.0,0.2775,0.0]",4190.3489,1752.397,r675,1
+RM-T-r677,RM-T,"RM-02-KK-03, Ass. MTM_24",Unique legend style,"RM-02-KK-03, Ass. MTM_24",r829,1,,,square,"[0.20551,0.0,0.2775,0.0]",4206.0964,1752.397,r677,1
+RM-T-r679,RM-T,"RM-02-KK-03, Ass. MTM_24",Unique legend style,"RM-02-KK-03, Ass. MTM_24",r829,1,,,square,"[0.20551,0.0,0.2775,0.0]",4265.0539,1752.397,r679,1
+RM-T-r681,RM-T,"RM-02-KK-03, Ass. MTM_24",Unique legend style,"RM-02-KK-03, Ass. MTM_24",r829,1,,,square,"[0.20551,0.0,0.2775,0.0]",4257.948,1752.397,r681,1
+RM-T-r683,RM-T,"RM-CH-99-04, Ass. MTM_4",Unique legend style,"RM-CH-99-04, Ass. MTM_4",r831,1,,,short dash,"[0.86612,0.66796,0.01471,0.000671]",4270.4309,1736.519,r683,1
+RM-T-r685,RM-T,"RM-CH-99-04, Ass. MTM_4",Unique legend style,"RM-CH-99-04, Ass. MTM_4",r831,1,,,short dash,"[0.86612,0.66796,0.01471,0.000671]",4279.0726,1736.519,r685,1
+RM-T-r687,RM-T,"RM-CH-99-04, Ass. MTM_4",Unique legend style,"RM-CH-99-04, Ass. MTM_4",r831,1,,,short dash,"[0.86612,0.66796,0.01471,0.000671]",4267.5505,1734.3056,r687,1
+RM-T-r689,RM-T,"RM-CH-99-04, Ass. MTM_4",Unique legend style,"RM-CH-99-04, Ass. MTM_4",r831,1,,,short dash,"[0.86612,0.66796,0.01471,0.000671]",4268.9899,1723.2376,r689,1
+RM-T-r691,RM-T,"RM-CH-99-04, Ass. MTM_4",Unique legend style,"RM-CH-99-04, Ass. MTM_4",r831,1,,,short dash,"[0.86612,0.66796,0.01471,0.000671]",4280.5135,1732.0914,r691,1
+RM-T-r693,RM-T,"RM-CH-99-04, Ass. MTM_X1",Unique legend style,"RM-CH-99-04, Ass. MTM_X1",r833,1,,,dash,"[0.71661,0.093538,0.24192,0.0]",4262.2207,1725.451,r693,1
+RM-T-r695,RM-T,"RM-CH-99-04, Ass. MTM_X1",Unique legend style,"RM-CH-99-04, Ass. MTM_X1",r833,1,,,dash,"[0.71661,0.093538,0.24192,0.0]",4265.102,1725.451,r695,1
+RM-T-r697,RM-T,"RM-CH-99-04, Ass. MTM_X1",Unique legend style,"RM-CH-99-04, Ass. MTM_X1",r833,1,,,dash,"[0.71661,0.093538,0.24192,0.0]",4265.102,1729.878,r697,1
+RM-T-r699,RM-T,"RM-CH-99-04, Ass. MTM_X1",Unique legend style,"RM-CH-99-04, Ass. MTM_X1",r833,1,,,dash,"[0.71661,0.093538,0.24192,0.0]",4273.7443,1745.565,r699,1
+RM-T-r701,RM-T,"RM-CH-99-04, Ass. BU5",Unique legend style,"RM-CH-99-04, Ass. BU5",r835,1,,,square,"[0.011383,0.18497,0.97943,0.0]",4227.7009,1759.4216,r701,1
+RM-T-r703,RM-T,"RM-CH-99-04, Ass. BU5",Unique legend style,"RM-CH-99-04, Ass. BU5",r835,1,,,square,"[0.011383,0.18497,0.97943,0.0]",4203.3127,1757.1131,r703,1
+RM-T-r705,RM-T,"RM-03-RR-30B, Ass. a6",Unique legend style,"RM-03-RR-30B, Ass. a6",r837,1,,,short dash,"[0.79681,0.17115,0.77362,0.028382]",4253.2429,1729.878,r705,1
+RM-T-r707,RM-T,"RM-03-RR-30B, Ass. a6",Unique legend style,"RM-03-RR-30B, Ass. a6",r837,1,,,short dash,"[0.79681,0.17115,0.77362,0.028382]",4250.362,1723.2376,r707,1
+RM-T-r709,RM-T,"RM-03-RR-30B, Ass. a6",Unique legend style,"RM-03-RR-30B, Ass. a6",r837,1,,,short dash,"[0.79681,0.17115,0.77362,0.028382]",4251.8024,1723.2376,r709,1
+RM-T-r711,RM-T,"RM-03-RR-30B, Ass. a6",Unique legend style,"RM-03-RR-30B, Ass. a6",r837,1,,,short dash,"[0.79681,0.17115,0.77362,0.028382]",4256.1238,1725.451,r711,1
+RM-T-r713,RM-T,"RM-03-RR-30B, Ass. a6",Unique legend style,"RM-03-RR-30B, Ass. a6",r837,1,,,short dash,"[0.79681,0.17115,0.77362,0.028382]",4250.362,1745.565,r713,1
+RM-T-r715,RM-T,"RM-03-RR-30B, Ass. a6",Unique legend style,"RM-03-RR-30B, Ass. a6",r837,1,,,short dash,"[0.79681,0.17115,0.77362,0.028382]",4248.9227,1723.2376,r715,1
+RM-T-r717,RM-T,"RM-03-RR-30B, Ass. a6",Unique legend style,"RM-03-RR-30B, Ass. a6",r837,1,,,short dash,"[0.79681,0.17115,0.77362,0.028382]",4259.0047,1729.878,r717,1
+RM-T-r719,RM-T,"RM-03-RR-30B, Ass. a6",Unique legend style,"RM-03-RR-30B, Ass. a6",r837,2,Overplotted,,short dash,"[0.79681,0.17115,0.77362,0.028382]",4260.4463,1729.878,r719,1
+RM-T-r721,RM-T,"RM-03-RR-30B, Ass. a6",Unique legend style,"RM-03-RR-30B, Ass. a6",r837,1,,,short dash,"[0.79681,0.17115,0.77362,0.028382]",4259.0047,1727.6645,r721,1
+RM-T-r723,RM-T,"RM-03-RR-30B, Ass. a6",Unique legend style,"RM-03-RR-30B, Ass. a6",r837,1,,,short dash,"[0.79681,0.17115,0.77362,0.028382]",4263.2298,1729.878,r723,1
+RM-T-r725,RM-T,"RM-03-RR-30B, Ass. a6",Unique legend style,"RM-03-RR-30B, Ass. a6",r837,1,,,short dash,"[0.79681,0.17115,0.77362,0.028382]",4259.0047,1725.451,r725,1
+RM-T-r727,RM-T,"RM-03-RR-30B, Ass. a6",Unique legend style,"RM-03-RR-30B, Ass. a6",r837,1,,,short dash,"[0.79681,0.17115,0.77362,0.028382]",4259.0047,1723.2376,r727,1
+RM-T-r729,RM-T,"RM-03-RR-30B, Ass. a6",Unique legend style,"RM-03-RR-30B, Ass. a6",r837,2,Overplotted,,short dash,"[0.79681,0.17115,0.77362,0.028382]",4260.4463,1729.878,r729,1
+RM-T-r731,RM-T,"RM-03-RR-30B, Ass. a7",Unique legend style,"RM-03-RR-30B, Ass. a7",r839,1,,,dash,"[0.81405,0.50124,0.89505,0.64962]",4252.2353,1714.6731,r731,1
+RM-T-r733,RM-T,"RM-03-RR-30B, Ass. a7",Unique legend style,"RM-03-RR-30B, Ass. a7",r839,1,,,dash,"[0.81405,0.50124,0.89505,0.64962]",4240.7117,1727.6645,r733,1
+RM-T-r735,RM-T,"RM-03-RR-30B, Ass. a7",Unique legend style,"RM-03-RR-30B, Ass. a7",r839,1,,,dash,"[0.81405,0.50124,0.89505,0.64962]",4262.2207,1736.519,r735,1
+RM-T-r737,RM-T,"RM-03-RR-30B, Ass. a7",Unique legend style,"RM-03-RR-30B, Ass. a7",r839,1,,,dash,"[0.81405,0.50124,0.89505,0.64962]",4262.2207,1734.3056,r737,1
+RM-T-r739,RM-T,"RM-03-RR-30B, Ass. a7",Unique legend style,"RM-03-RR-30B, Ass. a7",r839,2,Overplotted,,dash,"[0.81405,0.50124,0.89505,0.64962]",4270.8645,1745.565,r739,1
+RM-T-r741,RM-T,"RM-03-RR-30B, Ass. a7",Unique legend style,"RM-03-RR-30B, Ass. a7",r839,2,Overplotted,,dash,"[0.81405,0.50124,0.89505,0.64962]",4270.8645,1745.565,r741,1
+RM-T-r743,RM-T,RM-02-RR-02 chip 7,Unique legend style,RM-02-RR-02 chip 7,r849,1,,,square,"[0.25983,0.88855,1.0,0.23896]",4408.8943,1698.0239,r743,1
+RM-T-r745,RM-T,RM-02-RR-02 chip 7,Unique legend style,RM-02-RR-02 chip 7,r849,1,,,square,"[0.25983,0.88855,1.0,0.23896]",4411.7752,1698.0239,r745,1
+RM-T-r747,RM-T,RM-02-RR-02 chip 7,Unique legend style,RM-02-RR-02 chip 7,r849,1,,,square,"[0.25983,0.88855,1.0,0.23896]",4408.8943,1696.0035,r747,1
+RM-T-r749,RM-T,RM-02-RR-02 chip 7,Unique legend style,RM-02-RR-02 chip 7,r849,1,,,square,"[0.25983,0.88855,1.0,0.23896]",4407.4539,1702.162,r749,1
+RM-T-r751,RM-T,RM-02-RR-02 chip 7,Unique legend style,RM-02-RR-02 chip 7,r849,1,,,square,"[0.25983,0.88855,1.0,0.23896]",4410.3347,1700.0449,r751,1
+RM-T-r753,RM-T,RM-02-RR-02 chip 7,Unique legend style,RM-02-RR-02 chip 7,r849,1,,,square,"[0.25983,0.88855,1.0,0.23896]",4407.4539,1708.3215,r753,1
+RM-T-r755,RM-T,"RM-99-11, Ass. 1e",Unique legend style,"RM-99-11, Ass. 1e",r842,1,,,short dash,"[0.84576,0.17978,1.0,0.047089]",4290.5957,1745.565,r755,1
+RM-T-r757,RM-T,"RM-99-11, Ass. 1e",Unique legend style,"RM-99-11, Ass. 1e",r842,1,,,short dash,"[0.84576,0.17978,1.0,0.047089]",4271.8711,1743.255,r757,1
+RM-T-r759,RM-T,"RM-99-11, Ass. 1e",Unique legend style,"RM-99-11, Ass. 1e",r842,1,,,short dash,"[0.84576,0.17978,1.0,0.047089]",4280.5135,1745.565,r759,1
+RM-T-r761,RM-T,"RM-99-11, Ass. 1e",Unique legend style,"RM-99-11, Ass. 1e",r842,1,,,short dash,"[0.84576,0.17978,1.0,0.047089]",4277.6331,1743.255,r761,1
+RM-T-r763,RM-T,"RM-99-11, Ass. 1f1",Unique legend style,"RM-99-11, Ass. 1f1",r844,1,,,dash,"[1.0,1.0,0.13046,0.10764]",4291.0278,1745.565,r763,1
+RM-T-r765,RM-T,"RM-99-11, Ass. 1f1",Unique legend style,"RM-99-11, Ass. 1f1",r844,1,,,dash,"[1.0,1.0,0.13046,0.10764]",4286.7065,1745.565,r765,1
+RM-T-r767,RM-T,,Ambiguous style,"RM-02-KK-03, Ass. MTM_1920 | RM-99-11, Ass. 1i1",r823 r846,1,,,square,"[0.0,0.97687,0.074342,0.0]",4267.9348,1745.5644,r767,1
+RM-T-r769,RM-T,,Ambiguous style,"RM-02-KK-03, Ass. MTM_1920 | RM-99-11, Ass. 1i1",r823 r846,1,,,square,"[0.0,0.97687,0.074342,0.0]",4270.8166,1745.5644,r769,1
+RM-T-r771,RM-T,,Ambiguous style,"RM-02-KK-03, Ass. MTM_1920 | RM-99-11, Ass. 1i1",r823 r846,1,,,square,"[0.0,0.97687,0.074342,0.0]",4269.3746,1745.5644,r771,1
+RM-T-r773,RM-T,"RM-99-10, Ass. 3l",Unique legend style,"RM-99-10, Ass. 3l",r851,1,,,short dash,"[0.60397,1.0,0.15259,0.035431]",4527.8646,1662.899,r773,1
+RM-T-r775,RM-T,"RM-99-10, Ass. 3l",Unique legend style,"RM-99-10, Ass. 3l",r851,1,,,short dash,"[0.60397,1.0,0.15259,0.035431]",4527.8646,1668.576,r775,1
+RM-T-r777,RM-T,"RM-99-10, Ass. 3l",Unique legend style,"RM-99-10, Ass. 3l",r851,1,,,short dash,"[0.60397,1.0,0.15259,0.035431]",4526.4248,1666.651,r777,1
+RM-T-r779,RM-T,"RM-99-10, Ass. 3l",Unique legend style,"RM-99-10, Ass. 3l",r851,1,,,short dash,"[0.60397,1.0,0.15259,0.035431]",4466.0283,1585.4295,r779,1
+RM-T-r781,RM-T,"RM-99-10, Ass. 3l",Unique legend style,"RM-99-10, Ass. 3l",r851,1,,,short dash,"[0.60397,1.0,0.15259,0.035431]",4517.7825,1674.2543,r781,1
+RM-T-r783,RM-T,"RM-99-10, Ass. 3l",Unique legend style,"RM-99-10, Ass. 3l",r851,1,,,short dash,"[0.60397,1.0,0.15259,0.035431]",4542.1727,1666.651,r783,1
+RM-T-r785,RM-T,"RM-99-10, Ass. 3m",Unique legend style,"RM-99-10, Ass. 3m",r853,1,,,dash,"[0.85083,0.31745,0.48954,0.08069]",4552.6865,1625.9441,r785,1
+RM-T-r787,RM-T,"RM-99-10, Ass. 3m",Unique legend style,"RM-99-10, Ass. 3m",r853,2,Overplotted,,dash,"[0.85083,0.31745,0.48954,0.08069]",4509.573,1634.413,r787,1
+RM-T-r789,RM-T,"RM-99-10, Ass. 3m",Unique legend style,"RM-99-10, Ass. 3m",r853,2,Overplotted,,dash,"[0.85083,0.31745,0.48954,0.08069]",4509.573,1634.413,r789,1
+RM-T-r791,RM-T,"RM-99-10, Ass. 3m",Unique legend style,"RM-99-10, Ass. 3m",r853,1,,,dash,"[0.85083,0.31745,0.48954,0.08069]",4574.2905,1636.049,r791,1
+RM-T-r793,RM-T,"RM-99-10, Ass. 3m",Unique legend style,"RM-99-10, Ass. 3m",r853,1,,,dash,"[0.85083,0.31745,0.48954,0.08069]",4487.9678,1637.7803,r793,1
+RM-T-c1196,RM-T,"RM-02-KK-03, Ass. MTM_15/13",Unique legend style,"RM-02-KK-03, Ass. MTM_15/13",c1502,1,,,diamond,"[1.0,1.0,0.15442,0.16202]",4239.2715,1750.135,c1196,1
+RM-T-c1198,RM-T,"RM-02-KK-03, Ass. MTM_15/13",Unique legend style,"RM-02-KK-03, Ass. MTM_15/13",c1502,1,,,diamond,"[1.0,1.0,0.15442,0.16202]",4239.2715,1752.445,c1198,1
+RM-T-c1200,RM-T,"RM-02-KK-03, Ass. MTM_15/13",Unique legend style,"RM-02-KK-03, Ass. MTM_15/13",c1502,4,Overplotted,,diamond,"[1.0,1.0,0.15442,0.16202]",4247.9141,1747.922,c1200,1
+RM-T-c1202,RM-T,"RM-02-KK-03, Ass. MTM_15/13",Unique legend style,"RM-02-KK-03, Ass. MTM_15/13",c1502,4,Overplotted,,diamond,"[1.0,1.0,0.15442,0.16202]",4247.9141,1747.922,c1202,1
+RM-T-c1204,RM-T,"RM-02-KK-03, Ass. MTM_15/13",Unique legend style,"RM-02-KK-03, Ass. MTM_15/13",c1502,4,Overplotted,,diamond,"[1.0,1.0,0.15442,0.16202]",4247.9141,1747.922,c1204,1
+RM-T-c1206,RM-T,"RM-02-KK-03, Ass. MTM_15/13",Unique legend style,"RM-02-KK-03, Ass. MTM_15/13",c1502,4,Overplotted,,diamond,"[1.0,1.0,0.15442,0.16202]",4247.9141,1747.922,c1206,1
+RM-T-c1208,RM-T,"RM-02-KK-03, Ass. MTM_16",Unique legend style,"RM-02-KK-03, Ass. MTM_16",c1504,1,,,triangle,"[0.08072,0.0,0.91812,0.0]",4263.6616,1732.139,c1208,1
+RM-T-c1210,RM-T,"RM-02-KK-03, Ass. MTM_16",Unique legend style,"RM-02-KK-03, Ass. MTM_16",c1504,1,,,triangle,"[0.08072,0.0,0.91812,0.0]",4269.4224,1732.139,c1210,1
+RM-T-c1212,RM-T,"RM-02-KK-03, Ass. MTM_16",Unique legend style,"RM-02-KK-03, Ass. MTM_16",c1504,1,,,triangle,"[0.08072,0.0,0.91812,0.0]",4262.2212,1729.926,c1212,1
+RM-T-c1214,RM-T,"RM-02-KK-03, Ass. MTM_12",Unique legend style,"RM-02-KK-03, Ass. MTM_12",c1506,1,,,circle,"[0.28992,1.0,1.0,0.37726]",4262.1731,1734.3051,c1214,1
+RM-T-c1216,RM-T,"RM-02-KK-03, Ass. MTM_12",Unique legend style,"RM-02-KK-03, Ass. MTM_12",c1506,1,,,circle,"[0.28992,1.0,1.0,0.37726]",4266.4934,1741.0415,c1216,1
+RM-T-c1218,RM-T,"RM-02-KK-03, Ass. MTM_12",Unique legend style,"RM-02-KK-03, Ass. MTM_12",c1506,1,,,circle,"[0.28992,1.0,1.0,0.37726]",4257.949,1741.0415,c1218,1
+RM-T-c1220,RM-T,"RM-02-KK-03, Ass. MTM_12",Unique legend style,"RM-02-KK-03, Ass. MTM_12",c1506,1,,,circle,"[0.28992,1.0,1.0,0.37726]",4265.0539,1741.0415,c1220,1
+RM-T-c1222,RM-T,"RM-02-KK-03, Ass. MTM_21-23",Unique legend style,"RM-02-KK-03, Ass. MTM_21-23",c1508,1,,,diamond,"[0.17609,0.0,0.060304,0.0]",4186.0762,1766.5914,c1222,1
+RM-T-c1224,RM-T,"RM-02-KK-03, Ass. MTM_21-23",Unique legend style,"RM-02-KK-03, Ass. MTM_21-23",c1508,1,,,diamond,"[0.17609,0.0,0.060304,0.0]",4262.2212,1743.3025,c1224,1
+RM-T-c1226,RM-T,"RM-02-KK-03, Ass. MTM_21-23",Unique legend style,"RM-02-KK-03, Ass. MTM_21-23",c1508,1,,,diamond,"[0.17609,0.0,0.060304,0.0]",4266.542,1743.3025,c1226,1
+RM-T-c1228,RM-T,"RM-02-KK-03, Ass. MTM_21-23",Unique legend style,"RM-02-KK-03, Ass. MTM_21-23",c1508,1,,,diamond,"[0.17609,0.0,0.060304,0.0]",4239.2715,1764.186,c1228,1
+RM-T-c1230,RM-T,"RM-02-KK-03, Ass. MTM_21-23",Unique legend style,"RM-02-KK-03, Ass. MTM_21-23",c1508,2,Overplotted,,diamond,"[0.17609,0.0,0.060304,0.0]",4265.1026,1743.3025,c1230,1
+RM-T-c1232,RM-T,"RM-02-KK-03, Ass. MTM_21-23",Unique legend style,"RM-02-KK-03, Ass. MTM_21-23",c1508,2,Overplotted,,diamond,"[0.17609,0.0,0.060304,0.0]",4266.542,1745.6125,c1232,1
+RM-T-c1234,RM-T,"RM-02-KK-03, Ass. MTM_21-23",Unique legend style,"RM-02-KK-03, Ass. MTM_21-23",c1508,2,Overplotted,,diamond,"[0.17609,0.0,0.060304,0.0]",4266.542,1745.6125,c1234,1
+RM-T-c1236,RM-T,"RM-CH-99-04, Ass. MTM_8",Unique legend style,"RM-CH-99-04, Ass. MTM_8",c1510,1,,,triangle,"[0.050996,0.0,0.48661,0.0]",4302.5508,1716.838,c1236,1
+RM-T-c1238,RM-T,"RM-CH-99-04, Ass. MTM_8",Unique legend style,"RM-CH-99-04, Ass. MTM_8",c1510,2,Overplotted,,triangle,"[0.050996,0.0,0.48661,0.0]",4302.5508,1729.926,c1238,1
+RM-T-c1240,RM-T,"RM-CH-99-04, Ass. MTM_8",Unique legend style,"RM-CH-99-04, Ass. MTM_8",c1510,1,,,triangle,"[0.050996,0.0,0.48661,0.0]",4276.624,1727.7125,c1240,1
+RM-T-c1242,RM-T,"RM-CH-99-04, Ass. MTM_8",Unique legend style,"RM-CH-99-04, Ass. MTM_8",c1510,2,Overplotted,,triangle,"[0.050996,0.0,0.48661,0.0]",4302.5508,1729.926,c1242,1
+RM-T-c1244,RM-T,"RM-CH-99-04, Ass. MTM_8",Unique legend style,"RM-CH-99-04, Ass. MTM_8",c1510,1,,,triangle,"[0.050996,0.0,0.48661,0.0]",4296.7891,1729.926,c1244,1
+RM-T-c1246,RM-T,"RM-CH-99-04, Ass. MTM_8",Unique legend style,"RM-CH-99-04, Ass. MTM_8",c1510,1,,,triangle,"[0.050996,0.0,0.48661,0.0]",4301.1094,1729.926,c1246,1
+RM-T-c1248,RM-T,"RM-CH-99-04, Ass. MTM_1",Repeated label,"RM-CH-99-04, Ass. MTM_1",c1512,1,,,circle,"[0.17105,0.45216,0.0,0.0]",4290.9802,1716.79,c1248,1
+RM-T-c1250,RM-T,"RM-CH-99-04, Ass. MTM_1",Repeated label,"RM-CH-99-04, Ass. MTM_1",c1512,1,,,circle,"[0.17105,0.45216,0.0,0.0]",4289.5393,1716.79,c1250,1
+RM-T-c1252,RM-T,"RM-CH-99-04, Ass. MTM_1",Repeated label,"RM-CH-99-04, Ass. MTM_1",c1512,1,,,circle,"[0.17105,0.45216,0.0,0.0]",4279.4568,1734.3051,c1252,1
+RM-T-c1254,RM-T,"RM-CH-99-04, Ass. MTM_1",Repeated label,"RM-CH-99-04, Ass. MTM_1",c1512,2,Overplotted,,circle,"[0.17105,0.45216,0.0,0.0]",4282.3372,1738.731,c1254,1
+RM-T-c1256,RM-T,"RM-CH-99-04, Ass. MTM_1",Repeated label,"RM-CH-99-04, Ass. MTM_1",c1512,1,,,circle,"[0.17105,0.45216,0.0,0.0]",4280.8977,1738.731,c1256,1
+RM-T-c1258,RM-T,"RM-CH-99-04, Ass. MTM_1",Repeated label,"RM-CH-99-04, Ass. MTM_1",c1512,2,Overplotted,,circle,"[0.17105,0.45216,0.0,0.0]",4282.3372,1738.731,c1258,1
+RM-T-c1260,RM-T,"RM-CH-99-04, Ass. MTM_7",Unique legend style,"RM-CH-99-04, Ass. MTM_7",c1514,4,Overplotted,,diamond,"[0.4582,0.008453,1.0,0.0]",4266.542,1741.089,c1260,1
+RM-T-c1262,RM-T,"RM-CH-99-04, Ass. MTM_7",Unique legend style,"RM-CH-99-04, Ass. MTM_7",c1514,4,Overplotted,,diamond,"[0.4582,0.008453,1.0,0.0]",4266.542,1741.089,c1262,1
+RM-T-c1264,RM-T,"RM-CH-99-04, Ass. MTM_7",Unique legend style,"RM-CH-99-04, Ass. MTM_7",c1514,1,,,diamond,"[0.4582,0.008453,1.0,0.0]",4247.9141,1736.5665,c1264,1
+RM-T-c1266,RM-T,"RM-CH-99-04, Ass. MTM_7",Unique legend style,"RM-CH-99-04, Ass. MTM_7",c1514,2,Overplotted,,diamond,"[0.4582,0.008453,1.0,0.0]",4247.9141,1741.089,c1266,1
+RM-T-c1268,RM-T,"RM-CH-99-04, Ass. MTM_7",Unique legend style,"RM-CH-99-04, Ass. MTM_7",c1514,1,,,diamond,"[0.4582,0.008453,1.0,0.0]",4253.6758,1738.78,c1268,1
+RM-T-c1270,RM-T,"RM-CH-99-04, Ass. MTM_7",Unique legend style,"RM-CH-99-04, Ass. MTM_7",c1514,1,,,diamond,"[0.4582,0.008453,1.0,0.0]",4250.7944,1741.089,c1270,1
+RM-T-c1272,RM-T,"RM-CH-99-04, Ass. MTM_7",Unique legend style,"RM-CH-99-04, Ass. MTM_7",c1514,1,,,diamond,"[0.4582,0.008453,1.0,0.0]",4200.4785,1768.9981,c1272,1
+RM-T-c1274,RM-T,"RM-CH-99-04, Ass. MTM_7",Unique legend style,"RM-CH-99-04, Ass. MTM_7",c1514,1,,,diamond,"[0.4582,0.008453,1.0,0.0]",4240.7124,1766.688,c1274,1
+RM-T-c1276,RM-T,"RM-03-SW-08, Ass. MTM_45",Unique legend style,"RM-03-SW-08, Ass. MTM_45",c1516,1,,,triangle,"[0.004364,0.46616,1.0,0.0]",4259.4365,1727.6164,c1276,1
+RM-T-c1278,RM-T,"RM-03-SW-08, Ass. MTM_45",Unique legend style,"RM-03-SW-08, Ass. MTM_45",c1516,2,Overplotted,,triangle,"[0.004364,0.46616,1.0,0.0]",4260.8775,1727.6164,c1278,1
+RM-T-c1280,RM-T,"RM-03-SW-08, Ass. MTM_45",Unique legend style,"RM-03-SW-08, Ass. MTM_45",c1516,2,Overplotted,,triangle,"[0.004364,0.46616,1.0,0.0]",4260.8775,1727.6164,c1280,1
+RM-T-c1282,RM-T,"RM-03-SW-08, Ass. MTM_45",Unique legend style,"RM-03-SW-08, Ass. MTM_45",c1516,2,Overplotted,,triangle,"[0.004364,0.46616,1.0,0.0]",4259.4365,1721.1695,c1282,1
+RM-T-c1284,RM-T,"RM-03-SW-08, Ass. MTM_45",Unique legend style,"RM-03-SW-08, Ass. MTM_45",c1516,2,Overplotted,,triangle,"[0.004364,0.46616,1.0,0.0]",4259.4365,1721.1695,c1284,1
+RM-T-c1286,RM-T,"RM-03-RR-30B, Ass. a3",Unique legend style,"RM-03-RR-30B, Ass. a3",c1518,1,,,circle,"[0.43748,0.36359,0.36616,0.015106]",4240.6648,1727.6639,c1286,1
+RM-T-c1288,RM-T,"RM-03-RR-30B, Ass. a3",Unique legend style,"RM-03-RR-30B, Ass. a3",c1518,1,,,circle,"[0.43748,0.36359,0.36616,0.015106]",4214.7395,1764.1379,c1288,1
+RM-T-c1290,RM-T,"RM-03-RR-30B, Ass. a3",Unique legend style,"RM-03-RR-30B, Ass. a3",c1518,1,,,circle,"[0.43748,0.36359,0.36616,0.015106]",4216.1789,1764.1379,c1290,1
+RM-T-c1292,RM-T,"RM-03-RR-30B, Ass. a3",Unique legend style,"RM-03-RR-30B, Ass. a3",c1518,1,,,circle,"[0.43748,0.36359,0.36616,0.015106]",4190.3489,1719.004,c1292,1
+RM-T-c1294,RM-T,"RM-03-RR-30B, Ass. a3",Unique legend style,"RM-03-RR-30B, Ass. a3",c1518,1,,,circle,"[0.43748,0.36359,0.36616,0.015106]",4239.2239,1725.451,c1294,1
+RM-T-c1296,RM-T,"RM-03-RR-30B, Ass. a3",Unique legend style,"RM-03-RR-30B, Ass. a3",c1518,1,,,circle,"[0.43748,0.36359,0.36616,0.015106]",4154.3411,1732.0915,c1296,1
+RM-T-c1298,RM-T,"RM-03-RR-30B, Ass. a3",Unique legend style,"RM-03-RR-30B, Ass. a3",c1518,1,,,circle,"[0.43748,0.36359,0.36616,0.015106]",4147.2361,1729.8786,c1298,1
+RM-T-c1300,RM-T,"RM-03-RR-30B, Ass. a3",Unique legend style,"RM-03-RR-30B, Ass. a3",c1518,1,,,circle,"[0.43748,0.36359,0.36616,0.015106]",4197.551,1723.238,c1300,1
+RM-T-c1302,RM-T,"RM-03-RR-30B, Ass. a3",Unique legend style,"RM-03-RR-30B, Ass. a3",c1518,1,,,circle,"[0.43748,0.36359,0.36616,0.015106]",4207.5364,1752.3974,c1302,1
+RM-T-c1304,RM-T,"RM-03-RR-30B, Ass. a3",Unique legend style,"RM-03-RR-30B, Ass. a3",c1518,1,,,circle,"[0.43748,0.36359,0.36616,0.015106]",4201.8718,1761.828,c1304,1
+RM-T-c1306,RM-T,"RM-03-RR-30B, Ass. a3",Unique legend style,"RM-03-RR-30B, Ass. a3",c1518,1,,,circle,"[0.43748,0.36359,0.36616,0.015106]",4243.5447,1741.0415,c1306,1
+RM-T-c1308,RM-T,"RM-03-RR-30B, Ass. a3",Unique legend style,"RM-03-RR-30B, Ass. a3",c1518,1,,,circle,"[0.43748,0.36359,0.36616,0.015106]",4216.1789,1725.451,c1308,1
+RM-T-c1310,RM-T,RM-02-RR-02 chip 2,Unique legend style,RM-02-RR-02 chip 2,c1528,3,Overplotted,,diamond,"[0.63696,0.56463,0.91427,0.63339]",4404.6216,1704.2316,c1310,1
+RM-T-c1312,RM-T,RM-02-RR-02 chip 2,Unique legend style,RM-02-RR-02 chip 2,c1528,1,,,diamond,"[0.63696,0.56463,0.91427,0.63339]",4404.6216,1706.3485,c1312,1
+RM-T-c1314,RM-T,RM-02-RR-02 chip 2,Unique legend style,RM-02-RR-02 chip 2,c1528,3,Overplotted,,diamond,"[0.63696,0.56463,0.91427,0.63339]",4404.6216,1704.2316,c1314,1
+RM-T-c1316,RM-T,RM-02-RR-02 chip 2,Unique legend style,RM-02-RR-02 chip 2,c1528,3,Overplotted,,diamond,"[0.63696,0.56463,0.91427,0.63339]",4404.6216,1704.2316,c1316,1
+RM-T-c1318,RM-T,RM-02-RR-02 chip 8,Unique legend style,RM-02-RR-02 chip 8,c1530,1,,,triangle,"[0.38166,0.92789,0.3606,0.098116]",4417.584,1682.097,c1318,1
+RM-T-c1320,RM-T,RM-02-RR-02 chip 8,Unique legend style,RM-02-RR-02 chip 8,c1530,1,,,triangle,"[0.38166,0.92789,0.3606,0.098116]",4421.9053,1672.377,c1320,1
+RM-T-c1322,RM-T,RM-02-RR-02 chip 8,Unique legend style,RM-02-RR-02 chip 8,c1530,1,,,triangle,"[0.38166,0.92789,0.3606,0.098116]",4420.4653,1682.097,c1322,1
+RM-T-c1324,RM-T,RM-02-RR-02 chip 8,Unique legend style,RM-02-RR-02 chip 8,c1530,1,,,triangle,"[0.38166,0.92789,0.3606,0.098116]",4426.2266,1670.453,c1324,1
+RM-T-c1326,RM-T,"RM-99-11, Ass. 2c",Unique legend style,"RM-99-11, Ass. 2c",c1520,1,,,circle,"[0.0,0.98975,1.0,0.0]",4290.9802,1743.3516,c1326,1
+RM-T-c1328,RM-T,"RM-99-11, Ass. 2c",Unique legend style,"RM-99-11, Ass. 2c",c1520,2,Overplotted,,circle,"[0.0,0.98975,1.0,0.0]",4289.5393,1743.3516,c1328,1
+RM-T-c1330,RM-T,"RM-99-11, Ass. 2c",Unique legend style,"RM-99-11, Ass. 2c",c1520,1,,,circle,"[0.0,0.98975,1.0,0.0]",4290.9802,1741.0415,c1330,1
+RM-T-c1332,RM-T,"RM-99-11, Ass. 2c",Unique legend style,"RM-99-11, Ass. 2c",c1520,2,Overplotted,,circle,"[0.0,0.98975,1.0,0.0]",4289.5393,1743.3516,c1332,1
+RM-T-c1334,RM-T,"RM-99-11, Ass. 2c",Unique legend style,"RM-99-11, Ass. 2c",c1520,1,,,circle,"[0.0,0.98975,1.0,0.0]",4289.5393,1741.0415,c1334,1
+RM-T-c1336,RM-T,"RM-99-11, Ass. 1f2",Unique legend style,"RM-99-11, Ass. 1f2",c1522,1,,,diamond,"[0.08072,0.0,0.91812,0.0]",4298.228,1761.876,c1336,1
+RM-T-c1338,RM-T,"RM-99-11, Ass. 1f2",Unique legend style,"RM-99-11, Ass. 1f2",c1522,2,Overplotted,,diamond,"[0.08072,0.0,0.91812,0.0]",4260.8775,1745.6125,c1338,1
+RM-T-c1340,RM-T,"RM-99-11, Ass. 1i2",Unique legend style,"RM-99-11, Ass. 1i2",c1524,1,,,triangle,"[0.70605,0.097505,0.13797,0.0]",4279.5054,1768.9981,c1340,1
+RM-T-c1342,RM-T,"RM-99-11, Ass. 1i2",Unique legend style,"RM-99-11, Ass. 1i2",c1524,1,,,triangle,"[0.70605,0.097505,0.13797,0.0]",4288.147,1768.9981,c1342,1
+RM-T-c1344,RM-T,"RM-99-11, Ass. 2u",Unique legend style,"RM-99-11, Ass. 2u",c1526,1,,,circle,"[1.0,1.0,0.15442,0.16202]",4193.2302,1754.803,c1344,1
+RM-T-c1346,RM-T,"RM-99-11, Ass. 2u",Unique legend style,"RM-99-11, Ass. 2u",c1526,1,,,circle,"[1.0,1.0,0.15442,0.16202]",4198.9914,1754.803,c1346,1
+RM-T-c1348,RM-T,"RM-99-11, Ass. 2u",Unique legend style,"RM-99-11, Ass. 2u",c1526,4,Overplotted,,circle,"[1.0,1.0,0.15442,0.16202]",4197.551,1754.803,c1348,1
+RM-T-c1350,RM-T,"RM-99-11, Ass. 2u",Unique legend style,"RM-99-11, Ass. 2u",c1526,1,,,circle,"[1.0,1.0,0.15442,0.16202]",4194.6697,1754.803,c1350,1
+RM-T-c1352,RM-T,"RM-99-11, Ass. 2u",Unique legend style,"RM-99-11, Ass. 2u",c1526,4,Overplotted,,circle,"[1.0,1.0,0.15442,0.16202]",4197.551,1754.803,c1352,1
+RM-T-c1354,RM-T,"RM-99-11, Ass. 2u",Unique legend style,"RM-99-11, Ass. 2u",c1526,4,Overplotted,,circle,"[1.0,1.0,0.15442,0.16202]",4197.551,1754.803,c1354,1
+RM-T-c1356,RM-T,"RM-99-11, Ass. 2u",Unique legend style,"RM-99-11, Ass. 2u",c1526,4,Overplotted,,circle,"[1.0,1.0,0.15442,0.16202]",4197.551,1754.803,c1356,1
+RM-T-c1358,RM-T,"RM-99-10, Ass. 3q",Unique legend style,"RM-99-10, Ass. 3q",c1532,1,,,diamond,"[0.24714,0.19553,0.20069,0.0]",4516.7739,1582.5904,c1358,1
+RM-T-c1360,RM-T,"RM-99-10, Ass. 3q",Unique legend style,"RM-99-10, Ass. 3q",c1532,1,,,diamond,"[0.24714,0.19553,0.20069,0.0]",4280.9448,1561.803,c1360,1
+RM-T-c1362,RM-T,"RM-99-10, Ass. 3q",Unique legend style,"RM-99-10, Ass. 3q",c1532,1,,,diamond,"[0.24714,0.19553,0.20069,0.0]",4516.7739,1592.7915,c1362,1
+RM-T-c1364,RM-T,"RM-99-10, Ass. 3q",Unique legend style,"RM-99-10, Ass. 3q",c1532,1,,,diamond,"[0.24714,0.19553,0.20069,0.0]",4512.4536,1579.704,c1364,1
+RM-T-c1366,RM-T,"RM-99-10, Ass. 3q",Unique legend style,"RM-99-10, Ass. 3q",c1532,1,,,diamond,"[0.24714,0.19553,0.20069,0.0]",4227.7495,1557.761,c1366,1
+RM-T-c1368,RM-T,"RM-99-10, Ass. 3q",Unique legend style,"RM-99-10, Ass. 3q",c1532,1,,,diamond,"[0.24714,0.19553,0.20069,0.0]",4513.894,1579.704,c1368,1
+RM-T-c1370,RM-T,"RM-99-10, Ass. 3q",Unique legend style,"RM-99-10, Ass. 3q",c1532,1,,,diamond,"[0.24714,0.19553,0.20069,0.0]",4516.7739,1575.469,c1370,1
+RM-T-c1372,RM-T,"RM-99-10, Ass. 3q",Unique legend style,"RM-99-10, Ass. 3q",c1532,1,,,diamond,"[0.24714,0.19553,0.20069,0.0]",4516.7739,1576.816,c1372,1
+RM-T-c1374,RM-T,"RM-99-10, Ass. 3q",Unique legend style,"RM-99-10, Ass. 3q",c1532,1,,,diamond,"[0.24714,0.19553,0.20069,0.0]",4249.353,1555.1634,c1374,1
+RM-T-l1527,RM-T,"RM-02-KK-03, Ass. MTM_X5",Unique legend style,"RM-02-KK-03, Ass. MTM_X5",l2770,1,,,x,"[0.70605,0.097505,0.13797,0.0]",4246.4741,1752.4449,l1527,4
+RM-T-l1531,RM-T,"RM-02-KK-03, Ass. MTM_X5",Unique legend style,"RM-02-KK-03, Ass. MTM_X5",l2770,2,Overplotted,,x,"[0.70605,0.097505,0.13797,0.0]",4242.1541,1754.8509,l1531,4
+RM-T-l1535,RM-T,"RM-02-KK-03, Ass. MTM_X5",Unique legend style,"RM-02-KK-03, Ass. MTM_X5",l2770,2,Overplotted,,x,"[0.70605,0.097505,0.13797,0.0]",4242.1541,1754.8509,l1535,4
+RM-T-l1539,RM-T,"RM-02-KK-03, Ass. MTM_X5",Unique legend style,"RM-02-KK-03, Ass. MTM_X5",l2770,1,,,x,"[0.70605,0.097505,0.13797,0.0]",4253.6751,1757.1599,l1539,4
+RM-T-l1543,RM-T,"RM-02-KK-03, Ass. MTM_X5",Unique legend style,"RM-02-KK-03, Ass. MTM_X5",l2770,1,,,x,"[0.70605,0.097505,0.13797,0.0]",4245.0321,1752.4449,l1543,4
+RM-T-l1547,RM-T,"RM-02-KK-03, Ass. MTM_X5",Unique legend style,"RM-02-KK-03, Ass. MTM_X5",l2770,1,,,x,"[0.70605,0.097505,0.13797,0.0]",4233.5111,1747.9219,l1547,4
+RM-T-l1551,RM-T,"RM-02-KK-03, Ass. MTM_X5",Unique legend style,"RM-02-KK-03, Ass. MTM_X5",l2770,2,Overplotted,,x,"[0.70605,0.097505,0.13797,0.0]",4245.0321,1745.5159,l1551,4
+RM-T-l1555,RM-T,"RM-02-KK-03, Ass. MTM_X5",Unique legend style,"RM-02-KK-03, Ass. MTM_X5",l2770,2,Overplotted,,x,"[0.70605,0.097505,0.13797,0.0]",4245.0321,1745.5159,l1555,4
+RM-T-l1559,RM-T,"RM-02-KK-03, Ass. MTM_1011",Unique legend style,"RM-02-KK-03, Ass. MTM_1011",l2774,1,,,star,"[0.60397,1.0,0.15259,0.035431]",4265.1021,1757.16,l1559,6
+RM-T-l1565,RM-T,"RM-02-KK-03, Ass. MTM_1011",Unique legend style,"RM-02-KK-03, Ass. MTM_1011",l2774,1,,,star,"[0.60397,1.0,0.15259,0.035431]",4285.2671,1757.16,l1565,6
+RM-T-l1571,RM-T,"RM-02-KK-03, Ass. MTM_25",Unique legend style,"RM-02-KK-03, Ass. MTM_25",l2780,1,,,plus,"[0.85083,0.31745,0.48954,0.08069]",4265.1021,1738.78,l1571,4
+RM-T-l1575,RM-T,"RM-02-KK-03, Ass. MTM_25",Unique legend style,"RM-02-KK-03, Ass. MTM_25",l2780,1,,,plus,"[0.85083,0.31745,0.48954,0.08069]",4266.5421,1738.78,l1575,4
+RM-T-l1579,RM-T,"RM-02-KK-03, Ass. MTM_25",Unique legend style,"RM-02-KK-03, Ass. MTM_25",l2780,4,Overplotted,,plus,"[0.85083,0.31745,0.48954,0.08069]",4266.5421,1741.089,l1579,4
+RM-T-l1583,RM-T,"RM-02-KK-03, Ass. MTM_25",Unique legend style,"RM-02-KK-03, Ass. MTM_25",l2780,1,,,plus,"[0.85083,0.31745,0.48954,0.08069]",4259.4371,1743.398,l1583,4
+RM-T-l1587,RM-T,"RM-02-KK-03, Ass. MTM_25",Unique legend style,"RM-02-KK-03, Ass. MTM_25",l2780,4,Overplotted,,plus,"[0.85083,0.31745,0.48954,0.08069]",4266.5421,1741.089,l1587,4
+RM-T-l1591,RM-T,"RM-02-KK-03, Ass. MTM_25",Unique legend style,"RM-02-KK-03, Ass. MTM_25",l2780,1,,,plus,"[0.85083,0.31745,0.48954,0.08069]",4265.1021,1745.515,l1591,4
+RM-T-l1595,RM-T,"RM-02-KK-03, Ass. MTM_25",Unique legend style,"RM-02-KK-03, Ass. MTM_25",l2780,2,Overplotted,,plus,"[0.85083,0.31745,0.48954,0.08069]",4266.5421,1745.515,l1595,4
+RM-T-l1599,RM-T,"RM-02-KK-03, Ass. MTM_25",Unique legend style,"RM-02-KK-03, Ass. MTM_25",l2780,2,Overplotted,,plus,"[0.85083,0.31745,0.48954,0.08069]",4266.5421,1745.515,l1599,4
+RM-T-l1603,RM-T,"RM-02-KK-03, Ass. MTM_25",Unique legend style,"RM-02-KK-03, Ass. MTM_25",l2780,6,Overplotted,,plus,"[0.85083,0.31745,0.48954,0.08069]",4266.5421,1736.566,l1603,4
+RM-T-l1607,RM-T,"RM-02-KK-03, Ass. MTM_25",Unique legend style,"RM-02-KK-03, Ass. MTM_25",l2780,2,Overplotted,,plus,"[0.85083,0.31745,0.48954,0.08069]",4267.9821,1736.566,l1607,4
+RM-T-l1611,RM-T,"RM-02-KK-03, Ass. MTM_25",Unique legend style,"RM-02-KK-03, Ass. MTM_25",l2780,2,Overplotted,,plus,"[0.85083,0.31745,0.48954,0.08069]",4267.9821,1736.566,l1611,4
+RM-T-l1615,RM-T,"RM-02-KK-03, Ass. MTM_25",Unique legend style,"RM-02-KK-03, Ass. MTM_25",l2780,6,Overplotted,,plus,"[0.85083,0.31745,0.48954,0.08069]",4266.5421,1736.566,l1615,4
+RM-T-l1619,RM-T,"RM-02-KK-03, Ass. MTM_25",Unique legend style,"RM-02-KK-03, Ass. MTM_25",l2780,6,Overplotted,,plus,"[0.85083,0.31745,0.48954,0.08069]",4266.5421,1736.566,l1619,4
+RM-T-l1623,RM-T,"RM-02-KK-03, Ass. MTM_25",Unique legend style,"RM-02-KK-03, Ass. MTM_25",l2780,6,Overplotted,,plus,"[0.85083,0.31745,0.48954,0.08069]",4266.5421,1736.566,l1623,4
+RM-T-l1627,RM-T,"RM-02-KK-03, Ass. MTM_25",Unique legend style,"RM-02-KK-03, Ass. MTM_25",l2780,6,Overplotted,,plus,"[0.85083,0.31745,0.48954,0.08069]",4266.5421,1736.566,l1627,4
+RM-T-l1631,RM-T,"RM-02-KK-03, Ass. MTM_25",Unique legend style,"RM-02-KK-03, Ass. MTM_25",l2780,6,Overplotted,,plus,"[0.85083,0.31745,0.48954,0.08069]",4266.5421,1736.566,l1631,4
+RM-T-l1635,RM-T,"RM-CH-99-04, Ass. A2",Unique legend style,"RM-CH-99-04, Ass. A2",l2784,1,,,x,"[0.37357,0.081361,0.059358,0.0]",4291.0278,1738.78,l1635,4
+RM-T-l1639,RM-T,"RM-CH-99-04, Ass. A2",Unique legend style,"RM-CH-99-04, Ass. A2",l2784,2,Overplotted,,x,"[0.37357,0.081361,0.059358,0.0]",4280.9448,1738.78,l1639,4
+RM-T-l1643,RM-T,"RM-CH-99-04, Ass. A2",Unique legend style,"RM-CH-99-04, Ass. A2",l2784,2,Overplotted,,x,"[0.37357,0.081361,0.059358,0.0]",4280.9448,1738.78,l1643,4
+RM-T-l1647,RM-T,"RM-CH-99-04, Ass. A2",Unique legend style,"RM-CH-99-04, Ass. A2",l2784,1,,,x,"[0.37357,0.081361,0.059358,0.0]",4282.3848,1743.302,l1647,4
+RM-T-l1651,RM-T,"RM-CH-99-04, Ass. A2",Unique legend style,"RM-CH-99-04, Ass. A2",l2784,1,,,x,"[0.37357,0.081361,0.059358,0.0]",4285.2658,1743.302,l1651,4
+RM-T-l1655,RM-T,"RM-CH-99-04, Ass. A2",Unique legend style,"RM-CH-99-04, Ass. A2",l2784,2,Overplotted,,x,"[0.37357,0.081361,0.059358,0.0]",4291.0278,1741.089,l1655,4
+RM-T-l1659,RM-T,"RM-CH-99-04, Ass. A2",Unique legend style,"RM-CH-99-04, Ass. A2",l2784,2,Overplotted,,x,"[0.37357,0.081361,0.059358,0.0]",4291.0278,1741.089,l1659,4
+RM-T-l1663,RM-T,"RM-CH-99-04, Ass. A2",Unique legend style,"RM-CH-99-04, Ass. A2",l2784,1,,,x,"[0.37357,0.081361,0.059358,0.0]",4282.3848,1741.089,l1663,4
+RM-T-l1667,RM-T,"RM-CH-99-04, Ass. A2",Unique legend style,"RM-CH-99-04, Ass. A2",l2784,1,,,x,"[0.37357,0.081361,0.059358,0.0]",4282.3848,1738.78,l1667,4
+RM-T-l1671,RM-T,"RM-CH-99-04, Ass. A2",Unique legend style,"RM-CH-99-04, Ass. A2",l2784,2,Overplotted,,x,"[0.37357,0.081361,0.059358,0.0]",4279.5038,1734.352,l1671,4
+RM-T-l1675,RM-T,"RM-CH-99-04, Ass. A2",Unique legend style,"RM-CH-99-04, Ass. A2",l2784,1,,,x,"[0.37357,0.081361,0.059358,0.0]",4270.8618,1745.612,l1675,4
+RM-T-l1679,RM-T,"RM-CH-99-04, Ass. A2",Unique legend style,"RM-CH-99-04, Ass. A2",l2784,1,,,x,"[0.37357,0.081361,0.059358,0.0]",4280.9438,1745.612,l1679,4
+RM-T-l1683,RM-T,"RM-CH-99-04, Ass. A2",Unique legend style,"RM-CH-99-04, Ass. A2",l2784,2,Overplotted,,x,"[0.37357,0.081361,0.059358,0.0]",4278.0628,1747.921,l1683,4
+RM-T-l1687,RM-T,"RM-CH-99-04, Ass. A2",Unique legend style,"RM-CH-99-04, Ass. A2",l2784,1,,,x,"[0.37357,0.081361,0.059358,0.0]",4267.9808,1743.302,l1687,4
+RM-T-l1691,RM-T,"RM-CH-99-04, Ass. A2",Unique legend style,"RM-CH-99-04, Ass. A2",l2784,1,,,x,"[0.37357,0.081361,0.059358,0.0]",4269.4208,1745.612,l1691,4
+RM-T-l1695,RM-T,"RM-CH-99-04, Ass. A2",Unique legend style,"RM-CH-99-04, Ass. A2",l2784,2,Overplotted,,x,"[0.37357,0.081361,0.059358,0.0]",4278.0628,1747.921,l1695,4
+RM-T-l1699,RM-T,"RM-CH-99-04, Ass. A2",Unique legend style,"RM-CH-99-04, Ass. A2",l2784,2,Overplotted,,x,"[0.37357,0.081361,0.059358,0.0]",4282.3838,1745.612,l1699,4
+RM-T-l1703,RM-T,"RM-CH-99-04, Ass. A2",Unique legend style,"RM-CH-99-04, Ass. A2",l2784,3,Overplotted,,x,"[0.37357,0.081361,0.059358,0.0]",4272.3008,1745.612,l1703,4
+RM-T-l1707,RM-T,"RM-CH-99-04, Ass. A2",Unique legend style,"RM-CH-99-04, Ass. A2",l2784,3,Overplotted,,x,"[0.37357,0.081361,0.059358,0.0]",4272.3008,1745.612,l1707,4
+RM-T-l1711,RM-T,"RM-CH-99-04, Ass. A2",Unique legend style,"RM-CH-99-04, Ass. A2",l2784,1,,,x,"[0.37357,0.081361,0.059358,0.0]",4273.7408,1745.612,l1711,4
+RM-T-l1715,RM-T,"RM-CH-99-04, Ass. A2",Unique legend style,"RM-CH-99-04, Ass. A2",l2784,3,Overplotted,,x,"[0.37357,0.081361,0.059358,0.0]",4272.3008,1745.612,l1715,4
+RM-T-l1719,RM-T,"RM-CH-99-04, Ass. A2",Unique legend style,"RM-CH-99-04, Ass. A2",l2784,2,Overplotted,,x,"[0.37357,0.081361,0.059358,0.0]",4282.3838,1745.612,l1719,4
+RM-T-l1723,RM-T,"RM-CH-99-04, Ass. A2",Unique legend style,"RM-CH-99-04, Ass. A2",l2784,1,,,x,"[0.37357,0.081361,0.059358,0.0]",4276.6228,1745.612,l1723,4
+RM-T-l1727,RM-T,"RM-CH-99-04, Ass. A2",Unique legend style,"RM-CH-99-04, Ass. A2",l2784,1,,,x,"[0.37357,0.081361,0.059358,0.0]",4272.3008,1745.515,l1727,4
+RM-T-l1731,RM-T,"RM-CH-99-04, Ass. MTM_1",Repeated label,"RM-CH-99-04, Ass. MTM_1",l2788,1,,,star,"[0.004089,0.51284,0.0,0.0]",4291.0278,1716.838,l1731,6
+RM-T-l1737,RM-T,"RM-CH-99-04, Ass. MTM_1",Repeated label,"RM-CH-99-04, Ass. MTM_1",l2788,1,,,star,"[0.004089,0.51284,0.0,0.0]",4289.5868,1716.838,l1737,6
+RM-T-l1743,RM-T,"RM-CH-99-04, Ass. MTM_1",Repeated label,"RM-CH-99-04, Ass. MTM_1",l2788,2,Overplotted,,star,"[0.004089,0.51284,0.0,0.0]",4279.5048,1734.353,l1743,6
+RM-T-l1749,RM-T,"RM-CH-99-04, Ass. MTM_1",Repeated label,"RM-CH-99-04, Ass. MTM_1",l2788,2,Overplotted,,star,"[0.004089,0.51284,0.0,0.0]",4282.3858,1738.781,l1749,6
+RM-T-l1755,RM-T,"RM-CH-99-04, Ass. MTM_1",Repeated label,"RM-CH-99-04, Ass. MTM_1",l2788,1,,,star,"[0.004089,0.51284,0.0,0.0]",4280.9458,1738.781,l1755,6
+RM-T-l1761,RM-T,"RM-CH-99-04, Ass. MTM_1",Repeated label,"RM-CH-99-04, Ass. MTM_1",l2788,2,Overplotted,,star,"[0.004089,0.51284,0.0,0.0]",4282.3858,1738.781,l1761,6
+RM-T-l1767,RM-T,"RM-CH-99-04, Ass. MTM_2",Unique legend style,"RM-CH-99-04, Ass. MTM_2",l2794,1,,,plus,"[0.025208,0.21167,0.42609,0.0]",4283.8262,1736.566,l1767,4
+RM-T-l1771,RM-T,"RM-CH-99-04, Ass. MTM_2",Unique legend style,"RM-CH-99-04, Ass. MTM_2",l2794,2,Overplotted,,plus,"[0.025208,0.21167,0.42609,0.0]",4289.5872,1736.566,l1771,4
+RM-T-l1775,RM-T,"RM-CH-99-04, Ass. MTM_2",Unique legend style,"RM-CH-99-04, Ass. MTM_2",l2794,2,Overplotted,,plus,"[0.025208,0.21167,0.42609,0.0]",4289.5872,1736.566,l1775,4
+RM-T-l1779,RM-T,"RM-CH-99-04, Ass. MTM_2",Unique legend style,"RM-CH-99-04, Ass. MTM_2",l2794,1,,,plus,"[0.025208,0.21167,0.42609,0.0]",4291.0282,1734.257,l1779,4
+RM-T-l1783,RM-T,"RM-03-RR-30B, Ass. a1",Unique legend style,"RM-03-RR-30B, Ass. a1",l2798,1,,,x,"[0.0,0.74252,1.0,0.0]",4213.3462,1732.14,l1783,4
+RM-T-l1787,RM-T,"RM-03-RR-30B, Ass. a1",Unique legend style,"RM-03-RR-30B, Ass. a1",l2798,1,,,x,"[0.0,0.74252,1.0,0.0]",4221.9892,1732.14,l1787,4
+RM-T-l1791,RM-T,"RM-03-RR-30B, Ass. a1",Unique legend style,"RM-03-RR-30B, Ass. a1",l2798,1,,,x,"[0.0,0.74252,1.0,0.0]",4211.9072,1732.14,l1791,4
+RM-T-l1795,RM-T,"RM-03-RR-30B, Ass. a1",Unique legend style,"RM-03-RR-30B, Ass. a1",l2798,1,,,x,"[0.0,0.74252,1.0,0.0]",4221.9892,1734.353,l1795,4
+RM-T-l1799,RM-T,"RM-03-RR-30B, Ass. a1",Unique legend style,"RM-03-RR-30B, Ass. a1",l2798,1,,,x,"[0.0,0.74252,1.0,0.0]",4224.8692,1727.713,l1799,4
+RM-T-l1803,RM-T,"RM-03-RR-30B, Ass. a1",Unique legend style,"RM-03-RR-30B, Ass. a1",l2798,1,,,x,"[0.0,0.74252,1.0,0.0]",4210.4672,1732.14,l1803,4
+RM-T-l1807,RM-T,"RM-03-RR-30B, Ass. a1",Unique legend style,"RM-03-RR-30B, Ass. a1",l2798,1,,,x,"[0.0,0.74252,1.0,0.0]",4234.9522,1725.5,l1807,4
+RM-T-l1811,RM-T,"RM-03-RR-30B, Ass. a1",Unique legend style,"RM-03-RR-30B, Ass. a1",l2798,2,Overplotted,,x,"[0.0,0.74252,1.0,0.0]",4234.9522,1732.14,l1811,4
+RM-T-l1815,RM-T,"RM-03-RR-30B, Ass. a1",Unique legend style,"RM-03-RR-30B, Ass. a1",l2798,1,,,x,"[0.0,0.74252,1.0,0.0]",4232.0712,1725.5,l1815,4
+RM-T-l1819,RM-T,"RM-03-RR-30B, Ass. a1",Unique legend style,"RM-03-RR-30B, Ass. a1",l2798,1,,,x,"[0.0,0.74252,1.0,0.0]",4229.1902,1732.14,l1819,4
+RM-T-l1823,RM-T,"RM-03-RR-30B, Ass. a1",Unique legend style,"RM-03-RR-30B, Ass. a1",l2798,1,,,x,"[0.0,0.74252,1.0,0.0]",4236.3922,1732.14,l1823,4
+RM-T-l1827,RM-T,"RM-03-RR-30B, Ass. a2",Unique legend style,"RM-03-RR-30B, Ass. a2",l2802,1,,,star,"[0.68814,0.63687,0.16489,0.016602]",4229.189,1741.09,l1827,6
+RM-T-l1833,RM-T,"RM-03-RR-30B, Ass. a2",Unique legend style,"RM-03-RR-30B, Ass. a2",l2802,1,,,star,"[0.68814,0.63687,0.16489,0.016602]",4220.547,1738.781,l1833,6
+RM-T-l1839,RM-T,"RM-03-RR-30B, Ass. a2",Unique legend style,"RM-03-RR-30B, Ass. a2",l2802,1,,,star,"[0.68814,0.63687,0.16489,0.016602]",4237.83,1734.353,l1839,6
+RM-T-l1845,RM-T,"RM-03-RR-30B, Ass. a2",Unique legend style,"RM-03-RR-30B, Ass. a2",l2802,2,Overplotted,,star,"[0.68814,0.63687,0.16489,0.016602]",4232.069,1736.567,l1845,6
+RM-T-l1851,RM-T,"RM-03-RR-30B, Ass. a2",Unique legend style,"RM-03-RR-30B, Ass. a2",l2802,2,Overplotted,,star,"[0.68814,0.63687,0.16489,0.016602]",4232.069,1736.567,l1851,6
+RM-T-l1857,RM-T,"RM-03-RR-30B, Ass. a2",Unique legend style,"RM-03-RR-30B, Ass. a2",l2802,1,,,star,"[0.68814,0.63687,0.16489,0.016602]",4216.225,1750.136,l1857,6
+RM-T-l1863,RM-T,"RM-03-RR-30B, Ass. a2",Unique legend style,"RM-03-RR-30B, Ass. a2",l2802,1,,,star,"[0.68814,0.63687,0.16489,0.016602]",4183.194,1732.14,l1863,6
+RM-T-l1869,RM-T,"RM-03-RR-30B, Ass. a2",Unique legend style,"RM-03-RR-30B, Ass. a2",l2802,1,,,star,"[0.68814,0.63687,0.16489,0.016602]",4180.313,1732.14,l1869,6
+RM-T-l1875,RM-T,"RM-03-RR-30B, Ass. a2",Unique legend style,"RM-03-RR-30B, Ass. a2",l2802,1,,,star,"[0.68814,0.63687,0.16489,0.016602]",4255.114,1734.353,l1875,6
+RM-T-l1881,RM-T,"RM-03-RR-30B, Ass. a2",Unique legend style,"RM-03-RR-30B, Ass. a2",l2802,1,,,star,"[0.68814,0.63687,0.16489,0.016602]",4259.436,1734.353,l1881,6
+RM-T-l1887,RM-T,"RM-03-RR-30B, Ass. a2",Unique legend style,"RM-03-RR-30B, Ass. a2",l2802,1,,,star,"[0.68814,0.63687,0.16489,0.016602]",4211.905,1734.353,l1887,6
+RM-T-l1893,RM-T,"RM-03-RR-30B, Ass. a2",Unique legend style,"RM-03-RR-30B, Ass. a2",l2802,1,,,star,"[0.68814,0.63687,0.16489,0.016602]",4220.547,1734.353,l1893,6
+RM-T-l1899,RM-T,"RM-03-RR-30B, Ass. a5",Unique legend style,"RM-03-RR-30B, Ass. a5",l2808,1,,,plus,"[1.0,0.87402,0.32679,0.21558]",4256.5562,1727.713,l1899,4
+RM-T-l1903,RM-T,"RM-03-RR-30B, Ass. a5",Unique legend style,"RM-03-RR-30B, Ass. a5",l2808,2,Overplotted,,plus,"[1.0,0.87402,0.32679,0.21558]",4255.1162,1729.926,l1903,4
+RM-T-l1907,RM-T,"RM-03-RR-30B, Ass. a5",Unique legend style,"RM-03-RR-30B, Ass. a5",l2808,1,,,plus,"[1.0,0.87402,0.32679,0.21558]",4253.6762,1729.926,l1907,4
+RM-T-l1911,RM-T,"RM-03-RR-30B, Ass. a5",Unique legend style,"RM-03-RR-30B, Ass. a5",l2808,1,,,plus,"[1.0,0.87402,0.32679,0.21558]",4255.1162,1732.14,l1911,4
+RM-T-l1915,RM-T,"RM-03-RR-30B, Ass. a5",Unique legend style,"RM-03-RR-30B, Ass. a5",l2808,1,,,plus,"[1.0,0.87402,0.32679,0.21558]",4252.2362,1736.567,l1915,4
+RM-T-l1919,RM-T,"RM-03-RR-30B, Ass. a5",Unique legend style,"RM-03-RR-30B, Ass. a5",l2808,1,,,plus,"[1.0,0.87402,0.32679,0.21558]",4255.1162,1750.136,l1919,4
+RM-T-l1923,RM-T,"RM-03-RR-30B, Ass. a5",Unique legend style,"RM-03-RR-30B, Ass. a5",l2808,1,,,plus,"[1.0,0.87402,0.32679,0.21558]",4269.4242,1741.09,l1923,4
+RM-T-l1927,RM-T,"RM-03-RR-30B, Ass. a5",Unique legend style,"RM-03-RR-30B, Ass. a5",l2808,2,Overplotted,,plus,"[1.0,0.87402,0.32679,0.21558]",4260.8772,1745.613,l1927,4
+RM-T-l1931,RM-T,"RM-03-RR-30B, Ass. a5",Unique legend style,"RM-03-RR-30B, Ass. a5",l2808,2,Overplotted,,plus,"[1.0,0.87402,0.32679,0.21558]",4265.1032,1743.303,l1931,4
+RM-T-l1935,RM-T,"RM-03-RR-30B, Ass. a5",Unique legend style,"RM-03-RR-30B, Ass. a5",l2808,1,,,plus,"[1.0,0.87402,0.32679,0.21558]",4260.8772,1741.09,l1935,4
+RM-T-l1939,RM-T,"RM-03-RR-30B, Ass. a5",Unique legend style,"RM-03-RR-30B, Ass. a5",l2808,1,,,plus,"[1.0,0.87402,0.32679,0.21558]",4249.3562,1727.713,l1939,4
+RM-T-l1943,RM-T,"RM-03-RR-30B, Ass. a5",Unique legend style,"RM-03-RR-30B, Ass. a5",l2808,1,,,plus,"[1.0,0.87402,0.32679,0.21558]",4256.5572,1723.285,l1943,4
+RM-T-l1947,RM-T,"RM-03-RR-30B, Ass. a5",Unique legend style,"RM-03-RR-30B, Ass. a5",l2808,1,,,plus,"[1.0,0.87402,0.32679,0.21558]",4250.7952,1725.5,l1947,4
+RM-T-l1951,RM-T,"RM-03-RR-30B, Ass. a5",Unique legend style,"RM-03-RR-30B, Ass. a5",l2808,1,,,plus,"[1.0,0.87402,0.32679,0.21558]",4250.7952,1727.713,l1951,4
+RM-T-l1955,RM-T,"RM-03-RR-30B, Ass. a5",Unique legend style,"RM-03-RR-30B, Ass. a5",l2808,1,,,plus,"[1.0,0.87402,0.32679,0.21558]",4249.3562,1721.168,l1955,4
+RM-T-l1959,RM-T,"RM-03-RR-30B, Ass. a5",Unique legend style,"RM-03-RR-30B, Ass. a5",l2808,1,,,plus,"[1.0,0.87402,0.32679,0.21558]",4247.9162,1723.285,l1959,4
+RM-T-l1963,RM-T,"RM-03-RR-30B, Ass. a5",Unique legend style,"RM-03-RR-30B, Ass. a5",l2808,1,,,plus,"[1.0,0.87402,0.32679,0.21558]",4253.6772,1727.713,l1963,4
+RM-T-l1967,RM-T,"RM-03-RR-30B, Ass. a5",Unique legend style,"RM-03-RR-30B, Ass. a5",l2808,2,Overplotted,,plus,"[1.0,0.87402,0.32679,0.21558]",4255.1172,1729.926,l1967,4
+RM-T-l1971,RM-T,"RM-03-RR-30B, Ass. a5",Unique legend style,"RM-03-RR-30B, Ass. a5",l2808,2,Overplotted,,plus,"[1.0,0.87402,0.32679,0.21558]",4234.9532,1732.14,l1971,4
+RM-T-l1975,RM-T,"RM-03-RR-30B, Ass. a5",Unique legend style,"RM-03-RR-30B, Ass. a5",l2808,1,,,plus,"[1.0,0.87402,0.32679,0.21558]",4246.4752,1729.926,l1975,4
+RM-T-l1979,RM-T,"RM-03-RR-30B, Ass. a5",Unique legend style,"RM-03-RR-30B, Ass. a5",l2808,1,,,plus,"[1.0,0.87402,0.32679,0.21558]",4247.9152,1729.926,l1979,4
+RM-T-l1983,RM-T,RM-99-11 Ass. 1a,Unique legend style,RM-99-11 Ass. 1a,l2812,1,,,x,"[0.98193,0.96219,0.043458,0.004944]",4236.3921,1747.922,l1983,4
+RM-T-l1987,RM-T,RM-99-11 Ass. 1a,Unique legend style,RM-99-11 Ass. 1a,l2812,1,,,x,"[0.98193,0.96219,0.043458,0.004944]",4237.8311,1752.445,l1987,4
+RM-T-l1991,RM-T,RM-99-11 Ass. 1a,Unique legend style,RM-99-11 Ass. 1a,l2812,3,Overplotted,,x,"[0.98193,0.96219,0.043458,0.004944]",4240.7121,1752.445,l1991,4
+RM-T-l1995,RM-T,RM-99-11 Ass. 1a,Unique legend style,RM-99-11 Ass. 1a,l2812,1,,,x,"[0.98193,0.96219,0.043458,0.004944]",4242.1531,1747.922,l1995,4
+RM-T-l1999,RM-T,RM-99-11 Ass. 1a,Unique legend style,RM-99-11 Ass. 1a,l2812,3,Overplotted,,x,"[0.98193,0.96219,0.043458,0.004944]",4240.7121,1752.445,l1999,4
+RM-T-l2003,RM-T,RM-99-11 Ass. 1a,Unique legend style,RM-99-11 Ass. 1a,l2812,3,Overplotted,,x,"[0.98193,0.96219,0.043458,0.004944]",4240.7121,1752.445,l2003,4
+RM-T-l2007,RM-T,RM-99-11 Ass. 1a,Unique legend style,RM-99-11 Ass. 1a,l2812,1,,,x,"[0.98193,0.96219,0.043458,0.004944]",4240.7121,1750.136,l2007,4
+RM-T-l2011,RM-T,RM-99-11 Ass. 1b,Unique legend style,RM-99-11 Ass. 1b,l2816,1,,,star,"[0.75021,0.67968,0.67022,0.90164]",4253.6748,1759.47,l2011,6
+RM-T-l2017,RM-T,RM-99-11 Ass. 1b,Unique legend style,RM-99-11 Ass. 1b,l2816,1,,,star,"[0.75021,0.67968,0.67022,0.90164]",4245.0318,1738.781,l2017,6
+RM-T-l2023,RM-T,RM-99-11 Ass. 1b,Unique legend style,RM-99-11 Ass. 1b,l2816,1,,,star,"[0.75021,0.67968,0.67022,0.90164]",4243.5928,1738.781,l2023,6
+RM-T-l2029,RM-T,RM-99-11 Ass. 1b,Unique legend style,RM-99-11 Ass. 1b,l2816,1,,,star,"[0.75021,0.67968,0.67022,0.90164]",4247.9138,1745.613,l2029,6
+RM-T-l2035,RM-T,RM-99-11 Ass. 1b,Unique legend style,RM-99-11 Ass. 1b,l2816,2,Overplotted,,star,"[0.75021,0.67968,0.67022,0.90164]",4247.9138,1741.09,l2035,6
+RM-T-l2041,RM-T,RM-99-11 Ass. 1b,Unique legend style,RM-99-11 Ass. 1b,l2816,1,,,star,"[0.75021,0.67968,0.67022,0.90164]",4239.2708,1745.613,l2041,6
+RM-T-l2047,RM-T,RM-99-11 Ass. 1b,Unique legend style,RM-99-11 Ass. 1b,l2816,2,Overplotted,,star,"[0.75021,0.67968,0.67022,0.90164]",4242.1528,1745.613,l2047,6
+RM-T-l2053,RM-T,RM-99-11 Ass. 1b,Unique legend style,RM-99-11 Ass. 1b,l2816,1,,,star,"[0.75021,0.67968,0.67022,0.90164]",4237.8308,1738.781,l2053,6
+RM-T-l2059,RM-T,RM-99-11 Ass. 1b,Unique legend style,RM-99-11 Ass. 1b,l2816,2,Overplotted,,star,"[0.75021,0.67968,0.67022,0.90164]",4242.1528,1745.613,l2059,6
+RM-T-l2065,RM-T,RM-99-11 Ass. 1b,Unique legend style,RM-99-11 Ass. 1b,l2816,1,,,star,"[0.75021,0.67968,0.67022,0.90164]",4240.7118,1738.781,l2065,6
+RM-T-l2071,RM-T,"RM-99-11, Ass. 1d",Unique legend style,"RM-99-11, Ass. 1d",l2822,1,,,plus,"[0.0,0.98975,1.0,0.0]",4291.0278,1750.136,l2071,4
+RM-T-l2075,RM-T,"RM-99-11, Ass. 1d",Unique legend style,"RM-99-11, Ass. 1d",l2822,1,,,plus,"[0.0,0.98975,1.0,0.0]",4298.2288,1750.136,l2075,4
+RM-T-l2079,RM-T,"RM-99-11, Ass. 2d",Unique legend style,"RM-99-11, Ass. 2d",l2826,1,,,x,"[0.28992,1.0,1.0,0.37726]",4314.0732,1757.16,l2079,4
+RM-T-l2083,RM-T,"RM-99-11, Ass. 2d",Unique legend style,"RM-99-11, Ass. 2d",l2826,1,,,x,"[0.28992,1.0,1.0,0.37726]",4298.2292,1757.16,l2083,4
+RM-T-l2087,RM-T,"RM-99-11, Ass. 2d",Unique legend style,"RM-99-11, Ass. 2d",l2826,1,,,x,"[0.28992,1.0,1.0,0.37726]",4308.3112,1759.47,l2087,4
+RM-T-l2091,RM-T,"RM-99-11, Ass. 2d",Unique legend style,"RM-99-11, Ass. 2d",l2826,1,,,x,"[0.28992,1.0,1.0,0.37726]",4324.0592,1766.688,l2091,4
+RM-T-l2095,RM-T,"RM-99-11, Ass. 2d",Unique legend style,"RM-99-11, Ass. 2d",l2826,1,,,x,"[0.28992,1.0,1.0,0.37726]",4295.3482,1757.161,l2095,4
+RM-T-l2099,RM-T,"RM-99-11, Ass. 2d",Unique legend style,"RM-99-11, Ass. 2d",l2826,1,On or near salinity baseline,,x,"[0.28992,1.0,1.0,0.37726]",4335.5802,1771.404,l2099,4
+RM-T-l2103,RM-T,"RM-99-11, Ass. 2p",Unique legend style,"RM-99-11, Ass. 2p",l2830,1,,,star,"[0.86233,0.23035,1.0,0.094667]",4288.146,1745.516,l2103,6
+RM-T-l2109,RM-T,"RM-99-11, Ass. 2p",Unique legend style,"RM-99-11, Ass. 2p",l2830,1,,,star,"[0.86233,0.23035,1.0,0.094667]",4302.55,1747.826,l2109,6
+RM-T-l2115,RM-T,"RM-99-11, Ass. 2p",Unique legend style,"RM-99-11, Ass. 2p",l2830,2,Overplotted,,star,"[0.86233,0.23035,1.0,0.094667]",4292.467,1745.516,l2115,6
+RM-T-l2121,RM-T,"RM-99-11, Ass. 2p",Unique legend style,"RM-99-11, Ass. 2p",l2830,2,Overplotted,,star,"[0.86233,0.23035,1.0,0.094667]",4292.467,1745.516,l2121,6
+RM-T-l2127,RM-T,"RM-99-11, Ass. 2p",Unique legend style,"RM-99-11, Ass. 2p",l2830,1,,,star,"[0.86233,0.23035,1.0,0.094667]",4311.192,1745.516,l2127,6
+RM-T-l2133,RM-T,"RM-99-10, Ass. 3a",Unique legend style,"RM-99-10, Ass. 3a",l2836,1,,,plus,"[0.51226,0.35981,1.0,0.13739]",4513.894,1568.54,l2133,4
+RM-T-l2137,RM-T,"RM-99-10, Ass. 3a",Unique legend style,"RM-99-10, Ass. 3a",l2836,1,,,plus,"[0.51226,0.35981,1.0,0.13739]",4516.775,1569.887,l2137,4
+RM-T-l2141,RM-T,"RM-99-10, Ass. 3a",Unique legend style,"RM-99-10, Ass. 3a",l2836,2,Overplotted,,plus,"[0.51226,0.35981,1.0,0.13739]",4516.775,1568.54,l2141,4
+RM-T-l2145,RM-T,"RM-99-10, Ass. 3a",Unique legend style,"RM-99-10, Ass. 3a",l2836,1,,,plus,"[0.51226,0.35981,1.0,0.13739]",4476.542,1569.887,l2145,4
+RM-T-l2149,RM-T,"RM-99-10, Ass. 3a",Unique legend style,"RM-99-10, Ass. 3a",l2836,1,,,plus,"[0.51226,0.35981,1.0,0.13739]",4523.978,1568.54,l2149,4
+RM-T-l2153,RM-T,"RM-99-10, Ass. 3a",Unique legend style,"RM-99-10, Ass. 3a",l2836,1,,,plus,"[0.51226,0.35981,1.0,0.13739]",4528.298,1518.883,l2153,4
+RM-T-l2157,RM-T,"RM-99-10, Ass. 3a",Unique legend style,"RM-99-10, Ass. 3a",l2836,1,,,plus,"[0.51226,0.35981,1.0,0.13739]",4476.542,1560.456,l2157,4
+RM-T-l2161,RM-T,"RM-99-10, Ass. 3a",Unique legend style,"RM-99-10, Ass. 3a",l2836,1,,,plus,"[0.51226,0.35981,1.0,0.13739]",4476.542,1550.062,l2161,4
+RM-T-l2165,RM-T,"RM-99-10, Ass. 3a",Unique legend style,"RM-99-10, Ass. 3a",l2836,2,Overplotted,,plus,"[0.51226,0.35981,1.0,0.13739]",4516.775,1568.54,l2165,4
+RM-K-r796,RM-K,,Shared thermal legend only,"RM-99-10, Ass. 3m",r853,1,,,dash,"[0.85083,0.31745,0.48954,0.08069]",4192.6484,2199.8225,r796,1
+RM-K-r798,RM-K,,Shared thermal legend only,"RM-99-10, Ass. 3m",r853,1,,,dash,"[0.85083,0.31745,0.48954,0.08069]",4210.7012,2235.8156,r798,1
+RM-K-r800,RM-K,,No matching style,,,1,,,dash,"[0.79681,0.17115,0.77362,0.028382]",4363.0864,2143.7181,r800,1
+RM-K-r802,RM-K,,No matching style,,,1,,,dash,"[0.79681,0.17115,0.77362,0.028382]",4354.5405,2142.082,r802,1
+RM-K-r804,RM-K,,No matching style,,,1,,,short dash,"[0.86233,0.23035,1.0,0.094667]",4371.3934,2188.1789,r804,1
+RM-K-r806,RM-K,,Shared thermal legend only,"RM-03-RR-30B, Ass. a7",r839,1,,,dash,"[0.81405,0.50124,0.89505,0.64962]",4329.2876,2153.3414,r806,1
+RM-K-r808,RM-K,,Shared thermal legend only,RM-02-RR-02 chip 7,r849,1,,,square,"[0.25983,0.88855,1.0,0.23896]",4386.9485,2113.4999,r808,1
+RM-K-r809,RM-K,,Shared thermal legend only,RM-02-RR-02 chip 7,r849,1,,,square,"[0.25983,0.88855,1.0,0.23896]",4383.8759,2102.3369,r809,1
+RM-K-r810,RM-K,,No matching style,,,1,,,dash,"[0.79681,0.17115,0.77362,0.028382]",4422.7163,2133.9981,r810,1
+RM-K-r812,RM-K,,No matching style,,,1,,,dash,"[0.79681,0.17115,0.77362,0.028382]",4415.418,2149.1077,r812,1
+RM-K-r814,RM-K,,No matching style,,,1,,,dash,"[0.79681,0.17115,0.77362,0.028382]",4416.5713,2120.0441,r814,1
+RM-K-r816,RM-K,,No matching style,,,1,,,dash,"[0.79681,0.17115,0.77362,0.028382]",4433.5669,2137.7511,r816,1
+RM-K-c1406,RM-K,,Shared thermal legend only,"RM-02-KK-03, Ass. MTM_15/13",c1502,1,,,diamond,"[1.0,1.0,0.15442,0.16202]",4335.7212,2173.0215,c1406,1
+RM-K-c1408,RM-K,,Shared thermal legend only,"RM-02-KK-03, Ass. MTM_15/13",c1502,1,,,diamond,"[1.0,1.0,0.15442,0.16202]",4353.2935,2213.6325,c1408,1
+RM-K-c1410,RM-K,,Shared thermal legend only,"RM-02-KK-03, Ass. MTM_15/13",c1502,1,,,diamond,"[1.0,1.0,0.15442,0.16202]",4350.6997,2229.319,c1410,1
+RM-K-c1412,RM-K,,Shared thermal legend only,"RM-02-KK-03, Ass. MTM_15/13",c1502,1,,,diamond,"[1.0,1.0,0.15442,0.16202]",4341.482,2155.6995,c1412,1
+RM-K-c1414,RM-K,,Shared thermal legend only,"RM-02-KK-03, Ass. MTM_21-23",c1508,1,,,diamond,"[0.17609,0.0,0.060304,0.0]",4339.8506,2147.2305,c1414,1
+RM-K-c1416,RM-K,,Shared thermal legend only,"RM-CH-99-04, Ass. MTM_7",c1514,1,,,diamond,"[0.4582,0.008453,1.0,0.0]",4325.1582,2162.629,c1416,1
+RM-K-c1418,RM-K,,Shared thermal legend only,"RM-CH-99-04, Ass. MTM_7",c1514,1,,,diamond,"[0.4582,0.008453,1.0,0.0]",4331.2075,2145.4025,c1418,1
+RM-K-c1420,RM-K,,Shared thermal legend only,"RM-CH-99-04, Ass. MTM_7",c1514,1,,,diamond,"[0.4582,0.008453,1.0,0.0]",4337.354,2111.816,c1420,1
+RM-K-c1422,RM-K,,Shared thermal legend only,"RM-CH-99-04, Ass. MTM_7",c1514,1,,,diamond,"[0.4582,0.008453,1.0,0.0]",4347.3393,2161.1844,c1422,1
+RM-K-c1424,RM-K,,Shared thermal legend only,"RM-CH-99-04, Ass. MTM_7",c1514,1,,,diamond,"[0.4582,0.008453,1.0,0.0]",4165.5698,2256.4575,c1424,1
+RM-K-c1426,RM-K,,No matching style,,,1,,,triangle,"[0.0,0.74252,1.0,0.0]",4375.6655,2130.6775,c1426,1
+RM-K-c1428,RM-K,,No matching style,,,1,,,triangle,"[0.0,0.74252,1.0,0.0]",4378.9307,2128.657,c1428,1
+RM-K-c1430,RM-K,,No matching style,,,1,,,triangle,"[0.0,0.74252,1.0,0.0]",4375.6655,2136.453,c1430,1
+RM-K-c1432,RM-K,,No matching style,,,1,,,triangle,"[0.0,0.74252,1.0,0.0]",4389.3008,2174.85,c1432,1
+RM-K-c1434,RM-K,,No matching style,,,1,,,triangle,"[0.0,0.74252,1.0,0.0]",4361.4546,2149.156,c1434,1
+RM-K-c1436,RM-K,,No matching style,,,1,,,triangle,"[0.0,0.74252,1.0,0.0]",4376.5303,2127.5985,c1436,1
+RM-K-c1438,RM-K,,No matching style,,,1,,,diamond,"[0.81405,0.50124,0.89505,0.64962]",4370.3848,2091.799,c1438,1
+RM-K-c1440,RM-K,,No matching style,,,1,,,diamond,"[0.81405,0.50124,0.89505,0.64962]",4377.2984,2084.2925,c1440,1
+RM-K-c1442,RM-K,,No matching style,,,1,,,diamond,"[0.81405,0.50124,0.89505,0.64962]",4378.1621,2087.3731,c1442,1
+RM-K-c1444,RM-K,,Shared thermal legend only,RM-02-RR-02 chip 8,c1530,1,,,triangle,"[0.38166,0.92789,0.3606,0.098116]",4394.582,2093.532,c1444,1
+RM-K-c1446,RM-K,,Shared thermal legend only,RM-02-RR-02 chip 8,c1530,1,,,triangle,"[0.38166,0.92789,0.3606,0.098116]",4409.4653,2092.954,c1446,1
+RM-K-c1448,RM-K,,Shared thermal legend only,RM-02-RR-02 chip 8,c1530,1,,,triangle,"[0.38166,0.92789,0.3606,0.098116]",4404.7608,2096.129,c1448,1
+RM-K-c1450,RM-K,,Shared thermal legend only,RM-02-RR-02 chip 8,c1530,1,,,triangle,"[0.38166,0.92789,0.3606,0.098116]",4407.6416,2092.0885,c1450,1
+RM-K-c1452,RM-K,,Shared thermal legend only,"RM-99-11, Ass. 2c",c1520,1,,,circle,"[0.0,0.98975,1.0,0.0]",4473.2727,2097.7175,c1452,1
+RM-K-c1454,RM-K,,Shared thermal legend only,"RM-99-11, Ass. 2c",c1520,1,,,circle,"[0.0,0.98975,1.0,0.0]",4472.7917,2093.868,c1454,1
+RM-K-c1456,RM-K,,Shared thermal legend only,"RM-99-11, Ass. 2c",c1520,1,,,circle,"[0.0,0.98975,1.0,0.0]",4345.8518,2168.835,c1456,1
+RM-K-c1458,RM-K,,Shared thermal legend only,"RM-99-11, Ass. 2c",c1520,1,,,circle,"[0.0,0.98975,1.0,0.0]",4324.0549,2184.714,c1458,1
+RM-K-c1460,RM-K,,No matching style,,,1,,,triangle,"[0.84576,0.17978,1.0,0.047089]",4456.8994,2124.0384,c1460,1
+RM-K-c1462,RM-K,,No matching style,,,1,,,triangle,"[0.84576,0.17978,1.0,0.047089]",4440.4805,2111.816,c1462,1
+RM-K-c1464,RM-K,,Shared thermal legend only,"RM-03-RR-30B, Ass. a3",c1518,1,,,circle,"[0.43748,0.36359,0.36616,0.015106]",4436.592,2109.0725,c1464,1
+RM-K-l2396,RM-K,,No matching style,,,1,,,plus,"[0.86233,0.23035,1.0,0.094667]",4332.0718,2149.1541,l2396,4
+RM-K-l2400,RM-K,,No matching style,,,1,,,plus,"[0.86233,0.23035,1.0,0.094667]",4347.3398,2135.2011,l2400,4
+RM-K-l2404,RM-K,,No matching style,,,1,,,plus,"[0.86233,0.23035,1.0,0.094667]",4352.7158,2132.8911,l2404,4
+RM-K-l2408,RM-K,,No matching style,,,1,,,plus,"[0.86233,0.23035,1.0,0.094667]",4356.9418,2139.1461,l2408,4
+RM-K-l2412,RM-K,,No matching style,,,1,,,plus,"[0.86233,0.23035,1.0,0.094667]",4353.2938,2129.6191,l2412,4
+RM-K-l2416,RM-K,,No matching style,,,1,,,plus,"[0.86233,0.23035,1.0,0.094667]",4353.9658,2131.7361,l2416,4
+RM-K-l2420,RM-K,,No matching style,,,1,,,plus,"[0.86233,0.23035,1.0,0.094667]",4354.5418,2137.7981,l2420,4
+RM-K-l2424,RM-K,,No matching style,,,1,,,plus,"[0.86233,0.23035,1.0,0.094667]",4344.4588,2140.5901,l2424,4
+RM-K-l2428,RM-K,,No matching style,,,1,,,plus,"[0.86233,0.23035,1.0,0.094667]",4343.6908,2137.7981,l2428,4
+RM-K-l2432,RM-K,,No matching style,,,1,,,plus,"[0.86233,0.23035,1.0,0.094667]",4348.7798,2136.4501,l2432,4
+RM-K-l2436,RM-K,,No matching style,,,1,,,plus,"[0.86233,0.23035,1.0,0.094667]",4273.0198,2153.3881,l2436,4
+RM-K-l2440,RM-K,,No matching style,,,1,,,plus,"[0.86233,0.23035,1.0,0.094667]",4340.6188,2137.7981,l2440,4
+RM-K-l2444,RM-K,,Shared thermal legend only,"RM-CH-99-04, Ass. A2",l2784,1,,,x,"[0.37357,0.081361,0.059358,0.0]",4356.3652,2203.335,l2444,4
+RM-K-l2448,RM-K,,Shared thermal legend only,"RM-CH-99-04, Ass. A2",l2784,1,,,x,"[0.37357,0.081361,0.059358,0.0]",4342.2512,2202.181,l2448,4
+RM-K-l2452,RM-K,,Shared thermal legend only,"RM-CH-99-04, Ass. A2",l2784,1,,,x,"[0.37357,0.081361,0.059358,0.0]",4352.0442,2215.366,l2452,4
+RM-K-l2456,RM-K,,Shared thermal legend only,"RM-CH-99-04, Ass. A2",l2784,1,,,x,"[0.37357,0.081361,0.059358,0.0]",4341.4822,2184.763,l2456,4
+RM-K-l2460,RM-K,,No matching style,,,1,,,plus,"[0.86612,0.66796,0.01471,0.000671]",4363.0869,2118.649,l2460,4
+RM-K-l2464,RM-K,,No matching style,,,1,,,plus,"[0.86612,0.66796,0.01471,0.000671]",4380.0829,2155.7,l2464,4
+RM-K-l2468,RM-K,,No matching style,,,1,,,plus,"[0.86612,0.66796,0.01471,0.000671]",4366.6399,2153.39,l2468,4
+RM-K-l2472,RM-K,,No matching style,,,1,,,plus,"[0.86612,0.66796,0.01471,0.000671]",4370.3849,2199.872,l2472,4
+RM-K-l2476,RM-K,,No matching style,,,1,,,x,"[0.004089,0.51284,0.0,0.0]",4483.498,2039.351,l2476,4
+RM-K-l2480,RM-K,,No matching style,,,1,,,x,"[0.004089,0.51284,0.0,0.0]",4499.918,2045.222,l2480,4
+RM-K-l2484,RM-K,,No matching style,,,1,,,star,"[0.25983,0.88855,1.0,0.23896]",4386.8999,2113.451,l2484,6
+RM-K-l2490,RM-K,,No matching style,,,1,,,star,"[0.25983,0.88855,1.0,0.23896]",4383.8281,2102.2889,l2490,6
+RM-K-l2496,RM-K,,No matching style,,,1,,,plus,"[0.84576,0.17978,1.0,0.047089]",4480.9048,2051.572,l2496,4
+RM-K-l2500,RM-K,,No matching style,,,1,,,plus,"[0.84576,0.17978,1.0,0.047089]",4507.3108,2040.89,l2500,4
+RM-K-l2504,RM-K,,No matching style,,,1,,,plus,"[0.84576,0.17978,1.0,0.047089]",4487.7228,2055.518,l2504,4
+RM-K-l2508,RM-K,,No matching style,,,1,,,plus,"[0.84576,0.17978,1.0,0.047089]",4496.7478,2051.091,l2508,4
+RM-K-l2512,RM-K,,No matching style,,,1,,,plus,"[0.84576,0.17978,1.0,0.047089]",4372.2078,2102.288,l2512,4
+RM-K-l2516,RM-K,,No matching style,,,1,,,x,"[1.0,1.0,0.15442,0.16202]",4333.896,2165.9,l2516,4
+RM-K-l2520,RM-K,,No matching style,,,1,,,x,"[1.0,1.0,0.15442,0.16202]",4323.047,2177.255,l2520,4
+RM-K-l2524,RM-K,,No matching style,,,1,,,x,"[1.0,1.0,0.15442,0.16202]",4326.215,2151.176,l2524,4
+RM-K-l2528,RM-K,,No matching style,,,1,,,x,"[1.0,1.0,0.15442,0.16202]",4325.158,2165.9,l2528,4
+RM-K-l2532,RM-K,,No matching style,,,1,,,x,"[1.0,1.0,0.15442,0.16202]",4324.102,2163.013,l2532,4
+RM-K-l2536,RM-K,,Shared thermal legend only,RM-99-11 Ass. 1b,l2816,1,,,star,"[0.75021,0.67968,0.67022,0.90164]",4343.019,2173.406,l2536,6
+RM-K-l2542,RM-K,,Shared thermal legend only,RM-99-11 Ass. 1b,l2816,1,,,star,"[0.75021,0.67968,0.67022,0.90164]",4350.701,2170.424,l2542,6
+RM-K-l2548,RM-K,,Shared thermal legend only,RM-99-11 Ass. 1b,l2816,1,,,star,"[0.75021,0.67968,0.67022,0.90164]",4334.762,2167.344,l2548,6
+RM-K-l2554,RM-K,,Shared thermal legend only,RM-99-11 Ass. 1b,l2816,1,,,star,"[0.75021,0.67968,0.67022,0.90164]",4354.542,2151.177,l2554,6
+RM-K-l2560,RM-K,,Shared thermal legend only,RM-99-11 Ass. 1b,l2816,1,,,star,"[0.75021,0.67968,0.67022,0.90164]",4341.482,2167.055,l2560,6
+RM-K-l2566,RM-K,,Shared thermal legend only,"RM-99-10, Ass. 3a",l2836,1,,,plus,"[0.51226,0.35981,1.0,0.13739]",4421.4678,2082.176,l2566,4
+RM-K-l2570,RM-K,,Shared thermal legend only,"RM-99-10, Ass. 3a",l2836,1,,,plus,"[0.51226,0.35981,1.0,0.13739]",4433.8558,2109.122,l2570,4
+RM-K-l2574,RM-K,,Shared thermal legend only,"RM-99-10, Ass. 3a",l2836,1,,,plus,"[0.51226,0.35981,1.0,0.13739]",4450.5628,2100.748,l2574,4
+RM-K-l2578,RM-K,,No matching style,,,1,,,x,"[0.68814,0.63687,0.16489,0.016602]",4475.7202,2059.175,l2578,4
+RM-K-l2582,RM-K,,No matching style,,,1,,,x,"[0.68814,0.63687,0.16489,0.016602]",4481.4822,2065.045,l2582,4
+RM-K-l2586,RM-K,,No matching style,,,1,,,x,"[0.68814,0.63687,0.16489,0.016602]",4466.4072,2076.112,l2586,4
+RM-K-l2590,RM-K,,No matching style,,,1,,,x,"[0.68814,0.63687,0.16489,0.016602]",4510.2892,2047.531,l2590,4
+RM-Cs-r628,RM-Cs,,Shared thermal legend only,"RM-99-10, Ass. 3m",r853,1,,,dash,"[0.85083,0.31745,0.48954,0.08069]",4825.41,2268.1485,r628,1
+RM-Cs-r630,RM-Cs,,No matching style,,,1,,,dash,"[0.79681,0.17115,0.77362,0.028382]",4978.3711,2198.9551,r630,1
+RM-Cs-r632,RM-Cs,,No matching style,,,1,,,dash,"[0.79681,0.17115,0.77362,0.028382]",4969.8262,2191.545,r632,1
+RM-Cs-r634,RM-Cs,,No matching style,,,1,,,short dash,"[0.86233,0.23035,1.0,0.094667]",4986.3895,2193.1814,r634,1
+RM-Cs-r636,RM-Cs,,No matching style,,,1,,,short dash,"[0.86233,0.23035,1.0,0.094667]",4987.2547,2182.9807,r636,1
+RM-Cs-r638,RM-Cs,,No matching style,,,1,,,short dash,"[0.86233,0.23035,1.0,0.094667]",4986.7754,2203.4791,r638,1
+RM-Cs-r640,RM-Cs,,Shared thermal legend only,"RM-03-RR-30B, Ass. a7",r839,1,,,dash,"[0.81405,0.50124,0.89505,0.64962]",4960.5125,2224.072,r640,1
+RM-Cs-r642,RM-Cs,,Shared thermal legend only,RM-02-RR-02 chip 7,r849,1,,,square,"[0.25983,0.88855,1.0,0.23896]",5002.4253,2175.5701,r642,1
+RM-Cs-r643,RM-Cs,,Shared thermal legend only,RM-02-RR-02 chip 7,r849,1,,,square,"[0.25983,0.88855,1.0,0.23896]",4999.2566,2135.4394,r643,1
+RM-Cs-r644,RM-Cs,,No matching style,,,1,,,dash,"[0.79681,0.17115,0.77362,0.028382]",5032.1436,2166.4279,r644,1
+RM-Cs-c1138,RM-Cs,,Shared thermal legend only,"RM-02-KK-03, Ass. MTM_15/13",c1502,1,,,diamond,"[1.0,1.0,0.15442,0.16202]",4950.9092,2209.012,c1138,1
+RM-Cs-c1140,RM-Cs,,Shared thermal legend only,"RM-02-KK-03, Ass. MTM_15/13",c1502,1,,,diamond,"[1.0,1.0,0.15442,0.16202]",4968.5771,2177.927,c1140,1
+RM-Cs-c1142,RM-Cs,,Shared thermal legend only,"RM-02-KK-03, Ass. MTM_15/13",c1502,1,,,diamond,"[1.0,1.0,0.15442,0.16202]",4966.0806,2204.874,c1142,1
+RM-Cs-c1144,RM-Cs,,Shared thermal legend only,"RM-02-KK-03, Ass. MTM_15/13",c1502,1,,,diamond,"[1.0,1.0,0.15442,0.16202]",4956.6709,2175.041,c1144,1
+RM-Cs-c1146,RM-Cs,,Shared thermal legend only,"RM-02-KK-03, Ass. MTM_15/13",c1502,1,,,diamond,"[1.0,1.0,0.15442,0.16202]",4957.438,2209.012,c1146,1
+RM-Cs-c1148,RM-Cs,,Shared thermal legend only,"RM-02-KK-03, Ass. MTM_21-23",c1508,1,,,diamond,"[0.17609,0.0,0.060304,0.0]",4955.1343,2190.7271,c1148,1
+RM-Cs-c1150,RM-Cs,,Shared thermal legend only,"RM-CH-99-04, Ass. MTM_7",c1514,1,,,diamond,"[0.4582,0.008453,1.0,0.0]",4940.3477,2068.5086,c1150,1
+RM-Cs-c1152,RM-Cs,,Shared thermal legend only,"RM-CH-99-04, Ass. MTM_7",c1514,1,,,diamond,"[0.4582,0.008453,1.0,0.0]",4946.3955,2179.564,c1152,1
+RM-Cs-c1154,RM-Cs,,Shared thermal legend only,"RM-CH-99-04, Ass. MTM_7",c1514,1,,,diamond,"[0.4582,0.008453,1.0,0.0]",4952.6387,2196.9821,c1154,1
+RM-Cs-c1156,RM-Cs,,Shared thermal legend only,"RM-CH-99-04, Ass. MTM_7",c1514,1,,,diamond,"[0.4582,0.008453,1.0,0.0]",4962.624,2186.974,c1156,1
+RM-Cs-c1158,RM-Cs,,Shared thermal legend only,"RM-CH-99-04, Ass. MTM_7",c1514,1,,,diamond,"[0.4582,0.008453,1.0,0.0]",4779.9912,2252.5095,c1158,1
+RM-Cs-c1160,RM-Cs,,No matching style,,,1,,,triangle,"[0.0,0.74252,1.0,0.0]",4991.0464,2155.89,c1160,1
+RM-Cs-c1162,RM-Cs,,No matching style,,,1,,,triangle,"[0.0,0.74252,1.0,0.0]",4994.311,2153.5811,c1162,1
+RM-Cs-c1164,RM-Cs,,No matching style,,,1,,,triangle,"[0.0,0.74252,1.0,0.0]",4991.0464,2176.4845,c1164,1
+RM-Cs-c1166,RM-Cs,,No matching style,,,1,,,triangle,"[0.0,0.74252,1.0,0.0]",5004.7769,2161.376,c1166,1
+RM-Cs-c1168,RM-Cs,,No matching style,,,1,,,triangle,"[0.0,0.74252,1.0,0.0]",4976.8345,2172.346,c1168,1
+RM-Cs-c1170,RM-Cs,,No matching style,,,1,,,triangle,"[0.0,0.74252,1.0,0.0]",4991.9106,2136.6429,c1170,1
+RM-Cs-c1172,RM-Cs,,No matching style,,,1,,,diamond,"[0.81405,0.50124,0.89505,0.64962]",4985.7661,2175.522,c1172,1
+RM-Cs-c1174,RM-Cs,,No matching style,,,1,,,diamond,"[0.81405,0.50124,0.89505,0.64962]",4992.7749,2136.6429,c1174,1
+RM-Cs-c1176,RM-Cs,,No matching style,,,1,,,diamond,"[0.81405,0.50124,0.89505,0.64962]",4993.543,2143.9575,c1176,1
+RM-Cs-c1178,RM-Cs,,No matching style,,,1,,,triangle,"[0.60397,1.0,0.15259,0.035431]",5010.0596,2127.79,c1178,1
+RM-Cs-c1180,RM-Cs,,No matching style,,,1,,,triangle,"[0.60397,1.0,0.15259,0.035431]",5023.1177,2186.974,c1180,1
+RM-Cs-c1182,RM-Cs,,Shared thermal legend only,"RM-99-11, Ass. 2c",c1520,1,,,circle,"[0.0,0.98975,1.0,0.0]",5089.0359,2101.662,c1182,1
+RM-Cs-c1184,RM-Cs,,Shared thermal legend only,"RM-99-11, Ass. 2c",c1520,1,,,circle,"[0.0,0.98975,1.0,0.0]",5088.6536,2097.2345,c1184,1
+RM-Cs-c1186,RM-Cs,,Shared thermal legend only,"RM-99-11, Ass. 2c",c1520,1,,,circle,"[0.0,0.98975,1.0,0.0]",4961.1355,2167.4871,c1186,1
+RM-Cs-c1188,RM-Cs,,Shared thermal legend only,"RM-99-11, Ass. 2c",c1520,1,,,circle,"[0.0,0.98975,1.0,0.0]",4939.2429,2172.298,c1188,1
+RM-Cs-c1190,RM-Cs,,No matching style,,,1,,,triangle,"[0.84576,0.17978,1.0,0.047089]",5072.6645,2229.509,c1190,1
+RM-Cs-c1192,RM-Cs,,Shared thermal legend only,"RM-03-RR-30B, Ass. a3",c1518,1,,,circle,"[0.43748,0.36359,0.36616,0.015106]",5052.261,2120.2345,c1192,1
+RM-Cs-l1311,RM-Cs,,No matching style,,,1,,,plus,"[0.86233,0.23035,1.0,0.094667]",4947.2612,2090.355,l1311,4
+RM-Cs-l1315,RM-Cs,,No matching style,,,1,,,plus,"[0.86233,0.23035,1.0,0.094667]",4962.6242,2171.095,l1315,4
+RM-Cs-l1319,RM-Cs,,No matching style,,,1,,,plus,"[0.86233,0.23035,1.0,0.094667]",4968.0012,2174.079,l1319,4
+RM-Cs-l1323,RM-Cs,,No matching style,,,1,,,plus,"[0.86233,0.23035,1.0,0.094667]",4972.3212,2199.004,l1323,4
+RM-Cs-l1327,RM-Cs,,No matching style,,,1,,,plus,"[0.86233,0.23035,1.0,0.094667]",4968.5772,2166.477,l1327,4
+RM-Cs-l1331,RM-Cs,,No matching style,,,1,,,plus,"[0.86233,0.23035,1.0,0.094667]",4969.2492,2177.929,l1331,4
+RM-Cs-l1335,RM-Cs,,No matching style,,,1,,,plus,"[0.86233,0.23035,1.0,0.094667]",4969.8252,2178.987,l1335,4
+RM-Cs-l1339,RM-Cs,,No matching style,,,1,,,plus,"[0.86233,0.23035,1.0,0.094667]",4959.7432,2186.3,l1339,4
+RM-Cs-l1343,RM-Cs,,No matching style,,,1,,,plus,"[0.86233,0.23035,1.0,0.094667]",4958.9742,2196.02,l1343,4
+RM-Cs-l1347,RM-Cs,,No matching style,,,1,,,plus,"[0.86233,0.23035,1.0,0.094667]",4963.9682,2173.597,l1347,4
+RM-Cs-l1351,RM-Cs,,No matching style,,,1,,,plus,"[0.86233,0.23035,1.0,0.094667]",4887.9182,2178.987,l1351,4
+RM-Cs-l1355,RM-Cs,,No matching style,,,1,,,plus,"[0.86233,0.23035,1.0,0.094667]",4955.9012,2175.523,l1355,4
+RM-Cs-l1359,RM-Cs,,Shared thermal legend only,"RM-CH-99-04, Ass. A2",l2784,1,,,x,"[0.37357,0.081361,0.059358,0.0]",4971.6489,2189.957,l1359,4
+RM-Cs-l1363,RM-Cs,,Shared thermal legend only,"RM-CH-99-04, Ass. A2",l2784,1,,,x,"[0.37357,0.081361,0.059358,0.0]",4957.4379,2186.973,l1363,4
+RM-Cs-l1367,RM-Cs,,Shared thermal legend only,"RM-CH-99-04, Ass. A2",l2784,1,,,x,"[0.37357,0.081361,0.059358,0.0]",4967.3289,2188.416,l1367,4
+RM-Cs-l1371,RM-Cs,,Shared thermal legend only,"RM-CH-99-04, Ass. A2",l2784,1,,,x,"[0.37357,0.081361,0.059358,0.0]",4956.6699,2189.956,l1371,4
+RM-Cs-l1375,RM-Cs,,Shared thermal legend only,"RM-02-KK-03, Ass. MTM_25",l2780,1,,,plus,"[0.85083,0.31745,0.48954,0.08069]",4978.3721,2175.522,l1375,4
+RM-Cs-l1379,RM-Cs,,Shared thermal legend only,"RM-02-KK-03, Ass. MTM_25",l2780,1,,,plus,"[0.85083,0.31745,0.48954,0.08069]",4995.4631,2170.229,l1379,4
+RM-Cs-l1383,RM-Cs,,Shared thermal legend only,"RM-02-KK-03, Ass. MTM_25",l2780,1,,,plus,"[0.85083,0.31745,0.48954,0.08069]",4982.0211,2189.957,l1383,4
+RM-Cs-l1387,RM-Cs,,Shared thermal legend only,"RM-02-KK-03, Ass. MTM_25",l2780,1,,,plus,"[0.85083,0.31745,0.48954,0.08069]",4985.7661,2162.819,l1387,4
+RM-Cs-l1391,RM-Cs,,No matching style,,,1,,,x,"[0.004089,0.51284,0.0,0.0]",5099.3579,2149.3459,l1391,4
+RM-Cs-l1395,RM-Cs,,No matching style,,,1,,,x,"[0.004089,0.51284,0.0,0.0]",5115.8739,2139.3379,l1395,4
+RM-Cs-l1399,RM-Cs,,No matching style,,,1,,,star,"[0.25983,0.88855,1.0,0.23896]",5002.377,2175.522,l1399,6
+RM-Cs-l1405,RM-Cs,,No matching style,,,1,,,star,"[0.25983,0.88855,1.0,0.23896]",4999.208,2135.3929,l1405,6
+RM-Cs-l1411,RM-Cs,,No matching style,,,1,,,plus,"[0.84576,0.17978,1.0,0.047089]",5123.2681,2114.894,l1411,4
+RM-Cs-l1415,RM-Cs,,No matching style,,,1,,,plus,"[0.84576,0.17978,1.0,0.047089]",5103.6801,2140.782,l1415,4
+RM-Cs-l1419,RM-Cs,,No matching style,,,1,,,plus,"[0.84576,0.17978,1.0,0.047089]",5112.7061,2131.928,l1419,4
+RM-Cs-l1423,RM-Cs,,No matching style,,,1,,,x,"[1.0,1.0,0.15442,0.16202]",4949.085,2217.481,l1423,4
+RM-Cs-l1427,RM-Cs,,No matching style,,,1,,,x,"[1.0,1.0,0.15442,0.16202]",4938.234,2200.062,l1427,4
+RM-Cs-l1431,RM-Cs,,No matching style,,,1,,,x,"[1.0,1.0,0.15442,0.16202]",4941.403,2219.502,l1431,4
+RM-Cs-l1435,RM-Cs,,No matching style,,,1,,,x,"[1.0,1.0,0.15442,0.16202]",4940.346,2213.824,l1435,4
+RM-Cs-l1439,RM-Cs,,No matching style,,,1,,,x,"[1.0,1.0,0.15442,0.16202]",4939.289,2206.125,l1439,4
+RM-Cs-l1443,RM-Cs,,No matching style,,,1,,,star,"[0.69482,0.6318,0.62152,0.58361]",4958.207,2232.3,l1443,6
+RM-Cs-l1449,RM-Cs,,No matching style,,,1,,,star,"[0.69482,0.6318,0.62152,0.58361]",4966.08,2203.527,l1449,6
+RM-Cs-l1455,RM-Cs,,No matching style,,,1,,,star,"[0.69482,0.6318,0.62152,0.58361]",4969.825,2184.954,l1455,6
+RM-Cs-l1461,RM-Cs,,No matching style,,,1,,,star,"[0.69482,0.6318,0.62152,0.58361]",4956.67,2212.092,l1461,6
+RM-Cs-l1467,RM-Cs,,Shared thermal legend only,"RM-99-10, Ass. 3a",l2836,1,,,plus,"[0.51226,0.35981,1.0,0.13739]",5037.1372,2107.772,l1467,4
+RM-Cs-l1471,RM-Cs,,Shared thermal legend only,"RM-99-10, Ass. 3a",l2836,1,,,plus,"[0.51226,0.35981,1.0,0.13739]",5049.5242,2137.99,l1471,4
+RM-Cs-l1475,RM-Cs,,Shared thermal legend only,"RM-99-10, Ass. 3a",l2836,1,,,plus,"[0.51226,0.35981,1.0,0.13739]",5066.3282,2114.316,l1475,4
+RM-Cs-l1479,RM-Cs,,No matching style,,,1,,,x,"[0.40073,0.38804,0.009369,0.0]",5091.5811,2096.3199,l1479,4
+RM-Cs-l1483,RM-Cs,,No matching style,,,1,,,x,"[0.40073,0.38804,0.009369,0.0]",5097.3421,2115.4709,l1483,4
+RM-Cs-l1487,RM-Cs,,No matching style,,,1,,,x,"[0.40073,0.38804,0.009369,0.0]",5082.1711,2119.5119,l1487,4
+RM-Cs-l1491,RM-Cs,,No matching style,,,1,,,x,"[0.40073,0.38804,0.009369,0.0]",5126.2451,2097.2829,l1491,4
+RM-Zn-c1382,RM-Zn,,Shared thermal legend only,"RM-02-KK-03, Ass. MTM_15/13",c1502,1,,,diamond,"[1.0,1.0,0.15442,0.16202]",4329.8467,2514.448,c1382,1
+RM-Zn-c1384,RM-Zn,,Shared thermal legend only,"RM-02-KK-03, Ass. MTM_15/13",c1502,1,,,diamond,"[1.0,1.0,0.15442,0.16202]",4345.2095,2550.3425,c1384,1
+RM-Zn-c1386,RM-Zn,,Shared thermal legend only,"RM-02-KK-03, Ass. MTM_15/13",c1502,1,,,diamond,"[1.0,1.0,0.15442,0.16202]",4270.2173,2577.481,c1386,1
+RM-Zn-c1388,RM-Zn,,Shared thermal legend only,"RM-02-KK-03, Ass. MTM_15/13",c1502,1,,,diamond,"[1.0,1.0,0.15442,0.16202]",4338.3921,2506.4605,c1388,1
+RM-Zn-c1390,RM-Zn,,Shared thermal legend only,"RM-CH-99-04, Ass. MTM_7",c1514,1,,,diamond,"[0.4582,0.008453,1.0,0.0]",4322.8369,2464.1165,c1390,1
+RM-Zn-c1392,RM-Zn,,No matching style,,,1,,,diamond,"[0.81405,0.50124,0.89505,0.64962]",4375.4566,2484.615,c1392,1
+RM-Zn-c1394,RM-Zn,,No matching style,,,1,,,diamond,"[0.81405,0.50124,0.89505,0.64962]",4376.2256,2493.565,c1394,1
+RM-Zn-c1396,RM-Zn,,No matching style,,,1,,,triangle,"[0.60397,1.0,0.15259,0.035431]",4392.8359,2514.062,c1396,1
+RM-Zn-c1398,RM-Zn,,No matching style,,,1,,,triangle,"[0.60397,1.0,0.15259,0.035431]",4405.9917,2513.7735,c1398,1
+RM-Zn-c1400,RM-Zn,,No matching style,,,1,,,triangle,"[0.84576,0.17978,1.0,0.047089]",4439.1196,2473.932,c1400,1
+RM-Zn-c1402,RM-Zn,,Shared thermal legend only,"RM-99-10, Ass. 3q",c1532,1,,,diamond,"[0.24714,0.19553,0.20069,0.0]",4435.2774,2506.4605,c1402,1
+RM-Zn-l2253,RM-Zn,,No matching style,,,1,,,x,"[0.004089,0.51284,0.0,0.0]",4482.6162,2411.765,l2253,4
+RM-Zn-l2257,RM-Zn,,No matching style,,,1,,,x,"[0.004089,0.51284,0.0,0.0]",4499.0362,2411.765,l2257,4
+RM-Zn-l2261,RM-Zn,,No matching style,,,1,,,plus,"[0.84576,0.17978,1.0,0.047089]",4479.8311,2402.43,l2261,4
+RM-Zn-l2265,RM-Zn,,No matching style,,,1,,,plus,"[0.84576,0.17978,1.0,0.047089]",4506.5261,2382.318,l2265,4
+RM-Zn-l2269,RM-Zn,,No matching style,,,1,,,plus,"[0.84576,0.17978,1.0,0.047089]",4486.8411,2395.309,l2269,4
+RM-Zn-l2273,RM-Zn,,No matching style,,,1,,,plus,"[0.84576,0.17978,1.0,0.047089]",4495.9631,2402.43,l2273,4
+RM-Zn-l2277,RM-Zn,,No matching style,,,1,,,plus,"[0.84576,0.17978,1.0,0.047089]",4370.2711,2457.766,l2277,4
+RM-Zn-l2281,RM-Zn,,Shared thermal legend only,RM-99-11 Ass. 1b,l2816,1,,,star,"[0.75021,0.67968,0.67022,0.90164]",4340.792,2543.028,l2281,6
+RM-Zn-l2287,RM-Zn,,Shared thermal legend only,"RM-99-10, Ass. 3a",l2836,1,,,plus,"[0.51226,0.35981,1.0,0.13739]",4420.0112,2445.928,l2287,4
+RM-Zn-l2291,RM-Zn,,Shared thermal legend only,"RM-99-10, Ass. 3a",l2836,1,,,plus,"[0.51226,0.35981,1.0,0.13739]",4432.4932,2457.284,l2291,4
+RM-Zn-l2295,RM-Zn,,Shared thermal legend only,"RM-99-10, Ass. 3a",l2836,1,,,plus,"[0.51226,0.35981,1.0,0.13739]",4449.2972,2490.292,l2295,4
+RM-Zn-l2299,RM-Zn,,Shared thermal legend only,"RM-CH-99-04, Ass. A2",l2784,1,,,x,"[0.37357,0.081361,0.059358,0.0]",4480.5039,2431.204,l2299,4
+RM-Zn-l2303,RM-Zn,,Shared thermal legend only,"RM-CH-99-04, Ass. A2",l2784,1,,,x,"[0.37357,0.081361,0.059358,0.0]",4465.2359,2455.263,l2303,4
+RM-Zn-l2307,RM-Zn,,Shared thermal legend only,"RM-CH-99-04, Ass. A2",l2784,1,,,x,"[0.37357,0.081361,0.059358,0.0]",4509.5029,2415.23,l2307,4
+RM-Cu-r819,RM-Cu,,No matching style,,,1,,,square,"[0.28992,1.0,1.0,0.37726]",5003.4752,2482.3106,r819,1
+RM-Cu-r821,RM-Cu,,No matching style,,,1,,,square,"[0.28992,1.0,1.0,0.37726]",5000.3059,2481.1556,r821,1
+RM-Cu-c1468,RM-Cu,,Shared thermal legend only,"RM-02-KK-03, Ass. MTM_15/13",c1502,1,,,diamond,"[1.0,1.0,0.15442,0.16202]",4948.2144,2410.856,c1468,1
+RM-Cu-c1470,RM-Cu,,Shared thermal legend only,"RM-02-KK-03, Ass. MTM_15/13",c1502,1,,,diamond,"[1.0,1.0,0.15442,0.16202]",4963.5776,2588.9875,c1470,1
+RM-Cu-c1472,RM-Cu,,Shared thermal legend only,"RM-02-KK-03, Ass. MTM_15/13",c1502,1,,,diamond,"[1.0,1.0,0.15442,0.16202]",4968.9551,2611.3135,c1472,1
+RM-Cu-c1474,RM-Cu,,Shared thermal legend only,"RM-02-KK-03, Ass. MTM_15/13",c1502,1,,,diamond,"[1.0,1.0,0.15442,0.16202]",4970.2036,2631.812,c1474,1
+RM-Cu-c1476,RM-Cu,,Shared thermal legend only,"RM-02-KK-03, Ass. MTM_15/13",c1502,1,,,diamond,"[1.0,1.0,0.15442,0.16202]",4959.9292,2548.1835,c1476,1
+RM-Cu-c1478,RM-Cu,,Shared thermal legend only,"RM-02-KK-03, Ass. MTM_15/13",c1502,1,,,diamond,"[1.0,1.0,0.15442,0.16202]",4964.9224,2584.175,c1478,1
+RM-Cu-c1480,RM-Cu,,Shared thermal legend only,"RM-02-KK-03, Ass. MTM_15/13",c1502,1,,,diamond,"[1.0,1.0,0.15442,0.16202]",4888.585,2537.309,c1480,1
+RM-Cu-c1482,RM-Cu,,Shared thermal legend only,"RM-02-KK-03, Ass. MTM_15/13",c1502,1,,,diamond,"[1.0,1.0,0.15442,0.16202]",4956.7597,2582.058,c1482,1
+RM-Cu-c1484,RM-Cu,,Shared thermal legend only,"RM-CH-99-04, Ass. MTM_7",c1514,1,,,diamond,"[0.4582,0.008453,1.0,0.0]",4941.2051,2419.325,c1484,1
+RM-Cu-c1486,RM-Cu,,No matching style,,,1,,,triangle,"[0.60397,1.0,0.15259,0.035431]",5011.2041,2451.4675,c1486,1
+RM-Cu-c1488,RM-Cu,,No matching style,,,1,,,triangle,"[0.60397,1.0,0.15259,0.035431]",5026.1851,2473.216,c1488,1
+RM-Cu-c1490,RM-Cu,,No matching style,,,1,,,triangle,"[0.60397,1.0,0.15259,0.035431]",5021.479,2480.049,c1490,1
+RM-Cu-c1492,RM-Cu,,No matching style,,,1,,,triangle,"[0.60397,1.0,0.15259,0.035431]",5024.3589,2441.555,c1492,1
+RM-Cu-c1494,RM-Cu,,Shared thermal legend only,"RM-99-11, Ass. 2c",c1520,1,,,circle,"[0.0,0.98975,1.0,0.0]",5090.1829,2481.155,c1494,1
+RM-Cu-c1496,RM-Cu,,No matching style,,,1,,,triangle,"[0.84576,0.17978,1.0,0.047089]",5057.4868,2519.2165,c1496,1
+RM-Cu-l2679,RM-Cu,,No matching style,,,1,,,x,"[0.004089,0.51284,0.0,0.0]",4972.6992,2555.69,l2679,4
+RM-Cu-l2683,RM-Cu,,No matching style,,,1,,,x,"[0.004089,0.51284,0.0,0.0]",4957.6252,2594.761,l2683,4
+RM-Cu-l2687,RM-Cu,,Shared thermal legend only,"RM-02-KK-03, Ass. MTM_X5",l2770,1,,,x,"[0.70605,0.097505,0.13797,0.0]",4986.8149,2596.396,l2687,4
+RM-Cu-l2691,RM-Cu,,No matching style,,,1,,,plus,"[0.86612,0.66796,0.01471,0.000671]",4993.8242,2506.61,l2691,4
+RM-Cu-l2695,RM-Cu,,No matching style,,,1,,,plus,"[0.86612,0.66796,0.01471,0.000671]",4994.5932,2460.609,l2695,4
+RM-Cu-l2699,RM-Cu,,Shared thermal legend only,"RM-CH-99-04, Ass. A2",l2784,1,,,x,"[0.37357,0.081361,0.059358,0.0]",5100.9839,2471.484,l2699,4
+RM-Cu-l2703,RM-Cu,,Shared thermal legend only,"RM-CH-99-04, Ass. A2",l2784,1,,,x,"[0.37357,0.081361,0.059358,0.0]",5117.4039,2522.2,l2703,4
+RM-Cu-l2707,RM-Cu,,No matching style,,,1,,,plus,"[0.84576,0.17978,1.0,0.047089]",5098.1992,2440.979,l2707,4
+RM-Cu-l2711,RM-Cu,,No matching style,,,1,,,plus,"[0.84576,0.17978,1.0,0.047089]",5124.8942,2429.333,l2711,4
+RM-Cu-l2715,RM-Cu,,No matching style,,,1,,,plus,"[0.84576,0.17978,1.0,0.047089]",5105.2092,2425.58,l2715,4
+RM-Cu-l2719,RM-Cu,,No matching style,,,1,,,plus,"[0.84576,0.17978,1.0,0.047089]",5114.3312,2492.078,l2719,4
+RM-Cu-l2723,RM-Cu,,No matching style,,,1,,,plus,"[0.84576,0.17978,1.0,0.047089]",4988.6392,2514.597,l2723,4
+RM-Cu-l2727,RM-Cu,,Shared thermal legend only,RM-99-11 Ass. 1a,l2812,1,,,x,"[0.98193,0.96219,0.043458,0.004944]",4950.0391,2565.603,l2727,4
+RM-Cu-l2731,RM-Cu,,Shared thermal legend only,RM-99-11 Ass. 1a,l2812,1,,,x,"[0.98193,0.96219,0.043458,0.004944]",4939.0921,2551.648,l2731,4
+RM-Cu-l2735,RM-Cu,,Shared thermal legend only,RM-99-11 Ass. 1a,l2812,1,,,x,"[0.98193,0.96219,0.043458,0.004944]",4941.2041,2591.297,l2735,4
+RM-Cu-l2739,RM-Cu,,Shared thermal legend only,RM-99-11 Ass. 1b,l2816,1,,,star,"[0.75021,0.67968,0.67022,0.90164]",4959.1602,2540.484,l2739,6
+RM-Cu-l2745,RM-Cu,,Shared thermal legend only,RM-99-11 Ass. 1b,l2816,1,,,star,"[0.75021,0.67968,0.67022,0.90164]",4967.0352,2580.037,l2745,6
+RM-Cu-l2751,RM-Cu,,Shared thermal legend only,RM-99-11 Ass. 1b,l2816,1,,,star,"[0.75021,0.67968,0.67022,0.90164]",4970.8752,2504.012,l2751,6
+RM-Cu-l2757,RM-Cu,,Shared thermal legend only,"RM-99-10, Ass. 3a",l2836,1,,,plus,"[0.51226,0.35981,1.0,0.13739]",5050.8608,2554.246,l2757,4
+RM-Cu-l2761,RM-Cu,,Shared thermal legend only,"RM-99-10, Ass. 3a",l2836,1,,,plus,"[0.51226,0.35981,1.0,0.13739]",5067.6648,2510.363,l2761,4
+RM-Cu-l2765,RM-Cu,,Shared thermal legend only,"RM-CH-99-04, Ass. A2",l2784,1,,,x,"[0.37357,0.081361,0.059358,0.0]",5098.8721,2507.572,l2765,4
+PC-T-r305,PC-T,Ass. 12 V-L,Unique legend style,Ass. 12 V-L,r317,1,,,square,"[0.050996,0.0,0.48661,0.0]",6388.5356,823.749,r305,1
+PC-T-r307,PC-T,Ass. 12 V-L,Unique legend style,Ass. 12 V-L,r317,1,Hotter arrow · lower bound,c172,square,"[0.050996,0.0,0.48661,0.0]",6395.0415,809.2945,r307,1
+PC-T-r309,PC-T,Ass. 12 V-L,Unique legend style,Ass. 12 V-L,r317,1,,,square,"[0.050996,0.0,0.48661,0.0]",6365.1596,801.169,r309,1
+PC-T-r311,PC-T,Ass. 12 V-L,Unique legend style,Ass. 12 V-L,r317,1,,,square,"[0.050996,0.0,0.48661,0.0]",6370.3428,799.7515,r311,1
+PC-T-c26,PC-T,Ass. 1 L-V,Unique legend style,Ass. 1 L-V,c136,1,,,circle,"[1.0,1.0,0.15442,0.16202]",6370.3427,796.2561,c26,1
+PC-T-c28,PC-T,Ass. 1 L-V,Unique legend style,Ass. 1 L-V,c136,1,,,circle,"[1.0,1.0,0.15442,0.16202]",6317.1752,821.104,c28,1
+PC-T-c30,PC-T,Ass. 1 L-V,Unique legend style,Ass. 1 L-V,c136,1,,,circle,"[1.0,1.0,0.15442,0.16202]",6367.7968,796.2561,c30,1
+PC-T-c32,PC-T,Ass. 1 L-V,Unique legend style,Ass. 1 L-V,c136,1,,,circle,"[1.0,1.0,0.15442,0.16202]",6317.1752,822.8984,c32,1
+PC-T-c34,PC-T,Ass. 2 L-V,Unique legend style,Ass. 2 L-V,c138,1,,,circle,"[0.0,0.97687,0.074342,0.0]",6339.2348,811.656,c34,1
+PC-T-c36,PC-T,Ass. 2 L-V,Unique legend style,Ass. 2 L-V,c138,1,,,circle,"[0.0,0.97687,0.074342,0.0]",6288.6127,839.5271,c36,1
+PC-T-c38,PC-T,Ass. 2 L-V,Unique legend style,Ass. 2 L-V,c138,1,,,circle,"[0.0,0.97687,0.074342,0.0]",6332.7299,813.1675,c38,1
+PC-T-c40,PC-T,Ass. 2 L-V,Unique legend style,Ass. 2 L-V,c138,1,Hotter arrow · lower bound,c168,circle,"[0.0,0.97687,0.074342,0.0]",6356.1083,797.5791,c40,1
+PC-T-c42,PC-T,Ass. 3 L-V,Unique legend style,Ass. 3 L-V,c140,1,,,diamond,"[0.08072,0.0,0.91812,0.0]",6413.1885,770.6996,c42,1
+PC-T-c44,PC-T,Ass. 3 L-V,Unique legend style,Ass. 3 L-V,c140,1,,,diamond,"[0.08072,0.0,0.91812,0.0]",6440.4316,761.441,c44,1
+PC-T-c46,PC-T,Ass. 3 L-V,Unique legend style,Ass. 3 L-V,c140,1,,,diamond,"[0.08072,0.0,0.91812,0.0]",6421.0127,774.6681,c46,1
+PC-T-c48,PC-T,Ass. 4 L-V,Unique legend style,Ass. 4 L-V,c142,1,,,circle,"[0.0,0.74252,1.0,0.0]",6322.3607,820.4426,c48,1
+PC-T-c50,PC-T,Ass. 4 L-V,Unique legend style,Ass. 4 L-V,c142,1,,,circle,"[0.0,0.74252,1.0,0.0]",6336.5946,814.0176,c50,1
+PC-T-c52,PC-T,Ass. 4 L-V,Unique legend style,Ass. 4 L-V,c142,1,,,circle,"[0.0,0.74252,1.0,0.0]",6436.5184,753.9295,c52,1
+PC-T-c54,PC-T,Ass. 4 L-V,Unique legend style,Ass. 4 L-V,c142,1,,,circle,"[0.0,0.74252,1.0,0.0]",6457.2587,742.0254,c54,1
+PC-T-c56,PC-T,Ass. 4 L-V,Unique legend style,Ass. 4 L-V,c142,1,,,circle,"[0.0,0.74252,1.0,0.0]",6459.8978,729.7434,c56,1
+PC-T-c58,PC-T,Ass. 5 L-V,Unique legend style,Ass. 5 L-V,c144,1,,,circle,"[0.60397,1.0,0.15259,0.035431]",6301.621,834.9919,c58,1
+PC-T-c60,PC-T,Ass. 5 L-V,Unique legend style,Ass. 5 L-V,c144,1,,,circle,"[0.60397,1.0,0.15259,0.035431]",6323.6805,823.749,c60,1
+PC-T-c62,PC-T,Ass. 5 L-V,Unique legend style,Ass. 5 L-V,c144,1,,,circle,"[0.60397,1.0,0.15259,0.035431]",6306.8055,807.1216,c62,1
+PC-T-c64,PC-T,Ass. 5 L-V,Unique legend style,Ass. 5 L-V,c144,1,Hotter arrow · lower bound,c170,circle,"[0.60397,1.0,0.15259,0.035431]",6356.1083,736.1684,c64,1
+PC-T-c66,PC-T,Ass. 6 L-V,Unique legend style,Ass. 6 L-V,c146,1,,,circle,"[0.28992,1.0,1.0,0.37726]",6349.6034,815.6245,c66,1
+PC-T-c68,PC-T,Ass. 6 L-V,Unique legend style,Ass. 6 L-V,c146,1,,,circle,"[0.28992,1.0,1.0,0.37726]",6305.4862,826.2996,c68,1
+PC-T-c70,PC-T,Ass. 7 brines,Unique legend style,Ass. 7 brines,c148,1,,,triangle,"[0.85083,0.31745,0.48954,0.08069]",6349.6504,628.2274,c70,1
+PC-T-c72,PC-T,Ass. 7 brines,Unique legend style,Ass. 7 brines,c148,1,,,triangle,"[0.85083,0.31745,0.48954,0.08069]",6126.5176,646.9335,c72,1
+PC-T-c74,PC-T,Ass. 7 brines,Unique legend style,Ass. 7 brines,c148,1,,,triangle,"[0.85083,0.31745,0.48954,0.08069]",6349.6504,611.6925,c74,1
+PC-T-c76,PC-T,Ass. 7 brines,Unique legend style,Ass. 7 brines,c148,1,,,triangle,"[0.85083,0.31745,0.48954,0.08069]",6336.6426,629.7379,c76,1
+PC-T-c78,PC-T,Ass. 7 brines,Unique legend style,Ass. 7 brines,c148,1,,,triangle,"[0.85083,0.31745,0.48954,0.08069]",6343.1465,644.7604,c78,1
+PC-T-c80,PC-T,Ass. 8 L-V,Unique legend style,Ass. 8 L-V,c150,1,,,circle,"[1.0,1.0,0.13046,0.10764]",6184.8231,844.1565,c80,1
+PC-T-c82,PC-T,Ass. 8 L-V,Unique legend style,Ass. 8 L-V,c150,1,,,circle,"[1.0,1.0,0.13046,0.10764]",6187.4613,845.1011,c82,1
+PC-T-c84,PC-T,Ass. 8 L-V,Unique legend style,Ass. 8 L-V,c150,1,,,circle,"[1.0,1.0,0.13046,0.10764]",6191.3275,845.1011,c84,1
+PC-T-c86,PC-T,Ass. 9 L-V,Unique legend style,Ass. 9 L-V,c152,1,,,circle,"[0.74667,0.14527,0.13663,0.0]",6289.9325,838.6765,c86,1
+PC-T-c88,PC-T,Ass. 9 L-V,Unique legend style,Ass. 9 L-V,c152,2,Overplotted,,circle,"[0.74667,0.14527,0.13663,0.0]",6287.2914,840.4719,c88,1
+PC-T-c90,PC-T,Ass. 9 L-V,Unique legend style,Ass. 9 L-V,c152,2,Overplotted,,circle,"[0.74667,0.14527,0.13663,0.0]",6287.2914,840.4719,c90,1
+PC-T-c92,PC-T,Ass. 9 L-V,Unique legend style,Ass. 9 L-V,c152,1,,,circle,"[0.74667,0.14527,0.13663,0.0]",6288.6127,841.4175,c92,1
+PC-T-c94,PC-T,Ass. 9 L-V,Unique legend style,Ass. 9 L-V,c152,1,,,circle,"[0.74667,0.14527,0.13663,0.0]",6288.6127,840.4719,c94,1
+PC-T-c96,PC-T,Ass. 10 L-V,Unique legend style,Ass. 10 L-V,c154,1,,,diamond,"[0.17609,0.0,0.060304,0.0]",6313.3564,816.4276,c96,1
+PC-T-c98,PC-T,Ass. 10 L-V,Unique legend style,Ass. 10 L-V,c154,1,,,diamond,"[0.17609,0.0,0.060304,0.0]",6336.6426,816.4276,c98,1
+PC-T-c100,PC-T,Ass. 10 L-V,Unique legend style,Ass. 10 L-V,c154,1,,,diamond,"[0.17609,0.0,0.060304,0.0]",6357.3809,814.0656,c100,1
+PC-T-c102,PC-T,Ass. 10 L-V,Unique legend style,Ass. 10 L-V,c154,1,,,diamond,"[0.17609,0.0,0.060304,0.0]",6340.6016,814.0656,c102,1
+PC-T-c104,PC-T,Ass. 10 L-V,Unique legend style,Ass. 10 L-V,c154,1,,,diamond,"[0.17609,0.0,0.060304,0.0]",6310.7187,829.7496,c104,1
+PC-T-c106,PC-T,Ass. 11 L-V,Unique legend style,Ass. 11 L-V,c156,1,,,diamond,"[0.20551,0.0,0.2775,0.0]",6371.7109,795.547,c106,1
+PC-T-c108,PC-T,Ass. 13 L-V,Unique legend style,Ass. 13 L-V,c158,1,,,circle,"[0.37357,0.081361,0.059358,0.0]",6301.621,836.7871,c108,1
+PC-T-c110,PC-T,Ass. 13 L-V,Unique legend style,Ass. 13 L-V,c158,1,,,circle,"[0.37357,0.081361,0.059358,0.0]",6297.661,838.6765,c110,1
+PC-T-c112,PC-T,Ass. 13 L-V,Unique legend style,Ass. 13 L-V,c158,1,,,circle,"[0.37357,0.081361,0.059358,0.0]",6287.2914,838.6765,c112,1
+PC-T-c114,PC-T,Ass. 13 L-V,Unique legend style,Ass. 13 L-V,c158,1,,,circle,"[0.37357,0.081361,0.059358,0.0]",6330.0907,817.9856,c114,1
+PC-T-c116,PC-T,Ass. 14 L-V,Unique legend style,Ass. 14 L-V,c160,2,Overplotted,,circle,"[0.004089,0.51284,0.0,0.0]",6279.5629,845.1011,c116,1
+PC-T-c118,PC-T,Ass. 14 L-V,Unique legend style,Ass. 14 L-V,c160,2,Overplotted,,circle,"[0.004089,0.51284,0.0,0.0]",6279.5629,845.1011,c118,1
+PC-T-c120,PC-T,Ass. 14 L-V,Unique legend style,Ass. 14 L-V,c160,1,,,circle,"[0.004089,0.51284,0.0,0.0]",6276.9227,845.1011,c120,1
+PC-T-c122,PC-T,Ass. 14 L-V,Unique legend style,Ass. 14 L-V,c160,1,,,circle,"[0.004089,0.51284,0.0,0.0]",6289.9325,845.1011,c122,1
+PC-T-c124,PC-T,Ass. 15 brines,Unique legend style,Ass. 15 brines,c162,1,,,triangle,"[0.17105,0.45216,0.0,0.0]",6101.8184,688.975,c124,1
+PC-T-c126,PC-T,Ass. 16 brines,Unique legend style,Ass. 16 brines,c164,1,,,triangle,"[0.025208,0.21167,0.42609,0.0]",6094.0884,647.4056,c126,1
+PC-T-c128,PC-T,Ass. 16 brines,Unique legend style,Ass. 16 brines,c164,1,Hotter arrow · lower bound,c174,triangle,"[0.025208,0.21167,0.42609,0.0]",6284.7944,630.7779,c128,1
+PC-T-c130,PC-T,Ass. 17 L-V,Unique legend style,Ass. 17 L-V,c166,1,,,circle,"[0.86612,0.66796,0.01471,0.000671]",6310.6703,835.937,c130,1
+PC-T-c132,PC-T,Ass. 17 L-V,Unique legend style,Ass. 17 L-V,c166,1,,,circle,"[0.86612,0.66796,0.01471,0.000671]",6330.0907,819.5925,c132,1
+PC-T-c134,PC-T,Ass. 17 L-V,Unique legend style,Ass. 17 L-V,c166,1,,,circle,"[0.86612,0.66796,0.01471,0.000671]",6331.4101,817.9856,c134,1
+PC-K-r154,PC-K,Ass. 1,Unique legend style,Ass. 1,r222,1,,,square,"[0.60397,1.0,0.15259,0.035431]",5672.3579,1239.2625,r154,1
+PC-K-r156,PC-K,Ass. 1,Unique legend style,Ass. 1,r222,1,,,square,"[0.60397,1.0,0.15259,0.035431]",5676.1899,1236.7332,r156,1
+PC-K-r158,PC-K,Ass. 1,Unique legend style,Ass. 1,r222,1,,,square,"[0.60397,1.0,0.15259,0.035431]",5690.6828,1219.0238,r158,1
+PC-K-r160,PC-K,Ass. 2,Unique legend style,Ass. 2,r224,1,,,square,"[0.0,0.98975,1.0,0.0]",5692.645,1235.796,r160,1
+PC-K-r162,PC-K,Ass. 2,Unique legend style,Ass. 2,r224,1,,,square,"[0.0,0.98975,1.0,0.0]",5683.6699,1230.8306,r162,1
+PC-K-r164,PC-K,Ass. 2,Unique legend style,Ass. 2,r224,1,,,square,"[0.0,0.98975,1.0,0.0]",5652.2578,1253.505,r164,1
+PC-K-r166,PC-K,Ass. 3,Unique legend style,Ass. 3,r226,1,,,square,"[0.85083,0.31745,0.48954,0.08069]",5718.541,1190.5411,r166,1
+PC-K-r168,PC-K,Ass. 3,Unique legend style,Ass. 3,r226,1,,,square,"[0.85083,0.31745,0.48954,0.08069]",5710.9688,1193.8196,r168,1
+PC-K-r170,PC-K,Ass. 3,Unique legend style,Ass. 3,r226,1,,,square,"[0.85083,0.31745,0.48954,0.08069]",5712.6514,1194.8501,r170,1
+PC-K-r172,PC-K,Ass. 3,Unique legend style,Ass. 3,r226,1,,,square,"[0.85083,0.31745,0.48954,0.08069]",5702.9297,1200.7541,r172,1
+PC-K-r174,PC-K,Ass. 4,Unique legend style,Ass. 4,r228,1,,,square,"[0.0,0.74252,1.0,0.0]",5722.9355,1194.6631,r174,1
+PC-K-r176,PC-K,Ass. 4,Unique legend style,Ass. 4,r228,1,,,square,"[0.0,0.74252,1.0,0.0]",5733.9668,1211.8095,r176,1
+PC-K-r178,PC-K,Ass. 5,Unique legend style,Ass. 5,r230,1,,,square,"[0.84576,0.17978,1.0,0.047089]",5692.9253,1212.5595,r178,1
+PC-K-r180,PC-K,Ass. 5,Unique legend style,Ass. 5,r230,1,,,square,"[0.84576,0.17978,1.0,0.047089]",5679.0889,1230.2676,r180,1
+PC-K-r182,PC-K,Ass. 5,Unique legend style,Ass. 5,r230,1,,,square,"[0.84576,0.17978,1.0,0.047089]",5728.3564,1182.0136,r182,1
+PC-K-r184,PC-K,Ass. 6,Unique legend style,Ass. 6,r232,1,,,square,"[0.40073,0.38804,0.009369,0.0]",5685.3535,1215.932,r184,1
+PC-K-r186,PC-K,Ass. 6,Unique legend style,Ass. 6,r232,1,,,square,"[0.40073,0.38804,0.009369,0.0]",5674.4145,1224.0836,r186,1
+PC-K-r188,PC-K,Ass. 8,Unique legend style,Ass. 8,r234,1,,,square,"[1.0,1.0,0.15442,0.16202]",5649.3589,1271.1188,r188,1
+PC-K-r190,PC-K,Ass. 9,Unique legend style,Ass. 9,r236,1,,,square,"[1.0,1.0,0.13046,0.10764]",5660.7661,1248.1635,r190,1
+PC-K-r192,PC-K,Ass. 10,Unique legend style,Ass. 10,r238,1,,,square,"[0.08072,0.0,0.91812,0.0]",5680.8657,1238.2309,r192,1
+PC-K-r194,PC-K,Ass. 10,Unique legend style,Ass. 10,r238,1,,,square,"[0.08072,0.0,0.91812,0.0]",5666.7481,1238.0449,r194,1
+PC-K-r196,PC-K,Ass. 10,Unique legend style,Ass. 10,r238,1,,,square,"[0.08072,0.0,0.91812,0.0]",5684.9795,1227.8321,r196,1
+PC-K-r198,PC-K,Ass. 10,Unique legend style,Ass. 10,r238,1,,,square,"[0.08072,0.0,0.91812,0.0]",5686.9419,1227.5498,r198,1
+PC-K-r200,PC-K,Ass. 12,Unique legend style,Ass. 12,r240,1,,,square,"[0.0,0.97687,0.074342,0.0]",5678.3418,1240.0121,r200,1
+PC-K-r202,PC-K,Ass. 12,Unique legend style,Ass. 12,r240,1,,,square,"[0.0,0.97687,0.074342,0.0]",5690.9614,1217.994,r202,1
+PC-K-r204,PC-K,Ass. 13,Unique legend style,Ass. 13,r242,1,,,square,"[0.37357,0.081361,0.059358,0.0]",5660.3926,1267.652,r204,1
+PC-K-r206,PC-K,Ass. 13,Unique legend style,Ass. 13,r242,1,,,square,"[0.37357,0.081361,0.059358,0.0]",5660.2978,1261.0,r206,1
+PC-K-r208,PC-K,Ass. 13,Unique legend style,Ass. 13,r242,1,,,square,"[0.37357,0.081361,0.059358,0.0]",5677.874,1247.2261,r208,1
+PC-K-r210,PC-K,Ass. 13,Unique legend style,Ass. 13,r242,1,,,square,"[0.37357,0.081361,0.059358,0.0]",5666.7481,1269.3389,r210,1
+PC-K-r212,PC-K,Ass. 13,Unique legend style,Ass. 13,r242,1,,,square,"[0.37357,0.081361,0.059358,0.0]",5659.457,1255.3781,r212,1
+PC-K-r214,PC-K,Ass. 13,Unique legend style,Ass. 13,r242,1,,,square,"[0.37357,0.081361,0.059358,0.0]",5657.3994,1278.333,r214,1
+PC-K-r216,PC-K,Ass. 14,Unique legend style,Ass. 14,r244,1,,,square,"[0.70605,0.097505,0.13797,0.0]",5638.6084,1266.716,r216,1
+PC-K-c10,PC-K,Vapor inclusions,Unique legend style,Vapor inclusions,c22,1,,,circle,"[0.28992,1.0,1.0,0.37726]",5537.1738,1323.401,c10,1
+PC-K-c12,PC-K,Vapor inclusions,Unique legend style,Vapor inclusions,c22,1,,,circle,"[0.28992,1.0,1.0,0.37726]",5528.2925,1326.493,c12,1
+PC-K-c14,PC-K,Vapor inclusions,Unique legend style,Vapor inclusions,c22,1,,,circle,"[0.28992,1.0,1.0,0.37726]",5538.1074,1350.574,c14,1
+PC-K-c16,PC-K,Vapor inclusions,Unique legend style,Vapor inclusions,c22,1,,,circle,"[0.28992,1.0,1.0,0.37726]",5531.4712,1348.325,c16,1
+PC-K-c18,PC-K,brine inclusions,Unique legend style,brine inclusions,c24,1,,,triangle,"[0.004089,0.51284,0.0,0.0]",5754.2065,1176.7195,c18,1
+PC-K-c20,PC-K,brine inclusions,Unique legend style,brine inclusions,c24,1,,,triangle,"[0.004089,0.51284,0.0,0.0]",5752.0576,1185.4341,c20,1
+PC-Cs-r2,PC-Cs,Ass. 1,Unique legend style,Ass. 1,r36,1,,,square,"[0.60397,1.0,0.15259,0.035431]",6149.9917,1325.1629,r2,1
+PC-Cs-r4,PC-Cs,Ass. 1,Unique legend style,Ass. 1,r36,1,,,square,"[0.60397,1.0,0.15259,0.035431]",6186.2756,1330.9889,r4,1
+PC-Cs-r6,PC-Cs,Ass. 2,Unique legend style,Ass. 2,r38,1,,,square,"[0.0,0.98975,1.0,0.0]",6177.3677,1295.2834,r6,1
+PC-Cs-r8,PC-Cs,Ass. 2,Unique legend style,Ass. 2,r38,1,,,square,"[0.0,0.98975,1.0,0.0]",6166.1179,1305.5255,r8,1
+PC-Cs-r10,PC-Cs,Ass. 2,Unique legend style,Ass. 2,r38,1,,,square,"[0.0,0.98975,1.0,0.0]",6100.0249,1317.2701,r10,1
+PC-Cs-r12,PC-Cs,Ass. 3,Unique legend style,Ass. 3,r40,1,,,square,"[0.85083,0.31745,0.48954,0.08069]",6251.9939,1292.5585,r12,1
+PC-Cs-r14,PC-Cs,Ass. 3,Unique legend style,Ass. 3,r40,1,,,square,"[0.85083,0.31745,0.48954,0.08069]",6238.3074,1310.693,r14,1
+PC-Cs-r16,PC-Cs,Ass. 4,Unique legend style,Ass. 4,r42,1,,,square,"[0.0,0.74252,1.0,0.0]",6254.9949,1302.7067,r16,1
+PC-Cs-r18,PC-Cs,Ass. 4,Unique legend style,Ass. 4,r42,1,,,square,"[0.0,0.74252,1.0,0.0]",6262.9631,1165.0545,r18,1
+PC-Cs-r20,PC-Cs,Ass. 5,Unique legend style,Ass. 5,r44,1,,,square,"[0.84576,0.17978,1.0,0.047089]",6273.7451,1278.5579,r20,1
+PC-Cs-r22,PC-Cs,Ass. 6,Unique legend style,Ass. 6,r46,1,,,square,"[0.40073,0.38804,0.009369,0.0]",6181.4006,1306.7465,r22,1
+PC-Cs-r24,PC-Cs,Ass. 6,Unique legend style,Ass. 6,r46,1,,,square,"[0.40073,0.38804,0.009369,0.0]",6158.5251,1273.955,r24,1
+PC-Cs-r26,PC-Cs,Ass. 10,Unique legend style,Ass. 10,r48,1,,,square,"[0.08072,0.0,0.91812,0.0]",6134.6172,1354.667,r26,1
+PC-Cs-r28,PC-Cs,Ass. 10,Unique legend style,Ass. 10,r48,1,,,square,"[0.08072,0.0,0.91812,0.0]",6170.6172,1318.0225,r28,1
+PC-Cs-r30,PC-Cs,Ass. 10,Unique legend style,Ass. 10,r48,1,,,square,"[0.08072,0.0,0.91812,0.0]",6173.8069,1330.0496,r30,1
+PC-Cs-r32,PC-Cs,Ass. 12,Unique legend style,Ass. 12,r50,1,,,square,"[0.0,0.97687,0.074342,0.0]",6150.9309,1306.1831,r32,1
+PC-Cs-c0,PC-Cs,Ass. 8,Unique legend style,Ass. 8,c6,1,,,diamond,"[1.0,1.0,0.15442,0.16202]",6082.6333,1347.76,c0,1
+PC-Cs-c2,PC-Cs,Ass. 13,Unique legend style,Ass. 13,c8,1,,,diamond,"[0.17609,0.0,0.060304,0.0]",6107.3833,1348.2295,c2,1
+PC-Cs-c4,PC-Cs,Ass. 13,Unique legend style,Ass. 13,c8,1,,,diamond,"[0.17609,0.0,0.060304,0.0]",6092.7583,1334.888,c4,1
+PC-Pb-r247,PC-Pb,Ass. 1,Unique legend style,Ass. 1,r281,1,,,square,"[0.60397,1.0,0.15259,0.035431]",5541.8533,1673.3095,r247,1
+PC-Pb-r249,PC-Pb,Ass. 1,Unique legend style,Ass. 1,r281,1,,,square,"[0.60397,1.0,0.15259,0.035431]",5577.8247,1669.4497,r249,1
+PC-Pb-r251,PC-Pb,Ass. 2,Unique legend style,Ass. 2,r283,1,,,square,"[0.0,0.98975,1.0,0.0]",5568.9959,1655.8004,r251,1
+PC-Pb-r253,PC-Pb,Ass. 2,Unique legend style,Ass. 2,r283,1,,,square,"[0.0,0.98975,1.0,0.0]",5557.7258,1677.1684,r253,1
+PC-Pb-r255,PC-Pb,Ass. 2,Unique legend style,Ass. 2,r283,1,,,square,"[0.0,0.98975,1.0,0.0]",5492.1684,1707.1025,r255,1
+PC-Pb-r257,PC-Pb,Ass. 3,Unique legend style,Ass. 3,r285,1,,,square,"[0.85083,0.31745,0.48954,0.08069]",5643.0069,1627.5615,r257,1
+PC-Pb-r259,PC-Pb,Ass. 3,Unique legend style,Ass. 3,r285,1,,,square,"[0.85083,0.31745,0.48954,0.08069]",5629.4834,1652.7873,r259,1
+PC-Pb-r261,PC-Pb,Ass. 4,Unique legend style,Ass. 4,r287,1,,,square,"[0.0,0.74252,1.0,0.0]",5646.0122,1604.7805,r261,1
+PC-Pb-r263,PC-Pb,Ass. 4,Unique legend style,Ass. 4,r287,1,,,square,"[0.0,0.74252,1.0,0.0]",5653.8089,1512.2514,r263,1
+PC-Pb-r265,PC-Pb,Ass. 5,Unique legend style,Ass. 5,r289,1,,,square,"[0.84576,0.17978,1.0,0.047089]",5664.6102,1641.2105,r265,1
+PC-Pb-r267,PC-Pb,Ass. 6,Unique legend style,Ass. 6,r291,1,,,square,"[0.40073,0.38804,0.009369,0.0]",5550.2124,1692.5115,r267,1
+PC-Pb-r269,PC-Pb,Ass. 10,Unique legend style,Ass. 10,r293,1,,,square,"[0.08072,0.0,0.91812,0.0]",5562.2347,1688.4645,r269,1
+PC-Pb-r271,PC-Pb,Ass. 10,Unique legend style,Ass. 10,r293,1,,,square,"[0.08072,0.0,0.91812,0.0]",5565.3332,1679.6165,r271,1
+PC-Pb-r273,PC-Pb,Ass. 12,Unique legend style,Ass. 12,r295,1,,,square,"[0.0,0.97687,0.074342,0.0]",5542.698,1697.0316,r273,1
+PC-Pb-r275,PC-Pb,Ass. 13,Unique legend style,Ass. 13,r297,1,,,square,"[0.37357,0.081361,0.059358,0.0]",5499.4001,1696.6536,r275,1
+PC-Pb-r277,PC-Pb,Ass. 13,Unique legend style,Ass. 13,r297,1,,,square,"[0.37357,0.081361,0.059358,0.0]",5505.9744,1694.3945,r277,1
+PC-Cu-r53,PC-Cu,Ass. 1,Unique legend style,Ass. 1,r129,1,Na axis vs Na+K caption,,square,"[0.60397,1.0,0.15259,0.035431]",6334.0928,1567.9649,r53,1
+PC-Cu-r55,PC-Cu,Ass. 1,Unique legend style,Ass. 1,r129,1,Na axis vs Na+K caption,,square,"[0.60397,1.0,0.15259,0.035431]",6342.5088,1596.926,r55,1
+PC-Cu-r57,PC-Cu,Ass. 1,Unique legend style,Ass. 1,r129,1,Na axis vs Na+K caption,,square,"[0.60397,1.0,0.15259,0.035431]",6373.7422,1578.4624,r57,1
+PC-Cu-r59,PC-Cu,Ass. 2,Unique legend style,Ass. 2,r131,1,Na axis vs Na+K caption,,square,"[0.0,0.98975,1.0,0.0]",6378.043,1593.4579,r59,1
+PC-Cu-r61,PC-Cu,Ass. 2,Unique legend style,Ass. 2,r131,1,Na axis vs Na+K caption,,square,"[0.0,0.98975,1.0,0.0]",6358.5928,1601.3305,r61,1
+PC-Cu-r63,PC-Cu,Ass. 2,Unique legend style,Ass. 2,r131,1,Na axis vs Na+K caption,,square,"[0.0,0.98975,1.0,0.0]",6290.4214,1623.8234,r63,1
+PC-Cu-r65,PC-Cu,,Ambiguous style,Ass. 3 | Ass. 9,r133 r143,1,Na axis vs Na+K caption,,square,"[0.85083,0.31745,0.48954,0.08069]",6434.2456,1621.8555,r65,1
+PC-Cu-r67,PC-Cu,,Ambiguous style,Ass. 3 | Ass. 9,r133 r143,1,Na axis vs Na+K caption,,square,"[0.85083,0.31745,0.48954,0.08069]",6417.8813,1609.6715,r67,1
+PC-Cu-r69,PC-Cu,,Ambiguous style,Ass. 3 | Ass. 9,r133 r143,1,Na axis vs Na+K caption,,square,"[0.85083,0.31745,0.48954,0.08069]",6421.6221,1611.078,r69,1
+PC-Cu-r71,PC-Cu,,Ambiguous style,Ass. 3 | Ass. 9,r133 r143,1,Na axis vs Na+K caption,,square,"[0.85083,0.31745,0.48954,0.08069]",6400.4865,1587.6474,r71,1
+PC-Cu-r73,PC-Cu,Ass. 4,Unique legend style,Ass. 4,r135,1,Na axis vs Na+K caption,,square,"[0.0,0.74252,1.0,0.0]",6443.7842,1614.7335,r73,1
+PC-Cu-r75,PC-Cu,Ass. 4,Unique legend style,Ass. 4,r135,1,Na axis vs Na+K caption,,square,"[0.0,0.74252,1.0,0.0]",6467.8169,1623.7305,r75,1
+PC-Cu-r77,PC-Cu,Ass. 5,Unique legend style,Ass. 5,r137,1,Na axis vs Na+K caption,,square,"[0.84576,0.17978,1.0,0.047089]",6378.6981,1649.6919,r77,1
+PC-Cu-r79,PC-Cu,Ass. 5,Unique legend style,Ass. 5,r137,1,Na axis vs Na+K caption,,square,"[0.84576,0.17978,1.0,0.047089]",6348.7739,1673.8715,r79,1
+PC-Cu-r81,PC-Cu,Ass. 5,Unique legend style,Ass. 5,r137,1,Na axis vs Na+K caption,,square,"[0.84576,0.17978,1.0,0.047089]",6455.5656,1616.9825,r81,1
+PC-Cu-r83,PC-Cu,Ass. 6,Unique legend style,Ass. 6,r139,1,Na axis vs Na+K caption,,square,"[0.40073,0.38804,0.009369,0.0]",6362.2397,1674.2465,r83,1
+PC-Cu-r85,PC-Cu,Ass. 6,Unique legend style,Ass. 6,r139,1,Na axis vs Na+K caption,,square,"[0.40073,0.38804,0.009369,0.0]",6338.5811,1631.416,r85,1
+PC-Cu-r87,PC-Cu,Ass. 8,Unique legend style,Ass. 8,r141,1,Na axis vs Na+K caption,,square,"[1.0,1.0,0.15442,0.16202]",6284.155,1647.7229,r87,1
+PC-Cu-r89,PC-Cu,Ass. 8,Unique legend style,Ass. 8,r141,1,Na axis vs Na+K caption,,square,"[1.0,1.0,0.15442,0.16202]",6301.4561,1660.8445,r89,1
+PC-Cu-r91,PC-Cu,,Ambiguous style,Ass. 3 | Ass. 9,r133 r143,1,Na axis vs Na+K caption,,square,"[0.85083,0.31745,0.48954,0.08069]",6308.938,1739.9449,r91,1
+PC-Cu-r93,PC-Cu,,Ambiguous style,Ass. 3 | Ass. 9,r133 r143,1,Na axis vs Na+K caption,,square,"[0.85083,0.31745,0.48954,0.08069]",6311.7427,1616.3265,r93,1
+PC-Cu-r95,PC-Cu,Ass. 10,Unique legend style,Ass. 10,r145,1,Na axis vs Na+K caption,,square,"[0.08072,0.0,0.91812,0.0]",6352.5151,1587.4605,r95,1
+PC-Cu-r97,PC-Cu,Ass. 10,Unique legend style,Ass. 10,r145,1,Na axis vs Na+K caption,,square,"[0.08072,0.0,0.91812,0.0]",6321.9373,1593.2705,r97,1
+PC-Cu-r99,PC-Cu,Ass. 10,Unique legend style,Ass. 10,r145,1,Na axis vs Na+K caption,,square,"[0.08072,0.0,0.91812,0.0]",6361.585,1613.5141,r99,1
+PC-Cu-r101,PC-Cu,Ass. 10,Unique legend style,Ass. 10,r145,1,Na axis vs Na+K caption,,square,"[0.08072,0.0,0.91812,0.0]",6365.794,1645.0995,r101,1
+PC-Cu-r103,PC-Cu,Ass. 12,Unique legend style,Ass. 12,r147,1,Na axis vs Na+K caption,,square,"[0.0,0.97687,0.074342,0.0]",6346.9971,1697.7714,r103,1
+PC-Cu-r105,PC-Cu,Ass. 12,Unique legend style,Ass. 12,r147,1,Na axis vs Na+K caption,,square,"[0.0,0.97687,0.074342,0.0]",6374.3972,1684.369,r105,1
+PC-Cu-r107,PC-Cu,Ass. 13,Unique legend style,Ass. 13,r149,1,Na axis vs Na+K caption,,square,"[0.37357,0.081361,0.059358,0.0]",6308.097,1592.0516,r107,1
+PC-Cu-r109,PC-Cu,Ass. 13,Unique legend style,Ass. 13,r149,1,Na axis vs Na+K caption,,square,"[0.37357,0.081361,0.059358,0.0]",6293.5073,1596.2688,r109,1
+PC-Cu-r111,PC-Cu,Ass. 13,Unique legend style,Ass. 13,r149,1,Na axis vs Na+K caption,,square,"[0.37357,0.081361,0.059358,0.0]",6307.9082,1642.8505,r111,1
+PC-Cu-r113,PC-Cu,Ass. 13,Unique legend style,Ass. 13,r149,1,Na axis vs Na+K caption,,square,"[0.37357,0.081361,0.059358,0.0]",6345.9683,1565.904,r113,1
+PC-Cu-r115,PC-Cu,Ass. 13,Unique legend style,Ass. 13,r149,1,Na axis vs Na+K caption,,square,"[0.37357,0.081361,0.059358,0.0]",6321.9373,1645.0049,r115,1
+PC-Cu-r117,PC-Cu,Ass. 13,Unique legend style,Ass. 13,r149,1,Na axis vs Na+K caption,,square,"[0.37357,0.081361,0.059358,0.0]",6306.1318,1593.1766,r117,1
+PC-Cu-r119,PC-Cu,Ass. 13,Unique legend style,Ass. 13,r149,1,Na axis vs Na+K caption,,square,"[0.37357,0.081361,0.059358,0.0]",6301.6436,1595.52,r119,1
+PC-Cu-r121,PC-Cu,Ass. 14,Unique legend style,Ass. 14,r151,1,Na axis vs Na+K caption,,square,"[0.70605,0.097505,0.13797,0.0]",6260.7766,1625.6055,r121,1
+PC-Cu-r123,PC-Cu,Ass. 14,Unique legend style,Ass. 14,r151,1,Na axis vs Na+K caption,,square,"[0.70605,0.097505,0.13797,0.0]",6279.4798,1596.3635,r123,1
+PC-Cu-r125,PC-Cu,Ass. 14,Unique legend style,Ass. 14,r151,1,Na axis vs Na+K caption,,square,"[0.70605,0.097505,0.13797,0.0]",6250.4912,1613.139,r125,1

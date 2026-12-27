@@ -498,6 +498,12 @@
 !/source/occurrences/check_chita.py
 !/Vugg-Velenje.svg
 !/source/occurrences/sava_surface.py
+!/Vugg-Carpath.md
+!/Vugg-Carpath-*.csv
+!/source/occurrences/carpath.py
+!/source/occurrences/carpath_studies.py
+!/source/occurrences/carpath.js
+!/source/occurrences/check_carpath.py
 !/Vugg-Tatry.md
 !/Vugg-Tatry-*.csv
 !/source/occurrences/tatry.py
