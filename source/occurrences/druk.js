@@ -19,13 +19,13 @@ function drukView(d,focus,{go,repo,pick,list,normalize,query,all,box}){
    label,detail,rows.find(r=>r[key]===id))
  }
  const facility=r=>card(r.facility+' · '+r.name,'<p>'+esc(r.reason)+'</p>'+
-  note(r.site?'Operation reference only · '+r.site:'Unplaced · candidate links only')+
-  '<nav>'+r.candidates.split(' ').filter(Boolean).map(k=>site(k)).join('')+(r.lease?lease(r.lease):'')+'</nav>'+link(r.source,r.entry+' · record '+r.record))
+  note(r.site?'Operation reference only · '+r.site:'No placement from a survey centre')+
+  '<nav>'+go('paro/facilities/'+r.facility,'Open full portal review')+r.candidates.split(' ').filter(Boolean).map(k=>site(k)).join('')+(r.lease?lease(r.lease):'')+'</nav>'+link(r.source,r.entry+' · record '+r.record))
  if(tab==='sites'){
   const sites=d.centres.filter(r=>r.action==='map')
   const test=r=>d.map.find(v=>v.site===r.site)
   search(sites,'<p>95 centres from 96 survey rows. Four cross the generalized outline of India. Sixteen district assignments differ between maps. Select a point to compare.</p>'+
-   '<nav>'+site('BTM-5','Titi · two layers')+site('BTQ-63','Taksha · two centres')+site('BTQ-19','Border check')+'</nav>',
+   '<nav>'+go('paro/portal','Compare Bhutan portal')+site('BTM-5','Titi · two layers')+site('BTQ-63','Taksha · two centres')+site('BTQ-19','Border check')+'</nav>',
    r=>test(r).world==='IN'?'India on world map':r.compare,'Map checks',r=>r.name+' · '+r.site,r=>{
     const k=r.site,m=test(r),op=d.profiles.find(v=>v.site===k)
     const edges=d.links.filter(v=>v.candidate===k)
@@ -51,7 +51,7 @@ function drukView(d,focus,{go,repo,pick,list,normalize,query,all,box}){
     'id','<details><summary>92 annex entries · check the totals</summary><p>Sum of visible numbers minus printed total. Blanks and text contribute no observation. Precision differs.</p>'+
     grid(d.totals.map(v=>[v.section+' · '+(v.field==='area_acres'?'acres':'Mt'),v.numeric+'/'+v.rows+' · '+v.difference]))+'</details>'+files('leases links annex totals'))
  }else if(tab==='facilities'){
-  search(d.facilities,'<p>Three of 17 yearbook facilities linked to surveyed areas. Other names and historical leases remain research leads.</p>',
+  search(d.facilities,'<p>Three of 17 yearbook facilities linked to surveyed areas. Seven further placements use a different source, the MAS portal.</p>',
    r=>r.site?'Linked':'Unplaced','Review',r=>r.facility+' · '+r.name,facility,'facility',files('facilities'))
  }else if(tab==='output'){
   root.innerHTML=head+'<p>Compare the Royal Audit Authority’s 2024 chart with State Mining Corporation annual reports. Each pair uses a common scale in tonnes.</p>'+

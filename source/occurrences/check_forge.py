@@ -44,7 +44,7 @@ def verify(data,rows,table,manifest,original):
         assert z[0]=='inside'and z[2]==i
     links={r['facility']:r['site']for r in t['facilities']if r['project']}
     assert links==f.PLACEMENTS and len(set(links.values()))==len(links)==188
-    assert Counter(r['decision']for r in t['facilities'])=={'Operation reference':188,'Prior placement':22,'Unplaced':183}
+    assert Counter(r['decision']for r in t['facilities'])=={'Operation reference':188,'Prior placement':23,'Unplaced':182}
     # SWAsia locates the named operation without choosing one of its two tracker candidates.
     manoharpur,=[v for v in t['facilities']if v['facility']=='IND0793']
     assert manoharpur['site']=='SWA-IND275' and not manoharpur['project'] and len(manoharpur['other'].split(' | '))==2

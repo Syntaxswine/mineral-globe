@@ -185,11 +185,14 @@ def facilities():
         fid=r['facility']
         refs,prev,reason=REVIEW[int(fid[-4:])]
         candidates=' '.join('BT'+k[0]+'-'+k[1:]for k in refs.split())
-        assert PLACEMENTS.get(fid,'')==r['site']
-        if r['site']:
-            assert candidates==r['site'] and 'SMCL' in r['operator']
+        # This register compares survey centres only. MAS has its own review.
+        from paro import PLACE
+        centre=PLACEMENTS.get(fid,'')
+        assert (centre or PLACE.get(fid,''))==r['site']
+        if centre:
+            assert candidates==centre and 'SMCL' in r['operator']
         rows.append(dict(facility=fid,name=r['name'],district=r['division'],form=r['form'],
-            candidates=candidates,lease=prev,site=r['site'],reason=reason,
+            candidates=candidates,lease=prev,site=centre,reason=reason,
             entry=r['entry'],record=r['record'],source=r['source'],sha256=r['sha256']))
     assert len(rows)==17
     return rows

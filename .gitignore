@@ -606,6 +606,13 @@
 !/Vugg-Yearbook-gaps.csv
 !/source/occurrences/kalba.py
 !/source/occurrences/qin.py
+!/source/occurrences/paro.py
+!/source/occurrences/paro_studies.py
+!/source/occurrences/paro_index.py
+!/source/occurrences/check_paro.py
+!/source/occurrences/paro.js
+!/Vugg-Paro.md
+!/Vugg-Paro-*.csv
 !/source/occurrences/qin_studies.py
 !/source/occurrences/check_qin.py
 !/source/occurrences/qin.js

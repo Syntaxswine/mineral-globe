@@ -1,5 +1,7 @@
 # Bhutan · which point, which lease, which year?
 
+This review uses survey centres. [The portal follow-up](Vugg-Paro.md#bhutan--separate-addresses-within-a-mining-area) adds seven operation references, bringing combined Yearbook coverage to 10 of 17. The three original decisions remain visible here.
+
 [Open the survey](https://syntaxswine.github.io/mineral-globe/#registers/druk) · [2014 leases](https://syntaxswine.github.io/mineral-globe/#registers/druk/leases) · [USGS decisions](https://syntaxswine.github.io/mineral-globe/#registers/druk/facilities) · [Production comparison](https://syntaxswine.github.io/mineral-globe/#registers/druk/output)
 
 A mine can have different names, limits, operators and reported products over time. No lease term, output or reserve here establishes current production. This release adds 95 surveyed-area centres. The 97 Bhutan-labelled rows also include two older facility records. There is no completeness estimate or unique-operation count.
