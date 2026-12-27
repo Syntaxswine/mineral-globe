@@ -498,6 +498,12 @@
 !/source/occurrences/check_chita.py
 !/Vugg-Velenje.svg
 !/source/occurrences/sava_surface.py
+!/Vugg-Erz.md
+!/Vugg-Erz-*.csv
+!/source/occurrences/erz.py
+!/source/occurrences/erz_studies.py
+!/source/occurrences/erz.js
+!/source/occurrences/check_erz.py
 !/Vugg-Fjord.md
 !/Vugg-Fjord-*.csv
 !/source/occurrences/fjord.py
