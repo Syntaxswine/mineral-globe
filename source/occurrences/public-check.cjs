@@ -260,8 +260,8 @@ const manifest=JSON.parse(fs.readFileSync(path.resolve(__dirname,'../../provenan
   assert.equal(await page.locator('#record [data-net-jump]').count(),0)
   await click('removeNet')
   await click('mineBrowse');await click('mineReset')
-  assert.match(await id('mineTotal').innerText(),/531,346 records · 2,213 with annual series/)
-  assert.equal(await page.locator('p').filter({hasText:'531,346 records include 350,193 outside the US'}).count(),1)
+  assert.match(await id('mineTotal').innerText(),/532,099 records · 2,213 with annual series/)
+  assert.equal(await page.locator('p').filter({hasText:'532,099 records include 350,946 outside the US'}).count(),1)
   for(const [src,n] of [['ZAC',223],['ZAD',16],['KML',3],['HRE',673],['SIQ','3,612'],['SIR',400],['SIM',44],['SIC',28],['BMA',71],['MCL',19],['BTM',29],['BTQ',66],['WFM',1],['NZQ','1,117'],['CZU',20],['CZB','1,012'],['IOR',1],['TKS',4],['TFA',2],['CKI',1],['LOM','3,234'],['MOQ',1],['MVR',4],['LVB',589]]){
    await pick('mineFeed',src)
    assert.ok((await id('mineTotal').innerText()).startsWith(n+' record'))
@@ -342,6 +342,31 @@ const manifest=JSON.parse(fs.readFileSync(path.resolve(__dirname,'../../provenan
   }
   await tabSh('former/1-0033')
   assert.match(await id('shDetail').innerText(),/U5213600[\s\S]+Shaft 19/)
+  await tabSh('anas')
+  assert.match(await id('shCount').innerText(),/^3,178 records/)
+  await pick('mnGroup','EIA project')
+  assert.match(await id('shCount').innerText(),/^752 records/)
+  await id('shSearch').fill('MV-014532')
+  assert.match(await id('shDetail').innerText(),/Shar xad[\s\S]*159\.69[\s\S]*E9931/)
+  for(const [key,re]of [['pairs/E9931-1',/MV-021634[\s\S]*Holder/],['reports/E9931',/2026-08-05/],
+    ['facilities/MNG0019',/Dornogovi[\s\S]*Omnogovi/],['cases/A1',/11\/4182/],['quarry/Mar12',/83\.508%/],
+    ['labs/S31-symbol',/220962[\s\S]*8212\.9/],['land/MV-000198-30936',/12\.1374%/],
+    ['timeline/MV-017121',/April 2024[\s\S]*March 2025/],['growth/G5',/BDH-78-36_797m/],
+    ['isotopes/T5',/-1\.4/],['fluids/KBI',/317–362[\s\S]*3–6/],['marks/PV10',/250 °C[\s\S]*5\.4[\s\S]*conflicts/]]){
+   const path='#registers/anas/'+key
+   await page.evaluate(h=>{location.hash=h},path)
+   await page.locator('#shDetail a[href="'+path+'"]').last().waitFor()
+   assert.match(await id('shDetail').innerText(),re)
+  }
+  assert.equal(await page.locator('#mnPlot a').count(),50)
+  assert.ok(await id('mnPlot').evaluate(el=>el.clientHeight>180))
+  await page.locator('#mnPlot a[href="#registers/anas/marks/PS1"]').click()
+  await page.locator('#shDetail p a[href="#registers/anas/marks/PS1"]').waitFor()
+  assert.match(await id('shDetail').innerText(),/51\.1 wt%/)
+  await tabSh('anas')
+  await page.locator('#shDetail [data-shelf="map/MCA-014532"]').click()
+  await page.locator('#record [data-sh="anas/licences/MV-014532"]').click()
+  assert.match(await id('shDetail').innerText(),/MV-014532/)
   await tabSh('paro')
   assert.match(await id('shCount').innerText(),/^270 records/)
   assert.equal(await page.locator('#paTriangle circle').count(),3)
@@ -1655,9 +1680,9 @@ const manifest=JSON.parse(fs.readFileSync(path.resolve(__dirname,'../../provenan
   assert.match(await id('mineTotal').innerText(),/^73,913 land footprints/)
   assert.ok(await id('mineGood').isDisabled())
   await pick('mineKind','emptyLand')
-  assert.match(await id('mineTotal').innerText(),/^66,721 land footprints/)
+  assert.match(await id('mineTotal').innerText(),/^66,689 land footprints/)
   await pick('mineKind','hitsLand')
-  assert.match(await id('mineTotal').innerText(),/^7,192 land footprints/)
+  assert.match(await id('mineTotal').innerText(),/^7,224 land footprints/)
   await id('mineQuery').fill('TW-36484')
   await click('mineMap')
   await page.locator('#record .twShape').waitFor()
@@ -1988,7 +2013,7 @@ const manifest=JSON.parse(fs.readFileSync(path.resolve(__dirname,'../../provenan
   assert.match(await id('ybCount').innerText(),/14 facility IDs/)
   await pick('ybArea','')
   await pick('ybFilter','placed')
-  assert.match(await id('ybCount').innerText(),/963 facility IDs · 1,267 entries/)
+  assert.match(await id('ybCount').innerText(),/967 facility IDs · 1,278 entries/)
   await id('ybText').fill('sapphire')
   await page.locator('#ybList summary').click()
   assert.match(await id('ybList').innerText(),/FAC_GRL0003_02/)
@@ -2051,7 +2076,7 @@ const manifest=JSON.parse(fs.readFileSync(path.resolve(__dirname,'../../provenan
   assert.match(await id('growthDetail').innerText(),/Buk-4/)
   await click('closeScope')
   await click('mineBrowse');await click('mineReset')
-  await pick('mineRegion','outside');assert.match(await id('mineTotal').innerText(),/350,193 records/)
+  await pick('mineRegion','outside');assert.match(await id('mineTotal').innerText(),/350,946 records/)
   for(const feed of ['ON','BC','NODD'])assert.equal(await page.locator('#mineFeed option[value='+feed+']').count(),0)
   for(const [source,n] of [['MEA',190],['EUR',616],['LAC',382],['NEU',463],['ASI',691],['AFR',878]]){
    await pick('mineFeed',source);assert.ok((await id('mineTotal').innerText()).startsWith(n+' records'))

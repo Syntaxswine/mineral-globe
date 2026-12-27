@@ -168,6 +168,8 @@ def generate():
     taiga.register(put,links,mine_surveys.table)
     import veld
     veld.register(put,links,mine_surveys.table)
+    import anas
+    anas.register(put,links,mine_surveys.table)
     import paro
     paro.register(put,links,mine_surveys.table)
     import qin

@@ -7,11 +7,13 @@ The globe adds 71 Bhutanese and 19 Mongolian **source references**. The same min
 | Country | Public records after this survey | Yearbook facilities placed | What remains open |
 |---|---:|---:|---|
 | Bhutan | 241 | 10 of 17 | Seven facility identities, two suspect portal pairs and the extent of individual leases |
-| Mongolia | 206 | 7 of 19 | Twelve unplaced Yearbook IDs. The coal map does not settle those links |
+| Mongolia | 959 | 11 of 19 | [Later licence work](Vugg-Anas.md) adds 753 project references and places four more IDs. Eight remain open |
 
 Use the [country register](Vugg-country-coverage.csv) and the [facility queue](Vugg-Yearbook-gaps.csv) together. Neither counts all workings in a country.
 
 ## Mongolia · three places for a sample
+
+[Follow-up](Vugg-Anas.md) links the 2015 feasibility reference to Bulagt and identifies two mining licences at Anas. All three published points for the Hövbulag sample fall outside the named area.
 
 **Lab 220962** is a channel sample identified as Hövbulag in Delger, Govi-Altay. Find [WoCQI](https://pubs.usgs.gov/of/2010/1196/data/WoCQI_v1_1.xls) sheet WoCQI-version 1, row 1001. The two field IDs, lab job ERP-00389, mine name and laboratory number establish which analyses to compare. For example, CE1001 and L1AsPpm in analytical feature 28 both give 5.06 ppm As in raw coal.
 
