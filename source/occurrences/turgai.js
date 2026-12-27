@@ -29,7 +29,7 @@ function turgaiView(d,focus,{go,repo,pick,list,normalize,query,all,box}){
    '<circle cx="'+a+'" cy="'+b+'" fill="white" r="3"/><text fill="#b9d9db" x="10" y="20" font-size="11">N ↑</text></svg><small>White dot · globe reference. Approximate outline.</small>'+
    match('boundaries',r.site).map(v=>grid([['Printed pairs',v.points],['Area check',v.km2+' km²']])).join('')+
    (variants.length?grid(variants.map((v,i)=>[i?'Plan · dashed':'Impact · solid',v.first_E+' · '+v.computed_km2+' km²']))+
-   note('The reported 105.33 km² agrees with the solid line to two decimals. The first corner differs by 20″ of longitude. Neither line is a verified legal boundary.')+
+   note('The reported 105.33 km² agrees with the solid line to two decimals. Both language sheets of the ministry register support 53″ E. Keep the plan’s 33″ variant pending a signed annex.')+go('veld/licenses/ML-6','Compare 6-ML · Sarbai')+
    link(variants[0].url,'Compare archive members · plan pp.12, 127 and assessment p.7'):'')
  }
  if(tab==='sites')return search(d.sites,'33 approximate references. Seven extend the USGS crosswalk. Plans alone cannot establish production.',r=>r.kind,r=>r.site+' · '+r.name,r=>

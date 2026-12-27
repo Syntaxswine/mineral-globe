@@ -498,6 +498,12 @@
 !/source/occurrences/check_chita.py
 !/Vugg-Velenje.svg
 !/source/occurrences/sava_surface.py
+!/Vugg-Veld.md
+!/Vugg-Veld-*.csv
+!/source/occurrences/veld.py
+!/source/occurrences/veld_studies.py
+!/source/occurrences/veld.js
+!/source/occurrences/check_veld.py
 !/Vugg-Turgai.md
 !/Vugg-Turgai-*.csv
 !/Vugg-Sary.md

@@ -4,7 +4,7 @@
 
 ## What the pins mean
 
-The [country inventory](Vugg-country-coverage.csv) includes 262 Kazakhstan records across seven sources, 260 with coordinates. A record is a source reference. Several sources can cover the same mine, and a proposed quarry may never open. [33 new positions](Vugg-Turgai-sites.csv) connect seven more USGS facility IDs to approximate references. Across this and the [earlier survey](Vugg-Sary.md), [20 of 168 IDs](Vugg-Sary-facilities.csv) have position links, covering 27 of [193 commodity entries](Vugg-Yearbook.csv). **148 IDs remain open**. A plant, mine, orebody and sample do not inherit each other’s positions.
+The [country inventory](Vugg-country-coverage.csv) includes 265 Kazakhstan records across eight sources, 263 with coordinates. A record is a source reference. Several sources can cover the same mine, and a proposed quarry may never open. [33 new positions](Vugg-Turgai-sites.csv) connect seven more USGS facility IDs to approximate references. Including the [earlier survey](Vugg-Sary.md) and [license review](Vugg-Veld.md), [23 of 168 IDs](Vugg-Sary-facilities.csv) have position links, covering 30 of [193 commodity entries](Vugg-Yearbook.csv). **145 IDs remain open**. A plant, mine, orebody and sample do not inherit each other’s positions.
 
 | Reference | Evidence for identity and position | Limit |
 |---|---|---|
@@ -20,7 +20,7 @@ The [country inventory](Vugg-country-coverage.csv) includes 262 Kazakhstan recor
 
 ### Sarbai · one corner changes the area
 
-In [SSGPO archive 201678](https://hearings.ndbecology.gov.kz/Public/PubHearings/LoadFile/201678), the mine plan (member 2, PDF 12 and 127) gives 62°59′33″ E. The impact assessment (member 3, PDF 7) gives 62°59′53″ E. Notices 23778, 23789, 26450 and 26451 repeat the latter. The northing is 52°57′08″ N. With the other three vertices fixed, the respective WGS84 geodesic areas are 105.93314 and 105.32544 km². Only the second rounds to the plan’s 105.33 km². This favors 53″ for that calculation. Obtain the signed license annex or drawing 502.24-ГП sheet 2 before deciding a legal boundary. [Both variants](Vugg-Turgai-variants.csv) remain separate from the sample-based pin.
+In [SSGPO archive 201678](https://hearings.ndbecology.gov.kz/Public/PubHearings/LoadFile/201678), the mine plan (member 2, PDF 12 and 127) gives 62°59′33″ E. The impact assessment (member 3, PDF 7) gives 62°59′53″ E. Notices 23778, 23789, 26450 and 26451 repeat the latter. The northing is 52°57′08″ N. With the other three vertices fixed, the respective WGS84 geodesic areas are 105.93314 and 105.32544 km². Only the second rounds to the plan’s 105.33 km². The [ministry ledger](Vugg-Veld-licenses.csv) now confirms the 53″ reading in both language sheets of 6-ML, F7. Those are two versions of one record. Obtain the signed license annex or drawing 502.24-ГП sheet 2 before deciding a legal boundary. [Both variants](Vugg-Turgai-variants.csv) remain separate from the sample-based pin.
 
 ## From a national index to individual quarries
 

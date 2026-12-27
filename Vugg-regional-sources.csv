@@ -1208,6 +1208,9 @@ sigeom-nonmetal.csv,8366cb5dade5992a4b9042d86f625ab5b3779aa3b81a00cb47180a156aa2
 sigeom-metal.csv,bffdbe63edc73ba3070f2fdcac2fff71d02d4d4542b433f6e34a7acca517d914,3310464,https://gq.mines.gouv.qc.ca/documents/SIGEOM/TOUTQC/FRA/CSV/SIGEOM_QC_Indices_gites_mines_et_carrieres_CSV/Substances%20metalliques.csv
 grand-est.json,95c6abb792d70e7a148eeec5d2d4b03111d8d27559eb5ae4bc9d75054f64d763,17749,https://www.data.gouv.fr/api/1/datasets/carrieres-en-activite-dans-le-grand-est/
 grand-est.zip,8145e5ea226fdb7151abbf4254e9317bb133b30048b0f2d51a5b0544f6a5f787,420677,https://atom.geo-ide.developpement-durable.gouv.fr/atomArchive/GetResource?id=acf4be34-7537-484b-bbaf-37619ee8ecdb&dataType=dataset
+veld48/cole_alt.xlsx,15b122166800b41ae4790ff5f5685b1dd1696e62f848fecf029c01929914c1f0,44575,https://data.mendeley.com/datasets/8hf9sb73tw/1/files/4b6fa840-0df1-4909-bc62-4c852241c4be/file_downloaded
+veld48/dmpr.xlsx,9cad2fa3d1f1090368f7ed6b211c81b819de813cc710ace5e6eded592e923794,351459,https://bit.ly/4cgGSYS
+veld48/kz2.xlsx,494ec7b30218e6af434bbd1f2cb896d1b08341b3f251f4a9d00a8507d2397d1a,822205,https://www.gov.kz/uploads/2023/5/15/95b89f4127973d8f5ba65d9f7261c90d_original.822205.xlsx
 turgai47/smith.pdf,6069d3fc3c80bc3535387c00a6dd8e6ca5fb6a7ae03bdd16d1a0586e2e0540ea,5766901,https://www.cambridge.org/core/services/aop-cambridge-core/content/view/37128ACBBBDEAF76240E73709CFFDEF1/S0026461X25101266a.pdf/trace-element-geochemistry-of-magnetite-from-iron-oxide-apatite-kiruna-type-and-magnetite-skarn-deposits-a-discriminant-of-deposit-type-and-genesis.pdf
 turgai47/27165.html,a68da6c5b86a8c2a78e4f77045c31f8e2258c8d93ed8c4d3a7331c6394f71734,78121,https://hearings.ndbecology.gov.kz/Public/PubHearings/PublicHearingDetail?hearingId=27165
 turgai47/327708.pdf,4e64d6fef2070603f68bb5730dbdc392ca4db6dd86d0c65a2efc887a62953c45,4286544,https://hearings.ndbecology.gov.kz/Public/PubHearings/LoadFile/327708
