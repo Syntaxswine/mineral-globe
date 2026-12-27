@@ -27,7 +27,7 @@ def verify(data,rows,table,manifest,original):
     assert len({r['state']for r in main.values()})==31
     assert sum(not r['material']for r in main.values())==718
     assert Counter(r['world_conflict']for r in main.values()if r['world_conflict'])=={'US':2,'unassigned':1}
-    assert sum(r[3]=='Mexico'for r in rows.values())==14260
+    assert sum(r[3]=='Mexico'for r in rows.values())==14272
     for r in d['symbols']:
         assert r['sheet']==sheets[r['upc']]['sheet']
         assert r['sheet']!='E14-7'

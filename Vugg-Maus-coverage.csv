@@ -1,0 +1,252 @@
+﻿code,name,mapped,positions,empty,intersects,mutual,not_tested,no_overlap,open,open_km2
+AF,Afghanistan,10,0,10,0,0,0,10,10,6.785621
+AL,Albania,91,2,89,20,9,0,71,70,9.108726
+DZ,Algeria,96,9,89,70,66,0,26,24,5.637947
+AS,American Samoa,0,0,0,0,0,0,0,0,0
+AD,Andorra,0,0,0,0,0,0,0,0,0
+AO,Angola,217,5,212,69,45,0,148,147,67.962974
+AI,Anguilla,0,0,0,0,0,0,0,0,0
+AQ,Antarctica,0,0,0,0,0,0,0,0,0
+AG,Antigua and Barbuda,0,0,0,0,0,0,0,0,0
+AR,Argentina,336,34,310,67,37,0,269,263,1735.136524
+AM,Armenia,69,7,66,39,28,0,30,30,8.176447
+AW,Aruba,2,0,2,0,0,0,2,2,0.35691
+AU,Australia,3403,8858,1682,1859,1136,0,1544,974,415.050316
+AT,Austria,48,3,46,7,7,0,41,40,5.1426
+AZ,Azerbaijan,26,1,25,17,14,0,9,9,9.740593
+BS,Bahamas,0,0,0,0,0,0,0,0,0
+BH,Bahrain,0,0,0,0,0,0,0,0,0
+BD,Bangladesh,2,0,2,2,2,0,0,0,0
+BB,Barbados,0,0,0,0,0,0,0,0,0
+BY,Belarus,6,1,5,4,3,0,2,2,3.643868
+BE,Belgium,3,2,1,0,0,0,3,1,1.445273
+BZ,Belize,0,0,0,0,0,0,0,0,0
+BJ,Benin,2,0,2,0,0,0,2,2,0.114693
+BM,Bermuda,0,0,0,0,0,0,0,0,0
+BT,Bhutan,0,0,0,0,0,0,0,0,0
+BO,"Bolivia, Plurinational State of",138,33,121,44,26,0,94,87,75.308096
+BQ,"Bonaire, Sint Eustatius and Saba",0,0,0,0,0,0,0,0,0
+BA,Bosnia and Herzegovina,14,5,10,10,6,0,4,4,0.452503
+BW,Botswana,171,16,156,31,16,0,140,138,88.194476
+BV,Bouvet Island,0,0,0,0,0,0,0,0,0
+BR,Brazil,2425,622,2150,498,311,0,1927,1822,2864.965787
+IO,British Indian Ocean Territory,0,0,0,0,0,0,0,0,0
+BN,Brunei Darussalam,0,0,0,0,0,0,0,0,0
+BG,Bulgaria,109,9,102,49,30,0,60,59,21.606
+BF,Burkina Faso,88,6,82,26,18,0,62,62,36.399535
+BI,Burundi,1,1,0,0,0,0,1,0,0
+CV,Cabo Verde,0,0,0,0,0,0,0,0,0
+KH,Cambodia,15,0,15,0,0,0,15,15,3.290722
+CM,Cameroon,5,0,5,0,0,0,5,5,4.407607
+CA,Canada,2804,575,2490,815,569,0,1989,1881,819.081092
+KY,Cayman Islands,0,0,0,0,0,0,0,0,0
+CF,Central African Republic,0,0,0,0,0,0,0,0,0
+TD,Chad,2,0,2,0,0,0,2,2,0.19839
+CL,Chile,694,1283,450,258,147,0,436,308,217.558273
+CN,China,8787,935,8148,5532,3908,0,3255,3171,3208.904585
+CX,Christmas Island,0,0,0,0,0,0,0,0,0
+CC,Cocos (Keeling) Islands,0,0,0,0,0,0,0,0,0
+CO,Colombia,219,34,200,56,42,0,163,158,242.898016
+KM,Comoros,0,0,0,0,0,0,0,0,0
+CG,Congo,26,0,26,3,2,0,23,23,8.518281
+CD,"Congo, The Democratic Republic of the",224,120,170,150,97,0,74,64,21.395621
+CK,Cook Islands,0,0,0,0,0,0,0,0,0
+CR,Costa Rica,4,0,4,2,2,0,2,2,0.326345
+HR,Croatia,0,0,0,0,0,0,0,0,0
+CU,Cuba,65,3,62,30,19,0,35,35,10.266715
+CW,Curaçao,0,0,0,0,0,0,0,0,0
+CY,Cyprus,28,1,27,6,5,0,22,22,6.478657
+CZ,Czechia,70,42,47,42,33,0,28,16,11.57565
+CI,Côte d'Ivoire,43,5,39,9,7,0,34,34,69.798767
+DK,Denmark,0,0,0,0,0,0,0,0,0
+DJ,Djibouti,0,0,0,0,0,0,0,0,0
+DM,Dominica,0,0,0,0,0,0,0,0,0
+DO,Dominican Republic,29,8,24,16,8,0,13,13,1.908241
+EC,Ecuador,96,2,94,18,16,0,78,77,40.155021
+EG,Egypt,29,4,27,8,4,0,21,21,28.362936
+SV,El Salvador,5,0,5,0,0,0,5,5,0.586574
+GQ,Equatorial Guinea,0,0,0,0,0,0,0,0,0
+ER,Eritrea,6,1,5,5,5,0,1,1,0.084172
+EE,Estonia,0,0,0,0,0,0,0,0,0
+SZ,Eswatini,2,0,2,0,0,0,2,2,0.327802
+ET,Ethiopia,33,3,30,4,3,0,29,29,9.071636
+FK,Falkland Islands (Malvinas),0,0,0,0,0,0,0,0,0
+FO,Faroe Islands,0,0,0,0,0,0,0,0,0
+FJ,Fiji,18,1,17,7,7,0,11,11,2.258309
+FI,Finland,286,45,253,80,67,0,206,195,30.833482
+FR,France,51,59,18,5,5,0,46,16,4.739147
+GF,French Guiana,107,35,89,16,6,0,91,76,76.423061
+PF,French Polynesia,0,0,0,0,0,0,0,0,0
+TF,French Southern Territories,0,0,0,0,0,0,0,0,0
+GA,Gabon,13,4,11,7,7,0,6,6,5.549079
+GM,Gambia,0,0,0,0,0,0,0,0,0
+GE,Georgia,9,4,8,7,4,0,2,2,0.218884
+DE,Germany,152,60,111,97,88,0,55,46,16.195557
+GH,Ghana,577,24,560,341,129,0,236,236,136.463186
+GI,Gibraltar,0,0,0,0,0,0,0,0,0
+GR,Greece,71,10,65,59,49,0,12,11,3.633836
+GL,Greenland,1,0,1,1,0,0,0,0,0
+GD,Grenada,0,0,0,0,0,0,0,0,0
+GP,Guadeloupe,0,0,0,0,0,0,0,0,0
+GU,Guam,0,0,0,0,0,0,0,0,0
+GT,Guatemala,20,6,16,13,6,0,7,6,0.578326
+GG,Guernsey,0,0,0,0,0,0,0,0,0
+GN,Guinea,128,9,121,56,38,0,72,70,86.707983
+GW,Guinea-Bissau,2,1,1,2,0,0,0,0,0
+GY,Guyana,454,82,417,78,37,0,376,358,1292.386214
+HT,Haiti,9,0,9,0,0,0,9,9,2.000752
+HM,Heard Island and McDonald Islands,0,0,0,0,0,0,0,0,0
+VA,Holy See (Vatican City State),0,0,0,0,0,0,0,0,0
+HN,Honduras,16,5,12,7,7,0,9,9,2.489252
+HK,Hong Kong,0,0,0,0,0,0,0,0,0
+HU,Hungary,110,7,103,81,76,0,29,29,7.446894
+IS,Iceland,1,1,0,0,0,0,1,0,0
+IN,India,1204,504,945,815,614,0,389,370,175.543904
+ID,Indonesia,1404,316,1227,778,520,0,626,592,1904.55413
+IR,"Iran, Islamic Republic of",167,29,146,61,41,0,106,102,29.582849
+IQ,Iraq,4,0,4,1,1,0,3,3,4.16348
+IE,Ireland,96,23,75,11,9,0,85,69,10.510911
+IM,Isle of Man,0,0,0,0,0,0,0,0,0
+IL,Israel,10,2,9,10,5,0,0,0,0
+IT,Italy,76,6,71,50,42,0,26,23,4.527875
+JM,Jamaica,56,8,49,38,28,0,18,18,2.783676
+JP,Japan,44,8,39,7,6,0,37,33,7.878622
+JE,Jersey,0,0,0,0,0,0,0,0,0
+JO,Jordan,46,0,46,41,28,0,5,5,23.416835
+KZ,Kazakhstan,657,108,597,368,231,0,289,285,281.594309
+KE,Kenya,24,1,23,5,3,0,19,19,4.961132
+KI,Kiribati,0,0,0,0,0,0,0,0,0
+KP,"Korea, Democratic People's Republic of",29,4,26,18,18,0,11,11,2.471329
+KR,"Korea, Republic of",114,1,113,19,17,0,95,95,17.65251
+KW,Kuwait,0,0,0,0,0,0,0,0,0
+KG,Kyrgyzstan,106,3,103,18,14,0,88,87,57.274485
+LA,Lao People's Democratic Republic,56,7,53,9,6,0,47,46,10.486266
+LV,Latvia,0,0,0,0,0,0,0,0,0
+LB,Lebanon,0,0,0,0,0,0,0,0,0
+LS,Lesotho,9,4,5,8,7,0,1,1,0.062623
+LR,Liberia,50,3,47,18,17,0,32,32,3.410028
+LY,Libya,0,0,0,0,0,0,0,0,0
+LI,Liechtenstein,0,0,0,0,0,0,0,0,0
+LT,Lithuania,0,0,0,0,0,0,0,0,0
+LU,Luxembourg,7,4,5,0,0,0,7,5,1.420751
+MO,Macao,0,0,0,0,0,0,0,0,0
+MG,Madagascar,63,5,58,13,4,0,50,49,19.120481
+MW,Malawi,14,2,12,3,2,0,11,11,1.384464
+MY,Malaysia,118,25,100,52,43,0,66,60,33.149281
+MV,Maldives,0,0,0,0,0,0,0,0,0
+ML,Mali,81,9,74,37,29,0,44,44,25.840117
+MT,Malta,0,0,0,0,0,0,0,0,0
+MH,Marshall Islands,0,0,0,0,0,0,0,0,0
+MQ,Martinique,0,0,0,0,0,0,0,0,0
+MR,Mauritania,43,12,38,25,21,0,18,18,9.703804
+MU,Mauritius,0,0,0,0,0,0,0,0,0
+YT,Mayotte,0,0,0,0,0,0,0,0,0
+MX,Mexico,1584,668,1241,331,248,0,1253,1078,187.218525
+FM,"Micronesia, Federated States of",0,0,0,0,0,0,0,0,0
+MD,"Moldova, Republic of",0,0,0,0,0,0,0,0,0
+MC,Monaco,0,0,0,0,0,0,0,0,0
+MN,Mongolia,429,188,352,148,101,0,281,247,106.449943
+ME,Montenegro,11,3,9,11,11,0,0,0,0
+MS,Montserrat,0,0,0,0,0,0,0,0,0
+MA,Morocco,100,18,87,34,20,0,66,64,47.57197
+MZ,Mozambique,72,17,62,21,12,0,51,48,28.9847
+MM,Myanmar,167,12,158,11,8,0,156,152,2063.601258
+NA,Namibia,268,22,251,67,47,0,201,200,162.50027
+NR,Nauru,0,0,0,0,0,0,0,0,0
+NP,Nepal,0,0,0,0,0,0,0,0,0
+NL,Netherlands,2,0,2,0,0,0,2,2,0.39724
+NC,New Caledonia,156,95,117,140,72,0,16,15,4.563204
+NZ,New Zealand,175,156,99,95,78,0,80,48,11.216552
+NI,Nicaragua,28,2,26,11,9,0,17,16,6.612788
+NE,Niger,36,4,32,11,11,0,25,24,78.297472
+NG,Nigeria,70,0,70,0,0,0,70,70,24.651392
+NU,Niue,0,0,0,0,0,0,0,0,0
+NF,Norfolk Island,0,0,0,0,0,0,0,0,0
+MK,North Macedonia,34,4,30,19,12,0,15,14,8.389846
+MP,Northern Mariana Islands,0,0,0,0,0,0,0,0,0
+NO,Norway,105,43,65,17,17,0,88,57,3.101732
+OM,Oman,110,0,110,49,42,0,61,61,176.740199
+PK,Pakistan,28,2,27,16,13,0,12,12,9.911239
+PW,Palau,0,0,0,0,0,0,0,0,0
+PS,"Palestine, State of",0,0,0,0,0,0,0,0,0
+PA,Panama,21,0,21,9,7,0,12,12,2.433081
+PG,Papua New Guinea,38,18,29,18,12,0,20,20,12.488971
+PY,Paraguay,29,0,29,0,0,0,29,29,3.516894
+PE,Peru,849,187,770,288,196,0,561,555,153.059021
+PH,Philippines,315,47,283,121,73,0,194,190,48.674791
+PN,Pitcairn,0,0,0,0,0,0,0,0,0
+PL,Poland,221,76,164,111,88,0,110,82,23.05502
+PT,Portugal,162,100,110,17,11,0,145,99,9.163822
+PR,Puerto Rico,0,0,0,0,0,0,0,0,0
+QA,Qatar,0,0,0,0,0,0,0,0,0
+RO,Romania,94,29,75,60,49,0,34,32,7.13739
+RU,Russian Federation,2826,318,2640,1863,1302,0,963,953,2641.600098
+RW,Rwanda,16,1,15,7,6,0,9,9,0.397083
+RE,Réunion,0,0,0,0,0,0,0,0,0
+BL,Saint Barthélemy,0,0,0,0,0,0,0,0,0
+SH,"Saint Helena, Ascension and Tristan da Cunha",0,0,0,0,0,0,0,0,0
+KN,Saint Kitts and Nevis,0,0,0,0,0,0,0,0,0
+LC,Saint Lucia,0,0,0,0,0,0,0,0,0
+MF,Saint Martin (French part),0,0,0,0,0,0,0,0,0
+PM,Saint Pierre and Miquelon,0,0,0,0,0,0,0,0,0
+VC,Saint Vincent and the Grenadines,0,0,0,0,0,0,0,0,0
+WS,Samoa,0,0,0,0,0,0,0,0,0
+SM,San Marino,0,0,0,0,0,0,0,0,0
+ST,Sao Tome and Principe,0,0,0,0,0,0,0,0,0
+SA,Saudi Arabia,74,3,71,35,26,0,39,39,69.304309
+SN,Senegal,25,3,22,12,8,0,13,13,2.566186
+RS,Serbia,116,20,106,25,21,0,91,89,9.920922
+SC,Seychelles,0,0,0,0,0,0,0,0,0
+SL,Sierra Leone,105,8,99,64,35,0,41,41,11.712061
+SG,Singapore,0,0,0,0,0,0,0,0,0
+SX,Sint Maarten (Dutch part),0,0,0,0,0,0,0,0,0
+SK,Slovakia,94,6,88,24,20,0,70,67,9.671464
+SI,Slovenia,4,9,0,4,4,0,0,0,0
+SB,Solomon Islands,2,1,1,1,1,0,1,1,0.242388
+SO,Somalia,1,0,1,0,0,0,1,1,0.095732
+ZA,South Africa,1517,492,1258,1006,662,1,510,493,239.298307
+GS,South Georgia and the South Sandwich Islands,0,0,0,0,0,0,0,0,0
+SS,South Sudan,0,0,0,0,0,0,0,0,0
+ES,Spain,256,276,143,79,55,0,177,102,31.375389
+LK,Sri Lanka,45,1,44,0,0,0,45,44,7.326261
+SD,Sudan,33,2,31,14,14,0,19,18,26.945819
+SR,Suriname,304,12,294,134,39,0,170,169,202.98578
+SJ,Svalbard and Jan Mayen,0,0,0,0,0,0,0,0,0
+SE,Sweden,219,65,187,63,46,0,156,150,26.738111
+CH,Switzerland,10,6,4,0,0,0,10,4,0.174706
+SY,Syrian Arab Republic,0,0,0,0,0,0,0,0,0
+TW,"Taiwan, Province of China",1,0,1,0,0,0,1,1,0.284313
+TJ,Tajikistan,65,5,60,18,13,0,47,45,9.620152
+TZ,"Tanzania, United Republic of",225,13,216,24,16,0,201,199,50.601265
+TH,Thailand,81,7,77,19,16,0,62,61,30.30396
+TL,Timor-Leste,0,0,0,0,0,0,0,0,0
+TG,Togo,3,1,2,0,0,0,3,2,4.98776
+TK,Tokelau,0,0,0,0,0,0,0,0,0
+TO,Tonga,0,0,0,0,0,0,0,0,0
+TT,Trinidad and Tobago,0,0,0,0,0,0,0,0,0
+TN,Tunisia,25,10,19,13,10,0,12,11,6.469273
+TM,Turkmenistan,3,4,1,0,0,0,3,1,1.262029
+TC,Turks and Caicos Islands,0,0,0,0,0,0,0,0,0
+TV,Tuvalu,0,0,0,0,0,0,0,0,0
+TR,Türkiye,911,30,889,239,192,0,672,666,256.245236
+UG,Uganda,16,1,15,4,2,0,12,11,1.528681
+UA,Ukraine,703,71,648,643,519,0,60,56,39.038219
+AE,United Arab Emirates,6,0,6,5,4,0,1,1,0.05919
+GB,United Kingdom,200,964,53,88,85,0,112,39,3.471515
+US,United States,3896,4904,2614,2353,1731,0,1543,1190,478.679258
+UM,United States Minor Outlying Islands,0,0,0,0,0,0,0,0,0
+UY,Uruguay,28,1,27,4,4,0,24,24,4.25025
+UZ,Uzbekistan,72,7,67,32,18,0,40,39,51.500752
+VU,Vanuatu,0,0,0,0,0,0,0,0,0
+VE,"Venezuela, Bolivarian Republic of",107,40,88,41,26,0,66,63,353.086119
+VN,Viet Nam,143,35,131,69,55,0,74,71,79.015054
+VG,"Virgin Islands, British",0,0,0,0,0,0,0,0,0
+VI,"Virgin Islands, U.S.",0,0,0,0,0,0,0,0,0
+WF,Wallis and Futuna,0,0,0,0,0,0,0,0,0
+EH,Western Sahara,0,0,0,0,0,0,0,0,0
+YE,Yemen,0,0,0,0,0,0,0,0,0
+ZM,Zambia,149,47,119,81,44,0,68,63,22.755512
+ZW,Zimbabwe,319,55,278,197,152,0,122,116,40.461479
+AX,Åland Islands,0,0,0,0,0,0,0,0,0
+XK,Kosovo,78,1,77,20,15,0,58,58,7.040792
+,No single mapped unit,199,52,175,92,68,0,107,99,47.027623

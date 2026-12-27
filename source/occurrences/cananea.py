@@ -4,6 +4,7 @@ from collections import Counter,defaultdict
 from functools import lru_cache
 from lxml.html import fromstring
 from pyogrio.raw import read
+import maus
 import hashlib,json,math,pyproj,re,shapely as sh,unicodedata
 from plata import state,tab,sha,LAND
 
@@ -197,10 +198,11 @@ def review():
   nearest=min(same,key=lambda t:separation(r,t))if same else None
   gap=round(separation(r,nearest),2)if same else ''
   r.update(closest=nearby['id'],distance_m=round(separation(r,nearby),2),same_name=nearest['id']if same else '',same_m=gap)
+  r['maus']=maus.land(float(r['lon']),float(r['lat']))
   if r['site']:
    if counts[r['lon'],r['lat']]>1:r['decision']='Shared directory point'
    elif not re.search('extracción|explotación',r['activity'],re.I):r['decision']='No extraction activity listed'
-   elif not r['footprint'] and not(same and gap<=1000 and nearest['mun']==r['mun']and nearest['site']):r['decision']='No independent spatial support'
+   elif not r['footprint'] and not r['maus'] and not(same and gap<=1000 and nearest['mun']==r['mun']and nearest['site']):r['decision']='No independent spatial support'
    if r['decision']!='Mapped':r['site']=''
  return pts,records
 

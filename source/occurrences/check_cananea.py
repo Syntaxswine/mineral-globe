@@ -17,12 +17,12 @@ def verify(data,rows,table,manifest,original):
     p=d['survey'];e=d['entries']
     current={r['site']for r in p+e if r['site']}
     assert current=={k for k in rows if k.startswith(('XMI-','XBA-','XSA-','XDR-'))}
-    assert Counter(v[:3]for v in current)=={'XMI':1112,'XBA':5047,'XSA':171,'XDR':29}
+    assert Counter(v[:3]for v in current)=={'XMI':1112,'XBA':5047,'XSA':171,'XDR':41}
     assert Counter(r['decision']for r in p)=={'Mapped':6330,'Waste only':593,'Natural salt occurrence':162}
     assert all(r['admin']=='Interior'for r in p)
     assert Counter(r['world']for r in p+e if r['world'])=={'US':2,'GT':2,'unassigned':11}
     assert sum(bool(v['pages'])for v in e)==125
-    assert Counter(r['decision']for r in e)=={'Mapped':29,'Shared directory point':2,'No independent spatial support':77,
+    assert Counter(r['decision']for r in e)=={'Mapped':41,'Shared directory point':2,'No independent spatial support':65,
       'No extraction activity listed':6,'Check municipality':19}
     by_id={t['id']:t for t in p+e+d['deposits']}
     for t in p+e:
@@ -35,7 +35,7 @@ def verify(data,rows,table,manifest,original):
         if t['id'][0]=='D':
             assert t['declared']==t['detail']and t['admin']=='Interior'
             assert any(term in t['activity'].casefold() for term in ('extracción', 'explotación'))
-            assert t['footprint']or t['same_name']and float(t['same_m'])<=1000 and t['mun']==by_id[t['same_name']]['mun']
+            assert t['footprint'] or t['maus'] or t['same_name']and float(t['same_m'])<=1000 and t['mun']==by_id[t['same_name']]['mun']
     assert by_id['D21']['lon']==by_id['D22']['lon']and not by_id['D21']['site']and not by_id['D22']['site']
     assert by_id['D24']['same_name']=='M326470319'and not by_id['D24']['site']
     assert len(set(t['key']for t in d['deposits']))==550

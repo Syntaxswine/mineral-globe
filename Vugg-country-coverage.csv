@@ -141,7 +141,7 @@ MQ,Martinique,Martinique,16,15,IGN 16,Single inventory,country-list,16,0,0,0,0
 MR,Mauritania,Mauritania,22,1,AFR 7 · MRDS 7 · GIO 5 · WU 2 · PH 1,Multiple inventories,country-list,22,11,13,5,6
 MU,Mauritius,Mauritius,1,0,MUS 1,Single inventory,country-list,1,8,8,0,8
 YT,Mayotte,Mayotte,16,13,IGN 13 · YTQ 3,Multiple inventories,country-list,16,0,0,0,0
-MX,Mexico,Mexico,14260,6878,XBA 5047 · MXN 4282 · MRDS 1489 · MXD 1259 · XMI 1112 · MXB 685 · XSA 171 · LMF 83 · WU 35 · LAC 31 · XDR 29 · PH 19 · GIO 11 · GCO 6 · WQC 1,Multiple inventories,country-list,14255,98,124,5,93
+MX,Mexico,Mexico,14272,6878,XBA 5047 · MXN 4282 · MRDS 1489 · MXD 1259 · XMI 1112 · MXB 685 · XSA 171 · LMF 83 · XDR 41 · WU 35 · LAC 31 · PH 19 · GIO 11 · GCO 6 · WQC 1,Multiple inventories,country-list,14267,98,124,8,90
 FM,"Micronesia, Federated States of","Micronesia, Federated States of",1,0,PH 1,Single inventory,country-list,1,0,0,0,0
 MD,"Moldova, Republic of",Moldova,2,0,NEU 2,Single inventory,country-list,1,4,7,0,4
 MC,Monaco,,0,0,,No rows,country-list,1,0,0,0,0

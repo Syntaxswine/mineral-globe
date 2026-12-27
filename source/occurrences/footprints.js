@@ -7,16 +7,25 @@ const footprintView=(()=>{
  const num=x=>x.toLocaleString('en-US')
  const area=n=>n>=1e6?(n/1e6).toLocaleString('en-US',{maximumFractionDigits:3})+' km²':num(Math.round(n))+' m²'
  const btn=(key,title,n=1)=>'<button class="inlineButton" data-footkey="'+esc(key)+'" data-footpos="'+n+'">'+esc(title)+' ↗</button>'
- const browse='<button class="inlineButton" id="viewFootprints">Satellite footprints ↗</button>'
+ const browse='<button class="inlineButton" id="viewFootprints">Tang & Werner ↗</button><button class="inlineButton" id="viewMaus">Maus 2019 ↗</button>'
  const intro='Tang & Werner (2023) · CC BY 4.0 · derived points. One footprint can include a dump, pond, plant or several pits. Multiple outlines can belong to one operation.'
+ const credit=source=>source==='MV'?'Maus et al. v2 · 2019 Sentinel-2 mosaic · CC BY-SA 4.0 · derived points. Industrial land may include pits, dumps, plants and ponds.':intro
  function index(data){
-  const stats=new Map(),byKey=new Map(),reverse=new Map()
-  for(const entry of data.foot){
-   const [no,x,y,unit,m2,links]=entry,id='TW-'+no
-   const s=stats.get(unit)||{all:0,empty:0}
+  const stats=new Map(),byKey=new Map(),reverse=new Map(),mv=new Map(),cross=new Map()
+  for(const [key,rows,counts]of [['TW-',data.foot,stats],['MV-',data.maus,mv]])for(const entry of rows){
+   const [no,x,y,unit,m2,links]=entry,id=key+no
+   if(key==='MV-'){
+    cross.set(id,entry[7])
+    for(const [other,a,b,half]of entry[7]||[]){
+     const k='TW-'+other
+     if(!cross.has(k))cross.set(k,[])
+     cross.get(k).push([no,b,a,half])
+    }
+   }
+   const s=counts.get(unit)||{all:0,empty:0}
    s.all++
    if(!links.length)s.empty++
-   stats.set(unit,s)
+   counts.set(unit,s)
    byKey.set(id,entry)
    for(const [key,n] of links){
     if(!reverse.has(key))reverse.set(key,[])
@@ -25,7 +34,7 @@ const footprintView=(()=>{
    const title=area(m2)+' · '+(links.length?num(links.length)+' inside':'No point inside')
    data.rows.push([x,y,title,unit?data.areaName(unit):'', '', '', 'Satellite footprint',id])
   }
-  return {stats,byKey,reverse}
+  return {stats,byKey,reverse,mv,cross}
  }
  function sketch(t){
   if(!t[6])return '<small>Outline omitted at this resolution. The original geometry was used for containment.</small>'
@@ -35,7 +44,7 @@ const footprintView=(()=>{
   return '<svg class="twShape" viewBox="-12 -12 279 279" role="img" aria-label="Simplified mining land outline with one interior reference marker">'+
     '<polygon points="'+points.join(' ')+'" fill="#67d5d530" stroke="#84eceb" stroke-width="2.5" stroke-linejoin="round"/>'+
     '<circle cx="'+a[0]+'" cy="'+(255-a[1])+'" r="5" fill="#ffc768" stroke="#142737" stroke-width="2"/></svg>'+
-    '<small>Gold dot · reference marker. Simplified in the source equal-area grid. North up. Shapes can be stretched.</small>'
+    '<small>Gold dot · reference marker. Simplified in an equal-area grid. North up. Shapes can be stretched.</small>'
  }
  function notes(data,id){
   return data.footnotes.filter(d=>d.site===id).map(d=>
@@ -65,9 +74,10 @@ const footprintView=(()=>{
  }
  function card(data,id){
   const t=data.tw.byKey.get(id),[no,x,y,unit,m2,links]=t
+  const maus=id.startsWith('MV-')
   const distinct=new Set(links.map(v=>v[0])).size
   return '<h3 class="mineRegional">Satellite footprint · '+id+'</h3><strong>'+esc(unit?data.areaName(unit):'No single map interior')+' · '+area(m2)+'</strong>'+
-   '<p>'+y+'°, '+x+'°</p><small>'+intro+'</small>'+sketch(t)+
+   '<p>'+y+'°, '+x+'°</p><small>'+credit(id.slice(0,2))+'</small>'+sketch(t)+mausView.compare(data,id,btn,repo)+
    '<h3>'+num(links.length)+(links.length===1?' position':' positions')+' inside</h3>'+
    (links.length?'<p>'+num(distinct)+' inventory '+(distinct===1?'ID':'IDs')+'. Location alone cannot tell us which operations made this footprint.</p>':
    '<p>No public position falls strictly inside. A mine may be listed elsewhere, or this could be ancillary land.</p>')+
@@ -78,16 +88,18 @@ const footprintView=(()=>{
     const r=data.rows[data.tw.rowIndex.get(key)]
     return '<div class="twNote">'+btn(key,(r[2]||'Unnamed')+' · '+key,n)+'<small>Position '+n+' · '+esc((data.details[key]?r[5]||r[4]:[r[4],r[5]].filter(Boolean).join(' · '))||'No listed material')+'</small></div>'
    }).join('')+
+   (maus?'<p>GeoPackage FID '+no+' · WGS84. Displayed area comes from the source. No land ownership inferred.</p>'+
+   link('https://doi.org/10.1594/PANGAEA.942325','Maus et al. v2')+' · '+link('https://creativecommons.org/licenses/by-sa/4.0/','CC BY-SA 4.0')+' · '+link(repo+'Vugg-Maus-areas.csv','Decisions'):
    '<p>OBJECTID '+no+' · source polygon in WGS84 EASE-Grid Global. Boundary, operation and date require separate checks.</p>'+
-   link(survey,'Tang & Werner v2')+' · '+link(licence,'CC BY 4.0')+' · '+link(repo+'Vugg-footprints.csv','Decisions')+
+   link(survey,'Tang & Werner v2')+' · '+link(licence,'CC BY 4.0')+' · '+link(repo+'Vugg-footprints.csv','Decisions'))+
    '<br>'+link(href+id,'Link to footprint')+'<br><button id="mineReturn" class="inlineButton">Browse footprints ↗</button>'
  }
  function mine(data,id){
   const found=data.tw.reverse.get(id)||[]
-  let h=cases(data,id)
+  let h=cases(data,id)+mausView.related(id)
   if(found.length)h+='<h3>Satellite outlines</h3><small>Position strictly inside mapped land. Identity unresolved.</small>'+
    found.map(([key,n])=>'<div>'+btn(key,key+' · position '+n)+'</div>').join('')
   return h
  }
- return {index,browse,intro,card,mine,lake}
+ return {index,browse,intro,card,mine,lake,credit}
 })()

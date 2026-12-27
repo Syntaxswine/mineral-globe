@@ -624,6 +624,13 @@
 !/source/occurrences/cananea.js
 !/Vugg-Cananea.md
 !/Vugg-Cananea-*.csv
+!/Vugg-Maus-*.csv
+!/Vugg-Pilares-*.csv
+!/Vugg-Maus.md
+!/source/occurrences/maus.py
+!/source/occurrences/pilares.py
+!/source/occurrences/check_maus.py
+!/source/occurrences/maus.js
 !/source/occurrences/belgium.py
 !/source/occurrences/check_belgium.py
 !/source/occurrences/belgium.js

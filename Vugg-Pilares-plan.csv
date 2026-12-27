@@ -1,0 +1,8 @@
+﻿id,pick,x,y,easting_m,northing_m,lon,lat,tang,maus,same_50m,same_100m,max_grid_error_m,locator,source
+P1,New TSF label,501,867,567349,3412867,-110.295653,30.847077,TW-3514,MV-32235,8,8,14.4,Figure 15.1 · p. 15-2 · WGS84 UTM 12N,https://minedocs.com/28/Buenavista-TR-02112025.pdf#page=231
+P2,Western arm,447,790,566234,3414456,-110.307216,30.861481,,MV-32235,8,5,14.4,Figure 15.1 · p. 15-2 · WGS84 UTM 12N,https://minedocs.com/28/Buenavista-TR-02112025.pdf#page=231
+P3,Eastern arm,567,782,568713,3414621,-110.281275,30.86283,TW-3514,MV-32235,8,5,14.4,Figure 15.1 · p. 15-2 · WGS84 UTM 12N,https://minedocs.com/28/Buenavista-TR-02112025.pdf#page=231
+P4,South embankment,509,888,567514,3412433,-110.293953,30.843156,TW-3514,MV-32235,8,5,14.4,Figure 15.1 · p. 15-2 · WGS84 UTM 12N,https://minedocs.com/28/Buenavista-TR-02112025.pdf#page=231
+P5,TSF No. 3 label,783,296,573175,3424654,-110.233881,30.953081,TW-3516,MV-11436,8,8,14.4,Figure 15.1 · p. 15-2 · WGS84 UTM 12N,https://minedocs.com/28/Buenavista-TR-02112025.pdf#page=231
+P6,Inside ultimate pit line,301,196,563217,3426718,-110.338003,30.972283,TW-3511,MV-44417,8,8,14.4,Figure 15.1 · p. 15-2 · WGS84 UTM 12N,https://minedocs.com/28/Buenavista-TR-02112025.pdf#page=231
+P7,Between basins,396,535,565180,3419720,-110.3179,30.909035,,,8,8,14.4,Figure 15.1 · p. 15-2 · WGS84 UTM 12N,https://minedocs.com/28/Buenavista-TR-02112025.pdf#page=231

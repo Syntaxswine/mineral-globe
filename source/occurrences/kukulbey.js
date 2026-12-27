@@ -31,7 +31,7 @@ const mineResearch=(()=>{
    '<h3>Three views of public coverage</h3><div class="worldTotals">'+
    [['public_records','Source labels'],['point_records','Map interiors'],['yearbook_ids','Yearbook IDs']].map(([key,t])=>'<div><strong>'+count(key)+' / 249</strong><small>'+t+'</small></div>').join('')+'</div>'+
    '<p>Counts overlap. A blank means no evidence in that view. Kosovo (XK) appears separately from the 249 reference labels. No country is certified complete. The only map hit in Monaco belongs to La Turbie, France. The boundary review keeps Monaco on the research list.</p>'+
-   '<p>Separate satellite screen · '+num(data.foot.length)+' land footprints, including '+num(data.foot.filter(r=>!r[5].length).length)+' with no public position inside. A dump, plant or pond can have its own outline. These counts never add mines to the three totals.</p>'+
+   '<p>Tang & Werner v2 · '+num(data.foot.length)+' land footprints, including '+num(data.foot.filter(r=>!r[5].length).length)+' with no public position inside. A dump, plant or pond can have its own outline. Maus et al. v2 adds a second view with '+num(data.maus.length)+' areas. Overlapping surveys count separately. Neither changes the mine totals.</p>'+
    link(docs+'Vugg-footprint-coverage.csv','Satellite comparison by area')+
    '<details><summary>How to read the three counts</summary><p>Labels follow the inventory, sometimes a parent country. One blank label and one joint Russia–Kazakhstan entry have no single country. MRDS is historical, WU is annual production. GeoNames (GAZ) points identify named features. They still need independent review.</p>'+
    '<p>Map counts test only the first coordinate against Natural Earth 1:10m map units. '+num(data.pointUnassigned)+' records have no single listed interior. Coastlines, borders and coordinates can differ. This check leaves all original names and points intact.</p>'+
@@ -50,7 +50,7 @@ const mineResearch=(()=>{
    const rows=all.filter(r=>{
     if(!norm([r.name,r.source_label,r.code].join(' ')).includes(q))return false
     if(f==='community')return !r.public_records&&data.osm.stats.get(r.code)?.shown
-    if(f==='landOnly')return !r.public_records&&data.tw.stats.has(r.code)
+    if(f==='landOnly')return !r.public_records&&(data.tw.stats.has(r.code)||data.tw.mv.has(r.code))
     if(f==='unresolved')return !r.public_records&&!r.yearbook_ids&&(!r.point_records||r.code==='MC')
     if(f==='gazOnly')return /^GAZ [0-9]+$/.test(r.by_inventory)
     if(f==='missing')return r.no_commodity
@@ -64,6 +64,7 @@ const mineResearch=(()=>{
    $('gapRows').innerHTML=rows.map(r=>'<article><strong>'+esc(r.name)+' · '+r.code+'</strong>'+
      '<div class="worldTotals">'+[['iso','public_records','by label'],['land','point_records','by map'],['yb','yearbook_ids','yearbook IDs']].map(([k,n,t])=>
       r[n]?'<button class="inlineButton" data-'+k+'="'+r.code+'">'+num(r[n])+' '+t+' ↗</button>':'<small>0 '+t+'</small>').join('')+'</div>'+
+     (data.tw.mv.has(r.code)?link('#maus/'+r.code,'Maus v2 · '+num(data.tw.mv.get(r.code).all)+' outlines · '+num(data.tw.mv.get(r.code).empty)+' without a position inside')+'<br>':'')+
      (data.tw.stats.has(r.code)?'<button class="inlineButton" data-tw="'+r.code+'">'+num(data.tw.stats.get(r.code).all)+' land footprints · '+num(data.tw.stats.get(r.code).empty)+' without a position inside ↗</button>':'')+
      (data.osm.stats.has(r.code)?(data.osm.stats.get(r.code).shown?'<button class="inlineButton" data-osm="'+r.code+'">'+num(data.osm.stats.get(r.code).shown)+' community outlines ↗</button>':'')+
       '<small>'+link('https://www.openstreetmap.org/copyright','© OpenStreetMap contributors')+' · '+(data.osm.stats.get(r.code).shared?'Shared extract '+data.osm.stats.get(r.code).shared+' · '+(data.osm.heldBy[data.osm.stats.get(r.code).shared]||0)+' held across extract':data.osm.stats.get(r.code).total?(data.osm.stats.get(r.code).total-data.osm.stats.get(r.code).shown)+' held for boundary review':'No quarry polygons in this extract')+'</small>':'')+

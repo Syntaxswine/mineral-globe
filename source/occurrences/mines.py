@@ -327,6 +327,9 @@ import plata
 payload['plata']=plata.build(regional.mine_surveys.table)
 import cananea
 payload['cananea']=cananea.build(regional.mine_surveys.table)
+import maus,pilares
+payload['maus']=maus.build(rows,coords,comparisons['world'],regional.mine_surveys.table)
+payload['pilares']=pilares.build(regional.mine_surveys.table)
 import nemunas
 payload['nemunas']=nemunas.build(regional.mine_surveys.table)
 import paro

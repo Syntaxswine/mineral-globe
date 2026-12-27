@@ -1,5 +1,7 @@
 # Cananea · what filled the largest blank on the Mexican map?
 
+Counts and decisions here describe [b119986](https://github.com/Syntaxswine/mineral-globe/tree/b119986). The [second worldwide survey](Vugg-Maus.md) adds 12 directory positions, resolves three yearbook links and shows why TW-3514 remained empty. Run the name search below with the files at that revision.
+
 [Open the field comparison](https://syntaxswine.github.io/mineral-globe/#registers/cananea/land/TW-3516). The largest of 477 Mexican land-use polygons without an interior public mine position at [f65047b](https://github.com/Syntaxswine/mineral-globe/commit/f65047b) covers 22.76 km². Its original name is “Placemark”. **The evidence points to Buenavista del Cobre’s tailings dam 3.** We leave the excavation in a separate record.
 
 1. [SEMARNAT](https://geomaticasig1.semarnat.gob.mx/arcgis/rest/services/Hosted/Dep%C3%B3sitos_de_jales/FeatureServer/103) feature 57, key 10SON01, expressly identifies Presa de jales 3, Buenavista del Cobre, Cananea. The point is inside TW-3516. Compare [feature 57](https://syntaxswine.github.io/mineral-globe/#registers/cananea/deposits/J57) with the mine locations in [TW-3511](https://syntaxswine.github.io/mineral-globe/#registers/cananea/land/TW-3511). Directory D16 and INEGI M379618 fall there, 3,400.61 m apart. Neither gives the positions of individual samples.
