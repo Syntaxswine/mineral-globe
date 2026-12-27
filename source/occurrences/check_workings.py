@@ -29,7 +29,22 @@ def verify_public(original=False):
         assert sha((ROOT/name).read_bytes()) == manifest['audits'][name]
     html = (ROOT/'index.html').read_bytes()
     assert sha(html)==manifest['archive_sha256']
-    blob = base64.b64decode(html.split(b'const minePayload=()=>"',1)[1].split(b'"',1)[0],validate=True)
+    entries = json.loads(html.split(b'const mineParts=',1)[1].split(b';',1)[0])
+    assert entries == manifest['mine_parts'] and len(entries)>1
+    pieces = []
+    for i,spec in enumerate(entries,1):
+        assert spec['file']==f'Vugg-index-{i:03d}.js'
+        data=(ROOT/spec['file']).read_bytes()
+        assert len(data)==spec['bytes'] and sha(data)==spec['sha256']
+        prefix=b'document.currentScript.mineBlock="'
+        assert data.startswith(prefix) and data.endswith(b'";\n')
+        pieces.append(data[len(prefix):-3])
+    blob=base64.b64decode(b''.join(pieces),validate=True)
+    assert html.count(b'const mineInline=null;')==1
+    standalone=html.replace(b'const mineInline=null;',b'const mineInline="'+base64.b64encode(blob)+b'";')
+    assert len(standalone)==manifest['offline_bytes'] and sha(standalone)==manifest['offline_sha256']
+    assert sha((ROOT/'offline.html').read_bytes())==manifest['download_page_sha256']
+    del html,standalone,pieces
     assert sha(blob)==manifest['payload_sha256']['mines.gz']
     import mine_columns
     data = json.loads(gzip.decompress(blob))
@@ -37,7 +52,7 @@ def verify_public(original=False):
     mine_columns.decode(data)
     assert len(data['regional'])==manifest['regional_records']
     assert mine_columns.logical_digest(data)==manifest['logical_mines_sha256']
-    del html,blob
+    del blob
     rows = {r[7]:r for r in data['rows']}
     assert len(rows)==len(data['rows'])==manifest['mine_records']==561668
     assert len(rows)+len(data['extra'])==manifest['positions']==562218
@@ -75,6 +90,8 @@ def verify_public(original=False):
     check_nemunas.verify(data,rows,table,manifest,original)
     import check_plata
     check_plata.verify(data,rows,table,manifest,original)
+    import check_water
+    check_water.verify(original)
     import check_maus
     check_maus.verify(data,rows,table,manifest,original)
     import check_cananea

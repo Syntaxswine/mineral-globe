@@ -1,4 +1,24 @@
 {
+  "mine_parts": [
+    {
+      "file": "Vugg-index-001.js",
+      "bytes": 25165861,
+      "sha256": "1283da8def382809ed92fa98ec74ba7fd420f9e7b4a9cfc54afc63073b255e88"
+    },
+    {
+      "file": "Vugg-index-002.js",
+      "bytes": 25165861,
+      "sha256": "cef35791e8d13154b41edb345e94ba6299ea06feaf9a16de60873f97084ea087"
+    },
+    {
+      "file": "Vugg-index-003.js",
+      "bytes": 15406553,
+      "sha256": "4769340eda58d7efc375976ad66929e8a665f6d94fe80223609a00c13efcfcec"
+    }
+  ],
+  "offline_sha256": "7a05ea35efd17217625efd0e2e60fb0546bd913a54ee8cb407e319fb229adf7d",
+  "offline_bytes": 99298486,
+  "download_page_sha256": "0b08331319b199ec0cc0240a484fca5615b4481796e1e103708a901047a91bba",
   "mine_encoding": "point-columns-1",
   "logical_mines_sha256": "aa62656fe21761359ce897074ca374277a4bc6bdbb45969599b08a506c63e7d5",
   "regional_records": 393060,
@@ -786,6 +806,21 @@
     "Vugg-sources.csv": "6f2e6a915c912ac1c023b5f5e81156965ae60c8d0752b0171e27ab025b4357f8",
     "Vugg-study-localities.csv": "acc3816f2ad0dcfe6d1e1a661869884e99a233abc002aab77eacff49e42e9630"
   },
+  "water_audits": {
+    "Vugg-Water-boundary.csv": "4d2c52e551e427f0c6d04c3b154fb47ed386771b2075354217fea308ee1a7225",
+    "Vugg-Water-controls.csv": "91b36b9e96a66f22724b1256a9ea0139c91b01cbe0052b857ccf7e081d57c495",
+    "Vugg-Water-corners.csv": "62e1ca32fe9266b64dfbd29431e593aca320a7186e8de14e56e5dff3a4280684",
+    "Vugg-Water-coverage.csv": "9023530e6627abac9a71500d9ebbd94ed50a2fe197e051c5ea7b0936cd6adba1",
+    "Vugg-Water-history.csv": "39a53c4d313514bcc4f2c013b98e6dd68861a09f468d2261859b53f9b52cfa46",
+    "Vugg-Water-inclusions.csv": "41d82c2f28e785aa457ebeb9b2032a1568101d6b4c32c1c4a8cc685fe7752f15",
+    "Vugg-Water-ions.csv": "3b986ff1f10c13bbd53b855a87d7ba38cf65fda4e367020732a9698093362963",
+    "Vugg-Water-pools.csv": "03f68f7b00ef0afea7f37ad36585d366bee233f11972b66f0dfb29969e04ed02",
+    "Vugg-Water-screen.csv": "d65ab9c31d114707cee2245ef6c87b520c54f3244e6dd289e502dc9c70730e8f",
+    "Vugg-Water-solids.csv": "e7a5248143231781e41e19b8ce3eaa684860b74ea68ed8e2984acf0e0f451b3b",
+    "Vugg-Water-sources.csv": "c975917cd53bf30f13999a8ed7274efec89d5cf44d1a2937df2da13e00dd47b3",
+    "Vugg-Water-study.json": "e010d565ea07164f714689b579a7b72ec860a3c6a340811b97e4034423b13ffc",
+    "Vugg-Water-tests.csv": "405f85b3cddf7f771a022d2c6cf47d15d390675492cd3907eb210a09a23ccd20"
+  },
   "network": {
     "minerals": 184,
     "connected": 180,
@@ -851,7 +886,7 @@
       "staged": 245
     }
   },
-  "archive_sha256": "f7fb3bf6068551854c0a547677fdc05d70973885c36d237a32d70a92d82f62a9",
+  "archive_sha256": "af5c2c1baff5c41f16cbfdc58f4e04c3ad82784460179da76e51c988bd870d69",
   "payload_sha256": {
     "mines.gz": "82886de926f911ae3488ca153221fd41f498fe478ff4441c907c8642e27a1e3e",
     "network.gz": "39c6d88ba6fa856bc14112267292638eba2f4384bb1fc505f109eb8d593ce804",

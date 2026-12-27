@@ -1,6 +1,11 @@
 // Loaded only when the mine switch or explorer is first used. A record can
 // have several positions, but its history and filters belong to its source ID.
 const mineLayer=(()=>{
+ const saveGlobe=document.getElementById('offlineGlobe')
+ if(saveGlobe&&!mineInline){
+  saveGlobe.hidden=false
+  if(location.protocol==='file:')saveGlobe.querySelector('a').href='https://syntaxswine.github.io/mineral-globe/offline.html'
+ }
  const toggle=$('mineOn'),note=$('mineNote'),browse=$('mineBrowse')
  const DOI='https://doi.org/10.5281/zenodo.7369478'
  const norm=t=>String(t).normalize('NFD').replace(/\p{M}/gu,'').toLowerCase()
@@ -68,8 +73,9 @@ const mineLayer=(()=>{
  const status=r=>osm(r)?'Community map · '+data.osm.byKey.get(r[7]).utc.slice(0,10):tw(r)?'Operation unresolved':source(r)==='WU'?(r[6]==='Mined tonnes'?'Ore or coal mined':'Other annual data'):inventories[source(r)]+' · '+stateLabel(data.regional[r[7]],r[6])+(data.regional[r[7]]?.facility?' · '+data.regional[r[7]].dated:' at entry')+(annual(r)?' · annual data':'')
  let marks,data,loading,options=empty(),result=[],locations=[],vectors,owner,shown=[],regionNames,commodityNames,words,terms,linked,forKey,applied
  const prepare=async()=>{
-  const bytes=Uint8Array.from(atob(minePayload()),c=>c.charCodeAt(0))
-  data=await new Response(new Blob([bytes]).stream().pipeThrough(new DecompressionStream('gzip'))).json()
+  const bytes=(await minePayload(note)).map(block=>Uint8Array.from(atob(block),c=>c.charCodeAt(0)))
+  note.textContent='Opening the mine index…'
+  data=await new Response(new Blob(bytes).stream().pipeThrough(new DecompressionStream('gzip'))).json()
   restoreMineTables(data)
   const {rows,extra}=data
   const labelCode=new Map(data.world.filter(r=>r.source_label).map(r=>[r.source_label,r.code]))
@@ -152,7 +158,7 @@ const mineLayer=(()=>{
  }
  async function ready(){
   if(!loading){
-   browse.disabled=true;toggle.disabled=true;note.hidden=false;note.textContent='Opening the offline mine index…'
+   browse.disabled=true;toggle.disabled=true;note.hidden=false;note.textContent=mineInline?'Opening the mine index…':'Loading and checking the mine index…'
    loading=prepare()
   }
   try{await loading;return true}
@@ -184,6 +190,7 @@ const mineLayer=(()=>{
    if(landFeed(o.source)&&o.kind){
     const inside=data.tw.byKey.get(r[7])[5].length
     const cross=data.tw.cross.get(r[7])
+    if(o.kind.startsWith('water')&&(!waterView.passes(r[7],o.kind)||o.kind!=='waterPilot'&&(inside||cross?.length||cross===null)))continue
     if(o.kind==='unpaired'&&(inside||cross?.length||cross===null))continue
     if(o.kind==='mutual'&&!cross?.some(pair=>pair[3]))continue
     if(o.kind==='emptyLand'&&inside||o.kind==='hitsLand'&&!inside)continue
@@ -1403,7 +1410,7 @@ const mineLayer=(()=>{
    good.value=same.value=''
    country.replaceChildren()
    kind.replaceChildren()
-   fill(kind,Object.entries(footprint?landEvidence:evidence))
+   fill(kind,Object.entries(source==='MV'?{...landEvidence,waterPilot:'Water study · screened outlines',waterHalf:'Unmatched · frequent water in ≥ half',waterNone:'Unmatched · no water detected',waterUnknown:'Unmatched · too small or untested'}:footprint?landEvidence:evidence))
    kind.setAttribute('aria-label',footprint?'Position within footprint':'Production evidence')
    fill(country,community?[['','All mapped extracts'],...data.world.filter(r=>data.osm.stats.get(r.code)?.shown).map(r=>['@'+r.code,r.name])]:footprint?[['','All footprint locations'],['outside','Mapped outside the US'],...data.world.filter(r=>(source==='MV'?data.tw.mv:data.tw.stats).has(r.code)).map(r=>['@'+r.code,r.name]),['@','Unresolved map unit']]:
     [['','All countries & areas'],['outside','Outside the US'],...regionNames.map(k=>[k,k]),...data.world.filter(r=>r.point_records).map(r=>['@'+r.code,'Map · '+r.name])])
@@ -1573,7 +1580,7 @@ const mineLayer=(()=>{
     PE:'Peru · 68 of 358 public mines have reported output. Select “Peru production entries” to see the original units and periods on the site cards.',
     ON:'Ontario · Producing and past producing categories only, including 720 low-tonnage past producers. The commodity list does not establish recovered amounts.'
    }
-   $('mineHint').textContent=landFeed(feed.value)?footprintView.credit(feed.value)+' Interior tests include all public positions, excluding separate openings.':country.value.startsWith('@')?'Public primary positions strictly inside Natural Earth map units. Original country labels remain on each card.':same.value?'Only linked mineral fields count. The Spanish, Nova Scotia, Québec and Grand Est records are searchable through names and commodities. They are excluded from this mineral network filter.':
+   $('mineHint').textContent=kind.value.startsWith('water')?'12 selected tiles · 1984–2024. Frequent means at least 50% water occurrence. Unmatched requires no public position or tested overlap. Comparison filters require 25 cells.':landFeed(feed.value)?footprintView.credit(feed.value)+' Interior tests include all public positions, excluding separate openings.':country.value.startsWith('@')?'Public primary positions strictly inside Natural Earth map units. Original country labels remain on each card.':same.value?'Only linked mineral fields count. The Spanish, Nova Scotia, Québec and Grand Est records are searchable through names and commodities. They are excluded from this mineral network filter.':
      context[feed.value]||'USGS status is historical. Annual figures can include estimates. A site listing alone cannot confirm recovery of each product.'
    if(!$('mineHint').textContent.includes('Source: IPIS')&&found.some(i=>data.regional[data.rows[i][7]]?.survey))
     $('mineHint').textContent+=' Source: IPIS – International Peace Information Service vzw.'

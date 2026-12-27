@@ -1,6 +1,8 @@
 # Lithos · Mineral Globe
 
-[Explore the public globe](https://syntaxswine.github.io/mineral-globe/) or download [index.html](https://raw.githubusercontent.com/Syntaxswine/mineral-globe/main/index.html) from the repository for offline use. This research globe accompanies [Vugg Simulator](https://github.com/Syntaxswine/vugg-simulator). [Crystal Atlas](https://github.com/Syntaxswine/crystal-atlas) is a separate collection of mineral ancestry diagrams.
+[Explore the public globe](https://syntaxswine.github.io/mineral-globe/) or [save one complete HTML file for offline use](https://syntaxswine.github.io/mineral-globe/offline.html). This research globe accompanies [Vugg Simulator](https://github.com/Syntaxswine/vugg-simulator). [Crystal Atlas](https://github.com/Syntaxswine/crystal-atlas) is a separate collection of mineral ancestry diagrams.
+
+[Follow the gold placer on the Allakh-Yun](https://syntaxswine.github.io/mineral-globe/#mine/MV-44818) or [read the 12 halite samples at Qarhan](https://syntaxswine.github.io/mineral-globe/#mine/MV-44749). [Map plates and source ledgers](Vugg-Water-screen.md) show why a district, a licence parcel and a chemical sample need separate locations. The Maus evidence filter screens 11,184 polygons for water occurrence. Coverage is limited to twelve selected tiles.
 
 [Compare two worldwide satellite surveys](https://syntaxswine.github.io/mineral-globe/#maus) · [Evidence and methods](Vugg-Maus.md). Choose **No position or overlap in tested layers** to see 20,824 mapped areas worth investigating. Neither survey counts individual mines. The [southern Cananea outline](https://syntaxswine.github.io/mineral-globe/#mine/TW-3514) now has a project map and a tailings interpretation. Compare [two Pilares mines](https://syntaxswine.github.io/mineral-globe/#registers/cananea/identity/FAC_MEX0176_01), [La Caridad vein order](https://syntaxswine.github.io/mineral-globe/#registers/cananea/veins/V4b) and [tin deposit fluid analyses](https://syntaxswine.github.io/mineral-globe/#registers/cananea/samplesLab/S6-9).
 
@@ -530,18 +532,23 @@ The [build manifest](provenance.json) contains the public counts and checksums. 
 
 ## Rebuild and test
 
-The single-page application runs from disk in a recent WebGL 2 browser with gzip decompression support. It makes no data requests during use. Source links open online. The public distribution contains its own four compressed payloads. To rebuild the interface and check the mine export from a clean checkout, use Node 22 or later and Python 3.10 or later.
+Open the [download page](https://syntaxswine.github.io/mineral-globe/offline.html) and choose **Prepare offline globe**. Keep the resulting **Lithos.html**. This file runs without internet access in a recent WebGL 2 browser with gzip decompression support. Source links still open online.
+
+The live site loads three mine files on first use of the mine layer or a related view. The smaller `index.html` runs in a local checkout beside the `Vugg-index-*.js` files. Keep the parts together. On HTTPS the app fetches these files as data and checks each hash before decoding. From disk it loads trusted sibling scripts, then checks their data. Only open files from a trusted checkout.
+
+To rebuild the interface and check the mine export from a clean checkout, use Node 22 or later and Python 3.10 or later.
 
 ```sh
 cd source/occurrences
 node build.cjs --rebuild
+node atlas_parts.cjs --offline
 node check_columns.cjs
 python check_workings.py
 ```
 
 The mine payload uses `point-columns-1`. External readers should restore the row and regional tables before counting records. Use `mine_columns.decode(json.loads(gzip.decompress(blob)))` in Python or call the function exported by [mine_columns.cjs](source/occurrences/mine_columns.cjs) on the parsed JSON. Both preserve point order and the original attributes. The manifest records the compressed and logical hashes. The [methods](Vugg-methods.md) explain how to compare them.
 
-The rebuild verifies all four existing embedded payloads against provenance.json before reusing them. The public smoke test expects the released HTML checksum. Run `node public-check.cjs` with Playwright and Chromium installed. It can also accept a live URL. For a deliberate data refresh, the import scripts in this directory require the original local research files described in the methods. Running `python public_release.py` from those inputs regenerates the filtered page and manifest. Never substitute the local HTML for the public page.
+The rebuild verifies the four compressed payloads against `provenance.json`. The offline command checks the page, its adjacent parts, the joined mine payload and the resulting `Vugg-Public.html`. The field `archive_sha256` covers the smaller page and `offline_sha256` covers the complete file. Each part wraps a base64 segment in one assignment. See [the packager](source/occurrences/atlas_parts.cjs) and [independent Python reader](source/occurrences/check_workings.py) for reconstruction. The public smoke test expects the released HTML checksum. Run `node public-check.cjs` with Playwright and Chromium installed. Run `node check_parts.cjs` to exercise lazy loading, corrupt download handling, maps, the offline export and a phone-sized viewport. Both browser checks also accept the live site URL. For a deliberate data refresh, the import scripts in this directory require the original local research files described in the methods. Running `python public_release.py` from those inputs regenerates the filtered page and manifest. Never substitute the local HTML for the public page.
 
 To repeat the salinity experiment, use the same Node, Git, Playwright and Chromium setup. From `source/occurrences`, point the script at a Vugg repository containing commit `da1d0b9e0f2845a2d16e503883e3e7144be84174`. It reads that Git object directly. The working branch can differ. With Microsoft Edge installed, set `CHANNEL=msedge` instead of installing Chromium.
 

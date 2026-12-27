@@ -17,9 +17,10 @@ function shipped(){
  const page=fs.readFileSync('../../index.html')
  assert.equal(hash().update(page).digest('hex'),manifest.archive_sha256)
  assert.ok(page.includes(restore.toString()))
- const header='const minePayload=()=>"'
- const start=page.indexOf(header)+header.length
- const blob=Buffer.from(page.toString('ascii',start,page.indexOf('"',start)),'base64')
+ const atlas=require('./atlas_parts.cjs')
+ const blob=Buffer.from(atlas.packaged(manifest).join(''),'base64')
+ assert.equal(hash().update(atlas.bundled(manifest)).digest('hex'),manifest.offline_sha256)
+ assert.equal(atlas.downloadPage(),fs.readFileSync('../../offline.html','utf8'))
  assert.equal(hash().update(blob).digest('hex'),manifest.payload_sha256['mines.gz'])
  const m=JSON.parse(z.gunzipSync(blob))
  assert.equal(m.storage,manifest.mine_encoding)

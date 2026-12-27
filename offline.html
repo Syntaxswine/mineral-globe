@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Save the globe · Lithos</title>
+<style>
+*{box-sizing:border-box}
+body{background:#08141e;color:#e1f2f8;font:17px/1.58 system-ui,sans-serif;margin:0}
+main{max-width:41rem;padding:clamp(20px,5vw,46px);margin:6vh auto}
+a{color:#84dece;text-underline-offset:.2em}
+header{display:flex;justify-content:space-between;align-items:center;gap:1rem;border-bottom:1px solid #315265;padding-bottom:18px}
+svg{width:86px;height:86px;display:block}
+h1{font-size:clamp(32px,7vw,50px);line-height:1.06;letter-spacing:-.045em;font-weight:620;margin:.7em 0 .4em}
+p{margin:1.1em 0}
+small{display:block;color:#a4c1d3;line-height:1.65}
+button{font:inherit;font-weight:650;background:#92e2cd;color:#112a33;padding:14px 22px;border-radius:9px;border:none;cursor:pointer}
+button:disabled{opacity:.66}
+progress{display:block;width:100%;height:8px;accent-color:#92e2cd;margin:22px 0 8px}
+#message{min-height:3.8em;color:#f9dc9c;font-size:15px}
+footer{border-top:1px solid #315265;padding-top:18px;margin-top:16px}
+</style>
+<main>
+<header><a href="./">← Lithos · Mineral Globe</a>
+<svg viewBox="0 0 100 100" fill="none" stroke="#92e2cd" stroke-width="1.5" aria-hidden="true">
+<g transform="rotate(-22 50 50)"><circle cx="50" cy="50" r="44"/><ellipse cx="50" cy="50" rx="21" ry="44"/><path d="M6 50H94M14 25Q50 39 86 25M14 75Q50 61 86 75M50 6V94"/></g><circle cx="66" cy="33" r="6" fill="#f9dc9c" stroke="#08141e" stroke-width="2"/>
+</svg></header>
+<h1>Take the globe offline</h1>
+<p>Save one HTML file with the globe, mineral associations, mine and quarry records, surveys and research notes. Open it in a recent browser with WebGL 2. Links to the original publications still need internet access.</p>
+<button id="save" type="button">Prepare offline globe</button>
+<progress id="bar" value="0" max="5" aria-label="Files checked"></progress>
+<div id="message" role="status">Keep this tab open while the files download. Each part is checked against the published fingerprints.</div>
+<footer><small>Public edition · Excludes the bulk British Columbia, Ontario and Nordic inventories. <a href="provenance.json">Inspect release details</a> or <a href="https://github.com/Syntaxswine/mineral-globe#rebuild-and-test">build from a checkout</a>.</small></footer>
+</main>
+<script>
+async function digest(bytes){
+ const raw=await globalThis.crypto.subtle.digest('SHA-256',bytes)
+ return Array.from(new Uint8Array(raw),b=>b.toString(16).padStart(2,'0')).join('')
+}
+async function checked(file,sha256){
+ if(!globalThis.crypto?.subtle)throw Error('Open the HTTPS site to verify the download.')
+ const response=await fetch(file+'?v='+sha256.slice(0,16))
+ if(!response.ok)throw Error(file+' unavailable ('+response.status+'). Reload and retry.')
+ const buffer=await response.arrayBuffer()
+ if(await digest(buffer)!==sha256)throw Error(file+' differs from this edition. Reload and retry.')
+ return buffer
+}
+async function readBlock({file,sha256,bytes}){
+ const start='document.currentScript.mineBlock="',end='";\n'
+ if(location.protocol==='file:'){
+  const part=await new Promise((resolve,reject)=>{
+   const s=document.createElement('script')
+   s.src=file
+   s.onload=()=>{s.remove();resolve(s.mineBlock)}
+   s.onerror=()=>{s.remove();reject(Error('Keep the index files together or download the one-file globe from the public site.'))}
+   document.head.append(s)
+  })
+  if(!part||await digest(new TextEncoder().encode(start+part+end))!==sha256)throw Error('Check the local copy of '+file)
+  return part
+ }
+ const code=new TextDecoder().decode(await checked(file,sha256))
+ if(code.length!==bytes||!code.startsWith(start)||!code.endsWith(end))throw Error('Unexpected part '+file)
+ return code.slice(start.length,-end.length)
+}
+function assemble(html,parts){
+ const split=html.split('const mineInline=null;')
+ if(split.length!==2)throw Error('Unexpected atlas template')
+ return [split[0],'const mineInline="',...parts,'";',split[1]]
+}
+const button=document.getElementById('save'),bar=document.getElementById('bar'),info=document.getElementById('message')
+button.onclick=async()=>{
+ button.disabled=true
+ bar.value=0
+ try{
+  if(location.protocol==='file:')throw Error('Visit the online download page, or use the checkout instructions below.')
+  info.textContent='Reading release details…'
+  const response=await fetch('provenance.json',{cache:'no-store'})
+  if(!response.ok)throw Error('Cannot read release details.')
+  const manifest=await response.json()
+  bar.max=manifest.mine_parts.length+2
+  const update=()=>{bar.value++;info.textContent='Checked '+bar.value+' of '+(bar.max-1)+' files…'}
+  const html=new TextDecoder().decode(await checked('index.html',manifest.archive_sha256))
+  update()
+  const parts=await Promise.all(manifest.mine_parts.map(async(spec,i)=>{
+   if(spec.file!=='Vugg-index-'+String(i+1).padStart(3,'0')+'.js')throw Error('Unexpected part name.')
+   const code=await readBlock(spec)
+   update()
+   return code
+  }))
+  info.textContent='Checking the complete globe…'
+  const file=new Blob(assemble(html,parts),{type:'text/html;charset=utf-8'})
+  if(file.size!==manifest.offline_bytes||await digest(await file.arrayBuffer())!==manifest.offline_sha256)throw Error('File differs from the published edition.')
+  const a=document.createElement('a')
+  a.href=URL.createObjectURL(file)
+  a.download='Lithos.html'
+  a.textContent='Save again'
+  bar.value=bar.max
+  info.replaceChildren('Checked all files. Open Lithos.html from your downloads. ',a)
+  a.click()
+ }catch(e){
+  info.textContent=e.message+' Reload this page and try again.'
+  button.disabled=false
+ }
+}
+</script>
+</html>

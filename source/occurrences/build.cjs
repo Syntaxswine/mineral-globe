@@ -4,16 +4,22 @@ const publish=process.argv.includes('--public'),rebuild=process.argv.includes('-
 const publicBuild=publish||rebuild
 const dest=publicBuild?'../../index.html':'../../Vugg-Atlas.html'
 // A clean Git checkout can rebuild the interface from the shipped, filtered payloads.
+const distribution=require('./atlas_parts.cjs')
 const packed={}
+let parts=[]
 if(rebuild){
  const html=read(dest)
- const prefixes={'catalog.gz':'const bytes=Uint8Array.from(atob("','supplement.gz':'[Uint8Array.from(atob("','mines.gz':'const minePayload=()=>"','network.gz':'const networkPayload=()=>"'}
+ const manifest=JSON.parse(read('../../provenance.json'))
+ parts=manifest.mine_parts
+ distribution.packaged(manifest)
+ const prefixes={'catalog.gz':'const bytes=Uint8Array.from(atob("','supplement.gz':'[Uint8Array.from(atob("','network.gz':'const networkPayload=()=>"'}
  for(const [file,marker] of Object.entries(prefixes)){
   const data=html.split(marker)[1]?.split('"')[0]
   if(!data||require('crypto').createHash('sha256').update(Buffer.from(data,'base64')).digest('hex')!==JSON.parse(read('../../provenance.json')).payload_sha256[file])throw Error('Invalid '+file)
   packed[file]=data
  }
 }
+if(publish)parts=distribution.split(fs.readFileSync('release/mines.gz'))
 const base64=p=>packed[p]||fs.readFileSync(publish&&['network.gz','mines.gz'].includes(p)?'release/'+p:p).toString('base64')
 const layout=read('../layout.html')
 const intro=layout.split('<aside>')[0].replaceAll('Mineral Atlas','Vugg · Mineral occurrences').replace('</style>',read('panel.css')+'</style>')
@@ -49,19 +55,25 @@ const script=[
   'const supplement=await new Response(new Blob([Uint8Array.from(atob("'+base64('supplement.gz')+'"),c=>c.charCodeAt(0))]).stream().pipeThrough(new DecompressionStream("gzip"))).json();',
   'const assets=["data:image/jpeg;base64,'+base64('../earth.jpg')+'"],lines='+read('../lines.json')+',registry='+read('sources.json')+';',
   require('./mine_columns.cjs').toString(),
-  'const minePayload=()=>"'+base64('mines.gz')+'";',
+  distribution.script(parts,publicBuild?null:base64('mines.gz')),
   'const networkPayload=()=>"'+base64('network.gz')+'";',
-  scene,read('browser.js'),read('spain.js'),read('maus.js'),read('footprints.js'),read('kukulbey.js'),read('yearbook.js'),read('afghanistan.js'),read('faroes.js'),read('coal.js'),read('aruba.js'),read('polar_quarries.js'),'const urals='+JSON.stringify(JSON.parse(read('../../Vugg-Urals.json')))+';',read('chita.js'),read('nemunas.js'),read('plata.js'),read('cananea.js'),read('belgium.js'),read('namur.js'),read('gravel.js'),read('naito.js'),read('eruu.js'),read('anas.js'),read('paro.js'),read('qin.js'),read('kalba.js'),read('azzer.js'),read('kafubu.js'),read('erz.js'),read('fjord.js'),read('kachin.js'),read('waikato.js'),read('baksan.js'),read('taiga.js'),read('forge.js'),read('veld.js'),read('turgai.js'),read('sary.js'),read('carpath.js'),read('tatry.js'),read('adria.js'),read('sava.js'),read('druk.js'),read('mine_records.js'),read('areas.js'),'const zbudza='+JSON.stringify(JSON.parse(read('../../Vugg-Zbudza.json')))+';',read('frontier.js'),'const solotvynoArchive='+JSON.stringify(JSON.parse(read('../../Vugg-Solotvyno-archive.json')))+';','const polishShapes='+JSON.stringify(JSON.parse(read('../../Vugg-Poland-overlap.json')))+';',read('poland.js'),read('chile.js'),read('brazil.js'),read('island_field.js'),read('caribbean.js'),read('gulf.js'),read('sthelena.js'),read('bissau.js'),read('christmas.js'),read('estonia.js').replace('/*EGT_RINGS*/{}','/*EGT_RINGS*/'+read('estonia-areas.json').trim()),read('finland.js'),read('antilles.js'),read('mines.js'),read('associations.js'),"choose('fluorite')",read('inclusions.js'),read('broth.js'),read('grimsel.js'),read('tsumeb.js'),read('selenite.js'),read('mediation.js'),read('salinity.js'),read('../controls.js').replace('Math.min(14,','Math.min(44,'),
+  scene,read('browser.js'),read('spain.js'),'const waterStudy='+read('../../Vugg-Water-study.json').trim()+';','const surveyMaps='+JSON.stringify(['Koro','Qarhan'].map(k=>base64('../../Vugg-'+k+'.svg')))+';',read('water.js'),read('maus.js'),read('footprints.js'),read('kukulbey.js'),read('yearbook.js'),read('afghanistan.js'),read('faroes.js'),read('coal.js'),read('aruba.js'),read('polar_quarries.js'),'const urals='+JSON.stringify(JSON.parse(read('../../Vugg-Urals.json')))+';',read('chita.js'),read('nemunas.js'),read('plata.js'),read('cananea.js'),read('belgium.js'),read('namur.js'),read('gravel.js'),read('naito.js'),read('eruu.js'),read('anas.js'),read('paro.js'),read('qin.js'),read('kalba.js'),read('azzer.js'),read('kafubu.js'),read('erz.js'),read('fjord.js'),read('kachin.js'),read('waikato.js'),read('baksan.js'),read('taiga.js'),read('forge.js'),read('veld.js'),read('turgai.js'),read('sary.js'),read('carpath.js'),read('tatry.js'),read('adria.js'),read('sava.js'),read('druk.js'),read('mine_records.js'),read('areas.js'),'const zbudza='+JSON.stringify(JSON.parse(read('../../Vugg-Zbudza.json')))+';',read('frontier.js'),'const solotvynoArchive='+JSON.stringify(JSON.parse(read('../../Vugg-Solotvyno-archive.json')))+';','const polishShapes='+JSON.stringify(JSON.parse(read('../../Vugg-Poland-overlap.json')))+';',read('poland.js'),read('chile.js'),read('brazil.js'),read('island_field.js'),read('caribbean.js'),read('gulf.js'),read('sthelena.js'),read('bissau.js'),read('christmas.js'),read('estonia.js').replace('/*EGT_RINGS*/{}','/*EGT_RINGS*/'+read('estonia-areas.json').trim()),read('finland.js'),read('antilles.js'),read('mines.js'),read('associations.js'),"choose('fluorite')",read('inclusions.js'),read('broth.js'),read('grimsel.js'),read('tsumeb.js'),read('selenite.js'),read('mediation.js'),read('salinity.js'),read('../controls.js').replace('Math.min(14,','Math.min(44,'),
   'mineLayer.followMine()',
   '})().catch(err=>{document.getElementById("loading").textContent=err.message;console.error(err)})'
 ].join('\n')
 new Function(script)
 if(!nav||!intro.includes('id="map"')||scene.includes('setupHeat()'))throw Error('Unexpected parent template')
 let panel=read('panel.html').replace('<!--NAV-->',nav).replace('<!--CC-BY-->',base64('mrt-attribution.png'))
-if(publicBuild)panel=panel.replace('566,140','561,668').replace('384,987','380,515')
+if(publicBuild)panel=panel.replace('<!--OFFLINE-->','<small id="offlineGlobe" hidden><a href="offline.html" target="_blank" rel="noopener">Save the complete globe offline ↗</a></small>').replace('566,140','561,668').replace('384,987','380,515')
  .replace(/<a href="https:\/\/data\.ontario\.ca.*?covers selected producer categories\./,'Bulk BC, Ontario and Nordic inventories are excluded from this public edition.')
  .replace(/<p>Green squares.*?<\/p>/,'<p>Green squares mark regional mine records. BC growth reviews use approximate reference positions and source links.</p>')
  .replace(/Nordic data from .*?breakdown assumed\. /,'').replace(/Nordic data from .*?tonnages\. /,'')
  .replace('USGS, BC, Nordic or Tasmanian','USGS, Victorian or Tasmanian')
 fs.writeFileSync(dest,intro+panel+'<script>'+script.replace(/<\/script/gi,'<\\/script')+'</script></html>')
+if(publicBuild)fs.writeFileSync('../../offline.html',distribution.downloadPage())
+if(publish){
+ const manifest={archive_sha256:distribution.hash(fs.readFileSync(dest)),mine_parts:parts,payload_sha256:{'mines.gz':distribution.hash(fs.readFileSync('release/mines.gz'))}}
+ const one=distribution.bundled(manifest)
+ fs.writeFileSync('release/parts.json',JSON.stringify({mine_parts:parts,offline_sha256:distribution.hash(one),offline_bytes:one.length,download_page_sha256:distribution.hash(fs.readFileSync('../../offline.html'))}))
+}
 console.log('Wrote',fs.statSync(dest).size,'bytes')
