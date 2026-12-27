@@ -81,12 +81,14 @@ def register(put,links,table):
 
 def compare(rows,table):
     nz=[r for r in rows if r[3]=='New Zealand']
-    assert len(nz)==1332
+    assert len(nz)==7145
     geod=Geod(ellps='WGS84')
     out=[]
+    # Only QMAP-to-QMAP and QMAP-to-other pairs enter this register.
     for i,a in enumerate(nz):
-        for b in nz[i+1:]:
-            if not (a[7].startswith('NZQ-') or b[7].startswith('NZQ-')):continue
+        if not a[7].startswith('NZQ-'):continue
+        for k,b in enumerate(nz):
+            if k<=i and b[7].startswith('NZQ-'):continue
             if abs(a[1]-b[1])>.005:continue
             dist=geod.inv(a[0],a[1],b[0],b[1])[2]
             if dist>500:continue

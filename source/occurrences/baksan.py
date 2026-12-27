@@ -121,7 +121,11 @@ def collect(k):
         assert len({x['country']for x in g})==1
         points={(x['lon'],x['lat'])for x in g}
         verdict=('Competing positions' if len(points)>1 else 'Check country' if r['iso']!=r['point_iso']else 'Map')
-        site=code+'-'+uid if verdict=='Map' else ''
+        if uid in ('NZL032','NZL041'):
+            # Topo50 and independent operation-scale evidence. Keep the original coast verdict in features.
+            assert verdict=='Check country' and r['iso']=='NZ'
+            verdict='Map after review'
+        site=code+'-'+uid if verdict in ('Map','Map after review') else ''
         data.append(dict(uid=uid,inventory=k,site=site,country=r['country'],iso=r['iso'],name=join(g,'name'),
             commodity=join(g,'commodity',', '),status=join(g,'status'),operator=join(g,'operator'),division=join(g,'division'),
             place=join(g,'place'),accuracy=join(g,'accuracy'),decision=verdict,rows=len(g),positions=len(points),

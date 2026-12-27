@@ -22,7 +22,7 @@ def packages(b,k):
         a,=[x for x in t.iter('attr') if x.findtext('attrlabl','').startswith('LocConf')]
         assert {v.text.strip()for v in a.iter('edomv')}=={'A','E'}
 def coast_review(features):
-    """Recheck held points against Topo50 without adding them to the mapped shoreline table."""
+    """Replay both USGS coastline exceptions against Topo50 independently."""
     import qmap_shore
     from pyproj import Geod
     nz=[v for v in features if v['iso']=='NZ' and v['point_iso']!='NZ']
@@ -46,7 +46,7 @@ def verify(data,rows,table,manifest,original):
     groups=m.by(t['features'],'uid')
     sites={r['uid']:r for r in t['sites']}
     assert len(groups)==len(sites)==1201 and set(groups)==set(sites)
-    assert Counter(r['decision']for r in sites.values())=={'Map':1144,'Check country':29,'Competing positions':28}
+    assert Counter(r['decision']for r in sites.values())=={'Map':1144,'Check country':27,'Map after review':2,'Competing positions':28}
     assert Counter(r['inventory']for r in t['features'])=={'CHN':811,'INDOPAC':754}
     assert sum(int(r['count'])for r in t['screen'])==3997
     assert {k for k in rows if k.startswith(('CNP-','IPP-'))}=={r['site']for r in sites.values()if r['site']}
@@ -55,12 +55,12 @@ def verify(data,rows,table,manifest,original):
         assert int(r['positions'])==len(points) and int(r['rows'])==len(g)
         if len(points)>1:
             assert r['decision']=='Competing positions' and not r['site']
-        elif g[0]['iso']!=g[0]['point_iso']:
+        elif g[0]['iso']!=g[0]['point_iso'] and uid not in ('NZL032','NZL041'):
             assert r['decision']=='Check country' and not r['site']
         else:
             k=r['site']
             assert rows[k][:2]==[float(r['lon']),float(r['lat'])] and (r['lon'],r['lat'])in points
-            assert rows[k][3]==r['country'] and k not in data['pointChanges']
+            assert rows[k][3]==r['country'] and (k in data['pointChanges'])==(r['decision']=='Map after review')
     assert len(t['links'])==300 and len(t['legacy'])==24
     assert sum(r['decision']=='ID collision'for r in t['links'])==88
     mapped={r['facility']:r['site']for r in t['links']+t['legacy'] if r['decision']=='Reviewed reference'}
@@ -85,4 +85,4 @@ def verify(data,rows,table,manifest,original):
         seen=re.findall(r'\b([A-Z][a-z]?)\s*\(([\d.]+)\)',txt)
         assert seen==[(v['element'],v['reported'])for v in t['chemistry']]
         assert [v for el,v in seen]=='140 76 2 7.7 0.02 0.5 29 0.4 12 13 0.0003 0.2 0.2 0.1 1.0 12 8 2 22.7 0.3 0.001 0.08 0.07 0.004 0.01 0.002 0.0003 0.002'.split()
-    print('Baksan · 1,144 mapped, 57 held, 54 yearbook links, 28 brine fields, 18 growth relationships and 94 zircon spots.')
+    print('Baksan · 1,146 mapped, 55 held, 54 yearbook links, 28 brine fields, 18 growth relationships and 94 zircon spots.')

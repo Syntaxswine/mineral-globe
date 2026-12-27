@@ -24,13 +24,13 @@ function baksanView(d,focus,{go,repo,pick,list,normalize,query,all,box}){
    (!countries||!$('bakCountry').value||$('bakCountry').value===r.country)&&index.get(r).includes(q),
    title,r=>detail(r)+'<p>'+link('#registers/baksan/'+tab+'/'+r[key],'Link to this record')+'</p>',rows.find(r=>r[key]===(id||initial)))
  }
- if(tab==='sites')return show('USGS · 1,144 mapped references. Inspect all 1,201 facility IDs including holds. China targets 2019. Dates below are layer completion dates. Assumed activity and development do not prove production.',
+ if(tab==='sites')return show('USGS · 1,146 mapped references including two after review. Inspect all 1,201 facility IDs including holds. China targets 2019. Dates below are layer completion dates. Assumed activity and development do not prove production.',
  'uid','MNG036',r=>r.decision,r=>r.uid+' · '+r.name+' · '+r.country,r=>{
   const refs=d.links.filter(v=>v.uid===r.uid)
   const pos=r.accuracy==='E'?'Exact in source':r.accuracy==='A'?'Approximate':'Mixed'
   return '<h4>'+esc(r.name)+'</h4>'+locate(r.site)+grid([['Decision',r.decision],['Region',r.division],['Location',r.place],['Commodity',r.commodity],['Status',r.status],['Reported precision',pos],['Layer complete',r.snapshot]])+
-    note(r.decision==='Map'?'A facility may group several workings. '+(pos==='Approximate'?'The marker may represent a wider area.':''):'No marker. Check all source coordinates before assigning this facility.')+
-    link(r.url,'USGS data release')+'<nav>'+refs.map(v=>nav('links/'+v.id,v.facility+' · '+v.decision)).join('')+'</nav>'+
+    note(r.site?'A facility may group several workings. '+(pos==='Approximate'?'The marker may represent a wider area.':''):'No marker. Check all source coordinates before assigning this facility.')+
+    (r.uid==='NZL032'||r.uid==='NZL041'?go('waikato/review/'+r.entries,'Check position against footprint'):'')+link(r.url,'USGS data release')+'<nav>'+refs.map(v=>nav('links/'+v.id,v.facility+' · '+v.decision)).join('')+'</nav>'+
     d.features.filter(x=>x.uid===r.uid).map(x=>'<article><b>'+esc(x.inventory+' · OBJECTID '+x.feature)+'</b>'+grid([['Name',x.name],['Product',[x.commodity,x.form].filter(Boolean).join(' · ')],['Operator',x.operator],['Status',x.status],['Position',geo(x)],['Confidence',x.accuracy],['Source / map',x.iso+' / '+(x.point_iso||'no land hit')]])+'</article>').join('')
  },registers,'features screen')
  if(tab==='links')return show('A matching ID can describe different operations. Compare both names, products, operators and areas. Only reviewed references add a yearbook link. A prior placement remains independent.',

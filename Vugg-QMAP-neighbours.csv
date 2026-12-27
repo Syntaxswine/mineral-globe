@@ -1,64 +1,628 @@
 ﻿site,candidate,other_label,metres,materials,other_materials,comparison,status
+NZQ-C3,NZA-2-484,Unnamed quarry · 484,71.59,Limestone,Limestone,another inventory,proximity only
+NZQ-M10,NZA-2-4507,Gates Harbour,379.79,Gold,Limestone,another inventory,proximity only
+NZQ-M1000,NZA-1-2937,Unnamed quarry · 2937,116.04,Aggregate,Gravel,another inventory,proximity only
+NZQ-M1003,NZG-6-2290,Old Cliff Quarry/beach,0.16,Aggregate,Aggregate,another inventory,proximity only
+NZQ-M1003,NZA-1-1338,Mohaka Red Metal,101.95,Aggregate,Gravel,another inventory,proximity only
+NZQ-M1008,NZG-6-1072,"Okato Quarry, Stoney R",0.25,Aggregate,"Aggregate, Sand",another inventory,proximity only
+NZQ-M1009,NZG-6-2843,Oxenham's Quarry,0.61,Aggregate,Aggregate,another inventory,proximity only
+NZQ-M1009,NZA-1-1392,Uruti,214.93,Aggregate,Sandstone,another inventory,proximity only
+NZQ-M1009,NZA-1-2562,Unnamed quarry · 2562,329.1,Aggregate,Sandstone,another inventory,proximity only
+NZQ-M1009,NZA-1-2563,Unnamed quarry · 2563,334.77,Aggregate,Sandstone,another inventory,proximity only
+NZQ-M1010,NZA-2-2234,Unnamed quarry · 2234,44.52,Aggregate,Sandstone,another inventory,proximity only
+NZQ-M1012,NZG-6-2121,Te Rangiita Pit,424.06,Aggregate,Aggregate,another inventory,proximity only
+NZQ-M1014,NZA-1-1396,Te Rangi-ita,51.11,Aggregate,Gravel,another inventory,proximity only
+NZQ-M102,NZA-2-3317,Henry Creek,371.15,Aggregate,Gravel,another inventory,proximity only
+NZQ-M1021,NZG-6-2939,Joblin's Pit,125.17,Aggregate,Aggregate,another inventory,proximity only
+NZQ-M1022,NZA-1-1286,Esk River,242.91,Aggregate,Gravel,another inventory,proximity only
+NZQ-M1024,NZA-2-3432,Mangawhero River,31.47,Aggregate,Gravel,another inventory,proximity only
+NZQ-M1026,NZG-6-2876,Riverlea Quarry,136.34,Aggregate,Aggregate,another inventory,proximity only
+NZQ-M103,NZA-2-4542,Shotover River,22.64,Aggregate,Gravel,another inventory,proximity only
+NZQ-M103,NZA-2-4541,Shotover River,236.31,Aggregate,Gravel,another inventory,proximity only
+NZQ-M1047,NZA-2-1292,Taura 2,118.98,Aggregate,Andesite,another inventory,proximity only
+NZQ-M1047,NZG-6-2264,Railway Quarry,120.64,Aggregate,Aggregate,another inventory,proximity only
+NZQ-M1047,NZA-1-1291,Taura 1,452.81,Aggregate,Andesite,another inventory,proximity only
+NZQ-M105,NZA-1-373,Unnamed quarry · 373,167.61,Dimension stone,Gravel,another inventory,proximity only
+NZQ-M107,NZA-1-2463,Cook Clay (west pit),39.84,Gold,Clay,another inventory,proximity only
+NZQ-M107,NZA-1-304,Cook Clay (east pit),221.06,Gold,Clay,another inventory,proximity only
+NZQ-M1070,NZA-1-3631,Tangoio Lime Quarry,96.3,Limestone,Limestone,another inventory,proximity only
+NZQ-M1071,NZA-2-2982,Wiremu & Kaweora Roads,104.17,Aggregate,Gravel,another inventory,proximity only
+NZQ-M1072,NZG-6-2882,Rowan Quarry,27.84,Aggregate,Aggregate,another inventory,proximity only
+NZQ-M1072,NZA-2-2942,Unnamed quarry · 2942,91.47,Aggregate,Gravel,another inventory,proximity only
+NZQ-M1076,NZA-1-1345,Unnamed quarry · 1345,117.21,Aggregate,Gravel,another inventory,proximity only
+NZQ-M1076,NZA-1-2545,Unnamed quarry · 2545,416.39,Aggregate,Gravel,another inventory,proximity only
+NZQ-M1079,NZG-6-2931,Bristol Road Quarry,109.99,Aggregate,Aggregate,another inventory,proximity only
+NZQ-M108,NZA-2-3132,Te Anau Downs,36.29,Aggregate,Gravel,another inventory,proximity only
+NZQ-M1080,NZG-6-232,Waerengaokuri Quarry,0.45,Limestone,"Limestone, Aggregate",another inventory,proximity only
+NZQ-M1080,NZA-1-2024,Waerengaokuri,67.54,Limestone,Limestone,another inventory,proximity only
 NZQ-M1080,10022358,Waerengi-O-Kuri,177.16,Limestone,"Limestone, General",another inventory,proximity only
+NZQ-M1081,NZG-6-2815,Beard's Pit,0.12,Aggregate,Aggregate,another inventory,proximity only
+NZQ-M1093,NZA-2-2107,Unnamed quarry · 2107,48.48,Aggregate,Sandstone,another inventory,proximity only
+NZQ-M1094,NZG-6-2244,Berry's Quarry,0.53,Aggregate,Aggregate,another inventory,proximity only
+NZQ-M1095,NZG-6-2263,Barrett & Tawas Pit,98.86,Aggregate,Aggregate,another inventory,proximity only
+NZQ-M1095,NZG-6-2248,Waimarino County Pit,178.4,Aggregate,Aggregate,another inventory,proximity only
+NZQ-M1095,NZA-1-2377,Unnamed quarry · 2377,267.73,Aggregate,Gravel,another inventory,proximity only
+NZQ-M1097,NZA-2-2260,Unnamed quarry · 2260,23.24,Aggregate,Gravel,another inventory,proximity only
+NZQ-M1098,NZA-1-1344,Marsh Farm,270.54,Aggregate,Andesite,another inventory,proximity only
+NZQ-M1099,NZA-2-1349,Waipunga Quarry,72.38,Aggregate,Sandstone,another inventory,proximity only
+NZQ-M1100,NZG-6-2389,"Blucks Road Pit, Nuhaka",0.34,Aggregate,Aggregate,another inventory,proximity only
+NZQ-M1100,NZA-1-1350,Blucks Pit,179.58,Aggregate,Gravel,another inventory,proximity only
+NZQ-M1105,NZA-1-1409,Waerenga-O-Kuri,289.97,Aggregate,Limestone,another inventory,proximity only
+NZQ-M1109,NZG-6-3081,Hitchens Quarry,0.44,Aggregate,Aggregate,another inventory,proximity only
+NZQ-M1109,NZA-1-1412,Matokitoki,146.5,Aggregate,Gravel,another inventory,proximity only
+NZQ-M1109,NZG-6-3082,Aranui Quarry,430.37,Aggregate,Aggregate,another inventory,proximity only
+NZQ-M1111,NZA-1-1431,Tapuwae,113.72,Aggregate,Sandstone,another inventory,proximity only
+NZQ-M1116,NZA-2-2261,Unnamed quarry · 2261,213.19,Aggregate,Gravel,another inventory,proximity only
+NZQ-M1117,NZA-1-1300,Berry's Pit,179.53,Aggregate,Gravel,another inventory,proximity only
+NZQ-M1119,NZA-2-2981,Oanui River terrace,290.92,Aggregate,Gravel,another inventory,proximity only
+NZQ-M1120,NZA-1-2938,Unnamed quarry · 2938,483.41,Aggregate,Gravel,another inventory,proximity only
+NZQ-M1124,NZA-2-2111,Unnamed quarry · 2111,29.99,Aggregate,Gravel,another inventory,proximity only
+NZQ-M1124,NZG-6-2917,Fredrickson's Quarry,282.37,Aggregate,Aggregate,another inventory,proximity only
+NZQ-M1133,NZA-1-1414,Unnamed quarry · 1414,476.42,Aggregate,Andesite,another inventory,proximity only
+NZQ-M1135,NZA-1-2123,Unnamed quarry · 2123,142.26,Aggregate,Sandstone,another inventory,proximity only
+NZQ-M1143,NZA-2-2980,Wiremu Road,83.15,Aggregate,Andesite,another inventory,proximity only
+NZQ-M1143,NZA-2-1305,Wiremu Road,261.72,Aggregate,Andesite,another inventory,proximity only
+NZQ-M1144,NZA-2-1307,Toko (Vickers),178.78,Aggregate,Andesite,another inventory,proximity only
+NZQ-M1144,NZA-2-2406,Unnamed quarry · 2406,292.24,Aggregate,Gravel,another inventory,proximity only
+NZQ-M1147,NZG-6-2925,Everett Road Quarry,103.85,Aggregate,Aggregate,another inventory,proximity only
+NZQ-M1147,NZA-1-1352,Inglewood,172.6,Aggregate,Gravel,another inventory,proximity only
+NZQ-M115,NZA-2-4537,Lumber Box Creek,220.15,Aggregate,Gravel,another inventory,proximity only
+NZQ-M115,NZA-2-4538,Drift Bay Gravel Pit,281.88,Aggregate,Gravel,another inventory,proximity only
 NZQ-M1159,GIO-100000129356,Taharoa Mine,114.77,Iron,Iron ore,another inventory,proximity only
+NZQ-M1163,NZA-2-1518,Matahina,15.61,Aggregate,Ignimbrite,another inventory,proximity only
+NZQ-M1172,NZA-2-1440,Westminster (HFM),130.6,Aggregate,Sandstone,another inventory,proximity only
+NZQ-M118,NZA-1-354,Parkside,129.6,Limestone,Limestone,another inventory,proximity only
+NZQ-M1180,NZA-2-1474,Arapae,56.32,Aggregate,Sandstone,another inventory,proximity only
+NZQ-M1180,NZA-1-2550,Unnamed quarry · 2550,373.51,Aggregate,Sandstone,another inventory,proximity only
+NZQ-M1192,NZA-1-1521,Neals - Taharoa Quarry,411.03,Aggregate,Sandstone,another inventory,proximity only
 NZQ-M1192,ASI-1158,Taharoa iron ore mine,425.76,Aggregate,Iron Ore,another inventory,proximity only
+NZQ-M1194,NZA-2-5050,Tarawera Road Cut,484.68,Aggregate,Gravel,another inventory,proximity only
+NZQ-M120,NZA-1-361,Unnamed quarry · 361,98.26,Dimension stone,Limestone,another inventory,proximity only
 NZQ-M1203,10022353,Ongaroto,121.64,Aggregate,Perlite,another inventory,proximity only
+NZQ-M1203,NZA-1-1476,Cashmores,127.18,Aggregate,Rhyolite,another inventory,proximity only
+NZQ-M1207,NZA-1-1570,Tirau Sands,299.51,Aggregate,Sand,another inventory,proximity only
+NZQ-M121,NZA-1-266,Te Anau,40.15,Aggregate,Gravel,another inventory,proximity only
+NZQ-M1212,NZA-1-1577,Thornton Beach,303.3,Aggregate,Sand,another inventory,proximity only
+NZQ-M1217,NZA-2-2694,Puketarata Qu,171.62,Aggregate,Sandstone,another inventory,proximity only
 NZQ-M122,10022413,Middlemarch,323.52,Di,Diatomite,another inventory,proximity only
+NZQ-M1227,NZA-2-1478,Ngakuru (Mangatete Road),6.19,Aggregate,Limestone,another inventory,proximity only
+NZQ-M1228,NZA-2-1479,Rangitoto Rd Quarry,83.31,Aggregate,Sandstone,another inventory,proximity only
 NZQ-M123,IPP-NZL014,Harliwich Mine,33.35,Lignite,Coal,another inventory,proximity only
 NZQ-M123,GCO-5623,Harliwich Coal Mine,97.36,Lignite,Coal,another inventory,proximity only
+NZQ-M123,NZA-1-2175,Unnamed quarry · 2175,319.06,Lignite,Sand,another inventory,proximity only
+NZQ-M1230,NZG-6-2989,Moutohora Quarry,0.22,Aggregate,Aggregate,another inventory,proximity only
+NZQ-M1230,NZA-2-1481,FH - Moutohora Quarry,184.46,Aggregate,Sandstone,another inventory,proximity only
+NZQ-M1235,NZA-1-1580,Hinuera Natural Stone,116.28,Dimension stone,Ignimbrite,another inventory,proximity only
+NZQ-M1236,NZG-6-1069,Matata Sand Pit,381.98,Aggregate,"Aggregate, Sand",another inventory,proximity only
+NZQ-M124,NZA-1-275,Smylers Peak Quarry,49.97,Aggregate,Basalt,another inventory,proximity only
+NZQ-M1252,NZA-2-5033,McDonalds Lime (Hauturu),152.61,Limestone,Limestone,another inventory,proximity only
 NZQ-M1255,IPP-NZL028,Quarry in Ngakuru,224.96,Aggregate,Zeolites,another inventory,proximity only
+NZQ-M1255,NZA-1-1488,Ngakuru (Twist Road),424.79,Aggregate,Ignimbrite,another inventory,proximity only
+NZQ-M1258,NZA-2-2679,Karapiro Quarry,351.57,Aggregate,Sandstone,another inventory,proximity only
+NZQ-M1261,NZG-6-180,Hunter's Quarry,0.44,Pumice,Pumice,another inventory,proximity only
+NZQ-M1262,NZA-1-1533,Osterns,405.35,Aggregate,Sandstone,another inventory,proximity only
+NZQ-M1263,NZA-1-1531,Hendersons,290.24,Aggregate,Rhyolite,another inventory,proximity only
+NZQ-M1264,NZA-1-1532,Reid's Road,311.71,Aggregate,Gravel,another inventory,proximity only
+NZQ-M128,NZA-1-507,Mackenzie Pass Rd borrow pit,4.06,Aggregate,Gravel,another inventory,proximity only
+NZQ-M128,NZG-6-4116,Haldon Road Pit,23.06,Aggregate,Aggregate,another inventory,proximity only
+NZQ-M1281,NZA-1-1598,Whitehall,107.91,Aggregate,Sandstone,another inventory,proximity only
+NZQ-M1283,NZA-2-2819,Karamu Lime Qu,72.0,Limestone,Limestone,another inventory,proximity only
+NZQ-M1283,NZA-1-1597,Unnamed quarry · 1597,135.93,Limestone,Limestone,another inventory,proximity only
+NZQ-M1284,NZG-6-165,Martin's Quarry,228.82,Pumice,"Pumice, Clay",another inventory,proximity only
+NZQ-M1284,NZA-2-2485,Camerons,303.75,Pumice,Gravel,another inventory,proximity only
+NZQ-M1285,NZG-6-1215,McDougall's Quarry,332.62,Aggregate,"Aggregate, Clay",another inventory,proximity only
 NZQ-M129,10022403,Hazelburn,221.14,Limestone,"Limestone, General",another inventory,proximity only
+NZQ-M129,NZA-2-2188,Unnamed quarry · 2188,252.53,Limestone,Limestone,another inventory,proximity only
+NZQ-M1296,NZA-2-3907,Kaingaroa Forest Quarry,324.54,Aggregate,Pumice,another inventory,proximity only
+NZQ-M1301,NZA-2-3646,Earthquake Flat,113.14,Aggregate,Gravel,another inventory,proximity only
+NZQ-M1301,NZA-1-3644,Unnamed quarry · 3644,427.36,Aggregate,Pumice,another inventory,proximity only
+NZQ-M1305,NZG-6-1073,Otamarakau Beach Pit,0.41,Aggregate,"Aggregate, Sand",another inventory,proximity only
+NZQ-M1308,NZG-6-2560,"Greenpark Quarry, Oropi",0.26,Aggregate,Aggregate,another inventory,proximity only
+NZQ-M131,NZA-1-508,MacKenzie Pass Road,10.84,Aggregate,Gravel,another inventory,proximity only
+NZQ-M1310,NZG-6-1122,Ruahihi Quarry,0.52,Aggregate,"Aggregate, Pumice",another inventory,proximity only
+NZQ-M1320,NZA-1-1453,Unnamed quarry · 1453,176.72,Aggregate,Sandstone,another inventory,proximity only
+NZQ-M1326,NZA-2-2790,Symond's Lime Qu,258.58,Limestone,Limestone,another inventory,proximity only
+NZQ-M1328,NZA-2-2807,Rawhiti Forest Quarry,431.03,Aggregate,Gravel,another inventory,proximity only
+NZQ-M1329,NZA-2-3649,Pokopoko Stream,115.46,Aggregate,Gravel,another inventory,proximity only
+NZQ-M1329,NZA-1-1606,Paengaroa Sands,432.49,Aggregate,Sand,another inventory,proximity only
 NZQ-M1329,NZQ-M1330,QMAP M1330 · pit working,478.11,Aggregate,Aggregate,within QMAP,proximity only
+NZQ-M1330,NZA-1-1606,Paengaroa Sands,45.68,Aggregate,Sand,another inventory,proximity only
+NZQ-M1332,NZG-6-2611,"Renner's Quarry, Pyes Pa",0.48,Aggregate,Aggregate,another inventory,proximity only
+NZQ-M1333,NZA-1-2678,Henry's Pit,85.05,Sand,Sand,another inventory,proximity only
+NZQ-M1334,NZA-2-1610,Whatawhata,267.41,Aggregate,Sandstone,another inventory,proximity only
+NZQ-M1340,NZA-2-1539,Ngutunui,109.72,Aggregate,Sandstone,another inventory,proximity only
+NZQ-M1345,NZG-6-2668,Murupara Quarry,0.46,Aggregate,Aggregate,another inventory,proximity only
+NZQ-M1349,NZA-2-2803,McCrea's,70.98,Aggregate,Pumice,another inventory,proximity only
+NZQ-M1351,NZA-1-1491,Unnamed quarry · 1491,103.51,Aggregate,Ignimbrite,another inventory,proximity only
+NZQ-M1353,NZA-2-2792,Te Kumi Limestone Qu,355.52,Limestone,Limestone,another inventory,proximity only
+NZQ-M1356,NZG-6-2754,"Okauia Quarry, Bartons Rd",0.07,Aggregate,Aggregate,another inventory,proximity only
+NZQ-M1356,NZA-1-1611,Matamata,392.39,Aggregate,Andesite,another inventory,proximity only
+NZQ-M1362,NZA-2-2491,Unnamed quarry · 2491,116.71,Aggregate,Ignimbrite,another inventory,proximity only
+NZQ-M1362,NZA-2-1545,Pukeatua,122.33,Aggregate,Sandstone,another inventory,proximity only
+NZQ-M1363,NZG-6-2650,Awakeri Quarry,0.58,Aggregate,Aggregate,another inventory,proximity only
+NZQ-M1363,NZA-1-1545,Awakeri,10.79,Aggregate,Sandstone,another inventory,proximity only
+NZQ-M1366,NZA-1-1454,Matawai,129.41,Aggregate,Sandstone,another inventory,proximity only
+NZQ-M1367,NZG-6-1123,Jack Shaw's Pit,0.56,Aggregate,"Aggregate, Pumice",another inventory,proximity only
+NZQ-M139,NZA-1-391,Camerons Pit,82.97,Aggregate,Sandstone,another inventory,proximity only
+NZQ-M139,NZA-2-4217,Cameron's Pit (Peebles),228.07,Aggregate,Sandstone,another inventory,proximity only
+NZQ-M1394,NZA-1-1456,Unnamed quarry · 1456,36.42,Aggregate,Sandstone,another inventory,proximity only
+NZQ-M1395,NZA-1-1457,Webb Road,178.34,Aggregate,Ignimbrite,another inventory,proximity only
+NZQ-M140,NZA-2-4220,Hilderthorpe,314.22,Aggregate,Gravel,another inventory,proximity only
+NZQ-M1401,NZA-2-2995,Te Anga (Ti's) Qu,63.95,Aggregate,Sandstone,another inventory,proximity only
+NZQ-M1402,NZA-2-2699,Okete (Nicholsons) Qu,150.35,Aggregate,Basalt,another inventory,proximity only
+NZQ-M1407,NZA-1-1613,Tauranga Quarries,120.29,Aggregate,Andesite,another inventory,proximity only
+NZQ-M1407,NZG-6-2600,Tauranga Quarries,212.45,Aggregate,Aggregate,another inventory,proximity only
+NZQ-M1407,NZG-6-2601,Winstones Lower Quarry,498.17,Aggregate,Aggregate,another inventory,proximity only
+NZQ-M141,NZA-2-395,Becks,269.31,Gold,Schist,another inventory,proximity only
+NZQ-M1414,NZA-2-2813,Bennett's Pit,111.44,Aggregate,Gravel,another inventory,proximity only
+NZQ-M1422,NZA-2-1496,Unnamed quarry · 1496,323.74,Aggregate,Rhyolite,another inventory,proximity only
+NZQ-M1424,NZA-2-1499,Ravensdown Quarry,102.23,Limestone,Limestone,another inventory,proximity only
+NZQ-M1426,NZA-2-1501,Mangare Quarry,272.67,Aggregate,Sandstone,another inventory,proximity only
+NZQ-M1427,NZA-2-2677,Tauwhare Qu,86.25,Aggregate,Sandstone,another inventory,proximity only
+NZQ-M1427,NZA-2-2678,Unnamed quarry · 2678,291.99,Aggregate,Sandstone,another inventory,proximity only
+NZQ-M1430,NZG-6-2605,Maketu Quarries,0.46,Aggregate,Aggregate,another inventory,proximity only
+NZQ-M1430,NZA-1-1623,Poplar Lane,178.51,Aggregate,Andesite,another inventory,proximity only
+NZQ-M1433,NZA-2-1550,Waiotahi White Pine Bush Quarry,114.33,Aggregate,Sandstone,another inventory,proximity only
+NZQ-M1436,NZA-1-2040,Unnamed quarry · 2040,27.91,Aggregate,Ignimbrite,another inventory,proximity only
+NZQ-M1436,NZA-2-1552,Bakkers,308.24,Aggregate,Pumice,another inventory,proximity only
+NZQ-M1436,NZG-6-1124,A. Bakker's Pumice Pit,453.66,Aggregate,"Aggregate, Pumice",another inventory,proximity only
+NZQ-M1441,NZA-2-2844,Whakamaru Forest Quarry,139.05,Aggregate,Rhyolite,another inventory,proximity only
+NZQ-M1443,NZA-2-1462,Unnamed quarry · 1462,202.07,Aggregate,Gravel,another inventory,proximity only
+NZQ-M1445,NZA-1-1506,Waotu,441.81,Aggregate,Sandstone,another inventory,proximity only
+NZQ-M1447,NZA-1-1507,Rotorua,264.59,Aggregate,Rhyolite,another inventory,proximity only
+NZQ-M1454,NZA-1-1627,Hyndmans,87.03,Aggregate,Sandstone,another inventory,proximity only
+NZQ-M146,NZA-2-4086,Cardrona River (Wanaka),154.36,Aggregate,Gravel,another inventory,proximity only
+NZQ-M146,NZA-1-4237,Unnamed quarry · 4237,414.93,Aggregate,Gravel,another inventory,proximity only
+NZQ-M1460,NZG-6-2625,McCoy's Sand Pit,0.41,Aggregate,Aggregate,another inventory,proximity only
+NZQ-M1466,NZA-1-2343,Unnamed quarry · 2343,81.06,Aggregate,Limestone,another inventory,proximity only
 NZQ-M1466,10106713,Huanui,180.1,Aggregate,"Limestone, General",another inventory,proximity only
+NZQ-M1477,NZG-6-2737,Te Kowhai Sand Pit,0.4,Aggregate,Aggregate,another inventory,proximity only
+NZQ-M1479,NZG-6-1062,Te Rapa Shingle Pit,0.65,Aggregate,"Aggregate, Sand",another inventory,proximity only
+NZQ-M1479,NZG-6-2734,Porter's Pit,443.49,Aggregate,Aggregate,another inventory,proximity only
+NZQ-M150,NZA-1-473,Frenchman's Gully Quarry,14.81,Limestone,Limestone,another inventory,proximity only
 NZQ-M150,10106722,Gordons Valley,256.35,Limestone,"Limestone, General",another inventory,proximity only
+NZQ-M1501,NZA-2-1634,Motumaoho,188.21,Aggregate,Sandstone,another inventory,proximity only
+NZQ-M1504,NZA-2-2407,Unnamed quarry · 2407,47.93,Aggregate,Gravel,another inventory,proximity only
+NZQ-M1504,NZG-6-2202,Kitney's Pit,193.87,Aggregate,Aggregate,another inventory,proximity only
+NZQ-M1505,NZA-1-1222,Gorringes,190.94,Aggregate,Gravel,another inventory,proximity only
+NZQ-M1507,NZA-1-5063,S of Te Ranga Road,83.06,Aggregate,Gravel,another inventory,proximity only
+NZQ-M1508,NZA-1-2043,Unnamed quarry · 2043,137.54,Aggregate,Limestone,another inventory,proximity only
+NZQ-M1508,NZA-1-2553,Unnamed quarry · 2553,160.86,Aggregate,Limestone,another inventory,proximity only
+NZQ-M1508,NZG-6-1158,Makakako Pit,207.68,Aggregate,"Aggregate, Limestone",another inventory,proximity only
+NZQ-M1508,NZG-6-1157,Loader's Pit,264.75,Aggregate,"Aggregate, Limestone",another inventory,proximity only
+NZQ-M1508,NZA-2-1226,Maxwell,403.51,Aggregate,Limestone,another inventory,proximity only
+NZQ-M1509,NZG-6-2099,Mickleson's Pit,0.46,Aggregate,Aggregate,another inventory,proximity only
+NZQ-M151,NZA-2-4013,Kellands Hill Road,73.63,Clay,Clay,another inventory,proximity only
+NZQ-M151,NZA-2-481,Bluestone,292.4,Clay,Basalt,another inventory,proximity only
+NZQ-M153,NZA-1-488,Taiko,113.36,Limestone,Limestone,another inventory,proximity only
 NZQ-M153,10022404,Sutherland,277.27,Limestone,"Limestone, General",another inventory,proximity only
+NZQ-M1540,NZA-2-2999,Mauku Falls Quarry,262.33,Aggregate,Basalt,another inventory,proximity only
+NZQ-M1542,NZA-2-2861,Bombay Quarry,110.09,Aggregate,Basalt,another inventory,proximity only
+NZQ-M1543,NZG-6-1471,Kauaeranga Valley Quarry,0.09,Aggregate,Aggregate,another inventory,proximity only
+NZQ-M1545,NZA-2-3523,Kakanui Lime Quarry,110.9,Limestone,Limestone,another inventory,proximity only
+NZQ-M1545,NZA-2-2294,Unnamed quarry · 2294,376.03,Limestone,Limestone,another inventory,proximity only
+NZQ-M1546,NZA-2-2139,Unnamed quarry · 2139,52.61,Limestone,Limestone,another inventory,proximity only
+NZQ-M1547,NZA-2-1773,Glorit,106.85,Silica sand,Sand,another inventory,proximity only
 NZQ-M1547,10022330,Glorit,328.53,Silica sand,"Silica, Quartz",another inventory,proximity only
+NZQ-M1549,NZA-2-4992,Colville Channel,418.91,Sand,Sand,another inventory,proximity only
+NZQ-M1551,NZA-2-4903,Rodney Limeworks (old),329.34,Limestone,Limestone,another inventory,proximity only
+NZQ-M1554,NZA-2-3470,Kawiti Ballast Pit,175.19,Aggregate,Basalt,another inventory,proximity only
+NZQ-M1564,NZG-6-1450,NZ Forest Service Quarry,0.48,Aggregate,Aggregate,another inventory,proximity only
 NZQ-M1565,NZQ-M1566,QMAP M1566 · mine closed,353.51,Gold,Gold,within QMAP,proximity only
+NZQ-M1566,NZG-6-1555,Moanataiari Stream Quarry,254.72,Gold,Aggregate,another inventory,proximity only
+NZQ-M1566,NZG-6-1495,Kuranui Quarry,255.29,Gold,Aggregate,another inventory,proximity only
 NZQ-M1566,NZQ-M1567,QMAP M1567 · mine closed,430.23,Gold,Gold,within QMAP,proximity only
 NZQ-M1567,10022338,Thames,328.47,Gold,Gold,another inventory,proximity only
+NZQ-M1568,NZG-6-1440,Julians Quarry,0.49,Aggregate,Aggregate,another inventory,proximity only
+NZQ-M1568,NZA-2-1717,Tairua,78.0,Aggregate,Andesite,another inventory,proximity only
+NZQ-M1569,NZA-1-1720,Drury,66.46,Aggregate,Sandstone,another inventory,proximity only
+NZQ-M157,NZA-1-489,Levels,272.84,Aggregate,Gravel,another inventory,proximity only
+NZQ-M1570,NZA-1-1777,Rodney,309.32,Limestone,Limestone,another inventory,proximity only
+NZQ-M1575,NZA-2-4991,Bensons Quarry,258.93,Aggregate,Andesite,another inventory,proximity only
+NZQ-M1576,NZA-2-3463,Karetu Quarry,224.83,Aggregate,Sandstone,another inventory,proximity only
+NZQ-M1577,NZA-2-1966,Unnamed quarry · 1966,79.49,Aggregate,Chert,another inventory,proximity only
+NZQ-M1578,NZA-1-1967,Lake Omapere South Quarry,104.52,Aggregate,Sandstone,another inventory,proximity only
+NZQ-M1593,NZG-6-183,Heard's Quarry,0.45,Pumice,Pumice,another inventory,proximity only
+NZQ-M1595,NZA-2-3021,Morgan's Quarry,179.2,Limestone,Limestone,another inventory,proximity only
+NZQ-M1596,NZA-2-3538,Reids Limeworks Quarry,356.91,Limestone,Limestone,another inventory,proximity only
+NZQ-M1597,NZA-2-3557,Rodger's Quarry,113.31,Aggregate,Sandstone,another inventory,proximity only
+NZQ-M1597,NZA-2-3560,Ashton Quarry,272.97,Aggregate,Sandstone,another inventory,proximity only
+NZQ-M1597,NZA-1-3556,Coxhead Creek Quarry,455.83,Aggregate,Sandstone,another inventory,proximity only
+NZQ-M1597,NZA-1-3555,Omaha Quarry,494.97,Aggregate,Sandstone,another inventory,proximity only
+NZQ-M1598,NZA-1-1779,Gubb's Quarry,207.06,Limestone,Limestone,another inventory,proximity only
+NZQ-M1599,NZA-2-2132,Te Hana Lime Co,21.24,Limestone,Limestone,another inventory,proximity only
+NZQ-M1599,NZA-1-2131,Unnamed quarry · 2131,135.93,Limestone,Limestone,another inventory,proximity only
+NZQ-M1601,NZA-1-2538,Blackbridge Quarry,226.35,Aggregate,Basalt,another inventory,proximity only
+NZQ-M1602,NZA-1-1975,Russell,60.86,Aggregate,Sandstone,another inventory,proximity only
+NZQ-M1603,NZA-1-4766,Unnamed quarry · 4766,260.33,Aggregate,Chert,another inventory,proximity only
 NZQ-M1604,10022324,Maungaparerua,392.7,Clay,Brick Clay,another inventory,proximity only
+NZQ-M1604,NZA-1-4767,Maungaparerua Pit,495.2,Clay,Clay,another inventory,proximity only
+NZQ-M1605,NZA-2-1985,Rangitane,171.34,Aggregate,Sandstone,another inventory,proximity only
+NZQ-M1605,NZA-2-1986,Unnamed quarry · 1986,177.48,Aggregate,Sandstone,another inventory,proximity only
+NZQ-M1609,NZA-1-1643,Pukemiro,157.53,Aggregate,Sandstone,another inventory,proximity only
+NZQ-M1612,NZA-4-1723,Hunua,191.8,Aggregate,Sandstone,another inventory,proximity only
+NZQ-M1613,NZG-6-1364,Wharekawa Pit,0.23,Aggregate,Aggregate,another inventory,proximity only
+NZQ-M1613,NZG-6-1493,Kaiaua Shingle Pit,79.78,Aggregate,Aggregate,another inventory,proximity only
+NZQ-M1613,NZA-2-1726,Kaiaua,221.28,Aggregate,Sand,another inventory,proximity only
+NZQ-M1613,NZA-2-1725,Kaiaua,461.35,Aggregate,Sand,another inventory,proximity only
+NZQ-M1615,NZG-6-1512,Tairua Quarry B,0.55,Aggregate,Aggregate,another inventory,proximity only
+NZQ-M1615,NZG-6-1509,Tairua Quarry A,373.61,Aggregate,Aggregate,another inventory,proximity only
+NZQ-M1616,NZA-2-5023,Shaw's Quarry,45.61,Aggregate,Sandstone,another inventory,proximity only
+NZQ-M1617,NZG-6-1869,Craig-Downer Quarry,0.35,Aggregate,Aggregate,another inventory,proximity only
+NZQ-M1617,NZA-2-5030,Puhinui Scoria Quarry,310.24,Aggregate,Scoria,another inventory,proximity only
+NZQ-M1618,NZA-2-3550,Bremner's Quarry,55.7,Limestone,Limestone,another inventory,proximity only
+NZQ-M1618,NZA-1-2496,Unnamed quarry · 2496,82.05,Limestone,Limestone,another inventory,proximity only
+NZQ-M1618,NZA-1-1781,Port Albert,262.78,Limestone,Limestone,another inventory,proximity only
+NZQ-M1618,NZA-2-2500,Unnamed quarry · 2500,455.96,Limestone,Limestone,another inventory,proximity only
+NZQ-M1619,NZA-1-1783,Matakana,94.74,Aggregate,Sandstone,another inventory,proximity only
+NZQ-M1620,NZA-1-1782,Whangaripo,130.76,Aggregate,Sandstone,another inventory,proximity only
+NZQ-M1621,NZA-1-1784,Millbrook,169.31,Aggregate,Sandstone,another inventory,proximity only
+NZQ-M1622,NZA-2-3543,"Y & M Quarry, Wellsford",92.11,Limestone,Limestone,another inventory,proximity only
+NZQ-M1623,NZA-2-3555,Millbrook Quarry,99.01,Aggregate,Sandstone,another inventory,proximity only
+NZQ-M1624,NZA-1-1995,Kaeo,70.63,Aggregate,Sandstone,another inventory,proximity only
+NZQ-M1624,NZA-1-4720,Blue Rock Quarry,183.46,Aggregate,Sandstone,another inventory,proximity only
+NZQ-M1625,NZA-1-1998,Matauri Bay,59.32,Clay,Clay,another inventory,proximity only
 NZQ-M1625,IPP-NZL008,Matauri Bay Mine,106.24,Clay,Clay,another inventory,proximity only
 NZQ-M1625,10022323,Te Pene,224.29,Clay,Brick Clay,another inventory,proximity only
+NZQ-M1635,NZA-1-1646,Tauhei,127.05,Aggregate,Sandstone,another inventory,proximity only
+NZQ-M1637,NZA-2-5031,Wiri Scoria Quarry,104.28,Aggregate,Scoria,another inventory,proximity only
+NZQ-M1637,NZG-6-1856,Downer's Wiri Quarry,316.65,Aggregate,Aggregate,another inventory,proximity only
+NZQ-M1638,NZA-1-1731,Ellets,68.22,Aggregate,Basalt,another inventory,proximity only
+NZQ-M1639,NZA-2-3497,"Goat Hill Quarry, Huia",105.23,Aggregate,Sandstone,another inventory,proximity only
+NZQ-M1640,NZA-2-1733,Selfs,34.25,Aggregate,Basalt,another inventory,proximity only
+NZQ-M1641,NZA-2-5027,Ihumatao (Airport) Quarry,35.25,Aggregate,Basalt,another inventory,proximity only
+NZQ-M1641,NZA-2-5026,Pukeiti Scoria Pit,411.66,Aggregate,Scoria,another inventory,proximity only
+NZQ-M1642,NZA-1-1786,Unnamed quarry · 1786,38.93,Aggregate,Basalt,another inventory,proximity only
+NZQ-M1643,NZA-2-3546,Borrow's Farmers Lime Qu,87.28,Limestone,Limestone,another inventory,proximity only
+NZQ-M1646,NZA-2-3020,Silver Hill Quarry,53.59,Aggregate,Limestone,another inventory,proximity only
+NZQ-M1646,NZA-2-3019,Foster's Quarry,420.74,Aggregate,Limestone,another inventory,proximity only
+NZQ-M1647,NZA-2-3017,Ward's Borrows No 2 Qu,55.67,Limestone,Limestone,another inventory,proximity only
+NZQ-M1647,NZA-2-3018,Te Hana Road Quarry,313.73,Limestone,Limestone,another inventory,proximity only
 NZQ-M1655,GCO-1443,Awaroa Coal Mine,373.77,Coal,Coal,another inventory,proximity only
+NZQ-M1656,NZA-1-1647,Huntly (Gleeson),91.8,Aggregate,Sandstone,another inventory,proximity only
+NZQ-M1659,NZG-6-951,Eddow's Clay Pit,0.36,Clay,Clay,another inventory,proximity only
+NZQ-M1659,NZA-1-2297,Eddow's Clay Pit,466.18,Clay,Clay,another inventory,proximity only
+NZQ-M166,NZA-2-4017,Tengawai R (Hammonds Rd),143.14,Aggregate,Gravel,another inventory,proximity only
+NZQ-M1660,NZA-2-5029,Prangley's Scoria Pit,40.31,Aggregate,Scoria,another inventory,proximity only
+NZQ-M1661,NZG-6-1867,Smith's (new) Quarry,0.54,Aggregate,Aggregate,another inventory,proximity only
+NZQ-M1662,NZG-6-1897,Smith's Quarry,0.54,Aggregate,Aggregate,another inventory,proximity only
+NZQ-M1662,NZG-6-1896,Mt Gabriel Quarries,291.58,Aggregate,Aggregate,another inventory,proximity only
+NZQ-M1663,NZA-2-4984,Old Puketutu Quarry,342.11,Aggregate,Basalt,another inventory,proximity only
+NZQ-M1663,NZA-2-4985,Puketutu Island Quarry,383.08,Aggregate,Basalt,another inventory,proximity only
+NZQ-M1663,NZA-1-4983,Unnamed quarry · 4983,396.73,Aggregate,Basalt,another inventory,proximity only
+NZQ-M1663,NZA-2-4987,Unnamed quarry · 4987,433.57,Aggregate,Basalt,another inventory,proximity only
+NZQ-M1664,NZG-6-1549,White's Quarry,0.25,Aggregate,Aggregate,another inventory,proximity only
+NZQ-M1664,NZA-1-1735,Whenuakite,355.73,Aggregate,Andesite,another inventory,proximity only
+NZQ-M1666,NZA-1-2132,Unnamed quarry · 2132,9.81,Limestone,Limestone,another inventory,proximity only
+NZQ-M1666,NZA-1-2533,Unnamed quarry · 2533,373.06,Limestone,Limestone,another inventory,proximity only
+NZQ-M1670,NZA-2-3553,Heywood's Quarry,68.3,Aggregate,Sandstone,another inventory,proximity only
+NZQ-M1670,NZA-1-1806,Lake Road,270.83,Aggregate,Sandstone,another inventory,proximity only
+NZQ-M1676,NZA-1-1654,Tregoweth Lane,261.76,Aggregate,Sandstone,another inventory,proximity only
+NZQ-M1677,NZG-6-936,Little Muddy Creek Pit,0.34,Clay,Clay,another inventory,proximity only
+NZQ-M1678,NZG-6-1872,East Tamaki Quarry,0.48,Aggregate,Aggregate,another inventory,proximity only
+NZQ-M1679,NZA-2-5024,Mangere Domain Scoria Pit,28.91,Aggregate,Scoria,another inventory,proximity only
+NZQ-M1679,NZA-2-5025,Taylor Road Quarry,423.74,Aggregate,Basalt,another inventory,proximity only
+NZQ-M168,NZA-2-504,Unnamed quarry · 504,45.8,Aggregate,Gravel,another inventory,proximity only
+NZQ-M168,NZA-1-2187,Unnamed quarry · 2187,387.42,Aggregate,Gravel,another inventory,proximity only
+NZQ-M1680,NZA-1-1738,Whitford,169.48,Aggregate,Sandstone,another inventory,proximity only
+NZQ-M1681,NZA-1-2298,Kawakawa Bay,49.44,Aggregate,Sandstone,another inventory,proximity only
+NZQ-M1682,NZA-2-3567,Green Mount Quarry,288.52,Aggregate,Basalt,another inventory,proximity only
+NZQ-M1683,NZA-2-1809,Unnamed quarry · 1809,110.98,Limestone,Limestone,another inventory,proximity only
+NZQ-M1684,NZA-2-2672,Jeffery's Quarry,0.56,Limestone,Limestone,another inventory,proximity only
+NZQ-M1685,NZA-1-1826,Mooney Road,138.22,Limestone,Limestone,another inventory,proximity only
+NZQ-M1686,NZA-1-1827,Farm Quarry,146.05,Limestone,Limestone,another inventory,proximity only
+NZQ-M1687,NZA-2-1844,Hoyles Quarry,199.88,Limestone,Limestone,another inventory,proximity only
+NZQ-M1688,NZG-6-86,Fretwells Sand Pit,0.17,Sand,Sand,another inventory,proximity only
+NZQ-M169,NZA-1-2192,Unnamed quarry · 2192,38.2,Aggregate,Gravel,another inventory,proximity only
+NZQ-M1691,NZA-2-2496,Clay Bricks,221.92,Clay,Sandstone,another inventory,proximity only
+NZQ-M1691,NZA-2-2495,Tregoweth Lane,347.02,Clay,Sandstone,another inventory,proximity only
 NZQ-M1691,10022342,Huntly,494.28,Clay,Kaolin,another inventory,proximity only
 NZQ-M1694,WQC-1041,Renown,492.18,Coal,Coal,another inventory,proximity only
+NZQ-M1695,NZG-6-1387,McNaulty's Quarry,0.49,Aggregate,Aggregate,another inventory,proximity only
+NZQ-M1695,NZG-6-1385,Mt Richmond Scoria Pit,158.58,Aggregate,Aggregate,another inventory,proximity only
+NZQ-M1696,NZG-6-1582,Cryers Road Quarry,0.38,Aggregate,Aggregate,another inventory,proximity only
+NZQ-M1697,NZA-1-1739,Karamuramu Island,68.06,Aggregate,Chert,another inventory,proximity only
+NZQ-M1698,NZG-6-976,Godley Road Clay Pit,0.38,Clay,Clay,another inventory,proximity only
+NZQ-M1699,NZG-6-1865,Neilson Road Quarry,0.38,Aggregate,Aggregate,another inventory,proximity only
+NZQ-M1699,NZG-6-1884,Mt Smart Quarries,423.93,Aggregate,Aggregate,another inventory,proximity only
+NZQ-M170,NZA-1-4555,"Boiler Flat, Makarora R",101.73,Aggregate,Gravel,another inventory,proximity only
+NZQ-M1700,NZG-6-957,Kaurilands Pit,0.58,Clay,Clay,another inventory,proximity only
+NZQ-M1704,NZA-1-1850,Brynderwyn,193.55,Aggregate,Sandstone,another inventory,proximity only
+NZQ-M1705,NZA-1-1853,Whitcombe Road,341.81,Limestone,Limestone,another inventory,proximity only
+NZQ-M1706,NZA-1-1869,Dreadon,7.07,Limestone,Limestone,another inventory,proximity only
+NZQ-M1706,NZA-1-2053,Unnamed quarry · 2053,138.58,Limestone,Limestone,another inventory,proximity only
+NZQ-M1706,NZA-1-2433,Unnamed quarry · 2433,287.58,Limestone,Limestone,another inventory,proximity only
+NZQ-M1710,NZA-2-2700,Old Waikaretu Lime Quarry,71.72,Limestone,Limestone,another inventory,proximity only
+NZQ-M1710,NZA-2-1664,Waikaretu Lime Quarry,422.74,Limestone,Limestone,another inventory,proximity only
+NZQ-M1713,NZG-6-1862,Mt Roskill BC Quarry,0.34,Aggregate,Aggregate,another inventory,proximity only
+NZQ-M1713,NZA-2-1741,Winstone Three Kings,267.55,Aggregate,Basalt,another inventory,proximity only
+NZQ-M1713,NZG-6-1407,Smallfield Rd Quarry,283.25,Aggregate,Aggregate,another inventory,proximity only
+NZQ-M1714,NZG-6-1849,Ferndale Road Quarry,0.65,Aggregate,Aggregate,another inventory,proximity only
+NZQ-M1714,NZG-6-1860,Ellerslie Quarry,249.62,Aggregate,Aggregate,another inventory,proximity only
+NZQ-M1714,NZG-6-1396,Leonard Road Quarry,350.44,Aggregate,Aggregate,another inventory,proximity only
+NZQ-M1715,NZG-6-1892,Hunter's Quarry,0.53,Aggregate,Aggregate,another inventory,proximity only
+NZQ-M1715,NZA-2-1741,Winstone Three Kings,305.62,Aggregate,Basalt,another inventory,proximity only
+NZQ-M1715,NZG-6-1407,Smallfield Rd Quarry,495.02,Aggregate,Aggregate,another inventory,proximity only
+NZQ-M1716,NZA-1-1741,Beachlands,129.61,Aggregate,Sandstone,another inventory,proximity only
+NZQ-M1717,NZA-2-3068,Tokatoka-Mangapai Rd Qu,46.38,Limestone,Limestone,another inventory,proximity only
+NZQ-M1719,NZA-1-1882,Millbrook Road,21.06,Aggregate,Sandstone,another inventory,proximity only
+NZQ-M1720,NZA-2-2136,Unnamed quarry · 2136,66.71,Limestone,Limestone,another inventory,proximity only
+NZQ-M1720,NZA-1-1885,Unnamed quarry · 1885,253.52,Limestone,Limestone,another inventory,proximity only
+NZQ-M1720,NZA-1-1884,Unnamed quarry · 1884,366.28,Limestone,Limestone,another inventory,proximity only
+NZQ-M1721,NZA-1-1887,Greenleaf,126.21,Limestone,Limestone,another inventory,proximity only
 NZQ-M1721,10106709,Turiwiri,259.3,Limestone,"Limestone, General",another inventory,proximity only
+NZQ-M1722,NZA-1-1888,Turiwiri,256.2,Aggregate,Basalt,another inventory,proximity only
+NZQ-M1723,NZA-2-2701,Waikaretu Quarry,134.53,Aggregate,Basalt,another inventory,proximity only
+NZQ-M1723,NZA-1-2046,Unnamed quarry · 2046,267.44,Aggregate,Basalt,another inventory,proximity only
 NZQ-M1725,ASI-1152,Huntly East underground mine,329.74,Coal,Coal,another inventory,proximity only
 NZQ-M1725,GCO-5624,Huntly East Coal Mine,442.4,Coal,Coal,another inventory,proximity only
+NZQ-M1728,NZA-1-1665,Tahuna,68.28,Aggregate,Sandstone,another inventory,proximity only
+NZQ-M1728,NZA-1-2047,Unnamed quarry · 2047,271.72,Aggregate,Sandstone,another inventory,proximity only
+NZQ-M1729,NZG-6-943,Sabulite Road Pit,0.48,Clay,Clay,another inventory,proximity only
+NZQ-M1730,NZG-6-1426,Adams Landscapes Scor.Pit,0.13,Aggregate,Aggregate,another inventory,proximity only
+NZQ-M1730,NZA-2-3566,Mt Wellington Scoria Pit,454.99,Aggregate,Basalt,another inventory,proximity only
+NZQ-M1731,NZG-6-1870,J J Craig Quarry,0.39,Aggregate,Aggregate,another inventory,proximity only
+NZQ-M1732,NZA-2-5032,Pigeon Mt Quarry,87.07,Aggregate,Basalt,another inventory,proximity only
+NZQ-M1733,NZG-6-1199,Lunn Avenue Quarry,0.12,Aggregate,"Aggregate, Dimension stone",another inventory,proximity only
+NZQ-M1734,NZA-1-1742,Whitianga,157.84,Aggregate,Andesite,another inventory,proximity only
+NZQ-M1735,NZA-4-1890,Mountfield,125.77,Aggregate,Sandstone,another inventory,proximity only
+NZQ-M1735,NZA-2-2721,Allison's Quarry,130.66,Aggregate,Sandstone,another inventory,proximity only
+NZQ-M1735,NZA-1-1892,Mountfield,489.74,Aggregate,Sandstone,another inventory,proximity only
+NZQ-M1736,NZA-2-2722,Flygers Road Quarry,426.15,Aggregate,Sandstone,another inventory,proximity only
+NZQ-M1738,NZA-1-1901,Unnamed quarry · 1901,233.7,Aggregate,Sandstone,another inventory,proximity only
+NZQ-M1739,NZA-1-1902,Mata,132.33,Limestone,Limestone,another inventory,proximity only
+NZQ-M1743,NZG-6-1584,Tahuna Quarry,0.57,Aggregate,Aggregate,another inventory,proximity only
 NZQ-M1745,10022340,Karangahake,424.76,Gold,Gold,another inventory,proximity only
+NZQ-M1746,NZA-1-2485,Unnamed quarry · 2485,270.28,Aggregate,Gravel,another inventory,proximity only
+NZQ-M1747,NZG-6-907,Hahei Clay Pit,0.51,Clay,Clay,another inventory,proximity only
+NZQ-M1748,NZA-2-1744,Waitakere Quarry,161.17,Aggregate,Basalt,another inventory,proximity only
+NZQ-M1748,NZA-2-3503,Bethels Road Quarry,192.04,Aggregate,Basalt,another inventory,proximity only
+NZQ-M1749,NZG-6-1857,Crossfield Road Quarries,0.23,Aggregate,Aggregate,another inventory,proximity only
+NZQ-M1750,NZA-2-3502,Duck's Brothers Quarry,93.51,Aggregate,Sandstone,another inventory,proximity only
+NZQ-M1750,NZA-2-3500,Duck Bros Quarry No 2,277.88,Aggregate,Sandstone,another inventory,proximity only
+NZQ-M1750,NZA-2-3501,Duffy's Road Quarry,455.72,Aggregate,Basalt,another inventory,proximity only
+NZQ-M1752,NZA-2-3506,Motutara Quarry,22.58,Aggregate,Sandstone,another inventory,proximity only
+NZQ-M1753,NZA-2-2757,Puwera Lime Quarry,92.07,Limestone,Limestone,another inventory,proximity only
+NZQ-M1754,NZA-2-4800,Wilson's Portland Quarry,249.52,Limestone,Limestone,another inventory,proximity only
+NZQ-M1756,NZA-1-1909,Paradise Quarry,338.81,Limestone,Sandstone,another inventory,proximity only
+NZQ-M1758,NZA-2-1913,Waikiekie,188.56,Aggregate,Sandstone,another inventory,proximity only
 NZQ-M1759,10022340,Karangahake,173.6,Gold,Gold,another inventory,proximity only
+NZQ-M1761,NZG-6-1412,"Browns Quarry, Waihi Bch",0.38,Aggregate,Aggregate,another inventory,proximity only
+NZQ-M1761,NZA-1-1677,Brown's Quarry,105.3,Aggregate,Andesite,another inventory,proximity only
+NZQ-M1763,NZA-2-2824,Taniwha Quarry,94.89,Aggregate,Sandstone,another inventory,proximity only
+NZQ-M1765,NZA-1-1749,Horopata Quarry,66.27,Aggregate,Chert,another inventory,proximity only
+NZQ-M1766,NZA-1-1750,Houghtons,285.18,Aggregate,Sand,another inventory,proximity only
+NZQ-M1768,NZA-2-1752,Unnamed quarry · 1752,95.18,Sand,Sand,another inventory,proximity only
+NZQ-M1768,NZA-2-3507,"Quarry Road, Woodhill",263.63,Sand,Sand,another inventory,proximity only
+NZQ-M1768,NZA-2-4364,Unnamed quarry · 4364,273.17,Sand,Sand,another inventory,proximity only
+NZQ-M1768,NZA-2-4941,Urwin Road,383.48,Sand,Sand,another inventory,proximity only
+NZQ-M1769,NZA-1-2049,Unnamed quarry · 2049,136.13,Clay,Gravel,another inventory,proximity only
+NZQ-M1770,NZA-1-4951,Smale's Quarry,58.1,Aggregate,Basalt,another inventory,proximity only
+NZQ-M1770,NZA-2-4955,Birkenhead BC Quarry,178.5,Aggregate,Basalt,another inventory,proximity only
+NZQ-M1770,NZA-2-4956,Takapuna CC Quarry,373.24,Aggregate,Basalt,another inventory,proximity only
+NZQ-M1771,NZA-1-1914,Otaika,414.91,Aggregate,Sandstone,another inventory,proximity only
+NZQ-M1772,NZA-2-2729,Edward's Quarry,72.33,Aggregate,Sandstone,another inventory,proximity only
+NZQ-M1773,NZA-1-2149,Waikare Quarry,480.25,Aggregate,Sandstone,another inventory,proximity only
+NZQ-M1775,NZA-2-3090,Titoki Bridge Quarry,104.68,Aggregate,Basalt,another inventory,proximity only
+NZQ-M1775,NZA-1-1917,Houto,448.55,Aggregate,Basalt,another inventory,proximity only
+NZQ-M1776,NZA-2-2728,Mt Tiger Quarry,331.16,Aggregate,Sandstone,another inventory,proximity only
 NZQ-M1777,COM01350.00,Waihi,89.1,Gold,Gold,another inventory,proximity only
 NZQ-M1777,10022341,Waihi,151.82,Gold,Gold,another inventory,proximity only
 NZQ-M1777,IPP-NZL026,Martha Underground Mine (Waihi Operation),381.64,Gold,"Gold, Silver",another inventory,proximity only
 NZQ-M1777,ASI-1156,Mine at Waihi,484.4,Gold,Gold,another inventory,proximity only
 NZQ-M1777,ASI-1161,Mine at Waihi,484.4,Gold,Silver,another inventory,proximity only
+NZQ-M1778,NZA-2-2138,Unnamed quarry · 2138,159.05,Aggregate,Andesite,another inventory,proximity only
 NZQ-M1780,10022339,Golden Cross,414.41,Gold,Gold,another inventory,proximity only
 NZQ-M1781,10106710,Waikato North Head,274.02,Iron,Iron,another inventory,proximity only
+NZQ-M1782,NZG-6-902,Port Waikato Pit,0.38,Clay,Clay,another inventory,proximity only
+NZQ-M1784,NZA-2-5001,Hauraki Mines,216.02,Gold,Andesite,another inventory,proximity only
+NZQ-M1784,NZA-2-5000,Hauraki Mine Tip,264.74,Gold,Andesite,another inventory,proximity only
+NZQ-M1786,NZA-2-3509,Lyon's Sand Pit,78.66,Sand,Sand,another inventory,proximity only
+NZQ-M1786,NZA-2-2574,Unnamed quarry · 2574,266.15,Sand,Sand,another inventory,proximity only
+NZQ-M1789,NZA-1-1924,Kara,448.4,Aggregate,Sandstone,another inventory,proximity only
+NZQ-M1790,NZA-1-2362,Unnamed quarry · 2362,191.46,Aggregate,Chert,another inventory,proximity only
+NZQ-M1791,NZA-1-1927,Kamo Scoria,244.58,Aggregate,Scoria,another inventory,proximity only
+NZQ-M1793,NZA-1-2143,Fergusons Road,107.32,Aggregate,Basalt,another inventory,proximity only
+NZQ-M1794,NZA-1-2308,Drakes Quarry,79.02,Aggregate,Basalt,another inventory,proximity only
+NZQ-M1797,NZA-1-1693,Unnamed quarry · 1693,177.25,Aggregate,Sandstone,another inventory,proximity only
 NZQ-M1798,10022335,Mercer,248.85,Sand,"Silica, Quartz",another inventory,proximity only
+NZQ-M18,NZA-2-3296,Forest Hill Lime Quarry,77.57,Limestone,Limestone,another inventory,proximity only
+NZQ-M180,NZA-1-517,Geraldine,138.38,Limestone,Limestone,another inventory,proximity only
+NZQ-M1801,NZA-1-2054,Denzies Quarry,284.37,Aggregate,Andesite,another inventory,proximity only
+NZQ-M1801,NZA-1-1758,Whangapoua,391.66,Aggregate,Andesite,another inventory,proximity only
+NZQ-M1802,NZA-2-3513,Coatesville Quarry,151.62,Aggregate,Limestone,another inventory,proximity only
+NZQ-M1802,NZA-2-1760,Coatesville,342.65,Aggregate,Sandstone,another inventory,proximity only
+NZQ-M1803,NZA-2-2052,Blackbridge Lime Quarry,413.78,Limestone,Limestone,another inventory,proximity only
+NZQ-M1804,NZA-2-3013,Colville Lime Quarry,49.45,Limestone,Limestone,another inventory,proximity only
+NZQ-M1804,NZA-2-4999,Branch Creek,282.25,Limestone,Limestone,another inventory,proximity only
 NZQ-M1805,10022331,Dairy Flat,347.17,Limestone,"Limestone, General",another inventory,proximity only
+NZQ-M1805,NZA-1-3517,Bevan's (Redvale) Lime Co,475.16,Limestone,Limestone,another inventory,proximity only
+NZQ-M1807,NZA-1-2056,Unnamed quarry · 2056,163.33,Limestone,Limestone,another inventory,proximity only
+NZQ-M1807,NZA-1-1930,Rarewa,200.42,Limestone,Limestone,another inventory,proximity only
+NZQ-M1808,NZA-1-2144,Unnamed quarry · 2144,19.08,Aggregate,Basalt,another inventory,proximity only
+NZQ-M1809,NZA-1-2730,Thomas No 2 Quarry,23.69,Aggregate,Sandstone,another inventory,proximity only
+NZQ-M1810,NZA-2-3465,Smiths Quarry,107.08,Aggregate,Gravel,another inventory,proximity only
+NZQ-M1811,NZA-2-3466,Parkins Quarry,271.36,Aggregate,Sandstone,another inventory,proximity only
+NZQ-M1813,NZA-1-1695,Smythes,149.02,Aggregate,Sandstone,another inventory,proximity only
+NZQ-M1814,NZA-2-1697,Tuakau,143.79,Aggregate,Sandstone,another inventory,proximity only
+NZQ-M1815,NZA-1-1697,Pukekawa,254.69,Aggregate,Basalt,another inventory,proximity only
+NZQ-M1817,NZG-6-1526,Tetley's Quarry,0.44,Aggregate,Aggregate,another inventory,proximity only
+NZQ-M1817,NZA-1-1699,Smythes,83.01,Aggregate,Sandstone,another inventory,proximity only
+NZQ-M1818,NZA-2-1701,Puni Sand (Elbow Road),217.73,Aggregate,Sand,another inventory,proximity only
+NZQ-M1820,NZA-2-4930,Bayes' Lime Works,150.97,Limestone,Limestone,another inventory,proximity only
+NZQ-M1822,NZA-2-4927,Redvale Waitoki Lime,282.69,Limestone,Limestone,another inventory,proximity only
+NZQ-M1822,NZA-2-4928,Waitoki Limeworks (old),340.67,Limestone,Limestone,another inventory,proximity only
+NZQ-M1822,NZA-2-4929,Hawkes' Quarry,477.37,Limestone,Sandstone,another inventory,proximity only
+NZQ-M1823,NZA-2-2575,Unnamed quarry · 2575,55.81,Aggregate,Sandstone,another inventory,proximity only
+NZQ-M1824,NZA-2-1767,Kings Quarry,14.01,Aggregate,Sandstone,another inventory,proximity only
+NZQ-M1825,NZA-1-1950,Piccadilly Quarry,99.57,Aggregate,Basalt,another inventory,proximity only
+NZQ-M1827,NZA-2-3461,Puhipuhi Quarry,132.19,Aggregate,Sandstone,another inventory,proximity only
+NZQ-M1828,NZA-2-3467,Russell State Forest Qu,231.48,Aggregate,Basalt,another inventory,proximity only
+NZQ-M1828,NZA-1-2318,Unnamed quarry · 2318,296.24,Aggregate,Sandstone,another inventory,proximity only
+NZQ-M1828,NZA-2-3468,Unnamed quarry · 3468,380.71,Aggregate,Sandstone,another inventory,proximity only
 NZQ-M1828,NZQ-M1829,QMAP M1829 · pit closed,490.32,Aggregate,Clay,within QMAP,proximity only
+NZQ-M1829,NZA-1-2318,Unnamed quarry · 2318,372.9,Clay,Sandstone,another inventory,proximity only
+NZQ-M1829,NZA-2-3467,Russell State Forest Qu,410.47,Clay,Basalt,another inventory,proximity only
+NZQ-M1830,NZA-1-1958,Smith Road,48.49,Limestone,Scoria,another inventory,proximity only
 NZQ-M1830,10022326,Pokapu,249.73,Limestone,"Limestone, General",another inventory,proximity only
+NZQ-M1831,NZA-2-2850,Roose Industries,176.78,Aggregate,Sand,another inventory,proximity only
+NZQ-M1831,NZA-2-2849,Koheroa Road,246.58,Aggregate,Sand,another inventory,proximity only
 NZQ-M1832,10022336,Kopuku,190.15,Coal,Kaolin,another inventory,proximity only
+NZQ-M1833,NZA-1-1706,Ridge Road,204.1,Aggregate,Basalt,another inventory,proximity only
+NZQ-M1835,NZA-1-1708,Pokeno,142.13,Aggregate,Sandstone,another inventory,proximity only
+NZQ-M1836,NZG-6-1485,Matatoki Quarry,0.35,Aggregate,Aggregate,another inventory,proximity only
+NZQ-M1836,NZA-1-1709,Matatoki,142.4,Aggregate,Andesite,another inventory,proximity only
+NZQ-M1838,NZA-1-1769,Flat Top,96.18,Aggregate,Basalt,another inventory,proximity only
+NZQ-M1839,NZA-2-1771,Greigs,69.42,Limestone,Limestone,another inventory,proximity only
+NZQ-M1840,NZA-2-4934,Jordan's Silica Pit,31.74,Silica sand,Sand,another inventory,proximity only
+NZQ-M1848,NZG-6-2742,Perry's Quarry,0.2,Aggregate,Aggregate,another inventory,proximity only
+NZQ-M1848,NZA-1-1637,Waingaro,166.82,Aggregate,Sandstone,another inventory,proximity only
+NZQ-M185,NZA-2-4559,Haast River,109.46,Aggregate,Gravel,another inventory,proximity only
+NZQ-M185,NZA-1-534,Unnamed quarry · 534,494.88,Aggregate,Gravel,another inventory,proximity only
+NZQ-M186,NZA-1-536,Ealing-Montalto Road Pit Quarry,29.55,Aggregate,Gravel,another inventory,proximity only
+NZQ-M188,NZA-2-4007,Coopers Creek,174.66,Aggregate,Gravel,another inventory,proximity only
+NZQ-M193,NZA-2-4000,Hinds River (SH 1 Bridge),72.6,Aggregate,Gravel,another inventory,proximity only
+NZQ-M196,NZA-1-5144,MP 41668,276.63,Riprap,Gravel,another inventory,proximity only
+NZQ-M196,NZA-1-543,Snapshot Quarry,294.43,Riprap,Gravel,another inventory,proximity only
+NZQ-M197,NZA-1-4002,Orari R (SH 1 Bridge),139.29,Aggregate,Gravel,another inventory,proximity only
+NZQ-M2,NZA-2-3356,Warnock Road Quarry,26.69,Aggregate,Sandstone,another inventory,proximity only
 NZQ-M20,NZQ-M21,QMAP M21 · mine closed,447.16,Gold,Gold,within QMAP,proximity only
+NZQ-M200,NZA-2-4004,Surgrue's Pit,305.96,Aggregate,Gravel,another inventory,proximity only
+NZQ-M204,NZA-2-5090,Mackenzie Quarry,99.28,Limestone,Limestone,another inventory,proximity only
+NZQ-M206,NZA-2-4573,Hopkins River Quarry,311.84,Aggregate,Gravel,another inventory,proximity only
+NZQ-M207,NZA-2-519,Unnamed quarry · 519,122.91,Aggregate,Gravel,another inventory,proximity only
+NZQ-M207,NZA-2-520,Unnamed quarry · 520,310.0,Aggregate,Gravel,another inventory,proximity only
+NZQ-M214,NZA-2-529,CAN 49,268.25,Aggregate,Gravel,another inventory,proximity only
+NZQ-M216,NZA-2-5091,Kimbell Lime Quarry,151.81,Limestone,Limestone,another inventory,proximity only
+NZQ-M22,NZA-2-3299,Te Tipua Pit,69.62,Aggregate,Sand,another inventory,proximity only
+NZQ-M22,NZA-2-57,Te Tipua Pit,409.5,Aggregate,Gravel,another inventory,proximity only
+NZQ-M222,NZA-2-510,McRae 2,110.96,Aggregate,Gravel,another inventory,proximity only
+NZQ-M222,NZA-1-512,McRae,401.61,Aggregate,Gravel,another inventory,proximity only
+NZQ-M223,NZG-6-1032,Murphy's Pit,0.41,Clay,Clay,another inventory,proximity only
+NZQ-M223,NZA-1-511,Geraldine Lime Clay Pit,20.83,Clay,Limestone,another inventory,proximity only
+NZQ-M223,NZA-2-509,CAN 85 -Fir,310.57,Clay,Sandstone,another inventory,proximity only
+NZQ-M224,NZA-2-513,Unnamed quarry · 513,40.33,Sand,Limestone,another inventory,proximity only
+NZQ-M224,NZG-6-1077,Kakahu Pit,219.6,Sand,"Aggregate, Sand",another inventory,proximity only
+NZQ-M225,NZA-2-564,Paringa Pit,38.23,Riprap,Granite,another inventory,proximity only
+NZQ-M227,NZA-1-4564,Paringa River bridge,498.89,Aggregate,Gravel,another inventory,proximity only
+NZQ-M232,NZA-2-571,CAN 42,22.62,Aggregate,Gravel,another inventory,proximity only
+NZQ-M233,NZA-2-3972,Hydes Corner Pit,191.3,Aggregate,Gravel,another inventory,proximity only
+NZQ-M234,NZA-2-3961,Histen's Pit,45.75,Aggregate,Gravel,another inventory,proximity only
+NZQ-M234,NZA-2-3962,Histen's Pit,138.24,Aggregate,Gravel,another inventory,proximity only
+NZQ-M238,NZA-2-3996,Windemere Pit,91.92,Aggregate,Gravel,another inventory,proximity only
+NZQ-M241,NZA-2-3991,Grahams Road Pit,54.37,Aggregate,Gravel,another inventory,proximity only
+NZQ-M242,NZA-2-547,Okuru Quarry - WCRC,81.34,Riprap,Granite,another inventory,proximity only
+NZQ-M246,NZA-2-3999,Maronan Pit,32.9,Aggregate,Gravel,another inventory,proximity only
+NZQ-M247,NZA-1-550,Portable Crushing 3B,150.03,Aggregate,Gravel,another inventory,proximity only
+NZQ-M250,NZA-1-553,Unnamed quarry · 553,390.92,Aggregate,Gravel,another inventory,proximity only
+NZQ-M251,NZA-1-4557,Haast Beach,14.4,Aggregate,Gravel,another inventory,proximity only
+NZQ-M253,NZA-2-4514,Ashburton River,146.65,Aggregate,Gravel,another inventory,proximity only
+NZQ-M255,NZA-1-556,Bush Stream fan gravel pit,32.16,Aggregate,Gravel,another inventory,proximity only
+NZQ-M259,NZA-2-3980,Patterson's Pit,73.23,Aggregate,Gravel,another inventory,proximity only
+NZQ-M26,NZA-2-3388,Oreti River (Lochiel),124.48,Aggregate,Gravel,another inventory,proximity only
+NZQ-M26,NZA-2-3389,Oreti River (Duthies Bch),384.7,Aggregate,Gravel,another inventory,proximity only
+NZQ-M260,NZA-2-558,CAN 48,35.79,Aggregate,Gravel,another inventory,proximity only
+NZQ-M265,NZA-2-3975,Blacks Road Pit,199.1,Aggregate,Gravel,another inventory,proximity only
+NZQ-M268,NZA-2-3974,"Ashburton R, South Branch",91.86,Aggregate,Gravel,another inventory,proximity only
+NZQ-M270,NZA-1-559,Unnamed quarry · 559,40.53,Aggregate,Gravel,another inventory,proximity only
+NZQ-M271,NZA-2-3977,Howden's Pit,35.32,Aggregate,Gravel,another inventory,proximity only
+NZQ-M273,NZA-2-2208,McKintosh Clay Pit,31.4,Clay,Clay,another inventory,proximity only
+NZQ-M277,NZA-2-3973,"Tanks Rd Pit, Westerfield",117.07,Aggregate,Gravel,another inventory,proximity only
+NZQ-M279,NZA-2-563,CAN 43,38.34,Aggregate,Gravel,another inventory,proximity only
 NZQ-M282,NZQ-M283,QMAP M283 · mine closed,398.85,Sand,Coal,within QMAP,proximity only
+NZQ-M282,NZA-2-583,Unnamed quarry · 583,405.88,Sand,Clay,another inventory,proximity only
+NZQ-M283,NZA-2-583,Unnamed quarry · 583,58.37,Coal,Clay,another inventory,proximity only
+NZQ-M284,NZA-2-584,CAN 39,22.09,Aggregate,Gravel,another inventory,proximity only
+NZQ-M285,NZA-2-3958,Burnetts Quarry,279.86,Sand,Sand,another inventory,proximity only
+NZQ-M287,NZA-1-587,Teddington,38.22,Dimension stone,Sandstone,another inventory,proximity only
+NZQ-M289,NZA-1-588,Rogers,119.0,Sand,Sandstone,another inventory,proximity only
+NZQ-M29,NZA-1-1,Back Road,368.97,Aggregate,Diorite,another inventory,proximity only
+NZQ-M29,NZA-2-2160,Horseshoe Bay,441.25,Aggregate,Gravel,another inventory,proximity only
+NZQ-M290,NZA-2-3959,Ashburton Gorge Rd,252.26,Lignite,Clay,another inventory,proximity only
 NZQ-M290,NZQ-M291,QMAP M291 · quarry working,363.62,Lignite,Clay,within QMAP,proximity only
+NZQ-M291,NZA-2-3959,Ashburton Gorge Rd,116.78,Clay,Clay,another inventory,proximity only
+NZQ-M292,NZA-2-589,CAN 41,9.51,Aggregate,Gravel,another inventory,proximity only
+NZQ-M295,NZA-2-3949,Dolma Street Pit,308.96,Aggregate,Gravel,another inventory,proximity only
+NZQ-M297,NZA-2-3950,Currie's Pit,147.74,Aggregate,Gravel,another inventory,proximity only
+NZQ-M30,NZA-1-2060,Unnamed quarry · 2060,82.47,Aggregate,Sandstone,another inventory,proximity only
+NZQ-M300,NZA-1-594,Hakatere Potts Road,10.58,Aggregate,Gravel,another inventory,proximity only
+NZQ-M303,NZA-2-3953,Pudding Hill Stream,86.41,Aggregate,Gravel,another inventory,proximity only
+NZQ-M303,NZA-1-598,Putting Hill,459.74,Aggregate,Gravel,another inventory,proximity only
+NZQ-M306,NZA-1-612,Kokiri Lime - Sugarloaf Quarry,44.02,Riprap,Basalt,another inventory,proximity only
+NZQ-M309,NZA-2-3947,Rakaia River Road Pit,26.25,Aggregate,Gravel,another inventory,proximity only
+NZQ-M31,NZA-1-7,Awarua Sand and Gravel,79.81,Aggregate,Gravel,another inventory,proximity only
+NZQ-M312,NZA-1-601,Mount Alford Quarry,472.64,Limestone,Limestone,another inventory,proximity only
+NZQ-M313,NZA-2-3963,Potts River (Bridge Pit),14.62,Aggregate,Gravel,another inventory,proximity only
+NZQ-M314,NZA-2-604,Halswell Quarry Park,164.14,Aggregate,Basalt,another inventory,proximity only
 NZQ-M32,10022428,Greenhills,214.65,Serpentine,Stone,another inventory,proximity only
+NZQ-M32,NZA-1-8,Greenhills,304.91,Serpentine,Ultramafic,another inventory,proximity only
+NZQ-M32,NZA-1-5,The Quarry,491.79,Serpentine,Ultramafic,another inventory,proximity only
+NZQ-M320,NZA-2-577,Unnamed quarry · 577,82.28,Limestone,Limestone,another inventory,proximity only
+NZQ-M322,NZA-2-579,CAN 76 -Fir,61.78,Limestone,Basalt,another inventory,proximity only
 NZQ-M322,10022401,Mt Somers,420.67,Limestone,"Limestone, General",another inventory,proximity only
+NZQ-M325,NZA-1-4073,Chalk Hill Quarry,176.85,Limestone,Limestone,another inventory,proximity only
+NZQ-M325,NZA-1-4374,Unnamed quarry · 4374,243.97,Limestone,Basalt,another inventory,proximity only
 NZQ-M325,10106720,Whites Stream,248.14,Limestone,"Limestone, General",another inventory,proximity only
+NZQ-M325,NZA-1-712,Unnamed quarry · 712,312.41,Limestone,Limestone,another inventory,proximity only
+NZQ-M325,NZA-1-4074,White Stream,468.09,Limestone,Basalt,another inventory,proximity only
+NZQ-M325,NZA-2-4376,Unnamed quarry · 4376,487.82,Limestone,Gravel,another inventory,proximity only
+NZQ-M33,NZA-1-2027,Florence Hill Quarry,308.45,Aggregate,Sandstone,another inventory,proximity only
+NZQ-M335,NZG-6-4084,Canopy Bluff Quarry,110.75,Aggregate,Aggregate,another inventory,proximity only
+NZQ-M335,NZA-2-729,Sicon Ferguson - Wanganui River Quarry,121.53,Aggregate,Schist,another inventory,proximity only
+NZQ-M338,NZA-1-4057,Pound Road Pit,177.15,Aggregate,Gravel,another inventory,proximity only
+NZQ-M338,NZA-1-4058,Blakes Road Pit,341.12,Aggregate,Gravel,another inventory,proximity only
 NZQ-M342,10022398,Harpers Hill,387.42,Ben,Bentonite,another inventory,proximity only
+NZQ-M342,NZA-2-639,Palmer Industrial Minerals Bentonite Quarry,444.49,Ben,Clay,another inventory,proximity only
+NZQ-M346,NZA-1-2373,Unnamed quarry · 2373,237.89,Aggregate,Gravel,another inventory,proximity only
 NZQ-M348,GCO-3294,Malvern Hills Coal Mine,23.69,Clay,Coal,another inventory,proximity only
 NZQ-M348,GCO-5622,Canterbury Coal Mine,23.69,Clay,Coal,another inventory,proximity only
+NZQ-M351,NZA-1-2380,Canavan's Quarry,180.63,Riprap,Granite,another inventory,proximity only
+NZQ-M351,NZA-1-2381,Unnamed quarry · 2381,373.33,Riprap,Gravel,another inventory,proximity only
+NZQ-M358,NZA-1-3965,Whiskey Ck (Double Hill),165.23,Aggregate,Gravel,another inventory,proximity only
+NZQ-M370,NZA-1-3962,Rakaia R (Double Hill),46.09,Aggregate,Gravel,another inventory,proximity only
+NZQ-M372,NZA-1-702,Whataroa,91.38,Riprap,Granite,another inventory,proximity only
+NZQ-M379,NZA-2-746,Stephen Bede McGrath Quarry,297.86,Aggregate,Schist,another inventory,proximity only
+NZQ-M391,NZG-6-865,Koiterangi Lime Quarry,0.11,Limestone,Limestone,another inventory,proximity only
+NZQ-M391,NZA-1-771,Koiterangi,109.9,Limestone,Limestone,another inventory,proximity only
+NZQ-M391,NZG-6-1106,Camelback Lst Quarry,269.27,Limestone,"Aggregate, Riprap",another inventory,proximity only
+NZQ-M391,NZA-1-772,Camelback,289.41,Limestone,Limestone,another inventory,proximity only
 NZQ-M392,NZQ-M393,QMAP M393 · pit closed,427.18,Ja,Ja,within QMAP,proximity only
 NZQ-M393,NZQ-M394,QMAP M394 · pit closed,427.22,Ja,Ja,within QMAP,proximity only
+NZQ-M395,NZA-1-777,Unnamed quarry · 777,202.81,Limestone,Limestone,another inventory,proximity only
 NZQ-M395,10022394,Cheviot,277.2,Limestone,"Limestone, General",another inventory,proximity only
+NZQ-M399,NZG-6-659,Motunau Beach Lime Quarry,0.28,Limestone,Limestone,another inventory,proximity only
+NZQ-M4,NZA-1-30,Southland Mining,261.46,Gold,Gravel,another inventory,proximity only
+NZQ-M410,NZA-1-761,Waikari,29.53,Aggregate,Limestone,another inventory,proximity only
 NZQ-M410,10106719,Waikari,245.62,Aggregate,"Limestone, General",another inventory,proximity only
+NZQ-M411,NZA-1-2200,Unnamed quarry · 2200,12.46,Limestone,Limestone,another inventory,proximity only
+NZQ-M413,NZG-6-210,Ross Lime Quarry,0.44,Limestone,"Limestone, Riprap",another inventory,proximity only
+NZQ-M413,NZA-1-769,Ross,143.25,Limestone,Limestone,another inventory,proximity only
 NZQ-M414,10022391,Ross,474.83,Gold,Gold,another inventory,proximity only
+NZQ-M415,NZA-2-2089,Unnamed quarry · 2089,38.6,Aggregate,Gravel,another inventory,proximity only
+NZQ-M421,NZG-6-1180,White Rock Lime Quarry,0.46,Aggregate,"Aggregate, Limestone",another inventory,proximity only
+NZQ-M421,NZA-1-744,White Rock,131.09,Aggregate,Limestone,another inventory,proximity only
 NZQ-M421,10022396,Loburn,276.2,Aggregate,"Limestone, General",another inventory,proximity only
+NZQ-M422,NZA-2-2913,Finlay's Lime Qu. (Maori),91.81,Limestone,Limestone,another inventory,proximity only
+NZQ-M430,NZA-1-836,Waipuna,118.22,Limestone,Limestone,another inventory,proximity only
 NZQ-M431,NZQ-M433,QMAP M433 · former dredge,499.95,Gold,Gold,within QMAP,proximity only
+NZQ-M439,NZA-2-781,Flaxdown Quarry,11.45,Aggregate,Limestone,another inventory,proximity only
 NZQ-M441,10022389,Rimu-Kaniere,258.11,Gold,Gold,another inventory,proximity only
+NZQ-M443,NZA-1-2384,Unnamed quarry · 2384,117.1,Aggregate,Limestone,another inventory,proximity only
+NZQ-M443,NZA-2-2388,Unnamed quarry · 2388,163.66,Aggregate,Sandstone,another inventory,proximity only
+NZQ-M443,NZA-2-2387,Unnamed quarry · 2387,200.9,Aggregate,Sandstone,another inventory,proximity only
 NZQ-M449,10022393,Waiau,204.4,Aggregate,"Limestone, General",another inventory,proximity only
+NZQ-M449,NZA-1-798,Amuri,357.01,Aggregate,Limestone,another inventory,proximity only
+NZQ-M45,NZA-1-240,Mossburn,191.72,Aggregate,Ultramafic,another inventory,proximity only
+NZQ-M453,NZA-1-2365,Unnamed quarry · 2365,461.32,Gold,Gravel,another inventory,proximity only
+NZQ-M46,NZA-2-2069,Unnamed quarry · 2069,85.73,Limestone,Limestone,another inventory,proximity only
 NZQ-M46,10022418,Elmtree Creek,261.48,Limestone,"Limestone, General",another inventory,proximity only
+NZQ-M460,NZG-6-1222,Maori Gully Road Pit,446.89,Gold,"Aggregate, Gold",another inventory,proximity only
 NZQ-M462,10022387,Stillwater,317.65,Limestone,"Limestone, General",another inventory,proximity only
+NZQ-M463,NZG-6-209,Omoto Quarry,0.23,Limestone,"Limestone, Riprap",another inventory,proximity only
+NZQ-M465,NZG-6-160,Cobden Quarry,0.29,Riprap,"Riprap, Limestone",another inventory,proximity only
+NZQ-M47,NZA-2-4509,Manapouri Hydro Devel,472.32,Aggregate,Granite,another inventory,proximity only
+NZQ-M48,NZA-1-264,Unnamed quarry · 264,77.78,Aggregate,Gravel,another inventory,proximity only
+NZQ-M5,NZA-2-42,Ferry Road Pit,387.46,Lignite,Gravel,another inventory,proximity only
 NZQ-M502,10022384,Globe Hill,94.63,Gold,Gold,another inventory,proximity only
 NZQ-M503,IPP-NZL035,Echo Mine,482.16,Coal,Coal,another inventory,proximity only
 NZQ-M507,10022383,Crushington,351.75,Gold,Gold,another inventory,proximity only
@@ -71,37 +635,264 @@ NZQ-M515,IPP-NZL034,Burkes Creek Mine,467.63,Coal,Coal,another inventory,proximi
 NZQ-M516,ASI-1157,Reefton gold project,304.08,Coal,Gold,another inventory,proximity only
 NZQ-M516,10038198,Boatmans' Creek and Maimai Stream,363.69,Coal,Gold,another inventory,proximity only
 NZQ-M519,NZQ-M521,QMAP M521 · mine closed,353.86,Coal,Coal,within QMAP,proximity only
+NZQ-M519,NZA-2-840,Unnamed quarry · 840,409.57,Coal,Sandstone,another inventory,proximity only
+NZQ-M521,NZA-2-840,Unnamed quarry · 840,179.83,Coal,Sandstone,another inventory,proximity only
+NZQ-M524,NZA-2-2204,Unnamed quarry · 2204,100.03,Limestone,Chert,another inventory,proximity only
 NZQ-M525,10022378,Lake Grassmere,124.38,Salt,Halite,another inventory,proximity only
+NZQ-M525,NZA-1-883,Lake Grassmere,393.86,Salt,Salt,another inventory,proximity only
 NZQ-M526,NZQ-M527,QMAP M527 · mine closed,251.73,Gold,Gold,within QMAP,proximity only
+NZQ-M531,NZG-6-4618,Manuka Island Quarry,0.48,Aggregate,Aggregate,another inventory,proximity only
 NZQ-M532,NZQ-M533,QMAP M533 · mine closed,270.01,Coal,Coal,within QMAP,proximity only
 NZQ-M534,IPP-NZL042,Stockton Mine,318.36,Coal,Coal,another inventory,proximity only
 NZQ-M538,WQC-1051,Giles Creek,270.39,Coal,Coal,another inventory,proximity only
 NZQ-M538,GCO-1445,Giles Creek Coal Mine,421.94,Coal,Coal,another inventory,proximity only
 NZQ-M538,IPP-NZL037,Giles Creek Mine,423.25,Coal,Coal,another inventory,proximity only
+NZQ-M546,NZG-6-1017,White Horse Quarry,211.65,Coal,Clay,another inventory,proximity only
+NZQ-M551,NZG-6-1174,McLaughlins Quarry,216.4,Limestone,"Aggregate, Limestone",another inventory,proximity only
+NZQ-M551,NZG-6-1060,Mc Laughlins Pit,455.9,Limestone,"Aggregate, Sand, Fel",another inventory,proximity only
 NZQ-M551,NZQ-M552,QMAP M552 · pit working,456.16,Limestone,Aggregate,within QMAP,proximity only
+NZQ-M552,NZG-6-1060,Mc Laughlins Pit,0.51,Aggregate,"Aggregate, Sand, Fel",another inventory,proximity only
+NZQ-M552,NZG-6-1174,McLaughlins Quarry,249.42,Aggregate,"Aggregate, Limestone",another inventory,proximity only
 NZQ-M552,10106718,Little Totara River,340.76,Aggregate,"Silica, Quartz",another inventory,proximity only
 NZQ-M553,IPP-NZL033,Berlins Creek Mine,147.24,Coal,Coal,another inventory,proximity only
+NZQ-M553,NZA-1-860,Whitecliffs,264.99,Coal,Sandstone,another inventory,proximity only
 NZQ-M553,GCO-1447,Berlins Creek Coal Mine,284.96,Coal,Coal,another inventory,proximity only
+NZQ-M554,NZA-2-2642,Unnamed quarry · 2642,73.27,Gold,Gravel,another inventory,proximity only
+NZQ-M558,NZG-6-685,Ward Beach Quarry,0.59,Limestone,Limestone,another inventory,proximity only
+NZQ-M558,NZA-2-2038,Unnamed quarry · 2038,113.29,Limestone,Limestone,another inventory,proximity only
+NZQ-M56,NZA-1-2172,Unnamed quarry · 2172,229.92,Aggregate,Gravel,another inventory,proximity only
 NZQ-M571,10022381,Cape Foulwind,195.11,Limestone,"Limestone, General",another inventory,proximity only
+NZQ-M572,NZA-1-876,Murchison Lime,228.62,Limestone,Limestone,another inventory,proximity only
+NZQ-M572,NZA-1-2411,Unnamed quarry · 2411,474.99,Limestone,Limestone,another inventory,proximity only
+NZQ-M574,NZA-2-2203,Unnamed quarry · 2203,73.51,Aggregate,Sandstone,another inventory,proximity only
+NZQ-M577,NZA-1-2095,Unnamed quarry · 2095,80.77,Limestone,Limestone,another inventory,proximity only
+NZQ-M578,NZA-2-2205,Unnamed quarry · 2205,41.37,Aggregate,Sandstone,another inventory,proximity only
+NZQ-M578,NZA-1-896,Unnamed quarry · 896,384.72,Aggregate,Sandstone,another inventory,proximity only
+NZQ-M581,NZG-6-970,Polglazes Pit,0.43,Clay,Clay,another inventory,proximity only
+NZQ-M581,NZA-2-2636,Unnamed quarry · 2636,51.88,Clay,Gravel,another inventory,proximity only
 NZQ-M584,NZQ-M585,QMAP M585 · mine closed,327.54,Coal,Coal,within QMAP,proximity only
 NZQ-M588,NZQ-M589,QMAP M589 · mine closed,398.43,Coal,Coal,within QMAP,proximity only
+NZQ-M594,NZA-1-952,Edens  Road quarry Richmond,199.1,Aggregate,Gravel,another inventory,proximity only
+NZQ-M596,NZA-1-954,Bartlett RD Quarry,180.92,Aggregate,Gravel,another inventory,proximity only
+NZQ-M596,NZA-1-957,Bartletts Road,442.34,Aggregate,Gravel,another inventory,proximity only
+NZQ-M597,NZA-1-955,Pakohe,386.07,Aggregate,Limestone,another inventory,proximity only
 NZQ-M597,10022369,Pakohe,393.2,Aggregate,"Limestone, General",another inventory,proximity only
+NZQ-M6,NZA-2-48,Grove Bush Pit,123.52,Aggregate,Gravel,another inventory,proximity only
+NZQ-M60,NZA-2-3295,Kiwi Lime Quarry,204.14,Limestone,Limestone,another inventory,proximity only
+NZQ-M602,NZA-2-2096,Unnamed quarry · 2096,260.97,Aggregate,Schist,another inventory,proximity only
+NZQ-M603,NZA-2-2206,Unnamed quarry · 2206,132.47,Aggregate,Schist,another inventory,proximity only
+NZQ-M604,NZA-2-2880,"Foxes Is Pit,Old Opawa Rd",24.74,Aggregate,Gravel,another inventory,proximity only
+NZQ-M608,NZA-1-5093,Wairoa Quarry,133.37,Aggregate,Sandstone,another inventory,proximity only
+NZQ-M608,NZA-1-938,Wairoa,355.59,Aggregate,Sandstone,another inventory,proximity only
+NZQ-M608,NZA-1-937,Gibbons Quarry,401.21,Aggregate,Sandstone,another inventory,proximity only
+NZQ-M610,NZA-2-2639,Unnamed quarry · 2639,91.15,Aggregate,Gravel,another inventory,proximity only
+NZQ-M610,NZA-1-2637,Unnamed quarry · 2637,228.36,Aggregate,Gravel,another inventory,proximity only
+NZQ-M615,NZG-6-3536,Owhiro Bay Quarries,0.47,Aggregate,Aggregate,another inventory,proximity only
+NZQ-M619,IPP-NZL041,Rockies,313.2,Coal,Coal,another inventory,proximity only
+NZQ-M624,NZG-6-4008,Te Ore Ore Pit,0.5,Aggregate,Aggregate,another inventory,proximity only
+NZQ-M624,NZG-6-4007,Te Ore Ore Pit,99.98,Aggregate,Aggregate,another inventory,proximity only
+NZQ-M624,NZA-1-1036,Te Ore Ore,217.26,Aggregate,Gravel,another inventory,proximity only
+NZQ-M627,NZA-2-1039,Kapiti Quarry,76.99,Aggregate,Sandstone,another inventory,proximity only
 NZQ-M628,10022367,Paraparaumu,322.57,Glauc,"Stone, Crushed/Broken",another inventory,proximity only
+NZQ-M628,NZA-2-3682,Otaihanga Quarry,441.58,Glauc,Sandstone,another inventory,proximity only
+NZQ-M63,NZA-2-3393,Limehills Quarry,52.55,Limestone,Limestone,another inventory,proximity only
+NZQ-M63,NZA-2-3421,Unnamed quarry · 3421,157.96,Limestone,Limestone,another inventory,proximity only
 NZQ-M63,10106725,Winton,337.2,Limestone,"Limestone, General",another inventory,proximity only
+NZQ-M630,NZA-2-1043,Waikanae Quarry,151.89,Aggregate,Sandstone,another inventory,proximity only
+NZQ-M631,NZA-2-2215,Unnamed quarry · 2215,213.28,Coal,Limestone,another inventory,proximity only
+NZQ-M633,NZG-6-837,Tinui County Quarry,0.22,Limestone,Limestone,another inventory,proximity only
+NZQ-M633,NZA-1-1053,Taipo,463.46,Limestone,Limestone,another inventory,proximity only
 NZQ-M635,NZQ-M716,QMAP M716 · quarry working,481.06,Sand,Mar,within QMAP,proximity only
+NZQ-M635,NZA-1-2101,Golden Bay Silica,484.68,Sand,Sandstone,another inventory,proximity only
+NZQ-M642,NZA-2-2660,Unnamed quarry · 2660,174.63,Aggregate,Basalt,another inventory,proximity only
+NZQ-M642,NZG-6-1276,Simpson's Quarry,348.09,Aggregate,Aggregate,another inventory,proximity only
+NZQ-M642,NZA-1-966,York,359.86,Aggregate,Sandstone,another inventory,proximity only
+NZQ-M644,NZG-6-2371,Flaxmore Quarry,281.58,Aggregate,Aggregate,another inventory,proximity only
+NZQ-M644,NZA-2-2659,Unnamed quarry · 2659,300.18,Aggregate,Basalt,another inventory,proximity only
+NZQ-M645,NZA-1-5105,Tait's Quarry,78.73,Aggregate,Gravel,another inventory,proximity only
+NZQ-M646,NZA-2-3118,Wharf Road,490.46,Coal,Limestone,another inventory,proximity only
+NZQ-M647,NZA-1-973,Canvastown Quarry,200.2,Aggregate,Gravel,another inventory,proximity only
+NZQ-M649,NZA-2-977,Unnamed quarry · 977,161.82,Aggregate,Sandstone,another inventory,proximity only
+NZQ-M65,NZA-1-3283,Gore Pit (Mataura R),131.24,Aggregate,Gravel,another inventory,proximity only
+NZQ-M65,NZA-2-120,Southland,466.52,Aggregate,Gravel,another inventory,proximity only
+NZQ-M651,NZA-2-3412,Karamea River (Karamea),391.82,Aggregate,Gravel,another inventory,proximity only
+NZQ-M652,NZG-6-1084,Horokiwi Quarry,0.41,Aggregate,"Aggregate, Sand",another inventory,proximity only
+NZQ-M652,NZA-1-984,Horokiwi,120.5,Aggregate,Sandstone,another inventory,proximity only
+NZQ-M654,NZA-2-2870,Opouri R (Kerrs Bridge),175.95,Aggregate,Gravel,another inventory,proximity only
+NZQ-M655,NZA-2-2868,"Opouri R, Tunakino Bridge",29.19,Aggregate,Gravel,another inventory,proximity only
+NZQ-M655,NZA-2-2869,Unnamed quarry · 2869,322.4,Aggregate,Sandstone,another inventory,proximity only
+NZQ-M657,NZA-2-2628,Unnamed quarry · 2628,93.18,Clay,Gravel,another inventory,proximity only
+NZQ-M658,NZA-2-2629,Unnamed quarry · 2629,332.22,Aggregate,Basalt,another inventory,proximity only
+NZQ-M660,NZA-2-996,Dry Creek Quarry,212.23,Aggregate,Sandstone,another inventory,proximity only
+NZQ-M660,NZG-6-3628,"Belmont Quarry, Haywards",223.44,Aggregate,Aggregate,another inventory,proximity only
+NZQ-M662,NZA-2-2401,Unnamed quarry · 2401,70.68,Serpentine,Ultramafic,another inventory,proximity only
 NZQ-M662,10106717,Collins Valley,289.73,Serpentine,Stone,another inventory,proximity only
+NZQ-M662,NZA-2-2403,Unnamed quarry · 2403,441.45,Serpentine,Sandstone,another inventory,proximity only
+NZQ-M662,NZA-2-2402,Unnamed quarry · 2402,477.55,Serpentine,Sandstone,another inventory,proximity only
 NZQ-M664,10022374,Cobb,195.92,Asb,Asbestos,another inventory,proximity only
+NZQ-M666,NZA-2-2211,Unnamed quarry · 2211,69.73,Talc,Ultramafic,another inventory,proximity only
 NZQ-M666,10098096,Cobb,275.12,Talc,Magnesite,another inventory,proximity only
+NZQ-M668,NZA-2-2378,Wilkinson's Quarry,55.86,Aggregate,Sandstone,another inventory,proximity only
+NZQ-M668,NZG-6-1079,Plimmerton Quarries,200.45,Aggregate,"Aggregate, Sand",another inventory,proximity only
+NZQ-M67,NZA-1-123,Clifden (Lime Quarry),182.01,Limestone,Limestone,another inventory,proximity only
+NZQ-M672,NZG-6-819,Weraiti Lime Quarry,0.59,Limestone,Limestone,another inventory,proximity only
 NZQ-M672,10022366,Weraiti,206.15,Limestone,"Limestone, General",another inventory,proximity only
+NZQ-M672,NZA-1-1027,Central,230.64,Limestone,Limestone,another inventory,proximity only
+NZQ-M674,NZA-1-1031,Taueru,101.35,Limestone,Limestone,another inventory,proximity only
+NZQ-M675,NZA-1-1032,Fulton Hogan (Masterton),284.72,Aggregate,Gravel,another inventory,proximity only
+NZQ-M679,NZA-2-2228,Unnamed quarry · 2228,21.78,Aggregate,Sandstone,another inventory,proximity only
+NZQ-M681,NZA-2-3109,Wilson's (Glenrae) Quarry,267.99,Aggregate,Gravel,another inventory,proximity only
 NZQ-M684,NZQ-M685,QMAP M685 · mine closed,424.16,Gold,Gold,within QMAP,proximity only
+NZQ-M688,NZA-2-2108,Unnamed quarry · 2108,166.15,Coal,Marble,another inventory,proximity only
 NZQ-M688,10106716,Mt Burnett,224.72,Coal,Dolomite,another inventory,proximity only
+NZQ-M688,NZA-1-1086,Mount Burnett,366.75,Coal,Marble,another inventory,proximity only
+NZQ-M689,NZA-1-1086,Mount Burnett,249.69,Aggregate,Marble,another inventory,proximity only
 NZQ-M689,10106716,Mt Burnett,447.48,Aggregate,Dolomite,another inventory,proximity only
 NZQ-M69,10022424,Landslip Hill,219.88,Silica sand,"Silica, Quartz",another inventory,proximity only
+NZQ-M69,NZA-2-3238,Landslip Hill Quarry,442.64,Silica sand,Sand,another inventory,proximity only
+NZQ-M692,NZA-1-1097,Makuri Lime,54.18,Limestone,Limestone,another inventory,proximity only
 NZQ-M695,10022363,Porangahau,234.69,Ben,Bentonite,another inventory,proximity only
+NZQ-M695,NZA-1-1123,Cooks Tooth Road,362.88,Ben,Sandstone,another inventory,proximity only
+NZQ-M698,NZA-2-4624,Manawatu R (Bluff Rd),198.32,Aggregate,Gravel,another inventory,proximity only
+NZQ-M699,NZA-2-4659,Manawatu River (Awapuni),73.01,Aggregate,Gravel,another inventory,proximity only
+NZQ-M700,NZA-2-4656,"Manawatu R, (Albert St)",321.65,Aggregate,Gravel,another inventory,proximity only
+NZQ-M702,NZA-1-1161,Tahoraiti Quarry,72.92,Aggregate,Gravel,another inventory,proximity only
+NZQ-M702,NZA-2-4634,N of Tahora railway,217.6,Aggregate,Gravel,another inventory,proximity only
+NZQ-M703,NZA-2-4635,Metal Pit/N of Cowper Rd,8.41,Aggregate,Gravel,another inventory,proximity only
+NZQ-M705,NZA-2-4678,"Oroua River, Nelson St",105.66,Aggregate,Gravel,another inventory,proximity only
+NZQ-M705,NZA-2-4676,Oroua River,461.63,Aggregate,Gravel,another inventory,proximity only
+NZQ-M706,NZA-2-4677,Oroua River,13.78,Aggregate,Gravel,another inventory,proximity only
+NZQ-M706,NZA-2-4679,Oroua River,455.63,Aggregate,Gravel,another inventory,proximity only
+NZQ-M707,NZA-1-2254,Caddington Pit,37.9,Aggregate,Sandstone,another inventory,proximity only
+NZQ-M707,NZA-2-4683,S of Ugly Hill Road,423.47,Aggregate,Limestone,another inventory,proximity only
+NZQ-M710,NZA-1-1139,Te Matai,261.05,Aggregate,Gravel,another inventory,proximity only
+NZQ-M711,NZA-2-1140,Raukawa Road,120.82,Aggregate,Gravel,another inventory,proximity only
+NZQ-M712,NZA-2-4604,Saddle Road Qu (Bonnys),241.46,Aggregate,Limestone,another inventory,proximity only
+NZQ-M712,NZA-2-1150,Saddle Road summit quarry,415.54,Aggregate,Sandstone,another inventory,proximity only
+NZQ-M713,NZA-2-4628,Manawatu River/Kaitoke,12.35,Aggregate,Gravel,another inventory,proximity only
+NZQ-M713,NZA-1-1158,Weber RD Quarry,263.08,Aggregate,Gravel,another inventory,proximity only
+NZQ-M714,NZA-1-4417,Metal Pit/Te Uri Road,31.21,Aggregate,Gravel,another inventory,proximity only
+NZQ-M715,NZA-1-4627,Lang's Metal Pit,26.77,Aggregate,Gravel,another inventory,proximity only
+NZQ-M716,NZA-1-2101,Golden Bay Silica,32.8,Mar,Sandstone,another inventory,proximity only
 NZQ-M718,10106715,Mauriceville,189.73,Limestone,"Limestone, General",another inventory,proximity only
+NZQ-M718,NZA-1-1060,Mauriceville,232.39,Limestone,Limestone,another inventory,proximity only
+NZQ-M719,NZA-2-2620,Unnamed quarry · 2620,57.95,Clay,Granite,another inventory,proximity only
+NZQ-M722,NZA-1-1068,Waitohu,416.68,Aggregate,Sandstone,another inventory,proximity only
+NZQ-M724,NZA-2-5065,Argyll Road,57.64,Limestone,Limestone,another inventory,proximity only
+NZQ-M725,NZG-6-2103,Ohingaiti Pit,0.53,Aggregate,Aggregate,another inventory,proximity only
+NZQ-M725,NZA-1-1213,Otara Road,166.36,Aggregate,Gravel,another inventory,proximity only
+NZQ-M726,NZG-6-177,Nicholson's Pumice Pit,0.14,Pumice,Pumice,another inventory,proximity only
+NZQ-M727,NZA-2-3655,Okaihau Road,240.64,Limestone,Limestone,another inventory,proximity only
+NZQ-M728,NZG-6-2191,Young's Pit,162.92,Aggregate,Aggregate,another inventory,proximity only
+NZQ-M729,NZG-6-2237,"Rowe's Pit, Wanganui R",19.21,Aggregate,Aggregate,another inventory,proximity only
+NZQ-M729,NZA-2-2118,Unnamed quarry · 2118,19.79,Aggregate,Gravel,another inventory,proximity only
+NZQ-M730,NZG-6-2228,Bailey's Pit,53.52,Aggregate,Aggregate,another inventory,proximity only
+NZQ-M732,NZG-6-470,Wainui Beach Road Quarry,80.36,Limestone,Limestone,another inventory,proximity only
+NZQ-M733,NZG-6-420,Waitotara Quarry,0.44,Limestone,Limestone,another inventory,proximity only
+NZQ-M733,NZA-1-1216,Waiinu Beach,350.68,Limestone,Limestone,another inventory,proximity only
+NZQ-M733,NZG-6-1155,Shellrock Pits,363.13,Limestone,"Aggregate, Limestone",another inventory,proximity only
+NZQ-M734,NZA-2-3623,"Te Onepu Road, Otuarumia",10.79,Limestone,Limestone,another inventory,proximity only
+NZQ-M737,NZA-2-4351,Te Awaoteatua Stm,54.31,Aggregate,Gravel,another inventory,proximity only
+NZQ-M737,NZA-2-4352,Tokeawa Stream,481.33,Aggregate,Gravel,another inventory,proximity only
+NZQ-M739,NZG-6-2106,Dalrymple's Pit,82.19,Aggregate,Aggregate,another inventory,proximity only
+NZQ-M739,NZG-6-2055,Santoft State Forest Pit,195.0,Aggregate,Aggregate,another inventory,proximity only
+NZQ-M740,NZA-1-1173,Bulls,107.8,Aggregate,Gravel,another inventory,proximity only
+NZQ-M740,NZA-1-1174,Pukenui,364.51,Aggregate,Gravel,another inventory,proximity only
 NZQ-M740,NZQ-M741,QMAP M741 · pit working,367.37,Aggregate,Aggregate,within QMAP,proximity only
+NZQ-M741,NZA-1-1174,Pukenui,11.1,Aggregate,Gravel,another inventory,proximity only
+NZQ-M741,NZA-1-1173,Bulls,461.49,Aggregate,Gravel,another inventory,proximity only
+NZQ-M742,NZA-2-2245,Unnamed quarry · 2245,14.82,Aggregate,Gravel,another inventory,proximity only
+NZQ-M744,NZA-2-1176,Mingaroa road pit,90.07,Aggregate,Gravel,another inventory,proximity only
+NZQ-M744,NZG-6-2014,Mingaroa Road Pit,281.88,Aggregate,Aggregate,another inventory,proximity only
+NZQ-M745,NZG-6-2021,"Button's Pit, Bulls",85.72,Aggregate,Aggregate,another inventory,proximity only
+NZQ-M746,NZA-1-2114,Unnamed quarry · 2114,61.19,Aggregate,Limestone,another inventory,proximity only
+NZQ-M747,NZA-2-3620,Pukekura,57.92,Limestone,Limestone,another inventory,proximity only
+NZQ-M750,NZA-2-4344,Cheltenham Cross Road,50.07,Aggregate,Gravel,another inventory,proximity only
+NZQ-M751,NZA-1-1182,Kakariki,18.88,Aggregate,Gravel,another inventory,proximity only
+NZQ-M752,NZG-6-946,Vera Street Pit,0.59,Clay,Clay,another inventory,proximity only
+NZQ-M753,NZA-2-4393,Metal Pit/Clovelly,5.99,Aggregate,Gravel,another inventory,proximity only
+NZQ-M755,NZA-1-2117,Unnamed quarry · 2117,145.05,Aggregate,Sandstone,another inventory,proximity only
+NZQ-M756,NZA-2-4386,Takapau Lime Quarry,108.34,Limestone,Limestone,another inventory,proximity only
+NZQ-M757,NZA-2-2266,Unnamed quarry · 2266,109.23,Limestone,Limestone,another inventory,proximity only
+NZQ-M758,NZA-1-1186,Maharakeke,97.85,Aggregate,Limestone,another inventory,proximity only
 NZQ-M76,GCO-5625,Ohai Coal Mine,137.68,Coal,Coal,another inventory,proximity only
 NZQ-M76,IPP-NZL018,Ohai Mine,267.42,Coal,Coal,another inventory,proximity only
+NZQ-M760,NZA-1-1191,Waipukurau,89.69,Aggregate,Gravel,another inventory,proximity only
+NZQ-M762,NZA-2-2374,Unnamed quarry · 2374,64.32,Aggregate,Gravel,another inventory,proximity only
+NZQ-M762,NZA-2-2373,Unnamed quarry · 2373,137.59,Aggregate,Gravel,another inventory,proximity only
+NZQ-M762,NZG-6-2229,Griffins Pit,224.64,Aggregate,Aggregate,another inventory,proximity only
+NZQ-M763,NZG-6-2058,Wilkies Pit,96.03,Aggregate,Aggregate,another inventory,proximity only
+NZQ-M766,NZG-6-2225,"Galpins Pit, Galpins Road",64.6,Aggregate,Aggregate,another inventory,proximity only
+NZQ-M767,NZG-6-2331,Kittew's Pit,256.45,Aggregate,Aggregate,another inventory,proximity only
+NZQ-M767,NZA-1-1196,Kittow's Pit,276.72,Aggregate,Gravel,another inventory,proximity only
+NZQ-M768,NZA-2-2258,Unnamed quarry · 2258,20.63,Aggregate,Sandstone,another inventory,proximity only
+NZQ-M769,NZA-2-1201,Ongaonga Road,81.44,Aggregate,Limestone,another inventory,proximity only
+NZQ-M770,NZA-1-1204,Waldrom's,90.67,Aggregate,Gravel,another inventory,proximity only
+NZQ-M773,NZA-1-1206,Waipawa (Hatuma),205.36,Aggregate,Limestone,another inventory,proximity only
 NZQ-M773,10106714,Waipawa,463.47,Aggregate,"Limestone, General",another inventory,proximity only
+NZQ-M774,NZG-6-2100,Vinegar Hill Pit,0.59,Aggregate,Aggregate,another inventory,proximity only
+NZQ-M774,NZA-1-1207,Vinegar Hill,413.46,Aggregate,Gravel,another inventory,proximity only
+NZQ-M776,NZA-1-2119,Unnamed quarry · 2119,77.53,Limestone,Gravel,another inventory,proximity only
+NZQ-M777,NZG-6-2179,"Turoa Rd Pit, Durie Hill",0.32,Aggregate,Aggregate,another inventory,proximity only
+NZQ-M778,NZG-6-2196,Turoa Pit (Turoa Road),165.06,Aggregate,Aggregate,another inventory,proximity only
+NZQ-M779,NZG-6-2097,Rowes Road Pit,0.23,Aggregate,Aggregate,another inventory,proximity only
+NZQ-M79,NZA-2-2066,Unnamed quarry · 2066,215.15,Limestone,Limestone,another inventory,proximity only
 NZQ-M79,10022420,Balfour,260.87,Limestone,"Limestone, General",another inventory,proximity only
+NZQ-M791,NZA-1-2222,Unnamed quarry · 2222,87.04,Aggregate,Sandstone,another inventory,proximity only
+NZQ-M792,NZA-1-1356,Kakariki Red Metal Quarry,54.95,Aggregate,Sandstone,another inventory,proximity only
+NZQ-M8,NZA-2-3329,Waimeamea Mine,234.59,Lignite,Clay,another inventory,proximity only
+NZQ-M804,NZA-2-5054,Quarry Road,41.07,Limestone,Sandstone,another inventory,proximity only
+NZQ-M805,NZA-1-1234,Websters Lime,64.15,Limestone,Limestone,another inventory,proximity only
+NZQ-M806,NZA-1-1236,Paki Paki,319.27,Aggregate,Limestone,another inventory,proximity only
+NZQ-M809,NZA-2-2046,Unnamed quarry · 2046,73.51,Aggregate,Limestone,another inventory,proximity only
+NZQ-M809,NZG-6-1153,Tallots Pit,423.11,Aggregate,"Aggregate, Limestone",another inventory,proximity only
+NZQ-M81,NZA-1-176,Riversdale Gravel,56.7,Aggregate,Gravel,another inventory,proximity only
+NZQ-M810,NZG-6-2250,Hoihenga's Pit,56.78,Aggregate,Aggregate,another inventory,proximity only
+NZQ-M811,NZG-6-2268,Ruatiti Domain Pit,0.32,Aggregate,Aggregate,another inventory,proximity only
+NZQ-M82,NZA-1-199,Dipton Lime,284.98,Limestone,Limestone,another inventory,proximity only
+NZQ-M82,NZA-2-2065,Unnamed quarry · 2065,315.98,Limestone,Limestone,another inventory,proximity only
+NZQ-M827,NZA-2-5046,Waihui Stream,50.28,Aggregate,Gravel,another inventory,proximity only
+NZQ-M828,NZA-1-2427,Unnamed quarry · 2427,122.11,Aggregate,Gravel,another inventory,proximity only
+NZQ-M828,NZA-1-2428,Unnamed quarry · 2428,469.75,Aggregate,Gravel,another inventory,proximity only
+NZQ-M828,NZG-6-2913,"Patea R, Hukatere Rd Pit",474.02,Aggregate,Aggregate,another inventory,proximity only
+NZQ-M836,NZA-1-1316,Trig Quarry,149.27,Aggregate,Sandstone,another inventory,proximity only
+NZQ-M842,NZG-6-2167,"Retaruke R, Pukeatua Pit",72.95,Aggregate,Aggregate,another inventory,proximity only
+NZQ-M848,NZA-1-1417,Taupo Scoria,86.05,Aggregate,Basalt,another inventory,proximity only
+NZQ-M856,NZG-6-2213,Porter's Pit,0.31,Aggregate,Aggregate,another inventory,proximity only
+NZQ-M860,NZA-2-2979,"Fisher's Quarry, Wiremu Road",187.55,Aggregate,Gravel,another inventory,proximity only
+NZQ-M861,NZA-1-1318,York Quarry,24.04,Aggregate,Gravel,another inventory,proximity only
+NZQ-M863,NZA-1-1322,Moka Moka Quarry,270.62,Aggregate,Sandstone,another inventory,proximity only
+NZQ-M865,NZG-6-2153,Oio Overbridge Quarry,281.95,Aggregate,Aggregate,another inventory,proximity only
+NZQ-M87,NZA-1-3339,Aparima R (Jacobs Beach),84.93,Aggregate,Gravel,another inventory,proximity only
+NZQ-M87,NZA-1-209,Jacob's Bridge Pit,360.04,Aggregate,Gravel,another inventory,proximity only
+NZQ-M877,NZA-1-1256,Mere Road,418.22,Aggregate,Gravel,another inventory,proximity only
+NZQ-M878,NZA-1-1258,Fernhill,123.37,Aggregate,Gravel,another inventory,proximity only
+NZQ-M891,NZA-2-1377,Adlams Pit,107.64,Aggregate,Gravel,another inventory,proximity only
+NZQ-M891,NZG-6-1188,Bell Block Quarry,171.56,Aggregate,"Aggregate, Dimension stone, Sand",another inventory,proximity only
+NZQ-M901,NZA-2-1265,TAR 1,83.62,Aggregate,Gravel,another inventory,proximity only
+NZQ-M902,NZG-6-2172,Mataimoana Pit,292.1,Aggregate,Aggregate,another inventory,proximity only
+NZQ-M904,NZA-2-1267,Bedrock Quarry,437.11,Aggregate,Gravel,another inventory,proximity only
+NZQ-M912,NZG-6-2133,Otukou Quarry,0.08,Aggregate,Aggregate,another inventory,proximity only
+NZQ-M912,NZG-6-2134,Otukou Pit,99.91,Aggregate,Aggregate,another inventory,proximity only
+NZQ-M914,NZG-6-2124,Wairehu gravel pit,0.67,Aggregate,Aggregate,another inventory,proximity only
+NZQ-M915,NZA-2-2992,Hogan's Quarry,66.41,Aggregate,Sandstone,another inventory,proximity only
+NZQ-M924,NZG-6-2216,"Ross Pit, Whangaehu River",464.47,Aggregate,Aggregate,another inventory,proximity only
+NZQ-M928,NZA-1-2940,Unnamed quarry · 2940,361.9,Aggregate,Gravel,another inventory,proximity only
+NZQ-M93,NZA-2-3161,Boundary Creek,120.23,Aggregate,Gravel,another inventory,proximity only
+NZQ-M930,NZG-6-2080,Loader's Pit/Tangiwai,0.64,Aggregate,Aggregate,another inventory,proximity only
+NZQ-M935,NZA-2-2990,Te Wera Quarry,61.47,Aggregate,Limestone,another inventory,proximity only
+NZQ-M94,NZA-2-4152,Stream (Dunback),112.73,Aggregate,Gravel,another inventory,proximity only
+NZQ-M941,NZA-1-1380,Unnamed quarry · 1380,189.22,Aggregate,Gravel,another inventory,proximity only
+NZQ-M941,NZA-2-1383,Waiau River Extraction Site,313.47,Aggregate,Gravel,another inventory,proximity only
+NZQ-M95,NZA-1-291,Dunback,264.8,Limestone,Marble,another inventory,proximity only
+NZQ-M962,NZA-2-2274,Unnamed quarry · 2274,59.54,Aggregate,Sandstone,another inventory,proximity only
+NZQ-M964,NZG-6-2135,Turangi Quarry,0.38,Aggregate,Aggregate,another inventory,proximity only
+NZQ-M964,NZA-2-2122,Unnamed quarry · 2122,60.89,Aggregate,Ignimbrite,another inventory,proximity only
+NZQ-M976,NZA-2-5058,Sandy Ridge Road,167.14,Aggregate,Sandstone,another inventory,proximity only
+NZQ-M976,NZA-1-1283,Sandy Ridge,329.59,Aggregate,Limestone,another inventory,proximity only
+NZQ-M977,NZG-6-2105,Waitangi Pit,0.19,Aggregate,Aggregate,another inventory,proximity only
+NZQ-M984,NZA-1-1337,Rae Berkett,213.6,Aggregate,Gravel,another inventory,proximity only
+NZQ-M988,NZG-6-190,Tokaanu Pumice Pit,0.32,Pumice,Pumice,another inventory,proximity only
 NZQ-M99,NZQ-M100,QMAP M100 · mine closed,403.14,Tungsten,Gold,within QMAP,proximity only
+NZQ-M997,NZA-1-2218,Unnamed quarry · 2218,27.49,Aggregate,Sandstone,another inventory,proximity only
+NZQ-M999,NZG-6-2084,Daba's Pit,0.42,Aggregate,Aggregate,another inventory,proximity only
