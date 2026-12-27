@@ -1,0 +1,604 @@
+﻿analysis,field,token,state,unit,locator
+1,Na,20000,numeric,ppm of total inclusion fluid,Table 6
+1,K,7000,numeric,ppm of total inclusion fluid,Table 6
+1,Ca,3000,numeric,ppm of total inclusion fluid,Table 6
+1,Mg,-,dash,ppm of total inclusion fluid,Table 6
+1,Cl,16000,numeric,ppm of total inclusion fluid,Table 6
+1,SO4,5000,numeric,ppm of total inclusion fluid,Table 6
+1,B,-,dash,ppm of total inclusion fluid,Table 6
+1,HCO3,-,dash,ppm of total inclusion fluid,Table 6
+1,concentration,71000,numeric,ppm of total inclusion fluid,Table 6
+1,D/H,-,dash,as printed,Table 6
+1,free_CO2,95000,numeric,ppm of total inclusion fluid,fn. 1
+1,CO3,18000,numeric,ppm of total inclusion fluid,fn. 1
+1,Li,2000,numeric,ppm of total inclusion fluid,fn. 1
+2,Na,25000,numeric,ppm of total inclusion fluid,Table 6
+2,K,15000,numeric,ppm of total inclusion fluid,Table 6
+2,Ca,3000,numeric,ppm of total inclusion fluid,Table 6
+2,Mg,-,dash,ppm of total inclusion fluid,Table 6
+2,Cl,15000,numeric,ppm of total inclusion fluid,Table 6
+2,SO4,7000,numeric,ppm of total inclusion fluid,Table 6
+2,B,-,dash,ppm of total inclusion fluid,Table 6
+2,HCO3,-,dash,ppm of total inclusion fluid,Table 6
+2,concentration,100000,numeric,ppm of total inclusion fluid,Table 6
+2,D/H,-,dash,as printed,Table 6
+2,free_CO2,50000,numeric,ppm of total inclusion fluid,fn. 2
+2,CO3,35000,numeric,ppm of total inclusion fluid,fn. 2
+3,Na,44500,numeric,ppm of total inclusion fluid,Table 6
+3,K,18800,numeric,ppm of total inclusion fluid,Table 6
+3,Ca,tr,trace,ppm of total inclusion fluid,Table 6
+3,Mg,-,dash,ppm of total inclusion fluid,Table 6
+3,Cl,30100,numeric,ppm of total inclusion fluid,Table 6
+3,SO4,75600,numeric,ppm of total inclusion fluid,Table 6
+3,B,-,dash,ppm of total inclusion fluid,Table 6
+3,HCO3,-,dash,ppm of total inclusion fluid,Table 6
+3,concentration,169000,numeric,ppm of total inclusion fluid,Table 6
+3,D/H,-,dash,as printed,Table 6
+4,Na,30900,numeric,ppm of total inclusion fluid,Table 6
+4,K,42300,numeric,ppm of total inclusion fluid,Table 6
+4,Ca,5900,numeric,ppm of total inclusion fluid,Table 6
+4,Mg,-,dash,ppm of total inclusion fluid,Table 6
+4,Cl,110700,numeric,ppm of total inclusion fluid,Table 6
+4,SO4,13800,numeric,ppm of total inclusion fluid,Table 6
+4,B,-,dash,ppm of total inclusion fluid,Table 6
+4,HCO3,-,dash,ppm of total inclusion fluid,Table 6
+4,concentration,203600,numeric,ppm of total inclusion fluid,Table 6
+4,D/H,-,dash,as printed,Table 6
+5,Na,26600,numeric,ppm of total inclusion fluid,Table 6
+5,K,17900,numeric,ppm of total inclusion fluid,Table 6
+5,Ca,3400,numeric,ppm of total inclusion fluid,Table 6
+5,Mg,-,dash,ppm of total inclusion fluid,Table 6
+5,Cl,22800,numeric,ppm of total inclusion fluid,Table 6
+5,SO4,55500,numeric,ppm of total inclusion fluid,Table 6
+5,B,-,dash,ppm of total inclusion fluid,Table 6
+5,HCO3,-,dash,ppm of total inclusion fluid,Table 6
+5,concentration,126200,numeric,ppm of total inclusion fluid,Table 6
+5,D/H,-,dash,as printed,Table 6
+6,Na,21400,numeric,ppm of total inclusion fluid,Table 6
+6,K,13800,numeric,ppm of total inclusion fluid,Table 6
+6,Ca,2500,numeric,ppm of total inclusion fluid,Table 6
+6,Mg,-,dash,ppm of total inclusion fluid,Table 6
+6,Cl,50700,numeric,ppm of total inclusion fluid,Table 6
+6,SO4,11000,numeric,ppm of total inclusion fluid,Table 6
+6,B,-,dash,ppm of total inclusion fluid,Table 6
+6,HCO3,-,dash,ppm of total inclusion fluid,Table 6
+6,concentration,99400,numeric,ppm of total inclusion fluid,Table 6
+6,D/H,-,dash,as printed,Table 6
+7,Na,66300,numeric,ppm of total inclusion fluid,Table 6
+7,K,tr,trace,ppm of total inclusion fluid,Table 6
+7,Ca,13700,numeric,ppm of total inclusion fluid,Table 6
+7,Mg,-,dash,ppm of total inclusion fluid,Table 6
+7,Cl,101000,numeric,ppm of total inclusion fluid,Table 6
+7,SO4,5300,numeric,ppm of total inclusion fluid,Table 6
+7,B,nd,N.d.,ppm of total inclusion fluid,Table 6
+7,HCO3,18900,numeric,ppm of total inclusion fluid,Table 6
+7,concentration,199170,numeric,ppm of total inclusion fluid,Table 6
+7,D/H,-,dash,as printed,Table 6
+7,Fe3,-,dash,ppm of total inclusion fluid,fn. 4
+7,F,-,dash,ppm of total inclusion fluid,fn. 4
+7,HSiO3,12600,numeric,ppm of total inclusion fluid,fn. 4
+7,pH,6.64,numeric,pH,fn. 4
+8,Na,56500,numeric,ppm of total inclusion fluid,Table 6
+8,K,4350,numeric,ppm of total inclusion fluid,Table 6
+8,Ca,10100,numeric,ppm of total inclusion fluid,Table 6
+8,Mg,300,numeric,ppm of total inclusion fluid,Table 6
+8,Cl,107000,numeric,ppm of total inclusion fluid,Table 6
+8,SO4,17400,numeric,ppm of total inclusion fluid,Table 6
+8,B,nd,N.d.,ppm of total inclusion fluid,Table 6
+8,HCO3,-,dash,ppm of total inclusion fluid,Table 6
+8,concentration,186900,numeric,ppm of total inclusion fluid,Table 6
+8,D/H,-,dash,as printed,Table 6
+8,Fe3,-,dash,ppm of total inclusion fluid,fn. 4
+8,F,2900,numeric,ppm of total inclusion fluid,fn. 4
+8,HSiO3,-,dash,ppm of total inclusion fluid,fn. 4
+8,pH,6.35,numeric,pH,fn. 4
+8,Th,480-510,range,°C,Table 6
+9,Na,48800,numeric,ppm of total inclusion fluid,Table 6
+9,K,1050,numeric,ppm of total inclusion fluid,Table 6
+9,Ca,12640,numeric,ppm of total inclusion fluid,Table 6
+9,Mg,tr,trace,ppm of total inclusion fluid,Table 6
+9,Cl,84000,numeric,ppm of total inclusion fluid,Table 6
+9,SO4,1050,numeric,ppm of total inclusion fluid,Table 6
+9,B,nd,N.d.,ppm of total inclusion fluid,Table 6
+9,HCO3,24400,numeric,ppm of total inclusion fluid,Table 6
+9,concentration,171070,numeric,ppm of total inclusion fluid,Table 6
+9,D/H,-,dash,as printed,Table 6
+9,Fe3,-,dash,ppm of total inclusion fluid,fn. 4
+9,F,-,dash,ppm of total inclusion fluid,fn. 4
+9,HSiO3,2630,numeric,ppm of total inclusion fluid,fn. 4
+9,pH,6.70,numeric,pH,fn. 4
+10,Na,23900,numeric,ppm of total inclusion fluid,Table 6
+10,K,180,numeric,ppm of total inclusion fluid,Table 6
+10,Ca,19700,numeric,ppm of total inclusion fluid,Table 6
+10,Mg,-,dash,ppm of total inclusion fluid,Table 6
+10,Cl,41300,numeric,ppm of total inclusion fluid,Table 6
+10,SO4,280,numeric,ppm of total inclusion fluid,Table 6
+10,B,nd,N.d.,ppm of total inclusion fluid,Table 6
+10,HCO3,50000,numeric,ppm of total inclusion fluid,Table 6
+10,concentration,127560,numeric,ppm of total inclusion fluid,Table 6
+10,D/H,-,dash,as printed,Table 6
+10,Fe3,-,dash,ppm of total inclusion fluid,fn. 4
+10,F,5050,numeric,ppm of total inclusion fluid,fn. 4
+10,HSiO3,8720,numeric,ppm of total inclusion fluid,fn. 4
+10,pH,7.3,numeric,pH,fn. 4
+10,Th,330-460,range,°C,Table 6
+11,Na,2750,numeric,ppm of total inclusion fluid,Table 6
+11,K,tr,trace,ppm of total inclusion fluid,Table 6
+11,Ca,1850,numeric,ppm of total inclusion fluid,Table 6
+11,Mg,30,numeric,ppm of total inclusion fluid,Table 6
+11,Cl,2100,numeric,ppm of total inclusion fluid,Table 6
+11,SO4,820,numeric,ppm of total inclusion fluid,Table 6
+11,B,nd,N.d.,ppm of total inclusion fluid,Table 6
+11,HCO3,3150,numeric,ppm of total inclusion fluid,Table 6
+11,concentration,11390,numeric,ppm of total inclusion fluid,Table 6
+11,D/H,-,dash,as printed,Table 6
+11,Fe3,tr,trace,ppm of total inclusion fluid,fn. 4
+11,F,tr,trace,ppm of total inclusion fluid,fn. 4
+11,HSiO3,tr,trace,ppm of total inclusion fluid,fn. 4
+11,pH,6.99,numeric,pH,fn. 4
+11,Th,80-150,range,°C,Table 6
+12,Na,23300,numeric,ppm of total inclusion fluid,Table 6
+12,K,1150,numeric,ppm of total inclusion fluid,Table 6
+12,Ca,310,numeric,ppm of total inclusion fluid,Table 6
+12,Mg,-,dash,ppm of total inclusion fluid,Table 6
+12,Cl,36140,numeric,ppm of total inclusion fluid,Table 6
+12,SO4,-,dash,ppm of total inclusion fluid,Table 6
+12,B,-,dash,ppm of total inclusion fluid,Table 6
+12,HCO3,265,numeric,ppm of total inclusion fluid,Table 6
+12,concentration,61200,numeric,ppm of total inclusion fluid,Table 6
+12,D/H,-,dash,as printed,Table 6
+12,volume,100,numeric,mm³,fn. 5
+12a,Na,92.8,numeric,ppm of total inclusion fluid,Table 6
+12a,K,-,dash,ppm of total inclusion fluid,Table 6
+12a,Ca,81.0,numeric,ppm of total inclusion fluid,Table 6
+12a,Mg,2.7,numeric,ppm of total inclusion fluid,Table 6
+12a,Cl,17.7,numeric,ppm of total inclusion fluid,Table 6
+12a,SO4,75.0,numeric,ppm of total inclusion fluid,Table 6
+12a,B,-,dash,ppm of total inclusion fluid,Table 6
+12a,HCO3,244,numeric,ppm of total inclusion fluid,Table 6
+12a,concentration,513,numeric,ppm of total inclusion fluid,Table 6
+12a,D/H,-,dash,as printed,Table 6
+12a,SiO2,tr,trace,ppm of total inclusion fluid,fn. 6
+12a,pH,6.9,numeric,pH,fn. 6
+12a,Sr,0.18,numeric,ppm of total inclusion fluid,fn. 6
+12a,Ba,0.3,numeric,ppm of total inclusion fluid,fn. 6
+12a,Li,0.5,numeric,ppm of total inclusion fluid,fn. 6
+12a,Rb,0.01,numeric,ppm of total inclusion fluid,fn. 6
+13,Na,69100,numeric,ppm of total inclusion fluid,Table 6
+13,K,3300,numeric,ppm of total inclusion fluid,Table 6
+13,Ca,13700,numeric,ppm of total inclusion fluid,Table 6
+13,Mg,1660,numeric,ppm of total inclusion fluid,Table 6
+13,Cl,110000,numeric,ppm of total inclusion fluid,Table 6
+13,SO4,44800,numeric,ppm of total inclusion fluid,Table 6
+13,B,-,dash,ppm of total inclusion fluid,Table 6
+13,HCO3,-,dash,ppm of total inclusion fluid,Table 6
+13,concentration,242600,numeric,ppm of total inclusion fluid,Table 6
+13,D/H,-,dash,as printed,Table 6
+13,F,58,numeric,ppm of total inclusion fluid,fn. 8
+14,Na,88200,numeric,ppm of total inclusion fluid,Table 6
+14,K,4700,numeric,ppm of total inclusion fluid,Table 6
+14,Ca,16400,numeric,ppm of total inclusion fluid,Table 6
+14,Mg,2050,numeric,ppm of total inclusion fluid,Table 6
+14,Cl,145000,numeric,ppm of total inclusion fluid,Table 6
+14,SO4,38100,numeric,ppm of total inclusion fluid,Table 6
+14,B,-,dash,ppm of total inclusion fluid,Table 6
+14,HCO3,-,dash,ppm of total inclusion fluid,Table 6
+14,concentration,294500,numeric,ppm of total inclusion fluid,Table 6
+14,D/H,-,dash,as printed,Table 6
+14,F,63,numeric,ppm of total inclusion fluid,fn. 9
+15,Na,11980,numeric,ppm of total inclusion fluid,Table 6
+15,K,680,numeric,ppm of total inclusion fluid,Table 6
+15,Ca,1140,numeric,ppm of total inclusion fluid,Table 6
+15,Mg,920,numeric,ppm of total inclusion fluid,Table 6
+15,Cl,18830,numeric,ppm of total inclusion fluid,Table 6
+15,SO4,6680,numeric,ppm of total inclusion fluid,Table 6
+15,B,-,dash,ppm of total inclusion fluid,Table 6
+15,HCO3,-,dash,ppm of total inclusion fluid,Table 6
+15,concentration,40230,numeric,ppm of total inclusion fluid,Table 6
+15,D/H,-,dash,as printed,Table 6
+15,volume,3,numeric,cm³,fn. 10
+15a,Na,60500,numeric,ppm of total inclusion fluid,Table 6
+15a,K,9700,numeric,ppm of total inclusion fluid,Table 6
+15a,Ca,1040,numeric,ppm of total inclusion fluid,Table 6
+15a,Mg,13000,numeric,ppm of total inclusion fluid,Table 6
+15a,Cl,142000,numeric,ppm of total inclusion fluid,Table 6
+15a,SO4,1100,numeric,ppm of total inclusion fluid,Table 6
+15a,B,36,numeric,ppm of total inclusion fluid,Table 6
+15a,HCO3,1370,numeric,ppm of total inclusion fluid,Table 6
+15a,concentration,230000,numeric,ppm of total inclusion fluid,Table 6
+15a,D/H,-,dash,as printed,Table 6
+15a,Li,45,numeric,ppm of total inclusion fluid,fn. 11
+15a,Rb,2,numeric,ppm of total inclusion fluid,fn. 11
+15a,pH,4.95-6.2,range,pH,fn. 11
+15a,Eh,-10 to -130,range,mV,fn. 11
+15a,mean_Eh,-70,numeric,mV,fn. 11
+15a,Mn,0.005,numeric,ppm of total inclusion fluid,fn. 11
+15a,Fe,0.005,numeric,ppm of total inclusion fluid,fn. 11
+15a,Ti,0.008,numeric,ppm of total inclusion fluid,fn. 11
+15a,La,0.005,numeric,ppm of total inclusion fluid,fn. 11
+15a,Al,0.01,numeric,ppm of total inclusion fluid,fn. 11
+16,Na,51000,numeric,ppm of brine,Table 6
+16,K,25000,numeric,ppm of brine,Table 6
+16,Ca,40000,numeric,ppm of brine,Table 6
+16,Mg,730(?),questioned,ppm of brine,Table 6
+16,Cl,185000,numeric,ppm of brine,Table 6
+16,SO4,56,numeric,ppm of brine,Table 6
+16,B,520,numeric,ppm of brine,Table 6
+16,HCO3,-,dash,ppm of brine,Table 6
+16,concentration,309877,numeric,ppm of brine,Table 6
+16,D/H,-,dash,as printed,Table 6
+17,Na,511,numeric,ppm of total inclusion fluid,Table 6
+17,K,54.7,numeric,ppm of total inclusion fluid,Table 6
+17,Ca,92.0,numeric,ppm of total inclusion fluid,Table 6
+17,Mg,14.0,numeric,ppm of total inclusion fluid,Table 6
+17,Cl,869,numeric,ppm of total inclusion fluid,Table 6
+17,SO4,167,numeric,ppm of total inclusion fluid,Table 6
+17,B,-,dash,ppm of total inclusion fluid,Table 6
+17,HCO3,-,dash,ppm of total inclusion fluid,Table 6
+17,concentration,1842,numeric,ppm of total inclusion fluid,Table 6
+17,D/H,fn14,footnote only,as printed,Table 6
+17,NO3,4.4,numeric,ppm of total inclusion fluid,fn. 15
+17,NO2,0.69,numeric,ppm of total inclusion fluid,fn. 15
+17,SiO3,24.6,numeric,ppm of total inclusion fluid,fn. 15
+17,NH3,0.13,numeric,ppm of total inclusion fluid,fn. 15
+17,Al,5.4,numeric,ppm of total inclusion fluid,fn. 15
+17,Fe,2.18,numeric,ppm of total inclusion fluid,fn. 15
+17,pH,8.1,numeric,pH,fn. 15
+18,Na,30.2,numeric,ppm of total inclusion fluid,Table 6
+18,K,29.0,numeric,ppm of total inclusion fluid,Table 6
+18,Ca,126,numeric,ppm of total inclusion fluid,Table 6
+18,Mg,.0,numeric,ppm of total inclusion fluid,Table 6
+18,Cl,10.1,numeric,ppm of total inclusion fluid,Table 6
+18,SO4,4.2,numeric,ppm of total inclusion fluid,Table 6
+18,B,-,dash,ppm of total inclusion fluid,Table 6
+18,HCO3,-,dash,ppm of total inclusion fluid,Table 6
+18,concentration,280,numeric,ppm of total inclusion fluid,Table 6
+18,D/H,-,dash,as printed,Table 6
+18,NO3,0.033,numeric,ppm of total inclusion fluid,fn. 17
+18,NO2,0.005,numeric,ppm of total inclusion fluid,fn. 17
+18,NH4,0.63,numeric,ppm of total inclusion fluid,fn. 17
+18,Fe,0.67,numeric,ppm of total inclusion fluid,fn. 17
+18,Al,<0.6,upper limit,ppm of total inclusion fluid,fn. 17
+18,pH,7.0,numeric,pH,fn. 17
+19,Na,115,numeric,ppm of total inclusion fluid,Table 6
+19,K,53.8,numeric,ppm of total inclusion fluid,Table 6
+19,Ca,15.5,numeric,ppm of total inclusion fluid,Table 6
+19,Mg,5.1,numeric,ppm of total inclusion fluid,Table 6
+19,Cl,170,numeric,ppm of total inclusion fluid,Table 6
+19,SO4,66,numeric,ppm of total inclusion fluid,Table 6
+19,B,-,dash,ppm of total inclusion fluid,Table 6
+19,HCO3,-,dash,ppm of total inclusion fluid,Table 6
+19,concentration,433,numeric,ppm of total inclusion fluid,Table 6
+19,D/H,-,dash,as printed,Table 6
+19,NO3,0.48,numeric,ppm of total inclusion fluid,fn. 18
+19,NO2,2.4,numeric,ppm of total inclusion fluid,fn. 18
+19,SiO3,1.4,numeric,ppm of total inclusion fluid,fn. 18
+19,P,0.01,numeric,ppm of total inclusion fluid,fn. 18
+19,F,0.8,numeric,ppm of total inclusion fluid,fn. 18
+19,NH4,0.1,numeric,ppm of total inclusion fluid,fn. 18
+19,Al,0.05,numeric,ppm of total inclusion fluid,fn. 18
+19,Fe,2.2,numeric,ppm of total inclusion fluid,fn. 18
+19,pH,5.8,numeric,pH,fn. 18
+20,Na,3.00,numeric,ppm of total inclusion fluid,Table 6
+20,K,-,dash,ppm of total inclusion fluid,Table 6
+20,Ca,32.00,numeric,ppm of total inclusion fluid,Table 6
+20,Mg,8.51,numeric,ppm of total inclusion fluid,Table 6
+20,Cl,5.31,numeric,ppm of total inclusion fluid,Table 6
+20,SO4,13.16,numeric,ppm of total inclusion fluid,Table 6
+20,B,nd,N.d.,ppm of total inclusion fluid,Table 6
+20,HCO3,122.00,numeric,ppm of total inclusion fluid,Table 6
+20,concentration,184,numeric,ppm of total inclusion fluid,Table 6
+20,D/H,-,dash,as printed,Table 6
+20,pH,7.0,numeric,pH,fn. 19
+21,Na,1300,numeric,ppm of total inclusion fluid,Table 6
+21,K,380,numeric,ppm of total inclusion fluid,Table 6
+21,Ca,nd,N.d.,ppm of total inclusion fluid,Table 6
+21,Mg,nd,N.d.,ppm of total inclusion fluid,Table 6
+21,Cl,660,numeric,ppm of total inclusion fluid,Table 6
+21,SO4,nd,N.d.,ppm of total inclusion fluid,Table 6
+21,B,-,dash,ppm of total inclusion fluid,Table 6
+21,HCO3,1510,numeric,ppm of total inclusion fluid,Table 6
+21,concentration,3850,numeric,ppm of total inclusion fluid,Table 6
+21,D/H,-,dash,as printed,Table 6
+21,pH,6-6.5,range,pH,fn. 20
+22,Na,140,numeric,ppm of total inclusion fluid,Table 6
+22,K,40,numeric,ppm of total inclusion fluid,Table 6
+22,Ca,nd,N.d.,ppm of total inclusion fluid,Table 6
+22,Mg,nd,N.d.,ppm of total inclusion fluid,Table 6
+22,Cl,40,numeric,ppm of total inclusion fluid,Table 6
+22,SO4,nd,N.d.,ppm of total inclusion fluid,Table 6
+22,B,-,dash,ppm of total inclusion fluid,Table 6
+22,HCO3,320,numeric,ppm of total inclusion fluid,Table 6
+22,concentration,540,numeric,ppm of total inclusion fluid,Table 6
+22,D/H,-,dash,as printed,Table 6
+22,pH,6-6.5,range,pH,fn. 20
+22,volume,35,numeric,mm³,fn. 22
+23,Na,1310-1320,range,ppm of total inclusion fluid,Table 6
+23,K,90-120,range,ppm of total inclusion fluid,Table 6
+23,Ca,-,dash,ppm of total inclusion fluid,Table 6
+23,Mg,-,dash,ppm of total inclusion fluid,Table 6
+23,Cl,580-620,range,ppm of total inclusion fluid,Table 6
+23,SO4,-,dash,ppm of total inclusion fluid,Table 6
+23,B,-,dash,ppm of total inclusion fluid,Table 6
+23,HCO3,1470-1510,range,ppm of total inclusion fluid,Table 6
+23,concentration,3470-3540,range,ppm of total inclusion fluid,Table 6
+23,D/H,-,dash,as printed,Table 6
+24,Na,8200,numeric,ppm of total inclusion fluid,Table 6
+24,K,nd,N.d.,ppm of total inclusion fluid,Table 6
+24,Ca,42000,numeric,ppm of total inclusion fluid,Table 6
+24,Mg,-,dash,ppm of total inclusion fluid,Table 6
+24,Cl,83600,numeric,ppm of total inclusion fluid,Table 6
+24,SO4,-,dash,ppm of total inclusion fluid,Table 6
+24,B,-,dash,ppm of total inclusion fluid,Table 6
+24,HCO3,2100,numeric,ppm of total inclusion fluid,Table 6
+24,concentration,135900,numeric,ppm of total inclusion fluid,Table 6
+24,D/H,-,dash,as printed,Table 6
+24,pH,5-5.5,range,pH,fn. 25
+24,volume,89,numeric,mm³,fn. 26
+25,Na,830,numeric,ppm of total inclusion fluid,Table 6
+25,K,nd,N.d.,ppm of total inclusion fluid,Table 6
+25,Ca,70400,numeric,ppm of total inclusion fluid,Table 6
+25,Mg,-,dash,ppm of total inclusion fluid,Table 6
+25,Cl,158800,numeric,ppm of total inclusion fluid,Table 6
+25,SO4,-,dash,ppm of total inclusion fluid,Table 6
+25,B,-,dash,ppm of total inclusion fluid,Table 6
+25,HCO3,nd,N.d.,ppm of total inclusion fluid,Table 6
+25,concentration,230000,numeric,ppm of total inclusion fluid,Table 6
+25,D/H,-,dash,as printed,Table 6
+25,pH,5-5.5,range,pH,fn. 25
+25,volume,63,numeric,mm³,fn. 27
+26,Na,12500,numeric,ppm of total inclusion fluid,Table 6
+26,K,-,dash,ppm of total inclusion fluid,Table 6
+26,Ca,13900,numeric,ppm of total inclusion fluid,Table 6
+26,Mg,-,dash,ppm of total inclusion fluid,Table 6
+26,Cl,47700,numeric,ppm of total inclusion fluid,Table 6
+26,SO4,-,dash,ppm of total inclusion fluid,Table 6
+26,B,-,dash,ppm of total inclusion fluid,Table 6
+26,HCO3,nd,N.d.,ppm of total inclusion fluid,Table 6
+26,concentration,74000,numeric,ppm of total inclusion fluid,Table 6
+26,D/H,-,dash,as printed,Table 6
+26,volume,7,numeric,mm³,fn. 28
+27,Na,15427,numeric,ppm of total inclusion fluid,Table 6
+27,K,6333,numeric,ppm of total inclusion fluid,Table 6
+27,Ca,57209,numeric,ppm of total inclusion fluid,Table 6
+27,Mg,nd,N.d.,ppm of total inclusion fluid,Table 6
+27,Cl,65890,numeric,ppm of total inclusion fluid,Table 6
+27,SO4,15600,numeric,ppm of total inclusion fluid,Table 6
+27,B,-,dash,ppm of total inclusion fluid,Table 6
+27,HCO3,120290,numeric,ppm of total inclusion fluid,Table 6
+27,concentration,290995,numeric,ppm of total inclusion fluid,Table 6
+27,D/H,-,dash,as printed,Table 6
+27,SiO2,7346,numeric,ppm of total inclusion fluid,fn. 29
+27,Al,2900,numeric,ppm of total inclusion fluid,fn. 29
+28,Na,21000,numeric,ppm of total inclusion fluid,Table 6
+28,K,23000,numeric,ppm of total inclusion fluid,Table 6
+28,Ca,4000,numeric,ppm of total inclusion fluid,Table 6
+28,Mg,-,dash,ppm of total inclusion fluid,Table 6
+28,Cl,53000,numeric,ppm of total inclusion fluid,Table 6
+28,SO4,nd,N.d.,ppm of total inclusion fluid,Table 6
+28,B,-,dash,ppm of total inclusion fluid,Table 6
+28,HCO3,-,dash,ppm of total inclusion fluid,Table 6
+28,concentration,106200,numeric,ppm of total inclusion fluid,Table 6
+28,D/H,-,dash,as printed,Table 6
+28,F,4000,numeric,ppm of total inclusion fluid,fn. 32
+29,Na,25000,numeric,ppm of total inclusion fluid,Table 6
+29,K,3000,numeric,ppm of total inclusion fluid,Table 6
+29,Ca,3000,numeric,ppm of total inclusion fluid,Table 6
+29,Mg,3000,numeric,ppm of total inclusion fluid,Table 6
+29,Cl,49000,numeric,ppm of total inclusion fluid,Table 6
+29,SO4,nd,N.d.,ppm of total inclusion fluid,Table 6
+29,B,-,dash,ppm of total inclusion fluid,Table 6
+29,HCO3,5100,numeric,ppm of total inclusion fluid,Table 6
+29,concentration,89500,numeric,ppm of total inclusion fluid,Table 6
+29,D/H,-,dash,as printed,Table 6
+29,F,1400,numeric,ppm of total inclusion fluid,fn. 33
+30,Na,7300,numeric,ppm of total inclusion fluid,Table 6
+30,K,1400,numeric,ppm of total inclusion fluid,Table 6
+30,Ca,7300,numeric,ppm of total inclusion fluid,Table 6
+30,Mg,-,dash,ppm of total inclusion fluid,Table 6
+30,Cl,4000,numeric,ppm of total inclusion fluid,Table 6
+30,SO4,nd,N.d.,ppm of total inclusion fluid,Table 6
+30,B,-,dash,ppm of total inclusion fluid,Table 6
+30,HCO3,32000,numeric,ppm of total inclusion fluid,Table 6
+30,concentration,53900,numeric,ppm of total inclusion fluid,Table 6
+30,D/H,-,dash,as printed,Table 6
+31,Na,57100,numeric,ppm of total inclusion fluid,Table 6
+31,K,2700,numeric,ppm of total inclusion fluid,Table 6
+31,Ca,18000,numeric,ppm of total inclusion fluid,Table 6
+31,Mg,2400,numeric,ppm of total inclusion fluid,Table 6
+31,Cl,124600,numeric,ppm of total inclusion fluid,Table 6
+31,SO4,<3300,upper limit,ppm of total inclusion fluid,Table 6
+31,B,30,numeric,ppm of total inclusion fluid,Table 6
+31,HCO3,-,dash,ppm of total inclusion fluid,Table 6
+31,concentration,208130,numeric,ppm of total inclusion fluid,Table 6
+31,D/H,+3.5,numeric,as printed,Table 6
+32,Na,48000,numeric,ppm of total inclusion fluid,Table 6
+32,K,2400,numeric,ppm of total inclusion fluid,Table 6
+32,Ca,13000,numeric,ppm of total inclusion fluid,Table 6
+32,Mg,<1300,upper limit,ppm of total inclusion fluid,Table 6
+32,Cl,91000,numeric,ppm of total inclusion fluid,Table 6
+32,SO4,<19000,upper limit,ppm of total inclusion fluid,Table 6
+32,B,500,numeric,ppm of total inclusion fluid,Table 6
+32,HCO3,-,dash,ppm of total inclusion fluid,Table 6
+32,concentration,175000,numeric,ppm of total inclusion fluid,Table 6
+32,D/H,+1.4,numeric,as printed,Table 6
+33,Na,25000,numeric,ppm of total inclusion fluid,Table 6
+33,K,4600,numeric,ppm of total inclusion fluid,Table 6
+33,Ca,15000,numeric,ppm of total inclusion fluid,Table 6
+33,Mg,2100,numeric,ppm of total inclusion fluid,Table 6
+33,Cl,63600,numeric,ppm of total inclusion fluid,Table 6
+33,SO4,<6400,upper limit,ppm of total inclusion fluid,Table 6
+33,B,100,numeric,ppm of total inclusion fluid,Table 6
+33,HCO3,-,dash,ppm of total inclusion fluid,Table 6
+33,concentration,116800,numeric,ppm of total inclusion fluid,Table 6
+33,D/H,+0.5,numeric,as printed,Table 6
+34,Na,7200,numeric,ppm of total inclusion fluid,Table 6
+34,K,6500,numeric,ppm of total inclusion fluid,Table 6
+34,Ca,10400,numeric,ppm of total inclusion fluid,Table 6
+34,Mg,3600,numeric,ppm of total inclusion fluid,Table 6
+34,Cl,17600,numeric,ppm of total inclusion fluid,Table 6
+34,SO4,<18000,upper limit,ppm of total inclusion fluid,Table 6
+34,B,<360,upper limit,ppm of total inclusion fluid,Table 6
+34,HCO3,-,dash,ppm of total inclusion fluid,Table 6
+34,concentration,63660,numeric,ppm of total inclusion fluid,Table 6
+34,D/H,-4.6,numeric,as printed,Table 6
+35,Na,71600,numeric,ppm of total inclusion fluid,Table 6
+35,K,3100,numeric,ppm of total inclusion fluid,Table 6
+35,Ca,17000,numeric,ppm of total inclusion fluid,Table 6
+35,Mg,2800,numeric,ppm of total inclusion fluid,Table 6
+35,Cl,129600,numeric,ppm of total inclusion fluid,Table 6
+35,SO4,<3000,upper limit,ppm of total inclusion fluid,Table 6
+35,B,<80,upper limit,ppm of total inclusion fluid,Table 6
+35,HCO3,-,dash,ppm of total inclusion fluid,Table 6
+35,concentration,227000,numeric,ppm of total inclusion fluid,Table 6
+35,D/H,+0.9,numeric,as printed,Table 6
+36,Na,470,numeric,ppm of total inclusion fluid,Table 6
+36,K,110,numeric,ppm of total inclusion fluid,Table 6
+36,Ca,60,numeric,ppm of total inclusion fluid,Table 6
+36,Mg,<100,upper limit,ppm of total inclusion fluid,Table 6
+36,Cl,630,numeric,ppm of total inclusion fluid,Table 6
+36,SO4,630,numeric,ppm of total inclusion fluid,Table 6
+36,B,-,dash,ppm of total inclusion fluid,Table 6
+36,HCO3,-,dash,ppm of total inclusion fluid,Table 6
+36,concentration,2000,numeric,ppm of total inclusion fluid,Table 6
+36,D/H,-5.2,numeric,as printed,Table 6
+37,Na,120,numeric,ppm of total inclusion fluid,Table 6
+37,K,30,numeric,ppm of total inclusion fluid,Table 6
+37,Ca,<1100,upper limit,ppm of total inclusion fluid,Table 6
+37,Mg,280,numeric,ppm of total inclusion fluid,Table 6
+37,Cl,<140,upper limit,ppm of total inclusion fluid,Table 6
+37,SO4,670,numeric,ppm of total inclusion fluid,Table 6
+37,B,<3,upper limit,ppm of total inclusion fluid,Table 6
+37,HCO3,-,dash,ppm of total inclusion fluid,Table 6
+37,concentration,2300,numeric,ppm of total inclusion fluid,Table 6
+37,D/H,-,dash,as printed,Table 6
+38,Na,45200,numeric,ppm of total inclusion fluid,Table 6
+38,K,2400,numeric,ppm of total inclusion fluid,Table 6
+38,Ca,6000,numeric,ppm of total inclusion fluid,Table 6
+38,Mg,2100,numeric,ppm of total inclusion fluid,Table 6
+38,Cl,84000,numeric,ppm of total inclusion fluid,Table 6
+38,SO4,3400,numeric,ppm of total inclusion fluid,Table 6
+38,B,-,dash,ppm of total inclusion fluid,Table 6
+38,HCO3,-,dash,ppm of total inclusion fluid,Table 6
+38,concentration,143100,numeric,ppm of total inclusion fluid,Table 6
+38,D/H,+3.2,numeric,as printed,Table 6
+39,Na,41000,numeric,ppm of total inclusion fluid,Table 6
+39,K,3200,numeric,ppm of total inclusion fluid,Table 6
+39,Ca,4400,numeric,ppm of total inclusion fluid,Table 6
+39,Mg,6100,numeric,ppm of total inclusion fluid,Table 6
+39,Cl,78000,numeric,ppm of total inclusion fluid,Table 6
+39,SO4,5900,numeric,ppm of total inclusion fluid,Table 6
+39,B,-,dash,ppm of total inclusion fluid,Table 6
+39,HCO3,-,dash,ppm of total inclusion fluid,Table 6
+39,concentration,138600,numeric,ppm of total inclusion fluid,Table 6
+39,D/H,+2.3,numeric,as printed,Table 6
+40,Na,17300,numeric,ppm of total inclusion fluid,Table 6
+40,K,4300,numeric,ppm of total inclusion fluid,Table 6
+40,Ca,8400,numeric,ppm of total inclusion fluid,Table 6
+40,Mg,2800,numeric,ppm of total inclusion fluid,Table 6
+40,Cl,47000,numeric,ppm of total inclusion fluid,Table 6
+40,SO4,12900,numeric,ppm of total inclusion fluid,Table 6
+40,B,-,dash,ppm of total inclusion fluid,Table 6
+40,HCO3,-,dash,ppm of total inclusion fluid,Table 6
+40,concentration,92700,numeric,ppm of total inclusion fluid,Table 6
+40,D/H,-0.2,numeric,as printed,Table 6
+41,Na,55400,numeric,ppm of total inclusion fluid,Table 6
+41,K,3100,numeric,ppm of total inclusion fluid,Table 6
+41,Ca,20600,numeric,ppm of total inclusion fluid,Table 6
+41,Mg,4000,numeric,ppm of total inclusion fluid,Table 6
+41,Cl,115000,numeric,ppm of total inclusion fluid,Table 6
+41,SO4,fn37,footnote only,ppm of total inclusion fluid,Table 6
+41,B,-,dash,ppm of total inclusion fluid,Table 6
+41,HCO3,-,dash,ppm of total inclusion fluid,Table 6
+41,concentration,>198100,lower bound,ppm of total inclusion fluid,Table 6
+41,D/H,+1.8,numeric,as printed,Table 6
+42,Na,53400,numeric,ppm of total inclusion fluid,Table 6
+42,K,2500,numeric,ppm of total inclusion fluid,Table 6
+42,Ca,20400,numeric,ppm of total inclusion fluid,Table 6
+42,Mg,2200,numeric,ppm of total inclusion fluid,Table 6
+42,Cl,120000,numeric,ppm of total inclusion fluid,Table 6
+42,SO4,1000,numeric,ppm of total inclusion fluid,Table 6
+42,B,40,numeric,ppm of total inclusion fluid,Table 6
+42,HCO3,-,dash,ppm of total inclusion fluid,Table 6
+42,concentration,199540,numeric,ppm of total inclusion fluid,Table 6
+42,D/H,+4.0,numeric,as printed,Table 6
+43,Na,39000,numeric,ppm of total inclusion fluid,Table 6
+43,K,3200,numeric,ppm of total inclusion fluid,Table 6
+43,Ca,18500,numeric,ppm of total inclusion fluid,Table 6
+43,Mg,3400,numeric,ppm of total inclusion fluid,Table 6
+43,Cl,83000,numeric,ppm of total inclusion fluid,Table 6
+43,SO4,nd,N.d.,ppm of total inclusion fluid,Table 6
+43,B,100,numeric,ppm of total inclusion fluid,Table 6
+43,HCO3,-,dash,ppm of total inclusion fluid,Table 6
+43,concentration,+147200,printed plus,ppm of total inclusion fluid,Table 6
+43,D/H,+2.7,numeric,as printed,Table 6
+44,Na,16800,numeric,ppm of total inclusion fluid,Table 6
+44,K,600,numeric,ppm of total inclusion fluid,Table 6
+44,Ca,1600,numeric,ppm of total inclusion fluid,Table 6
+44,Mg,1200,numeric,ppm of total inclusion fluid,Table 6
+44,Cl,21400,numeric,ppm of total inclusion fluid,Table 6
+44,SO4,3600,numeric,ppm of total inclusion fluid,Table 6
+44,B,40,numeric,ppm of total inclusion fluid,Table 6
+44,HCO3,-,dash,ppm of total inclusion fluid,Table 6
+44,concentration,45200,numeric,ppm of total inclusion fluid,Table 6
+44,D/H,-0.1,numeric,as printed,Table 6
+45,Na,17900,numeric,ppm of total inclusion fluid,Table 6
+45,K,1000,numeric,ppm of total inclusion fluid,Table 6
+45,Ca,6300,numeric,ppm of total inclusion fluid,Table 6
+45,Mg,-,dash,ppm of total inclusion fluid,Table 6
+45,Cl,42900,numeric,ppm of total inclusion fluid,Table 6
+45,SO4,4300,numeric,ppm of total inclusion fluid,Table 6
+45,B,-,dash,ppm of total inclusion fluid,Table 6
+45,HCO3,1900,numeric,ppm of total inclusion fluid,Table 6
+45,concentration,83200,numeric,ppm of total inclusion fluid,Table 6
+45,D/H,-,dash,as printed,Table 6
+45,Sr,8900,numeric,ppm of total inclusion fluid,fn. 38
+45,water,0.19,numeric,% sample,fn. 38
+46,Na,2400,numeric,ppm of total inclusion fluid,Table 6
+46,K,200,numeric,ppm of total inclusion fluid,Table 6
+46,Ca,14600,numeric,ppm of total inclusion fluid,Table 6
+46,Mg,-,dash,ppm of total inclusion fluid,Table 6
+46,Cl,18400,numeric,ppm of total inclusion fluid,Table 6
+46,SO4,17200,numeric,ppm of total inclusion fluid,Table 6
+46,B,-,dash,ppm of total inclusion fluid,Table 6
+46,HCO3,24500,numeric,ppm of total inclusion fluid,Table 6
+46,concentration,76300,numeric,ppm of total inclusion fluid,Table 6
+46,D/H,-,dash,as printed,Table 6
+46,Sr,nd,N.d.,ppm of total inclusion fluid,fn. 38
+46,water,0.28,numeric,% sample,fn. 38
+47,Na,6800,numeric,ppm of total inclusion fluid,Table 6
+47,K,500,numeric,ppm of total inclusion fluid,Table 6
+47,Ca,5700,numeric,ppm of total inclusion fluid,Table 6
+47,Mg,-,dash,ppm of total inclusion fluid,Table 6
+47,Cl,13400,numeric,ppm of total inclusion fluid,Table 6
+47,SO4,11000,numeric,ppm of total inclusion fluid,Table 6
+47,B,-,dash,ppm of total inclusion fluid,Table 6
+47,HCO3,4000,numeric,ppm of total inclusion fluid,Table 6
+47,concentration,45900,numeric,ppm of total inclusion fluid,Table 6
+47,D/H,-,dash,as printed,Table 6
+47,Sr,4600,numeric,ppm of total inclusion fluid,fn. 38
+47,water,0.15,numeric,% sample,fn. 38
+48,Na,9900,numeric,ppm of total inclusion fluid,Table 6
+48,K,30,numeric,ppm of total inclusion fluid,Table 6
+48,Ca,38200,numeric,ppm of total inclusion fluid,Table 6
+48,Mg,-,dash,ppm of total inclusion fluid,Table 6
+48,Cl,88200,numeric,ppm of total inclusion fluid,Table 6
+48,SO4,33600,numeric,ppm of total inclusion fluid,Table 6
+48,B,-,dash,ppm of total inclusion fluid,Table 6
+48,HCO3,nd,N.d.,ppm of total inclusion fluid,Table 6
+48,concentration,173700,numeric,ppm of total inclusion fluid,Table 6
+48,D/H,-,dash,as printed,Table 6
+48,Sr,3800,numeric,ppm of total inclusion fluid,fn. 38
+48,water,0.11,numeric,% sample,fn. 38
+49,Na,8200,numeric,ppm of total inclusion fluid,Table 6
+49,K,100,numeric,ppm of total inclusion fluid,Table 6
+49,Ca,42500,numeric,ppm of total inclusion fluid,Table 6
+49,Mg,-,dash,ppm of total inclusion fluid,Table 6
+49,Cl,88800,numeric,ppm of total inclusion fluid,Table 6
+49,SO4,35800,numeric,ppm of total inclusion fluid,Table 6
+49,B,-,dash,ppm of total inclusion fluid,Table 6
+49,HCO3,29800,numeric,ppm of total inclusion fluid,Table 6
+49,concentration,210200,numeric,ppm of total inclusion fluid,Table 6
+49,D/H,-,dash,as printed,Table 6
+49,Sr,5000,numeric,ppm of total inclusion fluid,fn. 38
+49,water,0.16,numeric,% sample,fn. 38

@@ -1208,6 +1208,11 @@ sigeom-nonmetal.csv,8366cb5dade5992a4b9042d86f625ab5b3779aa3b81a00cb47180a156aa2
 sigeom-metal.csv,bffdbe63edc73ba3070f2fdcac2fff71d02d4d4542b433f6e34a7acca517d914,3310464,https://gq.mines.gouv.qc.ca/documents/SIGEOM/TOUTQC/FRA/CSV/SIGEOM_QC_Indices_gites_mines_et_carrieres_CSV/Substances%20metalliques.csv
 grand-est.json,95c6abb792d70e7a148eeec5d2d4b03111d8d27559eb5ae4bc9d75054f64d763,17749,https://www.data.gouv.fr/api/1/datasets/carrieres-en-activite-dans-le-grand-est/
 grand-est.zip,8145e5ea226fdb7151abbf4254e9317bb133b30048b0f2d51a5b0544f6a5f787,420677,https://atom.geo-ide.developpement-durable.gouv.fr/atomArchive/GetResource?id=acf4be34-7537-484b-bbaf-37619ee8ecdb&dataType=dataset
+sary46/283105.pdf,534a1acb10c0f27d5e560c961efa7bf1c6fffefcf6fc66a12e846dfbd66272a4,22036614,https://hearings.ndbecology.gov.kz/Public/PubHearings/LoadFile/283105
+sary46/268851.pdf,99f98051ea2af920c3fbc202bd67d291836bf8b00f4859669492d27d47137f90,8460872,https://hearings.ndbecology.gov.kz/Public/PubHearings/LoadFile/268851
+sary46/218499.pdf,2f661d711cb40d5c794afa13a66337cc1cd5b0932a19ea403e8e2abaaf0e2cea,826689,https://hearings.ndbecology.gov.kz/Public/PubHearings/LoadFile/218499
+sary46/325205.pdf,62021f3f7747b609eb99ffdbb52067e0911f5d46c2b394ba6ba3d7b82de5bc43,14773235,https://hearings.ndbecology.gov.kz/Public/PubHearings/LoadFile/325205
+sary46/1.zip,f05d7ac0a13bb32f8f64e32f736a98b41efb6fa130b71a774a3b73ce772147a6,34377030,https://pubs.usgs.gov/of/2010/1124/of2010-1124_data/1-KAZAKHSTAN_REGIONAL.zip
 carpath45/min0rows.json,15348c9a7cf2b0b8d1dedf164be713b166bbc09bc01f68f236725b3a7815c0c1,1528439,https://services-eu1.arcgis.com/uX65j1ITx4VTS3tf/ArcGIS/rest/services/mr_exploatare/FeatureServer/0/query?where=1%3D1&outFields=%2A&returnGeometry=true&orderByFields=OBJECTID&f=json
 tatry44/gn.zip,d800c78785f1ad701b5a9a4b1b1b879246b6be2ce4b898aa031f5d0ae6af2899,12837043,https://opendata.skgeodesy.sk/static/INSPIRE/Geographical_names/inspire_gn_gpkg.zip
 tatry44/lnba.xlsx,043045655a7f9449b44526a5a823afb58e42322da4271bfaa36efc071a8dc151,35062,https://www.hbu.sk/files/documents/loziska-nevyhradenych-nerastov/obu-ba-evidencia-lnn-k-20_02_2025.xlsx

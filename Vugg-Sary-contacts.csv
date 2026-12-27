@@ -1,0 +1,18 @@
+﻿area,reference,relation,edge_m,scope
+D-1,CS-1,inside,3401,Compare ore extent only
+D-1,KQS-7,outside,5333,Compare ore extent only
+D-2,CS-7,inside,815,Compare ore extent only
+D-2,KQS-10,inside,1497,Compare ore extent only
+A-4,CS-7,outside,1250,Compare ore extent only
+A-4,KQS-10,outside,982,Compare ore extent only
+D-4,CS-5,inside,190,Compare ore extent only
+D-4,KQS-6,inside,181,Group reference only
+D-3,CS-2,inside,305,Compare ore extent only
+D-6,CS-3,inside,903,Compare ore extent only
+D-7,CS-4,inside,499,Compare ore extent only
+D-8,CS-6,outside,83,Compare ore extent only
+D-9,CS-8,outside,224,Compare ore extent only
+A-2,CS-8,outside,224,Compare ore extent only
+A-5,CS-7,inside,385,Compare ore extent only
+A-5,KQS-10,inside,414,Compare ore extent only
+A-1,CS-8,inside,224,Compare ore extent only

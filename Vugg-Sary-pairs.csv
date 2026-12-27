@@ -1,0 +1,183 @@
+﻿later,name,nearest,nearest_name,distance_m,field_nearest,field_gap_m,same_label,label_hits
+TS-1,Sovetskoe,T-26,Kochubay,10309.04,T-26,10333.92,no,T-23
+TS-2,Kirei,T-23,Sovetskoe,13432.64,T-23,13475.68,no,
+TS-3,,T-96,Proletarskoe V,2795.08,T-96,2825.13,no,
+TS-4,,T-24,Lyudmilovskoe,1594.52,T-24,1592.91,no,
+TS-5,,T-96,Proletarskoe V,1787.81,T-96,1803.71,no,
+TS-6,,T-25,,3562.51,T-25,3581.07,no,
+TS-7,Proletarskoe V,T-96,Proletarskoe V,1276.54,T-96,1197.73,yes,T-96
+TS-8,Lyudmilovskoe,T-96,Proletarskoe V,1041.49,T-96,1089.92,no,T-24
+TS-9,,T-25,,1673.68,T-25,1746.52,no,
+TS-10,Smirnovskoe,T-25,,4255.23,T-25,4277.7,no,T-19
+TS-11,,T-28,Toropushinskoe,10619.79,T-28,10698.38,no,
+TS-12,Borisovskoe,T-22,Borisovskoe,1499.01,T-22,1431.44,yes,T-22
+TS-13,,T-20,,3004.31,T-20,3040.2,no,
+TS-14,Tassay,T-15,Tassay,2045.83,T-15,2101.86,yes,T-15
+TS-15,Akimovskoe,T-16,Akimovskoe,3017.73,T-16,2998.38,yes,T-16
+TS-16,,T-14,,2490.65,T-14,2556.64,no,
+TS-17,Altynkazgan,T-88,Altynkazgan,409.8,T-88,412.25,yes,T-88
+TS-18,,T-88,Altynkazgan,1695.13,T-88,1758.47,no,
+TS-19,Kiyminskoe,T-12,Kiyminskoe,2674.41,T-12,2610.04,yes,T-12
+TS-20,Kieilin,T-12,Kiyminskoe,2512.64,T-12,2587.19,no,
+TS-21,,T-7,,6057.97,T-7,6035.03,no,
+TS-22,Shoum,T-55,Shoum,1168.37,T-55,1093.01,yes,T-55
+TS-23,,T-55,Shoum,8111.35,T-55,8128.4,no,
+TS-24,Aksu-2,T-59,Aksu-2,3233.61,T-59,3194.71,yes,T-59
+TS-25,Aksu,T-58,Aksu,1190.44,T-58,1262.82,yes,T-58
+TS-26,Kenen,T-101,Kenen,3927.1,T-54,10025.6,yes,T-101
+TS-27,Mialy,T-89,Mialy,6539.92,T-89,6599.01,yes,T-89
+TS-28,Toropushinskoe,T-63,Shabdar,994.88,T-63,1035.51,no,T-28
+TS-29,,T-62,,1521.27,T-62,1503.08,no,
+TS-30,Sharykty,T-61,Sharykty,694.61,T-61,773.68,yes,T-61
+TS-31,Shabdar west,T-75,Shabdar west.,2089.25,T-75,2135.09,yes,T-75
+TS-32,Kopkazgan,T-103,Kopkazgan,1170.18,T-101,726.48,yes,T-103
+TS-33,,T-53,,804.45,T-53,727.1,no,
+TS-34,Tersakkanskoe,T-54,Tersakkanskoe,2206.86,T-54,2173.82,yes,T-54
+TS-35,Berden,T-52,Berden,524.5,T-52,532.77,yes,T-52
+TS-36,,T-60,,3711.99,T-60,3750.22,no,
+TS-37,Kipshapskoe,T-47,Kipshapskoe,826.27,T-47,772.82,yes,T-47
+TS-38,,T-50,,11227.89,T-50,11206.99,no,
+TS-39,Kokbaytal,T-1,Kokbaytal,82.46,T-1,0.0,yes,T-1
+TS-40,,T-2,,82.31,T-2,0.01,no,
+TS-41,,T-3,,81.46,T-3,0.01,no,
+TS-42,,T-4,,81.53,T-4,0.01,no,
+TS-43,,T-5,,80.92,T-5,0.01,no,
+TS-44,Tastyadyr,T-6,Tastyadyr,81.19,T-6,0.01,yes,T-6
+TS-45,Baltaly,T-8,Baltaly,80.44,T-8,0.01,yes,T-8
+TS-46,,T-9,,80.79,T-9,0.0,no,
+TS-47,,T-10,,80.71,T-10,0.02,no,
+TS-48,Algabas,T-11,Algabas,80.9,T-11,0.0,yes,T-11
+TS-49,,T-17,,80.55,T-17,0.01,no,
+TS-50,Atbasar,T-18,Atbasar,80.49,T-18,0.01,yes,T-18
+TS-51,,T-21,,80.52,T-21,0.01,no,
+TS-52,Kochubay,T-26,Kochubay,81.27,T-26,0.01,yes,T-26
+TS-53,Trtyakovskoe,T-27,Trtyakovskoe,81.13,T-27,0.01,yes,T-27
+TS-54,Bogorodskoe,T-29,Bogorodskoe,80.98,T-29,0.0,yes,T-29
+TS-55,Valimirovskoe,T-30,Valimirovskoe,81.22,T-30,0.0,yes,T-30
+TS-56,Doroginskoe,T-31,Doroginskoe,80.75,T-31,0.01,yes,T-31
+TS-57,Krasnopolyanskoe,T-32,Krasnopolyanskoe,80.81,T-32,0.0,yes,T-32
+TS-58,Konyr,T-33,Konyr,80.25,T-33,0.01,yes,T-33
+TS-59,,T-34,,80.21,T-34,0.01,no,
+TS-60,,T-35,,80.35,T-35,0.01,no,
+TS-61,,T-36,,80.27,T-36,0.01,no,
+TS-62,Katerinovskoe,T-37,Katerinovskoe,80.07,T-37,0.01,yes,T-37
+TS-63,,T-38,,79.8,T-38,0.01,no,
+TS-64,,T-39,,79.79,T-39,0.01,no,
+TS-65,,T-40,,79.84,T-40,0.0,no,
+TS-66,Zholboldy,T-41,Zholboldy,80.0,T-41,0.01,yes,T-41
+TS-67,,T-42,,80.22,T-42,0.01,no,
+TS-68,Narymbay,T-43,Narymbay,78.85,T-43,0.0,yes,T-43
+TS-69,Kulan-Utles,T-44,Kulan-Utles,75.96,T-44,0.01,yes,T-44
+TS-70,Byrkutunbay,T-45,Byrkutunbay,76.11,T-45,0.01,yes,T-45
+TS-71,Kokmombek,T-46,Kokmombek,76.76,T-46,0.0,yes,T-46
+TS-72,,T-48,,77.69,T-48,0.01,no,
+TS-73,,T-49,,77.71,T-49,0.01,no,
+TS-74,,T-50,,78.15,T-50,0.01,no,
+TS-75,,T-51,,78.23,T-51,0.0,no,
+TS-76,,T-56,,78.43,T-56,0.01,no,
+TS-77,,T-57,,78.39,T-57,0.01,no,
+TS-78,Shabdar,T-63,Shabdar,79.11,T-63,0.01,yes,T-63
+TS-79,,T-64,,79.04,T-64,0.01,no,
+TS-80,,T-65,,79.02,T-65,0.0,no,
+TS-81,,T-66,,78.93,T-66,0.01,no,
+TS-82,,T-67,,78.59,T-67,0.01,no,
+TS-83,Kzyl-Oba,T-68,Kzyl-Oba,78.75,T-68,0.01,yes,T-68
+TS-84,,T-69,,78.46,T-69,0.01,no,
+TS-85,,T-70,,78.36,T-70,0.01,no,
+TS-86,,T-71,,78.13,T-71,0.0,no,
+TS-87,,T-72,,78.06,T-72,0.0,no,
+TS-88,,T-73,,79.42,T-73,0.01,no,
+TS-89,,T-74,,79.31,T-74,0.0,no,
+TS-90,,T-76,,80.25,T-76,0.01,no,
+TS-91,,T-77,,80.24,T-77,0.01,no,
+TS-92,Ushkarasu,T-78,Ushkarasu,80.31,T-78,0.01,yes,T-78
+TS-93,,T-79,,80.45,T-79,0.0,no,
+TS-94,Kayuk-Kalkan,T-80,Kayuk-Kalkan,80.54,T-80,0.0,yes,T-80
+TS-95,Orta-Kara,T-81,Orta-Kara,80.58,T-81,0.01,yes,T-81
+TS-96,,T-82,,80.23,T-82,0.01,no,
+TS-97,Proletarskoe,T-83,Proletarskoe,81.06,T-83,0.0,yes,T-83
+TS-98,Drill-hole N-11,T-84,Drill-hole N-11,81.11,T-84,0.01,yes,T-84
+TS-99,Lozovskoe,T-85,Lozovskoe,78.24,T-85,0.01,yes,T-85
+TS-100,Kokpekty-I,T-86,Kokpekty-I,80.6,T-86,0.01,yes,T-86
+TS-101,Area No 8,T-87,Area No 8,82.29,T-87,0.0,yes,T-87
+TS-102,Drill-hole 138,T-90,Drill-hole 138,80.02,T-90,0.01,yes,T-90
+TS-103,Drill-hole P-265,T-91,Drill-hole P-265,80.53,T-91,0.0,yes,T-91
+TS-104,Poltavskoe,T-92,Poltavskoe,80.94,T-92,0.02,yes,T-92
+TS-105,Drill-hole N-10,T-93,Drill-hole N-10,81.18,T-93,0.0,yes,T-93
+TS-106,Drill-hole X-124,T-94,Drill-hole X-124,81.08,T-94,0.0,yes,T-94
+TS-107,Drill-hole N-16,T-94,Drill-hole X-124,81.08,T-94,0.0,no,T-95
+TS-108,Proletarskoe IV-IX,T-96,Proletarskoe V,80.94,T-96,0.01,no,T-97
+TS-109,Drill-hole ╒-103,T-98,Drill-hole Х-103,81.01,T-98,0.01,yes,T-98
+TS-110,Spasskoe,T-99,Spasskoe,80.73,T-99,0.01,yes,T-99
+TS-111,Achily-I,T-100,Achily-I,80.29,T-100,0.01,yes,T-100
+TS-112,Kokdombak,T-102,Kokdombak,78.53,T-102,0.0,yes,T-102
+TS-113,Prirechnoe,T-104,Prirechnoe,81.27,T-104,0.0,yes,T-104
+CS-1,Dzhezkazgan,N-30,,6209.22,N-30,6190.77,no,
+CS-2,Itauz,N-1,Donyzaus,6678.13,N-1,6627.38,no,
+CS-3,West Saryoba,N-1,Donyzaus,9600.19,N-1,9530.37,no,
+CS-4,East Saryoba,N-1,Donyzaus,10959.02,N-1,10883.22,no,
+CS-5,Kipshakpay,N-2,Pektas II,9621.86,N-2,9691.21,no,
+CS-6,Karashoshak,N-35,,6022.19,N-35,6092.7,no,
+CS-7,Zhaman-Aibat,N-43,Zhatykonur,50093.94,N-43,50052.8,no,
+CS-8,Taskora,N-43,Zhatykonur,33742.27,N-43,33705.98,no,
+CS-9,Zhartas (Sorkuduk),N-36,Sorkuduk,2312.18,N-36,2383.56,no,
+CS-10,West Saryoba (south extension),N-3,Kokdombak,8379.62,N-3,8370.64,no,
+CS-11,Taldybulak,N-17,Taldybulak,146.28,N-17,99.75,yes,N-17
+CS-12,Donyzaus,N-1,Donyzaus,151.98,N-1,83.43,yes,N-1
+CS-13,Pektas l,N-26,Pektas I,87.66,N-26,20.93,no,
+CS-14,Pektas 2,N-2,Pektas II,110.02,N-2,35.94,no,
+CS-15,Taskuduk,N-31,Taskuduk,125.38,N-31,98.95,yes,N-31
+CS-16,Unnamed 1,N-6,,105.98,N-6,33.96,no,
+CS-17,Unnamed 2,N-35,,124.74,N-35,61.62,no,
+CS-18,area around  Zhaman-Aibat,N-43,Zhatykonur,50093.94,N-43,50052.8,no,
+CS-19,Taskora-deep,N-43,Zhatykonur,33806.7,N-43,33770.33,no,
+CS-20,Ungurlisay area,N-28,Akbulak,41399.1,N-28,41329.55,no,
+CS-21,Sarydaly area,N-20,South Zhezdy,70028.56,N-20,69967.06,no,
+CS-22,North Tobylga area,N-20,South Zhezdy,94719.0,N-20,94650.22,no,
+CS-23,Sarysu-Tobylga area,N-43,Zhatykonur,89198.77,N-43,89196.02,no,
+CS-24,Kulen area,N-43,Zhatykonur,65089.02,N-43,65055.44,no,
+CS-25,Zhektytau area,N-16,Dautbay,40907.71,N-16,40971.12,no,
+CS-26,East Karakoin area,N-16,Dautbay,45503.57,N-16,45568.33,no,
+CS-27,Dautbay prospect,N-16,Dautbay,227.13,N-16,279.41,no,
+CS-28,Drill hole SP-4,N-16,Dautbay,29111.49,N-16,29089.22,no,
+CS-29,Drill hole SP-6,N-16,Dautbay,21594.9,N-16,21576.74,no,
+CS-30,Dautbay area,N-16,Dautbay,27726.35,N-16,27686.55,no,
+CS-31,Karakengir,N-29,Karakengir,97.17,N-29,119.24,yes,N-29
+CS-32,South Zhezdy,N-20,South Zhezdy,40.82,N-20,109.95,yes,N-20
+CS-33,Tesbulak,N-13,Tesbulak,104.28,N-13,36.6,yes,N-13
+CS-34,Kingir area,N-20,South Zhezdy,4552.97,N-20,4589.24,no,
+CS-35,Talsay,N-7,Talsay,75.73,N-7,6.91,yes,N-7
+CS-36,Keldybek,N-8,Keldybek,38.45,N-8,102.15,yes,N-8
+CS-37,Adilbeksay,N-9,Adilbeksay,31.65,N-9,44.9,yes,N-9
+CS-38,Besentisay,N-10,Besentisay,61.05,N-10,69.9,yes,N-10
+CS-39,Shilisay east,N-11,Shilisay,147.47,N-11,121.08,no,
+CS-40,Shilisay west,N-32,,148.77,N-32,85.39,no,
+CS-41,Kumola north,N-8,Keldybek,5882.25,N-8,5924.15,no,
+CS-42,Kumola south,N-19,,145.35,N-19,69.68,no,
+CS-43,Zhezdy,N-12,Zhezdy,130.28,N-12,112.85,yes,N-12
+CS-44,Kysylborbas area,N-19,,3461.99,N-18,3448.2,no,
+CS-45,Talsay area,N-32,,8164.46,N-32,8240.13,no,
+CS-46,Drill hole U-22,N-20,South Zhezdy,49300.47,N-20,49331.18,no,
+CS-47,Drill hole U-23,N-20,South Zhezdy,58338.74,N-20,58371.89,no,
+CS-48,Kyzlkak area,N-20,South Zhezdy,41347.72,N-20,41379.4,no,
+CS-49,Glubokoe,N-21,Glubokoe,54.5,N-21,18.14,yes,N-21
+CS-50,Aryss area,N-21,Glubokoe,4290.44,N-21,4268.49,no,
+CS-51,Irkuduk drill hole 7,N-21,Glubokoe,3524.15,N-21,3583.93,no,
+CS-52,Irkuduk drill hole 2,N-21,Glubokoe,3614.24,N-21,3558.44,no,
+CS-53,Irkuduk drill hole 1,N-21,Glubokoe,17853.32,N-21,17815.68,no,
+CS-54,Oppak West,N-41,Mynkuduk,30619.59,N-41,30685.85,no,
+CS-55,Pridorozhnoye,N-41,Mynkuduk,19869.66,N-41,19832.59,no,
+CS-56,Borsengir area,N-43,Zhatykonur,29413.37,N-43,29485.63,no,
+CS-57,Ortasynyrly,N-37,Ortasynyrly,227.64,N-37,223.05,yes,N-37
+CS-58,Tasty,N-33,,76.96,N-33,146.13,no,
+CS-59,Karakol well C5,N-25,Drevnekariernoe,28539.92,N-25,28485.6,no,
+CS-60,Karakol well C6,N-25,Drevnekariernoe,27549.58,N-25,27488.45,no,
+CS-61,Karakol well C9,N-25,Drevnekariernoe,26487.02,N-25,26427.22,no,
+CS-62,Karakol well C10,N-25,Drevnekariernoe,29908.25,N-25,29844.47,no,
+CS-63,Karatuz,N-14,Karatuz,119.76,N-14,59.93,yes,N-14
+CS-64,MalyKaratau,N-24,Saroy,172264.21,N-24,172268.23,no,
+CS-65,Unnamed 1,N-24,Saroy,181185.49,N-24,181176.98,no,
+CS-66,Unnamed 2,N-25,Drevnekariernoe,267717.43,N-25,267660.26,no,
+CS-67,Kokdombak,N-3,Kokdombak,2702.72,N-3,2743.13,yes,N-3
+CS-68,Dzhezkazgan sub-basin area,N-3,Kokdombak,7684.89,N-3,7609.69,no,
+CS-69,Well U-29,N-20,South Zhezdy,45819.61,N-20,45749.44,no,

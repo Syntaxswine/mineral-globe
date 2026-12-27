@@ -1,0 +1,12 @@
+﻿site,name,candidate,label,lat,lon,gap_m,decision
+KQS-7,Zhezkazgan,CS-1,Dzhezkazgan,47.88200000009882,67.43200000023475,10292,No coordinate transfer
+KQS-10,Zhomart · Zhaman-Aybat,CS-7,Zhaman-Aibat,46.84999999978094,68.94100000029104,2906,No coordinate transfer
+KQS-6,Zhilandy group,CS-5,Kipshakpay,48.15800000024436,67.54899999964202,169,No coordinate transfer
+KQS-11,Abyz,NEU-229,Abyz Mine,49.38,75.69,58519,No coordinate transfer
+KQS-12,Shatyrkul,NEU-132,Mine at Shatyrkul,43.65,73.87,31835,No coordinate transfer
+KQS-13,Sayak,NEU-131,Sayak Complex,46.96,75.0,183637,No coordinate transfer
+KQS-13,Sayak,NEU-173,Sayak deposit,46.99,77.28,10127,No coordinate transfer
+KQS-14,Konyrat,NEU-172,"Kounrad Mine, Balkhash complex",46.96,75.0,2927,No coordinate transfer
+KQS-20,Priorskoye,W-1,Priorskoe,50.550274692787646,59.16881354582869,10989,No coordinate transfer
+KQS-20,Priorskoye,W-227,Priorskoe,50.33026829689781,59.01881649266486,24043,No coordinate transfer
+KQS-22,Limannoye,W-228,Limannoe,49.800253454163915,58.69882431029885,1693,No coordinate transfer

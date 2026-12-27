@@ -150,6 +150,8 @@ def generate():
     import faroes
     global faroe_studies
     faroe_studies=faroes.build(put,mine_surveys.table)
+    import sary
+    sary.register(put,links,mine_surveys.table)
     import carpath
     carpath.register(put,links,mine_surveys.table)
     import tatry

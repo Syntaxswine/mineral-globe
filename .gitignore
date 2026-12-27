@@ -498,6 +498,12 @@
 !/source/occurrences/check_chita.py
 !/Vugg-Velenje.svg
 !/source/occurrences/sava_surface.py
+!/Vugg-Sary.md
+!/Vugg-Sary-*.csv
+!/source/occurrences/sary.py
+!/source/occurrences/sary_studies.py
+!/source/occurrences/sary.js
+!/source/occurrences/check_sary.py
 !/Vugg-Carpath.md
 !/Vugg-Carpath-*.csv
 !/source/occurrences/carpath.py
