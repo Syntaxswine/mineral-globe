@@ -5,6 +5,8 @@
 !/.gitattributes
 !/.nojekyll
 !/README.md
+!/Vugg-Greenland-review.csv
+!/source/occurrences/check_greenland.py
 !/ROADMAP.md
 !/Vugg-Selenite.json
 !/.github/workflows/selenite.yml

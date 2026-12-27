@@ -49,6 +49,32 @@ Their means and ranges for ice, homogenization and diagnostic salinity reproduce
 
 [Map calibration](Vugg-Arctic-controls.csv) uses the full PDF page rasterized with Poppler to 850 px on the long edge, origin at upper left. Fit easting and northing to x, y and a constant. Use nominal WGS84 / UTM 22N for Seqi. Black Angel Table 1 labels ETRS89 / UTM 22N. Interpret its printed metre grid in nominal UTM 22N for this regional approximation. No precise datum transformation is claimed. The largest position change from omitting a control is 5.7 m. The worst omitted station residual is 70.27 m. The symbols alone span hundreds of metres. The portal WFS export remains outside the published data. These locations come from the individually cited publications.
 
+## Greenland workings still under review
+
+[19 observations from six survey publications](Vugg-Greenland-review.csv) extend the [23-entry history](Vugg-Arctic-operations.csv). These are evidence rows. They add no map points. A candidate number refers to a row of that history, including cases where the comparison argues against a join. Blank numbers mark two additional leads, Niaqornaat and Lillian. Each observation keeps the file hash, page, printed position where available and a reason for holding the record.
+
+### One cut at Amitsoq
+
+[Bondam, pp. 17–18](https://data.geus.dk/pure-pdf/21935_GGU_Open-File_Report_92-6.pdf#page=19) reports that one of four graphite zones was quarried. In the [plan after Bernard, 1915](https://data.geus.dk/pure-pdf/21935_GGU_Open-File_Report_92-6.pdf#page=20), the open cut, a trench and the buildings are distinguishable. North points toward the top right. The plan has a 50 m bar but no geographic grid. The printed deposit reference and the [2023 inventory, Appendix 1](https://data.geus.dk/pure-pdf/MiMa-R_2023_1_web.pdf#page=121) differ by **0.934 km**. Obtain a survey tie to the cut or buildings before assigning a working.
+
+| Account | Dates and quantities | What remains open |
+| --- | --- | --- |
+| Bondam, Fig. 6 and text | Quarrying began in 1914. Exploitation ended in 1922. The 571 tons in 1918–21 are concentrate. | Compare the last shipment with the last extraction. |
+| [2002 fact sheet](https://data.geus.dk/pure-pdf/2002_Fact_Sheet_02_Early_mining_activities.pdf#page=1) | 1915–24, 6,000 t of ore, both underground and open pit. The table gives 21.5% graphite, the next page 21%. | Retain both grades. Both describe the ore. |
+| [Thrane & Kalvig, 2018, p. 11](https://data.geus.dk/greenlanddb/webresources/dodex-report-file/released-report/32599#page=11) | 1914–24, about 6,000 tonnes of ore at 21% graphitic carbon. | Follow the citation to Nielsen 1973. |
+
+### Two coordinates for Akuliaruseq
+
+[Bondam, p. 8](https://data.geus.dk/pure-pdf/21935_GGU_Open-File_Report_92-6.pdf#page=10) prints a peninsula reference at 67°37′30″ N, 51°45′00″ W and describes trial quarrying. [Thrane & Kalvig, 2019, p. 6](https://data.geus.dk/pure-pdf/2019_Thrane_Graphite_potential_in_Greenland.pdf#page=6) ties the name to Eqalussuit. The [2023 deposit table](https://data.geus.dk/pure-pdf/MiMa-R_2023_1_web.pdf#page=121) prints 67.6460, −53.5820 and classifies the deposit as unexploited. The references differ by **77.853 km**. The quantities in the early account also fail to isolate the 50 t trial listed for 1912. Keep both positions. A deposit classification can coexist with small historical excavations.
+
+The other two graphite entries illustrate the risks of counting every tonne as production. At [Utoqqaat, p. 20](https://data.geus.dk/pure-pdf/21935_GGU_Open-File_Report_92-6.pdf#page=22), about 80 t were sampled from two zones along 164 m. At [Langø, p. 21](https://data.geus.dk/pure-pdf/21935_GGU_Open-File_Report_92-6.pdf#page=23), the 1845 pits and a later bulk sample require separate entries. Seek the Lindås pit sketch. On [Nuussuaq, p. 27](https://data.geus.dk/pure-pdf/21935_GGU_Open-File_Report_92-6.pdf#page=29) the Qaarsut position belongs to graphite. Transferring it to the nearby coal mine would assign the wrong commodity. The same page identifies Niaqornaat as a separate historical graphite lead.
+
+### Two workings on a possible continuation of a vein
+
+[Erfurt & Lind, p. 8](https://data.geus.dk/pure-pdf/20608_GGU_Open_File_Report_90-7.pdf#page=10) distinguish the copper producer Josva from the Lillian exploratory adit about 1.5 km southwest. Lillian lacks the bornite-rich zone described at Josva. Continuity is an interpretation. Neither the mineral association nor the inferred connection supplies a growth sequence. Josva's reported 1853–55 and 1905–14 mining periods cast doubt on the overlapping dates in Table 4. The [fact sheet, p. 2](https://data.geus.dk/pure-pdf/2002_Fact_Sheet_02_Early_mining_activities.pdf#page=2) gives 2,200 t of ore for 1904–15. Compare this separately from the estimated maximum of 90 tons of copper metal. The same sheet traces equipment from Josva to Amitsoq.
+
+To reproduce, run [check_greenland.py](source/occurrences/check_greenland.py) with PyProj. The distances use a nominal WGS84 ellipsoid with no datum correction. They quantify disagreement between printed references only. For the optional source check save the six linked PDFs under their CSV filenames in one folder and run `python check_greenland.py --sources PATH_TO_FOLDER` with Poppler installed. This checks bytes, SHA-256 and page anchors. Inspect the scans for symbols, dates and punctuation, especially the labels in Fig. 6 which the text layer misses.
+
 ## How to request the next records
 
 The [report register](Vugg-Arctic-archive.csv) identifies 13 catalogue rows, including the already known 309229. The [Vernadsky museum](https://geologyscience.ru/bd_rosnedra/) exposes metadata. The linked Rosgeolfond document pages tried during this pass timed out. No report appendix or sample log was recovered.
