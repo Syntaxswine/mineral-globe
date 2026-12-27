@@ -26,6 +26,7 @@ function anasView(data,focus,{go,repo,pick,list,normalize,query,all,box}){
  }
  const area=r=>r.id+' · '+r.name
  const summary=r=>join(markers(r.site),
+  ...data.naito.khajuu.filter(v=>v.planning&&v.codes.split(' | ').includes(r.id)).map(v=>go('naito/khajuu/'+v.id,'Khajuu Ulaan · '+v.number)),
   data.eruu.sites.some(v=>v.id===r.id)?go('eruu/sites/'+r.id,'Later placement · review evidence'):'',
   data.eruu.geometry.some(v=>v.id===r.id)?go('eruu/geometry/'+r.id,'Compare Bayangol areas'):'',
   ...data.eruu.checks.filter(v=>v.code===r.id).map(v=>go('eruu/checks/'+v.id,v.entry)),nav('timeline',r.id,'Compare editions'),

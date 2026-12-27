@@ -606,6 +606,13 @@
 !/Vugg-Yearbook-gaps.csv
 !/source/occurrences/kalba.py
 !/source/occurrences/qin.py
+!/source/occurrences/naito.py
+!/source/occurrences/check_naito.py
+!/source/occurrences/saganoseki.py
+!/source/occurrences/khajuu.py
+!/source/occurrences/naito.js
+!/Vugg-Naito.md
+!/Vugg-Naito-*.csv
 !/source/occurrences/eruu.py
 !/source/occurrences/check_eruu.py
 !/source/occurrences/modoto.py

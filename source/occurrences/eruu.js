@@ -53,7 +53,7 @@ function eruuView(data,focus,{go,repo,pick,list,normalize,query,all,box}){
  if(tab==='checks')return show('tz22-10016-1','Each decision refers to the literal archive entry and the original cadastre. The separate survey check resolves the topology of MV-016947.',by('decision'),r=>r.code+' · '+r.entry,r=>
    title(r.code)+note(r.decision)+grid([['As printed',r.token],['Code form',r.form],['List',r.kind],['Extraction term',r.term],['Agreements',r.agreement]])+join(nav('archive',r.entry),codes(r.code)))
  if(tab==='planning')return show(d.planning.find(v=>v.number==='260').id,'National Institute of Regional Development · planning and reference only. All 1,075 locations are map sheet centres. None are plotted. Fund matches are leads.',by('mineral'),r=>r.number+' · '+r.mineral+' · '+r.sheet,r=>
-   title('No. '+r.number+' · '+r.sheet)+note(r.precision)+grid([['Commodity code',r.mineral],['Funds',r.funds],['Code leads',r.codes]])+
+   title('No. '+r.number+' · '+r.sheet)+note(r.precision)+join(...data.naito.khajuu.filter(v=>v.planning===r.id).map(v=>go('naito/khajuu/'+v.id,'Inspect ore-body evidence')))+grid([['Commodity code',r.mineral],['Funds',r.funds],['Code leads',r.codes]])+
    codes(r.codes)+join(...parts(r.entries).map(k=>k.startsWith('Paro/')?link(repo+'Paro-'+k.split('/')[1]+'.csv',k):nav('archive',k)))+
    (['363','364','365'].includes(r.number)?nav('inclusions','I4','Separate study · Lidernaya'):''))
  if(tab==='filings')return show('E8975','Compare scope, date and licence field. Surface and underground projects can share a deposit name.',by('company'),r=>r.id+' · '+r.scope,r=>
