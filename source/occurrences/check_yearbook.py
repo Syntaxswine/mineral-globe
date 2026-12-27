@@ -21,6 +21,10 @@ def verify(data,rows,table):
         n[code]+=1
         ids[code].add(fid)
         if line['site']:
+            if fid in y.fjord.PLACE:
+                assert code=='NO' and line['site']==y.fjord.PLACE[fid] and data['regional'][line['site']]['country']=='Norway'
+                placed[code].add(fid)
+                continue
             if fid in y.kachin.PLACE:
                 assert line['site']==y.kachin.PLACE[fid] and data['regional'][line['site']]['country']==world[code]['source_label']
                 placed[code].add(fid)
@@ -58,7 +62,7 @@ def verify(data,rows,table):
     assert sum(map(len,ids.values()))==6380 and len(ids)==163
     expected={'ZA':{k for k in y.veld.PLACEMENTS if k.startswith('ZAF')},'KZ':set(y.sary.PLACEMENTS)|set(y.turgai.PLACEMENTS)|{k for k in y.veld.PLACEMENTS if k.startswith('KAZ')},'RO':set(y.carpath.PLACEMENTS),'SK':set(y.tatry.PLACEMENTS),'HR':set(y.adria.PLACEMENTS),'SI':set(y.sava.PLACEMENTS),'BT':{'BTN0012','BTN0020','BTN0021'},'GB':set(y.britpits.PLACED),'NC':set(y.survey_coasts.MATCHES),'KG':{'KGZ0018'},'GL':{'GRL0001','GRL0003'},'LV':set(y.latvia.placements),'SB':{'SLB0002'},'FJ':{'FJI0004'},'TT':set(y.island_licences.PLACEMENTS)}
     for code,group in ids.items():
-        matches=group & (y.forge.PLACEMENTS.keys()|y.baksan.PLACEMENTS.keys()|y.waikato.PLACE.keys()|y.kachin.PLACE.keys())
+        matches=group & (y.forge.PLACEMENTS.keys()|y.baksan.PLACEMENTS.keys()|y.waikato.PLACE.keys()|y.fjord.PLACE.keys()|y.kachin.PLACE.keys())
         if matches:expected.setdefault(code,set()).update(matches)
     assert dict(placed)==expected
     assert not any(k in rows for k in set().union(*ids.values()))
@@ -75,7 +79,7 @@ def verify(data,rows,table):
             code=d['point_code']
         assert not code or code in world
         spatial[code]+=1
-    assert spatial['']==data['pointUnassigned']==1805
+    assert spatial['']==data['pointUnassigned']==1982
     assert exceptions['ZAC-803']['source_code']=='ZA' and exceptions['ZAC-803']['point_code']==''
     assert spatial['AX']==1 and world['AX']['public_records']==6
     assert spatial['DM']==10 and {k for k in exceptions if k.startswith('DMQ-')}=={'DMQ-2','DMQ-9','DMQ-10','DMQ-12'}

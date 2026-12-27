@@ -83,6 +83,8 @@ const mineResearch=(()=>{
       link(data.alpine.malta,'Source metadata')+' · '+link(docs+'source/occurrences/swiss.py','Linkage check'):'')+
      (r.code==='GM'?'<small class="gold">Wassu · a laterite quarry is documented east of the circles. The submitted coordinates land west of them. Position withheld.</small>'+link(docs+'Vugg-Fagaalu.md#wassu-in-the-gambia','Check the two bearings'):'')+
      (r.code==='AS'?'<small>One approximate platform at Faga’alu · no island-wide inventory.</small>'+link('#shore/tutuila','Trace the cut'):'')+
+     (r.code==='NO'?link('#registers/fjord/workings','Workings · © DMF')+' · '+link('#registers/fjord/links','Yearbook review')+' · '+link('#registers/fjord/archive','Mine plans'):'')+
+     (r.code==='RU'?link('#registers/fjord/archive/FM','Bukuka specimen')+' · '+link('#registers/fjord/gas','Kola quartz'):'')+
      (r.code==='MM'?link('#registers/kachin/groups','Rare earth tanks')+' · '+link('#registers/kachin/isotopes','Mawchi inclusions'):'')+
      (data.kachin.sites.some(v=>v.iso===r.code)?link('#registers/kachin/sites/'+data.kachin.sites.find(v=>v.iso===r.code).uid,'USGS SWAsia survey'):'')+
      (r.code==='NZ'?link('#registers/waikato/quarries','Quarry records and mining rights'):'')+
