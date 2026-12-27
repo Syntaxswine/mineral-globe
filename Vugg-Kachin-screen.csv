@@ -1,0 +1,8 @@
+﻿category,count,scope,url
+Mines and Quarries,736,Screen,https://doi.org/10.5066/P9OCRYYO
+Brine,14,Exclude,https://doi.org/10.5066/P9OCRYYO
+Oil and Gas Refineries and (or) Petrochemical Complexes,73,Exclude,https://doi.org/10.5066/P9OCRYYO
+Mineral Processing Plants,1181,Exclude,https://doi.org/10.5066/P9OCRYYO
+Oil and Gas Fields,118,Exclude,https://doi.org/10.5066/P9OCRYYO
+Mines and Quarries; Mineral Processing Plants,16,Screen,https://doi.org/10.5066/P9OCRYYO
+Oil and Gas Fields; Oil and Gas Refineries and (or) Petrochemical Complexes,1,Exclude,https://doi.org/10.5066/P9OCRYYO

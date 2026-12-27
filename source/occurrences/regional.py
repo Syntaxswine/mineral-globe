@@ -152,6 +152,8 @@ def generate():
     faroe_studies=faroes.build(put,mine_surveys.table)
     import forge
     forge.register(put,links,mine_surveys.table)
+    import kachin
+    kachin.register(put,links,mine_surveys.table)
     import waikato
     waikato.register(put,links,mine_surveys.table)
     import baksan

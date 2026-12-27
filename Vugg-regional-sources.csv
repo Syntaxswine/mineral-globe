@@ -1210,6 +1210,14 @@ grand-est.json,95c6abb792d70e7a148eeec5d2d4b03111d8d27559eb5ae4bc9d75054f64d763,
 grand-est.zip,8145e5ea226fdb7151abbf4254e9317bb133b30048b0f2d51a5b0544f6a5f787,420677,https://atom.geo-ide.developpement-durable.gouv.fr/atomArchive/GetResource?id=acf4be34-7537-484b-bbaf-37619ee8ecdb&dataType=dataset
 forge49/giomt.geojson,3765ece79f10d73f15d58ba16431117748a343a96d1c34a00e54f4d27a395bc3,1355493,https://publicgemdata.nyc3.cdn.digitaloceanspaces.com/Current_maps/giomt/giomt_map_2026-09.geojson
 forge49/gcmt.geojson,56679de78a7405a513b13b364486bcd44b7bc63cc89c5f21ffb892b4fdaf7958,13354113,https://publicgemdata.nyc3.cdn.digitaloceanspaces.com/Current_maps/gcmt-smp/gcmt-smp_map_2026-08.geojson
+kachin53/SI_SWAsia_GIS_Data-Level_LayerPackages.zip,5735c67c6e7fbb3387cc4d2dfd6e13e1b60ed8f1cdea0d229debdaedbe8388fb,17707018,https://www.sciencebase.gov/catalog/file/get/63891269d34ed907bf78e9cc?f=__disk__2e%2F7e%2Fb8%2F2e7eb8044e00717463488a6edbd624e4c707302a
+kachin53/sbdl.zip,82f949cb7befde402fd40d4456153cbf9b176072e18023fd6f9b1eb04526f5b0,11374913,https://www.sciencebase.gov/catalog/file/get/68939e37d4be0248ffcc819f
+kachin53/sbarc.json,88fda7369a86b9219b40f8948e1c52aa779996b0d119beb9b0859c43ae895315,20030,https://www.sciencebase.gov/catalog/item/68939e37d4be0248ffcc819f?format=json&pretty=true
+kachin53/mimu.zip,f25b57265b6b52a9090d141456c9c5441346278737a97efdc78c3f822778cbf3,10684113,https://data.humdata.org/dataset/3ac9b527-dff2-4b9f-a16e-476aa821896a/resource/21782a7f-2c92-4414-ae97-706b3853b1e4/download/mmr_admin_boundaries.shp.zip
+kachin53/mmgeo.geojson,1b13fa9e9ededfdb39c86943b7757e49bd26c1d10c9b67fc894fdabb2676f03f,2865233,https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/MMR/ADM1/geoBoundaries-MMR-ADM1.geojson
+kachin53/my24.pdf,d5214bbfbbe3374ea5bd39a8760bdcde44024e681b812987ce3d1058893be77c,556048,https://pubs.usgs.gov/myb/vol3/2024/myb3-2024-burma.pdf
+kachin53/geo.json,90c0ab36492949daf01b1e4c65425465cbb1cf2421b28116aac8443820c6111c,2122,https://www.geoboundaries.org/api/current/gbOpen/MMR/ADM1/
+kachin53/hdx.json,adc2656159fc974d4339760fdd7eac5255edd11e3ef35be8c81349fb2fb34794,19243,https://data.humdata.org/api/3/action/package_show?id=cod-ab-mmr
 waikato52/mapterms.html,26d6045c2d92fe86b1b253474331ab9130921eb3fae989d69c4cdffde796fae1,8924,https://maps.gns.cri.nz/
 waikato52/aqinfo.json,6ac33c1a73a8e303921d27a36b63c06814fb7b0d1a6a7754ff724cc8d1fdb109,1267,https://gis.gns.cri.nz/server/rest/services/NZL_CriticalMinerals/NZL_AQA_Quarry_Database/MapServer/info/iteminfo?f=pjson
 waikato52/aqa.json,03cc99368f5608cb73bc6b458258afe92af4a26025e10dadd72f9149cee8cee3,4500,https://gis.gns.cri.nz/server/rest/services/NZL_CriticalMinerals/NZL_AQA_Quarry_Database/MapServer?f=pjson

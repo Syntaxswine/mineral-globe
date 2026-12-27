@@ -101,9 +101,9 @@ HN,Honduras,10,7,3
 HK,Hong Kong,0,0,0
 HU,Hungary,113,106,7
 IS,Iceland,0,0,0
-IN,India,1780,1506,392
-ID,Indonesia,2073,1919,241
-IR,"Iran, Islamic Republic of",242,227,16
+IN,India,1780,1490,435
+ID,Indonesia,2073,1908,272
+IR,"Iran, Islamic Republic of",242,220,28
 IQ,Iraq,1,1,0
 IE,Ireland,19,14,5
 IM,Isle of Man,0,0,0
@@ -116,11 +116,11 @@ JO,Jordan,105,105,0
 KZ,Kazakhstan,1099,1044,96
 KE,Kenya,16,14,2
 KI,Kiribati,0,0,0
-KP,"Korea, Democratic People's Republic of",327,326,1
+KP,"Korea, Democratic People's Republic of",327,322,6
 KR,"Korea, Republic of",36,34,2
 KW,Kuwait,0,0,0
 KG,Kyrgyzstan,26,24,2
-LA,Lao People's Democratic Republic,11,10,4
+LA,Lao People's Democratic Republic,11,10,5
 LV,Latvia,0,0,0
 LB,Lebanon,12,12,0
 LS,Lesotho,10,6,4
@@ -166,7 +166,7 @@ MK,North Macedonia,48,45,3
 MP,Northern Mariana Islands,0,0,0
 NO,Norway,38,35,5
 OM,Oman,125,125,0
-PK,Pakistan,88,88,0
+PK,Pakistan,88,87,1
 PW,Palau,0,0,0
 PS,"Palestine, State of",0,0,0
 PA,Panama,17,17,0
@@ -218,7 +218,7 @@ SY,Syrian Arab Republic,7,7,0
 TW,"Taiwan, Province of China",0,0,0
 TJ,Tajikistan,39,36,3
 TZ,"Tanzania, United Republic of",76,67,11
-TH,Thailand,39,37,3
+TH,Thailand,39,35,5
 TL,Timor-Leste,0,0,0
 TG,Togo,0,0,0
 TK,Tokelau,0,0,0

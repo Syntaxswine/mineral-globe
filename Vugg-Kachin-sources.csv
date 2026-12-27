@@ -1,0 +1,17 @@
+﻿file,bytes,sha256,retrieved_utc,url
+SI_SWAsia_GIS_Data-Level_LayerPackages.zip,17707018,5735c67c6e7fbb3387cc4d2dfd6e13e1b60ed8f1cdea0d229debdaedbe8388fb,2026-12-27T06:40:11.847413+00:00,https://www.sciencebase.gov/catalog/file/get/63891269d34ed907bf78e9cc?f=__disk__2e%2F7e%2Fb8%2F2e7eb8044e00717463488a6edbd624e4c707302a
+SI_SWAsia_GIS_Data-Level_Metadata.zip,65959,f51f86953d98ec80ab9e832582c240aa818fb8c82de37b0cc50b939ede96c053,2026-12-27T06:45:34.645012+00:00,https://www.sciencebase.gov/catalog/file/get/63891269d34ed907bf78e9cc?f=__disk__7b/4d/97/7b4d97f52aceabdaf1291bb1d92ba09a28a87d5e
+SWAsia_GIS.gdb.zip,12907323,f7105a554fb8ed946be0f6832c7ecaf36843f534072c06335cc7f7d54f2f9348,2026-12-27T06:45:35.237958+00:00,https://www.sciencebase.gov/catalog/file/get/63891269d34ed907bf78e9cc?f=__disk__a0/b1/1e/a0b11e70124e238ecab44c55754d3730ad44a896
+article.html,37766,bf0dd196f97c07fb6c3275f5e2ceccd3d412377fe707a25628ac3c9f676b6ea8,2026-12-27T06:35:36.322566+00:00,https://eprints.gla.ac.uk/166064/
+geo.json,2122,90c0ab36492949daf01b1e4c65425465cbb1cf2421b28116aac8443820c6111c,2026-12-27T06:37:27.338300+00:00,https://www.geoboundaries.org/api/current/gbOpen/MMR/ADM1/
+hdx.json,19243,adc2656159fc974d4339760fdd7eac5255edd11e3ef35be8c81349fb2fb34794,2026-12-27T06:37:26.987184+00:00,https://data.humdata.org/api/3/action/package_show?id=cod-ab-mmr
+maw.pdf,1951954,470f6c2cf262612e86be0bdc76da23de28d12f5fb9588a465cf954cfd91acd8c,2026-12-27T06:32:24.336399+00:00,https://eprints.gla.ac.uk/166064/1/166064.pdf
+mimu.zip,10684113,f25b57265b6b52a9090d141456c9c5441346278737a97efdc78c3f822778cbf3,2026-12-27T06:40:12.117342+00:00,https://data.humdata.org/dataset/3ac9b527-dff2-4b9f-a16e-476aa821896a/resource/21782a7f-2c92-4414-ae97-706b3853b1e4/download/mmr_admin_boundaries.shp.zip
+mmgeo.geojson,2865233,1b13fa9e9ededfdb39c86943b7757e49bd26c1d10c9b67fc894fdabb2676f03f,2026-12-27T06:40:10.570519+00:00,https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/MMR/ADM1/geoBoundaries-MMR-ADM1.geojson
+my24.pdf,556048,d5214bbfbbe3374ea5bd39a8760bdcde44024e681b812987ce3d1058893be77c,2026-12-27T06:31:51.900533+00:00,https://pubs.usgs.gov/myb/vol3/2024/myb3-2024-burma.pdf
+myint.pdf,1103285,e91fc7ce00a4f63856bc09f54e4c964c1ec35eff401a3e3eed14cbbbd5604247,2026-12-27T06:32:32.286424+00:00,https://maas.edu.mm/Research/Admin/pdf/26.%20U%20Aung%20Zaw%20Myint%20%28279-286%29.pdf
+padm.json,10845,b902845681cf57162fa6598d0cda84b74ac36dd08d83fd43932519ba8ddaa2a7,2026-12-27T06:31:51.540536+00:00,https://api.datacite.org/dois/10.5066/P1BSFNQ2
+sbarc.json,20030,88fda7369a86b9219b40f8948e1c52aa779996b0d119beb9b0859c43ae895315,2026-12-27T06:33:19.922420+00:00,https://www.sciencebase.gov/catalog/item/68939e37d4be0248ffcc819f?format=json&pretty=true
+sbdl.zip,11374913,82f949cb7befde402fd40d4456153cbf9b176072e18023fd6f9b1eb04526f5b0,2026-12-27T06:33:29.971907+00:00,https://www.sciencebase.gov/catalog/file/get/68939e37d4be0248ffcc819f
+sw0.json,5845,b57ef4ad0ffcc133518316ee88e2455d9b1f51f5655ea400e1e5d45f3493d41b,2026-12-27T06:36:46.238567+00:00,https://www.sciencebase.gov/catalog/item/63891269d34ed907bf78e9cc?format=json&fields=files
+swdoi.json,15437,fe6a3cc84997f65c98c3f581c5b32f6fa43cb5611d003265ae0d330481f9c303,2026-12-27T06:36:45.844769+00:00,https://api.datacite.org/dois/10.5066/P9OCRYYO

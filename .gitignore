@@ -498,6 +498,13 @@
 !/source/occurrences/check_chita.py
 !/Vugg-Velenje.svg
 !/source/occurrences/sava_surface.py
+!/Vugg-Kachin.md
+!/Vugg-Kachin-*.csv
+!/source/occurrences/kachin.py
+!/source/occurrences/kachin_studies.py
+!/source/occurrences/sw_asia.py
+!/source/occurrences/kachin.js
+!/source/occurrences/check_kachin.py
 !/Vugg-Waikato.md
 !/Vugg-Waikato-*.csv
 !/source/occurrences/waikato.py
