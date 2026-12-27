@@ -498,6 +498,12 @@
 !/source/occurrences/check_chita.py
 !/Vugg-Velenje.svg
 !/source/occurrences/sava_surface.py
+!/Vugg-Taiga.md
+!/Vugg-Taiga-*.csv
+!/source/occurrences/taiga.py
+!/source/occurrences/taiga_studies.py
+!/source/occurrences/check_taiga.py
+!/source/occurrences/taiga.js
 !/Vugg-Forge.md
 !/Vugg-Forge-*.csv
 !/source/occurrences/forge.py

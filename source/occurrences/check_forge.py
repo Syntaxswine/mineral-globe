@@ -13,7 +13,7 @@ def verify(data,rows,table,manifest,original):
     p={r['project']:r for r in t['projects']}
     assert len(p)==len(t['projects'])==7894
     assert Counter(r['decision']for r in p.values())=={'Map':6809,'No working status':1061,'Competing positions':9,'Check country':13,'Country only':2}
-    sites={k for k in rows if k.startswith(('GIO-','GCO-'))}
+    sites={k for k in rows if k.startswith(('GIO-','GCO-')) and k.count('-')==1}
     assert sites=={r['site'] for r in p.values()if r['site']}
     assert Counter(k[:3]for k in sites)=={'GIO':791,'GCO':6018}
     assert len({r['iso']for r in p.values()if r['site']})==88

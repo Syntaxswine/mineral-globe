@@ -83,6 +83,8 @@ const mineResearch=(()=>{
       link(data.alpine.malta,'Source metadata')+' · '+link(docs+'source/occurrences/swiss.py','Linkage check'):'')+
      (r.code==='GM'?'<small class="gold">Wassu · a laterite quarry is documented east of the circles. The submitted coordinates land west of them. Position withheld.</small>'+link(docs+'Vugg-Fagaalu.md#wassu-in-the-gambia','Check the two bearings'):'')+
      (r.code==='AS'?'<small>One approximate platform at Faga’alu · no island-wide inventory.</small>'+link('#shore/tutuila','Trace the cut'):'')+
+     (r.code==='RU'?link('#registers/taiga/permits','Russian environmental reviews'):r.code==='CN'?link('#registers/taiga/local/CN-2','West Ujimqin register'):'')+
+     (['MN','RU'].includes(r.code)?link('#registers/taiga/fluids/'+(r.code==='MN'?'R10-7':'R11-6-7'),'Fluorite inclusion populations'):'')+
      (data.forge.projects.some(v=>v.iso===r.code)?link('#registers/forge/projects/'+data.forge.projects.find(v=>v.iso===r.code).project,'Inspect an iron or coal project'):'')+
      (r.code==='RU'?link('#registers/chita','Chita archive and inclusion groups'):'')+
      (r.code==='ZA'?link('#registers/veld','Check survey and parent farms'):r.code==='KZ'?link('#registers/veld/licenses','Review bilingual license ledger')+'<small>Industrial points and deposit areas can differ by kilometres.</small>'+link('#registers/turgai','Review mining plans and pit evidence')+' · '+link('#registers/sary','Review Kazakh workings and fluid evidence'):'')+

@@ -786,7 +786,9 @@ const mineLayer=(()=>{
      '<button class="mineAction" data-sh="qmap/'+id.slice(4)+'">Geology and nearby records ↗</button>'+
      '<small>'+esc(v.qmap[1])+' · '+esc(v.qmap[0])+'</small>'
    }
-   if(/^(GIO|GCO)-/.test(id)){
+   if(/^GCO-\d+-\d+$/.test(id)){
+    html+='<p class="gold">'+esc(v.position)+'</p><button class="mineAction" data-sh="taiga/sites/'+id+'">Inspect working evidence ↗</button>'
+   }else if(/^(GIO|GCO)-/.test(id)){
     html+='<p class="gold">'+esc(v.position)+'</p><button class="mineAction" data-sh="forge/projects/'+(id.startsWith('GIO-')?'P':'M')+id.slice(4)+'">Inspect project evidence ↗</button>'
    }
    if(/^(ZAC|ZAD|KML)-/.test(id)){
@@ -1374,7 +1376,7 @@ const mineLayer=(()=>{
     CZO:'ČGS · survey points, including exploration, boreholes, collapses and non-workings. Outside all mine counts. 89 positions withheld. Try an ID_DD, town or GF reference.',
     NZQ:'GNS Science · 1,117 map symbols, 500 m accuracy. Search feature IDs, lithology and materials. Names, extraction dates and present activity are unresolved.',
     GIO:'Global Energy Monitor · iron ore · September 2026 v1 · CC BY 4.0. Project positions, including approximate locations.',
-    GCO:'Global Energy Monitor · coal · August 2026 · CC BY 4.0. Grouped by project. Check status rows for competing evidence.',
+    GCO:'Global Energy Monitor · coal · August 2026 · CC BY 4.0. Grouped by project with six individually reviewed features. Check status and competing positions.',
     ZAC:'South Africa · Cole 2026 · CC BY-NC 3.0. Operating survey coordinates. Check date and scope.',
     ZAD:'South Africa · D1. Approximate parent farm only. No excavation or production confirmed.',
     KML:'Kazakhstan · historical license interior. No working or current status confirmed.',
@@ -1613,7 +1615,7 @@ const mineLayer=(()=>{
   }
  }
  async function followMine(){
-  const sheetPage=/^#registers(?:\/(forge(?:\/(?:projects|facilities|inspections|growth|analyses|thermal|review)(?:\/[A-Za-z0-9.\-]+)?)?|veld(?:\/(?:sites|directory|operations|land|licenses|facilities|growth|ranges|extracts)(?:\/[A-Za-z0-9.\-]+)?)?|turgai(?:\/(?:sites|plans|specimens|growth|thermal|elements|gas|raman)(?:\/[A-Za-z0-9.\-]+)?)?|sary(?:\/(?:sites|facilities|pits|prospects|ore|growth|thermal|analyses)(?:\/[A-Za-z0-9.\-]+)?)?|carpath(?:\/(?:sites|facilities|stone|growth|summaries|panels|readings)(?:\/[A-Za-z0-9.\-]+)?)?|tatry(?:\/(?:names|permits|registers|output|thermal|fluids|facilities|growth)(?:\/[A-Za-z0-9.\-]+)?)?|adria(?:\/(?:sites(?:\/HRE-\d+)?|districts|overlaps|limits|facilities(?:\/HRV\d+)?|growth|fluids(?:\/[AZ]\d+)?|thermal))?|sava(?:\/(?:sites(?:\/SI[RMQC]-\d+)?|districts|overlaps|bulletin|facilities(?:\/SVN\d+)?|growth|fluids(?:\/[IR]\d+)?|thermal|rocks))?|druk(?:\/(?:sites(?:\/BT[MQ]-\d+)?|leases(?:\/[BC]\d+-\d+)?|facilities(?:\/BTN\d+)?|output|archive|fluids))?|chita(?:\/(?:archive|compare|growth|passports(?:\/\d+)?|fluid(?:\/[DS]\d\d)?|bulk(?:\/[A-Za-z0-9_%/]+)?))?|matapu(?:\/plan)?|qmap(?:\/[MC]\d+)?|hauraki(?:\/(?:chem|thermal|models|growth))?|former(?:\/\d-\d{4})?|bytiz(?:\/(?:thermal|bulk|growth|isotopes|archive))?|czech(?:\/\d{7})?|diego|trebic(?:\/[1-8])?|islands(?:\/(?:TKS-[1-4]|TFA-[12]))?|sayan(?:\/(?:growth|kultuma|positions))?|lombardy(?:\/\d+)?|gorno(?:\/(?:raman|growth))?|tin(?:\/growth)?|latvia(?:\/(?:totals|growth|calcite|201[678]-\d+-\d+))?|kola(?:\/(?:tuva|growth|totals))?|macao|maldives(?:\/(?:stations|[A-W]))?|brunei(?:\/(?:coal|trade))?|malaysia(?:\/(?:growth|bau|heat))?|hebron(?:\/HBQ-\d{2}-\d{3})?|halite(?:\/(?:core|[1-4]))?|askar|oman(?:\/(?:[1-4]|calcite|thermal))?|gb(?:\/GBR\d{4})?|pennines(?:\/(?:[1-9]|[12]\d))?|nc(?:\/(?:NC[MQRP]|C[12])-\d+)?|cagou|coasts|dzhida(?:\/[1-9])?|kg(?:\/(?:26|25|all|cancel|issued)\/\d+)?|us(?:\/\d{7})?|kumtor|fluid(?:\/(?:[1-9]|1[012]))?|growth))?$/.exec(location.hash)
+  const sheetPage=/^#registers(?:\/(taiga(?:\/(?:cases|sites|permits|aliases|evidence|fluids|growth|local)(?:\/[A-Za-z0-9.\-]+)?)?|forge(?:\/(?:projects|facilities|inspections|growth|analyses|thermal|review)(?:\/[A-Za-z0-9.\-]+)?)?|veld(?:\/(?:sites|directory|operations|land|licenses|facilities|growth|ranges|extracts)(?:\/[A-Za-z0-9.\-]+)?)?|turgai(?:\/(?:sites|plans|specimens|growth|thermal|elements|gas|raman)(?:\/[A-Za-z0-9.\-]+)?)?|sary(?:\/(?:sites|facilities|pits|prospects|ore|growth|thermal|analyses)(?:\/[A-Za-z0-9.\-]+)?)?|carpath(?:\/(?:sites|facilities|stone|growth|summaries|panels|readings)(?:\/[A-Za-z0-9.\-]+)?)?|tatry(?:\/(?:names|permits|registers|output|thermal|fluids|facilities|growth)(?:\/[A-Za-z0-9.\-]+)?)?|adria(?:\/(?:sites(?:\/HRE-\d+)?|districts|overlaps|limits|facilities(?:\/HRV\d+)?|growth|fluids(?:\/[AZ]\d+)?|thermal))?|sava(?:\/(?:sites(?:\/SI[RMQC]-\d+)?|districts|overlaps|bulletin|facilities(?:\/SVN\d+)?|growth|fluids(?:\/[IR]\d+)?|thermal|rocks))?|druk(?:\/(?:sites(?:\/BT[MQ]-\d+)?|leases(?:\/[BC]\d+-\d+)?|facilities(?:\/BTN\d+)?|output|archive|fluids))?|chita(?:\/(?:archive|compare|growth|passports(?:\/\d+)?|fluid(?:\/[DS]\d\d)?|bulk(?:\/[A-Za-z0-9_%/]+)?))?|matapu(?:\/plan)?|qmap(?:\/[MC]\d+)?|hauraki(?:\/(?:chem|thermal|models|growth))?|former(?:\/\d-\d{4})?|bytiz(?:\/(?:thermal|bulk|growth|isotopes|archive))?|czech(?:\/\d{7})?|diego|trebic(?:\/[1-8])?|islands(?:\/(?:TKS-[1-4]|TFA-[12]))?|sayan(?:\/(?:growth|kultuma|positions))?|lombardy(?:\/\d+)?|gorno(?:\/(?:raman|growth))?|tin(?:\/growth)?|latvia(?:\/(?:totals|growth|calcite|201[678]-\d+-\d+))?|kola(?:\/(?:tuva|growth|totals))?|macao|maldives(?:\/(?:stations|[A-W]))?|brunei(?:\/(?:coal|trade))?|malaysia(?:\/(?:growth|bau|heat))?|hebron(?:\/HBQ-\d{2}-\d{3})?|halite(?:\/(?:core|[1-4]))?|askar|oman(?:\/(?:[1-4]|calcite|thermal))?|gb(?:\/GBR\d{4})?|pennines(?:\/(?:[1-9]|[12]\d))?|nc(?:\/(?:NC[MQRP]|C[12])-\d+)?|cagou|coasts|dzhida(?:\/[1-9])?|kg(?:\/(?:26|25|all|cancel|issued)\/\d+)?|us(?:\/\d{7})?|kumtor|fluid(?:\/(?:[1-9]|1[012]))?|growth))?$/.exec(location.hash)
   if(sheetPage&&await ready())return shelf(sheetPage[1]||'kg')
   const areaPage=/^#areas(?:\/(surveys|fluids|history|matrix))?$/.exec(location.hash)
   if(areaPage&&await ready())return areaView.open(data,areaPage[1]||'surveys',jump,directory)
@@ -1678,7 +1680,7 @@ const mineLayer=(()=>{
    note.hidden=!toggle.checked
    return spainView.open(data,review[1]||'ES-0414004',true)
   }
-  const id=/^#mine\/(\d{8}|SMR-P[67]|GMS-[BC]?\d+|NZQ-[MC]\d+|(?:GIO|GCO|ZAC|ZAD|KML|KTG|KQS|ROM|SK[GP]|HRE|SI[RMQC]|BTM|BTQ|WFM|CZU|CZB|CZO|IOR|TKS|TFA|LOM|CKI|NCM|NCQ|NCR|MSH|KTR|ARE|FKQ|ISP|PGI|SLT|CLM|SGB|EGT|GTK|AXH|DMQ|AQP|AWM|WQC|FOQ|ES|QCQ|QCN|QCM|FGE|SA|SGU|BFC|BRE|CVC|PTQ|KUK|GL|LV|CAF|COD|ICPE|YTQ|PH|ISL|NEA|GAZ|IGN|TW|SB|PAC|NSW|AFG|CHQ|NPI|QRY|TTM|TLM|MUS)-\d+|KYQ-\d+|ASQ-1|BMQ-[123]|CLQ-\d+|SKN-\d+|MSA-1|INEA-[1-6]|BKO-[12]|SHQ-[1-5]|DGGM-\d+|GW-[FS]|CX-S\d+|OSM-[WR]\d+|CAN-2025-\d{3}|NS[MO]-[A-Z0-9-]+)$/.exec(location.hash)?.[1]
+  const id=/^#mine\/(\d{8}|SMR-P[67]|GMS-[BC]?\d+|NZQ-[MC]\d+|GCO-\d+-\d+|(?:GIO|GCO|ZAC|ZAD|KML|KTG|KQS|ROM|SK[GP]|HRE|SI[RMQC]|BTM|BTQ|WFM|CZU|CZB|CZO|IOR|TKS|TFA|LOM|CKI|NCM|NCQ|NCR|MSH|KTR|ARE|FKQ|ISP|PGI|SLT|CLM|SGB|EGT|GTK|AXH|DMQ|AQP|AWM|WQC|FOQ|ES|QCQ|QCN|QCM|FGE|SA|SGU|BFC|BRE|CVC|PTQ|KUK|GL|LV|CAF|COD|ICPE|YTQ|PH|ISL|NEA|GAZ|IGN|TW|SB|PAC|NSW|AFG|CHQ|NPI|QRY|TTM|TLM|MUS)-\d+|KYQ-\d+|ASQ-1|BMQ-[123]|CLQ-\d+|SKN-\d+|MSA-1|INEA-[1-6]|BKO-[12]|SHQ-[1-5]|DGGM-\d+|GW-[FS]|CX-S\d+|OSM-[WR]\d+|CAN-2025-\d{3}|NS[MO]-[A-Z0-9-]+)$/.exec(location.hash)?.[1]
   if(id)jump(id,true)
  }
  window.addEventListener('hashchange',followMine)

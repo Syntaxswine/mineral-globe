@@ -10,7 +10,7 @@ function forgeView(d,focus,{go,repo,pick,list,normalize,query,all,box}){
  const study=link('https://doi.org/10.1016/j.gca.2012.10.015','Smith, Gleeson & Yardley (2013)')
  const credit=link('https://globalenergymonitor.org/projects/global-iron-ore-mines-tracker/','Global Energy Monitor · iron ore, September 2026 v1')+' · '+
  link('https://globalenergymonitor.org/projects/global-coal-mine-tracker/','coal, August 2026 and boundaries, February 2026')+' · '+link('https://creativecommons.org/licenses/by/4.0/','CC BY 4.0')+' · selected fields, grouped and checked here'
- const head='<h3>Iron and coal · follow the record</h3><nav>'+nav('projects','Projects')+nav('facilities','USGS iron')+nav('inspections','Odisha inspections')+'</nav>'+
+ const head='<h3>Iron and coal · follow the record</h3><nav>'+nav('projects','Projects')+nav('facilities','USGS iron')+nav('inspections','Odisha inspections')+go('taiga','Review nine conflicts')+'</nav>'+
  '<nav>'+nav('analyses','Swedish fluids')+nav('review','Cell checks')+nav('thermal','Temperatures')+nav('growth','Growth order')+'</nav>'
  function search(rows,intro,cat,title,detail,key,keys,initial){
   const projects=tab==='projects'
@@ -28,11 +28,11 @@ function forgeView(d,focus,{go,repo,pick,list,normalize,query,all,box}){
    events.get(e.project).push(e)
   }
   return search(d.projects.map(r=>({...r,aliases:events.get(r.project).map(x=>[x.other,x.name,x.owner,x.coalfield].join(' ')).join(' ')})),
-   '6,809 mapped projects across 88 countries and areas. Search by owner, local name or ID. Filter by decision to see why 1,085 projects have no marker. Rows may overlap other inventories.',
+   '6,809 mapped projects across 88 countries and areas. Search by owner, local name or ID. Filter by decision to see why 1,085 projects have no single marker. Six individual features have separate references. Rows may overlap other inventories.',
    r=>r.decision,r=>r.project+' · '+r.name+' · '+r.country,r=>{
     const same=join(r.shared,k=>project((k.startsWith('GIO-')?'P':'M')+k.slice(4)))
     return '<h4>'+esc(r.name)+'</h4>'+grid([['Decision',r.decision],['Country',r.country],['Region',r.division],['Material',r.material],['Status rows',r.status],['Accuracy',r.accuracy],['Selected feature',r.chosen_row]])+
-     note(r.reason)+locate(r.site)+' '+link(r.url,'Tracker source')+'<nav>'+(r.facility?nav('facilities/'+r.facility,'Check '+r.facility):'')+
+     note(r.reason)+(r.decision==='Competing positions'?go('taiga/cases/'+r.project,'Compare individual workings'):'')+locate(r.site)+' '+link(r.url,'Tracker source')+'<nav>'+(r.facility?nav('facilities/'+r.facility,'Check '+r.facility):'')+
      (r.facility==='SWE0016'?nav('analyses/S1-A5','Vein fluid · KR2.4'):'')+'</nav>'+
      (same?'<p>Same coordinates · separate IDs</p><nav>'+same+'</nav>':'')+
      '<small>Source features in file order. Capacities and outputs stay separate. A polygon row gives context only.</small>'+

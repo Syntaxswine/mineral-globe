@@ -264,6 +264,8 @@ payload=dict(matapu=regional.matapu_study,nz=regional.nz_study,former=regional.f
              openings=regional.mine_surveys.nova.openings,utm=regional.workings.zone_rows,spain=regional.workings.review_rows,rows=rows,details=details,regional=accepted,extra=coords,references={k:refs[k] for k in sorted(used)})
 import czech
 czech.augment(payload,regional.mine_surveys.table)
+import taiga_studies
+payload['taiga']=taiga_studies.build(regional.mine_surveys.table)
 import forge_studies
 payload['forge']=forge_studies.build(regional.mine_surveys.table)
 import veld_studies

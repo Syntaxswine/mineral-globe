@@ -4,7 +4,9 @@
 
 Spin the globe by dragging. Zoom with the wheel or two fingers. Gold dots show occurrence reports, squares show mines and quarries, diamonds show fluid analogues, and triangles mark filtered associations. A mineral occurrence alone does not establish extraction.
 
-[Iron, coal and inclusion chemistry](https://syntaxswine.github.io/mineral-globe/#registers/forge) adds 6,809 project markers across 88 countries and areas. [Follow TRB from an Odisha inspection to a USGS facility](Vugg-Forge.md#what-connects-two-names) or [check a Swedish bromine mean against seven original cells](https://syntaxswine.github.io/mineral-globe/#registers/forge/review). The [source and decision log](Vugg-Forge.md) explains 1,085 withheld projects.
+[Compare nine disputed coal IDs](https://syntaxswine.github.io/mineral-globe/#registers/taiga) and follow six individual positions in Russia and China. Search [2,034 Russian environmental reviews](https://syntaxswine.github.io/mineral-globe/#registers/taiga/permits) separately from mine counts. [Fluorite at four localities](https://syntaxswine.github.io/mineral-globe/#registers/taiga/fluids) links 14 inclusion result blocks to nine growth relations. [Source notes](Vugg-Taiga.md) explain the shared cells and the missing field link at Bukuka.
+
+[Iron, coal and inclusion chemistry](https://syntaxswine.github.io/mineral-globe/#registers/forge) adds 6,809 project markers across 88 countries and areas. [Follow TRB from an Odisha inspection to a USGS facility](Vugg-Forge.md#what-connects-two-names) or [check a Swedish bromine mean against seven original cells](https://syntaxswine.github.io/mineral-globe/#registers/forge/review). The [source and decision log](Vugg-Forge.md) explains why 1,085 IDs have no single project marker.
 
 [South Africa · find a mine by its farm number](https://syntaxswine.github.io/mineral-globe/#registers/veld) Compare 245 survey records with 2,059 directory codes, inspect the reasons for 22 survey holds and follow fluorite growth at Vergenoeg. [Compare two Witwatersrand quartz extracts](https://syntaxswine.github.io/mineral-globe/#registers/veld/extracts) or [check the Sarbai license coordinates](https://syntaxswine.github.io/mineral-globe/#registers/veld/licenses/ML-6). [Evidence and reuse terms](Vugg-Veld.md) · [Megan Cole’s operating survey](https://doi.org/10.17632/8hf9sb73tw.1) · [CC BY-NC 3.0](https://creativecommons.org/licenses/by-nc/3.0/).
 
@@ -252,7 +254,7 @@ Eleven surveys from **Bundesamt für Landestopografie swisstopo** and Georesourc
 
 ## Mining land and named operations
 
-[Explore satellite footprints](https://syntaxswine.github.io/mineral-globe/#footprints) or start with the [country comparison](https://syntaxswine.github.io/mineral-globe/#coverage). Tang & Werner mapped pits, waste rock, ponds and processing land. Of 74,548 original polygons, 73,913 passed our geometry and size screen. **67,156 have no public inventory position strictly inside.** Use this filter to look for gaps. One operation can have many outlines. A point just outside can still describe the same mine.
+[Explore satellite footprints](https://syntaxswine.github.io/mineral-globe/#footprints) or start with the [country comparison](https://syntaxswine.github.io/mineral-globe/#coverage). Tang & Werner mapped pits, waste rock, ponds and processing land. Of 74,548 original polygons, 73,913 passed our geometry and size screen. **67,152 have no public inventory position strictly inside.** Use this filter to look for gaps. One operation can have many outlines. A point just outside can still describe the same mine.
 
 - [Gold Ridge, Solomon Islands](https://syntaxswine.github.io/mineral-globe/#mine/SB-1) connects both USGS commodity rows to the operator’s plant coordinate. Compare the [nearby footprint](https://syntaxswine.github.io/mineral-globe/#mine/TW-17386) and two later overprints on early quartz, pyrite and gold.
 - [Guinea-Bissau](https://syntaxswine.github.io/mineral-globe/#mine/TW-57521) has a trial cut inside TW-57521. The extent of the excavation and the identity of a later reported cut remain open.
@@ -408,7 +410,7 @@ Open **Check precursor broths** and pick a scenario. Every initial field has a f
 
 ## Coverage
 
-The public snapshot includes **507,325 mine and quarry records**, of which **326,172** carry an identified geographic label other than United States, including separately listed territories. One has no country. Survey coverage is uneven. Records can overlap across inventories. An abandoned or historic working may lack evidence of production. Blank commodities and dates remain unknown.
+The public snapshot includes **507,331 mine and quarry records**, of which **326,178** carry an identified geographic label other than United States, including separately listed territories. One has no country. Survey coverage is uneven. Records can overlap across inventories. An abandoned or historic working may lack evidence of production. Blank commodities and dates remain unknown.
 
 There are **280 reviewed growth observations across 134 mineral pairs and 52 records**. Each arrow has a local scope. A plus sign leaves the order unresolved. Some claims share a source passage. The 529 growth links include 245 rows with an identifiable host stage. Trapping can occur after host growth. No simulator recipes were changed.
 
