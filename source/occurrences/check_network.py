@@ -427,7 +427,7 @@ def check():
     facilities=list(table('Vugg-facilities.csv'))
     codes={v['site_id']for v in facilities if v['map_status']=='mapped'}
     held={v['site_id'] for v in facilities if v['map_status']!='mapped'}
-    assert len(facilities)==3519 and len(codes)==3220 and {'LAC-288','NEU-258'}<=held and len(held)==6 and not codes&held
+    assert len(facilities)==3519 and len(codes)==3215 and {'LAC-288','NEU-258','ASI-968','ASI-979','ASI-980','ASI-981','ASI-982'}<=held and len(held)==11 and not codes&held
     assert len({(v['site_id'],v['row'])for v in facilities})==len(facilities)
     assert {v['id']for v in table('Vugg-mine-review.csv')}>=held
     assert {v['id']for v in table('Vugg-mines.csv')if v['source'] in ('AFR','NEU','ASI','EUR','MEA','LAC')}==codes

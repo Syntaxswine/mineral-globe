@@ -40,7 +40,7 @@ def verify(data,rows,table,manifest,original):
     assert Counter(v['bounds']for v in changes.values()if v['prior']=='Outside')=={'S2014':30}
     assert {r['id']:r['site']for r in d['facilities']if r['site']}==n.PLACE
     y={r['entry']:r for r in table('Vugg-Yearbook.csv')if r['code']=='JP'}
-    assert len(y)==46 and sum(bool(r['site'])for r in y.values())==11
+    assert len(y)==46 and sum(bool(r['site'])for r in y.values())==12
     for r in d['facilities']:
         for key in r['entries'].split(' | '):assert y[key]['site']==r['site']and y[key]['facility']==r['id']
         if r['reference']:assert cat[r['reference']]['site']==r['site']

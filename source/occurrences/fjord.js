@@ -52,7 +52,7 @@ function fjordView(data,focus,{go,repo,pick,list,normalize,query,all,box}){
   r=>r.id,'BV4688-2',r=>r.area,r=>r.area+' · '+r.report+' · '+r.title,r=>'<h4>'+esc(r.title)+'</h4>'+
    grid([['Index',r.report],['Catalogue point',r.lat&&r.lat+', '+r.lon],['From registry point',r.distance_m&&fmt(+r.distance_m)+' m']])+
    (r.site?nav('workings',r.site.slice(4),'See the working')+(r.site==='DMF-356'?nav('growth','G14','Vein order'):''):
-    warn('Pit 18 → Buk-4 remains unresolved.')+nav('archive','P11','3/56 · stockwork')+nav('archive','P17','Buk-4 · vein')+nav('archive','FM','Museum 45305')))
+    warn('Pit 18 → Buk-4 remains unresolved.')+go('gravel/fluids/B13-1','Recheck Buk-4 and both journal copies')+nav('archive','P11','3/56 · stockwork')+nav('archive','P17','Buk-4 · vein')+nav('archive','FM','Museum 45305')))
  if(tab==='growth')show('Replacement can run in opposite directions across generations. Neumann’s observations concern Kongsberg. The Ringnes claim comes directly from its exploration report.',
   r=>r.id,'G8',r=>r.area,r=>r.earlier+' → '+r.later,r=>'<h4>'+esc(r.area)+'</h4>'+grid([['Earlier',r.earlier],['Later',r.later],['Evidence',r.texture]])+
    (r.id==='G8'||r.id==='G9'?nav('growth',r.id==='G8'?'G9':'G8','Compare the other argentite generation'):r.site?nav('archive','BV4688-2','See field context'):''))

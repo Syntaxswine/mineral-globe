@@ -91,6 +91,7 @@ with zipfile.ZipFile(wu) as z:
             assert r['source_id'] in refs
             annual[r['facility_id']].append([int(r['year']),typ,materials.get(r['material'],''),materials.get(r.get('commodity'),''),r['value_tonnes'],r['source_id'],r['id'],r['reporting_period'],r['comment'],stream,r.get('id_minerals','')])
 
+import gravel
 fields='source id name country_as_published area longitude latitude mapped_points status_or_evidence method_or_equipment primary_commodity secondary_or_facility_products tertiary_nonrecoverable ore gangue first_production last_production source_url reference_or_source_id'.split()
 with (out/'Vugg-mines.csv').open('w',encoding='utf-8-sig',newline='') as f, (out/'Vugg-mine-production.csv').open('w',encoding='utf-8-sig',newline='') as pf:
     w=csv.writer(f);w.writerow(fields+['regional_listed_commodities','significant','associated','alteration'])
@@ -99,6 +100,11 @@ with (out/'Vugg-mines.csv').open('w',encoding='utf-8-sig',newline='') as f, (out
     def add(src,code,name,country,area,pts,status,method,primary,secondary,tertiary,ore,gangue,start,end,url,ref,local=None):
         x,y=pts[0]
         alias=country_alias.get(country,country)
+        if code in gravel.REJECT:
+            assert src=='ASI' and country=='Japan'
+            held.append([src,code,name,country,json.dumps(pts),url,'Locality conflict · '+gravel.REJECT[code]+' · Vugg-Gravel-positions.csv'])
+            reasons['ASI locality conflict']+=1
+            return False
         if code=='NEU-258':
             assert name=='Kumtor deposit' and (x,y)==(76.68,42.78)
             held.append([src,code,name,country,json.dumps(pts),url,'Locality conflict · 151 km outside Kumtor concession. See KTR-1 and Centerra Table 4.1.'])
@@ -118,7 +124,7 @@ with (out/'Vugg-mines.csv').open('w',encoding='utf-8-sig',newline='') as f, (out
         elif src=='IGN':
             # Check overseas codes and local geometry in ign.features.
             assert code.startswith('IGN-') and len(pts)==1
-        elif src in ('LMF','BAY','SAX','LBG','KRN','DMF','SWA','KRE','NZA','NZG','CNP','IPP','GIO','GCO','ZAC','ZAD','KML','GSJ','MNF','MCA','BMA','MCL','KBA','KTG','KQS','ROM','SKG','SKP','HRE','SIR','SIQ','SIM','SIC','BTM','BTQ','WFM','IOR','TKS','TFA','CKI','BGP','NCM','NCQ','NCR','SMR','KTR','MSH','ARE','GMS','FKQ','ISP','NEA','GAZ','NPI','QRY','TTM','TLM','MUS','FOQ','WQC','AWM','AQP','DMQ','GTK','AXH','EGT','CX'):
+        elif src in ('LMF','BAY','SAX','LBG','KRN','DMF','SWA','KRE','NZA','NZG','CNP','IPP','GIO','GCO','ZAC','ZAD','KML','GSJ','JGR','MNF','MCA','BMA','MCL','KBA','KTG','KQS','ROM','SKG','SKP','HRE','SIR','SIQ','SIM','SIC','BTM','BTQ','WFM','IOR','TKS','TFA','CKI','BGP','NCM','NCQ','NCR','SMR','KTR','MSH','ARE','GMS','FKQ','ISP','NEA','GAZ','NPI','QRY','TTM','TLM','MUS','FOQ','WQC','AWM','AQP','DMQ','GTK','AXH','EGT','CX'):
             # Individual imports apply finer map-unit tests and labelled island checks.
             assert code.startswith(src+'-') and len(pts)==1
         elif src=='QIN':
@@ -212,9 +218,9 @@ assert any(r[2]=='Escondida' and r[3]=='Chile' and 'Copper' in r[5] for r in row
 assert any(r[2]=='Tronoh Mine' and r[4]=='Tin' for r in rows)
 with (out/'Vugg-mine-coverage.csv').open('w',encoding='utf-8-sig',newline='') as f:
     w=csv.writer(f)
-    w.writerow('region_label MRDS_producer_at_entry MRDS_past_producer WU_annual_mined_tonnes WU_other_annual mapped_positions no_commodity BC NODD WA BC_with_annual_subset ON QLD PE TAS WLS AFR MEA LAC ASI EUR NEU VIC IEQ GA PL ES QCQ QCN QCM FGE SGU BFC BRE SA NSM CAN CVC PTQ KUK GL LV CAF COD ICPE YTQ PH ISL NEA GAZ IGN SB PAC NSW AFG CHQ NPI QRY TTM TLM MUS FOQ WQC AWM AQP DMQ GTK AXH EGT CX DGGM GW SHQ INEA BKO CLQ SKN MSA KYQ BMQ ASQ SGB CLM PGI SLT BGP BHR HBQ MOQ MVR BNC LVB LOM CKI TKS TFA CZB IOR CZU WFM NZQ BTM BTQ GIO GCO ZAC ZAD KML GSJ MNF MCA BMA MCL QIN KBA KTG KQS ROM SKG SKP HRE SIR SIQ SIM SIC'.split())
+    w.writerow('region_label MRDS_producer_at_entry MRDS_past_producer WU_annual_mined_tonnes WU_other_annual mapped_positions no_commodity BC NODD WA BC_with_annual_subset ON QLD PE TAS WLS AFR MEA LAC ASI EUR NEU VIC IEQ GA PL ES QCQ QCN QCM FGE SGU BFC BRE SA NSM CAN CVC PTQ KUK GL LV CAF COD ICPE YTQ PH ISL NEA GAZ IGN SB PAC NSW AFG CHQ NPI QRY TTM TLM MUS FOQ WQC AWM AQP DMQ GTK AXH EGT CX DGGM GW SHQ INEA BKO CLQ SKN MSA KYQ BMQ ASQ SGB CLM PGI SLT BGP BHR HBQ MOQ MVR BNC LVB LOM CKI TKS TFA CZB IOR CZU WFM NZQ BTM BTQ GIO GCO ZAC ZAD KML GSJ JGR MNF MCA BMA MCL QIN KBA KTG KQS ROM SKG SKP HRE SIR SIQ SIM SIC'.split())
     for region,c in sorted(places.items()):
-        w.writerow([region or 'Unspecified',*[c[k] for k in ('Producer','Past Producer','Mined tonnes','Other annual data','positions','unlisted','BC','NODD','WA','BC annual','ON','QLD','PE','TAS','WLS','AFR','MEA','LAC','ASI','EUR','NEU','VIC','IEQ','GA','PL','ES','QCQ','QCN','QCM','FGE','SGU','BFC','BRE','SA','NSM','CAN','CVC','PTQ','KUK','GL','LV','CAF','COD','ICPE','YTQ','PH','ISL','NEA','GAZ','IGN','SB','PAC','NSW','AFG','CHQ','NPI','QRY','TTM','TLM','MUS','FOQ','WQC','AWM','AQP','DMQ','GTK','AXH','EGT','CX','DGGM','GW','SHQ','INEA','BKO','CLQ','SKN','MSA','KYQ','BMQ','ASQ','SGB','CLM','PGI','SLT','BGP','BHR','HBQ','MOQ','MVR','BNC','LVB','LOM','CKI','TKS','TFA','CZB','IOR','CZU','WFM','NZQ','BTM','BTQ','GIO','GCO','ZAC','ZAD','KML','GSJ','MNF','MCA','BMA','MCL','QIN','KBA','KTG','KQS','ROM','SKG','SKP','HRE','SIR','SIQ','SIM','SIC')]])
+        w.writerow([region or 'Unspecified',*[c[k] for k in ('Producer','Past Producer','Mined tonnes','Other annual data','positions','unlisted','BC','NODD','WA','BC annual','ON','QLD','PE','TAS','WLS','AFR','MEA','LAC','ASI','EUR','NEU','VIC','IEQ','GA','PL','ES','QCQ','QCN','QCM','FGE','SGU','BFC','BRE','SA','NSM','CAN','CVC','PTQ','KUK','GL','LV','CAF','COD','ICPE','YTQ','PH','ISL','NEA','GAZ','IGN','SB','PAC','NSW','AFG','CHQ','NPI','QRY','TTM','TLM','MUS','FOQ','WQC','AWM','AQP','DMQ','GTK','AXH','EGT','CX','DGGM','GW','SHQ','INEA','BKO','CLQ','SKN','MSA','KYQ','BMQ','ASQ','SGB','CLM','PGI','SLT','BGP','BHR','HBQ','MOQ','MVR','BNC','LVB','LOM','CKI','TKS','TFA','CZB','IOR','CZU','WFM','NZQ','BTM','BTQ','GIO','GCO','ZAC','ZAD','KML','GSJ','JGR','MNF','MCA','BMA','MCL','QIN','KBA','KTG','KQS','ROM','SKG','SKP','HRE','SIR','SIQ','SIM','SIC')]])
 with (out/'Vugg-mine-review.csv').open('w',encoding='utf-8-sig',newline='') as f:
     w=csv.writer(f)
     w.writerow('source id name country points_lon_lat source_url reason'.split())
@@ -311,6 +317,8 @@ import eruu
 payload['eruu']=eruu.build(regional.mine_surveys.table)
 import naito
 payload['naito']=naito.build(regional.mine_surveys.table)
+import gravel
+payload['gravel']=gravel.build(regional.mine_surveys.table)
 import paro
 payload['paro']=paro.build(regional.mine_surveys.table)
 data=json.dumps(payload,ensure_ascii=False,separators=(',',':'),allow_nan=False).encode()

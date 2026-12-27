@@ -82,7 +82,8 @@ def export(out,records,accepted):
     with (out/'Vugg-facilities.csv').open('w',encoding='utf-8-sig',newline='')as f:
         w=csv.writer(f)
         w.writerow('site_id map_status country_as_published longitude latitude year_or_edition type locator row name commodity form status precision note file source'.split())
+        import gravel
         for code,r in records.items():
             for line in r.get('facility',[]):
-                w.writerow([code,'mapped' if code in accepted else 'held · locality conflict' if code in ('LAC-288','NEU-258') else 'held · country check',r['country'],r['lon'],r['lat'],
+                w.writerow([code,'mapped' if code in accepted else 'held · locality conflict' if code in ('LAC-288','NEU-258') or code in gravel.REJECT else 'held · country check',r['country'],r['lon'],r['lat'],
                             r['dated'],r['deposit'],r['locator'],*line,r['file'],r['url']])

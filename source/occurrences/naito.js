@@ -30,7 +30,7 @@ function naitoView(data,focus,{go,repo,pick,list,normalize,query,all,box}){
      '<p>'+link('#registers/naito/'+tab+'/'+r.id,'Link to this record')+'</p>',get(tab,id||initial))
  }
  const key=r=>r.id+' · '+r.name
- const hishi=()=>join(nav('growth','G1','Follow vein growth'),nav('fluids','H1','Check extracted water'))
+ const hishi=()=>join(go('gravel/fluids/H1','Gold in inclusions'),nav('growth','G1','Follow vein growth'),nav('fluids','H1','Check extracted water'))
  if(tab==='catalogue')return view('J10450','GSJ, AIST · Naito 2017, updated through 2025. Of 12,981 map symbols, 10,411 carry mining evidence and pass the placement checks. Multiple scales can show the same mine.',by('decision'),key,r=>{
    const e=get('editions','E'+r.original)
    return title(key(r))+note(r.decision==='Mapped'?r.history:'Off map · '+r.decision)+
@@ -42,7 +42,9 @@ function naitoView(data,focus,{go,repo,pick,list,normalize,query,all,box}){
     (r.original==='2622'?note('The new coordinate misses its sheet. Inspect the older Cu symbol and nearby J2631.')+join(cat('J2631')):'')+
     join(point(r.site),nav('editions',e.id,e.decision+' · compare editions'),link(r.map_uri,'GSJ sheet'),
      ...other('facilities',v=>v.reference===r.id||parts(v.other).includes(r.id),v=>'Yearbook review · '+v.id))+
-    (['10450','11818'].includes(r.original)?hishi():'')
+    (['10450','11818'].includes(r.original)?hishi():'')+
+    (['5206','11503'].includes(r.original)?join(go('gravel/growth/T1','Follow No. 7 vein at Takatori')):'')+
+    join(...data.gravel.positions.filter(v=>v.comparison===r.id).map(v=>go('gravel/positions/'+v.id,v.id+' · '+v.decision)))
  })
  if(tab==='editions')return view('E2622','Compare IDs in the 2015 and revised editions. A changed coordinate is an editorial difference. It cannot show movement of a mine. Bounds checked for 17 sheets.',by('decision'),r=>r.id+' · '+r.decision,r=>{
   const a=get('catalogue',r.later)
@@ -55,7 +57,7 @@ function naitoView(data,focus,{go,repo,pick,list,normalize,query,all,box}){
    title(r.name)+grid([['Sheet',r.sheet],['West, south',r.west+', '+r.south],['East, north',r.east+', '+r.north],['Later rows',r.count],
     ['Outside now',r.outside||'None'],['Outside earlier',d.editions.filter(v=>v.bounds===r.id&&v.prior==='Outside').length]])+
    join(link(r.map_uri,'GSJ sheet'),nav('editions','E'+r.id.slice(1),'Inspect selected example')))
- if(tab==='facilities')return view('JPN0066','Ten historical reference points for 45 Yearbook facilities. Directory addresses can refer to offices. Other markers remain separate.',by('decision'),key,r=>
+ if(tab==='facilities')return view('JPN0066','Eleven historical reference points for 45 Yearbook facilities. Directory addresses can refer to offices. Other markers remain separate.',by('decision'),key,r=>
    title(key(r))+note(r.decision)+grid([['USGS',r.entries],['Material',r.material],['Place',r.place],['Operator',r.operator],['Directory',r.listing],['Listed company',r.company],
     ['Other markers',r.other],['Distances (m)',r.offsets_m]])+join(point(r.site),r.reference&&cat(r.reference),...parts(r.other).map(cat),
     r.witness&&link(r.witness,'Local check'))+(r.id==='JPN0066'?hishi():''))

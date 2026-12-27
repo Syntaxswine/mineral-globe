@@ -1363,6 +1363,10 @@ baksan51/SI_INDOPAC_GIS_Data-Level_LayerPackages.zip,882e73ec01c35397fc10299a300
 veld48/cole_alt.xlsx,15b122166800b41ae4790ff5f5685b1dd1696e62f848fecf029c01929914c1f0,44575,https://data.mendeley.com/datasets/8hf9sb73tw/1/files/4b6fa840-0df1-4909-bc62-4c852241c4be/file_downloaded
 veld48/dmpr.xlsx,9cad2fa3d1f1090368f7ed6b211c81b819de813cc710ace5e6eded592e923794,351459,https://bit.ly/4cgGSYS
 veld48/kz2.xlsx,494ec7b30218e6af434bbd1f2cb896d1b08341b3f251f4a9d00a8507d2397d1a,822205,https://www.gov.kz/uploads/2023/5/15/95b89f4127973d8f5ba65d9f7261c90d_original.822205.xlsx
+tsukumi64/c30a.zip,ed020dbf8889b7f5e153c4faefdebb54f4424a534b1cd8d8cc303b1e236f0b12,192010,https://nlftp.mlit.go.jp/ksj/gmlold/data/C30/C30-59L/C30-59L-48-01.0a_GML.zip
+tsukumi64/origin.zip,f635df59c2e0f661980048391d2c21dc682f99222712b43cf6539c06eb401b14,109533,https://nlftp.mlit.go.jp/ksj/old/data/C30/C30-59L/C30-59L-48-01.0.zip
+tsukumi64/c30.zip,2d804b4a48ac80df373fcfa7aa7b6f1c7b5c527c9732b23f1fe6c4289672f6b6,191547,https://nlftp.mlit.go.jp/ksj/gmlold/data/C30/C30-59L/C30-59L-48-01.0_GML.zip
+tsukumi64/origina.zip,ef503a3296169ba79b296a5e497a8971e4630f4c7ef3dcd6c8de9f3da1980e3e,109565,https://nlftp.mlit.go.jp/ksj/old/data/C30/C30-59L/C30-59L-48-01.0a.zip
 khajuu63/073_2017_DATA.zip,2f2a21e6c0efcba25a4da90977845886a922d8068f9f89bca6c982e2bc6c1156,236377,https://www.gsj.jp/data/interim-report/GSJ_DOC_INR_073_2017_DATA.zip
 khajuu63/N03.zip,df20ebf7193e445ef3846b41578068848bb1a79836151cc8c1ec6275cca984a5,632328477,https://nlftp.mlit.go.jp/ksj/gml/data/N03/N03-2025/N03-20250101_GML.zip
 anas61/lic2.json,a37d2ca171f5fe33dd888dbd4bedfa55938a0a5037c6a4cb426fbd71fbcd1952,557694,"https://services-ap1.arcgis.com/bYxGpOUlcEqB9mLT/ArcGIS/rest/services/Licenses/FeatureServer/0/query?where=1%3D1&outFields=FID,CODE,NAME_EN,NAME_MN,TYPE_EN,TYPE_MN,GRANT_DATE,EXP_DATE,HOLDER_EN,HOLDER_MN,MIN_EN,MIN_MN,AREA_HA,MRPAM&outSR=4326&orderByFields=FID&resultRecordCount=500&f=geojson&resultOffset=1000"

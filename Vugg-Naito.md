@@ -35,13 +35,13 @@ The [17 selected sheet bounds](Vugg-Naito-sheets.csv) cover 2,175 second-edition
 
 ## The Yearbook test
 
-[All 45 Japanese facilities](Vugg-Naito-facilities.csv) retain USGS entry IDs. Nine limestone operations join Hishikari. For those nine compare the mine, company and address in the [Limestone Association of Japan directory](https://www.limestone.gr.jp/introduction/member/) with the Japanese sheet name, material and municipality. Row numbers count HTML tr elements from 1 including section headers. Each directory hash covers all direct td texts with whitespace collapsed and cells separated by a spaced vertical bar. The file publishes only the company and mine from those cells.
+[All 45 Japanese facilities](Vugg-Naito-facilities.csv) retain USGS entry IDs. Ten limestone operations join Hishikari, including the [subsequent Todaka review](Vugg-Gravel.md). For those ten compare the mine, company and address in the [Limestone Association of Japan directory](https://www.limestone.gr.jp/introduction/member/) with the Japanese sheet name, material and municipality. Row numbers count HTML tr elements from 1 including section headers. Each directory hash covers all direct td texts with whitespace collapsed and cells separated by a spaced vertical bar. The file publishes only the company and mine from those cells.
 
 At Torigatayama the address is in Suzaki. [Kochi Prefecture, section 5](https://www.pref.kochi.lg.jp/doc/2019032600179/) identifies the quarry in Niyodogawa. Compare the [operator’s transport route](https://www.nittetsukou.co.jp/company/pdf/torigata.pdf). At Shin-Tsukumi the same mine name appears under different operators in rows 87 and 88. Old labels cannot settle that crosswalk. The 35 remaining IDs stay open, even where a directory lead exists.
 
 ## When the nearest name is wrong
 
-The [2007 USGS Asia inventory](https://pubs.usgs.gov/of/2010/1254/) has 29 Japanese entries on this globe. Ten name and material comparisons follow, plus a deliberately mismatched name in the last line. Both distance columns measure to the GSJ marker, first from the ASIA_DATA decimal fields and then separately from the degree and minute strings. All numbers are in metres. This is an audit queue. No earlier USGS coordinate was moved.
+The [2007 USGS Asia inventory](https://pubs.usgs.gov/of/2010/1254/) contributes 29 Japanese mine records. The [follow-up](Vugg-Gravel-positions.csv) displays 24 on the map and holds five. Ten name and material comparisons follow, plus a deliberately mismatched name in the last line. Both distance columns measure to the GSJ marker, first from the ASIA_DATA decimal fields and then separately from the degree and minute strings. All numbers are in metres. This is an audit queue. No earlier USGS coordinate was moved.
 
 | Position | Symbol | USGS name | Decimal to GSJ | DMS to GSJ |
 | --- | --- | --- | ---: | ---: |
@@ -61,7 +61,7 @@ The [footprint comparison](Vugg-footprint-points.csv) adds 17 interior points ac
 
 TW-41114 already contained ASI-978, and now also contains GSJ-11946. Nittetsu, limestone, Torigatayama and the mapped footprint support the operation-level link. The USGS table pools capacity across positions 976–978. Do not credit that entire capacity to this quarry.
 
-At Garo and Todaka-Tsukumi the very large disagreement survives both USGS coordinate fields. First obtain the original plant and mine maps and distinguish offices or processing facilities from excavation. For a repeat, download [asia22.zip](https://pubs.usgs.gov/of/2010/1254/ASIA_DD/asia_shape.zip) to the build directory and run `python check_naito.py`. It verifies the archive against [the source register](Vugg-regional-sources.csv), checks the selected polygon memberships and prints the table. Use the numerical ASI suffix as POSITION and subtract one for the shapefile FID.
+At Garo and Todaka-Tsukumi the very large disagreement survives both USGS coordinate fields. [The follow-up investigation](Vugg-Gravel.md) checks the historical mine maps and separates the Todaka working faces. Both USGS positions are withheld. For a repeat, download [asia22.zip](https://pubs.usgs.gov/of/2010/1254/ASIA_DD/asia_shape.zip) to the build directory and run `python check_naito.py`. It verifies the archive against [the source register](Vugg-regional-sources.csv), checks the selected polygon memberships and prints the table. Use the numerical ASI suffix as POSITION and subtract one for the shapefile FID.
 
 ## Khajuu Ulaan and the missing cross-section
 

@@ -1605,7 +1605,7 @@ ASI-880,mapped,Indonesia,104.48,-0.61,2007,Mine,Position 880 · SHP FID 879,Posi
 ASI-881,mapped,Indonesia,106.0,-2.25,2007,Mine,Position 881 · SHP FID 880,Position 881 · SHP FID 880,Mine at Koba,Tin: ore,,Active,A,,asia22.zip,https://pubs.usgs.gov/of/2010/1254/
 ASI-923,mapped,Japan,144.37,43.0,2007,Mine,Position 923 · SHP FID 922,Position 923 · SHP FID 922,Mine at Kushiro,Coal,,Active,A,,asia22.zip,https://pubs.usgs.gov/of/2010/1254/
 ASI-932,mapped,Japan,130.66,32.0,2007,Mine,Position 932 · SHP FID 931,Position 932 · SHP FID 931,Mine at Hishikari,Gold: concentrate,,Active,A,,asia22.zip,https://pubs.usgs.gov/of/2010/1254/
-ASI-968,mapped,Japan,141.95,43.32,2007,Mine,Position 968 · SHP FID 967,Position 968 · SHP FID 967,Mine at Garo,Limestone,,Active,A,Combined capacity for positions 968975.,asia22.zip,https://pubs.usgs.gov/of/2010/1254/
+ASI-968,held · locality conflict,Japan,141.95,43.32,2007,Mine,Position 968 · SHP FID 967,Position 968 · SHP FID 967,Mine at Garo,Limestone,,Active,A,Combined capacity for positions 968975.,asia22.zip,https://pubs.usgs.gov/of/2010/1254/
 ASI-969,mapped,Japan,130.85,33.67,2007,Mine,Position 969 · SHP FID 968,Position 969 · SHP FID 968,Mine at Kawara,Limestone,,Active,A,Combined capacity for positions 968975.,asia22.zip,https://pubs.usgs.gov/of/2010/1254/
 ASI-970,mapped,Japan,141.72,39.07,2007,Mine,Position 970 · SHP FID 969,Position 970 · SHP FID 969,Mine at Ofunato,Limestone,,Active,A,Combined capacity for positions 968975.,asia22.zip,https://pubs.usgs.gov/of/2010/1254/
 ASI-971,mapped,Japan,131.6,33.24,2007,Mine,Position 971 · SHP FID 970,Position 971 · SHP FID 970,Mine at Oita,Limestone,,Active,A,Combined capacity for positions 968975.,asia22.zip,https://pubs.usgs.gov/of/2010/1254/
@@ -1616,10 +1616,10 @@ ASI-975,mapped,Japan,131.85,33.09,2007,Mine,Position 975 · SHP FID 974,Position
 ASI-976,mapped,Japan,139.75,36.75,2007,Mine,Position 976 · SHP FID 975,Position 976 · SHP FID 975,Mine at Hanezuru,Limestone,,Active,A,Combined capacity for positions 976978.,asia22.zip,https://pubs.usgs.gov/of/2010/1254/
 ASI-977,mapped,Japan,141.45,41.4,2007,Mine,Position 977 · SHP FID 976,Position 977 · SHP FID 976,Mine at Shiriya,Limestone,,Active,A,Combined capacity for positions 976978.,asia22.zip,https://pubs.usgs.gov/of/2010/1254/
 ASI-978,mapped,Japan,133.08,33.49,2007,Mine,Position 978 · SHP FID 977,Position 978 · SHP FID 977,Mine at Torigatayama,Limestone,,Active,F,Combined capacity for positions 976978.,asia22.zip,https://pubs.usgs.gov/of/2010/1254/
-ASI-979,mapped,Japan,131.37,31.6,2007,Mine,Position 979 · SHP FID 978,Position 979 · SHP FID 978,Mine at Todaka-Tsukumi,Limestone,,Active,A,,asia22.zip,https://pubs.usgs.gov/of/2010/1254/
-ASI-980,mapped,Japan,132.46,34.6,2007,Mine,Position 980 · SHP FID 979,Position 980 · SHP FID 979,Mine at Higashitani,Limestone,,Active,A,,asia22.zip,https://pubs.usgs.gov/of/2010/1254/
-ASI-981,mapped,Japan,131.25,33.94,2007,Mine,Position 981 · SHP FID 980,Position 981 · SHP FID 980,Mine at Ube Isa,Limestone,,Active,A,,asia22.zip,https://pubs.usgs.gov/of/2010/1254/
-ASI-982,mapped,Japan,131.48,34.17,2007,Mine,Position 982 · SHP FID 981,Position 982 · SHP FID 981,Sumitomo cement mine at Shuho,Limestone,,Active,A,,asia22.zip,https://pubs.usgs.gov/of/2010/1254/
+ASI-979,held · locality conflict,Japan,131.37,31.6,2007,Mine,Position 979 · SHP FID 978,Position 979 · SHP FID 978,Mine at Todaka-Tsukumi,Limestone,,Active,A,,asia22.zip,https://pubs.usgs.gov/of/2010/1254/
+ASI-980,held · locality conflict,Japan,132.46,34.6,2007,Mine,Position 980 · SHP FID 979,Position 980 · SHP FID 979,Mine at Higashitani,Limestone,,Active,A,,asia22.zip,https://pubs.usgs.gov/of/2010/1254/
+ASI-981,held · locality conflict,Japan,131.25,33.94,2007,Mine,Position 981 · SHP FID 980,Position 981 · SHP FID 980,Mine at Ube Isa,Limestone,,Active,A,,asia22.zip,https://pubs.usgs.gov/of/2010/1254/
+ASI-982,held · locality conflict,Japan,131.48,34.17,2007,Mine,Position 982 · SHP FID 981,Position 982 · SHP FID 981,Sumitomo cement mine at Shuho,Limestone,,Active,A,,asia22.zip,https://pubs.usgs.gov/of/2010/1254/
 ASI-983,mapped,Japan,141.5,40.5,2007,Mine,Position 983 · SHP FID 982,Position 983 · SHP FID 982,Mine at Hachinohe Sekkai,Limestone,,Active,A,,asia22.zip,https://pubs.usgs.gov/of/2010/1254/
 ASI-984,mapped,Japan,136.38,35.39,2007,Mine,Position 984 · SHP FID 983,Position 984 · SHP FID 983,Mine at Ibuki,Limestone,,Active,A,Combined capacity for positions 984985.,asia22.zip,https://pubs.usgs.gov/of/2010/1254/
 ASI-985,mapped,Japan,140.15,36.65,2007,Mine,Position 985 · SHP FID 984,Position 985 · SHP FID 984,Mine at Karasuyama,Limestone,,Active,A,Combined capacity for positions 984985.,asia22.zip,https://pubs.usgs.gov/of/2010/1254/

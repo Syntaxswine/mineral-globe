@@ -205,7 +205,7 @@ def register(put,links,table):
 
 # Yearbook pointers select exactly one historical map observation per reviewed facility.
 TIES={66:(10450,0),147:(3234,52),154:(1497,74),158:(9120,4),161:(8112,12),
-      162:(11946,78),166:(1554,73),168:(1680,72),171:(8231,2),213:(5619,23)}
+      162:(11946,78),166:(1554,73),168:(1680,72),171:(8231,2),173:(596,90),213:(5619,23)}
 PLACE={'JPN%04d'%k:PREFIX+str(v[0])for k,v in TIES.items()}
 
 SHEETS=(10450,10575,11238,11465,11818,11946,12324,1497,2014,2622,3234,5619,596,8112,8231,9120,9121)
@@ -266,7 +266,7 @@ def editions(cat):
 REVIEW={139:67,140:21,141:19,142:32,143:22,144:34,145:11,146:38,148:59,149:83,150:29,151:48,152:15,153:80,
         159:69,160:88,163:87,164:33,165:13,167:37,169:26,170:81,172:76,173:90,174:17,175:41,177:28,203:13,208:13}
 MORE={66:[11818],147:[10575,12324],154:[12256],158:[9121],161:[11271],168:[12213],213:[11592],
-      142:[11532],145:[11238],150:[11465],159:[12099],160:[597,604,11749],163:[609,604,11749],173:[596,11749]}
+      142:[11532],145:[11238],150:[11465],159:[12099],160:[597,604,11749],163:[609,604,11749],173:[11749]}
 CAUTION={
  66:'Isa, Kagoshima. The SMM operation and gold label agree. Silver appears on the coarser sheet. Neither marker identifies a sampled vein.',
  142:'Buko district crosses the question of identity. Marker in Chichibu, Yearbook in Yokoze.',
@@ -278,7 +278,7 @@ CAUTION={
  160:'Two operators share the Shin-Tsukumi name in rows 87 and 88. Earlier Nittetsu label lacks Shin.',
  162:'The directory address is in Suzaki. Kochi Prefecture §5 places this quarry in Niyodogawa. Do not move it to the coast.',
  163:'Rows 87 and 88 are separate listings. Do not transfer the former Onoda label to this facility.',
- 173:'Todaka Tsukumi on the old sheet needs a continuity check against the present operation.'}
+ 173:'Gomagara section only. Todaka company history and 2006 paper p.624 distinguish the other face. See Vugg-Gravel.md.'}
 def facilities(cat):
     from lxml.html import fromstring
     tr=fromstring(b('lime.html').decode()).xpath('//tr')
@@ -293,7 +293,7 @@ def facilities(cat):
         operator,name=cells[:2]if cells else ('','')
         if key and row:
             assert a['town']in cells[3]or n==162
-            assert name.rstrip('鉱山')in a['printed']or (n==154 and a['printed']=='伊佐鉱山')
+            assert name.rstrip('鉱山')in a['printed']or (n==154 and a['printed']=='伊佐鉱山') or (n==173 and name=='戸髙鉱山' and a['printed']=='戸高津久見鉱山')
             assert 'Limestone'in a['material']
         others=MORE.get(n,[])
         lead='lime.html'if row else 'smm.html'if n==66 else ''
