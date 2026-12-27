@@ -4,6 +4,12 @@ Research snapshot · 27 December 2026 · full local edition. The [public release
 
 Open **Vugg-Atlas.html** in a current browser with WebGL 2 and gzip decompression support. The data and Earth imagery work offline. Links open the original sources when online. Choose **184 ↗** to search the list. Use **Inspect a report** to visit a location even when the selected mineral is on the far side of Earth. Clicking a cluster cycles through nearby records. A plotted marker may stand for several overlapping records. The layer counts cover both hemispheres.
 
+## African longitude tests, mine plans and Bou Azzer brines
+
+The [location and chemistry audit](Vugg-Azzer.md) retains all 504 earlier African rows. It compares 422 complete decimal pairs at nine longitudes in each of two mining inventories. The 19 initial name leads, 29 further decimal-only rows and two controls with agreeing coordinate formats give [50 comparisons](Vugg-Azzer-comparisons.csv). The [Maus et al. v2 distance results](Vugg-Azzer-surfaces.csv), including their embedded summaries, adapt [PANGAEA.942325](https://doi.org/10.1594/PANGAEA.942325) under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). No point on the map was moved. Compare 1,084 deposit descriptions, 39 cadastral features, 37 South African diamond directory entries, seven production lines and 21 dated observations at Lefa and Leeuwpan.
+
+The [15 Raman gas pairs](Vugg-Azzer-gas.csv) describe individual inclusions. The [51 pooled brine cells](Vugg-Azzer-leach.csv) preserve printed values and test the 19 numerical ratios, with two discrepancies. Eleven [relative growth observations](Vugg-Azzer-growth.csv), 30 additional chemical fields, ten comparative groups and five Aït Abdellah thermal groups remain at their respective levels of evidence. The [sources](Vugg-Azzer-sources.csv) and [reading notes](Vugg-Azzer-archive.csv) keep disputed cells and missing identifiers visible.
+
 ## Latin America, African survey comparisons and Kafubu
 
 The [survey and laboratory audit](Vugg-Kafubu.md) follows 1,557 USGS Latin American and Caribbean rows to 596 groups and 578 map references. USGS labels 72 of these approximate. Distinct survey IDs and separately reviewed aliases link 107 African Yearbook facilities to pre-existing operations, including 93 approximate points. The historical table preserves 504 earlier positions and their coordinate tests, including 19 possible longitude offsets. None have been silently moved.

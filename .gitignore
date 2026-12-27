@@ -601,6 +601,12 @@
 !/source/occurrences/druk_studies.py
 !/source/occurrences/druk.js
 !/source/occurrences/check_druk.py
+!/source/occurrences/azzer.py
+!/source/occurrences/azzer_studies.py
+!/source/occurrences/check_azzer.py
+!/source/occurrences/azzer.js
+!/Vugg-Azzer.md
+!/Vugg-Azzer-*.csv
 node_modules/
 .git/
 __pycache__/

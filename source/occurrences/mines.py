@@ -264,6 +264,8 @@ payload=dict(matapu=regional.matapu_study,nz=regional.nz_study,former=regional.f
              openings=regional.mine_surveys.nova.openings,utm=regional.workings.zone_rows,spain=regional.workings.review_rows,rows=rows,details=details,regional=accepted,extra=coords,references={k:refs[k] for k in sorted(used)})
 import czech
 czech.augment(payload,regional.mine_surveys.table)
+import azzer
+payload['azzer']=azzer.build(regional.mine_surveys.table)
 import kafubu_studies
 payload['kafubu']=kafubu_studies.build(regional.mine_surveys.table)
 import erz_studies

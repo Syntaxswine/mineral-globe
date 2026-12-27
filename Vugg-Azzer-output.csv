@@ -1,0 +1,8 @@
+﻿id,name,entry,year,origin,treated_kt,recovered_ct,ct_per_100t,recalculated,file,page,locator,passage_sha256,source
+P1,Finsch,D4,2004,Kimberlite,5773,2108481,36.5,36.5231,diamond.pdf,27,DME D7/2005 · p. 23 · Table 3 · row 1,49388dae1a9d4d78eaddce8c43a84d825272b80158013234f7904360396a281d,https://minedocs.com/17/DiamondHandbook_AR_2005.pdf#page=27
+P2,Kimberley,D5,2004,Kimberlite,9070,2050907,22.6,22.612,diamond.pdf,27,DME D7/2005 · p. 23 · Table 3 · row 2,49388dae1a9d4d78eaddce8c43a84d825272b80158013234f7904360396a281d,https://minedocs.com/17/DiamondHandbook_AR_2005.pdf#page=27
+P3,Koffiefontein,D6,2004,Kimberlite,1966,113481,5.8,5.7722,diamond.pdf,27,DME D7/2005 · p. 23 · Table 3 · row 3,49388dae1a9d4d78eaddce8c43a84d825272b80158013234f7904360396a281d,https://minedocs.com/17/DiamondHandbook_AR_2005.pdf#page=27
+P4,Namaqualand,,2004,Alluvial,6385,909706,14.2,14.2475,diamond.pdf,27,DME D7/2005 · p. 23 · Table 3 · row 4,49388dae1a9d4d78eaddce8c43a84d825272b80158013234f7904360396a281d,https://minedocs.com/17/DiamondHandbook_AR_2005.pdf#page=27
+P5,Cullinan,D3,2004,Kimberlite,4458,1304416,29.3,29.2601,diamond.pdf,27,DME D7/2005 · p. 23 · Table 3 · row 5,49388dae1a9d4d78eaddce8c43a84d825272b80158013234f7904360396a281d,https://minedocs.com/17/DiamondHandbook_AR_2005.pdf#page=27
+P6,Venetia,D8,2004,Kimberlite,5871,7187300,122.4,122.4204,diamond.pdf,27,DME D7/2005 · p. 23 · Table 3 · row 6,49388dae1a9d4d78eaddce8c43a84d825272b80158013234f7904360396a281d,https://minedocs.com/17/DiamondHandbook_AR_2005.pdf#page=27
+P7,The Oaks,D7,2004,Kimberlite,290,68943,23.8,23.7734,diamond.pdf,27,DME D7/2005 · p. 23 · Table 3 · row 7,49388dae1a9d4d78eaddce8c43a84d825272b80158013234f7904360396a281d,https://minedocs.com/17/DiamondHandbook_AR_2005.pdf#page=27

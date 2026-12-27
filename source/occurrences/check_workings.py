@@ -71,6 +71,8 @@ def verify_public(original=False):
     check_frontiers.verify(data,rows,table,manifest)
     import check_areas
     check_areas.verify(data,rows,table,manifest)
+    import check_azzer
+    check_azzer.verify(data,rows,table,manifest,original)
     import check_kafubu
     check_kafubu.verify(data,rows,table,manifest,original)
     import check_erz

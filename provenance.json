@@ -1,6 +1,6 @@
 {
   "mine_encoding": "point-columns-1",
-  "logical_mines_sha256": "4f387d1d5087a60198db1bc576b73bc8e01049bdc2cc0569bd20d116336b8138",
+  "logical_mines_sha256": "dc52f41e458252d67d4d4bff14e67959c1523902b664b69465f43bfd4e10d170",
   "regional_records": 362407,
   "footprints": 73913,
   "footprint_pairs": 17322,
@@ -14,6 +14,23 @@
     "ON"
   ],
   "audits": {
+    "Vugg-Azzer-deposits.csv": "b8a6d87af47d91afaee26abd19b2c9f6288a81bb47468c17dc192fc27423b4a5",
+    "Vugg-Azzer-trials.csv": "d00a7440455312d9c01d534888ae407f5578d8064956f860634db2b60e2b7161",
+    "Vugg-Azzer-surfaces.csv": "6b24d55b13d34e9982d7db7e5acf645b36ff5e34fd5e1c1e8c8a36883359895b",
+    "Vugg-Azzer-reviews.csv": "588c6391d8721e439e3fc7af04fdde0b559e49fc1f33e81019acfef9b22db0c9",
+    "Vugg-Azzer-farms.csv": "e2d7c4d6a2e4f4044250afff346176c60fe41714dba01c82ec8397a7312d1264",
+    "Vugg-Azzer-diamonds.csv": "bdb868f02b730f2a14975a1275dc0c99429d2194181486fd067aeb013f70a3a9",
+    "Vugg-Azzer-output.csv": "89a0801edfd1f110ea0df230dd19fcf94f3ed38f4b484492fbc667c07e185709",
+    "Vugg-Azzer-gas.csv": "cb8927481eeb7473fb24ac9c429c99334ed2d46a76b5c0c9f91bd2974c63ec7d",
+    "Vugg-Azzer-leach.csv": "7cf8de2c44f56ffcd54d98fb76be47879210b944235a3fa2e5bd8e76dfdd5aaf",
+    "Vugg-Azzer-ions.csv": "79ed741e12312724b4da4d59e6b9104b01605c2cbad372103232bd4f7a0aa0d2",
+    "Vugg-Azzer-inland.csv": "03ad9071f76664971117c71bfa79e382021517fd13bc962d013b216c5f791478",
+    "Vugg-Azzer-thermal.csv": "988cc7ead0258ab139c4c16148c0777e2dc1ef7971acf7937eea6b64af20374c",
+    "Vugg-Azzer-growth.csv": "4a27bc8ee6de6b35708a6559ae7f4f88cfbe0403f987c91c30838c7700dc4062",
+    "Vugg-Azzer-archive.csv": "fb689d7bf3e940fedbdb7f981105e484d65257838d6bc57857ae549204ccf356",
+    "Vugg-Azzer-comparisons.csv": "f153b157edd91d114c44e786ae9a23d2af9d96cb71b0b9b4431d1585062e47ff",
+    "Vugg-Azzer-events.csv": "49916a888335912edb885c8460110553e2b74da0ffbad941b06c7b0c09240c33",
+    "Vugg-Azzer-sources.csv": "1382ccfa87147e37b75836254caa9ad79a65aed1b8617d4358eb48ccb0e7a458",
     "Vugg-Kafubu-americas.csv": "7cb6fc905111d4f7befbb6f4f8b17c4e3af069e0345338a2a78124ac065b5825",
     "Vugg-Kafubu-lines.csv": "98f4124e0825bb8da79f0f3e26f49403a54025387e67929e4e2135c84ecfffbd",
     "Vugg-Kafubu-africa.csv": "7c46a8a1f390c0b2b0b57c9d24dbab8100c652d3380a80a21bda88fd68b89544",
@@ -665,9 +682,9 @@
       "staged": 245
     }
   },
-  "archive_sha256": "3219d34c356306c2dc06e742cf8c015bb0f7741863a7aa2ec89b107fe2dd6e0a",
+  "archive_sha256": "29bb92b7a86c15e24c19e9d547ddd5582f4d265aa1642aadfaefb62da6440e26",
   "payload_sha256": {
-    "mines.gz": "f42ca3339b0b759f78523969983025ed408342a5d986af50d205f42c3c04014f",
+    "mines.gz": "1488891c8a1b11745cb36ab63be6406d4325ade07dfdee0aea561349d82758c1",
     "network.gz": "39c6d88ba6fa856bc14112267292638eba2f4384bb1fc505f109eb8d593ce804",
     "catalog.gz": "811b1e3e6c5e28be52ff7f11be104adfd630598c47c04da34f4627cbefa71a35",
     "supplement.gz": "705fcff8b3211dd5a9a42904e378f16bbbc4ac22e81f0d7af833418d8cd14eca"

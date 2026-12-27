@@ -4,6 +4,10 @@
 
 Spin the globe by dragging. Zoom with the wheel or two fingers. Gold dots show occurrence reports, squares show mines and quarries, diamonds show fluid analogues, and triangles mark filtered associations. A mineral occurrence alone does not establish extraction.
 
+[Test the Finsch longitude](https://syntaxswine.github.io/mineral-globe/#registers/azzer/reviews/1073) · [Check a hit across a border](https://syntaxswine.github.io/mineral-globe/#registers/azzer/comparisons/338) · [Follow a Lefa pit](https://syntaxswine.github.io/mineral-globe/#registers/azzer/events/L2) · [See the gas pairs](https://syntaxswine.github.io/mineral-globe/#registers/azzer/gas/R6) · [Recalculate a brine ratio](https://syntaxswine.github.io/mineral-globe/#registers/azzer/leach/L1-12)
+
+The [African mine and fluid study](Vugg-Azzer.md) checks 504 historical rows against two mining inventories. Four trial positions agree with a named farm and a later survey point. A trial for a Guinean gold mine instead approaches a Sierra Leonean deposit. All historical coordinates remain unchanged. At Bou Azzer, 15 individual gas pairs separate two ore stages in the reported sample. Two of 19 pooled brine ratios fall outside ordinary rounding.
+
 [Compare two Chilean mines with the same ID](https://syntaxswine.github.io/mineral-globe/#registers/kafubu/americas/LMF-CL226R659) · [Check an older African longitude](https://syntaxswine.github.io/mineral-globe/#registers/kafubu/earlier/1073) · [Read Kafubu emerald spectra](https://syntaxswine.github.io/mineral-globe/#registers/kafubu/fluids/R5) · [Trace the early quartz estimate](https://syntaxswine.github.io/mineral-globe/#registers/kafubu/populations/E1T)
 
 The [survey and laboratory notes](Vugg-Kafubu.md) explain 578 mapped groups in 23 Latin American and Caribbean countries and territories, 18 groups held for review and 107 African Yearbook IDs newly linked to existing operation points. The 504 earlier African records remain off the map. In Zambia, the five salinity bands pool host minerals. The emerald Raman spectra lack a specimen-to-pit key.

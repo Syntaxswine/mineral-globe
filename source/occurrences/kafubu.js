@@ -30,11 +30,12 @@ function kafubuView(data,focus,{go,repo,pick,list,normalize,query,all,box}){
  if(tab==='earlier')show('USGS Open-File Report 2006–1135. All 504 historical rows stay off the map. A shared name suggests a comparison only. Offsets use the earlier decimal pair minus the later reference. A repeated difference is a reason to look for a field map.',
   'position','1073',r=>r.offset||r.comparison,r=>r.country+' · '+r.name,r=>
    heading(r.name)+warn(r.offset)+grid([['Sheet1 row',r.record],['Country',r.country],['Type',r.kind],['Product',r.commodity],['Operator',r.company],['Status',r.status],['DMS as stored',point(r.lat_dms,r.lon_dms)],['Decimal',point(r.lat_decimal,r.lon_decimal)],['Readout',r.comparison],['Later name',r.same_name],['Distance',r.km&&r.km+' km'],['Δ longitude',r.delta_lon],['Δ latitude',r.delta_lat]])+
-   '<nav>'+compare(r.same_name)+'</nav>')
+   '<nav>'+go('azzer/reviews/'+r.position,'Test the longitude')+compare(r.same_name)+'</nav>')
  if(tab==='africa')show('USGS Africa. Location accuracy refers to the published feature. The same operation can include several pits. See the separate searches for historical names and Yearbook facilities.',
   'ref','AFR-ZMB018',r=>r.accuracy||'Unspecified',r=>r.country+' · '+r.name,r=>
    heading(r.name)+grid([['Survey',r.ref],['Status',r.map_status],['Country',r.country],['Location',r.loc],['Operator',r.company],['Year',r.year],['Activity',r.status],['Commodity',r.commodity],['Product',r.product],['Lat, lon',point(r.lat,r.lon)],['Accuracy',r.accuracy],['Method',r.method],['Rows',r.ids]])+
    '<nav>'+d.links.filter(x=>refs(x.candidates).includes(r.ref)).map(x=>nav('links',x.facility,x.facility+' · '+x.decision)).join('')+
+    (r.ref==='AFR-MAR006'?go('azzer/gas','Bou Azzer fluid populations'):'')+
     d.earlier.filter(x=>refs(x.same_name).includes(r.ref)).map(x=>nav('earlier',x.position,'Earlier name · '+x.name)).join('')+
     (r.ref==='AFR-ZMB018'?nav('archive','C','Chama and Kagem')+nav('fluids','R5','Emerald gas'):'')+'</nav>')
  if(tab==='links')show('USGS Yearbook. 107 new operation references, including 93 with approximate coordinates. Products sold by an operation may come from different workings. The survey IDs can change between editions.',

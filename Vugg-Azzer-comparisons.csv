@@ -1,0 +1,51 @@
+﻿id,country,name,filed_lon,trial_lon,lat,nearest,nearest_m,deposit_ref,deposit_m,reference,reference_status,filed_to_ref_m,west_to_ref_m,note
+61,Angola,Camafuca-Camazambo,21.75,20.75,-8.42,AFR-AGO034,25209,T144-32,26335,,,,,Same position as Yetwene. Compare Taylor’s Camafuca deposit separately.
+74,Angola,Tazua,18.83,17.83,-8.52,AFR-AGO037,14891,T144-35,64317,,,,,Nearby diamond operations can share river gravels. Locate the Tazua concession.
+75,Angola,Yetwene,21.75,20.75,-8.42,AFR-AGO034,25209,T144-32,26335,,,,,Same position as Camafuca-Camazambo. A duplicate point cannot locate both concessions.
+308,Ghana,Bibiani,-1.33,-2.33,6.47,AFR-GHA007,2444,T150-26,22750,AFR-GHA007,mapped,108240,2444,Gold in both editions. The earlier and later companies differ. Examine the contemporary Bibiani mine lease.
+309,Ghana,Bogoso,-0.83,-1.83,5.52,AFR-GHA014,1664,T150-31,20237,AFR-GHA008,mapped,135564,24774,The west test is nearer Damang than the Bogoso/Prestea group. Check the original name column.
+311,Ghana,Damang,-0.95,-1.95,6.68,AFR-GHA005,36933,T150-26,29792,AFR-GHA014,mapped,162643,129745,Damang is nearer the trial for Bogoso. No row swap applied.
+312,Ghana,Esaase/JENA,-1.03,-2.03,5.58,AFR-GHA008,6236,T150-31,2912,,,,,The west test falls near the Bogoso deposit reference. Seek the Bonte lease.
+313,Ghana,Iduapriem,-0.78,-1.78,6.30,AFR-GHA026,18839,T151-8,16165,AFR-GHA022,mapped,183805,120726,Compare both Iduapriem rows. The two historical latitudes differ by 0.73°.
+314,Ghana,Iduapriem/Teberebie Mine,-1.02,-2.02,5.57,AFR-GHA008,5877,T150-31,1836,AFR-GHA022,mapped,121024,36174,Iduapriem and Teberebie are grouped here. Compare Bogoso and the other Iduapriem row.
+316,Ghana,Obotan,-0.67,-1.67,6.20,AFR-GHA026,3173,T151-8,4299,,,,,The Obuasi references are nearby. Obotan needs separate evidence.
+317,Ghana,Obuasi,-1.15,-2.15,5.43,AFR-GHA008,15289,T151-4,2882,AFR-GHA026,mapped,100089,97806,The trial lies nearer the Prestea reference. Compare the other Obuasi row at position 318.
+319,Ghana,Prestea Sankofa Tailings,-1.00,-2.0,5.33,AFR-GHA034,3542,T151-6,2364,AFR-GHA008,mapped,118793,22758,Tailings may be away from the source pit. Compare Tarkwa and Prestea.
+322,Ghana,"Awaso,in Birim Valley",-1.27,-2.27,6.23,AFR-GHA006,1623,T150-28,1881,AFR-GHA006,mapped,112148,1623,Bauxite and Awaso agree. Seek the historic lease and check the Birim Valley qualifier.
+328,Ghana,Nsuta-Wassaw,-0.98,-1.98,5.27,AFR-GHA027,5345,T151-6,5174,AFR-GHA027,mapped,115369,5345,The later feature describes an open pit. Ghana Manganese Company and the Nsuta manganese deposit are additional evidence.
+338,Guinea,Lero-Karta Mine,-10.0172222222222,-11.01722222,8.680833333333334,AFR-GIN001,204709,T159-17,1790,AFR-GIN010,mapped,339662,356217,The Lefa group includes distinct pits. Compare the mine plan. The latitude mismatch persists.
+345,Guinea,Aredor,-8.3,-9.3,9.18,AFR-GIN001,12392,T151-15,79485,AFR-GIN001,mapped,105795,12392,Diamond in both surveys. A river operation may cover many sites.
+669,Kenya,Magadi,37.3,36.3,-1.88,AFR-KEN009,1849,T153-8,2369,AFR-KEN009,mapped,113103,1849,Magadi lake and works can be represented at different points. The deposit table gives two locations. Shares coordinates with 672.
+672,Kenya,Magadi,37.3,36.3,-1.88,AFR-KEN009,1849,T153-8,2369,AFR-KEN009,mapped,113103,1849,The halite reference is at lake scale. Salt and sodium ash have different source rows even at one point.
+743,Mali,Sadiola Hill,-10.667,-11.667,13.85,AFR-MLI006,6107,T159-9,117757,AFR-MLI006,mapped,102184,6107,"Robins gives 13°56′ N, 11°40′ W. Longitude agrees to three decimals with the west test, latitude differs by about 9 km. Compare the SEMOS operation only."
+746,Mali,Yatela,-10.78,-11.78,14.1,AFR-MLI009,3261,T159-9,105811,AFR-MLI009,mapped,105111,3261,The later survey also reports gold. Check the historical Yatela permit separately from Sadiola.
+760,Morocco,Argana,-8.12,-9.12,30.78,AFR-MAR044,4645,T155-16,14975,AFR-MAR044,mapped,93243,4645,The barite reference has no nearby support in either footprint search. Seek the Argana workings plan.
+794,Morocco,Bou Azzer,-5.86,-6.86,30.57,AFR-MAR006,7930,T155-21,6789,AFR-MAR006,mapped,101404,7930,Cobalt in both editions. The deposit point is regional. No trace or fluid analysis is assigned to this operation coordinate.
+799,Morocco,Bleida,-5.44,-6.44,30.38,AFR-MAR005,2779,T155-26,5266,AFR-MAR005,mapped,97987,2779,Compare the copper and sulfur deposit. The two surface inventories differ. No single pit chosen.
+803,Morocco,Benguerir,-5.8,-6.8,32.77,AFR-MAR041,3725,T156-16,11482,AFR-MAR002,mapped,197995,111492,The later Ben Guerir reference is in the Gantour centre. The trial lies closer to Khouribga operations.
+804,Morocco,Khouribga,-5.63,-6.63,32.87,AFR-MAR003,6109,T156-20,483,AFR-MAR031,mapped,108913,26478,The trial is near the Sidi Daoui deposit. Compare all three OCP rows.
+805,Morocco,Sidi Daoui,-5.72,-6.72,32.68,AFR-MAR031,4792,T156-16,6885,AFR-MAR031,mapped,98101,4792,District comparison only. The later centre groups activities over a wide area.
+904,Nigeria,Itakpe,7.3,6.3,7.6,AFR-NGA029,2787,T158-8,0,AFR-NGA029,mapped,108153,2787,The Taylor iron deposit falls at the trial coordinate. The surface search returns no polygon within 10 km there.
+1038,South Africa,Leeuwpan Colliery in Mpumalanga,30.0,29.0,-26.0,AFR-ZAF081,4941,T164-13,54323,AFR-ZAF100,mapped,127491,32533,Whole degrees in the historical row. Check the mine plan and survey point ZAC-636.
+1056,South Africa,Eastern Chrome,31.13,30.13,-24.53,AFR-ZAF035,3515,T160-21,209,AFR-ZAF042,mapped,97385,24421,Both references describe chrome. The later name is plural.
+1061,South Africa,Rustenburg Chrome,28.25,27.25,-25.67,AFR-ZAF270,2390,T160-26,5960,AFR-ZAF213,mapped,90478,10224,Three names share this point. Compare Waterval and Impala.
+1063,South Africa,Waterval Mine at Rustenburg,28.25,27.25,-25.67,AFR-ZAF270,2390,T160-26,5960,AFR-ZAF270,mapped,98811,2390,Three names share this point. Compare Rustenburg Chrome and Impala.
+1066,South Africa,Nigramoep & O'okiep,18.78,17.78,-29.58,AFR-ZAF152,69274,T170-8,5180,,,,,Two names in one row. The O’Okiep deposit gives context for one of them.
+1073,South Africa,Finsch,24.45,23.45,-28.38,AFR-ZAF056,346,T162-12,369,AFR-ZAF056,mapped,98342,346,"D7 entry 4, Carter Block 458. The west trial and the Cole reference both fall on the parent farm. Portion 26 and underground openings remain unresolved."
+1074,South Africa,Kimberley,25.78,24.78,-28.75,AFR-ZAF237,3039,T162-9,1876,AFR-ZAF085,mapped,94428,3439,"Kimberley comprises several pipes and dumps. The west trial falls in Bultfontein 80, which differs from K52 in D7. Do not infer a pipe."
+1076,South Africa,Koffiefontein,26.0,25.0,-29.42,AFR-ZAF089,565,T162-13,2191,AFR-ZAF089,mapped,97551,565,D7 entry 6 and D1 10135. Two cadastral geometries share one parcel key. The west trial and the Cole reference both lie on feature 75576.
+1082,South Africa,Premier,29.5,28.5,-25.7,AFR-ZAF032,3659,T162-16,0,AFR-ZAF032,mapped,99453,3659,The name history supports this comparison. Check the lease boundary separately.
+1084,South Africa,Venetia,30.32,29.32,-22.43,AFR-ZAF263,868,T162-20,118,AFR-ZAF263,mapped,103816,868,D7 entry 8. The west trial and the Cole reference both fall on Venetia 103 MS. The historical K1 pipe is a separate scale.
+1090,South Africa,Mapochs,30.92,29.92,-25.2,AFR-ZAF111,3363,T167-10,1877,AFR-ZAF111,mapped,102499,3363,Mapochsgronde land can also host quarrying. The farm name alone cannot identify the Highveld iron operation.
+1091,South Africa,Sishen,24.0,23.0,-27.8,AFR-ZAF225,6260,T167-9,3408,AFR-ZAF225,mapped,97241,6260,Within mining land in both layers. Compare four D1 properties and the spelling of Sims. The trial point lies outside the four exact farm references.
+1092,South Africa,Thabazimbi,28.37,27.37,-24.63,AFR-ZAF245,2777,T167-8,500,AFR-ZAF245,mapped,99028,2777,The later iron operation and the andalusite site AFR-ZAF244 have the same name.
+1143,South Africa,Mamatwan,24.0,23.0,-27.38,AFR-ZAF252,2350,T168-8,4960,AFR-ZAF109,mapped,106653,16598,Multiple nearby manganese mines. A grade or a lease boundary would help.
+1146,South Africa,Wessels,23.85,22.85,-27.12,AFR-ZAF273,2275,T168-3,2765,AFR-ZAF273,mapped,97621,2275,D1 10966. Both the Cole survey and the west trial fall on Wessels 227. The 2005 deposit includes additional localities in parentheses.
+1153,South Africa,Black Mountain (Pering Maranda),19.83,18.83,-29.23,AFR-ZAF013,4474,T167-12,491,AFR-ZAF013,mapped,100930,4474,Check the parenthetical names separately. This comparison is for Black Mountain.
+1162,South Africa,"Eastern Platinum, Western Platinum",28.35,27.35,-25.67,AFR-ZAF213,2394,T169-1,1714,,,,,Two platinum operations are grouped. Do not assign the nearer chromium operation.
+1170,South Africa,Impala Mines near Rustenburg,28.25,27.25,-25.67,AFR-ZAF270,2390,T160-26,5960,AFR-ZAF071,mapped,106315,16737,Three names share this point. Compare Rustenburg Chrome and Waterval.
+1173,South Africa,Kroondal,28.32,27.32,-25.75,AFR-ZAF094,4111,T161-14,1337,AFR-ZAF095,held · country check,5694474,5693534,The platinum company agrees. Latitude 25.707186° N and division Al Wadi al Jadid conflict with South Africa. Compare the held record without changing its sign.
+1219,South Africa,Kennedy's Vale (Krokodilkraal ),31.12,30.12,-24.83,AFR-ZAF148,1338,T168-22,2165,,,,,A nearby platinum operation cannot establish a vanadium source. Compare the named deposit.
+1220,South Africa,Krokodilkraal (Wapadskloof ),28.88,27.88,-25.57,AFR-ZAF259,997,T162-19,994,AFR-ZAF259,mapped,100605,997,Vametco is a vanadium lead by commodity and location. The name needs checking.
+1221,South Africa,"Mapochs (Wapadskloof , Witbank)",30.9,29.9,-25.17,AFR-ZAF111,534,T167-10,5436,AFR-ZAF111,mapped,100455,534,The later Mapochs lists iron and vanadium. Compare historical iron row 1090.
+1277,Tanzania,Geita,33.17,32.17,-2.87,AFR-TZA007,954,T171-13,30671,AFR-TZA007,mapped,110418,954,Gold and a surface in both layers support this as a search area. One Geita complex can include several pits.
