@@ -143,7 +143,7 @@ def verify(data,rows,table):
     for code,d in world.items():
         assert (d['point_records'],d['yearbook_rows'],d['yearbook_ids'],d['placed_ids'],d['unplaced_ids'])==(
             spatial[code],n[code],len(ids[code]),len(placed[code]),len(ids[code]-placed[code]))
-    assert spatial['GL']==6 and spatial['PR']==569
+    assert spatial['GL']==11 and spatial['PR']==569
     # Keep 14 placed yearbook facilities separate from the deposit reference points.
     assert n['LV']==33 and sum(k.startswith('LV-') for k in rows)==14
     assert sum(k.startswith('LVB-') for k in rows)==589

@@ -2,6 +2,10 @@
 
 [Explore the public globe](https://syntaxswine.github.io/mineral-globe/) or [save one complete HTML file for offline use](https://syntaxswine.github.io/mineral-globe/offline.html). This research globe accompanies [Vugg Simulator](https://github.com/Syntaxswine/vugg-simulator). [Crystal Atlas](https://github.com/Syntaxswine/crystal-atlas) is a separate collection of mineral ancestry diagrams.
 
+[Inspect Nalunaq gold fluids](https://syntaxswine.github.io/mineral-globe/#mine/GL-4) · [Greenland mining history and Soviet survey records](Vugg-Arctic.md)
+
+The Nalunaq workbooks contain 267 thermal rows and 99 laser analyses. Four formulas read blank halite cells. The ice temperatures reproduce the paper’s lower salinity range. The viewer retains both values and flags nine chemical analyses for review. Five additional Greenland mine areas bring the mapped inventory there to eight.
+
 [Follow the gold placer on the Allakh-Yun](https://syntaxswine.github.io/mineral-globe/#mine/MV-44818) or [read the 12 halite samples at Qarhan](https://syntaxswine.github.io/mineral-globe/#mine/MV-44749). [Map plates and source ledgers](Vugg-Water-screen.md) show why a district, a licence parcel and a chemical sample need separate locations. The Maus evidence filter screens 11,184 polygons for water occurrence. Coverage is limited to twelve selected tiles.
 
 [Compare two worldwide satellite surveys](https://syntaxswine.github.io/mineral-globe/#maus) · [Evidence and methods](Vugg-Maus.md). Choose **No position or overlap in tested layers** to see 20,824 mapped areas worth investigating. Neither survey counts individual mines. The [southern Cananea outline](https://syntaxswine.github.io/mineral-globe/#mine/TW-3514) now has a project map and a tailings interpretation. Compare [two Pilares mines](https://syntaxswine.github.io/mineral-globe/#registers/cananea/identity/FAC_MEX0176_01), [La Caridad vein order](https://syntaxswine.github.io/mineral-globe/#registers/cananea/veins/V4b) and [tin deposit fluid analyses](https://syntaxswine.github.io/mineral-globe/#registers/cananea/samplesLab/S6-9).
@@ -484,7 +488,7 @@ Open **Check precursor broths** and pick a scenario. Every initial field has a f
 
 ## Coverage
 
-The public snapshot includes **561,668 mine and quarry records**, of which **380,515** carry an identified geographic label other than United States, including separately listed territories. One has no country. Survey coverage is uneven. Records can overlap across inventories. An abandoned or historic working may lack evidence of production. Blank commodities and dates remain unknown.
+The public snapshot includes **561,673 mine and quarry records**, of which **380,520** carry an identified geographic label other than United States, including separately listed territories. One has no country. Survey coverage is uneven. Records can overlap across inventories. An abandoned or historic working may lack evidence of production. Blank commodities and dates remain unknown.
 
 There are **280 reviewed growth observations across 134 mineral pairs and 52 records**. Each arrow has a local scope. A plus sign leaves the order unresolved. Some claims share a source passage. The 529 growth links include 245 rows with an identifiable host stage. Trapping can occur after host growth. No simulator recipes were changed.
 

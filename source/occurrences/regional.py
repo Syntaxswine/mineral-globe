@@ -311,6 +311,8 @@ def generate():
     import ign
     global french_studies
     french_studies=ign.register(put,mine_surveys.table,records)
+    import arctic_sites
+    arctic_sites.register(put,links)
     print(Counter(r['source'] for r in records.values()),exclusions)
     return records
 def finish(accepted):

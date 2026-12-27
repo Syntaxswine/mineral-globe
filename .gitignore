@@ -639,6 +639,12 @@
 !/Vugg-Water-*.csv
 !/Vugg-Water-screen.md
 !/Vugg-Water-study.json
+!/Vugg-Arctic.json
+!/Vugg-Arctic.md
+!/source/occurrences/arctic.js
+!/source/occurrences/arctic.py
+!/source/occurrences/arctic_sites.py
+!/source/occurrences/check_arctic.py
 !/source/occurrences/water.js
 !/source/occurrences/water_maps.py
 !/Vugg-Koro.svg
