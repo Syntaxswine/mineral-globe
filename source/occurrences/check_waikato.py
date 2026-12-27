@@ -74,3 +74,63 @@ def verify(data,rows,table,manifest,original):
                     hits.symmetric_difference_update((nz[i][7],key)for i in idx.query(sh.Polygon(ring),predicate='covers'))
         assert hits=={(r['site'],r['number'])for r in t['inside']if r['edition']=='NZP&M'}
     print('Verified New Zealand workings, title comparisons and production, Kalguty vein populations and primary cells.')
+
+def coordinate_review():
+    """Derive a separate comparison of the published tables. Do not change map identities."""
+    from pathlib import Path
+    from decimal import Decimal
+    from hashlib import sha256
+    from collections import defaultdict
+    import csv, io, json
+    root=Path(__file__).resolve().parents[2]
+    hashes=json.loads((root/'provenance.json').read_bytes())['audits']
+    def rows(name):
+        f='Vugg-'+name+'.csv'
+        raw=(root/f).read_bytes()
+        assert sha256(raw).hexdigest()==hashes[f]
+        return list(csv.DictReader(io.StringIO(raw.decode('utf-8-sig'),newline='')))
+    # QMAP includes one mapped Chatham position in another CRS. Never compare its native metres to NZTM.
+    a=[v for v in rows('QMAP-resources')if v['site']and v['epsg']=='2193']
+    q=[v for v in rows('Waikato-quarries')if v['site']]
+    assert len(a)==1116 and len(q)==5811
+    index=defaultdict(list)
+    for r in q:index[int(r['east']),int(r['north'])].append(r)
+    near={(r['site'],r['candidate']):r['metres']for r in rows('QMAP-neighbours')if r['candidate'].startswith(('NZA-','NZG-'))}
+    assert len(near)==790
+    out=[]
+    for u in a:
+        x,y=Decimal(u['east']),Decimal(u['north'])
+        for v in index[round(x),round(y)]:
+            key=u['site'],v['site']
+            delta=x-int(v['east']),y-int(v['north'])
+            assert max(map(abs,delta))<Decimal('.5')  # No rounding ties in the result.
+            assert u['confidence'].startswith('Filtered from GERM') and u['posacc_m']=='500'
+            if v['layer']=='6':
+                other=', '.join(s.strip()for s in v['raw'].split(';')if s.strip())
+                relation='Same codes'if u['commodity']==other else'Check codes'
+            else:
+                other=v['raw']
+                relation='AQA vocabulary'
+            out.append(dict(qmap=u['site'],candidate=v['site'],name=v['name'],
+                classification=u['typename'],activity=v['activity'],qmap_codes=u['commodity'],candidate_raw=v['raw'],
+                comparable_text=other,comparison=relation,qmap_e=u['east'],qmap_n=u['north'],candidate_e=v['east'],
+                candidate_n=v['north'],delta_e_m=str(delta[0]),delta_n_m=str(delta[1]),display_geodesic_m=near[key],
+                qmap_accuracy_m=u['posacc_m'],qmap_lineage=u['confidence'],qmap_source=u['source'],
+                candidate_source=v['source'],qmap_url=u['url'],candidate_url=v['url'],decision='Keep separate'))
+    assert len(out)==len({d['qmap']for d in out})==len({d['candidate']for d in out})==90
+    assert {(d['qmap'],d['candidate'])for d in out}=={p for p,m in near.items()if Decimal(m)<=1}
+    assert Counter(d['comparison']for d in out)=={'Same codes':86,'Check codes':3,'AQA vocabulary':1}
+    assert {d['qmap']for d in out if d['comparison']=='Check codes'}=={'NZQ-M552','NZQ-M652','NZQ-M1733'}
+    result=io.StringIO(newline='')
+    writer=csv.DictWriter(result,fieldnames=list(out[0]),lineterminator='\n')
+    writer.writeheader()
+    writer.writerows(sorted(out,key=lambda r:int(r['qmap'][5:])))
+    return root/'Vugg-Waikato-coordinates.csv',result.getvalue().encode()
+
+if __name__=='__main__':
+    import sys
+    path,raw=coordinate_review()
+    if sys.argv[1:]==['--write']:path.write_bytes(raw)
+    else:assert not sys.argv[1:], 'Use --write to regenerate the coordinate table'
+    assert path.read_bytes()==raw
+    print('90 candidate pairs, 86 equal GERM code lists, three differences and one AQA site. No merges.')

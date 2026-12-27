@@ -33,6 +33,22 @@ The importer compares complete ID sets and all attributes in native and geograph
 
 GERM markers require a whole word quarry, quarries, pit or pits in the name and exclude tailings. Inspect the names before using them as evidence of a working. The register retains 1,467 context rows, 14 sharing one remote position, Ashburton River with a 336.923 m attribute discrepancy, and five title candidates with shoreline conflicts (OBJECTID 898, 1545, 2646, 2911 and 4414). The 13 AQA points outside Topo50 stay visible with warnings given explicit quarry classifications and potential marine extraction. The [shore test](Vugg-QMAP-shore.csv) covers all 7,145 markers. [897 pairs within 500 m](Vugg-QMAP-neighbours.csv) include at least one QMAP member. Proximity does not merge sites.
 
+### Where two maps share a source
+
+[90 grid matches](Vugg-Waikato-coordinates.csv) emerged from comparing both native axes of 1,116 mainland QMAP points with the 5,811 mapped quarry records. Round the two QMAP coordinates to whole metres in EPSG 2193. Compare both integers exactly. The Chatham point uses a different grid and is excluded. In this snapshot the result also equals the subset of 790 new QMAP-to-quarry pairs within 1 m of each other on the map. The published geodesic differences are 0.07–0.67 m. **All 90 QMAP records report 500 m positional accuracy and name GERM as their source.** These small differences say more about the shared coordinates than about the survey accuracy.
+
+For 89 GERM candidates compare ordered codes after stripping spaces and empty semicolon fields. Of these 86 agree. All three exceptions merit a source check.
+
+| QMAP | Quarry register | Difference to verify |
+|---|---|---|
+| [M552](https://syntaxswine.github.io/mineral-globe/#mine/NZQ-M552) | [Mc Laughlins Pit](https://syntaxswine.github.io/mineral-globe/#registers/waikato/quarries/6-1060) | QMAP has SandFel together. GERM separates Sand and Fel. Check the field delimiter. |
+| [M652](https://syntaxswine.github.io/mineral-globe/#mine/NZQ-M652) | [Horokiwi Quarry](https://syntaxswine.github.io/mineral-globe/#registers/waikato/quarries/6-1084) | GERM also lists Sand. |
+| [M1733](https://syntaxswine.github.io/mineral-globe/#mine/NZQ-M1733) | [Lunn Avenue Quarry](https://syntaxswine.github.io/mineral-globe/#registers/waikato/quarries/6-1199) | GERM also lists Dim. |
+
+The last pair links different vocabularies. [QMAP M1684](https://syntaxswine.github.io/mineral-globe/#mine/NZQ-M1684) labels a working quarry with Lst and Agg. [Jeffery’s Quarry](https://syntaxswine.github.io/mineral-globe/#registers/waikato/quarries/2-2672) is historic in AQA and lists limestone. A dated quarry plan could distinguish a change of status from an adjacent working. No names, products or operating statuses are transferred.
+
+This comparison sits beside the map. Reproduce it from the three published parent tables and their provenance hashes with `python check_waikato.py` from `source/occurrences`, using only the Python standard library. Add `--write` to regenerate the CSV. The live globe retains all 90 pairs separately.
+
 ### Mineral rights and production
 
 New Zealand Petroleum & Minerals material is © Crown Copyright and reproduced with permission from [www.nzpam.govt.nz](https://www.nzpam.govt.nz/about/copyright/). The [spatial service](https://www.nzpam.govt.nz/maps-geoscience/minerals-webmaps) and [production statistics](https://www.nzpam.govt.nz/nz-industry/nz-minerals/minerals-statistics/industry-statistics) can change. Retrieval dates are in the source register. Verify current rights separately.
