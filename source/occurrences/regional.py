@@ -150,6 +150,8 @@ def generate():
     import faroes
     global faroe_studies
     faroe_studies=faroes.build(put,mine_surveys.table)
+    import forge
+    forge.register(put,links,mine_surveys.table)
     import veld
     veld.register(put,links,mine_surveys.table)
     import turgai

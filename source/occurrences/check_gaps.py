@@ -15,7 +15,7 @@ def verify(data,rows,table,manifest):
     world={r['code']:r for r in data['world']}
     assert len(world)==250 and world['XK']['reference']=='Natural Earth supplemental unit'
     assert {k:world[k]['public_records'] for k in ('SJ','MT','HK','QA','LB','XK')}==dict(
-        SJ=27,MT=1,HK=2,QA=1,LB=5,XK=2)
+        SJ=27,MT=1,HK=2,QA=1,LB=5,XK=3)
     assert sum(1 for k,t in world.items() if k!='XK' and t['point_records'])==237
     assert sum(1 for k,t in world.items() if k!='XK' and t['public_records'])==244
     assert {k for k,t in world.items() if not (t['point_records'] or t['public_records']) and t['yearbook_ids']}==set()

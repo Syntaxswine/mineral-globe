@@ -14,9 +14,12 @@ def facilities(data):
         def values(k):return ' | '.join(dict.fromkeys(r[k]for r in group if r[k]))
         leads=[district(q) for q in CANDIDATES.get(i,[])]
         assert all(k in index for k in leads)
-        site=PLACEMENTS.get(fid,'')
+        import forge
+        site=PLACEMENTS.get(fid,forge.PLACEMENTS.get(fid,''))
         assert {r['site']for r in group}=={site}
-        if site:
+        if site.startswith('GIO-'):
+            note='Global Energy Monitor iron reference. Check the project and status in the global register.'
+        elif site:
             assert leads==[site] and index[site]['decision']=='Map'
             note=REVIEWED[i]+'. Compare name, company or district at operation scale.'
             if i in (172,173):note+=' Province conflict. D1 and survey put this in Gauteng. USGS retains Limpopo.'

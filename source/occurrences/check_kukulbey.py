@@ -43,7 +43,7 @@ def verify(data,rows,table):
     if '--sources' in sys.argv:
         original=k.coverage(rows.values())
         assert [{f:r[f] for f in original[0]} for r in data['world']]==original
-        assert data['world'][-1]['code']=='XK' and data['world'][-1]['public_records']==2
+        assert data['world'][-1]['code']=='XK' and data['world'][-1]['public_records']==3
         assert k.fluids()==data['kuk'] and k.trace()==data['trace']
         for d in work:
             assert d['sha256']==k.sha('tungsten88.pdf') and d['map_sha256']==k.sha(k.red)

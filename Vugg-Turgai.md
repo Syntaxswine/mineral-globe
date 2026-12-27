@@ -4,7 +4,7 @@
 
 ## What the pins mean
 
-The [country inventory](Vugg-country-coverage.csv) includes 265 Kazakhstan records across eight sources, 263 with coordinates. A record is a source reference. Several sources can cover the same mine, and a proposed quarry may never open. [33 new positions](Vugg-Turgai-sites.csv) connect seven more USGS facility IDs to approximate references. Including the [earlier survey](Vugg-Sary.md) and [license review](Vugg-Veld.md), [23 of 168 IDs](Vugg-Sary-facilities.csv) have position links, covering 30 of [193 commodity entries](Vugg-Yearbook.csv). **145 IDs remain open**. A plant, mine, orebody and sample do not inherit each other’s positions.
+The [country inventory](Vugg-country-coverage.csv) includes 293 Kazakhstan records across ten sources, 291 by position. A record is a source reference. Several sources can cover the same mine, and a proposed quarry may never open. [33 new positions](Vugg-Turgai-sites.csv) connect seven more USGS facility IDs to approximate references. Including the [earlier survey](Vugg-Sary.md), [license review](Vugg-Veld.md) and [iron projects](Vugg-Forge.md), [26 of 168 IDs](Vugg-Sary-facilities.csv) have position links, covering 33 of [193 commodity entries](Vugg-Yearbook.csv). **142 IDs remain open**. A plant, mine, orebody and sample do not inherit each other’s positions.
 
 | Reference | Evidence for identity and position | Limit |
 |---|---|---|

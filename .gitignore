@@ -498,6 +498,13 @@
 !/source/occurrences/check_chita.py
 !/Vugg-Velenje.svg
 !/source/occurrences/sava_surface.py
+!/Vugg-Forge.md
+!/Vugg-Forge-*.csv
+!/source/occurrences/forge.py
+!/source/occurrences/forge_studies.py
+!/source/occurrences/kiruna.py
+!/source/occurrences/forge.js
+!/source/occurrences/check_forge.py
 !/Vugg-Veld.md
 !/Vugg-Veld-*.csv
 !/source/occurrences/veld.py
