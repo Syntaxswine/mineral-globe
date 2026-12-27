@@ -1,5 +1,7 @@
 # Mexico · what does one symbol identify?
 
+Counts here describe the [first national pass at f65047b](https://github.com/Syntaxswine/mineral-globe/tree/f65047b). The [Cananea follow-up](Vugg-Cananea.md) extends that inventory and revisits the 477 empty polygons.
+
 [Open the 1979 Fresnillo sheet](https://syntaxswine.github.io/mineral-globe/#registers/plata/symbols/D674847-202). Five points on this sheet share the same lead, zinc and silver list. The paper that analysed silver-bearing fluids identifies a stockwork. Which map point, if any, represents the sampled vein? We have no field sketch connecting those two observations.
 
 ## Coverage and location

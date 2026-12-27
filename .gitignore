@@ -619,6 +619,11 @@
 !/source/occurrences/plata.js
 !/Vugg-Plata.md
 !/Vugg-Plata-*.csv
+!/source/occurrences/cananea.py
+!/source/occurrences/check_cananea.py
+!/source/occurrences/cananea.js
+!/Vugg-Cananea.md
+!/Vugg-Cananea-*.csv
 !/source/occurrences/belgium.py
 !/source/occurrences/check_belgium.py
 !/source/occurrences/belgium.js

@@ -168,6 +168,8 @@ def generate():
     taiga.register(put,links,mine_surveys.table)
     import veld
     veld.register(put,links,mine_surveys.table)
+    import cananea
+    cananea.register(put,links,mine_surveys.table)
     import plata
     plata.register(put,links,mine_surveys.table)
     import nemunas

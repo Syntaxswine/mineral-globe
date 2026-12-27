@@ -1,0 +1,9 @@
+﻿id,px,py,east,north,role,offset_m,min_drop_m,max_drop_m,scale,angle_deg,locator,source
+PA01,95,405,571277,3427075,Fit,4.98,1.41,7.87,1.884035,-0.57965,Figure 4.1 · printed p. 40 · PA01,https://tesiunamdocumentos.dgb.unam.mx/ptd2023/enero/0835122/0835122.pdf#page=57
+PB01,139,486,571359,3426918,Fit,3.84,1.39,6.0,1.884035,-0.57965,Figure 4.1 · printed p. 40 · PB01,https://tesiunamdocumentos.dgb.unam.mx/ptd2023/enero/0835122/0835122.pdf#page=57
+PC01,172,577,571393,3426915,Conflict,170.64,169.49,171.36,1.884035,-0.57965,Figure 4.1 · printed p. 40 · PC01,https://tesiunamdocumentos.dgb.unam.mx/ptd2023/enero/0835122/0835122.pdf#page=57
+PA02,454,238,571963,3427376,Fit,4.82,0.32,19.54,1.884035,-0.57965,Figure 4.1 · printed p. 40 · PA02,https://tesiunamdocumentos.dgb.unam.mx/ptd2023/enero/0835122/0835122.pdf#page=57
+PB02,501,359,571963,3427376,Conflict,239.76,226.42,245.48,1.884035,-0.57965,Figure 4.1 · printed p. 40 · PB02,https://tesiunamdocumentos.dgb.unam.mx/ptd2023/enero/0835122/0835122.pdf#page=57
+PC02,527,435,571961,3427250,Conflict,276.62,265.05,282.43,1.884035,-0.57965,Figure 4.1 · printed p. 40 · PC02,https://tesiunamdocumentos.dgb.unam.mx/ptd2023/enero/0835122/0835122.pdf#page=57
+PD02,559,513,572004,3426874,Conflict,150.05,149.13,152.11,1.884035,-0.57965,Figure 4.1 · printed p. 40 · PD02,https://tesiunamdocumentos.dgb.unam.mx/ptd2023/enero/0835122/0835122.pdf#page=57
+PE01,253,711,571579,3426496,Fit,6.55,0.71,15.52,1.884035,-0.57965,Figure 4.1 · printed p. 40 · PE01,https://tesiunamdocumentos.dgb.unam.mx/ptd2023/enero/0835122/0835122.pdf#page=57

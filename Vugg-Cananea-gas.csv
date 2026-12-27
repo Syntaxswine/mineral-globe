@@ -1,0 +1,17 @@
+﻿id,sample,place,gas_column,printed,relative_mol_pct,reading,locator,method,source
+M-1-1,M-1,María,1,CO2,81,CO2,Table 1 · printed p. 203 · M-1 · gas 1,Raman · LabRam Dilor · 514.5 nm,https://www.scielo.org.mx/pdf/rmcg/v30n1/v30n1a15.pdf#page=6
+M-1-2,M-1,María,2,CH4,0.5,CH4,Table 1 · printed p. 203 · M-1 · gas 2,Raman · LabRam Dilor · 514.5 nm,https://www.scielo.org.mx/pdf/rmcg/v30n1/v30n1a15.pdf#page=6
+M-1-4,M-1,María,4,H2S,1,H2S,Table 1 · printed p. 203 · M-1 · gas 4,Raman · LabRam Dilor · 514.5 nm,https://www.scielo.org.mx/pdf/rmcg/v30n1/v30n1a15.pdf#page=6
+M-1-5,M-1,María,5,N2,17.5,H2 in text,Table 1 · printed p. 203 · M-1 · gas 5,Raman · LabRam Dilor · 514.5 nm,https://www.scielo.org.mx/pdf/rmcg/v30n1/v30n1a15.pdf#page=6
+M-2-1,M-2,María,1,CO2,100,CO2,Table 1 · printed p. 203 · M-2 · gas 1,Raman · LabRam Dilor · 514.5 nm,https://www.scielo.org.mx/pdf/rmcg/v30n1/v30n1a15.pdf#page=6
+M-6-1,M-6,María,1,CO2,92,CO2,Table 1 · printed p. 203 · M-6 · gas 1,Raman · LabRam Dilor · 514.5 nm,https://www.scielo.org.mx/pdf/rmcg/v30n1/v30n1a15.pdf#page=6
+M-6-2,M-6,María,2,CH4,8,CH4,Table 1 · printed p. 203 · M-6 · gas 2,Raman · LabRam Dilor · 514.5 nm,https://www.scielo.org.mx/pdf/rmcg/v30n1/v30n1a15.pdf#page=6
+C-5-1,C-5,La Caridad,1,CO2,96,CO2,Table 1 · printed p. 203 · C-5 · gas 1,Raman · LabRam Dilor · 514.5 nm,https://www.scielo.org.mx/pdf/rmcg/v30n1/v30n1a15.pdf#page=6
+C-5-2,C-5,La Caridad,2,CH4,0.4,CH4,Table 1 · printed p. 203 · C-5 · gas 2,Raman · LabRam Dilor · 514.5 nm,https://www.scielo.org.mx/pdf/rmcg/v30n1/v30n1a15.pdf#page=6
+C-5-4,C-5,La Caridad,4,H2S,2.6,H2S,Table 1 · printed p. 203 · C-5 · gas 4,Raman · LabRam Dilor · 514.5 nm,https://www.scielo.org.mx/pdf/rmcg/v30n1/v30n1a15.pdf#page=6
+C-5-5,C-5,La Caridad,5,N2,1,Unresolved,Table 1 · printed p. 203 · C-5 · gas 5,Raman · LabRam Dilor · 514.5 nm,https://www.scielo.org.mx/pdf/rmcg/v30n1/v30n1a15.pdf#page=6
+4A-1,4A,Cananea,1,CO2,100,CO2,Table 1 · printed p. 203 · 4A · gas 1,Raman · LabRam Dilor · 514.5 nm,https://www.scielo.org.mx/pdf/rmcg/v30n1/v30n1a15.pdf#page=6
+5A-1,5A,Cananea,1,CO2,80,CO2,Table 1 · printed p. 203 · 5A · gas 1,Raman · LabRam Dilor · 514.5 nm,https://www.scielo.org.mx/pdf/rmcg/v30n1/v30n1a15.pdf#page=6
+5A-3,5A,Cananea,3,N2,20,N2,Table 1 · printed p. 203 · 5A · gas 3,Raman · LabRam Dilor · 514.5 nm,https://www.scielo.org.mx/pdf/rmcg/v30n1/v30n1a15.pdf#page=6
+6A-1,6A,Cananea,1,CO2,81,CO2,Table 1 · printed p. 203 · 6A · gas 1,Raman · LabRam Dilor · 514.5 nm,https://www.scielo.org.mx/pdf/rmcg/v30n1/v30n1a15.pdf#page=6
+6A-3,6A,Cananea,3,N2,19,N2,Table 1 · printed p. 203 · 6A · gas 3,Raman · LabRam Dilor · 514.5 nm,https://www.scielo.org.mx/pdf/rmcg/v30n1/v30n1a15.pdf#page=6
