@@ -14,7 +14,7 @@ from sary import ROOT,tab,sha,pack
 D=Path(__file__).resolve().parent/'anas61'
 G=Geod(ellps='WGS84')
 EIA='https://eic.mn/envimpact/more.php?reportid='
-PLACE={'MNG0018':'MCA-000011','MNG0025':'MCA-000198','MNG0027':'MCA-017111','MNG0040':'MCA-014799'}
+PLACE={'MNG0026':'MCA-015285','MNG0034':'MCA-000723','MNG0018':'MCA-000011','MNG0025':'MCA-000198','MNG0027':'MCA-017111','MNG0040':'MCA-014799'}
 def b(f):return (D/f).read_bytes()
 def url(f):return b(f+'.url').decode().strip()
 def j(f):return json.loads(b(f+'.json'))
@@ -264,11 +264,11 @@ def facilities(ref):
       19:([9630,17541,17535],'E6900 names MAK. E10099 groups three parcels in Mandakh, Dornogovi. Yearbook says Omnogovi.'),
       44:([1105,3284,21065],'E4740 and E7727 name MongolCzech. E9858 groups three codes under a different name. No unique parcel.'),
       25:([198],'E7881 names Boroo, gold, Selenge and one licence. Other reports list groups. Reference to the named parcel. Ownership changed.'),
-      26:([15285],'E8317 names both Mandal and Bornuur. Centre falls in Tov, outside the Yearbook province Selenge. No substitution.'),
+      26:([15285],'E8317 and fund 10058 name both districts. The area crosses into Selenge. The original centre remains in Tov. See Eruu district check.'),
       27:([17111],'E9506 connects ATO to Urd tsagaan ovoo. Independent NI 43-101 property definition p. 15. Operator label differs.'),
       29:([8888,17607,21585],'E9712 lists two licences. E9096 identifies body V in the east. No single Bayangol parcel selected.'),
       33:([],'No secure link to the named operator and the specific Tsav working.'),
-      34:([723,20759],'E7305 bundles two licences. Zinc supports 723. District reads Sukhbaatar, Yearbook says Baruun-Urt.'),
+      34:([723,20759],'E7305 lists two codes. The operator locates the zinc project 13 km north of Baruun-Urt, in Sukhbaatar. Table 1 ties it to 723. See Eruu.'),
       40:([14799],'E5691 ties E-Trans and limestone to Tevsh Nuur, Bayantsagaan. E7941 corroborates the suffix ID.'),
       41:([],'Olon Ovoot station and operator do not isolate a parcel.'),
       42:([],'Aggregate of multiple placer workings.')}

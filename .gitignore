@@ -606,6 +606,12 @@
 !/Vugg-Yearbook-gaps.csv
 !/source/occurrences/kalba.py
 !/source/occurrences/qin.py
+!/source/occurrences/eruu.py
+!/source/occurrences/check_eruu.py
+!/source/occurrences/modoto.py
+!/source/occurrences/eruu.js
+!/Vugg-Eruu.md
+!/Vugg-Eruu-*.csv
 !/source/occurrences/anas.py
 !/source/occurrences/check_anas.py
 !/source/occurrences/anas.js

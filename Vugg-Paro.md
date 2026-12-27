@@ -7,7 +7,7 @@ The globe adds 71 Bhutanese and 19 Mongolian **source references**. The same min
 | Country | Public records after this survey | Yearbook facilities placed | What remains open |
 |---|---:|---:|---|
 | Bhutan | 241 | 10 of 17 | Seven facility identities, two suspect portal pairs and the extent of individual leases |
-| Mongolia | 959 | 11 of 19 | [Later licence work](Vugg-Anas.md) adds 753 project references and places four more IDs. Eight remain open |
+| Mongolia | 1,137 | 13 of 19 | [Licence work](Vugg-Anas.md) adds 753 project references and four placements. [Archive checks](Vugg-Eruu.md) add 178 and place two more IDs. Six remain open |
 
 Use the [country register](Vugg-country-coverage.csv) and the [facility queue](Vugg-Yearbook-gaps.csv) together. Neither counts all workings in a country.
 

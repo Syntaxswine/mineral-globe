@@ -25,15 +25,18 @@ function anasView(data,focus,{go,repo,pick,list,normalize,query,all,box}){
     r=>details(r)+note(r.warning||r.note)+'<p>'+report(r)+'</p><p>'+link('#registers/anas/'+tab+'/'+r.id,'Link to this record')+'</p>',get(tab,id||initial))
  }
  const area=r=>r.id+' · '+r.name
- const summary=r=>join(markers(r.site),nav('timeline',r.id,'Compare editions'),
+ const summary=r=>join(markers(r.site),
+  data.eruu.sites.some(v=>v.id===r.id)?go('eruu/sites/'+r.id,'Later placement · review evidence'):'',
+  data.eruu.geometry.some(v=>v.id===r.id)?go('eruu/geometry/'+r.id,'Compare Bayangol areas'):'',
+  ...data.eruu.checks.filter(v=>v.code===r.id).map(v=>go('eruu/checks/'+v.id,v.entry)),nav('timeline',r.id,'Compare editions'),
   related('cases',v=>v.codes?.includes(r.id),v=>v.locator),
   related('facilities',v=>v.codes?.includes(r.id),v=>v.name),
   r.id==='MV-017121'?nav('quarry','Mar12','Named quarry outline'):'',
   r.id==='MV-000198'?nav('fluids','KBI','Boroo quartz fluids · deposit only'):'')
- if(tab==='licences')return show('MV-014532','March 2025 · EITI-hosted MRPAM data. Only 753 mining licence areas have project references here. A point marks the interior of one area. It cannot establish production, mine count or pit location.',by('decision'),area,r=>{
+ if(tab==='licences')return show('MV-014532','March 2025 · EITI-hosted MRPAM data. This screen places 753 project references. The archive review adds 178 separately. A point marks the interior of one area. It cannot establish production, mine count or pit location.',by('decision'),area,r=>{
    const matches=related('pairs',is('code',r.id),v=>v.report+' · '+v.form)
    const land=related('land',is('code',r.id),v=>'TW-'+v.polygon+' · '+v.licence_pct+'%')
-   return title(area(r))+note(r.decision+' · '+r.kind)+summary(r)+grid([['Name',r.native],['Listed material',r.commodity],['Source term',r.mineral],['Listed holder',r.holder],['Filed as',r.holder_mn],['Grant / expiry',r.grant+' / '+r.expiry],['Reference district',r.district+' · '+r.province],['Second boundary',r.control],['Stated / calculated ha',r.area_ha+' / '+r.measured_ha],['Geometry valid',r.valid],['Derived centre',r.site?r.method+' · '+Number(r.lat).toFixed(5)+', '+Number(r.lon).toFixed(5):'Withheld from map']])+
+   return title(area(r))+note(r.decision+' · '+r.kind)+summary(r)+grid([['Name',r.native],['Listed material',r.commodity],['Source term',r.mineral],['Listed holder',r.holder],['Filed as',r.holder_mn],['Grant / expiry',r.grant+' / '+r.expiry],['Reference district',r.district+' · '+r.province],['Second boundary',r.control],['Stated / calculated ha',r.area_ha+' / '+r.measured_ha],['Geometry valid',r.valid],['Derived centre',!r.site&&data.eruu.sites.some(v=>v.id===r.id)?'Placed in the archive review':r.site?r.method+' · '+Number(r.lat).toFixed(5)+', '+Number(r.lon).toFixed(5):'Withheld from map']])+
     (r.control!==r.district?note('District names or boundaries differ between editions. Review the source boundaries.'):'')+
     title('Project reports')+(matches?join(matches):note('No parsed EIA match. Earlier names and local codes can escape this screen.'))+
     (land?title('Mining land · share of licence')+join(land):'')
@@ -52,7 +55,7 @@ function anasView(data,focus,{go,repo,pick,list,normalize,query,all,box}){
    join(codes(r.code),related('land',v=>v.polygon===r.polygon&&v.id!==r.id,v=>'Same footprint · '+v.code))
  })
  if(tab==='facilities')return show('MNG0018','All 19 Mongolian Yearbook IDs. A link identifies a project reference. Companies and boundaries change over time.',by('decision'),area,r=>
-   title(area(r))+note(r.decision)+grid([['Operator',r.operator],['District',r.place],['Products',r.commodity],['Entries',r.entries]])+join(markers(r.site),codes(r.codes)))
+   title(area(r))+note(r.decision)+grid([['Operator',r.operator],['District',r.place],['Products',r.commodity],['Entries',r.entries]])+join(markers(r.site),codes(r.codes),...data.eruu.trail.filter(t=>t.key===r.id).map(t=>go('eruu/trail/'+t.id,'Evidence · '+t.id))))
  if(tab==='cases')return show('A1','Geological fund entries, ministry correspondence and company records have different dates and scopes. Use the original file to check each step.',by('topic'),r=>r.topic+' · '+r.locator,r=>
    title(r.topic)+grid([['Record',r.locator],['Tokens',r.token]])+join(codes(r.codes),r.topic==='Anas'?nav('reports','E9931','Impact listing 9931'):r.topic==='Hövbulag'?nav('quarry','Mar12','Quarry comparison'):'',
    related('cases',v=>v.topic===r.topic&&v.id!==r.id,v=>v.id)))

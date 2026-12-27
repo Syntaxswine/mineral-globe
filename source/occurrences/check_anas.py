@@ -52,7 +52,7 @@ def verify(data,rows,table,manifest,original):
     placed={r['facility']:r['site']for r in table('Vugg-Yearbook.csv')if r['code']=='MN'}
     assert placed=={r['id']:r['site']for r in d['facilities']}
     assert {k:v for k,v in placed.items()if v.startswith('MCA-')}==a.PLACE
-    assert len([k for k,v in placed.items()if not v])==8
+    assert len([k for k,v in placed.items()if not v])==6
     assert all(v['shared_ha']=='17.7266'and v['of_way_pct']=='83.508'for v in d['quarry'])
     assert [v['bulagt_m']for v in d['labs']if v['lab']=='220962']==['392958.6','9481.8','8212.9']
     assert Counter(v['sample']for v in d['labs'])=={r['id']:3 for r in table('Vugg-Paro-samples.csv')}
