@@ -343,7 +343,7 @@ function refresh(){
   viewer.resize();
 }
 function setup(){
-  $('edition').textContent=meta.edition+' edition';
+  $('edition').textContent='Experimental · '+meta.edition+' edition';
   refresh();
   $('range').onchange=()=>{
     const range=+$('range').value;

@@ -4,7 +4,7 @@
 
 [Review Tanzania’s 135 mining assessments](https://syntaxswine.github.io/mineral-globe/#tanzania/sites), [compare two diamond survey areas](https://syntaxswine.github.io/mineral-globe/#tanzania/diamonds) or [follow Geita Hill quartz and four Raman traces](https://syntaxswine.github.io/mineral-globe/#tanzania/geita). [Sources and limits](Vugg-Tanzania.md)
 
-**Mineral Layers preview** · [Build and replay the optional explorer](source/occurrences/mineral-layers/README.md). Compare records sharing two minerals, then retest one local difference at equal list length. This experiment runs in a separate preview.
+[**Mineral Layers**](https://syntaxswine.github.io/mineral-globe/#mineral-layers) · Experimental. Find lines, bands and changes in the minerals listed at nearby sites. Try **Shared pair + one change** at **5 km** to compare two minerals in common and a third that varies. [See how the checks work](source/occurrences/mineral-layers/README.md) and why a change in reporting can resemble a geological boundary.
 
 [Search 1,175 diamond localities](https://syntaxswine.github.io/mineral-globe/#pipes/fields), [compare 330 Russian passport editions](https://syntaxswine.github.io/mineral-globe/#pipes/siberia) or [inspect Karowe’s two published positions](https://syntaxswine.github.io/mineral-globe/#pipes/karowe). Both lie in the Botswana licence. Only one falls among the 2017 drill collars. [Follow the evidence](Vugg-Pipes.md) from field-scale production records to [CO₂ in a microscopic cavity at Udachnaya-East](https://syntaxswine.github.io/mineral-globe/#pipes/fluids).
 

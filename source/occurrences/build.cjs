@@ -63,7 +63,9 @@ let script=[
   'mineLayer.followMine()',
   '})().catch(err=>{document.getElementById("loading").textContent=err.message;console.error(err)})'
 ].join('\n')
-if(layersPreview){
+// Use the filtered association network for Pages, offline downloads and rebuilds.
+// --layers-preview changes the output path only.
+if(publicBuild){
  script=require('./mineral-layers/bundle.cjs')(script)
 }
 new Function(script)

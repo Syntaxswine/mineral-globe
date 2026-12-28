@@ -11,11 +11,19 @@ fs.mkdirSync(report,{recursive:true});
 const log=path.join(report,'browser.json');
 
 async function check(browser){
-  const file=path.join(root,'Mineral-Layers-preview.html');
+  const arg=process.argv[2],offline=arg==='--offline';
+  const url=arg&&!offline?new URL(arg):pathToFileURL(path.join(root,offline?'Vugg-Public.html':'index.html'));
+  assert.ok(!arg||offline||url.protocol==='https:','Expected --offline or the HTTPS globe URL');
+  url.hash='';
   const page=await browser.newPage({viewport:{width:1440,height:900},acceptDownloads:true});
   const errors=[],requests=[];
   page.on('pageerror',e=>errors.push(e.stack));
-  page.on('request',r=>{if(/^https?:/.test(r.url()))errors.push(r.url());if(/Vugg-index/.test(r.url()))requests.push(r.url())});
+  page.on('request',r=>{
+    const u=new URL(r.url());
+    if(/Vugg-index-\d+\.js$/.test(u.pathname))requests.push(r.url());
+    if(/^https?:/.test(u.protocol)&&u.origin!==url.origin)errors.push(r.url());
+  });
+  if(offline)await page.context().setOffline(true);
   const host=page.locator('#mineralLayersPanel');
   const ui=s=>host.locator(s).first();
   const click=s=>ui(s).click();
@@ -30,7 +38,7 @@ async function check(browser){
   page.setDefaultTimeout(14000);
   async function open(){
     await page.locator('#mineralLayersOpen').click();await host.waitFor();await wait();
-    assert.equal(await ui('#edition').textContent(),'Public edition');
+    assert.equal(await ui('#edition').textContent(),'Experimental · Public edition');
   }
   async function project(){
     await click('#project');
@@ -47,10 +55,11 @@ async function check(browser){
     }
   });
   try{
-    await page.goto(pathToFileURL(file).href,{timeout:65000});
+    await page.goto(url.href,{timeout:90000});
     await page.locator('#loading').waitFor({state:'hidden'});
     await snap('entry');
     assert.equal(page.workers().length,0);
+    assert.match(await page.locator('#mineralLayersOpen').innerText(),/Experimental/);
     await open();
     console.log('First district:',await ui('#place').textContent(),await ui('#summary').textContent());
     assert.ok(await ui('#project').isEnabled());
@@ -140,8 +149,23 @@ async function check(browser){
     await click('[data-visit]');
     await page.locator('#detail:not([hidden])').waitFor({timeout:45000});
     assert.ok(await host.isHidden());
-    assert.ok(requests.length>0);
+    if(offline)assert.equal(requests.length,0);
+    else assert.ok(requests.length>0);
     await snap('native-record');
+    // Opening a shared link from the address bar and navigating back out of it.
+    await page.goto('about:blank');
+    await page.goto(url.href+'#mineral-layers',{timeout:90000});
+    await host.waitFor();await wait();
+    assert.ok(await ui('#project').isEnabled());
+    assert.equal(page.workers().length,1);
+    const stopped=page.workers()[0].waitForEvent('close');
+    await click('#exit');await stopped;
+    assert.ok(await host.isHidden());
+    assert.equal(new URL(page.url()).hash,'');
+    await page.evaluate(()=>location.hash='mineral-layers');
+    await host.waitFor();await wait();
+    await page.evaluate(()=>location.hash='');
+    await host.waitFor({state:'hidden'});
     assert.deepEqual(errors,[]);
     console.log('Mineral Layers globe checks passed');
   }catch(error){

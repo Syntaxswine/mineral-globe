@@ -2,7 +2,7 @@
 // The panel itself lives in a shadow tree and is created only on first use.
 const launch=document.createElement('button');
 launch.id='mineralLayersOpen';
-launch.textContent='Mineral layers ↗';
+launch.innerHTML='<span>Mineral layers ↗</span><span class="mlBadge">Experimental</span>';
 launch.title='Find boundaries, lines and bands in mineral records';
 $('associations').after(launch);
 const style=document.createElement('style');
@@ -39,11 +39,16 @@ function dropOverlay(){
   overlay=null;picks=[];ribbon.hidden=true;ribbon.replaceChildren();
   zoom=Math.min(zoom,44);render();
 }
+const route='#mineral-layers';
 function close(){
   dropOverlay();
   if(panel.open)panel.close();
   if(app){app.dispose();app=null;}
   root.replaceChildren();extra=[];
+  if(location.hash===route){
+    // Preserve the base URL, including the local file path for offline copies.
+    try{history.replaceState(history.state,'',location.href.split('#')[0]);}catch{}
+  }
 }
 function open(id){
   if(panel.open)return;
@@ -59,8 +64,12 @@ function open(id){
 launch.onclick=()=>open();
 panel.oncancel=e=>{e.preventDefault();close();};
 $('reset').addEventListener('click',()=>{if(overlay)close()});
-window.addEventListener('hashchange',()=>{if(overlay)close()});
-window.addEventListener('pagehide',e=>{if(!e.persisted)close()});
+window.addEventListener('hashchange',()=>{
+  if(location.hash===route)open();
+  else if(app)close();
+});
+window.addEventListener('pagehide',e=>{if(!e.persisted)app?.dispose()});
+if(location.hash===route)open();
 
 function project(o){
   panel.close();

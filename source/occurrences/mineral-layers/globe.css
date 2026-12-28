@@ -1,4 +1,5 @@
-#mineralLayersOpen{margin-top:6px;width:100%;height:32px;border-radius:8px;font-size:13px;color:#afe8fd;border-color:#355263;background:#162b37;font-weight:600}
+#mineralLayersOpen{margin-top:6px;width:100%;height:34px;padding:0 8px;gap:8px;border-radius:8px;font-size:13px;color:#afe8fd;border-color:#355263;background:#162b37;font-weight:600}
+#mineralLayersOpen .mlBadge{font-size:10px;font-weight:500;line-height:16px;padding:0 5px;border-radius:5px;color:#c3deee;background:#2c485b}
 #mineralLayersOpen:hover{background:#254459}
 #mineralLayersPanel{margin:0;border:0;border-radius:0;padding:0;inset:0;width:100vw;max-width:none;height:100dvh;max-height:none;overflow:auto;background:#0a0f14;color:#f2f6fa;overscroll-behavior:contain}
 #mineralLayersPanel::backdrop{background:#060b11d9}

@@ -174,7 +174,10 @@ assert.ok(line&&line.A[0]===malachite&&line.span>80,'Texas example');
 const bundle=require('./bundle.cjs');
 assert.throws(()=>bundle(''),/atlas hook/);
 assert.throws(()=>bundle(html+html),/atlas hook/);
-const preview=read('Mineral-Layers-preview.html').toString('utf8');
-assert.equal(sha(preview),sha(bundle(html)),'Preview differs from the normal page plus the isolated extension');
-assert.ok(!html.includes('mineralLayersOpen'),'Ordinary release unexpectedly includes this preview');
+assert.equal(html.split('const mineralLayers=(()=>{').length,2,'Public page must install Mineral Layers exactly once');
+assert.ok(html.includes("launch.id='mineralLayersOpen'"),'Missing Mineral Layers control');
+assert.throws(()=>bundle(html),/already installed/);
+if(process.argv.includes('--compare-preview')){
+  assert.equal(sha(read('Mineral-Layers-preview.html')),sha(html),'Preview differs from the normal page');
+}
 console.log('Verified clean build, public edition, template checks, and Texas shortcut.');

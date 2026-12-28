@@ -1,6 +1,5 @@
 'use strict';
-// All integration with the atlas template lives here. The normal build never
-// calls this module. Fail at build time if a hook disappears or becomes ambiguous.
+// Guard each integration point when assembling the public atlas.
 const fs=require('node:fs'),path=require('node:path');
 const read=name=>fs.readFileSync(path.join(__dirname,name),'utf8');
 function replaceOnce(source,needle,change){
@@ -9,6 +8,7 @@ function replaceOnce(source,needle,change){
   return source.slice(0,i)+change+source.slice(i+needle.length);
 }
 module.exports=function bundle(script){
+  if(script.includes('const mineralLayers=(()=>{'))throw Error('Mineral Layers atlas hook already installed');
   // Share the existing lazy network and the atlas's own record URL resolver.
   const api='return {clefts,claims,inspectClaim,load,';
   script=replaceOnce(script,api,api+'async layers(){await load();return {records:net.records,terms:net.terms,extra:net.extra,names}},url,');

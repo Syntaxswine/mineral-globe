@@ -1,29 +1,15 @@
-# Mineral Layers side quest
+# Mineral Layers · Experimental
 
-This opt-in extension searches the association records already shipped with Lithos. It finds lines, broader bands and possible transitions between nearby mineral assemblages. Its results describe listings in source records. They do not establish a vein, a geological contact, production, or a mineral's absence.
+[Open Mineral Layers on the globe](https://syntaxswine.github.io/mineral-globe/#mineral-layers) or choose **Field evidence → Mineral layers** in the public or offline globe. Mineral Layers searches the association records included with Lithos. It finds lines, broader bands and possible transitions between nearby mineral assemblages. These are patterns in reports. They do not establish a vein, a geological contact, production, or a mineral's absence.
 
-## Try it without changing the release
-
-In a clean checkout of main, run these commands from the repository root with Node 22 or later.
-
-~~~sh
-cd source/occurrences
-node build.cjs --layers-preview
-node mineral-layers/engine.test.cjs
-~~~
-
-Open **Mineral-Layers-preview.html** in the repository root. Keep the adjacent Vugg-index files there for opening full mine records. The preview reads the public catalog and network in index.html and verifies the existing payloads. It writes only the ignored preview page. A standard build without the flag is unchanged.
+## Try a comparison
 
 1. Open **Field evidence → Mineral layers**. On a phone, expand Field evidence first.
 2. Try **Two mineral groups** and **Group vs. neighbors**. Select **Compare layers**, then pick another mineral to ring its locations. Try the **Lines** and **Bands** tabs or the **Texas line** shortcut.
 3. Select **Show on globe**. Rotate, zoom and select a marker. **Compare** returns to the same results. **Clear** ends the overlay. A mine-linked record offers **Open mine on globe**.
 4. To focus on a region, center the globe there before opening the tool and choose a distance under **Globe center**. **Use [mineral]** requires the globe's selected mineral in group A. The default search considers every eligible mineral. **All records** plus **Include broad and element labels** gives the broadest coverage.
 
-## Integration review
-
-This preview builds on [863f911](https://github.com/Syntaxswine/mineral-globe/commit/863f911) by the Mineral Layers agent. The original engine and desktop and phone suites passed against [d53f870](https://github.com/Syntaxswine/mineral-globe/commit/d53f870). That handoff searches 167,585 public association records across 184 minerals. The default mine search returned 53 boundaries, 40 lines and 75 bands. The default boundary rule excludes triplets with two minerals in common. The neighbor test can include any other eligible list.
-
-Main adds **Shared pair + one change** to the Boundary test menu. This is a separate review mode. The ordinary site, release and offline builds exclude the extension. Only the preview flag activates it. The environment switch and public build flag from the handoff are retired here. No generated preview or test output ships. A future default release needs another review of those data, browser interaction and the preview hooks.
+The default **Two mineral groups** test excludes triplets with two minerals in common. **Group vs. neighbors** includes every other eligible list. **Shared pair + one change** looks specifically for triplets with two terms in common.
 
 ## Can we isolate a local change?
 
@@ -85,12 +71,22 @@ At five locations per side, 1 of 12 tested 5 km windows loses support. At 15 km,
 
 ## Checks
 
-engine.test.cjs checks the preview against the unchanged public page, source counts, data exclusions, duplicate locations, gaps, the date line, both boundary modes and the Texas line. Run it against an ordinary public checkout before adopting the feature as a default.
+The standard public build includes Mineral Layers. The analysis worker starts when the explorer opens. The large mine index loads separately when a mine is opened. For a local checkout, keep the adjacent Vugg-index files with index.html.
 
-For a browser test on Windows, make Playwright resolvable to Node and install Edge, then run the following from source/occurrences after creating the preview.
+From source/occurrences, the following checks use the public data in a clean checkout. The preview flag writes a separate copy for a byte comparison. The engine tests verify counts, exclusions, duplicate locations, gaps, the date line, all three boundary tests and the Texas line.
+
+~~~sh
+node build.cjs --layers-preview
+node mineral-layers/engine.test.cjs --compare-preview
+node atlas_parts.cjs --offline
+~~~
+
+With Playwright and Edge installed on Windows, test the checkout, the standalone download with networking disabled, or a deployed version.
 
 ~~~sh
 node mineral-layers/browser.test.cjs
+node mineral-layers/browser.test.cjs --offline
+node mineral-layers/browser.test.cjs https://syntaxswine.github.io/mineral-globe/
 ~~~
 
 The test opens a temporary browser, checks the desktop and phone views, record navigation, native rotation and picking, overlay cleanup, comparisons and PNG export. Test screenshots are local to .layers-review in the checkout root. The test closes its browser and verifies the automation port has been released.
