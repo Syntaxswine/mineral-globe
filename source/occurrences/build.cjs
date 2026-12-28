@@ -1,14 +1,16 @@
 const fs=require('fs')
 const read=p=>fs.readFileSync(p,'utf8')
-const publish=process.argv.includes('--public'),rebuild=process.argv.includes('--rebuild')
+const layersPreview=process.argv.includes('--layers-preview')
+const publish=process.argv.includes('--public'),rebuild=layersPreview||process.argv.includes('--rebuild')
+if(layersPreview&&publish)throw Error('Use --layers-preview without --public')
 const publicBuild=publish||rebuild
-const dest=publicBuild?'../../index.html':'../../Vugg-Atlas.html'
+const dest=layersPreview?'../../Mineral-Layers-preview.html':publicBuild?'../../index.html':'../../Vugg-Atlas.html'
 // A clean Git checkout can rebuild the interface from the shipped, filtered payloads.
 const distribution=require('./atlas_parts.cjs')
 const packed={}
 let parts=[]
 if(rebuild){
- const html=read(dest)
+ const html=read('../../index.html')
  const manifest=JSON.parse(read('../../provenance.json'))
  parts=manifest.mine_parts
  distribution.packaged(manifest)
@@ -36,7 +38,7 @@ const waters=read('../../Vugg-Tsumeb-water.csv').trimEnd().split(/\r?\n/).slice(
 })
 if(waters.length!==60||tsumeb.rows.length!==12||tsumeb.revision!==require('./salinity-review.cjs').revision)throw Error('Incomplete Tsumeb audit')
 if(selenite.revision!==tsumeb.revision||selenite.groups.length!==6||selenite.groups.some(g=>g.rows.length!==4))throw Error('Incomplete selenite comparison')
-const script=[
+let script=[
   '(async function(){',
   'const balticStudy='+JSON.stringify(JSON.parse(read('../../Vugg-Baltic-study.json')))+';',
   'const northernStudy='+JSON.stringify(JSON.parse(read('../../Vugg-Kola.json')))+';',
@@ -57,20 +59,23 @@ const script=[
   require('./mine_columns.cjs').toString(),
   distribution.script(parts,publicBuild?null:base64('mines.gz')),
   'const networkPayload=()=>"'+base64('network.gz')+'";',
-  scene,read('browser.js'),read('spain.js'),'const waterStudy='+read('../../Vugg-Water-study.json').trim()+';','const surveyMaps='+JSON.stringify(['Koro','Qarhan'].map(k=>base64('../../Vugg-'+k+'.svg')))+';',read('water.js'),'const arcticData='+read('../../Vugg-Arctic.json').trim()+';',read('arctic.js'),'const cabinetData='+read('../../Vugg-Cabinet.json').trim()+';','const pipesData='+read('../../Vugg-Pipes.json').trim()+';',read('pipes.js'),'const reefData='+read('../../Vugg-Reef.json').trim()+';',read('reef.js'),read('cabinet.js'),read('maus.js'),read('footprints.js'),read('kukulbey.js'),read('yearbook.js'),read('afghanistan.js'),read('faroes.js'),read('coal.js'),read('aruba.js'),read('polar_quarries.js'),'const urals='+JSON.stringify(JSON.parse(read('../../Vugg-Urals.json')))+';',read('chita.js'),read('nemunas.js'),read('plata.js'),read('cananea.js'),read('belgium.js'),read('namur.js'),read('gravel.js'),read('naito.js'),read('eruu.js'),read('anas.js'),read('paro.js'),read('qin.js'),read('kalba.js'),read('azzer.js'),read('kafubu.js'),read('erz.js'),read('fjord.js'),read('kachin.js'),read('waikato.js'),read('baksan.js'),read('taiga.js'),read('forge.js'),read('veld.js'),read('turgai.js'),read('sary.js'),read('carpath.js'),read('tatry.js'),read('adria.js'),read('sava.js'),read('druk.js'),read('mine_records.js'),read('areas.js'),'const zbudza='+JSON.stringify(JSON.parse(read('../../Vugg-Zbudza.json')))+';',read('frontier.js'),'const solotvynoArchive='+JSON.stringify(JSON.parse(read('../../Vugg-Solotvyno-archive.json')))+';','const polishShapes='+JSON.stringify(JSON.parse(read('../../Vugg-Poland-overlap.json')))+';',read('poland.js'),read('chile.js'),read('brazil.js'),read('island_field.js'),read('caribbean.js'),read('gulf.js'),read('sthelena.js'),read('bissau.js'),read('christmas.js'),read('estonia.js').replace('/*EGT_RINGS*/{}','/*EGT_RINGS*/'+read('estonia-areas.json').trim()),read('finland.js'),read('antilles.js'),read('mines.js'),read('associations.js'),"choose('fluorite')",read('inclusions.js'),read('broth.js'),read('grimsel.js'),read('tsumeb.js'),read('selenite.js'),read('mediation.js'),read('salinity.js'),read('../controls.js').replace('Math.min(14,','Math.min(44,'),
+  scene,read('browser.js'),read('spain.js'),'const waterStudy='+read('../../Vugg-Water-study.json').trim()+';','const surveyMaps='+JSON.stringify(['Koro','Qarhan'].map(k=>base64('../../Vugg-'+k+'.svg')))+';',read('water.js'),'const arcticData='+read('../../Vugg-Arctic.json').trim()+';',read('arctic.js'),'const cabinetData='+read('../../Vugg-Cabinet.json').trim()+';','const tanzaniaData='+read('../../Vugg-Tanzania.json').trim()+';',read('tanzania.js'),'const pipesData='+read('../../Vugg-Pipes.json').trim()+';',read('pipes.js'),'const reefData='+read('../../Vugg-Reef.json').trim()+';',read('reef.js'),read('cabinet.js'),read('maus.js'),read('footprints.js'),read('kukulbey.js'),read('yearbook.js'),read('afghanistan.js'),read('faroes.js'),read('coal.js'),read('aruba.js'),read('polar_quarries.js'),'const urals='+JSON.stringify(JSON.parse(read('../../Vugg-Urals.json')))+';',read('chita.js'),read('nemunas.js'),read('plata.js'),read('cananea.js'),read('belgium.js'),read('namur.js'),read('gravel.js'),read('naito.js'),read('eruu.js'),read('anas.js'),read('paro.js'),read('qin.js'),read('kalba.js'),read('azzer.js'),read('kafubu.js'),read('erz.js'),read('fjord.js'),read('kachin.js'),read('waikato.js'),read('baksan.js'),read('taiga.js'),read('forge.js'),read('veld.js'),read('turgai.js'),read('sary.js'),read('carpath.js'),read('tatry.js'),read('adria.js'),read('sava.js'),read('druk.js'),read('mine_records.js'),read('areas.js'),'const zbudza='+JSON.stringify(JSON.parse(read('../../Vugg-Zbudza.json')))+';',read('frontier.js'),'const solotvynoArchive='+JSON.stringify(JSON.parse(read('../../Vugg-Solotvyno-archive.json')))+';','const polishShapes='+JSON.stringify(JSON.parse(read('../../Vugg-Poland-overlap.json')))+';',read('poland.js'),read('chile.js'),read('brazil.js'),read('island_field.js'),read('caribbean.js'),read('gulf.js'),read('sthelena.js'),read('bissau.js'),read('christmas.js'),read('estonia.js').replace('/*EGT_RINGS*/{}','/*EGT_RINGS*/'+read('estonia-areas.json').trim()),read('finland.js'),read('antilles.js'),read('mines.js'),read('associations.js'),"choose('fluorite')",read('inclusions.js'),read('broth.js'),read('grimsel.js'),read('tsumeb.js'),read('selenite.js'),read('mediation.js'),read('salinity.js'),read('../controls.js').replace('Math.min(14,','Math.min(44,'),
   'mineLayer.followMine()',
   '})().catch(err=>{document.getElementById("loading").textContent=err.message;console.error(err)})'
 ].join('\n')
+if(layersPreview){
+ script=require('./mineral-layers/bundle.cjs')(script)
+}
 new Function(script)
 if(!nav||!intro.includes('id="map"')||scene.includes('setupHeat()'))throw Error('Unexpected parent template')
 let panel=read('panel.html').replace('<!--NAV-->',nav).replace('<!--CC-BY-->',base64('mrt-attribution.png'))
-if(publicBuild)panel=panel.replace('<!--OFFLINE-->','<small id="offlineGlobe" hidden><a href="offline.html" target="_blank" rel="noopener">Save the complete globe offline ↗</a></small>').replace('566,605','562,133').replace('385,449','380,977')
+if(publicBuild)panel=panel.replace('<!--OFFLINE-->','<small id="offlineGlobe" hidden><a href="offline.html" target="_blank" rel="noopener">Save the complete globe offline ↗</a></small>').replace('566,695','562,223').replace('385,539','381,067')
  .replace(/<a href="https:\/\/data\.ontario\.ca.*?covers selected producer categories\./,'Bulk BC, Ontario and Nordic inventories are excluded from this public edition.')
  .replace(/<p>Green squares.*?<\/p>/,'<p>Green squares mark regional mine records. BC growth reviews use approximate reference positions and source links.</p>')
  .replace(/Nordic data from .*?breakdown assumed\. /,'').replace(/Nordic data from .*?tonnages\. /,'')
  .replace('USGS, BC, Nordic or Tasmanian','USGS, Victorian or Tasmanian')
 fs.writeFileSync(dest,intro+panel+'<script>'+script.replace(/<\/script/gi,'<\\/script')+'</script></html>')
-if(publicBuild)fs.writeFileSync('../../offline.html',distribution.downloadPage())
+if(publicBuild&&!layersPreview)fs.writeFileSync('../../offline.html',distribution.downloadPage())
 if(publish){
  const manifest={archive_sha256:distribution.hash(fs.readFileSync(dest)),mine_parts:parts,payload_sha256:{'mines.gz':distribution.hash(fs.readFileSync('release/mines.gz'))}}
  const one=distribution.bundled(manifest)

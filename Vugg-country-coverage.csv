@@ -217,7 +217,7 @@ CH,Switzerland,Switzerland,1610,0,CHQ 1609 · EUR 1,Multiple inventories,country
 SY,Syrian Arab Republic,Syria,10,0,MRDS 6 · MEA 2 · PH 2,Multiple inventories,country-list,10,17,17,0,17
 TW,"Taiwan, Province of China",Taiwan,22,0,MRDS 15 · WQC 4 · IPP 2 · ASI 1,Multiple inventories,country-list,22,8,8,0,8
 TJ,Tajikistan,Tajikistan,51,0,NEU 33 · MRDS 10 · GCO 7 · WU 1,Multiple inventories,country-list,52,59,74,0,59
-TZ,"Tanzania, United Republic of",Tanzania,51,0,AFR 18 · MRDS 15 · DIA 9 · WU 5 · GCO 3 · PH 1,Multiple inventories,country-list,51,25,29,5,20
+TZ,"Tanzania, United Republic of",Tanzania,141,16,TSP 88 · AFR 18 · MRDS 15 · DIA 9 · WU 5 · GCO 3 · TDF 2 · PH 1,Multiple inventories,country-list,141,25,29,9,16
 TH,Thailand,Thailand,200,0,MRDS 133 · SWA 33 · ASI 29 · PH 2 · GIO 2 · GCO 1,Multiple inventories,country-list,193,58,60,2,56
 TL,Timor-Leste,Timor-Leste,37,7,IPP 30 · TLM 7,Multiple inventories,country-list,37,1,1,0,1
 TG,Togo,Togo,7,0,AFR 4 · MRDS 2 · PH 1,Multiple inventories,country-list,7,9,10,0,9

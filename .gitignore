@@ -1,6 +1,13 @@
 # Local source archives, full builds, private research files and test captures stay outside Git.
 *
 !*/
+!/source/occurrences/mineral-layers/*.js
+!/source/occurrences/mineral-layers/other.json
+!/source/occurrences/mineral-layers/other.py
+!/source/occurrences/mineral-layers/*.cjs
+!/source/occurrences/mineral-layers/*.css
+!/source/occurrences/mineral-layers/*.html
+!/source/occurrences/mineral-layers/README.md
 !/.gitignore
 !/.gitattributes
 !/.nojekyll
@@ -20,6 +27,13 @@
 !/source/occurrences/pipe_study.py
 !/source/occurrences/pipes.js
 !/source/occurrences/check_pipes.py
+!/Vugg-Tanzania.md
+!/Vugg-Tanzania-*.csv
+!/Vugg-Tanzania.json
+!/source/occurrences/tanzania_sites.py
+!/source/occurrences/tanzania_study.py
+!/source/occurrences/tanzania.js
+!/source/occurrences/check_tanzania.py
 !/Vugg-Pipes.md
 !/Vugg-Pipes-*.csv
 !/Vugg-Pipes.json

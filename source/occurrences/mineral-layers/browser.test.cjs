@@ -1,0 +1,173 @@
+const {chromium}=require('playwright');
+const fs=require('node:fs');
+const cp=require('node:child_process');
+const path=require('node:path');
+const assert=require('node:assert/strict');
+const {pathToFileURL}=require('node:url');
+
+const root=path.resolve(__dirname,'../../..');
+const report=path.resolve(root,'.layers-review');
+fs.mkdirSync(report,{recursive:true});
+const log=path.join(report,'browser.json');
+
+async function check(browser){
+  const file=path.join(root,'Mineral-Layers-preview.html');
+  const page=await browser.newPage({viewport:{width:1440,height:900},acceptDownloads:true});
+  const errors=[],requests=[];
+  page.on('pageerror',e=>errors.push(e.stack));
+  page.on('request',r=>{if(/^https?:/.test(r.url()))errors.push(r.url());if(/Vugg-index/.test(r.url()))requests.push(r.url())});
+  const host=page.locator('#mineralLayersPanel');
+  const ui=s=>host.locator(s).first();
+  const click=s=>ui(s).click();
+  const wait=async()=>{
+    await ui('#busy').waitFor({state:'hidden'});
+    await page.evaluate(()=>new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(()=>r(1)))));
+  };
+  const snap=async name=>{
+    await page.screenshot({path:path.join(report,name+'.png')});
+    if(await host.isVisible())assert.ok(await host.evaluate(el=>el.scrollWidth<=el.clientWidth+1),name+' horizontal overflow');
+  };
+  page.setDefaultTimeout(14000);
+  async function open(){
+    await page.locator('#mineralLayersOpen').click();await host.waitFor();await wait();
+    assert.equal(await ui('#edition').textContent(),'Public edition');
+  }
+  async function project(){
+    await click('#project');
+    await page.locator('#mineralLayersRibbon').waitFor();
+    await wait();
+    assert.ok(parseFloat(await page.locator('#zoom').textContent())>1);
+  }
+  const nativePoint=()=>page.evaluate(()=>{
+    const canvas=document.getElementById('map'),ctx=canvas.getContext('2d'),{width,height}=canvas;
+    const bytes=ctx.getImageData(0,0,width,height).data;
+    for(let y=110;y<height-165;y++)for(let x=340;x<width-85;x++){
+      const i=(y*width+x)*4;
+      if(bytes[i]===89&&bytes[i+1]===239&&bytes[i+2]===212&&bytes[i+3]===255)return [x,y];
+    }
+  });
+  try{
+    await page.goto(pathToFileURL(file).href,{timeout:65000});
+    await page.locator('#loading').waitFor({state:'hidden'});
+    await snap('entry');
+    assert.equal(page.workers().length,0);
+    await open();
+    console.log('First district:',await ui('#place').textContent(),await ui('#summary').textContent());
+    assert.ok(await ui('#project').isEnabled());
+    await snap('explorer');
+    const common=async title=>{
+      await ui('#against').selectOption('core');await wait();
+      assert.equal(await ui('#k').inputValue(),'3');
+      assert.ok(await ui('#k').isDisabled());
+      assert.match(await ui('#caption').textContent(),/Shared/);
+      await snap(title);
+      await click('#compare');await ui('#coreCheck').waitFor();
+      await snap(title+'-check');
+      await click('#close');
+    };
+    await common('common');
+    await ui('#radius').selectOption('5');await wait();
+    assert.match(await ui('#caption').textContent(),/Split persists/);
+    await click('#compare');
+    assert.match(await ui('#coreCheck').textContent(),/5 minerals \(8 \/ 5, split persists\)/);
+    await snap('paired-lengths');await click('#close');
+    await click('#results [data-index="1"]');await wait();
+    assert.match(await ui('#caption').innerText(),/11 positions/);
+    await click('#compare');
+    assert.match(await ui('#roleCheck').innerText(),/2 A only, 12 B only and 14 shared/);
+    await snap('utah-role');await click('#close');
+    await click('#browse');await ui('#query').fill('Kearns-Keith');
+    await click('#choices .opt');
+    await ui('.record').waitFor();
+    assert.match(await ui('.record').innerText(),/14700[\s\S]*Hanauer/);
+    await click('#close');
+    await project();await page.locator('#mlBack').click();await wait();
+    await click('#reset');await wait();
+    await click('#compare');await snap('contrast');
+    assert.equal(await host.locator('#choices [data-layer]').count(),await page.locator('#mineral option').count());
+    await click('#choices [data-layer]:enabled');
+    assert.ok(await ui('#lens').isVisible());
+    await click('#lens');
+    await project();
+    await snap('boundary');
+    const before=await nativePoint();assert.ok(before,'No group A marker on native map');
+    await page.mouse.move(740,365);await page.mouse.down();await page.mouse.move(780,400,{steps:6});await page.mouse.up();
+    await wait();
+    const after=await nativePoint();assert.ok(after);assert.notDeepEqual(before,after);
+    await page.mouse.click(...after);
+    await ui('#dialog[open] .record').waitFor();await snap('point');
+    await click('#close');await click('#texas');await wait();await snap('texas');
+    assert.match(await ui('#groups').textContent(),/Malachite/);
+    await project();await snap('line');
+    await page.locator('#mlBack').click();await wait();
+    await click('#reset');await wait();await click('[data-tab="band"]');await wait();
+    await project();await snap('band');
+    await page.locator('#mlClear').click();await wait();
+    assert.ok(parseFloat(await page.locator('#zoom').textContent())<=44);
+    assert.ok(await page.locator('#mineralLayersRibbon').isHidden());
+    await page.locator('#mineral').selectOption('calcite');
+    await open();
+    await click('#selected');await wait();assert.equal(await ui('#minerals span').textContent(),'Calcite');
+    await ui('#range').selectOption('400');await wait();assert.ok(await ui('#nearby').isVisible());
+    await click('#reset');await wait();
+    await ui('#against').selectOption('neighbors');await wait();await snap('neighbors');
+    assert.match(await ui('#groups').textContent(),/Other nearby mineral lists/);
+    await click('#world');await wait();await snap('world');
+    const saving=page.waitForEvent('download');await click('#save');const exported=await saving;
+    const png=path.join(report,'world-export.png');
+    await exported.saveAs(png);
+    assert.ok(fs.statSync(png).size>1000);
+    await click('#local');await wait();
+    await click('[data-scope="all"]');await wait();
+    await click('#more summary');await click('#broad');await wait();
+    console.log('Unrestricted:',await ui('#summary').textContent());
+    await click('#method');await snap('method');
+    await page.keyboard.press('Escape');await ui('#dialog').waitFor({state:'hidden'});
+    assert.ok(await host.isVisible());
+    await page.keyboard.press('Escape');await host.waitFor({state:'hidden'});
+    assert.equal(requests.length,0,'Layer search unexpectedly fetched the mine archive');
+    await page.locator('#associations').click();await page.locator('#coverage').waitFor();
+    await page.locator('#closeScope').click();
+    await page.setViewportSize({width:390,height:844});
+    // Wait for the globe's desktop-to-phone resize handler to finish folding.
+    await page.locator('#fold[aria-expanded="false"]').waitFor();
+    await page.locator('#fold').click();
+    await page.locator('#fold[aria-expanded="true"]').waitFor();
+    await open();await snap('phone');await common('phone-core');
+    await project();await snap('phone-globe');
+    await page.locator('#mlBack').click();await wait();
+    await click('#browse');await click('#choices .opt');await ui('[data-visit]').waitFor();
+    await click('[data-visit]');
+    await page.locator('#detail:not([hidden])').waitFor({timeout:45000});
+    assert.ok(await host.isHidden());
+    assert.ok(requests.length>0);
+    await snap('native-record');
+    assert.deepEqual(errors,[]);
+    console.log('Mineral Layers globe checks passed');
+  }catch(error){
+    console.error(errors,await ui('#busy').allTextContents(),await page.locator('#loading').textContent());
+    await snap('error');throw error;
+  }finally{await page.close();}
+}
+(async()=>{
+  assert.ok(!fs.existsSync(log),'Inspect the previous test record before starting a new session');
+  const server=await chromium.launchServer({channel:process.env.CHANNEL||'msedge',headless:true,args:['--disable-background-networking','--enable-unsafe-swiftshader']});
+  const helper=server.process();
+  const port=Number(new URL(server.wsEndpoint()).port);
+  try{
+    const creation=cp.execFileSync('powershell.exe',['-NoProfile','-Command','(Get-Process -Id '+helper.pid+').StartTime.ToUniversalTime().ToString("o")'],{windowsHide:true,encoding:'utf8'}).trim();
+    fs.writeFileSync(log,JSON.stringify({pid:helper.pid,creation,executable:helper.spawnfile,owner:process.env.LAYERS_TEST_OWNER||'mineral-layers',task:'mineral-globe',purpose:'Verify mineral layer comparisons',port,start:creation,expiry:'End of test',stop:'Playwright browserServer.close',restart:'node source/occurrences/mineral-layers/browser.test.cjs',cwd:root}));
+    const browser=await chromium.connect(server.wsEndpoint());
+    try {await check(browser);} finally {await browser.close();}
+  }finally{
+    await server.close();
+    assert.notEqual(helper.exitCode,null);
+    await new Promise((resolve,reject)=>{
+      const conn=require('node:net').connect(port,'127.0.0.1');
+      conn.once('error',e=>{if(e.code==='ECONNREFUSED')resolve();else reject(e)});
+      conn.once('connect',()=>{conn.end();reject(Error('Port still in use'))});
+    });
+    if(fs.existsSync(log)&&JSON.parse(fs.readFileSync(log,'utf8')).pid===helper.pid)fs.unlinkSync(log);
+    console.log('Test browser exited and port released');
+  }
+})().catch(e=>{console.error(e);process.exitCode=1});

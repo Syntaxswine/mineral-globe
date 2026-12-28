@@ -59,7 +59,7 @@ In [Maus 2019](https://syntaxswine.github.io/mineral-globe/#maus), open the evid
 | Unmatched with 25 or more valid centres | 5,085 |
 | Of those, at least half the centres reach 50% water occurrence | 12 |
 | Of those 5,085, no positive occurrence value | 2,759 |
-| Unmatched under 25 centres or beyond the pilot | 15,737 |
+| Unmatched under 25 centres or beyond the pilot | 15,735 |
 
 Two [DIADATA references](Vugg-Pipes.md), DIA-0635 and DIA-0651, now fall inside MV-42490 in Guyana. It leaves the unmatched set. The original 13,487 valid centres include 935 with a positive water value and 463 reaching 50% occurrence. The screen describes the polygon as a whole. No individual excavation is identified as flooded.
 

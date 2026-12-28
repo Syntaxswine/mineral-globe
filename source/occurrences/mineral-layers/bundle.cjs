@@ -1,0 +1,33 @@
+'use strict';
+// All integration with the atlas template lives here. The normal build never
+// calls this module. Fail at build time if a hook disappears or becomes ambiguous.
+const fs=require('node:fs'),path=require('node:path');
+const read=name=>fs.readFileSync(path.join(__dirname,name),'utf8');
+function replaceOnce(source,needle,change){
+  const i=source.indexOf(needle);
+  if(i<0||i!==source.lastIndexOf(needle))throw Error('Mineral Layers needs one atlas hook for '+needle);
+  return source.slice(0,i)+change+source.slice(i+needle.length);
+}
+module.exports=function bundle(script){
+  // Share the existing lazy network and the atlas's own record URL resolver.
+  const api='return {clefts,claims,inspectClaim,load,';
+  script=replaceOnce(script,api,api+'async layers(){await load();return {records:net.records,terms:net.terms,extra:net.extra,names}},url,');
+  const draw='\n drawRecords()\n';
+  script=replaceOnce(script,draw,draw+' mineralLayers.draw()\n');
+  const pick='function pick(e){';
+  script=replaceOnce(script,pick,pick+'\n if(mineralLayers.pick(e))return');
+  const scale='Math.min(44,zoom*factor)';
+  script=replaceOnce(script,scale,'Math.min(mineralLayers.maxZoom(),zoom*factor)');
+  const app=read('app.js'),map=read('map.js'),engine=read('engine.js');
+  const worker=['const additional='+read('other.json').trim()+';',engine,read('adapt.js'),read('worker.js')].join('\n');
+  const ui='<style>'+read('theme.css')+'</style>'+read('view.html');
+  const scriptBody=[
+    'const mineralLayers=(()=>{',
+    'const workerSource='+JSON.stringify(worker)+',markup='+JSON.stringify(ui)+';',
+    'const globeStyle='+JSON.stringify(read('globe.css'))+';',
+    engine,
+    'function explorer(root,host,source){',map,app,'}',
+    read('globe.js'), '})();'
+  ].join('\n');
+  return replaceOnce(script,"\n"+"mineLayer.followMine()",'\n'+scriptBody+'\nmineLayer.followMine()');
+};

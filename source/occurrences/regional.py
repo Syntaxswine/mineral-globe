@@ -315,6 +315,8 @@ def generate():
     arctic_sites.register(put,links)
     import pipe_sites
     pipe_sites.register(put,links)
+    import tanzania_sites
+    tanzania_sites.register(put,links)
     import reef_sites
     reef_sites.register(put,links)
     import lux_sites

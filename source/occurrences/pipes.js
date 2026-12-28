@@ -57,7 +57,7 @@ const pipesView=(()=>{
    '<p>Dates are codes. 1946 can mean earlier. Parentheses show precision. January 1 may stand for a year. Do not use these fields as an opening chronology. '+cite('code.pdf','Codebook §§4.10–4.27',13)+'</p>'+
    '<p>Rows 1009 and 1010 share TZ011DIA. Keep Usongo and Uduhe separate. '+btn('fields/1009','Usongo')+' '+btn('fields/1010','Uduhe')+'</p>')+
    more('Review all 53 countries',grid(['Country','Rows','Mapped','Status held','Location held','Other'],s.countries.map(t=>Object.values(t))))+
-   more('Five field visits in Shinyanga', '<p>IPIS surveyed 447 mining and processing sites across four regions in northwest Tanzania in 2018. Five diamond sites appear in two groups. Individual coordinates remain unresolved. '+cite('tzsurvey.pdf','IPIS §3.3.2',32)+' · '+cite('ip2.html','Download status')+'</p>'+
+   more('Five field visits in Shinyanga', '<p>IPIS surveyed 447 mining and processing sites across four regions in northwest Tanzania in 2018. Five diamond sites appear in two groups. Individual coordinates remain unresolved. '+tanzaniaView.btn('diamonds','Two approximate areas')+' · '+cite('tzsurvey.pdf','IPIS §3.3.2',32)+' · '+cite('ip2.html','Download status')+'</p>'+
     grid(['Area','Sites','Activity'],s.gaps.map(r=>[r.district,r.count,r.kind])))+
    '<p>'+csv('screen','All decisions')+' · '+btn('fields/814','Check the Udachnaya offset')+'</p>'+directory('fields',focus)
  }

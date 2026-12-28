@@ -47,8 +47,10 @@ def verify(data,rows,table,manifest,original):
             assert abs(float(r['lat_decimal'])-float(t['lat'])-float(r['delta_lat']))<1e-6
         if r['offset']=='Near +1° longitude':
             assert r['comparison']=='Decimal only' and abs(float(r['delta_lon'])-1)<=.06 and abs(float(r['delta_lat']))<=.06
-    assert Counter(r['decision']for r in d['links'])=={'Operation reference':107,'Prior placement':58,
-        'Pipe study':3,'No name candidate':743,'Multiple candidates':67,'Review only':224,'Manual comparison':3}
+    assert Counter(r['decision']for r in d['links'])=={'Operation reference':107,'Prior placement':62,
+        'Pipe study':3,'No name candidate':742,'Multiple candidates':67,'Review only':221,'Manual comparison':3}
+    from tanzania_sites import PLACE
+    assert {r['facility']:r['site'] for r in d['links'] if r['facility']in PLACE and r['decision']=='Prior placement'}==PLACE
     yb={r['entry']:r for r in table('Vugg-Yearbook.csv')}
     selected=[r for r in d['links']if r['decision']=='Operation reference']
     assert len({r['code']for r in selected})==25 and sum(len(r['articles'].split(' | '))for r in selected)==168

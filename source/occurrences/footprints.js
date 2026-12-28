@@ -77,7 +77,7 @@ const footprintView=(()=>{
   const maus=id.startsWith('MV-')
   const distinct=new Set(links.map(v=>v[0])).size
   return '<h3 class="mineRegional">Satellite footprint · '+id+'</h3><strong>'+esc(unit?data.areaName(unit):'No single map interior')+' · '+area(m2)+'</strong>'+
-   '<p>'+y+'°, '+x+'°</p><small>'+credit(id.slice(0,2))+'</small>'+sketch(t)+waterView.card(id)+pipesView.card(id)+reefView.card(id)+cabinetView.card(id)+arcticView.card(id)+mausView.compare(data,id,btn,repo)+
+   '<p>'+y+'°, '+x+'°</p><small>'+credit(id.slice(0,2))+'</small>'+sketch(t)+waterView.card(id)+tanzaniaView.card(id)+pipesView.card(id)+reefView.card(id)+cabinetView.card(id)+arcticView.card(id)+mausView.compare(data,id,btn,repo)+
    '<h3>'+num(links.length)+(links.length===1?' position':' positions')+' inside</h3>'+
    (links.length?'<p>'+num(distinct)+' inventory '+(distinct===1?'ID':'IDs')+'. Location alone cannot tell us which operations made this footprint.</p>':
    '<p>No public position falls strictly inside. A mine may be listed elsewhere, or this could be ancillary land.</p>')+
@@ -96,7 +96,7 @@ const footprintView=(()=>{
  }
  function mine(data,id){
   const found=data.tw.reverse.get(id)||[]
-  let h=cases(data,id)+mausView.related(id)+waterView.card(id)+pipesView.card(id)+reefView.card(id)+cabinetView.card(id)+arcticView.card(id)
+  let h=cases(data,id)+mausView.related(id)+waterView.card(id)+tanzaniaView.card(id)+pipesView.card(id)+reefView.card(id)+cabinetView.card(id)+arcticView.card(id)
   if(found.length)h+='<h3>Satellite outlines</h3><small>Position strictly inside mapped land. Identity unresolved.</small>'+
    found.map(([key,n])=>'<div>'+btn(key,key+' · position '+n)+'</div>').join('')
   return h

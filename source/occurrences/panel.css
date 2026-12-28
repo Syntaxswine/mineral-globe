@@ -357,8 +357,8 @@ label{min-height:24px;font-size:14px}label i{width:10px;height:10px;border-radiu
 .worldTotals .inlineButton{white-space:normal;text-align:left}
 .ivIons span,.ybReceipt{padding:9px;background:#88dbc50b;border:1px solid #8bbcaf30;border-radius:6px;font-size:13px}
 .ivIons b{display:block;color:#a2e6c9}
-.atlasAudit:is([data-reef],[data-cabinet],[data-pipes])>nav{display:flex;flex-wrap:wrap;max-width:100%;gap:8px 16px;padding:0 0 10px}
-.atlasAudit:is([data-reef],[data-cabinet],[data-pipes])>nav>.inlineButton{max-width:100%;flex:none;white-space:normal;overflow-wrap:normal}
+.atlasAudit:is([data-reef],[data-cabinet],[data-tanzania],[data-pipes])>nav{display:flex;flex-wrap:wrap;max-width:100%;gap:8px 16px;padding:0 0 10px}
+.atlasAudit:is([data-reef],[data-cabinet],[data-tanzania],[data-pipes])>nav>.inlineButton{max-width:100%;flex:none;white-space:normal;overflow-wrap:normal}
 .atlasAudit[data-pipes] .karowePlan{width:100%;height:auto;max-width:430px;max-height:none;stroke:none;fill:none;display:block;margin:12px auto;pointer-events:auto}
 .atlasAudit h3{margin-top:14px}
 .atlasAudit .mineSelectors{margin:12px 0}
