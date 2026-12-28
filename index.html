@@ -22,6 +22,11 @@ small{display:block;color:#98abbb;font-size:12px;line-height:1.5;margin-top:10px
 #controls{position:absolute;right:30px;bottom:32px;display:grid;gap:10px;justify-items:center}
 .stack button{border:none;background:transparent;box-shadow:none;width:42px}.stack button:hover{background:#233547}.stack button+button{border-top:1px solid #293846;border-radius:0 0 12px 12px}
 #north{position:relative;border-radius:50%;width:48px;height:48px;padding:0}#needle{font:bold 10px monospace;height:42px;display:grid;justify-items:center}#needle svg{width:23px;height:25px}
+#northLock{width:48px;height:44px;flex-direction:column;gap:2px;padding:0;font:600 11px/1 "Segoe UI",sans-serif}
+#northLock[aria-pressed=true]{color:#85f6df;border-color:#62d7c1;background:#103536}
+#northLock[aria-pressed=true] .openShackle,#northLock[aria-pressed=false] .closedShackle{display:none}
+#northLock:focus-visible{outline:2px solid #95e9fe;outline-offset:3px}
+@media(max-height:335px){#controls{gap:4px}}
 footer{position:absolute;bottom:28px;left:30px;padding:11px 15px;font:12px Consolas,monospace;gap:13px;color:#c6d6e5}footer svg{width:16px;height:16px;color:#74dac7}#zoom{border-left:1px solid #344554;padding-left:13px}
 dialog{max-width:min(440px,92vw);padding:24px;line-height:1.55;user-select:text;background:#101c29}dialog::backdrop{background:#02070cb0}dialog button{float:right}dialog p{color:#c2d1de}
 #loading{position:absolute;top:48%;left:50%;transform:translateX(-50%)}[hidden]{display:none!important}
@@ -135,7 +140,7 @@ aside:has(#layers[hidden]) #clearLayers{display:none}
 aside:has(#layers[hidden]) #fold{margin-left:auto}
 #refs{display:grid;grid-template-columns:1.5fr 1fr;gap:16px}
 #refs label{gap:4px;font-size:13px}
-#detail{max-height:calc(100dvh - 325px)}
+#detail{max-height:calc(100dvh - 379px)}
 @media(max-width:840px),(max-height:630px){#detail{max-height:calc(100dvh - 210px)}}
 @media(max-height:450px){#detail{max-height:calc(100dvh - 20px)}}
 @media(min-width:841px) and (max-height:820px){
@@ -751,6 +756,9 @@ label{min-height:24px;font-size:14px}label i{width:10px;height:10px;border-radiu
 <section id="detail" hidden aria-live="polite"><button id="dismiss" aria-label="Close record">×</button><div id="record"></div>
 <div class="links"><button id="back" class="inlineButton">← Previous</button><button id="center" class="inlineButton">Center</button><button id="forward" class="inlineButton">Next →</button></div></section>
 <div id="controls"><button id="north" title="Orient north up" aria-label="Orient north up"><div id="needle">N<svg viewBox="0 0 24 28" style="stroke:none"><path fill="#76e6cf" d="M12 0 5 14h14z"/><path fill="#8196ab" d="M12 28 5 14h14z"/></svg></div></button>
+<button id="northLock" aria-label="North Lock" aria-pressed="false" title="North Lock off · Keep north up">
+<svg aria-hidden="true" viewBox="0 0 24 24"><rect x="4" y="10" width="16" height="12" rx="3"/><path d="M12 15v2"/><path class="openShackle" d="M7 10V7a5 5 0 0 1 9.8-1.4"/><path class="closedShackle" d="M7 10V7a5 5 0 0 1 10 0v3"/></svg>
+<span id="lockState">Free</span></button>
 <button id="reset" title="Reset view" aria-label="Reset view" data-icon="home"></button>
 <div class="stack"><button id="plus" title="Zoom in" aria-label="Zoom in" data-icon="plus"></button><button id="minus" title="Zoom out" aria-label="Zoom out" data-icon="minus"></button></div></div>
 <footer><span data-icon="target"></span><span id="coords"></span><span id="zoom"></span></footer>
@@ -758,6 +766,7 @@ label{min-height:24px;font-size:14px}label i{width:10px;height:10px;border-radiu
 
 <dialog id="guide"><button id="close">Close</button><h2>Reading the evidence</h2>
 <p>Choose a Vugg entry or use <strong>184 ↗</strong> to search and compare. Amber circles mark a matching report. Cyan diamonds mark chemical analogues. Zoom in to separate clusters. Select a point to see overlapping records, exact source fields and links.</p>
+<p>The compass points north. Tap it to straighten the view once. Tap the padlock below it to switch between <strong>Free</strong> and <strong>Locked</strong>. North Lock keeps north up while you drag or zoom. Unlock to spin over the poles.</p>
 <h3>REPORTED MINERALS</h3>
 <p>Historical sources overlap. Localities, drill samples and specimens count separately. Coordinates can be approximate or shared. Country labels come from the sources. US records dominate. Gaps can reflect survey effort, coordinates, naming or publication history.</p>
 <p>The historical MED extract uses only bottom-level, non-meteorite localities with a local mineral list and a usable position. Reports without positions remain in the archive. Matching uses names, spelling variants and a short list of group members. A bare element label in a deposit list does not establish its native form. A species report alone does not establish a gem variety.</p>
@@ -4785,7 +4794,21 @@ function orient(lon,lat){
  X=[cos(lon*rad),0,-sin(lon*rad)]
  Y=xyz([lon,lat+90]);Z=xyz([lon,lat])
 }
+let northLocked=false
+function viewAngles(){
+ return [atan2(Z[0],Z[2]),atan2(Z[1],hypot(Z[0],Z[2]))]
+}
+function faceNorth(lon,lat){
+ // Stop at a pole. Continuing over it would reverse the compass.
+ orient(lon/rad,Math.max(-90,Math.min(90,lat/rad)))
+}
 function rotate(dx,dy){
+ if(northLocked){
+   const [lon,lat]=viewAngles()
+   // Compensate for converging meridians, with bounded sensitivity near the poles.
+   faceNorth(lon-dx/(R*Math.max(.35,cos(lat))),lat+dy/R)
+   return render()
+ }
  const a=dx/R,b=-dy/R
  ;[X,Z]=[mix(X,Z,cos(a),sin(a)),mix(Z,X,cos(a),-sin(a))]
  ;[Y,Z]=[mix(Y,Z,cos(b),sin(b)),mix(Z,Y,cos(b),-sin(b))]
@@ -16459,17 +16482,36 @@ openSalinityLink()
 
 const pointers=new Map()
 let tap=null
+// Solve for a north-up camera that keeps the same point under the cursor.
+// x,y,z are its east, north and forward components in the current view.
+function zoomNorth(x,y,ratio){
+ const [lon,lat]=viewAngles()
+ const z=sqrt(Math.max(0,1-x*x-y*y))
+ const up=y*cos(lat)+z*sin(lat), along=z*cos(lat)-y*sin(lat)
+ // A parallel can only project as far sideways as its own radius.
+ const radius=hypot(x,along)
+ const east=Math.max(-radius,Math.min(radius,x*ratio)),north=y*ratio
+ // Keep the original side of the pole when both solutions are visible.
+ const forward=(along<0?-1:1)*sqrt(Math.max(0,radius*radius-east*east))
+ const depth=sqrt(Math.max(0,1-east*east-north*north))
+ const turn=radius<1e-12?0:atan2(x,along)-atan2(east,forward)
+ faceNorth(lon+turn,atan2(up,forward)-atan2(north,depth))
+}
 function scale(factor,px=x0,py=y0){
  const next=Math.max(.55,Math.min(44,zoom*factor))
  const dx=px-x0,dy=y0-py,d=hypot(dx,dy)
- // Rotate along the pointer's radial direction to keep its surface point fixed.
+ if(next===zoom)return
  if(d>0&&d<R&&d*zoom<next*R){
-   const a=asin(d/R)-asin(d*zoom/(next*R))
-   const u=dx/d,v=dy/d
-   const axis=mix(X,Y,u,v)
-   const delta=mix(axis,Z,cos(a)-1,-sin(a))
-   X=mix(X,delta,1,u);Y=mix(Y,delta,1,v)
-   Z=mix(Z,axis,cos(a),sin(a))
+   if(northLocked)zoomNorth(dx/R,dy/R,zoom/next)
+   else{
+     // In free rotation, turn along the pointer's radial direction.
+     const a=asin(d/R)-asin(d*zoom/(next*R))
+     const u=dx/d,v=dy/d
+     const axis=mix(X,Y,u,v)
+     const delta=mix(axis,Z,cos(a)-1,-sin(a))
+     X=mix(X,delta,1,u);Y=mix(Y,delta,1,v)
+     Z=mix(Z,axis,cos(a),sin(a))
+   }
  }
  if(R)R*=next/zoom
  zoom=next;render()
@@ -16506,7 +16548,20 @@ map.onpointermove=e=>{
 }
 map.onwheel=e=>{e.preventDefault();scale(Math.exp(-Math.sign(e.deltaY)*.14),e.clientX,e.clientY)}
 map.ondblclick=e=>{clearSelection();scale(1.55,e.clientX,e.clientY)}
-$('north').onclick=()=>{orient(atan2(Z[0],Z[2])/rad,asin(Z[1])/rad);render()}
+$('north').onclick=()=>{faceNorth(...viewAngles());render()}
+const lockButton=$('northLock'),lockKey='lithos.northLock'
+function setNorthLock(on){
+ northLocked=on
+ lockButton.setAttribute('aria-pressed',String(on))
+ lockButton.title=on?'North Lock on · Allow free rotation':'North Lock off · Keep north up'
+ $('lockState').textContent=on?'Locked':'Free'
+ if(on)faceNorth(...viewAngles())
+ render()
+}
+lockButton.onclick=()=>{
+ setNorthLock(!northLocked)
+ try{localStorage.setItem(lockKey,String(northLocked))}catch{} // Optional in offline or private browsing.
+}
 $('plus').onclick=()=>scale(1.3)
 $('minus').onclick=()=>scale(1/1.3)
 $('reset').onclick=()=>{clearSelection();reset()}
@@ -16536,6 +16591,9 @@ window.onkeydown=e=>{
 }
 window.onresize=()=>{const wasSmall=small();resize();if(!wasSmall&&small())fold(true)}
 reset()
+let savedNorthLock=false
+try{savedNorthLock=localStorage.getItem(lockKey)==='true'}catch{}
+setNorthLock(savedNorthLock)
 if(gl){resize();fold(small())}
 setup().catch(error=>{$('loading').textContent=error.message;console.error(error)})
 

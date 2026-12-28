@@ -672,6 +672,7 @@
 !/source/occurrences/atlas_parts.cjs
 !/source/occurrences/offline-template.html
 !/source/occurrences/check_parts.cjs
+!/source/occurrences/check_north.cjs
 !/Vugg-index-*.js
 !/offline.html
 !/Vugg-Water-*.csv

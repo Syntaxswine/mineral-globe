@@ -21,7 +21,21 @@ function orient(lon,lat){
  X=[cos(lon*rad),0,-sin(lon*rad)]
  Y=xyz([lon,lat+90]);Z=xyz([lon,lat])
 }
+let northLocked=false
+function viewAngles(){
+ return [atan2(Z[0],Z[2]),atan2(Z[1],hypot(Z[0],Z[2]))]
+}
+function faceNorth(lon,lat){
+ // Stop at a pole. Continuing over it would reverse the compass.
+ orient(lon/rad,Math.max(-90,Math.min(90,lat/rad)))
+}
 function rotate(dx,dy){
+ if(northLocked){
+   const [lon,lat]=viewAngles()
+   // Compensate for converging meridians, with bounded sensitivity near the poles.
+   faceNorth(lon-dx/(R*Math.max(.35,cos(lat))),lat+dy/R)
+   return render()
+ }
  const a=dx/R,b=-dy/R
  ;[X,Z]=[mix(X,Z,cos(a),sin(a)),mix(Z,X,cos(a),-sin(a))]
  ;[Y,Z]=[mix(Y,Z,cos(b),sin(b)),mix(Z,Y,cos(b),-sin(b))]

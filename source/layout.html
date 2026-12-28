@@ -22,6 +22,11 @@ small{display:block;color:#98abbb;font-size:12px;line-height:1.5;margin-top:10px
 #controls{position:absolute;right:30px;bottom:32px;display:grid;gap:10px;justify-items:center}
 .stack button{border:none;background:transparent;box-shadow:none;width:42px}.stack button:hover{background:#233547}.stack button+button{border-top:1px solid #293846;border-radius:0 0 12px 12px}
 #north{position:relative;border-radius:50%;width:48px;height:48px;padding:0}#needle{font:bold 10px monospace;height:42px;display:grid;justify-items:center}#needle svg{width:23px;height:25px}
+#northLock{width:48px;height:44px;flex-direction:column;gap:2px;padding:0;font:600 11px/1 "Segoe UI",sans-serif}
+#northLock[aria-pressed=true]{color:#85f6df;border-color:#62d7c1;background:#103536}
+#northLock[aria-pressed=true] .openShackle,#northLock[aria-pressed=false] .closedShackle{display:none}
+#northLock:focus-visible{outline:2px solid #95e9fe;outline-offset:3px}
+@media(max-height:335px){#controls{gap:4px}}
 footer{position:absolute;bottom:28px;left:30px;padding:11px 15px;font:12px Consolas,monospace;gap:13px;color:#c6d6e5}footer svg{width:16px;height:16px;color:#74dac7}#zoom{border-left:1px solid #344554;padding-left:13px}
 dialog{max-width:min(440px,92vw);padding:24px;line-height:1.55;user-select:text;background:#101c29}dialog::backdrop{background:#02070cb0}dialog button{float:right}dialog p{color:#c2d1de}
 #loading{position:absolute;top:48%;left:50%;transform:translateX(-50%)}[hidden]{display:none!important}
@@ -135,7 +140,7 @@ aside:has(#layers[hidden]) #clearLayers{display:none}
 aside:has(#layers[hidden]) #fold{margin-left:auto}
 #refs{display:grid;grid-template-columns:1.5fr 1fr;gap:16px}
 #refs label{gap:4px;font-size:13px}
-#detail{max-height:calc(100dvh - 325px)}
+#detail{max-height:calc(100dvh - 379px)}
 @media(max-width:840px),(max-height:630px){#detail{max-height:calc(100dvh - 210px)}}
 @media(max-height:450px){#detail{max-height:calc(100dvh - 20px)}}
 @media(min-width:841px) and (max-height:820px){
@@ -220,6 +225,9 @@ aside:has(#layers[hidden]) #fold{margin-left:auto}
 <div id="where"></div><button id="next"></button>
 </section>
 <div id="controls"><button id="north" title="Orient north up" aria-label="Orient north up"><div id="needle">N<svg viewBox="0 0 24 28" style="stroke:none"><path fill="#76e6cf" d="M12 0 5 14h14z"/><path fill="#8196ab" d="M12 28 5 14h14z"/></svg></div></button>
+<button id="northLock" aria-label="North Lock" aria-pressed="false" title="North Lock off · Keep north up">
+<svg aria-hidden="true" viewBox="0 0 24 24"><rect x="4" y="10" width="16" height="12" rx="3"/><path d="M12 15v2"/><path class="openShackle" d="M7 10V7a5 5 0 0 1 9.8-1.4"/><path class="closedShackle" d="M7 10V7a5 5 0 0 1 10 0v3"/></svg>
+<span id="lockState">Free</span></button>
 <button id="reset" title="Reset view" aria-label="Reset view" data-icon="home"></button>
 <div class="stack"><button id="plus" title="Zoom in" aria-label="Zoom in" data-icon="plus"></button><button id="minus" title="Zoom out" aria-label="Zoom out" data-icon="minus"></button></div></div>
 <footer><span data-icon="target"></span><span id="coords"></span><span id="zoom"></span></footer>
@@ -238,7 +246,7 @@ aside:has(#layers[hidden]) #fold{margin-left:auto}
 <p>The three “mentions” filters search the 2017 mineral catalog’s deposit descriptions. They include mixed or uncertain origins. A match may also appear in the commodity layer. Each diamond retains the source description.</p>
 <p><a href="https://doi.org/10.3133/ofr20141156">Weary &amp; Doctor, USGS (2014)</a> · The two U.S. karst layers show soluble rock units where karst can develop. Cave locations and other types of karst are outside their scope. Carbonate coverage includes all 50 states, Puerto Rico and the U.S. Virgin Islands. Evaporite coverage is limited to the contiguous 48 states.</p>
 <p>Stripes apply only to the selected geology layer. For U.S. karst the approximate scope follows <a href="https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-admin-0-countries/">Natural Earth</a> land boundaries. Mapping varies by state, and the atlas grid can miss small features. Unshaded land within scope means no matching unit was mapped in that cell. For surface rocks, stripes mark missing classifications, water or ice.</p>
-<p>Drag in any direction, including over the poles. Scroll, pinch or double-click to zoom. The compass restores north up. Coordinates track the pointer over Earth or the center of the view.</p>
+<p>Drag in any direction, including over the poles. Scroll, pinch or double-click to zoom. The compass restores north up once. Tap the padlock below it to keep north up. Unlock to spin over the poles. Coordinates track the pointer over Earth or the center of the view.</p>
 <p>Tap the globe to inspect regional geology. Pale dots mark selected mineral records. Choose a commodity, then tap a dot or use Visit a site. Use arrow keys to rotate, + and − to zoom, and Home to reset.</p>
 <p><a href="https://doi.org/10.5066/F7GH9GQR">Labay et al., USGS (2017)</a> · 2,121 selected mines, deposits and districts from the point layer, grouped by commodity. A record can appear under more than one filter. Coverage is uneven. No dot means no selected record here. Dots do not measure grade or current production.</p>
 <p><a href="https://doi.org/10.5281/zenodo.5093930">Hasterok et al. (2022)</a> · Global tectonics data, version 0. Province polygons rasterized for the atlas, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. The model includes ancient structures. Boundaries are approximate. See the <a href="https://www.nps.gov/subjects/geology/gri-glossary-of-geologic-terms.htm">NPS geology glossary</a> for terminology.</p>
