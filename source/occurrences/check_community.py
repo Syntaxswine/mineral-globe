@@ -9,7 +9,7 @@ def verify(data,rows,table,manifest):
         assert hashlib.sha256((ROOT/file).read_bytes()).hexdigest()==manifest['audits'][file]
     src=table('Vugg-OSM-extracts.csv')
     assert src==[{k:str(v) for k,v in r.items()} for r in data['osm']['extracts']]
-    assert len(src)==38 and len(set(x['extract'] for x in src))==37
+    assert len(src)==64 and len(set(x['extract'] for x in src))==63
     files={x['file']:x for x in src}
     raw=json.loads((ROOT/'Vugg-OSM-quarries.geojson').read_bytes())
     assert 'ODbL' in raw['licence'] and 'OpenStreetMap' in raw['attribution']
@@ -31,17 +31,17 @@ def verify(data,rows,table,manifest):
     assert seen==Counter({x['file']:int(x['polygons']) for x in src})
     held={x['id']:x for x in table('Vugg-OSM-review.csv')}
     mapped={p['id']:p for p in data['osm']['records']}
-    assert len(old)==34 and len(now)==7842 and len(mapped)==7735 and len(held)==107
-    assert Counter(map(len,delivered.values()))=={1:7801,2:41}
+    assert len(old)==34 and len(now)==9705 and len(mapped)==9504 and len(held)==201
+    assert Counter(map(len,delivered.values()))=={1:9632,2:73}
     assert Counter(r['source_code'] for r in held.values())==data['osm']['heldBy']
     assert old.keys()<=now.keys() and now.keys()==held.keys()|mapped.keys()
     assert not (set(rows)|set(data['regional']))&now.keys()
-    assert sum(not x['units'] for x in held.values())==23
+    assert sum(not x['units'] for x in held.values())==46
     assert {k for k,f in now.items() if not f['geometry']}=={'OSM-R17431978','OSM-R13185851'}
     assert 'OSM-R17431978' in held
     counts=Counter(p['region'] for p in mapped.values())
-    assert len(counts)==34 and [counts[k] for k in ('SA','PS','IL','KM','NF','KW')]==[831,88,121,11,1,7]
-    assert sum(bool(p.get('resource') or p.get('product')) for p in mapped.values())==750
+    assert len(counts)==58 and [counts[k] for k in ('SA','PS','IL','KM','NF','KW')]==[831,88,121,11,1,7]
+    assert sum(bool(p.get('resource') or p.get('product')) for p in mapped.values())==860
     versions={(f['properties']['id'],f['properties']['file']):f['properties'] for f in raw['features']}
     for key,p in mapped.items():
         assert p['files']==delivered[key] and p['region'] in data['osm']['joint'].get(p['extract'],[p['extract']])
@@ -51,10 +51,10 @@ def verify(data,rows,table,manifest):
             assert (key not in old)==(p['trace']=='Only in December')
             if key in old:
                 assert ('outline' in p['trace'] and p['trace'].startswith('Changed'))==(old[key]['geometry']!=now[key]['geometry'])
-    assert Counter(p['trace'] for p in mapped.values())=={'':7695,'Only in December':7,'Changed outline':2,'Changed name':1,'Same outline and selected tags':30}
+    assert Counter(p['trace'] for p in mapped.values())=={'':9464,'Only in December':7,'Changed outline':2,'Changed name':1,'Same outline and selected tags':30}
     assert sum('China Harbour' in x['name'] for x in mapped.values())==3
-    assert sum(bool(x['name']) for x in mapped.values())==823
-    print('Community layer · 7917 dated objects, 7842 latest, 7735 visible, 107 held, no inventory transfers.')
+    assert sum(bool(x['name']) for x in mapped.values())==908
+    print('Community layer · 9812 dated objects, 9705 latest, 9504 visible, 201 held, no inventory transfers.')
 
 def sources(table):
     import community_quarries as q
@@ -73,4 +73,4 @@ def sources(table):
         assert all(boundary.contains(sh.Point(r['lon'],r['lat'])) for r in d['records'] if r['extract']==ext)
     for key,expected in [('review',held),('extracts',src)]:
         assert table('Vugg-OSM-'+key+'.csv')==[{k:str(v) for k,v in r.items()} for r in expected]
-    print('Rebuilt all 38 PBF extracts and repeated interior tests.')
+    print('Rebuilt all 64 PBF extracts and repeated interior tests.')

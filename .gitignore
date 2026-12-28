@@ -9,6 +9,13 @@
 !/source/occurrences/check_greenland.py
 !/source/occurrences/mine_sections.py
 !/source/occurrences/lux_sites.py
+!/source/occurrences/reef_sites.py
+!/source/occurrences/reef.py
+!/source/occurrences/reef.js
+!/source/occurrences/check_reef.py
+!/Vugg-Reef.md
+!/Vugg-Reef-*.csv
+!/Vugg-Reef.json
 !/source/occurrences/cabinet.py
 !/source/occurrences/cabinet.js
 !/source/occurrences/check_cabinet.py

@@ -1,0 +1,22 @@
+﻿sample,row,material,locality,longitude,latitude,region,outline,craton,age_Ma,WHOI,SUERC,contaminated,comment,review,source
+BLFX-12,5,megacryst,"Bultfontein, Kimberley",24.787,-28.7737,South Africa,ZA,Kaapvaal,88,x,x,n,,,https://pmc-oa-opendata.s3.amazonaws.com/PMC11972409.1/41467_2025_58625_MOESM4_ESM.xlsx
+WESK-8,6,kimberlite,"Wesselton, Kimberley",24.83,-28.766,South Africa,ZA,Kaapvaal,90,x,x,y / n,,,https://pmc-oa-opendata.s3.amazonaws.com/PMC11972409.1/41467_2025_58625_MOESM4_ESM.xlsx
+ROM-250-01,7,megacryst,Monastery,27.5,-28.9,Lesotho,ZA,Kaapvaal,89,x,,n,,S1 region says Lesotho. Article and global outline put Monastery in South Africa.,https://pmc-oa-opendata.s3.amazonaws.com/PMC11972409.1/41467_2025_58625_MOESM4_ESM.xlsx
+KB14-01,8,kimberlite,Letseng,28.2881,-28.8421,Lesotho,LS,Kaapvaal,92,x,,n,,Location conflict with the technical report. No mine point assigned.,https://pmc-oa-opendata.s3.amazonaws.com/PMC11972409.1/41467_2025_58625_MOESM4_ESM.xlsx
+AK6-S,9,kimberlite,Karowe,25.4722,-21.5008,Botswana,BW,Zimbabwe,94,x,,n,,,https://pmc-oa-opendata.s3.amazonaws.com/PMC11972409.1/41467_2025_58625_MOESM4_ESM.xlsx
+Murowa M3,10,kimberlite,Murowa,30.5,-20.4167,Zimbabwe,ZW,Zimbabwe,540,x,,n,,,https://pmc-oa-opendata.s3.amazonaws.com/PMC11972409.1/41467_2025_58625_MOESM4_ESM.xlsx
+IGWK-2,11,kimberlite,Igwisi Hills,31.933,-4.889,Tanzania,TZ,Tanzania,0.01,x,,n,,,https://pmc-oa-opendata.s3.amazonaws.com/PMC11972409.1/41467_2025_58625_MOESM4_ESM.xlsx
+DZA-002 391.85,12,kimberlite,Koidu,-10.9501,8.64228,Sierra Leone,SL,Man,145,x,,n,,,https://pmc-oa-opendata.s3.amazonaws.com/PMC11972409.1/41467_2025_58625_MOESM4_ESM.xlsx
+TG12-176,13,kimberlite,Tonguma,-11.1011,8.19999,Sierra Leone,SL,Man,137,x,,n,,,https://pmc-oa-opendata.s3.amazonaws.com/PMC11972409.1/41467_2025_58625_MOESM4_ESM.xlsx
+BV1,14,kimberlite,"Boa, Lac de Gras",-110.66,64.6816,western Canada,CA,Slave,63,x,x,y,,Coordinates repeated for Boa and Leslie. S2 P65 includes a different fraction twice.,https://pmc-oa-opendata.s3.amazonaws.com/PMC11972409.1/41467_2025_58625_MOESM4_ESM.xlsx
+BV14,15,kimberlite,"Leslie, Lac de Gras",-110.66,64.6816,western Canada,CA,Slave,53,x,x,n,,"Same position as Boa, different sample.",https://pmc-oa-opendata.s3.amazonaws.com/PMC11972409.1/41467_2025_58625_MOESM4_ESM.xlsx
+J-GP,16,kimberlite,Jericho,-110.799,65.807,western Canada,CA,Slave,173,x,,n,2 fractions: coarse and fine-grained,,https://pmc-oa-opendata.s3.amazonaws.com/PMC11972409.1/41467_2025_58625_MOESM4_ESM.xlsx
+MPV-04-193C 99.85,17,kimberlite,"Pipe 5034, Ghacho Kue",-109.208,63.4353,western Canada,CA,Slave,542,x,x,y,,SUERC C83 reads 04-164c. Do not infer a corrected identifier.,https://pmc-oa-opendata.s3.amazonaws.com/PMC11972409.1/41467_2025_58625_MOESM4_ESM.xlsx
+Victor,18,kimberlite,Victor,-83.8405,52.79,eastern Canada,CA,Superior,177,x,,n,2 fractions: repeat,,https://pmc-oa-opendata.s3.amazonaws.com/PMC11972409.1/41467_2025_58625_MOESM4_ESM.xlsx
+UV-1,19,kimberlite,Udachnaya,112.314,66.455,Siberia,RU,Siberia,367,x,,n,"4 fractions: dark, light, fine-grained, repeat (mix)",,https://pmc-oa-opendata.s3.amazonaws.com/PMC11972409.1/41467_2025_58625_MOESM4_ESM.xlsx
+1149,20,kimberlite,Maniitsoq,-51.98603,65.02238,West Greenland,GL,North Atlantic,558,x,,n,,,https://pmc-oa-opendata.s3.amazonaws.com/PMC11972409.1/41467_2025_58625_MOESM4_ESM.xlsx
+527,21,kimberlite,Maniitsoq,-52.29761,65.18229,West Greenland,,North Atlantic,558,x,x,y / n,,No interior match at the world map scale.,https://pmc-oa-opendata.s3.amazonaws.com/PMC11972409.1/41467_2025_58625_MOESM4_ESM.xlsx
+1072,22,kimberlite,Maniitsoq,-51.5647,65.1947,West Greenland,GL,North Atlantic,558,x,,n,,,https://pmc-oa-opendata.s3.amazonaws.com/PMC11972409.1/41467_2025_58625_MOESM4_ESM.xlsx
+SSARU-1,23,kimberlite,Sarfartoq,n/a,n/a,West Greenland,,North Atlantic,578,x,,n,,Coordinates unavailable.,https://pmc-oa-opendata.s3.amazonaws.com/PMC11972409.1/41467_2025_58625_MOESM4_ESM.xlsx
+L5C,24,kimberlite,Sarfartoq,n/a,n/a,West Greenland,,North Atlantic,578,x,,n,,Coordinates unavailable.,https://pmc-oa-opendata.s3.amazonaws.com/PMC11972409.1/41467_2025_58625_MOESM4_ESM.xlsx
+P1K1,25,kimberlite,Pipe 1,28.62463888888889,62.906555555555556,Finland,FI,Baltic,582,x,,n,,,https://pmc-oa-opendata.s3.amazonaws.com/PMC11972409.1/41467_2025_58625_MOESM4_ESM.xlsx

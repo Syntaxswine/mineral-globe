@@ -54,7 +54,7 @@ const cabinetView=(()=>{
    '<p>Catalogue '+esc(r.number)+' · Sheet1 '+r.row+' · IMA '+esc(r.ima??'—')+'<br>deposit letter '+r.letter_row+' · IMA '+esc(r.letter_ima??'—')+'</p>'+
    (r.conflict?'<small class="gold">Sheet identifiers differ. Both retained.</small>':'')+
    (r.row===7779?cite('ima84.pdf','Newsletter 84 · Simonellite · 24-F',6):'')+
-   btn('catalogue/'+r.row,'Open linked rows'),(expanded?'open ':'')+'data-sheet-row="'+r.row+'"')
+   reefView.specimen(r.row)+btn('catalogue/'+r.row,'Open linked rows'),(expanded?'open ':'')+'data-sheet-row="'+r.row+'"')
  }
  const foldText=v=>String(v).normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase()
  const indexed=s.specimens.map(r=>{
@@ -178,7 +178,7 @@ const cabinetView=(()=>{
  }
  function open(key,focus){
   display(titles[key],'<div class="mineDirectory atlasAudit" data-cabinet="'+key+'" style="overflow-wrap:anywhere">'+
-   '<nav>'+Object.keys(titles).filter(k=>k!==key).map(k=>btn(k)).join(' ')+'</nav>'+
+   '<nav>'+Object.keys(titles).filter(k=>k!==key).map(k=>btn(k)).join(' ')+' '+reefView.nav()+'</nav>'+
    ({catalogue,countries,journal,sites,borders,growth,fluids})[key](focus)+
    '<p>'+csv('sources','Source fingerprints')+' · '+link(repo+'.md','Methods and source trail')+'</p></div>')
   const root=$('modalBody').querySelector('[data-cabinet]')

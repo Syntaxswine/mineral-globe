@@ -1,0 +1,8 @@
+﻿site,record,longitude,latitude,distance_m,scope,source
+FJP-1,Figure 4 · pit centre,179.961729,-16.167113,0.0,Approximate excavation symbol.,https://announcements.asx.com.au/asxpdf/20130902/pdf/42j38trzhbcqp9.pdf#page=5
+FJP-1,CTMS 6120–6121,179.9666667,-16.1666667,530.4,Dump locality rounded to minutes. The mapped text does not identify the pit.,https://www.rruff.net/doclib/MinMag/Volume_43/43-326-193.pdf#page=2
+AFR-LSO006,Technical report §4.1,28.86333333,-29.00277778,0.0,Reference point only.,https://minedocs.com/26/Letseng-TR-12312023.pdf#page=55
+AFR-LSO006,USGS AFR-LSO006,28.864817,-29.004452,235.2,Approximate operating complex.,https://doi.org/10.5066/P97EQWXP
+AFR-LSO006,USGS MRDS 10080050,28.88481,-29.02982,3655.3,Older position. No coordinate transfer.,https://mrdata.usgs.gov/mrds/show-mrds.php?dep_id=10080050
+AFR-LSO006,CTMS 1898–1899,28.8619444,-29.0002778,308.4,"Two museum pieces of specimen 889. The paper identifies the mine, without choosing a pipe.",https://tesidottorato.depositolegale.it/bitstream/20.500.14242/177822/4/tesi_Leonardo_Pasqualetto.pdf#page=142
+AFR-LSO006,KB14-01 · Table S1 D8:E8,28.2881,-28.8421,58851.0,"Locality string matches, coordinates disagree. Keep off the mine point.",https://pmc-oa-opendata.s3.amazonaws.com/PMC11972409.1/41467_2025_58625_MOESM4_ESM.xlsx

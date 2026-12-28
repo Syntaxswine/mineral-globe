@@ -119,6 +119,10 @@ def links(rows):
             decision='Operation reference'
             note=('Kagem Mining Ltd., Ndola description and emerald product. Gao et al. 2023, Fig. 1 places Chama among three pits. Compare §2 on bulk sampling. Use the operation point only.'if code=='ZMB0055'else
               'Reviewed name and country, common operator and at least one shared commodity class. Applies to the operation, without assigning separate coordinates to each product.')
+        elif code in ('LSO0007','LSO0008','LSO0010'):
+            assert candidate and candidate['site']==r['site'] and overlap==['Diamond']
+            decision='Manual comparison'
+            note='See Vugg-Reef-links.csv. Matching mine, district and diamond. Company forms differ between editions.'
         elif r['site']:decision='Prior placement';note='Earlier placement retained. This screen supplies no replacement.'
         elif not ids:decision='No name candidate';note='Unplaced. Districts, spelling variants and alternate names can evade this comparison.'
         elif not candidate:decision='Multiple candidates';note='Name does not select one reference.'

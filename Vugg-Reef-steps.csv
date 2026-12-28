@@ -1,0 +1,91 @@
+﻿sample,s1,first,row,lab,label,locality,age_Ma,groundmass,kind,source
+BLFX-12,5,7,7,SUERC,BLFX-12 SUERC,"Bultfontein, Kimberley",88,,Crush,https://pmc-oa-opendata.s3.amazonaws.com/PMC11972409.1/41467_2025_58625_MOESM5_ESM.xlsx
+BLFX-12,5,9,9,Woods Hole,Crs2-AG-BLFX-12-ol-5x,"Bultfontein, Kimberley",88,,Crush,https://pmc-oa-opendata.s3.amazonaws.com/PMC11972409.1/41467_2025_58625_MOESM5_ESM.xlsx
+BLFX-12,5,9,10,Woods Hole,Crs2-AG-BLFX-12-ol-40x,"Bultfontein, Kimberley",88,,Crush,https://pmc-oa-opendata.s3.amazonaws.com/PMC11972409.1/41467_2025_58625_MOESM5_ESM.xlsx
+BLFX-12,5,9,11,Woods Hole,total,"Bultfontein, Kimberley",88,,Total,https://pmc-oa-opendata.s3.amazonaws.com/PMC11972409.1/41467_2025_58625_MOESM5_ESM.xlsx
+WESK-8,6,13,13,Woods Hole,Crs1-AG-WESK-8-ol-5x,"Wesselton, Kimberley",90,,Crush,https://pmc-oa-opendata.s3.amazonaws.com/PMC11972409.1/41467_2025_58625_MOESM5_ESM.xlsx
+WESK-8,6,13,14,Woods Hole,Crs1-AG-WESK-8-ol-40x,"Wesselton, Kimberley",90,,Crush,https://pmc-oa-opendata.s3.amazonaws.com/PMC11972409.1/41467_2025_58625_MOESM5_ESM.xlsx
+WESK-8,6,13,15,Woods Hole,Crs1-AG-WESK-8-ol-80x,"Wesselton, Kimberley",90,,Crush,https://pmc-oa-opendata.s3.amazonaws.com/PMC11972409.1/41467_2025_58625_MOESM5_ESM.xlsx
+WESK-8,6,13,16,Woods Hole,total,"Wesselton, Kimberley",90,,Total,https://pmc-oa-opendata.s3.amazonaws.com/PMC11972409.1/41467_2025_58625_MOESM5_ESM.xlsx
+WESK-8,6,18,18,SUERC,WESK-8 SUERC,"Wesselton, Kimberley",90,,Crush,https://pmc-oa-opendata.s3.amazonaws.com/PMC11972409.1/41467_2025_58625_MOESM5_ESM.xlsx
+WESK-8,6,20,20,SUERC,WESK-8 serp SUERC,"Wesselton, Kimberley",90,y,Crush,https://pmc-oa-opendata.s3.amazonaws.com/PMC11972409.1/41467_2025_58625_MOESM5_ESM.xlsx
+ROM-250-01,7,23,23,Woods Hole,Crs3-AG-ROM-250-01-ol-40x,Monastery,89,,Crush,https://pmc-oa-opendata.s3.amazonaws.com/PMC11972409.1/41467_2025_58625_MOESM5_ESM.xlsx
+ROM-250-01,7,23,24,Woods Hole,Crs3-AG-ROM-250-01-ol-40x,Monastery,89,,Crush,https://pmc-oa-opendata.s3.amazonaws.com/PMC11972409.1/41467_2025_58625_MOESM5_ESM.xlsx
+ROM-250-01,7,23,25,Woods Hole,total,Monastery,89,,Total,https://pmc-oa-opendata.s3.amazonaws.com/PMC11972409.1/41467_2025_58625_MOESM5_ESM.xlsx
+KB14-01,8,27,27,Woods Hole,Crs3-AG-KB14-01-ol-10x,Letseng,92,,Crush,https://pmc-oa-opendata.s3.amazonaws.com/PMC11972409.1/41467_2025_58625_MOESM5_ESM.xlsx
+KB14-01,8,27,28,Woods Hole,Crs3-AG-KB14-01-ol-20x,Letseng,92,,Crush,https://pmc-oa-opendata.s3.amazonaws.com/PMC11972409.1/41467_2025_58625_MOESM5_ESM.xlsx
+KB14-01,8,27,29,Woods Hole,total,Letseng,92,,Total,https://pmc-oa-opendata.s3.amazonaws.com/PMC11972409.1/41467_2025_58625_MOESM5_ESM.xlsx
+AK6-S,9,32,32,Woods Hole,Crs1-AG-AK6-5-ol-10x,Karowe,94,,Crush,https://pmc-oa-opendata.s3.amazonaws.com/PMC11972409.1/41467_2025_58625_MOESM5_ESM.xlsx
+AK6-S,9,32,33,Woods Hole,Crs1-AG-AK6-5-ol-20x,Karowe,94,,Crush,https://pmc-oa-opendata.s3.amazonaws.com/PMC11972409.1/41467_2025_58625_MOESM5_ESM.xlsx
+AK6-S,9,32,34,Woods Hole,total,Karowe,94,,Total,https://pmc-oa-opendata.s3.amazonaws.com/PMC11972409.1/41467_2025_58625_MOESM5_ESM.xlsx
+IGWK-2,11,37,37,Woods Hole,Crs2-AG-IGWK-2-ol-40x,Igwisi Hills,0.01,,Crush,https://pmc-oa-opendata.s3.amazonaws.com/PMC11972409.1/41467_2025_58625_MOESM5_ESM.xlsx
+IGWK-2,11,37,38,Woods Hole,Crs2-AG-IGWK-2-ol-40x,Igwisi Hills,0.01,,Crush,https://pmc-oa-opendata.s3.amazonaws.com/PMC11972409.1/41467_2025_58625_MOESM5_ESM.xlsx
+IGWK-2,11,37,39,Woods Hole,total,Igwisi Hills,0.01,,Total,https://pmc-oa-opendata.s3.amazonaws.com/PMC11972409.1/41467_2025_58625_MOESM5_ESM.xlsx
+Murowa M3,10,42,42,Woods Hole,Crs1-AG-M3-ol-49224-10x,Murowa,540,,Crush,https://pmc-oa-opendata.s3.amazonaws.com/PMC11972409.1/41467_2025_58625_MOESM5_ESM.xlsx
+Murowa M3,10,42,43,Woods Hole,Crs1-AG-M3-ol-49224-20x,Murowa,540,,Crush,https://pmc-oa-opendata.s3.amazonaws.com/PMC11972409.1/41467_2025_58625_MOESM5_ESM.xlsx
+Murowa M3,10,42,44,Woods Hole,total,Murowa,540,,Total,https://pmc-oa-opendata.s3.amazonaws.com/PMC11972409.1/41467_2025_58625_MOESM5_ESM.xlsx
+DZA-002 391.85,12,47,47,Woods Hole,Crs2-AG-DZA-002-ol-46744-10x,Koidu,145,,Crush,https://pmc-oa-opendata.s3.amazonaws.com/PMC11972409.1/41467_2025_58625_MOESM5_ESM.xlsx
+DZA-002 391.85,12,47,48,Woods Hole,Crs2-AG-DZA-002-ol-46744-20x,Koidu,145,,Crush,https://pmc-oa-opendata.s3.amazonaws.com/PMC11972409.1/41467_2025_58625_MOESM5_ESM.xlsx
+DZA-002 391.85,12,47,49,Woods Hole,total,Koidu,145,,Total,https://pmc-oa-opendata.s3.amazonaws.com/PMC11972409.1/41467_2025_58625_MOESM5_ESM.xlsx
+TG12-176,13,51,51,Woods Hole,Crs3-AG-TG12-176-ol-51858-10x,Tonguma,137,,Crush,https://pmc-oa-opendata.s3.amazonaws.com/PMC11972409.1/41467_2025_58625_MOESM5_ESM.xlsx
+TG12-176,13,51,52,Woods Hole,Crs3-AG-TG12-176-ol-20x,Tonguma,137,,Crush,https://pmc-oa-opendata.s3.amazonaws.com/PMC11972409.1/41467_2025_58625_MOESM5_ESM.xlsx
+TG12-176,13,51,53,Woods Hole,total,Tonguma,137,,Total,https://pmc-oa-opendata.s3.amazonaws.com/PMC11972409.1/41467_2025_58625_MOESM5_ESM.xlsx
+BV1,14,56,56,SUERC,BV1 SUERC,"Boa, Lac de Gras",63,y,Crush,https://pmc-oa-opendata.s3.amazonaws.com/PMC11972409.1/41467_2025_58625_MOESM5_ESM.xlsx
+BV1,14,58,58,Woods Hole,Crs2-AG-BV1-ol-40x,"Boa, Lac de Gras",63,y,Crush,https://pmc-oa-opendata.s3.amazonaws.com/PMC11972409.1/41467_2025_58625_MOESM5_ESM.xlsx
+BV1,14,58,59,Woods Hole,Crs2-AG-BV1-ol-40x,"Boa, Lac de Gras",63,y,Crush,https://pmc-oa-opendata.s3.amazonaws.com/PMC11972409.1/41467_2025_58625_MOESM5_ESM.xlsx
+BV1,14,58,60,Woods Hole,Crs2-AG-BV1-ol-80x,"Boa, Lac de Gras",63,y,Crush,https://pmc-oa-opendata.s3.amazonaws.com/PMC11972409.1/41467_2025_58625_MOESM5_ESM.xlsx
+BV1,14,58,61,Woods Hole,total,"Boa, Lac de Gras",63,y,Total,https://pmc-oa-opendata.s3.amazonaws.com/PMC11972409.1/41467_2025_58625_MOESM5_ESM.xlsx
+BV1,14,63,63,Woods Hole,Crs3-AG-BV1-serpent-ol-40x,"Boa, Lac de Gras",63,y,Crush,https://pmc-oa-opendata.s3.amazonaws.com/PMC11972409.1/41467_2025_58625_MOESM5_ESM.xlsx
+BV1,14,63,64,Woods Hole,Crs3-AG-BV1-serpent-ol-40x,"Boa, Lac de Gras",63,y,Crush,https://pmc-oa-opendata.s3.amazonaws.com/PMC11972409.1/41467_2025_58625_MOESM5_ESM.xlsx
+BV1,14,63,65,Woods Hole,total,"Boa, Lac de Gras",63,y,Total,https://pmc-oa-opendata.s3.amazonaws.com/PMC11972409.1/41467_2025_58625_MOESM5_ESM.xlsx
+BV14,15,67,67,SUERC,BV14 SUERC,"Leslie, Lac de Gras",53,,Crush,https://pmc-oa-opendata.s3.amazonaws.com/PMC11972409.1/41467_2025_58625_MOESM5_ESM.xlsx
+BV14,15,69,69,Woods Hole,Crs3-AG-BV14-ol-40x,"Leslie, Lac de Gras",53,,Crush,https://pmc-oa-opendata.s3.amazonaws.com/PMC11972409.1/41467_2025_58625_MOESM5_ESM.xlsx
+BV14,15,69,70,Woods Hole,Crs3-AG-BV14-ol-80x,"Leslie, Lac de Gras",53,,Crush,https://pmc-oa-opendata.s3.amazonaws.com/PMC11972409.1/41467_2025_58625_MOESM5_ESM.xlsx
+BV14,15,69,71,Woods Hole,total,"Leslie, Lac de Gras",53,,Total,https://pmc-oa-opendata.s3.amazonaws.com/PMC11972409.1/41467_2025_58625_MOESM5_ESM.xlsx
+J-GP,16,74,74,Woods Hole,Crs1-AG-J-GP-C-ol-99509-10x,Jericho,173,,Crush,https://pmc-oa-opendata.s3.amazonaws.com/PMC11972409.1/41467_2025_58625_MOESM5_ESM.xlsx
+J-GP,16,74,75,Woods Hole,Crs1-AG-J-GP-C-ol-99509-20x,Jericho,173,,Crush,https://pmc-oa-opendata.s3.amazonaws.com/PMC11972409.1/41467_2025_58625_MOESM5_ESM.xlsx
+J-GP,16,74,76,Woods Hole,total,Jericho,173,,Total,https://pmc-oa-opendata.s3.amazonaws.com/PMC11972409.1/41467_2025_58625_MOESM5_ESM.xlsx
+J-GP,16,78,78,Woods Hole,Crs2-AG-J-GP-F-ol-66530-10x,Jericho,173,,Crush,https://pmc-oa-opendata.s3.amazonaws.com/PMC11972409.1/41467_2025_58625_MOESM5_ESM.xlsx
+J-GP,16,78,79,Woods Hole,Crs2-AG-J-GP-F-ol-66530-20x,Jericho,173,,Crush,https://pmc-oa-opendata.s3.amazonaws.com/PMC11972409.1/41467_2025_58625_MOESM5_ESM.xlsx
+J-GP,16,78,80,Woods Hole,total,Jericho,173,,Total,https://pmc-oa-opendata.s3.amazonaws.com/PMC11972409.1/41467_2025_58625_MOESM5_ESM.xlsx
+MPV-04-193C 99.85,17,83,83,SUERC,04-164c SUERC,Ghacho Kue,542,y,Crush,https://pmc-oa-opendata.s3.amazonaws.com/PMC11972409.1/41467_2025_58625_MOESM5_ESM.xlsx
+MPV-04-193C 99.85,17,85,85,Woods Hole,Crs1-AG-MPV-04-193-ol-10x,Ghacho Kue,542,y,Crush,https://pmc-oa-opendata.s3.amazonaws.com/PMC11972409.1/41467_2025_58625_MOESM5_ESM.xlsx
+MPV-04-193C 99.85,17,85,86,Woods Hole,Crs1-AG-MPV-04-193-ol-20x,Ghacho Kue,542,y,Crush,https://pmc-oa-opendata.s3.amazonaws.com/PMC11972409.1/41467_2025_58625_MOESM5_ESM.xlsx
+MPV-04-193C 99.85,17,85,87,Woods Hole,total,Ghacho Kue,542,y,Total,https://pmc-oa-opendata.s3.amazonaws.com/PMC11972409.1/41467_2025_58625_MOESM5_ESM.xlsx
+Victor,18,90,90,Woods Hole,Crs3-AG-VICTOR-ol-10x,Victor,177,,Crush,https://pmc-oa-opendata.s3.amazonaws.com/PMC11972409.1/41467_2025_58625_MOESM5_ESM.xlsx
+Victor,18,90,91,Woods Hole,Crs3-AG-VICTOR-ol-20x,Victor,177,,Crush,https://pmc-oa-opendata.s3.amazonaws.com/PMC11972409.1/41467_2025_58625_MOESM5_ESM.xlsx
+Victor,18,90,92,Woods Hole,total,Victor,177,,Total,https://pmc-oa-opendata.s3.amazonaws.com/PMC11972409.1/41467_2025_58625_MOESM5_ESM.xlsx
+Victor,18,94,94,Woods Hole,Crs2-AG-VICTOR--ol-40x,Victor,177,,Crush,https://pmc-oa-opendata.s3.amazonaws.com/PMC11972409.1/41467_2025_58625_MOESM5_ESM.xlsx
+UV-1,19,97,97,Woods Hole,Crs1-AG-UV-1D-ol-10x,Udachnaya,367,,Crush,https://pmc-oa-opendata.s3.amazonaws.com/PMC11972409.1/41467_2025_58625_MOESM5_ESM.xlsx
+UV-1,19,97,98,Woods Hole,Crs1-AG-UV-1D-ol-10x,Udachnaya,367,,Crush,https://pmc-oa-opendata.s3.amazonaws.com/PMC11972409.1/41467_2025_58625_MOESM5_ESM.xlsx
+UV-1,19,97,99,Woods Hole,Crs1-AG-UV-1D-ol-40x,Udachnaya,367,,Crush,https://pmc-oa-opendata.s3.amazonaws.com/PMC11972409.1/41467_2025_58625_MOESM5_ESM.xlsx
+UV-1,19,97,100,Woods Hole,total,Udachnaya,367,,Total,https://pmc-oa-opendata.s3.amazonaws.com/PMC11972409.1/41467_2025_58625_MOESM5_ESM.xlsx
+UV-1,19,102,102,Woods Hole,Crs2-AG-UV-1F-ol-10x,Udachnaya,367,,Crush,https://pmc-oa-opendata.s3.amazonaws.com/PMC11972409.1/41467_2025_58625_MOESM5_ESM.xlsx
+UV-1,19,102,103,Woods Hole,Crs2-AG-UV-1F-ol-20x,Udachnaya,367,,Crush,https://pmc-oa-opendata.s3.amazonaws.com/PMC11972409.1/41467_2025_58625_MOESM5_ESM.xlsx
+UV-1,19,102,104,Woods Hole,total,Udachnaya,367,,Total,https://pmc-oa-opendata.s3.amazonaws.com/PMC11972409.1/41467_2025_58625_MOESM5_ESM.xlsx
+UV-1,19,106,106,Woods Hole,Crs3-AG-UV-1L-ol-10x,Udachnaya,367,,Crush,https://pmc-oa-opendata.s3.amazonaws.com/PMC11972409.1/41467_2025_58625_MOESM5_ESM.xlsx
+UV-1,19,106,107,Woods Hole,Crs3-AG-UV-1L-ol-20x,Udachnaya,367,,Crush,https://pmc-oa-opendata.s3.amazonaws.com/PMC11972409.1/41467_2025_58625_MOESM5_ESM.xlsx
+UV-1,19,106,108,Woods Hole,total,Udachnaya,367,,Total,https://pmc-oa-opendata.s3.amazonaws.com/PMC11972409.1/41467_2025_58625_MOESM5_ESM.xlsx
+UV-1,19,110,110,Woods Hole,Crs1-AG-UV-1-ol-40x,Udachnaya,367,,Crush,https://pmc-oa-opendata.s3.amazonaws.com/PMC11972409.1/41467_2025_58625_MOESM5_ESM.xlsx
+UV-1,19,110,111,Woods Hole,Crs1-AG-UV-1-ol-40x-rx,Udachnaya,367,,Crush,https://pmc-oa-opendata.s3.amazonaws.com/PMC11972409.1/41467_2025_58625_MOESM5_ESM.xlsx
+UV-1,19,110,112,Woods Hole,total,Udachnaya,367,,Total,https://pmc-oa-opendata.s3.amazonaws.com/PMC11972409.1/41467_2025_58625_MOESM5_ESM.xlsx
+1149,20,115,115,Woods Hole,Crs1-AG-1149-ol-40x,Maniitsoq,558,,Crush,https://pmc-oa-opendata.s3.amazonaws.com/PMC11972409.1/41467_2025_58625_MOESM5_ESM.xlsx
+1149,20,115,116,Woods Hole,Crs1-AG-1149-ol-40x,Maniitsoq,558,,Crush,https://pmc-oa-opendata.s3.amazonaws.com/PMC11972409.1/41467_2025_58625_MOESM5_ESM.xlsx
+1149,20,115,117,Woods Hole,total,Maniitsoq,558,,Total,https://pmc-oa-opendata.s3.amazonaws.com/PMC11972409.1/41467_2025_58625_MOESM5_ESM.xlsx
+527,21,119,119,SUERC,527 ol-gmass SUERC,Maniitsoq,558,y,Crush,https://pmc-oa-opendata.s3.amazonaws.com/PMC11972409.1/41467_2025_58625_MOESM5_ESM.xlsx
+527,21,121,121,SUERC,527 SUERC,Maniitsoq,558,,Crush,https://pmc-oa-opendata.s3.amazonaws.com/PMC11972409.1/41467_2025_58625_MOESM5_ESM.xlsx
+527,21,123,123,Woods Hole,Crs1-AG-527-ol-10x,Maniitsoq,558,,Crush,https://pmc-oa-opendata.s3.amazonaws.com/PMC11972409.1/41467_2025_58625_MOESM5_ESM.xlsx
+527,21,123,124,Woods Hole,Crs1-AG-527-ol-20x,Maniitsoq,558,,Crush,https://pmc-oa-opendata.s3.amazonaws.com/PMC11972409.1/41467_2025_58625_MOESM5_ESM.xlsx
+527,21,123,125,Woods Hole,total,Maniitsoq,558,,Total,https://pmc-oa-opendata.s3.amazonaws.com/PMC11972409.1/41467_2025_58625_MOESM5_ESM.xlsx
+1072,22,127,127,Woods Hole,Crs2-AG-1072-ol-20x,Maniitsoq,558,,Crush,https://pmc-oa-opendata.s3.amazonaws.com/PMC11972409.1/41467_2025_58625_MOESM5_ESM.xlsx
+1072,22,127,128,Woods Hole,Crs2-AG-1072-ol-20x,Maniitsoq,558,,Crush,https://pmc-oa-opendata.s3.amazonaws.com/PMC11972409.1/41467_2025_58625_MOESM5_ESM.xlsx
+1072,22,127,129,Woods Hole,total,Maniitsoq,558,,Total,https://pmc-oa-opendata.s3.amazonaws.com/PMC11972409.1/41467_2025_58625_MOESM5_ESM.xlsx
+SSARU-1,23,132,132,Woods Hole,Crs3-AG-SSARU-1-ol-68132-10x,Sarfartoq,578,,Crush,https://pmc-oa-opendata.s3.amazonaws.com/PMC11972409.1/41467_2025_58625_MOESM5_ESM.xlsx
+SSARU-1,23,132,133,Woods Hole,Crs3-AG-SSARU-1-ol-68132-20x,Sarfartoq,578,,Crush,https://pmc-oa-opendata.s3.amazonaws.com/PMC11972409.1/41467_2025_58625_MOESM5_ESM.xlsx
+SSARU-1,23,132,134,Woods Hole,total,Sarfartoq,578,,Total,https://pmc-oa-opendata.s3.amazonaws.com/PMC11972409.1/41467_2025_58625_MOESM5_ESM.xlsx
+L5C,24,136,136,Woods Hole,Crs2-AG-L5C-ol-10x,Sarfartoq,578,,Crush,https://pmc-oa-opendata.s3.amazonaws.com/PMC11972409.1/41467_2025_58625_MOESM5_ESM.xlsx
+L5C,24,136,137,Woods Hole,Crs2-AG-L5C-ol-20x,Sarfartoq,578,,Crush,https://pmc-oa-opendata.s3.amazonaws.com/PMC11972409.1/41467_2025_58625_MOESM5_ESM.xlsx
+L5C,24,136,138,Woods Hole,total,Sarfartoq,578,,Total,https://pmc-oa-opendata.s3.amazonaws.com/PMC11972409.1/41467_2025_58625_MOESM5_ESM.xlsx
+P1K1,25,141,141,Woods Hole,Crs2-AG-P1K1-ol-10x,Pipe 1,582,,Crush,https://pmc-oa-opendata.s3.amazonaws.com/PMC11972409.1/41467_2025_58625_MOESM5_ESM.xlsx
+P1K1,25,141,142,Woods Hole,Crs2-AG-P1K1-ol-20x,Pipe 1,582,,Crush,https://pmc-oa-opendata.s3.amazonaws.com/PMC11972409.1/41467_2025_58625_MOESM5_ESM.xlsx
+P1K1,25,141,143,Woods Hole,total,Pipe 1,582,,Total,https://pmc-oa-opendata.s3.amazonaws.com/PMC11972409.1/41467_2025_58625_MOESM5_ESM.xlsx

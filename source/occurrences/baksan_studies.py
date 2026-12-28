@@ -30,6 +30,9 @@ def links(data,y):
                 assert r['site']==a['site'] and same and op and mineral and len(keys)==1
                 verdict='Reviewed reference'
             elif not same:verdict='ID collision'
+            elif key=='FJI0007':
+                assert r['site']==a['site']=='IPP-FJI006' and op
+                verdict='Manual comparison · see Vugg-Reef-links'
             elif r['site']:verdict='Prior placement'
             elif not a['site']:verdict=a['decision']
             elif len(keys)>1:verdict='Multiple yearbook IDs'
