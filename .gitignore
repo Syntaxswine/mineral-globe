@@ -1,6 +1,11 @@
 # Local source archives, full builds, private research files and test captures stay outside Git.
 *
 !*/
+!/source/occurrences/mineral-layers/*.js
+!/source/occurrences/mineral-layers/*.cjs
+!/source/occurrences/mineral-layers/*.css
+!/source/occurrences/mineral-layers/*.html
+!/source/occurrences/mineral-layers/README.md
 !/.gitignore
 !/.gitattributes
 !/.nojekyll

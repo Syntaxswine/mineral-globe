@@ -1,14 +1,16 @@
 const fs=require('fs')
 const read=p=>fs.readFileSync(p,'utf8')
-const publish=process.argv.includes('--public'),rebuild=process.argv.includes('--rebuild')
+const layersPreview=process.argv.includes('--layers-preview')
+const publish=process.argv.includes('--public'),rebuild=layersPreview||process.argv.includes('--rebuild')
+if(layersPreview&&publish)throw Error('Use --layers-preview without --public')
 const publicBuild=publish||rebuild
-const dest=publicBuild?'../../index.html':'../../Vugg-Atlas.html'
+const dest=layersPreview?'../../Mineral-Layers-preview.html':publicBuild?'../../index.html':'../../Vugg-Atlas.html'
 // A clean Git checkout can rebuild the interface from the shipped, filtered payloads.
 const distribution=require('./atlas_parts.cjs')
 const packed={}
 let parts=[]
 if(rebuild){
- const html=read(dest)
+ const html=read('../../index.html')
  const manifest=JSON.parse(read('../../provenance.json'))
  parts=manifest.mine_parts
  distribution.packaged(manifest)
@@ -36,7 +38,7 @@ const waters=read('../../Vugg-Tsumeb-water.csv').trimEnd().split(/\r?\n/).slice(
 })
 if(waters.length!==60||tsumeb.rows.length!==12||tsumeb.revision!==require('./salinity-review.cjs').revision)throw Error('Incomplete Tsumeb audit')
 if(selenite.revision!==tsumeb.revision||selenite.groups.length!==6||selenite.groups.some(g=>g.rows.length!==4))throw Error('Incomplete selenite comparison')
-const script=[
+let script=[
   '(async function(){',
   'const balticStudy='+JSON.stringify(JSON.parse(read('../../Vugg-Baltic-study.json')))+';',
   'const northernStudy='+JSON.stringify(JSON.parse(read('../../Vugg-Kola.json')))+';',
@@ -61,6 +63,9 @@ const script=[
   'mineLayer.followMine()',
   '})().catch(err=>{document.getElementById("loading").textContent=err.message;console.error(err)})'
 ].join('\n')
+if(layersPreview||process.argv.includes('--mineral-layers')||process.env.VUGG_MINERAL_LAYERS==='1'){
+ script=require('./mineral-layers/bundle.cjs')(script)
+}
 new Function(script)
 if(!nav||!intro.includes('id="map"')||scene.includes('setupHeat()'))throw Error('Unexpected parent template')
 let panel=read('panel.html').replace('<!--NAV-->',nav).replace('<!--CC-BY-->',base64('mrt-attribution.png'))
@@ -70,7 +75,7 @@ if(publicBuild)panel=panel.replace('<!--OFFLINE-->','<small id="offlineGlobe" hi
  .replace(/Nordic data from .*?breakdown assumed\. /,'').replace(/Nordic data from .*?tonnages\. /,'')
  .replace('USGS, BC, Nordic or Tasmanian','USGS, Victorian or Tasmanian')
 fs.writeFileSync(dest,intro+panel+'<script>'+script.replace(/<\/script/gi,'<\\/script')+'</script></html>')
-if(publicBuild)fs.writeFileSync('../../offline.html',distribution.downloadPage())
+if(publicBuild&&!layersPreview)fs.writeFileSync('../../offline.html',distribution.downloadPage())
 if(publish){
  const manifest={archive_sha256:distribution.hash(fs.readFileSync(dest)),mine_parts:parts,payload_sha256:{'mines.gz':distribution.hash(fs.readFileSync('release/mines.gz'))}}
  const one=distribution.bundled(manifest)

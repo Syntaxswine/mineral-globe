@@ -1,0 +1,138 @@
+'use strict';
+const assert=require('node:assert/strict');
+const fs=require('node:fs'),path=require('node:path'),z=require('node:zlib'),crypto=require('node:crypto');
+const E=require('./engine.js'),adapt=require('./adapt.js');
+const root=path.resolve(__dirname,'../../..');
+const o={...E.settings,minimum:4};
+function points(pts){return pts.map(([x,y],l)=>({x,y,l}));}
+function group(pts){return {points:pts,has:new Set(pts.map(p=>p.l))};}
+const straight=points([[-6,0],[-3,0],[0,0],[3,0],[6,0]]);
+const band=points([[-6,1.6],[-3,-1.6],[0,0],[3,-1.6],[6,1.6]]);
+assert.equal(E.trend(straight,15).type,'line');
+assert.equal(E.trend(band,15).type,'band');
+assert.equal(E.trend(points([[-7,0],[-6,0],[5,0],[7,0]]),15),null);
+assert.equal(E.trend(points([[-6,6],[6,6],[6,-6],[-6,-6]]),15),null);
+const A=straight.map(p=>({...p,y:-1.5})),B=straight.map(p=>({...p,y:1.5,l:p.l+10}));
+assert.equal(E.contrast(group(A),group(B),15,5,10).nearest,3);
+assert.ok(!E.contrast(group(A),group(B.map(p=>({...p,y:10}))),15,4,10),'Empty gap');
+assert.ok(!E.contrast(group(A),group(B.map(p=>({...p,y:-1.5}))),15,4,10),'Superposed groups');
+assert.ok(!E.contrast(group(A),group(B.map(p=>({...p,y:.5}))),15,4,10),'Too close for the search radius');
+assert.ok(!E.contrast(group(A),group(A),15,4,10),'Shared coordinates');
+const shared={l:25,x:5,y:1};
+const mixed=E.contrast(group(A.concat(shared)),group(B.concat(shared)),15,4,11);
+assert.deepEqual([mixed.a,mixed.b,mixed.both],[5,5,1]);
+const first=[0,1,2],other=[3,4,5],arr=Array.from({length:5},(_,l)=>({l,ids:first}));
+const partial=arr.flatMap(p=>[{...p,ids:[0,1]},{...p,ids:[2]}]);
+assert.deepEqual(E.groups({rows:partial},o),[],'Never assemble a triple across reports');
+assert.deepEqual(E.groups({rows:arr.map(p=>({...p,l:0}))},o),[],'Duplicates');
+assert.equal(E.groups({rows:arr.concat(arr)},o)[0].locs.length,5);
+assert.equal(E.groups({rows:arr.concat(arr)}, {...o,require:[4]})[0].seed,false);
+const tied=arr.map(p=>({...p,ids:[0,1,2,3]}));
+assert.deepEqual(E.groups({rows:tied},{...o,require:[1,2,3]})[0].ids,[1,2,3]);
+const record=(i,ids,s=0)=>[i,'site '+i,0,s,i,1,ids,'',0];
+const db={keys:[0,1,2,3,4,5],terms:Array.from({length:6},(_,i)=>[i,'Ore','']),rows:[],coords:[]};
+for(const [i,p] of [...A,...B].entries()){
+  db.coords.push(E.inverse(179.999,60,p.x,p.y));
+  db.rows.push(record(i,i<5?first:other));
+  const [x,y]=E.projector(179.999,60)(...db.coords[i]);
+  assert.ok(Math.hypot(p.x-x,p.y-y)<1e-7);
+}
+const result=opts=>E.scan(db,E.filter(db,{...o,...opts})).lists;
+assert.ok(result({}).boundary.length>0,'The window crosses the antimeridian');
+assert.equal(result({require:[4]}).boundary[0].A[1],4);
+assert.equal(result({require:[1,4]}).boundary.length,0);
+db.rows.slice(5).forEach(r=>r[3]=1);
+assert.equal(result({}).boundary.length,0,'No cross-survey comparisons');
+db.terms[2][2]='broad label';db.terms[3][1]='Gangue';
+assert.equal(E.filter(db,{role:'ore'}).keys[3],0);
+assert.equal(E.filter(db,{}).keys[2],0);
+assert.equal(E.filter(db,{strict:false}).keys[2],5);
+
+const nearby=E.filter(db,{...o,strict:false,near:{lon:-180,lat:60,range:4}});
+assert.equal(nearby.filtered.length,6,'Globe center distance includes both sides of the date line');
+const mock={records:[[0,1,[0,1,2]],[1,0,[1,2]]],terms:['a','b','c'].map(k=>[k,k,'Ore','']),
+  sites:[[0,1,'A','UK','X','1']],extra:[[0,1,'B','UK','Y','2']],names:{X:'Test',Y:'Sample'},
+  keys:['a','b','c'],labels:['A','B','C'],edition:'test'};
+const adapted=adapt(mock);
+assert.equal(adapted.rows.length,2);
+assert.equal(adapted.coords.length,1);
+assert.deepEqual(adapted.sourceNames,['Test','Sample']);
+assert.deepEqual(E.filter(adapted,{}).keys,[1,1,1]);
+assert.deepEqual(E.filter(adapted,{scope:'all'}).keys,[1,2,2]);
+assert.throws(()=>adapt({...mock,records:[[0,0,[0,0]]]}),/Invalid mineral list/);
+assert.throws(()=>adapt({...mock,keys:['a','b']}),/Unknown mineral key/);
+
+// Validate against the network shipped by this checkout. No additional data files.
+const read=file=>fs.readFileSync(path.join(root,file));
+const manifest=JSON.parse(read('provenance.json'));
+const html=read('index.html').toString('utf8');
+const sha=bytes=>crypto.createHash('sha256').update(bytes).digest('hex');
+assert.equal(sha(html),manifest.archive_sha256);
+const parts={
+  'catalog.gz':'const bytes=Uint8Array.from(atob("',
+  'network.gz':'const networkPayload=()=>"'
+};
+function decode(id){
+  const bytes=Buffer.from(html.split(parts[id])[1].split('"')[0],'base64');
+  assert.equal(sha(bytes),manifest.payload_sha256[id]);
+  return JSON.parse(z.gunzipSync(bytes));
+}
+const {sites,items}=decode('catalog.gz'),{records,terms,extra}=decode('network.gz');
+const keys=Object.keys(items);
+const real=adapt({records,terms,extra,sites,keys,labels:keys,names:{},edition:'Public'});
+assert.equal(real.rows.length,manifest.network.records);
+assert.equal(real.keys.length,manifest.network.minerals);
+assert.equal(real.rows.reduce((n,r)=>n+r[6].length,0),manifest.network.members);
+const counts={};
+for(const row of real.rows){
+  const src=real.sources[row[3]];
+  counts[src]=(counts[src]||0)+1;
+  if(row[5])assert.ok(!manifest.excluded_inventories.includes(src),'Local-only mine inventory in public data');
+}
+assert.deepEqual(counts,manifest.network.membership_records);
+const full=E.filter(real,{scope:'all',strict:false});
+assert.equal(full.filtered.length,real.rows.length);
+assert.equal(full.sites,real.coords.length);
+assert.equal(full.keys.filter(Boolean).length,real.keys.length);
+const mine=E.filter(real,{}),scan=E.scan(real,mine),wins=E.windows(mine.filtered,mine.o);
+for(const [type,results] of Object.entries(scan.lists)){
+  assert.ok(results.length>0&&results.length<=75);
+  for(const b of results){
+    assert.equal(b.type,type);
+    const box=wins.get(b.key);
+    const project=E.projector(b.lon,b.lat);
+    const expected=mine.filtered.filter(r=>r.s===b.s&&Math.abs(r.lat-b.lat)<mine.o.radius/E.degree+1e-7&&r.ids.length>=mine.o.k&&Math.hypot(...project(r.lon,r.lat))<=mine.o.radius+1e-8);
+    assert.equal(box.rows.length,expected.length,'Window membership');
+    const sites=ids=>new Set(expected.filter(r=>E.matches(r.ids,ids)).map(r=>r.l));
+    const a=sites(b.A),c=b.B.length?sites(b.B):new Set();
+    assert.equal(sites([]).size,b.available);
+    assert.equal(a.size,b.n);assert.equal(c.size,b.m);
+    assert.equal([...a].filter(i=>c.has(i)).length,b.both||0);
+    if(type==='boundary')assert.ok(b.na/b.a>=.76&&b.nb/b.b>=.76);
+    else assert.ok(b.width<=b.span/3 && (type==='line')===(b.width<=b.span/8));
+  }
+}
+const vs=E.scan(real,E.filter(real,{against:'neighbors'})).lists.boundary;
+assert.ok(vs.length);
+for(const r of vs){
+  const all=wins.get(r.key).rows;
+  const a=new Set(all.filter(p=>E.matches(p.ids,r.A)).map(p=>p.l));
+  const b=new Set(all.filter(p=>!a.has(p.l)).map(p=>p.l));
+  assert.ok(r.neighbors);
+  assert.equal(a.size,r.n);assert.equal(b.size,r.m);assert.equal(a.size+b.size,r.available);
+}
+console.log('Verified grouping, density gaps, geometry, sources, longitude wrap and all default results.');
+console.log(real.rows.length+' records across '+real.keys.length+' layers. '+Object.entries(scan.lists).map(([type,l])=>l.length+' '+type).join(', ')+'.');
+
+const malachite=keys.indexOf('malachite');
+const tx=E.filter(real,{near:{lon:-100.135,lat:33.708,range:125},source:real.sources.indexOf('MRDS'),
+  country:real.countries.indexOf('United States'),k:1,radius:75,require:[malachite]});
+const line=E.scan(real,tx).lists.line[0];
+assert.ok(line&&line.A[0]===malachite&&line.span>80,'Texas example');
+const bundle=require('./bundle.cjs');
+assert.throws(()=>bundle(''),/atlas hook/);
+assert.throws(()=>bundle(html+html),/atlas hook/);
+const preview=read('Mineral-Layers-preview.html').toString('utf8');
+assert.equal(sha(preview),sha(bundle(html)),'Preview differs from the normal page plus the isolated extension');
+assert.ok(!html.includes('mineralLayersOpen'),'Ordinary release unexpectedly includes this preview');
+console.log('Verified clean build, public edition, template checks, and Texas shortcut.');

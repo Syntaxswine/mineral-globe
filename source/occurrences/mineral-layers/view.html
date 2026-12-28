@@ -1,0 +1,80 @@
+<header>
+  <div class="brand">
+    <svg width="27" height="27" viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.7" aria-hidden="true"><path d="M2 8 14 2l12 6-12 6L2 8Zm0 6 12 6 12-6M2 20l12 6 12-6"/></svg>
+    <strong>Mineral layers</strong><span id="edition"></span>
+  </div>
+  <div class="row actions">
+    <button class="plain" id="method" aria-label="Data and method" title="Data and method"><i data-icon="info"></i><span>Data &amp; method</span></button>
+    <button id="save" disabled aria-label="Save map" title="Save map"><i data-icon="save"></i><span>Save map</span></button>
+    <button id="project" class="primary" disabled><i data-icon="globe"></i>Show on globe</button>
+    <button id="exit" class="plain" aria-label="Close mineral layers" title="Close mineral layers"><i data-icon="close"></i></button>
+  </div>
+</header>
+<main>
+  <aside>
+    <section class="filters">
+      <div class="row spread"><h2>Find patterns</h2><div class="row"><button id="texas" class="small plain" title="Load a malachite search in Texas">Texas line</button><button id="reset" class="small plain"><i data-icon="reset"></i>Reset</button></div></div>
+      <div class="seg scope"><button data-scope="mine" aria-pressed="true">Mine records</button><button data-scope="all">All records</button></div>
+      <div class="pairs">
+        <label>Country or area<select id="country" aria-label="Country or area"><option value="-1">Worldwide</option></select></label>
+        <label>Search radius<select id="radius" aria-label="Search radius"><option value="2">2 km</option><option value="5">5 km</option><option value="15" selected>15 km</option><option value="35">35 km</option><option value="75">75 km</option><option value="150">150 km</option></select></label>
+      </div>
+      <label class="against" title="Limit the search to locations near the center of the globe">Globe center<select id="range"><option value="0">No distance limit</option><option value="125">Within 125 km</option><option value="400">Within 400 km</option><option value="1000">Within 1,000 km</option></select></label>
+      <small id="nearby" hidden></small>
+      <div class="pairs">
+        <label>Group size<select id="k" aria-label="Group size"><option value="1">1 mineral</option><option value="2">2 minerals</option><option selected value="3">3 minerals</option></select></label>
+        <label>Min. locations<select id="minimum" aria-label="Minimum locations per group"><option>3</option><option>4</option><option selected>5</option><option>8</option><option>12</option><option>20</option></select></label>
+      </div>
+      <div class="row choose"><button id="minerals" title="Choose minerals that the first group must include"><i data-icon="search"></i><span>Any mineral</span><i data-icon="plus"></i></button><button id="selected" class="choice" disabled>Use mineral</button></div>
+      <label class="against" title="Compare with another shared mineral group or all nearby locations with sufficiently detailed lists">Boundary test<select id="against"><option value="group">Two mineral groups</option><option value="neighbors">Group vs. neighbors</option></select></label>
+      <details id="more"><summary><i data-icon="filter"></i>Source &amp; evidence<i data-icon="down"></i></summary>
+        <label>Source<select id="source"></select></label>
+        <label>Reporting fields<select id="role"><option value="all">All mineral roles</option><option value="ore">Ore or Significant only</option></select></label>
+        <label class="check"><input type="checkbox" id="broad">Include broad and element labels</label>
+        <p>Each comparison uses one source. A mineral listing can refer to associated material or gangue. Production is unverified.</p>
+      </details>
+    </section>
+    <section class="ranked">
+      <div class="tabs" role="group" aria-label="Result types">
+        <button data-tab="boundary">Boundaries <span></span></button>
+        <button data-tab="line">Lines <span></span></button>
+        <button data-tab="band">Bands <span></span></button>
+      </div>
+      <div id="results"></div>
+      <div id="summary" aria-live="polite">Reading atlas network…</div>
+    </section>
+  </aside>
+  <article>
+    <div class="row spread title">
+      <div><h1 id="place">Mineral layers</h1><p id="where">Opening the atlas records…</p></div>
+      <div class="seg"><button id="local" aria-pressed="true"><i data-icon="locate"></i>District</button><button id="world"><i data-icon="globe"></i>World</button></div>
+    </div>
+    <section id="stage">
+      <canvas id="map" aria-label="Interactive map of mineral locations. Select a symbol to see its source records."></canvas>
+      <div class="hud top-left" id="layers">
+        <button id="zones" aria-pressed="true" title="Toggle estimated pattern"><i data-icon="zone"></i><span>Estimate</span></button>
+        <button id="labels" aria-pressed="true" title="Toggle site names"><i data-icon="label"></i><span>Names</span></button>
+      </div>
+      <div class="hud right">
+        <button id="zin" aria-label="Zoom in" title="Zoom in"><i data-icon="plus"></i></button>
+        <button id="zout" aria-label="Zoom out" title="Zoom out"><i data-icon="minus"></i></button>
+        <button id="center" aria-label="Recenter" title="Recenter"><i data-icon="locate"></i></button>
+      </div>
+      <button id="lens" hidden title="Remove mineral rings"></button>
+      <div id="tip" hidden></div><div id="busy" role="status">Reading mineral layers…</div>
+    </section>
+    <div class="info">
+      <div id="legend"></div>
+      <div id="groups"></div>
+      <div class="row spread bottom">
+        <div id="caption"></div>
+        <div class="row"><button id="browse"><i data-icon="rows"></i>Records</button><button id="compare"><i data-icon="compare"></i>Compare layers</button></div>
+      </div>
+    </div>
+  </article>
+</main>
+<dialog id="dialog">
+ <div class="row spread dialog-head"><h2 id="heading"></h2><button class="plain" id="close" aria-label="Close"><i data-icon="close"></i></button></div>
+ <section id="content"></section>
+</dialog>
+<div id="message" hidden role="alert"></div>
