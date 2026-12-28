@@ -171,6 +171,68 @@ const tx=E.filter(real,{near:{lon:-100.135,lat:33.708,range:125},source:real.sou
   country:real.countries.indexOf('United States'),k:1,radius:75,require:[malachite]});
 const line=E.scan(real,tx).lists.line[0];
 assert.ok(line&&line.A[0]===malachite&&line.span>80,'Texas example');
+
+// The same centers, sources and mineral sets should reproduce the district at
+// the starting radius without reranking it or changing the parent's filters.
+const radii=[2,5,15,35,75,150],archive=require('./other.json');
+function compareAt(selection,candidate){
+  const {series,sites}=E.compareRadii(real,selection,candidate,radii,archive,candidate.A[0]);
+  const ref=series.find(d=>d.radius===selection.o.radius);
+  assert.equal(ref.fit.type,candidate.type);
+  assert.ok(ref.angle<.001);
+  assert.equal(ref.counts[1]+ref.counts[3],candidate.n);
+  assert.equal(ref.counts[2]+ref.counts[3],candidate.m);
+  assert.equal(ref.counts.slice(0,4).reduce((a,b)=>a+b,0),candidate.available);
+  assert.deepEqual(ref.depth,candidate.depth);
+  assert.equal(new Set(sites.map(p=>p.id)).size,sites.length);
+  assert.ok(sites.every(p=>p.kind!==1||p.tagged));
+  for(const [i,row] of series.entries()){
+    assert.ok(!!row.fit!==!!row.reason);
+    assert.deepEqual(row.counts,row.counts.map((_,k)=>sites.filter(p=>p.d<=row.radius+1e-8&&p.kind===k).length));
+    if(i)assert.ok(row.counts.every((n,k)=>n>=series[i-1].counts[k]));
+  }
+  return series;
+}
+for(const list of Object.values(scan.lists))for(const r of list.slice(0,3))compareAt(mine,r);
+const firstBoundary=scan.lists.boundary[0],summary=series=>series.map(r=>r.radius+' km '+(r.fit?.type||r.reason)+' ('+r.counts.join('/')+')').join(' · ');
+console.log(firstBoundary.place,summary(compareAt(mine,firstBoundary)));
+assert.deepEqual(compareAt(local,utah)[1].audit,check);
+compareAt(E.filter(real,{against:'neighbors'}),vs[0]);
+const texas=compareAt(tx,line);
+assert.equal(texas[5].clipped,true);
+assert.equal(texas[0].reason,'few');
+console.log('Texas',summary(texas));
+const repeated=fixture(first,other);
+repeated.rows.push(record(2,first),record(2,other),record(0,other,1));
+repeated.coords.push(E.inverse(179.999,60,0,0));
+repeated.rows.push(record(10,[0,1]),record(10,[2]));
+const fixed={type:'boundary',lon:179.999,lat:60,A:first,B:other,s:0,u:0,v:1};
+const testSeries=E.compareRadii(repeated,E.filter(repeated,o),fixed,[2,15,35]).series;
+assert.deepEqual(testSeries[1].counts,[0,4,5,1,1],'Coincident reports, mixed sources and short lists');
+assert.equal(testSeries[1].fit.type,'boundary');
+assert.equal(testSeries[2].reason,'close');
+
+// A larger passing circle must add exclusive evidence on each side, stay
+// aligned and remain within the search area before it affects list ordering.
+const expansion=fixture(first,other);
+expansion.coords=expansion.coords.map((_,i)=>E.inverse(fixed.lon,fixed.lat,i%5*3-6,i<5?-2.8:2.8));
+const additionalPoint=(x,y,ids)=>{
+  expansion.rows.push(record(expansion.coords.length,ids));
+  expansion.coords.push(E.inverse(fixed.lon,fixed.lat,x,y));
+};
+const wide=(opts={},candidate=fixed)=>E.widerMatches(expansion,E.filter(expansion,{...o,...opts}),[candidate],[15,35],archive)[0];
+assert.deepEqual(wide(),[],'The same points alone cannot earn a wider match');
+additionalPoint(17,-2.8,first);
+assert.deepEqual(wide(),[],'One-sided growth');
+additionalPoint(17,2.8,other);
+assert.deepEqual(wide(),[35]);
+assert.deepEqual(wide({near:{lon:fixed.lon,lat:fixed.lat,range:25}}),[],'Clipped survey');
+const turned=E.compareRadii(expansion,E.filter(expansion,o),{...fixed,u:1,v:0},[15,35],archive).series[1];
+assert.ok(turned.fit&&turned.angle>89&&!turned.wider);
+const extensions=E.widerMatches(real,mine,scan.lists.boundary,radii,archive);
+assert.ok(extensions.some(list=>list.length>=2));
+console.log('Wider matches',extensions.filter(list=>list.length).length,'of',extensions.length,'boundaries');
+
 const bundle=require('./bundle.cjs');
 assert.throws(()=>bundle(''),/atlas hook/);
 assert.throws(()=>bundle(html+html),/atlas hook/);

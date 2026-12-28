@@ -40,6 +40,10 @@
         <button data-tab="line">Lines <span></span></button>
         <button data-tab="band">Bands <span></span></button>
       </div>
+      <div class="row spread wide-order" hidden>
+        <button id="wider" class="small" aria-pressed="false" aria-describedby="wideStatus">Wider matches first</button>
+        <span id="wideStatus" aria-live="polite"></span>
+      </div>
       <div id="results"></div>
       <div id="summary" aria-live="polite">Reading atlas network…</div>
     </section>
@@ -47,7 +51,10 @@
   <article>
     <div class="row spread title">
       <div><h1 id="place">Mineral layers</h1><p id="where">Opening the atlas records…</p></div>
-      <div class="seg"><button id="local" aria-pressed="true"><i data-icon="locate"></i>District</button><button id="world"><i data-icon="globe"></i>World</button></div>
+      <div class="row district-tools">
+        <button id="radii" aria-haspopup="dialog" disabled>Compare radii</button>
+        <div class="seg"><button id="local" aria-pressed="true"><i data-icon="locate"></i>District</button><button id="world"><i data-icon="globe"></i>World</button></div>
+      </div>
     </div>
     <section id="stage">
       <canvas id="map" aria-label="Interactive map of mineral locations. Select a symbol to see its source records."></canvas>
@@ -76,5 +83,15 @@
 <dialog id="dialog">
  <div class="row spread dialog-head"><h2 id="heading"></h2><button class="plain" id="close" aria-label="Close"><i data-icon="close"></i></button></div>
  <section id="content"></section>
+</dialog>
+<dialog id="scaleDialog" aria-labelledby="scaleHeading">
+ <div class="row spread dialog-head">
+  <h2 id="scaleHeading">Compare radii</h2>
+  <div class="row">
+   <button id="saveScales" disabled><i data-icon="save"></i>Save PNG</button>
+   <button id="closeScales" class="plain" aria-label="Close radius comparison"><i data-icon="close"></i></button>
+  </div>
+ </div>
+ <section id="scaleContent"></section>
 </dialog>
 <div id="message" hidden role="alert"></div>

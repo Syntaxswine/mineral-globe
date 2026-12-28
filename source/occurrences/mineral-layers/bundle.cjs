@@ -20,13 +20,13 @@ module.exports=function bundle(script){
   script=replaceOnce(script,scale,'Math.min(mineralLayers.maxZoom(),zoom*factor)');
   const app=read('app.js'),map=read('map.js'),engine=read('engine.js');
   const worker=['const additional='+read('other.json').trim()+';',engine,read('adapt.js'),read('worker.js')].join('\n');
-  const ui='<style>'+read('theme.css')+'</style>'+read('view.html');
+  const ui='<style>'+read('theme.css')+'\n'+read('radii.css')+'</style>'+read('view.html');
   const scriptBody=[
     'const mineralLayers=(()=>{',
     'const workerSource='+JSON.stringify(worker)+',markup='+JSON.stringify(ui)+';',
     'const globeStyle='+JSON.stringify(read('globe.css'))+';',
     engine,
-    'function explorer(root,host,source){',map,app,'}',
+    'function explorer(root,host,source){',map,read('radii.js'),app,'}',
     read('globe.js'), '})();'
   ].join('\n');
   return replaceOnce(script,"\n"+"mineLayer.followMine()",'\n'+scriptBody+'\nmineLayer.followMine()');

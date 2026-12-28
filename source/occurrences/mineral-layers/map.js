@@ -61,6 +61,21 @@ function makeField(sites,R) {
   c.putImageData(im,0,0);
   return {layer,segs:contourPaths(segs),levels,N};
 }
+const colors=['#adbecf','#62efd5','#ffb269','#fff6d3','#81909f'];
+function drawSite(C,x,y,kind,r,highlight=false) {
+  C.beginPath();
+  if(kind===2){let q=r*1.13;C.moveTo(x,y-q);C.lineTo(x+q,y);C.lineTo(x,y+q);C.lineTo(x-q,y);C.closePath();}
+  else C.arc(x,y,r,0,Math.PI*2);
+  C.lineWidth=kind===0?1.2:1.6;C.strokeStyle=kind===0?colors[0]:'#06141b';
+  C.fillStyle=kind===0?'#122135':colors[kind];C.fill();
+  if(kind===3){
+    C.fillStyle=colors[1];C.fill();
+    C.beginPath();C.arc(x,y,r,-Math.PI/2,Math.PI/2);C.fillStyle=colors[2];C.fill();
+    C.beginPath();C.arc(x,y,r,0,2*Math.PI);
+  }
+  if(kind!==4)C.stroke();
+  if(highlight){C.strokeStyle='white';C.lineWidth=1.6;C.beginPath();C.arc(x,y,r+4,0,Math.PI*2);C.stroke();}
+}
 function mapUI(){
   const canvas=$('map'),C=canvas.getContext('2d'),stage=$('stage'),tip=$('tip');
   let w=0,h=0,k=1,base=1,X0=0,Y0=0,dpr=1,sites=[],field=null,focal=null,geo=null;
@@ -68,7 +83,7 @@ function mapUI(){
   const fingers=new Map();
   const X=x=>w/2+(x-X0)*k,Y=y=>h/2-(y-Y0)*k;
   const visible=(x,y,pad=0)=>x>=-pad&&x<=w+pad&&y>=-pad&&y<=h+pad;
-  const colors=['#adbecf','#62efd5','#ffb269','#fff6d3','#81909f'];
+  const symbol=(...args)=>drawSite(C,...args);
   function line(x,y,a,b,col,width=1,dash=[]){
     C.beginPath();C.moveTo(x,y);C.lineTo(a,b);C.strokeStyle=col;C.lineWidth=width;C.setLineDash(dash);C.stroke();C.setLineDash([]);
   }
@@ -119,20 +134,6 @@ function mapUI(){
     const step=nice((isWorld?66:78)/k);
     for(let x=Math.ceil((X0-w/2/k)/step)*step;X(x)<w;x+=step)line(X(x),0,X(x),h,'#91afcd13');
     for(let y=Math.ceil((Y0-h/2/k)/step)*step;Y(y)>0;y+=step)line(0,Y(y),w,Y(y),'#91afcd13');
-  }
-  function symbol(x,y,kind,r,highlight=false) {
-    C.beginPath();
-    if(kind===2){let q=r*1.13;C.moveTo(x,y-q);C.lineTo(x+q,y);C.lineTo(x,y+q);C.lineTo(x-q,y);C.closePath();}
-    else C.arc(x,y,r,0,Math.PI*2);
-    C.lineWidth=kind===0?1.2:1.6;C.strokeStyle=kind===0?colors[0]:'#06141b';
-    C.fillStyle=kind===0?'#122135':colors[kind];C.fill();
-    if(kind===3){
-      C.fillStyle=colors[1];C.fill();
-      C.beginPath();C.arc(x,y,r,-Math.PI/2,Math.PI/2);C.fillStyle=colors[2];C.fill();
-      C.beginPath();C.arc(x,y,r,0,2*Math.PI);
-    }
-    if(kind!==4)C.stroke();
-    if(highlight){C.strokeStyle='white';C.lineWidth=1.6;C.beginPath();C.arc(x,y,r+4,0,Math.PI*2);C.stroke();}
   }
   function overview(){
     const xy=analysis.xy;

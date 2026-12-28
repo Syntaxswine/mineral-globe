@@ -11,6 +11,14 @@
 
 The default **Two mineral groups** test excludes triplets with two minerals in common. **Group vs. neighbors** includes every other eligible list. **Shared pair + one change** looks specifically for triplets with two terms in common.
 
+## How far does a pattern extend?
+
+Select **Compare radii** in a district to compare 2, 5, 15, 35, 75 and 150 km circles. Each circle keeps the center, source, mineral sets and filters fixed. A regular radius change in the search panel still scans a new grid. Choose a circle to see the result and the reason a fit failed. Select a bar to see that strip on the map. **Save PNG** saves all six maps.
+
+For boundaries, the 14 strips run from group A toward B along the original line between their centers. For lines and bands they follow the original long axis. The bars count distinct locations and the strips at the edges cover less ground. Hatching marks the part excluded by a globe center distance limit. Country and source filters can also affect coverage.
+
+**Wider matches first** reorders the results in the current tab by how many larger circles qualify. Each must pass the geometry test, add at least one exclusive location to each group and stay within 20° of the original direction. A line can become a band and vice versa. A reversed A-to-B split does not qualify. The test skips circles cut by the distance limit and splits that lose support in the additional source field check. Ties retain the original score order. Selecting the button again restores that order. The 20° tolerance is exploratory. These circles overlap and reuse records.
+
 ## Can we isolate a local change?
 
 Keep the defaults and select **Shared pair + one change**. Choose **5 km**. Near Elba, Montana, both groups list quartz and pyrite. One adds chalcocite and the other rhodochrosite. Inspect Poulin Mine (MRDS 10012454) and Silver King Mine (10014477). At Ontario Mine in Utah look for quartz and sphalerite with chalcopyrite or pyrite. Compare Lucky Bill Shaft (10014898) and Park-Utah No. 2 Shaft (10011501). The nearby place names label windows. They cannot assign a set to a particular mine.

@@ -34,35 +34,12 @@ function analyze(o,request){
 }
 function detail(type,index,request){
   const b=analysis.lists[type][index],o=selection.o;
-  const project=E.projector(b.lon,b.lat),points=new Map();
-  for(const r of selection.filtered){
-    if(r.s!==b.s || Math.abs(r.lat-b.lat)>o.radius/E.degree+.0001)continue;
-    const [x,y]=project(r.lon,r.lat);
-    if(Math.hypot(x,y)>o.radius+1e-8)continue;
-    let p=points.get(r.l);
-    if(!p){
-      p={x,y,id:r.l,kind:4,label:titleOf(db.rows[r.i]),entries:[],keys:new Set(),qa:new Set(),qb:new Set()};
-      points.set(r.l,p);
-    }
-    const k=+E.matches(r.ids,b.A)+2*+(!!b.B.length&&E.matches(r.ids,b.B));
-    if(r.ids.length>=o.k && p.kind===4)p.kind=0;
-    if(k){p.kind|=k;p.label=titleOf(db.rows[r.i]);}
-    p.entries.push({...r,k});
-    if(r.ids.length>=o.k)for(const id of r.ids){
-      p.keys.add(id);
-      if(k&1)p.qa.add(id);
-      if(k&2)p.qb.add(id);
-    }
-  }
+  const points=E.districtPoints(db,selection,b,o.radius);
   const left=db.keys.map(()=>0),right=left.slice(),other=left.slice(),totals=[0,0,0,0,0],sites=[];
   for(const p of points.values()){
-    if(b.neighbors&&p.kind===0){
-      p.kind=2;p.qb=p.keys;
-      for(const r of p.entries)if(r.ids.length>=o.k)r.k=2;
-    }
     const {x,y,id,kind,label}=p;
     totals[kind]++;
-    const keys=kind===1?p.qa:kind===2?p.qb:kind===0?p.keys:[];
+    const keys=E.siteKeys(p);
     const column=kind===1?left:kind===2?right:other;
     for(const key of keys)column[key]++;
     sites.push({x,y,id,kind,label,reports:p.entries.length,layers:Array.from(keys)});
@@ -94,6 +71,15 @@ self.onmessage=async ({data:m})=>{
       init(adapt(m.source));
     }else if(m.type==='analyze')analyze(m.opts,m.request);
     else if(m.type==='detail')detail(m.tab,m.index,m.request);
+    else if(m.type==='wider'){
+      postMessage({type:'wider',request:m.request,tab:m.tab,
+        matches:E.widerMatches(db,selection,analysis.lists[m.tab],m.radii,additional)});
+    }
+    else if(m.type==='radii'){
+      const b=analysis.lists[m.tab][m.index];
+      postMessage({type:'radii',request:m.request,tab:m.tab,index:m.index,
+        ...E.compareRadii(db,selection,b,m.radii,additional,m.lens)});
+    }
     else if(m.type==='records')records(m.id,m.local,m.request);
-  }catch(e){postMessage({type:'error',message:e.message,request:m.request});}
+  }catch(e){postMessage({type:'error',action:m.type,tab:m.tab,message:e.message,request:m.request});}
 };

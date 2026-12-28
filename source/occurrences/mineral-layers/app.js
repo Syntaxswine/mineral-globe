@@ -20,7 +20,7 @@ const icons={
   compare:'M3 3v16h16M7 7h10v3H7zM7 13h6v3H7z'
 };
 for(const el of $$('[data-icon]'))el.innerHTML='<svg aria-hidden="true" width="16" height="16" viewBox="0 0 22 22" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="'+icons[el.dataset.icon]+'"/></svg>';
-let meta=null,analysis=null,detail=null,opts={...Minerals.settings},tab='boundary',index=0,isWorld=false;
+let meta=null,analysis=null,detail=null,wider=null,opts={...Minerals.settings},tab='boundary',index=0,isWorld=false;
 let job,request=0,recordId=null,fromList=false,layerCounts=[],timer,focusKind=null,working=true,lens=null;
 const viewer=mapUI();
 function message(s){clearTimeout(timer);$('message').hidden=false;$('message').textContent=s;timer=setTimeout(()=>$('message').hidden=true,4800);}
@@ -44,7 +44,8 @@ function setBusy(text){
   $('stage').setAttribute('aria-busy',String(working));
   for(const id of ['save','local','world','compare','browse','minerals'])$(id).disabled=working;
   $('local').disabled=working||!current();
-  $('project').disabled=working||isWorld||!current()||!detail;
+  $('radii').disabled=$('project').disabled=working||isWorld||!current()||!detail;
+  $('wider').disabled=working||!!(wider&&!wider.matches);
   $('selected').disabled=working||!meta?.keys.includes(host.mineral());
 }
 function options(el,labels,placeholder,subset=labels.map((_,i)=>i)){
@@ -66,6 +67,7 @@ function controls(){
 function run(){
   if(!meta)return;
   controls();recordId=null;detail=null;analysis=null;index=0;
+  wider=null;$('wider').parentElement.hidden=true;
   $('results').innerHTML='';$('summary').textContent='Comparing mineral records…';
   for(const btn of $$('[data-tab]'))btn.querySelector('span').textContent='';
   setBusy('Searching for groups and alignments…');
@@ -86,10 +88,12 @@ function renderList(){
     btn.querySelector('span').textContent=n;
     btn.title='Showing up to 75 ranked candidates';
   }
-  $('results').innerHTML=analysis.lists[tab].map((r,i)=>{
+  const ranked=orderByRadius(analysis.lists[tab]);
+  $('results').innerHTML=ranked.map(({r,i,more})=>{
     const a=esc(idsToName(r.A)),b=r.type==='boundary'?symbolHTML(2)+esc(groupB(r)):fmt(r.n)+' sites · '+distance(r.span)+' long';
+    const matches=more.length?'<span class="wider-match">Also fits at '+more.join(', ')+' km</span>':'';
     return '<button type="button" class="result" data-index="'+i+'" aria-pressed="'+(i===index)+'" title="'+esc(locationName(r)+' · '+latlon(r.lon,r.lat))+'">'+thumb(r)+
-      '<span class="data"><b>'+esc(districtLabel(r))+'</b><span class="item">'+symbolHTML(1)+a+'</span><span class="item">'+b+'</span></span></button>';
+      '<span class="data"><b>'+esc(districtLabel(r))+'</b><span class="item">'+symbolHTML(1)+a+'</span><span class="item">'+b+'</span>'+matches+'</span></button>';
   }).join('')||'<p class="no-data">No '+typeName[tab].toLowerCase()+' passed these filters. Try a larger search radius, fewer minerals or All records. You can still explore individual reports on the map.</p>';
   $('results').scrollTop=0;
   $('summary').textContent=fmt(analysis.matched)+' '+plural(analysis.matched,'record')+' · '+fmt(analysis.xy.length/3)+' locations · '+layerCounts.filter(n=>n).length+' of '+meta.labels.length+' layers';
@@ -100,10 +104,10 @@ function select(t,i,scroll=false){
   const change=t!==tab;
   tab=t;index=i;recordId=null;detail=null;
   if(change)renderList();
-  $$('.result').forEach((el,j)=>press(el,j===i));
+  $$('.result').forEach(el=>press(el,+el.dataset.index===i));
   if(!current())return world();
   if(scroll||isWorld){
-    const el=$$('.result')[index];
+    const el=root.querySelector('.result[data-index="'+index+'"]');
     if(el)$('results').scrollTop=el.offsetTop-$$('.result')[0].offsetTop;
   }
   isWorld=false;
@@ -112,7 +116,7 @@ function select(t,i,scroll=false){
 }
 function mode(){
   press($('world'),isWorld);press($('local'),!isWorld);
-  $('compare').hidden=$('browse').hidden=isWorld;
+  $('radii').hidden=$('compare').hidden=$('browse').hidden=isWorld;
   $('groups').hidden=isWorld;
   $('place').title=$('place').textContent;$('where').title=$('where').textContent;
   focusKind=null;lens=null;$('lens').hidden=true;
@@ -328,6 +332,8 @@ function method(){
     '<h3>Boundaries</h3><p>By default two mineral groups can share at most half their minerals. The shared pair test looks for triplets with exactly two minerals in common. It checks equivalent triplets at the same positions. One mineral differs in the listing. Missing observations, host rock or unequal sampling can all produce this pattern. Compare layers repeats the spatial test by longest qualifying list length per exclusive position. A surviving split retains the same general direction within 90°. This check is exploratory and uses the same observations. In Group vs. neighbors, B includes all other locations with at least one list as long as the selected group size. The neighbors can have different mineral lists from one another. Each needs the selected minimum of separate locations after removing overlaps. At least 76% of each group must be on its own side of the midpoint between group centers. The closest pair must be within 40% of the radius. At least two points per side must have a neighbor in the other group within 55% of the radius.</p>'+
     '<p>The colored clouds use the exclusive points. A dashed line follows equal smoothed densities where at least two nearby points from each group support it. A split circle belongs to both groups. Other detailed records have open circles. Small gray dots list too few minerals for this test.</p>'+
     '<h3>Lines and bands</h3><p>A fitted axis runs along the direction of largest spread. Width is the full crosswise range. Lines are at most one eighth as wide as they are long. Bands are wider, up to one third. Long gaps break a candidate. Select a group card to highlight its locations. Its small text shows the largest difference in frequency for a mineral outside the defining sets. Compare layers lets you select a different mineral.</p>'+
+    '<h3>Compare radii</h3><p>Each circle keeps the district center, source, mineral sets and filters fixed. A chart counts locations in 14 strips along the original axis or across the original split. The outer strips cover less ground. Counts measure reports at distinct coordinates and are not adjusted for area. Select a strip to locate it on the map. Hatching shows where the globe distance filter cuts through the circle.</p>'+
+    '<p>Wider matches first orders the current results by how many larger circles pass the geometry tests, gain at least one exclusive location per group and stay within 20° of the original direction. A line can widen to a band or a band can narrow to a line. Boundary direction runs from A to B. Circles clipped by the distance filter and splits that lose support in the additional source field check are excluded. The 20° limit is exploratory. Larger circles reuse the original records, so repeated fits are not independent evidence.</p>'+
     '<h3>Interpretation</h3><p>These are visual leads. Record density, survey boundaries, repeated reports and missing mineral lists can produce a pattern. A gap supplies no evidence of absence. Mineral roles do not prove production. District names use a nearby recorded locality. The globe may use generalized background imagery.</p>'+
     '<h3>Globe sources</h3><table><thead><tr><th>Source</th><th>All</th><th>Mine-linked</th></tr></thead><tbody>'+sources+'</tbody></table>'+
     '<p>The globe and this analysis share the same association records. Search distance is measured from the globe center when you set a limit. The Texas shortcut uses a fixed center near the original example. Source links use the internet.</p>'+
@@ -392,6 +398,7 @@ function setup(){
     viewer.highlight(focusKind);
   };
   $('local').onclick=()=>select(tab,index,true);
+  setupRadii();
   $('world').onclick=world;
   $('reset').onclick=()=>{opts={...Minerals.settings};tab='boundary';isWorld=false;$('more').open=false;run();};
   $('texas').onclick=()=>{
@@ -413,6 +420,17 @@ function setup(){
 function loaded(m){
   if(m.request!=null&&m.request!==request)return;
   if(m.type==='ready'){meta=m.meta;setup();}
+  if(m.type==='wider'||m.action==='wider'){
+    if(wider?.tab!==m.tab||m.tab!==tab)return;
+    if(m.type==='error'){wider=null;message('Could not check wider matches. '+m.message);}
+    else wider.matches=m.matches;
+    renderList();return;
+  }
+  if(m.type==='error'&&m.action==='radii'){
+    $('scaleContent').textContent='Could not compare radii. '+m.message;
+    return;
+  }
+  if(m.type==='radii'&&m.index===index&&m.tab===tab&&$('scaleDialog').open)renderRadii(m);
   if(m.type==='error')failed(m.message);
   if(m.type==='analysis'){
     analysis=m;layerCounts=m.counts;
@@ -451,6 +469,7 @@ return {
     disposed=true;
     job?.terminate();
     earth.onload=null;viewer.dispose();clearTimeout(timer);
+    if($('scaleDialog').open)$('scaleDialog').close();
     if(dialog.open)dialog.close();
   }
 };

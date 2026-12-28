@@ -120,7 +120,13 @@ const Minerals = (() => {
     for(const p of points){x+=p.x;y+=p.y;}
     return [x/points.length,y/points.length];
   }
-  function trend(pts,R) {
+  // A fixed-radius review needs to distinguish too little evidence from a
+  // failed geometry test. The ranking pass does not allocate these reports.
+  function reject(report,reason){
+    if(report)report.reason=reason;
+    return null;
+  }
+  function trend(pts,R,report) {
     const [x,y]=center(pts);
     let xx=0,xy=0,yy=0;
     for(const p of pts){xx+=(p.x-x)**2;xy+=(p.x-x)*(p.y-y);yy+=(p.y-y)**2;}
@@ -134,13 +140,14 @@ const Minerals = (() => {
     }
     along.sort((a,b)=>a-b);
     const lo=along[0],hi=along[along.length-1],span=hi-lo,width=right-left,rms=sqrt(sq/pts.length);
-    if(span<.45*R || width>span/3) return null;
+    if(span<.45*R)return reject(report,'short');
+    if(width>span/3)return reject(report,'wide');
     let maxGap=0,steps=0;
     for(let i=1;i<along.length;i++){
       const delta=along[i]-along[i-1];
       maxGap=max(maxGap,delta);steps+=delta*delta;
     }
-    if(maxGap>min(.44*span,.72*R))return null;
+    if(maxGap>min(.44*span,.72*R))return reject(report,'gap');
     const type=width<=span/8?'line':'band';
     const balance=span/sqrt(steps*(pts.length-1));
     const score=sqrt(pts.length)*(span/R)*balance/(1+4*rms/span);
@@ -148,17 +155,18 @@ const Minerals = (() => {
   }
   // This is a contrast in records, not a geological contact. Shared positions
   // are displayed separately and never credited to either exclusive population.
-  function contrast(A,B,R,minimum,available){
+  function contrast(A,B,R,minimum,available,report){
     const a=A.points.filter(p=>!B.has.has(p.l)),b=B.points.filter(p=>!A.has.has(p.l));
     const n=a.length,m=b.length,both=A.points.length-n;
-    if(min(n,m)<minimum || both>.4*min(n,m)) return;
+    if(min(n,m)<minimum)return reject(report,'few');
+    if(both>.4*min(n,m))return reject(report,'overlap');
     const [ax,ay]=center(a),[bx,by]=center(b);
     const dist=hypot(bx-ax,by-ay);
-    if(dist<.15*R) return;
+    if(dist<.15*R)return reject(report,'close');
     const u=(bx-ax)/dist,v=(by-ay)/dist,x=(bx+ax)/2,y=(by+ay)/2;
     const side=p=>(p.x-x)*u+(p.y-y)*v;
     const na=a.filter(p=>side(p)<0).length,nb=b.filter(p=>side(p)>0).length;
-    if(min(na/n,nb/m)<.76)return;
+    if(min(na/n,nb/m)<.76)return reject(report,'mixed');
     let nearest=Infinity,touchA=0;
     const touchB=new Set();
     for(const p of a){
@@ -171,7 +179,7 @@ const Minerals = (() => {
       if(contact)touchA++;
     }
     nearest=sqrt(nearest);
-    if(nearest>.4*R || min(touchA,touchB.size)<2)return;
+    if(nearest>.4*R || min(touchA,touchB.size)<2)return reject(report,'apart');
     const clean=(na/n+nb/m)/2;
     const coverage=(n+m)/available;
     const local=min(touchA/n,touchB.size/m);
@@ -361,6 +369,85 @@ const Minerals = (() => {
     }
     return {lists,tested,active,compared};
   }
-  return {settings,filter,scan,auditRole,projector,inverse,trend,contrast,groups,windows,locate,matches,degree,wrap};
+  // A position votes only once. Classify records individually before folding
+  // coincident positions, just as in the original district search.
+  function districtPoints(db,selection,b,R){
+    const o=selection.o;
+    const titleOf=raw=>raw[1] && raw[1].toLowerCase()!=='unknown'?raw[1]:db.sources[raw[3]]+' '+raw[4];
+    const project=projector(b.lon,b.lat),points=new Map();
+    for(const r of selection.filtered){
+      if(r.s!==b.s || Math.abs(r.lat-b.lat)>R/degree+.0001)continue;
+      const [x,y]=project(r.lon,r.lat);
+      const d=hypot(x,y);
+      if(d>R+1e-8)continue;
+      let p=points.get(r.l);
+      if(!p){
+        p={x,y,d,l:r.l,id:r.l,kind:4,label:titleOf(db.rows[r.i]),entries:[],keys:new Set(),qa:new Set(),qb:new Set()};
+        points.set(r.l,p);
+      }
+      const k=+matches(r.ids,b.A)+2*+(!!b.B.length&&matches(r.ids,b.B));
+      if(r.ids.length>=o.k && p.kind===4)p.kind=0;
+      if(k){p.kind|=k;p.label=titleOf(db.rows[r.i]);}
+      p.entries.push({...r,k});
+      if(r.ids.length>=o.k)for(const id of r.ids){
+        p.keys.add(id);
+        if(k&1)p.qa.add(id);
+        if(k&2)p.qb.add(id);
+      }
+    }
+    if(b.neighbors)for(const p of points.values()){
+      if(p.kind===0){
+        p.kind=2;p.qb=p.keys;
+        for(const r of p.entries)if(r.ids.length>=o.k)r.k=2;
+      }
+    }
+    return points;
+  }
+  function siteKeys(p){
+    return p.kind===1?p.qa:p.kind===2?p.qb:p.kind===0?p.keys:new Set();
+  }
+  // Keep the selected center and exact mineral sets. A new global search at
+  // another radius would change the grid, the shortlist and the winning sets.
+  function compareRadii(db,selection,b,radii,archive,lens=null){
+    const {o}=selection,boundary=b.type==='boundary';
+    const positions=[...districtPoints(db,selection,b,max(...radii)).values()];
+    const offset=o.near?hypot(...projector(b.lon,b.lat)(o.near.lon,o.near.lat)):0;
+    const sites=positions.map(p=>({x:p.x,y:p.y,d:p.d,kind:p.kind,id:p.id,tagged:lens!==null&&siteKeys(p).has(lens)}));
+    const series=radii.map(radius=>{
+      const points=positions.filter(p=>p.d<=radius+1e-8),counts=[0,0,0,0,0];
+      for(const p of points)counts[p.kind]++;
+      const group=(ids,bit)=>{
+        const members=points.filter(p=>p.kind&bit).sort((a,b)=>a.l-b.l);
+        return {ids,points:members,has:new Set(members.map(p=>p.l))};
+      };
+      const a=group(b.A,1),other=boundary?group(b.B,2):null;
+      const result={radius,counts,clipped:!!o.near&&offset+radius>o.near.range+1e-8};
+      const fit=boundary?contrast(a,other,radius,o.minimum,points.length-counts[4],result):
+        counts[1]<o.minimum?reject(result,'few'):trend(a.points,radius,result);
+      if(!fit)return result;
+      result.fit=fit;
+      const dot=fit.u*b.u+fit.v*b.v;
+      result.angle=Math.acos(min(1,max(-1,boundary?dot:abs(dot))))/rad;
+      if(b.core){
+        const map=new Map();
+        for(const p of points)if(p.kind!==4)map.set(p.l,{...p,records:p.entries.filter(r=>r.ids.length>=o.k)});
+        result.depth=depthCheck(fit,{...o,radius},a,other,b.core,map).depth;
+        result.audit=auditRole(db,points.flatMap(p=>p.entries),{...b,...fit},o,archive);
+      }
+      return result;
+    });
+    // A repeated fit with identical observations is not an extension. Require
+    // added exclusive positions in every group, and keep direction meaningful.
+    const original=series.find(r=>r.radius===o.radius);
+    for(const r of series)r.wider=!!(original?.fit&&!original.audit?.fails&&
+      r.radius>o.radius&&r.fit&&!r.clipped&&!r.audit?.fails&&r.angle<=20&&
+      r.counts[1]>original.counts[1]&&(!boundary||r.counts[2]>original.counts[2]));
+    return {sites,series};
+  }
+  function widerMatches(db,selection,candidates,radii,archive){
+    const larger=radii.filter(r=>r>=selection.o.radius);
+    return candidates.map(b=>compareRadii(db,selection,b,larger,archive).series.filter(r=>r.wider).map(r=>r.radius));
+  }
+  return {settings,filter,scan,districtPoints,siteKeys,compareRadii,widerMatches,auditRole,projector,inverse,trend,contrast,groups,windows,locate,matches,degree,wrap};
 })();
 if(typeof module!=='undefined')module.exports=Minerals;
