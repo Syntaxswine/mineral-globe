@@ -1,0 +1,5 @@
+﻿site,longitude,latitude,sample,s1,sample_longitude,sample_latitude,separation_m,source
+KDM-1,25.4702778,-21.5097222,AK6-S,9,25.4722,-21.5008,1007.8,https://pmc-oa-opendata.s3.amazonaws.com/PMC11972409.1/41467_2025_58625_MOESM4_ESM.xlsx
+AFR-ZWE056,29.915457,-20.535175,Murowa M3,10,30.5,-20.4167,62379.3,https://pmc-oa-opendata.s3.amazonaws.com/PMC11972409.1/41467_2025_58625_MOESM4_ESM.xlsx
+AFR-SLE007,-10.972282,8.630936,DZA-002 391.85,12,-10.9501,8.64228,2745.0,https://pmc-oa-opendata.s3.amazonaws.com/PMC11972409.1/41467_2025_58625_MOESM4_ESM.xlsx
+RFD-8542,112.317,66.4343,UV-1,19,112.314,66.455,2312.2,https://pmc-oa-opendata.s3.amazonaws.com/PMC11972409.1/41467_2025_58625_MOESM4_ESM.xlsx

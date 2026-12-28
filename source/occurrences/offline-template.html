@@ -36,6 +36,8 @@ const button=document.getElementById('save'),bar=document.getElementById('bar'),
 button.onclick=async()=>{
  button.disabled=true
  bar.value=0
+ // Other files from a failed attempt can finish during a retry.
+ let acceptingProgress=true
  try{
   if(location.protocol==='file:')throw Error('Visit the online download page, or use the checkout instructions below.')
   info.textContent='Reading release details…'
@@ -43,7 +45,7 @@ button.onclick=async()=>{
   if(!response.ok)throw Error('Cannot read release details.')
   const manifest=await response.json()
   bar.max=manifest.mine_parts.length+2
-  const update=()=>{bar.value++;info.textContent='Checked '+bar.value+' of '+(bar.max-1)+' files…'}
+  const update=()=>{if(!acceptingProgress)return;bar.value++;info.textContent='Checked '+bar.value+' of '+(bar.max-1)+' files…'}
   const html=new TextDecoder().decode(await checked('index.html',manifest.archive_sha256))
   update()
   const parts=await Promise.all(manifest.mine_parts.map(async(spec,i)=>{
@@ -63,7 +65,8 @@ button.onclick=async()=>{
   info.replaceChildren('Checked all files. Open Lithos.html from your downloads. ',a)
   a.click()
  }catch(e){
-  info.textContent=e.message+' Reload this page and try again.'
+  acceptingProgress=false
+  info.textContent=/retry|try again/i.test(e.message)?e.message:e.message+' Reload this page and try again.'
   button.disabled=false
  }
 }

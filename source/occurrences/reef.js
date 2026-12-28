@@ -112,7 +112,7 @@ const reefView=(()=>{
    (review?btn('links',review.facility+(review.placed?' · linked':' · possible only')):'')+'</p>'
  }
  function open(key,focus){
-  display(titles[key],'<div class="mineDirectory atlasAudit" data-reef="'+key+'" style="overflow-wrap:anywhere"><nav>'+nav(key)+'</nav>'+
+  display(titles[key],'<div class="mineDirectory atlasAudit" data-reef="'+key+'" style="overflow-wrap:anywhere"><nav>'+pipesView.start+nav(key)+'</nav>'+
    ({udu,diamond,gases,audit,links})[key](focus)+'<p>'+csv('sources','Source fingerprints')+' · '+link(repo+'.md','Methods and limits')+'</p></div>')
  }
  function navigate(key){

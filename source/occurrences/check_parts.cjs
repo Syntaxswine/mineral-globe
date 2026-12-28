@@ -59,6 +59,40 @@ const names=manifest.mine_parts.map(p=>p.file)
   await check(/Bukuka · 2019 study box II/)
   assert.match(await record.innerText(),/28,865/)
   assert.match(await record.innerText(),/305670/)
+  async function pipes(){
+   const root=page.locator('#modalBody [data-pipes]')
+   const enter=key=>page.locator('[data-pipes="'+key+'"]').waitFor({timeout:15000})
+   const turn=async key=>{
+    await root.locator('[data-pipes-view="'+key+'"]').first().click()
+    await enter(key.split('/')[0])
+   }
+   await go('mine/DIA-1008')
+   await record.locator('[data-pipes-view="fields/1009"]').first().click({timeout:18000})
+   await enter('fields')
+   assert.match(await root.locator('[data-pipes-selected]').innerText(),/Usongo/)
+   await root.locator('[data-query]').fill('TZ011DIA')
+   assert.match(await root.locator('[data-tally]').innerText(),/2 records · 2 mapped/)
+   assert.match(await root.locator('[data-results]').innerText(),/Usongo[\s\S]*Uduhe/)
+   await turn('siberia')
+   await root.locator('[data-outcome]').selectOption('prior')
+   assert.match(await root.locator('[data-tally]').innerText(),/198 records/)
+   await turn('siberia/8542')
+   await root.locator('[data-pipes-selected]').getByText(/Удачная/).first().waitFor()
+   await turn('fluids')
+   assert.match(await root.innerText(),/1285[\s\S]*1388[\s\S]*Decrepitation/)
+   await turn('phases')
+   assert.match(await root.innerText(),/72030[\s\S]*61333/)
+   assert.equal(await root.locator('details').count(),18)
+   await turn('links')
+   assert.match(await root.innerText(),/Murowa[\s\S]*Koidu/)
+   await turn('karowe')
+   assert.equal(await root.locator('svg circle').count(),19)
+   const plan=await root.locator('svg').boundingBox()
+   assert.ok(plan.width>=250&&plan.height>plan.width)
+   assert.ok(await root.evaluate(t=>t.scrollWidth<=t.clientWidth+1))
+   await root.locator('[data-arctic-mine="KDM-1"]').click()
+   await record.locator('[data-pipes-view="karowe"]').first().waitFor({timeout:15000})
+  }
   async function reef(){
    const root=page.locator('#modalBody [data-reef]')
    const enter=async key=>page.locator('[data-reef="'+key+'"]').waitFor({timeout:10000})
@@ -194,6 +228,7 @@ const names=manifest.mine_parts.map(p=>p.file)
   await record.locator('[data-section-open=bukuka]').click()
   await fieldNotes()
   await cabinet()
+  await pipes()
   await reef()
   await go('mine/GL-4')
   const lab=page.locator('#record [data-arctic-lab]')
@@ -221,7 +256,7 @@ const names=manifest.mine_parts.map(p=>p.file)
   console.log('Archive, Nalunaq, original fields, exceptions and history verified')
   await go('maus')
   await page.locator('#mineKind').waitFor()
-  for(const [name,total]of [['waterPilot','11,184'],['waterHalf','12'],['waterNone','2,759'],['waterUnknown','15,738']]){
+  for(const [name,total]of [['waterPilot','11,184'],['waterHalf','12'],['waterNone','2,759'],['waterUnknown','15,737']]){
    await page.selectOption('#mineKind',name)
    assert.ok((await page.locator('#mineTotal').innerText()).startsWith(total+' land footprints'),name)
   }
@@ -229,10 +264,32 @@ const names=manifest.mine_parts.map(p=>p.file)
   console.log('Lazy loading, study links and water filters verified')
   await page.goto(base+'offline.html')
   if(!live){
+   // Force the valid parts to complete after the corrupt part rejects.
+   await page.evaluate(()=>{
+    const read=window.readBlock
+    const gate=new Promise(done=>window.releaseValid=done)
+    window.delayed=[]
+    window.readBlock=async spec=>{
+     if(spec.file==='Vugg-index-002.js')return read(spec)
+     const pending=read(spec).then(async data=>{await gate;return data})
+     window.delayed.push(pending)
+     return pending
+    }
+    window.finishValid=async()=>{
+     window.readBlock=read
+     window.releaseValid()
+     await Promise.all(window.delayed)
+     await new Promise(resolve=>setTimeout(resolve,0))
+     return window.delayed.length
+    }
+   })
    damage=true
    await page.click('#save')
    await page.locator('#message').filter({hasText:'differs from this edition'}).waitFor()
    assert.equal(await page.locator('#save').isDisabled(),false)
+   assert.equal(await page.evaluate(()=>window.finishValid()),names.length-1)
+   assert.match(await page.locator('#message').innerText(),/Vugg-index-002\.js differs from this edition/)
+   assert.equal(await page.locator('#bar').evaluate(el=>el.value),1)
    damage=false
   }
   const [grab]=await Promise.all([page.waitForEvent('download',{timeout:150000}),page.click('#save')])
@@ -258,6 +315,7 @@ const names=manifest.mine_parts.map(p=>p.file)
    await go('field-notes/bukuka')
    await fieldNotes()
   await cabinet()
+  await pipes()
   await reef()
    assert.equal(requests.length,0)
   }finally{await grab.delete();fs.rmSync(copy,{force:true})}

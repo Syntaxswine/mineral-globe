@@ -16,6 +16,13 @@
 !/Vugg-Reef.md
 !/Vugg-Reef-*.csv
 !/Vugg-Reef.json
+!/source/occurrences/pipe_sites.py
+!/source/occurrences/pipe_study.py
+!/source/occurrences/pipes.js
+!/source/occurrences/check_pipes.py
+!/Vugg-Pipes.md
+!/Vugg-Pipes-*.csv
+!/Vugg-Pipes.json
 !/source/occurrences/cabinet.py
 !/source/occurrences/cabinet.js
 !/source/occurrences/check_cabinet.py

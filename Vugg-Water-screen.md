@@ -55,11 +55,13 @@ In [Maus 2019](https://syntaxswine.github.io/mineral-globe/#maus), open the evid
 | Screen | Outlines |
 | --- | ---: |
 | Screened polygons | 11,184 |
-| Of those, no inventory position and no tested Tang & Werner intersection | 5,536 |
-| Unmatched with 25 or more valid centres | 5,086 |
+| Of those, no inventory position and no tested Tang & Werner intersection | 5,535 |
+| Unmatched with 25 or more valid centres | 5,085 |
 | Of those, at least half the centres reach 50% water occurrence | 12 |
-| Of those 5,086, no positive occurrence value | 2,759 |
-| Unmatched under 25 centres or beyond the pilot | 15,738 |
+| Of those 5,085, no positive occurrence value | 2,759 |
+| Unmatched under 25 centres or beyond the pilot | 15,737 |
+
+Two [DIADATA references](Vugg-Pipes.md), DIA-0635 and DIA-0651, now fall inside MV-42490 in Guyana. It leaves the unmatched set. The original 13,487 valid centres include 935 with a positive water value and 463 reaching 50% occurrence. The screen describes the polygon as a whole. No individual excavation is identified as flooded.
 
 Read [cell counts](Vugg-Water-screen.csv) in nominal 0.00025° grid coordinates, with zero-based pixel offsets. Exclude values above 100 and keep zero distinct from missing. Use strict interior membership, including holes. Percentages describe the share of valid **cell centres** above a threshold. The three thresholds overlap. Neither surface area nor contemporaneous pond boundaries follow from these numbers. Salt crust, ice, turbid water, ephemeral channels and short-lived flooding can complicate interpretation. Zero recorded occurrence cannot prove dry conditions.
 

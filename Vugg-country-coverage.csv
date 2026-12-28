@@ -4,14 +4,14 @@ AL,Albania,Albania,47,0,MRDS 25 · EUR 22,Multiple inventories,country-list,47,1
 DZ,Algeria,Algeria,153,0,MRDS 87 · AFR 57 · GIO 6 · PH 3,Multiple inventories,country-list,148,48,50,5,43
 AS,American Samoa,American Samoa,1,0,ASQ 1,Single inventory,country-list,1,0,0,0,0
 AD,Andorra,Andorra,1,1,GAZ 1,Single inventory,country-list,1,0,0,0,0
-AO,Angola,Angola,15,0,AFR 8 · MRDS 5 · PH 1 · GIO 1,Multiple inventories,country-list,15,26,26,4,22
+AO,Angola,Angola,20,0,AFR 8 · DIA 5 · MRDS 5 · PH 1 · GIO 1,Multiple inventories,country-list,20,26,26,4,22
 AI,Anguilla,Anguilla,1,0,ISP 1,Single inventory,country-list,1,0,0,0,0
 AQ,Antarctica,Antarctica,11,0,AQP 11,Single inventory,country-list,10,0,0,0,0
 AG,Antigua and Barbuda,Antigua and Barbuda,1,0,MRDS 1,Single inventory,country-list,1,0,0,0,0
 AR,Argentina,Argentina,1069,0,MRDS 1022 · LMF 21 · LAC 14 · WU 10 · PH 1 · GCO 1,Multiple inventories,country-list,1057,35,48,0,35
 AM,Armenia,Armenia,23,0,NEU 12 · MRDS 7 · WQC 4,Multiple inventories,country-list,22,7,14,0,7
 AW,Aruba,Aruba,23,16,AWM 23,Single inventory,country-list,21,0,0,0,0
-AU,Australia,Australia,77040,614,WA 21746 · VIC 17116 · QLD 16287 · NSW 9177 · TAS 5651 · SA 5411 · MRDS 543 · GA 483 · ASI 232 · WU 183 · GCO 130 · GIO 75 · PH 5 · WQC 1,Multiple inventories,country-list,76750,166,245,8,158
+AU,Australia,Australia,77074,614,WA 21746 · VIC 17116 · QLD 16287 · NSW 9177 · TAS 5651 · SA 5411 · MRDS 543 · GA 483 · ASI 232 · WU 183 · GCO 130 · GIO 75 · DIA 34 · PH 5 · WQC 1,Multiple inventories,country-list,76784,166,245,8,158
 AT,Austria,Austria,41,0,EUR 22 · MRDS 18 · GIO 1,Multiple inventories,country-list,61,42,45,1,41
 AZ,Azerbaijan,Azerbaijan,28,0,NEU 24 · MRDS 3 · GIO 1,Multiple inventories,country-list,29,9,16,0,9
 BS,Bahamas,"Bahamas, The",2,0,MRDS 2,Single inventory,country-list,1,0,0,0,0
@@ -27,9 +27,9 @@ BT,Bhutan,Bhutan,241,5,BMA 71 · BTQ 66 · QIN 50 · BTM 29 · IPP 19 · GCO 3 �
 BO,"Bolivia, Plurinational State of",Bolivia,1166,0,MRDS 1095 · LMF 52 · LAC 15 · WU 2 · PH 1 · GIO 1,Multiple inventories,country-list,1163,53,84,0,53
 BQ,"Bonaire, Sint Eustatius and Saba","Bonaire, Sint Eustatius and Saba",3,0,ISP 3,Single inventory,country-list,2,0,0,0,0
 BA,Bosnia and Herzegovina,Bosnia and Herzegovina,48,0,MRDS 16 · EUR 15 · GCO 14 · GIO 2 · WU 1,Multiple inventories,country-list,49,7,10,0,7
-BW,Botswana,Botswana,37,0,AFR 17 · MRDS 15 · GCO 3 · GIO 1 · WQC 1,Multiple inventories,country-list,37,13,15,4,9
+BW,Botswana,Botswana,40,0,AFR 17 · MRDS 15 · GCO 3 · DIA 2 · GIO 1 · WQC 1 · KDM 1,Multiple inventories,country-list,40,13,15,5,8
 BV,Bouvet Island,,0,0,,No rows,country-list,0,0,0,0,0
-BR,Brazil,Brazil,10175,6,SGB 8596 · MRDS 1255 · LAC 102 · LMF 96 · WU 52 · GIO 52 · PH 9 · GCO 8 · WQC 5,Multiple inventories,country-list,10133,103,109,7,96
+BR,Brazil,Brazil,10308,6,SGB 8596 · MRDS 1255 · DIA 133 · LAC 102 · LMF 96 · WU 52 · GIO 52 · PH 9 · GCO 8 · WQC 5,Multiple inventories,country-list,10266,103,109,7,96
 IO,British Indian Ocean Territory,British Indian Ocean Territory,1,0,IOR 1,Single inventory,country-list,0,0,0,0,0
 BN,Brunei Darussalam,Brunei Darussalam,1,0,BNC 1,Single inventory,country-list,1,0,0,0,0
 BG,Bulgaria,Bulgaria,57,0,EUR 29 · MRDS 19 · GCO 9,Multiple inventories,country-list,57,21,33,0,21
@@ -38,18 +38,18 @@ BI,Burundi,Burundi,28,0,AFR 28,Single inventory,country-list,27,41,45,0,41
 CV,Cabo Verde,Cabo Verde,2,0,AFR 2,Single inventory,country-list,2,4,4,0,4
 KH,Cambodia,Cambodia,38,0,MRDS 16 · ASI 9 · SWA 8 · GIO 3 · GCO 2,Multiple inventories,country-list,38,23,24,2,21
 CM,Cameroon,Cameroon,6,0,MRDS 3 · AFR 2 · GIO 1,Multiple inventories,country-list,6,7,11,0,7
-CA,Canada,Canada,3192,0,QCQ 1169 · MRDS 744 · QCN 431 · QCM 346 · NSM 186 · CAN 176 · WU 58 · LAC 52 · GCO 24 · GIO 6,Multiple inventories,country-list,3140,150,178,6,144
+CA,Canada,Canada,3194,0,QCQ 1169 · MRDS 744 · QCN 431 · QCM 346 · NSM 186 · CAN 176 · WU 58 · LAC 52 · GCO 24 · GIO 6 · DIA 2,Multiple inventories,country-list,3142,150,178,6,144
 KY,Cayman Islands,Cayman Islands,11,11,KYQ 11,Single inventory,country-list,11,0,0,0,0
-CF,Central African Republic,Central African Republic,360,0,CAF 360,Single inventory,country-list,360,1,3,0,1
+CF,Central African Republic,Central African Republic,369,0,CAF 360 · DIA 9,Multiple inventories,country-list,369,1,3,0,1
 TD,Chad,Chad,2,0,AFR 2,Single inventory,country-list,2,14,14,0,14
 CL,Chile,Chile,14885,0,CLM 11234 · MRDS 3424 · LMF 150 · WU 35 · LAC 31 · GIO 5 · WQC 4 · PH 1 · GCO 1,Multiple inventories,country-list,14854,91,129,3,88
-CN,China,China,3785,4,GCO 2180 · CNP 546 · MRDS 428 · WQC 274 · GIO 167 · QIN 65 · ASI 51 · WU 37 · PH 29 · NEA 8,Multiple inventories,country-list,3801,349,391,59,290
+CN,China,China,3787,4,GCO 2180 · CNP 546 · MRDS 428 · WQC 274 · GIO 167 · QIN 65 · ASI 51 · WU 37 · PH 29 · NEA 8 · DIA 2,Multiple inventories,country-list,3803,349,391,59,290
 CX,Christmas Island,Christmas Island,2,0,CX 2,Single inventory,country-list,3,0,0,0,0
 CC,Cocos (Keeling) Islands,Cocos (Keeling) Islands,1,0,CKI 1,Single inventory,country-list,0,0,0,0,0
 CO,Colombia,Colombia,739,0,MRDS 654 · LMF 32 · GCO 18 · LAC 17 · WQC 8 · WU 4 · PH 4 · GIO 2,Multiple inventories,country-list,739,17,20,1,16
 KM,Comoros,Comoros,3,0,ARE 3,Single inventory,country-list,2,0,0,0,0
 CG,Congo,Congo (Brazzaville),4,0,MRDS 2 · AFR 1 · GIO 1,Multiple inventories,country-list,4,15,23,0,15
-CD,"Congo, The Democratic Republic of the",Congo (Kinshasa),3569,4,COD 3468 · AFR 48 · MRDS 42 · WU 11,Multiple inventories,country-list,3570,105,161,6,99
+CD,"Congo, The Democratic Republic of the",Congo (Kinshasa),3576,4,COD 3468 · AFR 48 · MRDS 42 · WU 11 · DIA 7,Multiple inventories,country-list,3577,105,161,6,99
 CK,Cook Islands,Cook Islands,2,0,PAC 2,Single inventory,country-list,2,0,0,0,0
 CR,Costa Rica,Costa Rica,138,0,MRDS 130 · LAC 5 · LMF 3,Multiple inventories,country-list,135,4,4,0,4
 HR,Croatia,Croatia,678,0,HRE 673 · EUR 3 · MRDS 2,Multiple inventories,country-list,691,32,34,14,18
@@ -57,7 +57,7 @@ CU,Cuba,Cuba,241,0,MRDS 223 · LAC 11 · LMF 6 · WU 1,Multiple inventories,coun
 CW,Curaçao,Curaçao,1,0,ISP 1,Single inventory,country-list,3,0,0,0,0
 CY,Cyprus,Cyprus,13,0,MRDS 8 · EUR 5,Multiple inventories,country-list,12,16,21,0,16
 CZ,Czechia,Czech Republic,1082,0,CZB 1012 · CZU 20 · GCO 17 · MRDS 12 · WQC 11 · EUR 10,Multiple inventories,country-list,1070,61,67,0,61
-CI,Côte d'Ivoire,Cote D'Ivoire,14,0,AFR 7 · MRDS 5 · WU 2,Multiple inventories,country-list,12,11,12,4,7
+CI,Côte d'Ivoire,Cote D'Ivoire,16,0,AFR 7 · MRDS 5 · WU 2 · DIA 2,Multiple inventories,country-list,14,11,12,4,7
 DK,Denmark,Denmark,9,0,EUR 6 · MRDS 3,Multiple inventories,country-list,5,6,8,0,6
 DJ,Djibouti,Djibouti,1,0,AFR 1,Single inventory,country-list,1,3,3,0,3
 DM,Dominica,Dominica,14,13,DMQ 14,Single inventory,country-list,10,0,0,0,0
@@ -68,7 +68,7 @@ SV,El Salvador,El Salvador,11,0,MRDS 8 · LAC 2 · LMF 1,Multiple inventories,co
 GQ,Equatorial Guinea,Equatorial Guinea,2,0,BKO 2,Single inventory,country-list,1,0,0,0,0
 ER,Eritrea,Eritrea,2,0,AFR 2,Single inventory,country-list,6,6,9,2,4
 EE,Estonia,Estonia,617,0,EGT 610 · EUR 4 · MRDS 2 · PH 1,Multiple inventories,country-list,611,11,12,0,11
-SZ,Eswatini,Swaziland,13,0,MRDS 7 · AFR 4 · GCO 2,Multiple inventories,country-list,13,10,10,0,10
+SZ,Eswatini,Swaziland,14,0,MRDS 7 · AFR 4 · GCO 2 · DIA 1,Multiple inventories,country-list,14,10,10,0,10
 ET,Ethiopia,Ethiopia,48,0,AFR 34 · MRDS 11 · GCO 3,Multiple inventories,country-list,44,32,51,2,30
 FK,Falkland Islands (Malvinas),Falkland Islands (Malvinas),6,0,FKQ 6,Single inventory,country-list,5,0,0,0,0
 FO,Faroe Islands,Faroe Islands,31,31,FOQ 31,Single inventory,country-list,20,0,0,0,0
@@ -82,7 +82,7 @@ GA,Gabon,Gabon,10,0,MRDS 6 · AFR 3 · GIO 1,Multiple inventories,country-list,1
 GM,Gambia,Gambia,17,0,GMS 17,Single inventory,country-list,17,0,0,0,0
 GE,Georgia,Georgia,29,0,NEU 17 · MRDS 9 · GCO 2 · WQC 1,Multiple inventories,country-list,29,10,12,0,10
 DE,Germany,Germany,13142,267,BAY 12158 · KRN 363 · SAX 258 · LBG 215 · EUR 65 · MRDS 64 · GCO 15 · WQC 4,Multiple inventories,country-list,13166,76,83,2,74
-GH,Ghana,Ghana,42,0,AFR 18 · MRDS 16 · WU 8,Multiple inventories,country-list,42,24,24,1,23
+GH,Ghana,Ghana,46,0,AFR 18 · MRDS 16 · WU 8 · DIA 4,Multiple inventories,country-list,46,24,24,1,23
 GI,Gibraltar,Gibraltar,2,2,GAZ 2,Single inventory,country-list,1,0,0,0,0
 GR,Greece,Greece,89,0,EUR 42 · MRDS 39 · GCO 8,Multiple inventories,country-list,84,32,37,0,32
 GL,Greenland,Greenland,11,0,GL 11,Single inventory,country-list,13,2,3,2,0
@@ -91,9 +91,9 @@ GP,Guadeloupe,Guadeloupe,29,24,IGN 25 · ISL 4,Multiple inventories,country-list
 GU,Guam,Guam,5,4,GAZ 5,Single inventory,country-list,3,0,0,0,0
 GT,Guatemala,Guatemala,120,0,MRDS 103 · LMF 12 · LAC 3 · WU 2,Multiple inventories,country-list,120,6,8,0,6
 GG,Guernsey,Guernsey,1,0,ISL 1,Single inventory,country-list,1,0,0,0,0
-GN,Guinea,Guinea,30,0,MRDS 16 · AFR 7 · WU 5 · GIO 2,Multiple inventories,country-list,30,13,13,4,9
+GN,Guinea,Guinea,33,0,MRDS 16 · AFR 7 · WU 5 · DIA 3 · GIO 2,Multiple inventories,country-list,33,13,13,4,9
 GW,Guinea-Bissau,Guinea-Bissau,26,0,DGGM 24 · GW 2,Multiple inventories,country-list,24,0,0,0,0
-GY,Guyana,Guyana,441,0,MRDS 424 · LAC 10 · LMF 5 · WU 2,Multiple inventories,country-list,449,19,20,0,19
+GY,Guyana,Guyana,497,0,MRDS 424 · DIA 56 · LAC 10 · LMF 5 · WU 2,Multiple inventories,country-list,505,19,20,0,19
 HT,Haiti,Haiti,23,0,MRDS 23,Single inventory,country-list,21,0,0,0,0
 HM,Heard Island and McDonald Islands,,0,0,,No rows,country-list,0,0,0,0,0
 VA,Holy See (Vatican City State),,0,0,,No rows,country-list,0,0,0,0,0
@@ -101,8 +101,8 @@ HN,Honduras,Honduras,99,0,MRDS 91 · LAC 4 · WU 2 · LMF 2,Multiple inventories
 HK,Hong Kong,Hong Kong,2,1,GAZ 1 · QRY 1,Multiple inventories,country-list,4,0,0,0,0
 HU,Hungary,Hungary,36,0,MRDS 11 · EUR 10 · WQC 9 · GCO 6,Multiple inventories,country-list,37,49,58,0,49
 IS,Iceland,Iceland,2950,516,VGN 2948 · EUR 2,Multiple inventories,country-list,2774,1,1,0,1
-IN,India,India,1410,0,GCO 491 · MRDS 296 · SWA 249 · GIO 238 · ASI 103 · WU 22 · WQC 7 · PH 4,Multiple inventories,country-list,1413,367,695,102,265
-ID,Indonesia,Indonesia,753,0,GCO 542 · SWA 68 · WU 62 · MRDS 42 · ASI 29 · GIO 6 · WQC 4,Multiple inventories,country-list,745,44,61,5,39
+IN,India,India,1414,0,GCO 491 · MRDS 296 · SWA 249 · GIO 238 · ASI 103 · WU 22 · WQC 7 · PH 4 · DIA 4,Multiple inventories,country-list,1417,367,695,102,265
+ID,Indonesia,Indonesia,756,0,GCO 542 · SWA 68 · WU 62 · MRDS 42 · ASI 29 · GIO 6 · WQC 4 · DIA 3,Multiple inventories,country-list,748,44,61,5,39
 IR,"Iran, Islamic Republic of",Iran,430,0,MRDS 173 · MEA 122 · SWA 92 · GIO 17 · GCO 15 · WQC 11,Multiple inventories,country-list,428,108,128,13,95
 IQ,Iraq,Iraq,22,0,MRDS 19 · MEA 2 · PH 1,Multiple inventories,country-list,22,4,4,0,4
 IE,Ireland,Ireland,230,42,IEQ 211 · MRDS 12 · WU 3 · EUR 3 · PH 1,Multiple inventories,country-list,226,5,8,0,5
@@ -123,8 +123,8 @@ KG,Kyrgyzstan,Kyrgyzstan,36,0,NEU 23 · GCO 5 · MRDS 5 · WU 2 · KTR 1,Multipl
 LA,Lao People's Democratic Republic,Laos,88,0,MRDS 38 · SWA 23 · ASI 21 · GCO 3 · GIO 2 · WU 1,Multiple inventories,country-list,84,39,45,1,38
 LV,Latvia,Latvia,603,0,LVB 589 · LV 14,Multiple inventories,country-list,607,33,33,14,19
 LB,Lebanon,Lebanon,5,5,GAZ 5,Single inventory,country-list,5,5,5,0,5
-LS,Lesotho,Lesotho,13,0,AFR 11 · MRDS 2,Multiple inventories,country-list,13,16,16,4,12
-LR,Liberia,Liberia,20,0,MRDS 11 · AFR 4 · GIO 4 · WU 1,Multiple inventories,country-list,19,6,6,1,5
+LS,Lesotho,Lesotho,14,0,AFR 11 · MRDS 2 · DIA 1,Multiple inventories,country-list,14,16,16,4,12
+LR,Liberia,Liberia,22,0,MRDS 11 · AFR 4 · GIO 4 · DIA 2 · WU 1,Multiple inventories,country-list,21,6,6,1,5
 LY,Libya,Libya,17,0,MRDS 13 · AFR 4,Multiple inventories,country-list,16,3,3,0,3
 LI,Liechtenstein,Liechtenstein,4,4,GAZ 4,Single inventory,country-list,4,0,0,0,0
 LT,Lithuania,Lithuania,1979,1223,LTQ 1227 · LTP 749 · EUR 3,Multiple inventories,country-list,1970,10,10,3,7
@@ -150,7 +150,7 @@ ME,Montenegro,Montenegro,5,0,EUR 2 · MRDS 2 · GCO 1,Multiple inventories,count
 MS,Montserrat,Montserrat,1,0,MSA 1,Single inventory,country-list,1,0,0,0,0
 MA,Morocco,Morocco,106,0,MRDS 57 · AFR 40 · PH 8 · GIO 1,Multiple inventories,country-list,101,58,64,6,52
 MZ,Mozambique,Mozambique,35,0,AFR 18 · MRDS 11 · GCO 3 · WU 2 · WQC 1,Multiple inventories,country-list,36,21,26,3,18
-MM,Myanmar,Burma,346,0,KRE 246 · MRDS 60 · IPP 26 · GCO 9 · QIN 3 · ASI 2,Multiple inventories,country-list,317,302,305,253,49
+MM,Myanmar,Burma,347,0,KRE 246 · MRDS 60 · IPP 26 · GCO 9 · QIN 3 · ASI 2 · DIA 1,Multiple inventories,country-list,318,302,305,253,49
 NA,Namibia,Namibia,76,0,MRDS 40 · AFR 27 · PH 5 · WU 3 · GIO 1,Multiple inventories,country-list,70,33,39,5,28
 NR,Nauru,Nauru,6,0,MRDS 4 · PH 1 · IPP 1,Multiple inventories,country-list,6,2,2,0,2
 NP,Nepal,Nepal,11,0,SWA 4 · ASI 3 · GIO 3 · GCO 1,Multiple inventories,country-list,11,5,8,0,5
@@ -180,7 +180,7 @@ PT,Portugal,Portugal,882,3,PTQ 851 · MRDS 16 · EUR 12 · WU 2 · WQC 1,Multipl
 PR,Puerto Rico,Puerto Rico,58,0,MSH 52 · PH 6,Multiple inventories,country-list,569,0,0,0,0
 QA,Qatar,Qatar,1,1,GAZ 1,Single inventory,country-list,1,5,6,0,5
 RO,Romania,Romania,375,0,ROM 325 · EUR 18 · GCO 16 · WQC 11 · MRDS 5,Multiple inventories,country-list,376,97,106,24,73
-RU,Russian Federation,Russia,1221,1,MRDS 607 · GCO 197 · NEU 177 · NEA 107 · WU 72 · GIO 27 · PH 22 · WQC 9 · KUK 3,Multiple inventories,country-list,1226,189,230,16,173
+RU,Russian Federation,Russia,1247,1,MRDS 607 · GCO 197 · NEU 177 · NEA 107 · WU 72 · GIO 27 · PH 22 · RFD 19 · WQC 9 · DIA 7 · KUK 3,Multiple inventories,country-list,1252,189,230,16,173
 RW,Rwanda,Rwanda,26,0,AFR 25 · MRDS 1,Multiple inventories,country-list,28,30,34,0,30
 RE,Réunion,Réunion,24,21,IGN 24,Single inventory,country-list,16,11,11,0,11
 BL,Saint Barthélemy,Saint Barthélemy,1,0,ISP 1,Single inventory,country-list,1,0,0,0,0
@@ -197,27 +197,27 @@ SA,Saudi Arabia,Saudi Arabia,15,0,MRDS 12 · WU 2 · MEA 1,Multiple inventories,
 SN,Senegal,Senegal,10,0,MRDS 4 · AFR 3 · PH 3,Multiple inventories,country-list,10,12,14,1,11
 RS,Serbia,Serbia,69,0,EUR 29 · MRDS 21 · GCO 18 · WQC 1,Multiple inventories,country-list,61,23,35,0,23
 SC,Seychelles,Seychelles,4,0,AFR 3 · PH 1,Multiple inventories,country-list,4,3,3,0,3
-SL,Sierra Leone,Sierra Leone,23,0,MRDS 13 · AFR 7 · GIO 2 · WU 1,Multiple inventories,country-list,21,7,11,3,4
+SL,Sierra Leone,Sierra Leone,29,0,MRDS 13 · AFR 7 · DIA 6 · GIO 2 · WU 1,Multiple inventories,country-list,27,7,11,4,3
 SG,Singapore,Singapore,3,2,GAZ 3,Single inventory,country-list,3,0,0,0,0
 SX,Sint Maarten (Dutch part),Sint Maarten (Dutch part),1,0,ISP 1,Single inventory,country-list,1,0,0,0,0
 SK,Slovakia,Slovakia,161,88,SKG 89 · SKP 46 · MRDS 10 · EUR 9 · GCO 5 · WQC 2,Multiple inventories,country-list,161,60,67,1,59
 SI,Slovenia,Slovenia,4092,12,SIQ 3612 · SIR 400 · SIM 44 · SIC 28 · EUR 6 · GCO 2,Multiple inventories,country-list,4056,49,63,22,27
 SB,Solomon Islands,Solomon Islands,7,0,IPP 4 · QIN 2 · SB 1,Multiple inventories,country-list,7,5,7,1,4
 SO,Somalia,Somalia,8,0,MRDS 5 · AFR 3,Multiple inventories,country-list,2,12,17,0,12
-ZA,South Africa,South Africa,1090,2,MRDS 447 · ZAC 223 · AFR 189 · GCO 115 · WU 80 · ZAD 16 · GIO 12 · PH 8,Multiple inventories,country-list,1087,174,304,63,111
+ZA,South Africa,South Africa,1137,2,MRDS 447 · ZAC 223 · AFR 189 · GCO 115 · WU 80 · DIA 47 · ZAD 16 · GIO 12 · PH 8,Multiple inventories,country-list,1134,174,304,63,111
 GS,South Georgia and the South Sandwich Islands,,0,0,,No rows,country-list,0,0,0,0,0
 SS,South Sudan,South Sudan,1,0,AFR 1,Single inventory,country-list,1,1,1,0,1
 ES,Spain,Spain,18400,99,ES 16789 · CVC 1434 · MRDS 112 · EUR 44 · GCO 15 · PH 3 · WU 2 · GIO 1,Multiple inventories,country-list,18311,28,36,0,28
 LK,Sri Lanka,Sri Lanka,35,0,IPP 15 · MRDS 13 · ASI 5 · QIN 2,Multiple inventories,country-list,32,23,28,3,20
 SD,Sudan,Sudan,26,0,AFR 17 · MRDS 8 · GIO 1,Multiple inventories,country-list,26,24,24,0,24
-SR,Suriname,Suriname,43,0,MRDS 30 · LMF 8 · LAC 3 · WU 2,Multiple inventories,country-list,41,7,9,0,7
+SR,Suriname,Suriname,44,0,MRDS 30 · LMF 8 · LAC 3 · WU 2 · DIA 1,Multiple inventories,country-list,42,7,9,0,7
 SJ,Svalbard and Jan Mayen,Svalbard and Jan Mayen,27,0,NPI 27,Single inventory,country-list,29,0,0,0,0
 SE,Sweden,Sweden,836,0,SGU 707 · MRDS 77 · EUR 41 · GIO 6 · WU 5,Multiple inventories,country-list,823,25,44,5,20
 CH,Switzerland,Switzerland,1610,0,CHQ 1609 · EUR 1,Multiple inventories,country-list,1600,27,29,0,27
 SY,Syrian Arab Republic,Syria,10,0,MRDS 6 · MEA 2 · PH 2,Multiple inventories,country-list,10,17,17,0,17
 TW,"Taiwan, Province of China",Taiwan,22,0,MRDS 15 · WQC 4 · IPP 2 · ASI 1,Multiple inventories,country-list,22,8,8,0,8
 TJ,Tajikistan,Tajikistan,51,0,NEU 33 · MRDS 10 · GCO 7 · WU 1,Multiple inventories,country-list,52,59,74,0,59
-TZ,"Tanzania, United Republic of",Tanzania,42,0,AFR 18 · MRDS 15 · WU 5 · GCO 3 · PH 1,Multiple inventories,country-list,42,25,29,5,20
+TZ,"Tanzania, United Republic of",Tanzania,51,0,AFR 18 · MRDS 15 · DIA 9 · WU 5 · GCO 3 · PH 1,Multiple inventories,country-list,51,25,29,5,20
 TH,Thailand,Thailand,200,0,MRDS 133 · SWA 33 · ASI 29 · PH 2 · GIO 2 · GCO 1,Multiple inventories,country-list,193,58,60,2,56
 TL,Timor-Leste,Timor-Leste,37,7,IPP 30 · TLM 7,Multiple inventories,country-list,37,1,1,0,1
 TG,Togo,Togo,7,0,AFR 4 · MRDS 2 · PH 1,Multiple inventories,country-list,7,9,10,0,9
@@ -233,12 +233,12 @@ UG,Uganda,Uganda,19,1,AFR 10 · MRDS 7 · PH 2,Multiple inventories,country-list
 UA,Ukraine,Ukraine,146,0,GCO 55 · MRDS 29 · NEU 27 · GIO 15 · WU 12 · WQC 5 · SLT 3,Multiple inventories,country-list,156,35,36,4,31
 AE,United Arab Emirates,United Arab Emirates,3,0,MEA 3,Single inventory,country-list,3,13,13,0,13
 GB,United Kingdom,United Kingdom,144217,143194,BGP 142650 · WLS 1459 · EUR 42 · MRDS 32 · GCO 24 · WQC 10,Multiple inventories,country-list,144186,449,455,84,365
-US,United States,United States,181152,50,MRDS 148665 · MSH 30506 · GCO 1775 · WU 169 · PH 28 · GIO 9,Multiple inventories,country-list,180120,0,0,0,0
+US,United States,United States,181155,50,MRDS 148665 · MSH 30506 · GCO 1775 · WU 169 · PH 28 · GIO 9 · DIA 3,Multiple inventories,country-list,180123,0,0,0,0
 UM,United States Minor Outlying Islands,United States Minor Outlying Islands,4,0,GAZ 4,Single inventory,country-list,0,0,0,0,0
 UY,Uruguay,Uruguay,220,0,MRDS 216 · LAC 2 · LMF 2,Multiple inventories,country-list,231,8,8,0,8
 UZ,Uzbekistan,Uzbekistan,62,0,NEU 39 · MRDS 18 · GCO 4 · GIO 1,Multiple inventories,country-list,60,37,43,0,37
 VU,Vanuatu,Vanuatu,1,0,MRDS 1,Single inventory,country-list,1,0,0,0,0
-VE,"Venezuela, Bolivarian Republic of",Venezuela,423,0,MRDS 376 · LMF 14 · WQC 13 · LAC 9 · GIO 5 · WU 2 · PH 2 · GCO 2,Multiple inventories,country-list,421,18,18,5,13
+VE,"Venezuela, Bolivarian Republic of",Venezuela,494,0,MRDS 376 · DIA 71 · LMF 14 · WQC 13 · LAC 9 · GIO 5 · WU 2 · PH 2 · GCO 2,Multiple inventories,country-list,492,18,18,5,13
 VN,Viet Nam,Vietnam,149,0,IPP 58 · ASI 36 · GCO 27 · MRDS 18 · GIO 7 · QIN 3,Multiple inventories,country-list,147,51,75,13,38
 VG,"Virgin Islands, British","Virgin Islands, British",1,0,ISP 1,Single inventory,country-list,1,0,0,0,0
 VI,"Virgin Islands, U.S.","Virgin Islands, U.S.",3,0,MSH 3,Single inventory,country-list,7,0,0,0,0
@@ -246,6 +246,6 @@ WF,Wallis and Futuna,Wallis and Futuna,1,0,WFM 1,Single inventory,country-list,1
 EH,Western Sahara,Western Sahara,1,0,MRDS 1,Single inventory,country-list,0,0,0,0,0
 YE,Yemen,Yemen,5,0,MEA 5,Single inventory,country-list,5,27,36,0,27
 ZM,Zambia,Zambia,74,0,AFR 34 · MRDS 27 · WU 6 · GCO 3 · WQC 3 · GIO 1,Multiple inventories,country-list,73,46,92,10,36
-ZW,Zimbabwe,Zimbabwe,243,0,MRDS 162 · AFR 63 · GCO 10 · WU 4 · GIO 2 · PH 1 · WQC 1,Multiple inventories,country-list,242,69,103,13,56
+ZW,Zimbabwe,Zimbabwe,244,0,MRDS 162 · AFR 63 · GCO 10 · WU 4 · GIO 2 · PH 1 · WQC 1 · DIA 1,Multiple inventories,country-list,243,69,103,14,55
 AX,Åland Islands,Åland Islands,6,0,GTK 3 · AXH 3,Multiple inventories,country-list,1,0,0,0,0
 XK,Kosovo,Kosovo,3,2,GAZ 2 · GCO 1,Multiple inventories,Natural Earth supplemental unit,12,19,27,0,19

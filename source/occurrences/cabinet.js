@@ -178,7 +178,7 @@ const cabinetView=(()=>{
  }
  function open(key,focus){
   display(titles[key],'<div class="mineDirectory atlasAudit" data-cabinet="'+key+'" style="overflow-wrap:anywhere">'+
-   '<nav>'+Object.keys(titles).filter(k=>k!==key).map(k=>btn(k)).join(' ')+' '+reefView.nav()+'</nav>'+
+   '<nav>'+Object.keys(titles).filter(k=>k!==key).map(k=>btn(k)).join(' ')+' '+pipesView.start+reefView.nav()+'</nav>'+
    ({catalogue,countries,journal,sites,borders,growth,fluids})[key](focus)+
    '<p>'+csv('sources','Source fingerprints')+' · '+link(repo+'.md','Methods and source trail')+'</p></div>')
   const root=$('modalBody').querySelector('[data-cabinet]')

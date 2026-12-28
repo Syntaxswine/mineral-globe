@@ -313,6 +313,8 @@ def generate():
     french_studies=ign.register(put,mine_surveys.table,records)
     import arctic_sites
     arctic_sites.register(put,links)
+    import pipe_sites
+    pipe_sites.register(put,links)
     import reef_sites
     reef_sites.register(put,links)
     import lux_sites

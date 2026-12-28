@@ -1,0 +1,5 @@
+﻿reference,longitude,latitude,east,north,inside,licence_edge_m,in_all,in_unflagged,hull_gap_m,dms_distance_m,gas_distance_m,source
+Published DMS,25.4702778,-21.5097222,341549.94,7620662.62,True,1603.0,False,False,674.4,0.0,1007.8,https://lucaradiamond.com/site/assets/files/63042/luckar14e-karowe-feasibility-study-2024-03-13-for-web.pdf#page=75
+Published UTM,25.47075672590842,-21.50089820404413,341590.0,7621640.0,True,988.1,True,True,0.0,978.3,149.9,https://lucaradiamond.com/site/assets/files/63042/luckar14e-karowe-feasibility-study-2024-03-13-for-web.pdf#page=75
+AK6-S,25.4722,-21.5008,341739.42,7621652.33,True,977.3,True,True,0.0,1007.8,0.0,https://pmc-oa-opendata.s3.amazonaws.com/PMC11972409.1/41467_2025_58625_MOESM4_ESM.xlsx
+AFR-BWA009,25.50763,-21.470264,345377.88,7625068.34,False,3207.0,False,False,4673.0,5837.0,4991.2,https://doi.org/10.5066/P97EQWXP

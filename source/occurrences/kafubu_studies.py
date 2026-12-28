@@ -119,6 +119,11 @@ def links(rows):
             decision='Operation reference'
             note=('Kagem Mining Ltd., Ndola description and emerald product. Gao et al. 2023, Fig. 1 places Chama among three pits. Compare §2 on bulk sampling. Use the operation point only.'if code=='ZMB0055'else
               'Reviewed name and country, common operator and at least one shared commodity class. Applies to the operation, without assigning separate coordinates to each product.')
+        elif code in ('BWA0013','ZWE0043','SLE0004'):
+            from pipe_sites import PLACE as pipes
+            assert r['site']==pipes[code]
+            decision='Pipe study'
+            note='See Vugg-Pipes-links.csv for name, operator and location evidence. Karowe uses the licence report. Koidu uses the project, with no individual pipe assignment.'
         elif code in ('LSO0007','LSO0008','LSO0010'):
             assert candidate and candidate['site']==r['site'] and overlap==['Diamond']
             decision='Manual comparison'

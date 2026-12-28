@@ -1,0 +1,1176 @@
+﻿row,key,name,country,resource,production,location,deposit,errata,discovery,disc_precision,first_output,prod_precision,longitude,latitude,compare,separation_m,decision,site,source
+2,AG001DIA,Djebel - Aberraz,Algeria,DIA,N,C3; B2,S,0,1957-01-01,8,,0,0.5,26.63,,,Production code,,DIADATA Excel file.xls · DIADATA
+3,AG002DIA,Bled El Mass,Algeria,DIA,N,C3,S,0,1957-01-01,8,,0,0.65,26.6,,,Production code,,DIADATA Excel file.xls · DIADATA
+4,AO001DIA,Cafunfo,Angola,DIA,Y,C3,S,0,,9,,9,18.0,-8.77,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+5,AO002DIA,Dundo,Angola,DIA,Y,C3; B2,S,0,,9,,9,20.82,-7.35,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+6,AO003DIA,Catoca,Angola,DIA,YC,A1,P,0,,9,,9,20.47,-9.18,,,Historical reference,DIA-0005,DIADATA Excel file.xls · DIADATA
+7,AO004DIA,Andrade,Angola,DIA,Y,C3,S,0,,9,,9,21.37,-7.7,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+8,AO005DIA,Lucapa,Angola,DIA,Y,C3,S,0,,9,,9,20.75,-8.42,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+9,AO006DIA,Calonda,Angola,DIA,Y,B2; C3,S,0,,9,,9,20.55,-8.44,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+10,AO007DIA,Mufuto,Angola,DIA,Y,C3,S,0,,9,,9,20.82,-11.3,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+11,AO008DIA,Luo (DiamondWorks),Angola,DIA,Y,B2,S,0,,9,,9,20.38,-9.12,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+12,AO009DIA,Luo (SouthernEra),Angola,DIA,Y,B2,S,0,,9,,9,20.43,-9.0,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+13,AO010DIA,Cuango,Angola,DIA,YA,A1,S,0,1946-01-01,8,01/01/1946,8,18.0,-9.0,,,Historical reference,DIA-0012,DIADATA Excel file.xls · DIADATA
+14,AO011DIA,Luzamba,Angola,DIA,Y,C3,S,0,,9,,9,18.05,-9.12,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+15,AO012DIA,Yetwene,Angola,DIA,Y,A1,S,0,1946-01-01,8,,9,20.5,-8.08,,,Historical reference,DIA-0014,DIADATA Excel file.xls · DIADATA
+16,AO013DIA,Luarica,Angola,DIA,YA,C3,S,0,,9,,9,20.75,-8.42,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+17,AO014DIA,Luremo,Angola,DIA,YA,C3,S,0,,9,,9,17.83,-8.52,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+18,AO015DIA,Lumbala Nguimbo,Angola,DIA,P2,C3,S,0,,9,,9,21.45,-14.1,,,Production code,,DIADATA Excel file.xls · DIADATA
+19,AO016DIA,Alto Cuilo,Angola,DIA,N,C3,P,0,,9,,0,18.87,-13.43,,,Production code,,DIADATA Excel file.xls · DIADATA
+20,AO017DIA,Muriege,Angola,DIA,YA,C3,S,0,,9,,9,21.22,-9.9,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+21,AO018DIA,Medio Kwanza,Angola,DIA,N,C1,U,1,,9,,0,20.73,-13.43,,,Production code,,DIADATA Excel file.xls · DIADATA
+22,AO019DIA,Camafuca - Camazambo,Angola,DIA,N,A1,P,0,,9,,0,20.87,-8.64,,,Production code,,DIADATA Excel file.xls · DIADATA
+23,AO020DIA,Soma Kwanza,Angola,DIA,P2,A1,S,0,,9,,9,17.77,-13.5,,,Production code,,DIADATA Excel file.xls · DIADATA
+24,AO021DIA,Tejok,Angola,DIA,P2,C3,S,0,,9,,9,20.82,-7.35,,,Production code,,DIADATA Excel file.xls · DIADATA
+25,AO022DIA,Lucanga,Angola,DIA,YA,C3,S,0,,9,,9,15.73,-6.38,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+26,AO023DIA,Camajico,Angola,DIA,Y,C3,P,0,,9,,9,20.38,-9.12,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+27,AO024DIA,Camaxia,Angola,DIA,N,C3,P,0,,9,,0,20.38,-9.12,,,Production code,,DIADATA Excel file.xls · DIADATA
+28,AO025DIA,Cemetue,Angola,DIA,Y,B2,P,0,,9,,9,20.83,-8.49,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+29,AO026DIA,Caixea,Angola,DIA,N,G,P,1,,9,,0,0.0,0.0,,,Production code,,DIADATA Excel file.xls · DIADATA
+30,AO027DIA,Luembe,Angola,DIA,YA,C3,S,0,,9,,9,20.57,-8.57,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+31,AO028DIA,Chitotolo,Angola,DIA,Y,B2,S,0,,9,,9,21.31,-7.78,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+32,AO029DIA,Cassanguidi,Angola,DIA,Y,B2,S,0,,9,,9,21.0,-7.59,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+33,AO030DIA,Maludi,Angola,DIA,Y,A1,S,0,,9,,9,21.46,-7.77,,,Historical reference,DIA-0032,DIADATA Excel file.xls · DIADATA
+34,AO031DIA,Uari,Angola,DIA,Y,B2,S,0,,9,,9,20.78,-8.31,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+35,AO032DIA,Mafutu,Angola,DIA,Y,B2,S,0,,9,,9,20.71,-8.23,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+36,AO033DIA,Huambo,Angola,DIA,P2,B2; C3,S,0,,9,,9,15.74,-12.78,,,Production code,,DIADATA Excel file.xls · DIADATA
+37,AO034DIA,Andulo,Angola,DIA,P2,B2; C3,S,0,,9,,9,16.7,-11.48,,,Production code,,DIADATA Excel file.xls · DIADATA
+38,AO035DIA,Saurimo,Angola,DIA,P2,C3,S,0,,9,,9,20.4,-9.65,,,Production code,,DIADATA Excel file.xls · DIADATA
+39,AO036DIA,Mavinga,Angola,DIA,P2,C3,S,0,,9,,9,20.25,-15.8,,,Production code,,DIADATA Excel file.xls · DIADATA
+40,AO037DIA,Mussende,Angola,DIA,P2,C3,S,0,,9,,9,16.97,-11.47,,,Production code,,DIADATA Excel file.xls · DIADATA
+41,AO038DIA,Calai,Angola,DIA,P2,D2,S,0,,9,,9,19.33,-17.33,,,Production code,,DIADATA Excel file.xls · DIADATA
+42,AO039DIA,Lovua,Angola,DIA,P2,C3,S,0,,9,,9,20.17,-7.33,,,Production code,,DIADATA Excel file.xls · DIADATA
+43,AO040DIA,Lunda,Angola,DIA,Y,A1,S,0,1946-01-01,7,01/01/1946,7,21.0,-8.0,,,Historical reference,DIA-0042,DIADATA Excel file.xls · DIADATA
+44,AO041DIA,Quela,Angola,DIA,P2,C3,S,0,,9,,9,17.08,-9.27,,,Production code,,DIADATA Excel file.xls · DIADATA
+45,AO042DIA,Dunge,Angola,DIA,Y,C3,S,0,,9,,9,17.22,-8.37,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+46,AO043DIA,Luachimo River Valley,Angola,DIA,YA,C3,S,0,,9,,9,20.58,-9.67,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+47,AO044DIA,Luana,Angola,DIA,YA,C3,S,0,,9,,9,21.07,-7.93,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+48,AO045DIA,Chiumbe,Angola,DIA,YA,C3,S,0,,9,,9,20.8,-12.43,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+49,AO046DIA,Cucumbi,Angola,DIA,P2,C3,S,0,,9,,9,18.63,-9.83,,,Production code,,DIADATA Excel file.xls · DIADATA
+50,AO047DIA,Cacuilo,Angola,DIA,P2,C3,S,0,,9,,9,18.7,-9.32,,,Production code,,DIADATA Excel file.xls · DIADATA
+51,AO048DIA,Lufule,Angola,DIA,P2,G,S,1,,9,,9,0.0,0.0,,,Production code,,DIADATA Excel file.xls · DIADATA
+52,AO049DIA,Nova Lisboa,Angola,DIA,P2,C3,S,0,,9,,9,15.74,-12.78,,,Production code,,DIADATA Excel file.xls · DIADATA
+53,AO050DIA,Cuango River,Angola,DIA,Y,C3,S,0,,9,,9,16.32,-9.51,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+54,AO051DIA,Cuanza,Angola,DIA,P2,C3,S,0,,9,,9,16.22,-8.62,,,Production code,,DIADATA Excel file.xls · DIADATA
+55,AO052DIA,Fucuama,Angola,DIA,P2,G,S,1,,9,,9,0.0,0.0,,,Production code,,DIADATA Excel file.xls · DIADATA
+56,AS001DIA,Bow River,Australia,DIA,Y,A1,S,0,1982-01-01,7,01/01/1987,7,128.58,-16.64,,,Historical reference,DIA-0055,DIADATA Excel file.xls · DIADATA
+57,AS002DIA,Bingara,Australia,DIA,Y,A1,S,0,1946-01-01,7,01/01/1946,7,150.42,-29.75,,,Historical reference,DIA-0056,DIADATA Excel file.xls · DIADATA
+58,AS003DIA,Copeton,Australia,DIA,Y,A1,S,0,1946-01-01,7,01/01/1946,7,151.03,-29.92,,,Historical reference,DIA-0057,DIADATA Excel file.xls · DIADATA
+59,AS004DIA,Wellington Alluvials; MacQuarie River Alluvials; 8 Mi,Australia,DIA,Y,A1,S,0,1946-01-01,7,01/01/1950,7,149.11,-32.63,,,Historical reference,DIA-0058,DIADATA Excel file.xls · DIADATA
+60,AS005DIA,Airly Mountain Deep,Australia,DIA,Y,A1,S,0,1946-01-01,7,01/01/1946,7,150.05,-33.11,,,Historical reference,DIA-0059,DIADATA Excel file.xls · DIADATA
+61,AS006DIA,Beechworth area,Australia,DIA,Y,A1,S,0,1946-01-01,8,01/01/1946,8,146.72,-36.37,,,Historical reference,DIA-0060,DIADATA Excel file.xls · DIADATA
+62,AS007DIA,Echunga,Australia,DIA,Y,C3,S,0,1946-01-01,7,01/01/1946,7,138.8,-35.1,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+63,AS008DIA,Argyle AK1 mine,Australia,DIA,Y,A1,P,0,1979-10-02,1,01/12/1985,3,128.38,-16.71,,,Historical reference,DIA-0062,DIADATA Excel file.xls · DIADATA
+64,AS009DIA,Limestone Creek,Australia,DIA,Y,A1,S,0,1979-01-01,7,01/01/1983,3,128.4,-16.73,,,Historical reference,DIA-0063,DIADATA Excel file.xls · DIADATA
+65,AS010DIA,Lower Smoke Creek,Australia,DIA,Y,A1,S,0,1979-01-01,7,01/01/1983,3,128.4,-16.68,,,Historical reference,DIA-0064,DIADATA Excel file.xls · DIADATA
+66,AS011DIA,Upper Smoke Creek,Australia,DIA,Y,A1,S,0,1979-01-01,7,01/01/1983,3,128.39,-16.7,,,Historical reference,DIA-0065,DIADATA Excel file.xls · DIADATA
+67,AS012DIA,Ellendale diamond field,Australia,DIA,Y,A1,S,0,1976-01-01,7,,9,124.71,-17.55,,,Historical reference,DIA-0066,DIADATA Excel file.xls · DIADATA
+68,AS013DIA,Ellendale Pipe 4 (Satellite),Australia,DIA,Y,A1,P,0,,9,,9,124.93,-17.67,,,Historical reference,DIA-0067,DIADATA Excel file.xls · DIADATA
+69,AS014DIA,Ellendale Pipe 9,Australia,DIA,Y,A1,P,0,,9,,9,124.86,-17.57,,,Historical reference,DIA-0068,DIADATA Excel file.xls · DIADATA
+70,AS015DIA,Ellendale 11,Australia,DIA,N,A1,P,0,,9,,0,124.84,-17.56,,,Production code,,DIADATA Excel file.xls · DIADATA
+71,AS016DIA,Ellendale 7,Australia,DIA,N,A1,P,0,,9,,0,124.86,-17.6,,,Production code,,DIADATA Excel file.xls · DIADATA
+72,AS017DIA,Merlin Mine,Australia,DIA,YC,A1,P,0,1990-01-01,8,03/02/1999,1,136.35,-16.83,,,Historical reference,DIA-0071,DIADATA Excel file.xls · DIADATA
+73,AS018DIA,Merlin Mine,Australia,DIA,YC,A1,S,0,1990-01-01,8,03/02/1999,1,136.35,-16.83,,,Historical reference,DIA-0072,DIADATA Excel file.xls · DIADATA
+74,AS019DIA,Sacramore,Australia,DIA,Y,A1,P,0,1990-01-01,8,03/02/1999,1,136.34,-16.85,,,Historical reference,DIA-0073,DIADATA Excel file.xls · DIADATA
+75,AS020DIA,Palomides,Australia,DIA,Y,A1,P,0,1990-01-01,8,03/02/1999,1,136.34,-16.85,,,Historical reference,DIA-0074,DIADATA Excel file.xls · DIADATA
+76,AS021DIA,Ector,Australia,DIA,Y,A1,P,0,1990-01-01,8,03/02/1999,1,136.33,-16.81,,,Historical reference,DIA-0075,DIADATA Excel file.xls · DIADATA
+77,AS022DIA,Excalibur,Australia,DIA,Y,A1,P,0,1990-01-01,8,03/02/1999,1,136.34,-16.86,,,Historical reference,DIA-0076,DIADATA Excel file.xls · DIADATA
+78,AS023DIA,Gareth,Australia,DIA,Y,A1,P,0,1990-01-01,8,03/02/1999,1,136.33,-16.83,,,Historical reference,DIA-0077,DIADATA Excel file.xls · DIADATA
+79,AS024DIA,Gawain,Australia,DIA,Y,A1,P,0,1990-01-01,8,03/02/1999,1,136.34,-16.83,,,Historical reference,DIA-0078,DIADATA Excel file.xls · DIADATA
+80,AS025DIA,Kay,Australia,DIA,Y,A1,P,0,1990-01-01,8,03/02/1999,1,136.33,-16.81,,,Historical reference,DIA-0079,DIADATA Excel file.xls · DIADATA
+81,AS026DIA,Launtal,Australia,DIA,Y,A1,P,0,1990-01-01,8,03/02/1999,1,136.34,-16.86,,,Historical reference,DIA-0080,DIADATA Excel file.xls · DIADATA
+82,AS027DIA,Tristram,Australia,DIA,Y,A1,P,0,1990-01-01,8,03/02/1999,1,136.34,-16.82,,,Historical reference,DIA-0081,DIADATA Excel file.xls · DIADATA
+83,AS028DIA,Ywain,Australia,DIA,Y,A1,P,0,1990-01-01,8,03/02/1999,1,136.34,-16.82,,,Historical reference,DIA-0082,DIADATA Excel file.xls · DIADATA
+84,AS029DIA,Coanjula,Australia,DIA,Y,A1,P,0,1975-01-01,8,,9,136.53,-17.97,,,Historical reference,DIA-0083,DIADATA Excel file.xls · DIADATA
+85,AS030DIA,Emu 1,Australia,DIA,Y,A1,P,0,1986-01-01,7,,9,136.35,-16.77,,,Historical reference,DIA-0084,DIADATA Excel file.xls · DIADATA
+86,AS031DIA,Emu 2,Australia,DIA,Y,A1,P,0,1986-01-01,7,,9,136.35,-16.77,,,Historical reference,DIA-0085,DIADATA Excel file.xls · DIADATA
+87,AS032DIA,Packsaddle 1,Australia,DIA,N,A1,P,0,,9,,0,133.91,-14.9,,,Production code,,DIADATA Excel file.xls · DIADATA
+88,AS033DIA,Aries Pipe,Australia,DIA,N,A1,P,0,1988-01-01,7,,0,126.13,-16.9,,,Production code,,DIADATA Excel file.xls · DIADATA
+89,AS034DIA,Aries Pipe,Australia,DIA,N,A1,S,0,1988-01-01,7,,0,126.13,-16.9,,,Production code,,DIADATA Excel file.xls · DIADATA
+90,AS035DIA,Nabberu project,Australia,DIA,N,A1,P,0,1992-01-01,7,,0,120.0,-25.0,,,Production code,,DIADATA Excel file.xls · DIADATA
+91,AS036DIA,Beta Creek,Australia,DIA,Y,A1,P,0,,9,,9,127.27,-14.31,,,Historical reference,DIA-0090,DIADATA Excel file.xls · DIADATA
+92,AS037DIA,Beta Creek,Australia,DIA,Y,A1,S,0,,9,,9,127.27,-14.31,,,Historical reference,DIA-0091,DIADATA Excel file.xls · DIADATA
+93,AS038DIA,Seppelt,Australia,DIA,Y,A1,P,0,1992-01-01,7,,9,127.38,-14.44,,,Historical reference,DIA-0092,DIADATA Excel file.xls · DIADATA
+94,AS039DIA,Seppelt,Australia,DIA,Y,A1,S,0,1992-01-01,7,,9,127.38,-14.44,,,Historical reference,DIA-0093,DIADATA Excel file.xls · DIADATA
+95,AS040DIA,Blina,Australia,DIA,P1,C3,S,0,,9,,9,124.71,-17.55,,,Production code,,DIADATA Excel file.xls · DIADATA
+96,AS041DIA,Abminga Area,Australia,DIA,N,A1,P,0,,9,,0,134.75,-26.33,,,Production code,,DIADATA Excel file.xls · DIADATA
+97,AS042DIA,Mount Ross,Australia,DIA,N,A1,P,0,,9,,0,151.03,-29.92,,,Production code,,DIADATA Excel file.xls · DIADATA
+98,AS043DIA,Round Mount (Mt. Ross),Australia,DIA,N,A1,P,0,,9,,0,151.03,-29.92,,,Production code,,DIADATA Excel file.xls · DIADATA
+99,AS044DIA,Streak of Luck (Mt. Ross),Australia,DIA,N,A1,P,0,,9,,0,151.03,-29.92,,,Production code,,DIADATA Excel file.xls · DIADATA
+100,AS045DIA,Collas Hill,Australia,DIA,P2,A1,P,0,,9,,9,151.01,-29.94,,,Production code,,DIADATA Excel file.xls · DIADATA
+101,AS046DIA,Boolcunda,Australia,DIA,N,A1,P,0,,9,,0,138.42,-32.28,,,Production code,,DIADATA Excel file.xls · DIADATA
+102,AS047DIA,Snodgrass (Duchess),Australia,DIA,P2,A1,U,0,,9,,9,148.77,-36.84,,,Production code,,DIADATA Excel file.xls · DIADATA
+103,AS048DIA,Nandewar Range,Australia,DIA,P2,A1,U,0,,9,,9,150.51,-30.29,,,Production code,,DIADATA Excel file.xls · DIADATA
+104,AS049DIA,Alpha,Australia,DIA,P2,A1,U,0,,9,,9,149.92,-30.31,,,Production code,,DIADATA Excel file.xls · DIADATA
+105,AS050DIA,Lissadell Road Dykes,Australia,DIA,Y,A1,U,0,,9,,9,128.3,-16.75,,,Historical reference,DIA-0104,DIADATA Excel file.xls · DIADATA
+106,AS051DIA,Calwynyardah; Laymans Bore East,Australia,DIA,Y,A1,U,0,,9,,9,124.79,-18.0,,,Historical reference,DIA-0105,DIADATA Excel file.xls · DIADATA
+107,AS052DIA,Walgidee Hills,Australia,DIA,N,A1,P,0,,9,,0,124.87,-18.31,,,Production code,,DIADATA Excel file.xls · DIADATA
+108,AS053DIA,Unnamed - 1,Australia,DIA,P2,A1,U,0,,9,,9,151.68,-30.27,,,Production code,,DIADATA Excel file.xls · DIADATA
+109,AS054DIA,Barn Gully,Australia,DIA,P2,A1,S,0,,9,,9,151.32,-30.08,,,Production code,,DIADATA Excel file.xls · DIADATA
+110,AS055DIA,Policeman Creek,Australia,DIA,P2,A1,U,0,,9,,9,147.71,-23.42,,,Production code,,DIADATA Excel file.xls · DIADATA
+111,AS056DIA,Six Mile Creek,Australia,DIA,P2,A1,U,0,,9,,9,143.99,-17.97,,,Production code,,DIADATA Excel file.xls · DIADATA
+112,AS057DIA,Mather Creek,Australia,DIA,N,A1,U,0,,9,,0,141.77,-37.27,,,Production code,,DIADATA Excel file.xls · DIADATA
+113,AS058DIA,Slashers Flat Alluvials,Australia,DIA,P2,A1,S,0,,9,,9,149.5,-32.48,,,Production code,,DIADATA Excel file.xls · DIADATA
+114,AS059DIA,Jordans Hill,Australia,DIA,P2,A1,U,0,,9,,9,149.4,-32.37,,,Production code,,DIADATA Excel file.xls · DIADATA
+115,AS060DIA,Lost River; Spring Creek; Potten Creek; Wheeo Creek,Australia,DIA,P2,A1,S,0,,9,,9,149.26,-34.4,,,Production code,,DIADATA Excel file.xls · DIADATA
+116,AS061DIA,Cooyal Creek,Australia,DIA,P2,A1,S,0,1946-01-01,7,,9,149.72,-32.43,,,Production code,,DIADATA Excel file.xls · DIADATA
+117,AS062DIA,Beryl Lead; Diamond Fields Lead,Australia,DIA,P2,A1,U,0,,9,,9,149.45,-32.35,,,Production code,,DIADATA Excel file.xls · DIADATA
+118,AS063DIA,Unnamed - 2,Australia,DIA,P2,A1,U,0,,9,,9,149.4,-33.04,,,Production code,,DIADATA Excel file.xls · DIADATA
+119,AS064DIA,Monkey Hill,Australia,DIA,U,A1,U,0,,9,,9,149.59,-33.04,,,Production code,,DIADATA Excel file.xls · DIADATA
+120,AS065DIA,Orroroo,Australia,DIA,N,C3,P,0,,9,,0,138.62,-32.73,,,Production code,,DIADATA Excel file.xls · DIADATA
+121,AS066DIA,Nullagine,Australia,DIA,P1,A1,S,0,1946-01-01,7,01/01/1946,8,120.08,-21.88,,,Production code,,DIADATA Excel file.xls · DIADATA
+122,AS067DIA,Cudgegong River,Australia,DIA,P1,C3,S,0,1946-01-01,7,01/01/1946,8,149.27,-32.62,,,Production code,,DIADATA Excel file.xls · DIADATA
+123,BO001DIA,Belarus Area,Belarus,DIA,N,A1,P,0,,9,,0,30.5,51.83,,,Production code,,DIADATA Excel file.xls · DIADATA
+124,BL001DIA,Rio Tuichi,Bolivia,DIA,N,C3,S,0,,9,,0,-67.58,-14.6,,,Production code,,DIADATA Excel file.xls · DIADATA
+125,BL002DIA,Rio Tequeje,Bolivia,DIA,N,C3,S,0,,9,,0,-67.4,-13.53,,,Production code,,DIADATA Excel file.xls · DIADATA
+126,BL003DIA,Rio Unduma,Bolivia,DIA,N,C3,S,0,,9,,0,-67.35,-13.5,,,Production code,,DIADATA Excel file.xls · DIADATA
+127,BL004DIA,Upper Rio Beni,Bolivia,DIA,N,C3,S,0,1946-01-01,8,,0,-67.5,-14.52,,,Production code,,DIADATA Excel file.xls · DIADATA
+128,BC001DIA,Jwaneng Mine,Botswana,DIA,Y,A1; B2,P,0,1973-01-01,7,01/01/1982,7,24.7,-24.58,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+129,BC002DIA,Letlhakane Mine,Botswana,DIA,Y,A1,P,0,1968-01-01,7,01/01/1977,7,25.68,-21.52,,,Historical reference,DIA-0128,DIADATA Excel file.xls · DIADATA
+130,BC003DIA,Orapa Mine,Botswana,DIA,Y,A1,P,0,1966-01-01,7,01/07/1971,1,25.35,-21.28,,,Historical reference,DIA-0129,DIADATA Excel file.xls · DIADATA
+131,BC004DIA,Damtshaa,Botswana,DIA,Y,C3,P,0,1966-01-01,8,01/01/2002,8,25.35,-21.28,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+132,BC005DIA,Kokong,Botswana,DIA,N,B2,P,0,1975-01-01,8,,0,22.23,-24.35,,,Production code,,DIADATA Excel file.xls · DIADATA
+133,BC006DIA,Gope,Botswana,DIA,N,A1,P,0,1980-01-01,7,,0,24.78,-22.62,,,Production code,,DIADATA Excel file.xls · DIADATA
+134,BC007DIA,Tsabong,Botswana,DIA,N,C3,P,0,,9,,0,22.45,-26.05,,,Production code,,DIADATA Excel file.xls · DIADATA
+135,BC008DIA,Tandeka,Botswana,DIA,N,C3,P,0,,9,,0,25.68,-21.52,,,Production code,,DIADATA Excel file.xls · DIADATA
+136,BC009DIA,Martin's Drift,Botswana,DIA,Y,C3,P,0,,9,01/01/1997,8,27.93,-22.98,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+137,BR001DIA,Juina Area,Brazil,DIA,Y,A1,S,0,,9,,9,-59.25,-11.75,,,Historical reference,DIA-0136,DIADATA Excel file.xls · DIADATA
+138,BR002DIA,Rio Claro (MT),Brazil,DIA,Y,A1,S,0,1946-01-01,7,01/01/1946,7,-56.68,-13.73,,,Historical reference,DIA-0137,DIADATA Excel file.xls · DIADATA
+139,BR003DIA,Rio Jauru,Brazil,DIA,Y,A1,S,0,1946-01-01,7,01/01/1946,7,-52.88,-18.53,,,Historical reference,DIA-0138,DIADATA Excel file.xls · DIADATA
+140,BR004DIA,Rio Batoui,Brazil,DIA,Y,A1,S,0,,9,,9,-53.97,-13.55,,,Historical reference,DIA-0139,DIADATA Excel file.xls · DIADATA
+141,BR005DIA,Rio Batovi - 1,Brazil,DIA,Y,A1,S,0,,9,,9,-54.1,-13.82,,,Historical reference,DIA-0140,DIADATA Excel file.xls · DIADATA
+142,BR006DIA,Rio Batovi - 2,Brazil,DIA,Y,A1,S,0,,9,,9,-53.62,-15.85,,,Historical reference,DIA-0141,DIADATA Excel file.xls · DIADATA
+143,BR007DIA,Rio Araguaia,Brazil,DIA,Y,A1,S,0,1946-01-01,7,01/01/1946,7,-52.52,-16.17,,,Historical reference,DIA-0142,DIADATA Excel file.xls · DIADATA
+144,BR008DIA,Agua Fria - Fazenda Roncador,Brazil,DIA,Y,A1,S,0,1946-01-01,7,01/01/1946,8,-55.28,-15.1,,,Historical reference,DIA-0143,DIADATA Excel file.xls · DIADATA
+145,BR009DIA,Agua Fria - Rio Quilombo,Brazil,DIA,Y,A1,S,0,1946-01-01,7,01/01/1946,8,-55.63,-15.28,,,Historical reference,DIA-0144,DIADATA Excel file.xls · DIADATA
+146,BR010DIA,Rio Cuiaba,Brazil,DIA,Y,A1,S,0,1946-01-01,7,,9,-56.03,-14.67,,,Historical reference,DIA-0145,DIADATA Excel file.xls · DIADATA
+147,BR011DIA,Tres Barras,Brazil,DIA,Y,A1,S,0,,9,,9,-56.73,-14.63,,,Historical reference,DIA-0146,DIADATA Excel file.xls · DIADATA
+148,BR012DIA,Rio Cavalco,Brazil,DIA,Y,A1,S,0,,9,,9,-54.88,-14.93,,,Historical reference,DIA-0147,DIADATA Excel file.xls · DIADATA
+149,BR013DIA,Agua Branca,Brazil,DIA,Y,A1,S,0,,9,,9,-56.42,-14.9,,,Historical reference,DIA-0148,DIADATA Excel file.xls · DIADATA
+150,BR014DIA,Garimpo Cervo,Brazil,DIA,Y,A1,S,0,,9,,9,-54.03,-17.08,,,Historical reference,DIA-0149,DIADATA Excel file.xls · DIADATA
+151,BR015DIA,Rio Pires,Brazil,DIA,Y,A1,S,0,,9,,9,-54.8,-14.32,,,Historical reference,DIA-0150,DIADATA Excel file.xls · DIADATA
+152,BR016DIA,Rio das Garcas - 1,Brazil,DIA,Y,A1,S,0,1946-01-01,7,01/01/1946,7,-53.75,-16.33,,,Historical reference,DIA-0151,DIADATA Excel file.xls · DIADATA
+153,BR017DIA,Rio das Garcas - 2,Brazil,DIA,U,A1,S,0,1946-01-01,7,,9,-52.75,-15.87,,,Production code,,DIADATA Excel file.xls · DIADATA
+154,BR018DIA,Jauru,Brazil,DIA,Y,A1,S,0,,9,,9,-54.27,-18.58,,,Historical reference,DIA-0153,DIADATA Excel file.xls · DIADATA
+155,BR019DIA,Alto Araguaia,Brazil,DIA,Y,A1,S,0,1946-01-01,7,01/01/1946,7,-52.8,-16.65,,,Historical reference,DIA-0154,DIADATA Excel file.xls · DIADATA
+156,BR020DIA,Alto Araguaia,Brazil,DIA,Y,A1,S,0,,9,,9,-54.15,-13.7,,,Historical reference,DIA-0155,DIADATA Excel file.xls · DIADATA
+157,BR021DIA,Rio Sonho Azul,Brazil,DIA,Y,A1,S,0,,9,,9,-57.08,-14.4,,,Historical reference,DIA-0156,DIADATA Excel file.xls · DIADATA
+158,BR022DIA,Rio Barreio,Brazil,DIA,Y,A1,S,0,,9,,9,-53.6,-15.75,,,Historical reference,DIA-0157,DIADATA Excel file.xls · DIADATA
+159,BR023DIA,Simoes Lopes,Brazil,DIA,Y,A1,S,0,,9,,9,-54.18,-14.03,,,Historical reference,DIA-0158,DIADATA Excel file.xls · DIADATA
+160,BR024DIA,Rio Sumidouro - Rio Agua Verde,Brazil,DIA,Y,A1,S,0,,9,,9,-56.83,-14.03,,,Historical reference,DIA-0159,DIADATA Excel file.xls · DIADATA
+161,BR025DIA,Garimpo Novo,Brazil,DIA,YA,A1,S,0,,9,,9,-54.47,-15.85,,,Historical reference,DIA-0160,DIADATA Excel file.xls · DIADATA
+162,BR026DIA,Nortelandia,Brazil,DIA,Y,A1,S,0,,9,,9,-56.8,-14.42,,,Historical reference,DIA-0161,DIADATA Excel file.xls · DIADATA
+163,BR027DIA,Chapada dos Guimaraes,Brazil,DIA,U,C3,S,0,,9,,9,-55.75,-15.43,,,Production code,,DIADATA Excel file.xls · DIADATA
+164,BR028DIA,Poxoreu,Brazil,DIA,Y,C3,S,0,1946-01-01,7,01/01/1946,7,-54.38,-15.83,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+165,BR029DIA,Barra do Garcas,Brazil,DIA,Y,C3,S,0,1946-01-01,7,01/01/1946,7,-52.25,-15.88,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+166,BR030DIA,Alto Garcas,Brazil,DIA,Y,C3,S,0,1946-01-01,7,01/01/1946,7,-53.53,-16.93,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+167,BR031DIA,Sao Lourenco,Brazil,DIA,Y,C3,S,0,,9,,9,-55.03,-16.53,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+168,BR032DIA,Itiquira Rivers,Brazil,DIA,Y,C3,S,0,,9,,9,-56.73,-17.3,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+169,BR033DIA,Baliza,Brazil,DIA,Y,C3,S,0,,9,,9,-54.42,-16.25,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+170,BR034DIA,Tesouro,Brazil,DIA,Y,C3,S,0,,9,,9,-53.57,-16.07,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+171,BR035DIA,Guiratinga,Brazil,DIA,Y,C3,S,0,,9,,9,-53.75,-16.35,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+172,BR036DIA,Sao Joao,Brazil,DIA,YA,G,S,1,,9,,9,0.0,0.0,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+173,BR037DIA,Alcantilado,Brazil,DIA,YA,C3,S,0,,9,,9,-53.52,-16.38,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+174,BR038DIA,Pombas,Brazil,DIA,YA,C3,S,0,,9,,9,-54.7,-15.93,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+175,BR039DIA,Papagaio,Brazil,DIA,YA,G,S,1,,9,,9,0.0,0.0,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+176,BR040DIA,Jacomo,Brazil,DIA,YA,G,S,1,,9,,9,0.0,0.0,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+177,BR041DIA,Rio Diamantino,Brazil,DIA,Y,A1,S,0,,9,,9,-56.5,-14.5,,,Historical reference,DIA-0176,DIADATA Excel file.xls · DIADATA
+178,BR042DIA,Rio Diamantino - 1,Brazil,DIA,Y,A1,S,0,,9,,9,-53.22,-16.75,,,Historical reference,DIA-0177,DIADATA Excel file.xls · DIADATA
+179,BR043DIA,Rio Diamantino - 2,Brazil,DIA,Y,A1,S,0,,9,,9,-50.43,-14.33,,,Historical reference,DIA-0178,DIADATA Excel file.xls · DIADATA
+180,BR044DIA,Rio Sao Francisco,Brazil,DIA,Y,A1,S,0,,9,,9,-56.83,-14.47,,,Historical reference,DIA-0179,DIADATA Excel file.xls · DIADATA
+181,BR045DIA,Rio Santana,Brazil,DIA,Y,A1,S,0,,9,,9,-56.78,-14.45,,,Historical reference,DIA-0180,DIADATA Excel file.xls · DIADATA
+182,BR046DIA,Rio Desperta,Brazil,DIA,Y,A1,S,0,,9,,9,-56.97,-14.47,,,Historical reference,DIA-0181,DIADATA Excel file.xls · DIADATA
+183,BR047DIA,Rio Paraguai - Coreggo Sao Pedro,Brazil,DIA,Y,A1,S,0,,9,,9,-56.38,-14.52,,,Historical reference,DIA-0182,DIADATA Excel file.xls · DIADATA
+184,BR048DIA,Rio Paranatinga,Brazil,DIA,Y,A1,S,0,1964-01-01,7,,9,-54.22,-14.43,,,Historical reference,DIA-0183,DIADATA Excel file.xls · DIADATA
+185,BR049DIA,Rio Coluene,Brazil,DIA,Y,A1,S,0,,9,,9,-53.37,-13.92,,,Historical reference,DIA-0184,DIADATA Excel file.xls · DIADATA
+186,BR050DIA,Rio Paraguaizinho - Mergueiro,Brazil,DIA,Y,A1,S,0,,9,,9,-56.98,-14.52,,,Historical reference,DIA-0185,DIADATA Excel file.xls · DIADATA
+187,BR051DIA,Rio Coxim (MS),Brazil,DIA,Y,A1,S,0,1946-01-01,7,01/01/1946,7,-54.55,-18.73,,,Historical reference,DIA-0186,DIADATA Excel file.xls · DIADATA
+188,BR052DIA,Aquidauana River,Brazil,DIA,YA,C3,S,0,,9,,9,-56.83,-19.73,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+189,BR053DIA,Brilhante River,Brazil,DIA,YA,C3,S,0,,9,,9,-54.55,-21.8,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+190,BR054DIA,Rio Dourados,Brazil,DIA,Y,A1,S,0,1946-01-01,7,,9,-47.43,-18.45,,,Historical reference,DIA-0189,DIADATA Excel file.xls · DIADATA
+191,BR055DIA,Riberao Varadouro,Brazil,DIA,Y,A1,S,0,,9,,9,-54.92,-20.62,,,Historical reference,DIA-0190,DIADATA Excel file.xls · DIADATA
+192,BR056DIA,Norte de Pedro Gomes,Brazil,DIA,Y,A1,S,0,,9,,9,-54.62,-18.03,,,Historical reference,DIA-0191,DIADATA Excel file.xls · DIADATA
+193,BR057DIA,Riberao Fala Verdada,Brazil,DIA,Y,A1,S,0,,9,,9,-54.78,-19.77,,,Historical reference,DIA-0192,DIADATA Excel file.xls · DIADATA
+194,BR058DIA,Rio Santa Maria,Brazil,DIA,Y,A1,S,0,,9,,9,-54.02,-21.87,,,Historical reference,DIA-0193,DIADATA Excel file.xls · DIADATA
+195,BR059DIA,Rio Figueria,Brazil,DIA,Y,A1,S,0,,9,,9,-54.6,-18.37,,,Historical reference,DIA-0194,DIADATA Excel file.xls · DIADATA
+196,BR060DIA,Anastacio,Brazil,DIA,Y,A1,S,0,,9,,9,-55.87,-20.5,,,Historical reference,DIA-0195,DIADATA Excel file.xls · DIADATA
+197,BR061DIA,Rio Piquiri - 1,Brazil,DIA,Y,A1,S,0,,9,,9,-54.53,-17.93,,,Historical reference,DIA-0196,DIADATA Excel file.xls · DIADATA
+198,BR062DIA,Rio Piquiri - 2,Brazil,DIA,Y,A1,S,0,,9,,9,-54.43,-17.7,,,Historical reference,DIA-0197,DIADATA Excel file.xls · DIADATA
+199,BR063DIA,Rio Taquari - Mirim - 1,Brazil,DIA,Y,A1,S,0,1946-01-01,7,01/01/1946,7,-54.82,-18.68,,,Historical reference,DIA-0198,DIADATA Excel file.xls · DIADATA
+200,BR064DIA,Rio Taquari - Mirim - 2,Brazil,DIA,Y,A1,S,0,1946-01-01,7,01/01/1946,7,-54.82,-18.87,,,Historical reference,DIA-0199,DIADATA Excel file.xls · DIADATA
+201,BR065DIA,Rio Taquari - 1,Brazil,DIA,Y,A1,S,0,1946-01-01,7,01/01/1946,7,-54.47,-18.28,,,Historical reference,DIA-0200,DIADATA Excel file.xls · DIADATA
+202,BR066DIA,Rio Taquari - 2,Brazil,DIA,Y,A1,S,0,1946-01-01,7,01/01/1946,7,-54.62,-18.3,,,Historical reference,DIA-0201,DIADATA Excel file.xls · DIADATA
+203,BR067DIA,Rio Taquari - 3,Brazil,DIA,Y,A1,S,0,1946-01-01,7,01/01/1946,7,-53.7,-17.9,,,Historical reference,DIA-0202,DIADATA Excel file.xls · DIADATA
+204,BR068DIA,Chapada Diamantina,Brazil,DIA,Y,C3,S,0,1946-01-01,7,01/01/1946,7,-42.25,-12.5,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+205,BR069DIA,Sincora,Brazil,DIA,Y,C3,S,0,1946-01-01,7,01/01/1946,7,-41.07,-13.62,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+206,BR070DIA,Andarai,Brazil,DIA,Y,C3,S,0,1946-01-01,7,01/01/1946,7,-40.03,-14.2,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+207,BR071DIA,Camprestre,Brazil,DIA,Y,C3,S,0,1946-01-01,7,01/01/1946,7,-40.13,-12.45,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+208,BR072DIA,Palmeiras,Brazil,DIA,Y,C3,S,0,1946-01-01,7,01/01/1946,7,-42.3,-14.63,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+209,BR073DIA,Assurua,Brazil,DIA,Y,C3,S,0,1946-01-01,7,01/01/1946,7,-42.67,-11.3,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+210,BR074DIA,Brotas,Brazil,DIA,Y,C3,S,0,1946-01-01,7,01/01/1946,7,-43.7,-14.17,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+211,BR075DIA,Lencois,Brazil,DIA,Y,B2; C3,S,0,1946-01-01,7,01/01/1946,7,-41.38,-12.57,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+212,BR076DIA,Moro do Chapeu,Brazil,DIA,Y,A1,S,0,1946-01-01,7,01/01/1946,8,-41.15,-11.55,,,Historical reference,DIA-0211,DIADATA Excel file.xls · DIADATA
+213,BR077DIA,Ferro Doido; Garmipos Boiada,Brazil,DIA,Y,A1,S,0,,9,,9,-41.1,-11.58,,,Historical reference,DIA-0212,DIADATA Excel file.xls · DIADATA
+214,BR078DIA,Mucuge River,Brazil,DIA,Y,C3,S,0,1946-01-01,7,01/01/1946,7,-41.35,-12.95,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+215,BR079DIA,Barra do Tarrachi,Brazil,DIA,Y,A1,S,0,,9,,9,-38.33,-8.93,,,Historical reference,DIA-0214,DIADATA Excel file.xls · DIADATA
+216,BR080DIA,Santo Inacio,Brazil,DIA,Y,A1,S,0,1946-01-01,7,01/01/1946,7,-42.73,-11.1,,,Historical reference,DIA-0215,DIADATA Excel file.xls · DIADATA
+217,BR081DIA,Rio Preto,Brazil,DIA,Y,A1,S,0,,9,,9,-47.4,-18.27,,,Historical reference,DIA-0216,DIADATA Excel file.xls · DIADATA
+218,BR082DIA,Pocos,Brazil,DIA,Y,A1,S,0,,9,,9,-42.73,-11.08,,,Historical reference,DIA-0217,DIADATA Excel file.xls · DIADATA
+219,BR083DIA,Diamantina,Brazil,DIA,Y,A1,S,0,1946-01-01,7,01/01/1946,7,-43.6,-18.25,,,Historical reference,DIA-0218,DIADATA Excel file.xls · DIADATA
+220,BR084DIA,Maria Nunes,Brazil,DIA,YC,C3,S,0,1946-01-01,7,01/01/1946,7,-43.6,-18.25,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+221,BR085DIA,Extracao,Brazil,DIA,Y,A1,S,0,1946-01-01,8,01/01/1946,8,-43.53,-18.3,,,Historical reference,DIA-0220,DIADATA Excel file.xls · DIADATA
+222,BR086DIA,Serrinha,Brazil,DIA,Y,A1,S,0,1946-01-01,8,01/01/1946,8,-43.6,-18.3,,,Historical reference,DIA-0221,DIADATA Excel file.xls · DIADATA
+223,BR087DIA,Sopa,Brazil,DIA,Y,A1,S,0,1946-01-01,8,01/01/1946,8,-43.73,-18.2,,,Historical reference,DIA-0222,DIADATA Excel file.xls · DIADATA
+224,BR088DIA,Damasio (Damasio Sapa),Brazil,DIA,Y,A1,S,0,,9,01/01/1946,8,-43.72,-18.1,,,Historical reference,DIA-0223,DIADATA Excel file.xls · DIADATA
+225,BR089DIA,Datas,Brazil,DIA,Y,C3,S,0,1946-01-01,8,01/01/1946,8,-43.67,-18.42,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+226,BR090DIA,Guinda,Brazil,DIA,Y,A1,S,0,1946-01-01,8,01/01/1946,8,-43.7,-18.25,,,Historical reference,DIA-0225,DIADATA Excel file.xls · DIADATA
+227,BR091DIA,Mendanha,Brazil,DIA,Y,A1,S,0,1946-01-01,8,01/01/1946,8,-43.6,-18.12,,,Historical reference,DIA-0226,DIADATA Excel file.xls · DIADATA
+228,BR092DIA,Sao Joao da Chapada,Brazil,DIA,Y,C3,S,0,1946-01-01,7,01/01/1946,8,-43.78,-18.08,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+229,BR093DIA,Campo do Sampaio,Brazil,DIA,Y,A1,S,0,1946-01-01,7,01/01/1946,8,-43.78,-18.08,,,Historical reference,DIA-0228,DIADATA Excel file.xls · DIADATA
+230,BR094DIA,Jequitinhonha,Brazil,DIA,YC,A1,S,0,1946-01-01,8,01/01/1946,8,-43.67,-17.67,,,Historical reference,DIA-0229,DIADATA Excel file.xls · DIADATA
+231,BR095DIA,Cocaes,Brazil,DIA,Y,C3,S,0,,9,,9,-43.45,-19.85,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+232,BR096DIA,Grao Mogol,Brazil,DIA,Y,A1,S,0,1946-01-01,7,01/01/1946,7,-42.67,-16.67,,,Historical reference,DIA-0231,DIADATA Excel file.xls · DIADATA
+233,BR097DIA,Canabrava,Brazil,DIA,YA,B2,S,0,1946-01-01,7,01/01/1946,7,-45.57,-17.3,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+234,BR098DIA,Rio Uberaba,Brazil,DIA,YA,B2,S,0,1946-01-01,7,01/01/1946,7,-47.85,-19.36,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+235,BR099DIA,Coromandel,Brazil,DIA,Y,A1,S,0,1946-01-01,7,01/01/1946,7,-47.17,-18.5,,,Historical reference,DIA-0234,DIADATA Excel file.xls · DIADATA
+236,BR100DIA,Santo Antonio,Brazil,DIA,Y,A1,S,0,1946-01-01,8,01/01/1946,8,-46.97,-18.4,,,Historical reference,DIA-0235,DIADATA Excel file.xls · DIADATA
+237,BR101DIA,Alto Paranaiba - 1,Brazil,DIA,Y,A1,S,0,1946-01-01,8,01/01/1946,8,-47.2,-18.63,,,Historical reference,DIA-0236,DIADATA Excel file.xls · DIADATA
+238,BR102DIA,Rio Santo Inacio,Brazil,DIA,U,C3,S,0,,9,,9,-47.22,-18.47,,,Production code,,DIADATA Excel file.xls · DIADATA
+239,BR103DIA,Fazenda Gamela,Brazil,DIA,YA,C3,S,0,1946-01-01,7,,9,-47.17,-18.5,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+240,BR104DIA,Rio Douradinho,Brazil,DIA,Y,A1,S,0,1946-01-01,7,,9,-47.13,-18.62,,,Historical reference,DIA-0239,DIADATA Excel file.xls · DIADATA
+241,BR105DIA,Estrela do Sul,Brazil,DIA,Y,C3,S,0,1946-01-01,7,,9,-47.7,-18.77,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+242,BR106DIA,Parauna,Brazil,DIA,Y,A1,S,0,1946-01-01,8,01/01/1946,8,-43.78,-18.63,,,Historical reference,DIA-0241,DIADATA Excel file.xls · DIADATA
+243,BR107DIA,Rio Do Sono,Brazil,DIA,Y,A1,S,0,1946-01-01,8,01/01/1946,8,-47.93,-18.5,,,Historical reference,DIA-0242,DIADATA Excel file.xls · DIADATA
+244,BR108DIA,Abaete,Brazil,DIA,Y,A1,S,0,1946-01-01,7,01/01/1946,7,-46.03,-18.93,,,Historical reference,DIA-0243,DIADATA Excel file.xls · DIADATA
+245,BR109DIA,Rio Pardo Pequena,Brazil,DIA,Y,A1,S,0,,9,,9,-43.8,-18.4,,,Historical reference,DIA-0244,DIADATA Excel file.xls · DIADATA
+246,BR110DIA,Rio Pardo,Brazil,DIA,Y,A1,S,0,1946-01-01,7,01/01/1946,7,-47.0,-21.58,,,Historical reference,DIA-0245,DIADATA Excel file.xls · DIADATA
+247,BR111DIA,Sao Goncalo do Rio das Pedras,Brazil,DIA,Y,A1,S,0,1946-01-01,7,,9,-43.5,-18.53,,,Historical reference,DIA-0246,DIADATA Excel file.xls · DIADATA
+248,BR112DIA,Rio Manso,Brazil,DIA,Y,A1,S,0,1946-01-01,8,01/01/1946,8,-56.05,-14.85,,,Historical reference,DIA-0247,DIADATA Excel file.xls · DIADATA
+249,BR113DIA,Corrego Velho,Brazil,DIA,Y,A1,S,0,,9,,9,-43.55,-17.93,,,Historical reference,DIA-0248,DIADATA Excel file.xls · DIADATA
+250,BR114DIA,Ribeirao Morrinhos,Brazil,DIA,Y,A1,S,0,1946-01-01,7,,9,-51.23,-16.9,,,Historical reference,DIA-0249,DIADATA Excel file.xls · DIADATA
+251,BR115DIA,Garimpo Mateiro,Brazil,DIA,P1,A1,S,0,,9,,9,-50.47,-18.83,,,Production code,,DIADATA Excel file.xls · DIADATA
+252,BR116DIA,Desemboque,Brazil,DIA,Y,A1,S,0,,9,,9,-43.47,-18.13,,,Historical reference,DIA-0251,DIADATA Excel file.xls · DIADATA
+253,BR117DIA,Rio Parauna,Brazil,DIA,Y,A1,S,0,,9,,9,-43.6,-18.67,,,Historical reference,DIA-0252,DIADATA Excel file.xls · DIADATA
+254,BR118DIA,Santa Maria (MG),Brazil,DIA,Y,A1,S,0,,9,,9,-43.45,-17.83,,,Historical reference,DIA-0253,DIADATA Excel file.xls · DIADATA
+255,BR119DIA,Corrego Bom Sucesso,Brazil,DIA,U,A1,S,0,,9,,9,-43.47,-18.65,,,Production code,,DIADATA Excel file.xls · DIADATA
+256,BR120DIA,Rio Bora,Brazil,DIA,U,A1,S,0,,9,,9,-47.5,-19.92,,,Production code,,DIADATA Excel file.xls · DIADATA
+257,BR121DIA,Fazenda Velha,Brazil,DIA,U,A1,S,0,,9,,9,-47.97,-19.72,,,Production code,,DIADATA Excel file.xls · DIADATA
+258,BR122DIA,Tiros,Brazil,DIA,Y,C3,S,0,1946-01-01,8,01/01/1946,8,-45.97,-19.0,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+259,BR123DIA,Romaria,Brazil,DIA,Y,C3,S,0,1946-01-01,7,01/01/1946,7,-47.63,-18.88,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+260,BR124DIA,Barao de Cocais,Brazil,DIA,U,C3,S,0,,9,,9,-43.47,-19.93,,,Production code,,DIADATA Excel file.xls · DIADATA
+261,BR125DIA,Corrego Lamarao,Brazil,DIA,Y,A1,S,0,,9,,9,-47.33,-18.08,,,Historical reference,DIA-0260,DIADATA Excel file.xls · DIADATA
+262,BR126DIA,Cabeceiras do Sao Francisco,Brazil,DIA,U,A1,S,0,,9,,9,-46.4,-20.43,,,Production code,,DIADATA Excel file.xls · DIADATA
+263,BR127DIA,Rio Canoas,Brazil,DIA,U,A1,S,0,,9,,9,-47.33,-20.4,,,Production code,,DIADATA Excel file.xls · DIADATA
+264,BR128DIA,Jequitai,Brazil,DIA,Y,C3; B2,S,0,1946-01-01,8,01/01/1946,8,-44.47,-17.25,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+265,BR129DIA,Serra Nova,Brazil,DIA,Y,C3; B2,S,0,1946-01-01,8,01/01/1946,8,-42.73,-15.65,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+266,BR130DIA,Porteirinha,Brazil,DIA,Y,C3; B2,S,0,1946-01-01,8,01/01/1946,8,-43.03,-15.73,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+267,BR131DIA,Itacambira,Brazil,DIA,Y,C3; B2,S,0,1946-01-01,8,01/01/1946,8,-43.3,-17.07,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+268,BR132DIA,Serra do Cipo,Brazil,DIA,Y,C3; B2,S,0,1946-01-01,8,01/01/1946,8,-42.65,-19.0,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+269,BR133DIA,Serra das Cambotas,Brazil,DIA,Y,B2,S,0,1946-01-01,8,01/01/1946,8,-43.6,-19.68,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+270,BR134DIA,Rio Aiuruoca,Brazil,DIA,Y,B2,S,0,1946-01-01,8,01/01/1946,8,-44.52,-22.06,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+271,BR135DIA,Delfinopolis,Brazil,DIA,Y,C3; B2,S,0,1946-01-01,8,01/01/1946,8,-46.85,-20.33,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+272,BR136DIA,Vargem Bonita,Brazil,DIA,Y,C3; B2,S,0,1946-01-01,7,01/01/1946,8,-46.37,-20.33,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+273,BR137DIA,Rio Ibia,Brazil,DIA,Y,C3; B2,S,0,1946-01-01,8,01/01/1946,8,-46.53,-19.48,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+274,BR138DIA,Santa Fe de Minas,Brazil,DIA,Y,B2,S,0,1946-01-01,8,01/01/1946,8,-45.48,-16.66,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+275,BR139DIA,Francisco Dumont,Brazil,DIA,Y,B2,S,0,1946-01-01,8,01/01/1946,8,-43.87,-17.3,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+276,BR140DIA,Carmo do Paranaiba,Brazil,DIA,Y,C3,S,0,,9,,9,-46.35,-18.98,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+277,BR141DIA,Grupiara,Brazil,DIA,U,C3,S,0,,9,,9,-47.73,-18.5,,,Production code,,DIADATA Excel file.xls · DIADATA
+278,BR142DIA,Cascalho Rico,Brazil,DIA,U,C3,S,0,,9,,9,-47.87,-18.57,,,Production code,,DIADATA Excel file.xls · DIADATA
+279,BR143DIA,Tupaciguara,Brazil,DIA,Y,C3,S,0,1946-01-01,8,01/01/1946,8,-48.7,-18.58,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+280,BR144DIA,Monte Carmelo,Brazil,DIA,Y,C3,S,0,1946-01-01,7,,9,-47.48,-18.72,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+281,BR145DIA,Ituiutaba,Brazil,DIA,P1,C3,S,0,1946-01-01,8,01/01/1946,8,-49.47,-18.97,,,Production code,,DIADATA Excel file.xls · DIADATA
+282,BR146DIA,Patos,Brazil,DIA,U,C3,S,0,,9,,9,-46.52,-18.59,,,Production code,,DIADATA Excel file.xls · DIADATA
+283,BR147DIA,Rio Bagagem - 1,Brazil,DIA,Y,A1,S,0,1946-01-01,7,01/01/1946,8,-47.57,-18.85,,,Historical reference,DIA-0282,DIADATA Excel file.xls · DIADATA
+284,BR148DIA,Rio Bagagem - 2,Brazil,DIA,Y,A1,S,0,1946-01-01,7,01/01/1946,8,-47.77,-18.57,,,Historical reference,DIA-0283,DIADATA Excel file.xls · DIADATA
+285,BR149DIA,Agua Suja,Brazil,DIA,Y,A1,S,0,1946-01-01,7,01/01/1946,8,-48.28,-10.9,,,Historical reference,DIA-0284,DIADATA Excel file.xls · DIADATA
+286,BR150DIA,Rio Tocantins,Brazil,DIA,Y,A1,S,0,1946-01-01,7,01/01/1946,8,-48.87,-5.28,,,Historical reference,DIA-0285,DIADATA Excel file.xls · DIADATA
+287,BR151DIA,Tocantins,Brazil,DIA,Y,A1,S,0,1946-01-01,8,01/01/1946,8,-48.5,-5.33,,,Historical reference,DIA-0286,DIADATA Excel file.xls · DIADATA
+288,BR152DIA,Rio Taquaracu,Brazil,DIA,Y,A1,S,0,,9,,9,-48.3,-1.32,,,Historical reference,DIA-0287,DIADATA Excel file.xls · DIADATA
+289,BR153DIA,Filadelfia,Brazil,DIA,YA,C3,S,0,,9,,9,-47.5,-7.35,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+290,BR154DIA,Wanderlandia,Brazil,DIA,YA,F,S,0,,9,,9,-47.88,-6.88,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+291,BR155DIA,Nova Olinda,Brazil,DIA,YA,G,S,1,,9,,9,0.0,0.0,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+292,BR156DIA,Miracema do Norte,Brazil,DIA,YA,C3,S,0,,9,,9,-48.37,-9.65,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+293,BR157DIA,Presidente Kennedy,Brazil,DIA,YA,F,S,0,,9,,9,-48.63,-8.63,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+294,BR158DIA,Taquaracu River,Brazil,DIA,YA,C3,S,0,,9,,9,-48.4,-10.25,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+295,BR159DIA,Garrafas River,Brazil,DIA,YA,C3,S,0,,9,,9,-47.27,-11.4,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+296,BR160DIA,Gameleira River,Brazil,DIA,YA,G,S,1,,9,,9,0.0,0.0,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+297,BR161DIA,Rio Lajeado,Brazil,DIA,Y,A1,S,0,,9,,9,-47.6,-10.0,,,Historical reference,DIA-0296,DIADATA Excel file.xls · DIADATA
+298,BR162DIA,Fazenda Rio Vermelho,Brazil,DIA,Y,A1,S,0,,9,,9,-47.22,-10.38,,,Historical reference,DIA-0297,DIADATA Excel file.xls · DIADATA
+299,BR163DIA,Rio Tabacao,Brazil,DIA,Y,A1,S,0,,9,,9,-48.35,-9.22,,,Historical reference,DIA-0298,DIADATA Excel file.xls · DIADATA
+300,BR164DIA,Lajeado,Brazil,DIA,Y,A1,S,0,,9,,9,-48.35,-9.77,,,Historical reference,DIA-0299,DIADATA Excel file.xls · DIADATA
+301,BR165DIA,Areias River,Brazil,DIA,YA,G,S,1,,9,,9,0.0,0.0,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+302,BR166DIA,Rio Areais,Brazil,DIA,Y,A1,S,0,,9,,9,-57.0,-14.5,,,Historical reference,DIA-0301,DIADATA Excel file.xls · DIADATA
+303,BR167DIA,Barra Grande,Brazil,DIA,YA,B2,S,0,1946-01-01,7,01/01/1946,7,-49.0,-20.0,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+304,BR168DIA,Franca,Brazil,DIA,Y,C3,S,0,1946-01-01,8,01/01/1946,8,-47.4,-20.53,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+305,BR169DIA,Patrocinio Paulista,Brazil,DIA,Y,C3,S,0,,9,,9,-47.28,-20.63,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+306,BR170DIA,Verde River (SP),Brazil,DIA,U,G,S,1,,9,,9,0.0,0.0,,,Production code,,DIADATA Excel file.xls · DIADATA
+307,BR171DIA,Itarare (SP),Brazil,DIA,U,C3,S,0,,9,,9,-49.7,-23.17,,,Production code,,DIADATA Excel file.xls · DIADATA
+308,BR172DIA,Aragarcas,Brazil,DIA,Y,A1,S,0,1946-01-01,8,01/01/1946,8,-52.13,-15.75,,,Historical reference,DIA-0307,DIADATA Excel file.xls · DIADATA
+309,BR173DIA,Rio Claro (GO),Brazil,DIA,Y,A1,S,0,1946-01-01,8,,9,-51.8,-17.82,,,Historical reference,DIA-0308,DIADATA Excel file.xls · DIADATA
+310,BR174DIA,Rio Piloes,Brazil,DIA,Y,A1,S,0,1946-01-01,8,,9,-51.03,-16.13,,,Historical reference,DIA-0309,DIADATA Excel file.xls · DIADATA
+311,BR175DIA,Rio Piranhas,Brazil,DIA,Y,A1,S,0,,9,,9,-51.8,-16.6,,,Historical reference,DIA-0310,DIADATA Excel file.xls · DIADATA
+312,BR176DIA,Rio Verde - 1,Brazil,DIA,U,A1,S,0,,9,,9,-50.85,-19.03,,,Production code,,DIADATA Excel file.xls · DIADATA
+313,BR177DIA,Rio Verde - 2,Brazil,DIA,U,A1,S,0,,9,,9,-52.68,-17.68,,,Production code,,DIADATA Excel file.xls · DIADATA
+314,BR178DIA,Rio Caiapo,Brazil,DIA,Y,A1,S,0,1946-01-01,8,,9,-54.45,-14.4,,,Historical reference,DIA-0313,DIADATA Excel file.xls · DIADATA
+315,BR179DIA,Mineiros,Brazil,DIA,U,C3,S,0,,9,,9,-52.57,-17.57,,,Production code,,DIADATA Excel file.xls · DIADATA
+316,BR180DIA,Colinas,Brazil,DIA,U,A1,S,0,,9,,9,-48.13,-14.15,,,Production code,,DIADATA Excel file.xls · DIADATA
+317,BR181DIA,Santa Marta River,Brazil,DIA,YA,C3,S,0,,9,,9,-49.73,-16.68,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+318,BR182DIA,Bonito River,Brazil,DIA,YA,C3,S,0,,9,,9,-51.82,-16.95,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+319,BR183DIA,Apore River,Brazil,DIA,YA,C3,S,0,,9,,9,-52.02,-18.97,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+320,BR184DIA,Verde River,Brazil,DIA,YA,G,S,1,,9,,9,0.0,0.0,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+321,BR185DIA,Verissimo River,Brazil,DIA,YA,C3,S,0,1946-01-01,8,01/01/1946,8,-48.33,-18.38,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+322,BR186DIA,Rio Vai et Vem,Brazil,DIA,U,A1,S,0,,9,,9,-48.12,-17.9,,,Production code,,DIADATA Excel file.xls · DIADATA
+323,BR187DIA,Rio Gerrado de Fora,Brazil,DIA,U,A1,S,0,,9,,9,-50.33,-16.33,,,Production code,,DIADATA Excel file.xls · DIADATA
+324,BR188DIA,Maraba,Brazil,DIA,Y,C3,S,0,1946-01-01,7,01/01/1946,7,-49.12,-5.35,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+325,BR189DIA,Vila Bela,Brazil,DIA,Y,A1,S,0,,9,,9,-49.37,-4.62,,,Historical reference,DIA-0324,DIADATA Excel file.xls · DIADATA
+326,BR190DIA,Anuera,Brazil,DIA,Y,A1,S,0,,9,,9,-49.62,-4.17,,,Historical reference,DIA-0325,DIADATA Excel file.xls · DIADATA
+327,BR191DIA,Cerro Capitari,Brazil,DIA,Y,A1,S,0,,9,,9,-49.5,-4.5,,,Historical reference,DIA-0326,DIADATA Excel file.xls · DIADATA
+328,BR192DIA,East of Aveiro,Brazil,DIA,Y,A1,S,0,,9,,9,-55.05,-3.82,,,Historical reference,DIA-0327,DIADATA Excel file.xls · DIADATA
+329,BR193DIA,Rio Jamanxim - 1,Brazil,DIA,Y,A1,S,0,,9,,9,-55.85,-6.05,,,Historical reference,DIA-0328,DIADATA Excel file.xls · DIADATA
+330,BR194DIA,Manuelzinho,Brazil,DIA,Y,A1,S,0,,9,,9,-54.8,-7.4,,,Historical reference,DIA-0329,DIADATA Excel file.xls · DIADATA
+331,BR195DIA,Rio Jamanxim - 2,Brazil,DIA,Y,A1,S,0,,9,,9,-55.82,-5.73,,,Historical reference,DIA-0330,DIADATA Excel file.xls · DIADATA
+332,BR196DIA,Gilbues,Brazil,DIA,Y,A1,S,0,1946-01-01,7,01/01/1946,7,-45.25,-9.75,,,Historical reference,DIA-0331,DIADATA Excel file.xls · DIADATA
+333,BR197DIA,Monte Alegre,Brazil,DIA,Y,C3,S,0,1946-01-01,7,01/01/1946,7,-45.53,-10.08,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+334,BR198DIA,Paus,Brazil,DIA,Y,A1,S,0,,9,,9,-44.8,-9.58,,,Historical reference,DIA-0333,DIADATA Excel file.xls · DIADATA
+335,BR199DIA,Rio Bomjardim,Brazil,DIA,Y,A1,S,0,,9,,9,-45.4,-9.8,,,Historical reference,DIA-0334,DIADATA Excel file.xls · DIADATA
+336,BR200DIA,Rio Gargueia,Brazil,DIA,Y,A1,S,0,,9,,9,-44.07,-8.67,,,Historical reference,DIA-0335,DIADATA Excel file.xls · DIADATA
+337,BR201DIA,Djilbers,Brazil,DIA,U,A1,S,0,,9,,9,-44.87,-8.57,,,Production code,,DIADATA Excel file.xls · DIADATA
+338,BR202DIA,Santa Filomena,Brazil,DIA,U,A1,S,0,,9,,9,-45.62,-9.62,,,Production code,,DIADATA Excel file.xls · DIADATA
+339,BR203DIA,Rio das Cinzas,Brazil,DIA,Y,A1,S,0,1946-01-01,7,,9,-49.97,-23.83,,,Historical reference,DIA-0338,DIADATA Excel file.xls · DIADATA
+340,BR204DIA,Tibagi,Brazil,DIA,Y,A1,S,0,1946-01-01,7,01/01/1946,7,-50.42,-24.52,,,Historical reference,DIA-0339,DIADATA Excel file.xls · DIADATA
+341,BR205DIA,Itarare (Parana),Brazil,DIA,U,C3,S,0,,9,,9,-49.7,-23.17,,,Production code,,DIADATA Excel file.xls · DIADATA
+342,BR206DIA,Laranjinhas Basin,Brazil,DIA,U,C3,S,0,,9,,9,-50.67,-23.25,,,Production code,,DIADATA Excel file.xls · DIADATA
+343,BR207DIA,Jaguariaiva Basin,Brazil,DIA,U,C3,S,0,,9,,9,-49.55,-23.93,,,Production code,,DIADATA Excel file.xls · DIADATA
+344,BR208DIA,Vila Nova,Brazil,DIA,Y,C3,S,0,1946-01-01,7,,9,-51.97,-1.15,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+345,BR209DIA,Santa Maria (AP),Brazil,DIA,Y,A1,S,0,1946-01-01,7,,9,-51.83,0.37,,,Historical reference,DIA-0344,DIADATA Excel file.xls · DIADATA
+346,BR210DIA,Vila Santa Maria placers,Brazil,DIA,Y,A1,S,0,1946-01-01,7,,9,-52.0,0.5,,,Historical reference,DIA-0345,DIADATA Excel file.xls · DIADATA
+347,BR211DIA,Rio Mau; Aperatar da Hora,Brazil,DIA,Y,A1,S,0,1946-01-01,7,01/01/1946,7,-59.75,4.42,,,Historical reference,DIA-0346,DIADATA Excel file.xls · DIADATA
+348,BR212DIA,Rio Cotingo,Brazil,DIA,Y,A1,S,0,1946-01-01,7,,9,-60.5,4.65,,,Historical reference,DIA-0347,DIADATA Excel file.xls · DIADATA
+349,BR213DIA,Rio Quino,Brazil,DIA,U,A1,S,0,1946-01-01,7,,9,-60.67,4.67,,,Production code,,DIADATA Excel file.xls · DIADATA
+350,BR214DIA,Mau/Xiriqui,Brazil,DIA,Y,A1,S,0,,9,,9,-59.87,4.47,,,Different country,,DIADATA Excel file.xls · DIADATA
+351,BR215DIA,Fazenda Suapi,Brazil,DIA,U,A1,S,0,1946-01-01,7,,9,-60.85,4.6,,,Production code,,DIADATA Excel file.xls · DIADATA
+352,BR216DIA,Tepequem,Brazil,DIA,Y,A1,S,0,1946-01-01,8,01/01/1950,8,-61.75,3.75,,,Historical reference,DIA-0351,DIADATA Excel file.xls · DIADATA
+353,BR217DIA,Rio Tacutu,Brazil,DIA,Y,A1,S,0,1946-01-01,7,,9,-60.1,3.63,,,Historical reference,DIA-0352,DIADATA Excel file.xls · DIADATA
+354,BR218DIA,Uraricoera,Brazil,DIA,Y,C3,S,0,,9,,9,-60.5,3.03,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+355,BR219DIA,Rio Mao,Brazil,DIA,U,A1,S,0,,9,,9,-60.0,4.28,,,Production code,,DIADATA Excel file.xls · DIADATA
+356,BR220DIA,Rio Urarica,Brazil,DIA,Y,A1,S,0,,9,,9,-62.38,3.6,,,Historical reference,DIA-0355,DIADATA Excel file.xls · DIADATA
+357,BR221DIA,Mina Velha,Brazil,DIA,Y,A1,S,0,,9,,9,-60.17,4.55,,,Historical reference,DIA-0356,DIADATA Excel file.xls · DIADATA
+358,BR222DIA,Orindunque,Brazil,DIA,Y,A1,S,0,,9,,9,-60.07,4.72,,,Historical reference,DIA-0357,DIADATA Excel file.xls · DIADATA
+359,BR223DIA,Boa Vista Municipio,Brazil,DIA,Y,A1,S,0,,9,,9,-60.25,4.57,,,Historical reference,DIA-0358,DIADATA Excel file.xls · DIADATA
+360,BR224DIA,Serra do Tucano,Brazil,DIA,Y,A1,S,0,,9,,9,-59.92,3.42,,,Historical reference,DIA-0359,DIADATA Excel file.xls · DIADATA
+361,BR225DIA,Rio Branco,Brazil,DIA,Y,A1,S,0,,9,,9,-60.0,4.5,,,Different country,,DIADATA Excel file.xls · DIADATA
+362,BR226DIA,Serra do Araca,Brazil,DIA,Y,A1,S,0,,9,,9,-63.05,0.5,,,Historical reference,DIA-0361,DIADATA Excel file.xls · DIADATA
+363,BR227DIA,Santo Antonio do Pao,Brazil,DIA,Y,A1,S,0,,9,,9,-60.47,4.5,,,Historical reference,DIA-0362,DIADATA Excel file.xls · DIADATA
+364,BR228DIA,Imperatriz,Brazil,DIA,U,C3,S,0,,9,,9,-47.48,-5.53,,,Production code,,DIADATA Excel file.xls · DIADATA
+365,BR229DIA,Rio Manuel Alves,Brazil,DIA,Y,A1,S,0,,9,,9,-47.33,-7.62,,,Historical reference,DIA-0364,DIADATA Excel file.xls · DIADATA
+366,BR230DIA,Pau Grosso,Brazil,DIA,Y,A1,S,0,,9,,9,-57.0,-14.38,,,Historical reference,DIA-0365,DIADATA Excel file.xls · DIADATA
+367,BR231DIA,Rio Roosevelt,Brazil,DIA,YA,A1,S,0,,9,,9,-60.43,-11.48,,,Historical reference,DIA-0366,DIADATA Excel file.xls · DIADATA
+368,BR232DIA,Rio Jiparana,Brazil,DIA,YA,A1,S,0,,9,,9,-61.72,-9.28,,,Historical reference,DIA-0367,DIADATA Excel file.xls · DIADATA
+369,BR233DIA,Machado,Brazil,DIA,Y,C3,S,0,1946-01-01,7,,9,-62.36,-4.92,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+370,BR234DIA,Pimenta Bueno,Brazil,DIA,U,C3,S,0,,9,,9,-61.2,-11.65,,,Production code,,DIADATA Excel file.xls · DIADATA
+371,BR235DIA,Rio Aripuana,Brazil,DIA,Y,C3,S,0,,9,,9,-60.38,-5.12,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+372,BR236DIA,Seco do Brasil,Brazil,DIA,Y,A1,S,0,,9,,9,-61.22,-11.63,,,Historical reference,DIA-0371,DIADATA Excel file.xls · DIADATA
+373,BR237DIA,Rio Tenente Marques,Brazil,DIA,Y,A1,S,0,,9,,9,-59.97,-11.48,,,Historical reference,DIA-0372,DIADATA Excel file.xls · DIADATA
+374,BR238DIA,Seco de Araca,Brazil,DIA,Y,A1,S,0,,9,,9,-60.82,-13.0,,,Historical reference,DIA-0373,DIADATA Excel file.xls · DIADATA
+375,BR239DIA,Alto Paranaiba - 2,Brazil,DIA,Y,A1,S,0,,9,,9,-44.72,-9.53,,,Historical reference,DIA-0374,DIADATA Excel file.xls · DIADATA
+376,UV001DIA,Barsalogo,Burkina Faso,DIA,U,C3,U,0,,9,,9,-1.05,13.42,,,Production code,,DIADATA Excel file.xls · DIADATA
+377,UV002DIA,Soudougou,Burkina Faso,DIA,N,C1,P,0,,9,,0,-1.52,13.95,,,Production code,,DIADATA Excel file.xls · DIADATA
+378,UV003DIA,Baorolega,Burkina Faso,DIA,U,G,U,1,,9,,9,0.0,0.0,,,Production code,,DIADATA Excel file.xls · DIADATA
+379,UV004DIA,Zabre,Burkina Faso,DIA,U,C3,U,0,,9,,9,-0.63,11.17,,,Production code,,DIADATA Excel file.xls · DIADATA
+380,BM001DIA,Tanai,Burma,DIA,U,C3,S,0,,9,,9,96.32,25.62,,,Production code,,DIADATA Excel file.xls · DIADATA
+381,BM002DIA,Momeik,Burma,DIA,Y,A1,S,0,1971-06-01,3,,9,96.48,22.92,,,Historical reference,DIA-0380,DIADATA Excel file.xls · DIADATA
+382,BM003DIA,Ohngaing,Burma,DIA,P1,A1,S,0,,9,,9,96.48,22.92,,,Production code,,DIADATA Excel file.xls · DIADATA
+383,BM004DIA,Putao,Burma,DIA,P1,C3,S,0,,9,,9,97.4,27.36,,,Production code,,DIADATA Excel file.xls · DIADATA
+384,BM005DIA,Theindaw,Burma,DIA,Y,B2; C3,S,0,1985-07-01,3,01/01/1986,8,99.15,12.32,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+385,BM006DIA,Myatsawnyinaung,Burma,DIA,YA,C3,S,0,1981-01-01,8,01/01/1981,8,96.43,18.93,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+386,BM007DIA,Kayaukmedaung - Shwechaung Area,Burma,DIA,P1,C1,S,0,1987-01-01,7,,9,99.15,13.67,,,Production code,,DIADATA Excel file.xls · DIADATA
+387,CM001DIA,Vina River,Cameroon,DIA,YA,C3,S,0,,9,,9,15.08,7.8,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+388,CA001DIA,Diavik Mine,Canada,DIA,Y,A1,P,0,1994-01-01,7,01/04/2003,3,-109.9,64.3,,,Historical reference,DIA-0387,DIADATA Excel file.xls · DIADATA
+389,CA002DIA,Ekati Mine,Canada,DIA,Y,A1,P,0,1991-11-01,3,01/10/1998,3,-110.5,64.75,,,Historical reference,DIA-0388,DIADATA Excel file.xls · DIADATA
+390,CA003DIA,Lac de Gras,Canada,DIA,N,A1,P,0,1991-11-05,1,,0,-110.0,64.5,,,Production code,,DIADATA Excel file.xls · DIADATA
+391,CA004DIA,Jericho Project,Canada,DIA,N,A1,P,0,,9,,0,-111.0,65.92,,,Production code,,DIADATA Excel file.xls · DIADATA
+392,CA005DIA,AK/CJ,Canada,DIA,N,A1,P,0,1996-01-01,7,,0,-109.5,63.5,,,Production code,,DIADATA Excel file.xls · DIADATA
+393,CA006DIA,Wawa,Canada,DIA,N,C3,P,0,1993-01-01,7,,0,-84.78,48.0,,,Production code,,DIADATA Excel file.xls · DIADATA
+394,CA007DIA,Wemindji,Canada,DIA,N,C3,P,0,,9,,0,-77.62,53.78,,,Production code,,DIADATA Excel file.xls · DIADATA
+395,CA008DIA,Coronation Gulf,Canada,DIA,N,A1,P,0,2000-01-01,6,,0,-104.98,65.97,,,Production code,,DIADATA Excel file.xls · DIADATA
+396,CA009DIA,Buffalo Hills,Canada,DIA,N,A1,P,0,1996-01-01,8,,0,-114.25,56.9,,,Production code,,DIADATA Excel file.xls · DIADATA
+397,CA010DIA,Otish Mountains,Canada,DIA,N,A1,P,0,2001-12-01,7,,0,-72.18,52.67,,,Production code,,DIADATA Excel file.xls · DIADATA
+398,CA011DIA,Kirkland Lake Area,Canada,DIA,N,A1,P,0,,9,,0,-79.88,48.25,,,Production code,,DIADATA Excel file.xls · DIADATA
+399,CA012DIA,Fort a la Corne,Canada,DIA,N,A1,P,0,1988-01-01,7,,0,-104.68,53.47,,,Production code,,DIADATA Excel file.xls · DIADATA
+400,CA013DIA,Crossing Creek,Canada,DIA,N,B2,P,0,1956-01-01,7,,0,-114.88,49.83,,,Production code,,DIADATA Excel file.xls · DIADATA
+401,CA014DIA,Kikerk Lake,Canada,DIA,N,A1,P,0,,9,,0,-113.03,67.42,,,Production code,,DIADATA Excel file.xls · DIADATA
+402,CA015DIA,Somerset Island,Canada,DIA,N,A1,P,0,,9,,0,-94.0,73.0,,,Production code,,DIADATA Excel file.xls · DIADATA
+403,CA016DIA,Attawapsikat region,Canada,DIA,N,A1,P,0,1998-01-01,7,,0,-82.43,52.92,,,Production code,,DIADATA Excel file.xls · DIADATA
+404,CA017DIA,Snap Lake,Canada,DIA,N,C3,P,0,1997-01-01,7,,0,-111.25,63.58,,,Production code,,DIADATA Excel file.xls · DIADATA
+405,CA018DIA,Torngat - Twin Mining,Canada,DIA,N,A1,P,0,2000-01-01,7,,0,-63.88,59.5,,,Production code,,DIADATA Excel file.xls · DIADATA
+406,CA019DIA,Jasper Area,Canada,DIA,N,A1,P,0,,9,,0,-117.0,54.0,,,Production code,,DIADATA Excel file.xls · DIADATA
+407,CA020DIA,Hudson Bay,Canada,DIA,N,A1,P,0,,9,,0,-83.83,52.83,,,Production code,,DIADATA Excel file.xls · DIADATA
+408,CA021DIA,Letac Area,Canada,DIA,N,A1,P,0,1993-06-01,3,,0,-76.5,49.33,,,Production code,,DIADATA Excel file.xls · DIADATA
+409,CA022DIA,Sturgeon Lake,Canada,DIA,N,C3,P,0,1998-01-01,7,,0,-105.75,53.2,,,Production code,,DIADATA Excel file.xls · DIADATA
+410,CA023DIA,Jackson Inlet Property,Canada,DIA,N,A1,P,0,2000-06-01,3,,0,-88.28,73.25,,,Production code,,DIADATA Excel file.xls · DIADATA
+411,CT001DIA,Trouapou-Boungou,Central African Republic,DIA,YA,A1,S,0,,9,,9,21.9,7.97,,,Historical reference,DIA-0410,DIADATA Excel file.xls · DIADATA
+412,CT002DIA,Djourou,Central African Republic,DIA,YA,C3,S,0,1960-01-01,8,01/01/1960,8,21.75,6.93,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+413,CT003DIA,Aigbando,Central African Republic,DIA,YA,C3,S,0,,9,,9,21.9,7.97,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+414,CT004DIA,Mbala mine,Central African Republic,DIA,YA,C3,S,0,,9,,9,22.32,6.82,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+415,CT005DIA,Mouka,Central African Republic,DIA,YA,A1,S,0,,9,,9,22.0,7.0,,,Historical reference,DIA-0414,DIADATA Excel file.xls · DIADATA
+416,CT006DIA,Ouadda,Central African Republic,DIA,YA,A1,S,0,,9,,9,22.0,7.0,,,Historical reference,DIA-0415,DIADATA Excel file.xls · DIADATA
+417,CT007DIA,Yalinga,Central African Republic,DIA,YA,C3,S,0,,9,,9,23.25,6.52,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+418,CT008DIA,Bamingui Region,Central African Republic,DIA,Y,A1,S,0,1946-01-01,8,01/01/1946,8,22.32,6.82,,,Historical reference,DIA-0417,DIADATA Excel file.xls · DIADATA
+419,CT009DIA,Ouandjia,Central African Republic,DIA,YA,C3,S,0,,9,,9,22.7,9.25,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+420,CT010DIA,Mambere,Central African Republic,DIA,YA,A1,S,0,,9,,9,15.76,4.49,,,Historical reference,DIA-0419,DIADATA Excel file.xls · DIADATA
+421,CT011DIA,Batouri Bole,Central African Republic,DIA,YA,D2,S,0,,9,,9,15.78,4.27,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+422,CT012DIA,Ngoele,Central African Republic,DIA,YA,D2,S,0,,9,,9,15.78,4.27,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+423,CT013DIA,Bangoran,Central African Republic,DIA,YA,A1,S,0,,9,,9,20.45,7.99,,,Historical reference,DIA-0422,DIADATA Excel file.xls · DIADATA
+424,CT014DIA,Bria,Central African Republic,DIA,Y,A1,S,0,1946-01-01,8,01/01/1946,8,21.72,6.46,,,Historical reference,DIA-0423,DIADATA Excel file.xls · DIADATA
+425,CT015DIA,N'Sako,Central African Republic,DIA,Y,A1,S,0,1946-01-01,8,01/01/1946,8,22.97,6.73,,,Historical reference,DIA-0424,DIADATA Excel file.xls · DIADATA
+426,CT016DIA,Loabe/M'Baere,Central African Republic,DIA,P1,A1,S,0,,9,,9,16.74,4.53,,,Production code,,DIADATA Excel file.xls · DIADATA
+427,CT017DIA,Sosso,Central African Republic,DIA,P1,A1,S,0,,9,,9,15.81,3.49,,,Production code,,DIADATA Excel file.xls · DIADATA
+428,CT018DIA,Nola,Central African Republic,DIA,P1,A1,S,0,,9,,9,16.11,3.17,,,Production code,,DIADATA Excel file.xls · DIADATA
+429,CT019DIA,Lobaye,Central African Republic,DIA,YA,C3,S,0,,9,,9,18.58,3.68,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+430,CT020DIA,Iromou,Central African Republic,DIA,Y,C3,S,0,1946-01-01,8,01/01/1946,8,22.17,6.52,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+431,CT021DIA,Goudjembe,Central African Republic,DIA,Y,C3,S,0,,9,,9,15.87,4.88,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+432,CT022DIA,Lopo,Central African Republic,DIA,Y,C3,S,0,1946-01-01,8,01/01/1946,8,16.12,3.57,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+433,CT023DIA,Carnot,Central African Republic,DIA,YA,C3,S,0,,9,,9,15.73,4.78,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+434,CT024DIA,Berberati,Central African Republic,DIA,YA,A1,S,0,,9,,9,15.78,4.27,,,Historical reference,DIA-0433,DIADATA Excel file.xls · DIADATA
+435,CT025DIA,Goumbiri,Central African Republic,DIA,YA,C3,S,0,,9,,9,20.78,7.73,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+436,CT026DIA,Bangana,Central African Republic,DIA,YA,G,S,1,,9,,9,0.0,0.0,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+437,CT027DIA,Gbali,Central African Republic,DIA,YA,C3,S,0,,9,,9,14.85,5.23,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+438,CD001DIA,Mayo Kebbi,Chad,DIA,YA,D2; F,S,0,,9,,9,15.7,10.0,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+439,CD002DIA,Quaddai,Chad,DIA,U,G,S,1,,9,,9,0.0,0.0,,,Production code,,DIADATA Excel file.xls · DIADATA
+440,CD003DIA,Biltine,Chad,DIA,U,D2,S,0,,9,,9,21.0,15.0,,,Production code,,DIADATA Excel file.xls · DIADATA
+441,CD004DIA,Guera,Chad,DIA,U,D2,S,0,,9,,9,18.5,11.5,,,Production code,,DIADATA Excel file.xls · DIADATA
+442,CD005DIA,Baibokoum,Chad,DIA,U,C3,S,0,,9,,9,15.68,7.75,,,Production code,,DIADATA Excel file.xls · DIADATA
+443,CH001DIA,Pipe 50 diamond mine,China,DIA,Y,B2; C3,P,0,1975-01-01,8,,9,122.0,39.62,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+444,CH002DIA,Changma Diamond Mine,China,DIA,Y,A1,P,0,1965-01-01,8,01/01/1970,7,117.77,35.67,,,Historical reference,DIA-0443,DIADATA Excel file.xls · DIADATA
+445,CH003DIA,Xiyu diamond project,China,DIA,P1,A1,P,0,1965-01-01,8,01/01/1992,7,117.92,35.82,,,Production code,,DIADATA Excel file.xls · DIADATA
+446,CH004DIA,Linyi diamond project,China,DIA,N,A1,P,0,1965-01-01,8,,0,117.72,35.32,,,Production code,,DIADATA Excel file.xls · DIADATA
+447,CH005DIA,Tancheng area,China,DIA,N,A1,S,0,1946-01-01,7,,0,118.47,34.73,,,Production code,,DIADATA Excel file.xls · DIADATA
+448,CH006DIA,Yuan R. Area,China,DIA,Y,A1,S,0,1955-01-01,8,01/01/1955,8,111.5,28.5,,,Historical reference,DIA-0447,DIADATA Excel file.xls · DIADATA
+449,CH007DIA,Dabie Shan Mountains,China,DIA,N,C3,U,1,,9,,0,115.0,31.25,,,Production code,,DIADATA Excel file.xls · DIADATA
+450,CH008DIA,Wafangdian,China,DIA,Y,B2; C3,P,0,,9,,9,122.0,39.62,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+451,CH009DIA,Mengshan,China,DIA,N,C3,P,0,,9,,0,117.77,35.67,,,Production code,,DIADATA Excel file.xls · DIADATA
+452,CH010DIA,Dingjiagang Diamond Mine,China,DIA,U,G,U,1,,9,,9,0.0,0.0,,,Production code,,DIADATA Excel file.xls · DIADATA
+453,CO001DIA,Guapayito River,Colombia,DIA,U,B2,S,0,,9,,9,-68.8,4.0,,,Production code,,DIADATA Excel file.xls · DIADATA
+454,CF001DIA,Komono,Congo (Brazzaville),DIA,P2,A1,S,0,,9,,9,13.63,-2.9,,,Production code,,DIADATA Excel file.xls · DIADATA
+455,CG001DIA,Mbuji-Mayi,Congo (Kinshasa),DIA,Y,A1,S,0,1946-01-01,7,01/01/1946,7,23.58,-6.17,,,Historical reference,DIA-0454,DIADATA Excel file.xls · DIADATA
+456,CG002DIA,Mbuji-Mayi,Congo (Kinshasa),DIA,Y,A1,P,0,1948-01-01,7,,9,23.58,-6.17,,,Historical reference,DIA-0455,DIADATA Excel file.xls · DIADATA
+457,CG003DIA,Kasai River,Congo (Kinshasa),DIA,Y,A1,S,0,1946-01-01,8,01/01/1946,8,20.73,-6.36,,,Historical reference,DIA-0456,DIADATA Excel file.xls · DIADATA
+458,CG004DIA,Kananga,Congo (Kinshasa),DIA,N,C3,U,1,,9,,0,22.42,-5.9,,,Production code,,DIADATA Excel file.xls · DIADATA
+459,CG005DIA,Kwango,Congo (Kinshasa),DIA,YA,B2; F,S,0,1946-01-01,8,,9,17.3,-7.5,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+460,CG006DIA,Sankuru,Congo (Kinshasa),DIA,Y,C3,S,0,,9,,9,20.42,-4.28,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+461,CG007DIA,Lodja,Congo (Kinshasa),DIA,Y,C3,S,0,,9,,9,23.43,-3.48,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+462,CG008DIA,Bozala,Congo (Kinshasa),DIA,Y,G,S,1,,9,,9,0.0,0.0,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+463,CG009DIA,Kanshi,Congo (Kinshasa),DIA,Y,C3,S,0,,9,,9,28.55,-8.63,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+464,CG010DIA,Tshikapa,Congo (Kinshasa),DIA,Y,A1,S,0,1946-01-01,7,01/01/1946,7,20.75,-6.33,,,Historical reference,DIA-0463,DIADATA Excel file.xls · DIADATA
+465,CG011DIA,Tchibua,Congo (Kinshasa),DIA,Y,D2,P,0,1956-01-01,7,01/01/1960,8,23.58,-6.17,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+466,CG012DIA,Tshinyama,Congo (Kinshasa),DIA,Y,C3,P,0,,9,,9,22.4,-5.7,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+467,CG013DIA,Mudiba,Congo (Kinshasa),DIA,Y,C3,P,0,,9,,9,23.58,-6.28,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+468,CG014DIA,Haute Zaire Area,Congo (Kinshasa),DIA,Y,A1,S,0,,9,,9,24.67,3.5,,,Historical reference,DIA-0467,DIADATA Excel file.xls · DIADATA
+469,CG015DIA,Yakoma,Congo (Kinshasa),DIA,Y,C3,S,0,,9,,9,22.45,4.08,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+470,CG016DIA,Senga Senga River,Congo (Kinshasa),DIA,Y,D2,S,0,,9,,9,23.58,-6.17,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+471,CG017DIA,Kikwit,Congo (Kinshasa),DIA,U,A1,S,0,,9,,9,19.02,-5.38,,,Production code,,DIADATA Excel file.xls · DIADATA
+472,CG018DIA,Fatunda,Congo (Kinshasa),DIA,U,A1,S,0,,9,,9,17.94,-3.82,,,Production code,,DIADATA Excel file.xls · DIADATA
+473,CG019DIA,Bagata,Congo (Kinshasa),DIA,U,A1,S,0,,9,,9,17.28,-4.32,,,Production code,,DIADATA Excel file.xls · DIADATA
+474,CG020DIA,Disile,Congo (Kinshasa),DIA,Y,A1,P,0,,9,,9,22.99,-6.33,,,Historical reference,DIA-0473,DIADATA Excel file.xls · DIADATA
+475,CG021DIA,Maji Munene,Congo (Kinshasa),DIA,Y,C3,S,0,,9,,9,20.75,-6.33,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+476,CG022DIA,Movo,Congo (Kinshasa),DIA,Y,D2,S,0,,9,,9,23.58,-6.17,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+477,CG023DIA,Katubabala,Congo (Kinshasa),DIA,Y,B2,S,0,1946-01-01,8,01/01/1946,8,21.33,-5.46,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+478,CG024DIA,Tshitala,Congo (Kinshasa),DIA,Y,B2,S,0,1946-01-01,8,01/01/1946,8,20.63,-6.0,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+479,CG025DIA,Bonkala,Congo (Kinshasa),DIA,Y,B2,S,0,1946-01-01,8,01/01/1946,8,21.63,-6.25,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+480,CG026DIA,Kakutu,Congo (Kinshasa),DIA,Y,B2,S,0,1946-01-01,8,01/01/1946,8,21.63,-5.92,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+481,CG027DIA,Katsha,Congo (Kinshasa),DIA,Y,B2,S,0,,9,,9,23.33,-6.33,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+482,CG028DIA,Tshimanga,Congo (Kinshasa),DIA,Y,A1,S,0,,9,,9,23.5,-6.42,,,Historical reference,DIA-0481,DIADATA Excel file.xls · DIADATA
+483,CG029DIA,Katoka,Congo (Kinshasa),DIA,Y,B2,S,0,1946-01-01,8,01/01/1946,8,21.21,-6.33,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+484,CG030DIA,Ramona,Congo (Kinshasa),DIA,Y,B2,S,0,1946-01-01,8,01/01/1946,8,20.67,-6.67,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+485,CG031DIA,Basanga,Congo (Kinshasa),DIA,Y,B2,S,0,1946-01-01,8,01/01/1946,8,21.0,-6.54,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+486,CG032DIA,Ngombe,Congo (Kinshasa),DIA,Y,B2,S,0,1946-01-01,8,01/01/1946,8,21.29,-6.75,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+487,CG033DIA,Lubami,Congo (Kinshasa),DIA,Y,B2,S,0,1946-01-01,8,01/01/1946,8,20.92,-7.13,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+488,CG034DIA,Kamuanga,Congo (Kinshasa),DIA,Y,B2,S,0,1946-01-01,8,01/01/1946,8,21.17,-7.25,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+489,CG035DIA,Lukelenge,Congo (Kinshasa),DIA,Y,C3,S,0,,9,,9,26.38,-7.22,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+490,CG036DIA,Kapopo Mine,Congo (Kinshasa),DIA,Y,G,S,1,,9,,9,0.0,0.0,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+491,FI001DIA,Kaavi,Finland,DIA,N,C3,P,0,1994-01-01,7,,0,28.5,62.98,,,Production code,,DIADATA Excel file.xls · DIADATA
+492,FI002DIA,Kuopio,Finland,DIA,N,C3,P,0,1995-01-01,8,,0,27.68,62.9,,,Production code,,DIADATA Excel file.xls · DIADATA
+493,FI003DIA,Lentiira,Finland,DIA,N,C3,P,0,2001-12-01,3,,0,29.83,64.35,,,Production code,,DIADATA Excel file.xls · DIADATA
+494,FG001DIA,Dachine IT 33,French Guiana,DIA,N,C3,S,0,1983-01-01,7,,0,-54.03,3.68,,,Production code,,DIADATA Excel file.xls · DIADATA
+495,FG002DIA,Palofini,French Guiana,DIA,N,A1,S,0,2000-01-01,8,,0,-53.33,3.46,,,Production code,,DIADATA Excel file.xls · DIADATA
+496,FG003DIA,Vitoria,French Guiana,DIA,N,G,S,1,2000-01-01,8,,0,0.0,0.0,,,Production code,,DIADATA Excel file.xls · DIADATA
+497,FG004DIA,Kaw River,French Guiana,DIA,N,A1,S,0,,9,,0,-52.12,4.46,,,Production code,,DIADATA Excel file.xls · DIADATA
+498,GB001DIA,Mitzic,Gabon,DIA,N,C3; B2,P,0,1969-01-01,7,,0,11.57,0.78,,,Production code,,DIADATA Excel file.xls · DIADATA
+499,GB002DIA,Monkongonio,Gabon,DIA,YA,C3,S,0,1946-01-01,8,01/01/1946,8,11.48,-1.92,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+500,GB003DIA,Ikoy River,Gabon,DIA,P1,G,S,1,1946-01-01,8,01/01/1946,8,0.0,0.0,,,Production code,,DIADATA Excel file.xls · DIADATA
+501,GB004DIA,Waka River,Gabon,DIA,Y,C3,S,0,1946-01-01,8,01/01/1946,8,10.75,-1.4,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+502,GB005DIA,Ivindo River,Gabon,DIA,Y,C3,S,0,1946-01-01,8,,9,12.15,-0.15,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+503,GB006DIA,N'Djole,Gabon,DIA,Y,C3; B2,S,0,1946-01-01,8,,9,10.75,-0.18,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+504,GB007DIA,Pounga,Gabon,DIA,Y,C3,S,0,1946-01-01,7,01/01/1946,7,11.58,-1.48,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+505,GH001DIA,Akim-Oda,Ghana,DIA,YA,C3,S,0,,9,,9,-0.98,5.92,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+506,GH002DIA,Kade,Ghana,DIA,YC,A1,S,0,1946-01-01,7,01/01/1946,7,-0.8,6.17,,,Historical reference,DIA-0505,DIADATA Excel file.xls · DIADATA
+507,GH003DIA,Akwatia diamond mine,Ghana,DIA,Y,A1,S,0,1946-01-01,7,01/01/1946,7,-0.83,6.08,,,Historical reference,DIA-0506,DIADATA Excel file.xls · DIADATA
+508,GH004DIA,Birim Diamond Field,Ghana,DIA,YA,A1,S,0,1946-01-01,8,01/01/1946,8,-0.83,6.0,,,Historical reference,DIA-0507,DIADATA Excel file.xls · DIADATA
+509,GH005DIA,Agona Alluvial Concession,Ghana,DIA,N,C3; F,S,0,,9,,0,-1.7,4.95,,,Production code,,DIADATA Excel file.xls · DIADATA
+510,GH006DIA,Jowak Concession,Ghana,DIA,N,C3,S,0,,9,,0,-0.8,6.05,,,Production code,,DIADATA Excel file.xls · DIADATA
+511,GH007DIA,Volta,Ghana,DIA,P1,A1,S,0,,9,,9,-1.13,6.17,,,Production code,,DIADATA Excel file.xls · DIADATA
+512,GH008DIA,Tarkwa,Ghana,DIA,P1,A1,S,0,,9,,9,-2.08,5.2,,,Production code,,DIADATA Excel file.xls · DIADATA
+513,GH009DIA,Aboabo,Ghana,DIA,YA,C3,S,0,1946-01-01,8,01/01/1946,8,-0.83,6.0,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+514,GH010DIA,Atiankama Subinsa,Ghana,DIA,YA,C3,S,0,1946-01-01,8,01/01/1946,8,-0.83,5.95,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+515,GH011DIA,Subin,Ghana,DIA,YA,C3,S,0,1946-01-01,8,01/01/1946,8,-0.83,6.0,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+516,GH012DIA,Supong,Ghana,DIA,YA,C3,S,0,1946-01-01,8,01/01/1946,8,-0.83,6.0,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+517,GH013DIA,Abansa,Ghana,DIA,YA,C3,S,0,1946-01-01,8,01/01/1946,8,-0.83,6.0,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+518,GH014DIA,Esuboni,Ghana,DIA,YA,C3,S,0,1946-01-01,8,01/01/1946,8,-0.82,6.0,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+519,GH015DIA,Bonsa,Ghana,DIA,YA,A1,S,0,1946-01-01,7,01/01/1946,7,-2.08,5.2,,,Historical reference,DIA-0518,DIADATA Excel file.xls · DIADATA
+520,GH016DIA,Afram,Ghana,DIA,Y,C3,S,0,,9,,9,-0.87,7.0,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+521,GH017DIA,Pra,Ghana,DIA,Y,C3; B2,S,0,,9,,9,-1.78,6.45,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+522,GH018DIA,Kokotintin,Ghana,DIA,YC,C3,S,0,1946-01-01,7,01/01/1946,7,-0.82,5.95,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+523,GH019DIA,Amaw,Ghana,DIA,Y,C3,S,0,,9,,9,-0.83,6.05,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+524,GH020DIA,Sensenkwak,Ghana,DIA,YC,C3,S,0,,9,,9,-0.92,5.97,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+525,GL001DIA,West Greenland,Greenland,DIA,N,A1,P,0,,9,,0,-52.0,65.0,,,Production code,,DIADATA Excel file.xls · DIADATA
+526,GV001DIA,Aredor,Guinea,DIA,Y,A1,S,0,1946-01-01,7,01/01/1946,7,-9.42,7.45,,,Historical reference,DIA-0525,DIADATA Excel file.xls · DIADATA
+527,GV002DIA,Aredor,Guinea,DIA,N,A1,P,0,1952-01-01,8,,0,-9.42,7.45,,,Production code,,DIADATA Excel file.xls · DIADATA
+528,GV003DIA,Kentaye River,Guinea,DIA,Y,G,S,1,,9,,9,0.0,0.0,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+529,GV004DIA,Apredor,Guinea,DIA,Y,C1,S,0,,9,,9,-9.3,9.57,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+530,GV005DIA,N'Zerekore,Guinea,DIA,Y,C3,S,0,1946-01-01,7,01/01/1946,8,-8.82,7.75,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+531,GV006DIA,Banankoro,Guinea,DIA,Y,A1,S,0,1946-01-01,7,01/01/1946,7,-9.33,9.0,,,Historical reference,DIA-0530,DIADATA Excel file.xls · DIADATA
+532,GV007DIA,Banankoro,Guinea,DIA,N,A1,P,0,,9,,0,-9.33,9.0,,,Production code,,DIADATA Excel file.xls · DIADATA
+533,GV008DIA,Beyla,Guinea,DIA,Y,C3,S,0,,9,,9,-8.63,8.68,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+534,GV009DIA,Beyla,Guinea,DIA,U,C3,P,0,,9,,9,-8.63,8.68,,,Production code,,DIADATA Excel file.xls · DIADATA
+535,GV010DIA,Somolo,Guinea,DIA,Y,C3,S,0,,9,,9,-9.07,8.5,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+536,GV011DIA,River Diani,Guinea,DIA,Y,C3,S,0,1950-01-01,8,01/01/1952,7,-9.04,8.56,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+537,GV012DIA,Bounoudou,Guinea,DIA,Y,C3,S,0,1950-01-01,8,01/01/1950,8,-9.04,8.56,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+538,GV013DIA,Fenaria,Guinea,DIA,Y,A1,S,0,1946-01-01,7,01/01/1946,7,-9.39,9.29,,,Historical reference,DIA-0537,DIADATA Excel file.xls · DIADATA
+539,GV014DIA,Fenaria,Guinea,DIA,U,A1,P,0,1952-01-01,7,,9,-9.39,9.29,,,Production code,,DIADATA Excel file.xls · DIADATA
+540,GV015DIA,Kindia,Guinea,DIA,Y,D2,S,0,1996-01-01,7,01/01/1996,8,-12.8,10.08,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+541,GV016DIA,Avili,Guinea,DIA,Y,C3,S,0,1965-01-01,8,01/01/1965,8,-9.08,8.52,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+542,GV017DIA,Avili,Guinea,DIA,U,C3,P,0,,9,,9,-9.08,8.52,,,Production code,,DIADATA Excel file.xls · DIADATA
+543,GV018DIA,Feredou,Guinea,DIA,YA,C3,S,0,1946-01-01,7,01/01/1946,7,-9.18,8.92,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+544,GV019DIA,Baradou,Guinea,DIA,Y,C3,S,0,1946-01-01,7,01/01/1946,7,-9.53,8.99,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+545,GV020DIA,Gourbarako,Guinea,DIA,Y,C3,S,0,1965-01-01,8,01/01/1965,8,-9.04,8.56,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+546,GV021DIA,Gourbarako,Guinea,DIA,N,C3,P,0,1965-01-01,8,,0,-9.04,8.56,,,Production code,,DIADATA Excel file.xls · DIADATA
+547,GV022DIA,Kolokoro,Guinea,DIA,Y,C3,S,0,,9,,9,-9.04,8.56,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+548,GV023DIA,Kolokoro,Guinea,DIA,N,C3,P,0,,9,,0,-9.04,8.56,,,Production code,,DIADATA Excel file.xls · DIADATA
+549,GV024DIA,Sabarakoni,Guinea,DIA,Y,C3,S,0,,9,,9,-9.04,8.56,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+550,GV025DIA,Bolamba,Guinea,DIA,Y,C3,S,0,,9,,9,-9.04,8.56,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+551,GV026DIA,Dalla,Guinea,DIA,Y,C3,S,0,,9,,9,-9.04,8.56,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+552,GV027DIA,Droujiba,Guinea,DIA,Y,C3,P,0,,9,,9,-9.04,8.56,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+553,GV028DIA,Mandala River,Guinea,DIA,P2,C3,S,0,,9,,9,-9.46,8.84,,,Production code,,DIADATA Excel file.xls · DIADATA
+554,GV029DIA,N'keleyani,Guinea,DIA,P2,C3,S,0,,9,,9,-9.46,8.84,,,Production code,,DIADATA Excel file.xls · DIADATA
+555,GV030DIA,Mininko,Guinea,DIA,N,C3,S,0,,9,,0,-9.38,9.1,,,Production code,,DIADATA Excel file.xls · DIADATA
+556,GV031DIA,Kabaradou,Guinea,DIA,P2,C3,S,0,,9,,9,-9.13,8.97,,,Production code,,DIADATA Excel file.xls · DIADATA
+557,GV032DIA,Sibiribaro,Guinea,DIA,YA,C3,S,0,,9,,9,-9.22,9.07,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+558,GV033DIA,Bougban,Guinea,DIA,Y,C3,S,0,,9,,9,-9.32,9.2,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+559,GV034DIA,Pougban,Guinea,DIA,Y,G,S,1,,9,,9,0.0,0.0,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+560,GV035DIA,Bouro,Guinea,DIA,Y,C3,S,0,1946-01-01,7,01/01/1946,7,-8.62,8.0,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+561,GV036DIA,Jougbarako,Guinea,DIA,Y,G,S,1,,9,,9,0.0,0.0,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+562,GV037DIA,Ferougban,Guinea,DIA,Y,G,S,1,,9,,9,0.0,0.0,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+563,GV038DIA,Guekedou,Guinea,DIA,Y,C3,S,0,1946-01-01,7,01/01/1946,7,-10.13,8.56,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+564,GV039DIA,Moa,Guinea,DIA,YA,G,S,1,,9,,9,0.0,0.0,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+565,GV040DIA,Milo,Guinea,DIA,YA,G,S,1,,9,,9,0.0,0.0,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+566,GV041DIA,Kankan,Guinea,DIA,YA,C3,S,0,,9,,9,-9.3,10.38,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+567,GV042DIA,Makona,Guinea,DIA,Y,C3,S,0,1946-01-01,7,01/01/1946,8,-9.47,8.55,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+568,GV043DIA,Baoulé River,Guinea,DIA,Y,C3,S,0,,9,,9,-9.15,9.55,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+569,GV044DIA,Bimboko River,Guinea,DIA,Y,C3,S,0,,9,,9,-9.33,9.0,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+570,GV045DIA,Kerouane,Guinea,DIA,Y,C3,S,0,1946-01-01,7,01/01/1946,7,-9.02,9.27,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+571,GV046DIA,Bonodou,Guinea,DIA,YC,C3,S,0,1946-01-01,7,01/01/1946,7,-8.33,9.33,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+572,GV047DIA,Somassania,Guinea,DIA,YC,C3,S,0,,9,,9,-9.02,9.27,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+573,GV048DIA,Morigbadou,Guinea,DIA,P2,C3,S,0,,9,,9,-8.62,8.0,,,Production code,,DIADATA Excel file.xls · DIADATA
+574,GV049DIA,Flegni,Guinea,DIA,U,C3,P,0,,9,,9,-9.39,9.29,,,Production code,,DIADATA Excel file.xls · DIADATA
+575,GV050DIA,Famorodou,Guinea,DIA,P2,C3,S,0,,9,,9,-9.07,8.69,,,Production code,,DIADATA Excel file.xls · DIADATA
+576,GV051DIA,Bereko,Guinea,DIA,P2,C3,S,0,,9,,9,-9.33,9.0,,,Production code,,DIADATA Excel file.xls · DIADATA
+577,GV052DIA,Tisinkoro,Guinea,DIA,P2,C3,S,0,,9,,9,-9.33,9.0,,,Production code,,DIADATA Excel file.xls · DIADATA
+578,GV053DIA,Ferouba,Guinea,DIA,Y,C3,P,0,,9,,9,-9.33,9.0,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+579,GV054DIA,Macenta,Guinea,DIA,Y,C3,S,0,,9,,9,-9.47,8.55,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+580,GY001DIA,Perenong,Guyana,DIA,U,A1,S,0,,9,,9,-60.12,6.13,,,Production code,,DIADATA Excel file.xls · DIADATA
+581,GY002DIA,Eping River,Guyana,DIA,U,A1,S,0,,9,,9,-60.11,6.11,,,Production code,,DIADATA Excel file.xls · DIADATA
+582,GY003DIA,Upper Eping River,Guyana,DIA,U,A1,S,0,,9,,9,-60.13,6.08,,,Production code,,DIADATA Excel file.xls · DIADATA
+583,GY004DIA,Takatu,Guyana,DIA,U,C3,S,0,,9,,9,-58.92,6.15,,,Production code,,DIADATA Excel file.xls · DIADATA
+584,GY005DIA,Maple Creek,Guyana,DIA,U,C3,S,0,,9,,9,-59.3,5.33,,,Production code,,DIADATA Excel file.xls · DIADATA
+585,GY006DIA,Potaro,Guyana,DIA,Y,A1,S,0,1946-01-01,7,01/01/1946,7,-59.0,5.35,,,Historical reference,DIA-0584,DIADATA Excel file.xls · DIADATA
+586,GY007DIA,Mazaruni River,Guyana,DIA,Y,A1,S,0,1946-01-01,7,01/01/1946,8,-59.75,5.92,,,Historical reference,DIA-0585,DIADATA Excel file.xls · DIADATA
+587,GY008DIA,Chinese Landing Workings,Guyana,DIA,Y,A1,S,0,1946-01-01,7,01/01/1946,7,-59.57,6.67,,,Historical reference,DIA-0586,DIADATA Excel file.xls · DIADATA
+588,GY009DIA,Putareng River,Guyana,DIA,Y,A1,S,0,,9,,9,-60.15,6.26,,,Historical reference,DIA-0587,DIADATA Excel file.xls · DIADATA
+589,GY010DIA,Tomasing River,Guyana,DIA,Y,A1,S,0,,9,,9,-59.98,6.08,,,Historical reference,DIA-0588,DIADATA Excel file.xls · DIADATA
+590,GY011DIA,Chisholm's Workings,Guyana,DIA,Y,A1,S,0,1946-01-01,7,01/01/1946,7,-59.57,6.64,,,Historical reference,DIA-0589,DIADATA Excel file.xls · DIADATA
+591,GY012DIA,Whitewater Creek - Apiqua Falls,Guyana,DIA,U,A1,S,0,,9,,9,-60.37,6.36,,,Production code,,DIADATA Excel file.xls · DIADATA
+592,GY013DIA,De Santos Working,Guyana,DIA,Y,A1,S,1,,9,,9,0.0,0.0,,,ERRATA subset,,DIADATA Excel file.xls · DIADATA
+593,GY014DIA,Dukwarri Fall,Guyana,DIA,Y,A1,S,0,,9,,9,-59.9,6.86,,,Historical reference,DIA-0592,DIADATA Excel file.xls · DIADATA
+594,GY015DIA,Upper Merume,Guyana,DIA,Y,A1,S,0,,9,,9,-59.95,5.8,,,Historical reference,DIA-0593,DIADATA Excel file.xls · DIADATA
+595,GY016DIA,Lower Pilgrim Creek,Guyana,DIA,U,A1,S,0,,9,,9,-60.26,6.19,,,Production code,,DIADATA Excel file.xls · DIADATA
+596,GY017DIA,C. Alves,Guyana,DIA,U,A1,S,0,,9,,9,-60.3,6.32,,,Production code,,DIADATA Excel file.xls · DIADATA
+597,GY018DIA,Upper Sagenang Creek,Guyana,DIA,U,A1,S,0,,9,,9,-60.32,6.19,,,Production code,,DIADATA Excel file.xls · DIADATA
+598,GY019DIA,Lower Merume River,Guyana,DIA,Y,A1,S,0,,9,,9,-59.92,5.85,,,Historical reference,DIA-0597,DIADATA Excel file.xls · DIADATA
+599,GY020DIA,Rupununi Diamond District,Guyana,DIA,Y,A1,S,0,,9,,9,-59.83,4.47,,,Historical reference,DIA-0598,DIADATA Excel file.xls · DIADATA
+600,GY021DIA,Cash Boy Creek,Guyana,DIA,Y,A1,S,0,,9,,9,-60.17,6.22,,,Historical reference,DIA-0599,DIADATA Excel file.xls · DIADATA
+601,GY022DIA,Iwang Creek Left Bank,Guyana,DIA,U,A1,S,0,,9,,9,-60.24,6.19,,,Production code,,DIADATA Excel file.xls · DIADATA
+602,GY023DIA,Lower Fortune Creek,Guyana,DIA,U,A1,S,0,,9,,9,-60.19,6.21,,,Production code,,DIADATA Excel file.xls · DIADATA
+603,GY024DIA,Upper Aricheng Creek,Guyana,DIA,U,A1,S,0,,9,,9,-60.24,6.25,,,Production code,,DIADATA Excel file.xls · DIADATA
+604,GY025DIA,Venus Creek,Guyana,DIA,Y,A1,S,0,,9,,9,-58.24,4.78,,,Historical reference,DIA-0603,DIADATA Excel file.xls · DIADATA
+605,GY026DIA,Kamwatta River,Guyana,DIA,Y,A1,S,0,,9,,9,-58.25,4.92,,,Historical reference,DIA-0604,DIADATA Excel file.xls · DIADATA
+606,GY027DIA,Puruni Diamond District,Guyana,DIA,Y,A1,S,0,1946-01-01,7,01/01/1946,7,-59.87,6.32,,,Historical reference,DIA-0605,DIADATA Excel file.xls · DIADATA
+607,GY028DIA,M.C. Correia's Claim,Guyana,DIA,U,A1,S,0,,9,,9,-60.36,6.15,,,Production code,,DIADATA Excel file.xls · DIADATA
+608,GY029DIA,Lower Kurupung Left Bank,Guyana,DIA,Y,A1,S,0,,9,,9,-60.16,6.22,,,Historical reference,DIA-0607,DIADATA Excel file.xls · DIADATA
+609,GY030DIA,No Hill Left Bank,Guyana,DIA,U,A1,S,0,,9,,9,-60.24,6.21,,,Production code,,DIADATA Excel file.xls · DIADATA
+610,GY031DIA,Lower Kurupung Right Bank,Guyana,DIA,Y,A1,S,0,,9,,9,-60.16,6.22,,,Historical reference,DIA-0609,DIADATA Excel file.xls · DIADATA
+611,GY032DIA,Enachu River,Guyana,DIA,U,A1,S,0,,9,,9,-60.04,6.23,,,Production code,,DIADATA Excel file.xls · DIADATA
+612,GY033DIA,Oranapai Landing - The Sands,Guyana,DIA,Y,A1,S,0,,9,,9,-59.91,6.09,,,Historical reference,DIA-0611,DIADATA Excel file.xls · DIADATA
+613,GY034DIA,Omboparu Creek,Guyana,DIA,Y,A1,S,0,,9,,9,-60.1,6.25,,,Historical reference,DIA-0612,DIADATA Excel file.xls · DIADATA
+614,GY035DIA,Lower Arichceng Creek,Guyana,DIA,U,A1,S,0,,9,,9,-60.23,6.22,,,Production code,,DIADATA Excel file.xls · DIADATA
+615,GY036DIA,Berbice District,Guyana,DIA,Y,A1,S,0,,9,,9,-58.22,4.93,,,Historical reference,DIA-0614,DIADATA Excel file.xls · DIADATA
+616,GY037DIA,Anzac Creek,Guyana,DIA,U,A1,S,0,,9,,9,-60.2,6.22,,,Production code,,DIADATA Excel file.xls · DIADATA
+617,GY038DIA,Ludgate Hill,Guyana,DIA,U,A1,S,0,,9,,9,-60.12,6.24,,,Production code,,DIADATA Excel file.xls · DIADATA
+618,GY039DIA,Robert's Workings,Guyana,DIA,Y,A1,S,0,,9,,9,-59.57,6.65,,,Historical reference,DIA-0617,DIADATA Excel file.xls · DIADATA
+619,GY040DIA,Upper Fortune Creek,Guyana,DIA,U,A1,S,0,,9,,9,-60.19,6.18,,,Production code,,DIADATA Excel file.xls · DIADATA
+620,GY041DIA,Karatukapai Creek,Guyana,DIA,Y,A1,S,0,1946-01-01,8,01/01/1946,8,-60.39,6.4,,,Historical reference,DIA-0619,DIADATA Excel file.xls · DIADATA
+621,GY042DIA,Meruwinni Creek Area,Guyana,DIA,Y,A1,S,0,,9,,9,-59.72,5.85,,,Historical reference,DIA-0620,DIADATA Excel file.xls · DIADATA
+622,GY043DIA,Haimaraka River,Guyana,DIA,U,A1,S,0,,9,,9,-60.38,6.45,,,Production code,,DIADATA Excel file.xls · DIADATA
+623,GY044DIA,McNaughten's Diamond Workings,Guyana,DIA,U,A1,S,0,,9,,9,-60.53,6.86,,,Production code,,DIADATA Excel file.xls · DIADATA
+624,GY045DIA,Deer Creek,Guyana,DIA,Y,A1,S,0,1946-01-01,8,01/01/1946,8,-60.3,6.49,,,Historical reference,DIA-0623,DIADATA Excel file.xls · DIADATA
+625,GY046DIA,Kurashi Diamond Area,Guyana,DIA,Y,A1,S,0,,9,,9,-60.33,6.93,,,Historical reference,DIA-0624,DIADATA Excel file.xls · DIADATA
+626,GY047DIA,Tributary of Caracaramu Creek,Guyana,DIA,Y,A1,S,0,1946-01-01,8,01/01/1946,8,-60.22,6.48,,,Historical reference,DIA-0625,DIADATA Excel file.xls · DIADATA
+627,GY048DIA,Le Desir,Guyana,DIA,Y,A1,S,0,1946-01-01,8,01/01/1946,8,-60.37,6.38,,,Historical reference,DIA-0626,DIADATA Excel file.xls · DIADATA
+628,GY049DIA,Sagenang Creek Right Bank of Kurupung River,Guyana,DIA,U,A1,S,0,,9,,9,-60.33,6.16,,,Production code,,DIADATA Excel file.xls · DIADATA
+629,GY050DIA,No Hill Right Bank of Kurupung,Guyana,DIA,Y,A1,S,0,,9,,9,-60.23,6.2,,,Historical reference,DIA-0628,DIADATA Excel file.xls · DIADATA
+630,GY051DIA,Tacounba Creek Right Bank of Kurupung,Guyana,DIA,Y,A1,S,0,,9,,9,-60.27,6.17,,,Historical reference,DIA-0629,DIADATA Excel file.xls · DIADATA
+631,GY052DIA,Imatta Creek Left Bank of Kurupung,Guyana,DIA,Y,A1,S,0,,9,,9,-60.28,6.18,,,Historical reference,DIA-0630,DIADATA Excel file.xls · DIADATA
+632,GY053DIA,Anabarong Creek,Guyana,DIA,Y,A1,S,0,1946-01-01,8,01/01/1946,8,-60.21,6.29,,,Historical reference,DIA-0631,DIADATA Excel file.xls · DIADATA
+633,GY054DIA,Gem Creek,Guyana,DIA,Y,A1,S,0,,9,,9,-59.07,5.71,,,Historical reference,DIA-0632,DIADATA Excel file.xls · DIADATA
+634,GY055DIA,Amu Creek,Guyana,DIA,Y,A1,S,0,1946-01-01,8,01/01/1946,8,-59.3,5.28,,,Historical reference,DIA-0633,DIADATA Excel file.xls · DIADATA
+635,GY056DIA,Tappa River,Guyana,DIA,Y,A1,S,0,,9,,9,-59.76,4.92,,,Historical reference,DIA-0634,DIADATA Excel file.xls · DIADATA
+636,GY057DIA,Oewang and Tukeit,Guyana,DIA,Y,A1,S,0,1946-01-01,8,01/01/1946,8,-59.32,5.32,,,Historical reference,DIA-0635,DIADATA Excel file.xls · DIADATA
+637,GY058DIA,La Rose Creek,Guyana,DIA,U,A1,S,0,,9,,9,-59.45,6.98,,,Production code,,DIADATA Excel file.xls · DIADATA
+638,GY059DIA,Koama River,Guyana,DIA,Y,A1,S,0,,9,,9,-60.41,6.79,,,Historical reference,DIA-0637,DIADATA Excel file.xls · DIADATA
+639,GY060DIA,Kangaruma,Guyana,DIA,Y,A1,S,0,1946-01-01,8,01/01/1946,8,-59.18,5.38,,,Historical reference,DIA-0638,DIADATA Excel file.xls · DIADATA
+640,GY061DIA,Iwang Creek Right Bank of Kurupung,Guyana,DIA,Y,A1,S,0,,9,,9,-60.25,6.18,,,Historical reference,DIA-0639,DIADATA Excel file.xls · DIADATA
+641,GY062DIA,Ireng Creek Goldfield,Guyana,DIA,Y,A1,S,0,1948-01-01,7,01/01/1948,7,-58.04,4.72,,,Historical reference,DIA-0640,DIADATA Excel file.xls · DIADATA
+642,GY063DIA,Upper Kuribrong Gold and Diamond Field,Guyana,DIA,U,A1,S,0,,9,,9,-59.43,5.5,,,Production code,,DIADATA Excel file.xls · DIADATA
+643,GY064DIA,Issineru River,Guyana,DIA,Y,A1,S,0,1946-01-01,8,01/01/1946,8,-60.33,6.48,,,Historical reference,DIA-0642,DIADATA Excel file.xls · DIADATA
+644,GY065DIA,Upper Tamakay Creek,Guyana,DIA,Y,A1,S,0,1946-01-01,8,01/01/1946,8,-60.25,6.47,,,Historical reference,DIA-0643,DIADATA Excel file.xls · DIADATA
+645,GY066DIA,Mukru Creek,Guyana,DIA,U,A1,S,0,,9,,9,-60.37,6.85,,,Production code,,DIADATA Excel file.xls · DIADATA
+646,GY067DIA,Kaieteur Falls,Guyana,DIA,Y,A1,S,0,1946-01-01,8,01/01/1946,8,-59.48,5.19,,,Historical reference,DIA-0645,DIADATA Excel file.xls · DIADATA
+647,GY068DIA,Akaiwong River,Guyana,DIA,U,A1,S,0,,9,,9,-59.55,6.63,,,Production code,,DIADATA Excel file.xls · DIADATA
+648,GY069DIA,McGillivray Landing,Guyana,DIA,Y,A1,S,0,,9,,9,-60.21,6.22,,,Historical reference,DIA-0647,DIADATA Excel file.xls · DIADATA
+649,GY070DIA,Unnamed Tributary of Upper Konawaruk River,Guyana,DIA,Y,A1,S,0,1946-01-01,8,01/01/1946,8,-59.26,5.09,,,Historical reference,DIA-0648,DIADATA Excel file.xls · DIADATA
+650,GY071DIA,Queen of Diamonds - Ohio Area,Guyana,DIA,U,A1,S,0,,9,,9,-59.21,5.33,,,Production code,,DIADATA Excel file.xls · DIADATA
+651,GY072DIA,Unnamed Placer on Barama,Guyana,DIA,U,A1,S,0,,9,,9,-60.41,7.37,,,Production code,,DIADATA Excel file.xls · DIADATA
+652,GY073DIA,Kanaima Creek,Guyana,DIA,Y,A1,S,0,,9,,9,-59.33,5.32,,,Historical reference,DIA-0651,DIADATA Excel file.xls · DIADATA
+653,GY074DIA,Itaburu Creek,Guyana,DIA,Y,A1,S,0,,9,,9,-58.24,4.86,,,Historical reference,DIA-0652,DIADATA Excel file.xls · DIADATA
+654,GY075DIA,Ilu Creek,Guyana,DIA,Y,A1,S,0,,9,,9,-59.25,5.3,,,Historical reference,DIA-0653,DIADATA Excel file.xls · DIADATA
+655,GY076DIA,Lindo Creek,Guyana,DIA,U,A1,S,0,,9,,9,-58.24,4.82,,,Production code,,DIADATA Excel file.xls · DIADATA
+656,GY077DIA,Iabaratuik Creek,Guyana,DIA,Y,A1,S,0,,9,,9,-59.39,5.29,,,Historical reference,DIA-0655,DIADATA Excel file.xls · DIADATA
+657,GY078DIA,Marlissa River,Guyana,DIA,Y,A1,S,0,,9,,9,-58.26,4.9,,,Historical reference,DIA-0656,DIADATA Excel file.xls · DIADATA
+658,GY079DIA,Moscow Creek,Guyana,DIA,Y,A1,S,0,,9,,9,-58.24,4.75,,,Historical reference,DIA-0657,DIADATA Excel file.xls · DIADATA
+659,GY080DIA,Robin Creek,Guyana,DIA,Y,A1,S,0,,9,,9,-58.26,4.85,,,Historical reference,DIA-0658,DIADATA Excel file.xls · DIADATA
+660,GY081DIA,Ianna Creek,Guyana,DIA,Y,A1,S,0,,9,,9,-59.81,7.35,,,Historical reference,DIA-0659,DIADATA Excel file.xls · DIADATA
+661,GY082DIA,Semang River,Guyana,DIA,Y,A1,S,0,,9,,9,-59.68,5.63,,,Historical reference,DIA-0660,DIADATA Excel file.xls · DIADATA
+662,GY083DIA,Kumaka Landing Right Bank of Kurupung,Guyana,DIA,Y,A1,S,0,,9,,9,-60.22,6.21,,,Historical reference,DIA-0661,DIADATA Excel file.xls · DIADATA
+663,GY084DIA,Karanang River,Guyana,DIA,Y,A1,S,0,,9,,9,-59.75,5.69,,,Historical reference,DIA-0662,DIADATA Excel file.xls · DIADATA
+664,GY085DIA,Imatta Creek Right Bank of Kurupung,Guyana,DIA,Y,A1,S,0,,9,,9,-60.29,6.17,,,Historical reference,DIA-0663,DIADATA Excel file.xls · DIADATA
+665,GY086DIA,Bumbumparu Creek (Upper Part and Mouth),Guyana,DIA,U,A1,S,0,,9,,9,-60.42,6.36,,,Production code,,DIADATA Excel file.xls · DIADATA
+666,GY087DIA,Lower Sagenang Creek,Guyana,DIA,U,A1,S,0,,9,,9,-60.31,6.18,,,Production code,,DIADATA Excel file.xls · DIADATA
+667,GY088DIA,Unnamed Tributary of Mazaruni River,Guyana,DIA,U,A1,S,0,,9,,9,-60.2,6.26,,,Production code,,DIADATA Excel file.xls · DIADATA
+668,GY089DIA,Meamu River,Guyana,DIA,U,A1,S,0,,9,,9,-60.36,6.32,,,Production code,,DIADATA Excel file.xls · DIADATA
+669,GY090DIA,Ewang River,Guyana,DIA,U,A1,S,0,,9,,9,-59.29,5.35,,,Production code,,DIADATA Excel file.xls · DIADATA
+670,GY091DIA,Hoit Creek,Guyana,DIA,U,A1,S,0,,9,,9,-59.3,5.31,,,Production code,,DIADATA Excel file.xls · DIADATA
+671,GY092DIA,Upper Pilgrim Creek,Guyana,DIA,U,A1,S,0,,9,,9,-60.27,6.21,,,Production code,,DIADATA Excel file.xls · DIADATA
+672,GY093DIA,Cuyuni,Guyana,DIA,Y,A1,S,0,1946-01-01,7,01/01/1946,7,-59.48,7.12,,,Historical reference,DIA-0671,DIADATA Excel file.xls · DIADATA
+673,IN001DIA,Majhgawan,India,DIA,Y,A1,P,0,1946-01-01,7,,9,80.03,24.65,,,Historical reference,DIA-0672,DIADATA Excel file.xls · DIADATA
+674,IN002DIA,Panna,India,DIA,Y,A1,S,0,1946-01-01,7,01/01/1950,7,80.03,24.65,,,Historical reference,DIA-0673,DIADATA Excel file.xls · DIADATA
+675,IN003DIA,Kollur,India,DIA,Y,A1,S,0,1946-01-01,7,,9,80.0,16.67,,,Historical reference,DIA-0674,DIADATA Excel file.xls · DIADATA
+676,IN004DIA,Raipur,India,DIA,N,A1,P,0,,9,,0,82.2,20.2,,,Production code,,DIADATA Excel file.xls · DIADATA
+677,IN005DIA,Ramhkeria,India,DIA,Y,C3,S,0,1946-01-01,8,,9,82.2,20.2,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+678,IN006DIA,Mahanadi River,India,DIA,Y,A1,S,0,1946-01-01,8,,9,84.25,20.67,,,Historical reference,DIA-0677,DIADATA Excel file.xls · DIADATA
+679,IN007DIA,Gangpur,India,DIA,Y,C3,S,0,1946-01-01,7,,9,85.08,24.17,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+680,IN008DIA,Sumelpur,India,DIA,Y,G,S,1,1946-01-01,7,,9,0.0,0.0,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+681,IN009DIA,Wajrakurur,India,DIA,N,A1,P,0,1946-01-01,7,,0,77.38,15.03,,,Production code,,DIADATA Excel file.xls · DIADATA
+682,IN010DIA,Wajrakurur,India,DIA,N,A1,S,0,1946-01-01,7,,0,77.38,15.03,,,Production code,,DIADATA Excel file.xls · DIADATA
+683,IN011DIA,Wairagarh,India,DIA,Y,C3,S,0,1946-01-01,7,,9,80.1,20.42,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+684,IN012DIA,Karnul,India,DIA,Y,C3,S,0,1946-01-01,7,,9,78.05,15.83,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+685,IN013DIA,Cuddapah,India,DIA,Y,C3,S,0,1946-01-01,7,,9,78.82,14.47,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+686,IN014DIA,Bellary,India,DIA,Y,C3,S,0,1946-01-01,7,,9,76.93,15.15,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+687,ID001DIA,Cempaka,Indonesia,DIA,Y,A1,S,0,1946-01-01,8,01/01/2003,8,114.75,-3.5,,,Historical reference,DIA-0686,DIADATA Excel file.xls · DIADATA
+688,ID002DIA,Martapura,Indonesia,DIA,Y,C3,S,0,1946-01-01,7,01/01/1946,8,114.85,-3.42,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+689,ID003DIA,Pleihari,Indonesia,DIA,Y,C3,S,0,1946-01-01,7,01/01/1946,8,114.75,-3.8,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+690,ID004DIA,Landak River,Indonesia,DIA,Y,A1,S,0,1946-01-01,7,,9,109.93,0.32,,,Historical reference,DIA-0689,DIADATA Excel file.xls · DIADATA
+691,ID005DIA,Barito River,Indonesia,DIA,Y,A1,S,0,1946-01-01,7,01/01/1946,8,114.23,-0.9,,,Historical reference,DIA-0690,DIADATA Excel file.xls · DIADATA
+692,ID006DIA,Sungai Alalak,Indonesia,DIA,N,C3,S,0,1946-01-01,8,,0,114.55,-3.28,,,Production code,,DIADATA Excel file.xls · DIADATA
+693,ID007DIA,Sunda Shelf Area,Indonesia,DIA,N,G,S,1,,9,,0,0.0,0.0,,,Production code,,DIADATA Excel file.xls · DIADATA
+694,ID008DIA,Samarinda,Indonesia,DIA,YA,C3,S,0,1946-01-01,7,01/01/1946,8,117.15,-0.5,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+695,ID009DIA,Mahakam,Indonesia,DIA,YA,C3,S,0,1946-01-01,7,01/01/1946,8,117.28,-0.58,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+696,ID010DIA,Sampit,Indonesia,DIA,YA,C3,S,0,1946-01-01,7,01/01/1946,8,112.9,-2.73,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+697,ID011DIA,Bandjermasin Ulin,Indonesia,DIA,P2,C3,S,0,1960-01-01,7,01/01/1960,8,114.58,-3.33,,,Production code,,DIADATA Excel file.xls · DIADATA
+698,ID012DIA,Sekajam,Indonesia,DIA,P2,C3,S,0,,9,,9,110.63,0.12,,,Production code,,DIADATA Excel file.xls · DIADATA
+699,ID013DIA,Tjampaka,Indonesia,DIA,Y,G,S,1,,9,,9,0.0,0.0,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+700,ID014DIA,Riam Kanan,Indonesia,DIA,Y,C3,S,0,,9,,9,114.9,-3.4,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+701,ID015DIA,Pembuang,Indonesia,DIA,P2,C3,S,0,,9,,9,112.55,-3.4,,,Production code,,DIADATA Excel file.xls · DIADATA
+702,ID016DIA,Kotawaringin,Indonesia,DIA,P2,C3,S,0,,9,,9,111.42,-2.9,,,Production code,,DIADATA Excel file.xls · DIADATA
+703,IV001DIA,Bobi Mine,Cote D'Ivoire,DIA,Y,C3,P,0,1963-01-01,7,01/01/1965,7,-6.58,8.17,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+704,IV002DIA,Bobi Mine,Cote D'Ivoire,DIA,Y,C3,S,0,,9,01/01/1960,7,-6.58,8.17,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+705,IV003DIA,Toubabouko dyke,Cote D'Ivoire,DIA,Y,C3,P,0,1960-01-01,7,,9,-6.58,8.17,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+706,IV004DIA,Toubabouko,Cote D'Ivoire,DIA,Y,C3,S,0,,9,01/01/1949,7,-6.58,8.17,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+707,IV005DIA,Seguela,Cote D'Ivoire,DIA,Y,A1,S,0,1948-01-01,7,01/01/1948,8,-6.58,8.17,,,Historical reference,DIA-0706,DIADATA Excel file.xls · DIADATA
+708,IV006DIA,Upper Sassandra,Cote D'Ivoire,DIA,YA,C3,S,0,1946-01-01,8,01/01/1946,8,-7.17,8.43,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+709,IV007DIA,Bandama,Cote D'Ivoire,DIA,YA,B2,S,0,1946-01-01,8,01/01/1946,8,-5.06,6.57,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+710,IV008DIA,Comoe,Cote D'Ivoire,DIA,YA,C3,S,0,1946-01-01,8,01/01/1946,8,-3.73,5.2,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+711,IV009DIA,Tortiya,Cote D'Ivoire,DIA,N,A1,P,0,,9,,0,-5.33,8.72,,,Production code,,DIADATA Excel file.xls · DIADATA
+712,IV010DIA,Tortiya,Cote D'Ivoire,DIA,Y,A1,S,0,1946-01-01,7,01/01/1946,7,-5.33,8.72,,,Historical reference,DIA-0711,DIADATA Excel file.xls · DIADATA
+713,IV011DIA,Kanangone,Cote D'Ivoire,DIA,N,G,P,1,,9,,0,0.0,0.0,,,Production code,,DIADATA Excel file.xls · DIADATA
+714,IV012DIA,Niema,Cote D'Ivoire,DIA,Y,G,S,1,,9,,9,0.0,0.0,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+715,IV013DIA,Berelenko,Cote D'Ivoire,DIA,Y,G,S,1,,9,,9,0.0,0.0,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+716,IV014DIA,Marahoue,Cote D'Ivoire,DIA,Y,C3,S,0,,9,,9,-6.25,7.88,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+717,IV015DIA,Legbo,Cote D'Ivoire,DIA,YA,C3,S,0,,9,,9,-6.62,8.13,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+718,IV016DIA,Mossikro,Cote D'Ivoire,DIA,YA,G,S,1,,9,,9,0.0,0.0,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+719,IV017DIA,Kohoue,Cote D'Ivoire,DIA,YA,C3,S,0,,9,,9,-5.1,6.78,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+720,KZ001DIA,Kumdy Kol,Kazakhstan,DIA,N,A1,P,0,1967-01-01,7,,0,69.05,52.93,,,Production code,,DIADATA Excel file.xls · DIADATA
+721,LT001DIA,Kao,Lesotho,DIA,YA,C3,P,0,,9,,9,28.48,-29.1,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+722,LT002DIA,Liqhobong,Lesotho,DIA,Y,C3,P,0,1957-01-01,7,,9,27.48,-29.32,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+723,LT003DIA,Ngopetvou,Lesotho,DIA,N,C3,P,0,,9,,0,27.7,-29.57,,,Production code,,DIADATA Excel file.xls · DIADATA
+724,LT004DIA,Tsepine Berea,Lesotho,DIA,N,C3,P,0,,9,,0,27.55,-29.25,,,Production code,,DIADATA Excel file.xls · DIADATA
+725,LT005DIA,Molibi Bere,Lesotho,DIA,N,G,P,1,,9,,0,0.0,0.0,,,Production code,,DIADATA Excel file.xls · DIADATA
+726,LT006DIA,Thabantvonyana,Lesotho,DIA,N,C3,P,0,,9,,0,29.27,-29.47,,,Production code,,DIADATA Excel file.xls · DIADATA
+727,LT007DIA,Letseng-la-terai,Lesotho,DIA,Y,A1,P,0,1957-01-01,7,01/01/1957,8,28.88,-29.03,,,Historical reference,DIA-0726,DIADATA Excel file.xls · DIADATA
+728,LT008DIA,Lemphane,Lesotho,DIA,YA,C3,P,0,,9,,9,28.47,-29.33,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+729,LT009DIA,Lemphane,Lesotho,DIA,YA,C3,S,0,,9,,9,28.47,-29.33,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+730,LT010DIA,Fiksburg/Taba,Lesotho,DIA,U,A1,U,0,,9,,9,27.85,-29.03,,,Production code,,DIADATA Excel file.xls · DIADATA
+731,LI001DIA,Lofa River/Weasua,Liberia,DIA,Y,A1,S,0,1946-01-01,7,01/01/1950,8,-10.5,7.4,,,Historical reference,DIA-0730,DIADATA Excel file.xls · DIADATA
+732,LI002DIA,Butulu,Liberia,DIA,YA,C3,S,0,,9,,9,-10.51,7.31,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+733,LI003DIA,Wuegbeni,Liberia,DIA,YA,C3,S,0,,9,,9,-10.47,7.33,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+734,LI004DIA,Wuedakena,Liberia,DIA,YA,C3,S,0,,9,,9,-10.5,7.32,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+735,LI005DIA,Mano Godua,Liberia,DIA,N,C3,P,0,,9,,0,-10.89,7.16,,,Production code,,DIADATA Excel file.xls · DIADATA
+736,LI006DIA,Mano Godua,Liberia,DIA,YA,C3,S,0,,9,,9,-10.89,7.16,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+737,LI007DIA,Kakata,Liberia,DIA,YA,D2,S,0,,9,01/01/1950,8,-10.33,6.67,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+738,LI008DIA,Tapeta,Liberia,DIA,YA,C3,S,0,,9,,9,-8.86,6.49,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+739,LI009DIA,Camp Alfa,Liberia,DIA,YA,C3,S,0,,9,,9,-10.33,7.63,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+740,LI010DIA,Mt. Nimba,Liberia,DIA,Y,A1,S,0,,9,,9,-9.52,7.28,,,Historical reference,DIA-0739,DIADATA Excel file.xls · DIADATA
+741,LI011DIA,Gbapa,Liberia,DIA,Y,C3,S,0,,9,01/01/1955,8,-8.69,7.48,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+742,LI012DIA,Bahn,Liberia,DIA,Y,C3,S,0,,9,01/01/1955,8,-8.72,7.03,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+743,LI013DIA,Zogoway,Liberia,DIA,Y,C3,S,0,,9,,9,-8.69,7.48,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+744,LI014DIA,Morro River,Liberia,DIA,Y,C3,S,0,1946-01-01,7,,9,-11.0,7.42,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+745,LI015DIA,Wealula,Liberia,DIA,Y,C3,S,0,,9,,9,-10.78,7.6,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+746,LI016DIA,Weatomi,Liberia,DIA,Y,C3,S,0,,9,,9,-11.0,7.42,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+747,LI017DIA,Cutiya Creek - 1,Liberia,DIA,Y,C3,S,0,,9,,9,-11.0,7.42,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+748,LI018DIA,Yambesei River,Liberia,DIA,YA,C3,S,0,,9,,9,-10.87,7.08,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+749,LI019DIA,Pa MaYa Creek,Liberia,DIA,YA,C3,S,0,,9,01/01/1960,8,-10.82,7.43,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+750,LI020DIA,Musa Creek,Liberia,DIA,YA,C3,S,0,,9,01/01/1960,8,-10.58,7.27,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+751,LI021DIA,Wuefa Creek,Liberia,DIA,YA,C3,S,0,,9,01/01/1960,8,-10.83,7.09,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+752,LI022DIA,Kumgba Creek,Liberia,DIA,YA,C3,S,0,1946-01-01,7,01/01/1960,8,-10.29,6.27,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+753,LI023DIA,Mabong Creek,Liberia,DIA,YA,C3,S,0,,9,,9,-11.15,7.09,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+754,LI024DIA,Mafe Creek,Liberia,DIA,YA,C3,S,0,,9,,9,-10.41,6.93,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+755,LI025DIA,Gorlu,Liberia,DIA,YA,C3,S,0,,9,,9,-9.48,7.52,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+756,LI026DIA,Make Creek,Liberia,DIA,Y,C3,S,0,,9,,9,-10.79,6.99,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+757,LI027DIA,Bomi Hills Mine,Liberia,DIA,Y,C3,S,0,,9,,9,-10.79,6.99,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+758,LI028DIA,Tiaba,Liberia,DIA,Y,C3,S,0,,9,,9,-8.73,7.13,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+759,LI029DIA,Bing,Liberia,DIA,Y,C3,S,0,,9,,9,-8.89,7.1,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+760,LI030DIA,Congo Diamond,Liberia,DIA,Y,C3,S,0,,9,,9,-10.84,7.1,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+761,LI031DIA,Pegle,Liberia,DIA,Y,C3,S,0,,9,,9,-8.74,7.11,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+762,LI032DIA,Zigli,Liberia,DIA,Y,C3,S,0,,9,,9,-8.74,7.07,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+763,MY001DIA,Sungai Sarawak Kiri,Malaysia,DIA,Y,C3,S,0,1946-01-01,7,,9,110.27,1.45,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+764,ML001DIA,Sansanto,Mali,DIA,YA,C3,S,0,1955-01-01,7,01/01/1955,7,-11.23,12.88,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+765,ML002DIA,Guindissou,Mali,DIA,YA,C3,S,0,,9,,9,-11.1,12.97,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+766,ML003DIA,Kenieba,Mali,DIA,N,A1,P,0,1958-01-01,7,,0,-11.17,13.0,,,Production code,,DIADATA Excel file.xls · DIADATA
+767,MR001DIA,Touajil,Mauritania,DIA,N,F,P,0,1999-01-01,8,,0,-12.8,22.15,,,Production code,,DIADATA Excel file.xls · DIADATA
+768,MR002DIA,Akchar,Mauritania,DIA,N,C3,P,0,,9,,0,-13.05,20.52,,,Production code,,DIADATA Excel file.xls · DIADATA
+769,MR003DIA,El Hammami,Mauritania,DIA,N,C3,P,0,1999-01-01,8,,0,-11.5,23.05,,,Production code,,DIADATA Excel file.xls · DIADATA
+770,MR004DIA,Tenoumer,Mauritania,DIA,N,C3,P,0,1999-01-01,8,,0,-10.4,22.92,,,Production code,,DIADATA Excel file.xls · DIADATA
+771,MZ001DIA,Limpopo River,Mozambique,DIA,N,C3,S,0,,9,,0,33.51,-25.21,,,Production code,,DIADATA Excel file.xls · DIADATA
+772,MZ002DIA,Pafuri River,Mozambique,DIA,N,G,S,1,,9,,0,0.0,0.0,,,Production code,,DIADATA Excel file.xls · DIADATA
+773,MZ003DIA,Niassa,Mozambique,DIA,N,D2,U,1,,9,,0,37.0,-13.0,,,Production code,,DIADATA Excel file.xls · DIADATA
+774,MZ004DIA,Zumbo,Mozambique,DIA,N,D2,U,1,1970-01-01,8,,0,31.0,-15.5,,,Production code,,DIADATA Excel file.xls · DIADATA
+775,MZ005DIA,Mapai - Massingir,Mozambique,DIA,N,D2,S,0,,9,,0,33.0,-23.5,,,Production code,,DIADATA Excel file.xls · DIADATA
+776,MZ006DIA,Maputo,Mozambique,DIA,N,D2,P,0,,9,,0,32.5,-26.5,,,Production code,,DIADATA Excel file.xls · DIADATA
+777,WA001DIA,Luderitz,Namibia,DIA,Y,A1,M,0,1946-01-01,7,01/01/1946,7,15.02,-26.68,,,No country interior,,DIADATA Excel file.xls · DIADATA
+778,WA023DIA,Luderitz,Namibia,DIA,Y,A1,M,0,1946-01-01,7,01/01/1946,7,15.02,-26.68,,,No country interior,,DIADATA Excel file.xls · DIADATA
+779,WA002DIA,Woduna concession,Namibia,DIA,Y,C3,M,0,,9,,9,15.16,-26.65,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+780,WA024DIA,Woduna concession,Namibia,DIA,Y,C3,M,0,,9,,9,15.16,-26.65,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+781,WA003DIA,Elizabeth Bay Mine,Namibia,DIA,Y,A1,M,1,1946-01-01,7,01/01/1946,7,15.17,-27.0,,,ERRATA subset,,DIADATA Excel file.xls · DIADATA
+782,WA004DIA,Auchas,Namibia,DIA,Y,C3,S,0,1957-01-01,8,01/01/1960,8,16.7,-28.33,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+783,WA005DIA,Orange River,Namibia,DIA,Y,C3,S,0,1957-01-01,7,01/01/1960,7,16.43,-28.55,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+784,WA006DIA,Henties Bay,Namibia,DIA,Y,C3,M,0,1956-01-01,7,,9,14.28,-22.12,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+785,WA025DIA,Henties Bay,Namibia,DIA,Y,C3,M,0,1956-01-01,7,,9,14.28,-22.12,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+786,WA007DIA,Mowe Bay,Namibia,DIA,Y,C3,M,0,1956-01-01,7,,9,12.67,-19.33,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+787,WA026DIA,Mowe Bay,Namibia,DIA,Y,C3,M,0,1956-01-01,7,,9,12.67,-19.33,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+788,WA008DIA,Cape Fria,Namibia,DIA,Y,C3,M,0,1956-01-01,7,,9,12.02,-18.45,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+789,WA027DIA,Cape Fria,Namibia,DIA,Y,C3,M,0,1956-01-01,7,,9,12.02,-18.45,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+790,WA009DIA,Chameis Bay,Namibia,DIA,Y,A1,S,0,,9,,9,15.57,-27.8,,,No country interior,,DIADATA Excel file.xls · DIADATA
+791,WA010DIA,Hottentot Bay,Namibia,DIA,Y,A1,M,0,,9,,9,14.9,-26.18,,,No country interior,,DIADATA Excel file.xls · DIADATA
+792,WA028DIA,Hottentot Bay,Namibia,DIA,Y,A1,M,0,,9,,9,14.9,-26.18,,,No country interior,,DIADATA Excel file.xls · DIADATA
+793,WA011DIA,CDM Marine,Namibia,DIA,Y,A1,M,1,1946-01-01,7,01/01/1946,7,16.0,-28.0,,,ERRATA subset,,DIADATA Excel file.xls · DIADATA
+794,WA012DIA,Bogenfels,Namibia,DIA,Y,C3,S,0,1946-01-01,7,01/01/1946,8,15.4,-27.45,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+795,WA013DIA,Pomona,Namibia,DIA,Y,C3,S,0,1946-01-01,7,01/01/1946,8,15.28,-27.2,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+796,WA014DIA,Otjua,Namibia,DIA,Y,C3,S,0,,9,,9,15.02,-26.68,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+797,WA015DIA,Oranjemund,Namibia,DIA,Y,C3,S,0,,9,,9,16.43,-28.55,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+798,WA016DIA,Conception Bay,Namibia,DIA,Y,C3,M,1,1946-01-01,7,01/01/1946,8,14.5,-23.92,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+799,WA017DIA,Saddle Hill,Namibia,DIA,y,C3,M,1,1946-01-01,7,01/01/1946,8,14.92,-25.9,,,Production code,,DIADATA Excel file.xls · DIADATA
+800,WA018DIA,Penguin Islands,Namibia,DIA,Y,C3,M,1,,9,,9,15.15,-26.62,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+801,WA019DIA,Guano Isles Area,Namibia,DIA,Y,A1,M,0,,9,,9,15.0,-27.17,,,No country interior,,DIADATA Excel file.xls · DIADATA
+802,WA029DIA,Guano Isles Area,Namibia,DIA,Y,A1,M,0,,9,,9,15.0,-27.17,,,No country interior,,DIADATA Excel file.xls · DIADATA
+803,WA020DIA,Hosetia,Namibia,DIA,U,A1,M,1,,9,,9,14.54,-24.24,,,Production code,,DIADATA Excel file.xls · DIADATA
+804,WA021DIA,Spenserbay,Namibia,DIA,U,A1,M,1,,9,,9,14.9,-25.5,,,Production code,,DIADATA Excel file.xls · DIADATA
+805,WA022DIA,Rocky Point,Namibia,DIA,U,A1,M,1,,9,,9,13.28,-20.49,,,Production code,,DIADATA Excel file.xls · DIADATA
+806,NI001DIA,Unnamed - 1,Nigeria,DIA,N,B2,S,0,1946-01-01,8,,0,5.63,11.19,,,Production code,,DIADATA Excel file.xls · DIADATA
+807,NI002DIA,Unnamed - 2,Nigeria,DIA,N,B2,S,0,1946-01-01,8,,0,6.94,11.3,,,Production code,,DIADATA Excel file.xls · DIADATA
+808,NI003DIA,Unnamed - 3,Nigeria,DIA,N,B2,S,0,1946-01-01,8,,0,6.37,12.17,,,Production code,,DIADATA Excel file.xls · DIADATA
+809,NO001DIA,Fjortoft,Norway,DIA,N,C3,P,0,1995-01-01,8,,0,6.38,62.7,,,Production code,,DIADATA Excel file.xls · DIADATA
+810,NO002DIA,Finnmarksvidda,Norway,DIA,N,C3,P,0,1995-01-01,8,,0,24.0,69.5,,,Production code,,DIADATA Excel file.xls · DIADATA
+811,PA001DIA,Aquidaban River,Paraguay,DIA,N,C3; B2,S,0,,9,,0,-57.62,-23.11,,,Production code,,DIADATA Excel file.xls · DIADATA
+812,RS001DIA,Daldyn - Alakit Area,Russia,DIA,Y,A1,P,0,1954-01-01,7,,9,112.67,66.25,,,Historical reference,DIA-0811,DIADATA Excel file.xls · DIADATA
+813,RS002DIA,Dalnaya pipe,Russia,DIA,Y,C3,P,0,1954-01-01,7,,9,112.67,66.25,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+814,RS003DIA,Udachnaya-Vostochnaya kimberlite pipe,Russia,DIA,Y,A1,P,0,1955-06-16,7,,9,112.7,66.49,8542,18169,Different Russian reference,,DIADATA Excel file.xls · DIADATA
+815,RS004DIA,Sytykanskaya,Russia,DIA,Y,A1,P,0,,9,,9,111.99,66.36,29865,25625,Different Russian reference,,DIADATA Excel file.xls · DIADATA
+816,RS005DIA,Zarnitsa,Russia,DIA,Y,C3,P,0,1954-01-01,7,,9,112.67,66.25,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+817,RS006DIA,Yubileynaya,Russia,DIA,Y,A1,P,0,1975-01-01,7,,9,111.35,66.17,29869,19573,Different Russian reference,,DIADATA Excel file.xls · DIADATA
+818,RS007DIA,Aikhal,Russia,DIA,Y,A1,P,0,1960-01-01,7,01/01/1961,7,111.35,66.17,44056,28066,Different Russian reference,,DIADATA Excel file.xls · DIADATA
+819,RS008DIA,Mirnyy Mine,Russia,DIA,Y,A1,P,0,1955-06-13,1,01/01/1957,7,112.0,63.0,10848,114296,Different Russian reference,,DIADATA Excel file.xls · DIADATA
+820,RS009DIA,Verkhotina diamond field,Russia,DIA,N,D2,P,0,1996-02-01,3,,0,44.0,64.0,,,Production code,,DIADATA Excel file.xls · DIADATA
+821,RS010DIA,Vol'sk-Vym Ridge,Russia,DIA,N,C3,P,0,,9,,0,50.0,65.5,,,Production code,,DIADATA Excel file.xls · DIADATA
+822,RS011DIA,Pre - Sayan Area,Russia,DIA,N,A1,P,0,1959-01-01,7,,0,101.0,53.27,,,Production code,,DIADATA Excel file.xls · DIADATA
+823,RS012DIA,Malo Botuobiya Area,Russia,DIA,Y,A1,P,0,1955-01-01,7,01/01/1957,7,115.8,62.5,,,Historical reference,DIA-0822,DIADATA Excel file.xls · DIADATA
+824,RS013DIA,Internatsionalnaya,Russia,DIA,Y,C3,P,0,,9,,9,115.8,62.5,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+825,RS014DIA,23rd Congress,Russia,DIA,Y,C3,P,0,,9,,9,115.8,62.5,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+826,RS015DIA,Irelyakh River,Russia,DIA,Y,C3,S,0,,9,,9,114.35,62.45,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+827,RS016DIA,Obnazhennaya,Russia,DIA,N,C3,P,0,,9,,0,119.92,73.0,,,Production code,,DIADATA Excel file.xls · DIADATA
+828,RS017DIA,Vodorazdelnye Galechniki,Russia,DIA,Y,G,S,1,,9,,9,0.0,0.0,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+829,RS018DIA,Yraas-Yuryakh Creek,Russia,DIA,Y,G,S,1,,9,,9,0.0,0.0,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+830,RS019DIA,Vilyui River,Russia,DIA,Y,C3,S,0,1953-01-01,7,,9,126.41,64.37,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+831,RS020DIA,Zapolyarnaya,Russia,DIA,N,A1,P,0,,9,,0,115.64,67.28,,,Production code,,DIADATA Excel file.xls · DIADATA
+832,RS021DIA,Festival'naya,Russia,DIA,N,A1,P,0,,9,,0,118.37,68.72,,,Production code,,DIADATA Excel file.xls · DIADATA
+833,RS022DIA,Imeni Lomonosova,Russia,DIA,N,A1,P,0,,9,,0,41.54,65.36,,,Production code,,DIADATA Excel file.xls · DIADATA
+834,RS023DIA,Visherskiy,Russia,DIA,Y,A1,S,0,1946-01-01,7,01/01/1946,8,57.69,60.31,,,Historical reference,DIA-0833,DIADATA Excel file.xls · DIADATA
+835,RS024DIA,Us'vinskoye,Russia,DIA,Y,A1,S,0,,9,,9,57.78,58.6,,,Historical reference,DIA-0834,DIADATA Excel file.xls · DIADATA
+836,RS025DIA,Vizhayskoye,Russia,DIA,Y,A1,S,0,,9,,9,58.08,58.39,,,Historical reference,DIA-0835,DIADATA Excel file.xls · DIADATA
+837,RS026DIA,Molodo,Russia,DIA,P2,A1,S,0,,9,,9,122.38,69.58,,,Production code,,DIADATA Excel file.xls · DIADATA
+838,RS027DIA,Ebelyakhskoye,Russia,DIA,Y,A1,S,0,,9,,9,114.55,70.95,,,Historical reference,DIA-0837,DIADATA Excel file.xls · DIADATA
+839,RS028DIA,Udarnyy - Popigayskiy Krater,Russia,DIA,U,A1,P,0,,9,,9,110.83,71.68,,,Production code,,DIADATA Excel file.xls · DIADATA
+840,RS029DIA,Archangelsk,Russia,DIA,U,C3,P,0,,9,,9,40.55,65.63,,,Production code,,DIADATA Excel file.xls · DIADATA
+841,RS030DIA,Kaleria,Russia,DIA,N,A1,P,0,,9,,0,30.75,64.55,,,Production code,,DIADATA Excel file.xls · DIADATA
+842,RS031DIA,Aldan,Russia,DIA,Y,A1,P,0,,9,,9,118.67,58.4,,,Historical reference,DIA-0841,DIADATA Excel file.xls · DIADATA
+843,RS032DIA,Marhka River,Russia,DIA,Y,C3,S,0,,9,,9,118.89,63.47,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+844,RS033DIA,Nyurba pipe,Russia,DIA,N,C3,P,0,1996-01-01,7,,0,118.33,63.28,,,Production code,,DIADATA Excel file.xls · DIADATA
+845,RS034DIA,Anabar,Russia,DIA,Y,C3,S,0,,9,,9,113.6,73.13,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+846,SL001DIA,Koidu Diamond Field,Sierra Leone,DIA,YA,A1,S,0,1946-01-01,7,01/01/1946,7,-10.78,8.45,,,Historical reference,DIA-0845,DIADATA Excel file.xls · DIADATA
+847,SL002DIA,Koidu Diamond Field,Sierra Leone,DIA,YA,A1,P,0,1946-01-01,8,01/01/1960,8,-10.78,8.45,,,Historical reference,DIA-0846,DIADATA Excel file.xls · DIADATA
+848,SL003DIA,Yengema area,Sierra Leone,DIA,Y,A1,S,0,1946-01-01,7,01/01/1946,7,-10.98,8.63,,,Historical reference,DIA-0847,DIADATA Excel file.xls · DIADATA
+849,SL004DIA,Sefadu,Sierra Leone,DIA,Y,C3,S,0,1946-01-01,7,01/01/1946,7,-10.98,8.65,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+850,SL005DIA,Njei Bafi,Sierra Leone,DIA,YA,C3,S,0,1946-01-01,8,01/01/1946,8,-11.25,8.7,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+851,SL006DIA,Kundiyi & Mansayi,Sierra Leone,DIA,P2,A1,S,0,1946-01-01,8,01/01/1946,8,-10.78,8.67,,,Production code,,DIADATA Excel file.xls · DIADATA
+852,SL007DIA,Peyima & Tefeya,Sierra Leone,DIA,Y,A1,S,0,,9,,9,-11.08,8.67,,,Historical reference,DIA-0851,DIADATA Excel file.xls · DIADATA
+853,SL008DIA,Tongo Field,Sierra Leone,DIA,Y,A1,S,0,1946-01-01,7,01/01/1956,7,-11.07,8.2,,,Historical reference,DIA-0852,DIADATA Excel file.xls · DIADATA
+854,SL009DIA,Tongo Field,Sierra Leone,DIA,N,A1,P,0,,9,,0,-11.07,8.2,,,Production code,,DIADATA Excel file.xls · DIADATA
+855,SL010DIA,Matemu,Sierra Leone,DIA,YA,C3,S,0,1946-01-01,7,01/01/1946,7,-11.07,8.2,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+856,SL011DIA,Lando,Sierra Leone,DIA,N,C3,P,0,,9,,0,-11.07,8.2,,,Production code,,DIADATA Excel file.xls · DIADATA
+857,SL012DIA,Kundu,Sierra Leone,DIA,N,C3,P,0,,9,,0,-11.07,8.2,,,Production code,,DIADATA Excel file.xls · DIADATA
+858,SL013DIA,Panguma,Sierra Leone,DIA,N,C3,P,0,1960-01-01,7,,0,-11.07,8.2,,,Production code,,DIADATA Excel file.xls · DIADATA
+859,SL014DIA,Zimmi,Sierra Leone,DIA,Y,C3,S,0,,9,,9,-11.31,7.32,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+860,SL015DIA,Gbahama,Sierra Leone,DIA,Y,C3,P,0,,9,,9,-11.35,7.3,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+861,SL016DIA,Hima Section (Lower Sewa River),Sierra Leone,DIA,P2,A1,S,0,,9,,9,-11.9,7.72,,,Production code,,DIADATA Excel file.xls · DIADATA
+862,SL017DIA,Sewa River,Sierra Leone,DIA,Y,A1,S,0,1946-01-01,7,01/01/1946,8,-11.68,7.75,,,Historical reference,DIA-0861,DIADATA Excel file.xls · DIADATA
+863,SL018DIA,Mano Marine,Sierra Leone,DIA,N,F,M,0,,9,,0,-11.49,6.93,,,Production code,,DIADATA Excel file.xls · DIADATA
+864,SL019DIA,Moa Marine,Sierra Leone,DIA,N,F,M,0,,9,,0,-11.59,6.98,,,Production code,,DIADATA Excel file.xls · DIADATA
+865,SL020DIA,Gori Hills,Sierra Leone,DIA,P2,A1,S,0,,9,,9,-10.78,8.25,,,Production code,,DIADATA Excel file.xls · DIADATA
+866,SL021DIA,Moinde River,Sierra Leone,DIA,Y,C3,S,0,1946-01-01,8,01/01/1946,8,-11.03,8.77,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+867,SL022DIA,Meya,Sierra Leone,DIA,Y,C3,S,0,1946-01-01,8,01/01/1946,8,-11.0,8.65,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+868,SL023DIA,Woyie,Sierra Leone,DIA,Y,D2,S,0,1946-01-01,7,01/01/1946,7,-10.78,8.45,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+869,SL024DIA,Kamakwie,Sierra Leone,DIA,Y,C3,S,0,,9,,9,-12.23,9.5,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+870,SL025DIA,Waiima,Sierra Leone,DIA,Y,C3,S,0,,9,,9,-11.76,7.95,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+871,SL026DIA,Ngelehun village,Sierra Leone,DIA,Y,C3,S,0,,9,,9,-11.42,8.1,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+872,BP001DIA,Malaita Island,Solomon Islands,DIA,N,D2,P,0,,9,,0,161.0,-9.0,,,Production code,,DIADATA Excel file.xls · DIADATA
+873,SF001DIA,Koffiefontein Mine,South Africa,DIA,Y,A1,P,0,1946-01-01,7,01/01/1946,7,25.02,-29.42,,,Historical reference,DIA-0872,DIADATA Excel file.xls · DIADATA
+874,SF002DIA,Premier Mine,South Africa,DIA,Y,A1,P,0,1946-01-01,7,01/01/1946,7,28.5,-25.7,,,Historical reference,DIA-0873,DIADATA Excel file.xls · DIADATA
+875,SF003DIA,Annex Kleinzee Mine,South Africa,DIA,Y,A1,S,0,1946-01-01,7,01/01/1954,8,17.05,-29.65,,,Historical reference,DIA-0874,DIADATA Excel file.xls · DIADATA
+876,SF004DIA,Kleinzee,South Africa,DIA,Y,A1,S,0,1946-01-01,7,01/01/1946,8,17.0,-28.67,,,Historical reference,DIA-0875,DIADATA Excel file.xls · DIADATA
+877,SF005DIA,Buffels River,South Africa,DIA,Y,A1,S,0,1946-01-01,7,01/01/1946,7,17.33,-28.58,,,Historical reference,DIA-0876,DIADATA Excel file.xls · DIADATA
+878,SF006DIA,Koingnaas,South Africa,DIA,Y,A1,S,0,1946-01-01,7,01/01/1946,7,17.05,-29.58,,,Historical reference,DIA-0877,DIADATA Excel file.xls · DIADATA
+879,SF007DIA,Langhoogte Mine,South Africa,DIA,Y,A1,P,0,,9,01/01/1967,7,17.43,-29.62,,,Historical reference,DIA-0878,DIADATA Excel file.xls · DIADATA
+880,SF008DIA,Langhoogte Mine,South Africa,DIA,Y,A1,S,0,,9,01/01/1967,7,17.43,-29.62,,,Historical reference,DIA-0879,DIADATA Excel file.xls · DIADATA
+881,SF009DIA,Kimberley,South Africa,DIA,Y,A1,P,0,1946-01-01,7,01/01/1946,8,24.77,-28.73,,,Historical reference,DIA-0880,DIADATA Excel file.xls · DIADATA
+882,SF010DIA,Bultfontein Mine,South Africa,DIA,Y,A1,P,0,1946-01-01,7,01/01/1946,8,24.87,-28.77,,,Historical reference,DIA-0881,DIADATA Excel file.xls · DIADATA
+883,SF011DIA,De Beers Mine,South Africa,DIA,Y,A1,P,0,1946-01-01,7,01/01/1964,7,24.78,-28.73,,,Historical reference,DIA-0882,DIADATA Excel file.xls · DIADATA
+884,SF012DIA,Dutoitspan Mine,South Africa,DIA,Y,A1,P,0,1946-01-01,7,01/01/1946,8,24.87,-28.77,,,Historical reference,DIA-0883,DIADATA Excel file.xls · DIADATA
+885,SF013DIA,Wesselton Mine,South Africa,DIA,Y,A1,P,0,1946-01-01,7,01/01/1946,8,24.9,-28.77,,,Historical reference,DIA-0884,DIADATA Excel file.xls · DIADATA
+886,SF014DIA,Roberts Victor Mine,South Africa,DIA,Y,A1,P,0,1946-01-01,7,01/01/1946,7,25.47,-28.08,,,Historical reference,DIA-0885,DIADATA Excel file.xls · DIADATA
+887,SF015DIA,Jagersfontein Mine,South Africa,DIA,Y,C3,P,0,1946-01-01,7,01/01/1946,8,25.42,-29.77,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+888,SF016DIA,Alexkor,South Africa,DIA,Y,A1,S,0,1946-01-01,7,01/01/1946,7,16.5,-29.33,,,No country interior,,DIADATA Excel file.xls · DIADATA
+889,SF017DIA,Oena Mine,South Africa,DIA,Y,D2,S,0,,9,01/01/1990,8,17.0,-29.0,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+890,SF018DIA,Baken Mine,South Africa,DIA,Y,D2,S,0,,9,,9,17.0,-29.0,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+891,SF019DIA,Octha,South Africa,DIA,Y,D2,S,0,,9,,9,17.0,-29.0,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+892,SF020DIA,Grasdrif,South Africa,DIA,Y,C3,S,0,,9,,9,17.08,-28.3,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+893,SF021DIA,Avontuur mine,South Africa,DIA,Y,D2,S,0,,9,,9,17.0,-29.0,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+894,SF022DIA,Lorelei mine,South Africa,DIA,Y,D2,S,0,,9,,9,17.0,-29.0,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+895,SF023DIA,Monastery Diamond Mine,South Africa,DIA,Y,B2,P,0,1946-01-01,7,01/01/1946,8,27.5,-28.5,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+896,SF024DIA,Loxton Dal,South Africa,,Y,A1,P,0,1946-01-01,7,01/01/1946,7,24.95,-28.55,,,Blank resource field,,DIADATA Excel file.xls · DIADATA
+897,SF025DIA,Star Mine,South Africa,DIA,Y,A1,P,0,,9,,9,26.8,-28.37,,,Historical reference,DIA-0896,DIADATA Excel file.xls · DIADATA
+898,SF026DIA,Messina Mine,South Africa,DIA,Y,A1,P,0,,9,,9,24.87,-29.0,,,Historical reference,DIA-0897,DIADATA Excel file.xls · DIADATA
+899,SF027DIA,Goedgevonden,South Africa,DIA,N,D2,P,0,,9,,0,26.67,-26.87,,,Production code,,DIADATA Excel file.xls · DIADATA
+900,SF028DIA,Syferfontein,South Africa,DIA,N,D2,P,0,1997-01-01,7,,0,26.67,-26.87,,,Production code,,DIADATA Excel file.xls · DIADATA
+901,SF029DIA,Klerksdorp,South Africa,DIA,Y,C3,P,0,1946-01-01,7,,9,26.67,-26.87,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+902,SF030DIA,Kareefontein,South Africa,DIA,N,G,U,1,,9,,0,0.0,0.0,,,Production code,,DIADATA Excel file.xls · DIADATA
+903,SF031DIA,Gansvley,South Africa,DIA,N,G,U,1,,9,,0,0.0,0.0,,,Production code,,DIADATA Excel file.xls · DIADATA
+904,SF032DIA,Ventersdorp,South Africa,DIA,Y,A1,S,0,1946-01-01,7,01/01/1946,7,26.62,-26.18,,,Historical reference,DIA-0903,DIADATA Excel file.xls · DIADATA
+905,SF033DIA,Nooitgedacht,South Africa,DIA,Y,A1,S,0,1946-01-01,7,01/01/1946,7,26.62,-26.18,,,Historical reference,DIA-0904,DIADATA Excel file.xls · DIADATA
+906,SF034DIA,Groen River Valley,South Africa,DIA,N,C3,S,0,,9,,0,17.57,-30.82,,,Production code,,DIADATA Excel file.xls · DIADATA
+907,SF035DIA,Breektand,South Africa,DIA,Y,C3,S,0,1946-01-01,7,01/01/1946,8,18.73,-31.62,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+908,SF036DIA,Bellsbank Mine,South Africa,DIA,Y,A1,P,0,,9,01/01/1954,7,24.12,-28.15,,,Historical reference,DIA-0907,DIADATA Excel file.xls · DIADATA
+909,SF037DIA,Rex Mine,South Africa,DIA,Y,A1,P,0,,9,01/01/1986,7,26.67,-28.25,,,Historical reference,DIA-0908,DIADATA Excel file.xls · DIADATA
+910,SF038DIA,Ardo Mine,South Africa,DIA,Y,A1,P,0,,9,,9,24.17,-28.2,,,Historical reference,DIA-0909,DIADATA Excel file.xls · DIADATA
+911,SF039DIA,Bonte Koe,South Africa,DIA,Y,C3,S,0,,9,01/01/1970,8,17.32,-29.58,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+912,SF040DIA,Marsfontein,South Africa,DIA,Y,C3,P,0,1997-01-01,7,,9,29.47,-24.23,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+913,SF041DIA,Klipspringer,South Africa,DIA,Y,A1,P,0,1985-01-01,7,,9,29.47,-24.23,,,Historical reference,DIA-0912,DIADATA Excel file.xls · DIADATA
+914,SF042DIA,Palmietgat,South Africa,DIA,Y,A1,P,0,1979-01-01,7,01/09/2000,7,28.2,-25.1,,,Historical reference,DIA-0913,DIADATA Excel file.xls · DIADATA
+915,SF043DIA,Finsch,South Africa,DIA,Y,A1,P,0,1960-01-01,7,01/01/1966,7,23.45,-28.38,,,Historical reference,DIA-0914,DIADATA Excel file.xls · DIADATA
+916,SF044DIA,Venetia,South Africa,DIA,Y,A1,P,0,1980-01-01,7,01/08/1992,7,24.0,-28.73,,,Historical reference,DIA-0915,DIADATA Excel file.xls · DIADATA
+917,SF045DIA,Frank Smith,South Africa,DIA,Y,A1,P,0,1946-01-01,7,01/01/1946,7,24.17,-28.2,,,Historical reference,DIA-0916,DIADATA Excel file.xls · DIADATA
+918,SF046DIA,Seven Carat Fissure,South Africa,DIA,Y,A1,S,0,1946-01-01,7,01/01/1946,7,24.52,-28.5,,,Historical reference,DIA-0917,DIADATA Excel file.xls · DIADATA
+919,SF047DIA,Klipdam,South Africa,DIA,YA,C3,S,0,,9,,9,24.77,-28.73,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+920,SF048DIA,Leicester Diamond Mine,South Africa,DIA,Y,A1,P,0,1946-01-01,7,01/01/1946,7,24.47,-28.48,,,Historical reference,DIA-0919,DIADATA Excel file.xls · DIADATA
+921,SF049DIA,Mooi River,South Africa,DIA,Y,A1,S,0,1946-01-01,7,01/01/1946,7,26.62,-26.18,,,Historical reference,DIA-0920,DIADATA Excel file.xls · DIADATA
+922,SF050DIA,Lichtenburg,South Africa,DIA,Y,C3,S,0,1946-01-01,7,01/01/1946,7,26.17,-26.15,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+923,SF051DIA,Vaal River/Orange River,South Africa,DIA,Y,A1,S,0,,9,,9,24.0,-29.0,,,Historical reference,DIA-0922,DIADATA Excel file.xls · DIADATA
+924,SF052DIA,Quaggas Kop,South Africa,DIA,Y,C3,S,0,,9,,9,27.75,-24.78,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+925,SF053DIA,Rooiberg,South Africa,DIA,Y,A1,S,0,,9,,9,27.75,-24.78,,,Historical reference,DIA-0924,DIADATA Excel file.xls · DIADATA
+926,SF054DIA,Schweizer Reneke,South Africa,DIA,Y,C3,S,0,,9,,9,25.33,-27.18,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+927,SF055DIA,Zoet En Zuur,South Africa,DIA,Y,C3,S,0,,9,,9,25.47,-28.52,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+928,SF056DIA,Port Nolloth,South Africa,DIA,Y,C3,M,1,1946-01-01,7,,9,16.87,-29.25,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+929,SF057DIA,Hondeklip Bay,South Africa,DIA,Y,C3,M,1,,9,,9,17.27,-30.32,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+930,SF058DIA,Doring Bay,South Africa,DIA,Y,C3,M,1,,9,,9,18.23,-31.82,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+931,SF059DIA,Lamberts Bay,South Africa,DIA,Y,C3,M,1,,9,,9,18.3,-32.1,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+932,SF060DIA,Weskus,South Africa,DIA,Y,G,M,1,,9,,9,0.0,0.0,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+933,SF061DIA,De Punt,South Africa,DIA,Y,G,M,1,,9,,9,0.0,0.0,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+934,SF062DIA,Crown Diamond Mine,South Africa,DIA,Y,A1,P,0,1946-01-01,7,,9,26.7,-27.43,,,Historical reference,DIA-0933,DIADATA Excel file.xls · DIADATA
+935,SF063DIA,Postmas,South Africa,DIA,Y,A1,P,0,1946-01-01,8,,9,23.17,-28.13,,,Historical reference,DIA-0934,DIADATA Excel file.xls · DIADATA
+936,SF064DIA,Theunissen,South Africa,DIA,Y,A1,P,0,,9,,9,26.46,-28.62,,,Historical reference,DIA-0935,DIADATA Excel file.xls · DIADATA
+937,SF065DIA,Postmasburg,South Africa,DIA,Y,A1,P,0,1946-01-01,7,01/01/1963,7,22.52,-28.7,,,Historical reference,DIA-0936,DIADATA Excel file.xls · DIADATA
+938,SF066DIA,Caerwinning,South Africa,DIA,Y,A1,S,0,1989-01-01,8,01/09/1998,3,24.32,-28.33,,,Historical reference,DIA-0937,DIADATA Excel file.xls · DIADATA
+939,SF067DIA,Klipvley Karoo Kop,South Africa,DIA,Y,A1,M,1,1946-01-01,7,01/01/1960,8,18.2,-31.67,,,ERRATA subset,,DIADATA Excel file.xls · DIADATA
+940,SF068DIA,Witkrans,South Africa,DIA,Y,C3,S,0,1946-01-01,7,01/01/1946,7,26.62,-26.18,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+941,SF069DIA,Wildfontein,South Africa,DIA,Y,A1,S,0,1946-01-01,7,01/01/1946,7,26.92,-26.18,,,Historical reference,DIA-0940,DIADATA Excel file.xls · DIADATA
+942,SF070DIA,Lena Schuller Mine,South Africa,DIA,Y,C3,P,0,1946-01-01,7,,9,28.5,-25.7,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+943,SF071DIA,London,South Africa,DIA,Y,A1,S,0,,9,,9,25.97,-28.08,,,Historical reference,DIA-0942,DIADATA Excel file.xls · DIADATA
+944,SF072DIA,Sandrift,South Africa,DIA,Y,A1,P,0,1946-01-01,7,,9,23.45,-29.88,,,Historical reference,DIA-0943,DIADATA Excel file.xls · DIADATA
+945,SF073DIA,Kamaggas,South Africa,DIA,Y,C3,M,1,,9,,9,17.48,-29.72,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+946,SF074DIA,Brazil,South Africa,DIA,Y,C3,M,1,,9,,9,17.13,-29.82,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+947,SF075DIA,Strykloof,South Africa,DIA,Y,C3,M,1,,9,,9,18.4,-30.9,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+948,SF076DIA,Rovic,South Africa,DIA,Y,A1,P,0,,9,,9,25.55,-28.48,,,Historical reference,DIA-0947,DIADATA Excel file.xls · DIADATA
+949,SF077DIA,Pniel,South Africa,DIA,Y,A1,S,0,,9,,9,24.55,-28.53,,,Historical reference,DIA-0948,DIADATA Excel file.xls · DIADATA
+950,SF078DIA,Riet River,South Africa,DIA,Y,A1,S,0,,9,,9,24.42,-29.0,,,Historical reference,DIA-0949,DIADATA Excel file.xls · DIADATA
+951,SF079DIA,The Oaks,South Africa,DIA,Y,G,P,1,,9,01/01/1998,7,0.0,0.0,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+952,SF080DIA,Saxendrift,South Africa,DIA,Y,C3,S,0,,9,,9,23.3,-29.3,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+953,SF081DIA,Peiserton Mine,South Africa,DIA,Y,A1,P,0,1946-01-01,8,,9,23.32,-28.73,,,Historical reference,DIA-0952,DIADATA Excel file.xls · DIADATA
+954,SF082DIA,Offshore Area,South Africa,DIA,Y,A1,M,1,,9,,9,17.5,-31.0,,,ERRATA subset,,DIADATA Excel file.xls · DIADATA
+955,SF083DIA,Dreyers Pan Mine,South Africa,DIA,Y,A1,M,1,,9,01/01/1966,7,17.02,-29.58,,,ERRATA subset,,DIADATA Excel file.xls · DIADATA
+956,SF084DIA,Fosburg,South Africa,DIA,U,A1,P,0,,9,,9,22.36,-30.81,,,Production code,,DIADATA Excel file.xls · DIADATA
+957,SF085DIA,Island Point,South Africa,DIA,U,A1,M,1,,9,,9,17.54,-30.74,,,Production code,,DIADATA Excel file.xls · DIADATA
+958,SF086DIA,Barkly,South Africa,DIA,Y,A1,S,0,,9,,9,24.55,-28.53,,,Historical reference,DIA-0957,DIADATA Excel file.xls · DIADATA
+959,SF087DIA,Barkly,South Africa,DIA,Y,A1,P,0,,9,,9,24.55,-28.53,,,Historical reference,DIA-0958,DIADATA Excel file.xls · DIADATA
+960,SF088DIA,Bellshank Diamond Mines,South Africa,DIA,U,A1,P,0,,9,,9,24.4,-28.07,,,Production code,,DIADATA Excel file.xls · DIADATA
+961,SF089DIA,Voorspoed Diamond Mine,South Africa,DIA,U,A1,P,0,1946-01-01,7,,9,27.2,-27.38,,,Production code,,DIADATA Excel file.xls · DIADATA
+962,SF090DIA,Komggigas,South Africa,DIA,Y,B2,M,1,,9,,9,17.28,-30.21,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+963,SF091DIA,Windstorton,South Africa,DIA,Y,C3,P,0,1946-01-01,7,01/01/1946,8,24.72,-28.33,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+964,SF092DIA,Newlands,South Africa,DIA,Y,C3; B2,P,0,1946-01-01,7,01/01/1946,8,24.37,-28.32,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+965,SF093DIA,Ebenezer,South Africa,DIA,N,C3; B2,P,0,1946-01-01,7,,0,25.38,-29.23,,,Production code,,DIADATA Excel file.xls · DIADATA
+966,SF094DIA,Bethel,South Africa,DIA,Y,C3; B2,P,0,1946-01-01,7,01/01/1946,8,25.85,-29.72,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+967,SF095DIA,Lion Hill,South Africa,DIA,Y,C3,P,0,1946-01-01,7,01/01/1946,8,26.77,-28.33,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+968,SF096DIA,Driekopjes,South Africa,DIA,Y,C3,P,0,1946-01-01,7,01/01/1946,8,26.77,-28.33,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+969,SF097DIA,Kampferdam,South Africa,DIA,Y,G,P,1,1946-01-01,7,01/01/1946,8,0.0,0.0,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+970,SF098DIA,Benfontien,South Africa,DIA,Y,C3,P,0,1946-01-01,7,,9,24.82,-28.82,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+971,SF099DIA,Belgravia,South Africa,DIA,Y,C3,P,0,1946-01-01,7,01/01/1946,8,25.18,-28.9,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+972,SF100DIA,Phoenix,South Africa,DIA,Y,C3,P,0,1946-01-01,7,,9,26.82,-28.3,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+973,SF101DIA,St - Augustine,South Africa,DIA,Y,G,P,1,1946-01-01,7,,9,0.0,0.0,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+974,SF102DIA,Wimbledon,South Africa,DIA,Y,C3,P,0,1946-01-01,7,,9,24.72,-28.8,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+975,SF103DIA,Van Druten,South Africa,DIA,Y,C3,P,0,1946-01-01,7,,9,22.37,-28.05,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+976,SF104DIA,West End Mine,South Africa,DIA,Y,A1,P,0,1946-01-01,7,,9,22.52,-28.7,,,Historical reference,DIA-0975,DIADATA Excel file.xls · DIADATA
+977,SF105DIA,Jubilee,South Africa,DIA,Y,C3,P,0,,9,,9,24.55,-28.53,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+978,SF106DIA,Blauvbosch,South Africa,DIA,Y,A1,P,0,,9,,9,25.58,-28.5,,,Historical reference,DIA-0977,DIADATA Excel file.xls · DIADATA
+979,SF107DIA,Swartruggens,South Africa,DIA,Y,C3,P,0,,9,,9,26.7,-25.65,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+980,SF108DIA,Moorfontein,South Africa,DIA,Y,C3,P,0,,9,,9,24.0,-29.0,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+981,SF109DIA,Grasfontein,South Africa,DIA,Y,G,S,1,,9,,9,0.0,0.0,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+982,SF110DIA,Welverdiend,South Africa,DIA,Y,G,S,1,,9,,9,0.0,0.0,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+983,SF111DIA,Putfontein,South Africa,DIA,Y,G,S,1,,9,,9,0.0,0.0,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+984,SF112DIA,Woldfontein,South Africa,DIA,Y,G,S,1,,9,,9,0.0,0.0,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+985,SF113DIA,Goedvoorruitzich,South Africa,DIA,Y,G,S,1,,9,,9,0.0,0.0,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+986,SF114DIA,Holfontein,South Africa,DIA,Y,G,S,1,,9,,9,0.0,0.0,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+987,NS001DIA,Rosebel Creek,Suriname,DIA,Y,A1,S,0,1948-01-01,8,,9,-55.2,5.08,,,Historical reference,DIA-0986,DIADATA Excel file.xls · DIADATA
+988,NS002DIA,Unknown - 1,Suriname,DIA,N,A1,S,0,,9,,0,-55.95,1.95,,,Production code,,DIADATA Excel file.xls · DIADATA
+989,NS003DIA,Unknown - 2,Suriname,DIA,N,A1,S,0,,9,,0,-56.03,1.92,,,Production code,,DIADATA Excel file.xls · DIADATA
+990,NS004DIA,Mindrinetti Creek,Suriname,DIA,N,A1,S,0,,9,,0,-55.17,5.17,,,Production code,,DIADATA Excel file.xls · DIADATA
+991,NS005DIA,Surinam River,Suriname,DIA,U,C3,S,0,,9,,9,-55.17,5.92,,,Production code,,DIADATA Excel file.xls · DIADATA
+992,NS006DIA,Saramacca,Suriname,DIA,U,C3,S,0,,9,,9,-55.88,5.85,,,Production code,,DIADATA Excel file.xls · DIADATA
+993,NS007DIA,Berg en Dal,Suriname,DIA,U,C3,S,0,1946-01-01,7,,9,-55.07,5.15,,,Production code,,DIADATA Excel file.xls · DIADATA
+994,NS008DIA,Kwamalesemutu,Suriname,DIA,N,C3,U,1,,9,,0,-56.78,2.33,,,Production code,,DIADATA Excel file.xls · DIADATA
+995,NS009DIA,Sabanpassie,Suriname,DIA,U,C3,S,0,,9,,9,-55.37,5.22,,,Production code,,DIADATA Excel file.xls · DIADATA
+996,WZ001DIA,Dokolwayo,Swaziland,DIA,Y,A1,P,0,1973-01-01,7,01/01/1984,8,31.5,-26.08,,,Historical reference,DIA-0995,DIADATA Excel file.xls · DIADATA
+997,SW001DIA,Sundsvall,Sweden,DIA,N,A1,P,0,1994-01-01,8,,0,17.42,62.77,,,Production code,,DIADATA Excel file.xls · DIADATA
+998,SW002DIA,Kiruna,Sweden,DIA,N,C3,P,0,,9,,0,20.22,67.85,,,Production code,,DIADATA Excel file.xls · DIADATA
+999,TZ001DIA,Mwadui Mine,Tanzania,DIA,Y,A1,P,0,1946-01-01,7,01/01/1946,7,33.55,-3.5,,,Historical reference,DIA-0998,DIADATA Excel file.xls · DIADATA
+1000,TZ002DIA,Alamasi Mine,Tanzania,DIA,Y,A1,P,0,1946-01-01,7,01/01/1946,7,33.61,-3.52,,,Historical reference,DIA-0999,DIADATA Excel file.xls · DIADATA
+1001,TZ003DIA,Kahama,Tanzania,DIA,Y,A1,P,0,,9,01/01/1965,8,32.67,-3.75,,,Historical reference,DIA-1000,DIADATA Excel file.xls · DIADATA
+1002,TZ004DIA,Kahama,Tanzania,DIA,Y,A1,S,0,1963-01-01,7,,9,32.67,-3.75,,,Historical reference,DIA-1001,DIADATA Excel file.xls · DIADATA
+1003,TZ005DIA,Mabuki,Tanzania,DIA,Y,A1,P,0,1946-01-01,7,,9,33.25,-3.08,,,Historical reference,DIA-1002,DIADATA Excel file.xls · DIADATA
+1004,TZ006DIA,Mabuki,Tanzania,DIA,YA,A1,S,0,1946-01-01,7,01/01/1946,7,33.25,-3.08,,,Historical reference,DIA-1003,DIADATA Excel file.xls · DIADATA
+1005,TZ007DIA,Tabora,Tanzania,DIA,N,C1,P,0,1960-01-01,8,,0,34.08,-3.9,,,Production code,,DIADATA Excel file.xls · DIADATA
+1006,TZ008DIA,Iramba,Tanzania,DIA,U,A1,P,0,,9,,9,34.47,-4.59,,,Production code,,DIADATA Excel file.xls · DIADATA
+1007,TZ009DIA,Ngualla,Tanzania,DIA,N,D2,S,0,1970-01-01,7,,0,33.0,-7.75,,,Production code,,DIADATA Excel file.xls · DIADATA
+1008,TZ010DIA,Kizumbi,Tanzania,DIA,Y,A1,S,0,1946-01-01,7,,9,33.42,-3.8,,,Historical reference,DIA-1007,DIADATA Excel file.xls · DIADATA
+1009,TZ011DIA,Usongo,Tanzania,DIA,Y,A1,S,0,1946-01-01,7,,9,33.42,-4.07,,,Historical reference,DIA-1008,DIADATA Excel file.xls · DIADATA
+1010,TZ011DIA,Uduhe,Tanzania,DIA,Y,A1,S,0,1946-01-01,7,,9,34.17,-3.37,,,Historical reference,DIA-1009,DIADATA Excel file.xls · DIADATA
+1011,TZ012DIA,Singida,Tanzania,DIA,N,A1,P,0,,9,,0,33.42,-4.8,,,Production code,,DIADATA Excel file.xls · DIADATA
+1012,TH001DIA,Tongkah harbour,Thailand,DIA,Y,C3,M,1,1946-01-01,7,01/01/1946,7,98.42,7.85,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+1013,TH002DIA,Amphoe Kathu,Thailand,DIA,Y,C3,M,1,1946-01-01,7,01/01/1946,7,98.27,7.87,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+1014,TH003DIA,Khlong Lei,Thailand,DIA,U,G,S,1,1946-01-01,7,,9,0.0,0.0,,,Production code,,DIADATA Excel file.xls · DIADATA
+1015,TH004DIA,Khlong Phangna,Thailand,DIA,U,G,S,1,1946-01-01,7,,9,0.0,0.0,,,Production code,,DIADATA Excel file.xls · DIADATA
+1016,UP001DIA,Ukraine diamond deposit,Ukraine,DIA,N,A1,S,0,,9,,0,37.17,47.5,,,Production code,,DIADATA Excel file.xls · DIADATA
+1017,US001DIA,Praire Creek Kimberlite,United States,DIA,Y,A1,P,0,1946-01-01,7,01/01/1946,7,-93.67,34.03,,,Historical reference,DIA-1016,DIADATA Excel file.xls · DIADATA
+1018,US002DIA,Upper Peninsula Area,United States,DIA,N,A1,P,0,,9,,0,-88.17,46.17,,,Production code,,DIADATA Excel file.xls · DIADATA
+1019,US003DIA,Twin Knobs,United States,DIA,Y,A1,P,0,1946-01-01,7,,9,-93.67,34.03,,,Historical reference,DIA-1018,DIADATA Excel file.xls · DIADATA
+1020,US004DIA,Kelsey Lake,United States,DIA,Y,A1,P,0,,9,01/06/1996,3,-105.5,40.98,,,Historical reference,DIA-1019,DIADATA Excel file.xls · DIADATA
+1021,US005DIA,Sloan,United States,DIA,Y,C3,P,0,,9,,9,-104.49,40.05,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+1022,US006DIA,State Line kimberlite,United States,DIA,N,A1,P,0,,9,,0,-105.7,40.92,,,Production code,,DIADATA Excel file.xls · DIADATA
+1023,US007DIA,Burke County,United States,DIA,N,A1,S,0,1946-01-01,7,,0,-81.7,35.68,,,Production code,,DIADATA Excel file.xls · DIADATA
+1024,US008DIA,Schaffer,United States,DIA,N,A1,P,0,,9,,0,-105.47,41.0,,,Production code,,DIADATA Excel file.xls · DIADATA
+1025,US009DIA,El Dorado County,United States,DIA,N,A1,P,0,1946-01-01,7,,0,-120.85,38.0,,,Production code,,DIADATA Excel file.xls · DIADATA
+1026,US010DIA,Butte County,United States,DIA,N,D2,S,0,1946-01-01,7,,0,-121.99,39.46,,,Production code,,DIADATA Excel file.xls · DIADATA
+1027,US011DIA,Crooked Creek Placer,United States,DIA,N,A1,S,0,1980-01-01,8,,0,-145.03,65.57,,,Production code,,DIADATA Excel file.xls · DIADATA
+1028,UY001DIA,Minas de Corrales,Uruguay,DIA,N,C3,U,1,,9,,0,-55.47,-31.58,,,Production code,,DIADATA Excel file.xls · DIADATA
+1029,VE001DIA,Guaniamo,Venezuela,DIA,Y,A1,S,0,1968-01-01,7,01/01/1970,8,-65.92,6.9,,,Historical reference,DIA-1028,DIADATA Excel file.xls · DIADATA
+1030,VE002DIA,Guaniamo,Venezuela,DIA,U,A1,P,0,1982-01-01,7,,9,-65.92,6.9,,,Production code,,DIADATA Excel file.xls · DIADATA
+1031,VE003DIA,La Fe,Venezuela,DIA,Y,A1,S,0,1946-01-01,7,01/01/1946,8,-61.41,4.52,,,Historical reference,DIA-1030,DIADATA Excel file.xls · DIADATA
+1032,VE004DIA,Salvation,Venezuela,DIA,YA,A1,S,0,,9,,9,-65.85,6.36,,,Historical reference,DIA-1031,DIADATA Excel file.xls · DIADATA
+1033,VE005DIA,Oris River,Venezuela,DIA,Y,A1,S,0,1954-01-01,8,01/01/1954,7,-63.85,6.28,,,Historical reference,DIA-1032,DIADATA Excel file.xls · DIADATA
+1034,VE006DIA,St Elena de Urairen,Venezuela,DIA,U,A1,S,0,,9,,9,-61.11,4.7,,,Production code,,DIADATA Excel file.xls · DIADATA
+1035,VE007DIA,Pamina - Isafel Concessions,Venezuela,DIA,Y,A1,S,0,,9,,9,-61.43,4.57,,,Historical reference,DIA-1034,DIADATA Excel file.xls · DIADATA
+1036,VE008DIA,El Pauji,Venezuela,DIA,YA,C3,S,0,,9,,9,-61.42,5.93,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+1037,VE009DIA,Santa Elena,Venezuela,DIA,YA,A1,S,0,1946-01-01,7,01/01/1946,7,-61.12,4.7,,,Historical reference,DIA-1036,DIADATA Excel file.xls · DIADATA
+1038,VE010DIA,Caroni River,Venezuela,DIA,Y,A1,S,0,1946-01-01,7,01/01/1946,7,-62.98,6.49,,,Historical reference,DIA-1037,DIADATA Excel file.xls · DIADATA
+1039,VE011DIA,Rio Caroni Placer,Venezuela,DIA,Y,A1,S,0,1946-01-01,7,01/01/1946,7,-62.97,6.39,,,Historical reference,DIA-1038,DIADATA Excel file.xls · DIADATA
+1040,VE012DIA,La Cuiama,Venezuela,DIA,Y,A1,S,0,,9,,9,-65.88,6.38,,,Historical reference,DIA-1039,DIADATA Excel file.xls · DIADATA
+1041,VE013DIA,El Caracol,Venezuela,DIA,Y,A1,S,0,,9,,9,-65.89,6.46,,,Historical reference,DIA-1040,DIADATA Excel file.xls · DIADATA
+1042,VE014DIA,La Bicicleta,Venezuela,DIA,Y,A1,S,0,,9,,9,-65.85,6.4,,,Historical reference,DIA-1041,DIADATA Excel file.xls · DIADATA
+1043,VE015DIA,La Hoya,Venezuela,DIA,Y,A1,S,0,,9,,9,-65.81,6.29,,,Historical reference,DIA-1042,DIADATA Excel file.xls · DIADATA
+1044,VE016DIA,Aparuren,Venezuela,DIA,U,A1,S,0,,9,,9,-62.95,5.2,,,Production code,,DIADATA Excel file.xls · DIADATA
+1045,VE017DIA,Uraday,Venezuela,DIA,U,A1,S,0,,9,,9,-61.28,5.57,,,Production code,,DIADATA Excel file.xls · DIADATA
+1046,VE018DIA,Alto Aponguao,Venezuela,DIA,U,A1,S,0,,9,,9,-61.59,4.83,,,Production code,,DIADATA Excel file.xls · DIADATA
+1047,VE019DIA,Alto Ventuari - 1,Venezuela,DIA,U,A1,S,0,,9,,9,-64.85,5.18,,,Production code,,DIADATA Excel file.xls · DIADATA
+1048,VE020DIA,Alto Ventuari - 2,Venezuela,DIA,U,A1,S,0,,9,,9,-65.0,5.12,,,Production code,,DIADATA Excel file.xls · DIADATA
+1049,VE021DIA,Alto Ventuari - 3,Venezuela,DIA,U,A1,S,0,,9,,9,-65.18,5.07,,,Production code,,DIADATA Excel file.xls · DIADATA
+1050,VE022DIA,Guayaraca,Venezuela,DIA,Y,A1,S,0,,9,,9,-62.88,5.85,,,Historical reference,DIA-1049,DIADATA Excel file.xls · DIADATA
+1051,VE023DIA,Yiguiripin placers,Venezuela,DIA,U,A1,S,0,,9,,9,-62.6,5.07,,,Production code,,DIADATA Excel file.xls · DIADATA
+1052,VE024DIA,El Infierno,Venezuela,DIA,U,A1,S,0,,9,,9,-61.52,4.58,,,Production code,,DIADATA Excel file.xls · DIADATA
+1053,VE025DIA,Guaramoni,Venezuela,DIA,U,A1,S,0,,9,,9,-66.63,2.7,,,Production code,,DIADATA Excel file.xls · DIADATA
+1054,VE026DIA,La Cuaimita,Venezuela,DIA,Y,A1,S,0,,9,,9,-65.9,6.36,,,Historical reference,DIA-1053,DIADATA Excel file.xls · DIADATA
+1055,VE027DIA,Hacha Placers,Venezuela,DIA,Y,A1,S,0,,9,,9,-62.19,4.33,,,Historical reference,DIA-1054,DIADATA Excel file.xls · DIADATA
+1056,VE028DIA,El Caracolito,Venezuela,DIA,Y,A1,S,0,,9,,9,-65.87,6.43,,,Historical reference,DIA-1055,DIADATA Excel file.xls · DIADATA
+1057,VE029DIA,El Milagro,Venezuela,DIA,Y,A1,S,0,,9,,9,-65.85,6.39,,,Historical reference,DIA-1056,DIADATA Excel file.xls · DIADATA
+1058,VE030DIA,San Felix Placers,Venezuela,DIA,Y,A1,S,0,,9,,9,-62.66,8.38,,,Historical reference,DIA-1057,DIADATA Excel file.xls · DIADATA
+1059,VE031DIA,El Polaco Placers,Venezuela,DIA,Y,A1,S,0,1946-01-01,7,01/01/1946,8,-61.48,4.7,,,Historical reference,DIA-1058,DIADATA Excel file.xls · DIADATA
+1060,VE032DIA,Curao,Venezuela,DIA,Y,A1,S,0,,9,,9,-65.85,6.38,,,Historical reference,DIA-1059,DIADATA Excel file.xls · DIADATA
+1061,VE033DIA,La Cu-Ca,Venezuela,DIA,Y,A1,S,0,,9,,9,-65.84,6.37,,,Historical reference,DIA-1060,DIADATA Excel file.xls · DIADATA
+1062,VE034DIA,El Resbalon del Diablo,Venezuela,DIA,Y,A1,S,0,,9,,9,-65.82,6.41,,,Historical reference,DIA-1061,DIADATA Excel file.xls · DIADATA
+1063,VE035DIA,Tres Choques,Venezuela,DIA,Y,A1,S,0,,9,,9,-65.85,6.38,,,Historical reference,DIA-1062,DIADATA Excel file.xls · DIADATA
+1064,VE036DIA,Solano,Venezuela,DIA,U,A1,S,0,,9,,9,-66.7,2.1,,,Production code,,DIADATA Excel file.xls · DIADATA
+1065,VE037DIA,Paraitepuy Placers,Venezuela,DIA,Y,A1,S,0,1946-01-01,7,01/01/1946,8,-61.43,4.58,,,Historical reference,DIA-1064,DIADATA Excel file.xls · DIADATA
+1066,VE038DIA,El Candado,Venezuela,DIA,Y,A1,S,0,,9,,9,-65.84,6.35,,,Historical reference,DIA-1065,DIADATA Excel file.xls · DIADATA
+1067,VE039DIA,Bocon Placers,Venezuela,DIA,Y,A1,S,0,,9,,9,-62.89,6.5,,,Historical reference,DIA-1066,DIADATA Excel file.xls · DIADATA
+1068,VE040DIA,Rio Aponguau Placers,Venezuela,DIA,Y,A1,S,0,,9,,9,-61.59,4.83,,,Historical reference,DIA-1067,DIADATA Excel file.xls · DIADATA
+1069,VE041DIA,Uriman Placers,Venezuela,DIA,Y,A1,S,0,1946-01-01,7,01/01/1946,8,-63.03,5.35,,,Historical reference,DIA-1068,DIADATA Excel file.xls · DIADATA
+1070,VE042DIA,Rio Carrao Placers,Venezuela,DIA,Y,A1,S,0,,9,,9,-62.92,6.28,,,Historical reference,DIA-1069,DIADATA Excel file.xls · DIADATA
+1071,VE043DIA,El Pao de la Fortuna Placers,Venezuela,DIA,Y,A1,S,0,,9,,9,-63.22,7.05,,,Historical reference,DIA-1070,DIADATA Excel file.xls · DIADATA
+1072,VE044DIA,Playa Blanca Placers,Venezuela,DIA,Y,A1,S,0,1961-01-01,8,01/01/1961,7,-62.97,8.09,,,Historical reference,DIA-1071,DIADATA Excel file.xls · DIADATA
+1073,VE045DIA,Matute,Venezuela,DIA,Y,A1,S,0,,9,,9,-65.83,6.35,,,Historical reference,DIA-1072,DIADATA Excel file.xls · DIADATA
+1074,VE046DIA,Icabaru placers,Venezuela,DIA,Y,A1,S,0,1946-01-01,7,01/01/1946,8,-61.74,4.31,,,Historical reference,DIA-1073,DIADATA Excel file.xls · DIADATA
+1075,VE047DIA,San Luis Placers,Venezuela,DIA,U,A1,S,0,,9,,9,-62.19,4.41,,,Production code,,DIADATA Excel file.xls · DIADATA
+1076,VE048DIA,Maijia Placers,Venezuela,DIA,U,A1,S,0,,9,,9,-62.86,4.25,,,Production code,,DIADATA Excel file.xls · DIADATA
+1077,VE049DIA,La Bandera Placers,Venezuela,DIA,U,A1,S,0,,9,,9,-62.13,4.32,,,Production code,,DIADATA Excel file.xls · DIADATA
+1078,VE050DIA,Uonan Placers,Venezuela,DIA,U,A1,S,0,,9,,9,-62.26,4.54,,,Production code,,DIADATA Excel file.xls · DIADATA
+1079,VE051DIA,El Merey Placers,Venezuela,DIA,Y,A1,S,0,1961-01-01,8,01/01/1961,7,-63.06,7.86,,,Historical reference,DIA-1078,DIADATA Excel file.xls · DIADATA
+1080,VE052DIA,La Pena Placers,Venezuela,DIA,U,A1,S,0,,9,,9,-61.25,4.72,,,Production code,,DIADATA Excel file.xls · DIADATA
+1081,VE053DIA,Cepillito,Venezuela,DIA,Y,A1,S,0,,9,,9,-65.83,6.33,,,Historical reference,DIA-1080,DIADATA Excel file.xls · DIADATA
+1082,VE054DIA,La Hollada Placers,Venezuela,DIA,Y,A1,S,0,,9,,9,-61.45,4.59,,,Historical reference,DIA-1081,DIADATA Excel file.xls · DIADATA
+1083,VE055DIA,Paramichi Placers,Venezuela,DIA,Y,A1,S,0,,9,,9,-62.77,4.08,,,Historical reference,DIA-1082,DIADATA Excel file.xls · DIADATA
+1084,VE056DIA,La Faisca Placers,Venezuela,DIA,U,A1,S,0,,9,,9,-61.33,4.73,,,Production code,,DIADATA Excel file.xls · DIADATA
+1085,VE057DIA,Chiricayen Placers,Venezuela,DIA,U,A1,S,0,,9,,9,-61.28,4.77,,,Production code,,DIADATA Excel file.xls · DIADATA
+1086,VE058DIA,Cinco Ranchos Placers,Venezuela,DIA,Y,A1,S,0,1950-01-01,8,01/01/1950,7,-61.57,4.53,,,Historical reference,DIA-1085,DIADATA Excel file.xls · DIADATA
+1087,VE059DIA,Uaiparu Placers,Venezuela,DIA,Y,A1,S,0,1946-01-01,7,01/01/1946,8,-61.91,4.46,,,Historical reference,DIA-1086,DIADATA Excel file.xls · DIADATA
+1088,VE060DIA,Los Caribes Placers,Venezuela,DIA,Y,A1,S,0,,9,,9,-62.06,4.22,,,Historical reference,DIA-1087,DIADATA Excel file.xls · DIADATA
+1089,VE061DIA,El Casabe Placers,Venezuela,DIA,Y,A1,S,0,1954-01-01,8,01/01/1954,7,-63.61,6.45,,,Historical reference,DIA-1088,DIADATA Excel file.xls · DIADATA
+1090,VE062DIA,Uraima - Urutani - 1,Venezuela,DIA,U,A1,S,0,,9,,9,-63.58,6.35,,,Production code,,DIADATA Excel file.xls · DIADATA
+1091,VE063DIA,Uraima - Urutani - 2,Venezuela,DIA,U,A1,S,0,,9,,9,-63.7,6.37,,,Production code,,DIADATA Excel file.xls · DIADATA
+1092,VE064DIA,Uraima - Urutani - 3,Venezuela,DIA,U,A1,S,0,,9,,9,-63.3,6.37,,,Production code,,DIADATA Excel file.xls · DIADATA
+1093,VE065DIA,Agua Negra,Venezuela,DIA,Y,A1,S,0,1946-01-01,7,01/01/1946,8,-60.45,7.0,,,Historical reference,DIA-1092,DIADATA Excel file.xls · DIADATA
+1094,VE066DIA,Macapa,Venezuela,DIA,U,A1,S,0,,9,,9,-60.61,6.89,,,Production code,,DIADATA Excel file.xls · DIADATA
+1095,VE067DIA,Rio Los Dos Pozos,Venezuela,DIA,U,A1,S,0,,9,,9,-63.52,7.48,,,Production code,,DIADATA Excel file.xls · DIADATA
+1096,VE068DIA,Asa Placers,Venezuela,DIA,Y,A1,S,0,1954-01-01,8,01/01/1954,7,-63.25,6.3,,,Historical reference,DIA-1095,DIADATA Excel file.xls · DIADATA
+1097,VE069DIA,Rio Suapure,Venezuela,DIA,U,A1,S,0,,9,,9,-66.45,6.27,,,Production code,,DIADATA Excel file.xls · DIADATA
+1098,VE070DIA,Cuidad Piar,Venezuela,DIA,U,A1,S,0,,9,,9,-63.36,7.35,,,Production code,,DIADATA Excel file.xls · DIADATA
+1099,VE071DIA,Quebrada Grande Placers,Venezuela,DIA,Y,A1,S,0,1968-01-01,7,01/01/1968,7,-65.89,6.44,,,Historical reference,DIA-1098,DIADATA Excel file.xls · DIADATA
+1100,VE072DIA,Rio Merevari,Venezuela,DIA,U,A1,S,0,,9,,9,-63.93,4.68,,,Production code,,DIADATA Excel file.xls · DIADATA
+1101,VE073DIA,Caruachi Placers,Venezuela,DIA,Y,A1,S,0,1961-01-01,8,01/01/1961,7,-62.78,8.25,,,Historical reference,DIA-1100,DIADATA Excel file.xls · DIADATA
+1102,VE074DIA,Gallito,Venezuela,DIA,U,A1,S,0,,9,,9,-62.91,6.02,,,Production code,,DIADATA Excel file.xls · DIADATA
+1103,VE075DIA,Guaibal - El Mango,Venezuela,DIA,U,A1,S,0,,9,,9,-66.42,2.07,,,Production code,,DIADATA Excel file.xls · DIADATA
+1104,VE076DIA,Maria Varela,Venezuela,DIA,U,A1,S,0,,9,,9,-62.55,5.15,,,Production code,,DIADATA Excel file.xls · DIADATA
+1105,VE077DIA,Capaura Placers,Venezuela,DIA,Y,A1,S,0,1946-01-01,7,01/01/1946,8,-62.77,5.34,,,Historical reference,DIA-1104,DIADATA Excel file.xls · DIADATA
+1106,VE078DIA,Larinal,Venezuela,DIA,U,A1,S,0,,9,,9,-62.35,5.91,,,Production code,,DIADATA Excel file.xls · DIADATA
+1107,VE079DIA,Leoncio,Venezuela,DIA,U,A1,S,0,,9,,9,-63.23,6.23,,,Production code,,DIADATA Excel file.xls · DIADATA
+1108,VE080DIA,Pila Blanca,Venezuela,DIA,U,A1,S,0,,9,,9,-62.96,8.09,,,Production code,,DIADATA Excel file.xls · DIADATA
+1109,VE081DIA,La Paragua,Venezuela,DIA,Y,A1,S,0,1946-01-01,7,01/01/1946,8,-63.48,6.71,,,Historical reference,DIA-1108,DIADATA Excel file.xls · DIADATA
+1110,VE082DIA,Dori,Venezuela,DIA,Y,A1,S,0,,9,,9,-63.96,6.49,,,Historical reference,DIA-1109,DIADATA Excel file.xls · DIADATA
+1111,VE083DIA,Paviche,Venezuela,DIA,Y,A1,S,0,1946-01-01,7,01/01/1946,8,-62.7,7.31,,,Historical reference,DIA-1110,DIADATA Excel file.xls · DIADATA
+1112,VE084DIA,Veri,Venezuela,DIA,Y,A1,S,0,,9,,9,-63.99,6.83,,,Historical reference,DIA-1111,DIADATA Excel file.xls · DIADATA
+1113,VE085DIA,Ancho Caroni,Venezuela,DIA,Y,A1,S,0,,9,,9,-62.86,8.12,,,Historical reference,DIA-1112,DIADATA Excel file.xls · DIADATA
+1114,VE086DIA,Gran Sabana - 1,Venezuela,DIA,Y,A1,S,0,1946-01-01,7,01/01/1946,8,-60.83,4.86,,,Historical reference,DIA-1113,DIADATA Excel file.xls · DIADATA
+1115,VE087DIA,Gran Sabana - 2,Venezuela,DIA,Y,A1,S,0,1946-01-01,7,01/01/1946,8,-61.57,5.14,,,Historical reference,DIA-1114,DIADATA Excel file.xls · DIADATA
+1116,VE088DIA,Gran Sabana - 3,Venezuela,DIA,Y,A1,S,0,1946-01-01,7,01/01/1946,8,-61.92,5.0,,,Historical reference,DIA-1115,DIADATA Excel file.xls · DIADATA
+1117,VE089DIA,Caicara,Venezuela,DIA,Y,A1,S,0,,9,,9,-66.14,7.57,,,Historical reference,DIA-1116,DIADATA Excel file.xls · DIADATA
+1118,VE090DIA,Santa Teresa,Venezuela,DIA,Y,A1,S,0,1946-01-01,7,01/01/1946,8,-61.08,4.7,,,Historical reference,DIA-1117,DIADATA Excel file.xls · DIADATA
+1119,VE091DIA,Caruay,Venezuela,DIA,U,A1,S,0,,9,,9,-62.28,5.15,,,Production code,,DIADATA Excel file.xls · DIADATA
+1120,VE092DIA,Aponguao,Venezuela,DIA,Y,A1,S,0,,9,,9,-61.88,4.93,,,Historical reference,DIA-1119,DIADATA Excel file.xls · DIADATA
+1121,VE093DIA,Alto Kukenan,Venezuela,DIA,Y,A1,S,0,,9,,9,-60.8,4.97,,,Historical reference,DIA-1120,DIADATA Excel file.xls · DIADATA
+1122,VE094DIA,Arabopo,Venezuela,DIA,U,A1,S,0,,9,,9,-61.08,5.18,,,Production code,,DIADATA Excel file.xls · DIADATA
+1123,VE095DIA,San Juan,Venezuela,DIA,U,A1,S,0,,9,,9,-61.35,6.09,,,Production code,,DIADATA Excel file.xls · DIADATA
+1124,VE096DIA,Guacharaca,Venezuela,DIA,U,A1,S,0,,9,,9,-62.89,5.49,,,Production code,,DIADATA Excel file.xls · DIADATA
+1125,VE097DIA,Aza,Venezuela,DIA,U,A1,S,0,,9,,9,-63.32,6.83,,,Production code,,DIADATA Excel file.xls · DIADATA
+1126,VE098DIA,Rio Aro,Venezuela,DIA,Y,A1,S,0,,9,,9,-63.92,7.21,,,Historical reference,DIA-1125,DIADATA Excel file.xls · DIADATA
+1127,VE099DIA,Caura Placers,Venezuela,DIA,Y,A1,S,0,,9,,9,-64.23,5.35,,,Historical reference,DIA-1126,DIADATA Excel file.xls · DIADATA
+1128,VE100DIA,La Sabanita Placers,Venezuela,DIA,U,A1,S,0,,9,,9,-63.01,5.3,,,Production code,,DIADATA Excel file.xls · DIADATA
+1129,VE101DIA,Kamarata,Venezuela,DIA,U,A1,S,0,,9,,9,-62.44,5.61,,,Production code,,DIADATA Excel file.xls · DIADATA
+1130,VE102DIA,Kamu Placers,Venezuela,DIA,U,A1,S,0,,9,,9,-63.27,5.44,,,Production code,,DIADATA Excel file.xls · DIADATA
+1131,VE103DIA,Avequi Placers,Venezuela,DIA,Y,A1,S,0,1946-01-01,7,01/01/1946,8,-62.9,5.34,,,Historical reference,DIA-1130,DIADATA Excel file.xls · DIADATA
+1132,VE104DIA,Rio Chiguao Placers,Venezuela,DIA,Y,A1,S,0,1954-01-01,8,01/01/1954,7,-63.04,5.82,,,Historical reference,DIA-1131,DIADATA Excel file.xls · DIADATA
+1133,VE105DIA,La Paragua Placers,Venezuela,DIA,Y,A1,S,0,,9,,9,-63.62,5.12,,,Historical reference,DIA-1132,DIADATA Excel file.xls · DIADATA
+1134,VE106DIA,Parupa Placers,Venezuela,DIA,Y,A1,S,0,1968-01-01,8,01/01/1968,7,-62.89,5.61,,,Historical reference,DIA-1133,DIADATA Excel file.xls · DIADATA
+1135,VE107DIA,Carmen Rosa,Venezuela,DIA,U,A1,S,0,,9,,9,-61.62,6.94,,,Production code,,DIADATA Excel file.xls · DIADATA
+1136,VE108DIA,Rio Claro Placers,Venezuela,DIA,Y,A1,S,0,1961-01-01,8,01/01/1961,7,-63.05,8.05,,,Historical reference,DIA-1135,DIADATA Excel file.xls · DIADATA
+1137,VE109DIA,Sipao,Venezuela,DIA,U,A1,S,0,,9,,9,-65.33,7.51,,,Production code,,DIADATA Excel file.xls · DIADATA
+1138,VE110DIA,Avispa,Venezuela,DIA,U,A1,S,0,,9,,9,-65.07,1.37,,,Production code,,DIADATA Excel file.xls · DIADATA
+1139,VE111DIA,Cardona,Venezuela,DIA,U,A1,S,0,,9,,9,-66.18,1.07,,,Production code,,DIADATA Excel file.xls · DIADATA
+1140,VE112DIA,Alto Orinoco,Venezuela,DIA,U,A1,S,0,,9,,9,-66.68,3.07,,,Production code,,DIADATA Excel file.xls · DIADATA
+1141,VE113DIA,Mavaca - Casuquare,Venezuela,DIA,U,A1,S,0,,9,,9,-65.67,2.43,,,Production code,,DIADATA Excel file.xls · DIADATA
+1142,VE114DIA,El Loco Placers,Venezuela,DIA,U,A1,S,0,,9,,9,-61.17,5.24,,,Production code,,DIADATA Excel file.xls · DIADATA
+1143,VE115DIA,Conoroto Placers,Venezuela,DIA,U,A1,S,0,,9,,9,-62.46,5.02,,,Production code,,DIADATA Excel file.xls · DIADATA
+1144,VE116DIA,Los Frijoles Placers,Venezuela,DIA,Y,A1,S,0,,9,,9,-62.71,5.2,,,Historical reference,DIA-1143,DIADATA Excel file.xls · DIADATA
+1145,VE117DIA,Flora Blanca Placers,Venezuela,DIA,U,A1,S,0,,9,,9,-60.71,5.02,,,Production code,,DIADATA Excel file.xls · DIADATA
+1146,VE118DIA,Barrialon Placers,Venezuela,DIA,U,A1,S,0,,9,,9,-63.33,6.03,,,Production code,,DIADATA Excel file.xls · DIADATA
+1147,VE119DIA,El Pagon Placer,Venezuela,DIA,U,A1,S,0,,9,,9,-63.28,7.25,,,Production code,,DIADATA Excel file.xls · DIADATA
+1148,VE120DIA,Guacharaquito,Venezuela,DIA,Y,A1,S,0,,9,,9,-62.82,5.34,,,Historical reference,DIA-1147,DIADATA Excel file.xls · DIADATA
+1149,VE121DIA,San Salvador de Paul District,Venezuela,DIA,Y,A1,S,0,1968-01-01,8,01/01/1968,7,-62.9,6.06,,,Historical reference,DIA-1148,DIADATA Excel file.xls · DIADATA
+1150,VE122DIA,San Pedro de las Bocas Placers,Venezuela,DIA,Y,A1,S,0,,9,,9,-62.87,6.9,,,Historical reference,DIA-1149,DIADATA Excel file.xls · DIADATA
+1151,VE123DIA,Chicanan,Venezuela,DIA,U,A1,S,0,,9,,9,-61.77,6.53,,,Production code,,DIADATA Excel file.xls · DIADATA
+1152,VE124DIA,El Toco,Venezuela,DIA,U,A1,S,0,,9,,9,-65.83,6.34,,,Production code,,DIADATA Excel file.xls · DIADATA
+1153,VE125DIA,Campo Grande,Venezuela,DIA,U,A1,S,0,,9,,9,-63.05,6.16,,,Production code,,DIADATA Excel file.xls · DIADATA
+1154,VE126DIA,C.O.D.S.A.,Venezuela,DIA,Y,A1,S,0,,9,,9,-61.15,4.72,,,Historical reference,DIA-1153,DIADATA Excel file.xls · DIADATA
+1155,VE127DIA,La Libertad,Venezuela,DIA,U,A1,S,0,,9,,9,-63.27,6.86,,,Production code,,DIADATA Excel file.xls · DIADATA
+1156,VE128DIA,Bogarin Mine,Venezuela,DIA,U,A1,S,0,,9,,9,-62.9,6.03,,,Production code,,DIADATA Excel file.xls · DIADATA
+1157,VE129DIA,Cerbatana,Venezuela,DIA,U,A1,S,0,,9,,9,-65.81,6.36,,,Production code,,DIADATA Excel file.xls · DIADATA
+1158,VE130DIA,El Carmen,Venezuela,DIA,U,A1,S,0,,9,,9,-62.91,5.84,,,Production code,,DIADATA Excel file.xls · DIADATA
+1159,VE131DIA,Carapo,Venezuela,DIA,Y,A1,S,0,,9,,9,-63.42,5.71,,,Historical reference,DIA-1158,DIADATA Excel file.xls · DIADATA
+1160,VE132DIA,Buena Esperanza Placer,Venezuela,DIA,U,A1,S,0,,9,,9,-63.0,7.19,,,Production code,,DIADATA Excel file.xls · DIADATA
+1161,VE133DIA,Agua Colorada,Venezuela,DIA,U,A1,S,0,,9,,9,-61.84,4.24,,,Production code,,DIADATA Excel file.xls · DIADATA
+1162,VE134DIA,Camaran,Venezuela,DIA,Y,C3,S,0,,9,,9,-61.37,5.6,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+1163,ZA001DIA,Mulonga Plain,Zambia,DIA,P2,B2,S,0,,9,,9,22.61,-16.3,,,Production code,,DIADATA Excel file.xls · DIADATA
+1164,ZA002DIA,Musondweji River Basin,Zambia,DIA,P2,C3,S,0,,9,,9,24.82,-13.9,,,Production code,,DIADATA Excel file.xls · DIADATA
+1165,ZA003DIA,Lake Kariba,Zambia,DIA,N,C3,S,0,,9,,0,27.25,-16.25,,,Production code,,DIADATA Excel file.xls · DIADATA
+1166,ZA004DIA,Kashiji Plain,Zambia,DIA,N,C3; B2,S,0,,9,,0,22.33,-13.2,,,Production code,,DIADATA Excel file.xls · DIADATA
+1167,ZA005DIA,Kakenge River,Zambia,DIA,N,B2,S,0,,9,,0,23.43,-16.3,,,Production code,,DIADATA Excel file.xls · DIADATA
+1168,ZA006DIA,Zambesi River,Zambia,DIA,N,C3,S,0,,9,,0,23.12,-13.55,,,Production code,,DIADATA Excel file.xls · DIADATA
+1169,ZI001DIA,Somabula,Zimbabwe,DIA,U,C3,S,0,1946-01-01,7,,9,29.67,-19.7,,,Production code,,DIADATA Excel file.xls · DIADATA
+1170,ZI002DIA,River Ranch Pipe Area,Zimbabwe,DIA,Y,A1,P,0,,9,01/01/1992,7,29.92,-22.08,,,Historical reference,DIA-1169,DIADATA Excel file.xls · DIADATA
+1171,ZI003DIA,Zambezi Valley,Zimbabwe,DIA,N,A1,P,0,,9,,0,28.2,-17.83,,,Production code,,DIADATA Excel file.xls · DIADATA
+1172,ZI004DIA,Bulawayo/Mbalabala,Zimbabwe,DIA,N,C3,P,0,,9,,0,28.58,-20.15,,,Production code,,DIADATA Excel file.xls · DIADATA
+1173,ZI005DIA,Sansukwe,Zimbabwe,DIA,N,C3,U,1,,9,,0,28.17,-21.6,,,Production code,,DIADATA Excel file.xls · DIADATA
+1174,ZI006DIA,Limpopo River,Zimbabwe,DIA,N,G,S,1,,9,,0,0.0,0.0,,,Production code,,DIADATA Excel file.xls · DIADATA
+1175,ZI007DIA,Murowa,Zimbabwe,DIA,Y,C3,P,0,,9,01/01/2004,7,30.03,-20.33,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA
+1176,ZI008DIA,Wessels Sills,Zimbabwe,DIA,Y,G,P,1,1946-01-01,8,,9,0.0,0.0,,,Indirect or unknown position,,DIADATA Excel file.xls · DIADATA

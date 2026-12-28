@@ -11,7 +11,7 @@ AG,Antigua and Barbuda,0,0,0
 AR,Argentina,247,230,22
 AM,Armenia,98,96,5
 AW,Aruba,0,0,0
-AU,Australia,3985,2170,6391
+AU,Australia,3985,2170,6394
 AT,Austria,12,11,2
 AZ,Azerbaijan,58,57,1
 BS,Bahamas,0,0,0
@@ -27,7 +27,7 @@ BT,Bhutan,4,4,0
 BO,"Bolivia, Plurinational State of",140,129,19
 BQ,"Bonaire, Sint Eustatius and Saba",0,0,0
 BA,Bosnia and Herzegovina,37,30,8
-BW,Botswana,69,56,14
+BW,Botswana,69,56,15
 BV,Bouvet Island,0,0,0
 BR,Brazil,1302,1069,420
 IO,British Indian Ocean Territory,0,0,0
@@ -93,7 +93,7 @@ GT,Guatemala,32,28,4
 GG,Guernsey,0,0,0
 GN,Guinea,179,173,7
 GW,Guinea-Bissau,1,0,1
-GY,Guyana,151,135,29
+GY,Guyana,151,135,30
 HT,Haiti,0,0,0
 HM,Heard Island and McDonald Islands,0,0,0
 VA,Holy See (Vatican City State),0,0,0
@@ -180,7 +180,7 @@ PT,Portugal,27,18,9
 PR,Puerto Rico,7,5,3
 QA,Qatar,0,0,0
 RO,Romania,95,74,31
-RU,Russian Federation,4654,4457,271
+RU,Russian Federation,4654,4448,286
 RW,Rwanda,7,6,1
 RE,Réunion,0,0,0
 BL,Saint Barthélemy,0,0,0
@@ -197,14 +197,14 @@ SA,Saudi Arabia,46,42,4
 SN,Senegal,34,30,4
 RS,Serbia,55,47,18
 SC,Seychelles,0,0,0
-SL,Sierra Leone,391,383,10
+SL,Sierra Leone,391,383,11
 SG,Singapore,0,0,0
 SX,Sint Maarten (Dutch part),0,0,0
 SK,Slovakia,27,24,3
 SI,Slovenia,4,0,9
 SB,Solomon Islands,1,0,1
 SO,Somalia,0,0,0
-ZA,South Africa,1957,1688,398
+ZA,South Africa,1957,1688,400
 GS,South Georgia and the South Sandwich Islands,0,0,0
 SS,South Sudan,0,0,0
 ES,Spain,259,185,93
@@ -217,7 +217,7 @@ CH,Switzerland,0,0,0
 SY,Syrian Arab Republic,7,7,0
 TW,"Taiwan, Province of China",0,0,0
 TJ,Tajikistan,39,36,3
-TZ,"Tanzania, United Republic of",76,67,11
+TZ,"Tanzania, United Republic of",76,67,12
 TH,Thailand,39,35,5
 TL,Timor-Leste,0,0,0
 TG,Togo,0,0,0

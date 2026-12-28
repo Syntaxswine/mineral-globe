@@ -42,8 +42,8 @@ for r in read('Yearbook'):
         checked.add(r['facility'])
 assert checked==links.keys()
 counts={r['code']:r for r in read('country-coverage')}
-assert [[int(counts[k][c])for c in ('public_records','placed_ids','unplaced_ids')]for k in ('FJ','LS')]==[[10,2,3],[13,4,12]]
-assert sum(int(t['placed_ids']) for t in counts.values())==1007
+assert [[int(counts[k][c])for c in ('public_records','placed_ids','unplaced_ids')]for k in ('FJ','LS')]==[[10,2,3],[14,4,12]]
+assert sum(int(t['placed_ids']) for t in counts.values())==1010
 site=tables['pit'][0]
 xy=[(c['easting']-site['centroid_e'],c['northing']-site['centroid_n'])for c in tables['vertices']]
 assert len(set(xy))==31 and xy[0]==xy[-1]

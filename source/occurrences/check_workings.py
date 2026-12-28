@@ -54,10 +54,12 @@ def verify_public(original=False):
     assert mine_columns.logical_digest(data)==manifest['logical_mines_sha256']
     del blob
     rows = {r[7]:r for r in data['rows']}
-    assert len(rows)==len(data['rows'])==manifest['mine_records']==561697
-    assert len(rows)+len(data['extra'])==manifest['positions']==562247
-    assert sum(r[3] not in ('United States','') for r in rows.values())==manifest['non_US']==380544
+    assert len(rows)==len(data['rows'])==manifest['mine_records']==562133
+    assert len(rows)+len(data['extra'])==manifest['positions']==562683
+    assert sum(r[3] not in ('United States','') for r in rows.values())==manifest['non_US']==380977
     assert 'LAC-288' not in rows and 'QCN-6504' in rows
+    import check_pipes
+    check_pipes.verify_map(rows)
     import check_afghanistan
     check_afghanistan.verify(data,rows,table,manifest)
     import check_swiss
