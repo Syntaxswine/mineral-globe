@@ -233,6 +233,73 @@ const extensions=E.widerMatches(real,mine,scan.lists.boundary,radii,archive);
 assert.ok(extensions.some(list=>list.length>=2));
 console.log('Wider matches',extensions.filter(list=>list.length).length,'of',extensions.length,'boundaries');
 
+// The compressed index is limited to exact IDs in public source inventories.
+const Originals=require('./originals.js'),packedOriginals=fs.readFileSync(path.join(__dirname,'missing.json.gz'));
+const rawLists=JSON.parse(z.gunzipSync(packedOriginals));
+assert.ok(html.includes(packedOriginals.toString('base64')),'Page embeds the checked source lists');
+assert.match(rawLists.network,/^[a-f0-9]{64}$/);
+const allowed=['MRDS','MED','VMS','pCu','sedCu','TAS','VIC'];
+assert.deepEqual(Object.keys(rawLists.rows).sort(),allowed.slice().sort());
+for(const src of allowed){
+  const codes=real.rows.filter(r=>real.sources[r[3]]===src).map(r=>r[4]);
+  assert.deepEqual(Object.keys(rawLists.rows[src]).sort(),codes.sort(),src+' coverage and boundary');
+}
+const original=Originals.create(real,rawLists);
+const review=(b,sel=mine)=>original.assess(E.districtPoints(real,sel,b,sel.o.radius),b,sel.o);
+const sourceName=r=>original.names[-r.key-1];
+const virginia=scan.lists.boundary.find(r=>r.place==='Sarah Ellen Mine');
+const report=review(virginia);
+assert.deepEqual(report.checked,[24,8]);
+const mineral=(r,k)=>r.rows.find(a=>sourceName(a)===k);
+const pyrrhotite=mineral(report,'Pyrrhotite');
+assert.deepEqual(pyrrhotite.n,[24,0]);
+assert.equal(pyrrhotite.unique,14);
+assert.equal(pyrrhotite.repeat,9);
+assert.deepEqual(pyrrhotite.roles,['Ore']);
+assert.deepEqual(mineral(report,'Muscovite').roles,['Gangue']);
+assert.deepEqual(mineral(report,'Cubanite').n,[19,0]);
+assert.ok(pyrrhotite.hits.some(h=>h.code==='10079992'&&h.row>0));
+assert.ok(!report.rows.some(r=>keys.includes(sourceName(r).toLowerCase())));
+const marked=E.compareRadii(real,mine,virginia,radii,archive,pyrrhotite.key,original);
+assert.equal(marked.sites.filter(s=>s.d<=15&&s.tagged).length,24);
+const allMissing=original.scan(E,mine,scan.lists);
+const matches=mineral(allMissing,'Pyrrhotite').matches;
+assert.equal(scan.lists[matches[0].tab][matches[0].index].key,virginia.key);
+assert.ok(matches.length>1);
+assert.ok(allMissing.rows.every(r=>r.matches.every(x=>Math.min(...x.checked)>=mine.o.minimum&&x.gap&&x.n[x.gap>0?0:1]>=2)));
+assert.deepEqual(review(line,tx).rows,[]);
+console.log('Missing minerals',allMissing.rows.length,'across',allMissing.eligible,'comparable results');
+
+// Deliberately place unrelated, partial and repeated records on one coordinate.
+// A site can only inherit from a complete row on its own side.
+const dbase={keys:['pyrite'],labels:['Pyrite'],terms:[],sources:['MRDS','Case'],
+  rows:['aa','bb','cc','dd','ee'].map(code=>[0,code,0,0,code])};
+const rawTest={names:['Pyrrhotite','Muscovite','Pyrite'],fields:['Ore','Gangue','Other material'],
+  terms:[[0,0,'Pyrrhotite'],[1,1,'Muscovite'],[0,2,'Pyrrhotite'],[2,0,'Pyrite'],[0,1,'Pyrrhotite']],
+  rows:{MRDS:{aa:[2,1,0,4],bb:[3,2,1],cc:[4,3,2,3],dd:[5]}}};
+const demo=Originals.create(dbase,rawTest),draft={s:0,type:'boundary'};
+const rowAt=(i,k)=>({i,k,s:0,ids:[1,2,3]});
+const position=(l,kind,...entries)=>({l,kind,entries});
+const sample=new Map([
+  [0,position(0,1,rowAt(0,1),rowAt(1,0))],
+  [1,position(1,2,rowAt(2,2))],
+  [2,position(2,3,rowAt(0,1),rowAt(1,2))],
+  [3,position(3,4,rowAt(0,0))],
+  [4,position(4,2,rowAt(4,2))],
+  [5,position(5,0,rowAt(1,0))],
+]);
+const testCounts=demo.assess(sample,draft,o);
+assert.deepEqual(testCounts.total,[1,2]);assert.deepEqual(testCounts.checked,[1,1]);
+assert.equal(testCounts.rows.length,1);assert.deepEqual(testCounts.rows[0].n,[1,0]);
+assert.equal(testCounts.rows[0].records,1);
+assert.deepEqual(demo.assess(sample,draft,{...o,role:'ore'}).rows[0].roles,['Ore']);
+assert.equal(demo.record(rowAt(2,2),o).terms[0].eligible,false);
+assert.equal(demo.assess(sample,{s:1,type:'line'},o),null);
+assert.equal(demo.tagged(sample.get(0),draft,o,-2),false);
+const onLine=demo.assess(sample,{s:0,type:'line'},o);
+assert.deepEqual(onLine.rows.find(r=>r.key===-2).n,[0,1]);
+assert.equal(demo.assess(new Map([[0,sample.get(0)]]),draft,o).rows[0].gap,null);
+
 const bundle=require('./bundle.cjs');
 assert.throws(()=>bundle(''),/atlas hook/);
 assert.throws(()=>bundle(html+html),/atlas hook/);

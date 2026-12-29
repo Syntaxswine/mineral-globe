@@ -11,6 +11,35 @@
 
 The default **Two mineral groups** test excludes triplets with two minerals in common. **Group vs. neighbors** includes every other eligible list. **Shared pair + one change** looks specifically for triplets with two terms in common.
 
+## Which recorded minerals are missing from the globe?
+
+Open **Missing minerals**. **This district** compares the original fields for the current groups. **All results** looks across the current boundary, line and band shortlists. It lists each additional name once, showing the largest difference first. Select a name, use **Matching results** to switch districts and open an original record to check the spelling, role, ID and source link. **Show locations on map** adds gold rings that follow the same record test in **Compare radii** and **Show on globe**.
+
+Try **Missing minerals → All results → Pyrrhotite** with the default 15 km mine search. Near Sarah Ellen the MRDS ore field lists pyrrhotite at 24 of 24 A locations and 0 of 8 B locations. Muscovite has the same counts in gangue. Those 24 records have 14 distinct ore and gangue lists. Near Mcdonald Mine all 28 records listing stilpnomelane repeat the same list. Check the references before interpreting either pattern.
+
+**Save CSV** exports one row per matching comparison, respecting the name filter. The district view includes singletons and names with no comparison. The all-results view requires the chosen minimum on each side, a nonzero difference and at least two locations listing the mineral on the higher side. In this edition the default scan compares 129 of 168 shortlisted patterns and returns 196 comparisons for 51 candidate names. A candidate can appear in several overlapping circles. Do not sum their counts. The display ranks by absolute percentage-point difference, then total supporting positions, ore positions and name. The CSV retains the sign of A minus B.
+
+### Reading the evidence
+
+- These are candidates for review. A listing does not establish abundance, production, a common origin or the cause of a pattern. A zero is an unlisted term within the checked population. The ranking is descriptive and examines many names.
+- Joins require an exact source and source record ID. The extra mineral must be on a record that independently supplies the group. A location gets one vote even if a term appears in several fields or on duplicate records. For a split, shared positions and unrelated locations do not vote. For a line or band, the comparison uses other locations in the same circle with a list at least as long as the selected group size.
+- Positions with incomplete source coverage are left out of the denominator. The ore filter excludes gangue. The MRDS additional material field stays visible for context. It never contributes a vote.
+- A list signature compares the complete ordered source fields for a positive record, including the original spelling and punctuation. MRDS uses ore and gangue together. A repeated list may reflect common recording practices or similar material. Distinct lists do not establish independent sampling.
+- The [archived MED vocabulary](https://github.com/PrabhuLab/Mineral-Association-Analysis/tree/9ff7b3d6e3e589b1954e4b421e4b2eb7f3fefa49/data/Extraction_MED_co-occurrences) supplies candidate names. Matching uses whole comma-separated terms, trimmed and case-insensitive. Bare elements and recognised atlas names and aliases are excluded. Variants, subgroup names, ambiguous terms and unrecognised spellings can still require manual review. The index does not add new atlas layers or search sites outside the association network.
+
+### Source coverage and updates
+
+The compressed index covers 164,766 public association records. Original USGS MRDS records supply ore and gangue. MED supplies only direct leaf locality lists. The remaining inputs are VMS column 41, the pCu and sedCu Minerals fields, Tasmania gangue and Victorian associated minerals. For the last two, the source is the original field transcription in the regional register. See [source register](../sources.json) and [regional inputs](../../../Vugg-regional-sources.csv). The three restricted bulk inventories, measurement-only records and individual study summaries are excluded. A source without comparable lists is marked unavailable.
+
+A clean checkout rebuilds the page from the tracked `missing.json.gz` without the raw archives. To refresh it after changing the network, first build the new public page and manifest. From `source/occurrences` run the following with Python 3.12, NumPy, pyogrio and the referenced archived inputs. Supply `--inputs PATH` for a separate source/occurrences directory holding the research files. The copper and VMS archives reside one level above those inputs.
+
+~~~sh
+python mineral-layers/missing.py --write
+python mineral-layers/missing.py
+~~~
+
+Rebuild the public release and run the checks below. The generator checks input hashes, the public network, exact IDs and coordinates. It stores a dictionary of unlisted terms, source record references, numeric signatures and row locators. It never writes to the research archives. When reviewing an updated export of any upstream database, recheck the recorded input hashes and field definitions. Rebuilding only the interface will not ingest new source files.
+
 ## How far does a pattern extend?
 
 Select **Compare radii** in a district to compare 2, 5, 15, 35, 75 and 150 km circles. Each circle keeps the center, source, mineral sets and filters fixed. A regular radius change in the search panel still scans a new grid. Choose a circle to see the result and the reason a fit failed. Select a bar to see that strip on the map. **Save PNG** saves all six maps.

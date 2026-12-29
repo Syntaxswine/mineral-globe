@@ -64,6 +64,52 @@ async function check(browser){
     console.log('First district:',await ui('#place').textContent(),await ui('#summary').textContent());
     assert.ok(await ui('#project').isEnabled());
     await snap('explorer');
+    const missing=async phone=>{
+      const prefix=phone?'phone-':'';
+      const fits=async()=>assert.ok(await ui('#content').evaluate(el=>el.scrollWidth<=el.clientWidth+1));
+      await click('#missing');await click('#allMissing');await ui('#unmappedList .missing-row').waitFor();
+      await fits();await snap(prefix+'missing-all');
+      if(!phone){
+        assert.match(await ui('#unmappedList').innerText(),/One repeated list/);
+        const csv=page.waitForEvent('download');await click('#saveMissing');
+        const dest=path.join(report,'missing-minerals.csv');await (await csv).saveAs(dest);
+        assert.match(fs.readFileSync(dest,'utf8'),/"Pyrrhotite","MRDS","Ore","boundary","Sarah Ellen Mine"/);
+      }
+      await ui('#query').fill('pyrrhotite');await click('#unmappedList .missing-row');
+      await ui('#sourceHits').waitFor();
+      assert.match(await ui('#place').textContent(),/Sarah Ellen/);
+      assert.match(await ui('.source-votes').textContent(),/24 of 24[\s\S]+0 of 8/);
+      assert.match(await ui('.template-note').textContent(),/14 distinct lists/);
+      await fits();await snap(prefix+'missing-evidence');
+      if(!phone){
+        await ui('#sourcePlace').selectOption({index:1});
+        await wait();await ui('#sourceHits').waitFor();
+        assert.equal(await ui('#sourcePlace').inputValue(),'1');
+        await ui('#sourcePlace').selectOption({index:0});
+        await wait();await ui('#sourceHits').waitFor();
+        await host.locator('#sourceHits .opt').filter({hasText:'10079992'}).first().click();
+        await ui('.original-fields').waitFor();
+        assert.match(await ui('.original-fields').textContent(),/Pyrrhotite · Ore/);
+        await snap('missing-record');await click('#back');
+        await click('#backMissing');assert.equal(await ui('#query').inputValue(),'pyrrhotite');
+        await click('#localMissing');
+        await snap('missing-district');
+        assert.match(await ui('#unmappedList .missing-row').textContent(),/Pyrrhotite/);
+        await click('#unmappedList .missing-row');
+      }
+      await click('#mapMissing');await wait();
+      assert.match(await ui('#lens').innerText(),/Pyrrhotite/);
+      assert.match(await ui('#groups').textContent(),/Pyrrhotite at 24 of 24/);
+      await snap(prefix+'missing-map');
+      if(!phone){
+        await click('#radii');await ui('.scale-ring').waitFor();
+        assert.match(await ui('.scale-ring').textContent(),/Pyrrhotite/);
+        await click('[data-radius="35"]');await snap('missing-radii');await click('#closeScales');
+        await project();await snap('missing-globe');await page.locator('#mlBack').click();await wait();
+      }
+      await click('#reset');await wait();
+    };
+    await missing(false);
     const scales=async name=>{
       const r=await ui('#radius').inputValue();
       await click('#radii');await ui('#scaleMap').waitFor();
@@ -151,6 +197,8 @@ async function check(browser){
     await page.mouse.click(...after);
     await ui('#dialog[open] .record').waitFor();await snap('point');
     await click('#close');await click('#texas');await wait();await snap('texas');
+    await click('#missing');assert.match(await ui('#unmappedList').innerText(),/No additional/);
+    await click('#close');
     assert.match(await ui('#groups').textContent(),/Malachite/);
     await scales('radii-texas');
     assert.match(await ui('#scaleFacts').textContent(),/75 km · Line/);
@@ -197,7 +245,7 @@ async function check(browser){
     await page.locator('#fold[aria-expanded="false"]').waitFor();
     await page.locator('#fold').click();
     await page.locator('#fold[aria-expanded="true"]').waitFor();
-    await open();await snap('phone');await common('phone-core');
+    await open();await snap('phone');await missing(true);await common('phone-core');
     await scales('phone-radii');await click('#stripChart button:nth-child(7)');
     await snap('phone-strip');await click('#closeScales');
     await project();await snap('phone-globe');

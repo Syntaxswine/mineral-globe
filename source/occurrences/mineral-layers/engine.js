@@ -408,11 +408,12 @@ const Minerals = (() => {
   }
   // Keep the selected center and exact mineral sets. A new global search at
   // another radius would change the grid, the shortlist and the winning sets.
-  function compareRadii(db,selection,b,radii,archive,lens=null){
+  function compareRadii(db,selection,b,radii,archive,lens=null,originals=null){
     const {o}=selection,boundary=b.type==='boundary';
     const positions=[...districtPoints(db,selection,b,max(...radii)).values()];
     const offset=o.near?hypot(...projector(b.lon,b.lat)(o.near.lon,o.near.lat)):0;
-    const sites=positions.map(p=>({x:p.x,y:p.y,d:p.d,kind:p.kind,id:p.id,tagged:lens!==null&&siteKeys(p).has(lens)}));
+    const sites=positions.map(p=>({x:p.x,y:p.y,d:p.d,kind:p.kind,id:p.id,
+      tagged:lens!==null&&(lens<0?!!originals?.tagged(p,b,o,lens):siteKeys(p).has(lens))}));
     const series=radii.map(radius=>{
       const points=positions.filter(p=>p.d<=radius+1e-8),counts=[0,0,0,0,0];
       for(const p of points)counts[p.kind]++;

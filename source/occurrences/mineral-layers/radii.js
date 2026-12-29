@@ -192,7 +192,7 @@ function renderRadii({sites,series}){
       (row.note?'<p class="scale-note">'+esc(row.note)+'</p>':'')+
       line(1,'A · '+idsToName(b.A))+(boundary?line(2,'B · '+groupB(b)):'')+
       '<div class="scale-key">'+[3,0,4].map(i=>n[i]?key(i,fmt(n[i])+' '+(i===4?'with fewer than '+opts.k:names[i].toLowerCase())):'').join('')+
-      (lens!==null?'<span class="scale-ring">◯ '+esc(meta.labels[lens])+'</span>':'')+detail+'</div>';
+      (lens!==null?'<span class="scale-ring">◯ '+fmt(sites.filter(p=>p.tagged).length)+' '+esc(lensLabel(lens))+'</span>':'')+detail+'</div>';
     const peak=max(...row.strips.map(sum));
     $('stripPeak').textContent='Peak '+fmt(peak)+' · '+first+' → '+last;
     chart.replaceChildren();
@@ -250,7 +250,7 @@ function saveRadii(series,b,title,source){
   text(latlon(b.lon,b.lat)+'   ·   Original radius '+opts.radius+' km   ·   '+meta.edition+' edition   ·   '+source,margin,80,19,subdued);
   text('A   ●   '+idsToName(b.A),margin,122,23,colors[1]);
   if(boundary)text('B   ◆   '+groupB(b),margin,157,23,colors[2]);
-  if(lens!==null)text('Gold rings · '+meta.labels[lens],W-405,122,19,'#ffe393',370);
+  if(lens!==null)text('Gold rings · '+lensLabel(lens),W-405,122,19,'#ffe393',370);
   series.forEach((row,i)=>{
     const n=row.counts;
     c.save();c.translate(i%3*W/3+18,top+Math.floor(i/3)*H);

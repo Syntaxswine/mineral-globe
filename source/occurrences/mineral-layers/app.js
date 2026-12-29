@@ -42,7 +42,7 @@ function setBusy(text){
   working=!!text;
   $('busy').hidden=!text;$('busy').textContent=text||'';
   $('stage').setAttribute('aria-busy',String(working));
-  for(const id of ['save','local','world','compare','browse','minerals'])$(id).disabled=working;
+  for(const id of ['save','local','world','compare','browse','minerals','missing'])$(id).disabled=working;
   $('local').disabled=working||!current();
   $('radii').disabled=$('project').disabled=working||isWorld||!current()||!detail;
   $('wider').disabled=working||!!(wider&&!wider.matches);
@@ -159,10 +159,11 @@ function district(d){
 
 function showLens(id){
   const r=current(),a=detail.totals[1],b=detail.totals[r.type==='boundary'?2:0];
+  const candidate=id<0?detail.missing?.rows.find(row=>row.key===id):null;
   lens=id;viewer.ring(id);
   $('lens').hidden=id===null;
   if(id!==null){
-    $('lens').textContent=meta.labels[id]+' ×';
+    $('lens').textContent=lensLabel(id)+' ×';
     viewer.highlight(null);focusKind=null;
     for(const button of $$('.group'))press(button,false);
   }
@@ -177,10 +178,10 @@ function showLens(id){
       if(diff>largest){largest=diff;extra=i;}
     }
   }
-  const note=(label,n,count)=>label+(r.both?' only':'')+' · '+(extra===null?'locations':meta.labels[extra]+' at '+n+' of '+count);
+  const note=(label,n,count)=>label+(r.both?' only':'')+' · '+(extra===null?'locations':mineralName(extra)+' at '+n+' of '+count);
   const [left,right]=$$('.group small');
-  left.textContent=note('Group A',detail.left[extra],a);
-  right.textContent=b?note(r.type==='boundary'?'Group B':'Other',detail.right[extra],b):'No other qualifying records';
+  left.textContent=note('Group A',candidate?candidate.n[0]:detail.left[extra],candidate?detail.missing.checked[0]:a);
+  right.textContent=b?note(r.type==='boundary'?'Group B':'Other',candidate?candidate.n[1]:detail.right[extra],candidate?detail.missing.checked[1]:b):'No other qualifying records';
   right.closest('button').disabled=!b;
 }
 
@@ -312,16 +313,16 @@ function records(m){
       (row.mine?'Mine-linked':'Occurrence')+(row.k?' · '+groupTitle(row.k):'')+'</small>'+ref+
       historical(row)+
       (row.mine?'<button class="visit" data-visit="'+i+'">Open mine on globe ↗</button>':'')+
-      '<table><thead><tr><th>Layer</th><th>Source term</th><th>Role</th></tr></thead><tbody>'+fields+'</tbody></table></div>';
+      '<table><thead><tr><th>Layer</th><th>Source term</th><th>Role</th></tr></thead><tbody>'+fields+'</tbody></table>'+originalFields(row)+'</div>';
   });
-  openDialog('Location records',(fromList?'<button id="back" class="small plain">← Back to locations</button>':'')+
+  openDialog('Location records',(fromList?'<button id="back" class="small plain">← Back to '+(fromList===true?'locations':'mineral evidence')+'</button>':'')+
     '<p>'+y.toFixed(5)+', '+x.toFixed(5)+' · '+m.data.length+' '+plural(m.data.length,'record')+'</p>'+parts.join('')+
     '<p>Minerals listed in a record may include gangue, alteration minerals and other associated material. The listing alone does not establish production.</p>');
   for(const button of $$('[data-visit]'))button.onclick=()=>{
     const row=m.data[+button.dataset.visit];
     dialog.close();host.mine(row.code);
   };
-  if(fromList)$('back').onclick=()=>browse(true);
+  if(fromList)$('back').onclick=fromList===true?()=>browse(true):fromList;
 }
 function method(){
   if(!meta)return;
@@ -335,6 +336,7 @@ function method(){
     '<h3>Compare radii</h3><p>Each circle keeps the district center, source, mineral sets and filters fixed. A chart counts locations in 14 strips along the original axis or across the original split. The outer strips cover less ground. Counts measure reports at distinct coordinates and are not adjusted for area. Select a strip to locate it on the map. Hatching shows where the globe distance filter cuts through the circle.</p>'+
     '<p>Wider matches first orders the current results by how many larger circles pass the geometry tests, gain at least one exclusive location per group and stay within 20° of the original direction. A line can widen to a band or a band can narrow to a line. Boundary direction runs from A to B. Circles clipped by the distance filter and splits that lose support in the additional source field check are excluded. The 20° limit is exploratory. Larger circles reuse the original records, so repeated fits are not independent evidence.</p>'+
     '<h3>Interpretation</h3><p>These are visual leads. Record density, survey boundaries, repeated reports and missing mineral lists can produce a pattern. A gap supplies no evidence of absence. Mineral roles do not prove production. District names use a nearby recorded locality. The globe may use generalized background imagery.</p>'+
+    missingMethod()+
     '<h3>Globe sources</h3><table><thead><tr><th>Source</th><th>All</th><th>Mine-linked</th></tr></thead><tbody>'+sources+'</tbody></table>'+
     '<p>The globe and this analysis share the same association records. Search distance is measured from the globe center when you set a limit. The Texas shortcut uses a fixed center near the original example. Source links use the internet.</p>'+
     '<p>Source terms and use restrictions are in Guide &amp; sources on the globe.</p>');
@@ -409,6 +411,7 @@ function setup(){
   };
   $('lens').onclick=()=>showLens(null);
   $('save').onclick=viewer.save;
+  $('missing').onclick=()=>missingList(isWorld);
   $('method').onclick=method;$('browse').onclick=()=>browse();$('minerals').onclick=choose;$('compare').onclick=compare;
   $('close').onclick=()=>dialog.close();
   dialog.onclick=e=>{if(e.target===dialog){
@@ -420,6 +423,11 @@ function setup(){
 function loaded(m){
   if(m.request!=null&&m.request!==request)return;
   if(m.type==='ready'){meta=m.meta;setup();}
+  if(m.type==='missing'||m.action==='missing'){
+    analysis.missing=m;
+    if(dialog.open&&$('missingPending'))missingList(true);
+    return;
+  }
   if(m.type==='wider'||m.action==='wider'){
     if(wider?.tab!==m.tab||m.tab!==tab)return;
     if(m.type==='error'){wider=null;message('Could not check wider matches. '+m.message);}
@@ -437,7 +445,9 @@ function loaded(m){
     renderList();
     if(isWorld||!current())world();else select(tab,index);
   }
-  if(m.type==='detail'&&m.index===index&&m.tab===tab&&!isWorld)district(m);
+  if(m.type==='detail'&&m.index===index&&m.tab===tab&&!isWorld){
+    district(m);finishMissingSelection();
+  }
   if(m.type==='records')records(m);
 }
 function failed(s){

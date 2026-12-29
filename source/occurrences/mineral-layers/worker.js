@@ -1,8 +1,11 @@
-let db,selection,analysis,byPosition,district;
+let db,selection,analysis,byPosition,district,originals;
 const E=Minerals;
 const titleOf=raw=>raw[1] && raw[1].toLowerCase()!=='unknown'?raw[1]:db.sources[raw[3]]+' '+raw[4];
-function init(data){
+async function init(data){
   db=data;
+  let originalError='';
+  try{originals=OriginalLists.create(db,await OriginalLists.decode(missingPayload));}
+  catch(e){originalError=e.message;}
   const counts=db.sources.map(()=>0),mineCounts=counts.slice();
   for(const row of db.rows){
     counts[row[3]]++;
@@ -10,7 +13,8 @@ function init(data){
   }
   const {keys,labels,countries,sourceNames,sources,edition}=db;
   postMessage({type:'ready',meta:{keys,labels,countries,sourceNames,sources,edition,
-    counts,mineCounts,all:db.rows.length,positions:db.coords.length,mine:mineCounts.reduce((a,b)=>a+b,0)}});
+    counts,mineCounts,all:db.rows.length,positions:db.coords.length,mine:mineCounts.reduce((a,b)=>a+b,0),
+    missingNames:originals?.names||[],originalError}});
 }
 function analyze(o,request){
   selection=E.filter(db,o);
@@ -48,8 +52,15 @@ function detail(type,index,request){
     throw Error('Location counts could not be reconciled.');
   const rows=Array.from(points.values()).flatMap(p=>p.entries);
   const roleCheck=E.auditRole(db,rows,b,o,additional);
+  const missing=originals?.assess(points,b,o);
+  if(missing){
+    const at=new Map(sites.map(p=>[p.id,p]));
+    for(const row of missing.rows){
+      for(const id of new Set(row.hits.map(h=>h.id)))at.get(id).layers.push(row.key);
+    }
+  }
   district=points;
-  postMessage({type:'detail',request,index,tab:type,roleCheck,sites,totals,left,right:type==='boundary'?right:other,other});
+  postMessage({type:'detail',request,index,tab:type,roleCheck,missing,sites,totals,left,right:type==='boundary'?right:other,other});
 }
 function records(id,local,request){
   const entries=local?district?.get(id)?.entries:byPosition.get(id);
@@ -61,16 +72,19 @@ function records(id,local,request){
       return {key,role,warning,term,locator,included:r.ids.includes(key)};
     });
     const extra=src==='MRDS'?additional.rows[row[4]]:null;
-    return {extra,title:titleOf(row),country:db.countries[row[2]],src,code:row[4],mine:row[5],siteId:row[7],fields,k:r.k};
+    return {extra,original:originals?.record(r,selection.o),title:titleOf(row),country:db.countries[row[2]],src,code:row[4],mine:row[5],siteId:row[7],fields,k:r.k};
   });
   postMessage({type:'records',request,id,coords:db.coords[id],data});
 }
 self.onmessage=async ({data:m})=>{
   try{
     if(m.type==='init'){
-      init(adapt(m.source));
+      await init(adapt(m.source));
     }else if(m.type==='analyze')analyze(m.opts,m.request);
     else if(m.type==='detail')detail(m.tab,m.index,m.request);
+    else if(m.type==='missing'){
+      postMessage({type:'missing',request:m.request,...originals.scan(E,selection,analysis.lists)});
+    }
     else if(m.type==='wider'){
       postMessage({type:'wider',request:m.request,tab:m.tab,
         matches:E.widerMatches(db,selection,analysis.lists[m.tab],m.radii,additional)});
@@ -78,7 +92,7 @@ self.onmessage=async ({data:m})=>{
     else if(m.type==='radii'){
       const b=analysis.lists[m.tab][m.index];
       postMessage({type:'radii',request:m.request,tab:m.tab,index:m.index,
-        ...E.compareRadii(db,selection,b,m.radii,additional,m.lens)});
+        ...E.compareRadii(db,selection,b,m.radii,additional,m.lens,originals)});
     }
     else if(m.type==='records')records(m.id,m.local,m.request);
   }catch(e){postMessage({type:'error',action:m.type,tab:m.tab,message:e.message,request:m.request});}

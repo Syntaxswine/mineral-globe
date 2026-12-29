@@ -339,7 +339,7 @@ function mapUI(){
       }
       return {points,paths,levels,polygon,center,extent,radius:R,
         title:locationName(r),a:idsToName(r.A),b:r.type==='boundary'?groupB(r):'',
-        caption:showField?$('caption').textContent:'Estimate hidden · Select a marker to inspect its listing.',tag:ring===null?'':meta.labels[ring],names,
+        caption:showField?$('caption').textContent:'Estimate hidden · Select a marker to inspect its listing.',tag:ring===null?'':lensLabel(ring),names,
         line:r.type!=='boundary',na:detail.totals[1],nb:detail.totals[2]};
     },
     highlight:kind=>{focal=kind;queue();},
@@ -360,7 +360,7 @@ function mapUI(){
         idsToName(r.A)+'  ·  '+(r.a??r.n)+' '+(r.both?'exclusive ':'')+'locations',
         r.type==='boundary'?groupB(r)+'  ·  '+r.b+' '+(r.both?'exclusive ':'')+'locations':'Span '+distance(r.span)+'   /   Width '+distance(r.width),
         $('caption').textContent];
-      if(!isWorld&&ring!==null)rows.push('Gold rings · '+meta.labels[ring]);
+      if(!isWorld&&ring!==null)rows.push('Gold rings · '+lensLabel(ring));
       if(!isWorld)rows.push('Recorded minerals only. Survey coverage varies. A pattern does not establish production or a geological boundary.');
       out.width=width;out.height=height+115+rows.length*25;
       c.fillStyle='#101922';c.fillRect(0,0,out.width,out.height);
