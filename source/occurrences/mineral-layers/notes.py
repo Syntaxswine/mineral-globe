@@ -10,6 +10,7 @@ from collections import defaultdict
 from pathlib import Path
 from missing import HERE, HASH, read_network
 from lineage import COMPACT, FULL
+from passages import index_passages
 
 DEST = HERE/'notes.json.gz'
 
@@ -29,12 +30,13 @@ def build(compact, full):
     compound = [re.compile(r'(?<!\w)'+re.escape(m)+r'(?!\w)', re.I)
                 for m in sorted(names) if not m.isalpha()]
     words = re.compile(r'\w+')
-    roles, paper = {}, []
+    roles, paper, labels = {}, [], {}
     with zipfile.ZipFile(compact) as z, io.TextIOWrapper(z.open('mrds.csv'), encoding='latin1', newline='') as f:
         for r in csv.DictReader(f):
             code = r['dep_id']
             if code not in ids:
                 continue
+            labels[code] = r['site_name']
             roles[code] = [{s.strip().casefold() for s in r[field].split(',') if s.strip()}
                            for field in ('ore', 'gangue', 'other_matl')]
             if re.search(r'(?:PAP[EA]R|P\.\s*P\.)\s*445(?!\d)', r['ref'], re.I) and r['state'].upper() == 'IDAHO':
@@ -50,6 +52,7 @@ def build(compact, full):
 
     rows, approx, hits = {}, set(), defaultdict(lambda: defaultdict(list))
     identical = {}
+    geology = defaultdict(list)
     with zipfile.ZipFile(full) as z:
         for code, r in read('MRDS'):
             x, y = ids[code]
@@ -74,6 +77,8 @@ def build(compact, full):
             for rx in compound:
                 if match := rx.search(text):
                     found.setdefault(match[0].casefold(), match)
+            if kind == 'Geology':
+                geology[code].append((r['line'], r['cmt_txt'], set(found)))
             for key, match in found.items():
                 ore, gangue, other = roles[code]
                 if key in ore or key in gangue:
@@ -94,6 +99,7 @@ def build(compact, full):
     print('Coordinate matches', len(rows), 'comment coverage', sum(bool(x) for x in rows.values()),
           'approximate', len(approx), 'PP 445', len(paper), 'record and name pairs', sum(map(len, hits.values())))
     return dict(network=digest, full=FULL, compact=COMPACT, original=HASH(original),
+                passages=index_passages(geology, hits, labels),
                 rows=rows, approx=sorted(approx), paper=sorted(paper), hits=hits)
 
 

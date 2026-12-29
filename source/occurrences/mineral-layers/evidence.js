@@ -149,7 +149,8 @@ function sourceTrail(a,selected,right){
     (x.mixed?' · mixed':'')+'</span><div>'+work(x.first)+'</div></div>')).join('');
   return '<label class="source-place">Trace a record<select id="chainSite">'+options+'</select></label>'+
     '<div id="workChain">'+chain+'</div>'+
-    (r.observation?observationCard(r,true):'<p>No locality-specific observation linked for '+esc(a.mineral)+' here.</p>')+
+    (r.observation?observationCard(r,true):'<p>No observation in the original-list register for '+esc(a.mineral)+' here.</p>')+
+    (r.passages?.length?passageDetails(r,a.mineral):'')+
     '<h3>Across both groups</h3><p>Shared sources flag dependence. Several sites can have separate observations in one report. Counts overlap.</p>'+
     (repeated?titles('Shared works · record counts')+'<div class="chain-scroll">'+repeated+'</div>':
       '<p>No repeated work identified in the available references.</p>')+
@@ -168,7 +169,7 @@ function saveLadder(a,right){
     'Group A','Comparison group','Scope','Roles','Strict names','Match including first work','Location flag',
     'Location reference','Approximate coordinate flag','PP 445','Analogous to','Comparison source','Note coverage',
     'Reading','Interpretation','Note source','Note excerpts','Trial exclusion','Trial dependency','Consolidate Boric',
-    'Trial split match','Trial first work match','Test mention as positive']];
+    'Trial split match','Trial first work match','Test mention as positive',...passageColumns]];
   const scenario=a.scenario||Sensitivity.fresh(),test=Sensitivity.calculate(EvidenceLadder,a,scenario);
   const trial=new Map(test.after.records.map(r=>[r.code,r]));
   const sites=new Map(detail.sites.map(p=>[p.id,p]));
@@ -185,7 +186,7 @@ function saveLadder(a,right){
       r.analogy?.label,r.analogy?.url,coverageLabel(r.coverage),r.reading?.kind,r.reading?.label,r.reading?.url,
       r.notes?.map(([kind,line,excerpt])=>kind+' '+line+' · '+excerpt).join(' | '),test.reason(r),
       test.work?(scenario.only?'Only ':'Omit ')+test.work.label:'',scenario.merge,
-      trial.get(r.code)?.strictMatch,trial.get(r.code)?.jointMatch,test.applied.has(r.code)]);
+      trial.get(r.code)?.strictMatch,trial.get(r.code)?.jointMatch,test.applied.has(r.code),...passageValues(r)]);
   }
   exportMineralTable(table,'evidence-'+a.mineral.replace(/[^\p{L}\p{N}]+/gu,'-')+'-'+opts.radius+'km.csv');
 }

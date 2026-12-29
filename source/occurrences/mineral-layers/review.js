@@ -75,18 +75,19 @@ function showTest(a,mode,right,selected,trace){
     return '<p>Of '+a.records.length+' records, '+count(r=>r.coverage!=null)+' align with the detailed archive, '+
       count(r=>r.coverage)+' have comments and '+count(r=>r.coverage&4)+' have a Geology entry. '+
       'Unlisted mentions of '+esc(a.mineral)+' occur in '+notes.length+' '+plural(notes.length,'record')+'.</p>'+
-      '<p>Test a mention as positive for this record only. List identity, field lengths and membership stay fixed. The atlas and ladder stay unchanged.</p>'+
+      '<p>Test a hypothetical listing with the same lists and matching groups. Counting regional or shared text at every site can inflate apparent support. Trials never change the atlas or ladder.</p>'+
       repeatSummary(groups,notes.length)+
       groups.map((g,i)=>'<div class="repeat-group"><b>'+g.codes.size+' records</b> · '+esc(g.kind)+' · '+
         (g.type==='line'?'identical '+fmt(g.length)+'-character comment':'shared words “'+esc(g.phrase)+'”')+
         '<button class="small" id="testGroup'+i+'">Test these mentions</button></div>').join('')+
       (notes.map(r=>'<article class="test-note">'+chain(r)+'<b>'+esc(r.reading.kind)+'</b> · '+esc(r.reading.label)+
         (r.reading.url?' '+evidenceLink(r.reading.url,'Report'):'')+
-        r.notes.map(([kind,line,excerpt,other,phrase,exact])=>'<p><strong>'+esc(kind)+' · '+esc(line)+(other?' · also in Other material':'')+
+        (r.passages.length?passageDetails(r,a.mineral):'')+
+        r.notes.filter(([kind])=>kind!=='Geology'||!r.passages.length).map(([kind,line,excerpt,other,phrase,exact])=>'<p><strong>'+esc(kind)+' · '+esc(line)+(other?' · also in Other material':'')+
           (groups.some(g=>g.kind===kind&&g.exact===exact&&g.type==='line')?' · repeated comment':
             groups.some(g=>g.kind===kind&&g.phrase===phrase&&g.type==='phrase')?' · shared wording':'')+
           '</strong> '+esc(excerpt)+'</p>').join('')+
-        (r.reading.blocked?'<p>Excluded from the positive test.</p>':check('note'+r.code,'Test this mention',state.add.has(r.code)))+
+        (r.reading.blocked?'<p>Excluded from the positive test for this record.</p>':check('note'+r.code,'Test as a hypothetical listing',state.add.has(r.code)))+
         '<small id="status'+r.code+'"></small></article>').join('')||'<h3>No matching unlisted mention</h3><p>Unreported minerals and alternate names remain unresolved.</p>');
   }
   panel.innerHTML='<div class="test-tools"><strong id="testCount"></strong><button class="plain small" id="resetTest">Reset tests</button></div>'+
@@ -236,7 +237,7 @@ function surveyView(all,view={}){
     '<button id="studyLink" class="small">Case studies</button></div>'+
     '<div class="seg"><button id="surveyFull" aria-pressed="'+all+'">Five searches</button>'+
     '<button id="surveyCurrent" aria-pressed="'+!all+'">Current filters</button></div>'+
-    '<p id="surveyCoverage"></p>'+
+    '<p id="surveyCoverage"></p><button id="openPassages">Geographic scope &amp; lineage ›</button>'+
     '<div class="source-search"><select id="surveyField" aria-label="Comment fields"><option value="geo">Geology</option>'+
     '<option value="both">Geology + Deposit</option><option value="all">All comments</option></select>'+
     '<button id="saveSurvey">Save CSV</button></div>'+searchBox('Find a mine, mineral, MRDS ID or reading')+
@@ -249,13 +250,14 @@ function surveyView(all,view={}){
   $('surveyCurrent').onclick=()=>surveyView(false);
   const field=$('surveyField'),query=$('query'),list=$('surveyRows');
   field.value=view.field||'geo';query.value=view.query||'';
+  $('openPassages').onclick=()=>passageBrowser(data,all,{query:query.value,field:field.value,top:list.scrollTop});
   let rows;
   const keep=([k])=>field.value==='all'||k==='Geology'||field.value==='both'&&k==='Deposit';
   function draw(){
     const q=query.value.toLowerCase().trim();
     const coverage=field.value==='all'?data.covered:field.value==='both'?data.deposit:data.geology;
-    $('surveyCoverage').innerHTML='<b>'+fmt(data.total)+' comparisons</b> · '+fmt(data.mrds)+' MRDS · '+fmt(coverage)+' with at least one comment in these fields. '+
-      'Other sources lack a comparable notes index. Results count each record and mineral once.';
+    $('surveyCoverage').innerHTML='<b>'+fmt(data.total)+' comparisons</b> · '+fmt(coverage)+' with comments in these fields. '+
+      fmt(data.total-data.mrds)+' outside MRDS and '+fmt(data.mrds-coverage)+' MRDS comparisons without these notes remain unexamined.';
     rows=data.rows.filter(r=>r.notes.some(keep)&&[r.name,r.code,r.mineral,r.reading.kind].some(s=>s.toLowerCase().includes(q)));
     $('surveyRepeats').innerHTML=repeatSummary(Sensitivity.repeats(rows,keep),rows.length);
     const count=f=>new Set(rows.flatMap(f)).size;
@@ -282,11 +284,11 @@ function surveyView(all,view={}){
     const members=(r,type)=>[...new Set(groups.filter(g=>g.mineral===r.mineral&&g.codes.has(r.code)&&g.type===type)
       .flatMap(g=>[...g.codes]).filter(id=>id!==r.code))].join(' | ');
     exportMineralTable([['MRDS','Locality','Mineral','Reading','Interpretation','Reference','Other material','Note excerpts',
-      'Same nine words in selection','Identical comment in selection','Comparisons','Search settings'],
+      'Same nine words in selection','Identical comment in selection','Comparisons','Search settings',...passageColumns],
       ...rows.map(r=>[r.code,r.name,r.mineral,r.reading.kind,r.reading.label,r.reading.url,!!r.notes[0][3],
         r.notes.filter(keep).map(([k,n,t])=>k+' '+n+' · '+t).join(' | '),members(r,'phrase'),members(r,'line'),
         r.examples.map(e=>'#'+e.i+' '+e.place+' '+e.tab).join(' | '),
-        r.examples.map(e=>JSON.stringify(all?{...Minerals.settings,...data.presets[e.preset]}:opts)).join(' | ')])],
+        r.examples.map(e=>JSON.stringify(all?{...Minerals.settings,...data.presets[e.preset]}:opts)).join(' | '),...passageValues(r)])],
       'mineral-notes-'+field.value+'.csv');
   };
 }

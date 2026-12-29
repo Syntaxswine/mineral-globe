@@ -52,8 +52,13 @@ const FieldNotes=(()=>{
         r.paper=paper.has(code);
         r.notes=hit;
         if(hit.length){
-          const [kind,label,url]=readings[code+' '+input.mineral]||['Unreviewed','Check the locality, material and wording before testing this mention.'];
-          r.reading={kind,label,url,blocked:['Reported absence','Different property'].includes(kind)};
+          r.passages=raw.passages[code]?.[input.mineral.toLowerCase()]||[];
+          const reviewed=r.passages.some(p=>p.reviewed);
+          const [kind,label,url]=readings[code+' '+input.mineral]||(reviewed?
+            ['Scope reviewed','See the named material and locality below.']:
+            ['Unreviewed','Check the locality, material and wording before testing this mention.']);
+          r.reading={kind,label,url,blocked:['Reported absence','Different property'].includes(kind)||
+            (reviewed&&r.passages.every(p=>p.block))};
         }
         const loc=locations[code];
         if(loc)r.location={label:loc[1],url:citations.alaska+loc[0],level:loc[2]};
@@ -104,7 +109,7 @@ const FieldNotes=(()=>{
         stats=collect({...results,names:originals.names},stats,current?-1:idx);
       }
       const rank=r=>['Polished sections','Exposure','Phase list','Uncertain','Shared wording',
-        'Different property','Reported absence','Unreviewed'].indexOf(r.reading.kind);
+        'Different property','Reported absence','Scope reviewed','Unreviewed'].indexOf(r.reading.kind);
       const rows=[...stats.found.values()].sort((a,b)=>rank(a)-rank(b)||
         a.mineral.localeCompare(b.mineral)||a.name.localeCompare(b.name));
       return {...stats,found:undefined,rows,presets};

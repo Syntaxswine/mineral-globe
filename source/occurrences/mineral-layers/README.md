@@ -72,6 +72,30 @@ Counts are cumulative. Match case-insensitive whole terms, including components 
 
 **Repeated wording.** Within a field and mineral, compare a window of nine case-folded words with punctuation removed, normally four words on each side of the first match. Shift the window at a line boundary. Shorter lines skip this test. Separately compare the complete original comment text including whitespace. Require two different records. In Geology, 40 of 71 pairs share a window and 14 share a complete comment. These counts can overlap. Repetition flags a possible documentary relationship. It cannot establish how many field observations were made.
 
+### Geographic scope and documentary lineage
+
+Open **Missing minerals → Search geological notes → Geographic scope & lineage**. Choose **No heading** to review the 46 unheaded record–mineral pairs. Search for a place, mineral or record number. The three filters must match the same occurrence of the mineral name. Expand a row for the passage, the basis for each interpretation, links to the source record and related text. The same details appear in Geological notes and Source lineage for individual candidates. Save passages CSV keeps each mention separate, while the record exports summarize the attributes.
+
+The 71 Geology pairs have 128 name mentions. The heading describes where editors placed the text. A local or regional Geology heading carries forward in numbered Geology lines within the same MRDS record until another recognized heading occurs. No heading means neither heading preceded the mention. In this edition 20 pairs occur only under regional headings, five under both headings and 46 under neither. The 46 pairs cover 39 records and 61 mentions. Repeated mentions can belong to a single account.
+
+| Interpreted scope of unheaded passages | Pairs | Basis |
+|---|---:|---|
+| Specimen / working | 11 | A sample, particular exposure, trench, vein or mine level |
+| Mine | 15 | A named deposit, prospect or mine-scale feature, sometimes at another property |
+| District | 2 | A provisional district reading of the Austinville–Ivanhoe sequence |
+| Region | 11 | A belt, formation or regional metamorphic history |
+| Unresolved | 7 | No defensible assignment at those scales |
+
+These are readings of the surrounding text in the pinned archives. A rock name can describe host material, and a metamorphic grade can use a mineral as a label. Neither establishes a separate mineral identification. Of 2,189 comparisons, 955 have at least one linked Geology comment. Another 28 MRDS comparisons have other comments only. The 1,206 outside MRDS remain unexamined by this test. Missing coverage never counts as evidence for either side.
+
+**Lineage** follows the individual mention. Traced observation requires a checked report describing that observation. Shared or inherited description flags identical comments, matching sentences or a reviewed textual relationship. The sentence test requires the whole sentence, case-folded with collapsed whitespace, and at least nine words. It compares with other coordinate-matched records, including ones that already list the mineral. This differs from the short nine-word window used for screening. Sentence boundaries are approximate and can split at abbreviations. Unique wording leaves independence unresolved. A shared passage can describe several genuine observations.
+
+Among the 46 pairs, 18 have evidence of shared or inherited text, two have at least one traced observation and 26 remain wholly unresolved. At [Wackwitz](https://dggs.alaska.gov/webpubs/mirl/of/text/mirl_of80_08.pdf#page=27) the polished sections support jamesonite. The later phase list has its own unresolved specimen history. At [Norwegian](https://pubs.usgs.gov/pp/0157/report.pdf#page=95) Knopf describes quartz and ankerite at the 300 ft level in a second vein in the footwall. [Divide Hill](https://pubs.usgs.gov/of/2002/0113/ofr20020113.pdf#page=293) describes expectations based on [Divide](https://pubs.usgs.gov/of/2002/0113/ofr20020113.pdf#page=158). Ankerite and pyrrhotite in that comparison are excluded from the positive trial at Divide Hill.
+
+**Wildman Mahoney and Lincoln.** Filter by Local Geology and shared lineage. Both [Wildman](https://mrdata.usgs.gov/mrds/show-mrds.php?dep_id=10310692) and [Lincoln](https://westernmininghistory.com/mine-detail/10310639/) describe the 1906 consolidation in Identification line 1. Wildman Geology 3 connects the vein systems. Both local sections in Geology 4 contain the same sentence on shear-zone alteration. Both have the same original reporter and month. The longer Lincoln paragraph ends with Hazlitt and Russell (1990), also cited elsewhere at Wildman. The [2015 technical report](https://www.canadianminingreport.com/company_resource/150724_NI43-101_Sutte_Lin_F.pdf#page=58) groups the properties and [describes comparable alteration](https://www.canadianminingreport.com/company_resource/150724_NI43-101_Sutte_Lin_F.pdf#page=78). Neither the original extent of the sentence nor the direction of reuse has been established. The 1990 field guide text has not been checked. The linked passages remain available even with location or work exclusions.
+
+Readings live in passages.py and are compiled by notes.py. Verify them against the original wording before changing archive editions. Unreviewed cases default to unresolved scope. No interpretation supplies a map listing or alters the original comparison.
+
 ### Sensitivity tests
 
 Open a candidate or **Missing minerals → Case studies**. All three test panels share a reversible state for that mineral. A new comparison starts fresh. The original ladder and maps stay unchanged. Save the records CSV to retain selections, sources, excerpts and reasons for exclusion.

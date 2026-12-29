@@ -38,13 +38,55 @@ if(baseline){
   assert.equal(rows.filter(r=>r.reading.kind==='Exposure').length,5);
   assert.equal(rows.filter(r=>r.reading.kind==='Polished sections').length,1);
   assert.equal(survey.geology,955);
+  assert.equal(total-mrds,1206);
+  assert.equal(mrds-survey.geology,28);
+  const geology=selected(['Geology']),unheaded=geology.filter(r=>r.passages.every(p=>!p.heading));
+  const get=(code,mineral)=>geology.find(r=>r.code===code&&r.mineral===mineral);
+  assert.equal(geology.flatMap(r=>r.passages).length,128);
+  assert.ok(geology.every(r=>r.passages.length&&r.passages.every(p=>p.reviewed&&p.subject&&p.reason&&p.lineage&&p.evidence)));
+  assert.equal(unheaded.length,46);
+  assert.equal(new Set(unheaded.map(r=>r.code)).size,39);
+  assert.equal(unheaded.flatMap(r=>r.passages).length,61);
+  assert.ok(unheaded.every(r=>new Set(r.passages.map(p=>p.scope)).size===1));
+  const counts=(list,field)=>list.map(field).reduce((out,k)=>({...out,[k]:(out[k]||0)+1}),{});
+  assert.deepEqual(counts(unheaded,r=>r.passages[0].scope),{
+    'Specimen / working':11,Mine:15,District:2,Region:11,Unresolved:7
+  });
+  assert.equal(unheaded.filter(r=>r.passages.some(p=>p.lineage.startsWith('Shared'))).length,18);
+  assert.equal(unheaded.filter(r=>r.passages.some(p=>p.lineage==='Traced observation')).length,2);
+  const wild=get('10310692','Ankerite').passages;
+  assert.equal(wild.filter(p=>p.scope==='Region').length,4);
+  const local=wild.find(p=>p.heading==='LOCAL GEOLOGY');
+  assert.equal(local.scope,'Unresolved');
+  assert.equal(local.lineage,'Shared or inherited description');
+  assert.equal(local.related[0][1],'10310639');
+  assert.equal(local.related[0][4],'LOCAL GEOLOGY');
+  assert.match(local.reason,/1906/);
+  assert.match(local.evidence,/unverified/);
+  assert.equal(local.sources.length,4);
+  const unheadedShared=unheaded.filter(r=>r.passages.some(p=>p.lineage.startsWith('Shared')));
+  assert.ok(unheadedShared.every(r=>r.passages.some(p=>p.related.length||p.evidence.includes('deleted record'))));
+  assert.equal(get('10310663','Ankerite').passages.find(p=>p.scope==='Specimen / working').lineage,'Unresolved');
+  const w=get('10097560','Jamesonite').passages;
+  assert.deepEqual(w.map(p=>p.lineage),['Traced observation','Traced observation','Unresolved']);
+  assert.ok(!get('10097560','Boulangerite').passages.some(p=>p.lineage==='Traced observation'));
+  assert.equal(get('10040655','Ankerite').passages[0].lineage,'Traced observation');
+  for(const term of ['Ankerite','Pyrrhotite']){
+    const divide=get('10307957',term);
+    assert.ok(divide.reading.blocked);
+    assert.equal(divide.passages[0].related[0][1],'10308665');
+  }
+  assert.equal(get('10020017','Andradite').passages[0].scope,'Unresolved');
+  assert.equal(get('10019052','Ankerite').passages[0].subject,'Atlas property near Mullan');
+  console.log('Verified passage scope, lineage, coverage, foreign localities and mixed records.');
   const repeated=S.repeats(rows,([kind])=>kind==='Geology');
   const pairs=type=>new Set(repeated.filter(g=>g.type===type).flatMap(g=>[...g.codes].map(code=>g.mineral+code)));
   console.log('Repeated phrases and identical Geology comments',pairs('phrase').size,pairs('line').size);
   assert.equal(pairs('phrase').size,40);
   assert.equal(pairs('line').size,14);
 }
-for(const r of rows)assert.ok(!r.reading.blocked||['Reported absence','Different property'].includes(r.reading.kind));
+for(const r of rows)assert.ok(!r.reading.blocked||['Reported absence','Different property'].includes(r.reading.kind)||
+  (r.passages.length&&r.passages.every(p=>p.block)));
 function study(i,place,name,minerals,tab='band'){
   const selection=E.filter(db,survey.presets[i]),o=selection.o;
   const list=E.scan(db,selection).lists[tab];

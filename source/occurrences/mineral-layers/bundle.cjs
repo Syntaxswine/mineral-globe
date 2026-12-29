@@ -36,7 +36,7 @@ module.exports=function bundle(script){
     'const workerSource='+JSON.stringify(worker)+',markup='+JSON.stringify(ui)+';',
     'const globeStyle='+JSON.stringify(read('globe.css'))+';',
     engine,read('ladder.js'),read('sensitivity.js'),
-    'function explorer(root,host,source){',map,read('radii.js'),read('missing.js'),read('evidence.js'),read('review.js'),app,'}',
+    'function explorer(root,host,source){',map,read('radii.js'),read('missing.js'),read('evidence.js'),read('scope.js'),read('review.js'),app,'}',
     read('globe.js'), '})();'
   ].join('\n');
   return replaceOnce(script,"\n"+"mineLayer.followMine()",'\n'+scriptBody+'\nmineLayer.followMine()');
