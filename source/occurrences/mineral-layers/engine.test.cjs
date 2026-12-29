@@ -300,6 +300,89 @@ const onLine=demo.assess(sample,{s:0,type:'line'},o);
 assert.deepEqual(onLine.rows.find(r=>r.key===-2).n,[0,1]);
 assert.equal(demo.assess(new Map([[0,sample.get(0)]]),draft,o).rows[0].gap,null);
 
+// Stress the same source records under different counting units.
+const ladder=require('./ladder.js'),packedLineage=fs.readFileSync(path.join(__dirname,'lineage.json.gz'));
+const lineage=JSON.parse(z.gunzipSync(packedLineage));
+assert.equal(lineage.network,rawLists.network);
+assert.deepEqual(Object.keys(lineage.rows),Object.keys(rawLists.rows.MRDS));
+assert.ok(html.includes(packedLineage.toString('base64')));
+for(const src of allowed)for(const [,family] of Object.values(rawLists.rows[src])){
+  assert.ok(rawLists.depths[family]?.every(n=>Number.isInteger(n)&&n>=0),src+' list size');
+}
+const vp=E.districtPoints(real,mine,virginia,15);
+for(const [name,yes,n,local] of [['Pyrrhotite',14,3,3],['Muscovite',14,3,1],['Cubanite',9,2,0]]){
+  const input=original.audit(vp,virginia,mine.o,mineral(report,name).key);
+  const result=ladder.build(input,lineage);
+  assert.ok(result.isSarah);
+  assert.deepEqual(result.raw.total,[24,8]);
+  assert.deepEqual(result.lists.total,[14,7]);
+  assert.deepEqual(result.lists.listed,[yes,0]);
+  assert.deepEqual(result.sources.total,[3,4]);
+  assert.deepEqual(result.sources.joint,[15,7]);
+  assert.deepEqual(result.sources.mixed,[name==='Cubanite'?2:0,0]);
+  assert.deepEqual(result.reporters[0].count,[22,2]);
+  assert.match(result.shared[0].label,/Wright & Raman/);
+  assert.deepEqual(result.shared[0].count,[24,0]);
+  assert.equal(result.shared[0].history,4);
+  assert.deepEqual(result.matched.total,[3,3]);
+  assert.deepEqual(result.matched.listed,[n,0]);
+  assert.deepEqual(result.matched.excluded,[11,4]);
+  assert.equal(result.matched.strata.length,3);
+  assert.deepEqual(result.separate.total,[0,0]);
+  assert.equal(result.separate.gap,null);
+  assert.equal(result.local.gap,null);
+  assert.deepEqual(result.local.total,[local,0]);
+  assert.deepEqual(result.local.unknown,[24-local,8]);
+  const at=code=>result.records.find(r=>r.code===code);
+  const sarah=at('10079992');
+  assert.match(sarah.mirror,/mindat.org/);
+  assert.equal(sarah.observation,null);
+  assert.equal(sarah.repeats,9);
+  assert.equal(at('10080124').observation?.kind==='Microprobe analysis',name==='Pyrrhotite');
+  assert.ok(result.records.every(r=>!r.observation||!r.side&&r.listed&&!r.mirror));
+  assert.throws(()=>ladder.build(input,{network:'unknown'}),/another edition/);
+  assert.ok(!ladder.build({...input,records:input.records.slice(1)},lineage).isSarah);
+}
+// Match the position counts to every member of the original default scan,
+// including lines and bands. Their comparison side uses kind 0.
+let checkedLadders=0;
+const perPattern=new Map();
+for(const bucket of allMissing.rows)for(const row of bucket.matches){
+  const b=scan.lists[row.tab][row.index];
+  if(!perPattern.has(b))perPattern.set(b,E.districtPoints(real,mine,b,mine.o.radius));
+  const a=ladder.build(original.audit(perPattern.get(b),b,mine.o,row.key),lineage);
+  assert.deepEqual(a.positions.total,row.checked);
+  assert.deepEqual(a.positions.listed,row.n);
+  for(const stage of [a.raw,a.lists,a.sources,a.matched,a.separate].filter(Boolean)){
+    assert.equal(stage.gap===null,!stage.total.every(Boolean));
+    assert.ok(stage.listed.every((value,i)=>value<=stage.total[i]));
+  }
+  checkedLadders++;
+}
+console.log('Verified evidence ladders for',checkedLadders,'comparisons');
+rawTest.depths=[null,[3,2],[1,1],[2,1]];
+const input=demo.audit(sample,draft,o,-1);
+assert.deepEqual(input.skipped,{outside:2,shared:2,partial:1,extra:1});
+assert.deepEqual(input.records.map(r=>r.other),[[2,1],[2,1]],'Both primary roles, never other material');
+const fake={rows:{aa:['A',0],cc:['A',0]},works:[],reporters:[]};
+const clean=ladder.build(input,fake);
+assert.deepEqual(clean.separate.total,[1,1]);
+assert.equal(clean.separate.gap,100);
+assert.equal(clean.sources.gap,null);
+assert.deepEqual(clean.sources.unknown,[1,1]);
+const conflict=ladder.build({...input,records:input.records.concat({...input.records[0],code:'dd'})},
+  {...fake,rows:{...fake.rows,dd:['B',0]}});
+assert.deepEqual(conflict.raw.total,[2,1]);
+assert.deepEqual(conflict.positions.total,[1,1]);
+assert.deepEqual(conflict.lists.total,[1,1]);
+assert.equal(conflict.matched.gap,null);
+const cross=ladder.build({...input,source:'VMS',records:input.records.map((r,i)=>({...r,code:i?'10079992':'10080124'}))},lineage);
+assert.ok(cross.records.every(r=>!r.mirror&&!r.observation));
+assert.equal(cross.separate,null);
+assert.equal(cross.sources.gap,null);
+assert.equal(cross.matched.gap,100);
+assert.equal(ladder.build({...input,records:[input.records[0]]},fake).raw.gap,null);
+
 const bundle=require('./bundle.cjs');
 assert.throws(()=>bundle(''),/atlas hook/);
 assert.throws(()=>bundle(html+html),/atlas hook/);

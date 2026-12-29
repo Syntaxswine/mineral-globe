@@ -41,13 +41,16 @@ function saveMissing(rows){
       row.gap===null?'':Number((row.gap*100).toFixed(3)),row.records,row.unique,row.repeat,opts.scope,opts.role,opts.strict,
       meta.countries[opts.country]||'',opts.minimum,opts.near?.range,opts.near?.lat,opts.near?.lon]);
   }
+  exportMineralTable(table,'missing-minerals-'+opts.radius+'km.csv');
+}
+function exportMineralTable(table,filename){
   const cell=v=>{
     let s=String(v??'');
     if(typeof v==='string'&&/^\s*[=+@-]/.test(s))s="'"+s;
     return '"'+s.replaceAll('"','""')+'"';
   };
   const url=URL.createObjectURL(new Blob(['\ufeff',table.map(row=>row.map(cell).join(',')).join('\r\n')],{type:'text/csv;charset=utf-8'}));
-  const link=document.createElement('a');link.href=url;link.download='missing-minerals-'+opts.radius+'km.csv';
+  const link=document.createElement('a');link.href=url;link.download=filename;
   link.click();setTimeout(()=>URL.revokeObjectURL(url),3000);
 }
 function missingList(all,query='',top=0){
@@ -141,6 +144,8 @@ function showEvidence(state,i,scroll=0){
     '<b class="tagB">'+count(right,row.n[1],d)+'</b>'+sourceCount(row.n[1],d,'b')+'</div>'+
     '<p>'+(both?Number((100*abs(row.gap)).toFixed(1))+' percentage point gap':'No two-sided comparison')+' · '+esc(row.roles.join(' / '))+'</p>'+
     '<button id="mapMissing" class="primary">Show '+fmt(tagged.size)+' '+plural(tagged.size,'location')+' on map</button></div></div>'+
+    '<div class="audit-actions"><button id="openLadder">Evidence ladder <span>›</span></button>'+
+    '<button id="openLineage">Source lineage <span>›</span></button></div>'+
     (repeat?'<p class="source-foot template-note">'+esc(repeat)+' Repeated lists can reflect reporting practices.</p>':'')+
     '<p class="source-foot">Gold rings mark source listings. A zero means no qualifying report.'+
       (clipped?' Hatching marks the distance limit.':'')+' These records alone cannot establish a geological cause.</p>'+
@@ -155,6 +160,15 @@ function showEvidence(state,i,scroll=0){
   paintRadius($('sourceMap'),{sites,radius:opts.radius,fit:b,clipped},360);
   $('mapMissing').onclick=()=>{showLens(key);dialog.close();};
   const hits=$('sourceHits');hits.scrollTop=scroll;
+  function review(lineage){
+    const top=hits.scrollTop,offset=$('content').scrollTop;
+    openLadder(key,lineage,()=>{
+      showEvidence(state,i,top);$('content').scrollTop=offset;
+      $(lineage?'openLineage':'openLadder').focus({preventScroll:true});
+    });
+  }
+  $('openLadder').onclick=()=>review(false);
+  $('openLineage').onclick=()=>review(true);
   hits.onclick=e=>{
     const hit=e.target.closest('[data-original]');if(!hit)return;
     const top=hits.scrollTop;

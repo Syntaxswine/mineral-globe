@@ -1,4 +1,4 @@
-let db,selection,analysis,byPosition,district,originals;
+let db,selection,analysis,byPosition,district,originals,lineage;
 const E=Minerals;
 const titleOf=raw=>raw[1] && raw[1].toLowerCase()!=='unknown'?raw[1]:db.sources[raw[3]]+' '+raw[4];
 async function init(data){
@@ -82,7 +82,13 @@ self.onmessage=async ({data:m})=>{
       await init(adapt(m.source));
     }else if(m.type==='analyze')analyze(m.opts,m.request);
     else if(m.type==='detail')detail(m.tab,m.index,m.request);
-    else if(m.type==='missing'){
+    else if(m.type==='ladder'){
+      const b=analysis.lists[m.tab][m.index];
+      const input=originals.audit(district,b,selection.o,m.key);
+      if(input.source==='MRDS')lineage??=OriginalLists.decode(lineagePayload);
+      const result=EvidenceLadder.build(input,await lineage);
+      postMessage({type:'ladder',request:m.request,token:m.token,result});
+    }else if(m.type==='missing'){
       postMessage({type:'missing',request:m.request,...originals.scan(E,selection,analysis.lists)});
     }
     else if(m.type==='wider'){
@@ -95,5 +101,5 @@ self.onmessage=async ({data:m})=>{
         ...E.compareRadii(db,selection,b,m.radii,additional,m.lens,originals)});
     }
     else if(m.type==='records')records(m.id,m.local,m.request);
-  }catch(e){postMessage({type:'error',action:m.type,tab:m.tab,message:e.message,request:m.request});}
+  }catch(e){postMessage({type:'error',action:m.type,tab:m.tab,token:m.token,message:e.message,request:m.request});}
 };

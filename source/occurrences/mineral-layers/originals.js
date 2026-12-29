@@ -38,6 +38,33 @@ const OriginalLists=(()=>{
       return records.every(Boolean)&&records.some(entry=>entry.some((j,i)=>
         i>=2&&terms[j]?.key===key&&allowed(terms[j],o)));
     }
+    // Keep negative rows and source roles, even though the normal candidate
+    // dialog only requests positive hits. Never join across colocated rows.
+    function audit(points,b,o,key){
+      const source=db.sources[b.s],records=[];
+      const skipped={shared:0,outside:0,partial:0,extra:0};
+      if(!lookup[b.s]||!raw.names[-key-1])throw Error('Unknown source or candidate.');
+      for(const p of points.values()){
+        const members=qualifying(p,b,o);
+        if(!members.length){skipped[p.kind===3?'shared':'outside']+=p.entries.length;continue;}
+        skipped.extra+=p.entries.length-members.length;
+        if(!members.every(list)){skipped.partial+=members.length;continue;}
+        for(const r of members){
+          const [row,family,...idx]=list(r);
+          const [id,name,,,code,,,siteId]=db.rows[r.i];
+          const fields=idx.map(j=>terms[j]).filter(t=>t?.key===key&&t.field!=='Other material');
+          const counted=fields.filter(t=>allowed(t,o)).map(t=>t.field);
+          // Remove the tested term only once from each original field, even
+          // when it appears with multiple spellings. Keep full list identity.
+          const sizes=raw.depths?.[family];
+          const other=sizes?.map((n,j)=>n-Number(fields.some(t=>
+            Number(source==='MRDS'&&t.field==='Gangue')===j)));
+          records.push({id,siteId,code,name,row,family,side:p.kind===1?0:1,
+            listed:!!counted.length,fields:counted,sizes,other});
+        }
+      }
+      return {source,mineral:raw.names[-key-1],records,skipped,network:raw.network};
+    }
     function assess(points,b,o,evidence=true){
       if(!lookup[b.s])return null;
       const byKey=new Map(),checked=[0,0],total=[0,0];
@@ -114,7 +141,7 @@ const OriginalLists=(()=>{
       }).sort(rank);
       return {total,eligible,rows};
     }
-    return {names:raw.names,assess,record,scan,tagged};
+    return {names:raw.names,assess,record,scan,tagged,audit};
   }
   return {create,decode};
 })();

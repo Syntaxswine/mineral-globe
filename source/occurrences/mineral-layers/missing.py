@@ -80,6 +80,7 @@ def extract(base, root):
 
     rows = {src: {} for src in SOURCES}
     names, tokens, signatures = {}, {}, {}
+    depths = [None]  # indexed by signature, including lists without any new name
     source_counts = Counter()
 
     def add(src, code, number, fields, x=None, y=None):
@@ -106,12 +107,17 @@ def extract(base, root):
                 ids.add(tokens.setdefault(token, len(tokens)))
         # Equal ordered primary-field lists share an integer, even at different
         # coordinates. Keep that diagnostic separate from position counts.
-        if ids:
-            family = signatures.setdefault((src, tuple(signature)), len(signatures)+1)
-            rows[src][code] = [number, family, *sorted(ids)]
-            source_counts[src] += 1
-        else:
-            rows[src][code] = [number]
+        family = signatures.setdefault((src, tuple(signature)), len(signatures)+1)
+        if family == len(depths):
+            # Count a term once per role. Preserve the original lists, including
+            # order and spelling, for equality. Only MRDS has the two roles.
+            fields = [set(), set()]
+            for role, text in signature:
+                j = int(src == 'MRDS' and role == 'Gangue')
+                fields[j].update(x.strip().casefold() for x in text.split(',') if x.strip())
+            depths.append([len(f) for f in fields])
+        rows[src][code] = [number, family, *sorted(ids)]
+        source_counts[src] += bool(ids)
 
     with zipfile.ZipFile(base/'mrds.zip') as z, io.TextIOWrapper(z.open('mrds.csv'), encoding='latin1', newline='') as f:
         for i, row in enumerate(csv.DictReader(f), 2):
@@ -153,7 +159,8 @@ def extract(base, root):
             raise ValueError('Missing '+src+' records '+str(list(wanted[src].keys()-rows[src].keys())[:5]))
     print('Records with additional names / checked', {s: (source_counts[s], len(rows[s])) for s in SOURCES})
     print(len(names), 'candidate names across', sum(map(len, rows.values())), 'source records')
-    return dict(network=digest, files=files, fields=FIELDS, names=list(names), terms=list(tokens), rows=rows)
+    return dict(network=digest, files=files, fields=FIELDS, names=list(names), terms=list(tokens), rows=rows,
+                depths=depths)
 
 
 if __name__ == '__main__':

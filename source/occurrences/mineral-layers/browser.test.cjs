@@ -81,6 +81,59 @@ async function check(browser){
       assert.match(await ui('.source-votes').textContent(),/24 of 24[\s\S]+0 of 8/);
       assert.match(await ui('.template-note').textContent(),/14 distinct lists/);
       await fits();await snap(prefix+'missing-evidence');
+      await click('#openLadder');await ui('#stageMatches').waitFor();
+      assert.match(await ui('.audit-finding').innerText(),/Observation independence unresolved/);
+      assert.match(await ui('#stageMatches').textContent(),/3 \/ 3.*0 \/ 3.*\+100 pp/);
+      assert.match(await ui('#stageStrict').innerText(),/Not assessable/);
+      assert.match(await ui('#stageLocal').innerText(),/Gossan Howard/);
+      await fits();await snap(prefix+'ladder');
+      await click('#stageMatches summary');
+      await ui('#stageLocal').scrollIntoViewIfNeeded();await fits();await snap(prefix+'pairing');
+      await click('#lineageStep');
+      assert.equal(await ui('#chainSite').inputValue(),'10079992');
+      assert.match(await ui('#workChain').innerText(),/Mindat[\s\S]*MRDS 10079992[\s\S]*Wright & Raman/);
+      await fits();await snap(prefix+'lineage');
+      await ui('#chainSite').selectOption('10080124');
+      assert.doesNotMatch(await ui('#workChain').innerText(),/Mindat/);
+      assert.match(await ui('.observation').innerText(),/Microprobe/);
+      await ui('#auditMineral').selectOption({label:'Muscovite'});
+      await ui('#chainSite').waitFor();
+      assert.equal(await ui('#chainSite').inputValue(),'10080124');
+      assert.equal(await host.locator('#auditView .observation').count(),0);
+      await ui('#auditMineral').selectOption({label:'Pyrrhotite'});
+      await ui('.observation').waitFor();
+      await click('#inspectChain');await ui('#back').waitFor();await click('#back');
+      assert.equal(await ui('#chainSite').inputValue(),'10080124');
+      await click('#auditSteps');
+      await click('#auditMapTab');await fits();await snap(prefix+'ladder-map');
+      assert.match(await ui('#allSitesCount').innerText(),/24 locations/);
+      assert.match(await ui('#reviewCount').innerText(),/3 locations/);
+      await ui('#auditHighlight').selectOption('repeat');
+      assert.match(await ui('#reviewCount').innerText(),/9 locations/);
+      await ui('#auditHighlight').selectOption('shared');
+      assert.match(await ui('#reviewCount').innerText(),/24 locations/);
+      await ui('#auditHighlight').selectOption('strict');
+      assert.match(await ui('#reviewNote').innerText(),/not assessable/);
+      await ui('#auditHighlight').selectOption('matched');
+      assert.match(await ui('#reviewCount').innerText(),/7 locations/);
+      await click('#mapChain button');await ui('#chainSite').waitFor();
+      await click('#auditSteps');
+      if(!phone){
+        const csv=page.waitForEvent('download');await click('#auditCSV');
+        const dest=path.join(report,'evidence.csv');await (await csv).saveAs(dest);
+        const output=fs.readFileSync(dest,'utf8');
+        assert.match(output,/Gossan Howard Mine[^\r\n]*Microprobe analysis/);
+        assert.equal(output.split('\r\n').length,33);
+      }
+      for(const [mineral,n] of [['Cubanite',0],['Muscovite',1]]){
+        await ui('#auditMineral').selectOption({label:mineral});
+        await ui('#stageLocal').waitFor();
+        assert.equal(await host.locator('#stageLocal .observation').count(),n);
+        assert.doesNotMatch(await ui('#stageLocal').innerText(),/Gossan Howard/);
+        await fits();
+      }
+      await click('#auditBack');await ui('#sourceHits').waitFor();
+      assert.match(await ui('#heading').textContent(),/Pyrrhotite/);
       if(!phone){
         await ui('#sourcePlace').selectOption({index:1});
         await wait();await ui('#sourceHits').waitFor();

@@ -19,6 +19,41 @@ Try **Missing minerals → All results → Pyrrhotite** with the default 15 km m
 
 **Save CSV** exports one row per matching comparison, respecting the name filter. The district view includes singletons and names with no comparison. The all-results view requires the chosen minimum on each side, a nonzero difference and at least two locations listing the mineral on the higher side. In this edition the default scan compares 129 of 168 shortlisted patterns and returns 196 comparisons for 51 candidate names. A candidate can appear in several overlapping circles. Do not sum their counts. The display ranks by absolute percentage-point difference, then total supporting positions, ore positions and name. The CSV retains the sign of A minus B.
 
+### Evidence ladder
+
+Open **Missing minerals → All results → Pyrrhotite → Evidence ladder** with the default 15 km search. Change the mineral above the ladder to compare candidates within the same window. **Source lineage** traces a selected record, including records with no listing. **Map** compares the listing positions with the locations behind matched lists, repeated fields, a shared work or a reviewed observation. Gold rings count positions. The ladder counts the units named in each row. Several positions can share one list. **Save records CSV** preserves individual record IDs, list groupings, source links, reporting controls and observation status.
+
+Each step asks a separate question about the original records. The gap is the percentage listed on side A minus the percentage listed on the other side. A missing denominator gives **Not assessable**. No step provides a confidence score. These checks leave membership, rankings and the permanent layers unchanged.
+
+| Step | Counting rule | Why counts change |
+|---|---|---|
+| All records | Count each qualifying original record separately, including eligible records at one position. | Shared locations, unrelated rows, short lists and positions with incomplete coverage stay outside the comparison. |
+| Distinct lists | Count identical ordered primary fields once per side. | Equal lists can reflect similar mineralogy. Different lists can descend from a single report. |
+| Source-lineage groups | Count a first-reference group once per side if any member lists the mineral. Show mixed groups and their denominators. | A missing indexed first entry is excluded. This recount starts from records. Shared reports and reporters indicate possible dependence. A reference alone cannot attribute a mineral identification. |
+| Comparable reporting | Return to distinct lists. Match on the MRDS record grade and the total number of remaining names after hiding the candidate. Other sources use list length alone. | Exclude unknown or conflicting grades, incomplete lengths and combinations missing on one side. All eligible lists in each shared combination count, even with unequal group sizes. A second MRDS test matches grade and the two lengths separately. |
+| Locality-specific observations | Count reviewed links only when source, ID, candidate and eligible field agree. | Other records remain unresolved. This small register has positive observations only. It supplies no absence or prevalence comparison. |
+
+For reporting length, count distinct trimmed, case-folded terms in each primary field. Hide the selected name in every primary field in which it occurs. Preserve the complete ordered fields for list equality and keep the extra MRDS material field out of both tests. Repeating a term in two roles affects both role lengths. A retained gap can rest on just a few comparable lists.
+
+**Sarah Ellen.** Promising regional mineral contrast. Observation independence unresolved. Sarah Ellen-specific confirmation still missing.
+
+In this release, pyrrhotite goes from 24/24 vs 0/8 records to 14/14 vs 0/7 lists. The first-reference view has 3/3 vs 0/4 groups. Grouping by both reference and list gives 15 vs 7 combinations. The first reference is a reproducible grouping choice, never an assertion that it supplied the mineral names. All 24 A records refer to [Wright and Raman (1948)](https://pubs.usgs.gov/of/1948/0003/report.pdf#page=16), including four history mentions without a full title entry. The three matched lists per side still separate for pyrrhotite and muscovite. Cubanite separates in two of those three comparisons using its own matched records. The separate ore and gangue test has zero pairs and no verdict.
+
+[Mindat at Sarah Ellen](https://www.mindat.org/loc-103420.html) cites [MRDS 10079992](https://mrdata.usgs.gov/mrds/show-mrds.php?dep_id=10079992) for the three names. The survey section describes the workings. The source chain adds no independent sample. The reviewed register in ladder.js links pyrrhotite to [Gossan Howard microprobe data](https://pubs.usgs.gov/of/1978/1068/report.pdf#page=71), [the Betty Baker exposure](https://pubs.usgs.gov/of/1978/1068/report.pdf#page=101) and [Cranberry dump material](https://pubs.usgs.gov/bul/0455/report.pdf#page=128). A [guidebook account of muscovite dating at Iron Ridge](https://pubs.usgs.gov/of/1978/1068/report.pdf#page=68) is labelled as a secondary attribution. Do not transfer evidence across mines, catalogue aliases or mineral names. For additions, verify the named locality, mineral, field, evidence type and page before adding the exact record key and testing the exclusions.
+
+### Reference data
+
+The bundled lineage.json.gz covers the 60,296 public MRDS IDs in the current network. Its compact record grades come from the same archive as the mineral lists. The reference and reporter tables join only on the 59,901 IDs with matching coordinates in the detailed archive. Of these, 49,904 have an indexed first reference. Other sources have no comparable report index here. The browser inflates these tables on demand in the existing worker.
+
+Use the [USGS MRDS archives](https://mrdata.usgs.gov/mrds/) or the [Penn State mirror](https://www.datacommons.psu.edu/download/canary/canary-downloads/other-minerals/mineral-resource-online-spatial-data-usgs/mineral-resource-occurrences/mineral-resources-data-system-mrds/). The detailed file is rdbms-tab-all.zip, SHA-256 `5ae9a451d862a7c4d0ef87b76751c9f3a74a025fd5e9fae3c469fbd0e6dd2b8d`. Reference.txt line 1 gives the first citation. Retain identifiable dated first entries and citations shared across records. Match complete normalized citation text before shortening display labels, with the reviewed title variants in lineage.py. Variant spellings can split one work. Generic citations can combine several. Reporter.txt uses original R rows only. The month is an entry date. The [USGS record grade](https://data.usgs.gov/datacatalog/data/USGS%3A5d712a5ae4b0c4f70cfd4e54) concerns completeness.
+
+When the public network changes, refresh **both** indexes against the same built page. After running missing.py below, run these from source/occurrences, giving the full archive path as the second argument. Rebuild the public page and offline hashes, then run the checks below. Keep raw archives outside Git.
+
+~~~sh
+python mineral-layers/lineage.py mrds.zip rdbms-tab-all.zip --write
+python mineral-layers/lineage.py mrds.zip rdbms-tab-all.zip
+~~~
+
 ### Reading the evidence
 
 - These are candidates for review. A listing does not establish abundance, production, a common origin or the cause of a pattern. A zero is an unlisted term within the checked population. The ranking is descriptive and examines many names.
