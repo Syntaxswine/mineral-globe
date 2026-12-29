@@ -163,6 +163,55 @@ async function check(browser){
       await click('#reset');await wait();
     };
     await missing(false);
+    const checkNotes=async phone=>{
+      const prefix=phone?'phone-':'';
+      const fits=async name=>{
+        await snap(prefix+name);
+        assert.ok(await ui('#content').evaluate(el=>el.scrollWidth<=el.clientWidth+1),name);
+      };
+      await click('#missing');await click('#findNotes');
+      await ui('#surveyCount').waitFor({timeout:60000});
+      await fits('survey');
+      assert.match(await ui('#surveyCount').innerText(),/71 record–mineral pairs.*63 records.*52 comparisons/);
+      assert.match(await ui('#surveyRepeats').innerText(),/40 of 71 pairs/);
+      await ui('#surveyField').selectOption('both');
+      assert.match(await ui('#surveyCount').innerText(),/145 record/);
+      await ui('#surveyField').selectOption('all');
+      assert.match(await ui('#surveyCount').innerText(),/161 record/);
+      if(!phone){
+        const csv=page.waitForEvent('download');await click('#saveSurvey');
+        const dest=path.join(report,'survey.csv');await (await csv).saveAs(dest);
+        assert.equal(fs.readFileSync(dest,'utf8').split('\r\n').length,162);
+        await click('#surveyCurrent');await ui('#surveyCount').waitFor();
+        await click('#surveyFull');await ui('#surveyField').waitFor();
+      }else await ui('#surveyField').selectOption('geo');
+      await ui('#query').fill('Wackwitz');
+      await ui('.survey-row select').selectOption('1');await click('[data-survey]:has-text("Jamesonite")');
+      await ui('#note10097560').waitFor();await fits('wackwitz');
+      assert.match(await ui('#auditView').innerText(),/Polished sections/);
+      await click('[data-test="stability"]');await click('#dropQuestion');await fits('stability');
+      assert.match(await ui('#fitResult').innerText(),/0\.29°/);
+      assert.match(await ui('#testCount').innerText(),/4 locations omitted/);
+      await click('[data-test="notes"]');await click('#note10097560');
+      assert.match(await ui('#testNumbers .test-stat:last-child').innerText(),/0 \/ 5\s*1 \/ 6/);
+      await click('#auditBack');await click('#studyLink');
+      await click('[data-case="1"]');await ui('#workFilter').waitFor();
+      await ui('#workFilter').selectOption('strictAnalogy');await fits('dependence');
+      assert.match(await ui('#testMembers').innerText(),/6 group records/);
+      await ui('#workFilter').selectOption('445');await click('#onlyWork');
+      assert.match(await ui('#testCount').innerText(),/74 \/ 109 records/);
+      await click('#auditBack');await click('[data-case="2"]');await ui('#mergeWork').waitFor();
+      await click('#mergeWork');
+      assert.match(await ui('#testNumbers .test-stat:last-child').innerText(),/12 \/ 17\s*8 \/ 12/);
+      await click('#auditBack');await click('[data-case="4"]');await ui('.repeat-group').waitFor();
+      await click('.repeat-group:has-text("3,816") button');
+      assert.match(await ui('#testNow').innerText(),/11\/12 vs 1\/23/);
+      await fits('kennedy');
+      await click('#resetTest');
+      assert.match(await ui('#testNow').innerText(),/2\/12 vs 1\/23/);
+      await click('#close');await click('#reset');await wait();
+    };
+    await checkNotes(false);
     const scales=async name=>{
       const r=await ui('#radius').inputValue();
       await click('#radii');await ui('#scaleMap').waitFor();
@@ -298,7 +347,7 @@ async function check(browser){
     await page.locator('#fold[aria-expanded="false"]').waitFor();
     await page.locator('#fold').click();
     await page.locator('#fold[aria-expanded="true"]').waitFor();
-    await open();await snap('phone');await missing(true);await common('phone-core');
+    await open();await snap('phone');await missing(true);await checkNotes(true);await common('phone-core');
     await scales('phone-radii');await click('#stripChart button:nth-child(7)');
     await snap('phone-strip');await click('#closeScales');
     await project();await snap('phone-globe');

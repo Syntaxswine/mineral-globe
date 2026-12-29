@@ -8,6 +8,8 @@
 !/source/occurrences/mineral-layers/missing.json.gz
 !/source/occurrences/mineral-layers/lineage.py
 !/source/occurrences/mineral-layers/lineage.json.gz
+!/source/occurrences/mineral-layers/notes.py
+!/source/occurrences/mineral-layers/notes.json.gz
 !/source/occurrences/mineral-layers/*.cjs
 !/source/occurrences/mineral-layers/*.css
 !/source/occurrences/mineral-layers/*.html

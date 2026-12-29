@@ -1,4 +1,7 @@
-let db,selection,analysis,byPosition,district,originals,lineage;
+let db,selection,analysis,byPosition,district,originals,lineage,notes;
+function readNotes(){
+  return notes??=OriginalLists.decode(notesPayload).then(raw=>FieldNotes.create(raw,originals.network));
+}
 const E=Minerals;
 const titleOf=raw=>raw[1] && raw[1].toLowerCase()!=='unknown'?raw[1]:db.sources[raw[3]]+' '+raw[4];
 async function init(data){
@@ -85,9 +88,15 @@ self.onmessage=async ({data:m})=>{
     else if(m.type==='ladder'){
       const b=analysis.lists[m.tab][m.index];
       const input=originals.audit(district,b,selection.o,m.key);
-      if(input.source==='MRDS')lineage??=OriginalLists.decode(lineagePayload);
+      if(input.source==='MRDS'){
+        lineage??=OriginalLists.decode(lineagePayload);
+        (await readNotes()).attach(input);
+      }
       const result=EvidenceLadder.build(input,await lineage);
       postMessage({type:'ladder',request:m.request,token:m.token,result});
+    }else if(m.type==='survey'){
+      const current=m.all?null:{selection,lists:analysis.lists};
+      postMessage({type:'survey',request:m.request,all:m.all,...(await readNotes()).survey(E,db,originals,current)});
     }else if(m.type==='missing'){
       postMessage({type:'missing',request:m.request,...originals.scan(E,selection,analysis.lists)});
     }

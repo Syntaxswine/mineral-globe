@@ -119,20 +119,22 @@ const OriginalLists=(()=>{
     }
     // Each result is a separate comparison. Overlapping windows are not
     // pooled, and repeat appearances never increase a contrast score.
-    function scan(engine,selection,lists){
+    function scan(engine,selection,lists,notes){
       const best=new Map();
       const o=selection.o;
       let eligible=0,total=0;
       for(const [tab,results] of Object.entries(lists))for(const [index,b] of results.entries()){
         total++;
         if(!lookup[b.s])continue;
-        const score=assess(engine.districtPoints(db,selection,b,o.radius),b,o,false);
+        const points=engine.districtPoints(db,selection,b,o.radius);
+        const score=assess(points,b,o,false);
         if(Math.min(...score.checked)<o.minimum)continue;
         eligible++;
         for(const r of score.rows){
           if(!r.gap||r.n[r.gap>0?0:1]<2)continue;
           if(!best.has(r.key))best.set(r.key,[]);
-          best.get(r.key).push({...r,checked:score.checked,tab,index});
+          const comments=notes&&db.sources[b.s]==='MRDS'?notes.search(audit(points,b,o,r.key)):undefined;
+          best.get(r.key).push({...r,checked:score.checked,tab,index,comments});
         }
       }
       const rows=Array.from(best.values(),matches=>{
@@ -141,7 +143,7 @@ const OriginalLists=(()=>{
       }).sort(rank);
       return {total,eligible,rows};
     }
-    return {names:raw.names,assess,record,scan,tagged,audit};
+    return {names:raw.names,network:raw.network,assess,record,scan,tagged,audit};
   }
   return {create,decode};
 })();

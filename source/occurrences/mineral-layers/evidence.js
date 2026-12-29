@@ -165,7 +165,12 @@ function saveLadder(a,right){
     'Site longitude','Site latitude','Listed','Eligible fields','Distinct list ID','Same list on side','Original reporter',
     'Reporter month','First reference','Other indexed works','Catalogue citing this record','Grade','Other names',
     'Comparable list','Other ore','Other gangue','Separate counts comparable','Locality evidence','Reference link',
-    'Group A','Comparison group','Scope','Roles','Strict names']];
+    'Group A','Comparison group','Scope','Roles','Strict names','Match including first work','Location flag',
+    'Location reference','Approximate coordinate flag','PP 445','Analogous to','Comparison source','Note coverage',
+    'Reading','Interpretation','Note source','Note excerpts','Trial exclusion','Trial dependency','Consolidate Boric',
+    'Trial split match','Trial first work match','Test mention as positive']];
+  const scenario=a.scenario||Sensitivity.fresh(),test=Sensitivity.calculate(EvidenceLadder,a,scenario);
+  const trial=new Map(test.after.records.map(r=>[r.code,r]));
   const sites=new Map(detail.sites.map(p=>[p.id,p]));
   for(const r of a.records){
     const site=sites.get(r.id);
@@ -176,7 +181,11 @@ function saveLadder(a,right){
       r.other?r.other[0]+r.other[1]:'',r.key?r.keyMatch:'Unknown',...(a.separate?
         [r.other?.[0],r.other?.[1],r.strict?r.strictMatch:'Unknown']:['','','']),
       r.observation?.kind||'Unresolved',r.observation?.url,idsToName(b.A),b.type==='boundary'?groupB(b):'Other eligible locations',
-      opts.scope,opts.role,opts.strict]);
+      opts.scope,opts.role,opts.strict,r.jointMatch,r.location?.label,r.location?.url,r.approximate,r.paper,
+      r.analogy?.label,r.analogy?.url,coverageLabel(r.coverage),r.reading?.kind,r.reading?.label,r.reading?.url,
+      r.notes?.map(([kind,line,excerpt])=>kind+' '+line+' · '+excerpt).join(' | '),test.reason(r),
+      test.work?(scenario.only?'Only ':'Omit ')+test.work.label:'',scenario.merge,
+      trial.get(r.code)?.strictMatch,trial.get(r.code)?.jointMatch,test.applied.has(r.code)]);
   }
   exportMineralTable(table,'evidence-'+a.mineral.replace(/[^\p{L}\p{N}]+/gu,'-')+'-'+opts.radius+'km.csv');
 }
@@ -225,8 +234,9 @@ function evidenceMapPanel(right){
 }
 function evidenceView(a,back,mode,selected,top=0){
   const map=mode==='map',lineage=mode===true;
+  const scenario=['stability','dependence','notes'].includes(mode);
   const b=current(),right=b.type==='boundary'?'B':'Other';
-  const controls='<div class="audit-nav"><button id="auditBack" class="plain small">← Mineral evidence</button>'+
+  const controls='<div class="audit-nav"><button id="auditBack" class="plain small">← Back</button>'+
     '<button id="auditCSV" class="small">Save records CSV</button></div>';
   const choices=detail.missing.rows.map(r=>'<option value="'+r.key+'" '+
     (a.mineral===mineralName(r.key)?'selected':'')+'>'+esc(mineralName(r.key))+'</option>').join('');
@@ -237,7 +247,9 @@ function evidenceView(a,back,mode,selected,top=0){
     '<div class="seg"><button id="auditSteps" aria-pressed="'+!mode+'">Evidence ladder</button>'+
     '<button id="auditTrail" aria-pressed="'+lineage+'">Source lineage</button>'+
     '<button id="auditMapTab" aria-pressed="'+map+'">Map</button></div>'+
-    (map?evidenceMapPanel(right):lineage?sourceTrail(a,selected,right):auditSummary(a,right))+
+    '<div class="seg audit-tests">'+[['stability','Spatial stability'],['dependence','Dependence'],['notes','Geological notes']].map(
+      ([id,label])=>'<button data-test="'+id+'" aria-pressed="'+(mode===id)+'">'+label+'</button>').join('')+'</div>'+
+    (scenario?'<div id="testPanel"></div>':map?evidenceMapPanel(right):lineage?sourceTrail(a,selected,right):auditSummary(a,right))+
     '<details><summary>Comparison groups and method</summary>'+comparisonHeading(b)+
     '<p>The location map counts each position once. This review starts with its qualifying source records, including co-located entries. '+
     'The list check uses complete original fields in order. First references use the first bibliographic entry as filed, including reviewed spelling variants. '+
@@ -249,6 +261,8 @@ function evidenceView(a,back,mode,selected,top=0){
   $('auditSteps').onclick=()=>render(false,selected);
   $('auditTrail').onclick=()=>render(true,selected);
   $('auditMapTab').onclick=()=>render('map',selected);
+  for(const el of $$('[data-test]'))el.onclick=()=>render(el.dataset.test,selected);
+  if(scenario)showTest(a,mode,right,selected,code=>render(true,code));
   if(map)evidenceMaps(a,code=>render(true,code));
   if($('lineageStep'))$('lineageStep').onclick=()=>render(true,selected);
   if($('chainSite'))$('chainSite').onchange=e=>render(true,e.target.value);

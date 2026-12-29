@@ -47,12 +47,45 @@ The bundled lineage.json.gz covers the 60,296 public MRDS IDs in the current net
 
 Use the [USGS MRDS archives](https://mrdata.usgs.gov/mrds/) or the [Penn State mirror](https://www.datacommons.psu.edu/download/canary/canary-downloads/other-minerals/mineral-resource-online-spatial-data-usgs/mineral-resource-occurrences/mineral-resources-data-system-mrds/). The detailed file is rdbms-tab-all.zip, SHA-256 `5ae9a451d862a7c4d0ef87b76751c9f3a74a025fd5e9fae3c469fbd0e6dd2b8d`. Reference.txt line 1 gives the first citation. Retain identifiable dated first entries and citations shared across records. Match complete normalized citation text before shortening display labels, with the reviewed title variants in lineage.py. Variant spellings can split one work. Generic citations can combine several. Reporter.txt uses original R rows only. The month is an entry date. The [USGS record grade](https://data.usgs.gov/datacatalog/data/USGS%3A5d712a5ae4b0c4f70cfd4e54) concerns completeness.
 
-When the public network changes, refresh **both** indexes against the same built page. After running missing.py below, run these from source/occurrences, giving the full archive path as the second argument. Rebuild the public page and offline hashes, then run the checks below. Keep raw archives outside Git.
+When the public network changes, refresh the three indexes against the same built page. After running missing.py below, run these from source/occurrences, giving the full archive path as the second argument. Rebuild the public page and offline hashes, then run the checks below. Keep raw archives outside Git.
 
 ~~~sh
 python mineral-layers/lineage.py mrds.zip rdbms-tab-all.zip --write
 python mineral-layers/lineage.py mrds.zip rdbms-tab-all.zip
+python mineral-layers/notes.py mrds.zip rdbms-tab-all.zip --write
+python mineral-layers/notes.py mrds.zip rdbms-tab-all.zip
 ~~~
+
+### Search geological notes
+
+Open **Missing minerals → Search geological notes**. Use **Current filters** or run five searches on demand in the local worker. The latter combines the defaults, all records with broad names, nearby lists with two minerals at 35 km, a minimum of three locations at 5 km, and ore only at 35 km. Candidate selection and ranking still use the original structured fields. The survey examines each candidate in its own comparison. Names that never qualified for a comparison remain outside this search.
+
+In the 184-layer edition, the five searches return 2,189 overlapping comparisons. Of these, 983 use MRDS, 955 have at least one Geology comment and all 983 have a Geology or Deposit comment. The other 1,206 comparisons (MED, Tasmania and Victoria) lack comparable notes here. Of 8,172 distinct MRDS records, 8,126 match the detailed archive by ID and coordinates within 0.00001° per axis. There are 3,254 with Geology comments. These coverage numbers differ from the numbers of mentions.
+
+| Fields | Record and mineral pairs | Records | Minerals | Comparisons touched |
+|---|---:|---:|---:|---:|
+| Geology | 71 | 63 | 15 | 52 |
+| Geology and Deposit | 145 | 132 | 18 | 104 |
+| All comments | 161 | 148 | 24 | 117 |
+
+Counts are cumulative. Match case-insensitive whole terms, including components of hyphenated descriptions. Compare with both comma-separated ore and gangue fields even in ore-only mode. Three of the 161 pairs occur in Other material. The displayed excerpt surrounds the first match per comment line. Negation, qualifiers, historical names, host rocks and neighboring properties require context. Most mentions are unreviewed. The readings in notes.js are keyed to one record and mineral. A positive trial never adds a permanent layer or changes a record.
+
+**Repeated wording.** Within a field and mineral, compare a window of nine case-folded words with punctuation removed, normally four words on each side of the first match. Shift the window at a line boundary. Shorter lines skip this test. Separately compare the complete original comment text including whitespace. Require two different records. In Geology, 40 of 71 pairs share a window and 14 share a complete comment. These counts can overlap. Repetition flags a possible documentary relationship. It cannot establish how many field observations were made.
+
+### Sensitivity tests
+
+Open a candidate or **Missing minerals → Case studies**. All three test panels share a reversible state for that mineral. A new comparison starts fresh. The original ladder and maps stay unchanged. Save the records CSV to retain selections, sources, excerpts and reasons for exclusion.
+
+- **Spatial stability** reruns the original geometric tests on the retained positions at the same center, scale and group definitions. Omitting a position removes all co-located records. Only locations in the comparison are selectable. Flags cover explicit MRDS approximate point references and a limited review of [Chapman and Foster, table 1](https://pubs.usgs.gov/pp/0625d/report.pdf#page=10). A question mark concerns locality. Applying a mine-name flag to other entries is an optional sensitivity test. Unflagged positions can also have errors.
+- **Dependence** removes or isolates records sharing a work, reporter, list or passage. Each trial rebuilds comparable groups. The stricter comparison requires matching completeness grade, separate counts of other ore and gangue names, and the same first reference. A distinct list counts once on each side if it has a qualifying record. An unknown reference cannot supply a match. No matched denominator means the test is unassessable. The geometry responds only to spatial omissions.
+- **Geological notes** tests a mention as positive on its own record while holding the retained memberships, list signatures, lengths and matching strata fixed. A position or matched list counts once. Reviews that explicitly identify absence or a different property are blocked from positive trials. Other excerpts still need manual review. None of the tests measures confidence or geological absence.
+
+**Examples from this release**
+
+- Cunningham, Alaska. Omitting four positions associated with [Harris and Brown](https://pubs.usgs.gov/pp/0625d/report.pdf#page=12) and [Cleary Hill](https://pubs.usgs.gov/pp/0625d/report.pdf#page=13) turns the band by 0.29°. The same-first-work test changes from 1/6 vs 0/6 to 0/5 vs 0/6. Testing the [Wackwitz jamesonite description](https://dggs.alaska.gov/webpubs/mirl/of/text/mirl_of80_08.pdf#page=27) gives 0/5 vs 1/6. The nearby Bellows Creek trench names both jamesonite and boulangerite. It remains outside this matched set.
+- Constitution, Idaho. [Table 23, p. 69](https://pubs.usgs.gov/pp/0445/report.pdf#page=76) and [p. 71](https://pubs.usgs.gov/pp/0445/report.pdf#page=78) compare several mineral descriptions to other mines. Removing the six reviewed records in the original split-field match changes ankerite listings from 8/17 vs 2/16 to 2/11 vs 1/15. The same-first-work comparison then has no denominator. The broader paper filter uses explicit Idaho PP 445 references in the compact archive.
+- Esperanza, Chile. Folding two checked variants of Boric, Díaz and Maksaev (1984) into one citation gives 12/17 vs 8/12. Nicolasa has one variant and 3/10 vs 4/8. Common documentation limits interpretation of both.
+- Kennedy Mine, California. Ten records in the survey have the identical 3,816-character Geology comment naming ankerite. Nine are on side A of this line. Counting all nine as positives moves 2/12 vs 1/23 to 11/12 vs 1/23. This illustrates the risk of treating repeated prose as local evidence.
 
 ### Reading the evidence
 
@@ -150,6 +183,7 @@ From source/occurrences, the following checks use the public data in a clean che
 ~~~sh
 node build.cjs --layers-preview
 node mineral-layers/engine.test.cjs --compare-preview
+node mineral-layers/notes.test.cjs
 node atlas_parts.cjs --offline
 ~~~
 

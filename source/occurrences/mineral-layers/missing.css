@@ -1,5 +1,55 @@
 #missing{color:var(--a);border-color:#35645f;background:#13302f}
 #missing:hover{background:#1c4440}
+.notes-entry,.test-tools,.test-check,.survey-row{display:flex;align-items:center;gap:9px}
+.notes-entry,.test-tools{justify-content:space-between;flex-wrap:wrap;margin:10px 0}
+#findNotes{color:var(--a);background:#13302f;border-color:#35645f}
+.case-row,.survey-row button{display:block;text-align:left;width:100%;white-space:normal;padding:12px;margin:5px 0;overflow-wrap:anywhere}
+.case-row small,.survey-row small{display:block;font-size:12px;color:var(--sub);margin-top:3px}
+.case-row strong,.survey-row strong{font-size:14px}
+.survey-row select{width:40%;flex-shrink:0}
+#surveyCount{color:var(--a);margin:12px 0 4px}
+#surveyCoverage{margin-top:9px}
+#surveyRows{max-height:34dvh;margin:4px 0 10px}
+#testNow{display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:3px 12px;padding:9px 12px 3px;background:#0a1720;border-radius:8px;align-items:center}
+#testNow b{color:var(--a)}
+#testNow span:nth-child(3n){text-align:right}
+#seeCounts{grid-column:1/-1;justify-self:start}
+.repeat-group{margin:10px 0;padding:10px;background:#23303c;border-radius:8px}
+.repeat-group button{margin-top:6px}
+#auditView p.repeat-summary,p.repeat-summary{color:#ffda8e;margin:6px 0}
+#testPanel .test-note>.audit-text{display:flex;padding:0}
+#testPanel .test-note>b{display:inline}
+.test-summary{border:1px solid var(--edge);border-radius:10px;margin:12px 0;overflow:hidden}
+.test-stat{display:grid;grid-template-columns:minmax(0,1fr) 16% 16% 22%;text-align:right;padding:5px 10px;align-items:center;gap:5px}
+.test-stat span:first-child{text-align:left}
+.test-label,.test-original{color:var(--sub);background:#101923}
+.test-label{font-size:12px;text-transform:uppercase;letter-spacing:.05em}
+.test-original{border-top:1px solid var(--edge)}
+.test-hyp,.test-note strong{color:#ffda8e}
+#auditView .audit-tests{margin:4px 0 12px}
+.test-check{cursor:pointer;padding:6px 0}
+.test-check input{margin:0;flex-shrink:0;width:16px;height:16px}
+#testPanel .audit-text,.test-tools button{white-space:normal;text-align:left}
+.test-scroll{max-height:24dvh;overflow:auto}
+.test-note,.test-location{border-top:1px solid var(--edge);padding:8px 2px}
+.test-note small{display:block;color:var(--sub)}
+.test-note{margin-top:9px}
+#testPanel .seg{margin-top:7px}
+#testPanel .audit-maps canvas{margin:0}
+#testPanel .audit-maps span{font-size:12px;color:var(--a)}
+#testPanel .audit-maps b{min-height:2.8em;display:flex;align-items:end;justify-content:center}
+@media(max-width:600px){
+  #testNow{font-size:12px;padding:6px;gap:3px 7px}
+  #testNow span:nth-child(3n){max-width:75px}
+  .test-tools{gap:3px}
+  .test-stat{font-size:12px;padding:5px 6px;gap:4px;grid-template-columns:minmax(0,1fr) 18% 18% 22%}
+  .test-label{font-size:10px}
+  .survey-row{flex-wrap:wrap;gap:0}
+  .survey-row select{width:100%;margin:0 0 8px}
+  .notes-entry{gap:4px}
+  .notes-entry button{font-size:12px;padding:0 5px}
+  .audit-actions button{min-width:0}
+}
 .bottom>.row{flex-shrink:0}
 .source-tabs{margin-bottom:14px}
 .missing-groups{margin:4px 0 10px;line-height:1.6;font-size:13px;overflow-wrap:anywhere}

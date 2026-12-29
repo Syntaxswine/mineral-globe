@@ -423,6 +423,7 @@ function setup(){
 function loaded(m){
   if(m.request!=null&&m.request!==request)return;
   if(m.type==='ready'){meta=m.meta;setup();}
+  if(m.type==='survey'||m.action==='survey'){finishSurvey(m);return;}
   if(m.type==='ladder'||m.action==='ladder'){finishLadder(m);return;}
   if(m.type==='missing'||m.action==='missing'){
     analysis.missing=m;
@@ -444,10 +445,11 @@ function loaded(m){
   if(m.type==='analysis'){
     analysis=m;layerCounts=m.counts;
     renderList();
+    if(selectCase(m.request))return;
     if(isWorld||!current())world();else select(tab,index);
   }
   if(m.type==='detail'&&m.index===index&&m.tab===tab&&!isWorld){
-    district(m);finishMissingSelection();
+    district(m);finishMissingSelection();finishCase(m.request);
   }
   if(m.type==='records')records(m);
 }

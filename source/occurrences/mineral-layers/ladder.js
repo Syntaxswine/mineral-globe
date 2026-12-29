@@ -40,6 +40,15 @@ const EvidenceLadder=(()=>{
     const gap=total.every(Boolean)?100*(listed[0]/total[0]-listed[1]/total[1]):null;
     return {total,listed,gap};
   }
+  // Require a counterpart in the same grade, field lengths AND first work.
+  // One eligible list still counts once per side, even with several links.
+  function joint(records){
+    const key=r=>r.strictMatch&&r.first?r.strict+'|'+r.first:'';
+    const sides=[0,1].map(i=>records.filter(r=>r.side===i));
+    const keys=sides.map(rows=>new Set(rows.map(key).filter(Boolean)));
+    for(const r of records)r.jointMatch=keys[1-r.side].has(key(r));
+    return tally(sides.map(rows=>group(rows.filter(r=>r.jointMatch),r=>r.family).map(g=>({listed:some(g)}))));
+  }
   function build(input,archive){
     const {source,mineral,skipped}=input,us=source==='MRDS';
     if(us&&archive?.network!==input.network)throw Error('The reference index belongs to another edition.');
@@ -104,9 +113,21 @@ const EvidenceLadder=(()=>{
     // a prevalence denominator, an observation of absence or a contrast.
     const local={total:observed.map(s=>s.length),unknown:sides.map((s,i)=>s.length-observed[i].length),gap:null};
     const isSarah=us&&reviewed.includes(mineral)&&sides.every((s,i)=>s.map(r=>r.code).sort().join(' ')===caseIDs[i]);
-    return {source,mineral,records,skipped,positions,raw,lists,sources,works,shared,reporters,
-      matched:match('key'),separate:us?match('strict'):null,local,isSarah};
+    const matched=match('key'),separate=us?match('strict'):null;
+    return {source,mineral,network:input.network,records,skipped,positions,raw,lists,sources,works,shared,reporters,
+      matched,separate,joint:us?joint(records):null,local,isSarah};
   }
-  return {build};
+  // The worker has already resolved references. Reuse its small, district-only
+  // subset and recompute families and common strata after every exclusion.
+  function recount(a,records,merge=false){
+    const archive={network:a.network,rows:{},reporters:{},works:{...a.works}};
+    const fold=id=>merge&&id===9474?235:id;
+    for(const r of records){
+      archive.rows[r.code]=[r.grade,fold(r.first),r.reporter,r.month,r.mention,...new Set(r.refs.map(fold))];
+      archive.reporters[r.reporter]=r.author;
+    }
+    return build({...a,records},archive);
+  }
+  return {build,recount};
 })();
 if(typeof module!=='undefined')module.exports=EvidenceLadder;

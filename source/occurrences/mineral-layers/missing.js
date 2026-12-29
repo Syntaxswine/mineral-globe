@@ -3,7 +3,8 @@
 function mineralName(key){return key<0?meta.missingNames[-key-1]:meta.labels[key];}
 function lensLabel(key){return mineralName(key)+(key<0?' · source only':'');}
 function missingMethod(){
-  return '<h3>Missing minerals</h3><p>The original-list check covers USGS MRDS ore and gangue, MED leaf locality lists, VMS column 41, both USGS copper mineral lists, Tasmanian gangue and Victorian associated minerals. It matches individual terms to the archived MED mineral table, excluding bare elements and known layer names and aliases. Unrecognised names and records outside the association network are not counted. The additional MRDS material field is shown for reference only.</p>'+
+  return '<h3>Missing minerals</h3><p>Search geological notes checks exact candidate names in coordinate-matched USGS MRDS comments. The five-search survey covers the default view, all records with broad names, two-mineral neighbors at 35 km, three-location minimum at 5 km and ore at 35 km. Overlapping comparisons share records. The survey checks only names already proposed by the original-list scan. An excerpt can refer to a different deposit, host or uncertain identification.</p>'+
+    '<p>The original-list check covers USGS MRDS ore and gangue, MED leaf locality lists, VMS column 41, both USGS copper mineral lists, Tasmanian gangue and Victorian associated minerals. It matches individual terms to the archived MED mineral table, excluding bare elements and known layer names and aliases. Unrecognised names and records outside the association network are not counted. The additional MRDS material field is shown for reference only.</p>'+
     '<p>Each position counts once, using only the individual records that qualify it for that group. Shared locations and incomplete lists do not vote. For lines and bands the comparison is with other eligible locations in the same circle and source. Differences are absolute percentage point gaps. All results requires the selected minimum on each side and at least two locations on the higher side. Each name shows its largest gap first. Results overlap, so their counts are never summed. A zero means no qualifying listing. Source practices can create a split.</p>';
 }
 function originalFields(row){
@@ -59,7 +60,10 @@ function missingList(all,query='',top=0){
   const nav='<div class="seg source-tabs"><button id="localMissing" aria-pressed="'+!all+'" '+
     (isWorld||!b?'disabled':'')+'>This district</button><button id="allMissing" aria-pressed="'+all+'">All results</button></div>';
   const open=html=>{
-    openDialog('Missing minerals',nav+html);
+    openDialog('Missing minerals',nav+(meta.originalError?'':'<div class="notes-entry"><button id="findNotes">Search geological notes ›</button>'+
+      '<button id="openCases" class="audit-text">Case studies ›</button></div>')+html);
+    if($('findNotes'))$('findNotes').onclick=()=>surveyView(true);
+    if($('openCases'))$('openCases').onclick=caseStudies;
     $('localMissing').onclick=()=>missingList(false);
     $('allMissing').onclick=()=>missingList(true);
   };
@@ -146,6 +150,8 @@ function showEvidence(state,i,scroll=0){
     '<button id="mapMissing" class="primary">Show '+fmt(tagged.size)+' '+plural(tagged.size,'location')+' on map</button></div></div>'+
     '<div class="audit-actions"><button id="openLadder">Evidence ladder <span>›</span></button>'+
     '<button id="openLineage">Source lineage <span>›</span></button></div>'+
+    '<div class="audit-actions"><button id="openStability">Spatial stability</button><button id="openDependence">Dependence</button>'+
+    '<button id="openNarrative">Geological notes</button></div>'+
     (repeat?'<p class="source-foot template-note">'+esc(repeat)+' Repeated lists can reflect reporting practices.</p>':'')+
     '<p class="source-foot">Gold rings mark source listings. A zero means no qualifying report.'+
       (clipped?' Hatching marks the distance limit.':'')+' These records alone cannot establish a geological cause.</p>'+
@@ -169,6 +175,9 @@ function showEvidence(state,i,scroll=0){
   }
   $('openLadder').onclick=()=>review(false);
   $('openLineage').onclick=()=>review(true);
+  $('openStability').onclick=()=>review('stability');
+  $('openDependence').onclick=()=>review('dependence');
+  $('openNarrative').onclick=()=>review('notes');
   hits.onclick=e=>{
     const hit=e.target.closest('[data-original]');if(!hit)return;
     const top=hits.scrollTop;
