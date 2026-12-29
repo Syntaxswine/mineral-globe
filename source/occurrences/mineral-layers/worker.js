@@ -1,3 +1,4 @@
+let aligner,alignmentGrid,alignmentAudit;
 let db,selection,analysis,byPosition,district,originals,lineage,notes;
 function readNotes(){
   return notes??=OriginalLists.decode(notesPayload).then(raw=>FieldNotes.create(raw,originals.network));
@@ -94,6 +95,20 @@ self.onmessage=async ({data:m})=>{
       }
       const result=EvidenceLadder.build(input,await lineage);
       postMessage({type:'ladder',request:m.request,token:m.token,result});
+    }else if(m.type==='align'){
+      aligner??=AlignmentSearch.create(E,VisualEvidence,FieldNotes,db,originals,await readNotes());
+      const {history,settings,token}=m;
+      const result=history?(alignmentAudit??=aligner.audit()):
+        (alignmentGrid=aligner.coverage(aligner.grid(settings)));
+      // Keep support identities in the worker until a result is opened.
+      const rows=result.rows.map(({ids,records,eligible,traces,...r})=>({...r,traced:traces.length}));
+      postMessage({type:'align',token,history,...result,rows});
+    }else if(m.type==='aligned'){
+      const {history,index,token}=m;
+      const result=history?alignmentAudit:alignmentGrid,r=result.rows[index];
+      if(r.box!==m.box||r.key!==m.key)throw Error('This result has changed. Run the search again.');
+      if(db.sources[r.s]==='MRDS')lineage??=OriginalLists.decode(lineagePayload);
+      postMessage({type:'aligned',token,...aligner.detail(r,result.settings,await lineage)});
     }else if(m.type==='visual'){
       postMessage({type:'visual',...VisualEvidence.survey(E,db,originals,await readNotes(),FieldNotes.searchPresets())});
     }else if(m.type==='survey'){

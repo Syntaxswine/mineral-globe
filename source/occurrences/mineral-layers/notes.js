@@ -114,7 +114,14 @@ const FieldNotes=(()=>{
         a.mineral.localeCompare(b.mineral)||a.name.localeCompare(b.name));
       return {...stats,found:undefined,rows,presets};
     }
-    return {attach,search,survey};
+    function tracedPairs(){
+      const pairs=[];
+      for(const [code,entries] of Object.entries(raw.passages))for(const [name,passages] of Object.entries(entries)){
+        if(passages.some(p=>p.reviewed&&p.lineage==='Traced observation'))pairs.push([code,name]);
+      }
+      return pairs;
+    }
+    return {attach,search,survey,tracedPairs};
   }
   function searchPresets(){
     return [{},{scope:'all',strict:false},{against:'neighbors',k:2,radius:35},

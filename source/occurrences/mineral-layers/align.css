@@ -1,0 +1,60 @@
+#align{width:100%;margin-top:9px;min-height:32px;background:#143033;border-color:#315653;color:var(--a);justify-content:flex-start}
+#align span{margin-left:auto;font-size:11px;color:#abd2cf;white-space:normal}
+#align:hover,.al-row:hover{background:#1b353e}
+#dialog:has(#alBrowser,#alDetail){width:min(750px,95vw);max-height:92dvh}
+#alBrowser,#alDetail{overflow-wrap:anywhere}
+#alBrowser p,#alDetail p{margin:7px 0}
+#alOptions{border-radius:9px;border:1px solid var(--edge);padding:4px 11px;background:#0d171f}
+#alOptions summary{margin:0;display:block;padding:4px 0;color:#b3dcd7}
+#alOptions summary:before{content:'▸ ';color:var(--a)}
+#alOptions[open] summary:before{content:'▾ '}
+#alOptions button{margin:5px 0}
+.al-examples,.al-checks,.al-key,#alLoss{display:flex;align-items:center;flex-wrap:wrap;gap:7px 13px;margin:9px 0}
+.al-examples{gap:7px}
+.al-examples button{min-height:29px;font-size:12px;color:var(--a)}
+.al-checks label{display:flex;gap:6px;align-items:center;margin:0;font-size:13px;cursor:pointer}
+.al-checks input{margin:0}
+.al-pair,.al-filters{display:grid;align-items:end;gap:9px;grid-template-columns:repeat(2,minmax(0,1fr))}
+.al-filters{grid-template-columns:minmax(0,1fr) 180px 95px}
+.al-pair label,.al-filters label{margin:0}
+.al-filters input,.al-filters select,.al-pair select{min-width:0}
+#alResult,#alSurvival{font-size:13px;font-weight:600;color:var(--a)}
+#alRows{max-height:39dvh;margin:5px 0}
+.al-row{display:grid;grid-template-columns:52px minmax(0,1fr) minmax(174px,auto);width:100%;align-items:center;gap:10px;text-align:left;white-space:normal;
+  padding:8px 6px;border:0;border-bottom:1px solid var(--edge);background:none;border-radius:0}
+.al-row .thumb{width:52px;height:52px}
+.al-row b,.al-row span span,.al-row small{display:block}
+.al-row span span,.al-row small,.al-key,#alDetail .spread>span{font-size:12px;color:var(--sub)}
+.al-row b{font-size:14px}
+.al-row strong{color:var(--a);font-weight:550;font-size:13px}
+#alMore{margin:8px auto}
+#alDetail .ve-panel{border:2px solid var(--edge)}
+#alDetail .al-active{border-color:#44aca1}
+#alDetail .ve-metrics{font-weight:600}
+.al-key span:first-child{color:#edf5ff}
+.al-key span:nth-child(2){color:var(--a)}
+.al-key span:nth-child(3){color:#ff9279}
+#alSurvival{margin:9px 0}
+#alLoss .audit-text{white-space:normal;text-align:left}
+#alRecord{min-width:0}
+#alSource{font-size:13px;color:#c5d6dd;line-height:1.65}
+#alSource b{color:var(--txt)}
+#alDetail #alDepend{border-left:2px solid #385360;padding:4px 10px;font-size:12px}
+@media(max-width:600px){
+  #align span{font-size:11px}
+  .al-row{grid-template-columns:52px minmax(0,1fr);gap:2px 9px}
+  .al-row .thumb{grid-row:span 2}
+  .al-row span:last-child{grid-column:2}
+  .al-row span:last-child small{display:inline;margin-left:6px}
+  .al-filters{grid-template-columns:minmax(0,1fr) minmax(0,.6fr);gap:5px 9px}
+  .al-filters input{grid-column:1/-1}
+  .al-filters select,.al-pair select,#alRecord{font-size:13px}
+  .al-examples button,.al-tabs button,#alDetail .seg button{padding-inline:7px;font-size:12px;min-height:34px}
+  .al-checks label{min-height:26px}
+  .al-checks{gap:5px 10px}
+  #alOptions summary{font-size:12px}
+  #alDetail .ve-title b{font-size:12px}
+  #alDetail .spread{gap:6px}
+  #alDetail #alProject{padding-inline:7px;font-size:12px}
+  #alBrowser p,#alDetail p{font-size:12px}
+}

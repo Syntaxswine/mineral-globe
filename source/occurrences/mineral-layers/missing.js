@@ -62,7 +62,9 @@ function missingList(all,query='',top=0){
   const open=html=>{
     openDialog('Missing minerals',nav+(meta.originalError?'':'<div class="notes-entry"><button id="findNotes">Search geological notes ›</button>'+
       '<button id="openCases" class="audit-text">Case studies ›</button></div>'+
-      '<button id="visualBrowse" class="visual-entry">Compare visual evidence <span>Lines and bands ›</span></button>')+html);
+      '<button id="visualBrowse" class="visual-entry">Compare visual evidence <span>Lines and bands ›</span></button>'+
+      '<button id="missingAlign" class="visual-entry">Find alignments <span>Without a contrast ›</span></button>')+html);
+    if($('missingAlign'))$('missingAlign').onclick=()=>alignBrowser('missed');
     if($('visualBrowse'))$('visualBrowse').onclick=()=>visualBrowser();
     if($('findNotes'))$('findNotes').onclick=()=>surveyView(true);
     if($('openCases'))$('openCases').onclick=caseStudies;

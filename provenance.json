@@ -16,8 +16,8 @@
       "sha256": "37edbf3af46ae9d481364142b27c38dd0fa2a2ec24fb47925622eb910656fa00"
     }
   ],
-  "offline_sha256": "5dcc6595f0e5d6e50f4261093a076421880c84d9761fa71a1ab73f6d6dbba631",
-  "offline_bytes": 109077764,
+  "offline_sha256": "4c43ce1eeef08a3152a7c7d5c0ec6f01d2bf12c097fc837daeed190a10069d61",
+  "offline_bytes": 109133081,
   "download_page_sha256": "396389c02dc07b18a1de6232b6c280a5c07967e08f8ad6e7930ff0dfee1da726",
   "mine_encoding": "point-columns-1",
   "logical_mines_sha256": "a27dc2bd1a60a4ad5c0cc616fec8fa999668b3300535f58873f422c46ec226b7",
@@ -975,7 +975,7 @@
       "staged": 245
     }
   },
-  "archive_sha256": "c4b6478293543a4c3efa58cfc014a7721889c04443d3acac1eec5b3f46870463",
+  "archive_sha256": "4d73ba9468960805040208a14951ca77dca64b2c49f0eef75fb979686f3d6dcf",
   "payload_sha256": {
     "mines.gz": "80843ee30dd9b3b3e62ab11b7dd756d2e1b8006bd6b47c6f6f3fad78a312adbc",
     "network.gz": "39c6d88ba6fa856bc14112267292638eba2f4384bb1fc505f109eb8d593ce804",

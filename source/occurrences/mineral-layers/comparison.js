@@ -169,6 +169,9 @@ const VisualEvidence=(()=>{
     }
     return {presets,rows};
   }
-  return {modes,status,report,prepare,evaluate,omissions,controls,defaults,survey};
+  function reviewedPairs(){
+    return Object.entries(reports).filter(([,v])=>v[4]).map(([code])=>[code,'ankerite']);
+  }
+  return {modes,status,report,reviewedPairs,prepare,evaluate,omissions,controls,defaults,survey};
 })();
 if(typeof module!=='undefined')module.exports=VisualEvidence;

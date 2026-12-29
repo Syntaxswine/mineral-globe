@@ -54,6 +54,89 @@ async function check(browser){
       if(bytes[i]===89&&bytes[i+1]===239&&bytes[i+2]===212&&bytes[i+3]===255)return [x,y];
     }
   });
+  async function alignments(){
+    const arr=async()=>ui('#alResult').waitFor({timeout:60000});
+    const shot=async label=>{
+      await snap('align-'+label);
+      assert.ok(await ui('#content').evaluate(el=>el.scrollWidth<=el.clientWidth+1),label+' overflow');
+    };
+    const option=async text=>{
+      const i=await ui('#alRecord').evaluate((el,name)=>[...el.options].findIndex(o=>o.textContent.includes(name)),text);
+      assert.ok(i>=0,text);await ui('#alRecord').selectOption(String(i));
+    };
+    await click('#align');await arr();
+    assert.match(await ui('#alResult').innerText(),/4,746 grouped.*500 lines.*4,246 bands/);
+    await ui('#alWhich').selectOption('unseen');
+    assert.match(await ui('#alResult').innerText(),/520 grouped.*77 lines.*443 bands/);
+    const exportRows=async(filename,length,button='#alExport')=>{
+      const pending=page.waitForEvent('download');await click(button);
+      const dest=path.join(report,filename);await (await pending).saveAs(dest);
+      assert.equal(fs.readFileSync(dest,'utf8').split('\r\n').length,length+1);
+    };
+    await exportRows('unseen.csv',520);
+    await click('#alChecks');assert.match(await ui('#alResult').innerText(),/54 grouped/);
+    await exportRows('shortlist.csv',54);
+    await click('#alContext');
+    assert.match(await ui('#alResult').innerText(),/68 grouped/);
+    await ui('#alType').selectOption('line');await shot('stable');
+    assert.match(await ui('#alResult').innerText(),/4 grouped/);
+    await click('#alBlack');await ui('#query').fill('Blacksburg Phlogopite MRDS');
+    await click('.al-row');
+    assert.match(await ui('#alDepend').innerText(),/12 records share one/);
+    assert.match(await ui('#alSurvival').innerText(),/13 of 13/);
+    await shot('blacksburg');
+    await click('#alProject');await page.locator('#mineralLayersRibbon').waitFor();
+    assert.match(await page.locator('#mineralLayersRibbon').innerText(),/13.*Phlogopite/);
+    await snap('align-globe');await page.locator('#mlBack').click();
+    await click('#alBack');assert.equal(await ui('#query').inputValue(),'Blacksburg Phlogopite MRDS');
+    await click('#alReplay');await arr();
+    assert.match(await ui('#alResult').innerText(),/88 fits.*45 lines.*43 bands/);
+    const dl=page.waitForEvent('download');await click('#alExport');
+    const csv=path.join(report,'alignments.csv');await (await dl).saveAs(csv);
+    assert.equal(fs.readFileSync(csv,'utf8').split('\r\n').length,89);
+    await click('#alChecks');assert.match(await ui('#alResult').innerText(),/1 fit/);
+    assert.match(await ui('.al-row').innerText(),/Smart/);
+    await click('#alEquals');await shot('equal');
+    assert.match(await ui('#alResult').innerText(),/6 fits.*0 lines.*6 bands/);
+    await ui('#query').fill('Smart Muscovite');await click('.al-row');
+    assert.match(await ui('#alDetail').innerText(),/4\/8 vs 7\/14/);
+    await exportRows('smart-mine.csv',11,'#alSave');
+    assert.match(await ui('#alBackground').innerText(),/22 eligible positions together.*Too wide/);
+    await click('#alCompare');await ui('#vePlot0').waitFor({timeout:30000});
+    assert.match(await ui('#veTable').innerText(),/Equal shares/);
+    await click('#auditBack');await click('#alBack');
+    await click('#alJumper');await click('.al-row');
+    assert.match(await ui('#alTitle0').innerText(),/8 \/ 20/);
+    assert.match(await ui('#alTitle1').innerText(),/10 \/ 189/);
+    await option('Jamestown');await click('#alOmit');await click('#alRight');
+    assert.match(await ui('#alDim1').innerText(),/Line.*17.12.*0.82/);
+    await option('Rawhide');await click('#alOmit');
+    assert.match(await ui('#alDim0').innerText(),/Gap too large/);
+    assert.match(await ui('#alDim1').innerText(),/Line.*17.12.*0.86/);
+    await shot('jumper');
+    const records=page.waitForEvent('download');await click('#alSave');
+    const file=path.join(report,'jumper.csv');await (await records).saveAs(file);
+    assert.match(fs.readFileSync(file,'utf8'),/Vulture/);
+    await click('#alRestore');await click('#alBack');await click('#alGlobal');
+    await click('#alOptions summary');await ui('#alDepth').selectOption('3');
+    await ui('#alView').selectOption('hold');await click('#alRun');await arr();
+    await ui('#query').fill('Jumper Ankerite MRDS');await ui('#alGroup').uncheck();
+    await click('.al-row');assert.match(await ui('#alDim0').innerText(),/Line.*17.12.*0.80/);
+    await click('#close');await click('#reset');await wait();
+    console.log('Worldwide geometry, shortlist replay, record omissions and globe overlay passed');
+  }
+  async function alignPhone(){
+    await page.evaluate(()=>location.hash='mineral-layers/smart');
+    await ui('#alDim0').waitFor({timeout:60000});
+    assert.match(await ui('#alSurvival').innerText(),/11 of 11/);
+    await page.evaluate(()=>location.hash='mineral-layers/equal');
+    await ui('#alResult').waitFor({timeout:60000});
+    assert.match(await ui('#alResult').innerText(),/6 fits/);await snap('align-phone');
+    await click('#alJumper');await click('.al-row');await ui('#alDim1').waitFor();
+    await snap('align-phone-detail');
+    assert.ok(await ui('#content').evaluate(el=>el.scrollWidth<=el.clientWidth+1));
+    await click('#close');await click('#exit');await host.waitFor({state:'hidden'});
+  }
   try{
     await page.goto(url.href,{timeout:90000});
     await page.locator('#loading').waitFor({state:'hidden'});
@@ -64,6 +147,11 @@ async function check(browser){
     console.log('First district:',await ui('#place').textContent(),await ui('#summary').textContent());
     assert.ok(await ui('#project').isEnabled());
     await snap('explorer');
+    await alignments();
+    if(process.env.LAYERS_ALIGN_ONLY==='1'){
+      await page.setViewportSize({width:390,height:844});await alignPhone();
+      assert.deepEqual(errors,[]);return;
+    }
     const missing=async phone=>{
       const prefix=phone?'phone-':'';
       const fits=async()=>assert.ok(await ui('#content').evaluate(el=>el.scrollWidth<=el.clientWidth+1));
@@ -477,6 +565,7 @@ async function check(browser){
     assert.match(await ui('#veSummary').innerText(),/4 of 2,189/);
     await click('#close');await click('#exit');await host.waitFor({state:'hidden'});
     assert.equal(new URL(page.url()).hash,'');
+    await alignPhone();
     assert.deepEqual(errors,[]);
     console.log('Mineral Layers globe checks passed');
   }catch(error){

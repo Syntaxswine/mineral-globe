@@ -26,8 +26,18 @@ const OriginalLists=(()=>{
     function record(r,o){
       const entry=list(r);
       if(!entry)return null;
-      return {row:entry[0],terms:entry.slice(2).map(j=>terms[j]).filter(Boolean)
+      return {row:entry[0],family:entry[1],terms:entry.slice(2).map(j=>terms[j]).filter(Boolean)
         .map(t=>({...t,eligible:allowed(t,o)}))};
+    }
+    function keysFor(r,o){
+      const v=list(r);
+      if(!v)return null;
+      const ids=[];
+      for(let i=2;i<v.length;i++){
+        const t=terms[v[i]];
+        if(t&&allowed(t,o)&&!ids.includes(t.key))ids.push(t.key);
+      }
+      return ids;
     }
     function qualifying(p,b,o){
       if(p.kind!==1&&p.kind!==(b.type==='boundary'?2:0))return [];
@@ -117,6 +127,13 @@ const OriginalLists=(()=>{
       return Math.abs(b.gap)-Math.abs(a.gap)||b.n[0]+b.n[1]-a.n[0]-a.n[1]||
         b.ore-a.ore||raw.names[-a.key-1].localeCompare(raw.names[-b.key-1]);
     }
+    // Explain the existing shortlist without changing which candidates enter it.
+    function gate(checked,n,minimum){
+      if(Math.min(...checked)<minimum)return 'few';
+      const diff=n[0]*checked[1]-n[1]*checked[0];
+      if(!diff)return 'equal';
+      return n[diff>0?0:1]<2?'single':'prior';
+    }
     // Each result is a separate comparison. Overlapping windows are not
     // pooled, and repeat appearances never increase a contrast score.
     function scan(engine,selection,lists,notes){
@@ -131,7 +148,7 @@ const OriginalLists=(()=>{
         if(Math.min(...score.checked)<o.minimum)continue;
         eligible++;
         for(const r of score.rows){
-          if(!r.gap||r.n[r.gap>0?0:1]<2)continue;
+          if(gate(score.checked,r.n,o.minimum)!=='prior')continue;
           if(!best.has(r.key))best.set(r.key,[]);
           const comments=notes&&db.sources[b.s]==='MRDS'?notes.search(audit(points,b,o,r.key)):undefined;
           best.get(r.key).push({...r,checked:score.checked,tab,index,comments});
@@ -143,7 +160,7 @@ const OriginalLists=(()=>{
       }).sort(rank);
       return {total,eligible,rows};
     }
-    return {names:raw.names,network:raw.network,assess,record,scan,tagged,audit};
+    return {names:raw.names,network:raw.network,assess,record,scan,tagged,audit,keysFor,gate};
   }
   return {create,decode};
 })();

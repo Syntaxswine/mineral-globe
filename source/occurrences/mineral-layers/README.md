@@ -11,6 +11,44 @@
 
 The default **Two mineral groups** test excludes triplets with two minerals in common. **Group vs. neighbors** includes every other eligible list. **Shared pair + one change** looks specifically for triplets with two terms in common.
 
+## Find alignments
+
+[Find alignments](https://syntaxswine.github.io/mineral-globe/#mineral-layers/alignments) tests one reported mineral at a time. Use the button at the top of **Mineral layers**. No compositional difference or pair of groups is required. Both searches run locally on demand, leaving the main layer filters, source records and permanent mineral list intact. Select a row to compare maps at the same scale. Choose a bright point or a record, omit whole coordinates, and project either fit onto the rotating globe. The results CSV follows the display filters. The evidence CSV keeps the supporting records and current omissions from both maps.
+
+### Worldwide
+
+The default uses a 15 km radius, five or more distinct positions, and all list lengths. Open the radius summary to change the radius, minimum support, required number of mapped layers per record or evidence. Search names, countries, source codes and window IDs with the text filter. The displayed locality is a nearby record name. The map center and the observations can lie in different places.
+
+The worldwide pass uses the atlas association network, including broad labels. It scans each source separately and fits all eligible positive positions for each name in each circle. It has no 75-result limit and does not select a subset of points to make a fit pass. Each coordinate votes once for a given mineral and source. Two different minerals at identical sites keep separate results. The original-list extension uses the seven indexed sources and their eligible fields described below. It does not include additional material, unreviewed prose or records outside the network. **Lists + traced workings** adds only reviewed MRDS record and mineral pairs traced to a working. **Traced, omit two summaries** additionally withholds the Nome and Jamestown ankerite records as a sensitivity check. Neither option adds unresolved exposures.
+
+The fitted axis, full transverse width and maximum gap use the same rules as the original Lines and Bands tabs. A qualifying span reaches 45% of the search radius. Width may reach one eighth of span for a line or one third for a band. The maximum gap along the axis must be at most 44% of span and at most 72% of radius. The axis bearing in the CSV is measured clockwise from north modulo 180°. With **Group overlaps**, a higher-ranking fit represents another if the same source and mineral share at least 55% of the smaller set of supporting coordinates. Grouping precedes display filters. Clear the checkbox to inspect the full set.
+
+In the 184-layer public edition, 167,585 network records supply 184 mapped labels and 4,560 additional names. There are 72,256 mineral and circle combinations with enough support. Of 6,526 qualifying fits, grouping keeps 4,746 representatives, including 688 for additional names. The [520 without earlier points](https://syntaxswine.github.io/mineral-globe/#mineral-layers/unseen) include 77 lines and 443 bands across 149 additional names. These share no supporting position with the same mineral and source in any of the earlier 2,189 comparisons, including traced additions, whether the earlier fit succeeded or failed. The original candidate search excluded mapped labels, so they receive no novelty designation.
+
+[Stricter checks](https://syntaxswine.github.io/mineral-globe/#mineral-layers/shortlist) keeps 54 of the 520 representatives, four lines and 50 bands. Of the 520, 68 retain a line or band after every individual position is dropped in turn. Of those 68, 54 also fail the geometry test when every eligible site in the circle is fitted together. This last check asks whether the entire distribution of reporting locations already forms a similar shape. A failure of the full set cannot rule out survey bias, shared documents or chance. A successful full set can reflect a real mineralized corridor. These are exploratory screens across many overlapping searches.
+
+[Blacksburg](https://syntaxswine.github.io/mineral-globe/#mineral-layers/blacksburg) illustrates the dependence problem. MRDS and MED both give phlogopite lines about 22.5 km long at 13 positions. Twelve MED coordinates are within 25 metres of an MRDS coordinate. Twelve MRDS records share an indexed first reference. All 13 MRDS records have only one mapped layer, so requiring three removes every positive. Preserve the two source views separately. Counting 26 independent observations would require additional evidence.
+
+### What was missed?
+
+[Replay the five original searches](https://syntaxswine.github.io/mineral-globe/#mineral-layers/missed) preserves the original eligible records, group membership, role filters, radii and support minima. The comparison only changes how additional minerals enter the spatial test. All 892 ranked results are revisited. Of these, 737 reached the original minimum on both sides and 540 contributed the 2,189 shortlisted comparisons. The replay fits every additional mineral with enough positive positions across both groups, including traced working observations. The earlier eligibility label is computed from the filed lists before those additions. The second map opens the same source and circle to all list lengths, roles and record types.
+
+| Original selection | Lines | Bands | Fits |
+|---|---:|---:|---:|
+| Already shortlisted | 52 | 141 | 193 |
+| One or both groups too small | 45 | 37 | 82 |
+| Equal reporting rates | 0 | 5 | 5 |
+| Only one position on the higher-rate side | 0 | 1 | 1 |
+| All fits | 97 | 184 | 281 |
+
+The 88 skipped fits use 75 distinct combinations of source, mineral and supporting coordinates. Six fits repeat the same support set as an earlier fit. Thirty-three share no earlier supporting position for that mineral and source. Of all 88, 84 still fit after opening up the record filters, 22 survive every single-position omission, and 19 lose the fit when all originally eligible sites are used together. These counts overlap. The worldwide and replay results must not be added together.
+
+[Equal shares](https://syntaxswine.github.io/mineral-globe/#mineral-layers/equal) finds six bands after adding traced workings. Jumper already entered the earlier shortlist on its filed counts. The five additional comparisons cover four areas. Two overlapping Persimmon Peak–Las Tablas microcline comparisons cover every eligible position. East Tennessee pyrrhotite does too, and widens beyond the threshold on expanding to all records. Saint Mary's analcime occurs at 4/16 and 2/8. That exact set of six points appeared in a different comparison near Franklin.
+
+[Smart Mine](https://syntaxswine.github.io/mineral-globe/#mineral-layers/smart) is the one skipped fit satisfying all three stricter checks in this replay. The MED lists report muscovite at 4/8 and 7/14 locations. The 11 positions form a 20.07 × 5.80 km band. All 11 individual omissions retain a fit. All 22 eligible positions together are too wide. Opening to 26 sites leaves the same 11 positives. They have ten distinct lists. The MED records here have no comparable indexed MRDS lineage.
+
+For **Jumper**, the three-layer search leaves out the two-layer Alameda and Vulture records. Adding both in the same circle gives ten ankerite positions and a 17.12 × 2.46 km band. With Jamestown withheld, nine positions form a 17.12 × 0.82 km line. Also omitting Rawhide still leaves eight positions along 17.12 × 0.86 km. The dependence on Rawhide described below is specific to the more restrictive record selection.
+
 ## Which recorded minerals are missing from the globe?
 
 Open **Missing minerals**. **This district** compares the original fields for the current groups. **All results** looks across the current boundary, line and band shortlists. It lists each additional name once, showing the largest difference first. Select a name, use **Matching results** to switch districts and open an original record to check the spelling, role, ID and source link. **Show locations on map** adds gold rings that follow the same record test in **Compare radii** and **Show on globe**.
@@ -116,7 +154,7 @@ The visual tests have their own reversible selections. Click a point or choose a
 | Idaho analogies out | Traced workings without the reviewed ankerite comparisons in Table 23. |
 | Count shared prose | Deliberately permissive test. Start with traced notes and add reviewed, unblocked shared descriptions as if local. Do not interpret those additions as confirmed observations. |
 
-The ore-only search does not assign an ore role from prose. Reports attached to existing listings add context without a second vote. The linked-text index uses the same exact comment and sentence rules as the omission survey. The 184-layer edition has 2,189 overlapping comparisons across 540 original search results. Only 955 have any Geology comment. The additional report review does not change the earlier 71-pair audit. Missing coverage cannot establish independence.
+The ore-only search does not assign an ore role from prose. Reports attached to existing listings add context without a second vote. The linked-text index uses the same exact comment and sentence rules as the omission survey. The 184-layer edition has 2,189 overlapping comparisons contributed by 540 of 892 ranked search results. Only 955 have any Geology comment. The additional report review does not change the earlier 71-pair audit. Missing coverage cannot establish independence.
 
 #### [Hendrickson, Alaska](https://syntaxswine.github.io/mineral-globe/#mineral-layers/hendrickson)
 
@@ -253,4 +291,4 @@ node mineral-layers/browser.test.cjs --offline
 node mineral-layers/browser.test.cjs https://syntaxswine.github.io/mineral-globe/
 ~~~
 
-The test opens a temporary browser, checks the desktop and phone views, record navigation, native rotation and picking, overlay cleanup, comparisons and PNG export. Test screenshots are local to .layers-review in the checkout root. The test closes its browser and verifies the automation port has been released.
+The notes tests also reconcile every fit in the earlier visual replay, all 6,526 default worldwide fits and the worked examples. The browser test opens a temporary browser, checks the desktop and phone views, record navigation, native rotation and picking, overlay cleanup, comparisons and PNG export. Test screenshots are local to .layers-review in the checkout root. The test closes its browser and verifies the automation port has been released.

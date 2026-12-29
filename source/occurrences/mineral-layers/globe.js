@@ -40,7 +40,8 @@ function dropOverlay(){
   zoom=Math.min(zoom,44);render();
 }
 const route='#mineral-layers';
-const routes=new Map([[route,''],[route+'/compare','compare'],[route+'/hendrickson','10308009'],
+const routes=new Map([[route,''],[route+'/compare','compare'],
+  ...['alignments','missed','equal','blacksburg','unseen','smart','shortlist'].map(k=>[route+'/'+k,k]),[route+'/hendrickson','10308009'],
   [route+'/jumper-golden-rule','10077899']]);
 function close(keepRoute){
   dropOverlay();
@@ -60,7 +61,7 @@ function open(id){
     root.innerHTML=markup;
     app=explorer(root,host,workerSource,routes.get(location.hash));
   }else app.refresh();
-  if(id!=null)app.inspect(id);
+  if(!app.resumeAlignment(id)&&id!=null)app.inspect(id);
   root.getElementById('exit').focus({preventScroll:true});
 }
 launch.onclick=()=>open();

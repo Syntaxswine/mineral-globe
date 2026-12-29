@@ -211,5 +211,6 @@ if(baseline){
   assert.equal(collocated([r,s],'all',['other']).n,1);
   assert.equal(collocated([r,s],'all',['other',r.code]).gap,null);
   console.log('Verified visual comparisons, eligibility, coverage and report-based changes.');
+  require('./alignment-checks.cjs')(db,src,notes,arc,replay);
 }
 console.log('Verified candidate mentions, location exclusions, work and list controls, fixed-list trials.');

@@ -19,9 +19,10 @@ function visualChoice(id,value,label){
     '<option value="'+key+'" '+(key===value?'selected':'')+'>'+caption+'</option>').join('')+'</select></label>';
 }
 function visualBrowser(state={}){
-  const back='<button class="plain small" id="visualReturn">← Missing minerals</button>';
+  const back='<div class="row spread"><button class="plain small" id="visualReturn">← Missing minerals</button><button class="small" id="visualAlign">What did we miss? ›</button></div>';
   const open=html=>{
     openDialog('Compare visual evidence','<div id="visualBrowser">'+back+html+'</div>');
+    $('visualAlign').onclick=()=>alignBrowser('missed');
     $('visualReturn').onclick=()=>missingList(isWorld);
   };
   if(!visualIndex){

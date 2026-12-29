@@ -42,7 +42,7 @@ function setBusy(text){
   working=!!text;
   $('busy').hidden=!text;$('busy').textContent=text||'';
   $('stage').setAttribute('aria-busy',String(working));
-  for(const id of ['save','local','world','compare','browse','minerals','missing'])$(id).disabled=working;
+  for(const id of ['save','local','world','compare','browse','minerals','missing','align'])$(id).disabled=working;
   $('local').disabled=working||!current();
   $('radii').disabled=$('project').disabled=working||isWorld||!current()||!detail;
   $('wider').disabled=working||!!(wider&&!wider.matches);
@@ -333,6 +333,7 @@ function method(){
     '<h3>Boundaries</h3><p>By default two mineral groups can share at most half their minerals. The shared pair test looks for triplets with exactly two minerals in common. It checks equivalent triplets at the same positions. One mineral differs in the listing. Missing observations, host rock or unequal sampling can all produce this pattern. Compare layers repeats the spatial test by longest qualifying list length per exclusive position. A surviving split retains the same general direction within 90°. This check is exploratory and uses the same observations. In Group vs. neighbors, B includes all other locations with at least one list as long as the selected group size. The neighbors can have different mineral lists from one another. Each needs the selected minimum of separate locations after removing overlaps. At least 76% of each group must be on its own side of the midpoint between group centers. The closest pair must be within 40% of the radius. At least two points per side must have a neighbor in the other group within 55% of the radius.</p>'+
     '<p>The colored clouds use the exclusive points. A dashed line follows equal smoothed densities where at least two nearby points from each group support it. A split circle belongs to both groups. Other detailed records have open circles. Small gray dots list too few minerals for this test.</p>'+
     '<h3>Lines and bands</h3><p>A fitted axis runs along the direction of largest spread. Width is the full crosswise range. Lines are at most one eighth as wide as they are long. Bands are wider, up to one third. Long gaps break a candidate. Select a group card to highlight its locations. Its small text shows the largest difference in frequency for a mineral outside the defining sets. Compare layers lets you select a different mineral.</p>'+
+    '<h3>Find alignments</h3><p>Search one mineral at a time across all sources separately, including names outside the mapped layers. The worldwide search uses its own radius and filters. The missed-results view replays five searches before applying the former reporting thresholds. Both fit positive positions without requiring a contrast. Overlapping windows, shared reports and broad labels need review.</p>'+
     '<h3>Compare radii</h3><p>Each circle keeps the district center, source, mineral sets and filters fixed. A chart counts locations in 14 strips along the original axis or across the original split. The outer strips cover less ground. Counts measure reports at distinct coordinates and are not adjusted for area. Select a strip to locate it on the map. Hatching shows where the globe distance filter cuts through the circle.</p>'+
     '<p>Wider matches first orders the current results by how many larger circles pass the geometry tests, gain at least one exclusive location per group and stay within 20° of the original direction. A line can widen to a band or a band can narrow to a line. Boundary direction runs from A to B. Circles clipped by the distance filter and splits that lose support in the additional source field check are excluded. The 20° limit is exploratory. Larger circles reuse the original records, so repeated fits are not independent evidence.</p>'+
     '<h3>Interpretation</h3><p>These are visual leads. Record density, survey boundaries, repeated reports and missing mineral lists can produce a pattern. A gap supplies no evidence of absence. Mineral roles do not prove production. District names use a nearby recorded locality. The globe may use generalized background imagery.</p>'+
@@ -412,16 +413,20 @@ function setup(){
   $('lens').onclick=()=>showLens(null);
   $('save').onclick=viewer.save;
   $('missing').onclick=()=>missingList(isWorld);
+  $('align').onclick=()=>alignBrowser();
   $('method').onclick=method;$('browse').onclick=()=>browse();$('minerals').onclick=choose;$('compare').onclick=compare;
   $('close').onclick=()=>dialog.close();
   dialog.onclick=e=>{if(e.target===dialog){
     const b=dialog.getBoundingClientRect();
     if(e.clientX<b.left||e.clientX>b.right||e.clientY<b.top||e.clientY>b.bottom)dialog.close();
   }};
-  if(landing&&landing!=='compare'&&!meta.originalError)caseStudies(landing);
+  if(['alignments','missed','equal','blacksburg','unseen','smart','shortlist'].includes(landing)){
+    const route=landing;landing=null;run();alignBrowser(route);
+  }else if(landing&&landing!=='compare'&&!meta.originalError)caseStudies(landing);
   else run();
 }
 function loaded(m){
+  if(['align','aligned'].includes(m.action||m.type)){finishAlignment(m);return;}
   if(m.type==='visual'||m.action==='visual'){finishVisual(m);return;}
   if(m.request!=null&&m.request!==request)return;
   if(m.type==='ready'){meta=m.meta;setup();}
@@ -479,7 +484,7 @@ async function start(){
 }
 start().catch(e=>{if(!disposed)failed(e.message)});
 return {
-  refresh,
+  refresh,resumeAlignment,
   inspect:id=>inspect(id,false),
   dispose(){
     disposed=true;
