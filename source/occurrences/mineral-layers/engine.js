@@ -140,13 +140,16 @@ const Minerals = (() => {
     }
     along.sort((a,b)=>a-b);
     const lo=along[0],hi=along[along.length-1],span=hi-lo,width=right-left,rms=sqrt(sq/pts.length);
+    if(report?.measure)report.dimensions={x,y,u,v,span,width,lo,hi,left,right};
     if(span<.45*R)return reject(report,'short');
     if(width>span/3)return reject(report,'wide');
     let maxGap=0,steps=0;
     for(let i=1;i<along.length;i++){
       const delta=along[i]-along[i-1];
+      if(report?.measure&&delta>maxGap)report.interval=[along[i-1],along[i]];
       maxGap=max(maxGap,delta);steps+=delta*delta;
     }
+    if(report?.measure)Object.assign(report.dimensions,{maxGap,limit:min(.44*span,.72*R)});
     if(maxGap>min(.44*span,.72*R))return reject(report,'gap');
     const type=width<=span/8?'line':'band';
     const balance=span/sqrt(steps*(pts.length-1));

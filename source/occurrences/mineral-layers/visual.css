@@ -1,0 +1,64 @@
+dialog:has(#visualCompare),dialog:has(#visualBrowser){width:min(776px,96vw);max-height:94dvh}
+.visual-entry{width:100%;min-height:40px;margin:8px 0 12px;justify-content:space-between;white-space:normal;text-align:left;color:var(--a);background:#132e30;border-color:#345953}
+.visual-entry span{font-size:12px;color:#ace0d8}
+#visualCompare,#visualBrowser{min-width:0;overflow-wrap:anywhere}
+#visualCompare{margin-bottom:18px}
+#visualBrowser h3{margin:12px 0 5px}
+#visualBrowser .scroll{max-height:42dvh}
+.ve-examples,.ve-tools,.ve-legend,#veNote{display:flex;align-items:center;flex-wrap:wrap;gap:6px 12px;margin:10px 0}
+.ve-examples{gap:7px}
+.ve-examples button{white-space:normal;color:var(--a);min-height:30px;font-size:12px}
+.ve-pair,.ve-find{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:8px 0}
+.ve-pair label{display:block;min-width:0;color:var(--sub);font-size:12px}
+.ve-pair select,.ve-find input,.ve-find select{display:block;width:100%;min-width:0;color:var(--txt);padding:0 7px;margin:3px 0}
+.ve-find{grid-template-columns:minmax(0,1fr) auto}
+.ve-result{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:10px;align-items:center;width:100%;white-space:normal;text-align:left;
+  padding:10px 6px;background:none;border:none;border-bottom:1px solid var(--edge);border-radius:0;font-size:12px}
+.ve-result small{display:block;color:var(--sub);font-size:11px}
+.ve-result span:last-child,#veTable td:last-child{color:var(--a)}
+#veSummary{font-size:12px;color:var(--sub)}
+#veRows{margin-top:6px}
+#veMore{margin:10px auto}
+#visualCompare .ve-context,#veExplanation p,#veRecord p{margin:4px 0;font-size:12px}
+.ve-panel{min-width:0;background:#0b161e;border:1px solid #293f48;border-radius:10px;overflow:hidden}
+.ve-panel canvas{display:block;width:100%;height:auto;cursor:crosshair;max-height:none;aspect-ratio:1}
+.ve-title,.ve-metrics{padding:7px 10px;font-size:12px;color:#c4d4df}
+.ve-title{display:flex;align-items:baseline;justify-content:space-between;flex-wrap:wrap;gap:3px}
+.ve-title b{font-size:14px;color:var(--txt)}
+.ve-metrics{border-top:1px solid var(--edge);font-variant-numeric:tabular-nums}
+.ve-legend{font-size:12px;gap:4px 12px}
+.ve-legend span:nth-child(2){color:var(--a)}
+.ve-legend span:nth-child(3){color:#a2c3ff}
+.ve-legend span:nth-child(4){color:var(--b)}
+.ve-legend span:nth-child(5){color:#ff9279}
+.ve-legend span:nth-child(6){color:var(--sub)}
+#veNote{font-size:13px;gap:3px 9px}
+#veNote .audit-text{min-height:24px}
+#veTable table{width:100%;table-layout:fixed;margin:12px 0;border-collapse:collapse;text-align:left;font-size:13px}
+#veTable th,#veTable td{padding:6px 5px;border-bottom:1px solid var(--edge)}
+#veTable th{font-weight:500;color:var(--sub)}
+#veTable thead{background:var(--soft)}
+.ve-report{font-size:13px;line-height:1.55;margin:5px 0 10px;color:#c3d4da}
+.ve-report b{color:var(--txt);margin-right:5px}
+.ve-one{border-left:2px solid var(--edge);padding-left:10px;margin:8px 0}
+.ve-one b{color:var(--a)}
+.ve-report a{display:inline-flex}
+#veSources article{border-top:1px solid var(--edge);padding-top:8px;margin-top:8px}
+#visualCompare details{margin:10px 0}
+#visualCompare .audit-text{white-space:normal;text-align:left}
+@media(max-width:600px){
+  .ve-pair{gap:6px}
+  .ve-pair select{font-size:12px;padding:0 2px;min-height:40px}
+  .ve-find{grid-template-columns:1fr;gap:1px}
+  .ve-title,.ve-metrics{padding:5px 6px;font-size:11px}
+  .ve-title b{font-size:12px}
+  .ve-title{display:grid}
+  .ve-metrics{min-height:39px}
+  .ve-legend,#veTable table{font-size:11.5px}
+  .ve-result{grid-template-columns:1fr 1fr;gap:4px 8px}
+  .ve-result span:first-child{grid-column:1/-1}
+  #veTable th,#veTable td{padding:5px 2px}
+  #visualCompare .ve-tools button,.ve-examples button{min-height:36px}
+  .visual-entry{font-size:12px}
+  .visual-entry span{max-width:35%;text-align:right}
+}

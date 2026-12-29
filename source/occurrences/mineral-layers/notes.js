@@ -49,6 +49,7 @@ const FieldNotes=(()=>{
       for(const r of input.records){
         const code=r.code,hit=lines(code,input.mineral);
         r.coverage=raw.rows[code]??null;
+        if(r.listed)r.textLinks=raw.listed?.[code]?.[input.mineral.toLowerCase()];
         r.paper=paper.has(code);
         r.notes=hit;
         if(hit.length){
@@ -98,8 +99,7 @@ const FieldNotes=(()=>{
       return stats;
     }
     function survey(E,db,originals,current){
-      const presets=current?[null]:[{}, {scope:'all',strict:false},{against:'neighbors',k:2,radius:35},
-        {radius:5,minimum:3},{role:'ore',radius:35}];
+      const presets=current?[null]:searchPresets();
       let stats;
       for(const [idx,preset] of presets.entries()){
         const selection=current?.selection||E.filter(db,preset);
@@ -116,6 +116,10 @@ const FieldNotes=(()=>{
     }
     return {attach,search,survey};
   }
-  return {create};
+  function searchPresets(){
+    return [{},{scope:'all',strict:false},{against:'neighbors',k:2,radius:35},
+      {radius:5,minimum:3},{role:'ore',radius:35}];
+  }
+  return {create,searchPresets};
 })();
 if(typeof module!=='undefined')module.exports=FieldNotes;

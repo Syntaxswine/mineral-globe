@@ -53,6 +53,7 @@ def build(compact, full):
     rows, approx, hits = {}, set(), defaultdict(lambda: defaultdict(list))
     identical = {}
     geology = defaultdict(list)
+    listed = defaultdict(dict)
     with zipfile.ZipFile(full) as z:
         for code, r in read('MRDS'):
             x, y = ids[code]
@@ -82,6 +83,8 @@ def build(compact, full):
             for key, match in found.items():
                 ore, gangue, other = roles[code]
                 if key in ore or key in gangue:
+                    if kind == 'Geology':
+                        listed[code][key] = [['Geology']]
                     continue
                 i, j = match.span()
                 fragment = ('…' if i > 104 else '') + text[max(i-104, 0):j+88] + ('…' if j+88 < len(text) else '')
@@ -98,8 +101,21 @@ def build(compact, full):
                                         phrase, line_id, len(r['cmt_txt'])])
     print('Coordinate matches', len(rows), 'comment coverage', sum(bool(x) for x in rows.values()),
           'approximate', len(approx), 'PP 445', len(paper), 'record and name pairs', sum(map(len, hits.values())))
-    return dict(network=digest, full=FULL, compact=COMPACT, original=HASH(original),
-                passages=index_passages(geology, hits, labels),
+    # Apply the same sentence and comment tests to filed positives, without
+    # entering them in the survey of omissions or importing prose as evidence.
+    requested = {code: {**hits.get(code, {}), **listed.get(code, {})} for code in set(hits) | set(listed)}
+    passages = index_passages(geology, requested, labels)
+    links = {}
+    for code, terms in listed.items():
+        for key in terms:
+            entries = passages.get(code, {}).pop(key, [])
+            if not entries:
+                continue
+            peers = [{ref[1] for ref in p['related'] if ref[0] in ('Matching sentence', 'Identical comment')}
+                     for p in entries]
+            links.setdefault(code, {})[key] = [len(entries), sum(map(bool, peers)), sorted(set().union(*peers))]
+    return dict(network=digest, full=FULL, compact=COMPACT, original=HASH(original), listed=links,
+                passages={code: names for code, names in passages.items() if names},
                 rows=rows, approx=sorted(approx), paper=sorted(paper), hits=hits)
 
 

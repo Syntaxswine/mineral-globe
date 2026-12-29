@@ -96,6 +96,40 @@ Among the 46 pairs, 18 have evidence of shared or inherited text, two have at le
 
 Readings live in passages.py and are compiled by notes.py. Verify them against the original wording before changing archive editions. Unreviewed cases default to unresolved scope. No interpretation supplies a map listing or alters the original comparison.
 
+### Compare visual evidence
+
+[Open the comparison browser](https://syntaxswine.github.io/mineral-globe/#mineral-layers/compare) or use **Missing minerals → Compare visual evidence**. The five original searches run on demand, using the current edition. Choose any two views. Filter to changed counts or fits, changed line or band classification, all comparisons, or windows without Geology coverage. Select a result to load its original filters. You can also compare a single candidate directly from its records or evidence ladder.
+
+The two maps fit the **candidate mineral** at eligible positions across both groups. They retain the original mapped mineral groups and search circle. One position with multiple positive records votes once. Each map uses the same north-up scale, with a full-circle option. The fitted span is the range along the principal axis. The shaded width spans the full transverse range. A dashed segment marks a rejected gap along the axis. A line or band requires the selected minimum number of positives and the same width, span and spacing thresholds used in the original search. These exploratory fits can survive even when both sides have the same reporting rate.
+
+The visual tests have their own reversible selections. Click a point or choose a record to see its source, location flags and role in each map. The checkbox removes that record only from the second view. **Omit one position at a time** tests the fitted shapes by dropping each entire coordinate separately, including co-located records. It cannot identify common documentation by itself. **Save comparison CSV** exports the actions, local coordinates, group counts, dimensions, controls and report links. Counts use original list identities and recompute common reporting strata after exclusions.
+
+| View | Evidence used |
+|---|---|
+| Filed lists | Eligible structured entries under the selected filters. |
+| Traced notes | Also count the reviewed Wackwitz jamesonite and Norwegian ankerite observations from the Geology audit. |
+| Traced workings | Also include the named Rawhide and Great App observations from the separate report review. Only the matching MRDS record and mineral qualify. |
+| Reported exposures | Also test Bellows Creek, Center Creek Beach and Pacific Quartz observations whose original documentary lineage remains unresolved. |
+| Summaries out | Start with reported exposures and withhold the reviewed Nome district and overlapping Jamestown records for ankerite. The reason differs at each locality. |
+| Uncertain sites out | Traced workings without the positions marked as uncertain by the Alaska location review. |
+| Shared listings out | Traced workings with listed records withheld when every indexed Geology mention of that mineral repeats elsewhere. This does not establish that the list itself was copied. |
+| Idaho analogies out | Traced workings without the reviewed ankerite comparisons in Table 23. |
+| Count shared prose | Deliberately permissive test. Start with traced notes and add reviewed, unblocked shared descriptions as if local. Do not interpret those additions as confirmed observations. |
+
+The ore-only search does not assign an ore role from prose. Reports attached to existing listings add context without a second vote. The linked-text index uses the same exact comment and sentence rules as the omission survey. The 184-layer edition has 2,189 overlapping comparisons across 540 original search results. Only 955 have any Geology comment. The additional report review does not change the earlier 71-pair audit. Missing coverage cannot establish independence.
+
+#### [Hendrickson, Alaska](https://syntaxswine.github.io/mineral-globe/#mineral-layers/hendrickson)
+
+The broad 15 km window takes its name from a prospect. [Cathcart, p. 238](https://pubs.usgs.gov/bul/0722f/report.pdf#page=76) describes its adit and sulfides without identifying ankerite there. [Hawley and Hudson, NM286](https://pubs.usgs.gov/of/2002/0113/ofr20020113.pdf#page=672) describe quartz, ankerite and albite in veins in pit bedrock at Center Creek Beach. They mention a 1995–98 operation and list a 1942 report as their primary reference. The observation history remains unresolved.
+
+Adding the pit description turns six dispersed positives into a provisional seven-point band measuring 18.49 × 4.44 km. [NM250, p. 590](https://pubs.usgs.gov/of/2002/0113/ofr20020113.pdf#page=590) explicitly summarizes the Nome mining district. Its map point is not evidence of a working there. Withhold it and the projected gap reaches 11.04 km against a limit of 8.16 km.
+
+#### [Jumper & Golden Rule, California](https://syntaxswine.github.io/mineral-globe/#mineral-layers/jumper-golden-rule)
+
+[Julihn and Horton, Bulletin 424](https://digital.library.unt.edu/ark:/67531/metadc38783/) describe the three veins and altered schist at Jumper and Golden Rule on pp. 41–42. [Rawhide, pp. 26–27](https://digital.library.unt.edu/ark:/67531/metadc38783/m2/1/high_res_d/metadc38783.pdf#page=40) describes a tunnel and drill holes in ankerite-mariposite. [Dutch-App, p. 37](https://digital.library.unt.edu/ark:/67531/metadc38783/m2/1/high_res_d/metadc38783.pdf#page=53) identifies ankerite in the Great App vein. Both MRDS gangue lists name quartz and dolomite. Preserve them and test each additional historical report once. [Knopf, p. 36](https://pubs.usgs.gov/pp/0157/report.pdf#page=50) gives an Eagle Shawmut analysis under historical carbonate terminology. The test does not reclassify minerals under modern species definitions.
+
+Adding Norwegian, Rawhide and Dutch-App changes the 15 km comparison from 4/15 vs 1/5 to 6/15 vs 2/5. That is 40% on both sides. The pooled eight-point fit is a 17.12 × 2.49 km band. [Jamestown MRDS 10072448](https://mrdata.usgs.gov/mrds/show-mrds.php?dep_id=10072448) also names Jumper, Dutch App, Rawhide and Harvard. Its overlap warrants a sensitivity test. Harvard has its own description on p. 34 of Bulletin 424. Omitting Jamestown narrows the fit to a seven-position line 17.12 × 0.80 km. Either Eagle-Shawmut record can then be removed individually and the line still passes. Removing Rawhide instead creates an 8.20 km gap and the fit fails. Several descriptions share a publication, and mine coordinates need not coincide with the reported veins.
+
 ### Sensitivity tests
 
 Open a candidate or **Missing minerals → Case studies**. All three test panels share a reversible state for that mineral. A new comparison starts fresh. The original ladder and maps stay unchanged. Save the records CSV to retain selections, sources, excerpts and reasons for exclusion.

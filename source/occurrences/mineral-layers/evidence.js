@@ -1,6 +1,6 @@
 // The selected result remains unchanged while testing different counting units.
 let ladderToken=0;
-function openLadder(key,mode,back,selected){
+function openLadder(key,mode,back,selected,visual){
   const token=++ladderToken;
   openDialog('Evidence ladder','<p id="ladderPending" role="status">Checking primary lists and source links…</p>');
   const pending=$('ladderPending');
@@ -11,6 +11,7 @@ function openLadder(key,mode,back,selected){
       $('auditBack').onclick=back;return;
     }
     const a=m.result;
+    if(visual)a.visual=visual;
     a.records.sort((r,s)=>r.side-s.side||r.name.localeCompare(s.name)||r.code.localeCompare(s.code));
     const start=a.records.find(r=>r.code===selected)||a.records.find(r=>r.mirror)||a.records.find(r=>r.listed)||a.records[0];
     evidenceView(a,back,mode,start?.code);
@@ -149,6 +150,7 @@ function sourceTrail(a,selected,right){
     (x.mixed?' · mixed':'')+'</span><div>'+work(x.first)+'</div></div>')).join('');
   return '<label class="source-place">Trace a record<select id="chainSite">'+options+'</select></label>'+
     '<div id="workChain">'+chain+'</div>'+
+    visualReport(VisualEvidence.report(a,r))+
     (r.observation?observationCard(r,true):'<p>No observation in the original-list register for '+esc(a.mineral)+' here.</p>')+
     (r.passages?.length?passageDetails(r,a.mineral):'')+
     '<h3>Across both groups</h3><p>Shared sources flag dependence. Several sites can have separate observations in one report. Counts overlap.</p>'+
@@ -234,6 +236,7 @@ function evidenceMapPanel(right){
     '<p id="reviewNote" aria-live="polite"></p><div id="mapChain"></div>';
 }
 function evidenceView(a,back,mode,selected,top=0){
+  const visual=mode==='visual';
   const map=mode==='map',lineage=mode===true;
   const scenario=['stability','dependence','notes'].includes(mode);
   const b=current(),right=b.type==='boundary'?'B':'Other';
@@ -242,15 +245,16 @@ function evidenceView(a,back,mode,selected,top=0){
   const choices=detail.missing.rows.map(r=>'<option value="'+r.key+'" '+
     (a.mineral===mineralName(r.key)?'selected':'')+'>'+esc(mineralName(r.key))+'</option>').join('');
   const render=(chain,code,scroll)=>evidenceView(a,back,chain,code,scroll);
-  openDialog('Evidence review','<div id="auditView">'+controls+
+  openDialog(visual?'Compare visual evidence':'Evidence review','<div id="auditView">'+controls+
     '<div class="audit-local"><select aria-label="Candidate mineral" id="auditMineral">'+choices+'</select>'+
     '<span>'+esc(districtLabel(b))+' · '+esc(a.source)+' · '+opts.radius+' km</span></div>'+
+    (visual?'<div id="visualCompare"></div>':'<button id="visualTab" class="visual-entry">Compare visual evidence <span>Two maps ›</span></button>')+
     '<div class="seg"><button id="auditSteps" aria-pressed="'+!mode+'">Evidence ladder</button>'+
     '<button id="auditTrail" aria-pressed="'+lineage+'">Source lineage</button>'+
     '<button id="auditMapTab" aria-pressed="'+map+'">Map</button></div>'+
     '<div class="seg audit-tests">'+[['stability','Spatial stability'],['dependence','Dependence'],['notes','Geological notes']].map(
       ([id,label])=>'<button data-test="'+id+'" aria-pressed="'+(mode===id)+'">'+label+'</button>').join('')+'</div>'+
-    (scenario?'<div id="testPanel"></div>':map?evidenceMapPanel(right):lineage?sourceTrail(a,selected,right):auditSummary(a,right))+
+    (visual?'':scenario?'<div id="testPanel"></div>':map?evidenceMapPanel(right):lineage?sourceTrail(a,selected,right):auditSummary(a,right))+
     '<details><summary>Comparison groups and method</summary>'+comparisonHeading(b)+
     '<p>The location map counts each position once. This review starts with its qualifying source records, including co-located entries. '+
     'The list check uses complete original fields in order. First references use the first bibliographic entry as filed, including reviewed spelling variants. '+
@@ -258,6 +262,8 @@ function evidenceView(a,back,mode,selected,top=0){
     'The final step checks a small, manually reviewed set of named records. No rung estimates confidence or geological absence.</p></details></div>');
   $('auditBack').onclick=back;
   $('auditCSV').onclick=()=>saveLadder(a,right);
+  if(visual)drawComparison(a,right,code=>render(true,code));
+  else $('visualTab').onclick=()=>render('visual',selected);
   $('auditMineral').onchange=e=>openLadder(+e.target.value,mode,back,selected);
   $('auditSteps').onclick=()=>render(false,selected);
   $('auditTrail').onclick=()=>render(true,selected);

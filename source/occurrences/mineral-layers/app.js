@@ -418,9 +418,11 @@ function setup(){
     const b=dialog.getBoundingClientRect();
     if(e.clientX<b.left||e.clientX>b.right||e.clientY<b.top||e.clientY>b.bottom)dialog.close();
   }};
-  run();
+  if(landing&&landing!=='compare'&&!meta.originalError)caseStudies(landing);
+  else run();
 }
 function loaded(m){
+  if(m.type==='visual'||m.action==='visual'){finishVisual(m);return;}
   if(m.request!=null&&m.request!==request)return;
   if(m.type==='ready'){meta=m.meta;setup();}
   if(m.type==='survey'||m.action==='survey'){finishSurvey(m);return;}
@@ -450,6 +452,7 @@ function loaded(m){
   }
   if(m.type==='detail'&&m.index===index&&m.tab===tab&&!isWorld){
     district(m);finishMissingSelection();finishCase(m.request);
+    if(landing==='compare'&&!meta.originalError){landing=null;visualBrowser();}
   }
   if(m.type==='records')records(m);
 }

@@ -61,7 +61,9 @@ function missingList(all,query='',top=0){
     (isWorld||!b?'disabled':'')+'>This district</button><button id="allMissing" aria-pressed="'+all+'">All results</button></div>';
   const open=html=>{
     openDialog('Missing minerals',nav+(meta.originalError?'':'<div class="notes-entry"><button id="findNotes">Search geological notes ›</button>'+
-      '<button id="openCases" class="audit-text">Case studies ›</button></div>')+html);
+      '<button id="openCases" class="audit-text">Case studies ›</button></div>'+
+      '<button id="visualBrowse" class="visual-entry">Compare visual evidence <span>Lines and bands ›</span></button>')+html);
+    if($('visualBrowse'))$('visualBrowse').onclick=()=>visualBrowser();
     if($('findNotes'))$('findNotes').onclick=()=>surveyView(true);
     if($('openCases'))$('openCases').onclick=caseStudies;
     $('localMissing').onclick=()=>missingList(false);
@@ -148,6 +150,7 @@ function showEvidence(state,i,scroll=0){
     '<b class="tagB">'+count(right,row.n[1],d)+'</b>'+sourceCount(row.n[1],d,'b')+'</div>'+
     '<p>'+(both?Number((100*abs(row.gap)).toFixed(1))+' percentage point gap':'No two-sided comparison')+' · '+esc(row.roles.join(' / '))+'</p>'+
     '<button id="mapMissing" class="primary">Show '+fmt(tagged.size)+' '+plural(tagged.size,'location')+' on map</button></div></div>'+
+    '<button id="visualOpen" class="visual-entry">Compare visual evidence <span>Two maps ›</span></button>'+
     '<div class="audit-actions"><button id="openLadder">Evidence ladder <span>›</span></button>'+
     '<button id="openLineage">Source lineage <span>›</span></button></div>'+
     '<div class="audit-actions"><button id="openStability">Spatial stability</button><button id="openDependence">Dependence</button>'+
@@ -170,10 +173,11 @@ function showEvidence(state,i,scroll=0){
     const top=hits.scrollTop,offset=$('content').scrollTop;
     openLadder(key,lineage,()=>{
       showEvidence(state,i,top);$('content').scrollTop=offset;
-      $(lineage?'openLineage':'openLadder').focus({preventScroll:true});
+      $(lineage==='visual'?'visualOpen':lineage?'openLineage':'openLadder').focus({preventScroll:true});
     });
   }
   $('openLadder').onclick=()=>review(false);
+  $('visualOpen').onclick=()=>review('visual');
   $('openLineage').onclick=()=>review(true);
   $('openStability').onclick=()=>review('stability');
   $('openDependence').onclick=()=>review('dependence');

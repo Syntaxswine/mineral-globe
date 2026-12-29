@@ -4,6 +4,7 @@ const fs=require('node:fs'),z=require('node:zlib'),crypto=require('node:crypto')
 const path=require('node:path'),assert=require('node:assert/strict');
 const E=require('./engine.js'),adapt=require('./adapt.js'),Ori=require('./originals.js');
 const L=require('./ladder.js'),F=require('./notes.js'),S=require('./sensitivity.js');
+const V=require('./comparison.js');
 const root=path.resolve(__dirname,'../../..');
 const m=JSON.parse(fs.readFileSync(path.join(root,'provenance.json')));
 const html=fs.readFileSync(path.join(root,'index.html'),'utf8');
@@ -101,7 +102,7 @@ function study(i,place,name,minerals,tab='band'){
   assert.ok(fit().angle<.001);
   const original=run();
   for(const key of ['positions','separate','joint'])assert.deepEqual(original.after[key],a[key]);
-  return {a,state,run,fit};
+  return {a,state,run,fit,model:V.prepare(a,points,o)};
 }
 const values=s=>[...s.listed,...s.total];
 if(baseline){
@@ -151,5 +152,64 @@ if(baseline){
   k.state.add=lines[0].codes;
   assert.deepEqual(values(k.run().after.positions),[2,1,12,23]);
   assert.deepEqual(values(k.run().trial.positions),[11,1,12,23]);
+  const replay=V.survey(E,db,src,notes,F.searchPresets());
+  assert.equal(replay.rows.length,2189);
+  assert.equal(replay.rows.filter(r=>r.geo).length,955);
+  const changes=(left,right)=>replay.rows.filter(({results:r})=>
+    values(r[left]).join()!==values(r[right]).join()).map(r=>r.i);
+  const shifts=(left,right)=>replay.rows.filter(({results:r})=>
+    (r[left].span?r[left].state:null)!==(r[right].span?r[right].state:null)).map(r=>r.i);
+  assert.deepEqual(changes('filed','traced'),[433,671,679,1513]);
+  assert.deepEqual(changes('archived','traced'),[433,1513]);
+  assert.equal(changes('filed','linked').length,13);
+  assert.deepEqual(shifts('shared','archived'),[63,424,427,433,1493]);
+  assert.deepEqual(shifts('filed','local'),[429]);
+  assert.deepEqual(shifts('local','scope'),[429,433]);
+  assert.deepEqual(shifts('traced','located'),[671,679]);
+  for(const entry of replay.rows){
+    if(!entry.geo)assert.deepEqual(entry.results.filed,entry.results.traced);
+    for(const v of Object.values(entry.results))assert.ok(v.listed.every((n,i)=>n<=v.total[i]));
+  }
+  const view=(s,key,...ids)=>V.evaluate(E,s.model,key,new Set(ids));
+  const nm=study(1,'Hendrickson','Ankerite',['pyrite','arsenopyrite','native_gold']);
+  const ca=study(1,'Jumper & Golden Rule Group','Ankerite',['quartz','pyrite','native_gold']);
+  assert.deepEqual(values(view(nm,'local')),[4,3,26,58]);
+  assert.equal(view(nm,'traced').state,'wide');
+  assert.equal(view(nm,'local').fit.span.toFixed(2),'18.49');
+  assert.equal(view(nm,'scope').state,'gap');
+  assert.equal(view(nm,'scope').dimensions.maxGap.toFixed(2),'11.04');
+  assert.equal(view(ca,'scope').state,'line');
+  assert.equal(view(ca,'scope').fit.width.toFixed(2),'0.80');
+  const failedPositions=s=>V.omissions(E,view(s,s===nm?'local':'scope'),s.model.o)
+    .filter(x=>x.state==='gap').map(x=>s.a.records.find(r=>r.id===x.id).code);
+  assert.deepEqual(failedPositions(ca),['10034614']);
+  assert.ok(failedPositions(nm).includes('10308962'));
+  assert.equal(view(ca,'scope','10034614').state,'gap');
+  assert.equal(view(ca,'scope','10034614').dimensions.maxGap.toFixed(2),'8.20');
+  assert.deepEqual(values(view(ca,'filed')),[4,1,15,5]);
+  assert.deepEqual(values(view(ca,'archived')),[5,1,15,5]);
+  assert.deepEqual(values(view(ca,'traced')),[6,2,15,5]);
+  assert.equal(view(ca,'traced').gap,0);
+  assert.equal(view(ca,'traced').fit.span.toFixed(2),'17.12');
+  for(const code of ['10077877','10310611']){
+    assert.equal(view(ca,'traced',code).state,'band');
+    assert.equal(view(ca,'scope',code).state,'line');
+  }
+  assert.equal(view(ca,'traced','10072448').state,'line');
+  assert.deepEqual(values(ca.a.positions),[4,1,15,5]);
+  assert.deepEqual(values(V.controls(L,ak.a,view(ak,'traced')).joint),[1,1,6,6]);
+  assert.deepEqual(values(V.controls(L,ak.a,view(ak,'located')).joint),[0,1,5,6]);
+  assert.equal(view(k,'shared').n,13);
+  assert.equal(view(k,'traced').state,'few');
+  assert.equal(view(id,'analogy').n,21);
+  assert.equal(V.report({source:'MED',mineral:'Ankerite'},{code:'10077899'}),undefined);
+  const r={id:1,code:'10077899',side:0,listed:false},s={...r,code:'other',listed:true};
+  const collocated=(records,role,omit=[])=>V.evaluate(E,V.prepare({source:'MRDS',mineral:'Ankerite',records},
+    [{id:1,x:0,y:0}],{role,radius:15,minimum:5}),'traced',new Set(omit));
+  assert.equal(collocated([r],'ore').n,0);
+  assert.equal(collocated([r,s],'all').n,1);
+  assert.equal(collocated([r,s],'all',['other']).n,1);
+  assert.equal(collocated([r,s],'all',['other',r.code]).gap,null);
+  console.log('Verified visual comparisons, eligibility, coverage and report-based changes.');
 }
 console.log('Verified candidate mentions, location exclusions, work and list controls, fixed-list trials.');

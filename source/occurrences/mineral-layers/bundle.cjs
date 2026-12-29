@@ -29,14 +29,14 @@ module.exports=function bundle(script){
   const worker=['const additional='+read('other.json').trim()+';',
     'const missingPayload="'+missing+'",lineagePayload="'+lineage+'";',
     'const notesPayload="'+notes+'";',
-    engine,read('adapt.js'),read('originals.js'),read('ladder.js'),read('notes.js'),read('worker.js')].join('\n');
-  const ui='<style>'+read('theme.css')+'\n'+read('radii.css')+'\n'+read('missing.css')+'</style>'+read('view.html');
+    engine,read('adapt.js'),read('originals.js'),read('ladder.js'),read('notes.js'),read('comparison.js'),read('worker.js')].join('\n');
+  const ui='<style>'+read('theme.css')+'\n'+read('radii.css')+'\n'+read('missing.css')+'\n'+read('visual.css')+'</style>'+read('view.html');
   const scriptBody=[
     'const mineralLayers=(()=>{',
     'const workerSource='+JSON.stringify(worker)+',markup='+JSON.stringify(ui)+';',
     'const globeStyle='+JSON.stringify(read('globe.css'))+';',
-    engine,read('ladder.js'),read('sensitivity.js'),
-    'function explorer(root,host,source){',map,read('radii.js'),read('missing.js'),read('evidence.js'),read('scope.js'),read('review.js'),app,'}',
+    engine,read('ladder.js'),read('sensitivity.js'),read('comparison.js'),
+    'function explorer(root,host,source,landing){',map,read('radii.js'),read('missing.js'),read('evidence.js'),read('scope.js'),read('review.js'),read('visual.js'),app,'}',
     read('globe.js'), '})();'
   ].join('\n');
   return replaceOnce(script,"\n"+"mineLayer.followMine()",'\n'+scriptBody+'\nmineLayer.followMine()');

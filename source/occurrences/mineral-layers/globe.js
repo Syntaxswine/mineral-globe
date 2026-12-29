@@ -40,12 +40,14 @@ function dropOverlay(){
   zoom=Math.min(zoom,44);render();
 }
 const route='#mineral-layers';
-function close(){
+const routes=new Map([[route,''],[route+'/compare','compare'],[route+'/hendrickson','10308009'],
+  [route+'/jumper-golden-rule','10077899']]);
+function close(keepRoute){
   dropOverlay();
   if(panel.open)panel.close();
   if(app){app.dispose();app=null;}
   root.replaceChildren();extra=[];
-  if(location.hash===route){
+  if(keepRoute!==true&&routes.has(location.hash)){
     // Preserve the base URL, including the local file path for offline copies.
     try{history.replaceState(history.state,'',location.href.split('#')[0]);}catch{}
   }
@@ -56,7 +58,7 @@ function open(id){
   panel.showModal();
   if(!app){
     root.innerHTML=markup;
-    app=explorer(root,host,workerSource);
+    app=explorer(root,host,workerSource,routes.get(location.hash));
   }else app.refresh();
   if(id!=null)app.inspect(id);
   root.getElementById('exit').focus({preventScroll:true});
@@ -65,11 +67,11 @@ launch.onclick=()=>open();
 panel.oncancel=e=>{e.preventDefault();close();};
 $('reset').addEventListener('click',()=>{if(overlay)close()});
 window.addEventListener('hashchange',()=>{
-  if(location.hash===route)open();
-  else if(app)close();
+  if(app)close(true);
+  if(routes.has(location.hash))open();
 });
 window.addEventListener('pagehide',e=>{if(!e.persisted)app?.dispose()});
-if(location.hash===route)open();
+if(routes.has(location.hash))open();
 
 function project(o){
   panel.close();

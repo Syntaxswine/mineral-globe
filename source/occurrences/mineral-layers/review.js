@@ -172,7 +172,7 @@ function showTest(a,mode,right,selected,trace){
 // Survey results point back to an exact search and pattern. Opening a case
 // runs that search in the main explorer, without changing the atlas catalogue.
 let pendingCase=null,fullSurvey=null;
-function caseStudies(){
+function caseStudies(landing){
   const examples=[
     ['Cunningham · Alaska','Jamesonite','Omit questioned locations, then test the Wackwitz section description.',
       ['arsenopyrite','native_gold','stibnite'],{scope:'all',strict:false},'stability','10097560'],
@@ -183,7 +183,11 @@ function caseStudies(){
     ['Nicolasa · Chile','Gypsum','Review a small comparison dominated by a regional compilation.',
       ['hematite','chrysocolla'],{against:'neighbors',k:2,radius:35},'dependence'],
     ['Kennedy Mine · California','Ankerite','Test the effect of counting a repeated 3,816-character comment.',
-      ['quartz','pyrite','arsenopyrite'],{},'notes','10310634','line']
+      ['quartz','pyrite','arsenopyrite'],{},'notes','10310634','line'],
+    ['Hendrickson · Alaska','Ankerite','Check the pit bedrock and test the gap without the Nome district summary.',
+      ['pyrite','arsenopyrite','native_gold'],{scope:'all',strict:false},'visual','10308009'],
+    ['Jumper & Golden Rule Group · California','Ankerite','Compare the Great App and Norwegian veins with the overlapping Jamestown record.',
+      ['quartz','pyrite','native_gold'],{scope:'all',strict:false},'visual','10077899']
   ];
   openDialog('Case studies','<button id="caseBack" class="audit-text">← Missing minerals</button>'+
     '<p>Opening a study sets the search filters and selects its band or line. Test changes stay local to the review.</p>'+
@@ -194,6 +198,11 @@ function caseStudies(){
     const [title,mineral,,keys,settings,mode,code,tab='band']=examples[+button.dataset.case];
     launchCase({tab,place:title.split(' · ')[0],keys,key:-1-meta.missingNames.indexOf(mineral),settings,mode,code,back:caseStudies});
   };
+  if(typeof landing==='string'){
+    const i=examples.findIndex(example=>example[6]===landing);
+    if(i>=0)root.querySelector('[data-case="'+i+'"]').click();
+    else run();
+  }
 }
 function launchCase(example){
   openDialog('Evidence review','<p id="casePending" role="status">Opening '+esc(example.place)+'…</p>');
@@ -223,7 +232,7 @@ function finishCase(id){
   const c=pendingCase;
   if(!detail.missing?.rows.some(r=>r.key===c.key)){caseUnavailable();return;}
   pendingCase=null;
-  openLadder(c.key,c.mode,c.back,c.code);
+  openLadder(c.key,c.mode,c.back,c.code,c.visual);
 }
 
 function surveyView(all,view={}){

@@ -94,6 +94,8 @@ self.onmessage=async ({data:m})=>{
       }
       const result=EvidenceLadder.build(input,await lineage);
       postMessage({type:'ladder',request:m.request,token:m.token,result});
+    }else if(m.type==='visual'){
+      postMessage({type:'visual',...VisualEvidence.survey(E,db,originals,await readNotes(),FieldNotes.searchPresets())});
     }else if(m.type==='survey'){
       const current=m.all?null:{selection,lists:analysis.lists};
       postMessage({type:'survey',request:m.request,all:m.all,...(await readNotes()).survey(E,db,originals,current)});
