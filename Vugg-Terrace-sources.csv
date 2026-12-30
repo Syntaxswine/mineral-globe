@@ -1,0 +1,122 @@
+﻿file,url,sha256,bytes,scope
+terrace104/sig.xml,https://sigam.segemar.gov.ar/geoserver217/ows?service=WFS&version=2.0.0&request=GetCapabilities,05c5c4c0c7c70df9ba7420aa4ec025d7e02595ccb100caefac28809f51c556bf,177438,Source snapshot
+terrace104/arg.xml,https://wms.ign.gob.ar/geoserver/ows?service=WFS&version=2.0.0&request=GetCapabilities,9682681a0048c535e1a9e916acf2314a10560cb0a051af56de5813f4b030dcd5,540749,Source snapshot
+terrace104/sig.html,https://sigam.segemar.gov.ar/sigam/geoservicios/,ba1f25a08bef29ab7c4eba159873ea95e489f719c78e613fe5b8baa1b4967acd,162438,Source snapshot
+terrace104/deposit.html,https://sigam.segemar.gov.ar/segedoc/res/img/sigam_yacimientos/index.html,944b08af06743596f1148c2867afb8d0999c202294835133f7f231eaf6225192,683399,Source snapshot
+terrace104/sig25.pdf,https://aceroyroca.com/wp-content/uploads/2026/05/Base-de-datos-de-yacimientos-de-la-Republica-Argentina.-Informe-anual-2025.pdf,564245ede99e66ad57559d0227e8bd610158c3fdf90e4da376a6aebbf8e5bc7e,3281990,"SEGEMAR report, mirror"
+terrace104/mina.json,https://wms.ign.gob.ar/geoserver/ows?service=WFS&version=2.0.0&request=GetFeature&typeNames=ign:puntos_de_extraccion_AA010&srsName=EPSG:4326&outputFormat=application%2Fjson,8e102cf26bfa78dc2e3b5b1554aa728fa4a0f39238d987573c8ec775d5c667e3,656850,Source snapshot
+terrace104/cantera.json,https://wms.ign.gob.ar/geoserver/ows?service=WFS&version=2.0.0&request=GetFeature&typeNames=ign:areas_de_extraccion_AA012&srsName=EPSG:4326&outputFormat=application%2Fjson,c01a33497d9f2a6e0425559d15054cd29215c984ab9506908d95d7860d9dbbc1,671213,Source snapshot
+terrace104/ind.json,https://sigam.segemar.gov.ar/geoserver217/ows?service=WFS&version=2.0.0&request=GetFeature&typeNames=sigam:e250K.DepositMinIndust&srsName=EPSG:4326&outputFormat=application%2Fjson,068b710c32d7b7a9a862b715f03f43fd37b1a79b42cfaab05cc73aae692d716b,1100438,Source snapshot
+terrace104/met.json,https://sigam.segemar.gov.ar/geoserver217/ows?service=WFS&version=2.0.0&request=GetFeature&typeNames=sigam:e250K.DepositMetalif&srsName=EPSG:4326&outputFormat=application%2Fjson,4c874e29a96647a5788529327a0642137bdda1483989691e4a5c1307e0df410e,1725600,Source snapshot
+terrace104/hot.json,https://sigam.segemar.gov.ar/geoserver217/ows?service=WFS&version=2.0.0&request=GetFeature&typeNames=sigam:e2.5M.ManifestacionesTermales&srsName=EPSG:4326&outputFormat=application%2Fjson,7f42cf9dbc5889dc0f00d549418f474920f762d88dde5afac19f38db1a6a74d5,284916,Source snapshot
+terrace104/mina.zip,https://wms.ign.gob.ar/geoserver/ows?service=WFS&version=2.0.0&request=GetFeature&typeNames=ign:puntos_de_extraccion_AA010&srsName=EPSG:4326&outputFormat=SHAPE-ZIP,53595f9840f7f60396c9e52334b36c70c0bc989f9968de4c16f569105ebacbdb,79340,Source snapshot
+terrace104/cantera.zip,https://wms.ign.gob.ar/geoserver/ows?service=WFS&version=2.0.0&request=GetFeature&typeNames=ign:areas_de_extraccion_AA012&srsName=EPSG:4326&outputFormat=SHAPE-ZIP,18c39c277f98ef303ff655f4ac334724369af21f65efe67e5a3a5bb62aa0c6de,235178,Source snapshot
+terrace104/ind.zip,https://sigam.segemar.gov.ar/geoserver217/ows?service=WFS&version=2.0.0&request=GetFeature&typeNames=sigam:e250K.DepositMinIndust&srsName=EPSG:4326&outputFormat=SHAPE-ZIP,21c7768cdbe69b3ac80031b94fcb897621fd4ae210878138345425b67fcb10eb,171714,Source snapshot
+terrace104/met.zip,https://sigam.segemar.gov.ar/geoserver217/ows?service=WFS&version=2.0.0&request=GetFeature&typeNames=sigam:e250K.DepositMetalif&srsName=EPSG:4326&outputFormat=SHAPE-ZIP,53080a07bf512f5a54fe9479ec880b116bf9a9014669a02d66592b3615a80f87,359536,Source snapshot
+terrace104/hot.zip,https://sigam.segemar.gov.ar/geoserver217/ows?service=WFS&version=2.0.0&request=GetFeature&typeNames=sigam:e2.5M.ManifestacionesTermales&srsName=EPSG:4326&outputFormat=SHAPE-ZIP,c71bc5561fbf7003a7045383bc77a7b0f0a147806f932b5ecca90b4874efacff,30981,Source snapshot
+terrace104/capas.html,https://www.ign.gob.ar/NuestrasActividades/InformacionGeoespacial/CapasSIG,d5b059b25decf106dd031ba4a42ed3c20da5b52aecc112fdadeb8e3ff7b0b698,387303,Source snapshot
+terrace104/ann.html,https://www.argentina.gob.ar/noticias/el-segemar-presenta-el-informe-anual-2025-de-la-base-de-datos-de-yacimientos-de-la,b82edfe751689c748fa4b9e72c19e571d9448d90d140c7eb379fdbde996f7c7a,38242,Source snapshot
+terrace104/sigam.html,https://sigam.segemar.gov.ar/sigam/ide/,28edfe32a0539d5d7159e759311968695bbaf4a3d18209010fc208217e57799a,180876,Source snapshot
+terrace104/dic.html,https://www.ign.gob.ar/NuestrasActividades/InformacionGeoespacial/catalogo-de-objetos-geograficos,c3f0fcf3c3be33ecde4f27adc07ff7d87e9131329ec5fa6c5bbc4844e007d27d,78840,Source snapshot
+terrace104/arg24.pdf,https://pubs.usgs.gov/myb/vol3/2024/myb3-2024-argentina.pdf,f1f7bcd7d33e529be6e2b268e00e8f29d79ed9bb8467205d69f010f1f33135d9,406455,Source snapshot
+terrace104/terms.html,https://www.ign.gob.ar/descargas/tyc1.html,702e96596719d95c773d67112f43f8e19c304e5036a8d3941b357393436fde31,6422,Source snapshot
+terrace104/codes.xlsx,https://docs.google.com/spreadsheets/d/1fyce-4Ou7icLKKjk21Nx-tO54Ag86Lnu/export?format=xlsx,d575f689c91939bd30c6a8a978d714fbb7879498d68a109c67227c408f8c99a4,5195375,Source snapshot
+terrace104/open.html,https://www.ign.gob.ar/area-institucional/datos-abiertos,cf2c113ed0cde2ba50e80b0bb819858353af2b419ce2280ec0f31d7a956d313d,88247,Source snapshot
+terrace104/mine2.pdf,https://www.ign.gob.ar/capas-sig/metadata/puntos_de_extraccion_AA010.pdf,c44966c08b402f152d8e70d4fb985b56184cf9bb9d160c933d0a7d81a7bac198,308476,Source snapshot
+terrace104/c2.pdf,https://www.ign.gob.ar/capas-sig/metadata/areas_de_extraccion_AA012.pdf,5a2351626408c66a158a62e68ec2e8d49d84ac735e707077adc4eb1eb265e321,294597,Source snapshot
+terrace104/nat.pdf,https://api.naturalis.fcnym.unlp.edu.ar/server/api/core/bitstreams/cf8f699c-27ff-4862-a957-8ee07a63ea4a/content,c131d409b3e0a0ef5f58be78b0656e65bbe104334c533a8e7986cf0e964172f9,27941217,Source snapshot
+terrace104/sch.pdf,https://sedici.unlp.edu.ar/bitstream/handle/10915/133092/Documento_completo.pdf-PDFA.pdf?sequence=1,096cbecec8c64e21c3e180e66baeee2a9720451291abb8149a2329d756ce73e3,256184,Source snapshot
+terrace104/pa.pdf,https://panamericansilver.com/wp-content/uploads/2022/04/Manantial-Espejo-Technical-Report.pdf,36c920d42b09941b7b41d622526649a140fdd468e822f58557ddb85a3c7cbc91,6339085,Source snapshot
+terrace104/raga.pdf,https://revista.geologica.org.ar/raga/article/download/301/417/1215,25755d789ec154ac3df2e618c06d1245a3e2f2948f839b74bf212385a11f6af5,3124923,Source snapshot
+terrace104/ont.pdf,https://fmm.ru/images/e/e4/TMM_1964_15_Ontoev.pdf,178fdd56cfee266c20e2d200f62f32db9e5daa48eb0225aef2b90e8dfdb03748,2540290,Source snapshot
+terrace104/dob.pdf,https://www.fmm.ru/images/e/ea/TMM_1973_22_Dobrovolskaya_et_al.pdf,dc382e76294c99d496e21e6742bae4e2fa30fe7cb9e575997fe4b7acf9b05c99,601634,Source snapshot
+terrace104/odp.pdf,https://www-odp.tamu.edu/publications/158_SR/VOLUME/CHAP_13.PDF,ca17e688537753566540b06feabd2ade21d3a9c45dac54c029b1748bfd6be796,4473648,Source snapshot
+terrace104/jujuy.pdf,https://www.argentina.gob.ar/sites/default/files/lineamientos_estrategicos_para_la_politica_de_cti_-_jujuy.pdf,9c9c37205bed76eb5da3efc9ef240150167e4e9ac35bad36227992b3268df49b,4758574,Source snapshot
+terrace104/dp13.html,https://sigam.segemar.gov.ar/segedoc/res/img/sigam_yacimientos/dp13.html,dafb758f27d418cc1b38a0e55e0cca2ca029a7cf9b72de9d45b7c10a7937dd49,10852,Individual deposit card
+terrace104/dp39.html,https://sigam.segemar.gov.ar/segedoc/res/img/sigam_yacimientos/dp39.html,c1e64e2e0ce5010ebc9a642e8bb07ddc2a9cf5e30c37ab41b44bd4ecbbb8c5f9,11685,Individual deposit card
+terrace104/dp63.html,https://sigam.segemar.gov.ar/segedoc/res/img/sigam_yacimientos/dp63.html,465fbce261d719e11cdd127c3890e495678f568fe045a6730709a78918505a16,5093,Individual deposit card
+terrace104/dp157.html,https://sigam.segemar.gov.ar/segedoc/res/img/sigam_yacimientos/dp157.html,74dfe062a9c173a6cb371bad17663cc6c72443d755452a3c78110fc8cd19cd0d,5100,Individual deposit card
+terrace104/dp291.html,https://sigam.segemar.gov.ar/segedoc/res/img/sigam_yacimientos/dp291.html,8ceef043ac8d61869f8582943e74b600b6958ef4b789b3d82f0002874722556d,6335,Individual deposit card
+terrace104/dp316.html,https://sigam.segemar.gov.ar/segedoc/res/img/sigam_yacimientos/dp316.html,9b98a2772f5f2d0a8fbd8c2977a60c03836f3e6f0367a7abe617dadce37adafd,5317,Individual deposit card
+terrace104/dp339.html,https://sigam.segemar.gov.ar/segedoc/res/img/sigam_yacimientos/dp339.html,282d12cc501ac8f6e4368c44d4b26c8738c54736c01c3552de01523f8b67af00,10428,Individual deposit card
+terrace104/dp559.html,https://sigam.segemar.gov.ar/segedoc/res/img/sigam_yacimientos/dp559.html,7ee2ed3b2eb878a4cdabfbe3247fd2e8b8b9c514e15e3ea0a9032425571a60cd,9031,Individual deposit card
+terrace104/dp585.html,https://sigam.segemar.gov.ar/segedoc/res/img/sigam_yacimientos/dp585.html,e070597db518f779ba07a20a002b33d1e91396ade5847831be54a74bcdcd1073,9924,Individual deposit card
+terrace104/dp587.html,https://sigam.segemar.gov.ar/segedoc/res/img/sigam_yacimientos/dp587.html,5398567acb94fc012aa054722c46fcb8f68689a9160f7653abc20453b1427afb,11821,Individual deposit card
+terrace104/dp602.html,https://sigam.segemar.gov.ar/segedoc/res/img/sigam_yacimientos/dp602.html,4381f83f5793f0d3be7addf8c714ea1cd30ac5bfa69ced019a5611c254edda2d,9550,Individual deposit card
+terrace104/dp2120.html,https://sigam.segemar.gov.ar/segedoc/res/img/sigam_yacimientos/dp2120.html,36d9cc91c3cff26aaea75bc1d1c3c0edce69f1a06aaee75592891662f6cabcf0,8637,Individual deposit card
+terrace104/dp2121.html,https://sigam.segemar.gov.ar/segedoc/res/img/sigam_yacimientos/dp2121.html,1a92b20a407b231b5a3ef7739a3c326a7947f65c5432f1a79bb50320ca555441,9722,Individual deposit card
+terrace104/dp3035.html,https://sigam.segemar.gov.ar/segedoc/res/img/sigam_yacimientos/dp3035.html,bf75793d15222c23d92d12e809b22bdaaedeb467b267524c1ec29b236c4efca0,4936,Individual deposit card
+terrace104/dp3049.html,https://sigam.segemar.gov.ar/segedoc/res/img/sigam_yacimientos/dp3049.html,c7e75a7a499f3363f57a7fe5e9c7a51d09ed34cc5a7d97141ff79484350b8d93,8844,Individual deposit card
+terrace104/dp3084.html,https://sigam.segemar.gov.ar/segedoc/res/img/sigam_yacimientos/dp3084.html,04cce1ba04434780cb0eff4511a9a64719da98cd01f7a10436a9159533545a90,18433,Individual deposit card
+terrace104/dp3088.html,https://sigam.segemar.gov.ar/segedoc/res/img/sigam_yacimientos/dp3088.html,0761547e912174093312c273c48544ffe715b006d1cc117c2d3916d7ea9c5217,6184,Individual deposit card
+terrace104/dp3089.html,https://sigam.segemar.gov.ar/segedoc/res/img/sigam_yacimientos/dp3089.html,6e4df3edf9b091f12d72e3a3810e45ad8fcf495d0dd9df85b5e16e73a0d18c65,6472,Individual deposit card
+terrace104/dp3124.html,https://sigam.segemar.gov.ar/segedoc/res/img/sigam_yacimientos/dp3124.html,2b6ee6a052c13a88f098b05e23f5a0d4a4e648047f39715383ba13b9f13560e1,9595,Individual deposit card
+terrace104/dp3158.html,https://sigam.segemar.gov.ar/segedoc/res/img/sigam_yacimientos/dp3158.html,f3eb067c7cf65d76574a44ec8de58518129bbec515861e5a152b359e44167618,14783,Individual deposit card
+terrace104/dp3159.html,https://sigam.segemar.gov.ar/segedoc/res/img/sigam_yacimientos/dp3159.html,a08383bebcc781f549b03ed6ded80d829651d2e6c3670ac245ffca2af1453e53,9460,Individual deposit card
+terrace104/dp3160.html,https://sigam.segemar.gov.ar/segedoc/res/img/sigam_yacimientos/dp3160.html,22286d12e163161652bad5fd5d53ffdb155933e2e65c9be8c193e70c8fff61cd,10542,Individual deposit card
+terrace104/dp3164.html,https://sigam.segemar.gov.ar/segedoc/res/img/sigam_yacimientos/dp3164.html,a29881ed4ec3202fd778504717e703fd928d099abb0c3a0961d90452b5c74855,9687,Individual deposit card
+terrace104/dp3165.html,https://sigam.segemar.gov.ar/segedoc/res/img/sigam_yacimientos/dp3165.html,dc5650a28fb804888c69b0859cb3d7de7b8a2206e5396f2049c743aab69385b4,9014,Individual deposit card
+terrace104/dp3166.html,https://sigam.segemar.gov.ar/segedoc/res/img/sigam_yacimientos/dp3166.html,1b19bb302aff9ca539b3d8317220814abd8e3dfb2cf7b01ca67791bb8afdabff,13216,Individual deposit card
+terrace104/dp3171.html,https://sigam.segemar.gov.ar/segedoc/res/img/sigam_yacimientos/dp3171.html,a58bf43671b2e428b9036b707162ab573b17c107336eb8ac34b7bb366643a6f0,7946,Individual deposit card
+terrace104/dp3173.html,https://sigam.segemar.gov.ar/segedoc/res/img/sigam_yacimientos/dp3173.html,b32b32d6fd9b1120524b865875f6d277002dfcd29b999c07df53da71a319a989,8938,Individual deposit card
+terrace104/dp3219.html,https://sigam.segemar.gov.ar/segedoc/res/img/sigam_yacimientos/dp3219.html,5d6c6074163c78417d2870d6c5b01b103d7db66fdebc63b2f534ed488f841c74,6115,Individual deposit card
+terrace104/dp3401.html,https://sigam.segemar.gov.ar/segedoc/res/img/sigam_yacimientos/dp3401.html,7cfaac181bb495e41c298c23b1bad98416a2bba3384b55b81410d355a6935ad2,6894,Individual deposit card
+terrace104/dp4005.html,https://sigam.segemar.gov.ar/segedoc/res/img/sigam_yacimientos/dp4005.html,d04b497c31c45b2c645c853ac20c99dde5b684627011993870e57735d5c651c1,7971,Individual deposit card
+terrace104/dp4016.html,https://sigam.segemar.gov.ar/segedoc/res/img/sigam_yacimientos/dp4016.html,1b2b0a18086aebcc847517f739dfc96beabe6985bfddb9e12acfd247879342f7,7787,Individual deposit card
+terrace104/dp5013.html,https://sigam.segemar.gov.ar/segedoc/res/img/sigam_yacimientos/dp5013.html,9d70b4449b74a05a430811894b53b17a6eb6b644a7cff45e271bb8d9b8d4978b,12536,Individual deposit card
+terrace104/dp5016.html,https://sigam.segemar.gov.ar/segedoc/res/img/sigam_yacimientos/dp5016.html,4f7a0f6a251d9c29f38c0be138ec2e2152ff84b03dfcf664442c1d9952d3f485,11197,Individual deposit card
+terrace104/dp5017.html,https://sigam.segemar.gov.ar/segedoc/res/img/sigam_yacimientos/dp5017.html,77ab17c336efe784ac36b0caea2c22aa6aca1514f39754a306f050ab869313e2,9744,Individual deposit card
+terrace104/dp5022.html,https://sigam.segemar.gov.ar/segedoc/res/img/sigam_yacimientos/dp5022.html,401dbc382b7f0eb4ac5e90a43645f1a8fef804aad5c457c5284383b447223abf,11233,Individual deposit card
+terrace104/dp5023.html,https://sigam.segemar.gov.ar/segedoc/res/img/sigam_yacimientos/dp5023.html,c234aeaa2afb653e7c1388e098f1c75ae6c59dfd642b57eaf84398d3939bc752,10834,Individual deposit card
+terrace104/dp5024.html,https://sigam.segemar.gov.ar/segedoc/res/img/sigam_yacimientos/dp5024.html,60c6398420eab84ff20a8df67532ac8742f0b55eee2946c74f3a784874588165,8339,Individual deposit card
+terrace104/dp5048.html,https://sigam.segemar.gov.ar/segedoc/res/img/sigam_yacimientos/dp5048.html,1d6e10dfabb5c7ebb053fd78af4a8decc463c64811439f13d4aaf993862d8696,11610,Individual deposit card
+terrace104/dp5049.html,https://sigam.segemar.gov.ar/segedoc/res/img/sigam_yacimientos/dp5049.html,36db57b392fb261dfbcc98e0783e32bc339cc31437fc56c849a663eb3d4bb732,12912,Individual deposit card
+terrace104/dp5051.html,https://sigam.segemar.gov.ar/segedoc/res/img/sigam_yacimientos/dp5051.html,d87bc248cba8c73542715c41252bcc8133f17172a9038cccb760d69d34f80339,10978,Individual deposit card
+terrace104/dp5052.html,https://sigam.segemar.gov.ar/segedoc/res/img/sigam_yacimientos/dp5052.html,316e5d6af7d3f9c48480745439265fa1edcbfbd6bbf4f82b5a3b378b79971033,9304,Individual deposit card
+terrace104/dp5060.html,https://sigam.segemar.gov.ar/segedoc/res/img/sigam_yacimientos/dp5060.html,48294a0d9de6b890faf9b90037a8fce0a5b626deca72a2f6e51504fb1939a590,11660,Individual deposit card
+terrace104/dp5061.html,https://sigam.segemar.gov.ar/segedoc/res/img/sigam_yacimientos/dp5061.html,5177ddaf1e19912d13890217cd0b556ba062b28685c1da443cb82e9ac1e4a5d7,9904,Individual deposit card
+terrace104/dp5062.html,https://sigam.segemar.gov.ar/segedoc/res/img/sigam_yacimientos/dp5062.html,629738c875cde616fcde8a6d51a356b05939a239c5424fb53c814e938194e337,13573,Individual deposit card
+terrace104/dp5111.html,https://sigam.segemar.gov.ar/segedoc/res/img/sigam_yacimientos/dp5111.html,f030f2d2e128fb6b70d626236f12cf01771e2ccd3b7364796c3777e31d126d5f,10350,Individual deposit card
+terrace104/dp5118.html,https://sigam.segemar.gov.ar/segedoc/res/img/sigam_yacimientos/dp5118.html,473eac717d30a6bcbeb116c78b1e21bf38d3d613502a213ae3f4a6784a1c6c17,14275,Individual deposit card
+terrace104/dp5124.html,https://sigam.segemar.gov.ar/segedoc/res/img/sigam_yacimientos/dp5124.html,9646f6f74c4891e8eae560c303174c36a4f1abaa67a2f18b6adabee37359ee82,9651,Individual deposit card
+terrace104/dp5129.html,https://sigam.segemar.gov.ar/segedoc/res/img/sigam_yacimientos/dp5129.html,1670d84d945715afdc7f3dab27de3143d68c498d02418bc962e0d2ad1d106e87,8178,Individual deposit card
+terrace104/dp5134.html,https://sigam.segemar.gov.ar/segedoc/res/img/sigam_yacimientos/dp5134.html,30f476008b4c5a4f53721830d6d86dc392b92f0214fb645b870aae02667d4f19,7131,Individual deposit card
+terrace104/dp5215.html,https://sigam.segemar.gov.ar/segedoc/res/img/sigam_yacimientos/dp5215.html,6d678832d461aab2c336f61caffff5ef4a9716f71bf00df12607eee11a85833a,5907,Individual deposit card
+terrace104/dp5233.html,https://sigam.segemar.gov.ar/segedoc/res/img/sigam_yacimientos/dp5233.html,722304eb4c8c52985b299f396b7636353efb701c90a24bab0d42e8a06edad1f5,6764,Individual deposit card
+terrace104/dp11012.html,https://sigam.segemar.gov.ar/segedoc/res/img/sigam_yacimientos/dp11012.html,1ca640d5d6612d4c6c25ad33bdb080e7456cae646717e50673c79feac8e17584,8364,Individual deposit card
+terrace104/dp11037.html,https://sigam.segemar.gov.ar/segedoc/res/img/sigam_yacimientos/dp11037.html,2d701b42cbcc6b22a650d21d22a3ff2860e25ce85e1b26e2be5b91e3841a86eb,8338,Individual deposit card
+terrace104/dp11050.html,https://sigam.segemar.gov.ar/segedoc/res/img/sigam_yacimientos/dp11050.html,a0d99d4a5377d9df6e6d985927bbf49c26a6c172d260926c3b5c24a6f49675da,8950,Individual deposit card
+terrace104/dp11068.html,https://sigam.segemar.gov.ar/segedoc/res/img/sigam_yacimientos/dp11068.html,eb059294e3538f8dd2fa72643fe0f0b7973c691dd31bcf749dc61d4871d8ef09,8108,Individual deposit card
+terrace104/dp11130.html,https://sigam.segemar.gov.ar/segedoc/res/img/sigam_yacimientos/dp11130.html,ed2cc3d5d9e04aebce92078e7b4073aad9ace403efae92c328cc13d9bbf01c8c,7123,Individual deposit card
+terrace104/dp11179.html,https://sigam.segemar.gov.ar/segedoc/res/img/sigam_yacimientos/dp11179.html,f5ffcadd21759194768df1fe48f98d7e1550202d4315efb9015b57269f548e42,7548,Individual deposit card
+terrace104/dp11214.html,https://sigam.segemar.gov.ar/segedoc/res/img/sigam_yacimientos/dp11214.html,47bee56e5d98671796ac7b293e019db45887f060211596bea6338d5149d91a5f,8691,Individual deposit card
+terrace104/dp11243.html,https://sigam.segemar.gov.ar/segedoc/res/img/sigam_yacimientos/dp11243.html,5ff3529e66e55ddfd4986f7c5b044148131fe7ba544071f2922b672ef6bd77d4,9123,Individual deposit card
+terrace104/dp11261.html,https://sigam.segemar.gov.ar/segedoc/res/img/sigam_yacimientos/dp11261.html,77ea77adead6fc72f7904877243b5da8f81f7044abc78c31a883879d80b5d405,7406,Individual deposit card
+terrace104/dp11267.html,https://sigam.segemar.gov.ar/segedoc/res/img/sigam_yacimientos/dp11267.html,7b22d474e8e6e82853cc84a09d0f5a59d3e78baec027bc5b7e3a83758f44ac0e,9109,Individual deposit card
+terrace104/dp11268.html,https://sigam.segemar.gov.ar/segedoc/res/img/sigam_yacimientos/dp11268.html,d2b7b5b3d0eff84757506c6c4b324d070cb496b61d86d3785b4988031eb99214,8004,Individual deposit card
+terrace104/dp11336.html,https://sigam.segemar.gov.ar/segedoc/res/img/sigam_yacimientos/dp11336.html,d57d1c1537c8d662f6beff24ced94c6d49ecd1321dac1b161369d139b8756aed,7951,Individual deposit card
+terrace104/dp11353.html,https://sigam.segemar.gov.ar/segedoc/res/img/sigam_yacimientos/dp11353.html,2929e5c2f7e5a0081215d60719117761cf99a7ec38e60e7aaf1d5c27a4bfb5f9,6618,Individual deposit card
+terrace104/dp11354.html,https://sigam.segemar.gov.ar/segedoc/res/img/sigam_yacimientos/dp11354.html,05315ffc0b6a92412ed0ee584fdfd4b36f675aef1bbc63ffca97bce5bba1b9ab,7605,Individual deposit card
+terrace104/dp24371.html,https://sigam.segemar.gov.ar/segedoc/res/img/sigam_yacimientos/dp24371.html,e08b9d1be985cce2c7cbd330532ca24655cb0db1b1883fde67541ba9e83004ba,9113,Individual deposit card
+terrace104/dp24381.html,https://sigam.segemar.gov.ar/segedoc/res/img/sigam_yacimientos/dp24381.html,945e998a6d391fc49aff2ff3ec6094ad3a54a75fc189ae064002bcdd8c1cf604,6163,Individual deposit card
+terrace104/dp24385.html,https://sigam.segemar.gov.ar/segedoc/res/img/sigam_yacimientos/dp24385.html,7049dc1da36cbc39903375791c163564b6254932222aaed68cc1068c0c8ad0b9,9105,Individual deposit card
+terrace104/dp24520.html,https://sigam.segemar.gov.ar/segedoc/res/img/sigam_yacimientos/dp24520.html,531a9bb9217fccd193d20d7645bc7e10a0d07ddf79bc55db4164178590480a64,6500,Individual deposit card
+terrace104/dp24521.html,https://sigam.segemar.gov.ar/segedoc/res/img/sigam_yacimientos/dp24521.html,a532c789640787d766ddb490dc29561450735a3e13eb95d4aceb45de9bc6a6c1,8446,Individual deposit card
+terrace104/dp24538.html,https://sigam.segemar.gov.ar/segedoc/res/img/sigam_yacimientos/dp24538.html,a13016ab4124a9e65aa75d90c7226568cbf63a8c0981265791e867704cfba3ea,10775,Individual deposit card
+terrace104/dp24773.html,https://sigam.segemar.gov.ar/segedoc/res/img/sigam_yacimientos/dp24773.html,ae471dee63a5b33f799376e5d539c9ed7306483a477e111878757d965f3863ce,6477,Individual deposit card
+terrace104/dp24774.html,https://sigam.segemar.gov.ar/segedoc/res/img/sigam_yacimientos/dp24774.html,ed7ee96cac55ec730fa95777ce7d04a815d1cbb3f18d9b9584b470748b2cba0c,4741,Individual deposit card
+terrace104/dp24775.html,https://sigam.segemar.gov.ar/segedoc/res/img/sigam_yacimientos/dp24775.html,3fd4d96ca48332900ef3b62422b5527cca71bf8d2f1a14599dc566545ed287a7,6928,Individual deposit card
+terrace104/dp24776.html,https://sigam.segemar.gov.ar/segedoc/res/img/sigam_yacimientos/dp24776.html,171358f1c45c4271a82f9ebddf720d7eb6c94734858a6c4e8a89b5c80445e8a3,4696,Individual deposit card
+terrace104/dp24777.html,https://sigam.segemar.gov.ar/segedoc/res/img/sigam_yacimientos/dp24777.html,28a10ec718e163f12ee0c10fadb127ca618ada23688e9eeb08d21bab786fc51b,4804,Individual deposit card
+terrace104/dp24794.html,https://sigam.segemar.gov.ar/segedoc/res/img/sigam_yacimientos/dp24794.html,279b2517e732bc698210bd71392c06dba429d0d99edece78da690e20b9b368e5,5556,Individual deposit card
+terrace104/dp25659.html,https://sigam.segemar.gov.ar/segedoc/res/img/sigam_yacimientos/dp25659.html,030b146be60b4ae49b18cd299e14921147ba98c2d83213340bb8ea37bb746698,4827,Individual deposit card
+terrace104/dp25829.html,https://sigam.segemar.gov.ar/segedoc/res/img/sigam_yacimientos/dp25829.html,64238f4149bd8051f349474c33b93688f6c31605f7323d8aa0b4971abe626626,3166,Individual deposit card
+terrace104/dp26022.html,https://sigam.segemar.gov.ar/segedoc/res/img/sigam_yacimientos/dp26022.html,273abfb5a57f474b611ca2f5abd615424da95273fc3cd76e97b3f2e5a6c60c75,4570,Individual deposit card
+terrace104/dp26027.html,https://sigam.segemar.gov.ar/segedoc/res/img/sigam_yacimientos/dp26027.html,1d913ca7d3ea0068c8d3f1765ef8d764a7f7313b3e3c9514f177afd3a46b64ca,3241,Individual deposit card
+terrace104/dp26077.html,https://sigam.segemar.gov.ar/segedoc/res/img/sigam_yacimientos/dp26077.html,807866c913c6085c2bebab0808cf8d6db5380350719da95e9cf56e2b673cb33a,3160,Individual deposit card
+terrace104/dp26129.html,https://sigam.segemar.gov.ar/segedoc/res/img/sigam_yacimientos/dp26129.html,cf68112dfbb20391bc94901461ed8f5b54213edea37c8cc4a6571d257af8d0ab,5948,Individual deposit card
+terrace104/dp26138.html,https://sigam.segemar.gov.ar/segedoc/res/img/sigam_yacimientos/dp26138.html,b08cdbb4801e7c7258c87106a1e738845f4686c870473b874ae0533f0fefd940,5407,Individual deposit card
+terrace104/dp26141.html,https://sigam.segemar.gov.ar/segedoc/res/img/sigam_yacimientos/dp26141.html,4afa2fb49b8d895ab937f9e4d9a999a51ada238d1a0719b9e0ca5e19f15a13a5,5501,Individual deposit card
+terrace104/dp26196.html,https://sigam.segemar.gov.ar/segedoc/res/img/sigam_yacimientos/dp26196.html,3ec11bf587cfe89d3fa12ccf8c8f0efd2fdd284107e8282dbcec239e9b86d13a,2841,Individual deposit card
+terrace104/dp26215.html,https://sigam.segemar.gov.ar/segedoc/res/img/sigam_yacimientos/dp26215.html,f3610c9f50a69a26581794ef7133b374ada4e19ac72c231de5719f318cd48edd,2813,Individual deposit card
+terrace104/dp26259.html,https://sigam.segemar.gov.ar/segedoc/res/img/sigam_yacimientos/dp26259.html,f95a89ea9ade9c5621d66f883f086b5ec6388b832f5d07efae948d9bab36e7b6,4699,Individual deposit card

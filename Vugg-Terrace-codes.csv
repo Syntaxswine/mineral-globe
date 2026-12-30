@@ -1,0 +1,34 @@
+﻿field,code,cell,label,metadata_page,metadata_label
+FUN,-1,C5,Información no disponible,6,Información no Disponible
+FUN,2,C6,Abandonado,7,Abandonado
+FUN,4,C7,Desmantelado,7,Desmantelado
+FUN,6,C8,Activo,7,Activo
+FUN,9,C9,En construcción,7,En Construcción
+PPO,-1,C5,Información no disponible,8,Información no Disponible
+PPO,14,C6,Cal,8,Cal
+PPO,17,C7,Arcilla,8,Arcilla
+PPO,18,C8,Carbón,8,Carbón
+PPO,19,C9,Canto rodado,8,Canto Rodado
+PPO,26,C10,Cobre,,
+PPO,50,C11,Granito,9,Granito
+PPO,58,C12,Hierro,9,Hierro
+PPO,66,C13,Mármol,9,Mármol
+PPO,83,C14,Petróleo,9,Petróleo
+PPO,90,C15,Material radiactivo,9,Material Radiactivo
+PPO,93,C16,Roca,,
+PPO,95,C17,Sal,10,Sal
+PPO,105,C18,Plata,10,Plata
+PPO,152,C19,Níquel,10,Níquel
+PPO,157,C20,Petróleo y gas natural,10,Petróleo y Gas Natural
+PPO,163,C21,Helio,10,Helio
+PPO,179,C22,Grafito,10,Grafito
+PPO,185,C23,Calcita,11,Calcita
+PPO,276,C24,Gas natural,11,Gas natural
+PPO,284,C25,Mineral de oro,11,Mineral de oro
+PPO,295,C26,Cobalto,11,Cobalto
+PPO,297,C27,Carbono,11,Carbono
+PPO,356,C28,Mineral uranio,,
+PPO,263,C29,Bórax,12,Bórax
+PPO,303,C30,Litio,12,Litio
+PPO,126,C31,Cinc,12,Cinc
+PPO,59,C32,Plomo,12,Plomo

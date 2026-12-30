@@ -921,3 +921,10 @@ __pycache__/
 !/source/occurrences/scarp.py
 !/source/occurrences/scarp.js
 !/source/occurrences/check_scarp.cjs
+
+!/Vugg-Terrace*.csv
+!/Vugg-Terrace.json
+!/Vugg-Terrace.md
+!/source/occurrences/terrace.py
+!/source/occurrences/terrace.js
+!/source/occurrences/check_terrace.cjs

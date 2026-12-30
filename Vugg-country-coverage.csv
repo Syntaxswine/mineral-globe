@@ -8,7 +8,7 @@ AO,Angola,Angola,38,0,MXA 18 · AFR 8 · DIA 5 · MRDS 5 · PH 1 · GIO 1,Multip
 AI,Anguilla,Anguilla,1,0,ISP 1,Single inventory,country-list,1,0,0,0,0
 AQ,Antarctica,Antarctica,11,0,AQP 11,Single inventory,country-list,10,0,0,0,0
 AG,Antigua and Barbuda,Antigua and Barbuda,1,0,MRDS 1,Single inventory,country-list,1,0,0,0,0
-AR,Argentina,Argentina,1069,0,MRDS 1022 · LMF 21 · LAC 14 · WU 10 · PH 1 · GCO 1,Multiple inventories,country-list,1057,35,48,0,35
+AR,Argentina,Argentina,3284,989,AIM 1532 · MRDS 1022 · AIQ 405 · SGA 278 · LMF 21 · LAC 14 · WU 10 · PH 1 · GCO 1,Multiple inventories,country-list,3272,35,48,14,21
 AM,Armenia,Armenia,35,0,NEU 12 · HAY 12 · MRDS 7 · WQC 4,Multiple inventories,country-list,34,7,14,0,7
 AW,Aruba,Aruba,23,16,AWM 23,Single inventory,country-list,21,0,0,0,0
 AU,Australia,Australia,78292,614,WA 21746 · VIC 17116 · QLD 16287 · NSW 9177 · TAS 5651 · SA 5411 · NTG 1218 · MRDS 543 · GA 483 · ASI 232 · WU 183 · GCO 130 · GIO 75 · DIA 34 · PH 5 · WQC 1,Multiple inventories,country-list,78001,166,245,15,151

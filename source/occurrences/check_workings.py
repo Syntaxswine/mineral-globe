@@ -54,9 +54,9 @@ def verify_public(original=False):
     assert mine_columns.logical_digest(data)==manifest['logical_mines_sha256']
     del blob
     rows = {r[7]:r for r in data['rows']}
-    assert len(rows)==len(data['rows'])==manifest['mine_records']==698997
-    assert len(rows)+len(data['extra'])==manifest['positions']==699547
-    assert sum(r[3] not in ('United States','') for r in rows.values())==manifest['non_US']==517838
+    assert len(rows)==len(data['rows'])==manifest['mine_records']==701212
+    assert len(rows)+len(data['extra'])==manifest['positions']==701762
+    assert sum(r[3] not in ('United States','') for r in rows.values())==manifest['non_US']==520053
     assert 'LAC-288' not in rows and 'QCN-6504' in rows
     import check_minex, check_butte
     check_minex.verify(data,rows,manifest,original)
@@ -69,6 +69,8 @@ def verify_public(original=False):
     austrian.verify(data,rows,manifest,original)
     import scarp
     scarp.verify(data,rows,manifest,original)
+    import terrace
+    terrace.verify(data,rows,manifest,original)
     import emirates
     emirates.verify(data,rows,manifest,original)
     import suomi

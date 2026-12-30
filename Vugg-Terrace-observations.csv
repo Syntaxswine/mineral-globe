@@ -1,0 +1,8 @@
+﻿id,area,host,method,field,low,high,unit,file,page,locator,limit
+M1,María,Unspecified in sentence,Cryometry,Apparent NaCl equivalent,0.35,6.54,wt%,sch,5,"1215, last paragraph",Quartz and sphalerite discussed together. No host assignment for these endpoints.
+M2,María,"Drill core, to 150 m",Heating,Th,180,320,°C,sch,6,"1215–1216, page break","Peaks at 200, 240 and 275 °C. No assignment to a single host."
+M3,María,Surface,Heating,Th,200,270,°C,sch,6,"1216, top left",Most measurements. Not full range.
+M4,María,Sphalerite,"Primary two-phase, heating",Th to liquid,140,197,°C,sch,6,"1216, second paragraph",No individual measurements given.
+M5,María,Sphalerite,Final ice melting,Apparent NaCl equivalent,,12.28,wt%,sch,6,"1216, second paragraph",Maximum only. No paired Th.
+B1,Bukuka,Galena II,"Solid composition, retrospective",Bi,,7.61,%,ont,11,"144, final paragraph",Upper end for generation. No pit allocated.
+B2,Bukuka,Galena II,"Solid composition, retrospective",Ag,,3.44,%,ont,11,"144, final paragraph",Separate upper end. No paired grain or fluid.

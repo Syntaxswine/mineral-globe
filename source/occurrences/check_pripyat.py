@@ -370,7 +370,7 @@ def verify(data,rows,manifest,raw=False):
         'No rows':5,'Single inventory':77,'Multiple inventories':167}
     assert [t['gap']for t in countries if t['code']=='XK']==['Multiple inventories']
     assert sum(int(t['public_records']) for t in countries)==len(rows)-2
-    assert sum(int(t['point_records']) for t in countries)==692326
+    assert sum(int(t['point_records']) for t in countries)==694541
     actual=Counter(t['region']for t in data['osm']['records'])
     assert [t['code'] for t in study['coverage']]==ADDED
     for t in study['coverage']:

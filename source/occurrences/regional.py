@@ -261,6 +261,8 @@ def generate():
     austrian.register(put,links)
     import wit
     wit.register(put,links)
+    import terrace
+    terrace.register(put,links)
     import scarp
     scarp.register(put,links)
     import emirates
