@@ -1,0 +1,25 @@
+﻿file,url,locator,bytes,sha256
+agder100/ra.json,https://kartkatalog.geonorge.no/api/getdata/c72906a0-2bc2-41d7-bea2-c92d368e3c49,,22804,da2189934f4a0af8dfe1ce5b4d00bfe1f47870ff6f79a9b067870e376d029919
+agder100/rafeed.xml,https://nedlasting.geonorge.no/geonorge/ATOM-feeds/Kulturminner_AtomFeedFGDB.xml,,781685,0723cef37b2d1e43ee41585790616549e70ec52f287a8d910976c96ae8ab9761
+agder100/raa.zip,https://nedlasting.geonorge.no/geonorge/Kulturminner/Kulturminner/FGDB/Kulturminner_0000_Norge_25833_Kulturminner_FGDB.zip,enkeltminne · national EPSG:25833 or Iveland EPSG:25832,254150275,aa807a086634f7e5dfc1333e27372da93252ee6e6d63ec051814657ff824980c
+agder100/iv.zip,https://nedlasting.geonorge.no/geonorge/Kulturminner/Kulturminner/FGDB/Kulturminner_4218_Iveland_25832_Kulturminner_FGDB.zip,enkeltminne · national EPSG:25833 or Iveland EPSG:25832,308953,74915a4fdf4564be9ea00d2eb049cafdae6758049d1156f5944578838e080940
+agder100/ra.pdf,https://register.geonorge.no/data/documents/produktspesifikasjoner_kulturminner-lokaliteter-enkeltminner-og-sikringssoner_v1_produktspesifikasjon-ra-kulturminner-les-20210217_.pdf,,1381487,bec5dc494d7f262058dbbf75a0f4fbf17d2e4177c088bdd9fa211a632bdf6a00
+agder100/art.json,https://register.geonorge.no/sosi-kodelister/kulturminner/kulturminneenkeltminneart,,344613,2c01f521d378d0b86d5c0e10faa1cf6bb5ba487cfecf1d162713c49e24d0c2c8
+agder100/spec.html,https://register.geonorge.no/produktspesifikasjoner/kulturminner-lokaliteter-enkeltminner-og-sikringssoner,,1422,86321d38fa5cb5d449db72de65ec324046edf93198ff9799cbe091f15f1ba9b3
+agder100/license.html,https://data.norge.no/nlod/no/1.0,,58775,32aa8028cd37e46ef35246bc75766df1364f2a577b38035f12c5e55e239fe552
+agder100/8152.html,https://geo.ngu.no/api/faktaark/mineralressurser2/visImiNasOreOmr.php?objid=8152,,20579,a9564a3d6774945318a618f785306d3eaa2bcfd501b8e2cec8212634fccd758a
+agder100/8153.html,https://geo.ngu.no/api/faktaark/mineralressurser2/visImiNasOreOmr.php?objid=8153,,20579,4e5bf092f457dc5b8405a80856d5e50c8e96fb702ef2bab0eb60324c9b7b8cb3
+agder100/8154.html,https://geo.ngu.no/api/faktaark/mineralressurser2/visImiNasOreOmr.php?objid=8154,,20579,de32cf44b36af1f5224c54bb4d0b88ecd63df5101bbf0ef6f9f8efad4047b4f6
+agder100/8172.html,https://geo.ngu.no/api/faktaark/mineralressurser2/visImiNasOreOmr.php?objid=8172,,20581,73f5272f91495b67c9cc44171c2b5b1aa3be1276de4ab232a888d196005a16a3
+agder100/37223.html,https://geo.ngu.no/api/faktaark/mineralressurser2/visImiNasOreOmr.php?objid=37223,,20595,c7648917de28c7d2011bbbf70d527c2faa5b6020dfb07713986e22cbe1a1dcb0
+agder100/8085.html,https://geo.ngu.no/api/faktaark/mineralressurser2/visImiNasOreOmr.php?objid=8085,,21771,aca5b349af334fee260124afcd2e7c9fae18abb4219488e8013f7b8f06b77c4a
+agder100/iveland.html,https://www.iveland.kommune.no/mineralkommunen/ivelandsgruvene/,,64014,531feccd973dc65fa1977fe14c5751386e5242a3f06dc111ee9414dcd2a79bc6
+knipan99/b.pdf,https://nva.sikt.no/registration/01993db5bb91-62183a45-4b3d-4409-8ef0-c44904b1bd1a,NVA file 3bc315e0-075b-450b-aebf-965647af9c88,3707613,4d1e226f7713cfadf05dc4b524aab71d46b007a8077310ae6f8a6ae9a213494f
+knipan99/mega.pdf,https://nva.sikt.no/registration/019d86f157e1-ac946686-38ff-4f42-af76-7be6d0acbfaa,NVA file 7a97cd16-25c8-4d5a-99fa-6ed194d69395,27640238,9ab0f4bd995e842869b7f4dd1eba51d5dab73460e64b2f8efc2b1d7a7b2a8974
+knipan99/mmc1.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0024493726000551-mmc1.xlsx,10.1016/j.lithos.2026.108454 · SM1–4,36993,c7ef0f46da2ebba1677a5f01dd98a41f389b01266f9d2d0a4070df5f67a1b5ee
+alpi91/bj.pdf,https://njg.geologi.no/images/NJG_articles/NGT_14_3_4_211-311.pdf,,5441318,6d4ab84b3dcd71fffa89123f192bd16ea281db0162180e36055ae5632e5b6688
+alpi91/peg.pdf,https://geologi.no/images/GeologiskeGuider/PEG2017_Excursion_Guide_NGF_Series_2017-6_red.pdf,,21768766,b1a9d81b4229ae13915f6739a25e67f270fbca18272579d5edbf3167e5c54a86
+ural54/nmunicipal.zip,https://nedlasting.geonorge.no/geonorge/Basisdata/Kommuner/FGDB/Basisdata_0000_Norge_25833_Kommuner_FGDB.zip,,9459460,7d6a1da6acee1b1983bfdef78375cba21a95296524eeac52b8e8967dd0eaba42
+alpi91/f40281.html,https://geo.ngu.no/api/faktaark/mineralressurser2/visIndminLokalitet.php?objid=40281&lang=nor,Gilderdalen · NGU-gilder,13675,94293649fc3bf95dc4ad9dc9214dadff012a0dca4691250af9a2bdb6496e8ad8
+alpi91/f40280.html,https://geo.ngu.no/api/faktaark/mineralressurser2/visImiNasOreOmr.php?objid=40280,Gilderdalen · NGU-gilder,21095,26ac896437c7e492e8339d78f213d6b398579fb4263688636685834c526850ee
+alpi91/got.pdf,https://repository.geologyscience.ru/server/api/core/bitstreams/ddaa24e6-15c0-4f0f-bf15-7135036d913b/content,"10.1016/j.gca.2004.01.003 · Fig 7 PDF 12, Tables 1, 5, 6, §§3.4.1–3",404980,084916d0f9bef10ea7912ac8b20c0b17a5c875de117c5678a8039b9b1f734628

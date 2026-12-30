@@ -1,0 +1,17 @@
+﻿id,place,source,pdf,locator,observation,basis,limit
+1,Frøyså 3,bj.pdf,10,220 · 11,Garnet in waste,Dump specimen,No position within the face
+2,Frøyså 4,bj.pdf,10,220–221 · 12,Garnet → dark alteration products,Alteration,Product and original garnet species open
+3,Frøyså 4,bj.pdf,10,220 · 12,Fine green perthite → coarser pink perthite,Author interpretation,Order relative to garnet change unknown
+4,Amerika,b.pdf,26,136 · 13,Green feldspar and tourmaline columns. Graphic intergrowth at the amphibolite contact. Magnetite and pyrite near the margin.,Spatial association,No sequence from proximity
+5,North of Amerika,b.pdf,26,136 · 14,Small trial north of the open cut,Possible continuation,Same dyke suggested only
+6,Amerika,bj.pdf,30,240 · 99,Pegmatite veinlets cut amphibolite,Cross-cutting,No mapped trace of a later fracture
+7,Amerika,bj.pdf,31,240–241 · 99,Fine green perthitic microcline → coarse reddish perthitic microcline,Author interpretation,Colour and texture alone cannot date a fluid event
+8,Amerika,raa.zip,,243757-0 · informasjon,"Feldspar working. Siderite, thortveitite, ilmenite, gadolinite, pyrite, magnetite and aeschynite reported",Heritage description,No growth order or sampling position
+9,Birkeland 2,bj.pdf,31,241 · 102,Cleavelandite–quartz dyke cuts microcline–quartz pegmatite,Cross-cutting,Keep separate from Birkeland 4
+10,Birkeland 2,bj.pdf,31,241 · 102,Cleavelandite may partly replace microcline,Tentative interpretation,Lilac mica surrounding fractured topaz gives no timing by itself
+11,Birkeland 3,bj.pdf,31,241 · 103,Small younger cleavelandite–quartz dyke cuts microcline–quartz body,Cross-cutting,No correlation established with the event at 2
+12,Birkeland 4,raa.zip,,243762-0 · informasjon,Smoky quartz in a feldspar working,Heritage description,Different number from the two documented intersections
+13,Pegmatite quartz,got.pdf,11,3751 · Fig. 6,Later structures cut short type II trails. Type III trails cross earlier populations and grain boundaries.,Relative timing,No trail IDs in Fig. 7
+14,Frikstadt 1b,got.pdf,10,3750 · §3.4.3,Positive final melting interpreted as trace CO₂,Phase interpretation,Table 6 reports bulk CO₂ below detection
+15,Vanne,got.pdf,10,3750 · §3.4.1,Depressed CO₂ melting in smoky quartz suggests minor other volatiles,Author interpretation,Bulk gases cannot locate methane or nitrogen in a particular inclusion
+16,Steli,b.pdf,25,135 · 7,Multiple cuts north of Vestre Frigstad,Name caution,Keep separate from Tveit 3 and from quartz labelled Steli near Dalane

@@ -897,3 +897,9 @@ __pycache__/
 !/source/occurrences/knipan.py
 !/source/occurrences/knipan.js
 !/source/occurrences/check_knipan.cjs
+!/Vugg-Agder*.csv
+!/Vugg-Agder*.json
+!/Vugg-Agder.md
+!/source/occurrences/agder.py
+!/source/occurrences/agder.js
+!/source/occurrences/check_agder.cjs

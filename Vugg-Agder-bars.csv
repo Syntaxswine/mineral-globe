@@ -1,0 +1,49 @@
+﻿id,panel,measurement,low_C,high_C,frequency,fill_keys,x,top,axis_y,px_per_count,height_units,axis_x,px_per_tick,first_tick_C,step_C,page,file,doi
+7a-1,a,First melting of ice,-34,-32,1,D,298,1089,1229,138.6,1.01,193,71,-36,2,3752,alpi91/got.pdf,10.1016/j.gca.2004.01.003
+7a-2,a,First melting of ice,-32,-30,4,FDDD,369,672,1229,138.6,4.019,193,71,-36,2,3752,alpi91/got.pdf,10.1016/j.gca.2004.01.003
+7a-3,a,First melting of ice,-30,-28,6,FFSBDR,440,396,1229,138.6,6.01,193,71,-36,2,3752,alpi91/got.pdf,10.1016/j.gca.2004.01.003
+7a-4,a,First melting of ice,-28,-26,4,SDDD,511,672,1229,138.6,4.019,193,71,-36,2,3752,alpi91/got.pdf,10.1016/j.gca.2004.01.003
+7a-5,a,First melting of ice,-26,-24,5,SBDDR,581,535,1229,138.6,5.007,193,71,-36,2,3752,alpi91/got.pdf,10.1016/j.gca.2004.01.003
+7a-6,a,First melting of ice,-24,-22,1,R,653,1088,1229,138.6,1.017,193,71,-36,2,3752,alpi91/got.pdf,10.1016/j.gca.2004.01.003
+7a-7,a,First melting of ice,-22,-20,3,BWR,724,811,1229,138.6,3.016,193,71,-36,2,3752,alpi91/got.pdf,10.1016/j.gca.2004.01.003
+7a-8,a,First melting of ice,-20,-18,3,WRR,795,811,1229,138.6,3.016,193,71,-36,2,3752,alpi91/got.pdf,10.1016/j.gca.2004.01.003
+7b-1,b,Final melting of solids,-7.0,-6.5,5,DDDDD,1678,850,1228,74.8,5.053,1595,55.8,-7.5,0.5,3752,alpi91/got.pdf,10.1016/j.gca.2004.01.003
+7b-2,b,Final melting of solids,-6.5,-6.0,7,DDDDDDD,1734,700,1228,74.8,7.059,1595,55.8,-7.5,0.5,3752,alpi91/got.pdf,10.1016/j.gca.2004.01.003
+7b-3,b,Final melting of solids,-6.0,-5.5,3,VRR,1790,999,1228,74.8,3.061,1595,55.8,-7.5,0.5,3752,alpi91/got.pdf,10.1016/j.gca.2004.01.003
+7b-4,b,Final melting of solids,-5.5,-5.0,2,VR,1845,1073,1228,74.8,2.072,1595,55.8,-7.5,0.5,3752,alpi91/got.pdf,10.1016/j.gca.2004.01.003
+7b-5,b,Final melting of solids,-5.0,-4.5,1,D,1901,1148,1228,74.8,1.07,1595,55.8,-7.5,0.5,3752,alpi91/got.pdf,10.1016/j.gca.2004.01.003
+7b-21,b,Final melting of solids,3.0,3.5,1,F,2793,1149,1228,74.8,1.056,1595,55.8,-7.5,0.5,3752,alpi91/got.pdf,10.1016/j.gca.2004.01.003
+7b-22,b,Final melting of solids,3.5,4.0,3,FFF,2848,1000,1228,74.8,3.048,1595,55.8,-7.5,0.5,3752,alpi91/got.pdf,10.1016/j.gca.2004.01.003
+7b-26,b,Final melting of solids,5.5,6.0,2,SS,3072,1074,1228,74.8,2.059,1595,55.8,-7.5,0.5,3752,alpi91/got.pdf,10.1016/j.gca.2004.01.003
+7b-27,b,Final melting of solids,6.0,6.5,1,S,3127,1149,1228,74.8,1.056,1595,55.8,-7.5,0.5,3752,alpi91/got.pdf,10.1016/j.gca.2004.01.003
+7b-28,b,Final melting of solids,6.5,7.0,6,SSSSWW,3183,776,1228,74.8,6.043,1595,55.8,-7.5,0.5,3752,alpi91/got.pdf,10.1016/j.gca.2004.01.003
+7b-29,b,Final melting of solids,7.0,7.5,9,SSWWWVVVV,3239,552,1228,74.8,9.037,1595,55.8,-7.5,0.5,3752,alpi91/got.pdf,10.1016/j.gca.2004.01.003
+7b-30,b,Final melting of solids,7.5,8.0,14,WWWWVVVRRRRRRR,3296,179,1228,74.8,14.024,1595,55.8,-7.5,0.5,3752,alpi91/got.pdf,10.1016/j.gca.2004.01.003
+7b-31,b,Final melting of solids,8.0,8.5,4,BRRR,3351,925,1228,74.8,4.051,1595,55.8,-7.5,0.5,3752,alpi91/got.pdf,10.1016/j.gca.2004.01.003
+7b-32,b,Final melting of solids,8.5,9.0,3,BBB,3406,1001,1228,74.8,3.035,1595,55.8,-7.5,0.5,3752,alpi91/got.pdf,10.1016/j.gca.2004.01.003
+7b-33,b,Final melting of solids,9.0,9.5,3,SSB,3463,1001,1228,74.8,3.035,1595,55.8,-7.5,0.5,3752,alpi91/got.pdf,10.1016/j.gca.2004.01.003
+7c-0,c,CO₂ final melting,-56.7,-56.6,5,BWRRR,232,1926,2663,146.5,5.031,202,61.7,-56.6,-0.1,3752,alpi91/got.pdf,10.1016/j.gca.2004.01.003
+7c-1,c,CO₂ final melting,-56.8,-56.7,7,WWWWRRR,294,1632,2663,146.5,7.038,202,61.7,-56.6,-0.1,3752,alpi91/got.pdf,10.1016/j.gca.2004.01.003
+7c-2,c,CO₂ final melting,-56.9,-56.8,5,BBWRR,356,1926,2663,146.5,5.031,202,61.7,-56.6,-0.1,3752,alpi91/got.pdf,10.1016/j.gca.2004.01.003
+7c-3,c,CO₂ final melting,-57.0,-56.9,2,RR,417,2367,2663,146.5,2.02,202,61.7,-56.6,-0.1,3752,alpi91/got.pdf,10.1016/j.gca.2004.01.003
+7c-4,c,CO₂ final melting,-57.1,-57.0,3,SSB,479,2219,2663,146.5,3.031,202,61.7,-56.6,-0.1,3752,alpi91/got.pdf,10.1016/j.gca.2004.01.003
+7c-5,c,CO₂ final melting,-57.2,-57.1,2,SS,541,2367,2663,146.5,2.02,202,61.7,-56.6,-0.1,3752,alpi91/got.pdf,10.1016/j.gca.2004.01.003
+7c-6,c,CO₂ final melting,-57.3,-57.2,3,SVV,602,2219,2663,146.5,3.031,202,61.7,-56.6,-0.1,3752,alpi91/got.pdf,10.1016/j.gca.2004.01.003
+7c-7,c,CO₂ final melting,-57.4,-57.3,1,V,662,2513,2663,146.5,1.024,202,61.7,-56.6,-0.1,3752,alpi91/got.pdf,10.1016/j.gca.2004.01.003
+7c-8,c,CO₂ final melting,-57.5,-57.4,1,V,725,2513,2663,146.5,1.024,202,61.7,-56.6,-0.1,3752,alpi91/got.pdf,10.1016/j.gca.2004.01.003
+7c-9,c,CO₂ final melting,-57.6,-57.5,1,V,787,2513,2663,146.5,1.024,202,61.7,-56.6,-0.1,3752,alpi91/got.pdf,10.1016/j.gca.2004.01.003
+7c-10,c,CO₂ final melting,-57.7,-57.6,2,VV,848,2367,2663,146.5,2.02,202,61.7,-56.6,-0.1,3752,alpi91/got.pdf,10.1016/j.gca.2004.01.003
+7c-11,c,CO₂ final melting,-57.8,-57.7,1,V,911,2513,2663,146.5,1.024,202,61.7,-56.6,-0.1,3752,alpi91/got.pdf,10.1016/j.gca.2004.01.003
+7d-0,d,Carbonic phase homogenization,-10,-8,1,S,2050,2596,2660,61.4,1.042,2015,70.4,-10,2,3752,alpi91/got.pdf,10.1016/j.gca.2004.01.003
+7d-1,d,Carbonic phase homogenization,-8,-6,1,S,2120,2596,2660,61.4,1.042,2015,70.4,-10,2,3752,alpi91/got.pdf,10.1016/j.gca.2004.01.003
+7d-7,d,Carbonic phase homogenization,4,6,1,S,2541,2596,2660,61.4,1.042,2015,70.4,-10,2,3752,alpi91/got.pdf,10.1016/j.gca.2004.01.003
+7d-8,d,Carbonic phase homogenization,6,8,3,SBW,2613,2474,2660,61.4,3.029,2015,70.4,-10,2,3752,alpi91/got.pdf,10.1016/j.gca.2004.01.003
+7d-9,d,Carbonic phase homogenization,8,10,3,SSW,2684,2474,2660,61.4,3.029,2015,70.4,-10,2,3752,alpi91/got.pdf,10.1016/j.gca.2004.01.003
+7d-10,d,Carbonic phase homogenization,10,12,2,VV,2754,2536,2660,61.4,2.02,2015,70.4,-10,2,3752,alpi91/got.pdf,10.1016/j.gca.2004.01.003
+7d-11,d,Carbonic phase homogenization,12,14,7,BWWWVVV,2824,2227,2660,61.4,7.052,2015,70.4,-10,2,3752,alpi91/got.pdf,10.1016/j.gca.2004.01.003
+7d-13,d,Carbonic phase homogenization,16,18,3,WVV,2966,2474,2660,61.4,3.029,2015,70.4,-10,2,3752,alpi91/got.pdf,10.1016/j.gca.2004.01.003
+7d-14,d,Carbonic phase homogenization,18,20,3,BVV,3036,2474,2660,61.4,3.029,2015,70.4,-10,2,3752,alpi91/got.pdf,10.1016/j.gca.2004.01.003
+7d-16,d,Carbonic phase homogenization,22,24,2,BB,3177,2536,2660,61.4,2.02,2015,70.4,-10,2,3752,alpi91/got.pdf,10.1016/j.gca.2004.01.003
+7d-17,d,Carbonic phase homogenization,24,26,1,W,3249,2597,2660,61.4,1.026,2015,70.4,-10,2,3752,alpi91/got.pdf,10.1016/j.gca.2004.01.003
+7d-19,d,Carbonic phase homogenization,28,30,2,SW,3389,2536,2660,61.4,2.02,2015,70.4,-10,2,3752,alpi91/got.pdf,10.1016/j.gca.2004.01.003
+7d-20,d,Carbonic phase homogenization,30,32,17,SSSSSBWRRRRRRRRRR,3459,1613,2660,61.4,17.052,2015,70.4,-10,2,3752,alpi91/got.pdf,10.1016/j.gca.2004.01.003

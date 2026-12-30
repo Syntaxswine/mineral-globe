@@ -164,7 +164,7 @@ NU,Niue,Niue,2,0,PAC 2,Single inventory,country-list,2,0,0,0,0
 NF,Norfolk Island,Norfolk Island,1,0,ARE 1,Single inventory,country-list,1,0,0,0,0
 MK,North Macedonia,Macedonia,24,8,PLY 8 · EUR 7 · MRDS 6 · GCO 3,Multiple inventories,country-list,24,19,27,0,19
 MP,Northern Mariana Islands,Northern Mariana Islands,2,0,PH 2,Single inventory,country-list,1,0,0,0,0
-NO,Norway,Norway,18731,4680,NGP 9121 · KNO 4504 · NGM 2830 · DMF 2199 · MRDS 35 · EUR 34 · GIO 3 · GCO 3 · PH 2,Multiple inventories,country-list,17130,17,19,12,5
+NO,Norway,Norway,19711,5138,NGP 9121 · KNO 4504 · NGM 2830 · DMF 2199 · RAK 980 · MRDS 35 · EUR 34 · GIO 3 · GCO 3 · PH 2,Multiple inventories,country-list,17984,17,19,12,5
 OM,Oman,Oman,8,0,MEA 4 · MRDS 4,Multiple inventories,country-list,7,34,38,0,34
 PK,Pakistan,Pakistan,73,0,SWA 38 · MRDS 13 · ASI 10 · GCO 9 · GIO 2 · PH 1,Multiple inventories,country-list,73,36,40,1,35
 PW,Palau,Palau,12,8,GAZ 12,Single inventory,country-list,7,0,0,0,0
@@ -211,7 +211,7 @@ ES,Spain,Spain,18485,180,ES 16789 · CVC 1434 · MRDS 112 · PLY 83 · EUR 44 ·
 LK,Sri Lanka,Sri Lanka,35,0,IPP 15 · MRDS 13 · ASI 5 · QIN 2,Multiple inventories,country-list,32,23,28,3,20
 SD,Sudan,Sudan,75,12,MXA 37 · AFR 17 · PLY 12 · MRDS 8 · GIO 1,Multiple inventories,country-list,75,24,24,0,24
 SR,Suriname,Suriname,44,0,MRDS 30 · LMF 8 · LAC 3 · WU 2 · DIA 1,Multiple inventories,country-list,42,7,9,0,7
-SJ,Svalbard and Jan Mayen,Svalbard and Jan Mayen,27,0,NPI 27,Single inventory,country-list,29,0,0,0,0
+SJ,Svalbard and Jan Mayen,Svalbard and Jan Mayen,126,64,RAK 99 · NPI 27,Multiple inventories,country-list,106,0,0,0,0
 SE,Sweden,Sweden,16975,0,SWR 16130 · SGU 707 · MRDS 77 · EUR 41 · SDR 9 · GIO 6 · WU 5,Multiple inventories,country-list,16463,25,44,5,20
 CH,Switzerland,Switzerland,1610,0,CHQ 1609 · EUR 1,Multiple inventories,country-list,1601,27,29,0,27
 SY,Syrian Arab Republic,Syria,10,0,MRDS 6 · MEA 2 · PH 2,Multiple inventories,country-list,10,17,17,0,17

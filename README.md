@@ -2,6 +2,8 @@
 
 [Explore the public globe](https://syntaxswine.github.io/mineral-globe/) or [save one complete HTML file for offline use](https://syntaxswine.github.io/mineral-globe/offline.html). This research globe accompanies [Vugg Simulator](https://github.com/Syntaxswine/vugg-simulator). [Crystal Atlas](https://github.com/Syntaxswine/crystal-atlas) is a separate collection of mineral ancestry diagrams.
 
+[**Three quarries in one outline**](https://syntaxswine.github.io/mineral-globe/#registers/agder/plans/226649-1) · Why do two mineral lists disagree about spessartine? Inspect the edge of a Frøyså working, [check all six corridor widths at Amerika](https://syntaxswine.github.io/mineral-globe/#registers/agder/strips/RAK-243757-0) or [compare trace CO₂ with a bulk non-detection](https://syntaxswine.github.io/mineral-globe/#registers/agder/series/Qz1b). [Reproduce the 54 comparisons and 1,079 Norwegian heritage references](Vugg-Agder.md), including 99 in Svalbard.
+
 [**What survives dissolution?**](https://syntaxswine.github.io/mineral-globe/#registers/knipan/corridor/5) · Storsynken still lists quartz. A specimen shows where some disappeared. [Follow one cavity crystal through five growth zones](https://syntaxswine.github.io/mineral-globe/#registers/knipan/zones/F), [move the anchors of a proposed corridor](https://syntaxswine.github.io/mineral-globe/#registers/knipan/strips/1) or [check 4,504 new Norwegian map features and all 54 patterns](Vugg-Knipan.md).
 
 [**What did the tide bring in?**](https://syntaxswine.github.io/mineral-globe/#registers/craie/sands/1) · In Brittany two mineral bands follow the same nine alluvial lists. A survey found staurolite in 34 of 38 Groix beach samples where the island’s twelve catalogue lists never mention it. [Check the stations and 30,910 French quarry records](Vugg-Craie.md), [split a gallery alignment](https://syntaxswine.github.io/mineral-globe/#registers/craie/galleries) or [compare the chloride in two calcites](https://syntaxswine.github.io/mineral-globe/#registers/craie/contrasts/71).
@@ -552,7 +554,7 @@ Open **Check precursor broths** and pick a scenario. Every initial field has a f
 
 ## Coverage
 
-The public snapshot includes **681,799 mine and quarry records**, of which **500,640** carry an identified geographic label other than United States, including separately listed territories. One has no country. Survey coverage is uneven. Records can overlap across inventories. An abandoned or historic working may lack evidence of production. Blank commodities and dates remain unknown.
+The public snapshot includes **682,878 mine and quarry records**, of which **501,719** carry an identified geographic label other than United States, including separately listed territories. One has no country. Survey coverage is uneven. Records can overlap across inventories. An abandoned or historic working may lack evidence of production. Blank commodities and dates remain unknown.
 
 There are **280 reviewed growth observations across 134 mineral pairs and 52 records**. Each arrow has a local scope. A plus sign leaves the order unresolved. Some claims share a source passage. The 529 growth links include 245 rows with an identifiable host stage. Trapping can occur after host growth. No simulator recipes were changed.
 

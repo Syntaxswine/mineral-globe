@@ -15,7 +15,8 @@ def verify(data,rows,table,manifest):
     world={r['code']:r for r in data['world']}
     assert len(world)==250 and world['XK']['reference']=='Natural Earth supplemental unit'
     assert {k:world[k]['public_records'] for k in ('SJ','MT','HK','QA','LB','XK')}==dict(
-        SJ=27,MT=1,HK=2,QA=1,LB=6,XK=8)
+        SJ=126,MT=1,HK=2,QA=1,LB=6,XK=8)
+    assert Counter(k.split('-')[0] for k,r in rows.items() if r[3]=='Svalbard and Jan Mayen')=={'NPI':27,'RAK':99}
     assert Counter(r[3]for k,r in rows.items()if k.startswith('PLY-')and r[3]in ('Lebanon','Kosovo'))=={'Lebanon':1,'Kosovo':5}
     assert sum(1 for k,t in world.items() if k!='XK' and t['point_records'])==237
     assert sum(1 for k,t in world.items() if k!='XK' and t['public_records'])==244
