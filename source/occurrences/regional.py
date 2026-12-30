@@ -261,6 +261,8 @@ def generate():
     austrian.register(put,links)
     import wit
     wit.register(put,links)
+    import emirates
+    emirates.register(put,links)
     import suomi
     suomi.register(put,links)
     import agder

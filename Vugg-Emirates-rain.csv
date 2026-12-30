@@ -1,0 +1,5 @@
+﻿ref,key,mode,page,dms_n,dms_w,lat,lon,rose,reported,samples,reading,m150,m144
+34,34,printed,27,63 14 30,146 32 17,63.24166666666667,-146.53805555555556,,"cp, br",79IL042,Cu–Ag vein in greenstone. No Rose 8 reference. MH144 cites S34.,30002.4,28017.3
+62,62,printed,30,63 19 15,145 57 54,63.32083333333334,-145.96499999999997,4,"cp, py, bn",79IL018A and 79IL019A–E,"Massive sulfide bands in garnet skarn. Cu 6000, Ag 3, Au 0.15, Co 2000 ppm maxima.",108.0,2500.6
+64,64,printed,31,63 18 10,149 59 55,63.30277777777778,-149.9986111111111,8,"cp, py, marc, pent(?)","Rose 1965 loc. 8, fig. 2 and MacKevett & Holloway 1977 loc. 24","Ni 5000, Ag 10, Cu 3700 ppm maxima. No new sample ID given. Tentative pentlandite.",202135.0,200624.2
+64T,64,test 145°,31,63 18 10,149 59 55,63.30277777777778,-145.9986111111111,8,"cp, py, marc, pent(?)","Rose 1965 loc. 8, fig. 2 and MacKevett & Holloway 1977 loc. 24","Ni 5000, Ag 10, Cu 3700 ppm maxima. No new sample ID given. Tentative pentlandite.",2518.3,124.8

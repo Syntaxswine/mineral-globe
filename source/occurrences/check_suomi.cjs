@@ -40,6 +40,7 @@ for(const town of $('suTown').items){
 assert.equal([...seen].filter(k=>k.startsWith('suomi/records/')).length,15708)
 for(const k of links){
  if(k.startsWith('agder/'))assert.match(k,/^agder\/pairs\/(?:[1-9]|[1-9][0-9]|1[0-5][0-9])$/)
+ else if(k.startsWith('emirates/'))assert.equal(k,'emirates/facilities/FAC_FIN0003_01')
  else if(!k.startsWith('map/'))assert.ok(seen.has(k),k)
 }
 show('cases/L01',opts)

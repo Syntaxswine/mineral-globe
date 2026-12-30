@@ -1,0 +1,25 @@
+﻿num,fid,name,lon,lat,emirate,file,layer,inputs,nearest,metres
+1,0,Ras Al Khaimah White Cement Company,56.06993,25.9646800000001,RAK,cement.zip,nyu_2451_44227/cementfactories.shp,Feldspar | Silica | Gypsum | Limestone,95,1221.4
+2,1,Pioneer Cement Industries LLC,55.96811000000014,25.386650000000145,RAK,cement.zip,nyu_2451_44227/cementfactories.shp,Shale | Silica | Iron Ore | Gypsum | Limestone,56,5619.96
+3,2,JK Cement,55.98582000000016,25.547780000000046,Fujairah,cement.zip,nyu_2451_44227/cementfactories.shp,Feldspar | Silica | Gypsum | Limestone,73,462.42
+4,3,National Cement Factory,54.49599000000012,24.316480000000126,Abu Dhabi,cement.zip,nyu_2451_44227/cementfactories.shp,Gypsum | Clinker,131,126805.74
+5,4,Emirates Cement Company,55.736260000000186,24.139580000000024,Abu Dhabi,cement.zip,nyu_2451_44227/cementfactories.shp,Bauxite | Silica | Iron Ore | Gypsum | Limestone,131,704.22
+6,5,Teba Cement Factory,54.461500000000115,24.290030000000115,Abu Dhabi,cement.zip,nyu_2451_44227/cementfactories.shp,Gypsum | Clinker,131,129880.02
+7,6,"Arab Cement Factory, Star Cement",54.49969000000016,24.3276800000001,Abu Dhabi,cement.zip,nyu_2451_44227/cementfactories.shp,Gypsum | Clinker,131,126624.46
+8,7,Star Cement Company,55.977790000000084,25.556460000000186,RAK,cement.zip,nyu_2451_44227/cementfactories.shp,Dunesand | Shale | Iron Ore | Limestone,57,1455.31
+9,8,Fujairah Cement Industries,56.22745000000015,25.550360000000126,Fujairah,cement.zip,nyu_2451_44227/cementfactories.shp,Bauxite | Silica | Iron Ore | Gypsum | Limestone,60,5360.82
+10,9,Al Ain Cement Factories,55.43315999999999,24.0023700000001,Abu Dhabi,cement.zip,nyu_2451_44227/cementfactories.shp,Bauxite | Silica | Iron Ore | Gypsum | Limestone,131,33906.62
+11,10,Lafarge Emirates Cement Company LLC,55.98529000000019,25.558410000000094,Fujairah,cement.zip,nyu_2451_44227/cementfactories.shp,Bauxite | Silica | Gypsum | Limestone,57,678.01
+12,11,National Cement Company,55.24394000000012,25.158510000000035,Dubai,cement.zip,nyu_2451_44227/cementfactories.shp,Gypsum,78,78598.13
+13,12,RAK Cement Company,56.068390000000136,25.9749700000001,RAK,cement.zip,nyu_2451_44227/cementfactories.shp,Shale | Silica | Limestone | Laterite | Gypsum,95,1734.68
+14,13,jebel ali cement factory,55.12940000000009,25.00423000000012,Dubai,cement.zip,nyu_2451_44227/cementfactories.shp,Gypsum | Clinker,122,88868.2
+15,14,Umm Al Qaywayn Cement Industries Company (suspended),55.719850000000065,25.62434000000013,Umm Al Qaywayn,cement.zip,nyu_2451_44227/cementfactories.shp,Gypsum | Clinker,57,28153.13
+16,15,Sharjah Cement,55.618270000000166,25.2952600000001,Sharjah,cement.zip,nyu_2451_44227/cementfactories.shp,Bauxite | Silica | Calcium Floride | Iron Ore | Gypsum | Limestone,78,38692.2
+17,16,binani cement jebel ali,55.13341000000008,25.001590000000192,Dubai,cement.zip,nyu_2451_44227/cementfactories.shp,Gypsum | Clinker,122,88425.03
+18,17,Union Cement Company,56.065020000000004,25.96688000000006,RAK,cement.zip,nyu_2451_44227/cementfactories.shp,Shale | Silica | Limestone | Laterite | Gypsum,95,1718.34
+19,18,Nile Cement Factory,55.590800000000115,24.03948000000014,Abu Dhabi,cement.zip,nyu_2451_44227/cementfactories.shp,Gypsum | Clinker,131,18136.25
+20,19,Simex / Jebel Ali Company,55.13372000000015,24.998380000000168,Dubai,cement.zip,nyu_2451_44227/cementfactories.shp,Gypsum | Clinker,122,88343.26
+21,20,Super Factory for Cement Industry,54.48748000000012,24.316040000000157,Abu Dhabi,cement.zip,nyu_2451_44227/cementfactories.shp,Gypsum | Clinker,131,127652.91
+22,21,Abu Dhabi National Cement Factory,54.48331999999999,24.32328000000018,Abu Dhabi,cement.zip,nyu_2451_44227/cementfactories.shp,,131,128190.21
+23,22,Gulf Cement Company,56.07008000000019,25.972040000000163,RAK,cement.zip,nyu_2451_44227/cementfactories.shp,"Bauxite | , Silica | Iron, Ore | Gypsum | , Limestone",95,1410.72
+24,23,Ajman Cement Factory,55.55297000000019,25.433980000000076,Ajman,cement.zip,nyu_2451_44227/cementfactories.shp,Gypsum | Clinker,53,45411.66

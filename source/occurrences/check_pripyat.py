@@ -367,10 +367,10 @@ def verify(data,rows,manifest,raw=False):
     assert [t['footprint'] for t in records('Vugg-footprint-points.csv')if t['record']=='DDP-55']==['TW-64066']
     countries=records('Vugg-country-coverage.csv')
     assert Counter(t['gap']for t in countries if t['code']!='XK')=={
-        'No rows':5,'Single inventory':78,'Multiple inventories':166}
+        'No rows':5,'Single inventory':77,'Multiple inventories':167}
     assert [t['gap']for t in countries if t['code']=='XK']==['Multiple inventories']
     assert sum(int(t['public_records']) for t in countries)==len(rows)-2
-    assert sum(int(t['point_records']) for t in countries)==692304
+    assert sum(int(t['point_records']) for t in countries)==692326
     actual=Counter(t['region']for t in data['osm']['records'])
     assert [t['code'] for t in study['coverage']]==ADDED
     for t in study['coverage']:

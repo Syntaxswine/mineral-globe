@@ -139,7 +139,7 @@ function suomiView(focus,{go,repo,pick}){
    warn('All temperatures in °C. Bedrock origin uncertain. Do not merge these populations into the Luumäki beryl mine.')+
    p(pdf('quartz',1,'Setting')+' · '+pdf('quartz',5,'Table 1')+' · '+csv('road','Readings')))
  const unique=(k,f)=>Array.from(new Map(data(k).map(r=>[r[f],r])).values())
- if(tab==='facilities')return show(p('44 USGS product entries describe 26 Finnish facilities. Check names and holders against GTK. The official placements remain open.'),'Yearbook facility',unique('facilities','facility'),'facility',t=>t.facility+' · '+t.name,'FIN0017',t=>
+ if(tab==='facilities')return show(p('44 USGS product entries describe 26 Finnish facilities. Check names and holders against GTK. Thirteen operations now have links. '+go('emirates/facilities/FAC_FIN0003_01','See decisions by product')),'Yearbook facility',unique('facilities','facility'),'facility',t=>t.facility+' · '+t.name,'FIN0017',t=>
   title(t.name)+p(esc(t.operator+' · '+t.place+' · '+t.status))+table(t.entries.split('|').map((k,i)=>[k,t.products.split('|')[i]]))+warn(t.question)+
   data('facilities').filter(v=>v.facility===t.facility).map(r=>title(r.match+' · '+r.town)+p(esc([r.holder,r.commodity,r.end?'End '+r.end:''].filter(Boolean).join(' · ')))+globe(r.site)+jump('near/'+r.site,'Permit context')+p(link(r.site_link,'GTK deposit'))).join('')+
   p(link(t.source,'USGS facility table')+' · '+csv('facilities','Review leads')))

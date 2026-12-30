@@ -73,7 +73,7 @@ ET,Ethiopia,Ethiopia,60,0,AFR 34 · MXA 12 · MRDS 11 · GCO 3,Multiple inventor
 FK,Falkland Islands (Malvinas),Falkland Islands (Malvinas),6,0,FKQ 6,Single inventory,country-list,5,0,0,0,0
 FO,Faroe Islands,Faroe Islands,31,31,FOQ 31,Single inventory,country-list,20,0,0,0,0
 FJ,Fiji,Fiji,10,0,IPP 5 · ASI 2 · PAC 1 · FJP 1 · MRDS 1,Multiple inventories,country-list,10,5,7,2,3
-FI,Finland,Finland,16006,1554,SYK 15708 · GTK 211 · MRDS 61 · EUR 21 · WU 4 · PH 1,Multiple inventories,country-list,15891,26,44,0,26
+FI,Finland,Finland,16006,1554,SYK 15708 · GTK 211 · MRDS 61 · EUR 21 · WU 4 · PH 1,Multiple inventories,country-list,15891,26,44,13,13
 FR,France,France,39562,37543,FQC 30910 · IGN 5334 · ICPE 2078 · FGE 349 · BFC 274 · MRDS 242 · BRE 211 · PLY 140 · EUR 16 · PH 4 · WQC 2 · GMA 1 · SLA 1,Multiple inventories,country-list,39368,108,111,0,108
 GF,French Guiana,French Guiana,94,88,IGN 91 · LMF 3,Multiple inventories,country-list,174,6,6,0,6
 PF,French Polynesia,French Polynesia,1,0,PH 1,Single inventory,country-list,1,0,0,0,0
@@ -231,7 +231,7 @@ TV,Tuvalu,Tuvalu,1,0,GAZ 1,Single inventory,country-list,0,0,0,0,0
 TR,Türkiye,Turkey,266,16,MRDS 150 · MEA 44 · GCO 39 · PLY 16 · GIO 14 · WU 1 · PH 1 · WQC 1,Multiple inventories,country-list,261,101,120,1,100
 UG,Uganda,Uganda,27,1,AFR 10 · MXA 8 · MRDS 7 · PH 2,Multiple inventories,country-list,26,29,35,0,29
 UA,Ukraine,Ukraine,147,0,GCO 55 · MRDS 29 · NEU 27 · GIO 15 · WU 12 · WQC 5 · SLT 3 · DDP 1,Multiple inventories,country-list,159,35,36,4,31
-AE,United Arab Emirates,United Arab Emirates,3,0,MEA 3,Single inventory,country-list,3,13,13,0,13
+AE,United Arab Emirates,United Arab Emirates,25,18,AEQ 22 · MEA 3,Multiple inventories,country-list,25,13,13,1,12
 GB,United Kingdom,United Kingdom,145804,144431,BGP 143944 · WLS 1459 · HEM 257 · EUR 42 · MRDS 32 · GCO 24 · NPM 21 · PLY 15 · WQC 10,Multiple inventories,country-list,144503,449,455,245,204
 US,United States,United States,181158,50,MRDS 148665 · MSH 30506 · GCO 1775 · WU 169 · PH 28 · GIO 9 · OAM 3 · DIA 3,Multiple inventories,country-list,180126,0,0,0,0
 UM,United States Minor Outlying Islands,United States Minor Outlying Islands,4,0,GAZ 4,Single inventory,country-list,0,0,0,0,0

@@ -909,3 +909,9 @@ __pycache__/
 !/source/occurrences/suomi.py
 !/source/occurrences/suomi.js
 !/source/occurrences/check_suomi.cjs
+!/Vugg-Emirates*.csv
+!/Vugg-Emirates*.json
+!/Vugg-Emirates.md
+!/source/occurrences/emirates.py
+!/source/occurrences/emirates.js
+!/source/occurrences/check_emirates.cjs

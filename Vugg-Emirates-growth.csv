@@ -1,0 +1,16 @@
+﻿key,area,event,file,page,locator,method,observation,limit
+1,Rainy Creek,Locality 4 · MH150,rose.pdf,28,"Locality 4, sector G-5",Polished section,Pyrrhotite partly replaced by marcasite. Minor pyrite and chalcopyrite.,No pentlandite identification or nickel host in this section.
+2,Rainy Creek,Locality 8 · MH144,rose.pdf,29,"Locality 8, sector F-4",Polished section,"Lamellar marcasite, chalcopyrite and minor pyrite in the lens above a fault.",Rose proposes a pyrrhotite precursor. Less certain than the partial replacement at 4.
+3,Rainy Creek,The shared alternative,rose.pdf,34,"Third type, paragraph 1",Author grouping,"Rose groups 4 and 8 with 6, 9, 10, 11, 12 and 15. Pyrrhotite commonly alters to marcasite.",This allows shared alteration. It does not correlate the two events in time.
+4,Rainy Creek,Tentative mineral,nok.pdf,31,"Table 2, row 64",Compilation,Links Rose 8 to tentative pentlandite. The immediately preceding page links Rose 4 to row 62.,No pentlandite in the row 62 description. Omission is not absence.
+5,Rainy Creek,Changed side,mh.pdf,302,"MH150, ore minerals and geology",Compilation,The tentative entry is now at Rose 4. The account still describes partly altered pyrrhotite.,No identification method for pentlandite here. No demonstrated copying mechanism.
+6,Rainy Creek,Broken reference,mh.pdf,290,"MH144, location and geology",Compilation,Rose 8 is cited with S34. No pentlandite in the ore list.,S34 does not describe this site. Check Table 2 row 64 and the map separately.
+7,Rainy Creek,Loose material,pge.pdf,20,"No. 72, North Fork",Sulfide float,The report gives 4100 ppm Cu and 920 ppm Co in float.,No demonstrated tie to the lens at locality 4. Do not attach these numbers to it.
+8,Wadi Bih,Pebble margin,drusy.pdf,6,Fig. 4B,Optical,Medium dolomite partly replaces the finer carbonate of a pebble.,The clast and the pore cement have different contexts.
+9,Wadi Bih,Fracture,drusy.pdf,6,Fig. 4C–D,Optical,A crack cuts the dolomite mosaic. Calcite occupies it.,The illustrated fracture is not an individual inclusion sample ID.
+10,Wadi Bih,Concentric growth,drusy.pdf,7,Fig. 5C–D,Optical and cathodoluminescence,Four cement generations. Calcite occupies space after dissolution of dolomite.,Three size classes cannot identify four growth zones.
+11,Wadi Bih,Core removed,drusy.pdf,7,Fig. 6A,Backscattered electrons,A rhomb retains its rim around a dissolved core.,Core loss is a relative event. No absolute age.
+12,Wadi Bih,Seam filled,drusy.pdf,7,Fig. 6B,Backscattered electrons,An irregular dolomite boundary records dissolution before calcite cementation.,Do not equate the seam and every fracture fill.
+13,Wadi Bih,Seams intersect,drusy.pdf,7,Fig. 6C–D,Backscattered electrons,Two seams intersect. Clay and titanium oxide occur along the seam.,Leave the S1 and S2 ordering open.
+14,Wadi Bih,Pore wall to centre,drusy.pdf,8,§4.4 and §5 p.11,Interpretation,Coarse crystals fill pore centres. Authors favor direct precipitation and progressive burial heating.,Replacement remains an alternative. The authors discuss re-equilibration.
+15,Wadi Sha’am,Separate study,shaam.pdf,109,Fig. 6-3 and pp. 108–110,Isotope model,A brine isotope assumption and fractionation equations yield temperature estimates.,Exclude these estimates and the comparisons from Iraq and Canada from local measured inclusions.

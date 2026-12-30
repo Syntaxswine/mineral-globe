@@ -1,0 +1,5 @@
+﻿key,mode,north,west,margin_m,low_m,high_m,limit
+1,MED as filed,listed,unlisted,1796.909,1771.305,1816.864,MH150 marks pentlandite uncertain. MH144 cites a discordant row.
+2,Polished sections only,unlisted,unlisted,,,,Rose reports no pentlandite identification in either description.
+3,1991 Table 2 via Rose IDs,unlisted,tentative,-1796.909,-1816.864,-1771.305,Count the tentative mention in row 64 as a listing only for this sensitivity test.
+4,Keep either tentative mention,tentative,tentative,,,,Two leads. Neither is an authenticated grain. No opposing pair.

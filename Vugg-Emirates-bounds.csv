@@ -1,0 +1,14 @@
+﻿panel,rule,least,most,midpoints,reported,inside
+A,Tick edges,104.7059,114.7059,109.7059,118,0
+A,Left tick as centre,99.7059,109.7059,104.7059,118,0
+A,Right tick as centre,109.7059,119.7059,114.7059,118,1
+B,Tick edges,103.0,123.0,113.0,130.5,0
+B,Left tick as centre,93.0,113.0,103.0,130.5,0
+B,Right tick as centre,113.0,133.0,123.0,130.5,1
+C,Tick edges,178.8235,198.8235,188.8235,175.5,0
+C,Left tick as centre,168.8235,188.8235,178.8235,175.5,1
+C,Right tick as centre,188.8235,208.8235,198.8235,175.5,0
+D,Tick edges,126.25,145.625,135.9375,148,0
+D,Left tick as centre,116.5625,135.9375,126.25,148,0
+D,Right tick as centre,135.9375,155.3125,145.625,148,1
+D,Regular final tick,126.25,146.25,136.25,148,0

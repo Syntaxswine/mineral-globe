@@ -1,0 +1,5 @@
+﻿panel,host,size,n,low,high,reported,statistic,salt_low,salt_high,salinity,locator
+A,Fine dolomite,50–100 µm,17,93,143,118,av.,,,No number for fine crystals,"Water 13, 1908 · §4.4 p.8 and Fig.9A p.10 (v2)"
+B,Medium dolomite,>100–500 µm,20,73,188,130.5,av.,,,"Small inclusions, unmeasurable","Water 13, 1908 · §4.4 p.8 and Fig.9B p.10 (v2)"
+C,Coarse dolomite,>500 µm,68,118,233,175.5,av.,21.8,25.1,Range from §4.4. Abstract also gives 23.4.,"Water 13, 1908 · §4.4 p.8 and Fig.9C p.10 (v2)"
+D,Blocky calcite,coarse,16,,,148,single summary,20.8,20.8,Postdates dolomite,"Water 13, 1908 · §4.4 p.8 and Fig.9D p.10 (v2)"
