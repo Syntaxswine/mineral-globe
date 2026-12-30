@@ -1,0 +1,7 @@
+﻿ref,file,page,well,host,statistic,temperatures_C,chem_key,sal_eq_wt_pct_NaCl,sal_basis,limit
+1,central.pdf,22,Gert-1,Quartz cement,Average at onset,101,Q,20–25,Reported summary,High end only. Same result on p. 21.
+2,central.pdf,23,Gert-1,Patchy carbonate,Homogenization,96,P,>25,Reported summary,Shared statement across both wells.
+3,central.pdf,23,Ravn-1,Patchy carbonate,Homogenization,115,P,>25,Reported summary,Shared statement across both wells.
+4,central.pdf,24,Gert-1,Calcite veins,Two approximate mean Th,55|101,G,20–25,Reported summary,One range for two populations. The authors leave the low temperature unexplained.
+5,central.pdf,24,Ravn-1,Calcite veins,Approximate Th,107,R,>25,Reported summary,No event identity across wells.
+6,central.pdf,25,Ravn-2 context,Baryte veins,Reported temperatures,70|123|153,B,>25,Inference,"Inferred, possibly as high as 45. Cleavage permits stretching or leakage. See also p. 26."

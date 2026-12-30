@@ -94,7 +94,7 @@ function emiratesView(focus,{go,repo,pick}){
    table([['Listed · '+r.yes_code,r.first],['Unlisted · '+r.no_code,r.second],['Separation',r.km+' km'],['Shared core',r.shared.replaceAll('|',', ')],['Distance · listed',km(r.yes_distance)],['Distance · unlisted',km(r.no_distance)],['Difference',r.margin+' m'],[r.trials+' fits',r.min_m+' to '+r.max_m+' m'],['Within length now',r.bracketed==='1'?'Both':'No'],['Within length each time',r.always_bracketed==='1'?'Both':'No']])+
    p('Positive values favor the listed point. Each distance stops at the nearer end if the point falls beyond the segment.')+
    warn('The original search used both records. This checks sensitivity inside a selected window. It gives no date, statistical significance or proof of absence.')+
-   (r.tag==='L02'?rain():'')+tag(r.tag)+p(op(r.tag)+' · '+csv('pairs','Pairs')+' · '+csv('points','Positions')+' · '+csv('trials','3,779 fits'))
+   go('scarp/stability/'+r.row,'Test location uncertainty')+(r.tag==='L02'?rain():'')+tag(r.tag)+p(op(r.tag)+' · '+csv('pairs','Pairs')+' · '+csv('points','Positions')+' · '+csv('trials','3,779 fits'))
  })
  const rlinks=()=>p(pdf('rose',28,'Rose 4')+' · '+pdf('rose',29,'Rose 8')+' · '+pdf('nok',30,'1991 · 62')+' · '+pdf('nok',31,'64')+' · '+pdf('mh',302,'MH150')+' · '+pdf('mh',290,'MH144'))
  if(tab==='scenarios')return show(p('Rainy Creek · L02. Which lens contains pentlandite? Keep the other 18 positions fixed. Change only which descriptions count as a mention.'),'Source reading',data(tab),'key',t=>t.mode,'1',t=>{

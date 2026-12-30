@@ -1,0 +1,5 @@
+﻿corner,page,map,north_deg,north_min,west_deg,west_min,lon,lat,polygon,vertex0,error_m,point,covers,url
+1,2,2,37,51.296,25,52.125,-25.86875,37.854933333,A_pg_881,0,0.552,406,1,https://jo.azores.gov.pt/api/public/anexo/1405687098?filename=1.pdf#page=2
+2,2,2,37,51.287,25,51.265,-25.854416667,37.854783333,A_pg_881,1,0.744,406,1,https://jo.azores.gov.pt/api/public/anexo/1405687098?filename=1.pdf#page=2
+3,2,2,37,47.570,25,47.202,-25.7867,37.792833333,A_pg_881,1272,0.639,406,1,https://jo.azores.gov.pt/api/public/anexo/1405687098?filename=1.pdf#page=2
+4,2,2,37,47.126,25,47.231,-25.787183333,37.785433333,A_pg_881,1273,0.851,406,1,https://jo.azores.gov.pt/api/public/anexo/1405687098?filename=1.pdf#page=2

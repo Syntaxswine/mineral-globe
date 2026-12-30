@@ -915,3 +915,9 @@ __pycache__/
 !/source/occurrences/emirates.py
 !/source/occurrences/emirates.js
 !/source/occurrences/check_emirates.cjs
+!/Vugg-Scarp*.csv
+!/Vugg-Scarp*.json
+!/Vugg-Scarp.md
+!/source/occurrences/scarp.py
+!/source/occurrences/scarp.js
+!/source/occurrences/check_scarp.cjs

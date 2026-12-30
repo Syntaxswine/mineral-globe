@@ -1,5 +1,9 @@
 # Lithos · Mineral Globe
 
+[**Would a different sample position change the result?**](https://syntaxswine.github.io/mineral-globe/#registers/scarp/bands/L02) Test all 54 mineral patterns with five location tolerances. The [Rainy Creek comparison](https://syntaxswine.github.io/mineral-globe/#registers/scarp/stability/38) survives a shift between catalogues. The mineral identification remains disputed.
+
+[**How did six Danish reports end up off Portugal?**](https://syntaxswine.github.io/mineral-globe/#registers/scarp/sites/154) Explore 389 European marine extraction references, compare [quarterly returns](https://syntaxswine.github.io/mineral-globe/#registers/scarp/quarters/542-EA) and follow [two brine readings at the same level](https://syntaxswine.github.io/mineral-globe/#registers/scarp/crystals/10) into a Danish salt dome. [Sources and limitations](Vugg-Scarp.md).
+
 [**Which side of Rainy Creek?**](https://syntaxswine.github.io/mineral-globe/#registers/emirates/scenarios/1) Across [54 patterns](Vugg-Emirates-transects.csv), only one of seven pairs matching on the full remaining list consistently puts the mineral listing closer to the refitted band. The 1991 table and later catalogue put tentative pentlandite on opposite sides. [Trace the polished sections, assays and map symbols](Vugg-Emirates.md). Also explore [UAE quarry references](https://syntaxswine.github.io/mineral-globe/#registers/emirates/records/96), [hot carbonate cements](https://syntaxswine.github.io/mineral-globe/#registers/emirates/hosts/C) and [five modern pore waters](https://syntaxswine.github.io/mineral-globe/#registers/emirates/pore/3).
 
 [Explore the public globe](https://syntaxswine.github.io/mineral-globe/) or [save one complete HTML file for offline use](https://syntaxswine.github.io/mineral-globe/offline.html). This research globe accompanies [Vugg Simulator](https://github.com/Syntaxswine/vugg-simulator). [Crystal Atlas](https://github.com/Syntaxswine/crystal-atlas) is a separate collection of mineral ancestry diagrams.
@@ -560,7 +564,7 @@ Open **Check precursor broths** and pick a scenario. Every initial field has a f
 
 ## Coverage
 
-The public snapshot includes **698,608 mine and quarry records**, of which **517,449** carry an identified geographic label other than United States, including separately listed territories. One has no country. Survey coverage is uneven. Records can overlap across inventories. An abandoned or historic working may lack evidence of production. Blank commodities and dates remain unknown.
+The public snapshot includes **698,997 mine and quarry records**, of which **517,838** carry an identified geographic label other than United States, including separately listed territories. One has no country. The count includes marine extraction areas. Survey coverage is uneven. Records can overlap across inventories. An abandoned or historic working may lack evidence of production. Blank commodities and dates remain unknown.
 
 There are **280 reviewed growth observations across 134 mineral pairs and 52 records**. Each arrow has a local scope. A plus sign leaves the order unresolved. Some claims share a source passage. The 529 growth links include 245 rows with an identifiable host stage. Trapping can occur after host growth. No simulator recipes were changed.
 

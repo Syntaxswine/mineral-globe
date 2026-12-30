@@ -1,5 +1,7 @@
 # When does a change on the map mean a later event?
 
+[**Move the two sample positions**](https://syntaxswine.github.io/mineral-globe/#registers/scarp/bands/L02). Of 54 candidate windows, 23 have eligible comparisons. Under the closest inventory match, a 100 m displacement allowance per point leaves one comparison consistently closer on the listed side, two on the unlisted side and four inconclusive. The [location test](Vugg-Scarp.md) keeps the fitted segments fixed. For a textural counterexample, [follow two quartz generations around feldspar dissolution](https://syntaxswine.github.io/mineral-globe/#registers/scarp/growth/6).
+
 [**Which side of Rainy Creek?**](https://syntaxswine.github.io/mineral-globe/#registers/emirates/scenarios/1) Across [54 patterns](Vugg-Emirates-transects.csv), only one of seven pairs matching on the full remaining list consistently puts the mineral listing closer to the refitted band. The 1991 table and later catalogue put tentative pentlandite on opposite sides. [Trace the polished sections, assays and map symbols](Vugg-Emirates.md).
 
 [Hold the specimen constant](https://syntaxswine.github.io/mineral-globe/#registers/suomi/contrast/38). In three Finnish specimens, nine comparisons show higher iron and potassium in a halite-bearing fluid. Copper changes direction in three comparisons. [Check the worksheet, texture and drill-core trail](Vugg-Suomi.md). A single specimen can record multiple fluids. A mineral-list contrast alone cannot specify their timing, and the workbook does not pair individual trails.

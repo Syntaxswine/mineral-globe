@@ -57,6 +57,7 @@ function showSalinity(selected='supergene_oxidation',back=null,unit='',effect=''
    '<p class="gold">'+esc(title(first.before[0]))+' growth at step '+first.step+' · '+fmtN(first.before[3])+' → '+fmtN(first.after[3])+' μm</p>':''
   const otherSeeds=r.followup.map(t=>'<p>Seed '+t.seed+' · '+esc(t.outcome)+(t.crystals?' · step '+t.crystals.step+' · '+esc(title(t.crystals.before?.[0]||t.crystals.after[0])):'')+'<small>'+(t.countsChanged.length?'Counts differ for '+esc(t.countsChanged.map(title).join(', ')):'Final counts by mineral match')+'</small></p>').join('')
   right.innerHTML='<div class="netActions"><strong>'+esc(title(r.id))+(locality[r.id]?' · '+locality[r.id]:'')+'</strong><button class="inlineButton" id="saltRecipe">Open recipe ↗</button></div>'+
+    (r.id==='tn457_barite_pulses'?'<p><a href="#registers/scarp/wells/6">Compare the Ravn vein evidence ↗</a></p>':'')+
     (r.id==='sabkha_dolomitization'?'<p><a href="#registers/emirates/pore/3">Compare Abu Dhabi pore waters at five depths ↗</a></p>':'')+
     (r.id==='shigar_pegmatite'?'<p><a href="#registers/suomi/ratios/30">Check the three Luumäki assemblages behind 8 wt% ↗</a></p>':'')+
     (r.id==='supergene_oxidation'?'<button class="cleftOpen" id="tsOpen">Trace step 70 · selenite and the dry-season recharge →</button>':'')+
@@ -66,6 +67,7 @@ function showSalinity(selected='supergene_oxidation',back=null,unit='',effect=''
     '<div class="netActions">'+linkTo(r.field,r.explicit?'Initial field':'Fluid block')+r.refs.map(k=>linkTo(k)).join(' ')+linkTo('a231-268','Activity code')+'</div>'+
     '<div class="netActions"><strong>'+esc(r.outcome)+'</strong><span>'+r.steps+' steps · baseline repeated</span></div>'+
     '<small>Water-activity calls during stepping · '+fmt(a.activityCalls)+(r.test?' → '+fmt(r.test.activityCalls):'')+'. The initial check above is separate.</small>'+trace(r)+
+    (r.id==='tn457_barite_pulses'?'<p><a href="#registers/scarp/wells/6">Compare the Ravn vein evidence ↗</a></p>':'')+
     (r.id==='sabkha_dolomitization'?'<p><a href="#registers/emirates/pore/3">Compare Abu Dhabi pore waters at five depths ↗</a></p>':'')+
     (r.id==='shigar_pegmatite'?'<p><a href="#registers/suomi/ratios/30">Check the three Luumäki assemblages behind 8 wt% ↗</a></p>':'')+
     (r.id==='supergene_oxidation'?'<small>The ionic-strength difference is about 10⁻¹². Its physical significance is unresolved.</small>':'')+
