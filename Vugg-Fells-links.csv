@@ -1,0 +1,450 @@
+﻿facility,old_ref,candidate,ref,reason,name_count,grid_refs,local_refs,pages,page,column,width,method,division,ons,change
+GBR0007,3684,3684,3684,Reviewed location,2,3684,3684,34.1|56.1|70.2,34,1,100,British Fluorspar trading name,Derbyshire,Derbyshire,
+GBR0008,,,,No directory cell match,1,,,,,,,,Perth and Kinross,,
+GBR0028,,,,Check town,3,184290,,72.3,,,,,Derbyshire,,
+GBR0030,837,837,837,Reviewed location,1,837,837,56.2,56,2,100,company stem,Durham,County Durham,
+GBR0031,,,,Check operator or grid,1,31694,31694,56.3|70.2|153.2,,,,,Fermanagh and Omagh,,
+GBR0032,,,,No directory cell match,11,,,,,,,,Gwynedd,,
+GBR0033,,,,Check town,1,141,,56.3|153.2,,,,,Stirling,,
+GBR0034,,,,No exact index name,0,,,,58,2,100,company stem,Nottinghamshire,,
+GBR0035,,,,No directory cell match,1,,,,58,2,100,company stem,Leicestershire,,
+GBR0036,,,,No exact index name,0,,,,,,,,Cumbria,,
+GBR0037,,1766,1766,Reviewed location,1,1766,1766,58.3,58,3,100,company stem,East Sussex,East Sussex,Added
+GBR0038,4147,4147,4147,Reviewed location,1,4147,4147,33.1|58.3,33,1,100,company stem,Staffordshire,Staffordshire,
+GBR0039,,,,No directory cell match,4,,,,58,2,100,company stem,Nottinghamshire,,
+GBR0058,,,,No exact index name,0,,,,,,,,North Yorkshire,,
+GBR0069,,,,No exact index name,0,,,,,,,,Antrim and Newtownabbey,,
+GBR0077,,,,No exact index name,0,,,,,,,,Manchester,,
+GBR0078,,,,No exact index name,0,,,,,,,,Kent,,
+GBR0080,,,,No exact index name,0,,,,,,,,Wandsworth,,
+GBR0081,,,,No exact index name,0,,,,,,,,Cambridgeshire,,
+GBR0082,,,,No exact index name,0,,,,,,,,Ealing,,
+GBR0083,,,,No exact index name,0,,,,,,,,Manchester,,
+GBR0084,3964,3964,3964,Reviewed location,1,3964,3964,155.2,155,2,100,company stem,Gwynedd,Gwynedd,
+GBR0085,,,,No directory cell match,3,,,,,,,,Gwynedd,,
+GBR0086,,,,Check town,1,2116,,155.2,,,,,Gwynedd,,
+GBR0087,,,,No exact index name,0,,,,,,,,Gwynedd,,
+GBR0088,,,,No directory cell match,1,,,,,,,,Shetland Islands,,
+GBR0090,,,,Check non-extraction use,0,,,,,,,,Cornwall,,
+GBR0093,,,,No exact index name,0,,,,,,,,North Lincolnshire,,
+GBR0095,,,,No exact index name,0,,,,,,,,Cumbria,,
+GBR0097,,,,Check town,5,1339,,71.1,,,,,Derbyshire,,
+GBR0098,,,,No directory cell match,4,,,,,,,,Derbyshire,,
+GBR0100,,,,No exact index name,0,,,,,,,,Derbyshire,,
+GBR0107,,,,No exact index name,0,,,,,,,,Highland,,
+GBR0108,,1318,1318,Reviewed location,3,1318,1318,70.3,70,3,100,company stem,Derbyshire,Derbyshire,Added
+GBR0109,,1323,1323,Reviewed location,3,1323,1323,71.1,71,1,100,Breedon group,Derbyshire,Derbyshire,Added
+GBR0110,,,,Check town,14,1424,,119.1,,,,,Derbyshire,,
+GBR0111,,,,No exact index name,0,,,,,,,,Norfolk,,
+GBR0112,,248091,248091,Reviewed location,4,248091,248091,70.2,70,2,100,company stem,Cambridgeshire,Cambridgeshire,Added
+GBR0113,,1315,1315,Reviewed location,7,1315,1315,70.3,70,3,100,Breedon group,Derbyshire,Derbyshire,Added
+GBR0114,,,,No exact index name,0,,,,70,3,100,company stem,Derbyshire,,
+GBR0115,1321,1321,1321,Reviewed location,2,1321,1321,70.3,70,3,100,Tarmac trading name,Derbyshire,Derbyshire,
+GBR0116,236016,236016,236016,Reviewed location,13,236016,236016,70.3,70,3,100,company stem,Derbyshire,Derbyshire,
+GBR0118,,,,Check operator or grid,4,1324,1324,71.1,,,,,Derbyshire,,
+GBR0119,,252365,252365,Reviewed location,2,252365,252365,71.1,71,1,100,company stem,Derbyshire,Derbyshire,Added
+GBR0120,,,,Multiple local references,2,1336|184288,1336|184288,71.1,,,,,Derbyshire,,
+GBR0121,,227031,227031,Reviewed location,3,227031,227031,71.2,71,2,100,Breedon group,Leicestershire,Leicestershire,Added
+GBR0122,,,,No directory cell match,1,,,,71,2,100,Breedon group,Leicestershire,,
+GBR0123,,2752,2752,Reviewed location,1,2752,2752,71.2,71,2,100,company stem,Lincolnshire,Lincolnshire,Added
+GBR0124,2753,2753,2753,Reviewed location,1,2753,2753,71.2,71,2,100,company stem,Lincolnshire,Lincolnshire,
+GBR0125,,,,Multiple local references,13,6344|226700,6344|226700,71.3,,,,,Lincolnshire,,
+GBR0126,,,,Multiple local references,5,2755|223825|248630,2755|223825|248630,71.3|146.3,,,,,Lincolnshire,,
+GBR0127,,,,No directory cell match,4,,,,,,,,Lincolnshire,,
+GBR0128,,,,No exact index name,0,,,,,,,,Lincolnshire,,
+GBR0129,,,,Check operator or grid,8,2758,2758,72.1,,,,,Lincolnshire,,
+GBR0130,,2760,,Multiple local references,3,2759|2760,2759|2760,72.1,72,1,100,company stem,Lincolnshire,Lincolnshire,
+GBR0131,,227780,227780,Reviewed location,9,227780,227780,72.2,72,2,100,company stem,Lincolnshire,Lincolnshire,Added
+GBR0132,,2769,2769,Reviewed location,1,2769,2769,72.2,72,2,100,company stem,Lincolnshire,Lincolnshire,Added
+GBR0133,246036,246036,246036,Reviewed location,10,246036,246036,72.2|146.3,72,2,100,company stem,Lincolnshire,Lincolnshire,
+GBR0134,,131284,131284,Reviewed location,1,131284,131284,72.2,72,2,100,Article The,North Northamptonshire,North Northamptonshire,Added
+GBR0135,,,,Check operator or grid,3,168474,168474,72.2,,,,,North Northamptonshire,,
+GBR0136,,,,No exact index name,0,,,,,,,,North Northamptonshire,,
+GBR0137,246037,246037,246037,Reviewed location,2,246037,246037,72.3,72,3,100,company stem,North Northamptonshire,North Northamptonshire,
+GBR0138,221923,221923,221923,Reviewed location,1,221923,221923,72.3,72,3,100,Tarmac trading name,Derbyshire,Derbyshire,
+GBR0140,,,,No directory cell match,3,,,,,,,,Rutland,,
+GBR0141,,,,No directory cell match,4,,,,73,1,100,company stem,Rutland,,
+GBR0142,,12736,12736,Reviewed location,4,12736,12736,73.2,73,2,100,company stem,Rutland,Rutland,Added
+GBR0143,3854,3854,3854,Reviewed location,1,3854,3854,73.2,73,2,100,company stem,Rutland,Rutland,
+GBR0144,,16132,16132,Reviewed location,2,16132,16132,103.1,103,1,100,Breedon group,Durham,County Durham,Added
+GBR0145,,877,877,Reviewed location,3,877,877,73.3,73,3,100,Holcim brand,Durham,County Durham,Added
+GBR0146,,226096,226096,Reviewed location,5,226096,226096,73.3,73,3,100,company stem,Durham,County Durham,Added
+GBR0147,,,,Multiple local references,2,881|6496,881|6496,73.3|103.1,,,,,Durham,,
+GBR0148,,885,885,Reviewed location,3,885,885,73.3,73,3,100,Breedon group,Durham,County Durham,Added
+GBR0149,,,,Check town,3,6497,,103.2,,,,,Durham,,
+GBR0150,,,,Check operator or grid,7,2193,2193,74.1,,,,,Durham,,
+GBR0151,3454,3454,3454,Reviewed location,7,3454,3454,59.2|74.1,59,2,100,Tarmac trading name,Northumberland,Northumberland,
+GBR0152,,,,Check town,2,4063,,74.1,,,,,Sunderland,,
+GBR0153,,,,No directory cell match,4,,,,74,1,100,company stem,Sunderland,,
+GBR0154,,1126,1126,Reviewed location,1,1126,1126,74.2,74,2,100,company stem,Cumbria,Westmorland and Furness,Added
+GBR0155,,1134,1134,Reviewed location,1,1134,1134,74.2,74,2,100,company stem,Cumbria,Cumberland,Added
+GBR0156,262881,262881,262881,Reviewed location,6,262881,262881,74.2|147.3,74,2,100,company stem,Cumbria,Westmorland and Furness,
+GBR0157,,,,No directory cell match,3,,,,74,2,100,Breedon group,East Riding of Yorkshire,,
+GBR0158,,1141,1141,Reviewed location,1,1141,1141,74.2,74,2,100,Holcim brand,Cumbria,Westmorland and Furness,Added
+GBR0159,,,,Check operator or grid,6,236051,236051,74.2,,,,,Cumbria,,
+GBR0160,,,,No directory cell match,13,,,,41,3,100,company stem,Cumbria,,
+GBR0161,,,,No directory cell match,10,,,,,,,,Cumbria,,
+GBR0162,,1156,1156,Reviewed location,8,1156,1156,74.3,74,3,100,company stem,Cumbria,Cumberland,Added
+GBR0163,,227026,227026,Reviewed location,8,227026,227026,75.1,75,1,100,Hanson brand,Cumbria,Westmorland and Furness,Added
+GBR0164,,2611,2611,Reviewed location,8,2611,2611,75.1,75,1,100,Holcim brand,Lancashire,Lancashire,Added
+GBR0165,,,,Multiple local references,2,2617|226993,2617|226993,75.1,,,,,Lancashire,,
+GBR0166,,225940,225940,Reviewed location,20,225940,225940,75.1,75,1,100,Hanson brand,Lancashire,Lancashire,Added
+GBR0167,,,,No directory cell match,1,,,,75,2,100,company stem,Kent,,
+GBR0168,,,,No directory cell match,7,,,,75,2,100,company stem,Kent,,
+GBR0169,,,,No directory cell match,3,,,,75,2,100,company stem,Buckinghamshire,,
+GBR0170,245139,245139,245139,Reviewed location,3,245139,245139,75.2,75,2,100,company stem,Oxfordshire,Oxfordshire,
+GBR0171,,,,No exact index name,0,,,,,,,,Oxfordshire,,
+GBR0172,253761,253761,253761,Reviewed location,2,253761,253761,75.2|104.3,75,2,100,company stem,Oxfordshire,Oxfordshire,
+GBR0173,,,,No directory cell match,2,,,,,,,,Oxfordshire,,
+GBR0174,3637,3637,3637,Reviewed location,7,3637,3637,75.3|104.3,75,3,100,company stem,Oxfordshire,Oxfordshire,
+GBR0175,,135034,135034,Reviewed location,4,135034,135034,75.3,75,3,100,company stem,Oxfordshire,Oxfordshire,Added
+GBR0176,,6974,6974,Reviewed location,14,6974,6974,75.3,75,3,100,company stem,Oxfordshire,Oxfordshire,Added
+GBR0177,,217,,Check county or shoreline,2,217,217,75.3,75,3,100,company stem,Wiltshire,Bath and North East Somerset,
+GBR0178,,219,,Check county or shoreline,1,219,219,76.1,76,1,100,company stem,Somerset,Bath and North East Somerset,
+GBR0179,,1219,1219,Reviewed location,2,1219,1219,76.1,76,1,100,company stem,Devon,Devon,Added
+GBR0180,,1414,1414,Reviewed location,4,1414,1414,76.1,76,1,100,Holcim brand,Devon,Devon,Added
+GBR0181,,1415,1415,Reviewed location,5,1415,1415,76.1,76,1,100,Holcim brand,Devon,Devon,Added
+GBR0182,,,,Check town,6,6220,,76.1,,,,,Dorset,,
+GBR0183,,1512,1512,Reviewed location,1,1512,1512,76.1,76,1,100,company stem,Dorset,Dorset,Added
+GBR0184,1513,1513,1513,Reviewed location,4,1513,1513,76.2,76,2,100,company stem,Dorset,Dorset,
+GBR0185,,1515,1515,Reviewed location,1,1515,1515,76.2,76,2,100,company stem,Dorset,Dorset,Added
+GBR0186,,245186,245186,Reviewed location,2,245186,245186,76.2,76,2,100,company stem,Dorset,Dorset,Added
+GBR0187,244692,244692,244692,Reviewed location,2,244692,244692,76.2,76,2,100,company stem,Dorset,Dorset,
+GBR0188,,,,No directory cell match,5,,,,,,,,Dorset,,
+GBR0189,,,,No directory cell match,5,,,,76,2,100,company stem,Dorset,,
+GBR0190,1520,1520,1520,Reviewed location,2,1520,1520,76.3,76,3,100,company stem,Dorset,Dorset,
+GBR0191,,12867,12867,Reviewed location,1,12867,12867,76.3,76,3,100,company stem,Dorset,Dorset,Added
+GBR0192,,,,No directory cell match,1,,,,,,,,Dorset,,
+GBR0193,,1526,1526,Reviewed location,1,1526,1526,76.3,76,3,100,company stem,Dorset,Dorset,Added
+GBR0194,,1549,1549,Reviewed location,1,1549,1549,76.3,76,3,100,company stem,Dorset,Dorset,Added
+GBR0195,,1533,1533,Reviewed location,2,1533,1533,76.3,76,3,100,company stem,Dorset,Dorset,Added
+GBR0196,,,,No exact index name,0,,,,,,,,Dorset,,
+GBR0197,,,,Check town,2,1535,,77.1,,,,,Dorset,,
+GBR0198,,14973,14973,Reviewed location,1,14973,14973,77.1,77,1,100,company stem,Dorset,Dorset,Added
+GBR0199,,1539,1539,Reviewed location,1,1539,1539,77.1,77,1,100,company stem,Dorset,Dorset,Added
+GBR0200,,1541,1541,Reviewed location,1,1541,1541,77.1,77,1,100,company stem,Dorset,Dorset,Added
+GBR0201,,,,Check operator or grid,1,1544,1544,77.2,,,,,Dorset,,
+GBR0202,24428,24428,,Check county or shoreline,1,24428,24428,77.2,77,2,100,company stem,Warwickshire,Dorset,Withdrawn
+GBR0203,,,,No directory cell match,1,,,,,,,,Gloucestershire,,
+GBR0204,,245162,245162,Reviewed location,4,245162,245162,77.2,77,2,100,Breedon group,Gloucestershire,Gloucestershire,Added
+GBR0205,2047,2047,2047,Reviewed location,1,2047,2047,77.2,77,2,100,company stem,Gloucestershire,Gloucestershire,
+GBR0206,,,,No directory cell match,1,,,,77,2,100,Hanson brand,Gloucestershire,,
+GBR0207,245173,245173,245173,Reviewed location,3,245173,245173,77.2,77,2,100,company stem,Gloucestershire,Gloucestershire,
+GBR0208,,,,Check operator or grid,4,2052,2052,77.3,,,,,Gloucestershire,,
+GBR0209,,,,No directory cell match,3,,,,,,,,Gloucestershire,,
+GBR0210,,,,Check operator or grid,1,98001,98001,77.3,,,,,Gloucestershire,,
+GBR0211,,,,Check operator or grid,1,135048,135048,77.3,,,,,Gloucestershire,,
+GBR0212,,2057,2057,Reviewed location,2,2057,2057,77.3,77,3,100,company stem,Gloucestershire,Gloucestershire,Added
+GBR0213,,10345,10345,Reviewed location,1,10345,10345,78.1,78,1,100,company stem,Gloucestershire,Gloucestershire,Added
+GBR0214,2065,2065,2065,Reviewed location,2,2065,2065,78.1,78,1,100,company stem,Gloucestershire,Gloucestershire,
+GBR0215,,2067,2067,Reviewed location,1,2067,2067,78.1,78,1,100,Tarmac trading name,Gloucestershire,Gloucestershire,Added
+GBR0216,2069,2069,2069,Reviewed location,2,2069,2069,78.1,78,1,100,company stem,Gloucestershire,Gloucestershire,
+GBR0217,,4982,4982,Reviewed location,1,4982,4982,78.1,78,1,100,company stem,Gloucestershire,Gloucestershire,Added
+GBR0218,,,,Check operator or grid,1,2072,2072,78.2,,,,,Gloucestershire,,
+GBR0219,,228773,,Check county or shoreline,4,228773,228773,78.2,78,2,100,Tarmac trading name,Bristol,North Somerset,
+GBR0220,,228774,,Check county or shoreline,10,228774,228774,78.2,78,2,100,company stem,Somerset,North Somerset,
+GBR0221,,246134,,Check county or shoreline,2,246134,246134,78.2,78,2,100,Tarmac trading name,Somerset,North Somerset,
+GBR0222,,15554,,Check county or shoreline,3,15554,15554,78.2,78,2,100,Holcim brand,Devon,Plymouth,
+GBR0223,,,,Multiple local references,3,3976|201628|263555,3976|201628|263555,78.3,,,,,Somerset,,
+GBR0224,,,,Check town,5,253790,,78.3,,,,,Somerset,,
+GBR0225,,3979,3979,Reviewed location,3,3979,3979,78.3,78,3,100,Hanson brand,Somerset,Somerset,Added
+GBR0226,,6786,6786,Reviewed location,5,6786,6786,78.3,78,3,100,company stem,Somerset,Somerset,Added
+GBR0227,,258917,258917,Reviewed location,5,258917,258917,78.3,78,3,100,Holcim brand,Somerset,Somerset,Added
+GBR0228,,,,No directory cell match,1,,,,,,,,Somerset,,
+GBR0229,,242692,242692,Reviewed location,13,242692,242692,79.1,79,1,100,company stem,Somerset,Somerset,Added
+GBR0230,,3989,3989,Reviewed location,4,3989,3989,79.1,79,1,100,company stem,Somerset,Somerset,Added
+GBR0231,,,,Multiple local references,4,3993|3994,3993|3994,79.1|79.2,,,,,Somerset,,
+GBR0232,,3995,3995,Reviewed location,2,3995,3995,79.2,79,2,100,company stem,Somerset,Somerset,Added
+GBR0233,,,,No directory cell match,3,,,,79,2,100,Tarmac trading name,Somerset,,
+GBR0234,,,,No directory cell match,12,,,,,,,,Somerset,,
+GBR0235,,244758,244758,Reviewed location,2,16444|244758,244758,79.2|137.3,79,2,100,company stem,Somerset,Somerset,Added
+GBR0236,224529,224529,224529,Reviewed location,3,224529,224529,79.2,79,2,100,company stem,Somerset,Somerset,
+GBR0237,,,,No exact index name,0,,,,,,,,Somerset,,
+GBR0238,4007,4007,4007,Reviewed location,2,4007,4007,79.3,79,3,100,company stem,Somerset,Somerset,
+GBR0239,,,,No directory cell match,3,,,,,,,,Somerset,,
+GBR0240,,248053,248053,Reviewed location,4,248053,248053,79.3,79,3,100,Hanson brand,Somerset,Somerset,Added
+GBR0241,,6698,,Check county or shoreline,6,6698,6698,79.3,79,3,100,Hanson brand,Gloucestershire,South Gloucestershire,
+GBR0242,,,,No directory cell match,4,,,,80,1,100,company stem,Gloucestershire,,
+GBR0243,,236070,,Check county or shoreline,5,236070,236070,80.1,80,1,100,company stem,Gloucestershire,South Gloucestershire,
+GBR0244,4714,4714,4714,Reviewed location,2,4714,4714,80.1,80,1,100,company stem,Wiltshire,Wiltshire,
+GBR0245,,248029,248029,Reviewed location,2,248029,248029,80.1,80,1,100,company stem,Wiltshire,Wiltshire,Added
+GBR0246,6385,6385,6385,Reviewed location,1,6385,6385,80.1,80,1,100,company stem,Wiltshire,Wiltshire,
+GBR0247,248669,248669,248669,Reviewed location,3,248669,248669,80.2,80,2,100,company stem,Wiltshire,Wiltshire,
+GBR0248,,,,No directory cell match,2,,,,,,,,Herefordshire,,
+GBR0249,,,,No directory cell match,2,,,,80,2,100,Breedon group,Herefordshire,,
+GBR0250,2209,2209,2209,Reviewed location,2,2209,2209,80.2,80,2,100,company stem,Herefordshire,"Herefordshire, County of",
+GBR0251,3940,3940,3940,Reviewed location,2,3940,3940,80.2,80,2,100,Tarmac trading name,Shropshire,Shropshire,
+GBR0252,,,,Check operator or grid,4,252768,252768,80.3,,,,,Staffordshire,,
+GBR0254,,,,No directory cell match,1,,,,,,,,Warwickshire,,
+GBR0255,,166590,,Multiple local references,10,166590|221938,166590|221938,80.3|112.2,80,3,100,company stem,Leicestershire,Doncaster,
+GBR0256,1468,1468,,Check county or shoreline,3,1468,1468,81.1,81,1,100,company stem,Middlesbrough,Doncaster,Withdrawn
+GBR0257,,1469,1469,Reviewed location,1,1469,1469,45.1|81.1,45,1,100,company stem,Doncaster,Doncaster,Added
+GBR0258,,,,No directory cell match,8,,,,,,,,Middlesbrough,,
+GBR0259,,1474,1474,Reviewed location,1,1474,1474,81.1,81,1,100,company stem,Doncaster,Doncaster,Added
+GBR0260,,1734,1734,Reviewed location,1,1734,1734,81.1,81,1,100,company stem,North Lincolnshire,North Lincolnshire,Added
+GBR0261,,,,No exact index name,0,,,,81,2,100,company stem,North Lincolnshire,,
+GBR0262,,244694,244694,Reviewed location,8,244694,244694,81.2,81,2,100,company stem,North Yorkshire,North Yorkshire,Added
+GBR0263,,3288,3288,Reviewed location,32,3288|4158,3288,81.2|121.1,81,2,100,Breedon group,North Yorkshire,North Yorkshire,Added
+GBR0264,,,,Check town,4,98342,,82.2,81,2,100,company stem,North Yorkshire,,
+GBR0265,,109523,109523,Reviewed location,2,109523,109523,45.3|81.2,45,3,100,Breedon group,North Yorkshire,North Yorkshire,Added
+GBR0266,,3297,3297,Reviewed location,1,3297,3297,81.2,81,2,100,company stem,North Yorkshire,North Yorkshire,Added
+GBR0267,,3298,3298,Reviewed location,2,3298,3298,81.3,81,3,100,company stem,North Yorkshire,North Yorkshire,Added
+GBR0268,,3300,3300,Reviewed location,1,3300,3300,81.3,81,3,100,company stem,North Yorkshire,North Yorkshire,Added
+GBR0269,,,,No directory cell match,9,,,,81,3,100,company stem,North Yorkshire,,
+GBR0270,7482,7482,7482,Reviewed location,2,7482,7482,81.3,81,3,100,company stem,North Yorkshire,North Yorkshire,
+GBR0271,,7251,7251,Reviewed location,3,7251,7251,81.3,81,3,100,company stem,North Yorkshire,North Yorkshire,Added
+GBR0272,,236040,236040,Reviewed location,22,1447|236040,236040,81.3|137.1,81,3,100,company stem,North Yorkshire,North Yorkshire,Added
+GBR0273,,,,Multiple local references,2,3291|184289,3291|184289,82.1,,,,,North Yorkshire,,
+GBR0274,,245160,245160,Reviewed location,7,245160,245160,82.1,82,1,100,company stem,North Yorkshire,North Yorkshire,Added
+GBR0275,3310,3310,3310,Reviewed location,1,3310,3310,82.1,82,1,100,company stem,North Yorkshire,North Yorkshire,
+GBR0276,,3320,3320,Reviewed location,9,3320,3320,82.1,82,1,100,Tarmac trading name,North Yorkshire,North Yorkshire,Added
+GBR0277,,223960,223960,Reviewed location,2,223960,223960,82.1,82,1,100,company stem,North Yorkshire,North Yorkshire,Added
+GBR0278,,,,Check town,2,3321,,82.1,,,,,North Yorkshire,,
+GBR0279,,,,No exact index name,0,,,,,,,,North Yorkshire,,
+GBR0280,,,,No exact index name,0,,,,,,,,North Yorkshire,,
+GBR0281,244689,244689,244689,Reviewed location,6,4198|244689,244689,82.2|138.3|141.1,82,2,100,company stem,North Yorkshire,North Yorkshire,
+GBR0282,,,,No directory cell match,2,,,,82,2,100,Tarmac trading name,North Yorkshire,,
+GBR0283,,,,Check town,4,2432,,82.3,,,,,Offshore,,
+GBR0284,,,,Check town,2,2433|8835,,82.3,,,,,Offshore,,
+GBR0285,,159,159,Reviewed location,1,159,159,82.3,82,3,1,company stem,"Armagh City, Banbridge and Craigavon","Armagh City, Banbridge and Craigavon",Added
+GBR0286,160,160,160,Reviewed location,2,160,160,82.3,82,3,1,company stem,"Armagh City, Banbridge and Craigavon","Armagh City, Banbridge and Craigavon",
+GBR0287,162,162,162,Reviewed location,4,162,162,83.1,83,1,1,company stem,"Armagh City, Banbridge and Craigavon","Armagh City, Banbridge and Craigavon",
+GBR0288,1899,1899,1899,Reviewed location,1,1899,1899,83.1,83,1,1,company stem,Fermanagh and Omagh,Fermanagh and Omagh,
+GBR0289,,1906,1906,Reviewed location,4,1906|150295,1906,55.1|83.1,83,1,1,company stem,Fermanagh and Omagh,Fermanagh and Omagh,Added
+GBR0290,4399,4399,,Check county or shoreline,3,4399,4399,83.1,83,1,1,company stem,Mid Ulster,Fermanagh and Omagh,Withdrawn
+GBR0291,,1904,1904,Reviewed location,2,1904,1904,83.1,83,1,1,company stem,Fermanagh and Omagh,Fermanagh and Omagh,Added
+GBR0292,1909,1909,1909,Reviewed location,2,1909,1909,83.2,83,2,1,company stem,Fermanagh and Omagh,Fermanagh and Omagh,
+GBR0293,1910,1910,1910,Reviewed location,1,1910,1910,83.2,83,2,1,company stem,Fermanagh and Omagh,Fermanagh and Omagh,
+GBR0294,1911,1911,1911,Reviewed location,1,1911,1911,83.2,83,2,1,company stem,Fermanagh and Omagh,Fermanagh and Omagh,
+GBR0295,,,,No exact index name,0,,,,83,2,1,company stem,Fermanagh and Omagh,,
+GBR0296,2843,2843,2843,Reviewed location,1,2843,2843,83.2,83,2,1,company stem,Derry City and Strabane,Derry City and Strabane,
+GBR0297,,,,No exact index name,0,,,,,,,,Mid Ulster,,
+GBR0298,,4400,4400,Reviewed location,2,4400,4400,83.3,83,3,1,company stem,Fermanagh and Omagh,Fermanagh and Omagh,Added
+GBR0299,,,,No directory cell match,2,,,,83,3,100,Breedon group,Aberdeenshire,,
+GBR0300,148,148,148,Reviewed location,2,148,148,83.3,83,3,100,company stem,Argyll and Bute,Argyll and Bute,
+GBR0301,,,,Check operator or grid,1,149,149,83.3,,,,,Argyll and Bute,,
+GBR0302,1635,1635,1635,Reviewed location,5,1635,1635,84.1,84,1,100,company stem,Dumfries and Galloway,Dumfries and Galloway,
+GBR0303,,,,No exact index name,0,,,,,,,,East Lothian,,
+GBR0304,,,,Multiple local references,2,2337|146325,2337|146325,66.3|84.1,,,,,Highland,,
+GBR0305,,,,No exact index name,0,,,,84,1,100,Breedon group,Highland,,
+GBR0306,,2338,2338,Reviewed location,3,2338,2338,84.1,84,1,100,company stem,Highland,Highland,Added
+GBR0307,,12760,12760,Reviewed location,1,12760,12760,84.2,84,2,100,company stem,Moray,Moray,Added
+GBR0308,2941,2941,2941,Reviewed location,1,2941,2941,84.2,84,2,100,company stem,Moray,Moray,
+GBR0309,,228274,228274,Reviewed location,2,228274,228274,84.2,84,2,100,company stem,North Ayrshire,North Ayrshire,Added
+GBR0310,,,,No directory cell match,2,,,,84,2,100,company stem,Orkney Islands,,
+GBR0311,,3765,3765,Reviewed location,3,3765,3765,84.2,84,2,100,Breedon group,Perth and Kinross,Perth and Kinross,Added
+GBR0312,,4022,4022,Reviewed location,4,4022,4022,84.3|143.3,84,3,100,Breedon group,South Ayrshire,South Ayrshire,Added
+GBR0313,,,,Check operator or grid,3,319,319,84.3,,,,,Blaenau Gwent,,
+GBR0314,,,,No directory cell match,4,,,,,,,,Carmarthenshire,,
+GBR0315,,351,351,Reviewed location,1,351,351,84.3,84,3,100,Hanson brand,Rhondda Cynon Taff,Rhondda Cynon Taf,Added
+GBR0316,363,363,363,Reviewed location,3,363,363,84.3,84,3,100,Tarmac trading name,Bridgend,Bridgend,
+GBR0317,,364,364,Reviewed location,2,364,364,85.1,85,1,100,company stem,Bridgend,Bridgend,Added
+GBR0318,,248049,248049,Reviewed location,5,248049,248049,85.1,85,1,100,Hanson brand,Caerphilly,Caerphilly,Added
+GBR0319,,,,Check town,4,236060,,85.1,,,,,Rhondda Cynon Taff,,
+GBR0320,,,,No directory cell match,2,,,,85,1,100,company stem,Carmarthenshire,,
+GBR0321,,570,570,Reviewed location,1,570,570,85.1,85,1,100,company stem,Carmarthenshire,Carmarthenshire,Added
+GBR0322,,574,574,Reviewed location,4,574,574,85.2,85,2,100,company stem,Carmarthenshire,Carmarthenshire,Added
+GBR0323,,581,581,Reviewed location,1,581,581,85.2,85,2,100,company stem,Carmarthenshire,Carmarthenshire,Added
+GBR0324,,246374,246374,Reviewed location,5,246374,246374,85.2,85,2,100,Tarmac trading name,Carmarthenshire,Carmarthenshire,Added
+GBR0325,4351,4351,4351,Reviewed location,1,4351,4351,85.2,85,2,100,company stem,Swansea,Swansea,
+GBR0326,,189413,189413,Reviewed location,4,189413,189413,85.2,85,2,100,Hanson brand,Conwy,Conwy,Added
+GBR0327,,236056,236056,Reviewed location,5,236056,236056,85.2,85,2,100,company stem,Conwy,Conwy,Added
+GBR0328,,1224,1224,Reviewed location,2,1224,1224,85.3,85,3,100,Breedon group,Denbighshire,Denbighshire,Added
+GBR0329,,6546,6546,Reviewed location,1,6546,6546,85.3,85,3,100,company stem,Flintshire,Flintshire,Added
+GBR0330,,1994,1994,Reviewed location,1,1994,1994,85.3,85,3,100,Hanson brand,Flintshire,Flintshire,Added
+GBR0331,,,,No directory cell match,3,,,,85,3,100,company stem,Flintshire,,
+GBR0332,,,,No directory cell match,7,,,,85,3,100,Tarmac trading name,Flintshire,,
+GBR0333,,2410,2410,Reviewed location,1,2410,2410,86.1,86,1,100,company stem,Isle of Anglesey,Isle of Anglesey,Added
+GBR0334,2413,2413,2413,Reviewed location,1,2413,2413,86.1,86,1,100,company stem,Isle of Anglesey,Isle of Anglesey,
+GBR0335,2414,2414,2414,Reviewed location,1,2414,2414,86.1,86,1,100,company stem,Isle of Anglesey,Isle of Anglesey,
+GBR0336,,3745,3745,Reviewed location,2,3745,3745,86.1,86,1,100,company stem,Pembrokeshire,Pembrokeshire,Added
+GBR0337,,,,No exact index name,0,,,,,,,,Carmarthenshire,,
+GBR0338,,,,No directory cell match,2,,,,86,2,100,Tarmac trading name,Powys,,
+GBR0339,,3784,3784,Reviewed location,2,3784,3784,86.2|144.3,86,2,100,Tarmac trading name,Powys,Powys,Added
+GBR0340,,3813,,Two IDs compete,1,3813,3813,86.2,86,2,100,Hanson brand,Rhondda Cynon Taff,Rhondda Cynon Taf,
+GBR0341,,,,No directory cell match,8,,,,86,2,100,Tarmac trading name,Rhondda Cynon Taff,,
+GBR0342,,,,No directory cell match,4,,,,,,,,Vale of Glamorgan,,
+GBR0343,,3813,,Two IDs compete,1,3813,3813,86.2,86,2,100,Hanson brand,Rhondda Cynon Taff,Rhondda Cynon Taf,
+GBR0344,,4477,4477,Reviewed location,1,4477,4477,86.3,86,3,100,Hanson brand,Vale of Glamorgan,Vale of Glamorgan,Added
+GBR0345,,,,Multiple local references,5,4479|239250|248663,4479|239250|248663,86.3|151.1,,,,,Vale of Glamorgan,,
+GBR0346,15465,15465,15465,Reviewed location,7,15465,15465,86.3,86,3,100,company stem,Vale of Glamorgan,Vale of Glamorgan,
+GBR0347,,,,No directory cell match,2,,,,,,,,Vale of Glamorgan,,
+GBR0349,,,,No directory cell match,1,,,,,,,,Devon,,
+GBR0350,,1389,1389,Reviewed location,2,1389,1389,33.3,33,3,100,company stem,Devon,Devon,Added
+GBR0351,253764,253764,253764,Reviewed location,3,253764,253764,33.3,33,3,100,company stem,Dorset,Dorset,
+GBR0352,,,,No exact index name,0,,,,,,,,Dorset,,
+GBR0353,190842,190842,190842,Reviewed location,2,190842,190842,33.3,33,3,100,company stem,Dorset,Dorset,
+GBR0354,,253770,253770,Reviewed location,2,253770,253770,33.3,33,3,100,company stem,Dorset,Dorset,Added
+GBR0355,1371,1371,1371,Reviewed location,1,1371,1371,33.1,33,1,100,company stem,Devon,Devon,
+GBR0356,1370,1370,1370,Reviewed location,6,1370,1370,33.1,33,1,100,company stem,Devon,Devon,
+GBR0357,,,,No directory cell match,1,,,,33,1,100,company stem,Devon,,
+GBR0358,1375,1375,1375,Reviewed location,1,1375,1375,33.2,33,2,100,company stem,Devon,Devon,
+GBR0359,,1377,1377,Reviewed location,2,1377,1377,33.2,33,2,100,company stem,Devon,Devon,Added
+GBR0360,1387,1387,1387,Reviewed location,22,1387,1387,33.3,33,3,100,company stem,Devon,Devon,
+GBR0361,,,,No directory cell match,4,,,,33,3,100,company stem,Devon,,
+GBR0362,,,,No directory cell match,2,,,,39,2,100,company stem,Devon,,
+GBR0363,1397,1397,1397,Reviewed location,2,1397,1397,39.2,39,2,100,company stem,Devon,Devon,
+GBR0364,253766,253766,253766,Reviewed location,2,253766,253766,38.2,38,2,100,company stem,Cornwall,Cornwall,
+GBR0365,,943,943,Reviewed location,2,943|55660,943,38.3|39.3,38,3,100,company stem,Cornwall,Cornwall,Added
+GBR0366,,246014,246014,Reviewed location,10,246014,246014,38.3,38,3,100,company stem,Cornwall,Cornwall,Added
+GBR0367,,,,No directory cell match,1,,,,38,3,100,company stem,Cornwall,,
+GBR0368,,253767,253767,Reviewed location,3,253767,253767,38.3,38,3,100,company stem,Cornwall,Cornwall,Added
+GBR0369,,952,952,Reviewed location,1,952,952,38.3,38,3,100,company stem,Cornwall,Cornwall,Added
+GBR0370,,958,,Multiple local references,2,958|55663,958|55663,39.1|39.3,39,1,100,company stem,Cornwall,Cornwall,
+GBR0371,,,,No exact index name,0,,,,,,,,Cornwall,,
+GBR0372,965,965,965,Reviewed location,1,965,965,39.1,39,1,100,company stem,Cornwall,Cornwall,
+GBR0373,,,,Multiple local references,2,966|16452,966|16452,39.1|39.3,,,,,Cornwall,,
+GBR0374,,253773,253773,Reviewed location,3,253773,253773,39.1,39,1,100,company stem,Cornwall,Cornwall,Added
+GBR0375,,,,Multiple local references,3,969|253774,969|253774,39.1|40.1,,,,,Cornwall,,
+GBR0376,,,,Check operator or grid,1,3758,3758,34.1,,,,,Perth and Kinross,,
+GBR0377,,37056,37056,Reviewed location,1,37056,37056,108.2,108,2,100,Holcim brand,Cambridgeshire,Cambridgeshire,Added
+GBR0378,,,,Check non-extraction use,0,,,,,,,,Hertfordshire,,
+GBR0379,,,,No directory cell match,1,,,,111,2,100,Holcim brand,Peterborough,,
+GBR0380,,2810,2810,Reviewed location,12,2810,2810,113.2,113,2,100,Holcim brand,Lincolnshire,Lincolnshire,Added
+GBR0381,,,,Check non-extraction use,0,,,,,,,,London,,
+GBR0382,,,,Check non-extraction use,0,,,,,,,,West Berkshire,,
+GBR0383,,1424,1424,Reviewed location,14,1424,1424,119.1,119,1,100,Holcim brand,Devon,Devon,Added
+GBR0384,,,,No directory cell match,8,,,,119,2,100,Holcim brand,Devon,,
+GBR0385,,7485,,Check county or shoreline,6,7485,7485,119.2,119,2,100,Holcim brand,Devon,Dorset,
+GBR0386,,,,No exact index name,0,,,,120,1,100,Holcim brand,Gloucestershire,,
+GBR0387,,190873,190873,Reviewed location,8,190873,190873,121.2,121,2,100,Holcim brand,Staffordshire,Staffordshire,Added
+GBR0388,,6649,6649,Reviewed location,7,6649,6649,121.3,121,3,100,Holcim brand,Staffordshire,Staffordshire,Added
+GBR0389,,,,No exact index name,0,,,,108,3,100,company stem,Essex,,
+GBR0390,,137657,137657,Reviewed location,8,137657,137657,109.1,109,1,100,company stem,Essex,Essex,Added
+GBR0391,137655,137655,137655,Reviewed location,1,137655,137655,109.2,109,2,100,company stem,Essex,Essex,
+GBR0392,,,,No exact index name,0,,,,109,3,100,company stem,Essex,,
+GBR0393,,4275,4275,Reviewed location,7,4275,4275,111.3,111,3,100,company stem,Suffolk,Suffolk,Added
+GBR0394,,,,No exact index name,0,,,,111,3,100,company stem,Suffolk,,
+GBR0395,,,,Multiple local references,8,4277|247653,4277|247653,112.1,,,,,Suffolk,,
+GBR0396,,,,No exact index name,0,,,,,,,,Brent,,
+GBR0397,244755,244755,,Check county or shoreline,1,244755,244755,114.2,114,2,100,company stem,Brent,Havering,Withdrawn
+GBR0398,,2200,,Check county or shoreline,1,2200,2200,114.2,114,2,100,company stem,Brent,Havering,
+GBR0399,,,,No directory cell match,1,,,,116,2,100,company stem,Buckinghamshire,,
+GBR0400,,235925,235925,Reviewed location,23,235925,235925,116.3,116,3,100,company stem,East Sussex,East Sussex,Added
+GBR0401,16537,16537,16537,Reviewed location,1,16537,16537,117.2,117,2,100,company stem,Kent,Kent,
+GBR0402,,,,No exact index name,0,,,,,,,,Surrey,,
+GBR0403,244917,244917,244917,Reviewed location,3,244917,244917,115.1,115,1,100,company stem,Durham,County Durham,
+GBR0404,1179,1179,1179,Reviewed location,2,1179,1179,115.3,115,3,100,company stem,Cumbria,Westmorland and Furness,
+GBR0405,,25,25,Reviewed location,4,25,25,126.2,126,2,100,company stem,Aberdeenshire,Aberdeenshire,Added
+GBR0406,239251,239251,239251,Reviewed location,4,239251,239251,127.2,127,2,100,company stem,Angus,Angus,
+GBR0407,,,,No directory cell match,3,,,,127,2,100,company stem,Argyll and Bute,,
+GBR0408,,154,154,Reviewed location,1,154,154,127.3,127,3,100,company stem,Argyll and Bute,Argyll and Bute,Added
+GBR0409,,,,No directory cell match,1,,,,107,2,100,company stem,Dumfries and Galloway,,
+GBR0410,,,,No directory cell match,2,,,,128,2,100,company stem,Dumfries and Galloway,,
+GBR0411,,131442,131442,Reviewed location,2,131442,131442,129.1,129,1,100,company stem,Fife,Fife,Added
+GBR0412,,141020,141020,Reviewed location,3,141020,141020,129.2,129,2,100,company stem,Highland,Highland,Added
+GBR0413,227854,227854,227854,Reviewed location,3,227854,227854,130.2,130,2,100,company stem,Moray,Moray,
+GBR0414,,50820,50820,Reviewed location,1,50820,50820,108.1,108,1,100,company stem,Bedford,Bedford,Added
+GBR0415,,,,Check town,2,248822,,108.3,,,,,Cambridgeshire,,
+GBR0416,,,,No directory cell match,5,,,,113,1,100,company stem,Lincolnshire,,
+GBR0417,227798,227798,227798,Reviewed location,15,227798,227798,113.1,113,1,100,company stem,Lincolnshire,Lincolnshire,
+GBR0418,,226606,226606,Reviewed location,9,226606,226606,113.1,113,1,100,company stem,Lincolnshire,Lincolnshire,Added
+GBR0419,,,,No exact index name,0,,,,113,2,100,company stem,Lincolnshire,,
+GBR0420,19468,19468,19468,Reviewed location,1,19468,19468,116.1,116,1,100,company stem,Salford,Salford,
+GBR0421,,1485,1485,Reviewed location,2,1485,1485,122.1,122,1,100,company stem,Doncaster,Doncaster,Added
+GBR0422,,,,Check town,18,19291,,122.2,,,,,East Riding of Yorkshire,,
+GBR0423,,,,No directory cell match,3,,,,122,2,100,company stem,North Lincolnshire,,
+GBR0424,,2003,2003,Reviewed location,1,2003,2003,131.3,131,3,100,company stem,Flintshire,Flintshire,Added
+GBR0425,224534,224534,224534,Reviewed location,2,224534,224534,131.3,131,3,100,company stem,Flintshire,Flintshire,
+GBR0426,,,,No directory cell match,10,,,,132,1,100,company stem,Wrexham,,
+GBR0427,,,,No directory cell match,16,,,,109,3,100,Cemex group,Hertfordshire,,
+GBR0428,,228714,,Check county or shoreline,10,228714,228714,110.3,110,3,100,Cemex group,Hertfordshire,Norfolk,
+GBR0429,,29603,,Check county or shoreline,13,29603,29603,111.1,111,1,100,Cemex group,Hertfordshire,Norfolk,
+GBR0430,,480,480,Reviewed location,16,480,480,111.2,111,2,100,Cemex group,Peterborough,Peterborough,Added
+GBR0431,,4255,4255,Reviewed location,20,4255,4255,111.3,111,3,100,Cemex group,Suffolk,Suffolk,Added
+GBR0432,,,,No directory cell match,1,,,,112,1,100,Cemex group,Suffolk,,
+GBR0433,,236074,236074,Reviewed location,7,236074,236074,112.2,112,2,100,Cemex group,Derbyshire,Derbyshire,Added
+GBR0434,,,,No exact index name,0,,,,112,3,100,Cemex group,Lincolnshire,,
+GBR0435,,236052,236052,Reviewed location,1,236052,236052,113.1,113,1,100,Cemex group,Lincolnshire,Lincolnshire,Added
+GBR0436,,,,No directory cell match,10,,,,113,1,100,Cemex group,Lincolnshire,,
+GBR0437,,13828,13828,Reviewed location,2,13828,13828,113.3,113,3,100,Cemex group,Nottinghamshire,Nottinghamshire,Added
+GBR0438,,236033,236033,Reviewed location,25,236033,236033,113.3,113,3,100,Cemex group,Nottinghamshire,Nottinghamshire,Added
+GBR0439,,252913,252913,Reviewed location,4,252913,252913,116.3,116,3,100,Cemex group,Buckinghamshire,Buckinghamshire,Added
+GBR0440,,,,Multiple local references,11,30593|236023|236024,236023|236024,117.1|148.1,,,,,Hampshire,,
+GBR0441,,2166,2166,Reviewed location,16,2166,2166,117.1,117,1,100,Cemex group,Hampshire,Hampshire,Added
+GBR0442,,226048,226048,Reviewed location,5,226048,226048,117.1,117,1,100,Cemex group,Hampshire,Hampshire,Added
+GBR0443,,,,No exact index name,0,,,,,,,,Kent,,
+GBR0444,,234904,,Check county or shoreline,1,234904,234904,118.2,118,2,100,Cemex group,Slough,Windsor and Maidenhead,
+GBR0445,,190876,190876,Reviewed location,1,190876,190876,119.1,119,1,100,Cemex group,Wokingham,Wokingham,Added
+GBR0446,,235998,235998,Reviewed location,15,235998,235998,120.3,120,3,100,Cemex group,Solihull,Solihull,Added
+GBR0447,,4181,4181,Reviewed location,4,4181,4181,121.2,121,2,100,Cemex group,Staffordshire,Staffordshire,Added
+GBR0448,,,,No directory cell match,29,,,,121,3,100,Cemex group,Staffordshire,,
+GBR0449,,5045,5045,Reviewed location,1,5045,5045,121.3,121,3,100,Cemex group,Worcestershire,Worcestershire,Added
+GBR0450,,,,No directory cell match,2,,,,122,3,100,Cemex group,North Yorkshire,,
+GBR0451,,236025,236025,Reviewed location,5,236025,236025,128.3,128,3,100,Cemex group,Fife,Fife,Added
+GBR0452,,131362,131362,Reviewed location,1,131362,131362,129.2,129,2,100,Cemex group,Fife,Fife,Added
+GBR0453,,,,Check town,8,4216,,130.1,,,,,Stirling,,
+GBR0454,,236065,236065,Reviewed location,5,236065,236065,130.1,130,1,100,Cemex group,Midlothian,Midlothian,Added
+GBR0455,,,,Check town,10,1619,,58.1,130,1,100,Cemex group,Midlothian,,
+GBR0456,,,,No exact index name,0,,,,130,2,100,Cemex group,Perth and Kinross,,
+GBR0457,,192189,192189,Reviewed location,9,192189,192189,131.1,131,1,100,Cemex group,South Lanarkshire,South Lanarkshire,Added
+GBR0458,,,,No directory cell match,2,,,,131,2,100,Cemex group,South Lanarkshire,,
+GBR0459,50819,50819,50819,Reviewed location,3,50819,50819,108.3,108,3,100,Tarmac trading name,Central Bedfordshire,Central Bedfordshire,
+GBR0460,,1794,1794,Reviewed location,9,1794,1794,109.1,109,1,100,Tarmac trading name,Essex,Essex,Added
+GBR0461,,,,Check non-extraction use,0,,,,,,,,Essex,,
+GBR0462,,247883,247883,Reviewed location,4,247883,247883,109.3,109,3,100,Tarmac trading name,Essex,Essex,Added
+GBR0463,,1846,1846,Reviewed location,9,1846,1846,109.3,109,3,100,Tarmac trading name,Essex,Essex,Added
+GBR0464,,2278,2278,Reviewed location,5,2278,2278,110.1,110,1,100,Tarmac trading name,Hertfordshire,Hertfordshire,Added
+GBR0465,,244676,244676,Reviewed location,11,244676,244676,110.1,110,1,100,Tarmac trading name,Hertfordshire,Hertfordshire,Added
+GBR0466,,244675,244675,Reviewed location,3,244675,244675,111.1,111,1,100,Tarmac trading name,Norfolk,Norfolk,Added
+GBR0467,,,,No directory cell match,7,,,,111,2,100,Tarmac trading name,Norfolk,,
+GBR0468,,19877,19877,Reviewed location,3,19877,19877,111.2,111,2,100,Tarmac trading name,Suffolk,Suffolk,Added
+GBR0469,,,,No exact index name,0,,,,,,,,Derbyshire,,
+GBR0470,221937,221937,221937,Reviewed location,4,221937,221937,112.2,112,2,100,Tarmac trading name,Leicestershire,Leicestershire,
+GBR0471,,221938,,Multiple local references,10,166590|221938,166590|221938,80.3|112.2,112,2,100,Tarmac trading name,Leicestershire,Leicestershire,
+GBR0472,246097,246097,246097,Reviewed location,5,246097,246097,112.3,112,3,100,Tarmac trading name,Leicestershire,Leicestershire,
+GBR0473,246102,246102,246102,Reviewed location,18,246102,246102,112.3,112,3,100,Tarmac trading name,Leicestershire,Leicestershire,
+GBR0474,,227830,227830,Reviewed location,50,227830,227830,113.1,113,1,100,Tarmac trading name,Lincolnshire,Lincolnshire,Added
+GBR0475,221925,221925,221925,Reviewed location,11,221925,221925,113.2,113,2,100,Tarmac trading name,Nottinghamshire,Nottinghamshire,
+GBR0476,,3559,3559,Reviewed location,4,3559,3559,113.3,113,3,100,Tarmac trading name,Nottinghamshire,Nottinghamshire,Added
+GBR0477,,221910,221910,Reviewed location,14,221910,221910,113.3,113,3,100,Tarmac trading name,Nottinghamshire,Nottinghamshire,Added
+GBR0478,,225980,225980,Reviewed location,7,225980,225980,113.3,113,3,100,Tarmac trading name,Nottinghamshire,Nottinghamshire,Added
+GBR0479,,,,No directory cell match,2,,,,115,1,100,Tarmac trading name,Northumberland,,
+GBR0480,,246048,246048,Reviewed location,3,246048,246048,116.3,116,3,100,Tarmac trading name,Buckinghamshire,Buckinghamshire,Added
+GBR0481,135069,,,Multiple local references,8,55244|135069,55244|135069,103.3|116.3|148.1,,,,,Hampshire,,Withdrawn
+GBR0482,,,,Multiple local references,7,2176|244983|246099,2176|246099,44.1|104.1|117.1|148.2,,,,,Hampshire,,
+GBR0483,,,,Check non-extraction use,0,,,,,,,,Kent,,
+GBR0484,,19076,19076,Reviewed location,1,19076,19076,117.3,117,3,100,Tarmac trading name,Medway,Medway,Added
+GBR0485,,,,No directory cell match,2,,,,119,2,100,Tarmac trading name,Dorset,,
+GBR0486,,,,No directory cell match,2,,,,,,,,Solihull,,
+GBR0487,,4156,4156,Reviewed location,24,4156,4156,121.1,121,1,100,Tarmac trading name,Staffordshire,Staffordshire,Added
+GBR0488,4163,4163,4163,Reviewed location,29,4163,4163,121.1,121,1,100,Tarmac trading name,Staffordshire,Staffordshire,
+GBR0489,,221961,221961,Reviewed location,11,221961,221961,121.2,121,2,100,Tarmac trading name,Staffordshire,Staffordshire,Added
+GBR0490,246058,246058,246058,Reviewed location,10,246058,246058,121.3,121,3,100,Tarmac trading name,Worcestershire,Worcestershire,
+GBR0491,,5993,5993,Reviewed location,14,5993,5993,122.1,122,1,100,Tarmac trading name,Doncaster,Doncaster,Added
+GBR0492,,246107,246107,Reviewed location,12,246107,246107,122.3,122,3,100,Tarmac trading name,North Yorkshire,North Yorkshire,Added
+GBR0493,246109,246109,246109,Reviewed location,8,246109,246109,122.3,122,3,100,Tarmac trading name,North Yorkshire,North Yorkshire,
+GBR0494,,,,No directory cell match,9,,,,122,3,100,Tarmac trading name,North Yorkshire,,
+GBR0495,,,,No directory cell match,7,,,,128,2,100,Tarmac trading name,Dumfries and Galloway,,
+GBR0496,246076,246076,246076,Reviewed location,9,246076,246076,107.2,107,2,100,Tarmac trading name,East Dunbartonshire,East Dunbartonshire,
+GBR0497,2352,2352,2352,Reviewed location,1,2352,2352,129.3,129,3,100,Tarmac trading name,Highland,Highland,
+GBR0498,,,,No directory cell match,4,,,,130,1,100,Tarmac trading name,Moray,,
+GBR0499,2944,2944,2944,Reviewed location,3,2944,2944,130.1,130,1,100,Tarmac trading name,Moray,Moray,
+GBR0500,,4056,4056,Reviewed location,7,4056,4056,131.1,131,1,100,Tarmac trading name,South Lanarkshire,South Lanarkshire,Added
+GBR0501,4058,4058,4058,Reviewed location,4,4058,4058,131.1,131,1,100,Tarmac trading name,South Lanarkshire,South Lanarkshire,
+GBR0502,,491,491,Reviewed location,32,491,491,108.3,108,3,100,Hanson brand,Cambridgeshire,Cambridgeshire,Added
+GBR0503,,5997,5997,Reviewed location,8,5997,5997,108.3,108,3,100,Hanson brand,Essex,Essex,Added
+GBR0504,,,,No directory cell match,10,,,,109,1,100,Hanson brand,Essex,,
+GBR0505,,1347,1347,Reviewed location,5,1347,1347,112.2,112,2,100,Hanson brand,Derbyshire,Derbyshire,Added
+GBR0506,,248025,248025,Reviewed location,22,248025,248025,112.2,112,2,100,Hanson brand,Derbyshire,Derbyshire,Added
+GBR0507,,226114,226114,Reviewed location,25,226114,226114,112.3,112,3,100,Hanson brand,Lincolnshire,Lincolnshire,Added
+GBR0508,,253298,253298,Reviewed location,6,253298,253298,113.2,113,2,100,Hanson brand,North Northamptonshire,North Northamptonshire,Added
+GBR0509,,244488,,Check county or shoreline,3,244488,244488,114.1,114,1,100,Hanson brand,Doncaster,Nottinghamshire,
+GBR0510,,248626,248626,Reviewed location,9,248626,248626,114.1,114,1,100,Hanson brand,Nottinghamshire,Nottinghamshire,Added
+GBR0511,,,,Check non-extraction use,0,,,,,,,,Camden,,
+GBR0512,,,,No exact index name,0,,,,,,,,Cumbria,,
+GBR0513,,,,Check non-extraction use,0,,,,,,,,Kent,,
+GBR0514,,227849,227849,Reviewed location,58,6545|227849,227849,117.3|137.2,117,3,100,Hanson brand,Milton Keynes,Milton Keynes,Added
+GBR0515,,,,No directory cell match,1,,,,,,,,Oxfordshire,,
+GBR0516,,223953,223953,Reviewed location,7,223953,223953,119.2,119,2,100,Hanson brand,Devon,Devon,Added
+GBR0517,,248041,248041,Reviewed location,22,248041,248041,120.1,120,1,100,Hanson brand,Gloucestershire,Gloucestershire,Added
+GBR0518,,3945,3945,Reviewed location,3,3945,3945,120.3,120,3,100,Hanson brand,Shropshire,Shropshire,Added
+GBR0519,,4158,4158,Reviewed location,32,3288|4158,4158,81.2|121.1,121,1,100,Hanson brand,Staffordshire,Staffordshire,Added
+GBR0520,,,,No exact index name,0,,,,,,,,Staffordshire,,
+GBR0521,,244869,244869,Reviewed location,3,244869,244869,121.2,121,2,100,Hanson brand,Staffordshire,Staffordshire,Added
+GBR0522,,3348,3348,Reviewed location,3,3348,3348,122.3,122,3,100,Hanson brand,North Yorkshire,North Yorkshire,Added
+GBR0523,,3352,3352,Reviewed location,8,3352,3352,122.3,122,3,100,Hanson brand,North Yorkshire,North Yorkshire,Added
+GBR0524,242738,242738,242738,Reviewed location,8,242738,242738,152.1,152,1,100,company stem,Cheshire East,Cheshire East,
+GBR0525,,,,Multiple local references,3,55516|55517,55516|55517,152.1,,,,,Cheshire East,,
+GBR0526,,,,No directory cell match,5,,,,,,,,Surrey,,
+GBR0527,,228765,228765,Reviewed location,4,228765,228765,152.3,152,3,100,company stem,North Lincolnshire,North Lincolnshire,Added

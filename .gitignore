@@ -820,3 +820,9 @@ __pycache__/
 !/source/occurrences/pripyat.py
 !/source/occurrences/check_pripyat.py
 !/source/occurrences/pripyat.js
+!/Vugg-Fells*.csv
+!/Vugg-Fells.json
+!/Vugg-Fells.md
+!/source/occurrences/fells.py
+!/source/occurrences/fells_study.py
+!/source/occurrences/fells.js

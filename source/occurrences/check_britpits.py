@@ -14,8 +14,10 @@ def verify(data,rows,table,manifest):
         assert hashlib.sha256((OUT/filename).read_bytes()).hexdigest()==manifest['audits'][filename]
     mapped=set();stats=Counter();states=Counter();n=0
     book=data['british']['book']
-    assert len(book)==449 and len([r for r in book.values()if r['site']])==84
-    assert sum(r['status']=='Assumed active' and bool(r['site']) and r['bgs_status']!='Active' for r in book.values())==17
+    shore={r['ref']:r for r in table('Vugg-Fells-coast.csv') if r['extension']=='1'}
+    assert len(shore)==2423 and all(not r['common'] and float(r['margin_m'])>15 and r['reprojected']==r['unit'] for r in shore.values())
+    assert len(book)==449 and len([r for r in book.values()if r['site']])==245
+    assert sum(r['status']=='Assumed active' and bool(r['site']) and r['bgs_status']!='Active' for r in book.values())==80
     for y in table('Vugg-British-yearbook.csv'):
         assert y=={k:str(v) for k,v in book[y['facility']].items()}
     for t in audit():
@@ -28,7 +30,7 @@ def verify(data,rows,table,manifest):
             continue
         assert key==t['site'] and key not in mapped
         mapped.add(key)
-        assert t['interior']=='GB' and float(t['residual_m'])<15
+        assert (t['interior']=='GB' or t['bgs_reference'] in shore) and float(t['residual_m'])<15
         row=rows[key]
         assert row[:4]==[float(t['longitude']),float(t['latitude']),t['name'].strip(),'United Kingdom']
         s=t['status'];states[s]+=1
@@ -40,7 +42,7 @@ def verify(data,rows,table,manifest):
         else:assert not (row[4] or row[5])
     assert sum(stats.values())==258700 and stats==data['british']['stats'] and n==264550
     assert states==data['british']['states']
-    assert len(mapped)==142650 and mapped=={k for k in rows if k.startswith('BGP-')}
+    assert len(mapped)==143944 and mapped=={k for k in rows if k.startswith('BGP-')}
     assert data['regional']['BGP-3684']['bp'][3]==[3724,3725,3726]
     assert book['GBR0030']['site']=='BGP-837' and rows['BGP-5940'][2]=='Rogerley Quarry'
     doc=json.loads((OUT/'Vugg-Pennine-study.json').read_bytes())
@@ -50,7 +52,7 @@ def verify(data,rows,table,manifest):
         name='fluids' if k=='samples' else k
         assert [{a:str(b) for a,b in r.items()} for r in doc[k]]==table('Vugg-Pennine-'+name+'.csv')
     assert len(doc['growth'])==14 and len(doc['samples'])==29 and len(doc['ratios'])==47
-    print('All 142,650 UK points and 449 yearbook decisions agree with public exports.')
+    print('All 143,944 UK points and 449 yearbook decisions agree with public exports.')
 def sources(table):
     files={r['file']:r for r in table('Vugg-regional-sources.csv') if r['file'].startswith('pits28/')}
     assert len(files)==146
@@ -104,7 +106,7 @@ def check_directory(placed,table):
             col=1 if x<220 else 2 if x<400 else 3
             words[n,col].append((round(y),x,w.text))
     year={r['facility']:r for r in table('Vugg-Yearbook.csv') if r['code']=='GB'}
-    assert len(placed)==84
+    assert len(placed)==245
     for link in table('Vugg-British-yearbook.csv'):
         if not link['site']:continue
         key=link['facility']
@@ -124,6 +126,8 @@ def check_directory(placed,table):
         loc=compact(pick['place'].split(',')[0])
         stem=re.sub('(ltd|limited)$','',compact(pick['operator']))
         if stem=='fluorsidbritishfluorspar':stem='britishfluorspar'
+        stem={'Hanson brand':'hanson','Holcim brand':'aggregateindustriesuk','Cemex group':'cemexukmaterials',
+              'Breedon group':'breedon','Article The':'churchfieldstonecompany'}.get(link['operator_check'],stem)
         assert compact(t['name']) in text and grid.lower()+loc+stem in text,(key,grid,loc,stem)
 def check_paper(table):
     t=table('Vugg-Pennine-fluids.csv')

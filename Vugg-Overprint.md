@@ -1,5 +1,7 @@
 # When does a change on the map mean a later event?
 
+[Groverake and Frazer’s Hush](https://syntaxswine.github.io/mineral-globe/#registers/fells/events/7) supply a control outside the 54. Late vein material cuts the main fluorite fill at Groverake. Quartz separates some fluorite generations at Frazer’s Hush. Three bulk extracts share the grid cell containing the incline. Their order within those bands remains unknown. [Compare the evidence and the next measurement](Vugg-Fells.md#what-would-discriminate-between-the-stories).
+
 [Starobin, Belarus](https://syntaxswine.github.io/mineral-globe/#registers/pripyat/growth/T5-3) adds a control outside the original 54. Two halite generations on one small plate record different mean calcium concentrations. A list of mineral names would miss the change entirely. In the same basin, replacement can run in either direction between sylvite and carnallite. [Check the four plates and the physical settings](Vugg-Pripyat.md#the-same-mineral-twice) before assigning an order.
 
 [Phoenix, Cyprus](https://syntaxswine.github.io/mineral-globe/#registers/cyprus/phoenix) is a separate comparison outside the 54. Chalcocite coats fractured pyrite, preserving the substrate. The same report puts two copper sulphides in opposite orders. [Compare the grain, the authors’ sequence and the pit plan](Vugg-Cyprus.md#what-survived-the-overprint). The paired map symbols cannot resolve the grain sequence.

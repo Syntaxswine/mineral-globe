@@ -33,7 +33,8 @@ URLS={'pits28/'+k:v for k,v in INPUTS.items()}
 URLS.update({'pits28/'+k:v for k,a,b,v in pages()})
 # Individually reviewed facility to reference proposals. Recheck every edition.
 REVIEWED={7: 3684, 351: 253764, 353: 190842, 355: 1371, 356: 1370, 358: 1375, 360: 1387, 363: 1397, 364: 253766, 372: 965, 30: 837, 38: 4147, 524: 242738, 391: 137655, 397: 244755, 401: 16537, 403: 244917, 404: 1179, 406: 239251, 413: 227854, 417: 227798, 420: 19468, 425: 224534, 459: 50819, 470: 221937, 472: 246097, 473: 246102, 475: 221925, 481: 135069, 488: 4163, 490: 246058, 493: 246109, 496: 246076, 497: 2352, 499: 2944, 501: 4058, 115: 1321, 116: 236016, 124: 2753, 133: 246036, 137: 246037, 138: 221923, 143: 3854, 151: 3454, 156: 262881, 170: 245139, 172: 253761, 174: 3637, 250: 2209, 251: 3940, 256: 1468, 275: 3310, 281: 244689, 286: 160, 287: 162, 288: 1899, 290: 4399, 292: 1909, 293: 1910, 294: 1911, 296: 2843, 300: 148, 302: 1635, 308: 2941, 316: 363, 325: 4351, 334: 2413, 335: 2414, 346: 15465, 184: 1513, 187: 244692, 190: 1520, 202: 24428, 205: 2047, 207: 245173, 214: 2065, 216: 2069, 236: 224529, 238: 4007, 244: 4714, 246: 6385, 247: 248669, 270: 7482, 84: 3964}
-PLACED={f'GBR{i:04}':'BGP-'+str(r) for i,r in REVIEWED.items()}
+import fells
+PLACED={t['facility']:'BGP-'+t['ref'] for t in fells.read('links') if t['ref']}
 STATE={'A':'Active','C':'Ceased','I':'Inactive','D':'Dormant','S':'Special','H':'H · no legend definition'}
 WORK=re.compile(r'\b(?:quarr(?:y|ies)|pits?|mines?|collier(?:y|ies)|open[- ]?cast|OCCS|workings?|opencuts?|chwarel(?:i)?|chwar|gravelpits?|claypits?|sandpits?|chalkpits?|coalpits?|ironpits?|stonepits?|marlpits?)\b',re.I)
 OTHER=re.compile(r'\b(?:whar(?:f|ves)|quays?|depots?|berth|jett(?:y|ies)|terminals?|recycl\w*|landfill|transfer|reclamation|concrete plant|processing plant|oil\s*field\w*|gas\s*field\w*|gas wells?|boreholes?|oil wells?|power statio\w*|coal washery|tipping|spoil heap|tip|dredg\w*|refiner\w+)\b|\b(?:dump|tips|tipside|washery|ash disposal|dumps|sorting plant|waste|slag heap|railhead|railway station|colliery spoil|coal processing|mine water|tailings|settling pond|brickworks|lime works|gasworks|coke works)\b',re.I)
@@ -114,61 +115,35 @@ def geocode(items):
             for k,c,b,d in zip(items,a,bng,irish,strict=True)}
 
 def year_review(items,geo):
-    import yearbook
-    book=defaultdict(list);names=defaultdict(list);fac=defaultdict(list)
-    for page,col,ln,g,x,y,n,op,notes in directory():
-        book[norm(n)].append((page,col,g,x,y,op))
-    for ref,(t,_) in items.items():names[norm(t[0])].append(ref)
-    for r in yearbook.entries():
-        if r['code']=='GB':fac[r['facility']].append(r)
-    out=[];assigned={};shelf={}
-    for k,entries in sorted(fac.items()):
-        v=entries[0];name=v['name'];candidates=names[norm(name)]
-        hits=set();passes=set();locators=[];accepted=[]
-        for page,col,g,x,y,op in book[norm(name)]:
-            label,east,north,*town=g.split()
-            width=100 if len(label)==2 and len(east)==3 else 1
-            refs=[]
-            for ref in candidates:
-                t=items[ref][0]
-                if not t[2] or not (0<=t[2]-x<width and 0<=t[3]-y<width):continue
-                refs.append(ref)
-            hits.update(refs)
-            if not refs:continue
-            locators.append(f'{page}.{col}')
-            if len(refs)!=1 or not town:continue
-            ref=refs[0]
-            if geo[ref][:2]!=('GB',27700 if width==100 else 29903):continue
-            place=norm(' '.join(town))
-            comp=operator(op,v['operator'])
-            if not comp or not place or norm(v['place'].split(',')[0])!=place:continue
-            passes.add(ref)
-            accepted.append((page,col,comp,width,ref))
-        if k in PLACED:
-            ref=REVIEWED[int(k[3:])]
-            assert passes==hits=={ref} and ref not in assigned,(k,passes,hits)
-            page,col,comp,width,_=accepted[0]
-            products=list(dict.fromkeys(r['commodity'] for r in entries))
-            assert all(products) and not OTHER.search(name)
+    import yearbook,fells
+    leads,checks,_=fells.candidates(items,geo)
+    fells.save('trials',checks)
+    # Verify placement decisions against original directory and the separate coast audit.
+    coast={}
+    for r in fells.read('coast'):
+        ref=int(r['ref'])
+        assert r['name']==items[ref][0][0] and r['common']==geo[ref][0]
+        r['extension']=int(r['extension'])
+        coast[ref]=r
+    links=fells.reconcile(leads,coast)
+    fells.save('links',links)
+    assigned={};shelf={}
+    for r in links:
+        k=r['facility'];entries=leads[k][0];v=entries[0];ref=r['ref']
+        products=list(dict.fromkeys(t['commodity']for t in entries))
+        if ref:
+            assert PLACED[k]=='BGP-'+str(ref) and ref not in assigned
+            assert all(products) and norm(v['name'])==norm(items[ref][0][0])
             assigned[ref]=(k,products)
-            reason='Reviewed location'
-            state=STATE[items[ref][0][1]]
-        else:
-            reason='No exact index name'
-            if candidates:reason='No exact directory grid match'
-            if hits:reason='Check operator, place or grid'
-            if len(hits)>1:reason='Multiple grid candidates'
-            if OTHER.search(name):reason='Check non-extraction use'
-            if passes and len(hits)==1:reason='Review apparent match'
-            page=col=comp=width=state=''
-        row=dict(facility=k,yearbook_name=name,entry_ids='|'.join(r['entry'] for r in entries),operator=v['operator'],
-                 status=v['status'],commodity='|'.join(r['commodity'] for r in entries),site=PLACED.get(k,''),
-                 bgs_status=state,decision=reason,index_name_count=len(candidates),grid_references='|'.join(map(str,sorted(hits))),
-                 directory_checks='|'.join(locators),pdf_page=page,column=col,grid_cell_m=width,operator_check=comp)
-        out.append(row);shelf[k]=row
-    assert len(fac)==449 and len(assigned)==84
-    save('Vugg-British-yearbook.csv',out)
-    return assigned,shelf
+        row=dict(facility=k,yearbook_name=v['name'],entry_ids='|'.join(t['entry']for t in entries),operator=v['operator'],
+                 status=v['status'],commodity='|'.join(products),site=PLACED.get(k,''),
+                 bgs_status=STATE[items[ref][0][1]] if ref else '',decision=r['reason'],index_name_count=r['name_count'],
+                 grid_references=r['grid_refs'],directory_checks=r['pages'],pdf_page=r['page']if ref else '',
+                 column=r['column']if ref else '',grid_cell_m=r['width']if ref else '',operator_check=r['method']if ref else '')
+        shelf[k]=row
+    assert len(shelf)==449 and len(assigned)==len(PLACED)==245
+    save('Vugg-British-yearbook.csv',list(shelf.values()))
+    return assigned,shelf,{ref for ref,r in coast.items()if r['extension']}
 
 def save(f,rows):
     with (OUT/f).open('w',encoding='utf-8-sig',newline='')as out:
@@ -177,7 +152,7 @@ def save(f,rows):
 def register(put):
     items=index()
     geo=geocode(items)
-    assigned,book=year_review(items,geo)
+    assigned,book,extended=year_review(items,geo)
     stats=Counter();terms=Counter();states=Counter()
     with (OUT/'Vugg-BritPits.csv.gz').open('wb') as f,gzip.GzipFile(filename='',fileobj=f,mode='wb',mtime=0,compresslevel=6) as z,io.TextIOWrapper(z,encoding='utf-8-sig',newline='') as text:
         writer=csv.writer(text,lineterminator='\n')
@@ -186,7 +161,7 @@ def register(put):
             name,s,e,n,x,y=t;x=round(x,6);y=round(y,6)
             land,grid,err=geo[ref]
             fid,goods=assigned.get(ref,('',[]))
-            if land!='GB':decision='check jurisdiction or shoreline'
+            if land!='GB' and ref not in extended:decision='check jurisdiction or shoreline'
             elif not grid:decision='check grid'
             elif OTHER.search(name):decision='other use'
             elif fid:decision='yearbook link'

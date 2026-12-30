@@ -1,5 +1,7 @@
 # From a UK mine name to a measured fluid
 
+**First review at [09a00de](https://github.com/Syntaxswine/mineral-globe/tree/09a00de).** Counts, decisions and reproduction steps below describe the earlier edition. For the current tables see [the second review](Vugg-Fells.md). It withdraws five of the 84 initial links, adds 166 and retests the shoreline. The individual inclusion readings are unchanged.
+
 26 December 2026 · [Open the UK review](https://syntaxswine.github.io/mineral-globe/#registers/gb) · [Compare the two fluorite populations](https://syntaxswine.github.io/mineral-globe/#registers/pennines/18)
 
 **Contains British Geological Survey materials © UKRI 2026.** [BritPits](https://www.bgs.ac.uk/datasets/britpits/) · [BGS acknowledgement](https://www.bgs.ac.uk/bgs-intellectual-property-rights/open-government-licence/) · [Open Government Licence v3.0](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/). The survey [describes the free index](https://www.bgs.ac.uk/news/new-data-reveals-latest-mineral-workings-around-great-britain-and-northern-ireland/) as name, location and status. Its commercial attributes are outside this release.
