@@ -105,7 +105,7 @@ IN,India,India,1414,0,GCO 491 · MRDS 296 · SWA 249 · GIO 238 · ASI 103 · WU
 ID,Indonesia,Indonesia,756,0,GCO 542 · SWA 68 · WU 62 · MRDS 42 · ASI 29 · GIO 6 · WQC 4 · DIA 3,Multiple inventories,country-list,748,44,61,5,39
 IR,"Iran, Islamic Republic of",Iran,430,0,MRDS 173 · MEA 122 · SWA 92 · GIO 17 · GCO 15 · WQC 11,Multiple inventories,country-list,428,108,128,13,95
 IQ,Iraq,Iraq,22,0,MRDS 19 · MEA 2 · PH 1,Multiple inventories,country-list,22,4,4,0,4
-IE,Ireland,Ireland,230,42,IEQ 211 · MRDS 12 · WU 3 · EUR 3 · PH 1,Multiple inventories,country-list,226,5,8,0,5
+IE,Ireland,Ireland,24784,13921,IAA 18547 · IAP 6007 · IEQ 211 · MRDS 12 · WU 3 · EUR 3 · PH 1,Multiple inventories,country-list,24545,5,8,0,5
 IM,Isle of Man,Isle of Man,28,2,ISL 28,Single inventory,country-list,23,0,0,0,0
 IL,Israel,Israel,16,2,MRDS 11 · PH 4 · MEA 1,Multiple inventories,country-list,10,21,21,0,21
 IT,Italy,Italy,3341,107,LOM 3234 · MRDS 68 · EUR 38 · GCO 1,Multiple inventories,country-list,3343,27,36,0,27
@@ -232,7 +232,7 @@ TR,Türkiye,Turkey,250,1,MRDS 150 · MEA 44 · GCO 39 · GIO 14 · WU 1 · PH 1 
 UG,Uganda,Uganda,27,1,AFR 10 · MXA 8 · MRDS 7 · PH 2,Multiple inventories,country-list,26,29,35,0,29
 UA,Ukraine,Ukraine,146,0,GCO 55 · MRDS 29 · NEU 27 · GIO 15 · WU 12 · WQC 5 · SLT 3,Multiple inventories,country-list,156,35,36,4,31
 AE,United Arab Emirates,United Arab Emirates,3,0,MEA 3,Single inventory,country-list,3,13,13,0,13
-GB,United Kingdom,United Kingdom,144217,143194,BGP 142650 · WLS 1459 · EUR 42 · MRDS 32 · GCO 24 · WQC 10,Multiple inventories,country-list,144186,449,455,84,365
+GB,United Kingdom,United Kingdom,144217,143194,BGP 142650 · WLS 1459 · EUR 42 · MRDS 32 · GCO 24 · WQC 10,Multiple inventories,country-list,144212,449,455,84,365
 US,United States,United States,181155,50,MRDS 148665 · MSH 30506 · GCO 1775 · WU 169 · PH 28 · GIO 9 · DIA 3,Multiple inventories,country-list,180123,0,0,0,0
 UM,United States Minor Outlying Islands,United States Minor Outlying Islands,4,0,GAZ 4,Single inventory,country-list,0,0,0,0,0
 UY,Uruguay,Uruguay,220,0,MRDS 216 · LAC 2 · LMF 2,Multiple inventories,country-list,231,8,8,0,8

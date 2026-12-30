@@ -764,6 +764,12 @@
 !/source/occurrences/check_butte.py
 !/Vugg-MinEx-*.csv
 !/Vugg-MinEx.md
+!/source/occurrences/irish_apm.py
+!/source/occurrences/check_irish.py
+!/source/occurrences/irish.js
+!/Vugg-Irish-*.csv
+!/Vugg-Irish.md
+!/Vugg-Irish.json
 !/source/occurrences/singapore.py
 !/source/occurrences/straits.js
 !/source/occurrences/check_straits.py

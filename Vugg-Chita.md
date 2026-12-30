@@ -1,5 +1,7 @@
 # What connects a specimen to a working?
 
+[Compare mine waters from six deposits](https://syntaxswine.github.io/mineral-globe/#registers/ireland/water). Chechel’s Bukuka ranges describe environmental waters and give no numbered pit or fluid-inclusion provenance. [Source notes](Vugg-Irish.md).
+
 [Compare 26 Raman rows across three ore generations](https://syntaxswine.github.io/mineral-globe/#registers/chita/lugokan) or [check the new Bukuka specimen references](Vugg-Straits.md). Buk-4 still lacks a pit assignment.
 
 [Open Transbaikalia in the globe](https://syntaxswine.github.io/mineral-globe/#registers/chita) · [Search the deposit register](https://syntaxswine.github.io/mineral-globe/#registers/chita/passports) · [Compare three fluids](https://syntaxswine.github.io/mineral-globe/#registers/chita/bulk/Na)

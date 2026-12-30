@@ -130,9 +130,9 @@ def verify(data,rows,table):
             code=d['point_code']
         assert not code or code in world
         spatial[code]+=1
-    assert spatial['']==data['pointUnassigned']==2423
-    assert Counter(r['reason']for r in exceptions.values())=={'no interior match':2417,'unlisted unit':6,
-        'different label':999,'source has no single label':2}
+    assert spatial['']==data['pointUnassigned']==2632
+    assert Counter(r['reason']for r in exceptions.values())=={'no interior match':2626,'unlisted unit':6,
+        'different label':1025,'source has no single label':2}
     assert Counter(r['reason']for k,r in exceptions.items()if k.startswith('GSJ-'))=={'no interior match':137}
     assert Counter(r['reason']for k,r in exceptions.items()if k.startswith('JGR-'))=={'no interior match':110}
     assert spatial['LT']==1970 and world['LT']['public_records']==1979

@@ -1,0 +1,16 @@
+﻿sample,host,range_C,margin,range_salt,mean_C,mean_salt,row,pdf,url,page_text_sha256
+N01001-1,Calcite,110.5-154,±1,18.7-22.7,125.1,21.2,1,122,https://theses.gla.ac.uk/7900/1/2017ConveryMRes.pdf#page=122,85eee8183dcba43053484f9ae4e4f55fd934c6888c1a7ed7a041047ff45dda0d
+N01093-2,Calcite,104.5-124.5,±1,12.9-22,135.7,17.6,2,122,https://theses.gla.ac.uk/7900/1/2017ConveryMRes.pdf#page=122,85eee8183dcba43053484f9ae4e4f55fd934c6888c1a7ed7a041047ff45dda0d
+N01056-1,Calcite,103.5-164,±1,7.3-19.9,124.8,17.6,3,122,https://theses.gla.ac.uk/7900/1/2017ConveryMRes.pdf#page=122,85eee8183dcba43053484f9ae4e4f55fd934c6888c1a7ed7a041047ff45dda0d
+N00849-3,Calcite,120-204.5,±2,11.8-18.5,172.1,13.9,4,122,https://theses.gla.ac.uk/7900/1/2017ConveryMRes.pdf#page=122,85eee8183dcba43053484f9ae4e4f55fd934c6888c1a7ed7a041047ff45dda0d
+N00933-1,Calcite,95.5-142.5,±1,12.2-21.9,119.4,18.3,5,122,https://theses.gla.ac.uk/7900/1/2017ConveryMRes.pdf#page=122,85eee8183dcba43053484f9ae4e4f55fd934c6888c1a7ed7a041047ff45dda0d
+N02230-5,Quartz,191-223,±2,10.2-22.7 (determined from monophase inclusions),207,20.9,1,125,https://theses.gla.ac.uk/7900/1/2017ConveryMRes.pdf#page=125,71a2a1757b5ca51124291620b71a868f727781d47080c9dc117b58ef49d55c6d
+N02230-6,Calcite,101-165,±1.5,16.9-22.5,112.1,18.7,2,125,https://theses.gla.ac.uk/7900/1/2017ConveryMRes.pdf#page=125,71a2a1757b5ca51124291620b71a868f727781d47080c9dc117b58ef49d55c6d
+N02230-7,Calcite,102.5-136,±2,14-22.5,110.9,18.5,3,125,https://theses.gla.ac.uk/7900/1/2017ConveryMRes.pdf#page=125,71a2a1757b5ca51124291620b71a868f727781d47080c9dc117b58ef49d55c6d
+N02230-7,Saddle dolomite,104.5-124.5,±1,22.2-22.6,112.6,22.4,4,125,https://theses.gla.ac.uk/7900/1/2017ConveryMRes.pdf#page=125,71a2a1757b5ca51124291620b71a868f727781d47080c9dc117b58ef49d55c6d
+N02045-3,Calcite,82-145,±1,7.2-16.5,103.9,15.2,5,125,https://theses.gla.ac.uk/7900/1/2017ConveryMRes.pdf#page=125,71a2a1757b5ca51124291620b71a868f727781d47080c9dc117b58ef49d55c6d
+N01972-3,Calcite,79-125.5,±1,10.1-22.7,98.7,18.4,6,125,https://theses.gla.ac.uk/7900/1/2017ConveryMRes.pdf#page=125,71a2a1757b5ca51124291620b71a868f727781d47080c9dc117b58ef49d55c6d
+N01628-1,Calcite,85.5-126,±1,8.1-19.7,110,13.6,7,125,https://theses.gla.ac.uk/7900/1/2017ConveryMRes.pdf#page=125,71a2a1757b5ca51124291620b71a868f727781d47080c9dc117b58ef49d55c6d
+N00996-1,Calcite,113-144,,7.1-10.3,128.5,8.7,1,126,https://theses.gla.ac.uk/7900/1/2017ConveryMRes.pdf#page=126,1cefe5aee724e80cfe8518bddf3c3cb604f2f67126a61abd6c00010ae0c9bb41
+N01579-2,Dolomite,77.5-117,,19.1-20.4,90.3,19.7,2,126,https://theses.gla.ac.uk/7900/1/2017ConveryMRes.pdf#page=126,1cefe5aee724e80cfe8518bddf3c3cb604f2f67126a61abd6c00010ae0c9bb41
+N01117-5,Calcite,162-223.5,,7.1-20.1,180.6,11.8,3,126,https://theses.gla.ac.uk/7900/1/2017ConveryMRes.pdf#page=126,1cefe5aee724e80cfe8518bddf3c3cb604f2f67126a61abd6c00010ae0c9bb41

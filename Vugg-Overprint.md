@@ -4,6 +4,10 @@
 
 A later event can cut, dissolve or replace an earlier mineral assemblage. Two lists that differ by a single name can suggest where to look. To show which came first, look for a crosscutting vein, a replacement texture, an overgrowth or an independently dated generation. **None of the 54 alignments currently establishes the extent of an overprint.** Two of the most informative examples come from places where a catalogue left something out.
 
+## Navan · four stages in one specimen
+
+[Inspect N01001-4](https://syntaxswine.github.io/mineral-globe/#registers/ireland/growth). The section places fibrous calcite after a barren calcite vein that cuts two earlier stages. [Eight appendix rows](Vugg-Irish.md) carry the sample label but no host or growth stage. [Figure 6.12](https://syntaxswine.github.io/mineral-globe/#registers/ireland/plots/106) reproduces all eight temperature and salinity pairs in a calcite plot. This supports the host while leaving the growth stage unresolved. In a different specimen, [N02230-7](Vugg-Irish.md#a-test-of-fluid-change-across-a-vein), the key test is to distinguish the coarse calcite of the blocky vein from younger crosscutting material.
+
 ## Lugokanskoe · which observation supplies the order?
 
 [Compare the four settings](https://syntaxswine.github.io/mineral-globe/#registers/chita/lugokan) outside the 54 candidates. Gold-bearing polymetallic sulfides occupy cracks in earlier sulfides. Gold–bismuth mineralization overprints both. [The documented textures](Vugg-Straits.md) support this local order. The nitrogen-rich gas readings alone cannot establish it. The two late settings share an assemblage and have no established order relative to each other.

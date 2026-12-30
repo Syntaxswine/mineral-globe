@@ -1,3 +1,22 @@
+#irShape{width:100%;height:auto;display:block;stroke:none;background:#071c29;border-radius:10px;margin:12px 0}
+#shBody #irishPanel h3{font-weight:650;letter-spacing:.015em;font-size:16px;color:#b8f6eb}
+#shBody #irishPanel article b{font-size:14px;letter-spacing:normal;line-height:1.5}
+#shBody #irishPanel .irTabs{display:grid;grid-template-columns:repeat(auto-fit,minmax(129px,1fr));gap:6px;margin:10px 0}
+#shBody #irishPanel .irTabs button{background:#152e40;border:1px solid #2b5362;border-radius:8px;padding:8px 4px;margin:0;min-height:40px;text-align:center}
+#shBody #irishPanel .irTabs button:is(:focus-visible,:hover){border-color:#a6efec}
+#shBody #irishPanel .irTabs button[aria-pressed=true]{background:#124744;border-color:#88e5d2;color:#befff1}
+#shBody #irishPanel .irSelect select{width:100%;max-width:100%;display:block;margin:6px 0 14px;padding:6px;background:#102431;color:#f2f6fc;border:1px solid #345665;border-radius:7px;min-height:40px}
+#shBody #irishPanel .irSelect label{display:block;font-size:13px;margin:10px 0;color:#c5dbe5}
+#shBody #irishPanel table{width:100%;table-layout:fixed;font-variant-numeric:tabular-nums}
+#shBody #irishPanel table th{width:49%;white-space:normal}
+#shBody #irishPanel table :is(th,td){font-size:13px;line-height:1.4;padding:7px 6px;text-align:left}
+#shBody #irishPanel .irWarn,#record .irCard .irWarn{border-left:2px solid #ffcb79;color:#ffdb9c;padding:7px 12px;background:#342f27}
+#irishPanel .irHelium>div,#irishPanel .irValues{display:grid;align-items:center;grid-template-columns:84px 1fr 65px;min-height:31px;gap:5px;font-variant-numeric:tabular-nums}
+#irishPanel .irValues{grid-template-columns:87px 1fr 1fr;border-bottom:1px solid #233846}
+#irishPanel .irHelium em{display:block;height:8px;background:#7ce8d7;border-radius:0 5px 5px 0}
+#irishPanel .irStages{padding-left:25px}
+#irishPanel .irStages li{padding:6px 10px;margin:4px 0;background:#173246;border-left:2px solid #69cff1}
+#irishPanel .irStages li:nth-last-child(-n+2){background:#14383f;border-color:#77e5cb}
 #shBody #lgStudy h3{font-size:14px;line-height:1.4;letter-spacing:.02em;color:#b0e7ee}
 #shBody #lgStudy article b{font-size:14px;letter-spacing:normal}
 #shBody #lgStudy .lgSet{display:grid;grid-template-columns:repeat(auto-fit,minmax(128px,1fr));gap:5px;margin:10px 0}
@@ -564,6 +583,9 @@ label{min-height:24px;font-size:14px}label i{width:10px;height:10px;border-radiu
 #shBook svg.study35{stroke:none;pointer-events:auto;display:block;width:100%;height:auto;max-height:none;margin:12px 0 5px;background:#0f202b;border-radius:8px}#shBook svg.study35 text{font:11px system-ui;fill:#c9dfe6}#goPlot g[data-go]{cursor:pointer;opacity:.86}#goPlot g[data-go]:hover{stroke:white;stroke-width:2;opacity:1}#loPlan article{margin-top:4px;padding-top:5px}
 
 #shBook #syCloud svg{display:block;stroke:none;pointer-events:auto;width:100%;height:auto;max-height:none;margin:10px 0;fill:#cce3e7;font:11px system-ui}
+#shBook #irPlot{display:block;width:100%;height:auto;max-height:none;max-width:440px;stroke:none;pointer-events:auto;background:#081823;border-radius:9px;margin:10px auto}
+#irPlot circle[data-row]{cursor:pointer;pointer-events:all}
+#irPlot circle[data-row]:hover{stroke:white;stroke-width:1.7}
 #syCloud circle{cursor:pointer;pointer-events:all}
 #syCloud circle:hover{stroke:white;stroke-width:2}
 #syBars{margin:12px 0;font-size:12px;display:flow-root}

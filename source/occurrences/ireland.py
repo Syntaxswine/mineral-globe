@@ -1,13 +1,14 @@
 """Geological Survey Ireland, Quarry Directory 2014 (CC BY 4.0). No contact fields."""
 import csv,json,math
 from collections import defaultdict
+from contextlib import nullcontext
 from pathlib import Path
 from pyproj import Transformer
 
 query='https://gsi.geodata.gov.ie/server/rest/services/Minerals/IE_GSI_Quarry_Directory_2014_50K_IE26_ITM/MapServer/0/query?where=1%3D1&outFields=OBJECTID,ID,X_ITM,Y_ITM,QUARRY_NO,QUARRYNAME,SITECOUNTY,STATUS2012,PRODUCTSUM,YROUTPUT_T,PROCESSING,ROCK_TYPE,DIM_STONE&returnGeometry=false&outSR=4326&orderByFields=OBJECTID&f=json'
 archive='gsi-2014.json'
 
-def register(put,links):
+def register(put,links,*,output=None):
     links[archive]=query
     page=json.loads(Path(archive).read_bytes())
     rows=[f['attributes'] for f in page['features']]
@@ -18,7 +19,8 @@ def register(put,links):
         groups[r['QUARRY_NO'],r['QUARRYNAME'],r['SITECOUNTY']].append(r)
     assert len(groups)==211
     tr=Transformer.from_crs(2157,4326,always_xy=True)
-    with Path('../../Vugg-Ireland.csv').open('w',encoding='utf-8-sig',newline='') as f:
+    with (nullcontext(output) if output is not None else
+          Path('../../Vugg-Ireland.csv').open('w',encoding='utf-8-sig',newline='')) as f:
         w=csv.writer(f,lineterminator='\n')
         keys=query.split('outFields=')[1].split('&')[0].split(',')
         w.writerow(['site_id',*keys,'record_url'])
