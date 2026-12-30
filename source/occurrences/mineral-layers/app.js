@@ -42,7 +42,7 @@ function setBusy(text){
   working=!!text;
   $('busy').hidden=!text;$('busy').textContent=text||'';
   $('stage').setAttribute('aria-busy',String(working));
-  for(const id of ['save','local','world','compare','browse','minerals','missing','align'])$(id).disabled=working;
+  for(const id of ['save','local','world','compare','browse','minerals','missing','align','opStart'])$(id).disabled=working;
   $('local').disabled=working||!current();
   $('radii').disabled=$('project').disabled=working||isWorld||!current()||!detail;
   $('wider').disabled=working||!!(wider&&!wider.matches);
@@ -414,13 +414,16 @@ function setup(){
   $('save').onclick=viewer.save;
   $('missing').onclick=()=>missingList(isWorld);
   $('align').onclick=()=>alignBrowser();
+  $('opStart').onclick=()=>overprint('L06');
   $('method').onclick=method;$('browse').onclick=()=>browse();$('minerals').onclick=choose;$('compare').onclick=compare;
   $('close').onclick=()=>dialog.close();
   dialog.onclick=e=>{if(e.target===dialog){
     const b=dialog.getBoundingClientRect();
     if(e.clientX<b.left||e.clientX>b.right||e.clientY<b.top||e.clientY>b.bottom)dialog.close();
   }};
-  if(['alignments','missed','equal','blacksburg','unseen','smart','shortlist'].includes(landing)){
+  if(landing==='Butte'||opCases.some(c=>c.tag===landing)){
+    const first=landing;landing=null;run();overprint(first);
+  }else if(['alignments','missed','equal','blacksburg','unseen','smart','shortlist'].includes(landing)){
     const route=landing;landing=null;run();alignBrowser(route);
   }else if(landing&&landing!=='compare'&&!meta.originalError)caseStudies(landing);
   else run();

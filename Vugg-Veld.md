@@ -2,7 +2,7 @@
 
 [Start with Vergenoeg](https://syntaxswine.github.io/mineral-globe/#registers/veld/sites/ZAC-509) · [Look up a D1 code](https://syntaxswine.github.io/mineral-globe/#registers/veld/directory) · [Inspect inclusion data](https://syntaxswine.github.io/mineral-globe/#registers/veld/extracts) · [Kazakhstan licenses](https://syntaxswine.github.io/mineral-globe/#registers/veld/licenses)
 
-The [country ledger](Vugg-country-coverage.csv) counts 1,090 South African records from eight inventories. The independent world map assigns 1,087 records to South Africa by position. Several inventories can refer to the same operation. The [242 new globe references](Vugg-Veld-sites.csv) cover three distinct scales.
+The [country ledger](Vugg-country-coverage.csv) counts 1,450 South African records from ten inventories, including 313 [MinEx references](Vugg-MinEx.md). The independent world map assigns 1,447 records to South Africa by position. Several inventories can refer to the same operation. The [242 new globe references](Vugg-Veld-sites.csv) cover three distinct scales.
 
 | Prefix | Positions | What the marker can locate |
 | --- | ---: | --- |

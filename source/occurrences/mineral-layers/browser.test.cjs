@@ -144,6 +144,64 @@ async function check(browser){
     assert.equal(page.workers().length,0);
     assert.match(await page.locator('#mineralLayersOpen').innerText(),/Experimental/);
     await open();
+    {
+      await click('#opStart');
+      assert.equal(await host.locator('#opCase option').count(),54);
+      assert.match(await ui('#opCount').innerText(),/6 of 54 cases · 7 pairs/);
+      assert.match(await ui('#opStudy').innerText(),/0\.057 km/);
+      assert.match(await ui('#opStudy').innerText(),/20 m apart/);
+      assert.match(await ui('#opStudy').innerText(),/33 → 32 positions/);
+      await snap('overprint');
+      for(const [rule,totals] of [[0,[3,3,7]],[1,[6,13,34]],[2,[41,68,118]]]){
+        await ui('#opMode').selectOption(String(rule));
+        for(const [j,radius] of [1,2,5].entries()){
+          await ui('#opKm').selectOption(String(radius));
+          assert.ok((await ui('#opCount').innerText()).endsWith('· '+totals[j]+' pairs'));
+        }
+      }
+      await ui('#opMode').selectOption('0');
+      await ui('#opOnly').check();
+      assert.equal(await host.locator('#opCase option').count(),6);
+      await ui('#opOnly').uncheck();
+      for(let n=1;n<=54;n++){
+        const tag='L'+String(n).padStart(2,'0');
+        await ui('#opCase').selectOption(tag);
+        assert.equal(await ui('#opCase').inputValue(),tag);
+        assert.equal(await host.locator('.opPlot').count(),1);
+        assert.match(await ui('#opStudy').innerText(),/Next test/);
+        if(tag==='L34')assert.match(await ui('#opStudy').innerText(),/beryl replacement/);
+      }
+      await ui('#opCase').selectOption('L02');
+      assert.match(await ui('#opStudy').innerText(),/MH150/);
+      const pending=page.waitForEvent('download');
+      await click('#opCsv');
+      const download=await pending;
+      const exported=path.join(report,'overprint-cases.csv');
+      await download.saveAs(exported);
+      assert.equal(fs.readFileSync(exported,'utf8').trim().split(/\r?\n/).length,55);
+      await download.delete();
+      await click('#opMap');await ui('#alDetail').waitFor({timeout:75000});
+      await click('#alBack');assert.equal(await ui('#opCase').inputValue(),'L02');
+      await click('#opStages');
+      assert.equal(await host.locator('.opDeltas>div').count(),13);
+      assert.equal(await host.locator('.opTable tbody tr').count(),6);
+      await snap('overprint-butte');
+      await click('#opScreen');
+      await page.setViewportSize({width:360,height:800});
+      await snap('overprint-phone');
+      assert.ok(await ui('#content').evaluate(el=>el.scrollWidth<=el.clientWidth+1));
+      await page.setViewportSize({width:1440,height:900});
+      await click('#close');
+      console.log('Checked every overprint case, nine trials, evidence CSV, map replay and Butte.');
+      if(process.env.LAYERS_OVERPRINT_ONLY==='1'){
+        await click('#exit');
+        await page.goto(url.href+'#mineral-layers/overprint/L13');
+        await ui('#opCase').waitFor();assert.equal(await ui('#opCase').inputValue(),'L13');
+        await click('#opStages');await click('#opMine');
+        await page.locator('#butteCheck').waitFor({state:'attached',timeout:65000});
+        assert.deepEqual(errors,[]);return;
+      }
+    }
     console.log('First district:',await ui('#place').textContent(),await ui('#summary').textContent());
     assert.ok(await ui('#project').isEnabled());
     await snap('explorer');
@@ -495,6 +553,8 @@ async function check(browser){
     await page.locator('#mlClear').click();await wait();
     assert.ok(parseFloat(await page.locator('#zoom').textContent())<=44);
     assert.ok(await page.locator('#mineralLayersRibbon').isHidden());
+    // A phone visit in the overprint check can leave Field evidence collapsed.
+    if(await page.locator('#mineral').isHidden())await page.locator('#fold').click();
     await page.locator('#mineral').selectOption('calcite');
     await open();
     await click('#selected');await wait();assert.equal(await ui('#minerals span').textContent(),'Calcite');

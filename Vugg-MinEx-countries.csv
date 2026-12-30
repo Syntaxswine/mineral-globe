@@ -1,0 +1,47 @@
+﻿code,country,mapped,country_check,shared,no_mine_status
+AO,Angola,18,0,2,18
+BF,Burkina Faso,28,1,0,36
+BI,Burundi,1,0,0,5
+BJ,Benin,1,0,0,3
+BW,Botswana,23,0,0,33
+CD,Congo (Kinshasa),50,1,13,43
+CF,Central African Republic,1,0,0,3
+CG,Congo (Brazzaville),1,0,0,13
+CI,Cote D'Ivoire,9,0,2,35
+CM,Cameroon,5,0,0,20
+DZ,Algeria,7,0,0,15
+EG,Egypt,10,0,2,6
+ER,Eritrea,4,0,0,9
+ET,Ethiopia,12,0,2,15
+GA,Gabon,12,0,0,10
+GH,Ghana,45,1,5,35
+GN,Guinea,22,0,0,42
+GW,Guinea-Bissau,0,0,0,2
+KE,Kenya,4,0,2,11
+LR,Liberia,10,0,0,7
+LS,Lesotho,4,0,0,0
+LY,Libya,0,0,0,1
+MA,Morocco,29,0,4,18
+MG,Madagascar,10,0,0,18
+ML,Mali,15,0,4,43
+MR,Mauritania,5,0,1,13
+MW,Malawi,4,0,0,8
+MZ,Mozambique,15,0,0,25
+NA,Namibia,23,3,2,40
+NE,Niger,9,0,2,12
+NG,Nigeria,9,0,2,10
+RW,Rwanda,3,0,0,2
+SD,Sudan,37,0,0,19
+SL,Sierra Leone,8,0,2,11
+SN,Senegal,6,0,0,14
+SO,Somalia,0,0,0,5
+SS,South Sudan,1,0,0,1
+SZ,Swaziland,6,0,0,4
+TD,Chad,5,0,0,1
+TG,Togo,1,0,0,3
+TN,Tunisia,4,0,0,2
+TZ,Tanzania,20,0,2,46
+UG,Uganda,8,0,0,5
+ZA,South Africa,313,2,30,158
+ZM,Zambia,36,1,3,20
+ZW,Zimbabwe,88,2,4,31

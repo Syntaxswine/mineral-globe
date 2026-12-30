@@ -30,13 +30,19 @@ module.exports=function bundle(script){
     'const missingPayload="'+missing+'",lineagePayload="'+lineage+'";',
     'const notesPayload="'+notes+'";',
     engine,read('adapt.js'),read('originals.js'),read('ladder.js'),read('notes.js'),read('comparison.js'),read('alignments.js'),read('worker.js')].join('\n');
-  const ui='<style>'+read('theme.css')+'\n'+read('radii.css')+'\n'+read('missing.css')+'\n'+read('visual.css')+'\n'+read('align.css')+'</style>'+read('view.html');
+  const ui='<style>'+read('theme.css')+'\n'+read('radii.css')+'\n'+read('missing.css')+'\n'+read('visual.css')+'\n'+read('align.css')+'\n'+read('overprint.css')+'</style>'+read('view.html');
+  const study=JSON.parse(read('fieldnotes.json')),cases=JSON.parse(read('screen.json'));
+  const embedded=script.split('const networkPayload=()=>"')[1]?.split('"')[0]||'';
+  const edition=require('node:crypto').createHash('sha256').update(Buffer.from(embedded,'base64')).digest('hex');
+  if(study.edition!==edition||cases.length!==54)
+    throw Error('Replay the overprint screen for this network');
   const scriptBody=[
     'const mineralLayers=(()=>{',
     'const workerSource='+JSON.stringify(worker)+',markup='+JSON.stringify(ui)+';',
     'const globeStyle='+JSON.stringify(read('globe.css'))+';',
     engine,read('ladder.js'),read('sensitivity.js'),read('comparison.js'),read('alignments.js'),
-    'function explorer(root,host,source,landing){',map,read('radii.js'),read('missing.js'),read('evidence.js'),read('scope.js'),read('review.js'),read('visual.js'),read('align.js'),app,'}',
+    'const opCases='+JSON.stringify(cases)+',opEvidence='+JSON.stringify(study)+';',
+    'function explorer(root,host,source,landing){',map,read('radii.js'),read('missing.js'),read('evidence.js'),read('scope.js'),read('review.js'),read('visual.js'),read('align.js'),read('overprint.js'),app,'}',
     read('globe.js'), '})();'
   ].join('\n');
   return replaceOnce(script,"\n"+"mineLayer.followMine()",'\n'+scriptBody+'\nmineLayer.followMine()');

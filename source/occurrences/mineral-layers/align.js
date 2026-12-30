@@ -55,7 +55,7 @@ function alignBrowser(route='alignments',saved){
     'Of '+stats.covered+' results, '+stats.eligible+' had two eligible groups and '+stats.contributed+' contributed a candidate. “No earlier points” excludes fits sharing any supporting position with earlier comparisons of this mineral and source. The earlier search required a minimum on both sides, different reporting rates and at least two positions on the higher side. “Outside shortlist” uses the original filed counts. “Equal shares now” uses both eligible denominators and includes traced workings. A dash means no denominator. The maps compare the original eligible positions with all list lengths at the same center.':
     'Every occupied search circle is eligible. We test all positive coordinates for each mineral in that source, even without a second group. “No earlier points” selects names outside the atlas whose support shares no position with the same mineral and source in the '+fmt(data.old)+' previous comparisons, including traced additions. Mapped minerals were outside that earlier candidate search.';
   openDialog('Find alignments','<div id="alBrowser">'+nav+display+setup+
-    '<div class="al-examples"><button id="alChecks">Stricter checks</button><button id="alEquals">Equal shares</button><button id="alJumper">Jumper</button><button id="alBlack">Blacksburg</button></div>'+
+    '<div class="al-examples"><button id="alChecks">Stricter checks</button><button id="alOver">Overprint study</button><button id="alEquals">Equal shares</button><button id="alJumper">Jumper</button><button id="alBlack">Blacksburg</button></div>'+
     '<div class="al-filters">'+searchBox('Mineral, place, country or source')+
     select('alWhich','Results',kind,saved?.kind||(route==='equal'?'equal':route==='unseen'||strict?'unseen':history?'miss':'all'))+
     select('alType','Shape',{all:'Both',line:'Lines',band:'Bands'},saved?.type||'all')+'</div>'+
@@ -73,6 +73,7 @@ function alignBrowser(route='alignments',saved){
   robust.checked=saved?.robust??strict;group.checked=saved?.group??!history;
   $('alGlobal').onclick=()=>alignBrowser();$('alReplay').onclick=()=>alignBrowser('missed');
   $('alChecks').onclick=()=>alignBrowser(history?'missed':'alignments',{settings,kind:'unseen',robust:true,context:true,group:!history});
+  $('alOver').onclick=()=>overprint('L06');
   $('alEquals').onclick=()=>alignBrowser('equal');
   $('alJumper').onclick=()=>alignBrowser('missed',{kind:'all',q:'Jumper Ankerite',group:false});
   $('alBlack').onclick=()=>alignBrowser('blacksburg',{settings:{...AlignmentSearch.defaults}});
@@ -178,6 +179,12 @@ function alignmentDetail(r,d,data,back,state={}){
     '<p id="alDepend">'+esc(reused+dependence)+'</p><div class="row"><button id="alSave" class="small">Save evidence CSV</button>'+
     (history&&r.filed.some(Boolean)?'<button class="small" id="alCompare">Compare evidence ›</button>':'')+'</div>'+
     '<p class="source-foot">The selected map controls the globe and omission test. Original counts above stay fixed. Each test drops the entire coordinate. The line or band can change class. Gray points are context. Missing listings do not establish absence.</p></div>');
+  const study=!history&&Object.entries(AlignmentSearch.defaults).every(([k,v])=>v===data.settings[k])&&opCases.find(c=>c.box===r.box&&c.mineral===r.mineral);
+  if(study){
+    const b=document.createElement('button');b.className='small';b.id='alStudy';
+    b.textContent='Overprint study · '+study.tag;b.onclick=()=>overprint(study.tag);
+    $('alSave').parentElement.append(b);
+  }
   const choice=$('alRecord'),trials=[];
   state.side??=0;
   function render(){

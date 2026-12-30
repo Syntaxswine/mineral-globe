@@ -1,0 +1,30 @@
+#opStart{width:100%;margin-top:9px;background:#30281e;border-color:#715537;color:#ffce93;justify-content:space-between;min-height:34px}
+#opStart span{font-size:12px}
+#dialog:has(#opStudy){width:min(738px,95vw);max-height:92dvh}
+#opStudy{overflow-wrap:anywhere;line-height:1.5}
+#opStudy>.seg{margin-bottom:14px;display:flex;flex-wrap:wrap}
+#opStudy>.seg button{flex:1 1 auto;white-space:normal}
+#opStudy small,.opMuted{display:block;font-size:12px;color:#b9c7d1;margin:6px 0 12px}
+#opCount,.opKey,#opStudy h3{color:var(--a)}
+.opPicker,.opControls{display:grid;align-items:center;gap:8px;margin:10px 0;grid-template-columns:minmax(0,3fr) minmax(80px,1fr)}
+.opPicker{grid-template-columns:36px minmax(0,1fr) 36px}
+#opStudy select{display:block;width:100%;min-width:0;text-overflow:ellipsis;min-height:38px}
+.opPicker button{font-size:23px;padding:0;height:38px}
+.opSplit{margin:14px 0;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px;align-items:center;border-block:1px solid var(--edge);padding:8px 0 13px}
+.opSplit h3{font-size:22px}.opSplit p{margin-top:8px}
+.opPlot{display:block;width:100%;max-height:245px;background:#0b151e;border-radius:8px}
+.opKey{text-align:center;margin-top:5px;font-size:12px}
+.opKey b,.opEdge section:last-child strong{color:var(--b)}
+.opEdge{display:grid;grid-template-columns:74px 1fr 1fr;gap:12px;border-top:1px solid var(--edge);padding-top:9px;font-size:13px}
+.opEdge>section{min-width:0}.opEdge strong{display:block;color:var(--a);margin-bottom:4px}
+.opNote,.opChecks{background:#182733;border-left:3px solid #6db8ca;margin:14px 0;padding:12px 15px;border-radius:4px}
+.opNote p{margin-top:6px}.opChecks summary{cursor:pointer;font-weight:600}.opChecks p{margin-top:10px}
+.opTable{overflow-x:auto;margin-bottom:12px}.opTable table{width:100%;border-collapse:collapse;font-size:13px}
+.opTable td,.opTable th{border-bottom:1px solid var(--edge);text-align:right;padding:6px 4px}
+.opTable tr>:first-child{text-align:left;color:var(--a)}
+.opDeltas{margin-bottom:10px}
+.opDeltas>div{display:grid;grid-template-columns:44px 1fr 95px;align-items:center;gap:6px;font:12px var(--mono);padding:4px}
+.opDeltas i{position:relative;height:1px;background:#405369}.opDeltas em{position:absolute;height:2px;background:#d1eaf3}
+.opDeltas b{position:absolute;top:-3px;margin-left:-3px;width:7px;height:7px;background:var(--a);border-radius:50%}
+.opDeltas b:last-child{background:var(--b)}
+@media(max-width:585px){.opSplit,.opEdge{grid-template-columns:1fr;gap:7px}.opPlot{max-height:186px}.opSplit h3{font-size:19px}.opEdge>section{padding-left:9px;border-left:1px solid #455766}.opTable table{font-size:11px}#opStudy select{font-size:14px}}

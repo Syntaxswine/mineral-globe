@@ -186,11 +186,11 @@ const mineResearch=(()=>{
     data.neaStudies.filter(t=>t.site===code&&t.key.startsWith('bib-')).map(t=>
      '<article><strong>'+esc(t.material)+'</strong><p>'+esc(t.evidence)+'</p><small>'+esc(t.limit)+'</small>'+link(t.url,t.locator)+'</article>').join('')+
     link(docs+'Vugg-NE-Asia-studies.csv','Bibliographic and geological notes')+'</details>'+
-    '<details id="bukukaCatalogue"><summary>Reserve report 309229 · archive Р-153</summary>'+
-    '<p>Catalogue leads only. The stop decision, last ore production and administrative liquidation may have different dates.</p>'+
+    '<details id="bukukaCatalogue"><summary>Plans of 1913 and 1915 · report 309229 · Р-153</summary>'+
+    '<p><b>Start with Ф. 210, Оп. 1, Д. 2130 and 2131.</b> The archive lists two plans. Their sheets remain unseen. Neither description gives a pit number. The stop decision, last ore production and administrative liquidation may have different dates.</p>'+
     data.findingAids.map(a=>'<article><strong>'+esc(a.reference)+'</strong>'+link(a.url,a.locator)+
      '<p>'+esc(a.finding)+'</p><small>'+esc(a.qualification)+'</small></article>').join('')+
-    link(docs+'Vugg-Bukuka-catalogue.csv','Check seven catalogue references')+'</details>'+
+    link(docs+'Vugg-Bukuka-catalogue.csv','Check all 21 catalogue references')+'</details>'+
     data.trace.filter(r=>['Bukuka • pits 18 and 19','3/56','56077 • 1953','Buk-4','Bukuka'].includes(r.item)&&r.locator!=='p. 93 • Fig. 1 II').map(cite).join('')+
     '<details><summary>All '+data.trace.length+' archival entries</summary>'+data.trace.map(cite).join('')+'</details>'+
     link(docs+'Vugg-Bukuka-trace.csv','Archive register'):'')+

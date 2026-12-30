@@ -4,7 +4,7 @@
 
 ## What can be mapped?
 
-The Tanzania inventory grew from 51 to 141 references. A single mining area may appear in several inventories. The program did not count excavations, infer ongoing production or deduplicate by distance.
+The surveys here took Tanzania from 51 to 141 references. The [MinEx screen](Vugg-MinEx.md) subsequently added 20, bringing the country ledger to 161. In particular, MXA-59953 and TDF-2 both name Maganzo. Neither source establishes a one-to-one pit match. A single mining area may appear in several inventories. The program did not count excavations, infer ongoing production or deduplicate by distance.
 
 [Pure Earth for UNIDO, November 2018](https://www.pureearth.org/wp-content/uploads/2021/04/Tanzania-TSIP-Report-UNIDO.pdf#page=19) lists 187 pollution assessment IDs in Appendix I. Rejoin TZ-1475, TZ-2274 and TZ-5033 over page breaks. All 80 entries in the funding lists on PDF pp. 28–34 reproduce the ID, name and position of an earlier row. Of those repeats, 78 concern mining. Use the industry column to select [135 records](Vugg-Tanzania-sites.csv). Gold is named on 72 of the 88 points released. The other 16 have blank commodity fields. Mercury or lead as a key pollutant says nothing definite about the product.
 

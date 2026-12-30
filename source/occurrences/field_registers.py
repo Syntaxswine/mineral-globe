@@ -206,6 +206,44 @@ def bukuka_aids():
         add(f'buk-op{n}.html',1,'Р-153 · inventory '+str(n)+' · item list',['№ фонда','Листов'],
             'The legacy archive returned a table header with no item rows.',
             'No file number or volume inspected. An empty legacy page does not establish an empty collection.')
+    # GAZK inventories. Check the call number, date and folio count independently of
+    # the page position. The index has historical spelling variants and near-names.
+    def file_record(source,row,fond,inv,case,year,leaves,term,description,limit):
+        file=f'portal78/{source}.html'
+        cells=re.findall(r'<td\b[^>]*>(.*?)</td>',re.findall(r'<tr\b[^>]*>(.*?)</tr>',Path(file).read_text('utf8'),re.S)[row-1],re.S)
+        cols=[' '.join(html.unescape(re.sub(r'<[^>]*>',' ',c)).split()) for c in cells]
+        assert cols[:5]==['Ф',str(fond),str(inv),str(case),''] and cols[6:]==[year,str(leaves)],cols
+        add(file,row,f'ГАЗК · Ф. {fond} · Оп. {inv} · Д. {case}',[term],
+            f'{year} · {leaves} '+('leaf' if leaves==1 else 'leaves')+'. '+description,limit)
+    file_record('nera',2907,210,1,2130,'1915',1,'План Букукинского рудника',
+        'Plan of the Bukuka mine.','Index only. Seek the legend, dated revisions and grid. A pit number may change between editions.')
+    file_record('nera',2908,210,1,2131,'1913',1,'на горе «Букука»',
+        'Exploration plan on Mount Bukuka.','No scan examined. Exploration marks need a survey tie to later workings.')
+    file_record('f31',8375,31,1,4144,'1916',266,'планы эскизов горных работ Букукунского',
+        'Schneider reports and working sketches. The catalogue spells the tungsten mine Букукунского and also names Sushaniki.',
+        'Spelling lead only. Check the title block before attributing a sketch to Bukuka.')
+    file_record('f31',8376,31,1,4145,'1916',230,'Букукинского и Соктуйского',
+        'Wolframite prospecting around Bukuka and Soktui.','Two mines. Check individual field sheets before assigning a locality.')
+    file_record('f17',97,17,2,32,'1917-1919',177,'на Букукинском месторождении',
+        'Exploration, extraction and mine administration.','The catalogue does not identify a particular working.')
+    file_record('f31',2681,31,2,861,'1911',20,'Букукинским рудником',
+        'Production correspondence.','A file date does not date the start of mining.')
+    file_record('f31',2690,31,2,864,'1912',160,'в горе Букука',
+        'Tungsten exploration rights on Mount Bukuka.','No completed workings demonstrated.')
+    file_record('nera',2547,210,1,1772,'1916 - 1919',303,'Букуке и Шерловой горе',
+        'Wolframite shipment files for Bukuka and Sherlovaya Gora.','Do not assign combined quantities to Bukuka.')
+    file_record('nera',2654,210,1,1879,'1917',25,'Букукинского месторождения',
+        'Wolframite concentrate extraction budget.','An estimate cannot establish output.')
+    file_record('nera',2583,210,1,1808,'1916 - 1917',14,'ссыльнокаторжных',
+        'Exiled prisoners working at the tungsten mine.','Index description. Work locations and individual accounts uninspected.')
+    file_record('nera',2607,210,1,1832,'1916 - 1917',338,'мобилизации бурят',
+        'Mobilisation of Buryats for military service and assignment to work at the mine.','File scope only. No worker counts inferred.')
+    file_record('f105',146,105,2,74,'1918',175,'18.05.1918',
+        'Staffing and assistance documents dated 18 May.','The description also covers Kavakovsk gold operations.')
+    file_record('nera',2939,210,1,2161,'1917',4,'на Букукинском руднике',
+        'Accident file at the mine.','Check the working name inside the file.')
+    file_record('nera',2931,210,1,2153,'1917',30,'на Букукинском прииске',
+        'Accident file with the label прииск.','Do not assume the same working or the same accident as file 2161.')
     return out
 
 def register(put,table,inventory):

@@ -2,6 +2,26 @@
 
 [Open Mineral Layers on the globe](https://syntaxswine.github.io/mineral-globe/#mineral-layers) or choose **Field evidence → Mineral layers** in the public or offline globe. Mineral Layers searches the association records included with Lithos. It finds lines, broader bands and possible transitions between nearby mineral assemblages. These are patterns in reports. They do not establish a vein, a geological contact, production, or a mineral's absence.
 
+## Overprint study
+
+[Open the study](https://syntaxswine.github.io/mineral-globe/#mineral-layers/overprint/L06) · [Read the findings and limits](../../../Vugg-Overprint.md) · [Try Butte](https://syntaxswine.github.io/mineral-globe/#mineral-layers/overprint/Butte)
+
+The study pins 54 candidates to the public network, with three matching rules at 1, 2 and 5 km. Each map circle stays at 15 km. The study opens the existing alignment inspector for omissions and globe projection. The Butte tab draws from a separate district study. It contributes no votes to the 54.
+
+Run from `source/occurrences` with Node and Python 3. With the public checkout alone, the first two commands repeat the search on the embedded data, check the original-field digests and verify all nine table fingerprints. The last three reread the originals and need Shapely 2.1+, pyproj and pypdfium2.
+
+~~~sh
+node mineral-layers/screen.cjs
+python mineral-layers/report.py
+python mineral-layers/context.py --source /path/to/original/source
+python mineral-layers/alaska.py
+python mineral-layers/iveland.py
+~~~
+
+Restore the five paths in [the input register](../../../Vugg-Overprint-inputs.csv) below the source folder. Save [Mount Hayes](https://pubs.usgs.gov/of/2004/1266/of2004-1266.pdf), [Juneau](https://pubs.usgs.gov/of/2003/0456/pdf/of03-456.pdf) and [Iveland](https://njg.geologi.no/images/NJG_articles/NGT_14_3_4_211-311.pdf) beside build.cjs as mount.pdf, juneau.pdf and iveland.pdf. Scripts verify exact bytes and text anchors. Inspect the actual pages before changing an interpretation. The source PDFs are external.
+
+To regenerate this edition, first run `node mineral-layers/screen.cjs --records --write`, then context.py with the source directory and `--write`, then screen.cjs without `--records` and with `--write`. Run alaska.py, iveland.py and report.py in order with `--write`. Review the resulting pairs, the four exceptions and district addresses. The public release script records the CSV hashes. Run the public build and repeat the checks without `--write`. For a different network, first replay and review its candidate identities and manual links. The bundle rejects a network hash mismatch.
+
 ## Try a comparison
 
 1. Open **Field evidence → Mineral layers**. On a phone, expand Field evidence first.

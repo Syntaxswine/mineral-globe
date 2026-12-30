@@ -42,7 +42,10 @@ def verify_map(rows):
         row=rows[k]
         assert row[:4]==[float(r['longitude']),float(r['latitude']),r['name'],'Tanzania']
         assert (row[4] or '')==r.get('gold','Diamond'),row
-    assert sum(r[3]=='Tanzania' for r in rows.values())==141
+    tz={k for k,r in rows.items() if r[3]=='Tanzania'}
+    minex={k for k in tz if k.startswith('MXA-')}
+    assert len(tz-minex)==141 and len(minex)==20 and len(tz)==161
+    assert {'MXA-59953','TDF-2'}<=tz
 
 if '--sources' in sys.argv:
     import tanzania_study as st
