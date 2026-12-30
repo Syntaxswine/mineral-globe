@@ -1,0 +1,5 @@
+﻿key,oid,name,lon,lat,sheet_lon,sheet_lat,sheet_m,note_lon,note_lat,note_m,selected,sheet
+M4662-31,4662,Grimeli,5.077098794,61.442569891,5.077085,61.442568,0.7655,,,,0,https://geo.ngu.no/api/faktaark/mineralressurser2/visImiNasOreOmr.php?objid=4662
+M4662-107,4662,Grimeli,5.077085,61.442568,5.077085,61.442568,0.0,,,,1,https://geo.ngu.no/api/faktaark/mineralressurser2/visImiNasOreOmr.php?objid=4662
+M8478-777,8478,Roverud,9.662476667,59.038175,9.659317,59.034506,447.1631,9.65926,59.0346,438.98,0,https://geo.ngu.no/api/faktaark/mineralressurser2/visImiNasOreOmr.php?objid=8478
+M8478-2233,8478,Roverud,9.659317,59.034505999,9.659317,59.034506,0.0001,9.65926,59.0346,10.971,1,https://geo.ngu.no/api/faktaark/mineralressurser2/visImiNasOreOmr.php?objid=8478

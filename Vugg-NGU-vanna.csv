@@ -1,0 +1,15 @@
+﻿row,host,vein,type,origin,ice,ice_med,halite,halite_med,Th,Th_med,salt,salt_med,ratio,ratio_med,n,note,locator,file,doi
+1,SPH,QS,1,P,-46.9:-38.1,-43±3.2,90:98,95±3,164:197,179±15.0,32.8:34.2,33.5±0.5,0.27:0.34,0.29±0.03,4,,"Table 2, PDF p. 21, data row 1",alpi91/paul.pdf,10.17850/njg100-1-2
+2,SPH,QS,1,P,-52*,-,96:104,100±3,190:218,200±10.2,34.9:35.2,35.1±0.1,0.25:0.26,0.26±0.01,4,,"Table 2, PDF p. 21, data row 2",alpi91/paul.pdf,10.17850/njg100-1-2
+3,SPH,QS,2a,P,-53.6:-36.2,-42.8±5.6,-,-,155:186,164±11.0,27.3:31.4,29.3±1.4,0.06*,-,7,,"Table 2, PDF p. 21, data row 3",alpi91/paul.pdf,10.17850/njg100-1-2
+4,QTZ,QS,1,P,-52.3:-39.9,-44.2±4.1,86:135,106±15,97:199,177±32.3,32.9:36.3,34.2±1.0,0.29:0.36,0.31±0.02,9,,"Table 2, PDF p. 21, data row 4",alpi91/paul.pdf,10.17850/njg100-1-2
+5,QTZ,QS,1,P,-52*,-,70:137,120±19,70:198,171±38.9,34.1:36.4,35.8±0.7,0.21:0.32,0.29±0.03,15,,"Table 2, PDF p. 21, data row 5",alpi91/paul.pdf,10.17850/njg100-1-2
+6,QTZ,QS,2b,P,-52.0:-30.0,-46.7±5.9,-,-,125:205,155±29.5,25.0:31.4,30.2±1.7,0.06*,-,10,,"Table 2, PDF p. 21, data row 6",alpi91/paul.pdf,10.17850/njg100-1-2
+7,QTZ,QS,3,PS,-48.2:-40.3,-45.9±2.6,-,-,19:36,22±6.5,28.6:30.6,30.0±0.7,0.06*,-,6,PS called secondary in caption and pseudosecondary in text. One symbol appears above Th range.,"Table 2, PDF p. 21, data row 7",alpi91/paul.pdf,10.17850/njg100-1-2
+8,QTZ,QCP,1,P,-43.5:-37.5,-41.9±2.5,87:117,96±13,146:167,161±8.8,32.6:34.4,33.1±0.8,0.29:0.34,0.33±0.02,3,,"Table 2, PDF p. 21, data row 8",alpi91/paul.pdf,10.17850/njg100-1-2
+9,QTZ,QCP,1,P,-52*,-,115:151,121±10,128:239,170±30.3,35.6:36.9,35.8±0.4,0.28:0.34,0.29±0.02,15,,"Table 2, PDF p. 21, data row 9",alpi91/paul.pdf,10.17850/njg100-1-2
+10,QTZ,QCP,2b,P,-54.4:-23.9,-44.9±6.0,-,-,35:218,127±41.6,22.5:31.4,29.8±1.7,0.06*,-,51,,"Table 2, PDF p. 21, data row 10",alpi91/paul.pdf,10.17850/njg100-1-2
+11,QTZ,QCP,2b,P,DNF**,-,-,-,156:220,179±20.5,-,-,-,-,15,No freezing. Salinity unreported.,"Table 2, PDF p. 21, data row 11",alpi91/paul.pdf,10.17850/njg100-1-2
+12,CAL,CA,1,P,-47.5:-43,-45.3±2.3,75:130,103±28,146:175,161±14.4,33.0:35.5,24.1±1.3,0.27:0.33,0.30±0.03,2,Median outside range. Do not use it as a fluid estimate.,"Table 2, PDF p. 21, data row 12",alpi91/paul.pdf,10.17850/njg100-1-2
+13,CAL,CA,2a,P,-19.8:-18.3,-19.7±0.7,-,-,94:126,116±13.4,19.8:20.6,20.5±0.4,0.06*,0.06±0.00,3,,"Table 2, PDF p. 21, data row 13",alpi91/paul.pdf,10.17850/njg100-1-2
+14,CAL,CA,2a,p,-50.3:-23.5,-44.8±8.3,-,-,146:189,161±11.7,22.3:31.0,29.8±2.6,0.06*,-,14,,"Table 2, PDF p. 21, data row 14",alpi91/paul.pdf,10.17850/njg100-1-2

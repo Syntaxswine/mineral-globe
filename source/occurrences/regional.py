@@ -251,6 +251,8 @@ def generate():
     orphan.register(put,links)
     import gemma
     gemma.register(put,links)
+    import ngu
+    ngu.register(put,links)
     import survey_coasts
     global coasts
     coasts=survey_coasts.register(put)

@@ -1,0 +1,55 @@
+﻿candidate,region,mineral,members,nearest_m,code,name,ids,within100,within1000,within5000,trials,both1km,shared1km
+L01,"Iveland, Norway",Zircon,202,3.828,189679,"Ljosland 11 Feldspar Quarry, Ljosland, Iveland, Aust-Agder, Norway",NGM-8127,34,127,202,29,11,3
+L02,"Rainy Creek, Alaska",Pentlandite,74,5068180.913,197384,"Emerick; Rainbow Ridge; Miller Creek Prospect, Delta River District, Southeast Fairbanks Census Area, Alaska, USA",NGM-8992,0,0,0,9,0,0
+L03,"Furnace Creek, California",Colemanite,22,7652660.379,78909,"Hayseed Mine (Hayseed Gold Mine; Hayseed And State Line Lodes), Lee (Lees Camp), Echo-Lee District, Funeral Mts (Funeral Range), Amargosa Range, Inyo Co., California, USA",NGP-18710320200,0,0,0,0,0,0
+L04,"Blacksburg, South Carolina",Phlogopite,114,6438072.194,100538,"Mayes Prospect, Cleveland Co., North Carolina, USA",NGP-14410170100,0,0,0,0,0,0
+L05,"Blacksburg, South Carolina",Phlogopite,98,6441967.074,10078254,Kings Mountain Mica Mine,NGP-14410170100,0,0,0,0,0,0
+L06,"Iveland, Norway",Monazite-(Ce),202,3.828,189679,"Ljosland 11 Feldspar Quarry, Ljosland, Iveland, Aust-Agder, Norway",NGM-8127,34,127,202,30,13,3
+L07,"Larvik, Norway",Wohlerite,77,27.878,51609,"Malerød Quarry, Malerød, Larvik, Vestfold, Norway",NGM-13124,6,20,64,2,0,0
+L08,"Chewelah, Washington",Magnesite,24,6424309.21,28859,"Superior Copper Mine, Addy, Chewelah District, Stevens Co., Washington, USA",NGP-19360150100,0,0,0,0,0,0
+L09,"Roseland, Virginia",Ilmenite,11,6079147.614,104314,"J. D. Johnson Prospect, Roseland, Nelson Co., Virginia, USA",NGP-14410170100,0,0,0,0,0,0
+L10,"Monmouth, Ontario",Zircon,37,5393933.935,21760,"Schickler Fluorite Occurrence, Cardiff Township, Haliburton Co., Ontario, Canada",NGP-14410170100,0,0,0,1,0,0
+L11,"Eigersund, Norway",Ilmenite,18,5.677,204468,"Laksedal, Sokndal, Rogaland, Norway",NGM-4899,3,7,18,0,0,0
+L12,"Larvik, Norway",Britholite-(Ce),77,27.878,51609,"Malerød Quarry, Malerød, Larvik, Vestfold, Norway",NGM-13124,6,20,64,2,0,0
+L13,"Juneau, Alaska",Pyrrhotite,75,5542602.329,197279,"Dull And Stephens; Gold King Mine, Juneau District, Juneau, Alaska, USA",NGM-8992,0,0,0,10,0,0
+L14,"Garson, Ontario",Pentlandite,21,5387235.574,253378,"Falcon Mine, Falconbridge Township, Sudbury District, Ontario, Canada",NGP-14410170100,0,0,0,0,0,0
+L15,"Garson, Ontario",Pyrrhotite,21,5387235.574,253378,"Falcon Mine, Falconbridge Township, Sudbury District, Ontario, Canada",NGP-14410170100,0,0,0,0,0,0
+L16,"Koralpe, Austria",Zoisite,15,1335662.898,215857,"Sauerbrunngraben, Stainz, Koralpe, Styria, Austria",NGM-18118,0,0,0,0,0,0
+L17,"Gold Hill, Colorado",Coloradoite,237,6956107.414,110555,"Unknown Gold Occurrence (MRDS - 10091435), Jamestown District, Boulder Co., Colorado, USA",NGP-18670150100,0,0,0,4,0,0
+L18,"Randolph County, Alabama",Muscovite,39,6798258.292,177106,"Unnamed Gold Prospect (MRDS - 10081349), Arbacoochee District, Cleburne Co., Alabama, USA",NGP-14410170100,0,0,0,0,0,0
+L19,"Tallapoosa County, Alabama",Talc,29,6858578.394,179362,"W. D. Mitchell Property No. 2, Randolph Co., Alabama, USA",NGP-14410170100,0,0,0,0,0,0
+L20,"Bamble, Norway",Muscovite,24,8.317,217873,"Dypedalsgruva (Dybedals Apatite Mine), Fugleheia, Kragerø, Telemark, Norway",NGM-8531,12,24,24,1,1,0
+L21,"Franklin, New Jersey",Fluorapatite,85,5549319.002,12556,"Green Mines, Wawayanda Mountain, Vernon, Vernon Township, Sussex Co., New Jersey, USA",NGP-14410170100,0,0,0,2,0,0
+L22,"Lavrion, Greece",Ankerite,38,2515384.756,10606,"Mine No. 09 (Enja Mine; Ennia Mine; Avlaki Mine), Vromopoussi Area, Lavrion District Mines, Lavreotiki, East Attica, Attica, Greece",NGP-1010270100,0,0,0,0,0,0
+L23,"Snow Lake, Manitoba",Pyrrhotite,10,5293867.84,179,Rod,NGP-18680100100,0,0,0,0,0,0
+L24,"Mata Azul, Brazil",Schorl,9,9276683.268,308138,"Berilão, Mata Azul, São Salvador Do Tocantins, Tocantins, Brazil",NGP-11195050100,0,0,0,0,0,0
+L25,"Mata Azul, Brazil",Kaolinite,9,9276683.268,308138,"Berilão, Mata Azul, São Salvador Do Tocantins, Tocantins, Brazil",NGP-11195050100,0,0,0,0,0,0
+L26,"Mata Azul, Brazil",Muscovite,9,9276683.268,308138,"Berilão, Mata Azul, São Salvador Do Tocantins, Tocantins, Brazil",NGP-11195050100,0,0,0,0,0,0
+L27,"Topsham, Maine",Microcline,21,5072319.685,238681,"Wallace Trufant Prospect, Bowdoinham, Sagadahoc Co., Maine, USA",NGM-12601,0,0,0,0,0,0
+L28,"Topsham, Maine",Muscovite,21,5072319.685,238681,"Wallace Trufant Prospect, Bowdoinham, Sagadahoc Co., Maine, USA",NGM-12601,0,0,0,0,0,0
+L29,"Porsgrunn, Norway",Aegirine,32,17.418,230251,"Hansås Mine, Nystein, Bamble Nickel Mines, Bamble, Telemark, Norway",NGM-5639,3,22,32,0,0,0
+L30,"Clear Creek, Idaho",Zircon,24,6657641.24,140297,"Rowe Property, Mineral Hill District, Lemhi Co., Idaho, USA",NGP-18710320200,0,0,0,0,0,0
+L31,"Franklin, New Jersey",Edenite,85,5549319.002,12556,"Green Mines, Wawayanda Mountain, Vernon, Vernon Township, Sussex Co., New Jersey, USA",NGP-14410170100,0,0,0,1,0,0
+L32,"Stillwater, Montana",Pentlandite,21,6541283.643,166340,"West Fork East Adit Occurrence (J-M Reef), Stillwater Complex, Sweet Grass Co., Montana, USA",NGP-18680100100,0,0,0,0,0,0
+L33,"Clear Creek, Idaho",Zircon,23,6657689.627,10071590,Rowe Property,NGP-18710320200,0,0,0,0,0,0
+L34,"Iveland, Norway",Spessartine,202,3.828,189679,"Ljosland 11 Feldspar Quarry, Ljosland, Iveland, Aust-Agder, Norway",NGM-8127,34,127,202,12,8,4
+L35,"Porsgrunn, Norway",Helvine,32,17.418,230251,"Hansås Mine, Nystein, Bamble Nickel Mines, Bamble, Telemark, Norway",NGM-5639,3,22,32,0,0,0
+L36,"Black Hills, South Dakota",Triphylite,77,6516202.648,121991,"Mastiff Group, Unorganized District, Pennington Co., South Dakota, USA",NGP-18670150100,0,0,0,4,0,0
+L37,"Henry Mountains, Utah",Montroseite,37,7323779.069,10088108,Elora,NGP-18680100100,0,0,0,3,0,0
+L38,"Southern Brittany, France",Staurolite,23,1332327.51,135177,"Guidel Beach Alluvials, Guidel-Plages, Guidel, Morbihan, Brittany, France",NGP-10030100100,0,0,0,0,0,0
+L39,"Southern Brittany, France",Kyanite,23,1332327.51,135177,"Guidel Beach Alluvials, Guidel-Plages, Guidel, Morbihan, Brittany, France",NGP-10030100100,0,0,0,0,0,0
+L40,"Lemhi Pass region, Idaho",Microcline,84,6661461.162,10070401,Climax Mine,NGP-18710320200,0,0,0,11,0,0
+L41,"Val Malenco, Italy",Clinochlore,17,1307274.383,134425,"Pizzi Dei Rossi, Forno Valley, Bregaglia Valley (Bergell), Grisons, Switzerland",NGP-10025030100,0,0,0,0,0,0
+L42,"Lemhi Pass region, Idaho",Microcline,62,6661541.613,68980,"Goldstone Mine, Pratt Creek District, Lemhi Co., Idaho, USA",NGP-18710320200,0,0,0,11,0,0
+L43,"Mata Azul, Brazil",Microcline,9,9276683.268,308138,"Berilão, Mata Azul, São Salvador Do Tocantins, Tocantins, Brazil",NGP-11195050100,0,0,0,0,0,0
+L44,"Mata Azul, Brazil",Diaspore,9,9276683.268,308138,"Berilão, Mata Azul, São Salvador Do Tocantins, Tocantins, Brazil",NGP-11195050100,0,0,0,0,0,0
+L45,"Binghi, Australia",Muscovite,101,14141085.489,243245,"Reedy Creek Gold, Torrington, Clive Co., New South Wales, Australia",NGP-20025020100,0,0,0,5,0,0
+L46,"Serra de Arga, Portugal",Ferberite,33,2096809.979,264544,"Serra De Covas - Chãos E Penedo Do Outão Mines, Covas, Vila Nova De Cerveira, Viana Do Castelo, Portugal",NGP-10030100100,0,0,0,3,0,0
+L47,"West Eifel, Germany",Forsterite,45,846835.912,122153,"Bergsegen I Mine, Aremberg, Adenau, Ahrweiler, Rhineland-Palatinate, Germany",NGP-10025030100,0,0,0,2,0,0
+L48,"Kalgoorlie, Australia",Muscovite,60,13187552.964,272131,"Centenary Gold Mine (South; Strzelecki; Millennium), Kundana Goldfield, Kalgoorlie-Boulder Shire, Western Australia, Australia",NGP-20301090100,0,0,0,0,0,0
+L49,"Lavrion, Greece",Epsomite,38,2515384.756,10606,"Mine No. 09 (Enja Mine; Ennia Mine; Avlaki Mine), Vromopoussi Area, Lavrion District Mines, Lavreotiki, East Attica, Attica, Greece",NGP-1010270100,0,0,0,2,0,0
+L50,"Mogok, Myanmar",Danburite,49,6693140.419,243261,"Lay-tha-anee-taw, Lay-tha Taung, Bernardmyo, Mogok Township, Pyin-Oo-Lwin District, Mandalay Region, Myanmar",NGP-20301090100,0,0,0,5,0,0
+L51,"Froland, Norway",Microcline,23,10.053,299743,"Lauvland 5 (Lauvland Midtre), Lauvland, Froland, Aust-Agder, Norway",NGM-8262,10,14,23,0,0,0
+L52,"Rogaland, Norway",Ilmenite,25,15.057,267651,"Lauperak, Bjerkreim, Rogaland, Norway",NGM-7968,2,7,24,0,0,0
+L53,"Mogok, Myanmar",Zircon,49,6693140.419,243261,"Lay-tha-anee-taw, Lay-tha Taung, Bernardmyo, Mogok Township, Pyin-Oo-Lwin District, Mandalay Region, Myanmar",NGP-20301090100,0,0,0,5,0,0
+L54,"Mogok, Myanmar",Chrysoberyl,49,6693140.419,243261,"Lay-tha-anee-taw, Lay-tha Taung, Bernardmyo, Mogok Township, Pyin-Oo-Lwin District, Mandalay Region, Myanmar",NGP-20301090100,0,0,0,5,0,0

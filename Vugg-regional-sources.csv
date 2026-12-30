@@ -2279,6 +2279,16 @@ oliva90/t23_1.json,c8999a97bde9bbb6c304fe19c22dce48fb8c5dc6473d26f4526ee652e5188
 oliva90/ids24.json,a81c551436f6fa1bc26dc2b48fa0875b4eae847b5833b833ed123b7e35f139d6,7204,https://sinacloud.isprambiente.it/arcgisina/rest/services/db_minerario_inspire/gemma_db4/MapServer/24/query?where=1%3D1&f=json&returnIdsOnly=true
 oliva90/end24.json,a81c551436f6fa1bc26dc2b48fa0875b4eae847b5833b833ed123b7e35f139d6,7204,https://sinacloud.isprambiente.it/arcgisina/rest/services/db_minerario_inspire/gemma_db4/MapServer/24/query?where=1%3D1&f=json&returnIdsOnly=true
 oliva90/t24_0.json,a68719c275fba1922ac3fde34ad59e2f77f97e864fab6fd459b1c4d06ebbfcee,1145021,https://sinacloud.isprambiente.it/arcgisina/rest/services/db_minerario_inspire/gemma_db4/MapServer/24/query?where=1%3D1&f=json&outFields=*&orderByFields=objectid&resultOffset=0&resultRecordCount=1700&returnGeometry=false&
+alpi91/gp.json,98f9faef7c2e1cc63830b8f2e4046744fc1f9ea11a49e451a0f196610bf77fe6,18660,https://kartkatalog.geonorge.no/api/getdata/a26e57bc-15bd-46db-8504-6c6ed1e7c501
+alpi91/mr.json,62089844766abca90f7932482d9d0d9ac1941061fac267f1b3490702933937dd,21748,https://kartkatalog.geonorge.no/api/getdata/5a887d78-07ef-44c6-8941-cb8017c6328c
+alpi91/gp.xml,89ceaec7bdf329a365509de6eb15b071c3eb40c81efb1223617795f4a37319db,121304,https://nedlasting.ngu.no/api/atom/a26e57bc-15bd-46db-8504-6c6ed1e7c501
+alpi91/mr.xml,5c50c42c9c52fcd54e8315d2447c38868e8706860259e044d141765e49c8cf76,131644,https://nedlasting.ngu.no/api/atom/5a887d78-07ef-44c6-8941-cb8017c6328c
+alpi91/gps.zip,27a33df06dab9faa1b996308549a6cf79cfe1232551d3bc2019b808f570939d2,17587356,https://nedlasting.ngu.no/api/fileproxy/a26e57bc-15bd-46db-8504-6c6ed1e7c501/e30555b2-f0bf-4718-bc8b-096fa8ae5cbc
+alpi91/gpg.zip,723601c49700c1aed4565da33910ab3ef1f7adc3e230815c5ad7690f860190e2,10883649,https://nedlasting.ngu.no/api/fileproxy/a26e57bc-15bd-46db-8504-6c6ed1e7c501/67d951e8-b4c5-4a52-a5fc-d31df0cc8dfe
+alpi91/mrs.zip,7e411b60e3f46b0d2f03c2b4442efdb3643cea5ec8642ef3891d582e5db316bc,4519317,https://nedlasting.ngu.no/api/fileproxy/5a887d78-07ef-44c6-8941-cb8017c6328c/7f2839fb-a6fa-4abd-ac16-1bff24acc82d
+alpi91/mrg.zip,09e988440ffdb76553c4460db0ebac0901ae737522c085891c183b6a27ef4480,3855574,https://nedlasting.ngu.no/api/fileproxy/5a887d78-07ef-44c6-8941-cb8017c6328c/7e0dceab-8597-4cce-b6ee-8142c1310625
+alpi91/f4662.html,06329cf73a9ebe4e1e846c2e47640f53a1dedbe23f14fc4f8985dc2fa49b3845,44440,https://geo.ngu.no/api/faktaark/mineralressurser2/visImiNasOreOmr.php?objid=4662
+alpi91/f8478.html,09d78a2b5cbb9a99d647e090f8354d1d66b92662f1bd8e695e7e35fc43d2dd8f,22836,https://geo.ngu.no/api/faktaark/mineralressurser2/visImiNasOreOmr.php?objid=8478
 portal72/tech.pdf,f4e6fd071bce95ea4350b48e637b826e1842df79d233850836daf741ade66aea,17612773,https://wp-amaroq-minerals-2024.s3.eu-west-2.amazonaws.com/media/2026/09/NI-43-101-MRE5.pdf
 portal72/seqi.pdf,6fc0d6e16c22b631119d27f9695fa10d91b3563f4ee07c7c62d7d3f807206bae,2065842,https://www2.dmu.dk/pub/fr813.pdf
 portal72/black.pdf,56c35af6e7500d7013ffdae9ca7e716779f59278e63d9086ee62db7968e40649,4878890,https://mdpi-res.com/d_attachment/data/data-07-00104/article_deploy/data-07-00104.pdf

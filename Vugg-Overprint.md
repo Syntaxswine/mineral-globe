@@ -1,5 +1,7 @@
 # When does a change on the map mean a later event?
 
+[Frøyså 3 and 4](https://syntaxswine.github.io/mineral-globe/#registers/ngu/pairs/95) share five background minerals. The early report names garnet at both quarries and alteration at one. [Check the X-ray table, offsets and other Norwegian comparisons](Vugg-NGU.md). Ten comparisons share a nearest working within 1 km. Only the textures provide evidence of a later event here.
+
 [Bagnada in Val Malenco](https://syntaxswine.github.io/mineral-globe/#registers/gemma/links/133035) is the closest of all 2,851 memberships to a mapped Italian reference. Two lists with different clinochlore reporting share that nearest mine. [Read the merger and compare their host rocks](Vugg-GeMMA.md#a-seven-metre-match-in-val-malenco). The new records narrow the search for a contact section. The mineral lists alone still cannot date clinochlore.
 
 [Dwyer and Little Cardiff Lake](https://syntaxswine.github.io/mineral-globe/#registers/oam/pairs/71) are the one comparison with a mapped federal mine reference within 1 km of each side. Seven original names coincide. Two different offsets for an old pit leave the identity of the roadcut open. [Check all 54 patterns and compare the Dufferin trails](Vugg-OAM.md). At Dufferin the measured difference in arsenic survives even within each shared laser block in saddle 6.

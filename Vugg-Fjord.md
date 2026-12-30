@@ -2,6 +2,8 @@
 
 Norway, Bukuka and the Kola Peninsula · 27 December 2026
 
+[Follow-up on 30 December](Vugg-NGU.md#how-a-point-reaches-the-globe) compares DMF with 11,951 Norwegian survey points. [The crosswalk](Vugg-NGU-cross.csv) preserves permit containment and neighbour distances separately.
+
 [Open the working register](https://syntaxswine.github.io/mineral-globe/#registers/fjord/workings) · [Compare the two Straumen workings](https://syntaxswine.github.io/mineral-globe/#registers/fjord/permits/K912) · [Read the Ringnes field report](https://syntaxswine.github.io/mineral-globe/#registers/fjord/archive/BV4688-2) · [Follow the Bukuka specimen](https://syntaxswine.github.io/mineral-globe/#registers/fjord/archive/FM) · [Inspect individual gas readings](https://syntaxswine.github.io/mineral-globe/#registers/fjord/gas/R6)
 
 ## How much of Norway is here?

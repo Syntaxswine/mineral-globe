@@ -1,0 +1,487 @@
+﻿sample,analyte,printed,unit,status,method,limit,table,page,column,locator,file,doi
+Qz1a,NH4,6.45,mol%,number,"Crush leach, capillary ion analysis",,5,3752,1,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz1a,K,1.29,mol%,number,"Crush leach, capillary ion analysis",,5,3752,2,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz1a,Na,9.52,mol%,number,"Crush leach, capillary ion analysis",,5,3752,3,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz1a,Li,0.17,mol%,number,"Crush leach, capillary ion analysis",,5,3752,4,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz1a,Ca,2.89,mol%,number,"Crush leach, capillary ion analysis",,5,3752,5,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz1a,Mg,0.71,mol%,number,"Crush leach, capillary ion analysis",,5,3752,6,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz1a,Co,nd,mol%,below detection,"Crush leach, capillary ion analysis",,5,3752,7,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz1a,Ni,0.44,mol%,number,"Crush leach, capillary ion analysis",,5,3752,8,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz1a,Zn,2.19,mol%,number,"Crush leach, capillary ion analysis",,5,3752,9,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz1a,Pb,nd,mol%,below detection,"Crush leach, capillary ion analysis",,5,3752,10,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz1a,Cu,1.25,mol%,number,"Crush leach, capillary ion analysis",,5,3752,11,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz1a,Cl,24.75,mol%,number,"Crush leach, capillary ion analysis",,5,3752,12,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz1a,F,15.49,mol%,number,"Crush leach, capillary ion analysis",,5,3752,13,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz1a,NO3,8.11,mol%,number,"Crush leach, capillary ion analysis",,5,3752,14,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz1a,HCO3,2.75,mol%,number,"Crush leach, capillary ion analysis",,5,3752,15,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz1a,SO4,11.05,mol%,number,"Crush leach, capillary ion analysis",,5,3752,16,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz1a,Acetate,0.59,mol%,number,"Crush leach, capillary ion analysis",,5,3752,17,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz1a,Propionate,1.08,mol%,number,"Crush leach, capillary ion analysis",,5,3752,18,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz1b,NH4,2.99,mol%,number,"Crush leach, capillary ion analysis",,5,3752,1,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz1b,K,1.18,mol%,number,"Crush leach, capillary ion analysis",,5,3752,2,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz1b,Na,8.06,mol%,number,"Crush leach, capillary ion analysis",,5,3752,3,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz1b,Li,0.41,mol%,number,"Crush leach, capillary ion analysis",,5,3752,4,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz1b,Ca,1.48,mol%,number,"Crush leach, capillary ion analysis",,5,3752,5,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz1b,Mg,0.42,mol%,number,"Crush leach, capillary ion analysis",,5,3752,6,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz1b,Co,nd,mol%,below detection,"Crush leach, capillary ion analysis",,5,3752,7,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz1b,Ni,nd,mol%,below detection,"Crush leach, capillary ion analysis",,5,3752,8,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz1b,Zn,nd,mol%,below detection,"Crush leach, capillary ion analysis",,5,3752,9,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz1b,Pb,nd,mol%,below detection,"Crush leach, capillary ion analysis",,5,3752,10,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz1b,Cu,nd,mol%,below detection,"Crush leach, capillary ion analysis",,5,3752,11,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz1b,Cl,19.84,mol%,number,"Crush leach, capillary ion analysis",,5,3752,12,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz1b,F,3.59,mol%,number,"Crush leach, capillary ion analysis",,5,3752,13,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz1b,NO3,3.63,mol%,number,"Crush leach, capillary ion analysis",,5,3752,14,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz1b,HCO3,4.16,mol%,number,"Crush leach, capillary ion analysis",,5,3752,15,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz1b,SO4,3.76,mol%,number,"Crush leach, capillary ion analysis",,5,3752,16,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz1b,Acetate,nd,mol%,below detection,"Crush leach, capillary ion analysis",,5,3752,17,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz1b,Propionate,nd,mol%,below detection,"Crush leach, capillary ion analysis",,5,3752,18,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz2a,NH4,1.63,mol%,number,"Crush leach, capillary ion analysis",,5,3752,1,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz2a,K,0.72,mol%,number,"Crush leach, capillary ion analysis",,5,3752,2,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz2a,Na,9.28,mol%,number,"Crush leach, capillary ion analysis",,5,3752,3,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz2a,Li,0.22,mol%,number,"Crush leach, capillary ion analysis",,5,3752,4,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz2a,Ca,0.45,mol%,number,"Crush leach, capillary ion analysis",,5,3752,5,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz2a,Mg,0.13,mol%,number,"Crush leach, capillary ion analysis",,5,3752,6,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz2a,Co,nd,mol%,below detection,"Crush leach, capillary ion analysis",,5,3752,7,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz2a,Ni,nd,mol%,below detection,"Crush leach, capillary ion analysis",,5,3752,8,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz2a,Zn,nd,mol%,below detection,"Crush leach, capillary ion analysis",,5,3752,9,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz2a,Pb,nd,mol%,below detection,"Crush leach, capillary ion analysis",,5,3752,10,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz2a,Cu,1.08,mol%,number,"Crush leach, capillary ion analysis",,5,3752,11,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz2a,Cl,14.22,mol%,number,"Crush leach, capillary ion analysis",,5,3752,12,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz2a,F,1.18,mol%,number,"Crush leach, capillary ion analysis",,5,3752,13,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz2a,NO3,3.00,mol%,number,"Crush leach, capillary ion analysis",,5,3752,14,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz2a,HCO3,7.90,mol%,number,"Crush leach, capillary ion analysis",,5,3752,15,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz2a,SO4,2.76,mol%,number,"Crush leach, capillary ion analysis",,5,3752,16,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz2a,Acetate,nd,mol%,below detection,"Crush leach, capillary ion analysis",,5,3752,17,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz2a,Propionate,1.71,mol%,number,"Crush leach, capillary ion analysis",,5,3752,18,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz2b,NH4,1.51,mol%,number,"Crush leach, capillary ion analysis",,5,3752,1,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz2b,K,0.62,mol%,number,"Crush leach, capillary ion analysis",,5,3752,2,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz2b,Na,5.03,mol%,number,"Crush leach, capillary ion analysis",,5,3752,3,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz2b,Li,0.26,mol%,number,"Crush leach, capillary ion analysis",,5,3752,4,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz2b,Ca,0.30,mol%,number,"Crush leach, capillary ion analysis",,5,3752,5,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz2b,Mg,0.09,mol%,number,"Crush leach, capillary ion analysis",,5,3752,6,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz2b,Co,nd,mol%,below detection,"Crush leach, capillary ion analysis",,5,3752,7,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz2b,Ni,nd,mol%,below detection,"Crush leach, capillary ion analysis",,5,3752,8,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz2b,Zn,nd,mol%,below detection,"Crush leach, capillary ion analysis",,5,3752,9,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz2b,Pb,nd,mol%,below detection,"Crush leach, capillary ion analysis",,5,3752,10,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz2b,Cu,nd,mol%,below detection,"Crush leach, capillary ion analysis",,5,3752,11,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz2b,Cl,7.22,mol%,number,"Crush leach, capillary ion analysis",,5,3752,12,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz2b,F,—,mol%,"dash, unspecified","Crush leach, capillary ion analysis",,5,3752,13,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz2b,NO3,2.35,mol%,number,"Crush leach, capillary ion analysis",,5,3752,14,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz2b,HCO3,7.35,mol%,number,"Crush leach, capillary ion analysis",,5,3752,15,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz2b,SO4,2.53,mol%,number,"Crush leach, capillary ion analysis",,5,3752,16,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz2b,Acetate,nd,mol%,below detection,"Crush leach, capillary ion analysis",,5,3752,17,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz2b,Propionate,2.09,mol%,number,"Crush leach, capillary ion analysis",,5,3752,18,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz3a,NH4,1.19,mol%,number,"Crush leach, capillary ion analysis",,5,3752,1,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz3a,K,0.33,mol%,number,"Crush leach, capillary ion analysis",,5,3752,2,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz3a,Na,4.63,mol%,number,"Crush leach, capillary ion analysis",,5,3752,3,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz3a,Li,—,mol%,"dash, unspecified","Crush leach, capillary ion analysis",,5,3752,4,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz3a,Ca,2.18,mol%,number,"Crush leach, capillary ion analysis",,5,3752,5,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz3a,Mg,0.08,mol%,number,"Crush leach, capillary ion analysis",,5,3752,6,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz3a,Co,nd,mol%,below detection,"Crush leach, capillary ion analysis",,5,3752,7,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz3a,Ni,nd,mol%,below detection,"Crush leach, capillary ion analysis",,5,3752,8,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz3a,Zn,nd,mol%,below detection,"Crush leach, capillary ion analysis",,5,3752,9,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz3a,Pb,nd,mol%,below detection,"Crush leach, capillary ion analysis",,5,3752,10,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz3a,Cu,nd,mol%,below detection,"Crush leach, capillary ion analysis",,5,3752,11,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz3a,Cl,5.72,mol%,number,"Crush leach, capillary ion analysis",,5,3752,12,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz3a,F,0.89,mol%,number,"Crush leach, capillary ion analysis",,5,3752,13,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz3a,NO3,2.05,mol%,number,"Crush leach, capillary ion analysis",,5,3752,14,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz3a,HCO3,4.05,mol%,number,"Crush leach, capillary ion analysis",,5,3752,15,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz3a,SO4,1.65,mol%,number,"Crush leach, capillary ion analysis",,5,3752,16,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz3a,Acetate,0.33,mol%,number,"Crush leach, capillary ion analysis",,5,3752,17,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz3a,Propionate,0.18,mol%,number,"Crush leach, capillary ion analysis",,5,3752,18,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz3b,NH4,1.20,mol%,number,"Crush leach, capillary ion analysis",,5,3752,1,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz3b,K,0.47,mol%,number,"Crush leach, capillary ion analysis",,5,3752,2,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz3b,Na,4.74,mol%,number,"Crush leach, capillary ion analysis",,5,3752,3,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz3b,Li,—,mol%,"dash, unspecified","Crush leach, capillary ion analysis",,5,3752,4,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz3b,Ca,0.49,mol%,number,"Crush leach, capillary ion analysis",,5,3752,5,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz3b,Mg,0.08,mol%,number,"Crush leach, capillary ion analysis",,5,3752,6,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz3b,Co,nd,mol%,below detection,"Crush leach, capillary ion analysis",,5,3752,7,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz3b,Ni,nd,mol%,below detection,"Crush leach, capillary ion analysis",,5,3752,8,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz3b,Zn,nd,mol%,below detection,"Crush leach, capillary ion analysis",,5,3752,9,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz3b,Pb,nd,mol%,below detection,"Crush leach, capillary ion analysis",,5,3752,10,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz3b,Cu,nd,mol%,below detection,"Crush leach, capillary ion analysis",,5,3752,11,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz3b,Cl,9.23,mol%,number,"Crush leach, capillary ion analysis",,5,3752,12,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz3b,F,0.35,mol%,number,"Crush leach, capillary ion analysis",,5,3752,13,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz3b,NO3,3.10,mol%,number,"Crush leach, capillary ion analysis",,5,3752,14,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz3b,HCO3,4.74,mol%,number,"Crush leach, capillary ion analysis",,5,3752,15,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz3b,SO4,1.42,mol%,number,"Crush leach, capillary ion analysis",,5,3752,16,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz3b,Acetate,nd,mol%,below detection,"Crush leach, capillary ion analysis",,5,3752,17,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz3b,Propionate,nd,mol%,below detection,"Crush leach, capillary ion analysis",,5,3752,18,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz4a,NH4,1.39,mol%,number,"Crush leach, capillary ion analysis",,5,3752,1,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz4a,K,1.32,mol%,number,"Crush leach, capillary ion analysis",,5,3752,2,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz4a,Na,6.94,mol%,number,"Crush leach, capillary ion analysis",,5,3752,3,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz4a,Li,—,mol%,"dash, unspecified","Crush leach, capillary ion analysis",,5,3752,4,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz4a,Ca,0.47,mol%,number,"Crush leach, capillary ion analysis",,5,3752,5,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz4a,Mg,0.07,mol%,number,"Crush leach, capillary ion analysis",,5,3752,6,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz4a,Co,nd,mol%,below detection,"Crush leach, capillary ion analysis",,5,3752,7,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz4a,Ni,nd,mol%,below detection,"Crush leach, capillary ion analysis",,5,3752,8,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz4a,Zn,nd,mol%,below detection,"Crush leach, capillary ion analysis",,5,3752,9,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz4a,Pb,nd,mol%,below detection,"Crush leach, capillary ion analysis",,5,3752,10,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz4a,Cu,nd,mol%,below detection,"Crush leach, capillary ion analysis",,5,3752,11,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz4a,Cl,10.86,mol%,number,"Crush leach, capillary ion analysis",,5,3752,12,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz4a,F,—,mol%,"dash, unspecified","Crush leach, capillary ion analysis",,5,3752,13,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz4a,NO3,1.90,mol%,number,"Crush leach, capillary ion analysis",,5,3752,14,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz4a,HCO3,6.90,mol%,number,"Crush leach, capillary ion analysis",,5,3752,15,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz4a,SO4,2.03,mol%,number,"Crush leach, capillary ion analysis",,5,3752,16,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz4a,Acetate,nd,mol%,below detection,"Crush leach, capillary ion analysis",,5,3752,17,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz4a,Propionate,nd,mol%,below detection,"Crush leach, capillary ion analysis",,5,3752,18,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz4b,NH4,1.39,mol%,number,"Crush leach, capillary ion analysis",,5,3752,1,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz4b,K,1.07,mol%,number,"Crush leach, capillary ion analysis",,5,3752,2,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz4b,Na,11.26,mol%,number,"Crush leach, capillary ion analysis",,5,3752,3,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz4b,Li,0.19,mol%,number,"Crush leach, capillary ion analysis",,5,3752,4,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz4b,Ca,0.64,mol%,number,"Crush leach, capillary ion analysis",,5,3752,5,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz4b,Mg,0.14,mol%,number,"Crush leach, capillary ion analysis",,5,3752,6,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz4b,Co,nd,mol%,below detection,"Crush leach, capillary ion analysis",,5,3752,7,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz4b,Ni,nd,mol%,below detection,"Crush leach, capillary ion analysis",,5,3752,8,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz4b,Zn,nd,mol%,below detection,"Crush leach, capillary ion analysis",,5,3752,9,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz4b,Pb,nd,mol%,below detection,"Crush leach, capillary ion analysis",,5,3752,10,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz4b,Cu,nd,mol%,below detection,"Crush leach, capillary ion analysis",,5,3752,11,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz4b,Cl,19.35,mol%,number,"Crush leach, capillary ion analysis",,5,3752,12,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz4b,F,—,mol%,"dash, unspecified","Crush leach, capillary ion analysis",,5,3752,13,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz4b,NO3,3.37,mol%,number,"Crush leach, capillary ion analysis",,5,3752,14,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz4b,HCO3,7.75,mol%,number,"Crush leach, capillary ion analysis",,5,3752,15,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz4b,SO4,3.66,mol%,number,"Crush leach, capillary ion analysis",,5,3752,16,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz4b,Acetate,nd,mol%,below detection,"Crush leach, capillary ion analysis",,5,3752,17,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz4b,Propionate,nd,mol%,below detection,"Crush leach, capillary ion analysis",,5,3752,18,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz5a,NH4,0.81,mol%,number,"Crush leach, capillary ion analysis",,5,3752,1,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz5a,K,0.52,mol%,number,"Crush leach, capillary ion analysis",,5,3752,2,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz5a,Na,2.59,mol%,number,"Crush leach, capillary ion analysis",,5,3752,3,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz5a,Li,—,mol%,"dash, unspecified","Crush leach, capillary ion analysis",,5,3752,4,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz5a,Ca,0.36,mol%,number,"Crush leach, capillary ion analysis",,5,3752,5,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz5a,Mg,0.07,mol%,number,"Crush leach, capillary ion analysis",,5,3752,6,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz5a,Co,nd,mol%,below detection,"Crush leach, capillary ion analysis",,5,3752,7,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz5a,Ni,nd,mol%,below detection,"Crush leach, capillary ion analysis",,5,3752,8,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz5a,Zn,nd,mol%,below detection,"Crush leach, capillary ion analysis",,5,3752,9,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz5a,Pb,nd,mol%,below detection,"Crush leach, capillary ion analysis",,5,3752,10,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz5a,Cu,nd,mol%,below detection,"Crush leach, capillary ion analysis",,5,3752,11,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz5a,Cl,2.69,mol%,number,"Crush leach, capillary ion analysis",,5,3752,12,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz5a,F,—,mol%,"dash, unspecified","Crush leach, capillary ion analysis",,5,3752,13,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz5a,NO3,2.25,mol%,number,"Crush leach, capillary ion analysis",,5,3752,14,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz5a,HCO3,4.97,mol%,number,"Crush leach, capillary ion analysis",,5,3752,15,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz5a,SO4,1.95,mol%,number,"Crush leach, capillary ion analysis",,5,3752,16,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz5a,Acetate,nd,mol%,below detection,"Crush leach, capillary ion analysis",,5,3752,17,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz5a,Propionate,nd,mol%,below detection,"Crush leach, capillary ion analysis",,5,3752,18,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz5b,NH4,1.08,mol%,number,"Crush leach, capillary ion analysis",,5,3752,1,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz5b,K,0.52,mol%,number,"Crush leach, capillary ion analysis",,5,3752,2,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz5b,Na,4.69,mol%,number,"Crush leach, capillary ion analysis",,5,3752,3,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz5b,Li,0.12,mol%,number,"Crush leach, capillary ion analysis",,5,3752,4,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz5b,Ca,0.21,mol%,number,"Crush leach, capillary ion analysis",,5,3752,5,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz5b,Mg,0.11,mol%,number,"Crush leach, capillary ion analysis",,5,3752,6,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz5b,Co,nd,mol%,below detection,"Crush leach, capillary ion analysis",,5,3752,7,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz5b,Ni,nd,mol%,below detection,"Crush leach, capillary ion analysis",,5,3752,8,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz5b,Zn,nd,mol%,below detection,"Crush leach, capillary ion analysis",,5,3752,9,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz5b,Pb,nd,mol%,below detection,"Crush leach, capillary ion analysis",,5,3752,10,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz5b,Cu,nd,mol%,below detection,"Crush leach, capillary ion analysis",,5,3752,11,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz5b,Cl,7.30,mol%,number,"Crush leach, capillary ion analysis",,5,3752,12,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz5b,F,—,mol%,"dash, unspecified","Crush leach, capillary ion analysis",,5,3752,13,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz5b,NO3,4.52,mol%,number,"Crush leach, capillary ion analysis",,5,3752,14,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz5b,HCO3,8.12,mol%,number,"Crush leach, capillary ion analysis",,5,3752,15,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz5b,SO4,2.70,mol%,number,"Crush leach, capillary ion analysis",,5,3752,16,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz5b,Acetate,nd,mol%,below detection,"Crush leach, capillary ion analysis",,5,3752,17,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz5b,Propionate,nd,mol%,below detection,"Crush leach, capillary ion analysis",,5,3752,18,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz6a,NH4,1.02,mol%,number,"Crush leach, capillary ion analysis",,5,3752,1,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz6a,K,0.68,mol%,number,"Crush leach, capillary ion analysis",,5,3752,2,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz6a,Na,5.59,mol%,number,"Crush leach, capillary ion analysis",,5,3752,3,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz6a,Li,—,mol%,"dash, unspecified","Crush leach, capillary ion analysis",,5,3752,4,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz6a,Ca,0.45,mol%,number,"Crush leach, capillary ion analysis",,5,3752,5,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz6a,Mg,0.08,mol%,number,"Crush leach, capillary ion analysis",,5,3752,6,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz6a,Co,nd,mol%,below detection,"Crush leach, capillary ion analysis",,5,3752,7,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz6a,Ni,nd,mol%,below detection,"Crush leach, capillary ion analysis",,5,3752,8,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz6a,Zn,nd,mol%,below detection,"Crush leach, capillary ion analysis",,5,3752,9,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz6a,Pb,nd,mol%,below detection,"Crush leach, capillary ion analysis",,5,3752,10,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz6a,Cu,nd,mol%,below detection,"Crush leach, capillary ion analysis",,5,3752,11,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz6a,Cl,10.44,mol%,number,"Crush leach, capillary ion analysis",,5,3752,12,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz6a,F,—,mol%,"dash, unspecified","Crush leach, capillary ion analysis",,5,3752,13,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz6a,NO3,2.99,mol%,number,"Crush leach, capillary ion analysis",,5,3752,14,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz6a,HCO3,4.55,mol%,number,"Crush leach, capillary ion analysis",,5,3752,15,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz6a,SO4,1.45,mol%,number,"Crush leach, capillary ion analysis",,5,3752,16,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz6a,Acetate,nd,mol%,below detection,"Crush leach, capillary ion analysis",,5,3752,17,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz6a,Propionate,nd,mol%,below detection,"Crush leach, capillary ion analysis",,5,3752,18,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz6b,NH4,1.16,mol%,number,"Crush leach, capillary ion analysis",,5,3752,1,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz6b,K,0.67,mol%,number,"Crush leach, capillary ion analysis",,5,3752,2,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz6b,Na,8.31,mol%,number,"Crush leach, capillary ion analysis",,5,3752,3,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz6b,Li,0.16,mol%,number,"Crush leach, capillary ion analysis",,5,3752,4,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz6b,Ca,0.41,mol%,number,"Crush leach, capillary ion analysis",,5,3752,5,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz6b,Mg,0.11,mol%,number,"Crush leach, capillary ion analysis",,5,3752,6,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz6b,Co,nd,mol%,below detection,"Crush leach, capillary ion analysis",,5,3752,7,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz6b,Ni,nd,mol%,below detection,"Crush leach, capillary ion analysis",,5,3752,8,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz6b,Zn,nd,mol%,below detection,"Crush leach, capillary ion analysis",,5,3752,9,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz6b,Pb,nd,mol%,below detection,"Crush leach, capillary ion analysis",,5,3752,10,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz6b,Cu,nd,mol%,below detection,"Crush leach, capillary ion analysis",,5,3752,11,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz6b,Cl,13.19,mol%,number,"Crush leach, capillary ion analysis",,5,3752,12,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz6b,F,—,mol%,"dash, unspecified","Crush leach, capillary ion analysis",,5,3752,13,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz6b,NO3,1.44,mol%,number,"Crush leach, capillary ion analysis",,5,3752,14,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz6b,HCO3,8.35,mol%,number,"Crush leach, capillary ion analysis",,5,3752,15,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz6b,SO4,1.38,mol%,number,"Crush leach, capillary ion analysis",,5,3752,16,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz6b,Acetate,nd,mol%,below detection,"Crush leach, capillary ion analysis",,5,3752,17,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz6b,Propionate,nd,mol%,below detection,"Crush leach, capillary ion analysis",,5,3752,18,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz7a,NH4,0.60,mol%,number,"Crush leach, capillary ion analysis",,5,3752,1,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz7a,K,0.36,mol%,number,"Crush leach, capillary ion analysis",,5,3752,2,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz7a,Na,2.42,mol%,number,"Crush leach, capillary ion analysis",,5,3752,3,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz7a,Li,0.03,mol%,number,"Crush leach, capillary ion analysis",,5,3752,4,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz7a,Ca,0.16,mol%,number,"Crush leach, capillary ion analysis",,5,3752,5,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz7a,Mg,—,mol%,"dash, unspecified","Crush leach, capillary ion analysis",,5,3752,6,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz7a,Co,nd,mol%,below detection,"Crush leach, capillary ion analysis",,5,3752,7,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz7a,Ni,nd,mol%,below detection,"Crush leach, capillary ion analysis",,5,3752,8,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz7a,Zn,nd,mol%,below detection,"Crush leach, capillary ion analysis",,5,3752,9,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz7a,Pb,nd,mol%,below detection,"Crush leach, capillary ion analysis",,5,3752,10,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz7a,Cu,nd,mol%,below detection,"Crush leach, capillary ion analysis",,5,3752,11,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz7a,Cl,1.21,mol%,number,"Crush leach, capillary ion analysis",,5,3752,12,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz7a,F,—,mol%,"dash, unspecified","Crush leach, capillary ion analysis",,5,3752,13,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz7a,NO3,1.86,mol%,number,"Crush leach, capillary ion analysis",,5,3752,14,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz7a,HCO3,7.16,mol%,number,"Crush leach, capillary ion analysis",,5,3752,15,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz7a,SO4,0.68,mol%,number,"Crush leach, capillary ion analysis",,5,3752,16,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz7a,Acetate,nd,mol%,below detection,"Crush leach, capillary ion analysis",,5,3752,17,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz7a,Propionate,nd,mol%,below detection,"Crush leach, capillary ion analysis",,5,3752,18,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz7b,NH4,1.35,mol%,number,"Crush leach, capillary ion analysis",,5,3752,1,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz7b,K,1.04,mol%,number,"Crush leach, capillary ion analysis",,5,3752,2,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz7b,Na,11.24,mol%,number,"Crush leach, capillary ion analysis",,5,3752,3,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz7b,Li,0.07,mol%,number,"Crush leach, capillary ion analysis",,5,3752,4,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz7b,Ca,0.38,mol%,number,"Crush leach, capillary ion analysis",,5,3752,5,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz7b,Mg,0.08,mol%,number,"Crush leach, capillary ion analysis",,5,3752,6,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz7b,Co,nd,mol%,below detection,"Crush leach, capillary ion analysis",,5,3752,7,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz7b,Ni,nd,mol%,below detection,"Crush leach, capillary ion analysis",,5,3752,8,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz7b,Zn,nd,mol%,below detection,"Crush leach, capillary ion analysis",,5,3752,9,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz7b,Pb,nd,mol%,below detection,"Crush leach, capillary ion analysis",,5,3752,10,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz7b,Cu,nd,mol%,below detection,"Crush leach, capillary ion analysis",,5,3752,11,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz7b,Cl,9.12,mol%,number,"Crush leach, capillary ion analysis",,5,3752,12,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz7b,F,—,mol%,"dash, unspecified","Crush leach, capillary ion analysis",,5,3752,13,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz7b,NO3,2.63,mol%,number,"Crush leach, capillary ion analysis",,5,3752,14,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz7b,HCO3,13.52,mol%,number,"Crush leach, capillary ion analysis",,5,3752,15,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz7b,SO4,2.69,mol%,number,"Crush leach, capillary ion analysis",,5,3752,16,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz7b,Acetate,nd,mol%,below detection,"Crush leach, capillary ion analysis",,5,3752,17,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz7b,Propionate,nd,mol%,below detection,"Crush leach, capillary ion analysis",,5,3752,18,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz9a,NH4,1.37,mol%,number,"Crush leach, capillary ion analysis",,5,3752,1,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz9a,K,1.20,mol%,number,"Crush leach, capillary ion analysis",,5,3752,2,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz9a,Na,10.46,mol%,number,"Crush leach, capillary ion analysis",,5,3752,3,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz9a,Li,0.12,mol%,number,"Crush leach, capillary ion analysis",,5,3752,4,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz9a,Ca,4.15,mol%,number,"Crush leach, capillary ion analysis",,5,3752,5,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz9a,Mg,0.59,mol%,number,"Crush leach, capillary ion analysis",,5,3752,6,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz9a,Co,nd,mol%,below detection,"Crush leach, capillary ion analysis",,5,3752,7,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz9a,Ni,nd,mol%,below detection,"Crush leach, capillary ion analysis",,5,3752,8,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz9a,Zn,nd,mol%,below detection,"Crush leach, capillary ion analysis",,5,3752,9,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz9a,Pb,nd,mol%,below detection,"Crush leach, capillary ion analysis",,5,3752,10,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz9a,Cu,nd,mol%,below detection,"Crush leach, capillary ion analysis",,5,3752,11,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz9a,Cl,25.86,mol%,number,"Crush leach, capillary ion analysis",,5,3752,12,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz9a,F,—,mol%,"dash, unspecified","Crush leach, capillary ion analysis",,5,3752,13,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz9a,NO3,1.26,mol%,number,"Crush leach, capillary ion analysis",,5,3752,14,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz9a,HCO3,5.08,mol%,number,"Crush leach, capillary ion analysis",,5,3752,15,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz9a,SO4,4.09,mol%,number,"Crush leach, capillary ion analysis",,5,3752,16,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz9a,Acetate,nd,mol%,below detection,"Crush leach, capillary ion analysis",,5,3752,17,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz9a,Propionate,0.83,mol%,number,"Crush leach, capillary ion analysis",,5,3752,18,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz15a,NH4,0.96,mol%,number,"Crush leach, capillary ion analysis",,5,3752,1,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz15a,K,0.77,mol%,number,"Crush leach, capillary ion analysis",,5,3752,2,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz15a,Na,2.91,mol%,number,"Crush leach, capillary ion analysis",,5,3752,3,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz15a,Li,0.19,mol%,number,"Crush leach, capillary ion analysis",,5,3752,4,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz15a,Ca,0.25,mol%,number,"Crush leach, capillary ion analysis",,5,3752,5,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz15a,Mg,0.06,mol%,number,"Crush leach, capillary ion analysis",,5,3752,6,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz15a,Co,nd,mol%,below detection,"Crush leach, capillary ion analysis",,5,3752,7,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz15a,Ni,nd,mol%,below detection,"Crush leach, capillary ion analysis",,5,3752,8,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz15a,Zn,nd,mol%,below detection,"Crush leach, capillary ion analysis",,5,3752,9,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz15a,Pb,nd,mol%,below detection,"Crush leach, capillary ion analysis",,5,3752,10,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz15a,Cu,nd,mol%,below detection,"Crush leach, capillary ion analysis",,5,3752,11,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz15a,Cl,4.62,mol%,number,"Crush leach, capillary ion analysis",,5,3752,12,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz15a,F,0.83,mol%,number,"Crush leach, capillary ion analysis",,5,3752,13,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz15a,NO3,2.77,mol%,number,"Crush leach, capillary ion analysis",,5,3752,14,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz15a,HCO3,8.14,mol%,number,"Crush leach, capillary ion analysis",,5,3752,15,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz15a,SO4,1.02,mol%,number,"Crush leach, capillary ion analysis",,5,3752,16,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz15a,Acetate,nd,mol%,below detection,"Crush leach, capillary ion analysis",,5,3752,17,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz15a,Propionate,nd,mol%,below detection,"Crush leach, capillary ion analysis",,5,3752,18,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz15b,NH4,0.72,mol%,number,"Crush leach, capillary ion analysis",,5,3752,1,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz15b,K,1.16,mol%,number,"Crush leach, capillary ion analysis",,5,3752,2,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz15b,Na,3.46,mol%,number,"Crush leach, capillary ion analysis",,5,3752,3,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz15b,Li,—,mol%,"dash, unspecified","Crush leach, capillary ion analysis",,5,3752,4,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz15b,Ca,0.86,mol%,number,"Crush leach, capillary ion analysis",,5,3752,5,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz15b,Mg,0.06,mol%,number,"Crush leach, capillary ion analysis",,5,3752,6,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz15b,Co,0.09,mol%,number,"Crush leach, capillary ion analysis",,5,3752,7,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz15b,Ni,nd,mol%,below detection,"Crush leach, capillary ion analysis",,5,3752,8,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz15b,Zn,nd,mol%,below detection,"Crush leach, capillary ion analysis",,5,3752,9,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz15b,Pb,0.67,mol%,number,"Crush leach, capillary ion analysis",,5,3752,10,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz15b,Cu,nd,mol%,below detection,"Crush leach, capillary ion analysis",,5,3752,11,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz15b,Cl,6.39,mol%,number,"Crush leach, capillary ion analysis",,5,3752,12,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz15b,F,—,mol%,"dash, unspecified","Crush leach, capillary ion analysis",,5,3752,13,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz15b,NO3,6.71,mol%,number,"Crush leach, capillary ion analysis",,5,3752,14,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz15b,HCO3,26.47,mol%,number,"Crush leach, capillary ion analysis",,5,3752,15,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz15b,SO4,3.19,mol%,number,"Crush leach, capillary ion analysis",,5,3752,16,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz15b,Acetate,nd,mol%,below detection,"Crush leach, capillary ion analysis",,5,3752,17,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz15b,Propionate,nd,mol%,below detection,"Crush leach, capillary ion analysis",,5,3752,18,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz15c,NH4,1.12,mol%,number,"Crush leach, capillary ion analysis",,5,3752,1,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz15c,K,0.54,mol%,number,"Crush leach, capillary ion analysis",,5,3752,2,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz15c,Na,3.43,mol%,number,"Crush leach, capillary ion analysis",,5,3752,3,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz15c,Li,0.09,mol%,number,"Crush leach, capillary ion analysis",,5,3752,4,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz15c,Ca,0.42,mol%,number,"Crush leach, capillary ion analysis",,5,3752,5,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz15c,Mg,0.51,mol%,number,"Crush leach, capillary ion analysis",,5,3752,6,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz15c,Co,nd,mol%,below detection,"Crush leach, capillary ion analysis",,5,3752,7,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz15c,Ni,nd,mol%,below detection,"Crush leach, capillary ion analysis",,5,3752,8,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz15c,Zn,nd,mol%,below detection,"Crush leach, capillary ion analysis",,5,3752,9,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz15c,Pb,nd,mol%,below detection,"Crush leach, capillary ion analysis",,5,3752,10,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz15c,Cu,0.32,mol%,number,"Crush leach, capillary ion analysis",,5,3752,11,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz15c,Cl,1.54,mol%,number,"Crush leach, capillary ion analysis",,5,3752,12,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz15c,F,0.34,mol%,number,"Crush leach, capillary ion analysis",,5,3752,13,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz15c,NO3,1.84,mol%,number,"Crush leach, capillary ion analysis",,5,3752,14,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz15c,HCO3,11.81,mol%,number,"Crush leach, capillary ion analysis",,5,3752,15,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz15c,SO4,1.62,mol%,number,"Crush leach, capillary ion analysis",,5,3752,16,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz15c,Acetate,1.20,mol%,number,"Crush leach, capillary ion analysis",,5,3752,17,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz15c,Propionate,nd,mol%,below detection,"Crush leach, capillary ion analysis",,5,3752,18,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz1a,H2O,99.52,mol%,number,"Bulk extraction, gas chromatography",,6,3754,1,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz1a,N2_plus,0.03,mol%,number,"Bulk extraction, gas chromatography","Maximum, possibly CO, Ar and O2",6,3754,2,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz1a,CH4,0.19,mol%,number,"Bulk extraction, gas chromatography",,6,3754,3,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz1a,CO2,0.26,mol%,number,"Bulk extraction, gas chromatography",,6,3754,4,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz1a,COS,nd,molar ppm,below detection,"Bulk extraction, gas chromatography",,6,3754,5,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz1a,C2H4,nd,molar ppm,below detection,"Bulk extraction, gas chromatography",,6,3754,6,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz1a,C2H6_plus,nd,molar ppm,below detection,"Bulk extraction, gas chromatography","Maximum, may include C2H2",6,3754,7,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz1a,C3H6,nd,molar ppm,below detection,"Bulk extraction, gas chromatography",,6,3754,8,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz1a,H2O_yield,2.33,µmol H2O/g quartz,number,"Bulk extraction, gas chromatography",,6,3754,9,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz1b,H2O,99.95,mol%,number,"Bulk extraction, gas chromatography",,6,3754,1,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz1b,N2_plus,0.02,mol%,number,"Bulk extraction, gas chromatography","Maximum, possibly CO, Ar and O2",6,3754,2,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz1b,CH4,0.04,mol%,number,"Bulk extraction, gas chromatography",,6,3754,3,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz1b,CO2,nd,mol%,below detection,"Bulk extraction, gas chromatography",,6,3754,4,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz1b,COS,nd,molar ppm,below detection,"Bulk extraction, gas chromatography",,6,3754,5,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz1b,C2H4,nd,molar ppm,below detection,"Bulk extraction, gas chromatography",,6,3754,6,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz1b,C2H6_plus,nd,molar ppm,below detection,"Bulk extraction, gas chromatography","Maximum, may include C2H2",6,3754,7,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz1b,C3H6,nd,molar ppm,below detection,"Bulk extraction, gas chromatography",,6,3754,8,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz1b,H2O_yield,4.05,µmol H2O/g quartz,number,"Bulk extraction, gas chromatography",,6,3754,9,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz2a,H2O,80.16,mol%,number,"Bulk extraction, gas chromatography",,6,3754,1,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz2a,N2_plus,0.09,mol%,number,"Bulk extraction, gas chromatography","Maximum, possibly CO, Ar and O2",6,3754,2,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz2a,CH4,0.02,mol%,number,"Bulk extraction, gas chromatography",,6,3754,3,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz2a,CO2,19.71,mol%,number,"Bulk extraction, gas chromatography",,6,3754,4,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz2a,COS,152,molar ppm,number,"Bulk extraction, gas chromatography",,6,3754,5,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz2a,C2H4,1.3,molar ppm,number,"Bulk extraction, gas chromatography",,6,3754,6,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz2a,C2H6_plus,9,molar ppm,number,"Bulk extraction, gas chromatography","Maximum, may include C2H2",6,3754,7,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz2a,C3H6,nd,molar ppm,below detection,"Bulk extraction, gas chromatography",,6,3754,8,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz2a,H2O_yield,16.48,µmol H2O/g quartz,number,"Bulk extraction, gas chromatography",,6,3754,9,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz2b,H2O,94.23,mol%,number,"Bulk extraction, gas chromatography",,6,3754,1,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz2b,N2_plus,0.05,mol%,number,"Bulk extraction, gas chromatography","Maximum, possibly CO, Ar and O2",6,3754,2,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz2b,CH4,0.03,mol%,number,"Bulk extraction, gas chromatography",,6,3754,3,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz2b,CO2,5.68,mol%,number,"Bulk extraction, gas chromatography",,6,3754,4,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz2b,COS,26,molar ppm,number,"Bulk extraction, gas chromatography",,6,3754,5,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz2b,C2H4,1.0,molar ppm,number,"Bulk extraction, gas chromatography",,6,3754,6,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz2b,C2H6_plus,10,molar ppm,number,"Bulk extraction, gas chromatography","Maximum, may include C2H2",6,3754,7,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz2b,C3H6,nd,molar ppm,below detection,"Bulk extraction, gas chromatography",,6,3754,8,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz2b,H2O_yield,6.69,µmol H2O/g quartz,number,"Bulk extraction, gas chromatography",,6,3754,9,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz3a,H2O,91.79,mol%,number,"Bulk extraction, gas chromatography",,6,3754,1,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz3a,N2_plus,0.09,mol%,number,"Bulk extraction, gas chromatography","Maximum, possibly CO, Ar and O2",6,3754,2,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz3a,CH4,0.27,mol%,number,"Bulk extraction, gas chromatography",,6,3754,3,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz3a,CO2,7.82,mol%,number,"Bulk extraction, gas chromatography",,6,3754,4,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz3a,COS,176,molar ppm,number,"Bulk extraction, gas chromatography",,6,3754,5,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz3a,C2H4,2.5,molar ppm,number,"Bulk extraction, gas chromatography",,6,3754,6,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz3a,C2H6_plus,45,molar ppm,number,"Bulk extraction, gas chromatography","Maximum, may include C2H2",6,3754,7,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz3a,C3H6,1.5,molar ppm,number,"Bulk extraction, gas chromatography",,6,3754,8,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz3a,H2O_yield,4.03,µmol H2O/g quartz,number,"Bulk extraction, gas chromatography",,6,3754,9,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz3b,H2O,99.69,mol%,number,"Bulk extraction, gas chromatography",,6,3754,1,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz3b,N2_plus,0.03,mol%,number,"Bulk extraction, gas chromatography","Maximum, possibly CO, Ar and O2",6,3754,2,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz3b,CH4,0.07,mol%,number,"Bulk extraction, gas chromatography",,6,3754,3,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz3b,CO2,0.21,mol%,number,"Bulk extraction, gas chromatography",,6,3754,4,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz3b,COS,nd,molar ppm,below detection,"Bulk extraction, gas chromatography",,6,3754,5,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz3b,C2H4,1.9,molar ppm,number,"Bulk extraction, gas chromatography",,6,3754,6,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz3b,C2H6_plus,27,molar ppm,number,"Bulk extraction, gas chromatography","Maximum, may include C2H2",6,3754,7,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz3b,C3H6,2.3,molar ppm,number,"Bulk extraction, gas chromatography",,6,3754,8,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz3b,H2O_yield,4.66,µmol H2O/g quartz,number,"Bulk extraction, gas chromatography",,6,3754,9,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz4a,H2O,97.39,mol%,number,"Bulk extraction, gas chromatography",,6,3754,1,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz4a,N2_plus,0.04,mol%,number,"Bulk extraction, gas chromatography","Maximum, possibly CO, Ar and O2",6,3754,2,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz4a,CH4,0.02,mol%,number,"Bulk extraction, gas chromatography",,6,3754,3,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz4a,CO2,2.54,mol%,number,"Bulk extraction, gas chromatography",,6,3754,4,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz4a,COS,nd,molar ppm,below detection,"Bulk extraction, gas chromatography",,6,3754,5,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz4a,C2H4,1.7,molar ppm,number,"Bulk extraction, gas chromatography",,6,3754,6,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz4a,C2H6_plus,20,molar ppm,number,"Bulk extraction, gas chromatography","Maximum, may include C2H2",6,3754,7,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz4a,C3H6,nd,molar ppm,below detection,"Bulk extraction, gas chromatography",,6,3754,8,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz4a,H2O_yield,10.43,µmol H2O/g quartz,number,"Bulk extraction, gas chromatography",,6,3754,9,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz4b,H2O,95.55,mol%,number,"Bulk extraction, gas chromatography",,6,3754,1,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz4b,N2_plus,0.08,mol%,number,"Bulk extraction, gas chromatography","Maximum, possibly CO, Ar and O2",6,3754,2,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz4b,CH4,0.04,mol%,number,"Bulk extraction, gas chromatography",,6,3754,3,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz4b,CO2,4.37,mol%,number,"Bulk extraction, gas chromatography",,6,3754,4,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz4b,COS,84,molar ppm,number,"Bulk extraction, gas chromatography",,6,3754,5,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz4b,C2H4,1.4,molar ppm,number,"Bulk extraction, gas chromatography",,6,3754,6,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz4b,C2H6_plus,29,molar ppm,number,"Bulk extraction, gas chromatography","Maximum, may include C2H2",6,3754,7,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz4b,C3H6,0.8,molar ppm,number,"Bulk extraction, gas chromatography",,6,3754,8,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz4b,H2O_yield,7.99,µmol H2O/g quartz,number,"Bulk extraction, gas chromatography",,6,3754,9,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz5a,H2O,99.36,mol%,number,"Bulk extraction, gas chromatography",,6,3754,1,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz5a,N2_plus,0.12,mol%,number,"Bulk extraction, gas chromatography","Maximum, possibly CO, Ar and O2",6,3754,2,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz5a,CH4,0.22,mol%,number,"Bulk extraction, gas chromatography",,6,3754,3,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz5a,CO2,0.30,mol%,number,"Bulk extraction, gas chromatography",,6,3754,4,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz5a,COS,nd,molar ppm,below detection,"Bulk extraction, gas chromatography",,6,3754,5,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz5a,C2H4,nd,molar ppm,below detection,"Bulk extraction, gas chromatography",,6,3754,6,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz5a,C2H6_plus,nd,molar ppm,below detection,"Bulk extraction, gas chromatography","Maximum, may include C2H2",6,3754,7,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz5a,C3H6,nd,molar ppm,below detection,"Bulk extraction, gas chromatography",,6,3754,8,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz5a,H2O_yield,0.59,µmol H2O/g quartz,number,"Bulk extraction, gas chromatography",,6,3754,9,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz5b,H2O,98.96,mol%,number,"Bulk extraction, gas chromatography",,6,3754,1,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz5b,N2_plus,0.10,mol%,number,"Bulk extraction, gas chromatography","Maximum, possibly CO, Ar and O2",6,3754,2,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz5b,CH4,0.09,mol%,number,"Bulk extraction, gas chromatography",,6,3754,3,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz5b,CO2,0.84,mol%,number,"Bulk extraction, gas chromatography",,6,3754,4,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz5b,COS,nd,molar ppm,below detection,"Bulk extraction, gas chromatography",,6,3754,5,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz5b,C2H4,3.4,molar ppm,number,"Bulk extraction, gas chromatography",,6,3754,6,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz5b,C2H6_plus,42,molar ppm,number,"Bulk extraction, gas chromatography","Maximum, may include C2H2",6,3754,7,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz5b,C3H6,nd,molar ppm,below detection,"Bulk extraction, gas chromatography",,6,3754,8,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz5b,H2O_yield,2.81,µmol H2O/g quartz,number,"Bulk extraction, gas chromatography",,6,3754,9,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz6a,H2O,97.73,mol%,number,"Bulk extraction, gas chromatography",,6,3754,1,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz6a,N2_plus,0.03,mol%,number,"Bulk extraction, gas chromatography","Maximum, possibly CO, Ar and O2",6,3754,2,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz6a,CH4,0.05,mol%,number,"Bulk extraction, gas chromatography",,6,3754,3,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz6a,CO2,2.19,mol%,number,"Bulk extraction, gas chromatography",,6,3754,4,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz6a,COS,nd,molar ppm,below detection,"Bulk extraction, gas chromatography",,6,3754,5,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz6a,C2H4,1.1,molar ppm,number,"Bulk extraction, gas chromatography",,6,3754,6,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz6a,C2H6_plus,31,molar ppm,number,"Bulk extraction, gas chromatography","Maximum, may include C2H2",6,3754,7,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz6a,C3H6,nd,molar ppm,below detection,"Bulk extraction, gas chromatography",,6,3754,8,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz6a,H2O_yield,4.27,µmol H2O/g quartz,number,"Bulk extraction, gas chromatography",,6,3754,9,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz6b,H2O,96.84,mol%,number,"Bulk extraction, gas chromatography",,6,3754,1,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz6b,N2_plus,0.04,mol%,number,"Bulk extraction, gas chromatography","Maximum, possibly CO, Ar and O2",6,3754,2,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz6b,CH4,0.02,mol%,number,"Bulk extraction, gas chromatography",,6,3754,3,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz6b,CO2,3.09,mol%,number,"Bulk extraction, gas chromatography",,6,3754,4,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz6b,COS,nd,molar ppm,below detection,"Bulk extraction, gas chromatography",,6,3754,5,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz6b,C2H4,1.0,molar ppm,number,"Bulk extraction, gas chromatography",,6,3754,6,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz6b,C2H6_plus,16,molar ppm,number,"Bulk extraction, gas chromatography","Maximum, may include C2H2",6,3754,7,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz6b,C3H6,nd,molar ppm,below detection,"Bulk extraction, gas chromatography",,6,3754,8,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz6b,H2O_yield,8.11,µmol H2O/g quartz,number,"Bulk extraction, gas chromatography",,6,3754,9,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz7a,H2O,98.45,mol%,number,"Bulk extraction, gas chromatography",,6,3754,1,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz7a,N2_plus,0.02,mol%,number,"Bulk extraction, gas chromatography","Maximum, possibly CO, Ar and O2",6,3754,2,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz7a,CH4,0.83,mol%,number,"Bulk extraction, gas chromatography",,6,3754,3,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz7a,CO2,0.69,mol%,number,"Bulk extraction, gas chromatography",,6,3754,4,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz7a,COS,nd,molar ppm,below detection,"Bulk extraction, gas chromatography",,6,3754,5,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz7a,C2H4,nd,molar ppm,below detection,"Bulk extraction, gas chromatography",,6,3754,6,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz7a,C2H6_plus,92,molar ppm,number,"Bulk extraction, gas chromatography","Maximum, may include C2H2",6,3754,7,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz7a,C3H6,nd,molar ppm,below detection,"Bulk extraction, gas chromatography",,6,3754,8,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz7a,H2O_yield,0.67,µmol H2O/g quartz,number,"Bulk extraction, gas chromatography",,6,3754,9,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz7b,H2O,94.30,mol%,number,"Bulk extraction, gas chromatography",,6,3754,1,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz7b,N2_plus,0.03,mol%,number,"Bulk extraction, gas chromatography","Maximum, possibly CO, Ar and O2",6,3754,2,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz7b,CH4,0.04,mol%,number,"Bulk extraction, gas chromatography",,6,3754,3,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz7b,CO2,5.63,mol%,number,"Bulk extraction, gas chromatography",,6,3754,4,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz7b,COS,11,molar ppm,number,"Bulk extraction, gas chromatography",,6,3754,5,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz7b,C2H4,1.4,molar ppm,number,"Bulk extraction, gas chromatography",,6,3754,6,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz7b,C2H6_plus,22,molar ppm,number,"Bulk extraction, gas chromatography","Maximum, may include C2H2",6,3754,7,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz7b,C3H6,1.0,molar ppm,number,"Bulk extraction, gas chromatography",,6,3754,8,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz7b,H2O_yield,11.86,µmol H2O/g quartz,number,"Bulk extraction, gas chromatography",,6,3754,9,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz9a,H2O,98.40,mol%,number,"Bulk extraction, gas chromatography",,6,3754,1,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz9a,N2_plus,0.08,mol%,number,"Bulk extraction, gas chromatography","Maximum, possibly CO, Ar and O2",6,3754,2,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz9a,CH4,0.04,mol%,number,"Bulk extraction, gas chromatography",,6,3754,3,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz9a,CO2,1.48,mol%,number,"Bulk extraction, gas chromatography",,6,3754,4,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz9a,COS,17,molar ppm,number,"Bulk extraction, gas chromatography",,6,3754,5,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz9a,C2H4,1.3,molar ppm,number,"Bulk extraction, gas chromatography",,6,3754,6,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz9a,C2H6_plus,15,molar ppm,number,"Bulk extraction, gas chromatography","Maximum, may include C2H2",6,3754,7,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz9a,C3H6,1.0,molar ppm,number,"Bulk extraction, gas chromatography",,6,3754,8,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz9a,H2O_yield,8.37,µmol H2O/g quartz,number,"Bulk extraction, gas chromatography",,6,3754,9,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz15a,H2O,97.10,mol%,number,"Bulk extraction, gas chromatography",,6,3754,1,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz15a,N2_plus,0.03,mol%,number,"Bulk extraction, gas chromatography","Maximum, possibly CO, Ar and O2",6,3754,2,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz15a,CH4,0.08,mol%,number,"Bulk extraction, gas chromatography",,6,3754,3,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz15a,CO2,2.79,mol%,number,"Bulk extraction, gas chromatography",,6,3754,4,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz15a,COS,nd,molar ppm,below detection,"Bulk extraction, gas chromatography",,6,3754,5,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz15a,C2H4,nd,molar ppm,below detection,"Bulk extraction, gas chromatography",,6,3754,6,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz15a,C2H6_plus,nd,molar ppm,below detection,"Bulk extraction, gas chromatography","Maximum, may include C2H2",6,3754,7,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz15a,C3H6,nd,molar ppm,below detection,"Bulk extraction, gas chromatography",,6,3754,8,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz15a,H2O_yield,3.17,µmol H2O/g quartz,number,"Bulk extraction, gas chromatography",,6,3754,9,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz15b,H2O,92.63,mol%,number,"Bulk extraction, gas chromatography",,6,3754,1,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz15b,N2_plus,0.05,mol%,number,"Bulk extraction, gas chromatography","Maximum, possibly CO, Ar and O2",6,3754,2,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz15b,CH4,0.11,mol%,number,"Bulk extraction, gas chromatography",,6,3754,3,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz15b,CO2,7.21,mol%,number,"Bulk extraction, gas chromatography",,6,3754,4,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz15b,COS,nd,molar ppm,below detection,"Bulk extraction, gas chromatography",,6,3754,5,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz15b,C2H4,nd,molar ppm,below detection,"Bulk extraction, gas chromatography",,6,3754,6,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz15b,C2H6_plus,nd,molar ppm,below detection,"Bulk extraction, gas chromatography","Maximum, may include C2H2",6,3754,7,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz15b,C3H6,nd,molar ppm,below detection,"Bulk extraction, gas chromatography",,6,3754,8,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz15b,H2O_yield,2.61,µmol H2O/g quartz,number,"Bulk extraction, gas chromatography",,6,3754,9,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz15c,H2O,58.54,mol%,number,"Bulk extraction, gas chromatography",,6,3754,1,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz15c,N2_plus,0.31,mol%,number,"Bulk extraction, gas chromatography","Maximum, possibly CO, Ar and O2",6,3754,2,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz15c,CH4,0.25,mol%,number,"Bulk extraction, gas chromatography",,6,3754,3,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz15c,CO2,40.81,mol%,number,"Bulk extraction, gas chromatography",,6,3754,4,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz15c,COS,911,molar ppm,number,"Bulk extraction, gas chromatography",,6,3754,5,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz15c,C2H4,nd,molar ppm,below detection,"Bulk extraction, gas chromatography",,6,3754,6,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz15c,C2H6_plus,73,molar ppm,number,"Bulk extraction, gas chromatography","Maximum, may include C2H2",6,3754,7,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz15c,C3H6,5.1,molar ppm,number,"Bulk extraction, gas chromatography",,6,3754,8,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
+Qz15c,H2O_yield,1.22,µmol H2O/g quartz,number,"Bulk extraction, gas chromatography",,6,3754,9,"Qz row, analyte columns from 1 after sample",alpi91/got.pdf,10.1016/j.gca.2004.01.003
