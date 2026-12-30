@@ -1,0 +1,6 @@
+﻿host,tm_min,tm_max,salt_min,salt_max,scope,unit,printed,pdf
+allactite,-4.4,-0.4,0.5,8,Two groups in separate crystals,eq. wt% (NaCl + CaCl2),58,12
+allactite,-10.1,-5.4,9,13,Two groups in separate crystals,eq. wt% (NaCl + CaCl2),58,12
+sarkinite,-5.5,-0.1,0.2,9,Separate crystals from different samples,eq. wt% (NaCl + CaCl2),58,12
+sarkinite,-14.4,-7,11,17,Separate crystals from different samples,eq. wt% (NaCl + CaCl2),58,12
+tilasite,-16.4,-6.5,10,19,Aggregate for this host,eq. wt% (NaCl + CaCl2),58,12

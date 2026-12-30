@@ -130,12 +130,12 @@ def verify(data,rows,table):
             code=d['point_code']
         assert not code or code in world
         spatial[code]+=1
-    assert spatial['']==data['pointUnassigned']==5128
+    assert spatial['']==data['pointUnassigned']==5654
     assert spatial['CA']==13901 and world['CA']['public_records']==14097
     assert Counter(r['reason']for k,r in exceptions.items()if k.startswith('OAM-'))=={'no interior match':144}
     assert {k for k in exceptions if k.startswith(('HEM-','NPM-'))}=={'HEM-1013273','HEM-1017779','HEM-1021324'}
-    assert Counter(r['reason']for r in exceptions.values())=={'no interior match':5110,'unlisted unit':18,
-        'different label':1054,'source has no single label':2}
+    assert Counter(r['reason']for r in exceptions.values())=={'no interior match':5636,'unlisted unit':18,
+        'different label':1060,'source has no single label':2}
     assert Counter(r['reason']for k,r in exceptions.items()if k.startswith('GSJ-'))=={'no interior match':137}
     assert Counter(r['reason']for k,r in exceptions.items()if k.startswith('JGR-'))=={'no interior match':110}
     assert spatial['LT']==1970 and world['LT']['public_records']==1979

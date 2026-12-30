@@ -1,0 +1,25 @@
+﻿id_code,name,label,reported,regso,containing,metres,precision,body_support,held
+ORED08344,Tältarbogruvan,Borlänge,2081,2082R006,Säter,4002.935,10,1,0
+ORED08675,Sörskogsgruvan 1,Falun,2080,2029R005,Leksand,2008.508,10,1,0
+ORED10576,Västersjö gruva 5,Avesta,2084,2083R004,Hedemora,19.867,10,0,1
+ORED11725,Kämpelandet,Motala,0583,1882R004,Askersund,24.576,200,0,0
+ORED12118,Bystadsgruvan 3,Tierp,0360,0382R008,Östhammar,20.651,50,0,0
+ORED12377,Gammelstilla gruva 1,Sandviken,2181,2104R003,Hofors,42.609,50,0,0
+ORED13592,name?,Hällefors,1863,1884R002,Nora,14.309,50,0,0
+ORED16509,Steninge strand 1,Falkenberg,1382,1380R013,Halmstad,4.017,50,0,0
+ORED17794,Björktorp,Lindesberg,1885,1880R011,Örebro,124.459,50,0,1
+ORED18708,Huddingegruvan,Botkyrka,0127,0126R006,Huddinge,15.991,50,0,0
+ORED22026,Andreasgruvan,Ludvika,2085,2061R007,Smedjebacken,41.903,10,1,0
+ORED22616,Sörskogsgruvan 2,Falun,2080,2029R005,Leksand,1970.441,10,1,0
+ORED22617,Sörskogsgruvan 3,Falun,2080,2029R005,Leksand,1946.948,10,1,0
+ORED22618,Sörskogsgruvan 4,Falun,2080,2029R005,Leksand,1923.373,10,1,0
+ORED22643,Rällsjöbo 1,Falun,2080,2029R005,Leksand,2729.126,10,1,0
+ORED22644,Rällsjöbo 2,Falun,2080,2029R005,Leksand,2358.353,10,1,0
+ORED22796,Västra Sågmyrgruvan,Leksand,2029,2080R003,Falun,189.072,10,1,0
+ORED23402,Bensåsgruvan 6,Hedemora,2083,2084R002,Avesta,2.32,10,0,0
+ORED25159,Brännelycke,Sölvesborg,1083,1082R012,Karlshamn,110.78,50,0,1
+ORED27258,Långgruvan 1,Skinnskatteberg,1904,1885R011,Lindesberg,5.024,10,0,0
+ORED31238,Gottbol bergtäkt,Degerfors,1862,1781R006,Kristinehamn,308.573,50,0,1
+ORED33156,Dunderklintarna 3,Örebro,1880,1814R003,Lekeberg,1330.411,10,0,1
+ORED33160,Dunderklintarna 8,Örebro,1880,1814R003,Lekeberg,1600.129,10,0,1
+ORED33161,Dunderklintarna 9,Örebro,1880,1814R003,Lekeberg,1613.441,10,0,1

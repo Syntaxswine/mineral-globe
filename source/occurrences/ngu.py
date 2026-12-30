@@ -659,7 +659,8 @@ def build(original=False):
 def verify(data,rows,manifest,original):
  build(original)
  assert {p.name:sha(p.read_bytes())for p in root.glob('Vugg-NGU*')if p.suffix in ('.csv','.json')}==manifest['ngu_audits']
- assert (root/'index.html').read_bytes().count((root/'Vugg-NGU.json').read_bytes().strip())==1
+ from study_pack import verify_register
+ verify_register(root,'NGU')
  assert {k for k in rows if k.startswith(('NGM-','NGP-'))}=={t['site']for t in read('records')if t['site']}
  for t in read('records'):
   if not t['site']:continue

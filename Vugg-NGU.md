@@ -1,5 +1,7 @@
 # The altered garnet at Frøyså
 
+[Cross-border check at Nasafjell](https://syntaxswine.github.io/mineral-globe/#registers/berg/nasa). The NGU activity code for 2715 records mining. Its narrative places the producing mine on the Swedish side and describes limited prospecting in Norway. [Compare both sources and their different lead totals](Vugg-Berg.md#one-mountain-two-accounts).
+
 [Compare the quarry lists](https://syntaxswine.github.io/mineral-globe/#registers/ngu/pairs/95) · [Walk through the field notes](https://syntaxswine.github.io/mineral-globe/#registers/ngu/controls/144232) · [Check the Vanna figure](https://syntaxswine.github.io/mineral-globe/#registers/ngu/plot/1) · [Search the Norwegian survey](https://syntaxswine.github.io/mineral-globe/#registers/ngu/record/NGM-40280)
 
 The Frøyså lists share beryl, chalcopyrite, molybdenite, pyrite and quartz. Only the first lists spessartine. Did a later fluid remove it at the second quarry?

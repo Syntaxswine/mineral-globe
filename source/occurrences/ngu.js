@@ -131,6 +131,7 @@ function nguView(focus,{go,repo,pick}){
     (a?warn('Global map check · '+a.reason+' '+a.units+'. Kept under the Norwegian source label.'): '')+
     table([['Layer',t.layer],['NGU object',t.oid],['FileGDB / SHP rows',t.gdb_fid+' / '+t.shp_fid],['Exported',t.extracted],['Raw material',t.raw],['Activity code',t.activity],['Latitude',t.latitude],['Longitude',t.longitude],['Format difference',t.residual_mm+' mm']])+
     (c?title('Separate DMF evidence')+table([['Permit IDs',c.permits],['Within 500 m',c.within500],['Same name nearby',c.same_name],['Near and in permit',c.both]])+p('Shared names and proximity remain leads. No automatic merger.'):'')+
+    (t.site==='NGM-2715'?warn('Mining is the NGU activity code. The text places production in Sweden and describes minor prospecting in Norway.')+p(go('berg/nasa','Check both accounts')):'')+
     (t.oid==='40280'?p(jump('controls/144232','Compare Frøyså 3 and 4')):'')+
     (['8478','4662'].includes(t.oid)?p(jump('positions/'+t.key,'Compare positions')):'')+
     p((t.key.startsWith('M')?link(u.facts+t.oid,'NGU sheet')+' · '+link(u.mr,'Mineral survey'):link(u.base,'Aggregate survey'))+' · '+csv('records','Source rows')+' · '+csv('cross','DMF checks'))

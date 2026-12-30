@@ -1,5 +1,7 @@
 # When does a change on the map mean a later event?
 
+[Sörskog](https://syntaxswine.github.io/mineral-globe/#registers/berg/growth) shows a later pegmatite at two workings. Loose fragments and similar mineralization leave the order open at two others. At [Långban](https://syntaxswine.github.io/mineral-globe/#registers/berg/contrast) the same named host with the same listed companions records different ice-melting intervals. The specimens cannot yet be assigned to the two sarkinite episodes in the published diagram. [All 54 patterns lie outside the Swedish 5 km screen](Vugg-Berg.md#what-did-this-change-for-the-54).
+
 [Frøyså 3 and 4](https://syntaxswine.github.io/mineral-globe/#registers/ngu/pairs/95) share five background minerals. The early report names garnet at both quarries and alteration at one. [Check the X-ray table, offsets and other Norwegian comparisons](Vugg-NGU.md). Ten comparisons share a nearest working within 1 km. Only the textures provide evidence of a later event here.
 
 [Bagnada in Val Malenco](https://syntaxswine.github.io/mineral-globe/#registers/gemma/links/133035) is the closest of all 2,851 memberships to a mapped Italian reference. Two lists with different clinochlore reporting share that nearest mine. [Read the merger and compare their host rocks](Vugg-GeMMA.md#a-seven-metre-match-in-val-malenco). The new records narrow the search for a contact section. The mineral lists alone still cannot date clinochlore.

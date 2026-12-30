@@ -692,7 +692,8 @@ def build(original):
 def verify(data,rows,manifest,original):
  build(original)
  assert {p.name:sha(p.read_bytes())for p in root.glob('Vugg-Yukon*')if p.suffix in ('.csv','.json')}==manifest['yukon_audits']
- assert (root/'index.html').read_bytes().count((root/'Vugg-Yukon.json').read_bytes().strip())==1
+ from study_pack import verify_register
+ verify_register(root,'Yukon')
  mapped={k for k in rows if k.startswith(('YGD-','YAU-','YAT-','YPM-'))}
  assert mapped=={t['site']for t in read('workings')}
  for t in read('workings'):

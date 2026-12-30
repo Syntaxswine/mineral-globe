@@ -1,0 +1,5 @@
+﻿case,leachate,groundwater,seawater,chloride_fraction,feasible
+Reported means,0.0101,0.0107,0.00347,1.090498,0
+Higher leachate,0.0116,0.0107,0.00347,0.889299,1
+Lower groundwater,0.0101,0.0097,0.00347,0.939668,1
+Opposite limits,0.0086,0.0117,0.00347,1.604288,0

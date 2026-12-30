@@ -458,7 +458,8 @@ def build(original=False):
 def verify(data,rows,manifest,original):
  build(original)
  assert {p.name:sha(p.read_bytes())for p in root.glob('Vugg-OAM*')if p.suffix in ('.csv','.json')}==manifest['oam_audits']
- assert (root/'index.html').read_bytes().count((root/'Vugg-OAM.json').read_bytes().strip())==1
+ from study_pack import verify_register
+ verify_register(root,'OAM')
  mapped={k for k in rows if k.startswith('OAM-')}
  assert mapped=={t['site']for t in read('records')if t['site']}
  for t in read('records'):

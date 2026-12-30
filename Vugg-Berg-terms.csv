@@ -1,0 +1,131 @@
+﻿term,label,mentions
+Ag,Silver,654
+As,Arsenic,72
+Au,Gold,275
+Be,Beryllium,9
+Bi,Bismuth,103
+Cd,Cadmium,4
+Co,Cobalt,227
+Cr,Chromium,4
+Cs,Caesium,2
+Cu,Copper,1834
+Fe,Iron,8471
+Fe-sulphides,Fe-sulphides,956
+Ga,Gallium,2
+Ge,Germanium,1
+HREE,Heavy rare earth elements,25
+Hg,Mercury,1
+In,Indium,29
+LREE,Light rare earth elements,82
+Li,Lithium,3
+Mg-silicate,Mg-silicate,3
+Mn,Manganese,957
+Mo,Molybdenum,229
+Nb,Niobium,4
+Ni,Nickel,63
+P,Phosphorus,7
+PGE,Platinum group elements,8
+Pb,Lead,864
+Pd,Palladium,8
+Pt,Platinum,7
+REE,Rare earth elements,177
+Re,Rhenium,5
+Sb,Antimony,51
+Se,Selenium,12
+Sn,Tin,10
+Ta,Tantalum,5
+Te,Tellurium,15
+Th,Thorium,16
+Ti,Titanium,44
+Tl,Thallium,2
+U,Uranium,100
+V,Vanadium,38
+W,Tungsten,215
+Zn,Zinc,825
+Zr,Zirconium,6
+alum shale,Alum shale,104
+amphibolite,Amphibolite,33
+andalusite,Andalusite,2
+andesite,Andesite,7
+anorthosite,Anorthosite,2
+apatite,Apatite,105
+asbestos,Asbestos,2
+barite,Barite,9
+basalt,Basalt,3
+bentonite,Bentonite,2
+beryl,Beryl,12
+biotite,Biotite,1
+calcite,Calcite,268
+chalk,Chalk,3
+charnockite,Charnockite,21
+clay,Clay,9
+clay mineral,Clay mineral,1
+coal,Coal,10
+dacite,Dacite,9
+diabase (dolerite),Diabase (dolerite),237
+diatomite,Diatomite,2
+dimension stone,Dimension stone,1946
+diorite,Diorite,34
+dolomite,Dolomite,243
+euxenite,Euxenite,1
+feldspar,Feldspar,447
+felsic metavolcanite,Felsic metavolcanite,74
+fluorite,Fluorite,54
+gabbro,Gabbro,30
+garnet,Garnet,2
+gas,Gas,1
+gneiss,Gneiss,657
+granite,Granite,1118
+granitoid,Granitoid,6
+granodiorite,Granodiorite,131
+graphite,Graphite,27
+greenstone,Greenstone,4
+grindstone/whetstone,Grindstone/whetstone,8
+kaolinite,Kaolinite,7
+kyanite,Kyanite,4
+limestone,Limestone,886
+mafic rock,Mafic rock,3
+magnesite,Magnesite,1
+marble,Marble,1189
+marl,Marl,2
+metaarkose,Metaarkose,1
+metagreywacke,Metagreywacke,42
+mica,Mica,39
+migmatite,Migmatite,48
+monzonite,Monzonite,8
+muscovite,Muscovite,3
+olivine,Olivine,9
+orthogneiss,Orthogneiss,20
+other hydrocarbon,Other hydrocarbon,8
+other rock,Other rock,1
+paragneiss,Paragneiss,10
+pegmatite,Pegmatite,46
+porphyry,Porphyry,30
+primary aggregate,Primary aggregate,1441
+pyrite,Pyrite,40
+quartz,Quartz,656
+quartz breccia,Quartz breccia,1
+quartz monzonite,Quartz monzonite,14
+quartz sand,Quartz sand,3
+quartzdiorite,Quartzdiorite,8
+quartzite,Quartzite,62
+rhyodacite,Rhyodacite,5
+rhyolite,Rhyolite,24
+sandstone,Sandstone,219
+schist,Schist,142
+sedimentary rock,Sedimentary rock,2
+serpentinite,Serpentinite,2
+shale,Shale,1
+sillimanite,Sillimanite,1
+slate,Slate,23
+soapstone,Soapstone,33
+supracrustal rock,Supracrustal rock,5
+syenite / quartzsyenite,Syenite / quartzsyenite,4
+syenitoid,Syenitoid,2
+sövite,Sövite,5
+talc,Talc,19
+tonalite,Tonalite,38
+tourmaline,Tourmaline,2
+ultramafic rock,Ultramafic rock,2
+volcanic rock,Volcanic rock,1
+wollastonite,Wollastonite,20

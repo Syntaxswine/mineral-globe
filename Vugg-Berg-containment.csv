@@ -1,0 +1,9 @@
+﻿key,sample,host,tm_min,tm_max,contained_in,caution
+L6,SMNH 13635,allactite,-6.0,-3.0,,Reported span crosses a gap between aggregate groups. No single assignment.
+L8,SMNH 500585 + 500582,allactite,-10.0,-0.4,,Reported span crosses a gap between aggregate groups. No single assignment.
+L14,SMNH 27347,allactite,-9.0,-7.0,2,
+L17,SMNH 883003,tilasite,-16.4,-6.5,5,
+L18,SMNH 08451,tilasite,-6.5,-6.5,5,
+L20,SMNH 35132,sarkinite,-5.5,-2.0,3,
+L21,SMNH 25163,sarkinite,-12.0,-8.0,4,
+L22,SMNH 24199,sarkinite,-1.7,-0.1,3,

@@ -253,6 +253,8 @@ def generate():
     gemma.register(put,links)
     import ngu
     ngu.register(put,links)
+    import berg
+    berg.register(put,links)
     import survey_coasts
     global coasts
     coasts=survey_coasts.register(put)

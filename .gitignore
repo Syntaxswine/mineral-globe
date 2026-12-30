@@ -836,6 +836,12 @@ __pycache__/
 !/Vugg-Yukon.md
 !/source/occurrences/yukon.py
 !/source/occurrences/yukon.js
+!/Vugg-Berg*.csv
+!/Vugg-Berg*.json
+!/Vugg-Berg.md
+!/source/occurrences/berg.py
+!/source/occurrences/berg.js
+!/source/occurrences/study_pack.py
 !/Vugg-NGU*.csv
 !/Vugg-NGU*.json
 !/Vugg-NGU.md

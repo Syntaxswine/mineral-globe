@@ -1,0 +1,26 @@
+﻿key,row,sample,location,rock,associated_codes,associated,host,th_first_c,th_second_c,tm_first_c,tm_second_c,note,doi,pdf,printed,table
+L1,1,SMNH 30806,,phyllosilicate,Nad Ins Cal,"nadorite, inesite, calcite",barite,,,-2,-10,boiling,10.2113/gscanmin.40.1.47,3,49,1
+L2,2,SMNH 883575,,carbonate,Nad Arm Brt,"nadorite, armangite, barite",calcite,80,180,-3.5,-20,,10.2113/gscanmin.40.1.47,3,49,1
+L3,3,SMNH 25506,,carbonate,Rds,rhodochrosite,calcite,78,110,,,,10.2113/gscanmin.40.1.47,3,49,1
+L4,4,SMNH 12412,,tectonized carbonate,All Car,"allactite, caryopilite",barite,,,-6.4,-9.4,partly boiling,10.2113/gscanmin.40.1.47,3,49,1
+L5,4,SMNH 12412,,tectonized carbonate,All Car,"allactite, caryopilite",calcite,103,130,-7.4,-11,,10.2113/gscanmin.40.1.47,3,49,1
+L6,5,SMNH 13635,Japan?,carbonate,Brt Pb Pyc Cu,"barite, native lead, pyrochroite, native copper",allactite,97,120,-3,-6,extra dash after first Tm in print,10.2113/gscanmin.40.1.47,3,49,1
+L7,5,SMNH 13635,Japan?,carbonate,Brt Pb Pyc Cu,"barite, native lead, pyrochroite, native copper",calcite,90,140,-1.4,-30,partly boiling with halite,10.2113/gscanmin.40.1.47,3,49,1
+L8,6,SMNH 500585 + 500582,Japan,carbonate,Brt Cal,"barite, calcite",allactite,92,120,-0.4,-10,joint range,10.2113/gscanmin.40.1.47,3,49,1
+L9,7,SMNH 670497,,carbonate,All Brt,"allactite, barite",calcite,78,110,-0.4,-18,,10.2113/gscanmin.40.1.47,3,49,1
+L10,8,SMNH 30309,,carbonate,All Pyc Pb,"allactite, pyrochroite, native lead",barite,138,295,-10,-24,parenthesized Th during boiling with halite,10.2113/gscanmin.40.1.47,3,49,1
+L11,8,SMNH 30309,,carbonate,All Pyc Pb,"allactite, pyrochroite, native lead",calcite,,,-3,-32,boiling to single phase with halite,10.2113/gscanmin.40.1.47,3,49,1
+L12,9,SMNH 254957,,tectonized carbonate,Nas Bsl Pb,"nasonite, barysilite, native lead",calcite,72,140,-0.6,-10,,10.2113/gscanmin.40.1.47,3,49,1
+L13,10,EJ 0313-1,Amerika,hematite ore,Nad,nadorite,calcite,74,115,-4.2,-10.3,,10.2113/gscanmin.40.1.47,3,49,1
+L14,11,SMNH 27347,Collegii,silicate-rich carbonate,,,allactite,81,100,-7,-9,,10.2113/gscanmin.40.1.47,3,49,1
+L15,11,SMNH 27347,Collegii,silicate-rich carbonate,,,barite,,,-0.5,-18,boiling,10.2113/gscanmin.40.1.47,3,49,1
+L16,11,SMNH 27347,Collegii,silicate-rich carbonate,,,calcite,,,-7,-8.5,Th n.d.,10.2113/gscanmin.40.1.47,3,49,1
+L17,12,SMNH 883003,Irland,hematite ore,Cal D–H Hem Pya,"calcite, dixenite–hematolite, hematite, pyroaurite",tilasite,92,130,-6.5,-16.4,,10.2113/gscanmin.40.1.47,3,49,1
+L18,13,SMNH 08451,Japan?,carbonate,All Cal,"allactite, calcite",tilasite,80,,-6.5,,,10.2113/gscanmin.40.1.47,3,49,1
+L19,13,SMNH 08451,Japan?,carbonate,All Cal,"allactite, calcite",barite,,,-1.6,-11,boiling,10.2113/gscanmin.40.1.47,3,49,1
+L20,14,SMNH 35132,,silicate-rich carbonate,Kut,kutnohorite,sarkinite,97,115,-2,-5.5,euhedral,10.2113/gscanmin.40.1.47,3,49,1
+L21,15,SMNH 25163,Japan–Hindenburg,carbonate,Brt Cal,"barite, calcite",sarkinite,83,124,-8,-12,,10.2113/gscanmin.40.1.47,3,49,1
+L22,16,SMNH 24199,Japan–Hindenburg,carbonate,Brt Cal,"barite, calcite",sarkinite,90,110,-0.1,-1.7,,10.2113/gscanmin.40.1.47,3,49,1
+L23,17,SMNH 532137,,carbonate,Pyc Pb,"pyrochroite, native lead",calcite,78,121,-9,-10,,10.2113/gscanmin.40.1.47,3,49,1
+L24,18,SMNH 338935,,carbonate,Car Lan,"caryopilite, lanarkite",calcite,150,,-6.4,-20.3,,10.2113/gscanmin.40.1.47,3,49,1
+L25,19,SMNH 16395,,carbonate,All Pyc Pb,"allactite, pyrochroite, native lead",barite,,,-3.6,-8,boiling,10.2113/gscanmin.40.1.47,3,49,1

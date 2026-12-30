@@ -1,0 +1,3 @@
+﻿parameter,left,right,left_min,left_max,right_min,right_max,gap,overlap,reported_precision,gap_after_expansion,units,method_page
+tm,SMNH 25163,SMNH 24199,-12,-8,-1.7,-0.1,6.3,0,0.2,5.9,°C,51
+th,SMNH 25163,SMNH 24199,83,124,90,110,0,20,1,0,°C,51
