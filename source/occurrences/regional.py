@@ -255,6 +255,8 @@ def generate():
     ngu.register(put,links)
     import berg
     berg.register(put,links)
+    import matra
+    matra.register(put,links)
     import survey_coasts
     global coasts
     coasts=survey_coasts.register(put)

@@ -2309,6 +2309,10 @@ stripa92/sclic.html,ebbbe6ab66743a932d04d5f6836e98484772fc772495a6971f06c963d547
 stripa92/scb.zip,6df3f075f97f9549dd23bab4f1de3755fb2d19a112a3c241565c5155234d5c4a,18945085,https://geodata.scb.se/geoserver/stat/wfs?service=wfs&version=1.1.0&request=GetFeature&typeName=stat%3ARegSO_2025&srsName=EPSG%3A3006&outputFormat=shape-zip
 stripa92/mun.html,22d9a7b8f4fbe4cc4304fd9559f745aa95e50f95ba653cc94222e209797c719b,39953,https://www.scb.se/hitta-statistik/regional-statistik-och-kartor/regionala-indelningar/lan-och-kommuner/lan-och-kommuner-i-kodnummerordning
 stripa92/mun.pdf,5f8781357bcf88ddd2c7a03203ea9c1ed385dfe8a692be3e4bdb8138ceddc637,75676,https://www.scb.se/contentassets/7a89e48960f741e08918e489ea36354a/kommunlankod-2026.pdf
+matra93/hu.kmz,ff441b35cf075f36a079d4d08f8a0dad8f4eb7ae91371e569d65c1c3afaa9161,445357,https://sztfh.hu/downloads/banyaszat/SZTFH_BATER_20261201.kmz
+matra93/en.kmz,658d6f1139c6d97175634d8344e06b460f73a5d34067307c4f11c9feb0ddf1ed,437725,https://sztfh.hu/downloads/banyaszat/SZTFH_BATER_EN_20261201.kmz
+matra93/hu.html,13974ec85490994f55a522173af205c4f9740638df119c3487a159d5569a8757,509131,https://sztfh.hu/nyilvantartasok/banyaszati-teruletek-nyilvantartasa/
+matra93/lb.html,0989130c852db2bfd5dadf0d2c5976579ae63272be20d52baef9b1cd79b5c168,110612,https://www.lbminerals.hu/e-utdij/
 portal72/tech.pdf,f4e6fd071bce95ea4350b48e637b826e1842df79d233850836daf741ade66aea,17612773,https://wp-amaroq-minerals-2024.s3.eu-west-2.amazonaws.com/media/2026/09/NI-43-101-MRE5.pdf
 portal72/seqi.pdf,6fc0d6e16c22b631119d27f9695fa10d91b3563f4ee07c7c62d7d3f807206bae,2065842,https://www2.dmu.dk/pub/fr813.pdf
 portal72/black.pdf,56c35af6e7500d7013ffdae9ca7e716779f59278e63d9086ee62db7968e40649,4878890,https://mdpi-res.com/d_attachment/data/data-07-00104/article_deploy/data-07-00104.pdf

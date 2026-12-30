@@ -1,0 +1,6 @@
+﻿target,wt_pct,mass_loss_pct,basis,url
+Reported initial,1,0,"Hot end, approximate",https://matarka.hu/koz/ISSN_1219-008X/73k_2008_eng/ISSN_1219-008X_vol_73_2008_eng_099-128.pdf#page=19
+33 percent example,1.49254,33,"33 of 100 initial units removed, one unit conserved",https://matarka.hu/koz/ISSN_1219-008X/73k_2008_eng/ISSN_1219-008X_vol_73_2008_eng_099-128.pdf#page=19
+Paper illustration,1.67,40.11976,"1.67 quoted, loss back-calculated",https://matarka.hu/koz/ISSN_1219-008X/73k_2008_eng/ISSN_1219-008X_vol_73_2008_eng_099-128.pdf#page=19
+Cool low,7,85.71429,Lower endpoint,https://matarka.hu/koz/ISSN_1219-008X/73k_2008_eng/ISSN_1219-008X_vol_73_2008_eng_099-128.pdf#page=19
+Cool high,14,92.85714,Upper endpoint,https://matarka.hu/koz/ISSN_1219-008X/73k_2008_eng/ISSN_1219-008X_vol_73_2008_eng_099-128.pdf#page=19

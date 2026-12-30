@@ -836,6 +836,11 @@ __pycache__/
 !/Vugg-Yukon.md
 !/source/occurrences/yukon.py
 !/source/occurrences/yukon.js
+!/Vugg-Matra*.csv
+!/Vugg-Matra*.json
+!/Vugg-Matra.md
+!/source/occurrences/matra.py
+!/source/occurrences/matra.js
 !/Vugg-Berg*.csv
 !/Vugg-Berg*.json
 !/Vugg-Berg.md

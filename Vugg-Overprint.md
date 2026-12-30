@@ -1,5 +1,7 @@
 # When does a change on the map mean a later event?
 
+[Koralpe · L16](https://syntaxswine.github.io/mineral-globe/#registers/matra/koralpe/42330) includes zoisite in a fissure assemblage, in a marble section and in a rock cut by a later fracture. [Compare the four rock compositions and quarry descriptions](Vugg-Matra.md). The observations support different settings within one band. They do not establish a common event. [Recsk](https://syntaxswine.github.io/mineral-globe/#registers/matra/events/4) supplies an independent example where a coating orders two minerals.
+
 [Sörskog](https://syntaxswine.github.io/mineral-globe/#registers/berg/growth) shows a later pegmatite at two workings. Loose fragments and similar mineralization leave the order open at two others. At [Långban](https://syntaxswine.github.io/mineral-globe/#registers/berg/contrast) the same named host with the same listed companions records different ice-melting intervals. The specimens cannot yet be assigned to the two sarkinite episodes in the published diagram. [All 54 patterns lie outside the Swedish 5 km screen](Vugg-Berg.md#what-did-this-change-for-the-54).
 
 [Frøyså 3 and 4](https://syntaxswine.github.io/mineral-globe/#registers/ngu/pairs/95) share five background minerals. The early report names garnet at both quarries and alteration at one. [Check the X-ray table, offsets and other Norwegian comparisons](Vugg-NGU.md). Ten comparisons share a nearest working within 1 km. Only the textures provide evidence of a later event here.
@@ -73,6 +75,12 @@ These [four trials](Vugg-Overprint-trials.csv) rerun the original geometry in a 
 | [L34](https://syntaxswine.github.io/mineral-globe/#mineral-layers/overprint/L34) | Include the proposed garnet correspondence at Landås 1 | 15 → 16 | Band |
 
 The bands persist. Yet the [only original-field edge for L02](Vugg-Overprint-original.csv) depends on MH150 and all six L06 edges depend on Ertveit 4. Withhold those records and no original pair remains in either case. A shape and a proposed geological explanation can have very different sensitivities.
+
+## Where the two versions meet
+
+[The optional preview](https://github.com/Syntaxswine/mineral-globe/commit/863f911) supplied 13 files in the Mineral Layers directory. [The shared-pair study](https://github.com/Syntaxswine/mineral-globe/commit/ee6a201) retained five unchanged, extended eight and added the replay and comparison inputs. This was a source integration, so the preview commit itself is outside the main branch ancestry. [Live and offline support](https://github.com/Syntaxswine/mineral-globe/commit/7e8174e) preceded [the search for overlooked alignments](https://github.com/Syntaxswine/mineral-globe/commit/bbc34eb). [The reconciliation](https://github.com/Syntaxswine/mineral-globe/commit/4551fd6) attached field readings to the 54 cases.
+
+Keep the search reproducible when a quarry account changes the interpretation. Recover the list with the original code and row, read the linked passage and record what carries the order. Refit only as an explicit sensitivity test. A new host or texture can change the question without changing any point in the search.
 
 ## Replaying all 54 candidates
 

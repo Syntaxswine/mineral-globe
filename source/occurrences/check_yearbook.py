@@ -21,6 +21,10 @@ def verify(data,rows,table):
         n[code]+=1
         ids[code].add(fid)
         if line['site']:
+            if fid in y.matra.PLACE:
+                assert code=='HU' and line['site']==y.matra.PLACE[fid] and rows[line['site']][3]=='Hungary'
+                placed[code].add(fid)
+                continue
             if fid in y.tanzania_sites.PLACE:
                 assert code=='TZ' and line['site']==y.tanzania_sites.PLACE[fid] and rows[line['site']][3]=='Tanzania'
                 placed[code].add(fid)
@@ -113,7 +117,7 @@ def verify(data,rows,table):
     assert sum(map(len,ids.values()))==6380 and len(ids)==163
     expected={'ZA':{k for k in y.veld.PLACEMENTS if k.startswith('ZAF')},'KZ':set(y.kalba.PLACEMENTS)|set(y.sary.PLACEMENTS)|set(y.turgai.PLACEMENTS)|{k for k in y.veld.PLACEMENTS if k.startswith('KAZ')},'RO':set(y.carpath.PLACEMENTS),'SK':set(y.tatry.PLACEMENTS),'HR':set(y.adria.PLACEMENTS),'SI':set(y.sava.PLACEMENTS),'BT':{'BTN0012','BTN0020','BTN0021'}|set(y.paro.PLACE),'GB':set(y.britpits.PLACED),'NC':set(y.survey_coasts.MATCHES),'KG':{'KGZ0018'},'GL':{'GRL0001','GRL0003'},'LV':set(y.latvia.placements),'SB':{'SLB0002'},'FJ':{'FJI0004'},'TT':set(y.island_licences.PLACEMENTS)}
     for code,group in ids.items():
-        matches=group & (y.tanzania_sites.PLACE.keys()|y.pipe_sites.PLACE.keys()|y.reef_sites.PLACE.keys()|y.maus.PLACE.keys()|y.nemunas.PLACE.keys()|y.belgium.PLACE.keys()|y.naito.PLACE.keys()|y.anas.PLACE.keys()|y.qin.PLACE.keys()|y.forge.PLACEMENTS.keys()|y.baksan.PLACEMENTS.keys()|y.waikato.PLACE.keys()|y.kafubu.PLACE.keys()|y.erz.PLACE.keys()|y.fjord.PLACE.keys()|y.kachin.PLACE.keys())
+        matches=group & (y.matra.PLACE.keys()|y.tanzania_sites.PLACE.keys()|y.pipe_sites.PLACE.keys()|y.reef_sites.PLACE.keys()|y.maus.PLACE.keys()|y.nemunas.PLACE.keys()|y.belgium.PLACE.keys()|y.naito.PLACE.keys()|y.anas.PLACE.keys()|y.qin.PLACE.keys()|y.forge.PLACEMENTS.keys()|y.baksan.PLACEMENTS.keys()|y.waikato.PLACE.keys()|y.kafubu.PLACE.keys()|y.erz.PLACE.keys()|y.fjord.PLACE.keys()|y.kachin.PLACE.keys())
         if matches:expected.setdefault(code,set()).update(matches)
     assert dict(placed)==expected
     assert not any(k in rows for k in set().union(*ids.values()))
@@ -135,7 +139,7 @@ def verify(data,rows,table):
     assert Counter(r['reason']for k,r in exceptions.items()if k.startswith('OAM-'))=={'no interior match':144}
     assert {k for k in exceptions if k.startswith(('HEM-','NPM-'))}=={'HEM-1013273','HEM-1017779','HEM-1021324'}
     assert Counter(r['reason']for r in exceptions.values())=={'no interior match':5636,'unlisted unit':18,
-        'different label':1060,'source has no single label':2}
+        'different label':1070,'source has no single label':2}
     assert Counter(r['reason']for k,r in exceptions.items()if k.startswith('GSJ-'))=={'no interior match':137}
     assert Counter(r['reason']for k,r in exceptions.items()if k.startswith('JGR-'))=={'no interior match':110}
     assert spatial['LT']==1970 and world['LT']['public_records']==1979

@@ -1,0 +1,14 @@
+﻿site,row,name,latitude,longitude,page,reason,material,facility,plot,offset_m,nearest,distance_m,next,next_m,inside
+HUG-01,1,Nyékládháza gravel mine 3,47.984099016371275,20.85685487237356,nyekladhaza.html,,Gravel,HUN0061,602960,0.0,602960,0.0,602910,28.0,602960
+HUG-02,2,Nyékládháza 2 gravel pit beginning,47.98565670697012,20.851830520218524,nyekladhaza.html,,Gravel,HUN0060,602910,0.0,602910,0.0,602960,326.6,602910
+,3,Nyékládháza 2. bánya vége,47.98206035377625,20.880506553445784,nyekladhaza.html,Second route point for pit II,Gravel,HUN0060,602910,81.3,602960,30.1,602910,81.3,
+HUG-04,4,Igrici kavicsbánya,47.88605298065252,20.880166362941452,igrici.html,,Gravel,,,,616390,12.3,613290,19.9,
+HUG-05,5,Kiskunlacháza Lasbra kavicsbánya,47.19748595179078,19.078174126155314,lasbra.html,,Gravel,HUN0062,614530,97.7,614530,97.7,609290,221.0,
+HUG-06,6,Kiskunlacháza Yorks kavicsbánya,47.20657491778384,19.05078770639877,yorks.html,,Gravel,HUN0063,613560,0.0,613560,0.0,609290,607.1,613560
+HUG-07,7,Kiskunlacháza Kunkavics,47.198551926968754,19.052425813495038,kunkavics.html,,Gravel,HUN0064,609290,0.0,609290,0.0,613560,589.2,609290
+HUG-08,8,Kiskunlacháza Bazalt kavicsbánya,47.207266484357504,19.104882358614837,bazalt.html,,Gravel,HUN0066,,,601700,50.4,616280,140.0,
+HUG-09,9,Vác kavicsbánya,47.74249892370703,19.172463901614506,vac.html,,Gravel,,,,615150,134.6,603860,1306.3,
+HUG-10,10,Tatabánya vereshegyi mészkőbánya,47.56262109267581,18.453350680724284,tatabanya.html,,Limestone,HUN0067,600980,0.0,600980,0.0,605480,9676.2,600980
+,11,Tatabánya malom,47.55506390545984,18.445280316306576,tatabanya.html,Mill,,,,,600980,587.4,605480,9991.3,
+HUG-12,12,Pusztamiske kavicsbánya,47.03863201435065,17.454847519824366,pusztamiske.html,,Gravel,,,,605670,5.1,610200,198.7,
+HUG-13,13,Püspökmolnári kavicsbánya,47.09275811410389,16.773740519846747,puspokmolnari.html,,Gravel,HUN0070,609950,0.0,609950,0.0,614890,1327.3,609950

@@ -25,6 +25,7 @@ function chitaView(d,focus,{go,repo,pick,list,normalize,query,all,box}){
    first.map(t=>article(esc(t.plan_title),t.dates+' · Ф '+t.fond+' / '+t.inventory+' / '+t.case+' · '+esc(t.note),link(t.url,'Chita catalogue · row '+t.row))).join('')+
    '<small>Ontoev tied 3/56 to pit 18. Buk-4 contains bismuthinite, which also occurs elsewhere. No link from either plan to the modern vein quartz.</small>'+
    '<nav>'+go('map/KUK-1','Bukuka on globe')+jump('258')+go('druk/archive','Mine files and closure')+route('growth','Compare stages')+'</nav>'+
+   '<details><summary>Which Sherlovogorsk archive?</summary><p>Р-1908 inventory 2 describes technical projects and reports. Its public counter returns zero items. The physical holdings remain open. Р-254 has 21 personnel inventories. Р-2348 concerns the Bukuka settlement council.</p>'+link(repo+'Matra-archive.csv','Three archive checks')+'</details>'+
    bukuka80()+'<h3>Where to look next</h3>'+clips(d.notes.slice(0,4))+papers(d.events.filter(r=>r.category==='archive'&&r.deposit==='Bukuka'))+
    '<details><summary>Five catalogues · 10,227 rows checked</summary>'+rows(d.archive.map(v=>['Ф '+v.fond,v.entries+' rows · '+v.mining_leads+' keyword leads']))+
    '25 title hits for Букук. Fourteen related files, two spelling variants and nine land or settlement matches kept out. '+
