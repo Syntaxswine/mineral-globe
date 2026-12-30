@@ -1952,6 +1952,11 @@ IGN-2480854378,Carrière · SAINT-PIERRE,Réunion,RE,55.4369169,-21.3227576,,no 
 IGN-2494351571,Mine des Sarts,France,FR,-1.693426,46.4448356,,no interior match,
 IGN-2500239059,Carrière · —,Réunion,RE,55.4205288,-21.3055312,,no interior match,
 GL-9,Amitsoq · historic mine,Greenland,GL,-45.1263,60.285,,no interior match,
+ADR-2911,Mener Vell,Andorra,AD,1.61028,42.618942,FR,different label,FR / FXX / France
+ADR-2912,Collada dels Meners,Andorra,AD,1.605616,42.621701,FR,different label,FR / FXX / France
+ADR-2913,Mener nou,Andorra,AD,1.60354,42.622048,FR,different label,FR / FXX / France
+CTE-1,Cal Cotet · lloser vell,Spain,ES,1.458777,42.434962,AD,different label,AD / AND / Andorra
+CTE-2,Cal Cotet · lloser nou,Spain,ES,1.461807,42.435436,AD,different label,AD / AND / Andorra
 LUX-110,Heselbierg,Luxembourg,LU,6.492923,49.738182,DE,different label,DE / DEU / Germany
 LUX-197,Janschleid,Luxembourg,LU,6.113987,50.112183,DE,different label,DE / DEU / Germany
 LUX-810,Hein,Luxembourg,LU,6.361773,49.509099,DE,different label,DE / DEU / Germany

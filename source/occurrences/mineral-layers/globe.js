@@ -41,7 +41,7 @@ function dropOverlay(){
 }
 const route='#mineral-layers';
 const routes=new Map([[route,''],[route+'/compare','compare'],
-  [route+'/overprint','L06'],[route+'/overprint/Butte','Butte'],...opCases.map(c=>[route+'/overprint/'+c.tag,c.tag]),
+  [route+'/overprint','L06'],[route+'/overprint/Butte','Butte'],[route+'/overprint/Salau','Salau'],...opCases.map(c=>[route+'/overprint/'+c.tag,c.tag]),
   ...['alignments','missed','equal','blacksburg','unseen','smart','shortlist'].map(k=>[route+'/'+k,k]),[route+'/hendrickson','10308009'],
   [route+'/jumper-golden-rule','10077899']]);
 function close(keepRoute){

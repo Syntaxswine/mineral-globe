@@ -319,6 +319,8 @@ def generate():
     tanzania_sites.register(put,links)
     import minex
     minex.register(put,links,mine_surveys.table)
+    import pyrenees
+    pyrenees.register(put,links,mine_surveys.table)
     import reef_sites
     reef_sites.register(put,links)
     import lux_sites

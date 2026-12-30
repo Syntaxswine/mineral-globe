@@ -1,0 +1,169 @@
+{
+  "galleries": [
+    [
+      "A",
+      "7.35"
+    ],
+    [
+      "B",
+      "15.83"
+    ],
+    [
+      "C",
+      "3.24"
+    ],
+    [
+      "D",
+      "25.37"
+    ],
+    [
+      "E",
+      "20.85"
+    ],
+    [
+      "F",
+      "24.28"
+    ],
+    [
+      "G",
+      "27.30"
+    ],
+    [
+      "H",
+      "18.48"
+    ]
+  ],
+  "gases": [
+    [
+      "24/24",
+      "centre",
+      [
+        "67.09",
+        "5.80",
+        "25.74",
+        "1.23",
+        "0.158"
+      ],
+      "100.018",
+      ""
+    ],
+    [
+      "20/2",
+      "border",
+      [
+        "80.88",
+        "6.39",
+        "10.25",
+        "0.42",
+        "0.063"
+      ],
+      "98.003",
+      "Sum 98.003 mol %. Check the scan. Pressure estimate flagged in the paper."
+    ],
+    [
+      "25/3",
+      "border",
+      [
+        "16.1",
+        "64.3",
+        "9.90",
+        null,
+        "0.0000"
+      ],
+      null,
+      "Probable decrepitation. Exclude from pressure interpretation."
+    ],
+    [
+      "24/10",
+      "centre",
+      [
+        "56.22",
+        "29.1",
+        "11.38",
+        "3.23",
+        "0.079"
+      ],
+      "100.009",
+      ""
+    ],
+    [
+      "25/5",
+      "border",
+      [
+        "52.55",
+        null,
+        null,
+        "3.3",
+        "0.0000"
+      ],
+      null,
+      "CO2 and CH4 cells damaged. Water spread unreadable."
+    ],
+    [
+      "28/4",
+      "centre",
+      [
+        "55.27",
+        "39.7",
+        null,
+        "2.1",
+        null
+      ],
+      null,
+      "CH4 and H2S cells damaged."
+    ]
+  ],
+  "salau": [
+    [
+      "SLA-1",
+      "Carreau 1230",
+      0.0
+    ],
+    [
+      "MPY1449",
+      "Geosite",
+      790.2
+    ],
+    [
+      "10021630",
+      "Salau Mine",
+      3017.4
+    ],
+    [
+      "10257219",
+      "Anglade Salau",
+      25992.5
+    ]
+  ],
+  "buk": [
+    [
+      "13",
+      "primary",
+      "VL",
+      "340–350",
+      "9,2–10,5"
+    ],
+    [
+      "14",
+      "primary",
+      "VLC",
+      "340–350",
+      "н.о."
+    ],
+    [
+      "15",
+      "pseudosecondary",
+      "VL",
+      "205–245",
+      "5–6,5"
+    ]
+  ],
+  "thermal": "https://doi.org/10.2113/gsecongeo.84.5.1172",
+  "text": "https://www.researchgate.net/publication/247863316_The_scheelite_skan_deposit_of_Salau_Ariege_French_Pyrenees",
+  "fig": "https://www.fundaciomarcelchevalier.org/patrimoni/articles.html?download=28%3Ala-mina-de-llorts-antecedents-historics-i-caracteristiques-geologiques#page=20",
+  "earlier": "https://nedradv.ru/nedradv/ru/find_aucc?obj=a92f529c3962cda8dcd124919ca39bd5",
+  "later": "https://nedradv.ru/nedradv/ru/find_aucc?obj=5f00c4b977d475cc3bd2955194dcc8cf",
+  "llorts": "https://www.govern.ad/ca/l/4671772",
+  "dreal": "https://www.systext.org/sites/all/documents/bibliographie_APM/Salau/2016_Note_DREAL-Occitanie_Salau-Inventaire-Patrimoine-Geologique.pdf#page=1",
+  "growth": "https://doi.org/10.1051/bsgf/2020044"
+}

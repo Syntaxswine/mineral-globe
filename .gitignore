@@ -764,6 +764,12 @@
 !/source/occurrences/check_butte.py
 !/Vugg-MinEx-*.csv
 !/Vugg-MinEx.md
+!/source/occurrences/pyrenees.py
+!/source/occurrences/pyrenees.js
+!/source/occurrences/check_pyrenees.py
+!/Vugg-Pyrenees.md
+!/Vugg-Pyrenees.json
+!/Vugg-Pyrenees-*.csv
 !/Vugg-Butte.json
 !/Vugg-Butte.md
 !/Vugg-Butte-*.csv

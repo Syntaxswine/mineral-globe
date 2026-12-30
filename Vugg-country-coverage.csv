@@ -3,7 +3,7 @@ AF,Afghanistan,Afghanistan,201,0,AFG 91 · SWA 75 · WQC 19 · MRDS 9 · GCO 6 �
 AL,Albania,Albania,47,0,MRDS 25 · EUR 22,Multiple inventories,country-list,47,11,15,0,11
 DZ,Algeria,Algeria,160,0,MRDS 87 · AFR 57 · MXA 7 · GIO 6 · PH 3,Multiple inventories,country-list,155,48,50,5,43
 AS,American Samoa,American Samoa,1,0,ASQ 1,Single inventory,country-list,1,0,0,0,0
-AD,Andorra,Andorra,1,1,GAZ 1,Single inventory,country-list,1,0,0,0,0
+AD,Andorra,Andorra,24,1,ADR 23 · GAZ 1,Multiple inventories,country-list,23,0,0,0,0
 AO,Angola,Angola,38,0,MXA 18 · AFR 8 · DIA 5 · MRDS 5 · PH 1 · GIO 1,Multiple inventories,country-list,38,26,26,4,22
 AI,Anguilla,Anguilla,1,0,ISP 1,Single inventory,country-list,1,0,0,0,0
 AQ,Antarctica,Antarctica,11,0,AQP 11,Single inventory,country-list,10,0,0,0,0
@@ -74,7 +74,7 @@ FK,Falkland Islands (Malvinas),Falkland Islands (Malvinas),6,0,FKQ 6,Single inve
 FO,Faroe Islands,Faroe Islands,31,31,FOQ 31,Single inventory,country-list,20,0,0,0,0
 FJ,Fiji,Fiji,10,0,IPP 5 · ASI 2 · PAC 1 · FJP 1 · MRDS 1,Multiple inventories,country-list,10,5,7,2,3
 FI,Finland,Finland,298,0,GTK 211 · MRDS 61 · EUR 21 · WU 4 · PH 1,Multiple inventories,country-list,291,26,44,0,26
-FR,France,France,8510,6722,IGN 5334 · ICPE 2078 · FGE 349 · BFC 274 · MRDS 242 · BRE 211 · EUR 16 · PH 4 · WQC 2,Multiple inventories,country-list,8363,108,111,0,108
+FR,France,France,8511,6722,IGN 5334 · ICPE 2078 · FGE 349 · BFC 274 · MRDS 242 · BRE 211 · EUR 16 · PH 4 · WQC 2 · SLA 1,Multiple inventories,country-list,8367,108,111,0,108
 GF,French Guiana,French Guiana,94,88,IGN 91 · LMF 3,Multiple inventories,country-list,174,6,6,0,6
 PF,French Polynesia,French Polynesia,1,0,PH 1,Single inventory,country-list,1,0,0,0,0
 TF,French Southern Territories,French Southern Territories,2,0,TFA 2,Single inventory,country-list,0,0,0,0,0
@@ -207,7 +207,7 @@ SO,Somalia,Somalia,8,0,MRDS 5 · AFR 3,Multiple inventories,country-list,2,12,17
 ZA,South Africa,South Africa,1450,2,MRDS 447 · MXA 313 · ZAC 223 · AFR 189 · GCO 115 · WU 80 · DIA 47 · ZAD 16 · GIO 12 · PH 8,Multiple inventories,country-list,1447,174,304,63,111
 GS,South Georgia and the South Sandwich Islands,,0,0,,No rows,country-list,0,0,0,0,0
 SS,South Sudan,South Sudan,2,0,AFR 1 · MXA 1,Multiple inventories,country-list,2,1,1,0,1
-ES,Spain,Spain,18400,99,ES 16789 · CVC 1434 · MRDS 112 · EUR 44 · GCO 15 · PH 3 · WU 2 · GIO 1,Multiple inventories,country-list,18311,28,36,0,28
+ES,Spain,Spain,18402,99,ES 16789 · CVC 1434 · MRDS 112 · EUR 44 · GCO 15 · PH 3 · WU 2 · CTE 2 · GIO 1,Multiple inventories,country-list,18311,28,36,0,28
 LK,Sri Lanka,Sri Lanka,35,0,IPP 15 · MRDS 13 · ASI 5 · QIN 2,Multiple inventories,country-list,32,23,28,3,20
 SD,Sudan,Sudan,63,0,MXA 37 · AFR 17 · MRDS 8 · GIO 1,Multiple inventories,country-list,63,24,24,0,24
 SR,Suriname,Suriname,44,0,MRDS 30 · LMF 8 · LAC 3 · WU 2 · DIA 1,Multiple inventories,country-list,42,7,9,0,7

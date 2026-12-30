@@ -116,16 +116,53 @@ function opButte(){
     '<div class="opNote"><b>What would decide it?</b><p>Trace one named vein at comparable depth through a single host. Identify crosscutting quartz generations before selecting primary inclusions in each.</p>'+
     opLink(opRoot+'Vugg-Butte.md','Plans, samples and calculation')+'</div><button id="opMine">Open Silver King on globe</button>';
 }
+function opSalau(){
+  const s=pyreneesStudy;
+  const toggle=(key,label,on)=>'<button id="'+key+'" aria-pressed="'+on+'">'+label+'</button>';
+  return '<div class="opNote"><small>SEPARATE FIELD CHECK · SALAU, FRENCH PYRENEES</small>'+
+    '<h3>What puts this cement second?</h3><p>A crystal must break before another mineral can fill the gaps. Compare two examples from polished sections.</p></div>'+
+    '<div class="seg opSpecimen">'+toggle('opSc','6c · Scheelite',true)+toggle('opAs','6d · Arsenopyrite',false)+'</div>'+
+    '<div id="opRelation" aria-live="polite"></div>'+
+    '<small>Conceptual section · colours distinguish roles. Shapes, proportions and spacing are illustrative.</small>'+
+    opLink(s.growth,'Poitrenaud et al. · figures 3, 5 and 6')+' · '+opLink(opRoot+'Vugg-Pyrenees-evidence.csv','Caption evidence')+
+    '<h3>Can the fluids date that break?</h3><p>Two centre readings from quartz along the F1 fault at Véronique, level 1230 have opposite CO₂ and CH₄ proportions. The paper gives no measured link from either inclusion to these contacts.</p>'+
+    '<div class="opTable"><table><thead><tr><th>Reading</th><th>CO₂</th><th>CH₄</th><th>Sum · 5 species</th></tr></thead><tbody>'+
+    s.gases.filter(a=>a[1]==='centre'&&a[3]).map(([id,,v,t])=>'<tr>'+[id,v[1],v[2],t].map(a=>'<td>'+esc(a)+'</td>').join('')+'</tr>').join('')+
+    '</tbody></table></div><p>Mol % · provisional text transcription. Five cells across the full six readings are unreadable. '+opLink(s.thermal,'Table 5, p. 1202')+'</p>'+
+    '<div class="opNote"><b>What would decide it?</b><p>Find quartz growth zones visibly cut by the breccia and quartz sealing it. Compare primary inclusions in each zone and check for later fracture trails. Verify the original analytical sheet first.</p>'+
+    opLink(opRoot+'Vugg-Pyrenees.md','Locations, uncertainty and next sources')+'</div>'+
+    '<button id="opMine">Salau · compare all six readings</button>';
+}
+function opContact(arsenic){
+  $('opAs').setAttribute('aria-pressed',String(arsenic));
+  $('opSc').setAttribute('aria-pressed',String(!arsenic));
+  const early=arsenic?'Arsenopyrite':'Coarse scheelite';
+  const late=arsenic?'Chalcopyrite and pyrrhotite':'Pyrrhotite';
+  $('opRelation').innerHTML='<svg viewBox="0 0 360 111" role="img" aria-label="'+early+' fragments surrounded by '+late+' cement">'+
+    '<rect x="1" y="4" width="358" height="104" rx="9" fill="#c7804e"/>'+
+    '<g fill="#103845" stroke="#91eadf" stroke-width="2">'+
+    (arsenic?'<path d="M11 71L76 13 66 41 88 65 36 85Z"/><path d="M93 13L137 39 98 59 79 38Z"/>'+
+      '<path d="M66 93L129 59 146 81 99 99Z"/><path d="M149 47L199 14 214 41 170 70Z"/>'+
+      '<path d="M184 79L221 52 238 74 210 97Z"/><path d="M216 13L276 43 250 66Z"/>'+
+      '<path d="M255 85L289 44 313 55 294 96Z"/><path d="M289 35L323 12 347 51Z"/><path d="M310 96L326 60 346 67Z"/>':
+    '<path d="M13 33L60 14 111 19 90 57 50 62 16 51Z"/>'+
+    '<path d="M20 64L48 73 89 69 99 93 30 98Z"/><path d="M128 21L164 12 210 28 169 50 107 58Z"/>'+
+    '<path d="M103 71L154 62 178 70 162 98 117 95Z"/><path d="M181 56L226 26 245 42 242 91 181 98 193 72Z"/>'+
+    '<path d="M253 15L307 14 346 33 320 57 268 52Z"/><path d="M259 64L321 68 346 50 342 95 274 99Z"/>')+'</g></svg>'+
+    '<div class="opKey"><b>'+early+' fragments</b> → <strong>'+late+' cement</strong></div><p>'+
+    (arsenic?'The enclosed fragments predate both sulfides. This caption leaves the order between the two cements open.':
+      'Coarse scheelite broke before this pyrrhotite filled the gaps. Other pyrrhotite in the deposit may belong to a different generation.')+'</p>';
+}
 function overprint(tag='L06',mode=0,km=5,only=false){
-  const study=tag==='Butte';
+  const salau=tag==='Salau',study=tag==='Butte'||salau;
   const pairs=r=>r.trials[km][mode];
   const available=opCases.filter(r=>pairs(r).length);
   if(!available.length)only=false;
   const cases=only?available:opCases;
   const c=cases.find(t=>t.tag===tag)||cases[0];
   const option=(value,label,active)=>'<option value="'+value+'"'+(active?' selected':'')+'>'+esc(label)+'</option>';
-  openDialog('Overprint study','<div id="opStudy"><div class="seg"><button id="opScreen" aria-pressed="'+!study+'">54 candidates</button><button id="opStages" aria-pressed="'+study+'">Butte · growth &amp; fluids</button></div>'+
-    (study?opButte():'<p>Where do comparable lists differ by one mineral? Compare distinct positions in the same source. Each can be used once per case.</p>'+
+  openDialog('Overprint study','<div id="opStudy"><div class="seg"><button id="opScreen" aria-pressed="'+!study+'">54 candidates</button><button id="opStages" aria-pressed="'+(study&&!salau)+'">Butte · growth &amp; fluids</button><button id="opSalau" aria-pressed="'+salau+'">Salau · textures</button></div>'+
+    (salau?opSalau():study?opButte():'<p>Where do comparable lists differ by one mineral? Compare distinct positions in the same source. Each can be used once per case.</p>'+
     '<div class="opControls"><label>Compare<select id="opMode">'+opModes.map((m,i)=>option(i,m,i===mode)).join('')+'</select></label>'+
     '<label>Within<select id="opKm">'+[1,2,5].map(n=>option(n,n+' km',n===km)).join('')+'</select></label></div>'+
     '<small>'+opRules[mode]+'</small><div class="row spread"><strong id="opCount">'+available.length+' of 54 cases · '+available.reduce((s,v)=>s+pairs(v).length,0)+' pairs</strong>'+
@@ -133,9 +170,15 @@ function overprint(tag='L06',mode=0,km=5,only=false){
     '<div class="opPicker"><button id="opPrev" aria-label="Previous case">‹</button><select id="opCase" aria-label="Candidate">'+cases.map(v=>option(v.tag,v.tag+' · '+v.mineral+' · '+opGuide(v).place+(pairs(v).length?' ('+pairs(v).length+')':''),c===v)).join('')+'</select><button id="opNext" aria-label="Next case">›</button></div>'+
     opStudy(c,pairs(c))+'<button id="opCsv">Save 54 cases at these settings</button>')+'</div>');
   $('opStages').onclick=()=>overprint('Butte',mode,km,only);
+  $('opSalau').onclick=()=>overprint('Salau',mode,km,only);
   $('opScreen').onclick=()=>overprint(opLast,mode,km,only);
   if(study){
-    $('opMine').onclick=()=>{dialog.close();host.mine('10014477');};
+    if(salau){
+      opContact(false);
+      $('opAs').onclick=()=>opContact(true);
+      $('opSc').onclick=()=>opContact(false);
+    }
+    $('opMine').onclick=()=>{dialog.close();host.mine(salau?'SLA-1':'10014477');};
     return;
   }
   opLast=c.tag;

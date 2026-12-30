@@ -4,6 +4,10 @@
 
 A later event can cut, dissolve or replace an earlier mineral assemblage. Two lists that differ by a single name can suggest where to look. To show which came first, look for a crosscutting vein, a replacement texture, an overgrowth or an independently dated generation. **None of the 54 alignments currently establishes the extent of an overprint.** Two of the most informative examples come from places where a catalogue left something out.
 
+## Salau · a comparison outside the 54 cases
+
+[Compare two sections](https://syntaxswine.github.io/mineral-globe/#mineral-layers/overprint/Salau) from Salau. Pyrrhotite cement surrounds fragments of coarse scheelite in one. Arsenopyrite fragments predate two sulfides in the other. The textures establish a local sequence. [Six quartz inclusion readings](Vugg-Pyrenees.md#salau) from Véronique level 1230 lack a link to either contact, so they cannot identify the fluid involved in either break. These field examples leave the screen and its denominator unchanged.
+
 ## Iveland · what the photographs add
 
 In [Landås 1, entry 41](https://njg.geologi.no/images/NJG_articles/NGT_14_3_4_211-311.pdf#page=17), Harald Bjørlykke (1935) describes a younger cleavelandite–quartz dike cutting the older microcline–quartz pegmatite. The [list continues on printed p. 228](https://njg.geologi.no/images/NJG_articles/NGT_14_3_4_211-311.pdf#page=18). [Figure 11](https://njg.geologi.no/images/NJG_articles/NGT_14_3_4_211-311.pdf#page=40) shows etched beryl partly replaced by cleavelandite and a garnet the author calls spessartite. At [Skripeland 1, Figure 12](https://njg.geologi.no/images/NJG_articles/NGT_14_3_4_211-311.pdf#page=41), part of a beryl crystal's interior is replaced by cleavelandite while the exterior is preserved. Those are local observations of order. The author's explanation on p. 251 attributes the replacement to later fluid activity.

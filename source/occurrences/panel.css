@@ -1,3 +1,17 @@
+.pyr{margin:14px 0;padding:12px;border:1px solid #2a4b57;border-radius:12px;background:#0d222d;color:#d4e4eb;font-size:13px;line-height:1.5;overflow-wrap:anywhere}
+.pyr b{font-size:inherit;letter-spacing:normal}
+.pyr .pyrLead{color:#88ecda;font-size:14px}
+.pyr small{display:block;font-size:12px;line-height:1.5}
+.pyr details{border-top:1px solid #294653;margin:8px 0}
+.pyr summary{padding:9px 0 4px;cursor:pointer;color:#a0f4e4;font-weight:600;line-height:1.45}
+.pyr summary:hover,.pyr summary:focus-visible{color:#fff}
+.pyr .mineAction{display:block;font-size:12px;max-width:100%;margin:8px 0;height:auto;min-height:34px;padding:7px;white-space:normal}
+.pyr .pyrBar,.pyr .pyrValues{display:grid;grid-template-columns:34px minmax(0,1fr) 42px;gap:5px;align-items:center;font-variant-numeric:tabular-nums;font-size:12px;line-height:1.8}
+.pyr .pyrBar i{transform:none;border:0;margin:0;height:7px;background:#62dec8;border-radius:0 4px 4px 0}
+.pyr .pyrBar span:last-child,.pyr .pyrValues b{text-align:right}
+.pyr .drain i{background:#ffc574}
+.pyr .pyrValues{grid-template-columns:auto 1fr;gap:2px;margin-bottom:8px}
+.pyr .pyrCompare{margin-top:9px}
 #shBook .lvPlan{margin:12px 0;background:#09212a;padding:6px;border-radius:7px}
 #shBook .lvPlan svg{width:100%;max-width:480px;height:auto;display:block;stroke:none;fill:none;font-size:12px;margin:auto}
 #shBook .lvPlan figcaption{font-size:12px;color:#bdd2d6;padding:4px}

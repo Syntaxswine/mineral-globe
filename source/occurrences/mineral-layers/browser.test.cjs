@@ -186,13 +186,23 @@ async function check(browser){
       assert.equal(await host.locator('.opDeltas>div').count(),13);
       assert.equal(await host.locator('.opTable tbody tr').count(),6);
       await snap('overprint-butte');
+      await click('#opSalau');
+      assert.match(await ui('#opRelation').innerText(),/Coarse scheelite/);
+      await click('#opAs');
+      assert.match(await ui('#opRelation').innerText(),/Arsenopyrite fragments/);
+      assert.equal(await host.locator('.opTable tbody tr').count(),2);
+      await snap('overprint-salau');
+      await page.setViewportSize({width:360,height:800});
+      await click('#opSc');
+      assert.ok(await ui('#opStudy').evaluate(el=>el.scrollWidth<=el.clientWidth+1));
+      await snap('overprint-salau-phone');
       await click('#opScreen');
       await page.setViewportSize({width:360,height:800});
       await snap('overprint-phone');
       assert.ok(await ui('#content').evaluate(el=>el.scrollWidth<=el.clientWidth+1));
       await page.setViewportSize({width:1440,height:900});
       await click('#close');
-      console.log('Checked every overprint case, nine trials, evidence CSV, map replay and Butte.');
+      console.log('Checked every overprint case, nine trials, evidence CSV, map replay, Butte and Salau.');
       if(process.env.LAYERS_OVERPRINT_ONLY==='1'){
         await click('#exit');
         await page.goto(url.href+'#mineral-layers/overprint/L13');

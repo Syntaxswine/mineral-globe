@@ -1,3 +1,9 @@
+#opRelation svg{display:block;width:min(100%,480px);height:auto;margin:12px auto}
+#opRelation .opKey{text-align:center;color:#91eadf;font-size:13px}
+ #opStudy #opRelation .opKey b{color:#91eadf}
+#opRelation strong{color:#ffbb87}
+#opStudy .opSpecimen{display:flex;flex-wrap:wrap;gap:6px}
+#opStudy .opSpecimen button{flex:1 1 auto}
 #opStart{width:100%;margin-top:9px;background:#30281e;border-color:#715537;color:#ffce93;justify-content:space-between;min-height:34px}
 #opStart span{font-size:12px}
 #dialog:has(#opStudy){width:min(738px,95vw);max-height:92dvh}

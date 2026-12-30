@@ -1,0 +1,5 @@
+﻿id,name,locator,x,y,crs,lon,lat,from_yard_m,meaning,url
+SLA-1,Carreau 1230,BRGM PDF 22,506867,1749349,EPSG:27572,1.201779,42.741479,0.0,Surface survey reference,https://www.systext.org/sites/all/documents/bibliographie_APM/Salau/2011_RP_BRGM-INERIS_Salau-Etude-Sanitaire-Preliminaire-IEM.pdf#page=22
+MPY1449,Geosite,DREAL PDF 1,506110,1749116,EPSG:27572,1.192598,42.739288,790.2,L2E interpreted conditionally · RGS93 also printed,https://www.systext.org/sites/all/documents/bibliographie_APM/Salau/2016_Note_DREAL-Occitanie_Salau-Inventaire-Patrimoine-Geologique.pdf#page=1
+10021630,Salau Mine,mrds.csv · row 21230 including header,1.18526,42.76576,WGS84 assumption,1.18526,42.76576,3017.4,Historical position · Société Minière d’Anglade,https://mrdata.usgs.gov/mrds/show-mrds.php?dep_id=10021630
+10257219,Anglade Salau,mrds.csv · row 250763 including header,1.50195,42.66575,WGS84 assumption,1.50195,42.66575,25992.5,Historical position · Société Minière d’Anglade,https://mrdata.usgs.gov/mrds/show-mrds.php?dep_id=10257219

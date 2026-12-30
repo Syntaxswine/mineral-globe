@@ -179,7 +179,7 @@ const mineResearch=(()=>{
    '<div class="mineActions">'+button('kukMap','Show study area')+link(m.url,'Mining p. 37')+link(m.map_url,'Fig. 1')+'</div>'+
    data.neaStudies.filter(t=>t.site===code&&t.key.startsWith('growth-')).map(t=>
     '<article><strong>'+esc(t.material)+'</strong><p>'+esc(t.evidence)+'</p><small>'+esc(t.limit)+'</small>'+link(t.url,t.locator)+'</article>').join('')+
-   overlaps(data,m)+(sample?'<h3>Pit 18 · sample link unresolved</h3><p>Ontoev ties bismuthinite sample <b>3/56</b> to pit 18. Buk-4 has bismuthinite too, but its fluids were measured in vein quartz. The 1964 account describes stockwork stringers. Neither mineral nor deposit fixes the location.</p>'+
+   overlaps(data,m)+(sample?pyreneesCard('KUK-1'): '')+(sample?'<h3>Pit 18 · sample link unresolved</h3><p>Ontoev ties bismuthinite sample <b>3/56</b> to pit 18. Buk-4 has bismuthinite too, but its fluids were measured in vein quartz. The 1964 account describes stockwork stringers. Neither mineral nor deposit fixes the location.</p>'+
     link('#registers/chita','1913 and 1915 plans · technical projects Р-1908')+footprintView.lake(data)+district(data)+
     '<details id="bukukaSurvey"><summary>2003 survey · Soviet and later sources</summary>'+
     '<p>The M-50-26 deposit entry places the field at 51°11′ N, 116°37′ E. That is about 4.5 km from the centre of the 2019 study box. Neither point identifies a pit.</p>'+

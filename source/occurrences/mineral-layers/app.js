@@ -421,7 +421,7 @@ function setup(){
     const b=dialog.getBoundingClientRect();
     if(e.clientX<b.left||e.clientX>b.right||e.clientY<b.top||e.clientY>b.bottom)dialog.close();
   }};
-  if(landing==='Butte'||opCases.some(c=>c.tag===landing)){
+  if(landing==='Butte'||landing==='Salau'||opCases.some(c=>c.tag===landing)){
     const first=landing;landing=null;run();overprint(first);
   }else if(['alignments','missed','equal','blacksburg','unseen','smart','shortlist'].includes(landing)){
     const route=landing;landing=null;run();alignBrowser(route);
