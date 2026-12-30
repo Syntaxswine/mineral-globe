@@ -1,0 +1,23 @@
+﻿row,locality,sample,latitude_N,longitude_W,host,Pb206,Pb207,Pb208,ys,comparison,basis,url
+1,South Pit,7860-1,58 18 30,134 21,GN,19.572,15.687,38.898,1045,Sample spelling conflict,Indexed text only · USGS OFR 87-259 Table 6 · Juneau,https://pubs.usgs.gov/of/1987/0259/report.pdf#page=30
+2,South Pit,AJSP-3,58 18 30,134 21,GN,19.539,15.655,38.775,1086,Latitude differs,Indexed text only · USGS OFR 87-259 Table 6 · Juneau,https://pubs.usgs.gov/of/1987/0259/report.pdf#page=30
+3,South Pit,AJ-3759,58 18 30,134 21,GN,19.544,15.646,38.724,1082,Sample and ratios agree,Indexed text only · USGS OFR 87-259 Table 6 · Juneau,https://pubs.usgs.gov/of/1987/0259/report.pdf#page=30
+4,"Level 4, 400 Stope",AJ-3756,58 18 30,134 21,GN,19.558,15.662,38.819,1081,Sample and ratios agree,Indexed text only · USGS OFR 87-259 Table 6 · Juneau,https://pubs.usgs.gov/of/1987/0259/report.pdf#page=30
+5,"Level 4, 400 Stope",AJ-3757,58 18 30,134 21,GN,—,—,—,,No ratios in indexed row,Indexed text only · USGS OFR 87-259 Table 6 · Juneau,https://pubs.usgs.gov/of/1987/0259/report.pdf#page=30
+6,"Level 4, 400 Stope",AJ-3758,58 18 30,134 21,GN,—,—,—,,No ratios in indexed row,Indexed text only · USGS OFR 87-259 Table 6 · Juneau,https://pubs.usgs.gov/of/1987/0259/report.pdf#page=30
+7,L-6 Silver Bow fault,AJ-3851,58 18 30,134 21,GN,—,—,—,,No ratios in indexed row,Indexed text only · USGS OFR 87-259 Table 6 · Juneau,https://pubs.usgs.gov/of/1987/0259/report.pdf#page=30
+8,"Level 6, 91 Winze",AJ-3852,58 18 30,134 21,GN,—,—,—,,No ratios in indexed row,Indexed text only · USGS OFR 87-259 Table 6 · Juneau,https://pubs.usgs.gov/of/1987/0259/report.pdf#page=30
+9,"Level 6, 800 Stope",AJ-3853,58 18 30,134 21,GN,—,—,—,,No ratios in indexed row,Indexed text only · USGS OFR 87-259 Table 6 · Juneau,https://pubs.usgs.gov/of/1987/0259/report.pdf#page=30
+10,"Level 7, 800 Stope",AJ-3898,58 18 30,134 21,GN,—,—,—,,No ratios in indexed row,Indexed text only · USGS OFR 87-259 Table 6 · Juneau,https://pubs.usgs.gov/of/1987/0259/report.pdf#page=30
+11,"Level 7, 830 Stope",AJ-3847,58 18 30,134 21,GN,—,—,—,,No ratios in indexed row,Indexed text only · USGS OFR 87-259 Table 6 · Juneau,https://pubs.usgs.gov/of/1987/0259/report.pdf#page=30
+12,"Level 8, 53 Winze",AJ-3845,58 18 30,134 21,GN,19.553,15.674,38.820,1084,Sample and ratios agree,Indexed text only · USGS OFR 87-259 Table 6 · Juneau,https://pubs.usgs.gov/of/1987/0259/report.pdf#page=30
+13,"Level 8, 1000 Stope",AJ-3846,58 18 30,134 21,GN,19.553,15.676,38.845,1085,Sample and ratios agree,Indexed text only · USGS OFR 87-259 Table 6 · Juneau,https://pubs.usgs.gov/of/1987/0259/report.pdf#page=30
+14,"Level 9, 1010 Stope",AJ-3844,58 18 30,134 21,GN,19.578,15.685,38.862,1083,Sample and ratios agree,Indexed text only · USGS OFR 87-259 Table 6 · Juneau,https://pubs.usgs.gov/of/1987/0259/report.pdf#page=30
+15,Ascension,I-3763,58 16 52,134 18 38,GN,19.513,15.667,38.854,1089,Sample and ratios agree,Indexed text only · USGS OFR 87-259 Table 6 · Juneau,https://pubs.usgs.gov/of/1987/0259/report.pdf#page=30
+16,Ascension,I-3764,58 16 52,134 18 38,GN,—,—,—,,No ratios in indexed row,Indexed text only · USGS OFR 87-259 Table 6 · Juneau,https://pubs.usgs.gov/of/1987/0259/report.pdf#page=30
+17,Ground Hog,GH-3671,58 15,134 20,GN,19.545,15.663,38.796,1087,Sample and ratios agree,Indexed text only · USGS OFR 87-259 Table 6 · Juneau,https://pubs.usgs.gov/of/1987/0259/report.pdf#page=30
+18,Ground Hog,GH-3672,58 15,134 20,GN,—,—,—,,No ratios in indexed row,Indexed text only · USGS OFR 87-259 Table 6 · Juneau,https://pubs.usgs.gov/of/1987/0259/report.pdf#page=30
+19,Reagan,R-3766,58 16 30,134 16 50,GN,—,—,—,,No ratios in indexed row,Indexed text only · USGS OFR 87-259 Table 6 · Juneau,https://pubs.usgs.gov/of/1987/0259/report.pdf#page=30
+20,Perseverance,P-3670,58 18,134 20,GN,19.535,15.650,38.748,1122,Sample and ratios agree,Indexed text only · USGS OFR 87-259 Table 6 · Juneau,https://pubs.usgs.gov/of/1987/0259/report.pdf#page=30
+21,Glacier Mine,GM-3765,58 17 10,134 18 50,GN,—,—,—,,No ratios in indexed row,Indexed text only · USGS OFR 87-259 Table 6 · Juneau,https://pubs.usgs.gov/of/1987/0259/report.pdf#page=30
+22,Tradewell,JA0143R9,58 15 42,134 22 10,"CP, PY",18.554,15.537,38.113,1091,Locality spelling conflict,Indexed text only · USGS OFR 87-259 Table 6 · Juneau,https://pubs.usgs.gov/of/1987/0259/report.pdf#page=30

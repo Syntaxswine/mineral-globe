@@ -1,5 +1,7 @@
 # When does a change on the map mean a later event?
 
+[Can the nearest isotope sample distinguish the two sides?](https://syntaxswine.github.io/mineral-globe/#registers/yukon/pairs/74) For the original Juneau pair, a distance-only rule would assign the same Perseverance galena sample to both sites. [All 54 patterns and 159 comparisons](Vugg-Yukon.md#the-same-measurement-on-both-sides) retain the original list verdicts. Only Juneau has a member within 5 km of the Yukon compilation. Outside the 54, [Keglovic](https://syntaxswine.github.io/mineral-globe/#registers/yukon/events/1) gives a positive example of silicate needles growing over earlier sphalerite.
+
 [Settlingstones and Langdon](https://syntaxswine.github.io/mineral-globe/#registers/langdon/timing/5) add a comparison outside the 54. Pseudomorphs preserve evidence of replacement at Settlingstones. Different minerals along a vein at Langdon leave the order open. [Check the textures and the separate fluid tests](Vugg-Langdon.md).
 
 [Groverake and Frazer’s Hush](https://syntaxswine.github.io/mineral-globe/#registers/fells/events/7) supply a control outside the 54. Late vein material cuts the main fluorite fill at Groverake. Quartz separates some fluorite generations at Frazer’s Hush. Three bulk extracts share the grid cell containing the incline. Their order within those bands remains unknown. [Compare the evidence and the next measurement](Vugg-Fells.md#what-would-discriminate-between-the-stories).

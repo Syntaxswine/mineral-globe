@@ -245,6 +245,8 @@ def generate():
     british=britpits.register(put)
     import langdon
     langdon.register(put,links)
+    import yukon
+    yukon.register(put,links)
     import survey_coasts
     global coasts
     coasts=survey_coasts.register(put)

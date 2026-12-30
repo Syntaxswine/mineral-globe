@@ -1,0 +1,334 @@
+﻿key,sample,location,source,page,field,printed,unit,value,state
+1,1-В,Bukuka · east,Chechel 2018,101,pH,"2,06",pH,2.06,Printed
+1,1-В,Bukuka · east,Chechel 2018,101,Eh,–,mV,,Not measured
+1,1-В,Bukuka · east,Chechel 2018,101,CO2,"722,1",mg/L,722.1,Printed
+1,1-В,Bukuka · east,Chechel 2018,101,HCO3,"12,0",mg/L,12.0,Printed
+1,1-В,Bukuka · east,Chechel 2018,101,SO4,"300,0",mg/L,300.0,Printed
+1,1-В,Bukuka · east,Chechel 2018,101,Cl,"0,8",mg/L,0.8,Printed
+1,1-В,Bukuka · east,Chechel 2018,101,F,"31,5",mg/L,31.5,Printed
+1,1-В,Bukuka · east,Chechel 2018,101,Ca,"36,1",mg/L,36.1,Printed
+1,1-В,Bukuka · east,Chechel 2018,101,Mg,"9,1",mg/L,9.1,Printed
+1,1-В,Bukuka · east,Chechel 2018,101,Na,"1,7",mg/L,1.7,Printed
+1,1-В,Bukuka · east,Chechel 2018,101,K,"0,7",mg/L,0.7,Printed
+1,1-В,Bukuka · east,Chechel 2018,101,total_ions,"510,4",mg/L,510.4,Printed
+1,1-В,Bukuka · east,Chechel 2018,101,Si,"8,6",mg/L,8.6,Printed
+1,1-В,Bukuka · east,Chechel 2018,101,P,"0,069",mg/L,0.069,Printed
+1,1-В,Bukuka · east,Chechel 2018,101,Sr,"0,08",mg/L,0.08,Printed
+1,1-В,Bukuka · east,Chechel 2018,101,Mn,1780,µg/L,1780,Printed
+1,1-В,Bukuka · east,Chechel 2018,101,Fe,75900,µg/L,75900,Printed
+1,1-В,Bukuka · east,Chechel 2018,101,Zn,14510,µg/L,14510,Printed
+1,1-В,Bukuka · east,Chechel 2018,101,Cu,5940,µg/L,5940,Printed
+1,1-В,Bukuka · east,Chechel 2018,101,Pb,"10,7",µg/L,10.7,Printed
+1,1-В,Bukuka · east,Chechel 2018,101,Ni,"170,0",µg/L,170.0,Printed
+1,1-В,Bukuka · east,Chechel 2018,101,Cd,"160,0",µg/L,160.0,Printed
+1,1-В,Bukuka · east,Chechel 2018,101,Co,"70,0",µg/L,70.0,Printed
+1,1-В,Bukuka · east,Chechel 2018,101,Al,26300,µg/L,26300,Printed
+2,1-С,Bukuka · north,Chechel 2018,101,pH,"5,40",pH,5.40,Printed
+2,1-С,Bukuka · north,Chechel 2018,101,Eh,–,mV,,Not measured
+2,1-С,Bukuka · north,Chechel 2018,101,CO2,"17,4",mg/L,17.4,Printed
+2,1-С,Bukuka · north,Chechel 2018,101,HCO3,"3,8",mg/L,3.8,Printed
+2,1-С,Bukuka · north,Chechel 2018,101,SO4,"25,0",mg/L,25.0,Printed
+2,1-С,Bukuka · north,Chechel 2018,101,Cl,"0,4",mg/L,0.4,Printed
+2,1-С,Bukuka · north,Chechel 2018,101,F,"4,35",mg/L,4.35,Printed
+2,1-С,Bukuka · north,Chechel 2018,101,Ca,"6,9",mg/L,6.9,Printed
+2,1-С,Bukuka · north,Chechel 2018,101,Mg,"0,9",mg/L,0.9,Printed
+2,1-С,Bukuka · north,Chechel 2018,101,Na,"0,5",mg/L,0.5,Printed
+2,1-С,Bukuka · north,Chechel 2018,101,K,"1,1",mg/L,1.1,Printed
+2,1-С,Bukuka · north,Chechel 2018,101,total_ions,"38,6",mg/L,38.6,Printed
+2,1-С,Bukuka · north,Chechel 2018,101,Si,"3,0",mg/L,3.0,Printed
+2,1-С,Bukuka · north,Chechel 2018,101,P,"0,065",mg/L,0.065,Printed
+2,1-С,Bukuka · north,Chechel 2018,101,Sr,"0,04",mg/L,0.04,Printed
+2,1-С,Bukuka · north,Chechel 2018,101,Mn,"110,0",µg/L,110.0,Printed
+2,1-С,Bukuka · north,Chechel 2018,101,Fe,"350,0",µg/L,350.0,Printed
+2,1-С,Bukuka · north,Chechel 2018,101,Zn,"180,0",µg/L,180.0,Printed
+2,1-С,Bukuka · north,Chechel 2018,101,Cu,"700,0",µg/L,700.0,Printed
+2,1-С,Bukuka · north,Chechel 2018,101,Pb,"0,15",µg/L,0.15,Printed
+2,1-С,Bukuka · north,Chechel 2018,101,Ni,"6,5",µg/L,6.5,Printed
+2,1-С,Bukuka · north,Chechel 2018,101,Cd,"3,02",µg/L,3.02,Printed
+2,1-С,Bukuka · north,Chechel 2018,101,Co,"1,3",µg/L,1.3,Printed
+2,1-С,Bukuka · north,Chechel 2018,101,Al,1420,µg/L,1420,Printed
+3,2,Spokoyninskoye,Chechel 2018,101,pH,"7,88",pH,7.88,Printed
+3,2,Spokoyninskoye,Chechel 2018,101,Eh,"0,189",mV,0.189,Printed
+3,2,Spokoyninskoye,Chechel 2018,101,CO2,"3,96",mg/L,3.96,Printed
+3,2,Spokoyninskoye,Chechel 2018,101,HCO3,"54,9",mg/L,54.9,Printed
+3,2,Spokoyninskoye,Chechel 2018,101,SO4,"352,0",mg/L,352.0,Printed
+3,2,Spokoyninskoye,Chechel 2018,101,Cl,"2,82",mg/L,2.82,Printed
+3,2,Spokoyninskoye,Chechel 2018,101,F,"3,3",mg/L,3.3,Printed
+3,2,Spokoyninskoye,Chechel 2018,101,Ca,"152,9",mg/L,152.9,Printed
+3,2,Spokoyninskoye,Chechel 2018,101,Mg,"35,8",mg/L,35.8,Printed
+3,2,Spokoyninskoye,Chechel 2018,101,Na,"20,4",mg/L,20.4,Printed
+3,2,Spokoyninskoye,Chechel 2018,101,K,"5,1",mg/L,5.1,Printed
+3,2,Spokoyninskoye,Chechel 2018,101,total_ions,"627,2",mg/L,627.2,Printed
+3,2,Spokoyninskoye,Chechel 2018,101,Si,"5,6",mg/L,5.6,Printed
+3,2,Spokoyninskoye,Chechel 2018,101,P,"0,09",mg/L,0.09,Printed
+3,2,Spokoyninskoye,Chechel 2018,101,Sr,"0,89",mg/L,0.89,Printed
+3,2,Spokoyninskoye,Chechel 2018,101,Mn,1530,µg/L,1530,Printed
+3,2,Spokoyninskoye,Chechel 2018,101,Fe,"46,0",µg/L,46.0,Printed
+3,2,Spokoyninskoye,Chechel 2018,101,Zn,"17,0",µg/L,17.0,Printed
+3,2,Spokoyninskoye,Chechel 2018,101,Cu,"1,0",µg/L,1.0,Printed
+3,2,Spokoyninskoye,Chechel 2018,101,Pb,"0,92",µg/L,0.92,Printed
+3,2,Spokoyninskoye,Chechel 2018,101,Ni,"51,0",µg/L,51.0,Printed
+3,2,Spokoyninskoye,Chechel 2018,101,Cd,9000,µg/L,9000,Printed
+3,2,Spokoyninskoye,Chechel 2018,101,Co,"24,0",µg/L,24.0,Printed
+3,2,Spokoyninskoye,Chechel 2018,101,Al,"250,0",µg/L,250.0,Printed
+4,3,Bom-Gorkhon,Chechel 2018,101,pH,"5,3",pH,5.3,Printed
+4,3,Bom-Gorkhon,Chechel 2018,101,Eh,"0,289",mV,0.289,Printed
+4,3,Bom-Gorkhon,Chechel 2018,101,CO2,"23,8",mg/L,23.8,Printed
+4,3,Bom-Gorkhon,Chechel 2018,101,HCO3,"3,05",mg/L,3.05,Printed
+4,3,Bom-Gorkhon,Chechel 2018,101,SO4,"44,6",mg/L,44.6,Printed
+4,3,Bom-Gorkhon,Chechel 2018,101,Cl,"1,3",mg/L,1.3,Printed
+4,3,Bom-Gorkhon,Chechel 2018,101,F,"0,2",mg/L,0.2,Printed
+4,3,Bom-Gorkhon,Chechel 2018,101,Ca,"17,8",mg/L,17.8,Printed
+4,3,Bom-Gorkhon,Chechel 2018,101,Mg,"2,5",mg/L,2.5,Printed
+4,3,Bom-Gorkhon,Chechel 2018,101,Na,"1,6",mg/L,1.6,Printed
+4,3,Bom-Gorkhon,Chechel 2018,101,K,"3,13",mg/L,3.13,Printed
+4,3,Bom-Gorkhon,Chechel 2018,101,total_ions,"74,1",mg/L,74.1,Printed
+4,3,Bom-Gorkhon,Chechel 2018,101,Si,"3,0",mg/L,3.0,Printed
+4,3,Bom-Gorkhon,Chechel 2018,101,P,"0,065",mg/L,0.065,Printed
+4,3,Bom-Gorkhon,Chechel 2018,101,Sr,"0,018",mg/L,0.018,Printed
+4,3,Bom-Gorkhon,Chechel 2018,101,Mn,"61,7",µg/L,61.7,Printed
+4,3,Bom-Gorkhon,Chechel 2018,101,Fe,"32,5",µg/L,32.5,Printed
+4,3,Bom-Gorkhon,Chechel 2018,101,Zn,"231,1",µg/L,231.1,Printed
+4,3,Bom-Gorkhon,Chechel 2018,101,Cu,"74,9",µg/L,74.9,Printed
+4,3,Bom-Gorkhon,Chechel 2018,101,Pb,"0,19",µg/L,0.19,Printed
+4,3,Bom-Gorkhon,Chechel 2018,101,Ni,"4,7",µg/L,4.7,Printed
+4,3,Bom-Gorkhon,Chechel 2018,101,Cd,"3,26",µg/L,3.26,Printed
+4,3,Bom-Gorkhon,Chechel 2018,101,Co,"1,03",µg/L,1.03,Printed
+4,3,Bom-Gorkhon,Chechel 2018,101,Al,"313,7",µg/L,313.7,Printed
+5,4,Pervomayskoye,Chechel 2018,101,pH,"3,36",pH,3.36,Printed
+5,4,Pervomayskoye,Chechel 2018,101,Eh,"0,571",mV,0.571,Printed
+5,4,Pervomayskoye,Chechel 2018,101,CO2,2834,mg/L,2834,Printed
+5,4,Pervomayskoye,Chechel 2018,101,HCO3,н.о.,mg/L,,Undetected
+5,4,Pervomayskoye,Chechel 2018,101,SO4,1820,mg/L,1820,Printed
+5,4,Pervomayskoye,Chechel 2018,101,Cl,"1,4",mg/L,1.4,Printed
+5,4,Pervomayskoye,Chechel 2018,101,F,"397,0",mg/L,397.0,Printed
+5,4,Pervomayskoye,Chechel 2018,101,Ca,"529,4",mg/L,529.4,Printed
+5,4,Pervomayskoye,Chechel 2018,101,Mg,"67,1",mg/L,67.1,Printed
+5,4,Pervomayskoye,Chechel 2018,101,Na,"35,0",mg/L,35.0,Printed
+5,4,Pervomayskoye,Chechel 2018,101,K,"1,0",mg/L,1.0,Printed
+5,4,Pervomayskoye,Chechel 2018,101,total_ions,3214,mg/L,3214,Printed
+5,4,Pervomayskoye,Chechel 2018,101,Si,"7,5",mg/L,7.5,Printed
+5,4,Pervomayskoye,Chechel 2018,101,P,"0,053",mg/L,0.053,Printed
+5,4,Pervomayskoye,Chechel 2018,101,Sr,"0,034",mg/L,0.034,Printed
+5,4,Pervomayskoye,Chechel 2018,101,Mn,18404,µg/L,18404,Printed
+5,4,Pervomayskoye,Chechel 2018,101,Fe,35184,µg/L,35184,Printed
+5,4,Pervomayskoye,Chechel 2018,101,Zn,24139,µg/L,24139,Printed
+5,4,Pervomayskoye,Chechel 2018,101,Cu,"888,1",µg/L,888.1,Printed
+5,4,Pervomayskoye,Chechel 2018,101,Pb,"6,29",µg/L,6.29,Printed
+5,4,Pervomayskoye,Chechel 2018,101,Ni,"168,0",µg/L,168.0,Printed
+5,4,Pervomayskoye,Chechel 2018,101,Cd,"271,6",µg/L,271.6,Printed
+5,4,Pervomayskoye,Chechel 2018,101,Co,"329,1",µg/L,329.1,Printed
+5,4,Pervomayskoye,Chechel 2018,101,Al,285198,µg/L,285198,Printed
+6,5-0м,Sherlovogorsk · surface,Chechel 2018,101,pH,"2,98",pH,2.98,Printed
+6,5-0м,Sherlovogorsk · surface,Chechel 2018,101,Eh,"0,524",mV,0.524,Printed
+6,5-0м,Sherlovogorsk · surface,Chechel 2018,101,CO2,–,mg/L,,Not measured
+6,5-0м,Sherlovogorsk · surface,Chechel 2018,101,HCO3,н.о.,mg/L,,Undetected
+6,5-0м,Sherlovogorsk · surface,Chechel 2018,101,SO4,1916,mg/L,1916,Printed
+6,5-0м,Sherlovogorsk · surface,Chechel 2018,101,Cl,"6,3",mg/L,6.3,Printed
+6,5-0м,Sherlovogorsk · surface,Chechel 2018,101,F,"1,32",mg/L,1.32,Printed
+6,5-0м,Sherlovogorsk · surface,Chechel 2018,101,Ca,"394,4",mg/L,394.4,Printed
+6,5-0м,Sherlovogorsk · surface,Chechel 2018,101,Mg,"226,2",mg/L,226.2,Printed
+6,5-0м,Sherlovogorsk · surface,Chechel 2018,101,Na,"25,0",mg/L,25.0,Printed
+6,5-0м,Sherlovogorsk · surface,Chechel 2018,101,K,"3,95",mg/L,3.95,Printed
+6,5-0м,Sherlovogorsk · surface,Chechel 2018,101,total_ions,2572,mg/L,2572,Printed
+6,5-0м,Sherlovogorsk · surface,Chechel 2018,101,Si,"17,1",mg/L,17.1,Printed
+6,5-0м,Sherlovogorsk · surface,Chechel 2018,101,P,"0,05",mg/L,0.05,Printed
+6,5-0м,Sherlovogorsk · surface,Chechel 2018,101,Sr,–,mg/L,,Not measured
+6,5-0м,Sherlovogorsk · surface,Chechel 2018,101,Mn,67400,µg/L,67400,Printed
+6,5-0м,Sherlovogorsk · surface,Chechel 2018,101,Fe,32800,µg/L,32800,Printed
+6,5-0м,Sherlovogorsk · surface,Chechel 2018,101,Zn,58100,µg/L,58100,Printed
+6,5-0м,Sherlovogorsk · surface,Chechel 2018,101,Cu,2722,µg/L,2722,Printed
+6,5-0м,Sherlovogorsk · surface,Chechel 2018,101,Pb,"14,6",µg/L,14.6,Printed
+6,5-0м,Sherlovogorsk · surface,Chechel 2018,101,Ni,2921,µg/L,2921,Printed
+6,5-0м,Sherlovogorsk · surface,Chechel 2018,101,Cd,3359,µg/L,3359,Printed
+6,5-0м,Sherlovogorsk · surface,Chechel 2018,101,Co,"814,0",µg/L,814.0,Printed
+6,5-0м,Sherlovogorsk · surface,Chechel 2018,101,Al,"586,0",µg/L,586.0,Printed
+7,5-7м,Sherlovogorsk · 7 m,Chechel 2018,101,pH,"3,06",pH,3.06,Printed
+7,5-7м,Sherlovogorsk · 7 m,Chechel 2018,101,Eh,"0,453",mV,0.453,Printed
+7,5-7м,Sherlovogorsk · 7 m,Chechel 2018,101,CO2,–,mg/L,,Not measured
+7,5-7м,Sherlovogorsk · 7 m,Chechel 2018,101,HCO3,н.о.,mg/L,,Undetected
+7,5-7м,Sherlovogorsk · 7 m,Chechel 2018,101,SO4,2226,mg/L,2226,Printed
+7,5-7м,Sherlovogorsk · 7 m,Chechel 2018,101,Cl,"7,1",mg/L,7.1,Printed
+7,5-7м,Sherlovogorsk · 7 m,Chechel 2018,101,F,"1,04",mg/L,1.04,Printed
+7,5-7м,Sherlovogorsk · 7 m,Chechel 2018,101,Ca,"393,0",mg/L,393.0,Printed
+7,5-7м,Sherlovogorsk · 7 m,Chechel 2018,101,Mg,"301,0",mg/L,301.0,Printed
+7,5-7м,Sherlovogorsk · 7 m,Chechel 2018,101,Na,"31,2",mg/L,31.2,Printed
+7,5-7м,Sherlovogorsk · 7 m,Chechel 2018,101,K,"3,36",mg/L,3.36,Printed
+7,5-7м,Sherlovogorsk · 7 m,Chechel 2018,101,total_ions,2962,mg/L,2962,Printed
+7,5-7м,Sherlovogorsk · 7 m,Chechel 2018,101,Si,19,mg/L,19,Printed
+7,5-7м,Sherlovogorsk · 7 m,Chechel 2018,101,P,"0,055",mg/L,0.055,Printed
+7,5-7м,Sherlovogorsk · 7 m,Chechel 2018,101,Sr,–,mg/L,,Not measured
+7,5-7м,Sherlovogorsk · 7 m,Chechel 2018,101,Mn,72900,µg/L,72900,Printed
+7,5-7м,Sherlovogorsk · 7 m,Chechel 2018,101,Fe,52890,µg/L,52890,Printed
+7,5-7м,Sherlovogorsk · 7 m,Chechel 2018,101,Zn,49300,µg/L,49300,Printed
+7,5-7м,Sherlovogorsk · 7 m,Chechel 2018,101,Cu,2409,µg/L,2409,Printed
+7,5-7м,Sherlovogorsk · 7 m,Chechel 2018,101,Pb,"80,0",µg/L,80.0,Printed
+7,5-7м,Sherlovogorsk · 7 m,Chechel 2018,101,Ni,3251,µg/L,3251,Printed
+7,5-7м,Sherlovogorsk · 7 m,Chechel 2018,101,Cd,3474,µg/L,3474,Printed
+7,5-7м,Sherlovogorsk · 7 m,Chechel 2018,101,Co,"879,0",µg/L,879.0,Printed
+7,5-7м,Sherlovogorsk · 7 m,Chechel 2018,101,Al,7552,µg/L,7552,Printed
+8,5-14м,Sherlovogorsk · 14 m,Chechel 2018,101,pH,"3,48",pH,3.48,Printed
+8,5-14м,Sherlovogorsk · 14 m,Chechel 2018,101,Eh,"0,376",mV,0.376,Printed
+8,5-14м,Sherlovogorsk · 14 m,Chechel 2018,101,CO2,–,mg/L,,Not measured
+8,5-14м,Sherlovogorsk · 14 m,Chechel 2018,101,HCO3,н.о.,mg/L,,Undetected
+8,5-14м,Sherlovogorsk · 14 m,Chechel 2018,101,SO4,2143,mg/L,2143,Printed
+8,5-14м,Sherlovogorsk · 14 m,Chechel 2018,101,Cl,"7,4",mg/L,7.4,Printed
+8,5-14м,Sherlovogorsk · 14 m,Chechel 2018,101,F,"2,75",mg/L,2.75,Printed
+8,5-14м,Sherlovogorsk · 14 m,Chechel 2018,101,Ca,"361,6",mg/L,361.6,Printed
+8,5-14м,Sherlovogorsk · 14 m,Chechel 2018,101,Mg,"301,4",mg/L,301.4,Printed
+8,5-14м,Sherlovogorsk · 14 m,Chechel 2018,101,Na,"29,0",mg/L,29.0,Printed
+8,5-14м,Sherlovogorsk · 14 m,Chechel 2018,101,K,"4,06",mg/L,4.06,Printed
+8,5-14м,Sherlovogorsk · 14 m,Chechel 2018,101,total_ions,2846,mg/L,2846,Printed
+8,5-14м,Sherlovogorsk · 14 m,Chechel 2018,101,Si,"15,8",mg/L,15.8,Printed
+8,5-14м,Sherlovogorsk · 14 m,Chechel 2018,101,P,"0,06",mg/L,0.06,Printed
+8,5-14м,Sherlovogorsk · 14 m,Chechel 2018,101,Sr,–,mg/L,,Not measured
+8,5-14м,Sherlovogorsk · 14 m,Chechel 2018,101,Mn,75700,µg/L,75700,Printed
+8,5-14м,Sherlovogorsk · 14 m,Chechel 2018,101,Fe,116500,µg/L,116500,Printed
+8,5-14м,Sherlovogorsk · 14 m,Chechel 2018,101,Zn,127900,µg/L,127900,Printed
+8,5-14м,Sherlovogorsk · 14 m,Chechel 2018,101,Cu,1270,µg/L,1270,Printed
+8,5-14м,Sherlovogorsk · 14 m,Chechel 2018,101,Pb,"170,0",µg/L,170.0,Printed
+8,5-14м,Sherlovogorsk · 14 m,Chechel 2018,101,Ni,3072,µg/L,3072,Printed
+8,5-14м,Sherlovogorsk · 14 m,Chechel 2018,101,Cd,2851,µg/L,2851,Printed
+8,5-14м,Sherlovogorsk · 14 m,Chechel 2018,101,Co,"808,0",µg/L,808.0,Printed
+8,5-14м,Sherlovogorsk · 14 m,Chechel 2018,101,Al,5692,µg/L,5692,Printed
+9,6,Zavitinskoye,Chechel 2018,101,pH,"8,4",pH,8.4,Printed
+9,6,Zavitinskoye,Chechel 2018,101,Eh,–,mV,,Not measured
+9,6,Zavitinskoye,Chechel 2018,101,CO2,–,mg/L,,Not measured
+9,6,Zavitinskoye,Chechel 2018,101,HCO3,"97,6",mg/L,97.6,Printed
+9,6,Zavitinskoye,Chechel 2018,101,SO4,"565,0",mg/L,565.0,Printed
+9,6,Zavitinskoye,Chechel 2018,101,Cl,"28,2",mg/L,28.2,Printed
+9,6,Zavitinskoye,Chechel 2018,101,F,"0,52",mg/L,0.52,Printed
+9,6,Zavitinskoye,Chechel 2018,101,Ca,"179,4",mg/L,179.4,Printed
+9,6,Zavitinskoye,Chechel 2018,101,Mg,"40,28",mg/L,40.28,Printed
+9,6,Zavitinskoye,Chechel 2018,101,Na,"36,75",mg/L,36.75,Printed
+9,6,Zavitinskoye,Chechel 2018,101,K,"9,47",mg/L,9.47,Printed
+9,6,Zavitinskoye,Chechel 2018,101,total_ions,"957,2",mg/L,957.2,Printed
+9,6,Zavitinskoye,Chechel 2018,101,Si,"1,03",mg/L,1.03,Printed
+9,6,Zavitinskoye,Chechel 2018,101,P,"0,16",mg/L,0.16,Printed
+9,6,Zavitinskoye,Chechel 2018,101,Sr,"1,14",mg/L,1.14,Printed
+9,6,Zavitinskoye,Chechel 2018,101,Mn,"2,1",µg/L,2.1,Printed
+9,6,Zavitinskoye,Chechel 2018,101,Fe,"82,6",µg/L,82.6,Printed
+9,6,Zavitinskoye,Chechel 2018,101,Zn,"1,7",µg/L,1.7,Printed
+9,6,Zavitinskoye,Chechel 2018,101,Cu,"2,95",µg/L,2.95,Printed
+9,6,Zavitinskoye,Chechel 2018,101,Pb,н.о.,µg/L,,Undetected
+9,6,Zavitinskoye,Chechel 2018,101,Ni,"6,81",µg/L,6.81,Printed
+9,6,Zavitinskoye,Chechel 2018,101,Cd,"0,38",µg/L,0.38,Printed
+9,6,Zavitinskoye,Chechel 2018,101,Co,н.о.,µg/L,,Undetected
+9,6,Zavitinskoye,Chechel 2018,101,Al,"43,1",µg/L,43.1,Printed
+10,БК-15-1,Kapitalnaya · adit 1,Chechel thesis · indexed text only,70,pH,6.70,pH,6.70,Printed
+10,БК-15-1,Kapitalnaya · adit 1,Chechel thesis · indexed text only,70,Eh,235,mV,235,Printed
+10,БК-15-1,Kapitalnaya · adit 1,Chechel thesis · indexed text only,70,HCO3,"65,3",mg/L,65.3,Printed
+10,БК-15-1,Kapitalnaya · adit 1,Chechel thesis · indexed text only,70,SO4,"341,0",mg/L,341.0,Printed
+10,БК-15-1,Kapitalnaya · adit 1,Chechel thesis · indexed text only,70,Cl,"1,38",mg/L,1.38,Printed
+10,БК-15-1,Kapitalnaya · adit 1,Chechel thesis · indexed text only,70,F,"11,2",mg/L,11.2,Printed
+10,БК-15-1,Kapitalnaya · adit 1,Chechel thesis · indexed text only,70,Ca,"135,3",mg/L,135.3,Printed
+10,БК-15-1,Kapitalnaya · adit 1,Chechel thesis · indexed text only,70,Mg,"5,19",mg/L,5.19,Printed
+10,БК-15-1,Kapitalnaya · adit 1,Chechel thesis · indexed text only,70,Na,"15,5",mg/L,15.5,Printed
+10,БК-15-1,Kapitalnaya · adit 1,Chechel thesis · indexed text only,70,K,"1,3",mg/L,1.3,Printed
+10,БК-15-1,Kapitalnaya · adit 1,Chechel thesis · indexed text only,70,Si,"8,89",mg/L,8.89,Printed
+10,БК-15-1,Kapitalnaya · adit 1,Chechel thesis · indexed text only,70,P,"0,065",mg/L,0.065,Printed
+10,БК-15-1,Kapitalnaya · adit 1,Chechel thesis · indexed text only,70,mineralization,"564,9",mg/L,564.9,Printed
+11,БК-88-144,Sushanika · adit 4,Chechel thesis · indexed text only,70,pH,"6,70",pH,6.70,Printed
+11,БК-88-144,Sushanika · adit 4,Chechel thesis · indexed text only,70,Eh,–,mV,,Not measured
+11,БК-88-144,Sushanika · adit 4,Chechel thesis · indexed text only,70,HCO3,"17,7",mg/L,17.7,Printed
+11,БК-88-144,Sushanika · adit 4,Chechel thesis · indexed text only,70,SO4,"8,20",mg/L,8.20,Printed
+11,БК-88-144,Sushanika · adit 4,Chechel thesis · indexed text only,70,Cl,"0,62",mg/L,0.62,Printed
+11,БК-88-144,Sushanika · adit 4,Chechel thesis · indexed text only,70,F,"1,51",mg/L,1.51,Printed
+11,БК-88-144,Sushanika · adit 4,Chechel thesis · indexed text only,70,Ca,"10,4",mg/L,10.4,Printed
+11,БК-88-144,Sushanika · adit 4,Chechel thesis · indexed text only,70,Mg,"1,40",mg/L,1.40,Printed
+11,БК-88-144,Sushanika · adit 4,Chechel thesis · indexed text only,70,Na,"0,20",mg/L,0.20,Printed
+11,БК-88-144,Sushanika · adit 4,Chechel thesis · indexed text only,70,K,"1,10",mg/L,1.10,Printed
+11,БК-88-144,Sushanika · adit 4,Chechel thesis · indexed text only,70,Si,"9,80",mg/L,9.80,Printed
+11,БК-88-144,Sushanika · adit 4,Chechel thesis · indexed text only,70,P,–,mg/L,,Not measured
+11,БК-88-144,Sushanika · adit 4,Chechel thesis · indexed text only,70,mineralization,"40,4",mg/L,40.4,Printed
+12,БК-15-3,Kalenikha · waste seep,Chechel thesis · indexed text only,70,pH,"6,02",pH,6.02,Printed
+12,БК-15-3,Kalenikha · waste seep,Chechel thesis · indexed text only,70,Eh,279,mV,279,Printed
+12,БК-15-3,Kalenikha · waste seep,Chechel thesis · indexed text only,70,HCO3,14,mg/L,14,Printed
+12,БК-15-3,Kalenikha · waste seep,Chechel thesis · indexed text only,70,SO4,"384,8",mg/L,384.8,Printed
+12,БК-15-3,Kalenikha · waste seep,Chechel thesis · indexed text only,70,Cl,"1,95",mg/L,1.95,Printed
+12,БК-15-3,Kalenikha · waste seep,Chechel thesis · indexed text only,70,F,"5,74",mg/L,5.74,Printed
+12,БК-15-3,Kalenikha · waste seep,Chechel thesis · indexed text only,70,Ca,"124,2",mg/L,124.2,Printed
+12,БК-15-3,Kalenikha · waste seep,Chechel thesis · indexed text only,70,Mg,"6,59",mg/L,6.59,Printed
+12,БК-15-3,Kalenikha · waste seep,Chechel thesis · indexed text only,70,Na,"18,5",mg/L,18.5,Printed
+12,БК-15-3,Kalenikha · waste seep,Chechel thesis · indexed text only,70,K,"2,79",mg/L,2.79,Printed
+12,БК-15-3,Kalenikha · waste seep,Chechel thesis · indexed text only,70,Si,12,mg/L,12,Printed
+12,БК-15-3,Kalenikha · waste seep,Chechel thesis · indexed text only,70,P,"0,068",mg/L,0.068,Printed
+12,БК-15-3,Kalenikha · waste seep,Chechel thesis · indexed text only,70,mineralization,"552,8",mg/L,552.8,Printed
+13,БК-15-7,Kalenikha · underflow,Chechel thesis · indexed text only,70,pH,"2,97",pH,2.97,Printed
+13,БК-15-7,Kalenikha · underflow,Chechel thesis · indexed text only,70,Eh,466,mV,466,Printed
+13,БК-15-7,Kalenikha · underflow,Chechel thesis · indexed text only,70,HCO3,0,mg/L,0,Printed
+13,БК-15-7,Kalenikha · underflow,Chechel thesis · indexed text only,70,SO4,1562,mg/L,1562,Printed
+13,БК-15-7,Kalenikha · underflow,Chechel thesis · indexed text only,70,Cl,"4,15",mg/L,4.15,Printed
+13,БК-15-7,Kalenikha · underflow,Chechel thesis · indexed text only,70,F,"151,1",mg/L,151.1,Printed
+13,БК-15-7,Kalenikha · underflow,Chechel thesis · indexed text only,70,Ca,"339,3",mg/L,339.3,Printed
+13,БК-15-7,Kalenikha · underflow,Chechel thesis · indexed text only,70,Mg,"250,1",mg/L,250.1,Printed
+13,БК-15-7,Kalenikha · underflow,Chechel thesis · indexed text only,70,Na,"36,7",mg/L,36.7,Printed
+13,БК-15-7,Kalenikha · underflow,Chechel thesis · indexed text only,70,K,"4,39",mg/L,4.39,Printed
+13,БК-15-7,Kalenikha · underflow,Chechel thesis · indexed text only,70,Si,"34,2",mg/L,34.2,Printed
+13,БК-15-7,Kalenikha · underflow,Chechel thesis · indexed text only,70,P,"0,065",mg/L,0.065,Printed
+13,БК-15-7,Kalenikha · underflow,Chechel thesis · indexed text only,70,mineralization,2348,mg/L,2348,Printed
+14,БК-15-8,Bukuka · east · К.1,Chechel thesis · indexed text only,70,pH,"2,59",pH,2.59,Printed
+14,БК-15-8,Bukuka · east · К.1,Chechel thesis · indexed text only,70,Eh,526,mV,526,Printed
+14,БК-15-8,Bukuka · east · К.1,Chechel thesis · indexed text only,70,HCO3,0,mg/L,0,Printed
+14,БК-15-8,Bukuka · east · К.1,Chechel thesis · indexed text only,70,SO4,"671,6",mg/L,671.6,Printed
+14,БК-15-8,Bukuka · east · К.1,Chechel thesis · indexed text only,70,Cl,"4,6",mg/L,4.6,Printed
+14,БК-15-8,Bukuka · east · К.1,Chechel thesis · indexed text only,70,F,50,mg/L,50,Printed
+14,БК-15-8,Bukuka · east · К.1,Chechel thesis · indexed text only,70,Ca,"167,9",mg/L,167.9,Printed
+14,БК-15-8,Bukuka · east · К.1,Chechel thesis · indexed text only,70,Mg,"89,9",mg/L,89.9,Printed
+14,БК-15-8,Bukuka · east · К.1,Chechel thesis · indexed text only,70,Na,"10,3",mg/L,10.3,Printed
+14,БК-15-8,Bukuka · east · К.1,Chechel thesis · indexed text only,70,K,"0,89",mg/L,0.89,Printed
+14,БК-15-8,Bukuka · east · К.1,Chechel thesis · indexed text only,70,Si,"28,7",mg/L,28.7,Printed
+14,БК-15-8,Bukuka · east · К.1,Chechel thesis · indexed text only,70,P,"0,075",mg/L,0.075,Printed
+14,БК-15-8,Bukuka · east · К.1,Chechel thesis · indexed text only,70,mineralization,"995,2",mg/L,995.2,Printed
+15,БК-02-12,Bukuka · north · К.2,Chechel thesis · indexed text only,70,pH,"6,04",pH,6.04,Printed
+15,БК-02-12,Bukuka · north · К.2,Chechel thesis · indexed text only,70,Eh,–,mV,,Not measured
+15,БК-02-12,Bukuka · north · К.2,Chechel thesis · indexed text only,70,HCO3,"13,7",mg/L,13.7,Printed
+15,БК-02-12,Bukuka · north · К.2,Chechel thesis · indexed text only,70,SO4,"12,0",mg/L,12.0,Printed
+15,БК-02-12,Bukuka · north · К.2,Chechel thesis · indexed text only,70,Cl,"2,51",mg/L,2.51,Printed
+15,БК-02-12,Bukuka · north · К.2,Chechel thesis · indexed text only,70,F,"2,39",mg/L,2.39,Printed
+15,БК-02-12,Bukuka · north · К.2,Chechel thesis · indexed text only,70,Ca,"9,50",mg/L,9.50,Printed
+15,БК-02-12,Bukuka · north · К.2,Chechel thesis · indexed text only,70,Mg,"0,59",mg/L,0.59,Printed
+15,БК-02-12,Bukuka · north · К.2,Chechel thesis · indexed text only,70,Na,"0,75",mg/L,0.75,Printed
+15,БК-02-12,Bukuka · north · К.2,Chechel thesis · indexed text only,70,K,"0,44",mg/L,0.44,Printed
+15,БК-02-12,Bukuka · north · К.2,Chechel thesis · indexed text only,70,Si,"3,50",mg/L,3.50,Printed
+15,БК-02-12,Bukuka · north · К.2,Chechel thesis · indexed text only,70,P,"0,063",mg/L,0.063,Printed
+15,БК-02-12,Bukuka · north · К.2,Chechel thesis · indexed text only,70,mineralization,"41,8",mg/L,41.8,Printed
+16,БК-83-38,Kalanguy stream,Chechel thesis · indexed text only,70,pH,"6,77",pH,6.77,Printed
+16,БК-83-38,Kalanguy stream,Chechel thesis · indexed text only,70,Eh,–,mV,,Not measured
+16,БК-83-38,Kalanguy stream,Chechel thesis · indexed text only,70,HCO3,"33,9",mg/L,33.9,Printed
+16,БК-83-38,Kalanguy stream,Chechel thesis · indexed text only,70,SO4,"9,50",mg/L,9.50,Printed
+16,БК-83-38,Kalanguy stream,Chechel thesis · indexed text only,70,Cl,"1,50",mg/L,1.50,Printed
+16,БК-83-38,Kalanguy stream,Chechel thesis · indexed text only,70,F,"0,15",mg/L,0.15,Printed
+16,БК-83-38,Kalanguy stream,Chechel thesis · indexed text only,70,Ca,"12,8",mg/L,12.8,Printed
+16,БК-83-38,Kalanguy stream,Chechel thesis · indexed text only,70,Mg,"2,40",mg/L,2.40,Printed
+16,БК-83-38,Kalanguy stream,Chechel thesis · indexed text only,70,Na,"4,30",mg/L,4.30,Printed
+16,БК-83-38,Kalanguy stream,Chechel thesis · indexed text only,70,K,"0,80",mg/L,0.80,Printed
+16,БК-83-38,Kalanguy stream,Chechel thesis · indexed text only,70,Si,–,mg/L,,Not measured
+16,БК-83-38,Kalanguy stream,Chechel thesis · indexed text only,70,P,–,mg/L,,Not measured
+16,БК-83-38,Kalanguy stream,Chechel thesis · indexed text only,70,mineralization,"65,3",mg/L,65.3,Printed
+17,БК-88-106,Karuy stream,Chechel thesis · indexed text only,71,pH,"6,56",pH,6.56,Printed
+17,БК-88-106,Karuy stream,Chechel thesis · indexed text only,71,Eh,–,mV,,Not measured
+17,БК-88-106,Karuy stream,Chechel thesis · indexed text only,71,HCO3,"11,0",mg/L,11.0,Printed
+17,БК-88-106,Karuy stream,Chechel thesis · indexed text only,71,SO4,"6,40",mg/L,6.40,Printed
+17,БК-88-106,Karuy stream,Chechel thesis · indexed text only,71,Cl,"0,40",mg/L,0.40,Printed
+17,БК-88-106,Karuy stream,Chechel thesis · indexed text only,71,F,"1,07",mg/L,1.07,Printed
+17,БК-88-106,Karuy stream,Chechel thesis · indexed text only,71,Ca,"7,30",mg/L,7.30,Printed
+17,БК-88-106,Karuy stream,Chechel thesis · indexed text only,71,Mg,"0,80",mg/L,0.80,Printed
+17,БК-88-106,Karuy stream,Chechel thesis · indexed text only,71,Na,"0,40",mg/L,0.40,Printed
+17,БК-88-106,Karuy stream,Chechel thesis · indexed text only,71,K,"0,60",mg/L,0.60,Printed
+17,БК-88-106,Karuy stream,Chechel thesis · indexed text only,71,Si,"6,70",mg/L,6.70,Printed
+17,БК-88-106,Karuy stream,Chechel thesis · indexed text only,71,P,"0,034",mg/L,0.034,Printed
+17,БК-88-106,Karuy stream,Chechel thesis · indexed text only,71,mineralization,"28,0",mg/L,28.0,Printed
+18,БК-88-118,Ozernaya stream,Chechel thesis · indexed text only,71,pH,"6,60",pH,6.60,Printed
+18,БК-88-118,Ozernaya stream,Chechel thesis · indexed text only,71,Eh,–,mV,,Not measured
+18,БК-88-118,Ozernaya stream,Chechel thesis · indexed text only,71,HCO3,"14,6",mg/L,14.6,Printed
+18,БК-88-118,Ozernaya stream,Chechel thesis · indexed text only,71,SO4,"13,4",mg/L,13.4,Printed
+18,БК-88-118,Ozernaya stream,Chechel thesis · indexed text only,71,Cl,"0,45",mg/L,0.45,Printed
+18,БК-88-118,Ozernaya stream,Chechel thesis · indexed text only,71,F,"0,15",mg/L,0.15,Printed
+18,БК-88-118,Ozernaya stream,Chechel thesis · indexed text only,71,Ca,"7,90",mg/L,7.90,Printed
+18,БК-88-118,Ozernaya stream,Chechel thesis · indexed text only,71,Mg,"1,20",mg/L,1.20,Printed
+18,БК-88-118,Ozernaya stream,Chechel thesis · indexed text only,71,Na,"0,40",mg/L,0.40,Printed
+18,БК-88-118,Ozernaya stream,Chechel thesis · indexed text only,71,K,"0,70",mg/L,0.70,Printed
+18,БК-88-118,Ozernaya stream,Chechel thesis · indexed text only,71,Si,"11,3",mg/L,11.3,Printed
+18,БК-88-118,Ozernaya stream,Chechel thesis · indexed text only,71,P,–,mg/L,,Not measured
+18,БК-88-118,Ozernaya stream,Chechel thesis · indexed text only,71,mineralization,"38,60",mg/L,38.60,Printed

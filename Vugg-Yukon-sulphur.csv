@@ -1,0 +1,71 @@
+﻿row,column,page,line,sample,stage,host,CDT
+1,L,59,9,K08-165:174m,1,arsenopyrite,-5.9
+2,L,59,11,BKUD-150:60.4m,2,pyrite,-0.3
+3,L,59,12,BKUD-163:27.5m,2,pyrite,1.5
+4,L,59,13,BKUD-173:34.4m,2,pyrite,1.5
+5,L,59,15,K07-65:129m,3,sphalerite,0.9
+6,L,59,16,K07-66:142m,3,sphalerite,1.6
+7,L,59,17,K07-76:125m,3,sphalerite,1.2
+8,L,59,18,K09-187:195m,3,sphalerite,1.0
+9,L,59,19,BKUD-144:36.6m,3,sphalerite,2.9
+10,L,59,20,BKUD-148:33.5m,3,sphalerite,1.0
+11,L,59,21,BKUD-153:87m,3,sphalerite,0.9
+12,L,59,22,BKUD-171:43.5m,3,sphalerite,1.0
+13,L,59,23,K07-122:159m,3,sphalerite,-0.9
+14,L,59,24,K08-155:132m,3,sphalerite,-2.1
+15,L,59,26,BK-L750-573:10m,4,pyrite + sphalerite,0.8
+16,L,59,27,K07-96:278m,4,pyrite + sphalerite,2.4
+17,L,59,28,K07-96:278m,4,pyrite + sphalerite,2.0
+18,L,59,29,BKUD-134:41m,4,pyrite + sphalerite,0.5
+19,L,59,30,BKUD-134:41m,4,pyrite + sphalerite,1.5
+20,L,59,31,BKUD-143:51.2m,4,pyrite + sphalerite,0.7
+21,L,59,32,BKUD-143:51.2m,4,pyrite + sphalerite,1.4
+22,L,59,33,BKUD-146:46.6m,4,pyrite + sphalerite,1.0
+23,L,59,34,BKUD-146:46.6m,4,pyrite + sphalerite,1.4
+24,L,59,35,BKUD-150:63.2m,4,pyrite + sphalerite,0.6
+25,L,59,36,BKUD-150:63.2m,4,pyrite + sphalerite,0.6
+26,L,59,37,BKUD-156:29m,4,pyrite + sphalerite,1.1
+27,L,59,38,BKUD-156:29m,4,pyrite + sphalerite,1.6
+28,L,59,39,BKUD-161:20.8m,4,pyrite + sphalerite,0.8
+29,L,59,40,BKUD-161:20.8m,4,pyrite + sphalerite,1.6
+30,L,59,41,BKUD-166:21.3m,4,pyrite + sphalerite,1.2
+31,L,59,42,BKUD-166:21.3m,4,pyrite + sphalerite,0.8
+32,L,59,43,EAG-047:surface,4,pyrite + sphalerite,-0.5
+33,L,59,44,EAG-047:surface,4,pyrite + sphalerite,0.0
+34,L,59,45,K09-201:238m,4,pyrite + sphalerite,-4.9
+35,L,59,46,K09-201:238m,4,pyrite + sphalerite,-4.0
+36,R,59,9,BKUD-134:39m,5,galena,-1.8
+37,R,59,10,BKUD-143:54m,5,galena,-1.3
+38,R,59,11,BKUD-166:16m,5,galena,-1.5
+39,R,59,13,BK-L750-571:7m,7,sphalerite,0.5
+40,R,59,14,K09-187:201m,7,sphalerite,1.2
+41,R,59,15,K09-187:201m,7,sphalerite,0.6
+42,R,59,16,BKUD-139:8m,7,sphalerite,0.8
+43,R,59,17,BKUD-144:37m,7,sphalerite,0.3
+44,R,59,19,BK-L750-572:9m,8,galena,-1.6
+45,R,59,20,BK-021:surface,8,galena,-1.2
+46,R,59,21,K07-66:146m,8,galena,-1.4
+47,R,59,22,K07-109:87m,8,galena,-1.2
+48,R,59,23,K09-187:201m,8,galena,-1.8
+49,R,59,24,BKUD-143:52.8m,8,galena,-1.6
+50,R,59,25,BKUD-144:37m,8,galena,-1.5
+51,R,59,26,BKUD-150:64.1m,8,galena,-1.6
+52,R,59,27,BKUD-153:88.6m,8,galena,-1.8
+53,R,59,28,BKUD-158:37m,8,galena,-1.4
+54,R,59,29,BKUD-160:54.1m,8,galena,-2.0
+55,R,59,30,BKUD-163:16.5m,8,galena,-1.8
+56,R,59,31,BKUD-166:18.6m,8,galena,-1.7
+57,R,59,32,BKUD-170:7.6m,8,galena,-1.7
+58,R,59,33,BKUD-171:32.8m,8,galena,-1.4
+59,R,59,34,HOM-051:surface,8,galena,-0.7
+60,R,59,35,POR-056:surface,8,galena,-2.4
+61,R,59,36,SP-069:surface,8,galena,-4.7
+62,R,59,37,K06-25:44m,8,galena,-3.4
+63,R,59,38,K07-114:195m,8,galena,-3.8
+64,R,59,39,K08-161:231m,8,galena,-3.8
+65,R,59,40,HEC-034:surface,8,galena,-7.2
+66,R,59,41,K07-88:59m,8,galena,-8.1
+67,R,59,42,SK-004:surface,8,galena,-9.4
+68,R,59,43,K06-2:167m,8,galena,-11.0
+69,R,59,45,K07-60:120m,Late (?),pyrite,2.5
+70,R,59,46,K08-131:36m,Late (?),pyrite,7.4

@@ -166,7 +166,7 @@ function langdonView(focus,{go,repo,pick}){
   show(field('Ontoev · Fig. 2 · column',s.pit.map(t=>[t.column,t.column+' · '+t.sample+' · '+t.group]),'11'),k=>{
    const t=s.pit[k-1],p=s.pit[10]
    return '<b>'+esc(t.group+' · '+t.sample)+'</b>'+table([['Strokes',t.marked],['Pit 18 · 3/56',p.marked],['Differences',t.vs11||'None']])+
-    '<p>'+jump('pit/7','Compare 558/56 · vein 3')+' · '+link(s.ont,'Original plate')+' · '+csv('spectrum','182 readings')+'</p>'+
+    '<p>'+go('yukon/pit/1','Two Bukuka pit lakes')+' · '+jump('pit/7','Compare 558/56 · vein 3')+' · '+link(s.ont,'Original plate')+' · '+csv('spectrum','182 readings')+'</p>'+
     warn('A blank is an unresolved or absent stroke. The near match differs only in Cd. This graphic cannot fingerprint pit 18 or tie it to the later quartz.')+
     '<h4>Buk-4 · quartz inclusions</h4>'+s.buk.map(r=>'<article><b>'+esc(r.table_row+' · '+r.timing+' · '+r.phase)+'</b><p>'+esc(r.Th_C+' °C Th · '+r.wt_pct_NaCl_eq+' wt% NaCl eq. · '+r.Raman_gas)+'</p></article>').join('')+
     '<p>н.о. · undetermined. '+link(s.redina,'Redina et al. · PDF p. 7')+' · '+jump('timing/15','Sequence')+'</p>'

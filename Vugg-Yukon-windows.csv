@@ -1,0 +1,55 @@
+﻿candidate,region,mineral,centre_m,centre_ids,members,within_1km,within_5km,nearest_m,nearest_code,label,evidence,ids
+L01,"Iveland, Norway",Zircon,5716571.11,1043,202,0,0,5705780.31,221037,"Ås 1 Feldspar Quarry, Ås, Evje Og Hornnes, Aust-Agder, Norway",unlisted,1043
+L02,"Rainy Creek, Alaska",Pentlandite,32731.94,1165,74,0,0,29420.07,201219,"Unnamed Occurrence (ARDF - MH120; Ridge Between Middle And East Forks In Broxson Gulch), Delta River District, Southeast Fairbanks Census Area, Alaska, USA",unlisted,1165
+L03,"Furnace Creek, California",Colemanite,2397367.87,173,22,0,0,2385147.1,78909,"Hayseed Mine (Hayseed Gold Mine; Hayseed And State Line Lodes), Lee (Lees Camp), Echo-Lee District, Funeral Mts (Funeral Range), Amargosa Range, Inyo Co., California, USA",unlisted,173
+L04,"Blacksburg, South Carolina",Phlogopite,3687121.41,129 143 148 149 1285 1286 1287 1288 1289,114,0,0,3672591.51,100435,"C. B. McSwain Mine, Cleveland Co., North Carolina, USA",unlisted,129 143 148 149 1285 1286 1287 1288 1289
+L05,"Blacksburg, South Carolina",Phlogopite,3687121.41,129 143 148 149 1285 1286 1287 1288 1289,98,0,0,3677173.2,10093836,Sugar Branch Cassiterite Occurrence,unlisted,129 143 148 149 1285 1286 1287 1288 1289
+L06,"Iveland, Norway",Monazite-(Ce),5716571.11,1043,202,0,0,5705780.31,221037,"Ås 1 Feldspar Quarry, Ås, Evje Og Hornnes, Aust-Agder, Norway",unlisted,1043
+L07,"Larvik, Norway",Wohlerite,5687652.15,1043,77,0,0,5675336.78,32355,"Bratthagen 3 Hillside Pegmatites, Lågendalen, Hedrum, Larvik, Vestfold, Norway",unlisted,1043
+L08,"Chewelah, Washington",Magnesite,1119114.78,173,24,0,0,1106372.92,28690,"Nevada Mine, Addy, Chewelah District, Stevens Co., Washington, USA",unlisted,173
+L09,"Roseland, Virginia",Ilmenite,3554725.65,129 143 148 149 1285 1286 1287 1288 1289,11,0,0,3543756.09,104655,"Yankee Horse Ridge Gold Prospect (Good Gold Prospect), Irish Creek, Rockbridge Co., Virginia, USA",unlisted,129 143 148 149 1285 1286 1287 1288 1289
+L10,"Monmouth, Ontario",Zircon,2936564.71,129 143 148 149 1285 1286 1287 1288 1289,37,0,0,2935587.31,234790,"Trappers Trail Peristerite Occurrence, Dudley Township, Haliburton Co., Ontario, Canada",unlisted,129 143 148 149 1285 1286 1287 1288 1289
+L11,"Eigersund, Norway",Ilmenite,5706968.16,1043,18,0,0,5695447.86,32831,"Roadcuts Kjervallveien, Rangåtjørni, Eigersund, Rogaland, Norway",unlisted,1043
+L12,"Larvik, Norway",Britholite-(Ce),5687652.15,1043,77,0,0,5675336.78,32355,"Bratthagen 3 Hillside Pegmatites, Lågendalen, Hedrum, Larvik, Vestfold, Norway",unlisted,1043
+L13,"Juneau, Alaska",Pyrrhotite,8345.99,1045 1081 1082 1083 1084 1085,75,23,60,159.86,197645,"Glacier Mine, Juneau District, Juneau, Alaska, USA",listed,1089
+L14,"Garson, Ontario",Pentlandite,2683424.94,129 143 148 149 1285 1286 1287 1288 1289,21,0,0,2674146.26,15970,"McKim Mine, McKim Township, Sudbury District, Ontario, Canada",listed,129 143 148 149 1285 1286 1287 1288 1289
+L15,"Garson, Ontario",Pyrrhotite,2683424.94,129 143 148 149 1285 1286 1287 1288 1289,21,0,0,2674146.26,15970,"McKim Mine, McKim Township, Sudbury District, Ontario, Canada",listed,129 143 148 149 1285 1286 1287 1288 1289
+L16,"Koralpe, Austria",Zoisite,7092030.82,1043,15,0,0,7078561.69,215857,"Sauerbrunngraben, Stainz, Koralpe, Styria, Austria",listed,1043
+L17,"Gold Hill, Colorado",Coloradoite,2371392.16,173,237,0,0,2357160.95,110284,"Mona No. 9 Claim, Crystal Mountain, Boulder Co., Colorado, USA",unlisted,173
+L18,"Randolph County, Alabama",Muscovite,3672640.2,129 143 148 149 1285 1286 1287 1288 1289,39,0,0,3663325.84,66102,"Iron City, Calhoun Co., Alabama, USA",unlisted,129 143 148 149 1285 1286 1287 1288 1289
+L19,"Tallapoosa County, Alabama",Talc,3742036.51,129 143 148 149 1285 1286 1287 1288 1289,29,0,0,3729449.71,179362,"W. D. Mitchell Property No. 2, Randolph Co., Alabama, USA",unlisted,129 143 148 149 1285 1286 1287 1288 1289
+L20,"Bamble, Norway",Muscovite,5694997.69,1043,24,0,0,5688054.31,230251,"Hansås Mine, Nystein, Bamble Nickel Mines, Bamble, Telemark, Norway",unlisted,1043
+L21,"Franklin, New Jersey",Fluorapatite,3466852.53,129 143 148 149 1285 1286 1287 1288 1289,85,0,0,3452230.71,12308,"Beemerville Main Nepheline-syenite Mass, Libertyville, Wantage Township, Sussex Co., New Jersey, USA",unlisted,129 143 148 149 1285 1286 1287 1288 1289
+L22,"Lavrion, Greece",Ankerite,8177876.0,1043,38,0,0,8174706.31,10606,"Mine No. 09 (Enja Mine; Ennia Mine; Avlaki Mine), Vromopoussi Area, Lavrion District Mines, Lavreotiki, East Attica, Attica, Greece",listed,1043
+L23,"Snow Lake, Manitoba",Pyrrhotite,1092395.12,129 143 148 149 1285 1286 1287 1288 1289,10,0,0,1079057.2,147,Chisel Lake,listed,129 143 148 149 1285 1286 1287 1288 1289
+L24,"Mata Azul, Brazil",Schorl,9981385.65,129 143 148 149 1285 1286 1287 1288 1289,9,0,0,9979234.29,308138,"Berilão, Mata Azul, São Salvador Do Tocantins, Tocantins, Brazil",listed,129 143 148 149 1285 1286 1287 1288 1289
+L25,"Mata Azul, Brazil",Kaolinite,9981385.65,129 143 148 149 1285 1286 1287 1288 1289,9,0,0,9979234.29,308138,"Berilão, Mata Azul, São Salvador Do Tocantins, Tocantins, Brazil",listed,129 143 148 149 1285 1286 1287 1288 1289
+L26,"Mata Azul, Brazil",Muscovite,9981385.65,129 143 148 149 1285 1286 1287 1288 1289,9,0,0,9979234.29,308138,"Berilão, Mata Azul, São Salvador Do Tocantins, Tocantins, Brazil",listed,129 143 148 149 1285 1286 1287 1288 1289
+L27,"Topsham, Maine",Microcline,3457912.16,129 143 148 149 1285 1286 1287 1288 1289,21,0,0,3446167.0,63680,"Robinson Mountain, Lewiston, Androscoggin Co., Maine, USA",unlisted,129 143 148 149 1285 1286 1287 1288 1289
+L28,"Topsham, Maine",Muscovite,3457912.16,129 143 148 149 1285 1286 1287 1288 1289,21,0,0,3446167.0,63680,"Robinson Mountain, Lewiston, Androscoggin Co., Maine, USA",unlisted,129 143 148 149 1285 1286 1287 1288 1289
+L29,"Porsgrunn, Norway",Aegirine,5680908.12,1043,32,0,0,5671653.97,244961,"Ramsåskollen, Skien, Telemark, Norway",listed,1043
+L30,"Clear Creek, Idaho",Zircon,1508882.32,173,24,0,0,1500388.5,138447,"Kitchen Creek Bar Placer, Idaho Primitive Area, Salmon River District, Idaho Co., Idaho, USA",unlisted,173
+L31,"Franklin, New Jersey",Edenite,3466852.53,129 143 148 149 1285 1286 1287 1288 1289,85,0,0,3452230.71,12308,"Beemerville Main Nepheline-syenite Mass, Libertyville, Wantage Township, Sussex Co., New Jersey, USA",unlisted,129 143 148 149 1285 1286 1287 1288 1289
+L32,"Stillwater, Montana",Pentlandite,1672034.23,173,21,0,0,1658434.91,160701,"Chrome Mountain Ni-Cu Occurrence, Stillwater Complex, Sweet Grass Co., Montana, USA",listed,173
+L33,"Clear Creek, Idaho",Zircon,1508882.32,173,23,0,0,1500572.44,10089264,Proctor Bar Placer,unlisted,173
+L34,"Iveland, Norway",Spessartine,5716571.11,1043,202,0,0,5705780.31,221037,"Ås 1 Feldspar Quarry, Ås, Evje Og Hornnes, Aust-Agder, Norway",unlisted,1043
+L35,"Porsgrunn, Norway",Helvine,5680908.12,1043,32,0,0,5671653.97,244961,"Ramsåskollen, Skien, Telemark, Norway",listed,1043
+L36,"Black Hills, South Dakota",Triphylite,2024642.47,129 143 148 149 1285 1286 1287 1288 1289,77,0,0,2013114.19,121991,"Mastiff Group, Unorganized District, Pennington Co., South Dakota, USA",unlisted,129 143 148 149 1285 1286 1287 1288 1289
+L37,"Henry Mountains, Utah",Montroseite,2376139.0,173,37,0,0,2369311.32,10015687,Crescent Creek Adit,unlisted,173
+L38,"Southern Brittany, France",Staurolite,6468673.7,129 143 148 149 1285 1286 1287 1288 1289,23,0,0,6466518.85,135175,"Porsac’h Creek Alluvials, Langlazic, Clohars-Carnoët, Finistère, Brittany, France",listed,129 143 148 149 1285 1286 1287 1288 1289
+L39,"Southern Brittany, France",Kyanite,6468673.7,129 143 148 149 1285 1286 1287 1288 1289,23,0,0,6466518.85,135175,"Porsac’h Creek Alluvials, Langlazic, Clohars-Carnoët, Finistère, Brittany, France",listed,129 143 148 149 1285 1286 1287 1288 1289
+L40,"Lemhi Pass region, Idaho",Microcline,1569966.46,173,84,0,0,1555455.71,10070401,Climax Mine,unlisted,173
+L41,"Val Malenco, Italy",Clinochlore,7078655.07,1043,17,0,0,7065853.33,134425,"Pizzi Dei Rossi, Forno Valley, Bregaglia Valley (Bergell), Grisons, Switzerland",unlisted,1043
+L42,"Lemhi Pass region, Idaho",Microcline,1569966.46,173,62,0,0,1555533.87,68980,"Goldstone Mine, Pratt Creek District, Lemhi Co., Idaho, USA",unlisted,173
+L43,"Mata Azul, Brazil",Microcline,9981385.65,129 143 148 149 1285 1286 1287 1288 1289,9,0,0,9979234.29,308138,"Berilão, Mata Azul, São Salvador Do Tocantins, Tocantins, Brazil",listed,129 143 148 149 1285 1286 1287 1288 1289
+L44,"Mata Azul, Brazil",Diaspore,9981385.65,129 143 148 149 1285 1286 1287 1288 1289,9,0,0,9979234.29,308138,"Berilão, Mata Azul, São Salvador Do Tocantins, Tocantins, Brazil",listed,129 143 148 149 1285 1286 1287 1288 1289
+L45,"Binghi, Australia",Muscovite,11416115.37,789 1126 1207 1208 1209 1242,101,0,0,11408062.14,243245,"Reedy Creek Gold, Torrington, Clive Co., New South Wales, Australia",unlisted,789 1126 1207 1208 1209 1242
+L46,"Serra de Arga, Portugal",Ferberite,6805711.68,129 143 148 149 1285 1286 1287 1288 1289,33,0,0,6796475.95,260574,"Fonte Nova Mine, Vilar De Mouros, Caminha, Viana Do Castelo, Portugal",unlisted,129 143 148 149 1285 1286 1287 1288 1289
+L47,"West Eifel, Germany",Forsterite,6590995.23,1043,45,0,0,6577789.46,122153,"Bergsegen I Mine, Aremberg, Adenau, Ahrweiler, Rhineland-Palatinate, Germany",unlisted,1043
+L48,"Kalgoorlie, Australia",Muscovite,12574539.9,789 1126 1207 1208 1209 1242,60,0,0,12569709.52,272257,"Union Club Gold Mine, Mullingar, Kalgoorlie-Boulder, Kalgoorlie-Boulder Shire, Western Australia, Australia",listed,789 1126 1207 1208 1209 1242
+L49,"Lavrion, Greece",Epsomite,8177876.0,1043,38,0,0,8174706.31,10606,"Mine No. 09 (Enja Mine; Ennia Mine; Avlaki Mine), Vromopoussi Area, Lavrion District Mines, Lavreotiki, East Attica, Attica, Greece",unlisted,1043
+L50,"Mogok, Myanmar",Danburite,8080175.41,1206,49,0,0,8074351.74,243477,"Ko-miles-le-taw, Pein-Pyit (Painpyit; Pyan Pyit), Mogok Township, Pyin-Oo-Lwin District, Mandalay Region, Myanmar",unlisted,1206
+L51,"Froland, Norway",Microcline,5709540.74,1043,23,0,0,5714688.42,299743,"Lauvland 5 (Lauvland Midtre), Lauvland, Froland, Aust-Agder, Norway",listed,1043
+L52,"Rogaland, Norway",Ilmenite,5680475.26,1043,25,0,0,5673410.15,13667,"Sapphirine Locality, Ivesdalsfjellet, Vikeså, Bjerkreim, Rogaland, Norway",unlisted,1043
+L53,"Mogok, Myanmar",Zircon,8080175.41,1206,49,0,0,8074351.74,243477,"Ko-miles-le-taw, Pein-Pyit (Painpyit; Pyan Pyit), Mogok Township, Pyin-Oo-Lwin District, Mandalay Region, Myanmar",unlisted,1206
+L54,"Mogok, Myanmar",Chrysoberyl,8080175.41,1206,49,0,0,8074351.74,243477,"Ko-miles-le-taw, Pein-Pyit (Painpyit; Pyan Pyit), Mogok Township, Pyin-Oo-Lwin District, Mandalay Region, Myanmar",unlisted,1206

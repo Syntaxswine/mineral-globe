@@ -831,3 +831,8 @@ __pycache__/
 !/Vugg-Langdon.md
 !/source/occurrences/langdon.py
 !/source/occurrences/langdon.js
+!/Vugg-Yukon*.csv
+!/Vugg-Yukon*.json
+!/Vugg-Yukon.md
+!/source/occurrences/yukon.py
+!/source/occurrences/yukon.js
