@@ -1,5 +1,7 @@
 # When does a change on the map mean a later event?
 
+[Settlingstones and Langdon](https://syntaxswine.github.io/mineral-globe/#registers/langdon/timing/5) add a comparison outside the 54. Pseudomorphs preserve evidence of replacement at Settlingstones. Different minerals along a vein at Langdon leave the order open. [Check the textures and the separate fluid tests](Vugg-Langdon.md).
+
 [Groverake and Frazer’s Hush](https://syntaxswine.github.io/mineral-globe/#registers/fells/events/7) supply a control outside the 54. Late vein material cuts the main fluorite fill at Groverake. Quartz separates some fluorite generations at Frazer’s Hush. Three bulk extracts share the grid cell containing the incline. Their order within those bands remains unknown. [Compare the evidence and the next measurement](Vugg-Fells.md#what-would-discriminate-between-the-stories).
 
 [Starobin, Belarus](https://syntaxswine.github.io/mineral-globe/#registers/pripyat/growth/T5-3) adds a control outside the original 54. Two halite generations on one small plate record different mean calcium concentrations. A list of mineral names would miss the change entirely. In the same basin, replacement can run in either direction between sylvite and carnallite. [Check the four plates and the physical settings](Vugg-Pripyat.md#the-same-mineral-twice) before assigning an order.

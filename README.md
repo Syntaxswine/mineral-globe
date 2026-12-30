@@ -2,6 +2,8 @@
 
 [Explore the public globe](https://syntaxswine.github.io/mineral-globe/) or [save one complete HTML file for offline use](https://syntaxswine.github.io/mineral-globe/offline.html). This research globe accompanies [Vugg Simulator](https://github.com/Syntaxswine/vugg-simulator). [Crystal Atlas](https://github.com/Syntaxswine/crystal-atlas) is a separate collection of mineral ancestry diagrams.
 
+[**Could two different fluids fit the same four ratios?**](https://syntaxswine.github.io/mineral-globe/#registers/langdon) · Move the Li/Na and Br/Na sliders, then withhold one disputed quartz row. Compare [Pike Law’s two sample squares](https://syntaxswine.github.io/mineral-globe/#registers/langdon/area/1015835), 278 English working records and [the Bukuka pit 18 spectrum](https://syntaxswine.github.io/mineral-globe/#registers/langdon/pit/7). [Sources and calculations](Vugg-Langdon.md)
+
 [**Can a mixture reproduce the fluorite recipe?**](https://syntaxswine.github.io/mineral-globe/#registers/fells) · Compare [two hosts with the same Langdon label](https://syntaxswine.github.io/mineral-globe/#registers/fells/samples/39) and try removing each of 34 extracts. The result depends on one barite sample. [Follow the mine and fluid evidence](Vugg-Fells.md) through two historic memoirs, 1,294 additional UK points and [five withdrawn yearbook links](https://syntaxswine.github.io/mineral-globe/#registers/fells/locations/GBR0481).
 
 [**What changed as the salt grew?**](https://syntaxswine.github.io/mineral-globe/#registers/pripyat/growth/T5-3) · Inspect four pairs of halite generations, [test a printed magnesium mean at Mine 2](https://syntaxswine.github.io/mineral-globe/#registers/pripyat/check/T2-3) and compare six shafts with the original map. [Explore 11 more quarry extracts](https://syntaxswine.github.io/mineral-globe/#registers/pripyat/coverage) and [check the conflicting quarry numbers in Malta](Vugg-Pripyat.md#which-quarry-is-32).
@@ -526,7 +528,7 @@ Open **Check precursor broths** and pick a scenario. Every initial field has a f
 
 ## Coverage
 
-The public snapshot includes **589,303 mine and quarry records**, of which **408,147** carry an identified geographic label other than United States, including separately listed territories. One has no country. Survey coverage is uneven. Records can overlap across inventories. An abandoned or historic working may lack evidence of production. Blank commodities and dates remain unknown.
+The public snapshot includes **589,581 mine and quarry records**, of which **408,425** carry an identified geographic label other than United States, including separately listed territories. One has no country. Survey coverage is uneven. Records can overlap across inventories. An abandoned or historic working may lack evidence of production. Blank commodities and dates remain unknown.
 
 There are **280 reviewed growth observations across 134 mineral pairs and 52 records**. Each arrow has a local scope. A plus sign leaves the order unresolved. Some claims share a source passage. The 529 growth links include 245 rows with an identifiable host stage. Trapping can occur after host growth. No simulator recipes were changed.
 

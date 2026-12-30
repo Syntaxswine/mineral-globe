@@ -1,0 +1,26 @@
+﻿sample,grid,hosts,salinity_host,wt_pct,ids,different_grid,note
+AL96-1,NY 940 292,F,,,1,,
+AL96-2,NY 953 293,FQ,,,2 23,,
+AL96-3,NY 904 313,F,,,3,,
+AL96-4,NY 901 316,F,,,4,,
+AL96-5,NY 908 393,FQC,C,21-23,5 24,24,The salinity column names calcite. The later quartz row prints a different easting.
+AL96-6,NY 949 466,FQ,Q,16.5-18,6 25,,
+AL96-7,NY 895 406,F,,,7,,
+AL96-8,NY 858 411,FQ,F,21.5-23.5,8 26,,
+AL96-9,NY 895 442,FQ,F,20-23,9 27,,
+AL96-10,NY 890 443,F,F,22-23,10 11 12,,No split into /p or /g. No band or inclusion assignment.
+AL96-11,NY 808 456,F,,,13,,
+AL96-12,NY 810 311,QB,B,19-21,28 38,,
+AL96-13,NY 851 336,FB,,,14 39,,"Two hosts, one label. Contact and relative timing unknown."
+AL96-14,NY 830 322,B,B,1.5-22,40,,Check scan before using the lower endpoint. Text layer reads 1.5.
+AL96-15,NY 806 342,B,,,41,,
+AL96-16,NY 815 352,B,,,42,,
+AL96-17,NY 778 418,FQ,,,15 29,,
+AL96-19,NY 787 436,FQSBC,,,16 30 36 37 43,,
+AL96-20,NY 840 227,B,B,16-19,44,,
+AL96-21,NY 842 682,B,B,0.5-1.5,45,45,"Grid disagreement. Low salinity is a lead, separate from the regional barite summary."
+AL96-23,NY 816 317,B,,,47,,
+AL96-24,NY 934 385,F,,,17 18,,Later prose reverses the mine names on two pages.
+AL96-26,NY 763 225,F,,,19,,"Compare 2019 pages 17, 18 and 27."
+AL96-27,NY 995 355,F,,,20,,
+AL96-28,NY 926 389,F,,,21 22,,

@@ -1,0 +1,15 @@
+﻿column,sample,group,marked,vs11,differences
+1,80/55,I • vein 7,Pb Cu Ag Sb Te Be Sn Mo Mn Zn,Te Be Mo Cd Zn,5
+2,97/55,I • vein 7,Pb Cu Ag Sb Te Sn Mo Mn Zn,Te Mo Cd Zn,4
+3,677/57,I • vein 7,Pb Cu Ag Sb Te Sn Mo Cd Mn Zn,Te Mo Zn,3
+4,644/57,II • vein 53,Pb Cu Ag Sb Te Sn Cd Mn Ti,Te Ti,2
+5,11/55,III • vein 3,Pb Cu Ag Sb Te Be Sn Mo Mn Zn,Te Be Mo Cd Zn,5
+6,554/56,III • vein 3,Pb Cu Ag Sb Te Sn Mo Cd Mn Ti Zn,Te Mo Ti Zn,4
+7,558/56,III • vein 3,Pb Cu Ag Sb Sn Mn,Cd,1
+8,728/57,III • vein 3,Pb Cu Ag Sb Te Be Sn Mn Ti W,Te Be Cd Ti W,5
+9,729/57,III • vein 3,Pb Cu Ag Sb Te Be Sn Mn Ti,Te Be Cd Ti,4
+10,10/55,IV • stockwork • pit 1,Pb Cu Ag Sb Te Sn Mo Mn Zn,Te Mo Cd Zn,4
+11,3/56,IV • stockwork • pit 18,Pb Cu Ag Sb Sn Cd Mn,,0
+12,672/57,V • vein 2,Pb Cu Ag Sb Te Sn Mo,Te Mo Cd Mn,4
+13,675/57,V • vein 2,Pb Cu Ag Sb Te Be Mo Mn Ti W Zn,Te Be Sn Mo Cd Ti W Zn,8
+14,720/57,VI • vein 63,Pb Cu Ag Sb Te Sn Mo Mn Ti Zn,Te Mo Cd Ti Zn,5

@@ -243,6 +243,8 @@ def generate():
     global british
     links.update(britpits.URLS)
     british=britpits.register(put)
+    import langdon
+    langdon.register(put,links)
     import survey_coasts
     global coasts
     coasts=survey_coasts.register(put)

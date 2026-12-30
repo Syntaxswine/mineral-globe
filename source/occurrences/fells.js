@@ -85,7 +85,7 @@ function fellsView(focus,{go,repo,pick,book}){
      (!omit&&hi?'<p>Upper limit from '+sample(t.left)+' and '+sample(t.right)+'.</p>':'')+
      '<p>'+direct(k)+' · '+ids.length+' rows · '+(omit?sample(k,'Inspect the omitted sample'):csv('ratios','Calculations'))+'</p>'+
      '<details><summary>Inspect plotted rows</summary>'+ids.map(i=>sample(i)).join(' · ')+'</details>'+
-     item('Only one omission changes the result','Across 34 Alston trials, only removing Langdon barite takes the target outside the range. The two Langdon hosts share a label and grid cell. The paper gives no trapping order for those extracts. No single locality in the screen spans both target ratios.')
+     '<p>'+go('langdon','Test quartz and the detection limits')+'</p>'+item('Only one omission changes the result','Across 34 Alston trials, only removing Langdon barite takes the target outside the range. The two Langdon hosts share a label and grid cell. The paper gives no trapping order for those extracts. No single locality in the screen spans both target ratios.')
    })
  }else if(tab==='samples'){
   show('<p>Bulk crush and leach · Kraemer and colleagues. The concentrations describe the analysed extract. A row can include several trapped fluids.</p>'+field('Sample and host',s.ratios.map(t=>[t.id,t.id+' · '+tag(t.id)]),'39')+
@@ -96,7 +96,7 @@ function fellsView(focus,{go,repo,pick,book}){
      (f?item('Plot check',doc(f.pdf,'PDF page '+f.pdf)+' · the calculated molar position is '+f.molar_error_px+' pixels from the selected centre. Using mass ratios gives '+f.mass_error_px+' pixels.'):'')+
      (r.eligible==='1'?jump('omit/'+k,'Remove this extract from the mixing test'):'<p>Outside the Alston comparison.</p>')+
      (near.length?item('Other rows in this grid cell',near.map(z=>sample(z.id)).join(' · ')):'')+
-     item(r.grid+' · 100 m cell','SW corner E '+p.e+' N '+p.n+' m · '+locate(p.sites)+(p.memoir?'<br>'+p.memoir.split('|').map(v=>jump('history/'+v,'Memoir '+v)).join(' · '):''))+
+     '<p>'+go('langdon/records/'+k,'Check laboratory limits')+' · '+go('langdon/grid/'+k,'Compare protected areas')+'</p>'+item(r.grid+' · 100 m cell','SW corner E '+p.e+' N '+p.n+' m · '+locate(p.sites)+(p.memoir?'<br>'+p.memoir.split('|').map(v=>jump('history/'+v,'Memoir '+v)).join(' · '):''))+
      (r.grid===point(39).grid?warn('The two Langdon extracts have different host minerals and the same sample label. Their relative age is unknown. Neither historic working tested falls in this cell.')+jump('events/10','Read the Langdon references'):
      k==='20'?jump('events/9','Yew Tree and Bollihope L21'):r.grid===point(10).grid?jump('events/12','What separates the fluorite bands?'):'')+
      '<p>'+csv('positions','Cell checks')+' · '+bgs+'</p>'

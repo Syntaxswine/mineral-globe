@@ -826,3 +826,8 @@ __pycache__/
 !/source/occurrences/fells.py
 !/source/occurrences/fells_study.py
 !/source/occurrences/fells.js
+!/Vugg-Langdon*.csv
+!/Vugg-Langdon*.json
+!/Vugg-Langdon.md
+!/source/occurrences/langdon.py
+!/source/occurrences/langdon.js

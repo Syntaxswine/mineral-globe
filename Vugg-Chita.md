@@ -1,5 +1,7 @@
 # What connects a specimen to a working?
 
+[The bismuthinite spectrum](https://syntaxswine.github.io/mineral-globe/#registers/langdon/pit/7) gives pit 18 a near match in vein 3. One Cd stroke distinguishes the columns. [Check the readings](Vugg-Langdon.md#could-pit-18-be-recognized-by-a-spectrum) and keep the 2019 quartz unassigned to a working.
+
 [The 1940 report](https://syntaxswine.github.io/mineral-globe/#registers/cyprus/bukuka/2) names `Букука, шт. 3` for one wolframite assay. [Printed pages 190–191](Vugg-Cyprus.md#what-did-the-1940-record-identify) also discuss sulphide overprinting and bulk gas from quartz in a joint account of Belukha and Bukuka. The working label belongs to the solid assay alone. The 2019 pit attribution remains open.
 
 [Check three copies of the Bukuka paper](https://syntaxswine.github.io/mineral-globe/#registers/moldova/bukuka). [Page by page](Vugg-Moldova-bukuka.csv), the journal and repository copies agree with the archived text and rendered pages. No additional sample label connects Buk-4 with pit 18.
