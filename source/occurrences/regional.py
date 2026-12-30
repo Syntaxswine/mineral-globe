@@ -249,6 +249,8 @@ def generate():
     yukon.register(put,links)
     import orphan
     orphan.register(put,links)
+    import gemma
+    gemma.register(put,links)
     import survey_coasts
     global coasts
     coasts=survey_coasts.register(put)

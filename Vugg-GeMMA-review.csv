@@ -1,0 +1,117 @@
+﻿oid,code,name,phrase,plan_id,hold
+37,MA01002034,GIAVINA ROSSA,Permesso di ricerc,2862,Exploration permit and feasibility only
+51,MA01004002,AURIOL,non è mai stata coltiv,905,Conflicting extraction history
+105,MA03018006,BRANDUZZO,,988,Empty status and missing UTM fields
+161,MA05024020,COSTALUNGA,nessun rinnovo; la prod,589,
+162,MA05024022,S. MARTINO,nessun rinnovo; la prod,590,
+168,MA05024032,MONTE CROCE DEL BOSCO,nessun rinnovo; la prod,596,
+202,MA06030002,OCULIS,nessuna notiz,636,
+204,MA06030004,COLIESSA,nessuna notiz,638,
+215,MA06030015,FRATTA,Nessuna notiz,649,
+216,MA06030016,VINA,Nessuna notiz,650,
+217,MA06030017,GNIVIZZA,permesso di ricerc,651,
+234,MA08033023,COSTA DI BASSANO,permesso di ricerc,822,
+381,MA10054008,PASTORICCHIO ALTO,permesso di ricerc,2081,
+387,MA10054015,AGELLO - MAGIONE - MONTE COLOGNOLA,,2087,Empty status and missing UTM fields
+476,MA14070003,LA FOCE,permesso di ricerc,1520,
+479,MA14070006,MASSERIA JANIRI,non sono stati eseguit,1562,
+490,MA15061012,RONGOLISI LI PAOLI,Nessun cenno di coltiv,178,"Check permit, inactivity or research language against a working record"
+512,MA16075004,POGGIARDO,solo ricerc,201,
+514,MA16075006,OTRANTO I,solo ricerc,203,
+515,MA16075007,OTRANTO II,solo ricerc,204,
+520,MA18078002,MORELLI - CARICCHIO,solo qualche ricerc,258,"Check permit, inactivity or research language against a working record"
+525,MA18078007,MONCERVIERO DI MELISCIO,solo qualche ricerc,59,
+526,MA18078008,CAMMARELLE,solo ricerc,122,
+528,MA18078010,VALLONE SAN MALORO,nessun lavoro eseguit,61,"Check permit, inactivity or research language against a working record"
+530,MA18079001,S. CATERINA,solo ricerc,126,"Check permit, inactivity or research language against a working record"
+535,MA18080002,BAGNI DI ANTONIMINA,Nessun cenno,131,Empty status and missing UTM fields
+539,MA18102005,DRAPIA,nessuna estraz,135,"Check permit, inactivity or research language against a working record"
+542,MA18102009,FOSSA ARENA,Permesso di ricerc,138,
+549,MA19082003,SALINELLA LA MOTTA,,146,Empty status and missing UTM fields
+573,MA19088017,DIRUBATO,non è più citata tra le concess,217,
+750,MM06030003,TARCETTA,Nessuna notiz,814,
+787,MM12058002,ALLUMIERE ( già PROVVIDENZA e LA BIANCA),,2119,Empty status and missing UTM fields
+829,MS01001035,FONTANE II,,,Both period bounds unknown
+840,MS01001069,BRACCHIELLO,non è mai stata in prod,903,The plan explicitly reports no production
+859,MS01001076,COCAGNA,non si svolgono lavor,1202,
+878,MS01002004,TORRENTE OTRO,permesso di ricerc,917,
+881,MS01002014,ISOLA DI VOCCA,permesso di ricerc,1570,"Check permit, inactivity or research language against a working record"
+882,MS01002015,VALMAGGIA,permesso di ricerc,1564,"Check permit, inactivity or research language against a working record"
+892,MS01004003,CORSAGLIA,,2844,Both period bounds unknown
+904,MS01004018,PALLA,permesso di ricerc,1207,
+907,MS01004021,MONFICIS,non fu fatto alcun lavor,1218,
+1006,MS05023003,BALEA E CASONE,,754,Empty status and missing UTM fields
+1070,MS01103014,PREBERNARDO LOCASCA,nessun lavor,910,
+1097,MS01103046,CROPINO,nessuna coltiv,1212,
+1113,MS02007018,LA TOUR,permesso di ricerc,800,
+1117,MS02007022,COL DE LA CROIX,permesso di ricerc,965,
+1356,MS04021001,PREDOI,permesso di ricerc,686,
+1360,MS04021006,MONTEGRANDE,nessun rinnovo; la coltiv,690,
+1368,MS04021014,CORVARA II,nessun rinnovo; la prod,698,
+1369,MS04021015,LATEMAR,nessun rinnovo; la prod,699,
+1381,MS04022008,MONTE CIVARON,Permesso di ricerc,708,"Check permit, inactivity or research language against a working record"
+1386,MS04022013,GRILL (MONTAGNAGA),permesso di ricerc,712,"Check permit, inactivity or research language against a working record"
+1395,MS04022022,FIEROZZO,nessun rinnovo; la coltiv,721,
+1401,MS04022029,MINIERE ARGENTIFERE MONTE CALISIO,Permesso di ricerc,728,"Check permit, inactivity or research language against a working record"
+1404,MS04022036,S. ROMEDIO (CIRO`),nessuna attivi,731,
+1405,MS04022037,S. LUCIA (GARZENE`),nessun rinnovo; la prod,732,
+1417,MS04022052,ZACCON,nessun rinnovo; Coltiv,747,
+1418,MS04022053,MALGA DOSPRE` DI SOTTO,nessun rinnovo; la coltiv,748,
+1427,MS05023004,VESTENANUOVA,nessun rinnovo; la prod,755,Empty status and missing UTM fields
+1428,MS05023006,CUCCHI,,756,Empty status and missing UTM fields
+1429,MS05023007,BOLCA,,757,Empty status and missing UTM fields
+1447,MS05024025,S. CATERINA,nessun rinnovo; la prod,775,
+1449,MS05024027,ROVIARI,nessun rinnovo; la prod,777,
+1451,MS05024028,CAMELLINI,nessun rinnovo; la prod,778,
+1463,MS05024042,CASAROTTI (Caolino),,2853,Empty status and missing UTM fields
+1464,MS05025001,VALLALTA,solo ricerc,785,
+1481,MS06030011,OVARO,,820,Empty status and missing UTM fields
+1482,MS06030013,MONTE KOCK I,nessuna prod,1388,
+1483,MS06030014,MONTE KOCK II,nessuna prod,1389,
+1529,MS08034003,IL LAMINO,non è mai stata coltiv,839,The plan says the concession was never worked
+1563,MS09046001,CARRETOLI-MACCHIONI,,,Empty status and missing UTM fields
+1683,MS09052010,VALLERANO,permesso di ricerc,2444,
+1684,MS09052011,POGGIO ABBU`,Permesso di ricerc,2445,
+1709,MS09052041,SPANNOCCHIA (CAMPOREDALDI),permesso di ricerc,2463,"Check permit, inactivity or research language against a working record"
+1715,MS09052048,MONTEGUIDI,Permesso di ricerc,2469,
+1725,MS09052060,PIAN DI LAGO - RENAI,,2479,Empty status and missing UTM fields
+1745,MS09052083,PIETRINERI (BAGNI SAN FILIPPO),,2500,Empty status and missing UTM fields
+1864,MS10055001,COLLE DELL`ORO,permesso di ricerc,2611,"Check permit, inactivity or research language against a working record"
+1870,MS11041006,SAN LORENZO IN ZONFINELLI I,,2619,Empty status and missing UTM fields
+1911,MS15061002,CAIAZZO,solo ricerc,231,"Check permit, inactivity or research language against a working record"
+1912,MS15061003,MAIORANA AL MONTE,permesso di ricerc,232,
+1920,MS15064006,BOSCO DELLA PALATA - DI MARZO,solo qualche ricerc,241,
+1924,MS15064012,S.A.I.M. - ISCA DELLA PALATA (ex. SOCIALE e CAPONE),solo ricerc,245,
+1943,MS18078007,DONNICI,permesso di ricerc,262,
+1946,MS18079003,COLLE PALLONE - COZZICA,permesso di ricerc,265,
+1954,MS18101005,BOSCO S. ANDREA,Permesso di ricerc,274,
+1957,MS18101009,PIETRE BIANCHE - PATAMO`,permesso di ricerc,277,
+1969,MS18101022,ZIFFERO,Nessun cenno di coltiv,164,
+1989,MS19082021,COLLE FRIDDI,Permesso di ricerc,163,
+2027,MS19083004,QUARTELLARI - SULLERIA - RODI,Non si hanno notiz,32,
+2058,MS19084034,SAN VINCENZO - ROCCA DI CONTI - CHIARELLLI,,82,Empty status and missing UTM fields
+2076,MS19084053,COLLEROTONDO,nessun lavor,100,
+2148,MS19084207,MONGIOVI` ALTA,Nessun cenno di coltiv,343,
+2176,MS19084246,MONTE DELLA SALINA,permesso di ricerc,372,
+2360,MS19085042,MENDOLA,permesso di ricerc,555,
+2363,MS19085046,COZZO DI VELLA,permesso di ricerc,1577,
+2364,MS19085051,PIZZUTA,permesso di ricerc,1578,
+2489,MS19085220,MANDRADIMEZZO PRINCIPE,,1704,Empty status and missing UTM fields
+2508,MS19086018,SERRACAMPANA TORCETTA,Non si hanno notiz,1723,
+2523,MS19086035,MARMORA CASALICCHIO CORVO,Non si hanno notiz,1738,
+2539,MS19086202,MINNE`,Non si hanno notiz,1918,
+2551,MS19086071,RESPICA TALAMO GRANDE,Non si hanno notiz,1765,
+2596,MS19086152,FEUDONOVO,Non si hanno notiz,1810,
+2598,MS19086154,FRIDDANI,Non si hanno notiz,1812,
+2599,MS19086156,CAVALCATORE ACCASCINA O SPARACIO,Non si hanno notiz,1813,
+2633,MS19086191,RESPICA UZZO FEDERICI,Non si hanno notiz,1908,
+2644,MS19086204,RESPICA DEODATO E STRAZZANTE,Non si hanno notiz,1920,
+2645,MS19086205,RESPICA PORRELLO,Non si hanno notiz,1921,
+2686,MS19087015,S. NICOLA E SEZIONI,Non si hanno notiz,1962,
+3005,79,MORGHEN (Feldspati),,,"Missing historical key, date and coordinate attributes. Map geometry only."
+3011,883,GARIDA,,,"Missing historical key, date and coordinate attributes. Map geometry only."
+3012,1556,MONTE PINCIO,,,"Missing historical key, date and coordinate attributes. Map geometry only."
+3018,1920,VALLE ROMANA,,,"Missing historical key, date and coordinate attributes. Map geometry only."
+3019,2687,SALINA PIOPPO,,,"Missing historical key, date and coordinate attributes. Map geometry only."
+3260,MA20107012,SEDDA ANTIOGU SABIU,permesso di ricerc,2234,"Check permit, inactivity or research language against a working record"
+3355,MS20091062,ROCCIA PERDABILA (GIACURU),Mai entrato in coltiv,2677,The plan says exploitation never started

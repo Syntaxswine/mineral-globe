@@ -836,6 +836,11 @@ __pycache__/
 !/Vugg-Yukon.md
 !/source/occurrences/yukon.py
 !/source/occurrences/yukon.js
+!/Vugg-GeMMA*.csv
+!/Vugg-GeMMA*.json
+!/Vugg-GeMMA.md
+!/source/occurrences/gemma.py
+!/source/occurrences/gemma.js
 !/Vugg-OAM*.csv
 !/Vugg-OAM*.json
 !/Vugg-OAM.md

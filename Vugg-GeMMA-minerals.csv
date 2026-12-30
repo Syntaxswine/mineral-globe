@@ -1,0 +1,123 @@
+﻿code,oid,italian,label,group
+1,48,Blenda (Sfalerite),Sphalerite,1
+2,49,Galena,Galena,1
+3,50,Pirite,Pyrite,1
+4,51,Ematite,Hematite,1
+5,52,Magnetite,Magnetite,1
+6,99,Fluorite,Fluorite,2
+7,100,Uraninite (Pechblenda ),Uraninite,11
+8,101,Apatite,Apatite,10
+9,102,Bauxite,Bauxite,1
+10,103,Calcopirite,Chalcopyrite,1
+11,104,Pirrotina,Pyrrhotite,1
+12,105,Cinabro,Cinnabar,1
+13,106,Ilmenite,Ilmenite,1
+14,107,Molibdenite,Molybdenite,1
+15,108,Arsenopirite,Arsenopyrite,1
+16,109,Salgemma,Halite,6
+17,110,Zolfo,Sulfur,7
+18,111,Gesso,Gypsum,11
+19,112,Barite (Baritina),Barite,2
+20,113,Siderite,Siderite,1
+21,114,Feldspato potassico (Ortoclasio),Potassium feldspar (orthoclase),9
+22,115,Feldspato sodico (Albite),Sodium feldspar (albite),9
+23,116,Rutilo,Rutile,1
+24,117,Caolino,Kaolin,9
+25,118,Antimonite (Stibina),Stibnite,1
+26,119,Cassiterite,Cassiterite,1
+27,120,Talco,Talc,4
+28,121,Wolframite,Wolframite,1
+29,122,Zircone,Zircon,11
+30,1,Celestina,Celestine,1
+31,2,Grafite,Graphite,4
+32,3,Kainite,Kainite,6
+33,4,Carnallite,Carnallite,6
+34,5,Silvite,Sylvite,6
+35,6,Dolomite,Dolomite,11
+36,7,Quarzo,Quartz,11
+37,8,Amianto (Crisotilo),Chrysotile asbestos,3
+38,9,Ferro,Iron,1
+39,10,Minerali del Manganese,Manganese minerals,1
+40,11,Piombo,Lead,1
+41,12,Rame,Copper,1
+42,13,Solfuri misti,Mixed sulfides,1
+43,55,Lignite picea,Pitch lignite,5
+44,56,Lignite xiloide,Woody lignite,5
+45,57,Magnesite,Magnesite,10
+46,58,Allumite (Alunite),Alunite,10
+47,59,Argille per porcellana (caoliniche),Kaolin clays,9
+48,60,Terre refrattarie,Refractory clay,9
+49,61,Argilla,Clay,11
+50,62,Lignite,Lignite,5
+51,63,Marna da cemento,Cement marl,8
+52,64,Stagno,Tin,1
+53,65,Pirite cuprifera,Cupriferous pyrite,1
+54,66,Antracite,Anthracite,5
+55,67,Granati,Garnets,11
+56,68,Silicati idrati alluminio,Hydrous aluminium silicates,10
+57,69,Leucite,Leucite,11
+58,70,Fosforite,Phosphorite,10
+59,71,Mica,Mica,10
+60,72,Bentonite,Bentonite,10
+61,73,Asfalto,Asphalt,5
+62,74,Alunite,Alunite,10
+63,75,Sabbie ferrifere,Iron sand,1
+64,76,Zinco,Zinc,1
+65,77,Uranio,Uranium,11
+66,78,Sali di magnesio,Magnesium salts,11
+67,79,Scisti Bituminosi,Bituminous shale,5
+68,80,Tungsteno,Tungsten,1
+69,81,Galena argentifera,Silver-bearing galena,1
+70,82,Ferro manganesifero,Manganiferous iron,1
+71,83,Argento,Silver,11
+72,84,Cobalto,Cobalt,1
+73,85,Nichel,Nickel,1
+74,86,Steatite,Steatite,4
+75,87,Terre da Sbianca,Bleaching earth,10
+76,88,Sali alcalini misti,Mixed alkali salts,6
+77,89,Oro,Gold,11
+78,90,Arsenico,Arsenic,11
+79,91,Minerali Radioattivi,Radioactive minerals,11
+80,92,Berillo,Beryl,11
+81,93,Feldspati,Feldspar,9
+82,94,Calcare da cemento,Cement limestone,8
+83,95,Nichelio,Nickel,1
+84,96,Calamina (Emimorfite),Calamine (hemimorphite),1
+85,97,Albite,Albite,9
+86,98,Cuprite,Cuprite,1
+87,14,Pirolusite (Manganese),Pyrolusite,1
+88,15,Solfati Solubili,Soluble sulfates,11
+89,16,Marcassite,Marcasite,11
+90,17,Solfuri di ferro,Iron sulfides,1
+91,18,Limonite,Limonite,1
+92,19,Goethite,Goethite,11
+93,20,Cerussite,Cerussite,1
+94,21,Witherite,Witherite,11
+95,22,Cobaltite,Cobaltite,1
+96,23,Nichelina,Nickeline,1
+97,24,Calcocite,Chalcocite,1
+98,25,Covellite,Covellite,1
+99,26,Smithsonite,Smithsonite,11
+100,27,Chamosite,Chamosite,11
+101,28,Bismutinite,Bismuthinite,1
+102,29,Scheelite,Scheelite,1
+103,30,Pirolusite,Pyrolusite,1
+104,31,Romanèchite,Romanèchite,1
+105,32,Argentite,Argentite,11
+106,33,Pietra litografica,Lithographic stone,11
+107,34,Granito,Granite,11
+108,35,Sabbia silicea,Silica sand,11
+109,36,Porfido da pietrisco,Porphyry for aggregate,11
+110,37,Litantrace,Bituminous coal,5
+111,38,Olivina,Olivine,11
+112,39,Vanadinite,Vanadinite,1
+113,40,Torba,Peat,5
+114,41,Scorie ferrifere,Iron slag,1
+115,42,Volpinite,Volpinite,11
+116,43,Braunite (Manganese),Braunite,1
+117,44,Pirrotina nichelifera,Nickel-bearing pyrrhotite,1
+118,45,Cuprite aurifera,Gold-bearing cuprite,1
+119,46,Dolomite Magnesifera,Magnesian dolomite,11
+120,47,Pietra da Calce,Lime stone,8
+121,53,Tetraedrite,Tetrahedrite,1
+122,54,Cromo,Chromium,1

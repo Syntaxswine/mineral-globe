@@ -204,7 +204,7 @@ def reconcile():
   hits.append(dict(candidate=t['candidate'],code=t['code'],row=t['original_row'],name=t['name'],evidence=t['evidence'],
          distance_m=m,ids=' '.join(v['oid']for v in h),within25=i,within100=j,within500=k,within1000=l,within5000=z))
  save('nearest',hits)
-def tests():
+def tests(read=read,save=save):
  hits=read('nearest')
  lookup={(r['candidate'],r['code'],r['row']):r for r in hits}
  assert len(lookup)==len(hits)==2851

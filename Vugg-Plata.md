@@ -70,3 +70,9 @@ We retain the table headings and flag the text differences. Never add the equiva
 ## Replay
 
 Restore each source at the relative path in the source register under `source/occurrences`. Save its URL and capture timestamp in adjacent `.url` and `.time` files. Check byte counts and hashes before replay. The original archives and personal directory fields stay out of the repository. Use [plata.py](source/occurrences/plata.py) with the occurrence build dependencies including pyproj, shapely, lxml and pypdfium2. The normal mine and public builds generate the tables and embedded view. [check_plata.py](source/occurrences/check_plata.py) runs inside `python check_workings.py --sources` to reconcile public records, fingerprints, original geometry, group totals and derived fields. The interface tests exercise the links from map to source and back.
+
+## The quarry and the football pitch
+
+A [2014 account of football on South Georgia](https://patmcguinness.blogspot.com/2014/04/football-in-antarctica-south-georgia.html) suggests a ropeway may have brought gravel from a quarry west of the pitch at Prince Olav Harbour. It credits LASHIPA-6. [Dag Avango’s field bibliography](https://dagavango.blog/field-work/) lists the expedition report as Gustafsson, Avango, Basberg and Rossnes, Groningen, 2011, for the 2009 field season. Check both dates in catalogue searches. The [source hashes](Vugg-GeMMA-sources.csv) identify the two accounts.
+
+This is a secondary lead. Compare [H91, H57 and the ropeway references](Vugg-Plata-harbour.csv) against the field plan. A compass direction supplies neither a distance nor proof that the gravel came from H91. Leave the position and commodity link unresolved.
