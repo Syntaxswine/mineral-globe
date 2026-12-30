@@ -257,6 +257,8 @@ def generate():
     berg.register(put,links)
     import matra
     matra.register(put,links)
+    import tanami
+    tanami.register(put,links)
     import survey_coasts
     global coasts
     coasts=survey_coasts.register(put)

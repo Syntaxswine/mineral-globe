@@ -836,6 +836,12 @@ __pycache__/
 !/Vugg-Yukon.md
 !/source/occurrences/yukon.py
 !/source/occurrences/yukon.js
+!/Vugg-Tanami*.csv
+!/Vugg-Tanami*.json
+!/Vugg-Tanami.md
+!/source/occurrences/tanami.py
+!/source/occurrences/tanami.mjs
+!/source/occurrences/tanami.js
 !/Vugg-Matra*.csv
 !/Vugg-Matra*.json
 !/Vugg-Matra.md

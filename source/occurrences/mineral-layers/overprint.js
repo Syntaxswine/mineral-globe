@@ -59,7 +59,7 @@ function opStudy(c,links){
     (refs||'<p>No comparable pair at these settings. A short list, shared coordinates or insufficient neighbours can prevent a match.</p>')+
     (links.length?'<p class="opMuted">Lists describe localities. An unlisted mineral may be present. Two points can be parts of one working.</p>':'')+
     '<div class="opNote"><h3>Geological reading</h3><p>'+esc(district.reading)+'</p><p><b>Next test</b> &nbsp;'+esc(district.ask)+'</p>'+opLink(district.url,district.ref)+'</div>'+
-    opExtra(c.tag)+opTrial(c)+
+    opStrict(c.tag)+opExtra(c.tag)+opTrial(c)+
     '<details class="opChecks"><summary>Reporting, map context and uncertainty</summary>'+
     '<p>Requiring ≥3 mapped layers leaves '+c.richer+' of '+named+' positions. '+esc(({few:'Too few for a fit',gap:'The remaining gap is too wide',line:'Line retained or recovered',band:'Band retained or recovered'})[c.refit]||c.refit)+'.</p>'+
     '<p>'+c.families+' distinct primary lists. '+esc(loss)+' '+(same.length?'Identical positions in '+esc(same.map(v=>v.tag+' '+v.mineral).join(', '))+'.':'')+'</p>'+
@@ -77,6 +77,12 @@ function opTrial(c){
     '</p><p>'+c.n+' → '+t.n+' positions. The '+esc(t.state)+' remains, '+t.span.toFixed(2)+' × '+t.width.toFixed(2)+
     ' km. Only this fit was recomputed. Pair counts and catalogue entries above remain as published.</p>'+
     opLink(opRoot+'Vugg-Overprint-trials.csv','Four one-record trials')+'</div>';
+}
+function opStrict(tag){
+  const pairs={L01:[28,29],L02:[38],L06:[68],L13:[83],L37:[110],L45:[137]}[tag]
+  if(!pairs)return ''
+  return '<div class="opNote"><h3>Same background list</h3><p>Does the difference survive a check of both sources?</p>'+
+   pairs.map(i=>opLink('#registers/tanami/pairs/'+i,'Compare pair '+i)).join(' · ')+'</div>'
 }
 function opExtra(tag){
   if(tag==='L16')return '<div class="opNote"><h3>Which rock contains the zoisite?</h3><p>At Burgegg a report lists fissure minerals. At Gupper the marble section and the remaining pegmatite tell different stories. At Fürpaß the host rock itself contains abundant zoisite. These three entries cannot trace a single later event.</p>'+

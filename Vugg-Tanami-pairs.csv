@@ -1,0 +1,8 @@
+﻿row,candidate,mineral,shared,km,geodesic_m,issue,test
+28,L01,Zircon,magnetite|quartz,2.874,2884.39,Different collecting surfaces,The pit and the dump expose different material. Check the historical use of alvite against a surviving specimen.
+29,L01,Zircon,beryl|magnetite|quartz,4.027,4035.27,Uncertain name match,First confirm that no. 2 is Varmekrekken. A dump list at no. 3 does not locate a growth zone.
+38,L02,Pentlandite,chalcopyrite|marcasite|pyrite,2.395,2402.09,Tentative identification,The report questions pentlandite at MH150. It suggests a marcasite overprint on pyrrhotite at MH144. That concerns a different mineral.
+68,L06,Monazite-(Ce),magnetite|quartz,0.057,57.61,Unresolved species,No. 4 has monazite without an analysis for Ce dominance. No. 5 had little exposure. Check both dikes in place.
+83,L13,Pyrrhotite,pyrite|quartz,0.93,931.54,Different hosts,"Separate schist, altered diorite and gneiss before testing whether pyrrhotite changes across these veins."
+110,L37,Montroseite,carnotite|uraninite,0.559,560.76,Repeated identifiers,Four records reuse two legacy IDs. Only one row in each set has an ore list. Check mine plans and oxidation textures before inferring a front.
+137,L45,Muscovite,cassiterite|quartz,3.29,3281.75,Vocabulary and sampling,The NSW records confirm tin. They give no host or model. Compare thin sections from both settings and check the original Grafton–Maclean sheets.

@@ -46,7 +46,7 @@ counts={r['code']:r for r in read('country-coverage')}
 lesotho={r['site']for r in read('MinEx-review')if r['code']=='LS'and r['site']}
 assert lesotho=={'MXA-55720','MXA-2964','MXA-55721','MXA-48177'}
 assert [[int(counts[k][c])for c in ('public_records','placed_ids','unplaced_ids')]for k in ('FJ','LS')]==[[10,2,3],[14+len(lesotho),4,12]]
-assert sum(int(t['placed_ids']) for t in counts.values())==1224
+assert sum(int(t['placed_ids']) for t in counts.values())==1231
 site=tables['pit'][0]
 xy=[(c['easting']-site['centroid_e'],c['northing']-site['centroid_n'])for c in tables['vertices']]
 assert len(set(xy))==31 and xy[0]==xy[-1]

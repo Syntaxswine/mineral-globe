@@ -1,5 +1,9 @@
 # When does a change on the map mean a later event?
 
+[Inspect all seven original-list pairs](https://syntaxswine.github.io/mineral-globe/#registers/tanami/pairs/137). At Binghi two tin records lie within their stated positional accuracy of the catalogue locations. The survey supplies neither host nor deposit model. At MH144 the proposed alteration involves a different mineral from the one that defined L02. [Each comparison has a source on both sides](Vugg-Tanami.md#seven-pairs-in-the-54-patterns).
+
+[Groundrush](https://syntaxswine.github.io/mineral-globe/#registers/tanami/contrast/Sr88) is an independent control. One quartz generation fills fractures in another. The strontium contrast reverses when scaled to sodium. [Callie](https://syntaxswine.github.io/mineral-globe/#registers/tanami/callie/9) shows why a vein stage and a fluid population need separate tests.
+
 [Koralpe · L16](https://syntaxswine.github.io/mineral-globe/#registers/matra/koralpe/42330) includes zoisite in a fissure assemblage, in a marble section and in a rock cut by a later fracture. [Compare the four rock compositions and quarry descriptions](Vugg-Matra.md). The observations support different settings within one band. They do not establish a common event. [Recsk](https://syntaxswine.github.io/mineral-globe/#registers/matra/events/4) supplies an independent example where a coating orders two minerals.
 
 [Sörskog](https://syntaxswine.github.io/mineral-globe/#registers/berg/growth) shows a later pegmatite at two workings. Loose fragments and similar mineralization leave the order open at two others. At [Långban](https://syntaxswine.github.io/mineral-globe/#registers/berg/contrast) the same named host with the same listed companions records different ice-melting intervals. The specimens cannot yet be assigned to the two sarkinite episodes in the published diagram. [All 54 patterns lie outside the Swedish 5 km screen](Vugg-Berg.md#what-did-this-change-for-the-54).

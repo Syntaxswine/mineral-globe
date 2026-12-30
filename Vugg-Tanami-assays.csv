@@ -1,0 +1,1401 @@
+﻿start,deposit,id,sample,fia,row,fi,cell,analyte,unit,raw,kind
+9,Callie,911,DBD0431,2,9,27,D9,Li7,µg/g,44.780663457203396,number
+9,Callie,911,DBD0431,2,9,27,E9,B11,µg/g,508.26377935001017,number
+9,Callie,911,DBD0431,2,9,27,F9,Na23,µg/g,44676.14607494799,number
+9,Callie,911,DBD0431,2,9,27,G9,Mg24,µg/g,<31,limit
+9,Callie,911,DBD0431,2,9,27,H9,K39,µg/g,10283.889105468697,number
+9,Callie,911,DBD0431,2,9,27,I9,Ca44,µg/g,<15724,limit
+9,Callie,911,DBD0431,2,9,27,J9,Mn55,µg/g,<463,limit
+9,Callie,911,DBD0431,2,9,27,K9,Fe57,µg/g,<2374,limit
+9,Callie,911,DBD0431,2,9,27,L9,Cu63,µg/g,<34,limit
+9,Callie,911,DBD0431,2,9,27,M9,Zn66,µg/g,<155,limit
+9,Callie,911,DBD0431,2,9,27,N9,As75,µg/g,<89,limit
+9,Callie,911,DBD0431,2,9,27,O9,Rb85,µg/g,42.63982880420714,number
+9,Callie,911,DBD0431,2,9,27,P9,Sr88,µg/g,837.2046154978033,number
+9,Callie,911,DBD0431,2,9,27,Q9,Sb121,µg/g,<23,limit
+9,Callie,911,DBD0431,2,9,27,R9,Cs133,µg/g,30.28292683867043,number
+9,Callie,911,DBD0431,2,9,27,S9,Ba137,µg/g,421.59603360444737,number
+9,Callie,911,DBD0431,2,9,27,T9,La139,µg/g,<1.4,limit
+9,Callie,911,DBD0431,2,9,27,U9,Au197,µg/g,<2.4,limit
+9,Callie,911,DBD0431,2,9,27,V9,Pb208,µg/g,47.727678880309405,number
+9,Callie,911,DBD0431,2,9,27,W9,Bi209,µg/g,<7.4,limit
+9,Callie,911,DBD0431,2,10,28,D10,Li7,µg/g,51.048402852694856,number
+9,Callie,911,DBD0431,2,10,28,E10,B11,µg/g,<107,limit
+9,Callie,911,DBD0431,2,10,28,F10,Na23,µg/g,41257.63250872717,number
+9,Callie,911,DBD0431,2,10,28,G10,Mg24,µg/g,1363.3442218796047,number
+9,Callie,911,DBD0431,2,10,28,H10,K39,µg/g,5853.780058666746,number
+9,Callie,911,DBD0431,2,10,28,I10,Ca44,µg/g,15389.926151680611,number
+9,Callie,911,DBD0431,2,10,28,J10,Mn55,µg/g,<314,limit
+9,Callie,911,DBD0431,2,10,28,K10,Fe57,µg/g,<1590,limit
+9,Callie,911,DBD0431,2,10,28,L10,Cu63,µg/g,<19,limit
+9,Callie,911,DBD0431,2,10,28,M10,Zn66,µg/g,184.43621131809215,number
+9,Callie,911,DBD0431,2,10,28,N10,As75,µg/g,<59,limit
+9,Callie,911,DBD0431,2,10,28,O10,Rb85,µg/g,26.009856395017913,number
+9,Callie,911,DBD0431,2,10,28,P10,Sr88,µg/g,581.3734262615965,number
+9,Callie,911,DBD0431,2,10,28,Q10,Sb121,µg/g,<19,limit
+9,Callie,911,DBD0431,2,10,28,R10,Cs133,µg/g,8.75278664834768,number
+9,Callie,911,DBD0431,2,10,28,S10,Ba137,µg/g,44.551906120555515,number
+9,Callie,911,DBD0431,2,10,28,T10,La139,µg/g,<2.3,limit
+9,Callie,911,DBD0431,2,10,28,U10,Au197,µg/g,<1.6,limit
+9,Callie,911,DBD0431,2,10,28,V10,Pb208,µg/g,48.51567565650005,number
+9,Callie,911,DBD0431,2,10,28,W10,Bi209,µg/g,<6.7,limit
+9,Callie,911,DBD0431,2,11,29,D11,Li7,µg/g,40.57369208292387,number
+9,Callie,911,DBD0431,2,11,29,E11,B11,µg/g,338.60273833225665,number
+9,Callie,911,DBD0431,2,11,29,F11,Na23,µg/g,58183.67695212943,number
+9,Callie,911,DBD0431,2,11,29,G11,Mg24,µg/g,<30,limit
+9,Callie,911,DBD0431,2,11,29,H11,K39,µg/g,6839.480757421024,number
+9,Callie,911,DBD0431,2,11,29,I11,Ca44,µg/g,<14043,limit
+9,Callie,911,DBD0431,2,11,29,J11,Mn55,µg/g,<421,limit
+9,Callie,911,DBD0431,2,11,29,K11,Fe57,µg/g,<2035,limit
+9,Callie,911,DBD0431,2,11,29,L11,Cu63,µg/g,<25,limit
+9,Callie,911,DBD0431,2,11,29,M11,Zn66,µg/g,161.88143496117513,number
+9,Callie,911,DBD0431,2,11,29,N11,As75,µg/g,<81,limit
+9,Callie,911,DBD0431,2,11,29,O11,Rb85,µg/g,54.998907446688065,number
+9,Callie,911,DBD0431,2,11,29,P11,Sr88,µg/g,471.30055450222574,number
+9,Callie,911,DBD0431,2,11,29,Q11,Sb121,µg/g,21.815684821753628,number
+9,Callie,911,DBD0431,2,11,29,R11,Cs133,µg/g,45.88736667335084,number
+9,Callie,911,DBD0431,2,11,29,S11,Ba137,µg/g,304.25421999704963,number
+9,Callie,911,DBD0431,2,11,29,T11,La139,µg/g,<1.2,limit
+9,Callie,911,DBD0431,2,11,29,U11,Au197,µg/g,<2.7,limit
+9,Callie,911,DBD0431,2,11,29,V11,Pb208,µg/g,46.11124892262593,number
+9,Callie,911,DBD0431,2,11,29,W11,Bi209,µg/g,<5.5,limit
+9,Callie,911,DBD0431,2,12,34,D12,Li7,µg/g,75.03205905463285,number
+9,Callie,911,DBD0431,2,12,34,E12,B11,µg/g,2142.7694192040826,number
+9,Callie,911,DBD0431,2,12,34,F12,Na23,µg/g,45939.765949685105,number
+9,Callie,911,DBD0431,2,12,34,G12,Mg24,µg/g,<42,limit
+9,Callie,911,DBD0431,2,12,34,H12,K39,µg/g,7832.867885729712,number
+9,Callie,911,DBD0431,2,12,34,I12,Ca44,µg/g,<19440,limit
+9,Callie,911,DBD0431,2,12,34,J12,Mn55,µg/g,<589,limit
+9,Callie,911,DBD0431,2,12,34,K12,Fe57,µg/g,<3068,limit
+9,Callie,911,DBD0431,2,12,34,L12,Cu63,µg/g,<42,limit
+9,Callie,911,DBD0431,2,12,34,M12,Zn66,µg/g,<149,limit
+9,Callie,911,DBD0431,2,12,34,N12,As75,µg/g,<96,limit
+9,Callie,911,DBD0431,2,12,34,O12,Rb85,µg/g,43.98222924709048,number
+9,Callie,911,DBD0431,2,12,34,P12,Sr88,µg/g,165.79259448906546,number
+9,Callie,911,DBD0431,2,12,34,Q12,Sb121,µg/g,<20,limit
+9,Callie,911,DBD0431,2,12,34,R12,Cs133,µg/g,41.19569369973277,number
+9,Callie,911,DBD0431,2,12,34,S12,Ba137,µg/g,<54,limit
+9,Callie,911,DBD0431,2,12,34,T12,La139,µg/g,<5.1,limit
+9,Callie,911,DBD0431,2,12,34,U12,Au197,µg/g,<3.6,limit
+9,Callie,911,DBD0431,2,12,34,V12,Pb208,µg/g,<3.8,limit
+9,Callie,911,DBD0431,2,12,34,W12,Bi209,µg/g,<6.9,limit
+9,Callie,911,DBD0431,2,13,35,D13,Li7,µg/g,<143,limit
+9,Callie,911,DBD0431,2,13,35,E13,B11,µg/g,4185.403206686534,number
+9,Callie,911,DBD0431,2,13,35,F13,Na23,µg/g,31974.190898369317,number
+9,Callie,911,DBD0431,2,13,35,G13,Mg24,µg/g,<180,limit
+9,Callie,911,DBD0431,2,13,35,H13,K39,µg/g,<5078,limit
+9,Callie,911,DBD0431,2,13,35,I13,Ca44,µg/g,<80372,limit
+9,Callie,911,DBD0431,2,13,35,J13,Mn55,µg/g,<2435,limit
+9,Callie,911,DBD0431,2,13,35,K13,Fe57,µg/g,<12358,limit
+9,Callie,911,DBD0431,2,13,35,L13,Cu63,µg/g,147.18969582386816,number
+9,Callie,911,DBD0431,2,13,35,M13,Zn66,µg/g,<714,limit
+9,Callie,911,DBD0431,2,13,35,N13,As75,µg/g,<414,limit
+9,Callie,911,DBD0431,2,13,35,O13,Rb85,µg/g,<61,limit
+9,Callie,911,DBD0431,2,13,35,P13,Sr88,µg/g,<26,limit
+9,Callie,911,DBD0431,2,13,35,Q13,Sb121,µg/g,<78,limit
+9,Callie,911,DBD0431,2,13,35,R13,Cs133,µg/g,<20,limit
+9,Callie,911,DBD0431,2,13,35,S13,Ba137,µg/g,<174,limit
+9,Callie,911,DBD0431,2,13,35,T13,La139,µg/g,<23.2,limit
+9,Callie,911,DBD0431,2,13,35,U13,Au197,µg/g,<17.7,limit
+9,Callie,911,DBD0431,2,13,35,V13,Pb208,µg/g,<58.8,limit
+9,Callie,911,DBD0431,2,13,35,W13,Bi209,µg/g,<37.3,limit
+9,Callie,911,DBD0431,2,14,36,D14,Li7,µg/g,73.65028782558448,number
+9,Callie,911,DBD0431,2,14,36,E14,B11,µg/g,171.08731723427582,number
+9,Callie,911,DBD0431,2,14,36,F14,Na23,µg/g,55348.76809518657,number
+9,Callie,911,DBD0431,2,14,36,G14,Mg24,µg/g,<21,limit
+9,Callie,911,DBD0431,2,14,36,H14,K39,µg/g,11318.632719095607,number
+9,Callie,911,DBD0431,2,14,36,I14,Ca44,µg/g,<9395,limit
+9,Callie,911,DBD0431,2,14,36,J14,Mn55,µg/g,<287,limit
+9,Callie,911,DBD0431,2,14,36,K14,Fe57,µg/g,<1417,limit
+9,Callie,911,DBD0431,2,14,36,L14,Cu63,µg/g,<19,limit
+9,Callie,911,DBD0431,2,14,36,M14,Zn66,µg/g,<67,limit
+9,Callie,911,DBD0431,2,14,36,N14,As75,µg/g,<50,limit
+9,Callie,911,DBD0431,2,14,36,O14,Rb85,µg/g,40.58935399084746,number
+9,Callie,911,DBD0431,2,14,36,P14,Sr88,µg/g,366.0671352740704,number
+9,Callie,911,DBD0431,2,14,36,Q14,Sb121,µg/g,<12,limit
+9,Callie,911,DBD0431,2,14,36,R14,Cs133,µg/g,31.839868458266125,number
+9,Callie,911,DBD0431,2,14,36,S14,Ba137,µg/g,229.00194901373783,number
+9,Callie,911,DBD0431,2,14,36,T14,La139,µg/g,<0.7,limit
+9,Callie,911,DBD0431,2,14,36,U14,Au197,µg/g,<1.8,limit
+9,Callie,911,DBD0431,2,14,36,V14,Pb208,µg/g,<4.9,limit
+9,Callie,911,DBD0431,2,14,36,W14,Bi209,µg/g,<3.7,limit
+18,Callie,911,DBD0431,3,18,37,D18,Li7,µg/g,73.09402108822614,number
+18,Callie,911,DBD0431,3,18,37,E18,B11,µg/g,220.38664635157787,number
+18,Callie,911,DBD0431,3,18,37,F18,Na23,µg/g,44444.53825894954,number
+18,Callie,911,DBD0431,3,18,37,G18,Mg24,µg/g,<25,limit
+18,Callie,911,DBD0431,3,18,37,H18,K39,µg/g,8569.829254720622,number
+18,Callie,911,DBD0431,3,18,37,I18,Ca44,µg/g,14558.007983316187,number
+18,Callie,911,DBD0431,3,18,37,J18,Mn55,µg/g,<342,limit
+18,Callie,911,DBD0431,3,18,37,K18,Fe57,µg/g,<1715,limit
+18,Callie,911,DBD0431,3,18,37,L18,Cu63,µg/g,<19,limit
+18,Callie,911,DBD0431,3,18,37,M18,Zn66,µg/g,<103,limit
+18,Callie,911,DBD0431,3,18,37,N18,As75,µg/g,<69,limit
+18,Callie,911,DBD0431,3,18,37,O18,Rb85,µg/g,33.26010022290051,number
+18,Callie,911,DBD0431,3,18,37,P18,Sr88,µg/g,<1.7,limit
+18,Callie,911,DBD0431,3,18,37,Q18,Sb121,µg/g,<18,limit
+18,Callie,911,DBD0431,3,18,37,R18,Cs133,µg/g,27.925932897241825,number
+18,Callie,911,DBD0431,3,18,37,S18,Ba137,µg/g,186.1963095664894,number
+18,Callie,911,DBD0431,3,18,37,T18,La139,µg/g,<2.9,limit
+18,Callie,911,DBD0431,3,18,37,U18,Au197,µg/g,<7.0,limit
+18,Callie,911,DBD0431,3,18,37,V18,Pb208,µg/g,<6.9,limit
+18,Callie,911,DBD0431,3,18,37,W18,Bi209,µg/g,<6.8,limit
+18,Callie,911,DBD0431,3,19,38,D19,Li7,µg/g,54.38835881422782,number
+18,Callie,911,DBD0431,3,19,38,E19,B11,µg/g,589.9050708200239,number
+18,Callie,911,DBD0431,3,19,38,F19,Na23,µg/g,47566.96915528006,number
+18,Callie,911,DBD0431,3,19,38,G19,Mg24,µg/g,<17,limit
+18,Callie,911,DBD0431,3,19,38,H19,K39,µg/g,12573.915296464696,number
+18,Callie,911,DBD0431,3,19,38,I19,Ca44,µg/g,<9231,limit
+18,Callie,911,DBD0431,3,19,38,J19,Mn55,µg/g,<281,limit
+18,Callie,911,DBD0431,3,19,38,K19,Fe57,µg/g,<1398,limit
+18,Callie,911,DBD0431,3,19,38,L19,Cu63,µg/g,<20,limit
+18,Callie,911,DBD0431,3,19,38,M19,Zn66,µg/g,142.35232853769077,number
+18,Callie,911,DBD0431,3,19,38,N19,As75,µg/g,<47,limit
+18,Callie,911,DBD0431,3,19,38,O19,Rb85,µg/g,40.21836166482157,number
+18,Callie,911,DBD0431,3,19,38,P19,Sr88,µg/g,113.85591366140282,number
+18,Callie,911,DBD0431,3,19,38,Q19,Sb121,µg/g,<13,limit
+18,Callie,911,DBD0431,3,19,38,R19,Cs133,µg/g,31.06066946646827,number
+18,Callie,911,DBD0431,3,19,38,S19,Ba137,µg/g,280.8340929525445,number
+18,Callie,911,DBD0431,3,19,38,T19,La139,µg/g,<2.7,limit
+18,Callie,911,DBD0431,3,19,38,U19,Au197,µg/g,<5.7,limit
+18,Callie,911,DBD0431,3,19,38,V19,Pb208,µg/g,85.0321383399438,number
+18,Callie,911,DBD0431,3,19,38,W19,Bi209,µg/g,<5.7,limit
+18,Callie,911,DBD0431,3,20,39,D20,Li7,µg/g,86.30480212228652,number
+18,Callie,911,DBD0431,3,20,39,E20,B11,µg/g,405.5725024650227,number
+18,Callie,911,DBD0431,3,20,39,F20,Na23,µg/g,56874.77302676677,number
+18,Callie,911,DBD0431,3,20,39,G20,Mg24,µg/g,<11,limit
+18,Callie,911,DBD0431,3,20,39,H20,K39,µg/g,13084.650894333206,number
+18,Callie,911,DBD0431,3,20,39,I20,Ca44,µg/g,<4884,limit
+18,Callie,911,DBD0431,3,20,39,J20,Mn55,µg/g,<151,limit
+18,Callie,911,DBD0431,3,20,39,K20,Fe57,µg/g,<764,limit
+18,Callie,911,DBD0431,3,20,39,L20,Cu63,µg/g,<8,limit
+18,Callie,911,DBD0431,3,20,39,M20,Zn66,µg/g,96.89020051954088,number
+18,Callie,911,DBD0431,3,20,39,N20,As75,µg/g,<24,limit
+18,Callie,911,DBD0431,3,20,39,O20,Rb85,µg/g,46.63073015763142,number
+18,Callie,911,DBD0431,3,20,39,P20,Sr88,µg/g,784.9695730088156,number
+18,Callie,911,DBD0431,3,20,39,Q20,Sb121,µg/g,<7.5,limit
+18,Callie,911,DBD0431,3,20,39,R20,Cs133,µg/g,34.476427507942,number
+18,Callie,911,DBD0431,3,20,39,S20,Ba137,µg/g,309.46352081661297,number
+18,Callie,911,DBD0431,3,20,39,T20,La139,µg/g,<1.1,limit
+18,Callie,911,DBD0431,3,20,39,U20,Au197,µg/g,<3.1,limit
+18,Callie,911,DBD0431,3,20,39,V20,Pb208,µg/g,55.98073557546604,number
+18,Callie,911,DBD0431,3,20,39,W20,Bi209,µg/g,<2.3,limit
+18,Callie,911,DBD0431,3,21,40,D21,Li7,µg/g,<457,limit
+18,Callie,911,DBD0431,3,21,40,E21,B11,µg/g,<3814,limit
+18,Callie,911,DBD0431,3,21,40,F21,Na23,µg/g,56639.15893688869,number
+18,Callie,911,DBD0431,3,21,40,G21,Mg24,µg/g,<624,limit
+18,Callie,911,DBD0431,3,21,40,H21,K39,µg/g,<20675,limit
+18,Callie,911,DBD0431,3,21,40,I21,Ca44,µg/g,<318111,limit
+18,Callie,911,DBD0431,3,21,40,J21,Mn55,µg/g,<9899,limit
+18,Callie,911,DBD0431,3,21,40,K21,Fe57,µg/g,<50898,limit
+18,Callie,911,DBD0431,3,21,40,L21,Cu63,µg/g,<622,limit
+18,Callie,911,DBD0431,3,21,40,M21,Zn66,µg/g,<3281,limit
+18,Callie,911,DBD0431,3,21,40,N21,As75,µg/g,<1504,limit
+18,Callie,911,DBD0431,3,21,40,O21,Rb85,µg/g,<204,limit
+18,Callie,911,DBD0431,3,21,40,P21,Sr88,µg/g,<26,limit
+18,Callie,911,DBD0431,3,21,40,Q21,Sb121,µg/g,<326,limit
+18,Callie,911,DBD0431,3,21,40,R21,Cs133,µg/g,<60,limit
+18,Callie,911,DBD0431,3,21,40,S21,Ba137,µg/g,<174,limit
+18,Callie,911,DBD0431,3,21,40,T21,La139,µg/g,<71,limit
+18,Callie,911,DBD0431,3,21,40,U21,Au197,µg/g,<235,limit
+18,Callie,911,DBD0431,3,21,40,V21,Pb208,µg/g,<150,limit
+18,Callie,911,DBD0431,3,21,40,W21,Bi209,µg/g,<103,limit
+18,Callie,911,DBD0431,3,22,41,D22,Li7,µg/g,<53,limit
+18,Callie,911,DBD0431,3,22,41,E22,B11,µg/g,<292,limit
+18,Callie,911,DBD0431,3,22,41,F22,Na23,µg/g,31225.880654437977,number
+18,Callie,911,DBD0431,3,22,41,G22,Mg24,µg/g,2539.0175488909435,number
+18,Callie,911,DBD0431,3,22,41,H22,K39,µg/g,3423.067438901073,number
+18,Callie,911,DBD0431,3,22,41,I22,Ca44,µg/g,28210.452131624876,number
+18,Callie,911,DBD0431,3,22,41,J22,Mn55,µg/g,<830,limit
+18,Callie,911,DBD0431,3,22,41,K22,Fe57,µg/g,<4360,limit
+18,Callie,911,DBD0431,3,22,41,L22,Cu63,µg/g,<59,limit
+18,Callie,911,DBD0431,3,22,41,M22,Zn66,µg/g,268.48843982077926,number
+18,Callie,911,DBD0431,3,22,41,N22,As75,µg/g,<154,limit
+18,Callie,911,DBD0431,3,22,41,O22,Rb85,µg/g,<20,limit
+18,Callie,911,DBD0431,3,22,41,P22,Sr88,µg/g,604.973864961145,number
+18,Callie,911,DBD0431,3,22,41,Q22,Sb121,µg/g,<44,limit
+18,Callie,911,DBD0431,3,22,41,R22,Cs133,µg/g,<9.0,limit
+18,Callie,911,DBD0431,3,22,41,S22,Ba137,µg/g,116.38013753375404,number
+18,Callie,911,DBD0431,3,22,41,T22,La139,µg/g,<5.7,limit
+18,Callie,911,DBD0431,3,22,41,U22,Au197,µg/g,<15,limit
+18,Callie,911,DBD0431,3,22,41,V22,Pb208,µg/g,124.74050089476108,number
+18,Callie,911,DBD0431,3,22,41,W22,Bi209,µg/g,<11,limit
+18,Callie,911,DBD0431,3,23,42,D23,Li7,µg/g,122.87663139353393,number
+18,Callie,911,DBD0431,3,23,42,E23,B11,µg/g,588.2116418679867,number
+18,Callie,911,DBD0431,3,23,42,F23,Na23,µg/g,49904.44865157456,number
+18,Callie,911,DBD0431,3,23,42,G23,Mg24,µg/g,<27,limit
+18,Callie,911,DBD0431,3,23,42,H23,K39,µg/g,9526.500370694317,number
+18,Callie,911,DBD0431,3,23,42,I23,Ca44,µg/g,<11677,limit
+18,Callie,911,DBD0431,3,23,42,J23,Mn55,µg/g,<364,limit
+18,Callie,911,DBD0431,3,23,42,K23,Fe57,µg/g,<1795,limit
+18,Callie,911,DBD0431,3,23,42,L23,Cu63,µg/g,<28,limit
+18,Callie,911,DBD0431,3,23,42,M23,Zn66,µg/g,<115,limit
+18,Callie,911,DBD0431,3,23,42,N23,As75,µg/g,<62,limit
+18,Callie,911,DBD0431,3,23,42,O23,Rb85,µg/g,48.45094800421818,number
+18,Callie,911,DBD0431,3,23,42,P23,Sr88,µg/g,991.2956170184088,number
+18,Callie,911,DBD0431,3,23,42,Q23,Sb121,µg/g,<18,limit
+18,Callie,911,DBD0431,3,23,42,R23,Cs133,µg/g,26.32271550954062,number
+18,Callie,911,DBD0431,3,23,42,S23,Ba137,µg/g,225.40149207351013,number
+18,Callie,911,DBD0431,3,23,42,T23,La139,µg/g,<1.0,limit
+18,Callie,911,DBD0431,3,23,42,U23,Au197,µg/g,<7.8,limit
+18,Callie,911,DBD0431,3,23,42,V23,Pb208,µg/g,54.5121424162622,number
+18,Callie,911,DBD0431,3,23,42,W23,Bi209,µg/g,<5.7,limit
+18,Callie,911,DBD0431,3,24,43,D24,Li7,µg/g,<178,limit
+18,Callie,911,DBD0431,3,24,43,E24,B11,µg/g,<1270,limit
+18,Callie,911,DBD0431,3,24,43,F24,Na23,µg/g,50229.794960291656,number
+18,Callie,911,DBD0431,3,24,43,G24,Mg24,µg/g,<276,limit
+18,Callie,911,DBD0431,3,24,43,H24,K39,µg/g,17039.612445803214,number
+18,Callie,911,DBD0431,3,24,43,I24,Ca44,µg/g,<114525,limit
+18,Callie,911,DBD0431,3,24,43,J24,Mn55,µg/g,<3531,limit
+18,Callie,911,DBD0431,3,24,43,K24,Fe57,µg/g,<17600,limit
+18,Callie,911,DBD0431,3,24,43,L24,Cu63,µg/g,<208,limit
+18,Callie,911,DBD0431,3,24,43,M24,Zn66,µg/g,<1054,limit
+18,Callie,911,DBD0431,3,24,43,N24,As75,µg/g,<506,limit
+18,Callie,911,DBD0431,3,24,43,O24,Rb85,µg/g,108.30958142212661,number
+18,Callie,911,DBD0431,3,24,43,P24,Sr88,µg/g,1259.6938074211007,number
+18,Callie,911,DBD0431,3,24,43,Q24,Sb121,µg/g,<181,limit
+18,Callie,911,DBD0431,3,24,43,R24,Cs133,µg/g,<44,limit
+18,Callie,911,DBD0431,3,24,43,S24,Ba137,µg/g,376.6442527835642,number
+18,Callie,911,DBD0431,3,24,43,T24,La139,µg/g,<12,limit
+18,Callie,911,DBD0431,3,24,43,U24,Au197,µg/g,<65,limit
+18,Callie,911,DBD0431,3,24,43,V24,Pb208,µg/g,45.75129546835036,number
+18,Callie,911,DBD0431,3,24,43,W24,Bi209,µg/g,<39,limit
+18,Callie,911,DBD0431,3,25,44,D25,Li7,µg/g,<32,limit
+18,Callie,911,DBD0431,3,25,44,E25,B11,µg/g,2538.936285936019,number
+18,Callie,911,DBD0431,3,25,44,F25,Na23,µg/g,42385.870603833384,number
+18,Callie,911,DBD0431,3,25,44,G25,Mg24,µg/g,<33,limit
+18,Callie,911,DBD0431,3,25,44,H25,K39,µg/g,6515.965097005507,number
+18,Callie,911,DBD0431,3,25,44,I25,Ca44,µg/g,<16189,limit
+18,Callie,911,DBD0431,3,25,44,J25,Mn55,µg/g,<506,limit
+18,Callie,911,DBD0431,3,25,44,K25,Fe57,µg/g,<2644,limit
+18,Callie,911,DBD0431,3,25,44,L25,Cu63,µg/g,<36,limit
+18,Callie,911,DBD0431,3,25,44,M25,Zn66,µg/g,131.45407534048414,number
+18,Callie,911,DBD0431,3,25,44,N25,As75,µg/g,<72,limit
+18,Callie,911,DBD0431,3,25,44,O25,Rb85,µg/g,20.597120796570135,number
+18,Callie,911,DBD0431,3,25,44,P25,Sr88,µg/g,50.65357443703148,number
+18,Callie,911,DBD0431,3,25,44,Q25,Sb121,µg/g,<19,limit
+18,Callie,911,DBD0431,3,25,44,R25,Cs133,µg/g,12.86174573371004,number
+18,Callie,911,DBD0431,3,25,44,S25,Ba137,µg/g,23.665674850658462,number
+18,Callie,911,DBD0431,3,25,44,T25,La139,µg/g,<1.7,limit
+18,Callie,911,DBD0431,3,25,44,U25,Au197,µg/g,<10,limit
+18,Callie,911,DBD0431,3,25,44,V25,Pb208,µg/g,19.887068415227134,number
+18,Callie,911,DBD0431,3,25,44,W25,Bi209,µg/g,<4.6,limit
+18,Callie,911,DBD0431,3,26,45,D26,Li7,µg/g,101.43182776904698,number
+18,Callie,911,DBD0431,3,26,45,E26,B11,µg/g,522.4630480782799,number
+18,Callie,911,DBD0431,3,26,45,F26,Na23,µg/g,45756.8242250671,number
+18,Callie,911,DBD0431,3,26,45,G26,Mg24,µg/g,<51,limit
+18,Callie,911,DBD0431,3,26,45,H26,K39,µg/g,9200.549977182662,number
+18,Callie,911,DBD0431,3,26,45,I26,Ca44,µg/g,<23138,limit
+18,Callie,911,DBD0431,3,26,45,J26,Mn55,µg/g,<727,limit
+18,Callie,911,DBD0431,3,26,45,K26,Fe57,µg/g,<3533,limit
+18,Callie,911,DBD0431,3,26,45,L26,Cu63,µg/g,<46,limit
+18,Callie,911,DBD0431,3,26,45,M26,Zn66,µg/g,<204,limit
+18,Callie,911,DBD0431,3,26,45,N26,As75,µg/g,<109,limit
+18,Callie,911,DBD0431,3,26,45,O26,Rb85,µg/g,41.81211337967561,number
+18,Callie,911,DBD0431,3,26,45,P26,Sr88,µg/g,569.4587655924972,number
+18,Callie,911,DBD0431,3,26,45,Q26,Sb121,µg/g,<28,limit
+18,Callie,911,DBD0431,3,26,45,R26,Cs133,µg/g,35.16725837467254,number
+18,Callie,911,DBD0431,3,26,45,S26,Ba137,µg/g,216.92228209469891,number
+18,Callie,911,DBD0431,3,26,45,T26,La139,µg/g,<5.7,limit
+18,Callie,911,DBD0431,3,26,45,U26,Au197,µg/g,<13,limit
+18,Callie,911,DBD0431,3,26,45,V26,Pb208,µg/g,46.34415702806222,number
+18,Callie,911,DBD0431,3,26,45,W26,Bi209,µg/g,<6.9,limit
+18,Callie,911,DBD0431,3,27,46,D27,Li7,µg/g,<56,limit
+18,Callie,911,DBD0431,3,27,46,E27,B11,µg/g,808.8181375977005,number
+18,Callie,911,DBD0431,3,27,46,F27,Na23,µg/g,45396.87612610475,number
+18,Callie,911,DBD0431,3,27,46,G27,Mg24,µg/g,<43,limit
+18,Callie,911,DBD0431,3,27,46,H27,K39,µg/g,8509.546639930573,number
+18,Callie,911,DBD0431,3,27,46,I27,Ca44,µg/g,<28476,limit
+18,Callie,911,DBD0431,3,27,46,J27,Mn55,µg/g,<884,limit
+18,Callie,911,DBD0431,3,27,46,K27,Fe57,µg/g,<4296,limit
+18,Callie,911,DBD0431,3,27,46,L27,Cu63,µg/g,<64,limit
+18,Callie,911,DBD0431,3,27,46,M27,Zn66,µg/g,<227,limit
+18,Callie,911,DBD0431,3,27,46,N27,As75,µg/g,<166,limit
+18,Callie,911,DBD0431,3,27,46,O27,Rb85,µg/g,29.954890906222428,number
+18,Callie,911,DBD0431,3,27,46,P27,Sr88,µg/g,701.9027008020136,number
+18,Callie,911,DBD0431,3,27,46,Q27,Sb121,µg/g,<37,limit
+18,Callie,911,DBD0431,3,27,46,R27,Cs133,µg/g,35.310632990312165,number
+18,Callie,911,DBD0431,3,27,46,S27,Ba137,µg/g,185.1693886802815,number
+18,Callie,911,DBD0431,3,27,46,T27,La139,µg/g,<6.9,limit
+18,Callie,911,DBD0431,3,27,46,U27,Au197,µg/g,<17,limit
+18,Callie,911,DBD0431,3,27,46,V27,Pb208,µg/g,54.02498816295656,number
+18,Callie,911,DBD0431,3,27,46,W27,Bi209,µg/g,<11,limit
+31,Groundrush,2609,12249,1,31,1,D31,Li7,µg/g,<20,limit
+31,Groundrush,2609,12249,1,31,1,E31,B11,µg/g,230,number
+31,Groundrush,2609,12249,1,31,1,F31,Na23,µg/g,23100,number
+31,Groundrush,2609,12249,1,31,1,G31,Mg24,µg/g,4070,number
+31,Groundrush,2609,12249,1,31,1,H31,K39,µg/g,1500,number
+31,Groundrush,2609,12249,1,31,1,I31,Ca44,µg/g,<3950,limit
+31,Groundrush,2609,12249,1,31,1,J31,Mn55,µg/g,--,unreliable
+31,Groundrush,2609,12249,1,31,1,K31,Fe57,µg/g,1960,number
+31,Groundrush,2609,12249,1,31,1,L31,Cu63,µg/g,120,number
+31,Groundrush,2609,12249,1,31,1,M31,Zn66,µg/g,30,number
+31,Groundrush,2609,12249,1,31,1,N31,As75,µg/g,<20,limit
+31,Groundrush,2609,12249,1,31,1,O31,Rb85,µg/g,90,number
+31,Groundrush,2609,12249,1,31,1,P31,Sr88,µg/g,140,number
+31,Groundrush,2609,12249,1,31,1,Q31,Sb121,µg/g,90,number
+31,Groundrush,2609,12249,1,31,1,R31,Cs133,µg/g,<1,limit
+31,Groundrush,2609,12249,1,31,1,S31,Ba137,µg/g,80,number
+31,Groundrush,2609,12249,1,31,1,T31,La139,µg/g,4.8,number
+31,Groundrush,2609,12249,1,31,1,U31,Au197,µg/g,<1.7,limit
+31,Groundrush,2609,12249,1,31,1,V31,Pb208,µg/g,<0.9,limit
+31,Groundrush,2609,12249,1,31,1,W31,Bi209,µg/g,<0.7,limit
+31,Groundrush,2609,12249,1,32,2,D32,Li7,µg/g,10,number
+31,Groundrush,2609,12249,1,32,2,E32,B11,µg/g,120,number
+31,Groundrush,2609,12249,1,32,2,F32,Na23,µg/g,13600,number
+31,Groundrush,2609,12249,1,32,2,G32,Mg24,µg/g,3840,number
+31,Groundrush,2609,12249,1,32,2,H32,K39,µg/g,3820,number
+31,Groundrush,2609,12249,1,32,2,I32,Ca44,µg/g,12850,number
+31,Groundrush,2609,12249,1,32,2,J32,Mn55,µg/g,<120,limit
+31,Groundrush,2609,12249,1,32,2,K32,Fe57,µg/g,480,number
+31,Groundrush,2609,12249,1,32,2,L32,Cu63,µg/g,10,number
+31,Groundrush,2609,12249,1,32,2,M32,Zn66,µg/g,60,number
+31,Groundrush,2609,12249,1,32,2,N32,As75,µg/g,30,number
+31,Groundrush,2609,12249,1,32,2,O32,Rb85,µg/g,20,number
+31,Groundrush,2609,12249,1,32,2,P32,Sr88,µg/g,140,number
+31,Groundrush,2609,12249,1,32,2,Q32,Sb121,µg/g,<1,limit
+31,Groundrush,2609,12249,1,32,2,R32,Cs133,µg/g,0,number
+31,Groundrush,2609,12249,1,32,2,S32,Ba137,µg/g,110,number
+31,Groundrush,2609,12249,1,32,2,T32,La139,µg/g,<0.3,limit
+31,Groundrush,2609,12249,1,32,2,U32,Au197,µg/g,<1.4,limit
+31,Groundrush,2609,12249,1,32,2,V32,Pb208,µg/g,26.9,number
+31,Groundrush,2609,12249,1,32,2,W32,Bi209,µg/g,<0.9,limit
+31,Groundrush,2609,12249,1,33,3,D33,Li7,µg/g,40,number
+31,Groundrush,2609,12249,1,33,3,E33,B11,µg/g,730,number
+31,Groundrush,2609,12249,1,33,3,F33,Na23,µg/g,26400,number
+31,Groundrush,2609,12249,1,33,3,G33,Mg24,µg/g,1030,number
+31,Groundrush,2609,12249,1,33,3,H33,K39,µg/g,4400,number
+31,Groundrush,2609,12249,1,33,3,I33,Ca44,µg/g,<3010,limit
+31,Groundrush,2609,12249,1,33,3,J33,Mn55,µg/g,<110,limit
+31,Groundrush,2609,12249,1,33,3,K33,Fe57,µg/g,220,number
+31,Groundrush,2609,12249,1,33,3,L33,Cu63,µg/g,10,number
+31,Groundrush,2609,12249,1,33,3,M33,Zn66,µg/g,40,number
+31,Groundrush,2609,12249,1,33,3,N33,As75,µg/g,290,number
+31,Groundrush,2609,12249,1,33,3,O33,Rb85,µg/g,20,number
+31,Groundrush,2609,12249,1,33,3,P33,Sr88,µg/g,60,number
+31,Groundrush,2609,12249,1,33,3,Q33,Sb121,µg/g,10,number
+31,Groundrush,2609,12249,1,33,3,R33,Cs133,µg/g,0,number
+31,Groundrush,2609,12249,1,33,3,S33,Ba137,µg/g,20,number
+31,Groundrush,2609,12249,1,33,3,T33,La139,µg/g,<0.3,limit
+31,Groundrush,2609,12249,1,33,3,U33,Au197,µg/g,<1.4,limit
+31,Groundrush,2609,12249,1,33,3,V33,Pb208,µg/g,8.5,number
+31,Groundrush,2609,12249,1,33,3,W33,Bi209,µg/g,<0.7,limit
+31,Groundrush,2609,12249,1,34,4,D34,Li7,µg/g,<20,limit
+31,Groundrush,2609,12249,1,34,4,E34,B11,µg/g,170,number
+31,Groundrush,2609,12249,1,34,4,F34,Na23,µg/g,17100,number
+31,Groundrush,2609,12249,1,34,4,G34,Mg24,µg/g,1270,number
+31,Groundrush,2609,12249,1,34,4,H34,K39,µg/g,2370,number
+31,Groundrush,2609,12249,1,34,4,I34,Ca44,µg/g,14420,number
+31,Groundrush,2609,12249,1,34,4,J34,Mn55,µg/g,<200,limit
+31,Groundrush,2609,12249,1,34,4,K34,Fe57,µg/g,820,number
+31,Groundrush,2609,12249,1,34,4,L34,Cu63,µg/g,10,number
+31,Groundrush,2609,12249,1,34,4,M34,Zn66,µg/g,150,number
+31,Groundrush,2609,12249,1,34,4,N34,As75,µg/g,70,number
+31,Groundrush,2609,12249,1,34,4,O34,Rb85,µg/g,10,number
+31,Groundrush,2609,12249,1,34,4,P34,Sr88,µg/g,80,number
+31,Groundrush,2609,12249,1,34,4,Q34,Sb121,µg/g,200,number
+31,Groundrush,2609,12249,1,34,4,R34,Cs133,µg/g,<1,limit
+31,Groundrush,2609,12249,1,34,4,S34,Ba137,µg/g,20,number
+31,Groundrush,2609,12249,1,34,4,T34,La139,µg/g,29.8,number
+31,Groundrush,2609,12249,1,34,4,U34,Au197,µg/g,<2.3,limit
+31,Groundrush,2609,12249,1,34,4,V34,Pb208,µg/g,13.7,number
+31,Groundrush,2609,12249,1,34,4,W34,Bi209,µg/g,<1.2,limit
+31,Groundrush,2609,12249,1,35,5,D35,Li7,µg/g,<10,limit
+31,Groundrush,2609,12249,1,35,5,E35,B11,µg/g,150,number
+31,Groundrush,2609,12249,1,35,5,F35,Na23,µg/g,13700,number
+31,Groundrush,2609,12249,1,35,5,G35,Mg24,µg/g,3080,number
+31,Groundrush,2609,12249,1,35,5,H35,K39,µg/g,3430,number
+31,Groundrush,2609,12249,1,35,5,I35,Ca44,µg/g,14080,number
+31,Groundrush,2609,12249,1,35,5,J35,Mn55,µg/g,<120,limit
+31,Groundrush,2609,12249,1,35,5,K35,Fe57,µg/g,500,number
+31,Groundrush,2609,12249,1,35,5,L35,Cu63,µg/g,10,number
+31,Groundrush,2609,12249,1,35,5,M35,Zn66,µg/g,120,number
+31,Groundrush,2609,12249,1,35,5,N35,As75,µg/g,80,number
+31,Groundrush,2609,12249,1,35,5,O35,Rb85,µg/g,10,number
+31,Groundrush,2609,12249,1,35,5,P35,Sr88,µg/g,180,number
+31,Groundrush,2609,12249,1,35,5,Q35,Sb121,µg/g,60,number
+31,Groundrush,2609,12249,1,35,5,R35,Cs133,µg/g,10,number
+31,Groundrush,2609,12249,1,35,5,S35,Ba137,µg/g,100,number
+31,Groundrush,2609,12249,1,35,5,T35,La139,µg/g,4.5,number
+31,Groundrush,2609,12249,1,35,5,U35,Au197,µg/g,<1.6,limit
+31,Groundrush,2609,12249,1,35,5,V35,Pb208,µg/g,18.4,number
+31,Groundrush,2609,12249,1,35,5,W35,Bi209,µg/g,<0.5,limit
+31,Groundrush,2609,12249,1,36,6,D36,Li7,µg/g,30,number
+31,Groundrush,2609,12249,1,36,6,E36,B11,µg/g,780,number
+31,Groundrush,2609,12249,1,36,6,F36,Na23,µg/g,28400,number
+31,Groundrush,2609,12249,1,36,6,G36,Mg24,µg/g,1240,number
+31,Groundrush,2609,12249,1,36,6,H36,K39,µg/g,5150,number
+31,Groundrush,2609,12249,1,36,6,I36,Ca44,µg/g,<5200,limit
+31,Groundrush,2609,12249,1,36,6,J36,Mn55,µg/g,<190,limit
+31,Groundrush,2609,12249,1,36,6,K36,Fe57,µg/g,370,number
+31,Groundrush,2609,12249,1,36,6,L36,Cu63,µg/g,30,number
+31,Groundrush,2609,12249,1,36,6,M36,Zn66,µg/g,140,number
+31,Groundrush,2609,12249,1,36,6,N36,As75,µg/g,520,number
+31,Groundrush,2609,12249,1,36,6,O36,Rb85,µg/g,10,number
+31,Groundrush,2609,12249,1,36,6,P36,Sr88,µg/g,80,number
+31,Groundrush,2609,12249,1,36,6,Q36,Sb121,µg/g,250,number
+31,Groundrush,2609,12249,1,36,6,R36,Cs133,µg/g,0,number
+31,Groundrush,2609,12249,1,36,6,S36,Ba137,µg/g,40,number
+31,Groundrush,2609,12249,1,36,6,T36,La139,µg/g,<0.5,limit
+31,Groundrush,2609,12249,1,36,6,U36,Au197,µg/g,<2.2,limit
+31,Groundrush,2609,12249,1,36,6,V36,Pb208,µg/g,23.3,number
+31,Groundrush,2609,12249,1,36,6,W36,Bi209,µg/g,1.7,number
+40,Groundrush,2609,12249,2,40,2a,D40,Li7,µg/g,<20,limit
+40,Groundrush,2609,12249,2,40,2a,E40,B11,µg/g,130,number
+40,Groundrush,2609,12249,2,40,2a,F40,Na23,µg/g,24900,number
+40,Groundrush,2609,12249,2,40,2a,G40,Mg24,µg/g,7240,number
+40,Groundrush,2609,12249,2,40,2a,H40,K39,µg/g,9260,number
+40,Groundrush,2609,12249,2,40,2a,I40,Ca44,µg/g,21970,number
+40,Groundrush,2609,12249,2,40,2a,J40,Mn55,µg/g,100,number
+40,Groundrush,2609,12249,2,40,2a,K40,Fe57,µg/g,<440,limit
+40,Groundrush,2609,12249,2,40,2a,L40,Cu63,µg/g,<10,limit
+40,Groundrush,2609,12249,2,40,2a,M40,Zn66,µg/g,120,number
+40,Groundrush,2609,12249,2,40,2a,N40,As75,µg/g,20,number
+40,Groundrush,2609,12249,2,40,2a,O40,Rb85,µg/g,40,number
+40,Groundrush,2609,12249,2,40,2a,P40,Sr88,µg/g,200,number
+40,Groundrush,2609,12249,2,40,2a,Q40,Sb121,µg/g,20,number
+40,Groundrush,2609,12249,2,40,2a,R40,Cs133,µg/g,10,number
+40,Groundrush,2609,12249,2,40,2a,S40,Ba137,µg/g,270,number
+40,Groundrush,2609,12249,2,40,2a,T40,La139,µg/g,<1,limit
+40,Groundrush,2609,12249,2,40,2a,U40,Au197,µg/g,<0.5,limit
+40,Groundrush,2609,12249,2,40,2a,V40,Pb208,µg/g,37.1,number
+40,Groundrush,2609,12249,2,40,2a,W40,Bi209,µg/g,1.4,number
+40,Groundrush,2609,12249,2,41,2c,D41,Li7,µg/g,40,number
+40,Groundrush,2609,12249,2,41,2c,E41,B11,µg/g,460,number
+40,Groundrush,2609,12249,2,41,2c,F41,Na23,µg/g,31900,number
+40,Groundrush,2609,12249,2,41,2c,G41,Mg24,µg/g,9110,number
+40,Groundrush,2609,12249,2,41,2c,H41,K39,µg/g,5150,number
+40,Groundrush,2609,12249,2,41,2c,I41,Ca44,µg/g,13040,number
+40,Groundrush,2609,12249,2,41,2c,J41,Mn55,µg/g,<130,limit
+40,Groundrush,2609,12249,2,41,2c,K41,Fe57,µg/g,<340,limit
+40,Groundrush,2609,12249,2,41,2c,L41,Cu63,µg/g,20,number
+40,Groundrush,2609,12249,2,41,2c,M41,Zn66,µg/g,160,number
+40,Groundrush,2609,12249,2,41,2c,N41,As75,µg/g,210,number
+40,Groundrush,2609,12249,2,41,2c,O41,Rb85,µg/g,20,number
+40,Groundrush,2609,12249,2,41,2c,P41,Sr88,µg/g,220,number
+40,Groundrush,2609,12249,2,41,2c,Q41,Sb121,µg/g,60,number
+40,Groundrush,2609,12249,2,41,2c,R41,Cs133,µg/g,0,number
+40,Groundrush,2609,12249,2,41,2c,S41,Ba137,µg/g,110,number
+40,Groundrush,2609,12249,2,41,2c,T41,La139,µg/g,<0.4,limit
+40,Groundrush,2609,12249,2,41,2c,U41,Au197,µg/g,<0.5,limit
+40,Groundrush,2609,12249,2,41,2c,V41,Pb208,µg/g,40.9,number
+40,Groundrush,2609,12249,2,41,2c,W41,Bi209,µg/g,<1.4,limit
+40,Groundrush,2609,12249,2,42,2d,D42,Li7,µg/g,<20,limit
+40,Groundrush,2609,12249,2,42,2d,E42,B11,µg/g,210,number
+40,Groundrush,2609,12249,2,42,2d,F42,Na23,µg/g,29100,number
+40,Groundrush,2609,12249,2,42,2d,G42,Mg24,µg/g,6120,number
+40,Groundrush,2609,12249,2,42,2d,H42,K39,µg/g,6850,number
+40,Groundrush,2609,12249,2,42,2d,I42,Ca44,µg/g,20550,number
+40,Groundrush,2609,12249,2,42,2d,J42,Mn55,µg/g,<230,limit
+40,Groundrush,2609,12249,2,42,2d,K42,Fe57,µg/g,840,number
+40,Groundrush,2609,12249,2,42,2d,L42,Cu63,µg/g,<20,limit
+40,Groundrush,2609,12249,2,42,2d,M42,Zn66,µg/g,60,number
+40,Groundrush,2609,12249,2,42,2d,N42,As75,µg/g,70,number
+40,Groundrush,2609,12249,2,42,2d,O42,Rb85,µg/g,30,number
+40,Groundrush,2609,12249,2,42,2d,P42,Sr88,µg/g,260,number
+40,Groundrush,2609,12249,2,42,2d,Q42,Sb121,µg/g,<10,limit
+40,Groundrush,2609,12249,2,42,2d,R42,Cs133,µg/g,10,number
+40,Groundrush,2609,12249,2,42,2d,S42,Ba137,µg/g,120,number
+40,Groundrush,2609,12249,2,42,2d,T42,La139,µg/g,<0.5,limit
+40,Groundrush,2609,12249,2,42,2d,U42,Au197,µg/g,<0.9,limit
+40,Groundrush,2609,12249,2,42,2d,V42,Pb208,µg/g,43.8,number
+40,Groundrush,2609,12249,2,42,2d,W42,Bi209,µg/g,<1.7,limit
+40,Groundrush,2609,12249,2,43,2h,D43,Li7,µg/g,130,number
+40,Groundrush,2609,12249,2,43,2h,E43,B11,µg/g,<30,limit
+40,Groundrush,2609,12249,2,43,2h,F43,Na23,µg/g,29700,number
+40,Groundrush,2609,12249,2,43,2h,G43,Mg24,µg/g,4020,number
+40,Groundrush,2609,12249,2,43,2h,H43,K39,µg/g,--,unreliable
+40,Groundrush,2609,12249,2,43,2h,I43,Ca44,µg/g,<1750,limit
+40,Groundrush,2609,12249,2,43,2h,J43,Mn55,µg/g,<70,limit
+40,Groundrush,2609,12249,2,43,2h,K43,Fe57,µg/g,8220,number
+40,Groundrush,2609,12249,2,43,2h,L43,Cu63,µg/g,100,number
+40,Groundrush,2609,12249,2,43,2h,M43,Zn66,µg/g,20,number
+40,Groundrush,2609,12249,2,43,2h,N43,As75,µg/g,<20,limit
+40,Groundrush,2609,12249,2,43,2h,O43,Rb85,µg/g,10,number
+40,Groundrush,2609,12249,2,43,2h,P43,Sr88,µg/g,160,number
+40,Groundrush,2609,12249,2,43,2h,Q43,Sb121,µg/g,340,number
+40,Groundrush,2609,12249,2,43,2h,R43,Cs133,µg/g,0,number
+40,Groundrush,2609,12249,2,43,2h,S43,Ba137,µg/g,120,number
+40,Groundrush,2609,12249,2,43,2h,T43,La139,µg/g,10.6,number
+40,Groundrush,2609,12249,2,43,2h,U43,Au197,µg/g,1.7,number
+40,Groundrush,2609,12249,2,43,2h,V43,Pb208,µg/g,20.3,number
+40,Groundrush,2609,12249,2,43,2h,W43,Bi209,µg/g,<0.9,limit
+40,Groundrush,2609,12249,2,44,2i,D44,Li7,µg/g,<30,limit
+40,Groundrush,2609,12249,2,44,2i,E44,B11,µg/g,930,number
+40,Groundrush,2609,12249,2,44,2i,F44,Na23,µg/g,50400,number
+40,Groundrush,2609,12249,2,44,2i,G44,Mg24,µg/g,2970,number
+40,Groundrush,2609,12249,2,44,2i,H44,K39,µg/g,9370,number
+40,Groundrush,2609,12249,2,44,2i,I44,Ca44,µg/g,<8710,limit
+40,Groundrush,2609,12249,2,44,2i,J44,Mn55,µg/g,580,number
+40,Groundrush,2609,12249,2,44,2i,K44,Fe57,µg/g,<980,limit
+40,Groundrush,2609,12249,2,44,2i,L44,Cu63,µg/g,<20,limit
+40,Groundrush,2609,12249,2,44,2i,M44,Zn66,µg/g,<70,limit
+40,Groundrush,2609,12249,2,44,2i,N44,As75,µg/g,440,number
+40,Groundrush,2609,12249,2,44,2i,O44,Rb85,µg/g,30,number
+40,Groundrush,2609,12249,2,44,2i,P44,Sr88,µg/g,270,number
+40,Groundrush,2609,12249,2,44,2i,Q44,Sb121,µg/g,<20,limit
+40,Groundrush,2609,12249,2,44,2i,R44,Cs133,µg/g,10,number
+40,Groundrush,2609,12249,2,44,2i,S44,Ba137,µg/g,70,number
+40,Groundrush,2609,12249,2,44,2i,T44,La139,µg/g,<0.9,limit
+40,Groundrush,2609,12249,2,44,2i,U44,Au197,µg/g,<1.2,limit
+40,Groundrush,2609,12249,2,44,2i,V44,Pb208,µg/g,73,number
+40,Groundrush,2609,12249,2,44,2i,W44,Bi209,µg/g,<4.5,limit
+40,Groundrush,2609,12249,2,45,2j,D45,Li7,µg/g,<80,limit
+40,Groundrush,2609,12249,2,45,2j,E45,B11,µg/g,<390,limit
+40,Groundrush,2609,12249,2,45,2j,F45,Na23,µg/g,52000,number
+40,Groundrush,2609,12249,2,45,2j,G45,Mg24,µg/g,1900,number
+40,Groundrush,2609,12249,2,45,2j,H45,K39,µg/g,6930,number
+40,Groundrush,2609,12249,2,45,2j,I45,Ca44,µg/g,<17570,limit
+40,Groundrush,2609,12249,2,45,2j,J45,Mn55,µg/g,<770,limit
+40,Groundrush,2609,12249,2,45,2j,K45,Fe57,µg/g,<2260,limit
+40,Groundrush,2609,12249,2,45,2j,L45,Cu63,µg/g,<60,limit
+40,Groundrush,2609,12249,2,45,2j,M45,Zn66,µg/g,<180,limit
+40,Groundrush,2609,12249,2,45,2j,N45,As75,µg/g,<160,limit
+40,Groundrush,2609,12249,2,45,2j,O45,Rb85,µg/g,<30,limit
+40,Groundrush,2609,12249,2,45,2j,P45,Sr88,µg/g,80,number
+40,Groundrush,2609,12249,2,45,2j,Q45,Sb121,µg/g,80,number
+40,Groundrush,2609,12249,2,45,2j,R45,Cs133,µg/g,<20,limit
+40,Groundrush,2609,12249,2,45,2j,S45,Ba137,µg/g,<60,limit
+40,Groundrush,2609,12249,2,45,2j,T45,La139,µg/g,<3.4,limit
+40,Groundrush,2609,12249,2,45,2j,U45,Au197,µg/g,<1.1,limit
+40,Groundrush,2609,12249,2,45,2j,V45,Pb208,µg/g,15.4,number
+40,Groundrush,2609,12249,2,45,2j,W45,Bi209,µg/g,<9.5,limit
+49,Groundrush,2609,12249,3,49,1a*,D49,Li7,µg/g,30,number
+49,Groundrush,2609,12249,3,49,1a*,E49,B11,µg/g,<90,limit
+49,Groundrush,2609,12249,3,49,1a*,F49,Na23,µg/g,43000,number
+49,Groundrush,2609,12249,3,49,1a*,G49,Mg24,µg/g,7210,number
+49,Groundrush,2609,12249,3,49,1a*,H49,K39,µg/g,4720,number
+49,Groundrush,2609,12249,3,49,1a*,I49,Ca44,µg/g,9320,number
+49,Groundrush,2609,12249,3,49,1a*,J49,Mn55,µg/g,<190,limit
+49,Groundrush,2609,12249,3,49,1a*,K49,Fe57,µg/g,<560,limit
+49,Groundrush,2609,12249,3,49,1a*,L49,Cu63,µg/g,<10,limit
+49,Groundrush,2609,12249,3,49,1a*,M49,Zn66,µg/g,<40,limit
+49,Groundrush,2609,12249,3,49,1a*,N49,As75,µg/g,<30,limit
+49,Groundrush,2609,12249,3,49,1a*,O49,Rb85,µg/g,20,number
+49,Groundrush,2609,12249,3,49,1a*,P49,Sr88,µg/g,280,number
+49,Groundrush,2609,12249,3,49,1a*,Q49,Sb121,µg/g,<10,limit
+49,Groundrush,2609,12249,3,49,1a*,R49,Cs133,µg/g,<1,limit
+49,Groundrush,2609,12249,3,49,1a*,S49,Ba137,µg/g,30,number
+49,Groundrush,2609,12249,3,49,1a*,T49,La139,µg/g,<1.3,limit
+49,Groundrush,2609,12249,3,49,1a*,U49,Au197,µg/g,<0.7,limit
+49,Groundrush,2609,12249,3,49,1a*,V49,Pb208,µg/g,15.8,number
+49,Groundrush,2609,12249,3,49,1a*,W49,Bi209,µg/g,2.1,number
+49,Groundrush,2609,12249,3,50,1b*,D50,Li7,µg/g,<170,limit
+49,Groundrush,2609,12249,3,50,1b*,E50,B11,µg/g,1790,number
+49,Groundrush,2609,12249,3,50,1b*,F50,Na23,µg/g,48700,number
+49,Groundrush,2609,12249,3,50,1b*,G50,Mg24,µg/g,2610,number
+49,Groundrush,2609,12249,3,50,1b*,H50,K39,µg/g,<2540,limit
+49,Groundrush,2609,12249,3,50,1b*,I50,Ca44,µg/g,<37080,limit
+49,Groundrush,2609,12249,3,50,1b*,J50,Mn55,µg/g,--,unreliable
+49,Groundrush,2609,12249,3,50,1b*,K50,Fe57,µg/g,<4780,limit
+49,Groundrush,2609,12249,3,50,1b*,L50,Cu63,µg/g,<120,limit
+49,Groundrush,2609,12249,3,50,1b*,M50,Zn66,µg/g,<370,limit
+49,Groundrush,2609,12249,3,50,1b*,N50,As75,µg/g,--,unreliable
+49,Groundrush,2609,12249,3,50,1b*,O50,Rb85,µg/g,70,number
+49,Groundrush,2609,12249,3,50,1b*,P50,Sr88,µg/g,210,number
+49,Groundrush,2609,12249,3,50,1b*,Q50,Sb121,µg/g,--,unreliable
+49,Groundrush,2609,12249,3,50,1b*,R50,Cs133,µg/g,50,number
+49,Groundrush,2609,12249,3,50,1b*,S50,Ba137,µg/g,150,number
+49,Groundrush,2609,12249,3,50,1b*,T50,La139,µg/g,--,unreliable
+49,Groundrush,2609,12249,3,50,1b*,U50,Au197,µg/g,<6.1,limit
+49,Groundrush,2609,12249,3,50,1b*,V50,Pb208,µg/g,<26.5,limit
+49,Groundrush,2609,12249,3,50,1b*,W50,Bi209,µg/g,<20.4,limit
+54,Coyote,,CY1010,1,54,1,D54,Li7,µg/g,<80,limit
+54,Coyote,,CY1010,1,54,1,E54,B11,µg/g,1020,number
+54,Coyote,,CY1010,1,54,1,F54,Na23,µg/g,23500,number
+54,Coyote,,CY1010,1,54,1,G54,Mg24,µg/g,330,number
+54,Coyote,,CY1010,1,54,1,H54,K39,µg/g,9850,number
+54,Coyote,,CY1010,1,54,1,I54,Ca44,µg/g,<20200,limit
+54,Coyote,,CY1010,1,54,1,J54,Mn55,µg/g,<650,limit
+54,Coyote,,CY1010,1,54,1,K54,Fe57,µg/g,1660,number
+54,Coyote,,CY1010,1,54,1,L54,Cu63,µg/g,40,number
+54,Coyote,,CY1010,1,54,1,M54,Zn66,µg/g,180,number
+54,Coyote,,CY1010,1,54,1,N54,As75,µg/g,170,number
+54,Coyote,,CY1010,1,54,1,O54,Rb85,µg/g,<20,limit
+54,Coyote,,CY1010,1,54,1,P54,Sr88,µg/g,100,number
+54,Coyote,,CY1010,1,54,1,Q54,Sb121,µg/g,30,number
+54,Coyote,,CY1010,1,54,1,R54,Cs133,µg/g,30,number
+54,Coyote,,CY1010,1,54,1,S54,Ba137,µg/g,120,number
+54,Coyote,,CY1010,1,54,1,T54,La139,µg/g,<1.9,limit
+54,Coyote,,CY1010,1,54,1,U54,Au197,µg/g,<8.7,limit
+54,Coyote,,CY1010,1,54,1,V54,Pb208,µg/g,12.8,number
+54,Coyote,,CY1010,1,54,1,W54,Bi209,µg/g,<3.1,limit
+54,Coyote,,CY1010,1,55,2,D55,Li7,µg/g,<60,limit
+54,Coyote,,CY1010,1,55,2,E55,B11,µg/g,680,number
+54,Coyote,,CY1010,1,55,2,F55,Na23,µg/g,34000,number
+54,Coyote,,CY1010,1,55,2,G55,Mg24,µg/g,<40,limit
+54,Coyote,,CY1010,1,55,2,H55,K39,µg/g,<720,limit
+54,Coyote,,CY1010,1,55,2,I55,Ca44,µg/g,<14810,limit
+54,Coyote,,CY1010,1,55,2,J55,Mn55,µg/g,710,number
+54,Coyote,,CY1010,1,55,2,K55,Fe57,µg/g,980,number
+54,Coyote,,CY1010,1,55,2,L55,Cu63,µg/g,30,number
+54,Coyote,,CY1010,1,55,2,M55,Zn66,µg/g,120,number
+54,Coyote,,CY1010,1,55,2,N55,As75,µg/g,<80,limit
+54,Coyote,,CY1010,1,55,2,O55,Rb85,µg/g,<10,limit
+54,Coyote,,CY1010,1,55,2,P55,Sr88,µg/g,140,number
+54,Coyote,,CY1010,1,55,2,Q55,Sb121,µg/g,100,number
+54,Coyote,,CY1010,1,55,2,R55,Cs133,µg/g,40,number
+54,Coyote,,CY1010,1,55,2,S55,Ba137,µg/g,<10,limit
+54,Coyote,,CY1010,1,55,2,T55,La139,µg/g,<1.1,limit
+54,Coyote,,CY1010,1,55,2,U55,Au197,µg/g,<6.5,limit
+54,Coyote,,CY1010,1,55,2,V55,Pb208,µg/g,29,number
+54,Coyote,,CY1010,1,55,2,W55,Bi209,µg/g,<2.6,limit
+54,Coyote,,CY1010,1,56,3,D56,Li7,µg/g,150,number
+54,Coyote,,CY1010,1,56,3,E56,B11,µg/g,--,unreliable
+54,Coyote,,CY1010,1,56,3,F56,Na23,µg/g,19700,number
+54,Coyote,,CY1010,1,56,3,G56,Mg24,µg/g,900,number
+54,Coyote,,CY1010,1,56,3,H56,K39,µg/g,29460,number
+54,Coyote,,CY1010,1,56,3,I56,Ca44,µg/g,<5380,limit
+54,Coyote,,CY1010,1,56,3,J56,Mn55,µg/g,<170,limit
+54,Coyote,,CY1010,1,56,3,K56,Fe57,µg/g,--,unreliable
+54,Coyote,,CY1010,1,56,3,L56,Cu63,µg/g,--,unreliable
+54,Coyote,,CY1010,1,56,3,M56,Zn66,µg/g,140,number
+54,Coyote,,CY1010,1,56,3,N56,As75,µg/g,670,number
+54,Coyote,,CY1010,1,56,3,O56,Rb85,µg/g,<10,limit
+54,Coyote,,CY1010,1,56,3,P56,Sr88,µg/g,1,number
+54,Coyote,,CY1010,1,56,3,Q56,Sb121,µg/g,360,number
+54,Coyote,,CY1010,1,56,3,R56,Cs133,µg/g,10,number
+54,Coyote,,CY1010,1,56,3,S56,Ba137,µg/g,<1,limit
+54,Coyote,,CY1010,1,56,3,T56,La139,µg/g,<1,limit
+54,Coyote,,CY1010,1,56,3,U56,Au197,µg/g,--,unreliable
+54,Coyote,,CY1010,1,56,3,V56,Pb208,µg/g,12.4,number
+54,Coyote,,CY1010,1,56,3,W56,Bi209,µg/g,2.6,number
+54,Coyote,,CY1010,1,57,4,D57,Li7,µg/g,<100,limit
+54,Coyote,,CY1010,1,57,4,E57,B11,µg/g,1450,number
+54,Coyote,,CY1010,1,57,4,F57,Na23,µg/g,26200,number
+54,Coyote,,CY1010,1,57,4,G57,Mg24,µg/g,120,number
+54,Coyote,,CY1010,1,57,4,H57,K39,µg/g,4830,number
+54,Coyote,,CY1010,1,57,4,I57,Ca44,µg/g,<24510,limit
+54,Coyote,,CY1010,1,57,4,J57,Mn55,µg/g,<780,limit
+54,Coyote,,CY1010,1,57,4,K57,Fe57,µg/g,1660,number
+54,Coyote,,CY1010,1,57,4,L57,Cu63,µg/g,50,number
+54,Coyote,,CY1010,1,57,4,M57,Zn66,µg/g,170,number
+54,Coyote,,CY1010,1,57,4,N57,As75,µg/g,<150,limit
+54,Coyote,,CY1010,1,57,4,O57,Rb85,µg/g,40,number
+54,Coyote,,CY1010,1,57,4,P57,Sr88,µg/g,<10,limit
+54,Coyote,,CY1010,1,57,4,Q57,Sb121,µg/g,210,number
+54,Coyote,,CY1010,1,57,4,R57,Cs133,µg/g,30,number
+54,Coyote,,CY1010,1,57,4,S57,Ba137,µg/g,<20,limit
+54,Coyote,,CY1010,1,57,4,T57,La139,µg/g,<2.5,limit
+54,Coyote,,CY1010,1,57,4,U57,Au197,µg/g,<10.8,limit
+54,Coyote,,CY1010,1,57,4,V57,Pb208,µg/g,--,unreliable
+54,Coyote,,CY1010,1,57,4,W57,Bi209,µg/g,<4.5,limit
+61,Coyote,,CY1010,2,61,1a,D61,Li7,µg/g,30,number
+61,Coyote,,CY1010,2,61,1a,E61,B11,µg/g,910,number
+61,Coyote,,CY1010,2,61,1a,F61,Na23,µg/g,24300,number
+61,Coyote,,CY1010,2,61,1a,G61,Mg24,µg/g,1140,number
+61,Coyote,,CY1010,2,61,1a,H61,K39,µg/g,24550,number
+61,Coyote,,CY1010,2,61,1a,I61,Ca44,µg/g,25370,number
+61,Coyote,,CY1010,2,61,1a,J61,Mn55,µg/g,480,number
+61,Coyote,,CY1010,2,61,1a,K61,Fe57,µg/g,<910,limit
+61,Coyote,,CY1010,2,61,1a,L61,Cu63,µg/g,230,number
+61,Coyote,,CY1010,2,61,1a,M61,Zn66,µg/g,510,number
+61,Coyote,,CY1010,2,61,1a,N61,As75,µg/g,<40,limit
+61,Coyote,,CY1010,2,61,1a,O61,Rb85,µg/g,80,number
+61,Coyote,,CY1010,2,61,1a,P61,Sr88,µg/g,70,number
+61,Coyote,,CY1010,2,61,1a,Q61,Sb121,µg/g,90,number
+61,Coyote,,CY1010,2,61,1a,R61,Cs133,µg/g,10,number
+61,Coyote,,CY1010,2,61,1a,S61,Ba137,µg/g,340,number
+61,Coyote,,CY1010,2,61,1a,T61,La139,µg/g,<0.6,limit
+61,Coyote,,CY1010,2,61,1a,U61,Au197,µg/g,<3.3,limit
+61,Coyote,,CY1010,2,61,1a,V61,Pb208,µg/g,172,number
+61,Coyote,,CY1010,2,61,1a,W61,Bi209,µg/g,<1.9,limit
+61,Coyote,,CY1010,2,62,1b,D62,Li7,µg/g,<50,limit
+61,Coyote,,CY1010,2,62,1b,E62,B11,µg/g,<220,limit
+61,Coyote,,CY1010,2,62,1b,F62,Na23,µg/g,73400,number
+61,Coyote,,CY1010,2,62,1b,G62,Mg24,µg/g,<30,limit
+61,Coyote,,CY1010,2,62,1b,H62,K39,µg/g,6440,number
+61,Coyote,,CY1010,2,62,1b,I62,Ca44,µg/g,<14870,limit
+61,Coyote,,CY1010,2,62,1b,J62,Mn55,µg/g,<580,limit
+61,Coyote,,CY1010,2,62,1b,K62,Fe57,µg/g,<2140,limit
+61,Coyote,,CY1010,2,62,1b,L62,Cu63,µg/g,130,number
+61,Coyote,,CY1010,2,62,1b,M62,Zn66,µg/g,<100,limit
+61,Coyote,,CY1010,2,62,1b,N62,As75,µg/g,120,number
+61,Coyote,,CY1010,2,62,1b,O62,Rb85,µg/g,60,number
+61,Coyote,,CY1010,2,62,1b,P62,Sr88,µg/g,80,number
+61,Coyote,,CY1010,2,62,1b,Q62,Sb121,µg/g,120,number
+61,Coyote,,CY1010,2,62,1b,R62,Cs133,µg/g,30,number
+61,Coyote,,CY1010,2,62,1b,S62,Ba137,µg/g,<20,limit
+61,Coyote,,CY1010,2,62,1b,T62,La139,µg/g,<2.3,limit
+61,Coyote,,CY1010,2,62,1b,U62,Au197,µg/g,<7.9,limit
+61,Coyote,,CY1010,2,62,1b,V62,Pb208,µg/g,17.5,number
+61,Coyote,,CY1010,2,62,1b,W62,Bi209,µg/g,<7.7,limit
+61,Coyote,,CY1010,2,63,1c,D63,Li7,µg/g,<50,limit
+61,Coyote,,CY1010,2,63,1c,E63,B11,µg/g,2260,number
+61,Coyote,,CY1010,2,63,1c,F63,Na23,µg/g,54600,number
+61,Coyote,,CY1010,2,63,1c,G63,Mg24,µg/g,60,number
+61,Coyote,,CY1010,2,63,1c,H63,K39,µg/g,8230,number
+61,Coyote,,CY1010,2,63,1c,I63,Ca44,µg/g,<14550,limit
+61,Coyote,,CY1010,2,63,1c,J63,Mn55,µg/g,<580,limit
+61,Coyote,,CY1010,2,63,1c,K63,Fe57,µg/g,<2000,limit
+61,Coyote,,CY1010,2,63,1c,L63,Cu63,µg/g,<30,limit
+61,Coyote,,CY1010,2,63,1c,M63,Zn66,µg/g,<100,limit
+61,Coyote,,CY1010,2,63,1c,N63,As75,µg/g,480,number
+61,Coyote,,CY1010,2,63,1c,O63,Rb85,µg/g,40,number
+61,Coyote,,CY1010,2,63,1c,P63,Sr88,µg/g,60,number
+61,Coyote,,CY1010,2,63,1c,Q63,Sb121,µg/g,250,number
+61,Coyote,,CY1010,2,63,1c,R63,Cs133,µg/g,20,number
+61,Coyote,,CY1010,2,63,1c,S63,Ba137,µg/g,<40,limit
+61,Coyote,,CY1010,2,63,1c,T63,La139,µg/g,<1.7,limit
+61,Coyote,,CY1010,2,63,1c,U63,Au197,µg/g,<5.2,limit
+61,Coyote,,CY1010,2,63,1c,V63,Pb208,µg/g,18.4,number
+61,Coyote,,CY1010,2,63,1c,W63,Bi209,µg/g,<7.1,limit
+61,Coyote,,CY1010,2,64,1d,D64,Li7,µg/g,90,number
+61,Coyote,,CY1010,2,64,1d,E64,B11,µg/g,3020,number
+61,Coyote,,CY1010,2,64,1d,F64,Na23,µg/g,40200,number
+61,Coyote,,CY1010,2,64,1d,G64,Mg24,µg/g,<40,limit
+61,Coyote,,CY1010,2,64,1d,H64,K39,µg/g,5620,number
+61,Coyote,,CY1010,2,64,1d,I64,Ca44,µg/g,<15770,limit
+61,Coyote,,CY1010,2,64,1d,J64,Mn55,µg/g,<600,limit
+61,Coyote,,CY1010,2,64,1d,K64,Fe57,µg/g,<2140,limit
+61,Coyote,,CY1010,2,64,1d,L64,Cu63,µg/g,<50,limit
+61,Coyote,,CY1010,2,64,1d,M64,Zn66,µg/g,<110,limit
+61,Coyote,,CY1010,2,64,1d,N64,As75,µg/g,710,number
+61,Coyote,,CY1010,2,64,1d,O64,Rb85,µg/g,<20,limit
+61,Coyote,,CY1010,2,64,1d,P64,Sr88,µg/g,50,number
+61,Coyote,,CY1010,2,64,1d,Q64,Sb121,µg/g,40,number
+61,Coyote,,CY1010,2,64,1d,R64,Cs133,µg/g,70,number
+61,Coyote,,CY1010,2,64,1d,S64,Ba137,µg/g,<20,limit
+61,Coyote,,CY1010,2,64,1d,T64,La139,µg/g,<2.4,limit
+61,Coyote,,CY1010,2,64,1d,U64,Au197,µg/g,<6.9,limit
+61,Coyote,,CY1010,2,64,1d,V64,Pb208,µg/g,<7.6,limit
+61,Coyote,,CY1010,2,64,1d,W64,Bi209,µg/g,<5.3,limit
+61,Coyote,,CY1010,2,65,1e,D65,Li7,µg/g,50,number
+61,Coyote,,CY1010,2,65,1e,E65,B11,µg/g,<160,limit
+61,Coyote,,CY1010,2,65,1e,F65,Na23,µg/g,47100,number
+61,Coyote,,CY1010,2,65,1e,G65,Mg24,µg/g,<20,limit
+61,Coyote,,CY1010,2,65,1e,H65,K39,µg/g,4410,number
+61,Coyote,,CY1010,2,65,1e,I65,Ca44,µg/g,22680,number
+61,Coyote,,CY1010,2,65,1e,J65,Mn55,µg/g,<370,limit
+61,Coyote,,CY1010,2,65,1e,K65,Fe57,µg/g,<1400,limit
+61,Coyote,,CY1010,2,65,1e,L65,Cu63,µg/g,<20,limit
+61,Coyote,,CY1010,2,65,1e,M65,Zn66,µg/g,<70,limit
+61,Coyote,,CY1010,2,65,1e,N65,As75,µg/g,<70,limit
+61,Coyote,,CY1010,2,65,1e,O65,Rb85,µg/g,30,number
+61,Coyote,,CY1010,2,65,1e,P65,Sr88,µg/g,810,number
+61,Coyote,,CY1010,2,65,1e,Q65,Sb121,µg/g,<10,limit
+61,Coyote,,CY1010,2,65,1e,R65,Cs133,µg/g,10,number
+61,Coyote,,CY1010,2,65,1e,S65,Ba137,µg/g,60,number
+61,Coyote,,CY1010,2,65,1e,T65,La139,µg/g,<1.1,limit
+61,Coyote,,CY1010,2,65,1e,U65,Au197,µg/g,<5.2,limit
+61,Coyote,,CY1010,2,65,1e,V65,Pb208,µg/g,<1.7,limit
+61,Coyote,,CY1010,2,65,1e,W65,Bi209,µg/g,<3.6,limit
+69,Dempseys Choice,1894,12086,1,69,1,D69,Li7,µg/g,50,number
+69,Dempseys Choice,1894,12086,1,69,1,E69,B11,µg/g,990,number
+69,Dempseys Choice,1894,12086,1,69,1,F69,Na23,µg/g,30200,number
+69,Dempseys Choice,1894,12086,1,69,1,G69,Mg24,µg/g,<40,limit
+69,Dempseys Choice,1894,12086,1,69,1,H69,K39,µg/g,3870,number
+69,Dempseys Choice,1894,12086,1,69,1,I69,Ca44,µg/g,<14180,limit
+69,Dempseys Choice,1894,12086,1,69,1,J69,Mn55,µg/g,<430,limit
+69,Dempseys Choice,1894,12086,1,69,1,K69,Fe57,µg/g,890,number
+69,Dempseys Choice,1894,12086,1,69,1,L69,Cu63,µg/g,30,number
+69,Dempseys Choice,1894,12086,1,69,1,M69,Zn66,µg/g,110,number
+69,Dempseys Choice,1894,12086,1,69,1,N69,As75,µg/g,140,number
+69,Dempseys Choice,1894,12086,1,69,1,O69,Rb85,µg/g,20,number
+69,Dempseys Choice,1894,12086,1,69,1,P69,Sr88,µg/g,60,number
+69,Dempseys Choice,1894,12086,1,69,1,Q69,Sb121,µg/g,350,number
+69,Dempseys Choice,1894,12086,1,69,1,R69,Cs133,µg/g,30,number
+69,Dempseys Choice,1894,12086,1,69,1,S69,Ba137,µg/g,30,number
+69,Dempseys Choice,1894,12086,1,69,1,T69,La139,µg/g,<1.1,limit
+69,Dempseys Choice,1894,12086,1,69,1,U69,Au197,µg/g,<5.1,limit
+69,Dempseys Choice,1894,12086,1,69,1,V69,Pb208,µg/g,8.5,number
+69,Dempseys Choice,1894,12086,1,69,1,W69,Bi209,µg/g,<1.9,limit
+69,Dempseys Choice,1894,12086,1,70,3,D70,Li7,µg/g,50,number
+69,Dempseys Choice,1894,12086,1,70,3,E70,B11,µg/g,540,number
+69,Dempseys Choice,1894,12086,1,70,3,F70,Na23,µg/g,31900,number
+69,Dempseys Choice,1894,12086,1,70,3,G70,Mg24,µg/g,20,number
+69,Dempseys Choice,1894,12086,1,70,3,H70,K39,µg/g,2330,number
+69,Dempseys Choice,1894,12086,1,70,3,I70,Ca44,µg/g,<3410,limit
+69,Dempseys Choice,1894,12086,1,70,3,J70,Mn55,µg/g,<100,limit
+69,Dempseys Choice,1894,12086,1,70,3,K70,Fe57,µg/g,190,number
+69,Dempseys Choice,1894,12086,1,70,3,L70,Cu63,µg/g,10,number
+69,Dempseys Choice,1894,12086,1,70,3,M70,Zn66,µg/g,30,number
+69,Dempseys Choice,1894,12086,1,70,3,N70,As75,µg/g,50,number
+69,Dempseys Choice,1894,12086,1,70,3,O70,Rb85,µg/g,20,number
+69,Dempseys Choice,1894,12086,1,70,3,P70,Sr88,µg/g,380,number
+69,Dempseys Choice,1894,12086,1,70,3,Q70,Sb121,µg/g,40,number
+69,Dempseys Choice,1894,12086,1,70,3,R70,Cs133,µg/g,50,number
+69,Dempseys Choice,1894,12086,1,70,3,S70,Ba137,µg/g,140,number
+69,Dempseys Choice,1894,12086,1,70,3,T70,La139,µg/g,198.4,number
+69,Dempseys Choice,1894,12086,1,70,3,U70,Au197,µg/g,<1.2,limit
+69,Dempseys Choice,1894,12086,1,70,3,V70,Pb208,µg/g,2.2,number
+69,Dempseys Choice,1894,12086,1,70,3,W70,Bi209,µg/g,<0.5,limit
+69,Dempseys Choice,1894,12086,1,71,5,D71,Li7,µg/g,40,number
+69,Dempseys Choice,1894,12086,1,71,5,E71,B11,µg/g,680,number
+69,Dempseys Choice,1894,12086,1,71,5,F71,Na23,µg/g,31200,number
+69,Dempseys Choice,1894,12086,1,71,5,G71,Mg24,µg/g,<20,limit
+69,Dempseys Choice,1894,12086,1,71,5,H71,K39,µg/g,5930,number
+69,Dempseys Choice,1894,12086,1,71,5,I71,Ca44,µg/g,<7170,limit
+69,Dempseys Choice,1894,12086,1,71,5,J71,Mn55,µg/g,<220,limit
+69,Dempseys Choice,1894,12086,1,71,5,K71,Fe57,µg/g,420,number
+69,Dempseys Choice,1894,12086,1,71,5,L71,Cu63,µg/g,10,number
+69,Dempseys Choice,1894,12086,1,71,5,M71,Zn66,µg/g,60,number
+69,Dempseys Choice,1894,12086,1,71,5,N71,As75,µg/g,<40,limit
+69,Dempseys Choice,1894,12086,1,71,5,O71,Rb85,µg/g,50,number
+69,Dempseys Choice,1894,12086,1,71,5,P71,Sr88,µg/g,270,number
+69,Dempseys Choice,1894,12086,1,71,5,Q71,Sb121,µg/g,20,number
+69,Dempseys Choice,1894,12086,1,71,5,R71,Cs133,µg/g,70,number
+69,Dempseys Choice,1894,12086,1,71,5,S71,Ba137,µg/g,220,number
+69,Dempseys Choice,1894,12086,1,71,5,T71,La139,µg/g,1.2,number
+69,Dempseys Choice,1894,12086,1,71,5,U71,Au197,µg/g,<2.1,limit
+69,Dempseys Choice,1894,12086,1,71,5,V71,Pb208,µg/g,5.2,number
+69,Dempseys Choice,1894,12086,1,71,5,W71,Bi209,µg/g,1.3,number
+69,Dempseys Choice,1894,12086,1,72,7,D72,Li7,µg/g,90,number
+69,Dempseys Choice,1894,12086,1,72,7,E72,B11,µg/g,750,number
+69,Dempseys Choice,1894,12086,1,72,7,F72,Na23,µg/g,27400,number
+69,Dempseys Choice,1894,12086,1,72,7,G72,Mg24,µg/g,<50,limit
+69,Dempseys Choice,1894,12086,1,72,7,H72,K39,µg/g,10160,number
+69,Dempseys Choice,1894,12086,1,72,7,I72,Ca44,µg/g,<21260,limit
+69,Dempseys Choice,1894,12086,1,72,7,J72,Mn55,µg/g,<670,limit
+69,Dempseys Choice,1894,12086,1,72,7,K72,Fe57,µg/g,1310,number
+69,Dempseys Choice,1894,12086,1,72,7,L72,Cu63,µg/g,40,number
+69,Dempseys Choice,1894,12086,1,72,7,M72,Zn66,µg/g,140,number
+69,Dempseys Choice,1894,12086,1,72,7,N72,As75,µg/g,160,number
+69,Dempseys Choice,1894,12086,1,72,7,O72,Rb85,µg/g,40,number
+69,Dempseys Choice,1894,12086,1,72,7,P72,Sr88,µg/g,40,number
+69,Dempseys Choice,1894,12086,1,72,7,Q72,Sb121,µg/g,430,number
+69,Dempseys Choice,1894,12086,1,72,7,R72,Cs133,µg/g,40,number
+69,Dempseys Choice,1894,12086,1,72,7,S72,Ba137,µg/g,<10,limit
+69,Dempseys Choice,1894,12086,1,72,7,T72,La139,µg/g,<1.1,limit
+69,Dempseys Choice,1894,12086,1,72,7,U72,Au197,µg/g,<7,limit
+69,Dempseys Choice,1894,12086,1,72,7,V72,Pb208,µg/g,<4.4,limit
+69,Dempseys Choice,1894,12086,1,72,7,W72,Bi209,µg/g,<2.2,limit
+76,Dempseys Choice,1894,12086,2,76,2a,D76,Li7,µg/g,160,number
+76,Dempseys Choice,1894,12086,2,76,2a,E76,B11,µg/g,880,number
+76,Dempseys Choice,1894,12086,2,76,2a,F76,Na23,µg/g,33900,number
+76,Dempseys Choice,1894,12086,2,76,2a,G76,Mg24,µg/g,7280,number
+76,Dempseys Choice,1894,12086,2,76,2a,H76,K39,µg/g,8120,number
+76,Dempseys Choice,1894,12086,2,76,2a,I76,Ca44,µg/g,<9180,limit
+76,Dempseys Choice,1894,12086,2,76,2a,J76,Mn55,µg/g,<380,limit
+76,Dempseys Choice,1894,12086,2,76,2a,K76,Fe57,µg/g,<1370,limit
+76,Dempseys Choice,1894,12086,2,76,2a,L76,Cu63,µg/g,80,number
+76,Dempseys Choice,1894,12086,2,76,2a,M76,Zn66,µg/g,220,number
+76,Dempseys Choice,1894,12086,2,76,2a,N76,As75,µg/g,240,number
+76,Dempseys Choice,1894,12086,2,76,2a,O76,Rb85,µg/g,20,number
+76,Dempseys Choice,1894,12086,2,76,2a,P76,Sr88,µg/g,20,number
+76,Dempseys Choice,1894,12086,2,76,2a,Q76,Sb121,µg/g,<20,limit
+76,Dempseys Choice,1894,12086,2,76,2a,R76,Cs133,µg/g,40,number
+76,Dempseys Choice,1894,12086,2,76,2a,S76,Ba137,µg/g,20,number
+76,Dempseys Choice,1894,12086,2,76,2a,T76,La139,µg/g,--,unreliable
+76,Dempseys Choice,1894,12086,2,76,2a,U76,Au197,µg/g,<1.7,limit
+76,Dempseys Choice,1894,12086,2,76,2a,V76,Pb208,µg/g,119.7,number
+76,Dempseys Choice,1894,12086,2,76,2a,W76,Bi209,µg/g,<5.2,limit
+76,Dempseys Choice,1894,12086,2,77,2c,D77,Li7,µg/g,310,number
+76,Dempseys Choice,1894,12086,2,77,2c,E77,B11,µg/g,1770,number
+76,Dempseys Choice,1894,12086,2,77,2c,F77,Na23,µg/g,36000,number
+76,Dempseys Choice,1894,12086,2,77,2c,G77,Mg24,µg/g,<60,limit
+76,Dempseys Choice,1894,12086,2,77,2c,H77,K39,µg/g,2740,number
+76,Dempseys Choice,1894,12086,2,77,2c,I77,Ca44,µg/g,<20810,limit
+76,Dempseys Choice,1894,12086,2,77,2c,J77,Mn55,µg/g,<880,limit
+76,Dempseys Choice,1894,12086,2,77,2c,K77,Fe57,µg/g,<3160,limit
+76,Dempseys Choice,1894,12086,2,77,2c,L77,Cu63,µg/g,<60,limit
+76,Dempseys Choice,1894,12086,2,77,2c,M77,Zn66,µg/g,160,number
+76,Dempseys Choice,1894,12086,2,77,2c,N77,As75,µg/g,580,number
+76,Dempseys Choice,1894,12086,2,77,2c,O77,Rb85,µg/g,30,number
+76,Dempseys Choice,1894,12086,2,77,2c,P77,Sr88,µg/g,10,number
+76,Dempseys Choice,1894,12086,2,77,2c,Q77,Sb121,µg/g,420,number
+76,Dempseys Choice,1894,12086,2,77,2c,R77,Cs133,µg/g,<20,limit
+76,Dempseys Choice,1894,12086,2,77,2c,S77,Ba137,µg/g,<60,limit
+76,Dempseys Choice,1894,12086,2,77,2c,T77,La139,µg/g,<3,limit
+76,Dempseys Choice,1894,12086,2,77,2c,U77,Au197,µg/g,<4.1,limit
+76,Dempseys Choice,1894,12086,2,77,2c,V77,Pb208,µg/g,<4.8,limit
+76,Dempseys Choice,1894,12086,2,77,2c,W77,Bi209,µg/g,<10.6,limit
+76,Dempseys Choice,1894,12086,2,78,2e,D78,Li7,µg/g,<70,limit
+76,Dempseys Choice,1894,12086,2,78,2e,E78,B11,µg/g,2770,number
+76,Dempseys Choice,1894,12086,2,78,2e,F78,Na23,µg/g,44000,number
+76,Dempseys Choice,1894,12086,2,78,2e,G78,Mg24,µg/g,<50,limit
+76,Dempseys Choice,1894,12086,2,78,2e,H78,K39,µg/g,8210,number
+76,Dempseys Choice,1894,12086,2,78,2e,I78,Ca44,µg/g,<20090,limit
+76,Dempseys Choice,1894,12086,2,78,2e,J78,Mn55,µg/g,<860,limit
+76,Dempseys Choice,1894,12086,2,78,2e,K78,Fe57,µg/g,<2750,limit
+76,Dempseys Choice,1894,12086,2,78,2e,L78,Cu63,µg/g,<70,limit
+76,Dempseys Choice,1894,12086,2,78,2e,M78,Zn66,µg/g,<150,limit
+76,Dempseys Choice,1894,12086,2,78,2e,N78,As75,µg/g,--,unreliable
+76,Dempseys Choice,1894,12086,2,78,2e,O78,Rb85,µg/g,80,number
+76,Dempseys Choice,1894,12086,2,78,2e,P78,Sr88,µg/g,10,number
+76,Dempseys Choice,1894,12086,2,78,2e,Q78,Sb121,µg/g,--,unreliable
+76,Dempseys Choice,1894,12086,2,78,2e,R78,Cs133,µg/g,60,number
+76,Dempseys Choice,1894,12086,2,78,2e,S78,Ba137,µg/g,<30,limit
+76,Dempseys Choice,1894,12086,2,78,2e,T78,La139,µg/g,<2.8,limit
+76,Dempseys Choice,1894,12086,2,78,2e,U78,Au197,µg/g,<3.4,limit
+76,Dempseys Choice,1894,12086,2,78,2e,V78,Pb208,µg/g,14.2,number
+76,Dempseys Choice,1894,12086,2,78,2e,W78,Bi209,µg/g,<11.3,limit
+76,Dempseys Choice,1894,12086,2,79,2f,D79,Li7,µg/g,<80,limit
+76,Dempseys Choice,1894,12086,2,79,2f,E79,B11,µg/g,1060,number
+76,Dempseys Choice,1894,12086,2,79,2f,F79,Na23,µg/g,51700,number
+76,Dempseys Choice,1894,12086,2,79,2f,G79,Mg24,µg/g,<50,limit
+76,Dempseys Choice,1894,12086,2,79,2f,H79,K39,µg/g,12260,number
+76,Dempseys Choice,1894,12086,2,79,2f,I79,Ca44,µg/g,<22580,limit
+76,Dempseys Choice,1894,12086,2,79,2f,J79,Mn55,µg/g,<960,limit
+76,Dempseys Choice,1894,12086,2,79,2f,K79,Fe57,µg/g,<3010,limit
+76,Dempseys Choice,1894,12086,2,79,2f,L79,Cu63,µg/g,<70,limit
+76,Dempseys Choice,1894,12086,2,79,2f,M79,Zn66,µg/g,<190,limit
+76,Dempseys Choice,1894,12086,2,79,2f,N79,As75,µg/g,320,number
+76,Dempseys Choice,1894,12086,2,79,2f,O79,Rb85,µg/g,110,number
+76,Dempseys Choice,1894,12086,2,79,2f,P79,Sr88,µg/g,230,number
+76,Dempseys Choice,1894,12086,2,79,2f,Q79,Sb121,µg/g,420,number
+76,Dempseys Choice,1894,12086,2,79,2f,R79,Cs133,µg/g,90,number
+76,Dempseys Choice,1894,12086,2,79,2f,S79,Ba137,µg/g,180,number
+76,Dempseys Choice,1894,12086,2,79,2f,T79,La139,µg/g,<2.8,limit
+76,Dempseys Choice,1894,12086,2,79,2f,U79,Au197,µg/g,<3.2,limit
+76,Dempseys Choice,1894,12086,2,79,2f,V79,Pb208,µg/g,<9.7,limit
+76,Dempseys Choice,1894,12086,2,79,2f,W79,Bi209,µg/g,<7,limit
+76,Dempseys Choice,1894,12086,2,80,2g,D80,Li7,µg/g,120,number
+76,Dempseys Choice,1894,12086,2,80,2g,E80,B11,µg/g,1110,number
+76,Dempseys Choice,1894,12086,2,80,2g,F80,Na23,µg/g,48800,number
+76,Dempseys Choice,1894,12086,2,80,2g,G80,Mg24,µg/g,80,number
+76,Dempseys Choice,1894,12086,2,80,2g,H80,K39,µg/g,7950,number
+76,Dempseys Choice,1894,12086,2,80,2g,I80,Ca44,µg/g,<19400,limit
+76,Dempseys Choice,1894,12086,2,80,2g,J80,Mn55,µg/g,<820,limit
+76,Dempseys Choice,1894,12086,2,80,2g,K80,Fe57,µg/g,<2670,limit
+76,Dempseys Choice,1894,12086,2,80,2g,L80,Cu63,µg/g,<60,limit
+76,Dempseys Choice,1894,12086,2,80,2g,M80,Zn66,µg/g,<150,limit
+76,Dempseys Choice,1894,12086,2,80,2g,N80,As75,µg/g,240,number
+76,Dempseys Choice,1894,12086,2,80,2g,O80,Rb85,µg/g,60,number
+76,Dempseys Choice,1894,12086,2,80,2g,P80,Sr88,µg/g,150,number
+76,Dempseys Choice,1894,12086,2,80,2g,Q80,Sb121,µg/g,40,number
+76,Dempseys Choice,1894,12086,2,80,2g,R80,Cs133,µg/g,80,number
+76,Dempseys Choice,1894,12086,2,80,2g,S80,Ba137,µg/g,120,number
+76,Dempseys Choice,1894,12086,2,80,2g,T80,La139,µg/g,--,unreliable
+76,Dempseys Choice,1894,12086,2,80,2g,U80,Au197,µg/g,<2.9,limit
+76,Dempseys Choice,1894,12086,2,80,2g,V80,Pb208,µg/g,10.6,number
+76,Dempseys Choice,1894,12086,2,80,2g,W80,Bi209,µg/g,<9.9,limit
+76,Dempseys Choice,1894,12086,2,81,2i,D81,Li7,µg/g,160,number
+76,Dempseys Choice,1894,12086,2,81,2i,E81,B11,µg/g,870,number
+76,Dempseys Choice,1894,12086,2,81,2i,F81,Na23,µg/g,55100,number
+76,Dempseys Choice,1894,12086,2,81,2i,G81,Mg24,µg/g,60,number
+76,Dempseys Choice,1894,12086,2,81,2i,H81,K39,µg/g,9230,number
+76,Dempseys Choice,1894,12086,2,81,2i,I81,Ca44,µg/g,<4790,limit
+76,Dempseys Choice,1894,12086,2,81,2i,J81,Mn55,µg/g,<200,limit
+76,Dempseys Choice,1894,12086,2,81,2i,K81,Fe57,µg/g,<670,limit
+76,Dempseys Choice,1894,12086,2,81,2i,L81,Cu63,µg/g,<20,limit
+76,Dempseys Choice,1894,12086,2,81,2i,M81,Zn66,µg/g,180,number
+76,Dempseys Choice,1894,12086,2,81,2i,N81,As75,µg/g,<30,limit
+76,Dempseys Choice,1894,12086,2,81,2i,O81,Rb85,µg/g,80,number
+76,Dempseys Choice,1894,12086,2,81,2i,P81,Sr88,µg/g,610,number
+76,Dempseys Choice,1894,12086,2,81,2i,Q81,Sb121,µg/g,100,number
+76,Dempseys Choice,1894,12086,2,81,2i,R81,Cs133,µg/g,60,number
+76,Dempseys Choice,1894,12086,2,81,2i,S81,Ba137,µg/g,290,number
+76,Dempseys Choice,1894,12086,2,81,2i,T81,La139,µg/g,<0.5,limit
+76,Dempseys Choice,1894,12086,2,81,2i,U81,Au197,µg/g,<0.7,limit
+76,Dempseys Choice,1894,12086,2,81,2i,V81,Pb208,µg/g,94.6,number
+76,Dempseys Choice,1894,12086,2,81,2i,W81,Bi209,µg/g,<2.8,limit
+76,Dempseys Choice,1894,12086,2,82,2j,D82,Li7,µg/g,<70,limit
+76,Dempseys Choice,1894,12086,2,82,2j,E82,B11,µg/g,1990,number
+76,Dempseys Choice,1894,12086,2,82,2j,F82,Na23,µg/g,53800,number
+76,Dempseys Choice,1894,12086,2,82,2j,G82,Mg24,µg/g,<60,limit
+76,Dempseys Choice,1894,12086,2,82,2j,H82,K39,µg/g,<1560,limit
+76,Dempseys Choice,1894,12086,2,82,2j,I82,Ca44,µg/g,<24050,limit
+76,Dempseys Choice,1894,12086,2,82,2j,J82,Mn55,µg/g,<1020,limit
+76,Dempseys Choice,1894,12086,2,82,2j,K82,Fe57,µg/g,<3520,limit
+76,Dempseys Choice,1894,12086,2,82,2j,L82,Cu63,µg/g,<60,limit
+76,Dempseys Choice,1894,12086,2,82,2j,M82,Zn66,µg/g,<230,limit
+76,Dempseys Choice,1894,12086,2,82,2j,N82,As75,µg/g,930,number
+76,Dempseys Choice,1894,12086,2,82,2j,O82,Rb85,µg/g,50,number
+76,Dempseys Choice,1894,12086,2,82,2j,P82,Sr88,µg/g,<20,limit
+76,Dempseys Choice,1894,12086,2,82,2j,Q82,Sb121,µg/g,--,unreliable
+76,Dempseys Choice,1894,12086,2,82,2j,R82,Cs133,µg/g,<20,limit
+76,Dempseys Choice,1894,12086,2,82,2j,S82,Ba137,µg/g,<30,limit
+76,Dempseys Choice,1894,12086,2,82,2j,T82,La139,µg/g,<3.3,limit
+76,Dempseys Choice,1894,12086,2,82,2j,U82,Au197,µg/g,<3.3,limit
+76,Dempseys Choice,1894,12086,2,82,2j,V82,Pb208,µg/g,<11.3,limit
+76,Dempseys Choice,1894,12086,2,82,2j,W82,Bi209,µg/g,<10.1,limit
+86,Kurinelli,866,12088,1,86,2,D86,Li7,µg/g,40,number
+86,Kurinelli,866,12088,1,86,2,E86,B11,µg/g,210,number
+86,Kurinelli,866,12088,1,86,2,F86,Na23,µg/g,23000,number
+86,Kurinelli,866,12088,1,86,2,G86,Mg24,µg/g,20,number
+86,Kurinelli,866,12088,1,86,2,H86,K39,µg/g,6900,number
+86,Kurinelli,866,12088,1,86,2,I86,Ca44,µg/g,8440,number
+86,Kurinelli,866,12088,1,86,2,J86,Mn55,µg/g,440,number
+86,Kurinelli,866,12088,1,86,2,K86,Fe57,µg/g,310,number
+86,Kurinelli,866,12088,1,86,2,L86,Cu63,µg/g,1,number
+86,Kurinelli,866,12088,1,86,2,M86,Zn66,µg/g,160,number
+86,Kurinelli,866,12088,1,86,2,N86,As75,µg/g,<10,limit
+86,Kurinelli,866,12088,1,86,2,O86,Rb85,µg/g,40,number
+86,Kurinelli,866,12088,1,86,2,P86,Sr88,µg/g,330,number
+86,Kurinelli,866,12088,1,86,2,Q86,Sb121,µg/g,<1,limit
+86,Kurinelli,866,12088,1,86,2,R86,Cs133,µg/g,40,number
+86,Kurinelli,866,12088,1,86,2,S86,Ba137,µg/g,390,number
+86,Kurinelli,866,12088,1,86,2,T86,La139,µg/g,<1,limit
+86,Kurinelli,866,12088,1,86,2,U86,Au197,µg/g,<1.1,limit
+86,Kurinelli,866,12088,1,86,2,V86,Pb208,µg/g,118.2,number
+86,Kurinelli,866,12088,1,86,2,W86,Bi209,µg/g,<0.8,limit
+86,Kurinelli,866,12088,1,87,3,D87,Li7,µg/g,70,number
+86,Kurinelli,866,12088,1,87,3,E87,B11,µg/g,130,number
+86,Kurinelli,866,12088,1,87,3,F87,Na23,µg/g,10000,number
+86,Kurinelli,866,12088,1,87,3,G87,Mg24,µg/g,<20,limit
+86,Kurinelli,866,12088,1,87,3,H87,K39,µg/g,1990,number
+86,Kurinelli,866,12088,1,87,3,I87,Ca44,µg/g,23380,number
+86,Kurinelli,866,12088,1,87,3,J87,Mn55,µg/g,350,number
+86,Kurinelli,866,12088,1,87,3,K87,Fe57,µg/g,520,number
+86,Kurinelli,866,12088,1,87,3,L87,Cu63,µg/g,20,number
+86,Kurinelli,866,12088,1,87,3,M87,Zn66,µg/g,20,number
+86,Kurinelli,866,12088,1,87,3,N87,As75,µg/g,30,number
+86,Kurinelli,866,12088,1,87,3,O87,Rb85,µg/g,10,number
+86,Kurinelli,866,12088,1,87,3,P87,Sr88,µg/g,20,number
+86,Kurinelli,866,12088,1,87,3,Q87,Sb121,µg/g,<10,limit
+86,Kurinelli,866,12088,1,87,3,R87,Cs133,µg/g,30,number
+86,Kurinelli,866,12088,1,87,3,S87,Ba137,µg/g,<10,limit
+86,Kurinelli,866,12088,1,87,3,T87,La139,µg/g,<0.6,limit
+86,Kurinelli,866,12088,1,87,3,U87,Au197,µg/g,<2.9,limit
+86,Kurinelli,866,12088,1,87,3,V87,Pb208,µg/g,<2.2,limit
+86,Kurinelli,866,12088,1,87,3,W87,Bi209,µg/g,<2.2,limit
+86,Kurinelli,866,12088,1,88,4,D88,Li7,µg/g,<40,limit
+86,Kurinelli,866,12088,1,88,4,E88,B11,µg/g,140,number
+86,Kurinelli,866,12088,1,88,4,F88,Na23,µg/g,24300,number
+86,Kurinelli,866,12088,1,88,4,G88,Mg24,µg/g,<40,limit
+86,Kurinelli,866,12088,1,88,4,H88,K39,µg/g,9670,number
+86,Kurinelli,866,12088,1,88,4,I88,Ca44,µg/g,6810,number
+86,Kurinelli,866,12088,1,88,4,J88,Mn55,µg/g,100,number
+86,Kurinelli,866,12088,1,88,4,K88,Fe57,µg/g,750,number
+86,Kurinelli,866,12088,1,88,4,L88,Cu63,µg/g,20,number
+86,Kurinelli,866,12088,1,88,4,M88,Zn66,µg/g,40,number
+86,Kurinelli,866,12088,1,88,4,N88,As75,µg/g,<30,limit
+86,Kurinelli,866,12088,1,88,4,O88,Rb85,µg/g,60,number
+86,Kurinelli,866,12088,1,88,4,P88,Sr88,µg/g,410,number
+86,Kurinelli,866,12088,1,88,4,Q88,Sb121,µg/g,<10,limit
+86,Kurinelli,866,12088,1,88,4,R88,Cs133,µg/g,60,number
+86,Kurinelli,866,12088,1,88,4,S88,Ba137,µg/g,240,number
+86,Kurinelli,866,12088,1,88,4,T88,La139,µg/g,<0.8,limit
+86,Kurinelli,866,12088,1,88,4,U88,Au197,µg/g,<3.4,limit
+86,Kurinelli,866,12088,1,88,4,V88,Pb208,µg/g,56.7,number
+86,Kurinelli,866,12088,1,88,4,W88,Bi209,µg/g,<1.9,limit
+86,Kurinelli,866,12088,1,89,5,D89,Li7,µg/g,30,number
+86,Kurinelli,866,12088,1,89,5,E89,B11,µg/g,270,number
+86,Kurinelli,866,12088,1,89,5,F89,Na23,µg/g,20700,number
+86,Kurinelli,866,12088,1,89,5,G89,Mg24,µg/g,20,number
+86,Kurinelli,866,12088,1,89,5,H89,K39,µg/g,5180,number
+86,Kurinelli,866,12088,1,89,5,I89,Ca44,µg/g,11170,number
+86,Kurinelli,866,12088,1,89,5,J89,Mn55,µg/g,270,number
+86,Kurinelli,866,12088,1,89,5,K89,Fe57,µg/g,280,number
+86,Kurinelli,866,12088,1,89,5,L89,Cu63,µg/g,10,number
+86,Kurinelli,866,12088,1,89,5,M89,Zn66,µg/g,130,number
+86,Kurinelli,866,12088,1,89,5,N89,As75,µg/g,<20,limit
+86,Kurinelli,866,12088,1,89,5,O89,Rb85,µg/g,40,number
+86,Kurinelli,866,12088,1,89,5,P89,Sr88,µg/g,400,number
+86,Kurinelli,866,12088,1,89,5,Q89,Sb121,µg/g,<10,limit
+86,Kurinelli,866,12088,1,89,5,R89,Cs133,µg/g,30,number
+86,Kurinelli,866,12088,1,89,5,S89,Ba137,µg/g,230,number
+86,Kurinelli,866,12088,1,89,5,T89,La139,µg/g,<0.3,limit
+86,Kurinelli,866,12088,1,89,5,U89,Au197,µg/g,<1.1,limit
+86,Kurinelli,866,12088,1,89,5,V89,Pb208,µg/g,87.8,number
+86,Kurinelli,866,12088,1,89,5,W89,Bi209,µg/g,<0.8,limit
+93,Kurinelli,866,12088,2,93,1a,D93,Li7,µg/g,70,number
+93,Kurinelli,866,12088,2,93,1a,E93,B11,µg/g,250,number
+93,Kurinelli,866,12088,2,93,1a,F93,Na23,µg/g,38300,number
+93,Kurinelli,866,12088,2,93,1a,G93,Mg24,µg/g,70,number
+93,Kurinelli,866,12088,2,93,1a,H93,K39,µg/g,5810,number
+93,Kurinelli,866,12088,2,93,1a,I93,Ca44,µg/g,19690,number
+93,Kurinelli,866,12088,2,93,1a,J93,Mn55,µg/g,<180,limit
+93,Kurinelli,866,12088,2,93,1a,K93,Fe57,µg/g,<640,limit
+93,Kurinelli,866,12088,2,93,1a,L93,Cu63,µg/g,<10,limit
+93,Kurinelli,866,12088,2,93,1a,M93,Zn66,µg/g,100,number
+93,Kurinelli,866,12088,2,93,1a,N93,As75,µg/g,<30,limit
+93,Kurinelli,866,12088,2,93,1a,O93,Rb85,µg/g,60,number
+93,Kurinelli,866,12088,2,93,1a,P93,Sr88,µg/g,440,number
+93,Kurinelli,866,12088,2,93,1a,Q93,Sb121,µg/g,10,number
+93,Kurinelli,866,12088,2,93,1a,R93,Cs133,µg/g,50,number
+93,Kurinelli,866,12088,2,93,1a,S93,Ba137,µg/g,280,number
+93,Kurinelli,866,12088,2,93,1a,T93,La139,µg/g,<0.5,limit
+93,Kurinelli,866,12088,2,93,1a,U93,Au197,µg/g,<2.1,limit
+93,Kurinelli,866,12088,2,93,1a,V93,Pb208,µg/g,0.8,number
+93,Kurinelli,866,12088,2,93,1a,W93,Bi209,µg/g,<2,limit
+93,Kurinelli,866,12088,2,94,1b,D94,Li7,µg/g,60,number
+93,Kurinelli,866,12088,2,94,1b,E94,B11,µg/g,370,number
+93,Kurinelli,866,12088,2,94,1b,F94,Na23,µg/g,33100,number
+93,Kurinelli,866,12088,2,94,1b,G94,Mg24,µg/g,50,number
+93,Kurinelli,866,12088,2,94,1b,H94,K39,µg/g,7520,number
+93,Kurinelli,866,12088,2,94,1b,I94,Ca44,µg/g,18280,number
+93,Kurinelli,866,12088,2,94,1b,J94,Mn55,µg/g,450,number
+93,Kurinelli,866,12088,2,94,1b,K94,Fe57,µg/g,1030,number
+93,Kurinelli,866,12088,2,94,1b,L94,Cu63,µg/g,<10,limit
+93,Kurinelli,866,12088,2,94,1b,M94,Zn66,µg/g,250,number
+93,Kurinelli,866,12088,2,94,1b,N94,As75,µg/g,<10,limit
+93,Kurinelli,866,12088,2,94,1b,O94,Rb85,µg/g,60,number
+93,Kurinelli,866,12088,2,94,1b,P94,Sr88,µg/g,550,number
+93,Kurinelli,866,12088,2,94,1b,Q94,Sb121,µg/g,10,number
+93,Kurinelli,866,12088,2,94,1b,R94,Cs133,µg/g,40,number
+93,Kurinelli,866,12088,2,94,1b,S94,Ba137,µg/g,400,number
+93,Kurinelli,866,12088,2,94,1b,T94,La139,µg/g,<0.5,limit
+93,Kurinelli,866,12088,2,94,1b,U94,Au197,µg/g,<0.6,limit
+93,Kurinelli,866,12088,2,94,1b,V94,Pb208,µg/g,125.3,number
+93,Kurinelli,866,12088,2,94,1b,W94,Bi209,µg/g,<1,limit
+93,Kurinelli,866,12088,2,95,1d,D95,Li7,µg/g,80,number
+93,Kurinelli,866,12088,2,95,1d,E95,B11,µg/g,580,number
+93,Kurinelli,866,12088,2,95,1d,F95,Na23,µg/g,41200,number
+93,Kurinelli,866,12088,2,95,1d,G95,Mg24,µg/g,60,number
+93,Kurinelli,866,12088,2,95,1d,H95,K39,µg/g,6060,number
+93,Kurinelli,866,12088,2,95,1d,I95,Ca44,µg/g,<11080,limit
+93,Kurinelli,866,12088,2,95,1d,J95,Mn55,µg/g,<500,limit
+93,Kurinelli,866,12088,2,95,1d,K95,Fe57,µg/g,<1790,limit
+93,Kurinelli,866,12088,2,95,1d,L95,Cu63,µg/g,<40,limit
+93,Kurinelli,866,12088,2,95,1d,M95,Zn66,µg/g,340,number
+93,Kurinelli,866,12088,2,95,1d,N95,As75,µg/g,<90,limit
+93,Kurinelli,866,12088,2,95,1d,O95,Rb85,µg/g,50,number
+93,Kurinelli,866,12088,2,95,1d,P95,Sr88,µg/g,430,number
+93,Kurinelli,866,12088,2,95,1d,Q95,Sb121,µg/g,30,number
+93,Kurinelli,866,12088,2,95,1d,R95,Cs133,µg/g,50,number
+93,Kurinelli,866,12088,2,95,1d,S95,Ba137,µg/g,420,number
+93,Kurinelli,866,12088,2,95,1d,T95,La139,µg/g,--,unreliable
+93,Kurinelli,866,12088,2,95,1d,U95,Au197,µg/g,<6.5,limit
+93,Kurinelli,866,12088,2,95,1d,V95,Pb208,µg/g,155.6,number
+93,Kurinelli,866,12088,2,95,1d,W95,Bi209,µg/g,<7.4,limit
+93,Kurinelli,866,12088,2,96,1e,D96,Li7,µg/g,30,number
+93,Kurinelli,866,12088,2,96,1e,E96,B11,µg/g,360,number
+93,Kurinelli,866,12088,2,96,1e,F96,Na23,µg/g,27400,number
+93,Kurinelli,866,12088,2,96,1e,G96,Mg24,µg/g,110,number
+93,Kurinelli,866,12088,2,96,1e,H96,K39,µg/g,5640,number
+93,Kurinelli,866,12088,2,96,1e,I96,Ca44,µg/g,17070,number
+93,Kurinelli,866,12088,2,96,1e,J96,Mn55,µg/g,500,number
+93,Kurinelli,866,12088,2,96,1e,K96,Fe57,µg/g,1200,number
+93,Kurinelli,866,12088,2,96,1e,L96,Cu63,µg/g,<1,limit
+93,Kurinelli,866,12088,2,96,1e,M96,Zn66,µg/g,220,number
+93,Kurinelli,866,12088,2,96,1e,N96,As75,µg/g,<10,limit
+93,Kurinelli,866,12088,2,96,1e,O96,Rb85,µg/g,50,number
+93,Kurinelli,866,12088,2,96,1e,P96,Sr88,µg/g,690,number
+93,Kurinelli,866,12088,2,96,1e,Q96,Sb121,µg/g,1,number
+93,Kurinelli,866,12088,2,96,1e,R96,Cs133,µg/g,30,number
+93,Kurinelli,866,12088,2,96,1e,S96,Ba137,µg/g,660,number
+93,Kurinelli,866,12088,2,96,1e,T96,La139,µg/g,<1,limit
+93,Kurinelli,866,12088,2,96,1e,U96,Au197,µg/g,<0.8,limit
+93,Kurinelli,866,12088,2,96,1e,V96,Pb208,µg/g,147.2,number
+93,Kurinelli,866,12088,2,96,1e,W96,Bi209,µg/g,<1,limit
+93,Kurinelli,866,12088,2,97,1f,D97,Li7,µg/g,130,number
+93,Kurinelli,866,12088,2,97,1f,E97,B11,µg/g,440,number
+93,Kurinelli,866,12088,2,97,1f,F97,Na23,µg/g,44100,number
+93,Kurinelli,866,12088,2,97,1f,G97,Mg24,µg/g,70,number
+93,Kurinelli,866,12088,2,97,1f,H97,K39,µg/g,4870,number
+93,Kurinelli,866,12088,2,97,1f,I97,Ca44,µg/g,13620,number
+93,Kurinelli,866,12088,2,97,1f,J97,Mn55,µg/g,<120,limit
+93,Kurinelli,866,12088,2,97,1f,K97,Fe57,µg/g,<480,limit
+93,Kurinelli,866,12088,2,97,1f,L97,Cu63,µg/g,<10,limit
+93,Kurinelli,866,12088,2,97,1f,M97,Zn66,µg/g,180,number
+93,Kurinelli,866,12088,2,97,1f,N97,As75,µg/g,<20,limit
+93,Kurinelli,866,12088,2,97,1f,O97,Rb85,µg/g,40,number
+93,Kurinelli,866,12088,2,97,1f,P97,Sr88,µg/g,690,number
+93,Kurinelli,866,12088,2,97,1f,Q97,Sb121,µg/g,<10,limit
+93,Kurinelli,866,12088,2,97,1f,R97,Cs133,µg/g,80,number
+93,Kurinelli,866,12088,2,97,1f,S97,Ba137,µg/g,350,number
+93,Kurinelli,866,12088,2,97,1f,T97,La139,µg/g,<1,limit
+93,Kurinelli,866,12088,2,97,1f,U97,Au197,µg/g,<1.6,limit
+93,Kurinelli,866,12088,2,97,1f,V97,Pb208,µg/g,11.5,number
+93,Kurinelli,866,12088,2,97,1f,W97,Bi209,µg/g,<1.9,limit
+93,Kurinelli,866,12088,2,98,1h,D98,Li7,µg/g,60,number
+93,Kurinelli,866,12088,2,98,1h,E98,B11,µg/g,340,number
+93,Kurinelli,866,12088,2,98,1h,F98,Na23,µg/g,28400,number
+93,Kurinelli,866,12088,2,98,1h,G98,Mg24,µg/g,30,number
+93,Kurinelli,866,12088,2,98,1h,H98,K39,µg/g,5980,number
+93,Kurinelli,866,12088,2,98,1h,I98,Ca44,µg/g,10310,number
+93,Kurinelli,866,12088,2,98,1h,J98,Mn55,µg/g,430,number
+93,Kurinelli,866,12088,2,98,1h,K98,Fe57,µg/g,270,number
+93,Kurinelli,866,12088,2,98,1h,L98,Cu63,µg/g,10,number
+93,Kurinelli,866,12088,2,98,1h,M98,Zn66,µg/g,130,number
+93,Kurinelli,866,12088,2,98,1h,N98,As75,µg/g,60,number
+93,Kurinelli,866,12088,2,98,1h,O98,Rb85,µg/g,40,number
+93,Kurinelli,866,12088,2,98,1h,P98,Sr88,µg/g,360,number
+93,Kurinelli,866,12088,2,98,1h,Q98,Sb121,µg/g,<1,limit
+93,Kurinelli,866,12088,2,98,1h,R98,Cs133,µg/g,40,number
+93,Kurinelli,866,12088,2,98,1h,S98,Ba137,µg/g,280,number
+93,Kurinelli,866,12088,2,98,1h,T98,La139,µg/g,<1,limit
+93,Kurinelli,866,12088,2,98,1h,U98,Au197,µg/g,<0.8,limit
+93,Kurinelli,866,12088,2,98,1h,V98,Pb208,µg/g,107,number
+93,Kurinelli,866,12088,2,98,1h,W98,Bi209,µg/g,<0.8,limit
+102,Power of Wealth,857,12083,1,102,2,D102,Li7,µg/g,<50,limit
+102,Power of Wealth,857,12083,1,102,2,E102,B11,µg/g,720,number
+102,Power of Wealth,857,12083,1,102,2,F102,Na23,µg/g,29700,number
+102,Power of Wealth,857,12083,1,102,2,G102,Mg24,µg/g,70,number
+102,Power of Wealth,857,12083,1,102,2,H102,K39,µg/g,7720,number
+102,Power of Wealth,857,12083,1,102,2,I102,Ca44,µg/g,<12350,limit
+102,Power of Wealth,857,12083,1,102,2,J102,Mn55,µg/g,<400,limit
+102,Power of Wealth,857,12083,1,102,2,K102,Fe57,µg/g,800,number
+102,Power of Wealth,857,12083,1,102,2,L102,Cu63,µg/g,30,number
+102,Power of Wealth,857,12083,1,102,2,M102,Zn66,µg/g,100,number
+102,Power of Wealth,857,12083,1,102,2,N102,As75,µg/g,260,number
+102,Power of Wealth,857,12083,1,102,2,O102,Rb85,µg/g,80,number
+102,Power of Wealth,857,12083,1,102,2,P102,Sr88,µg/g,60,number
+102,Power of Wealth,857,12083,1,102,2,Q102,Sb121,µg/g,<20,limit
+102,Power of Wealth,857,12083,1,102,2,R102,Cs133,µg/g,50,number
+102,Power of Wealth,857,12083,1,102,2,S102,Ba137,µg/g,180,number
+102,Power of Wealth,857,12083,1,102,2,T102,La139,µg/g,<2.4,limit
+102,Power of Wealth,857,12083,1,102,2,U102,Au197,µg/g,<5.4,limit
+102,Power of Wealth,857,12083,1,102,2,V102,Pb208,µg/g,<3.3,limit
+102,Power of Wealth,857,12083,1,102,2,W102,Bi209,µg/g,<4.1,limit
+102,Power of Wealth,857,12083,1,103,3,D103,Li7,µg/g,<130,limit
+102,Power of Wealth,857,12083,1,103,3,E103,B11,µg/g,1270,number
+102,Power of Wealth,857,12083,1,103,3,F103,Na23,µg/g,21500,number
+102,Power of Wealth,857,12083,1,103,3,G103,Mg24,µg/g,440,number
+102,Power of Wealth,857,12083,1,103,3,H103,K39,µg/g,12390,number
+102,Power of Wealth,857,12083,1,103,3,I103,Ca44,µg/g,<31770,limit
+102,Power of Wealth,857,12083,1,103,3,J103,Mn55,µg/g,<1010,limit
+102,Power of Wealth,857,12083,1,103,3,K103,Fe57,µg/g,2340,number
+102,Power of Wealth,857,12083,1,103,3,L103,Cu63,µg/g,250,number
+102,Power of Wealth,857,12083,1,103,3,M103,Zn66,µg/g,580,number
+102,Power of Wealth,857,12083,1,103,3,N103,As75,µg/g,<230,limit
+102,Power of Wealth,857,12083,1,103,3,O103,Rb85,µg/g,70,number
+102,Power of Wealth,857,12083,1,103,3,P103,Sr88,µg/g,<1,limit
+102,Power of Wealth,857,12083,1,103,3,Q103,Sb121,µg/g,<40,limit
+102,Power of Wealth,857,12083,1,103,3,R103,Cs133,µg/g,30,number
+102,Power of Wealth,857,12083,1,103,3,S103,Ba137,µg/g,<30,limit
+102,Power of Wealth,857,12083,1,103,3,T103,La139,µg/g,--,unreliable
+102,Power of Wealth,857,12083,1,103,3,U103,Au197,µg/g,<13.8,limit
+102,Power of Wealth,857,12083,1,103,3,V103,Pb208,µg/g,151.7,number
+102,Power of Wealth,857,12083,1,103,3,W103,Bi209,µg/g,<6.7,limit
+102,Power of Wealth,857,12083,1,104,4,D104,Li7,µg/g,30,number
+102,Power of Wealth,857,12083,1,104,4,E104,B11,µg/g,450,number
+102,Power of Wealth,857,12083,1,104,4,F104,Na23,µg/g,30200,number
+102,Power of Wealth,857,12083,1,104,4,G104,Mg24,µg/g,<20,limit
+102,Power of Wealth,857,12083,1,104,4,H104,K39,µg/g,8970,number
+102,Power of Wealth,857,12083,1,104,4,I104,Ca44,µg/g,<4620,limit
+102,Power of Wealth,857,12083,1,104,4,J104,Mn55,µg/g,390,number
+102,Power of Wealth,857,12083,1,104,4,K104,Fe57,µg/g,350,number
+102,Power of Wealth,857,12083,1,104,4,L104,Cu63,µg/g,10,number
+102,Power of Wealth,857,12083,1,104,4,M104,Zn66,µg/g,150,number
+102,Power of Wealth,857,12083,1,104,4,N104,As75,µg/g,160,number
+102,Power of Wealth,857,12083,1,104,4,O104,Rb85,µg/g,80,number
+102,Power of Wealth,857,12083,1,104,4,P104,Sr88,µg/g,70,number
+102,Power of Wealth,857,12083,1,104,4,Q104,Sb121,µg/g,40,number
+102,Power of Wealth,857,12083,1,104,4,R104,Cs133,µg/g,40,number
+102,Power of Wealth,857,12083,1,104,4,S104,Ba137,µg/g,60,number
+102,Power of Wealth,857,12083,1,104,4,T104,La139,µg/g,<1,limit
+102,Power of Wealth,857,12083,1,104,4,U104,Au197,µg/g,<1.9,limit
+102,Power of Wealth,857,12083,1,104,4,V104,Pb208,µg/g,112.5,number
+102,Power of Wealth,857,12083,1,104,4,W104,Bi209,µg/g,<0.6,limit
+108,Power of Wealth,857,12083,2,108,1a,D108,Li7,µg/g,<190,limit
+108,Power of Wealth,857,12083,2,108,1a,E108,B11,µg/g,1300,number
+108,Power of Wealth,857,12083,2,108,1a,F108,Na23,µg/g,22700,number
+108,Power of Wealth,857,12083,2,108,1a,G108,Mg24,µg/g,180,number
+108,Power of Wealth,857,12083,2,108,1a,H108,K39,µg/g,3560,number
+108,Power of Wealth,857,12083,2,108,1a,I108,Ca44,µg/g,--,unreliable
+108,Power of Wealth,857,12083,2,108,1a,J108,Mn55,µg/g,<1900,limit
+108,Power of Wealth,857,12083,2,108,1a,K108,Fe57,µg/g,<6750,limit
+108,Power of Wealth,857,12083,2,108,1a,L108,Cu63,µg/g,<160,limit
+108,Power of Wealth,857,12083,2,108,1a,M108,Zn66,µg/g,390,number
+108,Power of Wealth,857,12083,2,108,1a,N108,As75,µg/g,420,number
+108,Power of Wealth,857,12083,2,108,1a,O108,Rb85,µg/g,<70,limit
+108,Power of Wealth,857,12083,2,108,1a,P108,Sr88,µg/g,80,number
+108,Power of Wealth,857,12083,2,108,1a,Q108,Sb121,µg/g,530,number
+108,Power of Wealth,857,12083,2,108,1a,R108,Cs133,µg/g,<30,limit
+108,Power of Wealth,857,12083,2,108,1a,S108,Ba137,µg/g,70,number
+108,Power of Wealth,857,12083,2,108,1a,T108,La139,µg/g,<6.2,limit
+108,Power of Wealth,857,12083,2,108,1a,U108,Au197,µg/g,<6.7,limit
+108,Power of Wealth,857,12083,2,108,1a,V108,Pb208,µg/g,52.3,number
+108,Power of Wealth,857,12083,2,108,1a,W108,Bi209,µg/g,<17.9,limit
+108,Power of Wealth,857,12083,2,109,1b,D109,Li7,µg/g,<10,limit
+108,Power of Wealth,857,12083,2,109,1b,E109,B11,µg/g,<20,limit
+108,Power of Wealth,857,12083,2,109,1b,F109,Na23,µg/g,41400,number
+108,Power of Wealth,857,12083,2,109,1b,G109,Mg24,µg/g,210,number
+108,Power of Wealth,857,12083,2,109,1b,H109,K39,µg/g,4060,number
+108,Power of Wealth,857,12083,2,109,1b,I109,Ca44,µg/g,<1450,limit
+108,Power of Wealth,857,12083,2,109,1b,J109,Mn55,µg/g,<60,limit
+108,Power of Wealth,857,12083,2,109,1b,K109,Fe57,µg/g,<220,limit
+108,Power of Wealth,857,12083,2,109,1b,L109,Cu63,µg/g,20,number
+108,Power of Wealth,857,12083,2,109,1b,M109,Zn66,µg/g,710,number
+108,Power of Wealth,857,12083,2,109,1b,N109,As75,µg/g,730,number
+108,Power of Wealth,857,12083,2,109,1b,O109,Rb85,µg/g,<1,limit
+108,Power of Wealth,857,12083,2,109,1b,P109,Sr88,µg/g,110,number
+108,Power of Wealth,857,12083,2,109,1b,Q109,Sb121,µg/g,--,unreliable
+108,Power of Wealth,857,12083,2,109,1b,R109,Cs133,µg/g,50,number
+108,Power of Wealth,857,12083,2,109,1b,S109,Ba137,µg/g,180,number
+108,Power of Wealth,857,12083,2,109,1b,T109,La139,µg/g,0.2,number
+108,Power of Wealth,857,12083,2,109,1b,U109,Au197,µg/g,1,number
+108,Power of Wealth,857,12083,2,109,1b,V109,Pb208,µg/g,168.3,number
+108,Power of Wealth,857,12083,2,109,1b,W109,Bi209,µg/g,21.5,number
+108,Power of Wealth,857,12083,2,110,1c,D110,Li7,µg/g,<10,limit
+108,Power of Wealth,857,12083,2,110,1c,E110,B11,µg/g,<50,limit
+108,Power of Wealth,857,12083,2,110,1c,F110,Na23,µg/g,4700,number
+108,Power of Wealth,857,12083,2,110,1c,G110,Mg24,µg/g,200,number
+108,Power of Wealth,857,12083,2,110,1c,H110,K39,µg/g,<180,limit
+108,Power of Wealth,857,12083,2,110,1c,I110,Ca44,µg/g,--,unreliable
+108,Power of Wealth,857,12083,2,110,1c,J110,Mn55,µg/g,2750,number
+108,Power of Wealth,857,12083,2,110,1c,K110,Fe57,µg/g,4070,number
+108,Power of Wealth,857,12083,2,110,1c,L110,Cu63,µg/g,<10,limit
+108,Power of Wealth,857,12083,2,110,1c,M110,Zn66,µg/g,<30,limit
+108,Power of Wealth,857,12083,2,110,1c,N110,As75,µg/g,<20,limit
+108,Power of Wealth,857,12083,2,110,1c,O110,Rb85,µg/g,30,number
+108,Power of Wealth,857,12083,2,110,1c,P110,Sr88,µg/g,<1,limit
+108,Power of Wealth,857,12083,2,110,1c,Q110,Sb121,µg/g,<1,limit
+108,Power of Wealth,857,12083,2,110,1c,R110,Cs133,µg/g,60,number
+108,Power of Wealth,857,12083,2,110,1c,S110,Ba137,µg/g,<1,limit
+108,Power of Wealth,857,12083,2,110,1c,T110,La139,µg/g,<0.4,limit
+108,Power of Wealth,857,12083,2,110,1c,U110,Au197,µg/g,<0.5,limit
+108,Power of Wealth,857,12083,2,110,1c,V110,Pb208,µg/g,<0.6,limit
+108,Power of Wealth,857,12083,2,110,1c,W110,Bi209,µg/g,20.3,number
+108,Power of Wealth,857,12083,2,111,1d,D111,Li7,µg/g,<10,limit
+108,Power of Wealth,857,12083,2,111,1d,E111,B11,µg/g,500,number
+108,Power of Wealth,857,12083,2,111,1d,F111,Na23,µg/g,11300,number
+108,Power of Wealth,857,12083,2,111,1d,G111,Mg24,µg/g,100,number
+108,Power of Wealth,857,12083,2,111,1d,H111,K39,µg/g,<170,limit
+108,Power of Wealth,857,12083,2,111,1d,I111,Ca44,µg/g,--,unreliable
+108,Power of Wealth,857,12083,2,111,1d,J111,Mn55,µg/g,1150,number
+108,Power of Wealth,857,12083,2,111,1d,K111,Fe57,µg/g,<420,limit
+108,Power of Wealth,857,12083,2,111,1d,L111,Cu63,µg/g,30,number
+108,Power of Wealth,857,12083,2,111,1d,M111,Zn66,µg/g,120,number
+108,Power of Wealth,857,12083,2,111,1d,N111,As75,µg/g,270,number
+108,Power of Wealth,857,12083,2,111,1d,O111,Rb85,µg/g,30,number
+108,Power of Wealth,857,12083,2,111,1d,P111,Sr88,µg/g,30,number
+108,Power of Wealth,857,12083,2,111,1d,Q111,Sb121,µg/g,440,number
+108,Power of Wealth,857,12083,2,111,1d,R111,Cs133,µg/g,20,number
+108,Power of Wealth,857,12083,2,111,1d,S111,Ba137,µg/g,90,number
+108,Power of Wealth,857,12083,2,111,1d,T111,La139,µg/g,6.4,number
+108,Power of Wealth,857,12083,2,111,1d,U111,Au197,µg/g,1.7,number
+108,Power of Wealth,857,12083,2,111,1d,V111,Pb208,µg/g,24.6,number
+108,Power of Wealth,857,12083,2,111,1d,W111,Bi209,µg/g,<1,limit
+108,Power of Wealth,857,12083,2,112,1e,D112,Li7,µg/g,<40,limit
+108,Power of Wealth,857,12083,2,112,1e,E112,B11,µg/g,960,number
+108,Power of Wealth,857,12083,2,112,1e,F112,Na23,µg/g,32700,number
+108,Power of Wealth,857,12083,2,112,1e,G112,Mg24,µg/g,70,number
+108,Power of Wealth,857,12083,2,112,1e,H112,K39,µg/g,1050,number
+108,Power of Wealth,857,12083,2,112,1e,I112,Ca44,µg/g,<9720,limit
+108,Power of Wealth,857,12083,2,112,1e,J112,Mn55,µg/g,400,number
+108,Power of Wealth,857,12083,2,112,1e,K112,Fe57,µg/g,<1320,limit
+108,Power of Wealth,857,12083,2,112,1e,L112,Cu63,µg/g,<30,limit
+108,Power of Wealth,857,12083,2,112,1e,M112,Zn66,µg/g,650,number
+108,Power of Wealth,857,12083,2,112,1e,N112,As75,µg/g,430,number
+108,Power of Wealth,857,12083,2,112,1e,O112,Rb85,µg/g,40,number
+108,Power of Wealth,857,12083,2,112,1e,P112,Sr88,µg/g,70,number
+108,Power of Wealth,857,12083,2,112,1e,Q112,Sb121,µg/g,660,number
+108,Power of Wealth,857,12083,2,112,1e,R112,Cs133,µg/g,50,number
+108,Power of Wealth,857,12083,2,112,1e,S112,Ba137,µg/g,150,number
+108,Power of Wealth,857,12083,2,112,1e,T112,La139,µg/g,<1.4,limit
+108,Power of Wealth,857,12083,2,112,1e,U112,Au197,µg/g,<1.3,limit
+108,Power of Wealth,857,12083,2,112,1e,V112,Pb208,µg/g,61.8,number
+108,Power of Wealth,857,12083,2,112,1e,W112,Bi209,µg/g,7.1,number
+116,Kurundi,858,17822,1,116,1,D116,Li7,µg/g,<97,limit
+116,Kurundi,858,17822,1,116,1,E116,B11,µg/g,2110,number
+116,Kurundi,858,17822,1,116,1,F116,Na23,µg/g,6700,number
+116,Kurundi,858,17822,1,116,1,G116,Mg24,µg/g,70,number
+116,Kurundi,858,17822,1,116,1,H116,K39,µg/g,3140,number
+116,Kurundi,858,17822,1,116,1,I116,Ca44,µg/g,<26310,limit
+116,Kurundi,858,17822,1,116,1,J116,Mn55,µg/g,<720,limit
+116,Kurundi,858,17822,1,116,1,K116,Fe57,µg/g,1530,number
+116,Kurundi,858,17822,1,116,1,L116,Cu63,µg/g,40,number
+116,Kurundi,858,17822,1,116,1,M116,Zn66,µg/g,180,number
+116,Kurundi,858,17822,1,116,1,N116,As75,µg/g,440,number
+116,Kurundi,858,17822,1,116,1,O116,Rb85,µg/g,40,number
+116,Kurundi,858,17822,1,116,1,P116,Sr88,µg/g,270,number
+116,Kurundi,858,17822,1,116,1,Q116,Sb121,µg/g,--,unreliable
+116,Kurundi,858,17822,1,116,1,R116,Cs133,µg/g,130,number
+116,Kurundi,858,17822,1,116,1,S116,Ba137,µg/g,20,number
+116,Kurundi,858,17822,1,116,1,T116,La139,µg/g,<1.9,limit
+116,Kurundi,858,17822,1,116,1,U116,Au197,µg/g,<8.2,limit
+116,Kurundi,858,17822,1,116,1,V116,Pb208,µg/g,7.3,number
+116,Kurundi,858,17822,1,116,1,W116,Bi209,µg/g,<3.1,limit
+116,Kurundi,858,17822,1,117,3,D117,Li7,µg/g,<42,limit
+116,Kurundi,858,17822,1,117,3,E117,B11,µg/g,960,number
+116,Kurundi,858,17822,1,117,3,F117,Na23,µg/g,19300,number
+116,Kurundi,858,17822,1,117,3,G117,Mg24,µg/g,710,number
+116,Kurundi,858,17822,1,117,3,H117,K39,µg/g,13050,number
+116,Kurundi,858,17822,1,117,3,I117,Ca44,µg/g,<13330,limit
+116,Kurundi,858,17822,1,117,3,J117,Mn55,µg/g,860,number
+116,Kurundi,858,17822,1,117,3,K117,Fe57,µg/g,4700,number
+116,Kurundi,858,17822,1,117,3,L117,Cu63,µg/g,20,number
+116,Kurundi,858,17822,1,117,3,M117,Zn66,µg/g,80,number
+116,Kurundi,858,17822,1,117,3,N117,As75,µg/g,--,unreliable
+116,Kurundi,858,17822,1,117,3,O117,Rb85,µg/g,50,number
+116,Kurundi,858,17822,1,117,3,P117,Sr88,µg/g,70,number
+116,Kurundi,858,17822,1,117,3,Q117,Sb121,µg/g,570,number
+116,Kurundi,858,17822,1,117,3,R117,Cs133,µg/g,20,number
+116,Kurundi,858,17822,1,117,3,S117,Ba137,µg/g,110,number
+116,Kurundi,858,17822,1,117,3,T117,La139,µg/g,30,number
+116,Kurundi,858,17822,1,117,3,U117,Au197,µg/g,<4.1,limit
+116,Kurundi,858,17822,1,117,3,V117,Pb208,µg/g,55.5,number
+116,Kurundi,858,17822,1,117,3,W117,Bi209,µg/g,<1.2,limit

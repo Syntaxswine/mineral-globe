@@ -1,0 +1,15 @@
+﻿file,url,bytes,sha256
+binghi94/dip.zip,https://geoscience.nt.gov.au/gemis/server/api/core/bitstreams/10d92148-cc19-4ca2-86a8-3e6e71391e32/content,14570304,386982c1b28dc585696e9a8dfc70be5ce4a5df11378ec58f9420cc5e8fa6b9ad
+binghi94/csv.zip,https://geoscience.nt.gov.au/contents/prod/Downloads/Mineral_Deposits/MINESITES_csv.zip,4963,41a235ffce270797a630b377b1809840ed5982edb03404227c3acecd19126b59
+binghi94/shp.zip,https://geoscience.nt.gov.au/contents/prod/Downloads/Mineral_Deposits/MINESITES_shp.zip,8570,7d020de3b7642eab20129e5d66bea40ae87f97d2474a527ea51f843188eaa0d0
+binghi94/kml.zip,https://geoscience.nt.gov.au/contents/prod/Downloads/Mineral_Deposits/MINESITES_kml.zip,17174,175633a39ad17bd2465580f48388ba4acf48ab46061af777e8dd0be903998c72
+binghi94/mod.html,https://geoscience.nt.gov.au/gemis/ntgsjspui/handle/1/81745?mode=full,509589,1293a3af2856ca00d7a716ecb9dcdfd9afb3eee5ebf7a10f1e06e5c2aad7fd2b
+binghi94/mines.html,https://data.nt.gov.au/dataset/strike---northern-territory-mines,19099,e70d2d679ffb260d1a577fbab00ce50ecb75e53bafc8aa4df78bd4e449d9e31e
+binghi94/meta.html,https://www.ntlis.nt.gov.au/metadata/export_data?metadata_id=2DBCB771209106B6E040CD9B0F274EFE&type=html,13080,cae602874f787da4d9218965e662fbfe46fa75d96be6d9da17acdfb0dbc7ee59
+binghi94/laser.pdf,https://openresearch-repository.anu.edu.au/server/api/core/bitstreams/fb493eeb-5d61-4d25-bb6a-bfe4429833cf/content,16423056,6d9ef9d3aac06b9726be58eecaac2b3c7a32a0c51546be264dfa0dd4116ae399
+binghi94/anu.pdf,https://openresearch-repository.anu.edu.au/bitstreams/fb493eeb-5d61-4d25-bb6a-bfe4429833cf/download,16423056,6d9ef9d3aac06b9726be58eecaac2b3c7a32a0c51546be264dfa0dd4116ae399
+binghi94/s1.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0169136819303580-mmc1.xlsx,32522,ec2fb683c78f7e1ac7b97a67723671dec005575a5b704fc4b33503d3a7a7cfc7
+binghi94/ga.pdf,https://www.ga.gov.au/pdf/Corp0015.pdf,2431844,e92f0db878446034ffe896fc2bc69c67c4cf8a2988b9eba98e703b576bdb365a
+binghi94/front.pdf,https://geoscience.nt.gov.au/gemis/server/api/core/bitstreams/4a3cf70c-5dc5-49b7-b047-16d25db008bb/content,1552251,b46c6e958d76af042757714b32985b87323b90a00b7c779d37e431665d186976
+binghi94/callie.html,https://geoscience.nt.gov.au/gemis/ntgsjspui/handle/1/84069,534853,e648f8291bd9e9855fc384ef6af49ac2c1803b1c4030d33ec4e5bf4bd0166acb
+binghi94/detail.json,"https://gs.geoscience.nsw.gov.au/geoserver/ows?service=wfs&version=2.0.0&request=GetFeature&typeNames=mo:MinOccView&outputFormat=application%2Fjson&bbox=151.55,-29.2,151.65,-29.1,CRS:84",75794,90281adcccc584c10854ec0b81751e89ed1fe66282f9898ef79a199492b16b8d

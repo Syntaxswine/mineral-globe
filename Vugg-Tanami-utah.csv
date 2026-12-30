@@ -1,0 +1,5 @@
+﻿row,mrds_id,dep_id,site_name,dev_stat,work_type,latitude,longitude,ore,url
+15070,DB00644,10015280,North Wash,Past Producer,Surface/Underground,38.06416,-110.65156,"Carnotite, Uraninite",https://mrdata.usgs.gov/mrds/show-mrds.php?dep_id=10015280
+15477,DB01792,10015683,School Section 36,Past Producer,Surface/Underground,38.06416,-110.64517,"Carnotite, Montroseite, Uraninite",https://mrdata.usgs.gov/mrds/show-mrds.php?dep_id=10015683
+150688,DB01792,10154659,School Section 36,Producer,,38.06419,-110.64513,,https://mrdata.usgs.gov/mrds/show-mrds.php?dep_id=10154659
+197946,DB00644,10203098,North Wash,Past Producer,,38.06419,-110.65153,,https://mrdata.usgs.gov/mrds/show-mrds.php?dep_id=10203098

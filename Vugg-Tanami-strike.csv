@@ -1,0 +1,62 @@
+﻿row,id,name,stage,major,minor,east,north,zone,longitude,latitude,gap_m,method,accuracy,field
+1,5950,GEMCO,Operating mine,Manganese,,656126,8452665,53,136.445549171097,-13.9921553096114,0.0,,100 to 200,
+2,5951,Dhupuma Plateau,Operating mine,Bauxite,,698600,8631150,53,136.82666750963,-12.3763594722128,0.0,,100 to 200,
+3,5953,Gove,Operating mine,Bauxite,,701041,8642753,53,136.848376181276,-12.2713347227649,0.0,,100 to 200,
+4,5955,Merlin,Care and maintenance,Diamonds,,641770,8141614,53,136.330410444905,-16.804337554314,0.0,Surface,100 to 200,Merlin Diamond Field
+5,5956,McArthur River,Operating mine,Zinc,"Lead,Silver",617278,8182518,53,136.098499369002,-16.4359965764371,0.0,,100 to 200,McArthur River Mineral Field
+6,5973,Browns,Care and maintenance,Lead,"Cobalt,Copper,Nickel,Silv",716728,8562924,52,130.998140772005,-12.991775107239,0.0,,100 to 200,Rum Jungle Mineral Field
+7,5974,Cosmo Deeps,Care and maintenance,Gold,,757168,8502242,52,131.376095527123,-13.5368872106638,0.0,Surface/Underground,100 to 200,Cullen Mineral Field
+8,5989,Spring Hill,Feasibility,Gold,,794068,8493986,52,131.717626707949,-13.6079865654592,0.0,Underground,100 to 200,Cullen Mineral Field
+9,5990,Spinifex Bore,Feasibility,Garnet,,479984,7462852,53,134.804769868166,-22.9423207202142,0.0,,100 to 200,
+10,5992,Rover 1,Feasibility,Gold,"Bismuth,Cobalt,Copper,Sil",359480,7787720,53,133.65674057224,-20.0021253227257,0.0,,100 to 200,Tennant Creek Gold Field
+11,5993,Oberon,Feasibility,Gold,,603832,7756540,52,129.994379252237,-20.2861536852391,0.0,,100 to 200,Tanami Gold Field
+12,5994,Nolans,Feasibility,REE,"Phosphate,Uranium",319048,7501671,53,133.239865069044,-22.5821169690575,0.0,,100 to 200,
+13,5996,Mount Todd,Feasibility,Gold,"Copper,Silver",187045,8435016,53,132.101372235466,-14.1385478740993,1e-06,,100 to 200,Cullen Mineral Field
+14,5997,Mount Porter,Feasibility,Gold,,805210,8490980,52,131.820830779072,-13.6339894033729,1e-06,,100 to 200,Cullen Mineral Field
+15,5998,Mount Peake,Feasibility,Vanadium,"Iron ore,Titanium",323576,7607273,53,133.295393792385,-21.6289646069082,0.0,,100 to 200,
+16,5999,Molyhil,Feasibility,Tungsten,"Copper,Iron ore,Molybdenu",577030,7482970,53,135.750306774099,-22.758939818576,0.0,Surface,100 to 200,Jervois Mineral Field
+17,6001,Nobles Nob,Feasibility,Gold,"Bismuth,Copper,Selenium,S",425879,7820081,53,134.292706992762,-19.7133820508103,0.0,Underground,100 to 200,Tennant Creek Gold Field
+18,6002,Highland Plains,Feasibility,Phosphate,,813125,7937169,53,137.967554233313,-18.6331624825571,1e-06,,100 to 200,
+19,6003,Roper Valley,Feasibility,Iron ore,,426120,8369720,53,134.313611710677,-14.7454085389392,0.0,,100 to 200,Roper Iron Field
+20,6004,Bigrlyi,Feasibility,Uranium,Vanadium,710606,7541379,52,131.04320219717,-22.2202015006445,0.0,,100 to 200,
+21,6006,Jervois,Feasibility,Copper,"Gold,Silver",630287,7494523,53,136.268014811042,-22.6513188812014,0.0,,100 to 200,Jervois Mineral Field
+22,5975,Brocks Creek,Feasibility,Gold,,763929,8508861,52,131.437916349937,-13.4764892958139,0.0,Surface/Underground,100 to 200,Cullen Mineral Field
+23,5976,Roper Bar,Care and maintenance,Iron ore,,509746,8325225,53,135.090717129362,-15.1487000269233,0.0,,100 to 200,
+24,5979,Frances Creek,Feasibility,Iron ore,,811073,8497560,52,131.874252825529,-13.5739455843587,1e-06,Surface,100 to 200,Frances Creek Iron Field
+25,5982,Toms Gully,Feasibility,Gold,,777965,8580171,52,131.560778758925,-12.8310188545254,0.0,Surface/Underground,100 to 200,Mount Bundey Mineral Field
+26,5984,Peko Tailings,Operating mine,Gold,"Bismuth,Cobalt,Copper,Mag",424927,7823969,53,134.28377944803,-19.6782129160328,0.0,Underground,100 to 200,Tennant Creek Gold Field
+27,5986,Ammaroo,Feasibility,Phosphate,,513014,7623990,53,135.125631959197,-21.4866201709288,0.0,,100 to 200,
+28,5987,Wonarah,Feasibility,Phosphate,,656000,7786260,53,136.491324561131,-20.0141309669185,0.0,,100 to 200,
+29,5988,Warrego Tailings,Feasibility,Gold,"Bismuth,Copper,Silver",375577,7848887,53,133.814671667715,-19.4505802765287,0.0,Underground,100 to 200,Tennant Creek Gold Field
+30,6344,Eldo Road,Operating mine,Bauxite,,699383,8634316,53,136.833667228608,-12.347695139921,0.0,Surface,100 to 200,Nhulunbuy Bauxite Field
+31,6345,Rocky Bay,Operating mine,Bauxite,,708703,8637735,53,136.919122648885,-12.3162038266392,0.0,Surface,100 to 200,Nhulunbuy Bauxite Field
+32,6231,Finniss (Carlton UG),Feasibility,Lithium,"Niobium,Tantalum,Tin",693799,8597962,52,130.78458657741,-12.6766266402889,0.0,,100 to 200,Bynoe Mineral Field
+33,6232,Finniss (Grants UG),Feasibility,Lithium,"Niobium,Tantalum,Tin",693045,8599087,52,130.777575264466,-12.6665047624357,0.0,,100 to 200,
+34,6233,Centralian Project,Feasibility,Iron ore,,254942,7504126,53,132.61704201099,-22.5519196448267,0.0,,100 to 200,
+35,6235,Mauretania,Feasibility,Gold,"Bismuth,Copper",430834,7833140,53,134.340469681134,-19.5955554615849,0.0,Underground,100 to 200,Tennant Creek Gold Field
+36,6236,Yarram,Feasibility,Iron ore,,715540,8563465,52,130.987153683929,-12.9869699304982,0.0,,100 to 200,
+37,6237,Charley Creek,Feasibility,REE,"Monazite,Xenotime,Zircon",293805,7400021,53,132.980797966813,-23.4969162517344,0.0,,100 to 200,
+38,6238,Buccaneer,Feasibility,Gold,,514533,7772527,52,129.139059059831,-20.1444558772583,0.0,,100 to 200,
+39,6239,Teena,Feasibility,Zinc,Lead,606225,8182366,53,135.994988916052,-16.4378869308159,0.0,,100 to 200,
+40,6241,Huandot,Feasibility,Magnesite,,728132,8561659,52,131.103328472644,-13.0023768363021,0.0,,100 to 200,
+41,6242,Angularli,Feasibility,Uranium,Gold,299227,8701578,53,133.157704129409,-11.7396515553812,0.0,,100 to 200,
+42,137,Winchester,Feasibility,Magnesite,,723525,8556849,52,131.061232017733,-13.0461844577645,0.0,,100 to 200,Rum Jungle Mineral Field
+43,652,Mataranka,Operating mine,Limestone,,295296,8347692,53,133.096764979066,-14.9376640544021,0.0,,100 to 200,
+44,2094,Maud Creek,Feasibility,Gold,,225381,8401588,53,132.452780434286,-14.4445168084929,0.0,,100 to 200,Maud Creek Mineral Field
+45,2107,Redbank,Feasibility,Copper,,793142,8098808,53,137.75568855058,-17.1767574873144,0.0,Open Cut/Underground,100 to 200,Redbank Copper Field
+46,2458,Union Reefs Underground,Feasibility,Gold,,801959,8482069,52,131.791758203565,-13.7148078059951,1e-06,Open Cut,100 to 200,Cullen Mineral Field
+47,5882,Sill 80,Operating mine,Ilmenite,,396301,8348400,53,134.035745950446,-14.9371548898441,0.0,,100 to 200,
+48,5948,Tanami Operations,Operating mine,Gold,,596431,7729965,52,129.924941015507,-20.5266492382965,0.0,Surface/Underground,100 to 200,The Granites Gold Field
+49,5949,Bootu Creek,Care and maintenance,Manganese,,407380,7934570,53,134.121702129712,-18.6780286065791,0.0,,100 to 200,
+50,6007,Angela,Feasibility,Uranium,,389300,7352320,53,133.912195857517,-23.9370181236141,0.0,,100 to 200,
+51,6028,Fountain Head,Feasibility,Gold,,771148,8510010,52,131.50444586737,-13.4654536602727,0.0,Open Cut/Underground,100 to 200,Cullen Mineral Field
+52,6029,Hayes Creek,Feasibility,Gold,"Copper,Lead,Silver,Zinc",776240,8504612,52,131.551963219525,-13.5137427938835,0.0,Open Cut/Underground,100 to 200,Cullen Mineral Field
+53,6189,Finniss (Grants),Care and maintenance,Lithium,"Tantalum,Tin",693045,8599087,52,130.777575264466,-12.6665047624357,0.0,,100 to 200,Bynoe Mineral Field
+54,6193,Winchelsea,Feasibility,Manganese,,663801,8478000,53,136.51510599196,-13.7627209668748,0.0,,100 to 200,
+55,6196,Batchelor Phosphate,Feasibility,Phosphate,,717120,8557940,52,131.002114874489,-13.0367884728695,0.0,,100 to 200,Rum Jungle Mineral Field
+56,6197,Mount Bundy,Feasibility,Gold,,770128,8570661,52,131.489476473107,-12.9176275822823,0.0,Open Cut,100 to 200,Mount Bundey Mineral Field
+57,6199,Chandler,Feasibility,Salt,,392525,7258571,53,133.936831561103,-24.7838216219935,0.0,,100 to 200,
+58,6211,Central Tanami,Feasibility,Gold,,604048,7820272,52,129.992830686923,-19.7103028563085,0.0,,100 to 200,Tanami Gold Field
+59,6212,Karinga Lakes,Feasibility,Potassium,Magnesium,205424,7197545,53,132.074231046973,-25.3096698224565,1e-06,,100 to 200,
+60,6214,Finniss (BP33),Feasibility,Lithium,"Tantalum,Tin",694480,8593536,52,130.791135404464,-12.7165887968985,0.0,,100 to 200,Bynoe Mineral Field
+61,6215,GEMCO Eastern Leases,Feasibility,Manganese,,664213,8449010,53,136.520624745097,-14.0247345223766,0.0,,100 to 200,
