@@ -1,0 +1,21 @@
+﻿no,district,code,name,x,y,east,north,pair,map_file,pdf,controls,fit_m_per_px,residual_m
+1,Tveit,46537,"Tveit 01 Feldspar Quarry (Eliasgruva), Tveit, Iveland, Aust-Agder, Norway",1530,4441,434885.262,6473103.608,,bj.pdf,102,9|10|20|21|29|30|31|52|66,5.7509,548.61
+2,Tveit,189611,"Tveit 02 Feldspar Quarry (Varmekrekken), Tveit, Iveland, Aust-Agder, Norway",1476,4196,434575.259,6473975.145,29,bj.pdf,102,9|10|20|21|29|30|31|52|66,5.7509,350.37
+3,Tveit,47825,"Tveit 03 Feldspar Quarry (Steli), Tveit, Iveland, Aust-Agder, Norway",1411,4225,434401.075,6474256.451,,bj.pdf,102,9|10|20|21|29|30|31|52|66,5.7509,374.01
+4,Tveit,49629,"Tveit 04 Feldspar Quarry, Tveit, Iveland, Aust-Agder, Norway",1586,4225,435466.628,6473898.048,,bj.pdf,102,9|10|20|21|29|30|31|52|66,5.7509,76.42
+9,Frøyså,189638,"Frøyså 01 Feldspar Quarry, Frøyså, Iveland, Aust-Agder, Norway",1337,4000,434269.974,6475155.104,,bj.pdf,102,1|3|4|20|21|29|30|31|52|66,5.6251,318.32
+10,Frøyså,189640,"Frøyså 02 Feldspar Quarry, Frøyså, Iveland, Aust-Agder, Norway",1413,4015,434285.812,6475123.657,,bj.pdf,102,1|3|4|20|21|29|30|31|52|66,5.6251,278.75
+11,Frøyså,144232,"Frøyså 03 Feldspar Quarry, Frøyså, Iveland, Aust-Agder, Norway",1436,3993,434317.945,6475123.12,95,bj.pdf,102,1|3|4|20|21|29|30|31|52|66,5.6251,434.48
+12,Frøyså,189641,"Frøyså 04 Feldspar Quarry, Frøyså, Iveland, Aust-Agder, Norway",1413,3992,434303.213,6475185.729,95,bj.pdf,102,1|3|4|20|21|29|30|31|52|66,5.6251,318.42
+20,Ivedal,189689,"Ivedal 1 Feldspar Prospect, Ivedal, Iveland, Aust-Agder, Norway",1831,3772,437069.869,6476656.057,,bj.pdf,102,1|3|4|9|10|29|30|31|52|66,5.6609,220.26
+21,Ivedal,189690,"Ivedal 2 Feldspar Quarry, Ivedal, Iveland, Aust-Agder, Norway",1711,3634,436157.968,6477444.734,,bj.pdf,102,1|3|4|9|10|29|30|31|52|66,5.6609,141.23
+22,Ivedal,189691,"Ivedal 3 Feldspar Quarry, Ivedal, Iveland, Aust-Agder, Norway",1711,3611,436354.894,6477595.215,29,bj.pdf,102,1|3|4|9|10|29|30|31|52|66,5.6609,175.62
+29,Ertveit,189632,"Æretveit 1 Feldspar Quarry, Æretveit, Iveland, Aust-Agder, Norway",1537,2850,435400.899,6481725.616,,bj.pdf,102,1|3|4|9|10|20|21|52|66,5.7522,238.89
+30,Ertveit,189634,"Æretveit 2 Feldspar Quarry, Æretveit, Iveland, Aust-Agder, Norway",1520,2891,435263.236,6481232.325,,bj.pdf,102,1|3|4|9|10|20|21|52|66,5.7522,501.25
+31,Ertveit,189635,"Æretveit 3 Feldspar Quarry, Æretveit, Iveland, Aust-Agder, Norway",1472,2857,435058.814,6481607.656,,bj.pdf,102,1|3|4|9|10|20|21|52|66,5.7522,329.89
+32,Ertveit,189636,"Æretveit 4 Feldspar Quarry (Lille Øigard), Æretveit, Iveland, Aust-Agder, Norway",1435,2896,434895.111,6481516.826,68,bj.pdf,102,1|3|4|9|10|20|21|52|66,5.7522,218.27
+33,Ertveit,189637,"Æretveit 5 Feldspar Quarry, Æretveit, Iveland, Aust-Agder, Norway",1436,2875,434944.041,6481547.196,68,bj.pdf,102,1|3|4|9|10|20|21|52|66,5.7522,316.53
+52,Mølland,189701,"Mølland 01 Feldspar Quarry, Mølland, Iveland, Aust-Agder, Norway",1742,2369,436611.947,6484458.707,,bj.pdf,102,1|3|4|9|10|20|21|29|30|31|66,5.6668,72.29
+53,Mølland,189702,"Mølland 02 Feldspar Quarry, Mølland, Iveland, Aust-Agder, Norway",1709,2343,436323.039,6484618.187,28,bj.pdf,102,1|3|4|9|10|20|21|29|30|31|66,5.6668,161.89
+66,Knipan,32427,"Ljosland 04 (Thortveitittgruva), Knipan (Knipane), Ljosland, Iveland, Aust-Agder, Norway",2146,2410,439125.068,6484635.992,,bj.pdf,102,1|3|4|9|10|20|21|29|30|31|52,5.5359,686.2
+67,Knipan,189645,"Ljosland 05 Quarry (Knipan 2), Knipan (Knipane), Ljosland, Iveland, Aust-Agder, Norway",2163,2421,439203.095,6484479.989,28,bj.pdf,102,1|3|4|9|10|20|21|29|30|31|52,5.5359,597.16

@@ -94,7 +94,7 @@ function opExtra(tag){
       L06:'Ertveit 4 and 5 are about 20 m apart in the survey and 57 m on the map. Only the first description mentions euxenite and monazite. The second exposure was small. The paper gives no Ce determination for this pair.',
       L34:'Two photographs document partial beryl replacement. At Landås 1 the caption names a garnet missing from the list. At Skripeland 1 only the core was partly replaced. This does not establish a regional garnet front.'
     };
-    return '<div class="opNote"><h3>Inside the 1935 survey</h3><p>'+esc(about[tag])+'</p>'+
+    return '<div class="opNote"><h3>What survived dissolution?</h3><p>Storsynken still lists quartz. The specimen shows where some of it was lost.</p><a href="#registers/knipan/corridor/5">Inspect the five breccias</a> · <a href="#registers/knipan/cases/'+esc(tag)+'">Check N50 workings</a><h3>Inside the 1935 survey</h3><p>'+esc(about[tag])+'</p>'+
       '<details class="opChecks"><summary>Read '+rows.length+' passages · H. Bjørlykke</summary>'+
       rows.map(r=>'<p>'+opLink(r.url,r.locator+' · p. '+r.printed_page)+
         (r.med_code?'<small>MED '+r.med_code+' · row '+r.med_row+' · '+esc(r.med_status)+'</small>':'')+

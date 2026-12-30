@@ -1,0 +1,49 @@
+﻿id,site,name,along_m,across_m
+1,1,Landsverk 1,-0.0,0.0
+1,5,Storsynken,12257.63,-0.0
+1,2,Gudmundsgruve,205.25,-282.5
+2,1,Landsverk 1,-0.0,0.0
+2,5,Storsynken,12257.63,-0.0
+2,2,Gudmundsgruve,190.77,-249.7
+2,3,Haugen 1,930.48,-208.7
+2,4,Haugen 2,1065.23,-249.66
+3,1,Landsverk 1,-0.0,0.0
+3,5,Storsynken,12265.53,-0.0
+3,2,Gudmundsgruve,205.27,-282.49
+4,1,Landsverk 1,-0.0,0.0
+4,5,Storsynken,12265.53,-0.0
+4,2,Gudmundsgruve,190.78,-249.69
+4,3,Haugen 1,930.49,-208.66
+4,4,Haugen 2,1065.24,-249.6
+5,1,Landsverk 1,-0.0,0.0
+5,5,Storsynken,12368.46,0.0
+5,2,Gudmundsgruve,314.01,-172.49
+6,1,Landsverk 1,-0.0,0.0
+6,5,Storsynken,12368.46,0.0
+6,2,Gudmundsgruve,188.49,-251.43
+6,3,Haugen 1,928.54,-217.19
+6,4,Haugen 2,1062.9,-259.37
+7,1,Landsverk 1,-0.0,0.0
+7,5,Storsynken,12376.36,-0.0
+7,2,Gudmundsgruve,314.02,-172.47
+8,1,Landsverk 1,-0.0,0.0
+8,5,Storsynken,12376.36,-0.0
+8,2,Gudmundsgruve,188.5,-251.42
+8,3,Haugen 1,928.55,-217.14
+8,4,Haugen 2,1062.92,-259.31
+9,1,Landsverk 1,-0.0,0.0
+9,5,Storsynken,12321.08,-0.0
+9,2,Gudmundsgruve,267.8,-241.22
+10,1,Landsverk 1,-0.0,0.0
+10,5,Storsynken,12321.08,-0.0
+10,2,Gudmundsgruve,189.92,-250.35
+10,3,Haugen 1,929.76,-211.89
+10,4,Haugen 2,1064.36,-253.3
+11,1,Landsverk 1,-0.0,0.0
+11,5,Storsynken,12328.98,-0.0
+11,2,Gudmundsgruve,267.82,-241.21
+12,1,Landsverk 1,-0.0,0.0
+12,5,Storsynken,12328.98,-0.0
+12,2,Gudmundsgruve,189.93,-250.34
+12,3,Haugen 1,929.77,-211.84
+12,4,Haugen 2,1064.38,-253.25

@@ -1,0 +1,16 @@
+﻿id,locality,basis,east,north,target,ref_x,ref_y,grid_m,nearest,nearest_name,near_m,source
+1,Landsverk 1,SM1 row 4,433449,6495851,2017 excursion,433533,6495839,84.853,2471,"Landsverk 1 Feldspar Quarry (Jokeli), Landsverk, Evje Og Hornnes, Aust-Agder, Norway",157.837,peg.pdf#page=87
+2,Landsverk 1,SM1 row 4,433449,6495851,2471,433598.342,6495799.916,157.837,2471,"Landsverk 1 Feldspar Quarry (Jokeli), Landsverk, Evje Og Hornnes, Aust-Agder, Norway",157.837,Overprint-records
+3,Solås,SM1 row 16,437087,6483797,2017 excursion,437086,6483790,7.071,32623,"Solås Pegmatite, Iveland, Aust-Agder, Norway",30.732,peg.pdf#page=67
+4,Solås,SM1 row 16,437087,6483797,32623,437070.794,6483770.889,30.732,32623,"Solås Pegmatite, Iveland, Aust-Agder, Norway",30.732,Overprint-records
+5,Steli,SM1 row 18,434427,6484276,2017 excursion,434394,6474268,10008.054,223998,"Støledalen 01 Feldspar Quarry, Støledalen, Iveland, Aust-Agder, Norway",387.344,peg.pdf#page=58
+6,Steli,SM1 row 18,434427,6484276,47825,434401.075,6474256.451,10019.582,223998,"Støledalen 01 Feldspar Quarry, Støledalen, Iveland, Aust-Agder, Norway",387.344,Overprint-records
+7,Steli,SM1 row 18,434427,6484276,189418,435932.402,6488459.888,4446.477,223998,"Støledalen 01 Feldspar Quarry, Støledalen, Iveland, Aust-Agder, Norway",387.344,Overprint-records
+8,Steli,SM1 row 18,434427,6484276,NGM-8085,434396.196,6474271.511,10004.537,223998,"Støledalen 01 Feldspar Quarry, Støledalen, Iveland, Aust-Agder, Norway",387.344,NGU-records
+9,Steli,Trial −10 km northing,434427,6474276,2017 excursion,434394,6474268,33.956,47825,"Tveit 03 Feldspar Quarry (Steli), Tveit, Iveland, Aust-Agder, Norway",32.469,peg.pdf#page=58
+10,Steli,Trial −10 km northing,434427,6474276,47825,434401.075,6474256.451,32.469,47825,"Tveit 03 Feldspar Quarry (Steli), Tveit, Iveland, Aust-Agder, Norway",32.469,Overprint-records
+11,Steli,Trial −10 km northing,434427,6474276,189418,435932.402,6488459.888,14263.552,47825,"Tveit 03 Feldspar Quarry (Steli), Tveit, Iveland, Aust-Agder, Norway",32.469,Overprint-records
+12,Steli,Trial −10 km northing,434427,6474276,NGM-8085,434396.196,6474271.511,31.129,47825,"Tveit 03 Feldspar Quarry (Steli), Tveit, Iveland, Aust-Agder, Norway",32.469,NGU-records
+13,Knipan,P1024,439054.0049,6484503.005,32427,439125.068,6484635.992,150.783,189679,"Ljosland 11 Feldspar Quarry, Ljosland, Iveland, Aust-Agder, Norway",10.073,Overprint-records
+14,Knipan,P1024,439054.0049,6484503.005,189645,439203.095,6484479.989,150.856,189679,"Ljosland 11 Feldspar Quarry, Ljosland, Iveland, Aust-Agder, Norway",10.073,Overprint-records
+15,Knipan,P1024,439054.0049,6484503.005,NGM-37218,439220.002,6484619.038,202.531,189679,"Ljosland 11 Feldspar Quarry, Ljosland, Iveland, Aust-Agder, Norway",10.073,NGU-records

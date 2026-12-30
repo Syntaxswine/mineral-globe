@@ -891,3 +891,9 @@ __pycache__/
 !/source/occurrences/craie.py
 !/source/occurrences/craie.js
 !/source/occurrences/check_craie.cjs
+!/Vugg-Knipan*.csv
+!/Vugg-Knipan*.json
+!/Vugg-Knipan.md
+!/source/occurrences/knipan.py
+!/source/occurrences/knipan.js
+!/source/occurrences/check_knipan.cjs

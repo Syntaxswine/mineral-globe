@@ -1,0 +1,6 @@
+﻿id,locality,code,row,e,n,x,y,context,L01,L06,L34,other
+1,Landsverk 1,2471,90015,433598.342,6495799.916,588,262,MED locality name lead,listed,listed,listed,albite|beryl|bismuthinite|calcite|chalcopyrite|epidote|fluorite|galena|hematite|magnetite|malachite|molybdenite|pyrite|quartz|rutile|sphalerite|titanite|topaz|uraninite
+2,Gudmundsgruve,263592,90013,433431.498,6495493.163,451,529,MED locality name lead,unlisted,unlisted,unlisted,epidote|galena|quartz
+3,Haugen 1,,,,,790,1150,No numbered Haugen name in L01,,,,
+4,Haugen 2,,,,,810,1283,No numbered Haugen name in L01,,,,
+5,Storsynken,49716,90607,438867.156,6484732.439,,,MED locality name lead,listed,listed,unlisted,albite|beryl|calcite|chalcocite|chalcopyrite|cuprite|epidote|goethite|hematite|magnetite|malachite|molybdenite|prehnite|pyrite|quartz|rutile|titanite

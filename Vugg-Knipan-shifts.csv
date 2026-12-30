@@ -1,0 +1,8 @@
+﻿id,locality,start,end,kept,kept_min,kept_max,all,all_min,all_max,nonitalic,nonitalic_min,nonitalic_max
+B-D,Landsverk 1,Inner crystal core,Outer crystal core,12.0712,11.94995,12.2512,11.5392,11.37231,12.0712,12.0712,11.94995,12.2512
+D-F,Landsverk 1,Outer crystal core,Crystal intermediate zone,-2.329,-2.509,-2.20667,-1.72717,-2.25917,-1.56028,-2.25917,-2.43917,-2.13792
+F-H,Landsverk 1,Crystal intermediate zone,Crystal inner margin,2.74173,2.61939,2.85384,2.77612,2.66968,2.88332,2.67189,2.56545,2.77909
+H-J,Landsverk 1,Crystal inner margin,Crystal outer margin,6.96127,6.88616,7.03616,6.67759,6.59204,6.85704,6.96127,6.88616,7.03616
+B-J,Landsverk 1,Inner crystal core,Crystal outer margin,19.4452,19.37009,19.52009,19.26575,19.1802,19.4452,19.4452,19.37009,19.52009
+N-L,Steli,Pegmatite wall zone,Pegmatite core zone,-0.2253,-0.27715,-0.21097,-0.2253,-0.27715,-0.21097,-0.2253,-0.27715,-0.21097
+R-P,Solås,Pegmatite wall zone,Pegmatite core zone,-0.07509,-0.09679,-0.03137,-0.07509,-0.09679,-0.03137,-0.07509,-0.09679,-0.03137

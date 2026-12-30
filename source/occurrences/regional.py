@@ -261,6 +261,8 @@ def generate():
     austrian.register(put,links)
     import wit
     wit.register(put,links)
+    import knipan
+    knipan.register(put,links)
     import craie
     craie.register(put,links)
     import attica

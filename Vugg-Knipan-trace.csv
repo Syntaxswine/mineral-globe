@@ -1,0 +1,638 @@
+﻿sheet,cell,sample,element,value,unit,lod,lod_cell,flag,axis
+Table SM2,B6,16091001-A,Li,27.423161653833894,µg/g,0.5,B5,numeric,quartz
+Table SM2,C6,16091001-A,Be,0.2540399004728377,µg/g,0.15,C5,numeric,quartz
+Table SM2,D6,16091001-A,B,4.283562868306976,µg/g,0.6,D5,numeric,quartz
+Table SM2,E6,16091001-A,Mn,0.4772545339784601,µg/g,0.2,E5,numeric,quartz
+Table SM2,F6,16091001-A,Ge,0.2283479949557106,µg/g,0.2,F5,numeric,quartz
+Table SM2,G6,16091001-A,Rb,1.202971185644762,µg/g,0.07,G5,numeric,quartz
+Table SM2,H6,16091001-A,Sr,31.152841798159482,µg/g,0.05,H5,numeric,quartz
+Table SM2,I6,16091001-A,Na,0.1703449050243859,µg/g,6,I5,numeric below LOD,quartz
+Table SM2,J6,16091001-A,Al,272.67565658631827,µg/g,5,J5,numeric,quartz
+Table SM2,K6,16091001-A,P,5.452528146613195,µg/g,3,K5,numeric,quartz
+Table SM2,L6,16091001-A,K,268.4726386424123,µg/g,5,L5,numeric,quartz
+Table SM2,M6,16091001-A,Ca,728.50876993556,µg/g,8,M5,numeric,quartz
+Table SM2,N6,16091001-A,Ti,<1.5,µg/g,1.5,N5,less than,quartz
+Table SM2,O6,16091001-A,Fe,<1.0,µg/g,1,O5,less than,quartz
+Table SM2,B7,16091001-B,Li,24.529226811826707,µg/g,0.5,B5,numeric,quartz
+Table SM2,C7,16091001-B,Be,0.17813484531142895,µg/g,0.15,C5,numeric,quartz
+Table SM2,D7,16091001-B,B,1.1899595373380503,µg/g,0.6,D5,numeric,quartz
+Table SM2,E7,16091001-B,Mn,0.4590841396517313,µg/g,0.2,E5,numeric,quartz
+Table SM2,F7,16091001-B,Ge,<0.2,µg/g,0.2,F5,less than,quartz
+Table SM2,G7,16091001-B,Rb,2.189895335383333,µg/g,0.07,G5,numeric,quartz
+Table SM2,H7,16091001-B,Sr,22.64962684651305,µg/g,0.05,H5,numeric,quartz
+Table SM2,I7,16091001-B,Na,<0.05,µg/g,6,I5,less than,quartz
+Table SM2,J7,16091001-B,Al,145.51092769520832,µg/g,5,J5,numeric,quartz
+Table SM2,K7,16091001-B,P,6.099365637461699,µg/g,3,K5,numeric,quartz
+Table SM2,L7,16091001-B,K,125.99583212971957,µg/g,5,L5,numeric,quartz
+Table SM2,M7,16091001-B,Ca,489.0889399586033,µg/g,8,M5,numeric,quartz
+Table SM2,N7,16091001-B,Ti,<1.5,µg/g,1.5,N5,less than,quartz
+Table SM2,O7,16091001-B,Fe,<1.0,µg/g,1,O5,less than,quartz
+Table SM2,B8,16091001-C,Li,20.857352423643146,µg/g,0.5,B5,numeric,quartz
+Table SM2,C8,16091001-C,Be,0.2059482495361887,µg/g,0.15,C5,numeric,quartz
+Table SM2,D8,16091001-C,B,0.8505519681240185,µg/g,0.6,D5,numeric,quartz
+Table SM2,E8,16091001-C,Mn,0.40974667903454426,µg/g,0.2,E5,numeric,quartz
+Table SM2,F8,16091001-C,Ge,<0.2,µg/g,0.2,F5,less than,quartz
+Table SM2,G8,16091001-C,Rb,1.0286288340280556,µg/g,0.07,G5,numeric,quartz
+Table SM2,H8,16091001-C,Sr,16.044905137605728,µg/g,0.05,H5,numeric,quartz
+Table SM2,I8,16091001-C,Na,0.06228286448775566,µg/g,6,I5,numeric below LOD,quartz
+Table SM2,J8,16091001-C,Al,91.52347018496316,µg/g,5,J5,numeric,quartz
+Table SM2,K8,16091001-C,P,2.4247176901495946,µg/g,3,K5,numeric below LOD,quartz
+Table SM2,L8,16091001-C,K,67.5026726018013,µg/g,5,L5,numeric,quartz
+Table SM2,M8,16091001-C,Ca,569.9065522440609,µg/g,8,M5,numeric,quartz
+Table SM2,N8,16091001-C,Ti,<1.5,µg/g,1.5,N5,less than,quartz
+Table SM2,O8,16091001-C,Fe,<1.0,µg/g,1,O5,less than,quartz
+Table SM2,B9,18061101-A,Li,24.080281512833164,µg/g,0.5,B5,numeric,quartz
+Table SM2,C9,18061101-A,Be,<0.15,µg/g,0.15,C5,less than,quartz
+Table SM2,D9,18061101-A,B,<0.6,µg/g,0.6,D5,less than,quartz
+Table SM2,E9,18061101-A,Mn,<0.2,µg/g,0.2,E5,less than,quartz
+Table SM2,F9,18061101-A,Ge,7.251501596199558,µg/g,0.2,F5,numeric,quartz
+Table SM2,G9,18061101-A,Rb,1.849085203480476,µg/g,0.07,G5,numeric,quartz
+Table SM2,H9,18061101-A,Sr,4.600548682594783,µg/g,0.05,H5,numeric,quartz
+Table SM2,I9,18061101-A,Na,423.15358937293206,µg/g,6,I5,numeric,quartz
+Table SM2,J9,18061101-A,Al,55.84403496362406,µg/g,5,J5,numeric,quartz
+Table SM2,K9,18061101-A,P,8.654884339138203,µg/g,3,K5,numeric,quartz
+Table SM2,L9,18061101-A,K,7.624990557513073,µg/g,5,L5,numeric,quartz
+Table SM2,M9,18061101-A,Ca,25.201734750179085,µg/g,8,M5,numeric,quartz
+Table SM2,N9,18061101-A,Ti,<1.5,µg/g,1.5,N5,less than,quartz
+Table SM2,O9,18061101-A,Fe,<1.0,µg/g,1,O5,less than,quartz
+Table SM2,B10,18061101-C,Li,47.52122690175058,µg/g,0.5,B5,numeric,quartz
+Table SM2,C10,18061101-C,Be,<0.15,µg/g,0.15,C5,less than,quartz
+Table SM2,D10,18061101-C,B,0.5061985453012526,µg/g,0.6,D5,numeric below LOD,quartz
+Table SM2,E10,18061101-C,Mn,<0.2,µg/g,0.2,E5,less than,quartz
+Table SM2,F10,18061101-C,Ge,<0.2,µg/g,0.2,F5,less than,quartz
+Table SM2,G10,18061101-C,Rb,<0.07,µg/g,0.07,G5,less than,quartz
+Table SM2,H10,18061101-C,Sr,0.10543905067212114,µg/g,0.05,H5,numeric,quartz
+Table SM2,I10,18061101-C,Na,<0.05,µg/g,6,I5,less than,quartz
+Table SM2,J10,18061101-C,Al,114.17960944542345,µg/g,5,J5,numeric,quartz
+Table SM2,K10,18061101-C,P,59.4941895028368,µg/g,3,K5,numeric,quartz
+Table SM2,L10,18061101-C,K,18.571189336365542,µg/g,5,L5,numeric,quartz
+Table SM2,M10,18061101-C,Ca,<8.0,µg/g,8,M5,less than,quartz
+Table SM2,N10,18061101-C,Ti,<1.5,µg/g,1.5,N5,less than,quartz
+Table SM2,O10,18061101-C,Fe,3.216834730858682,µg/g,1,O5,numeric,quartz
+Table SM2,B11,18061102-A,Li,2.6188412697317225,µg/g,0.5,B5,numeric,quartz
+Table SM2,C11,18061102-A,Be,<0.15,µg/g,0.15,C5,less than,quartz
+Table SM2,D11,18061102-A,B,1.439358566702184,µg/g,0.6,D5,numeric,quartz
+Table SM2,E11,18061102-A,Mn,0.02114849158634336,µg/g,0.2,E5,numeric below LOD,quartz
+Table SM2,F11,18061102-A,Ge,<0.2,µg/g,0.2,F5,less than,quartz
+Table SM2,G11,18061102-A,Rb,0.13670404467890682,µg/g,0.07,G5,numeric,quartz
+Table SM2,H11,18061102-A,Sr,0.8620156126917661,µg/g,0.05,H5,numeric,quartz
+Table SM2,I11,18061102-A,Na,<0.05,µg/g,6,I5,less than,quartz
+Table SM2,J11,18061102-A,Al,37.915689148763924,µg/g,5,J5,numeric,quartz
+Table SM2,K11,18061102-A,P,8.618328724599623,µg/g,3,K5,numeric,quartz
+Table SM2,L11,18061102-A,K,<5.0,µg/g,5,L5,less than,quartz
+Table SM2,M11,18061102-A,Ca,<8.0,µg/g,8,M5,less than,quartz
+Table SM2,N11,18061102-A,Ti,<1.5,µg/g,1.5,N5,less than,quartz
+Table SM2,O11,18061102-A,Fe,<1.0,µg/g,1,O5,less than,quartz
+Table SM2,B12,18061104-A,Li,1.5791724060494847,µg/g,0.5,B5,numeric,quartz
+Table SM2,C12,18061104-A,Be,<0.15,µg/g,0.15,C5,less than,quartz
+Table SM2,D12,18061104-A,B,0.8814057333596158,µg/g,0.6,D5,numeric,quartz
+Table SM2,E12,18061104-A,Mn,0.08898940788023123,µg/g,0.2,E5,numeric below LOD,quartz
+Table SM2,F12,18061104-A,Ge,<0.2,µg/g,0.2,F5,less than,quartz
+Table SM2,G12,18061104-A,Rb,0.38126783935454245,µg/g,0.07,G5,numeric,quartz
+Table SM2,H12,18061104-A,Sr,2.9133298863908332,µg/g,0.05,H5,numeric,quartz
+Table SM2,I12,18061104-A,Na,428.529600659486,µg/g,6,I5,numeric,quartz
+Table SM2,J12,18061104-A,Al,<5.0,µg/g,5,J5,less than,quartz
+Table SM2,K12,18061104-A,P,<3.0,µg/g,3,K5,less than,quartz
+Table SM2,L12,18061104-A,K,25.574679059980532,µg/g,5,L5,numeric,quartz
+Table SM2,M12,18061104-A,Ca,155.48838384931494,µg/g,8,M5,numeric,quartz
+Table SM2,N12,18061104-A,Ti,<1.5,µg/g,1.5,N5,less than,quartz
+Table SM2,O12,18061104-A,Fe,<1.0,µg/g,1,O5,less than,quartz
+Table SM2,B13,18061104-B,Li,3.777311800168564,µg/g,0.5,B5,numeric,quartz
+Table SM2,C13,18061104-B,Be,<0.15,µg/g,0.15,C5,less than,quartz
+Table SM2,D13,18061104-B,B,0.9018253211877263,µg/g,0.6,D5,numeric,quartz
+Table SM2,E13,18061104-B,Mn,<0.2,µg/g,0.2,E5,less than,quartz
+Table SM2,F13,18061104-B,Ge,<0.2,µg/g,0.2,F5,less than,quartz
+Table SM2,G13,18061104-B,Rb,0.5376941714218788,µg/g,0.07,G5,numeric,quartz
+Table SM2,H13,18061104-B,Sr,8.50865117673392,µg/g,0.05,H5,numeric,quartz
+Table SM2,I13,18061104-B,Na,416.98363063857136,µg/g,6,I5,numeric,quartz
+Table SM2,J13,18061104-B,Al,<5.0,µg/g,5,J5,less than,quartz
+Table SM2,K13,18061104-B,P,<3.0,µg/g,3,K5,less than,quartz
+Table SM2,L13,18061104-B,K,51.53482053251775,µg/g,5,L5,numeric,quartz
+Table SM2,M13,18061104-B,Ca,289.9071329918301,µg/g,8,M5,numeric,quartz
+Table SM2,N13,18061104-B,Ti,<1.5,µg/g,1.5,N5,less than,quartz
+Table SM2,O13,18061104-B,Fe,<1.0,µg/g,1,O5,less than,quartz
+Table SM2,B14,18061106-A,Li,0.7256272848875314,µg/g,0.5,B5,numeric,quartz
+Table SM2,C14,18061106-A,Be,<0.15,µg/g,0.15,C5,less than,quartz
+Table SM2,D14,18061106-A,B,0.856944145371311,µg/g,0.6,D5,numeric,quartz
+Table SM2,E14,18061106-A,Mn,0.12175223347977226,µg/g,0.2,E5,numeric below LOD,quartz
+Table SM2,F14,18061106-A,Ge,0.08630538604292526,µg/g,0.2,F5,numeric below LOD,quartz
+Table SM2,G14,18061106-A,Rb,<0.07,µg/g,0.07,G5,less than,quartz
+Table SM2,H14,18061106-A,Sr,0.18292278644864884,µg/g,0.05,H5,numeric,quartz
+Table SM2,I14,18061106-A,Na,23.672104540570636,µg/g,6,I5,numeric,quartz
+Table SM2,J14,18061106-A,Al,21.238428888434296,µg/g,5,J5,numeric,quartz
+Table SM2,K14,18061106-A,P,6.6521236102621355,µg/g,3,K5,numeric,quartz
+Table SM2,L14,18061106-A,K,<5.0,µg/g,5,L5,less than,quartz
+Table SM2,M14,18061106-A,Ca,<8.0,µg/g,8,M5,less than,quartz
+Table SM2,N14,18061106-A,Ti,<1.5,µg/g,1.5,N5,less than,quartz
+Table SM2,O14,18061106-A,Fe,<1.0,µg/g,1,O5,less than,quartz
+Table SM2,B15,18061106-C,Li,1.3984133795575613,µg/g,0.5,B5,numeric,quartz
+Table SM2,C15,18061106-C,Be,<0.15,µg/g,0.15,C5,less than,quartz
+Table SM2,D15,18061106-C,B,<0.6,µg/g,0.6,D5,less than,quartz
+Table SM2,E15,18061106-C,Mn,0.09987226462443012,µg/g,0.2,E5,numeric below LOD,quartz
+Table SM2,F15,18061106-C,Ge,<0.2,µg/g,0.2,F5,less than,quartz
+Table SM2,G15,18061106-C,Rb,<0.07,µg/g,0.07,G5,less than,quartz
+Table SM2,H15,18061106-C,Sr,<0.05,µg/g,0.05,H5,less than,quartz
+Table SM2,I15,18061106-C,Na,<0.05,µg/g,6,I5,less than,quartz
+Table SM2,J15,18061106-C,Al,<5.0,µg/g,5,J5,less than,quartz
+Table SM2,K15,18061106-C,P,<3.0,µg/g,3,K5,less than,quartz
+Table SM2,L15,18061106-C,K,<5.0,µg/g,5,L5,less than,quartz
+Table SM2,M15,18061106-C,Ca,<8.0,µg/g,8,M5,less than,quartz
+Table SM2,N15,18061106-C,Ti,<1.5,µg/g,1.5,N5,less than,quartz
+Table SM2,O15,18061106-C,Fe,<1.0,µg/g,1,O5,less than,quartz
+Table SM2,B16,18061107-A,Li,0.7585097489904593,µg/g,0.5,B5,numeric,quartz
+Table SM2,C16,18061107-A,Be,0.4235812450584037,µg/g,0.15,C5,numeric,quartz
+Table SM2,D16,18061107-A,B,<0.6,µg/g,0.6,D5,less than,quartz
+Table SM2,E16,18061107-A,Mn,0.32880534550767215,µg/g,0.2,E5,numeric,quartz
+Table SM2,F16,18061107-A,Ge,<0.2,µg/g,0.2,F5,less than,quartz
+Table SM2,G16,18061107-A,Rb,0.08326415782989567,µg/g,0.07,G5,numeric,quartz
+Table SM2,H16,18061107-A,Sr,2.0998473203852877,µg/g,0.05,H5,numeric,quartz
+Table SM2,I16,18061107-A,Na,51.60764594719379,µg/g,6,I5,numeric,quartz
+Table SM2,J16,18061107-A,Al,<5.0,µg/g,5,J5,less than,quartz
+Table SM2,K16,18061107-A,P,3.180224076130668,µg/g,3,K5,numeric,quartz
+Table SM2,L16,18061107-A,K,<5.0,µg/g,5,L5,less than,quartz
+Table SM2,M16,18061107-A,Ca,20.24419589007246,µg/g,8,M5,numeric,quartz
+Table SM2,N16,18061107-A,Ti,<1.5,µg/g,1.5,N5,less than,quartz
+Table SM2,O16,18061107-A,Fe,3.3227189921917364,µg/g,1,O5,numeric,quartz
+Table SM2,B17,18061107-B,Li,2.349681474530208,µg/g,0.5,B5,numeric,quartz
+Table SM2,C17,18061107-B,Be,0.22591918058389399,µg/g,0.15,C5,numeric,quartz
+Table SM2,D17,18061107-B,B,0.8222205209039808,µg/g,0.6,D5,numeric,quartz
+Table SM2,E17,18061107-B,Mn,0.12267915261754854,µg/g,0.2,E5,numeric below LOD,quartz
+Table SM2,F17,18061107-B,Ge,<0.2,µg/g,0.2,F5,less than,quartz
+Table SM2,G17,18061107-B,Rb,0.07398823321400821,µg/g,0.07,G5,numeric,quartz
+Table SM2,H17,18061107-B,Sr,0.06181192978977374,µg/g,0.05,H5,numeric,quartz
+Table SM2,I17,18061107-B,Na,<0.05,µg/g,6,I5,less than,quartz
+Table SM2,J17,18061107-B,Al,<5.0,µg/g,5,J5,less than,quartz
+Table SM2,K17,18061107-B,P,<3.0,µg/g,3,K5,less than,quartz
+Table SM2,L17,18061107-B,K,<5.0,µg/g,5,L5,less than,quartz
+Table SM2,M17,18061107-B,Ca,6.790541351059199,µg/g,8,M5,numeric below LOD,quartz
+Table SM2,N17,18061107-B,Ti,<1.5,µg/g,1.5,N5,less than,quartz
+Table SM2,O17,18061107-B,Fe,<1.0,µg/g,1,O5,less than,quartz
+Table SM2,B18,18061108-A,Li,94.15944337608009,µg/g,0.5,B5,numeric,quartz
+Table SM2,C18,18061108-A,Be,0.2762491614357336,µg/g,0.15,C5,numeric,quartz
+Table SM2,D18,18061108-A,B,0.6161325725337614,µg/g,0.6,D5,numeric,quartz
+Table SM2,E18,18061108-A,Mn,<0.2,µg/g,0.2,E5,less than,quartz
+Table SM2,F18,18061108-A,Ge,0.5257554782363517,µg/g,0.2,F5,numeric,quartz
+Table SM2,G18,18061108-A,Rb,0.0742230744539192,µg/g,0.07,G5,numeric,quartz
+Table SM2,H18,18061108-A,Sr,0.4932236658758006,µg/g,0.05,H5,numeric,quartz
+Table SM2,I18,18061108-A,Na,149.0461618892456,µg/g,6,I5,numeric,quartz
+Table SM2,J18,18061108-A,Al,988.8996270405106,µg/g,5,J5,numeric,quartz
+Table SM2,K18,18061108-A,P,26.99082958145728,µg/g,3,K5,numeric,quartz
+Table SM2,L18,18061108-A,K,<5.0,µg/g,5,L5,less than,quartz
+Table SM2,M18,18061108-A,Ca,65.40278423635648,µg/g,8,M5,numeric,quartz
+Table SM2,N18,18061108-A,Ti,<1.5,µg/g,1.5,N5,less than,quartz
+Table SM2,O18,18061108-A,Fe,<1.0,µg/g,1,O5,less than,quartz
+Table SM2,B19,18061108-B,Li,92.09592933083972,µg/g,0.5,B5,numeric,quartz
+Table SM2,C19,18061108-B,Be,<0.15,µg/g,0.15,C5,less than,quartz
+Table SM2,D19,18061108-B,B,1.883712842931937,µg/g,0.6,D5,numeric,quartz
+Table SM2,E19,18061108-B,Mn,0.7006448453971411,µg/g,0.2,E5,numeric,quartz
+Table SM2,F19,18061108-B,Ge,1.2026507147303038,µg/g,0.2,F5,numeric,quartz
+Table SM2,G19,18061108-B,Rb,0.26338891139370035,µg/g,0.07,G5,numeric,quartz
+Table SM2,H19,18061108-B,Sr,<0.05,µg/g,0.05,H5,less than,quartz
+Table SM2,I19,18061108-B,Na,<0.05,µg/g,6,I5,less than,quartz
+Table SM2,J19,18061108-B,Al,657.5455328748628,µg/g,5,J5,numeric,quartz
+Table SM2,K19,18061108-B,P,6.131287699128142,µg/g,3,K5,numeric,quartz
+Table SM2,L19,18061108-B,K,<5.0,µg/g,5,L5,less than,quartz
+Table SM2,M19,18061108-B,Ca,0,µg/g,8,M5,numeric below LOD,quartz
+Table SM2,N19,18061108-B,Ti,<1.5,µg/g,1.5,N5,less than,quartz
+Table SM2,O19,18061108-B,Fe,<1.0,µg/g,1,O5,less than,quartz
+Table SM2,B20,18061110-B,Li,3.1458356085544237,µg/g,0.5,B5,numeric,quartz
+Table SM2,C20,18061110-B,Be,0.10682030383049115,µg/g,0.15,C5,numeric below LOD,quartz
+Table SM2,D20,18061110-B,B,0.970077873974442,µg/g,0.6,D5,numeric,quartz
+Table SM2,E20,18061110-B,Mn,0.4644353303794275,µg/g,0.2,E5,numeric,quartz
+Table SM2,F20,18061110-B,Ge,<0.2,µg/g,0.2,F5,less than,quartz
+Table SM2,G20,18061110-B,Rb,<0.07,µg/g,0.07,G5,less than,quartz
+Table SM2,H20,18061110-B,Sr,0.09262325534900348,µg/g,0.05,H5,numeric,quartz
+Table SM2,I20,18061110-B,Na,<0.05,µg/g,6,I5,less than,quartz
+Table SM2,J20,18061110-B,Al,10.632094997350487,µg/g,5,J5,numeric,quartz
+Table SM2,K20,18061110-B,P,<3.0,µg/g,3,K5,less than,quartz
+Table SM2,L20,18061110-B,K,<5.0,µg/g,5,L5,less than,quartz
+Table SM2,M20,18061110-B,Ca,10.744972428823003,µg/g,8,M5,numeric,quartz
+Table SM2,N20,18061110-B,Ti,<1.5,µg/g,1.5,N5,less than,quartz
+Table SM2,O20,18061110-B,Fe,<1.0,µg/g,1,O5,less than,quartz
+Table SM2,B21,18061110-C,Li,3.7352628736284013,µg/g,0.5,B5,numeric,quartz
+Table SM2,C21,18061110-C,Be,<0.15,µg/g,0.15,C5,less than,quartz
+Table SM2,D21,18061110-C,B,0.637284057316641,µg/g,0.6,D5,numeric,quartz
+Table SM2,E21,18061110-C,Mn,0.10634666148157727,µg/g,0.2,E5,numeric below LOD,quartz
+Table SM2,F21,18061110-C,Ge,<0.2,µg/g,0.2,F5,less than,quartz
+Table SM2,G21,18061110-C,Rb,0.06820373794746037,µg/g,0.07,G5,numeric below LOD,quartz
+Table SM2,H21,18061110-C,Sr,0.2343827399697669,µg/g,0.05,H5,numeric,quartz
+Table SM2,I21,18061110-C,Na,75.4523120587916,µg/g,6,I5,numeric,quartz
+Table SM2,J21,18061110-C,Al,11.897709577648808,µg/g,5,J5,numeric,quartz
+Table SM2,K21,18061110-C,P,<3.0,µg/g,3,K5,less than,quartz
+Table SM2,L21,18061110-C,K,8.536862810007346,µg/g,5,L5,numeric,quartz
+Table SM2,M21,18061110-C,Ca,27.444222292234915,µg/g,8,M5,numeric,quartz
+Table SM2,N21,18061110-C,Ti,<1.5,µg/g,1.5,N5,less than,quartz
+Table SM2,O21,18061110-C,Fe,<1.0,µg/g,1,O5,less than,quartz
+Table SM2,B22,18061111-A,Li,2.441495006011569,µg/g,0.5,B5,numeric,quartz
+Table SM2,C22,18061111-A,Be,<0.15,µg/g,0.15,C5,less than,quartz
+Table SM2,D22,18061111-A,B,1.4324561815300496,µg/g,0.6,D5,numeric,quartz
+Table SM2,E22,18061111-A,Mn,0.29687045857687777,µg/g,0.2,E5,numeric,quartz
+Table SM2,F22,18061111-A,Ge,<0.2,µg/g,0.2,F5,less than,quartz
+Table SM2,G22,18061111-A,Rb,0.16701593891323496,µg/g,0.07,G5,numeric,quartz
+Table SM2,H22,18061111-A,Sr,0.6079100663559852,µg/g,0.05,H5,numeric,quartz
+Table SM2,I22,18061111-A,Na,93.96363181360087,µg/g,6,I5,numeric,quartz
+Table SM2,J22,18061111-A,Al,18.05007652678323,µg/g,5,J5,numeric,quartz
+Table SM2,K22,18061111-A,P,<3.0,µg/g,3,K5,less than,quartz
+Table SM2,L22,18061111-A,K,10.105856599226037,µg/g,5,L5,numeric,quartz
+Table SM2,M22,18061111-A,Ca,67.13417706762864,µg/g,8,M5,numeric,quartz
+Table SM2,N22,18061111-A,Ti,<1.5,µg/g,1.5,N5,less than,quartz
+Table SM2,O22,18061111-A,Fe,<1.0,µg/g,1,O5,less than,quartz
+Table SM2,B23,18061111-B,Li,1.7757619225760328,µg/g,0.5,B5,numeric,quartz
+Table SM2,C23,18061111-B,Be,<0.15,µg/g,0.15,C5,less than,quartz
+Table SM2,D23,18061111-B,B,1.0046606534888685,µg/g,0.6,D5,numeric,quartz
+Table SM2,E23,18061111-B,Mn,0.16089677357809967,µg/g,0.2,E5,numeric below LOD,quartz
+Table SM2,F23,18061111-B,Ge,<0.2,µg/g,0.2,F5,less than,quartz
+Table SM2,G23,18061111-B,Rb,<0.07,µg/g,0.07,G5,less than,quartz
+Table SM2,H23,18061111-B,Sr,0.47989442361093376,µg/g,0.05,H5,numeric,quartz
+Table SM2,I23,18061111-B,Na,<0.05,µg/g,6,I5,less than,quartz
+Table SM2,J23,18061111-B,Al,6.568826019155172,µg/g,5,J5,numeric,quartz
+Table SM2,K23,18061111-B,P,<3.0,µg/g,3,K5,less than,quartz
+Table SM2,L23,18061111-B,K,0.6291883941689994,µg/g,5,L5,numeric below LOD,quartz
+Table SM2,M23,18061111-B,Ca,<8.0,µg/g,8,M5,less than,quartz
+Table SM2,N23,18061111-B,Ti,<1.5,µg/g,1.5,N5,less than,quartz
+Table SM2,O23,18061111-B,Fe,<1.0,µg/g,1,O5,less than,quartz
+Table SM2,B24,18061112-A,Li,6.180143921267379,µg/g,0.5,B5,numeric,quartz
+Table SM2,C24,18061112-A,Be,<0.15,µg/g,0.15,C5,less than,quartz
+Table SM2,D24,18061112-A,B,<0.6,µg/g,0.6,D5,less than,quartz
+Table SM2,E24,18061112-A,Mn,0.21805586088348566,µg/g,0.2,E5,numeric,quartz
+Table SM2,F24,18061112-A,Ge,0.30520410841318013,µg/g,0.2,F5,numeric,quartz
+Table SM2,G24,18061112-A,Rb,<0.07,µg/g,0.07,G5,less than,quartz
+Table SM2,H24,18061112-A,Sr,0.37459160387054025,µg/g,0.05,H5,numeric,quartz
+Table SM2,I24,18061112-A,Na,<0.05,µg/g,6,I5,less than,quartz
+Table SM2,J24,18061112-A,Al,48.55611772708303,µg/g,5,J5,numeric,quartz
+Table SM2,K24,18061112-A,P,<3.0,µg/g,3,K5,less than,quartz
+Table SM2,L24,18061112-A,K,<5.0,µg/g,5,L5,less than,quartz
+Table SM2,M24,18061112-A,Ca,<8.0,µg/g,8,M5,less than,quartz
+Table SM2,N24,18061112-A,Ti,<1.5,µg/g,1.5,N5,less than,quartz
+Table SM2,O24,18061112-A,Fe,<1.0,µg/g,1,O5,less than,quartz
+Table SM2,B25,18061112-C,Li,9.250891963393682,µg/g,0.5,B5,numeric,quartz
+Table SM2,C25,18061112-C,Be,0.3661207137209789,µg/g,0.15,C5,numeric,quartz
+Table SM2,D25,18061112-C,B,1.168887255977433,µg/g,0.6,D5,numeric,quartz
+Table SM2,E25,18061112-C,Mn,0.052092792349015406,µg/g,0.2,E5,numeric below LOD,quartz
+Table SM2,F25,18061112-C,Ge,<0.2,µg/g,0.2,F5,less than,quartz
+Table SM2,G25,18061112-C,Rb,<0.07,µg/g,0.07,G5,less than,quartz
+Table SM2,H25,18061112-C,Sr,0.08140810097358743,µg/g,0.05,H5,numeric,quartz
+Table SM2,I25,18061112-C,Na,8.89306629927924,µg/g,6,I5,numeric,quartz
+Table SM2,J25,18061112-C,Al,37.67469183428066,µg/g,5,J5,numeric,quartz
+Table SM2,K25,18061112-C,P,7.966277963461013,µg/g,3,K5,numeric,quartz
+Table SM2,L25,18061112-C,K,<5.0,µg/g,5,L5,less than,quartz
+Table SM2,M25,18061112-C,Ca,<8.0,µg/g,8,M5,less than,quartz
+Table SM2,N25,18061112-C,Ti,<1.5,µg/g,1.5,N5,less than,quartz
+Table SM2,O25,18061112-C,Fe,<1.0,µg/g,1,O5,less than,quartz
+Table SM2,B26,12070801-A,Li,25.554098849775606,µg/g,0.5,B5,numeric,quartz
+Table SM2,C26,12070801-A,Be,<0.15,µg/g,0.15,C5,less than,quartz
+Table SM2,D26,12070801-A,B,0.6590616084086244,µg/g,0.6,D5,numeric,quartz
+Table SM2,E26,12070801-A,Mn,0.0682467578342055,µg/g,0.2,E5,numeric below LOD,quartz
+Table SM2,F26,12070801-A,Ge,<0.2,µg/g,0.2,F5,less than,quartz
+Table SM2,G26,12070801-A,Rb,<0.07,µg/g,0.07,G5,less than,quartz
+Table SM2,H26,12070801-A,Sr,<0.05,µg/g,0.05,H5,less than,quartz
+Table SM2,I26,12070801-A,Na,<0.05,µg/g,6,I5,less than,quartz
+Table SM2,J26,12070801-A,Al,316.92917207277367,µg/g,5,J5,numeric,quartz
+Table SM2,K26,12070801-A,P,3.672930232595991,µg/g,3,K5,numeric,quartz
+Table SM2,L26,12070801-A,K,<5.0,µg/g,5,L5,less than,quartz
+Table SM2,M26,12070801-A,Ca,<8.0,µg/g,8,M5,less than,quartz
+Table SM2,N26,12070801-A,Ti,<1.5,µg/g,1.5,N5,less than,quartz
+Table SM2,O26,12070801-A,Fe,<1.0,µg/g,1,O5,less than,quartz
+Table SM2,B27,12070801-B,Li,61.095482920970376,µg/g,0.5,B5,numeric,quartz
+Table SM2,C27,12070801-B,Be,<0.15,µg/g,0.15,C5,less than,quartz
+Table SM2,D27,12070801-B,B,0.7725697375737601,µg/g,0.6,D5,numeric,quartz
+Table SM2,E27,12070801-B,Mn,0.2976691889624008,µg/g,0.2,E5,numeric,quartz
+Table SM2,F27,12070801-B,Ge,<0.2,µg/g,0.2,F5,less than,quartz
+Table SM2,G27,12070801-B,Rb,<0.07,µg/g,0.07,G5,less than,quartz
+Table SM2,H27,12070801-B,Sr,<0.05,µg/g,0.05,H5,less than,quartz
+Table SM2,I27,12070801-B,Na,<0.05,µg/g,6,I5,less than,quartz
+Table SM2,J27,12070801-B,Al,834.662886033014,µg/g,5,J5,numeric,quartz
+Table SM2,K27,12070801-B,P,6.97012065294655,µg/g,3,K5,numeric,quartz
+Table SM2,L27,12070801-B,K,<5.0,µg/g,5,L5,less than,quartz
+Table SM2,M27,12070801-B,Ca,<8.0,µg/g,8,M5,less than,quartz
+Table SM2,N27,12070801-B,Ti,<1.5,µg/g,1.5,N5,less than,quartz
+Table SM2,O27,12070801-B,Fe,<1.0,µg/g,1,O5,less than,quartz
+Table SM2,B28,12070801-C,Li,61.988484634905014,µg/g,0.5,B5,numeric,quartz
+Table SM2,C28,12070801-C,Be,<0.15,µg/g,0.15,C5,less than,quartz
+Table SM2,D28,12070801-C,B,0.630581554718772,µg/g,0.6,D5,numeric,quartz
+Table SM2,E28,12070801-C,Mn,0.24594947869968747,µg/g,0.2,E5,numeric,quartz
+Table SM2,F28,12070801-C,Ge,0.256698205163743,µg/g,0.2,F5,numeric,quartz
+Table SM2,G28,12070801-C,Rb,<0.07,µg/g,0.07,G5,less than,quartz
+Table SM2,H28,12070801-C,Sr,<0.05,µg/g,0.05,H5,less than,quartz
+Table SM2,I28,12070801-C,Na,14.898238568603475,µg/g,6,I5,numeric,quartz
+Table SM2,J28,12070801-C,Al,818.8117491880272,µg/g,5,J5,numeric,quartz
+Table SM2,K28,12070801-C,P,8.500687101751366,µg/g,3,K5,numeric,quartz
+Table SM2,L28,12070801-C,K,<5.0,µg/g,5,L5,less than,quartz
+Table SM2,M28,12070801-C,Ca,<8.0,µg/g,8,M5,less than,quartz
+Table SM2,N28,12070801-C,Ti,<1.5,µg/g,1.5,N5,less than,quartz
+Table SM2,O28,12070801-C,Fe,<1.0,µg/g,1,O5,less than,quartz
+Table SM2,B29,12070801-D,Li,27.05512032572754,µg/g,0.5,B5,numeric,quartz
+Table SM2,C29,12070801-D,Be,0.15261715411886267,µg/g,0.15,C5,numeric,quartz
+Table SM2,D29,12070801-D,B,1.0043426071862802,µg/g,0.6,D5,numeric,quartz
+Table SM2,E29,12070801-D,Mn,0.24000610203507558,µg/g,0.2,E5,numeric,quartz
+Table SM2,F29,12070801-D,Ge,<0.2,µg/g,0.2,F5,less than,quartz
+Table SM2,G29,12070801-D,Rb,<0.07,µg/g,0.07,G5,less than,quartz
+Table SM2,H29,12070801-D,Sr,0.11995819300386777,µg/g,0.05,H5,numeric,quartz
+Table SM2,I29,12070801-D,Na,<0.05,µg/g,6,I5,less than,quartz
+Table SM2,J29,12070801-D,Al,686.338624067727,µg/g,5,J5,numeric,quartz
+Table SM2,K29,12070801-D,P,3.803762299087468,µg/g,3,K5,numeric,quartz
+Table SM2,L29,12070801-D,K,6.098361289767135,µg/g,5,L5,numeric,quartz
+Table SM2,M29,12070801-D,Ca,<8.0,µg/g,8,M5,less than,quartz
+Table SM2,N29,12070801-D,Ti,<1.5,µg/g,1.5,N5,less than,quartz
+Table SM2,O29,12070801-D,Fe,<1.0,µg/g,1,O5,less than,quartz
+Table SM2,B30,12070801-E,Li,9.768739645006816,µg/g,0.5,B5,numeric,quartz
+Table SM2,C30,12070801-E,Be,<0.15,µg/g,0.15,C5,less than,quartz
+Table SM2,D30,12070801-E,B,0.7274198764716605,µg/g,0.6,D5,numeric,quartz
+Table SM2,E30,12070801-E,Mn,0.23686841609905432,µg/g,0.2,E5,numeric,quartz
+Table SM2,F30,12070801-E,Ge,<0.2,µg/g,0.2,F5,less than,quartz
+Table SM2,G30,12070801-E,Rb,<0.07,µg/g,0.07,G5,less than,quartz
+Table SM2,H30,12070801-E,Sr,0.04500944318623837,µg/g,0.05,H5,numeric below LOD,quartz
+Table SM2,I30,12070801-E,Na,<0.05,µg/g,6,I5,less than,quartz
+Table SM2,J30,12070801-E,Al,70.56330019449398,µg/g,5,J5,numeric,quartz
+Table SM2,K30,12070801-E,P,<3.0,µg/g,3,K5,less than,quartz
+Table SM2,L30,12070801-E,K,<5.0,µg/g,5,L5,less than,quartz
+Table SM2,M30,12070801-E,Ca,34.704717759220365,µg/g,8,M5,numeric,quartz
+Table SM2,N30,12070801-E,Ti,<1.5,µg/g,1.5,N5,less than,quartz
+Table SM2,O30,12070801-E,Fe,<1.0,µg/g,1,O5,less than,quartz
+Table SM2,B31,12070801-F,Li,6.856271665723399,µg/g,0.5,B5,numeric,quartz
+Table SM2,C31,12070801-F,Be,<0.15,µg/g,0.15,C5,less than,quartz
+Table SM2,D31,12070801-F,B,0.660790722852511,µg/g,0.6,D5,numeric,quartz
+Table SM2,E31,12070801-F,Mn,0.2265361574740123,µg/g,0.2,E5,numeric,quartz
+Table SM2,F31,12070801-F,Ge,<0.2,µg/g,0.2,F5,less than,quartz
+Table SM2,G31,12070801-F,Rb,<0.07,µg/g,0.07,G5,less than,quartz
+Table SM2,H31,12070801-F,Sr,0.056658380441377505,µg/g,0.05,H5,numeric,quartz
+Table SM2,I31,12070801-F,Na,<0.05,µg/g,6,I5,less than,quartz
+Table SM2,J31,12070801-F,Al,89.44126793688424,µg/g,5,J5,numeric,quartz
+Table SM2,K31,12070801-F,P,<3.0,µg/g,3,K5,less than,quartz
+Table SM2,L31,12070801-F,K,<5.0,µg/g,5,L5,less than,quartz
+Table SM2,M31,12070801-F,Ca,18.62920901873727,µg/g,8,M5,numeric,quartz
+Table SM2,N31,12070801-F,Ti,<1.5,µg/g,1.5,N5,less than,quartz
+Table SM2,O31,12070801-F,Fe,<1.0,µg/g,1,O5,less than,quartz
+Table SM2,B32,12070801-G,Li,18.456164344887707,µg/g,0.5,B5,numeric,quartz
+Table SM2,C32,12070801-G,Be,<0.15,µg/g,0.15,C5,less than,quartz
+Table SM2,D32,12070801-G,B,<0.6,µg/g,0.6,D5,less than,quartz
+Table SM2,E32,12070801-G,Mn,0.43820308923573564,µg/g,0.2,E5,numeric,quartz
+Table SM2,F32,12070801-G,Ge,<0.2,µg/g,0.2,F5,less than,quartz
+Table SM2,G32,12070801-G,Rb,<0.07,µg/g,0.07,G5,less than,quartz
+Table SM2,H32,12070801-G,Sr,<0.05,µg/g,0.05,H5,less than,quartz
+Table SM2,I32,12070801-G,Na,<0.05,µg/g,6,I5,less than,quartz
+Table SM2,J32,12070801-G,Al,128.02678803898183,µg/g,5,J5,numeric,quartz
+Table SM2,K32,12070801-G,P,<3.0,µg/g,3,K5,less than,quartz
+Table SM2,L32,12070801-G,K,<5.0,µg/g,5,L5,less than,quartz
+Table SM2,M32,12070801-G,Ca,<8.0,µg/g,8,M5,less than,quartz
+Table SM2,N32,12070801-G,Ti,<1.5,µg/g,1.5,N5,less than,quartz
+Table SM2,O32,12070801-G,Fe,<1.0,µg/g,1,O5,less than,quartz
+Table SM2,B33,12070801-H,Li,0,µg/g,0.5,B5,numeric below LOD,quartz
+Table SM2,C33,12070801-H,Be,<0.15,µg/g,0.15,C5,less than,quartz
+Table SM2,D33,12070801-H,B,0.8542371513948753,µg/g,0.6,D5,numeric,quartz
+Table SM2,E33,12070801-H,Mn,0.28505552466334483,µg/g,0.2,E5,numeric,quartz
+Table SM2,F33,12070801-H,Ge,<0.2,µg/g,0.2,F5,less than,quartz
+Table SM2,G33,12070801-H,Rb,<0.07,µg/g,0.07,G5,less than,quartz
+Table SM2,H33,12070801-H,Sr,<0.05,µg/g,0.05,H5,less than,quartz
+Table SM2,I33,12070801-H,Na,<0.05,µg/g,6,I5,less than,quartz
+Table SM2,J33,12070801-H,Al,<5.0,µg/g,5,J5,less than,quartz
+Table SM2,K33,12070801-H,P,<3.0,µg/g,3,K5,less than,quartz
+Table SM2,L33,12070801-H,K,<5.0,µg/g,5,L5,less than,quartz
+Table SM2,M33,12070801-H,Ca,<8.0,µg/g,8,M5,less than,quartz
+Table SM2,N33,12070801-H,Ti,<1.5,µg/g,1.5,N5,less than,quartz
+Table SM2,O33,12070801-H,Fe,<1.0,µg/g,1,O5,less than,quartz
+Table SM2,B34,12070801-I,Li,2.6140191389311074,µg/g,0.5,B5,numeric,quartz
+Table SM2,C34,12070801-I,Be,<0.15,µg/g,0.15,C5,less than,quartz
+Table SM2,D34,12070801-I,B,<0.6,µg/g,0.6,D5,less than,quartz
+Table SM2,E34,12070801-I,Mn,0.2959043136533315,µg/g,0.2,E5,numeric,quartz
+Table SM2,F34,12070801-I,Ge,<0.2,µg/g,0.2,F5,less than,quartz
+Table SM2,G34,12070801-I,Rb,<0.07,µg/g,0.07,G5,less than,quartz
+Table SM2,H34,12070801-I,Sr,<0.05,µg/g,0.05,H5,less than,quartz
+Table SM2,I34,12070801-I,Na,4.845322546107894,µg/g,6,I5,numeric below LOD,quartz
+Table SM2,J34,12070801-I,Al,11.556870493372195,µg/g,5,J5,numeric,quartz
+Table SM2,K34,12070801-I,P,<3.0,µg/g,3,K5,less than,quartz
+Table SM2,L34,12070801-I,K,<5.0,µg/g,5,L5,less than,quartz
+Table SM2,M34,12070801-I,Ca,<8.0,µg/g,8,M5,less than,quartz
+Table SM2,N34,12070801-I,Ti,<1.5,µg/g,1.5,N5,less than,quartz
+Table SM2,O34,12070801-I,Fe,<1.0,µg/g,1,O5,less than,quartz
+Table SM2,B35,12070801-J,Li,0.6047621627368185,µg/g,0.5,B5,numeric,quartz
+Table SM2,C35,12070801-J,Be,<0.15,µg/g,0.15,C5,less than,quartz
+Table SM2,D35,12070801-J,B,1.1289749580061033,µg/g,0.6,D5,numeric,quartz
+Table SM2,E35,12070801-J,Mn,0.07315548504583035,µg/g,0.2,E5,numeric below LOD,quartz
+Table SM2,F35,12070801-J,Ge,<0.2,µg/g,0.2,F5,less than,quartz
+Table SM2,G35,12070801-J,Rb,<0.07,µg/g,0.07,G5,less than,quartz
+Table SM2,H35,12070801-J,Sr,0.05911038164883505,µg/g,0.05,H5,numeric,quartz
+Table SM2,I35,12070801-J,Na,<0.05,µg/g,6,I5,less than,quartz
+Table SM2,J35,12070801-J,Al,53.4452740164537,µg/g,5,J5,numeric,quartz
+Table SM2,K35,12070801-J,P,<3.0,µg/g,3,K5,less than,quartz
+Table SM2,L35,12070801-J,K,<5.0,µg/g,5,L5,less than,quartz
+Table SM2,M35,12070801-J,Ca,<8.0,µg/g,8,M5,less than,quartz
+Table SM2,N35,12070801-J,Ti,<1.5,µg/g,1.5,N5,less than,quartz
+Table SM2,O35,12070801-J,Fe,<1.0,µg/g,1,O5,less than,quartz
+Table SM2,B36,12070801-K,Li,1.0476916388818491,µg/g,0.5,B5,numeric,quartz
+Table SM2,C36,12070801-K,Be,0.16752547557097036,µg/g,0.15,C5,numeric,quartz
+Table SM2,D36,12070801-K,B,<0.6,µg/g,0.6,D5,less than,quartz
+Table SM2,E36,12070801-K,Mn,0.21679949704215845,µg/g,0.2,E5,numeric,quartz
+Table SM2,F36,12070801-K,Ge,0.3319570395661949,µg/g,0.2,F5,numeric,quartz
+Table SM2,G36,12070801-K,Rb,<0.07,µg/g,0.07,G5,less than,quartz
+Table SM2,H36,12070801-K,Sr,0.048476323986447196,µg/g,0.05,H5,numeric below LOD,quartz
+Table SM2,I36,12070801-K,Na,<0.05,µg/g,6,I5,less than,quartz
+Table SM2,J36,12070801-K,Al,<5.0,µg/g,5,J5,less than,quartz
+Table SM2,K36,12070801-K,P,<3.0,µg/g,3,K5,less than,quartz
+Table SM2,L36,12070801-K,K,<5.0,µg/g,5,L5,less than,quartz
+Table SM2,M36,12070801-K,Ca,<8.0,µg/g,8,M5,less than,quartz
+Table SM2,N36,12070801-K,Ti,<1.5,µg/g,1.5,N5,less than,quartz
+Table SM2,O36,12070801-K,Fe,<1.0,µg/g,1,O5,less than,quartz
+Table SM2,B37,12070801-L,Li,0.628156725565102,µg/g,0.5,B5,numeric,quartz
+Table SM2,C37,12070801-L,Be,<0.15,µg/g,0.15,C5,less than,quartz
+Table SM2,D37,12070801-L,B,0.7213771763970839,µg/g,0.6,D5,numeric,quartz
+Table SM2,E37,12070801-L,Mn,0.31027235295821326,µg/g,0.2,E5,numeric,quartz
+Table SM2,F37,12070801-L,Ge,0.27684541373772886,µg/g,0.2,F5,numeric,quartz
+Table SM2,G37,12070801-L,Rb,<0.07,µg/g,0.07,G5,less than,quartz
+Table SM2,H37,12070801-L,Sr,0.0958350035592684,µg/g,0.05,H5,numeric,quartz
+Table SM2,I37,12070801-L,Na,<0.05,µg/g,6,I5,less than,quartz
+Table SM2,J37,12070801-L,Al,8.02314604212557,µg/g,5,J5,numeric,quartz
+Table SM2,K37,12070801-L,P,<3.0,µg/g,3,K5,less than,quartz
+Table SM2,L37,12070801-L,K,<5.0,µg/g,5,L5,less than,quartz
+Table SM2,M37,12070801-L,Ca,30.475055018836656,µg/g,8,M5,numeric,quartz
+Table SM2,N37,12070801-L,Ti,<1.5,µg/g,1.5,N5,less than,quartz
+Table SM2,O37,12070801-L,Fe,<1.0,µg/g,1,O5,less than,quartz
+Table SM4,D4,26060911-A,Mn,0.6170416722728613,ppm,0.16362388705544445,B4,numeric,fluorite
+Table SM4,D5,26060911-A,Sr,53.5737141915879,ppm,3.0891430887511793,B5,numeric,fluorite
+Table SM4,D6,26060911-A,Y,339.3919578019651,ppm,0.005058858123328712,B6,numeric,fluorite
+Table SM4,D7,26060911-A,Zr,<0.032,ppm,0.0315230297427128,B7,less than,fluorite
+Table SM4,D8,26060911-A,Ba,<0.48,ppm,0.48249980577321494,B8,less than,fluorite
+Table SM4,D9,26060911-A,La,23.662417367986535,ppm,0.007887147411142607,B9,numeric,fluorite
+Table SM4,D10,26060911-A,Ce,28.649858146893106,ppm,0.004986822395651571,B10,numeric,fluorite
+Table SM4,D11,26060911-A,Pr,4.538189069797955,ppm,0.004582891020964572,B11,numeric,fluorite
+Table SM4,D12,26060911-A,Nd,29.5748946656773,ppm,0.010882638849024864,B12,numeric,fluorite
+Table SM4,D13,26060911-A,Sm,7.410947074594468,ppm,0.005747325357240228,B13,numeric,fluorite
+Table SM4,D14,26060911-A,Eu,1.4216068056981683,ppm,0.0018856795139556414,B14,numeric,fluorite
+Table SM4,D15,26060911-A,Gd,7.562505400879134,ppm,0.0046400923992561275,B15,numeric,fluorite
+Table SM4,D16,26060911-A,Tb,1.5819228355579709,ppm,0.0014591011747467331,B16,numeric,fluorite
+Table SM4,D17,26060911-A,Dy,18.532350655205324,ppm,0.007864681242798377,B17,numeric,fluorite
+Table SM4,D18,26060911-A,Ho,5.319704384444202,ppm,0.003781601967865201,B18,numeric,fluorite
+Table SM4,D19,26060911-A,Er,21.69184494570922,ppm,0.0028678585522529635,B19,numeric,fluorite
+Table SM4,D20,26060911-A,Tm,3.6757451413284277,ppm,0.0030316018500442855,B20,numeric,fluorite
+Table SM4,D21,26060911-A,Yb,23.591797226060464,ppm,0.006504986537541229,B21,numeric,fluorite
+Table SM4,D22,26060911-A,Lu,4.024202484898016,ppm,0.003152395946850503,B22,numeric,fluorite
+Table SM4,D23,26060911-A,Pb,<0.16,ppm,0.16266041397952027,B23,less than,fluorite
+Table SM4,D24,26060911-A,U,<0.005,ppm,0.005054579453708859,B24,less than,fluorite
+Table SM4,E4,26060911-B,Mn,0.8697667802164434,ppm,0.16362388705544445,B4,numeric,fluorite
+Table SM4,E5,26060911-B,Sr,49.26343070855384,ppm,3.0891430887511793,B5,numeric,fluorite
+Table SM4,E6,26060911-B,Y,496.5790242057685,ppm,0.005058858123328712,B6,numeric,fluorite
+Table SM4,E7,26060911-B,Zr,<0.032,ppm,0.0315230297427128,B7,less than,fluorite
+Table SM4,E8,26060911-B,Ba,0.5310173289997363,ppm,0.48249980577321494,B8,numeric,fluorite
+Table SM4,E9,26060911-B,La,32.28501506021185,ppm,0.007887147411142607,B9,numeric,fluorite
+Table SM4,E10,26060911-B,Ce,41.013789562593125,ppm,0.004986822395651571,B10,numeric,fluorite
+Table SM4,E11,26060911-B,Pr,10.268713263918647,ppm,0.004582891020964572,B11,numeric,fluorite
+Table SM4,E12,26060911-B,Nd,88.68120731111833,ppm,0.010882638849024864,B12,numeric,fluorite
+Table SM4,E13,26060911-B,Sm,40.83774739594556,ppm,0.005747325357240228,B13,numeric,fluorite
+Table SM4,E14,26060911-B,Eu,9.660526203942577,ppm,0.0018856795139556414,B14,numeric,fluorite
+Table SM4,E15,26060911-B,Gd,41.270932183637285,ppm,0.0046400923992561275,B15,numeric,fluorite
+Table SM4,E16,26060911-B,Tb,6.641484418066521,ppm,0.0014591011747467331,B16,numeric,fluorite
+Table SM4,E17,26060911-B,Dy,41.40806089152223,ppm,0.007864681242798377,B17,numeric,fluorite
+Table SM4,E18,26060911-B,Ho,9.243051271259638,ppm,0.003781601967865201,B18,numeric,fluorite
+Table SM4,E19,26060911-B,Er,25.130992023600385,ppm,0.0028678585522529635,B19,numeric,fluorite
+Table SM4,E20,26060911-B,Tm,3.2179679362263,ppm,0.0030316018500442855,B20,numeric,fluorite
+Table SM4,E21,26060911-B,Yb,18.044151218975564,ppm,0.006504986537541229,B21,numeric,fluorite
+Table SM4,E22,26060911-B,Lu,3.0821230822274988,ppm,0.003152395946850503,B22,numeric,fluorite
+Table SM4,E23,26060911-B,Pb,<0.16,ppm,0.16266041397952027,B23,less than,fluorite
+Table SM4,E24,26060911-B,U,0.020687595315002808,ppm,0.005054579453708859,B24,numeric,fluorite
+Table SM4,F4,26060911-C,Mn,0.43169471081460636,ppm,0.16362388705544445,B4,numeric,fluorite
+Table SM4,F5,26060911-C,Sr,40.80548769799297,ppm,3.0891430887511793,B5,numeric,fluorite
+Table SM4,F6,26060911-C,Y,152.7362292217784,ppm,0.005058858123328712,B6,numeric,fluorite
+Table SM4,F7,26060911-C,Zr,<0.032,ppm,0.0315230297427128,B7,less than,fluorite
+Table SM4,F8,26060911-C,Ba,<0.48,ppm,0.48249980577321494,B8,less than,fluorite
+Table SM4,F9,26060911-C,La,2.4148557694437787,ppm,0.007887147411142607,B9,numeric,fluorite
+Table SM4,F10,26060911-C,Ce,5.772121274367259,ppm,0.004986822395651571,B10,numeric,fluorite
+Table SM4,F11,26060911-C,Pr,0.867081410730051,ppm,0.004582891020964572,B11,numeric,fluorite
+Table SM4,F12,26060911-C,Nd,5.910866228505193,ppm,0.010882638849024864,B12,numeric,fluorite
+Table SM4,F13,26060911-C,Sm,2.174514897639107,ppm,0.005747325357240228,B13,numeric,fluorite
+Table SM4,F14,26060911-C,Eu,0.7051032779725466,ppm,0.0018856795139556414,B14,numeric,fluorite
+Table SM4,F15,26060911-C,Gd,4.061170053987445,ppm,0.0046400923992561275,B15,numeric,fluorite
+Table SM4,F16,26060911-C,Tb,0.6552754475831962,ppm,0.0014591011747467331,B16,numeric,fluorite
+Table SM4,F17,26060911-C,Dy,5.306203465191968,ppm,0.007864681242798377,B17,numeric,fluorite
+Table SM4,F18,26060911-C,Ho,1.094180731539558,ppm,0.003781601967865201,B18,numeric,fluorite
+Table SM4,F19,26060911-C,Er,3.072359481024368,ppm,0.0028678585522529635,B19,numeric,fluorite
+Table SM4,F20,26060911-C,Tm,0.41508121606245746,ppm,0.0030316018500442855,B20,numeric,fluorite
+Table SM4,F21,26060911-C,Yb,2.5325856034902428,ppm,0.006504986537541229,B21,numeric,fluorite
+Table SM4,F22,26060911-C,Lu,0.38836109469929586,ppm,0.003152395946850503,B22,numeric,fluorite
+Table SM4,F23,26060911-C,Pb,<0.16,ppm,0.16266041397952027,B23,less than,fluorite
+Table SM4,F24,26060911-C,U,0.4061628145735575,ppm,0.005054579453708859,B24,numeric,fluorite
+Table SM4,G4,26060911-D,Mn,0.10134254086264463,ppm,0.16362388705544445,B4,numeric below LOD,fluorite
+Table SM4,G5,26060911-D,Sr,52.405719440148765,ppm,3.0891430887511793,B5,numeric,fluorite
+Table SM4,G6,26060911-D,Y,648.3705419981993,ppm,0.005058858123328712,B6,numeric,fluorite
+Table SM4,G7,26060911-D,Zr,<0.032,ppm,0.0315230297427128,B7,less than,fluorite
+Table SM4,G8,26060911-D,Ba,<0.48,ppm,0.48249980577321494,B8,less than,fluorite
+Table SM4,G9,26060911-D,La,42.023944709906566,ppm,0.007887147411142607,B9,numeric,fluorite
+Table SM4,G10,26060911-D,Ce,55.992326465133836,ppm,0.004986822395651571,B10,numeric,fluorite
+Table SM4,G11,26060911-D,Pr,7.72105231364558,ppm,0.004582891020964572,B11,numeric,fluorite
+Table SM4,G12,26060911-D,Nd,41.61847140872381,ppm,0.010882638849024864,B12,numeric,fluorite
+Table SM4,G13,26060911-D,Sm,7.554704249860684,ppm,0.005747325357240228,B13,numeric,fluorite
+Table SM4,G14,26060911-D,Eu,2.3367382414713838,ppm,0.0018856795139556414,B14,numeric,fluorite
+Table SM4,G15,26060911-D,Gd,11.71218632909473,ppm,0.0046400923992561275,B15,numeric,fluorite
+Table SM4,G16,26060911-D,Tb,3.24575416074697,ppm,0.0014591011747467331,B16,numeric,fluorite
+Table SM4,G17,26060911-D,Dy,34.81877101210817,ppm,0.007864681242798377,B17,numeric,fluorite
+Table SM4,G18,26060911-D,Ho,11.187255897667901,ppm,0.003781601967865201,B18,numeric,fluorite
+Table SM4,G19,26060911-D,Er,46.0582973477976,ppm,0.0028678585522529635,B19,numeric,fluorite
+Table SM4,G20,26060911-D,Tm,7.851434615792477,ppm,0.0030316018500442855,B20,numeric,fluorite
+Table SM4,G21,26060911-D,Yb,60.260295732757115,ppm,0.006504986537541229,B21,numeric,fluorite
+Table SM4,G22,26060911-D,Lu,10.07062750188096,ppm,0.003152395946850503,B22,numeric,fluorite
+Table SM4,G23,26060911-D,Pb,<0.16,ppm,0.16266041397952027,B23,less than,fluorite
+Table SM4,G24,26060911-D,U,<0.005,ppm,0.005054579453708859,B24,less than,fluorite
+Table SM4,H4,26060911-E,Mn,0.06893430874188843,ppm,0.16362388705544445,B4,numeric below LOD,fluorite
+Table SM4,H5,26060911-E,Sr,39.91753891675837,ppm,3.0891430887511793,B5,numeric,fluorite
+Table SM4,H6,26060911-E,Y,139.792400210979,ppm,0.005058858123328712,B6,numeric,fluorite
+Table SM4,H7,26060911-E,Zr,<0.032,ppm,0.0315230297427128,B7,less than,fluorite
+Table SM4,H8,26060911-E,Ba,<0.48,ppm,0.48249980577321494,B8,less than,fluorite
+Table SM4,H9,26060911-E,La,1.3986323413762336,ppm,0.007887147411142607,B9,numeric,fluorite
+Table SM4,H10,26060911-E,Ce,2.3229330131078103,ppm,0.004986822395651571,B10,numeric,fluorite
+Table SM4,H11,26060911-E,Pr,0.5315907793594422,ppm,0.004582891020964572,B11,numeric,fluorite
+Table SM4,H12,26060911-E,Nd,4.189205667318893,ppm,0.010882638849024864,B12,numeric,fluorite
+Table SM4,H13,26060911-E,Sm,1.796292264930698,ppm,0.005747325357240228,B13,numeric,fluorite
+Table SM4,H14,26060911-E,Eu,0.6270625224618349,ppm,0.0018856795139556414,B14,numeric,fluorite
+Table SM4,H15,26060911-E,Gd,3.627807859148665,ppm,0.0046400923992561275,B15,numeric,fluorite
+Table SM4,H16,26060911-E,Tb,0.6474400636499308,ppm,0.0014591011747467331,B16,numeric,fluorite
+Table SM4,H17,26060911-E,Dy,4.853219690993289,ppm,0.007864681242798377,B17,numeric,fluorite
+Table SM4,H18,26060911-E,Ho,1.1972594320038576,ppm,0.003781601967865201,B18,numeric,fluorite
+Table SM4,H19,26060911-E,Er,3.3494066922331345,ppm,0.0028678585522529635,B19,numeric,fluorite
+Table SM4,H20,26060911-E,Tm,0.4098899615504723,ppm,0.0030316018500442855,B20,numeric,fluorite
+Table SM4,H21,26060911-E,Yb,2.6062638803719658,ppm,0.006504986537541229,B21,numeric,fluorite
+Table SM4,H22,26060911-E,Lu,0.3292523703790015,ppm,0.003152395946850503,B22,numeric,fluorite
+Table SM4,H23,26060911-E,Pb,<0.16,ppm,0.16266041397952027,B23,less than,fluorite
+Table SM4,H24,26060911-E,U,<0.005,ppm,0.005054579453708859,B24,less than,fluorite
+Table SM4,I4,26060911-F,Mn,0.05222801075635212,ppm,0.16362388705544445,B4,numeric below LOD,fluorite
+Table SM4,I5,26060911-F,Sr,47.3709872319969,ppm,3.0891430887511793,B5,numeric,fluorite
+Table SM4,I6,26060911-F,Y,437.921422257328,ppm,0.005058858123328712,B6,numeric,fluorite
+Table SM4,I7,26060911-F,Zr,<0.032,ppm,0.0315230297427128,B7,less than,fluorite
+Table SM4,I8,26060911-F,Ba,<0.48,ppm,0.48249980577321494,B8,less than,fluorite
+Table SM4,I9,26060911-F,La,7.739843192467928,ppm,0.007887147411142607,B9,numeric,fluorite
+Table SM4,I10,26060911-F,Ce,11.002000581606309,ppm,0.004986822395651571,B10,numeric,fluorite
+Table SM4,I11,26060911-F,Pr,2.4628354688387315,ppm,0.004582891020964572,B11,numeric,fluorite
+Table SM4,I12,26060911-F,Nd,20.349331062306398,ppm,0.010882638849024864,B12,numeric,fluorite
+Table SM4,I13,26060911-F,Sm,12.816504348683232,ppm,0.005747325357240228,B13,numeric,fluorite
+Table SM4,I14,26060911-F,Eu,3.5834522202308725,ppm,0.0018856795139556414,B14,numeric,fluorite
+Table SM4,I15,26060911-F,Gd,18.452282280056988,ppm,0.0046400923992561275,B15,numeric,fluorite
+Table SM4,I16,26060911-F,Tb,4.181652733491053,ppm,0.0014591011747467331,B16,numeric,fluorite
+Table SM4,I17,26060911-F,Dy,34.49021819768053,ppm,0.007864681242798377,B17,numeric,fluorite
+Table SM4,I18,26060911-F,Ho,7.0103230637991505,ppm,0.003781601967865201,B18,numeric,fluorite
+Table SM4,I19,26060911-F,Er,23.587432291654785,ppm,0.0028678585522529635,B19,numeric,fluorite
+Table SM4,I20,26060911-F,Tm,3.7430203472761723,ppm,0.0030316018500442855,B20,numeric,fluorite
+Table SM4,I21,26060911-F,Yb,22.259505483940696,ppm,0.006504986537541229,B21,numeric,fluorite
+Table SM4,I22,26060911-F,Lu,3.5188562377157013,ppm,0.003152395946850503,B22,numeric,fluorite
+Table SM4,I23,26060911-F,Pb,<0.16,ppm,0.16266041397952027,B23,less than,fluorite
+Table SM4,I24,26060911-F,U,<0.005,ppm,0.005054579453708859,B24,less than,fluorite
+Table SM4,J4,26060911-G,Mn,0.24688620295431912,ppm,0.16362388705544445,B4,numeric,fluorite
+Table SM4,J5,26060911-G,Sr,61.06894557817395,ppm,3.0891430887511793,B5,numeric,fluorite
+Table SM4,J6,26060911-G,Y,606.5090305988349,ppm,0.005058858123328712,B6,numeric,fluorite
+Table SM4,J7,26060911-G,Zr,<0.032,ppm,0.0315230297427128,B7,less than,fluorite
+Table SM4,J8,26060911-G,Ba,<0.48,ppm,0.48249980577321494,B8,less than,fluorite
+Table SM4,J9,26060911-G,La,23.008554563054716,ppm,0.007887147411142607,B9,numeric,fluorite
+Table SM4,J10,26060911-G,Ce,41.53954513105235,ppm,0.004986822395651571,B10,numeric,fluorite
+Table SM4,J11,26060911-G,Pr,12.080237599022983,ppm,0.004582891020964572,B11,numeric,fluorite
+Table SM4,J12,26060911-G,Nd,100.04822131259134,ppm,0.010882638849024864,B12,numeric,fluorite
+Table SM4,J13,26060911-G,Sm,37.66444230502467,ppm,0.005747325357240228,B13,numeric,fluorite
+Table SM4,J14,26060911-G,Eu,10.799479666669468,ppm,0.0018856795139556414,B14,numeric,fluorite
+Table SM4,J15,26060911-G,Gd,49.20153176704551,ppm,0.0046400923992561275,B15,numeric,fluorite
+Table SM4,J16,26060911-G,Tb,7.117123120276817,ppm,0.0014591011747467331,B16,numeric,fluorite
+Table SM4,J17,26060911-G,Dy,48.5611538415876,ppm,0.007864681242798377,B17,numeric,fluorite
+Table SM4,J18,26060911-G,Ho,10.780128856543781,ppm,0.003781601967865201,B18,numeric,fluorite
+Table SM4,J19,26060911-G,Er,32.416262657717795,ppm,0.0028678585522529635,B19,numeric,fluorite
+Table SM4,J20,26060911-G,Tm,4.034896275658863,ppm,0.0030316018500442855,B20,numeric,fluorite
+Table SM4,J21,26060911-G,Yb,23.711071221130208,ppm,0.006504986537541229,B21,numeric,fluorite
+Table SM4,J22,26060911-G,Lu,4.3262416766220655,ppm,0.003152395946850503,B22,numeric,fluorite
+Table SM4,J23,26060911-G,Pb,<0.16,ppm,0.16266041397952027,B23,less than,fluorite
+Table SM4,J24,26060911-G,U,<0.005,ppm,0.005054579453708859,B24,less than,fluorite
+Table SM4,K4,26060911-H,Mn,0.08506388431526074,ppm,0.16362388705544445,B4,numeric below LOD,fluorite
+Table SM4,K5,26060911-H,Sr,45.28413961661836,ppm,3.0891430887511793,B5,numeric,fluorite
+Table SM4,K6,26060911-H,Y,134.02456117876315,ppm,0.005058858123328712,B6,numeric,fluorite
+Table SM4,K7,26060911-H,Zr,<0.032,ppm,0.0315230297427128,B7,less than,fluorite
+Table SM4,K8,26060911-H,Ba,<0.48,ppm,0.48249980577321494,B8,less than,fluorite
+Table SM4,K9,26060911-H,La,2.341570082375965,ppm,0.007887147411142607,B9,numeric,fluorite
+Table SM4,K10,26060911-H,Ce,3.2805215226883067,ppm,0.004986822395651571,B10,numeric,fluorite
+Table SM4,K11,26060911-H,Pr,0.672349275841229,ppm,0.004582891020964572,B11,numeric,fluorite
+Table SM4,K12,26060911-H,Nd,5.0780489216934575,ppm,0.010882638849024864,B12,numeric,fluorite
+Table SM4,K13,26060911-H,Sm,2.13690474860683,ppm,0.005747325357240228,B13,numeric,fluorite
+Table SM4,K14,26060911-H,Eu,0.7282494051593279,ppm,0.0018856795139556414,B14,numeric,fluorite
+Table SM4,K15,26060911-H,Gd,3.9793558796879083,ppm,0.0046400923992561275,B15,numeric,fluorite
+Table SM4,K16,26060911-H,Tb,0.7024568519468252,ppm,0.0014591011747467331,B16,numeric,fluorite
+Table SM4,K17,26060911-H,Dy,4.5461335684270825,ppm,0.007864681242798377,B17,numeric,fluorite
+Table SM4,K18,26060911-H,Ho,1.1890537994334855,ppm,0.003781601967865201,B18,numeric,fluorite
+Table SM4,K19,26060911-H,Er,3.3923173217886586,ppm,0.0028678585522529635,B19,numeric,fluorite
+Table SM4,K20,26060911-H,Tm,0.4338816221150055,ppm,0.0030316018500442855,B20,numeric,fluorite
+Table SM4,K21,26060911-H,Yb,2.3811122105969864,ppm,0.006504986537541229,B21,numeric,fluorite
+Table SM4,K22,26060911-H,Lu,0.3881084835692586,ppm,0.003152395946850503,B22,numeric,fluorite
+Table SM4,K23,26060911-H,Pb,<0.16,ppm,0.16266041397952027,B23,less than,fluorite
+Table SM4,K24,26060911-H,U,<0.005,ppm,0.005054579453708859,B24,less than,fluorite
+Table SM4,L4,26060911-I,Mn,0.08741825638138372,ppm,0.16362388705544445,B4,numeric below LOD,fluorite
+Table SM4,L5,26060911-I,Sr,58.520217435889606,ppm,3.0891430887511793,B5,numeric,fluorite
+Table SM4,L6,26060911-I,Y,685.5566844909722,ppm,0.005058858123328712,B6,numeric,fluorite
+Table SM4,L7,26060911-I,Zr,<0.032,ppm,0.0315230297427128,B7,less than,fluorite
+Table SM4,L8,26060911-I,Ba,<0.48,ppm,0.48249980577321494,B8,less than,fluorite
+Table SM4,L9,26060911-I,La,19.89208792046839,ppm,0.007887147411142607,B9,numeric,fluorite
+Table SM4,L10,26060911-I,Ce,32.32393223420166,ppm,0.004986822395651571,B10,numeric,fluorite
+Table SM4,L11,26060911-I,Pr,5.337013313454299,ppm,0.004582891020964572,B11,numeric,fluorite
+Table SM4,L12,26060911-I,Nd,32.53726422294119,ppm,0.010882638849024864,B12,numeric,fluorite
+Table SM4,L13,26060911-I,Sm,9.487553570590459,ppm,0.005747325357240228,B13,numeric,fluorite
+Table SM4,L14,26060911-I,Eu,2.7659119137756663,ppm,0.0018856795139556414,B14,numeric,fluorite
+Table SM4,L15,26060911-I,Gd,15.69845749996933,ppm,0.0046400923992561275,B15,numeric,fluorite
+Table SM4,L16,26060911-I,Tb,3.6861865019069033,ppm,0.0014591011747467331,B16,numeric,fluorite
+Table SM4,L17,26060911-I,Dy,36.80541699087022,ppm,0.007864681242798377,B17,numeric,fluorite
+Table SM4,L18,26060911-I,Ho,10.866484560798197,ppm,0.003781601967865201,B18,numeric,fluorite
+Table SM4,L19,26060911-I,Er,44.32700751693534,ppm,0.0028678585522529635,B19,numeric,fluorite
+Table SM4,L20,26060911-I,Tm,6.948467929342101,ppm,0.0030316018500442855,B20,numeric,fluorite
+Table SM4,L21,26060911-I,Yb,54.884018394898426,ppm,0.006504986537541229,B21,numeric,fluorite
+Table SM4,L22,26060911-I,Lu,9.149495803765202,ppm,0.003152395946850503,B22,numeric,fluorite
+Table SM4,L23,26060911-I,Pb,<0.16,ppm,0.16266041397952027,B23,less than,fluorite
+Table SM4,L24,26060911-I,U,<0.005,ppm,0.005054579453708859,B24,less than,fluorite

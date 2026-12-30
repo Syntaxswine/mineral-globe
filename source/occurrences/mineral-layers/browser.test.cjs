@@ -151,6 +151,11 @@ async function check(browser){
       assert.match(await ui('#opStudy').innerText(),/0\.057 km/);
       assert.match(await ui('#opStudy').innerText(),/20 m apart/);
       assert.match(await ui('#opStudy').innerText(),/33 → 32 positions/);
+      for(const path of ['corridor/5','cases/L06']){
+        const evidence=host.locator('#opStudy a[href="#registers/knipan/'+path+'"]');
+        assert.equal(await evidence.count(),1,path);
+        assert.equal(await evidence.getAttribute('target'),null,'Keep the active globe when opening the evidence');
+      }
       await snap('overprint');
       for(const [rule,totals] of [[0,[3,3,7]],[1,[6,13,34]],[2,[41,68,118]]]){
         await ui('#opMode').selectOption(String(rule));

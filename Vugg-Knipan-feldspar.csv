@@ -1,0 +1,5 @@
+﻿column,green_pct,red_pct,delta_pp,basis,file,pdf,page,locator
+K₂O,11.84,11.92,0.08,analysed,bj.pdf,35,245,Unnumbered comparison below Fig. 9
+Na₂O,3.22,3.32,0.1,analysed,bj.pdf,35,245,Unnumbered comparison below Fig. 9
+Kf.,70.16,70.64,0.48,calculated,bj.pdf,35,245,Unnumbered comparison below Fig. 9
+Naf.,27.32,28.17,0.85,calculated,bj.pdf,35,245,Unnumbered comparison below Fig. 9

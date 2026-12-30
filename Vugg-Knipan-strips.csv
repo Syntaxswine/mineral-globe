@@ -1,0 +1,13 @@
+﻿id,north,south,model,baseline_m,az_grid,width_m,edge,shift_per_side_m
+1,MED 2471,MED 49716,Three names,12257.63,154.54,282.5,1-5,16.25
+2,MED 2471,MED 49716,Fig 1b offsets,12257.63,154.54,249.7,1-5,0
+3,MED 2471,NGM-37223,Three names,12265.53,154.55,282.49,1-5,16.24
+4,MED 2471,NGM-37223,Fig 1b offsets,12265.53,154.55,249.69,1-5,0
+5,SM1 row 4,MED 49716,Three names,12368.46,154.02,172.49,1-5,0
+6,SM1 row 4,MED 49716,Fig 1b offsets,12368.46,154.02,259.37,1-5,4.68
+7,SM1 row 4,NGM-37223,Three names,12376.36,154.02,172.47,1-5,0
+8,SM1 row 4,NGM-37223,Fig 1b offsets,12376.36,154.02,259.31,1-5,4.65
+9,Guide p87 PDF,MED 49716,Three names,12321.08,154.35,241.22,1-5,0
+10,Guide p87 PDF,MED 49716,Fig 1b offsets,12321.08,154.35,253.3,1-5,1.65
+11,Guide p87 PDF,NGM-37223,Three names,12328.98,154.35,241.21,1-5,0
+12,Guide p87 PDF,NGM-37223,Fig 1b offsets,12328.98,154.35,253.25,1-5,1.62

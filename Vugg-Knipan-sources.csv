@@ -1,0 +1,16 @@
+﻿file,url,locator,bytes,sha256
+knipan99/fg.xml,https://nedlasting.geonorge.no/geonorge/ATOM-feeds/N50Kartdata_AtomFeedFGDB.xml,,748873,ee4ef733b24dff0c5d8ebde8fdbef17ee2848aae58bc0c82adb55f6b0ea3bcd0
+knipan99/n50.json,https://kartkatalog.geonorge.no/api/getdata/ea192681-d039-42ec-b1bc-f3ce04c189ac,,23071,f77707e4075f32670e4809a288507d43b2e12c4c834a3d996202d58aaf073852
+knipan99/n23.pdf,https://dokument.geonorge.no/produktspesifikasjoner/n50-kartdata/Versjon%20april%202023/produktspesifikasjon-n50-kartdata-versjon-april-2023.pdf,,12288171,629608d68924245f19e289a5325092ea1594bec4e5b1588921d7a40f8bafbdb5
+knipan99/iv.zip,https://nedlasting.geonorge.no/geonorge/Basisdata/N50Kartdata/FGDB/Basisdata_4218_Iveland_25832_N50Kartdata_FGDB.zip,,4008971,cb1d8a2cc7aed5977c083fded6c7a7fbf58a7f55b514d251a47ab8977c32cb7e
+knipan99/fgtail.bin,https://nedlasting.geonorge.no/geonorge/Basisdata/N50Kartdata/FGDB/Basisdata_0000_Norge_25833_N50Kartdata_FGDB.zip,bytes 4109002013–4110002012 inclusive,1000000,17626bb01c66b3a3e6287aded7d6aca65de54ad6139a4f6bace2270a36b88995
+knipan99/nva.json,https://api.nva.unit.no/search/resources?query=Feltspat%20III%20Barth,,11137,e2d305e96815a5b8fb5dee7cd893fbc244cf9d4810ac7bf2939802b91d5df806
+knipan99/b.pdf,https://nva.sikt.no/registration/01993db5bb91-62183a45-4b3d-4409-8ef0-c44904b1bd1a,NVA file 3bc315e0-075b-450b-aebf-965647af9c88,3707613,4d1e226f7713cfadf05dc4b524aab71d46b007a8077310ae6f8a6ae9a213494f
+knipan99/sc2.pdf,https://njg.geologi.no/images/NJG_articles/NGT_06_3_4_233-244.pdf,,1151295,0ca6510ded6dd7900a16cf9479c5b634e8deb720d47a9b0567ce7992fff49b10
+knipan99/sc3.pdf,https://foreninger.uio.no/ngf/ngt/pdfs/NGT_06_3&4_233-244.pdf,,1151295,0ca6510ded6dd7900a16cf9479c5b634e8deb720d47a9b0567ce7992fff49b10
+knipan99/meg.json,https://api.nva.unit.no/search/resources?query=Evje-Iveland%20megabreccias,,19697,23d9424c8a132475788368b16205ab9d51f2b058512eec7e788665083b42ff13
+knipan99/mega.pdf,https://nva.sikt.no/registration/019d86f157e1-ac946686-38ff-4f42-af76-7be6d0acbfaa,NVA file 7a97cd16-25c8-4d5a-99fa-6ed194d69395,27640238,9ab0f4bd995e842869b7f4dd1eba51d5dab73460e64b2f8efc2b1d7a7b2a8974
+knipan99/mmc1.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0024493726000551-mmc1.xlsx,10.1016/j.lithos.2026.108454 · SM1–4,36993,c7ef0f46da2ebba1677a5f01dd98a41f389b01266f9d2d0a4070df5f67a1b5ee
+alpi91/bj.pdf,https://njg.geologi.no/images/NJG_articles/NGT_14_3_4_211-311.pdf,,5441318,6d4ab84b3dcd71fffa89123f192bd16ea281db0162180e36055ae5632e5b6688
+alpi91/peg.pdf,https://geologi.no/images/GeologiskeGuider/PEG2017_Excursion_Guide_NGF_Series_2017-6_red.pdf,,21768766,b1a9d81b4229ae13915f6739a25e67f270fbca18272579d5edbf3167e5c54a86
+ural54/nmunicipal.zip,https://nedlasting.geonorge.no/geonorge/Basisdata/Kommuner/FGDB/Basisdata_0000_Norge_25833_Kommuner_FGDB.zip,,9459460,7d6a1da6acee1b1983bfdef78375cba21a95296524eeac52b8e8967dd0eaba42
