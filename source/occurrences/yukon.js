@@ -33,7 +33,7 @@ function yukonView(focus,{go,repo,pick}){
  if(tab==='windows')return show('<p>How close is a measured sulphide? Test the 2,851 records behind 54 patterns against 2,628 isotope rows. Only Juneau has a member within 5 km.</p>',
   'Mineral and region',data('windows'),t=>t.candidate,t=>t.candidate+' · '+t.region+' · '+t.mineral,'L13',t=>
   title(t.region+' · '+t.mineral)+table([['Band or line centre',t.centre_m+' m'],['Nearest member',t.nearest_m+' m'],['Within 1 / 5 km',t.within_1km+' / '+t.within_5km+' of '+t.members],['Closest record',t.nearest_code+' · '+t.label],['Target mineral',t.evidence]])+
-  '<p>Nearest isotope rows '+links(t.ids)+'</p>'+
+  '<p>'+go('oam/windows/'+t.candidate,'Compare federal mine references')+'</p><p>Nearest isotope rows '+links(t.ids)+'</p>'+
   (t.candidate==='L13'?warn('Glacier lies 160 m from the Ascension sample. The indexed USGS table lists them separately. Check the host and sample before interpreting the pyrrhotite band.')+jump('juneau/21','Glacier · GM-3765')+' '+jump('juneau/15','Ascension · I-3763'):warn('Distance is a search clue. Unlisted minerals may be present. This screen cannot establish the order of growth.'))+
   '<p>'+data('pairs').filter(r=>r.candidate===t.candidate).map(r=>jump('pairs/'+r.row,r.trial+' #'+r.row)).join(' ')+'</p>'+
   '<p>'+csv('nearest','Compare all positions')+' · '+csv('windows','54 results')+' · '+link(repo+'Overprint.md','Original tests')+'</p>')
@@ -76,7 +76,7 @@ function yukonView(focus,{go,repo,pick}){
   })
  if(tab==='producer')return show('<p>35 Yukon references carry a historical production label in the isotope compilation. Two need more evidence. The MINFILE producer flag alone would catch every deposit in this extract.</p>',
   'MINFILE number',data('producers'),t=>t.minfile,t=>t.number+' · '+t.name,'12557',t=>
-   title(t.name)+table([['MINFILE',t.occurrence+' · '+t.flag],['Isotope label',t.isotope_status],['Point offsets · m',t.nearest_m+' to '+t.farthest_m],['Map',t.site||'Withheld']])+warn(t.decision)+(t.name==='Bellekeno'?warn('Sample assignments in the isotope compilation conflict with the thesis. This reference locates the occurrence only.'):'')+(t.minfile==='15128'?jump('depths/13','Match depths')+' ':'')+map(t.site)+'<p>'+links(t.evidence_ids)+'</p>'+link(t.url,t.number)+' · '+csv('producers','35 decisions'))
+   title(t.name)+table([['MINFILE',t.occurrence+' · '+t.flag],['Isotope label',t.isotope_status],['Point offsets · m',t.nearest_m+' to '+t.farthest_m],['Map',t.site||'Withheld']])+warn(t.decision)+(t.minfile==='13636'?go('oam/yukon/13354','Federal production reference · Comstock'):'')+(t.name==='Bellekeno'?warn('Sample assignments in the isotope compilation conflict with the thesis. This reference locates the occurrence only.'):'')+(t.minfile==='15128'?jump('depths/13','Match depths')+' ':'')+map(t.site)+'<p>'+links(t.evidence_ids)+'</p>'+link(t.url,t.number)+' · '+csv('producers','35 decisions'))
  if(tab==='events')return show('<p>A rim can show growth order. A second colour or a nearby sample needs its own test.</p>','Texture or stage',data('events'),t=>t.key,t=>t.region+' · '+t.relation+' · '+t.first,1,t=>
    title(t.relation)+table([['One observation',t.first],['Compared with',t.second],['Locator',t.locator]])+'<p>'+esc(t.scope)+'</p>'+src(t.file,t.page,'PDF '+t.page)+' · '+csv('events','10 observations'))
  const idx=(r,i)=>i+1

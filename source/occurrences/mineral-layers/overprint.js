@@ -67,6 +67,7 @@ function opStudy(c,links){
     '<p>'+esc(gem)+' Coverage is incomplete. Older structures can be missing and recent faults can postdate the mineralisation.</p>'+
     '<p>GLiM at 0.5° · '+esc(c.rocks.map(k=>strata[Math.max(0,k)]).join(', '))+'. Regional cells cannot identify a specimen host.</p>'+
     '<p>'+opLink(opRoot+'Vugg-Overprint-context.csv','GEM and GLiM lookups')+' · '+opLink(opRoot+'Vugg-Overprint-original.csv','All original matches')+'</p></details>'+
+    (c.tag==='L10'?'<p>'+opLink('https://syntaxswine.github.io/mineral-globe/#registers/oam/pairs/71','Dwyer and the roadcut · check the survey positions')+'</p>':'')+
     '<p>'+opLink(opHome+c.tag,'Link to this case')+' · '+opLink(opRoot+'Vugg-Overprint.md','Sources and methods')+'</p>';
 }
 function opTrial(c){

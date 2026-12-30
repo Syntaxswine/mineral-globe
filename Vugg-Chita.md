@@ -1,5 +1,7 @@
 # What connects a specimen to a working?
 
+[Recheck the two 1957 catalogue entries](https://syntaxswine.github.io/mineral-globe/#registers/oam/pit/122104) and [the two registers of Bukuka water](Vugg-OAM-repeat.csv). Forty-eight cells trace to one table image. They give no independent replication or tie to pit 18.
+
 [East and north pit lakes](https://syntaxswine.github.io/mineral-globe/#registers/yukon/pit/1) differ sharply in pH, iron and sulphate. [Check Chechel's slope names, samples and missing map](Vugg-Yukon.md#bukuka--two-bodies-of-water). The newer labels К.1 and К.2 have no demonstrated equivalence to Soviet pit numbers. Neither lake identifies the working that supplied Buk-4.
 
 [The bismuthinite spectrum](https://syntaxswine.github.io/mineral-globe/#registers/langdon/pit/7) gives pit 18 a near match in vein 3. One Cd stroke distinguishes the columns. [Check the readings](Vugg-Langdon.md#could-pit-18-be-recognized-by-a-spectrum) and keep the 2019 quartz unassigned to a working.

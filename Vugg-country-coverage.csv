@@ -38,7 +38,7 @@ BI,Burundi,Burundi,29,0,AFR 28 · MXA 1,Multiple inventories,country-list,28,41,
 CV,Cabo Verde,Cabo Verde,2,0,AFR 2,Single inventory,country-list,2,4,4,0,4
 KH,Cambodia,Cambodia,38,0,MRDS 16 · ASI 9 · SWA 8 · GIO 3 · GCO 2,Multiple inventories,country-list,38,23,24,2,21
 CM,Cameroon,Cameroon,11,0,MXA 5 · MRDS 3 · AFR 2 · GIO 1,Multiple inventories,country-list,11,7,11,0,7
-CA,Canada,Canada,5450,1476,YGD 1948 · QCQ 1169 · MRDS 744 · QCN 431 · QCM 346 · YAU 237 · NSM 186 · CAN 176 · WU 58 · LAC 52 · YAT 38 · YPM 33 · GCO 24 · GIO 6 · DIA 2,Multiple inventories,country-list,5398,150,178,6,144
+CA,Canada,Canada,14097,1978,OAM 8647 · YGD 1948 · QCQ 1169 · MRDS 744 · QCN 431 · QCM 346 · YAU 237 · NSM 186 · CAN 176 · WU 58 · LAC 52 · YAT 38 · YPM 33 · GCO 24 · GIO 6 · DIA 2,Multiple inventories,country-list,13901,150,178,6,144
 KY,Cayman Islands,Cayman Islands,11,11,KYQ 11,Single inventory,country-list,11,0,0,0,0
 CF,Central African Republic,Central African Republic,370,0,CAF 360 · DIA 9 · MXA 1,Multiple inventories,country-list,370,1,3,0,1
 TD,Chad,Chad,7,0,MXA 5 · AFR 2,Multiple inventories,country-list,7,14,14,0,14
@@ -233,7 +233,7 @@ UG,Uganda,Uganda,27,1,AFR 10 · MXA 8 · MRDS 7 · PH 2,Multiple inventories,cou
 UA,Ukraine,Ukraine,147,0,GCO 55 · MRDS 29 · NEU 27 · GIO 15 · WU 12 · WQC 5 · SLT 3 · DDP 1,Multiple inventories,country-list,157,35,36,4,31
 AE,United Arab Emirates,United Arab Emirates,3,0,MEA 3,Single inventory,country-list,3,13,13,0,13
 GB,United Kingdom,United Kingdom,145789,144420,BGP 143944 · WLS 1459 · HEM 257 · EUR 42 · MRDS 32 · GCO 24 · NPM 21 · WQC 10,Multiple inventories,country-list,144488,449,455,245,204
-US,United States,United States,181155,50,MRDS 148665 · MSH 30506 · GCO 1775 · WU 169 · PH 28 · GIO 9 · DIA 3,Multiple inventories,country-list,180123,0,0,0,0
+US,United States,United States,181158,50,MRDS 148665 · MSH 30506 · GCO 1775 · WU 169 · PH 28 · GIO 9 · OAM 3 · DIA 3,Multiple inventories,country-list,180126,0,0,0,0
 UM,United States Minor Outlying Islands,United States Minor Outlying Islands,4,0,GAZ 4,Single inventory,country-list,0,0,0,0,0
 UY,Uruguay,Uruguay,220,0,MRDS 216 · LAC 2 · LMF 2,Multiple inventories,country-list,231,8,8,0,8
 UZ,Uzbekistan,Uzbekistan,62,0,NEU 39 · MRDS 18 · GCO 4 · GIO 1,Multiple inventories,country-list,60,37,43,0,37

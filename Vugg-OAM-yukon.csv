@@ -1,0 +1,173 @@
+﻿oid,number,listed,name,label,deposit,survey_name,other,survey_status,survey_commodity,distance_m,producer,isotope_rows,url
+13323,115G 024,1,WELLGREEN,Underground Past Producer,1346,Wellgreen-Far East Zone,"Wellgreen, Nickel Shaw",Deposit,"copper, palladium, nickel, iridium, gold, osmium, cobalt, ruthenium, rhodium, platinum",30.874,,,https://data.geology.gov.yk.ca/Occurrence/14129
+13324,115J 027,1,BOMBER,Underground Past Producer,1500,Bomber,"Airport, Casino Property, Helicopter",Deposit,"lead, zinc, silver, gold, copper, bismuth",5.492,YPM-14376,83 84 85 86 87 88 89 772 773 774 775 813 1641 1681 1993,https://data.geology.gov.yk.ca/Occurrence/14376
+13325,115N 024,1,MOOSEHORN,Open Pit Past Producer,1544,Moosehorn,Longline,Deposit,"gold, arsenic, copper, zinc, mercury, molybdenum, silver, antimony, lead",0.202,,,https://data.geology.gov.yk.ca/Occurrence/14459
+13326,115N 039,2,LERNER,Open Pit Past Producer,1550,Lerner,"Golden Crag, Judy, Lubra, Stirling, Connaught",Deposit,"gold, silver, lead",164.589,,,https://data.geology.gov.yk.ca/Occurrence/14469
+13327,115N 040,3,CONNAUGHT,Open Pit Past Producer,1925,Connaught,"Cn, Mosquite Creek, No. 1",Deposit,"gold, silver, lead",766.881,YPM-15020,10 608,https://data.geology.gov.yk.ca/Occurrence/15020
+13328,115O 072,1,LONE STAR,Underground Past Producer,1584,Lone Star,,Deposit,"gold, silver",178.572,YPM-14539,1552 1553 1585 1586 1587 1588 1589 1590,https://data.geology.gov.yk.ca/Occurrence/14539
+13329,115O 073,1,VIOLET,Underground Past Producer,1585,Violet,,Deposit,"gold, copper, silver, lead, barite",0.491,,,https://data.geology.gov.yk.ca/Occurrence/14540
+13330,116B 005,1,COLLIERY,Underground Past Producer,1702,Colliery,,Deposit,coal,0.151,,,https://data.geology.gov.yk.ca/Occurrence/14711
+13331,116B 007,1,VIRGIN,Underground Past Producer,1703,Virgin,"Gordon, Jean, Ophir",Deposit,"copper, gold, silver, mercury, lead",0.187,,,https://data.geology.gov.yk.ca/Occurrence/14712
+13332,116B 037,1,SILVERCITY,Underground Past Producer,1711,Silvercity,"Allos, Australia Girl, Beaver, Eureka, Lava, Macbeth, Plata, Silver King, Yukon Beauty",Deposit,silver,0.145,YPM-14724,33 1033 1034,https://data.geology.gov.yk.ca/Occurrence/14724
+13333,116B 160,1,BREWERY CREEK,Open Pit Past Producer,1769,Brewery Creek,,Deposit,gold,0.239,,,https://data.geology.gov.yk.ca/Occurrence/14809
+13334,116C 025,2,CLINTON CREEK,Open Pit Past Producer,1776,Clinton Creek,Porcupine Pit,Deposit,"asbestos, platinum, gold, magnesium",0.333,,,https://data.geology.gov.yk.ca/Occurrence/14823
+13335,116C 030,1,CLIFF CREEK MINE,Underground Past Producer,1780,Cliff Creek Mine,,Deposit,coal,0.49,,,https://data.geology.gov.yk.ca/Occurrence/14828
+13336,116C 031,1,SOURDOUGH MINE,Underground Past Producer,1781,Sourdough Mine,,Deposit,coal,0.382,,,https://data.geology.gov.yk.ca/Occurrence/14829
+13337,116C 033,1,CALEY,Open Pit Past Producer,1782,Caley,"Brownie, Ida, Isabelle Marion, Joe, Rainbow, Skip, Ute",Deposit,asbestos,0.453,,,https://data.geology.gov.yk.ca/Occurrence/14830
+13338,105C 017,1,MARLIN,Open Pit Producer,1893,Marlin,"Eve, Evelynn Creek",Deposit,"rhodonite, manganese",722.467,,,https://data.geology.gov.yk.ca/Occurrence/14965
+13339,105D 005,1,VENUS,Underground Past Producer,644,Venus,,Deposit,"gold, silver, lead, zinc, cadmium",0.112,YPM-12791,384 1035 2032 2033 2034,https://data.geology.gov.yk.ca/Occurrence/12791
+13340,105D 009,1,BIG THING,Underground Past Producer,647,Big Thing,"Arctic, Caribou, Sugarloaf Hill",Deposit,"silver, gold",1065.556,YPM-12794,385,https://data.geology.gov.yk.ca/Occurrence/12794
+13341,105D 030,1,TALLY-HO,Underground Past Producer,667,Tally-Ho,,Deposit,"copper, silver, lead, gold",0.282,,,https://data.geology.gov.yk.ca/Occurrence/12815
+13342,105D 038,4,UNION MINES,Underground Past Producer,674,Union Mines,"Export, Idaho Hill, Lost Mines, Nevada Mines",Deposit,"gold, zinc, silver, lead",0.369,,,https://data.geology.gov.yk.ca/Occurrence/12822
+13343,105D 042,1,WHITEHORSE COAL,Open Pit Past Producer,678,Whitehorse Coal,Black Diamond,Deposit,coal,0.316,,,https://data.geology.gov.yk.ca/Occurrence/12826
+13344,105D 053,1,WHITEHORSE COPPER,Underground Past Producer,687,Whitehorse Copper,"War Eagle,Pueblo,Copper King,Carlisle,Grafter,Best Chance,Littlle Chief,Arctic Chief,Keewenah, Cub, ",Deposit,"copper, gold, silver, molybdenum, magnetite",0.396,,,https://data.geology.gov.yk.ca/Occurrence/12837
+13345,105D 158,1,SKUKUM,Underground Past Producer,742,Mount Skukum-Lake Vein,"Mt. Skukum Mine, Skukum",Deposit,"silver, gold, arsenic",533.725,YPM-12942,269 270 627 628 629 2413,https://data.geology.gov.yk.ca/Occurrence/12942
+13346,105F 019,1,KETZA,Underground Past Producer,813,Ketza-Ridge,"Ridge, Peel, Ketza",Deposit,"gold, silver, arsenic",153.86,YPM-13066,93 132 133 134 135 136 139 144 145 146 147 203 747 748 749 750 751 752 753 754 755 756 820 821 1363 1364 1365 1366 1367 1368 1369 1370 1371 1372,https://data.geology.gov.yk.ca/Occurrence/13066
+13347,105F 048,2,WHISKEY LAKE,Open Pit Producer,832,Whiskey Lake,,Deposit,coal,0.227,,,https://data.geology.gov.yk.ca/Occurrence/13093
+13348,105F 053,1,KEY,Underground Past Producer,835,Key,"Key 3, Silver Ridge",Deposit,"copper, lead, silver",0.374,,,https://data.geology.gov.yk.ca/Occurrence/13098
+13349,105K 055,1,VANGORDA,Open Pit Past Producer,146,Vangorda,,Deposit,"lead, silver, zinc, gold",286.034,YPM-13504,2246 2247 2248 2249 2281,https://data.geology.gov.yk.ca/Occurrence/13504
+13350,105K 056,1,GRUM,Open Pit Past Producer,145,Grum,,Deposit,"zinc, lead, silver, gold",82.308,YPM-13505,1019 1106 1107 1108 1109 1110 1111 1112 1721,https://data.geology.gov.yk.ca/Occurrence/13505
+13351,105K 061,1,FARO,Open Pit Past Producer,144,Faro,,Deposit,"zinc, lead, silver, gold",0.308,YPM-13510,34 35 1152 1184 1185 2015 2016 2241 2286 2287 2288 2289 2290 2321 2322 2323,https://data.geology.gov.yk.ca/Occurrence/13510
+13352,105M 001,1,UNITED KENO HILL,Underground Past Producer,1919,Keno Hill - Historic,"Bellekeno, Elsa, Keno 700, Lucky Queen, Onek, Silver King",Deposit,"lead, silver, zinc, cadmium, gold, tin",0.248,,,https://data.geology.gov.yk.ca/Occurrence/15013
+13353,105M 003,1,DUNCAN,Underground Past Producer,1032,Duncan,,Deposit,"silver, lead",715.634,,,https://data.geology.gov.yk.ca/Occurrence/13631
+13354,105M 008,1,COMSTOCK,Underground Past Producer,1037,Comstock,Porcupine Vein,Deposit,"lead, zinc, silver",324.286,,2307,https://data.geology.gov.yk.ca/Occurrence/13636
+13355,105M 010,1,VANGUARD,Underground Past Producer,1039,Vanguard,,Deposit,"silver, lead",424.208,,,https://data.geology.gov.yk.ca/Occurrence/13638
+13356,105M 014,1,MAYBRUN,Underground Past Producer,1043,Maybrun,,Deposit,"silver, lead",206.55,,,https://data.geology.gov.yk.ca/Occurrence/13642
+13357,105M 016,1,RUNER,Underground Past Producer,1045,Runer,Mt. Keno,Deposit,"lead, silver, zinc, gold",321.199,,,https://data.geology.gov.yk.ca/Occurrence/13644
+13358,105M 018,1,FORMO,Underground Past Producer,1047,Formo Mine,Yukeno,Deposit,"lead, zinc, silver",893.973,,,https://data.geology.gov.yk.ca/Occurrence/13646
+13359,105M 020,1,PADDY,Underground Past Producer,1048,Paddy,,Deposit,"lead, silver, zinc, gold",289.707,YPM-13648,907 943,https://data.geology.gov.yk.ca/Occurrence/13648
+13360,105M 024,1,CREAM AND JEAN,Underground Past Producer,1051,Cream And Jean,,Deposit,"lead, silver, zinc, copper",854.277,,,https://data.geology.gov.yk.ca/Occurrence/13652
+13361,105M 029,1,MCQUESTEN,Open Pit Past Producer,1056,Mcquesten,Wayne,Deposit,"lead, gold, zinc, silver, bismuth",0.342,,,https://data.geology.gov.yk.ca/Occurrence/13657
+13362,105M 032,3,MT HALDANE,Underground Past Producer,1059,Mt Haldane,Lookout,Prospect,"lead, zinc, gold, arsenic, silver",847.797,,,https://data.geology.gov.yk.ca/Occurrence/13660
+13363,105M 034,1,COBALT,Open Pit Past Producer,1061,Cobalt,,Deposit,"lead, silver, antimony, copper, zinc",0.342,,,https://data.geology.gov.yk.ca/Occurrence/13662
+13364,105M 062,1,SEGSWORTH,Underground Past Producer,1082,Caribou Hill,"Segsworth, Alice",Deposit,"silver, lead",924.028,YPM-13690,308,https://data.geology.gov.yk.ca/Occurrence/13690
+13365,105M 069,1,GAMBLER,Underground Past Producer,1085,Gambler,,Deposit,"lead, silver, zinc",165.376,,,https://data.geology.gov.yk.ca/Occurrence/13697
+13366,105N 003,1,PLATA,Open Pit Past Producer,139,Plata,,Deposit,"lead, silver, gold, zinc, cobalt, copper",0.393,YPM-13712,989 990 991 992 993 1113 1114 1116 1117,https://data.geology.gov.yk.ca/Occurrence/13712
+13367,106D 038,2,MCKAY HILL,Open Pit Past Producer,1189,McKay Hill - Central,,Deposit,"silver, lead, copper, zinc, gold",1742.358,YPM-13917,312 313 314 315 316 317 318 319 320 321 322 323 1949 1950,https://data.geology.gov.yk.ca/Occurrence/13917
+13368,115A 003,1,KANE,Open Pit Past Producer,1271,Kane,"Christmas, Johns, Mary, Mowhak, Suprise, Tuf",Deposit,"lead, silver, zinc",0.203,,,https://data.geology.gov.yk.ca/Occurrence/14010
+13369,115A 031,2,JOHOBO,Open Pit Past Producer,444,Johobo,"Jac, Jean, Moose, Roy",Deposit,"silver, copper",1249.92,,,https://data.geology.gov.yk.ca/Occurrence/14038
+13370,115A 031,2,JOHOBO,Open Pit Past Producer,444,Johobo,"Jac, Jean, Moose, Roy",Deposit,"silver, copper",0.493,,,https://data.geology.gov.yk.ca/Occurrence/14038
+13371,115I 002,1,TANTALUS MINE,Underground Past Producer,1406,Tantalus Mine,,Deposit,coal,0.343,,,https://data.geology.gov.yk.ca/Occurrence/14240
+13372,115I 003,1,TANTALUS BUTTE,Underground Past Producer,1407,Tantalus Butte,,Deposit,coal,0.127,,,https://data.geology.gov.yk.ca/Occurrence/14241
+13373,115I 004,1,FIVE FINGERS,Underground Past Producer,1408,Five Fingers,Millers,Deposit,coal,0.104,,,https://data.geology.gov.yk.ca/Occurrence/14242
+13374,115I 049,1,CARIBOU CREEK,Open Pit Past Producer,1436,Caribou Creek,,Deposit,"gold, silver",333.201,,,https://data.geology.gov.yk.ca/Occurrence/14282
+13375,115I 064,1,BROWN-MCDADE,Open Pit Past Producer,1448,Brown-McDade,,Deposit,"gold, silver, lead, copper, zinc, antimony",215.325,YPM-14296,537 693,https://data.geology.gov.yk.ca/Occurrence/14296
+13376,105A 012,1,MT. HUNDERE,Underground Past Producer,494,Sa Dena Hes-Main Zone,"Sa Dena Hes, Mt. Hundere, South Showing, Jewel Box",Deposit,"lead, zinc, silver, fluorite",469.177,YPM-12557,683 1596 1597 2051 2380 2406 2407,https://data.geology.gov.yk.ca/Occurrence/12557
+13377,105A 013,1,RITCO,Underground Past Producer,495,Sa Dena Hes-Atilla,"Hundere, North Hill, Ritco, Atilla, Sa Dena Hes",Deposit,"lead, zinc, silver",399.734,,,https://data.geology.gov.yk.ca/Occurrence/12558
+13378,105B 007,1,DALE,Underground Past Producer,518,Dale,,Deposit,"copper, lead, zinc, silver, gold",0.161,YPM-12597,242 706 707 708 709 1741,https://data.geology.gov.yk.ca/Occurrence/12597
+13379,105H 016,2,TUCHITUA,Open Pit Past Producer,12,Tuchitua,,Prospect,"jade/nephrite, gemstones, chrysotile",0.12,,,https://data.geology.gov.yk.ca/Occurrence/13309
+13380,105O 015,1,INCA,Open Pit Past Producer,138,Inca,,Deposit,"silver, lead, zinc",0.452,YPM-13755,1115,https://data.geology.gov.yk.ca/Occurrence/13755
+13381,115F 045,1,CANALASK,Deposit,1313,Canalask,Micro,Deposit,"nickel, copper, platinum, palladium, cobalt, molybdenum",330.62,,,https://data.geology.gov.yk.ca/Occurrence/14087
+13382,115J 028,1,CASINO,Deposit,195,Casino,,Deposit,"copper, molybdenum, silver, gold",0.299,,,https://data.geology.gov.yk.ca/Occurrence/15019
+13383,116B 147,1,MARN,Deposit,1760,Marn,,Deposit,"copper, tungsten, silver, gold",939.097,,,https://data.geology.gov.yk.ca/Occurrence/14799
+13384,116K 005,1,ALTO,Deposit,1851,Alto,,Deposit,iron,0.146,,,https://data.geology.gov.yk.ca/Occurrence/14913
+13385,105C 009,1,RED MOUNTAIN,Deposit,613,Red Mountain,"Boswell River, Fox",Deposit,"molybdenum disulfide, tungsten, silver, copper",0.395,,,https://data.geology.gov.yk.ca/Occurrence/12735
+13386,105D 022,3,SKUKUM CREEK,Deposit,659,Skukum Creek-Rainbow Zone,"Combination, Mt. Reid, Rainbow, Kuhn, Rainbow 2, Berg",Deposit,"silver, gold, zinc, antimony, lead",900.206,,,https://data.geology.gov.yk.ca/Occurrence/12807
+13387,105D 025,1,GODDELL,Deposit,662,Goddell,Goddell Gully,Deposit,"gold, silver, antimony",0.318,,,https://data.geology.gov.yk.ca/Occurrence/12810
+13388,105D 027,1,BECKER-COCHRAN,Deposit,664,Becker-Cochran,Yukon Antimony,Deposit,"antimony, gold, zinc, nickel, silver, copper, lead",0.227,,,https://data.geology.gov.yk.ca/Occurrence/12812
+13389,105D 031,1,WHEATON MOUNTAIN,Deposit,668,Wheaton Mountain,Gopher Vein,Deposit,"gold, silver, lead, copper",0.471,,,https://data.geology.gov.yk.ca/Occurrence/12816
+13390,105F 011,1,STORMY,Deposit,805,Stormy,,Deposit,"tungsten, molybdenum",0.251,,,https://data.geology.gov.yk.ca/Occurrence/13058
+13391,105F 029,4,GROUNDHOG,Deposit,819,Groundhog,Groundhog Vein Zone,Deposit,"lead, silver, gold, zinc, copper",609.643,,,https://data.geology.gov.yk.ca/Occurrence/13074
+13392,105F 034,1,RISBY,Deposit,822,Risby,,Deposit,"tungsten, tungsten trioxide, gold, antimony, copper",0.31,,,https://data.geology.gov.yk.ca/Occurrence/13079
+13393,105F 038,1,BARITE MOUNTAIN,Deposit,826,Barite Mountain,,Deposit,"barite, zinc, copper, silver",0.454,,,https://data.geology.gov.yk.ca/Occurrence/13083
+13394,105F 057,1,KETZAKEY,Deposit,1900,Ketzakey,Key 18b,Deposit,"lead, silver, copper, antimony, gold",0.4,,,https://data.geology.gov.yk.ca/Occurrence/14973
+13395,105K 009,1,GREW CREEK,Deposit,196,Grew Creek,Main Zone,Deposit,"gold, silver",0.19,,,https://data.geology.gov.yk.ca/Occurrence/13458
+13396,105K 046,1,SWIM,Deposit,147,Swim,,Deposit,"zinc, lead, silver",9.409,,,https://data.geology.gov.yk.ca/Occurrence/13495
+13397,105K 101,1,DY,Deposit,143,DY (Grizzly),"Grizzly, DY, Dy",Deposit,"zinc, silver, lead, gold, copper",13.477,,,https://data.geology.gov.yk.ca/Occurrence/13550
+13398,105L 045,1,CLEAR LAKE,Deposit,1016,Clear Lake,,Deposit,"lead, silver, zinc, titanium, barite, phosphorus",574.654,,,https://data.geology.gov.yk.ca/Occurrence/13609
+13399,106C 020,1,GOZ,Deposit,1943,Goz,Barrier Reef,Deposit,"zinc, silver, cadmium, iron",0.126,,,https://data.geology.gov.yk.ca/Occurrence/15041
+13400,106C 073,5,CRAIG,Deposit,1151,Craig,West Zone,Deposit,"lead, silver, zinc",1356.468,,,https://data.geology.gov.yk.ca/Occurrence/13866
+13401,106C 083,1,VERA,Deposit,1160,Vera Main,,Deposit,"lead, zinc, silver",1283.411,,,https://data.geology.gov.yk.ca/Occurrence/13875
+13402,106C 085,1,VAL,Deposit,1161,Little Red,Val,Prospect,"lead, zinc, silver, copper",697.766,,,https://data.geology.gov.yk.ca/Occurrence/13876
+13403,106D 009,1,MARG,Deposit,1172,Marg,Tudl,Deposit,"gold, copper, zinc, lead, silver, arsenic",918.206,,,https://data.geology.gov.yk.ca/Occurrence/13897
+13404,106D 011,1,CLARK,Deposit,1174,Clark,,Deposit,"lead, zinc, silver, copper",0.474,,,https://data.geology.gov.yk.ca/Occurrence/13899
+13405,106D 021,2,PESO,Deposit,1183,Peso,,Deposit,"antimony, arsenic, bismuth, cadmium, copper, gold, lead, silver, zinc",0.45,,,https://data.geology.gov.yk.ca/Occurrence/13908
+13406,106D 025,1,DUBLIN GULCH,Deposit,3,Dublin Gulch,Eagle,Deposit,"gold, silver",1731.899,,,https://data.geology.gov.yk.ca/Occurrence/13910
+13407,106D 027,1,RAY GULCH,Deposit,1959,Mar,"Garnet, Garnet Skarn Zone, Mar-Tungsten, Ray Gulch",Deposit,"tungsten, tungsten trioxide, gold",0.224,,,https://data.geology.gov.yk.ca/Occurrence/15060
+13408,106D 049,1,PAGISTEEL,Deposit,1194,Pagisteel,Steel,Deposit,"iron, copper, gold",0.33,,,https://data.geology.gov.yk.ca/Occurrence/13923
+13409,106D 064,1,BLENDE,Deposit,1203,Blende-West (Main),Braine,Deposit,"lead, zinc, silver, copper",494.897,,,https://data.geology.gov.yk.ca/Occurrence/13934
+13410,106E 013,1,MARATHON,Deposit,1232,Marathon,Airstrip,Deposit,coal,0.26,,,https://data.geology.gov.yk.ca/Occurrence/13967
+13411,106E 021,1,POLE,Deposit,1240,Pole,Wernecke,Deposit,coal,0.472,,,https://data.geology.gov.yk.ca/Occurrence/13975
+13412,106E 032,1,GARLIC RING,Deposit,1249,Garlic Ring,,Deposit,coal,0.125,,,https://data.geology.gov.yk.ca/Occurrence/13984
+13413,106E 035,1,ILLTYD,Deposit,1252,Illtyd,Bonnet Plume Coal,Deposit,coal,0.45,,,https://data.geology.gov.yk.ca/Occurrence/13987
+13414,106E 036,1,PAN OCEAN,Deposit,1253,Pan Ocean,West Illtyd,Deposit,coal,0.232,,,https://data.geology.gov.yk.ca/Occurrence/13988
+13415,106E 037,1,DESLAURIER,Deposit,1254,Deslaurier,,Deposit,coal,0.214,,,https://data.geology.gov.yk.ca/Occurrence/13989
+13416,106E 038,1,SPACESHIP,Deposit,1255,Spaceship,,Deposit,coal,0.342,,,https://data.geology.gov.yk.ca/Occurrence/13990
+13417,106F 008,1,CREST,Deposit,1262,Crest,,Deposit,"iron, silica, phosphorus",0.294,,,https://data.geology.gov.yk.ca/Occurrence/13998
+13418,115A 032,1,REX,Deposit,1282,Rex,,Deposit,asbestos,0.128,,,https://data.geology.gov.yk.ca/Occurrence/14039
+13419,115H 013,1,DIVISION,Deposit,1379,Division,,Deposit,coal,0.375,,,https://data.geology.gov.yk.ca/Occurrence/14191
+13420,115I 001,1,SOUTH TANTALUS,Deposit,1405,South Tantalus,,Deposit,coal,0.242,,,https://data.geology.gov.yk.ca/Occurrence/14239
+13421,115I 008,1,WILLIAMS CREEK,Deposit,1410,Carmacks Copper,"Boy, Williams Creek, No. 1 Zone",Deposit,"copper, gold, copper - oxide, copper - total, copper - sulphide, silver",582.039,,,https://data.geology.gov.yk.ca/Occurrence/14245
+13422,115I 037,1,CASH,Deposit,1427,Cash,,Deposit,"copper, molybdenum, zinc, silver, gold, antimony, lead",172.992,,,https://data.geology.gov.yk.ca/Occurrence/14270
+13423,115I 053,1,GUDER,Deposit,1440,Margarete,"Goldstar, Guder, Freegold",Prospect,"silver, gold",91.335,,,https://data.geology.gov.yk.ca/Occurrence/14286
+13424,115I 054,1,LAFORMA,Deposit,1441,Laforma,,Deposit,"silver, gold, lead, zinc, copper",332.652,,,https://data.geology.gov.yk.ca/Occurrence/14287
+13425,115I 058,1,TINTA HILL,Deposit,1443,Tinta Hill,Freegold,Deposit,"copper, gold, zinc, silver, lead",1236.994,,,https://data.geology.gov.yk.ca/Occurrence/14290
+13426,115I 065,3,MOUNT NANSEN,Deposit,1449,Webber,Mount Nansen,Deposit,"silver, gold",195.171,,,https://data.geology.gov.yk.ca/Occurrence/14297
+13427,115I 107,1,NUCLEUS,Deposit,1477,Nucleus,"Golden Revenue, Freegold",Deposit,"gold, silver, copper, tungsten, molybdenum",461.928,,,https://data.geology.gov.yk.ca/Occurrence/14335
+13428,115I 111,1,ANTONIUK,Deposit,1480,Antoniuk,"Mt. Freegold, Rambler",Deposit,"gold, silver, copper",387.575,,,https://data.geology.gov.yk.ca/Occurrence/14339
+13429,115P 045,1,OMEGA,Deposit,1660,Omega,,Deposit,"barite, zinc, silver",0.339,,,https://data.geology.gov.yk.ca/Occurrence/14653
+13430,115P 047,1,ZETA,Deposit,1661,Zeta,,Deposit,"silver, copper, zinc, tin, barite",0.3,,,https://data.geology.gov.yk.ca/Occurrence/14655
+13431,116A 009,1,HART RIVER,Deposit,1678,Hart River,Mark,Deposit,"gold, copper, zinc, lead, silver, bismuth",0.227,,,https://data.geology.gov.yk.ca/Occurrence/14679
+13432,117A 027,3,RAPID,Deposit,1870,Rapid,,Showing,"iron, manganese, phosphorus",0.228,,,https://data.geology.gov.yk.ca/Occurrence/14934
+13433,117A 038,1,BIG FISH,Deposit,1873,Big Fish,,Anomaly,iron,0.228,,,https://data.geology.gov.yk.ca/Occurrence/14939
+13434,117A 072,1,BOUNDARY,Deposit,1875,Boundary,,Showing,iron,0.228,,,https://data.geology.gov.yk.ca/Occurrence/14942
+13435,095D 005,1,MEL,Deposit,456,Mel,Jean,Deposit,"barite, zinc, lead",0.0,,,https://data.geology.gov.yk.ca/Occurrence/12504
+13436,095D 006,1,MCMILLAN,Deposit,457,McMillan Main Zone,Quartz Lake,Deposit,"lead, zinc, silver",1947.451,,,https://data.geology.gov.yk.ca/Occurrence/12505
+13437,095D 011,1,HYLAND GOLD,Deposit,3221,Hyland Gold,Porker,Deposit,"gold, silver, bismuth, lead, arsenic, antimony, tungsten, copper, zinc",659.489,,,https://data.geology.gov.yk.ca/Occurrence/12508
+13438,095D 026,1,SULPETRO,Deposit,1883,Sulpetro,"Rock Basin, Rock River Coal",Deposit,coal,0.12,,,https://data.geology.gov.yk.ca/Occurrence/14953
+13439,105A 017,3,BAILEY,Deposit,1885,Bailey,Pat,Deposit,"tungsten, tungsten trioxide, copper, molybdenum",3490.816,,,https://data.geology.gov.yk.ca/Occurrence/14955
+13440,105B 021,1,HART,Deposit,528,Silver Hart-TM Zone,"Bastille, Cmc, Hart, Mid, TM, Silver Hart",Deposit,"silver, zinc, lead",796.003,,,https://data.geology.gov.yk.ca/Occurrence/12609
+13441,105B 038,1,LOGJAM,Deposit,539,Logjam-Main,"Vein 6, Mac",Deposit,"silver, gold, zinc, lead",623.548,,,https://data.geology.gov.yk.ca/Occurrence/12624
+13442,105B 039,1,LOGTUNG,Deposit,1890,Logtung,Northern Dancer,Deposit,"molybdenum, tungsten, tungsten trioxide, beryl",0.245,,,https://data.geology.gov.yk.ca/Occurrence/14962
+13443,105B 099,1,LOGAN,Deposit,576,Logan,,Deposit,"silver, zinc, tin, lead, copper",0.107,,,https://data.geology.gov.yk.ca/Occurrence/12682
+13444,105G 006,1,TINTINA,Deposit,887,Tintina,Eagle,Deposit,"silver, lead, zinc, copper, cadmium, bismuth, gold",1050.791,,,https://data.geology.gov.yk.ca/Occurrence/13174
+13445,105G 008,1,HASSELBERG,Deposit,1905,Hasselberg,Wolf,Deposit,"silver, lead, zinc, copper, barite, gold",0.054,,,https://data.geology.gov.yk.ca/Occurrence/14978
+13446,105G 034,1,FYRE,Deposit,134,Fyre Lake,Kona,Deposit,"copper, cobalt, gold, silver, zinc",708.771,,,https://data.geology.gov.yk.ca/Occurrence/14980
+13447,105G 117,1,TAG,Deposit,160,Kudz Ze Kayah,"Abm,  Kzk, Tag",Unknown,"copper, gold, zinc, silver, lead",0.441,,,https://data.geology.gov.yk.ca/Occurrence/13269
+13448,105G 118,1,ICE,Deposit,132,Ice,,Deposit,"copper, silver, gold, cobalt",0.251,,,https://data.geology.gov.yk.ca/Occurrence/13270
+13449,105G 143,1,GP4F,Deposit,133,Gp4f,Kudz Ze Kayah,Deposit,"zinc, lead, copper, silver, gold",18.993,,,https://data.geology.gov.yk.ca/Occurrence/13287
+13450,105H 021,1,MATT BERRY,Deposit,938,Matt Berry,,Deposit,"antimony, lead, zinc, silver, gold",0.444,,,https://data.geology.gov.yk.ca/Occurrence/13313
+13451,105I 012,1,HOWARDS PASS,Deposit,167,XY Central,"Howards Pass, Selwyn Project, Summit Lake, Xy Central, Xy West, Xy Nose",Deposit,"zinc, lead",0.334,,,https://data.geology.gov.yk.ca/Occurrence/13388
+13452,105I 037,1,ANNIV,Deposit,179,Anniv Central,"Howards Pass, Selwyn Project, Anniv East, Anniv Central, Anniv West",Deposit,"lead, zinc, silver",623.173,,,https://data.geology.gov.yk.ca/Occurrence/13393
+13453,105J 003,1,PIKE,Deposit,140,Pike,,Deposit,"silver, copper, zinc, gold, lead",0.45,,,https://data.geology.gov.yk.ca/Occurrence/13409
+13454,105O 001,2,TOM,Deposit,193,Tom Main,"Tom, Tom West",Deposit,"lead, zinc, silver, germanium, gallium, barite, barium, copper, antimony",911.3,,,https://data.geology.gov.yk.ca/Occurrence/13742
+13455,105O 002,1,MACTUNG,Deposit,21,Mactung,,Deposit,"tungsten, tungsten trioxide, copper, gold",13.953,,,https://data.geology.gov.yk.ca/Occurrence/13743
+13456,105O 013,1,RACICOT,Deposit,150,Racicot,,Deposit,"barite, zinc",364.125,,,https://data.geology.gov.yk.ca/Occurrence/13754
+13457,105O 019,3,JASON,Deposit,189,Jason Main,Jason,Deposit,"lead, zinc, silver, gallium, germanium, barite",0.616,,,https://data.geology.gov.yk.ca/Occurrence/13759
+13458,105O 020,1,SAMOVAR,Deposit,149,Samovar,Tea,Deposit,barite,531.658,,,https://data.geology.gov.yk.ca/Occurrence/13760
+13459,105O 021,4,WALT,Deposit,151,Walt,Bar,Deposit,"barite, lead, zinc, silver, copper",1413.186,,,https://data.geology.gov.yk.ca/Occurrence/13761
+13460,105O 027,1,GARY,Deposit,148,Gary,Gargantua,Deposit,barite,1455.977,,,https://data.geology.gov.yk.ca/Occurrence/13767
+13461,115N 039,2,LERNER,Open Pit Past Producer,1550,Lerner,"Golden Crag, Judy, Lubra, Stirling, Connaught",Deposit,"gold, silver, lead",1137.897,,,https://data.geology.gov.yk.ca/Occurrence/14469
+13462,115N 040,3,CONNAUGHT,Open Pit Past Producer,1925,Connaught,"Cn, Mosquite Creek, No. 1",Deposit,"gold, silver, lead",3082.01,YPM-15020,10 608,https://data.geology.gov.yk.ca/Occurrence/15020
+13463,115N 040,3,CONNAUGHT,Open Pit Past Producer,1925,Connaught,"Cn, Mosquite Creek, No. 1",Deposit,"gold, silver, lead",2695.732,YPM-15020,10 608,https://data.geology.gov.yk.ca/Occurrence/15020
+13464,116C 025,2,CLINTON CREEK,Open Pit Past Producer,1776,Clinton Creek,Porcupine Pit,Deposit,"asbestos, platinum, gold, magnesium",896.581,,,https://data.geology.gov.yk.ca/Occurrence/14823
+13465,105D 038,4,UNION MINES,Underground Past Producer,674,Union Mines,"Export, Idaho Hill, Lost Mines, Nevada Mines",Deposit,"gold, zinc, silver, lead",792.937,,,https://data.geology.gov.yk.ca/Occurrence/12822
+13466,105D 038,4,UNION MINES,Underground Past Producer,674,Union Mines,"Export, Idaho Hill, Lost Mines, Nevada Mines",Deposit,"gold, zinc, silver, lead",1639.641,,,https://data.geology.gov.yk.ca/Occurrence/12822
+13467,105D 038,4,UNION MINES,Underground Past Producer,674,Union Mines,"Export, Idaho Hill, Lost Mines, Nevada Mines",Deposit,"gold, zinc, silver, lead",1520.751,,,https://data.geology.gov.yk.ca/Occurrence/12822
+13468,105F 048,2,WHISKEY LAKE,Open Pit Producer,832,Whiskey Lake,,Deposit,coal,1540.413,,,https://data.geology.gov.yk.ca/Occurrence/13093
+13469,105M 032,3,MT HALDANE,Underground Past Producer,1059,Mt Haldane,Lookout,Prospect,"lead, zinc, gold, arsenic, silver",1439.977,,,https://data.geology.gov.yk.ca/Occurrence/13660
+13470,105M 032,3,MT HALDANE,Underground Past Producer,1059,Mt Haldane,Lookout,Prospect,"lead, zinc, gold, arsenic, silver",373.86,,,https://data.geology.gov.yk.ca/Occurrence/13660
+13471,106D 038,2,MCKAY HILL,Open Pit Past Producer,1189,McKay Hill - Central,,Deposit,"silver, lead, copper, zinc, gold",130.813,YPM-13917,312 313 314 315 316 317 318 319 320 321 322 323 1949 1950,https://data.geology.gov.yk.ca/Occurrence/13917
+13472,105H 016,2,TUCHITUA,Open Pit Past Producer,12,Tuchitua,,Prospect,"jade/nephrite, gemstones, chrysotile",2715.668,,,https://data.geology.gov.yk.ca/Occurrence/13309
+13473,105D 022,3,SKUKUM CREEK,Deposit,659,Skukum Creek-Rainbow Zone,"Combination, Mt. Reid, Rainbow, Kuhn, Rainbow 2, Berg",Deposit,"silver, gold, zinc, antimony, lead",549.444,,,https://data.geology.gov.yk.ca/Occurrence/12807
+13474,105D 022,3,SKUKUM CREEK,Deposit,659,Skukum Creek-Rainbow Zone,"Combination, Mt. Reid, Rainbow, Kuhn, Rainbow 2, Berg",Deposit,"silver, gold, zinc, antimony, lead",703.241,,,https://data.geology.gov.yk.ca/Occurrence/12807
+13475,105F 029,4,GROUNDHOG,Deposit,819,Groundhog,Groundhog Vein Zone,Deposit,"lead, silver, gold, zinc, copper",1153.051,,,https://data.geology.gov.yk.ca/Occurrence/13074
+13476,105F 029,4,GROUNDHOG,Deposit,819,Groundhog,Groundhog Vein Zone,Deposit,"lead, silver, gold, zinc, copper",1075.932,,,https://data.geology.gov.yk.ca/Occurrence/13074
+13477,105F 029,4,GROUNDHOG,Deposit,819,Groundhog,Groundhog Vein Zone,Deposit,"lead, silver, gold, zinc, copper",2074.644,,,https://data.geology.gov.yk.ca/Occurrence/13074
+13478,106C 073,5,CRAIG,Deposit,1151,Craig,West Zone,Deposit,"lead, silver, zinc",7385.858,,,https://data.geology.gov.yk.ca/Occurrence/13866
+13479,106C 073,5,CRAIG,Deposit,1151,Craig,West Zone,Deposit,"lead, silver, zinc",5015.41,,,https://data.geology.gov.yk.ca/Occurrence/13866
+13480,106C 073,5,CRAIG,Deposit,1151,Craig,West Zone,Deposit,"lead, silver, zinc",3175.665,,,https://data.geology.gov.yk.ca/Occurrence/13866
+13481,106C 073,5,CRAIG,Deposit,1151,Craig,West Zone,Deposit,"lead, silver, zinc",2588.333,,,https://data.geology.gov.yk.ca/Occurrence/13866
+13482,106D 021,2,PESO,Deposit,1183,Peso,,Deposit,"antimony, arsenic, bismuth, cadmium, copper, gold, lead, silver, zinc",1485.448,,,https://data.geology.gov.yk.ca/Occurrence/13908
+13483,115I 065,3,MOUNT NANSEN,Deposit,1449,Webber,Mount Nansen,Deposit,"silver, gold",1418.675,,,https://data.geology.gov.yk.ca/Occurrence/14297
+13484,115I 065,3,MOUNT NANSEN,Deposit,1449,Webber,Mount Nansen,Deposit,"silver, gold",195.171,,,https://data.geology.gov.yk.ca/Occurrence/14297
+13485,117A 027,3,RAPID,Deposit,1870,Rapid,,Showing,"iron, manganese, phosphorus",10740.163,,,https://data.geology.gov.yk.ca/Occurrence/14934
+13486,117A 027,3,RAPID,Deposit,1870,Rapid,,Showing,"iron, manganese, phosphorus",3740.592,,,https://data.geology.gov.yk.ca/Occurrence/14934
+13487,105A 017,3,BAILEY,Deposit,1885,Bailey,Pat,Deposit,"tungsten, tungsten trioxide, copper, molybdenum",189.269,,,https://data.geology.gov.yk.ca/Occurrence/14955
+13488,105A 017,3,BAILEY,Deposit,1885,Bailey,Pat,Deposit,"tungsten, tungsten trioxide, copper, molybdenum",968.021,,,https://data.geology.gov.yk.ca/Occurrence/14955
+13489,105O 001,2,TOM,Deposit,193,Tom Main,"Tom, Tom West",Deposit,"lead, zinc, silver, germanium, gallium, barite, barium, copper, antimony",1056.694,,,https://data.geology.gov.yk.ca/Occurrence/13742
+13490,105O 019,3,JASON,Deposit,189,Jason Main,Jason,Deposit,"lead, zinc, silver, gallium, germanium, barite",3355.836,,,https://data.geology.gov.yk.ca/Occurrence/13759
+13491,105O 019,3,JASON,Deposit,189,Jason Main,Jason,Deposit,"lead, zinc, silver, gallium, germanium, barite",982.775,,,https://data.geology.gov.yk.ca/Occurrence/13759
+13492,105O 021,4,WALT,Deposit,151,Walt,Bar,Deposit,"barite, lead, zinc, silver, copper",1616.175,,,https://data.geology.gov.yk.ca/Occurrence/13761
+13493,105O 021,4,WALT,Deposit,151,Walt,Bar,Deposit,"barite, lead, zinc, silver, copper",166.61,,,https://data.geology.gov.yk.ca/Occurrence/13761
+13494,105O 021,4,WALT,Deposit,151,Walt,Bar,Deposit,"barite, lead, zinc, silver, copper",1456.223,,,https://data.geology.gov.yk.ca/Occurrence/13761

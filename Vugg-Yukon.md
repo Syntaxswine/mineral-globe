@@ -1,5 +1,7 @@
 # Does the chemistry belong to this generation?
 
+[The federal inventory](https://syntaxswine.github.io/mineral-globe/#registers/oam/yukon/13354) now supplies a second production reference for Comstock. The mineral survey names Porcupine Vein as an alias. The original selection below retains its isotope-only rules. [Compare all 172 federal rows](Vugg-OAM-yukon.csv).
+
 [Compare two sites in Juneau](https://syntaxswine.github.io/mineral-globe/#registers/yukon/pairs/74) · [Follow one drill hole](https://syntaxswine.github.io/mineral-globe/#registers/yukon/depths/13) · [Inspect two quarry outlines](https://syntaxswine.github.io/mineral-globe/#registers/yukon/overlap/19) · [Compare Bukuka waters](https://syntaxswine.github.io/mineral-globe/#registers/yukon/pit/1)
 
 ## The same measurement on both sides

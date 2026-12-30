@@ -1,0 +1,6 @@
+﻿key,name,longitude,latitude,from_cut_m,azimuth,from_200ft_m,from_2000ft_m,source
+MDI31E01SE00152,Open cut,-78.18008556717054,45.064450424992486,0.0,,60.96,609.6,https://www.geologyontario.mndm.gov.on.ca/mndmfiles/mdi/data/records/MDI31E01SE00152.html
+OAM-A3751,DWYER,-78.18011,45.06464,21.156,-5.219,62.682,608.041,https://maps-cartes.services.geo.ca/server_serveur/rest/services/NRCan/oam_en/MapServer/0/query?where=Unique_Identifier%3D%27A3751%27&outFields=*&f=pjson
+OAM-A3750,DEST-MEMBRY,-78.18544,45.06538,434.172,-76.233,375.244,214.433,https://maps-cartes.services.geo.ca/server_serveur/rest/services/NRCan/oam_en/MapServer/0/query?where=Unique_Identifier%3D%27A3750%27&outFields=*&f=pjson
+MED-21759,Dwyer Fluorite Mine,-78.178888888889,45.064722222222,98.97,72.229,158.12,704.496,MED_export.csv row 31963
+MED-205886,Little Cardiff Lake Roadcut,-78.184722222222,45.065277777778,376.57,-75.866,317.805,261.155,MED_export.csv row 31976

@@ -836,3 +836,8 @@ __pycache__/
 !/Vugg-Yukon.md
 !/source/occurrences/yukon.py
 !/source/occurrences/yukon.js
+!/Vugg-OAM*.csv
+!/Vugg-OAM*.json
+!/Vugg-OAM.md
+!/source/occurrences/orphan.py
+!/source/occurrences/orphan.js

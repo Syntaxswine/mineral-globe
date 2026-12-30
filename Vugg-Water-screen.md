@@ -55,13 +55,13 @@ In [Maus 2019](https://syntaxswine.github.io/mineral-globe/#maus), open the evid
 | Screen | Outlines |
 | --- | ---: |
 | Screened polygons | 11,184 |
-| Of those, no inventory position and no tested Tang & Werner intersection | 5,533 |
-| Unmatched with 25 or more valid centres | 5,083 |
+| Of those, no inventory position and no tested Tang & Werner intersection | 5,523 |
+| Unmatched with 25 or more valid centres | 5,073 |
 | Of those, at least half the centres reach 50% water occurrence | 12 |
-| Of those 5,083, no positive occurrence value | 2,759 |
-| Unmatched under 25 centres or beyond the pilot | 15,642 |
+| Of those 5,073, no positive occurrence value | 2,757 |
+| Unmatched under 25 centres or beyond the pilot | 15,616 |
 
-The [Irish survey](Vugg-Irish.md) places references inside 31 previously unmatched footprints outside the pilot. [Cyprus](Vugg-Cyprus.md) accounts for 12 further outlines outside this pilot. [Yukon](Vugg-Yukon.md) places references inside another 32 outside the pilot. Of 20,725 remaining unmatched outlines worldwide, 5,083 meet the pilot threshold. The other 15,642 lack a usable test here.
+The [Irish survey](Vugg-Irish.md) places references inside 31 previously unmatched footprints outside the pilot. [Cyprus](Vugg-Cyprus.md) accounts for 12 further outlines outside this pilot. [Yukon](Vugg-Yukon.md) places references inside another 32 outside the pilot. The [federal inventory](Vugg-OAM.md) removes a further 36 from the unmatched set, ten within the pilot. Of 20,689 remaining unmatched outlines worldwide, 5,073 meet the pilot threshold. The other 15,616 lack a usable test here.
 
 [Rooiberg and Glenover](Vugg-MinEx.md) now place MXA-45154 inside MV-32468 and MXA-101641 inside MV-34917. The two South African polygons leave the unmatched set. Their screened pixel counts remain unchanged. Both locations are coarse. These links cannot establish which part of a polygon was mined or flooded.
 

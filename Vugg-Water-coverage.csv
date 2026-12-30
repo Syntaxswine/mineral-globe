@@ -1,7 +1,7 @@
 code,name,open_world,screened,under25,open,eligible,water,no_detection
 BW,Botswana,138,169,31,136,105,1,84
 BR,Brazil,1821,992,10,834,824,0,265
-CA,Canada,1849,687,29,458,431,0,335
+CA,Canada,1814,687,29,448,421,0,333
 CN,China,3171,5232,158,2012,1903,9,1163
 GF,French Guiana,76,107,1,76,75,0,23
 GT,Guatemala,6,9,0,3,3,0,3
@@ -15,4 +15,4 @@ SR,Suriname,169,304,2,169,168,0,46
 US,United States,1190,388,7,62,60,0,40
 VN,Viet Nam,71,107,2,42,40,0,20
 ZW,Zimbabwe,113,47,7,18,16,0,12
-,No single mapped unit,98,8,0,4,4,1,0
+,No single mapped unit,97,8,0,4,4,1,0

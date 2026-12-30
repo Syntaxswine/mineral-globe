@@ -1,0 +1,1595 @@
+﻿oid,name,comparison,distance_m,ids,features,nearest_names,nearest_commodities,within25,within100,within500
+13737,Cape Crushing Company Ltd. Merritt Point Surface Mine,opening,87.834,NSO-SYM-2-690,7191,ALDER POINT,COAL,0,2,18
+13738,Cape Breton Development Corporation Alder Point Surface Mine,opening,110.007,NSO-SYM-2-404,7105,ALDER POINT,COAL,0,0,6
+13739,Shipley (Kinnear) Quarry,opening,83.763,NSO-BRM-1-001,156,BROOKDALE,MANGANESE,0,2,2
+13740,Newport Plaster Mining & Manufacturing Company Avondale (Tunnel) Quarry,opening,13971.692,NSO-ELL-1-001,855,ELLERHOUSE,,0,0,0
+13741,Smoot Quarry,opening,11874.885,NSO-ELL-1-001,855,ELLERHOUSE,,0,0,0
+13742,Newport Plaster Mining & Manufacturing Company Upper Quarry,opening,11557.028,NSO-MCK-1-001,3531,MCKAY SECTION,GOLD,0,0,0
+13743,Dominion Iron & Steel Company Balls Creek Quarry,opening,5537.383,NSO-SLC-1-002,6492,SCOTCH LAKE,COPPER,0,0,0
+13744,James M. Cameron Barra Head Quarry,opening,99.572,NSO-ROB-1-001,6244,CHAPEL ISLAND,IRON,0,1,5
+13745,L.E. Shaw Ltd. (Nova Scotia Sand & Gravel) Belmont Pit,opening,3555.962,NSO-KPT-4-013,2736,STAPLES BROOK (CHIGANOIS RIVER ),COAL,0,0,0
+13746,Steel Company of Canada (Londonderry Iron & Mining Company) McDonald Quarry,opening,3731.309,NSO-FGC-1-001,932,FOREST GLEN (ALTON),COAL,0,0,0
+13747,McCabe's (McVican & McDonald) Brierly Brook (McIntosh) Quarry,opening,2346.356,NSO-BBC-1-001,24,BRIERLY BROOK,COPPER,0,0,0
+13748,Canada Cement Lafarge Ltd. Brookfield Quarry,opening,3126.042,NSO-BRF-1-003,122,UPPER BROOKFIELD,IRON,0,0,0
+13749,Cape Breton Development Corporation (H.W. Phillips & Sons) Broughton Surface Mine,opening,103.977,NSO-PMO-1-383,5690,BROUGHTON,COAL,0,0,3
+13751,National Gypsum (Canada) Co. Ltd. Great Northern Mining & Railway Company Quarry,opening,3349.763,NSO-FAG-1-001,924,FARIBAULT BROOK,LEAD,0,0,0
+13752,Maritime Gypsum Company Cove Quarry at Cheverie,opening,38.612,NSO-CHE-1-001,262,CHEVERIE,GYPSUM,0,1,2
+13753,Maritime Gypsum Company Upper Head Quarry at Cheverie,opening,279.955,NSO-CHE-1-001,262,CHEVERIE,GYPSUM,0,0,1
+13754,Delta Coal Incorporated Chignecto Surface Mine,opening,33.009,NSO-CTO-1-161,712,CHIGNECTO,COAL,0,3,9
+13756,Windsor Plaster Company Clarksville Quarry,opening,1444.784,NSO-WSB-1-012,8559,WEST GORE,ANTIMONY,0,0,0
+13757,Annapolis Iron Mining Company Moose River (Potter) Mine,opening,0.0,NSO-CLE-1-001,270,CLEMENTSVALE,IRON,1,1,1
+13758,Annapolis Iron Mining Company Milner Mine,opening,0.001,NSO-CLE-2-002,271,CLEMENTSVALE,IRON,1,2,2
+13759,Annapolis Iron Mining Company Milbury Mine,opening,0.0,NSO-CLE-3-004,273,CLEMENTSVALE,IRON,1,1,1
+13760,Thorburn Mining Ltd. North McKay Surface Mine,opening,272.254,NSO-THO-2-194,7666,COALBURN,COAL,0,0,3
+13761,Thorburn Mining Ltd. South McKay Surface Mine,opening,379.168,NSO-THO-2-194,7666,COALBURN,COAL,0,0,3
+13762,Berichan Resources Ltd. Cottam Settlement Surface Mine,opening,167.495,NSO-KPT-5-035,2751,COTTAM SETTLEMENT,COAL,0,0,15
+13763,National Gypsum (Canada) Co. Ltd. Half Mile Quarry at Dingwall,opening,4349.127,NSO-NOR-1-001,4938,FRENCH GULCH-NORTH HARBOUR,COPPER,0,0,0
+13764,Nova Scotia Steel & Coal Company Arisaig Iron Prospect,opening,0.0,NSO-DOC-1-035,795,DOCTORS BROOK,IRON,3,8,18
+13765,Arisaig Iron Company East Doctors Brook Prospect,opening,35.012,NSO-DOC-1-010,770,DOCTORS BROOK,IRON,0,7,19
+13766,Steel Company of Canada East Mines Weatherbee Brook Ankerite Quarry,opening,36.373,NSO-LON-1-038,3248,EAST FOLLY MOUNTAIN,IRON,0,4,15
+13767,Londonderry Iron and Mining Company Bonnell's Ankerite Quarry,opening,103.349,NSO-LON-1-047,3257,EAST FOLLY MOUNTAIN,IRON,0,0,7
+13768,Rio Algom Ltd. (East Kemptville Tin Corporation) East Kemptville Mine,opening,0.0,NSO-EKT-1-001,854,EAST KEMPTVILLE,TIN,1,1,1
+13770,Mersey Paper Company (E.D. Lordly) East River Point Quarry,opening,12962.651,NSO-GRI-7-194,1707,GOLD RIVER,GOLD,0,0,0
+13771,Eastville Limestone Quarry,opening,2944.079,NSO-NMB-1-000,4935,NEWTON MILLS,IRON,0,0,0
+13772,Elderbank Silica Mining & Exploration (Atlantic Silica Ltd.) Open Cut,opening,0.0,NSO-ELS-1-001,857,ELDERBANK,QUARTZ,1,1,1
+13775,Novagold Resources Inc. 15-Mile Stream Pit,opening,52.412,NSO-FMS-7-016,1001,FIFTEEN-MILE STREAM,GOLD,0,1,36
+13776,J & W King 3061831 Nova Scotia Limited Greenhills Surface Mine,opening,288.834,NSO-SYM-1-566,6937,FLORENCE,COAL,0,0,4
+13777,Brogan Mining Company Ltd. Sullivan Creek Surface Mine,opening,93.035,NSO-SYM-1-428,6919,SULLIVAN CREEK,COAL,0,1,4
+13779,Windsor Plaster Company Ltd. Mosher Quarry,opening,6340.868,NSO-ELL-1-001,855,ELLERHOUSE,,0,0,0
+13780,Windsor Plaster Company Ltd. Newport Quarry,opening,5111.764,NSO-ELL-1-001,855,ELLERHOUSE,,0,0,0
+13781,Windsor Plaster Company Ltd. Eagle Swamp Quarry,opening,7457.334,NSO-ELL-1-001,855,ELLERHOUSE,,0,0,0
+13782,Hantsport Silica Quarry,opening,9511.867,NSO-CHE-1-002,263,CHEVERIE,MANGANESE,0,0,0
+13783,Harrigan Mining Associates Dawmac Prospect,opening,0.0,NSO-HAC-2-025,2184,HARRIGAN COVE,GOLD,1,7,55
+13785,Ingonish Gypsum Company Ltd. Ingonish Beach Quarry,opening,5023.229,NSO-CLY-1-003,319,CLYBURN BROOK,GOLD,0,0,0
+13786,Iona Gypsum Products Company Ltd. Grass Cove Quarry,opening,5538.894,NSO-MAS-1-001,3512,MASKELLS HARBOUR,SILVER,0,0,0
+13787,Cape Breton Gypsum Company Plaster Cove Quarry,opening,7084.126,NSO-MAS-1-001,3512,MASKELLS HARBOUR,SILVER,0,0,0
+13788,Scotia Limestone Limited Irish Cove Quarry,opening,3320.203,NSO-RED-1-001,5869,MACLEODS BROOK,IRON,0,0,0
+13789,Skyerock Minerals Ltd. Skye Mountain Magnetite Prospect,opening,1813.303,NSO-BRB-1-004,119,BRIGEND BROOK (SOAPSTONE MINE),TALC,0,0,0
+13790,Connecticut Adamant Gypsum Co. Foul Meadows Quarry,opening,1776.561,NSO-CHE-1-002,263,CHEVERIE,MANGANESE,0,0,0
+13791,Connecticut Adamant Gypsum Co. Patterson's Quarry,opening,1281.011,NSO-CHE-1-002,263,CHEVERIE,MANGANESE,0,0,0
+13792,Kirkhill Limestone Company Ltd. Robie Kirkpatrick Quarry,opening,18.033,NSO-KIR-1-001,2719,KIRKHILL (PARRSBORO),COAL,1,1,1
+13793,Novex Mining & Exploration Company Ltd. Pine Brook Quarry,opening,5912.934,NSO-LLO-1-001,3221,LOCH LOMOND,LEAD,0,0,0
+13794,Dominion Steel & Coal Corporation Leitches Creek Quarry,opening,940.913,NSO-BAR-1-003,21,MOUNT CAMERON (BARRACHOIS),IRON,0,0,0
+13795,H.C. Higginson Clough Quarry,opening,8247.424,NSO-ARI-1-001,11,ROBINS,LEAD,0,0,0
+13796,Lennox Passage H. Latimer Quarry,opening,9166.573,NSO-ARI-1-001,11,ROBINS,LEAD,0,0,0
+13797,McKay & Munro Limerock Quarry,opening,3027.762,NSO-SSS-1-001,6536,SALT SPRINGS,SALT,0,0,0
+13798,Thomas Brogan & Sons Construction Ltd. Toronto Road Surface Mine,opening,596.186,NSO-SYM-1-410,6913,TORONTO ROAD,COAL,0,0,0
+13799,Brogan Mining Company Ltd. Little Pond Surface Mine,opening,176.485,NSO-SYM-1-407,6910,LITTLE POND,COAL,0,0,9
+13800,Old Sydney Collieries Ltd. Lloyd Cove Surface Mine,opening,69.575,NSO-SYM-1-179,6838,LITTLE POND,COAL,0,4,21
+13802,Steel Company of Canada West Mines Open Cut,opening,19.242,NSO-LON-4-057,3315,LONDONDERRY,IRON,1,3,22
+13803,Steel Company of Canada Old Mountain Ankerite Quarry,opening,27.903,NSO-LON-2-022,3291,LONDONDERRY,IRON,0,3,23
+13804,"Gypsum, Lime and Alabastine (Canada) Co. Herring Cove Quarry",opening,11696.301,NSO-MCB-1-001,3525,GLASGOW (MACLEAN BROOK),GOLD,0,0,0
+13805,Steel Company of Canada Jamme Quarry,opening,562.012,NSO-LON-4-135,3368,LONDONDERRY,IRON,0,0,0
+13806,"Nova Scotia Coal and Gypsum (Gypsum, Lime and Alabastine Canada Ltd.) Company South Quarry",opening,3228.096,NSO-MAB-1-026,3493,MABOU MINES,COAL,0,0,0
+13807,"Nova Scotia Coal and Gypsum (Gypsum, Lime and Alabastine Canada Ltd.) Company North Quarry",opening,3103.149,NSO-MAB-1-026,3493,MABOU MINES,COAL,0,0,0
+13808,Lodestone Limited (Scominex) MacMillan Flowage Gold Prospect,opening,17.465,NSO-CBH-1-002,241,CAPE BRETON HIGHLANDS (MACMILLAN ROAD),GOLD,1,1,1
+13809,Lafarge Canada Inc. Manganese Mines Limestone Quarry,opening,579.576,NSO-EMM-1-002,861,MANGANESE MINES,MANGANESE,0,0,0
+13810,James Thompson Clifford Brook Quarry,opening,1389.358,NSO-EMM-1-002,861,MANGANESE MINES,MANGANESE,0,0,0
+13811,Dominion Iron & Steel Company (Marble Mountain Quarries Ltd.) Grand Quarry,opening,8265.642,NSO-ORM-1-001,5525,ORANGEDALE,MAGNESIUM,0,0,0
+13813,Murchy Quarry,opening,4833.446,NSO-ELS-1-001,857,ELDERBANK,QUARTZ,0,0,0
+13814,P.C.F. Gold Mining Company (Great Belt Mining Company) Mine,opening,0.001,NSO-MUN-12-156,4700,MOUNT UNIACKE,GOLD,3,17,114
+13815,McNeil's Quarry at Pirate Harbour,opening,7622.016,NSO-IHC-1-028,2276,PORT MALCOLM (CARIBOU COVE),COAL,0,0,0
+13816,Domtar Construction Materials Ltd. Nappan Quarry,opening,3992.097,NSO-MCU-1-001,3534,MACCAN,COPPER,0,0,0
+13818,Noel Plaster Company O'Brien Quarry,opening,3529.217,NSO-MIN-1-003,3628,MINASVILLE,MANGANESE,0,0,0
+13819,Glooscap Minerals Wallace Lake Pit,opening,0.0,NSO-NBS-1-001,4912,NORTH BEAVERBANK (WALLACE LAKE),QUARTZ,1,1,1
+13821,Newark Plaster Company Ottawa Brook Quarry,opening,68.948,NSO-OBG-1-001,5068,OTTAWA BROOK,GYPSUM,0,1,1
+13822,Dominion Steel & Coal Corporation Chegoggin Point Silica Quarry,opening,4224.509,NSO-CRA-1-001,449,PEMBROKE COVE (CRANBERRY POINT),GOLD,0,0,0
+13823,"Gypsum, Lime and Alabastine (Canada) Co. Plaister Mines Quarry",opening,9308.297,NSO-MCB-1-001,3525,GLASGOW (MACLEAN BROOK),GOLD,0,0,0
+13824,Thomas Brogan & Sons Construction Ltd. Point Aconi Surface Mine,opening,875.303,NSO-SYM-2-398,7099,POINT ACONI,COAL,0,0,0
+13825,Pioneer Coal Limited Point Aconi Surface Mine,opening,53.594,NSO-SYM-2-847,7214,POINT ACONI,COAL,0,2,39
+13826,Nova Construction Company Ltd. Novaco Point Aconi Surface Mine,opening,46.513,NSO-SYM-2-402,7103,POINT ACONI,COAL,0,1,1
+13827,Nova Scotia Steel & Coal Company (BESCO) Point Edward Quarry,opening,5034.949,NSO-SYM-1-045,6820,NORTH SYDNEY,COAL,0,0,0
+13828,Nova Scotia Department of Highways & Agriculture Dewar's Hill Quarry,opening,1528.868,NSO-CHI-1-003,266,CHISHOLM BROOK,COPPER,0,0,0
+13829,Pioneer Coal Limited Airport Swamp Surface Mine,opening,396.115,NSO-GBA-1-476,1312,RESERVE MINES,COAL,0,0,1
+13830,Georgia Pacific Corporation River Denys Quarry,opening,4381.307,NSO-MBC-1-001,3518,MAPLE BROOK (RIVER DENYS),COAL,0,0,0
+13832,Lynx Minerals Inc. Scotsville Quarry,opening,0.0,NSO-SCO-1-001,6468,SCOTSVILLE/CAMPBELLS HILL,BARITE,1,2,3
+13833,South Maitland Quarry,opening,4586.013,NSO-MGC-1-001,3587,MAPLE GROVE,COAL,0,0,0
+13834,Burgess & Dow Quarries at South Maitland,opening,5985.282,NSO-MGC-1-001,3587,MAPLE GROVE,COAL,0,0,0
+13835,Novaco Ltd. Rodney Surface Mine,opening,224.61,NSO-SCD-1-088,6425,SPRINGHILL,COAL,0,0,11
+13836,Nova Scotia Steel & Coal Company Springville Quarry,opening,1692.087,NSO-BRI-1-001,126,BRIDGEVILLE,IRON,0,0,0
+13837,Victoria Gypsum Mining & Manufacturing Company Goose Cove Quarry,opening,0.0,NSO-SAG-1-001,6263,GOOSE COVE,GYPSUM,1,1,1
+13838,Evans Coal Mines Ltd. St. Rose Surface Mine,opening,103.327,NSO-SRC-2-011,6519,ST.ROSE,COAL,0,0,9
+13839,Grant's Quarry,opening,5937.413,NSO-CHE-1-002,263,CHEVERIE,MANGANESE,0,0,0
+13840,Nova Scotia Department of Agriculture Sunnybrae Quarry,opening,191.489,NSO-BRI-8-001,154,BRIDGEVILLE,IRON,0,0,2
+13841,Cape Crushing Company Ltd. Halfway Road Surface Mine,opening,51.992,NSO-SYM-1-614,6974,SYDNEY MINES (HALFWAY ROAD),COAL,0,2,80
+13842,Tangier Limited Partnership Strawberry Hill Open Cut,opening,33.435,NSO-TAN-11-164,7290,TANGIER,GOLD,0,13,118
+13843,Cunard's Cove John Campbell Placer Mine,opening,63.168,NSO-OVE-1-015,5540,THE OVENS,GOLD,0,6,34
+13844,Thorburn Mining Ltd. McBean Surface Mine,opening,45.239,NSO-THO-3-132,7705,THORBURN,COAL,0,2,16
+13845,Windsor Plaster Company Ltd. Martock Quarry,opening,10070.765,NSO-ELL-1-001,855,ELLERHOUSE,,0,0,0
+13846,Windsor Plaster Company Ltd. Redden & Wilkins Quarries,opening,10006.791,NSO-ELL-1-001,855,ELLERHOUSE,,0,0,0
+13847,Windsor Plaster Company Ltd. Meadow & Parsons Quarries,opening,7781.146,NSO-ELL-1-001,855,ELLERHOUSE,,0,0,0
+13848,Atlantic Barite Company Bass River Prospect,opening,5943.224,NSO-BIR-1-001,66,BIRCH HILL,IRON,0,0,0
+13849,Lodestone Limited Bass River Magnetite Pit,opening,6337.824,NSO-BIR-1-001,66,BIRCH HILL,IRON,0,0,0
+13850,E-Z-EM Canada Inc. (Nystone) Brookfield Pit,opening,335.543,NSO-BRF-1-003,122,UPPER BROOKFIELD,IRON,0,0,3
+13853,Dresser Minerals Barite Open Pit,opening,151.837,NSO-WAL-1-003,7918,WALTON,LEAD,0,0,2
+13854,National Gypsum Canada Co. Ltd. Fry's Mountain Quarry,opening,3523.274,NSO-EWA-1-001,923,EAST WALTON,MANGANESE,0,0,0
+13855,National Gypsum Canada Co. Ltd. South Mountain Quarry,opening,742.89,NSO-WHA-2-003,8291,WHALE CREEK,MANGANESE,0,0,0
+13856,National Gypsum Canada Co. Ltd. North Mountain Quarry,opening,293.224,NSO-WHA-2-003,8291,WHALE CREEK,MANGANESE,0,0,1
+13857,National Gypsum Canada Co. Ltd. Stevens Quarry,opening,3353.544,NSO-TEN-1-019,7607,TENNYCAPE,MANGANESE,0,0,0
+13858,Pioneer Coal Limited Westville Surface Mine,opening,327.375,NSO-WTV-1-041,8603,WESTVILLE,COAL,0,0,8
+13859,Pellow Quarry,opening,12248.075,NSO-ELL-1-001,855,ELLERHOUSE,,0,0,0
+13860,Eastern Lime Company Limited Windsor Quarry,opening,12311.756,NSO-ELL-1-001,855,ELLERHOUSE,,0,0,0
+13861,H. & MacD Lime Co. Maxner's Point Quarry,opening,12911.601,NSO-ELL-1-001,855,ELLERHOUSE,,0,0,0
+13862,Sterling Mining Company Black River Copper Mine,opening,112.494,NSO-BAL-4-006,18,BALFRON (BLACK RIVER),COPPER,0,0,1
+13863,Beaver Dam Gold Mining Company (Gladwin Gold Mining Co.) J.H. Austin Mine,opening,0.0,NSO-BED-1-003,30,BEAVER DAM MINES ROAD,GOLD,2,8,18
+13864,Seabright Resources Inc. Beaver Dam Mine,opening,0.001,NSO-BED-1-022,45,BEAVER DAM MINES ROAD,GOLD,1,10,18
+13866,Dominion Coal Company Ltd. #21 Colliery,opening,19.1,NSO-PMO-1-378,5685,BIRCH GROVE,COAL,1,3,9
+13867,Dominion Coal Company Ltd. #21 North Side Main Deep,opening,8.6,NSO-PMO-1-380,5687,BIRCH GROVE,COAL,2,2,7
+13868,Dominion Coal Company Ltd. #22 Colliery,opening,0.0,NSO-PMO-1-102,5645,BIRCH GROVE,COAL,2,3,3
+13869,Nugold Mining Corporation Ltd. Blockhouse Mine,opening,0.001,NSO-BLO-1-002,70,BLOCKHOUSE,GOLD,3,7,11
+13870,Atlantic Coal Company Colliery,opening,25.706,NSO-SYM-1-031,6806,BRAS D'OR,COAL,0,3,9
+13871,Bras d'Or Coal Company Ltd. Colonial #1 (Toronto) Colliery,opening,0.0,NSO-SYM-1-199,6858,BRAS D'OR,COAL,2,3,12
+13872,Bras d'Or Coal Company Ltd. Colonial #4 Colliery,opening,0.0,NSO-SYM-1-218,6875,BRAS D'OR,COAL,3,5,18
+13873,Bras d'Or Coal Company Ltd. Colonial #5 Prospect,opening,0.0,NSO-SYM-1-015,6790,BRAS D'OR,COAL,1,3,17
+13874,Bridgeville Mining Company (Pictou Charcoal & Iron Company) Big Grant Upper Level Mine,opening,90.821,NSO-BRI-6-007,144,BRIDGEVILLE,IRON,0,1,10
+13875,Bridgeville Mining Company (Pictou Charcoal & Iron Company) Middle Grant Brook Mine,opening,36.414,NSO-BRI-6-003,140,BRIDGEVILLE,IRON,0,4,14
+13876,Bridgeville Mining Company (Pictou Charcoal & Iron Company) Scotia Grant Upper Mine,opening,38.913,NSO-BRI-6-001,138,BRIDGEVILLE,IRON,0,3,11
+13877,"New Glasgow Iron, Coal & Railway Company Black Diamond Mine",opening,5.659,NSO-BRI-3-003,130,BRIDGEVILLE,IRON,2,3,12
+13878,Nova Scotia Steel & Coal Company Cameron (Black Diamond Company Tanner) Mine,opening,22.812,NSO-BRI-3-002,129,BRIDGEVILLE,IRON,1,3,10
+13879,Nova Scotia Steel & Coal Company McDonald Mine,opening,31.413,NSO-BRI-5-001,136,BRIDGEVILLE,IRON,0,2,13
+13880,Nova Scotia Steel & Coal Company Saddler (Monck) Mine,opening,9.853,NSO-BRI-7-001,152,BRIDGEVILLE,IRON,1,2,2
+13881,Nova Scotia Steel & Coal Company Fraser Mine,opening,10.004,NSO-BRI-1-001,126,BRIDGEVILLE,IRON,1,1,6
+13882,Blackhawk Mining Company Pelton Mine,opening,29.839,NSO-LEI-1-012,3074,BRIDGEWATER (MILIPSIGATE LAKE),GOLD,0,5,26
+13883,Home Gold & Copper Company Gilmour Mine,opening,0.0,NSO-LEI-6-058,3163,BRIDGEWATER (MILIPSIGATE LAKE),GOLD,1,3,11
+13884,Micmac Mining Company Millipsigate Lake Mine,opening,0.0,NSO-LEI-7-066,3179,BRIDGEWATER (MILIPSIGATE LAKE),GOLD,1,3,9
+13885,Scotia Mining & Development Company (Duluth Gold Mining Company) German Mine,opening,0.0,NSO-LEI-6-060,3165,BRIDGEWATER (MILIPSIGATE LAKE),GOLD,1,3,10
+13886,Queens Mines Ltd. Millipsigate Lake Mine,opening,0.0,NSO-LEI-6-001,3159,BRIDGEWATER (MILIPSIGATE LAKE),GOLD,1,2,11
+13887,Leipsigate Mining Company (Owen Gold Mining Company) Jackpot Mine,opening,0.0,NSO-LEI-7-070,3183,BRIDGEWATER (MILIPSIGATE LAKE),GOLD,1,5,10
+13888,Bras d'Or Coal Company Ltd. Four Star Colliery,opening,0.0,NSO-PMO-1-113,5656,BROUGHTON,COAL,1,4,5
+13889,Samuel Poliskin & Company Tracy Seam Mine,opening,23.994,NSO-PMO-1-116,5659,BROUGHTON,COAL,1,2,3
+13890,Little Liscomb Lake Wilcox Prospect,opening,4.125,NSO-LLL-1-003,3204,LITTLE LISCOMB LAKE,GOLD,1,5,12
+13891,Colonial Copper Company Cape D'Or No.1 Prospect,opening,0.001,NSO-HOR-1-001,2251,CAPE D'OR,COPPER,1,1,4
+13892,Colonial Copper Company Hanway Mine,opening,0.001,NSO-HOR-1-002,2252,CAPE D'OR,COPPER,3,3,3
+13893,Baltimore & Nova Scotia Mining Company Lake Mine,opening,1.001,NSO-CRB-13-013,505,CARIBOU MINES,GOLD,1,2,18
+13894,Caffrey Gold Mining Company Mine,opening,0.0,NSO-CRB-8-033,592,CARIBOU MINES,GOLD,3,11,99
+13895,Caribou Gold Mines Ltd. West Ross Mine,opening,10.634,NSO-CRB-9-089,606,CARIBOU MINES,GOLD,2,8,65
+13896,Caribou Gold Mining Company Dixon Mine,opening,6.327,NSO-CRB-2-095,523,CARIBOU MINES,GOLD,3,6,50
+13897,Consolidated Mining & Smelting Company of Canada Ltd. (Antioch Resources Ltd.) Holman Mine,opening,0.0,NSO-CRB-9-106,609,CARIBOU MINES,GOLD,4,13,100
+13898,Elk Gold Mining Company Bell Mine,opening,2.83,NSO-CRB-11-016,490,CARIBOU MINES,GOLD,3,5,44
+13899,Guffey-Jennings Gold Mining Company Lake Mine,opening,5.002,NSO-CRB-13-006,498,CARIBOU MINES,GOLD,2,9,18
+13900,Hilchey Mining Company Munroe Mine,opening,10.299,NSO-CRB-9-083,600,CARIBOU MINES,GOLD,2,11,58
+13901,Nova Scotia Gold Mines Ltd. East Holman Mine,opening,5.833,NSO-CRB-9-110,613,CARIBOU MINES,GOLD,2,10,63
+13902,Truro Gold Mining Company Mine,opening,0.0,NSO-CRB-12-073,494,CARIBOU MINES,GOLD,1,3,20
+13903,Caribou Gold Mining Company Damos Touquoy Prospect,opening,10.444,NSO-CRB-4-048,540,CARIBOU MINES,GOLD,3,17,93
+13904,Carleton Gold Mining Company Hatfield & Uhlman Mine,opening,0.0,NSO-CLT-1-004,303,CARLETON,GOLD,1,8,12
+13905,Central Rawdon Consolidated Mines Ltd. Mine,opening,71.052,NSO-CRG-4-026,653,CENTER RAWDON,GOLD,0,2,13
+13906,Hants Gold Mines Ltd. Carpenter Prospect,opening,5.387,NSO-CRG-1-008,632,CENTER RAWDON,GOLD,1,1,11
+13907,Northup-Dimock Gold Mining Company Mine,opening,0.0,NSO-CRG-3-013,640,CENTER RAWDON,GOLD,1,7,13
+13908,Central Rawdon Mining & Development Company Tunnel,opening,0.001,NSO-CRG-4-027,654,CENTER RAWDON,GOLD,1,1,9
+13909,Robertson Cove Micmac Mine,opening,0.0,NSO-ROB-1-005,6248,CHAPEL ISLAND,IRON,2,4,5
+13910,Richfield Mining Company Iron Cap Prospect,opening,0.0,NSO-IRC-1-001,2383,FARIBAULT BROOK,COPPER,1,1,1
+13911,Cheticamp Gold Mining Company Faribault Brook Lead Prospect,opening,0.0,NSO-FAG-1-001,924,FARIBAULT BROOK,LEAD,4,5,5
+13912,Eastern Milling Company Cap Rouge Prospect,opening,5.386,NSO-CAP-1-002,235,CORNEY BROOK,BARITE,1,1,2
+13913,Cumberland Coal Mining Company Colliery,opening,20.031,NSO-CTO-1-125,676,CHIGNECTO,COAL,1,7,23
+13914,Fife & Taylor New Chignecto Colliery,opening,0.0,NSO-JMA-3-111,2613,CHIGNECTO,COAL,3,4,20
+13915,G.N. Field Slope,opening,0.0,NSO-JMA-3-117,2619,CHIGNECTO,COAL,2,4,21
+13916,Great Northern Coal Company Colliery,opening,0.0,NSO-JMA-3-119,2621,CHIGNECTO,COAL,1,4,17
+13917,John McKinnon & Herbert Quinn (1934) Slope,opening,0.0,NSO-JMA-3-112,2614,CHIGNECTO,COAL,4,10,23
+13918,"Maritime Coal, Railway & Power Company Chignecto Colliery",opening,29.129,NSO-CTO-1-127,678,CHIGNECTO,COAL,0,7,24
+13919,"Maritime Coal, Railway & Power Company Chignecto No.3 Slope",opening,33.848,NSO-CTO-1-155,706,CHIGNECTO,COAL,0,2,17
+13920,"Maritime Coal, Railway & Power Company Chignecto No.4 Slope",opening,2.0,NSO-CTO-1-157,708,CHIGNECTO,COAL,2,2,12
+13921,"Maritime Coal, Railway & Power Company Chignecto No.5 Slope",opening,0.0,NSO-CTO-1-159,710,CHIGNECTO,COAL,2,3,11
+13922,Scotia Coal Company Slope,opening,21.196,NSO-JMA-3-122,2624,CHIGNECTO,COAL,1,2,12
+13923,Jones & McKinnon (1916) Slope,opening,0.0,NSO-JMA-3-365,2637,CHIGNECTO,COAL,2,4,22
+13924,Chimney Corner Coal Company Slope,opening,0.0,NSO-SRC-3-021,6528,CHIMNEY CORNER,COAL,2,3,5
+13925,Old Chimney Corner Beach Level,opening,16.282,NSO-SRC-3-012,6523,CHIMNEY CORNER,COAL,1,1,5
+13926,Margaree Steamship Company Chimney Corner Prospect,opening,0.0,NSO-SRC-3-013,6524,CHIMNEY CORNER,COAL,2,2,2
+13927,H.E. Hill Company Clam Harbour Prospect,opening,0.001,NSO-CLH-1-001,276,CLAM HARBOUR,GOLD,1,5,14
+13928,Clyburn Brook H.M. Rogers Franey Prospect,opening,0.0,NSO-CLY-1-002,318,CLYBURN BROOK,GOLD,2,5,6
+13929,Greenwood Coal Mining Company Ltd. Acadia No.6 (Milford Colliery) Slope,opening,9.059,NSO-THO-1-021,7622,COALBURN,COAL,2,4,23
+13930,Greenwood Coal Mining Company Ltd. Coalburn Colliery,opening,11.049,NSO-THO-1-007,7614,COALBURN,COAL,3,4,18
+13931,Merigomish Company George McKay Slope,opening,16.408,NSO-THO-1-018,7619,COALBURN,COAL,1,2,30
+13932,Milford Mining Company Acadia No.4 Colliery,opening,4.002,NSO-THO-3-140,7713,COALBURN,COAL,2,5,21
+13933,Nova Scotia Steel & Coal Company Marsh Mine,opening,5.002,NSO-THO-1-016,7617,COALBURN,COAL,3,4,16
+13934,Pictou Mining Company Marsh Pit,opening,0.0,NSO-THO-1-003,7610,COALBURN,COAL,1,1,22
+13936,Cochrane Hill Ross Mine,opening,0.0,NSO-COC-2-003,355,COCHRANE HILL,GOLD,1,4,14
+13937,Northumberland Mines Ltd. (Novagold Resources Inc.) Cochrane Hill Mine,opening,8.065,NSO-COC-2-007,356,COCHRANE HILL,GOLD,1,5,15
+13938,Novamac Mines & Power Corporation Ltd. Mitchell Mine,opening,6.327,NSO-COC-2-001,353,COCHRANE HILL,GOLD,2,7,15
+13939,Corbett's Gays River No.3 Mine,opening,5.101,NSO-GAR-1-006,1163,COLDSTREAM,GOLD,5,10,25
+13940,Nova Scotia Gold Mining Company McDonald (R.R. McLeod) Gays River Mine,opening,8.065,NSO-GAR-1-019,1176,COLDSTREAM,GOLD,2,10,26
+13941,College Grant Copper Prospect,opening,26.917,NSO-CGC-1-002,250,COLLEGE GRANT,COPPER,0,2,2
+13942,Lake Copper Company Mining Company Ltd. Copper Lake Mine,opening,0.001,NSO-COP-1-001,430,COPPER LAKE (GOSHEN),COPPER,2,5,7
+13943,Colchester Coal & Railway Company Cottam Settlement Mine,opening,0.001,NSO-KPT-5-039,2755,COTTAM SETTLEMENT,COAL,3,4,14
+13944,John D. Betts Cottam Settlement Mine,opening,0.0,NSO-KPT-5-023,2743,COTTAM SETTLEMENT,COAL,2,4,15
+13945,Antigonish Gold Mining Company Country Harbour Mine,opening,0.0,NSO-COH-1-007,374,COUNTRY HARBOUR MINES,GOLD,2,6,35
+13946,Country Harbour Gold Mining Company Prince Belt Mine,opening,0.001,NSO-COH-1-003,370,COUNTRY HARBOUR MINES,GOLD,4,7,31
+13947,Maritime Minerals Limited A.C. Blair (Hayne) Country Harbour Mines Tunnel,opening,0.0,NSO-COH-1-001,368,COUNTRY HARBOUR MINES,GOLD,1,7,28
+13948,Stuart Development Company Country Harbour North Mine,opening,0.001,NSO-COH-1-019,386,COUNTRY HARBOUR MINES,GOLD,2,9,41
+13949,Sydney Gold Mining Company McDonald (Shanahan) Prospect,opening,15.529,NSO-COH-2-047,422,COUNTRY HARBOUR NARROWS,GOLD,2,8,11
+13950,Evangeline Gold Mining & Milling Company (Cow Bay Gold Mining Company) Ltd. Mine,opening,8.605,NSO-COW-5-007,444,COW BAY,GOLD,2,3,5
+13951,Coxheath Copper Mining Company Coxheath Mine,opening,0.001,NSO-CHC-1-002,255,COXHEATH HILLS,COPPER,1,1,6
+13952,Old Provincial Mining Company Hardman Mine,opening,45.137,NSO-COC-1-022,349,CROWS NEST (COCHRANE HILL),GOLD,0,2,12
+13953,Coxheath Copper Mining (Cape Breton Copper) Company Eagle Head Mine,opening,0.0,NSO-EAG-1-001,819,EAGLE HEAD (GABARUS BAY),COPPER,1,1,1
+13954,River Denys Sand & Clay Company Ltd. Diogenes Brook Mine,opening,0.001,NSO-RSC-1-001,6260,DIOGENES (GLEN) BROOK,SILICA SAND,1,3,3
+13955,Dolliver Mountain Mining Company Upper Seal Harbour Mine,opening,0.0,NSO-USH-3-029,7847,DOLLIVER MOUNTAIN (GOLDBORO),GOLD,1,1,20
+13956,Mineral Industries Ltd. Blacksmith Shop Dolliver Mountain Mine,opening,0.0,NSO-USH-3-063,7852,DOLLIVER MOUNTAIN (GOLDBORO),GOLD,2,14,21
+13957,Dominion Coal Company Ltd. #1A Colliery,opening,0.0,NSO-GBA-1-068,1193,DOMINION,COAL,1,3,3
+13958,H. Mitchell Old Bridgeport Colliery,opening,0.0,NSO-GBA-1-287,1232,DOMINION (OLD BRIDGEPORT),COAL,1,1,8
+13959,Dominion Coal Company Ltd. #6 Colliery,opening,0.0,NSO-GBA-1-288,1233,DONKIN,COAL,2,4,7
+13960,Schooner Pond Mining Company Ltd. Slope,opening,0.0,NSO-GBA-1-094,1218,DONKIN (SCHOONER POND),COAL,1,2,10
+13961,Consolidated Mining & Smelting Company of Canada Ltd. Salmon River Prospect,opening,3.607,NSO-SAR-8-041,6328,DUFFERIN MINES,GOLD,1,1,13
+13962,Crown Reserve Gold Mines Ltd. Salmon River Mine,opening,0.001,NSO-SAR-6-039,6325,DUFFERIN MINES,GOLD,2,4,4
+13963,Lake Eagle Gold Mining Company Mine,opening,6.002,NSO-SAR-3-032,6316,DUFFERIN MINES,GOLD,4,6,9
+13964,Eagle Mining Syndicate West Mine,opening,8.488,NSO-SAR-8-042,6329,DUFFERIN MINES,GOLD,1,2,3
+13965,Maple Leaf Gold Mining Company (Bluenose Ventures Syndicate) Salmon River Mine,opening,0.0,NSO-SAR-7-040,6326,DUFFERIN MINES,GOLD,2,2,2
+13966,Montreal-London Gold & Silver Development Company (Dufferin Gold Mining Company) Mine,opening,13.005,NSO-SAR-1-010,6277,DUFFERIN MINES,GOLD,1,10,28
+13967,Alpha Gold Syndicate Lake Catcha Mine,opening,0.001,NSO-LCA-19-164,2962,EAST CHEZZETCOOK (LAKE CATCHA),GOLD,3,7,47
+13968,F.W. Hanright & Co. Lake Catcha Sheba Lead Mine,opening,0.001,NSO-LCA-11-139,2912,EAST CHEZZETCOOK (LAKE CATCHA),GOLD,3,11,71
+13969,J.B. Neily & Company Lake Catcha North Mine,opening,0.0,NSO-LCA-21-159,2976,EAST CHEZZETCOOK (LAKE CATCHA),GOLD,3,3,3
+13970,Lake Catcha Consolidated Mining Company Mine,opening,0.0,NSO-LCA-11-136,2909,EAST CHEZZETCOOK (LAKE CATCHA),GOLD,2,7,65
+13971,A.C. Cogswell Mine,opening,0.0,NSO-LCA-16-018,2948,EAST CHEZZETCOOK (LAKE CATCHA),GOLD,3,9,33
+13972,Lake Catcha Tailings Company East Chezzetcook Mine,opening,0.001,NSO-LCA-9-114,3043,EAST CHEZZETCOOK (LAKE CATCHA),GOLD,3,24,116
+13973,Oxford Gold Mining Company Lake Catcha Mine,opening,0.0,NSO-LCA-3-079,2984,EAST CHEZZETCOOK (LAKE CATCHA),GOLD,5,21,105
+13974,Petpeswick Mining Company Lake Catcha Lake Lead Mine,opening,0.001,NSO-LCA-12-166,2926,EAST CHEZZETCOOK (LAKE CATCHA),GOLD,3,14,96
+13975,Petpeswick Mining Company Coleman Mine,opening,0.0,NSO-LCA-3-079,2984,EAST CHEZZETCOOK (LAKE CATCHA),GOLD,5,21,105
+13976,Dalhousie Copper Mining Company of Nova Scotia Mine,opening,0.0,NSO-DAL-1-001,755,EAST DALHOUSIE,COPPER,1,1,1
+13977,Crane Iron Company (Dominion Iron & Steel Company) Burns Prospect,opening,0.0,NSO-ERI-1-003,918,EAST ERINVILLE,IRON,2,2,2
+13978,Acadia Iron Company East Mines Gory Brook Mine,opening,8.605,NSO-LON-1-106,3265,EAST FOLLY MOUNTAIN,IRON,1,5,13
+13979,Donovan Mining Company (Ecum Secum Gold Fields Ltd.) Malcolm Cameron Mine,opening,8.003,NSO-ECU-1-003,822,ECUM SECUM WEST,GOLD,1,9,15
+13980,Pittsburgh Company Ecum Secum Mine,opening,0.0,NSO-ECU-1-008,827,ECUM SECUM WEST,GOLD,3,9,15
+13981,Westminster Gold Mining Company Gold Ledge Mine,opening,11.184,NSO-ECU-1-002,821,ECUM SECUM WEST,GOLD,1,9,15
+13982,Treasure Island Mining Company Fleet Settlement Mine,opening,0.001,NSO-ECU-3-019,840,ECUM SECUM (FLEET SETTLEMENT),GOLD,1,2,3
+13983,Fenwick Coal Company Colliery,opening,8.249,NSO-CTO-1-173,724,FENWICK,COAL,1,6,13
+13984,St. George No.9 Fenwick Mine,opening,3.607,NSO-CTO-1-166,717,FENWICK,COAL,1,3,12
+13985,Egerton Syndicate 15-Mile Stream Cornish MacLean Mine,opening,0.001,NSO-FMS-9-056,1045,FIFTEEN-MILE STREAM,GOLD,3,27,77
+13986,New Egerton Gold Mining Company 15-Mile Stream East Egerton Mine,opening,0.0,NSO-FMS-9-047,1037,FIFTEEN-MILE STREAM,GOLD,4,22,76
+13987,New Egerton Gold Mining Company 15-Mile Stream Mother Seigel Mine,opening,0.0,NSO-FMS-8-037,1022,FIFTEEN-MILE STREAM,GOLD,3,11,80
+13988,Sherbrooke Company 15-Mile Stream Jackson Lead Mine,opening,0.0,NSO-FMS-7-022,1007,FIFTEEN-MILE STREAM,GOLD,2,8,75
+13989,Bass River of Five Islands Baynes & Soley Mine,opening,0.0,NSO-FIV-1-001,939,FIVE ISLANDS (BASS RIVER OF FIVE ISLANDS),BARITE,2,3,7
+13990,Bras d'Or Coal Company Ltd. #5 (Sunbeam) Slope,opening,0.001,NSO-SYM-1-032,6807,FLORENCE,COAL,1,2,5
+13991,Bras d'Or Coal Company Ltd. Franklin Colliery,opening,0.0,NSO-SYM-1-016,6791,FLORENCE,COAL,1,1,6
+13992,Nova Scotia Steel & Coal Company Sydney #3 (Florence) Colliery,opening,0.0,NSO-SYM-1-012,6787,FLORENCE,COAL,3,3,3
+13993,McConnell Gold Mining Company Forest Hill Salmon River Lead Mine,opening,0.0,NSO-FOR-1-058,1123,FOREST HILL,GOLD,3,9,54
+13994,McConnell Gold Mining Company Forest Hill McPherson (East) Mine,opening,5.001,NSO-FOR-1-070,1135,FOREST HILL,GOLD,2,11,72
+13995,Modstock Gold Mining Company (Nova Rich Gold Mines Ltd.) Forest Hill Office Mine,opening,9.222,NSO-FOR-1-001,1067,FOREST HILL,GOLD,1,13,80
+13996,Modstock Gold Mining Company Forest Hill Salmon River Lead Mine,opening,5.001,NSO-FOR-1-055,1120,FOREST HILL,GOLD,1,11,63
+13997,Modstock Gold Mining Company (Nova Rich Gold Mines Ltd.) Forest Hill Schoolhouse (Strathcona) Mine,opening,5.002,NSO-FOR-1-013,1078,FOREST HILL,GOLD,1,9,69
+13998,Phoenix Gold Mining Company Forest Hill Mine,opening,0.0,NSO-FOR-1-026,1091,FOREST HILL,GOLD,1,4,51
+13999,Seabright Resources Inc. 1900 East Kennedy Belt Prospect,opening,46.5,NSO-FOR-1-061,1126,FOREST HILL,GOLD,0,1,9
+14000,Seabright Resources Inc. Forest Hill (Teasdale) Mine,opening,5.002,NSO-FOR-1-063,1128,FOREST HILL,GOLD,1,12,80
+14001,Otter Lake Gold Mines Ltd. Mile Lake Cameron Mine,opening,9.223,NSO-MIL-1-013,3621,FOREST HILL (CAMERONS LAKE),GOLD,2,6,13
+14002,Mile Lake Mining Louisbourg Property Holdings Cameron Prospect,opening,15.529,NSO-MIL-1-002,3610,FOREST HILL (CAMERONS LAKE),GOLD,1,5,13
+14003,Cape Breton Company Ltd. Old Gardiner Mine,opening,16.397,NSO-GBA-1-060,1185,GARDINER MINES,COAL,1,1,3
+14004,Dominion Coal Company Ltd. #25 Colliery,opening,0.0,NSO-GBA-1-059,1184,GARDINER MINES,COAL,1,1,4
+14005,Dominion Coal Company Ltd. #24 Colliery,opening,0.0,NSO-GBA-1-067,1192,GLACE BAY,COAL,1,3,4
+14006,Glace Bay Mining Company Ltd. Harbour Mine,opening,0.0,NSO-GBA-1-091,1214,GLACE BAY,COAL,2,2,2
+14007,Dominion Coal Company Ltd. #1B & #26 Colliery,opening,24.994,NSO-GBA-1-084,1207,GLACE BAY (BRIDGEPORT),COAL,1,5,5
+14008,Dominion Coal Company Ltd. #8 (International) Colliery,opening,14.314,NSO-GBA-1-081,1205,GLACE BAY (BRIDGEPORT),COAL,1,2,4
+14009,International Coal Company Union Mine,opening,17.113,NSO-GBA-1-080,1204,GLACE BAY (BRIDGEPORT),COAL,1,1,4
+14010,Old French & English 11th Street Level,opening,16.995,NSO-GBA-1-351,1296,GLACE BAY (BURNT HEAD),COAL,1,1,5
+14011,Dominion Coal Company Ltd. #4 (Caledonia) Colliery,opening,15.807,NSO-GBA-1-076,1200,GLACE BAY (CALEDONIA),COAL,1,2,4
+14012,Dominion Coal Company Ltd. #3 Colliery,opening,11.398,NSO-GBA-1-280,1225,GLACE BAY (DOMINION STREET),COAL,2,6,19
+14013,Dominion Coal Company Ltd. #5 East Slope Colliery,opening,0.0,NSO-GBA-1-498,1334,GLACE BAY (MCLEOD'S CROSSING),COAL,2,9,16
+14014,"Dominion Coal Company Ltd. #2, #9 & #20 Colliery",opening,0.001,NSO-GBA-1-088,1211,GLACE BAY (NEW ABERDEEN),COAL,1,2,5
+14015,Dominion Coal Company Ltd. #11 Colliery,opening,27.452,NSO-GBA-1-066,1191,GLACE BAY (PASSCHENDAELE),COAL,0,2,4
+14016,Glace Bay Mining Company Ltd. Sterling Colliery,opening,0.0,NSO-GBA-1-089,1212,GLACE BAY (STERLING),COAL,1,2,2
+14017,Glace Bay Mining Company Ltd. Main Roost Slope,opening,0.0,NSO-GBA-1-353,1298,GLACE BAY (TABLE HEAD),COAL,1,2,10
+14018,Dominion Coal Company Ltd. #7 (Roost Colliery) Colliery,opening,0.001,NSO-GBA-1-093,1217,GLACE BAY (THE HUB),COAL,1,2,7
+14019,Glenbervie Lead Prospect,opening,0.0,NSO-PBB-1-003,5576,GLENBERVIE (PEMBROKE RIVER),LEAD,1,5,5
+14020,Dominion Iron & Steel Company Glencoe Prospect,opening,0.001,NSO-GLR-1-026,1496,GLENCOE,IRON,1,4,15
+14021,D.J. Beaton Prospect,opening,13.156,NSO-GLG-1-004,1467,GLENDALE,GRAPHITE,1,3,4
+14022,Zwickl & McClure St. Mary's River Lead Mine,opening,9.222,NSO-HPG-1-001,2259,GLENELG,LEAD,2,3,3
+14023,Lawlor Brothers Mine,opening,0.0,NSO-GLE-1-006,1459,GLENGARRY VALLEY,COAL,1,1,6
+14024,M.W. Lawlor No.3 Seam Prospect Level,opening,0.001,NSO-GLE-1-004,1457,GLENGARRY VALLEY,COAL,1,1,6
+14025,Boston Richardson (New England) Mining Company Goldboro Mine,opening,0.0,NSO-USH-5-036,7864,GOLD BROOK LAKE (GOLDBORO),GOLD,1,1,12
+14026,Exploration Orex Inc. Goldboro Prospect,opening,10.002,NSO-USH-5-058,7871,GOLD BROOK LAKE (GOLDBORO),GOLD,1,7,11
+14027,Locarno Gold Mines Ltd. Goldboro Mine,opening,0.0,NSO-USH-4-060,7861,GOLD BROOK LAKE (GOLDBORO),GOLD,1,6,9
+14028,New England Mining Company East Gold Brook Mine,opening,0.001,NSO-USH-6-043,7876,GOLD BROOK LAKE (GOLDBORO),GOLD,1,4,7
+14029,Richardson Gold Mining Company Upper Seal Harbour Mine,opening,0.0,NSO-USH-5-038,7866,GOLD BROOK LAKE (GOLDBORO),GOLD,2,7,11
+14030,Consolidated Gold Lake Mining Company Mine,opening,0.0,NSO-SCL-1-003,6446,GOLD LAKE,GOLD,4,7,19
+14031,Abraham Lincoln Gold Mining Company Gold River Mine,opening,7.073,NSO-GRI-6-072,1667,GOLD RIVER,GOLD,1,6,58
+14032,Chester Basin Gold Syndicate Gold River Mine,opening,0.0,NSO-GRI-3-030,1588,GOLD RIVER,GOLD,2,14,58
+14033,Gold River Jumbo Mine,opening,0.0,NSO-GRI-3-015,1573,GOLD RIVER,GOLD,1,6,88
+14034,Gold River Mining Syndicate Ltd. North Star Mine,opening,0.0,NSO-GRI-4-039,1620,GOLD RIVER,GOLD,1,3,32
+14035,Lacey Gold Mining Company Ltd. Gold River Mine,opening,19.855,NSO-GRI-6-073,1668,GOLD RIVER,GOLD,1,2,52
+14036,T.N. Baker North Star Mine,opening,0.001,NSO-GRI-4-040,1621,GOLD RIVER,GOLD,1,5,34
+14037,Uniac Mines & Power Company Ltd. Vermillion Mine,opening,8.605,NSO-GRI-6-065,1660,GOLD RIVER,GOLD,1,10,81
+14038,Chester Basin Gold Syndicate Croft Hill Mine,opening,0.0,NSO-GRI-3-032,1590,GOLD RIVER,GOLD,1,5,57
+14039,Victor Mine,opening,0.0,NSO-GRI-6-068,1663,GOLD RIVER,GOLD,1,6,96
+14040,Gallagher Gold Mining Company Goldboro Mine,opening,0.001,NSO-ISH-5-013,2494,GOLDBORO,GOLD,1,12,44
+14041,Giffin Gold Mines Ltd. (Bluenose Gold Syndicate) Skunk Den Mine,opening,5.001,NSO-ISH-8-045,2547,GOLDBORO,GOLD,1,6,28
+14042,Goldfinch Mining Company (Mineral Industries Ltd.) Isaac's Harbour Mine,opening,22.005,NSO-ISH-3-098,2464,GOLDBORO,GOLD,2,8,39
+14043,Griffin Gold Mining Company Hattie Belt Prospect,opening,0.0,NSO-ISH-10-064,2429,GOLDBORO,GOLD,2,5,22
+14044,S. Sweet & Company South Mulgrave Mine,opening,0.0,NSO-ISH-5-025,2506,GOLDBORO,GOLD,1,8,62
+14045,Stormont Gold Mining Company South Mulgrave Mine,opening,0.0,NSO-ISH-5-002,2489,GOLDBORO,GOLD,1,2,55
+14046,Victoria Gold Mines Ltd. Goldboro Mine,opening,0.0,NSO-ISH-2-006,2456,GOLDBORO,GOLD,1,5,9
+14047,Hurricane Point Gold Mining Company Mine,opening,0.001,NSO-ISH-7-057,2539,GOLDBORO (HURRICANE ISLAND),GOLD,3,5,26
+14048,Beaver Hat Gold Mining Company Ltd. Lower Seal Harbour Mine,opening,14.146,NSO-LSH-1-005,3391,GOLDBORO (SEAL HARBOUR LAKE),GOLD,3,8,17
+14049,Seal Harbour Gold Mines Ltd. Dan Shaft,opening,7.072,NSO-LSH-1-001,3387,GOLDBORO (SEAL HARBOUR LAKE),GOLD,2,5,16
+14050,Bayne and Hayden Goldenville Mine,opening,0.0,NSO-GVI-6-182,1960,GOLDENVILLE,GOLD,2,28,205
+14051,Bluenose Gold Mining Company Springfield Mine,opening,0.0,NSO-GVI-2-118,1859,GOLDENVILLE,GOLD,3,15,67
+14052,Cobourg Mining Company Goldenville Mine,opening,0.0,NSO-GVI-4-132,1889,GOLDENVILLE,GOLD,2,9,103
+14053,Grapevine Mining Company Goldenville Mine,opening,0.0,NSO-GVI-6-178,1956,GOLDENVILLE,GOLD,3,25,206
+14054,Guysborough Mines Limited Stuart Mine,opening,5.832,NSO-GVI-8-268,2098,GOLDENVILLE,GOLD,2,15,240
+14055,Old Zwicker Grapevine #1 Mine,opening,0.001,NSO-GVI-6-168,1946,GOLDENVILLE,GOLD,6,23,197
+14056,Royal Oak Mining Company Gladstone Mine,opening,0.001,NSO-GVI-6-339,2027,GOLDENVILLE,GOLD,3,20,180
+14057,Royal Oak Mining Company Jumbo Lead Mine,opening,0.0,NSO-GVI-7-318,2051,GOLDENVILLE,GOLD,1,15,131
+14058,Sherbrooke Mines and Power Company (Goldenville Gold Mining Co.) Wellington Mine,opening,14.323,NSO-GVI-6-033,1929,GOLDENVILLE,GOLD,1,31,258
+14059,Sutherland Development Company Goldenville Mine,opening,0.001,NSO-GVI-6-192,1970,GOLDENVILLE,GOLD,2,24,192
+14060,Wellington Mining Company Dewar Lead Mine,opening,0.0,NSO-GVI-6-214,1992,GOLDENVILLE,GOLD,5,31,258
+14061,Stellarton Gold Mining Company Wentworth Mine,opening,0.0,NSO-GVI-1-017,1729,GOLDENVILLE,GOLD,1,20,125
+14062,New Glasgow Gold Mining Company Mine,opening,13.897,NSO-GVI-1-048,1741,GOLDENVILLE,GOLD,4,24,206
+14063,Acadia Coal Company Ltd. No.8 Colliery,opening,23.333,NSO-THO-3-036,7682,GREENWOOD,COAL,1,2,11
+14064,Greenwood Coal Mining Company Ltd. No.1 (Muirhead) Slope,opening,9.059,NSO-THO-3-065,7698,GREENWOOD,COAL,2,4,9
+14065,Harrigan Cove Gold Mining Co. Kent Archibald Mine,opening,0.0,NSO-HAC-2-053,2185,HARRIGAN COVE,GOLD,1,10,56
+14066,McMann Brothers Harrigan Cove North Lead Mine,opening,0.001,NSO-HAC-1-001,2152,HARRIGAN COVE,GOLD,3,9,55
+14067,St. Anthony Gold Mining Company (Atlantic Gold Mining Co.) Harrigan Cove Mine,opening,9.059,NSO-HAC-3-028,2194,HARRIGAN COVE,GOLD,1,10,63
+14068,J.H. Stellar's Prendergast Prospect,opening,0.0,NSO-HOD-1-001,2249,HODSON,BARITE,1,2,2
+14069,Indian Path Waddelow Prospect,opening,5.833,NSO-IPW-2-005,2374,INDIAN PATH,GOLD,1,8,19
+14070,Indian Path Tungsten Mines Ltd. Mine,opening,0.0,NSO-IPW-1-009,2367,INDIAN PATH,TUNGSTEN,2,6,13
+14071,A.J. Campbell & Sons No.2 Mine,opening,0.0,NSO-INC-1-016,2308,INVERNESS,COAL,1,3,18
+14072,Angus MacDonald (Beaton No.2) Slope,opening,0.0,NSO-INC-1-051,2343,INVERNESS,COAL,1,1,8
+14073,Broad Cove Coal Company (S.J. Doucet & Sons Ltd. Rosebank No.1) Penn Hussey Mine,opening,56.835,NSO-INC-1-023,2315,INVERNESS,COAL,0,3,15
+14074,Hugh Beaton (Hillside) Level,opening,17.004,NSO-INC-1-030,2322,INVERNESS,COAL,1,3,8
+14075,Inverness Rail & Coal Company No.1 (Margaree Steamship Company Ltd. MacDonald No.3) Colliery,opening,40.319,NSO-INC-1-001,2293,INVERNESS,COAL,0,3,5
+14076,Inverness Rail & Coal Company No.2 (Margaree Steamship Company No.1) Colliery,opening,22.808,NSO-INC-1-022,2314,INVERNESS,COAL,1,3,8
+14077,Inverness Rail & Coal Company No.4 (A.J. Campbell & Sons No.1) Colliery,opening,0.0,NSO-INC-1-002,2294,INVERNESS,COAL,3,4,9
+14078,Joe D. MacIsaac Main Slope,opening,42.728,NSO-INC-1-035,2327,INVERNESS,COAL,0,2,10
+14079,Margaree Steamship Company Ltd. MacDonald No.2 (North End) Slope,opening,0.0,NSO-INC-1-004,2296,INVERNESS,COAL,1,1,13
+14080,Ron Delaney Slope,opening,0.0,NSO-INC-1-005,2297,INVERNESS,COAL,1,4,12
+14081,S.J. Doucet & Sons Ltd. Rosebank No.1 Colliery,opening,58.867,NSO-INC-1-039,2331,INVERNESS,COAL,0,4,12
+14082,Inverness No.5 (Margaree Steamship Company MacDonald No.5 (William Cameron)) Colliery,opening,0.001,NSO-INC-1-019,2311,INVERNESS (INVERSIDE),COAL,1,3,20
+14083,"Inverness Rail & Coal Company No.3 (Inverness No.1 East, No. 3 Level) Colliery",opening,0.0,NSO-INC-1-055,2347,INVERNESS (INVERSIDE),COAL,1,5,16
+14084,John A. McLellan & Sons Main Slope,opening,5.658,NSO-INC-1-025,2317,INVERNESS (INVERSIDE),COAL,1,2,13
+14085,S.J. Doucet & Sons Ltd. Rosebank No.2 Colliery,opening,16.404,NSO-INC-1-042,2334,INVERNESS (INVERSIDE),COAL,1,5,16
+14086,S.J. Doucet & Sons Ltd. Rosebank No.3 Colliery,opening,0.0,NSO-INC-1-006,2298,INVERNESS (INVERSIDE),COAL,2,4,19
+14087,S.J. Doucet & Sons Ltd. Rosebank No.5 Colliery,opening,0.0,NSO-INC-1-012,2304,INVERNESS (INVERSIDE),COAL,1,5,21
+14088,S.J. Doucet & Sons Rosebank No.2 Eastern 'Steep' Slope,opening,12.168,NSO-INC-1-053,2345,INVERNESS (INVERSIDE),COAL,1,6,16
+14089,R. Drummond Iron Brook Prospect,opening,186.802,NSO-WIR-1-001,8544,IRON MINES (WHYCOCOMAGH),IRON,0,0,3
+14090,Dominion Iron & Steel Company Ingraham Ironville Mine,opening,7.071,NSO-IRO-1-004,2391,IRONVILLE,IRON,1,5,15
+14091,Isaac's Harbour North Star Decline,opening,63.025,NSO-ISH-1-089,2410,ISAACS HARBOUR (WESTERN SHORE),GOLD,0,6,23
+14092,Betts Brothers Silver Leaf Slope,opening,0.0,NSO-RIV-1-019,6035,JOGGINS,COAL,1,4,21
+14093,Canadian Coal Company Fundy No.6 Slope,opening,0.001,NSO-RIV-1-006,6023,JOGGINS,COAL,3,4,19
+14094,Emmerson Coal Company Fundy No.5 (Green Crow) Colliery,opening,0.0,NSO-RIV-1-009,6026,JOGGINS,COAL,3,3,14
+14095,Fundy Coal Company No.1 Colliery,opening,0.0,NSO-RIV-1-187,6053,JOGGINS,COAL,2,2,17
+14096,General Mining Association Fundy Seam Level,opening,0.0,NSO-RIV-1-001,6018,JOGGINS,COAL,1,1,6
+14097,General Mining Association Joggins Main Seam Level,opening,7.002,NSO-RIV-1-227,6065,JOGGINS,COAL,1,1,7
+14098,Hillcrest Mining Company Colliery,opening,0.0,NSO-RIV-1-196,6062,JOGGINS,COAL,2,2,16
+14099,Joggins Coal Company Ltd. Bayview No.8 (Green Crow) Colliery,opening,23.436,NSO-RIV-1-008,6025,JOGGINS,COAL,1,2,9
+14100,Joggins Coal Mining Association No.1 Slope,opening,3.0,NSO-RIV-1-012,6029,JOGGINS,COAL,2,6,11
+14101,Joggins Coal Mining Association No.2 Slope,opening,17.809,NSO-RIV-1-016,6032,JOGGINS,COAL,1,6,27
+14102,Joggins Coal Mining Association No.3 Slope,opening,0.0,NSO-RIV-1-023,6039,JOGGINS,COAL,1,3,34
+14103,Joggins Coal Mining Company Cumberland Slope,opening,0.0,NSO-RIV-1-004,6021,JOGGINS,COAL,2,3,12
+14104,"Maritime Coal, Railway & Power Company Casey Slope",opening,16.035,NSO-RIV-1-014,6031,JOGGINS,COAL,2,8,22
+14105,"Maritime Coal, Railway & Power Company Joggins No.7 Colliery",opening,12.209,NSO-RIV-1-011,6028,JOGGINS,COAL,2,4,10
+14106,"Maritime Coal, Railway & Power Company Spud Slope",opening,6.084,NSO-RIV-1-013,6030,JOGGINS,COAL,1,3,17
+14107,National Coal Company Slope,opening,0.0,NSO-RIV-1-057,6048,JOGGINS,COAL,2,5,19
+14108,Shore Coal Company Seashore Slope,opening,21.546,NSO-RIV-1-003,6020,JOGGINS,COAL,1,2,9
+14109,Trestle Brook Coal Company Slope,opening,0.0,NSO-RIV-1-007,6024,JOGGINS,COAL,3,4,22
+14110,Atlantic Coal Company (Barnes) Jubilee No.2 Slope,opening,0.0,NSO-JMA-1-088,2571,JUBILEE,COAL,1,3,14
+14111,Bayside Coal Company Jubilee No.1 Slope,opening,0.0,NSO-JMA-1-086,2569,JUBILEE,COAL,2,4,14
+14112,Carter Coal Company No.1 Slope,opening,11.404,NSO-JMA-1-092 NSO-JMA-1-245,2575 2584,JUBILEE,COAL,2,3,10
+14113,John Rector Slope,opening,0.001,NSO-JMA-1-083,2566,JUBILEE,COAL,2,3,17
+14114,"Maritime Coal, Railway & Power Company Black Diamond Slope",opening,0.0,NSO-JMA-1-093,2576,JUBILEE,COAL,1,2,8
+14115,New Jubilee Coal Company (Shaw) Slope,opening,0.0,NSO-JMA-1-089,2572,JUBILEE,COAL,2,2,17
+14116,Phoenix Coal Company Carter No.2 Slope,opening,6.71,NSO-JMA-1-084,2567,JUBILEE,COAL,2,3,11
+14117,William Taylor Jubilee No.1 Main Slope,opening,0.001,NSO-JMA-1-082,2565,JUBILEE,COAL,2,4,12
+14118,American Smelting & Refining (Bower Mining) Company Snare Lake Prospect,opening,0.0,NSO-SNA-1-001,6495,KEMPT SNARE LAKE,LEAD,1,1,1
+14119,Colchester Coal Mines Limited (Elite Anthracite Coal Company) Kemptown No.3 Slope,opening,0.0,NSO-KPT-1-003,2722,KEMPTOWN,COAL,1,5,9
+14120,"Nova Scotia Coal, Iron & Railway Company Kemptown No.1 Mine",opening,22.481,NSO-KPT-1-002,2721,KEMPTOWN,COAL,1,3,9
+14121,Bower & Miller Gold Mining Company Kemptville Mine,opening,5.383,NSO-KEM-2-037,2679,KEMPTVILLE,GOLD,4,4,30
+14122,Bower Mining Co. Ltd. No.2 Desaulnier Mine,opening,0.001,NSO-KEM-1-017,2652,KEMPTVILLE,GOLD,2,14,19
+14123,Cowan Gold Mining Company Kemptville Mine,opening,0.001,NSO-KEM-2-009,2665,KEMPTVILLE,GOLD,4,7,31
+14124,Kempt Gold Mining Company Kemptville Mine,opening,3.161,NSO-KEM-1-020,2655,KEMPTVILLE,GOLD,4,15,21
+14125,Yarmouth Development & Mining Company Kemptville Mine,opening,0.0,NSO-KEM-2-024,2668,KEMPTVILLE,GOLD,2,4,28
+14126,G.A. Cameron Mine,opening,0.0,NSO-KIL-3-020,2711,BLACK DUCK LAKE,GOLD,2,10,25
+14127,G.W. Stuart & Associates Caisson Mine,opening,0.0,NSO-KIL-2-003,2703,BLACK DUCK LAKE,GOLD,2,4,25
+14128,Killag Sweet Gold Mines Inc. Mine,opening,3.607,NSO-KIL-3-010,2710,BLACK DUCK LAKE,GOLD,1,2,19
+14129,Old Provincial Mining Company (Killag Gold Mines Ltd.) Mine,opening,0.0,NSO-KIL-3-004,2704,BLACK DUCK LAKE,GOLD,4,8,25
+14130,Sheet Harbour Gold Mining Company Little Klondyke (Robert Hall) Mine,opening,35.028,NSO-KIL-1-021,2698,BLACK DUCK LAKE,GOLD,0,3,26
+14131,Ainslie Mining & Milling Company (Flour-Bar Mines Ltd.) T.E. Campbell Mine,opening,0.0,NSO-LAB-4-006,2762,EAST SIDE LAKE AINSLIE,BARITE,1,2,11
+14132,Ainslie Mining & Milling Company (Barytes Ltd.) MacMillan Mine,opening,0.0,NSO-LAB-6-015,2771,EAST SIDE LAKE AINSLIE,BARITE,1,2,11
+14133,Henderson & Potts Lower Johnson Mine,opening,0.001,NSO-LAB-2-003,2759,EAST SIDE LAKE AINSLIE,BARITE,3,3,5
+14134,Gairlock Mining Company D.J. MacDougall Mine,opening,0.0,NSO-LAB-5-009,2765,EAST SIDE LAKE AINSLIE,BARITE,4,7,11
+14135,Barytes Ltd. J.A. MacDougall East Lake Ainslie Mine,opening,0.0,NSO-LAB-1-001,2757,EAST SIDE LAKE AINSLIE,BARITE,1,1,5
+14136,North American Mining & Chemical Corporation Ltd. MacKay (Evans) Mine,opening,0.0,NSO-TRF-1-001,7808,TROUT BROOK (LAKE AINSLIE),FLUORITE,1,3,3
+14137,Prasac Ltd. Lake Charlotte No.4 (Ellsin Decline) Mine,opening,7.619,NSO-LCH-1-002,3059,LAKE CHARLOTTE,GOLD,1,2,3
+14138,Prasac Ltd. Lake Charlotte No.32 Adit,opening,11.185,NSO-LCH-1-001,3058,LAKE CHARLOTTE,TUNGSTEN,1,1,1
+14139,General Mining Association Old Lingan Colliery,opening,12.038,NSO-NWA-1-266,5005,LINGAN,COAL,2,3,6
+14140,Nova Scotia Steel & Coal Company Sydney #4 (Scotia) Colliery,opening,0.001,NSO-SYM-1-013,6788,TORONTO ROAD,COAL,2,5,6
+14141,Maple Leaf Mining & Development Company Jubilee (Gilmac) Prospect,opening,0.0,NSO-JUB-1-002,2641,LITTLE NARROWS,LEAD,2,2,2
+14142,Nova Scotia Steel & Coal Company Sydney #7 (Alexander) Colliery,opening,0.0,NSO-SYM-1-175,6834,LITTLE POND,COAL,2,3,3
+14143,Old Sydney Collieries Ltd. Lloyd Cove #7 Mine,opening,0.0,NSO-SYM-1-001,6776,LITTLE POND,COAL,1,3,21
+14144,Canadian Consolidated Coal Company Richmond County Colliery,opening,6.326,NSO-IHC-2-009,2283,LITTLE RIVER RESERVOIR,COAL,1,1,8
+14145,Richmond Coal Mines Ltd. Little River Shaft,opening,19.239,NSO-IHC-2-002,2279,LITTLE RIVER RESERVOIR,COAL,2,5,8
+14146,Lochaber Gold Mining Company Prospect,opening,0.0,NSO-LOC-1-002,3225,LOCHABER MINES,GOLD,3,5,10
+14147,Londonderry Iron and Mining Company Old Mountain No.3 Level,opening,0.001,NSO-LON-2-005,3274,LONDONDERRY,IRON,1,4,23
+14148,Londonderry Iron and Mining Company Cook's Brook South Levels,opening,0.0,NSO-LON-3-025,3298,LONDONDERRY,IRON,2,2,15
+14149,Londonderry Iron and Mining Company Old Mountain No.1 Level,opening,0.0,NSO-LON-2-006,3275,LONDONDERRY,IRON,1,2,23
+14150,Steel Company of Canada Jamme Shaft,opening,0.0,NSO-LON-4-053,3311,LONDONDERRY,IRON,1,5,23
+14151,Steel Company of Canada West Mines Dufferin Shaft,opening,0.001,NSO-LON-4-058,3316,LONDONDERRY,IRON,2,4,22
+14152,Steel Company of Canada West Mines Farnan Shaft,opening,3.164,NSO-LON-4-135,3368,LONDONDERRY,IRON,1,2,17
+14153,Steel Company of Canada West Mines Lear Shaft,opening,0.0,NSO-LON-4-060,3318,LONDONDERRY,IRON,1,5,27
+14154,Steel Company of Canada West Mines No.2 Level,opening,0.0,NSO-LON-4-066,3323,LONDONDERRY,IRON,1,5,29
+14155,Steel Company of Canada West Mines No.6 Martin's Brook Level,opening,22.212,NSO-LON-4-050,3308,LONDONDERRY,IRON,1,2,17
+14156,Steel Company of Canada West Mines Cumberland Brook Mine,opening,0.0,NSO-LON-4-064,3321,LONDONDERRY,IRON,1,5,29
+14157,Londonderry Iron and Mining Company Cook's Brook North Levels,opening,4.244,NSO-LON-3-031,3303,LONDONDERRY,IRON,4,6,16
+14158,Derry Mine (Brooking Prospect),opening,0.0,NSO-LON-2-072,3292,LONDONDERRY,IRON,1,1,1
+14159,Acadia Iron Company East Mines Weatherbee Brook Mine,opening,1.415,NSO-LON-1-111,3270,EAST FOLLY MOUNTAIN,IRON,1,2,18
+14160,Wallace River Copper Mining Company East Slope,opening,0.0,NSO-FLE-2-004,949,LOWER WENTWORTH,COPPER,1,1,2
+14161,Copper Crown Mining Company Betts (Chisholm) Mine,opening,0.0,NSO-FLE-1-001,946,LOWER WENTWORTH (FLEMING BROOK),COPPER,1,1,2
+14162,Franz Tiefengraber Tijer Mine,opening,0.0,NSO-MAB-1-010,3481,MABOU MINES,COAL,1,5,20
+14163,Mabou & Gulf Coal Company Mabou Mines Colliery,opening,7.617,NSO-MAB-1-008,3479,MABOU MINES,COAL,2,7,20
+14164,Margaree Steamship Company Ltd. W.N. MacDonald Slope,opening,19.005,NSO-MAB-1-002,3473,MABOU MINES,COAL,1,8,20
+14165,Eastern Coal Company Ltd. Slope,opening,0.0,NSO-JMA-2-257,2611,MACCAN,COAL,1,2,3
+14166,Elvin Long & Company Lawson No.2 Slope,opening,18.005,NSO-JMA-2-100,2594,MACCAN,COAL,1,3,10
+14167,Elvin Long & Company No.1 Slope,opening,33.25,NSO-JMA-2-104,2598,MACCAN,COAL,0,2,14
+14168,J.H. Legere Lawson No.5 Slope,opening,29.008,NSO-JMA-2-105,2599,MACCAN,COAL,0,2,10
+14169,J.T. Smith Slope,opening,50.234,NSO-JMA-2-107,2601,MACCAN,COAL,0,2,3
+14170,John D. Betts Lawson No.3 Slope,opening,45.904,NSO-JMA-2-246,2603,MACCAN,COAL,0,2,7
+14171,Lawson Coal Company Main Slope,opening,31.774,NSO-JMA-2-099,2593,MACCAN,COAL,0,2,14
+14173,Munroe-McLellan Decline,opening,0.0,NSO-EMM-1-001,860,MANGANESE MINES,MANGANESE,1,2,2
+14174,Finlayson Maple Brook Level,opening,0.0,NSO-MBC-1-001,3518,MAPLE BROOK (RIVER DENYS),COAL,1,1,1
+14175,Coastal Coal Company Mine,opening,2.236,NSO-SYM-2-231,7084,MCCREADYVILLE,COAL,3,5,22
+14176,Cape Breton Metals Ltd. Meat Cove Decline,opening,0.0,NSO-MEA-1-001,3581,MEAT COVE,ZINC,1,1,1
+14177,Boularderie Coal Company Mill Creek Slope,opening,0.0,NSO-SYM-2-427,7119,MILL CREEK,COAL,1,4,6
+14178,Gold Eagle Mining Company Mine,opening,4.123,NSO-MVI-1-001,4881,MILL VILLAGE,GOLD,1,5,17
+14179,K-V Mines (Beacon Gold Mines Ltd.) Main (Thompson) Mine,opening,0.0,NSO-MVI-2-011,4895,MILL VILLAGE,GOLD,1,6,19
+14180,Evangeline Gold Mines Limited Sweet Mine,opening,0.0,NSO-MLA-2-001,3645,MILLER LAKE (FLEET SETTLEMENT),GOLD,1,2,8
+14181,Gold Syndicate Limited Naugler (New) Mine,opening,6.327,NSO-MLA-5-018,3663,MILLER LAKE (FLEET SETTLEMENT),GOLD,3,14,29
+14182,Liscomb Falls Gold Mining Company Mine,opening,0.001,NSO-MLA-6-025,3686,MILLER LAKE (FLEET SETTLEMENT),GOLD,3,6,15
+14183,Lonecloud Gold Mines Limited White Lead Prospect,opening,22.811,NSO-MLA-5-021,3666,MILLER LAKE (FLEET SETTLEMENT),GOLD,1,4,30
+14184,Miller Lake Gold Mining Company Boak Prospect,opening,0.001,NSO-MLA-1-002,3641,MILLER LAKE (FLEET SETTLEMENT),GOLD,1,2,7
+14185,Miller Lake Gold Mining Company Lonecloud Prospect,opening,0.0,NSO-MLA-5-007,3655,MILLER LAKE (FLEET SETTLEMENT),GOLD,2,5,29
+14186,Shanghai Gold Mining Company Mine,opening,0.0,NSO-LAW-6-035,2852,MINEVILLE,GOLD,8,16,38
+14187,North Anna Gold Company (McMillan & Gladwin) Gammon Lake Discovery Prospect,opening,18.795,NSO-LAW-1-004,2782,MINEVILLE,GOLD,2,2,5
+14188,Westminster Gold Mining Company Nickie Lead Mine,opening,7.214,NSO-LAW-16-076,2811,MINEVILLE,GOLD,6,12,33
+14189,Crooks Belt Mine,opening,3.163,NSO-LAW-12-066,2793,MINEVILLE,GOLD,3,7,30
+14190,Caledonia Mining Company Molega Mine,opening,8.001,NSO-MOL-8-176,4088,MOLEGA,GOLD,1,11,77
+14191,Frank V. Kempton (Stewart & Spidell) Taul Lead Mine,opening,3.606,NSO-MOL-3-212,3951,MOLEGA,GOLD,5,36,95
+14192,Malaga Mining Company Chester Mill (Richland Gold Mines Ltd.) Mine,opening,10.199,NSO-MOL-1-040,3843,MOLEGA,GOLD,4,16,69
+14193,Markland Mining Company (Boston Gold Mining Company) East Ballou Mine,opening,15.526,NSO-MOL-5-139,3989,MOLEGA,GOLD,1,8,82
+14194,Minneapolis and Molega Mining Company Mine,opening,5.386,NSO-MOL-7-168,4044,MOLEGA,GOLD,4,14,60
+14195,Parker and Douglas Company Big Ballou Mine,opening,9.056,NSO-MOL-4-130,3972,MOLEGA,GOLD,2,20,109
+14196,"Ponhook Mining Company (Malaga Mining Company, Porcupine North Star Gold Mines Ltd.) Middle Rabbit P",opening,5.001,NSO-MOL-2-068,3885,MOLEGA,GOLD,3,20,92
+14197,Queens Mines Ltd. (Parker and Douglas Company) Twin Lead Prospect,opening,5.001,NSO-MOL-3-093,3927,MOLEGA,GOLD,5,43,103
+14198,Bluenose Gold Mining Company Montague Mine,opening,6.406,NSO-MON-12-047,4169,MONTAGUE,GOLD,4,16,113
+14199,Golden Group Mining Company Annand (New Albion) Mine,opening,9.223,NSO-MON-12-050,4172,MONTAGUE,GOLD,2,17,89
+14200,Golden Group Mining Company Belt Lead McAskill's Mine,opening,0.0,NSO-MON-14-201,4226,MONTAGUE,GOLD,3,17,188
+14201,Loon Brook Gold Mining (Clark Gold Mines Corp.) Company Old Skerry Mine,opening,7.814,NSO-MON-4-130,4361,MONTAGUE,GOLD,3,17,161
+14202,Montague Gold Mines Ltd. Lawson (Old Albion) Mine,opening,4.473,NSO-MON-14-192,4217,MONTAGUE,GOLD,6,17,191
+14203,Montague Gold Mines Ltd. Mine,opening,6.085,NSO-MON-4-006,4353,MONTAGUE,GOLD,2,17,162
+14204,R.G. Leckie & Company St. Patrick Prospect,opening,15.302,NSO-MON-4-007,4354,MONTAGUE,GOLD,2,17,157
+14205,Rose Gold Mining Company East Montague Mines Prospect,opening,0.0,NSO-MON-10-067,4143,MONTAGUE,GOLD,3,15,67
+14206,Salisbury Gold Mining Company Mine,opening,10.004,NSO-MON-7-034,4453,MONTAGUE,GOLD,2,10,130
+14207,Union Gold Mining Company West Mine,opening,2.83,NSO-MON-14-195,4220,MONTAGUE,GOLD,7,18,188
+14208,Symonds Kaye Mine,opening,24.051,NSO-MON-3-242,4342,MONTAGUE,GOLD,1,28,115
+14209,Golden Group Mining Company Nugget Mine,opening,1.415,NSO-MON-13-184,4199,MONTAGUE,GOLD,3,31,171
+14210,Maritime Gold Mines Ltd. Burrows Prospect,opening,13.006,NSO-MRI-1-138,4516,MOOSE RIVER MINES,ARSENIC,1,5,117
+14211,Scheelite Mines Ltd. Stillwater Mine,opening,5.002,NSO-MRT-1-015,4645,MOOSE RIVER (SHEA LAKE),TUNGSTEN,3,9,23
+14212,Cole's Comstock Lead Mine,opening,0.0,NSO-MRI-2-109,4592,MOOSE RIVER MINES,GOLD,5,21,141
+14213,Seabright Exploration Inc. Touquoy Open Pit,opening,10.821,NSO-MRI-2-047,4532,MOOSE RIVER MINES,GOLD,4,30,142
+14214,Consolidated Mines of Canada Ltd. Moose River Roothog Mine,opening,0.0,NSO-MRI-1-033,4510,MOOSE RIVER MINES,GOLD,3,9,142
+14215,Damos Touqouy Alex Taylor Lead Mine,opening,0.0,NSO-MRI-1-012,4489,MOOSE RIVER MINES,GOLD,4,17,135
+14216,G & K Gold Mining Company Magill Mine,opening,0.0,NSO-MRI-1-017,4494,MOOSE RIVER MINES,GOLD,2,30,142
+14217,Moose River Gold Mining Company North Sutherland Lead Mine,opening,0.0,NSO-MRI-2-123,4606,MOOSE RIVER MINES,GOLD,1,21,141
+14218,Moose River Gold Mining Company Taylor's Big North Lead Prospect,opening,0.001,NSO-MRI-2-073,4556,MOOSE RIVER MINES,GOLD,2,28,142
+14219,Touquoy Gold Mining Company Kaulbach Shaft,opening,0.001,NSO-MRI-1-007,4484,MOOSE RIVER MINES,GOLD,2,21,138
+14220,Moose River Gold Mining Company Little North Lead Shaft,opening,7.074,NSO-MRI-2-133,4616,MOOSE RIVER MINES,GOLD,5,38,142
+14221,Higgins & Lawlor Moose River Mines Prospect,opening,0.0,NSO-MRI-3-139,4621,MOOSE RIVER MINES WEST,GOLD,2,5,11
+14222,Moose River Gold Mines Ltd. (Dr. Sutherland) Prospect,opening,12.535,NSO-MRI-3-146,4628,MOOSE RIVER MINES WEST,GOLD,1,5,11
+14223,Seabright Exploration Inc. Higgins & Lawlor Moose River Decline,opening,6.405,NSO-MRI-3-141,4623,MOOSE RIVER MINES WEST,GOLD,2,3,11
+14224,Boston & Goldenville Gold Mining Company Hamilton (Main) Mine,opening,0.0,NSO-MHD-1-003,3591,MOOSEHEAD (SHIERS POINT),GOLD,1,5,17
+14225,Arlington Gold Mining Company Mine,opening,0.001,NSO-MLD-8-007,3797,MOOSELAND,GOLD,3,3,67
+14226,Beneficiary Gold Mining Company Furnace Lead Mine,opening,0.0,NSO-MLD-7-002,3732,MOOSELAND,GOLD,3,38,94
+14227,Hecla Mining Company of Canada Ltd. Mooseland Mine,opening,0.0,NSO-MLD-6-092,3727,MOOSELAND,GOLD,1,1,96
+14228,Mooseland Fraser Prospect,opening,0.0,NSO-MLD-7-049,3759,MOOSELAND,GOLD,4,43,97
+14229,Mooseland Gold Mining Company Stemshorn Mine,opening,0.0,NSO-MLD-6-023,3726,MOOSELAND,GOLD,1,5,91
+14230,Mooseland Mining Syndicate Big South Lead Prospect,opening,0.0,NSO-MLD-10-102,3710,MOOSELAND,GOLD,3,4,73
+14231,Wallace Jackson Anna Lead Prospect,opening,0.0,NSO-MLD-8-001,3796,MOOSELAND,GOLD,3,3,64
+14232,Azure Resources Corporation Mooseland Decline,opening,4.474,NSO-MLD-6-119,3728,MOOSELAND,GOLD,1,32,98
+14233,Humber Gold Mining Company Shaft,opening,0.0,NSO-MLD-7-029,3739,MOOSELAND,GOLD,4,38,98
+14234,T.D. Archibald & Company #4 Pit,opening,0.001,NSO-PMO-1-101,5644,MORIEN JUNCTION,COAL,1,1,1
+14235,Beaver Coal Company Ltd. Colliery,opening,10.768,NSO-PMO-1-118,5661,MORRISON ROAD,COAL,2,4,5
+14236,Isle Royal Coal Company Silver Lake Slope,opening,0.0,NSO-PMO-1-119,5662,MORRISON ROAD (MACDONALD LAKE),COAL,2,2,2
+14237,F.J. Hogan I.X.L  (W.P.C. Inglis) Burnt Mine,opening,0.0,NSO-MUN-8-199,4840,MOUNT UNIACKE,GOLD,1,5,29
+14238,John Dunbrack Mine,opening,0.001,NSO-MUN-9-197,4869,MOUNT UNIACKE,GOLD,3,9,35
+14239,Montreal Mining Association (Mount Uniacke Company) Mine,opening,0.001,NSO-MUN-12-157,4701,MOUNT UNIACKE,GOLD,2,13,111
+14240,National Mining Company Prince of Wales Mine,opening,5.833,NSO-MUN-15-012,4713,MOUNT UNIACKE,GOLD,3,10,57
+14241,Orleans Mines Ltd. Contract Lead Mine,opening,0.001,NSO-MUN-1-069,4688,MOUNT UNIACKE,GOLD,5,38,119
+14242,Phoenix Land & Development Company Mount Uniacke Mine,opening,0.0,NSO-MUN-5-114,4818,MOUNT UNIACKE,GOLD,2,8,126
+14243,Queens Mines Ltd. Old Queen Shaft Mine,opening,6.405,NSO-MUN-15-018,4719,MOUNT UNIACKE,GOLD,2,14,46
+14244,The Montreal Company Contract Lead East Mine,opening,1.001,NSO-MUN-1-062,4681,MOUNT UNIACKE,GOLD,2,22,123
+14245,West Lake Development Company Mount Uniacke Mine,opening,5.101,NSO-MUN-16-025,4743,MOUNT UNIACKE,GOLD,7,17,43
+14247,Anglo Coal Company Ltd. #1 Colliery,opening,0.001,NSO-NEC-1-006,4920,NEW CAMPBELLTON,COAL,3,5,9
+14248,Anglo Coal Company Ltd. #2 Slope,opening,0.001,NSO-NEC-1-002,4916,NEW CAMPBELLTON,COAL,1,2,7
+14249,Anglo Coal Company Ltd. #3 Slope,opening,0.0,NSO-NEC-1-005,4919,NEW CAMPBELLTON,COAL,2,6,9
+14250,C.J. Campbell New Campbellton Level,opening,26.075,NSO-NEC-1-004,4918,NEW CAMPBELLTON,COAL,0,1,8
+14251,Acadia Coal Company Ltd. Linacy No.5 Slope,opening,0.0,NSO-STE-2-087,6692,NEW GLASGOW,COAL,2,3,21
+14252,"Crown Coal, Brick & Pottery Company Slope",opening,0.001,NSO-STE-2-073,6678,NEW GLASGOW,COAL,1,2,4
+14253,Linacy Coal Company Hughes Slope,opening,0.0,NSO-STE-2-081,6686,NEW GLASGOW,COAL,2,10,21
+14255,Montreal & New Glasgow Coal Mining Company Haliburton Shaft,opening,0.0,NSO-STE-3-092,6704,NEW GLASGOW (RIVERVIEW),COAL,1,1,1
+14256,Copper Crown Mining Company New Lairg (Landsdowne) Mine,opening,0.0,NSO-LCU-1-001,3064,NEW LAIRG,COPPER,1,2,4
+14257,New Ross Manganese Company Dr. Cain Mine,opening,0.0,NSO-NRG-1-003,4941,NEW ROSS,MANGANESE,1,1,6
+14258,Consolidated Manganese Company G.H. Riddle Mine,opening,0.0,NSO-NRG-1-001,4939,NEW ROSS,MANGANESE,1,1,4
+14259,Marpic Explorations Ltd. New Ross Mine,opening,5.387,NSO-NRG-1-004,4942,NEW ROSS,MANGANESE,1,1,7
+14260,Nova Scotia Manganese Company Dean & Chapter Mine,opening,9.222,NSO-NRG-3-006,4949,NEW ROSS (DEAN AND CHAPTER LAKE),MANGANESE,1,4,7
+14261,Nova Scotia Molybdenum Company Walker Prospect,opening,0.0,NSO-NRM-1-001,4958,NEW RUSSELL,MOLYBDENUM,1,1,1
+14262,Cape Breton Development Corporation Princess Mine New Victoria Auxiliary Air Shaft,opening,0.001,NSO-SYM-1-415,6918,NEW VICTORIA,COAL,1,2,3
+14263,Dominion Coal Company Ltd. #17 Colliery,opening,0.0,NSO-NWA-1-249,4990,NEW VICTORIA,COAL,5,5,6
+14264,Dominion Coal Company Ltd. #18 Colliery,opening,0.0,NSO-NWA-1-056,4973,NEW VICTORIA,COAL,2,4,5
+14265,Cape Breton Development Corporation Lingan Colliery,opening,0.0,NSO-NWA-1-752,5057,NEW WATERFORD,COAL,1,3,6
+14266,Cape Breton Development Corporation Phalen Colliery,opening,0.0,NSO-NWA-1-750,5055,NEW WATERFORD,COAL,1,2,3
+14267,Dominion Coal Company Ltd. #12 Colliery,opening,0.0,NSO-NWA-1-050,4967,NEW WATERFORD,COAL,2,5,6
+14268,Dominion Coal Company Ltd. #14 Colliery,opening,0.0,NSO-NWA-1-051,4968,NEW WATERFORD,COAL,2,5,8
+14269,Dominion Coal Company Ltd. #15 Colliery,opening,0.0,NSO-NWA-1-265,5004,NEW WATERFORD,COAL,2,3,8
+14270,Dominion Coal Company Ltd. #16 Colliery,opening,0.0,NSO-NWA-1-268,5007,NEW WATERFORD,COAL,2,5,7
+14271,General Mining Association Barrachois Slope,opening,0.0,NSO-NWA-1-449,5024,NEW WATERFORD,COAL,1,2,2
+14272,Brookfield Gold Mining Company Libbey (McGuire) Mine,opening,0.0,NSO-BRO-3-046,205,NORTH BROOKFIELD,GOLD,2,9,33
+14273,King Fissure Gold Mines Ltd. North Brookfield Mine,opening,15.266,NSO-BRO-2-003,167,NORTH BROOKFIELD,GOLD,2,8,11
+14274,North Brookfield Mining Company (Philadelphia Gold Mining Company) East Mine,opening,10.001,NSO-BRO-4-048,209,NORTH BROOKFIELD,GOLD,2,4,14
+14275,Ophir Gold Mining Company Bonanza (Golden Well) Prospect,opening,11.315,NSO-BRO-2-004,168,NORTH BROOKFIELD,GOLD,1,1,14
+14276,Philadelphia Gold Mining Company Nelson Lead Prospect,opening,19.419,NSO-BRO-1-012,161,NORTH BROOKFIELD,GOLD,1,3,32
+14277,United Gold Fields of Nova Scotia King Fissure Mine,opening,14.424,NSO-BRO-2-002,166,NORTH BROOKFIELD,GOLD,3,8,10
+14278,Feuchtwanger Mine,opening,0.0,NSO-CMN-5-017,340,WALTON (PEMBROKE),MANGANESE,4,7,13
+14279,Chignecto Development Company Rambutte Slope,opening,0.0,NSO-CTO-2-179,731,LITTLE FORKS (NORTH SPRINGHILL),COAL,3,4,5
+14280,New Dominion Coal Company Ladysmith Mine,opening,15.005,NSO-CTO-2-275,741,LITTLE FORKS (NORTH SPRINGHILL),COAL,1,5,5
+14281,North Springhill Mining Company Ltd. Slope,opening,0.0,NSO-CTO-2-181,733,LITTLE FORKS (NORTH SPRINGHILL),COAL,1,1,5
+14282,North Springhill Seaman Slope,opening,0.0,NSO-CTO-2-178,730,LITTLE FORKS (NORTH SPRINGHILL),COAL,3,3,3
+14283,Harbourside Coal Company Candy Mine,opening,0.0,NSO-SYM-1-230,6887,NORTH SYDNEY,COAL,1,2,2
+14284,Harris & McMullan Clifton Iron Prospect,opening,0.001,NSO-CLF-1-001,274,OLD BARNS,IRON,2,2,2
+14285,Acadia Gold Mining Company Porter (Mill) Mine,opening,0.0,NSO-OLD-4-088,5189,OLDHAM,GOLD,1,8,191
+14286,Avon Gold Mines Ltd. Dunbrack (Hardman) Mine,opening,0.0,NSO-OLD-5-123,5377,OLDHAM,GOLD,2,10,150
+14287,Boston & Oldham Company (St. Andrews Company) Mine,opening,0.0,NSO-OLD-4-100,5201,OLDHAM,GOLD,5,17,200
+14288,Corwin Gold Mines Ltd. (Frederick Perrin) Mine,opening,0.0,NSO-OLD-1-001,5071,OLDHAM,GOLD,1,5,10
+14289,Donaldson (McLure & Associates) Bonanza Mine,opening,0.0,NSO-OLD-4-011,5119,OLDHAM,GOLD,1,11,128
+14290,Evangeline Gold & Copper Mines Ltd. Oldham Mine,opening,0.0,NSO-OLD-4-247,5243,OLDHAM,GOLD,1,2,67
+14291,Napier Mining Company Ltd. John E. Hardman Mine,opening,0.0,NSO-OLD-4-023,5125,OLDHAM,GOLD,1,7,163
+14292,Oldham Gold Mining Company Prince Mine,opening,0.0,NSO-OLD-2-019,5080,OLDHAM,GOLD,2,3,6
+14293,Oldham Mining Company Schaeffer Lead Mine,opening,27.029,NSO-OLD-5-138,5390,OLDHAM,GOLD,0,10,124
+14294,Oldham Sterling Gold Mining Company (Acadia Gold Mining Company) Sterling Mine,opening,9.903,NSO-OLD-5-114,5369,OLDHAM,GOLD,3,14,163
+14295,Sterling Mining Company Frankfort Mine,opening,0.0,NSO-OLD-5-115,5370,OLDHAM,GOLD,1,6,153
+14296,T.N. Baker Mine,opening,0.0,NSO-OLD-6-145,5472,OLDHAM,GOLD,2,6,75
+14297,Whitehead Prospect,opening,4.125,NSO-OLD-5-229,5415,OLDHAM,GOLD,9,14,115
+14298,Hall Belt Prospect,opening,4.002,NSO-OLD-4-256,5252,OLDHAM,GOLD,3,19,146
+14299,Gerald Cole Dowell Angular Prospect,opening,1.0,NSO-OLD-3-344,5103,OLDHAM,GOLD,4,9,78
+14300,Donaldson Prospect,opening,280.107,NSO-OLD-2-410,5087,OLDHAM,GOLD,0,0,17
+14301,A. Greenough Broussard Angular Big Five Prospect,opening,5.101,NSO-OLD-3-363,5107,OLDHAM,GOLD,4,6,52
+14302,Copper Crown Mining Company French River Tunnel,opening,20.817,NSO-OLI-1-005,5518,OLIVER,COPPER,1,3,9
+14303,Copper Crown Mining Company King Mine,opening,0.0,NSO-OXF-1-001,5574,OXFORD,COPPER,1,1,1
+14304,Oxford Coal Mining Company Jungle Road Slope,opening,0.0,NSO-TIL-1-001,7742,OXFORD JUNCTION,COAL,2,2,2
+14305,James C. Dunbrack No.2 Prospect,opening,6.711,NSO-MUS-1-003,4874,PACES LAKE (MUSQUODOBOIT HARBOUR),LEAD,1,2,5
+14306,Gold Fissure Mining Company Ltd. Creampot Mine,opening,0.0,NSO-CRA-1-002,450,PEMBROKE COVE (CRANBERRY POINT),GOLD,3,4,8
+14307,Cheticamp Copper Mining & Smelting Company Level,opening,0.0,NSO-PLA-1-001,5636,PLATEAU,COPPER,1,2,2
+14308,Pleasant River Barrens James Brignell Mine,opening,0.0,NSO-PRB-3-001,5817,PLEASANT RIVER BARRENS,GOLD,3,7,15
+14309,Pleasant River Barrens Simon Ernst Prospect,opening,0.0,NSO-PRB-2-011,5813,PLEASANT RIVER BARRENS,GOLD,1,3,6
+14310,Field of Gold Mining Company Wilson (Dunbrack) Prospect,opening,8.001,NSO-PRB-1-009,5810,PLEASANT RIVER BARRENS,GOLD,1,2,11
+14311,Wade Property Mill Lead Mine,opening,0.0,NSO-PRB-4-027,5838,PLEASANT RIVER BARRENS,GOLD,1,3,10
+14312,Switzer Mining Company Mine,opening,2.236,NSO-FMB-1-002,951,PLEASANTFIELD,GOLD,1,4,13
+14313,Curragh Resources Inc. Westray Mine,opening,0.001,NSO-STE-4-125,6715,PLYMOUTH,COAL,1,2,3
+14314,Pictou Coal Mining Company German Slope,opening,0.0,NSO-STE-4-016,6710,PLYMOUTH,COAL,1,1,2
+14315,Cape Breton Development Corporation Prince Mine,opening,11.178,NSO-SYM-2-678,7179,POINT ACONI,COAL,2,6,13
+14316,Tony's Beach Point Aconi French Mine,opening,0.0,NSO-SYM-2-388,7089,POINT ACONI (TONY'S BEACH),COAL,1,5,61
+14317,Polson's Brook Prospect,opening,68.49,NSO-POL-1-004,5803,POLSONS BROOK,IRON,0,1,1
+14318,Clyde Coal Mining Company Ontario Colliery,opening,0.001,NSO-GBA-1-293,1238,PORT CALEDONIA,COAL,1,3,6
+14319,Cape Breton Coal Company American Mine,opening,0.0,NSO-PHC-1-039,5619,PORT HOOD MINES,COAL,1,4,18
+14320,Colin McDonnell Slope,opening,0.0,NSO-PHC-1-021,5601,PORT HOOD MINES,COAL,2,8,26
+14321,Margaree Steamship Company Ltd. Chestico Mine,opening,0.0,NSO-PHC-1-002,5582,PORT HOOD MINES,COAL,3,9,26
+14322,Port Hood Coal Company Ltd. Henderson Mine,opening,0.001,NSO-PHC-1-008,5588,PORT HOOD MINES,COAL,2,4,16
+14323,Port Hood Collieries Ltd. Beaton Mine,opening,0.0,NSO-PHC-1-026,5606,PORT HOOD MINES,COAL,2,12,27
+14324,Port Hood-Richmond Railway & Coal Company No.1 Colliery,opening,0.001,NSO-PHC-1-004,5584,PORT HOOD MINES,COAL,1,8,28
+14325,Chestico Coal Mines Corporation Ltd. Harbourview Colliery,opening,0.0,NSO-PHC-1-009,5589,PORT HOOD MINES (HARBOURVIEW),COAL,2,3,7
+14326,Breton Coal Company Caribou Cove Mine,opening,0.0,NSO-IHC-1-015,2267,PORT MALCOLM (CARIBOU COVE),COAL,2,5,15
+14327,J.A. Campbell Seacoal Bay Level,opening,17.467,NSO-IHC-1-001,2264,PORT MALCOLM (CARIBOU COVE),COAL,1,1,9
+14328,Blockhouse Coal Mining Company Ltd. Belloni & Ingraham Mine,opening,0.0,NSO-PMO-1-097,5640,PORT MORIEN,COAL,1,2,4
+14329,Gowrie Seam Old French Mine,opening,11.31,NSO-PMO-1-543,5702,PORT MORIEN,COAL,1,2,6
+14330,North Atlantic Collieries Ltd. Port Morien Colliery,opening,0.0,NSO-PMO-1-099,5642,PORT MORIEN,COAL,1,2,5
+14331,T.D. Archibald & Company #2 Pit,opening,25.487,NSO-PMO-1-106,5649,PORT MORIEN,COAL,0,1,9
+14332,T.D. Archibald & Company #3 Odiorne Pit,opening,0.0,NSO-PMO-1-100,5643,PORT MORIEN,COAL,1,1,8
+14333,W.A. McPherson John Chisholm Brook Mine,opening,0.001,NSO-CHI-1-003,266,CHISHOLM BROOK,COPPER,1,1,1
+14334,Gold Zone Mining Company (Truro Gold Mining Company) Mine,opening,0.0,NSO-ERA-1-021,882,RAWDON GOLD MINES,GOLD,2,4,47
+14335,McNaughton Company (East Rawdon Gold Mining Company) West Mine,opening,7.073,NSO-ERA-1-019,880,RAWDON GOLD MINES,GOLD,1,3,31
+14336,Evans Coal Mines Ltd. MacLeod Brook Slope,opening,0.0,NSO-SRC-1-002,6509,REAR DUNVEGAN (MCLEODS BROOK),COAL,2,4,5
+14337,Big Five Mining Company Jubilee Mine,opening,0.001,NSO-REN-14-128,5902,RENFREW,GOLD,4,8,38
+14338,Colonial Gold Mining Company (New York & Renfrew Company) Mine,opening,0.0,NSO-REN-6B-054,5952,RENFREW,GOLD,3,15,83
+14339,Edgar Horne Bonanza Mine,opening,0.001,NSO-REN-1-003,5872,RENFREW,GOLD,1,13,20
+14340,Empress Gold Mining Company Renfrew Mine,opening,0.001,NSO-REN-9-090,5989,RENFREW,GOLD,3,26,108
+14341,Hartford Mining Company Foundation Lead Mine,opening,0.0,NSO-REN-9-091,5990,RENFREW,GOLD,2,25,109
+14342,Horne Gold Mines Ltd. No.1 Mine,opening,0.0,NSO-REN-14-143,5910,RENFREW,GOLD,1,9,43
+14343,McClure McLeod Lead Renfrew Mine,opening,0.0,NSO-REN-9-102,6001,RENFREW,GOLD,2,8,68
+14344,Ophir Gold Mining Company No.1 Brook Lead Mine,opening,0.0,NSO-REN-3-004,5918,RENFREW,GOLD,1,2,49
+14345,Pictou Development Mining Company Preeper Lead Mine,opening,0.0,NSO-REN-9-098,5997,RENFREW,GOLD,1,17,86
+14346,Renfrew Free Claim Mine,opening,4.001,NSO-REN-1-013,5878,RENFREW,GOLD,4,18,20
+14347,Pictou Development Mining Company Chummy (McLeod) Mine,opening,0.0,NSO-REN-9-109,6008,RENFREW,GOLD,3,16,83
+14348,Ophir Gold Mining Company North & South Ophir Lead Mine,opening,21.269,NSO-REN-6B-065,5963,RENFREW,GOLD,2,15,88
+14349,Edgar Horne Double Nugget Mine,opening,0.0,NSO-REN-9-148,6015,RENFREW,GOLD,4,24,104
+14350,Cape Breton Company Ltd. Old Emery Slope,opening,0.001,NSO-GBA-1-347,1292,RESERVE MINES,COAL,1,1,3
+14351,Dominion Coal Company Ltd. #10 Colliery,opening,0.0,NSO-GBA-1-064,1189,RESERVE MINES,COAL,1,3,9
+14352,Dominion Coal Company Ltd. #5 Colliery,opening,0.0,NSO-GBA-1-495,1331,RESERVE MINES,COAL,1,5,10
+14353,Lorway Coal Mining Company Gardiner Seam Prospect,opening,7.069,NSO-GBA-1-331,1276,RESERVE MINES,COAL,1,3,3
+14354,Beech Hill Coal Company Slope,opening,12.168,NSO-RIV-2-234,6235,RIVER HEBERT,COAL,2,2,12
+14355,D.M. Cochrane River Hebert Slope,opening,0.0,NSO-RIV-2-056,6185,RIVER HEBERT,COAL,1,2,7
+14356,Joggins Coal Company Ltd. Waddell Slope,opening,0.0,NSO-RIV-1-030,6046,RIVER HEBERT,COAL,2,8,44
+14357,Leblanc & Reid Fundy No.7 Black & White Colliery,opening,0.0,NSO-RIV-1-058,6049,RIVER HEBERT,COAL,1,2,6
+14358,"Maritime Coal, Railway & Power Company Arseneau Pit",opening,24.419,NSO-RIV-2-040,6169,RIVER HEBERT,COAL,1,4,15
+14359,"Maritime Coal, Railway & Power Company Bayview Pit",opening,0.0,NSO-RIV-1-031,6047,RIVER HEBERT,COAL,2,5,37
+14360,"Maritime Coal, Railway & Power Company Beech Grove Slope",opening,0.0,NSO-RIV-1-024,6040,RIVER HEBERT,COAL,6,14,45
+14361,"Maritime Coal, Railway & Power Company Maple Leaf No.1 Colliery",opening,0.0,NSO-RIV-1-027,6043,RIVER HEBERT,COAL,1,7,37
+14362,"Maritime Coal, Railway & Power Company Maple Leaf No.2 Colliery",opening,0.0,NSO-RIV-1-028,6044,RIVER HEBERT,COAL,3,6,35
+14363,"Maritime Coal, Railway & Power Company Maple Leaf No.3 Colliery",opening,0.0,NSO-RIV-1-025,6041,RIVER HEBERT,COAL,2,9,44
+14364,"Maritime Coal, Railway & Power Company Maple Leaf No.4 Colliery",opening,0.0,NSO-RIV-2-033,6163,RIVER HEBERT,COAL,2,2,7
+14365,"Maritime Coal, Railway & Power Company Maple Leaf No.5 Colliery",opening,0.0,NSO-RIV-1-029,6045,RIVER HEBERT,COAL,3,4,33
+14366,"Maritime Coal, Railway & Power Company Sterling No.2 (Redeemer) Slope",opening,0.0,NSO-RIV-2-044,6173,RIVER HEBERT,COAL,1,2,9
+14367,"Maritime Coal, Railway & Power Company Sterling No.3 (Kimberly No.2) Slope",opening,8.604,NSO-RIV-2-045,6174,RIVER HEBERT,COAL,1,2,12
+14368,Milner Coal Company No.1 Colliery,opening,9.489,NSO-RIV-2-198,6208,RIVER HEBERT,COAL,2,3,12
+14369,Milner Coal Company No.2 Colliery,opening,21.266,NSO-RIV-2-054,6183,RIVER HEBERT,COAL,2,3,14
+14370,Minudie Coal Company Ltd. No.1 (Kimberly) Slope,opening,0.001,NSO-RIV-2-047,6176,RIVER HEBERT,COAL,2,2,11
+14371,Minudie Coal Company Ltd. No.2 Slope,opening,0.0,NSO-RIV-2-048,6177,RIVER HEBERT,COAL,1,1,8
+14372,River Hebert Coal Company Ltd. Cochrane Mine,opening,0.0,NSO-RIV-2-051,6180,RIVER HEBERT,COAL,2,2,6
+14373,Sterling Coal Company No.1 Slope,opening,0.0,NSO-RIV-2-046,6175,RIVER HEBERT,COAL,2,2,14
+14374,Victoria Coal Company No.1 Colliery,opening,0.001,NSO-RIV-2-038,6168,RIVER HEBERT,COAL,2,6,15
+14375,Victoria Coal Company No.2 Colliery,opening,0.0,NSO-RIV-2-043,6172,RIVER HEBERT,COAL,1,5,14
+14376,Victoria Coal Company No.3 (Bush) Colliery,opening,23.33,NSO-RIV-2-041,6170,RIVER HEBERT,COAL,1,4,14
+14377,Victoria Coal Mining Company River Hebert Colliery,opening,44.011,NSO-RIV-2-221,6230,RIVER HEBERT,COAL,0,6,13
+14378,William Patrick & Lin Old Victoria Slope,opening,0.0,NSO-RIV-2-235,6236,RIVER HEBERT,COAL,1,2,6
+14379,Riverside Coal Company Slope,opening,0.001,NSO-RIV-2-049,6178,RIVER HEBERT,COAL,1,1,8
+14380,Alder Pugsley Milner No.2 Slope,opening,35.478,NSO-RIV-2-204,6214,RIVER HEBERT EAST,COAL,0,2,12
+14381,Alder Pugsley Milner No.3 North Slope,opening,41.194,NSO-RIV-2-061,6188,RIVER HEBERT EAST,COAL,0,1,12
+14382,Boston Coal Company (Central No.3) Mine,opening,21.219,NSO-RIV-2-077,6203,RIVER HEBERT EAST,COAL,1,2,13
+14383,Burnrite Coal Company (Dognail) Mine,opening,13.896,NSO-RIV-2-205,6215,RIVER HEBERT EAST,COAL,1,2,13
+14384,Central Coal Company No.1 (Wass) Colliery,opening,40.619,NSO-RIV-2-075,6201,RIVER HEBERT EAST,COAL,0,3,14
+14385,Filor (Sutherland) Slope,opening,29.008,NSO-RIV-2-217,6227,RIVER HEBERT EAST,COAL,0,3,12
+14386,Lawrence Coal Mining Company Slope,opening,43.151,NSO-RIV-2-078,6204,RIVER HEBERT EAST,COAL,0,2,9
+14387,Milner (Forty Brine) Seam No.4 Slope,opening,0.0,NSO-RIV-2-066,6192,RIVER HEBERT EAST,COAL,2,2,13
+14388,River Hebert Coal Company Marsh Colliery,opening,0.0,NSO-RIV-2-073,6199,RIVER HEBERT EAST,COAL,2,3,10
+14389,Riverside Coal Company Slope,opening,44.114,NSO-RIV-2-239,6240,RIVER HEBERT EAST,COAL,0,2,7
+14390,Standard Coal Company Strathcona No.1 Colliery,opening,20.254,NSO-RIV-2-203,6213,RIVER HEBERT EAST,COAL,1,2,13
+14391,Standard Coal Company Strathcona No.2 (Milner) Slope,opening,40.01,NSO-RIV-2-072,6198,RIVER HEBERT EAST,COAL,0,2,15
+14392,Standard Coal Company Strathcona No.3 (Old Ward's) Slope,opening,24.419,NSO-RIV-2-070,6196,RIVER HEBERT EAST,COAL,1,3,14
+14393,Valley Coal Company Central Colliery,opening,31.329,NSO-RIV-2-238,6239,RIVER HEBERT EAST,COAL,0,3,15
+14394,Victoria Coal Company No.4 Colliery,opening,0.0,NSO-RIV-2-074,6200,RIVER HEBERT EAST,COAL,2,2,11
+14395,Copper Crown Mining Company Riverside Mine,opening,0.0,NSO-RIM-1-001,6017,RIVER PHILIP (OXFORD),COPPER,1,1,1
+14396,Lynk's Lake Lingan Road Prospect,opening,64.337,NSO-NWA-1-562,5041,RIVER RYAN,COAL,0,1,3
+14397,Dominion Iron & Steel Company Aikens Prospect,opening,0.0,NSO-ROM-1-002,6253,ROMAN VALLEY RIVER,IRON,2,4,4
+14398,Sandrun (Pitblado) Slope,opening,0.0,NSO-SST-1-001,6537,SALTSPRINGS STATION,COAL,1,1,1
+14399,Great Bras d'Or Gold Mining Company Second Gold Brook Mine,opening,0.0,NSO-MRG-1-006,4474,SECOND GOLD BROOK,GOLD,2,8,9
+14400,Victoria County Exploration Company Second Gold Brook Level,opening,0.0,NSO-MRG-1-009,4477,SECOND GOLD BROOK,GOLD,1,1,9
+14401,Bradford Mines Ltd. (Belmore) Prospect,opening,0.0,NSO-SHH-1-002,6479,SHEET HARBOUR,GOLD,1,1,3
+14402,Yava Mines Ltd. Silver Mine Decline,opening,0.001,NSO-YAV-1-001,8616,SILVER MINE,LEAD,1,2,3
+14403,British Metals Corporation of Canada Ltd. Smithfield Mine,opening,0.0,NSO-SPB-1-002,6497,SMITHFIELD,ZINC,1,6,8
+14404,Minda Scotia Mines Ltd. Smithfield Mine,opening,0.001,NSO-SPB-1-006,6501,SMITHFIELD,ZINC,1,3,8
+14405,Manchester Iron Mine & Railway Company Ltd. Callahan Prospect,opening,0.0,NSO-MAN-1-002,3509,SOUTH MANCHESTER,IRON,1,3,3
+14406,Caledonia Company Wilson (South Head) Mine,opening,35.343,NSO-PMO-1-134,5666,SOUTH PORT MORIEN,COAL,0,1,4
+14407,Consolidated Mining & Smelting Company of Canada Ltd. Dunbrack Mine,opening,0.0,NSO-SUN-8-032,6763,SOUTH UNIACKE,GOLD,2,4,27
+14408,George E. Dimock Prince Mine,opening,0.0,NSO-SUN-1-010,6728,SOUTH UNIACKE,GOLD,1,7,39
+14409,Golden Lode Mining Company South Uniacke Mine,opening,0.0,NSO-SUN-8-033,6764,SOUTH UNIACKE,GOLD,1,5,31
+14410,John J. Withrow Mining Company South Uniacke Mine,opening,0.0,NSO-SUN-3-004,6745,SOUTH UNIACKE,GOLD,2,10,38
+14411,Queens Mines Ltd. Slate Lead Prospect,opening,0.0,NSO-SUN-1-007,6725,SOUTH UNIACKE,GOLD,1,8,37
+14412,Thompson & Quirk Mine,opening,0.0,NSO-SUN-3-021,6748,SOUTH UNIACKE,GOLD,1,8,35
+14413,Victoria Mining Company Main (Old Withrow Main) Mine,opening,0.001,NSO-SUN-2-016,6739,SOUTH UNIACKE,GOLD,1,8,38
+14414,Big Lake North Slope,opening,279.225,NSO-SVI-1-002,6774,SOUTH VICTORIA,COAL,0,0,2
+14415,Cumberland Railway & Coal Company Ltd. Aberdeen Colliery,opening,20.131,NSO-SCD-1-008,6348,SPRINGHILL,COAL,2,2,8
+14416,Cumberland Railway & Coal Company Ltd. Springhill No.1 (Byers) Colliery,opening,12.21,NSO-SCD-1-001,6341,SPRINGHILL,COAL,2,5,10
+14417,Cumberland Railway & Coal Company Ltd. Springhill No.2 (Hall) Colliery,opening,6.71,NSO-SCD-1-022,6359,SPRINGHILL,COAL,3,7,12
+14418,Cumberland Railway & Coal Company Ltd. Springhill No.3 Colliery,opening,25.028,NSO-SCD-1-003,6343,SPRINGHILL,COAL,0,3,12
+14419,Cumberland Railway & Coal Company Ltd. Springhill No.4 Colliery,opening,15.038,NSO-SCD-1-004,6344,SPRINGHILL,COAL,1,7,12
+14420,Cumberland Railway & Coal Company Ltd. Springhill No.6 Colliery,opening,3.607,NSO-SCD-1-005,6345,SPRINGHILL,COAL,2,4,10
+14421,Cumberland Railway & Coal Company Ltd. Springhill No.7 Colliery,opening,6.405,NSO-SCD-1-006,6346,SPRINGHILL,COAL,2,5,10
+14422,Monty Tabor Sr. Slope,opening,0.0,NSO-SCD-1-045,6382,SPRINGHILL,COAL,1,2,4
+14423,Springhill Coal Mines Ltd. (No.1) Syndicate Mine,opening,21.384,NSO-SCD-1-007,6347,SPRINGHILL,COAL,1,5,18
+14424,Evans Coal Mines Ltd. Colliery,opening,0.001,NSO-SRC-2-005,6513,ST.ROSE,COAL,1,2,6
+14425,George Evans Slope,opening,0.001,NSO-SRC-2-010,6518,ST.ROSE,COAL,1,2,8
+14426,Stanburne Prospect,opening,0.0,NSO-STA-1-002,6544,STANBURNE,GOLD,2,7,7
+14427,Styles Brook Slope,opening,0.0,NSO-CTO-3-182,742,LITTLE FORKS (STYLES BROOK),COAL,2,7,10
+14428,Coolen Haulage Level,opening,0.0,NSO-KPT-4-013,2736,STAPLES BROOK (CHIGANOIS RIVER ),COAL,1,3,3
+14429,Acadia Coal Company Ltd. Albion Mines,opening,0.0,NSO-STE-1-067,6603,STELLARTON,COAL,3,10,33
+14430,Acadia Coal Company Ltd. Dalhousie Pits,opening,0.0,NSO-STE-1-045,6586,STELLARTON,COAL,1,6,20
+14431,Acadia Coal Company Ltd. English Slope,opening,25.328,NSO-STE-1-011,6560,STELLARTON,COAL,0,2,20
+14432,Acadia Coal Company Ltd. Forster (Foster) Pit,opening,10.004,NSO-STE-1-050,6590,STELLARTON,COAL,1,1,13
+14433,Acadia Coal Company Ltd. No.1 New Seam Deep,opening,0.001,NSO-STE-1-063,6599,STELLARTON,COAL,1,4,35
+14434,Acadia Coal Company Ltd. No.7 (Skunk) Moss Slope,opening,0.0,NSO-STE-1-001,6550,STELLARTON,COAL,1,4,14
+14435,Acadia Coal Company Ltd. No.7 Third Seam (Beaver) Slope,opening,0.0,NSO-STE-1-064,6600,STELLARTON,COAL,1,4,16
+14436,Acadia Coal Company Ltd. Purvis Seam Slope,opening,0.0,NSO-STE-1-055,6595,STELLARTON,COAL,1,7,35
+14437,East Slope,opening,0.0,NSO-STE-1-007,6556,STELLARTON,COAL,1,2,26
+14438,Fleming Shaft,opening,15.237,NSO-STE-1-096,6609,STELLARTON,COAL,1,4,25
+14439,General Mining Association Bye Pit,opening,0.0,NSO-STE-1-035,6579,STELLARTON,COAL,2,3,24
+14440,General Mining Association Cage Pit,opening,0.0,NSO-STE-1-042,6584,STELLARTON,COAL,2,5,23
+14441,General Mining Association Gordon Pit,opening,0.0,NSO-STE-1-025,6569,STELLARTON,COAL,1,1,23
+14442,General Mining Association Old No.1 Store (Stair) Pit,opening,1.414,NSO-STE-1-022,6566,STELLARTON,COAL,3,6,23
+14443,Halifax Coal Company Ltd. Foord Pit,opening,31.253,NSO-STE-1-037,6581,STELLARTON,COAL,0,2,9
+14444,Roy's Slope,opening,0.0,NSO-STE-1-006,6555,STELLARTON,COAL,1,3,33
+14445,W.E. Sproull Slope,opening,0.001,NSO-STE-1-139,6630,STELLARTON,COAL,2,2,2
+14446,General Mining Association Stair Pit,opening,0.0,NSO-STE-1-031,6575,STELLARTON,COAL,2,4,24
+14447,Acadia Coal Company Ltd. Third Seam West Slope,opening,6.711,NSO-STE-1-154,6645,STELLARTON,COAL,2,4,31
+14452,Acadia Coal Company Ltd. Allan Mine,opening,0.001,NSO-STE-3-039,6702,STELLARTON (LOURDES),COAL,1,1,4
+14453,British Metal Corporation (Canada) Ltd. Stirling Mine,opening,0.001,NSO-STI-1-001,6718,STIRLING,ZINC,1,1,4
+14454,Mindamar Metals Corporation Ltd. Stirling Mine,opening,0.001,NSO-STI-1-002,6719,STIRLING,ZINC,1,3,4
+14455,Cossitt's Pit,opening,0.0,NSO-MDB-1-558,3558,MIRA ROAD,COAL,1,1,1
+14456,Cape Breton Development Corporation Princess Tunnel,opening,0.001,NSO-SYM-1-011,6786,SYDNEY MINES,COAL,1,1,4
+14457,General Mining Association Fly Pit,opening,37.637,NSO-SYM-1-009,6784,SYDNEY MINES,COAL,0,3,22
+14458,General Mining Association Jacob Pit,opening,9.998,NSO-SYM-1-007,6782,SYDNEY MINES,COAL,1,1,1
+14459,General Mining Association Yard Pit,opening,11.66,NSO-SYM-1-008,6783,SYDNEY MINES,COAL,1,1,13
+14460,J.F.W. DesBarres (General Mining Association) Level,opening,0.0,NSO-SYM-1-006,6781,SYDNEY MINES,COAL,1,2,15
+14461,Nova Scotia Steel & Coal Company Jubilee A (Sydney #6) Pit,opening,0.0,NSO-SYM-1-018,6793,SYDNEY MINES,COAL,1,4,24
+14462,Nova Scotia Steel & Coal Company Jubilee B (Sydney #6) Pit,opening,79.234,NSO-SYM-1-019,6794,SYDNEY MINES,COAL,0,1,12
+14463,Nova Scotia Steel & Coal Company Queen Pit (Sydney #5),opening,0.0,NSO-SYM-1-010,6785,SYDNEY MINES,COAL,2,3,4
+14464,Sydney Coal Company Ltd. Jack Pit Level,opening,26.245,NSO-SYM-1-020,6795,SYDNEY MINES (CENTERVILLE),COAL,0,5,11
+14465,Indian Cove Coal Company Greener Colliery,opening,12.647,NSO-SYM-1-448,6929,SYDNEY MINES (CENTERVILLE),COAL,1,4,9
+14466,Cape Breton Development Corporation Princess Colliery,opening,0.0,NSO-SYM-1-196,6855,SYDNEY MINES (CRANBERRY HEAD),COAL,2,3,11
+14467,General Mining Association Old Lloyd Cove Slope,opening,0.0,NSO-SYM-1-004,6779,SYDNEY MINES (CRANBERRY HEAD),COAL,2,3,11
+14468,Nova Scotia Steel & Coal Company Sydney #2 (Lloyd Cove) Colliery,opening,0.001,NSO-SYM-1-174,6833,SYDNEY MINES (CRANBERRY HEAD),COAL,3,3,9
+14469,Indian Cove Coal Company Tom Pit,opening,7.21,NSO-SYM-1-244,6897,SYDNEY MINES (TOBIN ROAD),COAL,2,6,13
+14470,Bras d'Or Coal Company Ltd. Colonial #3 Slope,opening,0.0,NSO-SYM-1-035,6810,SYDNEY MINES (HALFWAY ROAD),COAL,1,4,65
+14471,British Coal Company Ltd. Black Diamond (Astefen) Slope,opening,11.4,NSO-SYM-1-041,6816,SYDNEY MINES (HALFWAY ROAD),COAL,2,4,41
+14472,British Coal Company Ltd. Stanley Slope,opening,0.0,NSO-SYM-1-033,6808,SYDNEY MINES (HALFWAY ROAD),COAL,2,3,67
+14473,Indian Cove Coal Company Sullivan Slope,opening,0.0,NSO-SYM-1-017,6792,SYDNEY MINES (HALFWAY ROAD),COAL,2,3,20
+14474,Indian Cove Coal Company Tomson (Thompson) Slope,opening,0.0,NSO-SYM-1-027,6802,SYDNEY MINES (HALFWAY ROAD),COAL,2,4,52
+14475,MacKay Mining Company Ltd. Colonial #2 (Beaver Hat) Slope,opening,0.0,NSO-SYM-1-039,6814,SYDNEY MINES (HALFWAY ROAD),COAL,4,21,60
+14476,"Sydney Mines Coal Company MacDonald (Prospect, Dead Rat) Slope",opening,0.0,NSO-SYM-1-028,6803,SYDNEY MINES (HALFWAY ROAD),COAL,1,7,31
+14477,"Sydney Mines Coal Company New Beaver Hat (MacDonald, Paradise) Slope",opening,0.0,NSO-SYM-1-240,6893,SYDNEY MINES (HALFWAY ROAD),COAL,6,18,68
+14478,British Coal Company Ltd. MacDougall Slope,opening,0.0,NSO-SYM-1-038,6813,SYDNEY MINES (TOBIN ROAD),COAL,1,3,15
+14479,"General Mining Association Railroad Pit (Old Jubilee, #3)",opening,36.05,NSO-SYM-1-243,6896,SYDNEY MINES (TOBIN ROAD),COAL,0,1,4
+14480,Sydney Mines Coal Company Second Last Chance Colliery,opening,7.279,NSO-SYM-1-034,6809,SYDNEY MINES (HALFWAY ROAD),COAL,4,6,68
+14481,Burlington Company Mine,opening,6.405,NSO-TAN-4-052,7421,TANGIER,GOLD,6,34,90
+14482,Coxheath Gold Holdings Ltd. (Tangier Limited Partnership) Tangier Mine,opening,0.001,NSO-TAN-4-298,7450,TANGIER,GOLD,1,30,82
+14483,Dominion Mining (Leasing) Company (Tangier Mining & Power Co. Ltd.) Kent Mine,opening,0.001,NSO-TAN-6-232,7513,TANGIER,GOLD,2,26,123
+14484,New York & Nova Scotia Gold Mining Company Level,opening,8.948,NSO-TAN-4-078,7447,TANGIER,GOLD,6,35,90
+14485,J.H. Townsend Strawberry Hill No.1 Murphy Prospect,opening,7.003,NSO-TAN-11-162,7288,TANGIER,GOLD,4,15,122
+14486,Tangier Gold Mining Company (Worcester Tangier Gold Mining Company) Mine,opening,0.001,NSO-TAN-6-126,7502,TANGIER,GOLD,4,21,115
+14487,Brunswick Gold Mining Company Mine,opening,8.003,NSO-TAN-11-212,7338,TANGIER,GOLD,4,14,87
+14488,Tennycape Manganese Mining Company Mine,opening,23.007,NSO-TEN-1-001,7589,TENNYCAPE,MANGANESE,2,4,7
+14489,Bell's Tunnel,opening,16.768,NSO-OVE-2-032,5569,THE OVENS,GOLD,1,1,6
+14490,Acadia Gold Reduction Company (McCulloch & Company) Ovens Mine,opening,23.416,NSO-OVE-1-011,5536,THE OVENS,GOLD,1,9,42
+14491,Acadia Coal Company Ltd. McBean Seam (Acadia No.2/Lanark) Colliery,opening,0.001,NSO-THO-3-025,7671,THORBURN,COAL,1,5,12
+14492,Acadia Coal Company Ltd. No.3 Colliery,opening,4.473,NSO-THO-3-034,7680,THORBURN,COAL,3,4,7
+14493,Hillcrest Coal Company Little Merger Slope,opening,0.0,NSO-THO-3-039,7685,THORBURN,COAL,2,3,12
+14494,St. Lawrence Company Little Merger Slope,opening,0.001,NSO-THO-3-130,7703,THORBURN,COAL,2,6,12
+14495,Greenwood Coal Mining Company Ltd. No.1 Level,opening,49.517,NSO-THO-3-055,7692,GREENWOOD,COAL,0,6,15
+14496,Vale Iron & Manufacturing Company Old McBean Colliery,opening,0.0,NSO-THO-3-029,7675,THORBURN,COAL,3,3,7
+14497,Greenwood Coal Mining Company Ltd. No.2 East Slope,opening,13.044,NSO-THO-2-014,7654,MCLELLANS BROOK,COAL,1,5,7
+14498,Greenwood Coal Mining Company Ltd. No. 2 West (Old McGregor) Slope,opening,13.347,NSO-THO-2-011,7651,MCLELLANS BROOK,COAL,2,4,5
+14499,Annapolis Iron Company Hoffman Mine,opening,0.0,NSO-TOR-3-029,7770,TORBROOK,IRON,1,1,6
+14500,Londonderry Iron and Mining Company Wheelock Mine,opening,0.0,NSO-TOR-4-032,7788,TORBROOK,IRON,2,3,6
+14501,The Canada Iron Corporation Ltd. Martin Mine,opening,13.603,NSO-TOR-4-034,7790,TORBROOK WEST,IRON,2,3,5
+14502,Torbrook Iron Mining Company Leckie Mine,opening,0.0,NSO-TOR-3-023,7764,TORBROOK,IRON,2,4,7
+14503,"New Glasgow Iron, Coal & Railway Company (Londonderry Iron Company) Chambers Mine",opening,56.591,NSO-BRF-1-002,121,UPPER BROOKFIELD,IRON,0,3,3
+14504,Munroe Iron Prospect,opening,38.226,NSO-UKP-1-003,7816,UPPER KEMPTOWN,IRON,0,2,2
+14505,"Low Point, Barrasois & Lingan Mining Company Victoria Mines Colliery",opening,21.091,NSO-NWA-1-243,4984,VICTORIA MINES,COAL,1,5,8
+14506,Old Victoria Company Mine,opening,38.89,NSO-NWA-1-246,4987,VICTORIA MINES,COAL,0,3,8
+14507,Vogler's Cove Mining Company East Eagle Prospect,opening,0.0,NSO-VOC-1-001,7904,VOGLERS COVE,GOLD,2,4,9
+14508,Hiawatha Coal Company Slope,opening,26.918,NSO-PMO-1-371,5680,WADDEN'S COVE (FALSE BAY),COAL,0,6,6
+14509,Dresser Minerals Walton Base Metal Mine,opening,11.405,NSO-WAL-1-002,7917,WALTON,LEAD,1,2,3
+14510,Provincial Manganese Mining Company Stephen's Mine,opening,39.712,NSO-WCT-3-005,8271,WALTON,MANGANESE,0,2,10
+14511,Boston & Nova Scotia Mining Company No.5 Mine,opening,0.0,NSO-WAV-2-190,8115,WAVERLEY (AMERICAN HILL),GOLD,3,33,123
+14512,Lake View Mining Company Boston & Nova Scotia American Hill Mine,opening,4.001,NSO-WAV-2-013,8092,WAVERLEY (AMERICAN HILL),GOLD,1,47,153
+14513,Thomas L. DeWolf & Company (Wolfville Mining Company) Mine,opening,1.415,NSO-WAV-2-213,8138,WAVERLEY (AMERICAN HILL),GOLD,7,30,169
+14514,Waverley Gold Mining Company Laidlaw Hill Mine,opening,0.0,NSO-WAV-9-242,8234,WAVERLEY (LAIDLAW HILL),GOLD,1,6,27
+14515,W. Temple Laidlaw Hill Mine,opening,28.873,NSO-WAV-9-283,8240,WAVERLEY (LAIDLAW HILL),GOLD,0,6,26
+14516,Waverley Prospect Syndicate E.S. Romelly-Smith Mine,opening,0.0,NSO-WAT-1-001,7921,WAVERLEY (PERRY LAKE),TUNGSTEN,1,3,3
+14517,Burkner O'Toole Lead Prospect,opening,0.0,NSO-WAV-4-221,8176,WAVERLEY (POWDER MILL LAKE),GOLD,2,28,177
+14518,Stanford Mining Company Prospect,opening,0.0,NSO-WAV-4-230,8185,WAVERLEY (POWDER MILL LAKE),GOLD,4,28,190
+14519,Burkner Mine,opening,0.0,NSO-WAV-1-040,7937,WAVERLEY (WEST WAVERLEY),GOLD,5,28,211
+14520,Dewolf & Company #1 West Mine,opening,0.0,NSO-WAV-1-099,7995,WAVERLEY (WEST WAVERLEY),GOLD,5,38,254
+14521,Dewolf & Company North Lead Mine,opening,0.001,NSO-WAV-1-097,7993,WAVERLEY (WEST WAVERLEY),GOLD,3,25,231
+14522,Dewolf & Company Tudor Lead Mine,opening,0.0,NSO-WAV-1-166,8045,WAVERLEY (WEST WAVERLEY),GOLD,3,37,247
+14523,Tudor Gold Mining Company Union Mine,opening,0.0,NSO-WAV-1-157,8036,WAVERLEY (WEST WAVERLEY),GOLD,2,40,247
+14524,Lake Major Mining Company Brodie Lead Mine,opening,0.001,NSO-WAV-1-059,7956,WAVERLEY (WEST WAVERLEY),GOLD,5,54,221
+14525,Lake Major Mining Company Tudor Lead Mine,opening,0.001,NSO-WAV-1-042,7939,WAVERLEY (WEST WAVERLEY),GOLD,6,53,221
+14526,Waverley Consolidated Mines Ltd. (Tudor Gold Mining Company) Dominion Mine,opening,0.0,NSO-WAV-1-110,8006,WAVERLEY (WEST WAVERLEY),GOLD,5,39,260
+14527,Copper Crown Mining Company Palmer Mine,opening,0.0,NSO-PAL-1-001,5575,WENTWORTH CENTER,COPPER,1,1,1
+14528,Munro-Thompson Ore Reduction (Cumberland Copper Co.) Company Level,opening,0.0,NSO-FEL-1-001,931,WENTWORTH CENTER,COPPER,1,1,1
+14529,W.H. Prest - Mike McGinty (Frank V. Kempton) Prospect,opening,1.414,NSO-WCA-1-015,8258,WEST CALEDONIA (MCGINTY LAKE),GOLD,3,8,8
+14530,A.E. Ford- Horace McClare Ford Prospect,opening,58.311,NSO-WCA-1-002,8245,WEST CALEDONIA (MCGINTY LAKE),GOLD,0,6,11
+14531,Dominion Antimonry (West Gore Antimony) Company West Gore Mine,opening,0.0,NSO-WSB-1-007,8554,WEST GORE,ANTIMONY,1,4,13
+14532,Highland Gold Mines Ltd. Prospect,opening,0.0,NSO-WSC-1-001,8563,WIDOW POINT (WEST SIDE COUNTRY HARBOUR),GOLD,1,1,2
+14533,Westfield Mining Company Jumbo Reef Prospect,opening,0.001,NSO-WFD-1-001,8283,WESTFIELD RIVER,GOLD,1,1,2
+14534,Intercolonial Coal Mining Company Ltd. (Drummond No.5) Acadia (Wadden) Colliery,opening,3.163,NSO-WTV-1-010,8575,WESTVILLE,COAL,2,3,4
+14535,Intercolonial Coal Mining Company Ltd. (Drummond Coal Company Ltd.) Drummond Colliery,opening,2.237,NSO-WTV-1-005,8570,WESTVILLE,COAL,2,3,12
+14536,Intercolonial Coal Mining Company Ltd. Culton Level,opening,0.0,NSO-WTV-1-045,8607,WESTVILLE,COAL,3,5,7
+14537,Intercolonial Coal Mining Company Ltd. Drummond No.4 Slope,opening,0.001,NSO-WTV-1-004,8569,WESTVILLE,COAL,1,1,9
+14538,Intercolonial Coal Mining Company Ltd. John Campbell Pit,opening,0.0,NSO-WTV-1-009,8574,WESTVILLE,COAL,1,1,10
+14539,Intercolonial Coal Mining Company Ltd. Scott Pit,opening,12.005,NSO-WTV-1-026,8590,WESTVILLE,COAL,1,2,12
+14540,Nova Scotia Coal Company Ltd. Black Diamond Colliery,opening,0.0,NSO-WTV-1-013,8578,WESTVILLE,COAL,2,3,10
+14541,"Parker-Douglas Company McGuire (F. Forrest, Queens County Mining Company) Mine",opening,0.001,NSO-WHI-4-062,8358,WHITEBURN MINES,GOLD,2,24,81
+14542,Whiteburn Mining Company (L.H. Douglas) Mine,opening,0.001,NSO-WHI-4-074,8369,WHITEBURN MINES,GOLD,2,23,78
+14543,Rossignol Mining Company West (Cushing) Mine,opening,2.0,NSO-WHI-3-041,8327,WHITEBURN MINES,GOLD,2,8,15
+14544,Banks Mine,opening,11.181,NSO-WHI-5-085,8396,WHITEBURN MINES (CARRIGAN HILL),GOLD,1,5,7
+14545,Tidewater Fuel & Navigation Company Basin Slope,opening,13.002,NSO-IHC-3-027,2291,WHITESIDE (COAL BROOK),COAL,2,2,2
+14546,Cumberland Arsenic Company Prospect,opening,0.001,NSO-WIL-1-001,8410,WILLIAMSDALE,GOLD,1,1,2
+14547,Eldorado (Plough Lead Mining Company) Company Open Cut,opening,0.0,NSO-WIN-1-032,8422,WINE HARBOUR,GOLD,3,11,69
+14548,Eldorado Company (Mineral Industries Ltd.) Hattie Mine,opening,0.0,NSO-WIN-2-005,8438,WINE HARBOUR,GOLD,3,22,69
+14549,Eureka Gold Mining Company (Phoenix Company) Mine,opening,0.0,NSO-WIN-5-110,8528,WINE HARBOUR,GOLD,3,5,24
+14550,Mineral Industries Ltd. (Caledonia Company) Mitchell Mine,opening,0.0,NSO-WIN-2-013,8446,WINE HARBOUR,GOLD,1,10,68
+14551,Mineral Industries Ltd. (Eldorado Company) Wiscasset Mine,opening,0.0,NSO-WIN-1-003,8414,WINE HARBOUR,GOLD,2,10,70
+14552,Napier Mining Company Wine Harbour Mine,opening,0.0,NSO-WIN-3-022,8489,WINE HARBOUR,GOLD,2,8,26
+14553,Old Provincial Mining Company (Mineral Industries Ltd.) Weston Mine,opening,0.001,NSO-WIN-3-076,8490,WINE HARBOUR,GOLD,1,2,68
+14554,Old Provincial Mining Company (Plough Lead Mining Company) Free Claim (Caledonia) Mine,opening,0.001,NSO-WIN-3-079,8493,WINE HARBOUR,GOLD,1,5,66
+14555,Plough Lead Mining Company (Mineral Industries Ltd.) East McGrath Mine,opening,0.0,NSO-WIN-1-002,8413,WINE HARBOUR,GOLD,2,7,69
+14556,Wine Harbour Barasois Gold Mining Company (Orient Company) Wine Harbour Mine,opening,0.0,NSO-WIN-4-097,8512,WINE HARBOUR,GOLD,2,12,21
+13737,Cape Crushing Company Ltd. Merritt Point Surface Mine,producer,12780.472,NSM-K08-009,2536,New Campbellton Dolomite Quarry,Dolomite,0,0,0
+13738,Cape Breton Development Corporation Alder Point Surface Mine,producer,12329.913,NSM-K08-009,2536,New Campbellton Dolomite Quarry,Dolomite,0,0,0
+13739,Shipley (Kinnear) Quarry,producer,185.294,NSM-H16-001,2131,Brookdale Mn Quarry,Mn,0,0,1
+13740,Newport Plaster Mining & Manufacturing Company Avondale (Tunnel) Quarry,producer,17588.512,NSM-D13-005,282,Ardoise Au Prospect,Au,0,0,0
+13741,Smoot Quarry,producer,15440.392,NSM-D13-005,282,Ardoise Au Prospect,Au,0,0,0
+13742,Newport Plaster Mining & Manufacturing Company Upper Quarry,producer,15358.966,NSM-D13-005,282,Ardoise Au Prospect,Au,0,0,0
+13743,Dominion Iron & Steel Company Balls Creek Quarry,producer,7715.866,NSM-K01-001,2161,"Coxheath Cu, Mo, Co, Au, Ag Deposit",Cu,0,0,0
+13744,James M. Cameron Barra Head Quarry,producer,49.982,NSM-F10-031,1352,Robertson Cove (Barra Head) Limestone Deposit,Limestone,0,1,1
+13745,L.E. Shaw Ltd. (Nova Scotia Sand & Gravel) Belmont Pit,producer,11403.917,NSM-E06-005,722,Clifton Mine Fe Mine and Ba Occurrence,Fe,0,0,0
+13746,Steel Company of Canada (Londonderry Iron & Mining Company) McDonald Quarry,producer,8070.028,NSM-E06-063,783,Brookfield Barite Deposit,Ba,0,0,0
+13747,McCabe's (McVican & McDonald) Brierly Brook (McIntosh) Quarry,producer,13423.6,NSM-F12-030,2746,Southside Antigonish Harbour Limestone Quarry,Limestone,0,0,0
+13748,Canada Cement Lafarge Ltd. Brookfield Quarry,producer,2979.124,NSM-E06-063,783,Brookfield Barite Deposit,Ba,0,0,0
+13749,Cape Breton Development Corporation (H.W. Phillips & Sons) Broughton Surface Mine,producer,10326.399,NSM-G13-004,2969,Catalone Dolomite Deposit,Dolomite,0,0,0
+13751,National Gypsum (Canada) Co. Ltd. Great Northern Mining & Railway Company Quarry,producer,3308.48,NSM-K10-016,2566,Galena Mine,Pb,0,0,0
+13752,Maritime Gypsum Company Cove Quarry at Cheverie,producer,12126.543,NSM-H01-008,3027,"Walton Pb, Zn, Ag, Ba Deposit",Pb,0,0,0
+13753,Maritime Gypsum Company Upper Head Quarry at Cheverie,producer,12009.134,NSM-H01-008,3027,"Walton Pb, Zn, Ag, Ba Deposit",Pb,0,0,0
+13754,Delta Coal Incorporated Chignecto Surface Mine,producer,6975.484,NSM-H16-001,2131,Brookdale Mn Quarry,Mn,0,0,0
+13756,Windsor Plaster Company Clarksville Quarry,producer,1501.042,NSM-E04-001,570,"West Gore Sb, Au Deposit",Sb,0,0,0
+13757,Annapolis Iron Mining Company Moose River (Potter) Mine,producer,180.23,NSM-A12-010,116,Clementsport Fe Deposits,Fe,0,0,1
+13758,Annapolis Iron Mining Company Milner Mine,producer,142.69,NSM-A12-010,117,Clementsport Fe Deposits,Fe,0,0,1
+13759,Annapolis Iron Mining Company Milbury Mine,producer,907.167,NSM-A12-010,118,Clementsport Fe Deposits,Fe,0,0,0
+13760,Thorburn Mining Ltd. North McKay Surface Mine,producer,9573.406,NSM-E07-007,807,Websters Iron Mine,Fe,0,0,0
+13761,Thorburn Mining Ltd. South McKay Surface Mine,producer,9179.471,NSM-E07-007,807,Websters Iron Mine,Fe,0,0,0
+13762,Berichan Resources Ltd. Cottam Settlement Surface Mine,producer,5852.924,NSM-E05-007,636,Londonderry Iron District (East Mines),Fe,0,0,0
+13763,National Gypsum (Canada) Co. Ltd. Half Mile Quarry at Dingwall,producer,44588.125,NSM-K10-016,2566,Galena Mine,Pb,0,0,0
+13764,Nova Scotia Steel & Coal Company Arisaig Iron Prospect,producer,3870.651,NSM-E09-017,937,Arisaig Brook,Fe,0,0,0
+13765,Arisaig Iron Company East Doctors Brook Prospect,producer,4956.095,NSM-E09-017,937,Arisaig Brook,Fe,0,0,0
+13766,Steel Company of Canada East Mines Weatherbee Brook Ankerite Quarry,producer,1285.599,NSM-E05-007,636,Londonderry Iron District (East Mines),Fe,0,0,0
+13767,Londonderry Iron and Mining Company Bonnell's Ankerite Quarry,producer,18.446,NSM-E05-007,636,Londonderry Iron District (East Mines),Fe,1,1,3
+13768,Rio Algom Ltd. (East Kemptville Tin Corporation) East Kemptville Mine,producer,299.772,NSM-A04-009,2986,East Kemptville Sn Deposit,Ag,0,0,1
+13770,Mersey Paper Company (E.D. Lordly) East River Point Quarry,producer,13327.456,NSM-A09-003,2996,Gold River Au District,Au,0,0,0
+13771,Eastville Limestone Quarry,producer,4724.12,NSM-E07-018,825,Glenbervie Pb Mine,Pb,0,0,0
+13772,Elderbank Silica Mining & Exploration (Atlantic Silica Ltd.) Open Cut,producer,0.0,NSM-D14-034,358,Elderbank Silica Mine,Silica,1,1,1
+13775,Novagold Resources Inc. 15-Mile Stream Pit,producer,171.799,NSM-E02-010,441,Fifteen Mile Stream Gold District,Au,0,0,1
+13776,J & W King 3061831 Nova Scotia Limited Greenhills Surface Mine,producer,14784.507,NSM-K08-009,2536,New Campbellton Dolomite Quarry,Dolomite,0,0,0
+13777,Brogan Mining Company Ltd. Sullivan Creek Surface Mine,producer,13748.122,NSM-K08-009,2536,New Campbellton Dolomite Quarry,Dolomite,0,0,0
+13779,Windsor Plaster Company Ltd. Mosher Quarry,producer,11476.855,NSM-D13-005,282,Ardoise Au Prospect,Au,0,0,0
+13780,Windsor Plaster Company Ltd. Newport Quarry,producer,10288.324,NSM-D13-005,282,Ardoise Au Prospect,Au,0,0,0
+13781,Windsor Plaster Company Ltd. Eagle Swamp Quarry,producer,11940.737,NSM-D13-005,282,Ardoise Au Prospect,Au,0,0,0
+13782,Hantsport Silica Quarry,producer,19966.684,NSM-H01-008,3027,"Walton Pb, Zn, Ag, Ba Deposit",Pb,0,0,0
+13783,Harrigan Mining Associates Dawmac Prospect,producer,17.471,NSM-D16-003,406,Harrigan Cove Au District,Au,1,1,4
+13785,Ingonish Gypsum Company Ltd. Ingonish Beach Quarry,producer,36846.353,NSM-K08-009,2536,New Campbellton Dolomite Quarry,Dolomite,0,0,0
+13786,Iona Gypsum Products Company Ltd. Grass Cove Quarry,producer,11333.308,NSM-F15-036,1736,Ottawa Brook Gypsum Deposit,Gypsum,0,0,0
+13787,Cape Breton Gypsum Company Plaster Cove Quarry,producer,10815.106,NSM-F15-036,1736,Ottawa Brook Gypsum Deposit,Gypsum,0,0,0
+13788,Scotia Limestone Limited Irish Cove Quarry,producer,176.4,NSM-F15-051,3123,Irish Cove Limestone Deposit,Limestone,0,0,1
+13789,Skyerock Minerals Ltd. Skye Mountain Magnetite Prospect,producer,1316.484,NSM-F14-061,1619,Churchview Dolomite Deposit,Dolomite,0,0,0
+13790,Connecticut Adamant Gypsum Co. Foul Meadows Quarry,producer,12471.766,NSM-H01-008,3027,"Walton Pb, Zn, Ag, Ba Deposit",Pb,0,0,0
+13791,Connecticut Adamant Gypsum Co. Patterson's Quarry,producer,13244.442,NSM-H01-008,3027,"Walton Pb, Zn, Ag, Ba Deposit",Pb,0,0,0
+13792,Kirkhill Limestone Company Ltd. Robie Kirkpatrick Quarry,producer,25542.432,NSM-H08-053,2779,Bass River of Five Islands Barite Mine,Barite,0,0,0
+13793,Novex Mining & Exploration Company Ltd. Pine Brook Quarry,producer,5065.225,NSM-F15-051,3123,Irish Cove Limestone Deposit,Limestone,0,0,0
+13794,Dominion Steel & Coal Corporation Leitches Creek Quarry,producer,3968.622,NSM-K01-012,3044,"Ingraham Mine Ba, Fe Occurrence",Ba,0,0,0
+13795,H.C. Higginson Clough Quarry,producer,1395.546,NSM-F11-024,1425,Lennox Limestone Deposit,Limestone,0,0,0
+13796,Lennox Passage H. Latimer Quarry,producer,14.766,NSM-F11-024,1425,Lennox Limestone Deposit,Limestone,1,1,1
+13797,McKay & Munro Limerock Quarry,producer,9957.509,NSM-E07-002,798,Lansdowne Cu Deposit (New Lairg),Cu,0,0,0
+13798,Thomas Brogan & Sons Construction Ltd. Toronto Road Surface Mine,producer,12866.79,NSM-K08-009,2536,New Campbellton Dolomite Quarry,Dolomite,0,0,0
+13799,Brogan Mining Company Ltd. Little Pond Surface Mine,producer,13585.607,NSM-K08-009,2536,New Campbellton Dolomite Quarry,Dolomite,0,0,0
+13800,Old Sydney Collieries Ltd. Lloyd Cove Surface Mine,producer,13234.354,NSM-K08-009,2536,New Campbellton Dolomite Quarry,Dolomite,0,0,0
+13802,Steel Company of Canada West Mines Open Cut,producer,555.933,NSM-E05-058,703,Londonderry Fe Mines (West Mines),Fe,0,0,0
+13803,Steel Company of Canada Old Mountain Ankerite Quarry,producer,282.361,NSM-E05-055,693,Londonderry Fe Mine (Old Mountain Mines),Fe,0,0,4
+13804,"Gypsum, Lime and Alabastine (Canada) Co. Herring Cove Quarry",producer,2989.833,NSM-K02-056,2318,Port Bevis Gypsum Deposit,Gypsum,0,0,0
+13805,Steel Company of Canada Jamme Quarry,producer,836.001,NSM-E05-058,702,Londonderry Fe Mines (West Mines),Fe,0,0,0
+13806,"Nova Scotia Coal and Gypsum (Gypsum, Lime and Alabastine Canada Ltd.) Company South Quarry",producer,3481.263,NSM-K03-052,2392,Mabou Mines Coal Deposit,Coal,0,0,0
+13807,"Nova Scotia Coal and Gypsum (Gypsum, Lime and Alabastine Canada Ltd.) Company North Quarry",producer,3340.295,NSM-K03-052,2392,Mabou Mines Coal Deposit,Coal,0,0,0
+13808,Lodestone Limited (Scominex) MacMillan Flowage Gold Prospect,producer,17678.747,NSM-K10-004,2559,Mountain Top Cu Mine,Cu,0,0,0
+13809,Lafarge Canada Inc. Manganese Mines Limestone Quarry,producer,568.469,NSM-E06-016,737,East Mountain Mn Mine (Fraser Property),Mn,0,0,0
+13810,James Thompson Clifford Brook Quarry,producer,1459.135,NSM-E06-016,737,East Mountain Mn Mine (Fraser Property),Mn,0,0,0
+13811,Dominion Iron & Steel Company (Marble Mountain Quarries Ltd.) Grand Quarry,producer,3085.397,NSM-F14-056,1609,MacRaes Lakes (Rory McLeod's) Marble Quarry,Marble,0,0,0
+13813,Murchy Quarry,producer,4833.446,NSM-D14-034,358,Elderbank Silica Mine,Silica,0,0,0
+13814,P.C.F. Gold Mining Company (Great Belt Mining Company) Mine,producer,589.039,NSM-D13-004,280,Mount Uniacke Au District,Au,0,0,0
+13815,McNeil's Quarry at Pirate Harbour,producer,37.744,NSM-F11-026,1432,Pirate Harbour (Mulgrave) Limestone Deposit,Limestone,0,1,1
+13816,Domtar Construction Materials Ltd. Nappan Quarry,producer,7404.134,NSM-H16-001,2131,Brookdale Mn Quarry,Mn,0,0,0
+13818,Noel Plaster Company O'Brien Quarry,producer,3469.782,NSM-E05-023,657,Wright Property Mn Occurrence,Mn,0,0,0
+13819,Glooscap Minerals Wallace Lake Pit,producer,3090.191,NSM-E04-005,2744,Rawdon Au Mines,Au,0,0,0
+13821,Newark Plaster Company Ottawa Brook Quarry,producer,35.386,NSM-F15-036,1736,Ottawa Brook Gypsum Deposit,Gypsum,0,1,1
+13822,Dominion Steel & Coal Corporation Chegoggin Point Silica Quarry,producer,10.194,NSM-O16-027,2813,Chegoggin Point Silica Deposit,Silica,1,1,1
+13823,"Gypsum, Lime and Alabastine (Canada) Co. Plaister Mines Quarry",producer,579.667,NSM-K02-056,2318,Port Bevis Gypsum Deposit,Gypsum,0,0,0
+13824,Thomas Brogan & Sons Construction Ltd. Point Aconi Surface Mine,producer,10896.445,NSM-K08-009,2536,New Campbellton Dolomite Quarry,Dolomite,0,0,0
+13825,Pioneer Coal Limited Point Aconi Surface Mine,producer,9980.7,NSM-K08-009,2536,New Campbellton Dolomite Quarry,Dolomite,0,0,0
+13826,Nova Construction Company Ltd. Novaco Point Aconi Surface Mine,producer,9696.669,NSM-K08-009,2536,New Campbellton Dolomite Quarry,Dolomite,0,0,0
+13827,Nova Scotia Steel & Coal Company (BESCO) Point Edward Quarry,producer,10862.914,NSM-K01-001,2161,"Coxheath Cu, Mo, Co, Au, Ag Deposit",Cu,0,0,0
+13828,Nova Scotia Department of Highways & Agriculture Dewar's Hill Quarry,producer,1317.265,NSM-E13-001,1164,Chisholm Brook Cu Mine (W. A. McPherson's Mine),Cu,0,0,0
+13829,Pioneer Coal Limited Airport Swamp Surface Mine,producer,20069.588,NSM-G13-004,2969,Catalone Dolomite Deposit,Dolomite,0,0,0
+13830,Georgia Pacific Corporation River Denys Quarry,producer,9096.223,NSM-F14-021,1551,Eden Clay (B) Occurrence,Clay,0,0,0
+13832,Lynx Minerals Inc. Scotsville Quarry,producer,13666.331,NSM-K03-050,2388,Inverness (Broad Cove) Coal Deposit,Coal,0,0,0
+13833,South Maitland Quarry,producer,7491.99,NSM-E05-003,628,Selma Iron Mine,Fe,0,0,0
+13834,Burgess & Dow Quarries at South Maitland,producer,9722.148,NSM-E05-003,628,Selma Iron Mine,Fe,0,0,0
+13835,Novaco Ltd. Rodney Surface Mine,producer,18662.686,NSM-H16-001,2131,Brookdale Mn Quarry,Mn,0,0,0
+13836,Nova Scotia Steel & Coal Company Springville Quarry,producer,1815.982,NSM-E07-050,866,Cameron Iron Mine,Fe,0,0,0
+13837,Victoria Gypsum Mining & Manufacturing Company Goose Cove Quarry,producer,202.141,NSM-K07-046,2478,Quarry St. Anns Gypsum Deposit,Gypsum,0,0,1
+13838,Evans Coal Mines Ltd. St. Rose Surface Mine,producer,108.723,NSM-K06-017,2423,St. Rose Coal Deposit,Coal,0,0,1
+13839,Grant's Quarry,producer,16223.094,NSM-H01-008,3027,"Walton Pb, Zn, Ag, Ba Deposit",Pb,0,0,0
+13840,Nova Scotia Department of Agriculture Sunnybrae Quarry,producer,157.604,NSM-E07-055,873,Black Rock Iron Mine,Fe,0,0,3
+13841,Cape Crushing Company Ltd. Halfway Road Surface Mine,producer,16205.858,NSM-K08-009,2536,New Campbellton Dolomite Quarry,Dolomite,0,0,0
+13842,Tangier Limited Partnership Strawberry Hill Open Cut,producer,21.268,NSM-D15-001,2717,Tangier Gold District,Au,1,1,1
+13843,Cunard's Cove John Campbell Placer Mine,producer,7141.714,NSM-A08-018,2942,Indian Path Au-W Mine,Au,0,0,0
+13844,Thorburn Mining Ltd. McBean Surface Mine,producer,8433.89,NSM-E07-007,807,Websters Iron Mine,Fe,0,0,0
+13845,Windsor Plaster Company Ltd. Martock Quarry,producer,17019.19,NSM-D13-005,281,Ardoise Au Prospect,Au,0,0,0
+13846,Windsor Plaster Company Ltd. Redden & Wilkins Quarries,producer,16243.164,NSM-D13-005,282,Ardoise Au Prospect,Au,0,0,0
+13847,Windsor Plaster Company Ltd. Meadow & Parsons Quarries,producer,13811.997,NSM-D13-005,282,Ardoise Au Prospect,Au,0,0,0
+13848,Atlantic Barite Company Bass River Prospect,producer,8840.919,NSM-E05-058,699,Londonderry Fe Mines (West Mines),Fe,0,0,0
+13849,Lodestone Limited Bass River Magnetite Pit,producer,9289.513,NSM-E05-058,699,Londonderry Fe Mines (West Mines),Fe,0,0,0
+13850,E-Z-EM Canada Inc. (Nystone) Brookfield Pit,producer,185.422,NSM-E06-063,783,Brookfield Barite Deposit,Ba,0,0,2
+13853,Dresser Minerals Barite Open Pit,producer,67.623,NSM-H01-008,3027,"Walton Pb, Zn, Ag, Ba Deposit",Pb,0,1,1
+13854,National Gypsum Canada Co. Ltd. Fry's Mountain Quarry,producer,1205.965,NSM-E04-017,588,Hibernia Manganese Mine,Mn,0,0,0
+13855,National Gypsum Canada Co. Ltd. South Mountain Quarry,producer,1500.769,NSM-H01-012,1844,Shaw and Churchhill Manganese Mine,Mn,0,0,0
+13856,National Gypsum Canada Co. Ltd. North Mountain Quarry,producer,1916.147,NSM-E04-015,586,Whale Creek Manganese Mine,Mn,0,0,0
+13857,National Gypsum Canada Co. Ltd. Stevens Quarry,producer,2066.205,NSM-E04-017,588,Hibernia Manganese Mine,Mn,0,0,0
+13858,Pioneer Coal Limited Westville Surface Mine,producer,10664.194,NSM-E07-062,881,Marshdale Gabbro Quarry,Aggregate,0,0,0
+13859,Pellow Quarry,producer,17993.774,NSM-D13-005,282,Ardoise Au Prospect,Au,0,0,0
+13860,Eastern Lime Company Limited Windsor Quarry,producer,18195.296,NSM-D13-005,282,Ardoise Au Prospect,Au,0,0,0
+13861,H. & MacD Lime Co. Maxner's Point Quarry,producer,19234.912,NSM-D13-005,282,Ardoise Au Prospect,Au,0,0,0
+13862,Sterling Mining Company Black River Copper Mine,producer,503.286,NSM-E11-008,1009,Black River Cu Mine,Cu,0,0,0
+13863,Beaver Dam Gold Mining Company (Gladwin Gold Mining Co.) J.H. Austin Mine,producer,108.546,NSM-E02-001,3004,Beaver Dam Gold District,Au,0,0,1
+13864,Seabright Resources Inc. Beaver Dam Mine,producer,164.822,NSM-E02-001,3004,Beaver Dam Gold District,Au,0,0,1
+13866,Dominion Coal Company Ltd. #21 Colliery,producer,14759.319,NSM-G13-004,2969,Catalone Dolomite Deposit,Dolomite,0,0,0
+13867,Dominion Coal Company Ltd. #21 North Side Main Deep,producer,15335.052,NSM-G13-004,2969,Catalone Dolomite Deposit,Dolomite,0,0,0
+13868,Dominion Coal Company Ltd. #22 Colliery,producer,15241.157,NSM-G13-004,2969,Catalone Dolomite Deposit,Dolomite,0,0,0
+13869,Nugold Mining Corporation Ltd. Blockhouse Mine,producer,47.022,NSM-A08-006,60,Blockhouse Au Mine,Au,0,1,1
+13870,Atlantic Coal Company Colliery,producer,13651.073,NSM-K08-009,2536,New Campbellton Dolomite Quarry,Dolomite,0,0,0
+13871,Bras d'Or Coal Company Ltd. Colonial #1 (Toronto) Colliery,producer,12355.075,NSM-K08-009,2536,New Campbellton Dolomite Quarry,Dolomite,0,0,0
+13872,Bras d'Or Coal Company Ltd. Colonial #4 Colliery,producer,12764.789,NSM-K08-009,2536,New Campbellton Dolomite Quarry,Dolomite,0,0,0
+13873,Bras d'Or Coal Company Ltd. Colonial #5 Prospect,producer,13362.699,NSM-K08-009,2536,New Campbellton Dolomite Quarry,Dolomite,0,0,0
+13874,Bridgeville Mining Company (Pictou Charcoal & Iron Company) Big Grant Upper Level Mine,producer,117.489,NSM-E07-048,863,Grant Iron Mines,Fe,0,0,3
+13875,Bridgeville Mining Company (Pictou Charcoal & Iron Company) Middle Grant Brook Mine,producer,91.824,NSM-E07-048,862,Grant Iron Mines,Fe,0,1,3
+13876,Bridgeville Mining Company (Pictou Charcoal & Iron Company) Scotia Grant Upper Mine,producer,223.526,NSM-E07-048,864,Grant Iron Mines,Fe,0,0,3
+13877,"New Glasgow Iron, Coal & Railway Company Black Diamond Mine",producer,57.607,NSM-E07-044,860,Bridgeville (J.S. Cameron Mine),Fe,0,1,3
+13878,Nova Scotia Steel & Coal Company Cameron (Black Diamond Company Tanner) Mine,producer,78.822,NSM-E07-044,860,Bridgeville (J.S. Cameron Mine),Fe,0,1,3
+13879,Nova Scotia Steel & Coal Company McDonald Mine,producer,304.204,NSM-E07-052,868,McDonald Mine Iron Mine,Fe,0,0,4
+13880,Nova Scotia Steel & Coal Company Saddler (Monck) Mine,producer,96.375,NSM-E07-049,865,Saddler Fe Mine (Monck Shaft),Fe,0,1,1
+13881,Nova Scotia Steel & Coal Company Fraser Mine,producer,148.061,NSM-E07-050,866,Cameron Iron Mine,Fe,0,0,3
+13882,Blackhawk Mining Company Pelton Mine,producer,15022.654,NSM-A02-006,2823,Voglers Cove Au District,Au,0,0,0
+13883,Home Gold & Copper Company Gilmour Mine,producer,13900.227,NSM-A02-006,2823,Voglers Cove Au District,Au,0,0,0
+13884,Micmac Mining Company Millipsigate Lake Mine,producer,14319.431,NSM-A02-006,2823,Voglers Cove Au District,Au,0,0,0
+13885,Scotia Mining & Development Company (Duluth Gold Mining Company) German Mine,producer,13964.005,NSM-A02-006,2823,Voglers Cove Au District,Au,0,0,0
+13886,Queens Mines Ltd. Millipsigate Lake Mine,producer,13977.258,NSM-A02-006,2823,Voglers Cove Au District,Au,0,0,0
+13887,Leipsigate Mining Company (Owen Gold Mining Company) Jackpot Mine,producer,14519.898,NSM-A02-006,2823,Voglers Cove Au District,Au,0,0,0
+13888,Bras d'Or Coal Company Ltd. Four Star Colliery,producer,10408.114,NSM-G13-004,2969,Catalone Dolomite Deposit,Dolomite,0,0,0
+13889,Samuel Poliskin & Company Tracy Seam Mine,producer,10310.699,NSM-G13-004,2969,Catalone Dolomite Deposit,Dolomite,0,0,0
+13890,Little Liscomb Lake Wilcox Prospect,producer,25.971,NSM-E01-018,2791,Little Liscomb Lake Gold Mine,Au,0,1,1
+13891,Colonial Copper Company Cape D'Or No.1 Prospect,producer,1596.354,NSM-H07-035,1958,Cap d'Or (Hanway Shaft),Cu,0,0,0
+13892,Colonial Copper Company Hanway Mine,producer,68.13,NSM-H07-035,1958,Cap d'Or (Hanway Shaft),Cu,0,1,1
+13893,Baltimore & Nova Scotia Mining Company Lake Mine,producer,48.897,NSM-E02-004,2738,Caribou Au District,Au,0,1,1
+13894,Caffrey Gold Mining Company Mine,producer,173.972,NSM-E02-004,2735,Caribou Au District,Au,0,0,3
+13895,Caribou Gold Mines Ltd. West Ross Mine,producer,317.927,NSM-E02-004,2735,Caribou Au District,Au,0,0,2
+13896,Caribou Gold Mining Company Dixon Mine,producer,6.328,NSM-E02-004,2739,Caribou Au District,Au,1,1,1
+13897,Consolidated Mining & Smelting Company of Canada Ltd. (Antioch Resources Ltd.) Holman Mine,producer,2.001,NSM-E02-004,2735,Caribou Au District,Au,1,1,2
+13898,Elk Gold Mining Company Bell Mine,producer,3.164,NSM-E02-004,2741,Caribou Au District,Au,1,1,2
+13899,Guffey-Jennings Gold Mining Company Lake Mine,producer,112.116,NSM-E02-004,2738,Caribou Au District,Au,0,0,1
+13900,Hilchey Mining Company Munroe Mine,producer,394.848,NSM-E02-004,2735,Caribou Au District,Au,0,0,2
+13901,Nova Scotia Gold Mines Ltd. East Holman Mine,producer,378.502,NSM-E02-004,2735,Caribou Au District,Au,0,0,3
+13902,Truro Gold Mining Company Mine,producer,62.994,NSM-E02-004,2737,Caribou Au District,Au,0,1,1
+13903,Caribou Gold Mining Company Damos Touquoy Prospect,producer,437.279,NSM-E02-004,2739,Caribou Au District,Au,0,0,3
+13904,Carleton Gold Mining Company Hatfield & Uhlman Mine,producer,123.982,NSM-A04-001,7,Carleton Au District,Au,0,0,1
+13905,Central Rawdon Consolidated Mines Ltd. Mine,producer,68.03,NSM-E04-006,577,Centre Rawdon Au District,Au,0,1,3
+13906,Hants Gold Mines Ltd. Carpenter Prospect,producer,342.582,NSM-E04-024,597,Central Rawdon Au Mine,Au,0,0,1
+13907,Northup-Dimock Gold Mining Company Mine,producer,66.551,NSM-E04-006,576,Centre Rawdon Au District,Au,0,1,1
+13908,Central Rawdon Mining & Development Company Tunnel,producer,8.547,NSM-E04-006,578,Centre Rawdon Au District,Au,1,1,3
+13909,Robertson Cove Micmac Mine,producer,200.218,NSM-F10-031,1352,Robertson Cove (Barra Head) Limestone Deposit,Limestone,0,0,1
+13910,Richfield Mining Company Iron Cap Prospect,producer,664.972,NSM-K10-004,2559,Mountain Top Cu Mine,Cu,0,0,0
+13911,Cheticamp Gold Mining Company Faribault Brook Lead Prospect,producer,62.974,NSM-K10-016,2566,Galena Mine,Pb,0,1,1
+13912,Eastern Milling Company Cap Rouge Prospect,producer,7206.041,NSM-K10-016,2566,Galena Mine,Pb,0,0,0
+13913,Cumberland Coal Mining Company Colliery,producer,7572.073,NSM-H16-001,2131,Brookdale Mn Quarry,Mn,0,0,0
+13914,Fife & Taylor New Chignecto Colliery,producer,8869.042,NSM-H16-001,2131,Brookdale Mn Quarry,Mn,0,0,0
+13915,G.N. Field Slope,producer,8342.123,NSM-H16-001,2131,Brookdale Mn Quarry,Mn,0,0,0
+13916,Great Northern Coal Company Colliery,producer,8264.191,NSM-H16-001,2131,Brookdale Mn Quarry,Mn,0,0,0
+13917,John McKinnon & Herbert Quinn (1934) Slope,producer,8766.49,NSM-H16-001,2131,Brookdale Mn Quarry,Mn,0,0,0
+13918,"Maritime Coal, Railway & Power Company Chignecto Colliery",producer,7545.92,NSM-H16-001,2131,Brookdale Mn Quarry,Mn,0,0,0
+13919,"Maritime Coal, Railway & Power Company Chignecto No.3 Slope",producer,7087.594,NSM-H16-001,2131,Brookdale Mn Quarry,Mn,0,0,0
+13920,"Maritime Coal, Railway & Power Company Chignecto No.4 Slope",producer,7042.178,NSM-H16-001,2131,Brookdale Mn Quarry,Mn,0,0,0
+13921,"Maritime Coal, Railway & Power Company Chignecto No.5 Slope",producer,6979.652,NSM-H16-001,2131,Brookdale Mn Quarry,Mn,0,0,0
+13922,Scotia Coal Company Slope,producer,7919.866,NSM-H16-001,2131,Brookdale Mn Quarry,Mn,0,0,0
+13923,Jones & McKinnon (1916) Slope,producer,8568.832,NSM-H16-001,2131,Brookdale Mn Quarry,Mn,0,0,0
+13924,Chimney Corner Coal Company Slope,producer,104.079,NSM-K06-016,2422,Chimney Corner Coal Deposit,Coal,0,0,2
+13925,Old Chimney Corner Beach Level,producer,183.441,NSM-K06-016,2422,Chimney Corner Coal Deposit,Coal,0,0,2
+13926,Margaree Steamship Company Chimney Corner Prospect,producer,170.026,NSM-K06-016,2421,Chimney Corner Coal Deposit,Coal,0,0,1
+13927,H.E. Hill Company Clam Harbour Prospect,producer,6.406,NSM-D10-001,2751,Clam Harbour Gold Mine,Au,1,3,5
+13928,Clyburn Brook H.M. Rogers Franey Prospect,producer,35755.268,NSM-K10-016,2566,Galena Mine,Pb,0,0,0
+13929,Greenwood Coal Mining Company Ltd. Acadia No.6 (Milford Colliery) Slope,producer,11069.668,NSM-E07-007,807,Websters Iron Mine,Fe,0,0,0
+13930,Greenwood Coal Mining Company Ltd. Coalburn Colliery,producer,10287.253,NSM-E07-007,807,Websters Iron Mine,Fe,0,0,0
+13931,Merigomish Company George McKay Slope,producer,10639.12,NSM-E07-007,807,Websters Iron Mine,Fe,0,0,0
+13932,Milford Mining Company Acadia No.4 Colliery,producer,10447.47,NSM-E07-007,807,Websters Iron Mine,Fe,0,0,0
+13933,Nova Scotia Steel & Coal Company Marsh Mine,producer,10080.122,NSM-E07-007,807,Websters Iron Mine,Fe,0,0,0
+13934,Pictou Mining Company Marsh Pit,producer,10640.353,NSM-E07-007,807,Websters Iron Mine,Fe,0,0,0
+13936,Cochrane Hill Ross Mine,producer,7.214,NSM-E01-007,421,Cochrane Hill Au District,Au,1,1,3
+13937,Northumberland Mines Ltd. (Novagold Resources Inc.) Cochrane Hill Mine,producer,9.853,NSM-E01-007,422,Cochrane Hill Au District,Au,1,1,3
+13938,Novamac Mines & Power Corporation Ltd. Mitchell Mine,producer,76.189,NSM-E01-007,424,Cochrane Hill Au District,Au,0,1,3
+13939,Corbett's Gays River No.3 Mine,producer,52.518,NSM-E03-006,469,Gays River Placer Au Deposit,Au,0,1,2
+13940,Nova Scotia Gold Mining Company McDonald (R.R. McLeod) Gays River Mine,producer,65.76,NSM-E03-006,470,Gays River Placer Au Deposit,Au,0,1,2
+13941,College Grant Copper Prospect,producer,151.883,NSM-E08-002,888,"College Grant Cu, Fe Mine",Cu,0,0,1
+13942,Lake Copper Company Mining Company Ltd. Copper Lake Mine,producer,159.603,NSM-F05-003,1259,"Copper Lake Cu, Fe, Au Mine (Polsons Lake)",Cu,0,0,1
+13943,Colchester Coal & Railway Company Cottam Settlement Mine,producer,5529.075,NSM-E05-007,636,Londonderry Iron District (East Mines),Fe,0,0,0
+13944,John D. Betts Cottam Settlement Mine,producer,5638.282,NSM-E05-007,636,Londonderry Iron District (East Mines),Fe,0,0,0
+13945,Antigonish Gold Mining Company Country Harbour Mine,producer,170.05,NSM-F04-003,3105,Country Harbour Au District,Au,0,0,1
+13946,Country Harbour Gold Mining Company Prince Belt Mine,producer,4.244,NSM-F04-003,3105,Country Harbour Au District,Au,1,1,1
+13947,Maritime Minerals Limited A.C. Blair (Hayne) Country Harbour Mines Tunnel,producer,57.157,NSM-F04-003,3105,Country Harbour Au District,Au,0,1,1
+13948,Stuart Development Company Country Harbour North Mine,producer,492.048,NSM-F04-003,3105,Country Harbour Au District,Au,0,0,1
+13949,Sydney Gold Mining Company McDonald (Shanahan) Prospect,producer,35.366,NSM-F04-003,3106,Country Harbour Au District,Au,0,1,1
+13950,Evangeline Gold Mining & Milling Company (Cow Bay Gold Mining Company) Ltd. Mine,producer,1828.634,NSM-D11-001,242,Cow Bay Au District,Au,0,0,0
+13951,Coxheath Copper Mining Company Coxheath Mine,producer,42.575,NSM-K01-001,2160,"Coxheath Cu, Mo, Co, Au, Ag Deposit",Cu,0,1,4
+13952,Old Provincial Mining Company Hardman Mine,producer,159.709,NSM-E01-007,423,Cochrane Hill Au District,Au,0,0,1
+13953,Coxheath Copper Mining (Cape Breton Copper) Company Eagle Head Mine,producer,15096.565,NSM-G13-004,2969,Catalone Dolomite Deposit,Dolomite,0,0,0
+13954,River Denys Sand & Clay Company Ltd. Diogenes Brook Mine,producer,14353.712,NSM-F14-021,1551,Eden Clay (B) Occurrence,Clay,0,0,0
+13955,Dolliver Mountain Mining Company Upper Seal Harbour Mine,producer,1752.439,NSM-F04-006,1249,Upper Seal Harbour Au Mine,Au,0,0,0
+13956,Mineral Industries Ltd. Blacksmith Shop Dolliver Mountain Mine,producer,2022.44,NSM-F04-006,1249,Upper Seal Harbour Au Mine,Au,0,0,0
+13957,Dominion Coal Company Ltd. #1A Colliery,producer,24595.284,NSM-G13-004,2969,Catalone Dolomite Deposit,Dolomite,0,0,0
+13958,H. Mitchell Old Bridgeport Colliery,producer,23782.243,NSM-G13-004,2969,Catalone Dolomite Deposit,Dolomite,0,0,0
+13959,Dominion Coal Company Ltd. #6 Colliery,producer,23444.869,NSM-G13-004,2969,Catalone Dolomite Deposit,Dolomite,0,0,0
+13960,Schooner Pond Mining Company Ltd. Slope,producer,23848.125,NSM-G13-004,2969,Catalone Dolomite Deposit,Dolomite,0,0,0
+13961,Consolidated Mining & Smelting Company of Canada Ltd. Salmon River Prospect,producer,784.329,NSM-D16-009,2982,Aureus West Gold Property (Fmr Dufferin West),Au,0,0,0
+13962,Crown Reserve Gold Mines Ltd. Salmon River Mine,producer,983.905,NSM-D16-009,2982,Aureus West Gold Property (Fmr Dufferin West),Au,0,0,0
+13963,Lake Eagle Gold Mining Company Mine,producer,830.369,NSM-D16-009,2982,Aureus West Gold Property (Fmr Dufferin West),Au,0,0,0
+13964,Eagle Mining Syndicate West Mine,producer,954.514,NSM-D16-009,2982,Aureus West Gold Property (Fmr Dufferin West),Au,0,0,0
+13965,Maple Leaf Gold Mining Company (Bluenose Ventures Syndicate) Salmon River Mine,producer,1440.528,NSM-D16-009,2982,Aureus West Gold Property (Fmr Dufferin West),Au,0,0,0
+13966,Montreal-London Gold & Silver Development Company (Dufferin Gold Mining Company) Mine,producer,327.262,NSM-D16-009,2982,Aureus West Gold Property (Fmr Dufferin West),Au,0,0,1
+13967,Alpha Gold Syndicate Lake Catcha Mine,producer,1084.745,NSM-D11-004,244,Lake Catcha Au District,Au,0,0,0
+13968,F.W. Hanright & Co. Lake Catcha Sheba Lead Mine,producer,904.201,NSM-D11-004,244,Lake Catcha Au District,Au,0,0,0
+13969,J.B. Neily & Company Lake Catcha North Mine,producer,927.705,NSM-D11-004,244,Lake Catcha Au District,Au,0,0,0
+13970,Lake Catcha Consolidated Mining Company Mine,producer,987.595,NSM-D11-004,244,Lake Catcha Au District,Au,0,0,0
+13971,A.C. Cogswell Mine,producer,538.025,NSM-D11-004,244,Lake Catcha Au District,Au,0,0,0
+13972,Lake Catcha Tailings Company East Chezzetcook Mine,producer,574.399,NSM-D11-004,244,Lake Catcha Au District,Au,0,0,0
+13973,Oxford Gold Mining Company Lake Catcha Mine,producer,44.425,NSM-D11-004,244,Lake Catcha Au District,Au,0,1,1
+13974,Petpeswick Mining Company Lake Catcha Lake Lead Mine,producer,689.698,NSM-D11-004,244,Lake Catcha Au District,Au,0,0,0
+13975,Petpeswick Mining Company Coleman Mine,producer,44.425,NSM-D11-004,244,Lake Catcha Au District,Au,0,1,1
+13976,Dalhousie Copper Mining Company of Nova Scotia Mine,producer,11721.156,NSM-A10-002,2998,Stanburne,Au,0,0,0
+13977,Crane Iron Company (Dominion Iron & Steel Company) Burns Prospect,producer,85.118,NSM-F05-017,1280,Erinville Fe Mine (Burns Mine),Fe,0,1,1
+13978,Acadia Iron Company East Mines Gory Brook Mine,producer,541.431,NSM-E05-007,636,Londonderry Iron District (East Mines),Fe,0,0,0
+13979,Donovan Mining Company (Ecum Secum Gold Fields Ltd.) Malcolm Cameron Mine,producer,409.319,NSM-D16-004,410,Ecum Secum Au District,Au,0,0,1
+13980,Pittsburgh Company Ecum Secum Mine,producer,342.974,NSM-D16-004,410,Ecum Secum Au District,Au,0,0,1
+13981,Westminster Gold Mining Company Gold Ledge Mine,producer,395.032,NSM-D16-004,410,Ecum Secum Au District,Au,0,0,1
+13982,Treasure Island Mining Company Fleet Settlement Mine,producer,1523.853,NSM-D16-004,410,Ecum Secum Au District,Au,0,0,0
+13983,Fenwick Coal Company Colliery,producer,6358.939,NSM-H16-001,2131,Brookdale Mn Quarry,Mn,0,0,0
+13984,St. George No.9 Fenwick Mine,producer,6468.374,NSM-H16-001,2131,Brookdale Mn Quarry,Mn,0,0,0
+13985,Egerton Syndicate 15-Mile Stream Cornish MacLean Mine,producer,74.714,NSM-E02-010,440,Fifteen Mile Stream Gold District,Au,0,1,1
+13986,New Egerton Gold Mining Company 15-Mile Stream East Egerton Mine,producer,69.453,NSM-E02-010,440,Fifteen Mile Stream Gold District,Au,0,1,1
+13987,New Egerton Gold Mining Company 15-Mile Stream Mother Seigel Mine,producer,184.79,NSM-E02-010,440,Fifteen Mile Stream Gold District,Au,0,0,1
+13988,Sherbrooke Company 15-Mile Stream Jackson Lead Mine,producer,378.948,NSM-E02-010,441,Fifteen Mile Stream Gold District,Au,0,0,2
+13989,Bass River of Five Islands Baynes & Soley Mine,producer,27.027,NSM-H08-053,2777,Bass River of Five Islands Barite Mine,Barite,0,2,4
+13990,Bras d'Or Coal Company Ltd. #5 (Sunbeam) Slope,producer,14428.966,NSM-K08-009,2536,New Campbellton Dolomite Quarry,Dolomite,0,0,0
+13991,Bras d'Or Coal Company Ltd. Franklin Colliery,producer,14061.932,NSM-K08-009,2536,New Campbellton Dolomite Quarry,Dolomite,0,0,0
+13992,Nova Scotia Steel & Coal Company Sydney #3 (Florence) Colliery,producer,15135.158,NSM-K08-009,2536,New Campbellton Dolomite Quarry,Dolomite,0,0,0
+13993,McConnell Gold Mining Company Forest Hill Salmon River Lead Mine,producer,400.429,NSM-F05-012,3103,Forest Hill Gold District,Au,0,0,1
+13994,McConnell Gold Mining Company Forest Hill McPherson (East) Mine,producer,282.979,NSM-F05-012,3103,Forest Hill Gold District,Au,0,0,1
+13995,Modstock Gold Mining Company (Nova Rich Gold Mines Ltd.) Forest Hill Office Mine,producer,126.566,NSM-F05-012,3103,Forest Hill Gold District,Au,0,0,1
+13996,Modstock Gold Mining Company Forest Hill Salmon River Lead Mine,producer,315.164,NSM-F05-012,3103,Forest Hill Gold District,Au,0,0,1
+13997,Modstock Gold Mining Company (Nova Rich Gold Mines Ltd.) Forest Hill Schoolhouse (Strathcona) Mine,producer,231.738,NSM-F05-012,3103,Forest Hill Gold District,Au,0,0,1
+13998,Phoenix Gold Mining Company Forest Hill Mine,producer,385.285,NSM-F05-012,3103,Forest Hill Gold District,Au,0,0,1
+13999,Seabright Resources Inc. 1900 East Kennedy Belt Prospect,producer,106.205,NSM-F05-012,3104,Forest Hill Gold District,Au,0,0,1
+14000,Seabright Resources Inc. Forest Hill (Teasdale) Mine,producer,1.001,NSM-F05-012,3103,Forest Hill Gold District,Au,1,1,1
+14001,Otter Lake Gold Mines Ltd. Mile Lake Cameron Mine,producer,2365.877,NSM-F05-012,3103,Forest Hill Gold District,Au,0,0,0
+14002,Mile Lake Mining Louisbourg Property Holdings Cameron Prospect,producer,2443.289,NSM-F05-012,3103,Forest Hill Gold District,Au,0,0,0
+14003,Cape Breton Company Ltd. Old Gardiner Mine,producer,23666.0,NSM-G13-004,2969,Catalone Dolomite Deposit,Dolomite,0,0,0
+14004,Dominion Coal Company Ltd. #25 Colliery,producer,23762.56,NSM-G13-004,2969,Catalone Dolomite Deposit,Dolomite,0,0,0
+14005,Dominion Coal Company Ltd. #24 Colliery,producer,20787.824,NSM-G13-004,2969,Catalone Dolomite Deposit,Dolomite,0,0,0
+14006,Glace Bay Mining Company Ltd. Harbour Mine,producer,23078.371,NSM-G13-004,2969,Catalone Dolomite Deposit,Dolomite,0,0,0
+14007,Dominion Coal Company Ltd. #1B & #26 Colliery,producer,25647.334,NSM-G13-004,2969,Catalone Dolomite Deposit,Dolomite,0,0,0
+14008,Dominion Coal Company Ltd. #8 (International) Colliery,producer,24383.038,NSM-G13-004,2969,Catalone Dolomite Deposit,Dolomite,0,0,0
+14009,International Coal Company Union Mine,producer,25082.046,NSM-G13-004,2969,Catalone Dolomite Deposit,Dolomite,0,0,0
+14010,Old French & English 11th Street Level,producer,25448.643,NSM-G13-004,2969,Catalone Dolomite Deposit,Dolomite,0,0,0
+14011,Dominion Coal Company Ltd. #4 (Caledonia) Colliery,producer,21632.418,NSM-G13-004,2969,Catalone Dolomite Deposit,Dolomite,0,0,0
+14012,Dominion Coal Company Ltd. #3 Colliery,producer,21182.427,NSM-G13-004,2969,Catalone Dolomite Deposit,Dolomite,0,0,0
+14013,Dominion Coal Company Ltd. #5 East Slope Colliery,producer,21648.261,NSM-G13-004,2969,Catalone Dolomite Deposit,Dolomite,0,0,0
+14014,"Dominion Coal Company Ltd. #2, #9 & #20 Colliery",producer,24397.436,NSM-G13-004,2969,Catalone Dolomite Deposit,Dolomite,0,0,0
+14015,Dominion Coal Company Ltd. #11 Colliery,producer,20612.654,NSM-G13-004,2969,Catalone Dolomite Deposit,Dolomite,0,0,0
+14016,Glace Bay Mining Company Ltd. Sterling Colliery,producer,23548.148,NSM-G13-004,2969,Catalone Dolomite Deposit,Dolomite,0,0,0
+14017,Glace Bay Mining Company Ltd. Main Roost Slope,producer,24650.7,NSM-G13-004,2969,Catalone Dolomite Deposit,Dolomite,0,0,0
+14018,Dominion Coal Company Ltd. #7 (Roost Colliery) Colliery,producer,25026.088,NSM-G13-004,2969,Catalone Dolomite Deposit,Dolomite,0,0,0
+14019,Glenbervie Lead Prospect,producer,85.416,NSM-E07-018,825,Glenbervie Pb Mine,Pb,0,1,1
+14020,Dominion Iron & Steel Company Glencoe Prospect,producer,12220.363,NSM-F14-061,1619,Churchview Dolomite Deposit,Dolomite,0,0,0
+14021,D.J. Beaton Prospect,producer,15572.53,NSM-F14-021,1551,Eden Clay (B) Occurrence,Clay,0,0,0
+14022,Zwickl & McClure St. Mary's River Lead Mine,producer,112.791,NSM-E08-020,916,Hirschfield Pb Prospect,Pb,0,0,1
+14023,Lawlor Brothers Mine,producer,6699.706,NSM-F15-039,1739,Loch Lomond (Kaiser Celestite Mine) Celestite Deposit,Sr,0,0,0
+14024,M.W. Lawlor No.3 Seam Prospect Level,producer,6842.329,NSM-F15-039,1739,Loch Lomond (Kaiser Celestite Mine) Celestite Deposit,Sr,0,0,0
+14025,Boston Richardson (New England) Mining Company Goldboro Mine,producer,48.839,NSM-F04-006,1247,Upper Seal Harbour Au Mine,Au,0,1,3
+14026,Exploration Orex Inc. Goldboro Prospect,producer,107.717,NSM-F04-006,1249,Upper Seal Harbour Au Mine,Au,0,0,2
+14027,Locarno Gold Mines Ltd. Goldboro Mine,producer,663.769,NSM-F04-006,1249,Upper Seal Harbour Au Mine,Au,0,0,0
+14028,New England Mining Company East Gold Brook Mine,producer,110.056,NSM-F04-006,1248,Upper Seal Harbour Au Mine,Au,0,0,2
+14029,Richardson Gold Mining Company Upper Seal Harbour Mine,producer,79.833,NSM-F04-006,1249,Upper Seal Harbour Au Mine,Au,0,1,2
+14030,Consolidated Gold Lake Mining Company Mine,producer,34.942,NSM-D15-005,365,Gold Lake Au District (Scraggy Lake Au Mine),Au,0,1,1
+14031,Abraham Lincoln Gold Mining Company Gold River Mine,producer,111.142,NSM-A09-003,2996,Gold River Au District,Au,0,0,1
+14032,Chester Basin Gold Syndicate Gold River Mine,producer,911.679,NSM-A09-003,2996,Gold River Au District,Au,0,0,0
+14033,Gold River Jumbo Mine,producer,758.371,NSM-A09-003,2996,Gold River Au District,Au,0,0,0
+14034,Gold River Mining Syndicate Ltd. North Star Mine,producer,777.697,NSM-A09-003,2996,Gold River Au District,Au,0,0,0
+14035,Lacey Gold Mining Company Ltd. Gold River Mine,producer,55.728,NSM-A09-003,2996,Gold River Au District,Au,0,1,1
+14036,T.N. Baker North Star Mine,producer,749.922,NSM-A09-003,2996,Gold River Au District,Au,0,0,0
+14037,Uniac Mines & Power Company Ltd. Vermillion Mine,producer,265.726,NSM-A09-003,2996,Gold River Au District,Au,0,0,1
+14038,Chester Basin Gold Syndicate Croft Hill Mine,producer,865.953,NSM-A09-003,2996,Gold River Au District,Au,0,0,0
+14039,Victor Mine,producer,461.229,NSM-A09-003,2996,Gold River Au District,Au,0,0,1
+14040,Gallagher Gold Mining Company Goldboro Mine,producer,192.326,NSM-F04-004,1244,Isaac's Harbour Au District,Au,0,0,1
+14041,Giffin Gold Mines Ltd. (Bluenose Gold Syndicate) Skunk Den Mine,producer,110.564,NSM-F04-004,1245,Isaac's Harbour Au District,Au,0,0,1
+14042,Goldfinch Mining Company (Mineral Industries Ltd.) Isaac's Harbour Mine,producer,505.384,NSM-F04-004,1244,Isaac's Harbour Au District,Au,0,0,0
+14043,Griffin Gold Mining Company Hattie Belt Prospect,producer,707.19,NSM-F04-004,1245,Isaac's Harbour Au District,Au,0,0,0
+14044,S. Sweet & Company South Mulgrave Mine,producer,360.345,NSM-F04-004,1244,Isaac's Harbour Au District,Au,0,0,1
+14045,Stormont Gold Mining Company South Mulgrave Mine,producer,172.744,NSM-F04-004,1244,Isaac's Harbour Au District,Au,0,0,1
+14046,Victoria Gold Mines Ltd. Goldboro Mine,producer,739.128,NSM-F04-004,1244,Isaac's Harbour Au District,Au,0,0,0
+14047,Hurricane Point Gold Mining Company Mine,producer,522.448,NSM-F04-004,1244,Isaac's Harbour Au District,Au,0,0,0
+14048,Beaver Hat Gold Mining Company Ltd. Lower Seal Harbour Mine,producer,255.603,NSM-F04-005,1246,Lower Seal Harbour Au Mine,Au,0,0,1
+14049,Seal Harbour Gold Mines Ltd. Dan Shaft,producer,196.623,NSM-F04-005,1246,Lower Seal Harbour Au Mine,Au,0,0,1
+14050,Bayne and Hayden Goldenville Mine,producer,106.246,NSM-E01-001,2723,Goldenville Au District,Au,0,0,2
+14051,Bluenose Gold Mining Company Springfield Mine,producer,47.429,NSM-E01-001,2726,Goldenville Au District,Au,0,1,1
+14052,Cobourg Mining Company Goldenville Mine,producer,314.108,NSM-E01-001,2726,Goldenville Au District,Au,0,0,1
+14053,Grapevine Mining Company Goldenville Mine,producer,139.247,NSM-E01-001,2723,Goldenville Au District,Au,0,0,2
+14054,Guysborough Mines Limited Stuart Mine,producer,14.871,NSM-E01-001,2724,Goldenville Au District,Au,1,1,3
+14055,Old Zwicker Grapevine #1 Mine,producer,151.688,NSM-E01-001,2723,Goldenville Au District,Au,0,0,2
+14056,Royal Oak Mining Company Gladstone Mine,producer,123.239,NSM-E01-001,2723,Goldenville Au District,Au,0,0,2
+14057,Royal Oak Mining Company Jumbo Lead Mine,producer,243.081,NSM-E01-001,2723,Goldenville Au District,Au,0,0,1
+14058,Sherbrooke Mines and Power Company (Goldenville Gold Mining Co.) Wellington Mine,producer,240.68,NSM-E01-001,2724,Goldenville Au District,Au,0,0,3
+14059,Sutherland Development Company Goldenville Mine,producer,15.039,NSM-E01-001,2723,Goldenville Au District,Au,1,1,2
+14060,Wellington Mining Company Dewar Lead Mine,producer,282.108,NSM-E01-001,2724,Goldenville Au District,Au,0,0,3
+14061,Stellarton Gold Mining Company Wentworth Mine,producer,400.695,NSM-E01-001,2725,Goldenville Au District,Au,0,0,1
+14062,New Glasgow Gold Mining Company Mine,producer,17.895,NSM-E01-001,2725,Goldenville Au District,Au,1,1,2
+14063,Acadia Coal Company Ltd. No.8 Colliery,producer,8350.207,NSM-E07-007,807,Websters Iron Mine,Fe,0,0,0
+14064,Greenwood Coal Mining Company Ltd. No.1 (Muirhead) Slope,producer,7868.709,NSM-E07-007,807,Websters Iron Mine,Fe,0,0,0
+14065,Harrigan Cove Gold Mining Co. Kent Archibald Mine,producer,165.807,NSM-D16-003,408,Harrigan Cove Au District,Au,0,0,4
+14066,McMann Brothers Harrigan Cove North Lead Mine,producer,73.81,NSM-D16-003,406,Harrigan Cove Au District,Au,0,2,4
+14067,St. Anthony Gold Mining Company (Atlantic Gold Mining Co.) Harrigan Cove Mine,producer,104.426,NSM-D16-003,409,Harrigan Cove Au District,Au,0,0,4
+14068,J.H. Stellar's Prendergast Prospect,producer,4976.633,NSM-E11-087,1088,Hines Sandstone Quarry (Red),Building Stone,0,0,0
+14069,Indian Path Waddelow Prospect,producer,48.095,NSM-A08-018,2944,Indian Path Au-W Mine,Au,0,1,3
+14070,Indian Path Tungsten Mines Ltd. Mine,producer,18.793,NSM-A08-018,2942,Indian Path Au-W Mine,Au,1,1,2
+14071,A.J. Campbell & Sons No.2 Mine,producer,250.169,NSM-K03-050,2388,Inverness (Broad Cove) Coal Deposit,Coal,0,0,1
+14072,Angus MacDonald (Beaton No.2) Slope,producer,888.276,NSM-K03-050,2388,Inverness (Broad Cove) Coal Deposit,Coal,0,0,0
+14073,Broad Cove Coal Company (S.J. Doucet & Sons Ltd. Rosebank No.1) Penn Hussey Mine,producer,219.312,NSM-K03-050,2388,Inverness (Broad Cove) Coal Deposit,Coal,0,0,1
+14074,Hugh Beaton (Hillside) Level,producer,1053.214,NSM-K03-050,2388,Inverness (Broad Cove) Coal Deposit,Coal,0,0,0
+14075,Inverness Rail & Coal Company No.1 (Margaree Steamship Company Ltd. MacDonald No.3) Colliery,producer,1266.614,NSM-K03-050,2388,Inverness (Broad Cove) Coal Deposit,Coal,0,0,0
+14076,Inverness Rail & Coal Company No.2 (Margaree Steamship Company No.1) Colliery,producer,557.764,NSM-K03-050,2388,Inverness (Broad Cove) Coal Deposit,Coal,0,0,0
+14077,Inverness Rail & Coal Company No.4 (A.J. Campbell & Sons No.1) Colliery,producer,839.217,NSM-K03-050,2388,Inverness (Broad Cove) Coal Deposit,Coal,0,0,0
+14078,Joe D. MacIsaac Main Slope,producer,1014.95,NSM-K03-050,2388,Inverness (Broad Cove) Coal Deposit,Coal,0,0,0
+14079,Margaree Steamship Company Ltd. MacDonald No.2 (North End) Slope,producer,653.662,NSM-K03-050,2388,Inverness (Broad Cove) Coal Deposit,Coal,0,0,0
+14080,Ron Delaney Slope,producer,490.175,NSM-K03-050,2388,Inverness (Broad Cove) Coal Deposit,Coal,0,0,1
+14081,S.J. Doucet & Sons Ltd. Rosebank No.1 Colliery,producer,488.096,NSM-K03-050,2388,Inverness (Broad Cove) Coal Deposit,Coal,0,0,1
+14082,Inverness No.5 (Margaree Steamship Company MacDonald No.5 (William Cameron)) Colliery,producer,141.04,NSM-K03-050,2388,Inverness (Broad Cove) Coal Deposit,Coal,0,0,1
+14083,"Inverness Rail & Coal Company No.3 (Inverness No.1 East, No. 3 Level) Colliery",producer,660.716,NSM-K03-050,2388,Inverness (Broad Cove) Coal Deposit,Coal,0,0,0
+14084,John A. McLellan & Sons Main Slope,producer,183.708,NSM-K03-050,2388,Inverness (Broad Cove) Coal Deposit,Coal,0,0,1
+14085,S.J. Doucet & Sons Ltd. Rosebank No.2 Colliery,producer,619.105,NSM-K03-050,2388,Inverness (Broad Cove) Coal Deposit,Coal,0,0,0
+14086,S.J. Doucet & Sons Ltd. Rosebank No.3 Colliery,producer,555.107,NSM-K03-050,2388,Inverness (Broad Cove) Coal Deposit,Coal,0,0,0
+14087,S.J. Doucet & Sons Ltd. Rosebank No.5 Colliery,producer,586.997,NSM-K03-050,2388,Inverness (Broad Cove) Coal Deposit,Coal,0,0,0
+14088,S.J. Doucet & Sons Rosebank No.2 Eastern 'Steep' Slope,producer,688.041,NSM-K03-050,2388,Inverness (Broad Cove) Coal Deposit,Coal,0,0,0
+14089,R. Drummond Iron Brook Prospect,producer,3692.059,NSM-F14-061,1616,Churchview Dolomite Deposit,Dolomite,0,0,0
+14090,Dominion Iron & Steel Company Ingraham Ironville Mine,producer,395.76,NSM-K01-012,3043,"Ingraham Mine Ba, Fe Occurrence",Ba,0,0,1
+14091,Isaac's Harbour North Star Decline,producer,63.025,NSM-F04-018,2957,North Star Au Mine,Au,0,2,4
+14092,Betts Brothers Silver Leaf Slope,producer,24046.503,NSM-H16-001,2131,Brookdale Mn Quarry,Mn,0,0,0
+14093,Canadian Coal Company Fundy No.6 Slope,producer,23671.86,NSM-H16-001,2131,Brookdale Mn Quarry,Mn,0,0,0
+14094,Emmerson Coal Company Fundy No.5 (Green Crow) Colliery,producer,24074.901,NSM-H16-001,2131,Brookdale Mn Quarry,Mn,0,0,0
+14095,Fundy Coal Company No.1 Colliery,producer,23983.252,NSM-H16-001,2131,Brookdale Mn Quarry,Mn,0,0,0
+14096,General Mining Association Fundy Seam Level,producer,24976.05,NSM-H16-001,2131,Brookdale Mn Quarry,Mn,0,0,0
+14097,General Mining Association Joggins Main Seam Level,producer,25898.495,NSM-H16-001,2131,Brookdale Mn Quarry,Mn,0,0,0
+14098,Hillcrest Mining Company Colliery,producer,23140.215,NSM-H16-001,2131,Brookdale Mn Quarry,Mn,0,0,0
+14099,Joggins Coal Company Ltd. Bayview No.8 (Green Crow) Colliery,producer,24564.235,NSM-H16-001,2131,Brookdale Mn Quarry,Mn,0,0,0
+14100,Joggins Coal Mining Association No.1 Slope,producer,25257.524,NSM-H16-001,2131,Brookdale Mn Quarry,Mn,0,0,0
+14101,Joggins Coal Mining Association No.2 Slope,producer,24322.014,NSM-H16-001,2131,Brookdale Mn Quarry,Mn,0,0,0
+14102,Joggins Coal Mining Association No.3 Slope,producer,23591.161,NSM-H16-001,2131,Brookdale Mn Quarry,Mn,0,0,0
+14103,Joggins Coal Mining Company Cumberland Slope,producer,24416.379,NSM-H16-001,2131,Brookdale Mn Quarry,Mn,0,0,0
+14104,"Maritime Coal, Railway & Power Company Casey Slope",producer,24559.416,NSM-H16-001,2131,Brookdale Mn Quarry,Mn,0,0,0
+14105,"Maritime Coal, Railway & Power Company Joggins No.7 Colliery",producer,25710.055,NSM-H16-001,2131,Brookdale Mn Quarry,Mn,0,0,0
+14106,"Maritime Coal, Railway & Power Company Spud Slope",producer,24781.058,NSM-H16-001,2131,Brookdale Mn Quarry,Mn,0,0,0
+14107,National Coal Company Slope,producer,23033.795,NSM-H16-001,2131,Brookdale Mn Quarry,Mn,0,0,0
+14108,Shore Coal Company Seashore Slope,producer,24781.763,NSM-H16-001,2131,Brookdale Mn Quarry,Mn,0,0,0
+14109,Trestle Brook Coal Company Slope,producer,23179.395,NSM-H16-001,2131,Brookdale Mn Quarry,Mn,0,0,0
+14110,Atlantic Coal Company (Barnes) Jubilee No.2 Slope,producer,16234.285,NSM-H16-001,2131,Brookdale Mn Quarry,Mn,0,0,0
+14111,Bayside Coal Company Jubilee No.1 Slope,producer,16230.921,NSM-H16-001,2131,Brookdale Mn Quarry,Mn,0,0,0
+14112,Carter Coal Company No.1 Slope,producer,14985.016,NSM-H16-001,2131,Brookdale Mn Quarry,Mn,0,0,0
+14113,John Rector Slope,producer,16129.659,NSM-H16-001,2131,Brookdale Mn Quarry,Mn,0,0,0
+14114,"Maritime Coal, Railway & Power Company Black Diamond Slope",producer,14528.563,NSM-H16-001,2131,Brookdale Mn Quarry,Mn,0,0,0
+14115,New Jubilee Coal Company (Shaw) Slope,producer,16078.63,NSM-H16-001,2131,Brookdale Mn Quarry,Mn,0,0,0
+14116,Phoenix Coal Company Carter No.2 Slope,producer,15740.002,NSM-H16-001,2131,Brookdale Mn Quarry,Mn,0,0,0
+14117,William Taylor Jubilee No.1 Main Slope,producer,16337.431,NSM-H16-001,2131,Brookdale Mn Quarry,Mn,0,0,0
+14118,American Smelting & Refining (Bower Mining) Company Snare Lake Prospect,producer,5537.926,NSM-A04-003,9,Kemptville Au District,Au,0,0,0
+14119,Colchester Coal Mines Limited (Elite Anthracite Coal Company) Kemptown No.3 Slope,producer,3429.055,NSM-E06-008,727,Upper Kemptown Fe Mine (Munroe Shaft),Fe,0,0,0
+14120,"Nova Scotia Coal, Iron & Railway Company Kemptown No.1 Mine",producer,3373.139,NSM-E06-008,727,Upper Kemptown Fe Mine (Munroe Shaft),Fe,0,0,0
+14121,Bower & Miller Gold Mining Company Kemptville Mine,producer,542.105,NSM-A04-003,9,Kemptville Au District,Au,0,0,0
+14122,Bower Mining Co. Ltd. No.2 Desaulnier Mine,producer,70.212,NSM-A04-003,8,Kemptville Au District,Au,0,1,1
+14123,Cowan Gold Mining Company Kemptville Mine,producer,567.236,NSM-A04-003,9,Kemptville Au District,Au,0,0,0
+14124,Kempt Gold Mining Company Kemptville Mine,producer,71.046,NSM-A04-003,8,Kemptville Au District,Au,0,1,1
+14125,Yarmouth Development & Mining Company Kemptville Mine,producer,610.303,NSM-A04-003,9,Kemptville Au District,Au,0,0,0
+14126,G.A. Cameron Mine,producer,176.276,NSM-E02-002,437,Killag Au District,Au,0,0,4
+14127,G.W. Stuart & Associates Caisson Mine,producer,183.519,NSM-E02-002,437,Killag Au District,Au,0,0,4
+14128,Killag Sweet Gold Mines Inc. Mine,producer,90.462,NSM-E02-002,438,Killag Au District,Au,0,1,2
+14129,Old Provincial Mining Company (Killag Gold Mines Ltd.) Mine,producer,112.476,NSM-E02-002,437,Killag Au District,Au,0,0,4
+14130,Sheet Harbour Gold Mining Company Little Klondyke (Robert Hall) Mine,producer,161.671,NSM-E02-002,435,Killag Au District,Au,0,0,3
+14131,Ainslie Mining & Milling Company (Flour-Bar Mines Ltd.) T.E. Campbell Mine,producer,15615.76,NSM-F14-061,1615,Churchview Dolomite Deposit,Dolomite,0,0,0
+14132,Ainslie Mining & Milling Company (Barytes Ltd.) MacMillan Mine,producer,15840.526,NSM-F14-061,1615,Churchview Dolomite Deposit,Dolomite,0,0,0
+14133,Henderson & Potts Lower Johnson Mine,producer,14121.183,NSM-F14-061,1615,Churchview Dolomite Deposit,Dolomite,0,0,0
+14134,Gairlock Mining Company D.J. MacDougall Mine,producer,15855.406,NSM-F14-061,1615,Churchview Dolomite Deposit,Dolomite,0,0,0
+14135,Barytes Ltd. J.A. MacDougall East Lake Ainslie Mine,producer,13920.157,NSM-F14-061,1615,Churchview Dolomite Deposit,Dolomite,0,0,0
+14136,North American Mining & Chemical Corporation Ltd. MacKay (Evans) Mine,producer,12940.195,NSM-F14-061,1615,Churchview Dolomite Deposit,Dolomite,0,0,0
+14137,Prasac Ltd. Lake Charlotte No.4 (Ellsin Decline) Mine,producer,15.304,NSM-D14-008,342,Lake Charlotte Au District,Au,1,1,2
+14138,Prasac Ltd. Lake Charlotte No.32 Adit,producer,15.303,NSM-D14-008,344,Lake Charlotte Au District,Au,1,1,1
+14139,General Mining Association Old Lingan Colliery,producer,28268.516,NSM-G13-004,2969,Catalone Dolomite Deposit,Dolomite,0,0,0
+14140,Nova Scotia Steel & Coal Company Sydney #4 (Scotia) Colliery,producer,12768.13,NSM-K08-009,2536,New Campbellton Dolomite Quarry,Dolomite,0,0,0
+14141,Maple Leaf Mining & Development Company Jubilee (Gilmac) Prospect,producer,4903.088,NSM-F15-036,1736,Ottawa Brook Gypsum Deposit,Gypsum,0,0,0
+14142,Nova Scotia Steel & Coal Company Sydney #7 (Alexander) Colliery,producer,13647.845,NSM-K08-009,2536,New Campbellton Dolomite Quarry,Dolomite,0,0,0
+14143,Old Sydney Collieries Ltd. Lloyd Cove #7 Mine,producer,13350.442,NSM-K08-009,2536,New Campbellton Dolomite Quarry,Dolomite,0,0,0
+14144,Canadian Consolidated Coal Company Richmond County Colliery,producer,20.4,NSM-F11-030,1440,Richmond (Little River) Coal Deposit,Coal,1,1,5
+14145,Richmond Coal Mines Ltd. Little River Shaft,producer,18.031,NSM-F11-030,1439,Richmond (Little River) Coal Deposit,Coal,1,3,5
+14146,Lochaber Gold Mining Company Prospect,producer,9216.506,NSM-E02-010,441,Fifteen Mile Stream Gold District,Au,0,0,0
+14147,Londonderry Iron and Mining Company Old Mountain No.3 Level,producer,401.13,NSM-E05-055,693,Londonderry Fe Mine (Old Mountain Mines),Fe,0,0,2
+14148,Londonderry Iron and Mining Company Cook's Brook South Levels,producer,151.086,NSM-E05-057,698,Cook Brook Fe Mine (Londonderry),Fe,0,0,3
+14149,Londonderry Iron and Mining Company Old Mountain No.1 Level,producer,210.88,NSM-E05-055,693,Londonderry Fe Mine (Old Mountain Mines),Fe,0,0,1
+14150,Steel Company of Canada Jamme Shaft,producer,248.305,NSM-E05-056,696,Londonderry Fe District (Martins Brook Workings),Fe,0,0,1
+14151,Steel Company of Canada West Mines Dufferin Shaft,producer,431.07,NSM-E05-058,703,Londonderry Fe Mines (West Mines),Fe,0,0,1
+14152,Steel Company of Canada West Mines Farnan Shaft,producer,322.621,NSM-E05-058,702,Londonderry Fe Mines (West Mines),Fe,0,0,1
+14153,Steel Company of Canada West Mines Lear Shaft,producer,206.37,NSM-E05-058,703,Londonderry Fe Mines (West Mines),Fe,0,0,2
+14154,Steel Company of Canada West Mines No.2 Level,producer,131.961,NSM-E05-058,703,Londonderry Fe Mines (West Mines),Fe,0,0,2
+14155,Steel Company of Canada West Mines No.6 Martin's Brook Level,producer,257.733,NSM-E05-056,696,Londonderry Fe District (Martins Brook Workings),Fe,0,0,1
+14156,Steel Company of Canada West Mines Cumberland Brook Mine,producer,104.081,NSM-E05-058,703,Londonderry Fe Mines (West Mines),Fe,0,0,2
+14157,Londonderry Iron and Mining Company Cook's Brook North Levels,producer,109.169,NSM-E05-057,698,Cook Brook Fe Mine (Londonderry),Fe,0,0,3
+14158,Derry Mine (Brooking Prospect),producer,69.61,NSM-E05-008,638,Derry Fe Mine (Brooking Mine),Fe,0,1,1
+14159,Acadia Iron Company East Mines Weatherbee Brook Mine,producer,1093.021,NSM-E05-007,636,Londonderry Iron District (East Mines),Fe,0,0,0
+14160,Wallace River Copper Mining Company East Slope,producer,1005.689,NSM-E12-008,1097,Flemming Brook Cu Mine (Lower Wentworth),Cu,0,0,0
+14161,Copper Crown Mining Company Betts (Chisholm) Mine,producer,114.183,NSM-E12-008,1097,Flemming Brook Cu Mine (Lower Wentworth),Cu,0,0,1
+14162,Franz Tiefengraber Tijer Mine,producer,109.204,NSM-K03-052,2392,Mabou Mines Coal Deposit,Coal,0,0,1
+14163,Mabou & Gulf Coal Company Mabou Mines Colliery,producer,47.55,NSM-K03-052,2392,Mabou Mines Coal Deposit,Coal,0,1,1
+14164,Margaree Steamship Company Ltd. W.N. MacDonald Slope,producer,143.786,NSM-K03-052,2392,Mabou Mines Coal Deposit,Coal,0,0,1
+14165,Eastern Coal Company Ltd. Slope,producer,10755.531,NSM-H16-001,2131,Brookdale Mn Quarry,Mn,0,0,0
+14166,Elvin Long & Company Lawson No.2 Slope,producer,13084.513,NSM-H16-001,2131,Brookdale Mn Quarry,Mn,0,0,0
+14167,Elvin Long & Company No.1 Slope,producer,12633.109,NSM-H16-001,2131,Brookdale Mn Quarry,Mn,0,0,0
+14168,J.H. Legere Lawson No.5 Slope,producer,12383.908,NSM-H16-001,2131,Brookdale Mn Quarry,Mn,0,0,0
+14169,J.T. Smith Slope,producer,10882.182,NSM-H16-001,2131,Brookdale Mn Quarry,Mn,0,0,0
+14170,John D. Betts Lawson No.3 Slope,producer,13272.926,NSM-H16-001,2131,Brookdale Mn Quarry,Mn,0,0,0
+14171,Lawson Coal Company Main Slope,producer,12682.274,NSM-H16-001,2131,Brookdale Mn Quarry,Mn,0,0,0
+14173,Munroe-McLellan Decline,producer,95.332,NSM-E06-016,737,East Mountain Mn Mine (Fraser Property),Mn,0,1,1
+14174,Finlayson Maple Brook Level,producer,13026.484,NSM-F14-021,1551,Eden Clay (B) Occurrence,Clay,0,0,0
+14175,Coastal Coal Company Mine,producer,11530.366,NSM-K08-009,2536,New Campbellton Dolomite Quarry,Dolomite,0,0,0
+14176,Cape Breton Metals Ltd. Meat Cove Decline,producer,49580.764,NSM-K10-016,2566,Galena Mine,Pb,0,0,0
+14177,Boularderie Coal Company Mill Creek Slope,producer,12045.459,NSM-K08-009,2536,New Campbellton Dolomite Quarry,Dolomite,0,0,0
+14178,Gold Eagle Mining Company Mine,producer,93.525,NSM-A02-004,3,Mill Village Au District,Au,0,1,2
+14179,K-V Mines (Beacon Gold Mines Ltd.) Main (Thompson) Mine,producer,134.652,NSM-A02-004,1,Mill Village Au District,Au,0,0,3
+14180,Evangeline Gold Mines Limited Sweet Mine,producer,29.977,NSM-E01-003,414,Miller Lake Au District,Au,0,1,2
+14181,Gold Syndicate Limited Naugler (New) Mine,producer,215.633,NSM-E01-003,417,Miller Lake Au District,Au,0,0,1
+14182,Liscomb Falls Gold Mining Company Mine,producer,26.693,NSM-E01-003,413,Miller Lake Au District,Au,0,1,1
+14183,Lonecloud Gold Mines Limited White Lead Prospect,producer,340.106,NSM-E01-003,417,Miller Lake Au District,Au,0,0,1
+14184,Miller Lake Gold Mining Company Boak Prospect,producer,78.034,NSM-E01-003,415,Miller Lake Au District,Au,0,1,2
+14185,Miller Lake Gold Mining Company Lonecloud Prospect,producer,400.544,NSM-E01-003,417,Miller Lake Au District,Au,0,0,1
+14186,Shanghai Gold Mining Company Mine,producer,615.076,NSM-D11-002,243,Lawerencetown Au District,Au,0,0,0
+14187,North Anna Gold Company (McMillan & Gladwin) Gammon Lake Discovery Prospect,producer,1409.475,NSM-D11-002,243,Lawerencetown Au District,Au,0,0,0
+14188,Westminster Gold Mining Company Nickie Lead Mine,producer,65.768,NSM-D11-002,243,Lawerencetown Au District,Au,0,1,1
+14189,Crooks Belt Mine,producer,620.502,NSM-D11-002,243,Lawerencetown Au District,Au,0,0,0
+14190,Caledonia Mining Company Molega Mine,producer,465.485,NSM-A07-003,57,Molega  Au District,Au,0,0,1
+14191,Frank V. Kempton (Stewart & Spidell) Taul Lead Mine,producer,246.74,NSM-A07-003,57,Molega  Au District,Au,0,0,1
+14192,Malaga Mining Company Chester Mill (Richland Gold Mines Ltd.) Mine,producer,72.036,NSM-A07-003,56,Molega  Au District,Au,0,1,1
+14193,Markland Mining Company (Boston Gold Mining Company) East Ballou Mine,producer,331.697,NSM-A07-003,57,Molega  Au District,Au,0,0,2
+14194,Minneapolis and Molega Mining Company Mine,producer,628.577,NSM-A07-003,58,Molega  Au District,Au,0,0,0
+14195,Parker and Douglas Company Big Ballou Mine,producer,168.127,NSM-A07-003,57,Molega  Au District,Au,0,0,1
+14196,"Ponhook Mining Company (Malaga Mining Company, Porcupine North Star Gold Mines Ltd.) Middle Rabbit P",producer,365.7,NSM-A07-003,56,Molega  Au District,Au,0,0,1
+14197,Queens Mines Ltd. (Parker and Douglas Company) Twin Lead Prospect,producer,167.175,NSM-A07-003,57,Molega  Au District,Au,0,0,1
+14198,Bluenose Gold Mining Company Montague Mine,producer,166.235,NSM-D12-001,246,Montague Au District,Au,0,0,1
+14199,Golden Group Mining Company Annand (New Albion) Mine,producer,42.063,NSM-D12-001,246,Montague Au District,Au,0,1,1
+14200,Golden Group Mining Company Belt Lead McAskill's Mine,producer,797.27,NSM-D12-001,246,Montague Au District,Au,0,0,0
+14201,Loon Brook Gold Mining (Clark Gold Mines Corp.) Company Old Skerry Mine,producer,551.928,NSM-D12-001,247,Montague Au District,Au,0,0,0
+14202,Montague Gold Mines Ltd. Lawson (Old Albion) Mine,producer,748.92,NSM-D12-001,247,Montague Au District,Au,0,0,0
+14203,Montague Gold Mines Ltd. Mine,producer,594.769,NSM-D12-001,247,Montague Au District,Au,0,0,0
+14204,R.G. Leckie & Company St. Patrick Prospect,producer,595.498,NSM-D12-001,247,Montague Au District,Au,0,0,0
+14205,Rose Gold Mining Company East Montague Mines Prospect,producer,275.78,NSM-D12-001,246,Montague Au District,Au,0,0,1
+14206,Salisbury Gold Mining Company Mine,producer,291.717,NSM-D12-001,246,Montague Au District,Au,0,0,1
+14207,Union Gold Mining Company West Mine,producer,770.841,NSM-D12-001,247,Montague Au District,Au,0,0,0
+14208,Symonds Kaye Mine,producer,349.648,NSM-D12-001,247,Montague Au District,Au,0,0,1
+14209,Golden Group Mining Company Nugget Mine,producer,628.303,NSM-D12-001,246,Montague Au District,Au,0,0,0
+14210,Maritime Gold Mines Ltd. Burrows Prospect,producer,96.878,NSM-D15-003,359,Moose River Gold Mine,Au,0,1,1
+14211,Scheelite Mines Ltd. Stillwater Mine,producer,102.866,NSM-D15-012,2865,Moose River Tungsten Deposit,W,0,0,1
+14212,Cole's Comstock Lead Mine,producer,399.311,NSM-D15-003,359,Moose River Gold Mine,Au,0,0,1
+14213,Seabright Exploration Inc. Touquoy Open Pit,producer,168.819,NSM-D15-003,359,Moose River Gold Mine,Au,0,0,1
+14214,Consolidated Mines of Canada Ltd. Moose River Roothog Mine,producer,188.808,NSM-D15-003,359,Moose River Gold Mine,Au,0,0,1
+14215,Damos Touqouy Alex Taylor Lead Mine,producer,52.823,NSM-D15-003,359,Moose River Gold Mine,Au,0,1,1
+14216,G & K Gold Mining Company Magill Mine,producer,109.168,NSM-D15-003,359,Moose River Gold Mine,Au,0,0,1
+14217,Moose River Gold Mining Company North Sutherland Lead Mine,producer,419.236,NSM-D15-003,359,Moose River Gold Mine,Au,0,0,1
+14218,Moose River Gold Mining Company Taylor's Big North Lead Prospect,producer,359.98,NSM-D15-003,359,Moose River Gold Mine,Au,0,0,1
+14219,Touquoy Gold Mining Company Kaulbach Shaft,producer,18.118,NSM-D15-003,359,Moose River Gold Mine,Au,1,1,1
+14220,Moose River Gold Mining Company Little North Lead Shaft,producer,272.23,NSM-D15-003,359,Moose River Gold Mine,Au,0,0,1
+14221,Higgins & Lawlor Moose River Mines Prospect,producer,274.022,NSM-D15-003,360,Moose River Gold Mine,Au,0,0,1
+14222,Moose River Gold Mines Ltd. (Dr. Sutherland) Prospect,producer,416.168,NSM-D15-003,360,Moose River Gold Mine,Au,0,0,1
+14223,Seabright Exploration Inc. Higgins & Lawlor Moose River Decline,producer,254.125,NSM-D15-003,360,Moose River Gold Mine,Au,0,0,1
+14224,Boston & Goldenville Gold Mining Company Hamilton (Main) Mine,producer,24.339,NSM-D16-002,405,Moosehead Gold Mine (Shiers Point),Au,1,1,1
+14225,Arlington Gold Mining Company Mine,producer,386.615,NSM-D15-004,362,Mooseland Au District,Au,0,0,2
+14226,Beneficiary Gold Mining Company Furnace Lead Mine,producer,237.4,NSM-D15-004,362,Mooseland Au District,Au,0,0,3
+14227,Hecla Mining Company of Canada Ltd. Mooseland Mine,producer,16.977,NSM-D15-004,361,Mooseland Au District,Au,1,2,3
+14228,Mooseland Fraser Prospect,producer,131.113,NSM-D15-004,362,Mooseland Au District,Au,0,0,3
+14229,Mooseland Gold Mining Company Stemshorn Mine,producer,40.128,NSM-D15-004,363,Mooseland Au District,Au,0,1,4
+14230,Mooseland Mining Syndicate Big South Lead Prospect,producer,551.771,NSM-D15-004,362,Mooseland Au District,Au,0,0,0
+14231,Wallace Jackson Anna Lead Prospect,producer,397.615,NSM-D15-004,362,Mooseland Au District,Au,0,0,2
+14232,Azure Resources Corporation Mooseland Decline,producer,71.415,NSM-D15-004,362,Mooseland Au District,Au,0,1,3
+14233,Humber Gold Mining Company Shaft,producer,89.394,NSM-D15-004,362,Mooseland Au District,Au,0,1,3
+14234,T.D. Archibald & Company #4 Pit,producer,16873.431,NSM-G13-004,2969,Catalone Dolomite Deposit,Dolomite,0,0,0
+14235,Beaver Coal Company Ltd. Colliery,producer,10452.001,NSM-G13-004,2969,Catalone Dolomite Deposit,Dolomite,0,0,0
+14236,Isle Royal Coal Company Silver Lake Slope,producer,11231.531,NSM-G13-004,2969,Catalone Dolomite Deposit,Dolomite,0,0,0
+14237,F.J. Hogan I.X.L  (W.P.C. Inglis) Burnt Mine,producer,1188.569,NSM-D13-004,280,Mount Uniacke Au District,Au,0,0,0
+14238,John Dunbrack Mine,producer,1294.287,NSM-D13-004,280,Mount Uniacke Au District,Au,0,0,0
+14239,Montreal Mining Association (Mount Uniacke Company) Mine,producer,609.768,NSM-D13-004,280,Mount Uniacke Au District,Au,0,0,0
+14240,National Mining Company Prince of Wales Mine,producer,173.937,NSM-D13-004,280,Mount Uniacke Au District,Au,0,0,1
+14241,Orleans Mines Ltd. Contract Lead Mine,producer,641.337,NSM-D13-004,280,Mount Uniacke Au District,Au,0,0,0
+14242,Phoenix Land & Development Company Mount Uniacke Mine,producer,734.863,NSM-D13-004,280,Mount Uniacke Au District,Au,0,0,0
+14243,Queens Mines Ltd. Old Queen Shaft Mine,producer,212.678,NSM-D13-004,280,Mount Uniacke Au District,Au,0,0,1
+14244,The Montreal Company Contract Lead East Mine,producer,772.749,NSM-D13-004,280,Mount Uniacke Au District,Au,0,0,0
+14245,West Lake Development Company Mount Uniacke Mine,producer,449.212,NSM-D13-004,280,Mount Uniacke Au District,Au,0,0,1
+14247,Anglo Coal Company Ltd. #1 Colliery,producer,722.207,NSM-K08-009,2536,New Campbellton Dolomite Quarry,Dolomite,0,0,0
+14248,Anglo Coal Company Ltd. #2 Slope,producer,376.11,NSM-K08-009,2536,New Campbellton Dolomite Quarry,Dolomite,0,0,1
+14249,Anglo Coal Company Ltd. #3 Slope,producer,806.91,NSM-K08-009,2536,New Campbellton Dolomite Quarry,Dolomite,0,0,0
+14250,C.J. Campbell New Campbellton Level,producer,981.518,NSM-K08-009,2536,New Campbellton Dolomite Quarry,Dolomite,0,0,0
+14251,Acadia Coal Company Ltd. Linacy No.5 Slope,producer,13422.152,NSM-E07-007,807,Websters Iron Mine,Fe,0,0,0
+14252,"Crown Coal, Brick & Pottery Company Slope",producer,13882.038,NSM-E07-007,807,Websters Iron Mine,Fe,0,0,0
+14253,Linacy Coal Company Hughes Slope,producer,13223.7,NSM-E07-007,807,Websters Iron Mine,Fe,0,0,0
+14255,Montreal & New Glasgow Coal Mining Company Haliburton Shaft,producer,14996.995,NSM-E07-062,881,Marshdale Gabbro Quarry,Aggregate,0,0,0
+14256,Copper Crown Mining Company New Lairg (Landsdowne) Mine,producer,25.505,NSM-E07-002,797,Lansdowne Cu Deposit (New Lairg),Cu,0,1,3
+14257,New Ross Manganese Company Dr. Cain Mine,producer,10.2,NSM-A16-007,2885,Cain and Riddle Mn Mines and Marpic Shaft,Mn,1,1,3
+14258,Consolidated Manganese Company G.H. Riddle Mine,producer,141.801,NSM-A16-007,182,Cain and Riddle Mn Mines and Marpic Shaft,Mn,0,0,2
+14259,Marpic Explorations Ltd. New Ross Mine,producer,137.91,NSM-A16-007,183,Cain and Riddle Mn Mines and Marpic Shaft,Mn,0,0,3
+14260,Nova Scotia Manganese Company Dean & Chapter Mine,producer,151.129,NSM-A16-006,3001,Dean and Chapter Mn Mine (Upper Mine),Mn,0,0,1
+14261,Nova Scotia Molybdenum Company Walker Prospect,producer,8616.482,NSM-A16-007,182,Cain and Riddle Mn Mines and Marpic Shaft,Mn,0,0,0
+14262,Cape Breton Development Corporation Princess Mine New Victoria Auxiliary Air Shaft,producer,24417.002,NSM-K08-009,2536,New Campbellton Dolomite Quarry,Dolomite,0,0,0
+14263,Dominion Coal Company Ltd. #17 Colliery,producer,23959.841,NSM-K08-009,2536,New Campbellton Dolomite Quarry,Dolomite,0,0,0
+14264,Dominion Coal Company Ltd. #18 Colliery,producer,25227.236,NSM-K01-001,2161,"Coxheath Cu, Mo, Co, Au, Ag Deposit",Cu,0,0,0
+14265,Cape Breton Development Corporation Lingan Colliery,producer,28627.94,NSM-K01-001,2161,"Coxheath Cu, Mo, Co, Au, Ag Deposit",Cu,0,0,0
+14266,Cape Breton Development Corporation Phalen Colliery,producer,28379.751,NSM-K01-001,2161,"Coxheath Cu, Mo, Co, Au, Ag Deposit",Cu,0,0,0
+14267,Dominion Coal Company Ltd. #12 Colliery,producer,26774.649,NSM-K01-001,2161,"Coxheath Cu, Mo, Co, Au, Ag Deposit",Cu,0,0,0
+14268,Dominion Coal Company Ltd. #14 Colliery,producer,27831.182,NSM-K01-001,2161,"Coxheath Cu, Mo, Co, Au, Ag Deposit",Cu,0,0,0
+14269,Dominion Coal Company Ltd. #15 Colliery,producer,27593.483,NSM-K01-001,2161,"Coxheath Cu, Mo, Co, Au, Ag Deposit",Cu,0,0,0
+14270,Dominion Coal Company Ltd. #16 Colliery,producer,26446.028,NSM-K01-001,2161,"Coxheath Cu, Mo, Co, Au, Ag Deposit",Cu,0,0,0
+14271,General Mining Association Barrachois Slope,producer,27696.699,NSM-K01-001,2161,"Coxheath Cu, Mo, Co, Au, Ag Deposit",Cu,0,0,0
+14272,Brookfield Gold Mining Company Libbey (McGuire) Mine,producer,1113.126,NSM-A07-004,59,Brookfield Au Mine,Au,0,0,0
+14273,King Fissure Gold Mines Ltd. North Brookfield Mine,producer,126.825,NSM-A07-004,59,Brookfield Au Mine,Au,0,0,1
+14274,North Brookfield Mining Company (Philadelphia Gold Mining Company) East Mine,producer,1321.493,NSM-A07-004,59,Brookfield Au Mine,Au,0,0,0
+14275,Ophir Gold Mining Company Bonanza (Golden Well) Prospect,producer,292.06,NSM-A07-004,59,Brookfield Au Mine,Au,0,0,1
+14276,Philadelphia Gold Mining Company Nelson Lead Prospect,producer,1085.448,NSM-A07-004,59,Brookfield Au Mine,Au,0,0,0
+14277,United Gold Fields of Nova Scotia King Fissure Mine,producer,95.473,NSM-A07-004,59,Brookfield Au Mine,Au,0,1,1
+14278,Feuchtwanger Mine,producer,1158.863,NSM-H01-008,3027,"Walton Pb, Zn, Ag, Ba Deposit",Pb,0,0,0
+14279,Chignecto Development Company Rambutte Slope,producer,6118.698,NSM-H16-001,2131,Brookdale Mn Quarry,Mn,0,0,0
+14280,New Dominion Coal Company Ladysmith Mine,producer,6093.849,NSM-H16-001,2131,Brookdale Mn Quarry,Mn,0,0,0
+14281,North Springhill Mining Company Ltd. Slope,producer,6146.138,NSM-H16-001,2131,Brookdale Mn Quarry,Mn,0,0,0
+14282,North Springhill Seaman Slope,producer,6144.657,NSM-H16-001,2131,Brookdale Mn Quarry,Mn,0,0,0
+14283,Harbourside Coal Company Candy Mine,producer,15185.715,NSM-K01-001,2161,"Coxheath Cu, Mo, Co, Au, Ag Deposit",Cu,0,0,0
+14284,Harris & McMullan Clifton Iron Prospect,producer,9.852,NSM-E06-005,722,Clifton Mine Fe Mine and Ba Occurrence,Fe,1,1,1
+14285,Acadia Gold Mining Company Porter (Mill) Mine,producer,1121.058,NSM-D14-003,341,Oldham Au District,Au,0,0,0
+14286,Avon Gold Mines Ltd. Dunbrack (Hardman) Mine,producer,573.39,NSM-D14-003,341,Oldham Au District,Au,0,0,0
+14287,Boston & Oldham Company (St. Andrews Company) Mine,producer,975.221,NSM-D14-003,341,Oldham Au District,Au,0,0,0
+14288,Corwin Gold Mines Ltd. (Frederick Perrin) Mine,producer,3594.875,NSM-D14-003,341,Oldham Au District,Au,0,0,0
+14289,Donaldson (McLure & Associates) Bonanza Mine,producer,1874.536,NSM-D14-003,341,Oldham Au District,Au,0,0,0
+14290,Evangeline Gold & Copper Mines Ltd. Oldham Mine,producer,1836.769,NSM-D14-003,341,Oldham Au District,Au,0,0,0
+14291,Napier Mining Company Ltd. John E. Hardman Mine,producer,1656.055,NSM-D14-003,341,Oldham Au District,Au,0,0,0
+14292,Oldham Gold Mining Company Prince Mine,producer,2656.741,NSM-D14-003,341,Oldham Au District,Au,0,0,0
+14293,Oldham Mining Company Schaeffer Lead Mine,producer,337.442,NSM-D14-003,341,Oldham Au District,Au,0,0,1
+14294,Oldham Sterling Gold Mining Company (Acadia Gold Mining Company) Sterling Mine,producer,716.131,NSM-D14-003,341,Oldham Au District,Au,0,0,0
+14295,Sterling Mining Company Frankfort Mine,producer,664.14,NSM-D14-003,341,Oldham Au District,Au,0,0,0
+14296,T.N. Baker Mine,producer,101.907,NSM-D14-003,341,Oldham Au District,Au,0,0,1
+14297,Whitehead Prospect,producer,236.788,NSM-D14-003,341,Oldham Au District,Au,0,0,1
+14298,Hall Belt Prospect,producer,1678.413,NSM-D14-003,341,Oldham Au District,Au,0,0,0
+14299,Gerald Cole Dowell Angular Prospect,producer,2293.526,NSM-D14-003,341,Oldham Au District,Au,0,0,0
+14300,Donaldson Prospect,producer,1845.467,NSM-D14-003,341,Oldham Au District,Au,0,0,0
+14301,A. Greenough Broussard Angular Big Five Prospect,producer,2460.682,NSM-D14-003,341,Oldham Au District,Au,0,0,0
+14302,Copper Crown Mining Company French River Tunnel,producer,156.586,NSM-E11-002,1003,Oliver Cu Occurrence (French River),Cu,0,0,2
+14303,Copper Crown Mining Company King Mine,producer,38.341,NSM-E13-005,1168,King Cu Mine,Cu,0,1,1
+14304,Oxford Coal Mining Company Jungle Road Slope,producer,7275.551,NSM-E13-005,1168,King Cu Mine,Cu,0,0,0
+14305,James C. Dunbrack No.2 Prospect,producer,20.624,NSM-D14-009,345,"Dunbrack Pb, Cu, Zn, Ag Mine",Pb,1,1,1
+14306,Gold Fissure Mining Company Ltd. Creampot Mine,producer,88.565,NSM-O16-002,2688,Cranberry Head Au Mine (Cream Pot Mine),Au,0,1,1
+14307,Cheticamp Copper Mining & Smelting Company Level,producer,6090.226,NSM-K10-004,2559,Mountain Top Cu Mine,Cu,0,0,0
+14308,Pleasant River Barrens James Brignell Mine,producer,154.571,NSM-A07-005,2994,Pleasant River Barrens Au District,Au,0,0,1
+14309,Pleasant River Barrens Simon Ernst Prospect,producer,438.947,NSM-A07-005,2995,Pleasant River Barrens Au District,Au,0,0,1
+14310,Field of Gold Mining Company Wilson (Dunbrack) Prospect,producer,16.127,NSM-A07-005,2993,Pleasant River Barrens Au District,Au,1,1,1
+14311,Wade Property Mill Lead Mine,producer,788.217,NSM-A07-005,2994,Pleasant River Barrens Au District,Au,0,0,0
+14312,Switzer Mining Company Mine,producer,10.052,NSM-A02-012 NSM-A02-003,2784 2818,Pleasantfield (Fifteen Mile Brook) Gold Deposit | Fifteen Mile Stream Au Mine (Pleasantfield),Au,2,5,5
+14313,Curragh Resources Inc. Westray Mine,producer,12119.408,NSM-E07-007,807,Websters Iron Mine,Fe,0,0,0
+14314,Pictou Coal Mining Company German Slope,producer,12634.847,NSM-E07-007,807,Websters Iron Mine,Fe,0,0,0
+14315,Cape Breton Development Corporation Prince Mine,producer,10267.855,NSM-K08-009,2536,New Campbellton Dolomite Quarry,Dolomite,0,0,0
+14316,Tony's Beach Point Aconi French Mine,producer,9506.625,NSM-K08-009,2536,New Campbellton Dolomite Quarry,Dolomite,0,0,0
+14317,Polson's Brook Prospect,producer,5642.318,NSM-F05-038,3128,South River Lake Black Granite Quarry,Building Stone,0,0,0
+14318,Clyde Coal Mining Company Ontario Colliery,producer,22526.236,NSM-G13-004,2969,Catalone Dolomite Deposit,Dolomite,0,0,0
+14319,Cape Breton Coal Company American Mine,producer,695.139,NSM-F13-013,1519,Port Hood Coal Deposits,Coal,0,0,0
+14320,Colin McDonnell Slope,producer,107.362,NSM-F13-013,1519,Port Hood Coal Deposits,Coal,0,0,1
+14321,Margaree Steamship Company Ltd. Chestico Mine,producer,186.981,NSM-F13-013,1519,Port Hood Coal Deposits,Coal,0,0,1
+14322,Port Hood Coal Company Ltd. Henderson Mine,producer,922.068,NSM-F13-013,1519,Port Hood Coal Deposits,Coal,0,0,0
+14323,Port Hood Collieries Ltd. Beaton Mine,producer,77.044,NSM-F13-013,1519,Port Hood Coal Deposits,Coal,0,1,1
+14324,Port Hood-Richmond Railway & Coal Company No.1 Colliery,producer,18.687,NSM-F13-013,1519,Port Hood Coal Deposits,Coal,1,1,1
+14325,Chestico Coal Mines Corporation Ltd. Harbourview Colliery,producer,1453.149,NSM-F13-013,1519,Port Hood Coal Deposits,Coal,0,0,0
+14326,Breton Coal Company Caribou Cove Mine,producer,27.736,NSM-F11-029,1436,Seacoal Cove Coal Deposit,Coal,0,1,2
+14327,J.A. Campbell Seacoal Bay Level,producer,27.023,NSM-F11-029,1437,Seacoal Cove Coal Deposit,Coal,0,1,2
+14328,Blockhouse Coal Mining Company Ltd. Belloni & Ingraham Mine,producer,19514.405,NSM-G13-004,2969,Catalone Dolomite Deposit,Dolomite,0,0,0
+14329,Gowrie Seam Old French Mine,producer,17751.233,NSM-G13-004,2969,Catalone Dolomite Deposit,Dolomite,0,0,0
+14330,North Atlantic Collieries Ltd. Port Morien Colliery,producer,17999.534,NSM-G13-004,2969,Catalone Dolomite Deposit,Dolomite,0,0,0
+14331,T.D. Archibald & Company #2 Pit,producer,17353.239,NSM-G13-004,2969,Catalone Dolomite Deposit,Dolomite,0,0,0
+14332,T.D. Archibald & Company #3 Odiorne Pit,producer,17509.527,NSM-G13-004,2969,Catalone Dolomite Deposit,Dolomite,0,0,0
+14333,W.A. McPherson John Chisholm Brook Mine,producer,233.626,NSM-E13-001,1164,Chisholm Brook Cu Mine (W. A. McPherson's Mine),Cu,0,0,1
+14334,Gold Zone Mining Company (Truro Gold Mining Company) Mine,producer,19.216,NSM-E04-005,2745,Rawdon Au Mines,Au,1,1,5
+14335,McNaughton Company (East Rawdon Gold Mining Company) West Mine,producer,39.422,NSM-E04-005,2743,Rawdon Au Mines,Au,0,1,4
+14336,Evans Coal Mines Ltd. MacLeod Brook Slope,producer,20.812,NSM-K06-018,2424,Rear Dunvegan Coal Deposit,Coal,1,1,1
+14337,Big Five Mining Company Jubilee Mine,producer,74.841,NSM-E04-009,3009,Renfrew Au District,Au,0,1,1
+14338,Colonial Gold Mining Company (New York & Renfrew Company) Mine,producer,151.876,NSM-E04-009,3008,Renfrew Au District,Au,0,0,1
+14339,Edgar Horne Bonanza Mine,producer,56.942,NSM-E04-009,3010,Renfrew Au District,Au,0,1,1
+14340,Empress Gold Mining Company Renfrew Mine,producer,326.491,NSM-E04-009,3008,Renfrew Au District,Au,0,0,2
+14341,Hartford Mining Company Foundation Lead Mine,producer,323.505,NSM-E04-009,3008,Renfrew Au District,Au,0,0,2
+14342,Horne Gold Mines Ltd. No.1 Mine,producer,115.844,NSM-E04-009,3009,Renfrew Au District,Au,0,0,1
+14343,McClure McLeod Lead Renfrew Mine,producer,564.769,NSM-E04-009,3008,Renfrew Au District,Au,0,0,0
+14344,Ophir Gold Mining Company No.1 Brook Lead Mine,producer,272.13,NSM-E04-009,3008,Renfrew Au District,Au,0,0,1
+14345,Pictou Development Mining Company Preeper Lead Mine,producer,425.544,NSM-E04-009,3008,Renfrew Au District,Au,0,0,1
+14346,Renfrew Free Claim Mine,producer,74.432,NSM-E04-009,3010,Renfrew Au District,Au,0,1,1
+14347,Pictou Development Mining Company Chummy (McLeod) Mine,producer,446.175,NSM-E04-009,3008,Renfrew Au District,Au,0,0,1
+14348,Ophir Gold Mining Company North & South Ophir Lead Mine,producer,75.982,NSM-E04-009,3008,Renfrew Au District,Au,0,1,1
+14349,Edgar Horne Double Nugget Mine,producer,306.841,NSM-E04-009,3008,Renfrew Au District,Au,0,0,2
+14350,Cape Breton Company Ltd. Old Emery Slope,producer,21279.418,NSM-G13-004,2969,Catalone Dolomite Deposit,Dolomite,0,0,0
+14351,Dominion Coal Company Ltd. #10 Colliery,producer,22000.588,NSM-G13-004,2969,Catalone Dolomite Deposit,Dolomite,0,0,0
+14352,Dominion Coal Company Ltd. #5 Colliery,producer,22085.599,NSM-G13-004,2969,Catalone Dolomite Deposit,Dolomite,0,0,0
+14353,Lorway Coal Mining Company Gardiner Seam Prospect,producer,20557.579,NSM-G13-004,2969,Catalone Dolomite Deposit,Dolomite,0,0,0
+14354,Beech Hill Coal Company Slope,producer,21756.5,NSM-H16-001,2131,Brookdale Mn Quarry,Mn,0,0,0
+14355,D.M. Cochrane River Hebert Slope,producer,20765.396,NSM-H16-001,2131,Brookdale Mn Quarry,Mn,0,0,0
+14356,Joggins Coal Company Ltd. Waddell Slope,producer,23040.482,NSM-H16-001,2131,Brookdale Mn Quarry,Mn,0,0,0
+14357,Leblanc & Reid Fundy No.7 Black & White Colliery,producer,22401.84,NSM-H16-001,2131,Brookdale Mn Quarry,Mn,0,0,0
+14358,"Maritime Coal, Railway & Power Company Arseneau Pit",producer,21593.866,NSM-H16-001,2131,Brookdale Mn Quarry,Mn,0,0,0
+14359,"Maritime Coal, Railway & Power Company Bayview Pit",producer,22847.365,NSM-H16-001,2131,Brookdale Mn Quarry,Mn,0,0,0
+14360,"Maritime Coal, Railway & Power Company Beech Grove Slope",producer,23198.072,NSM-H16-001,2131,Brookdale Mn Quarry,Mn,0,0,0
+14361,"Maritime Coal, Railway & Power Company Maple Leaf No.1 Colliery",producer,22911.317,NSM-H16-001,2131,Brookdale Mn Quarry,Mn,0,0,0
+14362,"Maritime Coal, Railway & Power Company Maple Leaf No.2 Colliery",producer,22789.699,NSM-H16-001,2131,Brookdale Mn Quarry,Mn,0,0,0
+14363,"Maritime Coal, Railway & Power Company Maple Leaf No.3 Colliery",producer,23106.018,NSM-H16-001,2131,Brookdale Mn Quarry,Mn,0,0,0
+14364,"Maritime Coal, Railway & Power Company Maple Leaf No.4 Colliery",producer,22369.84,NSM-H16-001,2131,Brookdale Mn Quarry,Mn,0,0,0
+14365,"Maritime Coal, Railway & Power Company Maple Leaf No.5 Colliery",producer,22767.793,NSM-H16-001,2131,Brookdale Mn Quarry,Mn,0,0,0
+14366,"Maritime Coal, Railway & Power Company Sterling No.2 (Redeemer) Slope",producer,22664.731,NSM-H16-001,2131,Brookdale Mn Quarry,Mn,0,0,0
+14367,"Maritime Coal, Railway & Power Company Sterling No.3 (Kimberly No.2) Slope",producer,21738.441,NSM-H16-001,2131,Brookdale Mn Quarry,Mn,0,0,0
+14368,Milner Coal Company No.1 Colliery,producer,21541.857,NSM-H16-001,2131,Brookdale Mn Quarry,Mn,0,0,0
+14369,Milner Coal Company No.2 Colliery,producer,21313.483,NSM-H16-001,2131,Brookdale Mn Quarry,Mn,0,0,0
+14370,Minudie Coal Company Ltd. No.1 (Kimberly) Slope,producer,20974.301,NSM-H16-001,2131,Brookdale Mn Quarry,Mn,0,0,0
+14371,Minudie Coal Company Ltd. No.2 Slope,producer,20766.635,NSM-H16-001,2131,Brookdale Mn Quarry,Mn,0,0,0
+14372,River Hebert Coal Company Ltd. Cochrane Mine,producer,20223.92,NSM-H16-001,2131,Brookdale Mn Quarry,Mn,0,0,0
+14373,Sterling Coal Company No.1 Slope,producer,21553.676,NSM-H16-001,2131,Brookdale Mn Quarry,Mn,0,0,0
+14374,Victoria Coal Company No.1 Colliery,producer,21248.205,NSM-H16-001,2131,Brookdale Mn Quarry,Mn,0,0,0
+14375,Victoria Coal Company No.2 Colliery,producer,21272.772,NSM-H16-001,2131,Brookdale Mn Quarry,Mn,0,0,0
+14376,Victoria Coal Company No.3 (Bush) Colliery,producer,21527.422,NSM-H16-001,2131,Brookdale Mn Quarry,Mn,0,0,0
+14377,Victoria Coal Mining Company River Hebert Colliery,producer,21264.717,NSM-H16-001,2131,Brookdale Mn Quarry,Mn,0,0,0
+14378,William Patrick & Lin Old Victoria Slope,producer,20716.476,NSM-H16-001,2131,Brookdale Mn Quarry,Mn,0,0,0
+14379,Riverside Coal Company Slope,producer,20529.521,NSM-H16-001,2131,Brookdale Mn Quarry,Mn,0,0,0
+14380,Alder Pugsley Milner No.2 Slope,producer,18795.441,NSM-H16-001,2131,Brookdale Mn Quarry,Mn,0,0,0
+14381,Alder Pugsley Milner No.3 North Slope,producer,18579.255,NSM-H16-001,2131,Brookdale Mn Quarry,Mn,0,0,0
+14382,Boston Coal Company (Central No.3) Mine,producer,19095.838,NSM-H16-001,2131,Brookdale Mn Quarry,Mn,0,0,0
+14383,Burnrite Coal Company (Dognail) Mine,producer,18239.691,NSM-H16-001,2131,Brookdale Mn Quarry,Mn,0,0,0
+14384,Central Coal Company No.1 (Wass) Colliery,producer,19528.807,NSM-H16-001,2131,Brookdale Mn Quarry,Mn,0,0,0
+14385,Filor (Sutherland) Slope,producer,18048.92,NSM-H16-001,2131,Brookdale Mn Quarry,Mn,0,0,0
+14386,Lawrence Coal Mining Company Slope,producer,18945.008,NSM-H16-001,2131,Brookdale Mn Quarry,Mn,0,0,0
+14387,Milner (Forty Brine) Seam No.4 Slope,producer,18381.336,NSM-H16-001,2131,Brookdale Mn Quarry,Mn,0,0,0
+14388,River Hebert Coal Company Marsh Colliery,producer,19810.984,NSM-H16-001,2131,Brookdale Mn Quarry,Mn,0,0,0
+14389,Riverside Coal Company Slope,producer,18306.63,NSM-H16-001,2131,Brookdale Mn Quarry,Mn,0,0,0
+14390,Standard Coal Company Strathcona No.1 Colliery,producer,19175.708,NSM-H16-001,2131,Brookdale Mn Quarry,Mn,0,0,0
+14391,Standard Coal Company Strathcona No.2 (Milner) Slope,producer,19384.764,NSM-H16-001,2131,Brookdale Mn Quarry,Mn,0,0,0
+14392,Standard Coal Company Strathcona No.3 (Old Ward's) Slope,producer,18881.255,NSM-H16-001,2131,Brookdale Mn Quarry,Mn,0,0,0
+14393,Valley Coal Company Central Colliery,producer,19450.298,NSM-H16-001,2131,Brookdale Mn Quarry,Mn,0,0,0
+14394,Victoria Coal Company No.4 Colliery,producer,19829.468,NSM-H16-001,2131,Brookdale Mn Quarry,Mn,0,0,0
+14395,Copper Crown Mining Company Riverside Mine,producer,1035.662,NSM-E12-005,1094,Riverside Cu Mine,Cu,0,0,0
+14396,Lynk's Lake Lingan Road Prospect,producer,23089.412,NSM-K01-001,2161,"Coxheath Cu, Mo, Co, Au, Ag Deposit",Cu,0,0,0
+14397,Dominion Iron & Steel Company Aikens Prospect,producer,53.726,NSM-F05-034,1296,Atkins Fe Mine,Fe,0,1,1
+14398,Sandrun (Pitblado) Slope,producer,15415.952,NSM-H16-001,2131,Brookdale Mn Quarry,Mn,0,0,0
+14399,Great Bras d'Or Gold Mining Company Second Gold Brook Mine,producer,53.455,NSM-K02-008,3048,Middle River (Second Gold Brook) Au Occurrence,Au,0,2,3
+14400,Victoria County Exploration Company Second Gold Brook Level,producer,50.699,NSM-K02-008,3050,Middle River (Second Gold Brook) Au Occurrence,Au,0,1,3
+14401,Bradford Mines Ltd. (Belmore) Prospect,producer,11824.292,NSM-E02-002,437,Killag Au District,Au,0,0,0
+14402,Yava Mines Ltd. Silver Mine Decline,producer,10795.073,NSM-F15-039,1739,Loch Lomond (Kaiser Celestite Mine) Celestite Deposit,Sr,0,0,0
+14403,British Metals Corporation of Canada Ltd. Smithfield Mine,producer,93.509,NSM-E06-013,734,Smithfield Lead Zinc Mine,Pb,0,1,1
+14404,Minda Scotia Mines Ltd. Smithfield Mine,producer,32.028,NSM-E06-013,734,Smithfield Lead Zinc Mine,Pb,0,1,1
+14405,Manchester Iron Mine & Railway Company Ltd. Callahan Prospect,producer,79.899,NSM-F06-004,1301,South Manchester Fe Mine (Callahan Mine),Fe,0,1,2
+14406,Caledonia Company Wilson (South Head) Mine,producer,21007.835,NSM-G13-004,2969,Catalone Dolomite Deposit,Dolomite,0,0,0
+14407,Consolidated Mining & Smelting Company of Canada Ltd. Dunbrack Mine,producer,6582.298,NSM-D13-004,280,Mount Uniacke Au District,Au,0,0,0
+14408,George E. Dimock Prince Mine,producer,6723.47,NSM-D13-004,280,Mount Uniacke Au District,Au,0,0,0
+14409,Golden Lode Mining Company South Uniacke Mine,producer,6570.523,NSM-D13-004,280,Mount Uniacke Au District,Au,0,0,0
+14410,John J. Withrow Mining Company South Uniacke Mine,producer,6610.948,NSM-D13-004,280,Mount Uniacke Au District,Au,0,0,0
+14411,Queens Mines Ltd. Slate Lead Prospect,producer,6715.675,NSM-D13-004,280,Mount Uniacke Au District,Au,0,0,0
+14412,Thompson & Quirk Mine,producer,6589.584,NSM-D13-004,280,Mount Uniacke Au District,Au,0,0,0
+14413,Victoria Mining Company Main (Old Withrow Main) Mine,producer,6684.232,NSM-D13-004,280,Mount Uniacke Au District,Au,0,0,0
+14414,Big Lake North Slope,producer,6551.815,NSM-E12-006,1095,Palmer Cu Mine,Cu,0,0,0
+14415,Cumberland Railway & Coal Company Ltd. Aberdeen Colliery,producer,15226.161,NSM-H16-001,2131,Brookdale Mn Quarry,Mn,0,0,0
+14416,Cumberland Railway & Coal Company Ltd. Springhill No.1 (Byers) Colliery,producer,16311.103,NSM-H16-001,2131,Brookdale Mn Quarry,Mn,0,0,0
+14417,Cumberland Railway & Coal Company Ltd. Springhill No.2 (Hall) Colliery,producer,17118.524,NSM-H16-001,2131,Brookdale Mn Quarry,Mn,0,0,0
+14418,Cumberland Railway & Coal Company Ltd. Springhill No.3 Colliery,producer,16962.586,NSM-H16-001,2131,Brookdale Mn Quarry,Mn,0,0,0
+14419,Cumberland Railway & Coal Company Ltd. Springhill No.4 Colliery,producer,17160.675,NSM-H16-001,2131,Brookdale Mn Quarry,Mn,0,0,0
+14420,Cumberland Railway & Coal Company Ltd. Springhill No.6 Colliery,producer,15928.666,NSM-H16-001,2131,Brookdale Mn Quarry,Mn,0,0,0
+14421,Cumberland Railway & Coal Company Ltd. Springhill No.7 Colliery,producer,15979.268,NSM-H16-001,2131,Brookdale Mn Quarry,Mn,0,0,0
+14422,Monty Tabor Sr. Slope,producer,17967.431,NSM-H16-001,2131,Brookdale Mn Quarry,Mn,0,0,0
+14423,Springhill Coal Mines Ltd. (No.1) Syndicate Mine,producer,18113.393,NSM-H16-001,2131,Brookdale Mn Quarry,Mn,0,0,0
+14424,Evans Coal Mines Ltd. Colliery,producer,196.422,NSM-K06-017,2423,St. Rose Coal Deposit,Coal,0,0,1
+14425,George Evans Slope,producer,412.139,NSM-K06-017,2423,St. Rose Coal Deposit,Coal,0,0,1
+14426,Stanburne Prospect,producer,3.163,NSM-A10-002,3088,Stanburne,Au,1,1,2
+14427,Styles Brook Slope,producer,6408.368,NSM-H16-001,2131,Brookdale Mn Quarry,Mn,0,0,0
+14428,Coolen Haulage Level,producer,11136.32,NSM-E05-007,636,Londonderry Iron District (East Mines),Fe,0,0,0
+14429,Acadia Coal Company Ltd. Albion Mines,producer,12536.574,NSM-E07-062,881,Marshdale Gabbro Quarry,Aggregate,0,0,0
+14430,Acadia Coal Company Ltd. Dalhousie Pits,producer,12991.553,NSM-E07-062,881,Marshdale Gabbro Quarry,Aggregate,0,0,0
+14431,Acadia Coal Company Ltd. English Slope,producer,12725.217,NSM-E07-062,881,Marshdale Gabbro Quarry,Aggregate,0,0,0
+14432,Acadia Coal Company Ltd. Forster (Foster) Pit,producer,13017.083,NSM-E07-062,881,Marshdale Gabbro Quarry,Aggregate,0,0,0
+14433,Acadia Coal Company Ltd. No.1 New Seam Deep,producer,12327.692,NSM-E07-062,881,Marshdale Gabbro Quarry,Aggregate,0,0,0
+14434,Acadia Coal Company Ltd. No.7 (Skunk) Moss Slope,producer,12299.698,NSM-E07-062,881,Marshdale Gabbro Quarry,Aggregate,0,0,0
+14435,Acadia Coal Company Ltd. No.7 Third Seam (Beaver) Slope,producer,12279.314,NSM-E07-062,881,Marshdale Gabbro Quarry,Aggregate,0,0,0
+14436,Acadia Coal Company Ltd. Purvis Seam Slope,producer,12494.274,NSM-E07-062,881,Marshdale Gabbro Quarry,Aggregate,0,0,0
+14437,East Slope,producer,12709.593,NSM-E07-062,881,Marshdale Gabbro Quarry,Aggregate,0,0,0
+14438,Fleming Shaft,producer,12505.738,NSM-E07-062,881,Marshdale Gabbro Quarry,Aggregate,0,0,0
+14439,General Mining Association Bye Pit,producer,13413.036,NSM-E07-062,881,Marshdale Gabbro Quarry,Aggregate,0,0,0
+14440,General Mining Association Cage Pit,producer,12892.509,NSM-E07-062,881,Marshdale Gabbro Quarry,Aggregate,0,0,0
+14441,General Mining Association Gordon Pit,producer,13319.691,NSM-E07-062,881,Marshdale Gabbro Quarry,Aggregate,0,0,0
+14442,General Mining Association Old No.1 Store (Stair) Pit,producer,13206.091,NSM-E07-062,881,Marshdale Gabbro Quarry,Aggregate,0,0,0
+14443,Halifax Coal Company Ltd. Foord Pit,producer,13687.547,NSM-E07-062,881,Marshdale Gabbro Quarry,Aggregate,0,0,0
+14444,Roy's Slope,producer,12648.142,NSM-E07-062,881,Marshdale Gabbro Quarry,Aggregate,0,0,0
+14445,W.E. Sproull Slope,producer,11051.495,NSM-E07-062,881,Marshdale Gabbro Quarry,Aggregate,0,0,0
+14446,General Mining Association Stair Pit,producer,13208.443,NSM-E07-062,881,Marshdale Gabbro Quarry,Aggregate,0,0,0
+14447,Acadia Coal Company Ltd. Third Seam West Slope,producer,12569.717,NSM-E07-062,881,Marshdale Gabbro Quarry,Aggregate,0,0,0
+14452,Acadia Coal Company Ltd. Allan Mine,producer,14027.643,NSM-E07-062,881,Marshdale Gabbro Quarry,Aggregate,0,0,0
+14453,British Metal Corporation (Canada) Ltd. Stirling Mine,producer,18.355,NSM-F09-001,1309,"Stirling Zn, Pb, Cu Deposit (Mindamar Mine)",Zn,1,1,2
+14454,Mindamar Metals Corporation Ltd. Stirling Mine,producer,60.953,NSM-F09-001,1310,"Stirling Zn, Pb, Cu Deposit (Mindamar Mine)",Zn,0,1,2
+14455,Cossitt's Pit,producer,15467.177,NSM-K01-001,2161,"Coxheath Cu, Mo, Co, Au, Ag Deposit",Cu,0,0,0
+14456,Cape Breton Development Corporation Princess Tunnel,producer,17976.46,NSM-K08-009,2536,New Campbellton Dolomite Quarry,Dolomite,0,0,0
+14457,General Mining Association Fly Pit,producer,17490.316,NSM-K08-009,2536,New Campbellton Dolomite Quarry,Dolomite,0,0,0
+14458,General Mining Association Jacob Pit,producer,18411.322,NSM-K08-009,2536,New Campbellton Dolomite Quarry,Dolomite,0,0,0
+14459,General Mining Association Yard Pit,producer,17669.808,NSM-K08-009,2536,New Campbellton Dolomite Quarry,Dolomite,0,0,0
+14460,J.F.W. DesBarres (General Mining Association) Level,producer,18911.647,NSM-K08-009,2536,New Campbellton Dolomite Quarry,Dolomite,0,0,0
+14461,Nova Scotia Steel & Coal Company Jubilee A (Sydney #6) Pit,producer,17264.191,NSM-K08-009,2536,New Campbellton Dolomite Quarry,Dolomite,0,0,0
+14462,Nova Scotia Steel & Coal Company Jubilee B (Sydney #6) Pit,producer,17498.423,NSM-K08-009,2536,New Campbellton Dolomite Quarry,Dolomite,0,0,0
+14463,Nova Scotia Steel & Coal Company Queen Pit (Sydney #5),producer,17853.913,NSM-K08-009,2536,New Campbellton Dolomite Quarry,Dolomite,0,0,0
+14464,Sydney Coal Company Ltd. Jack Pit Level,producer,18326.089,NSM-K01-001,2161,"Coxheath Cu, Mo, Co, Au, Ag Deposit",Cu,0,0,0
+14465,Indian Cove Coal Company Greener Colliery,producer,18339.768,NSM-K01-001,2161,"Coxheath Cu, Mo, Co, Au, Ag Deposit",Cu,0,0,0
+14466,Cape Breton Development Corporation Princess Colliery,producer,18715.865,NSM-K08-009,2536,New Campbellton Dolomite Quarry,Dolomite,0,0,0
+14467,General Mining Association Old Lloyd Cove Slope,producer,18554.971,NSM-K08-009,2536,New Campbellton Dolomite Quarry,Dolomite,0,0,0
+14468,Nova Scotia Steel & Coal Company Sydney #2 (Lloyd Cove) Colliery,producer,18274.418,NSM-K08-009,2536,New Campbellton Dolomite Quarry,Dolomite,0,0,0
+14469,Indian Cove Coal Company Tom Pit,producer,17345.031,NSM-K08-009,2536,New Campbellton Dolomite Quarry,Dolomite,0,0,0
+14470,Bras d'Or Coal Company Ltd. Colonial #3 Slope,producer,16457.511,NSM-K08-009,2536,New Campbellton Dolomite Quarry,Dolomite,0,0,0
+14471,British Coal Company Ltd. Black Diamond (Astefen) Slope,producer,15822.075,NSM-K08-009,2536,New Campbellton Dolomite Quarry,Dolomite,0,0,0
+14472,British Coal Company Ltd. Stanley Slope,producer,16016.716,NSM-K08-009,2536,New Campbellton Dolomite Quarry,Dolomite,0,0,0
+14473,Indian Cove Coal Company Sullivan Slope,producer,16224.374,NSM-K08-009,2536,New Campbellton Dolomite Quarry,Dolomite,0,0,0
+14474,Indian Cove Coal Company Tomson (Thompson) Slope,producer,15994.062,NSM-K08-009,2536,New Campbellton Dolomite Quarry,Dolomite,0,0,0
+14475,MacKay Mining Company Ltd. Colonial #2 (Beaver Hat) Slope,producer,16497.692,NSM-K08-009,2536,New Campbellton Dolomite Quarry,Dolomite,0,0,0
+14476,"Sydney Mines Coal Company MacDonald (Prospect, Dead Rat) Slope",producer,15908.459,NSM-K08-009,2536,New Campbellton Dolomite Quarry,Dolomite,0,0,0
+14477,"Sydney Mines Coal Company New Beaver Hat (MacDonald, Paradise) Slope",producer,16239.116,NSM-K08-009,2536,New Campbellton Dolomite Quarry,Dolomite,0,0,0
+14478,British Coal Company Ltd. MacDougall Slope,producer,17092.56,NSM-K08-009,2536,New Campbellton Dolomite Quarry,Dolomite,0,0,0
+14479,"General Mining Association Railroad Pit (Old Jubilee, #3)",producer,17186.654,NSM-K08-009,2536,New Campbellton Dolomite Quarry,Dolomite,0,0,0
+14480,Sydney Mines Coal Company Second Last Chance Colliery,producer,16336.163,NSM-K08-009,2536,New Campbellton Dolomite Quarry,Dolomite,0,0,0
+14481,Burlington Company Mine,producer,273.34,NSM-D15-001,2716,Tangier Gold District,Au,0,0,1
+14482,Coxheath Gold Holdings Ltd. (Tangier Limited Partnership) Tangier Mine,producer,247.099,NSM-D15-001,2716,Tangier Gold District,Au,0,0,1
+14483,Dominion Mining (Leasing) Company (Tangier Mining & Power Co. Ltd.) Kent Mine,producer,507.203,NSM-D15-001,2716,Tangier Gold District,Au,0,0,0
+14484,New York & Nova Scotia Gold Mining Company Level,producer,250.867,NSM-D15-001,2716,Tangier Gold District,Au,0,0,1
+14485,J.H. Townsend Strawberry Hill No.1 Murphy Prospect,producer,68.736,NSM-D15-001,2717,Tangier Gold District,Au,0,1,1
+14486,Tangier Gold Mining Company (Worcester Tangier Gold Mining Company) Mine,producer,604.344,NSM-D15-001,2717,Tangier Gold District,Au,0,0,0
+14487,Brunswick Gold Mining Company Mine,producer,459.668,NSM-D15-001,2717,Tangier Gold District,Au,0,0,1
+14488,Tennycape Manganese Mining Company Mine,producer,353.856,NSM-E05-019,653,Tennycape Manganese Mine,Mn,0,0,1
+14489,Bell's Tunnel,producer,6094.075,NSM-A08-018,2942,Indian Path Au-W Mine,Au,0,0,0
+14490,Acadia Gold Reduction Company (McCulloch & Company) Ovens Mine,producer,6811.957,NSM-A08-018,2942,Indian Path Au-W Mine,Au,0,0,0
+14491,Acadia Coal Company Ltd. McBean Seam (Acadia No.2/Lanark) Colliery,producer,8205.333,NSM-E07-007,807,Websters Iron Mine,Fe,0,0,0
+14492,Acadia Coal Company Ltd. No.3 Colliery,producer,8973.972,NSM-E07-007,807,Websters Iron Mine,Fe,0,0,0
+14493,Hillcrest Coal Company Little Merger Slope,producer,9364.278,NSM-E07-007,807,Websters Iron Mine,Fe,0,0,0
+14494,St. Lawrence Company Little Merger Slope,producer,9369.16,NSM-E07-007,807,Websters Iron Mine,Fe,0,0,0
+14495,Greenwood Coal Mining Company Ltd. No.1 Level,producer,8208.171,NSM-E07-007,807,Websters Iron Mine,Fe,0,0,0
+14496,Vale Iron & Manufacturing Company Old McBean Colliery,producer,8731.694,NSM-E07-007,807,Websters Iron Mine,Fe,0,0,0
+14497,Greenwood Coal Mining Company Ltd. No.2 East Slope,producer,9075.105,NSM-E07-007,807,Websters Iron Mine,Fe,0,0,0
+14498,Greenwood Coal Mining Company Ltd. No. 2 West (Old McGregor) Slope,producer,9019.092,NSM-E07-007,807,Websters Iron Mine,Fe,0,0,0
+14499,Annapolis Iron Company Hoffman Mine,producer,2325.335,NSM-A14-003,126,"Nictaux-Torbrook Fe, Mn Deposits",Fe,0,0,0
+14500,Londonderry Iron and Mining Company Wheelock Mine,producer,1008.111,NSM-A14-003,126,"Nictaux-Torbrook Fe, Mn Deposits",Fe,0,0,0
+14501,The Canada Iron Corporation Ltd. Martin Mine,producer,367.986,NSM-A14-003,126,"Nictaux-Torbrook Fe, Mn Deposits",Fe,0,0,1
+14502,Torbrook Iron Mining Company Leckie Mine,producer,3969.048,NSM-A14-003,126,"Nictaux-Torbrook Fe, Mn Deposits",Fe,0,0,0
+14503,"New Glasgow Iron, Coal & Railway Company (Londonderry Iron Company) Chambers Mine",producer,15.818,NSM-E06-004,721,Chambers and Pearson Fe Deposits (Brookfield Fe Mines),Fe,1,1,2
+14504,Munroe Iron Prospect,producer,45.295,NSM-E06-008,728,Upper Kemptown Fe Mine (Munroe Shaft),Fe,0,2,2
+14505,"Low Point, Barrasois & Lingan Mining Company Victoria Mines Colliery",producer,22467.738,NSM-K08-009,2536,New Campbellton Dolomite Quarry,Dolomite,0,0,0
+14506,Old Victoria Company Mine,producer,22267.637,NSM-K08-009,2536,New Campbellton Dolomite Quarry,Dolomite,0,0,0
+14507,Vogler's Cove Mining Company East Eagle Prospect,producer,60.428,NSM-A02-006,2820,Voglers Cove Au District,Au,0,1,2
+14508,Hiawatha Coal Company Slope,producer,13453.017,NSM-G13-004,2969,Catalone Dolomite Deposit,Dolomite,0,0,0
+14509,Dresser Minerals Walton Base Metal Mine,producer,191.236,NSM-H01-008,3027,"Walton Pb, Zn, Ag, Ba Deposit",Pb,0,0,1
+14510,Provincial Manganese Mining Company Stephen's Mine,producer,91.123,NSM-H01-013,1845,Stephen's Manganese Mine,Mn,0,2,4
+14511,Boston & Nova Scotia Mining Company No.5 Mine,producer,65.216,NSM-D13-002,2720,Waverley Gold District,Au,0,1,2
+14512,Lake View Mining Company Boston & Nova Scotia American Hill Mine,producer,37.216,NSM-D13-002,2720,Waverley Gold District,Au,0,1,2
+14513,Thomas L. DeWolf & Company (Wolfville Mining Company) Mine,producer,105.115,NSM-D13-002,2720,Waverley Gold District,Au,0,0,2
+14514,Waverley Gold Mining Company Laidlaw Hill Mine,producer,30.244,NSM-D13-002,2719,Waverley Gold District,Au,0,1,1
+14515,W. Temple Laidlaw Hill Mine,producer,83.554,NSM-D13-002,2719,Waverley Gold District,Au,0,1,1
+14516,Waverley Prospect Syndicate E.S. Romelly-Smith Mine,producer,1551.653,NSM-D13-002,2721,Waverley Gold District,Au,0,0,0
+14517,Burkner O'Toole Lead Prospect,producer,9.223,NSM-D13-002,2722,Waverley Gold District,Au,1,1,1
+14518,Stanford Mining Company Prospect,producer,32.152,NSM-D13-002,2722,Waverley Gold District,Au,0,1,1
+14519,Burkner Mine,producer,380.49,NSM-D13-002,2722,Waverley Gold District,Au,0,0,1
+14520,Dewolf & Company #1 West Mine,producer,197.791,NSM-D13-002,2721,Waverley Gold District,Au,0,0,2
+14521,Dewolf & Company North Lead Mine,producer,98.149,NSM-D13-002,2721,Waverley Gold District,Au,0,1,2
+14522,Dewolf & Company Tudor Lead Mine,producer,160.138,NSM-D13-002,2721,Waverley Gold District,Au,0,0,2
+14523,Tudor Gold Mining Company Union Mine,producer,119.027,NSM-D13-002,2721,Waverley Gold District,Au,0,0,2
+14524,Lake Major Mining Company Brodie Lead Mine,producer,379.521,NSM-D13-002,2721,Waverley Gold District,Au,0,0,2
+14525,Lake Major Mining Company Tudor Lead Mine,producer,380.269,NSM-D13-002,2721,Waverley Gold District,Au,0,0,2
+14526,Waverley Consolidated Mines Ltd. (Tudor Gold Mining Company) Dominion Mine,producer,131.723,NSM-D13-002,2721,Waverley Gold District,Au,0,0,2
+14527,Copper Crown Mining Company Palmer Mine,producer,35.127,NSM-E12-006,1095,Palmer Cu Mine,Cu,0,1,1
+14528,Munro-Thompson Ore Reduction (Cumberland Copper Co.) Company Level,producer,134.04,NSM-E12-007,1096,Feeley Cu Mine,Cu,0,0,1
+14529,W.H. Prest - Mike McGinty (Frank V. Kempton) Prospect,producer,521.022,NSM-A06-002,46,West Caledonia Au Mine (McGinty Mine),Au,0,0,0
+14530,A.E. Ford- Horace McClare Ford Prospect,producer,539.981,NSM-A06-002,46,West Caledonia Au Mine (McGinty Mine),Au,0,0,0
+14531,Dominion Antimonry (West Gore Antimony) Company West Gore Mine,producer,29.01,NSM-E04-001,569,"West Gore Sb, Au Deposit",Sb,0,1,3
+14532,Highland Gold Mines Ltd. Prospect,producer,15.004,NSM-F04-016,1256,Widow Point Au Mine,Au,1,1,2
+14533,Westfield Mining Company Jumbo Reef Prospect,producer,5896.185,NSM-A07-004,59,Brookfield Au Mine,Au,0,0,0
+14534,Intercolonial Coal Mining Company Ltd. (Drummond No.5) Acadia (Wadden) Colliery,producer,10987.27,NSM-E07-062,881,Marshdale Gabbro Quarry,Aggregate,0,0,0
+14535,Intercolonial Coal Mining Company Ltd. (Drummond Coal Company Ltd.) Drummond Colliery,producer,10269.229,NSM-E07-062,881,Marshdale Gabbro Quarry,Aggregate,0,0,0
+14536,Intercolonial Coal Mining Company Ltd. Culton Level,producer,9474.418,NSM-E07-062,881,Marshdale Gabbro Quarry,Aggregate,0,0,0
+14537,Intercolonial Coal Mining Company Ltd. Drummond No.4 Slope,producer,10039.062,NSM-E07-062,881,Marshdale Gabbro Quarry,Aggregate,0,0,0
+14538,Intercolonial Coal Mining Company Ltd. John Campbell Pit,producer,10605.171,NSM-E07-062,881,Marshdale Gabbro Quarry,Aggregate,0,0,0
+14539,Intercolonial Coal Mining Company Ltd. Scott Pit,producer,10355.12,NSM-E07-062,881,Marshdale Gabbro Quarry,Aggregate,0,0,0
+14540,Nova Scotia Coal Company Ltd. Black Diamond Colliery,producer,11328.943,NSM-E07-062,881,Marshdale Gabbro Quarry,Aggregate,0,0,0
+14541,"Parker-Douglas Company McGuire (F. Forrest, Queens County Mining Company) Mine",producer,308.077,NSM-A06-001,45,Whiteburn Au District,Au,0,0,1
+14542,Whiteburn Mining Company (L.H. Douglas) Mine,producer,322.573,NSM-A06-001,45,Whiteburn Au District,Au,0,0,1
+14543,Rossignol Mining Company West (Cushing) Mine,producer,1156.014,NSM-A06-001,45,Whiteburn Au District,Au,0,0,0
+14544,Banks Mine,producer,2374.003,NSM-A06-001,45,Whiteburn Au District,Au,0,0,0
+14545,Tidewater Fuel & Navigation Company Basin Slope,producer,18.002,NSM-F11-031,1443,Coal Brook Coal Deposit,Coal,1,1,1
+14546,Cumberland Arsenic Company Prospect,producer,17935.349,NSM-E13-005,1168,King Cu Mine,Cu,0,0,0
+14547,Eldorado (Plough Lead Mining Company) Company Open Cut,producer,145.195,NSM-F04-002,2728,Wine Harbour Au District,Au,0,0,3
+14548,Eldorado Company (Mineral Industries Ltd.) Hattie Mine,producer,48.769,NSM-F04-002,2729,Wine Harbour Au District,Au,0,1,3
+14549,Eureka Gold Mining Company (Phoenix Company) Mine,producer,114.073,NSM-F04-002,2733,Wine Harbour Au District,Au,0,0,2
+14550,Mineral Industries Ltd. (Caledonia Company) Mitchell Mine,producer,161.325,NSM-F04-002,2729,Wine Harbour Au District,Au,0,0,3
+14551,Mineral Industries Ltd. (Eldorado Company) Wiscasset Mine,producer,145.714,NSM-F04-002,2728,Wine Harbour Au District,Au,0,0,3
+14552,Napier Mining Company Wine Harbour Mine,producer,13.042,NSM-F04-002,2731,Wine Harbour Au District,Au,1,1,3
+14553,Old Provincial Mining Company (Mineral Industries Ltd.) Weston Mine,producer,179.567,NSM-F04-002,2728,Wine Harbour Au District,Au,0,0,3
+14554,Old Provincial Mining Company (Plough Lead Mining Company) Free Claim (Caledonia) Mine,producer,53.617,NSM-F04-002,2730,Wine Harbour Au District,Au,0,1,4
+14555,Plough Lead Mining Company (Mineral Industries Ltd.) East McGrath Mine,producer,17.005,NSM-F04-002,2728,Wine Harbour Au District,Au,1,1,3
+14556,Wine Harbour Barasois Gold Mining Company (Orient Company) Wine Harbour Mine,producer,20.598,NSM-F04-002,2734,Wine Harbour Au District,Au,1,1,1

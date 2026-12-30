@@ -1,0 +1,4 @@
+﻿key,number,name,classification,distance_m,longitude,latitude,locator,file,url
+A2314,103O  007,MOUNTAIN VIEW,Past Producer,2728.07,-130.05,55.99111,"Mining Division, Status and Inventory",drill89/a2314.html,https://minfile.gov.bc.ca/Summary.aspx?minfilno=103O++007
+A2401,104B  071,TITAN,Developed Prospect,956.52,-130.02361,56.011111,"Mining Division, Status and Inventory",drill89/a2401.html,https://minfile.gov.bc.ca/Summary.aspx?minfilno=104B++071
+A2402,104B  073,RIVERSIDE,Past Producer,3932.29,-130.07138,56.003611,"Mining Division, Status and Inventory",drill89/a2402.html,https://minfile.gov.bc.ca/Summary.aspx?minfilno=104B++073

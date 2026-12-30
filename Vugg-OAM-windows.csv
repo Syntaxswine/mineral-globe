@@ -1,0 +1,55 @@
+﻿candidate,region,mineral,members,nearest_m,code,name,ids,within100,within1000,within5000,trials,both1km,shared1km
+L01,"Iveland, Norway",Zircon,202,3923478.566,298602,"Ås 3 Feldspar Quarry, Ås, Evje Og Hornnes, Aust-Agder, Norway",13000,0,0,0,29,0,0
+L02,"Rainy Creek, Alaska",Pentlandite,74,236738.018,202717,"Upper Canwell Prospect, Delta River District, Southeast Fairbanks Census Area, Alaska, USA",13325,0,0,0,9,0,0
+L03,"Furnace Creek, California",Colemanite,22,1386928.84,78909,"Hayseed Mine (Hayseed Gold Mine; Hayseed And State Line Lodes), Lee (Lees Camp), Echo-Lee District, Funeral Mts (Funeral Range), Amargosa Range, Inyo Co., California, USA",A596,0,0,0,0,0,0
+L04,"Blacksburg, South Carolina",Phlogopite,114,783659.23,100469,"Frank Cornwall Mine (Old J. S. Blanton Mine), Cleveland Co., North Carolina, USA",A4917,0,0,0,0,0,0
+L05,"Blacksburg, South Carolina",Phlogopite,98,788957.75,10080577,Broad River Cassiterite Occurrence W Trib,A4917,0,0,0,0,0,0
+L06,"Iveland, Norway",Monazite-(Ce),202,3923478.566,298602,"Ås 3 Feldspar Quarry, Ås, Evje Og Hornnes, Aust-Agder, Norway",13000,0,0,0,30,0,0
+L07,"Larvik, Norway",Wohlerite,77,4022658.231,175652,"Johs Nilsens Quarry (Johs. Nilsen Vevja Quarry), Tvedalen, Larvik, Vestfold, Norway",13000,0,0,0,2,0,0
+L08,"Chewelah, Washington",Magnesite,24,83382.401,28690,"Nevada Mine, Addy, Chewelah District, Stevens Co., Washington, USA",A708,0,0,0,0,0,0
+L09,"Roseland, Virginia",Ilmenite,11,569549.472,104655,"Yankee Horse Ridge Gold Prospect (Good Gold Prospect), Irish Creek, Rockbridge Co., Virginia, USA",A4927,0,0,0,0,0,0
+L10,"Monmouth, Ontario",Zircon,37,14.094,21758,"Wilberforce Graphite Mine (Virginia Graphite Mine), Monmouth Township, Haliburton Co., Ontario, Canada",A5856,10,29,37,1,1,0
+L11,"Eigersund, Norway",Ilmenite,18,3830801.739,204470,"Eigerøy Fe-Ti Deposit (Regevik), Eigerøy, Eigersund, Rogaland, Norway",13000,0,0,0,0,0,0
+L12,"Larvik, Norway",Britholite-(Ce),77,4022658.231,175652,"Johs Nilsens Quarry (Johs. Nilsen Vevja Quarry), Tvedalen, Larvik, Vestfold, Norway",13000,0,0,0,2,0,0
+L13,"Juneau, Alaska",Pyrrhotite,75,45155.586,197682,"Gold Fork; Silver Falls; Kathleen Prospect, Juneau District, Juneau, Alaska, USA",A61,0,0,0,10,0,0
+L14,"Garson, Ontario",Pentlandite,21,42.088,16629,"Mount Nickel Mine, Blezard Township, Sudbury District, Ontario, Canada",A5281,1,10,21,0,0,0
+L15,"Garson, Ontario",Pyrrhotite,21,42.088,16629,"Mount Nickel Mine, Blezard Township, Sudbury District, Ontario, Canada",A5281,1,10,21,0,0,0
+L16,"Koralpe, Austria",Zoisite,15,4943489.206,5609,"Spodumene Prospect (Brandrücken Exploration Adit; Weinebene Deposit), Brandrücken, Moschkogel - Weinebene Area, Koralpe, Carinthia, Austria",13000,0,0,0,0,0,0
+L17,"Gold Hill, Colorado",Coloradoite,237,982106.285,110555,"Unknown Gold Occurrence (MRDS - 10091435), Jamestown District, Boulder Co., Colorado, USA",11113,0,0,0,4,0,0
+L18,"Randolph County, Alabama",Muscovite,39,982405.585,66102,"Iron City, Calhoun Co., Alabama, USA",A4917,0,0,0,0,0,0
+L19,"Tallapoosa County, Alabama",Talc,29,1052587.329,179362,"W. D. Mitchell Property No. 2, Randolph Co., Alabama, USA",A4917,0,0,0,0,0,0
+L20,"Bamble, Norway",Muscovite,24,3997744.968,269078,"Gjerdemyra, Sannidal, Kragerø, Telemark, Norway",13000,0,0,0,1,0,0
+L21,"Franklin, New Jersey",Fluorapatite,85,364324.938,12308,"Beemerville Main Nepheline-syenite Mass, Libertyville, Wantage Township, Sussex Co., New Jersey, USA",A4578,0,0,0,2,0,0
+L22,"Lavrion, Greece",Ankerite,38,6129653.836,230315,"Plaka Granodiorite Mine, Plaka Mines, Plaka, Lavrion District Mines, Lavreotiki, East Attica, Attica, Greece",13030,0,0,0,0,0,0
+L23,"Snow Lake, Manitoba",Pyrrhotite,10,110150.213,176,Pot Lake,10855,0,0,0,0,0,0
+L24,"Mata Azul, Brazil",Schorl,9,6499969.635,308138,"Berilão, Mata Azul, São Salvador Do Tocantins, Tocantins, Brazil",14507,0,0,0,0,0,0
+L25,"Mata Azul, Brazil",Kaolinite,9,6499969.635,308138,"Berilão, Mata Azul, São Salvador Do Tocantins, Tocantins, Brazil",14507,0,0,0,0,0,0
+L26,"Mata Azul, Brazil",Muscovite,9,6499969.635,308138,"Berilão, Mata Azul, São Salvador Do Tocantins, Tocantins, Brazil",14507,0,0,0,0,0,0
+L27,"Topsham, Maine",Microcline,21,163516.632,63680,"Robinson Mountain, Lewiston, Androscoggin Co., Maine, USA",A2609,0,0,0,0,0,0
+L28,"Topsham, Maine",Muscovite,21,163516.632,63680,"Robinson Mountain, Lewiston, Androscoggin Co., Maine, USA",A2609,0,0,0,0,0,0
+L29,"Porsgrunn, Norway",Aegirine,32,3997336.528,14390,"Gislesjø, Kilebygda, Skien, Telemark, Norway",13000,0,0,0,0,0,0
+L30,"Clear Creek, Idaho",Zircon,24,410049.809,140297,"Rowe Property, Mineral Hill District, Lemhi Co., Idaho, USA",A823,0,0,0,0,0,0
+L31,"Franklin, New Jersey",Edenite,85,364324.938,12308,"Beemerville Main Nepheline-syenite Mass, Libertyville, Wantage Township, Sussex Co., New Jersey, USA",A4578,0,0,0,1,0,0
+L32,"Stillwater, Montana",Pentlandite,21,401218.295,160701,"Chrome Mountain Ni-Cu Occurrence, Stillwater Complex, Sweet Grass Co., Montana, USA",11006,0,0,0,0,0,0
+L33,"Clear Creek, Idaho",Zircon,23,409536.398,10071588,Jameison Group,A823,0,0,0,0,0,0
+L34,"Iveland, Norway",Spessartine,202,3923478.566,298602,"Ås 3 Feldspar Quarry, Ås, Evje Og Hornnes, Aust-Agder, Norway",13000,0,0,0,12,0,0
+L35,"Porsgrunn, Norway",Helvine,32,3997336.528,14390,"Gislesjø, Kilebygda, Skien, Telemark, Norway",13000,0,0,0,0,0,0
+L36,"Black Hills, South Dakota",Triphylite,77,567506.171,121991,"Mastiff Group, Unorganized District, Pennington Co., South Dakota, USA",11121,0,0,0,4,0,0
+L37,"Henry Mountains, Utah",Montroseite,37,1215440.166,10088108,Elora,11006,0,0,0,3,0,0
+L38,"Southern Brittany, France",Staurolite,23,3632185.552,135175,"Porsac’h Creek Alluvials, Langlazic, Clohars-Carnoët, Finistère, Brittany, France",13020,0,0,0,0,0,0
+L39,"Southern Brittany, France",Kyanite,23,3632185.552,135175,"Porsac’h Creek Alluvials, Langlazic, Clohars-Carnoët, Finistère, Brittany, France",13020,0,0,0,0,0,0
+L40,"Lemhi Pass region, Idaho",Microcline,84,437057.491,10070401,Climax Mine,A823,0,0,0,11,0,0
+L41,"Val Malenco, Italy",Clinochlore,17,4624372.439,56858,"Zocca Valley, Masino Valley, Valtellina, Sondrio Province, Lombardy, Italy",13030,0,0,0,0,0,0
+L42,"Lemhi Pass region, Idaho",Microcline,62,437142.7,68980,"Goldstone Mine, Pratt Creek District, Lemhi Co., Idaho, USA",A823,0,0,0,11,0,0
+L43,"Mata Azul, Brazil",Microcline,9,6499969.635,308138,"Berilão, Mata Azul, São Salvador Do Tocantins, Tocantins, Brazil",14507,0,0,0,0,0,0
+L44,"Mata Azul, Brazil",Diaspore,9,6499969.635,308138,"Berilão, Mata Azul, São Salvador Do Tocantins, Tocantins, Brazil",14507,0,0,0,0,0,0
+L45,"Binghi, Australia",Muscovite,101,11680060.35,242902,"Maids Valley Tin, Silent Grove, Clive Co., New South Wales, Australia",A2257,0,0,0,5,0,0
+L46,"Serra de Arga, Portugal",Ferberite,33,3488733.576,260574,"Fonte Nova Mine, Vilar De Mouros, Caminha, Viana Do Castelo, Portugal",13020,0,0,0,3,0,0
+L47,"West Eifel, Germany",Forsterite,45,4213322.833,37431,"Steffelnkopf, Steffeln, Hillesheim, Vulkaneifel, Rhineland-Palatinate, Germany",13000,0,0,0,2,0,0
+L48,"Kalgoorlie, Australia",Muscovite,60,13378333.425,272257,"Union Club Gold Mine, Mullingar, Kalgoorlie-Boulder, Kalgoorlie-Boulder Shire, Western Australia, Australia",13325,0,0,0,0,0,0
+L49,"Lavrion, Greece",Epsomite,38,6129653.836,230315,"Plaka Granodiorite Mine, Plaka Mines, Plaka, Lavrion District Mines, Lavreotiki, East Attica, Attica, Greece",13030,0,0,0,2,0,0
+L50,"Mogok, Myanmar",Danburite,49,9142307.229,243477,"Ko-miles-le-taw, Pein-Pyit (Painpyit; Pyan Pyit), Mogok Township, Pyin-Oo-Lwin District, Mandalay Region, Myanmar",13464,0,0,0,5,0,0
+L51,"Froland, Norway",Microcline,23,3959868.894,299707,"Søndrestjenn 1 (Skåremyr), Søndrestjenn, Birkenes, Aust-Agder, Norway",13000,0,0,0,0,0,0
+L52,"Rogaland, Norway",Ilmenite,25,3830782.943,106232,"Roadcut Fv 503 Vikesdal, Vikeså, Bjerkreim, Rogaland, Norway",13000,0,0,0,0,0,0
+L53,"Mogok, Myanmar",Zircon,49,9142307.229,243477,"Ko-miles-le-taw, Pein-Pyit (Painpyit; Pyan Pyit), Mogok Township, Pyin-Oo-Lwin District, Mandalay Region, Myanmar",13464,0,0,0,5,0,0
+L54,"Mogok, Myanmar",Chrysoberyl,49,9142307.229,243477,"Ko-miles-le-taw, Pein-Pyit (Painpyit; Pyan Pyit), Mogok Township, Pyin-Oo-Lwin District, Mandalay Region, Myanmar",13464,0,0,0,5,0,0

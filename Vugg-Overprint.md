@@ -1,5 +1,7 @@
 # When does a change on the map mean a later event?
 
+[Dwyer and Little Cardiff Lake](https://syntaxswine.github.io/mineral-globe/#registers/oam/pairs/71) are the one comparison with a mapped federal mine reference within 1 km of each side. Seven original names coincide. Two different offsets for an old pit leave the identity of the roadcut open. [Check all 54 patterns and compare the Dufferin trails](Vugg-OAM.md). At Dufferin the measured difference in arsenic survives even within each shared laser block in saddle 6.
+
 [Can the nearest isotope sample distinguish the two sides?](https://syntaxswine.github.io/mineral-globe/#registers/yukon/pairs/74) For the original Juneau pair, a distance-only rule would assign the same Perseverance galena sample to both sites. [All 54 patterns and 159 comparisons](Vugg-Yukon.md#the-same-measurement-on-both-sides) retain the original list verdicts. Only Juneau has a member within 5 km of the Yukon compilation. Outside the 54, [Keglovic](https://syntaxswine.github.io/mineral-globe/#registers/yukon/events/1) gives a positive example of silicate needles growing over earlier sphalerite.
 
 [Settlingstones and Langdon](https://syntaxswine.github.io/mineral-globe/#registers/langdon/timing/5) add a comparison outside the 54. Pseudomorphs preserve evidence of replacement at Settlingstones. Different minerals along a vein at Langdon leave the order open. [Check the textures and the separate fluid tests](Vugg-Langdon.md).
