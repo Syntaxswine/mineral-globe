@@ -1,0 +1,349 @@
+﻿key,name,id,label,material,gap_m,both
+ATI-6,Achleiten,6109,ACHLEITEN (LEONHARTSBERGER),QUARZ,565.233,1
+ATI-27,Aigen,8952,,,,0
+ATI-28,Aigen/Treffling I,4383,"OBERREICHENBACH-S (TREFFLING, AIGEN)",Sand,101.778,1
+ATI-30,Aistersheim,1543,WEIBERN-HOFAU,Sand and gravel,70.596,0
+ATI-37,Allharting,4099,,,,0
+ATI-63,Am Schuß,4518,,,,0
+ATI-65,Ambach / Göttweig,4612,AMBACH-NW,PEGMATIT,298.346,0
+ATI-78,"Annaberg, An der Grub III",43933,,,,0
+ATI-84,Anzendorf,8445,ANZENDORF-STEINTHAL (YTONG),Sand,20.107,1
+ATI-86,Apfelberg,2998,APFELBERG (TROST),Clay,59.271,1
+ATI-93,Artstetten (Bergmannsglück Bau),9498,,,,0
+ATI-121,Aspangberg-Zöbern I,136,,,,0
+ATI-122,Aspangberg-Zöbern II,11213,,,,0
+ATI-127,Assing,46844,,,,0
+ATI-137,"Augraben (Preg, Kraubath)",2774,PREG (PRONAT),Dunite,4.439,1
+ATI-141,Autendorf bei Drosendorf,537,,,,0
+ATI-142,Bach,46459,,,,0
+ATI-144,Bächental (Tiefenbachgraben),36953,STEINÖLBRENNEREI BÄCHENTAL,"MERGELSTEIN, ÖLSCHIEFER",59.346,1
+ATI-154,Badlgraben (Repolusthöhle),8362,BADLGRABEN,Limestone,0.375,0
+ATI-180,Beidenstein-Windpassing,45503,,,,0
+ATI-186,Bergern,7875,BERGERN-MATZLEINSDORF (QUARZWERKE),Sand,36.275,1
+ATI-201,Bernstein-E,36507,BERNSTEIN NE,Serpentinite,1.471,0
+ATI-230,Blümelhans,9646,,,,0
+ATI-253,Brandstätten / Taiskirchen,1254,BRANDSTÄTTEN-ENE (BURGSTALLER),Sand and gravel,101.447,1
+ATI-263,Breitensee (Gmünd) I,9090,BREITENSEE-N,Sand,206.471,1
+ATI-264,Breitensee (Gmünd) II,7704,BREITENSEE-N,Sand,158.362,1
+ATI-265,Breitensee (Gmünd) III,7708,BREITENSEE-N,Sand,0.482,1
+ATI-266,Breitensee (Gmünd) IV,7700,BREITENSEE-N,Sand,112.08,1
+ATI-267,Breitensee (Gmünd) IX,7702,BREITENSEE-N,Sand,70.094,1
+ATI-268,Breitensee (Gmünd) V,7699,NEUNAGELBERG-S (WURZ),Sand,44.453,1
+ATI-269,Breitensee (Gmünd) VI,7701,BREITENSEE-N,Sand,316.691,1
+ATI-270,Breitensee (Gmünd) VII,48495,,,,0
+ATI-271,Breitensee (Gmünd) VIII,7028,NEUNAGELBERG-N,Sand,82.207,1
+ATI-272,Breitensee (Gmünd) X,9094,BREITENSEE-N,Sand,98.62,1
+ATI-291,Brudersegg II,11060,,,,0
+ATI-293,Brunn an der Wild,604,,,,0
+ATI-309,Buchkogel,12278,BUCHKOGEL,Limestone,79.106,1
+ATI-316,Bürgerwald Tregistsattel I,11018,,,,0
+ATI-317,Bürgerwald Tregistsattel II,9652,,,,0
+ATI-318,Bürgerwald Tregistsattel III,9651,,,,0
+ATI-319,Bürgerwald Tregistsattel IV,45598,,,,0
+ATI-322,Burgstall II,1565,,,,0
+ATI-373,Dorfer-Kleinstroheim,1299,GSTOCKET (DORFER-KLEINSTROHHEIM),Sand,36.041,1
+ATI-376,Dorfstatt,11184,,,,0
+ATI-391,Drösing (Waltersdorf / March),9106,IN DEN SANDBERGEN-E,Sand,0.501,1
+ATI-425,Edelschrott-Umgebung,9645,,,,0
+ATI-428,Edlbach / Windischgarsten (Mitterweng),5880,,,,0
+ATI-432,Edtsdorf-Oberthal,49624,,,,0
+ATI-434,Eferding I,1819,"UNTERRUDLING (QUARZSAND, LEUBE)",Sand and gravel,321.237,1
+ATI-435,Eferding II,1848,"POLSENZ-NW (QUARZSANDE, LEUBE)",Sand,75.225,1
+ATI-440,Eggendorf II,9168,"EGGENDORF (QUARZWERKE, EHEM. FISCHER)",Clay,0.056,1
+ATI-445,Eibenstein,12731,,,,0
+ATI-452,Eidletzberg / Lochau,9766,,,,0
+ATI-480,Entachenalm (Hintertal / Entacher Lager),7968,,,,0
+ATI-481,Enzenbach,9661,,,,0
+ATI-504,Ettendorf-Georgskapelle,11187,,,,0
+ATI-545,Felling I,4596,,,,0
+ATI-563,Flatschach,9644,,,,0
+ATI-567,Flattendorf,2803,,,,0
+ATI-580,Fötschengraben (Gleintal),9638,,,,0
+ATI-595,Friedberg,11238,,,,0
+ATI-612,Füllenberg / Heiligenkreuz,11996,,,,0
+ATI-661,Gaspoltshofen,1538,,,,0
+ATI-665,Gebharts-S,49480,,,,0
+ATI-717,Göriach (Stmk),11232,,,,0
+ATI-722,Gösing - Erlaufboden,48465,,,,0
+ATI-728,Gossendorf,47695,GOSSENDORF,"TRASS?, BENTONIT",110.347,1
+ATI-737,Göstritz (Untergudenhof),48856,,,,0
+ATI-744,Grabenegg,7858,RAINBERG-GRABENEGG-AIGNER,Sand,31.391,1
+ATI-751,Gradischkogel,11248,,,,0
+ATI-753,Grafendorf (Reitenau),11245,,,,0
+ATI-762,Grametten,9181,,,,0
+ATI-768,Grassnitz,11233,,,,0
+ATI-772,Gratz-Breitenbruck,49625,,,,0
+ATI-797,Grins,10872,,,,0
+ATI-822,Großstübing,42079,GROSSTÜBING,FARBERDE,127.929,1
+ATI-826,Grubach / Golling (Moosegg),2000,,,,0
+ATI-828,Grüben (Obergallsbach),1310,"OBERGALLSBACH, PRAMBACHKIRCHEN-SE",Sand,0.383,1
+ATI-851,Gsollberg,417,,,,0
+ATI-859,Gulsen-Kraubath,2773,,,,0
+ATI-866,Gütl am Pichl (Mitterweng),5880,,,,0
+ATI-869,HSt. Katsdorf,4217,KATSDORF,Sand,100.15,0
+ATI-870,Haag bei Markersdorf,11987,,,,0
+ATI-879,Hahnenkofel (S Millstatt),35331,,,,0
+ATI-882,Haideggendorf,11204,,,,0
+ATI-892,Abtenau - Rigaus (Hallberg / Webing),1927,,,,0
+ATI-914,Harmersdorf I,7865,HARMERSDORF (FICHTINGER),Sand,57.406,1
+ATI-915,Harmersdorf II,7867,HARMERSDORF-GLEIS,Sand,79.956,1
+ATI-918,Hart (Stmk),9650,,,,0
+ATI-928,Haslau,11600,,,,0
+ATI-929,Hattmannsdorf,36524,,,,0
+ATI-936,Häusling,4633,HÄUSLING,Marble,0.123,1
+ATI-945,Heimschuh,11059,,,,0
+ATI-946,Heinigstetten I,4679,HEINIGSTETTEN (LINAUER),Sand,16.646,1
+ATI-947,Heinigstetten II,8375,WINZING-HEINIGSTETTEN (ZÖCHBAUER),Sand,0.091,1
+ATI-965,Herzogberg (Modriach),11195,,,,0
+ATI-970,Heuberg-Rosalienkapelle,11211,,,,0
+ATI-984,Hausruck-West - Hinterschlagen - Vorderschlagen,6590,,,,0
+ATI-985,Hintersteiner Alm (Spital / Pyhrn),1783,,,,0
+ATI-1006,Höbenbach,3868,HÖBENBACH (QUARZWERKE),Sand,76.022,1
+ATI-1047,Hohenberg bei Gleisdorf,11199,,,,0
+ATI-1052,Hohentauern (Sunk),12871,SUNK-BERGBAU-OST,MAGNESIT,1.171,1
+ATI-1065,Hollenegg (Pkt. 386),11192,,,,0
+ATI-1071,Holzbaueregg,9674,,,,0
+ATI-1087,Hornstein I,929,,,,0
+ATI-1088,Hornstein II,930,,,,0
+ATI-1094,Hötzeneck-SE,1328,,,,0
+ATI-1098,Hundsdorf (Ziegelei),11513,,,,0
+ATI-1117,In der Gleisen / Yspertal,8455,GLEISEN-KATZENGRUBER,Serpentinite,31.597,1
+ATI-1142,Jetzbachtal (Berghammer Wald),7969,,,,0
+ATI-1183,Karlstetten I,49102,KARLSTETTEN (QUARZWERKE),Sand,50.146,0
+ATI-1185,Karlstetten III,403,KARLSTETTEN-E (SCHMALEK-BWS?-BACHNER?),Sand,40.637,1
+ATI-1186,Karlstift,49481,,,,0
+ATI-1206,Kematen am Innbach,1564,,,,0
+ATI-1247,Kleinfeistritz - Kothgraben,11201,,,,0
+ATI-1249,Kleinheinrichschlag (Els),237,KLEMMERMÜHLE,Serpentinite,0.029,0
+ATI-1256,Kleinrust II,4674,KLEINRUST (STEIRINGER),Sand,49.962,1
+ATI-1259,Kleinstroheim,1299,GSTOCKET (DORFER-KLEINSTROHHEIM),Sand,27.282,1
+ATI-1292,Kobersdorf-Dachsriegel,8230,,,,0
+ATI-1332,Königsalm,4601,KÖNIGSALM-E,PEGMATIT,128.017,1
+ATI-1347,Kottaun,536,,,,0
+ATI-1368,Kriechbaum-Schwertberg,4421,,,,0
+ATI-1383,Krumbachgraben / Dechantskirchen,11241,,,,0
+ATI-1385,Krummnußbaum,8384,KRUMMNUSSBAUM-RATH,KAOLINTON,32.527,1
+ATI-1411,Laas,11208,,,,0
+ATI-1412,Laas (Fresachberg),34417,,,,0
+ATI-1417,Lackenbach,36810,LACKENBACH (SANDWERK BRAMAC),Sand,21.938,1
+ATI-1418,Lackendorf (Kirchenberg) I,951,"KIRCHENBERG (LACKENDORF II-III, HÜLLER)",Sand,52.505,1
+ATI-1419,Lackendorf (Kreischitzgrube),957,LACKENBACH-E (BRAUNSTORFER),Sand,72.086,1
+ATI-1420,Lackendorf I,959,LACKENDORF (BAUER),Sand,112.63,1
+ATI-1421,Lackendorf II,1124,GEIZE - LACKENDORF I (HÜLLER),Sand,144.649,1
+ATI-1437,Gerhagen,1265,GUPFING,Sand and gravel,205.803,1
+ATI-1438,Lambrechten,3885,,,,0
+ATI-1448,Langau-Riegersburg (Tagbau),530,,,,0
+ATI-1455,Langstögen,1311,LANGSTÖGEN (QUARZSANDE),Sand,284.727,1
+ATI-1457,Lannach,11185,,,,0
+ATI-1511,Inschlagalm,7967,,,,0
+ATI-1513,Leonfelden-NE,35906,,,,0
+ATI-1516,"Lessach, Bodenmoosgraben (Lungau)",2463,,,,0
+ATI-1520,Lettenthal,1618,LETTENTAL (BRANDSTÖTTER-SCHALLAHOFER),Sand,0.169,1
+ATI-1523,Lichtenegg (Stmk),11190,,,,0
+ATI-1536,Limberg-Maissau,11125,,,,0
+ATI-1537,Limberg-Parisdorf,11216,,,,0
+ATI-1543,Lindau bei Raabs,851,,,,0
+ATI-1545,Lindbruck,1296,LINDBRUCK,Sand,0.899,0
+ATI-1551,Litschau II,9095,,,,0
+ATI-1571,Loosdorf-Hengstberg,9764,,,,0
+ATI-1582,Luftenberg (Burger),1350,,,,0
+ATI-1583,"Luftenberg, St. Georgen / Gusen",7653,,,,0
+ATI-1596,Maiden-NE,1314,,,,0
+ATI-1598,Maiersch,24,MAIERSCH-FREISCHLING,Clay,111.335,1
+ATI-1605,Mallersbach,45027,,,,0
+ATI-1610,Manhartsgruber,6085,MANHARTSGRUBER,Sand and gravel,320.532,0
+ATI-1614,Manzing,1312,WEINZIERLBRUCK (EDER-MANZING),Sand,0.63,1
+ATI-1628,Maria Lankowitz -Piberstein (Köflach- Revier),48560,,,,0
+ATI-1639,Mattelsberg bei Großklein,12447,,,,0
+ATI-1662,Melberleiten / Offenbachtal,11210,,,,0
+ATI-1663,Melk,7876,MELK-WACHBERG (QUARZWERKE),Sand,141.516,1
+ATI-1668,Merzenstein,9179,MERZENSTEIN-NNW,PEGMATIT,438.803,0
+ATI-1701,Mittergallsbach I,1855,MITTERGALLSBACH (SCHÄTZ),Sand,47.4,1
+ATI-1702,Mittergallsbach II,1309,MITTERGALLSBACH (SCHÄTZ),Sand,0.323,1
+ATI-1704,Mitterndorf-Kaidlmühle,1284,,,,0
+ATI-1709,"Mittertreffling, O.-Reichenbach",4220,MITTERTREFFLING-BURNER,Sand,1.74,1
+ATI-1710,Mixnitz-Drachenhöhle,14761,,,,0
+ATI-1720,Mollitschberg (Sausal),11167,,,,0
+ATI-1739,Moserweber,11106,,,,0
+ATI-1743,Mötlas (Königswiesen),1385,MÖTLAS-SE,"QUARZ, FELDSPAT",381.051,0
+ATI-1753,Mühldorf / Lavanttal,33267,,,,0
+ATI-1758,Mühlheim am Inn,1228,MÜHLHEIM AM INN,Sand and gravel,0.686,1
+ATI-1765,Münzbach,1610,KLAM-N (KAMIG-MÜNZBACH),"Sand, Clay",20.036,1
+ATI-1792,Nathschlag,5915,NATSCHLAG,Granite,197.797,0
+ATI-1797,Neckenmarkt,952,NECKENMARKT (WIENERBERGER),"TONMERGEL, Clay",35.675,1
+ATI-1798,Neckenmarkt-Orth,1085,,,,0
+ATI-1805,Neubach-Loosdorf,8363,NEUBACH (QUARZWERKE),Sand,35.994,1
+ATI-1817,Neunagelberg-Grenzstation,9092,,,,0
+ATI-1822,Neustift / Lafnitz,1142,,,,0
+ATI-1830,Niederfladnitz,9183,NIEDERFLADNITZ-EDELSEE,KAOLINTON,49.955,1
+ATI-1836,Niederweiding,3886,,,,0
+ATI-1841,Nöbling,4201,KATSDORF-WASNERGRABEN,Sand,0.812,1
+ATI-1861,Oberaching,1274,,,,0
+ATI-1868,Oberdorf an der Laming,49756,,,,0
+ATI-1870,Oberdorf-Kaintaleck-Hohenburg,49757,,,,0
+ATI-1872,Oberdürnbach (Ziersdorf),11126,,,,0
+ATI-1879,Obergaisberg,5650,SCHNECKENREITSTAL,SANDSTEIN,58.332,1
+ATI-1880,Obergallsbach (Breitwieser),1852,OBERGALLSBACH (QUARZSANDE-BREITWIESER),Sand,0.329,1
+ATI-1881,Obergallsbach (Kreinöcker),1854,OBERGALLSBACH (QUARZSANDE-KREINÖCKER),Sand,0.322,1
+ATI-1882,Obergallsbach (Sallaberger),1853,STEINBRUCH-N (QUARZSANDE-SALLABERGER),Sand,0.436,1
+ATI-1883,"Oberkalmberg, Klam, Lettental",5686,LETTENTAL 2,Sand,1.728,1
+ATI-1889,Oberlech-Gipslöcher,15368,,,,0
+ATI-1893,Oberloisdorf,45409,,,,0
+ATI-1902,Oberrudling,1300,OBERRUDLING-LICHTENWINKLER,Sand,56.178,1
+ATI-1909,Oberthumeritz (Thumeritz),546,,,,0
+ATI-1912,Oberwald bei Ligist,11173,,,,0
+ATI-1918,Obritzberg I,253,OBRITZBERG (STEIRINGER-BACHNER),Sand,66.737,1
+ATI-1919,Obritzberg II,4670,OBRITZBERG-SW (LINAUER),Sand,173.444,1
+ATI-1928,Offenhausen-Untereggen,1566,,,,0
+ATI-1954,Palbersdorf (Mitterberg),47643,,,,0
+ATI-1996,Perg-NNE,6107,PERG-NNE,Sand,70.894,1
+ATI-2018,Stranzberg,1364,,,,0
+ATI-2033,Pichling II,11175,,,,0
+ATI-2040,Pingendorf,155,PINGENDORF,Serpentinite,125.986,0
+ATI-2041,Pinggau,11206,,,,0
+ATI-2042,Pinkafeld (Hundswarth),1089,PINKAFELD-E,Sand,125.168,1
+ATI-2052,Pitzenberg,1258,ENGELHAMING-PITZENBERG,Sand and gravel,80.518,1
+ATI-2105,Pöverding I,7878,PÖVERDINGER WALD (QUARZWERKE),Sand,102.147,1
+ATI-2106,Pöverding II,9704,,,,0
+ATI-2110,Prambacherholz,3940,PRAMBACHERHOLZ-E2,Sand,49.534,1
+ATI-2111,Prambachkirchen-Gillich,9209,UNTERBRUCK (QUARZSANDE-GILLICH),"Sand, Loam",0.683,1
+ATI-2120,Pregarten I,4357,PREGARTEN,Sand,121.323,1
+ATI-2121,Pregarten II,1362,PREGARTEN-E,Sand,70.425,1
+ATI-2124,Preinsfeld,7957,,,,0
+ATI-2170,Rabesreith-Nonndorf,475,,,,0
+ATI-2188,Raiding II,11559,RAIDING (AF RAIDING II),"SCHLUFF, TONIG",1.98,1
+ATI-2190,Rainberg,11619,,,,0
+ATI-2194,Ramerding-Ost I,6115,,,,0
+ATI-2195,Ramerding-Ost II,9208,,,,0
+ATI-2210,Ranten-Schloßweide,40477,,,,0
+ATI-2212,Ranzles (Schirnes),9584,,,,0
+ATI-2215,Raßberg II,9653,,,,0
+ATI-2219,Rastbach II,618,RASTBACH-DÖRRMÜHLE II,Serpentinite,29.954,0
+ATI-2227,Rechnitz,37811,,,,0
+ATI-2239,Reichraming-Arzberg,49550,,,,0
+ATI-2253,Reithen,7884,ANZENDORF-SANDKOGEL-REITHEN (QUARZWERKE),Sand,106.217,1
+ATI-2299,Rödt (SW),15097,,,,0
+ATI-2300,Roggendorf,8446,ROGGENDORF (QUARZWERKE),Sand,49.927,1
+ATI-2307,Rohrbach / Lafnitz,11243,,,,0
+ATI-2310,"Röhrenbach, Feinfeld",658,,,,0
+ATI-2338,Rothweinsdorf,686,,,,0
+ATI-2342,Rottal,10473,ROTTAL-WSW,Sand,40.115,1
+ATI-2343,Rottal-Mühlried,9045,ROTTAL-MÜHLRIED,Sand,6.021,1
+ATI-2352,Rötzgraben (Trofaiach),2775,"TROFAIACH-RÖTZ, HAFNING-E (DEININGER)",Quartzite,84.601,1
+ATI-2359,Rutzendorf,11188,,,,0
+ATI-2390,Sattlerkogel (Veitsch),11234,"SATTLERKOGEL, GROSS-VEITSCH",MAGNESIT,180.962,1
+ATI-2415,Schellgaden,2513,,,,0
+ATI-2427,Schildmauer (Kematengraben),48473,,,,0
+ATI-2432,Schlägl,45067,,,,0
+ATI-2466,Schönegg,11189,,,,0
+ATI-2471,Schönfeld (Gilgenberger Wald),842,SCHÖNFELD-NE,"Serpentinite, VERMICULIT",149.952,0
+ATI-2488,Schrattenthal,17,,,,0
+ATI-2502,Schwanberg-Pauritsch,11171,,,,0
+ATI-2554,Seifridsedt,6102,,,,0
+ATI-2562,Siebenlinden,49482,,,,0
+ATI-2583,Sinnersdorf I,11205,,,,0
+ATI-2591,Soboth,11111,,,,0
+ATI-2621,Spielberg I,422,SPIELBERG-THIR,Sand,63.758,1
+ATI-2622,Spielberg II,8447,SPIELBERG-S,Sand,36.361,1
+ATI-2625,Spittal / Drau (Lippnik),35333,,,,0
+ATI-2632,St. Anna ob Schwanberg,11117,,,,0
+ATI-2642,St. Gallenkirch (Graudau),15367,,,,0
+ATI-2644,St. Georgen (Knoll),1352,,,,0
+ATI-2645,St. Georgen (Krempelbauer),1351,,,,0
+ATI-2646,St. Georgen (Poscher),1353,,,,0
+ATI-2647,St. Georgen (Pötsch),1349,,,,0
+ATI-2660,St. Leonhard/Wölfnitz/ Pölling/ Pustritz,35338,,,,0
+ATI-2663,St. Marein (NOe),685,,,,0
+ATI-2665,St. Marein NW,11207,,,,0
+ATI-2682,St. Oswald,32794,,,,0
+ATI-2708,Stainz (Schloßberg),11186,,,,0
+ATI-2713,Stallhof-Kalvarienberg,11174,,,,0
+ATI-2721,"Stanz (Edelsdorf, Fladenbach)",47846,,,,0
+ATI-2727,Steg / Anger (W),10929,,,,0
+ATI-2735,Steinbach (Bgld) II,983,STEINBACH,Serpentinite,66.87,0
+ATI-2743,Steinberg W,45568,,,,0
+ATI-2764,Steyregg-Berg,1365,STEYREGG-SCHLOSSBERG (WELSER),Sand,70.377,1
+ATI-2765,Schiefer-NE,49181,,,,0
+ATI-2778,Stögersbach,11240,,,,0
+ATI-2782,Stoob,964,"STOOB ""STOOB I"" (WIENERBERGER)",Clay,0.792,1
+ATI-2783,"Stoob (Herbertus, Viktor, Anna)",1104,STOOB (PRYSSOK),Clay,0.792,1
+ATI-2785,Stoob-W,1095,,,,0
+ATI-2789,Stranzberg-Kettenbachsenke,1399,STRANZBERG,Sand,44.886,1
+ATI-2863,Thal bei Graz,11601,,,,0
+ATI-2865,Thal-Nassgraben,11212,,,,0
+ATI-2866,Thalberg-Schlag,11242,,,,0
+ATI-2886,Tiefenfucha II,4660,,,,0
+ATI-2892,Tobra (Diwold),1608,"DIBOLD, TOBRA-N",Sand,51.603,1
+ATI-2902,Trageil-Rotenturm,34588,,,,0
+ATI-2904,Tragöß-Oberort (Haringbauer),47577,,,,0
+ATI-2906,Trahütten,46843,,,,0
+ATI-2908,Trandorf (Amstall; Weinberg),9957,,,,0
+ATI-2909,Trattberg,1850,,,,0
+ATI-2926,Trössengraben,9963,TRÖSSENGRABEN,Loam,4.144,1
+ATI-2928,Trübenbach-Zwölfermauer,46153,,,,0
+ATI-2949,Hausruck-West - Überacker,49092,,,,0
+ATI-2964,Unterbruck,6194,UNTERBRUCK (WELSER KIESWERKE),Sand,1.513,1
+ATI-2965,Unterbruck (Prambachkirchen),6103,UNTERBRUCK (QUARZSANDE-AUGL),Sand,66.061,1
+ATI-2967,Unterdürnbach-W,11124,,,,0
+ATI-2971,Unterfrauenhaid,1139,UNTERFRAUENHAID (STINAKOVITS),Sand,33.921,1
+ATI-2972,Unterfrauenhaid-Kertschi,1105,,,,0
+ATI-2981,Untermamau,7946,UNTERMAMAU (SPRING),Sand,103.796,1
+ATI-3010,Uttenthal,1859,UTTENTHAL,Sand,0.383,1
+ATI-3056,Wachsreith,4239,WACHSREITH,Sand,0.987,1
+ATI-3076,Waldhausen,1403,WALDHAUSEN-W,QUARZ,363.064,0
+ATI-3077,Waldhers (Janitzbach),840,WALDHERS-E,Serpentinite,300.192,0
+ATI-3078,Waldhof,11603,,,,0
+ATI-3083,Waldkirchen a.d. Thaya,441,WALDKIRCHEN-N,Serpentinite,70.265,0
+ATI-3087,Wallern,5351,,,,0
+ATI-3091,Walpersbach-Schleinz II,42598,,,,0
+ATI-3114,Weinebene (Brandrücken),49826,,,,0
+ATI-3118,Weinzierl,4422,,,,0
+ATI-3119,Weinzierlbruck I,1313,WEINZIERLBRUCK (QUARZSANDE & EDER),Sand,66.808,1
+ATI-3120,Weinzierlbruck II,9203,"WEINZIERLBRUCK,WNW PRAMBACHKIRCHEN",Sand,139.156,1
+ATI-3121,Weinzierlbruck III,6201,BAUMGARTEN-W,Sand,6.346,1
+ATI-3124,"Weißbach, Weißerdekreuz",9654,,,,0
+ATI-3135,Weißenbach-Untergaicht,49541,,,,0
+ATI-3181,Wieselburg,7445,,,,0
+ATI-3190,"Wiesmath, Sperkerkogel",15716,,,,0
+ATI-3205,Wimpassing II,935,WIMPASSING-SE (NAGY),Sand,27.553,1
+ATI-3212,Windischgarsten - Dammbach,5882,,,,0
+ATI-3214,Winkelwald-Esterhazy,11560,RAIDING (AF RAIDING III),Clay,11.573,1
+ATI-3218,Winzing I,4669,WINZING-KLEINRUST (QUARZWERKE),Sand,75.262,1
+ATI-3219,Winzing II,8374,"FISCHER-SANDGRUBE,WINZING",Sand,1.228,1
+ATI-3260,Wurschenaigen II,651,WURSCHENAIGEN,"VERMICULIT, Serpentinite",180.377,0
+ATI-3271,Zangtal,11200,,,,0
+ATI-3273,Zauberberg (Lackendorf),963,RITZING-ZAUBERBERG III (HÜLLER),Sand,54.391,1
+ATI-3283,Zelking II,7879,ZELKING (QUARZWERKE),Sand,141.507,1
+ATI-3288,Zettlitz (Zettlitzbach),476,,,,0
+ATI-3315,Zwaring-Polsmühle,11061,,,,0
+ATI-3322,Zwettl an der Rodl,4164,,,,0
+ATI-3324,Zwettler Leiten,4605,"ZWETTLER LEITEN,FELLING-SSW","FELDSPAT, QUARZ",120.023,0
+ATI-3356,"Fuchsalm (Klauskogel, Bosruck)",47862,,,,0
+ATI-3361,Wollmersdorf bei Zettlitz (Pfandlteich),14896,,,,0
+ATI-3368,Topenauer,9655,,,,0
+ATI-3370,Guggenbach-Gstättnergraben,46092,,,,0
+ATI-3407,Kleinfeistritz (GF Katzensteiner),11201,,,,0
+ATI-5305,Herzogsdorf / Eidendorf - Koth N,4194,,,,0
+ATI-5694,Unter-Thumeritz I,862,,,,0
+ATI-5724,Eichenwald / Amstall SE,4511,"AMSTALL-SE (""EICHENWALD"")",Marble,128.106,1
+ATI-5927,Ortleitengraben - Juckfidelwald / Nestelberggraben,43946,,,,0
+ATI-6136,Krumau - Kuchelberg,717,,,,0
+ATI-6137,Klein Pöchlarn - Unterbierbaum,9356,,,,0
+ATI-6178,Eibenstein / Primmersdorf - Zöttinggraben,149,,,,0
+ATI-6714,Gamerith - Gernitz,684,,,,0
+ATI-6863,Oberedlitz I,9585,,,,0
+ATI-7076,Laderding - Gföhl,9559,,,,0
+ATI-7114,Schloß Wasserleonburg ENE - Politza,35457,,,,0
+ATI-7136,Schneeberg N / Merkengerst S,9255,,,,0
+ATI-7264,Großstübing NNE - Josefistollen,46047,,,,0
+ATI-7437,Sankt Jakob im Walde N,47898,,,,0
+ATI-7609,Rabenwald - Floing / Steinhanslgrube,46017,,,,0
+ATI-10045,WEINZIERLBRUCK (EDER-GALLHAM),1297,WEINZIERLBRUCK (EDER-GALLHAM),Sand,156.205,1
+ATI-10046,WEINZIERLBRUCK,1298,WEINZIERLBRUCK,Sand,1.477,1
+ATI-10048,OBERREICHENBACH-W,1355,OBERREICHENBACH-W,Sand,0.218,1
+ATI-10049,PRAMBACHKIRCHEN,3932,,,,0
+ATI-10050,Plesching II,4195,PLESCHING,Sand,0.236,1
+ATI-10051,JAGLHANN-N,4362,,,,0
+ATI-10052,LINZ- URBANSKISTRASSE,43155,,,,0
+ATI-10066,Yspertal -Goldlucke,9320,GOLDLUCKEN,GOLD,26.576,0
+ATI-10114,Sunfixlhölle-Hemmerberg,11562,,,,0

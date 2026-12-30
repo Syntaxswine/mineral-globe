@@ -86,7 +86,7 @@ function opStrict(tag){
 }
 function opExtra(tag){
   if(tag==='L16')return '<div class="opNote"><h3>Which rock contains the zoisite?</h3><p>At Burgegg a report lists fissure minerals. At Gupper the marble section and the remaining pegmatite tell different stories. At Fürpaß the host rock itself contains abundant zoisite. These three entries cannot trace a single later event.</p>'+
-    opLink('#registers/matra/koralpe/42330','Check the 15 records and quarry descriptions')+' · '+opLink('#registers/matra/modes/4','Compare four rock compositions')+'</div>';
+    opLink('#registers/matra/koralpe/42330','Check the 15 records and quarry descriptions')+' · '+opLink('#registers/iris/koralpe/247509','Compare the Austrian survey')+' · '+opLink('#registers/matra/modes/4','Compare four rock compositions')+'</div>';
   if(['L01','L06','L34'].includes(tag)){
     const rows=opEvidence.iveland.filter(v=>v.candidate===tag);
     const about={

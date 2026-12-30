@@ -1,5 +1,7 @@
 # When does a change on the map mean a later event?
 
+[Compare the two Gauli branches](https://syntaxswine.github.io/mineral-globe/#registers/iris/cuts/1). Both cut A8 in the same chip. One rises in Ba/Na and Pb/Na, the other falls. [Replay all 29 ordered comparisons](Vugg-Iris.md) and [check L16 against Austrian working records](https://syntaxswine.github.io/mineral-globe/#registers/iris/koralpe/20214). Eight of the fifteen localities have a working within 100 m. A section through the host and fracture could establish their relative order at a particular face.
+
 [Inspect all seven original-list pairs](https://syntaxswine.github.io/mineral-globe/#registers/tanami/pairs/137). At Binghi two tin records lie within their stated positional accuracy of the catalogue locations. The survey supplies neither host nor deposit model. At MH144 the proposed alteration involves a different mineral from the one that defined L02. [Each comparison has a source on both sides](Vugg-Tanami.md#seven-pairs-in-the-54-patterns).
 
 [Groundrush](https://syntaxswine.github.io/mineral-globe/#registers/tanami/contrast/Sr88) is an independent control. One quartz generation fills fractures in another. The strontium contrast reverses when scaled to sodium. [Callie](https://syntaxswine.github.io/mineral-globe/#registers/tanami/callie/9) shows why a vein stage and a fluid population need separate tests.

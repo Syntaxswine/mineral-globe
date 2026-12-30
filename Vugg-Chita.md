@@ -1,5 +1,7 @@
 # What connects a specimen to a working?
 
+[Check the two Р-153 inventories](https://syntaxswine.github.io/mineral-globe/#registers/iris/archive/2). [Both counters and the corresponding public lists](Vugg-Iris-archive.csv) returned zero item descriptions. The [1955 reserve catalogue entry](Vugg-Iris.md#bukuka-and-replay) remains a lead for a working plan. Neither search ties the 2019 samples to pit 18.
+
 [Recheck the two 1957 catalogue entries](https://syntaxswine.github.io/mineral-globe/#registers/oam/pit/122104) and [the two registers of Bukuka water](Vugg-OAM-repeat.csv). Forty-eight cells trace to one table image. They give no independent replication or tie to pit 18.
 
 [Three archive descriptions checked on 30 December 2026](Vugg-Matra-archive.csv). The [item counter for Р-1908, inventory 2](https://www.zabarchives.ru/funds/GetUnitsCount?inventoryuid=00000000-0200-0000-0000-020000109877) reports zero. The listing and inventory index still match the [saved fingerprints](Vugg-Chita-sources.csv). This leaves the physical holdings open. The similarly named [Р-254](https://www.zabarchives.ru/funds/Inventory?fund=00000000-0100-0000-0000-000000000246) has 21 personnel inventories. [Р-2348](https://www.zabarchives.ru/funds/Inventory?fund=00000000-0200-0000-0000-020000132201) covers the settlement council in 1949–1965. Neither description supplies a pit plan. Look for an itemized finding aid for the 1929–1961 technical records and a 2019 sample log. [Source bytes and hashes](Vugg-Matra-sources.csv) identify the readings.

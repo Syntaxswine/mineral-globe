@@ -836,6 +836,11 @@ __pycache__/
 !/Vugg-Yukon.md
 !/source/occurrences/yukon.py
 !/source/occurrences/yukon.js
+!/Vugg-Iris*.csv
+!/Vugg-Iris*.json
+!/Vugg-Iris.md
+!/source/occurrences/austrian.py
+!/source/occurrences/austrian.js
 !/Vugg-Tanami*.csv
 !/Vugg-Tanami*.json
 !/Vugg-Tanami.md
