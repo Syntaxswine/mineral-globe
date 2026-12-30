@@ -1,0 +1,309 @@
+﻿gtk,name,commodity,site,town,licensed,metres,rank,within_2km,reason
+GTK-142,Kevitsa,nickel,SYK-27560,Sodankylä,Sand and gravel,2481.682,1,0,Distance screen only
+GTK-185,Kotalahti,nickel,SYK-36291,Leppävirta,Rock,3288.806,1,0,Distance screen only
+GTK-183,Enonkoski,nickel,SYK-30037,Savonlinna,Sand and gravel,2227.659,1,0,Distance screen only
+GTK-181,Hitura,nickel,SYK-35590,Nivala,Sand and gravel,325.289,1,1,Distance screen only
+GTK-180,Makola,nickel,SYK-35590,Nivala,Sand and gravel,3852.149,1,0,Distance screen only
+GTK-374,Kaapelinkulma,gold,SYK-35161,Valkeakoski,Rock,1695.849,1,1,Distance screen only
+GTK-374,Kaapelinkulma,gold,SYK-42541,Valkeakoski,Rock,1841.984,2,1,Distance screen only
+GTK-374,Kaapelinkulma,gold,SYK-34943,Valkeakoski,Rock,1986.881,3,1,Distance screen only
+GTK-154,Orivesi,gold,SYK-39344,Orivesi,Rock,4023.235,1,0,Distance screen only
+GTK-217,Kivimaa,gold,SYK-34486,Tervola,Sand and gravel,7212.655,1,0,Distance screen only
+GTK-161,Pahtavaara,gold,SYK-31833,Sodankylä,Sand and gravel,4870.228,1,0,Distance screen only
+GTK-162,Saattopora,gold,SYK-38261,Kittilä,Sand and gravel,5230.522,1,0,Distance screen only
+GTK-164,Kittilä,gold,SYK-36665,Kittilä,Other,4169.249,1,0,Distance screen only
+GTK-163,Sirkka,gold,SYK-33703,Kittilä,Other,10997.168,1,0,Distance screen only
+GTK-159,Hannukainen,iron,SYK-39204,Kolari,Sand and gravel,491.626,1,1,Distance screen only
+GTK-182,Hälvälä,nickel,SYK-9763,Savonlinna,Sand and gravel,1824.726,1,1,Distance screen only
+GTK-177,Kitula,nickel,SYK-9914,Puumala,Sand and gravel,1390.878,1,1,Distance screen only
+GTK-199,Vuonos-Ni,nickel,SYK-14182,Outokumpu,Sand and gravel,1250.998,1,1,Distance screen only
+GTK-199,Vuonos-Ni,nickel,SYK-31518,Outokumpu,Sand and gravel,1253.602,2,1,Distance screen only
+GTK-199,Vuonos-Ni,nickel,SYK-37433,Outokumpu,Sand and gravel,1299.979,3,1,Distance screen only
+GTK-199,Vuonos-Ni,nickel,SYK-42448,Outokumpu,Sand and gravel,1569.588,4,1,Distance screen only
+GTK-199,Vuonos-Ni,nickel,SYK-32102,Outokumpu,Sand and gravel,1599.428,5,1,Distance screen only
+GTK-199,Vuonos-Ni,nickel,SYK-14653,Outokumpu,Other,1793.721,6,1,Distance screen only
+GTK-199,Vuonos-Ni,nickel,SYK-31993,Outokumpu,Sand and gravel,1845.131,7,1,Distance screen only
+GTK-199,Vuonos-Ni,nickel,SYK-39638,Outokumpu,Sand and gravel,1878.909,8,1,Distance screen only
+GTK-199,Vuonos-Ni,nickel,SYK-14214,Outokumpu,Sand and gravel,1946.31,9,1,Distance screen only
+GTK-199,Vuonos-Ni,nickel,SYK-14348,Outokumpu,Sand and gravel,1999.175,10,1,Distance screen only
+GTK-184,Särkiniemi,nickel,SYK-36291,Leppävirta,Rock,3605.439,1,0,Distance screen only
+GTK-209,Tainiovaara,nickel,SYK-30902,Lieksa,Rock,2712.053,1,0,Distance screen only
+GTK-175,Stormi,nickel,SYK-32104,Sastamala,Rock,4026.375,1,0,Distance screen only
+GTK-173,Kylmäkoski,nickel,SYK-29123,Akaa,Sand and gravel,3484.838,1,0,Distance screen only
+GTK-178,Telkkälä,nickel,SYK-7205,Taipalsaari,Sand and gravel,2653.329,1,0,Distance screen only
+GTK-174,Kovero-oja,nickel,SYK-29476,Sastamala,Rock,4632.472,1,0,Distance screen only
+GTK-192,Petolahti,nickel,SYK-39452,Korsnäs,Other,4000.028,1,0,Distance screen only
+GTK-179,Virtasalmi,copper,SYK-9781,Juva,Sand and gravel,3465.25,1,0,Distance screen only
+GTK-176,Ylöjärvi,copper,SYK-30491,Ylöjärvi,Rock,1885.853,1,1,Distance screen only
+GTK-176,Ylöjärvi,copper,SYK-32395,Ylöjärvi,Rock,1886.38,2,1,Distance screen only
+GTK-176,Ylöjärvi,copper,SYK-38596,Ylöjärvi,Rock,1886.38,3,1,Distance screen only
+GTK-200,Luikonlahti,copper,SYK-11821,Kaavi,Other,3793.732,1,0,Distance screen only
+GTK-287,Kylylahti,copper,SYK-14491,Polvijärvi,Sand and gravel,3211.495,1,0,Distance screen only
+GTK-197,Outokumpu,copper,SYK-37279,Outokumpu,Sand and gravel,1837.456,1,1,Distance screen only
+GTK-197,Outokumpu,copper,SYK-14474,Outokumpu,Sand and gravel,1876.431,2,1,Distance screen only
+GTK-196,Paukkajanvaara,uranium,SYK-14656,Joensuu,Sand and gravel,1723.77,1,1,Distance screen only
+GTK-196,Paukkajanvaara,uranium,SYK-36529,Joensuu,Sand and gravel|Rock,1761.001,2,1,Distance screen only
+GTK-42,Käldö,uranium,SYK-1357,Loviisa,Sand and gravel,1264.582,1,1,Distance screen only
+GTK-42,Käldö,uranium,SYK-33209,Loviisa,Sand and gravel,1289.583,2,1,Distance screen only
+GTK-191,Korsnäs,lead,SYK-39452,Korsnäs,Other,3833.944,1,0,Distance screen only
+GTK-229,Malmberg,iron,SYK-1487,Lohja,Sand and gravel,2177.051,1,0,Distance screen only
+GTK-51,Koivusaarenneva,titanium,SYK-34405,Kokkola,Sand and gravel,2260.817,1,0,Distance screen only
+GTK-205,Otanmäki,iron,SYK-39325,Kajaani,Rock,3055.405,1,0,Distance screen only
+GTK-193,Länttä,lithium oxide,SYK-18041,Kokkola,Other,2015.838,1,0,Distance screen only
+GTK-156,Pampalo,gold,SYK-33377,Ilomantsi,Sand and gravel,10993.873,1,0,Distance screen only
+GTK-332,Rämepuro,gold,SYK-34401,Ilomantsi,Sand and gravel,4782.449,1,0,Distance screen only
+GTK-262,Hosko,gold,SYK-35549,Ilomantsi,Rock,3277.001,1,0,Distance screen only
+GTK-91,Laiva,gold,SYK-30364,Raahe,Sand and gravel,1704.757,1,1,Distance screen only
+GTK-91,Laiva,gold,SYK-30332,Raahe,Sand and gravel,1893.403,2,1,Distance screen only
+GTK-153,Jokisivu,gold,SYK-39302,Huittinen,Rock,2781.597,1,0,Distance screen only
+GTK-155,Haveri,gold,SYK-35849,Ylöjärvi,Sand and gravel,4774.561,1,0,Distance screen only
+GTK-252,Haveri-Fe,iron,SYK-35849,Ylöjärvi,Sand and gravel,4774.561,1,0,Distance screen only
+GTK-210,Mätäsvaara,molybdenum,SYK-31234,Lieksa,Rock,5226.561,1,0,Distance screen only
+GTK-211,Leveäselkä,iron,SYK-27808,Kemijärvi,Other,1416.487,1,1,Distance screen only
+GTK-212,Puro,iron,SYK-27808,Kemijärvi,Other,1666.256,1,1,Distance screen only
+GTK-213,Raajärvi,iron,SYK-27808,Kemijärvi,Other,1907.752,1,1,Distance screen only
+GTK-214,Kärväsvaara,iron,SYK-27474,Kemijärvi,Rock,3971.962,1,0,Distance screen only
+GTK-264,Pahtavaara-Kittilä,iron,SYK-38292,Kittilä,Sand and gravel,7564.177,1,0,Distance screen only
+GTK-372,Porkonen,iron,SYK-38292,Kittilä,Sand and gravel,6951.378,1,0,Distance screen only
+GTK-265,Juvakaisenmaa,iron,SYK-27376,Kolari,Sand and gravel,454.844,1,1,Distance screen only
+GTK-265,Juvakaisenmaa,iron,SYK-28079,Kolari,Sand and gravel,664.277,2,1,Distance screen only
+GTK-265,Juvakaisenmaa,iron,SYK-27034,Kolari,Sand and gravel,1309.679,3,1,Distance screen only
+GTK-265,Juvakaisenmaa,iron,SYK-36182,Kolari,Sand and gravel,1515.495,4,1,Distance screen only
+GTK-219,Vestlax,copper,SYK-4403,Kemiönsaari,Rock,7728.035,1,0,Distance screen only
+GTK-220,Murom,copper,SYK-4314,Kemiönsaari,Sand and gravel,9446.745,1,0,Distance screen only
+GTK-221,Tolvmans,lead,SYK-1607,Raasepori,Sand and gravel,3337.011,1,0,Distance screen only
+GTK-222,Kelkkala,iron,SYK-30569,Salo,Other,4702.784,1,0,Distance screen only
+GTK-224,Väsby,iron,SYK-36339,Parainen,Sand and gravel,3420.367,1,0,Distance screen only
+GTK-225,Hålvik,lead,SYK-1391,Helsinki,Rock,6572.856,1,0,Distance screen only
+GTK-280,Vihiniemi-Charlottenberg,iron,SYK-30569,Salo,Other,1285.433,1,1,Distance screen only
+GTK-226,Vihiniemi,iron,SYK-30569,Salo,Other,1285.433,1,1,Distance screen only
+GTK-227,Nurkkila,copper,SYK-38921,Salo,Sand and gravel,4356.939,1,0,Distance screen only
+GTK-231,Särkjärvi-Karjalohja,copper,SYK-32672,Lohja,Sand and gravel,3301.941,1,0,Distance screen only
+GTK-232,Paavonholma,copper,SYK-1567,Lohja,Sand and gravel,3882.355,1,0,Distance screen only
+GTK-233,Pahalahti,iron,SYK-4067,Salo,Rock,2644.26,1,0,Distance screen only
+GTK-234,Munksnäs,iron,SYK-1314,Helsinki,Rock,3381.999,1,0,Distance screen only
+GTK-235,Haukia,iron,SYK-1567,Lohja,Sand and gravel,2157.662,1,0,Distance screen only
+GTK-237,Puujärvi,copper,SYK-1567,Lohja,Sand and gravel,1740.168,1,1,Distance screen only
+GTK-238,Ojamo,iron,SYK-1584,Siuntio,Sand and gravel,3713.508,1,0,Distance screen only
+GTK-239,Hämeenkylä,iron,SYK-1557,Espoo,Rock,3822.597,1,0,Distance screen only
+GTK-241,Sillböle,iron,SYK-35469,Vantaa,Rock,3762.923,1,0,Distance screen only
+GTK-243,Kulonsuonmäki,iron,SYK-38307,Karkkila,Rock,579.251,1,1,Distance screen only
+GTK-243,Kulonsuonmäki,iron,SYK-40018,Karkkila,Rock,579.251,2,1,Distance screen only
+GTK-243,Kulonsuonmäki,iron,SYK-1383,Karkkila,Rock,693.187,3,1,Distance screen only
+GTK-243,Kulonsuonmäki,iron,SYK-1610,Karkkila,Rock,693.187,4,1,Distance screen only
+GTK-243,Kulonsuonmäki,iron,SYK-32106,Karkkila,Sand and gravel,1570.27,5,1,Distance screen only
+GTK-243,Kulonsuonmäki,iron,SYK-39699,Karkkila,Sand and gravel,1570.27,6,1,Distance screen only
+GTK-244,Sääksjärvi,copper,SYK-1581,Mäntsälä,Sand and gravel,1881.92,1,1,Distance screen only
+GTK-244,Sääksjärvi,copper,SYK-35655,Mäntsälä,Sand and gravel,1891.039,2,1,Distance screen only
+GTK-245,Hopealaukku,copper,SYK-38821,Hyvinkää,Rock,3803.099,1,0,Distance screen only
+GTK-246,Pelikko,copper,SYK-39372,Somero,Rock,3407.553,1,0,Distance screen only
+GTK-247,Sylvänä,lead,SYK-4224,Somero,Other,2884.096,1,0,Distance screen only
+GTK-248,Tilasinvuori,copper,SYK-5999,Tammela,Sand and gravel,2031.212,1,0,Distance screen only
+GTK-249,Matkajärvi,copper,SYK-42072,Urjala,Rock,6136.083,1,0,Distance screen only
+GTK-251,Kurenniemi,lead,SYK-36490,Taipalsaari,Sand and gravel,2423.315,1,0,Distance screen only
+GTK-253,Hokka,copper,SYK-14264,Kontiolahti,Sand and gravel,1930.753,1,1,Distance screen only
+GTK-254,Yläluosta Laajakallio,copper,SYK-34368,Rautavaara,Rock,7104.293,1,0,Distance screen only
+GTK-255,Iinattivaara,copper,SYK-31457,Pudasjärvi,Sand and gravel,1794.121,1,1,Distance screen only
+GTK-255,Iinattivaara,copper,SYK-38690,Pudasjärvi,Sand and gravel,1875.709,2,1,Distance screen only
+GTK-390,Syväjärvi,lithium oxide,SYK-17789,Kaustinen,Sand and gravel,1190.494,1,1,Distance screen only
+GTK-390,Syväjärvi,lithium oxide,SYK-17788,Kaustinen,Sand and gravel,1991.171,2,1,Distance screen only
+GTK-267,Liide,iron,SYK-3490,Salo,Sand and gravel,1945.103,1,1,Distance screen only
+GTK-149,Heinäsuo,iron,SYK-35989,Raasepori,Sand and gravel,6704.225,1,0,Distance screen only
+GTK-152,Jänisjärvi,iron,SYK-32672,Lohja,Sand and gravel,2446.981,1,0,Distance screen only
+GTK-165,Iilijärvi,gold,SYK-4067,Salo,Rock,1188.144,1,1,Distance screen only
+GTK-165,Iilijärvi,gold,SYK-36172,Salo,Rock,1292.411,2,1,Distance screen only
+GTK-203,Hopeakaivos,silver,SYK-34918,Sotkamo,Rock,2597.185,1,0,Distance screen only
+GTK-215,Pahtavuoma,copper,SYK-33705,Kittilä,Other,5931.129,1,0,Distance screen only
+GTK-202,Sotkamo,nickel,SYK-30913,Sotkamo,Rock,3339.425,1,0,Distance screen only
+GTK-195,Hammaslahti,copper,SYK-37228,Joensuu,Sand and gravel,1961.887,1,1,Distance screen only
+GTK-190,Vihanti,zinc,SYK-22872,Raahe,Other,2621.881,1,0,Distance screen only
+GTK-188,Pyhäsalmi,zinc,SYK-23453,Pyhäjärvi,Other,3457.829,1,0,Distance screen only
+GTK-189,Mullikkoräme,zinc,SYK-31237,Pyhäjärvi,Sand and gravel,2223.541,1,0,Distance screen only
+GTK-187,Ruostesuo,zinc,SYK-12327,Kiuruvesi,Sand and gravel,5608.991,1,0,Distance screen only
+GTK-186,Kangasjärvi,zinc,SYK-42178,Pihtipudas,Rock,4390.744,1,0,Distance screen only
+GTK-345,Attu,zinc,SYK-4484,Kemiönsaari,Sand and gravel,7819.644,1,0,Distance screen only
+GTK-228,Träskböle,zinc,SYK-4314,Kemiönsaari,Sand and gravel,4441.159,1,0,Distance screen only
+GTK-170,Metsämonttu,zinc,SYK-30569,Salo,Other,5579.258,1,0,Distance screen only
+GTK-339,Hopeamäki-Aijala,lead,SYK-30569,Salo,Other,6721.762,1,0,Distance screen only
+GTK-171,Aijala,copper,SYK-30569,Salo,Other,6721.762,1,0,Distance screen only
+GTK-123,Aurums-Aijala,lead,SYK-30569,Salo,Other,5879.28,1,0,Distance screen only
+GTK-172,Orijärvi,copper,SYK-4067,Salo,Rock,2377.545,1,0,Distance screen only
+GTK-223,Nyckeln,zinc,SYK-35989,Raasepori,Sand and gravel,3331.439,1,0,Distance screen only
+GTK-263,Grundsjö,zinc,SYK-40576,Raasepori,Rock,2749.493,1,0,Distance screen only
+GTK-240,Karhuniemi (Zn),zinc,SYK-29857,Lohja,Sand and gravel,7740.868,1,0,Distance screen only
+GTK-236,Paavola,copper,SYK-1398,Lohja,Sand and gravel,6762.848,1,0,Distance screen only
+GTK-128,Hermala,iron,SYK-1398,Lohja,Sand and gravel,4107.91,1,0,Distance screen only
+GTK-218,Lågnäs,zinc,SYK-1174,Inkoo,Sand and gravel,4648.976,1,0,Distance screen only
+GTK-250,Hopiavuori,lead,SYK-38748,Lemi,Sand and gravel,629.985,1,1,Distance screen only
+GTK-250,Hopiavuori,lead,SYK-7238,Lemi,Sand and gravel,971.849,2,1,Distance screen only
+GTK-250,Hopiavuori,lead,SYK-7126,Lemi,Sand and gravel,1329.193,3,1,Distance screen only
+GTK-250,Hopiavuori,lead,SYK-38245,Lemi,Sand and gravel|Rock,1329.681,4,1,Distance screen only
+GTK-158,Rautuvaara,iron,SYK-37172,Kolari,Other,645.805,1,1,Distance screen only
+GTK-158,Rautuvaara,iron,SYK-37171,Kolari,Other,1504.191,2,1,Distance screen only
+GTK-343,Rautuvaara SW,iron,SYK-37171,Kolari,Other,335.602,1,1,Distance screen only
+GTK-343,Rautuvaara SW,iron,SYK-37172,Kolari,Other,684.187,2,1,Distance screen only
+GTK-166,Rosendal,tantalum pentoxide,SYK-4536,Kemiönsaari,Sand and gravel,550.133,1,1,Distance screen only
+GTK-167,Jussarö,iron,SYK-29849,Raasepori,Sand and gravel,18507.222,1,0,Distance screen only
+GTK-198,Vuonos Cu,copper,SYK-14653,Outokumpu,Other,584.902,1,1,Distance screen only
+GTK-198,Vuonos Cu,copper,SYK-14263,Outokumpu,Sand and gravel,1700.016,2,1,Distance screen only
+GTK-198,Vuonos Cu,copper,SYK-38928,Outokumpu,Sand and gravel,1703.847,3,1,Distance screen only
+GTK-198,Vuonos Cu,copper,SYK-32605,Outokumpu,Sand and gravel,1725.319,4,1,Distance screen only
+GTK-198,Vuonos Cu,copper,SYK-14563,Outokumpu,Sand and gravel,1781.658,5,1,Distance screen only
+GTK-198,Vuonos Cu,copper,SYK-36975,Outokumpu,Sand and gravel,1800.337,6,1,Distance screen only
+GTK-198,Vuonos Cu,copper,SYK-31426,Outokumpu,Sand and gravel,1877.035,7,1,Distance screen only
+GTK-198,Vuonos Cu,copper,SYK-14584,Outokumpu,Sand and gravel,1911.793,8,1,Distance screen only
+GTK-204,Vuorokas,iron,SYK-39325,Kajaani,Rock,815.096,1,1,Distance screen only
+GTK-204,Vuorokas,iron,SYK-33729,Kajaani,Rock,859.04,2,1,Distance screen only
+GTK-206,Kemi,chrome,SYK-41878,Keminmaa,Rock|Other,1827.727,1,1,Distance screen only
+GTK-206,Kemi,chrome,SYK-32699,Keminmaa,Rock,1834.269,2,1,Distance screen only
+GTK-206,Kemi,chrome,SYK-27392,Keminmaa,Sand and gravel,1843.683,3,1,Distance screen only
+GTK-206,Kemi,chrome,SYK-35714,Keminmaa,Rock,1850.839,4,1,Distance screen only
+GTK-206,Kemi,chrome,SYK-39863,Keminmaa,Rock,1995.288,5,1,Distance screen only
+GTK-208,Mustavaara,vanadium,SYK-23757,Taivalkoski,Other,1983.509,1,1,Distance screen only
+GTK-272,Kietyönmäki,quartz,SYK-37405,Tammela,Sand and gravel,3188.559,1,0,Distance screen only
+GTK-53,Järvenkylä,calcite,SYK-29888,Sauvo,Rock,1596.11,1,1,Distance screen only
+GTK-344,Haapaniemi-kalkki,calcite,SYK-36172,Salo,Rock,1063.216,1,1,Distance screen only
+GTK-344,Haapaniemi-kalkki,calcite,SYK-4067,Salo,Rock,1177.855,2,1,Distance screen only
+GTK-275,Hyypiämäki,calcite,SYK-36172,Salo,Rock,1063.216,1,1,Distance screen only
+GTK-275,Hyypiämäki,calcite,SYK-4067,Salo,Rock,1177.855,2,1,Distance screen only
+GTK-54,Lähteenoja,calcite,SYK-1404,Lohja,Other,2669.959,1,0,Distance screen only
+GTK-55,Vanhasuo,material for rock wool,SYK-7938,Savitaipale,Sand and gravel,3298.546,1,0,Distance screen only
+GTK-56,Ybbernäs,material for rock wool,SYK-4033,Parainen,Sand and gravel,4030.452,1,0,Distance screen only
+GTK-57,Sallittu,material for rock wool,SYK-4299,Salo,Sand and gravel,521.727,1,1,Distance screen only
+GTK-58,Ihalainen,calcite,SYK-7760,Lappeenranta,Sand and gravel,2385.453,1,0,Distance screen only
+GTK-59,Limberg-Skräbböle,calcite,SYK-3891,Parainen,Sand and gravel,7368.703,1,0,Distance screen only
+GTK-132,Tytyri,calcite,SYK-40659,Lohja,Rock,3206.89,1,0,Distance screen only
+GTK-60,Putkinotko,dolomite,SYK-35388,Huittinen,Sand and gravel|Rock,3330.974,1,0,Distance screen only
+GTK-61,Siikainen,dolomite,SYK-4420,Siikainen,Sand and gravel,4855.477,1,0,Distance screen only
+GTK-125,Valkjärvi,calcite,SYK-35989,Raasepori,Sand and gravel,3862.341,1,0,Distance screen only
+GTK-279,Hermala-kalkki,calcite,SYK-1398,Lohja,Sand and gravel,4107.91,1,0,Distance screen only
+GTK-271,Hirvikallio,quartz,SYK-31070,Tammela,Other,2748.774,1,0,Distance screen only
+GTK-257,Räsvaara,sulphur,SYK-32195,Joensuu,Rock,2874.102,1,0,Distance screen only
+GTK-268,Tipasjärvi,sulphur,SYK-34918,Sotkamo,Rock,2848.26,1,0,Distance screen only
+GTK-346,Pihlajavaara,kaolin,SYK-31704,Puolanka,Sand and gravel,2837.544,1,0,Distance screen only
+GTK-347,Ametistiaarre,amethyst,SYK-27978,Sodankylä,Rock,4109.826,1,0,Distance screen only
+GTK-349,Karnukka,talc,SYK-14491,Polvijärvi,Sand and gravel,4871.596,1,0,Distance screen only
+GTK-351,Siivikkala,dolomite,SYK-35388,Huittinen,Sand and gravel|Rock,4914.171,1,0,Distance screen only
+GTK-352,Haapaluoma,feldspar,SYK-35378,Alavus,Rock,5744.21,1,0,Distance screen only
+GTK-353,Lipasvaara,talc,SYK-14709,Polvijärvi,Other,672.275,1,1,Distance screen only
+GTK-354,Viitaniemi,feldspar,SYK-34199,Orivesi,Rock,2102.576,1,0,Distance screen only
+GTK-355,Vasarakangas,talc,SYK-35941,Polvijärvi,Sand and gravel,2937.01,1,0,Distance screen only
+GTK-340,Ryytimaa,dolomite,SYK-17518,Alajärvi,Sand and gravel,4452.674,1,0,Distance screen only
+GTK-277,Vesterbacka,dolomite,SYK-33505,Vimpeli,Sand and gravel,1566.237,1,1,Distance screen only
+GTK-133,Sipoo,calcite,SYK-29863,Porvoo,Rock,7006.164,1,0,Distance screen only
+GTK-62,Matkusjoki,dolomite,SYK-3718,Huittinen,Other,3063.357,1,0,Distance screen only
+GTK-137,Mustio,calcite,SYK-1398,Lohja,Sand and gravel,3801.977,1,0,Distance screen only
+GTK-63,Förby,calcite,SYK-4314,Kemiönsaari,Sand and gravel,9503.898,1,0,Distance screen only
+GTK-273,Ala-Aulis,feldspar,SYK-4536,Kemiönsaari,Sand and gravel,198.489,1,1,Distance screen only
+GTK-64,Mustamäki,material for rock wool,SYK-36010,Lemi,Sand and gravel,1252.648,1,1,Distance screen only
+GTK-64,Mustamäki,material for rock wool,SYK-7876,Lemi,Sand and gravel,1255.488,2,1,Distance screen only
+GTK-64,Mustamäki,material for rock wool,SYK-38245,Lemi,Sand and gravel|Rock,1296.481,3,1,Distance screen only
+GTK-64,Mustamäki,material for rock wool,SYK-7126,Lemi,Sand and gravel,1314.845,4,1,Distance screen only
+GTK-64,Mustamäki,material for rock wool,SYK-7857,Lemi,Sand and gravel,1415.806,5,1,Distance screen only
+GTK-64,Mustamäki,material for rock wool,SYK-7238,Lemi,Sand and gravel,1551.775,6,1,Distance screen only
+GTK-64,Mustamäki,material for rock wool,SYK-38748,Lemi,Sand and gravel,1705.256,7,1,Distance screen only
+GTK-64,Mustamäki,material for rock wool,SYK-32258,Lemi,Sand and gravel,1727.873,8,1,Distance screen only
+GTK-64,Mustamäki,material for rock wool,SYK-7172,Lemi,Sand and gravel,1772.059,9,1,Distance screen only
+GTK-64,Mustamäki,material for rock wool,SYK-33135,Lemi,Sand and gravel,1841.963,10,1,Distance screen only
+GTK-64,Mustamäki,material for rock wool,SYK-30957,Lemi,Sand and gravel,1870.883,11,1,Distance screen only
+GTK-327,Kännätsalo,beryl,SYK-7488,Luumäki,Other,368.172,1,1,Distance screen only
+GTK-333,Tevalainen,spectrolite,SYK-7373,Lappeenranta,Rock,213.563,1,1,Distance screen only
+GTK-65,Genböle,calcite,SYK-35791,Kemiönsaari,Sand and gravel|Rock,5622.752,1,0,Distance screen only
+GTK-66,Illo,calcite,SYK-3982,Kemiönsaari,Sand and gravel,11044.196,1,0,Distance screen only
+GTK-276,Remonmäki,calcite,SYK-1495,Lohja,Sand and gravel,952.97,1,1,Distance screen only
+GTK-276,Remonmäki,calcite,SYK-1171,Lohja,Sand and gravel,960.788,2,1,Distance screen only
+GTK-276,Remonmäki,calcite,SYK-1199,Lohja,Sand and gravel,1042.057,3,1,Distance screen only
+GTK-276,Remonmäki,calcite,SYK-1144,Lohja,Sand and gravel,1065.945,4,1,Distance screen only
+GTK-276,Remonmäki,calcite,SYK-1143,Lohja,Sand and gravel,1067.73,5,1,Distance screen only
+GTK-67,Joutsenenlampi,material for rock wool,SYK-11903,Lapinlahti,Other,1176.556,1,1,Distance screen only
+GTK-67,Joutsenenlampi,material for rock wool,SYK-34664,Lapinlahti,Other,1221.87,2,1,Distance screen only
+GTK-67,Joutsenenlampi,material for rock wool,SYK-34484,Lapinlahti,Other,1744.845,3,1,Distance screen only
+GTK-67,Joutsenenlampi,material for rock wool,SYK-11916,Lapinlahti,Sand and gravel|Other,1885.338,4,1,Distance screen only
+GTK-67,Joutsenenlampi,material for rock wool,SYK-31123,Lapinlahti,Sand and gravel,1885.338,5,1,Distance screen only
+GTK-67,Joutsenenlampi,material for rock wool,SYK-11784,Lapinlahti,Sand and gravel,1943.959,6,1,Distance screen only
+GTK-67,Joutsenenlampi,material for rock wool,SYK-11981,Lapinlahti,Sand and gravel|Rock,1976.599,7,1,Distance screen only
+GTK-68,Lehlampi,material for rock wool,SYK-39049,Mäntyharju,Rock,609.44,1,1,Distance screen only
+GTK-68,Lehlampi,material for rock wool,SYK-10046,Mäntyharju,Rock,622.139,2,1,Distance screen only
+GTK-69,Metsäsianniemi,material for rock wool,SYK-23294,Oulu,Other,2808.645,1,0,Distance screen only
+GTK-72,Siilinjärvi,apatite,SYK-12139,Siilinjärvi,Sand and gravel,4122.13,1,0,Distance screen only
+GTK-334,Punasuo,talc,SYK-34878,Sotkamo,Other,3953.78,1,0,Distance screen only
+GTK-73,Lahnaslampi,talc,SYK-34878,Sotkamo,Other,3648.568,1,0,Distance screen only
+GTK-269,Mieslahti,talc,SYK-37741,Paltamo,Rock,2404.834,1,0,Distance screen only
+GTK-270,Pitkänperä,talc,SYK-37741,Paltamo,Rock,2354.318,1,0,Distance screen only
+GTK-74,Uutela,talc,SYK-31746,Sotkamo,Rock,3464.412,1,0,Distance screen only
+GTK-75,Pehmytkivi,talc,SYK-14491,Polvijärvi,Sand and gravel,5375.428,1,0,Distance screen only
+GTK-256,Horsmanaho,talc,SYK-14491,Polvijärvi,Sand and gravel,5080.006,1,0,Distance screen only
+GTK-77,Jormua,talc,SYK-42447,Paltamo,Rock,3862.789,1,0,Distance screen only
+GTK-79,Ruokojärvi,calcite,SYK-9442,Savonlinna,Other,1883.885,1,1,Distance screen only
+GTK-79,Ruokojärvi,calcite,SYK-9779,Savonlinna,Sand and gravel,1883.885,2,1,Distance screen only
+GTK-134,Kinahmi,quartz,SYK-12037,Kuopio,Sand and gravel|Other,5350.872,1,0,Distance screen only
+GTK-373,Kvartsila,quartz,SYK-30045,Kuopio,Other,4544.378,1,0,Distance screen only
+GTK-80,Reetinniemi,dolomite,SYK-24047,Paltamo,Sand and gravel,7067.999,1,0,Distance screen only
+GTK-81,Matara,dolomite,SYK-41946,Juuka,Sand and gravel,5807.982,1,0,Distance screen only
+GTK-82,Ahola,dolomite,SYK-32514,Kitee,Sand and gravel,1407.881,1,1,Distance screen only
+GTK-83,Ankele,dolomite,SYK-9989,Pieksämäki,Sand and gravel,790.652,1,1,Distance screen only
+GTK-83,Ankele,dolomite,SYK-9632,Pieksämäki,Sand and gravel,827.025,2,1,Distance screen only
+GTK-84,Montola,dolomite,SYK-41857,Pieksämäki,Sand and gravel,4636.476,1,0,Distance screen only
+GTK-85,Kapteeninautio,kyanite,SYK-14264,Kontiolahti,Sand and gravel,2724.446,1,0,Distance screen only
+GTK-86,Kalkkimaa,dolomite,SYK-27987,Tornio,Other,2768.314,1,0,Distance screen only
+GTK-87,Rantamaa,dolomite,SYK-27875,Keminmaa,Sand and gravel,2981.094,1,0,Distance screen only
+GTK-88,Äkäsjoensuu,calcite,SYK-42819,Kolari,Rock,5843.474,1,0,Distance screen only
+GTK-216,Sokli,phosphorous pentoxide,SYK-27540,Savukoski,Sand and gravel,3905.528,1,0,Distance screen only
+GTK-89,Lampivaara,amethyst,SYK-32047,Pelkosenniemi,Sand and gravel,4708.397,1,0,Distance screen only
+GTK-90,Ristimaa,quartz,SYK-27345,Tornio,Sand and gravel,1883.642,1,1,Distance screen only
+GTK-90,Ristimaa,quartz,SYK-27782,Tornio,Other,1883.642,2,1,Distance screen only
+GTK-108,Otravaara,sulphur,SYK-32195,Joensuu,Rock,2674.097,1,0,Distance screen only
+GTK-361,Repovaara,talc,SYK-37727,Polvijärvi,Other,3478.784,1,0,Distance screen only
+GTK-440,Kyrkoberget,feldspar,SYK-40584,Kemiönsaari,Rock,767.772,1,1,Distance screen only
+GTK-440,Kyrkoberget,feldspar,SYK-4519,Kemiönsaari,Rock,782.801,2,1,Distance screen only
+GTK-440,Kyrkoberget,feldspar,SYK-4045,Kemiönsaari,Sand and gravel,1612.403,3,1,Distance screen only
+GTK-441,Sälpä,feldspar,SYK-40584,Kemiönsaari,Rock,2251.989,1,0,Distance screen only
+GTK-368,Juurakko,feldspar,SYK-36693,Orivesi,Rock,5155.711,1,0,Distance screen only
+GTK-369,Kaatiala,feldspar,SYK-40649,Alavus,Sand and gravel,3317.281,1,0,Distance screen only
+GTK-370,Lemnäs,feldspar,SYK-33641,Kemiönsaari,Rock,1623.026,1,1,Distance screen only
+GTK-370,Lemnäs,feldspar,SYK-40577,Kemiönsaari,Rock,1664.117,2,1,Distance screen only
+GTK-371,Lövböle,feldspar,SYK-4536,Kemiönsaari,Sand and gravel,1830.522,1,1,Distance screen only
+GTK-380,Lemnästräsk,feldspar,SYK-4536,Kemiönsaari,Sand and gravel,991.752,1,1,Distance screen only
+GTK-380,Lemnästräsk,feldspar,SYK-33641,Kemiönsaari,Rock,1697.49,2,1,Distance screen only
+GTK-380,Lemnästräsk,feldspar,SYK-40577,Kemiönsaari,Rock,1782.003,3,1,Distance screen only
+GTK-375,Ruokolanvaara,dolomite,SYK-40644,Juuka,Rock,2650.259,1,0,Distance screen only
+GTK-376,Hiekkamäki,quartz,SYK-11748,Kuopio,Rock,545.353,1,1,Distance screen only
+GTK-376,Hiekkamäki,quartz,SYK-30046,Kuopio,Rock,564.229,2,1,Distance screen only
+GTK-376,Hiekkamäki,quartz,SYK-39056,Kuopio,Rock,578.757,3,1,Distance screen only
+GTK-376,Hiekkamäki,quartz,SYK-34390,Kuopio,Sand and gravel,712.795,4,1,Distance screen only
+GTK-376,Hiekkamäki,quartz,SYK-30045,Kuopio,Other,773.29,5,1,Distance screen only
+GTK-376,Hiekkamäki,quartz,SYK-12201,Kuopio,Sand and gravel,1035.442,6,1,Distance screen only
+GTK-376,Hiekkamäki,quartz,SYK-12081,Kuopio,Sand and gravel,1138.361,7,1,Distance screen only
+GTK-376,Hiekkamäki,quartz,SYK-12027,Kuopio,Sand and gravel,1163.106,8,1,Distance screen only
+GTK-376,Hiekkamäki,quartz,SYK-12012,Kuopio,Sand and gravel|Rock,1207.045,9,1,Distance screen only
+GTK-376,Hiekkamäki,quartz,SYK-11868,Kuopio,Sand and gravel,1235.354,10,1,Distance screen only
+GTK-376,Hiekkamäki,quartz,SYK-12249,Kuopio,Sand and gravel,1334.454,11,1,Distance screen only
+GTK-376,Hiekkamäki,quartz,SYK-33773,Kuopio,Sand and gravel,1392.738,12,1,Distance screen only
+GTK-376,Hiekkamäki,quartz,SYK-35630,Kuopio,Sand and gravel,1436.28,13,1,Distance screen only
+GTK-376,Hiekkamäki,quartz,SYK-35631,Kuopio,Sand and gravel,1525.874,14,1,Distance screen only
+GTK-376,Hiekkamäki,quartz,SYK-35632,Kuopio,Sand and gravel,1535.365,15,1,Distance screen only
+GTK-376,Hiekkamäki,quartz,SYK-12146,Kuopio,Sand and gravel,1543.827,16,1,Distance screen only
+GTK-377,Haapamäen Käärmerinne,graphite,SYK-11814,Leppävirta,Other,5979.718,1,0,Distance screen only
+GTK-381,Heponiemi,dolomite,SYK-38895,Paltamo,Other,6641.271,1,0,Distance screen only
+GTK-382,Kalkkisilta,calcite,SYK-36172,Salo,Rock,2347.988,1,0,Distance screen only
+GTK-412,Koskela,soapstone,SYK-14255,Juuka,Sand and gravel,1284.209,1,1,Distance screen only
+GTK-412,Koskela,soapstone,SYK-31606,Juuka,Other,1328.846,2,1,Distance screen only
+GTK-414,Vaaralampi,soapstone,SYK-14255,Juuka,Sand and gravel,917.567,1,1,Distance screen only
+GTK-414,Vaaralampi,soapstone,SYK-31606,Juuka,Other,952.671,2,1,Distance screen only
+GTK-415,Kivikangas,soapstone,SYK-35867,Suomussalmi,Rock,3539.701,1,0,Distance screen only
+GTK-416,Sara-aho,soapstone,SYK-14524,Polvijärvi,Rock,407.847,1,1,Distance screen only
+GTK-417,Juurikkaniemi,soapstone,SYK-30791,Kuhmo,Rock,5874.938,1,0,Distance screen only
+GTK-418,Verikallio,soapstone,SYK-30791,Kuhmo,Rock,6775.001,1,0,Distance screen only
+GTK-419,Porttivaara,soapstone,SYK-35867,Suomussalmi,Rock,1226.212,1,1,Distance screen only
+GTK-419,Porttivaara,soapstone,SYK-25317,Suomussalmi,Sand and gravel,1872.709,2,1,Distance screen only
+GTK-419,Porttivaara,soapstone,SYK-32334,Suomussalmi,Sand and gravel,1913.011,3,1,Distance screen only
+GTK-420,Papinaho,soapstone,SYK-39680,Kuhmo,Rock,11420.051,1,0,Distance screen only
+GTK-421,Nunnanlahti,soapstone,SYK-14255,Juuka,Sand and gravel,2434.531,1,0,Distance screen only
+GTK-423,Tulikivi,soapstone,SYK-14255,Juuka,Sand and gravel,3359.381,1,0,Distance screen only
+GTK-424,Vuokki,soapstone,SYK-14255,Juuka,Sand and gravel,1991.116,1,1,Distance screen only
+GTK-425,Mörönmuori,soapstone,SYK-35913,Savonlinna,Sand and gravel,3964.701,1,0,Distance screen only
+GTK-430,Mustikkamäki,spectrolite,SYK-7373,Lappeenranta,Rock,793.978,1,1,Distance screen only
+GTK-433,Paakkila,asbestos,SYK-11790,Tuusniemi,Sand and gravel,2946.143,1,0,Distance screen only
+GTK-434,Maljasalmi,asbestos,SYK-39847,Outokumpu,Rock,3354.019,1,0,Distance screen only
+GTK-435,Oravakangas,quartz,SYK-33311,Keminmaa,Rock,75.695,1,1,Distance screen only
+GTK-435,Oravakangas,quartz,SYK-27465,Keminmaa,Sand and gravel,99.611,2,1,Distance screen only

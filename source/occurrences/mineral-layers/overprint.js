@@ -55,7 +55,7 @@ function opStudy(c,links){
     '<small>'+esc(c.tag+' · '+c.source+' · '+c.box)+'</small><h3>'+esc(c.mineral)+'</h3><b>'+esc(district.place)+'</b>'+
     '<p>'+named+' of '+c.total+' positions · '+c.type+'<br>'+c.span.toFixed(2)+' × '+c.width.toFixed(2)+' km</p>'+
     '<button id="opMap" class="primary">Inspect fit &amp; globe →</button><small>Opens the original fit with omission tests and Show on globe.</small></section></div>'+
-    '<p><a href="#registers/agder/cases/'+esc(c.tag)+'">Check Norwegian heritage coverage</a>'+(c.tag==='L34'?' · <a href="#registers/agder/plans/226649-1">Three Frøyså cuts in one outline</a>':'')+'</p>'+
+    '<p><a href="#registers/agder/cases/'+esc(c.tag)+'">Check Norwegian heritage coverage</a> · <a href="#registers/suomi/cases/'+esc(c.tag)+'">Check for reused locations</a>'+(c.tag==='L34'?' · <a href="#registers/agder/plans/226649-1">Three Frøyså cuts in one outline</a>':'')+'</p>'+
     '<h3>'+links.length+' matched '+(links.length===1?'pair':'pairs')+' in this window</h3>'+
     (refs||'<p>No comparable pair at these settings. A short list, shared coordinates or insufficient neighbours can prevent a match.</p>')+
     (links.length?'<p class="opMuted">Lists describe localities. An unlisted mineral may be present. Two points can be parts of one working.</p>':'')+
@@ -179,7 +179,7 @@ function overprint(tag='L06',mode=0,km=5,only=false){
     '<small>'+opRules[mode]+'</small><div class="row spread"><strong id="opCount">'+available.length+' of 54 cases · '+available.reduce((s,v)=>s+pairs(v).length,0)+' pairs</strong>'+
     '<label><input type="checkbox" id="opOnly" '+(only?'checked':'')+'> Pairs only</label></div>'+
     '<div class="opPicker"><button id="opPrev" aria-label="Previous case">‹</button><select id="opCase" aria-label="Candidate">'+cases.map(v=>option(v.tag,v.tag+' · '+v.mineral+' · '+opGuide(v).place+(pairs(v).length?' ('+pairs(v).length+')':''),c===v)).join('')+'</select><button id="opNext" aria-label="Next case">›</button></div>'+
-    opStudy(c,pairs(c))+'<button id="opCsv">Save 54 cases at these settings</button>')+'</div>');
+    opStudy(c,pairs(c))+'<p><a href="#registers/suomi/contrast/38">See how two late fluids differ in one Finnish specimen</a></p><button id="opCsv">Save 54 cases at these settings</button>')+'</div>');
   $('opStages').onclick=()=>overprint('Butte',mode,km,only);
   $('opSalau').onclick=()=>overprint('Salau',mode,km,only);
   $('opScreen').onclick=()=>overprint(opLast,mode,km,only);

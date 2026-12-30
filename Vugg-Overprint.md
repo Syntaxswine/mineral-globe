@@ -1,5 +1,7 @@
 # When does a change on the map mean a later event?
 
+[Hold the specimen constant](https://syntaxswine.github.io/mineral-globe/#registers/suomi/contrast/38). In three Finnish specimens, nine comparisons show higher iron and potassium in a halite-bearing fluid. Copper changes direction in three comparisons. [Check the worksheet, texture and drill-core trail](Vugg-Suomi.md). A single specimen can record multiple fluids. A mineral-list contrast alone cannot specify their timing, and the workbook does not pair individual trails.
+
 [Which side of the boundary?](https://syntaxswine.github.io/mineral-globe/#registers/agder/pairs/95) Only the Frøyså comparison puts both points inside the same Norwegian heritage outline. One lies 0.66 m from its edge. Three separate quarries are documented in Gilderdalen. [Compare the masks and historical offsets](Vugg-Agder.md). At Amerika a complete outline survives the six strip tests. At Birkeland a younger intrusion is documented at two other cuts, with no transfer to the near-line record.
 
 [L01, L06 and L34](https://syntaxswine.github.io/mineral-globe/#registers/knipan/cases/L06) share 202 original lists. Independent specimen evidence shows quartz dissolution at Storsynken. At Landsverk 1, five growth zones preserve an isotope reversal inside a larger rise. [Audit the spot selection and sample positions](Vugg-Knipan.md). Three Kåbuland workings remain near the line under all six endpoint choices. A broken and recemented contact is the next field test. [Compare all 54 with N50](Vugg-Knipan-cases.csv).
@@ -111,6 +113,28 @@ The study keeps the 15 km search circle fixed. Within it, a pair uses two differ
 | Two or more shared mapped minerals and Jaccard similarity ≥ ⅔ | 17 / 41 | 23 / 68 | 23 / 118 |
 | Identical strict mapped lists of at least two minerals | 6 / 6 | 10 / 13 | 15 / 34 |
 | Identical mapped lists and equal remaining original fields | 3 / 3 | 3 / 3 | **6 / 7** |
+
+### How many patterns reuse the same places?
+
+[See all 54](https://syntaxswine.github.io/mineral-globe/#registers/suomi/cases/L01) · [Case totals](Vugg-Suomi-cases.csv) · [Trace 159 selections](Vugg-Suomi-reuse.csv) · [Original and alternative ID pairs](Vugg-Overprint-rematch.csv)
+
+At 5 km the three rules select 159 rows from 204 distinct catalogue positions. Ignoring target, rule and direction leaves 129 unordered position pairs. A row can reappear when the same places fit another mineral or qualify under another comparison rule. The fixed tests below never compare one rule to another when deciding whether to exclude a position.
+
+| Rule · cases / pairs | Selected | Drop shared endpoints | Allow replacement partners | Require exclusive eligibility |
+| --- | ---: | ---: | ---: | ---: |
+| Equal mapped and remaining original lists | 6 / 7 | 6 / 7 | 6 / 7 | 6 / 7 |
+| Equal strict mapped lists | 15 / 34 | 13 / 28 | 13 / 30 | 13 / 22 |
+| Shared terms and similarity ≥ ⅔ | 23 / 118 | 20 / 73 | 21 / 77 | 18 / 59 |
+
+For each candidate and rule, first discard any selected pair with either endpoint selected by another candidate. Then rematch from the eligible edges after excluding every position selected elsewhere. Each rematch holds the other cases fixed. Different rematches could use the same alternative, so those totals describe separate sensitivity tests. The final pass excludes every position eligible in any other candidate under the same rule and rematches from scratch. It sacrifices some usable pairs to remove this particular dependence. Shared publications and sampling histories can still correlate the records.
+
+**Iveland.** MED 299592 at Tunnelen and 299334 at Håverstad 8a share albite, quartz and rutile in the strict mapped list. Tunnelen lists zircon, Håverstad lists monazite-(Ce). [L01](https://syntaxswine.github.io/mineral-globe/#registers/suomi/cases/L01) and [L06](https://syntaxswine.github.io/mineral-globe/#registers/suomi/cases/L06) reverse the same 4.433 km pair in rows 8 and 45. Their remaining original lists differ. A replacement front would require evidence such as corroded zircon and texturally later monazite in a documented zone. Neither omission supplies that evidence.
+
+[Spessartine L34](https://syntaxswine.github.io/mineral-globe/#registers/suomi/cases/L34) loses all nine selected similar-list pairs, recovers one with new partners and loses that one under exclusive eligibility. Its three strict mapped pairs remain throughout. The broader rule makes more positions eligible for other targets. The apparent reversal reflects the comparison pool. It cannot establish a geological sequence.
+
+**Why the choice of partner matters.** The alternative for L34 is MED 49632 / 299410, Skripeland 1 and Mølland 13 (catalogue rows 90670 / 90632). The rows share albite, beryl and quartz, with topaz extra at Skripeland. In the selected set, Skripeland pairs with Landås 1. [Figure 11](https://njg.geologi.no/images/NJG_articles/NGT_14_3_4_211-311.pdf#page=40) supports replacement involving garnet at Landås. [Figure 12](https://njg.geologi.no/images/NJG_articles/NGT_14_3_4_211-311.pdf#page=41) supports cleavelandite replacing part of a beryl interior at Skripeland. [Entry 39](https://njg.geologi.no/images/NJG_articles/NGT_14_3_4_211-311.pdf#page=16) also reports cleavelandite blades intersecting microlite. The figure alone cannot date the spessartine. The [Mølland sequence](https://njg.geologi.no/images/NJG_articles/NGT_14_3_4_211-311.pdf#page=20) ends at [number 11](https://njg.geologi.no/images/NJG_articles/NGT_14_3_4_211-311.pdf#page=22). Seek the later numbering key before assigning historical evidence to 13. The numerical replacement therefore loses a useful textural control. Use [the archived PDF fingerprint](Vugg-Agder-sources.csv), file `alpi91/bj.pdf`.
+
+Reproduce with `node mineral-layers/screen.cjs` and `python suomi.py` in `source/occurrences`. The first recomputes the candidate pairs, including unused options. The second joins the published codes and row numbers back to catalogue positions, independently checks the retained totals and connects the result to the globe. Run `python mineral-layers/report.py` for an independent count check. It reconstructs eligible pairs from the public coordinates, lists and original-field fingerprints, then finds a set of endpoints covering every eligible edge with as many positions as the matching has pairs. That proves no larger disjoint selection exists in that graph. It checks 486 maxima and 162 fixed exclusions. Alternative choices at the same maximum can still change which positions recur. The [Finnish quartz example](Vugg-Suomi.md) illustrates what finer evidence can add. None of the 1,896 candidate positions is in the Finnish study area.
 
 The strictest 5 km result comprises these seven pairs. The first ID lists the target. The other row **does not list it**, which leaves physical presence unknown. Distances are approximate map separations in the local projection.
 

@@ -1,0 +1,961 @@
+﻿row,sample,host,fia,group,analyte,cell,value,kind,sd_cell,sd,unit,method,doi
+3,Luu 04/05-6,smoky qtz,1,II,Li,V3,2800.0,value,W3,170.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+3,Luu 04/05-6,smoky qtz,1,II,Be,X3,<7.6,upper limit,Y3,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+3,Luu 04/05-6,smoky qtz,1,II,B,Z3,1300.0,value,AA3,180.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+3,Luu 04/05-6,smoky qtz,1,II,Na,AB3,29600.0,value,AC3,1300.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+3,Luu 04/05-6,smoky qtz,1,II,Mg,AD3,<24,upper limit,AE3,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+3,Luu 04/05-6,smoky qtz,1,II,Al,AF3,<2800,upper limit,AG3,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+3,Luu 04/05-6,smoky qtz,1,II,S,AH3,<4500,upper limit,AI3,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+3,Luu 04/05-6,smoky qtz,1,II,Cl,AJ3,94400.0,value,AK3,26500.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+3,Luu 04/05-6,smoky qtz,1,II,K,AL3,2400.0,value,AM3,880.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+3,Luu 04/05-6,smoky qtz,1,II,Ca,AN3,<900,upper limit,AO3,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+3,Luu 04/05-6,smoky qtz,1,II,Ti,AP3,<110,upper limit,AQ3,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+3,Luu 04/05-6,smoky qtz,1,II,Mn,AR3,8.8,value,AS3,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+3,Luu 04/05-6,smoky qtz,1,II,Fe,AT3,<51,upper limit,AU3,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+3,Luu 04/05-6,smoky qtz,1,II,Cu,AV3,<2,upper limit,AW3,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+3,Luu 04/05-6,smoky qtz,1,II,Zn,AX3,<9.5,upper limit,AY3,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+3,Luu 04/05-6,smoky qtz,1,II,Br,AZ3,<360,upper limit,BA3,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+3,Luu 04/05-6,smoky qtz,1,II,Rb,BB3,170.0,value,BC3,31.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+3,Luu 04/05-6,smoky qtz,1,II,Sr,BD3,86.0,value,BE3,25.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+3,Luu 04/05-6,smoky qtz,1,II,Sn,BF3,<1.1,upper limit,BG3,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+3,Luu 04/05-6,smoky qtz,1,II,I,BH3,<24,upper limit,BI3,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+3,Luu 04/05-6,smoky qtz,1,II,Cs,BJ3,1200.0,value,BK3,280.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+3,Luu 04/05-6,smoky qtz,1,II,Ba,BL3,<10,upper limit,BM3,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+3,Luu 04/05-6,smoky qtz,1,II,Tl,BN3,<0.91,upper limit,BO3,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+3,Luu 04/05-6,smoky qtz,1,II,Pb,BP3,<3.5,upper limit,BQ3,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+4,Luu 04/05-6,smoky qtz,2,II,Li,V4,3100.0,value,W4,780.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+4,Luu 04/05-6,smoky qtz,2,II,Be,X4,<1.7,upper limit,Y4,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+4,Luu 04/05-6,smoky qtz,2,II,B,Z4,3400.0,value,AA4,330.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+4,Luu 04/05-6,smoky qtz,2,II,Na,AB4,32900.0,value,AC4,800.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+4,Luu 04/05-6,smoky qtz,2,II,Mg,AD4,<1.5,upper limit,AE4,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+4,Luu 04/05-6,smoky qtz,2,II,Al,AF4,780.0,value,AG4,190.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+4,Luu 04/05-6,smoky qtz,2,II,S,AH4,13900.0,value,AI4,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+4,Luu 04/05-6,smoky qtz,2,II,Cl,AJ4,85600.0,value,AK4,11200.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+4,Luu 04/05-6,smoky qtz,2,II,K,AL4,6300.0,value,AM4,1500.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+4,Luu 04/05-6,smoky qtz,2,II,Ca,AN4,<350,upper limit,AO4,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+4,Luu 04/05-6,smoky qtz,2,II,Ti,AP4,<13,upper limit,AQ4,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+4,Luu 04/05-6,smoky qtz,2,II,Mn,AR4,<1.9,upper limit,AS4,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+4,Luu 04/05-6,smoky qtz,2,II,Fe,AT4,<38,upper limit,AU4,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+4,Luu 04/05-6,smoky qtz,2,II,Cu,AV4,<1,upper limit,AW4,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+4,Luu 04/05-6,smoky qtz,2,II,Zn,AX4,<5.4,upper limit,AY4,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+4,Luu 04/05-6,smoky qtz,2,II,Br,AZ4,700.0,value,BA4,420.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+4,Luu 04/05-6,smoky qtz,2,II,Rb,BB4,140.0,value,BC4,11.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+4,Luu 04/05-6,smoky qtz,2,II,Sr,BD4,29.0,value,BE4,2.2,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+4,Luu 04/05-6,smoky qtz,2,II,Sn,BF4,<0.08,upper limit,BG4,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+4,Luu 04/05-6,smoky qtz,2,II,I,BH4,51.0,value,BI4,27.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+4,Luu 04/05-6,smoky qtz,2,II,Cs,BJ4,620.0,value,BK4,180.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+4,Luu 04/05-6,smoky qtz,2,II,Ba,BL4,5.4,value,BM4,0.93,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+4,Luu 04/05-6,smoky qtz,2,II,Tl,BN4,0.79,value,BO4,0.07,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+4,Luu 04/05-6,smoky qtz,2,II,Pb,BP4,<0.13,upper limit,BQ4,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+5,Luu 04/05-6,smoky qtz,3,III,Li,V5,140.0,value,W5,55.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+5,Luu 04/05-6,smoky qtz,3,III,Be,X5,<0.03,upper limit,Y5,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+5,Luu 04/05-6,smoky qtz,3,III,B,Z5,180.0,value,AA5,84.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+5,Luu 04/05-6,smoky qtz,3,III,Na,AB5,1400.0,value,AC5,70.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+5,Luu 04/05-6,smoky qtz,3,III,Mg,AD5,<0.55,upper limit,AE5,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+5,Luu 04/05-6,smoky qtz,3,III,Al,AF5,<7.7,upper limit,AG5,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+5,Luu 04/05-6,smoky qtz,3,III,S,AH5,<170,upper limit,AI5,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+5,Luu 04/05-6,smoky qtz,3,III,Cl,AJ5,3100.0,value,AK5,1200.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+5,Luu 04/05-6,smoky qtz,3,III,K,AL5,210.0,value,AM5,58.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+5,Luu 04/05-6,smoky qtz,3,III,Ca,AN5,33.0,value,AO5,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+5,Luu 04/05-6,smoky qtz,3,III,Ti,AP5,<0.1,upper limit,AQ5,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+5,Luu 04/05-6,smoky qtz,3,III,Mn,AR5,54.0,value,AS5,16.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+5,Luu 04/05-6,smoky qtz,3,III,Fe,AT5,200.0,value,AU5,56.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+5,Luu 04/05-6,smoky qtz,3,III,Cu,AV5,85.0,value,AW5,18.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+5,Luu 04/05-6,smoky qtz,3,III,Zn,AX5,88.0,value,AY5,22.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+5,Luu 04/05-6,smoky qtz,3,III,Br,AZ5,15.0,value,BA5,13.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+5,Luu 04/05-6,smoky qtz,3,III,Rb,BB5,4.7,value,BC5,2.4,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+5,Luu 04/05-6,smoky qtz,3,III,Sr,BD5,1.1,value,BE5,1.7,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+5,Luu 04/05-6,smoky qtz,3,III,Sn,BF5,3.0,value,BG5,0.86,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+5,Luu 04/05-6,smoky qtz,3,III,I,BH5,1.4,value,BI5,0.8,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+5,Luu 04/05-6,smoky qtz,3,III,Cs,BJ5,18.0,value,BK5,29.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+5,Luu 04/05-6,smoky qtz,3,III,Ba,BL5,0.44,value,BM5,0.25,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+5,Luu 04/05-6,smoky qtz,3,III,Tl,BN5,0.13,value,BO5,0.05,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+5,Luu 04/05-6,smoky qtz,3,III,Pb,BP5,73.0,value,BQ5,19.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+6,Luu 04/05-6,smoky qtz,4,III,Li,V6,<8.3,upper limit,W6,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+6,Luu 04/05-6,smoky qtz,4,III,Be,X6,<0.16,upper limit,Y6,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+6,Luu 04/05-6,smoky qtz,4,III,B,Z6,230.0,value,AA6,91.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+6,Luu 04/05-6,smoky qtz,4,III,Na,AB6,4300.0,value,AC6,280.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+6,Luu 04/05-6,smoky qtz,4,III,Mg,AD6,<3.9,upper limit,AE6,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+6,Luu 04/05-6,smoky qtz,4,III,Al,AF6,<120,upper limit,AG6,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+6,Luu 04/05-6,smoky qtz,4,III,S,AH6,<6.8,upper limit,AI6,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+6,Luu 04/05-6,smoky qtz,4,III,Cl,AJ6,<880,upper limit,AK6,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+6,Luu 04/05-6,smoky qtz,4,III,K,AL6,140.0,value,AM6,35.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+6,Luu 04/05-6,smoky qtz,4,III,Ca,AN6,<200,upper limit,AO6,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+6,Luu 04/05-6,smoky qtz,4,III,Ti,AP6,<1.2,upper limit,AQ6,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+6,Luu 04/05-6,smoky qtz,4,III,Mn,AR6,<0.8,upper limit,AS6,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+6,Luu 04/05-6,smoky qtz,4,III,Fe,AT6,<8.8,upper limit,AU6,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+6,Luu 04/05-6,smoky qtz,4,III,Cu,AV6,14.0,value,AW6,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+6,Luu 04/05-6,smoky qtz,4,III,Zn,AX6,<2.2,upper limit,AY6,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+6,Luu 04/05-6,smoky qtz,4,III,Br,AZ6,<5.2,upper limit,BA6,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+6,Luu 04/05-6,smoky qtz,4,III,Rb,BB6,5.0,value,BC6,2.9,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+6,Luu 04/05-6,smoky qtz,4,III,Sr,BD6,<0.82,upper limit,BE6,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+6,Luu 04/05-6,smoky qtz,4,III,Sn,BF6,<0.02,upper limit,BG6,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+6,Luu 04/05-6,smoky qtz,4,III,I,BH6,<0.21,upper limit,BI6,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+6,Luu 04/05-6,smoky qtz,4,III,Cs,BJ6,14.0,value,BK6,5.3,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+6,Luu 04/05-6,smoky qtz,4,III,Ba,BL6,<0.1,upper limit,BM6,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+6,Luu 04/05-6,smoky qtz,4,III,Tl,BN6,<0.02,upper limit,BO6,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+6,Luu 04/05-6,smoky qtz,4,III,Pb,BP6,1.6,value,BQ6,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+7,Luu 04/05-6,smoky qtz,5,III,Li,V7,21.0,value,W7,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+7,Luu 04/05-6,smoky qtz,5,III,Be,X7,<0.09,upper limit,Y7,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+7,Luu 04/05-6,smoky qtz,5,III,B,Z7,110.0,value,AA7,32.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+7,Luu 04/05-6,smoky qtz,5,III,Na,AB7,1500.0,value,AC7,110.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+7,Luu 04/05-6,smoky qtz,5,III,Mg,AD7,<0.41,upper limit,AE7,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+7,Luu 04/05-6,smoky qtz,5,III,Al,AF7,<68,upper limit,AG7,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+7,Luu 04/05-6,smoky qtz,5,III,S,AH7,290.0,value,AI7,9.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+7,Luu 04/05-6,smoky qtz,5,III,Cl,AJ7,400.0,value,AK7,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+7,Luu 04/05-6,smoky qtz,5,III,K,AL7,45.0,value,AM7,16.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+7,Luu 04/05-6,smoky qtz,5,III,Ca,AN7,<70,upper limit,AO7,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+7,Luu 04/05-6,smoky qtz,5,III,Ti,AP7,<0.7,upper limit,AQ7,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+7,Luu 04/05-6,smoky qtz,5,III,Mn,AR7,1.7,value,AS7,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+7,Luu 04/05-6,smoky qtz,5,III,Fe,AT7,<7.7,upper limit,AU7,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+7,Luu 04/05-6,smoky qtz,5,III,Cu,AV7,10.0,value,AW7,5.8,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+7,Luu 04/05-6,smoky qtz,5,III,Zn,AX7,<2.6,upper limit,AY7,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+7,Luu 04/05-6,smoky qtz,5,III,Br,AZ7,<21,upper limit,BA7,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+7,Luu 04/05-6,smoky qtz,5,III,Rb,BB7,2.7,value,BC7,0.79,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+7,Luu 04/05-6,smoky qtz,5,III,Sr,BD7,<0.14,upper limit,BE7,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+7,Luu 04/05-6,smoky qtz,5,III,Sn,BF7,<0.07,upper limit,BG7,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+7,Luu 04/05-6,smoky qtz,5,III,I,BH7,<2.1,upper limit,BI7,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+7,Luu 04/05-6,smoky qtz,5,III,Cs,BJ7,7.0,value,BK7,1.9,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+7,Luu 04/05-6,smoky qtz,5,III,Ba,BL7,<0.04,upper limit,BM7,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+7,Luu 04/05-6,smoky qtz,5,III,Tl,BN7,<0.08,upper limit,BO7,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+7,Luu 04/05-6,smoky qtz,5,III,Pb,BP7,1.3,value,BQ7,0.37,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+8,Luu 04/05-6,smoky qtz,6,III,Li,V8,30.0,value,W8,16.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+8,Luu 04/05-6,smoky qtz,6,III,Be,X8,<0.14,upper limit,Y8,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+8,Luu 04/05-6,smoky qtz,6,III,B,Z8,150.0,value,AA8,33.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+8,Luu 04/05-6,smoky qtz,6,III,Na,AB8,1500.0,value,AC8,210.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+8,Luu 04/05-6,smoky qtz,6,III,Mg,AD8,<0.74,upper limit,AE8,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+8,Luu 04/05-6,smoky qtz,6,III,Al,AF8,<30,upper limit,AG8,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+8,Luu 04/05-6,smoky qtz,6,III,S,AH8,410.0,value,AI8,170.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+8,Luu 04/05-6,smoky qtz,6,III,Cl,AJ8,440.0,value,AK8,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+8,Luu 04/05-6,smoky qtz,6,III,K,AL8,28.0,value,AM8,11.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+8,Luu 04/05-6,smoky qtz,6,III,Ca,AN8,<93,upper limit,AO8,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+8,Luu 04/05-6,smoky qtz,6,III,Ti,AP8,0.39,value,AQ8,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+8,Luu 04/05-6,smoky qtz,6,III,Mn,AR8,2.3,value,AS8,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+8,Luu 04/05-6,smoky qtz,6,III,Fe,AT8,5.8,value,AU8,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+8,Luu 04/05-6,smoky qtz,6,III,Cu,AV8,4.7,value,AW8,1.9,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+8,Luu 04/05-6,smoky qtz,6,III,Zn,AX8,<12,upper limit,AY8,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+8,Luu 04/05-6,smoky qtz,6,III,Br,AZ8,<21,upper limit,BA8,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+8,Luu 04/05-6,smoky qtz,6,III,Rb,BB8,2.4,value,BC8,0.88,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+8,Luu 04/05-6,smoky qtz,6,III,Sr,BD8,<0.14,upper limit,BE8,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+8,Luu 04/05-6,smoky qtz,6,III,Sn,BF8,<0.61,upper limit,BG8,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+8,Luu 04/05-6,smoky qtz,6,III,I,BH8,<1.2,upper limit,BI8,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+8,Luu 04/05-6,smoky qtz,6,III,Cs,BJ8,8.6,value,BK8,2.7,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+8,Luu 04/05-6,smoky qtz,6,III,Ba,BL8,<0.03,upper limit,BM8,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+8,Luu 04/05-6,smoky qtz,6,III,Tl,BN8,<0.04,upper limit,BO8,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+8,Luu 04/05-6,smoky qtz,6,III,Pb,BP8,<0.58,upper limit,BQ8,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+9,Luu 04/05-6,smoky qtz,7,III,Li,V9,<0.02,upper limit,W9,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+9,Luu 04/05-6,smoky qtz,7,III,Be,X9,<1.6,upper limit,Y9,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+9,Luu 04/05-6,smoky qtz,7,III,B,Z9,160.0,value,AA9,75.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+9,Luu 04/05-6,smoky qtz,7,III,Na,AB9,10600.0,value,AC9,480.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+9,Luu 04/05-6,smoky qtz,7,III,Mg,AD9,<4.7,upper limit,AE9,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+9,Luu 04/05-6,smoky qtz,7,III,Al,AF9,8900.0,value,AG9,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+9,Luu 04/05-6,smoky qtz,7,III,S,AH9,2500.0,value,AI9,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+9,Luu 04/05-6,smoky qtz,7,III,Cl,AJ9,<3700,upper limit,AK9,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+9,Luu 04/05-6,smoky qtz,7,III,K,AL9,280.0,value,AM9,130.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+9,Luu 04/05-6,smoky qtz,7,III,Ca,AN9,<230,upper limit,AO9,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+9,Luu 04/05-6,smoky qtz,7,III,Ti,AP9,<3.7,upper limit,AQ9,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+9,Luu 04/05-6,smoky qtz,7,III,Mn,AR9,<3.8,upper limit,AS9,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+9,Luu 04/05-6,smoky qtz,7,III,Fe,AT9,<71,upper limit,AU9,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+9,Luu 04/05-6,smoky qtz,7,III,Cu,AV9,<3.8,upper limit,AW9,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+9,Luu 04/05-6,smoky qtz,7,III,Zn,AX9,<3.6,upper limit,AY9,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+9,Luu 04/05-6,smoky qtz,7,III,Br,AZ9,<88,upper limit,BA9,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+9,Luu 04/05-6,smoky qtz,7,III,Rb,BB9,6.6,value,BC9,3.5,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+9,Luu 04/05-6,smoky qtz,7,III,Sr,BD9,<0.34,upper limit,BE9,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+9,Luu 04/05-6,smoky qtz,7,III,Sn,BF9,<0.73,upper limit,BG9,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+9,Luu 04/05-6,smoky qtz,7,III,I,BH9,<12,upper limit,BI9,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+9,Luu 04/05-6,smoky qtz,7,III,Cs,BJ9,19.0,value,BK9,6.1,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+9,Luu 04/05-6,smoky qtz,7,III,Ba,BL9,0.96,value,BM9,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+9,Luu 04/05-6,smoky qtz,7,III,Tl,BN9,<0.18,upper limit,BO9,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+9,Luu 04/05-6,smoky qtz,7,III,Pb,BP9,<0.34,upper limit,BQ9,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+10,Luu 04/05-6,smoky qtz,8,II,Li,V10,3800.0,value,W10,930.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+10,Luu 04/05-6,smoky qtz,8,II,Be,X10,<1.4,upper limit,Y10,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+10,Luu 04/05-6,smoky qtz,8,II,B,Z10,1700.0,value,AA10,180.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+10,Luu 04/05-6,smoky qtz,8,II,Na,AB10,38800.0,value,AC10,970.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+10,Luu 04/05-6,smoky qtz,8,II,Mg,AD10,<1.3,upper limit,AE10,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+10,Luu 04/05-6,smoky qtz,8,II,Al,AF10,<200,upper limit,AG10,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+10,Luu 04/05-6,smoky qtz,8,II,S,AH10,<2400,upper limit,AI10,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+10,Luu 04/05-6,smoky qtz,8,II,Cl,AJ10,67100.0,value,AK10,15700.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+10,Luu 04/05-6,smoky qtz,8,II,K,AL10,2600.0,value,AM10,560.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+10,Luu 04/05-6,smoky qtz,8,II,Ca,AN10,<1000,upper limit,AO10,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+10,Luu 04/05-6,smoky qtz,8,II,Ti,AP10,<7.6,upper limit,AQ10,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+10,Luu 04/05-6,smoky qtz,8,II,Mn,AR10,<10,upper limit,AS10,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+10,Luu 04/05-6,smoky qtz,8,II,Fe,AT10,<63,upper limit,AU10,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+10,Luu 04/05-6,smoky qtz,8,II,Cu,AV10,<1.8,upper limit,AW10,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+10,Luu 04/05-6,smoky qtz,8,II,Zn,AX10,<2.4,upper limit,AY10,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+10,Luu 04/05-6,smoky qtz,8,II,Br,AZ10,<270,upper limit,BA10,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+10,Luu 04/05-6,smoky qtz,8,II,Rb,BB10,170.0,value,BC10,61.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+10,Luu 04/05-6,smoky qtz,8,II,Sr,BD10,130.0,value,BE10,44.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+10,Luu 04/05-6,smoky qtz,8,II,Sn,BF10,<1.6,upper limit,BG10,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+10,Luu 04/05-6,smoky qtz,8,II,I,BH10,<23,upper limit,BI10,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+10,Luu 04/05-6,smoky qtz,8,II,Cs,BJ10,1700.0,value,BK10,340.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+10,Luu 04/05-6,smoky qtz,8,II,Ba,BL10,<25,upper limit,BM10,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+10,Luu 04/05-6,smoky qtz,8,II,Tl,BN10,<2,upper limit,BO10,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+10,Luu 04/05-6,smoky qtz,8,II,Pb,BP10,<0.32,upper limit,BQ10,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+11,Luu 04/05-6,smoky qtz,9,IV,Li,V11,2100.0,value,W11,550.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+11,Luu 04/05-6,smoky qtz,9,IV,Be,X11,<1.7,upper limit,Y11,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+11,Luu 04/05-6,smoky qtz,9,IV,B,Z11,1400.0,value,AA11,250.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+11,Luu 04/05-6,smoky qtz,9,IV,Na,AB11,171400.0,value,AC11,0.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+11,Luu 04/05-6,smoky qtz,9,IV,Mg,AD11,26.0,value,AE11,6.2,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+11,Luu 04/05-6,smoky qtz,9,IV,Al,AF11,110.0,value,AG11,16.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+11,Luu 04/05-6,smoky qtz,9,IV,S,AH11,<340,upper limit,AI11,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+11,Luu 04/05-6,smoky qtz,9,IV,Cl,AJ11,464400.0,value,AK11,31400.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+11,Luu 04/05-6,smoky qtz,9,IV,K,AL11,84400.0,value,AM11,13900.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+11,Luu 04/05-6,smoky qtz,9,IV,Ca,AN11,14000.0,value,AO11,4400.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+11,Luu 04/05-6,smoky qtz,9,IV,Ti,AP11,<2.6,upper limit,AQ11,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+11,Luu 04/05-6,smoky qtz,9,IV,Mn,AR11,11300.0,value,AS11,3900.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+11,Luu 04/05-6,smoky qtz,9,IV,Fe,AT11,97100.0,value,AU11,27800.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+11,Luu 04/05-6,smoky qtz,9,IV,Cu,AV11,19.0,value,AW11,13.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+11,Luu 04/05-6,smoky qtz,9,IV,Zn,AX11,13300.0,value,AY11,3000.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+11,Luu 04/05-6,smoky qtz,9,IV,Br,AZ11,3800.0,value,BA11,880.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+11,Luu 04/05-6,smoky qtz,9,IV,Rb,BB11,1900.0,value,BC11,380.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+11,Luu 04/05-6,smoky qtz,9,IV,Sr,BD11,22.0,value,BE11,7.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+11,Luu 04/05-6,smoky qtz,9,IV,Sn,BF11,550.0,value,BG11,15.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+11,Luu 04/05-6,smoky qtz,9,IV,I,BH11,320.0,value,BI11,43.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+11,Luu 04/05-6,smoky qtz,9,IV,Cs,BJ11,940.0,value,BK11,190.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+11,Luu 04/05-6,smoky qtz,9,IV,Ba,BL11,42.0,value,BM11,7.4,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+11,Luu 04/05-6,smoky qtz,9,IV,Tl,BN11,50.0,value,BO11,3.8,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+11,Luu 04/05-6,smoky qtz,9,IV,Pb,BP11,11400.0,value,BQ11,730.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+12,Luu13-2a,smoky qtz,1,II,Li,V12,240.0,value,W12,78.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+12,Luu13-2a,smoky qtz,1,II,Be,X12,<0.59,upper limit,Y12,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+12,Luu13-2a,smoky qtz,1,II,B,Z12,1600.0,value,AA12,270.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+12,Luu13-2a,smoky qtz,1,II,Na,AB12,35900.0,value,AC12,1500.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+12,Luu13-2a,smoky qtz,1,II,Mg,AD12,<1.5,upper limit,AE12,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+12,Luu13-2a,smoky qtz,1,II,Al,AF12,<380,upper limit,AG12,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+12,Luu13-2a,smoky qtz,1,II,S,AH12,<990,upper limit,AI12,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+12,Luu13-2a,smoky qtz,1,II,Cl,AJ12,47200.0,value,AK12,13600.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+12,Luu13-2a,smoky qtz,1,II,K,AL12,6600.0,value,AM12,1300.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+12,Luu13-2a,smoky qtz,1,II,Ca,AN12,<1100,upper limit,AO12,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+12,Luu13-2a,smoky qtz,1,II,Ti,AP12,<30,upper limit,AQ12,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+12,Luu13-2a,smoky qtz,1,II,Mn,AR12,53.0,value,AS12,3.8,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+12,Luu13-2a,smoky qtz,1,II,Fe,AT12,<140,upper limit,AU12,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+12,Luu13-2a,smoky qtz,1,II,Cu,AV12,41.0,value,AW12,12.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+12,Luu13-2a,smoky qtz,1,II,Zn,AX12,51.0,value,AY12,3.7,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+12,Luu13-2a,smoky qtz,1,II,Br,AZ12,41.0,value,BA12,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+12,Luu13-2a,smoky qtz,1,II,Rb,BB12,370.0,value,BC12,100.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+12,Luu13-2a,smoky qtz,1,II,Sr,BD12,36.0,value,BE12,3.6,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+12,Luu13-2a,smoky qtz,1,II,Sn,BF12,<1.1,upper limit,BG12,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+12,Luu13-2a,smoky qtz,1,II,I,BH12,<17,upper limit,BI12,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+12,Luu13-2a,smoky qtz,1,II,Cs,BJ12,2000.0,value,BK12,420.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+12,Luu13-2a,smoky qtz,1,II,Ba,BL12,<2.2,upper limit,BM12,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+12,Luu13-2a,smoky qtz,1,II,Tl,BN12,5.1,value,BO12,0.99,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+12,Luu13-2a,smoky qtz,1,II,Pb,BP12,25.0,value,BQ12,3.8,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+13,Luu13-2a,smoky qtz,2,II,Li,V13,1000.0,value,W13,440.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+13,Luu13-2a,smoky qtz,2,II,Be,X13,<0.67,upper limit,Y13,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+13,Luu13-2a,smoky qtz,2,II,B,Z13,1700.0,value,AA13,400.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+13,Luu13-2a,smoky qtz,2,II,Na,AB13,31200.0,value,AC13,1100.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+13,Luu13-2a,smoky qtz,2,II,Mg,AD13,<72,upper limit,AE13,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+13,Luu13-2a,smoky qtz,2,II,Al,AF13,<180,upper limit,AG13,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+13,Luu13-2a,smoky qtz,2,II,S,AH13,<430,upper limit,AI13,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+13,Luu13-2a,smoky qtz,2,II,Cl,AJ13,50100.0,value,AK13,10700.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+13,Luu13-2a,smoky qtz,2,II,K,AL13,6600.0,value,AM13,1700.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+13,Luu13-2a,smoky qtz,2,II,Ca,AN13,<1300,upper limit,AO13,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+13,Luu13-2a,smoky qtz,2,II,Ti,AP13,<19,upper limit,AQ13,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+13,Luu13-2a,smoky qtz,2,II,Mn,AR13,37.0,value,AS13,28.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+13,Luu13-2a,smoky qtz,2,II,Fe,AT13,<250,upper limit,AU13,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+13,Luu13-2a,smoky qtz,2,II,Cu,AV13,12.0,value,AW13,3.5,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+13,Luu13-2a,smoky qtz,2,II,Zn,AX13,29.0,value,AY13,20.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+13,Luu13-2a,smoky qtz,2,II,Br,AZ13,70.0,value,BA13,22.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+13,Luu13-2a,smoky qtz,2,II,Rb,BB13,490.0,value,BC13,130.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+13,Luu13-2a,smoky qtz,2,II,Sr,BD13,14.0,value,BE13,4.5,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+13,Luu13-2a,smoky qtz,2,II,Sn,BF13,<19,upper limit,BG13,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+13,Luu13-2a,smoky qtz,2,II,I,BH13,11.0,value,BI13,5.9,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+13,Luu13-2a,smoky qtz,2,II,Cs,BJ13,2100.0,value,BK13,400.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+13,Luu13-2a,smoky qtz,2,II,Ba,BL13,<1,upper limit,BM13,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+13,Luu13-2a,smoky qtz,2,II,Tl,BN13,5.2,value,BO13,0.81,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+13,Luu13-2a,smoky qtz,2,II,Pb,BP13,9.8,value,BQ13,2.6,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+14,Luu13-2a,smoky qtz,3,II,Li,V14,100.0,value,W14,42.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+14,Luu13-2a,smoky qtz,3,II,Be,X14,<3.1,upper limit,Y14,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+14,Luu13-2a,smoky qtz,3,II,B,Z14,1800.0,value,AA14,87.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+14,Luu13-2a,smoky qtz,3,II,Na,AB14,31900.0,value,AC14,1600.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+14,Luu13-2a,smoky qtz,3,II,Mg,AD14,<4,upper limit,AE14,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+14,Luu13-2a,smoky qtz,3,II,Al,AF14,<1600,upper limit,AG14,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+14,Luu13-2a,smoky qtz,3,II,S,AH14,<4000,upper limit,AI14,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+14,Luu13-2a,smoky qtz,3,II,Cl,AJ14,50000.0,value,AK14,2900.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+14,Luu13-2a,smoky qtz,3,II,K,AL14,4800.0,value,AM14,770.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+14,Luu13-2a,smoky qtz,3,II,Ca,AN14,<1700,upper limit,AO14,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+14,Luu13-2a,smoky qtz,3,II,Ti,AP14,<17,upper limit,AQ14,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+14,Luu13-2a,smoky qtz,3,II,Mn,AR14,<21,upper limit,AS14,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+14,Luu13-2a,smoky qtz,3,II,Fe,AT14,<18,upper limit,AU14,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+14,Luu13-2a,smoky qtz,3,II,Cu,AV14,23.0,value,AW14,2.1,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+14,Luu13-2a,smoky qtz,3,II,Zn,AX14,<25,upper limit,AY14,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+14,Luu13-2a,smoky qtz,3,II,Br,AZ14,210.0,value,BA14,160.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+14,Luu13-2a,smoky qtz,3,II,Rb,BB14,390.0,value,BC14,42.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+14,Luu13-2a,smoky qtz,3,II,Sr,BD14,11.0,value,BE14,3.3,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+14,Luu13-2a,smoky qtz,3,II,Sn,BF14,<0.63,upper limit,BG14,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+14,Luu13-2a,smoky qtz,3,II,I,BH14,<30,upper limit,BI14,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+14,Luu13-2a,smoky qtz,3,II,Cs,BJ14,1900.0,value,BK14,210.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+14,Luu13-2a,smoky qtz,3,II,Ba,BL14,<0.39,upper limit,BM14,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+14,Luu13-2a,smoky qtz,3,II,Tl,BN14,5.5,value,BO14,1.1,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+14,Luu13-2a,smoky qtz,3,II,Pb,BP14,9.7,value,BQ14,1.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+15,Luu13-2a,smoky qtz,4,III,Li,V15,72.0,value,W15,25.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+15,Luu13-2a,smoky qtz,4,III,Be,X15,<0.12,upper limit,Y15,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+15,Luu13-2a,smoky qtz,4,III,B,Z15,320.0,value,AA15,120.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+15,Luu13-2a,smoky qtz,4,III,Na,AB15,4200.0,value,AC15,340.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+15,Luu13-2a,smoky qtz,4,III,Mg,AD15,<9,upper limit,AE15,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+15,Luu13-2a,smoky qtz,4,III,Al,AF15,<56,upper limit,AG15,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+15,Luu13-2a,smoky qtz,4,III,S,AH15,830.0,value,AI15,410.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+15,Luu13-2a,smoky qtz,4,III,Cl,AJ15,3400.0,value,AK15,1000.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+15,Luu13-2a,smoky qtz,4,III,K,AL15,320.0,value,AM15,120.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+15,Luu13-2a,smoky qtz,4,III,Ca,AN15,150.0,value,AO15,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+15,Luu13-2a,smoky qtz,4,III,Ti,AP15,<3.2,upper limit,AQ15,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+15,Luu13-2a,smoky qtz,4,III,Mn,AR15,90.0,value,AS15,44.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+15,Luu13-2a,smoky qtz,4,III,Fe,AT15,440.0,value,AU15,110.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+15,Luu13-2a,smoky qtz,4,III,Cu,AV15,240.0,value,AW15,75.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+15,Luu13-2a,smoky qtz,4,III,Zn,AX15,190.0,value,AY15,92.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+15,Luu13-2a,smoky qtz,4,III,Br,AZ15,64.0,value,BA15,36.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+15,Luu13-2a,smoky qtz,4,III,Rb,BB15,6.5,value,BC15,2.5,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+15,Luu13-2a,smoky qtz,4,III,Sr,BD15,0.38,value,BE15,0.16,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+15,Luu13-2a,smoky qtz,4,III,Sn,BF15,8.2,value,BG15,3.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+15,Luu13-2a,smoky qtz,4,III,I,BH15,5.8,value,BI15,3.2,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+15,Luu13-2a,smoky qtz,4,III,Cs,BJ15,3.2,value,BK15,0.95,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+15,Luu13-2a,smoky qtz,4,III,Ba,BL15,<0.84,upper limit,BM15,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+15,Luu13-2a,smoky qtz,4,III,Tl,BN15,<0.27,upper limit,BO15,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+15,Luu13-2a,smoky qtz,4,III,Pb,BP15,110.0,value,BQ15,45.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+16,Luu13-2a,smoky qtz,5,III,Li,V16,72.0,value,W16,28.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+16,Luu13-2a,smoky qtz,5,III,Be,X16,<0.12,upper limit,Y16,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+16,Luu13-2a,smoky qtz,5,III,B,Z16,320.0,value,AA16,51.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+16,Luu13-2a,smoky qtz,5,III,Na,AB16,4400.0,value,AC16,150.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+16,Luu13-2a,smoky qtz,5,III,Mg,AD16,3.1,value,AE16,4.3,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+16,Luu13-2a,smoky qtz,5,III,Al,AF16,220.0,value,AG16,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+16,Luu13-2a,smoky qtz,5,III,S,AH16,1100.0,value,AI16,180.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+16,Luu13-2a,smoky qtz,5,III,Cl,AJ16,3000.0,value,AK16,790.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+16,Luu13-2a,smoky qtz,5,III,K,AL16,310.0,value,AM16,83.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+16,Luu13-2a,smoky qtz,5,III,Ca,AN16,190.0,value,AO16,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+16,Luu13-2a,smoky qtz,5,III,Ti,AP16,4.7,value,AQ16,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+16,Luu13-2a,smoky qtz,5,III,Mn,AR16,69.0,value,AS16,34.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+16,Luu13-2a,smoky qtz,5,III,Fe,AT16,360.0,value,AU16,190.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+16,Luu13-2a,smoky qtz,5,III,Cu,AV16,190.0,value,AW16,53.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+16,Luu13-2a,smoky qtz,5,III,Zn,AX16,130.0,value,AY16,42.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+16,Luu13-2a,smoky qtz,5,III,Br,AZ16,47.0,value,BA16,25.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+16,Luu13-2a,smoky qtz,5,III,Rb,BB16,6.3,value,BC16,1.9,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+16,Luu13-2a,smoky qtz,5,III,Sr,BD16,0.24,value,BE16,0.04,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+16,Luu13-2a,smoky qtz,5,III,Sn,BF16,7.0,value,BG16,2.4,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+16,Luu13-2a,smoky qtz,5,III,I,BH16,5.8,value,BI16,1.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+16,Luu13-2a,smoky qtz,5,III,Cs,BJ16,2.6,value,BK16,0.7,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+16,Luu13-2a,smoky qtz,5,III,Ba,BL16,1.3,value,BM16,0.33,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+16,Luu13-2a,smoky qtz,5,III,Tl,BN16,<0.24,upper limit,BO16,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+16,Luu13-2a,smoky qtz,5,III,Pb,BP16,80.0,value,BQ16,29.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+17,Luu13-2a,smoky qtz,6,III,Li,V17,130.0,value,W17,34.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+17,Luu13-2a,smoky qtz,6,III,Be,X17,0.75,value,Y17,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+17,Luu13-2a,smoky qtz,6,III,B,Z17,330.0,value,AA17,150.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+17,Luu13-2a,smoky qtz,6,III,Na,AB17,8300.0,value,AC17,100.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+17,Luu13-2a,smoky qtz,6,III,Mg,AD17,<4.8,upper limit,AE17,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+17,Luu13-2a,smoky qtz,6,III,Al,AF17,<38,upper limit,AG17,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+17,Luu13-2a,smoky qtz,6,III,S,AH17,930.0,value,AI17,1000.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+17,Luu13-2a,smoky qtz,6,III,Cl,AJ17,3800.0,value,AK17,670.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+17,Luu13-2a,smoky qtz,6,III,K,AL17,410.0,value,AM17,84.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+17,Luu13-2a,smoky qtz,6,III,Ca,AN17,<4.8,upper limit,AO17,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+17,Luu13-2a,smoky qtz,6,III,Ti,AP17,<2.1,upper limit,AQ17,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+17,Luu13-2a,smoky qtz,6,III,Mn,AR17,110.0,value,AS17,40.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+17,Luu13-2a,smoky qtz,6,III,Fe,AT17,520.0,value,AU17,120.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+17,Luu13-2a,smoky qtz,6,III,Cu,AV17,200.0,value,AW17,93.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+17,Luu13-2a,smoky qtz,6,III,Zn,AX17,160.0,value,AY17,69.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+17,Luu13-2a,smoky qtz,6,III,Br,AZ17,46.0,value,BA17,17.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+17,Luu13-2a,smoky qtz,6,III,Rb,BB17,6.7,value,BC17,3.4,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+17,Luu13-2a,smoky qtz,6,III,Sr,BD17,0.5,value,BE17,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+17,Luu13-2a,smoky qtz,6,III,Sn,BF17,9.0,value,BG17,2.5,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+17,Luu13-2a,smoky qtz,6,III,I,BH17,6.9,value,BI17,5.7,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+17,Luu13-2a,smoky qtz,6,III,Cs,BJ17,3.9,value,BK17,0.53,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+17,Luu13-2a,smoky qtz,6,III,Ba,BL17,<0.75,upper limit,BM17,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+17,Luu13-2a,smoky qtz,6,III,Tl,BN17,<0.29,upper limit,BO17,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+17,Luu13-2a,smoky qtz,6,III,Pb,BP17,110.0,value,BQ17,53.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+18,Luu13-10a,smoky qtz,2,II,Li,V18,50.0,value,W18,10.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+18,Luu13-10a,smoky qtz,2,II,Be,X18,<0.91,upper limit,Y18,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+18,Luu13-10a,smoky qtz,2,II,B,Z18,770.0,value,AA18,47.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+18,Luu13-10a,smoky qtz,2,II,Na,AB18,26800.0,value,AC18,250.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+18,Luu13-10a,smoky qtz,2,II,Mg,AD18,220.0,value,AE18,290.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+18,Luu13-10a,smoky qtz,2,II,Al,AF18,290.0,value,AG18,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+18,Luu13-10a,smoky qtz,2,II,S,AH18,1400.0,value,AI18,1100.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+18,Luu13-10a,smoky qtz,2,II,Cl,AJ18,48300.0,value,AK18,18000.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+18,Luu13-10a,smoky qtz,2,II,K,AL18,1200.0,value,AM18,150.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+18,Luu13-10a,smoky qtz,2,II,Ca,AN18,1900.0,value,AO18,390.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+18,Luu13-10a,smoky qtz,2,II,Ti,AP18,<3.4,upper limit,AQ18,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+18,Luu13-10a,smoky qtz,2,II,Mn,AR18,5.0,value,AS18,0.46,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+18,Luu13-10a,smoky qtz,2,II,Fe,AT18,<4.8,upper limit,AU18,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+18,Luu13-10a,smoky qtz,2,II,Cu,AV18,<0.84,upper limit,AW18,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+18,Luu13-10a,smoky qtz,2,II,Zn,AX18,<3.4,upper limit,AY18,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+18,Luu13-10a,smoky qtz,2,II,Br,AZ18,170.0,value,BA18,200.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+18,Luu13-10a,smoky qtz,2,II,Rb,BB18,79.0,value,BC18,8.4,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+18,Luu13-10a,smoky qtz,2,II,Sr,BD18,100.0,value,BE18,13.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+18,Luu13-10a,smoky qtz,2,II,Sn,BF18,<0.45,upper limit,BG18,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+18,Luu13-10a,smoky qtz,2,II,I,BH18,25.0,value,BI18,14.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+18,Luu13-10a,smoky qtz,2,II,Cs,BJ18,580.0,value,BK18,61.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+18,Luu13-10a,smoky qtz,2,II,Ba,BL18,23.0,value,BM18,1.9,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+18,Luu13-10a,smoky qtz,2,II,Tl,BN18,<1.7,upper limit,BO18,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+18,Luu13-10a,smoky qtz,2,II,Pb,BP18,<0.12,upper limit,BQ18,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+19,Luu13-10a,smoky qtz,3,II,Li,V19,73.0,value,W19,3.6,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+19,Luu13-10a,smoky qtz,3,II,Be,X19,<0.32,upper limit,Y19,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+19,Luu13-10a,smoky qtz,3,II,B,Z19,820.0,value,AA19,250.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+19,Luu13-10a,smoky qtz,3,II,Na,AB19,29200.0,value,AC19,1300.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+19,Luu13-10a,smoky qtz,3,II,Mg,AD19,8.6,value,AE19,9.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+19,Luu13-10a,smoky qtz,3,II,Al,AF19,<190,upper limit,AG19,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+19,Luu13-10a,smoky qtz,3,II,S,AH19,<1700,upper limit,AI19,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+19,Luu13-10a,smoky qtz,3,II,Cl,AJ19,38600.0,value,AK19,12300.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+19,Luu13-10a,smoky qtz,3,II,K,AL19,1100.0,value,AM19,330.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+19,Luu13-10a,smoky qtz,3,II,Ca,AN19,1900.0,value,AO19,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+19,Luu13-10a,smoky qtz,3,II,Ti,AP19,<2.4,upper limit,AQ19,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+19,Luu13-10a,smoky qtz,3,II,Mn,AR19,<6.8,upper limit,AS19,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+19,Luu13-10a,smoky qtz,3,II,Fe,AT19,<300,upper limit,AU19,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+19,Luu13-10a,smoky qtz,3,II,Cu,AV19,3.7,value,AW19,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+19,Luu13-10a,smoky qtz,3,II,Zn,AX19,<2.3,upper limit,AY19,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+19,Luu13-10a,smoky qtz,3,II,Br,AZ19,<97,upper limit,BA19,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+19,Luu13-10a,smoky qtz,3,II,Rb,BB19,93.0,value,BC19,30.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+19,Luu13-10a,smoky qtz,3,II,Sr,BD19,130.0,value,BE19,30.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+19,Luu13-10a,smoky qtz,3,II,Sn,BF19,2.6,value,BG19,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+19,Luu13-10a,smoky qtz,3,II,I,BH19,26.0,value,BI19,5.6,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+19,Luu13-10a,smoky qtz,3,II,Cs,BJ19,740.0,value,BK19,260.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+19,Luu13-10a,smoky qtz,3,II,Ba,BL19,31.0,value,BM19,9.1,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+19,Luu13-10a,smoky qtz,3,II,Tl,BN19,<1.5,upper limit,BO19,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+19,Luu13-10a,smoky qtz,3,II,Pb,BP19,<5.7,upper limit,BQ19,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+20,Luu13-10a,smoky qtz,4,II,Li,V20,<37,upper limit,W20,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+20,Luu13-10a,smoky qtz,4,II,Be,X20,<0.58,upper limit,Y20,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+20,Luu13-10a,smoky qtz,4,II,B,Z20,1200.0,value,AA20,550.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+20,Luu13-10a,smoky qtz,4,II,Na,AB20,35700.0,value,AC20,2100.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+20,Luu13-10a,smoky qtz,4,II,Mg,AD20,78.0,value,AE20,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+20,Luu13-10a,smoky qtz,4,II,Al,AF20,<630,upper limit,AG20,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+20,Luu13-10a,smoky qtz,4,II,S,AH20,<9300,upper limit,AI20,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+20,Luu13-10a,smoky qtz,4,II,Cl,AJ20,48200.0,value,AK20,9300.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+20,Luu13-10a,smoky qtz,4,II,K,AL20,2600.0,value,AM20,1500.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+20,Luu13-10a,smoky qtz,4,II,Ca,AN20,<1300,upper limit,AO20,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+20,Luu13-10a,smoky qtz,4,II,Ti,AP20,<6,upper limit,AQ20,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+20,Luu13-10a,smoky qtz,4,II,Mn,AR20,<15,upper limit,AS20,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+20,Luu13-10a,smoky qtz,4,II,Fe,AT20,<66,upper limit,AU20,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+20,Luu13-10a,smoky qtz,4,II,Cu,AV20,<6.8,upper limit,AW20,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+20,Luu13-10a,smoky qtz,4,II,Zn,AX20,<11,upper limit,AY20,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+20,Luu13-10a,smoky qtz,4,II,Br,AZ20,<70,upper limit,BA20,18.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+20,Luu13-10a,smoky qtz,4,II,Rb,BB20,180.0,value,BC20,120.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+20,Luu13-10a,smoky qtz,4,II,Sr,BD20,47.0,value,BE20,50.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+20,Luu13-10a,smoky qtz,4,II,Sn,BF20,<0.47,upper limit,BG20,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+20,Luu13-10a,smoky qtz,4,II,I,BH20,17.0,value,BI20,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+20,Luu13-10a,smoky qtz,4,II,Cs,BJ20,850.0,value,BK20,820.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+20,Luu13-10a,smoky qtz,4,II,Ba,BL20,32.0,value,BM20,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+20,Luu13-10a,smoky qtz,4,II,Tl,BN20,<1.6,upper limit,BO20,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+20,Luu13-10a,smoky qtz,4,II,Pb,BP20,<5.5,upper limit,BQ20,12.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+21,Luu13-10c,smoky qtz,1,II,Li,V21,1100.0,value,W21,1300.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+21,Luu13-10c,smoky qtz,1,II,Be,X21,<2.6,upper limit,Y21,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+21,Luu13-10c,smoky qtz,1,II,B,Z21,1500.0,value,AA21,680.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+21,Luu13-10c,smoky qtz,1,II,Na,AB21,34700.0,value,AC21,2700.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+21,Luu13-10c,smoky qtz,1,II,Mg,AD21,<570,upper limit,AE21,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+21,Luu13-10c,smoky qtz,1,II,Al,AF21,<520,upper limit,AG21,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+21,Luu13-10c,smoky qtz,1,II,S,AH21,<1300,upper limit,AI21,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+21,Luu13-10c,smoky qtz,1,II,Cl,AJ21,53300.0,value,AK21,38000.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+21,Luu13-10c,smoky qtz,1,II,K,AL21,4600.0,value,AM21,1900.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+21,Luu13-10c,smoky qtz,1,II,Ca,AN21,6600.0,value,AO21,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+21,Luu13-10c,smoky qtz,1,II,Ti,AP21,<6.8,upper limit,AQ21,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+21,Luu13-10c,smoky qtz,1,II,Mn,AR21,29.0,value,AS21,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+21,Luu13-10c,smoky qtz,1,II,Fe,AT21,<5,upper limit,AU21,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+21,Luu13-10c,smoky qtz,1,II,Cu,AV21,<48,upper limit,AW21,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+21,Luu13-10c,smoky qtz,1,II,Zn,AX21,<44,upper limit,AY21,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+21,Luu13-10c,smoky qtz,1,II,Br,AZ21,<210,upper limit,BA21,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+21,Luu13-10c,smoky qtz,1,II,Rb,BB21,240.0,value,BC21,86.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+21,Luu13-10c,smoky qtz,1,II,Sr,BD21,32.0,value,BE21,7.7,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+21,Luu13-10c,smoky qtz,1,II,Sn,BF21,<2.3,upper limit,BG21,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+21,Luu13-10c,smoky qtz,1,II,I,BH21,<4.7,upper limit,BI21,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+21,Luu13-10c,smoky qtz,1,II,Cs,BJ21,1500.0,value,BK21,480.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+21,Luu13-10c,smoky qtz,1,II,Ba,BL21,<1.7,upper limit,BM21,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+21,Luu13-10c,smoky qtz,1,II,Tl,BN21,7.4,value,BO21,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+21,Luu13-10c,smoky qtz,1,II,Pb,BP21,6.9,value,BQ21,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+22,Luu13-10c,smoky qtz,2,II,Li,V22,2500.0,value,W22,4.2,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+22,Luu13-10c,smoky qtz,2,II,Be,X22,<0.27,upper limit,Y22,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+22,Luu13-10c,smoky qtz,2,II,B,Z22,3100.0,value,AA22,990.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+22,Luu13-10c,smoky qtz,2,II,Na,AB22,32100.0,value,AC22,1300.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+22,Luu13-10c,smoky qtz,2,II,Mg,AD22,<100,upper limit,AE22,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+22,Luu13-10c,smoky qtz,2,II,Al,AF22,<6.7,upper limit,AG22,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+22,Luu13-10c,smoky qtz,2,II,S,AH22,970.0,value,AI22,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+22,Luu13-10c,smoky qtz,2,II,Cl,AJ22,95900.0,value,AK22,45500.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+22,Luu13-10c,smoky qtz,2,II,K,AL22,10200.0,value,AM22,2400.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+22,Luu13-10c,smoky qtz,2,II,Ca,AN22,2300.0,value,AO22,1300.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+22,Luu13-10c,smoky qtz,2,II,Ti,AP22,<3.6,upper limit,AQ22,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+22,Luu13-10c,smoky qtz,2,II,Mn,AR22,57.0,value,AS22,18.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+22,Luu13-10c,smoky qtz,2,II,Fe,AT22,<25,upper limit,AU22,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+22,Luu13-10c,smoky qtz,2,II,Cu,AV22,5.4,value,AW22,0.51,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+22,Luu13-10c,smoky qtz,2,II,Zn,AX22,47.0,value,AY22,2.9,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+22,Luu13-10c,smoky qtz,2,II,Br,AZ22,82.0,value,BA22,62.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+22,Luu13-10c,smoky qtz,2,II,Rb,BB22,560.0,value,BC22,120.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+22,Luu13-10c,smoky qtz,2,II,Sr,BD22,34.0,value,BE22,6.5,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+22,Luu13-10c,smoky qtz,2,II,Sn,BF22,<0.4,upper limit,BG22,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+22,Luu13-10c,smoky qtz,2,II,I,BH22,18.0,value,BI22,5.2,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+22,Luu13-10c,smoky qtz,2,II,Cs,BJ22,2500.0,value,BK22,310.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+22,Luu13-10c,smoky qtz,2,II,Ba,BL22,3.3,value,BM22,0.78,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+22,Luu13-10c,smoky qtz,2,II,Tl,BN22,11.0,value,BO22,1.5,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+22,Luu13-10c,smoky qtz,2,II,Pb,BP22,15.0,value,BQ22,12.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+23,Luu13-10c,smoky qtz,3,II,Li,V23,1200.0,value,W23,550.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+23,Luu13-10c,smoky qtz,3,II,Be,X23,<0.72,upper limit,Y23,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+23,Luu13-10c,smoky qtz,3,II,B,Z23,1900.0,value,AA23,420.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+23,Luu13-10c,smoky qtz,3,II,Na,AB23,33800.0,value,AC23,3500.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+23,Luu13-10c,smoky qtz,3,II,Mg,AD23,1.4,value,AE23,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+23,Luu13-10c,smoky qtz,3,II,Al,AF23,1900.0,value,AG23,1200.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+23,Luu13-10c,smoky qtz,3,II,S,AH23,960.0,value,AI23,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+23,Luu13-10c,smoky qtz,3,II,Cl,AJ23,55100.0,value,AK23,16400.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+23,Luu13-10c,smoky qtz,3,II,K,AL23,6100.0,value,AM23,2000.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+23,Luu13-10c,smoky qtz,3,II,Ca,AN23,<3000,upper limit,AO23,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+23,Luu13-10c,smoky qtz,3,II,Ti,AP23,<5.8,upper limit,AQ23,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+23,Luu13-10c,smoky qtz,3,II,Mn,AR23,43.0,value,AS23,31.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+23,Luu13-10c,smoky qtz,3,II,Fe,AT23,440.0,value,AU23,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+23,Luu13-10c,smoky qtz,3,II,Cu,AV23,12.0,value,AW23,5.5,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+23,Luu13-10c,smoky qtz,3,II,Zn,AX23,41.0,value,AY23,20.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+23,Luu13-10c,smoky qtz,3,II,Br,AZ23,170.0,value,BA23,63.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+23,Luu13-10c,smoky qtz,3,II,Rb,BB23,370.0,value,BC23,160.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+23,Luu13-10c,smoky qtz,3,II,Sr,BD23,23.0,value,BE23,13.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+23,Luu13-10c,smoky qtz,3,II,Sn,BF23,<1.5,upper limit,BG23,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+23,Luu13-10c,smoky qtz,3,II,I,BH23,17.0,value,BI23,5.1,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+23,Luu13-10c,smoky qtz,3,II,Cs,BJ23,1800.0,value,BK23,880.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+23,Luu13-10c,smoky qtz,3,II,Ba,BL23,<1.8,upper limit,BM23,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+23,Luu13-10c,smoky qtz,3,II,Tl,BN23,5.1,value,BO23,1.2,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+23,Luu13-10c,smoky qtz,3,II,Pb,BP23,22.0,value,BQ23,10.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+24,Luu13-10c,smoky qtz,4,II,Li,V24,360.0,value,W24,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+24,Luu13-10c,smoky qtz,4,II,Be,X24,<1.4,upper limit,Y24,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+24,Luu13-10c,smoky qtz,4,II,B,Z24,1200.0,value,AA24,740.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+24,Luu13-10c,smoky qtz,4,II,Na,AB24,35100.0,value,AC24,3200.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+24,Luu13-10c,smoky qtz,4,II,Mg,AD24,<330,upper limit,AE24,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+24,Luu13-10c,smoky qtz,4,II,Al,AF24,<5700,upper limit,AG24,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+24,Luu13-10c,smoky qtz,4,II,S,AH24,<26700,upper limit,AI24,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+24,Luu13-10c,smoky qtz,4,II,Cl,AJ24,46000.0,value,AK24,12600.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+24,Luu13-10c,smoky qtz,4,II,K,AL24,3600.0,value,AM24,1300.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+24,Luu13-10c,smoky qtz,4,II,Ca,AN24,<3200,upper limit,AO24,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+24,Luu13-10c,smoky qtz,4,II,Ti,AP24,<0.99,upper limit,AQ24,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+24,Luu13-10c,smoky qtz,4,II,Mn,AR24,<26,upper limit,AS24,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+24,Luu13-10c,smoky qtz,4,II,Fe,AT24,<1.3,upper limit,AU24,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+24,Luu13-10c,smoky qtz,4,II,Cu,AV24,<4.9,upper limit,AW24,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+24,Luu13-10c,smoky qtz,4,II,Zn,AX24,<30,upper limit,AY24,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+24,Luu13-10c,smoky qtz,4,II,Br,AZ24,220.0,value,BA24,18.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+24,Luu13-10c,smoky qtz,4,II,Rb,BB24,120.0,value,BC24,99.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+24,Luu13-10c,smoky qtz,4,II,Sr,BD24,12.0,value,BE24,8.7,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+24,Luu13-10c,smoky qtz,4,II,Sn,BF24,<0.76,upper limit,BG24,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+24,Luu13-10c,smoky qtz,4,II,I,BH24,<21,upper limit,BI24,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+24,Luu13-10c,smoky qtz,4,II,Cs,BJ24,1500.0,value,BK24,980.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+24,Luu13-10c,smoky qtz,4,II,Ba,BL24,<1,upper limit,BM24,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+24,Luu13-10c,smoky qtz,4,II,Tl,BN24,<1.1,upper limit,BO24,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+24,Luu13-10c,smoky qtz,4,II,Pb,BP24,26.0,value,BQ24,12.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+25,Luu14-8,smoky qtz,1,II,Li,V25,3700.0,value,W25,320.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+25,Luu14-8,smoky qtz,1,II,Be,X25,<1.3,upper limit,Y25,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+25,Luu14-8,smoky qtz,1,II,B,Z25,2600.0,value,AA25,140.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+25,Luu14-8,smoky qtz,1,II,Na,AB25,32400.0,value,AC25,200.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+25,Luu14-8,smoky qtz,1,II,Mg,AD25,<150,upper limit,AE25,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+25,Luu14-8,smoky qtz,1,II,Al,AF25,550.0,value,AG25,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+25,Luu14-8,smoky qtz,1,II,S,AH25,1100.0,value,AI25,540.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+25,Luu14-8,smoky qtz,1,II,Cl,AJ25,68600.0,value,AK25,7500.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+25,Luu14-8,smoky qtz,1,II,K,AL25,8300.0,value,AM25,86.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+25,Luu14-8,smoky qtz,1,II,Ca,AN25,680.0,value,AO25,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+25,Luu14-8,smoky qtz,1,II,Ti,AP25,<5.5,upper limit,AQ25,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+25,Luu14-8,smoky qtz,1,II,Mn,AR25,35.0,value,AS25,2.8,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+25,Luu14-8,smoky qtz,1,II,Fe,AT25,<230,upper limit,AU25,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+25,Luu14-8,smoky qtz,1,II,Cu,AV25,2.9,value,AW25,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+25,Luu14-8,smoky qtz,1,II,Zn,AX25,<36,upper limit,AY25,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+25,Luu14-8,smoky qtz,1,II,Br,AZ25,120.0,value,BA25,9.3,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+25,Luu14-8,smoky qtz,1,II,Rb,BB25,620.0,value,BC25,110.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+25,Luu14-8,smoky qtz,1,II,Sr,BD25,25.0,value,BE25,7.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+25,Luu14-8,smoky qtz,1,II,Sn,BF25,<0.57,upper limit,BG25,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+25,Luu14-8,smoky qtz,1,II,I,BH25,16.0,value,BI25,5.1,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+25,Luu14-8,smoky qtz,1,II,Cs,BJ25,3000.0,value,BK25,290.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+25,Luu14-8,smoky qtz,1,II,Ba,BL25,<1.1,upper limit,BM25,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+25,Luu14-8,smoky qtz,1,II,Tl,BN25,5.8,value,BO25,0.6,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+25,Luu14-8,smoky qtz,1,II,Pb,BP25,14.0,value,BQ25,2.4,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+26,Luu14-8,smoky qtz,2,III,Li,V26,1100.0,value,W26,73.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+26,Luu14-8,smoky qtz,2,III,Be,X26,<0.25,upper limit,Y26,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+26,Luu14-8,smoky qtz,2,III,B,Z26,1900.0,value,AA26,130.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+26,Luu14-8,smoky qtz,2,III,Na,AB26,9400.0,value,AC26,320.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+26,Luu14-8,smoky qtz,2,III,Mg,AD26,<5,upper limit,AE26,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+26,Luu14-8,smoky qtz,2,III,Al,AF26,140.0,value,AG26,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+26,Luu14-8,smoky qtz,2,III,S,AH26,2900.0,value,AI26,1100.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+26,Luu14-8,smoky qtz,2,III,Cl,AJ26,16400.0,value,AK26,5100.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+26,Luu14-8,smoky qtz,2,III,K,AL26,2700.0,value,AM26,290.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+26,Luu14-8,smoky qtz,2,III,Ca,AN26,<74,upper limit,AO26,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+26,Luu14-8,smoky qtz,2,III,Ti,AP26,<1.7,upper limit,AQ26,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+26,Luu14-8,smoky qtz,2,III,Mn,AR26,160.0,value,AS26,32.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+26,Luu14-8,smoky qtz,2,III,Fe,AT26,840.0,value,AU26,160.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+26,Luu14-8,smoky qtz,2,III,Cu,AV26,800.0,value,AW26,130.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+26,Luu14-8,smoky qtz,2,III,Zn,AX26,280.0,value,AY26,100.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+26,Luu14-8,smoky qtz,2,III,Br,AZ26,110.0,value,BA26,40.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+26,Luu14-8,smoky qtz,2,III,Rb,BB26,54.0,value,BC26,8.2,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+26,Luu14-8,smoky qtz,2,III,Sr,BD26,0.34,value,BE26,0.08,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+26,Luu14-8,smoky qtz,2,III,Sn,BF26,34.0,value,BG26,7.2,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+26,Luu14-8,smoky qtz,2,III,I,BH26,15.0,value,BI26,2.1,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+26,Luu14-8,smoky qtz,2,III,Cs,BJ26,29.0,value,BK26,3.6,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+26,Luu14-8,smoky qtz,2,III,Ba,BL26,<0.4,upper limit,BM26,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+26,Luu14-8,smoky qtz,2,III,Tl,BN26,1.5,value,BO26,0.21,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+26,Luu14-8,smoky qtz,2,III,Pb,BP26,240.0,value,BQ26,62.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+27,Luu14-8,smoky qtz,3,IV,Li,V27,9100.0,value,W27,1600.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+27,Luu14-8,smoky qtz,3,IV,Be,X27,15.0,value,Y27,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+27,Luu14-8,smoky qtz,3,IV,B,Z27,3200.0,value,AA27,520.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+27,Luu14-8,smoky qtz,3,IV,Na,AB27,149200.0,value,AC27,0.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+27,Luu14-8,smoky qtz,3,IV,Mg,AD27,<190,upper limit,AE27,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+27,Luu14-8,smoky qtz,3,IV,Al,AF27,1000.0,value,AG27,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+27,Luu14-8,smoky qtz,3,IV,S,AH27,1000.0,value,AI27,52.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+27,Luu14-8,smoky qtz,3,IV,Cl,AJ27,371400.0,value,AK27,14000.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+27,Luu14-8,smoky qtz,3,IV,K,AL27,68600.0,value,AM27,11000.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+27,Luu14-8,smoky qtz,3,IV,Ca,AN27,8900.0,value,AO27,980.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+27,Luu14-8,smoky qtz,3,IV,Ti,AP27,<300,upper limit,AQ27,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+27,Luu14-8,smoky qtz,3,IV,Mn,AR27,7600.0,value,AS27,2400.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+27,Luu14-8,smoky qtz,3,IV,Fe,AT27,32800.0,value,AU27,20600.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+27,Luu14-8,smoky qtz,3,IV,Cu,AV27,120.0,value,AW27,68.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+27,Luu14-8,smoky qtz,3,IV,Zn,AX27,9400.0,value,AY27,2000.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+27,Luu14-8,smoky qtz,3,IV,Br,AZ27,1800.0,value,BA27,950.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+27,Luu14-8,smoky qtz,3,IV,Rb,BB27,1600.0,value,BC27,270.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+27,Luu14-8,smoky qtz,3,IV,Sr,BD27,37.0,value,BE27,5.3,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+27,Luu14-8,smoky qtz,3,IV,Sn,BF27,190.0,value,BG27,99.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+27,Luu14-8,smoky qtz,3,IV,I,BH27,180.0,value,BI27,82.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+27,Luu14-8,smoky qtz,3,IV,Cs,BJ27,890.0,value,BK27,87.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+27,Luu14-8,smoky qtz,3,IV,Ba,BL27,55.0,value,BM27,8.7,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+27,Luu14-8,smoky qtz,3,IV,Tl,BN27,22.0,value,BO27,1.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+27,Luu14-8,smoky qtz,3,IV,Pb,BP27,7600.0,value,BQ27,400.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+28,Luu14-8,smoky qtz,4,III,Li,V28,9.4,value,W28,2.1,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+28,Luu14-8,smoky qtz,4,III,Be,X28,<0.03,upper limit,Y28,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+28,Luu14-8,smoky qtz,4,III,B,Z28,24.0,value,AA28,2.4,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+28,Luu14-8,smoky qtz,4,III,Na,AB28,120.0,value,AC28,7.9,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+28,Luu14-8,smoky qtz,4,III,Mg,AD28,<0.21,upper limit,AE28,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+28,Luu14-8,smoky qtz,4,III,Al,AF28,4.7,value,AG28,3.2,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+28,Luu14-8,smoky qtz,4,III,S,AH28,24.0,value,AI28,8.3,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+28,Luu14-8,smoky qtz,4,III,Cl,AJ28,150.0,value,AK28,33.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+28,Luu14-8,smoky qtz,4,III,K,AL28,27.0,value,AM28,4.2,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+28,Luu14-8,smoky qtz,4,III,Ca,AN28,11.0,value,AO28,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+28,Luu14-8,smoky qtz,4,III,Ti,AP28,<0.26,upper limit,AQ28,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+28,Luu14-8,smoky qtz,4,III,Mn,AR28,2.6,value,AS28,0.79,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+28,Luu14-8,smoky qtz,4,III,Fe,AT28,14.0,value,AU28,5.1,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+28,Luu14-8,smoky qtz,4,III,Cu,AV28,16.0,value,AW28,4.2,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+28,Luu14-8,smoky qtz,4,III,Zn,AX28,4.0,value,AY28,0.77,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+28,Luu14-8,smoky qtz,4,III,Br,AZ28,1.1,value,BA28,0.6,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+28,Luu14-8,smoky qtz,4,III,Rb,BB28,0.57,value,BC28,0.13,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+28,Luu14-8,smoky qtz,4,III,Sr,BD28,<0.01,upper limit,BE28,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+28,Luu14-8,smoky qtz,4,III,Sn,BF28,0.21,value,BG28,0.05,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+28,Luu14-8,smoky qtz,4,III,I,BH28,0.17,value,BI28,0.04,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+28,Luu14-8,smoky qtz,4,III,Cs,BJ28,0.14,value,BK28,0.03,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+28,Luu14-8,smoky qtz,4,III,Ba,BL28,<0.01,upper limit,BM28,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+28,Luu14-8,smoky qtz,4,III,Tl,BN28,<0.02,upper limit,BO28,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+28,Luu14-8,smoky qtz,4,III,Pb,BP28,4.1,value,BQ28,1.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+29,Luu14-8,smoky qtz,5,III,Li,V29,0.04,value,W29,0.03,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+29,Luu14-8,smoky qtz,5,III,Be,X29,<0.01,upper limit,Y29,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+29,Luu14-8,smoky qtz,5,III,B,Z29,<0.01,upper limit,AA29,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+29,Luu14-8,smoky qtz,5,III,Na,AB29,0.1,value,AC29,0.05,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+29,Luu14-8,smoky qtz,5,III,Mg,AD29,<0,ambiguous limit,AE29,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+29,Luu14-8,smoky qtz,5,III,Al,AF29,0.18,value,AG29,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+29,Luu14-8,smoky qtz,5,III,S,AH29,<0.18,upper limit,AI29,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+29,Luu14-8,smoky qtz,5,III,Cl,AJ29,<0.61,upper limit,AK29,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+29,Luu14-8,smoky qtz,5,III,K,AL29,<0.01,upper limit,AM29,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+29,Luu14-8,smoky qtz,5,III,Ca,AN29,<0.11,upper limit,AO29,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+29,Luu14-8,smoky qtz,5,III,Ti,AP29,<0.01,upper limit,AQ29,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+29,Luu14-8,smoky qtz,5,III,Mn,AR29,<0.01,upper limit,AS29,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+29,Luu14-8,smoky qtz,5,III,Fe,AT29,<0.03,upper limit,AU29,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+29,Luu14-8,smoky qtz,5,III,Cu,AV29,<0.01,upper limit,AW29,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+29,Luu14-8,smoky qtz,5,III,Zn,AX29,<0.01,upper limit,AY29,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+29,Luu14-8,smoky qtz,5,III,Br,AZ29,<0.03,upper limit,BA29,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+29,Luu14-8,smoky qtz,5,III,Rb,BB29,<0.01,upper limit,BC29,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+29,Luu14-8,smoky qtz,5,III,Sr,BD29,0.0,zero,BE29,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+29,Luu14-8,smoky qtz,5,III,Sn,BF29,<0.01,upper limit,BG29,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+29,Luu14-8,smoky qtz,5,III,I,BH29,<0.01,upper limit,BI29,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+29,Luu14-8,smoky qtz,5,III,Cs,BJ29,0.0,zero,BK29,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+29,Luu14-8,smoky qtz,5,III,Ba,BL29,<0.01,upper limit,BM29,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+29,Luu14-8,smoky qtz,5,III,Tl,BN29,<0.01,upper limit,BO29,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+29,Luu14-8,smoky qtz,5,III,Pb,BP29,<0.01,upper limit,BQ29,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+30,Luu14-15,core zone qtz,1,I,Li,V30,930.0,value,W30,170.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+30,Luu14-15,core zone qtz,1,I,Be,X30,<4.8,upper limit,Y30,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+30,Luu14-15,core zone qtz,1,I,B,Z30,5000.0,value,AA30,1100.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+30,Luu14-15,core zone qtz,1,I,Na,AB30,44300.0,value,AC30,2100.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+30,Luu14-15,core zone qtz,1,I,Mg,AD30,<9.5,upper limit,AE30,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+30,Luu14-15,core zone qtz,1,I,Al,AF30,<1500,upper limit,AG30,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+30,Luu14-15,core zone qtz,1,I,S,AH30,19500.0,value,AI30,12700.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+30,Luu14-15,core zone qtz,1,I,Cl,AJ30,71200.0,value,AK30,38000.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+30,Luu14-15,core zone qtz,1,I,K,AL30,3700.0,value,AM30,1800.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+30,Luu14-15,core zone qtz,1,I,Ca,AN30,<1500,upper limit,AO30,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+30,Luu14-15,core zone qtz,1,I,Ti,AP30,<77,upper limit,AQ30,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+30,Luu14-15,core zone qtz,1,I,Mn,AR30,580.0,value,AS30,89.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+30,Luu14-15,core zone qtz,1,I,Fe,AT30,3400.0,value,AU30,460.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+30,Luu14-15,core zone qtz,1,I,Cu,AV30,3200.0,value,AW30,1500.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+30,Luu14-15,core zone qtz,1,I,Zn,AX30,820.0,value,AY30,250.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+30,Luu14-15,core zone qtz,1,I,Br,AZ30,1500.0,value,BA30,1200.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+30,Luu14-15,core zone qtz,1,I,Rb,BB30,110.0,value,BC30,50.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+30,Luu14-15,core zone qtz,1,I,Sr,BD30,96.0,value,BE30,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+30,Luu14-15,core zone qtz,1,I,Sn,BF30,97.0,value,BG30,13.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+30,Luu14-15,core zone qtz,1,I,I,BH30,47.0,value,BI30,14.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+30,Luu14-15,core zone qtz,1,I,Cs,BJ30,70.0,value,BK30,9.4,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+30,Luu14-15,core zone qtz,1,I,Ba,BL30,<2.3,upper limit,BM30,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+30,Luu14-15,core zone qtz,1,I,Tl,BN30,<3.9,upper limit,BO30,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+30,Luu14-15,core zone qtz,1,I,Pb,BP30,660.0,value,BQ30,210.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+31,Luu14-15,core zone qtz,2,I,Li,V31,890.0,value,W31,550.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+31,Luu14-15,core zone qtz,2,I,Be,X31,<3.2,upper limit,Y31,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+31,Luu14-15,core zone qtz,2,I,B,Z31,1700.0,value,AA31,550.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+31,Luu14-15,core zone qtz,2,I,Na,AB31,24600.0,value,AC31,2400.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+31,Luu14-15,core zone qtz,2,I,Mg,AD31,770.0,value,AE31,880.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+31,Luu14-15,core zone qtz,2,I,Al,AF31,690.0,value,AG31,160.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+31,Luu14-15,core zone qtz,2,I,S,AH31,2300.0,value,AI31,1800.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+31,Luu14-15,core zone qtz,2,I,Cl,AJ31,43000.0,value,AK31,21700.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+31,Luu14-15,core zone qtz,2,I,K,AL31,7600.0,value,AM31,1800.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+31,Luu14-15,core zone qtz,2,I,Ca,AN31,7700.0,value,AO31,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+31,Luu14-15,core zone qtz,2,I,Ti,AP31,<18,upper limit,AQ31,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+31,Luu14-15,core zone qtz,2,I,Mn,AR31,790.0,value,AS31,400.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+31,Luu14-15,core zone qtz,2,I,Fe,AT31,4200.0,value,AU31,2000.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+31,Luu14-15,core zone qtz,2,I,Cu,AV31,220.0,value,AW31,230.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+31,Luu14-15,core zone qtz,2,I,Zn,AX31,1100.0,value,AY31,310.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+31,Luu14-15,core zone qtz,2,I,Br,AZ31,180.0,value,BA31,140.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+31,Luu14-15,core zone qtz,2,I,Rb,BB31,180.0,value,BC31,35.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+31,Luu14-15,core zone qtz,2,I,Sr,BD31,68.0,value,BE31,110.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+31,Luu14-15,core zone qtz,2,I,Sn,BF31,120.0,value,BG31,19.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+31,Luu14-15,core zone qtz,2,I,I,BH31,3.5,value,BI31,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+31,Luu14-15,core zone qtz,2,I,Cs,BJ31,140.0,value,BK31,24.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+31,Luu14-15,core zone qtz,2,I,Ba,BL31,3.6,value,BM31,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+31,Luu14-15,core zone qtz,2,I,Tl,BN31,4.6,value,BO31,0.98,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+31,Luu14-15,core zone qtz,2,I,Pb,BP31,440.0,value,BQ31,250.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+32,Luu14-15,core zone qtz,3,I,Li,V32,1400.0,value,W32,360.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+32,Luu14-15,core zone qtz,3,I,Be,X32,<1.5,upper limit,Y32,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+32,Luu14-15,core zone qtz,3,I,B,Z32,2100.0,value,AA32,220.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+32,Luu14-15,core zone qtz,3,I,Na,AB32,26500.0,value,AC32,1700.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+32,Luu14-15,core zone qtz,3,I,Mg,AD32,<2.9,upper limit,AE32,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+32,Luu14-15,core zone qtz,3,I,Al,AF32,500.0,value,AG32,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+32,Luu14-15,core zone qtz,3,I,S,AH32,1100.0,value,AI32,350.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+32,Luu14-15,core zone qtz,3,I,Cl,AJ32,45400.0,value,AK32,6300.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+32,Luu14-15,core zone qtz,3,I,K,AL32,8600.0,value,AM32,1100.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+32,Luu14-15,core zone qtz,3,I,Ca,AN32,<1400,upper limit,AO32,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+32,Luu14-15,core zone qtz,3,I,Ti,AP32,<19,upper limit,AQ32,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+32,Luu14-15,core zone qtz,3,I,Mn,AR32,890.0,value,AS32,120.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+32,Luu14-15,core zone qtz,3,I,Fe,AT32,5100.0,value,AU32,610.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+32,Luu14-15,core zone qtz,3,I,Cu,AV32,560.0,value,AW32,430.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+32,Luu14-15,core zone qtz,3,I,Zn,AX32,1200.0,value,AY32,130.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+32,Luu14-15,core zone qtz,3,I,Br,AZ32,<38,upper limit,BA32,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+32,Luu14-15,core zone qtz,3,I,Rb,BB32,210.0,value,BC32,16.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+32,Luu14-15,core zone qtz,3,I,Sr,BD32,2.4,value,BE32,0.86,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+32,Luu14-15,core zone qtz,3,I,Sn,BF32,210.0,value,BG32,14.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+32,Luu14-15,core zone qtz,3,I,I,BH32,<5.1,upper limit,BI32,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+32,Luu14-15,core zone qtz,3,I,Cs,BJ32,160.0,value,BK32,9.5,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+32,Luu14-15,core zone qtz,3,I,Ba,BL32,<3,upper limit,BM32,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+32,Luu14-15,core zone qtz,3,I,Tl,BN32,4.6,value,BO32,0.86,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+32,Luu14-15,core zone qtz,3,I,Pb,BP32,470.0,value,BQ32,92.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+33,Luu14-15,core zone qtz,4,IV,Li,V33,2100.0,value,W33,620.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+33,Luu14-15,core zone qtz,4,IV,Be,X33,<7.5,upper limit,Y33,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+33,Luu14-15,core zone qtz,4,IV,B,Z33,1400.0,value,AA33,330.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+33,Luu14-15,core zone qtz,4,IV,Na,AB33,169100.0,value,AC33,0.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+33,Luu14-15,core zone qtz,4,IV,Mg,AD33,35.0,value,AE33,47.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+33,Luu14-15,core zone qtz,4,IV,Al,AF33,200.0,value,AG33,130.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+33,Luu14-15,core zone qtz,4,IV,S,AH33,<1800,upper limit,AI33,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+33,Luu14-15,core zone qtz,4,IV,Cl,AJ33,445200.0,value,AK33,73000.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+33,Luu14-15,core zone qtz,4,IV,K,AL33,70000.0,value,AM33,16200.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+33,Luu14-15,core zone qtz,4,IV,Ca,AN33,17300.0,value,AO33,2600.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+33,Luu14-15,core zone qtz,4,IV,Ti,AP33,<41,upper limit,AQ33,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+33,Luu14-15,core zone qtz,4,IV,Mn,AR33,19600.0,value,AS33,4100.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+33,Luu14-15,core zone qtz,4,IV,Fe,AT33,89600.0,value,AU33,30200.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+33,Luu14-15,core zone qtz,4,IV,Cu,AV33,55.0,value,AW33,38.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+33,Luu14-15,core zone qtz,4,IV,Zn,AX33,15900.0,value,AY33,3300.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+33,Luu14-15,core zone qtz,4,IV,Br,AZ33,3700.0,value,BA33,1700.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+33,Luu14-15,core zone qtz,4,IV,Rb,BB33,1900.0,value,BC33,450.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+33,Luu14-15,core zone qtz,4,IV,Sr,BD33,85.0,value,BE33,27.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+33,Luu14-15,core zone qtz,4,IV,Sn,BF33,530.0,value,BG33,82.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+33,Luu14-15,core zone qtz,4,IV,I,BH33,360.0,value,BI33,110.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+33,Luu14-15,core zone qtz,4,IV,Cs,BJ33,1300.0,value,BK33,280.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+33,Luu14-15,core zone qtz,4,IV,Ba,BL33,160.0,value,BM33,77.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+33,Luu14-15,core zone qtz,4,IV,Tl,BN33,56.0,value,BO33,10.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+33,Luu14-15,core zone qtz,4,IV,Pb,BP33,10900.0,value,BQ33,3300.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+34,Qtz-4a,smoky qtz,1,II,Li,V34,50.0,value,W34,21.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+34,Qtz-4a,smoky qtz,1,II,Be,X34,1.3,value,Y34,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+34,Qtz-4a,smoky qtz,1,II,B,Z34,28.0,value,AA34,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+34,Qtz-4a,smoky qtz,1,II,Na,AB34,27900.0,value,AC34,1000.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+34,Qtz-4a,smoky qtz,1,II,Mg,AD34,410.0,value,AE34,670.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+34,Qtz-4a,smoky qtz,1,II,Al,AF34,13.0,value,AG34,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+34,Qtz-4a,smoky qtz,1,II,S,AH34,<36800,upper limit,AI34,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+34,Qtz-4a,smoky qtz,1,II,Cl,AJ34,63900.0,value,AK34,19700.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+34,Qtz-4a,smoky qtz,1,II,K,AL34,410.0,value,AM34,16.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+34,Qtz-4a,smoky qtz,1,II,Ca,AN34,5500.0,value,AO34,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+34,Qtz-4a,smoky qtz,1,II,Ti,AP34,3.7,value,AQ34,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+34,Qtz-4a,smoky qtz,1,II,Mn,AR34,<11,upper limit,AS34,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+34,Qtz-4a,smoky qtz,1,II,Fe,AT34,16.0,value,AU34,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+34,Qtz-4a,smoky qtz,1,II,Cu,AV34,<13,upper limit,AW34,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+34,Qtz-4a,smoky qtz,1,II,Zn,AX34,<17,upper limit,AY34,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+34,Qtz-4a,smoky qtz,1,II,Br,AZ34,<340,upper limit,BA34,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+34,Qtz-4a,smoky qtz,1,II,Rb,BB34,13.0,value,BC34,1.5,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+34,Qtz-4a,smoky qtz,1,II,Sr,BD34,86.0,value,BE34,20.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+34,Qtz-4a,smoky qtz,1,II,Sn,BF34,360.0,value,BG34,470.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+34,Qtz-4a,smoky qtz,1,II,I,BH34,<32,upper limit,BI34,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+34,Qtz-4a,smoky qtz,1,II,Cs,BJ34,13.0,value,BK34,1.9,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+34,Qtz-4a,smoky qtz,1,II,Ba,BL34,<1.6,upper limit,BM34,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+34,Qtz-4a,smoky qtz,1,II,Tl,BN34,<0.14,upper limit,BO34,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+34,Qtz-4a,smoky qtz,1,II,Pb,BP34,<0.28,upper limit,BQ34,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+35,Qtz-6-1,smoky qtz,1,III,Li,V35,490.0,value,W35,54.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+35,Qtz-6-1,smoky qtz,1,III,Be,X35,<0.3,upper limit,Y35,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+35,Qtz-6-1,smoky qtz,1,III,B,Z35,990.0,value,AA35,81.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+35,Qtz-6-1,smoky qtz,1,III,Na,AB35,5400.0,value,AC35,200.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+35,Qtz-6-1,smoky qtz,1,III,Mg,AD35,<5.9,upper limit,AE35,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+35,Qtz-6-1,smoky qtz,1,III,Al,AF35,36.0,value,AG35,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+35,Qtz-6-1,smoky qtz,1,III,S,AH35,1600.0,value,AI35,620.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+35,Qtz-6-1,smoky qtz,1,III,Cl,AJ35,6100.0,value,AK35,1100.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+35,Qtz-6-1,smoky qtz,1,III,K,AL35,830.0,value,AM35,87.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+35,Qtz-6-1,smoky qtz,1,III,Ca,AN35,160.0,value,AO35,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+35,Qtz-6-1,smoky qtz,1,III,Ti,AP35,<0.72,upper limit,AQ35,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+35,Qtz-6-1,smoky qtz,1,III,Mn,AR35,160.0,value,AS35,92.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+35,Qtz-6-1,smoky qtz,1,III,Fe,AT35,700.0,value,AU35,280.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+35,Qtz-6-1,smoky qtz,1,III,Cu,AV35,400.0,value,AW35,110.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+35,Qtz-6-1,smoky qtz,1,III,Zn,AX35,310.0,value,AY35,78.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+35,Qtz-6-1,smoky qtz,1,III,Br,AZ35,49.0,value,BA35,21.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+35,Qtz-6-1,smoky qtz,1,III,Rb,BB35,14.0,value,BC35,3.2,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+35,Qtz-6-1,smoky qtz,1,III,Sr,BD35,0.66,value,BE35,0.09,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+35,Qtz-6-1,smoky qtz,1,III,Sn,BF35,12.0,value,BG35,4.4,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+35,Qtz-6-1,smoky qtz,1,III,I,BH35,9.8,value,BI35,3.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+35,Qtz-6-1,smoky qtz,1,III,Cs,BJ35,5.7,value,BK35,1.3,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+35,Qtz-6-1,smoky qtz,1,III,Ba,BL35,2.0,value,BM35,0.3,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+35,Qtz-6-1,smoky qtz,1,III,Tl,BN35,1.1,value,BO35,0.68,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+35,Qtz-6-1,smoky qtz,1,III,Pb,BP35,200.0,value,BQ35,85.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+36,Qtz-6-2,smoky qtz,1,III,Li,V36,1300.0,value,W36,260.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+36,Qtz-6-2,smoky qtz,1,III,Be,X36,1.4,value,Y36,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+36,Qtz-6-2,smoky qtz,1,III,B,Z36,1500.0,value,AA36,350.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+36,Qtz-6-2,smoky qtz,1,III,Na,AB36,14000.0,value,AC36,700.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+36,Qtz-6-2,smoky qtz,1,III,Mg,AD36,170.0,value,AE36,140.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+36,Qtz-6-2,smoky qtz,1,III,Al,AF36,72.0,value,AG36,46.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+36,Qtz-6-2,smoky qtz,1,III,S,AH36,1600.0,value,AI36,580.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+36,Qtz-6-2,smoky qtz,1,III,Cl,AJ36,22600.0,value,AK36,5900.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+36,Qtz-6-2,smoky qtz,1,III,K,AL36,4500.0,value,AM36,950.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+36,Qtz-6-2,smoky qtz,1,III,Ca,AN36,720.0,value,AO36,350.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+36,Qtz-6-2,smoky qtz,1,III,Ti,AP36,3.2,value,AQ36,0.78,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+36,Qtz-6-2,smoky qtz,1,III,Mn,AR36,540.0,value,AS36,220.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+36,Qtz-6-2,smoky qtz,1,III,Fe,AT36,2300.0,value,AU36,850.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+36,Qtz-6-2,smoky qtz,1,III,Cu,AV36,190.0,value,AW36,280.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+36,Qtz-6-2,smoky qtz,1,III,Zn,AX36,750.0,value,AY36,240.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+36,Qtz-6-2,smoky qtz,1,III,Br,AZ36,26.0,value,BA36,16.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+36,Qtz-6-2,smoky qtz,1,III,Rb,BB36,110.0,value,BC36,23.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+36,Qtz-6-2,smoky qtz,1,III,Sr,BD36,0.79,value,BE36,0.34,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+36,Qtz-6-2,smoky qtz,1,III,Sn,BF36,89.0,value,BG36,19.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+36,Qtz-6-2,smoky qtz,1,III,I,BH36,6.2,value,BI36,3.1,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+36,Qtz-6-2,smoky qtz,1,III,Cs,BJ36,63.0,value,BK36,17.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+36,Qtz-6-2,smoky qtz,1,III,Ba,BL36,2.6,value,BM36,0.55,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+36,Qtz-6-2,smoky qtz,1,III,Tl,BN36,2.3,value,BO36,0.78,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+36,Qtz-6-2,smoky qtz,1,III,Pb,BP36,380.0,value,BQ36,120.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+37,R-009-8,core zone qtz,1,IV,Li,V37,8500.0,value,W37,1500.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+37,R-009-8,core zone qtz,1,IV,Be,X37,<2,upper limit,Y37,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+37,R-009-8,core zone qtz,1,IV,B,Z37,2500.0,value,AA37,730.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+37,R-009-8,core zone qtz,1,IV,Na,AB37,134200.0,value,AC37,0.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+37,R-009-8,core zone qtz,1,IV,Mg,AD37,8.3,value,AE37,2.5,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+37,R-009-8,core zone qtz,1,IV,Al,AF37,<210,upper limit,AG37,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+37,R-009-8,core zone qtz,1,IV,S,AH37,<8900,upper limit,AI37,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+37,R-009-8,core zone qtz,1,IV,Cl,AJ37,349900.0,value,AK37,55600.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+37,R-009-8,core zone qtz,1,IV,K,AL37,41100.0,value,AM37,17900.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+37,R-009-8,core zone qtz,1,IV,Ca,AN37,8700.0,value,AO37,1900.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+37,R-009-8,core zone qtz,1,IV,Ti,AP37,<54,upper limit,AQ37,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+37,R-009-8,core zone qtz,1,IV,Mn,AR37,11500.0,value,AS37,1300.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+37,R-009-8,core zone qtz,1,IV,Fe,AT37,72300.0,value,AU37,17300.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+37,R-009-8,core zone qtz,1,IV,Cu,AV37,<12,upper limit,AW37,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+37,R-009-8,core zone qtz,1,IV,Zn,AX37,9900.0,value,AY37,1500.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+37,R-009-8,core zone qtz,1,IV,Br,AZ37,2500.0,value,BA37,1300.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+37,R-009-8,core zone qtz,1,IV,Rb,BB37,1100.0,value,BC37,310.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+37,R-009-8,core zone qtz,1,IV,Sr,BD37,130.0,value,BE37,210.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+37,R-009-8,core zone qtz,1,IV,Sn,BF37,350.0,value,BG37,220.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+37,R-009-8,core zone qtz,1,IV,I,BH37,360.0,value,BI37,56.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+37,R-009-8,core zone qtz,1,IV,Cs,BJ37,2000.0,value,BK37,3000.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+37,R-009-8,core zone qtz,1,IV,Ba,BL37,120.0,value,BM37,23.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+37,R-009-8,core zone qtz,1,IV,Tl,BN37,27.0,value,BO37,1.8,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+37,R-009-8,core zone qtz,1,IV,Pb,BP37,6300.0,value,BQ37,980.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+38,R-009-8,core zone qtz,2,III,Li,V38,770.0,value,W38,160.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+38,R-009-8,core zone qtz,2,III,Be,X38,<0.46,upper limit,Y38,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+38,R-009-8,core zone qtz,2,III,B,Z38,1600.0,value,AA38,420.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+38,R-009-8,core zone qtz,2,III,Na,AB38,5900.0,value,AC38,560.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+38,R-009-8,core zone qtz,2,III,Mg,AD38,100.0,value,AE38,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+38,R-009-8,core zone qtz,2,III,Al,AF38,<150,upper limit,AG38,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+38,R-009-8,core zone qtz,2,III,S,AH38,3100.0,value,AI38,1600.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+38,R-009-8,core zone qtz,2,III,Cl,AJ38,8300.0,value,AK38,2800.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+38,R-009-8,core zone qtz,2,III,K,AL38,1400.0,value,AM38,200.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+38,R-009-8,core zone qtz,2,III,Ca,AN38,<380,upper limit,AO38,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+38,R-009-8,core zone qtz,2,III,Ti,AP38,<3.3,upper limit,AQ38,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+38,R-009-8,core zone qtz,2,III,Mn,AR38,120.0,value,AS38,18.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+38,R-009-8,core zone qtz,2,III,Fe,AT38,670.0,value,AU38,160.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+38,R-009-8,core zone qtz,2,III,Cu,AV38,710.0,value,AW38,210.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+38,R-009-8,core zone qtz,2,III,Zn,AX38,220.0,value,AY38,54.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+38,R-009-8,core zone qtz,2,III,Br,AZ38,87.0,value,BA38,63.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+38,R-009-8,core zone qtz,2,III,Rb,BB38,37.0,value,BC38,7.4,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+38,R-009-8,core zone qtz,2,III,Sr,BD38,<0.33,upper limit,BE38,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+38,R-009-8,core zone qtz,2,III,Sn,BF38,32.0,value,BG38,6.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+38,R-009-8,core zone qtz,2,III,I,BH38,24.0,value,BI38,18.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+38,R-009-8,core zone qtz,2,III,Cs,BJ38,24.0,value,BK38,4.8,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+38,R-009-8,core zone qtz,2,III,Ba,BL38,<0.14,upper limit,BM38,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+38,R-009-8,core zone qtz,2,III,Tl,BN38,1.9,value,BO38,0.5,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+38,R-009-8,core zone qtz,2,III,Pb,BP38,150.0,value,BQ38,20.0,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+39,Brl-1,gem beryl,1,U,Li,V39,,blank,W39,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+39,Brl-1,gem beryl,1,U,Be,X39,,blank,Y39,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+39,Brl-1,gem beryl,1,U,B,Z39,,blank,AA39,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+39,Brl-1,gem beryl,1,U,Na,AB39,,blank,AC39,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+39,Brl-1,gem beryl,1,U,Mg,AD39,,blank,AE39,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+39,Brl-1,gem beryl,1,U,Al,AF39,,blank,AG39,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+39,Brl-1,gem beryl,1,U,S,AH39,,blank,AI39,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+39,Brl-1,gem beryl,1,U,Cl,AJ39,,blank,AK39,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+39,Brl-1,gem beryl,1,U,K,AL39,,blank,AM39,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+39,Brl-1,gem beryl,1,U,Ca,AN39,,blank,AO39,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+39,Brl-1,gem beryl,1,U,Ti,AP39,,blank,AQ39,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+39,Brl-1,gem beryl,1,U,Mn,AR39,,blank,AS39,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+39,Brl-1,gem beryl,1,U,Fe,AT39,,blank,AU39,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+39,Brl-1,gem beryl,1,U,Cu,AV39,,blank,AW39,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+39,Brl-1,gem beryl,1,U,Zn,AX39,,blank,AY39,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+39,Brl-1,gem beryl,1,U,Br,AZ39,,blank,BA39,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+39,Brl-1,gem beryl,1,U,Rb,BB39,,blank,BC39,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+39,Brl-1,gem beryl,1,U,Sr,BD39,,blank,BE39,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+39,Brl-1,gem beryl,1,U,Sn,BF39,,blank,BG39,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+39,Brl-1,gem beryl,1,U,I,BH39,,blank,BI39,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+39,Brl-1,gem beryl,1,U,Cs,BJ39,,blank,BK39,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+39,Brl-1,gem beryl,1,U,Ba,BL39,,blank,BM39,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+39,Brl-1,gem beryl,1,U,Tl,BN39,,blank,BO39,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+39,Brl-1,gem beryl,1,U,Pb,BP39,,blank,BQ39,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+40,Brl-1,gem beryl,2,U,Li,V40,,blank,W40,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+40,Brl-1,gem beryl,2,U,Be,X40,,blank,Y40,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+40,Brl-1,gem beryl,2,U,B,Z40,,blank,AA40,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+40,Brl-1,gem beryl,2,U,Na,AB40,,blank,AC40,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+40,Brl-1,gem beryl,2,U,Mg,AD40,,blank,AE40,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+40,Brl-1,gem beryl,2,U,Al,AF40,,blank,AG40,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+40,Brl-1,gem beryl,2,U,S,AH40,,blank,AI40,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+40,Brl-1,gem beryl,2,U,Cl,AJ40,,blank,AK40,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+40,Brl-1,gem beryl,2,U,K,AL40,,blank,AM40,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+40,Brl-1,gem beryl,2,U,Ca,AN40,,blank,AO40,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+40,Brl-1,gem beryl,2,U,Ti,AP40,,blank,AQ40,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+40,Brl-1,gem beryl,2,U,Mn,AR40,,blank,AS40,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+40,Brl-1,gem beryl,2,U,Fe,AT40,,blank,AU40,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+40,Brl-1,gem beryl,2,U,Cu,AV40,,blank,AW40,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+40,Brl-1,gem beryl,2,U,Zn,AX40,,blank,AY40,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+40,Brl-1,gem beryl,2,U,Br,AZ40,,blank,BA40,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+40,Brl-1,gem beryl,2,U,Rb,BB40,,blank,BC40,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+40,Brl-1,gem beryl,2,U,Sr,BD40,,blank,BE40,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+40,Brl-1,gem beryl,2,U,Sn,BF40,,blank,BG40,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+40,Brl-1,gem beryl,2,U,I,BH40,,blank,BI40,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+40,Brl-1,gem beryl,2,U,Cs,BJ40,,blank,BK40,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+40,Brl-1,gem beryl,2,U,Ba,BL40,,blank,BM40,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+40,Brl-1,gem beryl,2,U,Tl,BN40,,blank,BO40,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+40,Brl-1,gem beryl,2,U,Pb,BP40,,blank,BQ40,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+41,Brl-2,gem beryl,1,U,Li,V41,,blank,W41,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+41,Brl-2,gem beryl,1,U,Be,X41,,blank,Y41,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+41,Brl-2,gem beryl,1,U,B,Z41,,blank,AA41,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+41,Brl-2,gem beryl,1,U,Na,AB41,,blank,AC41,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+41,Brl-2,gem beryl,1,U,Mg,AD41,,blank,AE41,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+41,Brl-2,gem beryl,1,U,Al,AF41,,blank,AG41,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+41,Brl-2,gem beryl,1,U,S,AH41,,blank,AI41,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+41,Brl-2,gem beryl,1,U,Cl,AJ41,,blank,AK41,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+41,Brl-2,gem beryl,1,U,K,AL41,,blank,AM41,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+41,Brl-2,gem beryl,1,U,Ca,AN41,,blank,AO41,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+41,Brl-2,gem beryl,1,U,Ti,AP41,,blank,AQ41,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+41,Brl-2,gem beryl,1,U,Mn,AR41,,blank,AS41,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+41,Brl-2,gem beryl,1,U,Fe,AT41,,blank,AU41,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+41,Brl-2,gem beryl,1,U,Cu,AV41,,blank,AW41,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+41,Brl-2,gem beryl,1,U,Zn,AX41,,blank,AY41,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+41,Brl-2,gem beryl,1,U,Br,AZ41,,blank,BA41,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+41,Brl-2,gem beryl,1,U,Rb,BB41,,blank,BC41,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+41,Brl-2,gem beryl,1,U,Sr,BD41,,blank,BE41,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+41,Brl-2,gem beryl,1,U,Sn,BF41,,blank,BG41,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+41,Brl-2,gem beryl,1,U,I,BH41,,blank,BI41,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+41,Brl-2,gem beryl,1,U,Cs,BJ41,,blank,BK41,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+41,Brl-2,gem beryl,1,U,Ba,BL41,,blank,BM41,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+41,Brl-2,gem beryl,1,U,Tl,BN41,,blank,BO41,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+41,Brl-2,gem beryl,1,U,Pb,BP41,,blank,BQ41,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+42,Brl-2,gem beryl,2,U,Li,V42,,blank,W42,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+42,Brl-2,gem beryl,2,U,Be,X42,,blank,Y42,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+42,Brl-2,gem beryl,2,U,B,Z42,,blank,AA42,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+42,Brl-2,gem beryl,2,U,Na,AB42,,blank,AC42,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+42,Brl-2,gem beryl,2,U,Mg,AD42,,blank,AE42,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+42,Brl-2,gem beryl,2,U,Al,AF42,,blank,AG42,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+42,Brl-2,gem beryl,2,U,S,AH42,,blank,AI42,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+42,Brl-2,gem beryl,2,U,Cl,AJ42,,blank,AK42,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+42,Brl-2,gem beryl,2,U,K,AL42,,blank,AM42,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+42,Brl-2,gem beryl,2,U,Ca,AN42,,blank,AO42,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+42,Brl-2,gem beryl,2,U,Ti,AP42,,blank,AQ42,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+42,Brl-2,gem beryl,2,U,Mn,AR42,,blank,AS42,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+42,Brl-2,gem beryl,2,U,Fe,AT42,,blank,AU42,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+42,Brl-2,gem beryl,2,U,Cu,AV42,,blank,AW42,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+42,Brl-2,gem beryl,2,U,Zn,AX42,,blank,AY42,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+42,Brl-2,gem beryl,2,U,Br,AZ42,,blank,BA42,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+42,Brl-2,gem beryl,2,U,Rb,BB42,,blank,BC42,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+42,Brl-2,gem beryl,2,U,Sr,BD42,,blank,BE42,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+42,Brl-2,gem beryl,2,U,Sn,BF42,,blank,BG42,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+42,Brl-2,gem beryl,2,U,I,BH42,,blank,BI42,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+42,Brl-2,gem beryl,2,U,Cs,BJ42,,blank,BK42,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+42,Brl-2,gem beryl,2,U,Ba,BL42,,blank,BM42,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+42,Brl-2,gem beryl,2,U,Tl,BN42,,blank,BO42,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1
+42,Brl-2,gem beryl,2,U,Pb,BP42,,blank,BQ42,,µg/g,LA-ICP-MS,10.17632/cg3nsh79b3.1

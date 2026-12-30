@@ -903,3 +903,9 @@ __pycache__/
 !/source/occurrences/agder.py
 !/source/occurrences/agder.js
 !/source/occurrences/check_agder.cjs
+!/Vugg-Suomi*.csv
+!/Vugg-Suomi*.json
+!/Vugg-Suomi.md
+!/source/occurrences/suomi.py
+!/source/occurrences/suomi.js
+!/source/occurrences/check_suomi.cjs

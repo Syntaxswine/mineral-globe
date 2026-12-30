@@ -1,0 +1,10 @@
+﻿id,topic,file,page,locator,record,basis,limit,doi
+1,Beryl,beryl.pdf,3,p. 32 · Fig. 3 and text,Common beryl in the intermediate zone precedes gem beryl in cavities. Etching affected gem crystals.,Published local sequence,The older pit dimensions cannot position a later sample.,
+2,Mine visit,beryl04.pdf,61,pp. 256–258,The account places the Karelia Beryl working on Kännätsalo in Lake Kivijärvi.,May 2004 visit,This establishes the locality only.,
+3,Core to pocket,doi.json,,Abstract · I,Intermediate salinity at the transition between core quartz and cavity growth.,Authors’ timing,All three type I means come from Luu14-15.,10.1016/j.lithos.2020.105852
+4,Pocket growth,doi.json,,Abstract · II,Smoky quartz and gem beryl record an intermediate-salinity population.,Authors’ grouping,Four gem beryl rows have no T-column classification. Kept separate.,10.1016/j.lithos.2020.105852
+5,Late populations,doi.json,,Abstract · III and IV,Late carbonic and halite-bearing fluids sometimes share trails in smoky quartz.,Published texture,B37 instead labels core zone quartz. Preserve the host and seek a trail photograph.,10.1016/j.lithos.2020.105852
+6,Phase separation,doi.json,,Abstract · interpretation,The authors infer separation of a type I fluid into types III and IV.,Genetic interpretation,Same-specimen contrasts alone establish neither co-trapping nor a mass balance.,10.1016/j.lithos.2020.105852
+7,Pocket conditions,doi.json,,Abstract · isochores,Estimated 380 ± 80 °C and 1.2 ± 0.7 kbar from beryl and fluid constraints.,Derived P–T,This estimate applies to pockets. Homogenization temperatures and the Shigar opening state have different meanings.,10.1016/j.lithos.2020.105852
+8,Archive test,doi.json,,Sampling section,"Open pit, R-009 and R-011 cores and company material contributed to the study.",Source context,No assignment of unlabelled specimens to individual holes.,10.1016/j.lithos.2020.105852
+9,Location check,quartz.pdf,1,p. 87,Loose crystals from road works at Luotoistenkylä.,Independent comparison,Original bedrock uncertain. Do not assign these fluids to Kännätsalo.,

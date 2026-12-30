@@ -52,6 +52,7 @@ for(const row of all.filtered){
   if(!places.has(row.l))places.set(row.l,[]);
   places.get(row.l).push(row);
 }
+const selections=[]
 const results=[],audit=[],edgesOut=[],rawEdges=[],amendments=[];
 // Each trial changes a single record in an already selected window. Never
 // feed it to the ranking or silently alter a catalogue or a mineral ID.
@@ -117,6 +118,7 @@ for(const [i,r] of selected.entries()){
   const pairs=match(candidates.filter(e=>e.exact)),loose=match(candidates),full=match(filed);
   for(const {p,q,km} of filed)rawEdges.push([tag,source,p.code,q.code,round(km),p.raw.size,p.raw.hash]);
   for(const [method,list] of [['exact',pairs],['relaxed',loose],['original',full]]){
+    selections.push({tag,source,method,list,edges:method==='original'?filed:method==='exact'?candidates.filter(e=>e.exact):candidates})
     assert.equal(new Set(list.map(e=>e.p.id)).size,list.length);
     assert.equal(new Set(list.map(e=>e.q.id)).size,list.length);
     for(const {p,q,km,shared} of list)edgesOut.push([tag,method,source,p.code,p.row,q.code,q.row,
@@ -205,4 +207,40 @@ emit('Vugg-Overprint-trials.csv',csv(('candidate mineral med_code action reason 
 emit('Vugg-Overprint-original.csv',csv(('candidate source listed_code unlisted_code km remaining_terms remaining_sha256').split(' '),rawEdges));
 emit('Vugg-Overprint-pairs.csv',csv(('candidate match source listed_code listed_row unlisted_code unlisted_row km shared listed_core unlisted_core warning').split(' '),edgesOut));
 emit('source/occurrences/mineral-layers/screen.json',JSON.stringify(results)+'\n');
+// Recheck the fixed 5 km selections and then allow alternative matches.
+// Positions are global catalogue IDs. The same two places can swap roles across targets.
+function rerun(){
+ const rows=[]
+ for(const method of ['original','exact','relaxed']){
+  const lists=selections.filter(r=>r.method===method)
+  assert.equal(lists.length,54)
+  function users(key){
+   const by=new Map()
+   for(const t of lists)for(const {p,q} of t[key])for(const id of [p.id,q.id]){
+    if(!by.has(id))by.set(id,new Set())
+    by.get(id).add(t.tag)
+   }
+   return by
+  }
+  const chosen=users('list'),possible=users('edges')
+  const pair=e=>e.p.code+'/'+e.q.code
+  const shared=by=>({p,q})=>by.get(p.id).size===1&&by.get(q.id).size===1
+  for(const t of lists){
+   const other=e=>[e.p.id,e.q.id].every(i=>!chosen.has(i)||[...chosen.get(i)].every(k=>k===t.tag))
+   const fixed=t.list.filter(shared(chosen))
+   const rematch=match(t.edges.filter(other))
+   const unique=match(t.edges.filter(shared(possible)))
+   assert.ok(unique.length<=rematch.length&&rematch.length>=fixed.length&&rematch.length<=t.list.length)
+   rows.push([t.tag,method,t.source,t.edges.length,t.list.length,fixed.length,rematch.length,unique.length,
+    ...[t.list,fixed,rematch,unique].map(v=>v.map(pair).join('|'))])
+  }
+  const group=rows.filter(r=>r[1]===method)
+  console.log(method,'cases/pairs · selected, retained, rematched, exclusive',...[4,5,6,7].map(i=>group.filter(r=>r[i]).length+'/'+group.reduce((s,r)=>s+r[i],0)))
+ }
+ const name='Vugg-Overprint-rematch.csv'
+ const body=csv('candidate rule source eligible_edges selected retained rematched exclusive selected_ids retained_ids rematched_ids exclusive_ids'.split(' '),rows)
+ if(process.argv.includes('--write-rematch'))fs.writeFileSync(path.join(root,name),body)
+ else emit(name,body)
+}
+rerun()
 console.log('Replayed',results.length,'fits,',audit.length,'record checks,',edgesOut.length,'matched rows across three trials');

@@ -1,0 +1,5 @@
+﻿id,stage,phase,tm_co2_C,tm_ice_C,tm_clathrate_C,th_C,into,salt_wt,co2_pct,f,th_co2_C,d_co2,density,source,locator
+1,P,H₂O–CO₂,−54.0 to −56.4,,8 to 9.3,343–372,V/L,1.8–4.1,8–23,0.4–0.7,21–23 (V),0.20,0.52–0.76,quartz.pdf,p. 91 · Table 1 · column 1
+2,PS,H₂O–CO₂,−56.2 to −56.5,,7 to 7.3,221–236,V,5.3–5.9,60.5–100,0.0–0.1,15–16 (V),0.17,0.17–0.25,quartz.pdf,p. 91 · Table 1 · column 2
+3,PS,H₂O,,−2.6 to −3.3,,214–251,L,3.6–5.2,,0.9,,,0.84–0.86,quartz.pdf,p. 91 · Table 1 · column 3
+4,S,H₂O ± CO₂,,−2.3 to −3.2,,160–174,L,3.5–5.0,?,0.9–0.95,,,0.93–0.95,quartz.pdf,p. 91 · Table 1 · column 4

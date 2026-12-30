@@ -141,7 +141,7 @@ def leads():
 
 def nearest(rows,studies,table):
     geod=Geod(ellps='WGS84')
-    original=[r for r in rows if r[3]=='Finland' and not r[7].startswith(('GTK-','NODD-'))]
+    original=[r for r in rows if r[3]=='Finland' and not r[7].startswith(('GTK-','NODD-','SYK-'))]  # NOTTO has its own distance table in suomi.py
     assert len(original)==87
     pairs=[]
     for r in original:

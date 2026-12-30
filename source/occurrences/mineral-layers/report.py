@@ -12,7 +12,7 @@ def write(name,b):
     else:assert name.read_bytes()==b,name
 if '--write' not in sys.argv:
     receipts={p.name:hashlib.sha256(p.read_bytes()).hexdigest() for p in sorted(root.glob('Vugg-Overprint-*.csv'))}
-    assert len(receipts)==9 and receipts==json.loads((root/'provenance.json').read_bytes())['overprint_audits']
+    assert len(receipts)==10 and receipts==json.loads((root/'provenance.json').read_bytes())['overprint_audits']
 fits=load('screen.json')
 districts=load('districts.json')
 assert len(fits)==54 and len(districts)==36
@@ -116,3 +116,74 @@ pack=dict(edition=json.loads((root/'provenance.json').read_bytes())['payload_sha
           guides=guides,iveland=norway,alaska={code:[a['ardf_id'],a['pdf_page'],a['ore_field'],a['interpretation'],a['source']]for code,a in paths.items()})
 write(here/'fieldnotes.json',(json.dumps(pack,ensure_ascii=False,separators=(',',':'))+'\n').encode())
 print('Checked 54 candidates, 36 windows, 20 original edges, seven disjoint within-case pairs, 51 USGS readings, 13 Norwegian references and four sensitivity tests.')
+
+# Reconstruct the bipartite graphs from public CSVs. Certify each maximum with
+# a vertex cover of the same size, independently of the JS matching traversal.
+def verify_rematch():
+    from collections import defaultdict
+    from math import radians, sin, cos, asin, sqrt, atan2, dist
+    def project(center, point):
+        x,y=map(radians,center)
+        a,b=map(radians,point)
+        d=a-x
+        arc=2*asin(sqrt(sin((b-y)/2)**2+cos(y)*cos(b)*sin(d/2)**2))
+        az=atan2(sin(d)*cos(b),cos(y)*sin(b)-sin(y)*cos(b)*cos(d))
+        return 6371.0088*arc*sin(az),6371.0088*arc*cos(az)
+    def certificate(edges,pairs):
+        left,right=zip(*pairs)if pairs else ((),())
+        assert len(set(left))==len(set(right))==len(pairs)
+        assert pairs<=edges and not set(left)&set(right)
+        # Alternating paths from every unmatched left-side vertex.
+        a={i for i,j in edges}-set(left)
+        b=set()
+        while True:
+            prev=len(a)
+            b.update(j for i,j in edges if i in a)
+            a.update(i for i,j in pairs if j in b)
+            if len(a)==prev:break
+        cover=({i for i,j in edges}-a)|b
+        assert len(cover)==len(pairs)and all(i in cover or j in cover for i,j in edges)
+    cases={r['tag']:(float(r['lon']),float(r['lat'])) for r in read('cases')}
+    ctx={(r['candidate'],r['code']):r['remaining_sha256'] for r in read('context')}
+    by=defaultdict(dict)
+    for r in read('records'):
+        tag,c=r['candidate'],r['code']
+        xy=project(cases[tag],(float(r['longitude']),float(r['latitude'])))
+        terms=set(filter(None,r['strict_mapped_list'].split('|')))
+        by[tag][c]=(r['position'],r['evidence'],terms,xy,ctx[tag,c])
+    audit=read('rematch')
+    assert len(audit)==162 and sum(map(len,by.values()))==2851
+    for rule in ('original','exact','relaxed'):
+        graphs={};used=defaultdict(set);possible=defaultdict(set)
+        for t in audit:
+            if t['rule']!=rule:continue
+            tag=t['candidate'];v=by[tag];edges={}
+            for i,(p,flag,x,point,h)in v.items():
+                if flag!='listed':continue
+                for j,(q,role,y,other,g)in v.items():
+                    if role!='unlisted' or dist(point,other)>5:continue
+                    n=len(x&y)
+                    if n<2 or 3*n<2*len(x|y):continue
+                    if rule!='relaxed' and x!=y:continue
+                    if rule=='original' and g!=h:continue
+                    edges[i+'/'+j]=(p,q)
+                    for pos in (p,q):possible[pos].add(tag)
+            assert len(edges)==int(t['eligible_edges'])
+            picks={}
+            for name in ('selected','retained','rematched','exclusive'):
+                pairs={edges[k]for k in t[name+'_ids'].split('|')if k}
+                assert len(pairs)==int(t[name])
+                picks[name]=pairs
+            for p,q in picks['selected']:
+                for pos in (p,q):used[pos].add(tag)
+            graphs[tag]=(set(edges.values()),picks)
+        assert graphs.keys()==cases.keys()
+        for tag,(edges,picks) in graphs.items():
+            def keep(pairs,users):
+                return {(i,j)for i,j in pairs if (users[i]|users[j])<={tag}}
+            assert keep(picks['selected'],used)==picks['retained']
+            certificate(edges,picks['selected'])
+            certificate(keep(edges,used),picks['rematched'])
+            certificate(keep(edges,possible),picks['exclusive'])
+    print('Verified 486 maximum matchings against equal-size covers and 162 fixed exclusions.')
+if '--write'not in sys.argv:verify_rematch()

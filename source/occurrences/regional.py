@@ -261,6 +261,8 @@ def generate():
     austrian.register(put,links)
     import wit
     wit.register(put,links)
+    import suomi
+    suomi.register(put,links)
     import agder
     agder.register(put,links)
     import knipan
