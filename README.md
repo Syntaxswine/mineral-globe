@@ -6,6 +6,8 @@
 
 [**What puts the sulfides second at Salau?**](https://syntaxswine.github.io/mineral-globe/#mineral-layers/overprint/Salau) Switch between two fragment–cement relationships, then inspect six provisional fluid readings. [Explore the eight galleries at Llorts](https://syntaxswine.github.io/mineral-globe/#mine/ADR-2907) or [review the Pyrenean surveys and the Bukuka archive check](Vugg-Pyrenees.md).
 
+[**Where does a quarry actually begin?**](https://syntaxswine.github.io/mineral-globe/#registers/moldova/plan/10) Compare the Slobodca plan with 49 survey points. [Explore 711 Moldovan locality cards](https://syntaxswine.github.io/mineral-globe/#registers/moldova/map) or [test one unusual potassium result](https://syntaxswine.github.io/mineral-globe/#registers/moldova/units/GK07). [The evidence trail](Vugg-Moldova.md) explains the 154 additions, three location holds and a gypsum overprint.
+
 [**One coordinate, two mines?**](https://syntaxswine.github.io/mineral-globe/#registers/armenia/pairs) Compare Armenian passports for gold and coal, [inspect a 1:500 basalt quarry plan](https://syntaxswine.github.io/mineral-globe/#registers/armenia/bounds) or [read the 1981 inclusion figure](https://syntaxswine.github.io/mineral-globe/#registers/armenia/chart/A03). [The investigation](Vugg-Armenia.md) traces 12 additions to the public census and explains why the other references remain leads.
 
 [**Compare 24,554 Irish pit and quarry references**](https://syntaxswine.github.io/mineral-globe/#registers/ireland) or [review 38 satellite gaps](https://syntaxswine.github.io/mineral-globe/#registers/ireland/gaps). At Navan, [recalculate the published means](https://syntaxswine.github.io/mineral-globe/#registers/ireland/means) from the individual inclusion rows or [match 112 plotted symbols to 105 distinct rows](https://syntaxswine.github.io/mineral-globe/#registers/ireland/plots/106). [Source and uncertainty notes](Vugg-Irish.md).
@@ -518,7 +520,7 @@ Open **Check precursor broths** and pick a scenario. Every initial field has a f
 
 ## Coverage
 
-The public snapshot includes **587,751 mine and quarry records**, of which **406,595** carry an identified geographic label other than United States, including separately listed territories. One has no country. Survey coverage is uneven. Records can overlap across inventories. An abandoned or historic working may lack evidence of production. Blank commodities and dates remain unknown.
+The public snapshot includes **587,905 mine and quarry records**, of which **406,749** carry an identified geographic label other than United States, including separately listed territories. One has no country. Survey coverage is uneven. Records can overlap across inventories. An abandoned or historic working may lack evidence of production. Blank commodities and dates remain unknown.
 
 There are **280 reviewed growth observations across 134 mineral pairs and 52 records**. Each arrow has a local scope. A plus sign leaves the order unresolved. Some claims share a source passage. The 529 growth links include 245 rows with an identifiable host stage. Trapping can occur after host growth. No simulator recipes were changed.
 

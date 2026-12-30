@@ -2,6 +2,8 @@
 
 [Browse the field stops](https://syntaxswine.github.io/mineral-globe/#frontiers) · [57 decisions](Vugg-Frontier.csv) · [36 sample and assay entries](Vugg-Frontier-samples.csv) · [Source files, bytes and SHA-256](Vugg-regional-sources.csv)
 
+[Check the Zbudza brine units](https://syntaxswine.github.io/mineral-globe/#registers/moldova/units/GK07). Eighteen sample groups recur in two compilations. [Compare 54 ion values](Vugg-Moldova.md) and test a possible discrepancy at Ep-2 without changing the original results.
+
 Thirty-four extraction references add nine inventory labels. They include parts of large workings, grouped pits and historical salt pans. Do not translate these into 34 unique operators, present-day production, or national completeness. Twenty-three references stay off the extraction map. Their candidate coordinates, where known, are separate from the empty map fields.
 
 ## Gambia

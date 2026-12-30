@@ -1,5 +1,7 @@
 # What connects a specimen to a working?
 
+[Check three copies of the Bukuka paper](https://syntaxswine.github.io/mineral-globe/#registers/moldova/bukuka). [Page by page](Vugg-Moldova-bukuka.csv), the journal and repository copies agree with the archived text and rendered pages. No additional sample label connects Buk-4 with pit 18.
+
 [Compare mine waters from six deposits](https://syntaxswine.github.io/mineral-globe/#registers/ireland/water). Chechel’s Bukuka ranges describe environmental waters and give no numbered pit or fluid-inclusion provenance. [Source notes](Vugg-Irish.md).
 
 [Compare 26 Raman rows across three ore generations](https://syntaxswine.github.io/mineral-globe/#registers/chita/lugokan) or [check the new Bukuka specimen references](Vugg-Straits.md). Buk-4 still lacks a pit assignment.

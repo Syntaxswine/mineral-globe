@@ -4,6 +4,10 @@
 
 A later event can cut, dissolve or replace an earlier mineral assemblage. Two lists that differ by a single name can suggest where to look. To show which came first, look for a crosscutting vein, a replacement texture, an overgrowth or an independently dated generation. **None of the 54 alignments currently establishes the extent of an overprint.** Two of the most informative examples come from places where a catalogue left something out.
 
+## Zolushka · which calcite came later?
+
+[Follow the gypsum crystals](https://syntaxswine.github.io/mineral-globe/#registers/moldova/cave). [Andrejczuk (2007), PDF p. 57](https://imwerden.de/pdf/andrejchuk_peshhera_zolushka_2007.pdf#page=57) describes gypsum in fine calcite with signs of subsequent dissolution and replacement by calcite grains. The replacement texture orders the minerals in that spot. It leaves the age of the surrounding calcite open. [Compare the specimens and later waters](Vugg-Moldova.md). This external example does not change the original 54 cases.
+
 ## Zod · a later fluid inside earlier quartz
 
 [Compare the secondary trails with the productive quartz](https://syntaxswine.github.io/mineral-globe/#registers/armenia/fluids/6). In the [1981 study](https://arar.sci.am/Content/118168/file_0.pdf#page=5), lines of secondary inclusions in productive quartz homogenise at 120–140 °C. The productive group gives 300–340 °C. The authors’ description of the trails supplies the relative timing. Two bars with the same sample label alone could not do that. This external comparison leaves the 54 original candidates unchanged. [Inspect the figure and uncertainties](Vugg-Armenia.md).

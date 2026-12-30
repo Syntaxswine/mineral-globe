@@ -1,0 +1,885 @@
+﻿id,geonames,settlement,region,district_match,lon,lat,km,url
+1,618664,Abaclia,,0,28.94221,46.36016,0.763,https://www.geonames.org/618664
+2,618629,Avdarma,Gagauzia,0,28.83814,46.25158,0.28,https://www.geonames.org/618629
+3,617746,Albota de Jos,Taraclia,1,28.48573,45.94228,0.21,https://www.geonames.org/617746
+4,617130,Albota de Sus,Taraclia,1,28.47545,45.96996,0.313,https://www.geonames.org/617130
+5,618653,Alexăndreni,Raionul Edineţ,0,27.26159,48.14845,72.763,https://www.geonames.org/618653
+5,618655,Alexăndreni,Sîngerei,1,28.086,47.811,1.154,https://www.geonames.org/618655
+6,618631,Otaci,Raionul Ocniţa,1,27.79,48.44,1.813,https://www.geonames.org/618631
+7,829937,Afanasievca,Transnistria,0,29.25345,47.32272,0.183,https://www.geonames.org/829937
+8,829937,Afanasievca,Transnistria,0,29.25345,47.32272,0.183,https://www.geonames.org/829937
+9,617638,Orhei,Orhei,1,28.82535,47.38503,0.758,https://www.geonames.org/617638
+10,618586,Baimaclia,Căuşeni,0,29.09652,46.58945,0.046,https://www.geonames.org/618586
+10,618587,Baimaclia,Cantemir,1,28.38888,46.18749,70.343,https://www.geonames.org/618587
+11,618615,Bâlăbăneşti,Criuleni,1,29.13584,47.06843,0.28,https://www.geonames.org/618615
+12,618590,Batîr,Căuşeni,0,29.00263,46.57579,0.182,https://www.geonames.org/618590
+13,618589,Baurci,Gagauzia,0,28.67635,46.09623,0.339,https://www.geonames.org/618589
+13,864966,Baurci,Căuşeni,0,28.95022,46.65769,66.208,https://www.geonames.org/864966
+14,618605,Bălţi,Bălţi,1,27.92854,47.76291,0.597,https://www.geonames.org/618605
+15,618578,Beleavinți,Briceni,1,26.94611,48.28861,0.699,https://www.geonames.org/618578
+16,618594,Basarabeasca,Basarabeasca,1,28.96165,46.33352,0.811,https://www.geonames.org/618594
+17,618556,Blijnii Hutor,Transnistria,0,29.64651,46.88754,0.303,https://www.geonames.org/618556
+18,618550,Bogdăneşti,Briceni,1,27.001,48.14034,0.039,https://www.geonames.org/618550
+19,618550,Bogdăneşti,Briceni,1,27.001,48.14034,0.039,https://www.geonames.org/618550
+20,618547,Bocani,Fălești,1,27.89242,47.51915,0.486,https://www.geonames.org/618547
+21,618617,Băxani,Soroca District,1,28.09244,48.12605,0.26,https://www.geonames.org/618617
+23,618540,Balatina,Glodeni,1,27.34349,47.69459,0.234,https://www.geonames.org/618540
+24,618540,Balatina,Glodeni,1,27.34349,47.69459,0.234,https://www.geonames.org/618540
+25,618158,Călineşti,Fălești,1,27.48592,47.56315,0.088,https://www.geonames.org/618158
+26,618540,Balatina,Glodeni,1,27.34349,47.69459,0.234,https://www.geonames.org/618540
+27,618534,Molochişul Mare,Transnistria,0,29.04697,47.85739,0.351,https://www.geonames.org/618534
+28,618365,Dubăsari,Transnistria,0,29.16667,47.26562,0.127,https://www.geonames.org/618365
+29,618563,Borceag,Taraclia,0,28.5226,46.05247,1.036,https://www.geonames.org/618563
+30,618527,Botnăreşti,Anenii Noi,1,29.15988,46.93004,0.02,https://www.geonames.org/618527
+31,618592,Boşcana,Criuleni,1,29.00103,47.12802,0.621,https://www.geonames.org/618592
+32,618523,Brăila,Ialoveni,0,28.84293,46.91233,0.951,https://www.geonames.org/618523
+33,618523,Brăila,Ialoveni,0,28.84293,46.91233,0.951,https://www.geonames.org/618523
+34,618522,Brăneşti,Orhei,1,28.92856,47.30526,0.252,https://www.geonames.org/618522
+35,618522,Brăneşti,Orhei,1,28.92856,47.30526,0.252,https://www.geonames.org/618522
+36,618522,Brăneşti,Orhei,1,28.92856,47.30526,0.252,https://www.geonames.org/618522
+37,618521,Branişte,Rîşcani,1,27.25296,47.79827,0.219,https://www.geonames.org/618521
+38,618521,Branişte,Rîşcani,1,27.25296,47.79827,0.219,https://www.geonames.org/618521
+39,618502,Brînzeni,Raionul Edineţ,1,27.17513,48.08362,0.188,https://www.geonames.org/618502
+39,618503,Brînzeni,Glodeni,0,27.36303,47.81412,33.26,https://www.geonames.org/618503
+40,618502,Brînzeni,Raionul Edineţ,1,27.17513,48.08362,0.188,https://www.geonames.org/618502
+40,618503,Brînzeni,Glodeni,0,27.36303,47.81412,33.26,https://www.geonames.org/618503
+41,618501,Bubuieci,Chișinău Municipality,1,28.93993,46.98658,0.23,https://www.geonames.org/618501
+42,618501,Bubuieci,Chișinău Municipality,1,28.93993,46.98658,0.23,https://www.geonames.org/618501
+43,618470,Buteşti,Rîşcani,0,27.33316,47.79685,0.071,https://www.geonames.org/618470
+44,618060,Cobani,Rîşcani,0,27.32195,47.76718,0.477,https://www.geonames.org/618060
+45,618465,Butuceni,Orhei,0,28.96727,47.30161,26.069,https://www.geonames.org/618465
+45,618466,Butuceni,Cantemir,0,28.33889,46.2525,151.675,https://www.geonames.org/618466
+45,618467,Butuceni,Transnistria,0,29.02907,47.52915,0.344,https://www.geonames.org/618467
+46,618500,Buciumeni,Ungheni,1,27.71315,47.3709,0.124,https://www.geonames.org/618500
+47,618457,Bîrnova,Raionul Ocniţa,1,27.53371,48.42329,0.276,https://www.geonames.org/618457
+48,618457,Bîrnova,Raionul Ocniţa,1,27.53371,48.42329,0.276,https://www.geonames.org/618457
+50,617163,Vadul-Raşcov,Şoldăneşti,1,28.82333,47.92948,0.506,https://www.geonames.org/617163
+51,617161,Văleni,Cahul,1,28.17605,45.632,2.49,https://www.geonames.org/617161
+52,617251,Teliţa,Anenii Noi,1,29.3068,46.95708,0.126,https://www.geonames.org/617251
+53,617160,Valea Adîncă,Transnistria,0,28.83826,48.00456,1.538,https://www.geonames.org/617160
+54,617150,Văratic,Rîşcani,1,27.26067,47.9172,0.173,https://www.geonames.org/617150
+54,824143,Văratic,Ialoveni,0,29.06411,46.81059,183.099,https://www.geonames.org/824143
+55,617149,Varniţa,Anenii Noi,1,29.46636,46.86606,0.916,https://www.geonames.org/617149
+56,617143,Vasilcau,Soroca District,1,28.42214,48.13916,0.041,https://www.geonames.org/617143
+57,617139,Văscăuţi,Floreşti,1,28.51072,47.95519,0.134,https://www.geonames.org/617139
+58,617136,Verejeni,Raionul Ocniţa,0,27.61746,48.4394,119.316,https://www.geonames.org/617136
+58,617137,Verejeni,Teleneşti,1,28.46988,47.53343,0.308,https://www.geonames.org/617137
+60,617581,Voinescu,Hînceşti,1,28.29976,46.64882,1.164,https://www.geonames.org/617581
+61,617581,Voinescu,Hînceşti,1,28.29976,46.64882,1.164,https://www.geonames.org/617581
+62,829584,Volodeni,Raionul Edineţ,1,27.20491,48.11627,0.373,https://www.geonames.org/829584
+63,829584,Volodeni,Raionul Edineţ,1,27.20491,48.11627,0.373,https://www.geonames.org/829584
+64,617109,Vălcineţ,Raionul Ocniţa,1,27.73234,48.45139,0.208,https://www.geonames.org/617109
+64,617110,Vălcineţ,Călăraşi,0,28.12694,47.26808,134.878,https://www.geonames.org/617110
+65,617109,Vălcineţ,Raionul Ocniţa,1,27.73234,48.45139,0.208,https://www.geonames.org/617109
+65,617110,Vălcineţ,Călăraşi,0,28.12694,47.26808,134.878,https://www.geonames.org/617110
+66,617104,Vorniceni,Strășeni,1,28.43077,47.1527,0.257,https://www.geonames.org/617104
+67,617102,Vărăncău,Soroca District,1,28.5126,48.06723,0.208,https://www.geonames.org/617102
+67,617103,Vărăncău,Transnistria,0,29.11779,47.70498,60.281,https://www.geonames.org/617103
+68,617102,Vărăncău,Soroca District,0,28.5126,48.06723,60.796,https://www.geonames.org/617102
+68,617103,Vărăncău,Transnistria,0,29.11779,47.70498,0.325,https://www.geonames.org/617103
+69,617094,Vulcăneşti,Nisporeni,1,28.1906,47.15399,164.435,https://www.geonames.org/617094
+69,617096,Vulcăneşti,Gagauzia,0,28.40613,45.68492,0.414,https://www.geonames.org/617096
+70,617094,Vulcăneşti,Nisporeni,1,28.1906,47.15399,164.435,https://www.geonames.org/617094
+70,617096,Vulcăneşti,Gagauzia,0,28.40613,45.68492,0.414,https://www.geonames.org/617096
+71,617094,Vulcăneşti,Nisporeni,1,28.1906,47.15399,164.435,https://www.geonames.org/617094
+71,617096,Vulcăneşti,Gagauzia,0,28.40613,45.68492,0.414,https://www.geonames.org/617096
+72,617094,Vulcăneşti,Nisporeni,1,28.1906,47.15399,164.435,https://www.geonames.org/617094
+72,617096,Vulcăneşti,Gagauzia,0,28.40613,45.68492,0.414,https://www.geonames.org/617096
+73,617117,Visoca,Donduşeni,0,27.9225,48.24549,0.106,https://www.geonames.org/617117
+74,617117,Visoca,Donduşeni,0,27.9225,48.24549,0.106,https://www.geonames.org/617117
+75,617117,Visoca,Donduşeni,0,27.9225,48.24549,0.106,https://www.geonames.org/617117
+76,617091,Ofatinţi,Transnistria,0,28.99829,47.66593,0.207,https://www.geonames.org/617091
+77,617087,Vîşcăuţi,Dubăsari District,0,29.07554,47.43129,0.115,https://www.geonames.org/617087
+78,617102,Vărăncău,Soroca District,1,28.5126,48.06723,0.266,https://www.geonames.org/617102
+78,617103,Vărăncău,Transnistria,0,29.11779,47.70498,60.588,https://www.geonames.org/617103
+79,617140,Văsieni,Teleneşti,0,28.44351,47.46002,0.174,https://www.geonames.org/617140
+79,617141,Văsieni,Ialoveni,1,28.59216,46.96666,55.998,https://www.geonames.org/617141
+80,618281,Ghidighici,Chișinău Municipality,1,28.77299,47.09428,0.386,https://www.geonames.org/618281
+81,618281,Ghidighici,Chișinău Municipality,1,28.77299,47.09428,0.386,https://www.geonames.org/618281
+82,618281,Ghidighici,Chișinău Municipality,1,28.77299,47.09428,0.386,https://www.geonames.org/618281
+83,618266,Hlina,Briceni,1,26.87282,48.29319,0.18,https://www.geonames.org/618266
+84,618399,Danu,Glodeni,1,27.49663,47.83077,0.296,https://www.geonames.org/618399
+85,618258,Holercani,Dubăsari District,1,29.06958,47.31235,0.141,https://www.geonames.org/618258
+86,618257,Holoşniţa,Soroca District,1,28.17638,48.24767,0.749,https://www.geonames.org/618257
+87,618253,Gordineşti,Raionul Edineţ,1,27.16981,48.15926,0.205,https://www.geonames.org/618253
+87,618254,Gordineşti,Rezina,0,28.80333,47.69426,132.261,https://www.geonames.org/618254
+88,618253,Gordineşti,Raionul Edineţ,1,27.16981,48.15926,0.205,https://www.geonames.org/618253
+88,618254,Gordineşti,Rezina,0,28.80333,47.69426,132.261,https://www.geonames.org/618254
+89,618253,Gordineşti,Raionul Edineţ,1,27.16981,48.15926,0.205,https://www.geonames.org/618253
+89,618254,Gordineşti,Rezina,0,28.80333,47.69426,132.261,https://www.geonames.org/618254
+90,618253,Gordineşti,Raionul Edineţ,1,27.16981,48.15926,0.205,https://www.geonames.org/618253
+90,618254,Gordineşti,Rezina,0,28.80333,47.69426,132.261,https://www.geonames.org/618254
+91,618246,Horodişte,Donduşeni,0,27.79174,48.26526,112.442,https://www.geonames.org/618246
+91,618247,Horodişte,Rîşcani,0,27.26303,47.95369,131.259,https://www.geonames.org/618247
+91,618248,Horodişte,Rezina,1,28.94498,47.61394,0.125,https://www.geonames.org/618248
+91,618249,Horodişte,Călăraşi,0,28.2527,47.20958,68.734,https://www.geonames.org/618249
+92,617966,Goian,Chișinău Municipality,1,28.90945,47.13415,0.192,https://www.geonames.org/617966
+92,618243,Goian,Transnistria,0,29.16228,47.37799,33.296,https://www.geonames.org/618243
+93,617966,Goian,Chișinău Municipality,1,28.90945,47.13415,0.192,https://www.geonames.org/617966
+93,618243,Goian,Transnistria,0,29.16228,47.37799,33.296,https://www.geonames.org/618243
+94,617422,Şipca,Şoldăneşti,0,28.80834,47.8484,92.072,https://www.geonames.org/617422
+94,617423,Şipca,Transnistria,0,29.50936,47.16683,1.197,https://www.geonames.org/617423
+95,617978,Crasnaia Gorca,Transnistria,0,29.31861,47.13187,0.601,https://www.geonames.org/617978
+97,617978,Crasnaia Gorca,Transnistria,0,29.31861,47.13187,0.601,https://www.geonames.org/617978
+100,617973,Crasnoe,Transnistria,0,29.823,46.643,69.448,https://www.geonames.org/617973
+100,829966,Crasnoe,Transnistria,0,29.36139,47.18153,0.148,https://www.geonames.org/829966
+101,618231,Grigorievca,Căuşeni,1,29.33011,46.69173,0.149,https://www.geonames.org/618231
+102,824214,Grinăuţi-Moldova,Raionul Ocniţa,1,27.45069,48.28034,0.194,https://www.geonames.org/824214
+103,618220,Hrușca,Transnistria,0,28.57095,48.11176,0.251,https://www.geonames.org/618220
+104,618217,Gura Bîcului,Anenii Noi,1,29.45984,46.92981,0.161,https://www.geonames.org/618217
+105,618207,Hîrbovăţ,Anenii Noi,0,29.36004,46.84298,96.761,https://www.geonames.org/618207
+106,618500,Buciumeni,Ungheni,1,27.71315,47.3709,0.124,https://www.geonames.org/618500
+107,618201,Hîrtopul Mare,Criuleni,1,28.94143,47.22715,0.293,https://www.geonames.org/618201
+108,618198,Gîsca,Bender Municipality,0,29.42826,46.78156,1.104,https://www.geonames.org/618198
+109,617180,Ungheni,Ungheni,1,27.80013,47.21023,1.756,https://www.geonames.org/617180
+110,618396,Delacău,Anenii Noi,1,29.29906,47.12854,3.133,https://www.geonames.org/618396
+110,618397,Delacău,Anenii Noi,1,29.30487,47.09903,0.369,https://www.geonames.org/618397
+111,618396,Delacău,Anenii Noi,1,29.29906,47.12854,3.138,https://www.geonames.org/618396
+111,618397,Delacău,Anenii Noi,1,29.30487,47.09903,0.348,https://www.geonames.org/618397
+112,617544,Puhăceni,Anenii Noi,1,29.34655,47.08949,0.151,https://www.geonames.org/617544
+113,618365,Dubăsari,Transnistria,0,29.16667,47.26562,1.649,https://www.geonames.org/618365
+114,618383,Domulgeni,Floreşti,1,28.43623,47.79187,0.061,https://www.geonames.org/618383
+115,618379,Doroţcaia,Dubăsari District,1,29.20356,47.17229,0.326,https://www.geonames.org/618379
+116,618372,Drepcăuţi,Briceni,1,26.72821,48.27318,0.448,https://www.geonames.org/618372
+117,618372,Drepcăuţi,Briceni,1,26.72821,48.27318,0.448,https://www.geonames.org/618372
+118,618370,Drochia,Drochia,1,27.81242,48.03686,0.383,https://www.geonames.org/618370
+118,618371,Drochia,Drochia,1,27.80996,48.1142,8.7,https://www.geonames.org/618371
+119,829530,Druţa,Rîşcani,1,27.29705,47.96542,0.376,https://www.geonames.org/829530
+120,829530,Druţa,Rîşcani,1,27.29705,47.96542,0.376,https://www.geonames.org/829530
+121,618355,Duruitoarea,Rîşcani,1,27.26069,47.87719,0.257,https://www.geonames.org/618355
+122,618003,Cosăuţi,Soroca District,1,28.28037,48.2266,0.693,https://www.geonames.org/618003
+123,617075,Egoreni,Soroca District,1,28.35953,48.20162,0.411,https://www.geonames.org/617075
+124,617075,Egoreni,Soroca District,1,28.35953,48.20162,0.411,https://www.geonames.org/617075
+125,617075,Egoreni,Soroca District,1,28.35953,48.20162,0.411,https://www.geonames.org/617075
+126,617075,Egoreni,Soroca District,1,28.35953,48.20162,0.411,https://www.geonames.org/617075
+127,617076,Edineţ,Raionul Edineţ,1,27.30075,48.17319,1.184,https://www.geonames.org/617076
+128,618253,Gordineşti,Raionul Edineţ,1,27.16981,48.15926,0.205,https://www.geonames.org/618253
+128,618254,Gordineşti,Rezina,0,28.80333,47.69426,132.261,https://www.geonames.org/618254
+129,617185,Tîrnova,Raionul Edineţ,1,27.1762,48.20424,0.184,https://www.geonames.org/617185
+129,617186,Tîrnova,Donduşeni,0,27.66148,48.16598,36.16,https://www.geonames.org/617186
+130,617072,Echimăuţi,Rezina,1,28.90138,47.69381,0.088,https://www.geonames.org/617072
+131,617486,Rîbniţa,Transnistria,0,29.01,47.76817,3.403,https://www.geonames.org/617486
+132,617044,Japca,Floreşti,1,28.70413,47.98091,0.756,https://www.geonames.org/617044
+133,617041,Jevreni,Dubăsari District,0,29.06303,47.25838,0.813,https://www.geonames.org/617041
+134,617042,Jeloboc,Orhei,1,28.9116,47.35618,0.407,https://www.geonames.org/617042
+135,617775,Mîrzeşti,Orhei,1,28.99958,47.49998,0.17,https://www.geonames.org/617775
+136,617040,Jura,Transnistria,0,29.04272,47.51768,0.515,https://www.geonames.org/617040
+137,617049,Zăicani,Rîşcani,1,27.36898,47.97604,0.066,https://www.geonames.org/617049
+137,617059,Zăicani,Teleneşti,0,28.50273,47.52222,98.687,https://www.geonames.org/617059
+138,617052,Zăluceni,Floreşti,1,28.55473,48.05113,0.307,https://www.geonames.org/617052
+139,824096,Zastînca,Soroca District,1,28.29348,48.13119,1.925,https://www.geonames.org/824096
+140,618181,Isacova,Orhei,1,28.71957,47.3686,0.253,https://www.geonames.org/618181
+141,618456,Cahul,Cahul,1,28.19516,45.90456,2.809,https://www.geonames.org/618456
+142,618114,Cazaclia,Gagauzia,0,28.66272,46.00729,0.138,https://www.geonames.org/618114
+142,864989,Cazaclia,Cahul,0,28.33917,45.97139,25.3,https://www.geonames.org/864989
+143,618112,Căzăneşti,Teleneşti,1,28.47415,47.61354,0.169,https://www.geonames.org/618112
+144,618454,Călăraşi,Călăraşi,1,28.30953,47.25548,1.024,https://www.geonames.org/618454
+145,618158,Călineşti,Fălești,1,27.48592,47.56315,0.088,https://www.geonames.org/618158
+146,618158,Călineşti,Fălești,1,27.48592,47.56315,0.088,https://www.geonames.org/618158
+147,618161,Calfa,Anenii Noi,1,29.38049,46.9046,0.56,https://www.geonames.org/618161
+148,618161,Calfa,Anenii Noi,1,29.38049,46.9046,0.56,https://www.geonames.org/618161
+150,618150,Camenca,Rîşcani,0,27.36262,47.82683,106.21,https://www.geonames.org/618150
+150,618453,Camenca,Transnistria,0,28.69899,48.03233,5.823,https://www.geonames.org/618453
+151,618150,Camenca,Rîşcani,0,27.36262,47.82683,106.21,https://www.geonames.org/618150
+151,618453,Camenca,Transnistria,0,28.69899,48.03233,5.823,https://www.geonames.org/618453
+152,617438,Severinovca,Transnistria,0,28.72466,48.06398,0.432,https://www.geonames.org/617438
+153,618141,Capaclia,Cantemir,1,28.40106,46.32949,0.332,https://www.geonames.org/618141
+154,617550,Prodăneşti,Floreşti,1,28.48299,47.74062,0.382,https://www.geonames.org/617550
+155,618135,Caragaş,Transnistria,0,29.68298,46.78095,0.556,https://www.geonames.org/618135
+156,617338,Caracuşenii Vechi,Briceni,1,27.07274,48.2714,0.056,https://www.geonames.org/617338
+157,618129,Cărpineni,Hînceşti,1,28.34427,46.7647,0.148,https://www.geonames.org/618129
+158,618129,Cărpineni,Hînceşti,1,28.34427,46.7647,0.148,https://www.geonames.org/618129
+159,618129,Cărpineni,Hînceşti,1,28.34427,46.7647,0.148,https://www.geonames.org/618129
+160,618120,Căuşeni,Căuşeni,1,29.41087,46.63738,1.384,https://www.geonames.org/618120
+161,617055,Zaim,Căuşeni,1,29.34825,46.61939,0.201,https://www.geonames.org/617055
+162,829544,Chetroşica Veche,Raionul Edineţ,1,27.40417,48.11939,0.244,https://www.geonames.org/829544
+163,618518,Brătuşeni,Raionul Edineţ,1,27.40124,48.07129,0.857,https://www.geonames.org/618518
+164,618081,Chirilovca,Floreşti,1,28.32858,47.96208,0.186,https://www.geonames.org/618081
+164,618082,Chirilovca,Gagauzia,0,28.57338,45.81556,239.225,https://www.geonames.org/618082
+164,13734325,Chirilovca,Briceni,0,27.1562,48.25803,93.095,https://www.geonames.org/13734325
+165,618078,Chirca,Anenii Noi,1,29.10925,46.92148,0.354,https://www.geonames.org/618078
+166,618078,Chirca,Anenii Noi,1,29.10925,46.92148,0.354,https://www.geonames.org/618078
+167,617482,Rîşcani,Rîşcani,0,27.56669,47.94829,141.658,https://www.geonames.org/617482
+167,617484,Rîşcani,Chișinău Municipality,1,28.86396,47.05309,3.43,https://www.geonames.org/617484
+168,617482,Rîşcani,Rîşcani,0,27.56669,47.94829,141.658,https://www.geonames.org/617482
+168,617484,Rîşcani,Chișinău Municipality,1,28.86396,47.05309,3.43,https://www.geonames.org/617484
+169,617482,Rîşcani,Rîşcani,0,27.56669,47.94829,141.372,https://www.geonames.org/617482
+169,617484,Rîşcani,Chișinău Municipality,1,28.86396,47.05309,3.507,https://www.geonames.org/617484
+170,618060,Cobani,Rîşcani,0,27.32195,47.76718,0.477,https://www.geonames.org/618060
+171,617468,Salcia,Anenii Noi,1,29.16979,46.94426,0.013,https://www.geonames.org/617468
+171,617470,Salcia,Şoldăneşti,0,28.734,47.9486,116.399,https://www.geonames.org/617470
+171,824165,Salcia,Taraclia,0,28.51319,45.87376,129.232,https://www.geonames.org/824165
+172,617109,Vălcineţ,Raionul Ocniţa,0,27.73234,48.45139,0.208,https://www.geonames.org/617109
+172,617110,Vălcineţ,Călăraşi,1,28.12694,47.26808,134.878,https://www.geonames.org/617110
+173,618053,Codreanca,Strășeni,1,28.59203,47.28662,0.788,https://www.geonames.org/618053
+174,618047,Colibaşi,Cahul,1,28.18148,45.71783,0.022,https://www.geonames.org/618047
+175,617239,Tiraspol,Transnistria,0,29.6284,46.84275,1.151,https://www.geonames.org/617239
+176,618405,Comrat,Gagauzia,0,28.65713,46.29488,1.315,https://www.geonames.org/618405
+177,618405,Comrat,Gagauzia,0,28.65713,46.29488,1.317,https://www.geonames.org/618405
+178,618405,Comrat,Gagauzia,0,28.65713,46.29488,1.317,https://www.geonames.org/618405
+179,618405,Comrat,Gagauzia,0,28.65713,46.29488,1.312,https://www.geonames.org/618405
+180,618405,Comrat,Gagauzia,0,28.65713,46.29488,1.313,https://www.geonames.org/618405
+181,618404,Congaz,Gagauzia,0,28.59303,46.10744,0.892,https://www.geonames.org/618404
+182,618404,Congaz,Gagauzia,0,28.59303,46.10744,0.892,https://www.geonames.org/618404
+183,618029,Copanca,Transnistria,0,29.6197,46.71924,0.704,https://www.geonames.org/618029
+184,618029,Copanca,Transnistria,0,29.6197,46.71924,0.553,https://www.geonames.org/618029
+185,618027,Copceac,Stefan-Voda,0,29.5228,46.45087,92.636,https://www.geonames.org/618027
+185,618028,Copceac,Gagauzia,0,28.69201,45.84916,0.053,https://www.geonames.org/618028
+186,618025,Corbu,Donduşeni,1,27.57748,48.26539,0.201,https://www.geonames.org/618025
+187,618022,Crocmaz,Stefan-Voda,1,29.98525,46.45135,0.228,https://www.geonames.org/618022
+188,618003,Cosăuţi,Soroca District,1,28.28037,48.2266,0.693,https://www.geonames.org/618003
+189,618003,Cosăuţi,Soroca District,1,28.28037,48.2266,0.693,https://www.geonames.org/618003
+190,618003,Cosăuţi,Soroca District,1,28.28037,48.2266,0.693,https://www.geonames.org/618003
+191,618003,Cosăuţi,Soroca District,1,28.28037,48.2266,0.693,https://www.geonames.org/618003
+192,618000,Costeşti,Rîşcani,0,27.25947,47.85791,157.942,https://www.geonames.org/618000
+192,618001,Costeşti,Ialoveni,1,28.76235,46.86549,0.197,https://www.geonames.org/618001
+192,618002,Costeşti,Hînceşti,0,28.20592,46.87372,42.113,https://www.geonames.org/618002
+193,617994,Cotova,Drochia,1,27.95111,48.16102,0.521,https://www.geonames.org/617994
+194,617993,Hînceşti,Hînceşti,0,28.58999,46.83089,0.23,https://www.geonames.org/617993
+194,618306,Hînceşti,Fălești,1,27.50234,47.54896,114.485,https://www.geonames.org/618306
+195,617993,Hînceşti,Hînceşti,0,28.58999,46.83089,0.23,https://www.geonames.org/617993
+195,618306,Hînceşti,Fălești,1,27.50234,47.54896,114.485,https://www.geonames.org/618306
+196,618057,Cocieri,Dubăsari District,1,29.11755,47.3017,0.346,https://www.geonames.org/618057
+197,618056,Cociulia,Cantemir,1,28.41505,46.35681,0.34,https://www.geonames.org/618056
+199,617968,Cremenciug,Soroca District,0,28.08459,48.27567,0.205,https://www.geonames.org/617968
+199,824140,Cremenciug,Transnistria,0,29.67405,46.7061,211.363,https://www.geonames.org/824140
+200,617961,Criva,Briceni,1,26.67122,48.27403,0.724,https://www.geonames.org/617961
+201,617965,Cricova,Chișinău Municipality,1,28.86156,47.13835,0.327,https://www.geonames.org/617965
+202,617965,Cricova,Chișinău Municipality,1,28.86156,47.13835,0.327,https://www.geonames.org/617965
+203,618201,Hîrtopul Mare,Criuleni,1,28.94143,47.22715,0.293,https://www.geonames.org/618201
+204,617960,Cruglic,Criuleni,1,29.02615,47.21793,0.348,https://www.geonames.org/617960
+205,617044,Japca,Floreşti,1,28.70413,47.98091,0.756,https://www.geonames.org/617044
+206,617938,Cuşmirca,Şoldăneşti,1,28.70545,47.90535,0.406,https://www.geonames.org/617938
+207,618144,Cotovscoe,Gagauzia,0,28.51417,46.16203,0.039,https://www.geonames.org/618144
+208,618120,Căuşeni,Căuşeni,1,29.41087,46.63738,2.759,https://www.geonames.org/618120
+209,617931,Cirnăţeni,Căuşeni,1,29.49314,46.65446,0.871,https://www.geonames.org/617931
+210,617925,Chiurt,Raionul Edineţ,1,27.34291,48.06131,0.245,https://www.geonames.org/617925
+211,617923,Lalova,Rezina,1,29.01918,47.56525,0.705,https://www.geonames.org/617923
+212,617918,Lărguţa,Cantemir,1,28.31978,46.30255,0.336,https://www.geonames.org/617918
+213,617904,Leova,Leova,1,28.25298,46.48195,0.326,https://www.geonames.org/617904
+214,617243,Tigheci,Cantemir,0,28.37726,46.3877,0.222,https://www.geonames.org/617243
+215,618502,Brînzeni,Raionul Edineţ,1,27.17513,48.08362,0.188,https://www.geonames.org/618502
+215,618503,Brînzeni,Glodeni,0,27.36303,47.81412,33.26,https://www.geonames.org/618503
+216,617897,Lipcani,Briceni,1,26.81014,48.26221,0.887,https://www.geonames.org/617897
+217,617894,Lipoveni,Cimişlia,1,28.7598,46.73352,0.364,https://www.geonames.org/617894
+218,617898,Lipceni,Rezina,1,28.871,47.80852,0.106,https://www.geonames.org/617898
+219,617898,Lipceni,Rezina,1,28.871,47.80852,0.106,https://www.geonames.org/617898
+220,617898,Lipceni,Rezina,1,28.871,47.80852,0.106,https://www.geonames.org/617898
+221,617887,Lopatnic,Briceni,0,27.05596,48.13506,0.396,https://www.geonames.org/617887
+222,617873,Corlăteni,Rîşcani,1,27.8447,47.82862,0.884,https://www.geonames.org/617873
+223,617860,Mălăieşti,Rîşcani,0,27.34719,47.88468,193.94,https://www.geonames.org/617860
+223,617861,Mălăieşti,Orhei,0,28.66584,47.46224,85.803,https://www.geonames.org/617861
+223,617863,Mălăieşti,Transnistria,0,29.5548,46.98367,0.987,https://www.geonames.org/617863
+224,617854,Molovata,Dubăsari District,1,29.11447,47.34974,0.075,https://www.geonames.org/617854
+225,617851,Mileştii Mici,Ialoveni,1,28.80233,46.90644,0.481,https://www.geonames.org/617851
+226,617851,Mileştii Mici,Ialoveni,1,28.80233,46.90644,0.481,https://www.geonames.org/617851
+227,864974,Humuleşti,Chișinău Municipality,1,28.97645,46.99648,0.232,https://www.geonames.org/864974
+228,617846,Manta,Cahul,1,28.18089,45.8071,0.577,https://www.geonames.org/617846
+229,617845,Maramonovca,Donduşeni,0,27.79789,48.20236,0.067,https://www.geonames.org/617845
+230,617839,Mărcăuţi,Briceni,0,27.22388,48.3138,173.428,https://www.geonames.org/617839
+230,617840,Marcăuţi,Dubăsari District,1,29.05915,47.35424,0.21,https://www.geonames.org/617840
+231,617832,Mateuţi,Rezina,1,28.92783,47.80951,0.364,https://www.geonames.org/617832
+232,617834,Maşcăuţi,Criuleni,1,29.00118,47.29068,0.359,https://www.geonames.org/617834
+233,617827,Medveja,Briceni,1,26.7876,48.36277,0.431,https://www.geonames.org/617827
+234,617829,Medeleni,Ungheni,1,27.69182,47.29566,0.154,https://www.geonames.org/617829
+235,617822,Mereni,Anenii Noi,1,29.05599,46.96278,0.075,https://www.geonames.org/617822
+235,617824,Mereni,Cimişlia,0,28.64918,46.67372,44.659,https://www.geonames.org/617824
+236,617822,Mereni,Anenii Noi,1,29.05599,46.96278,0.075,https://www.geonames.org/617822
+236,617824,Mereni,Cimişlia,0,28.64918,46.67372,44.659,https://www.geonames.org/617824
+237,617822,Mereni,Anenii Noi,1,29.05599,46.96278,0.066,https://www.geonames.org/617822
+237,617824,Mereni,Cimişlia,0,28.64918,46.67372,44.661,https://www.geonames.org/617824
+238,617816,Mihuleni,Rezina,0,28.83727,47.8306,0.268,https://www.geonames.org/617816
+239,617815,Micăuţi,Strășeni,1,28.74798,47.17058,0.208,https://www.geonames.org/617815
+240,617806,Micleşti,Criuleni,1,28.80516,47.23985,0.046,https://www.geonames.org/617806
+241,617809,Mihailovca,Floreşti,0,28.25458,47.79882,148.472,https://www.geonames.org/617809
+241,617810,Mihailovca,Sîngerei,0,28.26242,47.59016,126.728,https://www.geonames.org/617810
+241,617811,Mihailovca,Transnistria,0,29.11837,47.48465,105.537,https://www.geonames.org/617811
+241,617812,Mihailovca,Cimişlia,1,28.92996,46.55239,0.896,https://www.geonames.org/617812
+242,617793,Mocra,Transnistria,0,29.15214,47.62829,0.071,https://www.geonames.org/617793
+243,617859,Moleşti,Glodeni,0,27.34793,47.8023,156.221,https://www.geonames.org/617859
+243,617864,Moleşti,Ialoveni,1,28.7769,46.78756,0.207,https://www.geonames.org/617864
+244,617789,Morovaia,Criuleni,0,28.99701,47.29841,0.258,https://www.geonames.org/617789
+245,617789,Morovaia,Criuleni,0,28.99701,47.29841,0.258,https://www.geonames.org/617789
+246,617784,Moscovei,Cahul,1,28.35556,45.93417,2.772,https://www.geonames.org/617784
+247,617778,Mîndreşti,Teleneşti,1,28.27687,47.50525,0.393,https://www.geonames.org/617778
+248,617778,Mîndreşti,Teleneşti,1,28.27687,47.50525,0.418,https://www.geonames.org/617778
+249,617659,Ocniţa,Raionul Ocniţa,1,27.43864,48.38231,4.302,https://www.geonames.org/617659
+249,617660,Ocniţa,Transnistria,0,28.63558,48.13278,91.005,https://www.geonames.org/617660
+250,617771,Naslavcea,Raionul Ocniţa,1,27.58324,48.47118,0.308,https://www.geonames.org/617771
+251,617766,Negureni,Teleneşti,1,28.5086,47.60149,0.114,https://www.geonames.org/617766
+252,617766,Negureni,Teleneşti,1,28.5086,47.60149,0.114,https://www.geonames.org/617766
+253,617766,Negureni,Teleneşti,1,28.5086,47.60149,0.114,https://www.geonames.org/617766
+254,617753,Nisporeni,Nisporeni,1,28.17098,47.08025,0.887,https://www.geonames.org/617753
+255,617075,Egoreni,Soroca District,1,28.35953,48.20162,0.411,https://www.geonames.org/617075
+256,617741,Andriaşevca Nouă,Transnistria,0,29.95429,46.83555,0.258,https://www.geonames.org/617741
+257,617689,Hanăsenii Noi,Leova,1,28.25513,46.41829,0.329,https://www.geonames.org/617689
+258,618110,Cajba,Glodeni,1,27.43912,47.72566,0.151,https://www.geonames.org/618110
+259,617666,Goianul Nou,Transnistria,0,29.31948,47.3861,43.454,https://www.geonames.org/617666
+259,617686,Goianul Nou,Chișinău Municipality,1,28.89984,47.11721,0.103,https://www.geonames.org/617686
+260,617714,Comisarovca Nouă,Transnistria,0,29.34722,47.33056,1.415,https://www.geonames.org/617714
+261,829836,Novaia Nicolaevca,Ungheni,1,27.84437,47.26956,0.781,https://www.geonames.org/829836
+262,617638,Orhei,Orhei,1,28.82535,47.38503,1.717,https://www.geonames.org/617638
+263,617659,Ocniţa,Raionul Ocniţa,1,27.43864,48.38231,4.302,https://www.geonames.org/617659
+263,617660,Ocniţa,Transnistria,0,28.63558,48.13278,91.005,https://www.geonames.org/617660
+264,617659,Ocniţa,Raionul Ocniţa,1,27.43864,48.38231,4.302,https://www.geonames.org/617659
+264,617660,Ocniţa,Transnistria,0,28.63558,48.13278,91.005,https://www.geonames.org/617660
+265,617659,Ocniţa,Raionul Ocniţa,1,27.43864,48.38231,4.302,https://www.geonames.org/617659
+265,617660,Ocniţa,Transnistria,0,28.63558,48.13278,91.005,https://www.geonames.org/617660
+266,617659,Ocniţa,Raionul Ocniţa,0,27.43864,48.38231,4.302,https://www.geonames.org/617659
+266,617660,Ocniţa,Transnistria,0,28.63558,48.13278,91.005,https://www.geonames.org/617660
+268,617647,Olişcani,Şoldăneşti,1,28.70943,47.80004,0.654,https://www.geonames.org/617647
+269,617638,Orhei,Orhei,1,28.82535,47.38503,1.743,https://www.geonames.org/617638
+270,618522,Brăneşti,Orhei,1,28.92856,47.30526,0.252,https://www.geonames.org/618522
+271,617638,Orhei,Orhei,1,28.82535,47.38503,1.767,https://www.geonames.org/617638
+272,617638,Orhei,Orhei,1,28.82535,47.38503,1.727,https://www.geonames.org/617638
+273,617640,Ordăşei,Teleneşti,1,28.49824,47.68507,0.255,https://www.geonames.org/617640
+274,617662,Ohrincea,Criuleni,1,29.06045,47.22084,0.233,https://www.geonames.org/617662
+275,617662,Ohrincea,Criuleni,1,29.06045,47.22084,0.233,https://www.geonames.org/617662
+276,617627,Parcani,Soroca District,0,28.28659,48.0617,164.629,https://www.geonames.org/617627
+276,617628,Parcani,Transnistria,0,29.51513,46.8509,1.533,https://www.geonames.org/617628
+276,824100,Parcani,Rezina,0,28.83693,47.81796,120.511,https://www.geonames.org/824100
+276,829777,Parcani,Călăraşi,0,28.37376,47.29639,100.546,https://www.geonames.org/829777
+277,617627,Parcani,Soroca District,0,28.28659,48.0617,164.533,https://www.geonames.org/617627
+277,617628,Parcani,Transnistria,0,29.51513,46.8509,1.47,https://www.geonames.org/617628
+277,824100,Parcani,Rezina,0,28.83693,47.81796,120.423,https://www.geonames.org/824100
+277,829777,Parcani,Călăraşi,0,28.37376,47.29639,100.44,https://www.geonames.org/829777
+278,617620,Păscăuţi,Rîşcani,1,27.27869,47.83496,0.124,https://www.geonames.org/617620
+279,617621,Paşcani,Criuleni,1,28.8325,47.16967,0.07,https://www.geonames.org/617621
+279,617622,Paşcani,Hînceşti,0,28.36668,46.97729,41.2,https://www.geonames.org/617622
+279,617623,Paşcani,Cahul,0,28.18276,45.82497,157.561,https://www.geonames.org/617623
+280,617614,Pelinia,Rîşcani,0,27.83163,47.87589,0.019,https://www.geonames.org/617614
+281,617613,Pepeni,Sîngerei,1,28.34141,47.63688,0.852,https://www.geonames.org/617613
+282,617613,Pepeni,Sîngerei,1,28.34141,47.63688,0.852,https://www.geonames.org/617613
+283,617610,Pereriţa,Briceni,1,26.91798,48.20838,0.457,https://www.geonames.org/617610
+284,617822,Mereni,Anenii Noi,1,29.05599,46.96278,44.553,https://www.geonames.org/617822
+284,617824,Mereni,Cimişlia,0,28.64918,46.67372,0.444,https://www.geonames.org/617824
+285,617574,Pohrebea,Dubăsari District,1,29.16706,47.18133,0.347,https://www.geonames.org/617574
+286,617563,Porumbeşti,Cantemir,1,28.27767,46.31123,0.672,https://www.geonames.org/617563
+287,617562,Porumbrei,Cimişlia,1,28.81312,46.68942,0.06,https://www.geonames.org/617562
+288,617809,Mihailovca,Floreşti,0,28.25458,47.79882,73.5,https://www.geonames.org/617809
+288,617810,Mihailovca,Sîngerei,0,28.26242,47.59016,65.334,https://www.geonames.org/617810
+288,617811,Mihailovca,Transnistria,0,29.11837,47.48465,0.183,https://www.geonames.org/617811
+288,617812,Mihailovca,Cimişlia,0,28.92996,46.55239,104.823,https://www.geonames.org/617812
+289,617550,Prodăneşti,Floreşti,1,28.48299,47.74062,0.382,https://www.geonames.org/617550
+290,617211,Truşeni,Chișinău Municipality,1,28.68081,47.07164,0.307,https://www.geonames.org/617211
+291,617544,Puhăceni,Anenii Noi,1,29.34655,47.08949,0.481,https://www.geonames.org/617544
+292,617542,Purcari,Stefan-Voda,1,29.86192,46.53814,0.486,https://www.geonames.org/617542
+293,617535,Pîrliţa,Soroca District,0,28.20928,48.07524,86.555,https://www.geonames.org/617535
+293,617536,Pîrliţa,Fălești,0,27.80486,47.74079,46.25,https://www.geonames.org/617536
+293,617537,Pîrliţa,Ungheni,1,27.87192,47.31778,1.471,https://www.geonames.org/617537
+294,617531,Rădoaia,Sîngerei,1,28.16179,47.72435,0.226,https://www.geonames.org/617531
+295,617528,Răculeşti,Dubăsari District,0,29.068,47.27067,0.011,https://www.geonames.org/617528
+296,617528,Răculeşti,Dubăsari District,0,29.068,47.27067,0.011,https://www.geonames.org/617528
+297,617517,Redi-Cereşnovăţ,Soroca District,1,28.31266,48.06339,0.56,https://www.geonames.org/617517
+299,617493,Roșu,Cahul,1,28.19642,45.95773,0.49,https://www.geonames.org/617493
+300,617487,Rujniţa,Raionul Ocniţa,1,27.43654,48.25661,0.456,https://www.geonames.org/617487
+301,617486,Rîbniţa,Transnistria,0,29.01,47.76817,0.133,https://www.geonames.org/617486
+302,617486,Rîbniţa,Transnistria,0,29.01,47.76817,0.352,https://www.geonames.org/617486
+303,617486,Rîbniţa,Transnistria,0,29.01,47.76817,0.373,https://www.geonames.org/617486
+304,617486,Rîbniţa,Transnistria,0,29.01,47.76817,0.347,https://www.geonames.org/617486
+305,617482,Rîşcani,Rîşcani,1,27.56669,47.94829,1.306,https://www.geonames.org/617482
+305,617484,Rîşcani,Chișinău Municipality,0,28.86396,47.05309,140.603,https://www.geonames.org/617484
+306,617525,Răscăieţi,Stefan-Voda,1,29.78265,46.57346,0.511,https://www.geonames.org/617525
+307,617525,Răscăieţi,Stefan-Voda,1,29.78265,46.57346,0.511,https://www.geonames.org/617525
+308,617458,Sărata-Răzeşi,Leova,1,28.26508,46.61553,0.55,https://www.geonames.org/617458
+309,617322,Sărătenii Vechi,Teleneşti,1,28.55447,47.52652,0.236,https://www.geonames.org/617322
+310,617486,Rîbniţa,Transnistria,0,29.01,47.76817,0.327,https://www.geonames.org/617486
+311,617471,Saharna,Rezina,1,28.97458,47.69107,0.17,https://www.geonames.org/617471
+312,617438,Severinovca,Transnistria,0,28.72466,48.06398,0.807,https://www.geonames.org/617438
+313,617448,Selemet,Cimişlia,1,28.92639,46.57778,0.352,https://www.geonames.org/617448
+314,617441,Sănătăuca,Floreşti,1,28.67515,48.01312,0.162,https://www.geonames.org/617441
+315,617441,Sănătăuca,Floreşti,1,28.67515,48.01312,0.162,https://www.geonames.org/617441
+316,617280,Singureni,Rîşcani,1,27.85444,47.82417,0.158,https://www.geonames.org/617280
+317,617398,Scorţeni,Teleneşti,1,28.64563,47.64151,0.335,https://www.geonames.org/617398
+318,617395,Scumpia,Fălești,1,27.7374,47.47038,0.825,https://www.geonames.org/617395
+319,618342,Făureşti,Chișinău Municipality,1,28.89632,47.14571,0.083,https://www.geonames.org/618342
+320,617381,Slobozia,Transnistria,0,29.70446,46.72927,0.35,https://www.geonames.org/617381
+320,617387,Slobozia,Stefan-Voda,0,29.73871,46.5082,25.07,https://www.geonames.org/617387
+321,617386,Slobozia-Duşca,Criuleni,1,29.12052,47.16654,0.084,https://www.geonames.org/617386
+322,617385,Slobozia-Cremene,Soroca District,1,28.42059,48.03656,0.237,https://www.geonames.org/617385
+323,617384,Slobozia Mare,Cahul,1,28.17397,45.5787,0.272,https://www.geonames.org/617384
+324,617638,Orhei,Orhei,1,28.82535,47.38503,1.749,https://www.geonames.org/617638
+325,617638,Orhei,Orhei,1,28.82535,47.38503,1.738,https://www.geonames.org/617638
+326,617367,Soroca,Soroca District,0,28.28489,48.15659,0.423,https://www.geonames.org/617367
+326,829862,Soroca,Glodeni,1,27.56259,47.80447,66.289,https://www.geonames.org/829862
+327,617362,Speia,Anenii Noi,0,29.29798,47.01005,3.701,https://www.geonames.org/617362
+327,617363,Speia,Transnistria,0,29.32558,46.98283,0.11,https://www.geonames.org/617363
+328,617346,Bădragii Vechi,Raionul Edineţ,1,27.10896,48.03712,0.242,https://www.geonames.org/617346
+329,617346,Bădragii Vechi,Raionul Edineţ,1,27.10896,48.03712,0.242,https://www.geonames.org/617346
+330,617341,Dubăsarii Vechi,Criuleni,1,29.19941,47.13486,0.156,https://www.geonames.org/617341
+331,617854,Molovata,Dubăsari District,1,29.11447,47.34974,0.075,https://www.geonames.org/617854
+332,618120,Căuşeni,Căuşeni,1,29.41087,46.63738,1.382,https://www.geonames.org/618120
+333,617854,Molovata,Dubăsari District,1,29.11447,47.34974,0.075,https://www.geonames.org/617854
+334,617302,Strășeni,Strășeni,1,28.60774,47.14216,1.138,https://www.geonames.org/617302
+335,617302,Strășeni,Strășeni,1,28.60774,47.14216,1.129,https://www.geonames.org/617302
+336,618060,Cobani,Rîşcani,0,27.32195,47.76718,0.477,https://www.geonames.org/618060
+337,617284,Ştefan Vodă,Stefan-Voda,1,29.66223,46.51294,0.104,https://www.geonames.org/617284
+338,617107,Volintiri,Stefan-Voda,1,29.60632,46.42733,0.352,https://www.geonames.org/617107
+339,617239,Tiraspol,Transnistria,0,29.6284,46.84275,0.873,https://www.geonames.org/617239
+340,617267,Taraclia,Cantemir,0,28.51825,46.21537,60.435,https://www.geonames.org/617267
+340,617268,Taraclia,Cantemir,0,28.2261,46.21954,78.562,https://www.geonames.org/617268
+340,617269,Taraclia,Căuşeni,1,29.11796,46.5678,0.244,https://www.geonames.org/617269
+340,617270,Taraclia,Taraclia,0,28.66628,45.90321,81.767,https://www.geonames.org/617270
+341,617267,Taraclia,Cantemir,0,28.51825,46.21537,36.958,https://www.geonames.org/617267
+341,617268,Taraclia,Cantemir,0,28.2261,46.21954,49.258,https://www.geonames.org/617268
+341,617269,Taraclia,Căuşeni,0,29.11796,46.5678,81.981,https://www.geonames.org/617269
+341,617270,Taraclia,Taraclia,1,28.66628,45.90321,0.417,https://www.geonames.org/617270
+342,617265,Taraclia de Salcie,Cahul,1,28.41955,46.01281,1.393,https://www.geonames.org/617265
+343,617263,Tarasova,Rezina,1,28.96007,47.8777,0.085,https://www.geonames.org/617263
+344,617263,Tarasova,Rezina,1,28.96007,47.8777,0.085,https://www.geonames.org/617263
+345,617262,Tartaul,Cantemir,1,28.32039,46.20671,0.178,https://www.geonames.org/617262
+346,617384,Slobozia Mare,Cahul,1,28.17397,45.5787,0.272,https://www.geonames.org/617384
+348,617187,Tvardița,Taraclia,1,28.96491,46.14826,0.597,https://www.geonames.org/617187
+349,617254,Teleneşti,Teleneşti,1,28.36478,47.50179,0.298,https://www.geonames.org/617254
+350,618161,Calfa,Anenii Noi,1,29.38049,46.9046,0.56,https://www.geonames.org/618161
+351,617248,Terebna,Raionul Edineţ,1,27.25019,48.04968,0.099,https://www.geonames.org/617248
+352,617245,Teţcani,Briceni,1,26.97555,48.18087,0.228,https://www.geonames.org/617245
+354,617239,Tiraspol,Transnistria,0,29.6284,46.84275,0.365,https://www.geonames.org/617239
+355,617215,Trinca,Briceni,0,27.11566,48.20939,0.057,https://www.geonames.org/617215
+356,617216,Trifeşti,Rezina,1,28.80484,47.67503,0.07,https://www.geonames.org/617216
+357,617213,Troiţcoe,Basarabeasca,0,29.02702,46.51361,0.199,https://www.geonames.org/617213
+358,617211,Truşeni,Chișinău Municipality,1,28.68081,47.07164,0.307,https://www.geonames.org/617211
+359,617190,Tudora,Stefan-Voda,1,30.04492,46.43661,0.416,https://www.geonames.org/617190
+360,617180,Ungheni,Ungheni,1,27.80013,47.21023,1.756,https://www.geonames.org/617180
+361,617180,Ungheni,Ungheni,1,27.80013,47.21023,1.756,https://www.geonames.org/617180
+362,617179,Unguri,Raionul Ocniţa,1,27.87025,48.39869,0.159,https://www.geonames.org/617179
+363,617176,Unţeşti,Ungheni,1,27.91,47.23,0.343,https://www.geonames.org/617176
+364,617168,Ustia,Glodeni,0,27.59273,47.66242,123.865,https://www.geonames.org/617168
+364,617170,Ustia,Dubăsari District,1,29.12406,47.25524,0.162,https://www.geonames.org/617170
+365,617168,Ustia,Glodeni,0,27.59273,47.66242,123.865,https://www.geonames.org/617168
+365,617170,Ustia,Dubăsari District,1,29.12406,47.25524,0.162,https://www.geonames.org/617170
+366,618344,Fălești,Fălești,1,27.71264,47.57667,0.422,https://www.geonames.org/618344
+367,617314,Ştefăneşti,Căuşeni,0,29.37444,46.70466,134.388,https://www.geonames.org/617314
+367,617316,Ştefăneşti,Stefan-Voda,0,29.68944,46.44563,171.594,https://www.geonames.org/617316
+367,617413,Ştefăneşti,Floreşti,1,28.43784,47.7319,0.18,https://www.geonames.org/617413
+368,618342,Făureşti,Chișinău Municipality,1,28.89632,47.14571,0.083,https://www.geonames.org/618342
+369,618342,Făureşti,Chișinău Municipality,1,28.89632,47.14571,0.083,https://www.geonames.org/618342
+370,618342,Făureşti,Chișinău Municipality,1,28.89632,47.14571,0.083,https://www.geonames.org/618342
+371,618342,Făureşti,Chișinău Municipality,1,28.89632,47.14571,0.083,https://www.geonames.org/618342
+372,618337,Feteşti,Raionul Edineţ,1,27.09898,48.16372,0.086,https://www.geonames.org/618337
+373,618337,Feteşti,Raionul Edineţ,1,27.09898,48.16372,0.086,https://www.geonames.org/618337
+374,618329,Floreşti,Floreşti,1,28.29339,47.89168,0.695,https://www.geonames.org/618329
+374,618330,Floreşti,Anenii Noi,0,29.18092,46.99744,119.375,https://www.geonames.org/618330
+374,829890,Floreşti,Ungheni,0,27.71635,47.38525,71.43,https://www.geonames.org/829890
+375,618209,Gvozdova,Floreşti,1,28.35043,47.90452,0.292,https://www.geonames.org/618209
+376,618322,Frumuşica,Floreşti,0,28.11833,47.95988,210.425,https://www.geonames.org/618322
+376,618323,Frumuşica,Leova,0,28.42796,46.55614,52.716,https://www.geonames.org/618323
+376,824156,Frumuşica,Taraclia,0,28.47419,46.08337,0.063,https://www.geonames.org/824156
+376,829654,Frumuşica,Chișinău Municipality,0,28.90239,46.89819,96.353,https://www.geonames.org/829654
+376,829880,Frumuşica,Fălești,0,27.6863,47.51502,170.154,https://www.geonames.org/829880
+377,618208,Hancăuţi,Raionul Edineţ,1,27.19039,48.04864,0.244,https://www.geonames.org/618208
+378,618098,Hiliuţi,Rîşcani,1,27.38926,47.93007,0.056,https://www.geonames.org/618098
+378,618099,Hiliuţi,Fălești,0,27.76275,47.6693,40.21,https://www.geonames.org/618099
+380,618450,Ceadîr-Lunga,Gagauzia,0,28.83078,46.06169,0.369,https://www.geonames.org/618450
+381,618450,Ceadîr-Lunga,Gagauzia,0,28.83078,46.06169,0.369,https://www.geonames.org/618450
+382,617155,Valea Perjei,Cimişlia,0,28.72297,46.62194,67.81,https://www.geonames.org/617155
+382,617156,Valea Perjei,Taraclia,1,28.92769,46.02895,0.092,https://www.geonames.org/617156
+383,618450,Ceadîr-Lunga,Gagauzia,0,28.83078,46.06169,0.369,https://www.geonames.org/618450
+384,618450,Ceadîr-Lunga,Gagauzia,0,28.83078,46.06169,0.369,https://www.geonames.org/618450
+385,618450,Ceadîr-Lunga,Gagauzia,0,28.83078,46.06169,0.369,https://www.geonames.org/618450
+386,618439,Cerlina,Floreşti,0,28.6079,48.08149,0.229,https://www.geonames.org/618439
+387,618435,Cetireni,Ungheni,1,27.91548,47.21999,0.478,https://www.geonames.org/618435
+388,618432,Cimişeni,Criuleni,1,29.12923,47.01201,0.085,https://www.geonames.org/618432
+389,618406,Cimişlia,Cimişlia,1,28.7649,46.52629,1.288,https://www.geonames.org/618406
+390,618429,Cinişeuţi,Rezina,1,28.85747,47.69735,0.123,https://www.geonames.org/618429
+391,618428,Cişmichioi,Gagauzia,0,28.38115,45.54694,0.341,https://www.geonames.org/618428
+392,618423,Cioburciu,Stefan-Voda,1,29.7538,46.68521,10.29,https://www.geonames.org/618423
+392,618424,Cioburciu,Stefan-Voda,1,29.70678,46.60133,0.657,https://www.geonames.org/618424
+393,618423,Cioburciu,Stefan-Voda,0,29.7538,46.68521,0.634,https://www.geonames.org/618423
+393,618424,Cioburciu,Stefan-Voda,0,29.70678,46.60133,9.976,https://www.geonames.org/618424
+394,618422,Cioc-Maidan,Gagauzia,0,28.82059,46.36587,0.232,https://www.geonames.org/618422
+395,617430,Şaptebani,Rîşcani,1,27.3472,47.89939,0.331,https://www.geonames.org/617430
+396,617426,Şerpeni,Anenii Noi,1,29.35083,47.02199,0.455,https://www.geonames.org/617426
+397,617426,Şerpeni,Anenii Noi,1,29.35083,47.02199,0.455,https://www.geonames.org/617426
+398,617415,Şolcani,Soroca District,1,28.11025,48.17221,0.294,https://www.geonames.org/617415
+399,617314,Ştefăneşti,Căuşeni,0,29.37444,46.70466,134.388,https://www.geonames.org/617314
+399,617316,Ştefăneşti,Stefan-Voda,0,29.68944,46.44563,171.594,https://www.geonames.org/617316
+399,617413,Ştefăneşti,Floreşti,1,28.43784,47.7319,0.18,https://www.geonames.org/617413
+400,617063,Iurceni,Nisporeni,1,28.25985,47.07954,0.061,https://www.geonames.org/617063
+401,617079,Iarova,Soroca District,1,28.04502,48.31731,0.189,https://www.geonames.org/617079
+402,617493,Roșu,Cahul,1,28.19642,45.95773,0.536,https://www.geonames.org/617493
+403,617419,Şişcani,Nisporeni,1,28.20904,46.98231,1.499,https://www.geonames.org/617419
+404,617999,Costuleni,Ungheni,1,27.91156,47.08083,0.738,https://www.geonames.org/617999
+405,617544,Puhăceni,Anenii Noi,1,29.34655,47.08949,0.481,https://www.geonames.org/617544
+406,617702,Anenii Noi,Anenii Noi,1,29.23503,46.87795,0.445,https://www.geonames.org/617702
+407,618516,Bravicea,Călăraşi,1,28.43645,47.36082,0.788,https://www.geonames.org/618516
+408,618003,Cosăuţi,Soroca District,1,28.28037,48.2266,0.693,https://www.geonames.org/618003
+409,617180,Ungheni,Ungheni,1,27.80013,47.21023,0.473,https://www.geonames.org/617180
+410,618450,Ceadîr-Lunga,Gagauzia,0,28.83078,46.06169,0.369,https://www.geonames.org/618450
+411,618259,Hogineşti,Călăraşi,1,28.31912,47.37025,0.732,https://www.geonames.org/618259
+412,617609,Peresecina,Orhei,1,28.76891,47.25509,0.205,https://www.geonames.org/617609
+413,617163,Vadul-Raşcov,Şoldăneşti,1,28.82333,47.92948,0.506,https://www.geonames.org/617163
+414,617367,Soroca,Soroca District,1,28.28489,48.15659,1.543,https://www.geonames.org/617367
+414,829862,Soroca,Glodeni,0,27.56259,47.80447,67.984,https://www.geonames.org/829862
+415,617049,Zăicani,Rîşcani,1,27.36898,47.97604,0.111,https://www.geonames.org/617049
+415,617059,Zăicani,Teleneşti,0,28.50273,47.52222,98.759,https://www.geonames.org/617059
+416,617846,Manta,Cahul,1,28.18089,45.8071,0.577,https://www.geonames.org/617846
+417,617359,Jora de Mijloc,Orhei,1,29.09404,47.47609,0.158,https://www.geonames.org/617359
+418,617781,Musaitu,Taraclia,1,28.502,45.82047,0.211,https://www.geonames.org/617781
+419,617961,Criva,Briceni,1,26.67122,48.27403,0.724,https://www.geonames.org/617961
+420,617441,Sănătăuca,Floreşti,1,28.67515,48.01312,0.162,https://www.geonames.org/617441
+421,617510,Răuțel,Fălești,1,27.82583,47.71319,1.105,https://www.geonames.org/617510
+422,617829,Medeleni,Ungheni,1,27.69182,47.29566,0.154,https://www.geonames.org/617829
+423,617566,Popeasca,Stefan-Voda,1,29.5343,46.59995,0.108,https://www.geonames.org/617566
+428,617752,Andruşul de Jos,Cahul,1,28.22042,45.98491,0.241,https://www.geonames.org/617752
+429,617684,Lebedenco,Cahul,1,28.28892,45.86259,0.555,https://www.geonames.org/617684
+430,617684,Lebedenco,Cahul,1,28.28892,45.86259,0.555,https://www.geonames.org/617684
+431,617384,Slobozia Mare,Cahul,1,28.17397,45.5787,0.272,https://www.geonames.org/617384
+432,617846,Manta,Cahul,1,28.18089,45.8071,0.577,https://www.geonames.org/617846
+433,617846,Manta,Cahul,1,28.18089,45.8071,0.577,https://www.geonames.org/617846
+434,617165,Vadul lui Isac,Cahul,1,28.17122,45.76318,0.188,https://www.geonames.org/617165
+435,617165,Vadul lui Isac,Cahul,1,28.17122,45.76318,0.188,https://www.geonames.org/617165
+436,617730,Larga Nouă,Cahul,1,28.22358,46.07153,0.296,https://www.geonames.org/617730
+437,617135,Andruşul de Sus,Cahul,1,28.24611,46.00879,0.141,https://www.geonames.org/617135
+438,617135,Andruşul de Sus,Cahul,1,28.24611,46.00879,0.141,https://www.geonames.org/617135
+439,617161,Văleni,Cahul,1,28.17605,45.632,2.49,https://www.geonames.org/617161
+440,618047,Colibaşi,Cahul,1,28.18148,45.71783,0.022,https://www.geonames.org/618047
+441,618047,Colibaşi,Cahul,1,28.18148,45.71783,0.022,https://www.geonames.org/618047
+442,618349,Giurgiuleşti,Cahul,1,28.19722,45.48167,0.122,https://www.geonames.org/618349
+443,618349,Giurgiuleşti,Cahul,1,28.19722,45.48167,0.122,https://www.geonames.org/618349
+444,618296,Găvănoasa,Cahul,1,28.38456,45.75659,0.165,https://www.geonames.org/618296
+445,618477,Burlacu,Cahul,1,28.41474,46.04729,0.366,https://www.geonames.org/618477
+446,618477,Burlacu,Cahul,1,28.41474,46.04729,0.366,https://www.geonames.org/618477
+447,617285,Alexandru Ioan Cuza,Gagauzia,0,28.45039,45.59692,1.313,https://www.geonames.org/617285
+448,617285,Alexandru Ioan Cuza,Gagauzia,0,28.45039,45.59692,1.124,https://www.geonames.org/617285
+449,617257,Tătăreşti,Strășeni,0,28.53758,47.20472,131.964,https://www.geonames.org/617257
+449,617258,Tătăreşti,Cahul,1,28.34692,46.02497,0.108,https://www.geonames.org/617258
+450,617933,Alexanderfeld,Cahul,1,28.42812,45.80855,0.263,https://www.geonames.org/617933
+451,617933,Alexanderfeld,Cahul,1,28.42812,45.80855,0.263,https://www.geonames.org/617933
+452,618504,Brînza,Cahul,1,28.17378,45.67541,0.886,https://www.geonames.org/618504
+453,618625,Badicul Moldovenesc,Cahul,1,28.26486,46.09513,0.319,https://www.geonames.org/618625
+454,618539,Chioselia Mare,Cantemir,0,28.48992,46.09982,0.69,https://www.geonames.org/618539
+455,617996,Cotihana,Cahul,1,28.24344,45.93833,0.042,https://www.geonames.org/617996
+456,618376,Doina,Cantemir,0,28.32886,46.11194,0.139,https://www.geonames.org/618376
+457,618623,Rumeanţev,Cahul,1,28.28363,46.11248,0.158,https://www.geonames.org/618623
+458,617336,Crihana Veche,Cahul,1,28.19464,45.84664,0.529,https://www.geonames.org/617336
+459,617267,Taraclia,Cantemir,0,28.51825,46.21537,36.743,https://www.geonames.org/617267
+459,617268,Taraclia,Cantemir,0,28.2261,46.21954,49.373,https://www.geonames.org/617268
+459,617269,Taraclia,Căuşeni,0,29.11796,46.5678,81.328,https://www.geonames.org/617269
+459,617270,Taraclia,Taraclia,1,28.66628,45.90321,0.72,https://www.geonames.org/617270
+460,617267,Taraclia,Cantemir,0,28.51825,46.21537,36.743,https://www.geonames.org/617267
+460,617268,Taraclia,Cantemir,0,28.2261,46.21954,49.373,https://www.geonames.org/617268
+460,617269,Taraclia,Căuşeni,0,29.11796,46.5678,81.328,https://www.geonames.org/617269
+460,617270,Taraclia,Taraclia,1,28.66628,45.90321,0.72,https://www.geonames.org/617270
+461,617187,Tvardița,Taraclia,1,28.96491,46.14826,0.72,https://www.geonames.org/617187
+462,617130,Albota de Sus,Taraclia,1,28.47545,45.96996,0.313,https://www.geonames.org/617130
+463,617155,Valea Perjei,Cimişlia,0,28.72297,46.62194,67.793,https://www.geonames.org/617155
+463,617156,Valea Perjei,Taraclia,1,28.92769,46.02895,0.215,https://www.geonames.org/617156
+464,618492,Budăi,Orhei,0,28.82101,47.43215,178.275,https://www.geonames.org/618492
+464,618493,Budăi,Teleneşti,0,28.34828,47.45728,179.201,https://www.geonames.org/618493
+464,618494,Budăi,Ialoveni,0,28.97434,46.81272,114.223,https://www.geonames.org/618494
+464,618495,Budăi,Taraclia,1,28.46403,45.84727,0.061,https://www.geonames.org/618495
+465,618614,Balabanu,Gagauzia,0,28.57603,45.93387,0.191,https://www.geonames.org/618614
+466,618078,Chirca,Anenii Noi,1,29.10925,46.92148,0.354,https://www.geonames.org/618078
+467,618527,Botnăreşti,Anenii Noi,1,29.15988,46.93004,0.02,https://www.geonames.org/618527
+468,617426,Şerpeni,Anenii Noi,1,29.35083,47.02199,0.455,https://www.geonames.org/617426
+469,618550,Bogdăneşti,Briceni,1,27.001,48.14034,0.039,https://www.geonames.org/618550
+470,618586,Baimaclia,Căuşeni,0,29.09652,46.58945,70.246,https://www.geonames.org/618586
+470,618587,Baimaclia,Cantemir,1,28.38888,46.18749,0.241,https://www.geonames.org/618587
+471,617722,Ţiganca,Cantemir,1,28.15546,46.23036,0.104,https://www.geonames.org/617722
+472,617929,Cîrpeşti,Cantemir,1,28.33929,46.25937,0.278,https://www.geonames.org/617929
+473,617899,Lingura,Cantemir,1,28.32283,46.23139,0.179,https://www.geonames.org/617899
+474,618244,Goteşti,Cantemir,1,28.17625,46.13592,1.282,https://www.geonames.org/618244
+475,617918,Lărguţa,Cantemir,1,28.31978,46.30255,0.336,https://www.geonames.org/617918
+476,618056,Cociulia,Cantemir,1,28.41505,46.35681,0.34,https://www.geonames.org/618056
+477,618445,Ciobalaccia,Cantemir,1,28.28305,46.17243,0.896,https://www.geonames.org/618445
+478,617586,Pleşeni,Cantemir,1,28.34252,46.35637,0.766,https://www.geonames.org/617586
+479,617894,Lipoveni,Cimişlia,1,28.7598,46.73352,0.364,https://www.geonames.org/617894
+480,617562,Porumbrei,Cimişlia,1,28.81312,46.68942,0.06,https://www.geonames.org/617562
+481,617474,Sagaidac,Anenii Noi,0,29.02755,47.02609,43.051,https://www.geonames.org/617474
+481,617475,Sagaidac,Cimişlia,1,28.8457,46.66217,0.685,https://www.geonames.org/617475
+482,617290,Suric,Cimişlia,1,28.87488,46.63018,0.122,https://www.geonames.org/617290
+483,617809,Mihailovca,Floreşti,0,28.25458,47.79882,148.685,https://www.geonames.org/617809
+483,617810,Mihailovca,Sîngerei,0,28.26242,47.59016,126.942,https://www.geonames.org/617810
+483,617811,Mihailovca,Transnistria,0,29.11837,47.48465,105.717,https://www.geonames.org/617811
+483,617812,Mihailovca,Cimişlia,1,28.92996,46.55239,1.078,https://www.geonames.org/617812
+484,618411,Ciucur-Mingir,Cimişlia,1,28.75524,46.43892,0.333,https://www.geonames.org/618411
+485,618406,Cimişlia,Cimişlia,1,28.7649,46.52629,1.506,https://www.geonames.org/618406
+486,618406,Cimişlia,Cimişlia,1,28.7649,46.52629,1.506,https://www.geonames.org/618406
+487,618454,Călăraşi,Călăraşi,1,28.30953,47.25548,0.702,https://www.geonames.org/618454
+488,618516,Bravicea,Călăraşi,1,28.43645,47.36082,0.788,https://www.geonames.org/618516
+489,617188,Tuzara,Călăraşi,1,28.304,47.24243,0.062,https://www.geonames.org/617188
+490,617619,Păuleşti,Călăraşi,1,28.37194,47.26886,0.101,https://www.geonames.org/617619
+491,618259,Hogineşti,Călăraşi,1,28.31912,47.37025,0.732,https://www.geonames.org/618259
+492,618246,Horodişte,Donduşeni,0,27.79174,48.26526,121.707,https://www.geonames.org/618246
+492,618247,Horodişte,Rîşcani,0,27.26303,47.95369,110.572,https://www.geonames.org/618247
+492,618248,Horodişte,Rezina,0,28.94498,47.61394,68.572,https://www.geonames.org/618248
+492,618249,Horodişte,Călăraşi,1,28.2527,47.20958,0.636,https://www.geonames.org/618249
+493,617249,Temeleuţi,Floreşti,0,28.49956,47.97949,86.821,https://www.geonames.org/617249
+493,617250,Temeleuţi,Ungheni,0,28.07343,47.2538,0.075,https://www.geonames.org/617250
+494,617109,Vălcineţ,Raionul Ocniţa,0,27.73234,48.45139,135.391,https://www.geonames.org/617109
+494,617110,Vălcineţ,Călăraşi,1,28.12694,47.26808,0.56,https://www.geonames.org/617110
+495,617364,Şipoteni,Hînceşti,0,28.45353,46.94193,41.903,https://www.geonames.org/617364
+495,617408,Sipoteni,Călăraşi,1,28.19655,47.27988,0.412,https://www.geonames.org/617408
+496,617587,Pituşca,Călăraşi,1,28.42247,47.23602,0.348,https://www.geonames.org/617587
+497,618270,Hirova,Călăraşi,1,28.28203,47.41121,0.208,https://www.geonames.org/618270
+498,618393,Dereneu,Călăraşi,1,28.24521,47.38158,0.227,https://www.geonames.org/618393
+499,618619,Bahmut,Călăraşi,1,28.11454,47.32347,0.159,https://www.geonames.org/618619
+501,829956,Fîrladenii Noi,Căuşeni,1,29.30261,46.75131,0.114,https://www.geonames.org/829956
+502,618103,Hagimus,Căuşeni,1,29.48502,46.75519,1.843,https://www.geonames.org/618103
+503,617183,Ucrainca,Căuşeni,1,29.27548,46.43229,0.481,https://www.geonames.org/617183
+504,617231,Tocuz,Căuşeni,1,29.29943,46.52631,0.16,https://www.geonames.org/617231
+505,618413,Ciufleşti,Căuşeni,1,29.00075,46.62284,0.124,https://www.geonames.org/618413
+506,618586,Baimaclia,Căuşeni,0,29.09652,46.58945,0.046,https://www.geonames.org/618586
+506,618587,Baimaclia,Cantemir,1,28.38888,46.18749,70.343,https://www.geonames.org/618587
+507,618455,Căinari,Căuşeni,1,29.04833,46.68196,0.776,https://www.geonames.org/618455
+508,617267,Taraclia,Cantemir,0,28.51825,46.21537,60.407,https://www.geonames.org/617267
+508,617268,Taraclia,Cantemir,0,28.2261,46.21954,78.535,https://www.geonames.org/617268
+508,617269,Taraclia,Căuşeni,1,29.11796,46.5678,0.244,https://www.geonames.org/617269
+508,617270,Taraclia,Taraclia,0,28.66628,45.90321,81.742,https://www.geonames.org/617270
+509,618620,Baccealia,Căuşeni,1,29.28289,46.69306,0.103,https://www.geonames.org/618620
+510,617935,Chircăieşti,Căuşeni,1,29.03333,46.66667,38.184,https://www.geonames.org/617935
+510,618075,Chircăieşti,Căuşeni,1,29.52592,46.71913,0.539,https://www.geonames.org/618075
+512,617467,Sălcuţa,Căuşeni,1,29.24882,46.59544,0.561,https://www.geonames.org/617467
+513,617271,Tănătari,Căuşeni,1,29.41519,46.72566,0.73,https://www.geonames.org/617271
+514,617602,Pervomaisc,Transnistria,0,29.9617,46.73253,66.599,https://www.geonames.org/617602
+514,617603,Pervomaisc,Transnistria,0,29.21536,47.67896,109.518,https://www.geonames.org/617603
+514,617604,Pervomaisc,Fălești,0,27.97625,47.63302,133.787,https://www.geonames.org/617604
+514,617605,Pervomaisc,Căuşeni,1,29.09089,46.69857,0.133,https://www.geonames.org/617605
+515,617183,Ucrainca,Căuşeni,1,29.27548,46.43229,0.481,https://www.geonames.org/617183
+516,617055,Zaim,Căuşeni,1,29.34825,46.61939,0.201,https://www.geonames.org/617055
+517,617854,Molovata,Dubăsari District,1,29.11447,47.34974,0.075,https://www.geonames.org/617854
+518,617168,Ustia,Glodeni,0,27.59273,47.66242,123.865,https://www.geonames.org/617168
+518,617170,Ustia,Dubăsari District,1,29.12406,47.25524,0.162,https://www.geonames.org/617170
+519,617324,Roşieticii Vechi,Floreşti,1,28.4,47.81306,0.803,https://www.geonames.org/617324
+520,618275,Ghindești,Floreşti,1,28.37679,47.85482,0.165,https://www.geonames.org/618275
+521,618383,Domulgeni,Floreşti,1,28.43623,47.79187,0.061,https://www.geonames.org/618383
+522,617327,Prodăneştii Vechi,Floreşti,1,28.44432,47.71461,0.226,https://www.geonames.org/617327
+523,618552,Bobuleşti,Floreşti,1,28.35096,47.8808,0.106,https://www.geonames.org/618552
+524,617123,Viişoara,Raionul Edineţ,1,27.04498,48.09527,0.149,https://www.geonames.org/617123
+524,617124,Viişoara,Glodeni,0,27.44804,47.61731,61.13,https://www.geonames.org/617124
+524,831482,Viişoara,Stefan-Voda,0,29.82538,46.54637,271.35,https://www.geonames.org/831482
+525,617346,Bădragii Vechi,Raionul Edineţ,1,27.10896,48.03712,0.242,https://www.geonames.org/617346
+526,618518,Brătuşeni,Raionul Edineţ,1,27.40124,48.07129,0.857,https://www.geonames.org/618518
+527,617925,Chiurt,Raionul Edineţ,1,27.34291,48.06131,0.21,https://www.geonames.org/617925
+528,617733,Chetroşica Nouă,Raionul Edineţ,1,27.4769,48.11725,0.223,https://www.geonames.org/617733
+529,618253,Gordineşti,Raionul Edineţ,1,27.16981,48.15926,0.205,https://www.geonames.org/618253
+529,618254,Gordineşti,Rezina,0,28.80333,47.69426,132.261,https://www.geonames.org/618254
+530,617168,Ustia,Glodeni,1,27.59273,47.66242,0.061,https://www.geonames.org/617168
+530,617170,Ustia,Dubăsari District,0,29.12406,47.25524,123.756,https://www.geonames.org/617170
+531,617330,Limbenii Vechi,Glodeni,1,27.60822,47.69151,0.239,https://www.geonames.org/617330
+532,618150,Camenca,Rîşcani,0,27.36262,47.82683,0.078,https://www.geonames.org/618150
+532,618453,Camenca,Transnistria,0,28.69899,48.03233,102.092,https://www.geonames.org/618453
+533,617679,Limbenii Noi,Glodeni,1,27.62507,47.72399,0.351,https://www.geonames.org/617679
+534,618399,Danu,Glodeni,1,27.49663,47.83077,0.296,https://www.geonames.org/618399
+535,618110,Cajba,Glodeni,1,27.43912,47.72566,0.151,https://www.geonames.org/618110
+536,617340,Fundurii Vechi,Glodeni,1,27.71693,47.74195,0.363,https://www.geonames.org/617340
+537,617652,Duşmani,Glodeni,1,27.48032,47.7195,0.174,https://www.geonames.org/617652
+538,618415,Ciuciulea,Glodeni,1,27.48475,47.65899,0.221,https://www.geonames.org/618415
+539,617954,Cuhneşti,Glodeni,1,27.37453,47.6568,0.12,https://www.geonames.org/617954
+540,618540,Balatina,Glodeni,1,27.34349,47.69459,0.234,https://www.geonames.org/618540
+541,617297,Sturzovca,Glodeni,1,27.72198,47.80394,0.426,https://www.geonames.org/617297
+542,617993,Hînceşti,Hînceşti,1,28.58999,46.83089,0.23,https://www.geonames.org/617993
+542,618306,Hînceşti,Fălești,0,27.50234,47.54896,114.485,https://www.geonames.org/618306
+543,617993,Hînceşti,Hînceşti,1,28.58999,46.83089,0.23,https://www.geonames.org/617993
+543,618306,Hînceşti,Fălești,0,27.50234,47.54896,114.485,https://www.geonames.org/618306
+544,618129,Cărpineni,Hînceşti,1,28.34427,46.7647,0.148,https://www.geonames.org/618129
+545,618554,Bobeica,Nisporeni,0,28.46064,46.98441,0.133,https://www.geonames.org/618554
+546,618554,Bobeica,Nisporeni,0,28.46064,46.98441,0.133,https://www.geonames.org/618554
+547,618463,Bujor,Hînceşti,1,28.26293,46.92444,0.548,https://www.geonames.org/618463
+548,618312,Fîrlădeni,Hînceşti,1,28.69033,46.78626,0.338,https://www.geonames.org/618312
+548,618343,Fîrlădeni,Căuşeni,0,29.36521,46.78888,51.718,https://www.geonames.org/618343
+549,618312,Fîrlădeni,Hînceşti,1,28.69033,46.78626,0.338,https://www.geonames.org/618312
+549,618343,Fîrlădeni,Căuşeni,0,29.36521,46.78888,51.718,https://www.geonames.org/618343
+550,618425,Cioara,Hînceşti,1,28.22243,46.73495,0.303,https://www.geonames.org/618425
+551,617801,Mireşti,Hînceşti,1,28.25407,46.969,0.081,https://www.geonames.org/617801
+552,617801,Mireşti,Hînceşti,1,28.25407,46.969,0.081,https://www.geonames.org/617801
+553,618134,Caracui,Hînceşti,1,28.54286,46.69997,0.535,https://www.geonames.org/618134
+554,618155,Călmăţui,Hînceşti,1,28.21142,46.78386,0.72,https://www.geonames.org/618155
+555,617456,Sărăteni,Hînceşti,1,28.16729,46.8576,0.123,https://www.geonames.org/617456
+555,617457,Sărăteni,Leova,0,28.46625,46.60959,35.668,https://www.geonames.org/617457
+556,617664,Obileni,Hînceşti,1,28.16305,46.87835,0.227,https://www.geonames.org/617664
+557,618196,Ialoveni,Ialoveni,1,28.78153,46.94357,0.339,https://www.geonames.org/618196
+558,618597,Bardar,Ialoveni,1,28.66982,46.90273,0.242,https://www.geonames.org/618597
+559,618132,Cărbuna,Ialoveni,1,28.95396,46.71173,0.502,https://www.geonames.org/618132
+560,618000,Costeşti,Rîşcani,0,27.25947,47.85791,158.096,https://www.geonames.org/618000
+560,618001,Costeşti,Ialoveni,1,28.76235,46.86549,0.487,https://www.geonames.org/618001
+560,618002,Costeşti,Hînceşti,0,28.20592,46.87372,42.656,https://www.geonames.org/618002
+561,618305,Gangura,Ialoveni,1,29.00756,46.73315,0.426,https://www.geonames.org/618305
+562,618304,Hansca,Ialoveni,1,28.75136,46.83318,0.062,https://www.geonames.org/618304
+563,618250,Horești,Fălești,0,27.58047,47.43184,118.557,https://www.geonames.org/618250
+563,618251,Horeşti,Ialoveni,1,28.87427,46.8254,0.301,https://www.geonames.org/618251
+564,618245,Horodca,Hînceşti,0,28.48958,47.04577,0.24,https://www.geonames.org/618245
+564,864913,Horodca,Nisporeni,0,28.45464,47.05916,3.197,https://www.geonames.org/864913
+565,617856,Malcoci,Ialoveni,1,28.63151,47.02583,0.48,https://www.geonames.org/617856
+566,617851,Mileştii Mici,Ialoveni,1,28.80233,46.90644,0.481,https://www.geonames.org/617851
+567,617859,Moleşti,Glodeni,0,27.34793,47.8023,156.196,https://www.geonames.org/617859
+567,617864,Moleşti,Ialoveni,1,28.7769,46.78756,0.214,https://www.geonames.org/617864
+568,617756,Nimoreni,Ialoveni,1,28.66768,47.00731,0.193,https://www.geonames.org/617756
+569,617557,Pojăreni,Ialoveni,1,28.69128,46.88707,0.294,https://www.geonames.org/617557
+570,617543,Puhoi,Ialoveni,1,29.03704,46.8233,0.619,https://www.geonames.org/617543
+571,617505,Răzeni,Ialoveni,1,28.89976,46.76884,0.416,https://www.geonames.org/617505
+572,617675,Ruseştii Noi,Ialoveni,1,28.65115,46.92755,0.12,https://www.geonames.org/617675
+573,617380,Sociteni,Ialoveni,1,28.72162,46.94188,0.246,https://www.geonames.org/617380
+574,617288,Suruceni,Ialoveni,1,28.66331,46.97911,0.551,https://www.geonames.org/617288
+575,617194,Ţipala,Ialoveni,1,28.97422,46.83028,0.362,https://www.geonames.org/617194
+576,617182,Ulmu,Ialoveni,1,28.54643,47.01842,0.103,https://www.geonames.org/617182
+576,824118,Ulmu,Transnistria,0,29.10569,47.74717,91.346,https://www.geonames.org/824118
+577,617150,Văratic,Rîşcani,0,27.26067,47.9172,183.349,https://www.geonames.org/617150
+577,824143,Văratic,Ialoveni,1,29.06411,46.81059,0.162,https://www.geonames.org/824143
+578,617140,Văsieni,Teleneşti,0,28.44351,47.46002,56.034,https://www.geonames.org/617140
+578,617141,Văsieni,Ialoveni,1,28.59216,46.96666,0.046,https://www.geonames.org/617141
+579,617034,Zîmbreni,Ialoveni,1,28.84595,46.83887,0.196,https://www.geonames.org/617034
+580,617904,Leova,Leova,1,28.25298,46.48195,0.443,https://www.geonames.org/617904
+581,617081,Iargara,Cantemir,0,28.42676,46.4252,0.975,https://www.geonames.org/617081
+582,618532,Borogani,Cantemir,0,28.52127,46.37074,0.208,https://www.geonames.org/618532
+583,618111,Cazangic,Leova,1,28.43498,46.50843,0.105,https://www.geonames.org/618111
+584,618451,Ceadîr,Leova,1,28.40656,46.67168,0.166,https://www.geonames.org/618451
+585,618048,Colibabovca,Leova,1,28.4258,46.65206,0.48,https://www.geonames.org/618048
+586,617946,Cupcui,Leova,1,28.35814,46.51705,0.186,https://www.geonames.org/617946
+587,617985,Covurlui,Leova,1,28.40144,46.59056,0.424,https://www.geonames.org/617985
+588,618335,Filipeni,Leova,1,28.32587,46.44149,0.428,https://www.geonames.org/618335
+589,617641,Orac,Leova,1,28.46012,46.66691,0.343,https://www.geonames.org/617641
+590,617458,Sărata-Răzeşi,Leova,1,28.26508,46.61553,0.27,https://www.geonames.org/617458
+591,617459,Sărata Nouă,Leova,1,28.38843,46.49307,0.507,https://www.geonames.org/617459
+591,617724,Sărata Nouă,Fălești,0,27.79135,47.4993,121.117,https://www.geonames.org/617724
+592,617277,Sîrma,Leova,1,28.24909,46.52668,0.36,https://www.geonames.org/617277
+593,617243,Tigheci,Cantemir,0,28.37726,46.3877,0.222,https://www.geonames.org/617243
+594,617233,Tochile-Răducani,Leova,1,28.2443,46.57698,0.283,https://www.geonames.org/617233
+595,617229,Tomai,Leova,1,28.32178,46.57352,55.35,https://www.geonames.org/617229
+595,617230,Tomai,Gagauzia,0,28.76634,46.18546,0.408,https://www.geonames.org/617230
+596,617097,Vozneseni,Leova,1,28.46864,46.58295,0.219,https://www.geonames.org/617097
+597,617753,Nisporeni,Nisporeni,1,28.17098,47.08025,1.202,https://www.geonames.org/617753
+598,617431,Şendreni,Nisporeni,1,28.18386,47.12672,0.263,https://www.geonames.org/617431
+599,618408,Ciuteşti,Nisporeni,1,28.12204,47.17743,0.227,https://www.geonames.org/618408
+600,618419,Cioreşti,Nisporeni,1,28.22094,47.16565,0.108,https://www.geonames.org/618419
+601,617804,Mileşti,Nisporeni,1,28.03932,47.22273,0.341,https://www.geonames.org/617804
+602,618574,Berezlogi,Orhei,1,28.93388,47.43699,0.035,https://www.geonames.org/618574
+603,618558,Bieşti,Orhei,1,28.85717,47.51696,0.522,https://www.geonames.org/618558
+604,618541,Bolohan,Orhei,1,28.87483,47.43137,0.273,https://www.geonames.org/618541
+605,618487,Bulăieşti,Orhei,1,28.97931,47.47693,0.164,https://www.geonames.org/618487
+606,618086,Chiperceni,Orhei,1,28.83799,47.52197,0.141,https://www.geonames.org/618086
+607,618181,Isacova,Orhei,1,28.71957,47.3686,0.253,https://www.geonames.org/618181
+608,831039,Neculăieuca,Orhei,1,28.69271,47.35985,0.301,https://www.geonames.org/831039
+609,617883,Pelivan,Orhei,1,28.7786,47.4078,0.492,https://www.geonames.org/617883
+609,831025,Pelivan,Orhei,1,28.77573,47.40388,0.096,https://www.geonames.org/831025
+610,617609,Peresecina,Orhei,1,28.76891,47.25509,0.205,https://www.geonames.org/617609
+611,617916,Piatra,Orhei,1,28.89623,47.36315,0.32,https://www.geonames.org/617916
+612,824126,Podgoreni,Rezina,0,28.77868,47.56112,0.135,https://www.geonames.org/824126
+613,617577,Pohorniceni,Orhei,1,28.88289,47.37292,0.076,https://www.geonames.org/617577
+614,617575,Pohrebeni,Orhei,1,28.90942,47.55629,0.124,https://www.geonames.org/617575
+615,617224,Trebujeni,Orhei,1,28.97418,47.31336,0.163,https://www.geonames.org/617224
+616,617138,Vatici,Orhei,1,28.62379,47.33966,0.479,https://www.geonames.org/617138
+617,617057,Zahoreni,Rezina,0,28.72775,47.57673,0.23,https://www.geonames.org/617057
+618,618521,Branişte,Rîşcani,1,27.25296,47.79827,0.219,https://www.geonames.org/618521
+619,618000,Costeşti,Rîşcani,1,27.25947,47.85791,0.1,https://www.geonames.org/618000
+619,618001,Costeşti,Ialoveni,0,28.76235,46.86549,158.173,https://www.geonames.org/618001
+619,618002,Costeşti,Hînceşti,0,28.20592,46.87372,130.684,https://www.geonames.org/618002
+620,863763,Nihoreni,Rîşcani,1,27.56194,47.93556,0.443,https://www.geonames.org/863763
+621,617530,Răcăria,Rîşcani,1,27.61335,47.9105,0.926,https://www.geonames.org/617530
+622,618227,Grinăuţi,Rîşcani,1,27.78177,47.88177,0.263,https://www.geonames.org/618227
+622,829596,Grinăuţi,Raionul Ocniţa,0,27.46713,48.31331,53.245,https://www.geonames.org/829596
+623,617520,Recea,Rîşcani,1,27.67117,47.89429,0.612,https://www.geonames.org/617520
+623,617521,Recea,Strășeni,0,28.57792,47.22443,101.41,https://www.geonames.org/617521
+624,618640,Aluniş,Rîşcani,1,27.65408,47.84704,0.172,https://www.geonames.org/618640
+625,617858,Malinovscoe,Rîşcani,1,27.50647,47.88445,0.355,https://www.geonames.org/617858
+626,617807,Mihăileni,Rîşcani,1,27.61681,48.04017,0.093,https://www.geonames.org/617807
+626,824086,Mihăileni,Briceni,0,27.25143,48.24599,35.389,https://www.geonames.org/824086
+627,618246,Horodişte,Donduşeni,0,27.79174,48.26526,52.536,https://www.geonames.org/618246
+627,618247,Horodişte,Rîşcani,1,27.26303,47.95369,0.26,https://www.geonames.org/618247
+627,618248,Horodişte,Rezina,0,28.94498,47.61394,131.475,https://www.geonames.org/618248
+627,618249,Horodişte,Călăraşi,0,28.2527,47.20958,111.348,https://www.geonames.org/618249
+628,617482,Rîşcani,Rîşcani,1,27.56669,47.94829,1.678,https://www.geonames.org/617482
+628,617484,Rîşcani,Chișinău Municipality,0,28.86396,47.05309,140.937,https://www.geonames.org/617484
+629,617502,Rezina,Rezina,1,28.96769,47.74857,0.545,https://www.geonames.org/617502
+629,617503,Rezina,Ungheni,0,27.87646,47.21578,100.747,https://www.geonames.org/617503
+630,617502,Rezina,Rezina,1,28.96769,47.74857,0.708,https://www.geonames.org/617502
+630,617503,Rezina,Ungheni,0,27.87646,47.21578,100.74,https://www.geonames.org/617503
+631,830848,Boşerniţa,Rezina,1,28.98131,47.78648,0.245,https://www.geonames.org/830848
+632,617072,Echimăuţi,Rezina,1,28.90138,47.69381,0.088,https://www.geonames.org/617072
+633,618253,Gordineşti,Raionul Edineţ,0,27.16981,48.15926,132.144,https://www.geonames.org/618253
+633,618254,Gordineşti,Rezina,1,28.80333,47.69426,0.377,https://www.geonames.org/618254
+634,618246,Horodişte,Donduşeni,0,27.79174,48.26526,112.442,https://www.geonames.org/618246
+634,618247,Horodişte,Rîşcani,0,27.26303,47.95369,131.259,https://www.geonames.org/618247
+634,618248,Horodişte,Rezina,1,28.94498,47.61394,0.125,https://www.geonames.org/618248
+634,618249,Horodişte,Călăraşi,0,28.2527,47.20958,68.734,https://www.geonames.org/618249
+635,618195,Ignăţei,Rezina,1,28.66167,47.68156,0.08,https://www.geonames.org/618195
+636,617923,Lalova,Rezina,1,29.01918,47.56525,0.705,https://www.geonames.org/617923
+637,617898,Lipceni,Rezina,1,28.871,47.80852,0.106,https://www.geonames.org/617898
+638,831049,Pripiceni-Curchi,Rezina,1,28.77986,47.68519,0.499,https://www.geonames.org/831049
+639,617725,Saharna Nouă,Rezina,1,28.95578,47.67677,0.143,https://www.geonames.org/617725
+640,617371,Solonceni,Rezina,1,29.00458,47.82845,0.095,https://www.geonames.org/617371
+641,617107,Volintiri,Stefan-Voda,1,29.60632,46.42733,0.352,https://www.geonames.org/617107
+642,617272,Talmaza,Stefan-Voda,1,29.66651,46.63679,0.877,https://www.geonames.org/617272
+643,618022,Crocmaz,Stefan-Voda,1,29.98525,46.45135,0.228,https://www.geonames.org/618022
+644,618136,Carahasani,Stefan-Voda,1,29.81175,46.46633,0.219,https://www.geonames.org/618136
+645,617190,Tudora,Stefan-Voda,1,30.04492,46.43661,0.416,https://www.geonames.org/617190
+646,617525,Răscăieţi,Stefan-Voda,1,29.78265,46.57346,0.511,https://www.geonames.org/617525
+647,617525,Răscăieţi,Stefan-Voda,1,29.78265,46.57346,0.391,https://www.geonames.org/617525
+648,617542,Purcari,Stefan-Voda,1,29.86192,46.53814,0.486,https://www.geonames.org/617542
+649,617566,Popeasca,Stefan-Voda,1,29.5343,46.59995,0.108,https://www.geonames.org/617566
+650,618022,Crocmaz,Stefan-Voda,1,29.98525,46.45135,0.228,https://www.geonames.org/618022
+651,618338,Feşteliţa,Stefan-Voda,1,29.56658,46.54333,0.183,https://www.geonames.org/618338
+652,617648,Olăneşti,Stefan-Voda,1,29.92115,46.49659,0.515,https://www.geonames.org/617648
+653,617272,Talmaza,Stefan-Voda,1,29.66651,46.63679,0.877,https://www.geonames.org/617272
+654,618140,Căplani,Stefan-Voda,1,29.87242,46.38521,0.127,https://www.geonames.org/618140
+655,617648,Olăneşti,Stefan-Voda,1,29.92115,46.49659,0.515,https://www.geonames.org/617648
+656,617529,Racovăt,Soroca District,1,28.40257,48.07892,0.079,https://www.geonames.org/617529
+657,618439,Cerlina,Floreşti,0,28.6079,48.08149,0.292,https://www.geonames.org/618439
+658,617765,Nimereuca,Floreşti,0,28.53361,48.11296,0.295,https://www.geonames.org/617765
+659,617102,Vărăncău,Soroca District,1,28.5126,48.06723,0.254,https://www.geonames.org/617102
+659,617103,Vărăncău,Transnistria,0,29.11779,47.70498,60.484,https://www.geonames.org/617103
+660,617079,Iarova,Soroca District,1,28.04502,48.31731,0.189,https://www.geonames.org/617079
+661,617517,Redi-Cereşnovăţ,Soroca District,1,28.31266,48.06339,0.56,https://www.geonames.org/617517
+663,617370,Soloneţ,Floreşti,0,28.40455,47.99888,0.345,https://www.geonames.org/617370
+664,824096,Zastînca,Soroca District,1,28.29348,48.13119,1.925,https://www.geonames.org/824096
+665,618545,Bulboci,Soroca District,1,28.08247,48.04166,0.374,https://www.geonames.org/618545
+666,617425,Şestaci,Şoldăneşti,1,28.75453,47.86013,0.451,https://www.geonames.org/617425
+666,831191,Şestaci,Sîngerei,0,28.28981,47.62248,43.52,https://www.geonames.org/831191
+667,617468,Salcia,Anenii Noi,0,29.16979,46.94426,116.602,https://www.geonames.org/617468
+667,617470,Salcia,Şoldăneşti,1,28.734,47.9486,0.368,https://www.geonames.org/617470
+667,824165,Salcia,Taraclia,0,28.51319,45.87376,231.417,https://www.geonames.org/824165
+668,824101,Rogojeni,Floreşti,0,28.40739,47.82579,2.926,https://www.geonames.org/824101
+669,618386,Dobruşa,Şoldăneşti,1,28.59342,47.78655,0.024,https://www.geonames.org/618386
+669,831051,Dobruşa,Teleneşti,0,28.55649,47.614,19.401,https://www.geonames.org/831051
+670,617988,Cotiujenii Mari,Şoldăneşti,1,28.55514,47.84503,0.355,https://www.geonames.org/617988
+671,618085,Chipeşca,Şoldăneşti,1,28.60792,47.76223,0.556,https://www.geonames.org/618085
+672,617465,Sămăşcani,Şoldăneşti,1,28.69259,47.75476,0.238,https://www.geonames.org/617465
+673,618405,Comrat,Gagauzia,0,28.65713,46.29488,0.7,https://www.geonames.org/618405
+674,618405,Comrat,Gagauzia,0,28.65713,46.29488,0.7,https://www.geonames.org/618405
+675,618405,Comrat,Gagauzia,0,28.65713,46.29488,0.7,https://www.geonames.org/618405
+676,618072,Chirsova,Gagauzia,0,28.64755,46.23062,0.33,https://www.geonames.org/618072
+677,618491,Bugeac,Gagauzia,0,28.6625,46.36554,0.272,https://www.geonames.org/618491
+678,618629,Avdarma,Gagauzia,0,28.83814,46.25158,0.28,https://www.geonames.org/618629
+679,618629,Avdarma,Gagauzia,0,28.83814,46.25158,0.28,https://www.geonames.org/618629
+680,618422,Cioc-Maidan,Gagauzia,0,28.82059,46.36587,0.232,https://www.geonames.org/618422
+681,618405,Comrat,Gagauzia,0,28.65713,46.29488,0.7,https://www.geonames.org/618405
+682,617094,Vulcăneşti,Nisporeni,0,28.1906,47.15399,164.435,https://www.geonames.org/617094
+682,617096,Vulcăneşti,Gagauzia,0,28.40613,45.68492,0.414,https://www.geonames.org/617096
+683,618450,Ceadîr-Lunga,Gagauzia,0,28.83078,46.06169,0.667,https://www.geonames.org/618450
+684,618114,Cazaclia,Gagauzia,0,28.66272,46.00729,0.138,https://www.geonames.org/618114
+684,864989,Cazaclia,Cahul,0,28.33917,45.97139,25.3,https://www.geonames.org/864989
+685,618068,Chiştelniţa,Teleneşti,1,28.66106,47.5688,0.261,https://www.geonames.org/618068
+686,618112,Căzăneşti,Teleneşti,1,28.47415,47.61354,0.169,https://www.geonames.org/618112
+687,618271,Hirişeni,Teleneşti,1,28.28283,47.4357,0.608,https://www.geonames.org/618271
+688,618271,Hirişeni,Teleneşti,1,28.28283,47.4357,0.608,https://www.geonames.org/618271
+689,617814,Mihălaşa,Teleneşti,1,28.34111,47.49551,0.097,https://www.geonames.org/617814
+690,617766,Negureni,Teleneşti,1,28.5086,47.60149,0.114,https://www.geonames.org/617766
+691,617640,Ordăşei,Teleneşti,1,28.49824,47.68507,0.255,https://www.geonames.org/617640
+692,617588,Pistruieni,Teleneşti,1,28.48974,47.69232,0.124,https://www.geonames.org/617588
+693,617343,Brînzenii Vechi,Teleneşti,1,28.47298,47.65768,0.16,https://www.geonames.org/617343
+694,618112,Căzăneşti,Teleneşti,1,28.47415,47.61354,0.169,https://www.geonames.org/618112
+695,617058,Zagarancea,Ungheni,1,27.766,47.24504,0.051,https://www.geonames.org/617058
+696,617773,Năpădeni,Ungheni,1,28.14729,47.40145,0.716,https://www.geonames.org/617773
+697,617157,Valea Mare,Ungheni,1,27.83162,47.14177,2.452,https://www.geonames.org/617157
+698,618661,Agronomovca,Ungheni,1,27.89244,47.34875,0.087,https://www.geonames.org/618661
+699,829835,Blindeşti,Ungheni,1,27.68,47.31338,0.569,https://www.geonames.org/829835
+700,618332,Floreni,Anenii Noi,0,28.99201,46.93709,110.269,https://www.geonames.org/618332
+700,829882,Floreni,Ungheni,1,27.66458,47.34678,0.12,https://www.geonames.org/829882
+701,618289,Gherman,Ungheni,1,27.60542,47.36261,0.394,https://www.geonames.org/618289
+702,863770,Cioropcani,Ungheni,1,27.69421,47.39622,0.244,https://www.geonames.org/863770
+703,617698,Boghenii Noi,Ungheni,1,28.00796,47.42777,0.363,https://www.geonames.org/617698
+704,617870,Măcăreşti,Ungheni,1,27.97251,47.05266,0.281,https://www.geonames.org/617870
+705,617870,Măcăreşti,Ungheni,1,27.97251,47.05266,0.281,https://www.geonames.org/617870
+706,617409,Sineşti,Ungheni,1,28.04809,47.39647,0.123,https://www.geonames.org/617409
+708,617829,Medeleni,Ungheni,1,27.69182,47.29566,0.154,https://www.geonames.org/617829
+709,617235,Todirești,Ungheni,1,27.82245,47.31695,0.605,https://www.geonames.org/617235
+709,617236,Todireşti,Anenii Noi,0,29.08313,46.90922,105.751,https://www.geonames.org/617236
+710,617354,Floriţoaia Veche,Ungheni,1,27.90447,47.20146,0.248,https://www.geonames.org/617354
+711,618433,Cigîrleni,Ialoveni,1,28.82803,46.75615,0.562,https://www.geonames.org/618433
+713,618472,Buşila,Ungheni,1,27.80995,47.38926,0.237,https://www.geonames.org/618472
+714,617155,Valea Perjei,Cimişlia,0,28.72297,46.62194,0.628,https://www.geonames.org/617155
+714,617156,Valea Perjei,Taraclia,1,28.92769,46.02895,68.104,https://www.geonames.org/617156
+715,617119,Vinogradovca,Taraclia,1,28.5327,45.80263,0.167,https://www.geonames.org/617119
+716,617195,Ţînţăreni,Teleneşti,0,28.56297,47.57195,92.013,https://www.geonames.org/617195
+716,617196,Ţînţăreni,Anenii Noi,1,29.13528,46.90294,7.666,https://www.geonames.org/617196

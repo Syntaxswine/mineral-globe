@@ -3,33 +3,33 @@
     {
       "file": "Vugg-index-001.js",
       "bytes": 25165861,
-      "sha256": "f73a334120627ba7f3cb9903895ac8e9776e9ac1ad8418efa1035abdf628bf1c"
+      "sha256": "be9d6bf8c432700007456e1c8f0cabc980a77a6799ddd338924ff0463a61a324"
     },
     {
       "file": "Vugg-index-002.js",
       "bytes": 25165861,
-      "sha256": "8e7b13ab29de9b07284257ea3c5ac31c5abc2a426b0d87d820a951570f565dc5"
+      "sha256": "8913dc3e67ee2b0ffe9ccc6182d6fcdbfd0af2a4d409365a4c6eb878f36158c6"
     },
     {
       "file": "Vugg-index-003.js",
-      "bytes": 18653061,
-      "sha256": "f97e8604b84897e6e7ba9a666ff7b4371b6d597fea05026cb2c37e9fdea65b4c"
+      "bytes": 18671301,
+      "sha256": "27660604d17337008b1cccb7da8d0bf22289532ce37f639e0bf8a3d907fc1912"
     }
   ],
-  "offline_sha256": "aa0083ae1016aa639ddff467fbc546c9951e86f0b8ce0711846ddd7900589f1a",
-  "offline_bytes": 112805769,
+  "offline_sha256": "e8cbc80232df4a8b7555f1575b97cb1aff7b8ed1fb73ca5c24deca6301ee8279",
+  "offline_bytes": 113170773,
   "download_page_sha256": "396389c02dc07b18a1de6232b6c280a5c07967e08f8ad6e7930ff0dfee1da726",
   "mine_encoding": "point-columns-1",
-  "logical_mines_sha256": "090d94c05bdffa28a53513331f2d8f71e12597cfd77792ee1a2f16809ac940a2",
-  "regional_records": 419143,
+  "logical_mines_sha256": "98b192040ea950fb7571d2cd7e835f91b9ca69f94c5c18b991671344085c76be",
+  "regional_records": 419297,
   "footprints": 73913,
   "maus_areas": 44927,
   "maus_pairs": 23664,
   "footprint_pairs": 18042,
   "separate_openings": 8619,
-  "mine_records": 587751,
-  "positions": 588301,
-  "non_US": 406595,
+  "mine_records": 587905,
+  "positions": 588455,
+  "non_US": 406749,
   "excluded_inventories": [
     "BC",
     "NODD",
@@ -568,7 +568,7 @@
     "Vugg-Kukulbey-mines.csv": "6ef0ab7a625d9ea2284227fb812b8be691507deb3b8c8300183a08cc51016748",
     "Vugg-Bukuka-trace.csv": "1712ab0e7f5c68d081ff5e5a4b2e53ccbc44ddcf7802ed406384c5d6d9934062",
     "Vugg-Kukulbey.csv": "3f32749a3a6305fd40e203719330f812d2db73068fd5511a19816e4d9b385e03",
-    "Vugg-country-coverage.csv": "4294241b163d91875db7955a96c824584ee5a9e79095e6eaeb4295622fe94741",
+    "Vugg-country-coverage.csv": "8080ad04cc0e77e8fc93525cab8d3514c6c21fa983db5ce6b55f9a4a55a6fbd0",
     "Vugg-Greenland.csv": "f4fed0135f3fdad2580cca4347fe94126a18b4e6a55702ac6245c9461e0e758c",
     "Vugg-Latvia.csv": "539843f6123a5c53c2a7c748ce9fd6b3ba91aedc974f501cdcc880636ac4201c",
     "Vugg-IPIS-sites.csv": "b7859d7ee95df7b772cd68d8cd65b4fb901fc1aecfb1899cd94d789f93457f4d",
@@ -802,7 +802,7 @@
     "Vugg-growth-chemistry.csv": "867bc0fc990fd46fb99763369e917165b79919db78315ee7a5a4a2b8b3c14be2",
     "Vugg-paragenesis.csv": "8061919732b5cb0bbc73080dc0f800d7c82d3a781588e032128405dbf22abfd9",
     "Vugg-facilities.csv": "30e6e71193054ae2404d84efddafe7ce05b21c6990a4e44aaad37a1deb6b5f11",
-    "Vugg-regional-sources.csv": "0f665d20a4c6a87bcc86ba6903fc44b0075655fae0a28de8644cf3625d2a1185",
+    "Vugg-regional-sources.csv": "59cc62b57602423a10869bd3d112786a04a0e51477274d9076e5df4b73c38aeb",
     "Vugg-sources.csv": "6f2e6a915c912ac1c023b5f5e81156965ae60c8d0752b0171e27ab025b4357f8",
     "Vugg-study-localities.csv": "acc3816f2ad0dcfe6d1e1a661869884e99a233abc002aab77eacff49e42e9630"
   },
@@ -816,6 +816,28 @@
     "Vugg-Overprint-pairs.csv": "b0e47a2738c9d6a135790d449d4b3c2969c697100f842de0cf1ddf423f7e0fe7",
     "Vugg-Overprint-records.csv": "f0ab088ffcebfcc34fe77cbc70ee06fdd21869cd5d6ae25deb2faa3c569e7dc1",
     "Vugg-Overprint-trials.csv": "59f52670694b2c592ec12cf197b2a6a296b628fa425be82e1e1572975add0bd3"
+  },
+  "moldova_audits": {
+    "Vugg-Moldova-borders.csv": "a57def7e0db72870fd1dc6746e18fa274d632bf6a16ed6abb693b1865b8c5088",
+    "Vugg-Moldova-bukuka.csv": "fa45d86d4123dc2adceb9384c34615b5fc4b3ac415551554d2d0e05b351eb154",
+    "Vugg-Moldova-charts.csv": "cc423f4e21f7d8fe133ae2f649d89ba6d6051c66fc9eaeb46685462b63ae7494",
+    "Vugg-Moldova-ciorna.csv": "254a591a23e221b7b712a4066bdedfb54dd610471d857928fcd68c5994bfad52",
+    "Vugg-Moldova-controls.csv": "8d6b1788d976edfdd9527efdc726da77d28f67025aca8fafaff3acc4daafefa0",
+    "Vugg-Moldova-conversion.csv": "c6876008ecffad5fcda33524da6a4eff43e828b3a248c288279721c7cc79ac41",
+    "Vugg-Moldova-entries.csv": "49606ee98681b7b6745294a336cbd810d5d618c5c10902bb2f0fdb40f09c82f5",
+    "Vugg-Moldova-map.csv": "f50786ae8afb324def93ff1f1fecb8a355b9243b6509d34d13005363fff44636",
+    "Vugg-Moldova-orhei.csv": "bd5d3852c0c87ff39fdf23c8e6e84ca78b65c6a28f5d5b8abab4a2f720cb280f",
+    "Vugg-Moldova-outline.json": "13e041a491c4078da98e82c1d0be9a84481305badcdd17d511dd3f20c6b226c9",
+    "Vugg-Moldova-pages.csv": "d10ba88463488920cb0f9531759475509c570a4c3aa8311cb181aa84170389e0",
+    "Vugg-Moldova-plan.csv": "69345cf66bf08845122929aa86e58560409ce7bdfcf87de5c107a20232ee982d",
+    "Vugg-Moldova-reserves.csv": "8f23a31cf5d41bde4a2cb114bc9471765b2324c8bb6d5a52e8b5d4c6e542ee97",
+    "Vugg-Moldova-rezina.csv": "577579cae8179754b3004a95719a03e4554b18e9c86405b26da45969fb415886",
+    "Vugg-Moldova-salt.csv": "2dd26cc3fdee88345daa7ae5be18e8caf7f8b779af3aef192c09fa80d242c306",
+    "Vugg-Moldova-scope.csv": "8fb315bca7b690ca4f7d1c4dc2d30b7fc364deb232f5f90f81b0510702381713",
+    "Vugg-Moldova-sources.csv": "3535e32fd5a3dd8d680015122af36f7e2a894484b016800d3b2c1df52f9bb37b",
+    "Vugg-Moldova-survey.csv": "e888de4c0b362675666ca751ed30728af53d887005e77063ba8828e07669da34",
+    "Vugg-Moldova-waters.csv": "3e99cf9ddbb9c8b88a71d726732438d7d1c37fd43e82ad42538e471cf7bc7f3f",
+    "Vugg-Moldova.json": "8b563b6258009f6bfcafdf1220f7f6b1751bb0c6c42119f0c3d8235f47336b17"
   },
   "armenia_audits": {
     "Vugg-Armenia-aramus.json": "a502266b2db080b4f7a1c51b6ef3e3b6ca389c532c62d8ea06a5747f91080405",
@@ -1063,9 +1085,9 @@
       "staged": 245
     }
   },
-  "archive_sha256": "b5a875713a3bd63f1dfd882622a44aca3d4ee4ffbc828fa3c5b976853ba1b6c0",
+  "archive_sha256": "2a338ec6f9ec323e1c6201ac54be4c0d77fc85520991b0ffa602ea6b2515e9aa",
   "payload_sha256": {
-    "mines.gz": "33f0f2882f3387cf0a4c095f3aa57ffae578af2e2296677e9a50f3a96fb99710",
+    "mines.gz": "07b02794304ca0983893bdf8a0c61fd09cc56e05762b8d318e857acd32b3f00d",
     "network.gz": "39c6d88ba6fa856bc14112267292638eba2f4384bb1fc505f109eb8d593ce804",
     "catalog.gz": "811b1e3e6c5e28be52ff7f11be104adfd630598c47c04da34f4627cbefa71a35",
     "supplement.gz": "705fcff8b3211dd5a9a42904e378f16bbbc4ac22e81f0d7af833418d8cd14eca"

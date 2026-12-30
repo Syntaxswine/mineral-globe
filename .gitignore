@@ -768,6 +768,14 @@
 !/source/occurrences/check_armenia.py
 !/source/occurrences/armenia.js
 !/Vugg-Armenia-*.csv
+!/Vugg-Moldova.md
+!/Vugg-Moldova.json
+!/Vugg-Moldova-outline.json
+!/Vugg-Moldova-*.csv
+!/source/occurrences/moldova.py
+!/source/occurrences/check_moldova.py
+!/source/occurrences/moldova_fluids.py
+!/source/occurrences/moldova.js
 !/Vugg-Armenia.md
 !/Vugg-Armenia.json
 !/Vugg-Armenia-outline.json
