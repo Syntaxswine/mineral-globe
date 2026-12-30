@@ -1,0 +1,7 @@
+﻿sample,esm1_row,area,style,sulfides,lat_text,lon_text,lat,lon,to_med1935_m,epma,laser
+46,3,Villia,Carbonate replacement,Sp >> Py > Gn >> Ccp,37° 46.049´,24° 1.819´,37.76748333,24.03031667,1390.67,EPMA/46.xlsx,LA-ICP-MS/Sphalerite/46.xlsx
+65,4,Villia,Carbonate replacement,Sp >> Gn > Py >> Ccp > Po,37° 45.927´,24° 2.140´,37.76545,24.03566667,1212.15,EPMA/65.xlsx,LA-ICP-MS/Sphalerite/65.xlsx
+38,5,Near Vein 80,Carbonate replacement,Ccp >> Py > Sp > Gn > Po,37° 45.666´,24° 2.028´,37.7611,24.0338,702.59,EPMA/38.xlsx,LA-ICP-MS/Sphalerite/38.xlsx
+FL8012,6,Vein 80,Vein,Py > Sp ~ Ccp > Ttr > Gn ~ Po,37° 45.558´,24° 2.133´,37.7593,24.03555,587.1,EPMA/FL8012.xlsx,LA-ICP-MS/Sphalerite/FL8012.xlsx
+FL8015,7,Vein 80,Vein/ Carbonate replacement,Sp > Ccp > Gn >> Ttr > Py,37° 45.558´,24° 2.133´,37.7593,24.03555,587.1,EPMA/FL8015.xlsx,LA-ICP-MS/Sphalerite/FL8015.xlsx
+PLA-7,8,Vein 80,Vein,Gn >> Sp >> Ttr > Apy,37° 45.655´,24° 1.700´,37.76091667,24.02833333,719.52,EPMA/PLA_7.xlsx,LA-ICP-MS/Sphalerite/Pla_7.xlsx

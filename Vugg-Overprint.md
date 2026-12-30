@@ -1,5 +1,7 @@
 # When does a change on the map mean a later event?
 
+[Lavrion L22 and L49](https://syntaxswine.github.io/mineral-globe/#registers/attica/lists/1935) share 38 source lists. Even holding one mineral’s reporting flag constant, the closest contrast for the other differs by at least 13 additional strict terms. [Inspect the 224 comparisons and analytical replay](Vugg-Attica.md). The late sphalerite at Vein 80 and the lower-salinity rim at Thorikos establish local changes. The order of ankerite and epsomite remains unknown.
+
 [Chambishi](https://syntaxswine.github.io/mineral-globe/#registers/reefmap/trails/6) links a secondary trail in quartz to the laser table. The sulfide rims occur in other observations. At [Mufulira](https://syntaxswine.github.io/mineral-globe/#registers/reefmap/contrast/rCu) the Cu/Na contrast survives single omissions, yet the ages and contribution of solids remain unresolved. [Compare the samples](Vugg-ReefMap.md). These are independent tests of what the 54 spatial candidates would need.
 
 [Compare the two Gauli branches](https://syntaxswine.github.io/mineral-globe/#registers/iris/cuts/1). Both cut A8 in the same chip. One rises in Ba/Na and Pb/Na, the other falls. [Replay all 29 ordered comparisons](Vugg-Iris.md) and [check L16 against Austrian working records](https://syntaxswine.github.io/mineral-globe/#registers/iris/koralpe/20214). Eight of the fifteen localities have a working within 100 m. A section through the host and fracture could establish their relative order at a particular face.

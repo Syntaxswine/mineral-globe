@@ -879,3 +879,9 @@ __pycache__/
 !/Vugg-OAM.md
 !/source/occurrences/orphan.py
 !/source/occurrences/orphan.js
+!/Vugg-Attica*.csv
+!/Vugg-Attica*.json
+!/Vugg-Attica.md
+!/source/occurrences/attica.py
+!/source/occurrences/attica.js
+!/source/occurrences/check_attica.cjs

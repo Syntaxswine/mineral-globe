@@ -1,0 +1,19 @@
+﻿id,name,side,source,target,calculated,printed,margin,verdict
+1,Spitaropoussi fluorite,low,T9 · ice 4,T9 · salinity 6,15.66756,15.7,0.05,agrees
+2,Spitaropoussi fluorite,high,T9 · ice 4,T9 · salinity 6,17.075674,17.1,0.05,agrees
+3,Megala Pefka fluorite,low,T9 · ice 10,T9 · salinity 12,9.982783,10.0,0.05,agrees
+4,Megala Pefka fluorite,high,T9 · ice 10,T9 · salinity 12,19.838664,19.8,0.05,agrees
+5,Thorikos fluorite,low,T9 · ice 16,T9 · salinity 18,1.566604,1.6,0.05,agrees
+6,Thorikos fluorite,high,T9 · ice 16,T9 · salinity 18,7.306944,7.3,0.05,agrees
+7,Plaka quartz,low,T13 · Cl 1,Text estimate,34.999716,35,0.052922,agrees
+8,Plaka quartz,high,T13 · Cl 1,Text estimate,34.999716,35,0.052922,agrees
+9,Spitharopoussi fluorite,low,T13 · Cl 2,Salinity envelope,15.702828,15.7,0.052922,agrees
+10,Spitharopoussi fluorite,high,T13 · Cl 2,Salinity envelope,17.099544,17.1,0.052922,agrees
+11,Megala Pefka fluorite,low,T13 · Cl 3,Salinity envelope,9.999084,10.0,0.052922,agrees
+12,Megala Pefka fluorite,high,T13 · Cl 3,Salinity envelope,19.799472,19.8,0.052922,agrees
+13,Thorikos119 fluorite,low,T13 · Cl 4,Salinity envelope,1.601256,1.6,0.052922,agrees
+14,Thorikos119 fluorite,high,T13 · Cl 4,Salinity envelope,12.494472,7.3,0.052922,conflict
+15,ThorikosTopo7 fluorite,low,T13 · Cl 5,Salinity envelope,1.601256,1.6,0.052922,agrees
+16,ThorikosTopo7 fluorite,high,T13 · Cl 5,Salinity envelope,12.494472,7.3,0.052922,conflict
+17,Thorikos geode calcite,low,T13 · Cl 6,Salinity envelope,0.0,0,0.052922,agrees
+18,Thorikos geode calcite,high,T13 · Cl 6,Salinity envelope,11.60034,11.6,0.052922,agrees

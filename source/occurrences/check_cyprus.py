@@ -420,6 +420,7 @@ def verify(data,rows,manifest,raw=False):
         assert (key in data['pointChanges'])==(r['map_unit'].startswith('-99'))
         seen.add(key)
     assert seen=={k for k in rows if k.startswith('CYD-')}
-    assert sum(r[3]=='Cyprus'for r in rows.values())==110
+    assert sum(r[3]=='Cyprus'for r in rows.values())==124
+    assert sum(k.startswith('PLY-')and r[3]=='Cyprus'for k,r in rows.items())==14
     assert (ROOT/'index.html').read_bytes().count((ROOT/(P+'.json')).read_bytes().strip())==1
 if __name__=='__main__':run('--sources'in sys.argv or '--write'in sys.argv)

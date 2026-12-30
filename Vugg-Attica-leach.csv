@@ -1,0 +1,7 @@
+﻿line,name,page,table,cl_min,cl_max,molar_min,molar_max,reference_min,reference_max,note
+1,Plaka quartz,209,13,5989,5989,1184,1400,35,35,Approximate comparison in text. One Cl value.
+2,Spitharopoussi fluorite,209,13,2687,2926,125,144,15.7,17.1,Table 9 uses Spitaropoussi.
+3,Megala Pefka fluorite,209,13,1711,3388,135,159,10.0,19.8,Upper ratio exceeds the 144 prose limit on PDF 210.
+4,Thorikos119 fluorite,209,13,274,2138,108,131,1.6,7.3,Compare with pooled fluorite only.
+5,ThorikosTopo7 fluorite,209,13,274,2138,102,110,1.6,7.3,Same Cl endpoints as 119. Pool uncertain.
+6,Thorikos geode calcite,209,13,0,1985,162,188,0,11.6,No core/rim split for Cl/Br. Zero is a printed endpoint.

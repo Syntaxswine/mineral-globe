@@ -2,6 +2,8 @@
 
 [Explore the public globe](https://syntaxswine.github.io/mineral-globe/) or [save one complete HTML file for offline use](https://syntaxswine.github.io/mineral-globe/offline.html). This research globe accompanies [Vugg Simulator](https://github.com/Syntaxswine/vugg-simulator). [Crystal Atlas](https://github.com/Syntaxswine/crystal-atlas) is a separate collection of mineral ancestry diagrams.
 
+[**What changed inside Vein 80?**](https://syntaxswine.github.io/mineral-globe/#registers/attica/vein/FL8012) · Later sphalerite cuts earlier crystals. Compare the iron ranges, open a laboratory cell, then try the [core and rim of a Thorikos geode](https://syntaxswine.github.io/mineral-globe/#registers/attica/geode/salt). The [Lavrion evidence guide](Vugg-Attica.md) tests two of the 54 spatial candidates and screens 664 new historical references in 28 countries. [Inspect the disputed grid](https://syntaxswine.github.io/mineral-globe/#registers/attica/grid/M6).
+
 [**Can we see the fluid that made a rim?**](https://syntaxswine.github.io/mineral-globe/#registers/reefmap/trails/6) At Chambishi, follow a photographed quartz inclusion to its copper reading. At Mufulira, [remove one measurement at a time](https://syntaxswine.github.io/mineral-globe/#registers/reefmap/contrast/rCu) and see which differences persist. [Check 212 rows, 287 working references and the Bukuka search](Vugg-ReefMap.md) or [compare two overlapping reefs at Impala](https://syntaxswine.github.io/mineral-globe/#registers/reefmap/areas/SZU-37).
 
 [**What changed after the first trail?**](https://syntaxswine.github.io/mineral-globe/#registers/iris/cuts/1) Two later trails in one Swiss crystal show opposite changes in Ba and Pb relative to Na. [Replay the 29 comparisons](Vugg-Iris.md) or [check the ratio that fails at Schlaining](https://syntaxswine.github.io/mineral-globe/#registers/iris/ratios/12). [Search Austria’s 11,939 new working references](https://syntaxswine.github.io/mineral-globe/#registers/iris/record/ATQ-2774) and [compare the 15 Koralpe localities](https://syntaxswine.github.io/mineral-globe/#registers/iris/koralpe/20214).
@@ -388,7 +390,7 @@ Eleven surveys from **Bundesamt für Landestopografie swisstopo** and Georesourc
 
 ## Mining land and named operations
 
-[Explore satellite footprints](https://syntaxswine.github.io/mineral-globe/#footprints) or start with the [country comparison](https://syntaxswine.github.io/mineral-globe/#coverage). Tang & Werner mapped pits, waste rock, ponds and processing land. Of 74,548 original polygons, 73,913 passed our geometry and size screen. **66,083 have no public inventory position strictly inside.** Use this filter to look for gaps. One operation can have many outlines. A point just outside can still describe the same mine.
+[Explore satellite footprints](https://syntaxswine.github.io/mineral-globe/#footprints) or start with the [country comparison](https://syntaxswine.github.io/mineral-globe/#coverage). Tang & Werner mapped pits, waste rock, ponds and processing land. Of 74,548 original polygons, 73,913 passed our geometry and size screen. **66,082 have no public inventory position strictly inside.** Use this filter to look for gaps. One operation can have many outlines. A point just outside can still describe the same mine.
 
 - [Gold Ridge, Solomon Islands](https://syntaxswine.github.io/mineral-globe/#mine/SB-1) connects both USGS commodity rows to the operator’s plant coordinate. The [USGS mine reference](https://syntaxswine.github.io/mineral-globe/#mine/IPP-SLB002) falls 2.75 km away, inside the outline. Compare the [nearby footprint](https://syntaxswine.github.io/mineral-globe/#mine/TW-17386) and two later overprints on early quartz, pyrite and gold.
 - [Guinea-Bissau](https://syntaxswine.github.io/mineral-globe/#mine/TW-57521) has a trial cut inside TW-57521. The extent of the excavation and the identity of a later reported cut remain open.
@@ -546,7 +548,7 @@ Open **Check precursor broths** and pick a scenario. Every initial field has a f
 
 ## Coverage
 
-The public snapshot includes **645,721 mine and quarry records**, of which **464,562** carry an identified geographic label other than United States, including separately listed territories. One has no country. Survey coverage is uneven. Records can overlap across inventories. An abandoned or historic working may lack evidence of production. Blank commodities and dates remain unknown.
+The public snapshot includes **646,385 mine and quarry records**, of which **465,226** carry an identified geographic label other than United States, including separately listed territories. One has no country. Survey coverage is uneven. Records can overlap across inventories. An abandoned or historic working may lack evidence of production. Blank commodities and dates remain unknown.
 
 There are **280 reviewed growth observations across 134 mineral pairs and 52 records**. Each arrow has a local scope. A plus sign leaves the order unresolved. Some claims share a source passage. The 529 growth links include 245 rows with an identifiable host stage. Trapping can occur after host growth. No simulator recipes were changed.
 

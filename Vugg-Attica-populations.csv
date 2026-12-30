@@ -1,0 +1,47 @@
+﻿id,page,table,line,field,name,method,low,high,mean,n,x,y,note
+1,204,9,1,Vapour vol% at 25 C,Spitaropoussi fluorite,Microthermometry / petrography,6,20,13,40,236,660,Range and mean
+2,204,9,1,First melting C,Spitaropoussi fluorite,Microthermometry / petrography,-49,-30,-37,39,366,660,Range and mean
+3,204,9,1,Hydrohalite melting C,Spitaropoussi fluorite,Microthermometry / petrography,-24.5,-22.0,-23.5,17,492,660,Range and mean
+4,204,9,1,Ice melting C,Spitaropoussi fluorite,Microthermometry / petrography,-13.2,-11.7,-12.4,43,621,660,Range and mean
+5,204,9,1,Homogenisation C,Spitaropoussi fluorite,Microthermometry / petrography,153,207,166,45,760,660,Range and mean
+6,204,9,1,NaCl equivalent wt%,Spitaropoussi fluorite,Microthermometry / petrography,15.7,17.1,16.3,43,896,660,Range and mean
+7,204,9,2,Vapour vol% at 25 C,Megala Pefka fluorite,Microthermometry / petrography,6,24,16,35,236,735,Range and mean
+8,204,9,2,First melting C,Megala Pefka fluorite,Microthermometry / petrography,-55,-44,-51,30,366,735,Range and mean
+9,204,9,2,Hydrohalite melting C,Megala Pefka fluorite,Microthermometry / petrography,-36.6,-23.8,-28.6,35,492,735,Range and mean
+10,204,9,2,Ice melting C,Megala Pefka fluorite,Microthermometry / petrography,-16.5,-6.6,-10.3,33,621,735,Range and mean
+11,204,9,2,Homogenisation C,Megala Pefka fluorite,Microthermometry / petrography,105,182,149,33,760,735,Range and mean
+12,204,9,2,NaCl equivalent wt%,Megala Pefka fluorite,Microthermometry / petrography,10.0,19.8,14.1,33,896,735,Range and mean
+13,204,9,3,Vapour vol% at 25 C,Thorikos fluorite,Microthermometry / petrography,4,13,9,34,236,811,Range and mean
+14,204,9,3,First melting C,Thorikos fluorite,Microthermometry / petrography,,,,,366,811,No measurement
+15,204,9,3,Hydrohalite melting C,Thorikos fluorite,Microthermometry / petrography,-34.0,-22.0,-27.1,20,492,811,Range and mean
+16,204,9,3,Ice melting C,Thorikos fluorite,Microthermometry / petrography,-4.6,-0.9,-3.2,21,621,811,Range and mean
+17,204,9,3,Homogenisation C,Thorikos fluorite,Microthermometry / petrography,111,144,124,35,760,811,Range and mean
+18,204,9,3,NaCl equivalent wt%,Thorikos fluorite,Microthermometry / petrography,1.6,7.3,5.3,21,896,811,Range and mean
+19,204,9,4,Vapour vol% at 25 C,Thorikos geode core,Microthermometry / petrography,,,,,236,884,No measurement
+20,204,9,4,First melting C,Thorikos geode core,Microthermometry / petrography,,,,,366,884,No measurement
+21,204,9,4,Hydrohalite melting C,Thorikos geode core,Microthermometry / petrography,,,,,492,884,No measurement
+22,204,9,4,Ice melting C,Thorikos geode core,Microthermometry / petrography,,,,,621,884,No measurement
+23,204,9,4,Homogenisation C,Thorikos geode core,Microthermometry / petrography,115,132,126,10,760,884,Range and mean
+24,204,9,4,NaCl equivalent wt%,Thorikos geode core,Raman salinity,8.4,11.6,10.1,6,896,884,Range and mean
+25,204,9,5,Vapour vol% at 25 C,Thorikos geode rim,Microthermometry / petrography,,,,,236,959,No measurement
+26,204,9,5,First melting C,Thorikos geode rim,Microthermometry / petrography,,,,,366,959,No measurement
+27,204,9,5,Hydrohalite melting C,Thorikos geode rim,Microthermometry / petrography,,,,,492,959,No measurement
+28,204,9,5,Ice melting C,Thorikos geode rim,Microthermometry / petrography,,,,,621,959,No measurement
+29,204,9,5,Homogenisation C,Thorikos geode rim,Microthermometry / petrography,92,137,113,23,760,959,Range and mean
+30,204,9,5,NaCl equivalent wt%,Thorikos geode rim,Raman salinity,0.0,6.4,2.6,25,896,959,Range and mean
+31,206,10,1,CO2,Spitaropoussi fluorite,Raman · non-aqueous phase mol%,98.8,100.0,99.5,17,347,687,Range and mean
+32,206,10,1,CH4,Spitaropoussi fluorite,Raman · non-aqueous phase mol%,0.0,1.0,0.4,17,429,687,Range and mean
+33,206,10,1,N2,Spitaropoussi fluorite,Raman · non-aqueous phase mol%,0.0,0.0,,17,506,687,Single printed value with count
+34,206,10,1,H2,Spitaropoussi fluorite,Raman · non-aqueous phase mol%,0.0,0.7,0.3,17,590,687,Range and mean
+35,206,10,2,CO2,Megala Pefka fluorite,Raman · non-aqueous phase mol%,94.8,99.9,98.9,10,347,751,Range and mean
+36,206,10,2,CH4,Megala Pefka fluorite,Raman · non-aqueous phase mol%,0.0,0.5,0.0,10,429,751,Range and mean
+37,206,10,2,N2,Megala Pefka fluorite,Raman · non-aqueous phase mol%,0.0,4.3,0.9,10,506,751,Range and mean
+38,206,10,2,H2,Megala Pefka fluorite,Raman · non-aqueous phase mol%,0.0,0.7,0.2,10,590,751,Range and mean
+39,206,10,3,CO2,Thorikos fluorite,Raman · non-aqueous phase mol%,90.6,100,97.2,27,347,812,Range and mean
+40,206,10,3,CH4,Thorikos fluorite,Raman · non-aqueous phase mol%,0.0,1.3,0.4,27,429,812,Range and mean
+41,206,10,3,N2,Thorikos fluorite,Raman · non-aqueous phase mol%,0.0,4.0,0.8,27,506,812,Range and mean
+42,206,10,3,H2,Thorikos fluorite,Raman · non-aqueous phase mol%,0.0,4.8,1.6,27,590,812,Range and mean
+43,206,10,4,CO2,Thorikos geode pooled,Raman · non-aqueous phase mol%,0.0,100,,26,347,874,No printed mean. No stage split. CO2 range refers to the non-water fraction only.
+44,206,10,4,CH4,Thorikos geode pooled,Raman · non-aqueous phase mol%,0.0,0.0,,26,429,874,Single printed value with count. No stage split. CO2 range refers to the non-water fraction only.
+45,206,10,4,N2,Thorikos geode pooled,Raman · non-aqueous phase mol%,0.0,0.0,,26,506,874,Single printed value with count. No stage split. CO2 range refers to the non-water fraction only.
+46,206,10,4,H2,Thorikos geode pooled,Raman · non-aqueous phase mol%,0.0,0.0,,26,590,874,Single printed value with count. No stage split. CO2 range refers to the non-water fraction only.
