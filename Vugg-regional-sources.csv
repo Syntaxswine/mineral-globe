@@ -330,6 +330,17 @@ ws-LB.osm.pbf,15dd91c776462e374a0f269789b2e3c6497f3f1eaca9869cd2ae565c8ee7862f,5
 ws-LS.osm.pbf,9cca62bf1467b8e36a74746557c509c0d836634e773b3cd41a0c45edcc3d786c,124296355,https://download.geofabrik.de/africa/lesotho/lesotho-260101.osm.pbf
 ws-LU.osm.pbf,d8f3e1dabb4d9d5489500c35432eb393089c32222cfff8cf50706852f0696a80,45765496,https://download.geofabrik.de/europe/luxembourg/luxembourg-260101.osm.pbf
 ws-MH.osm.pbf,a0151de2e6ba374d5538f136383a68264e5dc638865291083522583e6a34cba3,1085498,https://download.geofabrik.de/australia-oceania/marshall-islands/marshall-islands-260101.osm.pbf
+ws-AL.osm.pbf,fc4b49bc43dcfe771f64f67673edfc061a79d6bd13cd59821ca6e2f3466a0697,51455502,https://download.geofabrik.de/europe/albania/albania-260101.osm.pbf
+ws-ME.osm.pbf,1201cd57c5e23391bc7185ef3be4e8cca2bf0b9b06fa3cd4ce69376f1a745761,32696184,https://download.geofabrik.de/europe/montenegro/montenegro-260101.osm.pbf
+ws-MK.osm.pbf,85bb1540fa5270f093a7bc6fec83e95abce1bc22a9803beb5ba29665db4302bc,28283931,https://download.geofabrik.de/europe/macedonia/macedonia-260101.osm.pbf
+ws-XK.osm.pbf,dfbfb8a7225b0c7c176d13b270cec062326fdf89d28fca98bfa32b527c0710fe,30292194,https://download.geofabrik.de/europe/kosovo/kosovo-260101.osm.pbf
+ws-BA.osm.pbf,6bb7a49bf3981d24c2d7587352c7669e7781fd23778d31ce227fc8bb637c612a,154895442,https://download.geofabrik.de/europe/bosnia-herzegovina/bosnia-herzegovina-260101.osm.pbf
+ws-RS.osm.pbf,aefde72adc6890aeb431c2abefc10f556e6cb57f067096ccfbc59a7a7153d65f,226956978,https://download.geofabrik.de/europe/serbia/serbia-260101.osm.pbf
+ws-BY.osm.pbf,d5d0b27894a72f49e287e3eb25308ef6a4bd09a1edee4356b1676876dfd42bc8,335571704,https://download.geofabrik.de/europe/belarus/belarus-260101.osm.pbf
+ws-EE.osm.pbf,bd8eae01f1dceca4c5db74448309080e8bbca2ee7521da563c5fe62035062c9b,118420772,https://download.geofabrik.de/europe/estonia/estonia-260101.osm.pbf
+ws-LV.osm.pbf,3285d51d21eae192c44804c78db91b5ba7d8d94aa1d3296540306fc6b8ddf877,135056151,https://download.geofabrik.de/europe/latvia/latvia-260101.osm.pbf
+ws-HR.osm.pbf,17ecbdc61b9ca6f98801d335c75fd3f584f0b24411752d6c075273db2f5b305b,191348788,https://download.geofabrik.de/europe/croatia/croatia-260101.osm.pbf
+ws-BG.osm.pbf,e23f4f773f9486685b85986d17c519ca3d02dfaa14164ed11e4e302cc1f1f27a,160491363,https://download.geofabrik.de/europe/bulgaria/bulgaria-260101.osm.pbf
 ws-MT.osm.pbf,8eb1e946e41a2e07c18d5fe770c101f27c933b17b1fb769a6dbf27693380e594,8464282,https://download.geofabrik.de/europe/malta/malta-260101.osm.pbf
 ws-MU.osm.pbf,91ff37293ff3e6913954c8e82373eda29676e9a81f9780b6302b7c185dfe5464,9268032,https://download.geofabrik.de/africa/mauritius/mauritius-260101.osm.pbf
 ws-NR.osm.pbf,fcb2fb039d94dafc171f3063a6d44f58d7a78b0970bc11edf1256f5b38e369c4,264115,https://download.geofabrik.de/australia-oceania/nauru/nauru-260101.osm.pbf
@@ -2262,6 +2273,8 @@ portal81/area19000.json,ba8521d35cc08af889255fbaecfbd74a0fbf9b9981b87030d9d6c222
 portal81/garea19000.json,9ab793eb3edb2cc16ec969fb79109116a7d51ca36dcec5edee67eb95e83bc27b,1009933,"https://gsi.geodata.gov.ie/server/rest/services/Minerals/IE_GSI_Aggregate_Potential_Mapping_Pit_Quarry_Areas_Locations_IE26_ITM/FeatureServer/1/query?where=OBJECTID%3E19000%20AND%20OBJECTID%3C%3D20000&outFields=OBJECTID,COUNTY,PORQ,COCOREF,SITENAME,STATUS,MINERAL,PROCESSING,PRODUCTS,DATASET,ACTIVEPER&returnGeometry=true&outSR=2157&orderByFields=OBJECTID&f=geojson"
 portal81/area20000.json,e4313723646f45178926be4cdfc11d0ce4650775e57eb2b8166f66bb93e9aea5,113574,"https://gsi.geodata.gov.ie/server/rest/services/Minerals/IE_GSI_Aggregate_Potential_Mapping_Pit_Quarry_Areas_Locations_IE26_ITM/MapServer/1/query?where=OBJECTID%3E20000%20AND%20OBJECTID%3C%3D21000&outFields=OBJECTID,COUNTY,PORQ,COCOREF,SITENAME,STATUS,MINERAL,PROCESSING,PRODUCTS,DATASET,ACTIVEPER&returnGeometry=true&outSR=2157&orderByFields=OBJECTID&f=json"
 portal81/garea20000.json,b28f984b00c37107c5109ee399f2651ebad3afec56996d3c260fedbfdc189d4d,331138,"https://gsi.geodata.gov.ie/server/rest/services/Minerals/IE_GSI_Aggregate_Potential_Mapping_Pit_Quarry_Areas_Locations_IE26_ITM/FeatureServer/1/query?where=OBJECTID%3E20000%20AND%20OBJECTID%3C%3D21000&outFields=OBJECTID,COUNTY,PORQ,COCOREF,SITENAME,STATUS,MINERAL,PROCESSING,PRODUCTS,DATASET,ACTIVEPER&returnGeometry=true&outSR=2157&orderByFields=OBJECTID&f=geojson"
+malta85/dd.zip,d84f756250846211f6f907ea61a2dce363bf62d23ddd32f635386df7b4d3f1bc,2864511,https://pubs.usgs.gov/sir/2010/5090/bb/sir20105090bb_gis.zip
+malta85/usgs.pdf,af5f54d3108b44552d2849f04b51fda843efc9afaf222d474e84bc1eb21facf7,6291846,https://pubs.usgs.gov/sir/2010/5090/bb/sir20105090bb.pdf
 troodos84/topo.json,c7d07f706d12b5b465c76d3f87bfed38512f2aec1a3ad070e9bd21d10450e032,5974,https://eservices.dls.moi.gov.cy/arcgis/rest/services/National/Topography_EN/MapServer/5?f=json
 troodos84/t5.json,19d1778786a849053ed7de709fb8b981b8ab09947b4532d5aeebbb931f8ae9b1,17100,https://eservices.dls.moi.gov.cy/arcgis/rest/services/National/Topography_EN/MapServer/5/query?where=1%3D1&outFields=*&returnGeometry=true&outSR=4326&f=json
 troodos84/top.html,e5184d834a27d8a5bc5262a4785b050c66bc804bd4d086d595a50237405d349f,64531,https://data.gov.cy/el/dataset/theseis-metalleionlatomeion-topografikos-hartis

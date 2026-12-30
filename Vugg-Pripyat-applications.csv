@@ -1,0 +1,53 @@
+﻿row,ep,codes,note,match,test,url
+1,EP 0221/25,HM01,,1,Exact application,https://era.org.mt/topic/permitted-quarries/
+2,EP 0098/20,HM03 HM12,,5,Exact application,https://era.org.mt/topic/permitted-quarries/
+3,EP 1377/21,HM04,,8,Exact application,https://era.org.mt/topic/permitted-quarries/
+4,EP 1241/21,HM05,,11,Exact application,https://era.org.mt/topic/permitted-quarries/
+5,EP 0010/20,HM05,Associated document label gives 0010/25.,,Year differs,https://era.org.mt/topic/permitted-quarries/
+6,EP 0316/24,HM07,,13,Exact application,https://era.org.mt/topic/permitted-quarries/
+7,EP 0154/26,HM09,,16,Exact application,https://era.org.mt/topic/permitted-quarries/
+8,EP 0009/21,HM09C,,15,Exact application,https://era.org.mt/topic/permitted-quarries/
+9,EP 0279/24,HM13A,,18,Exact application,https://era.org.mt/topic/permitted-quarries/
+10,EP 0035/11,HM15,Legal Notice 128 of 1997 · pending,19,Exact application,https://era.org.mt/topic/permitted-quarries/
+11,EP 0196/25,HM21,,22,Exact application,https://era.org.mt/topic/permitted-quarries/
+12,EP 00297/25,HM22,,23,Exact application,https://era.org.mt/topic/permitted-quarries/
+13,EP 0342/24,HM23,,24,Exact application,https://era.org.mt/topic/permitted-quarries/
+14,EP 00482/24,HM26A,,25,Exact application,https://era.org.mt/topic/permitted-quarries/
+15,EP 0003/23,HM28,,27,Exact application,https://era.org.mt/topic/permitted-quarries/
+16,EP 1379/21,HM30,,30,Exact application,https://era.org.mt/topic/permitted-quarries/
+17,EP 0015/09,HM31,,31,Exact application,https://era.org.mt/topic/permitted-quarries/
+18,EP 0348/24,HM34,,35,Exact application,https://era.org.mt/topic/permitted-quarries/
+19,EP 0023/22,HM35,,36,Exact application,https://era.org.mt/topic/permitted-quarries/
+20,EP 0101/20,HG10,,38,Exact application,https://era.org.mt/topic/permitted-quarries/
+21,EP 0478/24,HG12,,39,Exact application,https://era.org.mt/topic/permitted-quarries/
+22,EP 0036/26,SM02,,40,Exact application,https://era.org.mt/topic/permitted-quarries/
+23,EP 0049/11,SM09A,,47,Exact application,https://era.org.mt/topic/permitted-quarries/
+24,EP 00141/26,SM10,,48,Exact application,https://era.org.mt/topic/permitted-quarries/
+25,EP 0447/24,SM13,,49,Exact application,https://era.org.mt/topic/permitted-quarries/
+26,EP 1022/23,SM28,,63,Exact application,https://era.org.mt/topic/permitted-quarries/
+27,EP 0042/21,SM30,,66,Exact application,https://era.org.mt/topic/permitted-quarries/
+28,EP 0341/24,SM32,,68,Exact application,https://era.org.mt/topic/permitted-quarries/
+29,EP 0245/24,SM41,,72,Exact application,https://era.org.mt/topic/permitted-quarries/
+30,EP 0311/24,SM41A,,73,Exact application,https://era.org.mt/topic/permitted-quarries/
+31,EP 0097/25,SM44,,76,Exact application,https://era.org.mt/topic/permitted-quarries/
+32,EP 0278/25,SM49,,80,Exact application,https://era.org.mt/topic/permitted-quarries/
+33,EP 00314/24,SM51,,83,Exact application,https://era.org.mt/topic/permitted-quarries/
+34,EP 0002/25,SM59,,85,Exact application,https://era.org.mt/topic/permitted-quarries/
+35,EP 0357/24,SM61,,86,Exact application,https://era.org.mt/topic/permitted-quarries/
+36,EP 0003/26,SM65,,87,Exact application,https://era.org.mt/topic/permitted-quarries/
+37,EP 1323/23,SM66,,88,Leading zero,https://era.org.mt/topic/permitted-quarries/
+38,EP 0026/21,SM71,,90,Exact application,https://era.org.mt/topic/permitted-quarries/
+39,EP 0059/20,SM75,,92,Exact application,https://era.org.mt/topic/permitted-quarries/
+40,EP 1590/21,SM79,,93,Exact application,https://era.org.mt/topic/permitted-quarries/
+41,EP 0027/21,SM81,,94,Exact application,https://era.org.mt/topic/permitted-quarries/
+42,EP 1074/21,SM86,,99,Exact application,https://era.org.mt/topic/permitted-quarries/
+43,EP 0109/25,SG02,,101,Exact application,https://era.org.mt/topic/permitted-quarries/
+44,EP 0055/25,SG06,,105,Exact application,https://era.org.mt/topic/permitted-quarries/
+45,EP 00441/24,,,124,Exact application,https://era.org.mt/topic/permitted-quarries/
+46,EP 1363/22,,,126,Exact application,https://era.org.mt/topic/permitted-quarries/
+47,EP 1214/22,,,122,Exact application,https://era.org.mt/topic/permitted-quarries/
+48,EP 0315/24,,,113,Exact application,https://era.org.mt/topic/permitted-quarries/
+49,EP 1255/23,,,115,Leading zero,https://era.org.mt/topic/permitted-quarries/
+50,EP 0040/24,,,129,Exact application,https://era.org.mt/topic/permitted-quarries/
+51,EP 0134/24,SM02,,130,Exact application,https://era.org.mt/topic/permitted-quarries/
+52,EP 0180/24,,,131,Exact application,https://era.org.mt/topic/permitted-quarries/

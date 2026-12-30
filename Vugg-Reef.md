@@ -78,7 +78,7 @@ Run the mine build, refresh `yearbook_gaps.py --write` and `cabinet.py`, then ru
 
 These 26 additional Geofabrik downloads yielded 1,895 dated objects and a net increase of 1,769 visible outlines. The national extract boundary can overlap another file. Only one current version per object is shown. A quarry tag can cover several workings or the same ground as an inventory record. These polygons add no mine IDs. The Marshall Islands file yielded zero qualifying polygons. That result describes this selection only.
 
-Across all 64 files, the atlas shows 9,504 outlines in 58 map units, including [19 in Fiji](https://syntaxswine.github.io/mineral-globe/#quarries/FJ), [379 in Lesotho](https://syntaxswine.github.io/mineral-globe/#quarries/LS) and [34 in Luxembourg](https://syntaxswine.github.io/mineral-globe/#quarries/LU). Of the 201 held objects, 151 fall in an unlisted unit, four in a different unit, 44 have no interior match and two have invalid geometry. The links below point to the Geofabrik checksums compared with each added download.
+The [newer count](Vugg-Pripyat.md#european-community-outlines) adds 11 extracts. At `eb998cc`, across 64 files, the atlas showed 9,504 outlines in 58 map units, including [19 in Fiji](https://syntaxswine.github.io/mineral-globe/#quarries/FJ), [379 in Lesotho](https://syntaxswine.github.io/mineral-globe/#quarries/LS) and [34 in Luxembourg](https://syntaxswine.github.io/mineral-globe/#quarries/LU). Of the 201 held objects, 151 fall in an unlisted unit, four in a different unit, 44 have no interior match and two have invalid geometry. The links below point to the Geofabrik checksums compared with each added download.
 
 | Extract | Raw objects | Publisher MD5 |
 | --- | ---: | --- |

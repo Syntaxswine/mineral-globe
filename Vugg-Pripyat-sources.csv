@@ -1,0 +1,10 @@
+﻿file,bytes,sha256,url
+gfindex.json,557940,b35bc8f0b974bbf0409f2413bf1fc2a4718febf913d8cb8a761b48206de84655,https://download.geofabrik.de/index-v1-nogeom.json
+salt.pdf,416949,9ae4e7c1514a2b2e3a32e7f993a1badc5bded812c5fdaee0e74147afa8e9427f,https://repository.geologyscience.ru/server/api/core/bitstreams/d24f0c3d-50ce-484e-8109-ca1de5a6411d/content
+usgs.pdf,6291846,af5f54d3108b44552d2849f04b51fda843efc9afaf222d474e84bc1eb21facf7,https://pubs.usgs.gov/sir/2010/5090/bb/sir20105090bb.pdf
+by.pdf,274691,6c5e0ab321d07ac0e0d98a565624de5de2a6fa85072e5724cba98af45265499a,https://pubs.usgs.gov/myb/vol3/2024/myb3-2024-belarus.pdf
+yrmt.pdf,240718,cece6ced05debf2d8fc01f5439a9a72ac527f0f415d2a6e8727398284cedc47c,https://pubs.usgs.gov/myb/vol3/2024/myb3-2024-malta.pdf
+dd.zip,2864511,d84f756250846211f6f907ea61a2dce363bf62d23ddd32f635386df7b4d3f1bc,https://pubs.usgs.gov/sir/2010/5090/bb/sir20105090bb_gis.zip
+meta.html,87799,77f2f7853d95b1e9b49203800d05d185ec5f0e6f5ddc96588579f1e8322cf78b,https://pubs.usgs.gov/publication/sir20105090BB
+doi.json,6910,9aab13e6ec12124127ff05c2e47637b5679e1fa13524fbb442ed4fd124b4f9d7,https://api.crossref.org/works?query.title=Geochemical%20Conditions%20of%20Deposition%20in%20the%20Upper%20Devonian%20Prypiac&rows=1
+mb-quarry.pdf,6052902,faf8025ef7b64dbd0efd6ab6298fd7b9080d87c6f383d1ebd065cc7bcc940447,https://www.um.edu.mt/library/oar/bitstream/123456789/79960/1/minerals-1243997-pdf%20revised%207.13.pdf

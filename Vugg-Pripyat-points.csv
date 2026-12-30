@@ -1,0 +1,108 @@
+﻿layer,number,site,kind,status,lon,lat,listed_lon,listed_lat,minerals,record,url
+DDP_Deposits,1040,Alekseevskaya,mineral occurrence,Not Determined,36.449099999965085,49.343799999570365,36.449099999965085,49.343799999570365,,,https://pubs.usgs.gov/sir/2010/5090/bb/sir20105090bb_gis.zip
+DDP_Deposits,1041,Arteiovskaya,mineral occurrence,Not Determined,37.888799999620346,48.689500000424744,37.888799999620346,48.689500000424744,,,https://pubs.usgs.gov/sir/2010/5090/bb/sir20105090bb_gis.zip
+DDP_Deposits,781,Bakhmutskaya,mineral occurrence,Not Determined,37.3418999997852,48.64940000020988,37.3418999997852,48.64940000020988,"carnallite, kainite, polyhalite, langbeinite, sylvite",,https://pubs.usgs.gov/sir/2010/5090/bb/sir20105090bb_gis.zip
+DDP_Deposits,991,Berezovsky,mine,Active Production (2012),27.674299999745244,52.75789999998506,27.674299999745244,52.75789999998506,,DDP-991,https://pubs.usgs.gov/sir/2010/5090/bb/sir20105090bb_gis.zip
+DDP_Deposits,31,Chervonaya Sloboda,mineral occurrence,Not Determined,28.46510000016491,52.52369999975525,28.46510000016491,52.52369999975525,,,https://pubs.usgs.gov/sir/2010/5090/bb/sir20105090bb_gis.zip
+DDP_Deposits,992,Darasinsky,deposit,None,27.779999999800225,52.89999999960037,27.779999999800225,52.89999999960037,,,https://pubs.usgs.gov/sir/2010/5090/bb/sir20105090bb_gis.zip
+DDP_Deposits,33,East Elsk,mineral occurrence,Not Determined,29.27670000020487,51.90340000010997,29.27670000020487,51.90340000010997,,,https://pubs.usgs.gov/sir/2010/5090/bb/sir20105090bb_gis.zip
+DDP_Deposits,34,Elsk,mineral occurrence,Not Determined,29.009700000055034,51.83460000018994,29.009700000055034,51.83460000018994,,,https://pubs.usgs.gov/sir/2010/5090/bb/sir20105090bb_gis.zip
+DDP_Deposits,1042,Gnedintsevskaya,mineral occurrence,Not Determined,32.76400000019993,50.440800000219895,32.76400000019993,50.440800000219895,,,https://pubs.usgs.gov/sir/2010/5090/bb/sir20105090bb_gis.zip
+DDP_Deposits,35,Gorokhov,mineral occurrence,Not Determined,29.04760000043973,52.21010000001502,29.04760000043973,52.21010000001502,,,https://pubs.usgs.gov/sir/2010/5090/bb/sir20105090bb_gis.zip
+DDP_Deposits,1043,Ichnya,mineral occurrence,Not Determined,32.33450000037476,50.87530000039476,32.33450000037476,50.87530000039476,,,https://pubs.usgs.gov/sir/2010/5090/bb/sir20105090bb_gis.zip
+DDP_Deposits,36,Kalinovo,mineral occurrence,Not Determined,28.232700000204886,52.56570000035481,28.232700000204886,52.56570000035481,,,https://pubs.usgs.gov/sir/2010/5090/bb/sir20105090bb_gis.zip
+DDP_Deposits,795,Kalmius-Toretskaya A,mineral occurrence,Not Determined,36.957799999970064,48.6683000003448,36.957799999970064,48.6683000003448,,,https://pubs.usgs.gov/sir/2010/5090/bb/sir20105090bb_gis.zip
+DDP_Deposits,796,Kalmius-Toretskaya B,mineral occurrence,Not Determined,37.2394999999251,48.39639999996007,37.2394999999251,48.39639999996007,,,https://pubs.usgs.gov/sir/2010/5090/bb/sir20105090bb_gis.zip
+DDP_Deposits,1044,Karnovskaya,mineral occurrence,Not Determined,37.73680000031982,49.16649999997509,37.73680000031982,49.16649999997509,,,https://pubs.usgs.gov/sir/2010/5090/bb/sir20105090bb_gis.zip
+DDP_Deposits,798,Kholmy,mineral occurrence,Not Determined,32.2305999996903,51.31929999979519,32.2305999996903,51.31929999979519,,,https://pubs.usgs.gov/sir/2010/5090/bb/sir20105090bb_gis.zip
+DDP_Deposits,1045,Kolomanskaya,mineral occurrence,Not Determined,35.442000000099995,49.846999999550405,35.442000000099995,49.846999999550405,,,https://pubs.usgs.gov/sir/2010/5090/bb/sir20105090bb_gis.zip
+DDP_Deposits,37,Komarovichi,mineral occurrence,Not Determined,28.770300000144914,52.47330000029484,28.770300000144914,52.47330000029484,,,https://pubs.usgs.gov/sir/2010/5090/bb/sir20105090bb_gis.zip
+DDP_Deposits,38,Kopatkevichy,deposit,Not Determined,28.643670282257744,52.31683211870734,28.643670282257744,52.31683211870734,,,https://pubs.usgs.gov/sir/2010/5090/bb/sir20105090bb_gis.zip
+DDP_Deposits,1046,Korulskaya,mineral occurrence,Not Determined,37.157700000354794,48.915699999555386,37.157700000354794,48.915699999555386,,,https://pubs.usgs.gov/sir/2010/5090/bb/sir20105090bb_gis.zip
+DDP_Deposits,1047,Kosheyaevskaya,mineral occurrence,Not Determined,31.93479999972027,51.3096000003398,31.93479999972027,51.3096000003398,,,https://pubs.usgs.gov/sir/2010/5090/bb/sir20105090bb_gis.zip
+DDP_Deposits,1048,Kosnelevskaya,mineral occurrence,Not Determined,34.981300000394754,50.052099999615336,34.981300000394754,50.052099999615336,,,https://pubs.usgs.gov/sir/2010/5090/bb/sir20105090bb_gis.zip
+DDP_Deposits,1049,Krasnopavyaovskaya,mineral occurrence,Not Determined,36.27700000005001,49.12159999964035,36.27700000005001,49.12159999964035,,,https://pubs.usgs.gov/sir/2010/5090/bb/sir20105090bb_gis.zip
+DDP_Deposits,993,Krasnoslobodsky,mine,Active Production (2012),27.38079999972024,52.88039999956038,27.38079999972024,52.88039999956038,,DDP-993,https://pubs.usgs.gov/sir/2010/5090/bb/sir20105090bb_gis.zip
+DDP_Deposits,1050,Krestinshchenskaya,mineral occurrence,Not Determined,35.52030000014497,49.5544999997752,35.52030000014497,49.5544999997752,,,https://pubs.usgs.gov/sir/2010/5090/bb/sir20105090bb_gis.zip
+DDP_Deposits,799,Krotenkovsko-Grigorovskaya,mineral occurrence,Not Determined,34.934399999560355,49.48900000005,34.934399999560355,49.48900000005,,,https://pubs.usgs.gov/sir/2010/5090/bb/sir20105090bb_gis.zip
+DDP_Deposits,39,Lyuban,mineral occurrence,Not Determined,27.963899999785212,52.742099999815196,27.963899999785212,52.742099999815196,,,https://pubs.usgs.gov/sir/2010/5090/bb/sir20105090bb_gis.zip
+DDP_Deposits,1051,Malodevitskaya,mineral occurrence,Not Determined,32.19859999979019,50.71739999971027,32.19859999979019,50.71739999971027,,,https://pubs.usgs.gov/sir/2010/5090/bb/sir20105090bb_gis.zip
+DDP_Deposits,1052,Mashevskaya,mineral occurrence,Not Determined,34.789899999885165,49.52409999991511,34.789899999885165,49.52409999991511,,,https://pubs.usgs.gov/sir/2010/5090/bb/sir20105090bb_gis.zip
+DDP_Deposits,1053,Monastyrishchenskaya,mineral occurrence,Not Determined,32.120499999975095,50.81950000012495,32.120499999975095,50.81950000012495,,,https://pubs.usgs.gov/sir/2010/5090/bb/sir20105090bb_gis.zip
+DDP_Deposits,40,Mozyr,mineral occurrence,Not Determined,29.095100000164905,52.022500000274874,29.095100000164905,52.022500000274874,,,https://pubs.usgs.gov/sir/2010/5090/bb/sir20105090bb_gis.zip
+DDP_Deposits,43,Nezhinsky,deposit,None,28.16010000041473,52.6528999998352,28.16010000041473,52.6528999998352,,,https://pubs.usgs.gov/sir/2010/5090/bb/sir20105090bb_gis.zip
+DDP_Deposits,41,Nikolaveka,mineral occurrence,Not Determined,28.742300000344812,51.77890000003504,28.742300000344812,51.77890000003504,,,https://pubs.usgs.gov/sir/2010/5090/bb/sir20105090bb_gis.zip
+DDP_Deposits,42,Nikulino,mineral occurrence,Not Determined,29.48720000017994,52.27729999989515,29.48720000017994,52.27729999989515,,,https://pubs.usgs.gov/sir/2010/5090/bb/sir20105090bb_gis.zip
+DDP_Deposits,44,North Bobrovichi,mineral occurrence,Not Determined,29.196000000099957,52.302500000074986,29.196000000099957,52.302500000074986,,,https://pubs.usgs.gov/sir/2010/5090/bb/sir20105090bb_gis.zip
+DDP_Deposits,45,North Kalinovo,mineral occurrence,Not Determined,28.406300000045007,52.67489999993512,28.406300000045007,52.67489999993512,,,https://pubs.usgs.gov/sir/2010/5090/bb/sir20105090bb_gis.zip
+DDP_Deposits,1055,Oaeryanskaya,mineral occurrence,Not Determined,32.83649999987517,50.54309999996508,32.83649999987517,50.54309999996508,,,https://pubs.usgs.gov/sir/2010/5090/bb/sir20105090bb_gis.zip
+DDP_Deposits,46,Oktyabr'sk,deposit,None,28.99760138009964,52.65504282616553,28.99760138009964,52.65504282616553,"sylvite, carnallite",,https://pubs.usgs.gov/sir/2010/5090/bb/sir20105090bb_gis.zip
+DDP_Deposits,1054,Oktyaerskaya,mineral occurrence,Not Determined,35.29100000014995,49.2614000002099,35.29100000014995,49.2614000002099,,,https://pubs.usgs.gov/sir/2010/5090/bb/sir20105090bb_gis.zip
+DDP_Deposits,1056,Pavlovskaya,mineral occurrence,Not Determined,35.87129999969528,49.33980000036979,35.87129999969528,49.33980000036979,,,https://pubs.usgs.gov/sir/2010/5090/bb/sir20105090bb_gis.zip
+DDP_Deposits,808,Pereyaslovka-Ivangorodskaya,mineral occurrence,Not Determined,31.943000000149937,51.24869999960538,31.943000000149937,51.24869999960538,,,https://pubs.usgs.gov/sir/2010/5090/bb/sir20105090bb_gis.zip
+DDP_Deposits,47,Petrikov,deposit,None,28.49935855835082,52.16897802821347,28.49935855835082,52.16897802821347,"polyhalite, sylvite, carnallite",,https://pubs.usgs.gov/sir/2010/5090/bb/sir20105090bb_gis.zip
+DDP_Deposits,48,Rechitsa,mineral occurrence,Not Determined,30.3120000001,52.318699999805176,30.3120000001,52.318699999805176,,,https://pubs.usgs.gov/sir/2010/5090/bb/sir20105090bb_gis.zip
+DDP_Deposits,811,Romny,mineral occurrence,Not Determined,33.58880000011999,50.74019999983017,33.58880000011999,50.74019999983017,sylvite,,https://pubs.usgs.gov/sir/2010/5090/bb/sir20105090bb_gis.zip
+DDP_Deposits,49,Savich,mineral occurrence,Not Determined,28.96920000027984,52.39769999975522,28.96920000027984,52.39769999975522,,,https://pubs.usgs.gov/sir/2010/5090/bb/sir20105090bb_gis.zip
+DDP_Deposits,50,Shestovitzkiy,mineral occurrence,Not Determined,28.53230000004504,52.095300000294856,28.53230000004504,52.095300000294856,,,https://pubs.usgs.gov/sir/2010/5090/bb/sir20105090bb_gis.zip
+DDP_Deposits,813,Shilovskaya,mineral occurrence,Not Determined,34.39299999975026,49.87950000002502,34.39299999975026,49.87950000002502,,,https://pubs.usgs.gov/sir/2010/5090/bb/sir20105090bb_gis.zip
+DDP_Deposits,1057,Slavynskaya,mineral occurrence,Not Determined,37.62999999990012,48.8721999999301,37.62999999990012,48.8721999999301,,,https://pubs.usgs.gov/sir/2010/5090/bb/sir20105090bb_gis.zip
+DDP_Deposits,815,Solokov,mineral occurrence,Not Determined,34.44699999975023,49.956099999915125,34.44699999975023,49.956099999915125,,,https://pubs.usgs.gov/sir/2010/5090/bb/sir20105090bb_gis.zip
+DDP_Deposits,30,South Vishan,mineral occurrence,Not Determined,30.262399999760248,52.22690000043474,30.262399999760248,52.22690000043474,,,https://pubs.usgs.gov/sir/2010/5090/bb/sir20105090bb_gis.zip
+DDP_Deposits,817,Srebnenskaya,mineral occurrence,Not Determined,32.911100000164936,50.68120000037976,32.911100000164936,50.68120000037976,,,https://pubs.usgs.gov/sir/2010/5090/bb/sir20105090bb_gis.zip
+DDP_Deposits,52,Starobin,grouped mines/occurrences,Active Production (2012),27.556899999735265,52.81290000023489,27.556899999735265,52.81290000023489,"sylvite, carnallite",,https://pubs.usgs.gov/sir/2010/5090/bb/sir20105090bb_gis.zip
+DDP_Deposits,53,Starobin 1,mine,Active Production (2012),27.559800000369762,52.81680000021987,27.559800000369762,52.81680000021987,"sylvite, carnallite",DDP-53,https://pubs.usgs.gov/sir/2010/5090/bb/sir20105090bb_gis.zip
+DDP_Deposits,54,Starobin 2,mine,Active Production (2012),27.469700000254875,52.85629999974526,27.469700000254875,52.85629999974526,"sylvite, carnallite",DDP-54,https://pubs.usgs.gov/sir/2010/5090/bb/sir20105090bb_gis.zip
+DDP_Deposits,55,Starobin 3,mine,Active Production (2012),27.59180000026987,52.86200000000008,27.59180000026987,52.86200000000008,"sylvite, carnallite",DDP-55,https://pubs.usgs.gov/sir/2010/5090/bb/sir20105090bb_gis.zip
+DDP_Deposits,56,Starobin 4,mine,Active Production (2012),27.76429999974522,52.79999999980021,27.76429999974522,52.79999999980021,"sylvite, carnallite",DDP-56,https://pubs.usgs.gov/sir/2010/5090/bb/sir20105090bb_gis.zip
+DDP_Deposits,820,Stepkovsko-Gusarovskaya,mineral occurrence,Not Determined,35.22130000009497,49.74369999955536,35.22130000009497,49.74369999955536,,,https://pubs.usgs.gov/sir/2010/5090/bb/sir20105090bb_gis.zip
+DDP_Deposits,1058,Svyatogorskaya,mineral occurrence,Not Determined,37.44189999958536,49.06319999998004,37.44189999958536,49.06319999998004,,,https://pubs.usgs.gov/sir/2010/5090/bb/sir20105090bb_gis.zip
+DDP_Deposits,57,Turovo,mineral occurrence,Not Determined,27.86870000010498,52.16250000017493,27.86870000010498,52.16250000017493,,,https://pubs.usgs.gov/sir/2010/5090/bb/sir20105090bb_gis.zip
+DDP_Deposits,1059,Vertievskaya,mineral occurrence,Not Determined,31.794200000030003,51.19309999956539,31.794200000030003,51.19309999956539,,,https://pubs.usgs.gov/sir/2010/5090/bb/sir20105090bb_gis.zip
+DDP_Deposits,1060,Volvenkovskaya,mineral occurrence,Not Determined,36.682700000404736,49.23010000021492,36.682700000404736,49.23010000021492,,,https://pubs.usgs.gov/sir/2010/5090/bb/sir20105090bb_gis.zip
+DDP_Deposits,58,West Valava,mineral occurrence,Not Determined,28.348700000404733,51.89950000012499,28.348700000404733,51.89950000012499,,,https://pubs.usgs.gov/sir/2010/5090/bb/sir20105090bb_gis.zip
+DDP_Deposits,59,Zarechinsk,mineral occurrence,Not Determined,28.53790000018489,52.44529999959536,28.53790000018489,52.44529999959536,,,https://pubs.usgs.gov/sir/2010/5090/bb/sir20105090bb_gis.zip
+DDP_Deposits,836,Zhdanovskaya,mineral occurrence,Not Determined,33.40295098669873,50.29233327985702,33.40295098669873,50.29233327985702,,,https://pubs.usgs.gov/sir/2010/5090/bb/sir20105090bb_gis.zip
+DDP_Deposits,1061,Zhitkovichy,deposit,Not Determined,28.009485425611956,52.139661518963976,28.009485425611956,52.139661518963976,,,https://pubs.usgs.gov/sir/2010/5090/bb/sir20105090bb_gis.zip
+DDP_Deposits,1062,Smolovo,deposit,Not Determined,28.457957999961764,52.62356068377858,28.457957999961764,52.62356068377858,,,https://pubs.usgs.gov/sir/2010/5090/bb/sir20105090bb_gis.zip
+DDP_Halite,1,Akhyrka,Halite occurrence,,34.889500000000055,50.29870000000005,34.8895,50.2987,halite,,https://pubs.usgs.gov/sir/2010/5090/bb/sir20105090bb_gis.zip
+DDP_Halite,2,Artemivs’k,Halite occurrence,Approximately 2 Mt per year production (2000-2001),37.996200000000044,48.59140000000008,37.9962,48.5914,halite,DDP-H2,https://pubs.usgs.gov/sir/2010/5090/bb/sir20105090bb_gis.zip
+DDP_Halite,4,Borznyanskaya,Halite occurrence,,32.30750000000006,51.260300000000086,32.3075,51.2603,halite,,https://pubs.usgs.gov/sir/2010/5090/bb/sir20105090bb_gis.zip
+DDP_Halite,5,Budskaya,Halite occurrence,,29.34060000000005,52.23610000000008,29.3406,52.2361,halite,,https://pubs.usgs.gov/sir/2010/5090/bb/sir20105090bb_gis.zip
+DDP_Halite,6,Chermnukhvnskaya,Halite occurrence,,32.89700000000005,50.38110000000006,32.897,50.3811,halite,,https://pubs.usgs.gov/sir/2010/5090/bb/sir20105090bb_gis.zip
+DDP_Halite,7,Chunakhovsk,Halite occurrence,,34.56890000000004,50.38020000000006,34.5689,50.3802,halite,,https://pubs.usgs.gov/sir/2010/5090/bb/sir20105090bb_gis.zip
+DDP_Halite,8,Davydovsko-Korenevskaya,Halite occurrence,,29.35290000000009,52.44170000000008,29.3529,52.4417,halite,,https://pubs.usgs.gov/sir/2010/5090/bb/sir20105090bb_gis.zip
+DDP_Halite,9,Dolzhavskaya,Halite occurrence,,34.57860000000005,50.10130000000004,34.5786,50.1013,halite,,https://pubs.usgs.gov/sir/2010/5090/bb/sir20105090bb_gis.zip
+DDP_Halite,10,Doroginskaya,Halite occurrence,,32.12920000000008,50.95080000000007,32.1292,50.9508,halite,,https://pubs.usgs.gov/sir/2010/5090/bb/sir20105090bb_gis.zip
+DDP_Halite,11,Eaoernaya,Halite occurrence,,29.115200000000073,51.894300000000044,29.1152,51.8943,halite,,https://pubs.usgs.gov/sir/2010/5090/bb/sir20105090bb_gis.zip
+DDP_Halite,12,Elizavetovskaya,Halite occurrence,,35.03920000000005,49.509400000000085,35.0392,49.5094,halite,,https://pubs.usgs.gov/sir/2010/5090/bb/sir20105090bb_gis.zip
+DDP_Halite,15,Glinsk,Halite occurrence,,33.28600000000006,50.64590000000004,33.286,50.6459,halite,,https://pubs.usgs.gov/sir/2010/5090/bb/sir20105090bb_gis.zip
+DDP_Halite,16,Glnnsko-Rozbyshevskaya,Halite occurrence,,33.558200000000056,50.448000000000036,33.5582,50.448,halite,,https://pubs.usgs.gov/sir/2010/5090/bb/sir20105090bb_gis.zip
+DDP_Halite,17,Gomel,Halite occurrence,,30.76210000000009,52.40700000000004,30.7621,52.407,halite,,https://pubs.usgs.gov/sir/2010/5090/bb/sir20105090bb_gis.zip
+DDP_Halite,18,Gulevichskaya,Halite occurrence,,29.253900000000044,52.14940000000007,29.2539,52.1494,halite,,https://pubs.usgs.gov/sir/2010/5090/bb/sir20105090bb_gis.zip
+DDP_Halite,19,Itsynsko-Rozhnevskaya,Halite occurrence,,32.414000000000044,50.90370000000007,32.414,50.9037,halite,,https://pubs.usgs.gov/sir/2010/5090/bb/sir20105090bb_gis.zip
+DDP_Halite,20,Kolontaevokaya,Halite occurrence,,34.98470000000009,49.962600000000066,34.9847,49.9626,halite,,https://pubs.usgs.gov/sir/2010/5090/bb/sir20105090bb_gis.zip
+DDP_Halite,21,Kopagkevnchskaya,Halite occurrence,,28.815500000000043,52.307900000000075,28.8155,52.3079,halite,,https://pubs.usgs.gov/sir/2010/5090/bb/sir20105090bb_gis.zip
+DDP_Halite,22,Koplincevskoe,Halite occurrence,,32.443400000000054,50.372700000000066,32.4434,50.3727,halite,,https://pubs.usgs.gov/sir/2010/5090/bb/sir20105090bb_gis.zip
+DDP_Halite,23,Kramatorskoe,Halite occurrence,,37.50490000000008,48.90940000000006,37.5049,48.9094,halite,,https://pubs.usgs.gov/sir/2010/5090/bb/sir20105090bb_gis.zip
+DDP_Halite,24,Krasno-partienskaya,Halite occurrence,,31.705700000000036,50.95820000000003,31.7057,50.9582,halite,,https://pubs.usgs.gov/sir/2010/5090/bb/sir20105090bb_gis.zip
+DDP_Halite,25,Kustovntskaya,Halite occurrence,,29.29600000000005,51.89190000000008,29.296,51.8919,halite,,https://pubs.usgs.gov/sir/2010/5090/bb/sir20105090bb_gis.zip
+DDP_Halite,26,Laevskaya,Halite occurrence,,33.142100000000084,50.794700000000034,33.1421,50.7947,halite,,https://pubs.usgs.gov/sir/2010/5090/bb/sir20105090bb_gis.zip
+DDP_Halite,27,Litvnnovskaya,Halite occurrence,,35.73020000000008,49.78430000000009,35.7302,49.7843,halite,,https://pubs.usgs.gov/sir/2010/5090/bb/sir20105090bb_gis.zip
+DDP_Halite,28,Moeyrskaya,Halite occurrence,,29.367800000000045,52.00330000000008,29.3678,52.0033,halite,,https://pubs.usgs.gov/sir/2010/5090/bb/sir20105090bb_gis.zip
+DDP_Halite,29,Norovlyanskaya,Halite occurrence,,29.528800000000047,51.89930000000004,29.5288,51.8993,halite,,https://pubs.usgs.gov/sir/2010/5090/bb/sir20105090bb_gis.zip
+DDP_Halite,30,Novo Senzhary,Halite occurrence,,34.32260000000008,49.36520000000007,34.3226,49.3652,halite,,https://pubs.usgs.gov/sir/2010/5090/bb/sir20105090bb_gis.zip
+DDP_Halite,31,Old Senzharskaya,Halite occurrence,,34.39030000000008,49.395500000000084,34.3903,49.3955,halite,,https://pubs.usgs.gov/sir/2010/5090/bb/sir20105090bb_gis.zip
+DDP_Halite,32,Olitevskaya,Halite occurrence,,31.297100000000057,51.23060000000004,31.2971,51.2306,halite,,https://pubs.usgs.gov/sir/2010/5090/bb/sir20105090bb_gis.zip
+DDP_Halite,33,Petrikovskaya,Halite occurrence,,28.800700000000063,52.14940000000007,28.8007,52.1494,halite,,https://pubs.usgs.gov/sir/2010/5090/bb/sir20105090bb_gis.zip
+DDP_Halite,34,Petrivtsevskaya,Halite occurrence,,33.466600000000085,49.85610000000008,33.4666,49.8561,halite,,https://pubs.usgs.gov/sir/2010/5090/bb/sir20105090bb_gis.zip
+DDP_Halite,35,Pmtaookaya,Halite occurrence,,34.573600000000056,49.603500000000054,34.5736,49.6035,halite,,https://pubs.usgs.gov/sir/2010/5090/bb/sir20105090bb_gis.zip
+DDP_Halite,36,Pogovikovskaya,Halite occurrence,,32.78300000000007,50.31680000000006,32.783,50.3168,halite,,https://pubs.usgs.gov/sir/2010/5090/bb/sir20105090bb_gis.zip
+DDP_Halite,37,Rechitskaya,Halite occurrence,,30.160300000000063,52.37480000000005,30.1603,52.3748,halite,,https://pubs.usgs.gov/sir/2010/5090/bb/sir20105090bb_gis.zip
+DDP_Halite,38,Rospashnovskaya,Halite occurrence,,35.281900000000064,49.534200000000055,35.2819,49.5342,halite,,https://pubs.usgs.gov/sir/2010/5090/bb/sir20105090bb_gis.zip
+DDP_Halite,39,Sesnskaya,Halite occurrence,,30.61850000000004,51.91170000000005,30.6185,51.9117,halite,,https://pubs.usgs.gov/sir/2010/5090/bb/sir20105090bb_gis.zip
+DDP_Halite,40,Shostovichskaya,Halite occurrence,,29.068100000000072,52.09490000000005,29.0681,52.0949,halite,,https://pubs.usgs.gov/sir/2010/5090/bb/sir20105090bb_gis.zip
+DDP_Halite,42,Slovyansk,Halite occurrence,,37.67420000000004,48.87060000000008,37.6742,48.8706,halite,,https://pubs.usgs.gov/sir/2010/5090/bb/sir20105090bb_gis.zip
+DDP_Halite,43,Soledar,Halite occurrence,,38.09740000000005,48.680300000000045,38.0974,48.6803,halite,,https://pubs.usgs.gov/sir/2010/5090/bb/sir20105090bb_gis.zip
+DDP_Halite,44,Upper Lanovskaya,Halite occurrence,,35.34880000000004,49.43010000000004,35.3488,49.4301,halite,,https://pubs.usgs.gov/sir/2010/5090/bb/sir20105090bb_gis.zip
+DDP_Halite,45,Veliko-Zagorovskaya,Halite occurrence,,32.43880000000007,51.19100000000009,32.4388,51.191,halite,,https://pubs.usgs.gov/sir/2010/5090/bb/sir20105090bb_gis.zip

@@ -1,5 +1,7 @@
 # When does a change on the map mean a later event?
 
+[Starobin, Belarus](https://syntaxswine.github.io/mineral-globe/#registers/pripyat/growth/T5-3) adds a control outside the original 54. Two halite generations on one small plate record different mean calcium concentrations. A list of mineral names would miss the change entirely. In the same basin, replacement can run in either direction between sylvite and carnallite. [Check the four plates and the physical settings](Vugg-Pripyat.md#the-same-mineral-twice) before assigning an order.
+
 [Phoenix, Cyprus](https://syntaxswine.github.io/mineral-globe/#registers/cyprus/phoenix) is a separate comparison outside the 54. Chalcocite coats fractured pyrite, preserving the substrate. The same report puts two copper sulphides in opposite orders. [Compare the grain, the authors’ sequence and the pit plan](Vugg-Cyprus.md#what-survived-the-overprint). The paired map symbols cannot resolve the grain sequence.
 
 [Open the study](https://syntaxswine.github.io/mineral-globe/#mineral-layers/overprint/L06) · [All 54 readings, sources and next tests](Vugg-Overprint-cases.csv) · [Butte stages and fluids](https://syntaxswine.github.io/mineral-globe/#mineral-layers/overprint/Butte) · [Reproduce the screen](source/occurrences/mineral-layers/README.md#overprint-study)

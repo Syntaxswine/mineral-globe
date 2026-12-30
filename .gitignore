@@ -814,3 +814,9 @@ __pycache__/
 !/source/occurrences/check_cyprus.py
 !/source/occurrences/troodos_fluids.py
 !/source/occurrences/cyprus.js
+!/Vugg-Pripyat*.csv
+!/Vugg-Pripyat.json
+!/Vugg-Pripyat.md
+!/source/occurrences/pripyat.py
+!/source/occurrences/check_pripyat.py
+!/source/occurrences/pripyat.js

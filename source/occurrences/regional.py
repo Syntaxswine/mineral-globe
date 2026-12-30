@@ -325,6 +325,8 @@ def generate():
     singapore.register(put,links,mine_surveys.table)
     import irish_apm
     irish_apm.register(put,links,mine_surveys.table,records)
+    import pripyat
+    pripyat.register(put,links)
     import cyprus
     cyprus.register(put,links)
     import moldova
