@@ -1,0 +1,11 @@
+﻿id,site,figure,earlier,later,evidence,kind,page,caption
+1,PAX 324 m,V-2A–B,Spar 1,Chalcedony,Fringes over the first calcite lining,Sequence,197,197
+2,PAX 324 m,V-2A–B,Chalcedony,Microquartz,A gradual transition is possible. No hiatus required.,Sequence,197,197
+3,PAX 324 m,V-2A–B,Microquartz,Celestite,Sulfate occupies the remaining space.,Infill,197,197
+4,EST205,V-2C,Lamellar precursor,Silica,Crystal outlines remain. Gypsum or anhydrite proposed on PDF 200.,Interpretation,197,197
+5,EST205,V-2D,Calcite core,Calcite rim,Stain changes across the crystal. The author infers increasing Fe/Mg.,Zoning,197,197
+6,EST205,V-2D,First calcite,Chalcedony,Silica cuts the early spar fringe.,Cut,197,197
+7,EST205,V-2D,Chalcedony,Euhedral quartz,Sequence follows PDF 196. Caption D alone is ambiguous about the quartz.,Text,197,197
+8,PAX 380 m,V-2E,Quartz,Calcite spar,Calcite sits on a quartz face. The caption does not name a spar generation.,Overgrowth,197,198
+9,EST413 376 m,V-2F,Celestite,Spar 2,A younger calcite vein cuts the sulfate.,Cut,197,198
+10,EST413 376 m,V-2F,Chalcedony,Spar 2,The same vein crosses the silica.,Cut,197,198

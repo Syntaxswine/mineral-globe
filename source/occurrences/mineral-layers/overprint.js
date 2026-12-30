@@ -101,6 +101,7 @@ function opExtra(tag){
         esc(r.observation)+' '+esc(r.scope)+'</p>').join('')+'</details>'+
       opLink(opRoot+'Vugg-Overprint-Iveland.csv','Page register')+'</div>';
   }
+  if(tag==='L38'||tag==='L39')return '<p><a href="#registers/craie/lists/294777">Compare the 23 lists</a> · All nine positives describe beach or creek alluvials. The twelve Groix lists omit staurolite. A <a href="#registers/craie/sands/1">separate beach survey</a> reports it in 34 of 38 samples. Sampling and transport can produce a band without a later growth event.</p>';
   if(tag==='L22'||tag==='L49')return '<p><a href="#registers/attica/lists/1935">Compare the 38 lists</a> · Eight include both minerals. <a href="#registers/attica/vein/FL8012">Vein 80 sphalerite</a> records an overgrowth. No observed contact orders ankerite and epsomite.</p><p>'+opLink('https://www.sciencedirect.com/science/article/pii/S0169136826003434','Lavrion fluid inclusions')+' · Regional sphalerite study, 10–20 wt% NaCl equivalent and 120–280 °C homogenisation. No link to the generation of either mapped target.</p>';
   if(tag==='L36')return '<p>'+opLink('https://www.sciencedirect.com/science/article/pii/S0016703702014084','Tin Mountain inclusion study')+' · Primary fluid inclusions coexist with crystallised melt inclusions. Do not transfer them to the other pegmatites.</p>';
   if(tag==='L02'||tag==='L13')return '<p>'+opLink(opRoot+'Vugg-Overprint-Alaska.csv','Check all 51 Alaska page references')+' · The USGS entries and the catalogue may share the same reporting history.</p>';

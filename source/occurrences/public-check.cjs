@@ -260,8 +260,8 @@ const manifest=JSON.parse(fs.readFileSync(path.resolve(__dirname,'../../provenan
   assert.equal(await page.locator('#record [data-net-jump]').count(),0)
   await click('removeNet')
   await click('mineBrowse');await click('mineReset')
-  assert.match(await id('mineTotal').innerText(),/646,385 records · 2,213 with annual series/)
-  assert.equal(await page.locator('p').filter({hasText:'646,385 records include 465,226 outside the US'}).count(),1)
+  assert.match(await id('mineTotal').innerText(),/677,295 records · 2,213 with annual series/)
+  assert.equal(await page.locator('p').filter({hasText:'677,295 records include 496,136 outside the US'}).count(),1)
   for(const [src,n] of [['ADR',23],['CTE',2],['SLA',1],['SNG',14],['DDP',7],['CYD',97],['MDQ',154],['HAY',12],['IAA','18,547'],['IAP','6,007'],['MXA',922],['XMI','1,112'],['XBA','5,047'],['XSA',171],['XDR',41],['MXN','4,282'],['MXD','1,259'],['MXB',685],['ZAC',223],['ZAD',16],['KML',3],['HRE',673],['SIQ','3,612'],['SIR',400],['SIM',44],['SIC',28],['BMA',71],['MCL',19],['BTM',29],['BTQ',66],['WFM',1],['NZQ','1,117'],['CZU',20],['CZB','1,012'],['IOR',1],['TKS',4],['TFA',2],['CKI',1],['LOM','3,234'],['MOQ',1],['MVR',4],['LVB',589]]){
    await pick('mineFeed',src)
    assert.ok((await id('mineTotal').innerText()).startsWith(n+' record'))
@@ -1034,6 +1034,57 @@ const manifest=JSON.parse(fs.readFileSync(path.resolve(__dirname,'../../provenan
   await tabSh('chita')
   assert.match(await id('shBody').innerText(),/1915[\s\S]+2130[\s\S]+2131[\s\S]+1929–1961/)
   assert.match(await id('shBody').innerText(),/БК-22[\s\S]*БК-5-3[\s\S]*1961/)
+  await tabSh('craie')
+  for(const [tab,n] of Object.entries({sands:12,lists:23,cases:54,galleries:14,inside:80,borders:50,departments:106,growth:10,fluids:17,contrasts:120,assays:28,isotopes:9,field:8})){
+   await tabSh('craie/'+tab)
+   assert.equal(await page.locator('#crPick option').count(),n,tab)
+   const reading=()=>id('crRead').innerText()
+   assert.ok(await id('crRead').evaluate(e=>e.scrollWidth<=e.clientWidth+2),tab+' overflows')
+   if(['sands','galleries','contrasts','field'].includes(tab)){
+    const marks=await page.locator('#crRead svg circle').evaluateAll(ns=>ns.map(el=>el.r.baseVal.value))
+    assert.equal(marks.length,{sands:24,galleries:20,contrasts:4,field:4}[tab])
+    assert.ok(marks.every(x=>x>0),tab+' missing dot')
+   }
+   if(tab==='sands'){
+    assert.match(await reading(),/Poulziorec/)
+    await pick('crPick','38')
+    assert.match(await reading(),/5\.1%[\s\S]*Trace/)
+   }
+   if(tab==='lists'){
+    assert.match(await reading(),/86\.66 m inside[\s\S]*19\.63 m inside/)
+    await pick('crPick','135139')
+    assert.match(await reading(),/11\.23 km/)
+   }
+   if(tab==='galleries'){
+    assert.match(await reading(),/206\.474/)
+    await pick('crPick','west')
+    assert.match(await reading(),/89\.886/)
+   }
+   if(tab==='cases'){
+    assert.match(await reading(),/Southern Brittany[\s\S]*9 of 23[\s\S]*L39/)
+    await pick('crPick','L01')
+    assert.match(await reading(),/Iveland[\s\S]*Original fields\s+2/)
+    assert.equal(await page.locator('#crRead a[href="#mineral-layers/overprint/L01"]').count(),1)
+   }
+   if(tab==='borders')assert.match(await reading(),/470\.51 m[\s\S]*AB440/)
+   if(tab==='fluids'){
+    await pick('crPick','R7')
+    assert.match(await reading(),/unknown \(Fe-calcite\)/)
+   }
+   if(tab==='growth')assert.match(await reading(),/Celestite → Spar 2/)
+   if(tab==='contrasts'){
+    assert.match(await reading(),/-1940\.0/)
+    await pick('crPick','71')
+    assert.match(await reading(),/409\.0/)
+   }
+   if(tab==='assays')assert.match(await reading(),/SOM2[\s\S]*-48/)
+   if(tab==='field'){
+    assert.match(await reading(),/96\.71 m[\s\S]*81\.84 m[\s\S]*205805/)
+    assert.ok(await page.locator('#crRead svg polygon').evaluateAll(ns=>ns.every(el=>Array.from(el.points).every(p=>p.x>0&&p.x<340&&p.y>0&&p.y<211))))
+    await pick('crPick','Guide-2026')
+    assert.match(await reading(),/524760000C0609[\s\S]*23\.44 m[\s\S]*68\.275%/)
+   }
+  }
   await tabSh('attica')
   for(const [tab,n] of Object.entries({vein:6,spots:244,growth:13,lists:38,geode:2,fluids:46,isotopes:33,leach:6,grid:9,places:100,oxford:5})){
    await tabSh('attica/'+tab)
@@ -2925,7 +2976,7 @@ const manifest=JSON.parse(fs.readFileSync(path.resolve(__dirname,'../../provenan
   assert.match(await id('growthDetail').innerText(),/Buk-4/)
   await click('closeScope')
   await click('mineBrowse');await click('mineReset')
-  await pick('mineRegion','outside');assert.match(await id('mineTotal').innerText(),/465,226 records/)
+  await pick('mineRegion','outside');assert.match(await id('mineTotal').innerText(),/496,136 records/)
   for(const feed of ['ON','BC','NODD'])assert.equal(await page.locator('#mineFeed option[value='+feed+']').count(),0)
   for(const [source,n] of [['MEA',190],['EUR',616],['LAC',382],['NEU',463],['ASI',685],['AFR',878]]){
    await pick('mineFeed',source);assert.ok((await id('mineTotal').innerText()).startsWith(n+' records'))
@@ -3265,7 +3316,7 @@ const manifest=JSON.parse(fs.readFileSync(path.resolve(__dirname,'../../provenan
   await tabSh('askar')
   assert.ok(await id('bhDiagram').evaluate(e=>e.getBoundingClientRect().height>160),'Readable Bahrain chart')
   assert.ok(await id('coverage').evaluate(x=>x.scrollWidth<=x.clientWidth+2),'Bahrain mobile')
-  for(const area of ['azzer','azzer/comparisons','azzer/events','azzer/farms','azzer/diamonds','azzer/deposits','azzer/output','azzer/gas','azzer/leach','azzer/ions','azzer/thermal','azzer/inland','azzer/growth','azzer/archive','kafubu','kafubu/earlier','kafubu/fluids','kafubu/populations','kafubu/links','erz','erz/historic','erz/plans','erz/links','erz/sheets','erz/quartz','erz/fluorite','erz/growth','fjord','fjord/permits','fjord/links','fjord/archive','fjord/growth','fjord/gas','fjord/bulk','fjord/thermal','kachin','kachin/sites','kachin/links','kachin/isotopes','kachin/thermal','kachin/growth','kachin/sulfur','kachin/assays','waikato','waikato/relations','waikato/review','waikato/permits','waikato/inside','waikato/output','waikato/history','waikato/thermal','waikato/chemistry','waikato/comparison','waikato/gas','waikato/growth','baksan','baksan/links','baksan/legacy','baksan/timeline','baksan/chemistry','baksan/thermal','baksan/growth','baksan/ages','taiga','taiga/sites','taiga/local','taiga/permits','taiga/aliases','taiga/fluids','taiga/growth','taiga/evidence','forge','forge/facilities','forge/inspections','forge/analyses','forge/thermal','forge/growth','forge/review','veld','veld/operations','veld/directory','veld/land','veld/facilities','veld/licenses','veld/ranges','veld/extracts','veld/growth','turgai','turgai/plans','turgai/specimens','turgai/growth','turgai/thermal','turgai/elements','turgai/gas','turgai/raman','sary','sary/ore','sary/facilities','sary/pits','sary/prospects','sary/growth','sary/thermal','sary/analyses','carpath','carpath/facilities','carpath/stone','carpath/growth','carpath/summaries','carpath/panels','carpath/readings','carpath/readings/RF-K-c442','tatry','tatry/permits','tatry/registers','tatry/facilities','tatry/output','tatry/thermal','tatry/fluids','tatry/fluids/7-col2','tatry/growth','adria','adria/sites/HRE-803','adria/districts','adria/overlaps','adria/limits','adria/facilities','adria/growth','adria/fluids','adria/thermal','sava','sava/sites/SIR-156','sava/districts','sava/bulletin','sava/facilities','sava/growth','sava/fluids','sava/thermal','sava/rocks','druk','druk/leases','druk/facilities','druk/output','druk/archive','druk/fluids','attica','attica/grid','attica/geode','attica/vein','attica/places','reefmap','reefmap/areas','reefmap/laser','reefmap/means','reefmap/archive','iris','iris/cuts','iris/swiss','iris/koralpe','iris/record','iris/ratios','tanami','tanami/pairs','tanami/record','tanami/contrast','matra','matra/gps','matra/recsk','matra/modes','matra/balance','berg','berg/nasa','berg/regions','berg/contrast','berg/samples','berg/episodes','berg/archive','berg/strip','berg/field','berg/border','berg/record','berg/mix','berg/fluids','berg/calcite','berg/windows','ngu','ngu/record','ngu/controls','ngu/plot','ngu/quartz','ngu/frikstad','gemma','gemma/record','gemma/compare','gemma/halite','gemma/links','oam','oam/bounds','oam/record','oam/gas','yukon','yukon/belle','yukon/area','langdon','langdon/grid','langdon/pit','langdon/area','fells','fells/samples','fells/locations','fells/history','fells/coast','pripyat','pripyat/ions','pripyat/growth','pripyat/malta','pripyat/coverage','cyprus','cyprus/phoenix','cyprus/troodos','cyprus/thermal','cyprus/laser','cyprus/chem','cyprus/bukuka','moldova','moldova/cards','moldova/plan','moldova/links','moldova/cave','moldova/water','moldova/salt','moldova/units','moldova/bukuka','armenia','armenia/pairs','armenia/cards','armenia/bounds','armenia/grid','armenia/order','armenia/chart','armenia/fluids','ireland','ireland/means','ireland/helium','ireland/readings','ireland/growth','ireland/plots/106','ireland/water','chita','chita/lugokan','chita/passports','chita/compare','chita/growth','chita/fluid','chita/bulk','matapu','matapu/plan','qmap','qmap/C3','hauraki','hauraki/thermal','hauraki/models','hauraki/growth','former','former/1-0033','bytiz','bytiz/thermal','bytiz/bulk','bytiz/isotopes','bytiz/growth','bytiz/archive','czech','czech/3240500','trebic','trebic/8','diego','islands','islands/TKS-4','sayan','sayan/growth','sayan/positions','sayan/kultuma','lombardy','gorno','gorno/raman','gorno/growth','tin','tin/growth','latvia','latvia/2017-25-3','latvia/2017-34-6','latvia/2017-35-6','latvia/calcite','latvia/growth','latvia/totals','macao','maldives','maldives/stations','kola','kola/totals','kola/tuva','kola/growth','brunei','brunei/trade','brunei/coal','malaysia','malaysia/heat','malaysia/growth','malaysia/bau','hebron','halite','halite/core']){
+  for(const area of ['azzer','azzer/comparisons','azzer/events','azzer/farms','azzer/diamonds','azzer/deposits','azzer/output','azzer/gas','azzer/leach','azzer/ions','azzer/thermal','azzer/inland','azzer/growth','azzer/archive','kafubu','kafubu/earlier','kafubu/fluids','kafubu/populations','kafubu/links','erz','erz/historic','erz/plans','erz/links','erz/sheets','erz/quartz','erz/fluorite','erz/growth','fjord','fjord/permits','fjord/links','fjord/archive','fjord/growth','fjord/gas','fjord/bulk','fjord/thermal','kachin','kachin/sites','kachin/links','kachin/isotopes','kachin/thermal','kachin/growth','kachin/sulfur','kachin/assays','waikato','waikato/relations','waikato/review','waikato/permits','waikato/inside','waikato/output','waikato/history','waikato/thermal','waikato/chemistry','waikato/comparison','waikato/gas','waikato/growth','baksan','baksan/links','baksan/legacy','baksan/timeline','baksan/chemistry','baksan/thermal','baksan/growth','baksan/ages','taiga','taiga/sites','taiga/local','taiga/permits','taiga/aliases','taiga/fluids','taiga/growth','taiga/evidence','forge','forge/facilities','forge/inspections','forge/analyses','forge/thermal','forge/growth','forge/review','veld','veld/operations','veld/directory','veld/land','veld/facilities','veld/licenses','veld/ranges','veld/extracts','veld/growth','turgai','turgai/plans','turgai/specimens','turgai/growth','turgai/thermal','turgai/elements','turgai/gas','turgai/raman','sary','sary/ore','sary/facilities','sary/pits','sary/prospects','sary/growth','sary/thermal','sary/analyses','carpath','carpath/facilities','carpath/stone','carpath/growth','carpath/summaries','carpath/panels','carpath/readings','carpath/readings/RF-K-c442','tatry','tatry/permits','tatry/registers','tatry/facilities','tatry/output','tatry/thermal','tatry/fluids','tatry/fluids/7-col2','tatry/growth','adria','adria/sites/HRE-803','adria/districts','adria/overlaps','adria/limits','adria/facilities','adria/growth','adria/fluids','adria/thermal','sava','sava/sites/SIR-156','sava/districts','sava/bulletin','sava/facilities','sava/growth','sava/fluids','sava/thermal','sava/rocks','druk','druk/leases','druk/facilities','druk/output','druk/archive','druk/fluids','craie','craie/galleries','craie/field','craie/contrasts','attica','attica/grid','attica/geode','attica/vein','attica/places','reefmap','reefmap/areas','reefmap/laser','reefmap/means','reefmap/archive','iris','iris/cuts','iris/swiss','iris/koralpe','iris/record','iris/ratios','tanami','tanami/pairs','tanami/record','tanami/contrast','matra','matra/gps','matra/recsk','matra/modes','matra/balance','berg','berg/nasa','berg/regions','berg/contrast','berg/samples','berg/episodes','berg/archive','berg/strip','berg/field','berg/border','berg/record','berg/mix','berg/fluids','berg/calcite','berg/windows','ngu','ngu/record','ngu/controls','ngu/plot','ngu/quartz','ngu/frikstad','gemma','gemma/record','gemma/compare','gemma/halite','gemma/links','oam','oam/bounds','oam/record','oam/gas','yukon','yukon/belle','yukon/area','langdon','langdon/grid','langdon/pit','langdon/area','fells','fells/samples','fells/locations','fells/history','fells/coast','pripyat','pripyat/ions','pripyat/growth','pripyat/malta','pripyat/coverage','cyprus','cyprus/phoenix','cyprus/troodos','cyprus/thermal','cyprus/laser','cyprus/chem','cyprus/bukuka','moldova','moldova/cards','moldova/plan','moldova/links','moldova/cave','moldova/water','moldova/salt','moldova/units','moldova/bukuka','armenia','armenia/pairs','armenia/cards','armenia/bounds','armenia/grid','armenia/order','armenia/chart','armenia/fluids','ireland','ireland/means','ireland/helium','ireland/readings','ireland/growth','ireland/plots/106','ireland/water','chita','chita/lugokan','chita/passports','chita/compare','chita/growth','chita/fluid','chita/bulk','matapu','matapu/plan','qmap','qmap/C3','hauraki','hauraki/thermal','hauraki/models','hauraki/growth','former','former/1-0033','bytiz','bytiz/thermal','bytiz/bulk','bytiz/isotopes','bytiz/growth','bytiz/archive','czech','czech/3240500','trebic','trebic/8','diego','islands','islands/TKS-4','sayan','sayan/growth','sayan/positions','sayan/kultuma','lombardy','gorno','gorno/raman','gorno/growth','tin','tin/growth','latvia','latvia/2017-25-3','latvia/2017-34-6','latvia/2017-35-6','latvia/calcite','latvia/growth','latvia/totals','macao','maldives','maldives/stations','kola','kola/totals','kola/tuva','kola/growth','brunei','brunei/trade','brunei/coal','malaysia','malaysia/heat','malaysia/growth','malaysia/bau','hebron','halite','halite/core']){
    await tabSh(area)
    if(area==='sayan/growth')assert.ok(await id('syBars').evaluate(el=>el.getBoundingClientRect().height>460))
    if(area==='latvia/2017-34-6')assert.ok(await page.locator('.lvPlan svg').evaluate(el=>el.getBoundingClientRect().height>120))

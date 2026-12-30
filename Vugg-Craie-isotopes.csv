@@ -1,0 +1,10 @@
+﻿id,locator,hole,depth,host,texture,unit,d13C,O18_solid,O18_water35,Sr87_86,line_sha256,inherited
+I1,V-3/1,PAX,380 m,Calcite in host rock (marl),Vug,Lower Oxfordian,2.1,30.0,1.2,/,668176954b9b54d369d825941a159b4e4a10e25fcc2105b481255419a82c597f,
+I2,V-3/2,PAX,380 m,chalcedony,Vug,Lower Oxfordian,/,32.4,-0.32,/,0389b3f89f3dc180abb88945a6c394502daf9ee0cb567175f989b10b08a2d58e,hole|depth|texture|unit
+I3,V-3/3,PAX,380 m,quartz,Vug,Lower Oxfordian,/,33.2,-0.2,/,71bbaddc0d00b2bdc8d2d131f6f0efcf50d3e089ba071f2c868a7c9eba3577d9,hole|depth|texture|unit
+I4,V-3/4,PAX,380 m,Calcite spar,Vug,Lower Oxfordian,1.5,21.2,-7.6,/,8875b439d5547cfe38a3b2638e20197b55d8db4e1e6783776cc2f2bc7e86bb5c,hole|depth|texture|unit
+I5,V-3/5,PAX,324 m,Celestite,Compaction crack,Lower Oxfordian,/,/,/,0.70695,37832b9fe4b80d2b5d019c607a66328620b916c0c02fa259d3e44cdd6940cee5,hole|unit
+I6,V-3/6,PPA,360 m,Celestite,Compaction crack,Middle Oxfordian,/,/,/,0.707545,8d8c89f0dc4a690385c4d4a5c22f9fa492e079ae37b1ddc04517c9fba47f1adc,host
+I7,V-3/7,PPA,372 m,Celestite,Moldic infilling,Lower Oxfordian,/,/,/,0.706924,5c08ae03f3ee1debd2449a092bb4156cdcac4db214c81dd7d57d856c5267fef9,hole|host
+I8,V-3/8,EST413,376 m,Celestite,Moldic infilling,Lower Oxfordian,/,/,/,0.707081,0a2e3c59f519fa5c9195a30c8b98f9b56d54c1759da872c65940ea8b9ae0a368,host
+I9,V-3/9,EST433,569 m,Celestite,Vug,Bajocian,/,/,/,0.70714,db37d92b10fae59d6c9cdea633ca311056bea361bc24506cff3fa20fec610729,

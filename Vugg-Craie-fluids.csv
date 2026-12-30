@@ -1,0 +1,18 @@
+﻿id,locator,sample,host,unit,texture,Cl_mmol_L,low,high,n,rows
+R1,V-1/1,PPA 134 m-1,Calcite,Upper Oxfordian,Vug,0 (5),0,0,5,2
+R2,V-1/3,HTM102 141 m,Calcite,Middle Oxfordian,Vug,0 (2),0,0,2,1
+R3,V-1/4,PPA 184 m -1,Calcite,Upper Oxfordian,Vug,0 (5),0,0,5,2
+R4,V-1/6,PAX 340 m,Calcite,Middle Oxfordian,Vug,0 - 50 (8),0,50,8,1
+R5,V-1/7,EST433 481 m -1,Calcite,Bathonian,Vug,1000 - 1700 (11),1000,1700,11,2
+R6,V-1/9,EST433 569 m -1,Calcite,Bajocian,Vug,650 - 2700 (10),650,2700,10,1
+R7,V-1/10,EST433 660 m -1,Calcite,Bajocian,Vug,unknown (Fe-calcite),,,,2
+R8,V-1/12,Augeville AB71,Calcite,Upper Oxfordian,Hydraulic breccia,0 - 40 (6),0,40,6,4
+R9,V-1/16,Augeville AB7- C1,Calcite,Upper Oxfordian,Hydraulic breccia,0 (3),0,0,3,2
+R10,V-1/18,Augeville AB7- GC3,Calcite,Upper Oxfordian,Hydraulic breccia,0 - 30 (4),0,30,4,1
+R11,V-1/19,Augeville AB7- GF1,Calcite,Upper Oxfordian,Hydraulic breccia,0 (2),0,0,2,2
+R12,V-1/21,Leurville LEU-3,Calcite,Upper Oxfordian,Hydraulic breccia,0 - 70 (6),0,70,6,2
+R13,V-1/23,Sommerécourt SOM2- 1,Calcite,Bajocian,Vug,0 - 160 (3),0,160,3,2
+R14,V-2/1,PAX 324 m,Celestite,Middle Oxfordian,Compaction crack,480 - 3640 (8),480,3640,8,1
+R15,V-2/2,EST413 376 m,Celestite,Lower Oxfordian,Moldic porosity,1300 - 3660 (8),1300,3660,8,1
+R16,V-2/3,PAX 380 m,Quartz,Lower Oxfordian,Compaction crack,320 - 3620 (21),320,3620,21,1
+R17,V-2/4,EST433 569 m,Celestite,Bajocian,Vug,760 - 3840 (7),760,3840,7,1

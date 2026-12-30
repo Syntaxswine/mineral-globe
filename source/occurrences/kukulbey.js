@@ -30,7 +30,7 @@ const mineResearch=(()=>{
    button('findReports','Search 2024 yearbook ↗')+footprintView.browse+button('ivGo','Ivigtut fluids ↗')+'</div>'+
    '<h3>Three views of public coverage</h3><div class="worldTotals">'+
    [['public_records','Source labels'],['point_records','Map interiors'],['yearbook_ids','Yearbook IDs']].map(([key,t])=>'<div><strong>'+count(key)+' / 249</strong><small>'+t+'</small></div>').join('')+'</div>'+
-   '<p>Counts overlap. A blank means no evidence in that view. Kosovo (XK) appears separately from the 249 reference labels. No country is certified complete. The only map hit in Monaco belongs to La Turbie, France. The boundary review keeps Monaco on the research list.</p>'+
+   '<p>Counts overlap. A blank means no evidence in that view. Kosovo (XK) appears separately from the 249 reference labels. No country is certified complete. All three simplified map hits in Monaco lie in La Turbie, France. The boundary review keeps Monaco on the research list.</p>'+
    '<p>Tang & Werner v2 · '+num(data.foot.length)+' land footprints, including '+num(data.foot.filter(r=>!r[5].length).length)+' with no public position inside. A dump, plant or pond can have its own outline. Maus et al. v2 adds a second view with '+num(data.maus.length)+' areas. Overlapping surveys count separately. Neither changes the mine totals.</p>'+
    link(docs+'Vugg-footprint-coverage.csv','Satellite comparison by area')+
    '<details><summary>How to read the three counts</summary><p>Labels follow the inventory, sometimes a parent country. One blank label and one joint Russia–Kazakhstan entry have no single country. MRDS is historical, WU is annual production. GeoNames (GAZ) points identify named features. They still need independent review.</p>'+
@@ -120,7 +120,7 @@ const mineResearch=(()=>{
      (r.code==='IO'?'<small>Atoll reference for reef removal by 1972.</small>'+link('#registers/diego','Read the letter'):'')+
      (r.code==='TK'?'<small>The coarse map misses the inhabited motu. Two observed and two historical areas.</small>'+link('#registers/islands','Compare survey evidence'):'')+
      (r.code==='TF'?'<small>Two historical island references. No individual pit positions.</small>'+link('#registers/islands/TFA-1','Check the phosphate history'):'')+
-     (r.code==='MC'?'<small class="gold">Only map hit · La Turbie, France. Monaco still needs a source.</small>'+link(docs+'Vugg-IGN-boundaries.csv','Check the commune'):'')+
+     (r.code==='MC'?'<small class="gold">Three map hits · La Turbie, France. Monaco still needs a source.</small>'+link(docs+'Vugg-IGN-boundaries.csv','IGN')+' · '+link(docs+'Vugg-Craie-turbie.csv','BRGM points'):'')+
      (/^GAZ [0-9]+$/.test(r.by_inventory)?'<small class="gold">GeoNames only · verify extraction and identity</small>':'')+
      '<small>'+esc(r.by_inventory)+(r.no_commodity?' · '+num(r.no_commodity)+' without commodity labels':'')+
      (r.unplaced_ids?' · '+num(r.unplaced_ids)+' yearbook IDs without positions':'')+'</small></article>').join('')

@@ -174,4 +174,13 @@ function pick(e){
   if(!target)return false;
   open(target.id);return true;
 }
-return {draw,pick,maxZoom:()=>overlay?Math.max(44,2.2*6371/overlay.extent):44};
+// The quarry register uses the same fixed fits and field notes as the overprint viewer.
+function caseEvidence(tag){
+  const c=opCases.find(t=>t.tag===tag);
+  const guide=opEvidence.guides[c.box.split(':').slice(1).join(':')];
+  const shared=opCases.filter(t=>t!==c&&t.ids.join()===c.ids.join()).map(t=>t.tag);
+  const [original,strict,similar]=c.trials[5].map(p=>p.length);
+  return {place:guide.place,ask:guide.ask,reading:guide.reading,shared,original,strict,similar,
+    shape:c.type,n:c.n,total:c.total,span:c.span,width:c.width};
+}
+return {draw,pick,caseEvidence,maxZoom:()=>overlay?Math.max(44,2.2*6371/overlay.extent):44};

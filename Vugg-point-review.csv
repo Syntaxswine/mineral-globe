@@ -4930,6 +4930,56 @@ ATQ-49379,LEITERSDORF I,Austria,AT,15.95673899280297,46.69337743557186,SI,differ
 ATQ-49382,FLUTTENDORF SCHOTTERGRUBE REICH,Austria,AT,15.853434193993241,46.723574844970045,SI,different label,SI / SVN / Slovenia
 ATQ-49395,SICHELDORF,Austria,AT,16.02942792303735,46.67284006348447,SI,different label,SI / SVN / Slovenia
 ATQ-49402,Gosdorf,Austria,AT,15.802384557855829,46.71585401259873,SI,different label,SI / SVN / Slovenia
+FQC-PAC0000446DI,La Turbie · quarry PAC0000446DI,France,FR,7.40231357,43.74391744,MC,different label,MC / MCO / Monaco
+FQC-PACAA2001070,La Turbie · quarry PACAA2001070,France,FR,7.40232673,43.74392583,MC,different label,MC / MCO / Monaco
+FQC-CHAAW0006180,Fumay · quarry CHAAW0006180,France,FR,4.65549978,49.99272255,BE,different label,BE / BWR / Walloon Region
+FQC-CHAAW0006182,Fumay · quarry CHAAW0006182,France,FR,4.65884473,49.99184159,BE,different label,BE / BWR / Walloon Region
+FQC-PAC0000013DI,Saint-Chamas · quarry PAC0000013DI,France,FR,5.09685363,43.53143766,,no interior match,
+FQC-PAC0000435DI,Saint-Chamas · quarry PAC0000435DI,France,FR,5.08696117,43.52903712,,no interior match,
+FQC-PAC0000436DI,Saint-Chamas · quarry PAC0000436DI,France,FR,5.08895773,43.52917511,,no interior match,
+FQC-PAC0000437DI,Saint-Chamas · quarry PAC0000437DI,France,FR,5.09324476,43.53016291,,no interior match,
+FQC-PAC0000438DI,Saint-Chamas · quarry PAC0000438DI,France,FR,5.09516971,43.53112097,,no interior match,
+FQC-PAC0000439DI,Saint-Chamas · quarry PAC0000439DI,France,FR,5.09798117,43.53175057,,no interior match,
+FQC-PAC0000440DI,Saint-Chamas · quarry PAC0000440DI,France,FR,5.09928946,43.53324592,,no interior match,
+FQC-POCAW0019463,Meschers-sur-Gironde · quarry POCAW0019463,France,FR,-0.94944697,45.55249553,,no interior match,
+FQC-POCAW0019464,Meschers-sur-Gironde · quarry POCAW0019464,France,FR,-0.95041514,45.55272639,,no interior match,
+FQC-POCAW0020084,Royan · quarry POCAW0020084,France,FR,-1.03894252,45.62894005,,no interior match,
+FQC-AQIAA0020878,Bourg · quarry AQIAA0020878,France,FR,-0.5747203,45.04456856,,no interior match,
+FQC-AQIAA0020879,Bourg · quarry AQIAA0020879,France,FR,-0.57440795,45.04296553,,no interior match,
+FQC-AQIAA0020880,Bourg · quarry AQIAA0020880,France,FR,-0.56943726,45.04260095,,no interior match,
+FQC-AQIAA0020881,Bourg · quarry AQIAA0020881,France,FR,-0.56905829,45.0426379,,no interior match,
+FQC-AQIAA0020882,Bourg · quarry AQIAA0020882,France,FR,-0.56481432,45.04086786,,no interior match,
+FQC-AQIAA0020883,Bourg · quarry AQIAA0020883,France,FR,-0.56206287,45.03922964,,no interior match,
+FQC-AQIAA0020884,Bourg · quarry AQIAA0020884,France,FR,-0.56133365,45.0391227,,no interior match,
+FQC-AQIAA0020885,Bourg · quarry AQIAA0020885,France,FR,-0.56023396,45.03897144,,no interior match,
+FQC-AQIAA0020886,Bourg · quarry AQIAA0020886,France,FR,-0.55831479,45.03917463,,no interior match,
+FQC-AQIAA0020887,Bourg · quarry AQIAA0020887,France,FR,-0.55732928,45.04048755,,no interior match,
+FQC-AQIAA0020888,Bourg · quarry AQIAA0020888,France,FR,-0.55767562,45.04128861,,no interior match,
+FQC-AQIAA0020889,Bourg · quarry AQIAA0020889,France,FR,-0.555737,45.04185231,,no interior match,
+FQC-AQIAA0020890,Bourg · quarry AQIAA0020890,France,FR,-0.5558615,45.04009382,,no interior match,
+FQC-AQIAA0020891,Bourg · quarry AQIAA0020891,France,FR,-0.55303488,45.03944749,,no interior match,
+FQC-AQIAA0020892,Bourg · quarry AQIAA0020892,France,FR,-0.55301745,45.03960096,,no interior match,
+FQC-AQIAA0020894,Bourg · quarry AQIAA0020894,France,FR,-0.55273907,45.03937419,,no interior match,
+FQC-AQIAA0020895,Bourg · quarry AQIAA0020895,France,FR,-0.55220882,45.03967606,,no interior match,
+FQC-AQIAA0020896,Bourg · quarry AQIAA0020896,France,FR,-0.55045601,45.03941571,,no interior match,
+FQC-AQIAA0020899,Bourg · quarry AQIAA0020899,France,FR,-0.53816125,45.03562191,,no interior match,
+FQC-AQIAA0020900,Bourg · quarry AQIAA0020900,France,FR,-0.53615834,45.03469275,,no interior match,
+FQC-AQIAA0020901,Bourg · quarry AQIAA0020901,France,FR,-0.53565835,45.0345977,,no interior match,
+FQC-AQIAA0020902,Bourg · quarry AQIAA0020902,France,FR,-0.53511663,45.03443172,,no interior match,
+FQC-AQIAA0020903,Bourg · quarry AQIAA0020903,France,FR,-0.53440964,45.03426102,,no interior match,
+FQC-AQIAA0020929,Saint-Seurin-de-Bourg · quarry AQIAA0020929,France,FR,-0.58695454,45.04953921,,no interior match,
+FQC-LOR0004039CS,Merten · quarry LOR0004039CS,France,FR,6.66266961,49.2546624,DE,different label,DE / DEU / Germany
+FQC-LORAW0003687,Audun-le-Tiche · quarry LORAW0003687,France,FR,5.9620434,49.46075525,LU,different label,LU / LUX / Luxembourg
+FQC-LORAW0003763,Grosbliederstroff · quarry LORAW0003763,France,FR,7.01194002,49.1688187,DE,different label,DE / DEU / Germany
+FQC-LORAW0003824,Petite-Rosselle · quarry LORAW0003824,France,FR,6.85526959,49.21337843,DE,different label,DE / DEU / Germany
+FQC-LORAW0003901,Grosbliederstroff · quarry LORAW0003901,France,FR,7.02830584,49.15243561,DE,different label,DE / DEU / Germany
+FQC-LORAW0040219,Sarreguemines · quarry LORAW0040219,France,FR,7.04291463,49.12654121,DE,different label,DE / DEU / Germany
+FQC-NPCAW0002978,Rombies-et-Marchipont · quarry NPCAW0002978,France,FR,3.65861426,50.37533021,BE,different label,BE / BWR / Walloon Region
+FQC-NPCAW0002982,Rombies-et-Marchipont · quarry NPCAW0002982,France,FR,3.66284563,50.37720514,BE,different label,BE / BWR / Walloon Region
+FQC-HNO0006849AA,Le Havre · quarry HNO0006849AA,France,FR,0.07458269,49.52131153,,no interior match,
+FQC-HNOAA0008126,Le Havre · quarry HNOAA0008126,France,FR,0.06930555,49.52172467,,no interior match,
+FQC-HNOAA0008144,Le Havre · quarry HNOAA0008144,France,FR,0.0745689,49.52131127,,no interior match,
+FQC-HNOAW0047680,Le Havre · quarry HNOAW0047680,France,FR,0.06988037,49.52289102,,no interior match,
 NTG-811,Puwanapi,Australia,AU,130.068627952409,-11.7361789627604,,no interior match,
 MSH-0405275,DECKER ISLAND ,United States,US,-121.723611,38.094167,,no interior match,
 MSH-0801306,River Road Pit,United States,US,-86.863611,30.401667,,no interior match,
