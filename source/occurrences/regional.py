@@ -321,6 +321,8 @@ def generate():
     minex.register(put,links,mine_surveys.table)
     import pyrenees
     pyrenees.register(put,links,mine_surveys.table)
+    import singapore
+    singapore.register(put,links,mine_surveys.table)
     import reef_sites
     reef_sites.register(put,links)
     import lux_sites

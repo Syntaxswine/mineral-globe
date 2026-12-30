@@ -1,5 +1,7 @@
 # What connects a specimen to a working?
 
+[Compare 26 Raman rows across three ore generations](https://syntaxswine.github.io/mineral-globe/#registers/chita/lugokan) or [check the new Bukuka specimen references](Vugg-Straits.md). Buk-4 still lacks a pit assignment.
+
 [Open Transbaikalia in the globe](https://syntaxswine.github.io/mineral-globe/#registers/chita) · [Search the deposit register](https://syntaxswine.github.io/mineral-globe/#registers/chita/passports) · [Compare three fluids](https://syntaxswine.github.io/mineral-globe/#registers/chita/bulk/Na)
 
 ## Bukuka and the missing sample key
@@ -25,7 +27,7 @@ The [museum’s deposit database](https://reports.geologyscience.ru/kadastr.php)
 
 The [tungsten search](Vugg-Chita-tungsten.csv) returned 117 rows for 116 distinct IDs. ID 266 repeats. The unique IDs and positions agree with the search map, and the cells agree with the regional search. [Six name queries](Vugg-Chita-queries.csv) provide 15 further comparisons. Pagination can change and this snapshot cannot establish that every deposit was returned.
 
-[Twenty full records](Vugg-Chita-details.csv) each print approximate precision of ±60 arcminutes. The other 1,580 have no individual precision check here. Current and superseded describe the paperwork. [Bukuka ID 258](https://reports.geologyscience.ru/kadastr_view_one.php?id=258) gives 1981, regional А-19, federal А-94, sheet M-50-IX. Its point is 2,803 m from the existing KUK-1 area marker. Neither places pit 18.
+[Twenty full records](Vugg-Chita-details.csv) each print approximate precision of ±60 arcminutes. [Lugokanskoe, ID 1215](Vugg-Straits.md) gives the same precision in a separate check. The other 1,579 have no individual precision check here. Current and superseded describe the paperwork. [Bukuka ID 258](https://reports.geologyscience.ru/kadastr_view_one.php?id=258) gives 1981, regional А-19, federal А-94, sheet M-50-IX. Its point is 2,803 m from the existing KUK-1 area marker. Neither places pit 18.
 
 [128 points fall strictly inside 81 polygons](Vugg-Chita-interiors.csv) in the [Tang and Werner mapping](https://doi.org/10.5281/zenodo.7894216). The test uses original boundaries in EPSG:6933, excluding boundary touches. Precision, multiple editions and overlapping commodities make these useful comparisons only. The worldwide mine inventory and its country coverage totals stay unchanged.
 

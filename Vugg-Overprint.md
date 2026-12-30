@@ -4,6 +4,10 @@
 
 A later event can cut, dissolve or replace an earlier mineral assemblage. Two lists that differ by a single name can suggest where to look. To show which came first, look for a crosscutting vein, a replacement texture, an overgrowth or an independently dated generation. **None of the 54 alignments currently establishes the extent of an overprint.** Two of the most informative examples come from places where a catalogue left something out.
 
+## Lugokanskoe · which observation supplies the order?
+
+[Compare the four settings](https://syntaxswine.github.io/mineral-globe/#registers/chita/lugokan) outside the 54 candidates. Gold-bearing polymetallic sulfides occupy cracks in earlier sulfides. Gold–bismuth mineralization overprints both. [The documented textures](Vugg-Straits.md) support this local order. The nitrogen-rich gas readings alone cannot establish it. The two late settings share an assemblage and have no established order relative to each other.
+
 ## Salau · a comparison outside the 54 cases
 
 [Compare two sections](https://syntaxswine.github.io/mineral-globe/#mineral-layers/overprint/Salau) from Salau. Pyrrhotite cement surrounds fragments of coarse scheelite in one. Arsenopyrite fragments predate two sulfides in the other. The textures establish a local sequence. [Six quartz inclusion readings](Vugg-Pyrenees.md#salau) from Véronique level 1230 lack a link to either contact, so they cannot identify the fluid involved in either break. These field examples leave the screen and its denominator unchanged.

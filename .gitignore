@@ -764,6 +764,12 @@
 !/source/occurrences/check_butte.py
 !/Vugg-MinEx-*.csv
 !/Vugg-MinEx.md
+!/source/occurrences/singapore.py
+!/source/occurrences/straits.js
+!/source/occurrences/check_straits.py
+!/Vugg-Straits.md
+!/Vugg-Straits.json
+!/Vugg-Straits-*.csv
 !/source/occurrences/pyrenees.py
 !/source/occurrences/pyrenees.js
 !/source/occurrences/check_pyrenees.py

@@ -2,7 +2,7 @@
 function chitaView(d,focus,{go,repo,pick,list,normalize,query,all,box}){
  const [tab='archive',...rest]=focus?focus.split('/'):['archive']
  const key=rest.join('/').replace(/%2F/ig,'/')
- const tags={archive:'Pit 18',passports:'Deposit search',compare:'Which working?',growth:'Growth',fluid:'Thermal groups',bulk:'Dissolved chemistry'}
+ const tags={archive:'Pit 18',lugokan:'Quartz gases',passports:'Deposit search',compare:'Which working?',growth:'Growth',fluid:'Thermal groups',bulk:'Dissolved chemistry'}
  const root=$('shBody')
  const source=(file,text)=>link(d.pages[file],text)
  const csv=(file,text)=>link(repo+'Chita-'+file+'.csv',text)
@@ -11,19 +11,21 @@ function chitaView(d,focus,{go,repo,pick,list,normalize,query,all,box}){
  const rows=(a)=>'<table><tbody>'+a.map(([k,v])=>'<tr><th scope="row">'+esc(k)+'</th><td>'+esc(v)+'</td></tr>').join('')+'</tbody></table>'
  const papers=a=>a.map(r=>article(esc(r.deposit)+' · '+esc(r.locator),esc(r.observation),'<small>'+esc(r.limit)+'</small>'+link(r.url,r.file+' · PDF '+r.pdf_page))).join('')
  const clips=a=>a.map(r=>article(esc(r.label),esc(r.fact),link(r.url,'Source page'))).join('')
- const aliases={258:'Bukuka',260:'Antonova Gora',261:'Belukha',605:'Shakhtama',1402:'Darasun gold',9898:'Darasun sand',335:'Teremkyn',1304:'Talatui',1595:'Delmachik 2004',41431:'Delmachik 2016',20521:'Delmachik 1987',15379:'Delmachik River',266:'Dedovogorskoye'}
+ const aliases={1215:'Lugokanskoe',258:'Bukuka',260:'Antonova Gora',261:'Belukha',605:'Shakhtama',1402:'Darasun gold',9898:'Darasun sand',335:'Teremkyn',1304:'Talatui',1595:'Delmachik 2004',41431:'Delmachik 2016',20521:'Delmachik 1987',15379:'Delmachik River',266:'Dedovogorskoye'}
  const jump=k=>route('passports/'+k,aliases[k]||'ID '+k)
  const head='<h3>Transbaikalia · Chita</h3><nav>'+Object.entries(tags).map(([k,t])=>route(k,t,tab===k)).join('')+'</nav>'
  const form=s=>'<div id="shFilters">'+s+'</div>'+box
  const nav=ids=>'<nav>'+ids.map(jump).join('')+'</nav>'
  const warning=t=>t?'<small style="color:#ffcd88">'+esc(t)+'</small>':''
- if(tab==='archive'){
+ if(tab==='lugokan'){
+  root.innerHTML=head+lugokanView(key,route,jump)
+ }else if(tab==='archive'){
   const first=d.titles.filter(t=>t.plan_title)
   root.innerHTML=head+'<h3>Two plans. Still no sample key.</h3><p>The 1915 mine plan and the 1913 exploration plan each occupy one sheet. The catalogue supplies the titles. The drawings remain unseen.</p>'+
    first.map(t=>article(esc(t.plan_title),t.dates+' · Ф '+t.fond+' / '+t.inventory+' / '+t.case+' · '+esc(t.note),link(t.url,'Chita catalogue · row '+t.row))).join('')+
    '<small>Ontoev tied 3/56 to pit 18. Buk-4 contains bismuthinite, which also occurs elsewhere. No link from either plan to the modern vein quartz.</small>'+
    '<nav>'+go('map/KUK-1','Bukuka on globe')+jump('258')+go('druk/archive','Mine files and closure')+route('growth','Compare stages')+'</nav>'+
-   '<h3>Where to look next</h3>'+clips(d.notes.slice(0,4))+papers(d.events.filter(r=>r.category==='archive'&&r.deposit==='Bukuka'))+
+   bukuka80()+'<h3>Where to look next</h3>'+clips(d.notes.slice(0,4))+papers(d.events.filter(r=>r.category==='archive'&&r.deposit==='Bukuka'))+
    '<details><summary>Five catalogues · 10,227 rows checked</summary>'+rows(d.archive.map(v=>['Ф '+v.fond,v.entries+' rows · '+v.mining_leads+' keyword leads']))+
    '25 title hits for Букук. Fourteen related files, two spelling variants and nine land or settlement matches kept out. '+
    csv('titles','All title decisions')+' · '+csv('cases','1,103 mining leads')+
@@ -33,9 +35,9 @@ function chitaView(d,focus,{go,repo,pick,list,normalize,query,all,box}){
   const inside=new Map()
   for(const [k,v] of d.inside)inside.set(k,[...(inside.get(k)||[]),v])
   root.innerHTML=head+'<h3>1,600 deposit passports</h3><p>All 81 pages for Zabaykalsky Krai. Six of 1,606 rows repeat. IDs identify records. The catalogue includes superseded editions and unworked deposits.</p>'+
-   nav(['258','605','1402','9898','266','41431'])+
-   form(query('Russian name, studied English name, ID, material or sheet')+pick('chGate','Review',[['','All IDs'],['w','Tungsten query'],['repeat','Repeated row'],['near','Satellite interior'],['same','Shared coordinates'],['note','Mining word in note'],['checked','Read full detail']]))+
-   '<small>Note hits include nearby mines, planned production and even a substation called Quarry. Names in English are search aids.</small>'+csv('passports','Every row')+' · '+csv('details','Detail checks')+' · '+csv('interiors','Polygon tests')
+   nav(['258','1215','605','1402','9898','266','41431'])+
+   form(query('Russian name, studied English name, ID, material or sheet')+pick('chGate','Review',[['','All IDs'],['w','Tungsten query'],['repeat','Repeated row'],['near','Satellite interior'],['same','Shared coordinates'],['note','Mining word in note'],['checked','Precision checked']]))+
+   '<small>Note hits include nearby mines, planned production and even a substation called Quarry. Names in English are search aids.</small>'+csv('passports','Every row')+' · '+csv('details','20 detail checks')+' · '+link(straitsReport+'-evidence.csv','1215 check')+' · '+csv('interiors','Polygon tests')
   function show(v){
    const [id,name,year,main,extra,district,sheet,tgf,rgf,lat,lon,hint,p,j,n,xy,ed,w]=v
    const original=d.details.find(r=>r.id===id)
@@ -43,7 +45,8 @@ function chitaView(d,focus,{go,repo,pick,list,normalize,query,all,box}){
    const file='rfregion'+(p===1?'':p)+'.html'
    return article(esc(name)+' · '+id,esc(main)+(extra?'<br>+ '+esc(extra):''),
     rows([['Year / TGF / RGF',year+' · '+tgf+' / '+rgf],['Area',district],['Sheet',sheet],['Lat, lon',lat+', '+lon],['IDs at point',xy],['IDs with RGF',ed||'—'],['Page occurrences',n]])+
-    warning(original?original.status+' · approx. ±60′ as printed. Passport status says nothing about operations.':'Individual precision and status unchecked. No working inferred.')+
+    warning(original?original.status+' · approx. ±60′ as printed. Passport status says nothing about operations.':id==='1215'?'±60′ as printed. Deposit location only. No working inferred.':'Individual precision and status unchecked. No working inferred.')+
+    (id==='1215'?route('lugokan','Four inclusion groups'):'')+
     (w?'<small>Also returned by the tungsten query.</small>':'')+(hint?'<small>Keywords in notes · '+esc(hint)+'</small>':'')+
     link('https://reports.geologyscience.ru/kadastr_view_one.php?id='+id,'Open passport')+' · '+source(file,'Regional list '+p+' / '+j)+
     (refs.length?rows(refs.map(t=>[t.reason,fmt(t.metres)+' m'])):'')+
@@ -52,7 +55,7 @@ function chitaView(d,focus,{go,repo,pick,list,normalize,query,all,box}){
   }
   list(d.rows,(v,q)=>{
    const k=$('chGate').value
-   return (!q||normalize([aliases[v[0]],...v.slice(0,9),v[17]?'tungsten':''].join(' ')).includes(q))&&(!k||({w:v[17],repeat:v[14]>1,near:inside.has(v[0]),same:v[15]>1,note:v[11],checked:d.details.some(r=>r.id===v[0])})[k])
+   return (!q||normalize([aliases[v[0]],...v.slice(0,9),v[17]?'tungsten':''].join(' ')).includes(q))&&(!k||({w:v[17],repeat:v[14]>1,near:inside.has(v[0]),same:v[15]>1,note:v[11],checked:v[0]==='1215'||d.details.some(r=>r.id===v[0])})[k])
   },r=>r[0]+' · '+r[1]+' · '+r[2],show,current)
  }else if(tab==='compare'){
   const distances=(a,b)=>rows(d.links.slice(a,b).map(t=>[t.reason,fmt(t.metres)+' m']))

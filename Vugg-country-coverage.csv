@@ -198,7 +198,7 @@ SN,Senegal,Senegal,16,0,MXA 6 · MRDS 4 · AFR 3 · PH 3,Multiple inventories,co
 RS,Serbia,Serbia,69,0,EUR 29 · MRDS 21 · GCO 18 · WQC 1,Multiple inventories,country-list,61,23,35,0,23
 SC,Seychelles,Seychelles,4,0,AFR 3 · PH 1,Multiple inventories,country-list,4,3,3,0,3
 SL,Sierra Leone,Sierra Leone,37,0,MRDS 13 · MXA 8 · AFR 7 · DIA 6 · GIO 2 · WU 1,Multiple inventories,country-list,35,7,11,4,3
-SG,Singapore,Singapore,3,2,GAZ 3,Single inventory,country-list,3,0,0,0,0
+SG,Singapore,Singapore,17,3,SNG 14 · GAZ 3,Multiple inventories,country-list,12,0,0,0,0
 SX,Sint Maarten (Dutch part),Sint Maarten (Dutch part),1,0,ISP 1,Single inventory,country-list,1,0,0,0,0
 SK,Slovakia,Slovakia,161,88,SKG 89 · SKP 46 · MRDS 10 · EUR 9 · GCO 5 · WQC 2,Multiple inventories,country-list,161,60,67,1,59
 SI,Slovenia,Slovenia,4092,12,SIQ 3612 · SIR 400 · SIM 44 · SIC 28 · EUR 6 · GCO 2,Multiple inventories,country-list,4056,49,63,22,27

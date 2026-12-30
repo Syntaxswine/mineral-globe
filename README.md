@@ -6,6 +6,8 @@
 
 [**What puts the sulfides second at Salau?**](https://syntaxswine.github.io/mineral-globe/#mineral-layers/overprint/Salau) Switch between two fragment–cement relationships, then inspect six provisional fluid readings. [Explore the eight galleries at Llorts](https://syntaxswine.github.io/mineral-globe/#mine/ADR-2907) or [review the Pyrenean surveys and the Bukuka archive check](Vugg-Pyrenees.md).
 
+[**Can one map settle how many quarries there were?**](https://syntaxswine.github.io/mineral-globe/#mine/SNG-15) Compare six water outlines on Pulau Ubin. In Transbaikalia, [follow four inclusion groups through three ore generations](https://syntaxswine.github.io/mineral-globe/#registers/chita/lugokan) or [trace Bukuka specimens to their figures](Vugg-Straits.md).
+
 [Explore 922 African mining references](Vugg-MinEx.md) · [Check the two Glenover positions](https://syntaxswine.github.io/mineral-globe/#mine/MXA-101641) · [Inspect the 23 cassiterite pairs](Vugg-MinEx-cassiterite.csv). The [country screen](Vugg-MinEx-countries.csv) also counts what stayed off the map.
 
 [Follow Silver King underground](https://syntaxswine.github.io/mineral-globe/#mine/10014477) and [compare Raman CO₂ to a calculation on the same inclusions](Vugg-Butte.md). The [Bukuka register](Vugg-Bukuka-catalogue.csv) now identifies one-sheet plans for 1913 and 1915. The link from pit 18 to the 2019 study remains open.
@@ -512,7 +514,7 @@ Open **Check precursor broths** and pick a scenario. Every initial field has a f
 
 ## Coverage
 
-The public snapshot includes **563,171 mine and quarry records**, of which **382,015** carry an identified geographic label other than United States, including separately listed territories. One has no country. Survey coverage is uneven. Records can overlap across inventories. An abandoned or historic working may lack evidence of production. Blank commodities and dates remain unknown.
+The public snapshot includes **563,185 mine and quarry records**, of which **382,029** carry an identified geographic label other than United States, including separately listed territories. One has no country. Survey coverage is uneven. Records can overlap across inventories. An abandoned or historic working may lack evidence of production. Blank commodities and dates remain unknown.
 
 There are **280 reviewed growth observations across 134 mineral pairs and 52 records**. Each arrow has a local scope. A plus sign leaves the order unresolved. Some claims share a source passage. The 529 growth links include 245 rows with an identifiable host stage. Trapping can occur after host growth. No simulator recipes were changed.
 

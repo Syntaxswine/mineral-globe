@@ -1,0 +1,6 @@
+﻿reference,lon,lat,feature,site,offset_m,evidence,limit
+GAZ-1882551,103.75667,1.355,w22733434,SNG-2,311.0,Gammon name agrees with old_name,No identity merge or coordinate repair.
+GAZ-1882550,103.75417,1.36111,w382887345,SNG-31,32.3,Seng Chew name agrees,No identity merge or coordinate repair.
+GAZ-1882320,103.7725,1.40583,r17085845,,1657.8,Unnamed quarry · hold,No identity merge or coordinate repair.
+GAZ-1882320,103.7725,1.40583,w252392177,,581.1,Unnamed quarry · hold,No identity merge or coordinate repair.
+NHB,103.9668715,1.4024105,w54710580,SNG-11,199.2,Pekan heritage stop versus lake reference,No identity merge or coordinate repair.

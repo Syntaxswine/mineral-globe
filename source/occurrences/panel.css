@@ -1,3 +1,15 @@
+#shBody #lgStudy h3{font-size:14px;line-height:1.4;letter-spacing:.02em;color:#b0e7ee}
+#shBody #lgStudy article b{font-size:14px;letter-spacing:normal}
+#shBody #lgStudy .lgSet{display:grid;grid-template-columns:repeat(auto-fit,minmax(128px,1fr));gap:5px;margin:10px 0}
+#shBody #lgStudy .lgSet button{border:1px solid #2b5064;padding:8px 4px;border-radius:8px;text-align:center;background:#122b3b;min-height:39px;margin:0}
+#shBody #lgStudy .lgSet button:is(:hover,:focus-visible){border-color:#b1fdec}
+#shBody #lgStudy .lgSet button[aria-pressed=true]{border-color:#8ee4d2;color:#b1fdec;background:#13443f}
+#lgStudy #lgGas{width:100%;table-layout:auto;font-variant-numeric:tabular-nums}
+#lgStudy #lgGas :is(th,td){padding:6px 3px;width:auto;min-width:0;text-align:right;font-size:12px;white-space:normal}
+#sgMap,#sgEast{display:block;stroke:none;width:100%;height:auto;background:#081b28;border-radius:9px}
+.pyr .sgKeys{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px;align-items:center;text-align:center;margin:10px 0;color:#92f6de}
+.pyr .sgKeys strong:last-child{color:#ffca84}
+.pyr .sgKeys .mineAction{margin:0}
 .pyr{margin:14px 0;padding:12px;border:1px solid #2a4b57;border-radius:12px;background:#0d222d;color:#d4e4eb;font-size:13px;line-height:1.5;overflow-wrap:anywhere}
 .pyr b{font-size:inherit;letter-spacing:normal}
 .pyr .pyrLead{color:#88ecda;font-size:14px}
