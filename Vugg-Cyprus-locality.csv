@@ -1,0 +1,73 @@
+﻿id,area,layer,object,material,url
+CYP0003,MONAGROULLI,6,60,Bentonite,https://geoportal-gsd.moa.gov.cy/server/rest/services/WMS_Mineral_Resources/MapServer/6/60
+CYP0003,MONAGROULLI,6,282,Bentonite,https://geoportal-gsd.moa.gov.cy/server/rest/services/WMS_Mineral_Resources/MapServer/6/282
+CYP0003,MONAGROULLI,6,283,Bentonite,https://geoportal-gsd.moa.gov.cy/server/rest/services/WMS_Mineral_Resources/MapServer/6/283
+CYP0005,PENTAKOMO,6,7,Bentonite,https://geoportal-gsd.moa.gov.cy/server/rest/services/WMS_Mineral_Resources/MapServer/6/7
+CYP0005,PENTAKOMO,6,8,Bentonite,https://geoportal-gsd.moa.gov.cy/server/rest/services/WMS_Mineral_Resources/MapServer/6/8
+CYP0005,PENTAKOMO,6,49,Massive chalk for cement industry,https://geoportal-gsd.moa.gov.cy/server/rest/services/WMS_Mineral_Resources/MapServer/6/49
+CYP0005,PENTAKOMO,6,61,Bentonite,https://geoportal-gsd.moa.gov.cy/server/rest/services/WMS_Mineral_Resources/MapServer/6/61
+CYP0005,PENTAKOMO,6,263,Bentonite,https://geoportal-gsd.moa.gov.cy/server/rest/services/WMS_Mineral_Resources/MapServer/6/263
+CYP0006,"ARADIPPOU, TROULLOI",5,9,Massive Sulphides,https://geoportal-gsd.moa.gov.cy/server/rest/services/WMS_Mineral_Resources/MapServer/5/9
+CYP0006,"ARADIPPOU, TROULLOI",6,58,Material for Backfill,https://geoportal-gsd.moa.gov.cy/server/rest/services/WMS_Mineral_Resources/MapServer/6/58
+CYP0006,"ARADIPPOU, TROULLOI",6,124,Material for Backfill,https://geoportal-gsd.moa.gov.cy/server/rest/services/WMS_Mineral_Resources/MapServer/6/124
+CYP0006,"ARADIPPOU, TROULLOI",6,129,Umber (natural pigment),https://geoportal-gsd.moa.gov.cy/server/rest/services/WMS_Mineral_Resources/MapServer/6/129
+CYP0006,"ARADIPPOU, TROULLOI",6,248,Umber (natural pigment),https://geoportal-gsd.moa.gov.cy/server/rest/services/WMS_Mineral_Resources/MapServer/6/248
+CYP0006,"ARADIPPOU, TROULLOI",6,252,Umber (natural pigment),https://geoportal-gsd.moa.gov.cy/server/rest/services/WMS_Mineral_Resources/MapServer/6/252
+CYP0006,"ARADIPPOU, TROULLOI",6,262,Bentonite,https://geoportal-gsd.moa.gov.cy/server/rest/services/WMS_Mineral_Resources/MapServer/6/262
+CYP0010,"AMATHOUNTA, ARMENOCHORI",6,30,Bentonite,https://geoportal-gsd.moa.gov.cy/server/rest/services/WMS_Mineral_Resources/MapServer/6/30
+CYP0010,"AMATHOUNTA, ARMENOCHORI",6,31,Bentonite,https://geoportal-gsd.moa.gov.cy/server/rest/services/WMS_Mineral_Resources/MapServer/6/31
+CYP0010,"AMATHOUNTA, ARMENOCHORI",6,67,Bentonite,https://geoportal-gsd.moa.gov.cy/server/rest/services/WMS_Mineral_Resources/MapServer/6/67
+CYP0010,"AMATHOUNTA, ARMENOCHORI",6,207,Bentonite,https://geoportal-gsd.moa.gov.cy/server/rest/services/WMS_Mineral_Resources/MapServer/6/207
+CYP0012,KALAVASOS,5,30,Massive Sulphides,https://geoportal-gsd.moa.gov.cy/server/rest/services/WMS_Mineral_Resources/MapServer/5/30
+CYP0012,KALAVASOS,6,134,Gypsum,https://geoportal-gsd.moa.gov.cy/server/rest/services/WMS_Mineral_Resources/MapServer/6/134
+CYP0016,"ARADIPPOU, TROULLOI",5,9,Massive Sulphides,https://geoportal-gsd.moa.gov.cy/server/rest/services/WMS_Mineral_Resources/MapServer/5/9
+CYP0016,"ARADIPPOU, KELLIA",6,57,Material for Backfill,https://geoportal-gsd.moa.gov.cy/server/rest/services/WMS_Mineral_Resources/MapServer/6/57
+CYP0016,"ARADIPPOU, TROULLOI",6,58,Material for Backfill,https://geoportal-gsd.moa.gov.cy/server/rest/services/WMS_Mineral_Resources/MapServer/6/58
+CYP0016,"ARADIPPOU, ARADIPPOU",6,90,Massive chalk for lime plaster,https://geoportal-gsd.moa.gov.cy/server/rest/services/WMS_Mineral_Resources/MapServer/6/90
+CYP0016,"ARADIPPOU, ARADIPPOU",6,112,Massive chalk for lime plaster,https://geoportal-gsd.moa.gov.cy/server/rest/services/WMS_Mineral_Resources/MapServer/6/112
+CYP0016,"ARADIPPOU, ARADIPPOU",6,116,Material for Backfill,https://geoportal-gsd.moa.gov.cy/server/rest/services/WMS_Mineral_Resources/MapServer/6/116
+CYP0016,"ARADIPPOU, ARADIPPOU",6,120,Gypsum,https://geoportal-gsd.moa.gov.cy/server/rest/services/WMS_Mineral_Resources/MapServer/6/120
+CYP0016,"ARADIPPOU, TROULLOI",6,124,Material for Backfill,https://geoportal-gsd.moa.gov.cy/server/rest/services/WMS_Mineral_Resources/MapServer/6/124
+CYP0016,"ARADIPPOU, TROULLOI",6,129,Umber (natural pigment),https://geoportal-gsd.moa.gov.cy/server/rest/services/WMS_Mineral_Resources/MapServer/6/129
+CYP0016,"ARADIPPOU, KELLIA",6,214,Calcarenite for sand (Athalassa Member),https://geoportal-gsd.moa.gov.cy/server/rest/services/WMS_Mineral_Resources/MapServer/6/214
+CYP0016,"ARADIPPOU, TROULLOI",6,248,Umber (natural pigment),https://geoportal-gsd.moa.gov.cy/server/rest/services/WMS_Mineral_Resources/MapServer/6/248
+CYP0016,"ARADIPPOU, KELLIA",6,251,Umber (natural pigment),https://geoportal-gsd.moa.gov.cy/server/rest/services/WMS_Mineral_Resources/MapServer/6/251
+CYP0016,"ARADIPPOU, TROULLOI",6,252,Umber (natural pigment),https://geoportal-gsd.moa.gov.cy/server/rest/services/WMS_Mineral_Resources/MapServer/6/252
+CYP0016,"ARADIPPOU, ARADIPPOU",6,259,Gypsum,https://geoportal-gsd.moa.gov.cy/server/rest/services/WMS_Mineral_Resources/MapServer/6/259
+CYP0016,"ARADIPPOU, ARADIPPOU",6,260,Gypsum,https://geoportal-gsd.moa.gov.cy/server/rest/services/WMS_Mineral_Resources/MapServer/6/260
+CYP0016,"ARADIPPOU, TROULLOI",6,262,Bentonite,https://geoportal-gsd.moa.gov.cy/server/rest/services/WMS_Mineral_Resources/MapServer/6/262
+CYP0018,MONI,6,276,Marl for cement industry,https://geoportal-gsd.moa.gov.cy/server/rest/services/WMS_Mineral_Resources/MapServer/6/276
+CYP0019,"ARADIPPOU, TROULLOI",5,9,Massive Sulphides,https://geoportal-gsd.moa.gov.cy/server/rest/services/WMS_Mineral_Resources/MapServer/5/9
+CYP0019,"ARADIPPOU, KELLIA",6,57,Material for Backfill,https://geoportal-gsd.moa.gov.cy/server/rest/services/WMS_Mineral_Resources/MapServer/6/57
+CYP0019,"ARADIPPOU, TROULLOI",6,58,Material for Backfill,https://geoportal-gsd.moa.gov.cy/server/rest/services/WMS_Mineral_Resources/MapServer/6/58
+CYP0019,"ARADIPPOU, ARADIPPOU",6,90,Massive chalk for lime plaster,https://geoportal-gsd.moa.gov.cy/server/rest/services/WMS_Mineral_Resources/MapServer/6/90
+CYP0019,"ARADIPPOU, ARADIPPOU",6,112,Massive chalk for lime plaster,https://geoportal-gsd.moa.gov.cy/server/rest/services/WMS_Mineral_Resources/MapServer/6/112
+CYP0019,"ARADIPPOU, ARADIPPOU",6,116,Material for Backfill,https://geoportal-gsd.moa.gov.cy/server/rest/services/WMS_Mineral_Resources/MapServer/6/116
+CYP0019,"ARADIPPOU, ARADIPPOU",6,120,Gypsum,https://geoportal-gsd.moa.gov.cy/server/rest/services/WMS_Mineral_Resources/MapServer/6/120
+CYP0019,"ARADIPPOU, TROULLOI",6,124,Material for Backfill,https://geoportal-gsd.moa.gov.cy/server/rest/services/WMS_Mineral_Resources/MapServer/6/124
+CYP0019,"ARADIPPOU, TROULLOI",6,129,Umber (natural pigment),https://geoportal-gsd.moa.gov.cy/server/rest/services/WMS_Mineral_Resources/MapServer/6/129
+CYP0019,"ARADIPPOU, KELLIA",6,214,Calcarenite for sand (Athalassa Member),https://geoportal-gsd.moa.gov.cy/server/rest/services/WMS_Mineral_Resources/MapServer/6/214
+CYP0019,"ARADIPPOU, TROULLOI",6,248,Umber (natural pigment),https://geoportal-gsd.moa.gov.cy/server/rest/services/WMS_Mineral_Resources/MapServer/6/248
+CYP0019,"ARADIPPOU, KELLIA",6,251,Umber (natural pigment),https://geoportal-gsd.moa.gov.cy/server/rest/services/WMS_Mineral_Resources/MapServer/6/251
+CYP0019,"ARADIPPOU, TROULLOI",6,252,Umber (natural pigment),https://geoportal-gsd.moa.gov.cy/server/rest/services/WMS_Mineral_Resources/MapServer/6/252
+CYP0019,"ARADIPPOU, ARADIPPOU",6,259,Gypsum,https://geoportal-gsd.moa.gov.cy/server/rest/services/WMS_Mineral_Resources/MapServer/6/259
+CYP0019,"ARADIPPOU, ARADIPPOU",6,260,Gypsum,https://geoportal-gsd.moa.gov.cy/server/rest/services/WMS_Mineral_Resources/MapServer/6/260
+CYP0019,"ARADIPPOU, TROULLOI",6,262,Bentonite,https://geoportal-gsd.moa.gov.cy/server/rest/services/WMS_Mineral_Resources/MapServer/6/262
+CYP0025,PANO KIVIDES,6,10,Chalk/Silicified chalk for buiding stone,https://geoportal-gsd.moa.gov.cy/server/rest/services/WMS_Mineral_Resources/MapServer/6/10
+CYP0025,PANO KIVIDES,6,11,Chalk/Silicified chalk for buiding stone,https://geoportal-gsd.moa.gov.cy/server/rest/services/WMS_Mineral_Resources/MapServer/6/11
+CYP0025,PANO KIVIDES,6,18,Calcarenite for building stone and external paving,https://geoportal-gsd.moa.gov.cy/server/rest/services/WMS_Mineral_Resources/MapServer/6/18
+CYP0025,PANO KIVIDES,6,19,Calcarenite for building stone and external paving,https://geoportal-gsd.moa.gov.cy/server/rest/services/WMS_Mineral_Resources/MapServer/6/19
+CYP0025,PANO KIVIDES,6,216,Calcarenite for building stone and external paving,https://geoportal-gsd.moa.gov.cy/server/rest/services/WMS_Mineral_Resources/MapServer/6/216
+CYP0026,PANO KIVIDES,6,10,Chalk/Silicified chalk for buiding stone,https://geoportal-gsd.moa.gov.cy/server/rest/services/WMS_Mineral_Resources/MapServer/6/10
+CYP0026,PANO KIVIDES,6,11,Chalk/Silicified chalk for buiding stone,https://geoportal-gsd.moa.gov.cy/server/rest/services/WMS_Mineral_Resources/MapServer/6/11
+CYP0026,PANO KIVIDES,6,18,Calcarenite for building stone and external paving,https://geoportal-gsd.moa.gov.cy/server/rest/services/WMS_Mineral_Resources/MapServer/6/18
+CYP0026,PANO KIVIDES,6,19,Calcarenite for building stone and external paving,https://geoportal-gsd.moa.gov.cy/server/rest/services/WMS_Mineral_Resources/MapServer/6/19
+CYP0026,PANO KIVIDES,6,216,Calcarenite for building stone and external paving,https://geoportal-gsd.moa.gov.cy/server/rest/services/WMS_Mineral_Resources/MapServer/6/216
+CYP0027,MITSERO,5,6,Massive Sulphides,https://geoportal-gsd.moa.gov.cy/server/rest/services/WMS_Mineral_Resources/MapServer/5/6
+CYP0027,MITSERO,5,7,Massive Sulphides,https://geoportal-gsd.moa.gov.cy/server/rest/services/WMS_Mineral_Resources/MapServer/5/7
+CYP0027,MITSERO,6,32,Reef Limestone for crushed aggregates,https://geoportal-gsd.moa.gov.cy/server/rest/services/WMS_Mineral_Resources/MapServer/6/32
+CYP0027,MITSERO,6,34,Reef Limestone for crushed aggregates,https://geoportal-gsd.moa.gov.cy/server/rest/services/WMS_Mineral_Resources/MapServer/6/34
+CYP0027,MITSERO,6,35,Reef Limestone for crushed aggregates,https://geoportal-gsd.moa.gov.cy/server/rest/services/WMS_Mineral_Resources/MapServer/6/35
+CYP0027,MITSERO,6,37,Reef Limestone for crushed aggregates,https://geoportal-gsd.moa.gov.cy/server/rest/services/WMS_Mineral_Resources/MapServer/6/37
+CYP0027,MITSERO,6,88,Reef Limestone for crushed aggregates,https://geoportal-gsd.moa.gov.cy/server/rest/services/WMS_Mineral_Resources/MapServer/6/88
+CYP0027,MITSERO,6,97,Reef Limestone for crushed aggregates,https://geoportal-gsd.moa.gov.cy/server/rest/services/WMS_Mineral_Resources/MapServer/6/97

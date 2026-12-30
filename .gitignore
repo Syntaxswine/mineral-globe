@@ -806,3 +806,11 @@
 node_modules/
 .git/
 __pycache__/
+!/Vugg-Cyprus.md
+!/Vugg-Cyprus.json
+!/Vugg-Cyprus-outline.json
+!/Vugg-Cyprus-*.csv
+!/source/occurrences/cyprus.py
+!/source/occurrences/check_cyprus.py
+!/source/occurrences/troodos_fluids.py
+!/source/occurrences/cyprus.js

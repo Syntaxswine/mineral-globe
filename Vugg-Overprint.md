@@ -1,5 +1,7 @@
 # When does a change on the map mean a later event?
 
+[Phoenix, Cyprus](https://syntaxswine.github.io/mineral-globe/#registers/cyprus/phoenix) is a separate comparison outside the 54. Chalcocite coats fractured pyrite, preserving the substrate. The same report puts two copper sulphides in opposite orders. [Compare the grain, the authors’ sequence and the pit plan](Vugg-Cyprus.md#what-survived-the-overprint). The paired map symbols cannot resolve the grain sequence.
+
 [Open the study](https://syntaxswine.github.io/mineral-globe/#mineral-layers/overprint/L06) · [All 54 readings, sources and next tests](Vugg-Overprint-cases.csv) · [Butte stages and fluids](https://syntaxswine.github.io/mineral-globe/#mineral-layers/overprint/Butte) · [Reproduce the screen](source/occurrences/mineral-layers/README.md#overprint-study)
 
 A later event can cut, dissolve or replace an earlier mineral assemblage. Two lists that differ by a single name can suggest where to look. To show which came first, look for a crosscutting vein, a replacement texture, an overgrowth or an independently dated generation. **None of the 54 alignments currently establishes the extent of an overprint.** Two of the most informative examples come from places where a catalogue left something out.

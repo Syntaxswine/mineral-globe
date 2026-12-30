@@ -1,0 +1,36 @@
+﻿row,label,greek,company,method,copper_pct,sulphur_pct,amount,period,district,gsd_lead,url
+2,Mavrovouni,Μαυροβούνι,CMC,Υπόγεια,4.5,47,16508755,1929-1974,ΛΕΥΚΩΣΙΑΣ,1,https://data.gov.cy/index.php/en/dataset/285
+3,Phoukasa · Skouriotissa,Φουκάσα-Σκουριώτισσα,CMC,Υπόγεια/Αποκάλυψη,2.5,48,6784604,1921-1974,ΛΕΥΚΩΣΙΑΣ,2,https://data.gov.cy/index.php/en/dataset/285
+4,Phoukasa · Skouriotissa,Φουκάσα-Σκουριώτισσα,ΕΜΕ,Εκχύλιση,-,-,9597,1979-1996,ΛΕΥΚΩΣΙΑΣ,2,https://data.gov.cy/index.php/en/dataset/285
+5,Phoenix · Skouriotissa,Φοίνιξ-Σκουριώτισσα,CMC,Αποκάλυψη,0.8,-,1019597,1973-1974,ΛΕΥΚΩΣΙΑΣ,2,https://data.gov.cy/index.php/en/dataset/285
+6,Phoenix · Skouriotissa,Φοίνιξ-Σκουριώτισσα,ΕΜΕ,Εκχύλιση,0.8,-,598323,1979-1996,ΛΕΥΚΩΣΙΑΣ,2,https://data.gov.cy/index.php/en/dataset/285
+7,Phoenix · Skouriotissa,Φοίνιξ-Σκουριώτισσα,HCM,Αποκάλυψη-Εκχύλιση,0.43,-,26056000,1996-2016,ΛΕΥΚΩΣΙΑΣ,2,https://data.gov.cy/index.php/en/dataset/285
+8,Apliki,Απλίκι,CMC,Αποκάλυψη,1.8,36,1064493,1968-1971,ΛΕΥΚΩΣΙΑΣ,3,https://data.gov.cy/index.php/en/dataset/285
+9,Apliki,Απλίκι,HCM,Αποκάλυψη-Εκχύλιση,-,-,-,2016,ΛΕΥΚΩΣΙΑΣ,3,https://data.gov.cy/index.php/en/dataset/285
+10,Lefka A,Λεύκα Α,CMC,Αποκάλυψη,2,30,1151048,1968-1974,ΛΕΥΚΩΣΙΑΣ,,https://data.gov.cy/index.php/en/dataset/285
+11,Memi,Μεμί,ΕΜΕ,Αποκάλυψη,-,26,2028898,1954-1971,ΛΕΥΚΩΣΙΑΣ,5,https://data.gov.cy/index.php/en/dataset/285
+12,Memi,Μεμί,ΕΜΕ,Αποκάλυψη,-,26,95901,1987-1990,ΛΕΥΚΩΣΙΑΣ,5,https://data.gov.cy/index.php/en/dataset/285
+13,Alestos,Αλεστός,ΕΜΕ,Αποκάλυψη,0.9,-,660515,1971-1972,ΛΕΥΚΩΣΙΑΣ,4,https://data.gov.cy/index.php/en/dataset/285
+14,Kokkinopezoula,Κοκκινοπεζούλα,ΕΜΕ,Αποκάλυψη,-,24,5486035,1953-1966,ΛΕΥΚΩΣΙΑΣ,7,https://data.gov.cy/index.php/en/dataset/285
+15,Kokkinoyia,Κοκκινογιά,ΕΜΕ,Υπόγεια,2,30-40,481008,1973-1979,ΛΕΥΚΩΣΙΑΣ,6,https://data.gov.cy/index.php/en/dataset/285
+16,Agrokipia A,Αγροκηπιά Α,ΕΜΕ,Αποκάλυψη,1,30-44,332838,1952-1971,ΛΕΥΚΩΣΙΑΣ,23,https://data.gov.cy/index.php/en/dataset/285
+17,Agrokipia B,Αγροκηπιά Β,ΕΜΕ,Υπόγεια,4,40,74074,1958-1964,ΛΕΥΚΩΣΙΑΣ,22,https://data.gov.cy/index.php/en/dataset/285
+18,Kokkinonero,Κοκκινόνερο,ΕΜΕ,Αποκάλυψη,-,25-35,658354,1953-1960,ΛΕΥΚΩΣΙΑΣ,11,https://data.gov.cy/index.php/en/dataset/285
+19,Peristerka and Pytharochoma,Περιστερκά-Πυθαρόχωμα,KM,Αποκάλυψη,1.5,25-47,557540,1970-1977,ΛΕΥΚΩΣΙΑΣ,10 13,https://data.gov.cy/index.php/en/dataset/285
+20,Kapedes,Καπέδες,ΕΜΕ,Αποκάλυψη,-,30-35,54666,1955-1958,ΛΕΥΚΩΣΙΑΣ,12,https://data.gov.cy/index.php/en/dataset/285
+21,Mathiatis,Μαθιάτης,ΕΜΕ,Αποκάλυψη,0.2,30-35,2100000,1965-1987,ΛΕΥΚΩΣΙΑΣ,32 33,https://data.gov.cy/index.php/en/dataset/285
+22,Sha,Σιά,ΕΜΕ,Υπόγεια/Αποκάλυψη,0.5-1.2,25-30,334179,1950-1959,ΛΕΥΚΩΣΙΑΣ,8,https://data.gov.cy/index.php/en/dataset/285
+23,Troulloi,Τρούλοι,Berdy,Αποκάλυψη,1,-,91355,1955-1974,ΛΑΡΝΑΚΑΣ,9,https://data.gov.cy/index.php/en/dataset/285
+24,Kalavasos,Καλαβασός,ΕΜΕ,Υπόγεια,1.0-2.5,33,1910000,1937-1966,ΛΑΡΝΑΚΑΣ,,https://data.gov.cy/index.php/en/dataset/285
+25,Petra,Πέτρα,ΕΜΕ,Υπόγεια,1.0-2.5,25-46,226000,1953-1957,ΛΑΡΝΑΚΑΣ,30,https://data.gov.cy/index.php/en/dataset/285
+26,Mousoullos,Μούσουλος,ΕΜΕ,Υπόγεια,1.0-2.5,40,1660000,1964-1976,ΛΑΡΝΑΚΑΣ,31,https://data.gov.cy/index.php/en/dataset/285
+27,Mavridhia,Μαυρίδια,ΕΜΕ,Αποκάλυψη,1.5,30-40,400000,1971-1977,ΛΕΜΕΣΟΥ,28,https://data.gov.cy/index.php/en/dataset/285
+28,Mavri Sykia,Μαύρη Συκιά,ΕΜΕ,Υπόγεια/Αποκάλυψη,1.5-2.5,25-45,376000,1954-1977,ΛΕΜΕΣΟΥ,27,https://data.gov.cy/index.php/en/dataset/285
+29,Lantaria,Λαντάρια,ΕΜΕ,Υπόγεια,0.5,35-45,65500,1963-1964,ΛΕΜΕΣΟΥ,,https://data.gov.cy/index.php/en/dataset/285
+30,Platies,Πλατιές,ΕΜΕ,Αποκάλυψη,2.5-3.0,46,43900,1955-1958,ΛΕΜΕΣΟΥ,29,https://data.gov.cy/index.php/en/dataset/285
+31,Maghaleni,Μαγκαλένη,ΕΜΕ,Αποκάλυψη,7,3,142707,1976-1977,ΛΕΜΕΣΟΥ,14,https://data.gov.cy/index.php/en/dataset/285
+32,Limni,Λίμνη,CSCC,Αποκάλυψη,1.11,15,8143460,1937-1979,ΠΑΦΟΥ,19,https://data.gov.cy/index.php/en/dataset/285
+33,Kinousa,Κινούσα,CSCC,Αποκάλυψη,2.23,47,228896,1952-1960,ΠΑΦΟΥ,24 25,https://data.gov.cy/index.php/en/dataset/285
+34,Kinousa,Κινούσα,CSCC,Υπόγεια,2.88,42,270608,1952-1960,ΠΑΦΟΥ,24 25,https://data.gov.cy/index.php/en/dataset/285
+35,Evloymeni,Ευνοημένη,CSCC,Αποκάλυψη,0.68,19,63724,1970-1971,ΠΑΦΟΥ,26,https://data.gov.cy/index.php/en/dataset/285
+36,Vretsia,Βρέτσια,Maconda,Αποκάλυψη,-,43,3600,1988,ΠΑΦΟΥ,34,https://data.gov.cy/index.php/en/dataset/285

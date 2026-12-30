@@ -1,5 +1,7 @@
 # What connects a specimen to a working?
 
+[The 1940 report](https://syntaxswine.github.io/mineral-globe/#registers/cyprus/bukuka/2) names `Букука, шт. 3` for one wolframite assay. [Printed pages 190–191](Vugg-Cyprus.md#what-did-the-1940-record-identify) also discuss sulphide overprinting and bulk gas from quartz in a joint account of Belukha and Bukuka. The working label belongs to the solid assay alone. The 2019 pit attribution remains open.
+
 [Check three copies of the Bukuka paper](https://syntaxswine.github.io/mineral-globe/#registers/moldova/bukuka). [Page by page](Vugg-Moldova-bukuka.csv), the journal and repository copies agree with the archived text and rendered pages. No additional sample label connects Buk-4 with pit 18.
 
 [Compare mine waters from six deposits](https://syntaxswine.github.io/mineral-globe/#registers/ireland/water). Chechel’s Bukuka ranges describe environmental waters and give no numbered pit or fluid-inclusion provenance. [Source notes](Vugg-Irish.md).

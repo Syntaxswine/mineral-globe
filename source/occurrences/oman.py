@@ -1,6 +1,6 @@
 """Ophiolite study after Richter & Diamond (2022), CC BY 4.0, recoded.
-Numerical transcript of the publisher HTML, tables 2–5. No archive of the
-HTML or individual analyses. A caret records continuation of a merged cell.
+Numerical transcript of the publisher HTML, tables 2–5. No local HTML body.
+See troodos_fluids.py for the separate workbook replay. A caret records continuation of a merged cell.
 Scharf et al. (2025) Wadi Bani Awf is an entirely separate calcite study.
 """
 from collections import Counter

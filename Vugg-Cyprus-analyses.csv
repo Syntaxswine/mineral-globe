@@ -1,0 +1,117 @@
+﻿key,file,sheet,row,group,subgroup,analysis,time,info,basis
+S12,2,Mass ratios,12,Spilite fluid,LR17-BUN-Ta-K-5a,17ocrb04.xl,13:07:00,,Mass ratio to Na
+S13,2,Mass ratios,13,Spilite fluid,LR17-BUN-Ta-K-5a,17ocrb06.xl,13:16:00,,Mass ratio to Na
+S14,2,Mass ratios,14,Spilite fluid,LR17-BUN-Ta-K-5a,17ocrb07.xl,13:16:00,,Mass ratio to Na
+S15,2,Mass ratios,15,Spilite fluid,LR17-BUN-Ta-K-5a,17ocrb08.xl,13:16:00,,Mass ratio to Na
+S16,2,Mass ratios,16,Spilite fluid,LR17-BUN-Ta-K-5a,17ocrb09.xl,13:16:00,,Mass ratio to Na
+S17,2,Mass ratios,17,Spilite fluid,LR17-BUN-Ta-K-5a,17ocrb10.xl,13:25:00,,Mass ratio to Na
+S18,2,Mass ratios,18,Spilite fluid,LR17-BUN-Ta-K-5a,17ocrb11.xl,13:25:00,,Mass ratio to Na
+S19,2,Mass ratios,19,Spilite fluid,LR17-BUN-Ta-K-5a,17ocrb12.xl,13:25:00,,Mass ratio to Na
+S20,2,Mass ratios,20,Spilite fluid,LR17-BUN-Ta-K-5a,17ocrb13.xl,13:34:00,,Mass ratio to Na
+S21,2,Mass ratios,21,Spilite fluid,LR17-BUN-Ta-K-5a,17ocrb14.xl,13:34:00,,Mass ratio to Na
+S22,2,Mass ratios,22,Spilite fluid,LR17-BUN-Ta-K-5a,17ocrb15.xl,13:42:00,,Mass ratio to Na
+S23,2,Mass ratios,23,Spilite fluid,LR17-BUN-Ta-K-5a,17ocrb16.xl,13:42:00,,Mass ratio to Na
+S24,2,Mass ratios,24,Spilite fluid,LR17-BUN-Ta-K-5a,17ocrb17.xl,13:42:00,,Mass ratio to Na
+S25,2,Mass ratios,25,Spilite fluid,LR17-BUN-Ta-K-5a,17ocrb18.xl,13:42:00,,Mass ratio to Na
+S29,2,Mass ratios,29,Spilite fluid,LR17-BUN-Ta-K-5b,incl-3.csv,13:30:00,,Mass ratio to Na
+S30,2,Mass ratios,30,Spilite fluid,LR17-BUN-Ta-K-5b,incl-3 - Copy.csv,13:31:00,,Mass ratio to Na
+S31,2,Mass ratios,31,Spilite fluid,LR17-BUN-Ta-K-5b,incl-3 - Copy (2).csv,13:32:00,,Mass ratio to Na
+S32,2,Mass ratios,32,Spilite fluid,LR17-BUN-Ta-K-5b,incl-3 - Copy (3).csv,13:33:00,,Mass ratio to Na
+S33,2,Mass ratios,33,Spilite fluid,LR17-BUN-Ta-K-5b,incl-3 - Copy (4).csv,13:34:00,,Mass ratio to Na
+S34,2,Mass ratios,34,Spilite fluid,LR17-BUN-Ta-K-5b,incl-3 - Copy (5).csv,13:35:00,,Mass ratio to Na
+S35,2,Mass ratios,35,Spilite fluid,LR17-BUN-Ta-K-5b,incl-3 - Copy (6).csv,13:36:00,,Mass ratio to Na
+S36,2,Mass ratios,36,Spilite fluid,LR17-BUN-Ta-K-5b,incl-3 - Copy (7).csv,13:37:00,,Mass ratio to Na
+S37,2,Mass ratios,37,Spilite fluid,LR17-BUN-Ta-K-5b,incl-3 - Copy (8).csv,13:38:00,actinolite,Mass ratio to Na
+S38,2,Mass ratios,38,Spilite fluid,LR17-BUN-Ta-K-5b,incl-3 - Copy (9).csv,13:39:00,weird,Mass ratio to Na
+S39,2,Mass ratios,39,Spilite fluid,LR17-BUN-Ta-K-5b,incl-3 - Copy (10).csv,13:40:00,,Mass ratio to Na
+S43,2,Mass ratios,43,Spilite fluid,LR17-BUN-Ta-J,incl-3 - Copy (11).csv,13:40:00,,Mass ratio to Na
+S44,2,Mass ratios,44,Spilite fluid,LR17-BUN-Ta-J,incl-3 - Copy (12).csv,13:41:00,,Mass ratio to Na
+S45,2,Mass ratios,45,Spilite fluid,LR17-BUN-Ta-J,incl-3 - Copy (13).csv,13:42:00,,Mass ratio to Na
+E12,3,Mass ratios,12,Epidosite fluid,LR17-BUN-Ta-crystal1,17jryb07.xl,14:27:00,,Mass ratio to Na
+E13,3,Mass ratios,13,Epidosite fluid,LR17-BUN-Ta-crystal1,17jryb08 - Copy.xl,14:27:00,,Mass ratio to Na
+E14,3,Mass ratios,14,Epidosite fluid,LR17-BUN-Ta-crystal1,17jryb09 - Copy (2).xl,14:27:00,,Mass ratio to Na
+E15,3,Mass ratios,15,Epidosite fluid,LR17-BUN-Ta-crystal1,17jryb10.xl,14:36:00,,Mass ratio to Na
+E16,3,Mass ratios,16,Epidosite fluid,LR17-BUN-Ta-crystal1,17jryb11 - Copy.xl,14:36:00,,Mass ratio to Na
+E17,3,Mass ratios,17,Epidosite fluid,LR17-BUN-Ta-crystal1,17jryb12 - Copy (2).xl,14:36:00,,Mass ratio to Na
+E18,3,Mass ratios,18,Epidosite fluid,LR17-BUN-Ta-crystal1,17jryb13.xl,14:43:00,,Mass ratio to Na
+E19,3,Mass ratios,19,Epidosite fluid,LR17-BUN-Ta-crystal1,17jryb14 - Copy.xl,14:43:00,,Mass ratio to Na
+E20,3,Mass ratios,20,Epidosite fluid,LR17-BUN-Ta-crystal1,17jryb15.xl,14:52:00,,Mass ratio to Na
+E21,3,Mass ratios,21,Epidosite fluid,LR17-BUN-Ta-crystal1,17jryb16 - Copy.xl,14:52:00,,Mass ratio to Na
+E22,3,Mass ratios,22,Epidosite fluid,LR17-BUN-Ta-crystal1,17jryb17.xl,15:02:00,,Mass ratio to Na
+E23,3,Mass ratios,23,Epidosite fluid,LR17-BUN-Ta-crystal1,17jryb18 - Copy.xl,15:02:00,,Mass ratio to Na
+E24,3,Mass ratios,24,Epidosite fluid,LR17-BUN-Ta-crystal1,17jryb19.xl,15:10:00,,Mass ratio to Na
+E25,3,Mass ratios,25,Epidosite fluid,LR17-BUN-Ta-crystal1,17jryb20 - Copy.xl,15:10:00,,Mass ratio to Na
+E26,3,Mass ratios,26,Epidosite fluid,LR17-BUN-Ta-crystal1,17jryb21.xl,15:19:00,,Mass ratio to Na
+E27,3,Mass ratios,27,Epidosite fluid,LR17-BUN-Ta-crystal1,17jryb22 - Copy.xl,15:19:00,,Mass ratio to Na
+E28,3,Mass ratios,28,Epidosite fluid,LR17-BUN-Ta-crystal1,17jryb23.xl,15:28:00,,Mass ratio to Na
+E30,3,Mass ratios,30,Epidosite fluid,LR17-BUN-Ta-crystal3,incl-1.csv,12:10:00,,Mass ratio to Na
+E31,3,Mass ratios,31,Epidosite fluid,LR17-BUN-Ta-crystal3,incl-1 - Copy.csv,12:11:00,,Mass ratio to Na
+E32,3,Mass ratios,32,Epidosite fluid,LR17-BUN-Ta-crystal3,incl-1 - Copy (2).csv,12:12:00,,Mass ratio to Na
+E33,3,Mass ratios,33,Epidosite fluid,LR17-BUN-Ta-crystal3,incl-1 - Copy (3).csv,12:13:00,,Mass ratio to Na
+E35,3,Mass ratios,35,Epidosite fluid,LR17-BUN-Ta-crystal3,incl-2.csv,12:15:00,,Mass ratio to Na
+E36,3,Mass ratios,36,Epidosite fluid,LR17-BUN-Ta-crystal3,incl-2 - Copy.csv,12:16:00,,Mass ratio to Na
+E37,3,Mass ratios,37,Epidosite fluid,LR17-BUN-Ta-crystal3,incl-2 - Copy (2).csv,12:17:00,,Mass ratio to Na
+E38,3,Mass ratios,38,Epidosite fluid,LR17-BUN-Ta-crystal3,incl-2 - Copy (3).csv,12:18:00,,Mass ratio to Na
+E39,3,Mass ratios,39,Epidosite fluid,LR17-BUN-Ta-crystal3,incl-2 - Copy (4).csv,12:19:00,,Mass ratio to Na
+E40,3,Mass ratios,40,Epidosite fluid,LR17-BUN-Ta-crystal3,incl-2 - Copy (5).csv,12:20:00,,Mass ratio to Na
+V13,4,Vapor_Mass ratio ,13,Coexisting vapour,,LR17-BUN-Ta-A4-1,11:50:00,LR17-BUN-Ta-A4,Mass ratio to Na
+V14,4,Vapor_Mass ratio ,14,Coexisting vapour,,LR17-BUN-Ta-A4-2,11:51:00,LR17-BUN-Ta-A5,Mass ratio to Na
+V15,4,Vapor_Mass ratio ,15,Coexisting vapour,,LR17-BUN-Ta-A4-3,11:52:00,LR17-BUN-Ta-A6,Mass ratio to Na
+V16,4,Vapor_Mass ratio ,16,Coexisting vapour,,LR17-BUN-Ta-A4-4,11:53:00,LR17-BUN-Ta-A7,Mass ratio to Na
+B11,4,LVH_Mass,11,Magmatic brine,,05mara07.xl,12:31:00,,µg/g · LVH_Mass
+B12,4,LVH_Mass,12,Magmatic brine,,05mara08.xl,12:41:00,,µg/g · LVH_Mass
+B13,4,LVH_Mass,13,Magmatic brine,,05mara09.xl,12:51:00,,µg/g · LVH_Mass
+B14,4,LVH_Mass,14,Magmatic brine,,05mara10.xl,12:55:00,,µg/g · LVH_Mass
+B15,4,LVH_Mass,15,Magmatic brine,,05mara11.xl,13:04:00,,µg/g · LVH_Mass
+B16,4,LVH_Mass,16,Magmatic brine,,05mara12.xl,13:10:00,,µg/g · LVH_Mass
+B17,4,LVH_Mass,17,Magmatic brine,,05mara13.xl,13:15:00,,µg/g · LVH_Mass
+B18,4,LVH_Mass,18,Magmatic brine,,05mara15.xl,13:24:00,,µg/g · LVH_Mass
+B19,4,LVH_Mass,19,Magmatic brine,,05mara16.xl,13:28:00,,µg/g · LVH_Mass
+B21,4,LVH_Mass,21,Magmatic brine,,17ocra07.xl,11:47:00,,µg/g · LVH_Mass
+B22,4,LVH_Mass,22,Magmatic brine,,17ocra08.xl,11:47:00,,µg/g · LVH_Mass
+B23,4,LVH_Mass,23,Magmatic brine,,17ocra09.xl,11:47:00,,µg/g · LVH_Mass
+B24,4,LVH_Mass,24,Magmatic brine,,17ocra10.xl,11:56:00,,µg/g · LVH_Mass
+B25,4,LVH_Mass,25,Magmatic brine,,17ocra11.xl,11:56:00,,µg/g · LVH_Mass
+B26,4,LVH_Mass,26,Magmatic brine,,17ocra12.xl,11:56:00,,µg/g · LVH_Mass
+B27,4,LVH_Mass,27,Magmatic brine,,17ocra13.xl,12:06:00,,µg/g · LVH_Mass
+B28,4,LVH_Mass,28,Magmatic brine,,17ocra14.xl,12:06:00,,µg/g · LVH_Mass
+B29,4,LVH_Mass,29,Magmatic brine,,17ocra15.xl,12:19:00,,µg/g · LVH_Mass
+B30,4,LVH_Mass,30,Magmatic brine,,17ocra16.xl,12:19:00,,µg/g · LVH_Mass
+B31,4,LVH_Mass,31,Magmatic brine,,17ocra17.xl,12:26:00,,µg/g · LVH_Mass
+B32,4,LVH_Mass,32,Magmatic brine,,17ocra18.xl,12:26:00,,µg/g · LVH_Mass
+B33,4,LVH_Mass,33,Magmatic brine,,17ocra21.xl,12:36:00,,µg/g · LVH_Mass
+B34,4,LVH_Mass,34,Magmatic brine,,17ocra22.xl,12:36:00,,µg/g · LVH_Mass
+B36,4,LVH_Mass,36,Magmatic brine,,23ocra07.xl,14:35:00,K-4,µg/g · LVH_Mass
+B37,4,LVH_Mass,37,Magmatic brine,,23ocra08.xl,14:35:00,K-4,µg/g · LVH_Mass
+B38,4,LVH_Mass,38,Magmatic brine,,23ocra09.xl,14:35:00,K-4,µg/g · LVH_Mass
+B39,4,LVH_Mass,39,Magmatic brine,,23ocra10.xl,14:43:00,K-4,µg/g · LVH_Mass
+B40,4,LVH_Mass,40,Magmatic brine,,23ocra12.xl,14:49:00,K-4,µg/g · LVH_Mass
+B41,4,LVH_Mass,41,Magmatic brine,,23ocra13.xl,14:56:00,K-4,µg/g · LVH_Mass
+B42,4,LVH_Mass,42,Magmatic brine,,23ocra14.xl,15:04:00,N,µg/g · LVH_Mass
+B43,4,LVH_Mass,43,Magmatic brine,,23ocra15.xl,15:04:00,N,µg/g · LVH_Mass
+B44,4,LVH_Mass,44,Magmatic brine,,23ocra16.xl,15:04:00,N,µg/g · LVH_Mass
+B45,4,LVH_Mass,45,Magmatic brine,,23ocra17.xl,15:04:00,N,µg/g · LVH_Mass
+B46,4,LVH_Mass,46,Magmatic brine,,23ocra18.xl,15:11:00,N,µg/g · LVH_Mass
+B47,4,LVH_Mass,47,Magmatic brine,,23ocra19.xl,15:11:00,N,µg/g · LVH_Mass
+B48,4,LVH_Mass,48,Magmatic brine,,23ocra20.xl,15:11:00,N,µg/g · LVH_Mass
+B49,4,LVH_Mass,49,Magmatic brine,,23ocra21.xl,15:11:00,N,µg/g · LVH_Mass
+B50,4,LVH_Mass,50,Magmatic brine,,23ocra22.xl,15:18:00,N,µg/g · LVH_Mass
+B51,4,LVH_Mass,51,Magmatic brine,,23ocra23.xl,15:18:00,N,µg/g · LVH_Mass
+B52,4,LVH_Mass,52,Magmatic brine,,23ocra24.xl,15:18:00,N,µg/g · LVH_Mass
+B53,4,LVH_Mass,53,Magmatic brine,,23ocra25.xl,15:32:00,random,µg/g · LVH_Mass
+B54,4,LVH_Mass,54,Magmatic brine,,23ocra26.xl,15:32:00,random,µg/g · LVH_Mass
+B55,4,LVH_Mass,55,Magmatic brine,,23ocra27.xl,15:46:00,random,µg/g · LVH_Mass
+B56,4,LVH_Mass,56,Magmatic brine,,23ocra28.xl,15:46:00,random,µg/g · LVH_Mass
+B57,4,LVH_Mass,57,Magmatic brine,,23ocra29.xl,15:52:00,random,µg/g · LVH_Mass
+B59,4,LVH_Mass,59,Magmatic brine,,LR17-BUN-Ta-N_1 to 7 - Copy (2).csv,10:50:00,,µg/g · LVH_Mass
+B60,4,LVH_Mass,60,Magmatic brine,,LR17-BUN-Ta-N_1 to 7 - Copy (3).csv,10:51:00,,µg/g · LVH_Mass
+B61,4,LVH_Mass,61,Magmatic brine,,LR17-BUN-Ta-N_1 to 7 - Copy (4).csv,10:52:00,,µg/g · LVH_Mass
+B62,4,LVH_Mass,62,Magmatic brine,,LR17-BUN-Ta-N_1 to 7 - Copy (5).csv,10:52:00,,µg/g · LVH_Mass
+B63,4,LVH_Mass,63,Magmatic brine,,LR17-BUN-Ta-N_1 to 7 - Copy (6).csv,10:53:00,,µg/g · LVH_Mass
+B64,4,LVH_Mass,64,Magmatic brine,,LR17-BUN-Ta-N_7 to end.csv,10:53:00,,µg/g · LVH_Mass
+B65,4,LVH_Mass,65,Magmatic brine,,LR17-BUN-Ta-N_7 to end - Copy.csv,10:54:00,,µg/g · LVH_Mass
+B66,4,LVH_Mass,66,Magmatic brine,,LR17-BUN-Ta-N_7 to end - Copy (3).csv,10:54:00,,µg/g · LVH_Mass
+B67,4,LVH_Mass,67,Magmatic brine,,LR17-BUN-Ta-N_7 to end - Copy (4).csv,10:55:00,,µg/g · LVH_Mass
+B68,4,LVH_Mass,68,Magmatic brine,,LR17-BUN-Ta-N_2.csv,10:55:00,,µg/g · LVH_Mass
+B69,4,LVH_Mass,69,Magmatic brine,,LR17-BUN-Ta-N_2 - Copy.csv,10:56:00,,µg/g · LVH_Mass
+B70,4,LVH_Mass,70,Magmatic brine,,LR17-BUN-Ta-N_2 - Copy (2).csv,10:56:00,,µg/g · LVH_Mass

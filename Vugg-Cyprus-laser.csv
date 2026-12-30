@@ -1,0 +1,1393 @@
+﻿key,isotope,cell,reading,status,basis
+S12,Li7,D12,n.a.,n.a.,Mass ratio to Na
+S12,B11,E12,n.a.,n.a.,Mass ratio to Na
+S12,Na23,F12,1,Numeric,Mass ratio to Na
+S12,Mg25,G12,0.000793792880658053,Numeric,Mass ratio to Na
+S12,Cl35,H12,n.a.,n.a.,Mass ratio to Na
+S12,K39,I12,<0.048235,Below limit,Mass ratio to Na
+S12,Ca43,J12,0.416277755929183,Numeric,Mass ratio to Na
+S12,Fe57,K12,0.248179327214376,Numeric,Mass ratio to Na
+S12,Br79,L12,n.a.,n.a.,Mass ratio to Na
+S12,Rb85,M12,<0.00025205,Below limit,Mass ratio to Na
+S12,Sr88,N12,0.000976211764734381,Numeric,Mass ratio to Na
+S12,Ba137,O12,n.a.,n.a.,Mass ratio to Na
+S13,Li7,D13,n.a.,n.a.,Mass ratio to Na
+S13,B11,E13,n.a.,n.a.,Mass ratio to Na
+S13,Na23,F13,1,Numeric,Mass ratio to Na
+S13,Mg25,G13,<0.010553,Below limit,Mass ratio to Na
+S13,Cl35,H13,n.a.,n.a.,Mass ratio to Na
+S13,K39,I13,0.528762446995007,Numeric,Mass ratio to Na
+S13,Ca43,J13,0.964064926202387,Numeric,Mass ratio to Na
+S13,Fe57,K13,0.274738460407254,Numeric,Mass ratio to Na
+S13,Br79,L13,n.a.,n.a.,Mass ratio to Na
+S13,Rb85,M13,<0.0015053,Below limit,Mass ratio to Na
+S13,Sr88,N13,0.00107101905645174,Numeric,Mass ratio to Na
+S13,Ba137,O13,n.a.,n.a.,Mass ratio to Na
+S14,Li7,D14,n.a.,n.a.,Mass ratio to Na
+S14,B11,E14,n.a.,n.a.,Mass ratio to Na
+S14,Na23,F14,1,Numeric,Mass ratio to Na
+S14,Mg25,G14,<0.010084,Below limit,Mass ratio to Na
+S14,Cl35,H14,n.a.,n.a.,Mass ratio to Na
+S14,K39,I14,<0.22608,Below limit,Mass ratio to Na
+S14,Ca43,J14,<0.8466,Below limit,Mass ratio to Na
+S14,Fe57,K14,0.303968165252455,Numeric,Mass ratio to Na
+S14,Br79,L14,n.a.,n.a.,Mass ratio to Na
+S14,Rb85,M14,<0.0015261,Below limit,Mass ratio to Na
+S14,Sr88,N14,0.00167051159491315,Numeric,Mass ratio to Na
+S14,Ba137,O14,n.a.,n.a.,Mass ratio to Na
+S15,Li7,D15,n.a.,n.a.,Mass ratio to Na
+S15,B11,E15,n.a.,n.a.,Mass ratio to Na
+S15,Na23,F15,1,Numeric,Mass ratio to Na
+S15,Mg25,G15,<0.0073995,Below limit,Mass ratio to Na
+S15,Cl35,H15,n.a.,n.a.,Mass ratio to Na
+S15,K39,I15,0.175596182794249,Numeric,Mass ratio to Na
+S15,Ca43,J15,<0.62942,Below limit,Mass ratio to Na
+S15,Fe57,K15,0.224748570638685,Numeric,Mass ratio to Na
+S15,Br79,L15,n.a.,n.a.,Mass ratio to Na
+S15,Rb85,M15,<0.0011222,Below limit,Mass ratio to Na
+S15,Sr88,N15,0.000946952882348592,Numeric,Mass ratio to Na
+S15,Ba137,O15,n.a.,n.a.,Mass ratio to Na
+S16,Li7,D16,n.a.,n.a.,Mass ratio to Na
+S16,B11,E16,n.a.,n.a.,Mass ratio to Na
+S16,Na23,F16,1,Numeric,Mass ratio to Na
+S16,Mg25,G16,<0.0068288,Below limit,Mass ratio to Na
+S16,Cl35,H16,n.a.,n.a.,Mass ratio to Na
+S16,K39,I16,<0.18229,Below limit,Mass ratio to Na
+S16,Ca43,J16,<0.67328,Below limit,Mass ratio to Na
+S16,Fe57,K16,0.233139426367868,Numeric,Mass ratio to Na
+S16,Br79,L16,n.a.,n.a.,Mass ratio to Na
+S16,Rb85,M16,<0.0011903,Below limit,Mass ratio to Na
+S16,Sr88,N16,0.000656535726874496,Numeric,Mass ratio to Na
+S16,Ba137,O16,n.a.,n.a.,Mass ratio to Na
+S17,Li7,D17,n.a.,n.a.,Mass ratio to Na
+S17,B11,E17,n.a.,n.a.,Mass ratio to Na
+S17,Na23,F17,1,Numeric,Mass ratio to Na
+S17,Mg25,G17,<0.004555,Below limit,Mass ratio to Na
+S17,Cl35,H17,n.a.,n.a.,Mass ratio to Na
+S17,K39,I17,<0.099145,Below limit,Mass ratio to Na
+S17,Ca43,J17,<0.34863,Below limit,Mass ratio to Na
+S17,Fe57,K17,<0.087398,Below limit,Mass ratio to Na
+S17,Br79,L17,n.a.,n.a.,Mass ratio to Na
+S17,Rb85,M17,<0.00066267,Below limit,Mass ratio to Na
+S17,Sr88,N17,0.000413033445603662,Numeric,Mass ratio to Na
+S17,Ba137,O17,n.a.,n.a.,Mass ratio to Na
+S18,Li7,D18,n.a.,n.a.,Mass ratio to Na
+S18,B11,E18,n.a.,n.a.,Mass ratio to Na
+S18,Na23,F18,1,Numeric,Mass ratio to Na
+S18,Mg25,G18,<0.0047244,Below limit,Mass ratio to Na
+S18,Cl35,H18,n.a.,n.a.,Mass ratio to Na
+S18,K39,I18,<0.097559,Below limit,Mass ratio to Na
+S18,Ca43,J18,0.687573593771811,Numeric,Mass ratio to Na
+S18,Fe57,K18,<0.086328,Below limit,Mass ratio to Na
+S18,Br79,L18,n.a.,n.a.,Mass ratio to Na
+S18,Rb85,M18,<0.00067318,Below limit,Mass ratio to Na
+S18,Sr88,N18,0.000522455594265968,Numeric,Mass ratio to Na
+S18,Ba137,O18,n.a.,n.a.,Mass ratio to Na
+S19,Li7,D19,n.a.,n.a.,Mass ratio to Na
+S19,B11,E19,n.a.,n.a.,Mass ratio to Na
+S19,Na23,F19,1,Numeric,Mass ratio to Na
+S19,Mg25,G19,<0.0011516,Below limit,Mass ratio to Na
+S19,Cl35,H19,n.a.,n.a.,Mass ratio to Na
+S19,K39,I19,<0.030626,Below limit,Mass ratio to Na
+S19,Ca43,J19,0.314026781965308,Numeric,Mass ratio to Na
+S19,Fe57,K19,<0.026312,Below limit,Mass ratio to Na
+S19,Br79,L19,n.a.,n.a.,Mass ratio to Na
+S19,Rb85,M19,<0.00019304,Below limit,Mass ratio to Na
+S19,Sr88,N19,0.0013031086204264,Numeric,Mass ratio to Na
+S19,Ba137,O19,n.a.,n.a.,Mass ratio to Na
+S20,Li7,D20,n.a.,n.a.,Mass ratio to Na
+S20,B11,E20,n.a.,n.a.,Mass ratio to Na
+S20,Na23,F20,1,Numeric,Mass ratio to Na
+S20,Mg25,G20,<0.0024412,Below limit,Mass ratio to Na
+S20,Cl35,H20,n.a.,n.a.,Mass ratio to Na
+S20,K39,I20,0.159750286341107,Numeric,Mass ratio to Na
+S20,Ca43,J20,<0.38809,Below limit,Mass ratio to Na
+S20,Fe57,K20,0.166922438490738,Numeric,Mass ratio to Na
+S20,Br79,L20,n.a.,n.a.,Mass ratio to Na
+S20,Rb85,M20,<0.00062791,Below limit,Mass ratio to Na
+S20,Sr88,N20,0.00126075881315823,Numeric,Mass ratio to Na
+S20,Ba137,O20,n.a.,n.a.,Mass ratio to Na
+S21,Li7,D21,n.a.,n.a.,Mass ratio to Na
+S21,B11,E21,n.a.,n.a.,Mass ratio to Na
+S21,Na23,F21,1,Numeric,Mass ratio to Na
+S21,Mg25,G21,<0.0014389,Below limit,Mass ratio to Na
+S21,Cl35,H21,n.a.,n.a.,Mass ratio to Na
+S21,K39,I21,0.646624174651852,Numeric,Mass ratio to Na
+S21,Ca43,J21,0.639750256164593,Numeric,Mass ratio to Na
+S21,Fe57,K21,<0.07163,Below limit,Mass ratio to Na
+S21,Br79,L21,n.a.,n.a.,Mass ratio to Na
+S21,Rb85,M21,<0.00044739,Below limit,Mass ratio to Na
+S21,Sr88,N21,0.00135879200104306,Numeric,Mass ratio to Na
+S21,Ba137,O21,n.a.,n.a.,Mass ratio to Na
+S22,Li7,D22,n.a.,n.a.,Mass ratio to Na
+S22,B11,E22,n.a.,n.a.,Mass ratio to Na
+S22,Na23,F22,1,Numeric,Mass ratio to Na
+S22,Mg25,G22,0.00941046040086946,Numeric,Mass ratio to Na
+S22,Cl35,H22,n.a.,n.a.,Mass ratio to Na
+S22,K39,I22,0.258169309260512,Numeric,Mass ratio to Na
+S22,Ca43,J22,<0.34591,Below limit,Mass ratio to Na
+S22,Fe57,K22,0.298570002367933,Numeric,Mass ratio to Na
+S22,Br79,L22,n.a.,n.a.,Mass ratio to Na
+S22,Rb85,M22,<0.00056358,Below limit,Mass ratio to Na
+S22,Sr88,N22,0.000959937588870333,Numeric,Mass ratio to Na
+S22,Ba137,O22,n.a.,n.a.,Mass ratio to Na
+S23,Li7,D23,n.a.,n.a.,Mass ratio to Na
+S23,B11,E23,n.a.,n.a.,Mass ratio to Na
+S23,Na23,F23,1,Numeric,Mass ratio to Na
+S23,Mg25,G23,0.00315775521566399,Numeric,Mass ratio to Na
+S23,Cl35,H23,n.a.,n.a.,Mass ratio to Na
+S23,K39,I23,DEL_1.14787363252007,DEL flag,Mass ratio to Na
+S23,Ca43,J23,0.0810383508075323,Numeric,Mass ratio to Na
+S23,Fe57,K23,0.0257751284443984,Numeric,Mass ratio to Na
+S23,Br79,L23,n.a.,n.a.,Mass ratio to Na
+S23,Rb85,M23,<0.00013062,Below limit,Mass ratio to Na
+S23,Sr88,N23,0.000768920207689313,Numeric,Mass ratio to Na
+S23,Ba137,O23,n.a.,n.a.,Mass ratio to Na
+S24,Li7,D24,n.a.,n.a.,Mass ratio to Na
+S24,B11,E24,n.a.,n.a.,Mass ratio to Na
+S24,Na23,F24,1,Numeric,Mass ratio to Na
+S24,Mg25,G24,<0.0011043,Below limit,Mass ratio to Na
+S24,Cl35,H24,n.a.,n.a.,Mass ratio to Na
+S24,K39,I24,<0.031909,Below limit,Mass ratio to Na
+S24,Ca43,J24,0.114845076477254,Numeric,Mass ratio to Na
+S24,Fe57,K24,0.132243317705665,Numeric,Mass ratio to Na
+S24,Br79,L24,n.a.,n.a.,Mass ratio to Na
+S24,Rb85,M24,0.000209177268171439,Numeric,Mass ratio to Na
+S24,Sr88,N24,0.00123678821884824,Numeric,Mass ratio to Na
+S24,Ba137,O24,n.a.,n.a.,Mass ratio to Na
+S25,Li7,D25,n.a.,n.a.,Mass ratio to Na
+S25,B11,E25,n.a.,n.a.,Mass ratio to Na
+S25,Na23,F25,1,Numeric,Mass ratio to Na
+S25,Mg25,G25,<0.0047848,Below limit,Mass ratio to Na
+S25,Cl35,H25,n.a.,n.a.,Mass ratio to Na
+S25,K39,I25,<0.11936,Below limit,Mass ratio to Na
+S25,Ca43,J25,<0.42406,Below limit,Mass ratio to Na
+S25,Fe57,K25,<0.10936,Below limit,Mass ratio to Na
+S25,Br79,L25,n.a.,n.a.,Mass ratio to Na
+S25,Rb85,M25,<0.00071394,Below limit,Mass ratio to Na
+S25,Sr88,N25,0.00146463708129953,Numeric,Mass ratio to Na
+S25,Ba137,O25,n.a.,n.a.,Mass ratio to Na
+S29,Li7,D29,,Blank,Mass ratio to Na
+S29,B11,E29,DEL_0.00946953002719559,DEL flag,Mass ratio to Na
+S29,Na23,F29,1,Numeric,Mass ratio to Na
+S29,Mg25,G29,DEL_0.045332659928018,DEL flag,Mass ratio to Na
+S29,Cl35,H29,<0.88681,Below limit,Mass ratio to Na
+S29,K39,I29,DEL_0.6030667323097,DEL flag,Mass ratio to Na
+S29,Ca43,J29,<1.0195,Below limit,Mass ratio to Na
+S29,Fe57,K29,0.118535943175023,Numeric,Mass ratio to Na
+S29,Br79,L29,DEL_0.0868648258424201,DEL flag,Mass ratio to Na
+S29,Rb85,M29,<0.0024315,Below limit,Mass ratio to Na
+S29,Sr88,N29,<0.00021678,Below limit,Mass ratio to Na
+S29,Ba137,O29,<0.0019413,Below limit,Mass ratio to Na
+S30,Li7,D30,0.000252296067539728,Numeric,Mass ratio to Na
+S30,B11,E30,0.00191223979299242,Numeric,Mass ratio to Na
+S30,Na23,F30,1,Numeric,Mass ratio to Na
+S30,Mg25,G30,DEL_0.0292152901144098,DEL flag,Mass ratio to Na
+S30,Cl35,H30,1.18502812704042,Numeric,Mass ratio to Na
+S30,K39,I30,,Blank,Mass ratio to Na
+S30,Ca43,J30,<0.20418,Below limit,Mass ratio to Na
+S30,Fe57,K30,0.0390509065592427,Numeric,Mass ratio to Na
+S30,Br79,L30,<0.01278,Below limit,Mass ratio to Na
+S30,Rb85,M30,0.00113456696663923,Numeric,Mass ratio to Na
+S30,Sr88,N30,0.00119986517575803,Numeric,Mass ratio to Na
+S30,Ba137,O30,0.000651258977650708,Numeric,Mass ratio to Na
+S31,Li7,D31,0.00019974396910951,Numeric,Mass ratio to Na
+S31,B11,E31,0.00114165696981758,Numeric,Mass ratio to Na
+S31,Na23,F31,1,Numeric,Mass ratio to Na
+S31,Mg25,G31,<0.0035194,Below limit,Mass ratio to Na
+S31,Cl35,H31,2.47359518083723,Numeric,Mass ratio to Na
+S31,K39,I31,0.0770448444405232,Numeric,Mass ratio to Na
+S31,Ca43,J31,<0.19093,Below limit,Mass ratio to Na
+S31,Fe57,K31,<0.015385,Below limit,Mass ratio to Na
+S31,Br79,L31,0.0130812852742497,Numeric,Mass ratio to Na
+S31,Rb85,M31,0.000474555274625043,Numeric,Mass ratio to Na
+S31,Sr88,N31,0.000522201050986741,Numeric,Mass ratio to Na
+S31,Ba137,O31,0.000652353886226543,Numeric,Mass ratio to Na
+S32,Li7,D32,<0.00045935,Below limit,Mass ratio to Na
+S32,B11,E32,<0.0010793,Below limit,Mass ratio to Na
+S32,Na23,F32,1,Numeric,Mass ratio to Na
+S32,Mg25,G32,<0.0086727,Below limit,Mass ratio to Na
+S32,Cl35,H32,1.96828587673771,Numeric,Mass ratio to Na
+S32,K39,I32,0.139135878696864,Numeric,Mass ratio to Na
+S32,Ca43,J32,<0.46972,Below limit,Mass ratio to Na
+S32,Fe57,K32,<0.038234,Below limit,Mass ratio to Na
+S32,Br79,L32,<0.029388,Below limit,Mass ratio to Na
+S32,Rb85,M32,<0.0011148,Below limit,Mass ratio to Na
+S32,Sr88,N32,0.000355742241457618,Numeric,Mass ratio to Na
+S32,Ba137,O32,0.000935177724010425,Numeric,Mass ratio to Na
+S33,Li7,D33,<0.0002779,Below limit,Mass ratio to Na
+S33,B11,E33,0.00127215945458046,Numeric,Mass ratio to Na
+S33,Na23,F33,1,Numeric,Mass ratio to Na
+S33,Mg25,G33,<0.0052459,Below limit,Mass ratio to Na
+S33,Cl35,H33,2.19577865640122,Numeric,Mass ratio to Na
+S33,K39,I33,0.169772674688073,Numeric,Mass ratio to Na
+S33,Ca43,J33,<0.28506,Below limit,Mass ratio to Na
+S33,Fe57,K33,<0.023138,Below limit,Mass ratio to Na
+S33,Br79,L33,0.0261341440048411,Numeric,Mass ratio to Na
+S33,Rb85,M33,<0.00067492,Below limit,Mass ratio to Na
+S33,Sr88,N33,0.000412938401900809,Numeric,Mass ratio to Na
+S33,Ba137,O33,<0.00047448,Below limit,Mass ratio to Na
+S34,Li7,D34,<0.00011099,Below limit,Mass ratio to Na
+S34,B11,E34,0.00131169285296086,Numeric,Mass ratio to Na
+S34,Na23,F34,1,Numeric,Mass ratio to Na
+S34,Mg25,G34,0.0027903768558827,Numeric,Mass ratio to Na
+S34,Cl35,H34,1.68273774431237,Numeric,Mass ratio to Na
+S34,K39,I34,0.142709064513326,Numeric,Mass ratio to Na
+S34,Ca43,J34,<0.11261,Below limit,Mass ratio to Na
+S34,Fe57,K34,0.0189921415468505,Numeric,Mass ratio to Na
+S34,Br79,L34,0.00872530042817109,Numeric,Mass ratio to Na
+S34,Rb85,M34,<0.00028355,Below limit,Mass ratio to Na
+S34,Sr88,N34,0.000380026528862681,Numeric,Mass ratio to Na
+S34,Ba137,O34,0.000506946347522525,Numeric,Mass ratio to Na
+S35,Li7,D35,<0.00011061,Below limit,Mass ratio to Na
+S35,B11,E35,0.00105568706803008,Numeric,Mass ratio to Na
+S35,Na23,F35,1,Numeric,Mass ratio to Na
+S35,Mg25,G35,<0.0020809,Below limit,Mass ratio to Na
+S35,Cl35,H35,1.77662130020423,Numeric,Mass ratio to Na
+S35,K39,I35,0.0972111105640077,Numeric,Mass ratio to Na
+S35,Ca43,J35,<0.11131,Below limit,Mass ratio to Na
+S35,Fe57,K35,0.0187325443029351,Numeric,Mass ratio to Na
+S35,Br79,L35,0.00766991761602402,Numeric,Mass ratio to Na
+S35,Rb85,M35,<0.00028106,Below limit,Mass ratio to Na
+S35,Sr88,N35,0.000400681401477076,Numeric,Mass ratio to Na
+S35,Ba137,O35,0.000584427502747231,Numeric,Mass ratio to Na
+S36,Li7,D36,0.000268338019708549,Numeric,Mass ratio to Na
+S36,B11,E36,0.000419215972397641,Numeric,Mass ratio to Na
+S36,Na23,F36,1,Numeric,Mass ratio to Na
+S36,Mg25,G36,0.00189503010320807,Numeric,Mass ratio to Na
+S36,Cl35,H36,1.90616112183211,Numeric,Mass ratio to Na
+S36,K39,I36,0.254270570521965,Numeric,Mass ratio to Na
+S36,Ca43,J36,0.125775376221118,Numeric,Mass ratio to Na
+S36,Fe57,K36,0.0357355804297751,Numeric,Mass ratio to Na
+S36,Br79,L36,0.00235722977337057,Numeric,Mass ratio to Na
+S36,Rb85,M36,0.000828063481757466,Numeric,Mass ratio to Na
+S36,Sr88,N36,0.00110252959802348,Numeric,Mass ratio to Na
+S36,Ba137,O36,0.000949348008742495,Numeric,Mass ratio to Na
+S37,Li7,D37,,Blank,Mass ratio to Na
+S37,B11,E37,,Blank,Mass ratio to Na
+S37,Na23,F37,,Blank,Mass ratio to Na
+S37,Mg25,G37,,Blank,Mass ratio to Na
+S37,Cl35,H37,,Blank,Mass ratio to Na
+S37,K39,I37,,Blank,Mass ratio to Na
+S37,Ca43,J37,,Blank,Mass ratio to Na
+S37,Fe57,K37,,Blank,Mass ratio to Na
+S37,Br79,L37,,Blank,Mass ratio to Na
+S37,Rb85,M37,,Blank,Mass ratio to Na
+S37,Sr88,N37,,Blank,Mass ratio to Na
+S37,Ba137,O37,,Blank,Mass ratio to Na
+S38,Li7,D38,<0.001848,Below limit,Mass ratio to Na
+S38,B11,E38,<0.0045029,Below limit,Mass ratio to Na
+S38,Na23,F38,1,Numeric,Mass ratio to Na
+S38,Mg25,G38,<0.034767,Below limit,Mass ratio to Na
+S38,Cl35,H38,,Blank,Mass ratio to Na
+S38,K39,I38,0.230723765533143,Numeric,Mass ratio to Na
+S38,Ca43,J38,<1.8186,Below limit,Mass ratio to Na
+S38,Fe57,K38,<0.14813,Below limit,Mass ratio to Na
+S38,Br79,L38,<0.11353,Below limit,Mass ratio to Na
+S38,Rb85,M38,<0.0046862,Below limit,Mass ratio to Na
+S38,Sr88,N38,0.00104161829881164,Numeric,Mass ratio to Na
+S38,Ba137,O38,<0.003822,Below limit,Mass ratio to Na
+S39,Li7,D39,<0.00065825,Below limit,Mass ratio to Na
+S39,B11,E39,<0.0015873,Below limit,Mass ratio to Na
+S39,Na23,F39,1,Numeric,Mass ratio to Na
+S39,Mg25,G39,<0.012251,Below limit,Mass ratio to Na
+S39,Cl35,H39,DEL_3.85052234835471,DEL flag,Mass ratio to Na
+S39,K39,I39,0.244301624018664,Numeric,Mass ratio to Na
+S39,Ca43,J39,<0.64047,Below limit,Mass ratio to Na
+S39,Fe57,K39,<0.05195,Below limit,Mass ratio to Na
+S39,Br79,L39,<0.040127,Below limit,Mass ratio to Na
+S39,Rb85,M39,<0.0016556,Below limit,Mass ratio to Na
+S39,Sr88,N39,0.000303544855708736,Numeric,Mass ratio to Na
+S39,Ba137,O39,<0.0013824,Below limit,Mass ratio to Na
+S43,Li7,D43,<0.00010545,Below limit,Mass ratio to Na
+S43,B11,E43,0.000808397479595322,Numeric,Mass ratio to Na
+S43,Na23,F43,1,Numeric,Mass ratio to Na
+S43,Mg25,G43,<0.0020326,Below limit,Mass ratio to Na
+S43,Cl35,H43,3.39758173758697,Numeric,Mass ratio to Na
+S43,K39,I43,0.320767378179035,Numeric,Mass ratio to Na
+S43,Ca43,J43,<0.1084,Below limit,Mass ratio to Na
+S43,Fe57,K43,0.533469925990158,Numeric,Mass ratio to Na
+S43,Br79,L43,0.0332028013706058,Numeric,Mass ratio to Na
+S43,Rb85,M43,0.000908804211095139,Numeric,Mass ratio to Na
+S43,Sr88,N43,0.000557447059995359,Numeric,Mass ratio to Na
+S43,Ba137,O43,DEL_0.00435321778342869,DEL flag,Mass ratio to Na
+S44,Li7,D44,<0.00016928,Below limit,Mass ratio to Na
+S44,B11,E44,0.00103960872601319,Numeric,Mass ratio to Na
+S44,Na23,F44,1,Numeric,Mass ratio to Na
+S44,Mg25,G44,<0.0032633,Below limit,Mass ratio to Na
+S44,Cl35,H44,2.45274478892491,Numeric,Mass ratio to Na
+S44,K39,I44,0.165735619782753,Numeric,Mass ratio to Na
+S44,Ca43,J44,<0.17376,Below limit,Mass ratio to Na
+S44,Fe57,K44,0.213587335036647,Numeric,Mass ratio to Na
+S44,Br79,L44,0.0305866325666406,Numeric,Mass ratio to Na
+S44,Rb85,M44,<0.00045573,Below limit,Mass ratio to Na
+S44,Sr88,N44,0.000580746337589835,Numeric,Mass ratio to Na
+S44,Ba137,O44,<0.00027724,Below limit,Mass ratio to Na
+S45,Li7,D45,<0.00019247,Below limit,Mass ratio to Na
+S45,B11,E45,0.0011573428874416,Numeric,Mass ratio to Na
+S45,Na23,F45,1,Numeric,Mass ratio to Na
+S45,Mg25,G45,<0.0036675,Below limit,Mass ratio to Na
+S45,Cl35,H45,2.1264557423652,Numeric,Mass ratio to Na
+S45,K39,I45,0.227211129227796,Numeric,Mass ratio to Na
+S45,Ca43,J45,<0.19463,Below limit,Mass ratio to Na
+S45,Fe57,K45,<0.01546,Below limit,Mass ratio to Na
+S45,Br79,L45,<0.021324,Below limit,Mass ratio to Na
+S45,Rb85,M45,<0.00051281,Below limit,Mass ratio to Na
+S45,Sr88,N45,0.00124317078709766,Numeric,Mass ratio to Na
+S45,Ba137,O45,0.00189726696236122,Numeric,Mass ratio to Na
+E12,Li7,C12,n.a.,n.a.,Mass ratio to Na
+E12,B11,D12,n.a.,n.a.,Mass ratio to Na
+E12,Na23,E12,1,Numeric,Mass ratio to Na
+E12,Mg25,F12,<0.0024192,Below limit,Mass ratio to Na
+E12,Cl35,G12,1.54591330111031,Numeric,Mass ratio to Na
+E12,K39,H12,n.a.,n.a.,Mass ratio to Na
+E12,Ca43,I12,0.250233739921657,Numeric,Mass ratio to Na
+E12,Fe57,J12,<0.026069,Below limit,Mass ratio to Na
+E12,Br79,K12,<0.023045,Below limit,Mass ratio to Na
+E12,Rb85,L12,<0.00015922,Below limit,Mass ratio to Na
+E12,Sr88,M12,0.00141574234666912,Numeric,Mass ratio to Na
+E12,Ba137,N12,n.a.,n.a.,Mass ratio to Na
+E13,Li7,C13,n.a.,n.a.,Mass ratio to Na
+E13,B11,D13,n.a.,n.a.,Mass ratio to Na
+E13,Na23,E13,1,Numeric,Mass ratio to Na
+E13,Mg25,F13,0.00269123770651043,Numeric,Mass ratio to Na
+E13,Cl35,G13,1.3596242631135,Numeric,Mass ratio to Na
+E13,K39,H13,n.a.,n.a.,Mass ratio to Na
+E13,Ca43,I13,0.225591078911635,Numeric,Mass ratio to Na
+E13,Fe57,J13,<0.023728,Below limit,Mass ratio to Na
+E13,Br79,K13,<0.018993,Below limit,Mass ratio to Na
+E13,Rb85,L13,<0.00014023,Below limit,Mass ratio to Na
+E13,Sr88,M13,0.00101491512674781,Numeric,Mass ratio to Na
+E13,Ba137,N13,n.a.,n.a.,Mass ratio to Na
+E14,Li7,C14,n.a.,n.a.,Mass ratio to Na
+E14,B11,D14,n.a.,n.a.,Mass ratio to Na
+E14,Na23,E14,1,Numeric,Mass ratio to Na
+E14,Mg25,F14,<0.0051841,Below limit,Mass ratio to Na
+E14,Cl35,G14,2.07313003774174,Numeric,Mass ratio to Na
+E14,K39,H14,n.a.,n.a.,Mass ratio to Na
+E14,Ca43,I14,<0.44383,Below limit,Mass ratio to Na
+E14,Fe57,J14,<0.052662,Below limit,Mass ratio to Na
+E14,Br79,K14,DEL_0.0411681478499689,DEL flag,Mass ratio to Na
+E14,Rb85,L14,<0.00031949,Below limit,Mass ratio to Na
+E14,Sr88,M14,0.00106318761348742,Numeric,Mass ratio to Na
+E14,Ba137,N14,n.a.,n.a.,Mass ratio to Na
+E15,Li7,C15,n.a.,n.a.,Mass ratio to Na
+E15,B11,D15,n.a.,n.a.,Mass ratio to Na
+E15,Na23,E15,1,Numeric,Mass ratio to Na
+E15,Mg25,F15,<0.0043858,Below limit,Mass ratio to Na
+E15,Cl35,G15,<0.67264,Below limit,Mass ratio to Na
+E15,K39,H15,n.a.,n.a.,Mass ratio to Na
+E15,Ca43,I15,0.382656260045927,Numeric,Mass ratio to Na
+E15,Fe57,J15,<0.045716,Below limit,Mass ratio to Na
+E15,Br79,K15,<0.036472,Below limit,Mass ratio to Na
+E15,Rb85,L15,<0.00023784,Below limit,Mass ratio to Na
+E15,Sr88,M15,0.00136814604583539,Numeric,Mass ratio to Na
+E15,Ba137,N15,n.a.,n.a.,Mass ratio to Na
+E16,Li7,C16,n.a.,n.a.,Mass ratio to Na
+E16,B11,D16,n.a.,n.a.,Mass ratio to Na
+E16,Na23,E16,1,Numeric,Mass ratio to Na
+E16,Mg25,F16,<0.0056618,Below limit,Mass ratio to Na
+E16,Cl35,G16,1.76249085868515,Numeric,Mass ratio to Na
+E16,K39,H16,n.a.,n.a.,Mass ratio to Na
+E16,Ca43,I16,<0.46412,Below limit,Mass ratio to Na
+E16,Fe57,J16,<0.059146,Below limit,Mass ratio to Na
+E16,Br79,K16,<0.042979,Below limit,Mass ratio to Na
+E16,Rb85,L16,<0.00030439,Below limit,Mass ratio to Na
+E16,Sr88,M16,0.00168149720520054,Numeric,Mass ratio to Na
+E16,Ba137,N16,n.a.,n.a.,Mass ratio to Na
+E17,Li7,C17,n.a.,n.a.,Mass ratio to Na
+E17,B11,D17,n.a.,n.a.,Mass ratio to Na
+E17,Na23,E17,1,Numeric,Mass ratio to Na
+E17,Mg25,F17,<0.010903,Below limit,Mass ratio to Na
+E17,Cl35,G17,1.71023359672131,Numeric,Mass ratio to Na
+E17,K39,H17,n.a.,n.a.,Mass ratio to Na
+E17,Ca43,I17,<0.8583,Below limit,Mass ratio to Na
+E17,Fe57,J17,<0.10819,Below limit,Mass ratio to Na
+E17,Br79,K17,<0.086795,Below limit,Mass ratio to Na
+E17,Rb85,L17,<0.00055935,Below limit,Mass ratio to Na
+E17,Sr88,M17,0.0015289067268249,Numeric,Mass ratio to Na
+E17,Ba137,N17,n.a.,n.a.,Mass ratio to Na
+E18,Li7,C18,n.a.,n.a.,Mass ratio to Na
+E18,B11,D18,n.a.,n.a.,Mass ratio to Na
+E18,Na23,E18,1,Numeric,Mass ratio to Na
+E18,Mg25,F18,<0.0011559,Below limit,Mass ratio to Na
+E18,Cl35,G18,1.79320199648781,Numeric,Mass ratio to Na
+E18,K39,H18,n.a.,n.a.,Mass ratio to Na
+E18,Ca43,I18,0.355858055053862,Numeric,Mass ratio to Na
+E18,Fe57,J18,<0.0091926,Below limit,Mass ratio to Na
+E18,Br79,K18,<0.011548,Below limit,Mass ratio to Na
+E18,Rb85,L18,8.44524763473949e-05,Numeric,Mass ratio to Na
+E18,Sr88,M18,0.00139808556359331,Numeric,Mass ratio to Na
+E18,Ba137,N18,n.a.,n.a.,Mass ratio to Na
+E19,Li7,C19,n.a.,n.a.,Mass ratio to Na
+E19,B11,D19,n.a.,n.a.,Mass ratio to Na
+E19,Na23,E19,1,Numeric,Mass ratio to Na
+E19,Mg25,F19,<0.0044007,Below limit,Mass ratio to Na
+E19,Cl35,G19,1.99482542610053,Numeric,Mass ratio to Na
+E19,K39,H19,n.a.,n.a.,Mass ratio to Na
+E19,Ca43,I19,<0.32524,Below limit,Mass ratio to Na
+E19,Fe57,J19,<0.041162,Below limit,Mass ratio to Na
+E19,Br79,K19,<0.024023,Below limit,Mass ratio to Na
+E19,Rb85,L19,<0.00025261,Below limit,Mass ratio to Na
+E19,Sr88,M19,0.00115922921868263,Numeric,Mass ratio to Na
+E19,Ba137,N19,n.a.,n.a.,Mass ratio to Na
+E20,Li7,C20,n.a.,n.a.,Mass ratio to Na
+E20,B11,D20,n.a.,n.a.,Mass ratio to Na
+E20,Na23,E20,1,Numeric,Mass ratio to Na
+E20,Mg25,F20,<0.0011429,Below limit,Mass ratio to Na
+E20,Cl35,G20,0.945210178503224,Numeric,Mass ratio to Na
+E20,K39,H20,n.a.,n.a.,Mass ratio to Na
+E20,Ca43,I20,0.223272387512723,Numeric,Mass ratio to Na
+E20,Fe57,J20,<0.011857,Below limit,Mass ratio to Na
+E20,Br79,K20,<0.0098388,Below limit,Mass ratio to Na
+E20,Rb85,L20,<6.2821e-05,Below limit,Mass ratio to Na
+E20,Sr88,M20,6.46732829646833e-05,Numeric,Mass ratio to Na
+E20,Ba137,N20,n.a.,n.a.,Mass ratio to Na
+E21,Li7,C21,n.a.,n.a.,Mass ratio to Na
+E21,B11,D21,n.a.,n.a.,Mass ratio to Na
+E21,Na23,E21,1,Numeric,Mass ratio to Na
+E21,Mg25,F21,<0.0017471,Below limit,Mass ratio to Na
+E21,Cl35,G21,1.2398363267302,Numeric,Mass ratio to Na
+E21,K39,H21,n.a.,n.a.,Mass ratio to Na
+E21,Ca43,I21,0.188517764286564,Numeric,Mass ratio to Na
+E21,Fe57,J21,<0.01921,Below limit,Mass ratio to Na
+E21,Br79,K21,<0.015801,Below limit,Mass ratio to Na
+E21,Rb85,L21,<0.00010296,Below limit,Mass ratio to Na
+E21,Sr88,M21,0.000219367957203817,Numeric,Mass ratio to Na
+E21,Ba137,N21,n.a.,n.a.,Mass ratio to Na
+E22,Li7,C22,n.a.,n.a.,Mass ratio to Na
+E22,B11,D22,n.a.,n.a.,Mass ratio to Na
+E22,Na23,E22,1,Numeric,Mass ratio to Na
+E22,Mg25,F22,<0.0033217,Below limit,Mass ratio to Na
+E22,Cl35,G22,2.40725747462815,Numeric,Mass ratio to Na
+E22,K39,H22,n.a.,n.a.,Mass ratio to Na
+E22,Ca43,I22,<0.20337,Below limit,Mass ratio to Na
+E22,Fe57,J22,<0.028362,Below limit,Mass ratio to Na
+E22,Br79,K22,<0.017121,Below limit,Mass ratio to Na
+E22,Rb85,L22,<0.00016833,Below limit,Mass ratio to Na
+E22,Sr88,M22,0.000131517558807336,Numeric,Mass ratio to Na
+E22,Ba137,N22,n.a.,n.a.,Mass ratio to Na
+E23,Li7,C23,n.a.,n.a.,Mass ratio to Na
+E23,B11,D23,n.a.,n.a.,Mass ratio to Na
+E23,Na23,E23,1,Numeric,Mass ratio to Na
+E23,Mg25,F23,<0.00036739,Below limit,Mass ratio to Na
+E23,Cl35,G23,1.54228171589472,Numeric,Mass ratio to Na
+E23,K39,H23,n.a.,n.a.,Mass ratio to Na
+E23,Ca43,I23,0.107922579685225,Numeric,Mass ratio to Na
+E23,Fe57,J23,<0.0045278,Below limit,Mass ratio to Na
+E23,Br79,K23,0.00735432067995068,Numeric,Mass ratio to Na
+E23,Rb85,L23,4.09752100827823e-05,Numeric,Mass ratio to Na
+E23,Sr88,M23,0.000405732539845123,Numeric,Mass ratio to Na
+E23,Ba137,N23,n.a.,n.a.,Mass ratio to Na
+E24,Li7,C24,n.a.,n.a.,Mass ratio to Na
+E24,B11,D24,n.a.,n.a.,Mass ratio to Na
+E24,Na23,E24,1,Numeric,Mass ratio to Na
+E24,Mg25,F24,<0.0019828,Below limit,Mass ratio to Na
+E24,Cl35,G24,1.16169423670937,Numeric,Mass ratio to Na
+E24,K39,H24,n.a.,n.a.,Mass ratio to Na
+E24,Ca43,I24,0.235151513193223,Numeric,Mass ratio to Na
+E24,Fe57,J24,<0.017373,Below limit,Mass ratio to Na
+E24,Br79,K24,0.0161181725623064,Numeric,Mass ratio to Na
+E24,Rb85,L24,<0.00010901,Below limit,Mass ratio to Na
+E24,Sr88,M24,0.000676543882697099,Numeric,Mass ratio to Na
+E24,Ba137,N24,n.a.,n.a.,Mass ratio to Na
+E25,Li7,C25,n.a.,n.a.,Mass ratio to Na
+E25,B11,D25,n.a.,n.a.,Mass ratio to Na
+E25,Na23,E25,1,Numeric,Mass ratio to Na
+E25,Mg25,F25,<0.003957,Below limit,Mass ratio to Na
+E25,Cl35,G25,1.79234080105951,Numeric,Mass ratio to Na
+E25,K39,H25,n.a.,n.a.,Mass ratio to Na
+E25,Ca43,I25,<0.22868,Below limit,Mass ratio to Na
+E25,Fe57,J25,<0.030415,Below limit,Mass ratio to Na
+E25,Br79,K25,<0.023552,Below limit,Mass ratio to Na
+E25,Rb85,L25,<0.00020379,Below limit,Mass ratio to Na
+E25,Sr88,M25,0.00116260680910118,Numeric,Mass ratio to Na
+E25,Ba137,N25,n.a.,n.a.,Mass ratio to Na
+E26,Li7,C26,n.a.,n.a.,Mass ratio to Na
+E26,B11,D26,n.a.,n.a.,Mass ratio to Na
+E26,Na23,E26,1,Numeric,Mass ratio to Na
+E26,Mg25,F26,0.0017386053940906,Numeric,Mass ratio to Na
+E26,Cl35,G26,1.32643307868716,Numeric,Mass ratio to Na
+E26,K39,H26,n.a.,n.a.,Mass ratio to Na
+E26,Ca43,I26,0.285371392284727,Numeric,Mass ratio to Na
+E26,Fe57,J26,<0.0068509,Below limit,Mass ratio to Na
+E26,Br79,K26,0.010448147164097,Numeric,Mass ratio to Na
+E26,Rb85,L26,0.000128629449116155,Numeric,Mass ratio to Na
+E26,Sr88,M26,0.00125281837534452,Numeric,Mass ratio to Na
+E26,Ba137,N26,n.a.,n.a.,Mass ratio to Na
+E27,Li7,C27,n.a.,n.a.,Mass ratio to Na
+E27,B11,D27,n.a.,n.a.,Mass ratio to Na
+E27,Na23,E27,1,Numeric,Mass ratio to Na
+E27,Mg25,F27,<0.0034426,Below limit,Mass ratio to Na
+E27,Cl35,G27,2.09122404156746,Numeric,Mass ratio to Na
+E27,K39,H27,n.a.,n.a.,Mass ratio to Na
+E27,Ca43,I27,<0.33329,Below limit,Mass ratio to Na
+E27,Fe57,J27,<0.045379,Below limit,Mass ratio to Na
+E27,Br79,K27,0.0107969883958126,Numeric,Mass ratio to Na
+E27,Rb85,L27,<0.00020632,Below limit,Mass ratio to Na
+E27,Sr88,M27,0.000777099330276117,Numeric,Mass ratio to Na
+E27,Ba137,N27,n.a.,n.a.,Mass ratio to Na
+E28,Li7,C28,n.a.,n.a.,Mass ratio to Na
+E28,B11,D28,n.a.,n.a.,Mass ratio to Na
+E28,Na23,E28,1,Numeric,Mass ratio to Na
+E28,Mg25,F28,0.000843911219693721,Numeric,Mass ratio to Na
+E28,Cl35,G28,1.13786818781576,Numeric,Mass ratio to Na
+E28,K39,H28,n.a.,n.a.,Mass ratio to Na
+E28,Ca43,I28,<0.049353,Below limit,Mass ratio to Na
+E28,Fe57,J28,<0.0062025,Below limit,Mass ratio to Na
+E28,Br79,K28,<0.005637,Below limit,Mass ratio to Na
+E28,Rb85,L28,3.51503755650901e-05,Numeric,Mass ratio to Na
+E28,Sr88,M28,0.000733784858176394,Numeric,Mass ratio to Na
+E28,Ba137,N28,n.a.,n.a.,Mass ratio to Na
+E30,Li7,C30,<8.7689e-05,Below limit,Mass ratio to Na
+E30,B11,D30,0.000503852848278795,Numeric,Mass ratio to Na
+E30,Na23,E30,1,Numeric,Mass ratio to Na
+E30,Mg25,F30,<0.0016776,Below limit,Mass ratio to Na
+E30,Cl35,G30,2.93403326255748,Numeric,Mass ratio to Na
+E30,K39,H30,0.0741189060560744,Numeric,Mass ratio to Na
+E30,Ca43,I30,0.206560469370277,Numeric,Mass ratio to Na
+E30,Fe57,J30,<0.0076487,Below limit,Mass ratio to Na
+E30,Br79,K30,0.0386690875873954,Numeric,Mass ratio to Na
+E30,Rb85,L30,<0.00016583,Below limit,Mass ratio to Na
+E30,Sr88,M30,0.000635992304311036,Numeric,Mass ratio to Na
+E30,Ba137,N30,0.00042054395706104,Numeric,Mass ratio to Na
+E31,Li7,C31,<0.00015356,Below limit,Mass ratio to Na
+E31,B11,D31,0.00106668540748772,Numeric,Mass ratio to Na
+E31,Na23,E31,1,Numeric,Mass ratio to Na
+E31,Mg25,F31,<0.0029325,Below limit,Mass ratio to Na
+E31,Cl35,G31,1.46966856413689,Numeric,Mass ratio to Na
+E31,K39,H31,0.0419488547523637,Numeric,Mass ratio to Na
+E31,Ca43,I31,<0.15557,Below limit,Mass ratio to Na
+E31,Fe57,J31,<0.013338,Below limit,Mass ratio to Na
+E31,Br79,K31,<0.018356,Below limit,Mass ratio to Na
+E31,Rb85,L31,<0.00029026,Below limit,Mass ratio to Na
+E31,Sr88,M31,0.00155074388883775,Numeric,Mass ratio to Na
+E31,Ba137,N31,DEL_0.00399600691357251,DEL flag,Mass ratio to Na
+E32,Li7,C32,<0.00015839,Below limit,Mass ratio to Na
+E32,B11,D32,0.00050560590358687,Numeric,Mass ratio to Na
+E32,Na23,E32,1,Numeric,Mass ratio to Na
+E32,Mg25,F32,<0.0030002,Below limit,Mass ratio to Na
+E32,Cl35,G32,1.88908702099988,Numeric,Mass ratio to Na
+E32,K39,H32,0.0230747084066315,Numeric,Mass ratio to Na
+E32,Ca43,I32,<0.1572,Below limit,Mass ratio to Na
+E32,Fe57,J32,<0.013746,Below limit,Mass ratio to Na
+E32,Br79,K32,0.021845197961404,Numeric,Mass ratio to Na
+E32,Rb85,L32,<0.00029434,Below limit,Mass ratio to Na
+E32,Sr88,M32,0.000682216688994577,Numeric,Mass ratio to Na
+E32,Ba137,N32,0.000881390603791676,Numeric,Mass ratio to Na
+E33,Li7,C33,<0.000226,Below limit,Mass ratio to Na
+E33,B11,D33,0.00112409743826176,Numeric,Mass ratio to Na
+E33,Na23,E33,1,Numeric,Mass ratio to Na
+E33,Mg25,F33,<0.0042458,Below limit,Mass ratio to Na
+E33,Cl35,G33,2.60329953423629,Numeric,Mass ratio to Na
+E33,K39,H33,0.0556284715314279,Numeric,Mass ratio to Na
+E33,Ca43,I33,0.28741893332752,Numeric,Mass ratio to Na
+E33,Fe57,J33,<0.019326,Below limit,Mass ratio to Na
+E33,Br79,K33,<0.026649,Below limit,Mass ratio to Na
+E33,Rb85,L33,DEL_0.000625149801019121,DEL flag,Mass ratio to Na
+E33,Sr88,M33,0.00131377983541899,Numeric,Mass ratio to Na
+E33,Ba137,N33,<0.0002997,Below limit,Mass ratio to Na
+E35,Li7,C35,0.00565433915562108,Numeric,Mass ratio to Na
+E35,B11,D35,DEL_0.00197,DEL flag,Mass ratio to Na
+E35,Na23,E35,1,Numeric,Mass ratio to Na
+E35,Mg25,F35,<0.0080937,Below limit,Mass ratio to Na
+E35,Cl35,G35,DEL_5.0919,DEL flag,Mass ratio to Na
+E35,K39,H35,0.0615371031244904,Numeric,Mass ratio to Na
+E35,Ca43,I35,<0.4318,Below limit,Mass ratio to Na
+E35,Fe57,J35,<0.035921,Below limit,Mass ratio to Na
+E35,Br79,K35,DEL_0.13176,DEL flag,Mass ratio to Na
+E35,Rb85,L35,<0.00093422,Below limit,Mass ratio to Na
+E35,Sr88,M35,0.00119042525725877,Numeric,Mass ratio to Na
+E35,Ba137,N35,<0.00075624,Below limit,Mass ratio to Na
+E36,Li7,C36,0.00387040396471478,Numeric,Mass ratio to Na
+E36,B11,D36,0.000680521666063684,Numeric,Mass ratio to Na
+E36,Na23,E36,1,Numeric,Mass ratio to Na
+E36,Mg25,F36,0.00305617172685275,Numeric,Mass ratio to Na
+E36,Cl35,G36,0.626114567511825,Numeric,Mass ratio to Na
+E36,K39,H36,0.0349292801411579,Numeric,Mass ratio to Na
+E36,Ca43,I36,<0.092087,Below limit,Mass ratio to Na
+E36,Fe57,J36,<0.0075063,Below limit,Mass ratio to Na
+E36,Br79,K36,<0.01031,Below limit,Mass ratio to Na
+E36,Rb85,L36,<0.00019651,Below limit,Mass ratio to Na
+E36,Sr88,M36,0.000330101256144605,Numeric,Mass ratio to Na
+E36,Ba137,N36,<0.00013139,Below limit,Mass ratio to Na
+E37,Li7,C37,,Blank,Mass ratio to Na
+E37,B11,D37,0.000288331414054071,Numeric,Mass ratio to Na
+E37,Na23,E37,1,Numeric,Mass ratio to Na
+E37,Mg25,F37,DEL_0.0110518526823213,DEL flag,Mass ratio to Na
+E37,Cl35,G37,1.90435673935689,Numeric,Mass ratio to Na
+E37,K39,H37,0.0432474057892305,Numeric,Mass ratio to Na
+E37,Ca43,I37,0.250301697612567,Numeric,Mass ratio to Na
+E37,Fe57,J37,<0.0035318,Below limit,Mass ratio to Na
+E37,Br79,K37,0.0243174424008217,Numeric,Mass ratio to Na
+E37,Rb85,L37,0.00020142288134986,Numeric,Mass ratio to Na
+E37,Sr88,M37,0.00147689987827161,Numeric,Mass ratio to Na
+E37,Ba137,N37,0.000679301540580942,Numeric,Mass ratio to Na
+E38,Li7,C38,<4.3264e-05,Below limit,Mass ratio to Na
+E38,B11,D38,0.00065829599683646,Numeric,Mass ratio to Na
+E38,Na23,E38,1,Numeric,Mass ratio to Na
+E38,Mg25,F38,<0.0008402,Below limit,Mass ratio to Na
+E38,Cl35,G38,2.09615361633878,Numeric,Mass ratio to Na
+E38,K39,H38,0.0469773078876243,Numeric,Mass ratio to Na
+E38,Ca43,I38,0.134072519157544,Numeric,Mass ratio to Na
+E38,Fe57,J38,0.00690824362382982,Numeric,Mass ratio to Na
+E38,Br79,K38,<0.0051001,Below limit,Mass ratio to Na
+E38,Rb85,L38,0.000145010972238517,Numeric,Mass ratio to Na
+E38,Sr88,M38,0.000742619385390205,Numeric,Mass ratio to Na
+E38,Ba137,N38,0.000690112712103464,Numeric,Mass ratio to Na
+E39,Li7,C39,<4.3932e-05,Below limit,Mass ratio to Na
+E39,B11,D39,0.000753406220819918,Numeric,Mass ratio to Na
+E39,Na23,E39,1,Numeric,Mass ratio to Na
+E39,Mg25,F39,<0.00084851,Below limit,Mass ratio to Na
+E39,Cl35,G39,1.83330295129765,Numeric,Mass ratio to Na
+E39,K39,H39,0.0512038678142738,Numeric,Mass ratio to Na
+E39,Ca43,I39,0.300996027530117,Numeric,Mass ratio to Na
+E39,Fe57,J39,<0.0037527,Below limit,Mass ratio to Na
+E39,Br79,K39,<0.0051276,Below limit,Mass ratio to Na
+E39,Rb85,L39,<9.7489e-05,Below limit,Mass ratio to Na
+E39,Sr88,M39,0.00109197694723616,Numeric,Mass ratio to Na
+E39,Ba137,N39,<7.419e-05,Below limit,Mass ratio to Na
+E40,Li7,C40,0.000122977838281648,Numeric,Mass ratio to Na
+E40,B11,D40,0.000919087802733308,Numeric,Mass ratio to Na
+E40,Na23,E40,1,Numeric,Mass ratio to Na
+E40,Mg25,F40,<0.0014961,Below limit,Mass ratio to Na
+E40,Cl35,G40,2.1643512846047,Numeric,Mass ratio to Na
+E40,K39,H40,0.050684857337126,Numeric,Mass ratio to Na
+E40,Ca43,I40,0.187418431667305,Numeric,Mass ratio to Na
+E40,Fe57,J40,<0.0066194,Below limit,Mass ratio to Na
+E40,Br79,K40,0.0149781256708941,Numeric,Mass ratio to Na
+E40,Rb85,L40,<0.00017215,Below limit,Mass ratio to Na
+E40,Sr88,M40,0.00104025447473894,Numeric,Mass ratio to Na
+E40,Ba137,N40,0.000237790291865349,Numeric,Mass ratio to Na
+V13,Li7,D13,<0.0049778,Below limit,Mass ratio to Na
+V13,B11,E13,<0.011239,Below limit,Mass ratio to Na
+V13,Na23,F13,1,Numeric,Mass ratio to Na
+V13,Mg25,G13,0.0725151225844368,Numeric,Mass ratio to Na
+V13,Cl35,H13,5.39853885511688,Numeric,Mass ratio to Na
+V13,K39,I13,0.597661271300904,Numeric,Mass ratio to Na
+V13,Ca43,J13,<4.3118,Below limit,Mass ratio to Na
+V13,Fe57,K13,0.860116426882351,Numeric,Mass ratio to Na
+V13,Br79,L13,<0.28243,Below limit,Mass ratio to Na
+V13,Rb85,M13,<0.0042867,Below limit,Mass ratio to Na
+V13,Sr88,N13,<0.0011236,Below limit,Mass ratio to Na
+V13,Ba137,O13,<0.0080419,Below limit,Mass ratio to Na
+V14,Li7,D14,<0.0035437,Below limit,Mass ratio to Na
+V14,B11,E14,<0.0081808,Below limit,Mass ratio to Na
+V14,Na23,F14,1,Numeric,Mass ratio to Na
+V14,Mg25,G14,<0.05057,Below limit,Mass ratio to Na
+V14,Cl35,H14,4.60875399589237,Numeric,Mass ratio to Na
+V14,K39,I14,0.804255591576833,Numeric,Mass ratio to Na
+V14,Ca43,J14,<3.2504,Below limit,Mass ratio to Na
+V14,Fe57,K14,1.11569563902221,Numeric,Mass ratio to Na
+V14,Br79,L14,<0.21245,Below limit,Mass ratio to Na
+V14,Rb85,M14,0.00564044447718934,Numeric,Mass ratio to Na
+V14,Sr88,N14,0.00116013035428658,Numeric,Mass ratio to Na
+V14,Ba137,O14,<0.0049682,Below limit,Mass ratio to Na
+V15,Li7,D15,0.000333935036069144,Numeric,Mass ratio to Na
+V15,B11,E15,0.000199233919939197,Numeric,Mass ratio to Na
+V15,Na23,F15,1,Numeric,Mass ratio to Na
+V15,Mg25,G15,0.00109197230470891,Numeric,Mass ratio to Na
+V15,Cl35,H15,3.29089728757878,Numeric,Mass ratio to Na
+V15,K39,I15,0.601289006508199,Numeric,Mass ratio to Na
+V15,Ca43,J15,0.0737190610768491,Numeric,Mass ratio to Na
+V15,Fe57,K15,0.543691943825172,Numeric,Mass ratio to Na
+V15,Br79,L15,0.0344841674668742,Numeric,Mass ratio to Na
+V15,Rb85,M15,0.00117620222421711,Numeric,Mass ratio to Na
+V15,Sr88,N15,0.000276707163915251,Numeric,Mass ratio to Na
+V15,Ba137,O15,0.00127702491241144,Numeric,Mass ratio to Na
+V16,Li7,D16,<0.003944,Below limit,Mass ratio to Na
+V16,B11,E16,<0.008928,Below limit,Mass ratio to Na
+V16,Na23,F16,1,Numeric,Mass ratio to Na
+V16,Mg25,G16,<0.054108,Below limit,Mass ratio to Na
+V16,Cl35,H16,7.90925823478769,Numeric,Mass ratio to Na
+V16,K39,I16,0.56651765452582,Numeric,Mass ratio to Na
+V16,Ca43,J16,<3.3577,Below limit,Mass ratio to Na
+V16,Fe57,K16,0.946371324361536,Numeric,Mass ratio to Na
+V16,Br79,L16,<0.22146,Below limit,Mass ratio to Na
+V16,Rb85,M16,<0.0034174,Below limit,Mass ratio to Na
+V16,Sr88,N16,<0.00098106,Below limit,Mass ratio to Na
+V16,Ba137,O16,<0.0068651,Below limit,Mass ratio to Na
+B11,Li7,D11,<13.165,Below limit,µg/g · LVH_Mass
+B11,B11,E11,<39.0587,Below limit,µg/g · LVH_Mass
+B11,Na23,F11,93932.3140994781,Numeric,µg/g · LVH_Mass
+B11,Mg25,G11,90.2884490994946,Numeric,µg/g · LVH_Mass
+B11,Cl35,H11,--,Dash,µg/g · LVH_Mass
+B11,K39,I11,52193.2436949237,Numeric,µg/g · LVH_Mass
+B11,Ca43,J11,<17992.0911,Below limit,µg/g · LVH_Mass
+B11,Fe57,K11,68085.2077871417,Numeric,µg/g · LVH_Mass
+B11,Br79,L11,--,Dash,µg/g · LVH_Mass
+B11,Rb85,M11,138.288530329904,Numeric,µg/g · LVH_Mass
+B11,Sr88,N11,86.9527949401063,Numeric,µg/g · LVH_Mass
+B11,Ba137,O11,263.34595405205,Numeric,µg/g · LVH_Mass
+B12,Li7,D12,<24.4758,Below limit,µg/g · LVH_Mass
+B12,B11,E12,<48.9092,Below limit,µg/g · LVH_Mass
+B12,Na23,F12,89396.7370773765,Numeric,µg/g · LVH_Mass
+B12,Mg25,G12,152.445652669818,Numeric,µg/g · LVH_Mass
+B12,Cl35,H12,--,Dash,µg/g · LVH_Mass
+B12,K39,I12,58252.9486283356,Numeric,µg/g · LVH_Mass
+B12,Ca43,J12,DEL-56706.5353106797,DEL flag,µg/g · LVH_Mass
+B12,Fe57,K12,26352.1763448748,Numeric,µg/g · LVH_Mass
+B12,Br79,L12,--,Dash,µg/g · LVH_Mass
+B12,Rb85,M12,273.921557453574,Numeric,µg/g · LVH_Mass
+B12,Sr88,N12,57.4401591954146,Numeric,µg/g · LVH_Mass
+B12,Ba137,O12,380.556946473084,Numeric,µg/g · LVH_Mass
+B13,Li7,D13,<161.8041,Below limit,µg/g · LVH_Mass
+B13,B11,E13,<516.1532,Below limit,µg/g · LVH_Mass
+B13,Na23,F13,127849.286996013,Numeric,µg/g · LVH_Mass
+B13,Mg25,G13,<750.0838,Below limit,µg/g · LVH_Mass
+B13,Cl35,H13,--,Dash,µg/g · LVH_Mass
+B13,K39,I13,<15136.4873,Below limit,µg/g · LVH_Mass
+B13,Ca43,J13,<223848.033,Below limit,µg/g · LVH_Mass
+B13,Fe57,K13,41333.2248969694,Numeric,µg/g · LVH_Mass
+B13,Br79,L13,--,Dash,µg/g · LVH_Mass
+B13,Rb85,M13,<86.8204,Below limit,µg/g · LVH_Mass
+B13,Sr88,N13,104.262188342491,Numeric,µg/g · LVH_Mass
+B13,Ba137,O13,460.560848868355,Numeric,µg/g · LVH_Mass
+B14,Li7,D14,<39.1653,Below limit,µg/g · LVH_Mass
+B14,B11,E14,<185.2266,Below limit,µg/g · LVH_Mass
+B14,Na23,F14,109774.07430725,Numeric,µg/g · LVH_Mass
+B14,Mg25,G14,<203.8088,Below limit,µg/g · LVH_Mass
+B14,Cl35,H14,--,Dash,µg/g · LVH_Mass
+B14,K39,I14,29725.8510777242,Numeric,µg/g · LVH_Mass
+B14,Ca43,J14,<67446.3542,Below limit,µg/g · LVH_Mass
+B14,Fe57,K14,69955.4597132287,Numeric,µg/g · LVH_Mass
+B14,Br79,L14,--,Dash,µg/g · LVH_Mass
+B14,Rb85,M14,106.975031442047,Numeric,µg/g · LVH_Mass
+B14,Sr88,N14,73.8952899536144,Numeric,µg/g · LVH_Mass
+B14,Ba137,O14,144.034891953949,Numeric,µg/g · LVH_Mass
+B15,Li7,D15,67.5774192420309,Numeric,µg/g · LVH_Mass
+B15,B11,E15,<75.9567,Below limit,µg/g · LVH_Mass
+B15,Na23,F15,89711.3744675191,Numeric,µg/g · LVH_Mass
+B15,Mg25,G15,221.562836938307,Numeric,µg/g · LVH_Mass
+B15,Cl35,H15,--,Dash,µg/g · LVH_Mass
+B15,K39,I15,97404.4907121744,Numeric,µg/g · LVH_Mass
+B15,Ca43,J15,<28485.9587,Below limit,µg/g · LVH_Mass
+B15,Fe57,K15,51311.20182959,Numeric,µg/g · LVH_Mass
+B15,Br79,L15,--,Dash,µg/g · LVH_Mass
+B15,Rb85,M15,DEL_340.987509552626,DEL flag,µg/g · LVH_Mass
+B15,Sr88,N15,DEL_219.164166012245,DEL flag,µg/g · LVH_Mass
+B15,Ba137,O15,80.2707342150656,Numeric,µg/g · LVH_Mass
+B16,Li7,D16,42.8686395470453,Numeric,µg/g · LVH_Mass
+B16,B11,E16,<60.1653,Below limit,µg/g · LVH_Mass
+B16,Na23,F16,115742.550509749,Numeric,µg/g · LVH_Mass
+B16,Mg25,G16,DEL_516.110249508099,DEL flag,µg/g · LVH_Mass
+B16,Cl35,H16,--,Dash,µg/g · LVH_Mass
+B16,K39,I16,66722.1106065001,Numeric,µg/g · LVH_Mass
+B16,Ca43,J16,<20993.2529,Below limit,µg/g · LVH_Mass
+B16,Fe57,K16,33662.8622245328,Numeric,µg/g · LVH_Mass
+B16,Br79,L16,--,Dash,µg/g · LVH_Mass
+B16,Rb85,M16,157.306177801015,Numeric,µg/g · LVH_Mass
+B16,Sr88,N16,21.7879458710247,Numeric,µg/g · LVH_Mass
+B16,Ba137,O16,120.285795750272,Numeric,µg/g · LVH_Mass
+B17,Li7,D17,13.8726852831949,Numeric,µg/g · LVH_Mass
+B17,B11,E17,<29.3171,Below limit,µg/g · LVH_Mass
+B17,Na23,F17,110527.307767095,Numeric,µg/g · LVH_Mass
+B17,Mg25,G17,57.644890602103,Numeric,µg/g · LVH_Mass
+B17,Cl35,H17,--,Dash,µg/g · LVH_Mass
+B17,K39,I17,64145.3935103589,Numeric,µg/g · LVH_Mass
+B17,Ca43,J17,<11076.3389,Below limit,µg/g · LVH_Mass
+B17,Fe57,K17,37157.9685764965,Numeric,µg/g · LVH_Mass
+B17,Br79,L17,--,Dash,µg/g · LVH_Mass
+B17,Rb85,M17,156.571654232423,Numeric,µg/g · LVH_Mass
+B17,Sr88,N17,9.08366864047967,Numeric,µg/g · LVH_Mass
+B17,Ba137,O17,102.102782274697,Numeric,µg/g · LVH_Mass
+B18,Li7,D18,<13.1701,Below limit,µg/g · LVH_Mass
+B18,B11,E18,<27.1622,Below limit,µg/g · LVH_Mass
+B18,Na23,F18,114908.973116163,Numeric,µg/g · LVH_Mass
+B18,Mg25,G18,98.6987553487539,Numeric,µg/g · LVH_Mass
+B18,Cl35,H18,--,Dash,µg/g · LVH_Mass
+B18,K39,I18,66957.7520172459,Numeric,µg/g · LVH_Mass
+B18,Ca43,J18,<8753.3575,Below limit,µg/g · LVH_Mass
+B18,Fe57,K18,26734.5575189023,Numeric,µg/g · LVH_Mass
+B18,Br79,L18,--,Dash,µg/g · LVH_Mass
+B18,Rb85,M18,186.424771437412,Numeric,µg/g · LVH_Mass
+B18,Sr88,N18,17.3977553637547,Numeric,µg/g · LVH_Mass
+B18,Ba137,O18,93.5637407747671,Numeric,µg/g · LVH_Mass
+B19,Li7,D19,4.94458912128529,Numeric,µg/g · LVH_Mass
+B19,B11,E19,<10.5288,Below limit,µg/g · LVH_Mass
+B19,Na23,F19,114374.952121537,Numeric,µg/g · LVH_Mass
+B19,Mg25,G19,29.7381224700837,Numeric,µg/g · LVH_Mass
+B19,Cl35,H19,--,Dash,µg/g · LVH_Mass
+B19,K39,I19,62910.7414615738,Numeric,µg/g · LVH_Mass
+B19,Ca43,J19,<4850.5449,Below limit,µg/g · LVH_Mass
+B19,Fe57,K19,36805.4827791342,Numeric,µg/g · LVH_Mass
+B19,Br79,L19,--,Dash,µg/g · LVH_Mass
+B19,Rb85,M19,185.261357968083,Numeric,µg/g · LVH_Mass
+B19,Sr88,N19,16.4552825633152,Numeric,µg/g · LVH_Mass
+B19,Ba137,O19,104.813640285973,Numeric,µg/g · LVH_Mass
+B21,Li7,D21,<14.5088,Below limit,µg/g · LVH_Mass
+B21,B11,E21,<22.8661,Below limit,µg/g · LVH_Mass
+B21,Na23,F21,101137.60281408,Numeric,µg/g · LVH_Mass
+B21,Mg25,G21,103.725354516179,Numeric,µg/g · LVH_Mass
+B21,Cl35,H21,--,Dash,µg/g · LVH_Mass
+B21,K39,I21,69576.9248600788,Numeric,µg/g · LVH_Mass
+B21,Ca43,J21,5769.38181088173,Numeric,µg/g · LVH_Mass
+B21,Fe57,K21,51483.9461257613,Numeric,µg/g · LVH_Mass
+B21,Br79,L21,--,Dash,µg/g · LVH_Mass
+B21,Rb85,M21,90.335369372282,Numeric,µg/g · LVH_Mass
+B21,Sr88,N21,25.5284021785473,Numeric,µg/g · LVH_Mass
+B21,Ba137,O21,143.588532750045,Numeric,µg/g · LVH_Mass
+B22,Li7,D22,<19.4275,Below limit,µg/g · LVH_Mass
+B22,B11,E22,<30.7678,Below limit,µg/g · LVH_Mass
+B22,Na23,F22,98839.0409164481,Numeric,µg/g · LVH_Mass
+B22,Mg25,G22,106.209329272056,Numeric,µg/g · LVH_Mass
+B22,Cl35,H22,--,Dash,µg/g · LVH_Mass
+B22,K39,I22,71180.3867079636,Numeric,µg/g · LVH_Mass
+B22,Ca43,J22,<7555.9865,Below limit,µg/g · LVH_Mass
+B22,Fe57,K22,54396.2414723518,Numeric,µg/g · LVH_Mass
+B22,Br79,L22,--,Dash,µg/g · LVH_Mass
+B22,Rb85,M22,84.990352895418,Numeric,µg/g · LVH_Mass
+B22,Sr88,N22,20.6642428984509,Numeric,µg/g · LVH_Mass
+B22,Ba137,O22,131.89286286242,Numeric,µg/g · LVH_Mass
+B23,Li7,D23,<16.3628,Below limit,µg/g · LVH_Mass
+B23,B11,E23,<25.2377,Below limit,µg/g · LVH_Mass
+B23,Na23,F23,96398.1595453311,Numeric,µg/g · LVH_Mass
+B23,Mg25,G23,214.777716131288,Numeric,µg/g · LVH_Mass
+B23,Cl35,H23,--,Dash,µg/g · LVH_Mass
+B23,K39,I23,72270.364886868,Numeric,µg/g · LVH_Mass
+B23,Ca43,J23,<6702.919,Below limit,µg/g · LVH_Mass
+B23,Fe57,K23,57729.927442681,Numeric,µg/g · LVH_Mass
+B23,Br79,L23,--,Dash,µg/g · LVH_Mass
+B23,Rb85,M23,118.375209269891,Numeric,µg/g · LVH_Mass
+B23,Sr88,N23,21.3365157866932,Numeric,µg/g · LVH_Mass
+B23,Ba137,O23,180.23747760301,Numeric,µg/g · LVH_Mass
+B24,Li7,D24,30.0503106504086,Numeric,µg/g · LVH_Mass
+B24,B11,E24,<26.2147,Below limit,µg/g · LVH_Mass
+B24,Na23,F24,92794.2207289974,Numeric,µg/g · LVH_Mass
+B24,Mg25,G24,DEL_314.969846513856,DEL flag,µg/g · LVH_Mass
+B24,Cl35,H24,--,Dash,µg/g · LVH_Mass
+B24,K39,I24,79885.4888037499,Numeric,µg/g · LVH_Mass
+B24,Ca43,J24,7745.22803954859,Numeric,µg/g · LVH_Mass
+B24,Fe57,K24,57686.3431341104,Numeric,µg/g · LVH_Mass
+B24,Br79,L24,--,Dash,µg/g · LVH_Mass
+B24,Rb85,M24,129.433058823221,Numeric,µg/g · LVH_Mass
+B24,Sr88,N24,21.5412804844321,Numeric,µg/g · LVH_Mass
+B24,Ba137,O24,136.94564305731,Numeric,µg/g · LVH_Mass
+B25,Li7,D25,<15.4385,Below limit,µg/g · LVH_Mass
+B25,B11,E25,<31.517,Below limit,µg/g · LVH_Mass
+B25,Na23,F25,104729.27445377,Numeric,µg/g · LVH_Mass
+B25,Mg25,G25,94.308995001199,Numeric,µg/g · LVH_Mass
+B25,Cl35,H25,--,Dash,µg/g · LVH_Mass
+B25,K39,I25,63573.9865608158,Numeric,µg/g · LVH_Mass
+B25,Ca43,J25,5767.42218764826,Numeric,µg/g · LVH_Mass
+B25,Fe57,K25,48828.40869137,Numeric,µg/g · LVH_Mass
+B25,Br79,L25,--,Dash,µg/g · LVH_Mass
+B25,Rb85,M25,103.794068321068,Numeric,µg/g · LVH_Mass
+B25,Sr88,N25,21.7734982802935,Numeric,µg/g · LVH_Mass
+B25,Ba137,O25,104.851144844872,Numeric,µg/g · LVH_Mass
+B26,Li7,D26,30.2468809831801,Numeric,µg/g · LVH_Mass
+B26,B11,E26,<55.4379,Below limit,µg/g · LVH_Mass
+B26,Na23,F26,97776.3900096018,Numeric,µg/g · LVH_Mass
+B26,Mg25,G26,DEL_453.337477757162,DEL flag,µg/g · LVH_Mass
+B26,Cl35,H26,--,Dash,µg/g · LVH_Mass
+B26,K39,I26,77581.1461127877,Numeric,µg/g · LVH_Mass
+B26,Ca43,J26,<9549.3206,Below limit,µg/g · LVH_Mass
+B26,Fe57,K26,52945.8354164098,Numeric,µg/g · LVH_Mass
+B26,Br79,L26,--,Dash,µg/g · LVH_Mass
+B26,Rb85,M26,103.143079683434,Numeric,µg/g · LVH_Mass
+B26,Sr88,N26,17.1629187105331,Numeric,µg/g · LVH_Mass
+B26,Ba137,O26,137.265153742583,Numeric,µg/g · LVH_Mass
+B27,Li7,D27,15.1242878746598,Numeric,µg/g · LVH_Mass
+B27,B11,E27,<25.3687,Below limit,µg/g · LVH_Mass
+B27,Na23,F27,113916.56065104,Numeric,µg/g · LVH_Mass
+B27,Mg25,G27,34.2765012318864,Numeric,µg/g · LVH_Mass
+B27,Cl35,H27,--,Dash,µg/g · LVH_Mass
+B27,K39,I27,61421.708927661,Numeric,µg/g · LVH_Mass
+B27,Ca43,J27,<4920.7955,Below limit,µg/g · LVH_Mass
+B27,Fe57,K27,36216.6361145696,Numeric,µg/g · LVH_Mass
+B27,Br79,L27,--,Dash,µg/g · LVH_Mass
+B27,Rb85,M27,133.18581697152,Numeric,µg/g · LVH_Mass
+B27,Sr88,N27,20.7468822303625,Numeric,µg/g · LVH_Mass
+B27,Ba137,O27,118.339107868905,Numeric,µg/g · LVH_Mass
+B28,Li7,D28,<6.6505,Below limit,µg/g · LVH_Mass
+B28,B11,E28,<29.893,Below limit,µg/g · LVH_Mass
+B28,Na23,F28,98034.127567113,Numeric,µg/g · LVH_Mass
+B28,Mg25,G28,62.0661078807181,Numeric,µg/g · LVH_Mass
+B28,Cl35,H28,--,Dash,µg/g · LVH_Mass
+B28,K39,I28,58679.7625554492,Numeric,µg/g · LVH_Mass
+B28,Ca43,J28,7667.39814759794,Numeric,µg/g · LVH_Mass
+B28,Fe57,K28,62502.5822488729,Numeric,µg/g · LVH_Mass
+B28,Br79,L28,--,Dash,µg/g · LVH_Mass
+B28,Rb85,M28,152.586933003926,Numeric,µg/g · LVH_Mass
+B28,Sr88,N28,88.6702176718231,Numeric,µg/g · LVH_Mass
+B28,Ba137,O28,256.141633441024,Numeric,µg/g · LVH_Mass
+B29,Li7,D29,7.52232511700365,Numeric,µg/g · LVH_Mass
+B29,B11,E29,30.8108969090403,Numeric,µg/g · LVH_Mass
+B29,Na23,F29,82376.1716254054,Numeric,µg/g · LVH_Mass
+B29,Mg25,G29,121.18002035475,Numeric,µg/g · LVH_Mass
+B29,Cl35,H29,--,Dash,µg/g · LVH_Mass
+B29,K39,I29,56985.0538506996,Numeric,µg/g · LVH_Mass
+B29,Ca43,J29,DEL_37495.8054557489,DEL flag,µg/g · LVH_Mass
+B29,Fe57,K29,63879.9368908832,Numeric,µg/g · LVH_Mass
+B29,Br79,L29,--,Dash,µg/g · LVH_Mass
+B29,Rb85,M29,152.56459683367,Numeric,µg/g · LVH_Mass
+B29,Sr88,N29,114.048721698438,Numeric,µg/g · LVH_Mass
+B29,Ba137,O29,352.855222016757,Numeric,µg/g · LVH_Mass
+B30,Li7,D30,3.64392631951026,Numeric,µg/g · LVH_Mass
+B30,B11,E30,15.302540100448,Numeric,µg/g · LVH_Mass
+B30,Na23,F30,71846.4401101445,Numeric,µg/g · LVH_Mass
+B30,Mg25,G30,45.1980512751706,Numeric,µg/g · LVH_Mass
+B30,Cl35,H30,--,Dash,µg/g · LVH_Mass
+B30,K39,I30,DEL_99322.1828675978,DEL flag,µg/g · LVH_Mass
+B30,Ca43,J30,13790.4492623877,Numeric,µg/g · LVH_Mass
+B30,Fe57,K30,77458.1044464393,Numeric,µg/g · LVH_Mass
+B30,Br79,L30,--,Dash,µg/g · LVH_Mass
+B30,Rb85,M30,174.294644326292,Numeric,µg/g · LVH_Mass
+B30,Sr88,N30,108.913390368732,Numeric,µg/g · LVH_Mass
+B30,Ba137,O30,359.016760457874,Numeric,µg/g · LVH_Mass
+B31,Li7,D31,<9.1444,Below limit,µg/g · LVH_Mass
+B31,B11,E31,<18.4299,Below limit,µg/g · LVH_Mass
+B31,Na23,F31,87923.7431473038,Numeric,µg/g · LVH_Mass
+B31,Mg25,G31,<23.4477,Below limit,µg/g · LVH_Mass
+B31,Cl35,H31,--,Dash,µg/g · LVH_Mass
+B31,K39,I31,63815.1834310415,Numeric,µg/g · LVH_Mass
+B31,Ca43,J31,10235.2036700919,Numeric,µg/g · LVH_Mass
+B31,Fe57,K31,76456.7432748675,Numeric,µg/g · LVH_Mass
+B31,Br79,L31,--,Dash,µg/g · LVH_Mass
+B31,Rb85,M31,176.247371700242,Numeric,µg/g · LVH_Mass
+B31,Sr88,N31,116.470287835833,Numeric,µg/g · LVH_Mass
+B31,Ba137,O31,362.939160482858,Numeric,µg/g · LVH_Mass
+B32,Li7,D32,<23.1384,Below limit,µg/g · LVH_Mass
+B32,B11,E32,<48.9148,Below limit,µg/g · LVH_Mass
+B32,Na23,F32,39407.8126455777,Numeric,µg/g · LVH_Mass
+B32,Mg25,G32,109.87141322733,Numeric,µg/g · LVH_Mass
+B32,Cl35,H32,--,Dash,µg/g · LVH_Mass
+B32,K39,I32,DEL_61665.7599984806,DEL flag,µg/g · LVH_Mass
+B32,Ca43,J32,DEL_25668.619465827,DEL flag,µg/g · LVH_Mass
+B32,Fe57,K32,DEL_147705.780020277,DEL flag,µg/g · LVH_Mass
+B32,Br79,L32,--,Dash,µg/g · LVH_Mass
+B32,Rb85,M32,DEL_299.767502221811,DEL flag,µg/g · LVH_Mass
+B32,Sr88,N32,DEL_226.689194221617,DEL flag,µg/g · LVH_Mass
+B32,Ba137,O32,DEL_889.765393247478,DEL flag,µg/g · LVH_Mass
+B33,Li7,D33,21.8165603364817,Numeric,µg/g · LVH_Mass
+B33,B11,E33,<24.1802,Below limit,µg/g · LVH_Mass
+B33,Na23,F33,107212.90403167,Numeric,µg/g · LVH_Mass
+B33,Mg25,G33,57.7313005829455,Numeric,µg/g · LVH_Mass
+B33,Cl35,H33,--,Dash,µg/g · LVH_Mass
+B33,K39,I33,37551.8419199896,Numeric,µg/g · LVH_Mass
+B33,Ca43,J33,8902.76939648237,Numeric,µg/g · LVH_Mass
+B33,Fe57,K33,57304.0050000908,Numeric,µg/g · LVH_Mass
+B33,Br79,L33,--,Dash,µg/g · LVH_Mass
+B33,Rb85,M33,126.326963048378,Numeric,µg/g · LVH_Mass
+B33,Sr88,N33,43.4374250902675,Numeric,µg/g · LVH_Mass
+B33,Ba137,O33,244.098210530044,Numeric,µg/g · LVH_Mass
+B34,Li7,D34,<3.2787,Below limit,µg/g · LVH_Mass
+B34,B11,E34,<11.663,Below limit,µg/g · LVH_Mass
+B34,Na23,F34,80593.6046657928,Numeric,µg/g · LVH_Mass
+B34,Mg25,G34,<16.642,Below limit,µg/g · LVH_Mass
+B34,Cl35,H34,--,Dash,µg/g · LVH_Mass
+B34,K39,I34,69632.9994723644,Numeric,µg/g · LVH_Mass
+B34,Ca43,J34,14214.9504530986,Numeric,µg/g · LVH_Mass
+B34,Fe57,K34,81399.0127483413,Numeric,µg/g · LVH_Mass
+B34,Br79,L34,--,Dash,µg/g · LVH_Mass
+B34,Rb85,M34,213.379565696527,Numeric,µg/g · LVH_Mass
+B34,Sr88,N34,113.875520956427,Numeric,µg/g · LVH_Mass
+B34,Ba137,O34,303.542205940946,Numeric,µg/g · LVH_Mass
+B36,Li7,D36,<5.6158,Below limit,µg/g · LVH_Mass
+B36,B11,E36,<20.2884,Below limit,µg/g · LVH_Mass
+B36,Na23,F36,105683.878556008,Numeric,µg/g · LVH_Mass
+B36,Mg25,G36,49.4159851164765,Numeric,µg/g · LVH_Mass
+B36,Cl35,H36,--,Dash,µg/g · LVH_Mass
+B36,K39,I36,71814.4869903393,Numeric,µg/g · LVH_Mass
+B36,Ca43,J36,6522.87820861618,Numeric,µg/g · LVH_Mass
+B36,Fe57,K36,43285.4311582888,Numeric,µg/g · LVH_Mass
+B36,Br79,L36,--,Dash,µg/g · LVH_Mass
+B36,Rb85,M36,137.945913741041,Numeric,µg/g · LVH_Mass
+B36,Sr88,N36,17.6528511728081,Numeric,µg/g · LVH_Mass
+B36,Ba137,O36,85.0997348721887,Numeric,µg/g · LVH_Mass
+B37,Li7,D37,<4.3868,Below limit,µg/g · LVH_Mass
+B37,B11,E37,<16.8898,Below limit,µg/g · LVH_Mass
+B37,Na23,F37,82033.4138667672,Numeric,µg/g · LVH_Mass
+B37,Mg25,G37,72.0391587519974,Numeric,µg/g · LVH_Mass
+B37,Cl35,H37,--,Dash,µg/g · LVH_Mass
+B37,K39,I37,57240.3207710086,Numeric,µg/g · LVH_Mass
+B37,Ca43,J37,DEL_23686.8255020805,DEL flag,µg/g · LVH_Mass
+B37,Fe57,K37,78842.316752949,Numeric,µg/g · LVH_Mass
+B37,Br79,L37,--,Dash,µg/g · LVH_Mass
+B37,Rb85,M37,159.922406751086,Numeric,µg/g · LVH_Mass
+B37,Sr88,N37,118.226831069835,Numeric,µg/g · LVH_Mass
+B37,Ba137,O37,334.496907794952,Numeric,µg/g · LVH_Mass
+B38,Li7,D38,<3.1471,Below limit,µg/g · LVH_Mass
+B38,B11,E38,24.8769614147607,Numeric,µg/g · LVH_Mass
+B38,Na23,F38,84139.7648564014,Numeric,µg/g · LVH_Mass
+B38,Mg25,G38,239.009939524262,Numeric,µg/g · LVH_Mass
+B38,Cl35,H38,--,Dash,µg/g · LVH_Mass
+B38,K39,I38,65384.777710013,Numeric,µg/g · LVH_Mass
+B38,Ca43,J38,14954.236156066,Numeric,µg/g · LVH_Mass
+B38,Fe57,K38,78302.0582529746,Numeric,µg/g · LVH_Mass
+B38,Br79,L38,--,Dash,µg/g · LVH_Mass
+B38,Rb85,M38,164.674007249958,Numeric,µg/g · LVH_Mass
+B38,Sr88,N38,111.037693787908,Numeric,µg/g · LVH_Mass
+B38,Ba137,O38,270.935883198015,Numeric,µg/g · LVH_Mass
+B39,Li7,D39,<1.7352,Below limit,µg/g · LVH_Mass
+B39,B11,E39,DEL_25.5776957535068,DEL flag,µg/g · LVH_Mass
+B39,Na23,F39,DEL_36754.2269344161,DEL flag,µg/g · LVH_Mass
+B39,Mg25,G39,DEL_9506.99771265834,DEL flag,µg/g · LVH_Mass
+B39,Cl35,H39,--,Dash,µg/g · LVH_Mass
+B39,K39,I39,DEL_40856.4045156022,DEL flag,µg/g · LVH_Mass
+B39,Ca43,J39,DEL_74797.2476741988,DEL flag,µg/g · LVH_Mass
+B39,Fe57,K39,DEL_110581.133287013,DEL flag,µg/g · LVH_Mass
+B39,Br79,L39,--,Dash,µg/g · LVH_Mass
+B39,Rb85,M39,DEL_187.633393497314,DEL flag,µg/g · LVH_Mass
+B39,Sr88,N39,DEL_188.996489958776,DEL flag,µg/g · LVH_Mass
+B39,Ba137,O39,DEL_557.491605615128,DEL flag,µg/g · LVH_Mass
+B40,Li7,D40,<8.3608,Below limit,µg/g · LVH_Mass
+B40,B11,E40,<16.4606,Below limit,µg/g · LVH_Mass
+B40,Na23,F40,119011.839504686,Numeric,µg/g · LVH_Mass
+B40,Mg25,G40,73.7362312900472,Numeric,µg/g · LVH_Mass
+B40,Cl35,H40,--,Dash,µg/g · LVH_Mass
+B40,K39,I40,56133.1210095188,Numeric,µg/g · LVH_Mass
+B40,Ca43,J40,<4953.4654,Below limit,µg/g · LVH_Mass
+B40,Fe57,K40,32389.4755633813,Numeric,µg/g · LVH_Mass
+B40,Br79,L40,--,Dash,µg/g · LVH_Mass
+B40,Rb85,M40,59.7189358783113,Numeric,µg/g · LVH_Mass
+B40,Sr88,N40,14.3366008125037,Numeric,µg/g · LVH_Mass
+B40,Ba137,O40,43.6164667925235,Numeric,µg/g · LVH_Mass
+B41,Li7,D41,<6.8526,Below limit,µg/g · LVH_Mass
+B41,B11,E41,16.7943766722908,Numeric,µg/g · LVH_Mass
+B41,Na23,F41,71614.727653508,Numeric,µg/g · LVH_Mass
+B41,Mg25,G41,38.4742471231173,Numeric,µg/g · LVH_Mass
+B41,Cl35,H41,--,Dash,µg/g · LVH_Mass
+B41,K39,I41,73013.444788731,Numeric,µg/g · LVH_Mass
+B41,Ca43,J41,10407.8147523022,Numeric,µg/g · LVH_Mass
+B41,Fe57,K41,109244.268513935,Numeric,µg/g · LVH_Mass
+B41,Br79,L41,--,Dash,µg/g · LVH_Mass
+B41,Rb85,M41,190.143212752953,Numeric,µg/g · LVH_Mass
+B41,Sr88,N41,53.7906585032191,Numeric,µg/g · LVH_Mass
+B41,Ba137,O41,696.205570572042,Numeric,µg/g · LVH_Mass
+B42,Li7,D42,65.076611856512,Numeric,µg/g · LVH_Mass
+B42,B11,E42,<77.8526,Below limit,µg/g · LVH_Mass
+B42,Na23,F42,110355.809370697,Numeric,µg/g · LVH_Mass
+B42,Mg25,G42,<88.4502,Below limit,µg/g · LVH_Mass
+B42,Cl35,H42,--,Dash,µg/g · LVH_Mass
+B42,K39,I42,67530.5881551935,Numeric,µg/g · LVH_Mass
+B42,Ca43,J42,<14874.3173,Below limit,µg/g · LVH_Mass
+B42,Fe57,K42,44494.6591547556,Numeric,µg/g · LVH_Mass
+B42,Br79,L42,--,Dash,µg/g · LVH_Mass
+B42,Rb85,M42,134.730193411797,Numeric,µg/g · LVH_Mass
+B42,Sr88,N42,26.6350842741394,Numeric,µg/g · LVH_Mass
+B42,Ba137,O42,53.974133246854,Numeric,µg/g · LVH_Mass
+B43,Li7,D43,24.498648044135,Numeric,µg/g · LVH_Mass
+B43,B11,E43,<61.3782,Below limit,µg/g · LVH_Mass
+B43,Na23,F43,111609.008898983,Numeric,µg/g · LVH_Mass
+B43,Mg25,G43,<64.6555,Below limit,µg/g · LVH_Mass
+B43,Cl35,H43,--,Dash,µg/g · LVH_Mass
+B43,K39,I43,65222.2265935624,Numeric,µg/g · LVH_Mass
+B43,Ca43,J43,<12579.0458,Below limit,µg/g · LVH_Mass
+B43,Fe57,K43,41949.7771338595,Numeric,µg/g · LVH_Mass
+B43,Br79,L43,--,Dash,µg/g · LVH_Mass
+B43,Rb85,M43,123.408131936795,Numeric,µg/g · LVH_Mass
+B43,Sr88,N43,11.8505534637303,Numeric,µg/g · LVH_Mass
+B43,Ba137,O43,51.8379017484436,Numeric,µg/g · LVH_Mass
+B44,Li7,D44,DEL_107.001823871235,DEL flag,µg/g · LVH_Mass
+B44,B11,E44,<144.7974,Below limit,µg/g · LVH_Mass
+B44,Na23,F44,104838.352361927,Numeric,µg/g · LVH_Mass
+B44,Mg25,G44,<126.1917,Below limit,µg/g · LVH_Mass
+B44,Cl35,H44,--,Dash,µg/g · LVH_Mass
+B44,K39,I44,73658.7914110968,Numeric,µg/g · LVH_Mass
+B44,Ca43,J44,<30986.7581,Below limit,µg/g · LVH_Mass
+B44,Fe57,K44,51128.8803653671,Numeric,µg/g · LVH_Mass
+B44,Br79,L44,--,Dash,µg/g · LVH_Mass
+B44,Rb85,M44,169.912829505337,Numeric,µg/g · LVH_Mass
+B44,Sr88,N44,18.1729924599287,Numeric,µg/g · LVH_Mass
+B44,Ba137,O44,61.8646287925858,Numeric,µg/g · LVH_Mass
+B45,Li7,D45,77.4876130375227,Numeric,µg/g · LVH_Mass
+B45,B11,E45,<132.1979,Below limit,µg/g · LVH_Mass
+B45,Na23,F45,103509.568019866,Numeric,µg/g · LVH_Mass
+B45,Mg25,G45,<129.1583,Below limit,µg/g · LVH_Mass
+B45,Cl35,H45,--,Dash,µg/g · LVH_Mass
+B45,K39,I45,75620.7674209356,Numeric,µg/g · LVH_Mass
+B45,Ca43,J45,<26681.441,Below limit,µg/g · LVH_Mass
+B45,Fe57,K45,50880.905014973,Numeric,µg/g · LVH_Mass
+B45,Br79,L45,--,Dash,µg/g · LVH_Mass
+B45,Rb85,M45,111.646619481094,Numeric,µg/g · LVH_Mass
+B45,Sr88,N45,5.07276697706617,Numeric,µg/g · LVH_Mass
+B45,Ba137,O45,91.5165966548031,Numeric,µg/g · LVH_Mass
+B46,Li7,D46,<56.3119,Below limit,µg/g · LVH_Mass
+B46,B11,E46,<109.4653,Below limit,µg/g · LVH_Mass
+B46,Na23,F46,102057.745329309,Numeric,µg/g · LVH_Mass
+B46,Mg25,G46,<183.8559,Below limit,µg/g · LVH_Mass
+B46,Cl35,H46,--,Dash,µg/g · LVH_Mass
+B46,K39,I46,78428.5919516183,Numeric,µg/g · LVH_Mass
+B46,Ca43,J46,<23110.1152,Below limit,µg/g · LVH_Mass
+B46,Fe57,K46,52755.0848015003,Numeric,µg/g · LVH_Mass
+B46,Br79,L46,--,Dash,µg/g · LVH_Mass
+B46,Rb85,M46,95.9468932172316,Numeric,µg/g · LVH_Mass
+B46,Sr88,N46,16.36797675861,Numeric,µg/g · LVH_Mass
+B46,Ba137,O46,76.0167952588279,Numeric,µg/g · LVH_Mass
+B47,Li7,D47,<22.6046,Below limit,µg/g · LVH_Mass
+B47,B11,E47,<47.8401,Below limit,µg/g · LVH_Mass
+B47,Na23,F47,103308.74803821,Numeric,µg/g · LVH_Mass
+B47,Mg25,G47,<73.3723,Below limit,µg/g · LVH_Mass
+B47,Cl35,H47,--,Dash,µg/g · LVH_Mass
+B47,K39,I47,81358.9772183877,Numeric,µg/g · LVH_Mass
+B47,Ca43,J47,<9850.4826,Below limit,µg/g · LVH_Mass
+B47,Fe57,K47,43939.8589265492,Numeric,µg/g · LVH_Mass
+B47,Br79,L47,--,Dash,µg/g · LVH_Mass
+B47,Rb85,M47,110.599241146766,Numeric,µg/g · LVH_Mass
+B47,Sr88,N47,10.8428879594058,Numeric,µg/g · LVH_Mass
+B47,Ba137,O47,49.192822583782,Numeric,µg/g · LVH_Mass
+B48,Li7,D48,<19.709,Below limit,µg/g · LVH_Mass
+B48,B11,E48,<39.2968,Below limit,µg/g · LVH_Mass
+B48,Na23,F48,109502.418793823,Numeric,µg/g · LVH_Mass
+B48,Mg25,G48,<63.5016,Below limit,µg/g · LVH_Mass
+B48,Cl35,H48,--,Dash,µg/g · LVH_Mass
+B48,K39,I48,66531.0390171643,Numeric,µg/g · LVH_Mass
+B48,Ca43,J48,<8626.6206,Below limit,µg/g · LVH_Mass
+B48,Fe57,K48,45801.6690067463,Numeric,µg/g · LVH_Mass
+B48,Br79,L48,--,Dash,µg/g · LVH_Mass
+B48,Rb85,M48,89.335702991908,Numeric,µg/g · LVH_Mass
+B48,Sr88,N48,9.63109448214393,Numeric,µg/g · LVH_Mass
+B48,Ba137,O48,91.4244431742613,Numeric,µg/g · LVH_Mass
+B49,Li7,D49,<35.4228,Below limit,µg/g · LVH_Mass
+B49,B11,E49,<69.7856,Below limit,µg/g · LVH_Mass
+B49,Na23,F49,111486.255954706,Numeric,µg/g · LVH_Mass
+B49,Mg25,G49,126.261040783641,Numeric,µg/g · LVH_Mass
+B49,Cl35,H49,--,Dash,µg/g · LVH_Mass
+B49,K39,I49,64677.5890335587,Numeric,µg/g · LVH_Mass
+B49,Ca43,J49,<15007.9865,Below limit,µg/g · LVH_Mass
+B49,Fe57,K49,44680.1778203907,Numeric,µg/g · LVH_Mass
+B49,Br79,L49,--,Dash,µg/g · LVH_Mass
+B49,Rb85,M49,92.1177168844566,Numeric,µg/g · LVH_Mass
+B49,Sr88,N49,9.94004144294351,Numeric,µg/g · LVH_Mass
+B49,Ba137,O49,53.5116333172559,Numeric,µg/g · LVH_Mass
+B50,Li7,D50,<11.5697,Below limit,µg/g · LVH_Mass
+B50,B11,E50,DEL_62.3836103593703,DEL flag,µg/g · LVH_Mass
+B50,Na23,F50,99732.8002874892,Numeric,µg/g · LVH_Mass
+B50,Mg25,G50,<42.8217,Below limit,µg/g · LVH_Mass
+B50,Cl35,H50,--,Dash,µg/g · LVH_Mass
+B50,K39,I50,49719.8531835033,Numeric,µg/g · LVH_Mass
+B50,Ca43,J50,12546.7208486075,Numeric,µg/g · LVH_Mass
+B50,Fe57,K50,59457.5758421072,Numeric,µg/g · LVH_Mass
+B50,Br79,L50,--,Dash,µg/g · LVH_Mass
+B50,Rb85,M50,150.382646955739,Numeric,µg/g · LVH_Mass
+B50,Sr88,N50,54.6563774957099,Numeric,µg/g · LVH_Mass
+B50,Ba137,O50,412.002121602612,Numeric,µg/g · LVH_Mass
+B51,Li7,D51,<7.3808,Below limit,µg/g · LVH_Mass
+B51,B11,E51,<23.9802,Below limit,µg/g · LVH_Mass
+B51,Na23,F51,107871.386573103,Numeric,µg/g · LVH_Mass
+B51,Mg25,G51,<27.3178,Below limit,µg/g · LVH_Mass
+B51,Cl35,H51,--,Dash,µg/g · LVH_Mass
+B51,K39,I51,64682.945685613,Numeric,µg/g · LVH_Mass
+B51,Ca43,J51,<5369.4592,Below limit,µg/g · LVH_Mass
+B51,Fe57,K51,44609.1642748274,Numeric,µg/g · LVH_Mass
+B51,Br79,L51,--,Dash,µg/g · LVH_Mass
+B51,Rb85,M51,119.47912201504,Numeric,µg/g · LVH_Mass
+B51,Sr88,N51,11.0350204032854,Numeric,µg/g · LVH_Mass
+B51,Ba137,O51,47.0096975767807,Numeric,µg/g · LVH_Mass
+B52,Li7,D52,<30.8307,Below limit,µg/g · LVH_Mass
+B52,B11,E52,<90.9191,Below limit,µg/g · LVH_Mass
+B52,Na23,F52,100164.548816659,Numeric,µg/g · LVH_Mass
+B52,Mg25,G52,<114.1108,Below limit,µg/g · LVH_Mass
+B52,Cl35,H52,--,Dash,µg/g · LVH_Mass
+B52,K39,I52,85770.113428171,Numeric,µg/g · LVH_Mass
+B52,Ca43,J52,<18823.0842,Below limit,µg/g · LVH_Mass
+B52,Fe57,K52,46372.3348348801,Numeric,µg/g · LVH_Mass
+B52,Br79,L52,--,Dash,µg/g · LVH_Mass
+B52,Rb85,M52,208.750792495419,Numeric,µg/g · LVH_Mass
+B52,Sr88,N52,29.7369045636238,Numeric,µg/g · LVH_Mass
+B52,Ba137,O52,115.446357838259,Numeric,µg/g · LVH_Mass
+B53,Li7,D53,8.27101531560789,Numeric,µg/g · LVH_Mass
+B53,B11,E53,13.0535784027346,Numeric,µg/g · LVH_Mass
+B53,Na23,F53,102983.273600533,Numeric,µg/g · LVH_Mass
+B53,Mg25,G53,38.1354662218308,Numeric,µg/g · LVH_Mass
+B53,Cl35,H53,--,Dash,µg/g · LVH_Mass
+B53,K39,I53,61331.082301458,Numeric,µg/g · LVH_Mass
+B53,Ca43,J53,7772.12596779598,Numeric,µg/g · LVH_Mass
+B53,Fe57,K53,51145.2867994838,Numeric,µg/g · LVH_Mass
+B53,Br79,L53,--,Dash,µg/g · LVH_Mass
+B53,Rb85,M53,106.994234961893,Numeric,µg/g · LVH_Mass
+B53,Sr88,N53,34.3074527035833,Numeric,µg/g · LVH_Mass
+B53,Ba137,O53,220.098533157628,Numeric,µg/g · LVH_Mass
+B54,Li7,D54,1.42676407095799,Numeric,µg/g · LVH_Mass
+B54,B11,E54,12.0586742495917,Numeric,µg/g · LVH_Mass
+B54,Na23,F54,89617.5799354152,Numeric,µg/g · LVH_Mass
+B54,Mg25,G54,30.9455709000561,Numeric,µg/g · LVH_Mass
+B54,Cl35,H54,--,Dash,µg/g · LVH_Mass
+B54,K39,I54,55950.4933719177,Numeric,µg/g · LVH_Mass
+B54,Ca43,J54,11681.4256351894,Numeric,µg/g · LVH_Mass
+B54,Fe57,K54,78514.938606052,Numeric,µg/g · LVH_Mass
+B54,Br79,L54,--,Dash,µg/g · LVH_Mass
+B54,Rb85,M54,154.842598156777,Numeric,µg/g · LVH_Mass
+B54,Sr88,N54,110.988509772566,Numeric,µg/g · LVH_Mass
+B54,Ba137,O54,271.648748743516,Numeric,µg/g · LVH_Mass
+B55,Li7,D55,3.33556089503336,Numeric,µg/g · LVH_Mass
+B55,B11,E55,6.30008921480327,Numeric,µg/g · LVH_Mass
+B55,Na23,F55,88158.7315139118,Numeric,µg/g · LVH_Mass
+B55,Mg25,G55,45.4724379331943,Numeric,µg/g · LVH_Mass
+B55,Cl35,H55,--,Dash,µg/g · LVH_Mass
+B55,K39,I55,64319.5124231436,Numeric,µg/g · LVH_Mass
+B55,Ca43,J55,8628.58477223512,Numeric,µg/g · LVH_Mass
+B55,Fe57,K55,85169.9271696249,Numeric,µg/g · LVH_Mass
+B55,Br79,L55,--,Dash,µg/g · LVH_Mass
+B55,Rb85,M55,170.212534511619,Numeric,µg/g · LVH_Mass
+B55,Sr88,N55,43.8220485998468,Numeric,µg/g · LVH_Mass
+B55,Ba137,O55,603.927027261614,Numeric,µg/g · LVH_Mass
+B56,Li7,D56,<2.6602,Below limit,µg/g · LVH_Mass
+B56,B11,E56,6.39420482114012,Numeric,µg/g · LVH_Mass
+B56,Na23,F56,83138.9697047619,Numeric,µg/g · LVH_Mass
+B56,Mg25,G56,37.1490227971952,Numeric,µg/g · LVH_Mass
+B56,Cl35,H56,--,Dash,µg/g · LVH_Mass
+B56,K39,I56,66127.5284790697,Numeric,µg/g · LVH_Mass
+B56,Ca43,J56,10410.7562857151,Numeric,µg/g · LVH_Mass
+B56,Fe57,K56,92278.5306416585,Numeric,µg/g · LVH_Mass
+B56,Br79,L56,--,Dash,µg/g · LVH_Mass
+B56,Rb85,M56,182.958781576553,Numeric,µg/g · LVH_Mass
+B56,Sr88,N56,47.9771747235097,Numeric,µg/g · LVH_Mass
+B56,Ba137,O56,621.506653433115,Numeric,µg/g · LVH_Mass
+B57,Li7,D57,<2.5119,Below limit,µg/g · LVH_Mass
+B57,B11,E57,<5.8202,Below limit,µg/g · LVH_Mass
+B57,Na23,F57,83366.4852630287,Numeric,µg/g · LVH_Mass
+B57,Mg25,G57,31.1408959265085,Numeric,µg/g · LVH_Mass
+B57,Cl35,H57,--,Dash,µg/g · LVH_Mass
+B57,K39,I57,64134.3879171402,Numeric,µg/g · LVH_Mass
+B57,Ca43,J57,8064.38075453973,Numeric,µg/g · LVH_Mass
+B57,Fe57,K57,96216.1704015146,Numeric,µg/g · LVH_Mass
+B57,Br79,L57,--,Dash,µg/g · LVH_Mass
+B57,Rb85,M57,217.468230125606,Numeric,µg/g · LVH_Mass
+B57,Sr88,N57,35.4406969632874,Numeric,µg/g · LVH_Mass
+B57,Ba137,O57,594.116999364376,Numeric,µg/g · LVH_Mass
+B59,Li7,D59,DEL_350.94743255151,DEL flag,µg/g · LVH_Mass
+B59,B11,E59,DEL_503.798762786023,DEL flag,µg/g · LVH_Mass
+B59,Na23,F59,77817.1163973232,Numeric,µg/g · LVH_Mass
+B59,Mg25,G59,DEL_1219.88580852059,DEL flag,µg/g · LVH_Mass
+B59,Cl35,H59,--,Dash,µg/g · LVH_Mass
+B59,K39,I59,66061.5539316482,Numeric,µg/g · LVH_Mass
+B59,Ca43,J59,17831.5154868483,Numeric,µg/g · LVH_Mass
+B59,Fe57,K59,66619.7157893281,Numeric,µg/g · LVH_Mass
+B59,Br79,L59,--,Dash,µg/g · LVH_Mass
+B59,Rb85,M59,82.5189434609098,Numeric,µg/g · LVH_Mass
+B59,Sr88,N59,56.8542957615152,Numeric,µg/g · LVH_Mass
+B59,Ba137,O59,112.409188395921,Numeric,µg/g · LVH_Mass
+B60,Li7,D60,DEL_424.353094805493,DEL flag,µg/g · LVH_Mass
+B60,B11,E60,DEL_402.841751565581,DEL flag,µg/g · LVH_Mass
+B60,Na23,F60,78398.19554184,Numeric,µg/g · LVH_Mass
+B60,Mg25,G60,DEL_43378.1223589775,DEL flag,µg/g · LVH_Mass
+B60,Cl35,H60,--,Dash,µg/g · LVH_Mass
+B60,K39,I60,56515.7367427069,Numeric,µg/g · LVH_Mass
+B60,Ca43,J60,<34627.7276,Below limit,µg/g · LVH_Mass
+B60,Fe57,K60,10364.4302870024,Numeric,µg/g · LVH_Mass
+B60,Br79,L60,--,Dash,µg/g · LVH_Mass
+B60,Rb85,M60,42.8041877055883,Numeric,µg/g · LVH_Mass
+B60,Sr88,N60,100.030644046745,Numeric,µg/g · LVH_Mass
+B60,Ba137,O60,<49.5012,Below limit,µg/g · LVH_Mass
+B61,Li7,D61,DEL_1052.46958103817,DEL flag,µg/g · LVH_Mass
+B61,B11,E61,DEL_2580.25534742451,DEL flag,µg/g · LVH_Mass
+B61,Na23,F61,105299.953318597,Numeric,µg/g · LVH_Mass
+B61,Mg25,G61,DEL_3078.33492941117,DEL flag,µg/g · LVH_Mass
+B61,Cl35,H61,--,Dash,µg/g · LVH_Mass
+B61,K39,I61,97722.568325075,Numeric,µg/g · LVH_Mass
+B61,Ca43,J61,<64457.3869,Below limit,µg/g · LVH_Mass
+B61,Fe57,K61,7775.00491234947,Numeric,µg/g · LVH_Mass
+B61,Br79,L61,--,Dash,µg/g · LVH_Mass
+B61,Rb85,M61,174.271752912116,Numeric,µg/g · LVH_Mass
+B61,Sr88,N61,119.696544240363,Numeric,µg/g · LVH_Mass
+B61,Ba137,O61,<103.3295,Below limit,µg/g · LVH_Mass
+B62,Li7,D62,31.7972130091228,Numeric,µg/g · LVH_Mass
+B62,B11,E62,19.30709954505,Numeric,µg/g · LVH_Mass
+B62,Na23,F62,101194.534309145,Numeric,µg/g · LVH_Mass
+B62,Mg25,G62,95.935738919616,Numeric,µg/g · LVH_Mass
+B62,Cl35,H62,--,Dash,µg/g · LVH_Mass
+B62,K39,I62,60248.0506694051,Numeric,µg/g · LVH_Mass
+B62,Ca43,J62,6924.05107665827,Numeric,µg/g · LVH_Mass
+B62,Fe57,K62,53944.2270296515,Numeric,µg/g · LVH_Mass
+B62,Br79,L62,--,Dash,µg/g · LVH_Mass
+B62,Rb85,M62,117.68246654804,Numeric,µg/g · LVH_Mass
+B62,Sr88,N62,27.369354654119,Numeric,µg/g · LVH_Mass
+B62,Ba137,O62,127.404350983512,Numeric,µg/g · LVH_Mass
+B63,Li7,D63,2.68958455021984,Numeric,µg/g · LVH_Mass
+B63,B11,E63,12.119668907814,Numeric,µg/g · LVH_Mass
+B63,Na23,F63,100149.59209675,Numeric,µg/g · LVH_Mass
+B63,Mg25,G63,34.4708784396648,Numeric,µg/g · LVH_Mass
+B63,Cl35,H63,--,Dash,µg/g · LVH_Mass
+B63,K39,I63,63855.3295099834,Numeric,µg/g · LVH_Mass
+B63,Ca43,J63,5504.05204696052,Numeric,µg/g · LVH_Mass
+B63,Fe57,K63,54843.6274318532,Numeric,µg/g · LVH_Mass
+B63,Br79,L63,--,Dash,µg/g · LVH_Mass
+B63,Rb85,M63,116.206992407499,Numeric,µg/g · LVH_Mass
+B63,Sr88,N63,34.6872966743725,Numeric,µg/g · LVH_Mass
+B63,Ba137,O63,174.170569158277,Numeric,µg/g · LVH_Mass
+B64,Li7,D64,11.6651361605233,Numeric,µg/g · LVH_Mass
+B64,B11,E64,16.9783019898707,Numeric,µg/g · LVH_Mass
+B64,Na23,F64,48218.2921100985,Numeric,µg/g · LVH_Mass
+B64,Mg25,G64,DEL_442.232458475534,DEL flag,µg/g · LVH_Mass
+B64,Cl35,H64,--,Dash,µg/g · LVH_Mass
+B64,K39,I64,DEL_87223.4271904558,DEL flag,µg/g · LVH_Mass
+B64,Ca43,J64,9555.99178819745,Numeric,µg/g · LVH_Mass
+B64,Fe57,K64,DEL_131070.707136029,DEL flag,µg/g · LVH_Mass
+B64,Br79,L64,--,Dash,µg/g · LVH_Mass
+B64,Rb85,M64,DEL_309.654384369755,DEL flag,µg/g · LVH_Mass
+B64,Sr88,N64,149.919559386659,Numeric,µg/g · LVH_Mass
+B64,Ba137,O64,413.849934547624,Numeric,µg/g · LVH_Mass
+B65,Li7,D65,<34.8954,Below limit,µg/g · LVH_Mass
+B65,B11,E65,<76.0359,Below limit,µg/g · LVH_Mass
+B65,Na23,F65,120992.393891198,Numeric,µg/g · LVH_Mass
+B65,Mg25,G65,<494.5207,Below limit,µg/g · LVH_Mass
+B65,Cl35,H65,--,Dash,µg/g · LVH_Mass
+B65,K39,I65,DEL_4077.75152149531,DEL flag,µg/g · LVH_Mass
+B65,Ca43,J65,DEL_50882.8479519217,DEL flag,µg/g · LVH_Mass
+B65,Fe57,K65,7713.43410968885,Numeric,µg/g · LVH_Mass
+B65,Br79,L65,--,Dash,µg/g · LVH_Mass
+B65,Rb85,M65,<32.7716,Below limit,µg/g · LVH_Mass
+B65,Sr88,N65,DEL_786.680887309674,DEL flag,µg/g · LVH_Mass
+B65,Ba137,O65,DEL_5047.37175695601,DEL flag,µg/g · LVH_Mass
+B66,Li7,D66,17.7109029943517,Numeric,µg/g · LVH_Mass
+B66,B11,E66,31.1935427058984,Numeric,µg/g · LVH_Mass
+B66,Na23,F66,91162.4326278868,Numeric,µg/g · LVH_Mass
+B66,Mg25,G66,<19.6369,Below limit,µg/g · LVH_Mass
+B66,Cl35,H66,--,Dash,µg/g · LVH_Mass
+B66,K39,I66,61518.4409097365,Numeric,µg/g · LVH_Mass
+B66,Ca43,J66,14195.0634369128,Numeric,µg/g · LVH_Mass
+B66,Fe57,K66,66913.4213838625,Numeric,µg/g · LVH_Mass
+B66,Br79,L66,--,Dash,µg/g · LVH_Mass
+B66,Rb85,M66,146.422632468047,Numeric,µg/g · LVH_Mass
+B66,Sr88,N66,111.041305423454,Numeric,µg/g · LVH_Mass
+B66,Ba137,O66,282.256189211012,Numeric,µg/g · LVH_Mass
+B67,Li7,D67,6.73916285320156,Numeric,µg/g · LVH_Mass
+B67,B11,E67,22.2453933711439,Numeric,µg/g · LVH_Mass
+B67,Na23,F67,81387.6812784026,Numeric,µg/g · LVH_Mass
+B67,Mg25,G67,26.7507341769761,Numeric,µg/g · LVH_Mass
+B67,Cl35,H67,--,Dash,µg/g · LVH_Mass
+B67,K39,I67,80727.8304150293,Numeric,µg/g · LVH_Mass
+B67,Ca43,J67,9950.23021692776,Numeric,µg/g · LVH_Mass
+B67,Fe57,K67,71543.3324324391,Numeric,µg/g · LVH_Mass
+B67,Br79,L67,--,Dash,µg/g · LVH_Mass
+B67,Rb85,M67,80.2519499983869,Numeric,µg/g · LVH_Mass
+B67,Sr88,N67,55.0090727024645,Numeric,µg/g · LVH_Mass
+B67,Ba137,O67,523.772816415658,Numeric,µg/g · LVH_Mass
+B68,Li7,D68,37.2672136611988,Numeric,µg/g · LVH_Mass
+B68,B11,E68,10.3468397195698,Numeric,µg/g · LVH_Mass
+B68,Na23,F68,91158.7412713968,Numeric,µg/g · LVH_Mass
+B68,Mg25,G68,58.8265310005726,Numeric,µg/g · LVH_Mass
+B68,Cl35,H68,--,Dash,µg/g · LVH_Mass
+B68,K39,I68,51907.4061162662,Numeric,µg/g · LVH_Mass
+B68,Ca43,J68,10446.6480610915,Numeric,µg/g · LVH_Mass
+B68,Fe57,K68,79101.3552647941,Numeric,µg/g · LVH_Mass
+B68,Br79,L68,--,Dash,µg/g · LVH_Mass
+B68,Rb85,M68,162.846560629533,Numeric,µg/g · LVH_Mass
+B68,Sr88,N68,96.4135332078779,Numeric,µg/g · LVH_Mass
+B68,Ba137,O68,313.121052478204,Numeric,µg/g · LVH_Mass
+B69,Li7,D69,3.95970676056899,Numeric,µg/g · LVH_Mass
+B69,B11,E69,17.3858067743566,Numeric,µg/g · LVH_Mass
+B69,Na23,F69,93528.8278957857,Numeric,µg/g · LVH_Mass
+B69,Mg25,G69,62.0494642289439,Numeric,µg/g · LVH_Mass
+B69,Cl35,H69,--,Dash,µg/g · LVH_Mass
+B69,K39,I69,67501.2896784474,Numeric,µg/g · LVH_Mass
+B69,Ca43,J69,7525.52753873732,Numeric,µg/g · LVH_Mass
+B69,Fe57,K69,65215.5894593172,Numeric,µg/g · LVH_Mass
+B69,Br79,L69,--,Dash,µg/g · LVH_Mass
+B69,Rb85,M69,70.3369653593865,Numeric,µg/g · LVH_Mass
+B69,Sr88,N69,48.1058835349003,Numeric,µg/g · LVH_Mass
+B69,Ba137,O69,591.241362790495,Numeric,µg/g · LVH_Mass
+B70,Li7,D70,7.17615098727654,Numeric,µg/g · LVH_Mass
+B70,B11,E70,14.759075409953,Numeric,µg/g · LVH_Mass
+B70,Na23,F70,100330.401221311,Numeric,µg/g · LVH_Mass
+B70,Mg25,G70,39.4482243730815,Numeric,µg/g · LVH_Mass
+B70,Cl35,H70,--,Dash,µg/g · LVH_Mass
+B70,K39,I70,60852.5226127752,Numeric,µg/g · LVH_Mass
+B70,Ca43,J70,8629.7128904391,Numeric,µg/g · LVH_Mass
+B70,Fe57,K70,54787.8498099459,Numeric,µg/g · LVH_Mass
+B70,Br79,L70,--,Dash,µg/g · LVH_Mass
+B70,Rb85,M70,97.1665480219334,Numeric,µg/g · LVH_Mass
+B70,Sr88,N70,43.5319228447492,Numeric,µg/g · LVH_Mass
+B70,Ba137,O70,284.943918165731,Numeric,µg/g · LVH_Mass

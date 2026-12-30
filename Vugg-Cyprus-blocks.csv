@@ -1,0 +1,43 @@
+﻿block,sheet,first,last,sample,host,label,n,lo,hi,compare,table_sample,table_host,table_Th,note
+S2,Semail ophiolite,2,7,LR-A-Ep15-Qz2,Quartz,Euhedral crystal,6,280,295,18,LR-A-Ep15-Qz2,Quartz,280–295,
+S8,Semail ophiolite,8,11,LR-A-Ep15-Qz7,Quartz,"Euhedral crystal, growth zone with Epidote",4,275,285,19,LR-A-Ep15-Qz7,Quartz,275–285,
+S12,Semail ophiolite,12,17,LR-A-Ep02a,Quartz,Euhedral crystal,6,275,280,20,LR-A-Ep02a,Quartz,275–280,
+S18,Semail ophiolite,18,22,SG13-20-2 Qz2,Quartz,Euhedral crystal,5,280,290,21,SG13-20-2-Qz2,Quartz,280–290,
+S23,Semail ophiolite,23,27,SG13-41,Epidote,"Epidote-quartz vein,",5,300,310,27,SG13-41,Epidote,300–315,
+S28,Semail ophiolite,28,32,,Quartz,Ep,5,290,305,,,,,Quartz block below SG13-41. Sample field empty.
+S33,Semail ophiolite,33,36,SG13-20-2 Qz3,Quartz,Euhedral crystal,4,295,305,22,SG13-20-2-Qz3,Quartz,295–305,
+S37,Semail ophiolite,37,41,LR17-F-Ep03b Qz 3,Quartz,"Euhedral crystal,",5,265,295,23,LR17-F-Ep03b Qz3,Quartz,270–295,
+S42,Semail ophiolite,42,47,LR17-F-Ep03b Qz 4,Quartz,"Euhedral crystal,",6,220,240,24,LR17-F-Ep03b Qz4,Quartz,220–240,
+S48,Semail ophiolite,48,53,LR-AM-Ep06,Epidote,Euedral crystals,6,275,280,32,LR-AM-Ep06,Epidote,275–280,
+S54,Semail ophiolite,54,57,LR17-WH-SD-Ep03,Quartz,Anhedral matrix quartz,3,200,210,14,LR17-WH-SD-Ep03,Quartz,200,Compare Table 4 rows 14 and 15. Phase and temperature selection unresolved.
+S58,Semail ophiolite,58,61,,,Ep-Qz vein,4,250,260,16,LR17-WH-SD-Ep03,Quartz,250–260,
+S62,Semail ophiolite,62,66,LR17-AB-T07b,Epidote,Euedral crystals,5,365,370,28,LR17-AB-T07b,Epidote,365–370,
+S67,Semail ophiolite,67,68,,Epidote,Euedral crystals,2,310,320,,,,,Sample field empty. Do not inherit a quartz or epidote label from another group.
+S69,Semail ophiolite,69,73,LR17-BUN-Ta,Quartz,Euhedral crystals,5,252,256,31,LR17-BUN-Ta,Quartz,252–256,
+S74,Semail ophiolite,74,78,LR17-BU-Sp02,Quartz,Vesicle fill,5,145,165,11,LR17-BU-Sp02,Quartz,160–180,
+S79,Semail ophiolite,79,82,AB16-4233,Quartz,Qz vesicle fill,2,265,275,12,AB16-4233,Quartz,265–275,
+S83,Semail ophiolite,83,86,LR17-F-Ep03b Qz 3,Quartz,"Euhedral crystal,",4,128,140,13,LR17-F-Ep03b,Quartz,130–140,
+S87,Semail ophiolite,87,91,LR17-BUN-Ta,Quartz,Igneous quartz,0,,,1,LR17-BUN-Ta,Quartz,-,
+S92,Semail ophiolite,92,96,,Quartz,Magm.-Hydr. quartz,3,400,405,2,LR17-BUN-Ta,Quartz,263–273^{2},"LVH and vapour rows together. Compare Table 4 rows 2 and 3. PS here, but the temperatures differ."
+S97,Semail ophiolite,97,101,,Quartz,Magm.-Hydr. quartz,3,263,273,2,LR17-BUN-Ta,Quartz,263–273^{2},"Compare rows 2 and 3. The 263–273 °C liquid–vapour range fits here, with S rather than PS. Halite persists."
+S102,Semail ophiolite,102,105,,Quartz,Hydrothermal quartz,4,383,390,9,LR17-BUN-Ta,Quartz,380–390,
+S106,Semail ophiolite,106,112,,Quartz,Hydrothermal quartz,7,385,390,9,LR17-BUN-Ta,Quartz,380–390,"Spilite follows the J block. K-5 and LA-ICP-MS occur in the host column, without individual run IDs."
+S113,Semail ophiolite,113,120,LR18-WH-T02,Quartz,Magm.-Hydr. quartz,8,380,410,4,LR18-WH-T02,Quartz,380–410,
+S121,Semail ophiolite,121,128,,Quartz,Magm.-Hydr. quartz,2,231,242,,,,,
+S129,Semail ophiolite,129,132,,Quartz,Magm.-Hydr. quartz,2,280,290,,,,,Location Jiltah. Sample field empty.
+S133,Semail ophiolite,133,141,LR-TT-06,Quartz,Magm.-Hydr. quartz,7,422,453,7,LR-TT06,Quartz,422–453,
+S142,Semail ophiolite,142,145,LR17-WR-T01,Quartz,Spilite quartz,3,290,313,,,,,
+S146,Semail ophiolite,146,149,260112-11A,Quartz,"Euhedral quartz crystals,",4,85,106,33,260112-11A,Quartz,144–145,Haduf. Compare by sample only. Temperatures differ from the earlier summary.
+S150,Semail ophiolite,150,152,LR-A-Ep17 Qz 3,Quartz,Syntaxial overgrowth on ,3,144,145,34,LR-A-Ep17,Calcite,75–81,Quartz overgrows earlier quartz. Compare by sample only. The 144–145 °C range occurs under a different sample in Table 4.
+S153,Semail ophiolite,153,157,LR17-A-Cal02,Calcite,Calcite with minor hematite ,5,75,81,36,LR17-A-Cal02,Calcite,62–78,Calcite. Compare Table 4 rows 34 and 36. Temperature and sample labels do not align together.
+S158,Semail ophiolite,158,162,LR17-WH-SD-Ep03,Calcite,Calcite vein filling,5,62,78,37,LR17-WH-SD-Ep03,Quartz,56–72,"Calcite, secondary. Compare Table 4 rows 36 and 37. Host and sample labels do not align together."
+S163,Semail ophiolite,163,165,LR-AH-Ep03,Quartz,Prh-Qz vein filling,3,222,350,35,LR17-AH-03,Quartz,220,Compare the similar Al Malah name in Table 4 row 35. The sample strings and measured range differ.
+T2,Troodos ophiolite,2,4,LR18-Tr06a,Qz,Magm.-Hydr. Quartz,3,340,356,5,LR18-Tr06*,Quartz,340–375,
+T5,Troodos ophiolite,5,7,LR18-Tr06-B,Qz,Magm.-Hydr. Quartz,3,360,375,5,LR18-Tr06*,Quartz,340–375,
+T8,Troodos ophiolite,8,11,LR18-Tr06-B,Qz,Magm.-Hydr. Quartz,2,350,351,5,LR18-Tr06*,Quartz,340–375,Vapour and LVH together. Compare Table 4 rows 5 and 6.
+T12,Troodos ophiolite,12,15,LR18-Tr06-A,Qz,Magm.-Hydr. Quartz,4,360,400,5,LR18-Tr06*,Quartz,340–375,
+T16,Troodos ophiolite,16,17,,Qz,Spilite quartz,2,318,323,10,LR18-Tr06b*,Quartz,318–323,Sample field blank. Compare the spilite context only.
+T18,Troodos ophiolite,18,21,LR18-Tr06,Qz,Epidosite quartz,4,380,390,25,LR18-Tr06*,Quartz,380–390,
+T22,Troodos ophiolite,22,24,,Ep,Ep-Qz,3,275,280,30,LR18-Tr-T06*,Epidote,275–280,LV occurs in J22 under FI number. K22 is blank. Retain the cell positions.
+T25,Troodos ophiolite,25,28,LR18-Tr15,Ep,Cavity filling,4,358,369,29,LR18-Tr15*,Epidote,358–369,
+T29,Troodos ophiolite,29,33,Co-51,Qz,Massive epidosite,5,272,283,17,Co-51*,Quartz,277,The origin is a question mark here. Table 4 lists P.

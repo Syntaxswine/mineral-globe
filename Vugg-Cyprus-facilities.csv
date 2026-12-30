@@ -1,0 +1,17 @@
+﻿id,name,status,district,products,rows,target,markers,note,url
+CYP0002,Mines in Drapia,Assumed active,Larnaca,Bentonite,FAC_CYP0002_01,,,Drapia is not a separate match in the selected boundaries.,https://doi.org/10.5066/P1KEQASH
+CYP0003,Mines in Monagroulli,Assumed active,Larnaca,Bentonite,FAC_CYP0003_01,MONAGROULLI,47 49,Check the district in the yearbook before using this name match.,https://doi.org/10.5066/P1KEQASH
+CYP0004,Mines in Parsata,Inactive,Larnaca,Bentonite,FAC_CYP0004_01,,,Parsata remains a district search. The USGS row is inactive.,https://doi.org/10.5066/P1KEQASH
+CYP0005,Pentakomo Mine,Assumed active,Limassol,Bentonite,FAC_CYP0005_01,PENTAKOMO,50,Compare the bentonite labels and seek the individual licence.,https://doi.org/10.5066/P1KEQASH
+CYP0006,Troulloi Mine,Assumed active,Larnaca,Bentonite,FAC_CYP0006_01,"ARADIPPOU, TROULLOI",15,The GSD massive sulphide mine here is a different commodity from bentonite.,https://doi.org/10.5066/P1KEQASH
+CYP0010,Armenochori Quarry,Assumed active,Limassol,"Stone, crushed",FAC_CYP0010_01,"AMATHOUNTA, ARMENOCHORI",90 91,Crushed stone needs a separate source for the quarry.,https://doi.org/10.5066/P1KEQASH
+CYP0012,Kalavasos Quarry,Assumed active,Larnaca,"Stone, crushed",FAC_CYP0012_01,KALAVASOS,51,A historical ore district shares the locality. It cannot identify a stone quarry.,https://doi.org/10.5066/P1KEQASH
+CYP0013,Vassiliko Quarry,Assumed active,Larnaca,"Stone, crushed",FAC_CYP0013_01,,,Vassiliko is not independently resolved to a community here.,https://doi.org/10.5066/P1KEQASH
+CYP0014,Skouriotissa Mine,Inactive,Nicosia,Cobalt / Copper / Gold / Nickel / Silver,FAC_CYP0014_01 FAC_CYP0014_02 FAC_CYP0014_03 FAC_CYP0014_04 FAC_CYP0014_05 FAC_CYP0014_06,SKOURIOTISSA,6,Six commodity rows share this inactive site. Compare both topographic symbols and the operating periods.,https://doi.org/10.5066/P1KEQASH
+CYP0016,Quarry in Aradippou,Assumed active,Larnaca,Gypsum,FAC_CYP0016_01,"ARADIPPOU,",15,Search the municipality broadly. Compare gypsum with the separate pigment entry.,https://doi.org/10.5066/P1KEQASH
+CYP0018,Quarry in Moni,Assumed active,Limassol,Gypsum,FAC_CYP0018_01,MONI,93,Kato Moni is a different name. A material mismatch is not a site identification.,https://doi.org/10.5066/P1KEQASH
+CYP0019,Quarry in Aradippou,Assumed active,Larnaca,Iron oxide pigments,FAC_CYP0019_01,"ARADIPPOU,",15,Umber is a pigment lead. Several points share the wider municipality.,https://doi.org/10.5066/P1KEQASH
+CYP0024,Poullas Quarry,Assumed active,Paphos,"Stone, crushed",FAC_CYP0024_01,,,Poullas requires a site or permit plan.,https://doi.org/10.5066/P1KEQASH
+CYP0025,Quarry in Kivides,Assumed active,Limassol,"Stone, dimension",FAC_CYP0025_01,KIVIDES,46,Pano and Kato Kivides are both tested. Separate the cutting plant from extraction.,https://doi.org/10.5066/P1KEQASH
+CYP0026,Cutting facility in Kivides,Assumed active,Limassol,"Stone, dimension",FAC_CYP0026_01,KIVIDES,46,The listing concerns cutting. Do not count it as another mine.,https://doi.org/10.5066/P1KEQASH
+CYP0027,Mitsero Mine,Assumed active,Nicosia,Lime,FAC_CYP0027_01,MITSERO,10 12 33 34 35 36,Historic sulphide mines cannot locate a lime operation.,https://doi.org/10.5066/P1KEQASH
