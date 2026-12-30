@@ -65,8 +65,8 @@ for r in tables['links']:
     rows=[v for v in book if v['facility']==r['facility']]
     assert {v['site']for v in rows}=={r['site']}
     assert {v['entry']for v in rows}==set(r['entries'].split(' | '))
-assert len({r['facility']for r in book if r['site']})==1258
-assert sum(bool(r['site'])for r in book)==1588
+assert len({r['facility']for r in book if r['site']})==1270
+assert sum(bool(r['site'])for r in book)==1660
 assert sum(r['ordered']for r in tables['growth'])==4
 assert [r['value']for r in tables['fluid'] if r['unit']=='cm⁻¹']==[1285,1388,1080]
 assert Counter(r['status']for r in tables['phases'])=={'Reported':165,'Ditto mark':28,'Not detected':46,'Not analysed':19}

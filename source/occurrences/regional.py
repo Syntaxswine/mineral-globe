@@ -259,6 +259,8 @@ def generate():
     matra.register(put,links)
     import austrian
     austrian.register(put,links)
+    import wit
+    wit.register(put,links)
     import tanami
     tanami.register(put,links)
     import survey_coasts

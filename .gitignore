@@ -841,6 +841,12 @@ __pycache__/
 !/Vugg-Iris.md
 !/source/occurrences/austrian.py
 !/source/occurrences/austrian.js
+!/Vugg-ReefMap*.csv
+!/Vugg-ReefMap*.json
+!/Vugg-ReefMap.md
+!/source/occurrences/wit.py
+!/source/occurrences/wit.js
+!/source/occurrences/check_reefmap.cjs
 !/Vugg-Tanami*.csv
 !/Vugg-Tanami*.json
 !/Vugg-Tanami.md

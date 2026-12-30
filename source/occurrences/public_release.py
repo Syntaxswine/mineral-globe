@@ -44,8 +44,8 @@ import kukulbey
 original=kukulbey.coverage(m['rows'])
 assert [{k:r[k] for k in original[0]} for r in m['world']]==original
 assert m['world'][-1]['code']=='XK' and sum(r['yearbook_rows'] for r in m['world'])==7964
-assert len(m['rows'])==645434
-assert sum(r[3] not in ('United States','') for r in m['rows'])==464275
+assert len(m['rows'])==645721
+assert sum(r[3] not in ('United States','') for r in m['rows'])==464562
 # Supplemental municipal names and shares for the featured quarry polygon only.
 municipal=csv_rows('Vugg-Lombardy-municipal.csv')
 assert len(municipal)==3234 and {r['site'] for r in municipal}=={k for k in m['regional'] if k.startswith('LOM-')}
@@ -186,6 +186,7 @@ manifest=dict(**json.loads((out/'parts.json').read_bytes()),mine_encoding=mine_c
     overprint_audits={f.name:sha(f) for f in sorted(Path('../..').glob('Vugg-Overprint-*.csv'))},
     langdon_audits={f.name:sha(f)for f in sorted(Path('../..').glob('Vugg-Langdon*'))if f.suffix in ('.json','.csv')},
     iris_audits={f.name:sha(f)for f in sorted((Path('../../Vugg-Iris.json'),*Path('../..').glob('Vugg-Iris-*.csv')))},
+    reefmap_audits={f.name:sha(f)for f in sorted(Path('../..').glob('Vugg-ReefMap*'))if f.suffix in ('.json','.csv')},
     tanami_audits={f.name:sha(f)for f in sorted(Path('../..').glob('Vugg-Tanami*'))if f.suffix in ('.json','.csv')},
     matra_audits={f.name:sha(f)for f in sorted(Path('../..').glob('Vugg-Matra*'))if f.suffix in ('.json','.csv')},
     berg_audits={f.name:sha(f)for f in sorted(Path('../..').glob('Vugg-Berg*'))if f.suffix in ('.json','.csv')},
@@ -205,7 +206,7 @@ manifest=dict(**json.loads((out/'parts.json').read_bytes()),mine_encoding=mine_c
     butte_audits={f.name:sha(f) for f in sorted(Path('../..').glob('Vugg-Butte*')) if f.suffix in ('.csv','.json')},
     tanzania_audits={f.name:sha(f) for f in sorted(Path('../..').glob('Vugg-Tanzania*')) if f.suffix in ('.csv','.json')},
     pipe_audits={f.name:sha(f) for f in sorted(Path('../..').glob('Vugg-Pipes*')) if f.suffix in ('.csv','.json')},
-    reef_audits={f.name:sha(f) for f in sorted(Path('../..').glob('Vugg-Reef*')) if f.suffix in ('.csv','.json')},
+    reef_audits={f.name:sha(f) for f in sorted((Path('../../Vugg-Reef.json'),*Path('../..').glob('Vugg-Reef-*.csv'))) if f.suffix in ('.csv','.json')},
     cabinet_audits={f.name:sha(f) for f in sorted(Path('../..').glob('Vugg-Cabinet*')) if f.suffix in ('.csv','.json')},
     arctic_audits={f.name:sha(f) for f in sorted(Path('../..').glob('Vugg-Arctic*')) if f.suffix in ('.csv','.json') and f.name not in ('Vugg-Arctic.csv','Vugg-Arctic-history.csv')},
     water_audits={f.name:sha(f) for f in sorted(Path('../..').glob('Vugg-Water-*')) if f.name.startswith('Vugg-Water-') and f.suffix in ('.json','.csv')},

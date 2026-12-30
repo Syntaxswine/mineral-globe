@@ -1,5 +1,7 @@
 # What connects a specimen to a working?
 
+[Ontoev, IGEM · 300898](https://syntaxswine.github.io/mineral-globe/#registers/reefmap/archive/300898) describes selected veins from 1956 field material. [Three searches, 100 accessions and six open document requests](Vugg-ReefMap.md#where-to-look-next-for-pit-18) give a path to seek 3/56. The date of that specimen and the link to Buk-4 remain open.
+
 [Check the two Р-153 inventories](https://syntaxswine.github.io/mineral-globe/#registers/iris/archive/2). [Both counters and the corresponding public lists](Vugg-Iris-archive.csv) returned zero item descriptions. The [1955 reserve catalogue entry](Vugg-Iris.md#bukuka-and-replay) remains a lead for a working plan. Neither search ties the 2019 samples to pit 18.
 
 [Recheck the two 1957 catalogue entries](https://syntaxswine.github.io/mineral-globe/#registers/oam/pit/122104) and [the two registers of Bukuka water](Vugg-OAM-repeat.csv). Forty-eight cells trace to one table image. They give no independent replication or tie to pit 18.

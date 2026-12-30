@@ -7,7 +7,7 @@ root=Path('../..')
 manifest=json.loads((root/'provenance.json').read_bytes())
 encoded=(root/'Vugg-Reef.json').read_bytes()
 assert b'const reefData='+encoded.strip()+b';' in (root/'index.html').read_bytes()
-assert set(manifest['reef_audits'])=={f.name for f in root.glob('Vugg-Reef*') if f.suffix in ('.json','.csv')}
+assert set(manifest['reef_audits'])=={f.name for f in (root/'Vugg-Reef.json',*root.glob('Vugg-Reef-*.csv')) if f.suffix in ('.json','.csv')}
 for name,h in manifest['reef_audits'].items():
     assert hashlib.sha256((root/name).read_bytes()).hexdigest()==h,name
 tables={}

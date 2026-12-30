@@ -1,0 +1,97 @@
+﻿row,ResourceID,ResNumID,PropertyName,Intrusion,IntrusionPart,Orebody,ReportingCode,ConfidenceCategory,Pt_grams,Pd_grams,Rh_grams,Au_grams,CitationAbbrev,full_rows,areas
+2,521,16,Bafokeng-Rasimone Mine,Bushveld Complex,western limb,Merensky Reef,SAMREC,probable,66984960,28573272,4395888,4709880,Anglo American Platinum Ltd. (2011),17,SZU-27
+3,520,16,Bafokeng-Rasimone Mine,Bushveld Complex,western limb,Merensky Reef,SAMREC,proved,131043840,55898388,8599752,9214020,Anglo American Platinum Ltd. (2011),17,SZU-27
+4,525,516,Bafokeng-Rasimone Mine,Bushveld Complex,western limb,UG2,SAMREC,proved,89580420,46643598,17298288,926694,Anglo American Platinum Ltd. (2011),17,SZU-13
+5,89,518,Bathopele Mine,Bushveld Complex,western limb,UG2,SAMREC,probable,844250,518830,161175,10745,Anglo American Platinum Ltd. (2011),17,
+6,88,518,Bathopele Mine,Bushveld Complex,western limb,UG2,SAMREC,proved,69165800,42505528,13204380,880292,Anglo American Platinum Ltd. (2011),17,
+7,17,520,Blue Ridge Mine,Bushveld Complex,eastern limb,UG2,JORC,probable,3069062.4,1403288.4,514875.6,65621.4,Aquarius Platinum Ltd. (2011),27,SZU-9
+8,16,520,Blue Ridge Mine,Bushveld Complex,eastern limb,UG2,JORC,proved,37578777.6,17182401.6,6304334.4,803493.6,Aquarius Platinum Ltd. (2011),27,SZU-9
+9,232,4,Bokoni Mine,Bushveld Complex,eastern limb,Merensky Reef,SAMREC,probable,18537904,8697166,1053290,1805640,Anglo American Platinum Ltd. (2011),17,SZU-25
+10,234,503,Bokoni Mine,Bushveld Complex,eastern limb,UG2,SAMREC,probable,44966688,53391104,8971456,1969344,Anglo American Platinum Ltd. (2011),17,SZU-3
+11,231,4,Bokoni Mine,Bushveld Complex,eastern limb,Merensky Reef,SAMREC,proved,53281536,24997344,3027360,5189760,Anglo American Platinum Ltd. (2011),17,SZU-25
+12,233,503,Bokoni Mine,Bushveld Complex,eastern limb,UG2,SAMREC,proved,38202450,45359600,7621900,1673100,Anglo American Platinum Ltd. (2011),17,SZU-3
+13,691,4,Bokoni Mine,Bushveld Complex,eastern limb,Merensky Reef,CIM,probable,18362478,8588901,1184676,1480845,King and others (2012),72,SZU-25
+14,693,503,Bokoni Mine,Bushveld Complex,eastern limb,UG2,CIM,probable,45885084,50255092,9832518,3277506,King and others (2012),72,SZU-3
+15,690,4,Bokoni Mine,Bushveld Complex,eastern limb,Merensky Reef,CIM,proved,53576928,25060176,3456576,4320720,King and others (2012),72,SZU-25
+16,692,503,Bokoni Mine,Bushveld Complex,eastern limb,UG2,CIM,proved,39362400,43111200,8434800,2811600,King and others (2012),72,SZU-3
+17,453,501,Booysendal Project-Booysendal UG2 North Mine,Bushveld Complex,eastern limb,UG2,SAMREC,proved,57573321,32855979,9344361,803816,Northam Platinum Ltd. (2012),100,
+18,581,524,Crocodile River Project-Crocette Mine,Bushveld Complex,western limb,UG2,CIM,probable,5427657.4,2135332.3,901773.8,42536.5,Montpellier (2010),87,
+19,583,527,Crocodile River Project-Maroelabult Mine,Bushveld Complex,western limb,UG2,CIM,probable,5386736.62,2175086.08,866635.86,42482.15,Montpellier (2010),87,SZU-14
+20,582,527,Crocodile River Project-Maroelabult Mine,Bushveld Complex,western limb,UG2,CIM,proved,319478.28,139868.52,52644.24,5161.2,Montpellier (2010),87,SZU-14
+21,585,528,Crocodile River Project-Zandfontein Mine,Bushveld Complex,western limb,UG2,CIM,probable,58193023.68,24131078.4,9281184,649682.88,Montpellier (2010),87,
+22,584,528,Crocodile River Project-Zandfontein Mine,Bushveld Complex,western limb,UG2,CIM,proved,2129923.2,927547.2,343536,34353.6,Montpellier (2010),87,
+23,211,24,Dishaba Mine,Bushveld Complex,western limb,Merensky Reef,SAMREC,probable,28883680,13270880,2066400,1699040,Anglo American Platinum Ltd. (2011),17,SZU-28
+24,213,530,Dishaba Mine,Bushveld Complex,western limb,UG2,SAMREC,probable,59389200,26244000,10886400,680400,Anglo American Platinum Ltd. (2011),17,SZU-16
+25,210,24,Dishaba Mine,Bushveld Complex,western limb,Merensky Reef,SAMREC,proved,27550200,12658200,1971000,1620600,Anglo American Platinum Ltd. (2011),17,SZU-28
+26,212,530,Dishaba Mine,Bushveld Complex,western limb,UG2,SAMREC,proved,185553368,81995760,34013056,2125816,Anglo American Platinum Ltd. (2011),17,SZU-16
+27,38,532,Everest Mine,Bushveld Complex,eastern limb,UG2,JORC,probable,832136,416068,148092,14104,Aquarius Platinum Ltd. (2011),27,SZU-10
+28,37,532,Everest Mine,Bushveld Complex,eastern limb,UG2,JORC,proved,26065728,13032864,4638816,441792,Aquarius Platinum Ltd. (2011),27,SZU-10
+29,396,27,Impala Mine,Bushveld Complex,western limb,Merensky Reef,SAMREC,probable,311657068.8,136404991.8,25476204.6,19258470,Implats (2011),64,SZU-38
+30,398,539,Impala Mine,Bushveld Complex,western limb,UG2,SAMREC,probable,297061318.4,158786936,54370624,4324936,Implats (2011),64,SZU-37
+31,395,27,Impala Mine,Bushveld Complex,western limb,Merensky Reef,SAMREC,proved,29311200,12828825,2396025,1811250,Implats (2011),64,SZU-38
+32,397,539,Impala Mine,Bushveld Complex,western limb,UG2,SAMREC,proved,32795848.8,17530227,6002568,477477,Implats (2011),64,SZU-37
+33,191,64,Khomanani Mine,Bushveld Complex,western limb,Merensky Reef,SAMREC,probable,2499984,1045872,155520,182736,Anglo American Platinum Ltd. (2011),17,
+34,193,550,Khomanani Mine,Bushveld Complex,western limb,UG2,SAMREC,probable,13101000,8146440,2429640,166740,Anglo American Platinum Ltd. (2011),17,
+35,190,64,Khomanani Mine,Bushveld Complex,western limb,Merensky Reef,SAMREC,proved,26095512,10917096,1623360,1907448,Anglo American Platinum Ltd. (2011),17,
+36,192,550,Khomanani Mine,Bushveld Complex,western limb,UG2,SAMREC,proved,26154150,16263126,4850406,332871,Anglo American Platinum Ltd. (2011),17,
+37,199,36,Khuseleka Mine,Bushveld Complex,western limb,Merensky Reef,SAMREC,probable,3985200,1573425,255150,261225,Anglo American Platinum Ltd. (2011),17,
+38,201,551,Khuseleka Mine,Bushveld Complex,western limb,UG2,SAMREC,probable,5637840,3386760,1054560,60840,Anglo American Platinum Ltd. (2011),17,
+39,198,36,Khuseleka Mine,Bushveld Complex,western limb,Merensky Reef,SAMREC,proved,13201344,5212116,845208,865332,Anglo American Platinum Ltd. (2011),17,
+40,200,551,Khuseleka Mine,Bushveld Complex,western limb,UG2,SAMREC,proved,109668220,65879830,20513480,1183470,Anglo American Platinum Ltd. (2011),17,
+41,58,553,Kroondal Mine-Kroondal block,Bushveld Complex,western limb,UG2,JORC,probable,16431660,9244620,3071880,231840,Aquarius Platinum Ltd. (2011),27,SZU-12
+42,57,553,Kroondal Mine-Kroondal block,Bushveld Complex,western limb,UG2,JORC,proved,34943076,19659332,6532568,493024,Aquarius Platinum Ltd. (2011),27,SZU-12
+43,70,554,Kroondal Mine-Siphumelele Tribute Agreement Phase 1 and 3,Bushveld Complex,western limb,UG2,JORC,probable,487797,253455,83931,5817,Aquarius Platinum Ltd. (2011),27,
+44,69,554,Kroondal Mine-Siphumelele Tribute Agreement Phase 1 and 3,Bushveld Complex,western limb,UG2,JORC,proved,5289926.6,2748599,910191.8,63082.6,Aquarius Platinum Ltd. (2011),27,
+45,63,555,Kroondal Mine-Townlands block,Bushveld Complex,western limb,UG2,JORC,probable,11772402.4,6116836,2025575.2,140386.4,Aquarius Platinum Ltd. (2011),27,SZU-11
+46,62,555,Kroondal Mine-Townlands block,Bushveld Complex,western limb,UG2,JORC,proved,36961276.8,19204752,6359606.4,440764.8,Aquarius Platinum Ltd. (2011),27,SZU-11
+47,468,41,Limpopo Project -Dwaalkop Mine,Bushveld Complex,eastern limb,Merensky Reef,SAMREC,probable,40400451,22729707,2992626,5130216,Northam Platinum Ltd. (2012),100,
+48,471,561,Limpopo Project -Dwaalkop Mine,Bushveld Complex,eastern limb,UG2,SAMREC,probable,50048460,45479280,8394540,2337720,Northam Platinum Ltd. (2012),100,
+49,12,565,Mareesburg Mine,Bushveld Complex,eastern limb,UG2,CIM,probable,10173031.92,6326240.28,1476730.44,255237.36,Maynard and Montpellier (2010),83,
+50,47,566,Marikana Project-4 Shaft Orebody Mine,Bushveld Complex,western limb,UG2,SAMREC,probable,1924208.4,1028228.2,330620,19837.2,Aquarius Platinum Ltd. (2011),27,
+51,49,566,Marikana Project-4 Shaft Orebody Mine,Bushveld Complex,western limb,UG2,SAMREC,probable,14936448,7981504,2566400,153984,Aquarius Platinum Ltd. (2011),27,
+52,46,566,Marikana Project-4 Shaft Orebody Mine,Bushveld Complex,western limb,UG2,SAMREC,proved,2736855,1462477.5,470250,28215,Aquarius Platinum Ltd. (2011),27,
+53,48,566,Marikana Project-4 Shaft Orebody Mine,Bushveld Complex,western limb,UG2,SAMREC,proved,32595841.2,17418052.6,5600660,336039.6,Aquarius Platinum Ltd. (2011),27,
+54,393,508,Marula Mine,Bushveld Complex,eastern limb,UG2,SAMREC,probable,46142250,45662850,9707850,1198500,Implats (2011),64,SZU-8
+55,392,508,Marula Mine,Bushveld Complex,eastern limb,UG2,SAMREC,proved,4684680,4636008,985608,121680,Implats (2011),64,SZU-8
+56,373,402,Mimosa Project-South Hill Mine,Great Dyke,Wedza Complex,Main Sulphide Zone (MSZ),SAMREC,probable,21395314.8,16713722.4,1881387.6,3762775.2,Implats (2011),64,SZU-36
+57,372,402,Mimosa Project-South Hill Mine,Great Dyke,Wedza Complex,Main Sulphide Zone (MSZ),SAMREC,proved,35379541.2,27638005.6,3111084.4,6222168.8,Implats (2011),64,SZU-36
+58,224,509,Modikwa Mine,Bushveld Complex,eastern limb,UG2,SAMREC,probable,77114856,79731876,15353184,2442552,Anglo American Platinum Ltd. (2011),17,SZU-5
+59,223,509,Modikwa Mine,Bushveld Complex,eastern limb,UG2,SAMREC,proved,37870560,39155760,7539840,1199520,Anglo American Platinum Ltd. (2011),17,SZU-5
+60,220,700,Mogalakwena Mine,Bushveld Complex,northern limb,Platreef,SAMREC,probable,226033740,267032700,17262720,29130840,Anglo American Platinum Ltd. (2011),17,
+61,218,700,Mogalakwena Mine,Bushveld Complex,northern limb,Platreef,SAMREC,proved,641150448,757445040,48966144,82630368,Anglo American Platinum Ltd. (2011),17,
+62,219,700,Mogalakwena Mine - stockpile,Bushveld Complex,northern limb,Platreef ,SAMREC,stockpile,14329800,16929000,1094400,1846799.9999999998,Anglo American Platinum Ltd. (2011),17,
+63,226,570,Mototolo Mine,Bushveld Complex,eastern limb,UG2,SAMREC,probable,2422224,1664712,385560,58968,Anglo American Platinum Ltd. (2011),17,SZU-4
+64,225,570,Mototolo Mine,Bushveld Complex,eastern limb,UG2,SAMREC,proved,21865164,15027182,3480410,532298,Anglo American Platinum Ltd. (2011),17,SZU-4
+65,563,200,Nkomati Mine,Uitkomst Complex,,MMZ,SAMREC,probable,2819570,8826480,1225900,490360,African Rainbow Minerals Ltd. (2011),10,
+66,567,200,Nkomati Mine,Uitkomst Complex,,MMZ,SAMREC,proved,4760448,14902272,2069760,827904,African Rainbow Minerals Ltd. (2011),10,
+67,568,200,Nkomati Mine,Uitkomst Complex,,MMZ,SAMREC,proved,9310400,29145600,4048000,1619200,African Rainbow Minerals Ltd. (2011),10,
+68,569,200,Nkomati Mine,Uitkomst Complex,,PCMZ,SAMREC,proved,3428334,10732176,1490580,596232,African Rainbow Minerals Ltd. (2011),10,
+69,570,200,Nkomati Mine,Uitkomst Complex,,PCMZ,SAMREC,proved,6187184,19368576,2690080,1076032,African Rainbow Minerals Ltd. (2011),10,
+70,236,572,Pandora Mine,Bushveld Complex,western limb,UG2,SAMREC,probable,33483240,15462360,6451920,222480,Lonmin plc (2011),78,
+71,235,572,Pandora Mine,Bushveld Complex,western limb,UG2,SAMREC,proved,2642780,1220420,509240,17560,Lonmin plc (2011),78,
+72,203,54,Siphumelele Mine,Bushveld Complex,western limb,Merensky Reef,SAMREC,probable,2048592,906912,106128,157584,Anglo American Platinum Ltd. (2011),17,
+73,205,580,Siphumelele Mine,Bushveld Complex,western limb,UG2,SAMREC,probable,13611780,8378370,2432430,171990,Anglo American Platinum Ltd. (2011),17,
+74,202,54,Siphumelele Mine,Bushveld Complex,western limb,Merensky Reef,SAMREC,proved,50565060,22385160,2619540,3889620,Anglo American Platinum Ltd. (2011),17,
+75,204,580,Siphumelele Mine,Bushveld Complex,western limb,UG2,SAMREC,proved,52067136,32048544,9304416,657888,Anglo American Platinum Ltd. (2011),17,
+76,197,584,Thembelani Mine,Bushveld Complex,western limb,UG2,SAMREC,probable,11077200,7078800,2121600,142800,Anglo American Platinum Ltd. (2011),17,
+77,196,584,Thembelani Mine,Bushveld Complex,western limb,UG2,SAMREC,proved,72580095,46381755,13901160,935655,Anglo American Platinum Ltd. (2011),17,
+78,207,59,Tumela Mine,Bushveld Complex,western limb,Merensky Reef,SAMREC,probable,89537112,42381864,7666344,5062680,Anglo American Platinum Ltd. (2011),17,SZU-34
+79,209,585,Tumela Mine,Bushveld Complex,western limb,UG2,SAMREC,probable,193509408,93159090,37917384,2288118,Anglo American Platinum Ltd. (2011),17,SZU-17
+80,206,59,Tumela Mine,Bushveld Complex,western limb,Merensky Reef,SAMREC,proved,4091590,1936730,350330,231350,Anglo American Platinum Ltd. (2011),17,SZU-34
+81,208,585,Tumela Mine,Bushveld Complex,western limb,UG2,SAMREC,proved,163216768,78575640,31981664,1929928,Anglo American Platinum Ltd. (2011),17,SZU-17
+82,222,514,Twickenham Mine,Bushveld Complex,eastern limb,UG2,SAMREC,probable,178645621,195639752,33988262,6217365,Anglo American Platinum Ltd. (2011),17,SZU-2
+83,221,514,Twickenham Mine,Bushveld Complex,eastern limb,UG2,SAMREC,proved,2090781,2289672,397782,72765,Anglo American Platinum Ltd. (2011),17,SZU-2
+84,391,586,Two Rivers Mine,Bushveld Complex,eastern limb,UG2,SAMREC,probable,46560450,27235360,8711310,901170,African Rainbow Minerals Ltd. (2011),10,SZU-6
+85,389,586,Two Rivers Mine,Bushveld Complex,eastern limb,UG2,SAMREC,proved,17622198,10308038.4,3297056.4,341074.8,African Rainbow Minerals Ltd. (2011),10,SZU-6
+86,390,586,Two Rivers Mine - stockpile,Bushveld Complex,eastern limb,UG2,SAMREC,stockpile,18042,10553.6,3375.6,349.2,Implats (2011),64,
+87,217,587,Union Mine,Bushveld Complex,western limb,UG2,SAMREC,probable,44509932,21546684,8126604,372780,Anglo American Platinum Ltd. (2011),17,SZU-18
+88,214,61,Union Mine,Bushveld Complex,western limb,Merensky Reef,SAMREC,proved,1171872,546624,95472,58032,Anglo American Platinum Ltd. (2011),17,SZU-29
+89,216,587,Union Mine,Bushveld Complex,western limb,UG2,SAMREC,proved,114007896,55189752,20815512,954840,Anglo American Platinum Ltd. (2011),17,SZU-18
+90,241,406,Unki East Mine,Great Dyke,Selukwe Subchamber,Main Sulphide Zone (MSZ),SAMREC,probable,50265852,41818686,4484298,7717164,Anglo American Platinum Ltd. (2011),17,SZU-41
+91,240,406,Unki East Mine,Great Dyke,Selukwe Subchamber,Main Sulphide Zone (MSZ),SAMREC,proved,25433694,21159567,2268981,3904758,Anglo American Platinum Ltd. (2011),17,SZU-41
+92,384,,Zimplats Project,Great Dyke,Sebakwe sub-chamber - Hartley Complex,Main Sulphide Zone (MSZ),SAMREC,probable,279348480,216021600,23673600,41428800,Implats (2011),64,
+93,383,,Zimplats Project,Great Dyke,Sebakwe sub-chamber - Hartley Complex,Main Sulphide Zone (MSZ),SAMREC,proved,94457584,73044530,8004880,14008540,Implats (2011),64,
+94,321,62,Zondereinde Mine,Bushveld Complex,western limb,Merensky Reef,SAMREC,probable,54219695.6,25664573.2,4642397.2,3065734,Northam Platinum Ltd. (2011b),99,SZU-30
+95,323,589,Zondereinde Mine,Bushveld Complex,western limb,UG2,SAMREC,probable,79785379.2,38410191,15633621.6,943408.2,Northam Platinum Ltd. (2011b),99,SZU-19
+96,320,62,Zondereinde Mine,Bushveld Complex,western limb,Merensky Reef,SAMREC,proved,8626136.4,4083130.8,738586.8,487746,Northam Platinum Ltd. (2011b),99,SZU-30
+97,322,589,Zondereinde Mine,Bushveld Complex,western limb,UG2,SAMREC,proved,9308726.4,4481397,1824007.2,110069.4,Northam Platinum Ltd. (2011b),99,SZU-19
