@@ -4,6 +4,10 @@
 
 A later event can cut, dissolve or replace an earlier mineral assemblage. Two lists that differ by a single name can suggest where to look. To show which came first, look for a crosscutting vein, a replacement texture, an overgrowth or an independently dated generation. **None of the 54 alignments currently establishes the extent of an overprint.** Two of the most informative examples come from places where a catalogue left something out.
 
+## Zod · a later fluid inside earlier quartz
+
+[Compare the secondary trails with the productive quartz](https://syntaxswine.github.io/mineral-globe/#registers/armenia/fluids/6). In the [1981 study](https://arar.sci.am/Content/118168/file_0.pdf#page=5), lines of secondary inclusions in productive quartz homogenise at 120–140 °C. The productive group gives 300–340 °C. The authors’ description of the trails supplies the relative timing. Two bars with the same sample label alone could not do that. This external comparison leaves the 54 original candidates unchanged. [Inspect the figure and uncertainties](Vugg-Armenia.md).
+
 ## Navan · four stages in one specimen
 
 [Inspect N01001-4](https://syntaxswine.github.io/mineral-globe/#registers/ireland/growth). The section places fibrous calcite after a barren calcite vein that cuts two earlier stages. [Eight appendix rows](Vugg-Irish.md) carry the sample label but no host or growth stage. [Figure 6.12](https://syntaxswine.github.io/mineral-globe/#registers/ireland/plots/106) reproduces all eight temperature and salinity pairs in a calcite plot. This supports the host while leaving the growth stage unresolved. In a different specimen, [N02230-7](Vugg-Irish.md#a-test-of-fluid-change-across-a-vein), the key test is to distinguish the coarse calcite of the blocky vein from younger crosscutting material.

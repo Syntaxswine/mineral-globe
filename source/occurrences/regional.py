@@ -325,6 +325,8 @@ def generate():
     singapore.register(put,links,mine_surveys.table)
     import irish_apm
     irish_apm.register(put,links,mine_surveys.table,records)
+    import armenia
+    armenia.register(put,links)
     import reef_sites
     reef_sites.register(put,links)
     import lux_sites

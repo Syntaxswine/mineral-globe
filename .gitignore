@@ -764,6 +764,14 @@
 !/source/occurrences/check_butte.py
 !/Vugg-MinEx-*.csv
 !/Vugg-MinEx.md
+!/source/occurrences/armenia.py
+!/source/occurrences/check_armenia.py
+!/source/occurrences/armenia.js
+!/Vugg-Armenia-*.csv
+!/Vugg-Armenia.md
+!/Vugg-Armenia.json
+!/Vugg-Armenia-outline.json
+!/Vugg-Armenia-aramus.json
 !/source/occurrences/irish_apm.py
 !/source/occurrences/check_irish.py
 !/source/occurrences/irish.js

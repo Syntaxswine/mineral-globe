@@ -1,0 +1,7 @@
+﻿dataset,grid,east_min,east_max,north_min,north_max,rl_min,rl_max,count,url
+SHA,WGS84_38N,8622376.80,8624554.29,4342674.48,4344926.68,763.73,1091.153,739,https://minedocs.com/21/ShahumyanProject_TR_09302014.pdf#page=127
+UG,WGS84_38N,8623018.00,8623976.28,4342878.88,4344608.03,701.87,771.5,176,https://minedocs.com/21/ShahumyanProject_TR_09302014.pdf#page=127
+UGC,WGS84_38N,8622862.86,8624210.00,4342874.67,4345008.06,617.22,873.08,6853,https://minedocs.com/21/ShahumyanProject_TR_09302014.pdf#page=127
+UGHC,WGS84_38N,8622858.94,8624487.92,4342696.63,4345037.09,510.50,873.33,5820,https://minedocs.com/21/ShahumyanProject_TR_09302014.pdf#page=127
+UGHR,WGS84_38N,8619756.97,8625983.06,4342175.70,4347594.70,510.43,1137.83,1501,https://minedocs.com/21/ShahumyanProject_TR_09302014.pdf#page=127
+UGST,WGS84_38N,8622939.76,8624354.51,4342709.17,4344939.16,510.50,871.68,860,https://minedocs.com/21/ShahumyanProject_TR_09302014.pdf#page=127

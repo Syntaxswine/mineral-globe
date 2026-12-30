@@ -4,13 +4,15 @@
 
 [South of Cananea](https://syntaxswine.github.io/mineral-globe/#mine/TW-3514), a six-square-kilometre patch of industrial land has no mine marker. The second survey covers **99.58%** of it. In the opposite direction the original patch covers just **39.16%**. The engineering map calls the site the new tailings storage facility. This is a good reason to preserve two boundaries and leave the excavation marker elsewhere.
 
+[Aramus and Shahumyan](Vugg-Armenia.md) test this at two scales. Four basalt references fall inside MV-21010. Under the trial survey grid a neighbouring section's marker lies closer to the traced 2008 Avag block than the Avag marker does. At MV-19826 the only public position sits about five metres inside the outline. Its passport coordinate falls outside. [Compare both cases](https://syntaxswine.github.io/mineral-globe/#registers/armenia/bounds).
+
 ## Find the gaps
 
 The new layer uses [Maus et al. v2](https://doi.org/10.1594/PANGAEA.942325), drawn primarily on the 2019 Sentinel-2 cloudless mosaic. It has its own MV IDs and never increments the mine census. In **Maus 2019**, choose **No position or overlap in tested layers**. The same filter on Tang & Werner starts from the other survey.
 
 | Scope | Mapped MV | No public position inside | No position and no tested TW overlap |
 | --- | ---: | ---: | ---: |
-| World | 44,927 | 37,359 | 20,772 |
+| World | 44,927 | 37,358 | 20,772 |
 | China | 8,787 | 8,148 | 3,171 |
 | Russia | 2,826 | 2,634 | 953 |
 | Mexico | 1,584 | 1,241 | 1,078 |
@@ -26,7 +28,7 @@ The new layer uses [Maus et al. v2](https://doi.org/10.1594/PANGAEA.942325), dra
 ### How to reproduce the comparison
 
 1. [Feature ledger](Vugg-Maus-areas.csv) preserves all 44,929 GeoPackage FIDs, source labels and areas. MV-44005 and MV-44649 have self-intersecting rings. Both are withheld without repair. In native EPSG:4326, take one point on the surface of each valid polygon and check it remains inside after rounding to seven decimals.
-2. [Point ledger](Vugg-Maus-points.csv) tests 563,695 public positions against the unsimplified native polygons, including holes. Require strict interior, with no buffer. Keep multiple positions and multiple polygons. There are 23,663 links involving 23,438 inventory IDs. This comparison uses the same public inventory exclusions as Tang & Werner.
+2. [Point ledger](Vugg-Maus-points.csv) tests 563,695 public positions against the unsimplified native polygons, including holes. Require strict interior, with no buffer. Keep multiple positions and multiple polygons. There are 23,664 links involving 23,439 inventory IDs. This comparison uses the same public inventory exclusions as Tang & Werner.
 3. [Area pairs](Vugg-Maus-overlap.csv) project the original vertices to EPSG:6933. MV-44079 passes the native test and loses validity on projection. We skip its comparison and keep its three native hits. Intersect the other 44,926 with all 73,913 screened Tang & Werner polygons. Retain all 36,639 positive intersections. The denominator for each fraction is that polygon’s area in this common grid. No area is inferred from the small diagrams. An absent tested overlap excludes neither contact with an omitted polygon nor a shared operation.
 4. Retain slivers, including 25 smaller than 1 m². The **at least half of each** filter requires the intersection to cover at least 50% of each member using unrounded areas. It keeps 15,255 pairs and 15,199 distinct MV polygons. Many-to-many relations remain. Individual overlaps must not be summed as a union. The 44,820 sketches pass ring and marker checks after simplification. Holes and unsafe diagrams are omitted from the preview only.
 5. The [independent check](source/occurrences/check_maus.py) builds a polygon index for positions and reverses the order of intersection. The two survey teams sometimes used related imagery. Agreement alone cannot establish identity or continuous operation.
