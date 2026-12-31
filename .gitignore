@@ -1013,3 +1013,10 @@ __pycache__/
 !/source/occurrences/lavra.py
 !/source/occurrences/lavra.js
 !/source/occurrences/check_lavra.cjs
+
+!/Vugg-Orebody*.csv
+!/Vugg-Orebody.json
+!/Vugg-Orebody.md
+!/source/occurrences/orebody.py
+!/source/occurrences/orebody.js
+!/source/occurrences/check_orebody.cjs

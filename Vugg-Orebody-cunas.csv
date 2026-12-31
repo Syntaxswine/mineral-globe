@@ -1,0 +1,10 @@
+﻿key,file,page,column,term,label,n,mean,sd,low,high,unit,sha256
+CU1,cunas.pdf,12,1,T-eut,Eutectic,42,-56.2,6.7,-66,-45.6,°C,3edb907ad126dc7c811c5ea8f5845b543e5c7adc67fc5fe21873d91746b2923c
+CU2,cunas.pdf,12,2,Tf-CO2,CO₂ melting,57,-56.6,0.6,-58.9,-55.9,°C,db87e973753a637be8d153d47d9228ff82a9b8a895afec501cfdbd185cb513ae
+CU3,cunas.pdf,12,3,Tff-ice,Final ice melting,57,-29.6,4.0,-35.4,-23.7,°C,988b56c850a8bf3f59cf5e8ef6ed262d0bd94d257df5f8ceb00905b5ba2dd16e
+CU4,cunas.pdf,12,4,T-ffhy,Hydrohalite melting,15,-21.7,2.4,-25.1,-19.1,°C,8e29c983eb0f13bb6a0209dfb8e9f901afef01fc8c3398ca166bc49965b2627e
+CU5,cunas.pdf,12,5,Th-CO2,CO₂ homogenization,57,26.1,1.5,23.9,28.6,°C,cdd679532bb02be5d812f77daefee5f781a8133e916288b575aaae96e118ebd5
+CU6,cunas.pdf,12,6,Th,Bubble homogenization,57,211.4,14.9,190,230,°C,b816cf8b2e63fc330209ba6f3baca4d523d18c480d5599fdbbc9ea825227d8ae
+CU7,cunas.pdf,12,7,T-decrep,Decrepitation,33,350.0,14.5,340,380,°C,762b20bd1c895135854e8c269e9e3aa6b164535609ba65fb91745c298e61bcd3
+CU8,cunas.pdf,12,8,Tm-NaCl,Halite dissolution,57,352.9,16.6,335,380,°C,1e8829c5dde500ce4767e5484e164ae9893e3672fc44140180c15b45ff5189c8
+CU9,cunas.pdf,12,9,Salinity,Salinity,57,40.5,1.8,38.6,43.4,wt% NaCl eq.,c3b6f2c8a99f16658bdecd8f2d365b9aa34d498aae66e20cf767dbbec214c192

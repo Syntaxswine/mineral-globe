@@ -1,0 +1,15 @@
+﻿key,area,event,pair,focus,distance,a,b,both,both_row,both_n,both_focus,other,other_row,other_n,other_focus,balanced
+L01-298643-299669-cut,L01,cut,L01-298643-299669,Zircon,132.8,Albite,Calcite,298643,90052,16,listed,299669,90054,9,unlisted,0
+L01-299409-299410-cut,L01,cut,L01-299409-299410,Zircon,139.5,Albite,Calcite,299409,90631,6,unlisted,299410,90632,5,unlisted,0
+L06-298643-299669-cut,L06,cut,L06-298643-299669,Monazite-(Ce),132.8,Albite,Calcite,298643,90052,16,listed,299669,90054,9,unlisted,0
+L06-299409-299410-cut,L06,cut,L06-299409-299410,Monazite-(Ce),139.5,Albite,Calcite,299409,90631,6,unlisted,299410,90632,5,unlisted,0
+L07-9659-32354-oxide,L07,oxide,L07-9659-32354,Wohlerite,144.5,Magnetite,Hematite,9659,94742,61,unlisted,32354,94743,26,unlisted,0
+L12-9659-32354-oxide,L12,oxide,L12-9659-32354,Britholite-(Ce),144.5,Magnetite,Hematite,9659,94742,61,unlisted,32354,94743,26,unlisted,0
+L27-3793-192814-oxide,L27,oxide,L27-3793-192814,Microcline,54.7,Magnetite,Hematite,192814,217920,17,listed,3793,217919,15,listed,0
+L27-5950-5949-oxide,L27,oxide,L27-5950-5949,Microcline,168.1,Magnetite,Hematite,5950,217931,19,listed,5949,217917,18,listed,0
+L28-3793-192814-oxide,L28,oxide,L28-3793-192814,Muscovite,54.7,Magnetite,Hematite,192814,217920,17,listed,3793,217919,15,listed,0
+L28-5950-5949-oxide,L28,oxide,L28-5950-5949,Muscovite,168.1,Magnetite,Hematite,5950,217931,19,listed,5949,217917,18,listed,0
+L34-298643-299669-cut,L34,cut,L34-298643-299669,Spessartine,132.8,Albite,Calcite,298643,90052,16,unlisted,299669,90054,9,unlisted,0
+L34-299409-299410-cut,L34,cut,L34-299409-299410,Spessartine,139.5,Albite,Calcite,299409,90631,6,unlisted,299410,90632,5,unlisted,0
+L38-270325-294807-corrode,L38,corrode,L38-270325-294807,Staurolite,167.5,Albite,Dolomite,270325,53243,16,unlisted,294807,53249,3,unlisted,0
+L39-270325-294807-corrode,L39,corrode,L39-270325-294807,Kyanite,167.5,Albite,Dolomite,270325,53243,16,unlisted,294807,53249,3,unlisted,0

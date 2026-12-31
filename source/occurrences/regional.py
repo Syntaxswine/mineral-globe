@@ -261,6 +261,8 @@ def generate():
     austrian.register(put,links)
     import wit
     wit.register(put,links)
+    import orebody
+    orebody.register(put,links)
     import lavra
     lavra.register(put,links)
     import tarn
