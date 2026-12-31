@@ -1,0 +1,15 @@
+﻿key,a,b,field,unit,one,two,overlap,lo,hi,gap
+S-SK-salt,S,SK,salt,total equiv. mass%,7.3–11.6,3.8–9.6,overlap,7.3,9.6,0
+S-SK-total_car,S,SK,total_car,°C,302.1 to 583.0,255.8 to 311.7,overlap,302.1,311.7,0
+S-SK-ice,S,SK,ice,°C,−7.7 to −4.2,−6.1 to −2.2,overlap,-6.1,-4.2,0
+S-SK-hydrohalite,S,SK,hydrohalite,°C,−28.0 to −23.2,−23.7 to −23.1,overlap,-23.7,-23.2,0
+S-SK-density,S,SK,density,g/cm³,0.72–1.11,0.68–0.89,overlap,0.72,0.89,0
+S-SK-clathrate,S,SK,clathrate,°C,7.9 to 13.2,0.0 to 13.6,overlap,7.9,13.2,0
+S-SK-melt_car,S,SK,melt_car,°C,−58.0 to −57.5,−57.6 to −56.7,overlap,-57.6,-57.5,0
+S-SK-eutectic,S,SK,eutectic,°C,−55.2 to −53.6,−53.8 to −50.7,overlap,-53.8,-53.6,0
+S-SK-car_L,S,SK,car_L,°C,0.3 to 17.0,18.0 to 24.0,separate,,,1.0
+Q2-Q3-salt,Q2,Q3,salt,total equiv. mass%,13.0–15.0,15.0–20.2,touch,15.0,15.0,0.0
+Q2-Q3-total_aqu,Q2,Q3,total_aqu,°C,130.5 to 206.0,125.5 to 176.2,overlap,130.5,176.2,0
+Q2-Q3-ice,Q2,Q3,ice,°C,−11.2 to −9.0,−19.0 to −11.0,overlap,-11.2,-11.0,0
+Q2-Q3-hydrohalite,Q2,Q3,hydrohalite,°C,−33.0 to −29.2,−37.8 to −29.3,overlap,-33.0,-29.3,0
+Q2-Q3-eutectic,Q2,Q3,eutectic,°C,−42.2 to −48.4,−60.0 to −40.0,overlap,-48.4,-42.2,0

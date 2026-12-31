@@ -1,0 +1,87 @@
+﻿key,rows,test
+HG10,38,ERA only
+HG12,39,candidate
+HM01,1 2,candidate
+HM02,3,ERA only
+HM03,4 5,candidate
+HM04,6 7 8,candidate
+HM05,9 10 11 12,ERA only
+HM07,13,candidate
+HM08,14,candidate
+HM09,16,ERA only
+HM09C,15,candidate
+HM12,5 17,candidate
+HM13A,18,candidate
+HM15,19,candidate
+HM18,20,candidate
+HM19,21,candidate
+HM21,22,candidate
+HM22,23,candidate
+HM23,24,candidate
+HM26A,25,candidate
+HM26B,26,candidate
+HM28,27,candidate
+HM29,28,ERA only
+HM30,29 30,candidate
+HM31,31,candidate
+HM32,32,candidate
+HM33,33 34,candidate
+HM34,35,ERA only
+HM35,36 37,candidate
+SG01,100,candidate
+SG02,101,candidate
+SG03,102,ERA only
+SG04,103,candidate
+SG06,104 105,ERA only
+SG07,106,candidate
+SG08,107,candidate
+SG09,108 109,candidate
+SM02,40 130,ERA only
+SM03,41,candidate
+SM04,42 43,ERA only
+SM05,44,candidate
+SM07,45,ERA only
+SM08,46,ERA only
+SM09A,47,candidate
+SM10,48,candidate
+SM13,49,ERA only
+SM15,50 51,ERA only
+SM15A,52 53,candidate
+SM18,54,candidate
+SM19,55,candidate
+SM22,56 57 58,candidate
+SM23,59,candidate
+SM26,60,candidate
+SM27,61,ERA only
+SM28,62 63 64,ERA only
+SM29,65,ERA only
+SM30,66,candidate
+SM31,67,ERA only
+SM32,68,candidate
+SM34,69,candidate
+SM37,70,candidate
+SM38,79 98,ERA only
+SM41,72,candidate
+SM41A,73,candidate
+SM42,74 75,ERA only
+SM44,76,ERA only
+SM45,77,ERA only
+SM46,78,candidate
+SM48,79 98,ERA only
+SM49,80,candidate
+SM50,81 82,ERA only
+SM51,83,ERA only
+SM52,84,ERA only
+SM59,85,ERA only
+SM61,86,candidate
+SM65,87,ERA only
+SM66,88,candidate
+SM69,89,ERA only
+SM71,90 91,candidate
+SM75,92,ERA only
+SM79,93,candidate
+SM81,94 95,candidate
+SM82,96,ERA only
+SM83,97,candidate
+SM85,98,candidate
+SM86,99,ERA only

@@ -1,0 +1,55 @@
+﻿key,place,focus,eligible,held,total,terms,full,ids,attempts,survive,critical,minimum,Beryl,Ilmenite,Muscovite,Quartz,Zircon
+L01,"Iveland, Norway",Zircon,202,0,202,5,8,32623|32427|49716|49342|2483|14152|49352|2471,202,202,,25,64,25,160,192,42
+L02,"Rainy Creek, Alaska",Pentlandite,74,0,74,1,0,,0,0,,0,0,0,0,19,0
+L03,"Furnace Creek, California",Colemanite,22,0,22,1,0,,0,0,,0,0,0,0,5,0
+L04,"Blacksburg, South Carolina",Phlogopite,114,0,114,5,0,,114,114,,5,6,5,57,50,6
+L05,"Blacksburg, South Carolina",Phlogopite,0,0,98,0,0,,0,0,,0,0,0,0,0,0
+L06,"Iveland, Norway",Monazite-(Ce),202,0,202,5,8,32623|32427|49716|49342|2483|14152|49352|2471,202,202,,25,64,25,160,192,42
+L07,"Larvik, Norway",Wohlerite,77,0,77,4,0,,0,0,,0,0,13,16,19,49
+L08,"Chewelah, Washington",Magnesite,24,0,24,1,0,,0,0,,0,0,0,0,14,0
+L09,"Roseland, Virginia",Ilmenite,11,0,11,3,0,,0,0,,0,0,8,3,6,0
+L10,"Monmouth, Ontario",Zircon,37,0,37,3,0,,0,0,,0,0,0,2,11,17
+L11,"Eigersund, Norway",Ilmenite,18,0,18,3,0,,0,0,32831,0,0,14,0,1,1
+L12,"Larvik, Norway",Britholite-(Ce),77,0,77,4,0,,0,0,,0,0,13,16,19,49
+L13,"Juneau, Alaska",Pyrrhotite,74,1,75,3,0,,0,0,196208,0,0,1,0,57,1
+L14,"Garson, Ontario",Pentlandite,20,1,21,4,0,,0,0,11253,0,0,13,4,10,1
+L15,"Garson, Ontario",Pyrrhotite,20,1,21,4,0,,0,0,11253,0,0,13,4,10,1
+L16,"Koralpe, Austria",Zoisite,15,0,15,5,1,5609,15,15,,2,2,4,6,7,8
+L17,"Gold Hill, Colorado",Coloradoite,219,18,237,3,0,,0,0,,0,6,0,18,79,0
+L18,"Randolph County, Alabama",Muscovite,39,0,39,2,0,,0,0,,0,0,0,15,21,0
+L19,"Tallapoosa County, Alabama",Talc,29,0,29,2,0,,0,0,,0,0,0,5,11,0
+L20,"Bamble, Norway",Muscovite,24,0,24,4,0,,0,0,,0,0,6,12,18,4
+L21,"Franklin, New Jersey",Fluorapatite,85,0,85,4,0,,0,0,,0,0,4,6,15,12
+L22,"Lavrion, Greece",Ankerite,38,0,38,4,0,,0,0,,0,0,2,5,23,7
+L23,"Snow Lake, Manitoba",Pyrrhotite,0,0,10,0,0,,0,0,,0,0,0,0,0,0
+L24,"Mata Azul, Brazil",Schorl,9,0,9,4,0,,0,0,106624,0,4,0,8,8,1
+L25,"Mata Azul, Brazil",Kaolinite,9,0,9,4,0,,0,0,106624,0,4,0,8,8,1
+L26,"Mata Azul, Brazil",Muscovite,9,0,9,4,0,,0,0,106624,0,4,0,8,8,1
+L27,"Topsham, Maine",Microcline,21,0,21,5,0,,21,20,5949,1,13,1,19,20,8
+L28,"Topsham, Maine",Muscovite,21,0,21,5,0,,21,20,5949,1,13,1,19,20,8
+L29,"Porsgrunn, Norway",Aegirine,32,0,32,4,0,,0,0,,0,0,6,10,13,18
+L30,"Clear Creek, Idaho",Zircon,24,0,24,4,0,,0,0,,0,0,4,2,3,11
+L31,"Franklin, New Jersey",Edenite,85,0,85,4,0,,0,0,,0,0,4,6,15,12
+L32,"Stillwater, Montana",Pentlandite,21,0,21,2,0,,0,0,160173 | 305375,0,0,1,0,1,0
+L33,"Clear Creek, Idaho",Zircon,0,0,23,0,0,,0,0,,0,0,0,0,0,0
+L34,"Iveland, Norway",Spessartine,202,0,202,5,8,32623|32427|49716|49342|2483|14152|49352|2471,202,202,,25,64,25,160,192,42
+L35,"Porsgrunn, Norway",Helvine,32,0,32,4,0,,0,0,,0,0,6,10,13,18
+L36,"Black Hills, South Dakota",Triphylite,76,1,77,5,0,,76,75,44847,1,25,1,28,66,3
+L37,"Henry Mountains, Utah",Montroseite,0,0,37,0,0,,0,0,,0,0,0,0,0,0
+L38,"Southern Brittany, France",Staurolite,23,0,23,4,0,,0,0,,0,0,11,2,5,8
+L39,"Southern Brittany, France",Kyanite,23,0,23,4,0,,0,0,,0,0,11,2,5,8
+L40,"Lemhi Pass region, Idaho",Microcline,0,0,84,0,0,,0,0,,0,0,0,0,0,0
+L41,"Val Malenco, Italy",Clinochlore,17,0,17,5,0,,17,16,25891,1,3,6,3,10,1
+L42,"Lemhi Pass region, Idaho",Microcline,62,0,62,2,0,,0,0,,0,0,0,8,39,0
+L43,"Mata Azul, Brazil",Microcline,9,0,9,4,0,,0,0,106624,0,4,0,8,8,1
+L44,"Mata Azul, Brazil",Diaspore,9,0,9,4,0,,0,0,106624,0,4,0,8,8,1
+L45,"Binghi, Australia",Muscovite,100,1,101,5,0,,100,100,,2,3,2,9,53,2
+L46,"Serra de Arga, Portugal",Ferberite,33,0,33,4,0,,0,0,,0,3,2,7,20,0
+L47,"West Eifel, Germany",Forsterite,45,0,45,4,0,,0,0,105701,0,0,1,2,9,3
+L48,"Kalgoorlie, Australia",Muscovite,60,0,60,4,0,,0,0,,0,0,2,18,32,2
+L49,"Lavrion, Greece",Epsomite,38,0,38,4,0,,0,0,,0,0,2,5,23,7
+L50,"Mogok, Myanmar",Danburite,49,0,49,3,0,,0,0,,0,5,0,0,20,8
+L51,"Froland, Norway",Microcline,23,0,23,4,0,,0,0,232725,0,0,1,9,21,2
+L52,"Rogaland, Norway",Ilmenite,25,0,25,5,0,,25,24,107230,1,1,8,3,12,1
+L53,"Mogok, Myanmar",Zircon,49,0,49,3,0,,0,0,,0,5,0,0,20,8
+L54,"Mogok, Myanmar",Chrysoberyl,49,0,49,3,0,,0,0,,0,5,0,0,20,8

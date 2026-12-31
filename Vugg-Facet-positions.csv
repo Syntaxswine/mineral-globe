@@ -1,0 +1,17 @@
+﻿key,med,oid,name,lon,lat,gap,site,url
+32623-8124,32623,8124,Solås,07.9213917,58.4892992,91.9,,https://geo.ngu.no/api/faktaark/mineralressurser2/visImiNasOreOmr.php?objid=8124
+32427-8128,32427,8128,Thorveitit gruva,07.9555810,58.4982700,23.4,,https://geo.ngu.no/api/faktaark/mineralressurser2/visImiNasOreOmr.php?objid=8128
+49716-37223,49716,37223,Storsynken,07.9511610,58.4988240,7.9,NGM-37223,https://geo.ngu.no/api/faktaark/mineralressurser2/visImiNasOreOmr.php?objid=37223
+49342-8132,49342,8132,Tuten 1,07.9314200,58.5013440,86.8,,https://geo.ngu.no/api/faktaark/mineralressurser2/visImiNasOreOmr.php?objid=8132
+49342-40775,49342,40775,Tuten 2,07.9380310,58.5012130,468.4,,https://geo.ngu.no/api/faktaark/mineralressurser2/visImiNasOreOmr.php?objid=40775
+49342-40774,49342,40774,Tuten 3,07.9403040,58.5026690,625.4,,https://geo.ngu.no/api/faktaark/mineralressurser2/visImiNasOreOmr.php?objid=40774
+2483-8140,2483,8140,Frikstad,07.9029200,58.5245860,319.2,,https://geo.ngu.no/api/faktaark/mineralressurser2/visImiNasOreOmr.php?objid=8140
+14152-37199,14152,37199,Andreas sjerp,07.9255510,58.5339470,405.5,NGM-37199,https://geo.ngu.no/api/faktaark/mineralressurser2/visImiNasOreOmr.php?objid=37199
+14152-8151,14152,8151,Katterås,07.9664033,58.5336800,1975.6,,https://geo.ngu.no/api/faktaark/mineralressurser2/visImiNasOreOmr.php?objid=8151
+49352-8171,49352,8171,Undeland,07.9029900,58.5843517,188.0,,https://geo.ngu.no/api/faktaark/mineralressurser2/visImiNasOreOmr.php?objid=8171
+49352-8170,49352,8170,Undeland,07.9012142,58.5861333,411.2,,https://geo.ngu.no/api/faktaark/mineralressurser2/visImiNasOreOmr.php?objid=8170
+2471-8175,2471,8175,Flåt,07.8577250,58.6010233,392.7,,https://geo.ngu.no/api/faktaark/mineralressurser2/visImiNasOreOmr.php?objid=8175
+2471-8173,2471,8173,Landsverk,07.8579900,58.5929417,508.5,,https://geo.ngu.no/api/faktaark/mineralressurser2/visImiNasOreOmr.php?objid=8173
+5609-W07,5609,,W07/08,14 59 30,46 50 21,0.4,,https://mdpi-res.com/d_attachment/minerals/minerals-11-00638/article_deploy/minerals-11-00638-v2.pdf#page=4
+5609-Klem_1,5609,,Klem_1,14 59 18,46 56 16,10965.0,,https://mdpi-res.com/d_attachment/minerals/minerals-11-00638/article_deploy/minerals-11-00638-v2.pdf#page=4
+5609-WB01,5609,,WB01/02,15 02 12,46 44 41,11047.2,,https://mdpi-res.com/d_attachment/minerals/minerals-11-00638/article_deploy/minerals-11-00638-v2.pdf#page=4

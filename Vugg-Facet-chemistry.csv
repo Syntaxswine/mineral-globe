@@ -1,0 +1,8 @@
+﻿key,field,relation,first,second,unit,page,basis
+A,CaCl2:NaCl,about,4,1,ratio,8,Hydrohalite melting
+G,CO2,greater than,60,,mol%,8,Carbonic melting
+T1,CO2,printed range,0.71,0.80,mol%,12,Check fraction versus percent before use
+T2,NaCl/(NaCl+CaCl2),about,0.7,,ratio,12,Hydrohalite melting
+S,NaCl/(NaCl+CaCl2),about,0.7,,ratio,12,Hydrohalite melting
+Q2,NaCl/(NaCl+CaCl2),about,0.4,,ratio,13,Hydrohalite melting
+Q3,NaCl/(NaCl+CaCl2),about,0.3,,ratio,13,Hydrohalite melting

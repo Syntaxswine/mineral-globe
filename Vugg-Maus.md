@@ -1,5 +1,7 @@
 # When two mining surveys draw different boundaries
 
+[MinCan histories](Vugg-Facet.md) put reference positions inside 41 more Maus outlines. Nine of these had no Tang & Werner overlap either. The other survey gains 50 previously unmarked outlines. These are changes in coverage. The two counts can describe some of the same land.
+
 [Ontario permit records](Vugg-Lode.md) supply new interior reference points to 163 Maus footprints, including 124 previously unmatched by either test. A licence boundary can cover more than the excavated area.
 
 [Browse Maus 2019](https://syntaxswine.github.io/mineral-globe/#maus) · [Browse Tang & Werner](https://syntaxswine.github.io/mineral-globe/#footprints) · [Compare countries](https://syntaxswine.github.io/mineral-globe/#coverage)
@@ -14,12 +16,12 @@ The new layer uses [Maus et al. v2](https://doi.org/10.1594/PANGAEA.942325), dra
 
 | Scope | Mapped MV | No public position inside | No position and no tested TW overlap |
 | --- | ---: | ---: | ---: |
-| World | 44,927 | 36,532 | 20,246 |
+| World | 44,927 | 36,491 | 20,237 |
 | China | 8,787 | 8,148 | 3,171 |
 | Russia | 2,826 | 2,634 | 953 |
 | Mexico | 1,584 | 1,241 | 1,078 |
 
-[Country counts](Vugg-Maus-coverage.csv) use the interior reference point and the globe’s map units. The final row retains 199 points with no single supported unit. [Original attribution](Vugg-Maus-original.csv) instead preserves the source’s 145 country groups, including the two rejected geometries. These views can disagree at coasts and borders. The 20,246 candidates together have about 20,544 km² of reported area. They include ancillary land, different dates, and possible classification errors. No mine name, commodity, opening date, closure or operation count follows from an outline.
+[Country counts](Vugg-Maus-coverage.csv) use the interior reference point and the globe’s map units. The final row retains 199 points with no single supported unit. [Original attribution](Vugg-Maus-original.csv) instead preserves the source’s 145 country groups, including the two rejected geometries. These views can disagree at coasts and borders. The 20,237 candidates together have about 20,534 km² of reported area. They include ancillary land, different dates, and possible classification errors. No mine name, commodity, opening date, closure or operation count follows from an outline.
 
 | First checks for the next pass | Area | What to seek |
 | --- | ---: | --- |
@@ -30,7 +32,7 @@ The new layer uses [Maus et al. v2](https://doi.org/10.1594/PANGAEA.942325), dra
 ### How to reproduce the comparison
 
 1. [Feature ledger](Vugg-Maus-areas.csv) preserves all 44,929 GeoPackage FIDs, source labels and areas. MV-44005 and MV-44649 have self-intersecting rings. Both are withheld without repair. In native EPSG:4326, take one point on the surface of each valid polygon and check it remains inside after rounding to seven decimals.
-2. [Point ledger](Vugg-Maus-points.csv) tests 721,068 public positions against the unsimplified native polygons, including holes. Require strict interior, with no buffer. Keep multiple positions and multiple polygons. There are 26,290 links involving 26,065 inventory IDs. This comparison uses the same public inventory exclusions as Tang & Werner.
+2. [Point ledger](Vugg-Maus-points.csv) tests 721,974 public positions against the unsimplified native polygons, including holes. Require strict interior, with no buffer. Keep multiple positions and multiple polygons. There are 26,566 links involving 26,341 inventory IDs. This comparison uses the same public inventory exclusions as Tang & Werner.
 3. [Area pairs](Vugg-Maus-overlap.csv) project the original vertices to EPSG:6933. MV-44079 passes the native test and loses validity on projection. We skip its comparison and keep its three native hits. Intersect the other 44,926 with all 73,913 screened Tang & Werner polygons. Retain all 36,639 positive intersections. The denominator for each fraction is that polygon’s area in this common grid. No area is inferred from the small diagrams. An absent tested overlap excludes neither contact with an omitted polygon nor a shared operation.
 4. Retain slivers, including 25 smaller than 1 m². The **at least half of each** filter requires the intersection to cover at least 50% of each member using unrounded areas. It keeps 15,255 pairs and 15,199 distinct MV polygons. Many-to-many relations remain. Individual overlaps must not be summed as a union. The 44,820 sketches pass ring and marker checks after simplification. Holes and unsafe diagrams are omitted from the preview only.
 5. The [independent check](source/occurrences/check_maus.py) builds a polygon index for positions and reverses the order of intersection. The two survey teams sometimes used related imagery. Agreement alone cannot establish identity or continuous operation.

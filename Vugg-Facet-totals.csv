@@ -1,0 +1,16 @@
+﻿key,row,year,category,kind,official,observed
+2021-Metal,2,2021,금속광산,Metal,2224,
+2021-Nonmetal,3,2021,비금속광산,Nonmetal,2452,
+2021-Coal,4,2021,석탄광산,Coal,439,
+2022-Metal,5,2022,금속광산,Metal,2224,
+2022-Nonmetal,6,2022,비금속광산,Nonmetal,2457,
+2022-Coal,7,2022,석탄광산,Coal,438,
+2023-Metal,8,2023,금속광산,Metal,2225,
+2023-Nonmetal,9,2023,비금속광산,Nonmetal,2473,
+2023-Coal,10,2023,석탄광산,Coal,439,
+2024-Metal,11,2024,금속광산,Metal,2227,2227
+2024-Nonmetal,12,2024,비금속광산,Nonmetal,2481,2481
+2024-Coal,13,2024,석탄광산,Coal,439,439
+2025-Metal,14,2025,금속광산,Metal,2228,
+2025-Nonmetal,15,2025,비금속광산,Nonmetal,2498,
+2025-Coal,16,2025,석탄광산,Coal,442,

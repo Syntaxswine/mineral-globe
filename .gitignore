@@ -978,3 +978,10 @@ __pycache__/
 !/source/occurrences/lode.py
 !/source/occurrences/lode.js
 !/source/occurrences/check_lode.cjs
+
+!/Vugg-Facet*.csv
+!/Vugg-Facet.json
+!/Vugg-Facet.md
+!/source/occurrences/facet.py
+!/source/occurrences/facet.js
+!/source/occurrences/check_facet.cjs

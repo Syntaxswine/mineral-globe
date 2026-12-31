@@ -75,13 +75,16 @@ const mineResearch=(()=>{
      (data.pacific.some(p=>p.code===r.code)?'<button class="inlineButton" data-pacarea="'+r.code+'">Quarry accounts · '+data.pacific.filter(p=>p.code===r.code&&!p.site).length+' unplaced ↗</button>':'')+
      (r.code==='CH'?'<small>swisstopo · 1,609 point records across 11 themes. Multiple materials and faces may share one site. 29 perimeter checks.</small>'+
       link(docs+'Vugg-Swiss.csv','Screened features')+' · '+link('#mine/CHQ-80149','Lengenbach quarry'):'')+
+     (r.code==='KR'?link('#registers/facet/korea','5,147 closed-mine addresses · off map'):'')+
+     (r.code==='CA'?link('#registers/facet/sites','MinCan · 906 mapped histories and 41 held'):'')+
+     (r.code==='AT'?link('#registers/facet/fluids/S','Compare Koralpe inclusion fluids'):'')+
      (r.code==='XK'?link('#trepca','Compare breccia fluids and carbonate growth'):'')+
      (r.code==='TT'?'<small>Mining applications only. The four linked yearbook positions are operator references.</small>'+link('#mine/TTM-10','Tumbason Road · compare editions'):'')+
      (r.code==='MU'?'<small>One property plan. None of the eight yearbook groups has a unique position.</small>'+link('#mine/MUS-1','St Julien · survey'):'')+
      (r.code==='TL'?'<small>Seven licence areas from ten awards. Individual production unknown.</small>'+link('#mine/TLM-7','Hera · inspect vertices'):'')+
      (r.code==='SJ'?'<small>© Norwegian Polar Institute · 3 mine and 24 abandoned mine symbols. Svalbard only. Jan Mayen remains unrepresented.</small>'+link('#mine/NPI-28','Pyramiden · district history'):'')+
      (r.code==='MT'?'<small class="gold">Malta · '+data.alpine.mt.pairs+' licensed quarry IDs linked to '+data.alpine.mt.valid+' valid geometries locally. CC BY-NC-ND 4.0. No licensed shapes or points included. Tal-Warda comes from an independent paper.</small>'+
-      link(data.alpine.malta,'Source metadata')+' · '+link(docs+'source/occurrences/swiss.py','Linkage check'):'')+
+      link('#registers/facet/malta','Check the quarry codes')+' · '+link(data.alpine.malta,'Source metadata')+' · '+link(docs+'source/occurrences/swiss.py','Linkage check'):'')+
      (r.code==='GM'?'<small class="gold">Wassu · a laterite quarry is documented east of the circles. The submitted coordinates land west of them. Position withheld.</small>'+link(docs+'Vugg-Fagaalu.md#wassu-in-the-gambia','Check the two bearings'):'')+
      (r.code==='AS'?'<small>One approximate platform at Faga’alu · no island-wide inventory.</small>'+link('#shore/tutuila','Trace the cut'):'')+
      (data.kafubu.americas.some(t=>t.code===r.code)?link('#registers/kafubu/americas/'+data.kafubu.americas.find(t=>t.code===r.code).key,'USGS · 2013–15')+' · ':'')+

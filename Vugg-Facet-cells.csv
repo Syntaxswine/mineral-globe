@@ -1,0 +1,111 @@
+﻿key,group,field,raw,flag,first,second,unit,method,page,column,ordinal
+N-melt_car,N,melt_car,,blank,,,°C,microthermometry,7,Tm(car) (°C),1
+N-eutectic,N,eutectic,,blank,,,°C,microthermometry,7,Te(ice) (°C),1
+N-hydrohalite,N,hydrohalite,,blank,,,°C,microthermometry,7,Tm(HH) (°C),1
+N-ice,N,ice,,blank,,,°C,microthermometry,7,Tm(ice) (°C),1
+N-clathrate,N,clathrate,,blank,,,°C,microthermometry,7,Tm(Cla) (°C),1
+N-car_L,N,car_L,−150.0 to −148.3 *,range,-150.0,-148.3,°C,microthermometry,8,Th(car) → L (°C),1
+N-car_V,N,car_V,,blank,,,°C,microthermometry,8,Th(car) → V (°C),1
+N-total_aqu,N,total_aqu,,blank,,,°C,microthermometry,8,Thtot(aqu) → L,1
+N-total_car,N,total_car,,blank,,,°C,microthermometry,8,Thtot(car) → L,1
+N-density,N,density,0.43–0.47,range,0.43,0.47,g/cm³,calculation,8,Density,1
+N-salt,N,salt,,blank,,,total equiv. mass%,calculation,8,Salinity,1
+A-melt_car,A,melt_car,,blank,,,°C,microthermometry,7,Tm(car) (°C),2
+A-eutectic,A,eutectic,−61.9 to −58.0,range,-61.9,-58.0,°C,microthermometry,7,Te(ice) (°C),2
+A-hydrohalite,A,hydrohalite,−38.5 to −33.0,range,-38.5,-33.0,°C,microthermometry,7,Tm(HH) (°C),2
+A-ice,A,ice,−8.7 to −4.1,range,-8.7,-4.1,°C,microthermometry,7,Tm(ice) (°C),2
+A-clathrate,A,clathrate,,blank,,,°C,microthermometry,7,Tm(Cla) (°C),2
+A-car_L,A,car_L,,blank,,,°C,microthermometry,8,Th(car) → L (°C),2
+A-car_V,A,car_V,,blank,,,°C,microthermometry,8,Th(car) → V (°C),2
+A-total_aqu,A,total_aqu,192.6 to 321.0,range,192.6,321.0,°C,microthermometry,8,Thtot(aqu) → L,2
+A-total_car,A,total_car,,blank,,,°C,microthermometry,8,Thtot(car) → L,2
+A-density,A,density,0.76–0.99,range,0.76,0.99,g/cm³,calculation,8,Density,2
+A-salt,A,salt,7.2–12.8,range,7.2,12.8,total equiv. mass%,calculation,8,Salinity,2
+G-melt_car,G,melt_car,−65.3 to −56.6,range,-65.3,-56.6,°C,microthermometry,7,Tm(car) (°C),3
+G-eutectic,G,eutectic,,blank,,,°C,microthermometry,7,Te(ice) (°C),3
+G-hydrohalite,G,hydrohalite,,blank,,,°C,microthermometry,7,Tm(HH) (°C),3
+G-ice,G,ice,,blank,,,°C,microthermometry,7,Tm(ice) (°C),3
+G-clathrate,G,clathrate,,blank,,,°C,microthermometry,7,Tm(Cla) (°C),3
+G-car_L,G,car_L,−60.0 to 22.0,range,-60.0,22.0,°C,microthermometry,8,Th(car) → L (°C),3
+G-car_V,G,car_V,,blank,,,°C,microthermometry,8,Th(car) → V (°C),3
+G-total_aqu,G,total_aqu,,blank,,,°C,microthermometry,8,Thtot(aqu) → L,3
+G-total_car,G,total_car,,blank,,,°C,microthermometry,8,Thtot(car) → L,3
+G-density,G,density,0.61–1.16,range,0.61,1.16,g/cm³,calculation,8,Density,3
+G-salt,G,salt,,blank,,,total equiv. mass%,calculation,8,Salinity,3
+T1-melt_car,T1,melt_car,−60.0 to −58.7,range,-60.0,-58.7,°C,microthermometry,7,Tm(car) (°C),4
+T1-eutectic,T1,eutectic,,blank,,,°C,microthermometry,7,Te(ice) (°C),4
+T1-hydrohalite,T1,hydrohalite,,blank,,,°C,microthermometry,7,Tm(HH) (°C),4
+T1-ice,T1,ice,,blank,,,°C,microthermometry,7,Tm(ice) (°C),4
+T1-clathrate,T1,clathrate,,blank,,,°C,microthermometry,7,Tm(Cla) (°C),4
+T1-car_L,T1,car_L,−54.9 to −32.8,range,-54.9,-32.8,°C,microthermometry,8,Th(car) → L (°C),4
+T1-car_V,T1,car_V,,blank,,,°C,microthermometry,8,Th(car) → V (°C),4
+T1-total_aqu,T1,total_aqu,,blank,,,°C,microthermometry,8,Thtot(aqu) → L,4
+T1-total_car,T1,total_car,,blank,,,°C,microthermometry,8,Thtot(car) → L,4
+T1-density,T1,density,0.80–0.85,range,0.80,0.85,g/cm³,calculation,8,Density,4
+T1-salt,T1,salt,,blank,,,total equiv. mass%,calculation,8,Salinity,4
+T2-melt_car,T2,melt_car,−61.8 to −58.3,range,-61.8,-58.3,°C,microthermometry,7,Tm(car) (°C),5
+T2-eutectic,T2,eutectic,−54.2 to −46.0,range,-54.2,-46.0,°C,microthermometry,7,Te(ice) (°C),5
+T2-hydrohalite,T2,hydrohalite,−27.2 to −23.8,range,-27.2,-23.8,°C,microthermometry,7,Tm(HH) (°C),5
+T2-ice,T2,ice,−4.5 to −3.1,range,-4.5,-3.1,°C,microthermometry,7,Tm(ice) (°C),5
+T2-clathrate,T2,clathrate,8.5 to 14.5,range,8.5,14.5,°C,microthermometry,7,Tm(Cla) (°C),5
+T2-car_L,T2,car_L,−47.4 to 7.7,range,-47.4,7.7,°C,microthermometry,8,Th(car) → L (°C),5
+T2-car_V,T2,car_V,,blank,,,°C,microthermometry,8,Th(car) → V (°C),5
+T2-total_aqu,T2,total_aqu,,blank,,,°C,microthermometry,8,Thtot(aqu) → L,5
+T2-total_car,T2,total_car,215.1 to 294.5,range,215.1,294.5,°C,microthermometry,8,Thtot(car) → L,5
+T2-density,T2,density,0.18–0.87,range,0.18,0.87,g/cm³,calculation,8,Density,5
+T2-salt,T2,salt,3.2–6.9,range,3.2,6.9,total equiv. mass%,calculation,8,Salinity,5
+S-melt_car,S,melt_car,−58.0 to −57.5,range,-58.0,-57.5,°C,microthermometry,7,Tm(car) (°C),6
+S-eutectic,S,eutectic,−55.2 to −53.6,range,-55.2,-53.6,°C,microthermometry,7,Te(ice) (°C),6
+S-hydrohalite,S,hydrohalite,−28.0 to −23.2,range,-28.0,-23.2,°C,microthermometry,7,Tm(HH) (°C),6
+S-ice,S,ice,−7.7 to −4.2,range,-7.7,-4.2,°C,microthermometry,7,Tm(ice) (°C),6
+S-clathrate,S,clathrate,7.9 to 13.2,range,7.9,13.2,°C,microthermometry,7,Tm(Cla) (°C),6
+S-car_L,S,car_L,0.3 to 17.0,range,0.3,17.0,°C,microthermometry,8,Th(car) → L (°C),6
+S-car_V,S,car_V,,blank,,,°C,microthermometry,8,Th(car) → V (°C),6
+S-total_aqu,S,total_aqu,,blank,,,°C,microthermometry,8,Thtot(aqu) → L,6
+S-total_car,S,total_car,302.1 to 583.0,range,302.1,583.0,°C,microthermometry,8,Thtot(car) → L,6
+S-density,S,density,0.72–1.11,range,0.72,1.11,g/cm³,calculation,8,Density,6
+S-salt,S,salt,7.3–11.6,range,7.3,11.6,total equiv. mass%,calculation,8,Salinity,6
+SK-melt_car,SK,melt_car,−57.6 to −56.7,range,-57.6,-56.7,°C,microthermometry,7,Tm(car) (°C),7
+SK-eutectic,SK,eutectic,−53.8 to −50.7,range,-53.8,-50.7,°C,microthermometry,7,Te(ice) (°C),7
+SK-hydrohalite,SK,hydrohalite,−23.7 to −23.1,range,-23.7,-23.1,°C,microthermometry,7,Tm(HH) (°C),7
+SK-ice,SK,ice,−6.1 to −2.2,range,-6.1,-2.2,°C,microthermometry,7,Tm(ice) (°C),7
+SK-clathrate,SK,clathrate,0.0 to 13.6,range,0.0,13.6,°C,microthermometry,7,Tm(Cla) (°C),7
+SK-car_L,SK,car_L,18.0 to 24.0,range,18.0,24.0,°C,microthermometry,8,Th(car) → L (°C),7
+SK-car_V,SK,car_V,17.6 to 25.3,range,17.6,25.3,°C,microthermometry,8,Th(car) → V (°C),7
+SK-total_aqu,SK,total_aqu,,blank,,,°C,microthermometry,8,Thtot(aqu) → L,7
+SK-total_car,SK,total_car,255.8 to 311.7,range,255.8,311.7,°C,microthermometry,8,Thtot(car) → L,7
+SK-density,SK,density,0.68–0.89,range,0.68,0.89,g/cm³,calculation,8,Density,7
+SK-salt,SK,salt,3.8–9.6,range,3.8,9.6,total equiv. mass%,calculation,8,Salinity,7
+Q1-melt_car,Q1,melt_car,−60.0 to −59.2,range,-60.0,-59.2,°C,microthermometry,7,Tm(car) (°C),8
+Q1-eutectic,Q1,eutectic,,blank,,,°C,microthermometry,7,Te(ice) (°C),8
+Q1-hydrohalite,Q1,hydrohalite,,blank,,,°C,microthermometry,7,Tm(HH) (°C),8
+Q1-ice,Q1,ice,,blank,,,°C,microthermometry,7,Tm(ice) (°C),8
+Q1-clathrate,Q1,clathrate,,blank,,,°C,microthermometry,7,Tm(Cla) (°C),8
+Q1-car_L,Q1,car_L,−25.3 to −5.7,range,-25.3,-5.7,°C,microthermometry,8,Th(car) → L (°C),8
+Q1-car_V,Q1,car_V,−41.0 to −31.1,range,-41.0,-31.1,°C,microthermometry,8,Th(car) → V (°C),8
+Q1-total_aqu,Q1,total_aqu,,blank,,,°C,microthermometry,8,Thtot(aqu) → L,8
+Q1-total_car,Q1,total_car,,blank,,,°C,microthermometry,8,Thtot(car) → L,8
+Q1-density,Q1,density,n.c.,not calculated,,,g/cm³,calculation,8,Density,8
+Q1-salt,Q1,salt,,blank,,,total equiv. mass%,calculation,8,Salinity,8
+Q2-melt_car,Q2,melt_car,~−59.6,approximate,-59.6,,°C,microthermometry,7,Tm(car) (°C),9
+Q2-eutectic,Q2,eutectic,−42.2 to −48.4,range,-42.2,-48.4,°C,microthermometry,7,Te(ice) (°C),9
+Q2-hydrohalite,Q2,hydrohalite,−33.0 to −29.2,range,-33.0,-29.2,°C,microthermometry,7,Tm(HH) (°C),9
+Q2-ice,Q2,ice,−11.2 to −9.0,range,-11.2,-9.0,°C,microthermometry,7,Tm(ice) (°C),9
+Q2-clathrate,Q2,clathrate,,blank,,,°C,microthermometry,7,Tm(Cla) (°C),9
+Q2-car_L,Q2,car_L,−23.2 to −17.2,range,-23.2,-17.2,°C,microthermometry,8,Th(car) → L (°C),9
+Q2-car_V,Q2,car_V,,blank,,,°C,microthermometry,8,Th(car) → V (°C),9
+Q2-total_aqu,Q2,total_aqu,130.5 to 206.0,range,130.5,206.0,°C,microthermometry,8,Thtot(aqu) → L,9
+Q2-total_car,Q2,total_car,n.o.,not observed,,,°C,microthermometry,8,Thtot(car) → L,9
+Q2-density,Q2,density,n.c.,not calculated,,,g/cm³,calculation,8,Density,9
+Q2-salt,Q2,salt,13.0–15.0,range,13.0,15.0,total equiv. mass%,calculation,8,Salinity,9
+Q3-melt_car,Q3,melt_car,,blank,,,°C,microthermometry,7,Tm(car) (°C),10
+Q3-eutectic,Q3,eutectic,−60.0 to −40.0,range,-60.0,-40.0,°C,microthermometry,7,Te(ice) (°C),10
+Q3-hydrohalite,Q3,hydrohalite,−37.8 to −29.3,range,-37.8,-29.3,°C,microthermometry,7,Tm(HH) (°C),10
+Q3-ice,Q3,ice,−19.0 to −11.0,range,-19.0,-11.0,°C,microthermometry,7,Tm(ice) (°C),10
+Q3-clathrate,Q3,clathrate,,blank,,,°C,microthermometry,7,Tm(Cla) (°C),10
+Q3-car_L,Q3,car_L,,blank,,,°C,microthermometry,8,Th(car) → L (°C),10
+Q3-car_V,Q3,car_V,,blank,,,°C,microthermometry,8,Th(car) → V (°C),10
+Q3-total_aqu,Q3,total_aqu,125.5 to 176.2,range,125.5,176.2,°C,microthermometry,8,Thtot(aqu) → L,10
+Q3-total_car,Q3,total_car,,blank,,,°C,microthermometry,8,Thtot(car) → L,10
+Q3-density,Q3,density,1.02–1.10,range,1.02,1.10,g/cm³,calculation,8,Density,10
+Q3-salt,Q3,salt,15.0–20.2,range,15.0,20.2,total equiv. mass%,calculation,8,Salinity,10
