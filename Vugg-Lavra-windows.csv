@@ -1,0 +1,55 @@
+﻿key,place,focus,pairs,contrasts,within_n,within_change,matched_n,matched_change,balance_n,balance_change,joint_n,joint_change,distinct_n,distinct_change
+L01,"Iveland, Norway",Zircon,72,29,61,21,12,1,20,1,12,1,0,0
+L02,"Rainy Creek, Alaska",Pentlandite,1,0,1,0,0,0,0,0,0,0,0,0
+L03,"Furnace Creek, California",Colemanite,1,0,1,0,0,0,1,0,0,0,0,0
+L04,"Blacksburg, South Carolina",Phlogopite,2,0,2,0,1,0,1,0,1,0,1,0
+L05,"Blacksburg, South Carolina",Phlogopite,0,0,0,0,0,0,0,0,0,0,0,0
+L06,"Iveland, Norway",Monazite-(Ce),72,15,61,13,16,4,20,3,13,2,0,0
+L07,"Larvik, Norway",Wohlerite,8,1,8,1,1,0,1,0,0,0,0,0
+L08,"Chewelah, Washington",Magnesite,0,0,0,0,0,0,0,0,0,0,0,0
+L09,"Roseland, Virginia",Ilmenite,0,0,0,0,0,0,0,0,0,0,0,0
+L10,"Monmouth, Ontario",Zircon,2,0,2,0,1,0,1,0,1,0,0,0
+L11,"Eigersund, Norway",Ilmenite,0,0,0,0,0,0,0,0,0,0,0,0
+L12,"Larvik, Norway",Britholite-(Ce),8,1,8,1,1,0,1,0,0,0,0,0
+L13,"Juneau, Alaska",Pyrrhotite,1,0,1,0,0,0,0,0,0,0,0,0
+L14,"Garson, Ontario",Pentlandite,3,0,0,0,0,0,0,0,0,0,0,0
+L15,"Garson, Ontario",Pyrrhotite,3,0,0,0,0,0,0,0,0,0,0,0
+L16,"Koralpe, Austria",Zoisite,0,0,0,0,0,0,0,0,0,0,0,0
+L17,"Gold Hill, Colorado",Coloradoite,147,5,121,5,33,0,37,1,27,0,0,0
+L18,"Randolph County, Alabama",Muscovite,3,0,2,0,2,0,2,0,2,0,0,0
+L19,"Tallapoosa County, Alabama",Talc,0,0,0,0,0,0,0,0,0,0,0,0
+L20,"Bamble, Norway",Muscovite,3,1,2,0,1,0,1,0,1,0,0,0
+L21,"Franklin, New Jersey",Fluorapatite,28,6,15,3,9,1,8,0,7,0,0,0
+L22,"Lavrion, Greece",Ankerite,4,1,2,0,0,0,0,0,0,0,0,0
+L23,"Snow Lake, Manitoba",Pyrrhotite,0,0,0,0,0,0,0,0,0,0,0,0
+L24,"Mata Azul, Brazil",Schorl,0,0,0,0,0,0,0,0,0,0,0,0
+L25,"Mata Azul, Brazil",Kaolinite,0,0,0,0,0,0,0,0,0,0,0,0
+L26,"Mata Azul, Brazil",Muscovite,0,0,0,0,0,0,0,0,0,0,0,0
+L27,"Topsham, Maine",Microcline,10,0,10,0,0,0,0,0,0,0,0,0
+L28,"Topsham, Maine",Muscovite,10,1,10,1,0,0,0,0,0,0,0,0
+L29,"Porsgrunn, Norway",Aegirine,5,1,3,1,1,0,1,0,1,0,0,0
+L30,"Clear Creek, Idaho",Zircon,1,1,0,0,0,0,0,0,0,0,0,0
+L31,"Franklin, New Jersey",Edenite,28,3,15,3,8,0,8,1,7,0,0,0
+L32,"Stillwater, Montana",Pentlandite,0,0,0,0,0,0,0,0,0,0,0,0
+L33,"Clear Creek, Idaho",Zircon,0,0,0,0,0,0,0,0,0,0,0,0
+L34,"Iveland, Norway",Spessartine,72,14,61,11,12,0,20,0,11,0,0,0
+L35,"Porsgrunn, Norway",Helvine,5,1,3,1,1,0,1,0,1,0,0,0
+L36,"Black Hills, South Dakota",Triphylite,4,1,2,0,0,0,0,0,0,0,0,0
+L37,"Henry Mountains, Utah",Montroseite,0,0,0,0,0,0,0,0,0,0,0,0
+L38,"Southern Brittany, France",Staurolite,1,0,1,0,0,0,0,0,0,0,0,0
+L39,"Southern Brittany, France",Kyanite,1,0,1,0,0,0,0,0,0,0,0,0
+L40,"Lemhi Pass region, Idaho",Microcline,0,0,0,0,0,0,0,0,0,0,0,0
+L41,"Val Malenco, Italy",Clinochlore,1,0,0,0,0,0,0,0,0,0,0,0
+L42,"Lemhi Pass region, Idaho",Microcline,8,4,8,4,0,0,0,0,0,0,0,0
+L43,"Mata Azul, Brazil",Microcline,0,0,0,0,0,0,0,0,0,0,0,0
+L44,"Mata Azul, Brazil",Diaspore,0,0,0,0,0,0,0,0,0,0,0,0
+L45,"Binghi, Australia",Muscovite,33,3,22,2,6,0,9,0,5,0,0,0
+L46,"Serra de Arga, Portugal",Ferberite,1,0,0,0,0,0,0,0,0,0,0,0
+L47,"West Eifel, Germany",Forsterite,1,0,1,0,0,0,0,0,0,0,0,0
+L48,"Kalgoorlie, Australia",Muscovite,1,0,1,0,0,0,0,0,0,0,0,0
+L49,"Lavrion, Greece",Epsomite,4,0,2,0,0,0,0,0,0,0,0,0
+L50,"Mogok, Myanmar",Danburite,4,0,3,0,1,0,0,0,0,0,0,0
+L51,"Froland, Norway",Microcline,10,0,10,0,10,0,10,0,10,0,0,0
+L52,"Rogaland, Norway",Ilmenite,0,0,0,0,0,0,0,0,0,0,0,0
+L53,"Mogok, Myanmar",Zircon,4,1,3,1,1,0,0,0,0,0,0,0
+L54,"Mogok, Myanmar",Chrysoberyl,4,0,3,0,1,0,0,0,0,0,0,0

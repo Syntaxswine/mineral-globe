@@ -1,0 +1,40 @@
+﻿file,decision,rows
+2002.csv,Held polygon,10784
+2002.csv,Mapped substance,44147
+2002.csv,No positive amount and quantity with unit and substance,760
+2002.csv,No selected polygon,38401
+2002.csv,Number missing,76545
+2002.csv,Other listed substance,7482
+2002.csv,Other locality,9050
+2002.csv,Other substance,10438
+2007.csv,Held polygon,29591
+2007.csv,Mapped substance,164454
+2007.csv,No positive amount and quantity with unit and substance,3424
+2007.csv,No selected polygon,108417
+2007.csv,Number missing,11026
+2007.csv,Other listed substance,26167
+2007.csv,Other locality,21309
+2007.csv,Other substance,224
+2012.csv,Held polygon,37173
+2012.csv,Mapped substance,254520
+2012.csv,No positive amount and quantity with unit and substance,4422
+2012.csv,No selected polygon,131644
+2012.csv,Number missing,11794
+2012.csv,Other listed substance,36200
+2012.csv,Other locality,23946
+hist.csv,Held polygon,47235
+hist.csv,Mapped substance,371760
+hist.csv,No positive amount and quantity with unit and substance,436
+hist.csv,No selected polygon,109461
+hist.csv,Number missing,9070
+hist.csv,Other listed substance,48607
+hist.csv,Other locality,37741
+hist.csv,Other substance,47
+recent.csv,Held polygon,51921
+recent.csv,Mapped substance,410779
+recent.csv,No positive amount and quantity with unit and substance,719
+recent.csv,No selected polygon,73948
+recent.csv,Number missing,15
+recent.csv,Other listed substance,55450
+recent.csv,Other locality,41536
+recent.csv,Other substance,38

@@ -1,0 +1,36 @@
+﻿file,url,bytes,sha256,scope
+lode116/br.html,https://dadosabertos.anm.gov.br/SIGMINE/PROCESSOS_MINERARIOS/,5747,ccac9f05fbef0b48d12881d0ef9057ec4dd431370a79a3e7cb60b17435807469,SIGMINE · title polygons and documentation
+lode116/data.html,https://www.gov.br/anm/pt-br/acesso-a-informacao/dados-abertos/bases-de-dados/bases-de-dados/,266267,e2286cc696aa71ebf3b6f083c343f4becb45713d37c7088918ce8f6db112febf,SIGMINE · title polygons and documentation
+lode116/meta.json,https://geo.anm.gov.br/arcgis/rest/services/SIGMINE/dados_anm/FeatureServer?f=json,22331,eac8daaf674dfaa700d5ef27e77e8f714c7b1ab99a0ec7ad1ffca64338f5855f,SIGMINE · title polygons and documentation
+lode116/anm.zip,https://dadosabertos.anm.gov.br/SIGMINE/PROCESSOS_MINERARIOS/BRASIL.zip,129466860,ac0598f25649fe270c05d97b49795b90d51b421be2870b93e78908f300535077,SIGMINE · title polygons and documentation
+lode116/geo.html,https://dadosabertos.anm.gov.br/SIGMINE/,891,bfd713f4c17260dfc7ac29499d3f298b38e2522d2eaa38c35ee0d538bf05338c,SIGMINE · title polygons and documentation
+lode116/sig.ods,https://dadosabertos.anm.gov.br/SIGMINE/metadados-sigmine.ods,12821,ecff4042a8f18cbb2bb57f35d21c631709f80d8afd8a7a32371ce647265bee4f,SIGMINE · title polygons and documentation
+lode116/cef.html,https://dadosabertos.anm.gov.br/CFEM/,1169,ba81711aebc2cf42841d3c076f572309c2ee965afb163c61c5c7ec60963249b9,CFEM · collection
+lode116/fees.ods,https://dadosabertos.anm.gov.br/CFEM/metadados-cfem.ods,9970,87cbdbbbc852c9cf83ef0bbe3114e85c259a0e9808b106c191611b7b9bfd7902,CFEM · collection
+lode116/mine.ods,https://dadosabertos.anm.gov.br/SCM/metadados-scm.ods,10858,b3307b93782718aa30ec4e3d4dc400305f6d26812a92d28a77dab49ec153e304,SCM · title registers
+lode116/scm.html,https://dadosabertos.anm.gov.br/SCM/,1817,1679018c25c52ca5256c80fec5219b78df175246dee9bd44f4c9c012ed542f0f,SCM · title registers
+lode116/mun.html,https://geoftp.ibge.gov.br/organizacao_do_territorio/malhas_territoriais/malhas_municipais/municipio_2024/Brasil/,20832,c6ee074f113074e01d07830bd9bdeb45a86af4ac9da36ab3e4253c5f87fe976c,IBGE · municipal boundaries
+lode116/mun.zip,https://geoftp.ibge.gov.br/organizacao_do_territorio/malhas_territoriais/malhas_municipais/municipio_2024/Brasil/BR_Municipios_2024.zip,208153231,bb78a8dc60a8320231f6eda79a8c89f68f0e22f0d81608dc051ee505fc72a1e5,IBGE · municipal boundaries
+lode116/lav.csv,https://dadosabertos.anm.gov.br/SCM/Portaria_de_Lavra.csv,3615256,e0dc8b1a9c8bb64970bfa1e569283362a3e5a06b2eab7ff1382ef958de8c6238,SCM · title registers
+lode116/lic.csv,https://dadosabertos.anm.gov.br/SCM/Licenciamento.csv,4638936,c8dd118ad682958ae44a21f53c05d9f9c6d68e310eb934ef846b2606a7d79c3f,SCM · title registers
+lode116/plg.csv,https://dadosabertos.anm.gov.br/SCM/PLG.csv,725107,2b2db3578ac71a3f7e0477c7b065c8ff2fa49b8f4142b4e620c166411d2b5e52,SCM · title registers
+lode116/pub.csv,https://dadosabertos.anm.gov.br/SCM/Registro_de_Extracao_Publicado.csv,851069,c90700299e89399a9e07e90d776ac05e27f7d191e05c49a94109a9648ea5f15c,SCM · title registers
+lode116/2002.csv,https://dadosabertos.anm.gov.br/CFEM/CFEM_Arrecadacao_2002_2006.csv,25696384,e25dfef0665aae9dc7a5189f31fdf718386170c4c81a955c77afdafc96d9f346,CFEM · collection
+lode116/2007.csv,https://dadosabertos.anm.gov.br/CFEM/CFEM_Arrecadacao_2007_2011.csv,48619269,6bad5e09204b25e93e023577eea2476613e0b8f4c91078841734255c84f625c2,CFEM · collection
+lode116/2012.csv,https://dadosabertos.anm.gov.br/CFEM/CFEM_Arrecadacao_2012_2016.csv,66785309,b1c39807daab60c80ddf7b88f0e53e2c5a9f77bb120edb5006467a2e6cd8c31c,CFEM · collection
+lode116/hist.csv,https://dadosabertos.anm.gov.br/CFEM/CFEM_Arrecadacao_2017_2021.csv,83918433,25c6ea637c486422ca5462050f2505f42e8b8a8d51d0337a7f83d86847b0f8b1,CFEM · collection
+lode116/recent.csv,https://dadosabertos.anm.gov.br/CFEM/CFEM_Arrecadacao_2022_2026.csv,85369925,06de99095119b46c581958b5efa95dc5d64b21fdc821c046c802a153f9a4b02e,CFEM · collection
+lode116/micro.zip,https://dadosabertos.anm.gov.br/SCM/microdados/microdados-scm.zip,182227080,dd195221cac8a17e983bd26efdcf7dc0ed499fcebca987e5c5fb3f69da5aa1fa,ANM · SCM microdata and associations
+lode116/micro.ods,https://dadosabertos.anm.gov.br/SCM/microdados/metadados-microdados-scm.ods,13101,e0d80cf6e750061d508991ebdc4454b5c5bcb363af6da71db15f7f8253b5e06e,ANM · SCM microdata and associations
+lode116/micro.html,https://dadosabertos.anm.gov.br/SCM/microdados/,661,df9d840d13c72f705b994654b33b73dc274167b4296f536a316f2173ca1dd111,ANM · SCM microdata and associations
+lode116/links.pdf,https://dadosabertos.anm.gov.br/SCM/microdados/mer-microdados-scm.pdf,230856,25c441c6eaefcc232448ef18d05f863dc91b31a4d22f17a10e944378fdd7927b,ANM · SCM microdata and associations
+lode116/jur.pdf,https://minedocs.com/24/Juruti-TR-12312021.pdf,4371587,9a4e1ea4b7b8d8c5099e8518427773fa659a077cc4f1d865ed0d64dd80fb6300,SLR · Juruti · Exhibit 96.2
+lode116/yr.pdf,https://pubs.usgs.gov/myb/vol3/2024/myb3-2024-brazil.pdf,617737,d45d68c7c0b2362e4a077c341972431ec72c19ca6ff06f56e059a1c123e9f80a,USGS · 2024 Brazil
+lode116/board.pdf,https://www.gov.br/anm/pt-br/composicao/diretoria-colegiada/reunioes-da-diretoria-colegiada/atas-da-rop/ata-32-reuniao-ordinaria-publica-diretoria-colegiada.pdf,637359,d0308d81dca10deb9f7166c9308c256cc8f94ce6e4bad186fbcb699a2ff14210,ANM 32nd public meeting · §2.3.2
+lode116/protocol.pdf,https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?captchafield=firstAccess&data=01%2F10%2F2021&jornal=515&pagina=104,435712,2107f77442b25c5c1785c6eb7fbac82a03bcd10b08c00923f9e5e275158ee3c1,Diário Oficial · 1 October 2021 · GM 287
+lode116/uf3.pdf,https://repositorio.ufpa.br/server/api/core/bitstreams/3d4c97ab-c47b-40fb-a433-cbcd46af103a/content,5127453,b031d959d471e30f970f4bee09a604e4f25ccd566615d83c88bfc91429d13ed9,Borges 2010 · São Jorge · UFPA
+lode111/ivel.pdf,https://njg.geologi.no/images/NJG_articles/NGT_14_3_4_211-311.pdf,5441318,6d4ab84b3dcd71fffa89123f192bd16ea281db0162180e36055ae5632e5b6688,Bjørlykke 1935 · Iveland · re-read
+lode116/taylor.pdf,https://www.fomsnj.org/PDF/PickingTable/PT58-1.pdf,4295461,718a9880f0842ca3d310565c9007cc679ab0b3d033c21edf6ac6f47002c249e2,The Picking Table · Taylor Road Dump
+lode116/bm.pdf,https://fmm.ru/images/6/60/Kasatkin_1_2020-2_rus.pdf,738068,92759f3cc317276cfa77a2401206eac7b108fa2c26d6e7ed1a47f5490f03baf8,Kasatkin et al. 2020 · MMF 56077
+lode116/sj.html,https://repositorio.ufpa.br/items/a22b5734-423b-4486-b5a4-d776c9c500c1,497773,d6e881706a9cbef471e1f0cbdaf00e9c90afefca16e51b9ff3c4a64ecfd88e3e,UFPA · item metadata
+lode116/buk.html,https://geo.web.ru/druza/l-Bukuka.htm,71703,20436f87335204e5a418916a4040c6ac3a6ab824201688b1629ef3c5aecdd53f,Evseev · caption · Fersman 45305

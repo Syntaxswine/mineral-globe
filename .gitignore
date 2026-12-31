@@ -1006,3 +1006,10 @@ __pycache__/
 !/source/occurrences/tarn.py
 !/source/occurrences/tarn.js
 !/source/occurrences/check_tarn.cjs
+
+!/Vugg-Lavra*.csv
+!/Vugg-Lavra.json
+!/Vugg-Lavra.md
+!/source/occurrences/lavra.py
+!/source/occurrences/lavra.js
+!/source/occurrences/check_lavra.cjs

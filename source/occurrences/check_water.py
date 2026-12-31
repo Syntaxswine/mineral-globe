@@ -43,10 +43,10 @@ def verify(original=False):
   assert (k>0)==(k-wet[label]>0)
  summary=read('coverage')
  assert len(summary)==17
- assert [sum(int(t[k])for t in summary)for k in ['screened','open','eligible','water','no_detection']]==[11184,5421,4971,12,2714]
+ assert [sum(int(t[k])for t in summary)for k in ['screened','open','eligible','water','no_detection']]==[11184,5367,4917,12,2709]
  with (root/'Vugg-Maus-areas.csv').open(encoding='utf-8-sig')as f:
   leads={t['id']for t in csv.DictReader(f)if t['positions']=='0' and t['tang_overlaps']=='0'}
- assert len(leads)==20167
+ assert len(leads)==19959
  assert {t['id']for t in s if t['id']=='MV-42490' and t['open']=='0' and t['valid']=='13487'}=={'MV-42490'}
  assert [(t['open'],t['valid'],t['positive'])for t in s if t['id']=='MV-3391']==[('0','13815','0')]
  assert all((t['id']in leads)==(t['open']=='1')for t in s)
