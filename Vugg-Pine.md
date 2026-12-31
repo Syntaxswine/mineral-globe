@@ -1,5 +1,7 @@
 # What can a single point hide?
 
+[Follow the Sudbury shared point](Vugg-Sud.md) through the Ontario mine cards, original survey map symbols and 58 replays. [Compare the Tuscan points](https://syntaxswine.github.io/mineral-globe/#registers/sud/tuscany) with Italy’s national polygons.
+
 [Compare two Pine records](https://syntaxswine.github.io/mineral-globe/#registers/pine/labels/18813) · [Inspect eight pairs](https://syntaxswine.github.io/mineral-globe/#registers/pine/pools/L45-63090) · [Try another area](https://syntaxswine.github.io/mineral-globe/#registers/pine/areas/L14) · [See a physical overprint](https://syntaxswine.github.io/mineral-globe/#registers/pine/growth/Q3) · [Read a quarry sheet](https://syntaxswine.github.io/mineral-globe/#registers/pine/tuscany/TPQ-25)
 
 ## Three cuts, two catalogue labels, one question

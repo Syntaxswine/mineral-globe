@@ -1,0 +1,18 @@
+﻿file,url,bytes,sha256,scope
+sud110/it.json,https://hub.geosciences-ir.it/catalogo_dati/api/3/action/package_show?id=database-of-italian-quarries-and-hydrogeological-parameters,7311,35b9dc1121ff16b55f516d7525b18c5452c82ab7688b9fb36b5b5f910737f99b,Geosciences IR catalogue · UNITUS DEB
+sud110/cave.zip,https://hub.geosciences-ir.it/git/geosciencesIR-products/datasets/-/raw/main/Database-nazionale-cave/Cave.zip,3031266,7e3f05b0b3b4cacca23bfdf8aa260a1fe7f2732f41f4fb7a974dd48f64f24255,Cave.gpkg · UNITUS DEB · CC BY 4.0
+sud110/arm.pdf,https://prd-0420-geoontario-0000-blob-cge0eud7azhvfsf7.z01.azurefd.net/lrc-geology-documents/publication/ARM09B/ARM09B.pdf,1088357,1f72fbd422fbce5ae53dddaec855022734aa8e0777934d348484a8599e4b91fe,"Ontario Bureau of Mines · ARM09B · district map, context only"
+sud110/1900.pdf,https://prd-0420-geoontario-0000-blob-cge0eud7azhvfsf7.z01.azurefd.net/lrc-geology-documents/publication/ARV09/ARV09.pdf,27620599,4692b86bbf5a49b4b8cb896a27af34a06b63059e689ab7ac3df49a4d5a4c3b83,Ontario Bureau of Mines · ARV09 · pp. 98–99
+sud110/p2602.pdf,https://prd-0420-geoontario-0000-blob-cge0eud7azhvfsf7.z01.azurefd.net/lrc-geology-documents/publication/P2602/P2602.pdf,12022858,65020daa0d109739507fb0db7b6e0014ff802d71deb534bd471dc07b25d77a5a,Ontario Geological Survey · west sheet
+sud110/p2603.pdf,https://prd-0420-geoontario-0000-blob-cge0eud7azhvfsf7.z01.azurefd.net/lrc-geology-documents/publication/P2603/P2603.pdf,34280818,97642d8d8fb6a87c494a3b8bad3f5d91f0287362aa5825c754c4029833a06707,Ontario Geological Survey · east sheet
+sud110/cu.pdf,https://minedocs.com/20/Economic_Geologist_Inc_Sudbury_Foofwall_Type_Mineralization_2008.pdf,2356785,1fca90e0d9ef6103fd8409e2dc7f32a58b916d5e954aa04d3c53161dc47df61d,Péntek et al. (2008) · https://doi.org/10.2113/gsecongeo.103.5.1005
+sud110/b.html,https://www.geologyontario.mndm.gov.on.ca/mndmfiles/mdi/data/records/MDI41I10SW00010.html,10625,71182b6f7530ca630c9777e5cb1348e543733422a4d24c4d8736f2e496609f2f,Ontario MDI · Blezard
+sud110/c.html,https://www.geologyontario.mndm.gov.on.ca/mndmfiles/mdi/data/records/MDI41I06NE00005.html,19423,9a81a5c6582c01c0c319c3eee8761f7fc3e67758a9a5937189223b64f4c621a2,Ontario MDI · Creighton
+sud110/g.html,https://www.geologyontario.mndm.gov.on.ca/mndmfiles/mdi/data/records/MDI41I06NE00013.html,17201,397932478f6b0773f28f9e7f1445e821616069498c1a09cd2ae45f013ef4d77e,Ontario MDI · Gertrude
+sud110/f.html,https://www.geologyontario.mndm.gov.on.ca/mndmfiles/mdi/data/records/MDI41I11SE00005.html,13276,684d2993c5c53b373593e5ae80621357b54b8826fe4dab509dcc964ea70ae67a,Ontario MDI · Frood
+sud110/a05268.html,https://www.geologyontario.mndm.gov.on.ca/mndmfiles/amis/data/records/05268.html,11048,ea7b50f1c389a10e2c8561416c1097b24d320403b871903672bc51e1592f89ef,Ontario AMIS · 05268
+sud110/a05264.html,https://www.geologyontario.mndm.gov.on.ca/mndmfiles/amis/data/records/05264.html,10182,1ecda65ffaa8188dc33372189d97086a96f77269439ce2537f58698524d54eca,Ontario AMIS · 05264
+sud110/a00594.html,https://www.geologyontario.mndm.gov.on.ca/mndmfiles/amis/data/records/00594.html,8377,748f9d3af44c7ae4971d36c652e58c5d9bc820434bdfa44ef633741c066f1376,Ontario AMIS · 00594
+sud110/a05267.html,https://www.geologyontario.mndm.gov.on.ca/mndmfiles/amis/data/records/05267.html,8588,bd36678457cf4c669c0d62c25ea33af091fe0e36274f34693706fde4fdc93578,Ontario AMIS · 05267
+sud110/a04944.html,https://www.geologyontario.mndm.gov.on.ca/mndmfiles/amis/data/records/04944.html,7009,4dc3451fc7e7de3aa4e5e70d635edf05ccd86f2b1effa6c3bf8869dcd270a98d,Ontario AMIS · 04944
+sud110/a05605.html,https://www.geologyontario.mndm.gov.on.ca/mndmfiles/amis/data/records/05605.html,13673,37e70c3de09b1a04c846064529fce4fbcec1df0a43f50b54b1125c1c261ac80c,Ontario AMIS · 05605

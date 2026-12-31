@@ -1,5 +1,7 @@
 # When does a change on the map mean a later event?
 
+[**What happens when four Sudbury mine labels move apart?**](Vugg-Sud.md) Pentlandite and pyrrhotite track the same 16 positive records. [Rerun the comparison](https://syntaxswine.github.io/mineral-globe/#registers/sud/fits/L14-cards), then contrast that evidence with replacement textures preserved at Broken Hammer.
+
 [**What if two lists share one point?**](Vugg-Pine.md) Test all 54 areas. See which pairs appear only when lists are pooled and why the Pine copper minerals do not establish an overprint on the Burtons assemblage.
 
 [**Control for phase first.**](Vugg-Grove.md) In Australia a single inclusion trail contains vapour with higher median copper and brine with higher median lead. [Compare the 54 candidate areas](Vugg-Grove-areas.csv) with the mineral markers in the crystal.
@@ -117,6 +119,8 @@ The bands persist. Yet the [only original-field edge for L02](Vugg-Overprint-ori
 Keep the search reproducible when a quarry account changes the interpretation. Recover the list with the original code and row, read the linked passage and record what carries the order. Refit only as an explicit sensitivity test. A new host or texture can change the question without changing any point in the search.
 
 ## Replaying all 54 candidates
+
+[Try the shared-position tests](Vugg-Sud.md). Across the 54 areas, no single positive-position omission breaks continuity. Two combinations of shared and single omissions open a gap. Check [L45](https://syntaxswine.github.io/mineral-globe/#registers/sud/stress/L45-one-62861) and [L36](https://syntaxswine.github.io/mineral-globe/#registers/sud/stress/L36-one-138354).
 
 The [worldwide search](source/occurrences/mineral-layers/README.md#worldwide) produced 6,526 fits. The [shortlist](https://syntaxswine.github.io/mineral-globe/#mineral-layers/shortlist) keeps representatives with no support in the earlier comparisons for the same source and mineral, a surviving fit after every single-position omission and no line or band for all eligible reporting positions together. The 4 lines and 50 bands occupy **36 geographic windows**, or 39 when separated by source. MED contributes 49 cases, MRDS four and VMS one. The 720 reported positions counted across cases represent 575 distinct coordinate IDs.
 

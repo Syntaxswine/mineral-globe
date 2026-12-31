@@ -1,0 +1,41 @@
+﻿key,group,row,field,column,unit,mean,low,high,n,status,note,locator,layout
+M1-1,M1,1,Vapour loss,Th (L-V)L,°C,134,105,165,8,Within range,,Péntek et al. 2008 · p. 1021 · Table 5 · row 1 · Th (L-V)L,10–12 / 41–53
+M1-2,M1,1,Halite dissolution,Th (L-H)L,°C,298,290,310,5,Within range,,Péntek et al. 2008 · p. 1021 · Table 5 · row 1 · Th (L-H)L,10–12 / 54–66
+M1-3,M1,1,SX1 dissolution,Th (L-SX1)L,°C,454,441,470,5,Within range,,Péntek et al. 2008 · p. 1021 · Table 5 · row 1 · Th (L-SX1)L,10–12 / 67–79
+M1-4,M1,1,SX2 dissolution,Th (L-SX2)L,°C,138,120,185,5,Within range,,Péntek et al. 2008 · p. 1021 · Table 5 · row 1 · Th (L-SX2)L,10–12 / 80–93
+M1-5,M1,1,Total homogenization,Th (total),°C,454,441,470,5,Within range,,Péntek et al. 2008 · p. 1021 · Table 5 · row 1 · Th (total),10–12 / 94–107
+M1-6,M1,1,Eutectic,T eut,°C,,,,,Blank,,Péntek et al. 2008 · p. 1021 · Table 5 · row 1 · T eut,10–12 / 108–121
+M1-7,M1,1,Ice melting,Tm (ice),°C,,,,,Blank,,Péntek et al. 2008 · p. 1021 · Table 5 · row 1 · Tm (ice),10–12 / 122–134
+M1-8,M1,1,Salinity,Salinity,,,,,,Blank,,Péntek et al. 2008 · p. 1021 · Table 5 · row 1 · Salinity,10–12 / 135–156
+M2-1,M2,2,Vapour loss,Th (L-V)L,°C,185,128,225,6,Within range,,Péntek et al. 2008 · p. 1021 · Table 5 · row 2 · Th (L-V)L,14–16 / 41–53
+M2-2,M2,2,Halite dissolution,Th (L-H)L,°C,,,,,Blank,,Péntek et al. 2008 · p. 1021 · Table 5 · row 2 · Th (L-H)L,14–16 / 54–66
+M2-3,M2,2,SX1 dissolution,Th (L-SX1)L,°C,,,,,Blank,,Péntek et al. 2008 · p. 1021 · Table 5 · row 2 · Th (L-SX1)L,14–16 / 67–79
+M2-4,M2,2,SX2 dissolution,Th (L-SX2)L,°C,,,,,Blank,,Péntek et al. 2008 · p. 1021 · Table 5 · row 2 · Th (L-SX2)L,14–16 / 80–93
+M2-5,M2,2,Total homogenization,Th (total),°C,185,128,225,6,Within range,,Péntek et al. 2008 · p. 1021 · Table 5 · row 2 · Th (total),14–16 / 94–107
+M2-6,M2,2,Eutectic,T eut,°C,,,,,Blank,,Péntek et al. 2008 · p. 1021 · Table 5 · row 2 · T eut,14–16 / 108–121
+M2-7,M2,2,Ice melting,Tm (ice),°C,,,,,Blank,,Péntek et al. 2008 · p. 1021 · Table 5 · row 2 · Tm (ice),14–16 / 122–134
+M2-8,M2,2,Salinity,Salinity,,,,,,Blank,,Péntek et al. 2008 · p. 1021 · Table 5 · row 2 · Salinity,14–16 / 135–156
+Q1-1,Q1,3,Vapour loss,Th (L-V)L,°C,196,124,391,22,Within range,,Péntek et al. 2008 · p. 1021 · Table 5 · row 3 · Th (L-V)L,18–20 / 41–53
+Q1-2,Q1,3,Halite dissolution,Th (L-H)L,°C,313,223,363,22,Within range,,Péntek et al. 2008 · p. 1021 · Table 5 · row 3 · Th (L-H)L,18–20 / 54–66
+Q1-3,Q1,3,SX1 dissolution,Th (L-SX1)L,°C,460,415,492,22,Within range,,Péntek et al. 2008 · p. 1021 · Table 5 · row 3 · Th (L-SX1)L,18–20 / 67–79
+Q1-4,Q1,3,SX2 dissolution,Th (L-SX2)L,°C,158,81,430,8,Within range,,Péntek et al. 2008 · p. 1021 · Table 5 · row 3 · Th (L-SX2)L,18–20 / 80–93
+Q1-5,Q1,3,Total homogenization,Th (total),°C,460,415,492,22,Within range,,Péntek et al. 2008 · p. 1021 · Table 5 · row 3 · Th (total),18–20 / 94–107
+Q1-6,Q1,3,Eutectic,T eut,°C,,,,,Blank,,Péntek et al. 2008 · p. 1021 · Table 5 · row 3 · T eut,18–20 / 108–121
+Q1-7,Q1,3,Ice melting,Tm (ice),°C,,,,,Blank,,Péntek et al. 2008 · p. 1021 · Table 5 · row 3 · Tm (ice),18–20 / 122–134
+Q1-8,Q1,3,Salinity,Salinity,wt% NaCl eq,39,33,44,22,Within range,,Péntek et al. 2008 · p. 1021 · Table 5 · row 3 · Salinity,18–20 / 135–156
+QB-1,QB,4,Vapour loss,Th (L-V)L,°C,171,73,260,46,Within range,,Péntek et al. 2008 · p. 1021 · Table 5 · row 4 · Th (L-V)L,22–24 / 41–53
+QB-2,QB,4,Halite dissolution,Th (L-H)L,°C,291,143,371,46,Within range,Table minimum 143 °C. Text on p. 1020 gives 219 °C. Total has a third minimum of 151 °C.,Péntek et al. 2008 · p. 1021 · Table 5 · row 4 · Th (L-H)L,22–24 / 54–66
+QB-3,QB,4,SX1 dissolution,Th (L-SX1)L,°C,,,,,Blank,,Péntek et al. 2008 · p. 1021 · Table 5 · row 4 · Th (L-SX1)L,22–24 / 67–79
+QB-4,QB,4,SX2 dissolution,Th (L-SX2)L,°C,103,70,165,15,Within range,,Péntek et al. 2008 · p. 1021 · Table 5 · row 4 · Th (L-SX2)L,22–24 / 80–93
+QB-5,QB,4,Total homogenization,Th (total),°C,291,151,371,46,Within range,,Péntek et al. 2008 · p. 1021 · Table 5 · row 4 · Th (total),22–24 / 94–107
+QB-6,QB,4,Eutectic,T eut,°C,61,-75,-50,7,Mean outside range,,Péntek et al. 2008 · p. 1021 · Table 5 · row 4 · T eut,22–24 / 108–121
+QB-7,QB,4,Ice melting,Tm (ice),°C,47,-62,-42,7,Mean outside range,Text on p. 1021 gives −62 to −43 °C.,Péntek et al. 2008 · p. 1021 · Table 5 · row 4 · Tm (ice),22–24 / 122–134
+QB-8,QB,4,Salinity,Salinity,wt% NaCl eq,38,29,44,46,Within range,,Péntek et al. 2008 · p. 1021 · Table 5 · row 4 · Salinity,22–24 / 135–156
+Q2-1,Q2,5,Vapour loss,Th (L-V)L,°C,133,105,157,11,Within range,,Péntek et al. 2008 · p. 1021 · Table 5 · row 5 · Th (L-V)L,26–28 / 41–53
+Q2-2,Q2,5,Halite dissolution,Th (L-H)L,°C,,,,,Blank,,Péntek et al. 2008 · p. 1021 · Table 5 · row 5 · Th (L-H)L,26–28 / 54–66
+Q2-3,Q2,5,SX1 dissolution,Th (L-SX1)L,°C,,,,,Blank,,Péntek et al. 2008 · p. 1021 · Table 5 · row 5 · Th (L-SX1)L,26–28 / 67–79
+Q2-4,Q2,5,SX2 dissolution,Th (L-SX2)L,°C,,,,,Blank,,Péntek et al. 2008 · p. 1021 · Table 5 · row 5 · Th (L-SX2)L,26–28 / 80–93
+Q2-5,Q2,5,Total homogenization,Th (total),°C,133,105,157,11,Within range,,Péntek et al. 2008 · p. 1021 · Table 5 · row 5 · Th (total),26–28 / 94–107
+Q2-6,Q2,5,Eutectic,T eut,°C,51,-54,-50,9,Mean outside range,,Péntek et al. 2008 · p. 1021 · Table 5 · row 5 · T eut,26–28 / 108–121
+Q2-7,Q2,5,Ice melting,Tm (ice),°C,-16,-30,-19,9,Mean outside range,"Text on p. 1021 gives −30 to −13 °C, which includes the printed mean.",Péntek et al. 2008 · p. 1021 · Table 5 · row 5 · Tm (ice),26–28 / 122–134
+Q2-8,Q2,5,Salinity,Salinity,wt% CaCl₂ eq,21,17,25,9,Within range,,Péntek et al. 2008 · p. 1021 · Table 5 · row 5 · Salinity,26–28 / 135–156

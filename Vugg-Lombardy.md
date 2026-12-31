@@ -6,7 +6,7 @@ The two Italian surveys answer different questions. Regione Lombardia reports qu
 
 Open [CAVA 1862](https://syntaxswine.github.io/mineral-globe/#registers/lombardy/1862). Choose **52647** to isolate a 30,789.57 m² polygon classified as reclaimed as lake. Compare **52646** for extraction in groundwater and **52644** for the quarry outline chosen as the marker source. These outlines do different jobs. Parts overlap. Adding them would double count land. A reclamation class alone cannot establish current water level, hydraulic connection, flood date or whether the rest of a site is still worked.
 
-[Regione Lombardia · Catasto cave](undefined) · [regional GIS](https://www.cartografia.servizirl.it/arcgis4/rest/services/CATMC/Cave_Miniere_Read/MapServer) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Translated, grouped by CAVA, checked against administrative boundaries, simplified for display and annotated. The national catalogue gives approximate totals. Counts here come from the retrieved service.
+[Regione Lombardia · Catasto cave](https://geodati.gov.it/geoportale/visualizzazione-metadati/scheda-metadati?metadataid=r_lombar:c3967615-07dc-4dc2-9048-e0756084234c) · [regional GIS](https://www.cartografia.servizirl.it/arcgis4/rest/services/CATMC/Cave_Miniere_Read/MapServer) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Translated, grouped by CAVA, checked against administrative boundaries, simplified for display and annotated. The national catalogue gives approximate totals. Counts here come from the retrieved service.
 
 | Evidence | Feature rows | Treatment |
 | --- | ---: | --- |

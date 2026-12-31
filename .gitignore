@@ -963,3 +963,11 @@ __pycache__/
 !/source/occurrences/pine.py
 !/source/occurrences/pine.js
 !/source/occurrences/check_pine.cjs
+
+!/Vugg-Sud*.csv
+!/Vugg-Sud.json
+!/Vugg-Sud.md
+!/source/occurrences/sud.py
+!/source/occurrences/sud.js
+!/source/occurrences/check_sud.cjs
+!/source/occurrences/sud_fit.cjs

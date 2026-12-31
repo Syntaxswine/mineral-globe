@@ -1,0 +1,6 @@
+﻿key,row,setting,host,kind,origin,note
+M1,1,Massive sulfide veins,Quartz,IA,Primary,Total follows the last solid to dissolve. Only five measurements there versus eight for vapour loss.
+M2,2,Massive sulfide veins,Quartz,II,Secondary,Keep the massive-vein row separate. The type II prose on p. 1021 only gives 105–157 °C.
+Q1,3,Silicate–quartz–sulfide veins,Quartz,IA,Primary,"Total tracks SX1. Halite gives approximate NaCl equivalent. Other ions, daughter phases and vapour absence limit calibration."
+QB,4,Silicate–quartz–sulfide veins,Quartz,IB,Primary and early secondary,Mixed trapping stages. IB halite minima differ between the table and prose. The printed melting averages fail their own ranges.
+Q2,5,Silicate–quartz–sulfide veins,Quartz,II,Secondary,CaCl₂ model applied to ice melting. Two averages fail the printed ranges. The prose gives a different warm ice endpoint.

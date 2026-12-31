@@ -261,6 +261,8 @@ def generate():
     austrian.register(put,links)
     import wit
     wit.register(put,links)
+    import sud
+    sud.register(put,links)
     import pine
     pine.register(put,links)
     import grove
