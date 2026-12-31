@@ -14,11 +14,11 @@ def verify(data,rows,table,manifest):
     matches=table('Vugg-footprint-points.csv')
     counts=table('Vugg-footprint-coverage.csv')
     raw=table('Vugg-footprint-studies.csv')
-    assert len(audit)==74548 and len(matches)==manifest['footprint_pairs']==20387
+    assert len(audit)==74548 and len(matches)==manifest['footprint_pairs']==20390
     assert len(data['foot'])==manifest['footprints']==73913
     assert len(counts)==251 and len(raw)==17
     assert not any(k.startswith('TW-') for k in rows)
-    assert len({r['record'] for r in matches})==20107
+    assert len({r['record'] for r in matches})==20110
     positions=defaultdict(list)
     for r in data['rows']:positions[r[7]].append(r[:2])
     for i,x,y in data['extra']:positions[data['rows'][i][7]].append([x,y])

@@ -151,7 +151,7 @@ MS,Montserrat,Montserrat,1,0,MSA 1,Single inventory,country-list,1,0,0,0,0
 MA,Morocco,Morocco,1290,3,MCQ 1152 · MRDS 57 · AFR 40 · MXA 29 · PH 8 · PLY 3 · GIO 1,Multiple inventories,country-list,1285,58,64,6,52
 MZ,Mozambique,Mozambique,50,0,AFR 18 · MXA 15 · MRDS 11 · GCO 3 · WU 2 · WQC 1,Multiple inventories,country-list,51,21,26,3,18
 MM,Myanmar,Burma,347,0,KRE 246 · MRDS 60 · IPP 26 · GCO 9 · QIN 3 · ASI 2 · DIA 1,Multiple inventories,country-list,318,302,305,253,49
-NA,Namibia,Namibia,99,0,MRDS 40 · AFR 27 · MXA 23 · PH 5 · WU 3 · GIO 1,Multiple inventories,country-list,93,33,39,5,28
+NA,Namibia,Namibia,146,0,NMA 47 · MRDS 40 · AFR 27 · MXA 23 · PH 5 · WU 3 · GIO 1,Multiple inventories,country-list,140,33,39,9,24
 NR,Nauru,Nauru,6,0,MRDS 4 · PH 1 · IPP 1,Multiple inventories,country-list,6,2,2,0,2
 NP,Nepal,Nepal,11,0,SWA 4 · ASI 3 · GIO 3 · GCO 1,Multiple inventories,country-list,11,5,8,0,5
 NL,Netherlands,Netherlands,94,84,EMD 84 · EUR 7 · MRDS 3,Multiple inventories,country-list,8,12,18,0,12
@@ -229,7 +229,7 @@ TM,Turkmenistan,Turkmenistan,38,0,NEU 37 · MRDS 1,Multiple inventories,country-
 TC,Turks and Caicos Islands,Turks and Caicos Islands,3,0,ISP 3,Single inventory,country-list,3,0,0,0,0
 TV,Tuvalu,Tuvalu,1,0,GAZ 1,Single inventory,country-list,0,0,0,0,0
 TR,Türkiye,Turkey,266,16,MRDS 150 · MEA 44 · GCO 39 · PLY 16 · GIO 14 · WU 1 · PH 1 · WQC 1,Multiple inventories,country-list,261,101,120,1,100
-UG,Uganda,Uganda,27,1,AFR 10 · MXA 8 · MRDS 7 · PH 2,Multiple inventories,country-list,26,29,35,0,29
+UG,Uganda,Uganda,27,1,AFR 10 · MXA 8 · MRDS 7 · PH 2,Multiple inventories,country-list,26,29,35,2,27
 UA,Ukraine,Ukraine,147,0,GCO 55 · MRDS 29 · NEU 27 · GIO 15 · WU 12 · WQC 5 · SLT 3 · DDP 1,Multiple inventories,country-list,159,35,36,4,31
 AE,United Arab Emirates,United Arab Emirates,25,18,AEQ 22 · MEA 3,Multiple inventories,country-list,25,13,13,1,12
 GB,United Kingdom,United Kingdom,145804,144431,BGP 143944 · WLS 1459 · HEM 257 · EUR 42 · MRDS 32 · GCO 24 · NPM 21 · PLY 15 · WQC 10,Multiple inventories,country-list,144503,449,455,245,204

@@ -69,7 +69,7 @@ The methane peak in vapour is reported at 2914.1 ± 0.3 cm⁻¹ (n = 13). The ca
 
 ## Uganda · two pits share a mining lease
 
-[USGS facility](Vugg-Yearbook.csv) UGA0040, row ID FAC_UGA0040_01 (record 13366), gives Namekara, vermiculite, Namekara Mining Co., Ltd., Manafwa District. It has no type or location in the globe’s [gap list](Vugg-Yearbook-gaps.csv). Of Uganda’s 29 unplaced IDs, 22 have a mine word and a blank facility type. Keep this one in that set.
+[USGS facility](Vugg-Yearbook.csv) UGA0040, row ID FAC_UGA0040_01 (record 13366), gives Namekara, vermiculite, Namekara Mining Co., Ltd., Manafwa District. The facility type is blank. In the initial review 22 of Uganda’s 29 unplaced IDs had a mine word and a blank type. [The lease review](Vugg-Rutile.md) subsequently linked UGA0040 and UGA0039 to earlier operation references. The [current gap list](Vugg-Yearbook-gaps.csv) has 27 unplaced Ugandan IDs, 21 with a mine word and a blank type.
 
 * [Gulf Industrials, July 2011, PDF 3](https://announcements.asx.com.au/asxpdf/20110729/pdf/4201qgq18v2dth.pdf#page=3) shows the expanded lease including an older phosphate mine. It reports 19.5 km². SHA-256 `0962ff096a6473f5e7e346f8fd2580f833f8a310fb2f0ad45dd522d5927ac32a`.
 * [Black Mountain Resources 2016 appraisal, PDF 100, Fig. 1](https://announcements.asx.com.au/asxpdf/20160811/pdf/4397l892352y6m.pdf#page=100) shows the regional grid and spelling Namakera. [PDF 120, Fig. 4 and §§5.2–5.3](https://announcements.asx.com.au/asxpdf/20160811/pdf/4397l892352y6m.pdf#page=120) points to two pits on ML4651. It places the Busumbu deposit about 1 km southeast of Namekara and gives 17.3 km² for the lease. The two reported areas differ. Seek the dated lease diagrams, the Katto Edwards thesis credited on the figure and the mine survey with its coordinate system. Avoid assigning the phosphate borehole or lease centre to the vermiculite working. SHA-256 `0418afc0b95da0ec4387c82498dea1ab7497e2ab0227acfd36159ffed3366218`.
@@ -77,7 +77,7 @@ The methane peak in vapour is reported at 2914.1 ± 0.3 cm⁻¹ (n = 13). The ca
 
 ### Compare the older mapped records
 
-The following are identity leads for the [USGS facilities](https://doi.org/10.5066/P1KEQASH) against the [African inventory](https://doi.org/10.5066/P97EQWXP) and [its mapped rows](Vugg-Kafubu-africa.csv). The IDs are from different systems. Keep all 29 gaps in the yearbook ledger. An unplaced edition can describe a mine already on the globe.
+The following are identity leads for the [USGS facilities](https://doi.org/10.5066/P1KEQASH) against the [African inventory](https://doi.org/10.5066/P97EQWXP) and [its mapped rows](Vugg-Kafubu-africa.csv). The IDs are from different systems. This table preserves the earlier review before those two links. An unplaced edition can describe a mine already on the globe.
 
 | Unplaced record | Globe evidence | What remains open |
 | --- | --- | --- |

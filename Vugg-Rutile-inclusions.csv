@@ -1,0 +1,88 @@
+﻿key,page,table,row,family,chip,fi,phase,type,setting,um,vap,ice,th,mode,halite,nacl,density,melt,hom,mode_co2,cla,co2,ch4,clipped,limit,cell_hash
+OTU322b-2,72,6,1,Aqueous,OTU322b,2,LVS,Primary,Isolated,11,10.0,,221,L,211,32.4,1.11,,,,,,,,,7c77f82740c933bb8cb3eefa650fe369c2a274dd05aada179fbc73c5b32e6ba4
+OTU322b-3,72,6,2,Aqueous,OTU322b,3,LV,Secondary,Trail,10,10.0,-18.3,156,L,,21.2,1.07,,,,,,,,,397a4af685ead7d870cbf846ad339c881ac0fc60e4a62ca45cdbfc975e4582a8
+OTC239b-4,72,6,3,Aqueous,OTC 239b,4,LVS,Secondary,Trail,9,15.0,,187,L,340,41.9,1.23,,,,,,,,Halite dissolves above the listed Th. Do not treat Th alone as disappearance of the last phase.,3c20e34d162e73b146d9f6b9cf99ffce435c8bff7d5fcb3b13f8b802644a9cbc
+OTU322b-4,72,6,4,Aqueous,OTU322b,4,LVS,Primary,Isolated,8,10.0,,,,225,,,,,,,,,,,51057d5911c09b79c65cd050bc1197162c8106f4460cfabc9c5ce1d12c9cdc66
+OTC239e-6,72,6,5,Aqueous,OTC 239e,6,LV,Secondary,Trail,20,10.0,-18.9,287,L,,21.6,0.95,,,,,,,,,5ace365c88c3841609d336c80c26c02df2723a6c552d9d4e875623150f766b47
+OTC239a-7,72,6,6,Aqueous,OTC 239a,7,LV,Primary,Cluster,15,10.0,-15.0,,,,18.6,,,,,,,,,,887d6400b63024d4d2e5736b5f390edfef7f43f94abf3706ea90de78fb73c49f
+OTU322b-7,72,6,7,Aqueous,OTU322b,7,LV,Primary,Isolated,11,20.0,-19.8,,,,22.2,,,,,,,,,,14b37de791194e3c1496c5f87596f8db1f42760350cef3357ac67ffc9e0aa2b0
+OTC239b-8,72,6,8,Aqueous,OTC 239b,8,LV,Secondary,Trail,16,10.0,-19.0,,,,21.7,,,,,,,,,,89e941541c2d1f2d396d6b60922e4440a8245fb53d1bc41d87ee89fa623657b5
+OTC239a-10,72,6,9,Aqueous,OTC 239a,10,LVS,Secondary,Trail,13,10.0,,444,L,374,44.5,1.01,,,,,,,,,9d3eb9d82f0af332291e92315b811314cbb698c9ee2a31244b86e28beced7185
+OTC239e-10,72,6,10,Aqueous,OTC 239e,10,LVS,Secondary,Trail,17,10.0,,356,L,346,42.1,1.07,,,,,,,,,4cb6b5c41a014066b5c0e6fd25639c7f9f86533194443985621259c399b9da45
+OTC239e-11,72,6,11,Aqueous,OTC 239e,11,LVS,Secondary,Trail,9,10.0,,129,L,177,31.4,1.18,,,,,,,,Halite dissolves above the listed Th. Do not treat Th alone as disappearance of the last phase.,29a78533179e156f39f96e788dc954f0aa58619b57bbb83eceda19b9b6753400
+OTC239e-12,72,6,12,Aqueous,OTC 239e,12,LV,Secondary,Trail,15,10.0,-20.8,363,L,,22.9,0.88,,,,,,,,,5b1141bc118336184209a15be45f853fafa2739585a9acfbea2f26cf9ea02a10
+OTC239c-16,72,6,13,Aqueous,OTC 239c,16,LV,Primary,Isolated,15,40.0,-0.5,290,L,,0.9,0.73,,,,,,,,,9f537eaae5dc3c2b76dd03d9fef94c0addf5a8c4d0c8c266e88d0e603a85d437
+OTC239d-29,72,6,14,Aqueous,OTC 239d,29,LVS,Secondary,Trail,16,10.0,,129,L,152,30.0,1.17,,,,,,,,Halite dissolves above the listed Th. Do not treat Th alone as disappearance of the last phase.,6f6251433371a301dea4ada256b11e5e82480f1c7370f2feb22f89319debdb83
+OTC239g-42,72,6,15,Aqueous,OTC 239g,42,LV,Secondary,Trail,37,10.0,-3.0,,,,5.0,,,,,,,,,,6a81e6b5612b30ee0fc6196b3a083e4bc6ee8a13b817e864b83be417ff2c51cf
+OTU322b-1,73,7,1,Aqueous–carbonic,OTU322b,1,LV,primary,,21,20.0,,,,,,,-59.3,-25.4,L,,,,,,7fdec2b9a5dd5ed0e4afbee114d07a55ccc545396c1bc237ce1fe92e5bec1e87
+OTC239a-3,73,7,2,Aqueous–carbonic,OTC 239a,3,LV,primary,,15,15.0,-2.0,225,L,,,,,-32.0,L,2.3,,,isolated,,b69e4b72c92a3dca688a2d88542cd54151644b93939f61714681fb041e05d855
+OTC239e-3,73,7,3,Aqueous–carbonic,OTC 239e,3,LVS,secondary,,22,20.0,-9.3,367,L,,,,,,,,,,cluster,,a6d86d842614deb5a5569f4c8ef07ccecf3e35be15c0ef94a6926dd752d39dbe
+OTC239a-4,73,7,4,Aqueous–carbonic,OTC 239a,4,LV,primary,,8,15.0,,,,,,,,-39.0,L,8.1,,,trail,,a6cefdb618bd7d6b1d0ca1d13e70d62d46b7b0cdbe3c1d003a2a07716e0c85bf
+OTC239e-4,73,7,5,Aqueous–carbonic,OTC 239e,4,LV,Secondary,,11,20.0,-16.6,151,L,,,,,,,0.5,,,cluster,,f0468189d6a2d09f459f77520be2e9de63d68d52dc18f9c5b70e4852ebb469eb
+OTU322b-5,73,7,6,Aqueous–carbonic,OTU322b,5,LV,secondary,,12,30.0,,295,L,,,,,-40.8,L,,,,Trail,Fig. 5-8E also calls this LV inclusion secondary.,a0faefeeb9bd51ee552b5e9dc3ab0e733ed9fb497708086b302c16a961bde9f1
+OTC239e-5,73,7,7,Aqueous–carbonic,OTC 239e,5,LVS,Secondary,,9,10.0,,488,V,,,,,,,2.1,,,trail,,362492ba9b2ba63a5179ce4b58db9a6b52ff8d3c9e57d9ac15af54dcc6a2fe10
+OTU322b-6,73,7,8,Aqueous–carbonic,OTU322b,6,LV,primary,,10,10.0,,384,L,,,,-58.4,-10.7,L,2.2,,,Trail,,b27153a586dc75893c3da2820c332ef2742f969cf223a4d2267037b031ab07da
+OTC239b-6,73,7,9,Aqueous–carbonic,OTC 239b,6,LV,primary,,23,15.0,,,,,,,-58.0,-14.0,L,,,,isolated,,ba54482f6001bf8268c0c12f01e3cd9f160085d8cc22bd852708d237af02564d
+OTC239e-7,73,7,10,Aqueous–carbonic,OTC 239e,7,LV,,,13,90.0,,,,,,,-59.8,-39.3,L,,,,isolated,Blank timing cell in rendered Table 7. No timing assigned.,1805324cdd4a6c85c854ca8172a58ab72ea60b7555e271385ab4442ce481115d
+OTC239h-7,73,7,11,Aqueous–carbonic,OTC 239h,7,LV,Primary,,26,40.0,,,,,,,,,,0.3,,,,,498892402b2744001867fe868bc3f2b2f616782f552ecdff36a39be3cadc0575
+OTC239e-8,73,7,12,Aqueous–carbonic,OTC 239e,8,LV,,,18,20.0,,,,,,,-58.9,-22.9,L,,,,Isolated,Blank timing cell in rendered Table 7. No timing assigned.,a8e6e8ef65d7047aaf3f2b8f898af73d8eaf3b8fdafe697e127ecc5c2b9aa361
+OTU322b-8,73,7,13,Aqueous–carbonic,OTU322b,8,LV,,,9,40.0,-13.3,,,,,,-57.4,-26.9,L,,,,,Blank timing cell in rendered Table 7. No timing assigned.,ff3c416fc5b1da6e169efa1afeb2fc74068a4bcf144885e973c1f8b842aee35a
+OTC239e-9,73,7,14,Aqueous–carbonic,OTC 239e,9,LVS,,,11,10.0,,,,,,,-57.2,,,,,,,Blank timing cell in rendered Table 7. No timing assigned.,7f5ec0d9005c23cc3277f19b399222cf8537f1f02adb96ae76c49ff90922732c
+OTU322b-9,73,7,15,Aqueous–carbonic,OTU322b,9,LV,secondary,,17,10.0,,,,,,,-60.2,-10.7,L,,,,,,4dfeb2c9943a7ba7aeaa793258af44c03134eaa8e7c4aa8fa652bbe4b7f13c46
+OTU322b-10,73,7,16,Aqueous–carbonic,OTU322b,10,LV,primary,,13,10.0,,156,L,,,,,,,,,,trail,,7068e93c9616ef52aea24619d02c60f026871a421e422c83d133d83529509b36
+OTC239a-11,73,7,17,Aqueous–carbonic,OTC 239a,11,LVS,primary,,27,10.0,,,,,,,,,,,,,isolated,Conflict · Fig. 5-7F caption calls this a secondary trail. Table 7 says primary. Excluded from timing comparisons.,a6fe116bec6b90f5057e940485b35eab5509f4634a812160a1404939931a5e2f
+OTC239a-12,73,7,18,Aqueous–carbonic,OTC 239a,12,LV,secondary,,16,20.0,-21.0,289,L,,,,,,,4.9,,,cluster,,8d4238bf8d07977af6e703d7ff59dcd6a4030fe2949fa71ca00c21f23280648d
+OTC239c-15,73,7,19,Aqueous–carbonic,OTC 239c,15,LV,secondary,,15,10.0,,,,,,,-59.0,-23.0,L,,,,trail,,549d6c12510bcd3c63c487eaccb153b7ca60a39197fd5250b19bcc6846cea663
+OTC239g-34,73,7,20,Aqueous–carbonic,OTC 239g,34,LVS,Primary,,19,15.0,,321,L,,,,,,,2.3,,,trail,,3d729e1acddee41558f83098973308d4fb61f475c4839ed9cc8c92623067f588
+OTC239f-46,73,7,21,Aqueous–carbonic,OTC 239f,46,LV,secondary,,24,20.0,-7.0,,,,,,-58.1,,,,,,Isolated,,cee174febece721bf712e5ecc818935d86ff6416f09961f2669eaab19e4ac5af
+OTC239h-1,74,8,1,Carbonic,OTC 239h,1,Monophase,Secondary,Trail,28,90,,,,,,0.97,-59.8,-34.5,L,,0.9,0.1,,,9cf46e967d8061e1e8cc59f93bfb9cfae6832990534863843758e85ac2a7f884
+OTU322a-1,74,8,2,Carbonic,OTU322a,1,Monophase,Primary,isolated,15,90,,,,,,1.00,-59.4,-50.6,L,,0.9,0.1,,,11ff87355fe641777093881b7ae185e761ac143cae643188e4ba624523e3791c
+OTC239b-2,74,8,3,Carbonic,OTC 239b,2,Monophase,Primary,isolated,17,90,,,,,,0.91,-59.0,-19.0,L,,0.9,0.1,,,af5982060a317ecf7c4b1938ccd2e2e2db79d22bac898b4e5bae026a93fd00cf
+OTC239h-2,74,8,4,Carbonic,OTC 239h,2,Monophase,Secondary,Trail,15,90,,,,,,0.96,-59.9,-30.9,L,,0.9,0.1,,,d20f35048dddd05b05183393c3b17f4d4bc0ee85755a572a6f9e668d3b435357
+OTU322a-2,74,8,5,Carbonic,OTU322a,2,Monophase,Primary,isolated,20,90,,,,,,0.95,-58.4,-18.5,L,,0.9,0.1,,,c31ac36a38034bad119af9f7542502a2224a6657b93bdb5de4ca5e80cb1fbdb3
+OTC239b-3,74,8,6,Carbonic,OTC 239b,3,Monophase,Primary,cluster,16,90,,,,,,0.91,-58.0,-19.2,L,,0.9,0.1,,,f268786e0db4711a94cfc49b540f5b87f0f1828db2c795b4b44fc6242f41b0b1
+OTC239h-3,74,8,7,Carbonic,OTC 239h,3,Monophase,Secondary,Trail,27,90,,,,,,0.95,-58.8,-29.6,L,,0.9,0.1,,,f60b15caf43d61cef018f6d4910dc34dc1e8870deac96f23bd309c3c007bae01
+OTU322a-3,74,8,8,Carbonic,OTU322a,3,Monophase,Primary,isolated,18,90,,,,,,1.00,-58.5,-33.5,L,,0.9,0.1,,,fd465978fc1360468db73afba94bb2f572d16cf86354c9e85a74c889ebbbf528
+OTC239h-4,74,8,9,Carbonic,OTC 239h,4,Monophase,Primary,isolated,20,90,,,,,,0.89,-60.3,-41.2,L,,0.8,0.2,,,2cffc8604f0e398733dcf9bf2fecd8b28c5535bd36b8470e52cc7ee083916817
+OTU322a-4,74,8,10,Carbonic,OTU322a,4,Monophase,Primary,isolated,8,90,,,,,,0.90,-59.4,-25.2,L,,0.9,0.1,,,fa1d9eccc719a97e209c77c7212cdea7d9ad44dff96cac2c5737a6d141fde9c0
+OTC239b-5,74,8,11,Carbonic,OTC 239b,5,Monophase,Secondary,Trail,26,90,,,,,,0.87,-59.0,-11.0,L,,0.9,0.1,,,aead5b7e4d1dffd171af89c1d6b1014152a9399a01fb01535eda7ab757c6a898
+OTC239h-5,74,8,12,Carbonic,OTC 239h,5,Monophase,Primary,isolated,23,90,,,,,,0.83,-60.1,-25.7,L,,0.8,0.2,,,c04c8882276df7bcc6d0abb9bc2ab5f287642499dc6e2bd97bb7d56717c1b865
+OTU322a-5,74,8,13,Carbonic,OTU322a,5,Monophase,Secondary,Trail,16,90,,,,,,0.92,-58.8,-22.3,L,,0.9,0.1,,,39d0b8481082c2d31637d9576b81b0c0713101930519ccb7b8846a415eceaab0
+OTC239h-6,74,8,14,Carbonic,OTC 239h,6,Monophase,Secondary,Trail,38,90,,,,,,0.99,-59.5,-38.4,L,,0.9,0.1,,,9d5fb8bdcfbfd169241c5727d15beabc022c0b635b8b6e217cc60f7f9ab424bb
+OTU322a-6,74,8,15,Carbonic,OTU322a,6,Monophase,Secondary,Trail,11,90,,,,,,0.86,-57.9,-7.4,L,,0.9,0.1,,,06cd3b795022534ae3a1d68bb963f2e3d7195139a4644a5c6835bcf93b7cc0c2
+OTU322a-7,74,8,16,Carbonic,OTU322a,7,Monophase,Secondary,Trail,12,90,,,,,,1.03,-57.9,-28.5,L,,1.0,0.0,,,e8ecea1b52260977829fd542fb4d8c7e2395d4db03dcfc5c0b2fa62e04d15999
+OTC239h-8,74,8,17,Carbonic,OTC 239h,8,Monophase,Secondary,Trail,22,80,,,,,,0.90,-58.8,-17.8,L,,0.9,0.1,,,bea927458d441370e655e26064ce4c7aa0f60b9e5a5d49f1843bcb7a63434afc
+OTU322a-8,74,8,18,Carbonic,OTU322a,8,Monophase,Secondary,Trail,14,90,,,,,,0.84,-58.2,-4.4,L,,0.9,0.1,,,0104d295c68eda002c1134b77ce594de0e1f48a7bc61a3daf9c414569c7b43d9
+OTC239b-9,74,8,19,Carbonic,OTC 239b,9,Monophase,Secondary,Trail,18,90,,,,,,0.88,-59.0,-13.0,L,,0.9,0.1,,,532590e5ac9c7d96a61cbf0ee583914977b9bc9337669e8ac3d2716790ed46e9
+OTC239h-9,74,8,20,Carbonic,OTC 239h,9,Monophase,Primary,isolated,24,90,,,,,,0.91,-59.1,-19.7,L,,0.9,0.1,,,5ae52829ac7e75289f0e250d023d86fab2b711ffa4649b0baec0010c8841d30e
+OTU322a-9,74,8,21,Carbonic,OTU322a,9,Monophase,Secondary,Trail,12,90,,,,,,1.01,-57.5,-21.9,L,,1.0,0.0,,,569aeeca0ffcee2afddb6b5d9f6c3d0e098f4bd9ca32be02dbd275416bc0a9a6
+OTC239h-10,74,8,22,Carbonic,OTC 239h,10,Monophase,Primary,isolated,19,90,,,,,,1.03,-59.9,-52.2,L,,0.9,0.1,,,20e39493b3616911a4dbf8472fe8fcf894bf17d2afd241c7fc320b0bfda10f57
+OTU322a-12,74,8,23,Carbonic,OTU322a,12,Monophase,Secondary,Trail,21,90,,,,,,1.01,-57.7,-24.2,L,,1.0,0.0,,,17eb5f9fe035a2161a8bb21c642c14a858fe1dd12c7df1065fc7a0b0c4c4901f
+OTC239c-14,74,8,24,Carbonic,OTC 239c,14,Monophase,Primary,isolated,13,90,,,,,,0.82,-60.0,-23.6,L,,0.8,0.2,,,cb62e17592751104b7d96c868737fd65b51d582c2d07b52b4b5585a33b6f6386
+OTC239c-17,74,8,25,Carbonic,OTC 239c,17,Monophase,Secondary,Trail,12,90,,,,,,0.86,-60.0,-34.0,L,,0.8,0.2,,,cd19dd647af5a8a8d9f0962acdff56415ebfd2587bbb2f16dca7f3cd503da2b3
+OTC239c-18,74,8,26,Carbonic,OTC 239c,18,Monophase,Primary,isolated,11,90,,,,,,1.02,-59.0,-47.0,L,,0.9,0.1,,,750845a9eea26cd612526e7ec2eab49a24fb92c7e8fd807109813876b2951098
+OTC239c-19,74,8,27,Carbonic,OTC 239c,19,Monophase,Secondary,Trail,12,90,,,,,,0.88,-60.0,-29.0,L,,0.8,0.2,,,02cbaf91934b00be8b040946582f480d9a47e44542b33212f43b3bb78fb14ccc
+OTC239c-20,74,8,28,Carbonic,OTC 239c,20,Monophase,Secondary,Trail,19,90,,,,,,0.86,-59.0,-9.0,L,,0.9,0.1,,,762dc38bde28aab4b215170845f4293465d2df92e9effd5f7c0ebe8366288067
+OTC239c-21,74,8,29,Carbonic,OTC 239c,21,Monophase,Primary,isolated,14,90,,,,,,0.99,-61.0,-53.0,L,,0.9,0.1,,,87dda9384200780d4b0ad479850b0a058c60cbe4e28d9ee2a035536e70e279ce
+OTC239c-22,74,8,30,Carbonic,OTC 239c,22,Monophase,Primary,isolated,12,90,,,,,,0.92,-60.0,-49.0,L,,0.8,0.2,,,43e8c903be879edf613b84e2c707b30f91419f90d7d9471966159ba2ac6465b4
+OTC239d-23,74,8,31,Carbonic,OTC 239d,23,Monophase,Secondary,Trail,18,90,,,,,,0.97,-60.0,-49.0,L,,0.8,0.2,,,b5e136c882da5fd297c45b01b5fd62b70cd1a60cc1f90d2b50ede2239b1e8ffb
+OTC239d-24,74,8,32,Carbonic,OTC 239d,24,Monophase,Secondary,Trail,9,90,,,,,,0.85,-60.0,-21.5,L,,0.8,0.2,,,b000f0223a6de15c4a9168f7fff3c5d18d144cbcfbd16542eb842d393cac69b3
+OTC239d-25,75,8,1,Carbonic,OTC 239d,25,Monophase,Primary,isolated,14,90,,,,,,0.99,-59.0,-45.0,L,,0.9,0.1,,,555b478aaccd7700c8cd44e805846f8afbbb0e819b50f0e277e4e93090a7925e
+OTC239d-26,75,8,2,Carbonic,OTC 239d,26,Monophase,Primary,isolated,25,90,,,,,,,-59.0,,,,,,,,0d99acb65e384165ec7f315f27e5fee925d051839aa86f24e3087ccbf1462a09
+OTC239d-27,75,8,3,Carbonic,OTC 239d,27,Monophase,Primary,isolated,20,90,,,,,,0.98,-60.0,-50.0,L,,0.9,0.1,,,f88ea87113b096de071d691f9b3a6e6555ee180bc92956211971fbf19f36f08f
+OTC239d-28,75,8,4,Carbonic,OTC 239d,28,Monophase,Secondary,Trail,15,90,,,,,,0.87,-59.4,-19.0,L,,0.9,0.1,,,60ad0ac095a54c72eed27c76b7dbea560090de8fe5153ec71aa024af3025b88b
+OTC239d-31,75,8,5,Carbonic,OTC 239d,31,Monophase,Secondary,Trail,10,90,,,,,,0.97,-60.0,-49.0,L,,0.8,0.2,,,9e7e7d5cf53cc4fb0c9808cb3dc32fc7d3a088964cf36765771de904099a2050
+OTC239d-32,75,8,6,Carbonic,OTC 239d,32,LV,Primary,isolated,17,10,,,,,,,-60.0,,,,,,,Table 8 reports LV and 10% vapour among mostly monophase rows. Keep the printed entry.,b6a891d7ba31b6e2010c8dab8d2d48234d90ba4ff5bbf156ed7c44f46e39497f
+OTC239d-33,75,8,7,Carbonic,OTC 239d,33,Monophase,Primary,cluster,7,90,,,,,,,-59.0,,,,,,,,bc5b7fee0cf69fbf5f1ccbe5275c3fffdb65689adc2ec1f53978ea9c2de0c65f
+OTC239g-35,75,8,8,Carbonic,OTC 239g,35,Monophase,Secondary,Trail,19,90,,,,,,,-59.0,,,,,,,,33b5ed1b2d11a38f7c9755e1592b1a3059a0fa7d2c4ee1b562f8b81c4f1cf780
+OTC239g-36,75,8,9,Carbonic,OTC 239g,36,Monophase,Primary,isolated,16,90,,,,,,0.95,-60.0,-45.0,L,,0.8,0.2,,,9ea988a4d81a0158309d21888493a8bd8f7231a4abada0f7a0e8812328c45a58
+OTC239g-37,75,8,10,Carbonic,OTC 239g,37,Monophase,Secondary,Trail,14,90,,,,,,0.93,-60.0,-42.0,L,,0.9,0.1,,,8d4c833265eccd3664eafaf5c5548ad5dca09a6f0d071e44b0c69ded41b9e2ce
+OTC239g-38,75,8,11,Carbonic,OTC 239g,38,Monophase,Secondary,Trail,27,90,,,,,,0.94,-59.0,-32.0,L,,0.9,0.1,,,05c76f90df5c4568a7bece78c93cb3f61da20de5943af4aabbc454f17e7ceb87
+OTC239g-39,75,8,12,Carbonic,OTC 239g,39,Monophase,Secondary,Trail,21,90,,,,,,0.96,-59.0,-39.0,L,,0.9,0.1,,,eef48a0ee7a5ade66fe58fee68482971b8879f6efc2e6cc7d866a9d22bafb538
+OTC239g-43,75,8,13,Carbonic,OTC 239g,43,Monophase,Secondary,Trail,23,90,,,,,,0.90,-60.0,-32.0,L,,0.9,0.1,,,43cc58a46155135eeab2063d536996de39823a00b3cc1a1838df3c7a71d67f28
+OTC239g-44,75,8,14,Carbonic,OTC 239g,44,Monophase,Secondary,Trail,29,90,,,,,,0.96,-59.7,-42.6,L,,0.9,0.1,,,c9921cd1306a7a3036a609f4bd2811b5d631158684f237071c5725207e65fcb3
+OTC239g-45,75,8,15,Carbonic,OTC 239g,45,Monophase,Secondary,Trail,24,90,,,,,,0.92,-59.6,-35.0,L,,0.9,0.1,,,b6e0d0c1fbfbebd2dabfe889eb3485082172111df62d0effac0300e920fa9037
+OTC239f-47,75,8,16,Carbonic,OTC 239f,47,Monophase,Primary,isolated,16,90,,,,,,0.99,-60.2,-55.1,L,,0.9,0.1,,,a59977ba834eb342fb0089a190a8559ebad6f6719a6b6c6dac45619d41f0661e
+OTC239f-48,75,8,17,Carbonic,OTC 239f,48,Monophase,Primary,isolated,16,90,,,,,,0.98,-60.0,-52.6,L,,0.8,0.2,,,a12e98cbb4812166f0f5fc43a75e834b23145a8ae98972d0115ea63012f6d047
+OTC239f-49,75,8,18,Carbonic,OTC 239f,49,Monophase,Primary,isolated,,90,,,,,,,,-51.1,L,,,,,No size or Tm CO₂ reported.,bb1fde2cd3d1499ec27ee29f4cef5ec22d79543bb899ac0b099aac23f8502731
+OTC239f-50,75,8,19,Carbonic,OTC 239f,50,Monophase,Primary,isolated,5,90,,,,,,1.01,-60.3,-59.1,L,,0.8,0.2,,Th CO₂ −59.1 °C falls below the lower bound in the paragraph above Table 8. Check original log.,7aef1d352ec7bfb16759756e84b7af8f10a8ca351ab450f6b79ddc02cefcb115

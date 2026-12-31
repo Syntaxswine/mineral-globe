@@ -992,3 +992,10 @@ __pycache__/
 !/source/occurrences/karoo.py
 !/source/occurrences/karoo.js
 !/source/occurrences/check_karoo.cjs
+
+!/Vugg-Rutile*.csv
+!/Vugg-Rutile.json
+!/Vugg-Rutile.md
+!/source/occurrences/rutile.py
+!/source/occurrences/rutile.js
+!/source/occurrences/check_rutile.cjs
