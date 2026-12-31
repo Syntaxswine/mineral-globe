@@ -1,0 +1,51 @@
+﻿key,sample,stage,row,column,analyte,reported,unit,status,qualifier,locator,sha256
+KO-15-1,KO-15,I,1,1,H2O,0.595,mol%,Gas scale unresolved,printed,,a04cc73bdabcfb5b4f89f096999f0d68d6c3bbc688b9fdf2308130b0f13c1adb
+KO-15-2,KO-15,I,1,2,CO2,0.405,mol%,Gas scale unresolved,printed,,a04cc73bdabcfb5b4f89f096999f0d68d6c3bbc688b9fdf2308130b0f13c1adb
+KO-15-3,KO-15,I,1,3,CO,<0.01,mol%,Gas scale unresolved,below,,a04cc73bdabcfb5b4f89f096999f0d68d6c3bbc688b9fdf2308130b0f13c1adb
+KO-15-4,KO-15,I,1,4,CH4,<0.01,mol%,Gas scale unresolved,below,,a04cc73bdabcfb5b4f89f096999f0d68d6c3bbc688b9fdf2308130b0f13c1adb
+KO-15-5,KO-15,I,1,5,K+,0.18,mg/L,Bulk ions · checked,printed,Table 2 · tr 3,a04cc73bdabcfb5b4f89f096999f0d68d6c3bbc688b9fdf2308130b0f13c1adb
+KO-15-6,KO-15,I,1,6,Na+,4.74,mg/L,Bulk ions · checked,printed,Table 2 · tr 3,a04cc73bdabcfb5b4f89f096999f0d68d6c3bbc688b9fdf2308130b0f13c1adb
+KO-15-7,KO-15,I,1,7,Ca2+,0.09,mg/L,Bulk ions · checked,printed,Table 2 · tr 3,a04cc73bdabcfb5b4f89f096999f0d68d6c3bbc688b9fdf2308130b0f13c1adb
+KO-15-8,KO-15,I,1,8,Mg2+,0.02,mg/L,Bulk ions · checked,printed,Table 2 · tr 3,a04cc73bdabcfb5b4f89f096999f0d68d6c3bbc688b9fdf2308130b0f13c1adb
+KO-15-9,KO-15,I,1,9,Cl−,5.99,mg/L,Bulk ions · checked,printed,Table 2 · tr 3,a04cc73bdabcfb5b4f89f096999f0d68d6c3bbc688b9fdf2308130b0f13c1adb
+KO-15-10,KO-15,I,1,10,SO42−,0.52,mg/L,Bulk ions · checked,printed,Table 2 · tr 3,a04cc73bdabcfb5b4f89f096999f0d68d6c3bbc688b9fdf2308130b0f13c1adb
+KO-16-1,KO-16,I,2,1,H2O,0.526,mol%,Gas scale unresolved,printed,,4ac3b527513dd8a1a4825577c1d27696acc11db5c3a273c0058b65daf98503b1
+KO-16-2,KO-16,I,2,2,CO2,0.474,mol%,Gas scale unresolved,printed,,4ac3b527513dd8a1a4825577c1d27696acc11db5c3a273c0058b65daf98503b1
+KO-16-3,KO-16,I,2,3,CO,<0.01,mol%,Gas scale unresolved,below,,4ac3b527513dd8a1a4825577c1d27696acc11db5c3a273c0058b65daf98503b1
+KO-16-4,KO-16,I,2,4,CH4,0.11,mol%,Gas scale unresolved,printed,,4ac3b527513dd8a1a4825577c1d27696acc11db5c3a273c0058b65daf98503b1
+KO-16-5,KO-16,I,2,5,K+,0.31,mg/L,Bulk ions · checked,printed,Table 2 · tr 4,4ac3b527513dd8a1a4825577c1d27696acc11db5c3a273c0058b65daf98503b1
+KO-16-6,KO-16,I,2,6,Na+,6.24,mg/L,Bulk ions · checked,printed,Table 2 · tr 4,4ac3b527513dd8a1a4825577c1d27696acc11db5c3a273c0058b65daf98503b1
+KO-16-7,KO-16,I,2,7,Ca2+,0.07,mg/L,Bulk ions · checked,printed,Table 2 · tr 4,4ac3b527513dd8a1a4825577c1d27696acc11db5c3a273c0058b65daf98503b1
+KO-16-8,KO-16,I,2,8,Mg2+,<0.01,mg/L,Bulk ions · checked,below,Table 2 · tr 4,4ac3b527513dd8a1a4825577c1d27696acc11db5c3a273c0058b65daf98503b1
+KO-16-9,KO-16,I,2,9,Cl−,8.36,mg/L,Bulk ions · checked,printed,Table 2 · tr 4,4ac3b527513dd8a1a4825577c1d27696acc11db5c3a273c0058b65daf98503b1
+KO-16-10,KO-16,I,2,10,SO42−,0.48,mg/L,Bulk ions · checked,printed,Table 2 · tr 4,4ac3b527513dd8a1a4825577c1d27696acc11db5c3a273c0058b65daf98503b1
+KO-17-1,KO-17,I,3,1,H2O,0.484,mol%,Gas scale unresolved,printed,,1ed69e7a62eb257e52ccefd3c810cbfdb78dc9eb0241fbf618e2a79dd99d0917
+KO-17-2,KO-17,I,3,2,CO2,0.516,mol%,Gas scale unresolved,printed,,1ed69e7a62eb257e52ccefd3c810cbfdb78dc9eb0241fbf618e2a79dd99d0917
+KO-17-3,KO-17,I,3,3,CO,<0.01,mol%,Gas scale unresolved,below,,1ed69e7a62eb257e52ccefd3c810cbfdb78dc9eb0241fbf618e2a79dd99d0917
+KO-17-4,KO-17,I,3,4,CH4,<0.01,mol%,Gas scale unresolved,below,,1ed69e7a62eb257e52ccefd3c810cbfdb78dc9eb0241fbf618e2a79dd99d0917
+KO-17-5,KO-17,I,3,5,K+,<0.01,mg/L,Bulk ions · checked,below,Table 2 · tr 5,1ed69e7a62eb257e52ccefd3c810cbfdb78dc9eb0241fbf618e2a79dd99d0917
+KO-17-6,KO-17,I,3,6,Na+,5.22,mg/L,Bulk ions · checked,printed,Table 2 · tr 5,1ed69e7a62eb257e52ccefd3c810cbfdb78dc9eb0241fbf618e2a79dd99d0917
+KO-17-7,KO-17,I,3,7,Ca2+,0.06,mg/L,Bulk ions · checked,printed,Table 2 · tr 5,1ed69e7a62eb257e52ccefd3c810cbfdb78dc9eb0241fbf618e2a79dd99d0917
+KO-17-8,KO-17,I,3,8,Mg2+,<0.01,mg/L,Bulk ions · checked,below,Table 2 · tr 5,1ed69e7a62eb257e52ccefd3c810cbfdb78dc9eb0241fbf618e2a79dd99d0917
+KO-17-9,KO-17,I,3,9,Cl−,6.52,mg/L,Bulk ions · checked,printed,Table 2 · tr 5,1ed69e7a62eb257e52ccefd3c810cbfdb78dc9eb0241fbf618e2a79dd99d0917
+KO-17-10,KO-17,I,3,10,SO42−,0.56,mg/L,Bulk ions · checked,printed,Table 2 · tr 5,1ed69e7a62eb257e52ccefd3c810cbfdb78dc9eb0241fbf618e2a79dd99d0917
+KO-3-1,KO-3,II,4,1,H2O,0.741,mol%,Gas scale unresolved,printed,,3a22ddd5bca30a6ab4b838cf4ab249bc6be154161343f5ecbaafe090251802a3
+KO-3-2,KO-3,II,4,2,CO2,0.259,mol%,Gas scale unresolved,printed,,3a22ddd5bca30a6ab4b838cf4ab249bc6be154161343f5ecbaafe090251802a3
+KO-3-3,KO-3,II,4,3,CO,<0.01,mol%,Gas scale unresolved,below,,3a22ddd5bca30a6ab4b838cf4ab249bc6be154161343f5ecbaafe090251802a3
+KO-3-4,KO-3,II,4,4,CH4,<0.01,mol%,Gas scale unresolved,below,,3a22ddd5bca30a6ab4b838cf4ab249bc6be154161343f5ecbaafe090251802a3
+KO-3-5,KO-3,II,4,5,K+,0.47,mg/L,Bulk ions · checked,printed,Table 2 · tr 6,3a22ddd5bca30a6ab4b838cf4ab249bc6be154161343f5ecbaafe090251802a3
+KO-3-6,KO-3,II,4,6,Na+,8.06,mg/L,Bulk ions · checked,printed,Table 2 · tr 6,3a22ddd5bca30a6ab4b838cf4ab249bc6be154161343f5ecbaafe090251802a3
+KO-3-7,KO-3,II,4,7,Ca2+,0.08,mg/L,Bulk ions · checked,printed,Table 2 · tr 6,3a22ddd5bca30a6ab4b838cf4ab249bc6be154161343f5ecbaafe090251802a3
+KO-3-8,KO-3,II,4,8,Mg2+,<0.01,mg/L,Bulk ions · checked,below,Table 2 · tr 6,3a22ddd5bca30a6ab4b838cf4ab249bc6be154161343f5ecbaafe090251802a3
+KO-3-9,KO-3,II,4,9,Cl−,9.62,mg/L,Bulk ions · checked,printed,Table 2 · tr 6,3a22ddd5bca30a6ab4b838cf4ab249bc6be154161343f5ecbaafe090251802a3
+KO-3-10,KO-3,II,4,10,SO42−,0.50,mg/L,Bulk ions · checked,printed,Table 2 · tr 6,3a22ddd5bca30a6ab4b838cf4ab249bc6be154161343f5ecbaafe090251802a3
+KO-7-1,KO-7,II,5,1,H2O,0.765,mol%,Gas scale unresolved,printed,,798651564d73c7a897e4ccdc59b77d1b5453f3d652bee085ae6b3500fde6bead
+KO-7-2,KO-7,II,5,2,CO2,0.235,mol%,Gas scale unresolved,printed,,798651564d73c7a897e4ccdc59b77d1b5453f3d652bee085ae6b3500fde6bead
+KO-7-3,KO-7,II,5,3,CO,<0.01,mol%,Gas scale unresolved,below,,798651564d73c7a897e4ccdc59b77d1b5453f3d652bee085ae6b3500fde6bead
+KO-7-4,KO-7,II,5,4,CH4,<0.01,mol%,Gas scale unresolved,below,,798651564d73c7a897e4ccdc59b77d1b5453f3d652bee085ae6b3500fde6bead
+KO-7-5,KO-7,II,5,5,K+,0.88,mg/L,Bulk ions · checked,printed,Table 2 · tr 7,798651564d73c7a897e4ccdc59b77d1b5453f3d652bee085ae6b3500fde6bead
+KO-7-6,KO-7,II,5,6,Na+,11.22,mg/L,Bulk ions · checked,printed,Table 2 · tr 7,798651564d73c7a897e4ccdc59b77d1b5453f3d652bee085ae6b3500fde6bead
+KO-7-7,KO-7,II,5,7,Ca2+,0.10,mg/L,Bulk ions · checked,printed,Table 2 · tr 7,798651564d73c7a897e4ccdc59b77d1b5453f3d652bee085ae6b3500fde6bead
+KO-7-8,KO-7,II,5,8,Mg2+,0.02,mg/L,Bulk ions · checked,printed,Table 2 · tr 7,798651564d73c7a897e4ccdc59b77d1b5453f3d652bee085ae6b3500fde6bead
+KO-7-9,KO-7,II,5,9,Cl−,15.63,mg/L,Bulk ions · checked,printed,Table 2 · tr 7,798651564d73c7a897e4ccdc59b77d1b5453f3d652bee085ae6b3500fde6bead
+KO-7-10,KO-7,II,5,10,SO42−,0.50,mg/L,Bulk ions · checked,printed,Table 2 · tr 7,798651564d73c7a897e4ccdc59b77d1b5453f3d652bee085ae6b3500fde6bead

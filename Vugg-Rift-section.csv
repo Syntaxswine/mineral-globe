@@ -1,0 +1,3 @@
+﻿key,name,precursor,relation,product,refs,shared,additional,gap_m,hit
+105496,Bailiff Lode,Galena,coated by,Covellite,1|3|4,cassiterite|chalcocite|chalcopyrite|covellite|fluorite|galena|pyrite|quartz|rutile|sphalerite,arsenopyrite|azurite|epidote|malachite|molybdenite|torbernite,543.5,L45-MED-105496
+105497,Copper Lode,Chalcopyrite,altered to,Covellite,2|5|4,cassiterite|chalcocite|chalcopyrite|covellite|fluorite|galena|pyrite|quartz|rutile|sphalerite,hematite|magnetite|marcasite,543.5,L45-MED-105497

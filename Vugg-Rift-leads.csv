@@ -1,0 +1,29 @@
+﻿key,district,village,labels,codes,count,placed,stable,positions,span_m,verdict,files,field_lon,field_lat,report,page,row
+KQF-2,Thiruvananthapuram,Madavoor,Charnockite × 1 | Garnet Biotite Gneiss × 3,"687, 688, 689, 690",4,4,0,3,155.6,Crowded symbols,km11.pdf,76.81,8.85,thir,35,3
+KQF-15,Thiruvananthapuram,Pallikkal,Charnockite × 1 | Garnet Biotite Gneiss × 1,"796, 795",2,2,0,2,127.0,Crowded symbols,km11.pdf,76.79,8.82,thir,36,5
+KQF-44,Thiruvananthapuram,Pulimath,Charnockite × 1 | Garnet Biotite Gneiss × 1,"573, 574",2,2,0,2,41.2,Crowded symbols,km11.pdf,76.8999,8.7525,thir,38,13
+KQF-58,Thiruvananthapuram,Nellanad,Garnet Biotite Gneiss × 3 | Charnockite × 1,"546, 547, 548, 549",4,4,1,2,1020.8,Crowded symbols,km7.pdf,76.9056,8.709,thir,40,5
+KQF-59,Thiruvananthapuram,Nellanad,Charnockite × 2 | Garnet Biotite Gneiss × 1,"523, 524, 525",3,3,0,2,34.6,Crowded symbols,km7.pdf,76.8977,8.7086,thir,40,6
+KQF-64,Thiruvananthapuram,Nellanad,Charnockite × 1 | Garnet Biotite Gneiss × 1,"521, 522",2,1,0,1,0.0,Incomplete labels,km7.pdf,76.9057,8.7013,thir,41,5
+KQF-66,Thiruvananthapuram,Nellanad,Garnet Biotite Gneiss × 1 | Charnockite × 2,"531, 532, 533",3,3,0,2,248.2,Crowded symbols,km7.pdf,76.908,8.7011,thir,41,7
+KQF-75,Thiruvananthapuram,Kurupuzha,Garnet Biotite Gneiss × 3 | Charnockite × 2,"393, 397, 398, 399, 400",5,4,0,3,65.9,Incomplete labels,km7.pdf,77.0271,8.6716,thir,42,6
+KQF-76,Thiruvananthapuram,Panavoor,Garnet Biotite Gneiss × 2 | Charnockite × 2,"379, 380, 381, 382",4,1,1,1,0.0,Incomplete labels,km7.pdf,76.9859,8.6713,thir,42,7
+KQF-87,Thiruvananthapuram,Tholikkode,Garnet Biotite Gneiss × 1 | Charnockite × 1,"389, 390",2,2,0,1,0.0,Crowded symbols,km7.pdf,77.0524,8.6422,thir,43,2
+KQF-131,Thiruvananthapuram,Aruvikara,Charnockite × 1 | Garnet Biotite Gneiss × 1,"836, 838",2,2,1,2,398.9,Crowded symbols,km7.pdf,77.0229,8.5604,thir,45,2
+KQF-136,Thiruvananthapuram,Aruvikara,Garnet Biotite Gneiss × 2 | Charnockite × 2,"316, 317, 318, 319",4,4,0,2,110.7,Crowded symbols,km7.pdf,77.0286,8.554,thir,45,7
+KQF-185,Thiruvananthapuram,Attipra,Garnet Biotite Gneiss × 1 | Charnockite × 16,"551, 552, 553, 554, 555, 556, 557, 558, 559, 560, 561, 562, 563, 564, 565, 566, 567",17,8,1,7,318.5,Incomplete labels,km4.pdf,76.8932,8.5251,thir,49,1
+KQF-186,Thiruvananthapuram,Airupara,Charnockite × 6 | Garnet Biotite Gneiss × 11,"583, 584, 585, 586, 587, 589, 590, 591, 592, 593, 594, 595, 596, 597, 598, 599, 600",17,7,2,6,2006.1,Incomplete labels,km4.pdf,76.9022,8.6019,thir,49,2
+KQF-203,Thiruvananthapuram,Keezharoor,Garnet Biotite Gneiss × 5 | Charnockite × 3,"143, 144, 145, 146, 147, 148, 149, 150",8,8,1,3,622.2,Crowded symbols,km15.pdf,77.0944,8.4638,thir,51,3
+KQF-230,Thiruvananthapuram,Anavoor,Charnockite × 1 | Garnet Biotite Gneiss × 1,"106, 105",2,2,2,2,2144.0,Separate positions,km15.pdf,77.1366,8.4269,thir,54,4
+KQF-295,Kollam,Ehukone,Charnockite × 1 | Garnet Biotite Gneiss × 1,"100, 101",2,2,2,1,0.0,One printed position,km29.pdf,76.717090,8.990572,kol,34,1
+KQF-318,Kollam,Veliyam,Garnet Biotite Gneiss × 2 | Charnockite × 1,"60, 61, 62",3,3,3,3,1110.8,Separate positions,km29.pdf,76.753169,8.934746,kol,35,2
+KQF-328,Kollam,Valakam,Garnet Biotite Gneiss × 1 | Charnockite × 1,"136, 135",2,2,0,1,0.0,Crowded symbols,km29.pdf,76.843825,8.922494,kol,35,12
+KQF-334,Kollam,Elamad,Garnet Biotite Gneiss × 1 | Charnockite × 4,"164, 165,166, 167, 168",5,5,5,1,0.0,One printed position,km29.pdf,76.809726,8.915667,kol,35,18
+KQF-338,Kollam,Veliyam,Garnet Biotite Gneiss × 4 | Charnockite × 3,"79, 80, 81, 82, 83, 84, 85",7,7,5,2,265.8,Crowded symbols,km29.pdf,76.774743,8.909967,kol,36,4
+KQF-347,Kollam,Velinallur,Charnockite × 1 | Garnet Biotite Gneiss × 2,"752, 755, 753",3,3,0,2,63.2,Crowded symbols,km29.pdf,76.780467,8.888151,kol,36,13
+KQF-349,Kollam,Elamad,Charnockite × 12 | Garnet Biotite Gneiss × 2,"148,149, 150, 140, 141, 142, 143, 144, 145, 146, 147, 762, 151, 152",14,8,4,3,557.3,Incomplete labels,km29.pdf,76.828770,8.878774,kol,36,15
+KQF-387,Kollam,Pattazhy,Charnockite × 1 | Garnet Biotite Gneiss × 1,"281, 279",2,2,1,2,436.2,Crowded symbols,km34.pdf,76.8128449,9.06728283,kol,39,9
+KQF-647,Pathanamthitta,Kurampala,Garnet Biotite Gneiss × 8 | Charnockite × 2,"153,154,155, 156,157,160, 161,456,460, 163",10,9,7,5,1224.6,Incomplete labels,km56.pdf,76.69798421800,9.21228162289,path,49,5
+KQF-767,Pathanamthitta,Vallicode,Garnet Biotite Gneiss × 1 | Charnockite × 1,"80,185",2,2,2,2,7881.1,Separate positions,km52.pdf,76.79505567,9.216313288,path,58,2
+KQF-797,Pathanamthitta,Koodal,Charnockite × 8 | Garnet Biotite Gneiss × 2,"14,11,12,13,15 ,16,17,223,224 ,18",10,8,3,6,779.8,Incomplete labels,km56.pdf,76.87214559180,9.15556389481,path,59,13
+KQF-612,Pathanamthitta,Naranganam,Charnockite,295,1,1,1,1,0.0,Longitude trial,km52.pdf,176.7572222,9.29472222,path,46,12

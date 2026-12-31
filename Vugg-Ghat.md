@@ -1,5 +1,7 @@
 # A dark band at Mannantala
 
+[Follow the 27 groups onto the taluk maps](https://syntaxswine.github.io/mineral-globe/#registers/rift/leads/KQF-334). Two have one clear printed position, three have several and the remaining 22 are ambiguous or incomplete. The [map audit](Vugg-Rift.md) also checks code 295 and adds 685 Kannur legend rows.
+
 [Inspect the six samples](https://syntaxswine.github.io/mineral-globe/#registers/ghat/traverse/M4) · [Test 54 candidate areas](https://syntaxswine.github.io/mineral-globe/#registers/ghat/windows/L01) · [Follow quarry code 242](https://syntaxswine.github.io/mineral-globe/#registers/ghat/marks/242) · [Check the water reports](https://syntaxswine.github.io/mineral-globe/#registers/ghat/waters/KQF-89)
 
 ## Seven names stay the same

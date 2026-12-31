@@ -1,5 +1,7 @@
 # When does a change on the map mean a later event?
 
+[**What grew beneath the covellite?**](https://syntaxswine.github.io/mineral-globe/#registers/rift/section/105496) A 1966 survey describes two different substrates in the same Australian district. Compare [the two observations and the Greek countercheck](Vugg-Rift.md) with the [54-area sulphide screen](Vugg-Rift-windows.csv).
+
 [**What if all six samples reduce to quartz?**](https://syntaxswine.github.io/mineral-globe/#registers/ghat/traverse/M4) In Kerala, the measured abundance of biotite and K-feldspar changes sharply across a charnockite band. Only quartz survives an exact-name comparison with the 54 areas. Check [the traverse, the original carbon plot and 27 groups to revisit](Vugg-Ghat.md) before inferring a process from a list.
 
 [**Can a change leave the same list?**](https://syntaxswine.github.io/mineral-globe/#registers/pamir/growth/K1) At Kuru-Tegerek, garnet-rich material replaces garnet skarn. Two stages also share six mineral names. In [four exact comparisons](Vugg-Pamir.md) the mapped overlap fits entirely inside that recurring set. Two are in Rainy Creek and put the listed mineral on opposite sides of the distance comparison. Of 96 quartets matched on frequency ranks, 28 cover four or more pairs. These analogies give field tests for Iveland, Rainy Creek and Juneau. They leave all 54 verdicts unchanged.

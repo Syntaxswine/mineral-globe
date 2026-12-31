@@ -1,0 +1,3 @@
+﻿key,name,country,material,raw,comparison,gap_m,lon,lat,other_lon,other_lat,file,locator,note,hold,site
+CVS-1,Pedra de Lume · Sal,Cabo Verde,Salt,"16.772981, −22.900904",N16 47 47.53 W22 56 03.65,4416.6,-22.900904,16.772981,-22.934347,16.796536,azores.html,MacPaleo · Caldeira · coordinates,Crater reference. IPC documents salt extraction. UNESCO tentative list 6106 gives a different position.,Coast or boundary unresolved · no single land unit,
+CVS-2,Porto Inglês · Maio,Cabo Verde,Salt,15°09′24″N 23°13′36″W,15°09′16″N 023°13′33″W,261.7,-23.226667,15.156667,-23.225833,15.154444,maio.pdf,Ramsar 2182 header vs description · extraction in Maio field guide PDF 28,Wetland reference. The text and header differ. No individual evaporating pan identified.,,CVS-2

@@ -942,3 +942,10 @@ __pycache__/
 !/source/occurrences/ghat.py
 !/source/occurrences/ghat.js
 !/source/occurrences/check_ghat.cjs
+
+!/Vugg-Rift*.csv
+!/Vugg-Rift.json
+!/Vugg-Rift.md
+!/source/occurrences/rift.py
+!/source/occurrences/rift.js
+!/source/occurrences/check_rift.cjs
