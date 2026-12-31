@@ -1,5 +1,7 @@
 # When does a change on the map mean a later event?
 
+[**When two quarries differ by one mineral**](https://syntaxswine.github.io/mineral-globe/#registers/karoo/field/L06-32604-189643) Three close pairs in Iveland have the same other minerals listed. At Ljosland the 1935 survey reports monazite on both sides. [Compare all 54 areas](Vugg-Karoo.md) and follow the evidence to the table cells.
+
 [**Which record makes the difference?**](Vugg-Facet.md) In 995 trials, removing one report makes five areas lose a mineral. At [Brandrücken](https://syntaxswine.github.io/mineral-globe/#registers/facet/windows/L16) the pooled result survives, yet no remaining list has all five names. Compare the [two spodumene populations](https://syntaxswine.github.io/mineral-globe/#registers/facet/ranges/S-SK-salt) and [Knipan’s changing sequence](https://syntaxswine.github.io/mineral-globe/#registers/facet/sequence/Kni3).
 
 [**How many lists make the pattern?**](Vugg-Lode.md) In Eastern Flagstone quartz, five named minerals span dissolution and two later growth surfaces. [Try the same five names in Binghi](https://syntaxswine.github.io/mineral-globe/#registers/lode/areas/L45). It takes at least three records, and one possible set draws on an alluvial locality. A district can resemble the contents of a crystal without preserving its sequence.

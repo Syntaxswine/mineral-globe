@@ -1,0 +1,16 @@
+﻿key,file,page,locator,label,host,reported,unit,low,high,med,limit
+K2,sn.pdf,10,Neumann 1961 · Table 1 p. 206,Knipan 2 · 30 m from Knipan 1,Beryl,500,ppm Sc,333.33,750.0,189645,1961 names a new opening. Keep the 1935 test pit and MED number separate pending a plan.
+K1,sn.pdf,10,Neumann 1961 · Table 1 p. 206,Knipan · Ljosland,Beryl,500,ppm Sc,333.33,750.0,32427,No quarry number on this row.
+Dyke,sn.pdf,10,Neumann 1961 · Table 1 p. 206,Ljoslandsknipa · thortveitite dyke,Beryl,1000,ppm Sc,666.67,1500.0,32427,No crystal ID to connect this to the 1943 green beryl.
+Green,sc.pdf,5,Oftedal 1943 · p. 206,Ljoslandsknipan · remarks below Table 2,Green beryl,10000,g Sc/t,,,32427,Approximate. No visible thortveitite in the beryl or its feldspar specimen. Repeated as a citation on p. 199 in 1961.
+Mica,sc.pdf,5,Oftedal 1943 · p. 206 Table 2,Ljosland · Knipan,Biotite,700,g Sc/t,,,32427,The muscovite column is blank.
+Tor,sc.pdf,5,Oftedal 1943 · p. 206 Table 2,Ljosland · Torvelona,Biotite,1000,g Sc/t,,,2482,Neumann p. 197 associates Torvelona with Ljosland 14.
+West,sn.pdf,12,Neumann 1961 · Table 1 p. 208,Ljosland 11 · south of the marsh,Ilmenite,1000,ppm Sc,666.67,1500.0,189679,Different locality from Knipan 1. No ilmenite mark in 1935 Table 18 column 73 row 30.
+Xen,sn.pdf,13,Neumann 1961 · Table 1 p. 209,Ljosland,Xenotime,20,ppm Sc,13.33,30.0,,No quarry number.
+Ap,sn.pdf,13,Neumann 1961 · Table 1 p. 209,Knipan · Ljosland,Apatite,10,ppm Sc,6.67,15.0,32427,No species determination beyond the printed group name.
+Blue,sn.pdf,10,Neumann 1961 · Table 1 p. 206,Mannekleiv · blue crystal,Beryl,500,ppm Sc,333.33,750.0,49340,Table 1 calls it blue. Page 200 contrasts normal beryl with aquamarine at the same deposit.
+Aqua,sn.pdf,10,Neumann 1961 · Table 1 p. 206,Mannekleiv · aquamarine,Beryl,20,ppm Sc,13.33,30.0,49340,The author suggests some aquamarine is late. No direct contact to establish a local order.
+Ep,sn.pdf,10,Neumann 1961 · Table 1 p. 206,Eptevann · thortveitite quarry,Beryl · aquamarine,300,ppm Sc,200.0,450.0,,Counterexample to universally low scandium in aquamarine.
+L1,sn.pdf,10,Neumann 1961 · Table 1 p. 206,Landsverk 3 · aquamarine,Beryl,20,ppm Sc,13.33,30.0,49349,The number distinguishes this from Landsverk 1.
+L2,sn.pdf,10,Neumann 1961 · Table 1 p. 206,Landsverk 3 · green crystal,Beryl,50,ppm Sc,33.33,75.0,49349,Same concentration as the altered crystal.
+L3,sn.pdf,10,Neumann 1961 · Table 1 p. 206,Landsverk 3 · altered crystal,Beryl,50,ppm Sc,33.33,75.0,49349,No demonstrated fresh and altered portions of a single crystal.

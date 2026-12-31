@@ -1,6 +1,12 @@
 # Lithos · Mineral Globe
 
+[**When two quarries differ by one mineral**](https://syntaxswine.github.io/mineral-globe/#registers/karoo/field/L06-32604-189643) Three close pairs in Iveland have the same other minerals listed. At Ljosland the 1935 survey reports monazite on both sides. [Compare all 54 areas](Vugg-Karoo.md) and follow the evidence to the table cells.
+
+[**South Africa**](https://syntaxswine.github.io/mineral-globe/#registers/karoo/sites/ZBG-1819256) adds 8,069 mapped references. Inspect the [Sheba quartz](https://syntaxswine.github.io/mineral-globe/#registers/karoo/sheba/Vapour) and the [99 location holds](Vugg-Karoo-sites.csv). Council for Geoscience via [SANBI BGIS](https://bgismaps.sanbi.org/server/rest/services/BGIS_Projects/2012ActiveAndAbandonedMines/MapServer) · adapted SAMINDABA data under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).
+
 [**What survives if one record disappears?**](https://syntaxswine.github.io/mineral-globe/#registers/facet/windows/L16) Five of eleven complete areas depend on a single report for at least one marker. Follow the nine complete lists to their field evidence, compare [trapped fluids in Austria](https://syntaxswine.github.io/mineral-globe/#registers/facet/ranges/S-SK-salt) and see where [three accounts of Knipan](https://syntaxswine.github.io/mineral-globe/#registers/facet/sequence/Kni3) disagree.
+
+[**Uganda · five unplaced records with older leads**](Vugg-Karoo.md#compare-the-older-mapped-records) Check two pit names on one lease and trace Wampero production across USGS editions.
 
 [**Mine histories and gaps**](Vugg-Facet.md) Explore 947 Canadian production histories, 5,147 closed-mine records in South Korea and 86 Maltese permit codes. Only the 906 Canadian records that passed location checks add markers.
 
@@ -112,7 +118,7 @@ The Nalunaq workbooks contain 267 thermal rows and 99 laser analyses. Four formu
 
 [Follow the gold placer on the Allakh-Yun](https://syntaxswine.github.io/mineral-globe/#mine/MV-44818) or [read the 12 halite samples at Qarhan](https://syntaxswine.github.io/mineral-globe/#mine/MV-44749). [Map plates and source ledgers](Vugg-Water-screen.md) show why a district, a licence parcel and a chemical sample need separate locations. The Maus evidence filter screens 11,184 polygons for water occurrence. Coverage is limited to twelve selected tiles.
 
-[Compare two worldwide satellite surveys](https://syntaxswine.github.io/mineral-globe/#maus) · [Evidence and methods](Vugg-Maus.md). Choose **No position or overlap in tested layers** to see 20,237 mapped areas worth investigating. Neither survey counts individual mines. The [southern Cananea outline](https://syntaxswine.github.io/mineral-globe/#mine/TW-3514) now has a project map and a tailings interpretation. Compare [two Pilares mines](https://syntaxswine.github.io/mineral-globe/#registers/cananea/identity/FAC_MEX0176_01), [La Caridad vein order](https://syntaxswine.github.io/mineral-globe/#registers/cananea/veins/V4b) and [tin deposit fluid analyses](https://syntaxswine.github.io/mineral-globe/#registers/cananea/samplesLab/S6-9).
+[Compare two worldwide satellite surveys](https://syntaxswine.github.io/mineral-globe/#maus) · [Evidence and methods](Vugg-Maus.md). Choose **No position or overlap in tested layers** to see 20,169 mapped areas worth investigating. Neither survey counts individual mines. The [southern Cananea outline](https://syntaxswine.github.io/mineral-globe/#mine/TW-3514) now has a project map and a tailings interpretation. Compare [two Pilares mines](https://syntaxswine.github.io/mineral-globe/#registers/cananea/identity/FAC_MEX0176_01), [La Caridad vein order](https://syntaxswine.github.io/mineral-globe/#registers/cananea/veins/V4b) and [tin deposit fluid analyses](https://syntaxswine.github.io/mineral-globe/#registers/cananea/samplesLab/S6-9).
 
 [Explore Cananea’s mine and tailings maps](https://syntaxswine.github.io/mineral-globe/#registers/cananea/land/TW-3516) · [Follow the evidence](Vugg-Cananea.md). The first Cananea pass added 6,359 records. Of 477 previously empty mapped areas, 95 gain a first mine or quarry reference. A field map helps explain the largest remaining gap. Compare eight sampling positions with the printed table, inspect the conflicting gas headings in [María quartz](https://syntaxswine.github.io/mineral-globe/#registers/cananea/fluids/M-1) or follow [replacement textures at Milpillas](https://syntaxswine.github.io/mineral-globe/#registers/cananea/growth/G3).
 
@@ -434,7 +440,7 @@ Eleven surveys from **Bundesamt für Landestopografie swisstopo** and Georesourc
 
 ## Mining land and named operations
 
-[Explore satellite footprints](https://syntaxswine.github.io/mineral-globe/#footprints) or start with the [country comparison](https://syntaxswine.github.io/mineral-globe/#coverage). Tang & Werner mapped pits, waste rock, ponds and processing land. Of 74,548 original polygons, 73,913 passed our geometry and size screen. **65,838 have no public inventory position strictly inside.** Use this filter to look for gaps. One operation can have many outlines. A point just outside can still describe the same mine.
+[Explore satellite footprints](https://syntaxswine.github.io/mineral-globe/#footprints) or start with the [country comparison](https://syntaxswine.github.io/mineral-globe/#coverage). Tang & Werner mapped pits, waste rock, ponds and processing land. Of 74,548 original polygons, 73,913 passed our geometry and size screen. **65,506 have no public inventory position strictly inside.** Use this filter to look for gaps. One operation can have many outlines. A point just outside can still describe the same mine.
 
 - [Gold Ridge, Solomon Islands](https://syntaxswine.github.io/mineral-globe/#mine/SB-1) connects both USGS commodity rows to the operator’s plant coordinate. The [USGS mine reference](https://syntaxswine.github.io/mineral-globe/#mine/IPP-SLB002) falls 2.75 km away, inside the outline. Compare the [nearby footprint](https://syntaxswine.github.io/mineral-globe/#mine/TW-17386) and two later overprints on early quartz, pyrite and gold.
 - [Guinea-Bissau](https://syntaxswine.github.io/mineral-globe/#mine/TW-57521) has a trial cut inside TW-57521. The extent of the excavation and the identity of a later reported cut remain open.
@@ -592,7 +598,7 @@ Open **Check precursor broths** and pick a scenario. Every initial field has a f
 
 ## Coverage
 
-The public snapshot includes **721,424 mine and quarry records**, of which **540,265** carry an identified geographic label other than United States, including separately listed territories. One has no country. The count includes marine extraction areas. Survey coverage is uneven. Records can overlap across inventories. An abandoned or historic working may lack evidence of production. Blank commodities and dates remain unknown.
+The public snapshot includes **729,493 mine and quarry records**, of which **548,334** carry an identified geographic label other than United States, including separately listed territories. One has no country. The count includes marine extraction areas. Survey coverage is uneven. Records can overlap across inventories. An abandoned or historic working may lack evidence of production. Blank commodities and dates remain unknown.
 
 There are **280 reviewed growth observations across 134 mineral pairs and 52 records**. Each arrow has a local scope. A plus sign leaves the order unresolved. Some claims share a source passage. The 529 growth links include 245 rows with an identifiable host stage. Trapping can occur after host growth. No simulator recipes were changed.
 

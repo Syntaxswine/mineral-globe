@@ -2,6 +2,8 @@
 
 [Open Allakh-Yun](https://syntaxswine.github.io/mineral-globe/#mine/MV-44818) · [Open Qarhan](https://syntaxswine.github.io/mineral-globe/#mine/MV-44749) · [Open Bukuka](https://syntaxswine.github.io/mineral-globe/#mine/KUK-1) · [Browse the screen](https://syntaxswine.github.io/mineral-globe/#maus)
 
+[South Africa](Vugg-Karoo.md) adds references in 68 formerly unmatched Maus polygons. Of these, 58 were eligible in this water comparison. The water observations themselves have not changed. [Bukuka](https://syntaxswine.github.io/mineral-globe/#registers/karoo/resources/Bukuka) has conflicting historical operating accounts and no recovered link to pit 18.
+
 The three hardest questions here have different answers. We can place a historical gold parcel within a much larger mapped disturbance. We can measure the chemistry of fluids sealed in halite beyond the mapped ponds. We still cannot assign a Bukuka sample to pit 18. Each conclusion rests on a different spatial test.
 
 ## Allakh-Yun, Sakha · MV-44818
@@ -55,13 +57,13 @@ In [Maus 2019](https://syntaxswine.github.io/mineral-globe/#maus), open the evid
 | Screen | Outlines |
 | --- | ---: |
 | Screened polygons | 11,184 |
-| Of those, no inventory position and no tested Tang & Werner intersection | 5,479 |
-| Unmatched with 25 or more valid centres | 5,029 |
+| Of those, no inventory position and no tested Tang & Werner intersection | 5,421 |
+| Unmatched with 25 or more valid centres | 4,971 |
 | Of those, at least half the centres reach 50% water occurrence | 12 |
-| Of those 5,029, no positive occurrence value | 2,735 |
-| Unmatched under 25 centres or beyond the pilot | 15,208 |
+| Of those 4,971, no positive occurrence value | 2,714 |
+| Unmatched under 25 centres or beyond the pilot | 15,198 |
 
-The [Irish survey](Vugg-Irish.md) places references inside 31 previously unmatched footprints outside the pilot. [Cyprus](Vugg-Cyprus.md) accounts for 12 further outlines outside this pilot. [Yukon](Vugg-Yukon.md) places references inside another 32 outside the pilot. The [federal inventory](Vugg-OAM.md) removes a further 36 from the unmatched set, ten within the pilot. The [Norwegian survey](Vugg-NGU.md) links positions to another 25 previously unmatched outlines outside the pilot. The [Swedish working records](Vugg-Berg.md) account for another 50 outside the pilot. [Mimosa South Hill](Vugg-ReefMap.md) puts an underground working reference inside MV-3391 in Zimbabwe. Its 13,815 valid cell centres had no positive water value. The sample leaves the unmatched set. This tells us nothing about groundwater in the workings. [Argentina](Vugg-Terrace.md) adds interior positions to 22 previously unmatched Maus outlines outside the pilot. [Ontario](Vugg-Lode.md) adds interior points to 124 previously unmatched outlines, 42 within the eligible pilot set. [Haileybury, MinCan row 52](https://syntaxswine.github.io/mineral-globe/#mine/MCN-52) places a limestone and lime reference inside [MV-37432](https://syntaxswine.github.io/mineral-globe/#mine/MV-37432). This removes one eligible outline from the pilot's unmatched group. Its 797 valid cell centres include 32 with a positive water value and 10 at or above 50%. The historical point gives no present water level. Of 20,237 remaining unmatched outlines worldwide, 5,029 meet the pilot threshold. The other 15,208 lack a usable test here.
+The [Irish survey](Vugg-Irish.md) places references inside 31 previously unmatched footprints outside the pilot. [Cyprus](Vugg-Cyprus.md) accounts for 12 further outlines outside this pilot. [Yukon](Vugg-Yukon.md) places references inside another 32 outside the pilot. The [federal inventory](Vugg-OAM.md) removes a further 36 from the unmatched set, ten within the pilot. The [Norwegian survey](Vugg-NGU.md) links positions to another 25 previously unmatched outlines outside the pilot. The [Swedish working records](Vugg-Berg.md) account for another 50 outside the pilot. [Mimosa South Hill](Vugg-ReefMap.md) puts an underground working reference inside MV-3391 in Zimbabwe. Its 13,815 valid cell centres had no positive water value. The sample leaves the unmatched set. This tells us nothing about groundwater in the workings. [Argentina](Vugg-Terrace.md) adds interior positions to 22 previously unmatched Maus outlines outside the pilot. [Ontario](Vugg-Lode.md) adds interior points to 124 previously unmatched outlines, 42 within the eligible pilot set. [Haileybury, MinCan row 52](https://syntaxswine.github.io/mineral-globe/#mine/MCN-52) places a limestone and lime reference inside [MV-37432](https://syntaxswine.github.io/mineral-globe/#mine/MV-37432). This removes one eligible outline from the pilot's unmatched group. Its 797 valid cell centres include 32 with a positive water value and 10 at or above 50%. The historical point gives no present water level. Of 20,169 remaining unmatched outlines worldwide, 4,971 meet the pilot threshold. The other 15,198 lack a usable test here.
 
 [Rooiberg and Glenover](Vugg-MinEx.md) now place MXA-45154 inside MV-32468 and MXA-101641 inside MV-34917. The two South African polygons leave the unmatched set. Their screened pixel counts remain unchanged. Both locations are coarse. These links cannot establish which part of a polygon was mined or flooded.
 

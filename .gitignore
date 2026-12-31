@@ -985,3 +985,10 @@ __pycache__/
 !/source/occurrences/facet.py
 !/source/occurrences/facet.js
 !/source/occurrences/check_facet.cjs
+
+!/Vugg-Karoo*.csv
+!/Vugg-Karoo.json
+!/Vugg-Karoo.md
+!/source/occurrences/karoo.py
+!/source/occurrences/karoo.js
+!/source/occurrences/check_karoo.cjs

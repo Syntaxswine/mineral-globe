@@ -261,6 +261,8 @@ def generate():
     austrian.register(put,links)
     import wit
     wit.register(put,links)
+    import karoo
+    karoo.register(put,links)
     import facet
     facet.register(put,links)
     import lode

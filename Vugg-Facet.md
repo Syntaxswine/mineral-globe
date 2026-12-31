@@ -42,6 +42,8 @@ The authors discuss necking and reaction with the host. Some quartz, zabuyelite 
 
 ## A century of disagreement at Knipan
 
+[Which opening was Knipan 2?](https://syntaxswine.github.io/mineral-globe/#registers/karoo/field/L34-32427-189645) Compare the 1935 pit, Neumann’s 1961 footnote and the two catalogue points before assigning the beryl analyses.
+
 * [Schetelig 1911, pp. 721–722](https://archive.org/details/centralblattfrmi1911unse/page/722/mode/2up) distinguishes a small trial working about 15 m west of the main dyke. The pit was about 5 m long and 1–1.5 m deep. On printed p. 722 the author puts probable euxenite first, thortveitite second and monazite third, then explicitly describes monazite as younger. Quartz and feldspar can overlap even within this numbered order.
 * [Schetelig 1922, pp. 234 and 238](https://njg.geologi.no/images/NJG_articles/NGT_06_3_4_233-244.pdf#page=2) pools four occurrences, lists monazite before thortveitite and discusses alteration rims around radioactive inclusions. A list position alone cannot overturn the earlier explicit statement. Plate II shows material from Ljosland. It supplies no grain-by-grain dates.
 * [Bjørlykke 1935, no. 66, p. 233](https://njg.geologi.no/images/NJG_articles/NGT_14_3_4_211-311.pdf#page=23) attributes the sequence to Schetelig but distinguishes small earlier grains of monazite, alvite, ilmenorutile and xenotime from larger masses that formed partly later. Beryl is generally younger. The size qualification should remain attached to this account.

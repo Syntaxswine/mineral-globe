@@ -1,0 +1,9 @@
+﻿key,page,phase,target,value,unit,locator,note
+Vapour,2,Gas in carbonate-rich inclusions,CH₄ band,2914.1 ± 0.3,cm⁻¹,"p. 1194 · Results, left","FWHM 4.4 cm⁻¹, n = 13. Authors infer ¹³C enrichment. No calibrated mole fraction or isotope ratio."
+Ref,2,Reference inclusion in cassiterite,¹²CH₄ band,2919.1,cm⁻¹,"p. 1194 · Results, left","FWHM 3.3 cm⁻¹. A reference spectrum, outside the Sheba quartz population."
+Na,2,Carbonate-rich inclusions,Nahcolite band,1046,cm⁻¹,"p. 1194 · Results, right",Reported as dominant. No sodium or bicarbonate molality. The paper discusses both melt and fluid.
+Carbonates,2,Rare inclusions with primary characteristics,Carbonate phases,"Calcite, magnesite, dolomite",,"p. 1194 · Results, left",Population list. Coexistence in a single liquid has not been established.
+Gold,3,Fluid inclusion · Fig. 3,Gold spheres,3,particles,p. 1195 · Fig. 3,Particles in an inclusion. No dissolved concentration measurement.
+Estimate,2,Particle-bearing inclusions,Rough Au estimate,>10000,ppm,"p. 1194 · Results, right / Fig. 3",The authors discuss accidental trapping and uncertain solubility. Exclude from dissolved Au comparisons.
+Melt,2,Melt inclusion · Fig. 2a,Moissanite,80–90,µm,p. 1194 · Fig. 2a,The authors identify accidental trapping. SiC grinding powder was used. They compare grain size and section depth. Exclude melt.
+Secondary,2,Quartz · abundant inclusions,Relative timing,Secondary,,"p. 1194 · Results, left",Rare inclusions described as primary-like cannot date every carbonate or gold particle.
