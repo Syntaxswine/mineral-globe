@@ -1,0 +1,13 @@
+﻿key,host,page,locator,first,second,basis,limit
+F1,EFlag 2,55,p. 46 · 1–2,Smoky quartz,Beryl on quartz,Surface growth,Qualifies relative order on this crystal.
+F2,EFlag 2,55,p. 46 · 2–3,Smoky quartz and beryl,Partial dissolution of both,Corroded surfaces,Dissolution need not remove all earlier material.
+F3,EFlag 2,55,p. 46 · 3–4,Corroded remnants,Colourless quartz,Overgrowth,New quartz records a new surface even if the species name repeats.
+F4,EFlag 2,55,p. 46 · 4–5,Clear overgrowth,"Muscovite, K-feldspar and tourmaline",First zone within clear quartz,No ordering among these three minerals.
+F5,EFlag 2,55,p. 46 · 5–6,First clear growth zone,"Second zone with K-feldspar, ilmenite, tourmaline, muscovite, zircon, helvite and allanite",Successive growth surfaces,The first three names in F4 recur. The source does not give an order within this set.
+F6,EFlag 2,56,p. 47 · Fig. 26 and caption,Trails 1 and 2,Beryl,Petrographic constraint,Trail numbers are identifiers. The sequence in Fig. 27 uses a different order.
+F7,EFlag 2,58,p. 49 · first paragraph,Beryl,"Trails 8, 9 and 10",Petrographic constraint,No column explicitly marked trail 8 in analyses 195–212. Do not infer a missing analysis.
+F8,Other specimens,58,pp. 47–49 · Fig. 26 and discussion,Beryl,Wolframite and monazite,Intergrowth · same stage inferred,No direction. The ore-stage bracket in EFlag 2 is interpretive. The proposed bismuth was not found here.
+F9,EFlag 7,55,p. 46 · after Fig. 25,Fluid in other quartz crystals,"Tourmaline, K-feldspar, albite and muscovite",Coexistence · no direction,Keep EFlag 7 and EFlag 2 separate. Only 213–217 explicitly say cogenetic with tourmaline here.
+W1,New Hope,59,p. 50 · geology,Granite and overlying sediments,W-bearing quartz veins,Crosscutting veins,Does not locate the dump specimen within the open cut.
+W2,New Hope,59,p. 50 · geology and Fig. 29,Main quartz–topaz greisenization,Interstitial wolframite,Inferred from texture,Do not use this to order the trails in Wolf 12.
+W3,Wolf 12,59,p. 50 · Fluid Evolution,Brine,Vapour,Co-trapped phases on each of A and B,No direction within or between trails. Trail C has lower density and salinity than the brines. Its origin remains unresolved.

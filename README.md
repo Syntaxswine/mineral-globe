@@ -1,5 +1,9 @@
 # Lithos · Mineral Globe
 
+[**Does this pattern exist at one locality?**](https://syntaxswine.github.io/mineral-globe/#registers/lode/areas/L45) Eleven areas contain the five names chosen from an Australian growth sequence. Only four have them on one list. [Compare two Norwegian quarries in 1935 and today’s inventory](https://syntaxswine.github.io/mineral-globe/#registers/lode/quarries/2483) and [check the copper and lead results in one quartz crystal](https://syntaxswine.github.io/mineral-globe/#registers/lode/groups/B-vapour).
+
+[**Two points for the same permit**](https://syntaxswine.github.io/mineral-globe/#registers/lode/sites/MTO-59) One point lies inside the boundary and the other falls outside. Inspect [8,575 Ontario entries and 108 overlaps](Vugg-Lode.md), including surrendered authorities and three disputed operation types.
+
 [**Which points hold a band together?**](https://syntaxswine.github.io/mineral-globe/#registers/sud/stress/L45-joint-62861-63090) Inspect 1,598 spacing tests across all 54 candidates. See why [Binghi and the Black Hills](Vugg-Sud.md) survive individual omissions but lose continuity under specific combinations.
 
 [**Do two minerals tell two stories?**](https://syntaxswine.github.io/mineral-globe/#registers/sud/fits/L14-cards) Try 29 position choices for each of Sudbury’s two bands. See why [27 pooled pairs](https://syntaxswine.github.io/mineral-globe/#registers/sud/pairs) disappear when the four mine lists are separated. Compare [actual replacement textures](https://syntaxswine.github.io/mineral-globe/#registers/sud/growth/BH11) and [quartz inclusion populations](https://syntaxswine.github.io/mineral-globe/#registers/sud/groups/QB) elsewhere in the district.
@@ -104,7 +108,7 @@ The Nalunaq workbooks contain 267 thermal rows and 99 laser analyses. Four formu
 
 [Follow the gold placer on the Allakh-Yun](https://syntaxswine.github.io/mineral-globe/#mine/MV-44818) or [read the 12 halite samples at Qarhan](https://syntaxswine.github.io/mineral-globe/#mine/MV-44749). [Map plates and source ledgers](Vugg-Water-screen.md) show why a district, a licence parcel and a chemical sample need separate locations. The Maus evidence filter screens 11,184 polygons for water occurrence. Coverage is limited to twelve selected tiles.
 
-[Compare two worldwide satellite surveys](https://syntaxswine.github.io/mineral-globe/#maus) · [Evidence and methods](Vugg-Maus.md). Choose **No position or overlap in tested layers** to see 20,370 mapped areas worth investigating. Neither survey counts individual mines. The [southern Cananea outline](https://syntaxswine.github.io/mineral-globe/#mine/TW-3514) now has a project map and a tailings interpretation. Compare [two Pilares mines](https://syntaxswine.github.io/mineral-globe/#registers/cananea/identity/FAC_MEX0176_01), [La Caridad vein order](https://syntaxswine.github.io/mineral-globe/#registers/cananea/veins/V4b) and [tin deposit fluid analyses](https://syntaxswine.github.io/mineral-globe/#registers/cananea/samplesLab/S6-9).
+[Compare two worldwide satellite surveys](https://syntaxswine.github.io/mineral-globe/#maus) · [Evidence and methods](Vugg-Maus.md). Choose **No position or overlap in tested layers** to see 20,246 mapped areas worth investigating. Neither survey counts individual mines. The [southern Cananea outline](https://syntaxswine.github.io/mineral-globe/#mine/TW-3514) now has a project map and a tailings interpretation. Compare [two Pilares mines](https://syntaxswine.github.io/mineral-globe/#registers/cananea/identity/FAC_MEX0176_01), [La Caridad vein order](https://syntaxswine.github.io/mineral-globe/#registers/cananea/veins/V4b) and [tin deposit fluid analyses](https://syntaxswine.github.io/mineral-globe/#registers/cananea/samplesLab/S6-9).
 
 [Explore Cananea’s mine and tailings maps](https://syntaxswine.github.io/mineral-globe/#registers/cananea/land/TW-3516) · [Follow the evidence](Vugg-Cananea.md). The first Cananea pass added 6,359 records. Of 477 previously empty mapped areas, 95 gain a first mine or quarry reference. A field map helps explain the largest remaining gap. Compare eight sampling positions with the printed table, inspect the conflicting gas headings in [María quartz](https://syntaxswine.github.io/mineral-globe/#registers/cananea/fluids/M-1) or follow [replacement textures at Milpillas](https://syntaxswine.github.io/mineral-globe/#registers/cananea/growth/G3).
 
@@ -426,7 +430,7 @@ Eleven surveys from **Bundesamt für Landestopografie swisstopo** and Georesourc
 
 ## Mining land and named operations
 
-[Explore satellite footprints](https://syntaxswine.github.io/mineral-globe/#footprints) or start with the [country comparison](https://syntaxswine.github.io/mineral-globe/#coverage). Tang & Werner mapped pits, waste rock, ponds and processing land. Of 74,548 original polygons, 73,913 passed our geometry and size screen. **65,974 have no public inventory position strictly inside.** Use this filter to look for gaps. One operation can have many outlines. A point just outside can still describe the same mine.
+[Explore satellite footprints](https://syntaxswine.github.io/mineral-globe/#footprints) or start with the [country comparison](https://syntaxswine.github.io/mineral-globe/#coverage). Tang & Werner mapped pits, waste rock, ponds and processing land. Of 74,548 original polygons, 73,913 passed our geometry and size screen. **65,888 have no public inventory position strictly inside.** Use this filter to look for gaps. One operation can have many outlines. A point just outside can still describe the same mine.
 
 - [Gold Ridge, Solomon Islands](https://syntaxswine.github.io/mineral-globe/#mine/SB-1) connects both USGS commodity rows to the operator’s plant coordinate. The [USGS mine reference](https://syntaxswine.github.io/mineral-globe/#mine/IPP-SLB002) falls 2.75 km away, inside the outline. Compare the [nearby footprint](https://syntaxswine.github.io/mineral-globe/#mine/TW-17386) and two later overprints on early quartz, pyrite and gold.
 - [Guinea-Bissau](https://syntaxswine.github.io/mineral-globe/#mine/TW-57521) has a trial cut inside TW-57521. The extent of the excavation and the identity of a later reported cut remain open.
@@ -584,7 +588,7 @@ Open **Check precursor broths** and pick a scenario. Every initial field has a f
 
 ## Coverage
 
-The public snapshot includes **711,943 mine and quarry records**, of which **530,784** carry an identified geographic label other than United States, including separately listed territories. One has no country. The count includes marine extraction areas. Survey coverage is uneven. Records can overlap across inventories. An abandoned or historic working may lack evidence of production. Blank commodities and dates remain unknown.
+The public snapshot includes **720,518 mine and quarry records**, of which **539,359** carry an identified geographic label other than United States, including separately listed territories. One has no country. The count includes marine extraction areas. Survey coverage is uneven. Records can overlap across inventories. An abandoned or historic working may lack evidence of production. Blank commodities and dates remain unknown.
 
 There are **280 reviewed growth observations across 134 mineral pairs and 52 records**. Each arrow has a local scope. A plus sign leaves the order unresolved. Some claims share a source passage. The 529 growth links include 245 rows with an identifiable host stage. Trapping can occur after host growth. No simulator recipes were changed.
 
@@ -634,7 +638,7 @@ The [build manifest](provenance.json) contains the public counts and checksums. 
 
 Open the [download page](https://syntaxswine.github.io/mineral-globe/offline.html) and choose **Prepare offline globe**. Keep the resulting **Lithos.html**. This file runs without internet access in a recent WebGL 2 browser with gzip decompression support. Source links still open online.
 
-The live site loads three mine files on first use of the mine layer or a related view. The smaller `index.html` runs in a local checkout beside the `Vugg-index-*.js` files. Keep the parts together. On HTTPS the app fetches these files as data and checks each hash before decoding. From disk it loads trusted sibling scripts, then checks their data. Only open files from a trusted checkout.
+The live site loads four mine files on first use of the mine layer or a related view. The smaller `index.html` runs in a local checkout beside the `Vugg-index-*.js` files. Keep the parts together. On HTTPS the app fetches these files as data and checks each hash before decoding. From disk it loads trusted sibling scripts, then checks their data. Only open files from a trusted checkout.
 
 To rebuild the interface and check the mine export from a clean checkout, use Node 22 or later and Python 3.10 or later.
 

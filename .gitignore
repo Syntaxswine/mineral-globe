@@ -971,3 +971,10 @@ __pycache__/
 !/source/occurrences/sud.js
 !/source/occurrences/check_sud.cjs
 !/source/occurrences/sud_fit.cjs
+
+!/Vugg-Lode*.csv
+!/Vugg-Lode.json
+!/Vugg-Lode.md
+!/source/occurrences/lode.py
+!/source/occurrences/lode.js
+!/source/occurrences/check_lode.cjs

@@ -1,5 +1,7 @@
 # When does a change on the map mean a later event?
 
+[**How many lists make the pattern?**](Vugg-Lode.md) In Eastern Flagstone quartz, five named minerals span dissolution and two later growth surfaces. [Try the same five names in Binghi](https://syntaxswine.github.io/mineral-globe/#registers/lode/areas/L45). It takes at least three records, and one possible set draws on an alluvial locality. A district can resemble the contents of a crystal without preserving its sequence.
+
 [**What happens when four Sudbury mine labels move apart?**](Vugg-Sud.md) Pentlandite and pyrrhotite track the same 16 positive records. [Rerun the comparison](https://syntaxswine.github.io/mineral-globe/#registers/sud/fits/L14-cards), then contrast that evidence with replacement textures preserved at Broken Hammer.
 
 [**What if two lists share one point?**](Vugg-Pine.md) Test all 54 areas. See which pairs appear only when lists are pooled and why the Pine copper minerals do not establish an overprint on the Burtons assemblage.

@@ -1,0 +1,55 @@
+﻿key,place,focus,rows,eligible,held,pair,trio,four,five,listed,unlisted,ids,union,remaining,controls,control_yes,control_no
+L01,"Iveland, Norway",Zircon,202,202,0,63,60,9,8,25,35,32623|32427|49716|49342|2483|14152|49352|2471,Quartz|Beryl|Muscovite|Ilmenite|Zircon,4,32623|32427|49716|49342|2483|189414|14152|49352|2471,8,1
+L02,"Rainy Creek, Alaska",Pentlandite,74,74,0,0,0,0,0,0,0,,Quartz,5,,0,0
+L03,"Furnace Creek, California",Colemanite,22,22,0,0,0,0,0,0,0,,Quartz,5,,0,0
+L04,"Blacksburg, South Carolina",Phlogopite,114,114,0,3,2,0,0,0,2,,Quartz|Beryl|Muscovite|Ilmenite|Zircon,5,,0,0
+L05,"Blacksburg, South Carolina",Phlogopite,98,0,0,0,0,0,0,0,0,,,5,,0,0
+L06,"Iveland, Norway",Monazite-(Ce),202,202,0,63,60,9,8,16,44,32623|32427|49716|49342|2483|14152|49352|2471,Quartz|Beryl|Muscovite|Ilmenite|Zircon,5,32623|32427|49716|49342|2483|14152|49352|2471,4,4
+L07,"Larvik, Norway",Wohlerite,77,77,0,0,0,0,0,0,0,,Quartz|Muscovite|Ilmenite|Zircon,5,,0,0
+L08,"Chewelah, Washington",Magnesite,24,24,0,0,0,0,0,0,0,,Quartz,5,,0,0
+L09,"Roseland, Virginia",Ilmenite,11,11,0,0,0,0,0,0,0,,Quartz|Muscovite|Ilmenite,4,,0,0
+L10,"Monmouth, Ontario",Zircon,37,37,0,0,0,0,0,0,0,,Quartz|Muscovite|Zircon,4,,0,0
+L11,"Eigersund, Norway",Ilmenite,18,18,0,0,0,0,0,0,0,,Quartz|Ilmenite|Zircon,4,,0,0
+L12,"Larvik, Norway",Britholite-(Ce),77,77,0,0,0,0,0,0,0,,Quartz|Muscovite|Ilmenite|Zircon,5,,0,0
+L13,"Juneau, Alaska",Pyrrhotite,75,74,1,0,0,0,0,0,0,,Quartz|Ilmenite|Zircon,5,,0,0
+L14,"Garson, Ontario",Pentlandite,21,20,1,0,0,0,0,0,0,,Quartz|Muscovite|Ilmenite|Zircon,5,,0,0
+L15,"Garson, Ontario",Pyrrhotite,21,20,1,0,0,0,0,0,0,,Quartz|Muscovite|Ilmenite|Zircon,5,,0,0
+L16,"Koralpe, Austria",Zoisite,15,15,0,1,1,1,1,0,1,5609,Quartz|Beryl|Muscovite|Ilmenite|Zircon,5,5609,0,1
+L17,"Gold Hill, Colorado",Coloradoite,237,219,18,5,3,0,0,0,3,,Quartz|Beryl|Muscovite,5,,0,0
+L18,"Randolph County, Alabama",Muscovite,39,39,0,0,0,0,0,0,0,,Quartz|Muscovite,4,,0,0
+L19,"Tallapoosa County, Alabama",Talc,29,29,0,0,0,0,0,0,0,,Quartz|Muscovite,5,,0,0
+L20,"Bamble, Norway",Muscovite,24,24,0,0,0,0,0,0,0,,Quartz|Muscovite|Ilmenite|Zircon,4,,0,0
+L21,"Franklin, New Jersey",Fluorapatite,85,85,0,0,0,0,0,0,0,,Quartz|Muscovite|Ilmenite|Zircon,5,,0,0
+L22,"Lavrion, Greece",Ankerite,38,38,0,0,0,0,0,0,0,,Quartz|Muscovite|Ilmenite|Zircon,5,,0,0
+L23,"Snow Lake, Manitoba",Pyrrhotite,10,0,0,0,0,0,0,0,0,,,5,,0,0
+L24,"Mata Azul, Brazil",Schorl,9,9,0,3,3,0,0,3,0,,Quartz|Beryl|Muscovite|Zircon,5,,0,0
+L25,"Mata Azul, Brazil",Kaolinite,9,9,0,3,3,0,0,3,0,,Quartz|Beryl|Muscovite|Zircon,5,,0,0
+L26,"Mata Azul, Brazil",Muscovite,9,9,0,3,3,0,0,3,0,,Quartz|Beryl|Muscovite|Zircon,4,,0,0
+L27,"Topsham, Maine",Microcline,21,21,0,13,13,1,0,13,0,,Quartz|Beryl|Muscovite|Ilmenite|Zircon,5,,0,0
+L28,"Topsham, Maine",Muscovite,21,21,0,13,13,1,0,13,0,,Quartz|Beryl|Muscovite|Ilmenite|Zircon,4,,0,0
+L29,"Porsgrunn, Norway",Aegirine,32,32,0,0,0,0,0,0,0,,Quartz|Muscovite|Ilmenite|Zircon,5,,0,0
+L30,"Clear Creek, Idaho",Zircon,24,24,0,0,0,0,0,0,0,,Quartz|Muscovite|Ilmenite|Zircon,4,,0,0
+L31,"Franklin, New Jersey",Edenite,85,85,0,0,0,0,0,0,0,,Quartz|Muscovite|Ilmenite|Zircon,5,,0,0
+L32,"Stillwater, Montana",Pentlandite,21,21,0,0,0,0,0,0,0,,Quartz|Ilmenite,5,,0,0
+L33,"Clear Creek, Idaho",Zircon,23,0,0,0,0,0,0,0,0,,,4,,0,0
+L34,"Iveland, Norway",Spessartine,202,202,0,63,60,9,8,11,49,32623|32427|49716|49342|2483|14152|49352|2471,Quartz|Beryl|Muscovite|Ilmenite|Zircon,5,32623|32427|49716|49342|2483|14152|49352|2471,3,5
+L35,"Porsgrunn, Norway",Helvine,32,32,0,0,0,0,0,0,0,,Quartz|Muscovite|Ilmenite|Zircon,5,,0,0
+L36,"Black Hills, South Dakota",Triphylite,77,76,1,23,21,0,0,7,14,,Quartz|Beryl|Muscovite|Ilmenite|Zircon,5,,0,0
+L37,"Henry Mountains, Utah",Montroseite,37,0,0,0,0,0,0,0,0,,,5,,0,0
+L38,"Southern Brittany, France",Staurolite,23,23,0,0,0,0,0,0,0,,Quartz|Muscovite|Ilmenite|Zircon,5,,0,0
+L39,"Southern Brittany, France",Kyanite,23,23,0,0,0,0,0,0,0,,Quartz|Muscovite|Ilmenite|Zircon,5,,0,0
+L40,"Lemhi Pass region, Idaho",Microcline,84,0,0,0,0,0,0,0,0,,,5,,0,0
+L41,"Val Malenco, Italy",Clinochlore,17,17,0,3,0,0,0,0,0,,Quartz|Beryl|Muscovite|Ilmenite|Zircon,5,,0,0
+L42,"Lemhi Pass region, Idaho",Microcline,62,62,0,0,0,0,0,0,0,,Quartz|Muscovite,5,,0,0
+L43,"Mata Azul, Brazil",Microcline,9,9,0,3,3,0,0,2,1,,Quartz|Beryl|Muscovite|Zircon,5,,0,0
+L44,"Mata Azul, Brazil",Diaspore,9,9,0,3,3,0,0,2,1,,Quartz|Beryl|Muscovite|Zircon,5,,0,0
+L45,"Binghi, Australia",Muscovite,101,100,1,0,0,0,0,0,0,,Quartz|Beryl|Muscovite|Ilmenite|Zircon,4,,0,0
+L46,"Serra de Arga, Portugal",Ferberite,33,33,0,0,0,0,0,0,0,,Quartz|Beryl|Muscovite|Ilmenite,5,,0,0
+L47,"West Eifel, Germany",Forsterite,45,45,0,0,0,0,0,0,0,,Quartz|Muscovite|Ilmenite|Zircon,5,,0,0
+L48,"Kalgoorlie, Australia",Muscovite,60,60,0,0,0,0,0,0,0,,Quartz|Muscovite|Ilmenite|Zircon,4,,0,0
+L49,"Lavrion, Greece",Epsomite,38,38,0,0,0,0,0,0,0,,Quartz|Muscovite|Ilmenite|Zircon,5,,0,0
+L50,"Mogok, Myanmar",Danburite,49,49,0,3,0,0,0,0,0,,Quartz|Beryl|Zircon,5,,0,0
+L51,"Froland, Norway",Microcline,23,23,0,0,0,0,0,0,0,,Quartz|Muscovite|Ilmenite|Zircon,5,,0,0
+L52,"Rogaland, Norway",Ilmenite,25,25,0,1,1,0,0,0,1,,Quartz|Beryl|Muscovite|Ilmenite|Zircon,4,107230,0,1
+L53,"Mogok, Myanmar",Zircon,49,49,0,3,0,0,0,0,0,,Quartz|Beryl|Zircon,4,,0,0
+L54,"Mogok, Myanmar",Chrysoberyl,49,49,0,3,0,0,0,0,0,,Quartz|Beryl|Zircon,5,,0,0

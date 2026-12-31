@@ -55,13 +55,13 @@ In [Maus 2019](https://syntaxswine.github.io/mineral-globe/#maus), open the evid
 | Screen | Outlines |
 | --- | ---: |
 | Screened polygons | 11,184 |
-| Of those, no inventory position and no tested Tang & Werner intersection | 5,522 |
-| Unmatched with 25 or more valid centres | 5,072 |
+| Of those, no inventory position and no tested Tang & Werner intersection | 5,480 |
+| Unmatched with 25 or more valid centres | 5,030 |
 | Of those, at least half the centres reach 50% water occurrence | 12 |
-| Of those 5,072, no positive occurrence value | 2,756 |
-| Unmatched under 25 centres or beyond the pilot | 15,298 |
+| Of those 5,030, no positive occurrence value | 2,735 |
+| Unmatched under 25 centres or beyond the pilot | 15,216 |
 
-The [Irish survey](Vugg-Irish.md) places references inside 31 previously unmatched footprints outside the pilot. [Cyprus](Vugg-Cyprus.md) accounts for 12 further outlines outside this pilot. [Yukon](Vugg-Yukon.md) places references inside another 32 outside the pilot. The [federal inventory](Vugg-OAM.md) removes a further 36 from the unmatched set, ten within the pilot. The [Norwegian survey](Vugg-NGU.md) links positions to another 25 previously unmatched outlines outside the pilot. The [Swedish working records](Vugg-Berg.md) account for another 50 outside the pilot. [Mimosa South Hill](Vugg-ReefMap.md) puts an underground working reference inside MV-3391 in Zimbabwe. Its 13,815 valid cell centres had no positive water value. The sample leaves the unmatched set. This tells us nothing about groundwater in the workings. [Argentina](Vugg-Terrace.md) adds interior positions to 22 previously unmatched Maus outlines outside the pilot. Of 20,370 remaining unmatched outlines worldwide, 5,072 meet the pilot threshold. The other 15,298 lack a usable test here.
+The [Irish survey](Vugg-Irish.md) places references inside 31 previously unmatched footprints outside the pilot. [Cyprus](Vugg-Cyprus.md) accounts for 12 further outlines outside this pilot. [Yukon](Vugg-Yukon.md) places references inside another 32 outside the pilot. The [federal inventory](Vugg-OAM.md) removes a further 36 from the unmatched set, ten within the pilot. The [Norwegian survey](Vugg-NGU.md) links positions to another 25 previously unmatched outlines outside the pilot. The [Swedish working records](Vugg-Berg.md) account for another 50 outside the pilot. [Mimosa South Hill](Vugg-ReefMap.md) puts an underground working reference inside MV-3391 in Zimbabwe. Its 13,815 valid cell centres had no positive water value. The sample leaves the unmatched set. This tells us nothing about groundwater in the workings. [Argentina](Vugg-Terrace.md) adds interior positions to 22 previously unmatched Maus outlines outside the pilot. [Ontario](Vugg-Lode.md) adds interior points to 124 previously unmatched outlines, 42 within the eligible pilot set. Of 20,246 remaining unmatched outlines worldwide, 5,030 meet the pilot threshold. The other 15,216 lack a usable test here.
 
 [Rooiberg and Glenover](Vugg-MinEx.md) now place MXA-45154 inside MV-32468 and MXA-101641 inside MV-34917. The two South African polygons leave the unmatched set. Their screened pixel counts remain unchanged. Both locations are coarse. These links cannot establish which part of a polygon was mined or flooded.
 
