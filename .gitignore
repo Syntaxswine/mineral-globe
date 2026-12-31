@@ -935,3 +935,10 @@ __pycache__/
 !/source/occurrences/pamir.py
 !/source/occurrences/pamir.js
 !/source/occurrences/check_pamir.cjs
+
+!/Vugg-Ghat*.csv
+!/Vugg-Ghat.json
+!/Vugg-Ghat.md
+!/source/occurrences/ghat.py
+!/source/occurrences/ghat.js
+!/source/occurrences/check_ghat.cjs

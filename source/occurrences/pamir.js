@@ -68,7 +68,7 @@ function pamirView(focus,{go,repo,pick}){
   return title(r.region+' · '+r.mineral)+diagram+(r.pairs?p(r.flagged?'All shared names recur in the following pairs.':'Each pair shares at least one mapped mineral outside the test set.')+p(multi('pairs',r.flagged,id=>'Pair '+id))+
    p('All comparisons · '+multi('pairs',r.pairs,id=>id)):warn('No matched pair here. The window remains untested.'))+
    p('Across the globe, 4 of 34 exact comparisons share only names that recur. Different matching rules can reuse the same sites.')+
-   p(jump('controls/1','Compare 96 sets of common names'))+p(esc(r.test))+p(go('scarp/bands/'+r.tag,'Move the sample locations'))+reason+details(r,tab)
+   p(jump('controls/1','Compare 96 sets of common names'))+p(esc(r.test))+p(go('scarp/bands/'+r.tag,'Move the sample locations')+' '+go('ghat/windows/'+r.tag,'Test what the list leaves out'))+reason+details(r,tab)
  })
  if(tab==='controls')return show(p('Would other common minerals do as well? Four of the six recurring minerals appear in the mapped lists. The Kuru-Tegerek set covers all shared terms in four of 34 exact pairs.'),'Comparison set',data(tab),'no',r=>r.kind+' · '+r.tested+' sets','1',r=>{
   const bins=r.histogram.split('|').map(Number),step=312/bins.length

@@ -75,6 +75,8 @@ Both trials enter a named sheet. Distances are WGS84 geodesics. The shifts were 
 
 ## Bukuka remains open
 
+A contemporary catalogue gives a more specific retrieval key. In *Летопись журнальных статей* 1960 no. 39, [entry 110255](https://dspace.nplg.gov.ge/bitstream/1234/456920/1/Jurnalnaia_Letopis_1960_N39.pdf#page=44) indexes the Bukuka galena paper with tables, an English summary and 16 references. The indexed text was readable, but the repository returned HTTP 410 on direct retrieval. No local original is claimed. In [Dobrovolskaya et al. 1973, PDF p. 10](https://www.fmm.ru/images/e/ea/TMM_1973_22_Dobrovolskaya_et_al.pdf#page=10), search by the title and issue. The extracted initials of Nissenbaum differ from the catalogue. SHA-256 of the 1973 PDF is `dc382e76294c99d496e21e6742bae4e2fa30fe7cb9e575997fe4b7acf9b05c99`. Neither citation identifies a pit for Buk-4. A table with a working or vein number and a matching 2019 field label would be decisive.
+
 [The 2024 bibliography](https://journals.rcsi.science/0869-6055/article/download/279549/257925#page=10) narrows the earlier Ontoev, Nissenbaum and Organova lead to *Geokhimiya* 1960 no. 5, pp. 414–426. Compare [the 1981 reference list, item 4](https://fmm.ru/images/a/ab/NDM_1981_29_Sveshnikova.pdf#page=5) and [the previous galena review](Vugg-Terrace.md). These references identify a publication. The original sample table remains outstanding. No recovered sample label links 2019 Buk-4 to pit 18.
 
 ## Reproduce

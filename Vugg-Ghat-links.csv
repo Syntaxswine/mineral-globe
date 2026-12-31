@@ -1,0 +1,1436 @@
+﻿key,field,district,cell,code,decision,candidates,listed,material,rock,village,locality,mentions
+KQF-1-1,KQF-1,Thiruvananthapuram,"683, 684, 685, 686",683,One list row,D0-683,D0-683,Granite(Building Stone),Charnockite,Madavoor,Njarayilkonam,1
+KQF-1-2,KQF-1,Thiruvananthapuram,"683, 684, 685, 686",684,One list row,D0-684,D0-684,Granite(Building Stone),Charnockite,Madavoor,Karinchiyil,1
+KQF-1-3,KQF-1,Thiruvananthapuram,"683, 684, 685, 686",685,One list row,D0-685,D0-685,Granite(Building Stone),Charnockite,Madavoor,Karinchiyil,1
+KQF-1-4,KQF-1,Thiruvananthapuram,"683, 684, 685, 686",686,One list row,D0-686,D0-686,Granite(Building Stone),Charnockite,Madavoor,Karinchiyil,1
+KQF-2-1,KQF-2,Thiruvananthapuram,"687, 688, 689, 690",687,One list row,D0-687,D0-687,Granite(Building Stone),Charnockite,Madavoor,Panappamkunnu,1
+KQF-2-2,KQF-2,Thiruvananthapuram,"687, 688, 689, 690",688,One list row,D0-688,D0-688,Granite(Building Stone),Garnet Biotite Gneiss,Madavoor,Panappamkunnu,1
+KQF-2-3,KQF-2,Thiruvananthapuram,"687, 688, 689, 690",689,One list row,D0-689,D0-689,Granite(Building Stone),Garnet Biotite Gneiss,Madavoor,Panappamkunnu,1
+KQF-2-4,KQF-2,Thiruvananthapuram,"687, 688, 689, 690",690,One list row,D0-690,D0-690,Granite(Building Stone),Garnet Biotite Gneiss,Madavoor,Panappamkunnu,1
+KQF-3-1,KQF-3,Thiruvananthapuram,828,828,One list row,D0-828,D0-828,Granite(Building Stone),Charnockite,Pallikkal,Vallabhankunnu,1
+KQF-4-1,KQF-4,Thiruvananthapuram,"799, 800, 801, 802, 803",799,One list row,D0-799,D0-799,Granite(Building Stone),Charnockite,Pallikkal,Kalathippacha,1
+KQF-4-2,KQF-4,Thiruvananthapuram,"799, 800, 801, 802, 803",800,One list row,D0-800,D0-800,Granite(Building Stone),Charnockite,Pallikkal,Kalathippacha,1
+KQF-4-3,KQF-4,Thiruvananthapuram,"799, 800, 801, 802, 803",801,One list row,D0-801,D0-801,Granite(Building Stone),Charnockite,Pallikkal,Kalathippacha,1
+KQF-4-4,KQF-4,Thiruvananthapuram,"799, 800, 801, 802, 803",802,One list row,D0-802,D0-802,Granite(Building Stone),Charnockite,Pallikkal,Kalathipacha,1
+KQF-4-5,KQF-4,Thiruvananthapuram,"799, 800, 801, 802, 803",803,One list row,D0-803,D0-803,Granite(Building Stone),Charnockite,Pallikkal,Kalathippacha,1
+KQF-5-1,KQF-5,Thiruvananthapuram,"797, 798",797,One list row,D0-797,D0-797,Granite(Building Stone),Charnockite,Pallikkal,Kattuputhusseri,1
+KQF-5-2,KQF-5,Thiruvananthapuram,"797, 798",798,One list row,D0-798,D0-798,Granite(Building Stone),Charnockite,Pallikkal,Kattuputhussei,1
+KQF-6-1,KQF-6,Thiruvananthapuram,No code,,No numeric code,,,,,,,
+KQF-7-1,KQF-7,Thiruvananthapuram,No code,,No numeric code,,,,,,,
+KQF-8-1,KQF-8,Thiruvananthapuram,No code,,No numeric code,,,,,,,
+KQF-9-1,KQF-9,Thiruvananthapuram,"786,787, 788, 789, 791, 792, 793",786,One list row,D0-786,D0-786,Granite(Building Stone),Charnockite,Pallikkal,Kattuputhusseri,1
+KQF-9-2,KQF-9,Thiruvananthapuram,"786,787, 788, 789, 791, 792, 793",787,One list row,D0-787,D0-787,Granite(Building Stone),Charnockite,Pallikkal,Kattuputhusseri,1
+KQF-9-3,KQF-9,Thiruvananthapuram,"786,787, 788, 789, 791, 792, 793",788,One list row,D0-788,D0-788,Granite(Building Stone),Charnockite,Pallikkal,Kattuputhusseri,1
+KQF-9-4,KQF-9,Thiruvananthapuram,"786,787, 788, 789, 791, 792, 793",789,One list row,D0-789,D0-789,Granite(Building Stone),Charnockite,Pallikkal,Kattuputhusseri,1
+KQF-9-5,KQF-9,Thiruvananthapuram,"786,787, 788, 789, 791, 792, 793",791,One list row,D0-791,D0-791,Granite(Building Stone),Charnockite,Pallikkal,Kattuputhusseri,1
+KQF-9-6,KQF-9,Thiruvananthapuram,"786,787, 788, 789, 791, 792, 793",792,One list row,D0-792,D0-792,Granite(Building Stone),Charnockite,Pallikkal,Kattuputhusseri,1
+KQF-9-7,KQF-9,Thiruvananthapuram,"786,787, 788, 789, 791, 792, 793",793,One list row,D0-793,D0-793,Granite(Building Stone),Charnockite,Pallikkal,Kattuputhusseri,1
+KQF-10-1,KQF-10,Thiruvananthapuram,No code,,No numeric code,,,,,,,
+KQF-11-1,KQF-11,Thiruvananthapuram,"625, 626, 627, 628, 629, 630, 631, 632, 633",625,One list row,D0-625,D0-625,Granite(Building Stone),Charnockite,Chemmaruthy,Kunnathumala,1
+KQF-11-2,KQF-11,Thiruvananthapuram,"625, 626, 627, 628, 629, 630, 631, 632, 633",626,One list row,D0-626,D0-626,Granite(Building Stone),Charnockite,Chemmaruthy,Kunnathumala,1
+KQF-11-3,KQF-11,Thiruvananthapuram,"625, 626, 627, 628, 629, 630, 631, 632, 633",627,One list row,D0-627,D0-627,Granite(Building Stone),Charnockite,Chemmaruthy,Kunnathumala,1
+KQF-11-4,KQF-11,Thiruvananthapuram,"625, 626, 627, 628, 629, 630, 631, 632, 633",628,One list row,D0-628,D0-628,Granite(Building Stone),Charnockite,Chemmaruthy,Kunnathumala,1
+KQF-11-5,KQF-11,Thiruvananthapuram,"625, 626, 627, 628, 629, 630, 631, 632, 633",629,One list row,D0-629,D0-629,Granite(Building Stone),Charnockite,Chemmaruthy,Kunnathumala,1
+KQF-11-6,KQF-11,Thiruvananthapuram,"625, 626, 627, 628, 629, 630, 631, 632, 633",630,One list row,D0-630,D0-630,Granite(Building Stone),Charnockite,Chemmaruthy,Kunnathumala,1
+KQF-11-7,KQF-11,Thiruvananthapuram,"625, 626, 627, 628, 629, 630, 631, 632, 633",631,One list row,D0-631,D0-631,Granite(Building Stone),Charnockite,Chemmaruthy,Kunnathumala,1
+KQF-11-8,KQF-11,Thiruvananthapuram,"625, 626, 627, 628, 629, 630, 631, 632, 633",632,One list row,D0-632,D0-632,Granite(Building Stone),Charnockite,Chemmaruthy,Kunnathumala,1
+KQF-11-9,KQF-11,Thiruvananthapuram,"625, 626, 627, 628, 629, 630, 631, 632, 633",633,One list row,D0-633,D0-633,Granite(Building Stone),Charnockite,Chemmaruthy,Kunnathumala,1
+KQF-12-1,KQF-12,Thiruvananthapuram,"812, 813, 814, 815",812,One list row,D0-812,D0-812,Granite(Building Stone),Charnockite,Pallikkal,Kalathippacha,1
+KQF-12-2,KQF-12,Thiruvananthapuram,"812, 813, 814, 815",813,One list row,D0-813,D0-813,Granite(Building Stone),Charnockite,Pallikkal,Kalathippacha,1
+KQF-12-3,KQF-12,Thiruvananthapuram,"812, 813, 814, 815",814,One list row,D0-814,D0-814,Granite(Building Stone),Charnockite,Pallikkal,Kalathippacha,1
+KQF-12-4,KQF-12,Thiruvananthapuram,"812, 813, 814, 815",815,One list row,D0-815,D0-815,Granite(Building Stone),Charnockite,Pallikkal,Kalathippacha,1
+KQF-13-1,KQF-13,Thiruvananthapuram,"577, 578, 579, 580, 581, 582",577,One list row,D0-577,D0-577,Granite(Building Stone),Charnockite,Manamboor,Chathanpara,1
+KQF-13-2,KQF-13,Thiruvananthapuram,"577, 578, 579, 580, 581, 582",578,One list row,D0-578,D0-578,Granite(Building Stone),Charnockite,Manamboor,Chathanpara,1
+KQF-13-3,KQF-13,Thiruvananthapuram,"577, 578, 579, 580, 581, 582",579,One list row,D0-579,D0-579,Granite(Building Stone),Charnockite,Manamboor,Chathenpara,1
+KQF-13-4,KQF-13,Thiruvananthapuram,"577, 578, 579, 580, 581, 582",580,One list row,D0-580,D0-580,Granite(Building Stone),Charnockite,Manamboor,Chathenpara,1
+KQF-13-5,KQF-13,Thiruvananthapuram,"577, 578, 579, 580, 581, 582",581,One list row,D0-581,D0-581,Granite(Building Stone),Charnockite,Manamboor,Manamboor,1
+KQF-13-6,KQF-13,Thiruvananthapuram,"577, 578, 579, 580, 581, 582",582,One list row,D0-582,D0-582,Granite(Building Stone),Charnockite,Manamboor,Manamboor,1
+KQF-14-1,KQF-14,Thiruvananthapuram,No code,,No numeric code,,,,,,,
+KQF-15-1,KQF-15,Thiruvananthapuram,"796, 795",796,One list row,D0-796,D0-796,Granite(Building Stone),Charnockite,Pallikkal,Kattuputhusseri,1
+KQF-15-2,KQF-15,Thiruvananthapuram,"796, 795",795,One list row,D0-795,D0-795,Granite(Building Stone),Garnet Biotite Gneiss,Pallikkal,Kattuputhusseri,1
+KQF-16-1,KQF-16,Thiruvananthapuram,"808, 809, 810, 811",808,One list row,D0-808,D0-808,Granite(Building Stone),Charnockite,Pallikkal,Kalathippacha,1
+KQF-16-2,KQF-16,Thiruvananthapuram,"808, 809, 810, 811",809,One list row,D0-809,D0-809,Granite(Building Stone),Charnockite,Pallikkal,Kalathippacha,1
+KQF-16-3,KQF-16,Thiruvananthapuram,"808, 809, 810, 811",810,One list row,D0-810,D0-810,Granite(Building Stone),Charnockite,Pallikkal,Kalathippacha,1
+KQF-16-4,KQF-16,Thiruvananthapuram,"808, 809, 810, 811",811,One list row,D0-811,D0-811,Granite(Building Stone),Charnockite,Pallikkal,Kalathippacha,1
+KQF-17-1,KQF-17,Thiruvananthapuram,"816, 817, 818",816,One list row,D0-816,D0-816,Granite(Building Stone),Charnockite,Pallikkal,Kalathippacha,1
+KQF-17-2,KQF-17,Thiruvananthapuram,"816, 817, 818",817,One list row,D0-817,D0-817,Granite(Building Stone),Charnockite,Pallikkal,Kalathippacha,1
+KQF-17-3,KQF-17,Thiruvananthapuram,"816, 817, 818",818,One list row,D0-818,D0-818,Granite(Building Stone),Charnockite,Pallikkal,Kalathippacha,1
+KQF-18-1,KQF-18,Thiruvananthapuram,827,827,One list row,D0-827,D0-827,Granite(Building Stone),Charnockite,Pallikkal,Vallabhankunnu,1
+KQF-19-1,KQF-19,Thiruvananthapuram,No code,,No numeric code,,,,,,,
+KQF-20-1,KQF-20,Thiruvananthapuram,829,829,One list row,D0-829,D0-829,Granite(Building Stone),Charnockite,Pallikkal,Vallabhankunnu,1
+KQF-21-1,KQF-21,Thiruvananthapuram,"825, 824",825,One list row,D0-825,D0-825,Granite(Building Stone),Charnockite,Pallikkal,Erattil,1
+KQF-21-2,KQF-21,Thiruvananthapuram,"825, 824",824,One list row,D0-824,D0-824,Granite(Building Stone),Charnockite,Pallikkal,Kalathippacha,1
+KQF-22-1,KQF-22,Thiruvananthapuram,"830, 831, 832",830,One list row,D0-830,D0-830,Granite(Building Stone),Charnockite,Pallikkal,Velamannoor,1
+KQF-22-2,KQF-22,Thiruvananthapuram,"830, 831, 832",831,One list row,D0-831,D0-831,Granite(Building Stone),Charnockite,Pallikkal,Velamannoor,1
+KQF-22-3,KQF-22,Thiruvananthapuram,"830, 831, 832",832,One list row,D0-832,D0-832,Granite(Building Stone),Charnockite,Pallikkal,Velamannoor,1
+KQF-23-1,KQF-23,Thiruvananthapuram,826,826,One list row,D0-826,D0-826,Granite(Building Stone),Charnockite,Pallikkal,Vallabhankunnu,1
+KQF-24-1,KQF-24,Thiruvananthapuram,"673, 674, 675, 676, 677, 678, 679, 680, 681, 682",673,One list row,D0-673,D0-673,Granite(Building Stone),Charnockite,Madavoor,Njarayilkonam,1
+KQF-24-2,KQF-24,Thiruvananthapuram,"673, 674, 675, 676, 677, 678, 679, 680, 681, 682",674,One list row,D0-674,D0-674,Granite(Building Stone),Laterite,Madavoor,Njarayilkonam,1
+KQF-24-3,KQF-24,Thiruvananthapuram,"673, 674, 675, 676, 677, 678, 679, 680, 681, 682",675,One list row,D0-675,D0-675,Granite(Building Stone),Charnockite,Madavoor,Njarayilkonam,1
+KQF-24-4,KQF-24,Thiruvananthapuram,"673, 674, 675, 676, 677, 678, 679, 680, 681, 682",676,One list row,D0-676,D0-676,Granite(Building Stone),Charnockite,Madavoor,Njarayilkonam,1
+KQF-24-5,KQF-24,Thiruvananthapuram,"673, 674, 675, 676, 677, 678, 679, 680, 681, 682",677,One list row,D0-677,D0-677,Granite(Building Stone),Charnockite,Madavoor,Njarayilkonam,1
+KQF-24-6,KQF-24,Thiruvananthapuram,"673, 674, 675, 676, 677, 678, 679, 680, 681, 682",678,One list row,D0-678,D0-678,Granite(Building Stone),Charnockite,Madavoor,Njarayilkonam,1
+KQF-24-7,KQF-24,Thiruvananthapuram,"673, 674, 675, 676, 677, 678, 679, 680, 681, 682",679,One list row,D0-679,D0-679,Granite(Building Stone),Charnockite,Madavoor,Njarayilkonam,1
+KQF-24-8,KQF-24,Thiruvananthapuram,"673, 674, 675, 676, 677, 678, 679, 680, 681, 682",680,One list row,D0-680,D0-680,Granite(Building Stone),Charnockite,Madavoor,Njarayilkonam,1
+KQF-24-9,KQF-24,Thiruvananthapuram,"673, 674, 675, 676, 677, 678, 679, 680, 681, 682",681,One list row,D0-681,D0-681,Granite(Building Stone),Charnockite,Madavoor,Njarayilkonam,1
+KQF-24-10,KQF-24,Thiruvananthapuram,"673, 674, 675, 676, 677, 678, 679, 680, 681, 682",682,One list row,D0-682,D0-682,Granite(Building Stone),Charnockite,Madavoor,Njarayilkonam,1
+KQF-25-1,KQF-25,Thiruvananthapuram,No code,,No numeric code,,,,,,,
+KQF-26-1,KQF-26,Thiruvananthapuram,No code,,No numeric code,,,,,,,
+KQF-27-1,KQF-27,Thiruvananthapuram,No code,,No numeric code,,,,,,,
+KQF-28-1,KQF-28,Thiruvananthapuram,No code,,No numeric code,,,,,,,
+KQF-29-1,KQF-29,Thiruvananthapuram,No code,,No numeric code,,,,,,,
+KQF-30-1,KQF-30,Thiruvananthapuram,No code,,No numeric code,,,,,,,
+KQF-31-1,KQF-31,Thiruvananthapuram,"819, 820, 821, 822, 823",819,One list row,D0-819,D0-819,Granite(Building Stone),Charnockite,Pallikkal,Kalathippacha,1
+KQF-31-2,KQF-31,Thiruvananthapuram,"819, 820, 821, 822, 823",820,One list row,D0-820,D0-820,Granite(Building Stone),Charnockite,Pallikkal,Kalathippacha,1
+KQF-31-3,KQF-31,Thiruvananthapuram,"819, 820, 821, 822, 823",821,One list row,D0-821,D0-821,Granite(Building Stone),Charnockite,Pallikkal,Kalathippacha,1
+KQF-31-4,KQF-31,Thiruvananthapuram,"819, 820, 821, 822, 823",822,One list row,D0-822,D0-822,Granite(Building Stone),Charnockite,Pallikkal,Kulakudi,1
+KQF-31-5,KQF-31,Thiruvananthapuram,"819, 820, 821, 822, 823",823,One list row,D0-823,D0-823,Granite(Building Stone),Charnockite,Pallikkal,Kulakudi,1
+KQF-32-1,KQF-32,Thiruvananthapuram,"804, 805, 806, 807",804,One list row,D0-804,D0-804,Granite(Building Stone),Charnockite,Pallikkal,Kalathippacha,1
+KQF-32-2,KQF-32,Thiruvananthapuram,"804, 805, 806, 807",805,One list row,D0-805,D0-805,Granite(Building Stone),Charnockite,Pallikkal,Kalathippacha,1
+KQF-32-3,KQF-32,Thiruvananthapuram,"804, 805, 806, 807",806,One list row,D0-806,D0-806,Granite(Building Stone),Charnockite,Pallikkal,Kalathippacha,1
+KQF-32-4,KQF-32,Thiruvananthapuram,"804, 805, 806, 807",807,One list row,D0-807,D0-807,Granite(Building Stone),Charnockite,Pallikkal,Kalathippacha,1
+KQF-33-1,KQF-33,Thiruvananthapuram,No code,,No numeric code,,,,,,,
+KQF-34-1,KQF-34,Thiruvananthapuram,No code,,No numeric code,,,,,,,
+KQF-35-1,KQF-35,Thiruvananthapuram,572,572,One list row,D0-572,D0-572,Granite(Building Stone),Charnockite,Kilimanoor,Malakalathukavu,1
+KQF-36-1,KQF-36,Thiruvananthapuram,No code,,No numeric code,,,,,,,
+KQF-37-1,KQF-37,Thiruvananthapuram,No code,,No numeric code,,,,,,,
+KQF-38-1,KQF-38,Thiruvananthapuram,"691, 692",691,One list row,D0-691,D0-691,Granite(Building Stone),Garnet Biotite Gneiss,karavaram,Eeranikonam,1
+KQF-38-2,KQF-38,Thiruvananthapuram,"691, 692",692,One list row,D0-692,D0-692,Granite(Building Stone),Garnet Biotite Gneiss,karavaram,Eeranikonam,1
+KQF-39-1,KQF-39,Thiruvananthapuram,No code,,No numeric code,,,,,,,
+KQF-40-1,KQF-40,Thiruvananthapuram,No code,,No numeric code,,,,,,,
+KQF-41-1,KQF-41,Thiruvananthapuram,"712, 714,718, 719",712,One list row,D0-712,D0-712,Dimension Stone,Charnockite,karavaram,Nellikkunnu,1
+KQF-41-2,KQF-41,Thiruvananthapuram,"712, 714,718, 719",714,One list row,D0-714,D0-714,Dimension Stone,Charnockite,Nagaroor,Nellikkunnu,2
+KQF-41-3,KQF-41,Thiruvananthapuram,"712, 714,718, 719",718,One list row,D0-718,D0-718,Dimension Stone,Charnockite,Nagaroor,Nellikkunnu,2
+KQF-41-4,KQF-41,Thiruvananthapuram,"712, 714,718, 719",719,One list row,D0-719,D0-719,Dimension Stone,Charnockite,Nagaroor,Nellikkunnu,2
+KQF-42-1,KQF-42,Thiruvananthapuram,"697, 698, 699, 704, 706, 707, 708, 709, 710, 713, 714, 715, 716, 717, 718, 719",697,One list row,D0-697,D0-697,Granite(Building Stone),Charnockite,karavaram,Nellikunnu,1
+KQF-42-2,KQF-42,Thiruvananthapuram,"697, 698, 699, 704, 706, 707, 708, 709, 710, 713, 714, 715, 716, 717, 718, 719",698,One list row,D0-698,D0-698,Granite(Building Stone),Charnockite,karavaram,Nellikunnu,1
+KQF-42-3,KQF-42,Thiruvananthapuram,"697, 698, 699, 704, 706, 707, 708, 709, 710, 713, 714, 715, 716, 717, 718, 719",699,One list row,D0-699,D0-699,Granite(Building Stone),Charnockite,karavaram,Nellikunnu,1
+KQF-42-4,KQF-42,Thiruvananthapuram,"697, 698, 699, 704, 706, 707, 708, 709, 710, 713, 714, 715, 716, 717, 718, 719",704,One list row,D0-704,D0-704,Granite(Building Stone),Charnockite,Nagaroor,Nellikunnu,1
+KQF-42-5,KQF-42,Thiruvananthapuram,"697, 698, 699, 704, 706, 707, 708, 709, 710, 713, 714, 715, 716, 717, 718, 719",706,One list row,D0-706,D0-706,Granite(Building Stone),Charnockite,karavaram,Nellikkunnu,1
+KQF-42-6,KQF-42,Thiruvananthapuram,"697, 698, 699, 704, 706, 707, 708, 709, 710, 713, 714, 715, 716, 717, 718, 719",707,One list row,D0-707,D0-707,Granite(Building Stone),Charnockite,karavaram,Nellikkunnu,1
+KQF-42-7,KQF-42,Thiruvananthapuram,"697, 698, 699, 704, 706, 707, 708, 709, 710, 713, 714, 715, 716, 717, 718, 719",708,One list row,D0-708,D0-708,Granite(Building Stone),Charnockite,karavaram,Nellikkunnu,1
+KQF-42-8,KQF-42,Thiruvananthapuram,"697, 698, 699, 704, 706, 707, 708, 709, 710, 713, 714, 715, 716, 717, 718, 719",709,One list row,D0-709,D0-709,Granite(Building Stone),Charnockite,karavaram,Nellikkunnu,1
+KQF-42-9,KQF-42,Thiruvananthapuram,"697, 698, 699, 704, 706, 707, 708, 709, 710, 713, 714, 715, 716, 717, 718, 719",710,One list row,D0-710,D0-710,Granite(Building Stone),Charnockite,karavaram,Nellikkunnu,1
+KQF-42-10,KQF-42,Thiruvananthapuram,"697, 698, 699, 704, 706, 707, 708, 709, 710, 713, 714, 715, 716, 717, 718, 719",713,One list row,D0-713,D0-713,Granite(Building Stone),Charnockite,Nagaroor,Nellikkunnu,1
+KQF-42-11,KQF-42,Thiruvananthapuram,"697, 698, 699, 704, 706, 707, 708, 709, 710, 713, 714, 715, 716, 717, 718, 719",714,One list row,D0-714,D0-714,Dimension Stone,Charnockite,Nagaroor,Nellikkunnu,2
+KQF-42-12,KQF-42,Thiruvananthapuram,"697, 698, 699, 704, 706, 707, 708, 709, 710, 713, 714, 715, 716, 717, 718, 719",715,One list row,D0-715,D0-715,Granite(Building Stone),Charnockite,karavaram,Nellikkunnu,1
+KQF-42-13,KQF-42,Thiruvananthapuram,"697, 698, 699, 704, 706, 707, 708, 709, 710, 713, 714, 715, 716, 717, 718, 719",716,One list row,D0-716,D0-716,Granite(Building Stone),Charnockite,Nagaroor,Nellikkunnu,1
+KQF-42-14,KQF-42,Thiruvananthapuram,"697, 698, 699, 704, 706, 707, 708, 709, 710, 713, 714, 715, 716, 717, 718, 719",717,One list row,D0-717,D0-717,Granite(Building Stone),Charnockite,Nagaroor,Nellikkunnu,1
+KQF-42-15,KQF-42,Thiruvananthapuram,"697, 698, 699, 704, 706, 707, 708, 709, 710, 713, 714, 715, 716, 717, 718, 719",718,One list row,D0-718,D0-718,Dimension Stone,Charnockite,Nagaroor,Nellikkunnu,2
+KQF-42-16,KQF-42,Thiruvananthapuram,"697, 698, 699, 704, 706, 707, 708, 709, 710, 713, 714, 715, 716, 717, 718, 719",719,One list row,D0-719,D0-719,Dimension Stone,Charnockite,Nagaroor,Nellikkunnu,2
+KQF-43-1,KQF-43,Thiruvananthapuram,"701, 702, 703, 705, 711",701,One list row,D0-701,D0-701,Granite(Building Stone),Charnockite,karavaram,Nellikunnu,1
+KQF-43-2,KQF-43,Thiruvananthapuram,"701, 702, 703, 705, 711",702,One list row,D0-702,D0-702,Granite(Building Stone),Charnockite,karavaram,Nellikunnu,1
+KQF-43-3,KQF-43,Thiruvananthapuram,"701, 702, 703, 705, 711",703,One list row,D0-703,D0-703,Granite(Building Stone),Charnockite,karavaram,Nellikkunnu,1
+KQF-43-4,KQF-43,Thiruvananthapuram,"701, 702, 703, 705, 711",705,One list row,D0-705,D0-705,Granite(Building Stone),Charnockite,karavaram,Nellikunnu,1
+KQF-43-5,KQF-43,Thiruvananthapuram,"701, 702, 703, 705, 711",711,One list row,D0-711,D0-711,Granite(Building Stone),Charnockite,karavaram,Nellikkunnu,1
+KQF-44-1,KQF-44,Thiruvananthapuram,"573, 574",573,One list row,D0-573,D0-573,Granite(Building Stone),Charnockite,Pulimath,Porunthamon,1
+KQF-44-2,KQF-44,Thiruvananthapuram,"573, 574",574,One list row,D0-574,D0-574,Granite(Building Stone),Garnet Biotite Gneiss,Pulimath,Poruthamon,1
+KQF-45-1,KQF-45,Thiruvananthapuram,"694, 695, 696",694,One list row,D0-694,D0-694,Granite(Building Stone),Charnockite,karavaram,Nellikunnu,1
+KQF-45-2,KQF-45,Thiruvananthapuram,"694, 695, 696",695,One list row,D0-695,D0-695,Granite(Building Stone),Charnockite,karavaram,Nellikunnu,1
+KQF-45-3,KQF-45,Thiruvananthapuram,"694, 695, 696",696,One list row,D0-696,D0-696,Granite(Building Stone),Charnockite,karavaram,Nellikkunnu,1
+KQF-46-1,KQF-46,Thiruvananthapuram,"744, 753, 754, 751",744,One list row,D0-744,D0-744,Granite(Building Stone),Garnet Biotite Gneiss,karavaram,Ponguvila,1
+KQF-46-2,KQF-46,Thiruvananthapuram,"744, 753, 754, 751",753,One list row,D0-753,D0-753,Granite(Building Stone),Grey Granite(charnockite),karavaram,Mayiladumpara,1
+KQF-46-3,KQF-46,Thiruvananthapuram,"744, 753, 754, 751",754,One list row,D0-754,D0-754,Granite(Building Stone),Garnet Biotite Gneiss,karavaram,Mayiladumpara,1
+KQF-46-4,KQF-46,Thiruvananthapuram,"744, 753, 754, 751",751,One list row,D0-751,D0-751,Granite(Building Stone),Garnet Biotite Gneiss,karavaram,Mayiladumpara,1
+KQF-47-1,KQF-47,Thiruvananthapuram,575,575,One list row,D0-575,D0-575,Granite(Building Stone),Charnockite,Pulimath,Pulimath,1
+KQF-48-1,KQF-48,Thiruvananthapuram,747,747,One list row,D0-747,D0-747,Granite(Building Stone),Garnet Biotite Gneiss,Nagaroor,Mathikkavu,1
+KQF-49-1,KQF-49,Thiruvananthapuram,"745, 746",745,One list row,D0-745,D0-745,Granite(Building Stone),Garnet Biotite Gneiss,Nagaroor,Ponguvila,1
+KQF-49-2,KQF-49,Thiruvananthapuram,"745, 746",746,One list row,D0-746,D0-746,Granite(Building Stone),Garnet Biotite Gneiss,Nagaroor,Pulluvila,1
+KQF-50-1,KQF-50,Thiruvananthapuram,"722, 723, 724, 725, 726, 727, 728, 729, 730, 731, 732, 733, 734, 736, 737, 738, 739, 740, 741, 742",722,One list row,D0-722,D0-722,Granite(Building Stone),Garnet Biotite Gneiss,Nagaroor,Kadavila,1
+KQF-50-2,KQF-50,Thiruvananthapuram,"722, 723, 724, 725, 726, 727, 728, 729, 730, 731, 732, 733, 734, 736, 737, 738, 739, 740, 741, 742",723,One list row,D0-723,D0-723,Granite(Building Stone),Garnet Biotite Gneiss,Nagaroor,Kadavila,1
+KQF-50-3,KQF-50,Thiruvananthapuram,"722, 723, 724, 725, 726, 727, 728, 729, 730, 731, 732, 733, 734, 736, 737, 738, 739, 740, 741, 742",724,One list row,D0-724,D0-724,Granite(Building Stone),Garnet Biotite Gneiss,Nagaroor,Kadavila,1
+KQF-50-4,KQF-50,Thiruvananthapuram,"722, 723, 724, 725, 726, 727, 728, 729, 730, 731, 732, 733, 734, 736, 737, 738, 739, 740, 741, 742",725,One list row,D0-725,D0-725,Granite(Building Stone),Garnet Biotite Gneiss,Nagaroor,Kadavila,1
+KQF-50-5,KQF-50,Thiruvananthapuram,"722, 723, 724, 725, 726, 727, 728, 729, 730, 731, 732, 733, 734, 736, 737, 738, 739, 740, 741, 742",726,One list row,D0-726,D0-726,Granite(Building Stone),Garnet Biotite Gneiss,Nagaroor,Kadavila,1
+KQF-50-6,KQF-50,Thiruvananthapuram,"722, 723, 724, 725, 726, 727, 728, 729, 730, 731, 732, 733, 734, 736, 737, 738, 739, 740, 741, 742",727,One list row,D0-727,D0-727,Granite(Building Stone),Garnet Biotite Gneiss,Nagaroor,Kadavila,1
+KQF-50-7,KQF-50,Thiruvananthapuram,"722, 723, 724, 725, 726, 727, 728, 729, 730, 731, 732, 733, 734, 736, 737, 738, 739, 740, 741, 742",728,One list row,D0-728,D0-728,Granite(Building Stone),Garnet Biotite Gneiss,Nagaroor,Kadavila,1
+KQF-50-8,KQF-50,Thiruvananthapuram,"722, 723, 724, 725, 726, 727, 728, 729, 730, 731, 732, 733, 734, 736, 737, 738, 739, 740, 741, 742",729,One list row,D0-729,D0-729,Granite(Building Stone),Garnet Biotite Gneiss,Nagaroor,Kadavila,1
+KQF-50-9,KQF-50,Thiruvananthapuram,"722, 723, 724, 725, 726, 727, 728, 729, 730, 731, 732, 733, 734, 736, 737, 738, 739, 740, 741, 742",730,One list row,D0-730,D0-730,Granite(Building Stone),Garnet Biotite Gneiss,Nagaroor,Kadavila,1
+KQF-50-10,KQF-50,Thiruvananthapuram,"722, 723, 724, 725, 726, 727, 728, 729, 730, 731, 732, 733, 734, 736, 737, 738, 739, 740, 741, 742",731,One list row,D0-731,D0-731,Granite(Building Stone),Garnet Biotite Gneiss,Nagaroor,Kadavila,1
+KQF-50-11,KQF-50,Thiruvananthapuram,"722, 723, 724, 725, 726, 727, 728, 729, 730, 731, 732, 733, 734, 736, 737, 738, 739, 740, 741, 742",732,One list row,D0-732,D0-732,Granite(Building Stone),Garnet Biotite Gneiss,Nagaroor,Kadavila,1
+KQF-50-12,KQF-50,Thiruvananthapuram,"722, 723, 724, 725, 726, 727, 728, 729, 730, 731, 732, 733, 734, 736, 737, 738, 739, 740, 741, 742",733,One list row,D0-733,D0-733,Granite(Building Stone),Garnet Biotite Gneiss,Nagaroor,Kadavila,1
+KQF-50-13,KQF-50,Thiruvananthapuram,"722, 723, 724, 725, 726, 727, 728, 729, 730, 731, 732, 733, 734, 736, 737, 738, 739, 740, 741, 742",734,One list row,D0-734,D0-734,Granite(Building Stone),Garnet Biotite Gneiss,Nagaroor,Kadavila,1
+KQF-50-14,KQF-50,Thiruvananthapuram,"722, 723, 724, 725, 726, 727, 728, 729, 730, 731, 732, 733, 734, 736, 737, 738, 739, 740, 741, 742",736,One list row,D0-736,D0-736,Granite(Building Stone),Garnet Biotite Gneiss,Nagaroor,Kadavila,1
+KQF-50-15,KQF-50,Thiruvananthapuram,"722, 723, 724, 725, 726, 727, 728, 729, 730, 731, 732, 733, 734, 736, 737, 738, 739, 740, 741, 742",737,One list row,D0-737,D0-737,Granite(Building Stone),Garnet Biotite Gneiss,Nagaroor,Ponguvila,1
+KQF-50-16,KQF-50,Thiruvananthapuram,"722, 723, 724, 725, 726, 727, 728, 729, 730, 731, 732, 733, 734, 736, 737, 738, 739, 740, 741, 742",738,One list row,D0-738,D0-738,Granite(Building Stone),Garnet Biotite Gneiss,Nagaroor,Ponguvila,1
+KQF-50-17,KQF-50,Thiruvananthapuram,"722, 723, 724, 725, 726, 727, 728, 729, 730, 731, 732, 733, 734, 736, 737, 738, 739, 740, 741, 742",739,One list row,D0-739,D0-739,Granite(Building Stone),Garnet Biotite Gneiss,Nagaroor,Ponguvila,1
+KQF-50-18,KQF-50,Thiruvananthapuram,"722, 723, 724, 725, 726, 727, 728, 729, 730, 731, 732, 733, 734, 736, 737, 738, 739, 740, 741, 742",740,One list row,D0-740,D0-740,Granite(Building Stone),Garnet Biotite Gneiss,Nagaroor,Ponguvila,1
+KQF-50-19,KQF-50,Thiruvananthapuram,"722, 723, 724, 725, 726, 727, 728, 729, 730, 731, 732, 733, 734, 736, 737, 738, 739, 740, 741, 742",741,One list row,D0-741,D0-741,Granite(Building Stone),Garnet Biotite Gneiss,Nagaroor,Ponguvila,1
+KQF-50-20,KQF-50,Thiruvananthapuram,"722, 723, 724, 725, 726, 727, 728, 729, 730, 731, 732, 733, 734, 736, 737, 738, 739, 740, 741, 742",742,One list row,D0-742,D0-742,Granite(Building Stone),Garnet Biotite Gneiss,Nagaroor,Ponguvila,1
+KQF-51-1,KQF-51,Thiruvananthapuram,735,735,One list row,D0-735,D0-735,Granite(Building Stone),Garnet Biotite Gneiss,Nagaroor,Kadavila,1
+KQF-52-1,KQF-52,Thiruvananthapuram,No code,,No numeric code,,,,,,,
+KQF-53-1,KQF-53,Thiruvananthapuram,"755, 756",755,One list row,D0-755,D0-755,Granite(Building Stone),Garnet Biotite Gneiss,Ilamba,Ezhavankonam,1
+KQF-53-2,KQF-53,Thiruvananthapuram,"755, 756",756,One list row,D0-756,D0-756,Granite(Building Stone),Garnet Biotite Gneiss,Ilamba,Ezhavarkonam,1
+KQF-54-1,KQF-54,Thiruvananthapuram,"757, 758, 759, 760761, 762,763,764,765, 766, 767,768, 769, 770,771, 772, 773, 774,775,776, 777, 778, 779,780,781, 782, 783, 784,785",757,One list row,D0-757,D0-757,Granite(Building Stone),Garnet Biotite Gneiss,Ilamba,Kattadipoyka,1
+KQF-54-2,KQF-54,Thiruvananthapuram,"757, 758, 759, 760761, 762,763,764,765, 766, 767,768, 769, 770,771, 772, 773, 774,775,776, 777, 778, 779,780,781, 782, 783, 784,785",758,One list row,D0-758,D0-758,Granite(Building Stone),Garnet Biotite Gneiss,Ilamba,Kattadipoyka,1
+KQF-54-3,KQF-54,Thiruvananthapuram,"757, 758, 759, 760761, 762,763,764,765, 766, 767,768, 769, 770,771, 772, 773, 774,775,776, 777, 778, 779,780,781, 782, 783, 784,785",759,One list row,D0-759,D0-759,Granite(Building Stone),Garnet Biotite Gneiss,Ilamba,Parayadi,1
+KQF-54-4,KQF-54,Thiruvananthapuram,"757, 758, 759, 760761, 762,763,764,765, 766, 767,768, 769, 770,771, 772, 773, 774,775,776, 777, 778, 779,780,781, 782, 783, 784,785",760761,Code absent,,,,,,,
+KQF-54-5,KQF-54,Thiruvananthapuram,"757, 758, 759, 760761, 762,763,764,765, 766, 767,768, 769, 770,771, 772, 773, 774,775,776, 777, 778, 779,780,781, 782, 783, 784,785",762,One list row,D0-762,D0-762,Granite(Building Stone),Garnet Biotite Gneiss,Ilamba,Parayadi,1
+KQF-54-6,KQF-54,Thiruvananthapuram,"757, 758, 759, 760761, 762,763,764,765, 766, 767,768, 769, 770,771, 772, 773, 774,775,776, 777, 778, 779,780,781, 782, 783, 784,785",763,One list row,D0-763,D0-763,Granite(Building Stone),Garnet Biotite Gneiss,Ilamba,Parayadi,1
+KQF-54-7,KQF-54,Thiruvananthapuram,"757, 758, 759, 760761, 762,763,764,765, 766, 767,768, 769, 770,771, 772, 773, 774,775,776, 777, 778, 779,780,781, 782, 783, 784,785",764,One list row,D0-764,D0-764,Granite(Building Stone),Garnet Biotite Gneiss,Ilamba,Parayadi,1
+KQF-54-8,KQF-54,Thiruvananthapuram,"757, 758, 759, 760761, 762,763,764,765, 766, 767,768, 769, 770,771, 772, 773, 774,775,776, 777, 778, 779,780,781, 782, 783, 784,785",765,One list row,D0-765,D0-765,Granite(Building Stone),Garnet Biotite Gneiss,Ilamba,Parayadi,1
+KQF-54-9,KQF-54,Thiruvananthapuram,"757, 758, 759, 760761, 762,763,764,765, 766, 767,768, 769, 770,771, 772, 773, 774,775,776, 777, 778, 779,780,781, 782, 783, 784,785",766,One list row,D0-766,D0-766,Granite(Building Stone),Garnet Biotite Gneiss,Ilamba,Parayadi,1
+KQF-54-10,KQF-54,Thiruvananthapuram,"757, 758, 759, 760761, 762,763,764,765, 766, 767,768, 769, 770,771, 772, 773, 774,775,776, 777, 778, 779,780,781, 782, 783, 784,785",767,One list row,D0-767,D0-767,Granite(Building Stone),Garnet Biotite Gneiss,Ilamba,Parayadi,1
+KQF-54-11,KQF-54,Thiruvananthapuram,"757, 758, 759, 760761, 762,763,764,765, 766, 767,768, 769, 770,771, 772, 773, 774,775,776, 777, 778, 779,780,781, 782, 783, 784,785",768,One list row,D0-768,D0-768,Granite(Building Stone),Garnet Biotite Gneiss,Ilamba,Parayadi,1
+KQF-54-12,KQF-54,Thiruvananthapuram,"757, 758, 759, 760761, 762,763,764,765, 766, 767,768, 769, 770,771, 772, 773, 774,775,776, 777, 778, 779,780,781, 782, 783, 784,785",769,One list row,D0-769,D0-769,Granite(Building Stone),Garnet Biotite Gneiss,Ilamba,Parayadi,1
+KQF-54-13,KQF-54,Thiruvananthapuram,"757, 758, 759, 760761, 762,763,764,765, 766, 767,768, 769, 770,771, 772, 773, 774,775,776, 777, 778, 779,780,781, 782, 783, 784,785",770,One list row,D0-770,D0-770,Granite(Building Stone),Garnet Biotite Gneiss,Ilamba,Parayadi,1
+KQF-54-14,KQF-54,Thiruvananthapuram,"757, 758, 759, 760761, 762,763,764,765, 766, 767,768, 769, 770,771, 772, 773, 774,775,776, 777, 778, 779,780,781, 782, 783, 784,785",771,One list row,D0-771,D0-771,Granite(Building Stone),Garnet Biotite Gneiss,Ilamba,Parayadi,1
+KQF-54-15,KQF-54,Thiruvananthapuram,"757, 758, 759, 760761, 762,763,764,765, 766, 767,768, 769, 770,771, 772, 773, 774,775,776, 777, 778, 779,780,781, 782, 783, 784,785",772,One list row,D0-772,D0-772,Granite(Building Stone),Garnet Biotite Gneiss,Ilamba,Parayadi,1
+KQF-54-16,KQF-54,Thiruvananthapuram,"757, 758, 759, 760761, 762,763,764,765, 766, 767,768, 769, 770,771, 772, 773, 774,775,776, 777, 778, 779,780,781, 782, 783, 784,785",773,One list row,D0-773,D0-773,Granite(Building Stone),Garnet Biotite Gneiss,Ilamba,Parayadi,1
+KQF-54-17,KQF-54,Thiruvananthapuram,"757, 758, 759, 760761, 762,763,764,765, 766, 767,768, 769, 770,771, 772, 773, 774,775,776, 777, 778, 779,780,781, 782, 783, 784,785",774,One list row,D0-774,D0-774,Granite(Building Stone),Garnet Biotite Gneiss,Ilamba,Parayadi,1
+KQF-54-18,KQF-54,Thiruvananthapuram,"757, 758, 759, 760761, 762,763,764,765, 766, 767,768, 769, 770,771, 772, 773, 774,775,776, 777, 778, 779,780,781, 782, 783, 784,785",775,One list row,D0-775,D0-775,Granite(Building Stone),Garnet Biotite Gneiss,Ilamba,Parayadi,1
+KQF-54-19,KQF-54,Thiruvananthapuram,"757, 758, 759, 760761, 762,763,764,765, 766, 767,768, 769, 770,771, 772, 773, 774,775,776, 777, 778, 779,780,781, 782, 783, 784,785",776,One list row,D0-776,D0-776,Granite(Building Stone),Garnet Biotite Gneiss,Ilamba,Poikamukku,1
+KQF-54-20,KQF-54,Thiruvananthapuram,"757, 758, 759, 760761, 762,763,764,765, 766, 767,768, 769, 770,771, 772, 773, 774,775,776, 777, 778, 779,780,781, 782, 783, 784,785",777,One list row,D0-777,D0-777,Granite(Building Stone),Garnet Biotite Gneiss,Ilamba,Poikamukku,1
+KQF-54-21,KQF-54,Thiruvananthapuram,"757, 758, 759, 760761, 762,763,764,765, 766, 767,768, 769, 770,771, 772, 773, 774,775,776, 777, 778, 779,780,781, 782, 783, 784,785",778,One list row,D0-778,D0-778,Granite(Building Stone),Garnet Biotite Gneiss,Ilamba,Poikamukku,1
+KQF-54-22,KQF-54,Thiruvananthapuram,"757, 758, 759, 760761, 762,763,764,765, 766, 767,768, 769, 770,771, 772, 773, 774,775,776, 777, 778, 779,780,781, 782, 783, 784,785",779,One list row,D0-779,D0-779,Granite(Building Stone),Garnet Biotite Gneiss,Ilamba,Poikamukku,1
+KQF-54-23,KQF-54,Thiruvananthapuram,"757, 758, 759, 760761, 762,763,764,765, 766, 767,768, 769, 770,771, 772, 773, 774,775,776, 777, 778, 779,780,781, 782, 783, 784,785",780,One list row,D0-780,D0-780,Granite(Building Stone),Garnet Biotite Gneiss,Ilamba,Poikamukku,1
+KQF-54-24,KQF-54,Thiruvananthapuram,"757, 758, 759, 760761, 762,763,764,765, 766, 767,768, 769, 770,771, 772, 773, 774,775,776, 777, 778, 779,780,781, 782, 783, 784,785",781,One list row,D0-781,D0-781,Granite(Building Stone),Garnet Biotite Gneiss,Ilamba,Poikamukku,1
+KQF-54-25,KQF-54,Thiruvananthapuram,"757, 758, 759, 760761, 762,763,764,765, 766, 767,768, 769, 770,771, 772, 773, 774,775,776, 777, 778, 779,780,781, 782, 783, 784,785",782,One list row,D0-782,D0-782,Granite(Building Stone),Garnet Biotite Gneiss,Ilamba,Parayadi,1
+KQF-54-26,KQF-54,Thiruvananthapuram,"757, 758, 759, 760761, 762,763,764,765, 766, 767,768, 769, 770,771, 772, 773, 774,775,776, 777, 778, 779,780,781, 782, 783, 784,785",783,One list row,D0-783,D0-783,Granite(Building Stone),Garnet Biotite Gneiss,Ilamba,Poikamukku,1
+KQF-54-27,KQF-54,Thiruvananthapuram,"757, 758, 759, 760761, 762,763,764,765, 766, 767,768, 769, 770,771, 772, 773, 774,775,776, 777, 778, 779,780,781, 782, 783, 784,785",784,One list row,D0-784,D0-784,Granite(Building Stone),Garnet Biotite Gneiss,Ilamba,Poikamukku,1
+KQF-54-28,KQF-54,Thiruvananthapuram,"757, 758, 759, 760761, 762,763,764,765, 766, 767,768, 769, 770,771, 772, 773, 774,775,776, 777, 778, 779,780,781, 782, 783, 784,785",785,One list row,D0-785,D0-785,Granite(Building Stone),Garnet Biotite Gneiss,Ilamba,Poikamukku,1
+KQF-55-1,KQF-55,Thiruvananthapuram,No code,,No numeric code,,,,,,,
+KQF-56-1,KQF-56,Thiruvananthapuram,"387, 388",387,One list row,D0-387,D0-387,Granite(Building Stone),Garnet Biotite Gneiss,Palode,Chellanji,1
+KQF-56-2,KQF-56,Thiruvananthapuram,"387, 388",388,One list row,D0-388,D0-388,Granite(Building Stone),Garnet Biotite Gneiss,Palode,Chellanji,1
+KQF-57-1,KQF-57,Thiruvananthapuram,No code,,No numeric code,,,,,,,
+KQF-58-1,KQF-58,Thiruvananthapuram,"546, 547, 548, 549",546,One list row,D0-546,D0-546,Granite(Building Stone),Garnet Biotite Gneiss,Nellanad,Ambalmukku,1
+KQF-58-2,KQF-58,Thiruvananthapuram,"546, 547, 548, 549",547,One list row,D0-547,D0-547,Granite(Building Stone),Charnockite,Nellanad,Ambalmukku,1
+KQF-58-3,KQF-58,Thiruvananthapuram,"546, 547, 548, 549",548,One list row,D0-548,D0-548,Granite(Building Stone),Garnet Biotite Gneiss,Nellanad,,1
+KQF-58-4,KQF-58,Thiruvananthapuram,"546, 547, 548, 549",549,One list row,D0-549,D0-549,Granite(Building Stone),Garnet Biotite Gneiss,Nellanad,Udayanpara bhagam,1
+KQF-59-1,KQF-59,Thiruvananthapuram,"523, 524, 525",523,One list row,D0-523,D0-523,Granite(Building Stone),Charnockite,Nellanad,Kottukunnam,1
+KQF-59-2,KQF-59,Thiruvananthapuram,"523, 524, 525",524,One list row,D0-524,D0-524,Granite(Building Stone),Charnockite,Nellanad,Kottukunnam,1
+KQF-59-3,KQF-59,Thiruvananthapuram,"523, 524, 525",525,One list row,D0-525,D0-525,Granite(Building Stone),Garnet Biotite Gneiss,Nellanad,Kottukunnam,1
+KQF-60-1,KQF-60,Thiruvananthapuram,"526, 527, 528, 529, 530",526,One list row,D0-526,D0-526,Granite(Building Stone),Charnockite,Nellanad,Kartharakuzhi,1
+KQF-60-2,KQF-60,Thiruvananthapuram,"526, 527, 528, 529, 530",527,One list row,D0-527,D0-527,Granite(Building Stone),Charnockite,Nellanad,Kartharakuzhi,1
+KQF-60-3,KQF-60,Thiruvananthapuram,"526, 527, 528, 529, 530",528,One list row,D0-528,D0-528,Granite(Building Stone),Charnockite,Nellanad,Kartharakuzhi,1
+KQF-60-4,KQF-60,Thiruvananthapuram,"526, 527, 528, 529, 530",529,One list row,D0-529,D0-529,Granite(Building Stone),Charnockite,Nellanad,Kartharakuzhi,1
+KQF-60-5,KQF-60,Thiruvananthapuram,"526, 527, 528, 529, 530",530,One list row,D0-530,D0-530,Granite(Building Stone),Charnockite,Nellanad,Kartharakuzhi,1
+KQF-61-1,KQF-61,Thiruvananthapuram,No code,,No numeric code,,,,,,,
+KQF-62-1,KQF-62,Thiruvananthapuram,No code,,No numeric code,,,,,,,
+KQF-63-1,KQF-63,Thiruvananthapuram,No code,,No numeric code,,,,,,,
+KQF-64-1,KQF-64,Thiruvananthapuram,"521, 522",521,One list row,D0-521,D0-521,Granite(Building Stone),Charnockite,Nellanad,Keezhikonam,1
+KQF-64-2,KQF-64,Thiruvananthapuram,"521, 522",522,One list row,D0-522,D0-522,Granite(Building Stone),Garnet Biotite Gneiss,Nellanad,Keezhaikonam,1
+KQF-65-1,KQF-65,Thiruvananthapuram,"535,536, 537",535,One list row,D0-535,D0-535,Granite(Building Stone),Charnockite,Nellanad,Kottukunnam,1
+KQF-65-2,KQF-65,Thiruvananthapuram,"535,536, 537",536,One list row,D0-536,D0-536,Granite(Building Stone),Charnockite,Nellanad,Kottukunnam,1
+KQF-65-3,KQF-65,Thiruvananthapuram,"535,536, 537",537,One list row,D0-537,D0-537,Granite(Building Stone),Charnockite,Nellanad,Kottukunnam,1
+KQF-66-1,KQF-66,Thiruvananthapuram,"531, 532, 533",531,One list row,D0-531,D0-531,Granite(Building Stone),Garnet Biotite Gneiss,Nellanad,Keezhaikonam,1
+KQF-66-2,KQF-66,Thiruvananthapuram,"531, 532, 533",532,One list row,D0-532,D0-532,Granite(Building Stone),Charnockite,Nellanad,Keezhaikonam,1
+KQF-66-3,KQF-66,Thiruvananthapuram,"531, 532, 533",533,One list row,D0-533,D0-533,Granite(Building Stone),Charnockite,Nellanad,Keezhaikonam,1
+KQF-67-1,KQF-67,Thiruvananthapuram,"539, 540",539,One list row,D0-539,D0-539,Granite(Building Stone),Charnockite,Nellanad,Alamthara,1
+KQF-67-2,KQF-67,Thiruvananthapuram,"539, 540",540,One list row,D0-540,D0-540,Granite(Building Stone),Charnockite,Nellanad,Alamthara,1
+KQF-68-1,KQF-68,Thiruvananthapuram,520,520,One list row,D0-520,D0-520,Granite(Building Stone),Charnockite,Nellanad,Venjaramood,1
+KQF-69-1,KQF-69,Thiruvananthapuram,No code,,No numeric code,,,,,,,
+KQF-70-1,KQF-70,Thiruvananthapuram,"541,542, 543,544, 545",541,One list row,D0-541,D0-541,Granite(Building Stone),Garnet Biotite Gneiss,Nellanad,Gokulam,1
+KQF-70-2,KQF-70,Thiruvananthapuram,"541,542, 543,544, 545",542,One list row,D0-542,D0-542,Granite(Building Stone),Garnet Biotite Gneiss,Nellanad,Gokulam,1
+KQF-70-3,KQF-70,Thiruvananthapuram,"541,542, 543,544, 545",543,One list row,D0-543,D0-543,Granite(Building Stone),Garnet Biotite Gneiss,Nellanad,Gokulam,1
+KQF-70-4,KQF-70,Thiruvananthapuram,"541,542, 543,544, 545",544,One list row,D0-544,D0-544,Granite(Building Stone),Garnet Biotite Gneiss,Nellanad,Gokulam,1
+KQF-70-5,KQF-70,Thiruvananthapuram,"541,542, 543,544, 545",545,One list row,D0-545,D0-545,Granite(Building Stone),Garnet Biotite Gneiss,Nellanad,Gokulam,1
+KQF-71-1,KQF-71,Thiruvananthapuram,570,570,One list row,D0-570,D0-570,Granite(Building Stone),Charnockite,Pullanpara,Venkamala,1
+KQF-72-1,KQF-72,Thiruvananthapuram,"385, 386",385,One list row,D0-385,D0-385,Granite(Building Stone),Garnet Biotite Gneiss,Panavoor,Konkannakode,1
+KQF-72-2,KQF-72,Thiruvananthapuram,"385, 386",386,One list row,D0-386,D0-386,Granite(Building Stone),Garnet Biotite Gneiss,Panavoor,Puthenkunnu,1
+KQF-73-1,KQF-73,Thiruvananthapuram,"395, 396",395,One list row,D0-395,D0-395,Granite(Building Stone),Garnet Biotite Gneiss,Kurupuzha,Vedarkonam,1
+KQF-73-2,KQF-73,Thiruvananthapuram,"395, 396",396,One list row,D0-396,D0-396,Granite(Building Stone),Garnet Biotite Gneiss,Kurupuzha,Elavattom,1
+KQF-74-1,KQF-74,Thiruvananthapuram,394,394,One list row,D0-394,D0-394,Granite(Building Stone),Garnet Biotite Gneiss,Kurupuzha,Kannalivanam,1
+KQF-75-1,KQF-75,Thiruvananthapuram,"393, 397, 398, 399, 400",393,One list row,D0-393,D0-393,Granite(Building Stone),Garnet Biotite Gneiss,Kurupuzha,Elavattom,1
+KQF-75-2,KQF-75,Thiruvananthapuram,"393, 397, 398, 399, 400",397,One list row,D0-397,D0-397,Granite(Building Stone),Garnet Biotite Gneiss,Kurupuzha,Alumkuzhi,1
+KQF-75-3,KQF-75,Thiruvananthapuram,"393, 397, 398, 399, 400",398,One list row,D0-398,D0-398,Granite(Building Stone),Charnockite,Kurupuzha,Alumkuzhi,1
+KQF-75-4,KQF-75,Thiruvananthapuram,"393, 397, 398, 399, 400",399,One list row,D0-399,D0-399,Granite(Building Stone),Garnet Biotite Gneiss,Kurupuzha,Alumkuzhi,1
+KQF-75-5,KQF-75,Thiruvananthapuram,"393, 397, 398, 399, 400",400,One list row,D0-400,D0-400,Granite(Building Stone),Charnockite,Kurupuzha,Alumkuzhi,1
+KQF-76-1,KQF-76,Thiruvananthapuram,"379, 380, 381, 382",379,One list row,D0-379,D0-379,Granite(Building Stone),Garnet Biotite Gneiss,Panavoor,Neduvelippara,1
+KQF-76-2,KQF-76,Thiruvananthapuram,"379, 380, 381, 382",380,One list row,D0-380,D0-380,Granite(Building Stone),Charnockite,Panavoor,Attumpuram,1
+KQF-76-3,KQF-76,Thiruvananthapuram,"379, 380, 381, 382",381,One list row,D0-381,D0-381,Granite(Building Stone),Charnockite,Panavoor,Attumpuram,1
+KQF-76-4,KQF-76,Thiruvananthapuram,"379, 380, 381, 382",382,One list row,D0-382,D0-382,Granite(Building Stone),Garnet Biotite Gneiss,Panavoor,Attumpuram,1
+KQF-77-1,KQF-77,Thiruvananthapuram,392,392,One list row,D0-392,D0-392,Granite(Building Stone),Garnet Biotite Gneiss,Kurupuzha,Elavattom,1
+KQF-78-1,KQF-78,Thiruvananthapuram,391,391,One list row,D0-391,D0-391,Granite(Building Stone),Garnet Biotite Gneiss,Kurupuzha,Pachamala,1
+KQF-79-1,KQF-79,Thiruvananthapuram,"401, 402",401,One list row,D0-401,D0-401,Granite(Building Stone),Garnet Biotite Gneiss,Kurupuzha,Elavattom,1
+KQF-79-2,KQF-79,Thiruvananthapuram,"401, 402",402,One list row,D0-402,D0-402,Granite(Building Stone),Garnet Biotite Gneiss,Kurupuzha,Elavattom,1
+KQF-80-1,KQF-80,Thiruvananthapuram,517,517,One list row,D0-517,D0-517,Granite(Building Stone),Garnet Biotite Gneiss,Manikal,Kuthira kulam,1
+KQF-81-1,KQF-81,Thiruvananthapuram,"518, 519",518,One list row,D0-518,D0-518,Granite(Building Stone),Garnet Biotite Gneiss,Manikal,Kuthirakulam,1
+KQF-81-2,KQF-81,Thiruvananthapuram,"518, 519",519,One list row,D0-519,D0-519,Granite(Building Stone),Garnet Biotite Gneiss,Manikal,Mannarkonam,1
+KQF-82-1,KQF-82,Thiruvananthapuram,"463, 464, 465, 466, 467",463,One list row,D0-463,D0-463,Granite(Building Stone),Garnet Biotite Gneiss,Thekkad,Katta,1
+KQF-82-2,KQF-82,Thiruvananthapuram,"463, 464, 465, 466, 467",464,One list row,D0-464,D0-464,Granite(Building Stone),Garnet Biotite Gneiss,Thekkad,Katta,1
+KQF-82-3,KQF-82,Thiruvananthapuram,"463, 464, 465, 466, 467",465,One list row,D0-465,D0-465,Granite(Building Stone),Garnet Biotite Gneiss,Thekkad,Katta,1
+KQF-82-4,KQF-82,Thiruvananthapuram,"463, 464, 465, 466, 467",466,One list row,D0-466,D0-466,Granite(Building Stone),Garnet Biotite Gneiss,Thekkad,Katta,1
+KQF-82-5,KQF-82,Thiruvananthapuram,"463, 464, 465, 466, 467",467,One list row,D0-467,D0-467,Granite(Building Stone),Garnet Biotite Gneiss,Thekkad,Katta,1
+KQF-83-1,KQF-83,Thiruvananthapuram,"472, 473, 474",472,One list row,D0-472,D0-472,Granite(Building Stone),Garnet Biotite Gneiss,Thekkad,Katta,1
+KQF-83-2,KQF-83,Thiruvananthapuram,"472, 473, 474",473,One list row,D0-473,D0-473,Granite(Building Stone),Garnet Biotite Gneiss,Thekkad,Katta,1
+KQF-83-3,KQF-83,Thiruvananthapuram,"472, 473, 474",474,One list row,D0-474,D0-474,Granite(Building Stone),Garnet Biotite Gneiss,Thekkad,Katta,1
+KQF-84-1,KQF-84,Thiruvananthapuram,"470, 471",470,One list row,D0-470,D0-470,Granite(Building Stone),Garnet Biotite Gneiss,Thekkad,Katta,1
+KQF-84-2,KQF-84,Thiruvananthapuram,"470, 471",471,One list row,D0-471,D0-471,Granite(Building Stone),Garnet Biotite Gneiss,Thekkad,Katta,1
+KQF-85-1,KQF-85,Thiruvananthapuram,478,478,One list row,D0-478,D0-478,Granite(Building Stone),Garnet Biotite Gneiss,Thekkad,Katta,1
+KQF-86-1,KQF-86,Thiruvananthapuram,344,344,One list row,D0-344,D0-344,Granite(Building Stone),Garnet Biotite Gneiss,Anad,Thannimoodu,1
+KQF-87-1,KQF-87,Thiruvananthapuram,"389, 390",389,One list row,D0-389,D0-389,Granite(Building Stone),Garnet Biotite Gneiss,Tholikkode,Tholikkode,1
+KQF-87-2,KQF-87,Thiruvananthapuram,"389, 390",390,One list row,D0-390,D0-390,Granite(Building Stone),Charnockite,Tholikkode,Thollikkode,1
+KQF-88-1,KQF-88,Thiruvananthapuram,"461, 462, 468, 469, 475, 476, 477, 479",461,One list row,D0-461,D0-461,Granite(Building Stone),Garnet Biotite Gneiss,Thekkad,Katta,1
+KQF-88-2,KQF-88,Thiruvananthapuram,"461, 462, 468, 469, 475, 476, 477, 479",462,One list row,D0-462,D0-462,Granite(Building Stone),Garnet Biotite Gneiss,Thekkad,Katta,1
+KQF-88-3,KQF-88,Thiruvananthapuram,"461, 462, 468, 469, 475, 476, 477, 479",468,One list row,D0-468,D0-468,Granite(Building Stone),Garnet Biotite Gneiss,Thekkad,Katta,1
+KQF-88-4,KQF-88,Thiruvananthapuram,"461, 462, 468, 469, 475, 476, 477, 479",469,One list row,D0-469,D0-469,Granite(Building Stone),Garnet Biotite Gneiss,Thekkad,Katta,1
+KQF-88-5,KQF-88,Thiruvananthapuram,"461, 462, 468, 469, 475, 476, 477, 479",475,One list row,D0-475,D0-475,Granite(Building Stone),Garnet Biotite Gneiss,Thekkad,Katta,1
+KQF-88-6,KQF-88,Thiruvananthapuram,"461, 462, 468, 469, 475, 476, 477, 479",476,One list row,D0-476,D0-476,Granite(Building Stone),Garnet Biotite Gneiss,Thekkad,Maruthamkuzhy,1
+KQF-88-7,KQF-88,Thiruvananthapuram,"461, 462, 468, 469, 475, 476, 477, 479",477,One list row,D0-477,D0-477,Granite(Building Stone),Garnet Biotite Gneiss,Thekkad,Maruthakuzhy,1
+KQF-88-8,KQF-88,Thiruvananthapuram,"461, 462, 468, 469, 475, 476, 477, 479",479,One list row,D0-479,D0-479,Granite(Building Stone),Garnet Biotite Gneiss,Thekkad,Maramkuzhy,1
+KQF-89-1,KQF-89,Thiruvananthapuram,620,620,One list row,D0-620,D0-620,Granite(Building Stone),Garnet Biotite Gneiss,Koliyakode,Kanjampara,1
+KQF-90-1,KQF-90,Thiruvananthapuram,436,436,One list row,D0-436,D0-436,Granite(Building Stone),Garnet Biotite Gneiss,Vithura,Paramukku,1
+KQF-91-1,KQF-91,Thiruvananthapuram,345,345,One list row,D0-345,D0-345,Granite(Building Stone),Garnet Biotite Gneiss,Anad,Thannimoodu,1
+KQF-92-1,KQF-92,Thiruvananthapuram,621,621,One list row,D0-621,D0-621,Granite(Building Stone),Garnet Biotite Gneiss,Koliyakode,Kanjanpara,1
+KQF-93-1,KQF-93,Thiruvananthapuram,435,435,One list row,D0-435,D0-435,Granite(Building Stone),Garnet Biotite Gneiss,Vithura,Paramukku,1
+KQF-94-1,KQF-94,Thiruvananthapuram,No code,,No numeric code,,,,,,,
+KQF-95-1,KQF-95,Thiruvananthapuram,No code,,No numeric code,,,,,,,
+KQF-96-1,KQF-96,Thiruvananthapuram,460,460,One list row,D0-460,D0-460,Granite(Building Stone),Garnet Biotite Gneiss,Thekkad,Vettuppara,1
+KQF-97-1,KQF-97,Thiruvananthapuram,384,384,One list row,D0-384,D0-384,Granite(Building Stone),Garnet Biotite Gneiss,Anad,Moozhi,1
+KQF-98-1,KQF-98,Thiruvananthapuram,No code,,No numeric code,,,,,,,
+KQF-99-1,KQF-99,Thiruvananthapuram,"361, 362, 363, 365, 366, 368",361,One list row,D0-361,D0-361,Granite(Building Stone),Garnet Biotite Gneiss,Thekkad,Manjappara,1
+KQF-99-2,KQF-99,Thiruvananthapuram,"361, 362, 363, 365, 366, 368",362,One list row,D0-362,D0-362,Granite(Building Stone),Garnet Biotite Gneiss,Thekkad,Manjappara,1
+KQF-99-3,KQF-99,Thiruvananthapuram,"361, 362, 363, 365, 366, 368",363,One list row,D0-363,D0-363,Granite(Building Stone),Garnet Biotite Gneiss,Thekkad,Manjappara,1
+KQF-99-4,KQF-99,Thiruvananthapuram,"361, 362, 363, 365, 366, 368",365,One list row,D0-365,D0-365,Granite(Building Stone),Garnet Biotite Gneiss,Thekkad,Manjappara,1
+KQF-99-5,KQF-99,Thiruvananthapuram,"361, 362, 363, 365, 366, 368",366,One list row,D0-366,D0-366,Granite(Building Stone),Garnet Biotite Gneiss,Thekkad,Manjappara,1
+KQF-99-6,KQF-99,Thiruvananthapuram,"361, 362, 363, 365, 366, 368",368,One list row,D0-368,D0-368,Granite(Building Stone),Garnet Biotite Gneiss,Thekkad,Manjappara,1
+KQF-100-1,KQF-100,Thiruvananthapuram,"376, 377",376,One list row,D0-376,D0-376,Granite(Building Stone),Charnockite,Anad,Vattompalli,1
+KQF-100-2,KQF-100,Thiruvananthapuram,"376, 377",377,One list row,D0-377,D0-377,Granite(Building Stone),Charnockite,Anad,Vattompalli,1
+KQF-101-1,KQF-101,Thiruvananthapuram,No code,,No numeric code,,,,,,,
+KQF-102-1,KQF-102,Thiruvananthapuram,"346, 347, 348, 349, 359",346,One list row,D0-346,D0-346,Granite(Building Stone),Garnet Biotite Gneiss,Anad,Puthenvila,1
+KQF-102-2,KQF-102,Thiruvananthapuram,"346, 347, 348, 349, 359",347,One list row,D0-347,D0-347,Granite(Building Stone),Garnet Biotite Gneiss,Anad,Erinjayam,1
+KQF-102-3,KQF-102,Thiruvananthapuram,"346, 347, 348, 349, 359",348,One list row,D0-348,D0-348,Granite(Building Stone),Garnet Biotite Gneiss,Anad,Erinjayam,1
+KQF-102-4,KQF-102,Thiruvananthapuram,"346, 347, 348, 349, 359",349,One list row,D0-349,D0-349,Granite(Building Stone),Garnet Biotite Gneiss,Anad,Erinjayam,1
+KQF-102-5,KQF-102,Thiruvananthapuram,"346, 347, 348, 349, 359",359,One list row,D0-359,D0-359,Granite(Building Stone),Garnet Biotite Gneiss,Anad,Erinjayam,1
+KQF-103-1,KQF-103,Thiruvananthapuram,"337, 338, 339",337,One list row,D0-337,D0-337,Granite(Building Stone),Garnet Biotite Gneiss,Uzhamalakkal,Vaniyampara,1
+KQF-103-2,KQF-103,Thiruvananthapuram,"337, 338, 339",338,One list row,D0-338,D0-338,Granite(Building Stone),Garnet Biotite Gneiss,Uzhamalakkal,Vaniyampara,1
+KQF-103-3,KQF-103,Thiruvananthapuram,"337, 338, 339",339,One list row,D0-339,D0-339,Granite(Building Stone),Garnet Biotite Gneiss,Uzhamalakkal,Vaniyampara,1
+KQF-104-1,KQF-104,Thiruvananthapuram,"353,354,355,356,357",353,One list row,D0-353,D0-353,Granite(Building Stone),Garnet Biotite Gneiss,Nedumangad,Chirakkani,1
+KQF-104-2,KQF-104,Thiruvananthapuram,"353,354,355,356,357",354,One list row,D0-354,D0-354,Granite(Building Stone),Garnet Biotite Gneiss,Nedumangad,Tower Jn,1
+KQF-104-3,KQF-104,Thiruvananthapuram,"353,354,355,356,357",355,One list row,D0-355,D0-355,Granite(Building Stone),Garnet Biotite Gneiss,Nedumangad,kulatharapoika,1
+KQF-104-4,KQF-104,Thiruvananthapuram,"353,354,355,356,357",356,One list row,D0-356,D0-356,Granite(Building Stone),Garnet Biotite Gneiss,Nedumangad,Kulatharapoika,1
+KQF-104-5,KQF-104,Thiruvananthapuram,"353,354,355,356,357",357,One list row,D0-357,D0-357,Granite(Building Stone),Garnet Biotite Gneiss,Nedumangad,Tower Jn,1
+KQF-105-1,KQF-105,Thiruvananthapuram,"370, 371, 372, 373, 374",370,One list row,D0-370,D0-370,Granite(Building Stone),Garnet Biotite Gneiss,Nedumangad,Vengode,1
+KQF-105-2,KQF-105,Thiruvananthapuram,"370, 371, 372, 373, 374",371,One list row,D0-371,D0-371,Granite(Building Stone),Garnet Biotite Gneiss,Nedumangad,Vengode,1
+KQF-105-3,KQF-105,Thiruvananthapuram,"370, 371, 372, 373, 374",372,One list row,D0-372,D0-372,Granite(Building Stone),Garnet Biotite Gneiss,Nedumangad,Vengode,1
+KQF-105-4,KQF-105,Thiruvananthapuram,"370, 371, 372, 373, 374",373,One list row,D0-373,D0-373,Granite(Building Stone),Garnet Biotite Gneiss,Nedumangad,Vengode,1
+KQF-105-5,KQF-105,Thiruvananthapuram,"370, 371, 372, 373, 374",374,One list row,D0-374,D0-374,Granite(Building Stone),Garnet Biotite Gneiss,Nedumangad,Vengode,1
+KQF-106-1,KQF-106,Thiruvananthapuram,No code,,No numeric code,,,,,,,
+KQF-107-1,KQF-107,Thiruvananthapuram,516,516,One list row,D0-516,D0-516,Granite(Building Stone),Garnet Biotite Gneiss,Vattappara,Vattappara,1
+KQF-108-1,KQF-108,Thiruvananthapuram,486,486,One list row,D0-486,D0-486,Granite(Building Stone),Garnet Biotite Gneiss,Karakulam,Meppalode,1
+KQF-109-1,KQF-109,Thiruvananthapuram,622,622,One list row,D0-622,D0-622,Granite(Building Stone),Garnet Biotite Gneiss,Vattappara,Kudukkappara,1
+KQF-110-1,KQF-110,Thiruvananthapuram,432,432,One list row,D0-432,D0-432,Granite(Building Stone),Garnet Biotite Gneiss,Aryanad,Mylamoodu,1
+KQF-111-1,KQF-111,Thiruvananthapuram,434,434,One list row,D0-434,D0-434,Granite(Building Stone),Garnet Biotite Gneiss,Aryanad,Malavila,1
+KQF-112-1,KQF-112,Thiruvananthapuram,"506, 507, 508",506,One list row,D0-506,D0-506,Granite(Building Stone),Garnet Biotite Gneiss,Vattappara,Thengaramughal,1
+KQF-112-2,KQF-112,Thiruvananthapuram,"506, 507, 508",507,One list row,D0-507,D0-507,Granite(Building Stone),Garnet Biotite Gneiss,Vattappara,Thengaramughal,1
+KQF-112-3,KQF-112,Thiruvananthapuram,"506, 507, 508",508,One list row,D0-508,D0-508,Granite(Building Stone),Garnet Biotite Gneiss,Vattappara,Thengaramughal,1
+KQF-113-1,KQF-113,Thiruvananthapuram,No code,,No numeric code,,,,,,,
+KQF-114-1,KQF-114,Thiruvananthapuram,515,515,One list row,D0-515,D0-515,Granite(Building Stone),Charnockite,Vattappara,Chittazha,1
+KQF-115-1,KQF-115,Thiruvananthapuram,501,501,One list row,D0-501,D0-501,Granite(Building Stone),Garnet Biotite Gneiss,Vattappara,Kallyani,3
+KQF-116-1,KQF-116,Thiruvananthapuram,"326, 327",326,One list row,D0-326,D0-326,Granite(Building Stone),Garnet Biotite Gneiss,Aruvikara,Azhikode,1
+KQF-116-2,KQF-116,Thiruvananthapuram,"326, 327",327,One list row,D0-327,D0-327,Granite(Building Stone),Garnet Biotite Gneiss,Aruvikara,Azhilode,1
+KQF-117-1,KQF-117,Thiruvananthapuram,501,501,One list row,D0-501,D0-501,Granite(Building Stone),Garnet Biotite Gneiss,Vattappara,Kallyani,3
+KQF-118-1,KQF-118,Thiruvananthapuram,497,497,One list row,D0-497,D0-497,Granite(Building Stone),Garnet Biotite Gneiss,Vattappara,Chettalancode,1
+KQF-119-1,KQF-119,Thiruvananthapuram,499,499,One list row,D0-499,D0-499,Granite(Building Stone),Garnet Biotite Gneiss,Vattappara,Pallimukku,1
+KQF-120-1,KQF-120,Thiruvananthapuram,"503, 504, 505",503,One list row,D0-503,D0-503,Granite(Building Stone),Garnet Biotite Gneiss,Vattappara,Karamood,1
+KQF-120-2,KQF-120,Thiruvananthapuram,"503, 504, 505",504,One list row,D0-504,D0-504,Granite(Building Stone),Garnet Biotite Gneiss,Vattappara,Karamood,1
+KQF-120-3,KQF-120,Thiruvananthapuram,"503, 504, 505",505,One list row,D0-505,D0-505,Granite(Building Stone),Garnet Biotite Gneiss,Vattappara,Thengaramaghal,1
+KQF-121-1,KQF-121,Thiruvananthapuram,No code,,No numeric code,,,,,,,
+KQF-122-1,KQF-122,Thiruvananthapuram,No code,,No numeric code,,,,,,,
+KQF-123-1,KQF-123,Thiruvananthapuram,"495,496",495,One list row,D0-495,D0-495,Granite(Building Stone),Garnet Biotite Gneiss,Karakulam,Kallyani,1
+KQF-123-2,KQF-123,Thiruvananthapuram,"495,496",496,One list row,D0-496,D0-496,Granite(Building Stone),Garnet Biotite Gneiss,Karakulam,Chettalancode,1
+KQF-124-1,KQF-124,Thiruvananthapuram,"501, 502",501,One list row,D0-501,D0-501,Granite(Building Stone),Garnet Biotite Gneiss,Vattappara,Kallyani,3
+KQF-124-2,KQF-124,Thiruvananthapuram,"501, 502",502,One list row,D0-502,D0-502,Granite(Building Stone),Garnet Biotite Gneiss,Vattappara,Kallyani,2
+KQF-125-1,KQF-125,Thiruvananthapuram,502,502,One list row,D0-502,D0-502,Granite(Building Stone),Garnet Biotite Gneiss,Vattappara,Kallyani,2
+KQF-126-1,KQF-126,Thiruvananthapuram,498,498,One list row,D0-498,D0-498,Granite(Building Stone),Garnet Biotite Gneiss,Vattappara,Chettalancode,1
+KQF-127-1,KQF-127,Thiruvananthapuram,"425, 426",425,One list row,D0-425,D0-425,Granite(Building Stone),Garnet Biotite Gneiss,Aryanad,Palaikonam,1
+KQF-127-2,KQF-127,Thiruvananthapuram,"425, 426",426,One list row,D0-426,D0-426,Granite(Building Stone),Garnet Biotite Gneiss,Aryanad,Palaikonam,1
+KQF-128-1,KQF-128,Thiruvananthapuram,835,835,One list row,D0-835,D0-835,Granite(Building Stone),Charnockite,Aruvikara,Mavunikunnuvila,1
+KQF-129-1,KQF-129,Thiruvananthapuram,440,440,One list row,D0-440,D0-440,Granite(Building Stone),Garnet Biotite Gneiss,Vellanad,Punalal,1
+KQF-130-1,KQF-130,Thiruvananthapuram,493,493,One list row,D0-493,D0-493,Granite(Building Stone),Garnet Biotite Gneiss,Karakulam,,1
+KQF-131-1,KQF-131,Thiruvananthapuram,"836, 838",836,One list row,D0-836,D0-836,Granite(Building Stone),Charnockite,Aruvikara,Mavunikunnuvila,1
+KQF-131-2,KQF-131,Thiruvananthapuram,"836, 838",838,One list row,D0-838,D0-838,Granite(Building Stone),Garnet Biotite Gneiss,Aruvikara,,1
+KQF-132-1,KQF-132,Thiruvananthapuram,311,311,One list row,D0-311,D0-311,Granite(Building Stone),Garnet Biotite Gneiss,Aruvikara,Erayamkode,1
+KQF-133-1,KQF-133,Thiruvananthapuram,331,331,One list row,D0-331,D0-331,Granite(Building Stone),Charnockite,Aruvikara,Cheriyakonni,1
+KQF-134-1,KQF-134,Thiruvananthapuram,"323, 324, 325",323,One list row,D0-323,D0-323,Granite(Building Stone),Garnet Biotite Gneiss,Aruvikara,Nelliyampara,1
+KQF-134-2,KQF-134,Thiruvananthapuram,"323, 324, 325",324,One list row,D0-324,D0-324,Granite(Building Stone),Garnet Biotite Gneiss,Vellanad,Chembuparambu,2
+KQF-134-3,KQF-134,Thiruvananthapuram,"323, 324, 325",325,One list row,D0-325,D0-325,Granite(Building Stone),Garnet Biotite Gneiss,Aruvikara,Nelliyampara,1
+KQF-135-1,KQF-135,Thiruvananthapuram,312,312,One list row,D0-312,D0-312,Granite(Building Stone),Garnet Biotite Gneiss,Vellanad,Kuthirakulam,1
+KQF-136-1,KQF-136,Thiruvananthapuram,"316, 317, 318, 319",316,One list row,D0-316,D0-316,Granite(Building Stone),Garnet Biotite Gneiss,Aruvikara,Cheriyakonni,1
+KQF-136-2,KQF-136,Thiruvananthapuram,"316, 317, 318, 319",317,One list row,D0-317,D0-317,Granite(Building Stone),Garnet Biotite Gneiss,Aruvikara,Cheriyakonni,1
+KQF-136-3,KQF-136,Thiruvananthapuram,"316, 317, 318, 319",318,One list row,D0-318,D0-318,Granite(Building Stone),Charnockite,Aruvikara,Cheriyakonni,1
+KQF-136-4,KQF-136,Thiruvananthapuram,"316, 317, 318, 319",319,One list row,D0-319,D0-319,Granite(Building Stone),Charnockite,Aruvikara,Cheriiyakonni,1
+KQF-137-1,KQF-137,Thiruvananthapuram,324,324,One list row,D0-324,D0-324,Granite(Building Stone),Garnet Biotite Gneiss,Vellanad,Chembuparambu,2
+KQF-138-1,KQF-138,Thiruvananthapuram,"446, 447, 448, 449",446,One list row,D0-446,D0-446,Granite(Building Stone),Garnet Biotite Gneiss,Perumkulam,Marathakidi,1
+KQF-138-2,KQF-138,Thiruvananthapuram,"446, 447, 448, 449",447,One list row,D0-447,D0-447,Granite(Building Stone),Garnet Biotite Gneiss,Perumkulam,Marathakidi,1
+KQF-138-3,KQF-138,Thiruvananthapuram,"446, 447, 448, 449",448,One list row,D0-448,D0-448,Granite(Building Stone),Garnet Biotite Gneiss,Uriyakkode,Marathakidi,1
+KQF-138-4,KQF-138,Thiruvananthapuram,"446, 447, 448, 449",449,One list row,D0-449,D0-449,Granite(Building Stone),Garnet Biotite Gneiss,Kulathumell,Kattakada,1
+KQF-139-1,KQF-139,Thiruvananthapuram,292,292,One list row,D0-292,D0-292,Granite(Building Stone),Garnet Biotite Gneiss,Perumkulam,Kattakkode,1
+KQF-140-1,KQF-140,Thiruvananthapuram,296,296,One list row,D0-296,D0-296,Granite(Building Stone),Garnet Biotite Gneiss,Perumkulam,Kariyamkode,1
+KQF-141-1,KQF-141,Thiruvananthapuram,,,No numeric code,,,,,,,
+KQF-142-1,KQF-142,Thiruvananthapuram,22,22,One list row,D0-22,D0-22,Granite(Building Stone),Charnockite,Venganoor,Zeonkunnu,1
+KQF-143-1,KQF-143,Thiruvananthapuram,unknown,,No numeric code,,,,,,,
+KQF-144-1,KQF-144,Thiruvananthapuram,unknown,,No numeric code,,,,,,,
+KQF-145-1,KQF-145,Thiruvananthapuram,unknown,,No numeric code,,,,,,,
+KQF-146-1,KQF-146,Thiruvananthapuram,Unknown,,No numeric code,,,,,,,
+KQF-147-1,KQF-147,Thiruvananthapuram,unknown,,No numeric code,,,,,,,
+KQF-148-1,KQF-148,Thiruvananthapuram,26,26,One list row,D0-26,D0-26,Granite(Building Stone),Charnockite,Venganoor,Mattakkada,1
+KQF-149-1,KQF-149,Thiruvananthapuram,unknown,,No numeric code,,,,,,,
+KQF-150-1,KQF-150,Thiruvananthapuram,602,602,One list row,D0-602,D0-602,Granite(Building Stone),Garnet Biotite Gneiss,Airupara,Chenkottukonam,1
+KQF-151-1,KQF-151,Thiruvananthapuram,611,611,One list row,D0-611,D0-611,Granite(Building Stone),Garnet Biotite Gneiss,Airupara,Kalladichavila,1
+KQF-152-1,KQF-152,Thiruvananthapuram,"20,21",20,One list row,D0-20,D0-20,Granite(Building Stone),Charnockite,Thiruvallam,Zeonkunnu,1
+KQF-152-2,KQF-152,Thiruvananthapuram,"20,21",21,One list row,D0-21,D0-21,Granite(Building Stone),Charnockite,Thiruvallam,Zeonkunnu,1
+KQF-153-1,KQF-153,Thiruvananthapuram,509,509,One list row,D0-509,D0-509,Granite(Building Stone),Garnet Biotite Gneiss,Vailoor,Mannamthala,1
+KQF-154-1,KQF-154,Thiruvananthapuram,5,5,One list row,D0-5,D0-5,Granite(Building Stone),Charnockite,Thiruvallam,Vattappara,1
+KQF-155-1,KQF-155,Thiruvananthapuram,30,30,One list row,D0-30,D0-30,Granite(Building Stone),Charnockite,Thiruvallam,Kalladuramoda,1
+KQF-156-1,KQF-156,Thiruvananthapuram,624,624,One list row,D0-624,D0-624,Granite(Building Stone),Garnet Biotite Gneiss,Andoorkonam,Ariyottukonam,1
+KQF-157-1,KQF-157,Thiruvananthapuram,"16, 17, 18, 19",16,One list row,D0-16,D0-16,Granite(Building Stone),Charnockite,Thiruvallam,Zeonkunnu,1
+KQF-157-2,KQF-157,Thiruvananthapuram,"16, 17, 18, 19",17,One list row,D0-17,D0-17,Granite(Building Stone),Charnockite,Thiruvallam,Zeonkunnu,1
+KQF-157-3,KQF-157,Thiruvananthapuram,"16, 17, 18, 19",18,One list row,D0-18,D0-18,Granite(Building Stone),Charnockite,Thiruvallam,Zeonkunnu,1
+KQF-157-4,KQF-157,Thiruvananthapuram,"16, 17, 18, 19",19,One list row,D0-19,D0-19,Granite(Building Stone),Charnockite,Thiruvallam,Zeonkunnu,1
+KQF-158-1,KQF-158,Thiruvananthapuram,24,24,One list row,D0-24,D0-24,Granite(Building Stone),Charnockite,Venganoor,Zeonkunnu,1
+KQF-159-1,KQF-159,Thiruvananthapuram,Unknown,,No numeric code,,,,,,,
+KQF-160-1,KQF-160,Thiruvananthapuram,"27, 28",27,One list row,D0-27,D0-27,Granite(Building Stone),Charnockite,Venganoor,Mattakkada,1
+KQF-160-2,KQF-160,Thiruvananthapuram,"27, 28",28,One list row,D0-28,D0-28,Granite(Building Stone),Charnockite,Venganoor,Muttakada,1
+KQF-161-1,KQF-161,Thiruvananthapuram,23,23,One list row,D0-23,D0-23,Granite(Building Stone),Charnockite,Venganoor,Zeokunnu,1
+KQF-162-1,KQF-162,Thiruvananthapuram,604,604,One list row,D0-604,D0-604,Granite(Building Stone),Garnet Biotite Gneiss,Airupara,Chenkottukonam,1
+KQF-163-1,KQF-163,Thiruvananthapuram,29,29,One list row,D0-29,D0-29,Granite(Building Stone),Charnockite,Venganoor,Kunnumpara,1
+KQF-164-1,KQF-164,Thiruvananthapuram,Unknown,,No numeric code,,,,,,,
+KQF-165-1,KQF-165,Thiruvananthapuram,623,623,One list row,D0-623,D0-623,Granite(Building Stone),Garnet Biotite Gneiss,Andoorkonam,Ariyattukonam,1
+KQF-166-1,KQF-166,Thiruvananthapuram,6,6,One list row,D0-6,D0-6,Granite(Building Stone),Charnockite,Thiruvallam,Vattappara,1
+KQF-167-1,KQF-167,Thiruvananthapuram,"511, 512, 513, 514",511,One list row,D0-511,D0-511,Granite(Building Stone),Garnet Biotite Gneiss,Uliyazhthura,Mangaram,1
+KQF-167-2,KQF-167,Thiruvananthapuram,"511, 512, 513, 514",512,One list row,D0-512,D0-512,Granite(Building Stone),Garnet Biotite Gneiss,Uliyazhthura,Mangara,1
+KQF-167-3,KQF-167,Thiruvananthapuram,"511, 512, 513, 514",513,One list row,D0-513,D0-513,Granite(Building Stone),Garnet Biotite Gneiss,Uliyazhthura,Thannipoika,1
+KQF-167-4,KQF-167,Thiruvananthapuram,"511, 512, 513, 514",514,One list row,D0-514,D0-514,Granite(Building Stone),Garnet Biotite Gneiss,Uliyazhthura,Thannipoika,1
+KQF-168-1,KQF-168,Thiruvananthapuram,618,618,One list row,D0-618,D0-618,Granite(Building Stone),Garnet Biotite Gneiss,Airupara,Pallikkapara,1
+KQF-169-1,KQF-169,Thiruvananthapuram,7,7,One list row,D0-7,D0-7,Granite(Building Stone),Charnockite,Thiruvallam,Vattappara,1
+KQF-170-1,KQF-170,Thiruvananthapuram,601,601,One list row,D0-601,D0-601,Granite(Building Stone),Garnet Biotite Gneiss,Airupara,Chenkottukonam,1
+KQF-171-1,KQF-171,Thiruvananthapuram,"616,615, 617",616,One list row,D0-616,D0-616,Granite(Building Stone),Garnet Biotite Gneiss,Airupara,Kalladichavila,1
+KQF-171-2,KQF-171,Thiruvananthapuram,"616,615, 617",615,One list row,D0-615,D0-615,Granite(Building Stone),Garnet Biotite Gneiss,Airupara,Kalladichavila,1
+KQF-171-3,KQF-171,Thiruvananthapuram,"616,615, 617",617,One list row,D0-617,D0-617,Granite(Building Stone),Garnet Biotite Gneiss,Airupara,Kalladichavila,1
+KQF-172-1,KQF-172,Thiruvananthapuram,25,25,One list row,D0-25,D0-25,Granite(Building Stone),Charnockite,Venganoor,Kunnumpara,1
+KQF-173-1,KQF-173,Thiruvananthapuram,10,10,One list row,D0-10,D0-10,Granite(Building Stone),Charnockite,Thiruvallam,Aaramkallu,1
+KQF-174-1,KQF-174,Thiruvananthapuram,Unknown,,No numeric code,,,,,,,
+KQF-175-1,KQF-175,Thiruvananthapuram,"13, 14, 15",13,One list row,D0-13,D0-13,Granite(Building Stone),Charnockite,Thiruvallam,Zeon,1
+KQF-175-2,KQF-175,Thiruvananthapuram,"13, 14, 15",14,One list row,D0-14,D0-14,Granite(Building Stone),Charnockite,Thiruvallam,Zeonkunnu,1
+KQF-175-3,KQF-175,Thiruvananthapuram,"13, 14, 15",15,One list row,D0-15,D0-15,Granite(Building Stone),Charnockite,Thiruvallam,Zeonkunnu,1
+KQF-176-1,KQF-176,Thiruvananthapuram,12,12,One list row,D0-12,D0-12,Granite(Building Stone),Charnockite,Thiruvallam,Beach road .Kovalam,1
+KQF-177-1,KQF-177,Thiruvananthapuram,568,568,One list row,D0-568,D0-568,Granite(Building Stone),Charnockite,Attipra,Thanjuram mukku,1
+KQF-178-1,KQF-178,Thiruvananthapuram,8,8,One list row,D0-8,D0-8,Granite(Building Stone),Charnockite,Thiruvallam,Vattappara,1
+KQF-179-1,KQF-179,Thiruvananthapuram,510,510,One list row,D0-510,D0-510,Granite(Building Stone),Garnet Biotite Gneiss,Uliyazhthura,Mangrani,1
+KQF-180-1,KQF-180,Thiruvananthapuram,Unknown,,No numeric code,,,,,,,
+KQF-181-1,KQF-181,Thiruvananthapuram,"1,2,3,4",1,One list row,D0-1,D0-1,Granite(Building Stone),Charnockite,Thiruvallam,Vattappara,1
+KQF-181-2,KQF-181,Thiruvananthapuram,"1,2,3,4",2,One list row,D0-2,D0-2,Granite(Building Stone),Charnockite,Thiruvallam,Vattappara,1
+KQF-181-3,KQF-181,Thiruvananthapuram,"1,2,3,4",3,One list row,D0-3,D0-3,Granite(Building Stone),Charnockite,Thiruvallam,Vattappara,1
+KQF-181-4,KQF-181,Thiruvananthapuram,"1,2,3,4",4,One list row,D0-4,D0-4,Granite(Building Stone),Charnockite,Thiruvallam,Vattappara,1
+KQF-182-1,KQF-182,Thiruvananthapuram,9,9,One list row,D0-9,D0-9,Granite(Building Stone),Charnockite,Thiruvallam,Aaramkallu,1
+KQF-183-1,KQF-183,Thiruvananthapuram,11,11,One list row,D0-11,D0-11,Granite(Building Stone),Charnockite,Thiruvallam,Vazhamuttom,1
+KQF-184-1,KQF-184,Thiruvananthapuram,"603, 605. 606, 607, 608, 609, 610, 614, 613, 612",,Review cell,,,,,,,
+KQF-185-1,KQF-185,Thiruvananthapuram,"551, 552, 553, 554, 555, 556, 557, 558, 559, 560, 561, 562, 563, 564, 565, 566, 567",551,One list row,D0-551,D0-551,Granite(Building Stone),Garnet Biotite Gneiss,Attipra,Pullukad,1
+KQF-185-2,KQF-185,Thiruvananthapuram,"551, 552, 553, 554, 555, 556, 557, 558, 559, 560, 561, 562, 563, 564, 565, 566, 567",552,One list row,D0-552,D0-552,Granite(Building Stone),Charnockite,Attipra,Pullukadu,1
+KQF-185-3,KQF-185,Thiruvananthapuram,"551, 552, 553, 554, 555, 556, 557, 558, 559, 560, 561, 562, 563, 564, 565, 566, 567",553,One list row,D0-553,D0-553,Granite(Building Stone),Charnockite,Attipra,Pullukadu,1
+KQF-185-4,KQF-185,Thiruvananthapuram,"551, 552, 553, 554, 555, 556, 557, 558, 559, 560, 561, 562, 563, 564, 565, 566, 567",554,One list row,D0-554,D0-554,Granite(Building Stone),Charnockite,Attipra,,1
+KQF-185-5,KQF-185,Thiruvananthapuram,"551, 552, 553, 554, 555, 556, 557, 558, 559, 560, 561, 562, 563, 564, 565, 566, 567",555,One list row,D0-555,D0-555,Granite(Building Stone),Charnockite,Attipra,Pullukadu,1
+KQF-185-6,KQF-185,Thiruvananthapuram,"551, 552, 553, 554, 555, 556, 557, 558, 559, 560, 561, 562, 563, 564, 565, 566, 567",556,One list row,D0-556,D0-556,Granite(Building Stone),Charnockite,Attipra,Pullukadu,1
+KQF-185-7,KQF-185,Thiruvananthapuram,"551, 552, 553, 554, 555, 556, 557, 558, 559, 560, 561, 562, 563, 564, 565, 566, 567",557,One list row,D0-557,D0-557,Granite(Building Stone),Charnockite,Attipra,Pullukadu,1
+KQF-185-8,KQF-185,Thiruvananthapuram,"551, 552, 553, 554, 555, 556, 557, 558, 559, 560, 561, 562, 563, 564, 565, 566, 567",558,One list row,D0-558,D0-558,Granite(Building Stone),Charnockite,Attipra,Pullukadu,1
+KQF-185-9,KQF-185,Thiruvananthapuram,"551, 552, 553, 554, 555, 556, 557, 558, 559, 560, 561, 562, 563, 564, 565, 566, 567",559,One list row,D0-559,D0-559,Granite(Building Stone),Charnockite,Attipra,Pullukadu,1
+KQF-185-10,KQF-185,Thiruvananthapuram,"551, 552, 553, 554, 555, 556, 557, 558, 559, 560, 561, 562, 563, 564, 565, 566, 567",560,One list row,D0-560,D0-560,Granite(Building Stone),Charnockite,Attipra,Pullukadu,1
+KQF-185-11,KQF-185,Thiruvananthapuram,"551, 552, 553, 554, 555, 556, 557, 558, 559, 560, 561, 562, 563, 564, 565, 566, 567",561,One list row,D0-561,D0-561,Granite(Building Stone),Charnockite,Attipra,Pullukadu,1
+KQF-185-12,KQF-185,Thiruvananthapuram,"551, 552, 553, 554, 555, 556, 557, 558, 559, 560, 561, 562, 563, 564, 565, 566, 567",562,One list row,D0-562,D0-562,Granite(Building Stone),Charnockite,Attipra,Pullukadu,1
+KQF-185-13,KQF-185,Thiruvananthapuram,"551, 552, 553, 554, 555, 556, 557, 558, 559, 560, 561, 562, 563, 564, 565, 566, 567",563,One list row,D0-563,D0-563,Granite(Building Stone),Charnockite,Attipra,Pullukadu,1
+KQF-185-14,KQF-185,Thiruvananthapuram,"551, 552, 553, 554, 555, 556, 557, 558, 559, 560, 561, 562, 563, 564, 565, 566, 567",564,One list row,D0-564,D0-564,Granite(Building Stone),Charnockite,Attipra,Pullukadu,1
+KQF-185-15,KQF-185,Thiruvananthapuram,"551, 552, 553, 554, 555, 556, 557, 558, 559, 560, 561, 562, 563, 564, 565, 566, 567",565,One list row,D0-565,D0-565,Granite(Building Stone),Charnockite,Attipra,Pullukadu,1
+KQF-185-16,KQF-185,Thiruvananthapuram,"551, 552, 553, 554, 555, 556, 557, 558, 559, 560, 561, 562, 563, 564, 565, 566, 567",566,One list row,D0-566,D0-566,Granite(Building Stone),Charnockite,Attipra,Pullukadu,1
+KQF-185-17,KQF-185,Thiruvananthapuram,"551, 552, 553, 554, 555, 556, 557, 558, 559, 560, 561, 562, 563, 564, 565, 566, 567",567,One list row,D0-567,D0-567,Granite(Building Stone),Charnockite,Attipra,Pullukadu,1
+KQF-186-1,KQF-186,Thiruvananthapuram,"583, 584, 585, 586, 587, 589, 590, 591, 592, 593, 594, 595, 596, 597, 598, 599, 600",583,One list row,D0-583,D0-583,Granite(Building Stone),Charnockite,Airupara,Kulappara,1
+KQF-186-2,KQF-186,Thiruvananthapuram,"583, 584, 585, 586, 587, 589, 590, 591, 592, 593, 594, 595, 596, 597, 598, 599, 600",584,One list row,D0-584,D0-584,Granite(Building Stone),Charnockite,Airupara,Kulappara,1
+KQF-186-3,KQF-186,Thiruvananthapuram,"583, 584, 585, 586, 587, 589, 590, 591, 592, 593, 594, 595, 596, 597, 598, 599, 600",585,One list row,D0-585,D0-585,Granite(Building Stone),Charnockite,Airupara,Kulappara,1
+KQF-186-4,KQF-186,Thiruvananthapuram,"583, 584, 585, 586, 587, 589, 590, 591, 592, 593, 594, 595, 596, 597, 598, 599, 600",586,One list row,D0-586,D0-586,Granite(Building Stone),Garnet Biotite Gneiss,Airupara,Kulappara,1
+KQF-186-5,KQF-186,Thiruvananthapuram,"583, 584, 585, 586, 587, 589, 590, 591, 592, 593, 594, 595, 596, 597, 598, 599, 600",587,One list row,D0-587,D0-587,Granite(Building Stone),Garnet Biotite Gneiss,Airupara,Kulappara,1
+KQF-186-6,KQF-186,Thiruvananthapuram,"583, 584, 585, 586, 587, 589, 590, 591, 592, 593, 594, 595, 596, 597, 598, 599, 600",589,One list row,D0-589,D0-589,Granite(Building Stone),Charnockite,Airupara,Kulappara,1
+KQF-186-7,KQF-186,Thiruvananthapuram,"583, 584, 585, 586, 587, 589, 590, 591, 592, 593, 594, 595, 596, 597, 598, 599, 600",590,One list row,D0-590,D0-590,Granite(Building Stone),Charnockite,Airupara,Kulappara,1
+KQF-186-8,KQF-186,Thiruvananthapuram,"583, 584, 585, 586, 587, 589, 590, 591, 592, 593, 594, 595, 596, 597, 598, 599, 600",591,One list row,D0-591,D0-591,Granite(Building Stone),Charnockite,Airupara,Kulappara,1
+KQF-186-9,KQF-186,Thiruvananthapuram,"583, 584, 585, 586, 587, 589, 590, 591, 592, 593, 594, 595, 596, 597, 598, 599, 600",592,One list row,D0-592,D0-592,Granite(Building Stone),Garnet Biotite Gneiss,Airupara,Airupara,1
+KQF-186-10,KQF-186,Thiruvananthapuram,"583, 584, 585, 586, 587, 589, 590, 591, 592, 593, 594, 595, 596, 597, 598, 599, 600",593,One list row,D0-593,D0-593,Granite(Building Stone),Garnet Biotite Gneiss,Airupara,Kulappara,1
+KQF-186-11,KQF-186,Thiruvananthapuram,"583, 584, 585, 586, 587, 589, 590, 591, 592, 593, 594, 595, 596, 597, 598, 599, 600",594,One list row,D0-594,D0-594,Granite(Building Stone),Garnet Biotite Gneiss,Airupara,Kulappara,1
+KQF-186-12,KQF-186,Thiruvananthapuram,"583, 584, 585, 586, 587, 589, 590, 591, 592, 593, 594, 595, 596, 597, 598, 599, 600",595,One list row,D0-595,D0-595,Granite(Building Stone),Garnet Biotite Gneiss,Airupara,Kulappara,1
+KQF-186-13,KQF-186,Thiruvananthapuram,"583, 584, 585, 586, 587, 589, 590, 591, 592, 593, 594, 595, 596, 597, 598, 599, 600",596,One list row,D0-596,D0-596,Granite(Building Stone),Garnet Biotite Gneiss,Airupara,Kulappara,1
+KQF-186-14,KQF-186,Thiruvananthapuram,"583, 584, 585, 586, 587, 589, 590, 591, 592, 593, 594, 595, 596, 597, 598, 599, 600",597,One list row,D0-597,D0-597,Granite(Building Stone),Garnet Biotite Gneiss,Airupara,Kulappara,1
+KQF-186-15,KQF-186,Thiruvananthapuram,"583, 584, 585, 586, 587, 589, 590, 591, 592, 593, 594, 595, 596, 597, 598, 599, 600",598,One list row,D0-598,D0-598,Granite(Building Stone),Garnet Biotite Gneiss,Airupara,Kulappara,1
+KQF-186-16,KQF-186,Thiruvananthapuram,"583, 584, 585, 586, 587, 589, 590, 591, 592, 593, 594, 595, 596, 597, 598, 599, 600",599,One list row,D0-599,D0-599,Granite(Building Stone),Garnet Biotite Gneiss,Airupara,Kulappara,1
+KQF-186-17,KQF-186,Thiruvananthapuram,"583, 584, 585, 586, 587, 589, 590, 591, 592, 593, 594, 595, 596, 597, 598, 599, 600",600,One list row,D0-600,D0-600,Granite(Building Stone),Garnet Biotite Gneiss,Airupara,Kulappra,1
+KQF-187-1,KQF-187,Thiruvananthapuram,"305, 306, 307, 308, 309",305,One list row,D0-305,D0-305,Granite(Building Stone),Garnet Biotite Gneiss,Perurkada,Chappath,1
+KQF-187-2,KQF-187,Thiruvananthapuram,"305, 306, 307, 308, 309",306,One list row,D0-306,D0-306,Granite(Building Stone),Garnet Biotite Gneiss,Perurkkada,Malamukhal,1
+KQF-187-3,KQF-187,Thiruvananthapuram,"305, 306, 307, 308, 309",307,Code absent,,,,,,,
+KQF-187-4,KQF-187,Thiruvananthapuram,"305, 306, 307, 308, 309",308,One list row,D0-308,D0-308,Granite(Building Stone),Garnet Biotite Gneiss,Perurkkada,Moonnamud,1
+KQF-187-5,KQF-187,Thiruvananthapuram,"305, 306, 307, 308, 309",309,One list row,D0-309,D0-309,Granite(Building Stone),Garnet Biotite Gneiss,Perurkkada,Chappath,1
+KQF-188-1,KQF-188,Thiruvananthapuram,330,330,One list row,D0-330,D0-330,Granite(Building Stone),Garnet Biotite Gneiss,Vilappil,Kappivila,1
+KQF-189-1,KQF-189,Thiruvananthapuram,304,304,One list row,D0-304,D0-304,Granite(Building Stone),Garnet Biotite Gneiss,Veeranakave,Edackode,1
+KQF-190-1,KQF-190,Thiruvananthapuram,"420, 421",420,One list row,D0-420,D0-420,Granite(Building Stone),Garnet Biotite Gneiss,Vilappil,Peyad,1
+KQF-190-2,KQF-190,Thiruvananthapuram,"420, 421",421,One list row,D0-421,D0-421,Granite(Building Stone),Garnet Biotite Gneiss,Vilappil,Kunnumpuram,1
+KQF-191-1,KQF-191,Thiruvananthapuram,"450, 451, 452, 453",450,One list row,D0-450,D0-450,Granite(Building Stone),Garnet Biotite Gneiss,Ottasekharan Mangalam,Chunappara,1
+KQF-191-2,KQF-191,Thiruvananthapuram,"450, 451, 452, 453",451,One list row,D0-451,D0-451,Granite(Building Stone),Garnet Biotite Gneiss,Ottasekharan Mangalam,Chunappara,1
+KQF-191-3,KQF-191,Thiruvananthapuram,"450, 451, 452, 453",452,One list row,D0-452,D0-452,Granite(Building Stone),Garnet Biotite Gneiss,Ottasekharan Mangalam,Chunappara,1
+KQF-191-4,KQF-191,Thiruvananthapuram,"450, 451, 452, 453",453,One list row,D0-453,D0-453,Granite(Building Stone),Garnet Biotite Gneiss,Ottasekharan Mangalam,Chunappara,1
+KQF-192-1,KQF-192,Thiruvananthapuram,"283, 284, 287",283,One list row,D0-283,D0-283,Granite(Building Stone),Charnockite,Vazhichal,Cheenikkala,1
+KQF-192-2,KQF-192,Thiruvananthapuram,"283, 284, 287",284,One list row,D0-284,D0-284,Granite(Building Stone),Charnockite,Vazhichal,Cheenikkala,1
+KQF-192-3,KQF-192,Thiruvananthapuram,"283, 284, 287",287,One list row,D0-287,D0-287,Granite(Building Stone),Charnockite,Vazhichal,Amboori,1
+KQF-193-1,KQF-193,Thiruvananthapuram,"404, 405, 403, 411, 416, 417",404,One list row,D0-404,D0-404,Granite(Building Stone),Garnet Biotite Gneiss,Vilappil,Mannali,1
+KQF-193-2,KQF-193,Thiruvananthapuram,"404, 405, 403, 411, 416, 417",405,One list row,D0-405,D0-405,Granite(Building Stone),Garnet Biotite Gneiss,Kulathummell,Mannali,1
+KQF-193-3,KQF-193,Thiruvananthapuram,"404, 405, 403, 411, 416, 417",403,One list row,D0-403,D0-403,Granite(Building Stone),Garnet Biotite Gneiss,Vilappil,Mannali,1
+KQF-193-4,KQF-193,Thiruvananthapuram,"404, 405, 403, 411, 416, 417",411,One list row,D0-411,D0-411,Granite(Building Stone),Garnet Biotite Gneiss,Kulathummell,Mannali,1
+KQF-193-5,KQF-193,Thiruvananthapuram,"404, 405, 403, 411, 416, 417",416,One list row,D0-416,D0-416,Granite(Building Stone),Garnet Biotite Gneiss,Vilappil,Malavila,1
+KQF-193-6,KQF-193,Thiruvananthapuram,"404, 405, 403, 411, 416, 417",417,One list row,D0-417,D0-417,Granite(Building Stone),Garnet Biotite Gneiss,Vilappil,Malavila,1
+KQF-194-1,KQF-194,Thiruvananthapuram,"408, 409, 406, 415, 418",408,One list row,D0-408,D0-408,Granite(Building Stone),Garnet Biotite Gneiss,Kulathummell,Mannali,1
+KQF-194-2,KQF-194,Thiruvananthapuram,"408, 409, 406, 415, 418",409,One list row,D0-409,D0-409,Granite(Building Stone),Garnet Biotite Gneiss,Kulathummell,Mannali,1
+KQF-194-3,KQF-194,Thiruvananthapuram,"408, 409, 406, 415, 418",406,One list row,D0-406,D0-406,Granite(Building Stone),Garnet Biotite Gneiss,Kulathummell,Mannali,1
+KQF-194-4,KQF-194,Thiruvananthapuram,"408, 409, 406, 415, 418",415,One list row,D0-415,D0-415,Granite(Building Stone),Garnet Biotite Gneiss,Kulathummell,Kollode,1
+KQF-194-5,KQF-194,Thiruvananthapuram,"408, 409, 406, 415, 418",418,One list row,D0-418,D0-418,Granite(Building Stone),Garnet Biotite Gneiss,Kulathummell,Malavila,1
+KQF-195-1,KQF-195,Thiruvananthapuram,"410, 412, 413, 414, 419",410,One list row,D0-410,D0-410,Granite(Building Stone),Garnet Biotite Gneiss,Kulathummell,Mannali,1
+KQF-195-2,KQF-195,Thiruvananthapuram,"410, 412, 413, 414, 419",412,One list row,D0-412,D0-412,Granite(Building Stone),Garnet Biotite Gneiss,Kulathummell,Mannali,1
+KQF-195-3,KQF-195,Thiruvananthapuram,"410, 412, 413, 414, 419",413,One list row,D0-413,D0-413,Ordinary Sand,,Kulathummell,Mannali,1
+KQF-195-4,KQF-195,Thiruvananthapuram,"410, 412, 413, 414, 419",414,One list row,D0-414,D0-414,Granite(Building Stone),Garnet Biotite Gneiss,Kulathummell,Kaduvakonam,1
+KQF-195-5,KQF-195,Thiruvananthapuram,"410, 412, 413, 414, 419",419,One list row,D0-419,D0-419,Granite(Building Stone),Garnet Biotite Gneiss,Kulathummell,Malavila,1
+KQF-196-1,KQF-196,Thiruvananthapuram,"455, 456, 457, 458",455,One list row,D0-455,D0-455,Granite(Building Stone),Garnet Biotite Gneiss,Ottasekharan Mangalam,Anakkuzhy,1
+KQF-196-2,KQF-196,Thiruvananthapuram,"455, 456, 457, 458",456,One list row,D0-456,D0-456,Granite(Building Stone),Garnet Biotite Gneiss,Neyyattinkara (Municipality),Anakkuzhy,1
+KQF-196-3,KQF-196,Thiruvananthapuram,"455, 456, 457, 458",457,One list row,D0-457,D0-457,Granite(Building Stone),Garnet Biotite Gneiss,Ottasekharan Mangalam,Anakkuzhy,1
+KQF-196-4,KQF-196,Thiruvananthapuram,"455, 456, 457, 458",458,One list row,D0-458,D0-458,Granite(Building Stone),Garnet Biotite Gneiss,Ottasekharan Mangalam,Anakkuzhy,1
+KQF-197-1,KQF-197,Thiruvananthapuram,424,424,One list row,D0-424,D0-424,Granite(Building Stone),Garnet Biotite Gneiss,Malayinkeezh,Thevupara,1
+KQF-198-1,KQF-198,Thiruvananthapuram,423,423,One list row,D0-423,D0-423,Granite(Building Stone),Garnet Biotite Gneiss,Kulathummell,Malayinkeezh,1
+KQF-199-1,KQF-199,Thiruvananthapuram,422,422,One list row,D0-422,D0-422,Granite(Building Stone),Garnet Biotite Gneiss,Malayinkeezh,Malayinkeezh,1
+KQF-200-1,KQF-200,Thiruvananthapuram,"134, 135, 136, 139",134,One list row,D0-134,D0-134,Granite(Building Stone),Charnockite,Maranallur,Kodanoor,1
+KQF-200-2,KQF-200,Thiruvananthapuram,"134, 135, 136, 139",135,One list row,D0-135,D0-135,Granite(Building Stone),Charnockite,Maranallur,Kodanoor,1
+KQF-200-3,KQF-200,Thiruvananthapuram,"134, 135, 136, 139",136,One list row,D0-136,D0-136,Granite(Building Stone),Charnockite,Maranallur,Kodanallur,1
+KQF-200-4,KQF-200,Thiruvananthapuram,"134, 135, 136, 139",139,One list row,D0-139,D0-139,Granite(Building Stone),Charnockite,Maranallur,Kodanoor,1
+KQF-201-1,KQF-201,Thiruvananthapuram,"137, 138",137,One list row,D0-137,D0-137,Granite(Building Stone),Charnockite,Maranallur,Ezhakottukonam,1
+KQF-201-2,KQF-201,Thiruvananthapuram,"137, 138",138,One list row,D0-138,D0-138,Granite(Building Stone),Charnockite,Maranallur,Kodanoor,1
+KQF-202-1,KQF-202,Thiruvananthapuram,"127, 129, 130, 131, 132, 133",127,One list row,D0-127,D0-127,Granite(Building Stone),Charnockite,Maranallur,Maranallur,1
+KQF-202-2,KQF-202,Thiruvananthapuram,"127, 129, 130, 131, 132, 133",129,One list row,D0-129,D0-129,Granite(Building Stone),Charnockite,Maranallur,Maranallur,1
+KQF-202-3,KQF-202,Thiruvananthapuram,"127, 129, 130, 131, 132, 133",130,One list row,D0-130,D0-130,Granite(Building Stone),Charnockite,Maranallur,Maranallur,1
+KQF-202-4,KQF-202,Thiruvananthapuram,"127, 129, 130, 131, 132, 133",131,One list row,D0-131,D0-131,Granite(Building Stone),Charnockite,Maranallur,Maranallur,1
+KQF-202-5,KQF-202,Thiruvananthapuram,"127, 129, 130, 131, 132, 133",132,One list row,D0-132,D0-132,Granite(Building Stone),Charnockite,Maranallur,Maranallur,1
+KQF-202-6,KQF-202,Thiruvananthapuram,"127, 129, 130, 131, 132, 133",133,One list row,D0-133,D0-133,Granite(Building Stone),Charnockite,Maranallur,Maranallur,1
+KQF-203-1,KQF-203,Thiruvananthapuram,"143, 144, 145, 146, 147, 148, 149, 150",143,One list row,D0-143,D0-143,Granite(Building Stone),Garnet Biotite Gneiss,Keezharoor,Kodanoor bridge,1
+KQF-203-2,KQF-203,Thiruvananthapuram,"143, 144, 145, 146, 147, 148, 149, 150",144,One list row,D0-144,D0-144,Granite(Building Stone),Garnet Biotite Gneiss,Keezharoor,Kodanoor,1
+KQF-203-3,KQF-203,Thiruvananthapuram,"143, 144, 145, 146, 147, 148, 149, 150",145,One list row,D0-145,D0-145,Granite(Building Stone),Garnet Biotite Gneiss,Keezharoor,Nettani,1
+KQF-203-4,KQF-203,Thiruvananthapuram,"143, 144, 145, 146, 147, 148, 149, 150",146,One list row,D0-146,D0-146,Granite(Building Stone),Garnet Biotite Gneiss,Keezharoor,Nettani,1
+KQF-203-5,KQF-203,Thiruvananthapuram,"143, 144, 145, 146, 147, 148, 149, 150",147,One list row,D0-147,D0-147,Granite(Building Stone),Charnockite,Keezharoor,Nettani,1
+KQF-203-6,KQF-203,Thiruvananthapuram,"143, 144, 145, 146, 147, 148, 149, 150",148,One list row,D0-148,D0-148,Granite(Building Stone),Charnockite,Keezharoor,Keedayikuzhi,1
+KQF-203-7,KQF-203,Thiruvananthapuram,"143, 144, 145, 146, 147, 148, 149, 150",149,One list row,D0-149,D0-149,Granite(Building Stone),Charnockite,Keezharoor,Keedayikuzhi,1
+KQF-203-8,KQF-203,Thiruvananthapuram,"143, 144, 145, 146, 147, 148, 149, 150",150,One list row,D0-150,D0-150,Granite(Building Stone),Garnet Biotite Gneiss,Keezharoor,Keedayikuzhi,1
+KQF-204-1,KQF-204,Thiruvananthapuram,"80, 81",80,One list row,D0-80,D0-80,Granite(Building Stone),Garnet Biotite Gneiss,Perumpazhuthoor,Mambazhakkara,1
+KQF-204-2,KQF-204,Thiruvananthapuram,"80, 81",81,One list row,D0-81,D0-81,Granite(Building Stone),Charnockite,Maranallur,Veliyamkode,2
+KQF-205-1,KQF-205,Thiruvananthapuram,"70, 71, 72, 73, 74, 75, 76, 77, 78, 79",70,One list row,D0-70,D0-70,Granite(Building Stone),Charnockite,Perumpazhuthoor,Mambhazhakara,1
+KQF-205-2,KQF-205,Thiruvananthapuram,"70, 71, 72, 73, 74, 75, 76, 77, 78, 79",71,One list row,D0-71,D0-71,Granite(Building Stone),Charnockite,Perumpazhuthoor,Mambazhakara,1
+KQF-205-3,KQF-205,Thiruvananthapuram,"70, 71, 72, 73, 74, 75, 76, 77, 78, 79",72,One list row,D0-72,D0-72,Granite(Building Stone),Charnockite,Perumpazhuthoor,Mambazhakara,1
+KQF-205-4,KQF-205,Thiruvananthapuram,"70, 71, 72, 73, 74, 75, 76, 77, 78, 79",73,One list row,D0-73,D0-73,Granite(Building Stone),Charnockite,Perumpazhuthoor,Mambazhakkara,1
+KQF-205-5,KQF-205,Thiruvananthapuram,"70, 71, 72, 73, 74, 75, 76, 77, 78, 79",74,One list row,D0-74,D0-74,Granite(Building Stone),Charnockite,Perumpazhuthoor,Mambazhakkara,1
+KQF-205-6,KQF-205,Thiruvananthapuram,"70, 71, 72, 73, 74, 75, 76, 77, 78, 79",75,One list row,D0-75,D0-75,Granite(Building Stone),Charnockite,Perumpazhuthoor,Mambazhakkara,1
+KQF-205-7,KQF-205,Thiruvananthapuram,"70, 71, 72, 73, 74, 75, 76, 77, 78, 79",76,One list row,D0-76,D0-76,Granite(Building Stone),Charnockite,Perumpazhuthoor,Mambazhakkara,1
+KQF-205-8,KQF-205,Thiruvananthapuram,"70, 71, 72, 73, 74, 75, 76, 77, 78, 79",77,One list row,D0-77,D0-77,Granite(Building Stone),Charnockite,Perumpazhuthoor,Mambazhakkara,1
+KQF-205-9,KQF-205,Thiruvananthapuram,"70, 71, 72, 73, 74, 75, 76, 77, 78, 79",78,One list row,D0-78,D0-78,Granite(Building Stone),Charnockite,Perumpazhuthoor,Mambazhakkara,1
+KQF-205-10,KQF-205,Thiruvananthapuram,"70, 71, 72, 73, 74, 75, 76, 77, 78, 79",79,One list row,D0-79,D0-79,Granite(Building Stone),Charnockite,Perumpazhuthoor,Mambazhakkara,1
+KQF-206-1,KQF-206,Thiruvananthapuram,"122, 123, 124",122,One list row,D0-122,D0-122,Granite(Building Stone),Charnockite,Perumpazhuthoor,Mekkevila,1
+KQF-206-2,KQF-206,Thiruvananthapuram,"122, 123, 124",123,One list row,D0-123,D0-123,Granite(Building Stone),Charnockite,Perumpazhuthoor,Mekkevila,1
+KQF-206-3,KQF-206,Thiruvananthapuram,"122, 123, 124",124,One list row,D0-124,D0-124,Granite(Building Stone),Charnockite,Perumpazhuthoor,Mekkevila,1
+KQF-207-1,KQF-207,Thiruvananthapuram,"125, 126",125,One list row,D0-125,D0-125,Granite(Building Stone),Charnockite,Perumkadavila,Arunipuram,1
+KQF-207-2,KQF-207,Thiruvananthapuram,"125, 126",126,One list row,D0-126,D0-126,Granite(Building Stone),Charnockite,Perumkadavila,Marayamuttam,1
+KQF-208-1,KQF-208,Thiruvananthapuram,290,290,One list row,D0-290,D0-290,Granite(Building Stone),Garnet Biotite Gneiss,Amboori,Parappalli,1
+KQF-209-1,KQF-209,Thiruvananthapuram,"40, 41",40,One list row,D0-40,D0-40,Granite(Building Stone),Charnockite,Pallichal,Malayam,1
+KQF-209-2,KQF-209,Thiruvananthapuram,"40, 41",41,One list row,D0-41,D0-41,Granite(Building Stone),Charnockite,Pallichal,Malayam,1
+KQF-210-1,KQF-210,Thiruvananthapuram,"42, 43, 39, 38",42,One list row,D0-42,D0-42,Granite(Building Stone),Charnockite,Pallichal,Malayam,1
+KQF-210-2,KQF-210,Thiruvananthapuram,"42, 43, 39, 38",43,One list row,D0-43,D0-43,Granite(Building Stone),Charnockite,Pallichal,Malayam,1
+KQF-210-3,KQF-210,Thiruvananthapuram,"42, 43, 39, 38",39,One list row,D0-39,D0-39,Granite(Building Stone),Charnockite,Pallichal,Malayam,1
+KQF-210-4,KQF-210,Thiruvananthapuram,"42, 43, 39, 38",38,One list row,D0-38,D0-38,Granite(Building Stone),Charnockite,Pallichal,Malayam,1
+KQF-211-1,KQF-211,Thiruvananthapuram,37,37,One list row,D0-37,D0-37,Granite(Building Stone),Charnockite,Pallichal,Malayam,1
+KQF-212-1,KQF-212,Thiruvananthapuram,"34, 44",34,One list row,D0-34,D0-34,Granite(Building Stone),Charnockite,Pallichal,Malayam,1
+KQF-212-2,KQF-212,Thiruvananthapuram,"34, 44",44,One list row,D0-44,D0-44,Granite(Building Stone),Charnockite,Pallichal,Malayam,1
+KQF-213-1,KQF-213,Thiruvananthapuram,869,869,One list row,D0-869,D0-869,Granite(Building Stone),Charnockite,Pallichal,Malayam,1
+KQF-214-1,KQF-214,Thiruvananthapuram,"282, 288, 289",282,One list row,D0-282,D0-282,Granite(Building Stone),Charnockite,Amboori,Kuttappu,1
+KQF-214-2,KQF-214,Thiruvananthapuram,"282, 288, 289",288,One list row,D0-288,D0-288,Granite(Building Stone),Charnockite,Amboori,Kuttappu,1
+KQF-214-3,KQF-214,Thiruvananthapuram,"282, 288, 289",289,One list row,D0-289,D0-289,Granite(Building Stone),Charnockite,Amboori,Kuttappu,1
+KQF-215-1,KQF-215,Thiruvananthapuram,"87, 45, 47, 36",87,One list row,D0-87,D0-87,Granite(Building Stone),Charnockite,Parassala,Aruvikkuzhi,1
+KQF-215-2,KQF-215,Thiruvananthapuram,"87, 45, 47, 36",45,One list row,D0-45,D0-45,Granite(Building Stone),Charnockite,Pallichal,Malayam,1
+KQF-215-3,KQF-215,Thiruvananthapuram,"87, 45, 47, 36",47,One list row,D0-47,D0-47,Granite(Building Stone),Charnockite,Pallichal,Malayam,1
+KQF-215-4,KQF-215,Thiruvananthapuram,"87, 45, 47, 36",36,One list row,D0-36,D0-36,Granite(Building Stone),Charnockite,Pallichal,Malayam,1
+KQF-216-1,KQF-216,Thiruvananthapuram,"49, 48, 35, 50, 46, 51, 52, 50, 53",49,One list row,D0-49,D0-49,Granite(Building Stone),Charnockite,Pallichal,Malayam,1
+KQF-216-2,KQF-216,Thiruvananthapuram,"49, 48, 35, 50, 46, 51, 52, 50, 53",48,One list row,D0-48,D0-48,Granite(Building Stone),Charnockite,Pallichal,Malayam,1
+KQF-216-3,KQF-216,Thiruvananthapuram,"49, 48, 35, 50, 46, 51, 52, 50, 53",35,One list row,D0-35,D0-35,Granite(Building Stone),Charnockite,Pallichal,Malayam,1
+KQF-216-4,KQF-216,Thiruvananthapuram,"49, 48, 35, 50, 46, 51, 52, 50, 53",50,One list row,D0-50,D0-50,Granite(Building Stone),Charnockite,Pallichal,Malayam,2
+KQF-216-5,KQF-216,Thiruvananthapuram,"49, 48, 35, 50, 46, 51, 52, 50, 53",46,One list row,D0-46,D0-46,Granite(Building Stone),Charnockite,Pallichal,Malayam,1
+KQF-216-6,KQF-216,Thiruvananthapuram,"49, 48, 35, 50, 46, 51, 52, 50, 53",51,One list row,D0-51,D0-51,Granite(Building Stone),Charnockite,Pallichal,Malayam,1
+KQF-216-7,KQF-216,Thiruvananthapuram,"49, 48, 35, 50, 46, 51, 52, 50, 53",52,One list row,D0-52,D0-52,Granite(Building Stone),Charnockite,Pallichal,Maalyam,1
+KQF-216-8,KQF-216,Thiruvananthapuram,"49, 48, 35, 50, 46, 51, 52, 50, 53",50,One list row,D0-50,D0-50,Granite(Building Stone),Charnockite,Pallichal,Malayam,2
+KQF-216-9,KQF-216,Thiruvananthapuram,"49, 48, 35, 50, 46, 51, 52, 50, 53",53,One list row,D0-53,D0-53,Granite(Building Stone),Charnockite,Pallichal,Malayam,1
+KQF-217-1,KQF-217,Thiruvananthapuram,"54, 55, 56, 273, 278, 279, 269",54,One list row,D0-54,D0-54,Granite(Building Stone),Charnockite,Pallichal,Malayam,1
+KQF-217-2,KQF-217,Thiruvananthapuram,"54, 55, 56, 273, 278, 279, 269",55,One list row,D0-55,D0-55,Granite(Building Stone),Charnockite,Pallichal,Malayam,1
+KQF-217-3,KQF-217,Thiruvananthapuram,"54, 55, 56, 273, 278, 279, 269",56,One list row,D0-56,D0-56,Granite(Building Stone),Charnockite,Pallichal,Malayam,1
+KQF-217-4,KQF-217,Thiruvananthapuram,"54, 55, 56, 273, 278, 279, 269",273,One list row,D0-273,D0-273,Granite(Building Stone),Charnockite,Pallichal,Mookkunnimala,1
+KQF-217-5,KQF-217,Thiruvananthapuram,"54, 55, 56, 273, 278, 279, 269",278,One list row,D0-278,D0-278,Granite(Building Stone),Charnockite,Pallichal,Mookkunnimala,1
+KQF-217-6,KQF-217,Thiruvananthapuram,"54, 55, 56, 273, 278, 279, 269",279,One list row,D0-279,D0-279,Granite(Building Stone),Charnockite,Pallichal,Mookkunnimala,1
+KQF-217-7,KQF-217,Thiruvananthapuram,"54, 55, 56, 273, 278, 279, 269",269,One list row,D0-269,D0-269,Granite(Building Stone),Charnockite,Pallichal,Mookkunnimala,1
+KQF-218-1,KQF-218,Thiruvananthapuram,"266, 256, 263, 276, 58, 60, 57, 272, 268, 271, 61",266,One list row,D0-266,D0-266,Granite(Building Stone),Charnockite,Pallichal,Mookkunnimala,1
+KQF-218-2,KQF-218,Thiruvananthapuram,"266, 256, 263, 276, 58, 60, 57, 272, 268, 271, 61",256,One list row,D0-256,D0-256,Granite(Building Stone),Charnockite,Pallichal,Mookkunnimala,1
+KQF-218-3,KQF-218,Thiruvananthapuram,"266, 256, 263, 276, 58, 60, 57, 272, 268, 271, 61",263,One list row,D0-263,D0-263,Granite(Building Stone),Charnockite,Pallichal,Mookkunnimala,1
+KQF-218-4,KQF-218,Thiruvananthapuram,"266, 256, 263, 276, 58, 60, 57, 272, 268, 271, 61",276,One list row,D0-276,D0-276,Granite(Building Stone),Charnockite,Pallichal,Mookkunnimala,1
+KQF-218-5,KQF-218,Thiruvananthapuram,"266, 256, 263, 276, 58, 60, 57, 272, 268, 271, 61",58,One list row,D0-58,D0-58,Granite(Building Stone),Charnockite,Pallichal,Malayam,1
+KQF-218-6,KQF-218,Thiruvananthapuram,"266, 256, 263, 276, 58, 60, 57, 272, 268, 271, 61",60,One list row,D0-60,D0-60,Granite(Building Stone),Charnockite,Pallichal,Malayam,1
+KQF-218-7,KQF-218,Thiruvananthapuram,"266, 256, 263, 276, 58, 60, 57, 272, 268, 271, 61",57,One list row,D0-57,D0-57,Granite(Building Stone),Charnockite,Pallichal,Malayam,1
+KQF-218-8,KQF-218,Thiruvananthapuram,"266, 256, 263, 276, 58, 60, 57, 272, 268, 271, 61",272,One list row,D0-272,D0-272,Granite(Building Stone),Charnockite,Pallichal,Mookkunnnimala,1
+KQF-218-9,KQF-218,Thiruvananthapuram,"266, 256, 263, 276, 58, 60, 57, 272, 268, 271, 61",268,One list row,D0-268,D0-268,Granite(Building Stone),Charnockite,Pallichal,Mookkunnimala,1
+KQF-218-10,KQF-218,Thiruvananthapuram,"266, 256, 263, 276, 58, 60, 57, 272, 268, 271, 61",271,One list row,D0-271,D0-271,Granite(Building Stone),Charnockite,Pallichal,Mookkunnimala,1
+KQF-218-11,KQF-218,Thiruvananthapuram,"266, 256, 263, 276, 58, 60, 57, 272, 268, 271, 61",61,One list row,D0-61,D0-61,Granite(Building Stone),Charnockite,Pallichal,Malayam,1
+KQF-219-1,KQF-219,Thiruvananthapuram,"241, 243, 252",241,One list row,D0-241,D0-241,Granite(Building Stone),Charnockite,Pallichal,Mookkunnimala,1
+KQF-219-2,KQF-219,Thiruvananthapuram,"241, 243, 252",243,One list row,D0-243,D0-243,Granite(Building Stone),Charnockite,Pallichal,Mookkunnimala,1
+KQF-219-3,KQF-219,Thiruvananthapuram,"241, 243, 252",252,One list row,D0-252,D0-252,Granite(Building Stone),Charnockite,Pallichal,Mookkunnimala,1
+KQF-220-1,KQF-220,Thiruvananthapuram,"101, 102, 103, 104",101,One list row,D0-101,D0-101,Granite(Building Stone),Charnockite,Vellarada,Kakkathooki,1
+KQF-220-2,KQF-220,Thiruvananthapuram,"101, 102, 103, 104",102,One list row,D0-102,D0-102,Granite(Building Stone),Charnockite,Vellarada,Kakkathooki,1
+KQF-220-3,KQF-220,Thiruvananthapuram,"101, 102, 103, 104",103,One list row,D0-103,D0-103,Granite(Building Stone),Charnockite,Vellarada,Kakkathooki,1
+KQF-220-4,KQF-220,Thiruvananthapuram,"101, 102, 103, 104",104,One list row,D0-104,D0-104,Granite(Building Stone),Charnockite,Vellarada,Kakkathooki,1
+KQF-221-1,KQF-221,Thiruvananthapuram,81,81,One list row,D0-81,D0-81,Granite(Building Stone),Charnockite,Maranallur,Veliyamkode,2
+KQF-222-1,KQF-222,Thiruvananthapuram,"245, 255, 260, 255",245,One list row,D0-245,D0-245,Granite(Building Stone),Charnockite,Pallichal,Mookkunnimala,1
+KQF-222-2,KQF-222,Thiruvananthapuram,"245, 255, 260, 255",255,One list row,D0-255,D0-255,Granite(Building Stone),Charnockite,Pallichal,Mookunnimala,2
+KQF-222-3,KQF-222,Thiruvananthapuram,"245, 255, 260, 255",260,One list row,D0-260,D0-260,Granite(Building Stone),Charnockite,Pallichal,Mookkunnimala,1
+KQF-222-4,KQF-222,Thiruvananthapuram,"245, 255, 260, 255",255,One list row,D0-255,D0-255,Granite(Building Stone),Charnockite,Pallichal,Mookunnimala,2
+KQF-223-1,KQF-223,Thiruvananthapuram,153,153,One list row,D0-153,D0-153,Granite(Building Stone),Garnet Biotite Gneiss,Pallichal,Kulangarakonam,1
+KQF-224-1,KQF-224,Thiruvananthapuram,"151, 152",151,One list row,D0-151,D0-151,Granite(Building Stone),Garnet Biotite Gneiss,Pallichal,Palapotta,1
+KQF-224-2,KQF-224,Thiruvananthapuram,"151, 152",152,One list row,D0-152,D0-152,Granite(Building Stone),Garnet Biotite Gneiss,Pallichal,Palapotta,1
+KQF-225-1,KQF-225,Thiruvananthapuram,"65, 66",65,One list row,D0-65,D0-65,Dimension Stone,Charnockite,Anavoor,Therani,1
+KQF-225-2,KQF-225,Thiruvananthapuram,"65, 66",66,One list row,D0-66,D0-66,Granite(Building Stone),Charnockite,Anavoor,Therani,1
+KQF-226-1,KQF-226,Thiruvananthapuram,"96, 97, 98, 99, 100",96,One list row,D0-96,D0-96,Granite(Building Stone),Garnet Biotite Gneiss,Vellarada,Nooliam,1
+KQF-226-2,KQF-226,Thiruvananthapuram,"96, 97, 98, 99, 100",97,One list row,D0-97,D0-97,Granite(Building Stone),Garnet Biotite Gneiss,Vellarada,Nooliam,1
+KQF-226-3,KQF-226,Thiruvananthapuram,"96, 97, 98, 99, 100",98,One list row,D0-98,D0-98,Granite(Building Stone),Garnet Biotite Gneiss,Vellarada,Nooliam,1
+KQF-226-4,KQF-226,Thiruvananthapuram,"96, 97, 98, 99, 100",99,One list row,D0-99,D0-99,Granite(Building Stone),Garnet Biotite Gneiss,Vellarada,Nooliam,1
+KQF-226-5,KQF-226,Thiruvananthapuram,"96, 97, 98, 99, 100",100,One list row,D0-100,D0-100,Granite(Building Stone),Garnet Biotite Gneiss,Vellarada,Nooliam,1
+KQF-227-1,KQF-227,Thiruvananthapuram,63,63,One list row,D0-63,D0-63,Dimension Stone,Charnockite,Perumkadavila,Perumkadavila,1
+KQF-228-1,KQF-228,Thiruvananthapuram,Unknown,,No numeric code,,,,,,,
+KQF-229-1,KQF-229,Thiruvananthapuram,"196, 197, 198, 199, 200, 201",196,One list row,D0-196,D0-196,Granite(Building Stone),Garnet Biotite Gneiss,Anavoor,Kottakkal,1
+KQF-229-2,KQF-229,Thiruvananthapuram,"196, 197, 198, 199, 200, 201",197,One list row,D0-197,D0-197,Granite(Building Stone),Garnet Biotite Gneiss,Anavoor,,1
+KQF-229-3,KQF-229,Thiruvananthapuram,"196, 197, 198, 199, 200, 201",198,One list row,D0-198,D0-198,Granite(Building Stone),Garnet Biotite Gneiss,Anavoor,,1
+KQF-229-4,KQF-229,Thiruvananthapuram,"196, 197, 198, 199, 200, 201",199,One list row,D0-199,D0-199,Granite(Building Stone),Garnet Biotite Gneiss,Perumkadavila,Kottakkal,1
+KQF-229-5,KQF-229,Thiruvananthapuram,"196, 197, 198, 199, 200, 201",200,One list row,D0-200,D0-200,Granite(Building Stone),Garnet Biotite Gneiss,Anavoor,Sasthampara,1
+KQF-229-6,KQF-229,Thiruvananthapuram,"196, 197, 198, 199, 200, 201",201,One list row,D0-201,D0-201,Granite(Building Stone),Garnet Biotite Gneiss,Anavoor,Sasthampara,1
+KQF-230-1,KQF-230,Thiruvananthapuram,"106, 105",106,One list row,D0-106,D0-106,Granite(Building Stone),Charnockite,Anavoor,Sasthampara,1
+KQF-230-2,KQF-230,Thiruvananthapuram,"106, 105",105,One list row,D0-105,D0-105,Granite(Building Stone),Garnet Biotite Gneiss,Anavoor,Kottakkal,1
+KQF-231-1,KQF-231,Thiruvananthapuram,115,115,One list row,D0-115,D0-115,Granite(Building Stone),Garnet Biotite Gneiss,Kunnathukal,Panchakuzhi,1
+KQF-232-1,KQF-232,Thiruvananthapuram,"116, 117",116,One list row,D0-116,D0-116,Granite(Building Stone),Garnet Biotite Gneiss,Kunnathukal,Panchakuzhi,1
+KQF-232-2,KQF-232,Thiruvananthapuram,"116, 117",117,One list row,D0-117,D0-117,Granite(Building Stone),Garnet Biotite Gneiss,Kunnathukal,Panchakuzhi,1
+KQF-233-1,KQF-233,Thiruvananthapuram,Unknown (85),,Review cell,,,,,,,
+KQF-234-1,KQF-234,Thiruvananthapuram,"Unknown (84, 88, 90, 87)",,Review cell,,,,,,,
+KQF-235-1,KQF-235,Thiruvananthapuram,Unknown 86,,Review cell,,,,,,,
+KQF-236-1,KQF-236,Kollam,588,588,One list row,D1-588,D1-588,Granite(Building Stone),,Poruvazhi,Anavattu Paramala,1
+KQF-237-1,KQF-237,Kollam,"425, 426, 427, 589",425,One list row,D1-425,D1-425,Granite(Building Stone),Charnockite,Kunnathur,Manampuzha,1
+KQF-237-2,KQF-237,Kollam,"425, 426, 427, 589",426,One list row,D1-426,D1-426,Granite(Building Stone),Charnockite,Kunnathur,Kunnathur,1
+KQF-237-3,KQF-237,Kollam,"425, 426, 427, 589",427,One list row,D1-427,D1-427,Granite(Building Stone),Charnockite,Kunnathur,Kunnathur,1
+KQF-237-4,KQF-237,Kollam,"425, 426, 427, 589",589,One list row,D1-589,D1-589,Granite(Building Stone),,Kunnathur,Ezhamale,1
+KQF-238-1,KQF-238,Kollam,No Code,,No numeric code,,,,,,,
+KQF-239-1,KQF-239,Kollam,No Code,,No numeric code,,,,,,,
+KQF-240-1,KQF-240,Kollam,No Code,,No numeric code,,,,,,,
+KQF-241-1,KQF-241,Kollam,745,745,One list row,D1-745,D1-745,Ordinary Sand,,Kalluvathukkal,Kattupuram,1
+KQF-242-1,KQF-242,Kollam,744,744,One list row,D1-744,D1-744,Granite(Building Stone),Garnet Biotite Gneiss,Kalluvathukkal,Kattupuram,1
+KQF-243-1,KQF-243,Kollam,746,746,One list row,D1-746,D1-746,Ordinary Sand,,Kalluvathukkal,Kattupuram,1
+KQF-244-1,KQF-244,Kollam,748,748,One list row,D1-748,D1-748,Granite(Building Stone),Garnet Biotite Gneiss,Kalluvathukkal,Kattupuram,1
+KQF-245-1,KQF-245,Kollam,No Code,,No numeric code,,,,,,,
+KQF-246-1,KQF-246,Kollam,750,750,One list row,D1-750,D1-750,Granite(Building Stone),Garnet Biotite Gneiss,Kalluvathukkal,Kattupuram,1
+KQF-247-1,KQF-247,Kollam,761,761,One list row,D1-761,D1-761,Granite(Building Stone),Garnet Biotite Gneiss,Meenad,Seematti Jn,1
+KQF-248-1,KQF-248,Kollam,271,271,One list row,D1-271,D1-271,Granite(Building Stone),Garnet Biotite Gneiss,Kalayapuram,Anthamon,1
+KQF-249-1,KQF-249,Kollam,258,258,One list row,D1-258,D1-258,Granite(Building Stone),Garnet Biotite Gneiss,Mylam,Thettikkuzhi,1
+KQF-250-1,KQF-250,Kollam,505,505,One list row,D1-505,D1-505,Granite(Building Stone),,Kulakkada,Mailamkulam,1
+KQF-251-1,KQF-251,Kollam,"494, 495, 496",494,One list row,D1-494,D1-494,Granite(Building Stone),,Mavadi,Pathala,1
+KQF-251-2,KQF-251,Kollam,"494, 495, 496",495,One list row,D1-495,D1-495,Granite(Building Stone),,Mavadi,Plamala,1
+KQF-251-3,KQF-251,Kollam,"494, 495, 496",496,One list row,D1-496,D1-496,Granite(Building Stone),,Mavadi,Pathala,1
+KQF-252-1,KQF-252,Kollam,No code,,No numeric code,,,,,,,
+KQF-253-1,KQF-253,Kollam,No code,,No numeric code,,,,,,,
+KQF-254-1,KQF-254,Kollam,259,259,One list row,D1-259,D1-259,Granite(Building Stone),Garnet Biotite Gneiss,Mylam,Kayarazhichan para,1
+KQF-255-1,KQF-255,Kollam,"497,498,499,500,50 1,502",,Review cell,,,,,,,
+KQF-256-1,KQF-256,Kollam,"257,261,No code",,Review cell,,,,,,,
+KQF-257-1,KQF-257,Kollam,No code,,No numeric code,,,,,,,
+KQF-258-1,KQF-258,Kollam,No code,,No numeric code,,,,,,,
+KQF-259-1,KQF-259,Kollam,260,260,One list row,D1-260,D1-260,Granite(Building Stone),Garnet Biotite Gneiss,Mylam,Thettikkuzhi,1
+KQF-260-1,KQF-260,Kollam,503 504,,Review cell,,,,,,,
+KQF-261-1,KQF-261,Kollam,41,41,One list row,D1-41,D1-41,Granite(Building Stone),Garnet Biotite Gneiss,Kulakkada,Poovathoor West,1
+KQF-262-1,KQF-262,Kollam,"7, 8, 9",7,One list row,D1-7,D1-7,Granite(Building Stone),Charnockite,Puthur,Pongumpara,1
+KQF-262-2,KQF-262,Kollam,"7, 8, 9",8,One list row,D1-8,D1-8,Granite(Building Stone),Charnockite,Puthur,Pongumpara,1
+KQF-262-3,KQF-262,Kollam,"7, 8, 9",9,One list row,D1-9,D1-9,Granite(Building Stone),Charnockite,Puthur,Pongumpara,1
+KQF-263-1,KQF-263,Kollam,No code,,No numeric code,,,,,,,
+KQF-264-1,KQF-264,Kollam,"492, 493",492,One list row,D1-492,D1-492,Granite(Building Stone),,Puthur,Vendar,1
+KQF-264-2,KQF-264,Kollam,"492, 493",493,One list row,D1-493,D1-493,Granite(Building Stone),,Puthur,Kottathala,1
+KQF-265-1,KQF-265,Kollam,No code,,No numeric code,,,,,,,
+KQF-266-1,KQF-266,Kollam,No code,,No numeric code,,,,,,,
+KQF-267-1,KQF-267,Kollam,"301, 303, 305",301,One list row,D1-301,D1-301,Granite(Building Stone),Garnet Biotite Gneiss,Kulakkada,Plamala,1
+KQF-267-2,KQF-267,Kollam,"301, 303, 305",303,One list row,D1-303,D1-303,Granite(Building Stone),Garnet Biotite Gneiss,Kulakkada,Plamala,1
+KQF-267-3,KQF-267,Kollam,"301, 303, 305",305,One list row,D1-305,D1-305,Granite(Building Stone),Garnet Biotite Gneiss,Kulakkada,Plamala,1
+KQF-268-1,KQF-268,Kollam,262,262,One list row,D1-262,D1-262,Granite(Building Stone),Garnet Biotite Gneiss,Mylam,Kura,1
+KQF-269-1,KQF-269,Kollam,No code,,No numeric code,,,,,,,
+KQF-270-1,KQF-270,Kollam,6,6,One list row,D1-6,D1-6,Granite(Building Stone),Charnockite,Puthur,Muzhikkode,1
+KQF-271-1,KQF-271,Kollam,No code,,No numeric code,,,,,,,
+KQF-272-1,KQF-272,Kollam,No code,,No numeric code,,,,,,,
+KQF-273-1,KQF-273,Kollam,No code,,No numeric code,,,,,,,
+KQF-274-1,KQF-274,Kollam,No code,,No numeric code,,,,,,,
+KQF-275-1,KQF-275,Kollam,491,491,One list row,D1-491,D1-491,Granite(Building Stone),,Neduvathur,Vallam,1
+KQF-276-1,KQF-276,Kollam,No code,,No numeric code,,,,,,,
+KQF-277-1,KQF-277,Kollam,No code,,No numeric code,,,,,,,
+KQF-278-1,KQF-278,Kollam,4,4,One list row,D1-4,D1-4,Granite(Building Stone),Charnockite,Neduvathur,Vallom,1
+KQF-279-1,KQF-279,Kollam,No code,,No numeric code,,,,,,,
+KQF-280-1,KQF-280,Kollam,No code,,No numeric code,,,,,,,
+KQF-281-1,KQF-281,Kollam,No code,,No numeric code,,,,,,,
+KQF-282-1,KQF-282,Kollam,489 490 488,,Review cell,,,,,,,
+KQF-283-1,KQF-283,Kollam,No code,,No numeric code,,,,,,,
+KQF-284-1,KQF-284,Kollam,No code,,No numeric code,,,,,,,
+KQF-285-1,KQF-285,Kollam,251,251,One list row,D1-251,D1-251,Granite(Building Stone),Garnet Biotite Gneiss,Pavithreswaram,Kaithakodu,1
+KQF-286-1,KQF-286,Kollam,252,252,One list row,D1-252,D1-252,Granite(Building Stone),Garnet Biotite Gneiss,Pavithreswaram,Kaithakkodu,1
+KQF-287-1,KQF-287,Kollam,2,2,One list row,D1-2,D1-2,Granite(Building Stone),Charnockite,Neduvathur,Vallom,1
+KQF-288-1,KQF-288,Kollam,No code,,No numeric code,,,,,,,
+KQF-289-1,KQF-289,Kollam,No code,,No numeric code,,,,,,,
+KQF-290-1,KQF-290,Kollam,115,115,One list row,D1-115,D1-115,Granite(Building Stone),Charnockite,Neduvathur,Anakottoor,1
+KQF-291-1,KQF-291,Kollam,256,256,One list row,D1-256,D1-256,Granite(Building Stone),Garnet Biotite Gneiss,Pavithreswaram,Kaithakkodu,1
+KQF-292-1,KQF-292,Kollam,"94,95,96,97",94,One list row,D1-94,D1-94,Granite(Building Stone),Garnet Biotite Gneiss,Neduvathur,Anayam,1
+KQF-292-2,KQF-292,Kollam,"94,95,96,97",95,One list row,D1-95,D1-95,Granite(Building Stone),Garnet Biotite Gneiss,Neduvathur,Anayam,1
+KQF-292-3,KQF-292,Kollam,"94,95,96,97",96,One list row,D1-96,D1-96,Granite(Building Stone),Garnet Biotite Gneiss,Neduvathur,Anayathumala,1
+KQF-292-4,KQF-292,Kollam,"94,95,96,97",97,One list row,D1-97,D1-97,Granite(Building Stone),Garnet Biotite Gneiss,Neduvathur,Vemmannoor,1
+KQF-293-1,KQF-293,Kollam,No code,,No numeric code,,,,,,,
+KQF-294-1,KQF-294,Kollam,"98, 99",98,One list row,D1-98,D1-98,Granite(Building Stone),Garnet Biotite Gneiss,Ehukone,Irumpanangad,1
+KQF-294-2,KQF-294,Kollam,"98, 99",99,One list row,D1-99,D1-99,Granite(Building Stone),Garnet Biotite Gneiss,Ehukone,Irumpanangad,1
+KQF-295-1,KQF-295,Kollam,"100, 101",100,One list row,D1-100,D1-100,Granite(Building Stone),Charnockite,Ehukone,Irumpanangad,1
+KQF-295-2,KQF-295,Kollam,"100, 101",101,One list row,D1-101,D1-101,Granite(Building Stone),Garnet Biotite Gneiss,Ehukone,Irumpanankode,1
+KQF-296-1,KQF-296,Kollam,102,102,One list row,D1-102,D1-102,Granite(Building Stone),Garnet Biotite Gneiss,Ehukone,Ehukone,1
+KQF-297-1,KQF-297,Kollam,89,89,One list row,D1-89,D1-89,Granite(Building Stone),Garnet Biotite Gneiss,Kottarakkara,Ambalapuram,1
+KQF-298-1,KQF-298,Kollam,"104, 105",104,One list row,D1-104,D1-104,Granite(Building Stone),Garnet Biotite Gneiss,Ehukone,Idakkidom North,1
+KQF-298-2,KQF-298,Kollam,"104, 105",105,One list row,D1-105,D1-105,Granite(Building Stone),Garnet Biotite Gneiss,Ehukone,Idakkidom North,1
+KQF-299-1,KQF-299,Kollam,No code,,No numeric code,,,,,,,
+KQF-300-1,KQF-300,Kollam,88,88,One list row,D1-88,D1-88,Granite(Building Stone),Garnet Biotite Gneiss,Odanavattom,Ambalapuram,1
+KQF-301-1,KQF-301,Kollam,"103, 106",103,One list row,D1-103,D1-103,Granite(Building Stone),Garnet Biotite Gneiss,Kareepra,Idakkidom,1
+KQF-301-2,KQF-301,Kollam,"103, 106",106,One list row,D1-106,D1-106,Granite(Building Stone),Garnet Biotite Gneiss,Kareepra,Idakkidom,1
+KQF-302-1,KQF-302,Kollam,"109, 110",109,One list row,D1-109,D1-109,Granite(Building Stone),Garnet Biotite Gneiss,Kareepra,Idakkidom,1
+KQF-302-2,KQF-302,Kollam,"109, 110",110,One list row,D1-110,D1-110,Granite(Building Stone),Garnet Biotite Gneiss,Kareepra,Idakkidom,1
+KQF-303-1,KQF-303,Kollam,No code,,No numeric code,,,,,,,
+KQF-304-1,KQF-304,Kollam,"10, 11, 12, 13, 14, 15, 16, 20",10,One list row,D1-10,D1-10,Granite(Building Stone),Garnet Biotite Gneiss,Odanavattom,Muttara,1
+KQF-304-2,KQF-304,Kollam,"10, 11, 12, 13, 14, 15, 16, 20",11,Code absent,,,,,,,
+KQF-304-3,KQF-304,Kollam,"10, 11, 12, 13, 14, 15, 16, 20",12,One list row,D1-12,D1-12,Granite(Building Stone),Garnet Biotite Gneiss,Odanavattom,Muttara,1
+KQF-304-4,KQF-304,Kollam,"10, 11, 12, 13, 14, 15, 16, 20",13,One list row,D1-13,D1-13,Granite(Building Stone),Garnet Biotite Gneiss,Odanavattom,Muttara,1
+KQF-304-5,KQF-304,Kollam,"10, 11, 12, 13, 14, 15, 16, 20",14,One list row,D1-14,D1-14,Granite(Building Stone),Charnockite,Odanavattom,Muttara,1
+KQF-304-6,KQF-304,Kollam,"10, 11, 12, 13, 14, 15, 16, 20",15,One list row,D1-15,D1-15,Granite(Building Stone),Garnet Biotite Gneiss,Odanavattom,Muttara,1
+KQF-304-7,KQF-304,Kollam,"10, 11, 12, 13, 14, 15, 16, 20",16,One list row,D1-16,D1-16,Granite(Building Stone),Garnet Biotite Gneiss,Odanavattom,Muttara,1
+KQF-304-8,KQF-304,Kollam,"10, 11, 12, 13, 14, 15, 16, 20",20,One list row,D1-20,D1-20,Granite(Building Stone),Garnet Biotite Gneiss,Veliyam,Kudavattoor,2
+KQF-305-1,KQF-305,Kollam,177,177,One list row,D1-177,D1-177,Granite(Building Stone),Garnet Biotite Gneiss,Chadayamangalam,Kooriyode,2
+KQF-306-1,KQF-306,Kollam,113,113,One list row,D1-113,D1-113,Granite(Building Stone),Garnet Biotite Gneiss,Kareepra,Plakkode,1
+KQF-307-1,KQF-307,Kollam,114,114,One list row,D1-114,D1-114,Granite(Building Stone),Charnockite,Kareepra,Plakkode,1
+KQF-308-1,KQF-308,Kollam,118,118,One list row,D1-118,D1-118,Granite(Building Stone),Garnet Biotite Gneiss,Ummannur,Kannamkulam,1
+KQF-309-1,KQF-309,Kollam,"91, 92",91,One list row,D1-91,D1-91,Granite(Building Stone),Garnet Biotite Gneiss,Ummannur,Vilangara,1
+KQF-309-2,KQF-309,Kollam,"91, 92",92,One list row,D1-92,D1-92,Granite(Building Stone),Garnet Biotite Gneiss,Ummannur,Vilangara,1
+KQF-310-1,KQF-310,Kollam,121 122,,Review cell,,,,,,,
+KQF-311-1,KQF-311,Kollam,120,120,One list row,D1-120,D1-120,Granite(Building Stone),Garnet Biotite Gneiss,Ummannur,Chepra,1
+KQF-312-1,KQF-312,Kollam,No code,,No numeric code,,,,,,,
+KQF-313-1,KQF-313,Kollam,133,133,One list row,D1-133,D1-133,Granite(Building Stone),Garnet Biotite Gneiss,Valakam,Ummannur,1
+KQF-314-1,KQF-314,Kollam,"35, 36, 37",35,One list row,D1-35,D1-35,Granite(Building Stone),Garnet Biotite Gneiss,Veliyam,Kudavattoor,2
+KQF-314-2,KQF-314,Kollam,"35, 36, 37",36,One list row,D1-36,D1-36,Granite(Building Stone),Garnet Biotite Gneiss,Veliyam,Kudavattoor,2
+KQF-314-3,KQF-314,Kollam,"35, 36, 37",37,One list row,D1-37,D1-37,Granite(Building Stone),Garnet Biotite Gneiss,Veliyam,Kudavattoor,2
+KQF-315-1,KQF-315,Kollam,No code,,No numeric code,,,,,,,
+KQF-316-1,KQF-316,Kollam,132,132,One list row,D1-132,D1-132,Granite(Building Stone),Garnet Biotite Gneiss,Valakam,Andoor,1
+KQF-317-1,KQF-317,Kollam,"47, 48, 49 ,50, 51, 53, 56, 57, 58, 59, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 45, 46, 52, 54, 55",47,One list row,D1-47,D1-47,Granite(Building Stone),Charnockite,Veliyam,Mollanpara,1
+KQF-317-2,KQF-317,Kollam,"47, 48, 49 ,50, 51, 53, 56, 57, 58, 59, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 45, 46, 52, 54, 55",48,One list row,D1-48,D1-48,Granite(Building Stone),Charnockite,Veliyam,Mullanpara,1
+KQF-317-3,KQF-317,Kollam,"47, 48, 49 ,50, 51, 53, 56, 57, 58, 59, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 45, 46, 52, 54, 55",49,One list row,D1-49,D1-49,Granite(Building Stone),Charnockite,Veliyam,Ulakode,1
+KQF-317-4,KQF-317,Kollam,"47, 48, 49 ,50, 51, 53, 56, 57, 58, 59, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 45, 46, 52, 54, 55",50,One list row,D1-50,D1-50,Granite(Building Stone),Charnockite,Veliyam,Ulakode,1
+KQF-317-5,KQF-317,Kollam,"47, 48, 49 ,50, 51, 53, 56, 57, 58, 59, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 45, 46, 52, 54, 55",51,One list row,D1-51,D1-51,Granite(Building Stone),Garnet Biotite Gneiss,Veliyam,Ulakode,1
+KQF-317-6,KQF-317,Kollam,"47, 48, 49 ,50, 51, 53, 56, 57, 58, 59, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 45, 46, 52, 54, 55",53,One list row,D1-53,D1-53,Granite(Building Stone),Charnockite,Veliyam,Ulakode,1
+KQF-317-7,KQF-317,Kollam,"47, 48, 49 ,50, 51, 53, 56, 57, 58, 59, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 45, 46, 52, 54, 55",56,One list row,D1-56,D1-56,Granite(Building Stone),Charnockite,Veliyam,Ulakode,1
+KQF-317-8,KQF-317,Kollam,"47, 48, 49 ,50, 51, 53, 56, 57, 58, 59, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 45, 46, 52, 54, 55",57,One list row,D1-57,D1-57,Granite(Building Stone),Charnockite,Kareepra,Elamkode,1
+KQF-317-9,KQF-317,Kollam,"47, 48, 49 ,50, 51, 53, 56, 57, 58, 59, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 45, 46, 52, 54, 55",58,One list row,D1-58,D1-58,Granite(Building Stone),Charnockite,Kareepra,Ulakode,1
+KQF-317-10,KQF-317,Kollam,"47, 48, 49 ,50, 51, 53, 56, 57, 58, 59, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 45, 46, 52, 54, 55",59,One list row,D1-59,D1-59,Granite(Building Stone),Charnockite,Kareepra,Elamkode,1
+KQF-317-11,KQF-317,Kollam,"47, 48, 49 ,50, 51, 53, 56, 57, 58, 59, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 45, 46, 52, 54, 55",17,One list row,D1-17,D1-17,Granite(Building Stone),Garnet Biotite Gneiss,Veliyam,Kudavattoor,1
+KQF-317-12,KQF-317,Kollam,"47, 48, 49 ,50, 51, 53, 56, 57, 58, 59, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 45, 46, 52, 54, 55",18,One list row,D1-18,D1-18,Granite(Building Stone),Garnet Biotite Gneiss,Veliyam,Kudavattoor,1
+KQF-317-13,KQF-317,Kollam,"47, 48, 49 ,50, 51, 53, 56, 57, 58, 59, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 45, 46, 52, 54, 55",19,One list row,D1-19,D1-19,Granite(Building Stone),Garnet Biotite Gneiss,Veliyam,Kudavattoor,1
+KQF-317-14,KQF-317,Kollam,"47, 48, 49 ,50, 51, 53, 56, 57, 58, 59, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 45, 46, 52, 54, 55",20,One list row,D1-20,D1-20,Granite(Building Stone),Garnet Biotite Gneiss,Veliyam,Kudavattoor,2
+KQF-317-15,KQF-317,Kollam,"47, 48, 49 ,50, 51, 53, 56, 57, 58, 59, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 45, 46, 52, 54, 55",21,One list row,D1-21,D1-21,Granite(Building Stone),Garnet Biotite Gneiss,Veliyam,Kudavattoor,1
+KQF-317-16,KQF-317,Kollam,"47, 48, 49 ,50, 51, 53, 56, 57, 58, 59, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 45, 46, 52, 54, 55",22,One list row,D1-22,D1-22,Granite(Building Stone),Garnet Biotite Gneiss,Veliyam,Kudavattoor,1
+KQF-317-17,KQF-317,Kollam,"47, 48, 49 ,50, 51, 53, 56, 57, 58, 59, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 45, 46, 52, 54, 55",23,One list row,D1-23,D1-23,Granite(Building Stone),Garnet Biotite Gneiss,Veliyam,Kudavattoor,1
+KQF-317-18,KQF-317,Kollam,"47, 48, 49 ,50, 51, 53, 56, 57, 58, 59, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 45, 46, 52, 54, 55",24,One list row,D1-24,D1-24,Granite(Building Stone),Garnet Biotite Gneiss,Veliyam,Kudavattoor,1
+KQF-317-19,KQF-317,Kollam,"47, 48, 49 ,50, 51, 53, 56, 57, 58, 59, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 45, 46, 52, 54, 55",25,One list row,D1-25,D1-25,Granite(Building Stone),Charnockite,Veliyam,Kudavattoor,1
+KQF-317-20,KQF-317,Kollam,"47, 48, 49 ,50, 51, 53, 56, 57, 58, 59, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 45, 46, 52, 54, 55",26,One list row,D1-26,D1-26,Granite(Building Stone),Charnockite,Veliyam,Kudavattoor,1
+KQF-317-21,KQF-317,Kollam,"47, 48, 49 ,50, 51, 53, 56, 57, 58, 59, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 45, 46, 52, 54, 55",27,One list row,D1-27,D1-27,Granite(Building Stone),Charnockite,Veliyam,Kudavattoor,1
+KQF-317-22,KQF-317,Kollam,"47, 48, 49 ,50, 51, 53, 56, 57, 58, 59, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 45, 46, 52, 54, 55",28,One list row,D1-28,D1-28,Granite(Building Stone),Garnet Biotite Gneiss,Veliyam,Kudavattoor,1
+KQF-317-23,KQF-317,Kollam,"47, 48, 49 ,50, 51, 53, 56, 57, 58, 59, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 45, 46, 52, 54, 55",29,One list row,D1-29,D1-29,Granite(Building Stone),Garnet Biotite Gneiss,Veliyam,Kudavattoor,1
+KQF-317-24,KQF-317,Kollam,"47, 48, 49 ,50, 51, 53, 56, 57, 58, 59, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 45, 46, 52, 54, 55",30,One list row,D1-30,D1-30,Granite(Building Stone),Garnet Biotite Gneiss,Veliyam,Kudavattor,1
+KQF-317-25,KQF-317,Kollam,"47, 48, 49 ,50, 51, 53, 56, 57, 58, 59, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 45, 46, 52, 54, 55",31,One list row,D1-31,D1-31,Granite(Building Stone),Charnockite,Veliyam,Kudavattoor,1
+KQF-317-26,KQF-317,Kollam,"47, 48, 49 ,50, 51, 53, 56, 57, 58, 59, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 45, 46, 52, 54, 55",32,One list row,D1-32,D1-32,Granite(Building Stone),Charnockite,Veliyam,Kudavattoor,1
+KQF-317-27,KQF-317,Kollam,"47, 48, 49 ,50, 51, 53, 56, 57, 58, 59, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 45, 46, 52, 54, 55",33,One list row,D1-33,D1-33,Granite(Building Stone),Charnockite,Veliyam,Kudavattoor,1
+KQF-317-28,KQF-317,Kollam,"47, 48, 49 ,50, 51, 53, 56, 57, 58, 59, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 45, 46, 52, 54, 55",34,One list row,D1-34,D1-34,Granite(Building Stone),Charnockite,Veliyam,Kudavattoor,1
+KQF-317-29,KQF-317,Kollam,"47, 48, 49 ,50, 51, 53, 56, 57, 58, 59, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 45, 46, 52, 54, 55",35,One list row,D1-35,D1-35,Granite(Building Stone),Garnet Biotite Gneiss,Veliyam,Kudavattoor,2
+KQF-317-30,KQF-317,Kollam,"47, 48, 49 ,50, 51, 53, 56, 57, 58, 59, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 45, 46, 52, 54, 55",36,One list row,D1-36,D1-36,Granite(Building Stone),Garnet Biotite Gneiss,Veliyam,Kudavattoor,2
+KQF-317-31,KQF-317,Kollam,"47, 48, 49 ,50, 51, 53, 56, 57, 58, 59, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 45, 46, 52, 54, 55",37,One list row,D1-37,D1-37,Granite(Building Stone),Garnet Biotite Gneiss,Veliyam,Kudavattoor,2
+KQF-317-32,KQF-317,Kollam,"47, 48, 49 ,50, 51, 53, 56, 57, 58, 59, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 45, 46, 52, 54, 55",38,One list row,D1-38,D1-38,Granite(Building Stone),Garnet Biotite Gneiss,Veliyam,Kudavattoor,1
+KQF-317-33,KQF-317,Kollam,"47, 48, 49 ,50, 51, 53, 56, 57, 58, 59, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 45, 46, 52, 54, 55",39,One list row,D1-39,D1-39,Granite(Building Stone),Garnet Biotite Gneiss,Veliyam,Kudavattoor,1
+KQF-317-34,KQF-317,Kollam,"47, 48, 49 ,50, 51, 53, 56, 57, 58, 59, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 45, 46, 52, 54, 55",40,One list row,D1-40,D1-40,Granite(Building Stone),Garnet Biotite Gneiss,Veliyam,Kudavattoor,1
+KQF-317-35,KQF-317,Kollam,"47, 48, 49 ,50, 51, 53, 56, 57, 58, 59, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 45, 46, 52, 54, 55",45,One list row,D1-45,D1-45,Granite(Building Stone),Garnet Biotite Gneiss,Veliyam,Mullapara,1
+KQF-317-36,KQF-317,Kollam,"47, 48, 49 ,50, 51, 53, 56, 57, 58, 59, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 45, 46, 52, 54, 55",46,One list row,D1-46,D1-46,Granite(Building Stone),Garnet Biotite Gneiss,Veliyam,Mullanpara,1
+KQF-317-37,KQF-317,Kollam,"47, 48, 49 ,50, 51, 53, 56, 57, 58, 59, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 45, 46, 52, 54, 55",52,One list row,D1-52,D1-52,Granite(Building Stone),Charnockite,Veliyam,Mullanpara,1
+KQF-317-38,KQF-317,Kollam,"47, 48, 49 ,50, 51, 53, 56, 57, 58, 59, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 45, 46, 52, 54, 55",54,One list row,D1-54,D1-54,Granite(Building Stone),Garnet Biotite Gneiss,Veliyam,Singaporemala,1
+KQF-317-39,KQF-317,Kollam,"47, 48, 49 ,50, 51, 53, 56, 57, 58, 59, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 45, 46, 52, 54, 55",55,One list row,D1-55,D1-55,Granite(Building Stone),Garnet Biotite Gneiss,Veliyam,Singaporemala,1
+KQF-318-1,KQF-318,Kollam,"60, 61, 62",60,One list row,D1-60,D1-60,Granite(Building Stone),Garnet Biotite Gneiss,Veliyam,Veliyam Padinjattumkar a,1
+KQF-318-2,KQF-318,Kollam,"60, 61, 62",61,One list row,D1-61,D1-61,Granite(Building Stone),Charnockite,Veliyam,Veliyam Padinjattukavu,1
+KQF-318-3,KQF-318,Kollam,"60, 61, 62",62,One list row,D1-62,D1-62,Granite(Building Stone),Garnet Biotite Gneiss,Veliyam,Veliyam Padinjattinkara,1
+KQF-319-1,KQF-319,Kollam,No code,,No numeric code,,,,,,,
+KQF-320-1,KQF-320,Kollam,111,111,One list row,D1-111,D1-111,Granite(Building Stone),Garnet Biotite Gneiss,Kareepra,Madanthakode,1
+KQF-321-1,KQF-321,Kollam,No code,,No numeric code,,,,,,,
+KQF-322-1,KQF-322,Kollam,No code,,No numeric code,,,,,,,
+KQF-323-1,KQF-323,Kollam,"73, 74, 75, 76, 77, 78",73,One list row,D1-73,D1-73,Granite(Building Stone),Charnockite,Veliyam,Thettikkunnu,1
+KQF-323-2,KQF-323,Kollam,"73, 74, 75, 76, 77, 78",74,One list row,D1-74,D1-74,Granite(Building Stone),Charnockite,Veliyam,Thettikkunnu,1
+KQF-323-3,KQF-323,Kollam,"73, 74, 75, 76, 77, 78",75,One list row,D1-75,D1-75,Granite(Building Stone),Charnockite,Veliyam,Thettikkunnu,1
+KQF-323-4,KQF-323,Kollam,"73, 74, 75, 76, 77, 78",76,One list row,D1-76,D1-76,Granite(Building Stone),Charnockite,Veliyam,Thettikkunnu,1
+KQF-323-5,KQF-323,Kollam,"73, 74, 75, 76, 77, 78",77,One list row,D1-77,D1-77,Granite(Building Stone),Charnockite,Veliyam,Thettikkunnu,1
+KQF-323-6,KQF-323,Kollam,"73, 74, 75, 76, 77, 78",78,One list row,D1-78,D1-78,Granite(Building Stone),Charnockite,Veliyam,Thettikkunnu,1
+KQF-324-1,KQF-324,Kollam,Unknown,,No numeric code,,,,,,,
+KQF-325-1,KQF-325,Kollam,"63, 64",63,One list row,D1-63,D1-63,Granite(Building Stone),Garnet Biotite Gneiss,Veliyam,Veliyam West,1
+KQF-325-2,KQF-325,Kollam,"63, 64",64,One list row,D1-64,D1-64,Granite(Building Stone),Garnet Biotite Gneiss,Veliyam,Padinjattumkar a,1
+KQF-326-1,KQF-326,Kollam,No code,,No numeric code,,,,,,,
+KQF-327-1,KQF-327,Kollam,"67, 68",67,One list row,D1-67,D1-67,Granite(Building Stone),Charnockite,Veliyam,Paruthiyara,1
+KQF-327-2,KQF-327,Kollam,"67, 68",68,One list row,D1-68,D1-68,Granite(Building Stone),Charnockite,Veliyam,Paruthiyara,1
+KQF-328-1,KQF-328,Kollam,"136, 135",136,One list row,D1-136,D1-136,Granite(Building Stone),Garnet Biotite Gneiss,Valakam,Thevannoor,1
+KQF-328-2,KQF-328,Kollam,"136, 135",135,One list row,D1-135,D1-135,Granite(Building Stone),Charnockite,Valakam,Thevannoor,1
+KQF-329-1,KQF-329,Kollam,"66, 65",66,One list row,D1-66,D1-66,Granite(Building Stone),Charnockite,Veliyam,Mundukonam,1
+KQF-329-2,KQF-329,Kollam,"66, 65",65,One list row,D1-65,D1-65,Granite(Building Stone),Charnockite,Veliyam,Veliyam Padinjattukara,1
+KQF-330-1,KQF-330,Kollam,No code,,No numeric code,,,,,,,
+KQF-331-1,KQF-331,Kollam,No code,,No numeric code,,,,,,,
+KQF-332-1,KQF-332,Kollam,86,86,One list row,D1-86,D1-86,Granite(Building Stone),Garnet Biotite Gneiss,Veliyam,Veliyam,1
+KQF-333-1,KQF-333,Kollam,"71, 72",71,One list row,D1-71,D1-71,Granite(Building Stone),Charnockite,Pooyappally,Thannimukku,1
+KQF-333-2,KQF-333,Kollam,"71, 72",72,One list row,D1-72,D1-72,Granite(Building Stone),Charnockite,Pooyappally,Thannimukku,1
+KQF-334-1,KQF-334,Kollam,"164, 165,166, 167, 168",164,One list row,D1-164,D1-164,Granite(Building Stone),Garnet Biotite Gneiss,Elamad,Pathirapoyya,1
+KQF-334-2,KQF-334,Kollam,"164, 165,166, 167, 168",165,One list row,D1-165,D1-165,Granite(Building Stone),Charnockite,Elamad,Pathirapoyya,1
+KQF-334-3,KQF-334,Kollam,"164, 165,166, 167, 168",166,One list row,D1-166,D1-166,Granite(Building Stone),Charnockite,Elamad,Pathirapoyya,1
+KQF-334-4,KQF-334,Kollam,"164, 165,166, 167, 168",167,One list row,D1-167,D1-167,Granite(Building Stone),Charnockite,Elamad,Pathirapoyya,1
+KQF-334-5,KQF-334,Kollam,"164, 165,166, 167, 168",168,One list row,D1-168,D1-168,Granite(Building Stone),Charnockite,Elamad,Pathirapoyya,1
+KQF-335-1,KQF-335,Kollam,No code,,No numeric code,,,,,,,
+KQF-336-1,KQF-336,Kollam,No code,,No numeric code,,,,,,,
+KQF-337-1,KQF-337,Kollam,137,137,One list row,D1-137,D1-137,Granite(Building Stone),Charnockite,Valakam,,1
+KQF-338-1,KQF-338,Kollam,"79, 80, 81, 82, 83, 84, 85",79,One list row,D1-79,D1-79,Granite(Building Stone),Garnet Biotite Gneiss,Veliyam,Kayila,1
+KQF-338-2,KQF-338,Kollam,"79, 80, 81, 82, 83, 84, 85",80,One list row,D1-80,D1-80,Granite(Building Stone),Charnockite,Veliyam,Kayila,1
+KQF-338-3,KQF-338,Kollam,"79, 80, 81, 82, 83, 84, 85",81,One list row,D1-81,D1-81,Granite(Building Stone),Garnet Biotite Gneiss,Veliyam,Kayila,1
+KQF-338-4,KQF-338,Kollam,"79, 80, 81, 82, 83, 84, 85",82,One list row,D1-82,D1-82,Granite(Building Stone),Charnockite,Veliyam,Kayila,1
+KQF-338-5,KQF-338,Kollam,"79, 80, 81, 82, 83, 84, 85",83,One list row,D1-83,D1-83,Granite(Building Stone),Charnockite,Veliyam,Kayila,1
+KQF-338-6,KQF-338,Kollam,"79, 80, 81, 82, 83, 84, 85",84,One list row,D1-84,D1-84,Granite(Building Stone),Garnet Biotite Gneiss,Veliyam,Kayila,1
+KQF-338-7,KQF-338,Kollam,"79, 80, 81, 82, 83, 84, 85",85,One list row,D1-85,D1-85,Granite(Building Stone),Garnet Biotite Gneiss,Veliyam,Kayila,1
+KQF-339-1,KQF-339,Kollam,185,185,One list row,D1-185,D1-185,Granite(Building Stone),Garnet Biotite Gneiss,Kottukkal,Manjapara,1
+KQF-340-1,KQF-340,Kollam,783,783,One list row,D1-783,D1-783,Granite(Building Stone),Garnet Biotite Gneiss,Velinallur,Miyanna,1
+KQF-341-1,KQF-341,Kollam,"169, 170, 171",169,One list row,D1-169,D1-169,Granite(Building Stone),Garnet Biotite Gneiss,Velinallur,Kottakkal,1
+KQF-341-2,KQF-341,Kollam,"169, 170, 171",170,One list row,D1-170,D1-170,Granite(Building Stone),Garnet Biotite Gneiss,Velinallur,Kottakkal,1
+KQF-341-3,KQF-341,Kollam,"169, 170, 171",171,One list row,D1-171,D1-171,Granite(Building Stone),Garnet Biotite Gneiss,Velinallur,Kottakkal,1
+KQF-342-1,KQF-342,Kollam,754,754,One list row,D1-754,D1-754,Granite(Building Stone),Garnet Biotite Gneiss,Velinallur,Ottumala,1
+KQF-343-1,KQF-343,Kollam,175,175,One list row,D1-175,D1-175,Granite(Building Stone),Garnet Biotite Gneiss,Velinallur,Cheriya velinellur,1
+KQF-344-1,KQF-344,Kollam,No code,,No numeric code,,,,,,,
+KQF-345-1,KQF-345,Kollam,"172, 173, 174",172,One list row,D1-172,D1-172,Granite(Building Stone),Garnet Biotite Gneiss,Velinallur,Kottakkal,1
+KQF-345-2,KQF-345,Kollam,"172, 173, 174",173,One list row,D1-173,D1-173,Granite(Building Stone),Garnet Biotite Gneiss,Velinallur,Kottakkal,1
+KQF-345-3,KQF-345,Kollam,"172, 173, 174",174,One list row,D1-174,D1-174,Granite(Building Stone),Garnet Biotite Gneiss,Velinallur,Kottakkavila,1
+KQF-346-1,KQF-346,Kollam,No code,,No numeric code,,,,,,,
+KQF-347-1,KQF-347,Kollam,"752, 755, 753",752,One list row,D1-752,D1-752,Granite(Building Stone),Charnockite,Velinallur,Ottumala,1
+KQF-347-2,KQF-347,Kollam,"752, 755, 753",755,One list row,D1-755,D1-755,Granite(Building Stone),Garnet Biotite Gneiss,Velinallur,Ottumala,1
+KQF-347-3,KQF-347,Kollam,"752, 755, 753",753,One list row,D1-753,D1-753,Granite(Building Stone),Garnet Biotite Gneiss,Velinallur,Ottumala,1
+KQF-348-1,KQF-348,Kollam,180,180,One list row,D1-180,D1-180,Granite(Building Stone),Garnet Biotite Gneiss,Chadayamangalam,Akkonam,1
+KQF-349-1,KQF-349,Kollam,"148,149, 150, 140, 141, 142, 143, 144, 145, 146, 147, 762, 151, 152",148,One list row,D1-148,D1-148,Granite(Building Stone),Charnockite,Elamad,Arakkannoor,1
+KQF-349-2,KQF-349,Kollam,"148,149, 150, 140, 141, 142, 143, 144, 145, 146, 147, 762, 151, 152",149,One list row,D1-149,D1-149,Granite(Building Stone),Charnockite,Elamad,Arkkannoor,1
+KQF-349-3,KQF-349,Kollam,"148,149, 150, 140, 141, 142, 143, 144, 145, 146, 147, 762, 151, 152",150,One list row,D1-150,D1-150,Granite(Building Stone),Charnockite,Elamad,Arkkannoor,1
+KQF-349-4,KQF-349,Kollam,"148,149, 150, 140, 141, 142, 143, 144, 145, 146, 147, 762, 151, 152",140,One list row,D1-140,D1-140,Granite(Building Stone),Charnockite,Elamad,Arkannur,1
+KQF-349-5,KQF-349,Kollam,"148,149, 150, 140, 141, 142, 143, 144, 145, 146, 147, 762, 151, 152",141,One list row,D1-141,D1-141,Granite(Building Stone),Charnockite,Elamad,Arkannoor,1
+KQF-349-6,KQF-349,Kollam,"148,149, 150, 140, 141, 142, 143, 144, 145, 146, 147, 762, 151, 152",142,One list row,D1-142,D1-142,Granite(Building Stone),Charnockite,Elamad,Arkannoor,1
+KQF-349-7,KQF-349,Kollam,"148,149, 150, 140, 141, 142, 143, 144, 145, 146, 147, 762, 151, 152",143,One list row,D1-143,D1-143,Granite(Building Stone),Charnockite,Elamad,Arkannoor,1
+KQF-349-8,KQF-349,Kollam,"148,149, 150, 140, 141, 142, 143, 144, 145, 146, 147, 762, 151, 152",144,One list row,D1-144,D1-144,Granite(Building Stone),Charnockite,Elamad,Arkkannoor,1
+KQF-349-9,KQF-349,Kollam,"148,149, 150, 140, 141, 142, 143, 144, 145, 146, 147, 762, 151, 152",145,One list row,D1-145,D1-145,Granite(Building Stone),Charnockite,Elamad,Arkkannoor,1
+KQF-349-10,KQF-349,Kollam,"148,149, 150, 140, 141, 142, 143, 144, 145, 146, 147, 762, 151, 152",146,One list row,D1-146,D1-146,Granite(Building Stone),Charnockite,Elamad,Arkkannor,1
+KQF-349-11,KQF-349,Kollam,"148,149, 150, 140, 141, 142, 143, 144, 145, 146, 147, 762, 151, 152",147,One list row,D1-147,D1-147,Granite(Building Stone),Charnockite,Elamad,Arkkannooor,1
+KQF-349-12,KQF-349,Kollam,"148,149, 150, 140, 141, 142, 143, 144, 145, 146, 147, 762, 151, 152",762,One list row,D1-762,D1-762,Granite(Building Stone),Charnockite,Elamad,Arakannoor,1
+KQF-349-13,KQF-349,Kollam,"148,149, 150, 140, 141, 142, 143, 144, 145, 146, 147, 762, 151, 152",151,One list row,D1-151,D1-151,Granite(Building Stone),Garnet Biotite Gneiss,Elamad,Arkkannoor,1
+KQF-349-14,KQF-349,Kollam,"148,149, 150, 140, 141, 142, 143, 144, 145, 146, 147, 762, 151, 152",152,One list row,D1-152,D1-152,Granite(Building Stone),Garnet Biotite Gneiss,Elamad,Arkkannoor,1
+KQF-350-1,KQF-350,Kollam,181,181,One list row,D1-181,D1-181,Granite(Building Stone),Garnet Biotite Gneiss,Chadayamangalam,Akkonam,1
+KQF-351-1,KQF-351,Kollam,"182, 183",182,One list row,D1-182,D1-182,Granite(Building Stone),Garnet Biotite Gneiss,Chadayamangalam,Akkonam,1
+KQF-351-2,KQF-351,Kollam,"182, 183",183,One list row,D1-183,D1-183,Granite(Building Stone),Garnet Biotite Gneiss,Chadayamangalam,Akkonam,1
+KQF-352-1,KQF-352,Kollam,"154, 155, 156, 157, 158, 159, 160, 161, 162, 163",154,One list row,D1-154,D1-154,Granite(Building Stone),Charnockite,Elamad,,1
+KQF-352-2,KQF-352,Kollam,"154, 155, 156, 157, 158, 159, 160, 161, 162, 163",155,One list row,D1-155,D1-155,Granite(Building Stone),Charnockite,Elamad,,1
+KQF-352-3,KQF-352,Kollam,"154, 155, 156, 157, 158, 159, 160, 161, 162, 163",156,One list row,D1-156,D1-156,Granite(Building Stone),Charnockite,Elamad,Cheriya vilanellur,1
+KQF-352-4,KQF-352,Kollam,"154, 155, 156, 157, 158, 159, 160, 161, 162, 163",157,One list row,D1-157,D1-157,Granite(Building Stone),Charnockite,Elamad,Cheriya vilanellur,1
+KQF-352-5,KQF-352,Kollam,"154, 155, 156, 157, 158, 159, 160, 161, 162, 163",158,One list row,D1-158,D1-158,Granite(Building Stone),Charnockite,Elamad,Cheriya vilanellur,1
+KQF-352-6,KQF-352,Kollam,"154, 155, 156, 157, 158, 159, 160, 161, 162, 163",159,One list row,D1-159,D1-159,Granite(Building Stone),Charnockite,Elamad,Chirayan vilanellur,1
+KQF-352-7,KQF-352,Kollam,"154, 155, 156, 157, 158, 159, 160, 161, 162, 163",160,One list row,D1-160,D1-160,Granite(Building Stone),Charnockite,Elamad,Chirayan vilanellur,1
+KQF-352-8,KQF-352,Kollam,"154, 155, 156, 157, 158, 159, 160, 161, 162, 163",161,One list row,D1-161,D1-161,Granite(Building Stone),Charnockite,Elamad,Cheriya vilanellur,1
+KQF-352-9,KQF-352,Kollam,"154, 155, 156, 157, 158, 159, 160, 161, 162, 163",162,One list row,D1-162,D1-162,Granite(Building Stone),Charnockite,Elamad,Cheriya vilanellur,1
+KQF-352-10,KQF-352,Kollam,"154, 155, 156, 157, 158, 159, 160, 161, 162, 163",163,One list row,D1-163,D1-163,Granite(Building Stone),Charnockite,Elamad,Cheriya velinellur,1
+KQF-353-1,KQF-353,Kollam,"189, 190, 191",189,One list row,D1-189,D1-189,Granite(Building Stone),Charnockite,Ittiva,Vayyanam,1
+KQF-353-2,KQF-353,Kollam,"189, 190, 191",190,One list row,D1-190,D1-190,Granite(Building Stone),Charnockite,Ittiva,Vayyanam,1
+KQF-353-3,KQF-353,Kollam,"189, 190, 191",191,One list row,D1-191,D1-191,Granite(Building Stone),Charnockite,Ittiva,Vayanam,1
+KQF-354-1,KQF-354,Kollam,194,194,One list row,D1-194,D1-194,Granite(Building Stone),Charnockite,Ittiva,Kalyanimukku,1
+KQF-355-1,KQF-355,Kollam,"187, 188, 192, 193, 195, 196",187,One list row,D1-187,D1-187,Granite(Building Stone),Garnet Biotite Gneiss,Ittiva,Vayyanam,1
+KQF-355-2,KQF-355,Kollam,"187, 188, 192, 193, 195, 196",188,One list row,D1-188,D1-188,Granite(Building Stone),Charnockite,Ittiva,Vayyanam,1
+KQF-355-3,KQF-355,Kollam,"187, 188, 192, 193, 195, 196",192,One list row,D1-192,D1-192,Granite(Building Stone),Charnockite,Ittiva,Vayanam,1
+KQF-355-4,KQF-355,Kollam,"187, 188, 192, 193, 195, 196",193,One list row,D1-193,D1-193,Granite(Building Stone),Charnockite,Ittiva,Vayanam,1
+KQF-355-5,KQF-355,Kollam,"187, 188, 192, 193, 195, 196",195,One list row,D1-195,D1-195,Granite(Building Stone),Charnockite,Ittiva,Kalyanimukku,1
+KQF-355-6,KQF-355,Kollam,"187, 188, 192, 193, 195, 196",196,Code absent,,,,,,,
+KQF-356-1,KQF-356,Kollam,179,179,One list row,D1-179,D1-179,Granite(Building Stone),Garnet Biotite Gneiss,Chadayamangalam,Kuriyod,1
+KQF-357-1,KQF-357,Kollam,"178, 177",178,One list row,D1-178,D1-178,Granite(Building Stone),Garnet Biotite Gneiss,Chadayamangalam,Kuriyod,1
+KQF-357-2,KQF-357,Kollam,"178, 177",177,One list row,D1-177,D1-177,Granite(Building Stone),Garnet Biotite Gneiss,Chadayamangalam,Kooriyode,2
+KQF-358-1,KQF-358,Kollam,No code,,No numeric code,,,,,,,
+KQF-359-1,KQF-359,Kollam,200,200,One list row,D1-200,D1-200,Granite(Building Stone),Garnet Biotite Gneiss,Kadakkal,Alatharamala,1
+KQF-360-1,KQF-360,Kollam,198,198,One list row,D1-198,D1-198,Granite(Building Stone),Garnet Biotite Gneiss,Kadakkal,Ettukadavu,1
+KQF-361-1,KQF-361,Kollam,"199, 197",199,One list row,D1-199,D1-199,Granite(Building Stone),Garnet Biotite Gneiss,Kadakkal,Kadakkal,1
+KQF-361-2,KQF-361,Kollam,"199, 197",197,One list row,D1-197,D1-197,Granite(Building Stone),Garnet Biotite Gneiss,Kadakkal,Kadakkal,1
+KQF-362-1,KQF-362,Kollam,224,224,One list row,D1-224,D1-224,Granite(Building Stone),Garnet Biotite Gneiss,Kadakkal,Govindhamang alam,1
+KQF-363-1,KQF-363,Kollam,No code,,No numeric code,,,,,,,
+KQF-364-1,KQF-364,Kollam,"211,212, 213, 214, 215,216",211,One list row,D1-211,D1-211,Granite(Building Stone),Garnet Biotite Gneiss,Kummil,Kondodi,1
+KQF-364-2,KQF-364,Kollam,"211,212, 213, 214, 215,216",212,One list row,D1-212,D1-212,Granite(Building Stone),Khondalite,Kummil,,1
+KQF-364-3,KQF-364,Kollam,"211,212, 213, 214, 215,216",213,One list row,D1-213,D1-213,Granite(Building Stone),Garnet Biotite Gneiss,Kummil,Kondodi,1
+KQF-364-4,KQF-364,Kollam,"211,212, 213, 214, 215,216",214,One list row,D1-214,D1-214,Granite(Building Stone),Garnet Biotite Gneiss,Kummil,Kondodi,1
+KQF-364-5,KQF-364,Kollam,"211,212, 213, 214, 215,216",215,One list row,D1-215,D1-215,Granite(Building Stone),Khondalite,Kummil,Kondodi,1
+KQF-364-6,KQF-364,Kollam,"211,212, 213, 214, 215,216",216,One list row,D1-216,D1-216,Granite(Building Stone),Garnet Biotite Gneiss,Kummil,Kondodi,1
+KQF-365-1,KQF-365,Kollam,201,201,One list row,D1-201,D1-201,Granite(Building Stone),Charnockite,Mankode,Karichira,1
+KQF-366-1,KQF-366,Kollam,No code,,No numeric code,,,,,,,
+KQF-367-1,KQF-367,Kollam,209,209,One list row,D1-209,D1-209,Granite(Building Stone),Garnet Biotite Gneiss,Mankode,Mankode,1
+KQF-368-1,KQF-368,Kollam,"217, 218, 219",217,One list row,D1-217,D1-217,Granite(Building Stone),Garnet Biotite Gneiss,Mankode,Kondodi,1
+KQF-368-2,KQF-368,Kollam,"217, 218, 219",218,One list row,D1-218,D1-218,Granite(Building Stone),Garnet Biotite Gneiss,Mankode,Kondodi,1
+KQF-368-3,KQF-368,Kollam,"217, 218, 219",219,One list row,D1-219,D1-219,Granite(Building Stone),Garnet Biotite Gneiss,Mankode,Kondodi,1
+KQF-369-1,KQF-369,Kollam,206,206,One list row,D1-206,D1-206,Granite(Building Stone),Garnet Biotite Gneiss,Mankode,Mankode,1
+KQF-370-1,KQF-370,Kollam,No code,,No numeric code,,,,,,,
+KQF-371-1,KQF-371,Kollam,No code,,No numeric code,,,,,,,
+KQF-372-1,KQF-372,Kollam,No code,,No numeric code,,,,,,,
+KQF-373-1,KQF-373,Kollam,No code,,No numeric code,,,,,,,
+KQF-374-1,KQF-374,Kollam,"203, 204, 207, 208",203,One list row,D1-203,D1-203,Granite(Building Stone),Garnet Biotite Gneiss,Mankode,Karichira,1
+KQF-374-2,KQF-374,Kollam,"203, 204, 207, 208",204,One list row,D1-204,D1-204,Granite(Building Stone),Garnet Biotite Gneiss,Mankode,Karichira,1
+KQF-374-3,KQF-374,Kollam,"203, 204, 207, 208",207,One list row,D1-207,D1-207,Granite(Building Stone),Garnet Biotite Gneiss,Mankode,Nadapara,1
+KQF-374-4,KQF-374,Kollam,"203, 204, 207, 208",208,One list row,D1-208,D1-208,Granite(Building Stone),Garnet Biotite Gneiss,Mankode,Kondodi,1
+KQF-375-1,KQF-375,Kollam,No code,,No numeric code,,,,,,,
+KQF-376-1,KQF-376,Kollam,No code,,No numeric code,,,,,,,
+KQF-377-1,KQF-377,Kollam,202,202,One list row,D1-202,D1-202,Granite(Building Stone),Garnet Biotite Gneiss,Mankode,Karichira,1
+KQF-378-1,KQF-378,Kollam,No code,,No numeric code,,,,,,,
+KQF-379-1,KQF-379,Kollam,No code,,No numeric code,,,,,,,
+KQF-380-1,KQF-380,Kollam,No code,,No numeric code,,,,,,,
+KQF-381-1,KQF-381,Kollam,284,284,One list row,D1-284,D1-284,Granite(Building Stone),Charnockite,Pattazhy,Kattamala,1
+KQF-382-1,KQF-382,Kollam,No code,,No numeric code,,,,,,,
+KQF-383-1,KQF-383,Kollam,280,280,One list row,D1-280,D1-280,Granite(Building Stone),Garnet Biotite Gneiss,Pattazhy,Eruppakuzhi,1
+KQF-384-1,KQF-384,Kollam,"282, 283",282,One list row,D1-282,D1-282,Granite(Building Stone),Garnet Biotite Gneiss,Pattazhy,Kattamala,1
+KQF-384-2,KQF-384,Kollam,"282, 283",283,One list row,D1-283,D1-283,Granite(Building Stone),Garnet Biotite Gneiss,Pattazhy,Kattamala,1
+KQF-385-1,KQF-385,Kollam,No code,,No numeric code,,,,,,,
+KQF-386-1,KQF-386,Kollam,300,300,One list row,D1-300,D1-300,Granite(Building Stone),Charnockitic Gneiss,Mylam,Myladumpara,1
+KQF-387-1,KQF-387,Kollam,"281, 279",281,One list row,D1-281,D1-281,Granite(Building Stone),Charnockite,Pattazhy,Eruppakuzhi,1
+KQF-387-2,KQF-387,Kollam,"281, 279",279,One list row,D1-279,D1-279,Granite(Building Stone),Garnet Biotite Gneiss,Pattazhy,Eruppakuzhi,1
+KQF-388-1,KQF-388,Kollam,278,278,One list row,D1-278,D1-278,Granite(Building Stone),Garnet Biotite Gneiss,Pattazhy,Eruppakuzhi,1
+KQF-389-1,KQF-389,Kollam,370,370,One list row,D1-370,D1-370,Granite(Building Stone),Garnet Biotite Gneiss,Piravanthoor,Makkulam,1
+KQF-390-1,KQF-390,Kollam,No code,,No numeric code,,,,,,,
+KQF-391-1,KQF-391,Kollam,285,285,One list row,D1-285,D1-285,Granite(Building Stone),Garnet Biotite Gneiss,Pidavoor,Panampatta,1
+KQF-392-1,KQF-392,Kollam,338,338,One list row,D1-338,D1-338,Granite(Building Stone),Garnet Biotite Gneiss,Pidavoor,Kumukumcheri,1
+KQF-393-1,KQF-393,Kollam,337,337,One list row,D1-337,D1-337,Granite(Building Stone),Garnet Biotite Gneiss,Pidavoor,Kamukumcheri,1
+KQF-394-1,KQF-394,Kollam,336,336,One list row,D1-336,D1-336,Granite(Building Stone),Garnet Biotite Gneiss,Pidavoor,Kamukumcheri,1
+KQF-395-1,KQF-395,Kollam,263,263,One list row,D1-263,D1-263,Granite(Building Stone),Garnet Biotite Gneiss,Thalavoor,Thalavoor,1
+KQF-396-1,KQF-396,Kollam,264,264,One list row,D1-264,D1-264,Granite(Building Stone),Garnet Biotite Gneiss,Vilakudy,Avaneeswaram,1
+KQF-397-1,KQF-397,Kollam,367,367,One list row,D1-367,D1-367,Granite(Building Stone),Garnet Biotite Gneiss,Edamon,Vellimala,1
+KQF-398-1,KQF-398,Kollam,No code,,No numeric code,,,,,,,
+KQF-399-1,KQF-399,Kollam,366,366,One list row,D1-366,D1-366,Granite(Building Stone),Garnet Biotite Gneiss,Edamon,17 Block,1
+KQF-400-1,KQF-400,Kollam,365,365,One list row,D1-365,D1-365,Granite(Building Stone),Charnockitic Gneiss,Ariyankavu,Karayalam motta,1
+KQF-401-1,KQF-401,Kollam,No code,,No numeric code,,,,,,,
+KQF-402-1,KQF-402,Kollam,"374, 376",374,One list row,D1-374,D1-374,Granite(Building Stone),Garnet Biotite Gneiss,Ayiranelloor,Elavaramkuzhi,1
+KQF-402-2,KQF-402,Kollam,"374, 376",376,One list row,D1-376,D1-376,Granite(Building Stone),Garnet Biotite Gneiss,Ayiranelloor,Elavaramkuzhi,1
+KQF-403-1,KQF-403,Kollam,127,127,One list row,D1-127,D1-127,Granite(Building Stone),Garnet Biotite Gneiss,Arakkal,Punnakkad,1
+KQF-404-1,KQF-404,Kollam,375,375,One list row,D1-375,D1-375,Granite(Building Stone),Garnet Biotite Gneiss,Ayiranelloor,Elavaramkuzhi,1
+KQF-405-1,KQF-405,Kollam,373,373,One list row,D1-373,D1-373,Granite(Building Stone),Garnet Biotite Gneiss,Ayiranelloor,Elavaramkuzhi,1
+KQF-406-1,KQF-406,Kollam,128,128,One list row,D1-128,D1-128,Granite(Building Stone),Garnet Biotite Gneiss,Arakkal,Perumannur,1
+KQF-407-1,KQF-407,Kollam,No code,,No numeric code,,,,,,,
+KQF-408-1,KQF-408,Kollam,126,126,One list row,D1-126,D1-126,Granite(Building Stone),Charnockite,Arakkal,Tadikad,1
+KQF-409-1,KQF-409,Kollam,"129, 130,131",129,One list row,D1-129,D1-129,Granite(Building Stone),Garnet Biotite Gneiss,Arakkal,Perumannur,1
+KQF-409-2,KQF-409,Kollam,"129, 130,131",130,One list row,D1-130,D1-130,Granite(Building Stone),Garnet Biotite Gneiss,Arakkal,Perumannur,1
+KQF-409-3,KQF-409,Kollam,"129, 130,131",131,One list row,D1-131,D1-131,Granite(Building Stone),Garnet Biotite Gneiss,Arakkal,Perumannur,1
+KQF-410-1,KQF-410,Kollam,359,359,One list row,D1-359,D1-359,Granite(Building Stone),Garnet Biotite Gneiss,Channapetta,Anakkulam,1
+KQF-411-1,KQF-411,Pathanamthitta,"55, 56, 495",55,One list row,D2-55,D2-55,Granite(Building Stone),Charnockite,Anikkadu,Neelampara,1
+KQF-411-2,KQF-411,Pathanamthitta,"55, 56, 495",56,One list row,D2-56,D2-56,Granite(Building Stone),Charnockite,Anikkadu,Neelampara,1
+KQF-411-3,KQF-411,Pathanamthitta,"55, 56, 495",495,One list row,D2-495,D2-495,Granite(Building Stone),Charnockite,Anikkadu,,1
+KQF-412-1,KQF-412,Pathanamthitta,"494, Unknown",,Review cell,,,,,,,
+KQF-413-1,KQF-413,Pathanamthitta,Unknown,,No numeric code,,,,,,,
+KQF-414-1,KQF-414,Pathanamthitta,"493, 492, 57, 58, 59, 427, 448, Unknown* 3",,Review cell,,,,,,,
+KQF-415-1,KQF-415,Pathanamthitta,"426,Unkn own",,Review cell,,,,,,,
+KQF-416-1,KQF-416,Pathanamthitta,"52, 51, 447, Unknown* 3",,Review cell,,,,,,,
+KQF-417-1,KQF-417,Pathanamthitta,"54, Unknown",,Review cell,,,,,,,
+KQF-418-1,KQF-418,Pathanamthitta,,,No numeric code,,,,,,,
+KQF-419-1,KQF-419,Pathanamthitta,"40,Unkno wn*2",,Review cell,,,,,,,
+KQF-420-1,KQF-420,Pathanamthitta,,,No numeric code,,,,,,,
+KQF-421-1,KQF-421,Pathanamthitta,"425,424,4 21,496, No code*4",,Review cell,,,,,,,
+KQF-422-1,KQF-422,Pathanamthitta,,,No numeric code,,,,,,,
+KQF-423-1,KQF-423,Pathanamthitta,,,No numeric code,,,,,,,
+KQF-424-1,KQF-424,Pathanamthitta,,,No numeric code,,,,,,,
+KQF-425-1,KQF-425,Pathanamthitta,,,No numeric code,,,,,,,
+KQF-426-1,KQF-426,Pathanamthitta,,,No numeric code,,,,,,,
+KQF-427-1,KQF-427,Pathanamthitta,,,No numeric code,,,,,,,
+KQF-428-1,KQF-428,Pathanamthitta,,,No numeric code,,,,,,,
+KQF-429-1,KQF-429,Pathanamthitta,"497,498",497,One list row,D2-497,D2-497,Granite(Building Stone),Charnockite,Kottangal,,1
+KQF-429-2,KQF-429,Pathanamthitta,"497,498",498,One list row,D2-498,D2-498,Granite(Building Stone),Charnockite,Kottangal,,1
+KQF-430-1,KQF-430,Pathanamthitta,unknown* 2,,Review cell,,,,,,,
+KQF-431-1,KQF-431,Pathanamthitta,"79,Un",,Review cell,,,,,,,
+KQF-432-1,KQF-432,Pathanamthitta,,,No numeric code,,,,,,,
+KQF-433-1,KQF-433,Pathanamthitta,"410,413,4 14,415,41 6,417,418, 357,Un*5",,Review cell,,,,,,,
+KQF-434-1,KQF-434,Pathanamthitta,,,No numeric code,,,,,,,
+KQF-435-1,KQF-435,Pathanamthitta,,,No numeric code,,,,,,,
+KQF-436-1,KQF-436,Pathanamthitta,,,No numeric code,,,,,,,
+KQF-437-1,KQF-437,Pathanamthitta,,,No numeric code,,,,,,,
+KQF-438-1,KQF-438,Pathanamthitta,,,No numeric code,,,,,,,
+KQF-439-1,KQF-439,Pathanamthitta,,,No numeric code,,,,,,,
+KQF-440-1,KQF-440,Pathanamthitta,,,No numeric code,,,,,,,
+KQF-441-1,KQF-441,Pathanamthitta,412,412,One list row,D2-412,D2-412,Granite(Building Stone),Charnockite,Ezhumattoor,Kottankudi,1
+KQF-442-1,KQF-442,Pathanamthitta,"406,403,U nknown",,Review cell,,,,,,,
+KQF-443-1,KQF-443,Pathanamthitta,,,No numeric code,,,,,,,
+KQF-444-1,KQF-444,Pathanamthitta,"411, 439",411,One list row,D2-411,D2-411,Granite(Building Stone),Charnockite,Ezhumattoor,Kottankudi,1
+KQF-444-2,KQF-444,Pathanamthitta,"411, 439",439,One list row,D2-439,D2-439,Granite(Building Stone),Charnockite,Ezhumattoor,,1
+KQF-445-1,KQF-445,Pathanamthitta,Unknown* 4,,Review cell,,,,,,,
+KQF-446-1,KQF-446,Pathanamthitta,"407, 408, 409, 405",407,One list row,D2-407,D2-407,Granite(Building Stone),Charnockite,Ezhumattoor,Eduvinampoikayil,1
+KQF-446-2,KQF-446,Pathanamthitta,"407, 408, 409, 405",408,One list row,D2-408,D2-408,Granite(Building Stone),Charnockite,Ezhumattoor,Eduvinampoikayil,1
+KQF-446-3,KQF-446,Pathanamthitta,"407, 408, 409, 405",409,One list row,D2-409,D2-409,Granite(Building Stone),Charnockite,Ezhumattoor,Vazhakkala,1
+KQF-446-4,KQF-446,Pathanamthitta,"407, 408, 409, 405",405,One list row,D2-405,D2-405,Granite(Building Stone),Charnockite,Ezhumattoor,Vazhakkala,1
+KQF-447-1,KQF-447,Pathanamthitta,,,No numeric code,,,,,,,
+KQF-448-1,KQF-448,Pathanamthitta,364,364,One list row,D2-364,D2-364,Granite(Building Stone),Charnockite,Ezhumattoor,Pulikkamattathumal a,1
+KQF-449-1,KQF-449,Pathanamthitta,356,356,One list row,D2-356,D2-356,Granite(Building Stone),Charnockite,Ezhumattoor,Kunnel,1
+KQF-450-1,KQF-450,Pathanamthitta,"389,390,3 91,392,39 4,395,396, 397,398,3 99,400,40 1,402,449, 499,393",,Review cell,,,,,,,
+KQF-451-1,KQF-451,Pathanamthitta,,,No numeric code,,,,,,,
+KQF-452-1,KQF-452,Pathanamthitta,"360, 361, 362, 363, 452, Unknown",,Review cell,,,,,,,
+KQF-453-1,KQF-453,Pathanamthitta,"381, 382 383, 384, 385, 386, 387, 388",,Review cell,,,,,,,
+KQF-454-1,KQF-454,Pathanamthitta,"358, 435, Unknown",,Review cell,,,,,,,
+KQF-455-1,KQF-455,Pathanamthitta,,,No numeric code,,,,,,,
+KQF-456-1,KQF-456,Pathanamthitta,"359, Unknown",,Review cell,,,,,,,
+KQF-457-1,KQF-457,Pathanamthitta,,,No numeric code,,,,,,,
+KQF-458-1,KQF-458,Pathanamthitta,"436, Nocode*5",,Review cell,,,,,,,
+KQF-459-1,KQF-459,Pathanamthitta,,,No numeric code,,,,,,,
+KQF-460-1,KQF-460,Pathanamthitta,,,No numeric code,,,,,,,
+KQF-461-1,KQF-461,Pathanamthitta,,,No numeric code,,,,,,,
+KQF-462-1,KQF-462,Pathanamthitta,,,No numeric code,,,,,,,
+KQF-463-1,KQF-463,Pathanamthitta,,,No numeric code,,,,,,,
+KQF-464-1,KQF-464,Pathanamthitta,Unknown,,No numeric code,,,,,,,
+KQF-465-1,KQF-465,Pathanamthitta,"422,423,4 20,419",,Review cell,,,,,,,
+KQF-466-1,KQF-466,Pathanamthitta,"39, 510, Unknown",,Review cell,,,,,,,
+KQF-467-1,KQF-467,Pathanamthitta,Unknown,,No numeric code,,,,,,,
+KQF-468-1,KQF-468,Pathanamthitta,Unknown,,No numeric code,,,,,,,
+KQF-469-1,KQF-469,Pathanamthitta,Unknown,,No numeric code,,,,,,,
+KQF-470-1,KQF-470,Pathanamthitta,unknown,,No numeric code,,,,,,,
+KQF-471-1,KQF-471,Pathanamthitta,unknown,,No numeric code,,,,,,,
+KQF-472-1,KQF-472,Pathanamthitta,unknown,,No numeric code,,,,,,,
+KQF-473-1,KQF-473,Pathanamthitta,Unknown,,No numeric code,,,,,,,
+KQF-474-1,KQF-474,Pathanamthitta,,,No numeric code,,,,,,,
+KQF-475-1,KQF-475,Pathanamthitta,unknown,,No numeric code,,,,,,,
+KQF-476-1,KQF-476,Pathanamthitta,"379, 429, 509, Unknown",,Review cell,,,,,,,
+KQF-477-1,KQF-477,Pathanamthitta,,,No numeric code,,,,,,,
+KQF-478-1,KQF-478,Pathanamthitta,"32, 33, Unknown",,Review cell,,,,,,,
+KQF-479-1,KQF-479,Pathanamthitta,,,No numeric code,,,,,,,
+KQF-480-1,KQF-480,Pathanamthitta,,,No numeric code,,,,,,,
+KQF-481-1,KQF-481,Pathanamthitta,"37,380, Unknown",,Review cell,,,,,,,
+KQF-482-1,KQF-482,Pathanamthitta,"34, 35, 36, 511,No code*2",,Review cell,,,,,,,
+KQF-483-1,KQF-483,Pathanamthitta,,,No numeric code,,,,,,,
+KQF-484-1,KQF-484,Pathanamthitta,,,No numeric code,,,,,,,
+KQF-485-1,KQF-485,Pathanamthitta,,,No numeric code,,,,,,,
+KQF-486-1,KQF-486,Pathanamthitta,,,No numeric code,,,,,,,
+KQF-487-1,KQF-487,Pathanamthitta,,,No numeric code,,,,,,,
+KQF-488-1,KQF-488,Pathanamthitta,Unknown,,No numeric code,,,,,,,
+KQF-489-1,KQF-489,Pathanamthitta,,,No numeric code,,,,,,,
+KQF-490-1,KQF-490,Pathanamthitta,"515, 517, 518, 519, 441, 442, 508",515,One list row,D2-515,D2-515,Granite(Building Stone),Charnockite,Thottapuzhassery,Othara,1
+KQF-490-2,KQF-490,Pathanamthitta,"515, 517, 518, 519, 441, 442, 508",517,One list row,D2-517,D2-517,Granite(Building Stone),Charnockite,Thottapuzhassery,West Othara,1
+KQF-490-3,KQF-490,Pathanamthitta,"515, 517, 518, 519, 441, 442, 508",518,One list row,D2-518,D2-518,Granite(Building Stone),Charnockite,Thottapuzhassery,West Othara,1
+KQF-490-4,KQF-490,Pathanamthitta,"515, 517, 518, 519, 441, 442, 508",519,One list row,D2-519,D2-519,Granite(Building Stone),Charnockite,Thottapuzhassery,West Othara,1
+KQF-490-5,KQF-490,Pathanamthitta,"515, 517, 518, 519, 441, 442, 508",441,One list row,D2-441,D2-441,Granite(Building Stone),Charnockite,Thottapuzhassery,Kuravankuzhi,1
+KQF-490-6,KQF-490,Pathanamthitta,"515, 517, 518, 519, 441, 442, 508",442,One list row,D2-442,D2-442,Granite(Building Stone),Charnockite,Thottapuzhassery,Vallikkala,1
+KQF-490-7,KQF-490,Pathanamthitta,"515, 517, 518, 519, 441, 442, 508",508,One list row,D2-508,D2-508,Granite(Building Stone),Charnockite,Koipram,Raitharapurayidom,1
+KQF-491-1,KQF-491,Pathanamthitta,,,No numeric code,,,,,,,
+KQF-492-1,KQF-492,Pathanamthitta,,,No numeric code,,,,,,,
+KQF-493-1,KQF-493,Pathanamthitta,,,No numeric code,,,,,,,
+KQF-494-1,KQF-494,Pathanamthitta,"513,60,62,Unkno wn",,Review cell,,,,,,,
+KQF-495-1,KQF-495,Pathanamthitta,,,No numeric code,,,,,,,
+KQF-496-1,KQF-496,Pathanamthitta,,,No numeric code,,,,,,,
+KQF-497-1,KQF-497,Pathanamthitta,Unknown,,No numeric code,,,,,,,
+KQF-498-1,KQF-498,Pathanamthitta,unknown,,No numeric code,,,,,,,
+KQF-499-1,KQF-499,Pathanamthitta,Unknown,,No numeric code,,,,,,,
+KQF-500-1,KQF-500,Pathanamthitta,"514,Unknown",,Review cell,,,,,,,
+KQF-501-1,KQF-501,Pathanamthitta,,,No numeric code,,,,,,,
+KQF-502-1,KQF-502,Pathanamthitta,428,428,One list row,D2-428,D2-428,Granite(Building Stone),Charnockite,Thottapuzhassery,Chirayirambu,1
+KQF-503-1,KQF-503,Pathanamthitta,Unknown,,No numeric code,,,,,,,
+KQF-504-1,KQF-504,Pathanamthitta,,,No numeric code,,,,,,,
+KQF-505-1,KQF-505,Pathanamthitta,,,No numeric code,,,,,,,
+KQF-506-1,KQF-506,Pathanamthitta,"431, 432, 433, 434, Unknown",,Review cell,,,,,,,
+KQF-507-1,KQF-507,Pathanamthitta,,,No numeric code,,,,,,,
+KQF-508-1,KQF-508,Pathanamthitta,,,No numeric code,,,,,,,
+KQF-509-1,KQF-509,Pathanamthitta,"63,64,65",63,One list row,D2-63,D2-63,Granite(Building Stone),Garnet Biotite Gneiss,Kuttoor,Thaimaravinkara,1
+KQF-509-2,KQF-509,Pathanamthitta,"63,64,65",64,One list row,D2-64,D2-64,Granite(Building Stone),Garnet Biotite Gneiss,Kuttoor,Thaimaravinkara,1
+KQF-509-3,KQF-509,Pathanamthitta,"63,64,65",65,One list row,D2-65,D2-65,Granite(Building Stone),Garnet Biotite Gneiss,Kuttoor,Thaimaravinkara,1
+KQF-510-1,KQF-510,Pathanamthitta,,,No numeric code,,,,,,,
+KQF-511-1,KQF-511,Pathanamthitta,unknown,,No numeric code,,,,,,,
+KQF-512-1,KQF-512,Pathanamthitta,No Code,,No numeric code,,,,,,,
+KQF-513-1,KQF-513,Pathanamthitta,94,94,One list row,D2-94,D2-94,Granite(Building Stone),Charnockite,Athikayam,Chembanmudi,1
+KQF-514-1,KQF-514,Pathanamthitta,No Code,,No numeric code,,,,,,,
+KQF-515-1,KQF-515,Pathanamthitta,"444, 445",444,One list row,D2-444,D2-444,Granite(Building Stone),Charnockite,Athikayam,Chembanoly,1
+KQF-515-2,KQF-515,Pathanamthitta,"444, 445",445,One list row,D2-445,D2-445,Granite(Building Stone),Charnockite,Athikayam,Chembanoly,1
+KQF-516-1,KQF-516,Pathanamthitta,No Code,,No numeric code,,,,,,,
+KQF-517-1,KQF-517,Pathanamthitta,506,506,One list row,D2-506,D2-506,Granite(Building Stone),Charnockite,Athikayam,Unnathani,1
+KQF-518-1,KQF-518,Pathanamthitta,333,333,One list row,D2-333,D2-333,Granite(Building Stone),Charnockite,Pazhavangadi,Mukkalumon,1
+KQF-519-1,KQF-519,Pathanamthitta,338,338,One list row,D2-338,D2-338,Granite(Building Stone),Charnockite,Pazhavangadi,Puliyellu,1
+KQF-520-1,KQF-520,Pathanamthitta,331,331,One list row,D2-331,D2-331,Granite(Building Stone),Charnockite,Pazhavangadi,Ammachikkadu,1
+KQF-521-1,KQF-521,Pathanamthitta,337,337,One list row,D2-337,D2-337,Granite(Building Stone),Charnockite,Pazhavangadi,Puliyellu,1
+KQF-522-1,KQF-522,Pathanamthitta,334,334,One list row,D2-334,D2-334,Granite(Building Stone),Charnockite,Pazhavangadi,,1
+KQF-523-1,KQF-523,Pathanamthitta,336,336,One list row,D2-336,D2-336,Granite(Building Stone),Charnockite,Pazhavangadi,,1
+KQF-524-1,KQF-524,Pathanamthitta,335,335,One list row,D2-335,D2-335,Granite(Building Stone),Charnockite,Pazhavangadi,Mukkalumon,1
+KQF-525-1,KQF-525,Pathanamthitta,No Code,,No numeric code,,,,,,,
+KQF-526-1,KQF-526,Pathanamthitta,339,339,One list row,D2-339,D2-339,Granite(Building Stone),Charnockite,Pazhavangadi,Puliyellu,1
+KQF-527-1,KQF-527,Pathanamthitta,340,340,One list row,D2-340,D2-340,Granite(Building Stone),Charnockite,Pazhavangadi,Puliyellu,1
+KQF-528-1,KQF-528,Pathanamthitta,No Code,,No numeric code,,,,,,,
+KQF-529-1,KQF-529,Pathanamthitta,No Code,,No numeric code,,,,,,,
+KQF-530-1,KQF-530,Pathanamthitta,92,92,One list row,D2-92,D2-92,Granite(Building Stone),Charnockite,Pazhavangadi,Jandaik,1
+KQF-531-1,KQF-531,Pathanamthitta,No Code,,No numeric code,,,,,,,
+KQF-532-1,KQF-532,Pathanamthitta,No Code,,No numeric code,,,,,,,
+KQF-533-1,KQF-533,Pathanamthitta,341,341,One list row,D2-341,D2-341,Granite(Building Stone),Charnockite,Pazhavangadi,Valiyakulam,1
+KQF-534-1,KQF-534,Pathanamthitta,372,372,One list row,D2-372,D2-372,Granite(Building Stone),Charnockite,Perunadu,Poovathumoodu,1
+KQF-535-1,KQF-535,Pathanamthitta,370,370,One list row,D2-370,D2-370,Granite(Building Stone),Charnockite,Vadasserikara,Madamon,1
+KQF-536-1,KQF-536,Pathanamthitta,369,369,One list row,D2-369,D2-369,Granite(Building Stone),Charnockite,Perunadu,Madamon,1
+KQF-537-1,KQF-537,Pathanamthitta,368,368,One list row,D2-368,D2-368,Granite(Building Stone),Charnockite,Vadasserikara,Thadathiluzham,1
+KQF-538-1,KQF-538,Pathanamthitta,No Code,,No numeric code,,,,,,,
+KQF-539-1,KQF-539,Pathanamthitta,367,367,One list row,D2-367,D2-367,Granite(Building Stone),Charnockite,Vadasserikara,Thadathiluzham,1
+KQF-540-1,KQF-540,Pathanamthitta,324,324,One list row,D2-324,D2-324,Granite(Building Stone),Charnockite,Cherukole,Nayikkan para,1
+KQF-541-1,KQF-541,Pathanamthitta,315,315,One list row,D2-315,D2-315,Granite(Building Stone),Charnockite,Cherukole,Kuttoor,1
+KQF-542-1,KQF-542,Pathanamthitta,"307, 308",307,One list row,D2-307,D2-307,Granite(Building Stone),Charnockite,Cherukole,,1
+KQF-542-2,KQF-542,Pathanamthitta,"307, 308",308,One list row,D2-308,D2-308,Granite(Building Stone),Charnockite,Kozhencherry,Melukara,1
+KQF-543-1,KQF-543,Pathanamthitta,No Code,,No numeric code,,,,,,,
+KQF-544-1,KQF-544,Pathanamthitta,366,366,One list row,D2-366,D2-366,Granite(Building Stone),Charnockite,Vadasserikara,Thadathiluzham,1
+KQF-545-1,KQF-545,Pathanamthitta,No Code,,No numeric code,,,,,,,
+KQF-546-1,KQF-546,Pathanamthitta,No Code,,No numeric code,,,,,,,
+KQF-547-1,KQF-547,Pathanamthitta,No Code,,No numeric code,,,,,,,
+KQF-548-1,KQF-548,Pathanamthitta,No Code,,No numeric code,,,,,,,
+KQF-549-1,KQF-549,Pathanamthitta,No Code,,No numeric code,,,,,,,
+KQF-550-1,KQF-550,Pathanamthitta,343,343,One list row,D2-343,D2-343,Granite(Building Stone),Charnockite,Ranni,Kurathuvelil,1
+KQF-551-1,KQF-551,Pathanamthitta,342,342,One list row,D2-342,D2-342,Granite(Building Stone),Charnockite,Ranni,Kurathuvelil,1
+KQF-552-1,KQF-552,Pathanamthitta,No Code,,No numeric code,,,,,,,
+KQF-553-1,KQF-553,Pathanamthitta,No Code,,No numeric code,,,,,,,
+KQF-554-1,KQF-554,Pathanamthitta,77,77,One list row,D2-77,D2-77,Granite(Building Stone),Charnockite,Vadasserikara,Thekkum mala,1
+KQF-555-1,KQF-555,Pathanamthitta,No Code,,No numeric code,,,,,,,
+KQF-556-1,KQF-556,Pathanamthitta,"74,76",74,One list row,D2-74,D2-74,Granite(Building Stone),Charnockite,Vadasserikara,Mukkuzhy,1
+KQF-556-2,KQF-556,Pathanamthitta,"74,76",76,One list row,D2-76,D2-76,Granite(Building Stone),Charnockite,Vadasserikara,Mukkuzhy,1
+KQF-557-1,KQF-557,Pathanamthitta,306,306,One list row,D2-306,D2-306,Granite(Building Stone),Charnockite,Kozhencherry,Kurangumala,1
+KQF-558-1,KQF-558,Pathanamthitta,305,305,One list row,D2-305,D2-305,Granite(Building Stone),Charnockite,Kozhencherry,Kurangumala,1
+KQF-559-1,KQF-559,Pathanamthitta,303,303,One list row,D2-303,D2-303,Granite(Building Stone),Charnockite,Kozhencherry,Kurangumala,1
+KQF-560-1,KQF-560,Pathanamthitta,Unknown,,No numeric code,,,,,,,
+KQF-561-1,KQF-561,Pathanamthitta,Unknown,,No numeric code,,,,,,,
+KQF-562-1,KQF-562,Pathanamthitta,"312, 314",312,One list row,D2-312,D2-312,Granite(Building Stone),Charnockite,Kozhencherry,,1
+KQF-562-2,KQF-562,Pathanamthitta,"312, 314",314,One list row,D2-314,D2-314,Granite(Building Stone),Charnockite,Kozhencherry,,1
+KQF-563-1,KQF-563,Pathanamthitta,313,313,One list row,D2-313,D2-313,Granite(Building Stone),Charnockite,Kozhencherry,,1
+KQF-564-1,KQF-564,Pathanamthitta,Unknown,,No numeric code,,,,,,,
+KQF-565-1,KQF-565,Pathanamthitta,311,311,One list row,D2-311,D2-311,Granite(Building Stone),Charnockite,Kozhencherry,,1
+KQF-566-1,KQF-566,Pathanamthitta,31,31,One list row,D2-31,D2-31,Granite(Building Stone),Charnockitic Gneiss,Naranganam,Naranganam,2
+KQF-567-1,KQF-567,Pathanamthitta,85,85,One list row,D2-85,D2-85,Granite(Building Stone),Charnockite,Naranganam,Naranganam,1
+KQF-568-1,KQF-568,Pathanamthitta,84,84,One list row,D2-84,D2-84,Granite(Building Stone),Charnockitic Gneiss,Naranganam,,1
+KQF-569-1,KQF-569,Pathanamthitta,"86,89, 322,323,87",86,One list row,D2-86,D2-86,Granite(Building Stone),Charnockite,Naranganam,Kanamukku,1
+KQF-569-2,KQF-569,Pathanamthitta,"86,89, 322,323,87",89,One list row,D2-89,D2-89,Granite(Building Stone),Charnockite,Naranganam,Kanamukku,1
+KQF-569-3,KQF-569,Pathanamthitta,"86,89, 322,323,87",322,One list row,D2-322,D2-322,Granite(Building Stone),Charnockite,Naranganam,Peerupara,1
+KQF-569-4,KQF-569,Pathanamthitta,"86,89, 322,323,87",323,One list row,D2-323,D2-323,Granite(Building Stone),Charnockite,Naranganam,Peerupara,1
+KQF-569-5,KQF-569,Pathanamthitta,"86,89, 322,323,87",87,One list row,D2-87,D2-87,Granite(Building Stone),Charnockite,Naranganam,Kanamukku,1
+KQF-570-1,KQF-570,Pathanamthitta,,,No numeric code,,,,,,,
+KQF-571-1,KQF-571,Pathanamthitta,Unknown,,No numeric code,,,,,,,
+KQF-572-1,KQF-572,Pathanamthitta,"319, 320",319,One list row,D2-319,D2-319,Granite(Building Stone),Charnockite,Naranganam,Peerupara,1
+KQF-572-2,KQF-572,Pathanamthitta,"319, 320",320,One list row,D2-320,D2-320,Granite(Building Stone),Charnockite,Naranganam,Peerupara,1
+KQF-573-1,KQF-573,Pathanamthitta,"325, Unknown",,Review cell,,,,,,,
+KQF-574-1,KQF-574,Pathanamthitta,88,88,One list row,D2-88,D2-88,Granite(Building Stone),Charnockite,Naranganam,Kanamukku,1
+KQF-575-1,KQF-575,Pathanamthitta,"490,491",490,One list row,D2-490,D2-490,Granite(Building Stone),Charnockite,Aranmula,Malakkara,1
+KQF-575-2,KQF-575,Pathanamthitta,"490,491",491,One list row,D2-491,D2-491,Granite(Building Stone),Charnockite,Aranmula,Malakkara,1
+KQF-576-1,KQF-576,Pathanamthitta,310,310,One list row,D2-310,D2-310,Granite(Building Stone),Charnockite,Kozhencherry,Thekkemala,1
+KQF-577-1,KQF-577,Pathanamthitta,96,96,One list row,D2-96,D2-96,Granite(Building Stone),Garnet Biotite Gneiss,Kadampanadu,Mannadi,2
+KQF-578-1,KQF-578,Pathanamthitta,321,321,One list row,D2-321,D2-321,Granite(Building Stone),Charnockite,Naranganam,Kallelimukku,1
+KQF-579-1,KQF-579,Pathanamthitta,Unknown,,No numeric code,,,,,,,
+KQF-580-1,KQF-580,Pathanamthitta,Unknown,,No numeric code,,,,,,,
+KQF-581-1,KQF-581,Pathanamthitta,31,31,One list row,D2-31,D2-31,Granite(Building Stone),Charnockitic Gneiss,Naranganam,Naranganam,2
+KQF-582-1,KQF-582,Pathanamthitta,No code,,No numeric code,,,,,,,
+KQF-583-1,KQF-583,Pathanamthitta,No code,,No numeric code,,,,,,,
+KQF-584-1,KQF-584,Pathanamthitta,No code,,No numeric code,,,,,,,
+KQF-585-1,KQF-585,Pathanamthitta,No code,,No numeric code,,,,,,,
+KQF-586-1,KQF-586,Pathanamthitta,No code,,No numeric code,,,,,,,
+KQF-587-1,KQF-587,Pathanamthitta,29,29,One list row,D2-29,D2-29,Granite(Building Stone),Migmatite,Naranganam,Mahanimala,1
+KQF-588-1,KQF-588,Pathanamthitta,285,285,One list row,D2-285,D2-285,Granite(Building Stone),Garnet Biotite Gneiss,Elanthoor,Kaithackal,1
+KQF-589-1,KQF-589,Pathanamthitta,298,298,One list row,D2-298,D2-298,Granite(Building Stone),Charnockite,Naranganam,Mahanimala,1
+KQF-590-1,KQF-590,Pathanamthitta,No code,,No numeric code,,,,,,,
+KQF-591-1,KQF-591,Pathanamthitta,No code,,No numeric code,,,,,,,
+KQF-592-1,KQF-592,Pathanamthitta,297,297,One list row,D2-297,D2-297,Granite(Building Stone),Charnockite,Naranganam,Mahanimala,1
+KQF-593-1,KQF-593,Pathanamthitta,No code,,No numeric code,,,,,,,
+KQF-594-1,KQF-594,Pathanamthitta,296,296,One list row,D2-296,D2-296,Granite(Building Stone),Charnockite,Naranganam,Mahanimala,1
+KQF-595-1,KQF-595,Pathanamthitta,30,30,One list row,D2-30,D2-30,Granite(Building Stone),Charnockite,Naranganam,Mahanimala,1
+KQF-596-1,KQF-596,Pathanamthitta,283,283,One list row,D2-283,D2-283,Granite(Building Stone),Charnockite,Mallappuzhassery,Nellikala,1
+KQF-597-1,KQF-597,Pathanamthitta,No code,,No numeric code,,,,,,,
+KQF-598-1,KQF-598,Pathanamthitta,284,284,One list row,D2-284,D2-284,Granite(Building Stone),Charnockite,Mallappuzhassery,Nellikala,1
+KQF-599-1,KQF-599,Pathanamthitta,81,81,One list row,D2-81,D2-81,Granite(Building Stone),Migmatite,Naranganam,Kaithakkal,1
+KQF-600-1,KQF-600,Pathanamthitta,No code,,No numeric code,,,,,,,
+KQF-601-1,KQF-601,Pathanamthitta,No code,,No numeric code,,,,,,,
+KQF-602-1,KQF-602,Pathanamthitta,No code,,No numeric code,,,,,,,
+KQF-603-1,KQF-603,Pathanamthitta,No code,,No numeric code,,,,,,,
+KQF-604-1,KQF-604,Pathanamthitta,No code,,No numeric code,,,,,,,
+KQF-605-1,KQF-605,Pathanamthitta,"291, 292",291,One list row,D2-291,D2-291,Granite(Building Stone),Charnockite,Naranganam,Thonniyamala,1
+KQF-605-2,KQF-605,Pathanamthitta,"291, 292",292,One list row,D2-292,D2-292,Granite(Building Stone),Charnockite,Naranganam,Thonniyamala,1
+KQF-606-1,KQF-606,Pathanamthitta,No code,,No numeric code,,,,,,,
+KQF-607-1,KQF-607,Pathanamthitta,No code,,No numeric code,,,,,,,
+KQF-608-1,KQF-608,Pathanamthitta,No code,,No numeric code,,,,,,,
+KQF-609-1,KQF-609,Pathanamthitta,280,280,One list row,D2-280,D2-280,Granite(Building Stone),Charnockite,Elanthoor,parackal thekkath,1
+KQF-610-1,KQF-610,Pathanamthitta,281,281,One list row,D2-281,D2-281,Granite(Building Stone),Charnockite,Elanthoor,Elanthoor,1
+KQF-611-1,KQF-611,Pathanamthitta,No code,,No numeric code,,,,,,,
+KQF-612-1,KQF-612,Pathanamthitta,295,295,One list row,D2-295,D2-295,Granite(Building Stone),Charnockite,Naranganam,Chakkupara,1
+KQF-613-1,KQF-613,Pathanamthitta,277,277,One list row,D2-277,D2-277,Granite(Building Stone),Charnockite,Elanthoor,Madhumala,1
+KQF-614-1,KQF-614,Pathanamthitta,279,279,One list row,D2-279,D2-279,Granite(Building Stone),Charnockite,Elanthoor,Poovannum para,1
+KQF-615-1,KQF-615,Pathanamthitta,274,274,One list row,D2-274,D2-274,Granite(Building Stone),Charnockite,Elanthoor,Madhumala,1
+KQF-616-1,KQF-616,Pathanamthitta,No code,,No numeric code,,,,,,,
+KQF-617-1,KQF-617,Pathanamthitta,"276,275, No code",,Review cell,,,,,,,
+KQF-618-1,KQF-618,Pathanamthitta,91,91,One list row,D2-91,D2-91,Granite(Building Stone),Charnockite,Pathanamthitta,Vettipuram,1
+KQF-619-1,KQF-619,Pathanamthitta,No code,,No numeric code,,,,,,,
+KQF-620-1,KQF-620,Pathanamthitta,No code,,No numeric code,,,,,,,
+KQF-621-1,KQF-621,Pathanamthitta,No code,,No numeric code,,,,,,,
+KQF-622-1,KQF-622,Pathanamthitta,271,271,One list row,D2-271,D2-271,Granite(Building Stone),Charnockite,Pathanamthitta,Nannukkad,1
+KQF-623-1,KQF-623,Pathanamthitta,No code,,No numeric code,,,,,,,
+KQF-624-1,KQF-624,Pathanamthitta,No code,,No numeric code,,,,,,,
+KQF-625-1,KQF-625,Pathanamthitta,"272, 273",272,One list row,D2-272,D2-272,Granite(Building Stone),Garnet Biotite Gneiss,Pathanamthitta,Sangoor,1
+KQF-625-2,KQF-625,Pathanamthitta,"272, 273",273,One list row,D2-273,D2-273,Granite(Building Stone),Garnet Biotite Gneiss,Pathanamthitta,Sangoor,1
+KQF-626-1,KQF-626,Pathanamthitta,"183,184",183,One list row,D2-183,D2-183,Granite(Building Stone),Charnockite,Chenneerkara,Prakkanam,1
+KQF-626-2,KQF-626,Pathanamthitta,"183,184",184,One list row,D2-184,D2-184,Granite(Building Stone),Charnockite,Chenneerkara,Prakkanam,1
+KQF-627-1,KQF-627,Pathanamthitta,"309, Unknown",,Review cell,,,,,,,
+KQF-628-1,KQF-628,Pathanamthitta,"43,44,45,46, Unknown",,Review cell,,,,,,,
+KQF-629-1,KQF-629,Pathanamthitta,,,No numeric code,,,,,,,
+KQF-630-1,KQF-630,Pathanamthitta,"179, 180",179,One list row,D2-179,D2-179,Granite(Building Stone),Granite,Chenneerkara,Prakkanam,1
+KQF-630-2,KQF-630,Pathanamthitta,"179, 180",180,One list row,D2-180,D2-180,Granite(Building Stone),Granite,Chenneerkara,Prakkanam,1
+KQF-631-1,KQF-631,Pathanamthitta,"175, 176, 177, 178, Unknown",,Review cell,,,,,,,
+KQF-632-1,KQF-632,Pathanamthitta,,,No numeric code,,,,,,,
+KQF-633-1,KQF-633,Pathanamthitta,No code,,No numeric code,,,,,,,
+KQF-634-1,KQF-634,Pathanamthitta,"174, Unknown",,Review cell,,,,,,,
+KQF-635-1,KQF-635,Pathanamthitta,,,No numeric code,,,,,,,
+KQF-636-1,KQF-636,Pathanamthitta,No code,,No numeric code,,,,,,,
+KQF-637-1,KQF-637,Pathanamthitta,263,263,One list row,D2-263,D2-263,Granite(Building Stone),Garnet Biotite Gneiss,Pathanamthitta,Pamporri para,1
+KQF-638-1,KQF-638,Pathanamthitta,No code,,No numeric code,,,,,,,
+KQF-639-1,KQF-639,Pathanamthitta,No code,,No numeric code,,,,,,,
+KQF-640-1,KQF-640,Pathanamthitta,"169, 170",169,One list row,D2-169,D2-169,Granite(Building Stone),Garnet Biotite Gneiss,Omalloor,,1
+KQF-640-2,KQF-640,Pathanamthitta,"169, 170",170,One list row,D2-170,D2-170,Granite(Building Stone),Garnet Biotite Gneiss,Omalloor,,1
+KQF-641-1,KQF-641,Pathanamthitta,"171,172,173, Unknown",,Review cell,,,,,,,
+KQF-642-1,KQF-642,Pathanamthitta,No code,,No numeric code,,,,,,,
+KQF-643-1,KQF-643,Pathanamthitta,"191, Unknown",,Review cell,,,,,,,
+KQF-644-1,KQF-644,Pathanamthitta,166,166,One list row,D2-166,D2-166,Granite(Building Stone),Garnet Biotite Gneiss,Pandalam- Thekkekkara,Mampilalil,1
+KQF-645-1,KQF-645,Pathanamthitta,"165,167,168",165,One list row,D2-165,D2-165,Granite(Building Stone),Garnet Biotite Gneiss,Pandalam- Thekkekkara,Mampilalil,1
+KQF-645-2,KQF-645,Pathanamthitta,"165,167,168",167,One list row,D2-167,D2-167,Granite(Building Stone),Garnet Biotite Gneiss,Pandalam- Thekkekkara,Parappadu,1
+KQF-645-3,KQF-645,Pathanamthitta,"165,167,168",168,One list row,D2-168,D2-168,Granite(Building Stone),Garnet Biotite Gneiss,Pandalam- Thekkekkara,Keerukuzhi,1
+KQF-646-1,KQF-646,Pathanamthitta,,,No numeric code,,,,,,,
+KQF-647-1,KQF-647,Pathanamthitta,"153,154,155, 156,157,160, 161,456,460, 163",153,One list row,D2-153,D2-153,Granite(Building Stone),Garnet Biotite Gneiss,Kurampala,Mavara,1
+KQF-647-2,KQF-647,Pathanamthitta,"153,154,155, 156,157,160, 161,456,460, 163",154,One list row,D2-154,D2-154,Granite(Building Stone),Garnet Biotite Gneiss,Kurampala,,1
+KQF-647-3,KQF-647,Pathanamthitta,"153,154,155, 156,157,160, 161,456,460, 163",155,One list row,D2-155,D2-155,Granite(Building Stone),Garnet Biotite Gneiss,Kurampala,Mavara,1
+KQF-647-4,KQF-647,Pathanamthitta,"153,154,155, 156,157,160, 161,456,460, 163",156,One list row,D2-156,D2-156,Granite(Building Stone),Garnet Biotite Gneiss,Kurampala,Mavara,1
+KQF-647-5,KQF-647,Pathanamthitta,"153,154,155, 156,157,160, 161,456,460, 163",157,One list row,D2-157,D2-157,Granite(Building Stone),Garnet Biotite Gneiss,Kurampala,Mavara,1
+KQF-647-6,KQF-647,Pathanamthitta,"153,154,155, 156,157,160, 161,456,460, 163",160,One list row,D2-160,D2-160,Granite(Building Stone),Garnet Biotite Gneiss,Kurampala,Mavara,1
+KQF-647-7,KQF-647,Pathanamthitta,"153,154,155, 156,157,160, 161,456,460, 163",161,One list row,D2-161,D2-161,Granite(Building Stone),Garnet Biotite Gneiss,Kurampala,Kurampala,1
+KQF-647-8,KQF-647,Pathanamthitta,"153,154,155, 156,157,160, 161,456,460, 163",456,One list row,D2-456,D2-456,Granite(Building Stone),Charnockite,Kurampala,Mavara,1
+KQF-647-9,KQF-647,Pathanamthitta,"153,154,155, 156,157,160, 161,456,460, 163",460,One list row,D2-460,D2-460,Granite(Building Stone),Charnockite,Kurampala,Mavara,1
+KQF-647-10,KQF-647,Pathanamthitta,"153,154,155, 156,157,160, 161,456,460, 163",163,One list row,D2-163,D2-163,Granite(Building Stone),Garnet Biotite Gneiss,Kurampala,Kaipuripara,1
+KQF-648-1,KQF-648,Pathanamthitta,,,No numeric code,,,,,,,
+KQF-649-1,KQF-649,Pathanamthitta,"158,159,Unk nown",,Review cell,,,,,,,
+KQF-650-1,KQF-650,Pathanamthitta,,,No numeric code,,,,,,,
+KQF-651-1,KQF-651,Pathanamthitta,,,No numeric code,,,,,,,
+KQF-652-1,KQF-652,Pathanamthitta,Un,,No numeric code,,,,,,,
+KQF-653-1,KQF-653,Pathanamthitta,,,No numeric code,,,,,,,
+KQF-654-1,KQF-654,Pathanamthitta,,,No numeric code,,,,,,,
+KQF-655-1,KQF-655,Pathanamthitta,"28,Unknown 4",,Review cell,,,,,,,
+KQF-656-1,KQF-656,Pathanamthitta,"150, 151, 152",150,One list row,D2-150,D2-150,Granite(Building Stone),Garnet Biotite Gneiss,Pandalam- Thekkekkara,Paranthal,1
+KQF-656-2,KQF-656,Pathanamthitta,"150, 151, 152",151,One list row,D2-151,D2-151,Granite(Building Stone),Garnet Biotite Gneiss,Pandalam- Thekkekkara,Paranthal,1
+KQF-656-3,KQF-656,Pathanamthitta,"150, 151, 152",152,One list row,D2-152,D2-152,Granite(Building Stone),Garnet Biotite Gneiss,Pandalam- Thekkekkara,Paranthal,1
+KQF-657-1,KQF-657,Pathanamthitta,Un,,No numeric code,,,,,,,
+KQF-658-1,KQF-658,Pathanamthitta,"26,211,27",26,One list row,D2-26,D2-26,Granite(Building Stone),Biotite Gneiss,Peringanadu,Udayagiri,1
+KQF-658-2,KQF-658,Pathanamthitta,"26,211,27",211,One list row,D2-211,D2-211,Granite(Building Stone),Charnockite,Peringanadu,Meloodu,1
+KQF-658-3,KQF-658,Pathanamthitta,"26,211,27",27,One list row,D2-27,D2-27,Granite(Building Stone),Biotite Gneiss,Peringanadu,Meloodu,1
+KQF-659-1,KQF-659,Pathanamthitta,Un,,No numeric code,,,,,,,
+KQF-660-1,KQF-660,Pathanamthitta,Un,,No numeric code,,,,,,,
+KQF-661-1,KQF-661,Pathanamthitta,"148, 149",148,One list row,D2-148,D2-148,Granite(Building Stone),Garnet Biotite Gneiss,Peringanadu,Kanjirampara,1
+KQF-661-2,KQF-661,Pathanamthitta,"148, 149",149,One list row,D2-149,D2-149,Granite(Building Stone),Garnet Biotite Gneiss,Peringanadu,Kanjirampara,1
+KQF-662-1,KQF-662,Pathanamthitta,146,146,One list row,D2-146,D2-146,Granite(Building Stone),Garnet Biotite Gneiss,Enadimangalam,Theppupara,1
+KQF-663-1,KQF-663,Pathanamthitta,Un,,No numeric code,,,,,,,
+KQF-664-1,KQF-664,Pathanamthitta,"Unknown,14 7",,Review cell,,,,,,,
+KQF-665-1,KQF-665,Pathanamthitta,,,No numeric code,,,,,,,
+KQF-666-1,KQF-666,Pathanamthitta,Unknown,,No numeric code,,,,,,,
+KQF-667-1,KQF-667,Pathanamthitta,"116,117,118, 119,455",116,One list row,D2-116,D2-116,Granite(Building Stone),Garnet Biotite Gneiss,Pallickal,Kaipathadam,1
+KQF-667-2,KQF-667,Pathanamthitta,"116,117,118, 119,455",117,One list row,D2-117,D2-117,Granite(Building Stone),Garnet Biotite Gneiss,Pallickal,Kaipathadam,1
+KQF-667-3,KQF-667,Pathanamthitta,"116,117,118, 119,455",118,One list row,D2-118,D2-118,Granite(Building Stone),Garnet Biotite Gneiss,Pallickal,Kaipathadam,1
+KQF-667-4,KQF-667,Pathanamthitta,"116,117,118, 119,455",119,One list row,D2-119,D2-119,Granite(Building Stone),Garnet Biotite Gneiss,Pallickal,Kaipathadam,1
+KQF-667-5,KQF-667,Pathanamthitta,"116,117,118, 119,455",455,One list row,D2-455,D2-455,Granite(Building Stone),Garnet Biotite Gneiss,Pallickal,Elampallickal- Kaipathadom,1
+KQF-668-1,KQF-668,Pathanamthitta,"144,Un",,Review cell,,,,,,,
+KQF-669-1,KQF-669,Pathanamthitta,"120,121,122, Unknown",,Review cell,,,,,,,
+KQF-670-1,KQF-670,Pathanamthitta,,,No numeric code,,,,,,,
+KQF-671-1,KQF-671,Pathanamthitta,"123,124,125, 126,127",123,One list row,D2-123,D2-123,Granite(Building Stone),Garnet Biotite Gneiss,Peringanadu,Parakkoottam,1
+KQF-671-2,KQF-671,Pathanamthitta,"123,124,125, 126,127",124,One list row,D2-124,D2-124,Granite(Building Stone),Garnet Biotite Gneiss,Peringanadu,Parakkuttam,1
+KQF-671-3,KQF-671,Pathanamthitta,"123,124,125, 126,127",125,One list row,D2-125,D2-125,Granite(Building Stone),Garnet Biotite Gneiss,Peringanadu,Parakkoottam,1
+KQF-671-4,KQF-671,Pathanamthitta,"123,124,125, 126,127",126,One list row,D2-126,D2-126,Granite(Building Stone),Garnet Biotite Gneiss,Peringanadu,Parakkoottam,1
+KQF-671-5,KQF-671,Pathanamthitta,"123,124,125, 126,127",127,One list row,D2-127,D2-127,Granite(Building Stone),Garnet Biotite Gneiss,Peringanadu,Parakkoottam,1
+KQF-672-1,KQF-672,Pathanamthitta,,,No numeric code,,,,,,,
+KQF-673-1,KQF-673,Pathanamthitta,,,No numeric code,,,,,,,
+KQF-674-1,KQF-674,Pathanamthitta,"113,114,115",113,One list row,D2-113,D2-113,Granite(Building Stone),Garnet Biotite Gneiss,Pallickal,Chakkanchira,1
+KQF-674-2,KQF-674,Pathanamthitta,"113,114,115",114,One list row,D2-114,D2-114,Granite(Building Stone),Garnet Biotite Gneiss,Erathu,Chakkanchira,1
+KQF-674-3,KQF-674,Pathanamthitta,"113,114,115",115,One list row,D2-115,D2-115,Granite(Building Stone),Garnet Biotite Gneiss,Pallickal,Chakkanchira,1
+KQF-675-1,KQF-675,Pathanamthitta,"134,135",134,One list row,D2-134,D2-134,Granite(Building Stone),Garnet Biotite Gneiss,Enadimangalam,Skinnarpuram,2
+KQF-675-2,KQF-675,Pathanamthitta,"134,135",135,One list row,D2-135,D2-135,Granite(Building Stone),Garnet Biotite Gneiss,Enadimangalam,Chayalode,1
+KQF-676-1,KQF-676,Pathanamthitta,,,No numeric code,,,,,,,
+KQF-677-1,KQF-677,Pathanamthitta,Unknown,,No numeric code,,,,,,,
+KQF-678-1,KQF-678,Pathanamthitta,Unknown,,No numeric code,,,,,,,
+KQF-679-1,KQF-679,Pathanamthitta,,,No numeric code,,,,,,,
+KQF-680-1,KQF-680,Pathanamthitta,,,No numeric code,,,,,,,
+KQF-681-1,KQF-681,Pathanamthitta,,,No numeric code,,,,,,,
+KQF-682-1,KQF-682,Pathanamthitta,,,No numeric code,,,,,,,
+KQF-683-1,KQF-683,Pathanamthitta,Un,,No numeric code,,,,,,,
+KQF-684-1,KQF-684,Pathanamthitta,,,No numeric code,,,,,,,
+KQF-685-1,KQF-685,Pathanamthitta,132,132,One list row,D2-132,D2-132,Granite(Building Stone),Garnet Biotite Gneiss,Erathu,Pulimala,1
+KQF-686-1,KQF-686,Pathanamthitta,"138,139",138,One list row,D2-138,D2-138,Granite(Building Stone),Garnet Biotite Gneiss,Enadimangalam,Thottam,1
+KQF-686-2,KQF-686,Pathanamthitta,"138,139",139,One list row,D2-139,D2-139,Granite(Building Stone),Garnet Biotite Gneiss,Enadimangalam,Thottam,1
+KQF-687-1,KQF-687,Pathanamthitta,,,No numeric code,,,,,,,
+KQF-688-1,KQF-688,Pathanamthitta,"134,141,459",134,One list row,D2-134,D2-134,Granite(Building Stone),Garnet Biotite Gneiss,Enadimangalam,Skinnarpuram,2
+KQF-688-2,KQF-688,Pathanamthitta,"134,141,459",141,One list row,D2-141,D2-141,Granite(Building Stone),Garnet Biotite Gneiss,Enadimangalam,Skinnerpuram,1
+KQF-688-3,KQF-688,Pathanamthitta,"134,141,459",459,One list row,D2-459,D2-459,Granite(Building Stone),Charnockite,Enadimangalam,Skinnerpuram,1
+KQF-689-1,KQF-689,Pathanamthitta,,,No numeric code,,,,,,,
+KQF-690-1,KQF-690,Pathanamthitta,Un,,No numeric code,,,,,,,
+KQF-691-1,KQF-691,Pathanamthitta,,,No numeric code,,,,,,,
+KQF-692-1,KQF-692,Pathanamthitta,Un,,No numeric code,,,,,,,
+KQF-693-1,KQF-693,Pathanamthitta,"99,100,101,1 02,103,104,1 05,106,107,1 08,109,110,1 11,112,461",,Review cell,,,,,,,
+KQF-694-1,KQF-694,Pathanamthitta,,,No numeric code,,,,,,,
+KQF-695-1,KQF-695,Pathanamthitta,Un,,No numeric code,,,,,,,
+KQF-696-1,KQF-696,Pathanamthitta,,,No numeric code,,,,,,,
+KQF-697-1,KQF-697,Pathanamthitta,"128,129,130, 131,Unknow n",,Review cell,,,,,,,
+KQF-698-1,KQF-698,Pathanamthitta,97,97,One list row,D2-97,D2-97,Granite(Building Stone),Garnet Biotite Gneiss,Kadampanadu,Thuviyoor,1
+KQF-699-1,KQF-699,Pathanamthitta,96,96,One list row,D2-96,D2-96,Granite(Building Stone),Garnet Biotite Gneiss,Kadampanadu,Mannadi,2
+KQF-700-1,KQF-700,Pathanamthitta,507,507,One list row,D2-507,D2-507,Granite(Building Stone),Charnockite,Chittar- Seethathode,Valupara,1
+KQF-701-1,KQF-701,Pathanamthitta,375,375,One list row,D2-375,D2-375,Granite(Building Stone),Charnockite,Chittar- Seethathode,Pampini,1
+KQF-702-1,KQF-702,Pathanamthitta,Unknown,,No numeric code,,,,,,,
+KQF-703-1,KQF-703,Pathanamthitta,374,374,One list row,D2-374,D2-374,Granite(Building Stone),Migmatite,Chittar- Seethathode,Pampini/Panniyar Colony,1
+KQF-704-1,KQF-704,Pathanamthitta,"377,No code*4",,Review cell,,,,,,,
+KQF-705-1,KQF-705,Pathanamthitta,,,No numeric code,,,,,,,
+KQF-706-1,KQF-706,Pathanamthitta,,,No numeric code,,,,,,,
+KQF-707-1,KQF-707,Pathanamthitta,,,No numeric code,,,,,,,
+KQF-708-1,KQF-708,Pathanamthitta,,,No numeric code,,,,,,,
+KQF-709-1,KQF-709,Pathanamthitta,Unknown,,No numeric code,,,,,,,
+KQF-710-1,KQF-710,Pathanamthitta,"258, No code",,Review cell,,,,,,,
+KQF-711-1,KQF-711,Pathanamthitta,,,No numeric code,,,,,,,
+KQF-712-1,KQF-712,Pathanamthitta,Unknown,,No numeric code,,,,,,,
+KQF-713-1,KQF-713,Pathanamthitta,Unknown,,No numeric code,,,,,,,
+KQF-714-1,KQF-714,Pathanamthitta,,,No numeric code,,,,,,,
+KQF-715-1,KQF-715,Pathanamthitta,"255, 256, 289, 261, 262, 259, 260",255,One list row,D2-255,D2-255,Granite(Building Stone),Charnockite,Malayalappuzha,Uppidumpara,1
+KQF-715-2,KQF-715,Pathanamthitta,"255, 256, 289, 261, 262, 259, 260",256,One list row,D2-256,D2-256,Granite(Building Stone),Charnockite,Malayalappuzha,Nalloor,1
+KQF-715-3,KQF-715,Pathanamthitta,"255, 256, 289, 261, 262, 259, 260",289,One list row,D2-289,D2-289,Granite(Building Stone),Charnockite,Malayalappuzha,Nalloor,1
+KQF-715-4,KQF-715,Pathanamthitta,"255, 256, 289, 261, 262, 259, 260",261,One list row,D2-261,D2-261,Granite(Building Stone),Charnockite,Malayalappuzha,Erampathodu,1
+KQF-715-5,KQF-715,Pathanamthitta,"255, 256, 289, 261, 262, 259, 260",262,One list row,D2-262,D2-262,Granite(Building Stone),Charnockite,Malayalappuzha,Erampathodu,1
+KQF-715-6,KQF-715,Pathanamthitta,"255, 256, 289, 261, 262, 259, 260",259,One list row,D2-259,D2-259,Granite(Building Stone),Charnockite,Malayalappuzha,Erampathodu,1
+KQF-715-7,KQF-715,Pathanamthitta,"255, 256, 289, 261, 262, 259, 260",260,One list row,D2-260,D2-260,Granite(Building Stone),Charnockite,Malayalappuzha,Erampathodu,1
+KQF-716-1,KQF-716,Pathanamthitta,,,No numeric code,,,,,,,
+KQF-717-1,KQF-717,Pathanamthitta,,,No numeric code,,,,,,,
+KQF-718-1,KQF-718,Pathanamthitta,73,73,One list row,D2-73,D2-73,Granite(Building Stone),Charnockite,Konnithazham,Kaithakunnu,1
+KQF-719-1,KQF-719,Pathanamthitta,"66,67,68,70,69",66,One list row,D2-66,D2-66,Granite(Building Stone),Charnockite,Konnithazham,Anjilikunnam,1
+KQF-719-2,KQF-719,Pathanamthitta,"66,67,68,70,69",67,One list row,D2-67,D2-67,Granite(Building Stone),Charnockite,Konnithazham,Anjilikunnu,1
+KQF-719-3,KQF-719,Pathanamthitta,"66,67,68,70,69",68,One list row,D2-68,D2-68,Granite(Building Stone),Charnockite,Konnithazham,Anjilikunnu,1
+KQF-719-4,KQF-719,Pathanamthitta,"66,67,68,70,69",70,One list row,D2-70,D2-70,Granite(Building Stone),Charnockite,Konnithazham,Anjilikunnu,1
+KQF-719-5,KQF-719,Pathanamthitta,"66,67,68,70,69",69,One list row,D2-69,D2-69,Granite(Building Stone),Charnockite,Konnithazham,Kozhencherry,1
+KQF-720-1,KQF-720,Pathanamthitta,,,No numeric code,,,,,,,
+KQF-721-1,KQF-721,Pathanamthitta,,,No numeric code,,,,,,,
+KQF-722-1,KQF-722,Pathanamthitta,,,No numeric code,,,,,,,
+KQF-723-1,KQF-723,Pathanamthitta,"71, No code",,Review cell,,,,,,,
+KQF-724-1,KQF-724,Pathanamthitta,,,No numeric code,,,,,,,
+KQF-725-1,KQF-725,Pathanamthitta,"264,265,266,2 67,268,269",,Review cell,,,,,,,
+KQF-726-1,KQF-726,Pathanamthitta,,,No numeric code,,,,,,,
+KQF-727-1,KQF-727,Pathanamthitta,,,No numeric code,,,,,,,
+KQF-728-1,KQF-728,Pathanamthitta,,,No numeric code,,,,,,,
+KQF-729-1,KQF-729,Pathanamthitta,"468,469,471,4 72,466,1,463,4 67,3,41",,Review cell,,,,,,,
+KQF-730-1,KQF-730,Pathanamthitta,,,No numeric code,,,,,,,
+KQF-731-1,KQF-731,Pathanamthitta,Un,,No numeric code,,,,,,,
+KQF-732-1,KQF-732,Pathanamthitta,,,No numeric code,,,,,,,
+KQF-733-1,KQF-733,Pathanamthitta,"464, 465, No code",,Review cell,,,,,,,
+KQF-734-1,KQF-734,Pathanamthitta,,,No numeric code,,,,,,,
+KQF-735-1,KQF-735,Pathanamthitta,,,No numeric code,,,,,,,
+KQF-736-1,KQF-736,Pathanamthitta,270,270,One list row,D2-270,D2-270,Granite(Building Stone),Garnet Biotite Gneiss,Pramadom,Vattakulanji,1
+KQF-737-1,KQF-737,Pathanamthitta,Un,,No numeric code,,,,,,,
+KQF-738-1,KQF-738,Pathanamthitta,"7,8,488",7,One list row,D2-7,D2-7,Granite(Building Stone),Charnockite,Iravon,Thavalappara,1
+KQF-738-2,KQF-738,Pathanamthitta,"7,8,488",8,One list row,D2-8,D2-8,Granite(Building Stone),Charnockite,Iravon,Thavalappara,1
+KQF-738-3,KQF-738,Pathanamthitta,"7,8,488",488,One list row,D2-488,D2-488,Granite(Building Stone),Charnockite,Iravon,Thavalappara,1
+KQF-739-1,KQF-739,Pathanamthitta,247,247,One list row,D2-247,D2-247,Granite(Building Stone),Garnet Biotite Gneiss,Pramadom,Mallasseri,1
+KQF-740-1,KQF-740,Pathanamthitta,"484,Un",,Review cell,,,,,,,
+KQF-741-1,KQF-741,Pathanamthitta,"486,487,Un",,Review cell,,,,,,,
+KQF-742-1,KQF-742,Pathanamthitta,,,No numeric code,,,,,,,
+KQF-743-1,KQF-743,Pathanamthitta,"238, 239, 240, 241, 242, 243, 244, 245",238,One list row,D2-238,D2-238,Granite(Building Stone),Garnet Biotite Gneiss,Vallicode,Vazhamuttom,1
+KQF-743-2,KQF-743,Pathanamthitta,"238, 239, 240, 241, 242, 243, 244, 245",239,One list row,D2-239,D2-239,Granite(Building Stone),Garnet Biotite Gneiss,Vallicode,Vazhamuttom east,1
+KQF-743-3,KQF-743,Pathanamthitta,"238, 239, 240, 241, 242, 243, 244, 245",240,One list row,D2-240,D2-240,Granite(Building Stone),Garnet Biotite Gneiss,Vallicode,Vazhamuttom east,1
+KQF-743-4,KQF-743,Pathanamthitta,"238, 239, 240, 241, 242, 243, 244, 245",241,One list row,D2-241,D2-241,Granite(Building Stone),Garnet Biotite Gneiss,Vallicode,Vazhamuttom east,1
+KQF-743-5,KQF-743,Pathanamthitta,"238, 239, 240, 241, 242, 243, 244, 245",242,One list row,D2-242,D2-242,Granite(Building Stone),Garnet Biotite Gneiss,Vallicode,Vazhamuttom East,1
+KQF-743-6,KQF-743,Pathanamthitta,"238, 239, 240, 241, 242, 243, 244, 245",243,One list row,D2-243,D2-243,Granite(Building Stone),Garnet Biotite Gneiss,Vallicode,Vazhamuttom East,1
+KQF-743-7,KQF-743,Pathanamthitta,"238, 239, 240, 241, 242, 243, 244, 245",244,One list row,D2-244,D2-244,Granite(Building Stone),Garnet Biotite Gneiss,Vallicode,Vazhamuttom east,1
+KQF-743-8,KQF-743,Pathanamthitta,"238, 239, 240, 241, 242, 243, 244, 245",245,One list row,D2-245,D2-245,Granite(Building Stone),Garnet Biotite Gneiss,Vallicode,Vazhamuttom east,1
+KQF-744-1,KQF-744,Pathanamthitta,,,No numeric code,,,,,,,
+KQF-745-1,KQF-745,Pathanamthitta,,,No numeric code,,,,,,,
+KQF-746-1,KQF-746,Pathanamthitta,"246, No code*5",,Review cell,,,,,,,
+KQF-747-1,KQF-747,Pathanamthitta,,,No numeric code,,,,,,,
+KQF-748-1,KQF-748,Pathanamthitta,,,No numeric code,,,,,,,
+KQF-749-1,KQF-749,Pathanamthitta,,,No numeric code,,,,,,,
+KQF-750-1,KQF-750,Pathanamthitta,,,No numeric code,,,,,,,
+KQF-751-1,KQF-751,Pathanamthitta,,,No numeric code,,,,,,,
+KQF-752-1,KQF-752,Pathanamthitta,Un,,No numeric code,,,,,,,
+KQF-753-1,KQF-753,Pathanamthitta,"249,250,Unkn own*2",,Review cell,,,,,,,
+KQF-754-1,KQF-754,Pathanamthitta,,,No numeric code,,,,,,,
+KQF-755-1,KQF-755,Pathanamthitta,,,No numeric code,,,,,,,
+KQF-756-1,KQF-756,Pathanamthitta,"190,192,197,1 98,199,200,20 1,202,203,209",,Review cell,,,,,,,
+KQF-757-1,KQF-757,Pathanamthitta,,,No numeric code,,,,,,,
+KQF-758-1,KQF-758,Pathanamthitta,,,No numeric code,,,,,,,
+KQF-759-1,KQF-759,Pathanamthitta,,,No numeric code,,,,,,,
+KQF-760-1,KQF-760,Pathanamthitta,,,No numeric code,,,,,,,
+KQF-761-1,KQF-761,Pathanamthitta,,,No numeric code,,,,,,,
+KQF-762-1,KQF-762,Pathanamthitta,"204,205,206,2 07,208,248",,Review cell,,,,,,,
+KQF-763-1,KQF-763,Pathanamthitta,,,No numeric code,,,,,,,
+KQF-764-1,KQF-764,Pathanamthitta,"193,194,195,1 96",,Review cell,,,,,,,
+KQF-765-1,KQF-765,Pathanamthitta,,,No numeric code,,,,,,,
+KQF-766-1,KQF-766,Pathanamthitta,,,No numeric code,,,,,,,
+KQF-767-1,KQF-767,Pathanamthitta,"80,185",80,One list row,D2-80,D2-80,Granite(Building Stone),Garnet Biotite Gneiss,Vallicode,Pambukuzhy,1
+KQF-767-2,KQF-767,Pathanamthitta,"80,185",185,One list row,D2-185,D2-185,Granite(Building Stone),Charnockite,Vallicode,Jnekkumnilam,1
+KQF-768-1,KQF-768,Pathanamthitta,350,350,One list row,D2-350,D2-350,Granite(Building Stone),Charnockite,Konni,Eliyarackal,1
+KQF-769-1,KQF-769,Pathanamthitta,Un,,No numeric code,,,,,,,
+KQF-770-1,KQF-770,Pathanamthitta,"186,188,Unkn own,189",,Review cell,,,,,,,
+KQF-771-1,KQF-771,Pathanamthitta,,,No numeric code,,,,,,,
+KQF-772-1,KQF-772,Pathanamthitta,"237, No code*2",,Review cell,,,,,,,
+KQF-773-1,KQF-773,Pathanamthitta,,,No numeric code,,,,,,,
+KQF-774-1,KQF-774,Pathanamthitta,,,No numeric code,,,,,,,
+KQF-775-1,KQF-775,Pathanamthitta,Un,,No numeric code,,,,,,,
+KQF-776-1,KQF-776,Pathanamthitta,"476,Un",,Review cell,,,,,,,
+KQF-777-1,KQF-777,Pathanamthitta,"474,473",474,One list row,D2-474,D2-474,Granite(Building Stone),Charnockite,V.Kottayam,Mupramon,1
+KQF-777-2,KQF-777,Pathanamthitta,"474,473",473,One list row,D2-473,D2-473,Granite(Building Stone),Charnockite,V.Kottayam,Mupramon,1
+KQF-778-1,KQF-778,Pathanamthitta,236,236,One list row,D2-236,D2-236,Granite(Building Stone),Charnockite,Aruvapulam,Adavikuzhi,1
+KQF-779-1,KQF-779,Pathanamthitta,233,233,One list row,D2-233,D2-233,Granite(Building Stone),Charnockite,Aruvapulam,Oottupara,1
+KQF-780-1,KQF-780,Pathanamthitta,477,477,One list row,D2-477,D2-477,Granite(Building Stone),Charnockite,Aruvapulam,Kallelil,1
+KQF-781-1,KQF-781,Pathanamthitta,"234,235,478",234,One list row,D2-234,D2-234,Granite(Building Stone),Charnockite,Aruvapulam,Oottupara,1
+KQF-781-2,KQF-781,Pathanamthitta,"234,235,478",235,One list row,D2-235,D2-235,Granite(Building Stone),Charnockite,Aruvapulam,Oottupara,1
+KQF-781-3,KQF-781,Pathanamthitta,"234,235,478",478,One list row,D2-478,D2-478,Granite(Building Stone),Charnockite,Aruvapulam,Oottupara,1
+KQF-782-1,KQF-782,Pathanamthitta,,,No numeric code,,,,,,,
+KQF-783-1,KQF-783,Pathanamthitta,,,No numeric code,,,,,,,
+KQF-784-1,KQF-784,Pathanamthitta,"479, 232, 231, 227",479,One list row,D2-479,D2-479,Granite(Building Stone),Charnockite,Aruvapulam,Oottupara,1
+KQF-784-2,KQF-784,Pathanamthitta,"479, 232, 231, 227",232,One list row,D2-232,D2-232,Granite(Building Stone),Charnockite,Aruvapulam,Muthupezhunkal,1
+KQF-784-3,KQF-784,Pathanamthitta,"479, 232, 231, 227",231,One list row,D2-231,D2-231,Granite(Building Stone),Charnockite,Aruvapulam,Muthupezhunkal,1
+KQF-784-4,KQF-784,Pathanamthitta,"479, 232, 231, 227",227,One list row,D2-227,D2-227,Granite(Building Stone),Charnockite,Aruvapulam,Muthupezhunkal,1
+KQF-785-1,KQF-785,Pathanamthitta,"228,229,230",228,One list row,D2-228,D2-228,Granite(Building Stone),Charnockite,Aruvapulam,Muthupezhunkal,1
+KQF-785-2,KQF-785,Pathanamthitta,"228,229,230",229,One list row,D2-229,D2-229,Granite(Building Stone),Charnockite,Aruvapulam,Muthupezhunkal,1
+KQF-785-3,KQF-785,Pathanamthitta,"228,229,230",230,One list row,D2-230,D2-230,Granite(Building Stone),Charnockite,Aruvapulam,Muthupezhunkal,1
+KQF-786-1,KQF-786,Pathanamthitta,,,No numeric code,,,,,,,
+KQF-787-1,KQF-787,Pathanamthitta,,,No numeric code,,,,,,,
+KQF-788-1,KQF-788,Pathanamthitta,Un,,No numeric code,,,,,,,
+KQF-789-1,KQF-789,Pathanamthitta,Un,,No numeric code,,,,,,,
+KQF-790-1,KQF-790,Pathanamthitta,,,No numeric code,,,,,,,
+KQF-791-1,KQF-791,Pathanamthitta,,,No numeric code,,,,,,,
+KQF-792-1,KQF-792,Pathanamthitta,Un,,No numeric code,,,,,,,
+KQF-793-1,KQF-793,Pathanamthitta,"351, 352, 354",351,One list row,D2-351,D2-351,Granite(Building Stone),Biotite Gneiss,Aruvapulam,Kulathumon,1
+KQF-793-2,KQF-793,Pathanamthitta,"351, 352, 354",352,One list row,D2-352,D2-352,Granite(Building Stone),Biotite Gneiss,Aruvapulam,Kulathumon,1
+KQF-793-3,KQF-793,Pathanamthitta,"351, 352, 354",354,One list row,D2-354,D2-354,Granite(Building Stone),Biotite Gneiss,Aruvapulam,,1
+KQF-794-1,KQF-794,Pathanamthitta,,,No numeric code,,,,,,,
+KQF-795-1,KQF-795,Pathanamthitta,"19,225,221",19,One list row,D2-19,D2-19,Granite(Building Stone),Charnockite,Koodal,Pakkandam,1
+KQF-795-2,KQF-795,Pathanamthitta,"19,225,221",225,One list row,D2-225,D2-225,Granite(Building Stone),Garnet Biotite Gneiss,Koodal,Pakkandam,1
+KQF-795-3,KQF-795,Pathanamthitta,"19,225,221",221,One list row,D2-221,D2-221,Granite(Building Stone),Cordierite Gneiss,Koodal,Athirunkal,1
+KQF-796-1,KQF-796,Pathanamthitta,24,24,One list row,D2-24,D2-24,Granite(Building Stone),Charnockite,Koodal,Athirunkal,1
+KQF-797-1,KQF-797,Pathanamthitta,"14,11,12,13,15 ,16,17,223,224 ,18",14,One list row,D2-14,D2-14,Granite(Building Stone),Charnockite,Koodal,Athirunkal,1
+KQF-797-2,KQF-797,Pathanamthitta,"14,11,12,13,15 ,16,17,223,224 ,18",11,One list row,D2-11,D2-11,Granite(Building Stone),Charnockite,Koodal,Pakkandam,1
+KQF-797-3,KQF-797,Pathanamthitta,"14,11,12,13,15 ,16,17,223,224 ,18",12,One list row,D2-12,D2-12,Granite(Building Stone),Charnockite,Koodal,Pakkandam,1
+KQF-797-4,KQF-797,Pathanamthitta,"14,11,12,13,15 ,16,17,223,224 ,18",13,One list row,D2-13,D2-13,Granite(Building Stone),Charnockite,Koodal,Athirunkal,1
+KQF-797-5,KQF-797,Pathanamthitta,"14,11,12,13,15 ,16,17,223,224 ,18",15,One list row,D2-15,D2-15,Granite(Building Stone),Charnockite,Koodal,Athirunkal,1
+KQF-797-6,KQF-797,Pathanamthitta,"14,11,12,13,15 ,16,17,223,224 ,18",16,One list row,D2-16,D2-16,Granite(Building Stone),Charnockite,Koodal,Pakkandam,1
+KQF-797-7,KQF-797,Pathanamthitta,"14,11,12,13,15 ,16,17,223,224 ,18",17,One list row,D2-17,D2-17,Granite(Building Stone),Charnockite,Koodal,Athirunkal,1
+KQF-797-8,KQF-797,Pathanamthitta,"14,11,12,13,15 ,16,17,223,224 ,18",223,One list row,D2-223,D2-223,Granite(Building Stone),Garnet Biotite Gneiss,Koodal,Pakkandam,1
+KQF-797-9,KQF-797,Pathanamthitta,"14,11,12,13,15 ,16,17,223,224 ,18",224,One list row,D2-224,D2-224,Granite(Building Stone),Garnet Biotite Gneiss,Koodal,Pakkandam,1
+KQF-797-10,KQF-797,Pathanamthitta,"14,11,12,13,15 ,16,17,223,224 ,18",18,One list row,D2-18,D2-18,Granite(Building Stone),Charnockite,Koodal,Athirunkal,1
+KQF-798-1,KQF-798,Pathanamthitta,,,No numeric code,,,,,,,
+KQF-799-1,KQF-799,Pathanamthitta,,,No numeric code,,,,,,,
+KQF-800-1,KQF-800,Pathanamthitta,10,10,One list row,D2-10,D2-10,Granite(Building Stone),Charnockite,Koodal,Pakkandam,1
+KQF-801-1,KQF-801,Pathanamthitta,"344,Unknown",,Review cell,,,,,,,
+KQF-802-1,KQF-802,Pathanamthitta,"23,454,Unkno wn,453",,Review cell,,,,,,,
+KQF-803-1,KQF-803,Pathanamthitta,,,No numeric code,,,,,,,
+KQF-804-1,KQF-804,Pathanamthitta,,,No numeric code,,,,,,,
+KQF-805-1,KQF-805,Pathanamthitta,"20,22,222",20,One list row,D2-20,D2-20,Granite(Building Stone),Cordierite Gneiss,Kalanjoor,Athirunkal,1
+KQF-805-2,KQF-805,Pathanamthitta,"20,22,222",22,One list row,D2-22,D2-22,Granite(Building Stone),Cordierite Gneiss,Kalanjoor,Athirunkal,1
+KQF-805-3,KQF-805,Pathanamthitta,"20,22,222",222,One list row,D2-222,D2-222,Granite(Building Stone),Charnockite,Koodal,,1
+KQF-806-1,KQF-806,Pathanamthitta,220,220,One list row,D2-220,D2-220,Granite(Building Stone),Garnet Biotite Gneiss,Kalanjoor,Poomaruthumkuzhi,1
+KQF-807-1,KQF-807,Pathanamthitta,"345,346,347,3 48,349,446, No code",,Review cell,,,,,,,
+KQF-808-1,KQF-808,Pathanamthitta,,,No numeric code,,,,,,,
+KQF-809-1,KQF-809,Pathanamthitta,"42, No code",,Review cell,,,,,,,
+KQF-810-1,KQF-810,Pathanamthitta,,,No numeric code,,,,,,,
+KQF-811-1,KQF-811,Pathanamthitta,212 213 214 215 216 218 457 458 219,,Review cell,,,,,,,
+KQF-812-1,KQF-812,Pathanamthitta,"47,49,50,217",47,One list row,D2-47,D2-47,Granite(Building Stone),Migmatite,Kalanjoor,Vellamthetti,1
+KQF-812-2,KQF-812,Pathanamthitta,"47,49,50,217",49,One list row,D2-49,D2-49,Granite(Building Stone),Migmatite,Kalanjoor,Vellamthetti,1
+KQF-812-3,KQF-812,Pathanamthitta,"47,49,50,217",50,One list row,D2-50,D2-50,Granite(Building Stone),Migmatite,Kalanjoor,Vellamthetti,1
+KQF-812-4,KQF-812,Pathanamthitta,"47,49,50,217",217,One list row,D2-217,D2-217,Granite(Building Stone),Garnet Biotite Gneiss,Kalanjoor,Vellamthetti,1
+KQF-813-1,KQF-813,Pathanamthitta,210,210,One list row,D2-210,D2-210,Granite(Building Stone),Charnockitic Gneiss,Kalanjoor,Kanchode,1

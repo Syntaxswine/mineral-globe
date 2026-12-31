@@ -261,6 +261,8 @@ def generate():
     austrian.register(put,links)
     import wit
     wit.register(put,links)
+    import ghat
+    ghat.register(put,links)
     import pamir
     pamir.register(put,links)
     import terrace

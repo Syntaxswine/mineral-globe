@@ -1,0 +1,12 @@
+﻿key,locality,file,page,locator,first,second,evidence,limit
+1,Mannantala,osa.pdf,14,"Reaction i, Fig. 3, Table 1","Garnet, biotite and quartz",Orthopyroxene and feldspars,Reactant and product interpretation,A traverse compares places. The reaction is inferred with textures. Do not read distances as ages.
+2,Mannantala,osa.pdf,23,Discussion of reaction iii,6.5 cc biotite loss,1.8 cc pyroxene predicted,Test of a biotite-only explanation,Observed 4.6 vol% orthopyroxene exceeds that yield. The authors also consider garnet breakdown.
+3,Ponmudi,fi1.pdf,7,"Fig. 8, 16JT4",Garnet,Orthopyroxene,Smaller enclosed remnants support replacement,Do not silently treat Fig. 9 as the same numbered sample.
+4,Ponmudi,fi1.pdf,8,"Fig. 9, 16JT6",Garnet,Orthopyroxene,Replacement with quartz and plagioclase,The inclusion discussion distinguishes hosts. Individual readings lack a numbered cavity.
+5,Ponmudi,fi1.pdf,8,Fig. 9 caption and §3.2.1,Orthopyroxene and Fe–Ti oxide,Quartz-bearing microvein,Crosscutting,Timing of any individual inclusion relative to the cut is unresolved.
+6,Kottavattam,fi1.pdf,9,"Fig. 10, 16JT2",Foliated paragneiss,Charnockite,Fabric lost across contact,A cavity is visible. No inclusion chemistry on this slab.
+7,Kottavattom,tour.pdf,9,Printed p. 122,Garnet–biotite gneiss,Charnockite pods and veins,Field association,No link to code 242 or to a particular slab.
+8,Nellikkala,tour.pdf,9,Printed p. 122,Orthopyroxene,Cordierite rim,Rim on incipient charnockite grains,Separate from cordierite around pegmatitic garnet.
+9,Nellikkala,tour.pdf,9,Printed p. 122,Garnet,Cordierite surround,Pegmatitic rocks,Spatial enclosure alone cannot date both populations.
+10,Manali,nasa77.pdf,2,Printed p. 160,Folded banded charnockite and gneiss,Incipient charnockite,Crosscutting,A later generation can carry the earlier rock name.
+11,Chigargunta,fi4.pdf,3,Fluid Inclusion Studies,Isolated type I and clusters,Type II also on intragranular trails,Primary and pseudosecondary interpretation,Both types occur in clusters. Do not turn two fluid classes into a fixed sequence.

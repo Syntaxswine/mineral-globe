@@ -38,7 +38,7 @@ def verify(data,rows,table,manifest,original):
     pairs=load('Maus-overlap')
     counts=load('Maus-coverage')
     assert len(data['maus'])==manifest['maus_areas']==44927
-    assert len(matches)==manifest['maus_pairs']==25906 and len({r['record']for r in matches})==25681
+    assert len(matches)==manifest['maus_pairs']==25907 and len({r['record']for r in matches})==25682
     assert len(areas)==44929 and len(controls)==145 and len(pairs)==36639 and len(counts)==251
     assert not any(key.startswith('MV-')for key in rows)
     assert {int(x['fid'])for x in areas if not x['positions']}=={44005,44649}
