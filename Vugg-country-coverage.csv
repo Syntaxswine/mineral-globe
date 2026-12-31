@@ -107,7 +107,7 @@ IR,"Iran, Islamic Republic of",Iran,434,4,MRDS 173 · MEA 122 · SWA 92 · GIO 1
 IQ,Iraq,Iraq,22,0,MRDS 19 · MEA 2 · PH 1,Multiple inventories,country-list,22,4,4,0,4
 IE,Ireland,Ireland,24786,13923,IAA 18547 · IAP 6007 · IEQ 211 · MRDS 12 · WU 3 · EUR 3 · EMD 2 · PH 1,Multiple inventories,country-list,24545,5,8,0,5
 IM,Isle of Man,Isle of Man,28,2,ISL 28,Single inventory,country-list,23,0,0,0,0
-IL,Israel,Israel,16,2,MRDS 11 · PH 4 · MEA 1,Multiple inventories,country-list,10,21,21,0,21
+IL,Israel,Israel,20,2,MRDS 11 · PH 4 · HIL 4 · MEA 1,Multiple inventories,country-list,14,21,21,1,20
 IT,Italy,Italy,6360,154,LOM 3234 · GMA 2965 · MRDS 68 · PLY 44 · EUR 38 · EMD 10 · GCO 1,Multiple inventories,country-list,6340,27,36,0,27
 JM,Jamaica,Jamaica,188,0,MRDS 177 · LMF 5 · WU 3 · LAC 3,Multiple inventories,country-list,184,7,7,0,7
 JP,Japan,Japan,12012,0,GSJ 10411 · JGR 1187 · MRDS 230 · NEA 159 · ASI 23 · PH 1 · GCO 1,Multiple inventories,country-list,11758,45,46,11,34
@@ -148,7 +148,7 @@ MC,Monaco,,0,0,,No rows,country-list,3,0,0,0,0
 MN,Mongolia,Mongolia,1137,0,MCA 753 · MNF 178 · NEA 46 · IPP 43 · GCO 26 · QIN 24 · MCL 19 · WQC 17 · ASI 13 · GIO 10 · MRDS 6 · WU 2,Multiple inventories,country-list,1137,19,31,13,6
 ME,Montenegro,Montenegro,5,0,EUR 2 · MRDS 2 · GCO 1,Multiple inventories,country-list,5,2,3,0,2
 MS,Montserrat,Montserrat,1,0,MSA 1,Single inventory,country-list,1,0,0,0,0
-MA,Morocco,Morocco,138,3,MRDS 57 · AFR 40 · MXA 29 · PH 8 · PLY 3 · GIO 1,Multiple inventories,country-list,133,58,64,6,52
+MA,Morocco,Morocco,1290,3,MCQ 1152 · MRDS 57 · AFR 40 · MXA 29 · PH 8 · PLY 3 · GIO 1,Multiple inventories,country-list,1285,58,64,6,52
 MZ,Mozambique,Mozambique,50,0,AFR 18 · MXA 15 · MRDS 11 · GCO 3 · WU 2 · WQC 1,Multiple inventories,country-list,51,21,26,3,18
 MM,Myanmar,Burma,347,0,KRE 246 · MRDS 60 · IPP 26 · GCO 9 · QIN 3 · ASI 2 · DIA 1,Multiple inventories,country-list,318,302,305,253,49
 NA,Namibia,Namibia,99,0,MRDS 40 · AFR 27 · MXA 23 · PH 5 · WU 3 · GIO 1,Multiple inventories,country-list,93,33,39,5,28
@@ -159,7 +159,7 @@ NC,New Caledonia,New Caledonia,190,58,NCQ 62 · NCM 42 · IPP 31 · NCR 27 · AS
 NZ,New Zealand,New Zealand,7146,0,NZA 5132 · NZQ 1117 · NZG 679 · MRDS 132 · IPP 29 · GCO 25 · ASI 15 · WQC 11 · WU 3 · GIO 2 · QIN 1,Multiple inventories,country-list,6706,9,16,6,3
 NI,Nicaragua,Nicaragua,43,0,MRDS 38 · LMF 3 · LAC 2,Multiple inventories,country-list,44,5,5,0,5
 NE,Niger,Niger,22,0,MXA 9 · MRDS 7 · AFR 5 · GCO 1,Multiple inventories,country-list,23,8,9,3,5
-NG,Nigeria,Nigeria,65,0,AFR 33 · GCO 13 · MXA 9 · MRDS 5 · WQC 4 · GIO 1,Multiple inventories,country-list,64,81,89,0,81
+NG,Nigeria,Nigeria,67,0,AFR 33 · GCO 13 · MXA 9 · MRDS 5 · WQC 4 · OBG 2 · GIO 1,Multiple inventories,country-list,66,81,89,0,81
 NU,Niue,Niue,2,0,PAC 2,Single inventory,country-list,2,0,0,0,0
 NF,Norfolk Island,Norfolk Island,1,0,ARE 1,Single inventory,country-list,1,0,0,0,0
 MK,North Macedonia,Macedonia,24,8,PLY 8 · EUR 7 · MRDS 6 · GCO 3,Multiple inventories,country-list,24,19,27,0,19

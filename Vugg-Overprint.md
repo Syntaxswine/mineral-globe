@@ -1,5 +1,7 @@
 # When does a change on the map mean a later event?
 
+[**Control for phase first.**](Vugg-Grove.md) In Australia a single inclusion trail contains vapour with higher median copper and brine with higher median lead. [Compare the 54 candidate areas](Vugg-Grove-areas.csv) with the mineral markers in the crystal.
+
 [**What grew beneath the covellite?**](https://syntaxswine.github.io/mineral-globe/#registers/rift/section/105496) A 1966 survey describes two different substrates in the same Australian district. Compare [the two observations and the Greek countercheck](Vugg-Rift.md) with the [54-area sulphide screen](Vugg-Rift-windows.csv).
 
 [**What if all six samples reduce to quartz?**](https://syntaxswine.github.io/mineral-globe/#registers/ghat/traverse/M4) In Kerala, the measured abundance of biotite and K-feldspar changes sharply across a charnockite band. Only quartz survives an exact-name comparison with the 54 areas. Check [the traverse, the original carbon plot and 27 groups to revisit](Vugg-Ghat.md) before inferring a process from a list.

@@ -37,6 +37,8 @@ Their means and ranges for ice, homogenization and diagnostic salinity reproduce
 
 [Explore the section and filter by working](https://syntaxswine.github.io/mineral-globe/#field-notes/bukuka) · [32 references](Vugg-Arctic-working_mentions.csv) · [Eight sectors](Vugg-Arctic-sectors.csv) · [Event register](Vugg-Arctic-events.csv)
 
+[Fersman’s archive](https://isaran.ru/delo/162859/) adds a lead for Bukuka and Belukha. [Check the catalogue scope](Vugg-Grove.md#a-separate-soviet-archive-lead) before using it.
+
 **The pit link remains open.** A catalogue of working numbers alone can produce a false match. Ozerov’s 1946 paper describes three uses of 18. All page numbers in the next table are printed pages. Subtract 79 to find the corresponding PDF page.
 
 | Object | What survives | What it can establish |

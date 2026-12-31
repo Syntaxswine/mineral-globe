@@ -949,3 +949,10 @@ __pycache__/
 !/source/occurrences/rift.py
 !/source/occurrences/rift.js
 !/source/occurrences/check_rift.cjs
+
+!/Vugg-Grove*.csv
+!/Vugg-Grove.json
+!/Vugg-Grove.md
+!/source/occurrences/grove.py
+!/source/occurrences/grove.js
+!/source/occurrences/check_grove.cjs

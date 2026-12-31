@@ -261,6 +261,8 @@ def generate():
     austrian.register(put,links)
     import wit
     wit.register(put,links)
+    import grove
+    grove.register(put,links)
     import rift
     rift.register(put,links)
     import ghat

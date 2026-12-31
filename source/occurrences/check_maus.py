@@ -38,7 +38,7 @@ def verify(data,rows,table,manifest,original):
     pairs=load('Maus-overlap')
     counts=load('Maus-coverage')
     assert len(data['maus'])==manifest['maus_areas']==44927
-    assert len(matches)==manifest['maus_pairs']==25908 and len({r['record']for r in matches})==25683
+    assert len(matches)==manifest['maus_pairs']==25932 and len({r['record']for r in matches})==25707
     assert len(areas)==44929 and len(controls)==145 and len(pairs)==36639 and len(counts)==251
     assert not any(key.startswith('MV-')for key in rows)
     assert {int(x['fid'])for x in areas if not x['positions']}=={44005,44649}
@@ -67,7 +67,7 @@ def verify(data,rows,table,manifest,original):
         for key,value in t.items():
             if key not in ('code','name'):assert abs(float(value)-by_code[t['code']][key])<.000001
     totals=sum(by_code.values(),Counter())
-    assert (totals['empty'],totals['open'],totals['mutual'])==(36743,20392,15199)
+    assert (totals['empty'],totals['open'],totals['mutual'])==(36735,20384,15199)
     assert ['XDR-D20',1] in ids['MV-31505'] and ['XMI-M380220',1] in ids['MV-31505']
     assert ['XDR-D111',1] not in ids['MV-31420'] and ['XMI-M326222692',1]in ids['MV-31420']
     if not original:return

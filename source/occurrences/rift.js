@@ -46,7 +46,7 @@ function riftView(focus,{go,repo,pick}){
   }
   function paint(){
    const r=filtered[sel.selectedIndex],body=$('rfRead'),permalink=s=>p(link('#registers/rift/'+tab+'/'+sel.value+s,'Direct link'))
-   body.innerHTML=render(r)+permalink('')
+   body.innerHTML=render(r)+(tab==='section'?p(go('grove/localities/'+r.key,'Compare nearby survey records')):tab==='windows'?p(go('grove/areas/'+r.key,'Compare Yankee growth markers')):'')+permalink('')
   }
   sel.onchange=paint
   paint()

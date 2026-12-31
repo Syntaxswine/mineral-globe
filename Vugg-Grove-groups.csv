@@ -1,0 +1,20 @@
+﻿key,sample,trail,event,phase,ids,n,salt_n,salt,Cu_n,Cu,Sn_n,Sn,Pb_n,Pb
+112,Yank 20C,trail 39,just after zircon + K-feldspar,Brine,112|113|115,3,3,28.8,3,184.0,2,40.5,3,2028.0
+114,Yank 20C,trail 39,just after zircon + K-feldspar,Vapour,114,1,1,8.9,1,1777.0,1,8.0,1,545.0
+116,Yank 20C,trail 33a,just after zircon + K-feldspar,Vapour,116|117|118|119|120|121,6,6,7.9,6,2930.0,3,314.0,6,510.0
+122,Yank 20C,trail 26,just after zircon + K-feldspar,Vapour,122|123|124,3,3,5.9,3,2005.0,3,131.0,3,319.0
+125,Yank 20C,trail 26,just after zircon + K-feldspar,Brine,125|126|127|128|129|130|131|132,8,8,27.95,6,450.5,7,418.0,8,2513.5
+133,Yank 20C,trail 33b,after zircon + K-feldspar,Vapour,133|134,2,2,4.8,2,7302.5,1,253.0,2,354.0
+135,Yank 20C,trail 36,after zircon + K-feldspar,Brine,135|136|137|138|139,5,5,28.8,4,311.5,5,318.0,5,2524.0
+140,Yank 20C,trail 37,between zircon and cassiterite · 1–6,Brine,140|141|142|143|144|145,6,6,30.65,6,300.0,5,526.0,6,2966.5
+146,Yank 20A,trail 5a*,before cassiterite 1 + ilmenite,Brine,146,1,1,28.7,1,149.0,1,159.0,1,2195.0
+147,Yank 20A,trail 4*,just before cassiterite 1 + ilmenite,Brine,147,1,1,31.5,1,605.0,0,,1,4893.0
+148,Yank 21,piece 26,before cassiterite 1 ?,Brine,148|149|150|151|152,5,5,35.2,5,147.0,4,361.0,5,3248.0
+153,Yank 20A,trail 5b*,between cassiterite 1 and 2,Brine,153,1,1,31.7,0,,1,390.0,1,2827.0
+154,Yank 21,piece 9,after cassiterite 1 / possibly after 2,Brine,154|155|156,3,3,32.8,1,177.0,2,169.5,3,2782.0
+161,Yank 21,piece 9,after cassiterite 3,Brine,161|162,2,2,15.75,0,,0,,2,981.0
+157,Yank 21,piece 17,after cassiterite 1,Brine,157|158|159|160,4,4,17.9,3,118.0,2,42.5,4,1396.0
+163,Yank 21,piece 7,after cassiterite 3 + tourmaline,Aqueous,163|164,2,2,3.7,0,,0,,2,188.5
+165,Yank 21,piece 2,between tourmaline and muscovite,Aqueous,165|167|168,3,3,0.1,1,5.4,1,4.9,2,83.1
+166,Yank 20A,trail 1*,between tourmaline and muscovite,Aqueous,166,1,1,4.5,0,,0,,1,108.0
+292,Yank 17,vapour 1–4,primary in embayment · separate context,Vapour,292|293|294|295,4,0,,4,10516.5,0,,4,578.0

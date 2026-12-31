@@ -1,0 +1,733 @@
+﻿key,analysis,sample,analyte,mass,unit,value,qualifier,page,locator,register
+112-Li,112,Yank 20C,Li,7,ppm,1280,LA-ICP-MS · Na calibrated,183,PDF 183 · p. 174 · upper · col. 4 · Li 7,183
+112-B,112,Yank 20C,B,11,ppm,1653,LA-ICP-MS · Na calibrated,183,PDF 183 · p. 174 · upper · col. 4 · B 11,183
+112-Na,112,Yank 20C,Na,23,wt%,6.76,Calculated internal standard,183,PDF 183 · p. 174 · upper · col. 4 · Na 23,183
+112-K,112,Yank 20C,K,39,wt%,4.16,LA-ICP-MS · Na calibrated,183,PDF 183 · p. 174 · upper · col. 4 · K 39,183
+112-Mn,112,Yank 20C,Mn,55,ppm,15126,LA-ICP-MS · Na calibrated,183,PDF 183 · p. 174 · upper · col. 4 · Mn 55,183
+112-Fe,112,Yank 20C,Fe,57,wt%,5.93,LA-ICP-MS · Na calibrated,183,PDF 183 · p. 174 · upper · col. 4 · Fe 57,183
+112-Cu,112,Yank 20C,Cu,65,ppm,340,LA-ICP-MS · Na calibrated,183,PDF 183 · p. 174 · upper · col. 4 · Cu 65,183
+112-Zn,112,Yank 20C,Zn,66,ppm,3524,LA-ICP-MS · Na calibrated,183,PDF 183 · p. 174 · upper · col. 4 · Zn 66,183
+112-As,112,Yank 20C,As,75,ppm,310,LA-ICP-MS · Na calibrated,183,PDF 183 · p. 174 · upper · col. 4 · As 75,183
+112-Sn,112,Yank 20C,Sn,118,ppm,32,LA-ICP-MS · Na calibrated,183,PDF 183 · p. 174 · upper · col. 4 · Sn 118,183
+112-W,112,Yank 20C,W,182,ppm,28,LA-ICP-MS · Na calibrated,183,PDF 183 · p. 174 · upper · col. 4 · W 182,183
+112-Pb,112,Yank 20C,Pb,208,ppm,2028,LA-ICP-MS · Na calibrated,183,PDF 183 · p. 174 · upper · col. 4 · Pb 208,183
+113-Li,113,Yank 20C,Li,7,ppm,1167,LA-ICP-MS · Na calibrated,183,PDF 183 · p. 174 · upper · col. 5 · Li 7,183
+113-B,113,Yank 20C,B,11,ppm,2363,LA-ICP-MS · Na calibrated,183,PDF 183 · p. 174 · upper · col. 5 · B 11,183
+113-Na,113,Yank 20C,Na,23,wt%,5.92,Calculated internal standard,183,PDF 183 · p. 174 · upper · col. 5 · Na 23,183
+113-K,113,Yank 20C,K,39,wt%,4.35,LA-ICP-MS · Na calibrated,183,PDF 183 · p. 174 · upper · col. 5 · K 39,183
+113-Mn,113,Yank 20C,Mn,55,ppm,15868,LA-ICP-MS · Na calibrated,183,PDF 183 · p. 174 · upper · col. 5 · Mn 55,183
+113-Fe,113,Yank 20C,Fe,57,wt%,4.22,LA-ICP-MS · Na calibrated,183,PDF 183 · p. 174 · upper · col. 5 · Fe 57,183
+113-Cu,113,Yank 20C,Cu,65,ppm,87,LA-ICP-MS · Na calibrated,183,PDF 183 · p. 174 · upper · col. 5 · Cu 65,183
+113-Zn,113,Yank 20C,Zn,66,ppm,3349,LA-ICP-MS · Na calibrated,183,PDF 183 · p. 174 · upper · col. 5 · Zn 66,183
+113-As,113,Yank 20C,As,75,ppm,38,LA-ICP-MS · Na calibrated,183,PDF 183 · p. 174 · upper · col. 5 · As 75,183
+113-Sn,113,Yank 20C,Sn,118,ppm,,Dash,183,PDF 183 · p. 174 · upper · col. 5 · Sn 118,183
+113-W,113,Yank 20C,W,182,ppm,3,LA-ICP-MS · Na calibrated,183,PDF 183 · p. 174 · upper · col. 5 · W 182,183
+113-Pb,113,Yank 20C,Pb,208,ppm,917,LA-ICP-MS · Na calibrated,183,PDF 183 · p. 174 · upper · col. 5 · Pb 208,183
+114-Li,114,Yank 20C,Li,7,ppm,822,LA-ICP-MS · Na calibrated,183,PDF 183 · p. 174 · upper · col. 6 · Li 7,183
+114-B,114,Yank 20C,B,11,ppm,3281,LA-ICP-MS · Na calibrated,183,PDF 183 · p. 174 · upper · col. 6 · B 11,183
+114-Na,114,Yank 20C,Na,23,wt%,2.92,Calculated internal standard,183,PDF 183 · p. 174 · upper · col. 6 · Na 23,183
+114-K,114,Yank 20C,K,39,wt%,1.06,LA-ICP-MS · Na calibrated,183,PDF 183 · p. 174 · upper · col. 6 · K 39,183
+114-Mn,114,Yank 20C,Mn,55,ppm,770,LA-ICP-MS · Na calibrated,183,PDF 183 · p. 174 · upper · col. 6 · Mn 55,183
+114-Fe,114,Yank 20C,Fe,57,wt%,0.30,LA-ICP-MS · Na calibrated,183,PDF 183 · p. 174 · upper · col. 6 · Fe 57,183
+114-Cu,114,Yank 20C,Cu,65,ppm,1777,LA-ICP-MS · Na calibrated,183,PDF 183 · p. 174 · upper · col. 6 · Cu 65,183
+114-Zn,114,Yank 20C,Zn,66,ppm,557,LA-ICP-MS · Na calibrated,183,PDF 183 · p. 174 · upper · col. 6 · Zn 66,183
+114-As,114,Yank 20C,As,75,ppm,248,LA-ICP-MS · Na calibrated,183,PDF 183 · p. 174 · upper · col. 6 · As 75,183
+114-Sn,114,Yank 20C,Sn,118,ppm,8,LA-ICP-MS · Na calibrated,183,PDF 183 · p. 174 · upper · col. 6 · Sn 118,183
+114-W,114,Yank 20C,W,182,ppm,2,LA-ICP-MS · Na calibrated,183,PDF 183 · p. 174 · upper · col. 6 · W 182,183
+114-Pb,114,Yank 20C,Pb,208,ppm,545,LA-ICP-MS · Na calibrated,183,PDF 183 · p. 174 · upper · col. 6 · Pb 208,183
+115-Li,115,Yank 20C,Li,7,ppm,1276,LA-ICP-MS · Na calibrated,183,PDF 183 · p. 174 · upper · col. 7 · Li 7,183
+115-B,115,Yank 20C,B,11,ppm,2409,LA-ICP-MS · Na calibrated,183,PDF 183 · p. 174 · upper · col. 7 · B 11,183
+115-Na,115,Yank 20C,Na,23,wt%,7.43,Calculated internal standard,183,PDF 183 · p. 174 · upper · col. 7 · Na 23,183
+115-K,115,Yank 20C,K,39,wt%,4.22,LA-ICP-MS · Na calibrated,183,PDF 183 · p. 174 · upper · col. 7 · K 39,183
+115-Mn,115,Yank 20C,Mn,55,ppm,14077,LA-ICP-MS · Na calibrated,183,PDF 183 · p. 174 · upper · col. 7 · Mn 55,183
+115-Fe,115,Yank 20C,Fe,57,wt%,3.71,LA-ICP-MS · Na calibrated,183,PDF 183 · p. 174 · upper · col. 7 · Fe 57,183
+115-Cu,115,Yank 20C,Cu,65,ppm,184,LA-ICP-MS · Na calibrated,183,PDF 183 · p. 174 · upper · col. 7 · Cu 65,183
+115-Zn,115,Yank 20C,Zn,66,ppm,3064,LA-ICP-MS · Na calibrated,183,PDF 183 · p. 174 · upper · col. 7 · Zn 66,183
+115-As,115,Yank 20C,As,75,ppm,282,LA-ICP-MS · Na calibrated,183,PDF 183 · p. 174 · upper · col. 7 · As 75,183
+115-Sn,115,Yank 20C,Sn,118,ppm,49,LA-ICP-MS · Na calibrated,183,PDF 183 · p. 174 · upper · col. 7 · Sn 118,183
+115-W,115,Yank 20C,W,182,ppm,37,LA-ICP-MS · Na calibrated,183,PDF 183 · p. 174 · upper · col. 7 · W 182,183
+115-Pb,115,Yank 20C,Pb,208,ppm,2468,LA-ICP-MS · Na calibrated,183,PDF 183 · p. 174 · upper · col. 7 · Pb 208,183
+116-Li,116,Yank 20C,Li,7,ppm,1611,LA-ICP-MS · Na calibrated,183,PDF 183 · p. 174 · upper · col. 8 · Li 7,183
+116-B,116,Yank 20C,B,11,ppm,2967,LA-ICP-MS · Na calibrated,183,PDF 183 · p. 174 · upper · col. 8 · B 11,183
+116-Na,116,Yank 20C,Na,23,wt%,1.98,Calculated internal standard,183,PDF 183 · p. 174 · upper · col. 8 · Na 23,183
+116-K,116,Yank 20C,K,39,wt%,0.98,LA-ICP-MS · Na calibrated,183,PDF 183 · p. 174 · upper · col. 8 · K 39,183
+116-Mn,116,Yank 20C,Mn,55,ppm,3582,LA-ICP-MS · Na calibrated,183,PDF 183 · p. 174 · upper · col. 8 · Mn 55,183
+116-Fe,116,Yank 20C,Fe,57,wt%,1.36,LA-ICP-MS · Na calibrated,183,PDF 183 · p. 174 · upper · col. 8 · Fe 57,183
+116-Cu,116,Yank 20C,Cu,65,ppm,2405,LA-ICP-MS · Na calibrated,183,PDF 183 · p. 174 · upper · col. 8 · Cu 65,183
+116-Zn,116,Yank 20C,Zn,66,ppm,758,LA-ICP-MS · Na calibrated,183,PDF 183 · p. 174 · upper · col. 8 · Zn 66,183
+116-As,116,Yank 20C,As,75,ppm,399,LA-ICP-MS · Na calibrated,183,PDF 183 · p. 174 · upper · col. 8 · As 75,183
+116-Sn,116,Yank 20C,Sn,118,ppm,418,LA-ICP-MS · Na calibrated,183,PDF 183 · p. 174 · upper · col. 8 · Sn 118,183
+116-W,116,Yank 20C,W,182,ppm,33,LA-ICP-MS · Na calibrated,183,PDF 183 · p. 174 · upper · col. 8 · W 182,183
+116-Pb,116,Yank 20C,Pb,208,ppm,498,LA-ICP-MS · Na calibrated,183,PDF 183 · p. 174 · upper · col. 8 · Pb 208,183
+117-Li,117,Yank 20C,Li,7,ppm,1388,LA-ICP-MS · Na calibrated,183,PDF 183 · p. 174 · upper · col. 9 · Li 7,183
+117-B,117,Yank 20C,B,11,ppm,3656,LA-ICP-MS · Na calibrated,183,PDF 183 · p. 174 · upper · col. 9 · B 11,183
+117-Na,117,Yank 20C,Na,23,wt%,2.12,Calculated internal standard,183,PDF 183 · p. 174 · upper · col. 9 · Na 23,183
+117-K,117,Yank 20C,K,39,wt%,0.67,LA-ICP-MS · Na calibrated,183,PDF 183 · p. 174 · upper · col. 9 · K 39,183
+117-Mn,117,Yank 20C,Mn,55,ppm,1849,LA-ICP-MS · Na calibrated,183,PDF 183 · p. 174 · upper · col. 9 · Mn 55,183
+117-Fe,117,Yank 20C,Fe,57,wt%,,Dash,183,PDF 183 · p. 174 · upper · col. 9 · Fe 57,183
+117-Cu,117,Yank 20C,Cu,65,ppm,2938,LA-ICP-MS · Na calibrated,183,PDF 183 · p. 174 · upper · col. 9 · Cu 65,183
+117-Zn,117,Yank 20C,Zn,66,ppm,692,LA-ICP-MS · Na calibrated,183,PDF 183 · p. 174 · upper · col. 9 · Zn 66,183
+117-As,117,Yank 20C,As,75,ppm,468,LA-ICP-MS · Na calibrated,183,PDF 183 · p. 174 · upper · col. 9 · As 75,183
+117-Sn,117,Yank 20C,Sn,118,ppm,314,LA-ICP-MS · Na calibrated,183,PDF 183 · p. 174 · upper · col. 9 · Sn 118,183
+117-W,117,Yank 20C,W,182,ppm,,Dash,183,PDF 183 · p. 174 · upper · col. 9 · W 182,183
+117-Pb,117,Yank 20C,Pb,208,ppm,522,LA-ICP-MS · Na calibrated,183,PDF 183 · p. 174 · upper · col. 9 · Pb 208,183
+118-Li,118,Yank 20C,Li,7,ppm,1710,LA-ICP-MS · Na calibrated,183,PDF 183 · p. 174 · upper · col. 10 · Li 7,183
+118-B,118,Yank 20C,B,11,ppm,2587,LA-ICP-MS · Na calibrated,183,PDF 183 · p. 174 · upper · col. 10 · B 11,183
+118-Na,118,Yank 20C,Na,23,wt%,2.15,Calculated internal standard,183,PDF 183 · p. 174 · upper · col. 10 · Na 23,183
+118-K,118,Yank 20C,K,39,wt%,0.61,LA-ICP-MS · Na calibrated,183,PDF 183 · p. 174 · upper · col. 10 · K 39,183
+118-Mn,118,Yank 20C,Mn,55,ppm,1503,LA-ICP-MS · Na calibrated,183,PDF 183 · p. 174 · upper · col. 10 · Mn 55,183
+118-Fe,118,Yank 20C,Fe,57,wt%,,Dash,183,PDF 183 · p. 174 · upper · col. 10 · Fe 57,183
+118-Cu,118,Yank 20C,Cu,65,ppm,2922,LA-ICP-MS · Na calibrated,183,PDF 183 · p. 174 · upper · col. 10 · Cu 65,183
+118-Zn,118,Yank 20C,Zn,66,ppm,,Dash,183,PDF 183 · p. 174 · upper · col. 10 · Zn 66,183
+118-As,118,Yank 20C,As,75,ppm,359,LA-ICP-MS · Na calibrated,183,PDF 183 · p. 174 · upper · col. 10 · As 75,183
+118-Sn,118,Yank 20C,Sn,118,ppm,287,LA-ICP-MS · Na calibrated,183,PDF 183 · p. 174 · upper · col. 10 · Sn 118,183
+118-W,118,Yank 20C,W,182,ppm,,Dash,183,PDF 183 · p. 174 · upper · col. 10 · W 182,183
+118-Pb,118,Yank 20C,Pb,208,ppm,371,LA-ICP-MS · Na calibrated,183,PDF 183 · p. 174 · upper · col. 10 · Pb 208,183
+119-Li,119,Yank 20C,Li,7,ppm,2024,LA-ICP-MS · Na calibrated,183,PDF 183 · p. 174 · upper · col. 11 · Li 7,183
+119-B,119,Yank 20C,B,11,ppm,3452,LA-ICP-MS · Na calibrated,183,PDF 183 · p. 174 · upper · col. 11 · B 11,183
+119-Na,119,Yank 20C,Na,23,wt%,2.14,Calculated internal standard,183,PDF 183 · p. 174 · upper · col. 11 · Na 23,183
+119-K,119,Yank 20C,K,39,wt%,0.66,LA-ICP-MS · Na calibrated,183,PDF 183 · p. 174 · upper · col. 11 · K 39,183
+119-Mn,119,Yank 20C,Mn,55,ppm,1407,LA-ICP-MS · Na calibrated,183,PDF 183 · p. 174 · upper · col. 11 · Mn 55,183
+119-Fe,119,Yank 20C,Fe,57,wt%,,Dash,183,PDF 183 · p. 174 · upper · col. 11 · Fe 57,183
+119-Cu,119,Yank 20C,Cu,65,ppm,2845,LA-ICP-MS · Na calibrated,183,PDF 183 · p. 174 · upper · col. 11 · Cu 65,183
+119-Zn,119,Yank 20C,Zn,66,ppm,,Dash,183,PDF 183 · p. 174 · upper · col. 11 · Zn 66,183
+119-As,119,Yank 20C,As,75,ppm,,Dash,183,PDF 183 · p. 174 · upper · col. 11 · As 75,183
+119-Sn,119,Yank 20C,Sn,118,ppm,,Dash,183,PDF 183 · p. 174 · upper · col. 11 · Sn 118,183
+119-W,119,Yank 20C,W,182,ppm,,Dash,183,PDF 183 · p. 174 · upper · col. 11 · W 182,183
+119-Pb,119,Yank 20C,Pb,208,ppm,557,LA-ICP-MS · Na calibrated,183,PDF 183 · p. 174 · upper · col. 11 · Pb 208,183
+120-Li,120,Yank 20C,Li,7,ppm,1992,LA-ICP-MS · Na calibrated,183,PDF 183 · p. 174 · upper · col. 12 · Li 7,183
+120-B,120,Yank 20C,B,11,ppm,4044,LA-ICP-MS · Na calibrated,183,PDF 183 · p. 174 · upper · col. 12 · B 11,183
+120-Na,120,Yank 20C,Na,23,wt%,2.09,Calculated internal standard,183,PDF 183 · p. 174 · upper · col. 12 · Na 23,183
+120-K,120,Yank 20C,K,39,wt%,0.79,LA-ICP-MS · Na calibrated,183,PDF 183 · p. 174 · upper · col. 12 · K 39,183
+120-Mn,120,Yank 20C,Mn,55,ppm,1774,LA-ICP-MS · Na calibrated,183,PDF 183 · p. 174 · upper · col. 12 · Mn 55,183
+120-Fe,120,Yank 20C,Fe,57,wt%,,Dash,183,PDF 183 · p. 174 · upper · col. 12 · Fe 57,183
+120-Cu,120,Yank 20C,Cu,65,ppm,3398,LA-ICP-MS · Na calibrated,183,PDF 183 · p. 174 · upper · col. 12 · Cu 65,183
+120-Zn,120,Yank 20C,Zn,66,ppm,475,LA-ICP-MS · Na calibrated,183,PDF 183 · p. 174 · upper · col. 12 · Zn 66,183
+120-As,120,Yank 20C,As,75,ppm,414,LA-ICP-MS · Na calibrated,183,PDF 183 · p. 174 · upper · col. 12 · As 75,183
+120-Sn,120,Yank 20C,Sn,118,ppm,,Dash,183,PDF 183 · p. 174 · upper · col. 12 · Sn 118,183
+120-W,120,Yank 20C,W,182,ppm,,Dash,183,PDF 183 · p. 174 · upper · col. 12 · W 182,183
+120-Pb,120,Yank 20C,Pb,208,ppm,443,LA-ICP-MS · Na calibrated,183,PDF 183 · p. 174 · upper · col. 12 · Pb 208,183
+121-Li,121,Yank 20C,Li,7,ppm,1506,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · upper · col. 1 · Li 7,183
+121-B,121,Yank 20C,B,11,ppm,4497,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · upper · col. 1 · B 11,183
+121-Na,121,Yank 20C,Na,23,wt%,2.15,Calculated internal standard,184,PDF 184 · p. 175 · upper · col. 1 · Na 23,183
+121-K,121,Yank 20C,K,39,wt%,0.84,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · upper · col. 1 · K 39,183
+121-Mn,121,Yank 20C,Mn,55,ppm,1957,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · upper · col. 1 · Mn 55,183
+121-Fe,121,Yank 20C,Fe,57,wt%,,Dash,184,PDF 184 · p. 175 · upper · col. 1 · Fe 57,183
+121-Cu,121,Yank 20C,Cu,65,ppm,3729,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · upper · col. 1 · Cu 65,183
+121-Zn,121,Yank 20C,Zn,66,ppm,807,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · upper · col. 1 · Zn 66,183
+121-As,121,Yank 20C,As,75,ppm,524,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · upper · col. 1 · As 75,183
+121-Sn,121,Yank 20C,Sn,118,ppm,,Dash,184,PDF 184 · p. 175 · upper · col. 1 · Sn 118,183
+121-W,121,Yank 20C,W,182,ppm,,Dash,184,PDF 184 · p. 175 · upper · col. 1 · W 182,183
+121-Pb,121,Yank 20C,Pb,208,ppm,585,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · upper · col. 1 · Pb 208,183
+122-Li,122,Yank 20C,Li,7,ppm,411,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · upper · col. 2 · Li 7,183
+122-B,122,Yank 20C,B,11,ppm,2841,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · upper · col. 2 · B 11,183
+122-Na,122,Yank 20C,Na,23,wt%,1.73,Calculated internal standard,184,PDF 184 · p. 175 · upper · col. 2 · Na 23,183
+122-K,122,Yank 20C,K,39,wt%,0.67,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · upper · col. 2 · K 39,183
+122-Mn,122,Yank 20C,Mn,55,ppm,1757,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · upper · col. 2 · Mn 55,183
+122-Fe,122,Yank 20C,Fe,57,wt%,0.44,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · upper · col. 2 · Fe 57,183
+122-Cu,122,Yank 20C,Cu,65,ppm,2005,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · upper · col. 2 · Cu 65,183
+122-Zn,122,Yank 20C,Zn,66,ppm,424,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · upper · col. 2 · Zn 66,183
+122-As,122,Yank 20C,As,75,ppm,177,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · upper · col. 2 · As 75,183
+122-Sn,122,Yank 20C,Sn,118,ppm,131,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · upper · col. 2 · Sn 118,183
+122-W,122,Yank 20C,W,182,ppm,3,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · upper · col. 2 · W 182,183
+122-Pb,122,Yank 20C,Pb,208,ppm,329,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · upper · col. 2 · Pb 208,183
+123-Li,123,Yank 20C,Li,7,ppm,556,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · upper · col. 3 · Li 7,183
+123-B,123,Yank 20C,B,11,ppm,2801,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · upper · col. 3 · B 11,183
+123-Na,123,Yank 20C,Na,23,wt%,1.39,Calculated internal standard,184,PDF 184 · p. 175 · upper · col. 3 · Na 23,183
+123-K,123,Yank 20C,K,39,wt%,0.40,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · upper · col. 3 · K 39,183
+123-Mn,123,Yank 20C,Mn,55,ppm,1037,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · upper · col. 3 · Mn 55,183
+123-Fe,123,Yank 20C,Fe,57,wt%,1.62,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · upper · col. 3 · Fe 57,183
+123-Cu,123,Yank 20C,Cu,65,ppm,2111,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · upper · col. 3 · Cu 65,183
+123-Zn,123,Yank 20C,Zn,66,ppm,275,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · upper · col. 3 · Zn 66,183
+123-As,123,Yank 20C,As,75,ppm,137,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · upper · col. 3 · As 75,183
+123-Sn,123,Yank 20C,Sn,118,ppm,115,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · upper · col. 3 · Sn 118,183
+123-W,123,Yank 20C,W,182,ppm,,Dash,184,PDF 184 · p. 175 · upper · col. 3 · W 182,183
+123-Pb,123,Yank 20C,Pb,208,ppm,262,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · upper · col. 3 · Pb 208,183
+124-Li,124,Yank 20C,Li,7,ppm,694,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · upper · col. 4 · Li 7,183
+124-B,124,Yank 20C,B,11,ppm,4123,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · upper · col. 4 · B 11,183
+124-Na,124,Yank 20C,Na,23,wt%,1.71,Calculated internal standard,184,PDF 184 · p. 175 · upper · col. 4 · Na 23,183
+124-K,124,Yank 20C,K,39,wt%,0.67,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · upper · col. 4 · K 39,183
+124-Mn,124,Yank 20C,Mn,55,ppm,344,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · upper · col. 4 · Mn 55,183
+124-Fe,124,Yank 20C,Fe,57,wt%,,Dash,184,PDF 184 · p. 175 · upper · col. 4 · Fe 57,183
+124-Cu,124,Yank 20C,Cu,65,ppm,743,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · upper · col. 4 · Cu 65,183
+124-Zn,124,Yank 20C,Zn,66,ppm,355,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · upper · col. 4 · Zn 66,183
+124-As,124,Yank 20C,As,75,ppm,224,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · upper · col. 4 · As 75,183
+124-Sn,124,Yank 20C,Sn,118,ppm,137,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · upper · col. 4 · Sn 118,183
+124-W,124,Yank 20C,W,182,ppm,,Dash,184,PDF 184 · p. 175 · upper · col. 4 · W 182,183
+124-Pb,124,Yank 20C,Pb,208,ppm,319,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · upper · col. 4 · Pb 208,183
+125-Li,125,Yank 20C,Li,7,ppm,1534,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · upper · col. 5 · Li 7,183
+125-B,125,Yank 20C,B,11,ppm,2437,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · upper · col. 5 · B 11,183
+125-Na,125,Yank 20C,Na,23,wt%,7.74,Calculated internal standard,184,PDF 184 · p. 175 · upper · col. 5 · Na 23,183
+125-K,125,Yank 20C,K,39,wt%,3.45,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · upper · col. 5 · K 39,183
+125-Mn,125,Yank 20C,Mn,55,ppm,12492,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · upper · col. 5 · Mn 55,183
+125-Fe,125,Yank 20C,Fe,57,wt%,3.18,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · upper · col. 5 · Fe 57,183
+125-Cu,125,Yank 20C,Cu,65,ppm,139,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · upper · col. 5 · Cu 65,183
+125-Zn,125,Yank 20C,Zn,66,ppm,2323,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · upper · col. 5 · Zn 66,183
+125-As,125,Yank 20C,As,75,ppm,161,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · upper · col. 5 · As 75,183
+125-Sn,125,Yank 20C,Sn,118,ppm,13,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · upper · col. 5 · Sn 118,183
+125-W,125,Yank 20C,W,182,ppm,,Dash,184,PDF 184 · p. 175 · upper · col. 5 · W 182,183
+125-Pb,125,Yank 20C,Pb,208,ppm,2287,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · upper · col. 5 · Pb 208,183
+126-Li,126,Yank 20C,Li,7,ppm,1531,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · upper · col. 6 · Li 7,183
+126-B,126,Yank 20C,B,11,ppm,2789,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · upper · col. 6 · B 11,183
+126-Na,126,Yank 20C,Na,23,wt%,7.84,Calculated internal standard,184,PDF 184 · p. 175 · upper · col. 6 · Na 23,183
+126-K,126,Yank 20C,K,39,wt%,3.65,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · upper · col. 6 · K 39,183
+126-Mn,126,Yank 20C,Mn,55,ppm,11587,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · upper · col. 6 · Mn 55,183
+126-Fe,126,Yank 20C,Fe,57,wt%,2.89,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · upper · col. 6 · Fe 57,183
+126-Cu,126,Yank 20C,Cu,65,ppm,331,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · upper · col. 6 · Cu 65,183
+126-Zn,126,Yank 20C,Zn,66,ppm,2426,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · upper · col. 6 · Zn 66,183
+126-As,126,Yank 20C,As,75,ppm,209,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · upper · col. 6 · As 75,183
+126-Sn,126,Yank 20C,Sn,118,ppm,,Dash,184,PDF 184 · p. 175 · upper · col. 6 · Sn 118,183
+126-W,126,Yank 20C,W,182,ppm,,Dash,184,PDF 184 · p. 175 · upper · col. 6 · W 182,183
+126-Pb,126,Yank 20C,Pb,208,ppm,2941,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · upper · col. 6 · Pb 208,183
+127-Li,127,Yank 20C,Li,7,ppm,1190,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · upper · col. 7 · Li 7,183
+127-B,127,Yank 20C,B,11,ppm,1713,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · upper · col. 7 · B 11,183
+127-Na,127,Yank 20C,Na,23,wt%,6.19,Calculated internal standard,184,PDF 184 · p. 175 · upper · col. 7 · Na 23,183
+127-K,127,Yank 20C,K,39,wt%,3.68,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · upper · col. 7 · K 39,183
+127-Mn,127,Yank 20C,Mn,55,ppm,18079,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · upper · col. 7 · Mn 55,183
+127-Fe,127,Yank 20C,Fe,57,wt%,5.77,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · upper · col. 7 · Fe 57,183
+127-Cu,127,Yank 20C,Cu,65,ppm,,Dash,184,PDF 184 · p. 175 · upper · col. 7 · Cu 65,183
+127-Zn,127,Yank 20C,Zn,66,ppm,4368,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · upper · col. 7 · Zn 66,183
+127-As,127,Yank 20C,As,75,ppm,143,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · upper · col. 7 · As 75,183
+127-Sn,127,Yank 20C,Sn,118,ppm,657,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · upper · col. 7 · Sn 118,183
+127-W,127,Yank 20C,W,182,ppm,36,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · upper · col. 7 · W 182,183
+127-Pb,127,Yank 20C,Pb,208,ppm,2139,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · upper · col. 7 · Pb 208,183
+128-Li,128,Yank 20C,Li,7,ppm,2008,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · upper · col. 8 · Li 7,183
+128-B,128,Yank 20C,B,11,ppm,2405,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · upper · col. 8 · B 11,183
+128-Na,128,Yank 20C,Na,23,wt%,6.65,Calculated internal standard,184,PDF 184 · p. 175 · upper · col. 8 · Na 23,183
+128-K,128,Yank 20C,K,39,wt%,4.51,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · upper · col. 8 · K 39,183
+128-Mn,128,Yank 20C,Mn,55,ppm,15596,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · upper · col. 8 · Mn 55,183
+128-Fe,128,Yank 20C,Fe,57,wt%,4.05,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · upper · col. 8 · Fe 57,183
+128-Cu,128,Yank 20C,Cu,65,ppm,,Dash,184,PDF 184 · p. 175 · upper · col. 8 · Cu 65,183
+128-Zn,128,Yank 20C,Zn,66,ppm,4341,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · upper · col. 8 · Zn 66,183
+128-As,128,Yank 20C,As,75,ppm,257,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · upper · col. 8 · As 75,183
+128-Sn,128,Yank 20C,Sn,118,ppm,216,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · upper · col. 8 · Sn 118,183
+128-W,128,Yank 20C,W,182,ppm,16,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · upper · col. 8 · W 182,183
+128-Pb,128,Yank 20C,Pb,208,ppm,2538,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · upper · col. 8 · Pb 208,183
+129-Li,129,Yank 20C,Li,7,ppm,1336,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · upper · col. 9 · Li 7,183
+129-B,129,Yank 20C,B,11,ppm,2544,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · upper · col. 9 · B 11,183
+129-Na,129,Yank 20C,Na,23,wt%,7.16,Calculated internal standard,184,PDF 184 · p. 175 · upper · col. 9 · Na 23,183
+129-K,129,Yank 20C,K,39,wt%,4.06,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · upper · col. 9 · K 39,183
+129-Mn,129,Yank 20C,Mn,55,ppm,14777,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · upper · col. 9 · Mn 55,183
+129-Fe,129,Yank 20C,Fe,57,wt%,3.56,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · upper · col. 9 · Fe 57,183
+129-Cu,129,Yank 20C,Cu,65,ppm,570,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · upper · col. 9 · Cu 65,183
+129-Zn,129,Yank 20C,Zn,66,ppm,3188,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · upper · col. 9 · Zn 66,183
+129-As,129,Yank 20C,As,75,ppm,185,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · upper · col. 9 · As 75,183
+129-Sn,129,Yank 20C,Sn,118,ppm,407,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · upper · col. 9 · Sn 118,183
+129-W,129,Yank 20C,W,182,ppm,21,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · upper · col. 9 · W 182,183
+129-Pb,129,Yank 20C,Pb,208,ppm,1850,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · upper · col. 9 · Pb 208,183
+130-Li,130,Yank 20C,Li,7,ppm,1367,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · upper · col. 10 · Li 7,183
+130-B,130,Yank 20C,B,11,ppm,2307,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · upper · col. 10 · B 11,183
+130-Na,130,Yank 20C,Na,23,wt%,7.24,Calculated internal standard,184,PDF 184 · p. 175 · upper · col. 10 · Na 23,183
+130-K,130,Yank 20C,K,39,wt%,3.02,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · upper · col. 10 · K 39,183
+130-Mn,130,Yank 20C,Mn,55,ppm,13898,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · upper · col. 10 · Mn 55,183
+130-Fe,130,Yank 20C,Fe,57,wt%,4.20,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · upper · col. 10 · Fe 57,183
+130-Cu,130,Yank 20C,Cu,65,ppm,732,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · upper · col. 10 · Cu 65,183
+130-Zn,130,Yank 20C,Zn,66,ppm,3579,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · upper · col. 10 · Zn 66,183
+130-As,130,Yank 20C,As,75,ppm,235,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · upper · col. 10 · As 75,183
+130-Sn,130,Yank 20C,Sn,118,ppm,700,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · upper · col. 10 · Sn 118,183
+130-W,130,Yank 20C,W,182,ppm,50,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · upper · col. 10 · W 182,183
+130-Pb,130,Yank 20C,Pb,208,ppm,3098,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · upper · col. 10 · Pb 208,183
+131-Li,131,Yank 20C,Li,7,ppm,1371,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · upper · col. 11 · Li 7,183
+131-B,131,Yank 20C,B,11,ppm,2344,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · upper · col. 11 · B 11,183
+131-Na,131,Yank 20C,Na,23,wt%,7.42,Calculated internal standard,184,PDF 184 · p. 175 · upper · col. 11 · Na 23,183
+131-K,131,Yank 20C,K,39,wt%,3.91,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · upper · col. 11 · K 39,183
+131-Mn,131,Yank 20C,Mn,55,ppm,14609,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · upper · col. 11 · Mn 55,183
+131-Fe,131,Yank 20C,Fe,57,wt%,3.67,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · upper · col. 11 · Fe 57,183
+131-Cu,131,Yank 20C,Cu,65,ppm,24,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · upper · col. 11 · Cu 65,183
+131-Zn,131,Yank 20C,Zn,66,ppm,2559,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · upper · col. 11 · Zn 66,183
+131-As,131,Yank 20C,As,75,ppm,164,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · upper · col. 11 · As 75,183
+131-Sn,131,Yank 20C,Sn,118,ppm,418,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · upper · col. 11 · Sn 118,183
+131-W,131,Yank 20C,W,182,ppm,30,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · upper · col. 11 · W 182,183
+131-Pb,131,Yank 20C,Pb,208,ppm,2489,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · upper · col. 11 · Pb 208,183
+132-Li,132,Yank 20C,Li,7,ppm,1572,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · upper · col. 12 · Li 7,183
+132-B,132,Yank 20C,B,11,ppm,2204,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · upper · col. 12 · B 11,183
+132-Na,132,Yank 20C,Na,23,wt%,7.27,Calculated internal standard,184,PDF 184 · p. 175 · upper · col. 12 · Na 23,183
+132-K,132,Yank 20C,K,39,wt%,2.96,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · upper · col. 12 · K 39,183
+132-Mn,132,Yank 20C,Mn,55,ppm,14108,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · upper · col. 12 · Mn 55,183
+132-Fe,132,Yank 20C,Fe,57,wt%,4.87,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · upper · col. 12 · Fe 57,183
+132-Cu,132,Yank 20C,Cu,65,ppm,763,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · upper · col. 12 · Cu 65,183
+132-Zn,132,Yank 20C,Zn,66,ppm,3860,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · upper · col. 12 · Zn 66,183
+132-As,132,Yank 20C,As,75,ppm,194,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · upper · col. 12 · As 75,183
+132-Sn,132,Yank 20C,Sn,118,ppm,747,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · upper · col. 12 · Sn 118,183
+132-W,132,Yank 20C,W,182,ppm,49,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · upper · col. 12 · W 182,183
+132-Pb,132,Yank 20C,Pb,208,ppm,3422,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · upper · col. 12 · Pb 208,183
+133-Li,133,Yank 20C,Li,7,ppm,1032,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · lower · col. 1 · Li 7,183
+133-B,133,Yank 20C,B,11,ppm,5076,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · lower · col. 1 · B 11,183
+133-Na,133,Yank 20C,Na,23,wt%,1.29,Calculated internal standard,184,PDF 184 · p. 175 · lower · col. 1 · Na 23,183
+133-K,133,Yank 20C,K,39,wt%,0.68,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · lower · col. 1 · K 39,183
+133-Mn,133,Yank 20C,Mn,55,ppm,1290,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · lower · col. 1 · Mn 55,183
+133-Fe,133,Yank 20C,Fe,57,wt%,,Dash,184,PDF 184 · p. 175 · lower · col. 1 · Fe 57,183
+133-Cu,133,Yank 20C,Cu,65,ppm,7511,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · lower · col. 1 · Cu 65,183
+133-Zn,133,Yank 20C,Zn,66,ppm,,Dash,184,PDF 184 · p. 175 · lower · col. 1 · Zn 66,183
+133-As,133,Yank 20C,As,75,ppm,876,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · lower · col. 1 · As 75,183
+133-Sn,133,Yank 20C,Sn,118,ppm,,Dash,184,PDF 184 · p. 175 · lower · col. 1 · Sn 118,183
+133-W,133,Yank 20C,W,182,ppm,,Dash,184,PDF 184 · p. 175 · lower · col. 1 · W 182,183
+133-Pb,133,Yank 20C,Pb,208,ppm,341,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · lower · col. 1 · Pb 208,183
+134-Li,134,Yank 20C,Li,7,ppm,1047,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · lower · col. 2 · Li 7,183
+134-B,134,Yank 20C,B,11,ppm,3884,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · lower · col. 2 · B 11,183
+134-Na,134,Yank 20C,Na,23,wt%,1.31,Calculated internal standard,184,PDF 184 · p. 175 · lower · col. 2 · Na 23,183
+134-K,134,Yank 20C,K,39,wt%,0.64,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · lower · col. 2 · K 39,183
+134-Mn,134,Yank 20C,Mn,55,ppm,1074,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · lower · col. 2 · Mn 55,183
+134-Fe,134,Yank 20C,Fe,57,wt%,0.67,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · lower · col. 2 · Fe 57,183
+134-Cu,134,Yank 20C,Cu,65,ppm,7094,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · lower · col. 2 · Cu 65,183
+134-Zn,134,Yank 20C,Zn,66,ppm,422,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · lower · col. 2 · Zn 66,183
+134-As,134,Yank 20C,As,75,ppm,660,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · lower · col. 2 · As 75,183
+134-Sn,134,Yank 20C,Sn,118,ppm,253,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · lower · col. 2 · Sn 118,183
+134-W,134,Yank 20C,W,182,ppm,,Dash,184,PDF 184 · p. 175 · lower · col. 2 · W 182,183
+134-Pb,134,Yank 20C,Pb,208,ppm,367,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · lower · col. 2 · Pb 208,183
+135-Li,135,Yank 20C,Li,7,ppm,1572,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · lower · col. 3 · Li 7,183
+135-B,135,Yank 20C,B,11,ppm,2615,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · lower · col. 3 · B 11,183
+135-Na,135,Yank 20C,Na,23,wt%,8.39,Calculated internal standard,184,PDF 184 · p. 175 · lower · col. 3 · Na 23,183
+135-K,135,Yank 20C,K,39,wt%,2.92,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · lower · col. 3 · K 39,183
+135-Mn,135,Yank 20C,Mn,55,ppm,10431,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · lower · col. 3 · Mn 55,183
+135-Fe,135,Yank 20C,Fe,57,wt%,2.98,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · lower · col. 3 · Fe 57,183
+135-Cu,135,Yank 20C,Cu,65,ppm,272,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · lower · col. 3 · Cu 65,183
+135-Zn,135,Yank 20C,Zn,66,ppm,1970,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · lower · col. 3 · Zn 66,183
+135-As,135,Yank 20C,As,75,ppm,77,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · lower · col. 3 · As 75,183
+135-Sn,135,Yank 20C,Sn,118,ppm,318,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · lower · col. 3 · Sn 118,183
+135-W,135,Yank 20C,W,182,ppm,49,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · lower · col. 3 · W 182,183
+135-Pb,135,Yank 20C,Pb,208,ppm,3407,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · lower · col. 3 · Pb 208,183
+136-Li,136,Yank 20C,Li,7,ppm,1174,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · lower · col. 4 · Li 7,183
+136-B,136,Yank 20C,B,11,ppm,2177,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · lower · col. 4 · B 11,183
+136-Na,136,Yank 20C,Na,23,wt%,7.83,Calculated internal standard,184,PDF 184 · p. 175 · lower · col. 4 · Na 23,183
+136-K,136,Yank 20C,K,39,wt%,3.27,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · lower · col. 4 · K 39,183
+136-Mn,136,Yank 20C,Mn,55,ppm,12506,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · lower · col. 4 · Mn 55,183
+136-Fe,136,Yank 20C,Fe,57,wt%,3.73,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · lower · col. 4 · Fe 57,183
+136-Cu,136,Yank 20C,Cu,65,ppm,658,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · lower · col. 4 · Cu 65,183
+136-Zn,136,Yank 20C,Zn,66,ppm,2995,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · lower · col. 4 · Zn 66,183
+136-As,136,Yank 20C,As,75,ppm,206,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · lower · col. 4 · As 75,183
+136-Sn,136,Yank 20C,Sn,118,ppm,601,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · lower · col. 4 · Sn 118,183
+136-W,136,Yank 20C,W,182,ppm,17,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · lower · col. 4 · W 182,183
+136-Pb,136,Yank 20C,Pb,208,ppm,2524,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · lower · col. 4 · Pb 208,183
+137-Li,137,Yank 20C,Li,7,ppm,1048,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · lower · col. 5 · Li 7,183
+137-B,137,Yank 20C,B,11,ppm,2088,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · lower · col. 5 · B 11,183
+137-Na,137,Yank 20C,Na,23,wt%,7.11,Calculated internal standard,184,PDF 184 · p. 175 · lower · col. 5 · Na 23,183
+137-K,137,Yank 20C,K,39,wt%,4.91,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · lower · col. 5 · K 39,183
+137-Mn,137,Yank 20C,Mn,55,ppm,13887,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · lower · col. 5 · Mn 55,183
+137-Fe,137,Yank 20C,Fe,57,wt%,3.96,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · lower · col. 5 · Fe 57,183
+137-Cu,137,Yank 20C,Cu,65,ppm,,Dash,184,PDF 184 · p. 175 · lower · col. 5 · Cu 65,183
+137-Zn,137,Yank 20C,Zn,66,ppm,3472,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · lower · col. 5 · Zn 66,183
+137-As,137,Yank 20C,As,75,ppm,142,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · lower · col. 5 · As 75,183
+137-Sn,137,Yank 20C,Sn,118,ppm,194,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · lower · col. 5 · Sn 118,183
+137-W,137,Yank 20C,W,182,ppm,18,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · lower · col. 5 · W 182,183
+137-Pb,137,Yank 20C,Pb,208,ppm,1706,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · lower · col. 5 · Pb 208,183
+138-Li,138,Yank 20C,Li,7,ppm,1002,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · lower · col. 6 · Li 7,183
+138-B,138,Yank 20C,B,11,ppm,2390,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · lower · col. 6 · B 11,183
+138-Na,138,Yank 20C,Na,23,wt%,7.46,Calculated internal standard,184,PDF 184 · p. 175 · lower · col. 6 · Na 23,183
+138-K,138,Yank 20C,K,39,wt%,4.02,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · lower · col. 6 · K 39,183
+138-Mn,138,Yank 20C,Mn,55,ppm,13616,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · lower · col. 6 · Mn 55,183
+138-Fe,138,Yank 20C,Fe,57,wt%,3.97,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · lower · col. 6 · Fe 57,183
+138-Cu,138,Yank 20C,Cu,65,ppm,351,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · lower · col. 6 · Cu 65,183
+138-Zn,138,Yank 20C,Zn,66,ppm,3259,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · lower · col. 6 · Zn 66,183
+138-As,138,Yank 20C,As,75,ppm,169,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · lower · col. 6 · As 75,183
+138-Sn,138,Yank 20C,Sn,118,ppm,459,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · lower · col. 6 · Sn 118,183
+138-W,138,Yank 20C,W,182,ppm,46,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · lower · col. 6 · W 182,183
+138-Pb,138,Yank 20C,Pb,208,ppm,2404,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · lower · col. 6 · Pb 208,183
+139-Li,139,Yank 20C,Li,7,ppm,1715,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · lower · col. 7 · Li 7,183
+139-B,139,Yank 20C,B,11,ppm,2635,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · lower · col. 7 · B 11,183
+139-Na,139,Yank 20C,Na,23,wt%,7.73,Calculated internal standard,184,PDF 184 · p. 175 · lower · col. 7 · Na 23,183
+139-K,139,Yank 20C,K,39,wt%,3.70,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · lower · col. 7 · K 39,183
+139-Mn,139,Yank 20C,Mn,55,ppm,13536,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · lower · col. 7 · Mn 55,183
+139-Fe,139,Yank 20C,Fe,57,wt%,3.59,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · lower · col. 7 · Fe 57,183
+139-Cu,139,Yank 20C,Cu,65,ppm,39,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · lower · col. 7 · Cu 65,183
+139-Zn,139,Yank 20C,Zn,66,ppm,2936,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · lower · col. 7 · Zn 66,183
+139-As,139,Yank 20C,As,75,ppm,98,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · lower · col. 7 · As 75,183
+139-Sn,139,Yank 20C,Sn,118,ppm,49,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · lower · col. 7 · Sn 118,183
+139-W,139,Yank 20C,W,182,ppm,34,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · lower · col. 7 · W 182,183
+139-Pb,139,Yank 20C,Pb,208,ppm,2753,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · lower · col. 7 · Pb 208,183
+140-Li,140,Yank 20C,Li,7,ppm,1041,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · lower · col. 8 · Li 7,183
+140-B,140,Yank 20C,B,11,ppm,1273,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · lower · col. 8 · B 11,183
+140-Na,140,Yank 20C,Na,23,wt%,5.06,Calculated internal standard,184,PDF 184 · p. 175 · lower · col. 8 · Na 23,183
+140-K,140,Yank 20C,K,39,wt%,5.30,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · lower · col. 8 · K 39,183
+140-Mn,140,Yank 20C,Mn,55,ppm,19366,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · lower · col. 8 · Mn 55,183
+140-Fe,140,Yank 20C,Fe,57,wt%,9.15,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · lower · col. 8 · Fe 57,183
+140-Cu,140,Yank 20C,Cu,65,ppm,287,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · lower · col. 8 · Cu 65,183
+140-Zn,140,Yank 20C,Zn,66,ppm,4076,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · lower · col. 8 · Zn 66,183
+140-As,140,Yank 20C,As,75,ppm,129,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · lower · col. 8 · As 75,183
+140-Sn,140,Yank 20C,Sn,118,ppm,,Dash,184,PDF 184 · p. 175 · lower · col. 8 · Sn 118,183
+140-W,140,Yank 20C,W,182,ppm,,Dash,184,PDF 184 · p. 175 · lower · col. 8 · W 182,183
+140-Pb,140,Yank 20C,Pb,208,ppm,2818,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · lower · col. 8 · Pb 208,183
+141-Li,141,Yank 20C,Li,7,ppm,685,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · lower · col. 9 · Li 7,183
+141-B,141,Yank 20C,B,11,ppm,1070,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · lower · col. 9 · B 11,183
+141-Na,141,Yank 20C,Na,23,wt%,8.23,Calculated internal standard,184,PDF 184 · p. 175 · lower · col. 9 · Na 23,183
+141-K,141,Yank 20C,K,39,wt%,2.80,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · lower · col. 9 · K 39,183
+141-Mn,141,Yank 20C,Mn,55,ppm,9912,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · lower · col. 9 · Mn 55,183
+141-Fe,141,Yank 20C,Fe,57,wt%,5.51,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · lower · col. 9 · Fe 57,183
+141-Cu,141,Yank 20C,Cu,65,ppm,328,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · lower · col. 9 · Cu 65,183
+141-Zn,141,Yank 20C,Zn,66,ppm,2025,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · lower · col. 9 · Zn 66,183
+141-As,141,Yank 20C,As,75,ppm,168,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · lower · col. 9 · As 75,183
+141-Sn,141,Yank 20C,Sn,118,ppm,366,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · lower · col. 9 · Sn 118,183
+141-W,141,Yank 20C,W,182,ppm,103,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · lower · col. 9 · W 182,183
+141-Pb,141,Yank 20C,Pb,208,ppm,2872,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · lower · col. 9 · Pb 208,183
+142-Li,142,Yank 20C,Li,7,ppm,1149,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · lower · col. 10 · Li 7,183
+142-B,142,Yank 20C,B,11,ppm,1654,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · lower · col. 10 · B 11,183
+142-Na,142,Yank 20C,Na,23,wt%,6.29,Calculated internal standard,184,PDF 184 · p. 175 · lower · col. 10 · Na 23,183
+142-K,142,Yank 20C,K,39,wt%,4.39,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · lower · col. 10 · K 39,183
+142-Mn,142,Yank 20C,Mn,55,ppm,14827,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · lower · col. 10 · Mn 55,183
+142-Fe,142,Yank 20C,Fe,57,wt%,7.75,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · lower · col. 10 · Fe 57,183
+142-Cu,142,Yank 20C,Cu,65,ppm,167,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · lower · col. 10 · Cu 65,183
+142-Zn,142,Yank 20C,Zn,66,ppm,2726,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · lower · col. 10 · Zn 66,183
+142-As,142,Yank 20C,As,75,ppm,,Dash,184,PDF 184 · p. 175 · lower · col. 10 · As 75,183
+142-Sn,142,Yank 20C,Sn,118,ppm,165,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · lower · col. 10 · Sn 118,183
+142-W,142,Yank 20C,W,182,ppm,29,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · lower · col. 10 · W 182,183
+142-Pb,142,Yank 20C,Pb,208,ppm,3160,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · lower · col. 10 · Pb 208,183
+143-Li,143,Yank 20C,Li,7,ppm,745,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · lower · col. 11 · Li 7,183
+143-B,143,Yank 20C,B,11,ppm,884,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · lower · col. 11 · B 11,183
+143-Na,143,Yank 20C,Na,23,wt%,6.53,Calculated internal standard,184,PDF 184 · p. 175 · lower · col. 11 · Na 23,183
+143-K,143,Yank 20C,K,39,wt%,3.90,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · lower · col. 11 · K 39,183
+143-Mn,143,Yank 20C,Mn,55,ppm,14628,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · lower · col. 11 · Mn 55,183
+143-Fe,143,Yank 20C,Fe,57,wt%,7.58,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · lower · col. 11 · Fe 57,183
+143-Cu,143,Yank 20C,Cu,65,ppm,153,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · lower · col. 11 · Cu 65,183
+143-Zn,143,Yank 20C,Zn,66,ppm,4146,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · lower · col. 11 · Zn 66,183
+143-As,143,Yank 20C,As,75,ppm,174,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · lower · col. 11 · As 75,183
+143-Sn,143,Yank 20C,Sn,118,ppm,526,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · lower · col. 11 · Sn 118,183
+143-W,143,Yank 20C,W,182,ppm,39,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · lower · col. 11 · W 182,183
+143-Pb,143,Yank 20C,Pb,208,ppm,2552,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · lower · col. 11 · Pb 208,183
+144-Li,144,Yank 20C,Li,7,ppm,941,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · lower · col. 12 · Li 7,183
+144-B,144,Yank 20C,B,11,ppm,1169,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · lower · col. 12 · B 11,183
+144-Na,144,Yank 20C,Na,23,wt%,7.12,Calculated internal standard,184,PDF 184 · p. 175 · lower · col. 12 · Na 23,183
+144-K,144,Yank 20C,K,39,wt%,3.04,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · lower · col. 12 · K 39,183
+144-Mn,144,Yank 20C,Mn,55,ppm,12587,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · lower · col. 12 · Mn 55,183
+144-Fe,144,Yank 20C,Fe,57,wt%,7.30,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · lower · col. 12 · Fe 57,183
+144-Cu,144,Yank 20C,Cu,65,ppm,313,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · lower · col. 12 · Cu 65,183
+144-Zn,144,Yank 20C,Zn,66,ppm,3851,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · lower · col. 12 · Zn 66,183
+144-As,144,Yank 20C,As,75,ppm,243,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · lower · col. 12 · As 75,183
+144-Sn,144,Yank 20C,Sn,118,ppm,634,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · lower · col. 12 · Sn 118,183
+144-W,144,Yank 20C,W,182,ppm,77,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · lower · col. 12 · W 182,183
+144-Pb,144,Yank 20C,Pb,208,ppm,3061,LA-ICP-MS · Na calibrated,184,PDF 184 · p. 175 · lower · col. 12 · Pb 208,183
+145-Li,145,Yank 20C,Li,7,ppm,864,LA-ICP-MS · Na calibrated,185,PDF 185 · p. 176 · upper · col. 1 · Li 7,185
+145-B,145,Yank 20C,B,11,ppm,1144,LA-ICP-MS · Na calibrated,185,PDF 185 · p. 176 · upper · col. 1 · B 11,185
+145-Na,145,Yank 20C,Na,23,wt%,7.38,Calculated internal standard,185,PDF 185 · p. 176 · upper · col. 1 · Na 23,185
+145-K,145,Yank 20C,K,39,wt%,3.44,LA-ICP-MS · Na calibrated,185,PDF 185 · p. 176 · upper · col. 1 · K 39,185
+145-Mn,145,Yank 20C,Mn,55,ppm,12397,LA-ICP-MS · Na calibrated,185,PDF 185 · p. 176 · upper · col. 1 · Mn 55,185
+145-Fe,145,Yank 20C,Fe,57,wt%,6.23,LA-ICP-MS · Na calibrated,185,PDF 185 · p. 176 · upper · col. 1 · Fe 57,185
+145-Cu,145,Yank 20C,Cu,65,ppm,400,LA-ICP-MS · Na calibrated,185,PDF 185 · p. 176 · upper · col. 1 · Cu 65,185
+145-Zn,145,Yank 20C,Zn,66,ppm,2661,LA-ICP-MS · Na calibrated,185,PDF 185 · p. 176 · upper · col. 1 · Zn 66,185
+145-As,145,Yank 20C,As,75,ppm,284,LA-ICP-MS · Na calibrated,185,PDF 185 · p. 176 · upper · col. 1 · As 75,185
+145-Sn,145,Yank 20C,Sn,118,ppm,670,LA-ICP-MS · Na calibrated,185,PDF 185 · p. 176 · upper · col. 1 · Sn 118,185
+145-W,145,Yank 20C,W,182,ppm,50,LA-ICP-MS · Na calibrated,185,PDF 185 · p. 176 · upper · col. 1 · W 182,185
+145-Pb,145,Yank 20C,Pb,208,ppm,3607,LA-ICP-MS · Na calibrated,185,PDF 185 · p. 176 · upper · col. 1 · Pb 208,185
+146-Li,146,Yank 20A,Li,7,ppm,1085,LA-ICP-MS · Na calibrated,185,PDF 185 · p. 176 · upper · col. 2 · Li 7,185
+146-B,146,Yank 20A,B,11,ppm,2685,LA-ICP-MS · Na calibrated,185,PDF 185 · p. 176 · upper · col. 2 · B 11,185
+146-Na,146,Yank 20A,Na,23,wt%,7.31,Calculated internal standard,185,PDF 185 · p. 176 · upper · col. 2 · Na 23,185
+146-K,146,Yank 20A,K,39,wt%,4.15,LA-ICP-MS · Na calibrated,185,PDF 185 · p. 176 · upper · col. 2 · K 39,185
+146-Mn,146,Yank 20A,Mn,55,ppm,14797,LA-ICP-MS · Na calibrated,185,PDF 185 · p. 176 · upper · col. 2 · Mn 55,185
+146-Fe,146,Yank 20A,Fe,57,wt%,3.87,LA-ICP-MS · Na calibrated,185,PDF 185 · p. 176 · upper · col. 2 · Fe 57,185
+146-Cu,146,Yank 20A,Cu,65,ppm,149,LA-ICP-MS · Na calibrated,185,PDF 185 · p. 176 · upper · col. 2 · Cu 65,185
+146-Zn,146,Yank 20A,Zn,66,ppm,2721,LA-ICP-MS · Na calibrated,185,PDF 185 · p. 176 · upper · col. 2 · Zn 66,185
+146-As,146,Yank 20A,As,75,ppm,30,LA-ICP-MS · Na calibrated,185,PDF 185 · p. 176 · upper · col. 2 · As 75,185
+146-Sn,146,Yank 20A,Sn,118,ppm,159,LA-ICP-MS · Na calibrated,185,PDF 185 · p. 176 · upper · col. 2 · Sn 118,185
+146-W,146,Yank 20A,W,182,ppm,18,LA-ICP-MS · Na calibrated,185,PDF 185 · p. 176 · upper · col. 2 · W 182,185
+146-Pb,146,Yank 20A,Pb,208,ppm,2195,LA-ICP-MS · Na calibrated,185,PDF 185 · p. 176 · upper · col. 2 · Pb 208,185
+147-Li,147,Yank 20A,Li,7,ppm,1422,LA-ICP-MS · Na calibrated,185,PDF 185 · p. 176 · upper · col. 3 · Li 7,185
+147-B,147,Yank 20A,B,11,ppm,1306,LA-ICP-MS · Na calibrated,185,PDF 185 · p. 176 · upper · col. 3 · B 11,185
+147-Na,147,Yank 20A,Na,23,wt%,5.23,Calculated internal standard,185,PDF 185 · p. 176 · upper · col. 3 · Na 23,185
+147-K,147,Yank 20A,K,39,wt%,7.88,LA-ICP-MS · Na calibrated,185,PDF 185 · p. 176 · upper · col. 3 · K 39,185
+147-Mn,147,Yank 20A,Mn,55,ppm,22621,LA-ICP-MS · Na calibrated,185,PDF 185 · p. 176 · upper · col. 3 · Mn 55,185
+147-Fe,147,Yank 20A,Fe,57,wt%,7.11,LA-ICP-MS · Na calibrated,185,PDF 185 · p. 176 · upper · col. 3 · Fe 57,185
+147-Cu,147,Yank 20A,Cu,65,ppm,605,LA-ICP-MS · Na calibrated,185,PDF 185 · p. 176 · upper · col. 3 · Cu 65,185
+147-Zn,147,Yank 20A,Zn,66,ppm,5110,LA-ICP-MS · Na calibrated,185,PDF 185 · p. 176 · upper · col. 3 · Zn 66,185
+147-As,147,Yank 20A,As,75,ppm,58,LA-ICP-MS · Na calibrated,185,PDF 185 · p. 176 · upper · col. 3 · As 75,185
+147-Sn,147,Yank 20A,Sn,118,ppm,,Dash,185,PDF 185 · p. 176 · upper · col. 3 · Sn 118,185
+147-W,147,Yank 20A,W,182,ppm,16,LA-ICP-MS · Na calibrated,185,PDF 185 · p. 176 · upper · col. 3 · W 182,185
+147-Pb,147,Yank 20A,Pb,208,ppm,4893,LA-ICP-MS · Na calibrated,185,PDF 185 · p. 176 · upper · col. 3 · Pb 208,185
+148-Li,148,Yank 21,Li,7,ppm,299,LA-ICP-MS · Na calibrated,185,PDF 185 · p. 176 · upper · col. 4 · Li 7,185
+148-B,148,Yank 21,B,11,ppm,1433,LA-ICP-MS · Na calibrated,185,PDF 185 · p. 176 · upper · col. 4 · B 11,185
+148-Na,148,Yank 21,Na,23,wt%,6.89,Calculated internal standard,185,PDF 185 · p. 176 · upper · col. 4 · Na 23,185
+148-K,148,Yank 21,K,39,wt%,6.01,LA-ICP-MS · Na calibrated,185,PDF 185 · p. 176 · upper · col. 4 · K 39,185
+148-Mn,148,Yank 21,Mn,55,ppm,23721,LA-ICP-MS · Na calibrated,185,PDF 185 · p. 176 · upper · col. 4 · Mn 55,185
+148-Fe,148,Yank 21,Fe,57,wt%,8.22,LA-ICP-MS · Na calibrated,185,PDF 185 · p. 176 · upper · col. 4 · Fe 57,185
+148-Cu,148,Yank 21,Cu,65,ppm,146,LA-ICP-MS · Na calibrated,185,PDF 185 · p. 176 · upper · col. 4 · Cu 65,185
+148-Zn,148,Yank 21,Zn,66,ppm,4285,LA-ICP-MS · Na calibrated,185,PDF 185 · p. 176 · upper · col. 4 · Zn 66,185
+148-As,148,Yank 21,As,75,ppm,64,LA-ICP-MS · Na calibrated,185,PDF 185 · p. 176 · upper · col. 4 · As 75,185
+148-Sn,148,Yank 21,Sn,118,ppm,344,LA-ICP-MS · Na calibrated,185,PDF 185 · p. 176 · upper · col. 4 · Sn 118,185
+148-W,148,Yank 21,W,182,ppm,59,LA-ICP-MS · Na calibrated,185,PDF 185 · p. 176 · upper · col. 4 · W 182,185
+148-Pb,148,Yank 21,Pb,208,ppm,2764,LA-ICP-MS · Na calibrated,185,PDF 185 · p. 176 · upper · col. 4 · Pb 208,185
+149-Li,149,Yank 21,Li,7,ppm,409,LA-ICP-MS · Na calibrated,185,PDF 185 · p. 176 · upper · col. 5 · Li 7,185
+149-B,149,Yank 21,B,11,ppm,1598,LA-ICP-MS · Na calibrated,185,PDF 185 · p. 176 · upper · col. 5 · B 11,185
+149-Na,149,Yank 21,Na,23,wt%,9.05,Calculated internal standard,185,PDF 185 · p. 176 · upper · col. 5 · Na 23,185
+149-K,149,Yank 21,K,39,wt%,3.96,LA-ICP-MS · Na calibrated,185,PDF 185 · p. 176 · upper · col. 5 · K 39,185
+149-Mn,149,Yank 21,Mn,55,ppm,16851,LA-ICP-MS · Na calibrated,185,PDF 185 · p. 176 · upper · col. 5 · Mn 55,185
+149-Fe,149,Yank 21,Fe,57,wt%,5.86,LA-ICP-MS · Na calibrated,185,PDF 185 · p. 176 · upper · col. 5 · Fe 57,185
+149-Cu,149,Yank 21,Cu,65,ppm,94,LA-ICP-MS · Na calibrated,185,PDF 185 · p. 176 · upper · col. 5 · Cu 65,185
+149-Zn,149,Yank 21,Zn,66,ppm,6169,LA-ICP-MS · Na calibrated,185,PDF 185 · p. 176 · upper · col. 5 · Zn 66,185
+149-As,149,Yank 21,As,75,ppm,,Dash,185,PDF 185 · p. 176 · upper · col. 5 · As 75,185
+149-Sn,149,Yank 21,Sn,118,ppm,89,LA-ICP-MS · Na calibrated,185,PDF 185 · p. 176 · upper · col. 5 · Sn 118,185
+149-W,149,Yank 21,W,182,ppm,,Dash,185,PDF 185 · p. 176 · upper · col. 5 · W 182,185
+149-Pb,149,Yank 21,Pb,208,ppm,3248,LA-ICP-MS · Na calibrated,185,PDF 185 · p. 176 · upper · col. 5 · Pb 208,185
+150-Li,150,Yank 21,Li,7,ppm,584,LA-ICP-MS · Na calibrated,185,PDF 185 · p. 176 · upper · col. 6 · Li 7,185
+150-B,150,Yank 21,B,11,ppm,2174,LA-ICP-MS · Na calibrated,185,PDF 185 · p. 176 · upper · col. 6 · B 11,185
+150-Na,150,Yank 21,Na,23,wt%,5.81,Calculated internal standard,185,PDF 185 · p. 176 · upper · col. 6 · Na 23,185
+150-K,150,Yank 21,K,39,wt%,6.45,LA-ICP-MS · Na calibrated,185,PDF 185 · p. 176 · upper · col. 6 · K 39,185
+150-Mn,150,Yank 21,Mn,55,ppm,27772,LA-ICP-MS · Na calibrated,185,PDF 185 · p. 176 · upper · col. 6 · Mn 55,185
+150-Fe,150,Yank 21,Fe,57,wt%,9.77,LA-ICP-MS · Na calibrated,185,PDF 185 · p. 176 · upper · col. 6 · Fe 57,185
+150-Cu,150,Yank 21,Cu,65,ppm,245,LA-ICP-MS · Na calibrated,185,PDF 185 · p. 176 · upper · col. 6 · Cu 65,185
+150-Zn,150,Yank 21,Zn,66,ppm,4510,LA-ICP-MS · Na calibrated,185,PDF 185 · p. 176 · upper · col. 6 · Zn 66,185
+150-As,150,Yank 21,As,75,ppm,198,LA-ICP-MS · Na calibrated,185,PDF 185 · p. 176 · upper · col. 6 · As 75,185
+150-Sn,150,Yank 21,Sn,118,ppm,,Dash,185,PDF 185 · p. 176 · upper · col. 6 · Sn 118,185
+150-W,150,Yank 21,W,182,ppm,80,LA-ICP-MS · Na calibrated,185,PDF 185 · p. 176 · upper · col. 6 · W 182,185
+150-Pb,150,Yank 21,Pb,208,ppm,4175,LA-ICP-MS · Na calibrated,185,PDF 185 · p. 176 · upper · col. 6 · Pb 208,185
+151-Li,151,Yank 21,Li,7,ppm,661,LA-ICP-MS · Na calibrated,185,PDF 185 · p. 176 · upper · col. 7 · Li 7,185
+151-B,151,Yank 21,B,11,ppm,2728,LA-ICP-MS · Na calibrated,185,PDF 185 · p. 176 · upper · col. 7 · B 11,185
+151-Na,151,Yank 21,Na,23,wt%,8.26,Calculated internal standard,185,PDF 185 · p. 176 · upper · col. 7 · Na 23,185
+151-K,151,Yank 21,K,39,wt%,5.55,LA-ICP-MS · Na calibrated,185,PDF 185 · p. 176 · upper · col. 7 · K 39,185
+151-Mn,151,Yank 21,Mn,55,ppm,18094,LA-ICP-MS · Na calibrated,185,PDF 185 · p. 176 · upper · col. 7 · Mn 55,185
+151-Fe,151,Yank 21,Fe,57,wt%,5.93,LA-ICP-MS · Na calibrated,185,PDF 185 · p. 176 · upper · col. 7 · Fe 57,185
+151-Cu,151,Yank 21,Cu,65,ppm,147,LA-ICP-MS · Na calibrated,185,PDF 185 · p. 176 · upper · col. 7 · Cu 65,185
+151-Zn,151,Yank 21,Zn,66,ppm,3260,LA-ICP-MS · Na calibrated,185,PDF 185 · p. 176 · upper · col. 7 · Zn 66,185
+151-As,151,Yank 21,As,75,ppm,115,LA-ICP-MS · Na calibrated,185,PDF 185 · p. 176 · upper · col. 7 · As 75,185
+151-Sn,151,Yank 21,Sn,118,ppm,378,LA-ICP-MS · Na calibrated,185,PDF 185 · p. 176 · upper · col. 7 · Sn 118,185
+151-W,151,Yank 21,W,182,ppm,44,LA-ICP-MS · Na calibrated,185,PDF 185 · p. 176 · upper · col. 7 · W 182,185
+151-Pb,151,Yank 21,Pb,208,ppm,4075,LA-ICP-MS · Na calibrated,185,PDF 185 · p. 176 · upper · col. 7 · Pb 208,185
+152-Li,152,Yank 21,Li,7,ppm,534,LA-ICP-MS · Na calibrated,185,PDF 185 · p. 176 · upper · col. 8 · Li 7,185
+152-B,152,Yank 21,B,11,ppm,1555,LA-ICP-MS · Na calibrated,185,PDF 185 · p. 176 · upper · col. 8 · B 11,185
+152-Na,152,Yank 21,Na,23,wt%,8.79,Calculated internal standard,185,PDF 185 · p. 176 · upper · col. 8 · Na 23,185
+152-K,152,Yank 21,K,39,wt%,4.86,LA-ICP-MS · Na calibrated,185,PDF 185 · p. 176 · upper · col. 8 · K 39,185
+152-Mn,152,Yank 21,Mn,55,ppm,17073,LA-ICP-MS · Na calibrated,185,PDF 185 · p. 176 · upper · col. 8 · Mn 55,185
+152-Fe,152,Yank 21,Fe,57,wt%,5.38,LA-ICP-MS · Na calibrated,185,PDF 185 · p. 176 · upper · col. 8 · Fe 57,185
+152-Cu,152,Yank 21,Cu,65,ppm,378,LA-ICP-MS · Na calibrated,185,PDF 185 · p. 176 · upper · col. 8 · Cu 65,185
+152-Zn,152,Yank 21,Zn,66,ppm,2538,LA-ICP-MS · Na calibrated,185,PDF 185 · p. 176 · upper · col. 8 · Zn 66,185
+152-As,152,Yank 21,As,75,ppm,109,LA-ICP-MS · Na calibrated,185,PDF 185 · p. 176 · upper · col. 8 · As 75,185
+152-Sn,152,Yank 21,Sn,118,ppm,457,LA-ICP-MS · Na calibrated,185,PDF 185 · p. 176 · upper · col. 8 · Sn 118,185
+152-W,152,Yank 21,W,182,ppm,41,LA-ICP-MS · Na calibrated,185,PDF 185 · p. 176 · upper · col. 8 · W 182,185
+152-Pb,152,Yank 21,Pb,208,ppm,2640,LA-ICP-MS · Na calibrated,185,PDF 185 · p. 176 · upper · col. 8 · Pb 208,185
+153-Li,153,Yank 20A,Li,7,ppm,1325,LA-ICP-MS · Na calibrated,185,PDF 185 · p. 176 · upper · col. 9 · Li 7,185
+153-B,153,Yank 20A,B,11,ppm,3501,LA-ICP-MS · Na calibrated,185,PDF 185 · p. 176 · upper · col. 9 · B 11,185
+153-Na,153,Yank 20A,Na,23,wt%,7.96,Calculated internal standard,185,PDF 185 · p. 176 · upper · col. 9 · Na 23,185
+153-K,153,Yank 20A,K,39,wt%,4.90,LA-ICP-MS · Na calibrated,185,PDF 185 · p. 176 · upper · col. 9 · K 39,185
+153-Mn,153,Yank 20A,Mn,55,ppm,14506,LA-ICP-MS · Na calibrated,185,PDF 185 · p. 176 · upper · col. 9 · Mn 55,185
+153-Fe,153,Yank 20A,Fe,57,wt%,4.52,LA-ICP-MS · Na calibrated,185,PDF 185 · p. 176 · upper · col. 9 · Fe 57,185
+153-Cu,153,Yank 20A,Cu,65,ppm,,Dash,185,PDF 185 · p. 176 · upper · col. 9 · Cu 65,185
+153-Zn,153,Yank 20A,Zn,66,ppm,2886,LA-ICP-MS · Na calibrated,185,PDF 185 · p. 176 · upper · col. 9 · Zn 66,185
+153-As,153,Yank 20A,As,75,ppm,,Dash,185,PDF 185 · p. 176 · upper · col. 9 · As 75,185
+153-Sn,153,Yank 20A,Sn,118,ppm,390,LA-ICP-MS · Na calibrated,185,PDF 185 · p. 176 · upper · col. 9 · Sn 118,185
+153-W,153,Yank 20A,W,182,ppm,40,LA-ICP-MS · Na calibrated,185,PDF 185 · p. 176 · upper · col. 9 · W 182,185
+153-Pb,153,Yank 20A,Pb,208,ppm,2827,LA-ICP-MS · Na calibrated,185,PDF 185 · p. 176 · upper · col. 9 · Pb 208,185
+154-Li,154,Yank 21,Li,7,ppm,1186,LA-ICP-MS · Na calibrated,185,PDF 185 · p. 176 · upper · col. 10 · Li 7,185
+154-B,154,Yank 21,B,11,ppm,793,LA-ICP-MS · Na calibrated,185,PDF 185 · p. 176 · upper · col. 10 · B 11,185
+154-Na,154,Yank 21,Na,23,wt%,5.13,Calculated internal standard,185,PDF 185 · p. 176 · upper · col. 10 · Na 23,185
+154-K,154,Yank 21,K,39,wt%,5.99,LA-ICP-MS · Na calibrated,185,PDF 185 · p. 176 · upper · col. 10 · K 39,185
+154-Mn,154,Yank 21,Mn,55,ppm,20425,LA-ICP-MS · Na calibrated,185,PDF 185 · p. 176 · upper · col. 10 · Mn 55,185
+154-Fe,154,Yank 21,Fe,57,wt%,9.63,LA-ICP-MS · Na calibrated,185,PDF 185 · p. 176 · upper · col. 10 · Fe 57,185
+154-Cu,154,Yank 21,Cu,65,ppm,,Dash,185,PDF 185 · p. 176 · upper · col. 10 · Cu 65,185
+154-Zn,154,Yank 21,Zn,66,ppm,8369,LA-ICP-MS · Na calibrated,185,PDF 185 · p. 176 · upper · col. 10 · Zn 66,185
+154-As,154,Yank 21,As,75,ppm,181,LA-ICP-MS · Na calibrated,185,PDF 185 · p. 176 · upper · col. 10 · As 75,185
+154-Sn,154,Yank 21,Sn,118,ppm,,Dash,185,PDF 185 · p. 176 · upper · col. 10 · Sn 118,185
+154-W,154,Yank 21,W,182,ppm,,Dash,185,PDF 185 · p. 176 · upper · col. 10 · W 182,185
+154-Pb,154,Yank 21,Pb,208,ppm,4196,LA-ICP-MS · Na calibrated,185,PDF 185 · p. 176 · upper · col. 10 · Pb 208,185
+155-Li,155,Yank 21,Li,7,ppm,580,LA-ICP-MS · Na calibrated,185,PDF 185 · p. 176 · upper · col. 11 · Li 7,185
+155-B,155,Yank 21,B,11,ppm,3436,LA-ICP-MS · Na calibrated,185,PDF 185 · p. 176 · upper · col. 11 · B 11,185
+155-Na,155,Yank 21,Na,23,wt%,8.18,Calculated internal standard,185,PDF 185 · p. 176 · upper · col. 11 · Na 23,185
+155-K,155,Yank 21,K,39,wt%,4.22,LA-ICP-MS · Na calibrated,185,PDF 185 · p. 176 · upper · col. 11 · K 39,185
+155-Mn,155,Yank 21,Mn,55,ppm,15300,LA-ICP-MS · Na calibrated,185,PDF 185 · p. 176 · upper · col. 11 · Mn 55,185
+155-Fe,155,Yank 21,Fe,57,wt%,5.44,LA-ICP-MS · Na calibrated,185,PDF 185 · p. 176 · upper · col. 11 · Fe 57,185
+155-Cu,155,Yank 21,Cu,65,ppm,,Dash,185,PDF 185 · p. 176 · upper · col. 11 · Cu 65,185
+155-Zn,155,Yank 21,Zn,66,ppm,3113,LA-ICP-MS · Na calibrated,185,PDF 185 · p. 176 · upper · col. 11 · Zn 66,185
+155-As,155,Yank 21,As,75,ppm,93,LA-ICP-MS · Na calibrated,185,PDF 185 · p. 176 · upper · col. 11 · As 75,185
+155-Sn,155,Yank 21,Sn,118,ppm,176,LA-ICP-MS · Na calibrated,185,PDF 185 · p. 176 · upper · col. 11 · Sn 118,185
+155-W,155,Yank 21,W,182,ppm,24,LA-ICP-MS · Na calibrated,185,PDF 185 · p. 176 · upper · col. 11 · W 182,185
+155-Pb,155,Yank 21,Pb,208,ppm,2782,LA-ICP-MS · Na calibrated,185,PDF 185 · p. 176 · upper · col. 11 · Pb 208,185
+156-Li,156,Yank 21,Li,7,ppm,577,LA-ICP-MS · Na calibrated,185,PDF 185 · p. 176 · upper · col. 12 · Li 7,185
+156-B,156,Yank 21,B,11,ppm,2286,LA-ICP-MS · Na calibrated,185,PDF 185 · p. 176 · upper · col. 12 · B 11,185
+156-Na,156,Yank 21,Na,23,wt%,8.30,Calculated internal standard,185,PDF 185 · p. 176 · upper · col. 12 · Na 23,185
+156-K,156,Yank 21,K,39,wt%,4.54,LA-ICP-MS · Na calibrated,185,PDF 185 · p. 176 · upper · col. 12 · K 39,185
+156-Mn,156,Yank 21,Mn,55,ppm,15433,LA-ICP-MS · Na calibrated,185,PDF 185 · p. 176 · upper · col. 12 · Mn 55,185
+156-Fe,156,Yank 21,Fe,57,wt%,6.39,LA-ICP-MS · Na calibrated,185,PDF 185 · p. 176 · upper · col. 12 · Fe 57,185
+156-Cu,156,Yank 21,Cu,65,ppm,177,LA-ICP-MS · Na calibrated,185,PDF 185 · p. 176 · upper · col. 12 · Cu 65,185
+156-Zn,156,Yank 21,Zn,66,ppm,3686,LA-ICP-MS · Na calibrated,185,PDF 185 · p. 176 · upper · col. 12 · Zn 66,185
+156-As,156,Yank 21,As,75,ppm,160,LA-ICP-MS · Na calibrated,185,PDF 185 · p. 176 · upper · col. 12 · As 75,185
+156-Sn,156,Yank 21,Sn,118,ppm,163,LA-ICP-MS · Na calibrated,185,PDF 185 · p. 176 · upper · col. 12 · Sn 118,185
+156-W,156,Yank 21,W,182,ppm,,Dash,185,PDF 185 · p. 176 · upper · col. 12 · W 182,185
+156-Pb,156,Yank 21,Pb,208,ppm,2407,LA-ICP-MS · Na calibrated,185,PDF 185 · p. 176 · upper · col. 12 · Pb 208,185
+157-Li,157,Yank 21,Li,7,ppm,1227,LA-ICP-MS · Na calibrated,186,PDF 186 · p. 177 · upper · col. 1 · Li 7,185
+157-B,157,Yank 21,B,11,ppm,2390,LA-ICP-MS · Na calibrated,186,PDF 186 · p. 177 · upper · col. 1 · B 11,185
+157-Na,157,Yank 21,Na,23,wt%,5.80,Calculated internal standard,186,PDF 186 · p. 177 · upper · col. 1 · Na 23,185
+157-K,157,Yank 21,K,39,wt%,1.89,LA-ICP-MS · Na calibrated,186,PDF 186 · p. 177 · upper · col. 1 · K 39,185
+157-Mn,157,Yank 21,Mn,55,ppm,5002,LA-ICP-MS · Na calibrated,186,PDF 186 · p. 177 · upper · col. 1 · Mn 55,185
+157-Fe,157,Yank 21,Fe,57,wt%,0.67,LA-ICP-MS · Na calibrated,186,PDF 186 · p. 177 · upper · col. 1 · Fe 57,185
+157-Cu,157,Yank 21,Cu,65,ppm,111,LA-ICP-MS · Na calibrated,186,PDF 186 · p. 177 · upper · col. 1 · Cu 65,185
+157-Zn,157,Yank 21,Zn,66,ppm,1760,LA-ICP-MS · Na calibrated,186,PDF 186 · p. 177 · upper · col. 1 · Zn 66,185
+157-As,157,Yank 21,As,75,ppm,,Dash,186,PDF 186 · p. 177 · upper · col. 1 · As 75,185
+157-Sn,157,Yank 21,Sn,118,ppm,,Dash,186,PDF 186 · p. 177 · upper · col. 1 · Sn 118,185
+157-W,157,Yank 21,W,182,ppm,,Dash,186,PDF 186 · p. 177 · upper · col. 1 · W 182,185
+157-Pb,157,Yank 21,Pb,208,ppm,1251,LA-ICP-MS · Na calibrated,186,PDF 186 · p. 177 · upper · col. 1 · Pb 208,185
+158-Li,158,Yank 21,Li,7,ppm,1302,LA-ICP-MS · Na calibrated,186,PDF 186 · p. 177 · upper · col. 2 · Li 7,185
+158-B,158,Yank 21,B,11,ppm,2777,LA-ICP-MS · Na calibrated,186,PDF 186 · p. 177 · upper · col. 2 · B 11,185
+158-Na,158,Yank 21,Na,23,wt%,5.94,Calculated internal standard,186,PDF 186 · p. 177 · upper · col. 2 · Na 23,185
+158-K,158,Yank 21,K,39,wt%,1.71,LA-ICP-MS · Na calibrated,186,PDF 186 · p. 177 · upper · col. 2 · K 39,185
+158-Mn,158,Yank 21,Mn,55,ppm,5482,LA-ICP-MS · Na calibrated,186,PDF 186 · p. 177 · upper · col. 2 · Mn 55,185
+158-Fe,158,Yank 21,Fe,57,wt%,0.46,LA-ICP-MS · Na calibrated,186,PDF 186 · p. 177 · upper · col. 2 · Fe 57,185
+158-Cu,158,Yank 21,Cu,65,ppm,118,LA-ICP-MS · Na calibrated,186,PDF 186 · p. 177 · upper · col. 2 · Cu 65,185
+158-Zn,158,Yank 21,Zn,66,ppm,1824,LA-ICP-MS · Na calibrated,186,PDF 186 · p. 177 · upper · col. 2 · Zn 66,185
+158-As,158,Yank 21,As,75,ppm,25,LA-ICP-MS · Na calibrated,186,PDF 186 · p. 177 · upper · col. 2 · As 75,185
+158-Sn,158,Yank 21,Sn,118,ppm,,Dash,186,PDF 186 · p. 177 · upper · col. 2 · Sn 118,185
+158-W,158,Yank 21,W,182,ppm,,Dash,186,PDF 186 · p. 177 · upper · col. 2 · W 182,185
+158-Pb,158,Yank 21,Pb,208,ppm,1541,LA-ICP-MS · Na calibrated,186,PDF 186 · p. 177 · upper · col. 2 · Pb 208,185
+159-Li,159,Yank 21,Li,7,ppm,1375,LA-ICP-MS · Na calibrated,186,PDF 186 · p. 177 · upper · col. 3 · Li 7,185
+159-B,159,Yank 21,B,11,ppm,1742,LA-ICP-MS · Na calibrated,186,PDF 186 · p. 177 · upper · col. 3 · B 11,185
+159-Na,159,Yank 21,Na,23,wt%,5.94,Calculated internal standard,186,PDF 186 · p. 177 · upper · col. 3 · Na 23,185
+159-K,159,Yank 21,K,39,wt%,1.75,LA-ICP-MS · Na calibrated,186,PDF 186 · p. 177 · upper · col. 3 · K 39,185
+159-Mn,159,Yank 21,Mn,55,ppm,4317,LA-ICP-MS · Na calibrated,186,PDF 186 · p. 177 · upper · col. 3 · Mn 55,185
+159-Fe,159,Yank 21,Fe,57,wt%,0.47,LA-ICP-MS · Na calibrated,186,PDF 186 · p. 177 · upper · col. 3 · Fe 57,185
+159-Cu,159,Yank 21,Cu,65,ppm,370,LA-ICP-MS · Na calibrated,186,PDF 186 · p. 177 · upper · col. 3 · Cu 65,185
+159-Zn,159,Yank 21,Zn,66,ppm,1629,LA-ICP-MS · Na calibrated,186,PDF 186 · p. 177 · upper · col. 3 · Zn 66,185
+159-As,159,Yank 21,As,75,ppm,39,LA-ICP-MS · Na calibrated,186,PDF 186 · p. 177 · upper · col. 3 · As 75,185
+159-Sn,159,Yank 21,Sn,118,ppm,21,LA-ICP-MS · Na calibrated,186,PDF 186 · p. 177 · upper · col. 3 · Sn 118,185
+159-W,159,Yank 21,W,182,ppm,,Dash,186,PDF 186 · p. 177 · upper · col. 3 · W 182,185
+159-Pb,159,Yank 21,Pb,208,ppm,1699,LA-ICP-MS · Na calibrated,186,PDF 186 · p. 177 · upper · col. 3 · Pb 208,185
+160-Li,160,Yank 21,Li,7,ppm,415,LA-ICP-MS · Na calibrated,186,PDF 186 · p. 177 · upper · col. 4 · Li 7,185
+160-B,160,Yank 21,B,11,ppm,1057,LA-ICP-MS · Na calibrated,186,PDF 186 · p. 177 · upper · col. 4 · B 11,185
+160-Na,160,Yank 21,Na,23,wt%,4.91,Calculated internal standard,186,PDF 186 · p. 177 · upper · col. 4 · Na 23,185
+160-K,160,Yank 21,K,39,wt%,3.20,LA-ICP-MS · Na calibrated,186,PDF 186 · p. 177 · upper · col. 4 · K 39,185
+160-Mn,160,Yank 21,Mn,55,ppm,7041,LA-ICP-MS · Na calibrated,186,PDF 186 · p. 177 · upper · col. 4 · Mn 55,185
+160-Fe,160,Yank 21,Fe,57,wt%,1.53,LA-ICP-MS · Na calibrated,186,PDF 186 · p. 177 · upper · col. 4 · Fe 57,185
+160-Cu,160,Yank 21,Cu,65,ppm,,Dash,186,PDF 186 · p. 177 · upper · col. 4 · Cu 65,185
+160-Zn,160,Yank 21,Zn,66,ppm,2229,LA-ICP-MS · Na calibrated,186,PDF 186 · p. 177 · upper · col. 4 · Zn 66,185
+160-As,160,Yank 21,As,75,ppm,,Dash,186,PDF 186 · p. 177 · upper · col. 4 · As 75,185
+160-Sn,160,Yank 21,Sn,118,ppm,64,LA-ICP-MS · Na calibrated,186,PDF 186 · p. 177 · upper · col. 4 · Sn 118,185
+160-W,160,Yank 21,W,182,ppm,,Dash,186,PDF 186 · p. 177 · upper · col. 4 · W 182,185
+160-Pb,160,Yank 21,Pb,208,ppm,332,LA-ICP-MS · Na calibrated,186,PDF 186 · p. 177 · upper · col. 4 · Pb 208,185
+161-Li,161,Yank 21,Li,7,ppm,843,LA-ICP-MS · Na calibrated,186,PDF 186 · p. 177 · upper · col. 5 · Li 7,185
+161-B,161,Yank 21,B,11,ppm,3296,LA-ICP-MS · Na calibrated,186,PDF 186 · p. 177 · upper · col. 5 · B 11,185
+161-Na,161,Yank 21,Na,23,wt%,5.13,Calculated internal standard,186,PDF 186 · p. 177 · upper · col. 5 · Na 23,185
+161-K,161,Yank 21,K,39,wt%,1.37,LA-ICP-MS · Na calibrated,186,PDF 186 · p. 177 · upper · col. 5 · K 39,185
+161-Mn,161,Yank 21,Mn,55,ppm,4850,LA-ICP-MS · Na calibrated,186,PDF 186 · p. 177 · upper · col. 5 · Mn 55,185
+161-Fe,161,Yank 21,Fe,57,wt%,0.82,LA-ICP-MS · Na calibrated,186,PDF 186 · p. 177 · upper · col. 5 · Fe 57,185
+161-Cu,161,Yank 21,Cu,65,ppm,,Dash,186,PDF 186 · p. 177 · upper · col. 5 · Cu 65,185
+161-Zn,161,Yank 21,Zn,66,ppm,1024,LA-ICP-MS · Na calibrated,186,PDF 186 · p. 177 · upper · col. 5 · Zn 66,185
+161-As,161,Yank 21,As,75,ppm,,Dash,186,PDF 186 · p. 177 · upper · col. 5 · As 75,185
+161-Sn,161,Yank 21,Sn,118,ppm,,Dash,186,PDF 186 · p. 177 · upper · col. 5 · Sn 118,185
+161-W,161,Yank 21,W,182,ppm,,Dash,186,PDF 186 · p. 177 · upper · col. 5 · W 182,185
+161-Pb,161,Yank 21,Pb,208,ppm,765,LA-ICP-MS · Na calibrated,186,PDF 186 · p. 177 · upper · col. 5 · Pb 208,185
+162-Li,162,Yank 21,Li,7,ppm,866,LA-ICP-MS · Na calibrated,186,PDF 186 · p. 177 · upper · col. 6 · Li 7,185
+162-B,162,Yank 21,B,11,ppm,3164,LA-ICP-MS · Na calibrated,186,PDF 186 · p. 177 · upper · col. 6 · B 11,185
+162-Na,162,Yank 21,Na,23,wt%,4.80,Calculated internal standard,186,PDF 186 · p. 177 · upper · col. 6 · Na 23,185
+162-K,162,Yank 21,K,39,wt%,1.62,LA-ICP-MS · Na calibrated,186,PDF 186 · p. 177 · upper · col. 6 · K 39,185
+162-Mn,162,Yank 21,Mn,55,ppm,5541,LA-ICP-MS · Na calibrated,186,PDF 186 · p. 177 · upper · col. 6 · Mn 55,185
+162-Fe,162,Yank 21,Fe,57,wt%,1.17,LA-ICP-MS · Na calibrated,186,PDF 186 · p. 177 · upper · col. 6 · Fe 57,185
+162-Cu,162,Yank 21,Cu,65,ppm,,Dash,186,PDF 186 · p. 177 · upper · col. 6 · Cu 65,185
+162-Zn,162,Yank 21,Zn,66,ppm,1673,LA-ICP-MS · Na calibrated,186,PDF 186 · p. 177 · upper · col. 6 · Zn 66,185
+162-As,162,Yank 21,As,75,ppm,99,LA-ICP-MS · Na calibrated,186,PDF 186 · p. 177 · upper · col. 6 · As 75,185
+162-Sn,162,Yank 21,Sn,118,ppm,,Dash,186,PDF 186 · p. 177 · upper · col. 6 · Sn 118,185
+162-W,162,Yank 21,W,182,ppm,,Dash,186,PDF 186 · p. 177 · upper · col. 6 · W 182,185
+162-Pb,162,Yank 21,Pb,208,ppm,1197,LA-ICP-MS · Na calibrated,186,PDF 186 · p. 177 · upper · col. 6 · Pb 208,185
+163-Li,163,Yank 21,Li,7,ppm,1826,LA-ICP-MS · Na calibrated,186,PDF 186 · p. 177 · upper · col. 7 · Li 7,185
+163-B,163,Yank 21,B,11,ppm,,Dash,186,PDF 186 · p. 177 · upper · col. 7 · B 11,185
+163-Na,163,Yank 21,Na,23,wt%,1.37,Calculated internal standard,186,PDF 186 · p. 177 · upper · col. 7 · Na 23,185
+163-K,163,Yank 21,K,39,wt%,0.34,LA-ICP-MS · Na calibrated,186,PDF 186 · p. 177 · upper · col. 7 · K 39,185
+163-Mn,163,Yank 21,Mn,55,ppm,569,LA-ICP-MS · Na calibrated,186,PDF 186 · p. 177 · upper · col. 7 · Mn 55,185
+163-Fe,163,Yank 21,Fe,57,wt%,,Dash,186,PDF 186 · p. 177 · upper · col. 7 · Fe 57,185
+163-Cu,163,Yank 21,Cu,65,ppm,,Dash,186,PDF 186 · p. 177 · upper · col. 7 · Cu 65,185
+163-Zn,163,Yank 21,Zn,66,ppm,,Dash,186,PDF 186 · p. 177 · upper · col. 7 · Zn 66,185
+163-As,163,Yank 21,As,75,ppm,,Dash,186,PDF 186 · p. 177 · upper · col. 7 · As 75,185
+163-Sn,163,Yank 21,Sn,118,ppm,,Dash,186,PDF 186 · p. 177 · upper · col. 7 · Sn 118,185
+163-W,163,Yank 21,W,182,ppm,,Dash,186,PDF 186 · p. 177 · upper · col. 7 · W 182,185
+163-Pb,163,Yank 21,Pb,208,ppm,164,LA-ICP-MS · Na calibrated,186,PDF 186 · p. 177 · upper · col. 7 · Pb 208,185
+164-Li,164,Yank 21,Li,7,ppm,339,LA-ICP-MS · Na calibrated,186,PDF 186 · p. 177 · upper · col. 8 · Li 7,185
+164-B,164,Yank 21,B,11,ppm,390,LA-ICP-MS · Na calibrated,186,PDF 186 · p. 177 · upper · col. 8 · B 11,185
+164-Na,164,Yank 21,Na,23,wt%,1.21,Calculated internal standard,186,PDF 186 · p. 177 · upper · col. 8 · Na 23,185
+164-K,164,Yank 21,K,39,wt%,0.40,LA-ICP-MS · Na calibrated,186,PDF 186 · p. 177 · upper · col. 8 · K 39,185
+164-Mn,164,Yank 21,Mn,55,ppm,209,LA-ICP-MS · Na calibrated,186,PDF 186 · p. 177 · upper · col. 8 · Mn 55,185
+164-Fe,164,Yank 21,Fe,57,wt%,,Dash,186,PDF 186 · p. 177 · upper · col. 8 · Fe 57,185
+164-Cu,164,Yank 21,Cu,65,ppm,,Dash,186,PDF 186 · p. 177 · upper · col. 8 · Cu 65,185
+164-Zn,164,Yank 21,Zn,66,ppm,146,LA-ICP-MS · Na calibrated,186,PDF 186 · p. 177 · upper · col. 8 · Zn 66,185
+164-As,164,Yank 21,As,75,ppm,31,LA-ICP-MS · Na calibrated,186,PDF 186 · p. 177 · upper · col. 8 · As 75,185
+164-Sn,164,Yank 21,Sn,118,ppm,,Dash,186,PDF 186 · p. 177 · upper · col. 8 · Sn 118,185
+164-W,164,Yank 21,W,182,ppm,,Dash,186,PDF 186 · p. 177 · upper · col. 8 · W 182,185
+164-Pb,164,Yank 21,Pb,208,ppm,213,LA-ICP-MS · Na calibrated,186,PDF 186 · p. 177 · upper · col. 8 · Pb 208,185
+165-Li,165,Yank 21,Li,7,ppm,1169,LA-ICP-MS · Na calibrated,186,PDF 186 · p. 177 · upper · col. 9 · Li 7,185
+165-B,165,Yank 21,B,11,ppm,336,LA-ICP-MS · Na calibrated,186,PDF 186 · p. 177 · upper · col. 9 · B 11,185
+165-Na,165,Yank 21,Na,23,wt%,1.55,Calculated internal standard,186,PDF 186 · p. 177 · upper · col. 9 · Na 23,185
+165-K,165,Yank 21,K,39,wt%,0.22,LA-ICP-MS · Na calibrated,186,PDF 186 · p. 177 · upper · col. 9 · K 39,185
+165-Mn,165,Yank 21,Mn,55,ppm,488,LA-ICP-MS · Na calibrated,186,PDF 186 · p. 177 · upper · col. 9 · Mn 55,185
+165-Fe,165,Yank 21,Fe,57,wt%,,Dash,186,PDF 186 · p. 177 · upper · col. 9 · Fe 57,185
+165-Cu,165,Yank 21,Cu,65,ppm,,Dash,186,PDF 186 · p. 177 · upper · col. 9 · Cu 65,185
+165-Zn,165,Yank 21,Zn,66,ppm,149,LA-ICP-MS · Na calibrated,186,PDF 186 · p. 177 · upper · col. 9 · Zn 66,185
+165-As,165,Yank 21,As,75,ppm,,Dash,186,PDF 186 · p. 177 · upper · col. 9 · As 75,185
+165-Sn,165,Yank 21,Sn,118,ppm,,Dash,186,PDF 186 · p. 177 · upper · col. 9 · Sn 118,185
+165-W,165,Yank 21,W,182,ppm,,Dash,186,PDF 186 · p. 177 · upper · col. 9 · W 182,185
+165-Pb,165,Yank 21,Pb,208,ppm,166,LA-ICP-MS · Na calibrated,186,PDF 186 · p. 177 · upper · col. 9 · Pb 208,185
+166-Li,166,Yank 20A,Li,7,ppm,125,LA-ICP-MS · Na calibrated,186,PDF 186 · p. 177 · upper · col. 10 · Li 7,185
+166-B,166,Yank 20A,B,11,ppm,546,LA-ICP-MS · Na calibrated,186,PDF 186 · p. 177 · upper · col. 10 · B 11,185
+166-Na,166,Yank 20A,Na,23,wt%,1.74,Calculated internal standard,186,PDF 186 · p. 177 · upper · col. 10 · Na 23,185
+166-K,166,Yank 20A,K,39,wt%,0.06,LA-ICP-MS · Na calibrated,186,PDF 186 · p. 177 · upper · col. 10 · K 39,185
+166-Mn,166,Yank 20A,Mn,55,ppm,161,LA-ICP-MS · Na calibrated,186,PDF 186 · p. 177 · upper · col. 10 · Mn 55,185
+166-Fe,166,Yank 20A,Fe,57,wt%,,Dash,186,PDF 186 · p. 177 · upper · col. 10 · Fe 57,185
+166-Cu,166,Yank 20A,Cu,65,ppm,,Dash,186,PDF 186 · p. 177 · upper · col. 10 · Cu 65,185
+166-Zn,166,Yank 20A,Zn,66,ppm,,Dash,186,PDF 186 · p. 177 · upper · col. 10 · Zn 66,185
+166-As,166,Yank 20A,As,75,ppm,,Dash,186,PDF 186 · p. 177 · upper · col. 10 · As 75,185
+166-Sn,166,Yank 20A,Sn,118,ppm,,Dash,186,PDF 186 · p. 177 · upper · col. 10 · Sn 118,185
+166-W,166,Yank 20A,W,182,ppm,,Dash,186,PDF 186 · p. 177 · upper · col. 10 · W 182,185
+166-Pb,166,Yank 20A,Pb,208,ppm,108,LA-ICP-MS · Na calibrated,186,PDF 186 · p. 177 · upper · col. 10 · Pb 208,185
+167-Li,167,Yank 21,Li,7,ppm,113,LA-ICP-MS · Na calibrated,186,PDF 186 · p. 177 · upper · col. 11 · Li 7,185
+167-B,167,Yank 21,B,11,ppm,,Dash,186,PDF 186 · p. 177 · upper · col. 11 · B 11,185
+167-Na,167,Yank 21,Na,23,wt%,0.03,Calculated internal standard,186,PDF 186 · p. 177 · upper · col. 11 · Na 23,185
+167-K,167,Yank 21,K,39,wt%,0.01,LA-ICP-MS · Na calibrated,186,PDF 186 · p. 177 · upper · col. 11 · K 39,185
+167-Mn,167,Yank 21,Mn,55,ppm,2.8,LA-ICP-MS · Na calibrated,186,PDF 186 · p. 177 · upper · col. 11 · Mn 55,185
+167-Fe,167,Yank 21,Fe,57,wt%,,Dash,186,PDF 186 · p. 177 · upper · col. 11 · Fe 57,185
+167-Cu,167,Yank 21,Cu,65,ppm,5.4,LA-ICP-MS · Na calibrated,186,PDF 186 · p. 177 · upper · col. 11 · Cu 65,185
+167-Zn,167,Yank 21,Zn,66,ppm,3.1,LA-ICP-MS · Na calibrated,186,PDF 186 · p. 177 · upper · col. 11 · Zn 66,185
+167-As,167,Yank 21,As,75,ppm,,Dash,186,PDF 186 · p. 177 · upper · col. 11 · As 75,185
+167-Sn,167,Yank 21,Sn,118,ppm,4.9,LA-ICP-MS · Na calibrated,186,PDF 186 · p. 177 · upper · col. 11 · Sn 118,185
+167-W,167,Yank 21,W,182,ppm,,Dash,186,PDF 186 · p. 177 · upper · col. 11 · W 182,185
+167-Pb,167,Yank 21,Pb,208,ppm,0.2,LA-ICP-MS · Na calibrated,186,PDF 186 · p. 177 · upper · col. 11 · Pb 208,185
+168-Li,168,Yank 21,Li,7,ppm,89,LA-ICP-MS · Na calibrated,186,PDF 186 · p. 177 · upper · col. 12 · Li 7,185
+168-B,168,Yank 21,B,11,ppm,,Dash,186,PDF 186 · p. 177 · upper · col. 12 · B 11,185
+168-Na,168,Yank 21,Na,23,wt%,0.01,Calculated internal standard,186,PDF 186 · p. 177 · upper · col. 12 · Na 23,185
+168-K,168,Yank 21,K,39,wt%,,Dash,186,PDF 186 · p. 177 · upper · col. 12 · K 39,185
+168-Mn,168,Yank 21,Mn,55,ppm,,Dash,186,PDF 186 · p. 177 · upper · col. 12 · Mn 55,185
+168-Fe,168,Yank 21,Fe,57,wt%,,Dash,186,PDF 186 · p. 177 · upper · col. 12 · Fe 57,185
+168-Cu,168,Yank 21,Cu,65,ppm,,Dash,186,PDF 186 · p. 177 · upper · col. 12 · Cu 65,185
+168-Zn,168,Yank 21,Zn,66,ppm,,Dash,186,PDF 186 · p. 177 · upper · col. 12 · Zn 66,185
+168-As,168,Yank 21,As,75,ppm,,Dash,186,PDF 186 · p. 177 · upper · col. 12 · As 75,185
+168-Sn,168,Yank 21,Sn,118,ppm,,Dash,186,PDF 186 · p. 177 · upper · col. 12 · Sn 118,185
+168-W,168,Yank 21,W,182,ppm,,Dash,186,PDF 186 · p. 177 · upper · col. 12 · W 182,185
+168-Pb,168,Yank 21,Pb,208,ppm,,Dash,186,PDF 186 · p. 177 · upper · col. 12 · Pb 208,185
+292-Li,292,Yank 17,Li,7,ppm,,Dash,193,PDF 193 · p. 184 · upper · col. 4 · Li 7,193
+292-B,292,Yank 17,B,11,ppm,5225,LA-ICP-MS · Na calibrated,193,PDF 193 · p. 184 · upper · col. 4 · B 11,193
+292-Na,292,Yank 17,Na,23,wt%,3.10,Calculated internal standard,193,PDF 193 · p. 184 · upper · col. 4 · Na 23,193
+292-K,292,Yank 17,K,39,wt%,0.83,LA-ICP-MS · Na calibrated,193,PDF 193 · p. 184 · upper · col. 4 · K 39,193
+292-Mn,292,Yank 17,Mn,55,ppm,3751,LA-ICP-MS · Na calibrated,193,PDF 193 · p. 184 · upper · col. 4 · Mn 55,193
+292-Fe,292,Yank 17,Fe,57,wt%,,Dash,193,PDF 193 · p. 184 · upper · col. 4 · Fe 57,193
+292-Cu,292,Yank 17,Cu,65,ppm,8689,LA-ICP-MS · Na calibrated,193,PDF 193 · p. 184 · upper · col. 4 · Cu 65,193
+292-Zn,292,Yank 17,Zn,66,ppm,1208,LA-ICP-MS · Na calibrated,193,PDF 193 · p. 184 · upper · col. 4 · Zn 66,193
+292-As,292,Yank 17,As,75,ppm,1231,LA-ICP-MS · Na calibrated,193,PDF 193 · p. 184 · upper · col. 4 · As 75,193
+292-Sn,292,Yank 17,Sn,118,ppm,,Dash,193,PDF 193 · p. 184 · upper · col. 4 · Sn 118,193
+292-W,292,Yank 17,W,182,ppm,,Dash,193,PDF 193 · p. 184 · upper · col. 4 · W 182,193
+292-Pb,292,Yank 17,Pb,208,ppm,356,LA-ICP-MS · Na calibrated,193,PDF 193 · p. 184 · upper · col. 4 · Pb 208,193
+293-Li,293,Yank 17,Li,7,ppm,1346,LA-ICP-MS · Na calibrated,193,PDF 193 · p. 184 · upper · col. 5 · Li 7,193
+293-B,293,Yank 17,B,11,ppm,8912,LA-ICP-MS · Na calibrated,193,PDF 193 · p. 184 · upper · col. 5 · B 11,193
+293-Na,293,Yank 17,Na,23,wt%,3.10,Calculated internal standard,193,PDF 193 · p. 184 · upper · col. 5 · Na 23,193
+293-K,293,Yank 17,K,39,wt%,0.98,LA-ICP-MS · Na calibrated,193,PDF 193 · p. 184 · upper · col. 5 · K 39,193
+293-Mn,293,Yank 17,Mn,55,ppm,2871,LA-ICP-MS · Na calibrated,193,PDF 193 · p. 184 · upper · col. 5 · Mn 55,193
+293-Fe,293,Yank 17,Fe,57,wt%,,Dash,193,PDF 193 · p. 184 · upper · col. 5 · Fe 57,193
+293-Cu,293,Yank 17,Cu,65,ppm,12344,LA-ICP-MS · Na calibrated,193,PDF 193 · p. 184 · upper · col. 5 · Cu 65,193
+293-Zn,293,Yank 17,Zn,66,ppm,1086,LA-ICP-MS · Na calibrated,193,PDF 193 · p. 184 · upper · col. 5 · Zn 66,193
+293-As,293,Yank 17,As,75,ppm,2331,LA-ICP-MS · Na calibrated,193,PDF 193 · p. 184 · upper · col. 5 · As 75,193
+293-Sn,293,Yank 17,Sn,118,ppm,,Dash,193,PDF 193 · p. 184 · upper · col. 5 · Sn 118,193
+293-W,293,Yank 17,W,182,ppm,38,LA-ICP-MS · Na calibrated,193,PDF 193 · p. 184 · upper · col. 5 · W 182,193
+293-Pb,293,Yank 17,Pb,208,ppm,603,LA-ICP-MS · Na calibrated,193,PDF 193 · p. 184 · upper · col. 5 · Pb 208,193
+294-Li,294,Yank 17,Li,7,ppm,1619,LA-ICP-MS · Na calibrated,193,PDF 193 · p. 184 · upper · col. 6 · Li 7,193
+294-B,294,Yank 17,B,11,ppm,9834,LA-ICP-MS · Na calibrated,193,PDF 193 · p. 184 · upper · col. 6 · B 11,193
+294-Na,294,Yank 17,Na,23,wt%,3.10,Calculated internal standard,193,PDF 193 · p. 184 · upper · col. 6 · Na 23,193
+294-K,294,Yank 17,K,39,wt%,1.07,LA-ICP-MS · Na calibrated,193,PDF 193 · p. 184 · upper · col. 6 · K 39,193
+294-Mn,294,Yank 17,Mn,55,ppm,3666,LA-ICP-MS · Na calibrated,193,PDF 193 · p. 184 · upper · col. 6 · Mn 55,193
+294-Fe,294,Yank 17,Fe,57,wt%,,Dash,193,PDF 193 · p. 184 · upper · col. 6 · Fe 57,193
+294-Cu,294,Yank 17,Cu,65,ppm,18568,LA-ICP-MS · Na calibrated,193,PDF 193 · p. 184 · upper · col. 6 · Cu 65,193
+294-Zn,294,Yank 17,Zn,66,ppm,1171,LA-ICP-MS · Na calibrated,193,PDF 193 · p. 184 · upper · col. 6 · Zn 66,193
+294-As,294,Yank 17,As,75,ppm,2709,LA-ICP-MS · Na calibrated,193,PDF 193 · p. 184 · upper · col. 6 · As 75,193
+294-Sn,294,Yank 17,Sn,118,ppm,,Dash,193,PDF 193 · p. 184 · upper · col. 6 · Sn 118,193
+294-W,294,Yank 17,W,182,ppm,,Dash,193,PDF 193 · p. 184 · upper · col. 6 · W 182,193
+294-Pb,294,Yank 17,Pb,208,ppm,598,LA-ICP-MS · Na calibrated,193,PDF 193 · p. 184 · upper · col. 6 · Pb 208,193
+295-Li,295,Yank 17,Li,7,ppm,1493,LA-ICP-MS · Na calibrated,193,PDF 193 · p. 184 · upper · col. 7 · Li 7,193
+295-B,295,Yank 17,B,11,ppm,5943,LA-ICP-MS · Na calibrated,193,PDF 193 · p. 184 · upper · col. 7 · B 11,193
+295-Na,295,Yank 17,Na,23,wt%,3.10,Calculated internal standard,193,PDF 193 · p. 184 · upper · col. 7 · Na 23,193
+295-K,295,Yank 17,K,39,wt%,0.83,LA-ICP-MS · Na calibrated,193,PDF 193 · p. 184 · upper · col. 7 · K 39,193
+295-Mn,295,Yank 17,Mn,55,ppm,4096,LA-ICP-MS · Na calibrated,193,PDF 193 · p. 184 · upper · col. 7 · Mn 55,193
+295-Fe,295,Yank 17,Fe,57,wt%,0.93,LA-ICP-MS · Na calibrated,193,PDF 193 · p. 184 · upper · col. 7 · Fe 57,193
+295-Cu,295,Yank 17,Cu,65,ppm,7847,LA-ICP-MS · Na calibrated,193,PDF 193 · p. 184 · upper · col. 7 · Cu 65,193
+295-Zn,295,Yank 17,Zn,66,ppm,1563,LA-ICP-MS · Na calibrated,193,PDF 193 · p. 184 · upper · col. 7 · Zn 66,193
+295-As,295,Yank 17,As,75,ppm,2873,LA-ICP-MS · Na calibrated,193,PDF 193 · p. 184 · upper · col. 7 · As 75,193
+295-Sn,295,Yank 17,Sn,118,ppm,,Dash,193,PDF 193 · p. 184 · upper · col. 7 · Sn 118,193
+295-W,295,Yank 17,W,182,ppm,,Dash,193,PDF 193 · p. 184 · upper · col. 7 · W 182,193
+295-Pb,295,Yank 17,Pb,208,ppm,558,LA-ICP-MS · Na calibrated,193,PDF 193 · p. 184 · upper · col. 7 · Pb 208,193
