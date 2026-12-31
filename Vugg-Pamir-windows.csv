@@ -1,0 +1,55 @@
+﻿tag,mineral,region,test,pairs,flagged,original,original_all,exact,exact_all,relaxed,relaxed_all
+L01,Zircon,"Iveland, Norway",Resample the same zone on both sides of an albite front. Check for corroded cores and later rims before comparing inclusions.,1|2|3|4|5|6|7|8|9|10|11|12|13|14|15|16|17|18|19|20|21|22|23|24|25|26|27|28|29,1|18,2,0,8,1,19,1
+L02,Pentlandite,"Rainy Creek, Alaska",Confirm pentlandite by microprobe at both lenses and map replacement rims in comparable host rock. Neither list establishes a nickel front.,30|31|32|33|34|35|36|37|38,31|32|34|35|36|37,1,0,3,2,5,4
+L03,Colemanite,"Furnace Creek, California",Map both borates through a single bed from rim to core and compare hydration textures.,,,0,0,0,0,0,0
+L04,Phlogopite,"Blacksburg, South Carolina",Trace the shared citation and compare phlogopite in the same mapped unit. Do not add the two counts.,,,0,0,0,0,0,0
+L05,Phlogopite,"Blacksburg, South Carolina",Trace the shared citation and compare phlogopite in the same mapped unit. Do not add the two counts.,,,0,0,0,0,0,0
+L06,Monazite-(Ce),"Iveland, Norway",Resample the same zone on both sides of an albite front. Check for corroded cores and later rims before comparing inclusions.,39|40|41|42|43|44|45|46|47|48|49|50|51|52|53|54|55|56|57|58|59|60|61|62|63|64|65|66|67|68,,1,0,7,0,22,0
+L07,Wohlerite,"Larvik, Norway",Compare dike interiors with replacement veins in one wall. Keep accessory grains separate from crosscutting rims.,69|70,,0,0,1,0,1,0
+L08,Magnesite,"Chewelah, Washington","Follow one dolomite bed across its Mg-rich contact. Map relics, front geometry and younger fractures.",,,0,0,0,0,0,0
+L09,Ilmenite,"Roseland, Virginia","Distinguish primary oxide layers, intrusive contacts and replacement selvages in section.",,,0,0,0,0,0,0
+L10,Zircon,"Monmouth, Ontario",Compare zircon growth zoning and truncation on either side of one contact within the same facies.,71,,0,0,0,0,1,0
+L11,Ilmenite,"Eigersund, Norway",Map oxide-rich layers through individual workings before looking for crosscutting remobilisation.,,,0,0,0,0,0,0
+L12,Britholite-(Ce),"Larvik, Norway",Compare dike interiors with replacement veins in one wall. Keep accessory grains separate from crosscutting rims.,72|73,,0,0,0,0,2,0
+L13,Pyrrhotite,"Juneau, Alaska",Compare single veins in the same host at matched depth. Test sulfidation with polished sections before linking a fluid.,74|75|76|77|78|79|80|81|82|83,74|76|77|79|81|83,1,1,2,1,7,4
+L14,Pentlandite,"Garson, Ontario",Separate primary sulfide textures from later deformation in one shear. Record which mineral cuts or replaces which.,,,0,0,0,0,0,0
+L15,Pyrrhotite,"Garson, Ontario",Separate primary sulfide textures from later deformation in one shear. Record which mineral cuts or replaces which.,,,0,0,0,0,0,0
+L16,Zoisite,"Koralpe, Austria",Test reaction rims and inclusions in one pressure-sensitive assemblage across the outcrop.,,,0,0,0,0,0,0
+L17,Coloradoite,"Gold Hill, Colorado","Follow a single level. Compare telluride inclusions and crosscutting stages, distinguishing coloradoite from other tellurides.",84|85|86|87,,0,0,1,0,3,0
+L18,Muscovite,"Randolph County, Alabama",Check for primary mica books versus secondary fine mica across fresh and kaolinised feldspar.,,,0,0,0,0,0,0
+L19,Talc,"Tallapoosa County, Alabama",Map talc textures through fresh protolith and saprolite. Compare the same structural level along strike.,,,0,0,0,0,0,0
+L20,Muscovite,"Bamble, Norway",Map the contact between replaced and unreplaced feldspar. Locate mica relative to albite veins.,88,,0,0,0,0,1,0
+L21,Fluorapatite,"Franklin, New Jersey",Recheck in-place grains against a mapped bed. Keep dumps and mill products outside a bedrock transect.,89|90,,0,0,0,0,2,0
+L22,Ankerite,"Lavrion, Greece","Separate primary carbonate, late fracture fill and surface efflorescence. Check humidity and sample storage as well as wall-rock textures.",,,0,0,0,0,0,0
+L23,Pyrrhotite,"Snow Lake, Manitoba",Restore lens geometry and test deformation textures before inferring a later sulfide pulse.,,,0,0,0,0,0,0
+L24,Schorl,"Mata Azul, Brazil",Compare fresh cores to weathered rims within a pegmatite. Separately sample the country-rock aureole and check which fabric the alteration cuts.,,,0,0,0,0,0,0
+L25,Kaolinite,"Mata Azul, Brazil",Compare fresh cores to weathered rims within a pegmatite. Separately sample the country-rock aureole and check which fabric the alteration cuts.,,,0,0,0,0,0,0
+L26,Muscovite,"Mata Azul, Brazil",Compare fresh cores to weathered rims within a pegmatite. Separately sample the country-rock aureole and check which fabric the alteration cuts.,,,0,0,0,0,0,0
+L27,Microcline,"Topsham, Maine",Compare equivalent zones of individual dikes. Seek later fracture-hosted mica or replaced feldspar.,,,0,0,0,0,0,0
+L28,Muscovite,"Topsham, Maine",Compare equivalent zones of individual dikes. Seek later fracture-hosted mica or replaced feldspar.,,,0,0,0,0,0,0
+L29,Aegirine,"Porsgrunn, Norway",Map sodic pyroxene growth and helvine relative to cavities in a single body. Check whether roadcuts cross different intrusions.,,,0,0,0,0,0,0
+L30,Zircon,"Clear Creek, Idaho","Trace sediment upstream. Compare grain rounding, size fractions and source rock before interpreting zircon as an alteration signal.",,,0,0,0,0,0,0
+L31,Edenite,"Franklin, New Jersey",Recheck in-place grains against a mapped bed. Keep dumps and mill products outside a bedrock transect.,91,,0,0,0,0,1,0
+L32,Pentlandite,"Stillwater, Montana",Compare equal stratigraphic heights and test whether sulfides follow cumulate textures or cut them.,,,0,0,0,0,0,0
+L33,Zircon,"Clear Creek, Idaho","Trace sediment upstream. Compare grain rounding, size fractions and source rock before interpreting zircon as an alteration signal.",,,0,0,0,0,0,0
+L34,Spessartine,"Iveland, Norway",Resample the same zone on both sides of an albite front. Check for corroded cores and later rims before comparing inclusions.,92|93|94|95|96|97|98|99|100|101|102|103,,0,0,3,0,9,0
+L35,Helvine,"Porsgrunn, Norway",Map sodic pyroxene growth and helvine relative to cavities in a single body. Check whether roadcuts cross different intrusions.,,,0,0,0,0,0,0
+L36,Triphylite,"Black Hills, South Dakota",Separate phosphate cores and alteration rims. Require a petrographic tie from triphylite to the host generation of the inclusions.,104|105|106|107,,0,0,1,0,3,0
+L37,Montroseite,"Henry Mountains, Utah",Log a common bed and oxidation profile. Distinguish montroseite from oxidised V phases and test for oversampling one exposure.,108|109|110,,1,0,1,0,1,0
+L38,Staurolite,"Southern Brittany, France","Check grain sorting, drainage and upstream metamorphic units. Separate transported grains from in-place reaction textures.",,,0,0,0,0,0,0
+L39,Kyanite,"Southern Brittany, France","Check grain sorting, drainage and upstream metamorphic units. Separate transported grains from in-place reaction textures.",,,0,0,0,0,0,0
+L40,Microcline,"Lemhi Pass region, Idaho",Check feldspar in stained and fresh material by diffraction. Trace individual thorium veins and collapse copied locality reports.,111|112|113|114|115|116|117|118|119|120|121,,0,0,2,0,9,0
+L41,Clinochlore,"Val Malenco, Italy",Check chlorite at vein walls and in the host separately. Map replacement of relict phases.,,,0,0,0,0,0,0
+L42,Microcline,"Lemhi Pass region, Idaho",Check feldspar in stained and fresh material by diffraction. Trace individual thorium veins and collapse copied locality reports.,122|123|124|125|126|127|128|129|130|131|132,,0,0,1,0,10,0
+L43,Microcline,"Mata Azul, Brazil",Compare fresh cores to weathered rims within a pegmatite. Separately sample the country-rock aureole and check which fabric the alteration cuts.,,,0,0,0,0,0,0
+L44,Diaspore,"Mata Azul, Brazil",Compare fresh cores to weathered rims within a pegmatite. Separately sample the country-rock aureole and check which fabric the alteration cuts.,,,0,0,0,0,0,0
+L45,Muscovite,"Binghi, Australia",Verify the workings against the historical map. Compare greisen fronts with fresh granite and exclude transported cassiterite.,133|134|135|136|137,,1,0,1,0,3,0
+L46,Ferberite,"Serra de Arga, Portugal",Record ferberite along a single vein across its wall-rock contact. Check whether fracture fill cuts pegmatitic zoning.,138|139|140,,0,0,0,0,3,0
+L47,Forsterite,"West Eifel, Germany","Separate xenoliths, phenocrysts and altered rims. Compare Fo profiles through each grain type.",141|142,,0,0,0,0,2,0
+L48,Muscovite,"Kalgoorlie, Australia",Check mica identity and compare alteration envelopes across the same mapped shear and host.,,,0,0,0,0,0,0
+L49,Epsomite,"Lavrion, Greece","Separate primary carbonate, late fracture fill and surface efflorescence. Check humidity and sample storage as well as wall-rock textures.",143|144,,0,0,0,0,2,0
+L50,Danburite,"Mogok, Myanmar","Resolve bedrock versus gravels before comparing skarn, marble and pegmatite minerals. Require matrix-attached material and a named excavation.",145|146|147|148|149,,0,0,1,0,4,0
+L51,Microcline,"Froland, Norway",Test perthitic textures and late albite replacement within a common zone before correlating sites.,,,0,0,0,0,0,0
+L52,Ilmenite,"Rogaland, Norway",Log an oxide-bearing layer and crosscutting seams separately. Establish host membership before comparing the two Rogaland windows.,,,0,0,0,0,0,0
+L53,Zircon,"Mogok, Myanmar","Resolve bedrock versus gravels before comparing skarn, marble and pegmatite minerals. Require matrix-attached material and a named excavation.",150|151|152|153|154,,0,0,1,0,4,0
+L54,Chrysoberyl,"Mogok, Myanmar","Resolve bedrock versus gravels before comparing skarn, marble and pegmatite minerals. Require matrix-attached material and a named excavation.",155|156|157|158|159,,0,0,1,0,4,0

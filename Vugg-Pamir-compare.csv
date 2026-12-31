@@ -1,0 +1,6 @@
+﻿no,rule,sample,phase,tests,bulk_ratio,gas_ratio,factor,secondary
+1,Punctuation variant,СГ10/2043,Q1,T35-39,0.7535,,,Yes
+4,Punctuation variant,МС2/1477,Q2,T33-30|T35-44,1.3139,13,9.89,No explicit secondary in match
+7,Literal,М-273,Q2,T33-29|T34-8|T35-49,2.2744,29,12.75,No explicit secondary in match
+8,Literal,М-256,Q3,T33-41,1.2885,,,Yes
+9,Literal,М-231,Q3,T33-37|T35-52,0.5982,10,16.72,No explicit secondary in match

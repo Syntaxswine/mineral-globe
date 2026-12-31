@@ -1,0 +1,9 @@
+﻿id,phase,fluid,NaCl_eq_wt_pct,temperature_C,basis,limit
+K1,Earliest retrograde garnet,Vapor,1.7–3.4,460–500,Homogenization to vapor,Host explicit
+K2,Retrograde,Aqueous,4.0–5.0,400–440,Fluid temperature,No individual host in abstract
+K3,Retrograde boiling,Gas-rich,0.6–1.2,420 → 370,Boiling model,"~350 → 300 bar, conjugate of K4"
+K4,Retrograde boiling,Brine,~39 → 31,420 → 370,Boiling model,Same episode as K3. Metal partition is proposed.
+K5,End of retrograde,Saline,~40–42,,Direct separation proposed,No temperature assigned here
+K6,Propylitic,Saline,~40 → 14,~370 → 320,Cooling interpretation,Authors link cooling and redox change to Au deposition
+K7,Phyllic,Aqueous,4.5–6.7,,Influx,Keep subsequent carbonic fluid separate
+K8,Phyllic,NaCl–CO₂–H₂O,,~340 → 255,Cooling and boiling interpretation,No transfer of preceding salinity

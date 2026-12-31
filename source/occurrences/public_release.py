@@ -44,8 +44,8 @@ import kukulbey
 original=kukulbey.coverage(m['rows'])
 assert [{k:r[k] for k in original[0]} for r in m['world']]==original
 assert m['world'][-1]['code']=='XK' and sum(r['yearbook_rows'] for r in m['world'])==7964
-assert len(m['rows'])==701212
-assert sum(r[3] not in ('United States','') for r in m['rows'])==520053
+assert len(m['rows'])==701298
+assert sum(r[3] not in ('United States','') for r in m['rows'])==520139
 # Supplemental municipal names and shares for the featured quarry polygon only.
 municipal=csv_rows('Vugg-Lombardy-municipal.csv')
 assert len(municipal)==3234 and {r['site'] for r in municipal}=={k for k in m['regional'] if k.startswith('LOM-')}
@@ -188,6 +188,7 @@ manifest=dict(**json.loads((out/'parts.json').read_bytes()),mine_encoding=mine_c
     iris_audits={f.name:sha(f)for f in sorted((Path('../../Vugg-Iris.json'),*Path('../..').glob('Vugg-Iris-*.csv')))},
     scarp_audits={f.name:sha(f)for f in sorted(Path('../..').glob('Vugg-Scarp*'))if f.suffix in ('.json','.csv')},
     terrace_audits={f.name:sha(f)for f in sorted(Path('../..').glob('Vugg-Terrace*'))if f.suffix in ('.json','.csv')},
+    pamir_audits={f.name:sha(f)for f in sorted(Path('../..').glob('Vugg-Pamir*'))if f.suffix in ('.json','.csv')},
     emirates_audits={f.name:sha(f)for f in sorted(Path('../..').glob('Vugg-Emirates*'))if f.suffix in ('.json','.csv')},
     suomi_audits={f.name:sha(f)for f in sorted(Path('../..').glob('Vugg-Suomi*'))if f.suffix in ('.json','.csv')},
     agder_audits={f.name:sha(f)for f in sorted(Path('../..').glob('Vugg-Agder*'))if f.suffix in ('.json','.csv')},

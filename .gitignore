@@ -928,3 +928,10 @@ __pycache__/
 !/source/occurrences/terrace.py
 !/source/occurrences/terrace.js
 !/source/occurrences/check_terrace.cjs
+
+!/Vugg-Pamir*.csv
+!/Vugg-Pamir.json
+!/Vugg-Pamir.md
+!/source/occurrences/pamir.py
+!/source/occurrences/pamir.js
+!/source/occurrences/check_pamir.cjs
