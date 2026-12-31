@@ -999,3 +999,10 @@ __pycache__/
 !/source/occurrences/rutile.py
 !/source/occurrences/rutile.js
 !/source/occurrences/check_rutile.cjs
+
+!/Vugg-Tarn*.csv
+!/Vugg-Tarn.json
+!/Vugg-Tarn.md
+!/source/occurrences/tarn.py
+!/source/occurrences/tarn.js
+!/source/occurrences/check_tarn.cjs

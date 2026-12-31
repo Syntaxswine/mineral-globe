@@ -34,7 +34,7 @@ IO,British Indian Ocean Territory,British Indian Ocean Territory,1,0,IOR 1,Singl
 BN,Brunei Darussalam,Brunei Darussalam,1,0,BNC 1,Single inventory,country-list,1,0,0,0,0
 BG,Bulgaria,Bulgaria,59,2,EUR 29 · MRDS 19 · GCO 9 · PLY 2,Multiple inventories,country-list,59,21,33,0,21
 BF,Burkina Faso,Burkina Faso,43,0,MXA 28 · AFR 9 · MRDS 5 · PH 1,Multiple inventories,country-list,42,13,15,5,8
-BI,Burundi,Burundi,29,0,AFR 28 · MXA 1,Multiple inventories,country-list,28,41,45,0,41
+BI,Burundi,Burundi,70,0,BAQ 41 · AFR 28 · MXA 1,Multiple inventories,country-list,69,41,45,1,40
 CV,Cabo Verde,Cabo Verde,3,0,AFR 2 · CVS 1,Multiple inventories,country-list,3,4,4,1,3
 KH,Cambodia,Cambodia,38,0,MRDS 16 · ASI 9 · SWA 8 · GIO 3 · GCO 2,Multiple inventories,country-list,38,23,24,2,21
 CM,Cameroon,Cameroon,11,0,MXA 5 · MRDS 3 · AFR 2 · GIO 1,Multiple inventories,country-list,11,7,11,0,7
@@ -181,7 +181,7 @@ PR,Puerto Rico,Puerto Rico,58,0,MSH 52 · PH 6,Multiple inventories,country-list
 QA,Qatar,Qatar,1,1,GAZ 1,Single inventory,country-list,1,5,6,0,5
 RO,Romania,Romania,436,60,ROM 325 · PLY 61 · EUR 18 · GCO 16 · WQC 11 · MRDS 5,Multiple inventories,country-list,438,97,106,24,73
 RU,Russian Federation,Russia,1247,1,MRDS 607 · GCO 197 · NEU 177 · NEA 107 · WU 72 · GIO 27 · PH 22 · RFD 19 · WQC 9 · DIA 7 · KUK 3,Multiple inventories,country-list,1260,189,230,16,173
-RW,Rwanda,Rwanda,29,0,AFR 25 · MXA 3 · MRDS 1,Multiple inventories,country-list,31,30,34,0,30
+RW,Rwanda,Rwanda,250,1,RMP 221 · AFR 25 · MXA 3 · MRDS 1,Multiple inventories,country-list,252,30,34,1,29
 RE,Réunion,Réunion,24,21,IGN 24,Single inventory,country-list,16,11,11,0,11
 BL,Saint Barthélemy,Saint Barthélemy,1,0,ISP 1,Single inventory,country-list,1,0,0,0,0
 SH,"Saint Helena, Ascension and Tristan da Cunha","Saint Helena, Ascension and Tristan da Cunha",5,1,SHQ 5,Single inventory,country-list,5,0,0,0,0

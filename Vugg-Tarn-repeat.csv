@@ -1,0 +1,133 @@
+﻿key,area,focus,minerals,parent,pairs,examples
+L01-1,L01,Zircon,Microcline | Muscovite | Quartz,"Birkeland, Iveland, Aust-Agder, Norway",1,L01-32660-299246
+L01-2,L01,Zircon,Microcline | Muscovite | Quartz,"Frikstad, Iveland, Aust-Agder, Norway",6,L01-2483-299263|L01-2483-299258|L01-189394-299257|L01-189394-299256|L01-49638-300999|L01-49638-301002
+L01-3,L01,Zircon,Microcline | Muscovite | Quartz,"Frøyså, Iveland, Aust-Agder, Norway",3,L01-144232-189640|L01-189638-189640|L01-189641-189640
+L01-4,L01,Zircon,Microcline | Muscovite | Quartz,"Håverstad, Iveland, Aust-Agder, Norway",2,L01-49342-49337|L01-49340-189682
+L01-5,L01,Zircon,Microcline | Muscovite | Quartz,"Katterås, Vegusdal, Birkenes, Aust-Agder, Norway",2,L01-14152-189693|L01-14152-189694
+L01-6,L01,Zircon,Microcline | Muscovite | Quartz,"Kåbuland, Iveland, Aust-Agder, Norway",1,L01-299592-49725
+L01-7,L01,Zircon,Microcline | Muscovite | Quartz,"Li, Evje Og Hornnes, Aust-Agder, Norway",1,L01-298643-299669
+L01-8,L01,Zircon,Microcline | Muscovite | Quartz,"Rostadheia, Mølland, Iveland, Aust-Agder, Norway",4,L01-189696-223810|L01-49640-223810|L01-189696-223811|L01-49640-223811
+L01-9,L01,Zircon,Albite | Microcline | Muscovite,"Birkeland, Iveland, Aust-Agder, Norway",1,L01-32660-299246
+L01-10,L01,Zircon,Albite | Microcline | Muscovite,"Frikstad, Iveland, Aust-Agder, Norway",4,L01-189394-299257|L01-189394-299256|L01-49638-300999|L01-49638-301002
+L01-11,L01,Zircon,Albite | Microcline | Muscovite,"Katterås, Vegusdal, Birkenes, Aust-Agder, Norway",1,L01-14152-189693
+L01-12,L01,Zircon,Albite | Microcline | Muscovite,"Li, Evje Og Hornnes, Aust-Agder, Norway",1,L01-298643-299669
+L01-13,L01,Zircon,Albite | Microcline | Quartz,"Birkeland, Iveland, Aust-Agder, Norway",1,L01-32660-299246
+L01-14,L01,Zircon,Albite | Microcline | Quartz,"Frikstad, Iveland, Aust-Agder, Norway",4,L01-189394-299257|L01-189394-299256|L01-49638-300999|L01-49638-301002
+L01-15,L01,Zircon,Albite | Microcline | Quartz,"Katterås, Vegusdal, Birkenes, Aust-Agder, Norway",1,L01-14152-189693
+L01-16,L01,Zircon,Albite | Microcline | Quartz,"Li, Evje Og Hornnes, Aust-Agder, Norway",1,L01-298643-299669
+L01-17,L01,Zircon,Albite | Muscovite | Quartz,"Birkeland, Iveland, Aust-Agder, Norway",1,L01-32660-299246
+L01-18,L01,Zircon,Albite | Muscovite | Quartz,"Frikstad, Iveland, Aust-Agder, Norway",4,L01-189394-299257|L01-189394-299256|L01-49638-300999|L01-49638-301002
+L01-19,L01,Zircon,Albite | Muscovite | Quartz,"Katterås, Vegusdal, Birkenes, Aust-Agder, Norway",1,L01-14152-189693
+L01-20,L01,Zircon,Albite | Muscovite | Quartz,"Li, Evje Og Hornnes, Aust-Agder, Norway",1,L01-298643-299669
+L01-21,L01,Zircon,Albite | Beryl | Microcline,"Frikstad, Iveland, Aust-Agder, Norway",1,L01-49638-301002
+L01-22,L01,Zircon,Albite | Beryl | Microcline,"Katterås, Vegusdal, Birkenes, Aust-Agder, Norway",1,L01-14152-189693
+L01-23,L01,Zircon,Albite | Beryl | Microcline,"Li, Evje Og Hornnes, Aust-Agder, Norway",1,L01-298643-299669
+L01-24,L01,Zircon,Albite | Beryl | Muscovite,"Frikstad, Iveland, Aust-Agder, Norway",1,L01-49638-301002
+L01-25,L01,Zircon,Albite | Beryl | Muscovite,"Katterås, Vegusdal, Birkenes, Aust-Agder, Norway",1,L01-14152-189693
+L01-26,L01,Zircon,Albite | Beryl | Muscovite,"Li, Evje Og Hornnes, Aust-Agder, Norway",1,L01-298643-299669
+L01-27,L01,Zircon,Albite | Beryl | Quartz,"Frikstad, Iveland, Aust-Agder, Norway",1,L01-49638-301002
+L01-28,L01,Zircon,Albite | Beryl | Quartz,"Katterås, Vegusdal, Birkenes, Aust-Agder, Norway",1,L01-14152-189693
+L01-29,L01,Zircon,Albite | Beryl | Quartz,"Li, Evje Og Hornnes, Aust-Agder, Norway",1,L01-298643-299669
+L01-30,L01,Zircon,Beryl | Microcline | Muscovite,"Frikstad, Iveland, Aust-Agder, Norway",1,L01-49638-301002
+L01-31,L01,Zircon,Beryl | Microcline | Muscovite,"Katterås, Vegusdal, Birkenes, Aust-Agder, Norway",1,L01-14152-189693
+L01-32,L01,Zircon,Beryl | Microcline | Muscovite,"Li, Evje Og Hornnes, Aust-Agder, Norway",1,L01-298643-299669
+L01-33,L01,Zircon,Beryl | Microcline | Quartz,"Frikstad, Iveland, Aust-Agder, Norway",1,L01-49638-301002
+L01-34,L01,Zircon,Beryl | Microcline | Quartz,"Katterås, Vegusdal, Birkenes, Aust-Agder, Norway",1,L01-14152-189693
+L01-35,L01,Zircon,Beryl | Microcline | Quartz,"Li, Evje Og Hornnes, Aust-Agder, Norway",1,L01-298643-299669
+L01-36,L01,Zircon,Beryl | Muscovite | Quartz,"Frikstad, Iveland, Aust-Agder, Norway",1,L01-49638-301002
+L01-37,L01,Zircon,Beryl | Muscovite | Quartz,"Katterås, Vegusdal, Birkenes, Aust-Agder, Norway",1,L01-14152-189693
+L01-38,L01,Zircon,Beryl | Muscovite | Quartz,"Li, Evje Og Hornnes, Aust-Agder, Norway",1,L01-298643-299669
+L06-39,L06,Monazite-(Ce),Microcline | Muscovite | Quartz,"Frøyså, Iveland, Aust-Agder, Norway",3,L06-189638-189640|L06-189638-189641|L06-189638-144232
+L06-40,L06,Monazite-(Ce),Microcline | Muscovite | Quartz,"Håverstad, Iveland, Aust-Agder, Norway",1,L06-49337-49342
+L06-41,L06,Monazite-(Ce),Microcline | Muscovite | Quartz,"Katterås, Vegusdal, Birkenes, Aust-Agder, Norway",2,L06-14152-189693|L06-14152-189694
+L06-42,L06,Monazite-(Ce),Microcline | Muscovite | Quartz,"Kåbuland, Iveland, Aust-Agder, Norway",1,L06-49725-299592
+L06-43,L06,Monazite-(Ce),Microcline | Muscovite | Quartz,"Li, Evje Og Hornnes, Aust-Agder, Norway",1,L06-298643-299669
+L06-44,L06,Monazite-(Ce),Microcline | Muscovite | Quartz,"Ljosland, Iveland, Aust-Agder, Norway",1,L06-32604-189643
+L06-45,L06,Monazite-(Ce),Microcline | Muscovite | Quartz,"Mølland, Iveland, Aust-Agder, Norway",1,L06-299412-189698
+L06-46,L06,Monazite-(Ce),Microcline | Muscovite | Quartz,"Æretveit, Iveland, Aust-Agder, Norway",2,L06-189636-189637|L06-189635-189637
+L06-47,L06,Monazite-(Ce),Magnetite | Microcline | Muscovite,"Frøyså, Iveland, Aust-Agder, Norway",1,L06-189638-144232
+L06-48,L06,Monazite-(Ce),Magnetite | Microcline | Muscovite,"Katterås, Vegusdal, Birkenes, Aust-Agder, Norway",1,L06-14152-189694
+L06-49,L06,Monazite-(Ce),Magnetite | Microcline | Muscovite,"Mølland, Iveland, Aust-Agder, Norway",1,L06-299412-189698
+L06-50,L06,Monazite-(Ce),Magnetite | Microcline | Muscovite,"Æretveit, Iveland, Aust-Agder, Norway",2,L06-189636-189637|L06-189635-189637
+L06-51,L06,Monazite-(Ce),Magnetite | Microcline | Quartz,"Frøyså, Iveland, Aust-Agder, Norway",1,L06-189638-144232
+L06-52,L06,Monazite-(Ce),Magnetite | Microcline | Quartz,"Katterås, Vegusdal, Birkenes, Aust-Agder, Norway",1,L06-14152-189694
+L06-53,L06,Monazite-(Ce),Magnetite | Microcline | Quartz,"Mølland, Iveland, Aust-Agder, Norway",1,L06-299412-189698
+L06-54,L06,Monazite-(Ce),Magnetite | Microcline | Quartz,"Æretveit, Iveland, Aust-Agder, Norway",2,L06-189636-189637|L06-189635-189637
+L06-55,L06,Monazite-(Ce),Magnetite | Muscovite | Quartz,"Frøyså, Iveland, Aust-Agder, Norway",1,L06-189638-144232
+L06-56,L06,Monazite-(Ce),Magnetite | Muscovite | Quartz,"Katterås, Vegusdal, Birkenes, Aust-Agder, Norway",1,L06-14152-189694
+L06-57,L06,Monazite-(Ce),Magnetite | Muscovite | Quartz,"Mølland, Iveland, Aust-Agder, Norway",1,L06-299412-189698
+L06-58,L06,Monazite-(Ce),Magnetite | Muscovite | Quartz,"Æretveit, Iveland, Aust-Agder, Norway",2,L06-189636-189637|L06-189635-189637
+L06-59,L06,Monazite-(Ce),Beryl | Microcline | Muscovite,"Frøyså, Iveland, Aust-Agder, Norway",2,L06-189638-189641|L06-189638-144232
+L06-60,L06,Monazite-(Ce),Beryl | Microcline | Muscovite,"Katterås, Vegusdal, Birkenes, Aust-Agder, Norway",1,L06-14152-189693
+L06-61,L06,Monazite-(Ce),Beryl | Microcline | Muscovite,"Li, Evje Og Hornnes, Aust-Agder, Norway",1,L06-298643-299669
+L06-62,L06,Monazite-(Ce),Beryl | Microcline | Quartz,"Frøyså, Iveland, Aust-Agder, Norway",2,L06-189638-189641|L06-189638-144232
+L06-63,L06,Monazite-(Ce),Beryl | Microcline | Quartz,"Katterås, Vegusdal, Birkenes, Aust-Agder, Norway",1,L06-14152-189693
+L06-64,L06,Monazite-(Ce),Beryl | Microcline | Quartz,"Li, Evje Og Hornnes, Aust-Agder, Norway",1,L06-298643-299669
+L06-65,L06,Monazite-(Ce),Beryl | Muscovite | Quartz,"Frøyså, Iveland, Aust-Agder, Norway",2,L06-189638-189641|L06-189638-144232
+L06-66,L06,Monazite-(Ce),Beryl | Muscovite | Quartz,"Katterås, Vegusdal, Birkenes, Aust-Agder, Norway",1,L06-14152-189693
+L06-67,L06,Monazite-(Ce),Beryl | Muscovite | Quartz,"Li, Evje Og Hornnes, Aust-Agder, Norway",1,L06-298643-299669
+L06-68,L06,Monazite-(Ce),Albite | Muscovite | Quartz,"Håverstad, Iveland, Aust-Agder, Norway",1,L06-299334-222408
+L06-69,L06,Monazite-(Ce),Albite | Muscovite | Quartz,"Katterås, Vegusdal, Birkenes, Aust-Agder, Norway",1,L06-14152-189693
+L06-70,L06,Monazite-(Ce),Albite | Muscovite | Quartz,"Li, Evje Og Hornnes, Aust-Agder, Norway",1,L06-298643-299669
+L06-71,L06,Monazite-(Ce),Albite | Beryl | Microcline,"Katterås, Vegusdal, Birkenes, Aust-Agder, Norway",1,L06-14152-189693
+L06-72,L06,Monazite-(Ce),Albite | Beryl | Microcline,"Li, Evje Og Hornnes, Aust-Agder, Norway",1,L06-298643-299669
+L06-73,L06,Monazite-(Ce),Albite | Beryl | Muscovite,"Katterås, Vegusdal, Birkenes, Aust-Agder, Norway",1,L06-14152-189693
+L06-74,L06,Monazite-(Ce),Albite | Beryl | Muscovite,"Li, Evje Og Hornnes, Aust-Agder, Norway",1,L06-298643-299669
+L06-75,L06,Monazite-(Ce),Albite | Beryl | Quartz,"Katterås, Vegusdal, Birkenes, Aust-Agder, Norway",1,L06-14152-189693
+L06-76,L06,Monazite-(Ce),Albite | Beryl | Quartz,"Li, Evje Og Hornnes, Aust-Agder, Norway",1,L06-298643-299669
+L06-77,L06,Monazite-(Ce),Albite | Microcline | Muscovite,"Katterås, Vegusdal, Birkenes, Aust-Agder, Norway",1,L06-14152-189693
+L06-78,L06,Monazite-(Ce),Albite | Microcline | Muscovite,"Li, Evje Og Hornnes, Aust-Agder, Norway",1,L06-298643-299669
+L06-79,L06,Monazite-(Ce),Albite | Microcline | Quartz,"Katterås, Vegusdal, Birkenes, Aust-Agder, Norway",1,L06-14152-189693
+L06-80,L06,Monazite-(Ce),Albite | Microcline | Quartz,"Li, Evje Og Hornnes, Aust-Agder, Norway",1,L06-298643-299669
+L06-81,L06,Monazite-(Ce),Ilmenite | Microcline | Muscovite,"Kåbuland, Iveland, Aust-Agder, Norway",1,L06-49725-299592
+L06-82,L06,Monazite-(Ce),Ilmenite | Microcline | Muscovite,"Mølland, Iveland, Aust-Agder, Norway",1,L06-299412-189698
+L06-83,L06,Monazite-(Ce),Ilmenite | Microcline | Quartz,"Kåbuland, Iveland, Aust-Agder, Norway",1,L06-49725-299592
+L06-84,L06,Monazite-(Ce),Ilmenite | Microcline | Quartz,"Mølland, Iveland, Aust-Agder, Norway",1,L06-299412-189698
+L06-85,L06,Monazite-(Ce),Ilmenite | Muscovite | Quartz,"Kåbuland, Iveland, Aust-Agder, Norway",1,L06-49725-299592
+L06-86,L06,Monazite-(Ce),Ilmenite | Muscovite | Quartz,"Mølland, Iveland, Aust-Agder, Norway",1,L06-299412-189698
+L34-87,L34,Spessartine,Microcline | Muscovite | Quartz,"Birkeland, Iveland, Aust-Agder, Norway",1,L34-35597-32660
+L34-88,L34,Spessartine,Microcline | Muscovite | Quartz,"Frikstad, Iveland, Aust-Agder, Norway",2,L34-49638-300999|L34-49638-301002
+L34-89,L34,Spessartine,Microcline | Muscovite | Quartz,"Frøyså, Iveland, Aust-Agder, Norway",3,L34-144232-189640|L34-144232-189638|L34-144232-189641
+L34-90,L34,Spessartine,Microcline | Muscovite | Quartz,"Knipan (Knipane), Ljosland, Iveland, Aust-Agder, Norway",1,L34-32427-189645
+L34-91,L34,Spessartine,Microcline | Muscovite | Quartz,"Skavdalen, Lauvland, Evje Og Hornnes, Aust-Agder, Norway",2,L34-13673-299072|L34-13673-299073
+L34-92,L34,Spessartine,Microcline | Muscovite | Quartz,"Skripeland, Iveland, Aust-Agder, Norway",1,L34-49632-223997
+L34-93,L34,Spessartine,Beryl | Microcline | Muscovite,"Frikstad, Iveland, Aust-Agder, Norway",1,L34-49638-301002
+L34-94,L34,Spessartine,Beryl | Microcline | Muscovite,"Frøyså, Iveland, Aust-Agder, Norway",2,L34-144232-189638|L34-144232-189641
+L34-95,L34,Spessartine,Beryl | Microcline | Muscovite,"Skavdalen, Lauvland, Evje Og Hornnes, Aust-Agder, Norway",2,L34-13673-299072|L34-13673-299073
+L34-96,L34,Spessartine,Beryl | Microcline | Muscovite,"Skripeland, Iveland, Aust-Agder, Norway",1,L34-49632-223997
+L34-97,L34,Spessartine,Beryl | Microcline | Quartz,"Frikstad, Iveland, Aust-Agder, Norway",1,L34-49638-301002
+L34-98,L34,Spessartine,Beryl | Microcline | Quartz,"Frøyså, Iveland, Aust-Agder, Norway",2,L34-144232-189638|L34-144232-189641
+L34-99,L34,Spessartine,Beryl | Microcline | Quartz,"Skavdalen, Lauvland, Evje Og Hornnes, Aust-Agder, Norway",2,L34-13673-299072|L34-13673-299073
+L34-100,L34,Spessartine,Beryl | Microcline | Quartz,"Skripeland, Iveland, Aust-Agder, Norway",1,L34-49632-223997
+L34-101,L34,Spessartine,Beryl | Muscovite | Quartz,"Frikstad, Iveland, Aust-Agder, Norway",1,L34-49638-301002
+L34-102,L34,Spessartine,Beryl | Muscovite | Quartz,"Frøyså, Iveland, Aust-Agder, Norway",2,L34-144232-189638|L34-144232-189641
+L34-103,L34,Spessartine,Beryl | Muscovite | Quartz,"Skavdalen, Lauvland, Evje Og Hornnes, Aust-Agder, Norway",2,L34-13673-299072|L34-13673-299073
+L34-104,L34,Spessartine,Beryl | Muscovite | Quartz,"Skripeland, Iveland, Aust-Agder, Norway",1,L34-49632-223997
+L34-105,L34,Spessartine,Albite | Muscovite | Quartz,"Birkeland, Iveland, Aust-Agder, Norway",1,L34-35597-32660
+L34-106,L34,Spessartine,Albite | Muscovite | Quartz,"Frikstad, Iveland, Aust-Agder, Norway",2,L34-49638-300999|L34-49638-301002
+L34-107,L34,Spessartine,Albite | Muscovite | Quartz,"Håverstad, Iveland, Aust-Agder, Norway",1,L34-222408-299334
+L34-108,L34,Spessartine,Microcline | Muscovite | Zircon,"Birkeland, Iveland, Aust-Agder, Norway",1,L34-35597-32660
+L34-109,L34,Spessartine,Microcline | Muscovite | Zircon,"Frøyså, Iveland, Aust-Agder, Norway",2,L34-144232-189638|L34-144232-189641
+L34-110,L34,Spessartine,Microcline | Muscovite | Zircon,"Knipan (Knipane), Ljosland, Iveland, Aust-Agder, Norway",1,L34-32427-189645
+L34-111,L34,Spessartine,Microcline | Quartz | Zircon,"Birkeland, Iveland, Aust-Agder, Norway",1,L34-35597-32660
+L34-112,L34,Spessartine,Microcline | Quartz | Zircon,"Frøyså, Iveland, Aust-Agder, Norway",2,L34-144232-189638|L34-144232-189641
+L34-113,L34,Spessartine,Microcline | Quartz | Zircon,"Knipan (Knipane), Ljosland, Iveland, Aust-Agder, Norway",1,L34-32427-189645
+L34-114,L34,Spessartine,Muscovite | Quartz | Zircon,"Birkeland, Iveland, Aust-Agder, Norway",1,L34-35597-32660
+L34-115,L34,Spessartine,Muscovite | Quartz | Zircon,"Frøyså, Iveland, Aust-Agder, Norway",2,L34-144232-189638|L34-144232-189641
+L34-116,L34,Spessartine,Muscovite | Quartz | Zircon,"Knipan (Knipane), Ljosland, Iveland, Aust-Agder, Norway",1,L34-32427-189645
+L34-117,L34,Spessartine,Albite | Microcline | Muscovite,"Birkeland, Iveland, Aust-Agder, Norway",1,L34-35597-32660
+L34-118,L34,Spessartine,Albite | Microcline | Muscovite,"Frikstad, Iveland, Aust-Agder, Norway",2,L34-49638-300999|L34-49638-301002
+L34-119,L34,Spessartine,Albite | Microcline | Quartz,"Birkeland, Iveland, Aust-Agder, Norway",1,L34-35597-32660
+L34-120,L34,Spessartine,Albite | Microcline | Quartz,"Frikstad, Iveland, Aust-Agder, Norway",2,L34-49638-300999|L34-49638-301002
+L34-121,L34,Spessartine,Magnetite | Microcline | Muscovite,"Frøyså, Iveland, Aust-Agder, Norway",1,L34-144232-189638
+L34-122,L34,Spessartine,Magnetite | Microcline | Muscovite,"Knipan (Knipane), Ljosland, Iveland, Aust-Agder, Norway",1,L34-32427-189645
+L34-123,L34,Spessartine,Magnetite | Microcline | Quartz,"Frøyså, Iveland, Aust-Agder, Norway",1,L34-144232-189638
+L34-124,L34,Spessartine,Magnetite | Microcline | Quartz,"Knipan (Knipane), Ljosland, Iveland, Aust-Agder, Norway",1,L34-32427-189645
+L34-125,L34,Spessartine,Magnetite | Microcline | Zircon,"Frøyså, Iveland, Aust-Agder, Norway",1,L34-144232-189638
+L34-126,L34,Spessartine,Magnetite | Microcline | Zircon,"Knipan (Knipane), Ljosland, Iveland, Aust-Agder, Norway",1,L34-32427-189645
+L34-127,L34,Spessartine,Magnetite | Muscovite | Quartz,"Frøyså, Iveland, Aust-Agder, Norway",1,L34-144232-189638
+L34-128,L34,Spessartine,Magnetite | Muscovite | Quartz,"Knipan (Knipane), Ljosland, Iveland, Aust-Agder, Norway",1,L34-32427-189645
+L34-129,L34,Spessartine,Magnetite | Muscovite | Zircon,"Frøyså, Iveland, Aust-Agder, Norway",1,L34-144232-189638
+L34-130,L34,Spessartine,Magnetite | Muscovite | Zircon,"Knipan (Knipane), Ljosland, Iveland, Aust-Agder, Norway",1,L34-32427-189645
+L34-131,L34,Spessartine,Magnetite | Quartz | Zircon,"Frøyså, Iveland, Aust-Agder, Norway",1,L34-144232-189638
+L34-132,L34,Spessartine,Magnetite | Quartz | Zircon,"Knipan (Knipane), Ljosland, Iveland, Aust-Agder, Norway",1,L34-32427-189645

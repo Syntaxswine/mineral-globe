@@ -47,9 +47,11 @@ def verify(data,rows,table,manifest,original):
             assert abs(float(r['lat_decimal'])-float(t['lat'])-float(r['delta_lat']))<1e-6
         if r['offset']=='Near +1° longitude':
             assert r['comparison']=='Decimal only' and abs(float(r['delta_lon'])-1)<=.06 and abs(float(r['delta_lat']))<=.06
-    assert Counter(r['decision']for r in d['links'])=={'Operation reference':107,'Prior placement':81,
-        'Pipe study':3,'No name candidate':736,'Multiple candidates':67,'Review only':208,'Manual comparison':3}
+    assert Counter(r['decision']for r in d['links'])=={'Operation reference':107,'Prior placement':83,
+        'Pipe study':3,'No name candidate':736,'Multiple candidates':67,'Review only':206,'Manual comparison':3}
     assert [r['site']for r in d['links']if r['facility']=='CPV0002'and r['decision']=='Prior placement']==['CVS-2']
+    import tarn
+    assert {r['facility']:r['site'] for r in d['links'] if r['facility'] in tarn.PLACE and r['decision']=='Prior placement'}==tarn.PLACE
     import rutile
     assert {r['facility']:r['site'] for r in d['links'] if r['facility'] in rutile.PLACE and r['decision']=='Prior placement'}==rutile.PLACE
     import wit

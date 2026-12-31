@@ -1,0 +1,47 @@
+﻿key,host,page,table,row,line,inclusion,kind,origin,subtype,gas_CO2,gas_N2,gas_sum,total_H2O,total_CO2,total_N2,total_NaCl,shown_sum,audit,row_sha256
+G5-01,Bastnaesite,126,5,1,12,GASH 1B A3 4 1,1,P,Lc-w-s,"97,3","2,7",100.0,"87,9","10,0","0,2",⁎,98.1,Starred salt · incomplete,5356e31026fd705b1e1b08539bd54ff37efb058d49b725cd92607d16fe6974dd
+G5-02,Bastnaesite,126,5,2,13,GOMV 3 A4 4 2,1,P,Lc-w-s,"96,4","3,6",100.0,"93,4","4,9","0,1",⁎,98.4,Starred salt · incomplete,ed5d0c27694773a47240df389a249c0e879fbfa982d0dfb07cb38f8aa43eacfe
+G5-03,Bastnaesite,126,5,3,14,GASA A2 2 1,1,P,Lc-w-s,100,0,100,"84,2","14,0","0,0",⁎,98.2,Starred salt · incomplete · N₂ printed zero,339bd234ce201c498150fa51aba3ccb50f85f39f3bbe374837cfe1a9266d207a
+G5-04,Bastnaesite,126,5,4,15,GASA A2 2 2,1,P,Lc-w-s,100,0,100,"85,0","13,1","0,0",⁎,98.1,Starred salt · incomplete · N₂ printed zero,84ec9babbb6d05f17fd3470e4d8ae509a91804eeaa0c33d69a3f271b509ec0db
+G5-05,Bastnaesite,126,5,5,16,NTOBO A1 1 1,1,P,Lc-w-s,"97,3","2,7",100.0,"96,5","3,4","0,0",⁎,99.9,Starred salt · incomplete,97489f2bab7ee2439c5f1e52e5d313fcbba779c3e2365aa63679ca247e7ca809
+G5-06,Bastnaesite,126,5,6,17,NTOBO A1 1 4,1,P,Lc-w-s,"98,8","1,2",100.0,"95,1","4,2","0,0",⁎,99.3,Starred salt · incomplete,7b71bd0fedbfa5ddf5259f71371dcc8e26662efc10b8e6d3059211dd5f0226b8
+G5-07,Bastnaesite,126,5,7,18,NTOBO A1 4 1,1,P,Lc-w-s,"99,1","0,9",100.0,"96,5","3,1","0,0",⁎,99.6,Starred salt · incomplete,88491f1d7741d4abd7abddcc6ff6299dd3b2171162fa2eb89f07e462be160bab
+G5-08,Bastnaesite,126,5,8,19,GASH 1B A3 4 23,2,P,Lc-w,"92,3","7,7",100.0,"90,0","7,8","0,5","1,7",100.0,,53f04de710dcd3001e8470e603c0e1f2dd5139c36e4ab80137cb4a4ddb9b3c8f
+G5-09,Bastnaesite,126,5,9,20,MASE 2 A1 2 1,2,S,Lc-w,"96,7","4,3",101.0,"92,1","3,8","0,1","4,1",100.1,Check volatile sum,1011d18f8a2a4aeb8b89736d4ed3f9aa784fdf433d171d67d5b9f15d1a2c2991
+G5-10,Bastnaesite,126,5,10,21,MASE 2 A1 2 2,2,S,Lc-w,"96,2","3,8",100.0,"91,2","4,9","0,1","3,8",100.0,,4650e9d5e76563df05b8ba38aaa95a1b2074188c58f344187cb2d76e1e91e176
+G5-11,Bastnaesite,126,5,11,22,GASH 1B A3 2 1,2,S,Vc-w,"98,3","1,7",100.0,"71,8","25,1","0,4","2,7",100.0,,d56fe26d6ace278af67df2f738cfeb0fc72e4414dd3a57071304023342dcdc35
+G5-12,Bastnaesite,126,5,12,23,GASH 1B A3 2 2,2,S,Vc-w,100,0,100,"81,7","15,3","0,0","3,0",100.0,N₂ printed zero,4c33cfe33d6b3d1b6e4d3b3113906f55964caaf28ec833ff6667b33ebf35d66f
+G5-13,Bastnaesite,126,5,13,24,GASH 1B A3 2 3,2,S,Vc-w,100,0,100,"62,1","36,8","0,0","1,2",100.1,N₂ printed zero,d28b6cf1f0d5e96f30a207b33479b7d1e00cd13ea6d6ad75c8323d3ae371770c
+G5-14,Bastnaesite,126,5,14,26,GASH 1B A3 2 24,2,S,Vc-w,"96,9","3,1",100.0,"49,7","46,2","1,4","2,6",99.9,,a0842206d0bdbecc6b97e9dcb657425cb7e93805928a12a4c01551b0171baa64
+G5-15,Bastnaesite,126,5,15,27,GASH 1B A1 9 1,2,S,Vc-w,99,1,100,"37,2","61,7","0,0","1,1",100.0,,e9c9d020b2466ee62605deb6564f50bb78c2f9d922e726df3d6eeb906a28a1d4
+G5-16,Bastnaesite,126,5,16,28,GASH 1B A1 9 2,2,S,Vc-w,"96,7","3,3",100.0,"86,4","9,7","0,3","3,7",100.1,,3700b575cfc1ae0b63e07d4fd11a4e53f663a315a9f6b38f154a49323cc6b955
+G5-17,Bastnaesite,126,5,17,29,GASH 1B A1 9 24,2,S,Vc-w,100,0,100,"45,4","52,0","0,0","2,6",100.0,N₂ printed zero,dbd5ec2db5dc6360b1a86270aa277fbd2e845469fecdc458f4bb774e3469ff9b
+G5-18,Bastnaesite,126,5,18,30,GASH 1B A1 24 6,2,S,Vc-w,"97,9","2,1",100.0,"11,5","86,2","1,8","0,5",100.0,,8cbf6fb65f55dbf5cb8a38dd159293ba23e94ee47f022ed06abe2b89f2915124
+G5-19,Bastnaesite,126,5,19,31,GASH 1B A1 24 10,2,S,Vc-w,"98,3","1,7",100.0,"50,6","46,9","0,8","1,7",100.0,,689d9745c7c660ce59f4e730bb3b256a0b0dfd66fbc0159124a5c7b5af2e99f6
+G5-20,Bastnaesite,126,5,20,32,GASH 1B A1 9 17,3,S,Lc,"87,2","12,8",100.0,"0,0","87,2","12,8","0,0",100.0,,daddcd0d0f0f10e0e83e8b1edf0862c79e831cecd803c59c4d70d87084f679a9
+G5-21,Bastnaesite,126,5,21,33,GASH 1B A1 9 18,3,S,Lc,"84,8","15,2",100.0,"0,0","84,8","15,2","0,0",100.0,,4bd7729a7cae8987610303430ba3a84e45fd1082e4cc72e97729b491ae6053ce
+G5-22,Bastnaesite,126,5,22,34,GASH 1B A1 9 19,3,S,Lc,100,0,100,"0,0","100,0","0,0","0,0",100.0,N₂ printed zero,14f35486d614e195bc8f82cd8dbc2112177ef25203725f5930c89b312656d6f4
+G6-01,Quartz (Raman),127,6,1,6,GASA 17-7 A1 12 1,1,P,Lc-w-s,"98,4","1,6",100.0,"88,6","5,3","0,1",⁎,94.0,Starred salt · incomplete,6fd1c017b994a51708b52c94491c992f467d5d2cec7b484bad15c25e24491fb9
+G6-02,Quartz (Raman),127,6,2,7,GAKA 17-24 A4 3 1,1,P,Lc-w-s,"99,6","0,4",100.0,"92,1","4,7","0,0",⁎,96.8,Starred salt · incomplete,380caebaeeb40a2688afcbec5ffd7107e05824b66dc8b89192b7e9eb7ad13ef4
+G6-03,Quartz (Raman),127,6,3,8,GAKA 17-24 A4 3 7,1,P,Lc-w-s,"99,4","0,6",100.0,"92,6","4,7","0,0",⁎,97.3,Starred salt · incomplete,f8b0d112b67b4b542a7d54b598eb04c8e4a2eb6df89757f0c011dda6d9294871
+G6-04,Quartz (Raman),127,6,4,9,GASA 17-7 A3 3 1,1,PS,Lc-w-s,"97,1","2,9",100.0,"91,8","4,4","0,1",⁎,96.3,Starred salt · incomplete,b2cb20bbc54d9a7ac03e8995290a0fdf0d41aad1e408411f9229e5558b884477
+G6-05,Quartz (Raman),127,6,5,10,GASA 17-7 A3 3 10,1,PS,Lc-w-s,"88,8","12,3",101.1,"78,6","14,4","1,6",⁎,94.6,Check volatile sum · Starred salt · incomplete,141a48b919feb9823430cee0c9ea524047db2a500707b23926af0ee3ac3b9c82
+G6-06,Quartz (Raman),127,6,6,12,GASA 17-7 A3 3 11,1,PS,Lc-w-s,"95,9","12,3",108.2,"92,1","2,7","0,0",⁎,94.8,Check volatile sum · Starred salt · incomplete,a34211583c0d24ec66acf08bee6caa81205110786e6a246687bcb639491efe0c
+G6-07,Quartz (Raman),127,6,7,14,GASA 17-7 A3 3 15,1,PS,Lc-w-s,"98,7","1,3",100.0,"92,2","3,9","0,0",⁎,96.1,Starred salt · incomplete,8a5ee06ceb277adbbeb00717ce8c529c6b658b64d8288023d7bf5d24169d15a5
+G6-08,Quartz (Raman),127,6,8,15,GASA 17-8 A1 5 1,1,S,Lc-w-s,"96,1","3,9",100.0,"59,3","36,1","1,4",⁎,96.8,Starred salt · incomplete,61e758d4b6864719b17142ca3a23457ab771a54be52373ba33e336ebf86900f6
+G6-09,Quartz (Raman),127,6,9,16,GASA 17-6 A4 2 21,1,S,Lc-w-s,"99,7","0,3",100.0,"92,5","3,3","0,0",⁎,95.8,Starred salt · incomplete,7d44d8506ac73a31c4d3d392aa0d7601d4bc0610e3e86e8640b8b17b81a62929
+G6-10,Quartz (Raman),127,6,10,17,GASA 17-6 A4 2 23,1,S,Lc-w-s,100,0,100,"92,9","3,3","0,0",⁎,96.2,Starred salt · incomplete · N₂ printed zero,1f8b2b892ecc7d0cf7137a3b27043acf998e8051a4376b28e4d095a8266eab15
+G6-11,Quartz (Raman),127,6,11,18,GAKA 17-24 A1 1 8,1,S,Vc-w-s,"97,6","2,4",100.0,"59,2","37,2","0,9",⁎,97.3,Starred salt · incomplete,0267a45a981f3b51c911503b0a5bf90361856512f9948cc68a67633b8fcb3fd7
+G6-12,Quartz (Raman),127,6,12,19,GAKA 17-24 A1 1 9,1,S,Vc-w-s,"97,7","2,3",100.0,"92,5","2,8","0,0",⁎,95.3,Starred salt · incomplete,09a3e077d906c7a28e75224e59002d55920c033d92e4590e1a63b0e986510694
+G6-13,Quartz (Raman),127,6,13,20,GASA 17-7 A3 1 27,2,PS,Lc-w,"96,1","3,9",100.0,"11,6","84,5","3,4","0,5",100.0,,bcfed32c030bd9431e6b477329729cf70e7479a9795d95dad6c1df7ebf20886f
+G6-14,Quartz (Raman),127,6,14,21,GASA 17-7 A3 1 28,2,PS,Lc-w,"96,2","3,8",100.0,"50,0","46,2","1,8","2,0",100.0,,4c15f57b8dac74065b93eefb5b2f73bd0f48b03ae965e3da534335ab5cb942ff
+G6-15,Quartz (Raman),127,6,15,22,GASA 17-7 A3 1 31,2,PS,Lc-w,"96,6","3,4",100.0,"11,5","85,0","3,0","0,5",100.0,,7536bd7002376de997688a057d29f0072c73abba89fc632925d681eb8460f553
+G6-16,Quartz (Raman),127,6,16,23,GASA 17-6 A4 2 8,2,S,Vc-w,"98,8","1,2",100.0,"54,1","43,4","0,5","2,0",100.0,,8d8ab4cfdc1dca2929c96d36c7ae47e46820037428de35c9b2518cba04f89aa8
+G6-17,Quartz (Raman),127,6,17,24,GAKA 17-24 A1 1 1,2,S,Vc-w,"97,6","2,4",100.0,"37,6","59,7","1,4","1,3",100.0,,e0ffb14a8849f33d4c38fe5d7f7a107a98ad8d464dd82914e4f89bedda365da3
+G6-18,Quartz (Raman),127,6,18,26,GAKA 17-24 A1 1 18,2,S,Vc-w,"97,7","2,3",100.0,"21,5","75,9","1,8","0,9",100.1,,bc2d91bc676d3b300734b12edb2c666e40abf17bfe2d392aed261056439daab6
+G6-19,Quartz (Raman),127,6,19,27,GAKA 17-24 A1 1 21,2,S,Vc-w,"97,8","2,2",100.0,"12,1","85,6","1,9","0,4",100.0,,d55b2aeb7f67b663ee0c5c03ad8d238c736b51ae3d4537afb2736a3a8ce50e7a
+G6-20,Quartz (Raman),127,6,20,28,GASA 17-7 A3 1 2,3,PS,Lc,"96,2","3,8",100.0,"0,0","96,2","3,8","0,0",100.0,,1e7f9798a9bea3016f3fbd93509876c3860119e61c3cdc5d8e710716a883f758
+G6-21,Quartz (Raman),127,6,21,29,GASA 17-6 A4 2 1,3,S,Lc,"96,8","3,2",100.0,"0,0","96,8","3,2","0,0",100.0,,8ce51ce58fdc79075833b509a6538e27bad8d1e2a7b4b0a86ef568d4f92586da
+G6-22,Quartz (Raman),127,6,22,30,GASA 17-6 A4 2 3,3,S,Lc,"93,7","6,3",100.0,"0,0","93,7","6,3","0,0",100.0,,cad9cc3e7eaef714ae0a259c638bec69cabc34e404a781e667e61872406991d7
+G6-23,Quartz (Raman),127,6,23,32,GASA 17-6 A4 2 6,3,S,Lc,"91,3","8,7",100.0,"0,0","91,3","8,7","0,0",100.0,,3d41c9c2e45a5e319b916e81692b23c2a8248da1d352e10fbafab78a02224763
+G6-24,Quartz (Raman),127,6,24,33,GASA 17-6 A4 2 28,3,S,Vc,"96,3","3,7",100.0,"0,0","96,3","3,7","0,0",100.0,,6a8642a9098a7a6947ec936cb4d3ac0296b572e9d2b4ee2e29857ee708a9e7b6

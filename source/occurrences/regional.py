@@ -261,6 +261,8 @@ def generate():
     austrian.register(put,links)
     import wit
     wit.register(put,links)
+    import tarn
+    tarn.register(put,links)
     import rutile
     rutile.register(put,links)
     import karoo

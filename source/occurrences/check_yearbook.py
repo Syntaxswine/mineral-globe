@@ -79,6 +79,11 @@ def verify(data,rows,table):
                 assert line['commodity'] in (marked[4]+', '+marked[5]).split(', ')
                 placed[code].add(fid)
                 continue
+            if fid in y.tarn.PLACE:
+                assert line['site']==y.tarn.PLACE[fid] and fid[:3]==line['site'][4:7]
+                assert rows[line['site']][3]==world[code]['source_label']
+                placed[code].add(fid)
+                continue
             if fid in y.rutile.PLACE:
                 assert line['site']==y.rutile.PLACE[fid] and fid[:3]==line['site'][4:7]
                 assert rows[line['site']][3]==world[code]['source_label']
@@ -158,7 +163,7 @@ def verify(data,rows,table):
     assert sum(map(len,ids.values()))==6380 and len(ids)==163
     expected={'ZA':{k for k in y.veld.PLACEMENTS if k.startswith('ZAF')},'KZ':set(y.kalba.PLACEMENTS)|set(y.sary.PLACEMENTS)|set(y.turgai.PLACEMENTS)|{k for k in y.veld.PLACEMENTS if k.startswith('KAZ')},'RO':set(y.carpath.PLACEMENTS),'SK':set(y.tatry.PLACEMENTS),'HR':set(y.adria.PLACEMENTS),'SI':set(y.sava.PLACEMENTS),'BT':{'BTN0012','BTN0020','BTN0021'}|set(y.paro.PLACE),'GB':set(y.britpits.PLACED),'NC':set(y.survey_coasts.MATCHES),'KG':{'KGZ0018'},'GL':{'GRL0001','GRL0003'},'LV':set(y.latvia.placements),'SB':{'SLB0002'},'FJ':{'FJI0004'},'TT':set(y.island_licences.PLACEMENTS)}
     for code,group in ids.items():
-        matches=group & (y.rutile.PLACE.keys()|y.grove.PLACE.keys()|y.rift.PLACE.keys()|y.ghat.PLACE.keys()|y.pamir.PLACE.keys()|y.terrace.PLACE.keys()|y.emirates.PLACE.keys()|y.wit.PLACE.keys()|y.austrian.PLACE.keys()|y.tanami.PLACE.keys()|y.matra.PLACE.keys()|y.tanzania_sites.PLACE.keys()|y.pipe_sites.PLACE.keys()|y.reef_sites.PLACE.keys()|y.maus.PLACE.keys()|y.nemunas.PLACE.keys()|y.belgium.PLACE.keys()|y.naito.PLACE.keys()|y.anas.PLACE.keys()|y.qin.PLACE.keys()|y.forge.PLACEMENTS.keys()|y.baksan.PLACEMENTS.keys()|y.waikato.PLACE.keys()|y.kafubu.PLACE.keys()|y.erz.PLACE.keys()|y.fjord.PLACE.keys()|y.kachin.PLACE.keys())
+        matches=group & (y.tarn.PLACE.keys()|y.rutile.PLACE.keys()|y.grove.PLACE.keys()|y.rift.PLACE.keys()|y.ghat.PLACE.keys()|y.pamir.PLACE.keys()|y.terrace.PLACE.keys()|y.emirates.PLACE.keys()|y.wit.PLACE.keys()|y.austrian.PLACE.keys()|y.tanami.PLACE.keys()|y.matra.PLACE.keys()|y.tanzania_sites.PLACE.keys()|y.pipe_sites.PLACE.keys()|y.reef_sites.PLACE.keys()|y.maus.PLACE.keys()|y.nemunas.PLACE.keys()|y.belgium.PLACE.keys()|y.naito.PLACE.keys()|y.anas.PLACE.keys()|y.qin.PLACE.keys()|y.forge.PLACEMENTS.keys()|y.baksan.PLACEMENTS.keys()|y.waikato.PLACE.keys()|y.kafubu.PLACE.keys()|y.erz.PLACE.keys()|y.fjord.PLACE.keys()|y.kachin.PLACE.keys())
         if matches:expected.setdefault(code,set()).update(matches)
     assert dict(placed)==expected
     assert not any(k in rows for k in set().union(*ids.values()))

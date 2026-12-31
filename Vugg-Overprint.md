@@ -1,5 +1,7 @@
 # When does a change on the map mean a later event?
 
+[**Does a mineral difference survive equal list lengths?**](https://syntaxswine.github.io/mineral-globe/#registers/tarn/aligned/D144232-189638) Compare the same 52 pairs across three Iveland patterns. In every case where two extra markers appear together, that side also lists at least four more other minerals. [Move the cutoff, review the 54 areas and check the field evidence](Vugg-Tarn.md).
+
 [**When two quarries differ by one mineral**](https://syntaxswine.github.io/mineral-globe/#registers/karoo/field/L06-32604-189643) Three close pairs in Iveland have the same other minerals listed. At Ljosland the 1935 survey reports monazite on both sides. [Compare all 54 areas](Vugg-Karoo.md) and follow the evidence to the table cells.
 
 [**Which record makes the difference?**](Vugg-Facet.md) In 995 trials, removing one report makes five areas lose a mineral. At [Brandrücken](https://syntaxswine.github.io/mineral-globe/#registers/facet/windows/L16) the pooled result survives, yet no remaining list has all five names. Compare the [two spodumene populations](https://syntaxswine.github.io/mineral-globe/#registers/facet/ranges/S-SK-salt) and [Knipan’s changing sequence](https://syntaxswine.github.io/mineral-globe/#registers/facet/sequence/Kni3).
