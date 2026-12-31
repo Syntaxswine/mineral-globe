@@ -1,5 +1,7 @@
 # When does a change on the map mean a later event?
 
+[**What if two lists share one point?**](Vugg-Pine.md) Test all 54 areas. See which pairs appear only when lists are pooled and why the Pine copper minerals do not establish an overprint on the Burtons assemblage.
+
 [**Control for phase first.**](Vugg-Grove.md) In Australia a single inclusion trail contains vapour with higher median copper and brine with higher median lead. [Compare the 54 candidate areas](Vugg-Grove-areas.csv) with the mineral markers in the crystal.
 
 [**What grew beneath the covellite?**](https://syntaxswine.github.io/mineral-globe/#registers/rift/section/105496) A 1966 survey describes two different substrates in the same Australian district. Compare [the two observations and the Greek countercheck](Vugg-Rift.md) with the [54-area sulphide screen](Vugg-Rift-windows.csv).

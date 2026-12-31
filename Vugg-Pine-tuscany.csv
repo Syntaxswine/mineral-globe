@@ -1,0 +1,1041 @@
+﻿key,name,country,material,lon,lat,east,north,code,status,ids,number,hold,site
+TPQ-1,Toscana · quarry CA 1,Italy,Ornamental stone,11.570425,42.542206,1711096.375,4713195.0,1110,Active on survey,1|2|33|34|198,,,TPQ-1
+TPQ-3,Toscana · quarry CA 3,Italy,Ornamental stone,11.568342,42.547372,1710907.875,4713763.5,1110|1120,Activity conflicts in source,3|4|35|36|171|327,,,TPQ-3
+TPQ-5,Toscana · quarry CA 5,Italy,Ornamental stone,11.5723,42.5541,1711210.25,4714520.5,1110,Active on survey,5|6|37|38|165,,,TPQ-5
+TPQ-7,Toscana · quarry CA 7,Italy,Ornamental stone,11.5247,42.558793,1707286.5,4714924.0,1120,Inactive on survey,7|8|39|40|160,,,TPQ-7
+TPQ-9,Toscana · quarry CA 9,Italy,Ornamental stone,11.523793,42.624399,1706994.75,4722207.5,1120,Inactive on survey,9|10|11|12|41|42|43|44|176,,,TPQ-9
+TPQ-13,Toscana · quarry CA 13,Italy,Ornamental stone,11.505271,42.629259,1705459.75,4722702.0,1120,Inactive on survey,13|14|15|16|45|46|47|48|69,,,TPQ-13
+TPQ-17,Toscana · quarry CA 17,Italy,Ornamental stone,11.511861,42.630943,1705994.625,4722905.0,1120,Inactive on survey,17|18|19|20|49|50|51|52|170,,,TPQ-17
+TPQ-21,Toscana · quarry CA 21,Italy,Ornamental stone,11.507273,42.631187,1705617.625,4722921.0,1120,Inactive on survey,21|22|23|24|53|54|55|56|169,,,TPQ-21
+TPQ-25,Toscana · quarry CA 25,Italy,Ornamental stone,11.511254,42.634306,1705933.75,4723277.0,1120,Inactive on survey,25|26|27|28|57|58|59|60|187,,,TPQ-25
+TPQ-29,Toscana · quarry CA 29,Italy,Ornamental stone,11.54612,42.647736,1708747.75,4724854.0,1120,Inactive on survey,29|30|31|32|61|62|63|64|178,,,TPQ-29
+TPQ-65,Toscana · quarry CA 65,Italy,Ornamental stone,10.202561,42.750369,1598443.5166250002,4733809.345125001,1110,Active on survey,65,,,TPQ-65
+TPQ-66,Toscana · quarry CA 66,Italy,Ornamental stone,10.200792,42.749272,1598300.477,4733685.56075,1110,Active on survey,66,,,TPQ-66
+TPQ-67,Toscana · quarry CA 67,Italy,Ornamental stone,10.200841,42.750089,1598303.2277499996,4733776.335875001,1110,Active on survey,67,,,TPQ-67
+TPQ-68,Toscana · quarry CA 68,Italy,Ornamental stone,11.257428,44.119726,1680655.0,4887665.0,1110,Active on survey,68,,,TPQ-68
+TPQ-70,Toscana · quarry CA 70,Italy,Ornamental stone,10.199972,42.750321,1598231.7079999996,4733801.09275,1110,Active on survey,70,,,TPQ-70
+TPQ-71,Toscana · quarry CA 71,Italy,Ornamental stone,11.130957,43.293477,1672894.2929999996,4795625.44875,1120,Inactive on survey,71,,,TPQ-71
+TPQ-72,Toscana · quarry CA 72,Italy,Ornamental stone,11.395226,43.854432,1692536.9868750004,4858509.7765,1110|1120,Activity conflicts in source,72|265,,,TPQ-72
+TPQ-73,Toscana · quarry CA 73,Italy,Ornamental stone,10.304591,44.133082,1604389.7189999996,4887498.413000001,1120,Inactive on survey,73,,,TPQ-73
+TPQ-74,Toscana · quarry CA 74,Italy,Ornamental stone,10.127644,42.750963,1592311.3922499996,4733790.703,1120,Inactive on survey,74,,,TPQ-74
+TPQ-75,Toscana · quarry CA 75,Italy,Ornamental stone,11.61289,43.28828,1712009.2474999996,4796158.606000001,1120,Inactive on survey,75,,,TPQ-75
+TPQ-76,Toscana · quarry CA 76,Italy,Ornamental stone,11.620563,43.291544,1712620.4127500001,4796540.728,1120,Inactive on survey,76,,,TPQ-76
+TPQ-77,Toscana · quarry CA 77,Italy,Ornamental stone,11.39972,44.121902,1692033.6247500004,4888229.0,1120,Inactive on survey,77,,,TPQ-77
+TPQ-78,Toscana · quarry CA 78,Italy,Ornamental stone,11.612897,43.282177,1712031.0038750004,4795480.89525,1120,Inactive on survey,78,,,TPQ-78
+TPQ-79,Toscana · quarry CA 79,Italy,Ornamental stone,11.395599,43.841426,1692608.7677499996,4857065.9786249995,1120,Inactive on survey,79,,,TPQ-79
+TPQ-80,Toscana · quarry CA 80,Italy,Ornamental stone,11.615606,43.275666,1712273.5163749997,4794764.595249999,1120,Inactive on survey,80,,,TPQ-80
+TPQ-81,Toscana · quarry CA 81,Italy,Ornamental stone,11.39619,44.122458,1691749.3747500004,4888282.5,1110,Active on survey,81,,,TPQ-81
+TPQ-82,Toscana · quarry CA 82,Italy,Ornamental stone,11.587777,43.283252,1709989.0558749996,4795536.774374999,1120,Inactive on survey,82,,,TPQ-82
+TPQ-83,Toscana · quarry CA 83,Italy,Ornamental stone,11.635818,43.226387,1714086.2562499996,4789343.15525,1110,Active on survey,83,,,TPQ-83
+TPQ-84,Toscana · quarry CA 84,Italy,Ornamental stone,11.427808,44.145814,1694202.6247500004,4890951.0,1120,Inactive on survey,84,,,TPQ-84
+TPQ-85,Toscana · quarry CA 85,Italy,Ornamental stone,11.634132,43.279654,1713762.8899999997,4795254.75275,1120,Inactive on survey,85,,,TPQ-85
+TPQ-86,Toscana · quarry CA 86,Italy,Ornamental stone,10.557307,43.93824,1625015.0999999996,4866208.5,1120,Inactive on survey,86,,,TPQ-86
+TPQ-87,Toscana · quarry CA 87,Italy,Ornamental stone,11.39473,44.124451,1691626.1247500004,4888500.5,1120,Inactive on survey,87,,,TPQ-87
+TPQ-88,Toscana · quarry CA 88,Italy,Ornamental stone,11.398609,44.134129,1691905.1247500004,4889584.5,1120,Inactive on survey,88,,,TPQ-88
+TPQ-89,Toscana · quarry CA 89,Italy,Ornamental stone,11.3488,43.876078,1688737.1926250001,4860806.919749999,1120,Inactive on survey,89,,,TPQ-89
+TPQ-90,Toscana · quarry CA 90,Italy,Ornamental stone,11.410664,44.11808,1692921.7497500004,4887830.0,1120,Inactive on survey,90,,,TPQ-90
+TPQ-91,Toscana · quarry CA 91,Italy,Ornamental stone,10.117577,42.761945,1591471.4377499996,4734999.3251249995,1120,Inactive on survey,91,,,TPQ-91
+TPQ-92,Toscana · quarry CA 92,Italy,Ornamental stone,11.469261,43.733421,1698888.5228749998,4845244.050375,1120,Inactive on survey,92,,,TPQ-92
+TPQ-93,Toscana · quarry CA 93,Italy,Ornamental stone,11.386051,44.144048,1690868.4997500004,4890657.0,1110,Active on survey,93,,,TPQ-93
+TPQ-94,Toscana · quarry CA 94,Italy,Ornamental stone,11.032679,44.058896,1662838.25,4880439.5,1120,Inactive on survey,94|266,,,TPQ-94
+TPQ-95,Toscana · quarry CA 95,Italy,Ornamental stone,10.078075,44.133901,1586268.0,4887327.0,1120,Inactive on survey,95,,,TPQ-95
+TPQ-96,Toscana · quarry CA 96,Italy,Ornamental stone,11.444436,44.122646,1695608.9997500004,4888417.0,1120,Inactive on survey,96,,,TPQ-96
+TPQ-97,Toscana · quarry CA 97,Italy,Ornamental stone,10.285827,44.132865,1602889.0489999996,4887450.706,1120,Inactive on survey,97,,,TPQ-97
+TPQ-98,Toscana · quarry CA 98,Italy,Ornamental stone,11.348339,43.878118,1688693.739875,4861032.460000001,1120,Inactive on survey,98,,,TPQ-98
+TPQ-99,Toscana · quarry CA 99,Italy,Ornamental stone,11.468989,43.729264,1698880.4474999998,4844781.735874999,1110,Active on survey,99,,,TPQ-99
+TPQ-100,Toscana · quarry CA 100,Italy,Ornamental stone,11.388636,44.145191,1691071.6247500004,4890790.0,1110,Active on survey,100,,,TPQ-100
+TPQ-101,Toscana · quarry CA 101,Italy,Ornamental stone,11.590236,43.284551,1710184.1284999996,4795687.258874999,1120,Inactive on survey,101,,,TPQ-101
+TPQ-102,Toscana · quarry CA 102,Italy,Ornamental stone,11.380221,44.145569,1690397.3747500004,4890812.5,1120,Inactive on survey,102,,,TPQ-102
+TPQ-103,Toscana · quarry CA 103,Italy,Ornamental stone,11.406512,44.12193,1692576.9997500004,4888248.0,1110,Active on survey,103,,,TPQ-103
+TPQ-104,Toscana · quarry CA 104,Italy,Ornamental stone,11.619417,43.292321,1712524.7433749996,4796624.052999999,1120,Inactive on survey,104,,,TPQ-104
+TPQ-105,Toscana · quarry CA 105,Italy,Ornamental stone,11.132267,43.291167,1673007.1503750002,4795371.597750001,1120,Inactive on survey,105,,,TPQ-105
+TPQ-106,Toscana · quarry CA 106,Italy,Ornamental stone,11.433494,44.097766,1694815.25,4885627.5,1110,Active on survey,106,,,TPQ-106
+TPQ-107,Toscana · quarry CA 107,Italy,Ornamental stone,11.218461,44.139841,1677476.75,4889814.5,1120,Inactive on survey,107,,,TPQ-107
+TPQ-108,Toscana · quarry CA 108,Italy,Ornamental stone,11.222036,44.13965,1677763.25,4889801.0,1120,Inactive on survey,108|267,,,TPQ-108
+TPQ-109,Toscana · quarry CA 109,Italy,Ornamental stone,10.075733,44.134512,1586079.75,4887392.5,1120,Inactive on survey,109,,,TPQ-109
+TPQ-110,Toscana · quarry CA 110,Italy,Ornamental stone,11.438494,44.121657,1695136.8747500004,4888293.0,1120,Inactive on survey,110,,,TPQ-110
+TPQ-111,Toscana · quarry CA 111,Italy,Ornamental stone,11.110882,43.942062,1669434.375,4867620.0,1120,Inactive on survey,111,,,TPQ-111
+TPQ-112,Toscana · quarry CA 112,Italy,Ornamental stone,11.218881,44.141193,1677506.25,4889965.5,1110|1120,Activity conflicts in source,112|268,,,TPQ-112
+TPQ-113,Toscana · quarry CA 113,Italy,Ornamental stone,11.397268,44.124231,1691829.8747500004,4888482.0,1120,Inactive on survey,113,,,TPQ-113
+TPQ-114,Toscana · quarry CA 114,Italy,Ornamental stone,11.088024,43.926942,1667642.375,4865894.0,1120,Inactive on survey,114,,,TPQ-114
+TPQ-115,Toscana · quarry CA 115,Italy,Ornamental stone,11.029073,44.057357,1662553.625,4880261.5,1120,Inactive on survey,115|269,,,TPQ-115
+TPQ-116,Toscana · quarry CA 116,Italy,Ornamental stone,11.08633,43.928819,1667501.125,4866099.0,1120,Inactive on survey,116,,,TPQ-116
+TPQ-117,Toscana · quarry CA 117,Italy,Ornamental stone,11.093813,43.924455,1668114.125,4865629.5,1120,Inactive on survey,117,,,TPQ-117
+TPQ-118,Toscana · quarry CA 118,Italy,Ornamental stone,11.094364,43.92259,1668163.625,4865423.5,1120,Inactive on survey,118,,,TPQ-118
+TPQ-119,Toscana · quarry CA 119,Italy,Ornamental stone,11.345133,43.584106,1689360.5,4828369.5,1110,Active on survey,119,,,TPQ-119
+TPQ-120,Toscana · quarry CA 120,Italy,Ornamental stone,11.343928,43.583446,1689265.25,4828293.5,1120,Inactive on survey,120,,,TPQ-120
+TPQ-121,Toscana · quarry CA 121,Italy,Ornamental stone,10.837456,43.297358,1649074.875,4795491.0,1120,Inactive on survey,121,,,TPQ-121
+TPQ-122,Toscana · quarry CA 122,Italy,Ornamental stone,11.13036,43.29225,1672849.375,4795488.0,1120,Inactive on survey,122,,,TPQ-122
+TPQ-123,Toscana · quarry CA 123,Italy,Ornamental stone,11.111231,43.937972,1669474.0,4867166.5,1120,Inactive on survey,123,,,TPQ-123
+TPQ-124,Toscana · quarry CA 124,Italy,Ornamental stone,11.317357,43.566039,1687173.875,4826300.0,1120,Inactive on survey,124,,,TPQ-124
+TPQ-125,Toscana · quarry CA 125,Italy,Ornamental stone,11.086974,43.921546,1667573.25,4865292.5,1120,Inactive on survey,125,,,TPQ-125
+TPQ-126,Toscana · quarry CA 126,Italy,Ornamental stone,11.105598,43.131705,1671289.25,4777607.0,1120,Inactive on survey,126,,,TPQ-126
+TPQ-127,Toscana · quarry CA 127,Italy,Ornamental stone,10.930622,43.393063,1656386.5,4806290.5,1120,Inactive on survey,127|271,,,TPQ-127
+TPQ-128,Toscana · quarry CA 128,Italy,Ornamental stone,10.937237,43.392028,1656924.875,4806188.0,1120,Inactive on survey,128,,,TPQ-128
+TPQ-129,Toscana · quarry CA 129,Italy,Ornamental stone,11.344017,43.582949,1689274.0,4828238.5,1120,Inactive on survey,129,,,TPQ-129
+TPQ-130,Toscana · quarry CA 130,Italy,Ornamental stone,11.346478,43.583088,1689472.25,4828259.5,1120,Inactive on survey,130,,,TPQ-130
+TPQ-131,Toscana · quarry CA 131,Italy,Ornamental stone,11.410123,44.120828,1692869.4997500004,4888134.0,1120,Inactive on survey,131,,,TPQ-131
+TPQ-132,Toscana · quarry CA 132,Italy,Ornamental stone,11.191405,43.30648,1677760.25,4797196.5,1120,Inactive on survey,132,,,TPQ-132
+TPQ-133,Toscana · quarry CA 133,Italy,Ornamental stone,10.940412,43.391259,1657184.0,4806108.5,1120,Inactive on survey,133,,,TPQ-133
+TPQ-134,Toscana · quarry CA 134,Italy,Ornamental stone,10.821729,43.317217,1647751.0,4797668.5,1120,Inactive on survey,134,,,TPQ-134
+TPQ-135,Toscana · quarry CA 135,Italy,Ornamental stone,10.82465,43.315099,1647993.0,4797438.5,1120,Inactive on survey,135,,,TPQ-135
+TPQ-136,Toscana · quarry CA 136,Italy,Ornamental stone,11.186436,43.3087,1677350.75,4797432.5,1120,Inactive on survey,136,,,TPQ-136
+TPQ-137,Toscana · quarry CA 137,Italy,Ornamental stone,11.151406,43.286688,1674572.625,4794914.0,1120,Inactive on survey,137,,,TPQ-137
+TPQ-138,Toscana · quarry CA 138,Italy,Ornamental stone,11.317293,43.565676,1687169.875,4826259.5,1110,Active on survey,138,,,TPQ-138
+TPQ-139,Toscana · quarry CA 139,Italy,Ornamental stone,11.151691,43.271288,1674639.7800000003,4793204.301625,1120,Inactive on survey,139,,,TPQ-139
+TPQ-140,Toscana · quarry CA 140,Italy,Ornamental stone,11.183436,43.248817,1677281.25,4790775.5,1120,Inactive on survey,140,,,TPQ-140
+TPQ-141,Toscana · quarry CA 141,Italy,Ornamental stone,11.343861,43.577699,1689277.875,4827655.0,1120,Inactive on survey,141,,,TPQ-141
+TPQ-142,Toscana · quarry CA 142,Italy,Ornamental stone,11.016998,43.170372,1663979.25,4781724.0,1120,Inactive on survey,142,,,TPQ-142
+TPQ-143,Toscana · quarry CA 143,Italy,Ornamental stone,11.169867,43.265945,1676130.25,4792649.0,1120,Inactive on survey,143,,,TPQ-143
+TPQ-144,Toscana · quarry CA 144,Italy,Ornamental stone,11.611732,43.233032,1712107.05425,4790019.678375,1110,Active on survey,144,,,TPQ-144
+TPQ-145,Toscana · quarry CA 145,Italy,Ornamental stone,11.132727,43.288947,1673050.75,4795126.0,1120,Inactive on survey,145,,,TPQ-145
+TPQ-146,Toscana · quarry CA 146,Italy,Ornamental stone,12.036835,43.583908,1745208.0,4830157.0,1120,Inactive on survey,146,,,TPQ-146
+TPQ-147,Toscana · quarry CA 147,Italy,Ornamental stone,11.304461,43.570374,1686119.0,4826752.5,1110,Active on survey,147,,,TPQ-147
+TPQ-148,Toscana · quarry CA 148,Italy,Ornamental stone,10.673961,43.307103,1635790.75,4796294.5,1110,Active on survey,148,,,TPQ-148
+TPQ-149,Toscana · quarry CA 149,Italy,Ornamental stone,11.170744,43.255183,1676232.4602499995,4791455.595000001,1120,Inactive on survey,149,,,TPQ-149
+TPQ-150,Toscana · quarry CA 150,Italy,Ornamental stone,11.019994,43.168172,1664228.625,4781485.5,1120,Inactive on survey,150,,,TPQ-150
+TPQ-151,Toscana · quarry CA 151,Italy,Ornamental stone,11.185275,43.234911,1677470.875,4789235.0,1120,Inactive on survey,151,,,TPQ-151
+TPQ-152,Toscana · quarry CA 152,Italy,Ornamental stone,11.160885,43.273908,1675378.375,4793514.5,1120,Inactive on survey,152,,,TPQ-152
+TPQ-153,Toscana · quarry CA 153,Italy,Ornamental stone,10.604894,43.097624,1630635.21925,4772920.432375001,1110,Active on survey,153,,,TPQ-153
+TPQ-154,Toscana · quarry CA 154,Italy,Ornamental stone,11.171124,43.278995,1676194.625,4794101.0,1110,Active on survey,154,,,TPQ-154
+TPQ-155,Toscana · quarry CA 155,Italy,Ornamental stone,11.022065,43.18229,1664359.125,4783057.5,1120,Inactive on survey,155,,,TPQ-155
+TPQ-156,Toscana · quarry CA 156,Italy,Ornamental stone,11.162367,43.263624,1675528.25,4792375.5,1120,Inactive on survey,156,,,TPQ-156
+TPQ-157,Toscana · quarry CA 157,Italy,Ornamental stone,11.173981,43.262496,1676474.0920000002,4792274.63325,1110,Active on survey,157,,,TPQ-157
+TPQ-158,Toscana · quarry CA 158,Italy,Ornamental stone,11.189371,43.233523,1677807.513375,4789089.550875001,1110,Active on survey,158,,,TPQ-158
+TPQ-159,Toscana · quarry CA 159,Italy,Ornamental stone,11.166051,43.259435,1675839.25,4791918.0,1120,Inactive on survey,159,,,TPQ-159
+TPQ-161,Toscana · quarry CA 161,Italy,Ornamental stone,11.036704,43.188815,1665531.25,4783811.0,1120,Inactive on survey,161,,,TPQ-161
+TPQ-162,Toscana · quarry CA 162,Italy,Ornamental stone,10.670881,43.284016,1635592.25,4793725.5,1110,Active on survey,162,,,TPQ-162
+TPQ-163,Toscana · quarry CA 163,Italy,Ornamental stone,11.163784,43.280404,1675595.0,4794242.0,1120,Inactive on survey,163,,,TPQ-163
+TPQ-164,Toscana · quarry CA 164,Italy,Ornamental stone,11.115136,43.111203,1672122.5843749996,4775349.687375,1120,Inactive on survey,164,,,TPQ-164
+TPQ-166,Toscana · quarry CA 166,Italy,Ornamental stone,11.108393,43.125742,1671533.25,4776950.5,1120,Inactive on survey,166,,,TPQ-166
+TPQ-167,Toscana · quarry CA 167,Italy,Ornamental stone,11.637347,43.221961,1714226.0,4788855.5,1110,Active on survey,167,,,TPQ-167
+TPQ-168,Toscana · quarry CA 168,Italy,Ornamental stone,10.700988,43.287904,1638026.25,4794206.5,1120,Inactive on survey,168,,,TPQ-168
+TPQ-172,Toscana · quarry CA 172,Italy,Ornamental stone,11.50834,42.703864,1705465.5,4730994.5,1110,Active on survey,172,,,TPQ-172
+TPQ-173,Toscana · quarry CA 173,Italy,Ornamental stone,11.163328,43.290726,1675528.25,4795387.5,1120,Inactive on survey,173,,,TPQ-173
+TPQ-174,Toscana · quarry CA 174,Italy,Ornamental stone,11.152996,43.272103,1674743.375,4793297.5,1120,Inactive on survey,174,,,TPQ-174
+TPQ-175,Toscana · quarry CA 175,Italy,Ornamental stone,10.681982,43.279572,1636502.875,4793250.0,1110,Active on survey,175,,,TPQ-175
+TPQ-177,Toscana · quarry CA 177,Italy,Ornamental stone,11.148611,43.28869,1674340.125,4795130.5,1110,Active on survey,177,,,TPQ-177
+TPQ-179,Toscana · quarry CA 179,Italy,Ornamental stone,10.678604,43.281207,1636225.125,4793426.0,1120,Inactive on survey,179,,,TPQ-179
+TPQ-180,Toscana · quarry CA 180,Italy,Ornamental stone,11.173035,43.264696,1676391.0,4792517.0,1120,Inactive on survey,180,,,TPQ-180
+TPQ-181,Toscana · quarry CA 181,Italy,Ornamental stone,10.615419,43.090174,1631507.75,4772109.5,1110,Active on survey,181,,,TPQ-181
+TPQ-182,Toscana · quarry CA 182,Italy,Ornamental stone,10.597764,43.099467,1630051.125,4773114.0,1110,Active on survey,182,,,TPQ-182
+TPQ-183,Toscana · quarry CA 183,Italy,Ornamental stone,10.840035,43.287313,1649308.625,4794380.0,1120,Inactive on survey,183,,,TPQ-183
+TPQ-184,Toscana · quarry CA 184,Italy,Ornamental stone,11.505808,42.707426,1705246.375,4731384.0,1120,Inactive on survey,184,,,TPQ-184
+TPQ-185,Toscana · quarry CA 185,Italy,Ornamental stone,11.024048,43.177802,1664532.375,4782563.0,1120,Inactive on survey,185,,,TPQ-185
+TPQ-186,Toscana · quarry CA 186,Italy,Ornamental stone,11.177655,43.280825,1676719.25,4794318.0,1120,Inactive on survey,186,,,TPQ-186
+TPQ-188,Toscana · quarry CA 188,Italy,Ornamental stone,10.91441,42.904262,1656314.1059999997,4751975.2129999995,1120,Inactive on survey,188,,,TPQ-188
+TPQ-189,Toscana · quarry CA 189,Italy,Ornamental stone,11.88064,42.875752,1735307.294625,4751057.16075,1110,Active on survey,189,,,TPQ-189
+TPQ-190,Toscana · quarry CA 190,Italy,Ornamental stone,11.501582,42.752929,1704750.48525,4736426.99375,1120,Inactive on survey,190,,,TPQ-190
+TPQ-191,Toscana · quarry CA 191,Italy,Ornamental stone,10.89667,42.92136,1654823.0379999997,4753841.271,1110,Active on survey,191,,,TPQ-191
+TPQ-192,Toscana · quarry CA 192,Italy,Ornamental stone,11.147309,43.060038,1674885.875,4769734.0,1110,Active on survey,192,,,TPQ-192
+TPQ-193,Toscana · quarry CA 193,Italy,Ornamental stone,11.612052,43.29198,1711928.393875,4796567.4255,1120,Inactive on survey,193,,,TPQ-193
+TPQ-194,Toscana · quarry CA 194,Italy,Ornamental stone,10.204354,42.750969,1598589.3068749998,4733878.114125,1110|1120,Activity conflicts in source,194|328,,,TPQ-194
+TPQ-195,Toscana · quarry CA 195,Italy,Ornamental stone,11.500013,42.689638,1704830.25,4729394.5,1110,Active on survey,195,,,TPQ-195
+TPQ-196,Toscana · quarry CA 196,Italy,Ornamental stone,11.498416,42.689376,1704700.25,4729361.5,1110,Active on survey,196,,,TPQ-196
+TPQ-197,Toscana · quarry CA 197,Italy,Ornamental stone,10.19829,42.750289,1598094.17,4733795.5912500005,1110,Active on survey,197,,,TPQ-197
+TPQ-199,Toscana · quarry CA 199,Italy,Ornamental stone,10.214367,42.750814,1599409.0336250002,4733872.612624999,1110,Active on survey,199,,,TPQ-199
+TPQ-200,Toscana · quarry CA 200,Italy,Ornamental stone,11.165771,43.275146,1675771.3210000005,4793662.3067499995,1120,Inactive on survey,200,,,TPQ-200
+TPQ-201,Toscana · quarry CA 201,Italy,Ornamental stone,11.167508,43.279339,1675900.2322500004,4794131.607375,1120,Inactive on survey,201,,,TPQ-201
+TPQ-202,Toscana · quarry CA 202,Italy,Ornamental stone,11.16935,43.283896,1676036.5232499996,4794641.56725,1120,Inactive on survey,202,,,TPQ-202
+TPQ-203,Toscana · quarry CA 203,Italy,Ornamental stone,11.171119,43.284484,1676178.4124999996,4794710.593625,1120,Inactive on survey,203,,,TPQ-203
+TPQ-204,Toscana · quarry CA 204,Italy,Ornamental stone,11.17441,43.280877,1676455.8238749998,4794316.914875001,1120,Inactive on survey,204,,,TPQ-204
+TPQ-205,Toscana · quarry CA 205,Italy,Ornamental stone,11.177274,43.284126,1676678.788125,4794683.848750001,1120,Inactive on survey,205,,,TPQ-205
+TPQ-206,Toscana · quarry CA 206,Italy,Ornamental stone,11.180646,43.281878,1676958.9234999996,4794441.37975,1110,Active on survey,206,,,TPQ-206
+TPQ-207,Toscana · quarry CA 207,Italy,Ornamental stone,11.180677,43.280109,1676966.5949999997,4794244.885500001,1120,Inactive on survey,207,,,TPQ-207
+TPQ-208,Toscana · quarry CA 208,Italy,Ornamental stone,11.151491,43.272272,1674620.7342499997,4793313.133125,1120,Inactive on survey,208,,,TPQ-208
+TPQ-209,Toscana · quarry CA 209,Italy,Ornamental stone,11.153724,43.270142,1674808.0777500002,4793081.26825,1110,Active on survey,209,,,TPQ-209
+TPQ-210,Toscana · quarry CA 210,Italy,Ornamental stone,11.174717,43.253278,1676560.5263750004,4791252.465,1120,Inactive on survey,210,,,TPQ-210
+TPQ-211,Toscana · quarry CA 211,Italy,Ornamental stone,11.164794,43.262174,1675729.3467499996,4792219.584249999,1120,Inactive on survey,211,,,TPQ-211
+TPQ-212,Toscana · quarry CA 212,Italy,Ornamental stone,11.16906,43.268412,1676057.6517500002,4792921.357124999,1120,Inactive on survey,212,,,TPQ-212
+TPQ-213,Toscana · quarry CA 213,Italy,Ornamental stone,11.194974,43.279278,1678129.0561250001,4794183.023,1120,Inactive on survey,213,,,TPQ-213
+TPQ-214,Toscana · quarry CA 214,Italy,Ornamental stone,11.171,43.26329,1676229.8494999995,4792356.514125001,1120,Inactive on survey,214,,,TPQ-214
+TPQ-215,Toscana · quarry CA 215,Italy,Ornamental stone,11.174153,43.253971,1676512.7306249999,4791328.270125,1120,Inactive on survey,215,,,TPQ-215
+TPQ-216,Toscana · quarry CA 216,Italy,Ornamental stone,11.188964,43.235715,1677768.1155000003,4789332.14525,1110,Active on survey,216,,,TPQ-216
+TPQ-217,Toscana · quarry CA 217,Italy,Ornamental stone,11.183107,43.237076,1677288.5391250001,4789470.77775,1120,Inactive on survey,217,,,TPQ-217
+TPQ-218,Toscana · quarry CA 218,Italy,Ornamental stone,11.184284,43.236423,1677385.9946250003,4789400.794624999,1120,Inactive on survey,218,,,TPQ-218
+TPQ-219,Toscana · quarry CA 219,Italy,Ornamental stone,11.186946,43.234819,1677606.8214999996,4789228.274499999,1120,Inactive on survey,219,,,TPQ-219
+TPQ-220,Toscana · quarry CA 220,Italy,Ornamental stone,11.18693,43.233771,1677608.5933750002,4789111.861625001,1120,Inactive on survey,220,,,TPQ-220
+TPQ-221,Toscana · quarry CA 221,Italy,Ornamental stone,11.15424,43.064078,1675438.7643750003,4770197.153000001,1120,Inactive on survey,221,,,TPQ-221
+TPQ-222,Toscana · quarry CA 222,Italy,Ornamental stone,10.600648,43.114162,1630254.652625,4774750.420624999,1120,Inactive on survey,222,,,TPQ-222
+TPQ-223,Toscana · quarry CA 223,Italy,Ornamental stone,10.595418,43.110604,1629836.6748749996,4774347.149250001,1120,Inactive on survey,223,,,TPQ-223
+TPQ-224,Toscana · quarry CA 224,Italy,Ornamental stone,10.696556,43.059477,1638180.6483749999,4768830.8695,1120,Inactive on survey,224,,,TPQ-224
+TPQ-225,Toscana · quarry CA 225,Italy,Ornamental stone,10.699925,43.062076,1638449.1816250002,4769125.020125,1110,Active on survey,225,,,TPQ-225
+TPQ-226,Toscana · quarry CA 226,Italy,Ornamental stone,10.696696,43.064551,1638180.6796249999,4769394.57725,1110,Active on survey,226,,,TPQ-226
+TPQ-227,Toscana · quarry CA 227,Italy,Ornamental stone,10.701342,43.065628,1638556.5590000004,4769521.812375,1120,Inactive on survey,227,,,TPQ-227
+TPQ-228,Toscana · quarry CA 228,Italy,Ornamental stone,10.702252,43.067466,1638626.5466250004,4769727.42175,1110,Active on survey,228,,,TPQ-228
+TPQ-229,Toscana · quarry CA 229,Italy,Ornamental stone,10.703237,43.071829,1638696.870875,4770213.6036249995,1120,Inactive on survey,229,,,TPQ-229
+TPQ-230,Toscana · quarry CA 230,Italy,Ornamental stone,11.553481,42.907595,1708477.2857499998,4753730.795875,1120,Inactive on survey,230,,,TPQ-230
+TPQ-231,Toscana · quarry CA 231,Italy,Ornamental stone,11.550526,42.894382,1708280.5718750004,4752256.030375,1120,Inactive on survey,231,,,TPQ-231
+TPQ-232,Toscana · quarry CA 232,Italy,Ornamental stone,10.860182,42.906099,1651882.436625,4752079.947125001,1120,Inactive on survey,232,,,TPQ-232
+TPQ-233,Toscana · quarry CA 233,Italy,Ornamental stone,11.072727,43.924401,1666421.5171250002,4865580.741250001,1120,Inactive on survey,233,,,TPQ-233
+TPQ-234,Toscana · quarry CA 234,Italy,Ornamental stone,11.078867,43.926328,1666909.027125,4865807.215,1120,Inactive on survey,234,,,TPQ-234
+TPQ-235,Toscana · quarry CA 235,Italy,Ornamental stone,10.410976,43.498311,1614102.1717499997,4817136.25,1120,Inactive on survey,235,,,TPQ-235
+TPQ-236,Toscana · quarry CA 236,Italy,Ornamental stone,12.00747,43.577444,1742863.0802499996,4829352.678375,1120,Inactive on survey,236,,,TPQ-236
+TPQ-237,Toscana · quarry CA 237,Italy,Ornamental stone,10.832643,43.868571,1647285.2460000003,4858923.956250001,1120,Inactive on survey,237,,,TPQ-237
+TPQ-238,Toscana · quarry CA 238,Italy,Ornamental stone,10.833988,43.869748,1647390.4391249996,4859057.138875,1120,Inactive on survey,238,,,TPQ-238
+TPQ-239,Toscana · quarry CA 239,Italy,Ornamental stone,10.074208,44.120548,1585978.0023750002,4885839.830125,1120,Inactive on survey,239,,,TPQ-239
+TPQ-240,Toscana · quarry CA 240,Italy,Ornamental stone,10.915842,42.902147,1656436.3618750004,4751742.979125001,1120,Inactive on survey,240,,,TPQ-240
+TPQ-241,Toscana · quarry CA 241,Italy,Ornamental stone,10.917884,42.902534,1656602.1075,4751789.841,1120,Inactive on survey,241,,,TPQ-241
+TPQ-242,Toscana · quarry CA 242,Italy,Ornamental stone,10.920119,42.900948,1656788.606625,4751617.860125,1120,Inactive on survey,242,,,TPQ-242
+TPQ-243,Toscana · quarry CA 243,Italy,Ornamental stone,10.920153,42.898261,1656798.239875,4751319.495124999,1120,Inactive on survey,243,,,TPQ-243
+TPQ-244,Toscana · quarry CA 244,Italy,Ornamental stone,10.918494,42.89646,1656667.268375,4751116.3945,1120,Inactive on survey,244,,,TPQ-244
+TPQ-245,Toscana · quarry CA 245,Italy,Ornamental stone,10.918065,42.8936,1656639.5562500004,4750797.979125001,1120,Inactive on survey,245,,,TPQ-245
+TPQ-246,Toscana · quarry CA 246,Italy,Ornamental stone,10.37486,43.938408,1610371.629625,4865967.121874999,1120,Inactive on survey,246,,,TPQ-246
+TPQ-247,Toscana · quarry CA 247,Italy,Ornamental stone,10.375156,43.937065,1610397.8876250004,4865818.392625,1120,Inactive on survey,247,,,TPQ-247
+TPQ-248,Toscana · quarry CA 248,Italy,Ornamental stone,10.417667,43.511137,1614618.9248749996,4818569.860874999,1120,Inactive on survey,248,,,TPQ-248
+TPQ-249,Toscana · quarry CA 249,Italy,Ornamental stone,10.075103,44.117788,1586053.6141250003,4885534.231000001,1120,Inactive on survey,249,,,TPQ-249
+TPQ-250,Toscana · quarry CA 250,Italy,Ornamental stone,10.400072,43.943157,1612386.2498749997,4866528.571625,1120,Inactive on survey,250,,,TPQ-250
+TPQ-251,Toscana · quarry CA 251,Italy,Ornamental stone,10.374176,43.934594,1610323.7846250003,4865542.589125,1120,Inactive on survey,251,,,TPQ-251
+TPQ-252,Toscana · quarry CA 252,Italy,Ornamental stone,10.660998,43.365781,1634609.7542500002,4802790.279375,1120,Inactive on survey,252,,,TPQ-252
+TPQ-253,Toscana · quarry CA 253,Italy,Ornamental stone,10.669259,43.283927,1635460.8678750005,4793712.955499999,1120,Inactive on survey,253,,,TPQ-253
+TPQ-254,Toscana · quarry CA 254,Italy,Ornamental stone,10.67953,43.280111,1636302.7285000002,4793305.828500001,1120,Inactive on survey,254,,,TPQ-254
+TPQ-255,Toscana · quarry CA 255,Italy,Ornamental stone,11.159245,43.319128,1675115.4970000004,4798533.2713750005,1120,Inactive on survey,255,,,TPQ-255
+TPQ-256,Toscana · quarry CA 256,Italy,Ornamental stone,11.614655,43.248561,1712290.4835,4791751.8618749995,1110,Active on survey,256,,,TPQ-256
+TPQ-257,Toscana · quarry CA 257,Italy,Ornamental stone,11.612138,43.242488,1712107.26975,4791070.9377500005,1110,Active on survey,257,,,TPQ-257
+TPQ-258,Toscana · quarry CA 258,Italy,Ornamental stone,11.609514,43.237988,1711909.8015,4790564.494875001,1110,Active on survey,258,,,TPQ-258
+TPQ-259,Toscana · quarry CA 259,Italy,Ornamental stone,11.503401,42.69181,1705100.635625,4729643.904750001,1120,Inactive on survey,259,,,TPQ-259
+TPQ-260,Toscana · quarry CA 260,Italy,Ornamental stone,11.501464,42.690912,1704944.8842500001,4729539.442500001,1120,Inactive on survey,260,,,TPQ-260
+TPQ-261,Toscana · quarry CA 261,Italy,Ornamental stone,11.500368,42.688566,1704862.8237500004,4729276.282375,1120,Inactive on survey,261,,,TPQ-261
+TPQ-262,Toscana · quarry CA 262,Italy,Ornamental stone,11.511295,42.634251,1705937.26925,4723271.047250001,1110,Active on survey,262,,,TPQ-262
+TPQ-263,Toscana · quarry CA 263,Italy,Ornamental stone,11.174949,43.329434,1676359.1303749997,4799710.898624999,1120,Inactive on survey,263,,,TPQ-263
+TPQ-264,Toscana · quarry CA 264,Italy,Ornamental stone,10.916759,43.320383,1655449.077625,4798192.695499999,1120,Inactive on survey,264,,,TPQ-264
+TPQ-270,Toscana · quarry CA 270,Italy,Ornamental stone,11.34516,43.583953,1689363.1633749995,4828352.540124999,1110,Active on survey,270,,,TPQ-270
+TPQ-272,Toscana · quarry CA 272,Italy,Ornamental stone,11.303345,43.570517,1686028.4537500003,4826765.9065000005,1110,Active on survey,272,,,TPQ-272
+TPQ-273,Toscana · quarry CA 273,Italy,Ornamental stone,9.844048,44.405948,1567236.2497500004,4917326.190125,1110,Active on survey,273,,,TPQ-273
+TPQ-274,Toscana · quarry CA 274,Italy,Ornamental stone,10.133806,44.241288,1590561.717875,4899314.89975,1120,Inactive on survey,274,,,TPQ-274
+TPQ-275,Toscana · quarry CA 275,Italy,Ornamental stone,10.139316,44.23562,1591010.4357500002,4898691.4350000005,1110,Active on survey,275,,,TPQ-275
+TPQ-276,Toscana · quarry CA 276,Italy,Ornamental stone,10.393694,44.181342,1611426.8237500004,4892975.717499999,1110,Active on survey,276,,,TPQ-276
+TPQ-277,Toscana · quarry CA 277,Italy,Ornamental stone,10.389312,44.176115,1611086.3921250002,4892389.119750001,1120,Inactive on survey,277,,,TPQ-277
+TPQ-278,Toscana · quarry CA 278,Italy,Ornamental stone,10.389631,44.174538,1611114.825375,4892214.4125,1120,Inactive on survey,278,,,TPQ-278
+TPQ-279,Toscana · quarry CA 279,Italy,Ornamental stone,10.462284,44.109133,1617051.9157499997,4885050.3605,1120,Inactive on survey,279,,,TPQ-279
+TPQ-280,Toscana · quarry CA 280,Italy,Ornamental stone,10.99993,44.114192,1660065.9764999999,4886517.2225,1120,Inactive on survey,280,,,TPQ-280
+TPQ-281,Toscana · quarry CA 281,Italy,Ornamental stone,11.45108,44.214782,1695835.444875,4898666.950375,1110,Active on survey,281,,,TPQ-281
+TPQ-282,Toscana · quarry CA 282,Italy,Ornamental stone,11.453784,44.212489,1696059.0747499997,4898418.634500001,1110,Active on survey,282,,,TPQ-282
+TPQ-283,Toscana · quarry CA 283,Italy,Ornamental stone,11.452641,44.213513,1695964.3917500004,4898529.65175,1110,Active on survey,283,,,TPQ-283
+TPQ-284,Toscana · quarry CA 284,Italy,Ornamental stone,11.449407,44.214808,1695701.7300000004,4898665.788000001,1120,Inactive on survey,284,,,TPQ-284
+TPQ-285,Toscana · quarry CA 285,Italy,Ornamental stone,11.416228,44.135994,1693308.4513750002,4889832.953875,1110,Active on survey,285,,,TPQ-285
+TPQ-286,Toscana · quarry CA 286,Italy,Ornamental stone,11.420031,44.136293,1693611.7666250002,4889875.067624999,1110,Active on survey,286,,,TPQ-286
+TPQ-287,Toscana · quarry CA 287,Italy,Ornamental stone,11.415817,44.137444,1693270.8383750003,4889993.051124999,1110,Active on survey,287,,,TPQ-287
+TPQ-288,Toscana · quarry CA 288,Italy,Ornamental stone,11.419914,44.134666,1693607.6788750002,4889694.110874999,1110,Active on survey,288,,,TPQ-288
+TPQ-289,Toscana · quarry CA 289,Italy,Ornamental stone,11.413712,44.13328,1693116.106125,4889525.528625,1110,Active on survey,289,,,TPQ-289
+TPQ-290,Toscana · quarry CA 290,Italy,Ornamental stone,11.416645,44.132127,1693354.50325,4889404.322875001,1110,Active on survey,290,,,TPQ-290
+TPQ-291,Toscana · quarry CA 291,Italy,Ornamental stone,11.417688,44.130443,1693443.3863749998,4889219.771500001,1110,Active on survey,291,,,TPQ-291
+TPQ-292,Toscana · quarry CA 292,Italy,Ornamental stone,11.41944,44.114738,1693634.9097499996,4887479.450375,1110,Active on survey,292,,,TPQ-292
+TPQ-293,Toscana · quarry CA 293,Italy,Ornamental stone,11.419152,44.110487,1693625.6895000003,4887006.564750001,1110,Active on survey,293,,,TPQ-293
+TPQ-294,Toscana · quarry CA 294,Italy,Ornamental stone,11.422539,44.112775,1693889.26975,4887268.71775,1110,Active on survey,294,,,TPQ-294
+TPQ-295,Toscana · quarry CA 295,Italy,Ornamental stone,11.424686,44.113622,1694058.3353749998,4887367.83525,1120,Inactive on survey,295,,,TPQ-295
+TPQ-296,Toscana · quarry CA 296,Italy,Ornamental stone,11.425638,44.109156,1694149.1086250003,4886874.010624999,1110,Active on survey,296,,,TPQ-296
+TPQ-297,Toscana · quarry CA 297,Italy,Ornamental stone,11.428666,44.108036,1694395.1097499998,4886756.81975,1120,Inactive on survey,297,,,TPQ-297
+TPQ-298,Toscana · quarry CA 298,Italy,Ornamental stone,11.430228,44.106956,1694523.6885000002,4886640.453875,1120,Inactive on survey,298,,,TPQ-298
+TPQ-299,Toscana · quarry CA 299,Italy,Ornamental stone,11.428842,44.105356,1694417.998125,4886459.532749999,1110,Active on survey,299,,,TPQ-299
+TPQ-300,Toscana · quarry CA 300,Italy,Ornamental stone,11.426782,44.102646,1694262.052875,4886153.615499999,1110,Active on survey,300,,,TPQ-300
+TPQ-301,Toscana · quarry CA 301,Italy,Ornamental stone,11.43708,44.101496,1695090.0880000005,4886050.200375,1110,Active on survey,301,,,TPQ-301
+TPQ-302,Toscana · quarry CA 302,Italy,Ornamental stone,11.434736,44.0998,1694908.0448749997,4885856.344249999,1120,Inactive on survey,302,,,TPQ-302
+TPQ-303,Toscana · quarry CA 303,Italy,Ornamental stone,11.432348,44.100758,1694713.733,4885957.0985,1120,Inactive on survey,303,,,TPQ-303
+TPQ-304,Toscana · quarry CA 304,Italy,Ornamental stone,11.437044,44.110469,1695057.6755,4887046.8026250005,1120,Inactive on survey,304,,,TPQ-304
+TPQ-305,Toscana · quarry CA 305,Italy,Ornamental stone,11.448498,44.108666,1695980.2871249998,4886873.790375,1120,Inactive on survey,305,,,TPQ-305
+TPQ-306,Toscana · quarry CA 306,Italy,Ornamental stone,11.446851,44.108825,1695847.898875,4886887.5498750005,1110,Active on survey,306,,,TPQ-306
+TPQ-307,Toscana · quarry CA 307,Italy,Ornamental stone,11.444233,44.10639,1695646.4445000002,4886610.790875001,1110,Active on survey,307,,,TPQ-307
+TPQ-308,Toscana · quarry CA 308,Italy,Ornamental stone,11.518491,44.143986,1701461.8182499995,4890966.090125,1120,Inactive on survey,308,,,TPQ-308
+TPQ-309,Toscana · quarry CA 309,Italy,Ornamental stone,11.486841,44.134509,1698962.1288750004,4889836.392625,1110,Active on survey,309,,,TPQ-309
+TPQ-310,Toscana · quarry CA 310,Italy,Ornamental stone,11.581383,44.109898,1706611.0143750003,4887335.751125,1110,Active on survey,310,,,TPQ-310
+TPQ-311,Toscana · quarry CA 311,Italy,Ornamental stone,11.601318,44.091667,1708270.3650000002,4885360.926750001,1110,Active on survey,311,,,TPQ-311
+TPQ-312,Toscana · quarry CA 312,Italy,Ornamental stone,11.599299,44.093136,1708103.6393750003,4885518.972124999,1120,Inactive on survey,312,,,TPQ-312
+TPQ-313,Toscana · quarry CA 313,Italy,Ornamental stone,11.56288,44.081087,1705229.8250000002,4884089.2685,1110,Active on survey,313,,,TPQ-313
+TPQ-314,Toscana · quarry CA 314,Italy,Ornamental stone,11.58104,44.075064,1706704.88875,4883465.6545,1110,Active on survey,314,,,TPQ-314
+TPQ-315,Toscana · quarry CA 315,Italy,Ornamental stone,10.727895,43.954975,1638667.5792500004,4868339.62775,1110,Active on survey,315,,,TPQ-315
+TPQ-316,Toscana · quarry CA 316,Italy,Ornamental stone,10.577487,43.928674,1626655.0306249997,4865176.659624999,1110,Active on survey,316,,,TPQ-316
+TPQ-317,Toscana · quarry CA 317,Italy,Ornamental stone,10.581195,43.926495,1626957.37725,4864940.39325,1120,Inactive on survey,317,,,TPQ-317
+TPQ-318,Toscana · quarry CA 318,Italy,Ornamental stone,10.582301,43.926063,1627047.0207500001,4864894.056875,1120,Inactive on survey,318,,,TPQ-318
+TPQ-319,Toscana · quarry CA 319,Italy,Ornamental stone,10.526441,43.801809,1622817.5889999997,4851008.947000001,1110,Active on survey,319,,,TPQ-319
+TPQ-320,Toscana · quarry CA 320,Italy,Ornamental stone,10.528997,43.80226,1623022.2548749996,4851062.85125,1110,Active on survey,320,,,TPQ-320
+TPQ-321,Toscana · quarry CA 321,Italy,Ornamental stone,12.265773,43.721413,1763090.9634999996,4846131.485375,1120,Inactive on survey,321,,,TPQ-321
+TPQ-322,Toscana · quarry CA 322,Italy,Ornamental stone,11.469342,43.7288,1698910.3990000002,4844731.04975,1110,Active on survey,322,,,TPQ-322
+TPQ-323,Toscana · quarry CA 323,Italy,Ornamental stone,11.469198,43.730682,1698892.57675,4844939.699875001,1120,Inactive on survey,323,,,TPQ-323
+TPQ-324,Toscana · quarry CA 324,Italy,Ornamental stone,11.540853,43.709917,1704734.4017500002,4842807.838625001,1120,Inactive on survey,324,,,TPQ-324
+TPQ-325,Toscana · quarry CA 325,Italy,Ornamental stone,10.92702,43.378656,1656131.708625,4804683.675124999,1120,Inactive on survey,325,,,TPQ-325
+TPQ-326,Toscana · quarry CA 326,Italy,Ornamental stone,10.936891,43.399286,1656878.1885000002,4806993.3925,1110,Active on survey,326,,,TPQ-326
+TPQ-329,Toscana · quarry CA 329,Italy,Ornamental stone,10.177025,42.745143,1596361.7882500002,4733199.554,1120,Inactive on survey,329,,,TPQ-329
+TPQ-330,Toscana · quarry CA 330,Italy,Ornamental stone,10.174733,42.741435,1596179.8831249997,4732785.1735,1120,Inactive on survey,330,,,TPQ-330
+TPQ-331,Toscana · quarry CA 331,Italy,Ornamental stone,11.570428,42.555221,1711052.74675,4714640.303750001,1110,Active on survey,331,,,TPQ-331
+TPQ-332,Toscana · quarry CA 332,Italy,Ornamental stone,11.570316,42.545411,1711076.5737500004,4713550.56325,1110,Active on survey,332,,,TPQ-332
+TPQ-333,Toscana · quarry CA 333,Italy,Ornamental stone,11.569543,42.543542,1711019.41125,4713341.108875001,1120,Inactive on survey,333,,,TPQ-333
+TPQ-334,Toscana · quarry CA 334,Italy,Ornamental stone,10.840192,43.292081,1649309.7122499999,4794909.791750001,1110,Active on survey,334,,,TPQ-334
+TPQ-335,Tavolini b,Italy,Ornamental stone,10.290863,44.034016,1603463.9730000002,4876477.5649999995,1160,Active underground on survey,335,36,,TPQ-335
+TPQ-336,Tavolini a,Italy,Ornamental stone,10.290829,44.035309,1603458.9840000002,4876621.158,1160,Active underground on survey,336,35,,TPQ-336
+TPQ-337,Retrocorchia,Italy,Ornamental stone,10.290975,44.036525,1603468.5750000002,4876756.380000001,1120,Inactive on survey,337,37,,TPQ-337
+TPQ-338,Piastraio,Italy,Ornamental stone,10.294549,44.031078,1603764.4220000003,4876155.811000001,1160,Active underground on survey,338,33,,TPQ-338
+TPQ-339,Piastriccioni,Italy,Ornamental stone,10.295269,44.030713,1603822.8140000002,4876116.187000001,1160,Active underground on survey,339,34,,TPQ-339
+TPQ-340,Borra Larga,Italy,Ornamental stone,10.300402,44.022596,1604248.335,4875221.102,1160,Active underground on survey,340,27,,TPQ-340
+TPQ-341,Ussaccio,Italy,Ornamental stone,10.299032,44.021844,1604139.8830000004,4875135.886,1170,Inactive underground on survey,341,28,,TPQ-341
+TPQ-342,Sollioni,Italy,Ornamental stone,10.29663,44.01294,1603962.88,4874143.846000001,1120,Inactive on survey,342,80,,TPQ-342
+TPQ-343,Catino alto,Italy,Ornamental stone,10.298129,44.033372,1604047.3509999998,4876415.136,1120,Inactive on survey,343,38,,TPQ-343
+TPQ-344,La Crepata,Italy,Ornamental stone,10.307997,44.015257,1604869.9740000004,4874415.568,1120,Inactive on survey,344,71,,TPQ-344
+TPQ-345,Col dal Tovo,Italy,Ornamental stone,10.311585,44.009799,1605167.2000000002,4873814.004000001,1110,Active on survey,345,64,,TPQ-345
+TPQ-346,Bucino,Italy,Ornamental stone,10.313607,44.009757,1605329.3729999997,4873811.9120000005,1110,Active on survey,346,62,,TPQ-346
+TPQ-347,Loppieto (Battelli),Italy,Ornamental stone,10.315177,44.008769,1605457.0190000003,4873704.145,1110,Active on survey,347,68,,TPQ-347
+TPQ-348,Barsanti (Belvedere),Italy,Ornamental stone,10.316291,44.008982,1605545.9529999997,4873729.255999999,1110,Active on survey,348,60,,TPQ-348
+TPQ-349,La Penna,Italy,Ornamental stone,10.314979,44.006284,1605445.5099999998,4873427.926999999,1160,Active underground on survey,349,65,,TPQ-349
+TPQ-350,Piastrone,Italy,Ornamental stone,10.321693,44.006476,1605983.4139999999,4873457.764,1110,Active on survey,350,61,,TPQ-350
+TPQ-351,Casalina,Italy,Ornamental stone,10.326364,44.009139,1606353.17,4873759.652000001,1170,Inactive underground on survey,351,63,,TPQ-351
+TPQ-352,Fredda,Italy,Ornamental stone,10.302007,44.009831,1604399.3420000002,4873805.380000001,1120,Inactive on survey,352,77,,TPQ-352
+TPQ-353,Grotte bianche,Italy,Ornamental stone,10.302769,44.008372,1604463.04,4873644.261,1120,Inactive on survey,353,75,,TPQ-353
+TPQ-354,Tre Orti,Italy,Ornamental stone,10.305141,44.005123,1604658.8389999997,4873286.362,1120,Inactive on survey,354,76,,TPQ-354
+TPQ-355,Petarocchia,Italy,Ornamental stone,10.305988,44.00456,1604727.7659999998,4873224.989,1120,Inactive on survey,355,73,,TPQ-355
+TPQ-356,Pototori,Italy,Ornamental stone,10.303091,43.999132,1604505.0240000002,4872618.346000001,1120,Inactive on survey,356,47,,TPQ-356
+TPQ-357,Luchera,Italy,Ornamental stone,10.291912,44.003634,1603600.9220000003,4873104.313999999,1120,Inactive on survey,357,56,,TPQ-357
+TPQ-358,Messette 1,Italy,Ornamental stone,10.290328,44.006248,1603469.3279999997,4873392.699999999,1120,Inactive on survey,358,57,,TPQ-358
+TPQ-359,Messette 2,Italy,Ornamental stone,10.290785,44.00534,1603507.5920000002,4873292.407,1120,Inactive on survey,359,393,,TPQ-359
+TPQ-360,Del Gabbro,Italy,Ornamental stone,10.293568,44.005799,1603729.921,4873346.85,1170,Inactive underground on survey,360,59,,TPQ-360
+TPQ-361,Aiola,Italy,Ornamental stone,10.29255,44.007751,1603644.852,4873562.345000001,1170,Inactive underground on survey,361,58,,TPQ-361
+TPQ-362,Guidi,Italy,Ornamental stone,10.296612,44.015966,1603956.1639999999,4874479.9629999995,1120,Inactive on survey,362,81,,TPQ-362
+TPQ-363,La Risvolta,Italy,Ornamental stone,10.28926,43.999248,1603395.904,4872613.834000001,1120,Inactive on survey,363,54,,TPQ-363
+TPQ-364,Del Togno,Italy,Ornamental stone,10.267636,44.050588,1601574.4840000002,4878289.41,1120,Inactive on survey,364,96,,TPQ-364
+TPQ-365,Campanice,Italy,Ornamental stone,10.269291,44.049773,1601708.4630000005,4878200.823999999,1120,Inactive on survey,365,97,,TPQ-365
+TPQ-366,Crocicchio,Italy,Ornamental stone,10.26365,44.051169,1601254.1809999999,4878348.987,1120,Inactive on survey,366,98,,TPQ-366
+TPQ-367,Carpinaccio,Italy,Ornamental stone,10.261391,44.051326,1601072.9809999997,4878363.629000001,1120,Inactive on survey,367,99,,TPQ-367
+TPQ-368,Culaccio,Italy,Ornamental stone,10.261498,44.04861,1601086.1490000002,4878062.152000001,1120,Inactive on survey,368,100,,TPQ-368
+TPQ-369,Pecorareccia,Italy,Ornamental stone,10.259544,44.050866,1600925.8030000003,4878310.328,1120,Inactive on survey,369,102,,TPQ-369
+TPQ-370,Pecorareccia alta,Italy,Ornamental stone,10.25777,44.050571,1600784.188,4878275.377,1120,Inactive on survey,370,103,,TPQ-370
+TPQ-371,Baldini,Italy,Ornamental stone,10.267719,44.057694,1601568.9450000003,4879078.757999999,1120,Inactive on survey,371,105,,TPQ-371
+TPQ-372,Col di Capo,Italy,Ornamental stone,10.269973,44.057576,1601749.7300000004,4879068.401000001,1120,Inactive on survey,372,120,,TPQ-372
+TPQ-373,Le Tagliate,Italy,Ornamental stone,10.271739,44.058268,1601890.0259999996,4879147.494000001,1120,Inactive on survey,373,107,,TPQ-373
+TPQ-374,La Voltaccia-Furetto,Italy,Ornamental stone,10.27658,44.058458,1602277.387,4879174.562999999,1120,Inactive on survey,374,110,,TPQ-374
+TPQ-375,Ai Piloni,Italy,Ornamental stone,10.273406,44.061658,1602017.6629999997,4879526.089,1120,Inactive on survey,375,108,,TPQ-375
+TPQ-376,Piastrone,Italy,Ornamental stone,10.266128,44.06105,1601435.835,4879449.563999999,1120,Inactive on survey,376,113,,TPQ-376
+TPQ-377,Cavone,Italy,Ornamental stone,10.263224,44.060977,1601203.3380000005,4879437.880999999,1120,Inactive on survey,377,106,,TPQ-377
+TPQ-378,Capanna,Italy,Ornamental stone,10.264912,44.062158,1601336.5269999998,4879571.07,1120,Inactive on survey,378,118,,TPQ-378
+TPQ-379,Piastraccia,Italy,Ornamental stone,10.262822,44.062644,1601168.2879999997,4879622.476,1120,Inactive on survey,379,114,,TPQ-379
+TPQ-380,Borelle-Piastraccia,Italy,Ornamental stone,10.261656,44.060626,1601078.3269999996,4879396.989,1120,Inactive on survey,380,117,,TPQ-380
+TPQ-381,Borellecampo,Italy,Ornamental stone,10.264306,44.061081,1601289.7939999998,4879450.732000001,1120,Inactive on survey,381,116,,TPQ-381
+TPQ-382,Costa della Lama,Italy,Ornamental stone,10.264317,44.064011,1601285.755,4879776.176000001,1120,Inactive on survey,382,119,,TPQ-382
+TPQ-383,Toscana · quarry 751,Italy,Ornamental stone,10.263716,44.064582,1601236.5719999997,4879838.834000001,1150,Trial excavation,383,751,Trial only · no confirmed extraction,
+TPQ-384,Cava Campaccio alta,Italy,Ornamental stone,10.293726,44.060128,1603647.8729999997,4879381.415999999,1120,Inactive on survey,384,395,,TPQ-384
+TPQ-385,Campaccio,Italy,Ornamental stone,10.294048,44.06104,1603672.0240000002,4879483.159,1120,Inactive on survey,385,111,,TPQ-385
+TPQ-386,Turrite,Italy,Ornamental stone,10.287796,44.063953,1603166.2599999998,4879798.859999999,1120,Inactive on survey,386,112,,TPQ-386
+TPQ-387,Sumbra,Italy,Ornamental stone,10.296489,44.06511,1603860.4510000004,4879938.298,1120,Inactive on survey,387,87,,TPQ-387
+TPQ-388,Piano del Lippo,Italy,Ornamental stone,10.299293,44.059947,1604094.0829999996,4879368.359999999,1120,Inactive on survey,388,88,,TPQ-388
+TPQ-389,Palanconi,Italy,Ornamental stone,10.310892,44.068197,1605008.494,4880299.4399999995,1120,Inactive on survey,389,90,,TPQ-389
+TPQ-390,Fontanelle,Italy,Ornamental stone,10.309296,44.067034,1604882.7340000002,4880168.211999999,1120,Inactive on survey,390,91,,TPQ-390
+TPQ-391,Pendia Tana,Italy,Ornamental stone,10.30524,44.058145,1604573.5389999999,4879175.700999999,1120,Inactive on survey,391,85,,TPQ-391
+TPQ-392,Gufonaglia,Italy,Ornamental stone,10.3006,44.056758,1604204.3739999998,4879015.870999999,1120,Inactive on survey,392,86,,TPQ-392
+TPQ-393,Cipollino Arni (Campagrina),Italy,Ornamental stone,10.254563,44.058755,1600513.404,4879180.464,1120,Inactive on survey,393,121,,TPQ-393
+TPQ-394,Boghetto,Italy,Ornamental stone,10.2533,44.056347,1600416.3420000002,4878911.431,1120,Inactive on survey,394,104,,TPQ-394
+TPQ-395,La Rocchetta,Italy,Ornamental stone,10.254583,44.06211,1600509.3760000002,4879553.082,1120,Inactive on survey,395,122,,TPQ-395
+TPQ-396,Faniello,Italy,Ornamental stone,10.24941,44.075453,1600072.5039999997,4881028.9059999995,1160,Active underground on survey,396,131,,TPQ-396
+TPQ-397,Piazza d'Armi,Italy,Ornamental stone,10.274609,44.089296,1602066.5219999999,4882597.322000001,1120,Inactive on survey,397,174,,TPQ-397
+TPQ-398,Boana,Italy,Ornamental stone,10.272723,44.086211,1601920.8720000004,4882252.361,1120,Inactive on survey,398,175,,TPQ-398
+TPQ-399,Intermarmi,Italy,Ornamental stone,10.276747,44.086955,1602241.7400000002,4882339.970000001,1120,Inactive on survey,399,176,,TPQ-399
+TPQ-400,Castelletto,Italy,Ornamental stone,10.274681,44.087589,1602075.2829999998,4882407.867000001,1120,Inactive on survey,400,177,,TPQ-400
+TPQ-401,Piastra Tonda,Italy,Ornamental stone,10.269079,44.082587,1601635.3210000005,4881845.389,1120,Inactive on survey,401,180,,TPQ-401
+TPQ-402,Boana Alta,Italy,Ornamental stone,10.265886,44.081506,1601381.529,4881721.368000001,1120,Inactive on survey,402,179,,TPQ-402
+TPQ-403,Biteto II,Italy,Ornamental stone,10.282977,44.087156,1602740.1969999997,4882370.029999999,1120,Inactive on survey,403,178,,TPQ-403
+TPQ-404,Penna dei Corvi 2,Italy,Ornamental stone,10.280717,44.093558,1602548.2079999996,4883078.305,1110,Active on survey,404,93,,TPQ-404
+TPQ-405,Penna dei Corvi 1,Italy,Ornamental stone,10.281409,44.093496,1602603.6840000004,4883072.275,1110,Active on survey,405,92,,TPQ-405
+TPQ-406,Borella (Cava Teatro),Italy,Ornamental stone,10.256797,44.093131,1600634.1279999996,4883001.380999999,1120,Inactive on survey,406,160,,TPQ-406
+TPQ-407,Col di Beteto,Italy,Ornamental stone,10.257951,44.091781,1600728.7429999998,4882852.835000001,1120,Inactive on survey,407,159,,TPQ-407
+TPQ-408,Pallerina,Italy,Ornamental stone,10.256898,44.095668,1600637.9119999995,4883283.335000001,1120,Inactive on survey,408,165,,TPQ-408
+TPQ-409,Bancaio Alto (Cava Museo),Italy,Ornamental stone,10.252527,44.093364,1600291.8569999998,4883022.078,1120,Inactive on survey,409,157,,TPQ-409
+TPQ-410,Colorati Faeto,Italy,Ornamental stone,10.254037,44.093225,1600412.972,4883008.431,1120,Inactive on survey,410,153,,TPQ-410
+TPQ-411,Bancaio,Italy,Ornamental stone,10.25244,44.095109,1600281.9979999997,4883215.806,1120,Inactive on survey,411,156,,TPQ-411
+TPQ-412,Curva,Italy,Ornamental stone,10.251145,44.094728,1600178.9270000001,4883171.880000001,1120,Inactive on survey,412,161,,TPQ-412
+TPQ-413,Bancaio Basso (Lorenzini Annina),Italy,Ornamental stone,10.252376,44.094642,1600277.596,4883163.84,1120,Inactive on survey,413,152,,TPQ-413
+TPQ-414,Ripanaia,Italy,Ornamental stone,10.249702,44.089022,1600073.0609999998,4882536.382999999,1120,Inactive on survey,414,173,,TPQ-414
+TPQ-415,Fossa dei Tomei,Italy,Ornamental stone,10.250328,44.097364,1600109.097,4883463.745999999,1120,Inactive on survey,415,158,,TPQ-415
+TPQ-416,Cavette,Italy,Ornamental stone,10.212221,44.013069,1597196.5250000004,4874055.323999999,1110,Active on survey,416,18,,TPQ-416
+TPQ-417,Ticchio,Italy,Ornamental stone,10.263638,44.055284,1601246.1629999997,4878806.005000001,1120,Inactive on survey,417,101,,TPQ-417
+TPQ-418,Del Verde,Italy,Ornamental stone,10.251262,44.068435,1600232.704,4880251.573000001,1120,Inactive on survey,418,123,,TPQ-418
+TPQ-419,Beccaccia,Italy,Ornamental stone,10.256572,44.070535,1600654.341,4880491.328,1120,Inactive on survey,419,124,,TPQ-419
+TPQ-420,Rocchetta,Italy,Ornamental stone,10.271001,44.061274,1601825.7630000003,4879480.443,1120,Inactive on survey,420,109,,TPQ-420
+TPQ-421,Petarocchia,Italy,Ornamental stone,10.308085,44.002993,1604898.6660000002,4873053.522,1120,Inactive on survey,421,72,,TPQ-421
+TPQ-422,Polletta,Italy,Ornamental stone,10.307623,44.002335,1604862.7860000003,4872979.875,1120,Inactive on survey,422,74,,TPQ-422
+TPQ-423,Quercia,Italy,Ornamental stone,10.304221,44.006506,1604582.6619999995,4873438.790999999,1120,Inactive on survey,423,78,,TPQ-423
+TPQ-424,Loppieto (Guidi),Italy,Ornamental stone,10.315196,44.008293,1605459.3940000003,4873651.324999999,1110,Active on survey,424,69,,TPQ-424
+TPQ-425,Pitone,Italy,Ornamental stone,10.212855,44.008693,1597254.494,4873569.957,1120,Inactive on survey,425,19,,TPQ-425
+TPQ-426,Cavone,Italy,Ornamental stone,10.212238,44.010902,1597201.438,4873814.605,1120,Inactive on survey,426,20,,TPQ-426
+TPQ-427,Biagi,Italy,Ornamental stone,10.213026,44.009284,1597267.267,4873635.786,1120,Inactive on survey,427,21,,TPQ-427
+TPQ-428,Belvedere,Italy,Ornamental stone,10.226446,44.008043,1598345.097,4873513.953,1120,Inactive on survey,428,22,,TPQ-428
+TPQ-429,Cappella,Italy,Ornamental stone,10.224136,44.008369,1598159.4000000004,4873547.358999999,1110,Active on survey,429,23,,TPQ-429
+TPQ-430,Aceri,Italy,Ornamental stone,10.221914,44.011754,1597975.6679999996,4873920.718,1150,Trial excavation,430,24,Trial only · no confirmed extraction,
+TPQ-431,Rio,Italy,Ornamental stone,10.228559,44.003676,1598521.7060000002,4873031.41,1120,Inactive on survey,431,26,,TPQ-431
+TPQ-432,Antro,Italy,Ornamental stone,10.300019,44.02562,1604212.347,4875556.573000001,1120,Inactive on survey,432,29,,TPQ-432
+TPQ-433,Della Bebice,Italy,Ornamental stone,10.299784,44.028726,1604188.0470000003,4875901.216,1120,Inactive on survey,433,30,,TPQ-433
+TPQ-434,Acereto,Italy,Ornamental stone,10.290041,44.032536,1603400.705,4876312.173,1120,Inactive on survey,434,31,,TPQ-434
+TPQ-435,Alle Brecce,Italy,Ornamental stone,10.29386,44.030507,1603710.238,4876091.598999999,1120,Inactive on survey,435,32,,TPQ-435
+TPQ-436,Buca della Vena,Italy,Ornamental stone,10.305989,43.999708,1604736.3949999996,4872686.071,1150,Trial excavation,436,46,Trial only · no confirmed extraction,
+TPQ-437,Catino basso,Italy,Ornamental stone,10.298818,44.034301,1604100.88,4876519.2190000005,1120,Inactive on survey,437,394,,TPQ-437
+TPQ-438,Culicchiaia,Italy,Ornamental stone,10.308338,44.01225,1604902.6040000003,4874082.048,1150,Trial excavation,438,79,Trial only · no confirmed extraction,
+TPQ-439,Ontanelli,Italy,Ornamental stone,10.286254,44.089582,1602998.324,4882643.654999999,1150,Trial excavation,439,94,Trial only · no confirmed extraction,
+TPQ-440,Fosso Biteto,Italy,Ornamental stone,10.282295,44.08928,1602681.9060000004,4882605.086999999,1150,Trial excavation,440,95,Trial only · no confirmed extraction,
+TPQ-441,Campo,Italy,Ornamental stone,10.264026,44.060586,1601268.2649999997,4879395.438999999,1120,Inactive on survey,441,115,,TPQ-441
+TPQ-442,Bozzo,Italy,Ornamental stone,10.245249,44.070218,1599748.1339999996,4880442.335000001,1120,Inactive on survey,442,125,,TPQ-442
+TPQ-443,Tombaccio,Italy,Ornamental stone,10.245207,44.075396,1599736.102,4881017.486,1120,Inactive on survey,443,126,,TPQ-443
+TPQ-444,Le Conche,Italy,Ornamental stone,10.247674,44.075532,1599933.4340000004,4881035.535,1120,Inactive on survey,444,129,,TPQ-444
+TPQ-445,Serra delle Volte,Italy,Ornamental stone,10.246632,44.075977,1599849.2070000004,4881083.664999999,1120,Inactive on survey,445,130,,TPQ-445
+TPQ-446,Conca Castellina,Italy,Ornamental stone,10.248234,44.059032,1600006.0319999997,4879203.499,1120,Inactive on survey,446,132,,TPQ-446
+TPQ-447,Piastraio Castellina,Italy,Ornamental stone,10.247195,44.059245,1599922.4469999997,4879225.924000001,1120,Inactive on survey,447,133,,TPQ-447
+TPQ-448,Rigo,Italy,Ornamental stone,10.248139,44.058115,1599999.9160000002,4879101.566,1120,Inactive on survey,448,134,,TPQ-448
+TPQ-449,Castellaccio,Italy,Ornamental stone,10.244696,44.060236,1599720.62,4879332.954,1120,Inactive on survey,449,135,,TPQ-449
+TPQ-450,Collettino Vagli,Italy,Ornamental stone,10.246489,44.07835,1599833.7659999998,4881347.148,1120,Inactive on survey,450,136,,TPQ-450
+TPQ-451,Collettino SAIMI,Italy,Ornamental stone,10.248234,44.076606,1599976.472,4881155.514,1120,Inactive on survey,451,137,,TPQ-451
+TPQ-452,Nocellaio,Italy,Ornamental stone,10.244551,44.074554,1599684.9440000001,4880923.107000001,1120,Inactive on survey,452,138,,TPQ-452
+TPQ-453,Chiesa del Diavolo,Italy,Ornamental stone,10.236404,44.075469,1599031.085,4881014.944,1120,Inactive on survey,453,139,,TPQ-453
+TPQ-454,Buchetta,Italy,Ornamental stone,10.234751,44.080777,1598889.904,4881602.528000001,1120,Inactive on survey,454,140,,TPQ-454
+TPQ-455,Piastreta,Italy,Ornamental stone,10.238057,44.088451,1599141.7879999997,4882458.811000001,1160,Active underground on survey,455,141,,TPQ-455
+TPQ-456,Bagnoli,Italy,Ornamental stone,10.237535,44.090404,1599096.71,4882675.187999999,1120,Inactive on survey,456,142,,TPQ-456
+TPQ-457,Toscana · quarry 397,Italy,Ornamental stone,10.236593,44.090077,1599021.8099999996,4882637.738,1150,Trial excavation,457,397,Trial only · no confirmed extraction,
+TPQ-458,Focola del Vento,Italy,Ornamental stone,10.234767,44.089177,1598877.1210000003,4882535.514,1120,Inactive on survey,458,143,,TPQ-458
+TPQ-459,Piastre della Trasanda,Italy,Ornamental stone,10.234682,44.08576,1598876.0089999996,4882155.942,1120,Inactive on survey,459,144,,TPQ-459
+TPQ-460,Toscana · quarry 396,Italy,Ornamental stone,10.233591,44.085565,1598789.0539999995,4882132.995999999,1150,Trial excavation,460,396,Trial only · no confirmed extraction,
+TPQ-461,Gruzze (Cruze),Italy,Ornamental stone,10.236004,44.097456,1598962.3609999996,4883456.649,1120,Inactive on survey,461,145,,TPQ-461
+TPQ-462,III SAM,Italy,Ornamental stone,10.255419,44.103322,1600506.551,4884131.659,1110,Active on survey,462,146,,TPQ-462
+TPQ-463,IV,Italy,Ornamental stone,10.257031,44.101282,1600639.0130000003,4883907.0370000005,1110,Active on survey,463,147,,TPQ-463
+TPQ-464,V,Italy,Ornamental stone,10.256996,44.103464,1600632.4809999997,4884149.359999999,1110,Active on survey,464,148,,TPQ-464
+TPQ-465,VI,Italy,Ornamental stone,10.256273,44.104801,1600572.3899999997,4884296.975,1110,Active on survey,465,149,,TPQ-465
+TPQ-466,L2,Italy,Ornamental stone,10.256442,44.103141,1600588.7189999996,4884112.783,1120,Inactive on survey,466,150,,TPQ-466
+TPQ-467,Cooperativa Apuana,Italy,Ornamental stone,10.256115,44.102709,1600563.2460000003,4884064.448999999,1110,Active on survey,467,151,,TPQ-467
+TPQ-468,Piastra Bagnata (IMEG),Italy,Ornamental stone,10.25651,44.101694,1600596.5880000005,4883952.171,1120,Inactive on survey,468,155,,TPQ-468
+TPQ-469,Francesca Balducci,Italy,Ornamental stone,10.250156,44.095102,1600099.1289999997,4883212.261,1120,Inactive on survey,469,154,,TPQ-469
+TPQ-470,Colubraia,Italy,Ornamental stone,10.245021,44.100829,1599678.5180000002,4883842.102,1170,Inactive underground on survey,470,162,,TPQ-470
+TPQ-471,Toscana · quarry 398,Italy,Ornamental stone,10.244128,44.10143,1599606.04,4883907.816,1120,Inactive on survey,471,398,,TPQ-471
+TPQ-472,Toscana · quarry 399,Italy,Ornamental stone,10.246187,44.100007,1599773.2240000004,4883752.229,1120,Inactive on survey,472,399,,TPQ-472
+TPQ-473,Toscana · quarry 400,Italy,Ornamental stone,10.244202,44.098619,1599616.67,4883595.675000001,1120,Inactive on survey,473,400,,TPQ-473
+TPQ-474,Toscana · quarry 401,Italy,Ornamental stone,10.247029,44.103446,1599834.8389999997,4884135.194,1150,Trial excavation,474,401,Trial only · no confirmed extraction,
+TPQ-475,Toscana · quarry 402,Italy,Ornamental stone,10.2448,44.102115,1599658.6670000004,4883984.749,1120,Inactive on survey,475,402,,TPQ-475
+TPQ-476,Tambura,Italy,Ornamental stone,10.238342,44.102874,1599140.4639999997,4884061.255999999,1120,Inactive on survey,476,163,,TPQ-476
+TPQ-477,Minerva,Italy,Ornamental stone,10.254749,44.105678,1600448.9019999998,4884392.539999999,1120,Inactive on survey,477,166,,TPQ-477
+TPQ-478,Prunelli (Lame fredde),Italy,Ornamental stone,10.259109,44.110153,1600790.2290000003,4884894.869999999,1120,Inactive on survey,478,167,,TPQ-478
+TPQ-479,Del Fiorito,Italy,Ornamental stone,10.256286,44.100957,1600579.904,4883870.085999999,1120,Inactive on survey,479,169,,TPQ-479
+TPQ-480,Finestra A,Italy,Ornamental stone,10.137837,44.088086,1591119.0199999996,4882302.550000001,1120,Inactive on survey,480,464,,TPQ-480
+TPQ-481,Toscana · quarry 638,Italy,Ornamental stone,10.228629,44.062028,1598430.7709999997,4879512.725,1150,Trial excavation,481,638,Trial only · no confirmed extraction,
+TPQ-482,Del Corallo,Italy,Ornamental stone,10.251663,44.107852,1600198.2400000002,4884630.299000001,1120,Inactive on survey,482,170,,TPQ-482
+TPQ-483,San Viviano,Italy,Ornamental stone,10.254106,44.113155,1600384.7879999997,4885222.268999999,1150,Trial excavation,483,171,Trial only · no confirmed extraction,
+TPQ-484,Corallo Rosa,Italy,Ornamental stone,10.253017,44.1126,1600298.6150000002,4885159.238,1150,Trial excavation,484,403,Trial only · no confirmed extraction,
+TPQ-485,Focolaccia,Italy,Ornamental stone,10.221359,44.113657,1597763.4349999996,4885238.563999999,1110,Active on survey,485,194,,TPQ-485
+TPQ-486,Piastramarina,Italy,Ornamental stone,10.221897,44.111042,1597810.813,4884948.752,1120,Inactive on survey,486,195,,TPQ-486
+TPQ-487,Biagi,Italy,Ornamental stone,10.219093,44.10861,1597590.4230000004,4884675.341,1110,Active on survey,487,196,,TPQ-487
+TPQ-488,Padulello,Italy,Ornamental stone,10.216307,44.108544,1597367.5480000004,4884664.751,1160,Active underground on survey,488,197,,TPQ-488
+TPQ-489,Cava Coltelli,Italy,Ornamental stone,10.220008,44.117926,1597648.2750000004,4885711.2129999995,1120,Inactive on survey,489,193,,TPQ-489
+TPQ-490,Carcaraia (ex Imeg Ma.bi.co.),Italy,Ornamental stone,10.232397,44.118591,1598638.5020000003,4885799.788000001,1110,Active on survey,490,191,,TPQ-490
+TPQ-491,Carcaraia (Vagli),Italy,Ornamental stone,10.235938,44.118571,1598921.9249999998,4885801.855,1120,Inactive on survey,491,192,,TPQ-491
+TPQ-492,Toscana · quarry 750,Italy,Ornamental stone,10.233966,44.11983,1598762.0219999999,4885939.299000001,1120,Inactive on survey,492,750,,TPQ-492
+TPQ-493,Cave Campaccio,Italy,Ornamental stone,10.235939,44.127198,1598907.5520000001,4886760.101,1110,Active on survey,493,184,,TPQ-493
+TPQ-494,Scaglia - Bardiglio,Italy,Ornamental stone,10.232035,44.131157,1598588.6449999996,4887195.161,1110,Active on survey,494,183,,TPQ-494
+TPQ-495,Della Rossola,Italy,Ornamental stone,10.234137,44.132362,1598754.8360000001,4887331.437999999,1120,Inactive on survey,495,186,,TPQ-495
+TPQ-496,Teso,Italy,Ornamental stone,10.236118,44.131472,1598914.738,4887235.047,1120,Inactive on survey,496,185,,TPQ-496
+TPQ-497,Pianellaccio,Italy,Ornamental stone,10.230426,44.146446,1598434.5820000004,4888891.384,1120,Inactive on survey,497,189,,TPQ-497
+TPQ-498,Fanaccia,Italy,Ornamental stone,10.216324,44.147459,1597305.0240000002,4888987.146,1120,Inactive on survey,498,190,,TPQ-498
+TPQ-499,Bacolaio,Italy,Ornamental stone,10.227213,44.129871,1598205.0590000004,4887046.488,1120,Inactive on survey,499,182,,TPQ-499
+TPQ-500,Freddia,Italy,Ornamental stone,10.226988,44.131476,1598184.398,4887224.536,1110,Active on survey,500,182,,TPQ-500
+TPQ-501,Pungitopo,Italy,Ornamental stone,10.226617,44.131992,1598153.8540000003,4887281.401000001,1110,Active on survey,501,181,,TPQ-501
+TPQ-502,Cave degli Alberghi,Italy,Ornamental stone,10.202343,44.113132,1596242.5640000002,4885157.9350000005,1120,Inactive on survey,502,283,,TPQ-502
+TPQ-503,Cave di Maccaglione (Pratacetti),Italy,Ornamental stone,10.195993,44.111413,1595737.1600000001,4884959.501,1120,Inactive on survey,503,281,,TPQ-503
+TPQ-504,Cave di Grigola,Italy,Ornamental stone,10.191596,44.108281,1595390.3480000002,4884606.528999999,1120,Inactive on survey,504,282,,TPQ-504
+TPQ-505,Carpano di Sopra,Italy,Ornamental stone,10.203612,44.107959,1596352.5020000003,4884584.775,1120,Inactive on survey,505,280,,TPQ-505
+TPQ-506,Carpano di Sotto,Italy,Ornamental stone,10.204175,44.105476,1596401.6229999997,4884309.696,1120,Inactive on survey,506,279,,TPQ-506
+TPQ-507,Borre Mucchieto,Italy,Ornamental stone,10.203222,44.104088,1596327.551,4884154.379000001,1110,Active on survey,507,265,,TPQ-507
+TPQ-508,Sottovettolina (Delle Vettoline),Italy,Ornamental stone,10.203064,44.102588,1596317.415,4883987.601,1160,Active underground on survey,508,276,,TPQ-508
+TPQ-509,Fondo (Sotto) Scale,Italy,Ornamental stone,10.19563,44.100782,1595725.2989999996,4883778.263,1120,Inactive on survey,509,271,,TPQ-509
+TPQ-510,La Rava,Italy,Ornamental stone,10.193575,44.101593,1595559.4910000004,4883865.98,1120,Inactive on survey,510,267,,TPQ-510
+TPQ-511,La Dolfa,Italy,Ornamental stone,10.193102,44.101345,1595522.0650000004,4883837.91,1120,Inactive on survey,511,268,,TPQ-511
+TPQ-512,Cava Romana,Italy,Ornamental stone,10.192553,44.102137,1595476.8420000002,4883925.237,1160,Active underground on survey,512,266,,TPQ-512
+TPQ-513,Cava di Cerignano,Italy,Ornamental stone,10.195436,44.099221,1595712.312,4883604.700999999,1120,Inactive on survey,513,272,,TPQ-513
+TPQ-514,Bora,Italy,Ornamental stone,10.199082,44.099934,1596002.9859999996,4883688.129000001,1170,Inactive underground on survey,514,754,,TPQ-514
+TPQ-515,Fossa della Fame,Italy,Ornamental stone,10.217793,44.105849,1597490.9280000003,4884367.164000001,1120,Inactive on survey,515,198,,TPQ-515
+TPQ-516,Cava del Fondone,Italy,Ornamental stone,10.187349,44.106106,1595053.9249999998,4884360.109999999,1110,Active on survey,516,277,,TPQ-516
+TPQ-517,Cava dei Filoni,Italy,Ornamental stone,10.188638,44.10555,1595158.0149999997,4884299.761,1110,Active on survey,517,278,,TPQ-517
+TPQ-518,Colle delle Scope,Italy,Ornamental stone,10.183185,44.099879,1594730.6679999996,4883663.613,1120,Inactive on survey,518,291,,TPQ-518
+TPQ-519,Cava Escavazione Marmi Forno (Al Ficaro),Italy,Ornamental stone,10.186868,44.099488,1595026.0310000004,4883624.401000001,1120,Inactive on survey,519,273,,TPQ-519
+TPQ-520,Cava 30,Italy,Ornamental stone,10.202282,44.11941,1596227.5140000004,4885855.145,1120,Inactive on survey,520,227,,TPQ-520
+TPQ-521,Cava 29,Italy,Ornamental stone,10.203233,44.11979,1596302.9510000004,4885898.419,1120,Inactive on survey,521,226,,TPQ-521
+TPQ-522,Cava 27,Italy,Ornamental stone,10.200993,44.120366,1596122.8389999997,4885959.762,1120,Inactive on survey,522,224,,TPQ-522
+TPQ-523,Cava 25,Italy,Ornamental stone,10.199233,44.122273,1595978.9249999998,4886169.58,1120,Inactive on survey,523,221,,TPQ-523
+TPQ-524,Cava 25 bis,Italy,Ornamental stone,10.199808,44.121793,1596025.7079999996,4886116.949999999,1120,Inactive on survey,524,222,,TPQ-524
+TPQ-525,Cava 26,Italy,Ornamental stone,10.198631,44.123572,1595928.6349999998,4886313.142999999,1120,Inactive on survey,525,223,,TPQ-525
+TPQ-526,Canal Bertone - Castrone,Italy,Ornamental stone,10.209736,44.079428,1596889.1679999996,4881422.9399999995,1120,Inactive on survey,526,332,,TPQ-526
+TPQ-527,Toscana · quarry 599,Italy,Ornamental stone,10.214126,44.079292,1597240.9009999996,4881413.025,1120,Inactive on survey,527,599,,TPQ-527
+TPQ-528,Toscana · quarry 600,Italy,Ornamental stone,10.21483,44.079717,1597296.574,4881461.072000001,1120,Inactive on survey,528,600,,TPQ-528
+TPQ-529,Zucco del Pianello,Italy,Ornamental stone,10.217449,44.079778,1597506.1500000004,4881470.986,1120,Inactive on survey,529,333,,TPQ-529
+TPQ-530,Toscana · quarry 601,Italy,Ornamental stone,10.214773,44.078866,1597293.3710000003,4881366.504000001,1150,Trial excavation,530,601,Trial only · no confirmed extraction,
+TPQ-531,Toscana · quarry 602,Italy,Ornamental stone,10.215783,44.078931,1597374.2120000003,4881374.892999999,1150,Trial excavation,531,602,Trial only · no confirmed extraction,
+TPQ-532,Toscana · quarry 603,Italy,Ornamental stone,10.216652,44.078995,1597443.613,4881383.052999999,1150,Trial excavation,532,603,Trial only · no confirmed extraction,
+TPQ-533,Cimetta,Italy,Ornamental stone,10.219537,44.080598,1597672.0259999996,4881564.487,1120,Inactive on survey,533,328,,TPQ-533
+TPQ-534,Toscana · quarry 604,Italy,Ornamental stone,10.218989,44.081269,1597627.0300000003,4881638.388,1120,Inactive on survey,534,604,,TPQ-534
+TPQ-535,Cave del Valocchione,Italy,Ornamental stone,10.223365,44.082469,1597975.4079999998,4881776.885,1120,Inactive on survey,535,334,,TPQ-535
+TPQ-536,Toscana · quarry 605,Italy,Ornamental stone,10.223888,44.082896,1598016.591,4881824.932,1150,Trial excavation,536,605,Trial only · no confirmed extraction,
+TPQ-537,Renara,Italy,Ornamental stone,10.217958,44.075192,1597554.4340000004,4880962.130000001,1120,Inactive on survey,537,338,,TPQ-537
+TPQ-538,Toscana · quarry 606,Italy,Ornamental stone,10.218628,44.075363,1597607.8200000003,4880981.959000001,1120,Inactive on survey,538,606,,TPQ-538
+TPQ-539,Toscana · quarry 607,Italy,Ornamental stone,10.216625,44.0757,1597446.9009999996,4881017.040999999,1150,Trial excavation,539,607,Trial only · no confirmed extraction,
+TPQ-540,Al Fior di Pesco,Italy,Ornamental stone,10.216411,44.074568,1597431.648,4880890.975,1120,Inactive on survey,540,340,,TPQ-540
+TPQ-541,Toscana · quarry 608,Italy,Ornamental stone,10.217107,44.076421,1597484.2709999997,4881097.653000001,1150,Trial excavation,541,608,Trial only · no confirmed extraction,
+TPQ-542,Toscana · quarry 609,Italy,Ornamental stone,10.213127,44.075941,1597166.3990000002,4881039.692,1150,Trial excavation,542,609,Trial only · no confirmed extraction,
+TPQ-543,Nido del Corvo (Casania),Italy,Ornamental stone,10.199806,44.080734,1596091.9970000004,4881556.366,1120,Inactive on survey,543,326,,TPQ-543
+TPQ-544,Pian dei Santi,Italy,Ornamental stone,10.1892,44.080779,1595242.7110000001,4881549.135,1170,Inactive underground on survey,544,325,,TPQ-544
+TPQ-545,Dolomite di Renara,Italy,Ornamental stone,10.210184,44.074225,1596933.5089999996,4880845.555,1120,Inactive on survey,545,339,,TPQ-545
+TPQ-546,Cave dei Serroni,Italy,Ornamental stone,10.181712,44.09536,1594619.938,4883160.029999999,1120,Inactive on survey,546,337,,TPQ-546
+TPQ-547,Cava Dolomite Apuana Forno,Italy,Ornamental stone,10.188365,44.09604,1595151.4189999998,4883243.186000001,1120,Inactive on survey,547,610,,TPQ-547
+TPQ-548,Colle (Serra) delle Rose,Italy,Ornamental stone,10.215645,44.071002,1597376.1459999997,4880494.034,1120,Inactive on survey,548,335,,TPQ-548
+TPQ-549,Toscana · quarry 611,Italy,Ornamental stone,10.214879,44.072725,1597311.938,4880684.540999999,1120,Inactive on survey,549,611,,TPQ-549
+TPQ-550,Vara,Italy,Ornamental stone,10.129336,44.084159,1590444.4479999999,4881857.035,1110,Active on survey,550,465,,TPQ-550
+TPQ-551,Belgia B,Italy,Ornamental stone,10.131953,44.083275,1590655.2570000002,4881761.764,1120,Inactive on survey,551,466,,TPQ-551
+TPQ-552,Belgia C,Italy,Ornamental stone,10.133159,44.082678,1590752.7750000004,4881696.752,1110,Active on survey,552,467,,TPQ-552
+TPQ-553,Novella A,Italy,Ornamental stone,10.134935,44.082581,1590895.0700000003,4881687.937000001,1110,Active on survey,553,468,,TPQ-553
+TPQ-554,Seccagna B,Italy,Ornamental stone,10.158431,44.105452,1592740.5980000002,4884254.501,1110,Active on survey,554,469,,TPQ-554
+TPQ-555,Toscana · quarry 639,Italy,Ornamental stone,10.228457,44.061644,1598417.6150000002,4879469.825999999,1150,Trial excavation,555,639,Trial only · no confirmed extraction,
+TPQ-556,Taneta,Italy,Ornamental stone,10.220426,44.069851,1597760.904,4880371.874,1120,Inactive on survey,556,343,,TPQ-556
+TPQ-557,Toscana · quarry 612,Italy,Ornamental stone,10.219777,44.070225,1597708.301,4880412.68,1120,Inactive on survey,557,612,,TPQ-557
+TPQ-558,Toscana · quarry 613,Italy,Ornamental stone,10.220738,44.069533,1597786.3789999997,4880336.881999999,1120,Inactive on survey,558,613,,TPQ-558
+TPQ-559,Toscana · quarry 614,Italy,Ornamental stone,10.221383,44.069396,1597838.2400000002,4880322.4629999995,1120,Inactive on survey,559,614,,TPQ-559
+TPQ-560,Toscana · quarry 615,Italy,Ornamental stone,10.222288,44.069592,1597910.4479999999,4880345.259,1120,Inactive on survey,560,615,,TPQ-560
+TPQ-561,Toscana · quarry 616,Italy,Ornamental stone,10.221832,44.068802,1597875.171,4880256.98,1120,Inactive on survey,561,616,,TPQ-561
+TPQ-562,Toscana · quarry 617,Italy,Ornamental stone,10.222708,44.068495,1597945.8389999997,4880223.926000001,1120,Inactive on survey,562,617,,TPQ-562
+TPQ-563,Toscana · quarry 618,Italy,Ornamental stone,10.223622,44.068649,1598018.7879999997,4880242.163000001,1120,Inactive on survey,563,618,,TPQ-563
+TPQ-564,Toscana · quarry 619,Italy,Ornamental stone,10.222308,44.069146,1597912.7850000001,4880295.733999999,1120,Inactive on survey,564,619,,TPQ-564
+TPQ-565,Toscana · quarry 620,Italy,Ornamental stone,10.223161,44.068065,1597982.8260000004,4880176.737,1120,Inactive on survey,565,620,,TPQ-565
+TPQ-566,Toscana · quarry 621,Italy,Ornamental stone,10.222636,44.068039,1597940.881,4880173.261,1120,Inactive on survey,566,621,,TPQ-566
+TPQ-567,Toscana · quarry 622,Italy,Ornamental stone,10.220139,44.067627,1597741.5839999998,4880124.476,1120,Inactive on survey,567,622,,TPQ-567
+TPQ-568,Toscana · quarry 623,Italy,Ornamental stone,10.222312,44.067378,1597915.9759999998,4880099.4,1120,Inactive on survey,568,623,,TPQ-568
+TPQ-569,Cave dell'Usciolo,Italy,Ornamental stone,10.221979,44.070928,1597883.4910000004,4880493.322000001,1120,Inactive on survey,569,342,,TPQ-569
+TPQ-570,Toscana · quarry 624,Italy,Ornamental stone,10.220238,44.071388,1597743.2939999998,4880542.334000001,1120,Inactive on survey,570,624,,TPQ-570
+TPQ-571,Valsora,Italy,Ornamental stone,10.221875,44.066613,1597882.2369999997,4880013.971000001,1120,Inactive on survey,571,344,,TPQ-571
+TPQ-572,Valsora Alta,Italy,Ornamental stone,10.225411,44.067153,1598164.5710000005,4880078.142999999,1120,Inactive on survey,572,345,,TPQ-572
+TPQ-573,Diacceto,Italy,Ornamental stone,10.223274,44.06701,1597993.6550000003,4880059.734999999,1120,Inactive on survey,573,346,,TPQ-573
+TPQ-574,Toscana · quarry 625,Italy,Ornamental stone,10.226121,44.066703,1598222.188,4880028.960000001,1150,Trial excavation,574,625,Trial only · no confirmed extraction,
+TPQ-575,Toscana · quarry 626,Italy,Ornamental stone,10.224032,44.06732,1598053.8370000003,4880095.069,1150,Trial excavation,575,626,Trial only · no confirmed extraction,
+TPQ-576,Toscana · quarry 627,Italy,Ornamental stone,10.22373,44.066831,1598030.471,4880040.357999999,1120,Inactive on survey,576,627,,TPQ-576
+TPQ-577,Toscana · quarry 628,Italy,Ornamental stone,10.222661,44.067212,1597944.187,4880081.391000001,1150,Trial excavation,577,628,Trial only · no confirmed extraction,
+TPQ-578,Toscana · quarry 629,Italy,Ornamental stone,10.227702,44.066577,1598348.9359999998,4880016.821,1150,Trial excavation,578,629,Trial only · no confirmed extraction,
+TPQ-579,Palazzolo,Italy,Ornamental stone,10.228444,44.066338,1598408.7769999998,4879991.175000001,1120,Inactive on survey,579,347,,TPQ-579
+TPQ-580,Toscana · quarry 630,Italy,Ornamental stone,10.229232,44.066242,1598472.0369999995,4879981.486,1150,Trial excavation,580,630,Trial only · no confirmed extraction,
+TPQ-581,Toscana · quarry 631,Italy,Ornamental stone,10.228429,44.065926,1598408.2640000004,4879945.411,1150,Trial excavation,581,631,Trial only · no confirmed extraction,
+TPQ-582,Toscana · quarry 632,Italy,Ornamental stone,10.226232,44.064799,1598234.2139999997,4879817.637,1120,Inactive on survey,582,632,,TPQ-582
+TPQ-583,Toscana · quarry 633,Italy,Ornamental stone,10.224466,44.064976,1598092.42,4879835.132999999,1150,Trial excavation,583,633,Trial only · no confirmed extraction,
+TPQ-584,Toscana · quarry 634,Italy,Ornamental stone,10.224811,44.065172,1598119.7759999996,4879857.359999999,1150,Trial excavation,584,634,Trial only · no confirmed extraction,
+TPQ-585,Toscana · quarry 635,Italy,Ornamental stone,10.223411,44.064339,1598008.9850000003,4879763.210999999,1120,Inactive on survey,585,635,,TPQ-585
+TPQ-586,Toscana · quarry 636,Italy,Ornamental stone,10.222448,44.063193,1597933.7570000002,4879634.696,1150,Trial excavation,586,636,Trial only · no confirmed extraction,
+TPQ-587,Toscana · quarry 637,Italy,Ornamental stone,10.223676,44.062009,1598034.0609999998,4879504.642999999,1120,Inactive on survey,587,637,,TPQ-587
+TPQ-588,Cava del Vestito,Italy,Ornamental stone,10.230808,44.065144,1598600.0760000004,4879861.387,1120,Inactive on survey,588,350,,TPQ-588
+TPQ-589,Zucco Pelato,Italy,Ornamental stone,10.230106,44.06178,1598549.449,4879486.919,1120,Inactive on survey,589,349,,TPQ-589
+TPQ-590,Toscana · quarry 640,Italy,Ornamental stone,10.22879,44.061468,1598444.5860000001,4879450.672,1120,Inactive on survey,590,640,,TPQ-590
+TPQ-591,Toscana · quarry 641,Italy,Ornamental stone,10.229395,44.0618,1598492.4589999998,4879488.2870000005,1120,Inactive on survey,591,641,,TPQ-591
+TPQ-592,Terrone,Italy,Ornamental stone,10.228691,44.060472,1598438.3169999998,4879339.995999999,1120,Inactive on survey,592,351,,TPQ-592
+TPQ-593,Dell'Ancino,Italy,Ornamental stone,10.231365,44.05969,1598653.7429999998,4879256.276000001,1120,Inactive on survey,593,353,,TPQ-593
+TPQ-594,Toscana · quarry 642,Italy,Ornamental stone,10.234565,44.057435,1598913.8499999996,4879009.676999999,1120,Inactive on survey,594,642,,TPQ-594
+TPQ-595,Poggio della Neve,Italy,Ornamental stone,10.231596,44.054254,1598681.3269999996,4878652.742000001,1120,Inactive on survey,595,352,,TPQ-595
+TPQ-596,Toscana · quarry 643,Italy,Ornamental stone,10.232911,44.052799,1598789.0389999999,4878492.711999999,1150,Trial excavation,596,643,Trial only · no confirmed extraction,
+TPQ-597,Toscana · quarry 644,Italy,Ornamental stone,10.233165,44.056432,1598803.3439999996,4878896.550000001,1150,Trial excavation,597,644,Trial only · no confirmed extraction,
+TPQ-598,Pennacci,Italy,Ornamental stone,10.234632,44.0558,1598921.8849999998,4878828.16,1120,Inactive on survey,598,354,,TPQ-598
+TPQ-599,Piastrone,Italy,Ornamental stone,10.236702,44.05577,1599087.7860000003,4878827.249,1120,Inactive on survey,599,356,,TPQ-599
+TPQ-600,Toscana · quarry 645,Italy,Ornamental stone,10.234559,44.059232,1598910.3159999996,4879209.202,1120,Inactive on survey,600,645,,TPQ-600
+TPQ-601,Rava,Italy,Ornamental stone,10.236518,44.057916,1599069.471,4879065.4120000005,1120,Inactive on survey,601,355,,TPQ-601
+TPQ-602,Toscana · quarry 646,Italy,Ornamental stone,10.239281,44.054218,1599296.938,4878657.981000001,1150,Trial excavation,602,646,Trial only · no confirmed extraction,
+TPQ-603,Porracci,Italy,Ornamental stone,10.238914,44.05334,1599269.0130000003,4878560.071,1120,Inactive on survey,603,357,,TPQ-603
+TPQ-604,Granolesa,Italy,Ornamental stone,10.239014,44.05199,1599279.2709999997,4878410.242000001,1120,Inactive on survey,604,358,,TPQ-604
+TPQ-605,Cava Buca,Italy,Ornamental stone,10.240778,44.050626,1599422.8880000003,4878260.811000001,1110,Active on survey,605,359,,TPQ-605
+TPQ-606,Di Borghino,Italy,Ornamental stone,10.24184,44.049344,1599510.085,4878119.759,1120,Inactive on survey,606,361,,TPQ-606
+TPQ-607,Toscana · quarry 647,Italy,Ornamental stone,10.237972,44.050805,1599197.7740000002,4878277.339,1150,Trial excavation,607,647,Trial only · no confirmed extraction,
+TPQ-608,Tacca Bianca,Italy,Ornamental stone,10.234641,44.04753,1598936.3600000003,4877909.540999999,1120,Inactive on survey,608,368,,TPQ-608
+TPQ-609,Colonnoni,Italy,Ornamental stone,10.233368,44.047272,1598834.8720000004,4877879.437999999,1120,Inactive on survey,609,369,,TPQ-609
+TPQ-610,Macchietta,Italy,Ornamental stone,10.234155,44.046892,1598898.517,4877838.154999999,1120,Inactive on survey,610,366,,TPQ-610
+TPQ-611,Fitta,Italy,Ornamental stone,10.234763,44.047206,1598946.6809999999,4877873.762,1120,Inactive on survey,611,367,,TPQ-611
+TPQ-612,Tela,Italy,Ornamental stone,10.234664,44.048644,1598936.3600000003,4878033.305,1120,Inactive on survey,612,370,,TPQ-612
+TPQ-613,Cave dell'Onda,Italy,Ornamental stone,10.233296,44.049455,1598825.4110000003,4878121.806,1120,Inactive on survey,613,371,,TPQ-613
+TPQ-614,Toscana · quarry 648,Italy,Ornamental stone,10.23285,44.045418,1598796.4270000001,4877672.848999999,1150,Trial excavation,614,648,Trial only · no confirmed extraction,
+TPQ-615,Mossa,Italy,Ornamental stone,10.237404,44.044448,1599162.903,4877570.586999999,1120,Inactive on survey,615,362,,TPQ-615
+TPQ-616,Toscana · quarry 649,Italy,Ornamental stone,10.237864,44.044373,1599199.886,4877562.846000001,1120,Inactive on survey,616,649,,TPQ-616
+TPQ-617,Toscana · quarry 650,Italy,Ornamental stone,10.236968,44.045438,1599126.2699999996,4877679.977,1150,Trial excavation,617,650,Trial only · no confirmed extraction,
+TPQ-618,Vincarella,Italy,Ornamental stone,10.238536,44.044477,1599253.506,4877575.187999999,1120,Inactive on survey,618,365,,TPQ-618
+TPQ-619,Toscana · quarry 651,Italy,Ornamental stone,10.23982,44.043945,1599357.279,4877517.664999999,1150,Trial excavation,619,651,Trial only · no confirmed extraction,
+TPQ-620,Toscana · quarry 652,Italy,Ornamental stone,10.236164,44.043869,1599064.4900000002,4877504.797,1150,Trial excavation,620,652,Trial only · no confirmed extraction,
+TPQ-621,Toscana · quarry 653,Italy,Ornamental stone,10.234947,44.041983,1598970.1509999996,4877293.816,1150,Trial excavation,621,653,Trial only · no confirmed extraction,
+TPQ-622,Toscana · quarry 654,Italy,Ornamental stone,10.243672,44.038467,1599675.051,4876913.816,1150,Trial excavation,622,654,Trial only · no confirmed extraction,
+TPQ-623,Toscana · quarry 655,Italy,Ornamental stone,10.24297,44.038808,1599618.2860000003,4876950.799000001,1120,Inactive on survey,623,655,,TPQ-623
+TPQ-624,Toscana · quarry 656,Italy,Ornamental stone,10.243145,44.03999,1599630.3269999996,4877082.304,1120,Inactive on survey,624,656,,TPQ-624
+TPQ-625,Toscana · quarry 657,Italy,Ornamental stone,10.242362,44.040021,1599567.5420000004,4877084.884,1120,Inactive on survey,625,657,,TPQ-625
+TPQ-626,Cervaiole,Italy,Ornamental stone,10.244221,44.040094,1599716.3339999998,4877095.205,1110,Active on survey,626,372,,TPQ-626
+TPQ-627,Toscana · quarry 658,Italy,Ornamental stone,10.245638,44.039606,1599830.7230000002,4877042.741,1120,Inactive on survey,627,658,,TPQ-627
+TPQ-628,Toscana · quarry 659,Italy,Ornamental stone,10.244761,44.040229,1599759.3380000005,4877110.857999999,1120,Inactive on survey,628,659,,TPQ-628
+TPQ-629,Toscana · quarry 660,Italy,Ornamental stone,10.243627,44.040931,1599667.3099999996,4877187.404999999,1110,Active on survey,629,660,,TPQ-629
+TPQ-630,Toscana · quarry 661,Italy,Ornamental stone,10.244009,44.041786,1599696.5520000001,4877282.873,1120,Inactive on survey,630,661,,TPQ-630
+TPQ-631,Giardino (Cavette),Italy,Ornamental stone,10.245674,44.032272,1599845.9179999996,4876228.196,1120,Inactive on survey,631,373,,TPQ-631
+TPQ-632,Zampognone A,Italy,Ornamental stone,10.243076,44.03318,1599636.1560000004,4876325.8440000005,1120,Inactive on survey,632,374,,TPQ-632
+TPQ-633,Zampognone B,Italy,Ornamental stone,10.243268,44.033707,1599650.6919999998,4876384.653999999,1120,Inactive on survey,633,375,,TPQ-633
+TPQ-634,Tecchia,Italy,Ornamental stone,10.244026,44.034252,1599710.4989999998,4876446.08,1120,Inactive on survey,634,376,,TPQ-634
+TPQ-635,Toscana · quarry 662,Italy,Ornamental stone,10.243926,44.034623,1599701.869,4876487.197000001,1150,Trial excavation,635,662,Trial only · no confirmed extraction,
+TPQ-636,Toscana · quarry 663,Italy,Ornamental stone,10.243264,44.032943,1599651.6610000003,4876299.729,1150,Trial excavation,636,663,Trial only · no confirmed extraction,
+TPQ-637,Toscana · quarry 664,Italy,Ornamental stone,10.205803,44.029817,1596654.8760000002,4875908.013,1150,Trial excavation,637,664,Trial only · no confirmed extraction,
+TPQ-638,Toscana · quarry 665,Italy,Ornamental stone,10.205381,44.02995,1596620.8849999998,4875922.289999999,1150,Trial excavation,638,665,Trial only · no confirmed extraction,
+TPQ-639,Toscana · quarry 666,Italy,Ornamental stone,10.20456,44.030859,1596553.5829999996,4876022.223999999,1120,Inactive on survey,639,666,,TPQ-639
+TPQ-640,Toscana · quarry 667,Italy,Ornamental stone,10.201725,44.032257,1596324.142,4876174.164000001,1150,Trial excavation,640,667,Trial only · no confirmed extraction,
+TPQ-641,Toscana · quarry 668,Italy,Ornamental stone,10.202157,44.032656,1596358.1330000004,4876219.033,1150,Trial excavation,641,668,Trial only · no confirmed extraction,
+TPQ-642,Toscana · quarry 669,Italy,Ornamental stone,10.201951,44.03297,1596341.1380000003,4876253.636,1150,Trial excavation,642,669,Trial only · no confirmed extraction,
+TPQ-643,Cave del Carchio,Italy,Ornamental stone,10.201544,44.033797,1596307.1459999997,4876345.072000001,1120,Inactive on survey,643,304,,TPQ-643
+TPQ-644,Cave Guerra,Italy,Ornamental stone,10.201225,44.034394,1596280.6330000004,4876411.015000001,1120,Inactive on survey,644,305,,TPQ-644
+TPQ-645,Carchietto,Italy,Ornamental stone,10.201882,44.03581,1596330.9400000004,4876569.073999999,1120,Inactive on survey,645,306,,TPQ-645
+TPQ-646,Toscana · quarry 670,Italy,Ornamental stone,10.200553,44.035996,1596224.2079999996,4876588.108999999,1150,Trial excavation,646,670,Trial only · no confirmed extraction,
+TPQ-647,Toscana · quarry 671,Italy,Ornamental stone,10.201478,44.037697,1596295.5889999997,4876778.119999999,1150,Trial excavation,647,671,Trial only · no confirmed extraction,
+TPQ-648,Cava della Cardella,Italy,Ornamental stone,10.205116,44.037995,1596586.5539999995,4876815.51,1120,Inactive on survey,648,307,,TPQ-648
+TPQ-649,Toscana · quarry 672,Italy,Ornamental stone,10.205746,44.037499,1596637.813,4876761.124,1150,Trial excavation,649,672,Trial only · no confirmed extraction,
+TPQ-650,Toscana · quarry 673,Italy,Ornamental stone,10.203153,44.040217,1596425.7079999996,4877060.043,1150,Trial excavation,650,673,Trial only · no confirmed extraction,
+TPQ-651,Toscana · quarry 674,Italy,Ornamental stone,10.201211,44.040672,1596269.3480000002,4877108.3100000005,1150,Trial excavation,651,674,Trial only · no confirmed extraction,
+TPQ-652,Costa degli Ilci,Italy,Ornamental stone,10.200835,44.042246,1596236.6490000002,4877282.6850000005,1120,Inactive on survey,652,298,,TPQ-652
+TPQ-653,Madielle 1,Italy,Ornamental stone,10.19437,44.043624,1595716.4579999996,4877428.137,1110,Active on survey,653,292,,TPQ-653
+TPQ-654,Madielle 3,Italy,Ornamental stone,10.196277,44.044474,1595867.932,4877524.823999999,1110,Active on survey,654,753,,TPQ-654
+TPQ-655,Marianna Madielle,Italy,Ornamental stone,10.193907,44.044644,1595677.7829999998,4877540.937999999,1110,Active on survey,655,293,,TPQ-655
+TPQ-656,Campaccio,Italy,Ornamental stone,10.196802,44.042337,1595913.4050000003,4877288.0940000005,1120,Inactive on survey,656,300,,TPQ-656
+TPQ-657,Toscana · quarry 675,Italy,Ornamental stone,10.19772,44.04183,1595987.7319999998,4877232.801000001,1120,Inactive on survey,657,675,,TPQ-657
+TPQ-658,Toscana · quarry 676,Italy,Ornamental stone,10.19885,44.04234,1596077.4689999996,4877290.812999999,1150,Trial excavation,658,676,Trial only · no confirmed extraction,
+TPQ-659,Toscana · quarry 677,Italy,Ornamental stone,10.199144,44.04348,1596099.2240000004,4877417.7129999995,1150,Trial excavation,659,677,Trial only · no confirmed extraction,
+TPQ-660,Toscana · quarry 678,Italy,Ornamental stone,10.19673,44.042713,1595907.0599999996,4877329.789999999,1120,Inactive on survey,660,678,,TPQ-660
+TPQ-661,Toscana · quarry 679,Italy,Ornamental stone,10.197993,44.044731,1596004.955,4877555.4,1150,Trial excavation,661,679,Trial only · no confirmed extraction,
+TPQ-662,Toscana · quarry 680,Italy,Ornamental stone,10.195199,44.045345,1595780.1600000001,4877620.301000001,1120,Inactive on survey,662,680,,TPQ-662
+TPQ-663,Toscana · quarry 681,Italy,Ornamental stone,10.194582,44.045572,1595730.3059999999,4877644.775,1120,Inactive on survey,663,681,,TPQ-663
+TPQ-664,Toscana · quarry 682,Italy,Ornamental stone,10.195831,44.045817,1595830.0130000003,4877673.418,1120,Inactive on survey,664,682,,TPQ-664
+TPQ-665,Campo Francesco,Italy,Ornamental stone,10.19132,44.047102,1595466.5640000002,4877810.983999999,1120,Inactive on survey,665,294,,TPQ-665
+TPQ-666,Toscana · quarry 683,Italy,Ornamental stone,10.191038,44.046558,1595444.8099999996,4877750.2530000005,1120,Inactive on survey,666,683,,TPQ-666
+TPQ-667,Pizzo Banditello,Italy,Ornamental stone,10.189116,44.048881,1595287.091,4878006.048,1120,Inactive on survey,667,296,,TPQ-667
+TPQ-668,Toscana · quarry 684,Italy,Ornamental stone,10.188291,44.049295,1595220.3320000004,4878051.074999999,1150,Trial excavation,668,684,Trial only · no confirmed extraction,
+TPQ-669,Carpeneto d'Antona,Italy,Ornamental stone,10.185587,44.050768,1595001.4289999995,4878211.514,1120,Inactive on survey,669,297,,TPQ-669
+TPQ-670,Toscana · quarry 685,Italy,Ornamental stone,10.188146,44.050339,1595207.0760000004,4878166.848999999,1120,Inactive on survey,670,685,,TPQ-670
+TPQ-671,Toscana · quarry 686,Italy,Ornamental stone,10.183641,44.049566,1594847.449,4878075.7530000005,1120,Inactive on survey,671,686,,TPQ-671
+TPQ-672,Cave del Canalaccio,Italy,Ornamental stone,10.18459,44.049468,1594923.5889999997,4878066.0309999995,1120,Inactive on survey,672,299,,TPQ-672
+TPQ-673,Toscana · quarry 687,Italy,Ornamental stone,10.184348,44.050101,1594903.1940000001,4878136.052999999,1120,Inactive on survey,673,687,,TPQ-673
+TPQ-674,Cava della Caprara,Italy,Ornamental stone,10.21178,44.046883,1597106.04,4877810.555,1110,Active on survey,674,301,,TPQ-674
+TPQ-675,Granaiola,Italy,Ornamental stone,10.212565,44.045894,1597170.5099999998,4877701.595000001,1120,Inactive on survey,675,302,,TPQ-675
+TPQ-676,Toscana · quarry 688,Italy,Ornamental stone,10.213252,44.045458,1597226.256,4877654.006999999,1150,Trial excavation,676,688,Trial only · no confirmed extraction,
+TPQ-677,Toscana · quarry 689,Italy,Ornamental stone,10.213751,44.04644,1597264.5930000003,4877763.703,1150,Trial excavation,677,689,Trial only · no confirmed extraction,
+TPQ-678,Toscana · quarry 690,Italy,Ornamental stone,10.214226,44.045656,1597303.9689999996,4877677.172,1150,Trial excavation,678,690,Trial only · no confirmed extraction,
+TPQ-679,Toscana · quarry 691,Italy,Ornamental stone,10.213851,44.045131,1597274.8020000001,4877618.399,1150,Trial excavation,679,691,Trial only · no confirmed extraction,
+TPQ-680,Calacata,Italy,Ornamental stone,10.102219,44.106408,1588240.2680000002,4884298.8780000005,1110,Active on survey,680,404,,TPQ-680
+TPQ-681,Piastriccioni B,Italy,Ornamental stone,10.113298,44.111067,1589119.9639999997,4884828.335000001,1110,Active on survey,681,406,,TPQ-681
+TPQ-682,Piastriccioni C,Italy,Ornamental stone,10.110374,44.109299,1588888.6380000003,4884628.731000001,1110,Active on survey,682,405,,TPQ-682
+TPQ-683,Ruggetta A,Italy,Ornamental stone,10.107754,44.098745,1588694.6979999999,4883453.705,1110,Active on survey,683,407,,TPQ-683
+TPQ-684,Boccanaglia A,Italy,Ornamental stone,10.108044,44.116504,1588691.4079999998,4885426.543,1110,Active on survey,684,408,,TPQ-684
+TPQ-685,Ruggetta B,Italy,Ornamental stone,10.105303,44.098749,1588498.5350000001,4883451.5370000005,1110,Active on survey,685,409,,TPQ-685
+TPQ-686,Combratta,Italy,Ornamental stone,10.142984,44.069671,1591559.4409999996,4880262.881999999,1110,Active on survey,686,410,,TPQ-686
+TPQ-687,Combratta alta,Italy,Ornamental stone,10.149344,44.07366,1592062.5820000004,4880713.005999999,1120,Inactive on survey,687,411,,TPQ-687
+TPQ-688,Buca del Fagiano,Italy,Ornamental stone,10.157178,44.105434,1592640.2810000004,4884251.050000001,1110,Active on survey,688,412,,TPQ-688
+TPQ-689,Campanella,Italy,Ornamental stone,10.155657,44.101607,1592524.5729999999,4883824.2870000005,1160,Active underground on survey,689,413,,TPQ-689
+TPQ-690,Tacca,Italy,Ornamental stone,10.156914,44.099977,1592627.6830000002,4883644.596000001,1110,Active on survey,690,414,,TPQ-690
+TPQ-691,Ortensia,Italy,Ornamental stone,10.155763,44.099477,1592536.3600000003,4883587.827,1110,Active on survey,691,415,,TPQ-691
+TPQ-692,Ravalunga,Italy,Ornamental stone,10.146461,44.098955,1591792.574,4883519.436000001,1110,Active on survey,692,416,,TPQ-692
+TPQ-693,Pizzagallo A,Italy,Ornamental stone,10.151846,44.097896,1592225.261,4883407.782,1110,Active on survey,693,417,,TPQ-693
+TPQ-694,Tagliatella,Italy,Ornamental stone,10.153142,44.098255,1592328.4419999998,4883449.165999999,1110,Active on survey,694,418,,TPQ-694
+TPQ-695,Pizzagallo B,Italy,Ornamental stone,10.154238,44.097458,1592417.4450000003,4883361.875,1110,Active on survey,695,419,,TPQ-695
+TPQ-696,Querciola,Italy,Ornamental stone,10.149493,44.09238,1592045.5010000002,4882792.528999999,1110,Active on survey,696,420,,TPQ-696
+TPQ-697,Fossa Ficola A,Italy,Ornamental stone,10.146946,44.089621,1591845.8909999998,4882483.177999999,1110,Active on survey,697,421,,TPQ-697
+TPQ-698,Vetticicaio Alto,Italy,Ornamental stone,10.147651,44.088458,1591904.0899999999,4882354.778999999,1110,Active on survey,698,422,,TPQ-698
+TPQ-699,Fossa Ficola B,Italy,Ornamental stone,10.145061,44.087262,1591698.6009999998,4882219.140000001,1110,Active on survey,699,423,,TPQ-699
+TPQ-700,Fossa Cava,Italy,Ornamental stone,10.145925,44.086332,1591769.205,4882116.808,1110,Active on survey,700,424,,TPQ-700
+TPQ-701,Fosso Cardellino A,Italy,Ornamental stone,10.138472,44.08717,1591171.2580000004,4882201.583000001,1110,Active on survey,701,425,,TPQ-701
+TPQ-702,Venedretta C,Italy,Ornamental stone,10.15185,44.080483,1592252.63,4881473.67,1110,Active on survey,702,426,,TPQ-702
+TPQ-703,Novella B,Italy,Ornamental stone,10.135229,44.081322,1590920.6059999997,4881548.374,1110,Active on survey,703,427,,TPQ-703
+TPQ-704,Cancelli di Gioia,Italy,Ornamental stone,10.151889,44.079356,1592257.5159999998,4881348.59,1110,Active on survey,704,428,,TPQ-704
+TPQ-705,Venedretta A,Italy,Ornamental stone,10.157968,44.080243,1592742.9239999996,4881453.882999999,1110,Active on survey,705,429,,TPQ-705
+TPQ-706,Cima di Gioia,Italy,Ornamental stone,10.156592,44.079149,1592634.38,4881330.818,1110,Active on survey,706,430,,TPQ-706
+TPQ-707,Rondone,Italy,Ornamental stone,10.299002,43.993381,1604187.2860000003,4871974.437000001,1160,Active underground on survey,707,40,,TPQ-707
+TPQ-708,Piastraio,Italy,Ornamental stone,10.299723,43.994585,1604242.915,4872109.0600000005,1170,Inactive underground on survey,708,39,,TPQ-708
+TPQ-709,Al Tigrato di Tovani,Italy,Ornamental stone,10.301978,43.994319,1604424.267,4872082.357999999,1120,Inactive on survey,709,51,,TPQ-709
+TPQ-710,Toscana · quarry 739,Italy,Ornamental stone,10.302614,43.994201,1604475.4460000005,4872070.119999999,1120,Inactive on survey,710,739,,TPQ-710
+TPQ-711,Pidocchio,Italy,Ornamental stone,10.299173,43.996114,1604196.187,4872278.174000001,1120,Inactive on survey,711,44,,TPQ-711
+TPQ-712,Del Timo,Italy,Ornamental stone,10.300131,43.996133,1604272.955,4872281.511,1120,Inactive on survey,712,50,,TPQ-712
+TPQ-713,Toscana · quarry 740,Italy,Ornamental stone,10.299716,43.995557,1604240.6900000004,4872216.981000001,1150,Trial excavation,713,740,Trial only · no confirmed extraction,
+TPQ-714,Fontanaccia,Italy,Ornamental stone,10.300583,43.997203,1604307.3059999999,4872400.975,1120,Inactive on survey,714,48,,TPQ-714
+TPQ-715,Toscana · quarry 741,Italy,Ornamental stone,10.301577,43.998231,1604385.187,4872516.4059999995,1120,Inactive on survey,715,741,,TPQ-715
+TPQ-716,Tasceto,Italy,Ornamental stone,10.314883,43.978059,1605487.7680000002,4870292.742000001,1120,Inactive on survey,716,52,,TPQ-716
+TPQ-717,Toscana · quarry 742,Italy,Ornamental stone,10.315299,43.979538,1605518.505,4870457.602,1150,Trial excavation,717,742,Trial only · no confirmed extraction,
+TPQ-718,Toscana · quarry 743,Italy,Ornamental stone,10.308618,43.979016,1604983.5829999996,4870391.063999999,1150,Trial excavation,718,743,Trial only · no confirmed extraction,
+TPQ-719,Peghini (Canal d'Arpa),Italy,Ornamental stone,10.112385,44.130918,1589017.0710000005,4887032.226,1120,Inactive on survey,719,243,,TPQ-719
+TPQ-720,Toscana · quarry 744,Italy,Ornamental stone,10.110344,44.132356,1588851.704,4887189.793,1120,Inactive on survey,720,744,,TPQ-720
+TPQ-721,Toscana · quarry 745,Italy,Ornamental stone,10.107512,44.135978,1588619.7019999996,4887588.972999999,1150,Trial excavation,721,745,Trial only · no confirmed extraction,
+TPQ-722,Toscana · quarry 747,Italy,Ornamental stone,10.120323,44.128739,1589655.4500000002,4886798.858999999,1150,Trial excavation,722,747,Trial only · no confirmed extraction,
+TPQ-723,M. Grande,Italy,Ornamental stone,10.163134,44.160832,1593030.0010000002,4890411.056,1120,Inactive on survey,723,241,,TPQ-723
+TPQ-724,Toscana · quarry 748,Italy,Ornamental stone,10.162243,44.160496,1592959.3140000002,4890372.732000001,1120,Inactive on survey,724,748,,TPQ-724
+TPQ-725,Alta Francè,Italy,Ornamental stone,10.138367,44.064838,1591197.13,4879720.945,1120,Inactive on survey,725,392,,TPQ-725
+TPQ-726,Coccio,Italy,Ornamental stone,10.145908,44.067846,1591796.3940000003,4880063.431,1120,Inactive on survey,726,390,,TPQ-726
+TPQ-727,Castellaro,Italy,Ornamental stone,10.145982,44.068635,1591801.1469999999,4880151.152000001,1120,Inactive on survey,727,391,,TPQ-727
+TPQ-728,Capriolo,Italy,Ornamental stone,10.150088,44.07127,1592125.8770000003,4880448.402000001,1120,Inactive on survey,728,318,,TPQ-728
+TPQ-729,Biancospino,Italy,Ornamental stone,10.150968,44.069528,1592199.0669999998,4880255.937000001,1120,Inactive on survey,729,317,,TPQ-729
+TPQ-730,Calacatta,Italy,Ornamental stone,10.152827,44.068511,1592349.4859999996,4880145.040999999,1120,Inactive on survey,730,313,,TPQ-730
+TPQ-731,Rocchetta-Saineto,Italy,Ornamental stone,10.154155,44.072232,1592450.0310000004,4880559.851,1110,Active on survey,731,312,,TPQ-731
+TPQ-732,Caldia,Italy,Ornamental stone,10.152775,44.071736,1592340.3540000003,4880503.164000001,1110,Active on survey,732,314,,TPQ-732
+TPQ-733,Lavagnina,Italy,Ornamental stone,10.152312,44.075612,1592297.222,4880933.244999999,1110,Active on survey,733,308,,TPQ-733
+TPQ-734,Vittoria,Italy,Ornamental stone,10.157842,44.077983,1592736.3329999996,4881202.799000001,1110,Active on survey,734,309,,TPQ-734
+TPQ-735,Piastrone Gioia (Sbasso),Italy,Ornamental stone,10.156591,44.078441,1592635.4400000004,4881252.194,1110,Active on survey,735,311,,TPQ-735
+TPQ-736,Fichetto,Italy,Ornamental stone,10.152335,44.076937,1592297.0259999996,4881080.366,1110,Active on survey,736,315,,TPQ-736
+TPQ-737,Piglionico,Italy,Ornamental stone,10.342283,44.05009,1607555.193,4878328.757999999,1120,Inactive on survey,737,382,,TPQ-737
+TPQ-738,Piastrone,Italy,Ornamental stone,10.340677,44.048559,1607429.3269999996,4878156.632999999,1120,Inactive on survey,738,378,,TPQ-738
+TPQ-739,Pianacetta,Italy,Ornamental stone,10.337917,44.047453,1607210.2479999997,4878030.135,1120,Inactive on survey,739,380,,TPQ-739
+TPQ-740,Schiappetta,Italy,Ornamental stone,10.338789,44.046527,1607281.7460000003,4877928.479,1120,Inactive on survey,740,383,,TPQ-740
+TPQ-741,Coronessa,Italy,Ornamental stone,10.345589,44.049691,1607820.7369999997,4878288.721999999,1120,Inactive on survey,741,389,,TPQ-741
+TPQ-742,Borelle,Italy,Ornamental stone,10.346857,44.048587,1607924.318,4878167.723999999,1150,Trial excavation,742,379,Trial only · no confirmed extraction,
+TPQ-743,Toscana · quarry 749,Italy,Ornamental stone,10.34666,44.047491,1607910.568,4878045.8100000005,1150,Trial excavation,743,749,Trial only · no confirmed extraction,
+TPQ-744,Teverone,Italy,Ornamental stone,10.316729,44.051111,1605506.2719999999,4878409.147,1150,Trial excavation,744,385,Trial only · no confirmed extraction,
+TPQ-745,Cava A (ex 1-2),Italy,Ornamental stone,10.192236,44.13563,1595397.5980000002,4887645.032,1120,Inactive on survey,745,200,,TPQ-745
+TPQ-746,Toscana · quarry 752,Italy,Ornamental stone,10.192589,44.134989,1595426.8370000003,4887574.274,1120,Inactive on survey,746,752,,TPQ-746
+TPQ-747,Cava 3,Italy,Ornamental stone,10.192724,44.134356,1595438.6380000003,4887504.159,1120,Inactive on survey,747,204,,TPQ-747
+TPQ-748,Cava B (ex 4-5),Italy,Ornamental stone,10.193053,44.133488,1595466.4019999998,4887408.073000001,1110,Active on survey,748,199,,TPQ-748
+TPQ-749,Cava H (ex 18),Italy,Ornamental stone,10.188969,44.133308,1595139.9249999998,4887383.375,1110,Active on survey,749,201,,TPQ-749
+TPQ-750,Cava 19,Italy,Ornamental stone,10.19007,44.132724,1595228.9979999997,4887319.809,1120,Inactive on survey,750,218,,TPQ-750
+TPQ-751,Cava 17,Italy,Ornamental stone,10.190031,44.131141,1595228.42,4887143.918,1120,Inactive on survey,751,203,,TPQ-751
+TPQ-752,Cava 33,Italy,Ornamental stone,10.19045,44.130731,1595262.545,4887098.802999999,1120,Inactive on survey,752,229,,TPQ-752
+TPQ-753,Cava 9,Italy,Ornamental stone,10.193972,44.131395,1595543.2419999996,4887176.6559999995,1120,Inactive on survey,753,208,,TPQ-753
+TPQ-754,Cava 8,Italy,Ornamental stone,10.193394,44.132166,1595495.813,4887261.68,1120,Inactive on survey,754,207,,TPQ-754
+TPQ-755,Cava 6,Italy,Ornamental stone,10.193186,44.13294,1595477.8830000004,4887347.399,1120,Inactive on survey,755,205,,TPQ-755
+TPQ-756,Cava 7,Italy,Ornamental stone,10.193034,44.132593,1595466.3150000004,4887308.646,1120,Inactive on survey,756,206,,TPQ-756
+TPQ-757,Cava 10,Italy,Ornamental stone,10.193788,44.130188,1595530.517,4887042.351,1120,Inactive on survey,757,209,,TPQ-757
+TPQ-758,Cava 11,Italy,Ornamental stone,10.193296,44.127983,1595494.6560000004,4886796.879000001,1120,Inactive on survey,758,210,,TPQ-758
+TPQ-759,Cava 12,Italy,Ornamental stone,10.194678,44.128423,1595604.5520000001,4886847.431,1120,Inactive on survey,759,211,,TPQ-759
+TPQ-760,Cava 13,Italy,Ornamental stone,10.194983,44.128097,1595629.4230000004,4886811.571,1120,Inactive on survey,760,212,,TPQ-760
+TPQ-761,Cava 13 bis,Italy,Ornamental stone,10.195141,44.127716,1595642.7259999998,4886769.347999999,1120,Inactive on survey,761,213,,TPQ-761
+TPQ-762,Cava 14,Italy,Ornamental stone,10.196047,44.127842,1595715.0259999996,4886784.386,1120,Inactive on survey,762,214,,TPQ-762
+TPQ-763,Cava 28,Italy,Ornamental stone,10.194303,44.126887,1595577.0199999996,4886676.283,1120,Inactive on survey,763,225,,TPQ-763
+TPQ-764,Cava 16 bis,Italy,Ornamental stone,10.196202,44.125345,1595731.4519999996,4886507.276000001,1120,Inactive on survey,764,217,,TPQ-764
+TPQ-765,Cava 24,Italy,Ornamental stone,10.196625,44.124808,1595766.1560000004,4886448.163000001,1120,Inactive on survey,765,220,,TPQ-765
+TPQ-766,Cava F (ex 16),Italy,Ornamental stone,10.197431,44.125313,1595829.7800000003,4886505.193,1110,Active on survey,766,202,,TPQ-766
+TPQ-767,Cava 23,Italy,Ornamental stone,10.19816,44.12415,1595889.9910000004,4886376.846999999,1120,Inactive on survey,767,219,,TPQ-767
+TPQ-768,Cava 32,Italy,Ornamental stone,10.197548,44.123912,1595841.4060000004,4886349.6620000005,1120,Inactive on survey,768,228,,TPQ-768
+TPQ-769,Cava 15,Italy,Ornamental stone,10.197068,44.12594,1595799.761,4886574.369999999,1120,Inactive on survey,769,215,,TPQ-769
+TPQ-770,Cave del Cantonaccio,Italy,Ornamental stone,10.181091,44.145654,1594490.0839999998,4888745.545,1110,Active on survey,770,235,,TPQ-770
+TPQ-771,Cave di Capradosso,Italy,Ornamental stone,10.179794,44.148333,1594382.08,4889041.673,1120,Inactive on survey,771,234,,TPQ-771
+TPQ-772,Cava del Giogo di Vinca,Italy,Ornamental stone,10.187243,44.13262,1595002.9859999996,4887304.897,1120,Inactive on survey,772,230,,TPQ-772
+TPQ-773,Puntello Bore,Italy,Ornamental stone,10.198756,44.098714,1595978.8420000002,4883552.236,1110,Active on survey,773,270,,TPQ-773
+TPQ-774,Borre Cerignano,Italy,Ornamental stone,10.202716,44.098455,1596296.2319999998,4883528.086999999,1110,Active on survey,774,269,,TPQ-774
+TPQ-775,Cave di Sordola,Italy,Ornamental stone,10.193202,44.096206,1595538.2920000004,4883267.276000001,1120,Inactive on survey,775,289,,TPQ-775
+TPQ-776,Cave dei Cornialetti,Italy,Ornamental stone,10.196504,44.091854,1595809.6830000002,4882787.627,1120,Inactive on survey,776,288,,TPQ-776
+TPQ-777,Bitticini (Colle dei Botticini),Italy,Ornamental stone,10.185098,44.094408,1594892.4730000002,4883058.097999999,1120,Inactive on survey,777,284,,TPQ-777
+TPQ-778,Mandriola (Fontana Guerra),Italy,Ornamental stone,10.204143,44.095061,1596415.9500000002,4883152.811000001,1120,Inactive on survey,778,275,,TPQ-778
+TPQ-779,Cima della Croce,Italy,Ornamental stone,10.199238,44.095654,1596022.3399999999,4883212.903999999,1120,Inactive on survey,779,274,,TPQ-779
+TPQ-780,Toscana · quarry 581,Italy,Ornamental stone,10.200723,44.09577,1596141.0269999998,4883227.521,1120,Inactive on survey,780,581,,TPQ-780
+TPQ-781,Cave di Celia Caldia,Italy,Ornamental stone,10.186921,44.092849,1595040.9189999998,4882887.063999999,1120,Inactive on survey,781,286,,TPQ-781
+TPQ-782,Al Bigione,Italy,Ornamental stone,10.186051,44.091578,1594973.3439999996,4882744.927999999,1120,Inactive on survey,782,285,,TPQ-782
+TPQ-783,Toscana · quarry 582,Italy,Ornamental stone,10.184969,44.093912,1594882.9910000004,4883002.927999999,1120,Inactive on survey,783,582,,TPQ-783
+TPQ-784,Toscana · quarry 583,Italy,Ornamental stone,10.184835,44.091917,1594875.398,4882781.145,1120,Inactive on survey,784,583,,TPQ-784
+TPQ-785,Monte Tallino,Italy,Ornamental stone,10.188123,44.091288,1595139.625,4882715.089,1120,Inactive on survey,785,290,,TPQ-785
+TPQ-786,Toscana · quarry 584,Italy,Ornamental stone,10.195527,44.095385,1595725.7819999997,4883178.699999999,1120,Inactive on survey,786,584,,TPQ-786
+TPQ-787,Toscana · quarry 585,Italy,Ornamental stone,10.208207,44.091662,1596746.7910000002,4882780.02,1120,Inactive on survey,787,585,,TPQ-787
+TPQ-788,Toscana · quarry 586,Italy,Ornamental stone,10.208183,44.092865,1596742.9179999996,4882913.652000001,1120,Inactive on survey,788,586,,TPQ-788
+TPQ-789,Cave della Vettolina,Italy,Ornamental stone,10.210301,44.098854,1596902.745,4883581.278999999,1120,Inactive on survey,789,323,,TPQ-789
+TPQ-790,Toscana · quarry 588,Italy,Ornamental stone,10.209889,44.096294,1596873.8930000002,4883296.477,1120,Inactive on survey,790,588,,TPQ-790
+TPQ-791,Cave del Collettino (Vandelli),Italy,Ornamental stone,10.219023,44.096917,1597604.0080000004,4883376.427999999,1120,Inactive on survey,791,324,,TPQ-791
+TPQ-792,Cave del Pizzone,Italy,Ornamental stone,10.213629,44.088863,1597185.4139999999,4882475.557,1120,Inactive on survey,792,319,,TPQ-792
+TPQ-793,Cave dei Piastriccioni,Italy,Ornamental stone,10.214877,44.09164,1597280.7800000003,4882785.437999999,1120,Inactive on survey,793,322,,TPQ-793
+TPQ-794,Toscana · quarry 589,Italy,Ornamental stone,10.213645,44.091516,1597182.3679999998,4882770.207,1120,Inactive on survey,794,589,,TPQ-794
+TPQ-795,Cave dei Campaniletti,Italy,Ornamental stone,10.220899,44.092677,1597761.153,4882907.75,1120,Inactive on survey,795,320,,TPQ-795
+TPQ-796,Toscana · quarry 590,Italy,Ornamental stone,10.219372,44.093152,1597638.1380000003,4882958.7129999995,1150,Trial excavation,796,590,Trial only · no confirmed extraction,
+TPQ-797,Toscana · quarry 591,Italy,Ornamental stone,10.222242,44.092338,1597869.2309999997,4882871.723999999,1150,Trial excavation,797,591,Trial only · no confirmed extraction,
+TPQ-798,Toscana · quarry 592,Italy,Ornamental stone,10.222753,44.092127,1597910.529,4882848.8780000005,1150,Trial excavation,798,592,Trial only · no confirmed extraction,
+TPQ-799,Toscana · quarry 593,Italy,Ornamental stone,10.224116,44.093268,1598017.727,4882977.164999999,1150,Trial excavation,799,593,Trial only · no confirmed extraction,
+TPQ-800,Cave dei Vernacchi,Italy,Ornamental stone,10.223043,44.089966,1597937.2400000002,4882609.175000001,1120,Inactive on survey,800,321,,TPQ-800
+TPQ-801,Toscana · quarry 594,Italy,Ornamental stone,10.222839,44.087846,1597924.4119999995,4882373.513,1150,Trial excavation,801,594,Trial only · no confirmed extraction,
+TPQ-802,Toscana · quarry 595,Italy,Ornamental stone,10.218701,44.087993,1597592.886,4882384.936000001,1120,Inactive on survey,802,595,,TPQ-802
+TPQ-803,Poggio Brunazzo,Italy,Ornamental stone,10.214368,44.082551,1597254.9340000004,4881775.283,1120,Inactive on survey,803,331,,TPQ-803
+TPQ-804,Toscana · quarry 596,Italy,Ornamental stone,10.214021,44.082809,1597226.716,4881803.501,1120,Inactive on survey,804,596,,TPQ-804
+TPQ-805,Toscana · quarry 597,Italy,Ornamental stone,10.216619,44.084092,1597432.631,4881949.091,1150,Trial excavation,805,597,Trial only · no confirmed extraction,
+TPQ-806,Toscana · quarry 598,Italy,Ornamental stone,10.213929,44.085305,1597215.2759999996,4882080.723999999,1120,Inactive on survey,806,598,,TPQ-806
+TPQ-807,Gobbie (Pelato),Italy,Ornamental stone,10.230956,44.062662,1598616.0599999996,4879585.875,1120,Inactive on survey,807,348,,TPQ-807
+TPQ-808,Gioia Cancelli,Italy,Ornamental stone,10.150321,44.078524,1592133.3049999997,4881254.427999999,1110,Active on survey,808,431,,TPQ-808
+TPQ-809,Gioia Pianello,Italy,Ornamental stone,10.151466,44.078221,1592225.42,4881222.017000001,1110,Active on survey,809,432,,TPQ-809
+TPQ-810,Gioia Piastrone,Italy,Ornamental stone,10.153339,44.078141,1592375.5329999998,4881215.194,1110,Active on survey,810,433,,TPQ-810
+TPQ-811,La Piana A,Italy,Ornamental stone,10.13769,44.077908,1591122.863,4881171.981000001,1110,Active on survey,811,434,,TPQ-811
+TPQ-812,Artana B,Italy,Ornamental stone,10.143286,44.078112,1591570.608,4881200.751,1110,Active on survey,812,435,,TPQ-812
+TPQ-813,Piastrone I,Italy,Ornamental stone,10.153254,44.07747,1592369.7170000002,4881140.648,1110,Active on survey,813,436,,TPQ-813
+TPQ-814,Fiordichiara A,Italy,Ornamental stone,10.136261,44.096901,1590979.3449999997,4883279.999,1110,Active on survey,814,437,,TPQ-814
+TPQ-815,Ciresuola B,Italy,Ornamental stone,10.144596,44.0954,1591648.7989999996,4883122.523,1110,Active on survey,815,438,,TPQ-815
+TPQ-816,Fiordichiara B,Italy,Ornamental stone,10.133293,44.095828,1590743.4139999999,4883157.487,1160,Active underground on survey,816,439,,TPQ-816
+TPQ-817,Tagliata Orsini,Italy,Ornamental stone,10.136573,44.094585,1591007.8530000001,4883023.09,1160,Active underground on survey,817,440,,TPQ-817
+TPQ-818,Tagliata Alta,Italy,Ornamental stone,10.137579,44.095696,1591086.6780000003,4883147.52,1110,Active on survey,818,441,,TPQ-818
+TPQ-819,Carbonera B,Italy,Ornamental stone,10.140975,44.094556,1591360.2810000004,4883024.7190000005,1110,Active on survey,819,442,,TPQ-819
+TPQ-820,Canalgrande alto,Italy,Ornamental stone,10.148234,44.095519,1591939.8609999996,4883139.732999999,1110,Active on survey,820,443,,TPQ-820
+TPQ-821,Strinato B,Italy,Ornamental stone,10.137547,44.093639,1591087.2319999998,4882919.007999999,1110,Active on survey,821,444,,TPQ-821
+TPQ-822,Cava del Mischio (Pizzaccio),Italy,Ornamental stone,10.168586,44.15122,1593481.1040000003,4889349.583000001,1120,Inactive on survey,822,239,,TPQ-822
+TPQ-823,Toscana · quarry 692,Italy,Ornamental stone,10.168974,44.151846,1593511.1579999998,4889419.523,1120,Inactive on survey,823,692,,TPQ-823
+TPQ-824,Toscana · quarry 693,Italy,Ornamental stone,10.168733,44.148814,1593496.7130000005,4889082.4629999995,1120,Inactive on survey,824,693,,TPQ-824
+TPQ-825,Toscana · quarry 694,Italy,Ornamental stone,10.170441,44.147172,1593635.9100000001,4888902.016000001,1120,Inactive on survey,825,694,,TPQ-825
+TPQ-826,Cattani,Italy,Ornamental stone,10.171136,44.15489,1593679.2460000003,4889760.073000001,1110,Active on survey,826,236,,TPQ-826
+TPQ-827,Lisciata,Italy,Ornamental stone,10.168296,44.154392,1593452.9349999996,4889701.569,1120,Inactive on survey,827,237,,TPQ-827
+TPQ-828,Valtredi,Italy,Ornamental stone,10.168083,44.15733,1593431.267,4890027.673,1120,Inactive on survey,828,238,,TPQ-828
+TPQ-829,Cave di Nolia,Italy,Ornamental stone,10.169393,44.158866,1593533.5880000005,4890199.694,1120,Inactive on survey,829,242,,TPQ-829
+TPQ-830,Colorati,Italy,Ornamental stone,10.177207,44.155882,1594163.1670000004,4889877.164000001,1120,Inactive on survey,830,231,,TPQ-830
+TPQ-831,Poggio di Sante,Italy,Ornamental stone,10.177792,44.152887,1594214.6890000002,4889545.197000001,1120,Inactive on survey,831,232,,TPQ-831
+TPQ-832,Toscana · quarry 695,Italy,Ornamental stone,10.177393,44.151742,1594184.5939999996,4889417.596999999,1150,Trial excavation,832,695,Trial only · no confirmed extraction,
+TPQ-833,Toscana · quarry 696,Italy,Ornamental stone,10.177482,44.152467,1594190.613,4889498.25,1150,Trial excavation,833,696,Trial only · no confirmed extraction,
+TPQ-834,Col Pelato,Italy,Ornamental stone,10.176042,44.150446,1594078.6610000003,4889272.059,1110,Active on survey,834,233,,TPQ-834
+TPQ-835,Toscana · quarry 697,Italy,Ornamental stone,10.177461,44.14911,1594194.2240000004,4889125.318,1150,Trial excavation,835,697,Trial only · no confirmed extraction,
+TPQ-836,Toscana · quarry 698,Italy,Ornamental stone,10.145774,44.148882,1591660.449,4889064.232999999,1150,Trial excavation,836,698,Trial only · no confirmed extraction,
+TPQ-837,Toscana · quarry 699,Italy,Ornamental stone,10.144677,44.149211,1591572.1720000003,4889099.544,1150,Trial excavation,837,699,Trial only · no confirmed extraction,
+TPQ-838,Toscana · quarry 706,Italy,Ornamental stone,10.141304,44.130459,1591331.3389999997,4887012.960000001,1150,Trial excavation,838,706,Trial only · no confirmed extraction,
+TPQ-839,Cave Castelbaito-Farnesina,Italy,Ornamental stone,10.140136,44.122594,1591249.954,4886137.992000001,1110,Active on survey,839,251,,TPQ-839
+TPQ-840,Fratteta,Italy,Ornamental stone,10.143182,44.121413,1591495.5259999996,4886010.231000001,1110,Active on survey,840,252,,TPQ-840
+TPQ-841,Toscana · quarry 700,Italy,Ornamental stone,10.142769,44.120407,1591464.0269999998,4885898.079,1120,Inactive on survey,841,700,,TPQ-841
+TPQ-842,Toscana · quarry 701,Italy,Ornamental stone,10.146087,44.12162,1591727.6550000003,4886036.514,1120,Inactive on survey,842,701,,TPQ-842
+TPQ-843,Valcontrada,Italy,Ornamental stone,10.147772,44.120267,1591864.5250000004,4885888.086999999,1110,Active on survey,843,250,,TPQ-843
+TPQ-844,Bardiglio,Italy,Ornamental stone,10.14917,44.1209,1591975.432,4885959.967,1120,Inactive on survey,844,256,,TPQ-844
+TPQ-845,Vittoria,Italy,Ornamental stone,10.149151,44.117793,1591978.7529999996,4885614.839,1110,Active on survey,845,249,,TPQ-845
+TPQ-846,Crespina II,Italy,Ornamental stone,10.146473,44.114779,1591769.1050000004,4885277.047,1110,Active on survey,846,253,,TPQ-846
+TPQ-847,Crespina I-III,Italy,Ornamental stone,10.147834,44.113582,1591879.8530000001,4885145.5940000005,1110,Active on survey,847,254,,TPQ-847
+TPQ-848,Tana,Italy,Ornamental stone,10.144077,44.114007,1591578.5930000003,4885188.652000001,1120,Inactive on survey,848,255,,TPQ-848
+TPQ-849,Toscana · quarry 702,Italy,Ornamental stone,10.145218,44.11295,1591671.517,4885072.549000001,1120,Inactive on survey,849,702,,TPQ-849
+TPQ-850,Toscana · quarry 703,Italy,Ornamental stone,10.143488,44.115053,1591529.7929999996,4885304.145,1150,Trial excavation,850,703,Trial only · no confirmed extraction,
+TPQ-851,Toscana · quarry 704,Italy,Ornamental stone,10.142589,44.123488,1591444.886,4886240.073000001,1120,Inactive on survey,851,704,,TPQ-851
+TPQ-852,Cave di Val de Rosso,Italy,Ornamental stone,10.139228,44.142167,1591147.21,4888311.0309999995,1120,Inactive on survey,852,248,,TPQ-852
+TPQ-853,Toscana · quarry 705,Italy,Ornamental stone,10.140131,44.143227,1591217.8320000004,4888429.804,1120,Inactive on survey,853,705,,TPQ-853
+TPQ-854,Valbona A,Italy,Ornamental stone,10.127096,44.094121,1590249.9060000004,4882961.074999999,1160,Active underground on survey,854,445,,TPQ-854
+TPQ-855,Canalgrande B,Italy,Ornamental stone,10.142088,44.091937,1591453.3839999996,4882735.056,1110,Active on survey,855,446,,TPQ-855
+TPQ-856,Pirinea,Italy,Ornamental stone,10.155036,44.100382,1592476.778,4883687.482999999,1110,Active on survey,856,470,,TPQ-856
+TPQ-857,Trugiano,Italy,Ornamental stone,10.149116,44.084711,1592027.239,4881940.282,1110,Active on survey,857,471,,TPQ-857
+TPQ-858,Cava Troncone,Italy,Ornamental stone,10.144882,44.13651,1591608.1789999995,4887688.970000001,1120,Inactive on survey,858,245,,TPQ-858
+TPQ-859,Cava Balzone,Italy,Ornamental stone,10.142612,44.130467,1591435.909,4887015.209000001,1120,Inactive on survey,859,244,,TPQ-859
+TPQ-860,Toscana · quarry 707,Italy,Ornamental stone,10.140226,44.116667,1591266.273,4885479.824999999,1150,Trial excavation,860,707,Trial only · no confirmed extraction,
+TPQ-861,Canalgrande A,Italy,Ornamental stone,10.148233,44.092268,1591944.7920000004,4882778.630999999,1110,Active on survey,861,447,,TPQ-861
+TPQ-862,Scaloni B,Italy,Ornamental stone,10.134832,44.091237,1590873.6270000003,4882649.231000001,1110,Active on survey,862,448,,TPQ-862
+TPQ-863,Bocca Canalgrande,Italy,Ornamental stone,10.136373,44.090316,1590998.352,4882548.657,1110,Active on survey,863,449,,TPQ-863
+TPQ-864,Vara Alta,Italy,Ornamental stone,10.131468,44.085944,1590612.3890000004,4882057.611,1110,Active on survey,864,450,,TPQ-864
+TPQ-865,Fossalunga,Italy,Ornamental stone,10.139816,44.097715,1591262.6600000001,4883374.3149999995,1110,Active on survey,865,451,,TPQ-865
+TPQ-866,Ciresuola A,Italy,Ornamental stone,10.143303,44.096114,1591544.245,4883200.323000001,1110,Active on survey,866,452,,TPQ-866
+TPQ-867,Galleria Ravaccione,Italy,Ornamental stone,10.132748,44.095361,1590700.4630000005,4883105.0370000005,1160,Active underground on survey,867,453,,TPQ-867
+TPQ-868,Fantiscritti A,Italy,Ornamental stone,10.133513,44.094906,1590762.4440000001,4883055.332,1110,Active on survey,868,454,,TPQ-868
+TPQ-869,Verdichiara,Italy,Ornamental stone,10.133671,44.094324,1590775.9289999995,4882990.824999999,1160,Active underground on survey,869,455,,TPQ-869
+TPQ-870,Fanticritti B,Italy,Ornamental stone,10.134422,44.092619,1590838.6519999998,4882802.264,1110,Active on survey,870,456,,TPQ-870
+TPQ-871,Valbona B,Italy,Ornamental stone,10.127356,44.09225,1590273.5609999998,4882753.563999999,1110,Active on survey,871,457,,TPQ-871
+TPQ-872,Vara Bassa,Italy,Ornamental stone,10.128659,44.086287,1590386.9409999996,4882092.624,1110,Active on survey,872,458,,TPQ-872
+TPQ-873,Calocara A,Italy,Ornamental stone,10.118992,44.090539,1589606.596,4882554.352,1110,Active on survey,873,459,,TPQ-873
+TPQ-874,Calocara B,Italy,Ornamental stone,10.119693,44.090229,1589663.1840000004,4882520.7530000005,1160,Active underground on survey,874,460,,TPQ-874
+TPQ-875,Calocara C,Italy,Ornamental stone,10.120966,44.09097,1589763.9809999997,4882604.456,1110,Active on survey,875,461,,TPQ-875
+TPQ-876,Carpevola B,Italy,Ornamental stone,10.122617,44.091415,1589895.4519999996,4882655.642000001,1110,Active on survey,876,462,,TPQ-876
+TPQ-877,Finocchioso,Italy,Ornamental stone,10.122506,44.088881,1589890.4000000004,4882374.011,1110,Active on survey,877,463,,TPQ-877
+TPQ-878,Fosso Cardellino C,Italy,Ornamental stone,10.13846,44.084495,1591174.392,4881904.437000001,1120,Inactive on survey,878,472,,TPQ-878
+TPQ-879,Olmo,Italy,Ornamental stone,10.146536,44.083803,1591822.0130000003,4881836.517999999,1110,Active on survey,879,473,,TPQ-879
+TPQ-880,Scalocchiella,Italy,Ornamental stone,10.150936,44.08202,1592177.0880000005,4881643.351,1120,Inactive on survey,880,474,,TPQ-880
+TPQ-881,La Piana,Italy,Ornamental stone,10.140378,44.077637,1591338.477,4881144.823000001,1110,Active on survey,881,475,,TPQ-881
+TPQ-882,Calagio,Italy,Ornamental stone,10.146063,44.081352,1591787.9910000004,4881563.725,1110,Active on survey,882,476,,TPQ-882
+TPQ-883,La Piana B,Italy,Ornamental stone,10.136145,44.07857,1590998.1490000002,4881243.74,1120,Inactive on survey,883,477,,TPQ-883
+TPQ-884,Belgia Bassa,Italy,Ornamental stone,10.132725,44.081115,1590720.4349999996,4881522.641000001,1120,Inactive on survey,884,478,,TPQ-884
+TPQ-885,Grilletto,Italy,Ornamental stone,10.131483,44.082263,1590619.239,4881648.869000001,1120,Inactive on survey,885,479,,TPQ-885
+TPQ-886,Ponti di Vara B,Italy,Ornamental stone,10.127084,44.085423,1590262.1969999997,4881995.015000001,1120,Inactive on survey,886,480,,TPQ-886
+TPQ-887,Belgia A,Italy,Ornamental stone,10.135907,44.086212,1590967.4009999996,4882092.333000001,1120,Inactive on survey,887,481,,TPQ-887
+TPQ-888,Canal Piccinino A,Italy,Ornamental stone,10.128941,44.091557,1590401.5269999998,4882678.346999999,1120,Inactive on survey,888,482,,TPQ-888
+TPQ-889,Ortonovo,Italy,Ornamental stone,10.135652,44.096649,1590930.9800000004,4883251.305,1120,Inactive on survey,889,483,,TPQ-889
+TPQ-890,Ciresuola B,Italy,Ornamental stone,10.145817,44.095081,1591747.0480000004,4883088.4120000005,1120,Inactive on survey,890,484,,TPQ-890
+TPQ-891,Carpenetella,Italy,Ornamental stone,10.155332,44.093328,1592511.4119999995,4882904.363,1120,Inactive on survey,891,485,,TPQ-891
+TPQ-892,Vallini A,Italy,Ornamental stone,10.150834,44.106281,1592131.2989999996,4884338.056,1120,Inactive on survey,892,486,,TPQ-892
+TPQ-893,Piastrone II,Italy,Ornamental stone,10.153533,44.077478,1592392.063,4881141.789000001,1120,Inactive on survey,893,487,,TPQ-893
+TPQ-894,Canal d'Abbia,Italy,Ornamental stone,10.107457,44.118894,1588640.8490000004,4885691.413000001,1120,Inactive on survey,894,488,,TPQ-894
+TPQ-895,Pratazzolo A,Italy,Ornamental stone,10.112569,44.114996,1589055.7079999996,4885263.916999999,1120,Inactive on survey,895,489,,TPQ-895
+TPQ-896,Piastriccioni A,Italy,Ornamental stone,10.114881,44.114186,1589241.9340000004,4885176.442,1120,Inactive on survey,896,490,,TPQ-896
+TPQ-897,Boccanaglia B,Italy,Ornamental stone,10.098746,44.110268,1587956.563,4884723.967,1120,Inactive on survey,897,491,,TPQ-897
+TPQ-898,Buccetta,Italy,Ornamental stone,10.098072,44.109169,1587904.2920000004,4884601.129000001,1120,Inactive on survey,898,492,,TPQ-898
+TPQ-899,Pratazzolo B,Italy,Ornamental stone,10.101406,44.107269,1588173.9170000004,4884393.648,1120,Inactive on survey,899,493,,TPQ-899
+TPQ-900,Faggeta,Italy,Ornamental stone,10.104931,44.104016,1588460.8839999996,4884036.096999999,1120,Inactive on survey,900,494,,TPQ-900
+TPQ-901,Carbonara,Italy,Ornamental stone,10.102844,44.101352,1588297.8430000003,4883738.033,1120,Inactive on survey,901,495,,TPQ-901
+TPQ-902,Piscina A,Italy,Ornamental stone,10.104697,44.101557,1588445.7889999999,4883762.768999999,1120,Inactive on survey,902,496,,TPQ-902
+TPQ-903,Piscina B,Italy,Ornamental stone,10.106724,44.100193,1588610.0860000001,4883613.415999999,1120,Inactive on survey,903,497,,TPQ-903
+TPQ-904,Lorano,Italy,Ornamental stone,10.118044,44.107844,1589504.6100000003,4884475.460999999,1120,Inactive on survey,904,498,,TPQ-904
+TPQ-905,Poggio Dovizia,Italy,Ornamental stone,10.1226,44.100854,1589879.8210000005,4883704.017999999,1120,Inactive on survey,905,499,,TPQ-905
+TPQ-906,Ronco,Italy,Ornamental stone,10.122932,44.09932,1589908.7419999996,4883534.038000001,1120,Inactive on survey,906,500,,TPQ-906
+TPQ-907,Crestola Bassa,Italy,Ornamental stone,10.106612,44.095425,1588608.273,4883083.657,1120,Inactive on survey,907,501,,TPQ-907
+TPQ-908,Vasaro II,Italy,Ornamental stone,10.129998,44.10985,1590458.2659999998,4884711.346000001,1120,Inactive on survey,908,502,,TPQ-908
+TPQ-909,Piazzola,Italy,Ornamental stone,10.136383,44.108958,1590970.6169999996,4884619.323000001,1120,Inactive on survey,909,503,,TPQ-909
+TPQ-910,Faggiola,Italy,Ornamental stone,10.146723,44.107027,1591801.0870000003,4884416.242000001,1120,Inactive on survey,910,504,,TPQ-910
+TPQ-911,Vallini,Italy,Ornamental stone,10.149343,44.105023,1592013.886,4884196.666999999,1120,Inactive on survey,911,505,,TPQ-911
+TPQ-912,Seccagna C,Italy,Ornamental stone,10.160209,44.102774,1592887.0650000004,4883959.017000001,1120,Inactive on survey,912,506,,TPQ-912
+TPQ-913,Verzolina,Italy,Ornamental stone,10.161945,44.102008,1593027.2000000002,4883875.845000001,1120,Inactive on survey,913,507,,TPQ-913
+TPQ-914,Paleri,Italy,Ornamental stone,10.15029,44.100229,1592097.1399999997,4883665.153000001,1120,Inactive on survey,914,508,,TPQ-914
+TPQ-915,Fosso Cobiato,Italy,Ornamental stone,10.155335,44.098025,1592504.3329999996,4883426.001,1120,Inactive on survey,915,509,,TPQ-915
+TPQ-916,Pizzagallo C,Italy,Ornamental stone,10.153682,44.096049,1592375.1550000003,4883204.708000001,1120,Inactive on survey,916,510,,TPQ-916
+TPQ-917,Serrone,Italy,Ornamental stone,10.149186,44.095395,1592016.2369999997,4883127.026000001,1120,Inactive on survey,917,511,,TPQ-917
+TPQ-918,Narana,Italy,Ornamental stone,10.149656,44.095097,1592054.3679999998,4883094.487,1120,Inactive on survey,918,512,,TPQ-918
+TPQ-919,Carbonera A,Italy,Ornamental stone,10.142304,44.096503,1591463.625,4883242.427999999,1120,Inactive on survey,919,513,,TPQ-919
+TPQ-920,Nocciola A,Italy,Ornamental stone,10.133243,44.097862,1590736.2980000004,4883383.384,1170,Inactive underground on survey,920,514,,TPQ-920
+TPQ-921,Fosso del Moretto B,Italy,Ornamental stone,10.133405,44.100918,1590744.5429999996,4883722.946,1120,Inactive on survey,921,515,,TPQ-921
+TPQ-922,Galleria Fantiscritti,Italy,Ornamental stone,10.13298,44.094514,1590720.3660000004,4883011.18,1160,Active underground on survey,922,516,,TPQ-922
+TPQ-923,Cima Campanili,Italy,Ornamental stone,10.147651,44.090703,1591900.6229999997,4882604.135,1110,Active on survey,923,517,,TPQ-923
+TPQ-924,Campanili,Italy,Ornamental stone,10.147938,44.090273,1591924.2359999996,4882556.786,1110,Active on survey,924,518,,TPQ-924
+TPQ-925,Vetticicaio Basso,Italy,Ornamental stone,10.149447,44.087011,1592050.1100000003,4882196.149,1120,Inactive on survey,925,519,,TPQ-925
+TPQ-926,Scaloni A,Italy,Ornamental stone,10.131019,44.091021,1590568.6600000001,4882621.124,1120,Inactive on survey,926,520,,TPQ-926
+TPQ-927,Carpevola,Italy,Ornamental stone,10.120344,44.089036,1589717.12,4882388.946,1120,Inactive on survey,927,521,,TPQ-927
+TPQ-928,Ponti di Vara C,Italy,Ornamental stone,10.12513,44.086383,1590104.324,4882099.460999999,1120,Inactive on survey,928,522,,TPQ-928
+TPQ-929,Canal Piccinino B,Italy,Ornamental stone,10.12771,44.087277,1590309.4910000004,4882201.624,1120,Inactive on survey,929,523,,TPQ-929
+TPQ-930,La Para (Cava Scuola),Italy,Ornamental stone,10.130035,44.087976,1590494.5580000002,4882281.822000001,1120,Inactive on survey,930,524,,TPQ-930
+TPQ-931,Finestra B,Italy,Ornamental stone,10.13274,44.087706,1590711.568,4882254.741,1120,Inactive on survey,931,525,,TPQ-931
+TPQ-932,Calagio Alto,Italy,Ornamental stone,10.145487,44.079872,1591744.1679999996,4881398.767000001,1120,Inactive on survey,932,526,,TPQ-932
+TPQ-933,Zucconi,Italy,Ornamental stone,10.148051,44.080345,1591948.6579999998,4881454.107000001,1120,Inactive on survey,933,527,,TPQ-933
+TPQ-934,Artana A,Italy,Ornamental stone,10.145405,44.077975,1591740.4960000003,4881187.9059999995,1120,Inactive on survey,934,528,,TPQ-934
+TPQ-935,Fosso Cardellino B,Italy,Ornamental stone,10.138577,44.085401,1591182.3789999997,4882005.175000001,1120,Inactive on survey,935,529,,TPQ-935
+TPQ-936,Venedretta B,Italy,Ornamental stone,10.156341,44.081021,1592611.426,4881538.479,1120,Inactive on survey,936,530,,TPQ-936
+TPQ-937,Crestola B,Italy,Ornamental stone,10.106096,44.097126,1588564.38,4883272.085000001,1120,Inactive on survey,937,531,,TPQ-937
+TPQ-938,Fossa Grande,Italy,Ornamental stone,10.142944,44.106806,1591498.972,4884387.573000001,1110,Active on survey,938,532,,TPQ-938
+TPQ-939,Rutola A,Italy,Ornamental stone,10.141594,44.106891,1591390.8320000004,4884395.534,1110,Active on survey,939,533,,TPQ-939
+TPQ-940,Dei Pisani,Italy,Ornamental stone,10.162951,44.109871,1593095.421,4884750.446,1120,Inactive on survey,940,261,,TPQ-940
+TPQ-941,Del Maligio,Italy,Ornamental stone,10.16255,44.111334,1593060.9929999998,4884912.452,1120,Inactive on survey,941,262,,TPQ-941
+TPQ-942,Della Tecchiarella,Italy,Ornamental stone,10.163099,44.112993,1593102.3059999999,4885097.3780000005,1120,Inactive on survey,942,263,,TPQ-942
+TPQ-943,La Canala,Italy,Ornamental stone,10.162022,44.108879,1593022.631,4884639.195,1120,Inactive on survey,943,260,,TPQ-943
+TPQ-944,Vallin del Barbone,Italy,Ornamental stone,10.162995,44.105823,1593105.2570000002,4884300.821,1120,Inactive on survey,944,258,,TPQ-944
+TPQ-945,Sotto le Serre,Italy,Ornamental stone,10.163115,44.104414,1593117.0609999998,4884144.421,1120,Inactive on survey,945,257,,TPQ-945
+TPQ-946,Verzolina,Italy,Ornamental stone,10.162913,44.105223,1593099.676,4884234.07,1120,Inactive on survey,946,259,,TPQ-946
+TPQ-947,Mandriola,Italy,Ornamental stone,10.202815,44.097295,1596306.0760000004,4883399.370999999,1120,Inactive on survey,947,327,,TPQ-947
+TPQ-948,Al Ficale (Ficaro),Italy,Ornamental stone,10.183947,44.095687,1594798.2980000004,4883198.892999999,1120,Inactive on survey,948,336,,TPQ-948
+TPQ-949,Della Rana (Alla Breccia),Italy,Ornamental stone,10.241736,44.05214,1599497.0980000002,4878430.164999999,1120,Inactive on survey,949,360,,TPQ-949
+TPQ-950,La Piastra,Italy,Ornamental stone,10.237351,44.044238,1599159.0149999997,4877547.143999999,1120,Inactive on survey,950,364,,TPQ-950
+TPQ-951,Vasaione,Italy,Ornamental stone,10.237201,44.045212,1599145.3269999996,4877655.183,1120,Inactive on survey,951,363,,TPQ-951
+TPQ-952,Al Pianello,Italy,Ornamental stone,10.200989,44.041761,1596249.8150000004,4877228.982999999,1120,Inactive on survey,952,303,,TPQ-952
+TPQ-953,Cava 16,Italy,Ornamental stone,10.19807,44.124592,1595882.091,4886425.842,1120,Inactive on survey,953,216,,TPQ-953
+TPQ-954,Toscana · quarry 746,Italy,Ornamental stone,10.113524,44.130274,1589109.2240000004,4886961.952,1150,Trial excavation,954,746,Trial only · no confirmed extraction,
+TPQ-955,Toscana · quarry 755,Italy,Ornamental stone,10.245338,44.030269,1599822.3499999996,4876005.271,1150,Trial excavation,955,755,Trial only · no confirmed extraction,
+TPQ-956,Toscana · quarry 756,Italy,Ornamental stone,10.245167,44.030036,1599808.9699999997,4875979.147,1150,Trial excavation,956,756,Trial only · no confirmed extraction,
+TPQ-957,Blu Argentato,Italy,Ornamental stone,10.240257,44.131759,1599245.3930000002,4887271.828,1120,Inactive on survey,957,188,,TPQ-957
+TPQ-958,Toscana · quarry 757,Italy,Ornamental stone,10.241756,44.130817,1599366.8720000004,4887169.038000001,1120,Inactive on survey,958,757,,TPQ-958
+TPQ-959,Toscana · quarry 758,Italy,Ornamental stone,10.244257,44.130369,1599567.778,4887122.316,1120,Inactive on survey,959,758,,TPQ-959
+TPQ-960,Toscana · quarry 759,Italy,Ornamental stone,10.235318,44.130908,1598851.7570000002,4887171.374,1120,Inactive on survey,960,759,,TPQ-960
+TPQ-961,Toscana · quarry 760,Italy,Ornamental stone,10.225362,44.129336,1598057.858,4886984.893999999,1120,Inactive on survey,961,760,,TPQ-961
+TPQ-962,Toscana · quarry 761,Italy,Ornamental stone,10.226146,44.13368,1598113.3380000005,4887468.301999999,1120,Inactive on survey,962,761,,TPQ-962
+TPQ-963,Toscana · quarry 762,Italy,Ornamental stone,10.230656,44.13261,1598475.955,4887354.866,1120,Inactive on survey,963,762,,TPQ-963
+TPQ-964,Toscana · quarry 763,Italy,Ornamental stone,10.231671,44.132714,1598556.9919999996,4887367.578,1120,Inactive on survey,964,763,,TPQ-964
+TPQ-965,Toscana · quarry 764,Italy,Ornamental stone,10.236821,44.129132,1598974.8899999997,4886975.898,1150,Trial excavation,965,764,Trial only · no confirmed extraction,
+TPQ-966,Toscana · quarry 765,Italy,Ornamental stone,10.235983,44.120247,1598922.687,4885988.092,1120,Inactive on survey,966,765,,TPQ-966
+TPQ-967,Toscana · quarry 766,Italy,Ornamental stone,10.236928,44.118806,1599000.682,4885829.174000001,1150,Trial excavation,967,766,Trial only · no confirmed extraction,
+TPQ-968,Toscana · quarry 767,Italy,Ornamental stone,10.237439,44.119377,1599040.6220000004,4885893.187000001,1150,Trial excavation,968,767,Trial only · no confirmed extraction,
+TPQ-969,Toscana · quarry 768,Italy,Ornamental stone,10.236184,44.138291,1598908.6749999998,4887992.434,1120,Inactive on survey,969,768,,TPQ-969
+TPQ-970,Toscana · quarry 769,Italy,Ornamental stone,10.292328,44.03447,1603580.5650000004,4876529.865,1150,Trial excavation,970,769,Trial only · no confirmed extraction,
+TPQ-971,Toscana · quarry 770,Italy,Ornamental stone,10.292162,44.036883,1603563.0470000003,4876797.6280000005,1120,Inactive on survey,971,770,,TPQ-971
+TPQ-972,Toscana · quarry 772,Italy,Ornamental stone,10.28908,44.039011,1603312.455,4877030.164999999,1150,Trial excavation,972,772,Trial only · no confirmed extraction,
+TPQ-973,Toscana · quarry 771,Italy,Ornamental stone,10.288214,44.038159,1603244.4859999996,4876934.369999999,1150,Trial excavation,973,771,Trial only · no confirmed extraction,
+TPQ-974,Toscana · quarry 773,Italy,Ornamental stone,10.299264,44.031058,1604142.352,4876159.573000001,1150,Trial excavation,974,773,Trial only · no confirmed extraction,
+TPQ-975,Toscana · quarry 774,Italy,Ornamental stone,10.298783,44.028796,1604107.7319999998,4875907.734999999,1150,Trial excavation,975,774,Trial only · no confirmed extraction,
+TPQ-976,Toscana · quarry 775,Italy,Ornamental stone,10.299857,44.026921,1604197.119,4875700.888,1120,Inactive on survey,976,775,,TPQ-976
+TPQ-977,Toscana · quarry 776,Italy,Ornamental stone,10.296789,44.029291,1603947.0999999996,4875960.242000001,1120,Inactive on survey,977,776,,TPQ-977
+TPQ-978,Toscana · quarry 777,Italy,Ornamental stone,10.297544,44.030912,1604004.7489999998,4876141.195,1120,Inactive on survey,978,777,,TPQ-978
+TPQ-979,Toscana · quarry 778,Italy,Ornamental stone,10.296963,44.020587,1603976.1969999997,4874993.672,1150,Trial excavation,979,778,Trial only · no confirmed extraction,
+TPQ-980,Toscana · quarry 779,Italy,Ornamental stone,10.291725,44.004247,1603584.813,4873172.1899999995,1120,Inactive on survey,980,779,,TPQ-980
+TPQ-981,Toscana · quarry 780,Italy,Ornamental stone,10.292694,44.002085,1603666.2640000004,4872933.266000001,1120,Inactive on survey,981,780,,TPQ-981
+TPQ-982,Toscana · quarry 781,Italy,Ornamental stone,10.293192,44.002116,1603706.1279999996,4872937.302999999,1120,Inactive on survey,982,781,,TPQ-982
+TPQ-983,Toscana · quarry 782,Italy,Ornamental stone,10.293686,44.002754,1603744.6560000004,4873008.767999999,1120,Inactive on survey,983,782,,TPQ-983
+TPQ-984,Toscana · quarry 783,Italy,Ornamental stone,10.293416,44.003014,1603722.5530000003,4873037.370999999,1150,Trial excavation,984,783,Trial only · no confirmed extraction,
+TPQ-985,Toscana · quarry 784,Italy,Ornamental stone,10.292859,44.005011,1603674.4479999999,4873258.396,1120,Inactive on survey,985,784,,TPQ-985
+TPQ-986,Toscana · quarry 785,Italy,Ornamental stone,10.292368,44.007022,1603631.5429999996,4873481.154999999,1150,Trial excavation,986,785,Trial only · no confirmed extraction,
+TPQ-987,Toscana · quarry 786,Italy,Ornamental stone,10.293846,44.006393,1603751.1560000004,4873413.157,1120,Inactive on survey,987,786,,TPQ-987
+TPQ-988,Toscana · quarry 787,Italy,Ornamental stone,10.293512,44.005936,1603725.153,4873362.017999999,1120,Inactive on survey,988,787,,TPQ-988
+TPQ-989,Fossa del Lupo,Italy,Ornamental stone,10.133901,44.109068,1590771.779,4884628.802999999,1110,Active on survey,989,534,,TPQ-989
+TPQ-990,Canalbianco A,Italy,Ornamental stone,10.13123,44.109849,1590556.8490000004,4884712.603,1110,Active on survey,990,535,,TPQ-990
+TPQ-991,Lorano II,Italy,Ornamental stone,10.120703,44.110752,1589713.0080000004,4884801.35,1110,Active on survey,991,536,,TPQ-991
+TPQ-992,Lorano I,Italy,Ornamental stone,10.124347,44.106296,1590011.42,4884310.414999999,1110,Active on survey,992,537,,TPQ-992
+TPQ-993,Grandonesa,Italy,Ornamental stone,10.13024,44.106561,1590482.619,4884346.278000001,1110,Active on survey,993,538,,TPQ-993
+TPQ-994,Amministrazione,Italy,Ornamental stone,10.134532,44.103368,1590831.0209999997,4883996.346999999,1110,Active on survey,994,539,,TPQ-994
+TPQ-995,Tecchione,Italy,Ornamental stone,10.13967,44.100148,1591247.188,4883644.355,1110,Active on survey,995,540,,TPQ-995
+TPQ-996,Buca di Ravaccione,Italy,Ornamental stone,10.131202,44.102382,1590566.0369999995,4883883.187999999,1120,Inactive on survey,996,541,,TPQ-996
+TPQ-997,Polvaccio,Italy,Ornamental stone,10.13019,44.101046,1590487.028,4883733.698000001,1110,Active on survey,997,542,,TPQ-997
+TPQ-998,La Facciata,Italy,Ornamental stone,10.123869,44.103662,1589977.1339999996,4884017.357999999,1110,Active on survey,998,543,,TPQ-998
+TPQ-999,Torrione,Italy,Ornamental stone,10.135828,44.09837,1590942.3969999999,4883442.659,1110,Active on survey,999,544,,TPQ-999
+TPQ-1000,Bettogli B,Italy,Ornamental stone,10.120729,44.091868,1589743.6610000003,4882703.853,1110,Active on survey,1000,545,,TPQ-1000
+TPQ-1001,Bettogli Zona Mossa,Italy,Ornamental stone,10.116695,44.092116,1589420.3569999998,4882727.024,1110,Active on survey,1001,546,,TPQ-1001
+TPQ-1002,Bettogli A,Italy,Ornamental stone,10.118346,44.091908,1589552.8090000004,4882705.702,1110,Active on survey,1002,547,,TPQ-1002
+TPQ-1003,Poggio Silvestre A,Italy,Ornamental stone,10.114409,44.092789,1589236.363,4882799.311000001,1110,Active on survey,1003,548,,TPQ-1003
+TPQ-1004,Crestola C,Italy,Ornamental stone,10.108503,44.097518,1588756.4730000002,4883318.207,1110,Active on survey,1004,549,,TPQ-1004
+TPQ-1005,La Madonna,Italy,Ornamental stone,10.109702,44.096872,1588853.404,4883247.785,1110,Active on survey,1005,550,,TPQ-1005
+TPQ-1006,Battaglino,Italy,Ornamental stone,10.129656,44.09978,1590446.2419999996,4883592.484999999,1110,Active on survey,1006,551,,TPQ-1006
+TPQ-1007,Collestretto,Italy,Ornamental stone,10.128396,44.102505,1590341.239,4883893.761,1110,Active on survey,1007,552,,TPQ-1007
+TPQ-1008,Battaglino B,Italy,Ornamental stone,10.129554,44.100626,1590436.7659999998,4883686.307,1110,Active on survey,1008,553,,TPQ-1008
+TPQ-1009,Val Pulita,Italy,Ornamental stone,10.123128,44.095529,1589930.1720000003,4883113.109999999,1110,Active on survey,1009,554,,TPQ-1009
+TPQ-1010,Canalchiosa,Italy,Ornamental stone,10.140517,44.101918,1591312.2429999998,4883841.922,1120,Inactive on survey,1010,555,,TPQ-1010
+TPQ-1011,Ravalunga,Italy,Ornamental stone,10.140552,44.103286,1591313.0099999998,4883993.9120000005,1120,Inactive on survey,1011,556,,TPQ-1011
+TPQ-1012,Fosso del Moretto A,Italy,Ornamental stone,10.134521,44.099986,1590835.347,4883620.705,1120,Inactive on survey,1012,557,,TPQ-1012
+TPQ-1013,Nocciola A,Italy,Ornamental stone,10.134194,44.098404,1590811.5860000001,4883444.57,1120,Inactive on survey,1013,558,,TPQ-1013
+TPQ-1014,Mandria,Italy,Ornamental stone,10.112403,44.096101,1589070.7910000002,4883164.981000001,1120,Inactive on survey,1014,559,,TPQ-1014
+TPQ-1015,Campaccio,Italy,Ornamental stone,10.126374,44.106807,1590172.8930000002,4884369.373,1120,Inactive on survey,1015,560,,TPQ-1015
+TPQ-1016,Vasaro I,Italy,Ornamental stone,10.128666,44.108968,1590353.023,4884611.8719999995,1120,Inactive on survey,1016,561,,TPQ-1016
+TPQ-1017,Conca,Italy,Ornamental stone,10.13713,44.107054,1591033.2869999995,4884408.634,1120,Inactive on survey,1017,562,,TPQ-1017
+TPQ-1018,Canalbianco B,Italy,Ornamental stone,10.13626,44.108286,1590961.8169999998,4884544.5,1120,Inactive on survey,1018,563,,TPQ-1018
+TPQ-1019,Paolina,Italy,Ornamental stone,10.136776,44.110156,1591000.2240000004,4884752.8149999995,1120,Inactive on survey,1019,564,,TPQ-1019
+TPQ-1020,Boscaccio,Italy,Ornamental stone,10.14512,44.108348,1591670.7249999996,4884561.2809999995,1120,Inactive on survey,1020,565,,TPQ-1020
+TPQ-1021,Murlungo A,Italy,Ornamental stone,10.131478,44.114766,1590569.193,4885259.017999999,1120,Inactive on survey,1021,566,,TPQ-1021
+TPQ-1022,Murlungo B,Italy,Ornamental stone,10.13352,44.114823,1590732.4800000004,4885267.548,1120,Inactive on survey,1022,567,,TPQ-1022
+TPQ-1023,Murlungo C,Italy,Ornamental stone,10.136349,44.113999,1590960.1909999996,4885179.183,1120,Inactive on survey,1023,568,,TPQ-1023
+TPQ-1024,Murlungo D,Italy,Ornamental stone,10.136795,44.115683,1590993.2570000002,4885366.666999999,1120,Inactive on survey,1024,569,,TPQ-1024
+TPQ-1025,Battaglino C,Italy,Ornamental stone,10.126959,44.097464,1590233.8480000002,4883332.27,1120,Inactive on survey,1025,570,,TPQ-1025
+TPQ-1026,Vennai,Italy,Ornamental stone,10.141744,44.095258,1591420.7699999996,4883103.541999999,1110,Active on survey,1026,571,,TPQ-1026
+TPQ-1027,La Piastra I,Italy,Ornamental stone,10.121011,44.098964,1589755.5020000003,4883492.319,1120,Inactive on survey,1027,572,,TPQ-1027
+TPQ-1028,Pianello Piastra,Italy,Ornamental stone,10.119386,44.099534,1589624.5690000001,4883553.953,1120,Inactive on survey,1028,573,,TPQ-1028
+TPQ-1029,Ortonovo II,Italy,Ornamental stone,10.134641,44.096395,1590850.4170000004,4883221.973999999,1120,Inactive on survey,1029,574,,TPQ-1029
+TPQ-1030,La Madonnina,Italy,Ornamental stone,10.111024,44.095561,1588961.205,4883103.573999999,1120,Inactive on survey,1030,575,,TPQ-1030
+TPQ-1031,Zampone,Italy,Ornamental stone,10.110063,44.094304,1588886.1770000001,4882962.895,1110,Active on survey,1031,577,,TPQ-1031
+TPQ-1032,Canaloni,Italy,Ornamental stone,10.158187,44.103709,1592723.784,4884060.583000001,1120,Inactive on survey,1032,576,,TPQ-1032
+TPQ-1033,Toscana · quarry 788,Italy,Ornamental stone,10.291632,44.008272,1603570.3650000002,4873619.058,1120,Inactive on survey,1033,788,,TPQ-1033
+TPQ-1034,Toscana · quarry 789,Italy,Ornamental stone,10.291239,44.004614,1603545.204,4873212.342,1120,Inactive on survey,1034,789,,TPQ-1034
+TPQ-1035,Toscana · quarry 790,Italy,Ornamental stone,10.288045,43.999549,1603297.9289999995,4872645.754000001,1120,Inactive on survey,1035,790,,TPQ-1035
+TPQ-1036,Tiglieta,Italy,Ornamental stone,10.306428,44.016087,1604742.7939999998,4874505.789999999,1120,Inactive on survey,1036,791,,TPQ-1036
+TPQ-1037,Colle a Iapoli,Italy,Ornamental stone,10.306166,44.013985,1604725.4649999999,4874271.976,1120,Inactive on survey,1037,792,,TPQ-1037
+TPQ-1038,Toscana · quarry 793,Italy,Ornamental stone,10.309066,44.014743,1604956.5429999996,4874359.846000001,1150,Trial excavation,1038,793,Trial only · no confirmed extraction,
+TPQ-1039,Toscana · quarry 794,Italy,Ornamental stone,10.288857,44.03409,1603303.1260000002,4876483.222999999,1150,Trial excavation,1039,794,Trial only · no confirmed extraction,
+TPQ-1040,Toscana · quarry 795,Italy,Ornamental stone,10.299192,44.022921,1604150.7850000001,4875255.672,1150,Trial excavation,1040,795,Trial only · no confirmed extraction,
+TPQ-1041,Toscana · quarry 796,Italy,Ornamental stone,10.293958,44.015039,1603745.063,4874373.604,1150,Trial excavation,1041,796,Trial only · no confirmed extraction,
+TPQ-1042,Toscana · quarry 797,Italy,Ornamental stone,10.294565,44.013862,1603795.7649999997,4874243.681,1150,Trial excavation,1042,797,Trial only · no confirmed extraction,
+TPQ-1043,Toscana · quarry 798,Italy,Ornamental stone,10.302306,44.008706,1604425.2740000002,4873680.773,1150,Trial excavation,1043,798,Trial only · no confirmed extraction,
+TPQ-1044,Toscana · quarry 799,Italy,Ornamental stone,10.302313,44.009734,1604424.0489999996,4873794.9629999995,1120,Inactive on survey,1044,799,,TPQ-1044
+TPQ-1045,Toscana · quarry 800,Italy,Ornamental stone,10.302382,44.009319,1604430.3619999997,4873748.915999999,1120,Inactive on survey,1045,800,,TPQ-1045
+TPQ-1046,Toscana · quarry 801,Italy,Ornamental stone,10.302654,44.009008,1604452.6430000002,4873714.751,1150,Trial excavation,1046,801,Trial only · no confirmed extraction,
+TPQ-1047,Toscana · quarry 802,Italy,Ornamental stone,10.264087,44.052563,1601286.8200000003,4878504.334000001,1120,Inactive on survey,1047,802,,TPQ-1047
+TPQ-1048,Toscana · quarry 803,Italy,Ornamental stone,10.262205,44.050936,1601138.7750000004,4878321.296,1150,Trial excavation,1048,803,Trial only · no confirmed extraction,
+TPQ-1049,Toscana · quarry 804,Italy,Ornamental stone,10.261913,44.051124,1601115.1260000002,4878341.880000001,1150,Trial excavation,1049,804,Trial only · no confirmed extraction,
+TPQ-1050,Toscana · quarry 805,Italy,Ornamental stone,10.260788,44.052313,1601022.9910000004,4878472.555,1150,Trial excavation,1050,805,Trial only · no confirmed extraction,
+TPQ-1051,Toscana · quarry 806,Italy,Ornamental stone,10.265065,44.050841,1601368.114,4878314.278000001,1150,Trial excavation,1051,806,Trial only · no confirmed extraction,
+TPQ-1052,Toscana · quarry 807,Italy,Ornamental stone,10.159931,44.099223,1592870.3559999997,4883564.265000001,1110,Active on survey,1052,807,,TPQ-1052
+TPQ-1053,Toscana · quarry 808,Italy,Ornamental stone,10.165419,44.084181,1593333.2640000004,4881899.744000001,1120,Inactive on survey,1053,808,,TPQ-1053
+TPQ-1054,Toscana · quarry 809,Italy,Ornamental stone,10.154879,44.087819,1592483.75,4882291.979,1150,Trial excavation,1054,809,Trial only · no confirmed extraction,
+TPQ-1055,Toscana · quarry 810,Italy,Ornamental stone,10.156528,44.094138,1592605.954,4882995.637,1150,Trial excavation,1055,810,Trial only · no confirmed extraction,
+TPQ-1056,Toscana · quarry 811,Italy,Ornamental stone,10.158387,44.09726,1592749.8389999997,4883344.509,1150,Trial excavation,1056,811,Trial only · no confirmed extraction,
+TPQ-1057,Lochi,Italy,Ornamental stone,10.149242,44.085856,1592035.528,4882067.626,1120,Inactive on survey,1057,578,,TPQ-1057
+TPQ-1058,Uccelliera,Italy,Ornamental stone,10.229776,43.990414,1598641.2249999996,4871559.7530000005,1120,Inactive on survey,1058,7,,TPQ-1058
+TPQ-1059,Biggi,Italy,Ornamental stone,10.230334,43.990033,1598686.6399999997,4871518.123,1120,Inactive on survey,1059,14,,TPQ-1059
+TPQ-1060,Franzoni,Italy,Ornamental stone,10.227825,43.98971,1598485.9620000003,4871479.236,1120,Inactive on survey,1060,8,,TPQ-1060
+TPQ-1061,Toscana · quarry 708,Italy,Ornamental stone,10.2288,43.988915,1598565.438,4871392.1899999995,1120,Inactive on survey,1061,708,,TPQ-1061
+TPQ-1062,Toscana · quarry 709,Italy,Ornamental stone,10.229634,43.988174,1598633.5609999998,4871310.821,1120,Inactive on survey,1062,709,,TPQ-1062
+TPQ-1063,Toscana · quarry 710,Italy,Ornamental stone,10.230496,43.987057,1598704.5219999999,4871187.822000001,1120,Inactive on survey,1063,710,,TPQ-1063
+TPQ-1064,Toscana · quarry 711,Italy,Ornamental stone,10.231502,43.987703,1598784.1169999996,4871260.794,1150,Trial excavation,1064,711,Trial only · no confirmed extraction,
+TPQ-1065,Tognetti,Italy,Ornamental stone,10.231704,43.984645,1598805.4060000004,4870921.362,1120,Inactive on survey,1065,9,,TPQ-1065
+TPQ-1066,Ceragiola,Italy,Ornamental stone,10.234447,43.98529,1599024.3499999996,4870996.255999999,1120,Inactive on survey,1066,5,,TPQ-1066
+TPQ-1067,Ceragiola Alta,Italy,Ornamental stone,10.235444,43.984454,1599105.6600000001,4870904.597999999,1120,Inactive on survey,1067,6,,TPQ-1067
+TPQ-1068,Della Papina,Italy,Ornamental stone,10.234406,43.984642,1599022.153,4870924.273,1120,Inactive on survey,1068,11,,TPQ-1068
+TPQ-1069,Giardino,Italy,Ornamental stone,10.234248,43.983568,1599011.2489999998,4870804.795,1120,Inactive on survey,1069,13,,TPQ-1069
+TPQ-1070,Solaio,Italy,Ornamental stone,10.23371,43.982667,1598969.608,4870704.083000001,1120,Inactive on survey,1070,15,,TPQ-1070
+TPQ-1071,Borgo,Italy,Ornamental stone,10.233127,43.981305,1598925.063,4870552.048,1120,Inactive on survey,1071,16,,TPQ-1071
+TPQ-1072,Castello,Italy,Ornamental stone,10.232576,43.984003,1598876.4359999998,4870851.073000001,1120,Inactive on survey,1072,10,,TPQ-1072
+TPQ-1073,Toscana · quarry 712,Italy,Ornamental stone,10.236153,43.985703,1599160.4840000002,4871044.149,1120,Inactive on survey,1073,712,,TPQ-1073
+TPQ-1074,Delle Grotticelle,Italy,Ornamental stone,10.240461,43.986624,1599504.369,4871151.715,1120,Inactive on survey,1074,12,,TPQ-1074
+TPQ-1075,Grotte di Vitoio,Italy,Ornamental stone,10.244528,43.98117,1599839.7230000002,4870550.807,1120,Inactive on survey,1075,17,,TPQ-1075
+TPQ-1076,Toscana · quarry 713,Italy,Ornamental stone,10.241327,43.979909,1599585.0690000001,4870406.927999999,1120,Inactive on survey,1076,713,,TPQ-1076
+TPQ-1077,Toscana · quarry 714,Italy,Ornamental stone,10.241813,43.979737,1599624.3229999999,4870388.359999999,1120,Inactive on survey,1077,714,,TPQ-1077
+TPQ-1078,Toscana · quarry 715,Italy,Ornamental stone,10.235376,43.981794,1599104.6100000003,4870609.118000001,1150,Trial excavation,1078,715,Trial only · no confirmed extraction,
+TPQ-1079,Toscana · quarry 716,Italy,Ornamental stone,10.237173,43.988739,1599237.188,4871382.668,1120,Inactive on survey,1079,716,,TPQ-1079
+TPQ-1080,Toscana · quarry 717,Italy,Ornamental stone,10.235818,43.989272,1599127.6579999998,4871440.255999999,1120,Inactive on survey,1080,717,,TPQ-1080
+TPQ-1081,Costaccia,Italy,Ornamental stone,10.24495,43.985605,1599866.136,4871043.916999999,1120,Inactive on survey,1081,4,,TPQ-1081
+TPQ-1082,Toscana · quarry 718,Italy,Ornamental stone,10.241895,43.98761,1599617.7189999996,4871262.976,1120,Inactive on survey,1082,718,,TPQ-1082
+TPQ-1083,Toscana · quarry 719,Italy,Ornamental stone,10.238265,43.989124,1599324.1339999996,4871426.706,1150,Trial excavation,1083,719,Trial only · no confirmed extraction,
+TPQ-1084,Toscana · quarry 720,Italy,Ornamental stone,10.239165,43.988392,1599397.5300000003,4871346.535,1150,Trial excavation,1084,720,Trial only · no confirmed extraction,
+TPQ-1085,Toscana · quarry 721,Italy,Ornamental stone,10.239541,43.988205,1599428.0180000002,4871326.210000001,1150,Trial excavation,1085,721,Trial only · no confirmed extraction,
+TPQ-1086,Toscana · quarry 722,Italy,Ornamental stone,10.240295,43.988553,1599487.864,4871365.731000001,1150,Trial excavation,1086,722,Trial only · no confirmed extraction,
+TPQ-1087,Toscana · quarry 723,Italy,Ornamental stone,10.241712,43.988985,1599600.7810000004,4871415.414000001,1120,Inactive on survey,1087,723,,TPQ-1087
+TPQ-1088,Francia,Italy,Ornamental stone,10.239309,43.990556,1599405.4340000004,4871587.048,1110,Active on survey,1088,1,,TPQ-1088
+TPQ-1089,Sbasso Confine,Italy,Ornamental stone,10.237546,43.991114,1599263.159,4871646.893999999,1120,Inactive on survey,1089,2,,TPQ-1089
+TPQ-1090,Toscana · quarry 724,Italy,Ornamental stone,10.236987,43.990632,1599219.1210000003,4871592.694,1120,Inactive on survey,1090,724,,TPQ-1090
+TPQ-1091,Toscana · quarry 725,Italy,Ornamental stone,10.235373,43.990202,1599090.3959999997,4871543.01,1120,Inactive on survey,1091,725,,TPQ-1091
+TPQ-1092,Toscana · quarry 726,Italy,Ornamental stone,10.234649,43.990637,1599031.6789999995,4871590.436000001,1120,Inactive on survey,1092,726,,TPQ-1092
+TPQ-1093,Toscana · quarry 727,Italy,Ornamental stone,10.234797,43.992313,1599040.7120000003,4871776.749,1120,Inactive on survey,1093,727,,TPQ-1093
+TPQ-1094,Alla Breccia,Italy,Ornamental stone,10.233131,43.992809,1598906.341,4871829.82,1120,Inactive on survey,1094,728,,TPQ-1094
+TPQ-1095,Barghetti,Italy,Ornamental stone,10.232058,43.992405,1598820.9469999997,4871783.664999999,1120,Inactive on survey,1095,3,,TPQ-1095
+TPQ-1096,Toscana · quarry 729,Italy,Ornamental stone,10.22894,43.992383,1598570.9529999997,4871777.484999999,1150,Trial excavation,1096,729,Trial only · no confirmed extraction,
+TPQ-1097,Toscana · quarry 730,Italy,Ornamental stone,10.230244,43.990713,1598678.2510000002,4871593.549000001,1150,Trial excavation,1097,730,Trial only · no confirmed extraction,
+TPQ-1098,Toscana · quarry 731,Italy,Ornamental stone,10.23339,43.989678,1598932.2570000002,4871482.422,1150,Trial excavation,1098,731,Trial only · no confirmed extraction,
+TPQ-1099,Toscana · quarry 732,Italy,Ornamental stone,10.232893,43.990193,1598891.5760000004,4871538.978,1150,Trial excavation,1099,732,Trial only · no confirmed extraction,
+TPQ-1100,Toscana · quarry 733,Italy,Ornamental stone,10.23079,43.988913,1598725.0920000002,4871394.354,1120,Inactive on survey,1100,733,,TPQ-1100
+TPQ-1101,Fornetto,Italy,Ornamental stone,10.290881,43.99466,1603533.8219999997,4872106.267000001,1170,Inactive underground on survey,1101,55,,TPQ-1101
+TPQ-1102,Toscana · quarry 734,Italy,Ornamental stone,10.276049,43.984576,1602361.8590000002,4870967.693,1150,Trial excavation,1102,734,Trial only · no confirmed extraction,
+TPQ-1103,Pisciarotte (Lupaie),Italy,Ornamental stone,10.289003,43.990335,1603390.7699999996,4871623.585000001,1120,Inactive on survey,1103,53,,TPQ-1103
+TPQ-1104,Toscana · quarry 735,Italy,Ornamental stone,10.290637,43.991928,1603519.0530000003,4871802.471000001,1150,Trial excavation,1104,735,Trial only · no confirmed extraction,
+TPQ-1105,Colle di Mezzogiorno,Italy,Ornamental stone,10.29535,43.99322,1603894.676,4871951.9629999995,1120,Inactive on survey,1105,45,,TPQ-1105
+TPQ-1106,Venaio,Italy,Ornamental stone,10.296905,43.991381,1604022.6229999997,4871749.695,1120,Inactive on survey,1106,43,,TPQ-1106
+TPQ-1107,Toscana · quarry 736,Italy,Ornamental stone,10.295364,43.991339,1603899.1260000002,4871743.018999999,1150,Trial excavation,1107,736,Trial only · no confirmed extraction,
+TPQ-1108,La Fontana,Italy,Ornamental stone,10.297153,43.990627,1604043.762,4871666.251,1120,Inactive on survey,1108,41,,TPQ-1108
+TPQ-1109,Le Grottelle,Italy,Ornamental stone,10.297841,43.992312,1604096.0539999995,4871854.278000001,1120,Inactive on survey,1109,42,,TPQ-1109
+TPQ-1110,Toscana · quarry 737,Italy,Ornamental stone,10.298162,43.991738,1604122.756,4871790.861,1150,Trial excavation,1110,737,Trial only · no confirmed extraction,
+TPQ-1111,Toscana · quarry 738,Italy,Ornamental stone,10.297623,43.991834,1604079.3650000002,4871800.874,1150,Trial excavation,1111,738,Trial only · no confirmed extraction,
+TPQ-1112,Simi,Italy,Ornamental stone,10.294493,44.030177,1603761.505,4876055.709000001,1120,Inactive on survey,1112,812,,TPQ-1112

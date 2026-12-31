@@ -1,0 +1,20 @@
+﻿key,area,file,page,locator,subject,relation,object,limit
+N1,Binghi,report,21,NSW Report 42 · printed p. 22 · Pine Lodes,Warrens Ironstone shaft,about half a mile NW of,Three poorly exposed lodes,Approximate cluster offset only. None of the three pits has a survey coordinate here.
+N2,Pine A,report,21,NSW Report 42 · printed p. 22 · ML 7 · B 21 · C 538,Albitite,contains disseminated,Magnetite,Limonite staining. The dump grab OCR reads 027 per cent tin. Decimal unresolved.
+N3,Pine B,report,22,NSW Report 42 · printed p. 23 · Lode B · D 570,Magnetite-bearing cut,about 250 yd east of,A,No assay. An expectation about tin is not a measurement. The magnetic axes are west of the cut.
+N4,Pine C,report,22,NSW Report 42 · printed p. 23 · Lode C,Clayey pit rock,impregnated with,"Malachite, chalcanthite and limonite",About 250 yd south of B. No magnetic anomaly. No demonstrated replacement of A or B.
+N5,Ringbung,report,22,NSW Report 42 · printed p. 23 · ML 8 · Fig. 4 · B 17 / B 16,Hanging wall contact · 7 in · 0.04% Sn,adjacent to,Albitite · 3 ft · 0.29% Sn,Shaft samples of rock. Different widths. Neither is a fluid measurement.
+N6,Burtons,report,22,NSW Report 42 · printed p. 23 · Burton’s Lode,"Magnetite, cassiterite and pyrite",developed with,Clay minerals and epidote,"Sheared albitite, aplite and granite. About 13 tons of tin concentrate. No internal order given."
+N7,Ironstone,report,22,NSW Report 42 · printed p. 23 · Burton’s Lode · second paragraph,Magnetite-rich aplite with cassiterite,about 80 ft south of,Burtons,Keep distinct from Warrens and from the combined MED name.
+Q1,Vigonzano,m165.pdf,6,Fig. 2A,Pyrrhotite,included in,Pyrite,Later chalcopyrite between pyrite crystals.
+Q2,Vigonzano,m165.pdf,7,Fig. 2F,Pyrite and sphalerite,within growing,Qtz 1,The authors infer contemporaneous precipitation. This does not date all sulfides.
+Q3,Vigonzano,m165.pdf,7,Fig. 2H,Zoned Qtz 1,brecciated by,Qtz 3,"Physical overprint. Table A2 gives early quartz data here, no late Qtz 3 salinity."
+Q4,Northern Apennines,m165.pdf,7,Petrography · Fig. 3,Anhedral chlorite between Qtz 1 grains,overgrown by,Qtz 2,Rosette chlorite may predate or accompany Qtz 1. Chlorite alone cannot date a stage.
+Q5,Northern Apennines,m165.pdf,7,Petrography · Fig. 3,Calcite,fills remaining voids with,Qtz 3,Typical succession. The order between these two late phases remains open.
+Q6,Boccassuolo,m165.pdf,9,Fig. 5 · steps 1–2,Early Qtz 1 core,fractured before,Continued Qtz 1 growth,Core fractures in a single generation. A fracture alone does not identify the youngest fluid.
+Q7,Boccassuolo,m165.pdf,9,Fig. 5 · steps 3–4,Qtz 2,precedes,Interstitial and breccia-filling Qtz 3,The earlier inclusion row pools Qtz 1 and 2.
+Q8,Boccassuolo,m165.pdf,9,Fig. 5 · step 5,Qtz 1 through 3,crosscut by,Dark and bright quartz microfractures,The primary inclusion table cannot supply the fluid chemistry of this final fracture set.
+Q9,Bargone,m165.pdf,9,Fig. 4F,Grey Qtz 1,brecciated during,Qtz 3,The caption qualifies the identification of entrained early fragments.
+P1,Pietrapica,m127.pdf,21,Fig. 7a and text,Quartz growth zones,distinguished from,Secondary trails,Primary or pseudosecondary trapping is discussed. Some inclusions show necking. Preserve the P and S table codes.
+P2,Pietrapica,m127.pdf,25,Discussion · Fig. 9a,Carbonate vein episode at Fosso Arcangelo,authors place before,Mixed-fluid quartz and carbonate veins at Pietrapica,Interpretation across two sites. No row-by-row temporal join to Table 8.
+D1,Campotrera,m1057.pdf,14,Raman discussion before Table 5,Growth-related datolite inclusions,distinguished from,Aligned trails in microcracks,"The authors describe both. No stage is assigned individually to 01, 03, 04 or 06 in Table 5."

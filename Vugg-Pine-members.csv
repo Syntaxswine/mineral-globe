@@ -1,0 +1,165 @@
+﻿key,pool,source,code,line,name,focus,names
+L01-MED-106981,L01-87817,MED,106981,90540,"Hiltveit 02 Feldspar Quarry (Feitedalen), Hiltveit, Iveland, Aust-Agder, Norway",unlisted,beryl|quartz
+L01-MED-49717,L01-87817,MED,49717,90657,"Rossås 04 Feldspar Quarry, Rossås (Rosås), Iveland, Aust-Agder, Norway",unlisted,beryl|quartz|titanite
+L06-MED-106981,L06-87817,MED,106981,90540,"Hiltveit 02 Feldspar Quarry (Feitedalen), Hiltveit, Iveland, Aust-Agder, Norway",unlisted,beryl|quartz
+L06-MED-49717,L06-87817,MED,49717,90657,"Rossås 04 Feldspar Quarry, Rossås (Rosås), Iveland, Aust-Agder, Norway",unlisted,beryl|quartz|titanite
+L14-MED-8743,L14-75143,MED,8743,33059,"Blezard Mine, Blezard Township, Sudbury District, Ontario, Canada",listed,chalcopyrite|cobaltite|magnetite|pentlandite|pyrite|sphalerite
+L14-MED-10383,L14-75143,MED,10383,33080,"Creighton Mine, Creighton-Davies Township, Sudbury District, Ontario, Canada",listed,arsenopyrite|bornite|cassiterite|chalcopyrite|cobaltite|epidote|galena|hessite|magnetite|marcasite|millerite|nickeline|pentlandite|pyrite|quartz|rutile|sphalerite
+L14-MED-11253,L14-75143,MED,11253,33203,"Frood Mine, McKim Township, Sudbury District, Ontario, Canada",listed,actinolite|arsenopyrite|bismuthinite|bornite|chalcopyrite|chromite|cobaltite|erythrite|fluorite|galena|hematite|hessite|magnetite|millerite|nickeline|pentlandite|prehnite|pyrite|quartz|rutile|sphalerite|titanite|tremolite
+L15-MED-8743,L15-75143,MED,8743,33059,"Blezard Mine, Blezard Township, Sudbury District, Ontario, Canada",listed,chalcopyrite|cobaltite|magnetite|pyrite|pyrrhotite|sphalerite
+L15-MED-10383,L15-75143,MED,10383,33080,"Creighton Mine, Creighton-Davies Township, Sudbury District, Ontario, Canada",listed,arsenopyrite|bornite|cassiterite|chalcopyrite|cobaltite|epidote|galena|hessite|magnetite|marcasite|millerite|nickeline|pyrite|pyrrhotite|quartz|rutile|sphalerite
+L15-MED-11253,L15-75143,MED,11253,33203,"Frood Mine, McKim Township, Sudbury District, Ontario, Canada",listed,actinolite|arsenopyrite|bismuthinite|bornite|chalcopyrite|chromite|cobaltite|erythrite|fluorite|galena|hematite|hessite|magnetite|millerite|nickeline|prehnite|pyrite|pyrrhotite|quartz|rutile|sphalerite|titanite|tremolite
+L17-MED-110189,L17-118534,MED,110189,184933,"Lady Franklin Mine, Magnolia District, Boulder Co., Colorado, USA",listed,calaverite|coloradoite|hessite|sylvanite
+L17-MED-110372,L17-118534,MED,110372,184944,"Poorman Mine (1), Magnolia District, Boulder Co., Colorado, USA",listed,calaverite|coloradoite|sylvanite
+L17-MED-110242,L17-118654,MED,110242,184931,"Magnolia Vein, Kekionga Mine, Magnolia District, Boulder Co., Colorado, USA",unlisted,calaverite|hessite|pyrite|quartz|sphalerite|sylvanite
+L17-MED-110534,L17-118654,MED,110534,184954,"Unknown Gold Occurrence (MRDS - 10017293), Magnolia District, Boulder Co., Colorado, USA",unlisted,
+L17-MED-110269,L17-118659,MED,110269,184950,"Mill Sites, Santa Lasaria (Mtn. Mexico; Bravo Occurrence), Magnolia District, Boulder Co., Colorado, USA",unlisted,
+L17-MED-109891,L17-118659,MED,109891,184979,"Bluebird Mine, Nederland District, Boulder Co., Colorado, USA",unlisted,
+L17-MED-110190,L17-118526,MED,110190,184382,"Lady Luck Occurrence (Protection; Bluebird; Exchange; Hillside; Columbine; Miser's Tunnel; Little Jack; Little Major; Rudy No. 2; Long Tunnel; Iowa), Boulder County Tungsten District, Boulder Co., Colorado, USA",unlisted,scheelite
+L17-MED-110387,L17-118526,MED,110387,184422,"Quaker City; Ophir; Pennsylvania; Peewink, Boulder County Tungsten District, Boulder Co., Colorado, USA",unlisted,
+L17-MED-109873,L17-118678,MED,109873,185052,"Big John Mine, Sugarloaf District, Boulder Co., Colorado, USA",unlisted,
+L17-MED-110195,L17-118678,MED,110195,185086,"Last Chance Occurrence (Last Chance No. 1), Sugarloaf District, Boulder Co., Colorado, USA",unlisted,
+L17-MED-110216,L17-118678,MED,110216,185089,"Livingston Group, Sugarloaf District, Boulder Co., Colorado, USA",unlisted,
+L17-MED-110083,L17-118685,MED,110083,185073,"Golden Eagle Occurrence, Sugarloaf District, Boulder Co., Colorado, USA",unlisted,
+L17-MED-110433,L17-118685,MED,110433,185119,"Shields, Sugarloaf District, Boulder Co., Colorado, USA",unlisted,
+L17-MED-110455,L17-118685,MED,110455,185122,"Sparkling Jewel Vein Occurrence (Chapman Mine), Sugarloaf District, Boulder Co., Colorado, USA",unlisted,quartz
+L17-MED-109926,L17-118567,MED,109926,184590,"Centennial Tunnel Occurrence (Gov. Routt; Continental; Bismark; Bluebell Shaft & Tunnel; Canton; Mammoth; Scandia), Gold Hill District, Boulder Co., Colorado, USA",unlisted,chrysocolla
+L17-MED-109961,L17-118567,MED,109961,185132,"Copper Glance, Sunset, Boulder Co., Colorado, USA",unlisted,chalcopyrite|pyrite|quartz|siderite
+L17-MED-109993,L17-118567,MED,109993,185133,"Dolly Varden Mine, Sunset, Boulder Co., Colorado, USA",unlisted,bornite|chalcopyrite|chrysocolla|enargite|hematite|molybdenite|pyrite|quartz
+L17-MED-110052,L17-118567,MED,110052,185134,"Free Coinage, Sunset, Boulder Co., Colorado, USA",unlisted,galena|pyrite|quartz
+L17-MED-110135,L17-118589,MED,110135,184650,"Homestake (Silent Friend; Cumberland; Morning Glory Occurrence), Gold Hill District, Boulder Co., Colorado, USA",unlisted,
+L17-MED-110420,L17-118589,MED,110420,185235,"Ruby Occurrence, Ward District, Boulder Co., Colorado, USA",unlisted,chalcopyrite|pyrite|quartz
+L17-MED-110478,L17-118600,MED,110478,184722,"Sunrise (Yellow Jacket; Don D.; Shelton; McDermit Occurrence), Gold Hill District, Boulder Co., Colorado, USA",unlisted,
+L17-MED-110345,L17-118600,MED,110345,185135,"Orphan Boy Occurrence, Sunset, Boulder Co., Colorado, USA",unlisted,pyrite|quartz
+L17-MED-109820,L17-118558,MED,109820,184571,"Alaska Group, Gold Hill District, Boulder Co., Colorado, USA",unlisted,
+L17-MED-110007,L17-118558,MED,110007,184607,"Electronic, Gold Hill District, Boulder Co., Colorado, USA",unlisted,
+L17-MED-110215,L17-118558,MED,110215,184668,"Little Ruby, Gold Hill District, Boulder Co., Colorado, USA",unlisted,
+L17-MED-110065,L17-118583,MED,110065,184625,"Gladys (Temborine; Tamborine; Dime; Evening Star Dirigo Occurrence), Gold Hill District, Boulder Co., Colorado, USA",unlisted,
+L17-MED-110096,L17-118583,MED,110096,184639,"Grand Republic Occurrence, Gold Hill District, Boulder Co., Colorado, USA",unlisted,arsenopyrite|marcasite|pyrite|quartz|sylvanite
+L17-MED-110217,L17-118583,MED,110217,184669,"Logan & Sunbeam Occurrence, Gold Hill District, Boulder Co., Colorado, USA",unlisted,galena|marcasite|pyrite|quartz|sphalerite|sylvanite
+L17-MED-110526,L17-118583,MED,110526,184733,"Unknown Gold (MRDS - 10018199), Gold Hill District, Boulder Co., Colorado, USA",unlisted,
+L17-MED-110262,L17-118590,MED,110262,184677,"McKnight Placer, Gold Hill District, Boulder Co., Colorado, USA",unlisted,
+L17-MED-110371,L17-118590,MED,110371,184697,"Poorman Group, Gold Hill District, Boulder Co., Colorado, USA",unlisted,hematite|pyrite|quartz|sphalerite|sylvanite
+L17-MED-110537,L17-118590,MED,110537,184734,"Unknown Gold Occurrence (MRDS - 10017510), Gold Hill District, Boulder Co., Colorado, USA",unlisted,
+L17-MED-109940,L17-118569,MED,109940,184593,"Cobalt - Gold Mining Company (Emily; Francis B.; Acme Occurrence), Gold Hill District, Boulder Co., Colorado, USA",unlisted,
+L17-MED-110296,L17-118569,MED,110296,184682,"Myrtle Occurrence, Gold Hill District, Boulder Co., Colorado, USA",unlisted,
+L17-MED-109982,L17-118575,MED,109982,184603,"Denver City Occurrence (Contact; St. John; Skandia Group; Little Ida; Meadow Lark; Bald Mtn.; Old Hannah; Evening Star; New Prussian), Gold Hill District, Boulder Co., Colorado, USA",unlisted,
+L17-MED-110133,L17-118575,MED,110133,184649,"Holt (Sound Currency; Star Occurrence), Gold Hill District, Boulder Co., Colorado, USA",unlisted,
+L17-MED-110024,L17-118579,MED,110024,184610,"Evans (Grant; Great Britain Occurrence), Gold Hill District, Boulder Co., Colorado, USA",unlisted,
+L17-MED-110090,L17-118579,MED,110090,184635,"Goldsmith Maid Occurrence, Gold Hill District, Boulder Co., Colorado, USA",unlisted,torbernite|uraninite
+L17-MED-110181,L17-118579,MED,110181,184660,"King Occurrence (Dana; Gold Lode; Gillard; Doss; Lucky Star; Sakhart; Morning Glory), Gold Hill District, Boulder Co., Colorado, USA",unlisted,
+L17-MED-110419,L17-118579,MED,110419,184708,"Rough Rider (Monument; Gold Lode; Zuma; Lincoln Occurrence), Gold Hill District, Boulder Co., Colorado, USA",unlisted,
+L17-MED-110088,L17-118586,MED,110088,184634,"Golden Slipper Occurrence (Bloomer; Parole; Protection; Johannesburg; Red Lion Occurrence), Gold Hill District, Boulder Co., Colorado, USA",unlisted,
+L17-MED-110607,L17-118586,MED,110607,184752,"Ward Rose Occurrence, Gold Hill District, Boulder Co., Colorado, USA",unlisted,
+L17-MED-109842,L17-118561,MED,109842,184578,"Atchison Mine (Atchison And Eldorado), Gold Hill District, Boulder Co., Colorado, USA",unlisted,
+L17-MED-110622,L17-118561,MED,110622,184758,"Wild Dutchman, Gold Hill District, Boulder Co., Colorado, USA",unlisted,
+L17-MED-110587,L17-118581,MED,110587,184653,"Ingram Mine (Valley Forge Occurrence; Critic And Railroad Boy; Sunshine; Three Brothers; Atchison; Belle; Golden Eagle; Melvina; Baron; Richmond), Gold Hill District, Boulder Co., Colorado, USA",listed,calaverite|chalcopyrite|coloradoite|galena|hessite|pyrargyrite|pyrite|quartz|rhodochrosite|sphalerite|sylvanite
+L17-MED-110264,L17-118581,MED,110264,184678,"Melvina, Gold Hill District, Boulder Co., Colorado, USA",listed,coloradoite|fluorite|galena|pyrite|quartz|sylvanite
+L17-MED-109871,L17-118564,MED,109871,184585,"Big Five (Black Jack Occurrence), Gold Hill District, Boulder Co., Colorado, USA",unlisted,
+L17-MED-110312,L17-118564,MED,110312,184683,"New California Occurrence (Baltimore; Gray Bird; Philadelphia; Nimbus; Gold Chief; Boston; Gold King; Village Bell; Baxter; High Line; Cross; U.P.; Cornicopia), Gold Hill District, Boulder Co., Colorado, USA",unlisted,
+L17-MED-109946,L17-118572,MED,109946,184596,"Cold Springs Group (Times Tunnel; Hoodoo; Horsefal; Haddock; Crown; King; Wolf Tongue; Red Cloud), Gold Hill District, Boulder Co., Colorado, USA",unlisted,calaverite|chalcopyrite|galena|pyrite|quartz|sphalerite|sylvanite
+L17-MED-109963,L17-118572,MED,109963,184600,"Corning Tunnel (Cold Spring; Alamakee; St. Joe; Blackhawk; Cash Occurrence), Gold Hill District, Boulder Co., Colorado, USA",unlisted,chalcopyrite|galena|pyrite|quartz|sphalerite
+L17-MED-110448,L17-118572,MED,110448,184715,"Slide Mine, Gold Hill District, Boulder Co., Colorado, USA",unlisted,calaverite|chalcopyrite|galena|hessite|pyrite|quartz|sphalerite|sylvanite
+L17-MED-109861,L17-118563,MED,109861,184583,"Belle Of Memphis (Blackhawk; Horseshoe; Victoria; Mountain Chief; Fairfax; Olympic; Bighorn; Silver Queen; Scotia; Gowanda), Gold Hill District, Boulder Co., Colorado, USA",unlisted,pyrite|quartz|uraninite
+L17-MED-110547,L17-118563,MED,110547,184737,"Unknown Gold Occurrence (MRDS - 10018288), Gold Hill District, Boulder Co., Colorado, USA",unlisted,
+L17-MED-110596,L17-118563,MED,110596,184747,"Victoria (Scotia Occurrence), Gold Hill District, Boulder Co., Colorado, USA",unlisted,
+L17-MED-110600,L17-118563,MED,110600,184749,"Virginia (Golden Key), Gold Hill District, Boulder Co., Colorado, USA",unlisted,
+L17-MED-110098,L17-118587,MED,110098,184640,"Grand View, Gold Hill District, Boulder Co., Colorado, USA",unlisted,pyrite|sylvanite
+L17-MED-110153,L17-118587,MED,110153,184654,"Interocean Mine, Gold Hill District, Boulder Co., Colorado, USA",unlisted,calaverite|galena|hessite|marcasite|pyrite|quartz|sphalerite|sylvanite
+L17-MED-110203,L17-118587,MED,110203,184666,"Leoch Occurrence (Big John; Dolly; Worlds Fair; Gillespie; United Empire Mines Group; American; Missing Link; Hawkeye), Gold Hill District, Boulder Co., Colorado, USA",unlisted,
+L17-MED-110490,L17-118587,MED,110490,184725,"Tennessee (American; White Crow; Golden Harp Occurrence), Gold Hill District, Boulder Co., Colorado, USA",unlisted,
+L17-MED-109865,L17-118695,MED,109865,185169,"Bertha Occurrence, Ward District, Boulder Co., Colorado, USA",unlisted,
+L17-MED-110086,L17-118695,MED,110086,185199,"Golden Queen Occurrence, Ward District, Boulder Co., Colorado, USA",unlisted,
+L17-MED-110308,L17-118695,MED,110308,185222,"Nelson, Ward District, Boulder Co., Colorado, USA",unlisted,chalcopyrite|pyrite|quartz
+L17-MED-110388,L17-118695,MED,110388,185233,"Queen Mine, Ward District, Boulder Co., Colorado, USA",unlisted,chalcocite|chalcopyrite|pyrite|quartz|sphalerite
+L17-MED-110178,L17-118704,MED,110178,185209,"Keystone Placer (Evergreen; London; London Mill Site; London Extension), Ward District, Boulder Co., Colorado, USA",unlisted,
+L17-MED-110197,L17-118704,MED,110197,185211,"Last Chance Shaft (Midnight Tunnel Sulphide; Plymouth Rock; Last Chance Tunnel), Ward District, Boulder Co., Colorado, USA",unlisted,
+L17-MED-110538,L17-118709,MED,110538,185249,"Unknown Gold Occurrence (MRDS - 10017606), Ward District, Boulder Co., Colorado, USA",unlisted,
+L17-MED-110615,L17-118709,MED,110615,185257,"White Cloud & Helena Mines, Ward District, Boulder Co., Colorado, USA",unlisted,
+L17-MED-109867,L17-118696,MED,109867,185170,"Beryl No. 1 Prospect, Ward District, Boulder Co., Colorado, USA",unlisted,beryl|quartz
+L17-MED-110474,L17-118696,MED,110474,185240,"Sun And Moon Mine (Desperandum Mine), Ward District, Boulder Co., Colorado, USA",unlisted,
+L17-MED-110553,L17-118696,MED,110553,185252,"Unknown Gold Occurrence (MRDS - 10091306), Ward District, Boulder Co., Colorado, USA",unlisted,
+L17-MED-110602,L17-118696,MED,110602,185255,"Wa Ba Na Occurrence (Tillie Butzel; Pennsylvania; Washington Irving; Nil Desperandum; Cleveland; Sun And Moon; St Louis; Grace; Burlington; Hidden Treasure; Delaware Group; Oceanic; Collins), Ward District, Boulder Co., Colorado, USA",unlisted,
+L17-MED-109868,L17-118697,MED,109868,185171,"Beryl No. 2 Prospect, Ward District, Boulder Co., Colorado, USA",unlisted,beryl|quartz
+L17-MED-110452,L17-118697,MED,110452,185237,"Snowbound Mine, Ward District, Boulder Co., Colorado, USA",unlisted,
+L17-MED-110548,L17-118697,MED,110548,185251,"Unknown Gold Occurrence (MRDS - 10018300), Ward District, Boulder Co., Colorado, USA",unlisted,
+L17-MED-110226,L17-118632,MED,110226,184850,"Lost Turn (Lafayette Occurrence), Jamestown District, Boulder Co., Colorado, USA",unlisted,
+L17-MED-110425,L17-118632,MED,110425,184877,"Sancho Occurrence, Jamestown District, Boulder Co., Colorado, USA",unlisted,
+L17-MED-8757,L17-118623,MED,8757,184831,"Blue Jay Mine, Jamestown, Jamestown District, Boulder Co., Colorado, USA",unlisted,coffinite|fluorite|galena|pyrite|quartz|sphalerite|uraninite
+L17-MED-110625,L17-118623,MED,110625,184899,"Willard Placer (Violet Ray; Amazon; Rose M.; Esmeralda; E. W. Cobb Placer; Huntington Placer), Jamestown District, Boulder Co., Colorado, USA",unlisted,
+L17-MED-110210,L17-118630,MED,110210,184847,"Little Bessie (Lee Placer; Buckingham Placer), Jamestown District, Boulder Co., Colorado, USA",unlisted,
+L17-MED-109866,L17-118630,MED,109866,184911,"Beryl Lode (Lehman Mine), Left Hand Creek District, Boulder Co., Colorado, USA",unlisted,albite|beryl|quartz
+L17-MED-110409,L17-118639,MED,110409,184875,"Rip Van Dam, Jamestown District, Boulder Co., Colorado, USA",unlisted,chalcopyrite|pyrite|quartz|sphalerite
+L17-MED-110544,L17-118639,MED,110544,184891,"Unknown Gold Occurrence (MRDS - 10018037), Jamestown District, Boulder Co., Colorado, USA",unlisted,
+L17-MED-109869,L17-118610,MED,109869,184776,"Big Bore Occurrence (L. R. Evans; Silver Ledge; Invincible; Buchannan; Terry; George Walker; Mark T. And Atkinson; Warren), Jamestown District, Boulder Co., Colorado, USA",unlisted,
+L17-MED-109904,L17-118610,MED,109904,184782,"Brown Spar (Browns Spar; Brownspar), Jamestown District, Boulder Co., Colorado, USA",unlisted,fluorite|galena|pyrite|quartz
+L17-MED-109909,L17-118610,MED,109909,184786,"Bueno (Buena Group), Jamestown District, Boulder Co., Colorado, USA",unlisted,chalcopyrite|fluorite|galena|pyrite|quartz|sylvanite
+L17-MED-109928,L17-118610,MED,109928,184790,"Chancellor (Allied Jamestown), Jamestown District, Boulder Co., Colorado, USA",unlisted,fluorite|galena|pyrite|quartz
+L17-MED-110013,L17-118610,MED,110013,184799,"Emmet, Jamestown District, Boulder Co., Colorado, USA",unlisted,chalcopyrite|fluorite|galena|hematite|pyrite|quartz|sphalerite|torbernite|uraninite
+L17-MED-8400,L17-118610,MED,8400,184829,"Alice Mine, Jamestown, Jamestown District, Boulder Co., Colorado, USA",unlisted,chalcopyrite|fluorite|galena|pyrite|quartz|sylvanite
+L17-MED-110546,L17-118610,MED,110546,184893,"Unknown Gold Occurrence (MRDS - 10018061), Jamestown District, Boulder Co., Colorado, USA",unlisted,
+L17-MED-110635,L17-118610,MED,110635,184901,"Yellow Girl (Allied Jamestown; Yellow Girl Tunnel), Jamestown District, Boulder Co., Colorado, USA",unlisted,fluorite|galena|pyrite|quartz
+L17-MED-110079,L17-118616,MED,110079,184812,"Golden Age, Jamestown District, Boulder Co., Colorado, USA",unlisted,chalcopyrite|galena|pyrite|quartz|sphalerite|sylvanite
+L17-MED-110188,L17-118616,MED,110188,184840,"Lady Bug Occurrence, Jamestown District, Boulder Co., Colorado, USA",unlisted,chalcocite|torbernite|uraninite
+L17-MED-110154,L17-118621,MED,110154,184826,"Invincible Occurrence, Jamestown District, Boulder Co., Colorado, USA",unlisted,
+L17-MED-110313,L17-118621,MED,110313,184861,"New Century Occurrence, Jamestown District, Boulder Co., Colorado, USA",unlisted,
+L17-MED-110064,L17-118615,MED,110064,184810,"Gladstone (Alice; McKinley Occurrence), Jamestown District, Boulder Co., Colorado, USA",unlisted,
+L17-MED-110545,L17-118615,MED,110545,184892,"Unknown Gold Occurrence (MRDS - 10018052), Jamestown District, Boulder Co., Colorado, USA",unlisted,
+L17-MED-110401,L17-118638,MED,110401,184873,"Red Spruce Occurrence, Jamestown District, Boulder Co., Colorado, USA",unlisted,
+L17-MED-110542,L17-118638,MED,110542,184889,"Unknown Gold Occurrence (MRDS - 10018024), Jamestown District, Boulder Co., Colorado, USA",unlisted,
+L18-MED-176398,L18-96924,MED,176398,125769,"King Mine, Chulafinnee District, Cleburne Co., Alabama, USA",unlisted,
+L18-MED-176399,L18-96924,MED,176399,125770,"King Placer Mine, Chulafinnee District, Cleburne Co., Alabama, USA",unlisted,
+L21-MED-12499,L21-132658,MED,12499,243238,"Duffee Mine, Woodport, Jefferson Township, Morris Co., New Jersey, USA",unlisted,magnetite
+L21-MED-12536,L21-132658,MED,12536,243239,"Fraser Mine (Frazer Mine), Woodport, Jefferson Township, Morris Co., New Jersey, USA",unlisted,magnetite
+L21-MED-12493,L21-132654,MED,12493,243229,"Dodge Mine, Milton, Jefferson Township, Morris Co., New Jersey, USA",unlisted,magnetite
+L21-MED-12877,L21-132654,MED,12877,243231,"Schofield Mine (Scofield Mine), Milton, Jefferson Township, Morris Co., New Jersey, USA",unlisted,epidote|magnetite
+L21-MED-12275,L21-132869,MED,12275,243857,"Amos Sharp's Mine, Sparta Township, Sussex Co., New Jersey, USA",unlisted,magnetite|quartz
+L21-MED-12549,L21-132869,MED,12549,243865,"Goble Mine, Sparta Township, Sussex Co., New Jersey, USA",unlisted,magnetite
+L21-MED-12476,L21-132872,MED,12476,243860,"De Camp Mine, Sparta Township, Sussex Co., New Jersey, USA",unlisted,magnetite
+L21-MED-12652,L21-132872,MED,12652,243868,"Kinney's Mine, Sparta Township, Sussex Co., New Jersey, USA",unlisted,magnetite
+L21-MED-12800,L21-132872,MED,12800,243871,"Pardee Mine (Pardee-Ogden Mine), Sparta Township, Sussex Co., New Jersey, USA",unlisted,magnetite
+L21-MED-12592,L21-132864,MED,12592,243843,"Henderson Farm Explorations, Stockholm, Hardyston Township, Sussex Co., New Jersey, USA",unlisted,magnetite
+L21-MED-13045,L21-132864,MED,13045,243847,"Woods Mine, Stockholm, Hardyston Township, Sussex Co., New Jersey, USA",unlisted,magnetite
+L21-MED-12556,L21-132892,MED,12556,243909,"Green Mines, Wawayanda Mountain, Vernon, Vernon Township, Sussex Co., New Jersey, USA",unlisted,magnetite
+L21-MED-13000,L21-132892,MED,13000,243911,"Wawayanda Mine, Wawayanda Mountain, Vernon, Vernon Township, Sussex Co., New Jersey, USA",unlisted,epidote|magnetite|titanite
+L21-MED-12374,L21-132855,MED,12374,243821,"Chapin Mine, Pochung Lake (Decker's Pond), Green Township, Sussex Co., New Jersey, USA",unlisted,magnetite|pyrite
+L21-MED-12320,L21-132855,MED,12320,243890,"Bird Mine, Vernon Township, Sussex Co., New Jersey, USA",unlisted,magnetite
+L21-MED-12445,L21-132855,MED,12445,243902,"Copperas Mine (Green's Mine), Pochuck Mountain, McAfee, Vernon Township, Sussex Co., New Jersey, USA",unlisted,magnetite|pyrite
+L31-MED-12499,L31-132658,MED,12499,243238,"Duffee Mine, Woodport, Jefferson Township, Morris Co., New Jersey, USA",unlisted,magnetite
+L31-MED-12536,L31-132658,MED,12536,243239,"Fraser Mine (Frazer Mine), Woodport, Jefferson Township, Morris Co., New Jersey, USA",unlisted,magnetite
+L31-MED-12493,L31-132654,MED,12493,243229,"Dodge Mine, Milton, Jefferson Township, Morris Co., New Jersey, USA",unlisted,magnetite
+L31-MED-12877,L31-132654,MED,12877,243231,"Schofield Mine (Scofield Mine), Milton, Jefferson Township, Morris Co., New Jersey, USA",unlisted,epidote|magnetite
+L31-MED-12275,L31-132869,MED,12275,243857,"Amos Sharp's Mine, Sparta Township, Sussex Co., New Jersey, USA",unlisted,magnetite|quartz
+L31-MED-12549,L31-132869,MED,12549,243865,"Goble Mine, Sparta Township, Sussex Co., New Jersey, USA",unlisted,magnetite
+L31-MED-12476,L31-132872,MED,12476,243860,"De Camp Mine, Sparta Township, Sussex Co., New Jersey, USA",unlisted,magnetite
+L31-MED-12652,L31-132872,MED,12652,243868,"Kinney's Mine, Sparta Township, Sussex Co., New Jersey, USA",unlisted,magnetite
+L31-MED-12800,L31-132872,MED,12800,243871,"Pardee Mine (Pardee-Ogden Mine), Sparta Township, Sussex Co., New Jersey, USA",unlisted,magnetite
+L31-MED-12592,L31-132864,MED,12592,243843,"Henderson Farm Explorations, Stockholm, Hardyston Township, Sussex Co., New Jersey, USA",unlisted,magnetite
+L31-MED-13045,L31-132864,MED,13045,243847,"Woods Mine, Stockholm, Hardyston Township, Sussex Co., New Jersey, USA",unlisted,magnetite
+L31-MED-12556,L31-132892,MED,12556,243909,"Green Mines, Wawayanda Mountain, Vernon, Vernon Township, Sussex Co., New Jersey, USA",unlisted,magnetite
+L31-MED-13000,L31-132892,MED,13000,243911,"Wawayanda Mine, Wawayanda Mountain, Vernon, Vernon Township, Sussex Co., New Jersey, USA",unlisted,epidote|magnetite|titanite
+L31-MED-12374,L31-132855,MED,12374,243821,"Chapin Mine, Pochung Lake (Decker's Pond), Green Township, Sussex Co., New Jersey, USA",unlisted,magnetite|pyrite
+L31-MED-12320,L31-132855,MED,12320,243890,"Bird Mine, Vernon Township, Sussex Co., New Jersey, USA",unlisted,magnetite
+L31-MED-12445,L31-132855,MED,12445,243902,"Copperas Mine (Green's Mine), Pochuck Mountain, McAfee, Vernon Township, Sussex Co., New Jersey, USA",unlisted,magnetite|pyrite
+L34-MED-106981,L34-87817,MED,106981,90540,"Hiltveit 02 Feldspar Quarry (Feitedalen), Hiltveit, Iveland, Aust-Agder, Norway",unlisted,beryl|quartz
+L34-MED-49717,L34-87817,MED,49717,90657,"Rossås 04 Feldspar Quarry, Rossås (Rosås), Iveland, Aust-Agder, Norway",unlisted,beryl|quartz|titanite
+L40-MRDS-10008381,L40-6049,MRDS,10008381,8479,Copper Queen,unlisted,chalcopyrite|molybdenite
+L40-MRDS-10042412,L40-6049,MRDS,10042412,41304,Copper Queen Mine,unlisted,bornite|calcite|chalcocite|chalcopyrite|covellite|cuprite|hematite|malachite|pyrite|quartz
+L40-MRDS-10070401,L40-36167,MRDS,10070401,68530,Climax Mine,unlisted,hematite|pyrite
+L40-MRDS-10070428,L40-36167,MRDS,10070428,68557,Goldstone Mine,unlisted,barite|chalcopyrite|galena|pyrite|quartz
+L45-MED-209133,L45-63295,MED,209133,5819,"Chlorite Mine, Torrington, Clive Co., New South Wales, Australia",unlisted,arsenopyrite|cassiterite|fluorite|pyrite|quartz|sphalerite
+L45-MED-243162,L45-63295,MED,243162,7870,"Chlorite Mine, Torrington District, Gough Co., New South Wales, Australia",unlisted,arsenopyrite|cassiterite|fluorite|pyrite|quartz|sphalerite
+L45-MED-209132,L45-63512,MED,209132,6066,"Split Deposit, Torrington, Clive Co., New South Wales, Australia",unlisted,quartz
+L45-MED-243166,L45-63512,MED,243166,8080,"Split Deposit - Duck Creek, Torrington District, Gough Co., New South Wales, Australia",unlisted,quartz
+L45-MED-242920,L45-63090,MED,242920,5588,"Burtons Lode (Ironstone Lode), Silent Grove, Clive Co., New South Wales, Australia",listed,arsenopyrite|cassiterite|epidote|hematite|magnetite|muscovite|pyrite|quartz|siderite
+L45-MED-18813,L45-63090,MED,18813,6021,"Pine Lodes, Torrington, Clive Co., New South Wales, Australia",listed,cassiterite|chalcanthite|magnetite|malachite|muscovite|pyrite|quartz
+L45-MED-242915,L45-62867,MED,242915,5333,"Lower Round Swamp Creek, Binghi, Clive Co., New South Wales, Australia",unlisted,cassiterite|corundum
+L45-MED-105499,L45-62867,MED,105499,5334,"Lower Round Swamp Creek Alluvials, Binghi, Clive Co., New South Wales, Australia",unlisted,cassiterite|corundum
+L46-MED-260571,L46-90258,MED,260571,100189,"Tapada E Gesteira Mine, Arga De Baixo, Caminha, Viana Do Castelo, Portugal",unlisted,arsenopyrite|chalcopyrite|pyrite|quartz
+L46-MED-261799,L46-90258,MED,261799,100192,"Tapada E Gesteira Mine, Arga De Cima, Caminha, Viana Do Castelo, Portugal",unlisted,arsenopyrite|chalcopyrite|pyrite|quartz
+L47-MED-105701,L47-82570,MED,105701,61714,"Auf Dickel (incl. Nonnental), Rockeskyll Volcanic Complex, Rockeskyll, Gerolstein, Vulkaneifel, Rhineland-Palatinate, Germany",unlisted,albite|andalusite|calcite|corundum|jarosite|magnetite|quartz|rutile|titanite
+L47-MED-290769,L47-82570,MED,290769,61722,"Rockeskyller Kopf (Kyller Kopf) Summit, Rockeskyll Volcanic Complex, Rockeskyll, Gerolstein, Vulkaneifel, Rhineland-Palatinate, Germany",unlisted,andalusite|calcite|magnetite
+L51-MED-304686,L51-87638,MED,304686,89843,"Orremyr 2 Feldspar Quarry, Orremyr, Birkenes, Aust-Agder, Norway",unlisted,quartz
+L51-MED-304688,L51-87638,MED,304688,89845,"Orremyr 4 Feldspar Quarry, Orremyr, Birkenes, Aust-Agder, Norway",unlisted,quartz
+L51-MED-304685,L51-87637,MED,304685,89842,"Orremyr 1 Feldspar Quarry, Orremyr, Birkenes, Aust-Agder, Norway",unlisted,quartz
+L51-MED-304687,L51-87637,MED,304687,89844,"Orremyr 3 Feldspar Quarry, Orremyr, Birkenes, Aust-Agder, Norway",unlisted,quartz

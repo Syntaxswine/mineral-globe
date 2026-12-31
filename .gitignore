@@ -956,3 +956,10 @@ __pycache__/
 !/source/occurrences/grove.py
 !/source/occurrences/grove.js
 !/source/occurrences/check_grove.cjs
+
+!/Vugg-Pine*.csv
+!/Vugg-Pine.json
+!/Vugg-Pine.md
+!/source/occurrences/pine.py
+!/source/occurrences/pine.js
+!/source/occurrences/check_pine.cjs

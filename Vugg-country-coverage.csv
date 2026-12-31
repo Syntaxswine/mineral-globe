@@ -11,7 +11,7 @@ AG,Antigua and Barbuda,Antigua and Barbuda,1,0,MRDS 1,Single inventory,country-l
 AR,Argentina,Argentina,3284,989,AIM 1532 · MRDS 1022 · AIQ 405 · SGA 278 · LMF 21 · LAC 14 · WU 10 · PH 1 · GCO 1,Multiple inventories,country-list,3272,35,48,14,21
 AM,Armenia,Armenia,35,0,NEU 12 · HAY 12 · MRDS 7 · WQC 4,Multiple inventories,country-list,34,7,14,0,7
 AW,Aruba,Aruba,23,16,AWM 23,Single inventory,country-list,21,0,0,0,0
-AU,Australia,Australia,78292,614,WA 21746 · VIC 17116 · QLD 16287 · NSW 9177 · TAS 5651 · SA 5411 · NTG 1218 · MRDS 543 · GA 483 · ASI 232 · WU 183 · GCO 130 · GIO 75 · DIA 34 · PH 5 · WQC 1,Multiple inventories,country-list,78001,166,245,15,151
+AU,Australia,Australia,78293,614,WA 21746 · VIC 17116 · QLD 16287 · NSW 9177 · TAS 5651 · SA 5411 · NTG 1218 · MRDS 543 · GA 483 · ASI 232 · WU 183 · GCO 130 · GIO 75 · DIA 34 · PH 5 · BPL 1 · WQC 1,Multiple inventories,country-list,78002,166,245,15,151
 AT,Austria,Austria,11991,11,ATQ 7806 · ATI 4133 · EUR 22 · MRDS 18 · PLY 11 · GIO 1,Multiple inventories,country-list,11916,42,45,28,14
 AZ,Azerbaijan,Azerbaijan,28,0,NEU 24 · MRDS 3 · GIO 1,Multiple inventories,country-list,29,9,16,0,9
 BS,Bahamas,"Bahamas, The",2,0,MRDS 2,Single inventory,country-list,1,0,0,0,0
@@ -108,7 +108,7 @@ IQ,Iraq,Iraq,22,0,MRDS 19 · MEA 2 · PH 1,Multiple inventories,country-list,22,
 IE,Ireland,Ireland,24786,13923,IAA 18547 · IAP 6007 · IEQ 211 · MRDS 12 · WU 3 · EUR 3 · EMD 2 · PH 1,Multiple inventories,country-list,24545,5,8,0,5
 IM,Isle of Man,Isle of Man,28,2,ISL 28,Single inventory,country-list,23,0,0,0,0
 IL,Israel,Israel,20,2,MRDS 11 · PH 4 · HIL 4 · MEA 1,Multiple inventories,country-list,14,21,21,1,20
-IT,Italy,Italy,6360,154,LOM 3234 · GMA 2965 · MRDS 68 · PLY 44 · EUR 38 · EMD 10 · GCO 1,Multiple inventories,country-list,6340,27,36,0,27
+IT,Italy,Italy,7276,154,LOM 3234 · GMA 2965 · TPQ 916 · MRDS 68 · PLY 44 · EUR 38 · EMD 10 · GCO 1,Multiple inventories,country-list,7256,27,36,0,27
 JM,Jamaica,Jamaica,188,0,MRDS 177 · LMF 5 · WU 3 · LAC 3,Multiple inventories,country-list,184,7,7,0,7
 JP,Japan,Japan,12012,0,GSJ 10411 · JGR 1187 · MRDS 230 · NEA 159 · ASI 23 · PH 1 · GCO 1,Multiple inventories,country-list,11758,45,46,11,34
 JE,Jersey,Jersey,3,0,ISL 3,Single inventory,country-list,3,0,0,0,0

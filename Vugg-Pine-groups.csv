@@ -1,0 +1,20 @@
+﻿key,area,host,Th,mean,rim,rim_mean,salt,CH4,n,file,page,repeat,note
+K1,Bargone,Qtz 1,170–270,207,135–180,155,2.6–5.7,x,53,m165.pdf,18,2023 A1 · same n,
+K2,Campegli,Qtz 1,170–225,187,125–180,138,2.6–4.7,0.13–0.22,58,m165.pdf,18,2023 A1 · same n,
+K3,Reppia stockwork,Qtz 1,150–205,158,120–160,142,3.1–3.9,x,70,m165.pdf,18,2023 A1 · same n,
+K4,Vigonzano,Qtz 1,290–330,312,260–310,285,7.2–9.3,x,18,m165.pdf,18,2023 A1 · same n,
+K5,Boccassuolo,Qtz 1–2,250–360,299,150–280,215,3.3–8.3,0.19–0.26,98,m165.pdf,19,2023 A1 · same n · Th combined as 150–360,Includes earlier results [38]. Two quartz generations grouped.
+K6,Campegli,Qtz 2,110–158,132,,,,x,9,m165.pdf,19,2023 A1 · same n,
+K7,Reppia stockwork,Qtz 2,122–171,146,,,3.1–4.7,0.22–0.33,41,m165.pdf,19,2023 A1 · same n,
+K8,Bargone,Qtz 3,107–118,112,,,,?,3,m165.pdf,19,2023 A1 · same n,
+K9,Boccassuolo,Qtz 3,80–160,102,,,,x,15,m165.pdf,19,2023 A1 · same n,
+K10,Reppia stockwork,Qtz 3,50–125,97,,,,?,5,m165.pdf,19,2023 A1 · same n,
+K11,Bargone,Calcite,110–135,116,,,3.1–6.6,?,13,m165.pdf,19,2023 A1 · same n,
+K12,Boccassuolo,Calcite,60–160,89,,,,x,35,m165.pdf,19,2023 A1 · same n,
+K13,Campegli,Calcite,132–169,147,,,,x,6,m165.pdf,19,2023 A1 · same n,
+A1,Reppia massive sulfide,Qtz 2,127–178,,,,2.12–3.26,0.32–0.34,48,m8.pdf,14,,Keep separate from Reppia stockwork. See Fig. A1B and §4.1.2.
+A2,Corchia,Qtz 3,69–91,,,,,?,6,m8.pdf,14,,
+A3,Corchia,Calcite,49–93,,,,2.41–4.18,x,26,m8.pdf,14,,
+A4,Casali,Qtz 1–2,110–180,,,,3.7–4.6,0.04–0.05,71,m8.pdf,14,,§4.2.2 p. 9 starts the combined methane range at 0.05. Table A1 starts at 0.04 here.
+A5,Monte Loreto,Qtz 1–2,110–190,,,,2.2–3.5,0.12–0.13,122,m8.pdf,14,,
+A6,Monte Loreto,Calcite,95–156,,,,,?,62,m8.pdf,14,,§4.2.2 p. 9 reports 95–160 °C for n = 62 at Casali–Monte Loreto. Keep both endpoints pending raw readings.

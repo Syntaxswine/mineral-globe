@@ -149,12 +149,13 @@ function groveView(focus,{go,repo,pick}){
    p(mindat(t.code)+' · '+jump('areas/'+t.window,t.window)+(t.window==='L45'?local(t.code):''))
  })
 
+ const getPine=k=>['18813','242920','242918','242921','242922'].includes(k)?p(go('pine/labels/'+k,'Compare Report 42 and the two Pine labels')):''
  if(tab==='localities')browse(p('101 Binghi locality records. Open every Geological Survey of NSW occurrence within 100 metres, including sites without mine markers.'),'Locality',t=>t.key+' · '+t.name,'105496',t=>
   title(t.name)+p('MED row '+esc(t.row)+' · '+esc(pos(t))+' · '+mindat(t.key))+
   (t.ids?p(multi('neighbours',t.ids,x=>{const s=get('neighbours',x);return s.label+' · '+s.distance_m+' m'})):warn('No occurrence inside this search radius.'))+
   (['105496','242934','105497'].includes(t.key)?
    p('The Bailiff records are 11.1 m apart. One records copper, the other a closed tin mine. Both state 50 m accuracy. '+local('105496')+' '+local('242934')+' '+local('105497'))+p(go('rift/section/'+(t.key==='105497'?t.key:'105496'),'What underlies the covellite?')):'')+
-  warn('21 of 101 have multiple neighbours. Distance alone cannot identify a working.')+p(jump('areas/L45','Binghi lists')+' '+jump('grids','Compare grids')))
+  (getPine(t.key))+warn('21 of 101 have multiple neighbours. Distance alone cannot identify a working.')+p(jump('areas/L45','Binghi lists')+' '+jump('grids','Compare grids')))
  if(tab==='neighbours')browse(p('Occurrence records and mine records have different coverage. Distances use the published coordinates.'),'Survey occurrence',t=>t.key+' · '+t.label,'105496-162123',t=>
   title(t.label+' · '+t.occ)+p(esc(t.name))+
   table([['Offset',t.distance_m+' m'],['Stated accuracy',t.accuracy],['Survey point',pos(t)],['Method',t.method],['Source',t.source],['Commodity',t.commodity],['Mine status',t.status||'No linked status'],['Occurrence row',t.ordinal]])+

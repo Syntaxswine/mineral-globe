@@ -1,5 +1,7 @@
 # Lithos · Mineral Globe
 
+[**One dot, two lodes**](https://syntaxswine.github.io/mineral-globe/#registers/pine/pools/L45-63090) Inspect eight mineral pairs that appear only when two lists are combined. [Check all 54 areas](https://syntaxswine.github.io/mineral-globe/#registers/pine/areas/L45), [compare early and late quartz](https://syntaxswine.github.io/mineral-globe/#registers/pine/groups/K5) or [open a Tuscan quarry sheet](https://syntaxswine.github.io/mineral-globe/#registers/pine/tuscany/TPQ-25). [Read the evidence and credits](Vugg-Pine.md).
+
 [**Can one growth trail hold two fluids?**](https://syntaxswine.github.io/mineral-globe/#registers/grove/groups/125) Compare copper and lead in brine and vapour, then open any point’s underlying analysis. [Check all 54 candidates](Vugg-Grove.md) and see why four placer records can mimic a growth sequence.
 
 [**Which quarry belongs at this point?**](https://syntaxswine.github.io/mineral-globe/#registers/grove/quarries/MCQ-520) Review 1,885 Moroccan entries, seven Israeli licences and two former Nigerian quarry sites. [See the coordinate decisions and credits](Vugg-Grove.md#three-kinds-of-quarry-evidence) including geoBoundaries and [© OpenStreetMap contributors](https://www.openstreetmap.org/copyright), ODbL 1.0.
@@ -418,7 +420,7 @@ Eleven surveys from **Bundesamt für Landestopografie swisstopo** and Georesourc
 
 ## Mining land and named operations
 
-[Explore satellite footprints](https://syntaxswine.github.io/mineral-globe/#footprints) or start with the [country comparison](https://syntaxswine.github.io/mineral-globe/#coverage). Tang & Werner mapped pits, waste rock, ponds and processing land. Of 74,548 original polygons, 73,913 passed our geometry and size screen. **66,006 have no public inventory position strictly inside.** Use this filter to look for gaps. One operation can have many outlines. A point just outside can still describe the same mine.
+[Explore satellite footprints](https://syntaxswine.github.io/mineral-globe/#footprints) or start with the [country comparison](https://syntaxswine.github.io/mineral-globe/#coverage). Tang & Werner mapped pits, waste rock, ponds and processing land. Of 74,548 original polygons, 73,913 passed our geometry and size screen. **66,004 have no public inventory position strictly inside.** Use this filter to look for gaps. One operation can have many outlines. A point just outside can still describe the same mine.
 
 - [Gold Ridge, Solomon Islands](https://syntaxswine.github.io/mineral-globe/#mine/SB-1) connects both USGS commodity rows to the operator’s plant coordinate. The [USGS mine reference](https://syntaxswine.github.io/mineral-globe/#mine/IPP-SLB002) falls 2.75 km away, inside the outline. Compare the [nearby footprint](https://syntaxswine.github.io/mineral-globe/#mine/TW-17386) and two later overprints on early quartz, pyrite and gold.
 - [Guinea-Bissau](https://syntaxswine.github.io/mineral-globe/#mine/TW-57521) has a trial cut inside TW-57521. The extent of the excavation and the identity of a later reported cut remain open.
@@ -576,7 +578,7 @@ Open **Check precursor broths** and pick a scenario. Every initial field has a f
 
 ## Coverage
 
-The public snapshot includes **706,983 mine and quarry records**, of which **525,824** carry an identified geographic label other than United States, including separately listed territories. One has no country. The count includes marine extraction areas. Survey coverage is uneven. Records can overlap across inventories. An abandoned or historic working may lack evidence of production. Blank commodities and dates remain unknown.
+The public snapshot includes **707,900 mine and quarry records**, of which **526,741** carry an identified geographic label other than United States, including separately listed territories. One has no country. The count includes marine extraction areas. Survey coverage is uneven. Records can overlap across inventories. An abandoned or historic working may lack evidence of production. Blank commodities and dates remain unknown.
 
 There are **280 reviewed growth observations across 134 mineral pairs and 52 records**. Each arrow has a local scope. A plus sign leaves the order unresolved. Some claims share a source passage. The 529 growth links include 245 rows with an identifiable host stage. Trapping can occur after host growth. No simulator recipes were changed.
 
