@@ -16,6 +16,7 @@ folder=Path('literature/greenland')
 doi='https://doi.org/10.5066/P1KEQASH'
 import survey_coasts, britpits
 import druk,sava,adria,tatry,carpath,sary,turgai,veld,forge
+import manto
 import orebody
 import tarn
 import rutile
@@ -32,7 +33,7 @@ import ghat
 import pamir
 import terrace
 import emirates
-placements={**orebody.PLACE,**tarn.PLACE,**rutile.PLACE,**grove.PLACE,**rift.PLACE,**ghat.PLACE,**pamir.PLACE,**terrace.PLACE,**emirates.PLACE,**wit.PLACE,**austrian.PLACE,**tanami.PLACE,**matra.PLACE,**tanzania_sites.PLACE,**pipe_sites.PLACE,**reef_sites.PLACE,**maus.PLACE,**nemunas.PLACE,**belgium.PLACE,**naito.PLACE,**anas.PLACE,**paro.PLACE,**qin.PLACE,**kalba.PLACEMENTS,**kafubu.PLACE,**erz.PLACE,**fjord.PLACE,**kachin.PLACE,**waikato.PLACE,**baksan.PLACEMENTS,**forge.PLACEMENTS,**veld.PLACEMENTS,**turgai.PLACEMENTS,**sary.PLACEMENTS,**carpath.PLACEMENTS,**tatry.PLACEMENTS,**adria.PLACEMENTS,**sava.PLACEMENTS,**druk.PLACEMENTS,**britpits.PLACED,**survey_coasts.MATCHES,'KGZ0018':'KTR-1','FJI0004':'PAC-7','SLB0002':'SB-1','GRL0001':'GL-1','GRL0003':'GL-2',**latvia.placements,**island_licences.PLACEMENTS}
+placements={**manto.PLACE,**orebody.PLACE,**tarn.PLACE,**rutile.PLACE,**grove.PLACE,**rift.PLACE,**ghat.PLACE,**pamir.PLACE,**terrace.PLACE,**emirates.PLACE,**wit.PLACE,**austrian.PLACE,**tanami.PLACE,**matra.PLACE,**tanzania_sites.PLACE,**pipe_sites.PLACE,**reef_sites.PLACE,**maus.PLACE,**nemunas.PLACE,**belgium.PLACE,**naito.PLACE,**anas.PLACE,**paro.PLACE,**qin.PLACE,**kalba.PLACEMENTS,**kafubu.PLACE,**erz.PLACE,**fjord.PLACE,**kachin.PLACE,**waikato.PLACE,**baksan.PLACEMENTS,**forge.PLACEMENTS,**veld.PLACEMENTS,**turgai.PLACEMENTS,**sary.PLACEMENTS,**carpath.PLACEMENTS,**tatry.PLACEMENTS,**adria.PLACEMENTS,**sava.PLACEMENTS,**druk.PLACEMENTS,**britpits.PLACED,**survey_coasts.MATCHES,'KGZ0018':'KTR-1','FJI0004':'PAC-7','SLB0002':'SB-1','GRL0001':'GL-1','GRL0003':'GL-2',**latvia.placements,**island_licences.PLACEMENTS}
 # Local codes are deterministic and only link within this edition.
 fields={
  'entry':'Global Entry','facility':'USGS Facility ID','country':'Country (Short Form) or Locality',

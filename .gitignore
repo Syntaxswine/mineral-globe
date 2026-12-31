@@ -1020,3 +1020,10 @@ __pycache__/
 !/source/occurrences/orebody.py
 !/source/occurrences/orebody.js
 !/source/occurrences/check_orebody.cjs
+
+!/Vugg-Manto*.csv
+!/Vugg-Manto.json
+!/Vugg-Manto.md
+!/source/occurrences/manto.py
+!/source/occurrences/manto.js
+!/source/occurrences/check_manto.cjs

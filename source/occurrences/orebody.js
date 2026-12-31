@@ -145,7 +145,7 @@ function orebodyView(focus,{go,repo,pick}){
     (tests.some(t=>+t.uses_focus)?warn('At least one comparison uses the focus mineral itself. The test is not independent.'):'')+
     p(leads.length?leads.map(viewPair).join(' '):'No one-sided replacement signature in these comparisons. Missing reports and a missing starting mineral can both hide real events.')+
     p('Eight carbonate contrasts reduce to three pairs. A follow-up using hematite adds six contrasts at three more pairs. In all six pairs the second mineral appears on the longer list. None establish growth order.')+
-    p(jump('pairs','Compare all six')+' · '+jump('events','Reference textures')+' · '+go('lavra/windows/'+r.key,'List controls')+' · '+'<a href="#mineral-layers/overprint/'+esc(r.key)+'">View on Mineral Layers</a>')+
+    p(jump('pairs','Compare all six')+' · '+jump('events','Reference textures')+' · '+go('manto/windows/'+r.key,'Veins and sulfates')+' · '+go('lavra/windows/'+r.key,'List controls')+' · '+'<a href="#mineral-layers/overprint/'+esc(r.key)+'">View on Mineral Layers</a>')+
     p(csv('tests','All 324 tests')+' · '+csv('hits','Source rows')+' · '+csv('leads','Repeated comparisons'))
   })
  }

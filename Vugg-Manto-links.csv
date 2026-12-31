@@ -1,0 +1,79 @@
+﻿key,entry,facility,name,record,division,operator,commodity,candidate,unit,listed_holder,outline,result,site
+FAC_PER0001_01-none,FAC_PER0001_01,PER0001,Mine in Tarma,10243,Junin,Compañia Minera Agregados Calcareos S.A.,Barite,,,,,No name candidate,
+FAC_PER0003_01-PEU-68,FAC_PER0003_01,PER0003,Atacocha Mine,10244,Pasco,Nexa Resources Atacocha S.A.A.,Bismuth,PEU-68,ATACOCHA,COMPAÑIA MINERA ATACOCHA S.A.A.,PEM-71,Operator,
+FAC_PER0004_01-none,FAC_PER0004_01,PER0004,El Porvenir Mine,10245,Pasco,Nexa Resources El Porvenir S.A.C.,Bismuth,,,,,No name candidate,
+FAC_PER0005_01-PEU-106,FAC_PER0005_01,PER0005,Borax Mine ,10246,Arequipa,Inkabor S.A.C.,Boron,PEU-106,BORAX,INKABOR S.A.C.,PEN-18,Position held,
+FAC_PER0002_01-none,FAC_PER0002_01,PER0002,Mercedes Mine,10255,Junin,Minera Doña Herminia S.A.,Bentonite,,,,,No name candidate,
+FAC_PER0045_01-none,FAC_PER0045_01,PER0045,Huarco Mine ,10256,Ancash,Compañia Minera Agregados Calcareos S.A.,Kaolin,,,,,No name candidate,
+FAC_PER0046_01-none,FAC_PER0046_01,PER0046,Rosa Blanca Mine ,10257,Pasco,Compañia Minera Agregados Calcareos S.A.,Kaolin,,,,,No name candidate,
+FAC_PER0019_01-none,FAC_PER0019_01,PER0019,Quellaveco Mine,10258,Moquegua,Anglo American Quellaveco S.A.,Copper,,,,,No name candidate,
+FAC_PER0020_01-PEU-64,FAC_PER0020_01,PER0020,Antamina Mine,10259,Ancash,Compañía Minera Antamina S.A.,Copper,PEU-64,ANTAMINA,COMPAÑIA MINERA ANTAMINA S.A.,PEM-67,Operation,PEU-64
+FAC_PER0021_01-PEU-83,FAC_PER0021_01,PER0021,Antapaccay Mine,10260,Cusco,Compañía Minera Antapaccay S.A.,Copper,PEU-83,ANTAPACCAY 1,COMPAÑIA MINERA ANTAPACCAY S.A.,PEM-87,Operation,PEU-83
+FAC_PER0022_01-PEU-63,FAC_PER0022_01,PER0022,Constancia Mine,10261,Cusco,HudBay Peru S.A.C.,Copper,PEU-63,CONSTANCIA,HUDBAY PERU S.A.C.,PEM-66,Check administrative area,
+FAC_PER0023_01-none,FAC_PER0023_01,PER0023,Mina Justa Mine,10262,Ica,Marcobre S.A.C.,Copper,,,,,No name candidate,
+FAC_PER0024_01-PEU-66,FAC_PER0024_01,PER0024,Toromocho Mine,10263,Junin,Minera Chinalco Perú S.A.,Copper,PEU-66,TOROMOCHO,MINERA CHINALCO PERU S.A.,PEM-69,Check administrative area,
+FAC_PER0025_01-none,FAC_PER0025_01,PER0025,Las Bambas Mine,10264,Apurimac,Minera Las Bambas S.A.,Copper,,,,,No name candidate,
+FAC_PER0026_01-none,FAC_PER0026_01,PER0026,Marcona tailings project,10265,Ica,Minera Shouxin Peru S.A.,Copper,,,,,No name candidate,
+FAC_PER0027_01-PEU-27,FAC_PER0027_01,PER0027,Cuajone Mine,10266,Moquegua,Southern Peru Copper Corp.,Copper,PEU-27,ACUMULACION CUAJONE,SOUTHERN PERU COPPER CORPORATION SUCURSAL DEL PERU,PEM-28,Operator,
+FAC_PER0028_01-PEU-19,FAC_PER0028_01,PER0028,Toquepala Mine,10267,Tacna,Southern Peru Copper Corp.,Copper,PEU-19,TOQUEPALA 1,SOUTHERN PERU COPPER CORPORATION SUCURSAL DEL PERU,PEM-20,Operator,
+FAC_PER0031_01-PEU-81,FAC_PER0031_01,PER0031,Cerro Verde Mine,10270,Arequipa,Sociedad Minera Cerro Verde S.A.A.,Copper,PEU-81,"CERRO VERDE 1,2,3",SOCIEDAD MINERA CERRO VERDE S.A.A.,PEM-84,Operation,PEU-81
+FAC_PER0032_01-PEU-38,FAC_PER0032_01,PER0032,Julcani Mine,10271,Huancavelica,Compañía de Minas Buenaventura S.A.A.,Gold,PEU-38,JULCANI,COMPAÑÍA DE MINAS BUENAVENTURA S.A.A.,PEM-39,Operation,PEU-38
+FAC_PER0033_01-PEU-31,FAC_PER0033_01,PER0033,Orcopampa Mine,10272,Arequipa,Compañía de Minas Buenaventura S.A.A.,Gold,PEU-31,ORCOPAMPA,COMPAÑÍA DE MINAS BUENAVENTURA S.A.A.,PEM-32,Operation,PEU-31
+FAC_PER0034_01-PEU-85,FAC_PER0034_01,PER0034,Tambomayo Mine,10273,Arequipa,Compañía de Minas Buenaventura S.A.A.,Gold,PEU-85,TAMBOMAYO,COMPAÑÍA DE MINAS BUENAVENTURA S.A.A.,PEM-89,Operation,PEU-85
+FAC_PER0036_01-PEU-21,FAC_PER0036_01,PER0036,Inmaculada Mine,10274,Ayacucho,Compañía Minera Ares S.A.C.,Gold,PEU-21,ACUMULACION INMACULADA 1,COMPAÑIA MINERA ARES S.A.C.,PEM-22,Operation,PEU-21
+FAC_PER0038_01-none,FAC_PER0038_01,PER0038,Marañon Mine,10275,La Libertad,Compañía Minera Poderosa S.A.,Gold,,,,,No name candidate,
+FAC_PER0039_01-none,FAC_PER0039_01,PER0039,Santa Maria Mine,10276,La Libertad,Compañía Minera Poderosa S.A.,Gold,,,,,No name candidate,
+FAC_PER0040_01-PEU-55,FAC_PER0040_01,PER0040,Retamas Mine,10277,La Libertad,Minera Aurifera Retamas S.A.,Gold,PEU-55,RETAMAS,MINERA AURIFERA RETAMAS S.A.,PEM-58,Operation,PEU-55
+FAC_PER0041_01-PEU-11,FAC_PER0041_01,PER0041,Alto Chicama Mine,10278,La Libertad,Minera Boroo Misquichilca S.A.,Gold,PEU-11,ACUMULACION ALTO CHICAMA,MINERA BARRICK MISQUICHILCA S.A.,PEM-11,Operator,
+FAC_PER0042_01-none,FAC_PER0042_01,PER0042,Yanacocha Mine,10279,Cajamarca,Minera Yanacocha S.R.L.,Gold,,,,,No name candidate,
+FAC_PER0043_01-PEU-20,FAC_PER0043_01,PER0043,Shahuindo Mine,10280,Cajamarca,Shahuindo S.A.C.,Gold,PEU-20,ACUMULACION SHAHUINDO,SHAHUINDO S.A.C.,PEM-21,Operation,PEU-20
+FAC_PER0026_02-none,FAC_PER0026_02,PER0026,Marcona tailings project,10281,Ica,Minera Shouxin Peru S.A.,Iron ore,,,,,No name candidate,
+FAC_PER0047_01-PEU-115,FAC_PER0047_01,PER0047,Lucita I Mine ,10284,Piura,Andalucita S.A.,Kyanite and related materials,PEU-115,LUCITA I,ANDALUCITA S.A.,PEN-8,Outline unresolved,
+FAC_PER0048_01-PEU-78,FAC_PER0048_01,PER0048,Uchucchacua Mine,10285,Lima,Compañía de Minas Buenaventura S.A.A.,Lead,PEU-78,UCHUCCHACUA,COMPAÑÍA DE MINAS BUENAVENTURA S.A.A.,PEM-81,Operation,PEU-78
+FAC_PER0049_01-PEU-37,FAC_PER0049_01,PER0049,Animon Mine,10286,Pasco,Compañía Minera Chungar S.A.C.,Lead,PEU-37,ACUMULACION ANIMON,COMPAÑIA MINERA CHUNGAR S.A.C.,PEM-38,Department,
+FAC_PER0049_01-PEU-45,FAC_PER0049_01,PER0049,Animon Mine,10286,Pasco,Compañía Minera Chungar S.A.C.,Lead,PEU-45,ANIMON,COMPAÑIA MINERA CHUNGAR S.A.C.,PEM-46,Operation,PEU-45
+FAC_PER0050_01-PEU-72,FAC_PER0050_01,PER0050,Alpamarca Mine,10287,Junin,Compañía Minera Chungar S.A.C.,Lead,PEU-72,ALPAMARCA,COMPAÑIA MINERA CHUNGAR S.A.C.,PEM-75,Operation,PEU-72
+FAC_PER0051_01-none,FAC_PER0051_01,PER0051,El Porvenir Mine,10288,Pasco,Nexa Resources El Porvenir S.A.C.,Lead,,,,,No name candidate,
+FAC_PER0052_01-PEU-68,FAC_PER0052_01,PER0052,Atacocha Mine,10289,Pasco,Nexa Resources Atacocha S.A.A.,Lead,PEU-68,ATACOCHA,COMPAÑIA MINERA ATACOCHA S.A.A.,PEM-71,Operator,
+FAC_PER0053_01-PEU-67,FAC_PER0053_01,PER0053,Cerro Lindo Mine,10290,Ica,Nexa Resources Peru S.A.A.,Lead,PEU-67,CERRO LINDO,COMPAÑÍA MINERA MILPO S.A.A.,PEM-70,Operator,
+FAC_PER0054_01-none,FAC_PER0054_01,PER0054,Yauli Mines,10291,Junin,Volcan Compañía Minera S.A.A.,Lead,,,,,No name candidate,
+FAC_PER0082_01-PEU-24,FAC_PER0082_01,PER0082,Raura Mine,10292,Huanuco,Compania Minera Raura S.A.,Lead,PEU-24,ACUMULACION RAURA,COMPAÑIA MINERA RAURA S.A.,PEM-25,Outline unresolved,
+FAC_PER0019_02-none,FAC_PER0019_02,PER0019,Quellaveco Mine,10293,Moquegua,Anglo American Quellaveco S.A.,Molybdenum,,,,,No name candidate,
+FAC_PER0020_02-PEU-64,FAC_PER0020_02,PER0020,Antamina Mine,10294,Ancash,Compañía Minera Antamina S.A.,Molybdenum,PEU-64,ANTAMINA,COMPAÑIA MINERA ANTAMINA S.A.,PEM-67,Operation,PEU-64
+FAC_PER0022_02-PEU-63,FAC_PER0022_02,PER0022,Constancia Mine,10295,Cusco,HudBay Peru S.A.C.,Molybdenum,PEU-63,CONSTANCIA,HUDBAY PERU S.A.C.,PEM-66,Check administrative area,
+FAC_PER0024_02-PEU-66,FAC_PER0024_02,PER0024,Toromocho Mine,10296,Junin,Minera Chinalco Perú S.A.,Molybdenum,PEU-66,TOROMOCHO,MINERA CHINALCO PERU S.A.,PEM-69,Check administrative area,
+FAC_PER0025_02-none,FAC_PER0025_02,PER0025,Las Bambas Mine,10297,Apurimac,Minera Las Bambas S.A.,Molybdenum,,,,,No name candidate,
+FAC_PER0027_02-PEU-27,FAC_PER0027_02,PER0027,Cuajone Mine,10298,Moquegua,Southern Peru Copper Corp.,Molybdenum,PEU-27,ACUMULACION CUAJONE,SOUTHERN PERU COPPER CORPORATION SUCURSAL DEL PERU,PEM-28,Operator,
+FAC_PER0028_02-PEU-19,FAC_PER0028_02,PER0028,Toquepala Mine,10299,Tacna,Southern Peru Copper Corp.,Molybdenum,PEU-19,TOQUEPALA 1,SOUTHERN PERU COPPER CORPORATION SUCURSAL DEL PERU,PEM-20,Operator,
+FAC_PER0031_02-PEU-81,FAC_PER0031_02,PER0031,Cerro Verde Mine,10300,Arequipa,Sociedad Minera Cerro Verde S.A.A.,Molybdenum,PEU-81,"CERRO VERDE 1,2,3",SOCIEDAD MINERA CERRO VERDE S.A.A.,PEM-84,Operation,PEU-81
+FAC_PER0070_01-PEU-93,FAC_PER0070_01,PER0070,Bayovar Mine,10301,Piura,Compañia Minera Miski Mayo S.R.L.,Phosphate rock,PEU-93,BAYOVAR Nº 9,FOSFATOS DEL PACIFICO S.A.,PEN-33,Operator,
+FAC_PER0070_01-PEU-95,FAC_PER0070_01,PER0070,Bayovar Mine,10301,Piura,Compañia Minera Miski Mayo S.R.L.,Phosphate rock,PEU-95,BAYOVAR Nº 12,JUAN PAULO QUAY S.A.C.,PEN-35,Operator,
+FAC_PER0070_01-PEU-114,FAC_PER0070_01,PER0070,Bayovar Mine,10301,Piura,Compañia Minera Miski Mayo S.R.L.,Phosphate rock,PEU-114,BAYOVAR 2,COMPAÑIA MINERA MISKI MAYO S.R.L.,PEN-9,Operation,PEU-114
+FAC_PER0020_03-PEU-64,FAC_PER0020_03,PER0020,Antamina Mine,10303,Ancash,Compañía Minera Antamina S.A.,Silver,PEU-64,ANTAMINA,COMPAÑIA MINERA ANTAMINA S.A.,PEM-67,Operation,PEU-64
+FAC_PER0032_02-PEU-38,FAC_PER0032_02,PER0032,Julcani Mine,10304,Huancavelica,Compañía de Minas Buenaventura S.A.A.,Silver,PEU-38,JULCANI,COMPAÑÍA DE MINAS BUENAVENTURA S.A.A.,PEM-39,Operation,PEU-38
+FAC_PER0033_02-PEU-31,FAC_PER0033_02,PER0033,Orcopampa Mine,10305,Arequipa,Compañía de Minas Buenaventura S.A.A.,Silver,PEU-31,ORCOPAMPA,COMPAÑÍA DE MINAS BUENAVENTURA S.A.A.,PEM-32,Operation,PEU-31
+FAC_PER0034_02-PEU-85,FAC_PER0034_02,PER0034,Tambomayo Mine,10306,Arequipa,Compañía de Minas Buenaventura S.A.A.,Silver,PEU-85,TAMBOMAYO,COMPAÑÍA DE MINAS BUENAVENTURA S.A.A.,PEM-89,Operation,PEU-85
+FAC_PER0036_02-PEU-21,FAC_PER0036_02,PER0036,Inmaculada Mine,10307,Ayacucho,Compañía Minera Ares S.A.C.,Silver,PEU-21,ACUMULACION INMACULADA 1,COMPAÑIA MINERA ARES S.A.C.,PEM-22,Operation,PEU-21
+FAC_PER0048_02-PEU-78,FAC_PER0048_02,PER0048,Uchucchacua Mine,10308,Lima,Compañía de Minas Buenaventura S.A.A.,Silver,PEU-78,UCHUCCHACUA,COMPAÑÍA DE MINAS BUENAVENTURA S.A.A.,PEM-81,Operation,PEU-78
+FAC_PER0049_02-PEU-37,FAC_PER0049_02,PER0049,Animon Mine,10309,Pasco,Compañía Minera Chungar S.A.C.,Silver,PEU-37,ACUMULACION ANIMON,COMPAÑIA MINERA CHUNGAR S.A.C.,PEM-38,Department,
+FAC_PER0049_02-PEU-45,FAC_PER0049_02,PER0049,Animon Mine,10309,Pasco,Compañía Minera Chungar S.A.C.,Silver,PEU-45,ANIMON,COMPAÑIA MINERA CHUNGAR S.A.C.,PEM-46,Operation,PEU-45
+FAC_PER0050_02-PEU-72,FAC_PER0050_02,PER0050,Alpamarca Mine,10310,Junin,Compañía Minera Chungar S.A.C.,Silver,PEU-72,ALPAMARCA,COMPAÑIA MINERA CHUNGAR S.A.C.,PEM-75,Operation,PEU-72
+FAC_PER0054_02-none,FAC_PER0054_02,PER0054,Yauli Mines,10311,Junin,Volcan Compañía Minera S.A.A.,Silver,,,,,No name candidate,
+FAC_PER0043_02-PEU-20,FAC_PER0043_02,PER0043,Shahuindo Mine,10312,Cajamarca,Shahuindo S.A.C.,Silver,PEU-20,ACUMULACION SHAHUINDO,SHAHUINDO S.A.C.,PEM-21,Operation,PEU-20
+FAC_PER0074_01-PEU-66,FAC_PER0074_01,PER0074,Toromocho Mine,10316,Junin,Minera Chinalco Perú S.A.,"Stone, size and shape unspecified",PEU-66,TOROMOCHO,MINERA CHINALCO PERU S.A.,PEM-69,Check administrative area,
+FAC_PER0075_01-PEU-18,FAC_PER0075_01,PER0075,San Rafael Mine,10317,Puno,Minsur S.A.,Tin,PEU-18,NUEVA ACUMULACION QUENAMARI-SAN RAFAEL,MINSUR S.A.,PEM-19,Operation,PEU-18
+FAC_PER0077_01-none,FAC_PER0077_01,PER0077,Reaprovechamiento de Relaves B2 site,10319,Puno,Minsur S.A.,Tin,,,,,No name candidate,
+FAC_PER0020_04-PEU-64,FAC_PER0020_04,PER0020,Antamina Mine,10322,Ancash,Compañía Minera Antamina S.A.,Zinc,PEU-64,ANTAMINA,COMPAÑIA MINERA ANTAMINA S.A.,PEM-67,Operation,PEU-64
+FAC_PER0024_03-PEU-66,FAC_PER0024_03,PER0024,Toromocho Mine,10323,Junin,Minera Chinalco Perú S.A.,Zinc,PEU-66,TOROMOCHO,MINERA CHINALCO PERU S.A.,PEM-69,Check administrative area,
+FAC_PER0026_03-none,FAC_PER0026_03,PER0026,Marcona tailings project,10324,Ica,Minera Shouxin Peru S.A.,Zinc,,,,,No name candidate,
+FAC_PER0048_03-PEU-78,FAC_PER0048_03,PER0048,Uchucchacua Mine,10325,Lima,Compañía de Minas Buenaventura S.A.A.,Zinc,PEU-78,UCHUCCHACUA,COMPAÑÍA DE MINAS BUENAVENTURA S.A.A.,PEM-81,Operation,PEU-78
+FAC_PER0049_03-PEU-37,FAC_PER0049_03,PER0049,Animon Mine,10326,Pasco,Compañía Minera Chungar S.A.C.,Zinc,PEU-37,ACUMULACION ANIMON,COMPAÑIA MINERA CHUNGAR S.A.C.,PEM-38,Department,
+FAC_PER0049_03-PEU-45,FAC_PER0049_03,PER0049,Animon Mine,10326,Pasco,Compañía Minera Chungar S.A.C.,Zinc,PEU-45,ANIMON,COMPAÑIA MINERA CHUNGAR S.A.C.,PEM-46,Operation,PEU-45
+FAC_PER0050_03-PEU-72,FAC_PER0050_03,PER0050,Alpamarca Mine,10327,Junin,Compañía Minera Chungar S.A.C.,Zinc,PEU-72,ALPAMARCA,COMPAÑIA MINERA CHUNGAR S.A.C.,PEM-75,Operation,PEU-72
+FAC_PER0051_02-none,FAC_PER0051_02,PER0051,El Porvenir Mine,10328,Pasco,Nexa Resources El Porvenir S.A.C.,Zinc,,,,,No name candidate,
+FAC_PER0052_02-PEU-68,FAC_PER0052_02,PER0052,Atacocha Mine,10329,Pasco,Nexa Resources Atacocha S.A.A.,Zinc,PEU-68,ATACOCHA,COMPAÑIA MINERA ATACOCHA S.A.A.,PEM-71,Operator,
+FAC_PER0053_02-PEU-67,FAC_PER0053_02,PER0053,Cerro Lindo Mine,10330,Ica,Nexa Resources Peru S.A.A.,Zinc,PEU-67,CERRO LINDO,COMPAÑÍA MINERA MILPO S.A.A.,PEM-70,Operator,
+FAC_PER0054_03-none,FAC_PER0054_03,PER0054,Yauli Mines,10331,Junin,Volcan Compañía Minera S.A.A.,Zinc,,,,,No name candidate,
+FAC_PER0080_01-PEU-32,FAC_PER0080_01,PER0080,Catalina Huanca Mine,10332,Ayacucho,Catalina Huanca Sociedad Minera S.A.C.,Zinc,PEU-32,CATALINA HUANCA,CATALINA HUANCA SOCIEDAD MINERA S.A.C.,PEM-33,Operation,PEU-32
+FAC_PER0081_01-none,FAC_PER0081_01,PER0081,Tajo Abierto Mine,10333,Pasco,Sociedad Minera El Brocal S.A.A.,Zinc,,,,,No name candidate,
+FAC_PER0082_02-PEU-24,FAC_PER0082_02,PER0082,Raura Mine,10334,Huanuco,Compania Minera Raura S.A.,Zinc,PEU-24,ACUMULACION RAURA,COMPAÑIA MINERA RAURA S.A.,PEM-25,Outline unresolved,
