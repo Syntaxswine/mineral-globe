@@ -1027,3 +1027,10 @@ __pycache__/
 !/source/occurrences/manto.py
 !/source/occurrences/manto.js
 !/source/occurrences/check_manto.cjs
+
+!/Vugg-Landing*.csv
+!/Vugg-Landing.md
+!/Vugg-Landing.json
+!/source/occurrences/landing.py
+!/source/occurrences/landing.js
+!/source/occurrences/check_landing.cjs

@@ -1,0 +1,15 @@
+﻿file,url,bytes,sha256
+bim27/partA.pdf,https://www.barbadosparliament.com/uploads/sittings/attachments/Barbados%20Physical%20Development%20Plan%20Amendment%20October%202023%20-%20Part%20A.pdf,50229230,30d60e66f8de882b44cabd080f8f3e4794ffae45c1d87eb17d3c2f9ccd4e3554
+bim27/coast.tif,https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N13_00_W060_00_DEM/Copernicus_DSM_COG_10_N13_00_W060_00_DEM.tif,1948140,4279be5b99bb76a28c1972005ed6a2d70ff023fa42643e9002ad57110acc42af
+bim27/brb.json,https://www.geoboundaries.org/api/current/gbOpen/BRB/ADM0/,2205,d37a84fab78ba4b19c2600c915721224a8af3684a6aa60b4923c97b626d54283
+bim27/brb.geojson,https://www.geoboundaries.org/data/snapshots/64c2d8ecd0fe8481558ab931dbeeb8a5f74353ee79406e3b10576d22fb4e03ed/gbOpen/BRB/ADM0/geoBoundaries-BRB-ADM0.geojson,32530,1a938976be095307ef3c5129b9012fdf54633aad54c01d642a45334010e2c78d
+bim27/parish.json,https://www.geoboundaries.org/api/current/gbOpen/BRB/ADM1/,2203,c029d8d0cfd2d7b51ed01d4aae978ce709e6323d66d38f4ea3600b9a047048ef
+bim27/parish.geojson,https://www.geoboundaries.org/data/snapshots/64c2d8ecd0fe8481558ab931dbeeb8a5f74353ee79406e3b10576d22fb4e03ed/gbOpen/BRB/ADM1/geoBoundaries-BRB-ADM1.geojson,43618,8da1479d53f2373766f65b50f5b1afee02e752b7b2a2c11ab5f0f785715473fb
+bim27/ICZM.pdf,https://coastal.gov.bb/wp-content/uploads/2023/04/ICZM-Plan_Vol2_Seg2_Final.pdf,2255109,e34502d6efb9d51c35b195bc3c0a85838d477a59813ab630c72bdba2bbbd701e
+bim27/donovan.pdf,https://www.mona.uwi.edu/geoggeol/JamGeolSoc/CJES%20Web%20page/CJESpdf/CJES%2038-3%20-%20Donovan.pdf,324274,4e990ddc01a658e022a68928d4b51325afef0d615c47a0e428ddc0bac5487bec
+bim27/myb24.pdf,https://pubs.usgs.gov/myb/vol3/2024/myb3-2024-barbados.pdf,207812,ce23a1294f00e72d164b28b11243664ca095daefaa494160b86bc544e688aa71
+bim27/boletin.pdf,https://www.semineral.es/websem/PdfServlet?archivo=Bol_Soc_Esp_Min_23_EJ.pdf&mod=archivos&subMod=publicaciones,13027092,21eeeaff2a004affb0cf1836c2f2eb698fc19525cc6e53a3a65a846595208b81
+bim27/lillo.pdf,https://etheses.whiterose.ac.uk/id/eprint/12721/1/247977.pdf,17430215,c630e289b671752bc6ce81297298ab4ed5bcb144974ced00f1170b8e80b21138
+bim27/elcobre.pdf,https://diposit.ub.edu/server/api/core/bitstreams/73261180-bea1-40fc-a0c7-19c539bf5c6d/content,2382263,cdf99fb1bbbbd4920d148c890a5ed1f3cc0022f7c196221b92dc286aab346965
+portal72/oz.pdf,https://pmi.spmi.ru/pmi/article/download/14861/14731,1968188,b6977547c56b730f082c449bd9c4be8d1511954ec3fae4181337a459e6a5d3b3
+mrds.zip,https://mrdata.usgs.gov/mrds/,25791223,31be4baaa86b082787bc74989146183db21badf7157db39b3f0a6fe0b38a5477

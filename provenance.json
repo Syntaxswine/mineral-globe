@@ -3,38 +3,38 @@
     {
       "file": "Vugg-index-001.js",
       "bytes": 25165861,
-      "sha256": "724a6ecf9fa29662a0312d80d6fd917e9c3a3e4566eb6467326e14bfd2ca7088"
+      "sha256": "071751e2f11e9c8de89e6ae589b891908b7d5cd7f9fd8efbeca5d1b6a19aa1a4"
     },
     {
       "file": "Vugg-index-002.js",
       "bytes": 25165861,
-      "sha256": "333543c1999bf68519bd63a80eaac83d8cbb68cda0befe7a84bda5612bf53be1"
+      "sha256": "1242cc4d5a5ff5f1553edaabae4d9b3a125cabfe2ab09048dc83be26c9a7b74c"
     },
     {
       "file": "Vugg-index-003.js",
       "bytes": 25165861,
-      "sha256": "ab358794d192ce98ee4904af28689a94ce1ff80219e0a73e0551c7ae8ab8b22c"
+      "sha256": "00af19290684f5942478125d7475620bdb065e98cfb6832ea1dffca97552fb0e"
     },
     {
       "file": "Vugg-index-004.js",
-      "bytes": 3025469,
-      "sha256": "b4316fcdc1a6ecfa731e824f65d27872e0c24bbca706260d47db2dbb345a9329"
+      "bytes": 3026677,
+      "sha256": "e5ba4327fcf03b2a8dc002d53c3aa6ed74f41bcadf7024e094cf55c8f51e9604"
     }
   ],
-  "offline_sha256": "791c3e590172f136fb2a962057d5116475c68f68ce1b82bbb42e82fdaefb9de4",
-  "offline_bytes": 149735116,
+  "offline_sha256": "53b3626373c77f14ff73f1aa05f52c260d001da4434dd20592d909eaa86d7405",
+  "offline_bytes": 149778777,
   "download_page_sha256": "396389c02dc07b18a1de6232b6c280a5c07967e08f8ad6e7930ff0dfee1da726",
   "mine_encoding": "point-columns-1",
-  "logical_mines_sha256": "fa63b3661452440b110606bfdb9dc9dcb6b0f7c1c7711645fea0fb44599b805e",
-  "regional_records": 612097,
+  "logical_mines_sha256": "e6e078df2c222fcc25883c53b30faf1200699c86de20e01be37690dda1a162a3",
+  "regional_records": 612128,
   "footprints": 73913,
   "maus_areas": 44927,
   "maus_pairs": 28626,
   "footprint_pairs": 20867,
   "separate_openings": 8619,
-  "mine_records": 780705,
-  "positions": 781255,
-  "non_US": 599546,
+  "mine_records": 780735,
+  "positions": 781285,
+  "non_US": 599576,
   "excluded_inventories": [
     "BC",
     "NODD",
@@ -573,7 +573,7 @@
     "Vugg-Kukulbey-mines.csv": "6ef0ab7a625d9ea2284227fb812b8be691507deb3b8c8300183a08cc51016748",
     "Vugg-Bukuka-trace.csv": "1712ab0e7f5c68d081ff5e5a4b2e53ccbc44ddcf7802ed406384c5d6d9934062",
     "Vugg-Kukulbey.csv": "3f32749a3a6305fd40e203719330f812d2db73068fd5511a19816e4d9b385e03",
-    "Vugg-country-coverage.csv": "9778cc8a64467f2a9cd1d0dfd52601a9796a4599149748cd52c3e75b53a8662b",
+    "Vugg-country-coverage.csv": "b9cf80a015892ac59198f3532219a2fd162b40bd11ec6f0242a4963e637b38ef",
     "Vugg-Greenland.csv": "f4fed0135f3fdad2580cca4347fe94126a18b4e6a55702ac6245c9461e0e758c",
     "Vugg-Latvia.csv": "539843f6123a5c53c2a7c748ce9fd6b3ba91aedc974f501cdcc880636ac4201c",
     "Vugg-IPIS-sites.csv": "b7859d7ee95df7b772cd68d8cd65b4fb901fc1aecfb1899cd94d789f93457f4d",
@@ -782,7 +782,7 @@
     "Vugg-Bukuka-catalogue.csv": "27457cda6767cd2076628ed26b94b202e347846fcc2f543adb8104f4dc704b51",
     "Vugg-Latvia-areas.csv": "a706ea57e59f34726fd43c53460b0c25666ee74af79cae5a297daaa2ae0e88a4",
     "Vugg-Yearbook.csv": "71010e3d1a476432b6022327b855f46512e504b302c9f012b6fce9ab1d8fb981",
-    "Vugg-point-review.csv": "c6c6149c8b8bf63e938ebe8805ccba1f63dfe11ef6afd0419a0fe34727cf89dc",
+    "Vugg-point-review.csv": "41f6118b3c251d78c1a0caf153a6e7db6ac5dd27625127b99cf9b7277de1ecdf",
     "Vugg-Ivigtut.csv": "a2d3fd53f83a2f1dabe3525fd9ecb38e09cb1f4a7c7c953bd7ac2bbc8ee3623f",
     "Vugg-Portugal.csv": "f35e682bdc093ba7106762d185519aa527a49394ebbac33feec63868ab918b9e",
     "Vugg-CVC-workings.csv": "58a55827bd26d2ae06b638095426a35267f7aed61980d7885241d585e1fa0d65",
@@ -807,7 +807,7 @@
     "Vugg-growth-chemistry.csv": "867bc0fc990fd46fb99763369e917165b79919db78315ee7a5a4a2b8b3c14be2",
     "Vugg-paragenesis.csv": "8061919732b5cb0bbc73080dc0f800d7c82d3a781588e032128405dbf22abfd9",
     "Vugg-facilities.csv": "30e6e71193054ae2404d84efddafe7ce05b21c6990a4e44aaad37a1deb6b5f11",
-    "Vugg-regional-sources.csv": "baebae168ccc0f7bc874ba73095ddb0bacb35aa0d5cf4a5f0a46619b4dc3a76d",
+    "Vugg-regional-sources.csv": "d5b6681bf87b79a246ea7a321e08838bb16e60f77c0646bc690a209851fb5b6b",
     "Vugg-sources.csv": "6f2e6a915c912ac1c023b5f5e81156965ae60c8d0752b0171e27ab025b4357f8",
     "Vugg-study-localities.csv": "acc3816f2ad0dcfe6d1e1a661869884e99a233abc002aab77eacff49e42e9630"
   },
@@ -1094,6 +1094,23 @@
     "Vugg-Facet-totals.csv": "542acf79490a32317efe82ffa33a50b02f47fe0af61824de78d45eccb014eb39",
     "Vugg-Facet-windows.csv": "8e081c554263dc67a6bfc25d27f523aed1ff7acb936439ac787f91cc22db3025",
     "Vugg-Facet.json": "efe15cbccb33787eee0ea93276ac806a152b2a703378d475f7b3757120d18fba"
+  },
+  "landing_audits": {
+    "Vugg-Landing-checks.csv": "afaca24a2ecae6a8a66103ef52cd918bb453b47a6e36c91ebe3f57b464c69856",
+    "Vugg-Landing-controls.csv": "468e98de002eb464c05f1c1314fa93016a1d01b3c68ed211c3791e40fdeee48a",
+    "Vugg-Landing-correction.csv": "b53941eb88ca4dbc3cdff4546221f6e38757d1c0efb1c4e03346d5dbdcfac845",
+    "Vugg-Landing-edx.csv": "04010fca21d7f1ab0b8c36e25d87b38c0da7625480c87617c1cbbf0bd072fd7a",
+    "Vugg-Landing-factors.csv": "aa1394ce87ddbdc28556b726f8781a47cb33dc0d5e5e82e5533fc52ddfd57e5c",
+    "Vugg-Landing-fits.csv": "e49a2fdf1bfcb83e0f0204332c069440b6286f71919a333fb6ed64058410b9b2",
+    "Vugg-Landing-fluids.csv": "c275e49fd3d8a353dba6afe6ef6c3c70298beed4625a6af1b10910ebd466e436",
+    "Vugg-Landing-growth.csv": "ea67fa341c5f26bf7808076d626d07f82acbc71d82fceeba66dbfa5164704b1a",
+    "Vugg-Landing-pages.csv": "00923935e40f967e5a8e43a5e40bd86405f56b41f71234573e7fe4c41f871c4b",
+    "Vugg-Landing-quartz.csv": "cba906ef38883638956d62cb9324784bacbb27fc15840c52384a4a17ab03739a",
+    "Vugg-Landing-section.csv": "19250ec6eb61ee88a6e004c58e87a289880378f14919779812c47ca0ae4b79cd",
+    "Vugg-Landing-sites.csv": "affbefbf6100fe485e598520f87c923fa129fe8c459613e49144f1f9f8e725f6",
+    "Vugg-Landing-sources.csv": "4ecf5b65908459d7abd5f753c26ae7ea4eee2c170d770d1d47f539990ace9f63",
+    "Vugg-Landing-terrain.csv": "8d69bd1146f40caff295804c71ef464e59b77564623bbfc1c195709b8b087401",
+    "Vugg-Landing.json": "7a253c1e3c0c2b3c6740185725bf028c66b792a123282bcf092d3c75ed4d5daa"
   },
   "manto_audits": {
     "Vugg-Manto-cells.csv": "ff7dbdfa0e83106eeebd889542913c50a5c1fb22dfd37faf4a1be2e4320cb297",
@@ -1894,9 +1911,9 @@
       "staged": 245
     }
   },
-  "archive_sha256": "df87415206a7466b00b83bcc8f14e3f695902ea9ec63b4668b927b04c03ee6d3",
+  "archive_sha256": "081e099fad8b7133cceb60b571293c2b77cb01a194da1762219b5f3438296de5",
   "payload_sha256": {
-    "mines.gz": "99fa6188fc97af0fe9bdded25579af6fc9d0779b86903eae4f74818dd4fba3ef",
+    "mines.gz": "598598c4e49015b7d45ce07c90ed049649e2e8f44a0da438bd9bc08aea08ee2e",
     "network.gz": "39c6d88ba6fa856bc14112267292638eba2f4384bb1fc505f109eb8d593ce804",
     "catalog.gz": "811b1e3e6c5e28be52ff7f11be104adfd630598c47c04da34f4627cbefa71a35",
     "supplement.gz": "705fcff8b3211dd5a9a42904e378f16bbbc4ac22e81f0d7af833418d8cd14eca"

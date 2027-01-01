@@ -261,6 +261,8 @@ def generate():
     austrian.register(put,links)
     import wit
     wit.register(put,links)
+    import landing
+    landing.register(put,links)
     import manto
     manto.register(put,links)
     import orebody

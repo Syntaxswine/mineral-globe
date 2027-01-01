@@ -1,5 +1,9 @@
 # Lithos · Mineral Globe
 
+[**One sheet, two corrections**](https://syntaxswine.github.io/mineral-globe/#registers/landing/factors/51919-Te) · Compare 578 raw and printed temperatures in a Spanish thesis. [See what a frozen inclusion can tell us](https://syntaxswine.github.io/mineral-globe/#registers/landing/quartz/LC129-10-01), then separate two deposits called El Cobre in [Spain](https://syntaxswine.github.io/mineral-globe/#registers/landing/fluids/Ib) and [Cuba](https://syntaxswine.github.io/mineral-globe/#registers/landing/growth/CU3).
+
+[**Read a quarry map at two scales**](https://syntaxswine.github.io/mineral-globe/#registers/landing/sites/BBQ-11) · Check 31 marked areas on Barbados, the [conflicting Arawak coordinates](https://syntaxswine.github.io/mineral-globe/#registers/landing/checks/10062303) and a five-pixel fragment. In Siberia, count bands in a [1946 section through pit 18](https://syntaxswine.github.io/mineral-globe/#registers/landing/section/14). [Sources and repeatable tests](Vugg-Landing.md).
+
 [**The last mineral on the list**](https://syntaxswine.github.io/mineral-globe/#registers/manto/plaka/10476-269588) · Two Greek sulfate localities share 49 of 50 names. Trace a photographed overprint at Hilarion, [compare copper across vein stages](https://syntaxswine.github.io/mineral-globe/#registers/manto/contrasts/Cu-2-Quartz) at Morococha and [check all 54 areas](Vugg-Manto.md).
 
 [**Peru through two inventories**](https://syntaxswine.github.io/mineral-globe/#registers/manto/workings/PEL-2194) · Follow 6,043 legacy IDs. See why a working can change classification without moving, and why a [production point](https://syntaxswine.github.io/mineral-globe/#registers/manto/units/PEU-16) can lie inside another mine’s outline.
@@ -618,7 +622,7 @@ Open **Check precursor broths** and pick a scenario. Every initial field has a f
 
 ## Coverage
 
-The public snapshot includes **780,705 mine and quarry records**, of which **599,546** carry an identified geographic label other than United States, including separately listed territories. One has no country. The count includes marine extraction areas. Survey coverage is uneven. Records can overlap across inventories. An abandoned or historic working may lack evidence of production. Blank commodities and dates remain unknown.
+The public snapshot includes **780,735 mine and quarry records**, of which **599,576** carry an identified geographic label other than United States, including separately listed territories. One has no country. The count includes marine extraction areas. Survey coverage is uneven. Records can overlap across inventories. An abandoned or historic working may lack evidence of production. Blank commodities and dates remain unknown.
 
 There are **280 reviewed growth observations across 134 mineral pairs and 52 records**. Each arrow has a local scope. A plus sign leaves the order unresolved. Some claims share a source passage. The 529 growth links include 245 rows with an identifiable host stage. Trapping can occur after host growth. No simulator recipes were changed.
 
