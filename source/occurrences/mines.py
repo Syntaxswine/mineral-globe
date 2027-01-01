@@ -385,6 +385,8 @@ import nemunas
 payload['nemunas']=nemunas.build(regional.mine_surveys.table)
 import paro
 payload['paro']=paro.build(regional.mine_surveys.table)
+import cairn
+payload['cairn']=cairn.pack()
 data=json.dumps(payload,ensure_ascii=False,separators=(',',':'),allow_nan=False).encode()
 Path('mines.gz').write_bytes(gzip.compress(data,compresslevel=5,mtime=0))
 print(json.dumps(manifest,indent=2),len(data),Path('mines.gz').stat().st_size)

@@ -1,5 +1,7 @@
 # Vugg mineral and fluid evidence
 
+[Names and Bikita fluids](Vugg-Cairn.md) screens 49,172 GeoNames features independently of the mine inventory. Of these, 49,027 pass a map screen, 14,745 outside the US. All 49,171 country-coded lines match their national files. Keep 145 holds visible. At Bikita, preserve 50 reported element shares, four exclusions, 15 thermal rows and seven separate texture relations. The Li rank reversal after excluding Na and Cs from both denominators concerns relative shares only.
+
 [Paraguay and Brazilian veins](Vugg-Parana.md) adds 235 VMME permit records (PYC) at 223 distinct points, keeps 17 positions in review, and compares 56 pairs of orders. The independent Brazil study adds 13 growth relations, 34 thermal assemblages, 65 vein and element summaries and 195 approximate pairs of ratios read from six plots. These observation units overlap. Keep them separate when counting inclusions.
 
 [Marble and mineral growth](Vugg-Marble.md) tests 363 quarry positions and 1,036 sample markers against two representations of 316 Turkish quarry outlines. It also reviews 47 Armenian passports, adds five working references, replays 14 sample-level analyses and 53 thermal populations and records 197 approximate plot readings. The 23 text and caption observations include conflicting local growth orders and historical interpretations. These tables remain separate from individual inclusion measurements.

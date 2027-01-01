@@ -1,0 +1,11 @@
+﻿file,bytes,sha256,url
+readme.txt,8843,b1957379b6c1242c700c98ac9a8aa0a09f56c3c0a50ee72175527005f48ef2c5,https://download.geonames.org/export/dump/readme.txt
+featureCodes_en.txt,58642,d44f129c1cffdeabf759c99fe7ea5b84f615c7f3e7366fb76ccf990f408f6af7,https://download.geonames.org/export/dump/featureCodes_en.txt
+countryInfo.txt,32112,79f8f59ea01cbb40438bf1856dd6c2ff201f03f8fc72d0530b2646aaf603ef04,https://download.geonames.org/export/dump/countryInfo.txt
+geonames-index.html,43616,643a00bcb770e29dc4f5b8c0986354e804564c8a001c3d4500558b51a18718b8,https://download.geonames.org/export/dump/
+allCountries.zip,422644834,c6fa0b758de99a3785bd5018d08707d37c2916ebad816cf6186a6385db5b8248,https://download.geonames.org/export/dump/allCountries.zip
+geonames-about.html,42753,ecdb010cf53477632dbc3ec139816108460a68f0aa0521fd1bf0aa9cee646478,https://www.geonames.org/about.html
+geonames-data.html,38745,8ee4bd1f8d2fac0313b48fdff62290ff0cbe6ed6d4c990448cb60201e6f734fb,https://www.geonames.org/data-sources.html
+geonames-codes.html,294637,1ae9cd1d51239ac4e5c3d8ef230deedc85fb1228caa2e20ee69e3d8be3564cb2,https://www.geonames.org/export/codes.html
+licence.html,32750,51184d12e66fee459bd7bab458a469200b1a6ebac1f4aba85c1e1a7e8bfb3da0,https://creativecommons.org/licenses/by/4.0/
+poll.pdf,16750366,2daa4ca639b59ccf0e3db19840eb16a84aa719fe6ff455c775f6659c8ce04042,https://mspace.lib.umanitoba.ca/server/api/core/bitstreams/a116e233-e962-4cd1-89bb-3f0f19993951/content

@@ -1,0 +1,55 @@
+﻿key,column,sample,location,host,salinity_wt_pct_CaCl2_NaCl,element,printed_token,percent,excluded_by_note_1,tokens_sha256
+BQ03-Qtz-Li,1,BQ03,Bikita Quarry,Quartz,3,Li,19.5,19.5,,87e0505299fb6f7cac12d9fb45acef57f424dcf4e9aea7e57691e72efa9febe8
+BQ03-Qtz-Na,1,BQ03,Bikita Quarry,Quartz,3,Na,31.7,31.7,,70fd012b6b9fd096751d84ab7a8f95db71507cf2dc3bd12fc3d9ca777650026b
+BQ03-Qtz-K,1,BQ03,Bikita Quarry,Quartz,3,K,21.1,21.1,,d553883ab158ee2a85868e6544b43be4029af5dc4955d2b9b38bac66e7987212
+BQ03-Qtz-Ca,1,BQ03,Bikita Quarry,Quartz,3,Ca,9.5,9.5,,0d77fbb7ba12e6139d55cc89adcc36fd697c6cd0642620e80f52dc70ff7cf605
+BQ03-Qtz-Be,1,BQ03,Bikita Quarry,Quartz,3,Be,1,1,,0b1cf07c9b375ff6fc0a25d81324f490ffc6e38003c60e597f1a9de8d594f57b
+BQ03-Qtz-Mn,1,BQ03,Bikita Quarry,Quartz,3,Mn,2.9,2.9,,2d15adfd5b34cf68342f3305ab0963ff670f1c14b9f934d729c5bf927cc5bdab
+BQ03-Qtz-Fe,1,BQ03,Bikita Quarry,Quartz,3,Fe,6.2,6.2,,0097334289dbff9722e46d064a283ddfaa52ff745c4fb46c4b79bf8019ce82c1
+BQ03-Qtz-Cu,1,BQ03,Bikita Quarry,Quartz,3,Cu,3.8,3.8,,042cd1dc769e66fca8d3fbeae988be88359993fa756edf4659315663c28dbde4
+BQ03-Qtz-Cs,1,BQ03,Bikita Quarry,Quartz,3,Cs,2.6,2.6,,2c4aa2c6eefa5e2179b582bd2e1ebb984e35a39e12562d4f00aa698844d136c4
+BQ12-Qtz-Li,2,BQ12,Bikita Quarry,Quartz,4.6,Li,6.5,6.5,,8b224d71edaf1ba49dfc0689a485bdb00aef88e35c5d0fb0d66ff6a4b0ccd0d8
+BQ12-Qtz-Na,2,BQ12,Bikita Quarry,Quartz,4.6,Na,30.8,30.8,,69e59db138016950dbdd44c1ef304f365705ba7d47537ccc0dd73fc034bcf3dd
+BQ12-Qtz-K,2,BQ12,Bikita Quarry,Quartz,4.6,K,8.2,8.2,,764bc22c9c4283aa487f818028d328696e4752fd6bbd2f5e9c1b0e25bd1c3429
+BQ12-Qtz-Ca,2,BQ12,Bikita Quarry,Quartz,4.6,Ca,5.8,5.8,,1000734ef28d99781fee8f4a800d6ba37072b0a54e03866f211994eb78b46df5
+BQ12-Qtz-Be,2,BQ12,Bikita Quarry,Quartz,4.6,Be,2.3,2.3,,27f345e39b70f2eeea38981d3366dc7ca44ec113fb95763937840ac07109bc25
+BQ12-Qtz-Mn,2,BQ12,Bikita Quarry,Quartz,4.6,Mn,1.6,1.6,,4c4fb0a2844c4fa63454525459dd5d89554963142f5687bba2bb69d5920d2d2e
+BQ12-Qtz-Fe,2,BQ12,Bikita Quarry,Quartz,4.6,Fe,4.0,4.0,,9a77f262fc94b6390875468292d6bd8aac13cbfe91c87f3918a21f87b26fd762
+BQ12-Qtz-Cu,2,BQ12,Bikita Quarry,Quartz,4.6,Cu,2.8,2.8,,ef9ca8e642cb99bb452b90149c5ca9cc70ccb52450a8ad8ca2af2c5937b571d3
+BQ12-Qtz-Cs,2,BQ12,Bikita Quarry,Quartz,4.6,Cs,37.2,37.2,,6f2d10cb706538aaa4b0c3042c25f45f9e7f23f1300b2e00471c12fdb7176b67
+BQ23-Qtz-Li,3,BQ23,Bikita Quarry,Quartz,11.8,Li,26.6,26.6,,d44ac953df2b2f62dcb0f6e3d52237b7d0c63d958b02e87c5efb445d01aeee04
+BQ23-Qtz-Na,3,BQ23,Bikita Quarry,Quartz,11.8,Na,22.2,22.2,,3ef73ad3f86806082cf6d77205604d969ab6d8a26d98d44239205c5dbc6dce2f
+BQ23-Qtz-K,3,BQ23,Bikita Quarry,Quartz,11.8,K,20.7,20.7,,97be586073674a5e8244e4b1f1981c47ad5f161f23e181b9a24d1e40e52a3e5e
+BQ23-Qtz-Ca,3,BQ23,Bikita Quarry,Quartz,11.8,Ca,10.1,10.1,,bb24fd8fbea27f48b2921b9bb6092c9388e85e329f6325ec63677142286c33dd
+BQ23-Qtz-Be,3,BQ23,Bikita Quarry,Quartz,11.8,Be,1.5,1.5,,1d6334f0e2ce803b3e16b142dc4b670c51df62a28dcb0028f3b796739d8e36be
+BQ23-Qtz-Mn,3,BQ23,Bikita Quarry,Quartz,11.8,Mn,1.3,1.3,,13ff4744e12f6aa85e168c9017b09082fdfea578c286e1a89d4e6806cadf5424
+BQ23-Qtz-Fe,3,BQ23,Bikita Quarry,Quartz,11.8,Fe,2.7,2.7,,956b1dab80799674c5e5903579bb59bc6d27a82ffc42ea656149f9cc090b1ced
+BQ23-Qtz-Cu,3,BQ23,Bikita Quarry,Quartz,11.8,Cu,1.5,1.5,,bce6c43a11aa934a4649448aa2699597eca69ead3b17265267d50054b37fa13b
+BQ23-Qtz-Cs,3,BQ23,Bikita Quarry,Quartz,11.8,Cs,12.9,12.9,,5bd37c47b077504b999c2cdd83bc9271a583042641270881c66e6e6af3ce13f1
+DS01-Qtz-Li,4,DS01,Dam Site,Quartz,4,Li,13.3,13.3,,3bf7d2fb6c3304beeb90e436d9ac343c6949f32c77a3cb5e61669a7268073fbc
+DS01-Qtz-Na,4,DS01,Dam Site,Quartz,4,Na,29.9,29.9,,748667a6c4111b00973b7878e744af1adf71ad156ebe3dd83f10f797a9c06d46
+DS01-Qtz-K,4,DS01,Dam Site,Quartz,4,K,16.1,16.1,,bced457a6fd9f846b2bcf92ebae35adb05740feea06c77e1413f6ea462fce81b
+DS01-Qtz-Ca,4,DS01,Dam Site,Quartz,4,Ca,19.9,19.9,,b59b64a44762f20f43e618352544e725e0ebdd56b0ac6eb3c96ba00b74c9fdcc
+DS01-Qtz-Be,4,DS01,Dam Site,Quartz,4,Be,4.6,4.6,,cf70c8bafc0f8d964d7f99f93427ca8ad615b04571836118b383959c63ddcd5c
+DS01-Qtz-Mn,4,DS01,Dam Site,Quartz,4,Mn,1.4,1.4,,c10d308488b29ec4c278def4647eaff3a0f25fb5a2ad91d8d786502c1d690b4a
+DS01-Qtz-Fe,4,DS01,Dam Site,Quartz,4,Fe,1.9,1.9,,034937a8a50a7ee67a079a944017308f1a4b892f40527e942a714556f2df091b
+DS01-Qtz-Cu,4,DS01,Dam Site,Quartz,4,Cu,7.8,7.8,,954fd6f41387331437e3ea7509d6200c03a11a1403e598872f15978570b4a7cf
+DS01-Qtz-Cs,4,DS01,Dam Site,Quartz,4,Cs,3.6,3.6,,7df931c22532d4a439108f597af90dafe52fb178960754a78721338884c53350
+BQ12-Pol-Li,5,BQ12,Bikita Quarry,Pollucite,5.6,Li,13.8,13.8,Na Cs,b49f448405b0dec1d5c88bb6a6b86a9da005842de6947626caaac3fa641b8ac4
+BQ12-Pol-Na,5,BQ12,Bikita Quarry,Pollucite,5.6,Na,-1,,Na Cs,84b2a66f65030d7360b978f1d0e0a30f6474ad5589e95f201b69f6d254f2d729
+BQ12-Pol-K,5,BQ12,Bikita Quarry,Pollucite,5.6,K,26.7,26.7,Na Cs,1acdd3018f499a085560094d1f00625aefd5d6ed46a6037fb474faa3dcb79b48
+BQ12-Pol-Ca,5,BQ12,Bikita Quarry,Pollucite,5.6,Ca,20.7,20.7,Na Cs,7a1f797e50b122ea4f4b82979802bb4259e378e6c9a4e256eb2940078bd6b324
+BQ12-Pol-Be,5,BQ12,Bikita Quarry,Pollucite,5.6,Be,13.1,13.1,Na Cs,0f13ef8695e4a013635255d61ca14359e942be58716f83f5f3286432d6240c96
+BQ12-Pol-Mn,5,BQ12,Bikita Quarry,Pollucite,5.6,Mn,4.4,4.4,Na Cs,0b2a7341665037ec49291c680e74a8be0cb41b31abfc4e74c9fd8ca7a3a2543b
+BQ12-Pol-Fe,5,BQ12,Bikita Quarry,Pollucite,5.6,Fe,5.5,5.5,Na Cs,a4db19f8d7a22fe9ea7f2760ec6ce4d90daf5c28ec1d6627c949143c390a7185
+BQ12-Pol-Cu,5,BQ12,Bikita Quarry,Pollucite,5.6,Cu,13,13,Na Cs,4201f9d9925bbae1c553e71e0dd71ca63463dadbc4f9a07707cf07899874d2c4
+BQ12-Pol-Cs,5,BQ12,Bikita Quarry,Pollucite,5.6,Cs,-1,,Na Cs,e126116a4371697d7cfccdf3a579ad88ee1091a11c330b6bda43aec2c588f2c8
+DS01-Pol-Li,6,DS01,Dam Site,Pollucite,4.5,Li,19.1,19.1,Na Cs,9a0f8c8e1a72bc493784ed2d3b39f59d6c55254db65e8fbb43bb65dc691ff4cb
+DS01-Pol-Na,6,DS01,Dam Site,Pollucite,4.5,Na,-1,,Na Cs,9b54c00f752006cea3576ca88798b8894a56a529e2c79eb4bc46deb2e77588fd
+DS01-Pol-K,6,DS01,Dam Site,Pollucite,4.5,K,23.6,23.6,Na Cs,1fb645b1c84c6a58d62513c0ebac95fc5d9fbeac4f52e6c91dd9d9de08aa6f28
+DS01-Pol-Ca,6,DS01,Dam Site,Pollucite,4.5,Ca,28.8,28.8,Na Cs,70490c0eb86d7e46d77952d4c109cd346964a7117705de140df9f6548cea5db1
+DS01-Pol-Be,6,DS01,Dam Site,Pollucite,4.5,Be,9.9,9.9,Na Cs,cc7084e73f4c86715824b839d186efaa57de7cb0f254354b7d05937af8fd20e0
+DS01-Pol-Mn,6,DS01,Dam Site,Pollucite,4.5,Mn,3.7,3.7,Na Cs,4faf5ddbf41e5b13538d78140abb9ba1682c8941bffdff91190dfe69cb5a0c94
+DS01-Pol-Fe,6,DS01,Dam Site,Pollucite,4.5,Fe,6,6,Na Cs,a12ffbdd4c4c9baff1e04fae2744faa7384fd1cd1eed6119327480db2dba0e32
+DS01-Pol-Cu,6,DS01,Dam Site,Pollucite,4.5,Cu,6.3,6.3,Na Cs,ad86098d9fe925d63d13288681932b3a80b625468cd2a5446ac6dde0404fa355
+DS01-Pol-Cs,6,DS01,Dam Site,Pollucite,4.5,Cs,-1,,Na Cs,f9d1c9653289e852dd0779fffed6e1ad098311c087ec1d923a849ed11b6f97e1

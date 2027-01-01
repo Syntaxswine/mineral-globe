@@ -122,6 +122,8 @@ m['paro']=paro.build(mine_surveys.table)
 import chita
 m['chita']=chita.make({k:m['rows'][positions[k]] for k in ('KUK-1','KUK-2','KUK-3','10085928','NEU-509')},mine_surveys.table)
 import mine_columns
+import cairn
+m['cairn']=cairn.pack()
 logical=mine_columns.logical_digest(m)
 store('prepack.gz',{'rows':m['rows'],'regional':m['regional']})
 store('mines.gz',mine_columns.encode(m))
@@ -196,6 +198,7 @@ manifest=dict(**json.loads((out/'parts.json').read_bytes()),mine_encoding=mine_c
     sud_audits={f.name:sha(f)for f in sorted(Path('../..').glob('Vugg-Sud*'))if f.suffix in ('.json','.csv')},
     lode_audits={f.name:sha(f)for f in sorted(Path('../..').glob('Vugg-Lode*'))if f.suffix in ('.json','.csv')},
     facet_audits={f.name:sha(f)for f in sorted(Path('../..').glob('Vugg-Facet*'))if f.suffix in ('.json','.csv')},
+    cairn_audits={f.name:sha(f)for f in sorted(Path('../..').glob('Vugg-Cairn*'))if f.suffix in ('.json','.csv')},
     parana_audits={f.name:sha(f)for f in sorted(Path('../..').glob('Vugg-Parana*'))if f.suffix in ('.json','.csv')},
     marble_audits={f.name:sha(f)for f in sorted(Path('../..').glob('Vugg-Marble*'))if f.suffix in ('.json','.csv')},
     jetty_audits={f.name:sha(f)for f in sorted(Path('../..').glob('Vugg-Jetty*'))if f.suffix in ('.json','.csv')},

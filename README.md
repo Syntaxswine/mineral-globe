@@ -1,5 +1,7 @@
 # Lithos · Mineral Globe
 
+[**When is a mine name a match?**](https://syntaxswine.github.io/mineral-globe/#named/KZ) · Search 49,027 names separately from the mine inventory. [Compare country gaps](https://syntaxswine.github.io/mineral-globe/#registers/cairn/coverage/RU), follow [one Kazakh name across two outlines](https://syntaxswine.github.io/mineral-globe/#mine/GN-11475879) or see why [Bikita’s lithium comparison reverses](https://syntaxswine.github.io/mineral-globe/#registers/cairn/ratios/BQ12-Qtz). [Sources and calculations](Vugg-Cairn.md).
+
 [**One parcel, two extraction centres**](https://syntaxswine.github.io/mineral-globe/#registers/parana/links/013-22_011-26) · Compare three Paraguayan quarry permits on one parcel, inspect 235 mapped orders and 17 held positions, then [test the CO₂ interpretation in Brazilian quartz](https://syntaxswine.github.io/mineral-globe/#registers/parana/thermal/FIA-12). [Evidence and replay](Vugg-Parana.md)
 
 [**Which quarry did this sample come from?**](https://syntaxswine.github.io/mineral-globe/#registers/marble/samples/S49-47) · Compare two maps at Altıntaş, open 363 Turkish quarry positions and five Armenian workings, or [check a potential four-column shift at Koru](https://syntaxswine.github.io/mineral-globe/#registers/marble/fluids/TK-61). [Evidence guide](Vugg-Marble.md)

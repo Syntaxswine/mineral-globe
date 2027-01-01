@@ -87,6 +87,8 @@ def verify_public(original=False):
     lode.verify(data,rows,manifest,original)
     import facet
     facet.verify(data,rows,manifest,original)
+    import cairn
+    cairn.verify(data,rows,manifest,original)
     import parana
     parana.verify(data,rows,manifest,original)
     import marble

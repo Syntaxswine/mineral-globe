@@ -1,0 +1,60 @@
+# Which names belong to a working?
+
+[Search names](https://syntaxswine.github.io/mineral-globe/#named) · [Compare countries](https://syntaxswine.github.io/mineral-globe/#registers/cairn/coverage/ZW) · [Test the denominator at Bikita](https://syntaxswine.github.io/mineral-globe/#registers/cairn/ratios/BQ12-Qtz)
+
+A gazetteer supplies a spelling, a feature classification and a point. A mine can have many names and points. A quarry can change shape without changing its name. Names here are a separate, opt-in layer. The core inventory stays at 781,907 public records. No open pit, sample, product, production status or identity is assigned from distance, spelling or polygon membership.
+
+## What can be investigated next?
+
+* [Kazakhstan, Shakhta Pyat’desyat Let SSSR](https://syntaxswine.github.io/mineral-globe/#mine/GN-11475879). Two surveys place this name inside mining land, TW-14492 and MV-13516. Neither outline has an existing public point inside. Yet GCO-1437 lies 94.103 m away and **position 2** of COM00619.00 lies 100.470 m away. Open each position from the name card. A boundary and a radius answer different questions. A dated shaft plan could distinguish adjacent openings from separate workings.
+* [Russia, Priisk Peshkovo](https://syntaxswine.github.io/mineral-globe/#mine/GN-13098179) sits in MV-34441, where no prior public position falls. [Razrez Berëzovskiy](https://syntaxswine.github.io/mineral-globe/#mine/GN-6313121) falls in TW-15950 and MV-17359. Both of the latter have prior points but none within 250 m of this name. No ownership or name transferred to the polygons.
+* [Bukuka](https://syntaxswine.github.io/mineral-globe/#registers/cairn/distances/KUK-1_GN-13098179). The nearest of the 170 Russian entries in this cut is 66.791 km from KUK-1, a general reference point. The selected names and aliases in that national cut contain neither “Букук” nor “Bukuk” case insensitively. This is a negative search within nine feature codes. It cannot locate pit 18. [Ontoev 1964, Fig. 2](https://fmm.ru/images/e/e4/TMM_1964_15_Ontoev.pdf#page=4) links bismuthinite 3/56 to pit 18. The [2019 quartz vein sample Buk-4](https://earchive.tpu.ru/jspui/bitstream/11683/56000/1/bulletin_tpu-2019-v330-i9-08.pdf#page=5) still needs its own field register, plan or sample ticket. Keep [solid assays](Vugg-Orebody.md), [mine waters](Vugg-Irish.md) and [inclusions](Vugg-Taiga.md) separate.
+* [Bikita, Zimbabwe](https://syntaxswine.github.io/mineral-globe/#registers/cairn/distances/GN-895084_AFR-ZWE004). Three selected records of similar name are 578, 858 and 1,400 m from GN-895084. None passes the 250 m screen. The [distance table](Vugg-Cairn-distances.csv) keeps both coordinates. These are regional leads for the papers below. None locates an individual sample.
+* [Las Bamba Copper Mine](https://syntaxswine.github.io/mineral-globe/#registers/cairn/held/GN-11612646) lacks a country. Its positive coordinates lie over 16,000 km from COM00708.00 in Peru. A similar name cannot justify changing both signs. The unmatched original stays visible for review.
+
+## The two spatial tests
+
+| Outcome for mapped names | All | Outside US |
+|---|---:|---:|
+| Inside a mining outline and within 250 m of an existing position | 1,728 | 544 |
+| Inside only | 1,408 | 927 |
+| Within 250 m only | 19,573 | 2,881 |
+| Neither | 26,318 | 10,393 |
+| All | 49,027 | 14,745 |
+
+The [country table](Vugg-Cairn-coverage.csv) has all 250 atlas units, including 105 with no plotted name. The [international download](https://download.geonames.org/export/dump/) has selected entries in 149 country codes plus one blank. Counts in the territory table omit that one blank. Canada has 29 plotted names but 23,578 core records. Zimbabwe has 1,424 plotted names and 340 core records. Neither source measures completeness. The source date is an edit date.
+
+1. Start at [names](Vugg-Cairn-names.csv). The 1 January 2027 world cut has 13,485,863 rows and 49,172 unique selected IDs. All 49,171 with a country code match their [national line](Vugg-Cairn-replay.csv) byte for byte after trimming CR/LF. [National hashes](Vugg-Cairn-archives.csv) cover every ZIP, including countries with zero selected rows. This is a distribution check within a single publisher. It offers no independent validation in the field.
+2. Select GeoNames class S and exactly nine [feature codes](https://download.geonames.org/export/dump/featureCodes_en.txt). MN mine 45,257, MNQR quarry 1,731, MNQ abandoned mine 1,303, MNC coal 439, MNAU gold 205, MNCU copper 96, MNFE iron 84, MNN salt 40 and MNCR chrome 17. Class L mining areas are outside scope. Among mapped features outside the US, 1,689 carry the quarry code and 877 a commodity code.
+3. Reuse the atlas [Natural Earth map units](https://naturalearth.s3.amazonaws.com/10m_cultural/ne_10m_admin_0_map_units.zip) check. Require a single matching interior. Keep eight previous holds, 86 without one listed interior, 50 country disagreements and the blank in review. All 51 previously reviewed S features match [the earlier register](Vugg-gazetteer.csv) on ID, name, country, coordinates and code. Of 43 existing markers, 29 pass the general test here and 14 retain their individual review only. The layer flags the prior record, never counts it as a neighbour and leaves it unchanged. The 49,027 plotted names span 45,947 distinct coordinate strings in pairs. Shared coordinates do not imply a single operation.
+4. [Containment](Vugg-Cairn-land.csv) uses strict point interiors in the native geometry of 73,913 [Tang and Werner polygons](Vugg-footprint-sources.csv) in EPSG:6933 and 44,927 [Maus et al. v2 polygons](Vugg-Maus.md) in EPSG:4326. No simplified silhouettes. Including held names, 2,013 and 2,736 name-to-outline pairs respectively. Mapped names reach 2,588 distinct survey outlines. Of these, 338 Tang and 373 Maus outlines had no prior point inside. These counts cross survey boundaries and may include the same ground.
+5. [Nearby positions](Vugg-Cairn-near.csv) tests all 782,457 public primary and additional positions, numbered from 1. A sphere search with a conservative radius precedes the WGS84 inverse calculation. The 250 m threshold is applied before rounding to millimetres for replay. That precision describes the calculation only. The register keeps 69,055 pairs including 35 involving held names. [Comparison by ID](Vugg-Cairn-comparison.csv) separates records from positions and keeps all outlines. Earlier held sources and derived map overlays contribute no points to this calculation.
+
+© [GeoNames](https://www.geonames.org/about.html), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Filtered, relabelled and compared. The [source register](Vugg-Cairn-sources.csv) gives snapshot hashes. National codes and map units are indexing choices. Respect the [Maus attribution and terms](Vugg-Maus.md) and the separate licences for the underlying inventories.
+
+## Bikita · what happens to lithium?
+
+[Richter, Dittrich, Hagemann, Seifert and Banks, ECROFI XXIII, Leeds, 2015](https://www.researchgate.net/publication/309728200_Fluid_inclusion_study_on_LCT_pegmatites_from_Bikita_Zimbabwe_craton_-_constraints_on_a_magmatic-hydrothermal_model) report intermediate-zone inclusions from Bikita Quarry, Dam Site, Mauve Kop, Nigel Tin and West pegmatite. Thomas Seifert posted the extended abstract in 2016. Tables 1 and 2 were read from the author text on the linked page. The original PDF layout, lab sheets, spot IDs, analytical errors and pairing of generations remain unverified. Keep the meeting year separate from the upload year.
+
+[Table 2](Vugg-Cairn-chemistry.csv) gives six sample and host columns with 50 numerical element shares. In pollucite, four Na and Cs entries render as `-1` in the text layer. The footnote explicitly excludes both elements. These cells carry the original token, an empty numerical field and an explanation. Salinity is a separate wt% CaCl₂ / NaCl field. The elemental percentages have no demonstrated common bulk-fluid denominator. No conversion to ppm, ion balance or simulator input follows.
+
+| Sample | Host | Li as printed | Li in seven shared elements | Range from print precision |
+|---|---|---:|---:|---:|
+| BQ12 | Quartz | 6.5% | 20.8333% | 20.5087–21.1632% |
+| BQ12 | Pollucite | 13.8% | 14.1975% | 14.0449–14.3523% |
+| DS01 | Quartz | 13.3% | 20.4615% | 20.3065–20.6178% |
+| DS01 | Pollucite | 19.1% | 19.6099% | 19.4190–19.8035% |
+
+For each column the [sensitivity calculation](Vugg-Cairn-ratios.csv) reports 100 × Li / (Li + K + Ca + Be + Mn + Fe + Cu). For a lower bound, decrease Li by half the last displayed unit and increase each of the six other entries by its own half unit. Reverse for the upper bound. Even allowing those rounding changes, both codes reverse rank. The bounds make no allowance for analytical uncertainty or transcription error. Visible totals range from 97.2% to 99.5%. Leave the residual unexplained, including the two deficits above two percentage points. A shared code establishes no trapping order or matched inclusion. To test absolute enrichment, seek per-inclusion concentrations on a shared calibration basis, treatment of host Na and Cs and the corresponding petrography.
+
+[Table 1](Vugg-Cairn-thermal.csv) retains 15 microthermometry rows, with slashes and bracketed numbers as transcribed. The trailing 2 denotes inferred immiscibility and gas token `-3` means no Raman analysis. The text interprets quartz inclusions as pseudosecondary, pollucite as primary or pseudosecondary and petalite as primary. These are authors’ interpretations for host groups. A locality and host do not assign any one of the six chemistry columns to one of the 15 thermal rows. Token hashes cover UTF-8 pipe-joined transcribed values, with no terminal newline. Table 1 uses location code, host code and the five source fields in order. Table 2 uses sample-host code, salinity, element and printed token. They check the transcription, not publisher bytes.
+
+[Teertstra, 1991, Compositional heterogeneity and alteration of pollucite](https://mspace.lib.umanitoba.ca/server/api/core/bitstreams/a116e233-e962-4cd1-89bb-3f0f19993951/content#page=49) records a separate set of [seven textural relations](Vugg-Cairn-growth.csv) in §§4.2.1–4.2.2. Compare the text with PDF pp. 49–54 including Fig. 4.2-2. Read the early fracture fills against the later quartz-bearing veinlets and the Na-rich exception on PDF p. 54. No pairing of thesis sections with the ECROFI analyses. [Page hashes](Vugg-Cairn-pages.csv) fingerprint grayscale rasters at 144 dpi.
+
+## Replay
+
+Run in [source/occurrences](source/occurrences). The Python checks require the atlas Python dependencies. The browser test needs Playwright and a browser channel. The global and national GeoNames downloads roll forward. Match the hashes before attempting a historical replay. Never replace a mismatch silently.
+
+* `python cairn.py` replays both analytical tables and the print bounds, checks every national locator against its global register and compares the packaged study. `node check_cairn.cjs` checks the 484 study and coverage entries and links.
+* For full replay put the archived inputs in `cairn32/`. Use `python cairn.py --sources` to read the national ZIPs, render the thesis pages and recalculate distances and coverage. `python cairn.py --spatial` additionally extracts the full world file and repeats both geospatial tests with the [footprint](source/occurrences/footprints.py) and [Maus](source/occurrences/maus.py) build inputs and the matching local mine cache. See [input URLs](source/occurrences/inventory_inputs.py). Add `--write` only to deliberately regenerate outputs.
+* `python public_release.py` packages the separate overlay in the optional mine payload. `python check_workings.py` verifies that payload against the tables. `node check_cairn.cjs --browser` exercises filters, map links, reverse outline links, alternate positions, reading screens and the hold. See [transcription](source/occurrences/cairn_study.py) and [comparison](source/occurrences/cairn.py).
