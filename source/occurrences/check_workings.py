@@ -54,9 +54,9 @@ def verify_public(original=False):
     assert mine_columns.logical_digest(data)==manifest['logical_mines_sha256']
     del blob
     rows = {r[7]:r for r in data['rows']}
-    assert len(rows)==len(data['rows'])==manifest['mine_records']==781672
-    assert len(rows)+len(data['extra'])==manifest['positions']==782222
-    assert sum(r[3] not in ('United States','') for r in rows.values())==manifest['non_US']==600513
+    assert len(rows)==len(data['rows'])==manifest['mine_records']==781907
+    assert len(rows)+len(data['extra'])==manifest['positions']==782457
+    assert sum(r[3] not in ('United States','') for r in rows.values())==manifest['non_US']==600748
     assert 'LAC-288' not in rows and 'QCN-6504' in rows
     import check_minex, check_butte
     check_minex.verify(data,rows,manifest,original)
@@ -87,6 +87,8 @@ def verify_public(original=False):
     lode.verify(data,rows,manifest,original)
     import facet
     facet.verify(data,rows,manifest,original)
+    import parana
+    parana.verify(data,rows,manifest,original)
     import marble
     marble.verify(data,rows,manifest,original)
     import jetty

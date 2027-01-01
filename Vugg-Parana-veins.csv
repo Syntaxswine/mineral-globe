@@ -1,0 +1,14 @@
+﻿key,vein,area,samples,host,kind,fluid,timing,thermal,laser,page,url
+Vp1-1-S,Vp1,Piçarrão-Liberdade,s31,Quartz · Qtz1,1,Aqueous,Secondary,,,44,https://eprints.whiterose.ac.uk/id/eprint/129313/1/Gomes-accepted%20version.pdf#page=44
+Vp1-2-PS,Vp1,Piçarrão-Liberdade,s31,Quartz · Qtz1,2,Aqueous-carbonic,Pseudosecondary,x,x,44,https://eprints.whiterose.ac.uk/id/eprint/129313/1/Gomes-accepted%20version.pdf#page=44
+Vp2-1-PS,Vp2,Piçarrão-Liberdade,"s01, s03",Quartz · Qtz2,1,Aqueous,Pseudosecondary,x,x,44,https://eprints.whiterose.ac.uk/id/eprint/129313/1/Gomes-accepted%20version.pdf#page=44
+Vp2-1-S,Vp2,Piçarrão-Liberdade,"s01, s03",Quartz · Qtz2,1,Aqueous,Secondary,,,44,https://eprints.whiterose.ac.uk/id/eprint/129313/1/Gomes-accepted%20version.pdf#page=44
+Vpe-1-PS,Vpe,Piçarrão-Liberdade,s47,Quartz · Qtz3,1,Aqueous,Pseudosecondary,x,x,44,https://eprints.whiterose.ac.uk/id/eprint/129313/1/Gomes-accepted%20version.pdf#page=44
+Vpe-1-S,Vpe,Piçarrão-Liberdade,s47,Quartz · Qtz3,1,Aqueous,Secondary,,,44,https://eprints.whiterose.ac.uk/id/eprint/129313/1/Gomes-accepted%20version.pdf#page=44
+Vmi-1-PS,Vmi,Morro Escuro,s07,Quartz · Qtz1a,1,Aqueous,Pseudosecondary,x,,44,https://eprints.whiterose.ac.uk/id/eprint/129313/1/Gomes-accepted%20version.pdf#page=44
+Vmi-2-PS,Vmi,Morro Escuro,s07,Quartz · Qtz1a,2,Aqueous-carbonic,Pseudosecondary,x,x,44,https://eprints.whiterose.ac.uk/id/eprint/129313/1/Gomes-accepted%20version.pdf#page=44
+Vms-1-PS,Vms,Morro Escuro,s08,Quartz · Qtz1a,1,Aqueous,Pseudosecondary,x,,44,https://eprints.whiterose.ac.uk/id/eprint/129313/1/Gomes-accepted%20version.pdf#page=44
+Vms-2-PS,Vms,Morro Escuro,s08,Quartz · Qtz1a,2,Aqueous-carbonic,Pseudosecondary,x,x,44,https://eprints.whiterose.ac.uk/id/eprint/129313/1/Gomes-accepted%20version.pdf#page=44
+Vb-2a-P,Vb,Ponte da Raiz,Be1,Beryl,2a,Aqueous-carbonic,Primary,x,,44,https://eprints.whiterose.ac.uk/id/eprint/129313/1/Gomes-accepted%20version.pdf#page=44
+Vb-2b-PS,Vb,Ponte da Raiz,Be1,Beryl,2b,Aqueous-carbonic,Pseudosecondary,x,,44,https://eprints.whiterose.ac.uk/id/eprint/129313/1/Gomes-accepted%20version.pdf#page=44
+Vb-2c-PS,Vb,Ponte da Raiz,Be1,Beryl,2c,Aqueous-carbonic,Pseudosecondary,x,,44,https://eprints.whiterose.ac.uk/id/eprint/129313/1/Gomes-accepted%20version.pdf#page=44

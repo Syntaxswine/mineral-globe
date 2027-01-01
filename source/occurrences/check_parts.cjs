@@ -284,7 +284,7 @@ const names=manifest.mine_parts.map(p=>p.file)
   console.log('Archive, Nalunaq, original fields, exceptions and history verified')
   await go('maus')
   await page.locator('#mineKind').waitFor()
-  for(const [name,total]of [['waterPilot','11,184'],['waterHalf','12'],['waterNone','2,709'],['waterUnknown','14,989']]){
+  for(const [name,total]of [['waterPilot','11,184'],['waterHalf','12'],['waterNone','2,709'],['waterUnknown','14,987']]){
    await page.selectOption('#mineKind',name)
    assert.ok((await page.locator('#mineTotal').innerText()).startsWith(total+' land footprints'),name)
   }

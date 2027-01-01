@@ -1,0 +1,15 @@
+﻿key,sample,working,marks,within,outside,gap,nearest,result,url,sha256
+C1,80/55,I • vein 7,Pb Cu Ag Sb Te Be Sn Mo Mn Zn,1,0,0,C5,Other working,https://fmm.ru/images/e/e4/TMM_1964_15_Ontoev.pdf#page=4,178fdd56cfee266c20e2d200f62f32db9e5daa48eb0225aef2b90e8dfdb03748
+C2,97/55,I • vein 7,Pb Cu Ag Sb Te Sn Mo Mn Zn,1,0,0,C10,Other working,https://fmm.ru/images/e/e4/TMM_1964_15_Ontoev.pdf#page=4,178fdd56cfee266c20e2d200f62f32db9e5daa48eb0225aef2b90e8dfdb03748
+C3,677/57,I • vein 7,Pb Cu Ag Sb Te Sn Mo Cd Mn Zn,1,1,1,C2 C6 C10,Tie,https://fmm.ru/images/e/e4/TMM_1964_15_Ontoev.pdf#page=4,178fdd56cfee266c20e2d200f62f32db9e5daa48eb0225aef2b90e8dfdb03748
+C4,644/57,II • vein 53,Pb Cu Ag Sb Te Sn Cd Mn Ti,,2,2,C6 C9 C11,Singleton,https://fmm.ru/images/e/e4/TMM_1964_15_Ontoev.pdf#page=4,178fdd56cfee266c20e2d200f62f32db9e5daa48eb0225aef2b90e8dfdb03748
+C5,11/55,III • vein 3,Pb Cu Ag Sb Te Be Sn Mo Mn Zn,3,0,0,C1,Other working,https://fmm.ru/images/e/e4/TMM_1964_15_Ontoev.pdf#page=4,178fdd56cfee266c20e2d200f62f32db9e5daa48eb0225aef2b90e8dfdb03748
+C6,554/56,III • vein 3,Pb Cu Ag Sb Te Sn Mo Cd Mn Ti Zn,3,1,1,C3 C14,Other working,https://fmm.ru/images/e/e4/TMM_1964_15_Ontoev.pdf#page=4,178fdd56cfee266c20e2d200f62f32db9e5daa48eb0225aef2b90e8dfdb03748
+C7,558/56,III • vein 3,Pb Cu Ag Sb Sn Mn,3,1,1,C11,Other working,https://fmm.ru/images/e/e4/TMM_1964_15_Ontoev.pdf#page=4,178fdd56cfee266c20e2d200f62f32db9e5daa48eb0225aef2b90e8dfdb03748
+C8,728/57,III • vein 3,Pb Cu Ag Sb Te Be Sn Mn Ti W,1,3,1,C9,Within working,https://fmm.ru/images/e/e4/TMM_1964_15_Ontoev.pdf#page=4,178fdd56cfee266c20e2d200f62f32db9e5daa48eb0225aef2b90e8dfdb03748
+C9,729/57,III • vein 3,Pb Cu Ag Sb Te Be Sn Mn Ti,1,2,1,C8,Within working,https://fmm.ru/images/e/e4/TMM_1964_15_Ontoev.pdf#page=4,178fdd56cfee266c20e2d200f62f32db9e5daa48eb0225aef2b90e8dfdb03748
+C10,10/55,IV • stockwork • pit 1,Pb Cu Ag Sb Te Sn Mo Mn Zn,,0,0,C2,Singleton,https://fmm.ru/images/e/e4/TMM_1964_15_Ontoev.pdf#page=4,178fdd56cfee266c20e2d200f62f32db9e5daa48eb0225aef2b90e8dfdb03748
+C11,3/56,IV • stockwork • pit 18,Pb Cu Ag Sb Sn Cd Mn,,1,1,C7,Singleton,https://fmm.ru/images/e/e4/TMM_1964_15_Ontoev.pdf#page=4,178fdd56cfee266c20e2d200f62f32db9e5daa48eb0225aef2b90e8dfdb03748
+C12,672/57,V • vein 2,Pb Cu Ag Sb Te Sn Mo,6,2,2,C2 C10,Other working,https://fmm.ru/images/e/e4/TMM_1964_15_Ontoev.pdf#page=4,178fdd56cfee266c20e2d200f62f32db9e5daa48eb0225aef2b90e8dfdb03748
+C13,675/57,V • vein 2,Pb Cu Ag Sb Te Be Mo Mn Ti W Zn,6,3,3,C1 C5 C8 C14,Other working,https://fmm.ru/images/e/e4/TMM_1964_15_Ontoev.pdf#page=4,178fdd56cfee266c20e2d200f62f32db9e5daa48eb0225aef2b90e8dfdb03748
+C14,720/57,VI • vein 63,Pb Cu Ag Sb Te Sn Mo Mn Ti Zn,,1,1,C2 C6 C10,Singleton,https://fmm.ru/images/e/e4/TMM_1964_15_Ontoev.pdf#page=4,178fdd56cfee266c20e2d200f62f32db9e5daa48eb0225aef2b90e8dfdb03748

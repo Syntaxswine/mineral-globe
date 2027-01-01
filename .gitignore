@@ -1058,3 +1058,11 @@ __pycache__/
 !/source/occurrences/marble_studies.py
 !/source/occurrences/marble.js
 !/source/occurrences/check_marble.cjs
+
+!/Vugg-Parana*.csv
+!/Vugg-Parana.md
+!/Vugg-Parana.json
+!/source/occurrences/parana.py
+!/source/occurrences/parana_studies.py
+!/source/occurrences/parana.js
+!/source/occurrences/check_parana.cjs

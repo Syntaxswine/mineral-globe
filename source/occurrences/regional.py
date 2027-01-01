@@ -263,6 +263,8 @@ def generate():
     wit.register(put,links)
     import landing
     landing.register(put,links)
+    import parana
+    parana.register(put,links)
     import marble
     marble.register(put,links)
     import jetty

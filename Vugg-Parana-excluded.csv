@@ -1,0 +1,46 @@
+﻿key,panel,vein,x_px,y_px,area_px,reason
+20-K-Fe-009,20-K-Fe,Vp2,187.5,110.2,10,Mask unstable
+20-K-Fe-014,20-K-Fe,Vp2,153.8,137.5,10,Mask unstable
+20-K-Fe-016,20-K-Fe,Vp2,110.5,145.4,10,Mask unstable
+20-K-Fe-021,20-K-Fe,Vp2,159.364,184.091,11,Mask unstable
+20-K-Fe-023,20-K-Fe,Vpe,127.5,189.3,20,Crowded
+20-K-Fe-027,20-K-Fe,Vp2,97.182,201.818,11,Mask unstable
+20-K-Fe-038,20-K-Fe,Vpe,128.158,222.842,19,Crowded
+20-K-Fe-039,20-K-Fe,Vp2,105.8,229.0,10,Mask unstable
+20-Cu-Zn-026,20-Cu-Zn,Vp1,149.5,437.286,14,Crowded
+20-Cu-Zn-039,20-Cu-Zn,Vpe,96.842,479.053,19,Crowded
+20-Cu-Zn-040,20-Cu-Zn,Vp2,101.083,480.75,12,Mask unstable
+20-Cu-Zn-041,20-Cu-Zn,Vp2,174.636,485.455,11,Mask unstable
+20-Cu-Zn-045,20-Cu-Zn,Vp2,85.357,493.714,14,Mask unstable
+20-Cu-Zn-046,20-Cu-Zn,Vpe,67.0,499.0,21,Crowded
+20-Cu-Zn-047,20-Cu-Zn,Vpe,72.895,500.579,19,Crowded
+20-Ca-Sr-024,20-Ca-Sr,Vp2,163.5,702.2,10,Mask unstable
+20-Ca-Sr-036,20-Ca-Sr,Vp1,100.8,719.0,10,Mask unstable
+20-Ca-Sr-037,20-Ca-Sr,Vp1,116.0,720.5,16,Crowded
+20-Ca-Sr-038,20-Ca-Sr,Vpe,119.5,725.5,26,Crowded
+20-Ca-Sr-041,20-Ca-Sr,Vp2,110.2,728.5,10,Mask unstable
+20-Ca-Sr-043,20-Ca-Sr,Vp2,191.192,732.077,26,Mask unstable
+20-Ca-Sr-051,20-Ca-Sr,Vp2,104.154,749.923,13,Crowded
+20-Ca-Sr-053,20-Ca-Sr,Vp2,99.154,753.538,13,Crowded
+21-K-Ca-003,21-K-Ca,Vms,228.917,46.25,12,Mask unstable
+21-K-Ca-004,21-K-Ca,Vmi,142.375,48.625,32,Mask unstable
+21-K-Ca-010,21-K-Ca,Vmi,339.231,95.846,39,Mask unstable
+21-K-Ca-011,21-K-Ca,Vms,219.125,108.312,16,Mask unstable
+21-K-Ca-014,21-K-Ca,Vms,316.643,123.286,14,Mask unstable
+21-K-Ca-018,21-K-Ca,Vmi,314.812,135.5,32,Mask unstable
+21-K-Ca-022,21-K-Ca,Vms,172.75,143.083,12,Mask unstable
+21-K-Ca-027,21-K-Ca,Vms,158.0,159.0,11,Mask unstable
+21-K-Ca-028,21-K-Ca,Vms,240.333,164.733,15,Mask unstable
+21-K-Ca-035,21-K-Ca,Vmi,174.606,189.545,33,Mask unstable
+21-K-Ca-037,21-K-Ca,Vmi,189.857,201.5,28,Mask unstable
+21-K-Ca-038,21-K-Ca,Vmi,110.576,213.576,33,Mask unstable
+21-Cu-Zn-001,21-Cu-Zn,Vms,233.286,293.5,14,Mask unstable
+21-Cu-Zn-003,21-Cu-Zn,Vms,414.615,358.077,13,Mask unstable
+21-Cu-Zn-020,21-Cu-Zn,Vmi,201.5,464.0,38,Mask unstable
+21-Cu-Zn-022,21-Cu-Zn,Vms,221.5,471.5,20,Mask unstable
+21-Cu-Zn-024,21-Cu-Zn,Vms,155.444,479.167,18,Mask unstable
+21-Cu-Zn-025,21-Cu-Zn,Vmi,124.533,484.833,30,Mask unstable
+21-Ca-Sr-001,21-Ca-Sr,Vmi,101.375,652.781,32,Mask unstable
+21-Ca-Sr-007,21-Ca-Sr,Vms,300.143,676.929,14,Mask unstable
+21-Ca-Sr-013,21-Ca-Sr,Vms,136.625,690.562,16,Mask unstable
+21-Ca-Sr-021,21-Ca-Sr,Vms,145.0,711.308,13,Mask unstable
