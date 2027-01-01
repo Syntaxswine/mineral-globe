@@ -1034,3 +1034,11 @@ __pycache__/
 !/source/occurrences/landing.py
 !/source/occurrences/landing.js
 !/source/occurrences/check_landing.cjs
+
+!/Vugg-Harbour*.csv
+!/Vugg-Harbour.md
+!/Vugg-Harbour.json
+!/source/occurrences/harbour.py
+!/source/occurrences/harbour_studies.py
+!/source/occurrences/harbour.js
+!/source/occurrences/check_harbour.cjs

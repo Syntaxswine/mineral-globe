@@ -1,0 +1,200 @@
+﻿key,sheet,row,match,no,inclusion,unit,area,host,shape,size_um,Th_C,salinity_wt,mode,Tfm_C,ice_C,hh_C,cla_C,FIA,origin,group
+T7,Microthermometry data LSB,7,,1,A2-40-4_P1_fi1,Upper Carboniferous,"deep exploration well, central LSB",quartz,cylindrical,25,155.5,24.523942709000004,LV→L,-58,-23.3,,,cluster,primary,group B
+T8,Microthermometry data LSB,8,,2,A2-40-4_P2_fi1,Upper Carboniferous,"deep exploration well, central LSB",quartz,irregular,30,159.5,24.711718592,LV→L,,-23.6,,,isolated,primary,group B
+T9,Microthermometry data LSB,9,,3,A2-40-4_P2_fi2,Upper Carboniferous,"deep exploration well, central LSB",quartz,cylindrical,15,162.2,25.146683199,LV→L,,-24.3,,,cluster,primary,group B
+T10,Microthermometry data LSB,10,,4,A2-40-4_P2_fi3,Upper Carboniferous,"deep exploration well, central LSB",quartz,cylindrical,15,165.4,25.084787815999995,LV→L,,-24.2,,,cluster,primary,group B
+T11,Microthermometry data LSB,11,,5,A2-40-4_P3_fi1,Upper Carboniferous,"deep exploration well, central LSB",quartz,cylindrical,20,168.3,25.700907455999996,LV→L,-51,-25.2,,,growth zone,primary,group B
+T12,Microthermometry data LSB,12,,6,A2-40-4_P4_fi1,Upper Carboniferous,"deep exploration well, central LSB",quartz,cylindrical,19,163,26.007190301,LV→L,,-25.7,,,growth zone,primary,group B
+T13,Microthermometry data LSB,13,,7,A2-40-4_P4_fi2,Upper Carboniferous,"deep exploration well, central LSB",quartz,spherical,11,162.2,26.068358183999997,LV→L,,-25.8,,,growth zone,primary,group B
+T14,Microthermometry data LSB,14,C50,8,A2-40-4_P4_fi3,Upper Carboniferous,"deep exploration well, central LSB",quartz,cylindrical,11,154.7,26.007190301,LV→L,,-25.7,,,growth zone,primary,group B
+T15,Microthermometry data LSB,15,C51,9,A2-40-1_P1_fi1,Upper Carboniferous,"deep exploration well, central LSB",quartz,cylindrical,22,152.3,25.700907455999996,LV→L,,-25.2,,,growth zone,primary,group B
+T16,Microthermometry data LSB,16,C52,10,A2-40-1_P1_fi2,Upper Carboniferous,"deep exploration well, central LSB",quartz,cylindrical,15,151.9,25.762234289,LV→L,,-25.3,,,growth zone,primary,group B
+T17,Microthermometry data LSB,17,C53,11,A2-40-1_P1_fi3,Upper Carboniferous,"deep exploration well, central LSB",quartz,cylindrical,23,148.5,25.762234289,LV→L,,-25.3,,,growth zone,primary,group B
+T18,Microthermometry data LSB,18,C54,12,A2-40-1_P1_fi4,Upper Carboniferous,"deep exploration well, central LSB",quartz,cylindrical,26,155.1,26.129504302999997,LV→L,,-25.9,,,growth zone,primary,group B
+T19,Microthermometry data LSB,19,C55,13,A2-40-1_P1_fi5,Upper Carboniferous,"deep exploration well, central LSB",quartz,cylindrical,22,160.4,25.022817197000002,LV→L,,-24.1,,,growth zone,primary,group B
+T20,Microthermometry data LSB,20,C56,14,A2-40-1_P1_fi6,Upper Carboniferous,"deep exploration well, central LSB",quartz,cylindrical,18,153.2,25.700907455999996,LV→L,,-25.2,,,growth zone,primary,group B
+T21,Microthermometry data LSB,21,,15,A2-40-1_P1_fi7,Upper Carboniferous,"deep exploration well, central LSB",quartz,cylindrical,40,147.7,25.945997312,LV→L,,-25.6,,,growth zone,primary,group B
+T22,Microthermometry data LSB,22,C57,16,A2-40-2_P1_fi1,Upper Carboniferous,"deep exploration well, central LSB",quartz,cubic,22,162.5,24.398237787,LV→L,,-23.1,,,growth zone,primary,group B
+T23,Microthermometry data LSB,23,C58,17,A2-40-2_P1_fi2,Upper Carboniferous,"deep exploration well, central LSB",quartz,irregular,30,162.2,25.945997312,LV→L,,-25.6,,,growth zone,primary,group B
+T24,Microthermometry data LSB,24,C59,18,A2-40-2_P1_fi3,Upper Carboniferous,"deep exploration well, central LSB",quartz,cylindrical,30,158.3,25.516662692999997,LV→L,,-24.9,,,growth zone,primary,group B
+T25,Microthermometry data LSB,25,C60,19,A2-40-2_P1_fi4,Upper Carboniferous,"deep exploration well, central LSB",quartz,cylindrical,30,156.4,25.884775875,LV→L,,-25.5,,,growth zone,primary,group B
+T26,Microthermometry data LSB,26,C61,20,A2-40-3_P1_fi1,Upper Carboniferous,"deep exploration well, central LSB",quartz,cylindrical,30,163.2,26.496111125,LV→L,-54,-26.5,,,cluster,primary,group B
+T27,Microthermometry data LSB,27,,21,A2-40-3_P1_fi2,Upper Carboniferous,"deep exploration well, central LSB",quartz,irregular,25,161.5,25.762234289,LV→L,,-25.3,,,cluster,primary,group B
+T28,Microthermometry data LSB,28,C62,22,A2-40-3_P2_fi1,Upper Carboniferous,"deep exploration well, central LSB",quartz,cylindrical,25,163,24.208832064,LV→L,,-22.8,,,growth zone,primary,group B
+T29,Microthermometry data LSB,29,C63,23,A2-40-3_P2_fi2,Upper Carboniferous,"deep exploration well, central LSB",quartz,cylindrical,20,162.2,23.698136,LV→L,,-22,,,growth zone,primary,group B
+T30,Microthermometry data LSB,30,,24,D1-6_fi1,Upper Carboniferous,"deep exploration well, central LSB",quartz,spherical,25,204.5,18.215034125,LV→L,,-14.5,,,cluster,pseudo-secondary,group A
+T31,Microthermometry data LSB,31,,25,D1-6_fi2,Upper Carboniferous,"deep exploration well, central LSB",quartz,cylindrical,22,205,19.838663625000002,LV→L,,-16.5,,,cluster,pseudo-secondary,group A
+T32,Microthermometry data LSB,32,,26,D1-6_fi3,Upper Carboniferous,"deep exploration well, central LSB",quartz,negative crystal shaped,25,196.2,16.148699336,LV→L,,-12.2,,,cluster,pseudo-secondary,group A
+T33,Microthermometry data LSB,33,C16,27,D1-7_A1_fi1,Upper Carboniferous,"deep exploration well, central LSB",quartz,negative crystal shaped,25,234.9,12.620731904000001,LV→L,,-8.8,,,trail,pseudo-secondary,group A
+T34,Microthermometry data LSB,34,,28,D1-7_A1_fi2,Upper Carboniferous,"deep exploration well, central LSB",quartz,cylindrical,11,232.7,16.243484919,LV→L,,-12.3,,,trail,pseudo-secondary,group A
+T35,Microthermometry data LSB,35,,29,D1-7_A1_fi3,Upper Carboniferous,"deep exploration well, central LSB",quartz,cylindrical,18,219.5,15.174096896,LV→L,,-11.2,,,trail,pseudo-secondary,group A
+T36,Microthermometry data LSB,36,,30,D1-7_A1_fi5,Upper Carboniferous,"deep exploration well, central LSB",quartz,spherical,13,233.2,15.073888466999998,LV→L,,-11.1,,,trail,pseudo-secondary,group A
+T37,Microthermometry data LSB,37,C18,31,D1-7_A1_fi6,Upper Carboniferous,"deep exploration well, central LSB",quartz,cylindrical,18,228.3,15.273795629,LV→L,,-11.3,,,trail,pseudo-secondary,group A
+T38,Microthermometry data LSB,38,,32,D1-7_A1_fi7,Upper Carboniferous,"deep exploration well, central LSB",quartz,cylindrical,15,255.6,15.174096896,LV→L,,-11.2,,,trail,pseudo-secondary,group A
+T39,Microthermometry data LSB,39,C15,33,D1-7_A1_fi8,Upper Carboniferous,"deep exploration well, central LSB",quartz,cylindrical,27,229.8,16.148699336,LV→L,,-12.2,,,trail,pseudo-secondary,group A
+T40,Microthermometry data LSB,40,,34,D1-7_A1_fi9,Upper Carboniferous,"deep exploration well, central LSB",quartz,cylindrical,25,233.4,14.461747125000002,LV→L,,-10.5,,,trail,pseudo-secondary,group A
+T41,Microthermometry data LSB,41,,35,D1-7_A1_fi10,Upper Carboniferous,"deep exploration well, central LSB",quartz,cylindrical,20,228.6,14.973167000000002,LV→L,,-11,,,trail,pseudo-secondary,group A
+T42,Microthermometry data LSB,42,C17,36,D1-7_A1_fi11,Upper Carboniferous,"deep exploration well, central LSB",quartz,spherical,15,194.4,16.431640625,LV→L,,-12.5,,,trail,pseudo-secondary,group A
+T43,Microthermometry data LSB,43,,37,D1-7_5_fi1,Upper Carboniferous,"deep exploration well, central LSB",quartz,irregular,25,207.5,17.522345621000003,LV→L,,-13.7,,,cluster,primary,group A
+T44,Microthermometry data LSB,44,,38,D1-7_5_fi2,Upper Carboniferous,"deep exploration well, central LSB",quartz,cylindrical,20,187.8,18.634874999999997,LV→L,,-15,,,cluster,primary,group A
+T45,Microthermometry data LSB,45,,39,D1-7_1_fi1,Upper Carboniferous,"deep exploration well, central LSB",quartz,cylindrical,20,144.7,31.601612287999995,LV→L,,-34.4,,,growth zone,primary,group C
+T46,Microthermometry data LSB,46,,40,D1-7_1_fi2,Upper Carboniferous,"deep exploration well, central LSB",quartz,cylindrical,20,147.4,31.387862296999998,LV→L,,-34.1,,,growth zone,primary,group C
+T47,Microthermometry data LSB,47,,41,D1-7_1_fi3,Upper Carboniferous,"deep exploration well, central LSB",quartz,cylindrical,20,150,32.86067371700001,LV→L,,-36.1,,,growth zone,primary,group C
+T48,Microthermometry data LSB,48,,42,D1-7_1_fi4,Upper Carboniferous,"deep exploration well, central LSB",quartz,irregular,10,160,32.784192,LV→L,,-36,,,growth zone,primary,group C
+T49,Microthermometry data LSB,49,,43,D1-7_3_fi1,Upper Carboniferous,"deep exploration well, central LSB",quartz,cubic,11,150.2,36.97258445299998,LV→L,,-40.9,,,growth zone,primary,group C
+T50,Microthermometry data LSB,50,,44,D1-7_3_fi2,Upper Carboniferous,"deep exploration well, central LSB",quartz,cylindrical,17,155,33.56392099999999,LV→L,,-37,,,growth zone,primary,group C
+T51,Microthermometry data LSB,51,,45,D1-7_3_fi3,Upper Carboniferous,"deep exploration well, central LSB",quartz,cylindrical,10,157,34.29572402299999,LV→L,,-37.9,,,growth zone,primary,group C
+T52,Microthermometry data LSB,52,,46,D1-7_3_fi4,Upper Carboniferous,"deep exploration well, central LSB",quartz,cylindrical,10,153.6,36.686830711999995,LV→L,,-40.6,,,growth zone,primary,group C
+T53,Microthermometry data LSB,53,,47,D1-7_3_fi5,Upper Carboniferous,"deep exploration well, central LSB",quartz,negative crystal shaped,10,151.7,36.128,LV→L,,-40,,,growth zone,primary,group C
+T54,Microthermometry data LSB,54,,48,D1-7_3_fi6,Upper Carboniferous,"deep exploration well, central LSB",quartz,cylindrical,22,153,39.099599,LV→L,,-43,,,growth zone,primary,group C
+T55,Microthermometry data LSB,55,,49,D1-7_3_fi7,Upper Carboniferous,"deep exploration well, central LSB",quartz,cubic,15,161.8,38.676596232,LV→L,,-42.6,,,growth zone,primary,group C
+T56,Microthermometry data LSB,56,,50,D1-7_4_fi1,Upper Carboniferous,"deep exploration well, central LSB",quartz,irregular,25,154.4,33.643777726999986,LV→L,,-37.1,,,growth zone,primary,group C
+T57,Microthermometry data LSB,57,,51,D1-7_6_fi1,Upper Carboniferous,"deep exploration well, central LSB",quartz,cylindrical,30,151,38.159960777,LV→L,,-42.1,,,growth zone,primary,group C
+T58,Microthermometry data LSB,58,,52,D2-34_P1_fi3,Upper Carboniferous,"deep exploration well, central LSB",quartz,negative crystal shaped,20,228,16.802383773,LV→L,,-12.9,,,cluster,primary,group A
+T59,Microthermometry data LSB,59,,53,D2-34_P2_fi1,Upper Carboniferous,"deep exploration well, central LSB",quartz,spherical,20,217.2,13.937000000000001,LV→L,-38,-10,,6.4,isolated,primary,group A
+T60,Microthermometry data LSB,60,,54,D2-34_P2_fi2,Upper Carboniferous,"deep exploration well, central LSB",quartz,negative crystal shaped,25,223.3,13.830414542999998,LV→L,,-9.9,,8,isolated,primary,group A
+T61,Microthermometry data LSB,61,,55,D2-34_P2_fi3,Upper Carboniferous,"deep exploration well, central LSB",quartz,cylindrical,20,226,14.565083911999999,LV→L,,-10.6,,,isolated,primary,group A
+T62,Microthermometry data LSB,62,,56,D2-34_P3_fi1,Upper Carboniferous,"deep exploration well, central LSB",quartz,negative crystal shaped,18,252.2,16.802383773,LV→L,,-12.9,,,cluster,primary,group A
+T63,Microthermometry data LSB,63,,57,D2-34_P3_fi2,Upper Carboniferous,"deep exploration well, central LSB",quartz,cylindrical,16,228,16.525017432,LV→L,,-12.6,,7.7,cluster,primary,group A
+T64,Microthermometry data LSB,64,,58,D3-73_P1_fi1,Upper Carboniferous,"deep exploration well, central LSB",quartz,cylindrical,60,165.9,25.945997312,LV→L,,-25.6,,,isolated,primary,group B
+T65,Microthermometry data LSB,65,,59,D3-73_P1_fi2,Upper Carboniferous,"deep exploration well, central LSB",quartz,cubic,18,157.3,26.251744617000004,LV→L,,-26.1,,,cluster,primary,group B
+T66,Microthermometry data LSB,66,,60,D3-73_P1_fi3,Upper Carboniferous,"deep exploration well, central LSB",quartz,cylindrical,20,156.6,26.312845496000005,LV→L,,-26.2,,,cluster,primary,group B
+T67,Microthermometry data LSB,67,C47,61,D3-73-2_P1_fi1,Upper Carboniferous,"deep exploration well, central LSB",quartz,negative crystal shaped,15,189.6,19.366759202999997,LV→L,,-15.9,,,isolated,primary,group B
+T68,Microthermometry data LSB,68,,62,D3-73-2_P2_fi1,Upper Carboniferous,"deep exploration well, central LSB",quartz,cylindrical,23,185.7,24.898636883,LV→L,,-23.9,,9.8,isolated,primary,group B
+T69,Microthermometry data LSB,69,,63,D3-73-4_P1_fi1,Upper Carboniferous,"deep exploration well, central LSB",quartz,cubic,18,205.3,24.649226374999994,LV→L,,-23.5,,,isolated,primary,group B
+T70,Microthermometry data LSB,70,,64,D3-73-4_P1_fi2,Upper Carboniferous,"deep exploration well, central LSB",quartz,cylindrical,22,203.4,25.455148544000004,LV→L,,-24.8,,,isolated,primary,group B
+T71,Microthermometry data LSB,71,,65,D3-73-4_P1_fi3,Upper Carboniferous,"deep exploration well, central LSB",quartz,spherical,19,176,21.824495616000004,LV→L,,-19.2,,,isolated,primary,group B
+T72,Microthermometry data LSB,72,,66,D3-73-4_P1_fi4,Upper Carboniferous,"deep exploration well, central LSB",quartz,cylindrical,19,161.5,24.836420504000003,LV→L,,-23.8,,,isolated,primary,group B
+T73,Microthermometry data LSB,73,,67,D3-73-5_P1_fi1,Upper Carboniferous,"deep exploration well, central LSB",quartz,cubic,20,164,25.516662692999997,LV→L,,-24.9,,,isolated,primary,group B
+T74,Microthermometry data LSB,74,,68,D3-73-5_P2_fi1,Upper Carboniferous,"deep exploration well, central LSB",quartz,cylindrical,20,187.9,23.826635735999997,LV→L,,-22.2,,,isolated,primary,group B
+T75,Microthermometry data LSB,75,,69,D3-73-5_P4_fi1,Upper Carboniferous,"deep exploration well, central LSB",quartz,cylindrical,40,199.6,23.308959608,LV→L,,-21.4,,,cluster,primary,group B
+T76,Microthermometry data LSB,76,,70,D3-73-5_P4_fi2,Upper Carboniferous,"deep exploration well, central LSB",quartz,cubic,20,175,25.639538807,LV→L,,-25.1,,,cluster,primary,group B
+T77,Microthermometry data LSB,77,,71,AL1_P1_fi2,Zechstein Ca1,"Alstedde/Schafberg near Ibbenbüren, southern LSB",quartz,spherical,25,169,24.774115521,LV→L,,-23.7,,,growth zone,primary,group B
+T78,Microthermometry data LSB,78,,72,AL1_P1_fi3,Zechstein Ca1,"Alstedde/Schafberg near Ibbenbüren, southern LSB",quartz,cylindrical,25,168.8,24.774115521,LV→L,,-23.7,,,growth zone,primary,group B
+T79,Microthermometry data LSB,79,,73,AL1_P3_fi1,Zechstein Ca1,"Alstedde/Schafberg near Ibbenbüren, southern LSB",quartz,spherical,50,199.6,24.461144575999995,LV→L,,-23.2,-12.8,,cluster,primary,group B
+T80,Microthermometry data LSB,80,,74,AL1_P3_fi2,Zechstein Ca1,"Alstedde/Schafberg near Ibbenbüren, southern LSB",quartz,spherical,50,188.4,24.081957032,LV→L,,-22.6,-12.7,,cluster,primary,group B
+T81,Microthermometry data LSB,81,,75,AL2_P1_fi1,Zechstein Ca1,"Alstedde/Schafberg near Ibbenbüren, southern LSB",quartz,cylindrical,30,168.6,24.649226374999994,LV→L,,-23.5,-13.2,,cluster,primary,group B
+T82,Microthermometry data LSB,82,,76,AL2_P1_fi2,Zechstein Ca1,"Alstedde/Schafberg near Ibbenbüren, southern LSB",quartz,cylindrical,30,158.5,24.461144575999995,LV→L,,-23.2,-11.3,,cluster,primary,group B
+T83,Microthermometry data LSB,83,,77,AL2_P1_fi3,Zechstein Ca1,"Alstedde/Schafberg near Ibbenbüren, southern LSB",quartz,cylindrical,40,156.4,24.398237787,LV→L,,-23.1,,,cluster,primary,group B
+T84,Microthermometry data LSB,84,,78,AL2_P1_fi4,Zechstein Ca1,"Alstedde/Schafberg near Ibbenbüren, southern LSB",quartz,spherical,20,144.8,24.461144575999995,LV→L,,-23.2,,,cluster,primary,group B
+T85,Microthermometry data LSB,85,,79,AL2_P1_fi5,Zechstein Ca1,"Alstedde/Schafberg near Ibbenbüren, southern LSB",quartz,cylindrical,30,154.1,24.335218999999995,LV→L,,-23,,,cluster,primary,group B
+T86,Microthermometry data LSB,86,,80,AL2_P1_fi6,Zechstein Ca1,"Alstedde/Schafberg near Ibbenbüren, southern LSB",quartz,cubic,40,139.7,24.208832064,LV→L,,-22.8,,,cluster,primary,group B
+T87,Microthermometry data LSB,87,,81,AL2_P1_fi7,Zechstein Ca1,"Alstedde/Schafberg near Ibbenbüren, southern LSB",quartz,cylindrical,20,157.8,24.398237787,LV→L,,-23.1,,,cluster,primary,group B
+T88,Microthermometry data LSB,88,,82,AL2_P1_fi8,Zechstein Ca1,"Alstedde/Schafberg near Ibbenbüren, southern LSB",quartz,cylindrical,25,161.7,24.335218999999995,LV→L,,-23,,,cluster,primary,group B
+T89,Microthermometry data LSB,89,,83,AL3_P1_fi1,Zechstein Ca1,"Alstedde/Schafberg near Ibbenbüren, southern LSB",quartz,cubic,50,176.6,25.084787815999995,LV→L,,-24.2,,,growth zone,primary,group B
+T90,Microthermometry data LSB,90,,84,AL3_P1_fi2,Zechstein Ca1,"Alstedde/Schafberg near Ibbenbüren, southern LSB",quartz,irregular,160,189,24.081957032,LV→L,,-22.6,,,growth zone,primary,group B
+T91,Microthermometry data LSB,91,,85,AL3_P1_fi3,Zechstein Ca1,"Alstedde/Schafberg near Ibbenbüren, southern LSB",quartz,cylindrical,30,193.5,26.129504302999997,LV→L,,-25.9,,,growth zone,primary,group B
+T92,Microthermometry data LSB,92,,86,AL3_P1_fi4,Zechstein Ca1,"Alstedde/Schafberg near Ibbenbüren, southern LSB",quartz,cylindrical,55,190.6,25.146683199,LV→L,,-24.3,,,growth zone,primary,group B
+T93,Microthermometry data LSB,93,,87,AL3_P1_fi5,Zechstein Ca1,"Alstedde/Schafberg near Ibbenbüren, southern LSB",quartz,cylindrical,60,194.4,23.439324671999998,LV→L,,-21.6,,,growth zone,primary,group B
+T94,Microthermometry data LSB,94,,88,AL3_P2_fi1,Zechstein Ca1,"Alstedde/Schafberg near Ibbenbüren, southern LSB",quartz,cylindrical,25,176,24.898636883,LV→L,,-23.9,,,growth zone,primary,group B
+T95,Microthermometry data LSB,95,,89,AL3_P2_fi2,Zechstein Ca1,"Alstedde/Schafberg near Ibbenbüren, southern LSB",quartz,cylindrical,20,185,25.084787815999995,LV→L,,-24.2,,,growth zone,primary,group B
+T96,Microthermometry data LSB,96,S20,90,BU-Pr_P1_fi2,Upper Carboniferous,"Ibbenbüren area, southern LSB",quartz,cylindrical,40,213.8,15.764760824000001,LV→L,,-11.8,,,trail,pseudo-secondary,group A
+T97,Microthermometry data LSB,97,S15,91,BU-Pr_P2_fi1,Upper Carboniferous,"Ibbenbüren area, southern LSB",quartz,spherical,50,234,15.861471563000002,LV→L,,-11.9,,,trail,pseudo-secondary,group A
+T98,Microthermometry data LSB,98,S16,92,BU-Pr_P2_fi2,Upper Carboniferous,"Ibbenbüren area, southern LSB",quartz,spherical,20,238.1,16.243484919,LV→L,,-12.3,,,trail,pseudo-secondary,group A
+T99,Microthermometry data LSB,99,S17,93,BU-Pr_P2_fi3,Upper Carboniferous,"Ibbenbüren area, southern LSB",quartz,spherical,20,230.9,15.569867071999997,LV→L,,-11.6,,,trail,pseudo-secondary,group A
+T100,Microthermometry data LSB,100,S18,94,BU-Pr_P2_fi4,Upper Carboniferous,"Ibbenbüren area, southern LSB",quartz,prismatic,30,234.3,15.667560441000001,LV→L,,-11.7,,,trail,pseudo-secondary,group A
+T101,Microthermometry data LSB,101,S19,95,BU-Pr_P2_fi5,Upper Carboniferous,"Ibbenbüren area, southern LSB",quartz,cylindrical,20,234.5,15.667560441000001,LV→L,,-11.7,,,trail,pseudo-secondary,group A
+T102,Microthermometry data LSB,102,,96,IBB_P2_fi2,Upper Carboniferous,"Ibbenbüren area, coal mine, southern LSB",quartz,prismatic,30,211,18.963839048,LV→L,,-15.4,,,growth zone,primary,group A
+T103,Microthermometry data LSB,103,,97,IBB_P2_fi3,Upper Carboniferous,"Ibbenbüren area, coal mine, southern LSB",quartz,prismatic,20,209,18.963839048,LV→L,,-15.4,,,growth zone,primary,group A
+T104,Microthermometry data LSB,104,,98,IBB_P2_fi4,Upper Carboniferous,"Ibbenbüren area, coal mine, southern LSB",quartz,spherical,18,208.3,18.634874999999997,LV→L,,-15,,,growth zone,primary,group A
+T105,Microthermometry data LSB,105,,99,IBB_P2_fi5,Upper Carboniferous,"Ibbenbüren area, coal mine, southern LSB",quartz,cylindrical,40,210.2,20.449370369,LV→L,,-17.3,,,growth zone,primary,group A
+T106,Microthermometry data LSB,106,,100,IBB_P2_fi6,Upper Carboniferous,"Ibbenbüren area, coal mine, southern LSB",quartz,irregular,30,180.9,18.800109055999997,LV→L,,-15.2,,,growth zone,primary,group A
+T107,Microthermometry data LSB,107,,101,IBB_P2_fi7,Upper Carboniferous,"Ibbenbüren area, coal mine, southern LSB",quartz,almost cubic,60,208,18.384145311,LV→L,,-14.7,,,growth zone,primary,group A
+T108,Microthermometry data LSB,108,,102,B7_2_P1_fi1,Zechstein Ca1,"Alstedde near Ibbenbüren, southern LSB",quartz,irregular,45,170,24.398237787,LV→L,-41,-23.1,,,growth zone,primary,group B
+T109,Microthermometry data LSB,109,,103,B7_2_P1_fi2,Zechstein Ca1,"Alstedde near Ibbenbüren, southern LSB",quartz,irregular,23,169.7,24.398237787,LV→L,,-23.1,,,growth zone,primary,group B
+T110,Microthermometry data LSB,110,,104,B7_2_P1_fi3,Zechstein Ca1,"Alstedde near Ibbenbüren, southern LSB",quartz,cylindrical,20,171.1,23.698136,LV→L,,-22,,,growth zone,primary,group B
+T111,Microthermometry data LSB,111,,105,B7_2_P2_fi1,Zechstein Ca1,"Alstedde near Ibbenbüren, southern LSB",quartz,irregular,40,156.7,24.208832064,LV→L,,-22.8,-7.2,,growth zone,primary,group B
+T112,Microthermometry data LSB,112,,106,B7_2_P2_fi2,Zechstein Ca1,"Alstedde near Ibbenbüren, southern LSB",quartz,irregular,18,160,24.018328124999996,LV→L,,-22.5,,,growth zone,primary,group B
+T113,Microthermometry data LSB,113,,107,B7_2_P2_fi3,Zechstein Ca1,"Alstedde near Ibbenbüren, southern LSB",quartz,irregular,40,152.6,24.081957032,LV→L,,-22.6,,,growth zone,primary,group B
+T114,Microthermometry data LSB,114,,108,B7_3_P1_fi1,Zechstein Ca1,"Alstedde near Ibbenbüren, southern LSB",quartz,cylindrical,50,180.3,23.374224875000003,LV→L,,-21.5,,,growth zone,primary,group B
+T115,Microthermometry data LSB,115,,109,B7_3_P1_fi2,Zechstein Ca1,"Alstedde near Ibbenbüren, southern LSB",quartz,cylindrical,25,180.8,23.177919295999995,LV→L,-42,-21.2,,,growth zone,primary,group B
+T116,Microthermometry data LSB,116,,110,B7_3_P1_fi3,Zechstein Ca1,"Alstedde near Ibbenbüren, southern LSB",quartz,cylindrical,20,182,23.308959608,LV→L,,-21.4,,,growth zone,primary,group B
+T117,Microthermometry data LSB,117,,111,B7_3_P1_fi4,Zechstein Ca1,"Alstedde near Ibbenbüren, southern LSB",quartz,cylindrical,35,174.8,23.308959608,LV→L,-42,-21.4,,,growth zone,primary,group B
+T118,Microthermometry data LSB,118,,112,B7_3_P1_fi5,Zechstein Ca1,"Alstedde near Ibbenbüren, southern LSB",quartz,cylindrical,35,183.3,23.439324671999998,LV→L,,-21.6,,,growth zone,primary,group B
+T119,Microthermometry data LSB,119,,113,B7_3_P1_fi6,Zechstein Ca1,"Alstedde near Ibbenbüren, southern LSB",quartz,cylindrical,20,191.2,23.177919295999995,LV→L,-40,-21.2,,,growth zone,primary,group B
+T120,Microthermometry data LSB,120,,114,B7_P3_fi1,Zechstein Ca1,"Alstedde near Ibbenbüren, southern LSB",quartz,negative crystal shaped,25,160.5,24.335218999999995,LV→L,-48,-23,,,isolated,primary,group B
+T121,Microthermometry data LSB,121,,115,PH-1_P1_fi1,Upper Carboniferous,"Piesberg area, southern LSB",quartz,cylindrical,18,183.4,22.646470847999996,LV→L,,-20.4,-7,,growth zone,primary,group B
+T122,Microthermometry data LSB,122,,116,PH-1_P1_fi2,Upper Carboniferous,"Piesberg area, southern LSB",quartz,cylindrical,35,185,23.633664663,LV→L,,-21.9,-8,,growth zone,primary,group B
+T123,Microthermometry data LSB,123,,117,PH-1_P1_fi3,Upper Carboniferous,"Piesberg area, southern LSB",quartz,negative crystal shaped,30,205.9,25.455148544000004,LV→L,,-24.8,-10.8,,growth zone,primary,group B
+T124,Microthermometry data LSB,124,,118,PH-1_P1_fi4,Upper Carboniferous,"Piesberg area, southern LSB",quartz,spherical,30,206.3,25.578124999999996,LV→L,,-25,-11.1,,growth zone,primary,group B
+T125,Microthermometry data LSB,125,,119,PH-1_P1_fi5,Upper Carboniferous,"Piesberg area, southern LSB",quartz,negative crystal shaped,50,206,25.639538807,LV→L,,-25.1,-11.2,,growth zone,primary,group B
+T126,Microthermometry data LSB,126,,120,PH-1_P1_fi6,Upper Carboniferous,"Piesberg area, southern LSB",quartz,negative crystal shaped,30,205.9,25.700907455999996,LV→L,,-25.2,-11.3,,growth zone,primary,group B
+T127,Microthermometry data LSB,127,,121,PH-2_P1_fi1,Upper Carboniferous,"Piesberg area, southern LSB",quartz,negative crystal shaped,45,232.8,19.286893784,LV→L,,-15.8,,,isolated,primary,group A
+T128,Microthermometry data LSB,128,,122,PH-2_P1_fi2,Upper Carboniferous,"Piesberg area, southern LSB",quartz,cylindrical,25,238.6,19.286893784,LV→L,,-15.8,,,cluster,primary,group A
+T129,Microthermometry data LSB,129,,123,PH-2_P1_fi3,Upper Carboniferous,"Piesberg area, southern LSB",quartz,cylindrical,15,235.7,19.604253095999997,LV→L,,-16.2,,,cluster,primary,group A
+T130,Microthermometry data LSB,130,,124,PH-2_P1_fi4,Upper Carboniferous,"Piesberg area, southern LSB",quartz,cylindrical,20,233.7,19.525435517,LV→L,,-16.1,,,cluster,primary,group A
+T131,Microthermometry data LSB,131,,125,PH-2_P1_fi5,Upper Carboniferous,"Piesberg area, southern LSB",quartz,negative crystal shaped,15,235,19.446272,LV→L,,-16,,,cluster,primary,group A
+T132,Microthermometry data LSB,132,,126,Pis1-1_P1_fi1,Upper Carboniferous,"Piesberg area, southern LSB",quartz,negative crystal shaped,65,256.5,15.861471563000002,LV→L,,-11.9,,,isolated,primary,group A
+T133,Microthermometry data LSB,133,,127,Pis1-4_P1_fi1,Upper Carboniferous,"Piesberg area, southern LSB",quartz,cubic,50,247.5,15.273795629,LV→L,,-11.3,,8.6,isolated,primary,group A
+T134,Microthermometry data LSB,134,,128,Pis3-2_P1_fi1,Upper Carboniferous,"Piesberg area, southern LSB",quartz,negative crystal shaped,40,195.2,25.823522647999994,LV→L,,-25.4,-11.6,,cluster,primary,group B
+T135,Microthermometry data LSB,135,,129,Pis3-2_P1_fi2,Upper Carboniferous,"Piesberg area, southern LSB",quartz,negative crystal shaped,35,189.2,25.639538807,LV→L,-53,-25.1,,,isolated,primary,group B
+T136,Microthermometry data LSB,136,,130,Pis3-2_P1_fi3,Upper Carboniferous,"Piesberg area, southern LSB",quartz,negative crystal shaped,30,205.4,27.353002922999995,LV→L,,-27.9,-12.8,,trail,pseudo-secondary,group B
+T137,Microthermometry data LSB,137,,131,Pis3-2_P1_fi4,Upper Carboniferous,"Piesberg area, southern LSB",quartz,rhombohedral,20,206.9,27.475976836999997,LV→L,,-28.1,,,trail,pseudo-secondary,group B
+T138,Microthermometry data LSB,138,,132,Pis3-2_P1_fi5,Upper Carboniferous,"Piesberg area, southern LSB",quartz,cylindrical,18,200.8,27.046356967999998,LV→L,,-27.4,-12.8,,cluster,primary,group B
+T139,Microthermometry data LSB,139,,133,Pis3-2_P1_fi6,Upper Carboniferous,"Piesberg area, southern LSB",quartz,rhombohedral,40,203.7,26.557198472000003,LV→L,,-26.6,-10.8,,isolated,primary,group B
+T140,Microthermometry data LSB,140,,134,Pis3-2_P1_fi7,Upper Carboniferous,"Piesberg area, southern LSB",quartz,cylindrical,30,205.5,26.557198472000003,LV→L,,-26.6,-11.6,,trail,pseudo-secondary,group B
+T141,Microthermometry data LSB,141,,135,Pis3-2_P1_fi8,Upper Carboniferous,"Piesberg area, southern LSB",quartz,cylindrical,30,207.6,25.762234289,LV→L,,-25.3,-11.5,,cluster,primary,group B
+T142,Microthermometry data LSB,142,,136,Pis3-2_P1_fi9,Upper Carboniferous,"Piesberg area, southern LSB",quartz,cylindrical,25,205.6,26.129504302999997,LV→L,,-25.9,,,cluster,primary,group B
+T143,Microthermometry data LSB,143,,137,Pis3-2_P1_fi10,Upper Carboniferous,"Piesberg area, southern LSB",quartz,spherical,25,205.1,26.068358183999997,LV→L,,-25.8,,,isolated,primary,group B
+T144,Microthermometry data LSB,144,,138,KA-6_P1_fi1,Upper Carboniferous,"Piesberg area, southern LSB",quartz,cylindrical,50,262.1,16.148699336,LV→L,-43,-12.2,,,crack-seal zone,primary,group A
+T145,Microthermometry data LSB,145,,139,KA-6_P1_fi2,Upper Carboniferous,"Piesberg area, southern LSB",quartz,spherical,25,264.4,16.985024687,LV→L,,-13.1,,,crack-seal zone,primary,group A
+T146,Microthermometry data LSB,146,,140,KA-6_P1_fi3,Upper Carboniferous,"Piesberg area, southern LSB",quartz,irregular,30,258.7,15.957695999999999,LV→L,,-12,,,crack-seal zone,primary,group A
+T147,Microthermometry data LSB,147,,141,KA-6_P1_fi4,Upper Carboniferous,"Piesberg area, southern LSB",quartz,cubic,15,260,16.053437477,LV→L,,-12.1,,,crack-seal zone,primary,group A
+T148,Microthermometry data LSB,148,,142,KA-6_P1_fi5,Upper Carboniferous,"Piesberg area, southern LSB",quartz,negative crystal shaped,14,259.7,16.148699336,LV→L,,-12.2,,,crack-seal zone,primary,group A
+T149,Microthermometry data LSB,149,,143,KA-11_a1_fi2,Upper Carboniferous,"Piesberg area, southern LSB",quartz,negative crystal shaped,20,239.9,16.148699336,LV→L,,-12.2,,,cluster,primary,group A
+T150,Microthermometry data LSB,150,,144,KA-11_a1_fi3,Upper Carboniferous,"Piesberg area, southern LSB",quartz,cylindrical,22,239,15.569867071999997,LV→L,,-11.6,,,cluster,primary,group A
+T151,Microthermometry data LSB,151,,145,KA-11_a1_fi4,Upper Carboniferous,"Piesberg area, southern LSB",quartz,cylindrical,20,238.5,15.667560441000001,LV→L,,-11.7,,,cluster,primary,group A
+T152,Microthermometry data LSB,152,,146,KA-11_a1_fi5,Upper Carboniferous,"Piesberg area, southern LSB",quartz,negative crystal shaped,17,240.6,16.337797568000003,LV→L,,-12.4,,,cluster,primary,group A
+T153,Microthermometry data LSB,153,,147,KA-11_a2_fi6,Upper Carboniferous,"Piesberg area, southern LSB",quartz,cylindrical,30,238.2,16.710385664,LV→L,,-12.8,,,cluster,primary,group A
+T154,Microthermometry data LSB,154,,148,KA-11_a2_fi11,Upper Carboniferous,"Piesberg area, southern LSB",quartz,cylindrical/spherical,25,257,15.174096896,LV→L,,-11.2,,,cluster,primary,group A
+T155,Microthermometry data LSB,155,,149,KA-17_P1_fi1,Upper Carboniferous,"Piesberg area, southern LSB",quartz,cylindrical,30,281,15.861471563000002,LV→L,,-11.9,,7.4,cluster,primary,group A
+T156,Microthermometry data LSB,156,,150,KA-17_P1_fi2,Upper Carboniferous,"Piesberg area, southern LSB",quartz,cylindrical,25,286,14.461747125000002,LV→L,,-10.5,,7.8,cluster,primary,group A
+T157,Microthermometry data LSB,157,,151,KA-17_P1_fi3,Upper Carboniferous,"Piesberg area, southern LSB",quartz,negative crystal shaped,18,285.5,15.372988008000002,LV→L,-47,-11.4,,7.8,cluster,primary,group A
+T158,Microthermometry data LSB,158,,152,KA-17_P1_fi4,Upper Carboniferous,"Piesberg area, southern LSB",quartz,cylindrical,35,286.7,12.393251192000001,LV→L,,-8.6,,,cluster,primary,group A
+T159,Microthermometry data LSB,159,,153,KA-17_P1_fi5,Upper Carboniferous,"Piesberg area, southern LSB",quartz,negative crystal shaped,25,286.8,14.357877248,LV→L,,-10.4,,7.8,cluster,primary,group A
+T160,Microthermometry data LSB,160,,154,KA-17_P1_fi6,Upper Carboniferous,"Piesberg area, southern LSB",quartz,negative crystal shaped,40,288.3,15.764760824000001,LV→L,,-11.8,,7.2,cluster,primary,group A
+T161,Microthermometry data LSB,161,,155,KA-17_P1_fi7,Upper Carboniferous,"Piesberg area, southern LSB",quartz,cylindrical,25,288.4,15.861471563000002,LV→L,,-11.9,,7.9,cluster,primary,group A
+T162,Microthermometry data LSB,162,,156,KA-18-1_fi1,Upper Carboniferous,"Piesberg area, southern LSB",quartz,negative crystal shaped,20,247.8,17.610388104000002,LV→L,,-13.8,,,growth zone,primary,group A
+T163,Microthermometry data LSB,163,,157,KA-18-1_fi2,Upper Carboniferous,"Piesberg area, southern LSB",quartz,cylindrical,40,247.6,17.698007782999998,LV→L,,-13.9,,,growth zone,primary,group A
+T164,Microthermometry data LSB,164,,158,KA-18-1_fi3,Upper Carboniferous,"Piesberg area, southern LSB",quartz,negative crystal shaped,19,240,16.985024687,LV→L,,-13.1,,,growth zone,primary,group A
+T165,Microthermometry data LSB,165,,159,KA-18-1_fi4,Upper Carboniferous,"Piesberg area, southern LSB",quartz,cylindrical,15,246,19.286893784,LV→L,,-15.8,,,growth zone,primary,group A
+T166,Microthermometry data LSB,166,,160,KA-18-1_fi5,Upper Carboniferous,"Piesberg area, southern LSB",quartz,cylindrical,30,242.5,16.802383773,LV→L,,-12.9,,,growth zone,primary,group A
+T167,Microthermometry data LSB,167,,161,KA-18-3_P1_fi1,Upper Carboniferous,"Piesberg area, southern LSB",quartz,cylindrical,56.25,251.4,17.610388104000002,LV→L,,-13.8,,,cluster,primary,group A
+T168,Microthermometry data LSB,168,,162,KA-18-3_P1_fi2,Upper Carboniferous,"Piesberg area, southern LSB",quartz,cylindrical,28.125,256,17.344978875000002,LV→L,,-13.5,,,cluster,primary,group A
+T169,Microthermometry data LSB,169,,163,KA-18-3_P1_fi3,Upper Carboniferous,"Piesberg area, southern LSB",quartz,cylindrical,23.4375,251.9,16.802383773,LV→L,,-12.9,,,cluster,primary,group A
+T170,Microthermometry data LSB,170,,164,KA-18-3_P1_fi4,Upper Carboniferous,"Piesberg area, southern LSB",quartz,negative crystal shaped,28.125,255.5,16.431640625,LV→L,,-12.5,,,cluster,primary,group A
+T171,Microthermometry data LSB,171,,165,KA-18-3_P1_fi5,Upper Carboniferous,"Piesberg area, southern LSB",quartz,negative crystal shaped,32.8125,255.6,16.525017432,LV→L,,-12.6,,,cluster,primary,group A
+T172,Microthermometry data LSB,172,,166,KA-18-3_P1_fi6,Upper Carboniferous,"Piesberg area, southern LSB",quartz,spherical,18,255.8,16.893929,LV→L,,-13,,,cluster,primary,group A
+T173,Microthermometry data LSB,173,,167,KA-18-3_P1_fi7,Upper Carboniferous,"Piesberg area, southern LSB",quartz,cylindrical,50,256.6,16.710385664,LV→L,,-12.8,,7.5,cluster,primary,group A
+T174,Microthermometry data LSB,174,,168,KA-18-3_P2_fi1,Upper Carboniferous,"Piesberg area, southern LSB",quartz,cylindrical,56.25,268.8,17.255647928,LV→L,,-13.4,,,trail,pseudo-secondary,group A
+T175,Microthermometry data LSB,175,,169,KA-18-3_P2_fi2,Upper Carboniferous,"Piesberg area, southern LSB",quartz,cubic,42.1875,251.4,15.957695999999999,LV→L,,-12,,,trail,pseudo-secondary,group A
+T176,Microthermometry data LSB,176,,170,KA-18-3_P2_fi3,Upper Carboniferous,"Piesberg area, southern LSB",quartz,negative crystal shaped,32.8125,244.4,17.344978875000002,LV→L,,-13.5,,,trail,pseudo-secondary,group A
+T177,Microthermometry data LSB,177,,171,KA-18-3_P2_fi4,Upper Carboniferous,"Piesberg area, southern LSB",quartz,cylindrical,32.8125,244.6,17.433876992,LV→L,,-13.6,,,trail,pseudo-secondary,group A
+T178,Microthermometry data LSB,178,,172,KA-18-3_P2_fi5,Upper Carboniferous,"Piesberg area, southern LSB",quartz,cylindrical,23.4375,244.6,17.433876992,LV→L,-40,-13.6,,2.5,trail,pseudo-secondary,group A
+T179,Microthermometry data LSB,179,S77,173,Perm-1_P1_fi1,Zechstein Ca1,"Perm mine, southern LSB",quartz,cylindrical,50,172.2,25.884775875,LV→L,,-25.5,,,cluster,primary,group B
+T180,Microthermometry data LSB,180,,174,Perm-1_P1_fi2,Zechstein Ca1,"Perm mine, southern LSB",quartz,cylindrical,50,180,25.578124999999996,LV→L,,-25,,,cluster,primary,group B
+T181,Microthermometry data LSB,181,S78,175,Perm-1_P1_fi3,Zechstein Ca1,"Perm mine, southern LSB",quartz,irregular,50,187,25.578124999999996,LV→L,,-25,,,cluster,primary,group B
+T182,Microthermometry data LSB,182,S79,176,Perm-1_P2_fi1,Zechstein Ca1,"Perm mine, southern LSB",quartz,cylindrical,25,154.1,23.762458576999997,LV→L,,-22.1,,,cluster,primary,group B
+T183,Microthermometry data LSB,183,S80,177,Perm-1_P2_fi2,Zechstein Ca1,"Perm mine, southern LSB",quartz,irregular,100,195.9,25.393579211000002,LV→L,,-24.7,,,cluster,primary,group B
+T184,Microthermometry data LSB,184,,178,Perm-1_P2_fi3,Zechstein Ca1,"Perm mine, southern LSB",quartz,negative crystal shaped,18,185.7,25.823522647999994,LV→L,,-25.4,,,growth zone,primary,group B
+T185,Microthermometry data LSB,185,,179,Perm-1_P2_fi4,Zechstein Ca1,"Perm mine, southern LSB",quartz,cylindrical,20,186.6,25.823522647999994,LV→L,,-25.4,,,growth zone,primary,group B
+T186,Microthermometry data LSB,186,,180,Perm-1_P2_fi5,Zechstein Ca1,"Perm mine, southern LSB",quartz,negative crystal shaped,30,160.2,24.711718592,LV→L,,-23.6,,,cluster,primary,group B
+T187,Microthermometry data LSB,187,S81,181,Perm-1_P2_fi6,Zechstein Ca1,"Perm mine, southern LSB",quartz,irregular,50,172.5,24.960767999999995,LV→L,,-24,,,cluster,primary,group B
+T188,Microthermometry data LSB,188,,182,Perm-1_P2_fi7,Zechstein Ca1,"Perm mine, southern LSB",quartz,irregular,45,145.1,24.774115521,LV→L,,-23.7,,,cluster,primary,group B
+T189,Microthermometry data LSB,189,,183,Perm-1_P3_fi1,Zechstein Ca1,"Perm mine, southern LSB",quartz,cylindrical,30,190.8,25.455148544000004,LV→L,,-24.8,,,cluster,primary,group B
+T190,Microthermometry data LSB,190,,184,Perm-1_P3_fi2,Zechstein Ca1,"Perm mine, southern LSB",quartz,cylindrical,30,187.9,25.331951352,LV→L,,-24.6,,,cluster,primary,group B
+T191,Microthermometry data LSB,191,S82,185,Perm-1_P3_fi3,Zechstein Ca1,"Perm mine, southern LSB",quartz,cylindrical,30,184.2,24.836420504000003,LV→L,,-23.8,,,cluster,primary,group B
+T192,Microthermometry data LSB,192,,186,Perm-3_P1_fi1,Zechstein Ca1,"Perm mine, southern LSB",quartz,spherical,25,159.6,23.890670819,LV→L,,-22.3,,,isolated,primary,group B
+T193,Microthermometry data LSB,193,,187,Perm-3_P1a_fi1,Zechstein Ca1,"Perm mine, southern LSB",quartz,irregular,50,179.4,25.455148544000004,LV→L,,-24.8,,,isolated,primary,group B
+T194,Microthermometry data LSB,194,,188,Perm-3_P1a_fi2,Zechstein Ca1,"Perm mine, southern LSB",quartz,cylindrical,50,186.4,25.945997312,LV→L,,-25.6,,,isolated,primary,group B
+T195,Microthermometry data LSB,195,,189,Perm-3_P1a_fi3,Zechstein Ca1,"Perm mine, southern LSB",quartz,irregular,110,178,25.884775875,LV→L,,-25.5,,,isolated,primary,group B
+T196,Microthermometry data LSB,196,,190,Perm-3_P1b_fi1,Zechstein Ca1,"Perm mine, southern LSB",quartz,cylindrical,30,170.9,26.129504302999997,LV→L,,-25.9,,,cluster,primary,group B
+T197,Microthermometry data LSB,197,,191,Perm-3_P1b_fi2,Zechstein Ca1,"Perm mine, southern LSB",quartz,irregular,30,170.4,26.007190301,LV→L,,-25.7,,,cluster,primary,group B
+T198,Microthermometry data LSB,198,,192,Perm-3_P1b_fi3,Zechstein Ca1,"Perm mine, southern LSB",quartz,cylindrical,20,151.3,23.569041224,LV→L,,-21.8,,,isolated,primary,group B
+T199,Microthermometry data LSB,199,,193,Perm-3_P1b_fi4,Zechstein Ca1,"Perm mine, southern LSB",quartz,cylindrical,20,161,23.762458576999997,LV→L,,-22.1,,,isolated,primary,group B
+T200,Microthermometry data LSB,200,,194,Perm-4_P1_fi1,Zechstein Ca1,"Perm mine, southern LSB",quartz,cylindrical,30,155.6,24.586635528000002,LV→L,,-23.4,,,growth zone,primary,group B
+T201,Microthermometry data LSB,201,,195,Perm-4_P1_fi2,Zechstein Ca1,"Perm mine, southern LSB",quartz,cylindrical,40,161,24.836420504000003,LV→L,,-23.8,,,growth zone,primary,group B
+T202,Microthermometry data LSB,202,,196,Perm-4_P1_fi3,Zechstein Ca1,"Perm mine, southern LSB",quartz,irregular,20,177.3,24.774115521,LV→L,,-23.7,,,growth zone,primary,group B
+T203,Microthermometry data LSB,203,,197,Perm-4_P1_fi4,Zechstein Ca1,"Perm mine, southern LSB",quartz,irregular,20,171.6,24.586635528000002,LV→L,,-23.4,,,growth zone,primary,group B
+T204,Microthermometry data LSB,204,,198,Perm-4_P1_fi5,Zechstein Ca1,"Perm mine, southern LSB",quartz,cylindrical,15,182.9,24.523942709000004,LV→L,,-23.3,,,growth zone,primary,group B
+T205,Microthermometry data LSB,205,,199,Perm-4_P1A_fi1,Zechstein Ca1,"Perm mine, southern LSB",quartz,cubic,20,179,24.898636883,LV→L,,-23.9,,,isolated,primary,group B

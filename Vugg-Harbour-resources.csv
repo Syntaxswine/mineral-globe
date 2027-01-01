@@ -1,0 +1,122 @@
+﻿key,layer,fid,identifier,family,commodity,description,place,parish,state,type,NaCl_g_L,lon,lat,listed_lon,listed_lat,delta_m,nearest,distance_m
+M1,Metallic_Occurences,0,10001,Metallic occurrence,Gold,"barite, goethite, hematite, gold (native)",Lucea,Hanover,Showing,Placer,,-78.088607,18.441111,-78.08861,18.44111,0.3,JMQ-143,4890.6
+M2,Metallic_Occurences,1,20001,Metallic occurrence,Manganese,"Limonite, wad",Queen of Spain,Trelawny,Showing,Residual,,-77.731114,18.420828,-77.73111,18.42083,0.5,JMQ-119,1452.7
+M3,Metallic_Occurences,2,20003,Metallic occurrence,Manganese,"Limonite, wad",Montego Bay,St. James,Showing,Residual,,-77.908612,18.396672,-77.90861,18.39667,0.3,JMQ-216,4176.4
+M4,Metallic_Occurences,3,80001,Metallic occurrence,Iron,Magnetite,Guys Hill,St. Catherine,Showing,Placer,,-77.048897,18.200021,-77.048899,18.200019,0.3,JMQ-279,4158.8
+M5,Metallic_Occurences,4,80002,Metallic occurrence,Copper,"chalcopyrite, pyrite, malachite",Flint,St. Catherine,Showing,"Plutonic-hosted, Stockwork/breccia",,-76.930284,18.220834,-76.93028,18.22083,0.6,JMQ-325,5860.7
+M6,Metallic_Occurences,5,80006,Metallic occurrence,Copper,malachite,Guys Hill,St. Catherine,Showing,Placer,,-76.959173,18.230834,-76.95917,18.23083,0.5,JMQ-267,7344.1
+M7,Metallic_Occurences,6,110001,Metallic occurrence,Copper,chalcopyrite,Main Ridge,Clarendon,Showing,"Vein Repalcement, Volcanic Hosting",,-77.348333,18.118061,-77.34833,18.11806,0.3,JMQ-439,1672.2
+M8,Metallic_Occurences,7,110002,Metallic occurrence,Copper,chalcopyrite,Main Ridge,Clarendon,Showing,"Vein Repalcement, Volcanic Hosting",,,,-77.359991,0,,,
+M9,Metallic_Occurences,8,110003,Metallic occurrence,Gold,"augite, hematite gold(native)",Main Ridge,Clarendon,Showing,Placer,,,,-77.33694,0,,,
+M10,Metallic_Occurences,9,110004,Metallic occurrence,Gold,"pyrite, quartz",Main Ridge,Clarendon,Minor Deposit,"Vein Repalcement, Volcanic Hosting",,,,-77.32111,0,,,
+M11,Metallic_Occurences,10,120001,Metallic occurrence,Copper,malachite,Authurs Seat,Clarendon,Showing,Sedimentary-hosted,,-77.240562,18.124174,-77.24056,18.12417,0.5,JMQ-440,2871.5
+M12,Metallic_Occurences,11,120009,Metallic occurrence,Gold,"malachite, pyrite, magnetite, calcite, hematite, quartz",Bellas Gate,St. Catherine,Prospect,"Volcanic-hosted, Stockwork/breccia",,-77.172496,18.053606,-77.1725,18.05361,0.6,JMQ-359,6215.8
+M13,Metallic_Occurences,12,120018,Metallic occurrence,Gold,"epidode, hematite, gold (native)",Bellas Gate,Clarendon,Showing,Placer,,-77.199437,18.042503,-77.19944,18.0425,0.5,JMQ-359,4091.5
+M14,Metallic_Occurences,13,120019,Metallic occurrence,Gold,gold(native),Bellas Gate,St. Catherine,Showing,Placer,,-77.071669,18.061669,-77.07167,18.06167,0.2,JMQ-293,811.3
+M15,Metallic_Occurences,14,130001,Metallic occurrence,Copper,hematite and malachite,Jobs Hill,St. Andrew,Showing,"Plutonic-hosted, Vein/Replacement",,-76.842779,18.145832,-76.84278,18.14583,0.2,JMQ-242,2302.6
+M16,Metallic_Occurences,15,130003,Metallic occurrence,Copper,"bornite, chalchopyrite, pyrite, malachite.",Above Rocks,St. Andrew,Showing,Sedimentary-hosted,,-76.854169,18.120827,-76.85417,18.12083,0.3,JMQ-242,1988.7
+M17,Metallic_Occurences,16,130004,Metallic occurrence,Copper,"chalchopyrite, hematite, azurite, malachite, biotite, quartz",Jobs Hill,St. Mary,Prospect,Plutonic-hosted,,-76.886113,18.161111,-76.88611,18.16111,0.3,JMQ-253,4400.2
+M18,Metallic_Occurences,17,130006,Metallic occurrence,Copper,hematite and malachite,Jobs Hill,St. Mary,Showing,Sedimentary-hosted,,-76.852777,18.161111,-76.85278,18.16111,0.3,JMQ-242,4263.9
+M19,Metallic_Occurences,18,130008,Metallic occurrence,Copper,"malachite, azurite, bornite, calcite",Jobs Hill,St. Mary,Major Showing,Sedimentary-hosted,,-76.852777,18.161111,-76.85278,18.16111,0.3,JMQ-242,4263.9
+M20,Metallic_Occurences,19,130010,Metallic occurrence,Gold,"pyrite, galena, sphalarite, quartz",Ginger River,St. Mary,Prospect,Sedimentary-hosted,,-76.806936,18.193612,-76.80694,18.19361,0.5,JMQ-319,1686.3
+M21,Metallic_Occurences,20,130011,Metallic occurrence,Copper,"chalcopyrite, pyrite, malachite, quartz",Swift River,Portland,Major Showing,Plutonic Hosted,,-76.609441,18.147497,-76.60944,18.1475,0.3,JMQ-0,3747.1
+M22,Metallic_Occurences,21,130013,Metallic occurrence,Silver,"bornite, chalchopyrite, chalcocite, malachite.",Hagley Gap,St. Andrew,Exhausted,Sedimentary-hosted,,-76.615837,18.045552,-76.615833,18.045556,0.6,JMQ-40,8093.3
+M23,Metallic_Occurences,22,130014,Metallic occurrence,Copper,"malachite, azurite, bornite, pyrite",Ginger River,St. Andrew,Prospect,Volcanic-hosted,,-76.82139,18.165558,-76.82139,18.16556,0.2,JMQ-326,3743.6
+M24,Metallic_Occurences,23,130015,Metallic occurrence,Silver,"Native silver, cuprite, calcite",Spring Hill,Portland,Showing,Sedimentary-hosted,,-76.733606,18.141111,-76.73361,18.14111,0.4,JMQ-2,9575.2
+M25,Metallic_Occurences,24,130018,Metallic occurrence,Iron,"hematite, chalcopyrite, magnetite, pyrite",Blue Mountains,Portland,Showing,Volcanic-hosted,,-76.651671,18.108328,-76.65167,18.10833,0.2,JMQ-0,9969.7
+M26,Metallic_Occurences,25,130019,Metallic occurrence,Copper,"Chalchopyrite, malachite",Ugly River,St. Mary,Prospect,Sedimentary-hosted,,-76.777777,18.178062,-76.77778,18.17806,0.4,JMQ-319,5160.2
+M27,Metallic_Occurences,26,130024,Metallic occurrence,Lead,"galena, pyrite, chalcopyrite",Ugly River,St. Mary,Showing,"Vein Repalcement, Sedimentary Hosting",,-76.806666,18.191939,-76.80667,18.19194,0.4,JMQ-319,1845.1
+M28,Metallic_Occurences,27,130028,Metallic occurrence,Silver,silver,Jobs Hill,St. Andrew,Showing,Volcanic-hosted,,-76.828891,18.146942,-76.82889,18.14694,0.2,JMQ-240,2281.2
+M29,Metallic_Occurences,28,140009,Metallic occurrence,Copper,pyrite,Bellevue,Portland,Showing,Volcanic-hosted,,-76.463887,18.080832,-76.46389,18.08083,0.4,JMQ-15,3778.1
+M30,Metallic_Occurences,29,160003,Metallic occurrence,Iron,"hematite, magnetite, ilminite, quartz",Alligator Pond,St. Elizabeth,Prospect,Placer,,-77.575588,17.868018,-77.575586,17.868015,0.4,JMQ-443,5999.6
+M31,Metallic_Occurences,30,180001,Metallic occurrence,Lead,"galena,sphalerite",Hope Mine,St. Andrew,Past Producer,Volcanic-hosted,,-76.731109,18.010563,-76.73111,18.01056,0.3,JMQ-222,4999.8
+M32,Metallic_Occurences,31,180001,Metallic occurrence,Zinc,"galena,sphalerite",Hope Mine,St. Andrew,Past Producer,Volcanic-hosted,,-76.731109,18.010563,-76.73111,18.01056,0.3,JMQ-222,4999.8
+M33,Barite,0,,Barite,Barite,,Guys Hill,St. Catherine,Prospect,Vein/Replacement Volcanic Hosted,,-77.00611,18.211669,-77.00611,18.21167,0.1,JMQ-271,5843.6
+M34,Barite,1,,Barite,Barite,,Guys Hill,St. Catherine,Major Showing,Vein/Replacement Volcanic Hosted,,-77.000002,18.21667,-77,18.21667,0.2,JMQ-271,6315.9
+M35,Barite,2,,Barite,Barite,,Guys Hill,St. Catherine,Showing,Vein/Replacement Volcanic Hosted,,-76.985278,18.21667,-76.98528,18.21667,0.2,JMQ-267,6205.5
+M36,Gypsum,0,,Gypsum,Gypsum,,Bito Just North of Harbour View,,,,,-76.657941,17.957922,-76.65794,17.957925,0.3,JMQ-224,256.8
+M37,Gypsum,1,,Gypsum,Gypsum,,Grant's Pen (Mezgar),,,,,-76.64046,17.917343,-76.640463,17.917343,0.3,JMQ-413,2783.9
+M38,Gypsum,2,,Gypsum,Gypsum,,Toms River,,,,,-76.833589,18.16491,-76.83359,18.16491,0.1,JMQ-326,3719.7
+M39,Gypsum,3,,Gypsum,Gypsum,,Bella's Gate,,,,,-77.160719,18.052436,-77.160719,18.052435,0.1,JMQ-302,6320.7
+M40,Industrial_Grade_Limestone,0,,Industrial limestone,Industrial limestone,,Negril Hill,,Undeveloped,,,-78.269456,18.236542,-78.269457,18.236538,0.5,JMQ-183,2220.6
+M41,Industrial_Grade_Limestone,1,,Industrial limestone,Industrial limestone,,Old Harbour Hill,,Undeveloped,,,-77.115031,17.994784,-77.1150333,17.99478333,0.3,JMQ-304,645.1
+M42,Industrial_Grade_Limestone,2,,Industrial limestone,Industrial limestone,,Cane River,,Active,,,-76.691359,17.959238,-76.691357,17.959242,0.5,JMQ-227,423.1
+M43,Industrial_Grade_Limestone,3,,Industrial limestone,Industrial limestone,,Grange Hill,,Undeveloped,,,-78.165512,18.347072,-78.165514,18.347072,0.2,JMQ-175,3660.0
+M44,Ornamental_stones,0,,Ornamental stone,Ornamental stone,Dark grey,Richies,Clarendon,,,,-77.43652,18.149016,-77.436517,18.149017,0.3,JMQ-123,5156.7
+M45,Ornamental_stones,1,,Ornamental stone,Ornamental stone,Pink and crystalline,Sagrinatti_ 2,Clarendon,,,,-77.429918,18.155614,-77.429917,18.155617,0.3,JMQ-123,5829.7
+M46,Ornamental_stones,2,,Ornamental stone,Ornamental stone,Cream,Badrock,Clarendon,,,,-77.413469,18.159916,-77.413467,18.159917,0.2,JMQ-123,7596.3
+M47,Ornamental_stones,3,,Ornamental stone,Ornamental stone,Dark grey with fossils,MIDDLESEX,St_Catherine,,,,-77.015354,18.232284,-77.01535,18.232283,0.4,JMQ-279,8059.0
+M48,Ornamental_stones,4,,Ornamental stone,Ornamental stone,Light chalky grey,THEATHER_LANE,St_Catherine,,,,-77.0077,18.232736,-77.0077,18.232733,0.3,JMQ-271,8171.8
+M49,Ornamental_stones,5,,Ornamental stone,Ornamental stone,Dark grey with fossils,SPRING_FARM,St_Catherine,,,,-77.004386,18.237779,-77.004383,18.237783,0.5,JMQ-271,8682.5
+M50,Ornamental_stones,6,,Ornamental stone,Ornamental stone,Chalky grey,MOORE_LAND,St_Catherine,,,,-77.000469,18.234136,-77.000467,18.234133,0.4,JMQ-271,8248.7
+M51,Ornamental_stones,7,,Ornamental stone,Ornamental stone,Black,FORD,St_Catherine,,,,-76.970816,18.214869,-76.970817,18.214867,0.2,JMQ-267,5616.3
+M52,Ornamental_stones,8,,Ornamental stone,Ornamental stone,Brown,Dundee_Pen,Hanover,,,,-78.151121,18.420581,-78.151117,18.420583,0.5,JMQ-144,6466.6
+M53,Ornamental_stones,9,,Ornamental stone,Ornamental stone,Dark Grey with crystaline texture,Galimore,Hanover,,,,-78.133918,18.384551,-78.133917,18.38455,0.2,JMQ-154,2828.4
+M54,Ornamental_stones,10,,Ornamental stone,Ornamental stone,"Brown exterior, grey interior with white streaks",Berwick_Spring_Road,Portland,,,,-76.660987,18.164253,-76.660983,18.16425,0.5,JMQ-2,4760.3
+M55,Ornamental_stones,11,,Ornamental stone,Ornamental stone,Cream,Spring_Hill_2,Portland,,,,-76.71555,18.121015,-76.71555,18.121017,0.2,JMQ-232,9148.4
+M56,Ornamental_stones,12,,Ornamental stone,Ornamental stone,Cremish Beige,Reece_Mount,St _James,,,,-77.898596,18.303701,-77.8986,18.3037,0.4,JMQ-155,5760.5
+M57,Ornamental_stones,13,,Ornamental stone,Ornamental stone,Pinkish Cream,Spring _field,St _James,,,,-77.843664,18.373818,-77.843667,18.373817,0.3,JMQ-211,2847.0
+M58,Ornamental_stones,14,,Ornamental stone,Ornamental stone,Creamish Pink,LapLand,St _James,,,,-77.864154,18.277601,-77.86415,18.2776,0.4,JMQ-155,6722.0
+M59,Ornamental_stones,15,,Ornamental stone,Ornamental stone, Cream,Cambridge,Westmoreland,,,,-78.171468,18.273183,-78.171467,18.273183,0.1,JMQ-172,2407.9
+M60,Ornamental_stones,16,,Ornamental stone,Ornamental stone,Brown,BATH_AREA,St_Thomas,,,,-76.349999,17.956435,-76.35,17.956433,0.2,JMQ-404,5432.4
+M61,Ornamental_stones,17,,Ornamental stone,Ornamental stone,Black,BATH_AREA_2,St_Thomas,,,,-76.348867,17.954786,-76.348867,17.954783,0.3,JMQ-35,5320.0
+M62,Ornamental_stones,18,,Ornamental stone,Ornamental stone,Baige,Beacon_Hill_ Road,St_Thomas,,,,-76.35538,17.956529,-76.355383,17.956533,0.5,JMQ-404,6001.9
+M63,Ornamental_stones,19,,Ornamental stone,Ornamental stone,Black,New_Road,St_Thomas,,,,-76.354715,17.94977,-76.354717,17.949767,0.4,JMQ-35,5894.5
+M64,Ornamental_stones,20,,Ornamental stone,Ornamental stone, Pinkish grey,Castle_Road,St_Thomas,,,,-76.373166,17.955333,-76.373167,17.955333,0.1,JMQ-35,7884.4
+M65,Ornamental_stones,21,,Ornamental stone,Ornamental stone,Creamish grey,Cedar_Valley,St_Thomas,,,,-76.589768,17.996381,-76.589767,17.996383,0.2,JMQ-40,3606.0
+M66,Ornamental_stones,22,,Ornamental stone,Ornamental stone,Light grey crystalline with fossils,Halberstat,St_Andrew,,,,-76.655246,17.9836,-76.65525,17.9836,0.4,JMQ-411,1417.7
+M67,Pharmaceutical_food_grade_Limestone,0,,High purity limestone,High purity limestone,,Sherwood Forest,Portland,,Pharmaceutical/food grade,,-76.373759,18.145764,-76.373759,18.145763,0.1,JMQ-18,191.4
+M68,Pharmaceutical_food_grade_Limestone,1,,High purity limestone,High purity limestone,,Winchester,St. Thomas,,Pharmaceutical/food grade,,-76.286659,17.932463,-76.286659,17.932467,0.4,JMQ-35,2202.3
+M69,Pharmaceutical_food_grade_Limestone,2,,High purity limestone,High purity limestone,,Braziletto,Clarendon,,Pharmaceutical/food grade,,-77.184875,17.843606,-77.184873,17.843606,0.2,JMQ-348,158.2
+M70,Pharmaceutical_food_grade_Limestone,3,,High purity limestone,High purity limestone,,Santa Cruz Mountains,St. Elizabeth,,Pharmaceutical/food grade,,-77.707299,17.980883,-77.707298,17.98088,0.3,JMQ-375,5194.6
+M71,Pharmaceutical_food_grade_Limestone,4,,High purity limestone,High purity limestone,,Hodges,St. Elizabeth,,Pharmaceutical/food grade,,-77.891122,18.049088,-77.891124,18.049085,0.4,JMQ-382,3546.4
+M72,Pharmaceutical_food_grade_Limestone,5,,High purity limestone,High purity limestone,,Lyford,St. Ann,,Pharmaceutical/food grade,,-77.123368,18.355453,-77.123365,18.355452,0.3,JMQ-67,330.2
+M73,Salt_Brines,0,,Salt brine,Salt brine,,Yallahs Ponds,,,,74.4,-76.532348,17.859852,-76.53235,17.859854,0.3,JMQ-405,6746.0
+M74,Salt_Brines,1,,Salt brine,Salt brine,,Yallahs Ponds,,,,87.0,-76.540972,17.869061,-76.540971,17.869064,0.3,JMQ-405,5678.0
+M75,Salt_Brines,2,,Salt brine,Salt brine,,Great Salt Ponds,,,,,-76.894737,17.916463,-76.894737,17.916465,0.2,JMQ-246,4126.2
+M76,Salt_Brines,3,,Salt brine,Salt brine,,Jackson Bay,,,,,-77.232387,17.739433,-77.232385,17.73943,0.4,JML-0,12527.4
+M77,Salt_Brines,4,,Salt brine,Salt brine,,Old Harbour Bay,,,,,-77.091199,17.905154,-77.091195,17.905151,0.5,JMQ-305,8099.9
+M78,Salt_Brines,5,,Salt brine,Salt brine,,Parottee,,,,,-77.834618,17.982908,-77.834619,17.982906,0.2,JMQ-381,3748.2
+M79,CLAYS,0,,Clay,Clay,kaolinite,Frenchman,St. Elizabeth,,,,-77.803913,18.064931,-77.8039155,18.064935,0.5,JMQ-388,5383.0
+M80,CLAYS,1,,Clay,Clay,kaolinite,Slipe,St. Elizabeth,,,,-77.807803,18.044723,-77.8078,18.044721,0.4,JMQ-383,6220.1
+M81,CLAYS,2,,Clay,Clay,kaolinite,Holland,St. Elizabeth,,,,-77.81578,18.085828,-77.81578,18.08583,0.2,JMQ-388,2754.9
+M82,CLAYS,3,,Clay,Clay,kaolinite and smectite,Elim,St. Elizabeth,,,,-77.676936,18.134939,-77.67694,18.13494,0.4,JMQ-364,3741.5
+M83,CLAYS,4,,Clay,Clay,kaolinite,Crawford,St. Elizabeth,,,,-77.910283,18.119529,-77.91028,18.11953,0.3,JMQ-384,5543.5
+M84,CLAYS,5,,Clay,Clay,kaolinite,Galleon,St. Elizabeth,,,,-77.919284,18.040641,-77.91928,18.04064,0.4,JMQ-159,5763.2
+M85,CLAYS,6,,Clay,Clay,smectite and illite (hydromicas),Sevens River,St. James,,,,-77.901192,18.311078,-77.90119,18.31108,0.3,JMQ-213,5122.5
+M86,CLAYS,7,,Clay,Clay,illite (hydromicas),Thatch Walk,St. Ann,,,,-77.390607,18.311078,-77.39061,18.31108,0.4,JMQ-89,8547.1
+M87,CLAYS,8,,Clay,Clay,kaolinite,Hampstead,St. Mary,,,,-76.924894,18.218248,-76.92489,18.21825,0.5,JMQ-325,5304.4
+M88,CLAYS,9,,Clay,Clay,kaolinite,Golden Vale,Portland,,,,-76.462818,18.129621,-76.46282,18.12962,0.2,JMQ-15,1708.5
+M89,CLAYS,10,,Clay,Clay,smectite and illite (hydromicas),Cambridge,St. James,,,,-77.902881,18.312042,-77.90288,18.31204,0.2,JMQ-213,5105.2
+M90,CLAYS,11,,Clay,Clay,kaolinite,Brompton,St. Elizabeth,,,,-77.891274,18.06962,-77.89127,18.06962,0.4,JMQ-384,1936.2
+M91,CLAYS,12,,Clay,Clay,kaolinite,YS,St. Elizabeth,,,,-77.825356,18.06962,-77.82536,18.06962,0.4,JMQ-383,3518.2
+M92,CLAYS,13,,Clay,Clay,kaolinite,Hodges,St. Elizabeth,,,,-77.896673,18.12536,-77.89667,18.12536,0.3,JMQ-384,5353.6
+M93,CLAYS,14,,Clay,Clay,illite (hydromicas),Longwood,Clarendon,,,,-77.284013,17.800067,-77.28401,17.80007,0.5,JMQ-429,6991.1
+M94,CLAYS,15,,Clay,Clay,smectite and illlite (hydromicas),Wait-A-Bit,Trelawny,,,,-77.519462,18.249228,-77.51946,18.24923,0.3,JMQ-101,6875.4
+M95,CLAYS,16,,Clay,Clay,kaolinite,Tom's River,St. Mary,,,,-76.821444,18.179087,-76.82144,18.17909,0.5,JMQ-326,2318.9
+M96,CLAYS,17,,Clay,Clay,smectite and illite (hydromicas),Dromilly,Trelawny,,,,-77.721187,18.374389,-77.72119,18.37439,0.3,JMQ-120,2214.2
+M97,CLAYS,18,,Clay,Clay,smectite,Appleton,St. Elizabeth,,,,-77.678742,18.167061,-77.67874,18.16706,0.2,JMQ-389,4605.0
+M98,CLAYS,19,,Clay,Clay,illite (hydromicas),Cave Valley,St. Ann,,,,-77.364799,18.22376,-77.3648,18.22376,0.1,JMQ-439,13500.3
+M99,CLAYS,20,,Clay,Clay,smectite,Tulloch,St. Catherine,,,,-76.9835,18.124353,-76.9835,18.12435,0.3,JMQ-264,1817.7
+M100,CLAYS,21,,Clay,Clay,smectite,Brazilletto,Clarendon,,,,-77.181012,17.84872,-77.18101,17.84872,0.2,JMQ-348,560.0
+M101,CLAYS,22,,Clay,Clay,smectite,Knollis,St. Catherine,,,,-76.994908,18.127418,-76.99491,18.12742,0.3,JMQ-274,2254.0
+M102,CLAYS,23,,Clay,Clay,smectite,Bogue,St. Elizabeth,,,,-77.641076,18.134939,-77.64108,18.13494,0.4,JMQ-364,229.1
+M103,SRA,0,,Skid resistant aggregate,Skid resistant aggregate,Andesite,Tom Spring,,,,,-78.150025,18.416728,-78.150028,18.416732,0.5,JMQ-154,6662.4
+M104,SRA,1,,Skid resistant aggregate,Skid resistant aggregate,Dacite lavas & rhyolite,Bito Ramble,,,,,-76.616448,17.964408,-76.61644799,17.964409,0.1,JMQ-40,969.2
+M105,SRA,2,,Skid resistant aggregate,Skid resistant aggregate,Andesitic tuff and pyroclastic rocks,Devils Race Course,,,,,-77.004592,18.205713,-77.004595,18.205715,0.4,JMQ-271,5166.5
+M106,Marble_Dimensions_stone,0,,Marble and dimension stone,Marble and dimension stone,Red/Brown,Point Hill,St. Catherine,,,,-77.084533,18.072122,-77.084536,18.072122,0.3,JMQ-293,2262.2
+M107,Marble_Dimensions_stone,1,,Marble and dimension stone,Marble and dimension stone,Yellow/Red,Red Ground,St. Catherine,,,,-77.131345,18.003601,-77.131349,18.0036,0.4,JMQ-302,887.6
+M108,Marble_Dimensions_stone,2,,Marble and dimension stone,Marble and dimension stone,"Green, Maroon",Sege Island,St. Thomas,,,,-76.482914,17.970509,-76.482917,17.970507,0.4,JMQ-39,847.3
+M109,Marble_Dimensions_stone,3,,Marble and dimension stone,Marble and dimension stone,Green,Garbrand Hall,St. Thomas,,,,-76.53021,17.983044,-76.530214,17.983043,0.4,JMQ-39,5991.8
+M110,Marble_Dimensions_stone,4,,Marble and dimension stone,Marble and dimension stone,White to off-white,Stewart Bay,Trelawny,,,,-77.555906,18.484831,-77.555909,18.48483,0.3,JMQ-104,1151.5
+M111,Marble_Dimensions_stone,5,,Marble and dimension stone,Marble and dimension stone,Grey,Chepstowe,Portland,,,,-76.627192,18.167624,-76.627194,18.167624,0.2,JMQ-3,3910.2
+M112,Marble_Dimensions_stone,6,,Marble and dimension stone,Marble and dimension stone,Black,Berwick Spring,Portland,,,,-76.669494,18.162912,-76.669495,18.162912,0.1,JMQ-2,4744.1
+M113,Marble_Dimensions_stone,7,,Marble and dimension stone,Marble and dimension stone,Brown,Rodons Store,Clarendon,,,,-77.238765,18.027708,-77.238767,18.02771,0.3,JMQ-357,3519.9
+M114,Marble_Dimensions_stone,8,,Marble and dimension stone,Marble and dimension stone,Beige/Pink,Cuckold,Manchester,,,,-77.501073,17.858202,-77.501077,17.858201,0.4,JMQ-441,8045.5
+M115,Marble_Dimensions_stone,9,,Marble and dimension stone,Marble and dimension stone,Ash Grey and Smoky Grey,Mavis Bank,St. Andrew,,,,-76.672898,18.013476,-76.672901,18.013478,0.4,JMQ-411,5159.7
+M116,Marble_Dimensions_stone,10,,Marble and dimension stone,Marble and dimension stone,Brown/Pink,Lumsden,St. Ann,,,,-77.097999,18.23731,-77.098001,18.237313,0.4,JMQ-279,3413.9
+M117,Marble_Dimensions_stone,11,,Marble and dimension stone,Marble and dimension stone,"Off-white, pink",Flower Hill,St. James,,,,-77.848793,18.494952,-77.848793,18.494952,0.0,JMQ-200,2597.9
+M118,Marble_Dimensions_stone,12,,Marble and dimension stone,Marble and dimension stone,"Off-white, beige, brown",Cave Valley,Hanover,,,,-77.848793,18.494952,-77.848793,18.494952,0.0,JMQ-200,2597.9
+M119,Marble_Dimensions_stone,13,,Marble and dimension stone,Marble and dimension stone,"Off-white, beige, pink",Colbeck,St. Catherine,,,,-77.135028,17.969809,-77.13503,17.96981,0.2,JMQ-422,337.3
+M120,Marble_Dimensions_stone,14,,Marble and dimension stone,Marble and dimension stone,"Off-white, beige",Braziletto,Clarendon,,,,-77.184525,17.840288,-77.184529,17.84029,0.5,JML-0,277.1
+M121,Marble_Dimensions_stone,15,,Marble and dimension stone,Marble and dimension stone,Pink,Hellshire,St. Catherine,,,,-76.904071,17.909565,-76.904071,17.909563,0.2,JMQ-245,4122.5
