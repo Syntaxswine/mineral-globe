@@ -1050,3 +1050,11 @@ __pycache__/
 !/source/occurrences/jetty_studies.py
 !/source/occurrences/jetty.js
 !/source/occurrences/check_jetty.cjs
+
+!/Vugg-Marble*.csv
+!/Vugg-Marble.md
+!/Vugg-Marble.json
+!/source/occurrences/marble.py
+!/source/occurrences/marble_studies.py
+!/source/occurrences/marble.js
+!/source/occurrences/check_marble.cjs

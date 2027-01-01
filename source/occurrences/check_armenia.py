@@ -433,7 +433,7 @@ def verify(data,bykey,manifest,raw=False):
     assets={f.name:sha(f.read_bytes())for f in ROOT.glob('Vugg-Armenia*')if f.suffix in ('.json','.csv')}
     assert assets==manifest['armenia_audits']
     assert {k for k in bykey if k.startswith('HAY-')}=={r['site']for r in obj['cards']if r['site']}
-    assert sum(v[3]=='Armenia'for v in bykey.values())==35
+    assert sum(v[3]=='Armenia'for v in bykey.values())==40
     for t in obj['cards']:
         key=t['site']
         if not key:continue

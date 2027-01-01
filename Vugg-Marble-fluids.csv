@@ -1,0 +1,15 @@
+﻿key,file,page,host,salinity,context,thermal,same_host,url
+TDG-24A,tes.pdf,15,unspecified,10,Quartz in Table 2 only,T1 T2,,https://eprints.whiterose.ac.uk/id/eprint/86159/1/Tesbihdere-2014.pdf#page=15
+TDG-28,tes.pdf,15,unspecified,10,Quartz in Table 2 only,T5 T6,,https://eprints.whiterose.ac.uk/id/eprint/86159/1/Tesbihdere-2014.pdf#page=15
+ATM-47,tes.pdf,15,unspecified,10,Quartz in Table 2 only,T14 T15 T16,,https://eprints.whiterose.ac.uk/id/eprint/86159/1/Tesbihdere-2014.pdf#page=15
+BSM-54B,tes.pdf,15,unspecified,6,Quartz in Table 2 only,T12 T13,,https://eprints.whiterose.ac.uk/id/eprint/86159/1/Tesbihdere-2014.pdf#page=15
+TK-20,kor.pdf,54,Quartz,4.9,Same base mineral,T17 T18,T17 T18,https://eprints.whiterose.ac.uk/id/eprint/155997/8/clean%20Koru.pdf#page=54
+TK-21,kor.pdf,54,Quartz,5.0,Same base mineral,T19 T20 T21,T19 T20 T21,https://eprints.whiterose.ac.uk/id/eprint/155997/8/clean%20Koru.pdf#page=54
+TK-29,kor.pdf,54,Quartz,5.3,Same base mineral,T25,T25,https://eprints.whiterose.ac.uk/id/eprint/155997/8/clean%20Koru.pdf#page=54
+TK-34,kor.pdf,54,Sphalerite,5.8,Same base mineral,T26 T27 T28 T29,T28,https://eprints.whiterose.ac.uk/id/eprint/155997/8/clean%20Koru.pdf#page=54
+TK-44,kor.pdf,54,Baryte,2.4,Same base mineral,T30 T31,T30,https://eprints.whiterose.ac.uk/id/eprint/155997/8/clean%20Koru.pdf#page=54
+TK-53,kor.pdf,54,Baryte,3.0,Host conflict,T32 T33,,https://eprints.whiterose.ac.uk/id/eprint/155997/8/clean%20Koru.pdf#page=54
+TK-60,kor.pdf,54,Baryte,3.0,No thermal row,,,https://eprints.whiterose.ac.uk/id/eprint/155997/8/clean%20Koru.pdf#page=54
+TK-61,kor.pdf,54,Baryte,3.0,Same base mineral,T35 T36,T35,https://eprints.whiterose.ac.uk/id/eprint/155997/8/clean%20Koru.pdf#page=54
+TK-75,kor.pdf,54,Baryte,3.0,No thermal row,,,https://eprints.whiterose.ac.uk/id/eprint/155997/8/clean%20Koru.pdf#page=54
+TK-83,kor.pdf,54,Baryte,3.2,Same base mineral,T37,T37,https://eprints.whiterose.ac.uk/id/eprint/155997/8/clean%20Koru.pdf#page=54

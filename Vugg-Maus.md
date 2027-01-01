@@ -16,7 +16,7 @@ The new layer uses [Maus et al. v2](https://doi.org/10.1594/PANGAEA.942325), dra
 
 | Scope | Mapped MV | No public position inside | No position and no tested TW overlap |
 | --- | ---: | ---: | ---: |
-| World | 44,927 | 35,876 | 19,906 |
+| World | 44,927 | 35,875 | 19,906 |
 | China | 8,787 | 8,148 | 3,171 |
 | Russia | 2,826 | 2,634 | 953 |
 | Mexico | 1,584 | 1,241 | 1,078 |
@@ -32,7 +32,7 @@ The new layer uses [Maus et al. v2](https://doi.org/10.1594/PANGAEA.942325), dra
 ### How to reproduce the comparison
 
 1. [Feature ledger](Vugg-Maus-areas.csv) preserves all 44,929 GeoPackage FIDs, source labels and areas. MV-44005 and MV-44649 have self-intersecting rings. Both are withheld without repair. In native EPSG:4326, take one point on the surface of each valid polygon and check it remains inside after rounding to seven decimals.
-2. [Point ledger](Vugg-Maus-points.csv) tests 781,854 public positions against the unsimplified native polygons, including holes. Require strict interior, with no buffer. Keep multiple positions and multiple polygons. There are 28,649 links involving 28,424 inventory IDs. This comparison uses the same public inventory exclusions as Tang & Werner.
+2. [Point ledger](Vugg-Maus-points.csv) tests 782,222 public positions against the unsimplified native polygons, including holes. Require strict interior, with no buffer. Keep multiple positions and multiple polygons. There are 28,650 links involving 28,425 inventory IDs. This comparison uses the same public inventory exclusions as Tang & Werner.
 3. [Area pairs](Vugg-Maus-overlap.csv) project the original vertices to EPSG:6933. MV-44079 passes the native test and loses validity on projection. We skip its comparison and keep its three native hits. Intersect the other 44,926 with all 73,913 screened Tang & Werner polygons. Retain all 36,639 positive intersections. The denominator for each fraction is that polygon’s area in this common grid. No area is inferred from the small diagrams. An absent tested overlap excludes neither contact with an omitted polygon nor a shared operation.
 4. Retain slivers, including 25 smaller than 1 m². The **at least half of each** filter requires the intersection to cover at least 50% of each member using unrounded areas. It keeps 15,255 pairs and 15,199 distinct MV polygons. Many-to-many relations remain. Individual overlaps must not be summed as a union. The 44,820 sketches pass ring and marker checks after simplification. Holes and unsafe diagrams are omitted from the preview only.
 5. The [independent check](source/occurrences/check_maus.py) builds a polygon index for positions and reverses the order of intersection. The two survey teams sometimes used related imagery. Agreement alone cannot establish identity or continuous operation.

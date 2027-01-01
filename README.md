@@ -1,5 +1,7 @@
 # Lithos · Mineral Globe
 
+[**Which quarry did this sample come from?**](https://syntaxswine.github.io/mineral-globe/#registers/marble/samples/S49-47) · Compare two maps at Altıntaş, open 363 Turkish quarry positions and five Armenian workings, or [check a potential four-column shift at Koru](https://syntaxswine.github.io/mineral-globe/#registers/marble/fluids/TK-61). [Evidence guide](Vugg-Marble.md)
+
 [**Where did the 153 metres go?**](https://syntaxswine.github.io/mineral-globe/#registers/jetty/sites/BHQ-3) · Test a historical quarry grid, inspect 209 new positions in Jordan, Fiji and the Bahamas, or [replay a disputed fluid ratio](https://syntaxswine.github.io/mineral-globe/#registers/jetty/ratios/RC5). [Survey and chemistry notes](Vugg-Jetty.md) include 173 individual analyses in China and a new landmark for pit 18.
 
 [**One number, two quarries?**](https://syntaxswine.github.io/mineral-globe/#registers/harbour/quarries/JMQ-121) · Follow two guide points 36 metres apart into overlapping Jamaican quarry outlines. [Compare early and late quartz at Piesberg](https://syntaxswine.github.io/mineral-globe/#registers/harbour/fluids/S54) or [read the steep veins at Bukuka](https://syntaxswine.github.io/mineral-globe/#registers/harbour/growth/BK3). The [evidence guide](Vugg-Harbour.md) includes field definitions, exclusions and replay instructions.
@@ -626,7 +628,7 @@ Open **Check precursor broths** and pick a scenario. Every initial field has a f
 
 ## Coverage
 
-The public snapshot includes **781,304 mine and quarry records**, of which **600,145** carry an identified geographic label other than United States, including separately listed territories. One has no country. The count includes marine extraction areas. Survey coverage is uneven. Records can overlap across inventories. An abandoned or historic working may lack evidence of production. Blank commodities and dates remain unknown.
+The public snapshot includes **781,672 mine and quarry records**, of which **600,513** carry an identified geographic label other than United States, including separately listed territories. One has no country. The count includes marine extraction areas. Survey coverage is uneven. Records can overlap across inventories. An abandoned or historic working may lack evidence of production. Blank commodities and dates remain unknown.
 
 There are **280 reviewed growth observations across 134 mineral pairs and 52 records**. Each arrow has a local scope. A plus sign leaves the order unresolved. Some claims share a source passage. The 529 growth links include 245 rows with an identifiable host stage. Trapping can occur after host growth. No simulator recipes were changed.
 

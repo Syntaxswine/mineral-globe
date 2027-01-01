@@ -1,0 +1,48 @@
+﻿key,id,name,region,map_class,year,cover,page,field009,lon,lat,east_arcsec,north_arcsec,verdict,url
+HAP-116,116,,Armavir Province,Sand-gravel mixture,,Preparation,,,44.058333333333,40.058333333333,,,No working established on cover,https://www.geo-fund.am/files/mineral_potential_files/1/14985930108231.pdf
+HAP-117,117,,Armavir Province,Sand-gravel mixture,,Preparation,,,44.116666666667,40.083333333333,,,No working established on cover,https://www.geo-fund.am/files/mineral_potential_files/1/14985930570075.pdf
+HAP-118,118,,Armavir Province,Sand-gravel mixture,,Preparation,,,43.891666666667,40.033333333333,,,No working established on cover,https://www.geo-fund.am/files/mineral_potential_files/1/14985930813392.pdf
+HAP-119,119,,Armavir Province,Sand-gravel mixture,,Preparation,,,44.283333333333,40.066666666667,,,No working established on cover,https://www.geo-fund.am/files/mineral_potential_files/1/14985931053086.pdf
+HAP-121,121,,Armavir Province,Sand-gravel mixture,,Preparation,,,44.316944444444,40.05,,,No working established on cover,https://www.geo-fund.am/files/mineral_potential_files/1/14985931752889.pdf
+HAP-122,122,,Armavir Province,Tonalite,,Preparation,,,43.966944444444,40.05,,,No working established on cover,https://www.geo-fund.am/files/mineral_potential_files/1/14969471358905.pdf
+HAP-123,123,,Armavir Province,Sand,,Preparation,,,44.183333333333,40.033333333333,,,No working established on cover,https://www.geo-fund.am/files/mineral_potential_files/1/14985932207097.pdf
+HAP-124,124,Merdzavan · north,Armavir Province,Basalt,2010 cover · field 001 reads 2008,Working,3,40°10′ N 44°23′ E,44.383333333333,40.166666666667,-0.0,0.0,Released,https://www.geo-fund.am/files/mineral_potential_files/1/14969470391197.pdf
+HAP-125,125,,Yerevan,Tufa,,Conservation,,,44.425,40.208333333333,,,No working established on cover,https://www.geo-fund.am/files/mineral_potential_files/1/14969456644321.pdf
+HAP-126,126,,Yerevan,Basalt,,Conservation,,,44.552777777778,40.180555555556,,,No working established on cover,https://www.geo-fund.am/files/mineral_potential_files/1/14969456948719.pdf
+HAP-127,127,Spandaryan,Yerevan,Tufa,,Working,3,40°12′ N 44°25′ E,44.383333333333,40.208333333333,-120.0,30.0,Outside half-minute test,https://www.geo-fund.am/files/mineral_potential_files/1/14969457298501.pdf
+HAP-128,128,Akhtanak,Yerevan,Basalt,,Working,3,40°10′ N 44°26′ E,44.416666666667,40.2,-60.0,120.0,Outside half-minute test,https://www.geo-fund.am/files/mineral_potential_files/1/14969457770793.pdf
+HAP-129,129,,Yerevan,Food salt,,Reserve,,,44.538888888889,40.205555555556,,,No working established on cover,https://www.geo-fund.am/files/mineral_potential_files/1/1496945820628.pdf
+HAP-130,130,Yerevan · Avan,Yerevan,Food salt,1984,Working,3,40°13′ N 44°34′ E,44.575,40.208333333333,30.0,-30.0,Released,https://www.geo-fund.am/files/mineral_potential_files/1/14969458493394.pdf
+HAP-131,131,,Yerevan,Gypsum clay,,Reserve,,,44.558333333333,40.158333333333,,,No working established on cover,https://www.geo-fund.am/files/mineral_potential_files/1/14969459037367.pdf
+HAP-132,132,Jrvezh,Yerevan,Gypsum-bearing rocks,,Working,3,40°10′ N 44°34′ E,44.561111111111,40.177777777778,-20.0,40.0,Outside half-minute test,https://www.geo-fund.am/files/mineral_potential_files/1/14969459380911.pdf
+HAP-133,133,,Yerevan,Gypsum-bearing rocks,,Conservation,,,44.525,40.158333333333,,,No working established on cover,https://www.geo-fund.am/files/mineral_potential_files/1/14969459712467.pdf
+HAP-134,134,Spandaryan,Yerevan,Basalt,,Working,3,40°12′ N 44°25′ E,44.4,40.225,-60.0,90.0,Outside half-minute test,https://www.geo-fund.am/files/mineral_potential_files/1/14969460089195.pdf
+HAP-135,135,,Yerevan,Gypsum clay,,Preparation,,,44.533333333333,40.166666666667,,,No working established on cover,https://www.geo-fund.am/files/mineral_potential_files/1/14969460471022.pdf
+HAP-136,136,Erebuni,Yerevan,Tufa,1995,Working,3,40°08′ N 44°32′ E,44.541666666667,40.141666666667,30.0,30.0,Released,https://www.geo-fund.am/files/mineral_potential_files/1/1496946088656.pdf
+HAP-137,137,Nork · Lilit-Gor,Yerevan,Basalt,,Working,3,40°12′ N 44°30′ E,44.558333333333,40.175,210.0,-90.0,Outside half-minute test,https://www.geo-fund.am/files/mineral_potential_files/1/14969461290339.pdf
+HAP-138,138,,Yerevan,Basalt,,Preparation,,,44.4,40.175,,,No working established on cover,https://www.geo-fund.am/files/mineral_potential_files/1/14969461673546.pdf
+HAP-139,139,,Yerevan,Basalt,,Preparation,,,44.541666666667,40.177777777778,,,No working established on cover,https://www.geo-fund.am/files/mineral_potential_files/1/14969462018719.pdf
+HAP-140,140,,Yerevan,Basalt,,Preparation,,,44.425,40.191666666667,,,No working established on cover,https://www.geo-fund.am/files/mineral_potential_files/1/14969463282365.pdf
+HAP-141,141,Nork,Yerevan,Basalt,,Working,3,40°15′ N 44°45′ E,44.55,40.175,-720.0,-270.0,Outside half-minute test,https://www.geo-fund.am/files/mineral_potential_files/1/14969464840394.pdf
+HAP-142,142,,Yerevan,Basalt,,Explored,,,44.5,40.166666666667,,,No working established on cover,https://www.geo-fund.am/files/mineral_potential_files/1/14969465786391.pdf
+HAP-143,143,Nork · altered name,Yerevan,Basalt,,Working,2,39°45′ N 46°15′ E,44.550277777778,40.166666666667,-6119.0,1500.0,Outside half-minute test,https://www.geo-fund.am/files/mineral_potential_files/1/1496946619532.pdf
+HAP-144,144,Sari-Takh,Yerevan,Gypsum clay,,Working,3,40°09′ N 44°32′ E,44.541666666667,40.158611111111,30.0,31.0,Outside half-minute test,https://www.geo-fund.am/files/mineral_potential_files/1/14969466544191.pdf
+HAP-145,145,Sari-Takh · east,Yerevan,Travertine,,Working,3,40°09′ N 44°32′ E,44.538888888889,40.152777777778,20.0,10.0,"Basalt on scan, travertine on map",https://www.geo-fund.am/files/mineral_potential_files/1/14969466988156.pdf
+HAP-146,146,,Yerevan,Basalt,,Preparation,,,44.541666666667,40.166666666667,,,No working established on cover,https://www.geo-fund.am/files/mineral_potential_files/1/14969467372805.pdf
+HAP-147,147,,Yerevan,Doleritic basalt,,Unclear · review scan,,,44.544444444444,40.161111111111,,,No working established on cover,https://www.geo-fund.am/files/mineral_potential_files/1/14969467711571.pdf
+HAP-148,148,,Yerevan,Gypsum clay,,Preparation,,,44.55,40.158333333333,,,No working established on cover,https://www.geo-fund.am/files/mineral_potential_files/1/14969468377291.pdf
+HAP-149,149,,Yerevan,Gypsum clay,,Preparation,,,44.541944444444,40.158333333333,,,No working established on cover,https://www.geo-fund.am/files/mineral_potential_files/1/14969468782848.pdf
+HAP-150,150,Lesnoye,Yerevan,Andesite,1983 form · accepted 1984,Working,3,40°10′ N 44°32′ E,44.541666666667,40.175,30.0,30.0,Released,https://www.geo-fund.am/files/mineral_potential_files/1/14969449573252.pdf
+HAP-151,151,Aragats,Aragatsotn Province,Perlite,,Working,2,40°21′ N 43°40′ E,43.705555555556,40.355555555556,140.0,20.0,Outside half-minute test,https://www.geo-fund.am/files/mineral_potential_files/1/14969474229271.pdf
+HAP-152,152,,Aragatsotn Province,Obsidian,,Reserve,,,43.722222222222,40.363888888889,,,No working established on cover,https://www.geo-fund.am/files/mineral_potential_files/1/14969474503873.pdf
+HAP-153,153,,Aragatsotn Province,Obsidian,,Conservation,,,43.766666666667,40.333333333333,,,No working established on cover,https://www.geo-fund.am/files/mineral_potential_files/1/14966769688531.pdf
+HAP-254,254,Ararat · clay and travertine,Ararat Province,Clay,,Working,3,39°51′ N 44°45′ E,44.711111111111,39.861111111111,-140.0,40.0,Outside half-minute test,https://www.geo-fund.am/files/mineral_potential_files/1/14972889373561.pdf
+HAP-256,256,Ararat · Gorovan,Ararat Province,Travertine,,Working,3,39°53′ N 44°32′ E,44.7,39.883333333333,600.0,-0.0,Outside half-minute test,https://www.geo-fund.am/files/mineral_potential_files/1/14972889978497.pdf
+HAP-271,271,,Ararat Province,Travertine,,Explored,,,44.697222222222,39.888888888889,,,No working established on cover,https://www.geo-fund.am/files/mineral_potential_files/1/14972901160163.pdf
+HAP-276,276,,Ararat Province,Travertine,,Explored,,,44.697222222222,39.883333333333,,,No working established on cover,https://www.geo-fund.am/files/mineral_potential_files/1/14972902867702.pdf
+HAP-290,290,Ararat · Arlyu,Ararat Province,Travertine,2007,Working,3,39°53′ N 44°43′ E,44.716666666667,39.886111111111,0.0,10.0,Released,https://www.geo-fund.am/files/mineral_potential_files/1/1497290885895.pdf
+HAP-624,624,,Lori Province,Kaolin,,Reserve,,,44.841666666667,41.088888888889,,,No working established on cover,https://www.geo-fund.am/files/mineral_potential_files/1/14974311985227.pdf
+HAP-655,655,,Lori Province,Turquoise,,Preparation,,,44.847222222222,41.083333333333,,,No working established on cover,https://www.geo-fund.am/files/mineral_potential_files/1/14974321197311.pdf
+HAP-754,754,,Vayots Dzor Province,Quartzite,,Reserve,,,45.716666666667,39.733333333333,,,No working established on cover,https://www.geo-fund.am/files/mineral_potential_files/1/14974382918797.pdf
+HAP-1280,1280,,Syunik Province,Copper,,Occurrence,,,46.15,39.133611111111,,,No working established on cover,https://www.geo-fund.am/files/mineral_potential_files/2/14986743125761.pdf
+HAP-1282,1282,,Syunik Province,Gold,,Occurrence,,,46.150277777778,39.133333333333,,,No working established on cover,https://www.geo-fund.am/files/mineral_potential_files/2/14986743692305.pdf

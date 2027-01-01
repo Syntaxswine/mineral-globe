@@ -1,0 +1,17 @@
+﻿key,intrusion,vein,generation,type_n,Te,Tm_CO2,Tm_ice,Tm_clathrate,Th_CO2,Tm_halite,salinity,Th,mode,y,url
+Q1,1,V1,Q1,"LVS, (5)",−70 to −17,-,-,-,-,250 to 412,34 to 49,435 to 510,L,211.43,https://eprints.whiterose.ac.uk/id/eprint/155502/12/Kisladag-minerals-2020.pdf#page=11
+Q2,1,V1,Q1,LV (7),−71 to −30,-,−7 to −1,-,-,-,2 to 11,293 to 378,L,218.37,https://eprints.whiterose.ac.uk/id/eprint/155502/12/Kisladag-minerals-2020.pdf#page=11
+Q3,1,V1,Q1,VL (3),n.d.,-,−5.3 to −1.8,-,-,-,1 to 7,424 to 520,V,225.31,https://eprints.whiterose.ac.uk/id/eprint/155502/12/Kisladag-minerals-2020.pdf#page=11
+Q4,1,V1,Q2,LV (3),n.d.,-,−8 to −1,-,-,-,3 to 11,336 to 346,L,232.25,https://eprints.whiterose.ac.uk/id/eprint/155502/12/Kisladag-minerals-2020.pdf#page=11
+Q5,1,V1,Q2,LCV (4),−70 to −67,−58.5 to −54,-,-,21,-,-,350,L,239.19,https://eprints.whiterose.ac.uk/id/eprint/155502/12/Kisladag-minerals-2020.pdf#page=11
+Q6,1,V1,Q2–Q4,LVS,−26,-,-,-,-,112 to 261,28 to 35,250 to 351,L,246.14,https://eprints.whiterose.ac.uk/id/eprint/155502/12/Kisladag-minerals-2020.pdf#page=11
+Q7,1,V1,Q2–Q4,LV (14),−45 to −26,-,−8.5 to −2,2.6,-,-,3 to 12.5,257 to 333,L,253.08,https://eprints.whiterose.ac.uk/id/eprint/155502/12/Kisladag-minerals-2020.pdf#page=11
+Q8,2,V1,Q1,LV (4),−68 to −43,-,−11 to −14,-,-,-,15 to 18,371 to 443,L,263.0,https://eprints.whiterose.ac.uk/id/eprint/155502/12/Kisladag-minerals-2020.pdf#page=11
+Q9,2,V1,Q1,VL (4),−68 to −38,-,-,-,-,-,-,480 to 594,V,269.94,https://eprints.whiterose.ac.uk/id/eprint/155502/12/Kisladag-minerals-2020.pdf#page=11
+Q10,2,V1,Q2,LV (10),−52 to −28,-,−17 to −5,-,-,-,20 to 7.5,303 to 380,L,276.88,https://eprints.whiterose.ac.uk/id/eprint/155502/12/Kisladag-minerals-2020.pdf#page=11
+Q11,2,V1,Q2,VL (2),−38 to −36,-,−11 to −4,-,-,-,15 to 7,377 to 381,V,283.82,https://eprints.whiterose.ac.uk/id/eprint/155502/12/Kisladag-minerals-2020.pdf#page=11
+Q12,2,V2,Q3,LV (3),−42 to −37,-,−7 to −5,-,-,-,10 to 7,340 to 300,L,290.77,https://eprints.whiterose.ac.uk/id/eprint/155502/12/Kisladag-minerals-2020.pdf#page=11
+Q13,3,V1,Q1,LVS (2),−93 to −40,-,-,-,-,228 to 219,33,412 to 469,L,300.69,https://eprints.whiterose.ac.uk/id/eprint/155502/12/Kisladag-minerals-2020.pdf#page=11
+Q14,3,V1,Q1,LV (8),−101 to −40,-,−10.4,7.2,-,,15 to 5,310 to 520,L,307.63,https://eprints.whiterose.ac.uk/id/eprint/155502/12/Kisladag-minerals-2020.pdf#page=11
+Q15,3,V1,Q1,VL (2),−90.3,-,-,7.8,-,-,4.3,600,V,314.57,https://eprints.whiterose.ac.uk/id/eprint/155502/12/Kisladag-minerals-2020.pdf#page=11
+Q16,3,V2,Q3,LV (5),−26.4,-,−4.8 to −3.3,-,-,-,7.6 to 5.4,373 to 310,L,321.51,https://eprints.whiterose.ac.uk/id/eprint/155502/12/Kisladag-minerals-2020.pdf#page=11
