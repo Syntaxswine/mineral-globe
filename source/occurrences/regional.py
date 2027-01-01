@@ -263,6 +263,8 @@ def generate():
     wit.register(put,links)
     import landing
     landing.register(put,links)
+    import jetty
+    jetty.register(put,links)
     import harbour
     harbour.register(put,links)
     import manto

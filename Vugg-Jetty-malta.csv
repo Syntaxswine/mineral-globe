@@ -1,0 +1,4 @@
+﻿key,grid,operation,accuracy_m,position,boundary_m
+MT1,WGS 84 / UTM 33N,Original trial,,outside,154.1
+MT2,ED50 / UTM 33N,ED50 to WGS 84 (1),10.0,inside,27.81
+MT3,ED50 / UTM 33N,ED50 to WGS 84 (12),44.0,inside,32.8

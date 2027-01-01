@@ -1042,3 +1042,11 @@ __pycache__/
 !/source/occurrences/harbour_studies.py
 !/source/occurrences/harbour.js
 !/source/occurrences/check_harbour.cjs
+
+!/Vugg-Jetty*.csv
+!/Vugg-Jetty.md
+!/Vugg-Jetty.json
+!/source/occurrences/jetty.py
+!/source/occurrences/jetty_studies.py
+!/source/occurrences/jetty.js
+!/source/occurrences/check_jetty.cjs

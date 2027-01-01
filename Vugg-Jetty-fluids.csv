@@ -1,0 +1,174 @@
+﻿key,deposit,file,sheet,row,stage,host,header,block,group,inclusion,kind,link,thermal
+M5,Mahuaping,mahu2.xlsx,Table S2 Trace element,5,Ia,Quartz,4,A5:A8,MHP-7-1-A2,MHP-7-1-A1-2,LV-type,group conflict,T5
+M6,Mahuaping,mahu2.xlsx,Table S2 Trace element,6,Ia,Quartz,4,A5:A8,MHP-7-1-A2,MHP-7-1-A2-1,LV-type,exact,T7
+M7,Mahuaping,mahu2.xlsx,Table S2 Trace element,7,Ia,Quartz,4,A5:A8,MHP-7-1-A2,MHP-7-1-A2-2,LV-type,exact,T8
+M8,Mahuaping,mahu2.xlsx,Table S2 Trace element,8,Ia,Quartz,4,A5:A8,MHP-7-1-A2,MHP-7-1-A3-3,LV-type,group conflict,T10
+M9,Mahuaping,mahu2.xlsx,Table S2 Trace element,9,Ia,Quartz,4,A9:A10,MHP-7-1-A4,MHP-7-1-A4-1,LV-type,exact,T11
+M10,Mahuaping,mahu2.xlsx,Table S2 Trace element,10,Ia,Quartz,4,A9:A10,MHP-7-1-A4,MHP-7-1-A4-3,LV-type,exact,T13
+M11,Mahuaping,mahu2.xlsx,Table S2 Trace element,11,Ia,Quartz,4,A11:A13,MHP-7-2-A1,MHP-7-2-A1-1,LV-type,exact,T14
+M12,Mahuaping,mahu2.xlsx,Table S2 Trace element,12,Ia,Quartz,4,A11:A13,MHP-7-2-A1,MHP-7-2-A1-2,LV-type,exact,T15
+M13,Mahuaping,mahu2.xlsx,Table S2 Trace element,13,Ia,Quartz,4,A11:A13,MHP-7-2-A1,MHP-7-2-A1-3,LV-type,exact,T16
+M14,Mahuaping,mahu2.xlsx,Table S2 Trace element,14,Ia,Quartz,4,A14:A17,MHP-7-2-A4,MHP-7-2-A3-4,LV-type,group conflict,T20
+M15,Mahuaping,mahu2.xlsx,Table S2 Trace element,15,Ia,Quartz,4,A14:A17,MHP-7-2-A4,MHP-7-2-A4-1,LV-type,exact,T21
+M16,Mahuaping,mahu2.xlsx,Table S2 Trace element,16,Ia,Quartz,4,A14:A17,MHP-7-2-A4,MHP-7-2-A4-3,LV-type,exact,T22
+M17,Mahuaping,mahu2.xlsx,Table S2 Trace element,17,Ia,Quartz,4,A14:A17,MHP-7-2-A4,MHP-7-2-A4-4,LV-type,exact,T23
+M18,Mahuaping,mahu2.xlsx,Table S2 Trace element,18,Ia,Quartz,4,A18:A22,MHP-8-2-A1,MHP-8-2-A1-1,LV-type,exact,T28
+M19,Mahuaping,mahu2.xlsx,Table S2 Trace element,19,Ia,Quartz,4,A18:A22,MHP-8-2-A1,MHP-8-2-A1-2,LV-type,exact,T29
+M20,Mahuaping,mahu2.xlsx,Table S2 Trace element,20,Ia,Quartz,4,A18:A22,MHP-8-2-A1,MHP-8-2-A1-3,LV-type,exact,T30
+M21,Mahuaping,mahu2.xlsx,Table S2 Trace element,21,Ia,Quartz,4,A18:A22,MHP-8-2-A1,MHP-8-2-A1-4,LV-type,exact,T31
+M22,Mahuaping,mahu2.xlsx,Table S2 Trace element,22,Ia,Quartz,4,A18:A22,MHP-8-2-A1,MHP-8-2-A1-5,LV-type,exact,T32
+M23,Mahuaping,mahu2.xlsx,Table S2 Trace element,23,Ia,Quartz,4,A23:A26,MHP-8-2-A3,MHP-8-2-A3-1,LV-type,exact,T33
+M24,Mahuaping,mahu2.xlsx,Table S2 Trace element,24,Ia,Quartz,4,A23:A26,MHP-8-2-A3,MHP-8-2-A3-2,LV-type,exact,T34
+M25,Mahuaping,mahu2.xlsx,Table S2 Trace element,25,Ia,Quartz,4,A23:A26,MHP-8-2-A3,MHP-8-2-A3-3,LV-type,exact,T35
+M26,Mahuaping,mahu2.xlsx,Table S2 Trace element,26,Ia,Quartz,4,A23:A26,MHP-8-2-A3,MHP-8-2-A3-4,LV-type,exact,T36
+M27,Mahuaping,mahu2.xlsx,Table S2 Trace element,27,Ia,Quartz,4,A27:A30,MHP-8-2-A4,MHP-8-2-A4-1,LV-type,exact,T37
+M28,Mahuaping,mahu2.xlsx,Table S2 Trace element,28,Ia,Quartz,4,A27:A30,MHP-8-2-A4,MHP-8-2-A4-2,LV-type,exact,T38
+M29,Mahuaping,mahu2.xlsx,Table S2 Trace element,29,Ia,Quartz,4,A27:A30,MHP-8-2-A4,MHP-8-2-A4-3,LV-type,exact,T39
+M30,Mahuaping,mahu2.xlsx,Table S2 Trace element,30,Ia,Quartz,4,A27:A30,MHP-8-2-A4,MHP-8-2-A4-7,LV-type,exact,T40
+M31,Mahuaping,mahu2.xlsx,Table S2 Trace element,31,Ia,Quartz,4,A31:A34,MHP-9-A2,MHP-9-A2-1,LV-type,exact,T41
+M32,Mahuaping,mahu2.xlsx,Table S2 Trace element,32,Ia,Quartz,4,A31:A34,MHP-9-A2,MHP-9-A2-2,LV-type,exact,T42
+M33,Mahuaping,mahu2.xlsx,Table S2 Trace element,33,Ia,Quartz,4,A31:A34,MHP-9-A2,MHP-9-A2-3,LV-type,exact,T43
+M34,Mahuaping,mahu2.xlsx,Table S2 Trace element,34,Ia,Quartz,4,A31:A34,MHP-9-A2,MHP-9-A2-4,LV-type,exact,T44
+M35,Mahuaping,mahu2.xlsx,Table S2 Trace element,35,Ia,Quartz,4,A35:A36,MHP-9-A4,MHP-9-A4-1,LV-type,exact,T45
+M36,Mahuaping,mahu2.xlsx,Table S2 Trace element,36,Ia,Quartz,4,A35:A36,MHP-9-A4,MHP-9-A4-3,LV-type,exact,T47
+M37,Mahuaping,mahu2.xlsx,Table S2 Trace element,37,Ia,Quartz,4,A37:A38,MHP-7-2-AX4,MHP-7-2-A4-2,LV-type,exact,T24
+M38,Mahuaping,mahu2.xlsx,Table S2 Trace element,38,Ia,Quartz,4,A37:A38,MHP-7-2-AX4,MHP-7-2-A4-5,LV-type,exact,T25
+M39,Mahuaping,mahu2.xlsx,Table S2 Trace element,39,Ia,Quartz,4,A39:A40,MHP-7-2-AX6,MHP-7-2-A6-3,LV-type,exact,T26
+M40,Mahuaping,mahu2.xlsx,Table S2 Trace element,40,Ia,Quartz,4,A39:A40,MHP-7-2-AX6,MHP-7-2-A6-4,LV-type,exact,T27
+M41,Mahuaping,mahu2.xlsx,Table S2 Trace element,41,Ia,Quartz,4,A41:A45,MHP-8-2-AX5,MHP-8-2-A5-5,LV-type,exact,T49
+M42,Mahuaping,mahu2.xlsx,Table S2 Trace element,42,Ia,Quartz,4,A41:A45,MHP-8-2-AX5,MHP-8-2-A5-6,LV-type,exact,T50
+M43,Mahuaping,mahu2.xlsx,Table S2 Trace element,43,Ia,Quartz,4,A41:A45,MHP-8-2-AX5,MHP-8-2-A5-7,LV-type,exact,T51
+M44,Mahuaping,mahu2.xlsx,Table S2 Trace element,44,Ia,Quartz,4,A41:A45,MHP-8-2-AX5,MHP-8-2-A5-8,LV-type,exact,T52
+M45,Mahuaping,mahu2.xlsx,Table S2 Trace element,45,Ia,Quartz,4,A41:A45,MHP-8-2-AX5,MHP-8-2-A5-9,LV-type,exact,T53
+M46,Mahuaping,mahu2.xlsx,Table S2 Trace element,46,Ia,Quartz,4,A46:A51,MHP-8-2-AX6,MHP-8-2-A6-1,LV-type,exact,T54
+M47,Mahuaping,mahu2.xlsx,Table S2 Trace element,47,Ia,Quartz,4,A46:A51,MHP-8-2-AX6,MHP-8-2-A6-2,LV-type,exact,T55
+M48,Mahuaping,mahu2.xlsx,Table S2 Trace element,48,Ia,Quartz,4,A46:A51,MHP-8-2-AX6,MHP-8-2-A6-3,LV-type,exact,T56
+M49,Mahuaping,mahu2.xlsx,Table S2 Trace element,49,Ia,Quartz,4,A46:A51,MHP-8-2-AX6,MHP-8-2-A6-4,LV-type,exact,T57
+M50,Mahuaping,mahu2.xlsx,Table S2 Trace element,50,Ia,Quartz,4,A46:A51,MHP-8-2-AX6,MHP-8-2-A6-5,LV-type,exact,T58
+M51,Mahuaping,mahu2.xlsx,Table S2 Trace element,51,Ia,Quartz,4,A46:A51,MHP-8-2-AX6,MHP-8-2-A6-6,LV-type,exact,T59
+M52,Mahuaping,mahu2.xlsx,Table S2 Trace element,52,Ia,Quartz,4,A52:A55,MHP-9-AX2,MHP-9-A2-5,LV-type,exact,T60
+M53,Mahuaping,mahu2.xlsx,Table S2 Trace element,53,Ia,Quartz,4,A52:A55,MHP-9-AX2,MHP-9-A2-6,LV-type,exact,T61
+M54,Mahuaping,mahu2.xlsx,Table S2 Trace element,54,Ia,Quartz,4,A52:A55,MHP-9-AX2,MHP-9-A2-7,LV-type,exact,T62
+M55,Mahuaping,mahu2.xlsx,Table S2 Trace element,55,Ia,Quartz,4,A52:A55,MHP-9-AX2,MHP-9-A2-8,LV-type,exact,T63
+M56,Mahuaping,mahu2.xlsx,Table S2 Trace element,56,Ia,Quartz,4,A56:A61,MHP-9-AX5,MHP-9-A5-5,LV-type,exact,T64
+M57,Mahuaping,mahu2.xlsx,Table S2 Trace element,57,Ia,Quartz,4,A56:A61,MHP-9-AX5,MHP-9-A5-6,LV-type,exact,T65
+M58,Mahuaping,mahu2.xlsx,Table S2 Trace element,58,Ia,Quartz,4,A56:A61,MHP-9-AX5,MHP-9-A5-7,LV-type,exact,T66
+M59,Mahuaping,mahu2.xlsx,Table S2 Trace element,59,Ia,Quartz,4,A56:A61,MHP-9-AX5,MHP-9-A5-8,LV-type,exact,T67
+M60,Mahuaping,mahu2.xlsx,Table S2 Trace element,60,Ia,Quartz,4,A56:A61,MHP-9-AX5,MHP-9-A5-9,LV-type,exact,T68
+M61,Mahuaping,mahu2.xlsx,Table S2 Trace element,61,Ia,Quartz,4,A56:A61,MHP-9-AX5,MHP-9-A5-10,LV-type,exact,T69
+M62,Mahuaping,mahu2.xlsx,Table S2 Trace element,62,Ia,Quartz,4,A62:A64,MHP-7-1-AD3,MHP-7-1-A1-1,LV-type,exact,T70
+M63,Mahuaping,mahu2.xlsx,Table S2 Trace element,63,Ia,Quartz,4,A62:A64,MHP-7-1-AD3,MHP-7-1-A3-2,LV-type,exact,T71
+M64,Mahuaping,mahu2.xlsx,Table S2 Trace element,64,Ia,Quartz,4,A62:A64,MHP-7-1-AD3,MHP-7-1-A3-4,LV-type,exact,T72
+M65,Mahuaping,mahu2.xlsx,Table S2 Trace element,65,Ia,Quartz,4,A65:A67,MHP-7-1-AD5,MHP-7-1-A5-1,LV-type,exact,T75
+M66,Mahuaping,mahu2.xlsx,Table S2 Trace element,66,Ia,Quartz,4,A65:A67,MHP-7-1-AD5,MHP-7-1-A5-3,LV-type,exact,T77
+M67,Mahuaping,mahu2.xlsx,Table S2 Trace element,67,Ia,Quartz,4,A65:A67,MHP-7-1-AD5,MHP-7-1-A5-4,LV-type,exact,T78
+M68,Mahuaping,mahu2.xlsx,Table S2 Trace element,68,Ia,Quartz,4,A68:A73,MHP-7-2-AD5,MHP-7-2-A1-4,LV-type,group conflict,T79
+M69,Mahuaping,mahu2.xlsx,Table S2 Trace element,69,Ia,Quartz,4,A68:A73,MHP-7-2-AD5,MHP-7-2-A3-1,LV-type,group conflict,T80
+M70,Mahuaping,mahu2.xlsx,Table S2 Trace element,70,Ia,Quartz,4,A68:A73,MHP-7-2-AD5,MHP-7-2-A5-1,LV-type,exact,T82
+M71,Mahuaping,mahu2.xlsx,Table S2 Trace element,71,Ia,Quartz,4,A68:A73,MHP-7-2-AD5,MHP-7-2-A5-2,LV-type,exact,T83
+M72,Mahuaping,mahu2.xlsx,Table S2 Trace element,72,Ia,Quartz,4,A68:A73,MHP-7-2-AD5,MHP-7-2-A5-3,LV-type,exact,T84
+M73,Mahuaping,mahu2.xlsx,Table S2 Trace element,73,Ia,Quartz,4,A68:A73,MHP-7-2-AD5,MHP-7-2-A5-4,LV-type,exact,T85
+M74,Mahuaping,mahu2.xlsx,Table S2 Trace element,74,Ia,Quartz,4,A74:A75,MHP-8-2-AD4,MHP-8-2-A4-4,LV-type,exact,T88
+M75,Mahuaping,mahu2.xlsx,Table S2 Trace element,75,Ia,Quartz,4,A74:A75,MHP-8-2-AD4,MHP-8-2-A4-5,LV-type,exact,T89
+M76,Mahuaping,mahu2.xlsx,Table S2 Trace element,76,Ia,Quartz,4,A76:A78,MHP-9-AD1,MHP-9-A1-2,LV-type,exact,T92
+M77,Mahuaping,mahu2.xlsx,Table S2 Trace element,77,Ia,Quartz,4,A76:A78,MHP-9-AD1,MHP-9-A1-3,LV-type,exact,T93
+M78,Mahuaping,mahu2.xlsx,Table S2 Trace element,78,Ia,Quartz,4,A76:A78,MHP-9-AD1,MHP-9-A4-7,LV-type,group conflict,T97
+M83,Mahuaping,mahu2.xlsx,Table S2 Trace element,83,Ib,Fluorite,82,A83:A87,MHP-5-A2,MHP-5-A1-1,LV-type,no ID match,
+M84,Mahuaping,mahu2.xlsx,Table S2 Trace element,84,Ib,Fluorite,82,A83:A87,MHP-5-A2,MHP-5-A2-1,LV-type,exact,T152
+M85,Mahuaping,mahu2.xlsx,Table S2 Trace element,85,Ib,Fluorite,82,A83:A87,MHP-5-A2,MHP-5-A2-2,LV-type,exact,T153
+M86,Mahuaping,mahu2.xlsx,Table S2 Trace element,86,Ib,Fluorite,82,A83:A87,MHP-5-A2,MHP-5-A2-3,LV-type,exact,T154
+M87,Mahuaping,mahu2.xlsx,Table S2 Trace element,87,Ib,Fluorite,82,A83:A87,MHP-5-A2,MHP-5-A2-5,LV-type,exact,T156
+M88,Mahuaping,mahu2.xlsx,Table S2 Trace element,88,Ib,Fluorite,82,A88:A91,MHP-5-A3,MHP-5-A3-2,LV-type,exact,T158
+M89,Mahuaping,mahu2.xlsx,Table S2 Trace element,89,Ib,Fluorite,82,A88:A91,MHP-5-A3,MHP-5-A3-4,LV-type,exact,T160
+M90,Mahuaping,mahu2.xlsx,Table S2 Trace element,90,Ib,Fluorite,82,A88:A91,MHP-5-A3,MHP-5-A3-5,LV-type,exact,T161
+M91,Mahuaping,mahu2.xlsx,Table S2 Trace element,91,Ib,Fluorite,82,A88:A91,MHP-5-A3,MHP-5-A3-6,LV-type,exact,T162
+M92,Mahuaping,mahu2.xlsx,Table S2 Trace element,92,Ib,Fluorite,82,A92:A93,MHP-5-A4,MHP-5-A4-2,LV-type,exact,T167
+M93,Mahuaping,mahu2.xlsx,Table S2 Trace element,93,Ib,Fluorite,82,A92:A93,MHP-5-A4,MHP-5-A4-4,LV-type,exact,T169
+M94,Mahuaping,mahu2.xlsx,Table S2 Trace element,94,Ib,Fluorite,82,A94:A95,MHP-6-1-A4,MHP-6-1-A4-1,LV-type,exact,T175
+M95,Mahuaping,mahu2.xlsx,Table S2 Trace element,95,Ib,Fluorite,82,A94:A95,MHP-6-1-A4,MHP-6-1-A4-3,LV-type,exact,T176
+M96,Mahuaping,mahu2.xlsx,Table S2 Trace element,96,Ib,Fluorite,82,A96:A99,MHP-6-3-A2,MHP-6-3-A2-1,LV-type,exact,T183
+M97,Mahuaping,mahu2.xlsx,Table S2 Trace element,97,Ib,Fluorite,82,A96:A99,MHP-6-3-A2,MHP-6-3-A2-2,LV-type,exact,T184
+M98,Mahuaping,mahu2.xlsx,Table S2 Trace element,98,Ib,Fluorite,82,A96:A99,MHP-6-3-A2,MHP-6-3-A2-3,LV-type,exact,T185
+M99,Mahuaping,mahu2.xlsx,Table S2 Trace element,99,Ib,Fluorite,82,A96:A99,MHP-6-3-A2,MHP-6-3-A2-4,LV-type,group conflict,T223
+M100,Mahuaping,mahu2.xlsx,Table S2 Trace element,100,Ib,Fluorite,82,A100:A103,MHP-10-A1,MHP-10-A1-1,LV-type,exact,T187
+M101,Mahuaping,mahu2.xlsx,Table S2 Trace element,101,Ib,Fluorite,82,A100:A103,MHP-10-A1,MHP-10-A1-5,LV-type,exact,T191
+M102,Mahuaping,mahu2.xlsx,Table S2 Trace element,102,Ib,Fluorite,82,A100:A103,MHP-10-A1,MHP-10-A1-6,LV-type,exact,T192
+M103,Mahuaping,mahu2.xlsx,Table S2 Trace element,103,Ib,Fluorite,82,A100:A103,MHP-10-A1,MHP-10-A1-7,LV-type,exact,T193
+M104,Mahuaping,mahu2.xlsx,Table S2 Trace element,104,Ib,Fluorite,82,A104:A105,MHP-12-A1,MHP-12-A1-2,LV-type,exact,T196
+M105,Mahuaping,mahu2.xlsx,Table S2 Trace element,105,Ib,Fluorite,82,A104:A105,MHP-12-A1,MHP-12-A1-3,LV-type,exact,T197
+M106,Mahuaping,mahu2.xlsx,Table S2 Trace element,106,Ib,Fluorite,82,A106:A108,MHP-12-A2,MHP-12-A2-1,LV-type,exact,T199
+M107,Mahuaping,mahu2.xlsx,Table S2 Trace element,107,Ib,Fluorite,82,A106:A108,MHP-12-A2,MHP-12-A2-2,LV-type,exact,T200
+M108,Mahuaping,mahu2.xlsx,Table S2 Trace element,108,Ib,Fluorite,82,A106:A108,MHP-12-A2,MHP-12-A2-3,LV-type,exact,T201
+M109,Mahuaping,mahu2.xlsx,Table S2 Trace element,109,Ib,Fluorite,82,A109:A110,MHP-6-2-AD2,MHP-6-2-A2-1,LV-type,exact,T217
+M110,Mahuaping,mahu2.xlsx,Table S2 Trace element,110,Ib,Fluorite,82,A109:A110,MHP-6-2-AD2,MHP-6-2-A2-4,LV-type,exact,T218
+M111,Mahuaping,mahu2.xlsx,Table S2 Trace element,111,Ib,Fluorite,82,A111:A113,MHP-10-AD2,MHP-10-A2-3,LV-type,exact,T226
+M112,Mahuaping,mahu2.xlsx,Table S2 Trace element,112,Ib,Fluorite,82,A111:A113,MHP-10-AD2,MHP-10-A2-4,LV-type,exact,T227
+M113,Mahuaping,mahu2.xlsx,Table S2 Trace element,113,Ib,Fluorite,82,A111:A113,MHP-10-AD2,MHP-10-A2-6,LV-type,exact,T229
+M114,Mahuaping,mahu2.xlsx,Table S2 Trace element,114,Ib,Fluorite,82,A114:A115,MHP-10-AD3,MHP-10-A3-1,LV-type,exact,T231
+M115,Mahuaping,mahu2.xlsx,Table S2 Trace element,115,Ib,Fluorite,82,A114:A115,MHP-10-AD3,MHP-10-A3-3,LV-type,exact,T233
+M120,Mahuaping,mahu2.xlsx,Table S2 Trace element,120,II,Fluorite,119,A120:A123,MHP-1-1-A1,MHP-1-1-A1-1,LV-type,group conflict,T332
+M121,Mahuaping,mahu2.xlsx,Table S2 Trace element,121,II,Fluorite,119,A120:A123,MHP-1-1-A1,MHP-1-1-A1-3,LV-type,exact,T241
+M122,Mahuaping,mahu2.xlsx,Table S2 Trace element,122,II,Fluorite,119,A120:A123,MHP-1-1-A1,MHP-1-1-A1-4,LV-type,exact,T242
+M123,Mahuaping,mahu2.xlsx,Table S2 Trace element,123,II,Fluorite,119,A120:A123,MHP-1-1-A1,MHP-1-1-A1-5,LV-type,exact,T243
+M124,Mahuaping,mahu2.xlsx,Table S2 Trace element,124,II,Fluorite,119,A124:A126,MHP-1-1-A3,MHP-1-1-A3-1,LV-type,exact,T245
+M125,Mahuaping,mahu2.xlsx,Table S2 Trace element,125,II,Fluorite,119,A124:A126,MHP-1-1-A3,MHP-1-1-A3-3,LV-type,exact,T247
+M126,Mahuaping,mahu2.xlsx,Table S2 Trace element,126,II,Fluorite,119,A124:A126,MHP-1-1-A3,MHP-1-1-A3-5,LV-type,exact,T249
+M127,Mahuaping,mahu2.xlsx,Table S2 Trace element,127,II,Fluorite,119,A127:A129,MHP-1-2-A3,MHP-1-2-A1-6,LV-type,group conflict,T264
+M128,Mahuaping,mahu2.xlsx,Table S2 Trace element,128,II,Fluorite,119,A127:A129,MHP-1-2-A3,MHP-1-2-A3-1,LV-type,exact,T269
+M129,Mahuaping,mahu2.xlsx,Table S2 Trace element,129,II,Fluorite,119,A127:A129,MHP-1-2-A3,MHP-1-2-A3-5,LV-type,exact,T273
+M130,Mahuaping,mahu2.xlsx,Table S2 Trace element,130,II,Fluorite,119,A130:A133,MHP-2-1-A1,MHP-2-1-A1-1,LV-type,exact,T285
+M131,Mahuaping,mahu2.xlsx,Table S2 Trace element,131,II,Fluorite,119,A130:A133,MHP-2-1-A1,MHP-2-1-A1-3,LV-type,exact,T287
+M132,Mahuaping,mahu2.xlsx,Table S2 Trace element,132,II,Fluorite,119,A130:A133,MHP-2-1-A1,MHP-2-1-A1-4,LV-type,exact,T288
+M133,Mahuaping,mahu2.xlsx,Table S2 Trace element,133,II,Fluorite,119,A130:A133,MHP-2-1-A1,MHP-2-1-A1-6,LV-type,exact,T290
+M134,Mahuaping,mahu2.xlsx,Table S2 Trace element,134,II,Fluorite,119,A134:A141,MHP-2-1-A2,MHP-2-1-A2-1,LV-type,group conflict,T336
+M135,Mahuaping,mahu2.xlsx,Table S2 Trace element,135,II,Fluorite,119,A134:A141,MHP-2-1-A2,MHP-2-1-A2-2,LV-type,exact,T291
+M136,Mahuaping,mahu2.xlsx,Table S2 Trace element,136,II,Fluorite,119,A134:A141,MHP-2-1-A2,MHP-2-1-A2-3,LV-type,exact,T292
+M137,Mahuaping,mahu2.xlsx,Table S2 Trace element,137,II,Fluorite,119,A134:A141,MHP-2-1-A2,MHP-2-1-A2-4,LV-type,exact,T293
+M138,Mahuaping,mahu2.xlsx,Table S2 Trace element,138,II,Fluorite,119,A134:A141,MHP-2-1-A2,MHP-2-1-A2-5,LV-type,exact,T294
+M139,Mahuaping,mahu2.xlsx,Table S2 Trace element,139,II,Fluorite,119,A134:A141,MHP-2-1-A2,MHP-2-1-A2-6,LV-type,exact,T295
+M140,Mahuaping,mahu2.xlsx,Table S2 Trace element,140,II,Fluorite,119,A134:A141,MHP-2-1-A2,MHP-2-1-A2-7,LV-type,exact,T296
+M141,Mahuaping,mahu2.xlsx,Table S2 Trace element,141,II,Fluorite,119,A134:A141,MHP-2-1-A2,MHP-2-1-A2-8,LV-type,exact,T297
+M142,Mahuaping,mahu2.xlsx,Table S2 Trace element,142,II,Fluorite,119,A142:A143,MHP-2-1-A3,MHP-2-1-A3-1,LV-type,exact,T300
+M143,Mahuaping,mahu2.xlsx,Table S2 Trace element,143,II,Fluorite,119,A142:A143,MHP-2-1-A3,MHP-2-1-A3-6,LV-type,exact,T305
+M144,Mahuaping,mahu2.xlsx,Table S2 Trace element,144,II,Fluorite,119,A144:A146,MHP-4-2-A1,MHP-4-2-A1-1,LV-type,exact,T307
+M145,Mahuaping,mahu2.xlsx,Table S2 Trace element,145,II,Fluorite,119,A144:A146,MHP-4-2-A1,MHP-4-2-A1-4,LV-type,exact,T310
+M146,Mahuaping,mahu2.xlsx,Table S2 Trace element,146,II,Fluorite,119,A144:A146,MHP-4-2-A1,MHP-4-2-A1-10,LV-type,exact,T316
+M147,Mahuaping,mahu2.xlsx,Table S2 Trace element,147,II,Fluorite,119,A147:A150,MHP-4-2-A2,MHP-4-2-A2-1,LV-type,exact,T318
+M148,Mahuaping,mahu2.xlsx,Table S2 Trace element,148,II,Fluorite,119,A147:A150,MHP-4-2-A2,MHP-4-2-A2-2,LV-type,exact,T319
+M149,Mahuaping,mahu2.xlsx,Table S2 Trace element,149,II,Fluorite,119,A147:A150,MHP-4-2-A2,MHP-4-2-A2-3,LV-type,exact,T320
+M150,Mahuaping,mahu2.xlsx,Table S2 Trace element,150,II,Fluorite,119,A147:A150,MHP-4-2-A2,MHP-4-2-A2-5,LV-type,exact,T322
+M151,Mahuaping,mahu2.xlsx,Table S2 Trace element,151,II,Fluorite,119,A151:A153,MHP-4-2-A3,MHP-4-2-A3-1,LV-type,exact,T327
+M152,Mahuaping,mahu2.xlsx,Table S2 Trace element,152,II,Fluorite,119,A151:A153,MHP-4-2-A3,MHP-4-2-A3-2,LV-type,exact,T328
+M153,Mahuaping,mahu2.xlsx,Table S2 Trace element,153,II,Fluorite,119,A151:A153,MHP-4-2-A3,MHP-4-2-A3-3,LV-type,exact,T329
+G6,Mogutu,mog.xlsx,Table S2,6,Pegmatite,Quartz,5,A6,MG23-44-2.9,MG23-44-2.9a,S1,assemblage only,U4
+G7,Mogutu,mog.xlsx,Table S2,7,Pegmatite,Quartz,5,A7,MG23-44-2.10,MG23-44-2.10a,S1,assemblage only,U5
+G8,Mogutu,mog.xlsx,Table S2,8,Pegmatite,Quartz,5,A8,MG23-44-2.11,MG23-44-2.11a,S1,assemblage only,U6
+G9,Mogutu,mog.xlsx,Table S2,9,Pegmatite,Quartz,5,A9,MG23-46-2.2,MG23-46-2.2a,S1,assemblage only,U7
+G10,Mogutu,mog.xlsx,Table S2,10,Pegmatite,Quartz,5,A10,MG23-44-2.12,MG23-44-2.12a,S1,assemblage only,U8 U9
+G11,Mogutu,mog.xlsx,Table S2,11,Pegmatite,Quartz,5,A10,MG23-44-2.12,MG23-44-2.12b,S1,assemblage only,U8 U9
+G12,Mogutu,mog.xlsx,Table S2,12,Pegmatite,Quartz,5,A12,MG23-46-2.3,MG23-46-2.3a,S1,assemblage only,U12
+G13,Mogutu,mog.xlsx,Table S2,13,Pegmatite,Quartz,5,A13,MG23-46-2.4,MG23-46-2.4a,S1,assemblage only,U13
+G14,Mogutu,mog.xlsx,Table S2,14,Pegmatite,Quartz,5,A14,MG23-45-2.1,MG23-45-2.1a,S1,assemblage only,U16
+G15,Mogutu,mog.xlsx,Table S2,15,Pegmatite,Quartz,5,A15,MG23-44-2.28,MG23-44-2.28a,S1,assemblage only,U15
+G16,Mogutu,mog.xlsx,Table S2,16,Pegmatite,Quartz,5,A16,MG23-44-2.14,MG23-44-2.14a,S1,assemblage only,U19
+G17,Mogutu,mog.xlsx,Table S2,17,Pegmatite,Quartz,5,A17,MG23-44-2.15,MG23-44-2.15a,S1,assemblage only,U20
+G18,Mogutu,mog.xlsx,Table S2,18,Pegmatite,Quartz,5,A18,MG23-44-2.17,MG23-44-2.17a,S1,assemblage only,U22
+G19,Mogutu,mog.xlsx,Table S2,19,Pegmatite,Quartz,5,A19,MG23-45-2.2,MG23-45-2.2a,S1,assemblage only,U17
+G20,Mogutu,mog.xlsx,Table S2,20,Pegmatite,Quartz,5,A20,MG23-43-2.11,MG23-43-2.11a,S1,assemblage only,U27
+G21,Mogutu,mog.xlsx,Table S2,21,Pegmatite,Quartz,5,A21,MG23-43-2.12,MG23-43-2.12a,S1,assemblage only,U28
+G22,Mogutu,mog.xlsx,Table S2,22,Pegmatite,Quartz,5,A22,MG23-44-2.29,MG23-44-2.29a,S1,assemblage only,U29
+G23,Mogutu,mog.xlsx,Table S2,23,Pegmatite,Quartz,5,A23,MG23-44-2.30,MG23-44-2.30a,S1,assemblage only,U30
+G24,Mogutu,mog.xlsx,Table S2,24,Pegmatite,Quartz,5,A24,MG23-44-2.31,MG23-44-2.31a,S1,assemblage only,U31
+G25,Mogutu,mog.xlsx,Table S2,25,Pegmatite,Quartz,5,A25,MG23-44-2.32,MG23-44-2.32a,S1,assemblage only,U32
+G27,Mogutu,mog.xlsx,Table S2,27,Pegmatite,Quartz,26,A27,MG23-43-4.2,MG23-43-4.2a,L,assemblage only,U34
+G28,Mogutu,mog.xlsx,Table S2,28,Pegmatite,Quartz,26,A28,MG23-43-4.5,MG23-43-4.5a,L,assemblage only,U35
+G29,Mogutu,mog.xlsx,Table S2,29,Pegmatite,Quartz,26,A29,MG23-43-4.7,MG23-43-4.7a,L,assemblage only,U36
+G30,Mogutu,mog.xlsx,Table S2,30,Pegmatite,Quartz,26,A30,MG23-44-4.2,MG23-44-4.2a,L,assemblage only,U37
+G31,Mogutu,mog.xlsx,Table S2,31,Pegmatite,Quartz,26,A31,MG23-44-4.3,MG23-44-4.3a,L,assemblage only,U38
+G32,Mogutu,mog.xlsx,Table S2,32,Pegmatite,Quartz,26,A32,MG23-44-3.2,MG23-44-3.2a,L,assemblage only,U39
+G33,Mogutu,mog.xlsx,Table S2,33,Pegmatite,Quartz,26,A33,MG23-43-4.8,MG23-43-4.8a,L,assemblage only,U40
+G34,Mogutu,mog.xlsx,Table S2,34,Pegmatite,Quartz,26,A34,MG23-43-4.9,MG23-43-4.9a,L,assemblage only,U41
+G35,Mogutu,mog.xlsx,Table S2,35,Pegmatite,Quartz,26,A35,MG23-43-4.10,MG23-43-4.10a,L,assemblage only,U42
+G36,Mogutu,mog.xlsx,Table S2,36,Pegmatite,Quartz,26,A36,MG23-43-4.11,MG23-43-4.11a,L,assemblage only,U43
+G37,Mogutu,mog.xlsx,Table S2,37,Pegmatite,Quartz,26,A37,MG23-44-4.5,MG23-44-4.5a,L,assemblage only,U44
+G38,Mogutu,mog.xlsx,Table S2,38,Pegmatite,Quartz,26,A38,MG23-44-4.6,MG23-44-4.6a,L,assemblage only,U45
