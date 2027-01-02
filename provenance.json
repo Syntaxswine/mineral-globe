@@ -21,8 +21,8 @@
       "sha256": "064d02266b6d415606a26413c9c63806dceca4b79ad9ea2d1c361a75c60b116b"
     }
   ],
-  "offline_sha256": "99909262e1e3b6e00a3072e92272ceb0cfa4aecf22d74847750fa05787a8fa56",
-  "offline_bytes": 159324652,
+  "offline_sha256": "7061b63a4c2bad4300cef9e4e729dea456cf1c2cb8dfb3c6fd1076214a903fb4",
+  "offline_bytes": 162120806,
   "download_page_sha256": "396389c02dc07b18a1de6232b6c280a5c07967e08f8ad6e7930ff0dfee1da726",
   "mine_encoding": "point-columns-1",
   "logical_mines_sha256": "caa01050c0ede97a72c31530a4b69d3790c08b82e28f5339f228b2a1403272c2",
@@ -2071,7 +2071,7 @@
       "staged": 245
     }
   },
-  "archive_sha256": "5d92b56857ce174491ba096f932df14f7e118e511291a2219e2ef7f5aea22517",
+  "archive_sha256": "3550ecb77584b66b5b333c6bb6210d17d7c6419c18c45d62c49ddae5dc896dc7",
   "payload_sha256": {
     "mines.gz": "962a3e8a743e5655e3a67a5b73174e5d7133d4466b438b1e0724d1df0ada3e47",
     "network.gz": "39c6d88ba6fa856bc14112267292638eba2f4384bb1fc505f109eb8d593ce804",
@@ -2489,5 +2489,31 @@
     "Vugg-Vohy-sites.csv": "2c740d924308240c1a0ace9de91a647042b996aad52cb898cf1e612cab1153c7",
     "Vugg-Vohy-sources.csv": "f34a5c276f50ba360687b15921135637e5da8fdf1cb16fc4f8c45c50c57b63ea",
     "Vugg-Vohy.json": "af6f6740bede55cba78882345accdc39de9ae2d572cb7146344641d2130466c2"
+  },
+  "nile_audits": {
+    "Vugg-Nile-archives.csv": "63944dac9f6061fd01c3476c4eeffcfdc88a4c58391ec10624dd2b0a5efb92c2",
+    "Vugg-Nile-areas.csv": "89ef2d3b87026a66feff8b044569f4e57e861a9730666d00b61f8e27a9ef2b86",
+    "Vugg-Nile-borders.csv": "60e2e4ab479f70adf74f6e45ca34bb9e15cada5891b9d54cac5f54ff4318f625",
+    "Vugg-Nile-cells.csv": "baba072693e3942326bda2702ecac7c22adfa5255f27fbbe0d3e8c9d6ebafa88",
+    "Vugg-Nile-countries.csv": "99eb6ba6c103274431a7b4a91f5126120ffcd4cda5f62f97d8aa6e6b5257d1b5",
+    "Vugg-Nile-district.csv": "09611581d605d65eb9b07b4422a0409727f1cf5aa572a77061b867823d460e9f",
+    "Vugg-Nile-fluids.csv": "83a10402c2b21a9210895ed3721dbc972256e80a07f339ccbf1bec494cb9bbf8",
+    "Vugg-Nile-grid.csv": "a0225c64023a2ef4be108d785c34c4d06e4901f01fd2b70c90fc3643d716bb92",
+    "Vugg-Nile-groups.csv": "0f69c2221afcbdff68749f4f5c60f1758c0ed18c222511e64384f81880855313",
+    "Vugg-Nile-growth.csv": "1888aab5785bc84210bb5ae30be38c7bec96ed437021f440afc117ae3da7c0ab",
+    "Vugg-Nile-historic.csv": "63c0cc056034e40d00c8f6f3ca64d86a73419e5b0671fe4085712096d7b4969a",
+    "Vugg-Nile-legend.csv": "f1349f99f32aaebefc7a60b3a3d5d42f3b102de9c2371fbb817c2f6e686d86c0",
+    "Vugg-Nile-marks.csv": "1d8e761a4bedae253a5d61dc56666daefe7c62c2aa7f8d8824a78d822e4fede5",
+    "Vugg-Nile-names.csv": "c1663eb6e40edeae147fcf30d1780883717f3bc11567532444c42af877bb4268",
+    "Vugg-Nile-near.csv": "6be31b959e9ca7a1889915ff450316a4011f4b9f1f74ab0b7d2cdeda26c5b6bc",
+    "Vugg-Nile-pages.csv": "6f379b5b1ce3d32b146a8866f6a1c84b5d57f619a206d5ce1ccdc5dd06211ef0",
+    "Vugg-Nile-places.csv": "be0de2b87ece558e3b4ff73b09755efd4d82116bdf8277bee260cbdf23c06200",
+    "Vugg-Nile-populations.csv": "d7333ae3de82c15089c86e7b963cd4cf2907fe581745ae5fb239cf5573e191ba",
+    "Vugg-Nile-samples.csv": "ea9d4171d8468ae58d055769ab28d3f8502e53b64981a76bd5cded26d176996e",
+    "Vugg-Nile-sources.csv": "7a99a4d5e70b4a2771ad8a0a17766eaed19b9ea8de8bdf3056ea3c3ebcd53bb6",
+    "Vugg-Nile-stations.csv": "62bbefe4cc8109b9d9f2650208dd7bf7fd27e1d9deb4828c598dc4cb6257ed02",
+    "Vugg-Nile-summary.csv": "3377fea585b5cb3f25e4b53942906c792da413be3eb7fd25fa424891113a188e",
+    "Vugg-Nile-types.csv": "bcd9d7605aff5523b64d84bf68d387e15c5034d4d1f37defc87d79a3231ba95d",
+    "Vugg-Nile.json": "11d624a79ecec9c42b167d4c3f4136d46f3f5847674f26cf13b7018caa68bb55"
   }
 }

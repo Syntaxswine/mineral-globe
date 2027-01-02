@@ -1,0 +1,161 @@
+key,group,page,table,property,unit,minimum,maximum,mode,average,n
+V2C1-TmCO2,V2C1,12,1,TmCO2,°C,−59.3,−56.6,−56.7,−57.0,21
+V2C2-TmCO2,V2C2,12,1,TmCO2,°C,−,−,−56.6,−,1
+V2C3-TmCO2,V2C3,12,1,TmCO2,°C,−57.7,−56.6,−56.6,−57.0,24
+V2C4-TmCO2,V2C4,12,1,TmCO2,°C,−,−,−57.6,−,1
+V2C5-TmCO2,V2C5,12,1,TmCO2,°C,−58.1,−56.6,−57.1,−57.1,13
+V2C6-TmCO2,V2C6,12,1,TmCO2,°C,−57.6,−56.6,−56.6,−56.9,14
+V2C7-TmCO2,V2C7,12,1,TmCO2,°C,−59.1,−56.8,−57,−57.7,23
+V2C8-TmCO2,V2C8,12,1,TmCO2,°C,−57.5,−56.9,−,−57.2,5
+V2C9-TmCO2,V2C9,12,1,TmCO2,°C,−58.9,−56.7,−57.3,−57.3,21
+V2C10-TmCO2,V2C10,12,1,TmCO2,°C,−57.2,−57.1,−,−,2
+V2C11-TmCO2,V2C11,12,1,TmCO2,°C,−58.6,−56.7,−57.3,−57.2,12
+V2C12-TmCO2,V2C12,12,1,TmCO2,°C,−,−,−57.4,−,1
+V2C13-TmCO2,V2C13,12,1,TmCO2,°C,−59.3,−56.6,−56.7,−57.2,114
+V2C14-TmCO2,V2C14,12,1,TmCO2,°C,−57.6,−56.6,−56.6,−57.0,24
+V2C15-TmCO2,V2C15,12,1,TmCO2,°C,−59.3,−56.6,−56.6,−57.2,138
+V2C1-Tfm,V2C1,12,1,Tfm,°C,−24.5,−21.4,−22.9,−23.0,88
+V2C2-Tfm,V2C2,12,1,Tfm,°C,−,−,−23.2,−,1
+V2C3-Tfm,V2C3,12,1,Tfm,°C,−23.6,−20.8,−22.6,−22.4,77
+V2C4-Tfm,V2C4,12,1,Tfm,°C,−21.0,−20.8,−,−,2
+V2C5-Tfm,V2C5,12,1,Tfm,°C,−24.4,−20.1,−23.3,−23.0,36
+V2C6-Tfm,V2C6,12,1,Tfm,°C,−24.1,−20.1,−23.3,−22.4,25
+V2C7-Tfm,V2C7,12,1,Tfm,°C,−24.6,−20.8,−23.2,−22.6,52
+V2C8-Tfm,V2C8,12,1,Tfm,°C,−22.9,−21.3,−,−22.2,5
+V2C9-Tfm,V2C9,12,1,Tfm,°C,−24.1,−21.2,−22.6,−22.4,47
+V2C10-Tfm,V2C10,12,1,Tfm,°C,−22.2,−21.8,−,−,2
+V2C11-Tfm,V2C11,12,1,Tfm,°C,−23.4,−21.4,−22.0,−22.3,36
+V2C12-Tfm,V2C12,12,1,Tfm,°C,−,−,−23.3,−,1
+V2C13-Tfm,V2C13,12,1,Tfm,°C,−24.6,−20.1,−22.9,−22.7,336
+V2C14-Tfm,V2C14,12,1,Tfm,°C,−24.1,−20.1,−23.3,−22.3,36
+V2C15-Tfm,V2C15,12,1,Tfm,°C,−24.6,−20.1,−22.9,−22.6,372
+V2C1-Tmice,V2C1,12,1,Tmice,°C,−8.7,−5.4,−7.0,−7.3,64
+V2C2-Tmice,V2C2,12,1,Tmice,°C,−,−,−8.0,−,1
+V2C3-Tmice,V2C3,12,1,Tmice,°C,−7.9,−5.7,−6.6,−6.6,75
+V2C4-Tmice,V2C4,12,1,Tmice,°C,−6.8,−6.2,−,−,2
+V2C5-Tmice,V2C5,12,1,Tmice,°C,−8.6,−5.5,−6.1,−6.8,31
+V2C6-Tmice,V2C6,12,1,Tmice,°C,−7.2,−6.1,−6.1,−6.6,18
+V2C7-Tmice,V2C7,12,1,Tmice,°C,−9.4,−6.3,−7.6,−7.5,37
+V2C8-Tmice,V2C8,12,1,Tmice,°C,−8.6,−6.9,−,−7.6,5
+V2C9-Tmice,V2C9,12,1,Tmice,°C,−10.3,−5.4,−7.2,−7.2,51
+V2C10-Tmice,V2C10,12,1,Tmice,°C,−7.6,−6.3,−,−,2
+V2C11-Tmice,V2C11,12,1,Tmice,°C,−9.4,−5.2,−6.9,−7.2,37
+V2C12-Tmice,V2C12,12,1,Tmice,°C,−,−,−7.7,−,1
+V2C13-Tmice,V2C13,12,1,Tmice,°C,−10.3,−5.2,−7.0,−7.1,296
+V2C14-Tmice,V2C14,12,1,Tmice,°C,−8.6,−6.1,−6.1,−6.9,28
+V2C15-Tmice,V2C15,12,1,Tmice,°C,−10.3,−5.2,−6.1,−7.0,324
+V2C1-Tmclath,V2C1,12,1,Tmclath,°C,6.9,7.9,7.9,7.4,16
+V2C2-Tmclath,V2C2,12,1,Tmclath,°C,−,−,6.9,−,1
+V2C3-Tmclath,V2C3,12,1,Tmclath,°C,6.5,8.9,7.4,7.7,28
+V2C4-Tmclath,V2C4,12,1,Tmclath,°C,7.1,7.3,−,−,2
+V2C5-Tmclath,V2C5,12,1,Tmclath,°C,6.9,8.9,6.9,7.5,13
+V2C6-Tmclath,V2C6,12,1,Tmclath,°C,6.4,8.4,6.9,7.1,17
+V2C7-Tmclath,V2C7,12,1,Tmclath,°C,5.5,9.8,6.8,7.3,27
+V2C8-Tmclath,V2C8,12,1,Tmclath,°C,6.2,7.1,−,6.6,6
+V2C9-Tmclath,V2C9,12,1,Tmclath,°C,5.8,8.5,6.4,7,24
+V2C10-Tmclath,V2C10,12,1,Tmclath,°C,7.5,7.9,−,−,2
+V2C11-Tmclath,V2C11,12,1,Tmclath,°C,5.4,9.6,7.6,7.3,27
+V2C12-Tmclath,V2C12,12,1,Tmclath,°C,−,−,6.4,−,1
+V2C13-Tmclath,V2C13,12,1,Tmclath,°C,5.4,9.8,6.9,7.3,136
+V2C14-Tmclath,V2C14,12,1,Tmclath,°C,6.2,8.4,6.9,7.0,28
+V2C15-Tmclath,V2C15,12,1,Tmclath,°C,5.4,9.8,6.9,7.3,164
+V2C1-ThCO2,V2C1,12,1,ThCO2,°C,−,−,−,−,−
+V2C2-ThCO2,V2C2,12,1,ThCO2,°C,−,−,30.8,−,1
+V2C3-ThCO2,V2C3,12,1,ThCO2,°C,−,−,−,−,−
+V2C4-ThCO2,V2C4,12,1,ThCO2,°C,−,−,31.2,−,2
+V2C5-ThCO2,V2C5,12,1,ThCO2,°C,−,−,−,−,−
+V2C6-ThCO2,V2C6,12,1,ThCO2,°C,27.5,30.9,30.9,29.7,14
+V2C7-ThCO2,V2C7,12,1,ThCO2,°C,−,−,−,−,−
+V2C8-ThCO2,V2C8,12,1,ThCO2,°C,25.5,27.5,25.5,26.1,4
+V2C9-ThCO2,V2C9,12,1,ThCO2,°C,−,−,−,−,−
+V2C10-ThCO2,V2C10,12,1,ThCO2,°C,−,−,24.6,−,1
+V2C11-ThCO2,V2C11,12,1,ThCO2,°C,−,−,−,−,−
+V2C12-ThCO2,V2C12,12,1,ThCO2,°C,−,−,28.2,−,1
+V2C13-ThCO2,V2C13,12,1,ThCO2,°C,−,−,−,−,−
+V2C14-ThCO2,V2C14,12,1,ThCO2,°C,24.6,31.2,30.9,29.0,23
+V2C15-ThCO2,V2C15,12,1,ThCO2,°C,24.6,31.2,30.9,29.0,23
+V2C1-Thtot,V2C1,12,1,Thtot,°C,208,250,240,227,17
+V2C2-Thtot,V2C2,12,1,Thtot,°C,−,−,−,−,−
+V2C3-Thtot,V2C3,12,1,Thtot,°C,207,250,240,226,15
+V2C4-Thtot,V2C4,12,1,Thtot,°C,240,245,−,−,2
+V2C5-Thtot,V2C5,12,1,Thtot,°C,215,245,230,232,8
+V2C6-Thtot,V2C6,12,1,Thtot,°C,−,−,−,−,−
+V2C7-Thtot,V2C7,12,1,Thtot,°C,−,−,−,−,−
+V2C8-Thtot,V2C8,12,1,Thtot,°C,−,−,−,−,−
+V2C9-Thtot,V2C9,12,1,Thtot,°C,−,−,−,−,−
+V2C10-Thtot,V2C10,12,1,Thtot,°C,−,−,−,−,−
+V2C11-Thtot,V2C11,12,1,Thtot,°C,−,−,−,−,−
+V2C12-Thtot,V2C12,12,1,Thtot,°C,−,−,−,−,−
+V2C13-Thtot,V2C13,12,1,Thtot,°C,207,250,240,228,40
+V2C14-Thtot,V2C14,12,1,Thtot,°C,240,245,−,−,2
+V2C15-Thtot,V2C15,12,1,Thtot,°C,207,250,240,229,42
+V3C1-TmCO2,V3C1,12,1,TmCO2,°C,−,−,−,−,−
+V3C2-TmCO2,V3C2,12,1,TmCO2,°C,−,−,−,−,−
+V3C3-TmCO2,V3C3,12,1,TmCO2,°C,−,−,−,−,−
+V3C4-TmCO2,V3C4,12,1,TmCO2,°C,−,−,−,−,−
+V3C5-TmCO2,V3C5,12,1,TmCO2,°C,−,−,−,−,−
+V3C1-Tfm,V3C1,12,1,Tfm,°C,−24.4,−20.1,−23.3,−22.9,78
+V3C2-Tfm,V3C2,12,1,Tfm,°C,−23.7,−21.2,−22.0,−22.2,41
+V3C3-Tfm,V3C3,12,1,Tfm,°C,−24.2,−21.5,−21.9,−22.5,76
+V3C4-Tfm,V3C4,12,1,Tfm,°C,−23.5,−21.8,−22.5,−22.5,19
+V3C5-Tfm,V3C5,12,1,Tfm,°C,−24.4,−20.1,−23.3,−22.6,214
+V3C1-Tmice,V3C1,12,1,Tmice,°C,−7.6,−2.1,−3.1,−5.5,84
+V3C2-Tmice,V3C2,12,1,Tmice,°C,−8.1,−2.0,−5.3,−4.8,41
+V3C3-Tmice,V3C3,12,1,Tmice,°C,−8.5,−2.0,−6.6,−6.1,72
+V3C4-Tmice,V3C4,12,1,Tmice,°C,−8.5,−3.1,−5.2,−5.4,27
+V3C5-Tmice,V3C5,12,1,Tmice,°C,−8.5,−2.0,−3.1,−5.5,224
+V3C1-Tmclath,V3C1,12,1,Tmclath,°C,6.9,10.0,−,8.9,4
+V3C2-Tmclath,V3C2,12,1,Tmclath,°C,4.4,9.0,6.1,6.8,35
+V3C3-Tmclath,V3C3,12,1,Tmclath,°C,2.3,8.4,5.5,5.8,67
+V3C4-Tmclath,V3C4,12,1,Tmclath,°C,5.1,8.2,6.9,6.5,21
+V3C5-Tmclath,V3C5,12,1,Tmclath,°C,2.3,10.0,6.9,6.3,127
+V3C1-ThCO2,V3C1,13,1,ThCO2,°C,−,−,−,−,−
+V3C2-ThCO2,V3C2,13,1,ThCO2,°C,−,−,−,−,−
+V3C3-ThCO2,V3C3,13,1,ThCO2,°C,−,−,−,−,−
+V3C4-ThCO2,V3C4,13,1,ThCO2,°C,−,−,−,−,−
+V3C5-ThCO2,V3C5,13,1,ThCO2,°C,−,−,−,−,−
+V3C1-Thtot,V3C1,13,1,Thtot,°C,210,250,230,227,9
+V3C2-Thtot,V3C2,13,1,Thtot,°C,−,−,−,−,−
+V3C3-Thtot,V3C3,13,1,Thtot,°C,−,−,−,−,−
+V3C4-Thtot,V3C4,13,1,Thtot,°C,−,−,−,−,−
+V3C5-Thtot,V3C5,13,1,Thtot,°C,210,250,230,227,9
+V2C1-Salinity,V2C1,15,2,Salinity,wt% NaCl eq.,4.1,4.8,,4.5,22
+V2C2-Salinity,V2C2,15,2,Salinity,wt% NaCl eq.,−,−,,−,−
+V2C3-Salinity,V2C3,15,2,Salinity,wt% NaCl eq.,3.1,5.2,,4.3,34
+V2C4-Salinity,V2C4,15,2,Salinity,wt% NaCl eq.,−,−,,4.4,1
+V2C5-Salinity,V2C5,15,2,Salinity,wt% NaCl eq.,3.3,7,,4.9,24
+V2C6-Salinity,V2C6,15,2,Salinity,wt% NaCl eq.,3.3,7.0,,5.2,12
+V2C7-Salinity,V2C7,15,2,Salinity,wt% NaCl eq.,4.4,4.8,,4.6,12
+V2C8-Salinity,V2C8,15,2,Salinity,wt% NaCl eq.,−,−,,−,−
+V2C9-Salinity,V2C9,15,2,Salinity,wt% NaCl eq.,4.2,4.7,,4.5,15
+V2C10-Salinity,V2C10,15,2,Salinity,wt% NaCl eq.,−,−,,−,−
+V2C11-Salinity,V2C11,15,2,Salinity,wt% NaCl eq.,4.2,4.7,,4.5,26
+V2C12-Salinity,V2C12,15,2,Salinity,wt% NaCl eq.,−,−,,−,−
+V2C13-Salinity,V2C13,15,2,Salinity,wt% NaCl eq.,3.1,5.2,,4.5,127
+V2C14-Salinity,V2C14,15,2,Salinity,wt% NaCl eq.,3.3,7.0,,5.1,13
+V2C15-Salinity,V2C15,15,2,Salinity,wt% NaCl eq.,3.1,7.0,,4.5,140
+V2C1-BulkDensity,V2C1,15,2,Bulk Density,g/cm³,0.74,0.93,,0.84,22
+V2C2-BulkDensity,V2C2,15,2,Bulk Density,g/cm³,−,−,,−,−
+V2C3-BulkDensity,V2C3,15,2,Bulk Density,g/cm³,0.76,0.94,,0.84,34
+V2C4-BulkDensity,V2C4,15,2,Bulk Density,g/cm³,−,−,,0.76,1
+V2C5-BulkDensity,V2C5,15,2,Bulk Density,g/cm³,0.75,0.91,,0.84,24
+V2C6-BulkDensity,V2C6,15,2,Bulk Density,g/cm³,0.76,0.91,,0.87,12
+V2C7-BulkDensity,V2C7,15,2,Bulk Density,g/cm³,0.75,0.88,,0.80,12
+V2C8-BulkDensity,V2C8,15,2,Bulk Density,g/cm³,−,−,,−,−
+V2C9-BulkDensity,V2C9,15,2,Bulk Density,g/cm³,0.76,0.91,,0.82,15
+V2C10-BulkDensity,V2C10,15,2,Bulk Density,g/cm³,−,−,,−,−
+V2C11-BulkDensity,V2C11,15,2,Bulk Density,g/cm³,0.76,0.88,,0.81,26
+V2C12-BulkDensity,V2C12,15,2,Bulk Density,g/cm³,−,−,,−,−
+V2C13-BulkDensity,V2C13,15,2,Bulk Density,g/cm³,0.74,0.94,,0.83,127
+V2C14-BulkDensity,V2C14,15,2,Bulk Density,g/cm³,0.76,0.91,,0.86,13
+V2C15-BulkDensity,V2C15,15,2,Bulk Density,g/cm³,0.74,0.94,,0.83,140
+V3C1-Salinity,V3C1,15,2,Salinity,wt% NaCl eq.,3.5,4.4,,4.0,4
+V3C2-Salinity,V3C2,15,2,Salinity,wt% NaCl eq.,4.2,4.9,,4.6,21
+V3C3-Salinity,V3C3,15,2,Salinity,wt% NaCl eq.,4.3,5.1,,4.7,42
+V3C4-Salinity,V3C4,15,2,Salinity,wt% NaCl eq.,4.4,4.9,,4.7,16
+V3C5-Salinity,V3C5,15,2,Salinity,wt% NaCl eq.,3.5,5.1,,4.7,83
+V3C1-BulkDensity,V3C1,15,2,Bulk Density,g/cm³,0.85,0.90,,0.87,4
+V3C2-BulkDensity,V3C2,15,2,Bulk Density,g/cm³,0.74,0.93,,0.81,21
+V3C3-BulkDensity,V3C3,15,2,Bulk Density,g/cm³,0.77,0.93,,0.84,42
+V3C4-BulkDensity,V3C4,15,2,Bulk Density,g/cm³,0.74,0.93,,0.84,16
+V3C5-BulkDensity,V3C5,15,2,Bulk Density,g/cm³,0.74,0.93,,0.83,83

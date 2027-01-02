@@ -1,5 +1,11 @@
 # Vugg mineral and fluid evidence
 
+## Worldwide name coverage and Imonga
+
+[The country audit](Vugg-Nile.md) checks 250 GeoNames archives and keeps 287 of 49,285 references out of the new layer. The 48,998 mapped names are distinct from the baseline inventory. [Country gaps](Vugg-Nile-countries.csv) count nearby records separately. Uganda’s 442 map symbols and Kapoeta’s 58 field rows are separate from both.
+
+[Imonga](Vugg-Nile-fluids.csv) supplies 39 V2 quartz analyses in ppm and 29 V3 calcite analyses in ratios to sodium. [The 894 analyte positions](Vugg-Nile-cells.csv) preserve thresholds and missing values. Eleven core codes conflict between columns. The [growth evidence](Vugg-Nile-growth.csv) preserves both local orders between andalusite and V2 veins. The 16 [older inclusion summaries](Vugg-Nile-historic.csv) retain published host and locality pooling.
+
 ## Historical deposit locations and Ianapera gas chemistry
 
 [Four USGS inventories](Vugg-Vohy.md) supply 3,834 references. Of these, 3,701 pass the map checks and 133 remain in the register. Of 943 possible links between two editions, 38 are more than 1 km apart. These tables remain separate from the core mine count. The [Mozambique census](Vugg-Vohy-census.csv) preserves provincial totals and two conflicting national figures.

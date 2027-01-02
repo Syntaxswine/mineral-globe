@@ -1,0 +1,17 @@
+key,table,page,locality,host,method,wt_NaCl_eq,n_salinity,Th_C,n_th,phases
+Sn1a-c,2,4,"Rutongo, Rwanda",Quartz,Ice melting,13.1,57,305,83,Liquid CO₂ and 30–80% water
+Sn1d-e,2,4,"Rutongo, Rwanda",Quartz,Ice melting,13.0,38,301,142,"Gaseous CO₂, graphite and 70–80% water"
+Sn2,2,4,"Rutongo, Rwanda",Quartz and cassiterite · unsplit,Ice melting,17.4,8,240,57,"Aqueous, CaCl₂ flagged"
+Sn3,2,4,"Rutongo, Rwanda",Quartz and cassiterite · unsplit,No salinity given,,,130–250,,Aqueous
+W1a,3,6,"Nyakabingo, Rwanda",Quartz,Ice melting,8.3,42,311,43,Liquid CO₂ and 10–50% water
+W1b,3,6,"Nyakabingo, Rwanda",Quartz,Ice melting,7.4,28,331,22,Gaseous CO₂ and 20–50% water
+W1c,3,6,"Nyakabingo, Rwanda",Quartz,Ice melting,9.9,31,301,12,Liquid CO₂ and 60–80% water
+W1d,3,6,"Nyakabingo, Rwanda",Quartz,Ice melting,8.5,39,304,122,Gaseous CO₂ and 60–80% water
+W1e,3,6,"Nyakabingo, Rwanda",Quartz,Ice melting,8.0,73,261,158,"Gaseous CO₂, 75–85% water, graphite and CaCl₂"
+W2,3,6,"Nyakabingo, Rwanda",Quartz,Ice melting,17.5,67,176,64,"Aqueous, CaCl₂ flagged"
+W3,3,6,"Nyakabingo, Rwanda",Quartz,Ice melting,4.5–0,,70–210,,Aqueous
+Au1a,4,7,Rwanda and Burundi · pooled gold lodes,Quartz,Ice melting,8.0,62,331,10,Liquid CO₂ and 10–40% water
+Au1b,4,7,Rwanda and Burundi · pooled gold lodes,Quartz,Clathrate dissociation,8.3,76,315,37,Liquid CO₂ and 40–60% water
+Au2,4,7,Rwanda and Burundi · pooled gold lodes,Quartz,Ice melting,34,171,278,113,"Liquid or gaseous CO₂, 75–95% water, halite"
+Au3,4,7,Rwanda and Burundi · pooled gold lodes,Quartz,Ice melting,7.3,26,215,49,Aqueous
+Au4,4,7,Rwanda and Burundi · pooled gold lodes,Quartz,No salinity given,,,128–180,36,Aqueous

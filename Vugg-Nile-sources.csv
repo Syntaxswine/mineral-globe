@@ -1,0 +1,13 @@
+key,url,bytes,sha256
+uga0.pdf,https://www.ugeiti.org/wp-content/uploads/2021/10/A0_Mineral-Occurrence-Map-1.pdf,2604508,b1ed6364f87ed17e6f0ee92d79db68434fa8690d30dcb12a1b881755d3c59fdb
+kapfull.pdf,https://wiredspace.wits.ac.za/server/api/core/bitstreams/38a64f7a-6126-4048-a868-bb7695a85b3f/content,10349728,4fef8c5953639f3484a7f8b96634aba87a24d92ed5637cfbd92257a50cb51fbd
+ugent.pdf,https://backoffice.biblio.ugent.be/download/01JJVXF301JJP3PN55Q6PTWGQ7/01JRCRATME8BY890D59AN31242,32491844,786a9482ccefb9d069f08474d238d4e0fa329812f2dcf3aad8634e478e9d0644
+kasi.pdf,https://fmm.ru/images/6/60/Kasatkin_1_2020-2_rus.pdf,738068,92759f3cc317276cfa77a2401206eac7b108fa2c26d6e7ed1a47f5490f03baf8
+ug2022.pdf,https://dgsm.go.ug/wp-content/uploads/2024/09/DGSM-Annual-report-21_22.pdf,22825101,d7eab0a21fd9c7424cad480e588ebaa5bbf6646d977b60c44f63336eee55ecf1
+pohl.pdf,https://www.geokniga.org/bookfiles/geokniga-pohl1991centralafrica.pdf,1002682,03368d21d9235bd4a7760830c731278a03be835816275ca7f2fd222524cf805b
+imc1.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0169136825000216-mmc1.xlsx,14370,9571021a21f3ad915d860a29821f653bcf42f1acfac54f0569ddaf3967e52e54
+imc2.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0169136825000216-mmc2.xlsx,15867,5eac8adbd46abe396b950a1e39c92c0c1d90f324976be12415f001936a3c3ba1
+imc3.xlsx,https://ars.els-cdn.com/content/image/1-s2.0-S0169136825000216-mmc3.xlsx,17791,ad05fd2c86216827f8eb3890a9cc80b2ce5b471a20e0ca20cd4832719420895f
+geoinfo.txt,https://download.geonames.org/export/dump/readme.txt,8843,b1957379b6c1242c700c98ac9a8aa0a09f56c3c0a50ee72175527005f48ef2c5
+geocodes.txt,https://download.geonames.org/export/dump/featureCodes_en.txt,58642,d44f129c1cffdeabf759c99fe7ea5b84f615c7f3e7366fb76ccf990f408f6af7
+geodir.html,https://download.geonames.org/export/dump/,43616,267667a582d1247d0e591f493dc1f2993e06e5da139182bc71b68d03ccc16209

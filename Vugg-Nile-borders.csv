@@ -1,0 +1,151 @@
+id,name,source_country,source_code,longitude,latitude,point_code,reason,units
+N11342851,Karmir K’aran,Armenia,AM,44.21112,41.2265,GE,different label,GE / GEG / Georgia
+N8236416,Cornwall Mine,Australia,AU,137.60844,-33.4532,,no interior match,
+N8236435,Yattagolinga Mine,Australia,AU,135.0,-36.0,,no interior match,
+N8236902,Lipson Cove Mines,Australia,AU,136.25966,-34.26541,,no interior match,
+N12544715,Barra de Camaratuba,Brazil,BR,-34.96444,-6.60466,,no interior match,
+N12959698,Rio Maú,Brazil,BR,-60.0154,4.86191,GY,different label,GY / GUY / Guyana
+N12987003,Contorno da Ilha de Maré,Brazil,BR,-38.53928,-12.76364,,no interior match,
+N12987015,Baía de Todos os Santos XXVI,Brazil,BR,-38.64739,-12.77635,,no interior match,
+N12987132,Baía de Todos os Santos XXV,Brazil,BR,-38.6379,-12.8101,,no interior match,
+N12987349,Baía de Todos os Santos XXIV,Brazil,BR,-38.62415,-12.76944,,no interior match,
+N13036704,Fazenda Novo São João,Brazil,BR,-56.16154,-30.66643,UY,different label,UY / URY / Uruguay
+N13067441,Leito do Rio Paraná,Brazil,BR,-54.27666,-24.04446,PY,different label,PY / PRY / Paraguay
+N13110926,Ilha Pequena,Brazil,BR,-37.20421,-11.0598,,no interior match,
+N11694853,Newcastle Mine,Canada,CA,-123.94537,49.19567,,no interior match,
+N11694856,Fitzwilliam Mine,Canada,CA,-123.94461,49.19404,,no interior match,
+N11745452,Brechin Mine,Canada,CA,-123.94722,49.19306,,no interior match,
+N11749620,Protection Island Mine,Canada,CA,-123.91728,49.17236,,no interior match,
+N11809509,No.1 Mine,Canada,CA,-123.92639,49.16139,,no interior match,
+N11073871,Steinerchrüüz,Switzerland,CH,8.79182,47.7245,DE,different label,DE / DEU / Germany
+N3869234,Tres Amigos,Chile,CL,-69.4,-29.81667,AR,different label,AR / ARG / Argentina
+N3873109,Río Seco,Chile,CL,-70.16667,-21.03333,,no interior match,
+N3874657,Puquintica,Chile,CL,-69.0,-18.75,BO,different label,BO / BOL / Bolivia
+N3874861,Pulpica Bajo,Chile,CL,-70.81667,-23.85,,no interior match,
+N3891568,El Colorado,Chile,CL,-68.18757,-21.53844,BO,different label,BO / BOL / Bolivia
+N3891603,El Cobre,Chile,CL,-70.53333,-24.23333,,no interior match,
+N3895961,Mina Centinela,Chile,CL,-69.93333,-30.0,AR,different label,AR / ARG / Argentina
+N6324647,Pascua Lama,Chile,CL,-70.02806,-29.32053,AR,different label,AR / ARG / Argentina
+N11142522,Azufrera Ocaña,Chile,CL,-68.44482,-20.63558,BO,different label,BO / BOL / Bolivia
+N11176226,El Apagado,Chile,CL,-67.86549,-22.61402,BO,different label,BO / BOL / Bolivia
+N11176774,Cabana,Chile,CL,-67.96989,-22.06296,BO,different label,BO / BOL / Bolivia
+N11177214,Azufrera Dos Naciones,Chile,CL,-68.54023,-24.82917,AR,different label,AR / ARG / Argentina
+N11177273,Azufrera Esperanto,Chile,CL,-68.50366,-24.61663,AR,different label,AR / ARG / Argentina
+N3558659,Francisco Hierro-Cobre,Cuba,CU,-83.03333,22.45,,no interior match,
+N16088,Havara Pit,Cyprus,CY,33.64583,35.12917,,unlisted unit,-99 / CYN / Northern Cyprus
+N146072,Metalleío Skouriótissas,Cyprus,CY,32.89207,35.09488,,unlisted unit,-99 / CNM / Cyprus No Mans Area
+N146322,Mavrovouni Mine,Cyprus,CY,32.84583,35.10417,,unlisted unit,-99 / CYN / Northern Cyprus
+N2492106,Mine de Fer de Khanguet el Mouhad,Algeria,DZ,8.30853,35.39394,TN,different label,TN / TUN / Tunisia
+N7645854,JP Terrestrial Phosphatic Rock Mining 1930s,"Micronesia, Federated States of",FM,145.3846,9.228,,no interior match,
+N7647655,former Cooper Mining,"Micronesia, Federated States of",FM,138.15485,9.5918,,no interior match,
+N7667585,APSCO Quarry,"Micronesia, Federated States of",FM,158.18068,6.98,,no interior match,
+N7667586,Coral Gravel Dredging Basin,"Micronesia, Federated States of",FM,158.19667,6.98031,,no interior match,
+N7667687,Mesenpal Coral Dredging Basin,"Micronesia, Federated States of",FM,158.2584,6.97167,,no interior match,
+N7667688,Seinwar Coral Dredging Basins,"Micronesia, Federated States of",FM,158.15165,6.84147,,no interior match,
+N7667695,Dekehtik Coral Dredging Basins,"Micronesia, Federated States of",FM,158.2063,6.97332,,no interior match,
+N7668878,Coral Dredging Basins,"Micronesia, Federated States of",FM,151.85493,7.46562,,no interior match,
+N7669198,Coral Dredging Basin,"Micronesia, Federated States of",FM,151.8404,7.4291,,no interior match,
+N12402449,Forbes’ Quarry,Gibraltar,GI,-5.34615,36.1469,ES,different label,ES / ESP / Spain
+N7869909,Hawaiian Limestone Quarries,Guam,GU,144.83283,13.45836,,no interior match,
+N7870751,USN Orote Quarry,Guam,GU,144.64063,13.43909,,no interior match,
+N7521523,Guano Digging Area,Kiribati,KI,-151.82101,-11.42484,,no interior match,
+N7521571,Guano Digging Area,Kiribati,KI,-150.2225,-9.98787,,no interior match,
+N7521739,Guano Digging Areas,Kiribati,KI,-155.88398,-5.63427,,no interior match,
+N7521746,Guano Digging Area,Kiribati,KI,-154.91843,-4.04398,,no interior match,
+N7576075,Guano Digging Area,Kiribati,KI,-171.24061,-4.44427,,no interior match,
+N7576086,Guano Digging Area,Kiribati,KI,-174.12199,-3.59523,,no interior match,
+N7576111,Guano Digging Area,Kiribati,KI,-170.715,-3.7192,,no interior match,
+N7576116,Guano Digging Area,Kiribati,KI,-171.08528,-3.11241,,no interior match,
+N13679177,Sam Wŏl O Il Ch'ŏngnyŏn-gwangsan,"Korea, North",KP,126.80368,41.73666,CN,different label,CN / CHN / China
+N13689066,P'ungch'ŏn Kwangsan,"Korea, North",KP,125.97388,37.89479,,no interior match,
+N11114227,Seikgwangsan,"Korea, South",KR,128.72633,35.10048,,no interior match,
+N13139548,Viesturu Karjers,Latvia,LV,26.03806,57.81278,EE,different label,EE / EST / Estonia
+N13143563,Omuļu 1. Karjers,Latvia,LV,25.76056,57.90556,EE,different label,EE / EST / Estonia
+N13144430,Omuļu 2. Karjers,Latvia,LV,25.75833,57.90833,EE,different label,EE / EST / Estonia
+N7779055,JP Topsoil Phosphate Mining pre-WW2,Northern Mariana Islands,MP,145.55606,14.8528,,no interior match,
+N7799987,Hawaiian Rock Quarry,Northern Mariana Islands,MP,145.7496,15.11536,,no interior match,
+N2563366,Ta’ Rieb Quarry,Malta,MT,14.20833,36.06972,,no interior match,
+N2563367,Tal-Perwilin Quarry,Malta,MT,14.20833,36.06972,,no interior match,
+N2563415,Ta’ Frenza Quarry,Malta,MT,14.22583,36.07611,,no interior match,
+N2141266,Mine Franco,New Caledonia,NC,164.88333,-21.25,,no interior match,
+N2753185,Mijn Julia,Netherlands,NL,6.06667,50.9,DE,different label,DE / DEU / Germany
+N2756747,Domaniale Mijn,Netherlands,NL,6.0659,50.85915,DE,different label,DE / DEU / Germany
+N12080624,Høgås,Norway,NO,10.39657,59.19111,,no interior match,
+N6212564,Strongman Mine,New Zealand,NZ,171.27013,-42.34828,,no interior match,
+N6215227,Mitchell Gully Gold Mine,New Zealand,NZ,171.46014,-41.88827,,no interior match,
+N6215363,Brighton Coal Mine,New Zealand,NZ,171.36014,-42.04827,,no interior match,
+N6235133,Monowai Mine,New Zealand,NZ,175.5402,-37.0082,,no interior match,
+N6235134,Zeehan Mine,New Zealand,NZ,175.5402,-37.0082,,no interior match,
+N6241605,Old Dip Coal Mine,New Zealand,NZ,171.87015,-41.62827,,no interior match,
+N6241631,Mine Creek Coal Mine,New Zealand,NZ,171.86015,-41.62827,,no interior match,
+N7521343,Goldmine Experience,New Zealand,NZ,175.53618,-37.12855,,no interior match,
+N11764943,Sayḩ Siqaţţah,Oman,OM,56.23466,25.612,AE,different label,AE / ARE / United Arab Emirates
+N11780726,Al Qatīlīyah,Oman,OM,56.33269,25.29874,AE,different label,AE / ARE / United Arab Emirates
+N7388681,Dicoayan Mine,Philippines,PH,119.94841,12.02488,,no interior match,
+N7389738,Marcilla Mines,Philippines,PH,120.3171,12.0222,,no interior match,
+N1559863,JP Bauxite Mine,Palau,PW,134.51267,7.52281,,no interior match,
+N7670691,JP Terrestrial Phosphatic Rock Mining WW2,Palau,PW,131.1244,3.009,,no interior match,
+N7670748,Central Phosphate Mining Area pre-WW2,Palau,PW,131.12424,3.00825,,no interior match,
+N7670872,Terrestrial Phosphatic Rock Mining WW2,Palau,PW,132.2218,5.331,,no interior match,
+N7670930,Phosphate Mining Aera pre-WW2,Palau,PW,132.22338,5.32483,,no interior match,
+N7671035,DE-JP-US Rock Phosphate Mining 1909-1954,Palau,PW,134.128,6.89,,no interior match,
+N7671061,Main Phosphate Mining Area,Palau,PW,134.13184,6.91582,,no interior match,
+N7732774,Ngaraard Quarry,Palau,PW,134.64001,7.64799,,no interior match,
+N7732822,Coral Dredging Basin,Palau,PW,134.61104,7.45043,,no interior match,
+N7732952,former Coral Dredging Basins,Palau,PW,134.53746,7.3491,,no interior match,
+N8049122,Rudnik Buluktay,Russia,RU,104.3653,50.2758,MN,different label,MN / MNG / Mongolia
+N101276,Ţuwayyil al Kibrīt,Saudi Arabia,SA,35.5,27.61667,,no interior match,
+N109857,Al Buwayḑah,Saudi Arabia,SA,36.03333,26.9,,no interior match,
+N2690324,Nasa Silvergruva,Sweden,SE,15.4,66.46667,NO,different label,NO / NOW / Norway
+N6949587,Ytterby gruva,Sweden,SE,18.35322,59.42623,,no interior match,
+N7602043,Phosphate Rock Mining 1900s,Tuvalu,TV,179.47,-10.788,,no interior match,
+N7602658,USN Borrow Pit,Tuvalu,TV,179.16828,-8.43656,,no interior match,
+N6643041,Dongchang Shikuang,Taiwan,TW,121.6545,24.1759,,no interior match,
+N6643042,Zhengde Shikuang,Taiwan,TW,121.65397,24.1729,,no interior match,
+N6728808,Jindefeng Meikuang,Taiwan,TW,121.65144,25.20058,,no interior match,
+N6747114,Yangwanxing Caishichang,Taiwan,TW,121.4941,23.48846,,no interior match,
+N6976638,Karalavs’ki Kamenolomni,Ukraine,UA,36.17818,45.41969,RU,different label,RU / RUS / Russia
+N6984370,Kamenyarnya Adzhykech,Ukraine,UA,34.20742,45.21477,RU,different label,RU / RUS / Russia
+N6984470,Kamenyarnya Kazan’-Berlyts’ka,Ukraine,UA,34.24106,45.19332,RU,different label,RU / RUS / Russia
+N6986016,Kamenyarnya Kolhospni,Ukraine,UA,34.25916,45.20383,RU,different label,RU / RUS / Russia
+N6986098,Kamenyarnya Kazenka,Ukraine,UA,34.28994,45.21809,RU,different label,RU / RUS / Russia
+N7034446,Mamayskaya Kamenolomnya,Ukraine,UA,33.43529,45.26451,RU,different label,RU / RUS / Russia
+N7060962,Kamenyarnya Oliviys'ki,Ukraine,UA,36.37545,45.31759,RU,different label,RU / RUS / Russia
+N10410974,Soldatska Karstova Shakhta,Ukraine,UA,34.56166,44.86713,RU,different label,RU / RUS / Russia
+N7576000,Guano Digging Area - 1860+,United States Minor Outlying Islands,UM,-160.00064,-0.37215,,no interior match,
+N7576020,old Guano Digging Area,United States Minor Outlying Islands,UM,-176.47923,0.1975,US,different label,US / FQI / Baker Island
+N7576052,old Guano Digging Area,United States Minor Outlying Islands,UM,-176.61883,0.81253,,no interior match,
+N7576279,Guano Digging Area 1880s,United States Minor Outlying Islands,UM,-169.53,16.71,,no interior match,
+N7576397,Rock Phosphate Mining Area 1890s,United States Minor Outlying Islands,UM,-75.0095,18.40588,US,different label,US / BQI / Navassa Island
+N7576404,Phosphate Boating Installation,United States Minor Outlying Islands,UM,-75.01881,18.39608,,no interior match,
+N4347112,Allender Road Pit,United States,US,-76.39163,39.39177,,no interior match,
+N4369800,Smuck Pit,United States,US,-76.37607,39.39455,,no interior match,
+N4837675,Leetes Island Quarry (historical),United States,US,-72.71843,41.25787,,no interior match,
+N4967102,High Island Granite Quarry (historical),United States,US,-69.0606,44.01397,,no interior match,
+N4968384,John L Goss Quarry (historical),United States,US,-68.67114,44.13925,,no interior match,
+N5455032,American Mine,United States,US,-108.21198,31.75149,MX,different label,MX / MEX / Mexico
+N5456505,Barnett Mine,United States,US,-108.21393,31.75204,MX,different label,MX / MEX / Mexico
+N5465440,Doyle Mine,United States,US,-108.21282,31.75288,MX,different label,MX / MEX / Mexico
+N5553880,It Mine,United States,US,-132.46889,55.57861,,no interior match,
+N5556725,Rich Hill Mine,United States,US,-132.34444,55.52583,,no interior match,
+N5558188,Uncle Sam Mine,United States,US,-132.37361,55.5325,,no interior match,
+N5558441,Whigg Placer Mine,United States,US,-133.80111,58.00361,,no interior match,
+N5789957,Chief Joseph Mine,United States,US,-117.95999,48.9938,CA,different label,CA / CAN / Canada
+N5792668,Double Standard Mine,United States,US,-117.82776,48.99936,CA,different label,CA / CAN / Canada
+N5796143,Great Republic Mine,United States,US,-117.82999,48.9963,CA,different label,CA / CAN / Canada
+N5802631,Mats Mats Quarry,United States,US,-122.68238,47.95565,,no interior match,
+N5805431,OK Copper Mine,United States,US,-119.48229,48.99294,CA,different label,CA / CAN / Canada
+N5808051,Red Mountain Mine,United States,US,-121.63097,48.99457,CA,different label,CA / CAN / Canada
+N5810525,Simons Mine,United States,US,-117.74415,49.00047,CA,different label,CA / CAN / Canada
+N5812401,Submarine Mine,United States,US,-119.55896,48.99905,CA,different label,CA / CAN / Canada
+N5845502,Corbin Mine,United States,US,-132.64861,55.23083,,no interior match,
+N5863248,Granite Mine,United States,US,-148.20917,60.97139,,no interior match,
+N5873025,Rua Mine,United States,US,-146.64361,60.88417,,no interior match,
+N8114564,Goldwin Mine,United States,US,-136.33583,57.99333,,no interior match,
+N11524823,Indian Valley Mine (historical),United States,US,-149.52932,60.98558,,no interior match,
+N3748734,Puzzolano Quarry,Saint Vincent and the Grenadines,VC,-61.24187,13.16578,,no interior match,
+N882956,Penhalonga,Zimbabwe,ZW,32.7,-18.88333,MZ,different label,MZ / MOZ / Mozambique
+N886127,Midas,Zimbabwe,ZW,32.71667,-18.88333,MZ,different label,MZ / MOZ / Mozambique
+N894359,Champion,Zimbabwe,ZW,32.93333,-18.95,MZ,different label,MZ / MOZ / Mozambique
+U197,Columbite tantalite occurrence,Uganda,UG,30.221031,-1.267971,RW,different label,RW / RWA / Rwanda
+U280,Rare Earth Elements occurrence,Uganda,UG,34.560571,3.087466,KE,different label,KE / KEN / Kenya

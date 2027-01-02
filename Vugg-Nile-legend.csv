@@ -1,0 +1,37 @@
+key,printed,name,group,layers,first,signature,colour,count
+L1,Beryllium,Beryllium,Metallic,2,4656,ESRIDefaultMarker 2 89cd66 | ESRIDefaultMarker 15 000000,89cd66,13
+L2,Lead,Lead,Metallic,1,4659,ESRIDefaultMarker 57 000000,000000,8
+L3,Rare Earth Elements,Rare Earth Elements,Metallic,2,4661,ESRIDefaultMarker 2 732600 | ESRIDefaultMarker 9 000000,732600,19
+L4,Silver,Silver,Metallic,2,4664,ESRIDefaultMarker 4 c7d79e | ESRIDefaultMarker 11 000000,c7d79e,3
+L5,Titanium,Titanium,Metallic,2,4667,ESRIDefaultMarker 2 9c9c9c | ESRIDefaultMarker 15 000000,9c9c9c,1
+L6,Bismuth,Bismuth,Metallic,2,4670,ESRIDefaultMarker 3 ffbee8 | ESRIDefaultMarker 10 000000,ffbee8,1
+L7,Chromite,Chromite,Metallic,2,4673,ESRIDefaultMarker 3 4c0073 | ESRIDefaultMarker 10 000000,4c0073,1
+L8,Cobalt,Cobalt,Metallic,2,4676,ESRIDefaultMarker 3 bed2ff | ESRIDefaultMarker 16 000000,bed2ff,14
+L9,Columbite tantalite,Columbite tantalite,Metallic,2,4679,ESRIDefaultMarker 3 895a44 | ESRIDefaultMarker 10 000000,895a44,25
+L10,Copper,Copper,Metallic,2,4682,ESRIDefaultMarker 3 ffaa00 | ESRIDefaultMarker 10 000000,ffaa00,21
+L11,Gold,Gold,Metallic,2,4685,ESRIDefaultMarker 2 e6e600 | ESRIDefaultMarker 9 000000,e6e600,86
+L12,Iron ore,Iron ore,Metallic,2,4688,ESRIDefaultMarker 57 730000 | ESRIDefaultMarker 58 000000,730000,20
+L13,Magnesite,Magnesite,Metallic,2,4691,ESRIDefaultMarker 3 ffffff | ESRIDefaultMarker 10 000000,ffffff,1
+L14,Manganese,Manganese,Metallic,1,4694,ESRIDefaultMarker 5 c29ed7,c29ed7,3
+L15,Nickel,Nickel,Metallic,2,4696,ESRIDefaultMarker 2 66cdab | ESRIDefaultMarker 15 000000,66cdab,18
+L16,Tin,Tin,Metallic,1,4699,ESRIDefaultMarker 5 004c73,004c73,24
+L17,Wolfram,Wolfram,Metallic,1,4701,ESRIDefaultMarker 3 000000,000000,19
+L18,Zinc,Zinc,Metallic,2,4703,ESRIDefaultMarker 3 b2b2b2 | ESRIDefaultMarker 16 000000,b2b2b2,8
+L19,Asbestos,Asbestos,Industrial,2,4708,ESRIDefaultMarker 4 000000 | ESRIDefaultMarker 11 000000,000000,2
+L20,Clay,Clay,Industrial,1,4711,ESRIDefaultMarker 29 000000,000000,49
+L21,Diatomite,Diatomite,Industrial,2,4713,ESRIDefaultMarker 2 000000 | ESRIDefaultMarker 63 e1e1e1,000000,4
+L22,Feldspar,Feldspar,Industrial,2,4716,ESRIDefaultMarker 3 df73ff | ESRIDefaultMarker 10 000000,df73ff,1
+L23,Granite Gneiss,Granite Gneiss,Industrial,2,4719,ESRIDefaultMarker 2 ff7f7f | ESRIDefaultMarker 9 000000,ff7f7f,8
+L24,Graphite,Graphite,Industrial,2,4722,ESRIDefaultMarker 9 000000 | ESRIDefaultMarker 40 000000,000000,2
+L25,Gypsum,Gypsum,Industrial,1,4725,ESRIDefaultMarker 52 000000,000000,4
+L26,Kaolin,Kaolin,Industrial,1,4727,ESRIPipelineUS1 6 000000,000000,14
+L27,Kyanite,Kyanite,Industrial,1,4729,ESRIDefaultMarker 61 000000,000000,1
+L28,Limestone,Limestone,Industrial,2,4731,ESRIDefaultMarker 3 cccccc | ESRIDefaultMarker 10 000000,cccccc,29
+L29,Marble,Marble,Industrial,2,4734,ESRIDefaultMarker 3 4e4e4e | ESRIDefaultMarker 10 000000,4e4e4e,4
+L30,Mica,Mica,Industrial,1,4737,ESRIClimate&Precipitatio 83 828282,828282,13
+L31,Phospahates,Phosphates,Industrial,2,4739,ESRIDefaultMarker 2 737300 | ESRIDefaultMarker 40 e1e1e1,737300,3
+L32,Pozzolana,Pozzolana,Industrial,2,4742,ESRIDefaultMarker 3 d69dbc | ESRIDefaultMarker 16 000000,d69dbc,7
+L33,Rock salt,Rock salt,Industrial,1,4745,ESRIDefaultMarker 64 000000,000000,2
+L34,Silica sand,Silica sand,Industrial,1,4747,ESRICartography 153 000000,000000,6
+L35,Talc,Talc,Industrial,2,4749,ESRIDefaultMarker 3 005ce6 | ESRIDefaultMarker 10 000000,005ce6,6
+L36,Vermiculite,Vermiculite,Industrial,1,4752,ESRICartography 167 000000,000000,2

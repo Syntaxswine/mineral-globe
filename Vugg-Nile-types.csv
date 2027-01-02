@@ -1,0 +1,11 @@
+key,name,commodity
+L.MNA,mining area,
+S.MN,mine(s),
+S.MNAU,gold mine(s),Gold
+S.MNC,coal mine(s),Coal
+S.MNCR,chrome mine(s),Chrome
+S.MNCU,copper mine(s),Copper
+S.MNFE,iron mine(s),Iron
+S.MNN,salt mine(s),Salt
+S.MNQ,abandoned mine,
+S.MNQR,quarry(-ies),

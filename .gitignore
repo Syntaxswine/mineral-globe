@@ -1123,6 +1123,12 @@ __pycache__/
 !/source/occurrences/vohy.py
 !/source/occurrences/vohy.js
 !/source/occurrences/check_vohy.cjs
+!/Vugg-Nile*.csv
+!/Vugg-Nile.md
+!/Vugg-Nile.json
+!/source/occurrences/nile.py
+!/source/occurrences/nile.js
+!/source/occurrences/check_nile.cjs
 !/Vugg-Tagu*.csv
 !/Vugg-Tagu.md
 !/Vugg-Tagu.json

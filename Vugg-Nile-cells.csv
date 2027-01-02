@@ -1,0 +1,895 @@
+key,analysis,header,cell,analyte,raw,value,qualifier,unit
+V2-2-Li,V2-2,Li7 (ppm),G2,Li,<23,23,Upper limit,ppm
+V2-2-Na,V2-2,Na23 (ppm),H2,Na,1700,1700,Number,ppm
+V2-2-Mg,V2-2,Mg24 (ppm),I2,Mg,1700,1700,Number,ppm
+V2-2-K,V2-2,K39 (ppm),J2,K,1100,1100,Number,ppm
+V2-2-Ca,V2-2,Ca44 (ppm),K2,Ca,6500,6500,Number,ppm
+V2-2-Ti,V2-2,Ti47 (ppm),L2,Ti,670,670,Number,ppm
+V2-2-Mn,V2-2,Mn55 (ppm),M2,Mn,,,Blank,ppm
+V2-2-Fe,V2-2,Fe57 (ppm),N2,Fe,950,950,Number,ppm
+V2-2-As,V2-2,As75 (ppm),O2,As,40,40,Number,ppm
+V2-2-Rb,V2-2,Rb85 (ppm),P2,Rb,10,10,Number,ppm
+V2-2-Sr,V2-2,Sr88 (ppm),Q2,Sr,13,13,Number,ppm
+V2-2-Cs,V2-2,Cs133 (ppm),R2,Cs,<2,2,Upper limit,ppm
+V2-2-Ba,V2-2,Ba137 (ppm),S2,Ba,30,30,Number,ppm
+V2-2-Au,V2-2,Au197 (ppm),T2,Au,<5,5,Upper limit,ppm
+V2-3-Li,V2-3,Li7 (ppm),G3,Li,<126,126,Upper limit,ppm
+V2-3-Na,V2-3,Na23 (ppm),H3,Na,3800,3800,Number,ppm
+V2-3-Mg,V2-3,Mg24 (ppm),I3,Mg,970,970,Number,ppm
+V2-3-K,V2-3,K39 (ppm),J3,K,8600,8600,Number,ppm
+V2-3-Ca,V2-3,Ca44 (ppm),K3,Ca,<8170,8170,Upper limit,ppm
+V2-3-Ti,V2-3,Ti47 (ppm),L3,Ti,<173,173,Upper limit,ppm
+V2-3-Mn,V2-3,Mn55 (ppm),M3,Mn,800,800,Number,ppm
+V2-3-Fe,V2-3,Fe57 (ppm),N3,Fe,2800,2800,Number,ppm
+V2-3-As,V2-3,As75 (ppm),O3,As,<169,169,Upper limit,ppm
+V2-3-Rb,V2-3,Rb85 (ppm),P3,Rb,<11,11,Upper limit,ppm
+V2-3-Sr,V2-3,Sr88 (ppm),Q3,Sr,14,14,Number,ppm
+V2-3-Cs,V2-3,Cs133 (ppm),R3,Cs,<8,8,Upper limit,ppm
+V2-3-Ba,V2-3,Ba137 (ppm),S3,Ba,<54,54,Upper limit,ppm
+V2-3-Au,V2-3,Au197 (ppm),T3,Au,<24,24,Upper limit,ppm
+V2-4-Li,V2-4,Li7 (ppm),G4,Li,<48,48,Upper limit,ppm
+V2-4-Na,V2-4,Na23 (ppm),H4,Na,11000,11000,Number,ppm
+V2-4-Mg,V2-4,Mg24 (ppm),I4,Mg,210,210,Number,ppm
+V2-4-K,V2-4,K39 (ppm),J4,K,1000,1000,Number,ppm
+V2-4-Ca,V2-4,Ca44 (ppm),K4,Ca,4800,4800,Number,ppm
+V2-4-Ti,V2-4,Ti47 (ppm),L4,Ti,<59,59,Upper limit,ppm
+V2-4-Mn,V2-4,Mn55 (ppm),M4,Mn,120,120,Number,ppm
+V2-4-Fe,V2-4,Fe57 (ppm),N4,Fe,<953,953,Upper limit,ppm
+V2-4-As,V2-4,As75 (ppm),O4,As,<63,63,Upper limit,ppm
+V2-4-Rb,V2-4,Rb85 (ppm),P4,Rb,5,5,Number,ppm
+V2-4-Sr,V2-4,Sr88 (ppm),Q4,Sr,10,10,Number,ppm
+V2-4-Cs,V2-4,Cs133 (ppm),R4,Cs,<3,3,Upper limit,ppm
+V2-4-Ba,V2-4,Ba137 (ppm),S4,Ba,<19,19,Upper limit,ppm
+V2-4-Au,V2-4,Au197 (ppm),T4,Au,<7,7,Upper limit,ppm
+V2-5-Li,V2-5,Li7 (ppm),G5,Li,<90,90,Upper limit,ppm
+V2-5-Na,V2-5,Na23 (ppm),H5,Na,13000,13000,Number,ppm
+V2-5-Mg,V2-5,Mg24 (ppm),I5,Mg,940,940,Number,ppm
+V2-5-K,V2-5,K39 (ppm),J5,K,700,700,Number,ppm
+V2-5-Ca,V2-5,Ca44 (ppm),K5,Ca,<5771,5771,Upper limit,ppm
+V2-5-Ti,V2-5,Ti47 (ppm),L5,Ti,<107,107,Upper limit,ppm
+V2-5-Mn,V2-5,Mn55 (ppm),M5,Mn,240,240,Number,ppm
+V2-5-Fe,V2-5,Fe57 (ppm),N5,Fe,<1844,1844,Upper limit,ppm
+V2-5-As,V2-5,As75 (ppm),O5,As,<131,131,Upper limit,ppm
+V2-5-Rb,V2-5,Rb85 (ppm),P5,Rb,<8,8,Upper limit,ppm
+V2-5-Sr,V2-5,Sr88 (ppm),Q5,Sr,<6,6,Upper limit,ppm
+V2-5-Cs,V2-5,Cs133 (ppm),R5,Cs,<6,6,Upper limit,ppm
+V2-5-Ba,V2-5,Ba137 (ppm),S5,Ba,<49,49,Upper limit,ppm
+V2-5-Au,V2-5,Au197 (ppm),T5,Au,<21,21,Upper limit,ppm
+V2-6-Li,V2-6,Li7 (ppm),G6,Li,<13,13,Upper limit,ppm
+V2-6-Na,V2-6,Na23 (ppm),H6,Na,16000,16000,Number,ppm
+V2-6-Mg,V2-6,Mg24 (ppm),I6,Mg,450,450,Number,ppm
+V2-6-K,V2-6,K39 (ppm),J6,K,280,280,Number,ppm
+V2-6-Ca,V2-6,Ca44 (ppm),K6,Ca,<880,880,Upper limit,ppm
+V2-6-Ti,V2-6,Ti47 (ppm),L6,Ti,<17,17,Upper limit,ppm
+V2-6-Mn,V2-6,Mn55 (ppm),M6,Mn,<7,7,Upper limit,ppm
+V2-6-Fe,V2-6,Fe57 (ppm),N6,Fe,<274,274,Upper limit,ppm
+V2-6-As,V2-6,As75 (ppm),O6,As,<18,18,Upper limit,ppm
+V2-6-Rb,V2-6,Rb85 (ppm),P6,Rb,5,5,Number,ppm
+V2-6-Sr,V2-6,Sr88 (ppm),Q6,Sr,11,11,Number,ppm
+V2-6-Cs,V2-6,Cs133 (ppm),R6,Cs,30,30,Number,ppm
+V2-6-Ba,V2-6,Ba137 (ppm),S6,Ba,50,50,Number,ppm
+V2-6-Au,V2-6,Au197 (ppm),T6,Au,<2,2,Upper limit,ppm
+V2-7-Li,V2-7,Li7 (ppm),G7,Li,<127,127,Upper limit,ppm
+V2-7-Na,V2-7,Na23 (ppm),H7,Na,6700,6700,Number,ppm
+V2-7-Mg,V2-7,Mg24 (ppm),I7,Mg,540,540,Number,ppm
+V2-7-K,V2-7,K39 (ppm),J7,K,2300,2300,Number,ppm
+V2-7-Ca,V2-7,Ca44 (ppm),K7,Ca,<8606,8606,Upper limit,ppm
+V2-7-Ti,V2-7,Ti47 (ppm),L7,Ti,270,270,Number,ppm
+V2-7-Mn,V2-7,Mn55 (ppm),M7,Mn,300,300,Number,ppm
+V2-7-Fe,V2-7,Fe57 (ppm),N7,Fe,<2662,2662,Upper limit,ppm
+V2-7-As,V2-7,As75 (ppm),O7,As,180,180,Number,ppm
+V2-7-Rb,V2-7,Rb85 (ppm),P7,Rb,<11,11,Upper limit,ppm
+V2-7-Sr,V2-7,Sr88 (ppm),Q7,Sr,15,15,Number,ppm
+V2-7-Cs,V2-7,Cs133 (ppm),R7,Cs,<9,9,Upper limit,ppm
+V2-7-Ba,V2-7,Ba137 (ppm),S7,Ba,170,170,Number,ppm
+V2-7-Au,V2-7,Au197 (ppm),T7,Au,<17,17,Upper limit,ppm
+V2-8-Li,V2-8,Li7 (ppm),G8,Li,<26,26,Upper limit,ppm
+V2-8-Na,V2-8,Na23 (ppm),H8,Na,8500,8500,Number,ppm
+V2-8-Mg,V2-8,Mg24 (ppm),I8,Mg,1600,1600,Number,ppm
+V2-8-K,V2-8,K39 (ppm),J8,K,180,180,Number,ppm
+V2-8-Ca,V2-8,Ca44 (ppm),K8,Ca,5100,5100,Number,ppm
+V2-8-Ti,V2-8,Ti47 (ppm),L8,Ti,<34,34,Upper limit,ppm
+V2-8-Mn,V2-8,Mn55 (ppm),M8,Mn,340,340,Number,ppm
+V2-8-Fe,V2-8,Fe57 (ppm),N8,Fe,1100,1100,Number,ppm
+V2-8-As,V2-8,As75 (ppm),O8,As,<35,35,Upper limit,ppm
+V2-8-Rb,V2-8,Rb85 (ppm),P8,Rb,12,12,Number,ppm
+V2-8-Sr,V2-8,Sr88 (ppm),Q8,Sr,30,30,Number,ppm
+V2-8-Cs,V2-8,Cs133 (ppm),R8,Cs,15,15,Number,ppm
+V2-8-Ba,V2-8,Ba137 (ppm),S8,Ba,540,540,Number,ppm
+V2-8-Au,V2-8,Au197 (ppm),T8,Au,<4,4,Upper limit,ppm
+V2-9-Li,V2-9,Li7 (ppm),G9,Li,<23,23,Upper limit,ppm
+V2-9-Na,V2-9,Na23 (ppm),H9,Na,1800,1800,Number,ppm
+V2-9-Mg,V2-9,Mg24 (ppm),I9,Mg,530,530,Number,ppm
+V2-9-K,V2-9,K39 (ppm),J9,K,3200,3200,Number,ppm
+V2-9-Ca,V2-9,Ca44 (ppm),K9,Ca,5900,5900,Number,ppm
+V2-9-Ti,V2-9,Ti47 (ppm),L9,Ti,70,70,Number,ppm
+V2-9-Mn,V2-9,Mn55 (ppm),M9,Mn,780,780,Number,ppm
+V2-9-Fe,V2-9,Fe57 (ppm),N9,Fe,2600,2600,Number,ppm
+V2-9-As,V2-9,As75 (ppm),O9,As,<37,37,Upper limit,ppm
+V2-9-Rb,V2-9,Rb85 (ppm),P9,Rb,2,2,Number,ppm
+V2-9-Sr,V2-9,Sr88 (ppm),Q9,Sr,75,75,Number,ppm
+V2-9-Cs,V2-9,Cs133 (ppm),R9,Cs,<2,2,Upper limit,ppm
+V2-9-Ba,V2-9,Ba137 (ppm),S9,Ba,4500,4500,Number,ppm
+V2-9-Au,V2-9,Au197 (ppm),T9,Au,<5,5,Upper limit,ppm
+V2-10-Li,V2-10,Li7 (ppm),G10,Li,6.2595354120694067,6.25953541206941,Number,ppm
+V2-10-Na,V2-10,Na23 (ppm),H10,Na,9400,9400,Number,ppm
+V2-10-Mg,V2-10,Mg24 (ppm),I10,Mg,2200,2200,Number,ppm
+V2-10-K,V2-10,K39 (ppm),J10,K,1200,1200,Number,ppm
+V2-10-Ca,V2-10,Ca44 (ppm),K10,Ca,1200,1200,Number,ppm
+V2-10-Ti,V2-10,Ti47 (ppm),L10,Ti,<7,7,Upper limit,ppm
+V2-10-Mn,V2-10,Mn55 (ppm),M10,Mn,20,20,Number,ppm
+V2-10-Fe,V2-10,Fe57 (ppm),N10,Fe,<128,128,Upper limit,ppm
+V2-10-As,V2-10,As75 (ppm),O10,As,<9,9,Upper limit,ppm
+V2-10-Rb,V2-10,Rb85 (ppm),P10,Rb,1,1,Number,ppm
+V2-10-Sr,V2-10,Sr88 (ppm),Q10,Sr,110,110,Number,ppm
+V2-10-Cs,V2-10,Cs133 (ppm),R10,Cs,6,6,Number,ppm
+V2-10-Ba,V2-10,Ba137 (ppm),S10,Ba,400,400,Number,ppm
+V2-10-Au,V2-10,Au197 (ppm),T10,Au,<1,1,Upper limit,ppm
+V2-11-Li,V2-11,Li7 (ppm),G11,Li,<17,17,Upper limit,ppm
+V2-11-Na,V2-11,Na23 (ppm),H11,Na,4400,4400,Number,ppm
+V2-11-Mg,V2-11,Mg24 (ppm),I11,Mg,130,130,Number,ppm
+V2-11-K,V2-11,K39 (ppm),J11,K,1200,1200,Number,ppm
+V2-11-Ca,V2-11,Ca44 (ppm),K11,Ca,6300,6300,Number,ppm
+V2-11-Ti,V2-11,Ti47 (ppm),L11,Ti,<21,21,Upper limit,ppm
+V2-11-Mn,V2-11,Mn55 (ppm),M11,Mn,50,50,Number,ppm
+V2-11-Fe,V2-11,Fe57 (ppm),N11,Fe,590,590,Number,ppm
+V2-11-As,V2-11,As75 (ppm),O11,As,<24,24,Upper limit,ppm
+V2-11-Rb,V2-11,Rb85 (ppm),P11,Rb,4,4,Number,ppm
+V2-11-Sr,V2-11,Sr88 (ppm),Q11,Sr,50,50,Number,ppm
+V2-11-Cs,V2-11,Cs133 (ppm),R11,Cs,2,2,Number,ppm
+V2-11-Ba,V2-11,Ba137 (ppm),S11,Ba,1100,1100,Number,ppm
+V2-11-Au,V2-11,Au197 (ppm),T11,Au,<3,3,Upper limit,ppm
+V2-12-Li,V2-12,Li7 (ppm),G12,Li,<115,115,Upper limit,ppm
+V2-12-Na,V2-12,Na23 (ppm),H12,Na,16000,16000,Number,ppm
+V2-12-Mg,V2-12,Mg24 (ppm),I12,Mg,<33,33,Upper limit,ppm
+V2-12-K,V2-12,K39 (ppm),J12,K,<1005,1005,Upper limit,ppm
+V2-12-Ca,V2-12,Ca44 (ppm),K12,Ca,<8778,8778,Upper limit,ppm
+V2-12-Ti,V2-12,Ti47 (ppm),L12,Ti,<86,86,Upper limit,ppm
+V2-12-Mn,V2-12,Mn55 (ppm),M12,Mn,<71,71,Upper limit,ppm
+V2-12-Fe,V2-12,Fe57 (ppm),N12,Fe,<2564,2564,Upper limit,ppm
+V2-12-As,V2-12,As75 (ppm),O12,As,<166,166,Upper limit,ppm
+V2-12-Rb,V2-12,Rb85 (ppm),P12,Rb,<8,8,Upper limit,ppm
+V2-12-Sr,V2-12,Sr88 (ppm),Q12,Sr,50,50,Number,ppm
+V2-12-Cs,V2-12,Cs133 (ppm),R12,Cs,20,20,Number,ppm
+V2-12-Ba,V2-12,Ba137 (ppm),S12,Ba,90,90,Number,ppm
+V2-12-Au,V2-12,Au197 (ppm),T12,Au,<16,16,Upper limit,ppm
+V2-13-Li,V2-13,Li7 (ppm),G13,Li,60,60,Number,ppm
+V2-13-Na,V2-13,Na23 (ppm),H13,Na,15000,15000,Number,ppm
+V2-13-Mg,V2-13,Mg24 (ppm),I13,Mg,130,130,Number,ppm
+V2-13-K,V2-13,K39 (ppm),J13,K,800,800,Number,ppm
+V2-13-Ca,V2-13,Ca44 (ppm),K13,Ca,<4300,4300,Upper limit,ppm
+V2-13-Ti,V2-13,Ti47 (ppm),L13,Ti,<62,62,Upper limit,ppm
+V2-13-Mn,V2-13,Mn55 (ppm),M13,Mn,<34,34,Upper limit,ppm
+V2-13-Fe,V2-13,Fe57 (ppm),N13,Fe,<1258,1258,Upper limit,ppm
+V2-13-As,V2-13,As75 (ppm),O13,As,<77,77,Upper limit,ppm
+V2-13-Rb,V2-13,Rb85 (ppm),P13,Rb,<3,3,Upper limit,ppm
+V2-13-Sr,V2-13,Sr88 (ppm),Q13,Sr,70,70,Number,ppm
+V2-13-Cs,V2-13,Cs133 (ppm),R13,Cs,10,10,Number,ppm
+V2-13-Ba,V2-13,Ba137 (ppm),S13,Ba,210,210,Number,ppm
+V2-13-Au,V2-13,Au197 (ppm),T13,Au,<7,7,Upper limit,ppm
+V2-14-Li,V2-14,Li7 (ppm),G14,Li,<30,30,Upper limit,ppm
+V2-14-Na,V2-14,Na23 (ppm),H14,Na,10000,10000,Number,ppm
+V2-14-Mg,V2-14,Mg24 (ppm),I14,Mg,1600,1600,Number,ppm
+V2-14-K,V2-14,K39 (ppm),J14,K,690,690,Number,ppm
+V2-14-Ca,V2-14,Ca44 (ppm),K14,Ca,3300,3300,Number,ppm
+V2-14-Ti,V2-14,Ti47 (ppm),L14,Ti,<38,38,Upper limit,ppm
+V2-14-Mn,V2-14,Mn55 (ppm),M14,Mn,90,90,Number,ppm
+V2-14-Fe,V2-14,Fe57 (ppm),N14,Fe,620,620,Number,ppm
+V2-14-As,V2-14,As75 (ppm),O14,As,<46,46,Upper limit,ppm
+V2-14-Rb,V2-14,Rb85 (ppm),P14,Rb,4,4,Number,ppm
+V2-14-Sr,V2-14,Sr88 (ppm),Q14,Sr,290,290,Number,ppm
+V2-14-Cs,V2-14,Cs133 (ppm),R14,Cs,25,25,Number,ppm
+V2-14-Ba,V2-14,Ba137 (ppm),S14,Ba,190,190,Number,ppm
+V2-14-Au,V2-14,Au197 (ppm),T14,Au,<5,5,Upper limit,ppm
+V2-15-Li,V2-15,Li7 (ppm),G15,Li,<13,13,Upper limit,ppm
+V2-15-Na,V2-15,Na23 (ppm),H15,Na,6900,6900,Number,ppm
+V2-15-Mg,V2-15,Mg24 (ppm),I15,Mg,3600,3600,Number,ppm
+V2-15-K,V2-15,K39 (ppm),J15,K,440,440,Number,ppm
+V2-15-Ca,V2-15,Ca44 (ppm),K15,Ca,3200,3200,Number,ppm
+V2-15-Ti,V2-15,Ti47 (ppm),L15,Ti,30,30,Number,ppm
+V2-15-Mn,V2-15,Mn55 (ppm),M15,Mn,390,390,Number,ppm
+V2-15-Fe,V2-15,Fe57 (ppm),N15,Fe,660,660,Number,ppm
+V2-15-As,V2-15,As75 (ppm),O15,As,<17,17,Upper limit,ppm
+V2-15-Rb,V2-15,Rb85 (ppm),P15,Rb,2,2,Number,ppm
+V2-15-Sr,V2-15,Sr88 (ppm),Q15,Sr,30,30,Number,ppm
+V2-15-Cs,V2-15,Cs133 (ppm),R15,Cs,2,2,Number,ppm
+V2-15-Ba,V2-15,Ba137 (ppm),S15,Ba,290,290,Number,ppm
+V2-15-Au,V2-15,Au197 (ppm),T15,Au,<3,3,Upper limit,ppm
+V2-16-Li,V2-16,Li7 (ppm),G16,Li,<33,33,Upper limit,ppm
+V2-16-Na,V2-16,Na23 (ppm),H16,Na,12000,12000,Number,ppm
+V2-16-Mg,V2-16,Mg24 (ppm),I16,Mg,320,320,Number,ppm
+V2-16-K,V2-16,K39 (ppm),J16,K,490,490,Number,ppm
+V2-16-Ca,V2-16,Ca44 (ppm),K16,Ca,4200,4200,Number,ppm
+V2-16-Ti,V2-16,Ti47 (ppm),L16,Ti,<56,56,Upper limit,ppm
+V2-16-Mn,V2-16,Mn55 (ppm),M16,Mn,110,110,Number,ppm
+V2-16-Fe,V2-16,Fe57 (ppm),N16,Fe,<659,659,Upper limit,ppm
+V2-16-As,V2-16,As75 (ppm),O16,As,<44,44,Upper limit,ppm
+V2-16-Rb,V2-16,Rb85 (ppm),P16,Rb,<3,3,Upper limit,ppm
+V2-16-Sr,V2-16,Sr88 (ppm),Q16,Sr,45,45,Number,ppm
+V2-16-Cs,V2-16,Cs133 (ppm),R16,Cs,4,4,Number,ppm
+V2-16-Ba,V2-16,Ba137 (ppm),S16,Ba,340,340,Number,ppm
+V2-16-Au,V2-16,Au197 (ppm),T16,Au,<7,7,Upper limit,ppm
+V2-17-Li,V2-17,Li7 (ppm),G17,Li,<37,37,Upper limit,ppm
+V2-17-Na,V2-17,Na23 (ppm),H17,Na,7000,7000,Number,ppm
+V2-17-Mg,V2-17,Mg24 (ppm),I17,Mg,1100,1100,Number,ppm
+V2-17-K,V2-17,K39 (ppm),J17,K,2000,2000,Number,ppm
+V2-17-Ca,V2-17,Ca44 (ppm),K17,Ca,6300,6300,Number,ppm
+V2-17-Ti,V2-17,Ti47 (ppm),L17,Ti,50,50,Number,ppm
+V2-17-Mn,V2-17,Mn55 (ppm),M17,Mn,160,160,Number,ppm
+V2-17-Fe,V2-17,Fe57 (ppm),N17,Fe,910,910,Number,ppm
+V2-17-As,V2-17,As75 (ppm),O17,As,<45,45,Upper limit,ppm
+V2-17-Rb,V2-17,Rb85 (ppm),P17,Rb,6,6,Number,ppm
+V2-17-Sr,V2-17,Sr88 (ppm),Q17,Sr,85,85,Number,ppm
+V2-17-Cs,V2-17,Cs133 (ppm),R17,Cs,6,6,Number,ppm
+V2-17-Ba,V2-17,Ba137 (ppm),S17,Ba,880,880,Number,ppm
+V2-17-Au,V2-17,Au197 (ppm),T17,Au,<7,7,Upper limit,ppm
+V2-18-Li,V2-18,Li7 (ppm),G18,Li,<151,151,Upper limit,ppm
+V2-18-Na,V2-18,Na23 (ppm),H18,Na,3100,3100,Number,ppm
+V2-18-Mg,V2-18,Mg24 (ppm),I18,Mg,500,500,Number,ppm
+V2-18-K,V2-18,K39 (ppm),J18,K,6900,6900,Number,ppm
+V2-18-Ca,V2-18,Ca44 (ppm),K18,Ca,<10238,10238,Upper limit,ppm
+V2-18-Ti,V2-18,Ti47 (ppm),L18,Ti,<203,203,Upper limit,ppm
+V2-18-Mn,V2-18,Mn55 (ppm),M18,Mn,510,510,Number,ppm
+V2-18-Fe,V2-18,Fe57 (ppm),N18,Fe,4100,4100,Number,ppm
+V2-18-As,V2-18,As75 (ppm),O18,As,<204,204,Upper limit,ppm
+V2-18-Rb,V2-18,Rb85 (ppm),P18,Rb,<11,11,Upper limit,ppm
+V2-18-Sr,V2-18,Sr88 (ppm),Q18,Sr,85,85,Number,ppm
+V2-18-Cs,V2-18,Cs133 (ppm),R18,Cs,<10,10,Upper limit,ppm
+V2-18-Ba,V2-18,Ba137 (ppm),S18,Ba,5900,5900,Number,ppm
+V2-18-Au,V2-18,Au197 (ppm),T18,Au,20,20,Number,ppm
+V2-19-Li,V2-19,Li7 (ppm),G19,Li,<18,18,Upper limit,ppm
+V2-19-Na,V2-19,Na23 (ppm),H19,Na,3000,3000,Number,ppm
+V2-19-Mg,V2-19,Mg24 (ppm),I19,Mg,1100,1100,Number,ppm
+V2-19-K,V2-19,K39 (ppm),J19,K,7000,7000,Number,ppm
+V2-19-Ca,V2-19,Ca44 (ppm),K19,Ca,5100,5100,Number,ppm
+V2-19-Ti,V2-19,Ti47 (ppm),L19,Ti,190,190,Number,ppm
+V2-19-Mn,V2-19,Mn55 (ppm),M19,Mn,670,670,Number,ppm
+V2-19-Fe,V2-19,Fe57 (ppm),N19,Fe,4500,4500,Number,ppm
+V2-19-As,V2-19,As75 (ppm),O19,As,<27,27,Upper limit,ppm
+V2-19-Rb,V2-19,Rb85 (ppm),P19,Rb,8,8,Number,ppm
+V2-19-Sr,V2-19,Sr88 (ppm),Q19,Sr,90,90,Number,ppm
+V2-19-Cs,V2-19,Cs133 (ppm),R19,Cs,2,2,Number,ppm
+V2-19-Ba,V2-19,Ba137 (ppm),S19,Ba,7400,7400,Number,ppm
+V2-19-Au,V2-19,Au197 (ppm),T19,Au,<3,3,Upper limit,ppm
+V2-20-Li,V2-20,Li7 (ppm),G20,Li,<35,35,Upper limit,ppm
+V2-20-Na,V2-20,Na23 (ppm),H20,Na,11000,11000,Number,ppm
+V2-20-Mg,V2-20,Mg24 (ppm),I20,Mg,890,890,Number,ppm
+V2-20-K,V2-20,K39 (ppm),J20,K,3000,3000,Number,ppm
+V2-20-Ca,V2-20,Ca44 (ppm),K20,Ca,3000,3000,Number,ppm
+V2-20-Ti,V2-20,Ti47 (ppm),L20,Ti,1100,1100,Number,ppm
+V2-20-Mn,V2-20,Mn55 (ppm),M20,Mn,130,130,Number,ppm
+V2-20-Fe,V2-20,Fe57 (ppm),N20,Fe,940,940,Number,ppm
+V2-20-As,V2-20,As75 (ppm),O20,As,<46,46,Upper limit,ppm
+V2-20-Rb,V2-20,Rb85 (ppm),P20,Rb,<3,3,Upper limit,ppm
+V2-20-Sr,V2-20,Sr88 (ppm),Q20,Sr,30,30,Number,ppm
+V2-20-Cs,V2-20,Cs133 (ppm),R20,Cs,3,3,Number,ppm
+V2-20-Ba,V2-20,Ba137 (ppm),S20,Ba,3700,3700,Number,ppm
+V2-20-Au,V2-20,Au197 (ppm),T20,Au,<6,6,Upper limit,ppm
+V2-21-Li,V2-21,Li7 (ppm),G21,Li,<14,14,Upper limit,ppm
+V2-21-Na,V2-21,Na23 (ppm),H21,Na,15000,15000,Number,ppm
+V2-21-Mg,V2-21,Mg24 (ppm),I21,Mg,130,130,Number,ppm
+V2-21-K,V2-21,K39 (ppm),J21,K,2300,2300,Number,ppm
+V2-21-Ca,V2-21,Ca44 (ppm),K21,Ca,1800,1800,Number,ppm
+V2-21-Ti,V2-21,Ti47 (ppm),L21,Ti,<16,16,Upper limit,ppm
+V2-21-Mn,V2-21,Mn55 (ppm),M21,Mn,30,30,Number,ppm
+V2-21-Fe,V2-21,Fe57 (ppm),N21,Fe,3100,3100,Number,ppm
+V2-21-As,V2-21,As75 (ppm),O21,As,<1s9,,Malformed limit,ppm
+V2-21-Rb,V2-21,Rb85 (ppm),P21,Rb,13,13,Number,ppm
+V2-21-Sr,V2-21,Sr88 (ppm),Q21,Sr,240,240,Number,ppm
+V2-21-Cs,V2-21,Cs133 (ppm),R21,Cs,90,90,Number,ppm
+V2-21-Ba,V2-21,Ba137 (ppm),S21,Ba,720,720,Number,ppm
+V2-21-Au,V2-21,Au197 (ppm),T21,Au,<3,3,Upper limit,ppm
+V2-22-Li,V2-22,Li7 (ppm),G22,Li,<42,42,Upper limit,ppm
+V2-22-Na,V2-22,Na23 (ppm),H22,Na,5700,5700,Number,ppm
+V2-22-Mg,V2-22,Mg24 (ppm),I22,Mg,1600,1600,Number,ppm
+V2-22-K,V2-22,K39 (ppm),J22,K,1300,1300,Number,ppm
+V2-22-Ca,V2-22,Ca44 (ppm),K22,Ca,<3117,3117,Upper limit,ppm
+V2-22-Ti,V2-22,Ti47 (ppm),L22,Ti,1000,1000,Number,ppm
+V2-22-Mn,V2-22,Mn55 (ppm),M22,Mn,680,680,Number,ppm
+V2-22-Fe,V2-22,Fe57 (ppm),N22,Fe,4800,4800,Number,ppm
+V2-22-As,V2-22,As75 (ppm),O22,As,<62,62,Upper limit,ppm
+V2-22-Rb,V2-22,Rb85 (ppm),P22,Rb,<3,3,Upper limit,ppm
+V2-22-Sr,V2-22,Sr88 (ppm),Q22,Sr,110,110,Number,ppm
+V2-22-Cs,V2-22,Cs133 (ppm),R22,Cs,<3,3,Upper limit,ppm
+V2-22-Ba,V2-22,Ba137 (ppm),S22,Ba,150,150,Number,ppm
+V2-22-Au,V2-22,Au197 (ppm),T22,Au,<8,8,Upper limit,ppm
+V2-23-Li,V2-23,Li7 (ppm),G23,Li,<19,19,Upper limit,ppm
+V2-23-Na,V2-23,Na23 (ppm),H23,Na,12000,12000,Number,ppm
+V2-23-Mg,V2-23,Mg24 (ppm),I23,Mg,200,200,Number,ppm
+V2-23-K,V2-23,K39 (ppm),J23,K,460,460,Number,ppm
+V2-23-Ca,V2-23,Ca44 (ppm),K23,Ca,2600,2600,Number,ppm
+V2-23-Ti,V2-23,Ti47 (ppm),L23,Ti,30,30,Number,ppm
+V2-23-Mn,V2-23,Mn55 (ppm),M23,Mn,20,20,Number,ppm
+V2-23-Fe,V2-23,Fe57 (ppm),N23,Fe,<398,398,Upper limit,ppm
+V2-23-As,V2-23,As75 (ppm),O23,As,30,30,Number,ppm
+V2-23-Rb,V2-23,Rb85 (ppm),P23,Rb,<1,1,Upper limit,ppm
+V2-23-Sr,V2-23,Sr88 (ppm),Q23,Sr,310,310,Number,ppm
+V2-23-Cs,V2-23,Cs133 (ppm),R23,Cs,<1,1,Upper limit,ppm
+V2-23-Ba,V2-23,Ba137 (ppm),S23,Ba,150,150,Number,ppm
+V2-23-Au,V2-23,Au197 (ppm),T23,Au,<2,2,Upper limit,ppm
+V2-24-Li,V2-24,Li7 (ppm),G24,Li,<44,44,Upper limit,ppm
+V2-24-Na,V2-24,Na23 (ppm),H24,Na,1200,1200,Number,ppm
+V2-24-Mg,V2-24,Mg24 (ppm),I24,Mg,500,500,Number,ppm
+V2-24-K,V2-24,K39 (ppm),J24,K,1100,1100,Number,ppm
+V2-24-Ca,V2-24,Ca44 (ppm),K24,Ca,11000,11000,Number,ppm
+V2-24-Ti,V2-24,Ti47 (ppm),L24,Ti,<63,63,Upper limit,ppm
+V2-24-Mn,V2-24,Mn55 (ppm),M24,Mn,60,60,Number,ppm
+V2-24-Fe,V2-24,Fe57 (ppm),N24,Fe,900,900,Number,ppm
+V2-24-As,V2-24,As75 (ppm),O24,As,<57,57,Upper limit,ppm
+V2-24-Rb,V2-24,Rb85 (ppm),P24,Rb,<4,4,Upper limit,ppm
+V2-24-Sr,V2-24,Sr88 (ppm),Q24,Sr,310,310,Number,ppm
+V2-24-Cs,V2-24,Cs133 (ppm),R24,Cs,<3,3,Upper limit,ppm
+V2-24-Ba,V2-24,Ba137 (ppm),S24,Ba,190,190,Number,ppm
+V2-24-Au,V2-24,Au197 (ppm),T24,Au,<8,8,Upper limit,ppm
+V2-25-Li,V2-25,Li7 (ppm),G25,Li,<5,5,Upper limit,ppm
+V2-25-Na,V2-25,Na23 (ppm),H25,Na,2000,2000,Number,ppm
+V2-25-Mg,V2-25,Mg24 (ppm),I25,Mg,420,420,Number,ppm
+V2-25-K,V2-25,K39 (ppm),J25,K,470,470,Number,ppm
+V2-25-Ca,V2-25,Ca44 (ppm),K25,Ca,13000,13000,Number,ppm
+V2-25-Ti,V2-25,Ti47 (ppm),L25,Ti,20,20,Number,ppm
+V2-25-Mn,V2-25,Mn55 (ppm),M25,Mn,10,10,Number,ppm
+V2-25-Fe,V2-25,Fe57 (ppm),N25,Fe,110,110,Number,ppm
+V2-25-As,V2-25,As75 (ppm),O25,As,20,20,Number,ppm
+V2-25-Rb,V2-25,Rb85 (ppm),P25,Rb,1,1,Number,ppm
+V2-25-Sr,V2-25,Sr88 (ppm),Q25,Sr,100,100,Number,ppm
+V2-25-Cs,V2-25,Cs133 (ppm),R25,Cs,1,1,Number,ppm
+V2-25-Ba,V2-25,Ba137 (ppm),S25,Ba,90,90,Number,ppm
+V2-25-Au,V2-25,Au197 (ppm),T25,Au,<1,1,Upper limit,ppm
+V2-26-Li,V2-26,Li7 (ppm),G26,Li,<62,62,Upper limit,ppm
+V2-26-Na,V2-26,Na23 (ppm),H26,Na,14800,14800,Number,ppm
+V2-26-Mg,V2-26,Mg24 (ppm),I26,Mg,90,90,Number,ppm
+V2-26-K,V2-26,K39 (ppm),J26,K,2300,2300,Number,ppm
+V2-26-Ca,V2-26,Ca44 (ppm),K26,Ca,<4414,4414,Upper limit,ppm
+V2-26-Ti,V2-26,Ti47 (ppm),L26,Ti,<75,75,Upper limit,ppm
+V2-26-Mn,V2-26,Mn55 (ppm),M26,Mn,<34,34,Upper limit,ppm
+V2-26-Fe,V2-26,Fe57 (ppm),N26,Fe,<1025,1025,Upper limit,ppm
+V2-26-As,V2-26,As75 (ppm),O26,As,160,160,Number,ppm
+V2-26-Rb,V2-26,Rb85 (ppm),P26,Rb,7,7,Number,ppm
+V2-26-Sr,V2-26,Sr88 (ppm),Q26,Sr,180,180,Number,ppm
+V2-26-Cs,V2-26,Cs133 (ppm),R26,Cs,20,20,Number,ppm
+V2-26-Ba,V2-26,Ba137 (ppm),S26,Ba,260,260,Number,ppm
+V2-26-Au,V2-26,Au197 (ppm),T26,Au,<12,12,Upper limit,ppm
+V2-27-Li,V2-27,Li7 (ppm),G27,Li,<44,44,Upper limit,ppm
+V2-27-Na,V2-27,Na23 (ppm),H27,Na,11000,11000,Number,ppm
+V2-27-Mg,V2-27,Mg24 (ppm),I27,Mg,160,160,Number,ppm
+V2-27-K,V2-27,K39 (ppm),J27,K,7500,7500,Number,ppm
+V2-27-Ca,V2-27,Ca44 (ppm),K27,Ca,<3258,3258,Upper limit,ppm
+V2-27-Ti,V2-27,Ti47 (ppm),L27,Ti,260,260,Number,ppm
+V2-27-Mn,V2-27,Mn55 (ppm),M27,Mn,<25,25,Upper limit,ppm
+V2-27-Fe,V2-27,Fe57 (ppm),N27,Fe,<769,769,Upper limit,ppm
+V2-27-As,V2-27,As75 (ppm),O27,As,80,80,Number,ppm
+V2-27-Rb,V2-27,Rb85 (ppm),P27,Rb,10,10,Number,ppm
+V2-27-Sr,V2-27,Sr88 (ppm),Q27,Sr,250,250,Number,ppm
+V2-27-Cs,V2-27,Cs133 (ppm),R27,Cs,30,30,Number,ppm
+V2-27-Ba,V2-27,Ba137 (ppm),S27,Ba,330,330,Number,ppm
+V2-27-Au,V2-27,Au197 (ppm),T27,Au,<6,6,Upper limit,ppm
+V2-28-Li,V2-28,Li7 (ppm),G28,Li,<120,120,Upper limit,ppm
+V2-28-Na,V2-28,Na23 (ppm),H28,Na,3400,3400,Number,ppm
+V2-28-Mg,V2-28,Mg24 (ppm),I28,Mg,190,190,Number,ppm
+V2-28-K,V2-28,K39 (ppm),J28,K,2500,2500,Number,ppm
+V2-28-Ca,V2-28,Ca44 (ppm),K28,Ca,10000,10000,Number,ppm
+V2-28-Ti,V2-28,Ti47 (ppm),L28,Ti,<169,169,Upper limit,ppm
+V2-28-Mn,V2-28,Mn55 (ppm),M28,Mn,<68,68,Upper limit,ppm
+V2-28-Fe,V2-28,Fe57 (ppm),N28,Fe,<2103,2103,Upper limit,ppm
+V2-28-As,V2-28,As75 (ppm),O28,As,<176,176,Upper limit,ppm
+V2-28-Rb,V2-28,Rb85 (ppm),P28,Rb,<10,10,Upper limit,ppm
+V2-28-Sr,V2-28,Sr88 (ppm),Q28,Sr,140,140,Number,ppm
+V2-28-Cs,V2-28,Cs133 (ppm),R28,Cs,<8,8,Upper limit,ppm
+V2-28-Ba,V2-28,Ba137 (ppm),S28,Ba,390,390,Number,ppm
+V2-28-Au,V2-28,Au197 (ppm),T28,Au,30,30,Number,ppm
+V2-29-Li,V2-29,Li7 (ppm),G29,Li,<93,93,Upper limit,ppm
+V2-29-Na,V2-29,Na23 (ppm),H29,Na,3700,3700,Number,ppm
+V2-29-Mg,V2-29,Mg24 (ppm),I29,Mg,300,300,Number,ppm
+V2-29-K,V2-29,K39 (ppm),J29,K,1500,1500,Number,ppm
+V2-29-Ca,V2-29,Ca44 (ppm),K29,Ca,12000,12000,Number,ppm
+V2-29-Ti,V2-29,Ti47 (ppm),L29,Ti,<136,136,Upper limit,ppm
+V2-29-Mn,V2-29,Mn55 (ppm),M29,Mn,<54,54,Upper limit,ppm
+V2-29-Fe,V2-29,Fe57 (ppm),N29,Fe,<1534,1534,Upper limit,ppm
+V2-29-As,V2-29,As75 (ppm),O29,As,<148,148,Upper limit,ppm
+V2-29-Rb,V2-29,Rb85 (ppm),P29,Rb,<8,8,Upper limit,ppm
+V2-29-Sr,V2-29,Sr88 (ppm),Q29,Sr,230,230,Number,ppm
+V2-29-Cs,V2-29,Cs133 (ppm),R29,Cs,<6,6,Upper limit,ppm
+V2-29-Ba,V2-29,Ba137 (ppm),S29,Ba,210,210,Number,ppm
+V2-29-Au,V2-29,Au197 (ppm),T29,Au,<19,19,Upper limit,ppm
+V2-30-Li,V2-30,Li7 (ppm),G30,Li,<33,33,Upper limit,ppm
+V2-30-Na,V2-30,Na23 (ppm),H30,Na,4900,4900,Number,ppm
+V2-30-Mg,V2-30,Mg24 (ppm),I30,Mg,850,850,Number,ppm
+V2-30-K,V2-30,K39 (ppm),J30,K,6600,6600,Number,ppm
+V2-30-Ca,V2-30,Ca44 (ppm),K30,Ca,5900,5900,Number,ppm
+V2-30-Ti,V2-30,Ti47 (ppm),L30,Ti,140,140,Number,ppm
+V2-30-Mn,V2-30,Mn55 (ppm),M30,Mn,50,50,Number,ppm
+V2-30-Fe,V2-30,Fe57 (ppm),N30,Fe,700,700,Number,ppm
+V2-30-As,V2-30,As75 (ppm),O30,As,60,60,Number,ppm
+V2-30-Rb,V2-30,Rb85 (ppm),P30,Rb,5,5,Number,ppm
+V2-30-Sr,V2-30,Sr88 (ppm),Q30,Sr,610,610,Number,ppm
+V2-30-Cs,V2-30,Cs133 (ppm),R30,Cs,<2,2,Upper limit,ppm
+V2-30-Ba,V2-30,Ba137 (ppm),S30,Ba,490,490,Number,ppm
+V2-30-Au,V2-30,Au197 (ppm),T30,Au,<6,6,Upper limit,ppm
+V2-31-Li,V2-31,Li7 (ppm),G31,Li,<23,23,Upper limit,ppm
+V2-31-Na,V2-31,Na23 (ppm),H31,Na,12000,12000,Number,ppm
+V2-31-Mg,V2-31,Mg24 (ppm),I31,Mg,140,140,Number,ppm
+V2-31-K,V2-31,K39 (ppm),J31,K,5100,5100,Number,ppm
+V2-31-Ca,V2-31,Ca44 (ppm),K31,Ca,2000,2000,Number,ppm
+V2-31-Ti,V2-31,Ti47 (ppm),L31,Ti,60,60,Number,ppm
+V2-31-Mn,V2-31,Mn55 (ppm),M31,Mn,<14,14,Upper limit,ppm
+V2-31-Fe,V2-31,Fe57 (ppm),N31,Fe,1100,1100,Number,ppm
+V2-31-As,V2-31,As75 (ppm),O31,As,<36,36,Upper limit,ppm
+V2-31-Rb,V2-31,Rb85 (ppm),P31,Rb,3,3,Number,ppm
+V2-31-Sr,V2-31,Sr88 (ppm),Q31,Sr,180,180,Number,ppm
+V2-31-Cs,V2-31,Cs133 (ppm),R31,Cs,2,2,Number,ppm
+V2-31-Ba,V2-31,Ba137 (ppm),S31,Ba,140,140,Number,ppm
+V2-31-Au,V2-31,Au197 (ppm),T31,Au,<3,3,Upper limit,ppm
+V2-32-Li,V2-32,Li7 (ppm),G32,Li,<39,39,Upper limit,ppm
+V2-32-Na,V2-32,Na23 (ppm),H32,Na,6700,6700,Number,ppm
+V2-32-Mg,V2-32,Mg24 (ppm),I32,Mg,710,710,Number,ppm
+V2-32-K,V2-32,K39 (ppm),J32,K,9300,9300,Number,ppm
+V2-32-Ca,V2-32,Ca44 (ppm),K32,Ca,3400,3400,Number,ppm
+V2-32-Ti,V2-32,Ti47 (ppm),L32,Ti,<48,48,Upper limit,ppm
+V2-32-Mn,V2-32,Mn55 (ppm),M32,Mn,<22,22,Upper limit,ppm
+V2-32-Fe,V2-32,Fe57 (ppm),N32,Fe,<687,687,Upper limit,ppm
+V2-32-As,V2-32,As75 (ppm),O32,As,70,70,Number,ppm
+V2-32-Rb,V2-32,Rb85 (ppm),P32,Rb,12,12,Number,ppm
+V2-32-Sr,V2-32,Sr88 (ppm),Q32,Sr,320,320,Number,ppm
+V2-32-Cs,V2-32,Cs133 (ppm),R32,Cs,20,20,Number,ppm
+V2-32-Ba,V2-32,Ba137 (ppm),S32,Ba,950,950,Number,ppm
+V2-32-Au,V2-32,Au197 (ppm),T32,Au,<9,9,Upper limit,ppm
+V2-33-Li,V2-33,Li7 (ppm),G33,Li,<29,29,Upper limit,ppm
+V2-33-Na,V2-33,Na23 (ppm),H33,Na,8900,8900,Number,ppm
+V2-33-Mg,V2-33,Mg24 (ppm),I33,Mg,1830,1830,Number,ppm
+V2-33-K,V2-33,K39 (ppm),J33,K,1200,1200,Number,ppm
+V2-33-Ca,V2-33,Ca44 (ppm),K33,Ca,4200,4200,Number,ppm
+V2-33-Ti,V2-33,Ti47 (ppm),L33,Ti,<40,40,Upper limit,ppm
+V2-33-Mn,V2-33,Mn55 (ppm),M33,Mn,<17,17,Upper limit,ppm
+V2-33-Fe,V2-33,Fe57 (ppm),N33,Fe,<581,581,Upper limit,ppm
+V2-33-As,V2-33,As75 (ppm),O33,As,<45,45,Upper limit,ppm
+V2-33-Rb,V2-33,Rb85 (ppm),P33,Rb,15,15,Number,ppm
+V2-33-Sr,V2-33,Sr88 (ppm),Q33,Sr,20,20,Number,ppm
+V2-33-Cs,V2-33,Cs133 (ppm),R33,Cs,8,8,Number,ppm
+V2-33-Ba,V2-33,Ba137 (ppm),S33,Ba,120,120,Number,ppm
+V2-33-Au,V2-33,Au197 (ppm),T33,Au,<6,6,Upper limit,ppm
+V2-34-Li,V2-34,Li7 (ppm),G34,Li,<62,62,Upper limit,ppm
+V2-34-Na,V2-34,Na23 (ppm),H34,Na,7200,7200,Number,ppm
+V2-34-Mg,V2-34,Mg24 (ppm),I34,Mg,310,310,Number,ppm
+V2-34-K,V2-34,K39 (ppm),J34,K,5300,5300,Number,ppm
+V2-34-Ca,V2-34,Ca44 (ppm),K34,Ca,6200,6200,Number,ppm
+V2-34-Ti,V2-34,Ti47 (ppm),L34,Ti,<79,79,Upper limit,ppm
+V2-34-Mn,V2-34,Mn55 (ppm),M34,Mn,<39,39,Upper limit,ppm
+V2-34-Fe,V2-34,Fe57 (ppm),N34,Fe,<1340,1340,Upper limit,ppm
+V2-34-As,V2-34,As75 (ppm),O34,As,<96,96,Upper limit,ppm
+V2-34-Rb,V2-34,Rb85 (ppm),P34,Rb,<6,6,Upper limit,ppm
+V2-34-Sr,V2-34,Sr88 (ppm),Q34,Sr,35,35,Number,ppm
+V2-34-Cs,V2-34,Cs133 (ppm),R34,Cs,<5,5,Upper limit,ppm
+V2-34-Ba,V2-34,Ba137 (ppm),S34,Ba,80,80,Number,ppm
+V2-34-Au,V2-34,Au197 (ppm),T34,Au,<14,14,Upper limit,ppm
+V2-35-Li,V2-35,Li7 (ppm),G35,Li,<13,13,Upper limit,ppm
+V2-35-Na,V2-35,Na23 (ppm),H35,Na,4000,4000,Number,ppm
+V2-35-Mg,V2-35,Mg24 (ppm),I35,Mg,2300,2300,Number,ppm
+V2-35-K,V2-35,K39 (ppm),J35,K,1900,1900,Number,ppm
+V2-35-Ca,V2-35,Ca44 (ppm),K35,Ca,6400,6400,Number,ppm
+V2-35-Ti,V2-35,Ti47 (ppm),L35,Ti,50,50,Number,ppm
+V2-35-Mn,V2-35,Mn55 (ppm),M35,Mn,50,50,Number,ppm
+V2-35-Fe,V2-35,Fe57 (ppm),N35,Fe,2800,2800,Number,ppm
+V2-35-As,V2-35,As75 (ppm),O35,As,<20,20,Upper limit,ppm
+V2-35-Rb,V2-35,Rb85 (ppm),P35,Rb,4,4,Number,ppm
+V2-35-Sr,V2-35,Sr88 (ppm),Q35,Sr,120,120,Number,ppm
+V2-35-Cs,V2-35,Cs133 (ppm),R35,Cs,5,5,Number,ppm
+V2-35-Ba,V2-35,Ba137 (ppm),S35,Ba,55,55,Number,ppm
+V2-35-Au,V2-35,Au197 (ppm),T35,Au,<2,2,Upper limit,ppm
+V2-36-Li,V2-36,Li7 (ppm),G36,Li,<34,34,Upper limit,ppm
+V2-36-Na,V2-36,Na23 (ppm),H36,Na,4800,4800,Number,ppm
+V2-36-Mg,V2-36,Mg24 (ppm),I36,Mg,4300,4300,Number,ppm
+V2-36-K,V2-36,K39 (ppm),J36,K,2300,2300,Number,ppm
+V2-36-Ca,V2-36,Ca44 (ppm),K36,Ca,2500,2500,Number,ppm
+V2-36-Ti,V2-36,Ti47 (ppm),L36,Ti,<53,53,Upper limit,ppm
+V2-36-Mn,V2-36,Mn55 (ppm),M36,Mn,<19,19,Upper limit,ppm
+V2-36-Fe,V2-36,Fe57 (ppm),N36,Fe,2000,2000,Number,ppm
+V2-36-As,V2-36,As75 (ppm),O36,As,<50,50,Upper limit,ppm
+V2-36-Rb,V2-36,Rb85 (ppm),P36,Rb,8,8,Number,ppm
+V2-36-Sr,V2-36,Sr88 (ppm),Q36,Sr,45,45,Number,ppm
+V2-36-Cs,V2-36,Cs133 (ppm),R36,Cs,10,10,Number,ppm
+V2-36-Ba,V2-36,Ba137 (ppm),S36,Ba,150,150,Number,ppm
+V2-36-Au,V2-36,Au197 (ppm),T36,Au,<7,7,Upper limit,ppm
+V2-37-Li,V2-37,Li7 (ppm),G37,Li,<8,8,Upper limit,ppm
+V2-37-Na,V2-37,Na23 (ppm),H37,Na,13000,13000,Number,ppm
+V2-37-Mg,V2-37,Mg24 (ppm),I37,Mg,120,120,Number,ppm
+V2-37-K,V2-37,K39 (ppm),J37,K,710,710,Number,ppm
+V2-37-Ca,V2-37,Ca44 (ppm),K37,Ca,3400,3400,Number,ppm
+V2-37-Ti,V2-37,Ti47 (ppm),L37,Ti,<12,12,Upper limit,ppm
+V2-37-Mn,V2-37,Mn55 (ppm),M37,Mn,10,10,Number,ppm
+V2-37-Fe,V2-37,Fe57 (ppm),N37,Fe,250,250,Number,ppm
+V2-37-As,V2-37,As75 (ppm),O37,As,<12,12,Upper limit,ppm
+V2-37-Rb,V2-37,Rb85 (ppm),P37,Rb,2,2,Number,ppm
+V2-37-Sr,V2-37,Sr88 (ppm),Q37,Sr,35,35,Number,ppm
+V2-37-Cs,V2-37,Cs133 (ppm),R37,Cs,6,6,Number,ppm
+V2-37-Ba,V2-37,Ba137 (ppm),S37,Ba,70,70,Number,ppm
+V2-37-Au,V2-37,Au197 (ppm),T37,Au,<2,2,Upper limit,ppm
+V2-38-Li,V2-38,Li7 (ppm),G38,Li,10,10,Number,ppm
+V2-38-Na,V2-38,Na23 (ppm),H38,Na,4300,4300,Number,ppm
+V2-38-Mg,V2-38,Mg24 (ppm),I38,Mg,2000,2000,Number,ppm
+V2-38-K,V2-38,K39 (ppm),J38,K,1700,1700,Number,ppm
+V2-38-Ca,V2-38,Ca44 (ppm),K38,Ca,5500,5500,Number,ppm
+V2-38-Ti,V2-38,Ti47 (ppm),L38,Ti,110,110,Number,ppm
+V2-38-Mn,V2-38,Mn55 (ppm),M38,Mn,70,70,Number,ppm
+V2-38-Fe,V2-38,Fe57 (ppm),N38,Fe,2000,2000,Number,ppm
+V2-38-As,V2-38,As75 (ppm),O38,As,<13,13,Upper limit,ppm
+V2-38-Rb,V2-38,Rb85 (ppm),P38,Rb,6,6,Number,ppm
+V2-38-Sr,V2-38,Sr88 (ppm),Q38,Sr,90,90,Number,ppm
+V2-38-Cs,V2-38,Cs133 (ppm),R38,Cs,2,2,Number,ppm
+V2-38-Ba,V2-38,Ba137 (ppm),S38,Ba,100,100,Number,ppm
+V2-38-Au,V2-38,Au197 (ppm),T38,Au,<2,2,Upper limit,ppm
+V2-39-Li,V2-39,Li7 (ppm),G39,Li,<13,13,Upper limit,ppm
+V2-39-Na,V2-39,Na23 (ppm),H39,Na,6700,6700,Number,ppm
+V2-39-Mg,V2-39,Mg24 (ppm),I39,Mg,830,830,Number,ppm
+V2-39-K,V2-39,K39 (ppm),J39,K,2300,2300,Number,ppm
+V2-39-Ca,V2-39,Ca44 (ppm),K39,Ca,5400,5400,Number,ppm
+V2-39-Ti,V2-39,Ti47 (ppm),L39,Ti,250,250,Number,ppm
+V2-39-Mn,V2-39,Mn55 (ppm),M39,Mn,50,50,Number,ppm
+V2-39-Fe,V2-39,Fe57 (ppm),N39,Fe,1800,1800,Number,ppm
+V2-39-As,V2-39,As75 (ppm),O39,As,20,20,Number,ppm
+V2-39-Rb,V2-39,Rb85 (ppm),P39,Rb,30,30,Number,ppm
+V2-39-Sr,V2-39,Sr88 (ppm),Q39,Sr,25,25,Number,ppm
+V2-39-Cs,V2-39,Cs133 (ppm),R39,Cs,5,5,Number,ppm
+V2-39-Ba,V2-39,Ba137 (ppm),S39,Ba,50,50,Number,ppm
+V2-39-Au,V2-39,Au197 (ppm),T39,Au,<3,3,Upper limit,ppm
+V2-40-Li,V2-40,Li7 (ppm),G40,Li,<31,31,Upper limit,ppm
+V2-40-Na,V2-40,Na23 (ppm),H40,Na,2500,2500,Number,ppm
+V2-40-Mg,V2-40,Mg24 (ppm),I40,Mg,950,950,Number,ppm
+V2-40-K,V2-40,K39 (ppm),J40,K,5400,5400,Number,ppm
+V2-40-Ca,V2-40,Ca44 (ppm),K40,Ca,7100,7100,Number,ppm
+V2-40-Ti,V2-40,Ti47 (ppm),L40,Ti,140,140,Number,ppm
+V2-40-Mn,V2-40,Mn55 (ppm),M40,Mn,100,100,Number,ppm
+V2-40-Fe,V2-40,Fe57 (ppm),N40,Fe,4800,4800,Number,ppm
+V2-40-As,V2-40,As75 (ppm),O40,As,<48,48,Upper limit,ppm
+V2-40-Rb,V2-40,Rb85 (ppm),P40,Rb,10,10,Number,ppm
+V2-40-Sr,V2-40,Sr88 (ppm),Q40,Sr,90,90,Number,ppm
+V2-40-Cs,V2-40,Cs133 (ppm),R40,Cs,<2,2,Upper limit,ppm
+V2-40-Ba,V2-40,Ba137 (ppm),S40,Ba,320,320,Number,ppm
+V2-40-Au,V2-40,Au197 (ppm),T40,Au,<5,5,Upper limit,ppm
+V3-2-Li,V3-2,Li7/Na23,H2,Li,1.6400000000000001E-2,0.0164,Number,ratio to Na23
+V3-2-Mg,V3-2,Mg24/Na23,I2,Mg,0.1265,0.1265,Number,ratio to Na23
+V3-2-K,V3-2,K39/Na23,J2,K,1.5022,1.5022,Number,ratio to Na23
+V3-2-Ca,V3-2,Ca44/Na23,K2,Ca,9.3700000000000006E-2,0.0937,Number,ratio to Na23
+V3-2-Ti,V3-2,Ti47/Na23,L2,Ti,1.0699999999999999E-2,0.0107,Number,ratio to Na23
+V3-2-Fe,V3-2,Fe57/Na23,M2,Fe,3.6600000000000001E-2,0.0366,Number,ratio to Na23
+V3-2-As,V3-2,As75/Na23,N2,As,5.0000000000000001E-4,0.0005,Number,ratio to Na23
+V3-2-Rb,V3-2,Rb85/Na23,O2,Rb,2.5000000000000001E-3,0.0025,Number,ratio to Na23
+V3-2-Sr,V3-2,Sr88/Na23,P2,Sr,1.89E-2,0.0189,Number,ratio to Na23
+V3-2-Cs,V3-2,Cs133/Na23,Q2,Cs,1.0000000000000001E-5,1e-05,Number,ratio to Na23
+V3-2-Ba,V3-2,Ba137/Na23,R2,Ba,3.3300000000000003E-2,0.0333,Number,ratio to Na23
+V3-2-Au,V3-2,Au197/Na23,S2,Au,LOD,,LOD,ratio to Na23
+V3-3-Li,V3-3,Li7/Na23,H3,Li,1.18E-2,0.0118,Number,ratio to Na23
+V3-3-Mg,V3-3,Mg24/Na23,I3,Mg,0.15970000000000001,0.1597,Number,ratio to Na23
+V3-3-K,V3-3,K39/Na23,J3,K,0.64870000000000005,0.6487,Number,ratio to Na23
+V3-3-Ca,V3-3,Ca44/Na23,K3,Ca,9.4100000000000003E-2,0.0941,Number,ratio to Na23
+V3-3-Ti,V3-3,Ti47/Na23,L3,Ti,8.8000000000000005E-3,0.0088,Number,ratio to Na23
+V3-3-Fe,V3-3,Fe57/Na23,M3,Fe,3.3300000000000003E-2,0.0333,Number,ratio to Na23
+V3-3-As,V3-3,As75/Na23,N3,As,3.0999999999999999E-3,0.0031,Number,ratio to Na23
+V3-3-Rb,V3-3,Rb85/Na23,O3,Rb,2.9999999999999997E-4,0.0003,Number,ratio to Na23
+V3-3-Sr,V3-3,Sr88/Na23,P3,Sr,2.1499999999999998E-2,0.0215,Number,ratio to Na23
+V3-3-Cs,V3-3,Cs133/Na23,Q3,Cs,4.0000000000000002E-4,0.0004,Number,ratio to Na23
+V3-3-Ba,V3-3,Ba137/Na23,R3,Ba,3.2000000000000001E-2,0.032,Number,ratio to Na23
+V3-3-Au,V3-3,Au197/Na23,S3,Au,LOD,,LOD,ratio to Na23
+V3-4-Li,V3-4,Li7/Na23,H4,Li,9.1999999999999998E-3,0.0092,Number,ratio to Na23
+V3-4-Mg,V3-4,Mg24/Na23,I4,Mg,0.2127,0.2127,Number,ratio to Na23
+V3-4-K,V3-4,K39/Na23,J4,K,0.19769999999999999,0.1977,Number,ratio to Na23
+V3-4-Ca,V3-4,Ca44/Na23,K4,Ca,3.4799999999999998E-2,0.0348,Number,ratio to Na23
+V3-4-Ti,V3-4,Ti47/Na23,L4,Ti,1.4E-3,0.0014,Number,ratio to Na23
+V3-4-Fe,V3-4,Fe57/Na23,M4,Fe,7.4000000000000003E-3,0.0074,Number,ratio to Na23
+V3-4-As,V3-4,As75/Na23,N4,As,LOD,,LOD,ratio to Na23
+V3-4-Rb,V3-4,Rb85/Na23,O4,Rb,2.0000000000000001E-4,0.0002,Number,ratio to Na23
+V3-4-Sr,V3-4,Sr88/Na23,P4,Sr,5.7999999999999996E-3,0.0058,Number,ratio to Na23
+V3-4-Cs,V3-4,Cs133/Na23,Q4,Cs,2.0000000000000001E-4,0.0002,Number,ratio to Na23
+V3-4-Ba,V3-4,Ba137/Na23,R4,Ba,2.8E-3,0.0028,Number,ratio to Na23
+V3-4-Au,V3-4,Au197/Na23,S4,Au,LOD,,LOD,ratio to Na23
+V3-5-Li,V3-5,Li7/Na23,H5,Li,1.2999999999999999E-2,0.013,Number,ratio to Na23
+V3-5-Mg,V3-5,Mg24/Na23,I5,Mg,0.12839999999999999,0.1284,Number,ratio to Na23
+V3-5-K,V3-5,K39/Na23,J5,K,1.6697,1.6697,Number,ratio to Na23
+V3-5-Ca,V3-5,Ca44/Na23,K5,Ca,3.2599999999999997E-2,0.0326,Number,ratio to Na23
+V3-5-Ti,V3-5,Ti47/Na23,L5,Ti,2.5000000000000001E-3,0.0025,Number,ratio to Na23
+V3-5-Fe,V3-5,Fe57/Na23,M5,Fe,9.7999999999999997E-3,0.0098,Number,ratio to Na23
+V3-5-As,V3-5,As75/Na23,N5,As,LOD,,LOD,ratio to Na23
+V3-5-Rb,V3-5,Rb85/Na23,O5,Rb,3.30851813706578E-3,0.00330851813706578,Number,ratio to Na23
+V3-5-Sr,V3-5,Sr88/Na23,P5,Sr,1.6299999999999999E-2,0.0163,Number,ratio to Na23
+V3-5-Cs,V3-5,Cs133/Na23,Q5,Cs,6.9999999999999999E-4,0.0007,Number,ratio to Na23
+V3-5-Ba,V3-5,Ba137/Na23,R5,Ba,7.1000000000000004E-3,0.0071,Number,ratio to Na23
+V3-5-Au,V3-5,Au197/Na23,S5,Au,LOD,,LOD,ratio to Na23
+V3-6-Li,V3-6,Li7/Na23,H6,Li,1.567E-2,0.01567,Number,ratio to Na23
+V3-6-Mg,V3-6,Mg24/Na23,I6,Mg,0.1149,0.1149,Number,ratio to Na23
+V3-6-K,V3-6,K39/Na23,J6,K,0.90720000000000001,0.9072,Number,ratio to Na23
+V3-6-Ca,V3-6,Ca44/Na23,K6,Ca,4.5400000000000003E-2,0.0454,Number,ratio to Na23
+V3-6-Ti,V3-6,Ti47/Na23,L6,Ti,7.7000000000000002E-3,0.0077,Number,ratio to Na23
+V3-6-Fe,V3-6,Fe57/Na23,M6,Fe,2.9399999999999999E-2,0.0294,Number,ratio to Na23
+V3-6-As,V3-6,As75/Na23,N6,As,2.9999999999999997E-4,0.0003,Number,ratio to Na23
+V3-6-Rb,V3-6,Rb85/Na23,O6,Rb,2.0999999999999999E-3,0.0021,Number,ratio to Na23
+V3-6-Sr,V3-6,Sr88/Na23,P6,Sr,1.5699999999999999E-2,0.0157,Number,ratio to Na23
+V3-6-Cs,V3-6,Cs133/Na23,Q6,Cs,2.9999999999999997E-4,0.0003,Number,ratio to Na23
+V3-6-Ba,V3-6,Ba137/Na23,R6,Ba,2.1000000000000001E-2,0.021,Number,ratio to Na23
+V3-6-Au,V3-6,Au197/Na23,S6,Au,LOD,,LOD,ratio to Na23
+V3-7-Li,V3-7,Li7/Na23,H7,Li,5.1000000000000004E-3,0.0051,Number,ratio to Na23
+V3-7-Mg,V3-7,Mg24/Na23,I7,Mg,3.78E-2,0.0378,Number,ratio to Na23
+V3-7-K,V3-7,K39/Na23,J7,K,0.43459999999999999,0.4346,Number,ratio to Na23
+V3-7-Ca,V3-7,Ca44/Na23,K7,Ca,1.43E-2,0.0143,Number,ratio to Na23
+V3-7-Ti,V3-7,Ti47/Na23,L7,Ti,8.9999999999999998E-4,0.0009,Number,ratio to Na23
+V3-7-Fe,V3-7,Fe57/Na23,M7,Fe,5.8999999999999999E-3,0.0059,Number,ratio to Na23
+V3-7-As,V3-7,As75/Na23,N7,As,LOD,,LOD,ratio to Na23
+V3-7-Rb,V3-7,Rb85/Na23,O7,Rb,5.0000000000000001E-4,0.0005,Number,ratio to Na23
+V3-7-Sr,V3-7,Sr88/Na23,P7,Sr,3.0000000000000001E-3,0.003,Number,ratio to Na23
+V3-7-Cs,V3-7,Cs133/Na23,Q7,Cs,1.4E-3,0.0014,Number,ratio to Na23
+V3-7-Ba,V3-7,Ba137/Na23,R7,Ba,4.1999999999999997E-3,0.0042,Number,ratio to Na23
+V3-7-Au,V3-7,Au197/Na23,S7,Au,LOD,,LOD,ratio to Na23
+V3-8-Li,V3-8,Li7/Na23,H8,Li,2.1100000000000001E-2,0.0211,Number,ratio to Na23
+V3-8-Mg,V3-8,Mg24/Na23,I8,Mg,0.39729999999999999,0.3973,Number,ratio to Na23
+V3-8-K,V3-8,K39/Na23,J8,K,0.85050000000000003,0.8505,Number,ratio to Na23
+V3-8-Ca,V3-8,Ca44/Na23,K8,Ca,0.24809999999999999,0.2481,Number,ratio to Na23
+V3-8-Ti,V3-8,Ti47/Na23,L8,Ti,6.1000000000000004E-3,0.0061,Number,ratio to Na23
+V3-8-Fe,V3-8,Fe57/Na23,M8,Fe,3.4799999999999998E-2,0.0348,Number,ratio to Na23
+V3-8-As,V3-8,As75/Na23,N8,As,1.6999999999999999E-3,0.0017,Number,ratio to Na23
+V3-8-Rb,V3-8,Rb85/Na23,O8,Rb,1.4E-3,0.0014,Number,ratio to Na23
+V3-8-Sr,V3-8,Sr88/Na23,P8,Sr,2.4899999999999999E-2,0.0249,Number,ratio to Na23
+V3-8-Cs,V3-8,Cs133/Na23,Q8,Cs,2.0000000000000001E-4,0.0002,Number,ratio to Na23
+V3-8-Ba,V3-8,Ba137/Na23,R8,Ba,4.3E-3,0.0043,Number,ratio to Na23
+V3-8-Au,V3-8,Au197/Na23,S8,Au,LOD,,LOD,ratio to Na23
+V3-9-Li,V3-9,Li7/Na23,H9,Li,LOD,,LOD,ratio to Na23
+V3-9-Mg,V3-9,Mg24/Na23,I9,Mg,3.3399999999999999E-2,0.0334,Number,ratio to Na23
+V3-9-K,V3-9,K39/Na23,J9,K,1.6406000000000001,1.6406,Number,ratio to Na23
+V3-9-Ca,V3-9,Ca44/Na23,K9,Ca,0.20649999999999999,0.2065,Number,ratio to Na23
+V3-9-Ti,V3-9,Ti47/Na23,L9,Ti,2.0000000000000001E-4,0.0002,Number,ratio to Na23
+V3-9-Fe,V3-9,Fe57/Na23,M9,Fe,3.0000000000000001E-3,0.003,Number,ratio to Na23
+V3-9-As,V3-9,As75/Na23,N9,As,LOD,,LOD,ratio to Na23
+V3-9-Rb,V3-9,Rb85/Na23,O9,Rb,2.5000000000000001E-3,0.0025,Number,ratio to Na23
+V3-9-Sr,V3-9,Sr88/Na23,P9,Sr,58.472499999999997,58.4725,Number,ratio to Na23
+V3-9-Cs,V3-9,Cs133/Na23,Q9,Cs,LOD,,LOD,ratio to Na23
+V3-9-Ba,V3-9,Ba137/Na23,R9,Ba,342.66180000000003,342.6618,Number,ratio to Na23
+V3-9-Au,V3-9,Au197/Na23,S9,Au,LOD,,LOD,ratio to Na23
+V3-10-Li,V3-10,Li7/Na23,H10,Li,LOD,,LOD,ratio to Na23
+V3-10-Mg,V3-10,Mg24/Na23,I10,Mg,5.8099999999999999E-2,0.0581,Number,ratio to Na23
+V3-10-K,V3-10,K39/Na23,J10,K,0.95240000000000002,0.9524,Number,ratio to Na23
+V3-10-Ca,V3-10,Ca44/Na23,K10,Ca,0.21410000000000001,0.2141,Number,ratio to Na23
+V3-10-Ti,V3-10,Ti47/Na23,L10,Ti,2.0999999999999999E-3,0.0021,Number,ratio to Na23
+V3-10-Fe,V3-10,Fe57/Na23,M10,Fe,3.8E-3,0.0038,Number,ratio to Na23
+V3-10-As,V3-10,As75/Na23,N10,As,4.0000000000000002E-4,0.0004,Number,ratio to Na23
+V3-10-Rb,V3-10,Rb85/Na23,O10,Rb,6.3E-3,0.0063,Number,ratio to Na23
+V3-10-Sr,V3-10,Sr88/Na23,P10,Sr,45.261600000000001,45.2616,Number,ratio to Na23
+V3-10-Cs,V3-10,Cs133/Na23,Q10,Cs,5.9999999999999995E-4,0.0006,Number,ratio to Na23
+V3-10-Ba,V3-10,Ba137/Na23,R10,Ba,273.26839999999999,273.2684,Number,ratio to Na23
+V3-10-Au,V3-10,Au197/Na23,S10,Au,LOD,,LOD,ratio to Na23
+V3-11-Li,V3-11,Li7/Na23,H11,Li,4.5999999999999999E-3,0.0046,Number,ratio to Na23
+V3-11-Mg,V3-11,Mg24/Na23,I11,Mg,2.98E-2,0.0298,Number,ratio to Na23
+V3-11-K,V3-11,K39/Na23,J11,K,0.06,0.06,Number,ratio to Na23
+V3-11-Ca,V3-11,Ca44/Na23,K11,Ca,2.8258999999999999,2.8259,Number,ratio to Na23
+V3-11-Ti,V3-11,Ti47/Na23,L11,Ti,LOD,,LOD,ratio to Na23
+V3-11-Fe,V3-11,Fe57/Na23,M11,Fe,6.6E-3,0.0066,Number,ratio to Na23
+V3-11-As,V3-11,As75/Na23,N11,As,8.9999999999999998E-4,0.0009,Number,ratio to Na23
+V3-11-Rb,V3-11,Rb85/Na23,O11,Rb,2.9999999999999997E-4,0.0003,Number,ratio to Na23
+V3-11-Sr,V3-11,Sr88/Na23,P11,Sr,6.2E-2,0.062,Number,ratio to Na23
+V3-11-Cs,V3-11,Cs133/Na23,Q11,Cs,4.0000000000000002E-4,0.0004,Number,ratio to Na23
+V3-11-Ba,V3-11,Ba137/Na23,R11,Ba,6.9999999999999999E-4,0.0007,Number,ratio to Na23
+V3-11-Au,V3-11,Au197/Na23,S11,Au,LOD,,LOD,ratio to Na23
+V3-12-Li,V3-12,Li7/Na23,H12,Li,5.0000000000000001E-4,0.0005,Number,ratio to Na23
+V3-12-Mg,V3-12,Mg24/Na23,I12,Mg,0.44619999999999999,0.4462,Number,ratio to Na23
+V3-12-K,V3-12,K39/Na23,J12,K,0.3805,0.3805,Number,ratio to Na23
+V3-12-Ca,V3-12,Ca44/Na23,K12,Ca,9.1678999999999995,9.1679,Number,ratio to Na23
+V3-12-Ti,V3-12,Ti47/Na23,L12,Ti,6.4000000000000003E-3,0.0064,Number,ratio to Na23
+V3-12-Fe,V3-12,Fe57/Na23,M12,Fe,9.0200000000000002E-2,0.0902,Number,ratio to Na23
+V3-12-As,V3-12,As75/Na23,N12,As,2.3999999999999998E-3,0.0024,Number,ratio to Na23
+V3-12-Rb,V3-12,Rb85/Na23,O12,Rb,8.9999999999999998E-4,0.0009,Number,ratio to Na23
+V3-12-Sr,V3-12,Sr88/Na23,P12,Sr,0.29310000000000003,0.2931,Number,ratio to Na23
+V3-12-Cs,V3-12,Cs133/Na23,Q12,Cs,2.9999999999999997E-4,0.0003,Number,ratio to Na23
+V3-12-Ba,V3-12,Ba137/Na23,R12,Ba,3.8E-3,0.0038,Number,ratio to Na23
+V3-12-Au,V3-12,Au197/Na23,S12,Au,LOD,,LOD,ratio to Na23
+V3-13-Li,V3-13,Li7/Na23,H13,Li,4.0000000000000001E-3,0.004,Number,ratio to Na23
+V3-13-Mg,V3-13,Mg24/Na23,I13,Mg,1.8890000000000001E-2,0.01889,Number,ratio to Na23
+V3-13-K,V3-13,K39/Na23,J13,K,6.4000000000000001E-2,0.064,Number,ratio to Na23
+V3-13-Ca,V3-13,Ca44/Na23,K13,Ca,2.2959000000000001,2.2959,Number,ratio to Na23
+V3-13-Ti,V3-13,Ti47/Na23,L13,Ti,LOD,,LOD,ratio to Na23
+V3-13-Fe,V3-13,Fe57/Na23,M13,Fe,4.1999999999999997E-3,0.0042,Number,ratio to Na23
+V3-13-As,V3-13,As75/Na23,N13,As,2.0000000000000001E-4,0.0002,Number,ratio to Na23
+V3-13-Rb,V3-13,Rb85/Na23,O13,Rb,5.0000000000000001E-4,0.0005,Number,ratio to Na23
+V3-13-Sr,V3-13,Sr88/Na23,P13,Sr,3.1300000000000001E-2,0.0313,Number,ratio to Na23
+V3-13-Cs,V3-13,Cs133/Na23,Q13,Cs,2.9999999999999997E-4,0.0003,Number,ratio to Na23
+V3-13-Ba,V3-13,Ba137/Na23,R13,Ba,5.0000000000000001E-4,0.0005,Number,ratio to Na23
+V3-13-Au,V3-13,Au197/Na23,S13,Au,LOD,,LOD,ratio to Na23
+V3-14-Li,V3-14,Li7/Na23,H14,Li,2.8999999999999998E-3,0.0029,Number,ratio to Na23
+V3-14-Mg,V3-14,Mg24/Na23,I14,Mg,7.8E-2,0.078,Number,ratio to Na23
+V3-14-K,V3-14,K39/Na23,J14,K,0.1011,0.1011,Number,ratio to Na23
+V3-14-Ca,V3-14,Ca44/Na23,K14,Ca,6.6695000000000002,6.6695,Number,ratio to Na23
+V3-14-Ti,V3-14,Ti47/Na23,L14,Ti,LOD,,LOD,ratio to Na23
+V3-14-Fe,V3-14,Fe57/Na23,M14,Fe,1.5100000000000001E-2,0.0151,Number,ratio to Na23
+V3-14-As,V3-14,As75/Na23,N14,As,1E-3,0.001,Number,ratio to Na23
+V3-14-Rb,V3-14,Rb85/Na23,O14,Rb,4.0000000000000002E-4,0.0004,Number,ratio to Na23
+V3-14-Sr,V3-14,Sr88/Na23,P14,Sr,0.12939999999999999,0.1294,Number,ratio to Na23
+V3-14-Cs,V3-14,Cs133/Na23,Q14,Cs,2.9999999999999997E-4,0.0003,Number,ratio to Na23
+V3-14-Ba,V3-14,Ba137/Na23,R14,Ba,1.5E-3,0.0015,Number,ratio to Na23
+V3-14-Au,V3-14,Au197/Na23,S14,Au,LOD,,LOD,ratio to Na23
+V3-15-Li,V3-15,Li7/Na23,H15,Li,2.3999999999999998E-3,0.0024,Number,ratio to Na23
+V3-15-Mg,V3-15,Mg24/Na23,I15,Mg,1.5100000000000001E-2,0.0151,Number,ratio to Na23
+V3-15-K,V3-15,K39/Na23,J15,K,3.3799999999999997E-2,0.0338,Number,ratio to Na23
+V3-15-Ca,V3-15,Ca44/Na23,K15,Ca,4.7180999999999997,4.7181,Number,ratio to Na23
+V3-15-Ti,V3-15,Ti47/Na23,L15,Ti,LOD,,LOD,ratio to Na23
+V3-15-Fe,V3-15,Fe57/Na23,M15,Fe,3.3E-3,0.0033,Number,ratio to Na23
+V3-15-As,V3-15,As75/Na23,N15,As,1E-4,0.0001,Number,ratio to Na23
+V3-15-Rb,V3-15,Rb85/Na23,O15,Rb,1E-4,0.0001,Number,ratio to Na23
+V3-15-Sr,V3-15,Sr88/Na23,P15,Sr,1.4500000000000001E-2,0.0145,Number,ratio to Na23
+V3-15-Cs,V3-15,Cs133/Na23,Q15,Cs,LOD,,LOD,ratio to Na23
+V3-15-Ba,V3-15,Ba137/Na23,R15,Ba,1E-4,0.0001,Number,ratio to Na23
+V3-15-Au,V3-15,Au197/Na23,S15,Au,LOD,,LOD,ratio to Na23
+V3-16-Li,V3-16,Li7/Na23,H16,Li,4.0000000000000002E-4,0.0004,Number,ratio to Na23
+V3-16-Mg,V3-16,Mg24/Na23,I16,Mg,4.5100000000000001E-2,0.0451,Number,ratio to Na23
+V3-16-K,V3-16,K39/Na23,J16,K,7.0300000000000001E-2,0.0703,Number,ratio to Na23
+V3-16-Ca,V3-16,Ca44/Na23,K16,Ca,12.4414,12.4414,Number,ratio to Na23
+V3-16-Ti,V3-16,Ti47/Na23,L16,Ti,LOD,,LOD,ratio to Na23
+V3-16-Fe,V3-16,Fe57/Na23,M16,Fe,8.8999999999999999E-3,0.0089,Number,ratio to Na23
+V3-16-As,V3-16,As75/Na23,N16,As,1.1000000000000001E-3,0.0011,Number,ratio to Na23
+V3-16-Rb,V3-16,Rb85/Na23,O16,Rb,4.0000000000000002E-4,0.0004,Number,ratio to Na23
+V3-16-Sr,V3-16,Sr88/Na23,P16,Sr,4.48E-2,0.0448,Number,ratio to Na23
+V3-16-Cs,V3-16,Cs133/Na23,Q16,Cs,1.1000000000000001E-3,0.0011,Number,ratio to Na23
+V3-16-Ba,V3-16,Ba137/Na23,R16,Ba,1E-3,0.001,Number,ratio to Na23
+V3-16-Au,V3-16,Au197/Na23,S16,Au,LOD,,LOD,ratio to Na23
+V3-17-Li,V3-17,Li7/Na23,H17,Li,2.3999999999999998E-3,0.0024,Number,ratio to Na23
+V3-17-Mg,V3-17,Mg24/Na23,I17,Mg,6.4999999999999997E-3,0.0065,Number,ratio to Na23
+V3-17-K,V3-17,K39/Na23,J17,K,3.2099999999999997E-2,0.0321,Number,ratio to Na23
+V3-17-Ca,V3-17,Ca44/Na23,K17,Ca,1.742,1.742,Number,ratio to Na23
+V3-17-Ti,V3-17,Ti47/Na23,L17,Ti,LOD,,LOD,ratio to Na23
+V3-17-Fe,V3-17,Fe57/Na23,M17,Fe,1.2999999999999999E-3,0.0013,Number,ratio to Na23
+V3-17-As,V3-17,As75/Na23,N17,As,LOD,,LOD,ratio to Na23
+V3-17-Rb,V3-17,Rb85/Na23,O17,Rb,9.0000000000000006E-5,9e-05,Number,ratio to Na23
+V3-17-Sr,V3-17,Sr88/Na23,P17,Sr,7.1000000000000004E-3,0.0071,Number,ratio to Na23
+V3-17-Cs,V3-17,Cs133/Na23,Q17,Cs,1E-4,0.0001,Number,ratio to Na23
+V3-17-Ba,V3-17,Ba137/Na23,R17,Ba,1E-4,0.0001,Number,ratio to Na23
+V3-17-Au,V3-17,Au197/Na23,S17,Au,LOD,,LOD,ratio to Na23
+V3-18-Li,V3-18,Li7/Na23,H18,Li,1.6999999999999999E-3,0.0017,Number,ratio to Na23
+V3-18-Mg,V3-18,Mg24/Na23,I18,Mg,1.0699999999999999E-2,0.0107,Number,ratio to Na23
+V3-18-K,V3-18,K39/Na23,J18,K,0.15989999999999999,0.1599,Number,ratio to Na23
+V3-18-Ca,V3-18,Ca44/Na23,K18,Ca,2.3664999999999998,2.3665,Number,ratio to Na23
+V3-18-Ti,V3-18,Ti47/Na23,L18,Ti,LOD,,LOD,ratio to Na23
+V3-18-Fe,V3-18,Fe57/Na23,M18,Fe,2.0999999999999999E-3,0.0021,Number,ratio to Na23
+V3-18-As,V3-18,As75/Na23,N18,As,LOD,,LOD,ratio to Na23
+V3-18-Rb,V3-18,Rb85/Na23,O18,Rb,5.9999999999999995E-4,0.0006,Number,ratio to Na23
+V3-18-Sr,V3-18,Sr88/Na23,P18,Sr,2.1100000000000001E-2,0.0211,Number,ratio to Na23
+V3-18-Cs,V3-18,Cs133/Na23,Q18,Cs,8.0000000000000004E-4,0.0008,Number,ratio to Na23
+V3-18-Ba,V3-18,Ba137/Na23,R18,Ba,2.0000000000000001E-4,0.0002,Number,ratio to Na23
+V3-18-Au,V3-18,Au197/Na23,S18,Au,LOD,,LOD,ratio to Na23
+V3-19-Li,V3-19,Li7/Na23,H19,Li,2E-3,0.002,Number,ratio to Na23
+V3-19-Mg,V3-19,Mg24/Na23,I19,Mg,1.0699999999999999E-2,0.0107,Number,ratio to Na23
+V3-19-K,V3-19,K39/Na23,J19,K,4.8000000000000001E-2,0.048,Number,ratio to Na23
+V3-19-Ca,V3-19,Ca44/Na23,K19,Ca,3.5914000000000001,3.5914,Number,ratio to Na23
+V3-19-Ti,V3-19,Ti47/Na23,L19,Ti,LOD,,LOD,ratio to Na23
+V3-19-Fe,V3-19,Fe57/Na23,M19,Fe,3.3999999999999998E-3,0.0034,Number,ratio to Na23
+V3-19-As,V3-19,As75/Na23,N19,As,4.0000000000000002E-4,0.0004,Number,ratio to Na23
+V3-19-Rb,V3-19,Rb85/Na23,O19,Rb,LOD,,LOD,ratio to Na23
+V3-19-Sr,V3-19,Sr88/Na23,P19,Sr,1.83E-2,0.0183,Number,ratio to Na23
+V3-19-Cs,V3-19,Cs133/Na23,Q19,Cs,1E-4,0.0001,Number,ratio to Na23
+V3-19-Ba,V3-19,Ba137/Na23,R19,Ba,5.0000000000000001E-4,0.0005,Number,ratio to Na23
+V3-19-Au,V3-19,Au197/Na23,S19,Au,LOD,,LOD,ratio to Na23
+V3-20-Li,V3-20,Li7/Na23,H20,Li,8.9999999999999998E-4,0.0009,Number,ratio to Na23
+V3-20-Mg,V3-20,Mg24/Na23,I20,Mg,1.18E-2,0.0118,Number,ratio to Na23
+V3-20-K,V3-20,K39/Na23,J20,K,6.7999999999999996E-3,0.0068,Number,ratio to Na23
+V3-20-Ca,V3-20,Ca44/Na23,K20,Ca,3.8839999999999999,3.884,Number,ratio to Na23
+V3-20-Ti,V3-20,Ti47/Na23,L20,Ti,LOD,,LOD,ratio to Na23
+V3-20-Fe,V3-20,Fe57/Na23,M20,Fe,2.3E-3,0.0023,Number,ratio to Na23
+V3-20-As,V3-20,As75/Na23,N20,As,1E-4,0.0001,Number,ratio to Na23
+V3-20-Rb,V3-20,Rb85/Na23,O20,Rb,LOD,,LOD,ratio to Na23
+V3-20-Sr,V3-20,Sr88/Na23,P20,Sr,1.4999999999999999E-2,0.015,Number,ratio to Na23
+V3-20-Cs,V3-20,Cs133/Na23,Q20,Cs,LOD,,LOD,ratio to Na23
+V3-20-Ba,V3-20,Ba137/Na23,R20,Ba,2.9999999999999997E-4,0.0003,Number,ratio to Na23
+V3-20-Au,V3-20,Au197/Na23,S20,Au,LOD,,LOD,ratio to Na23
+V3-21-Li,V3-21,Li7/Na23,H21,Li,0.03,0.03,Number,ratio to Na23
+V3-21-Mg,V3-21,Mg24/Na23,I21,Mg,3.8699999999999998E-2,0.0387,Number,ratio to Na23
+V3-21-K,V3-21,K39/Na23,J21,K,4.6399999999999997E-2,0.0464,Number,ratio to Na23
+V3-21-Ca,V3-21,Ca44/Na23,K21,Ca,5.6124999999999998,5.6125,Number,ratio to Na23
+V3-21-Ti,V3-21,Ti47/Na23,L21,Ti,1E-4,0.0001,Number,ratio to Na23
+V3-21-Fe,V3-21,Fe57/Na23,M21,Fe,6.3E-3,0.0063,Number,ratio to Na23
+V3-21-As,V3-21,As75/Na23,N21,As,LOD,,LOD,ratio to Na23
+V3-21-Rb,V3-21,Rb85/Na23,O21,Rb,5.9999999999999995E-4,0.0006,Number,ratio to Na23
+V3-21-Sr,V3-21,Sr88/Na23,P21,Sr,8.8700000000000001E-2,0.0887,Number,ratio to Na23
+V3-21-Cs,V3-21,Cs133/Na23,Q21,Cs,4.0000000000000002E-4,0.0004,Number,ratio to Na23
+V3-21-Ba,V3-21,Ba137/Na23,R21,Ba,8.2799999999999999E-2,0.0828,Number,ratio to Na23
+V3-21-Au,V3-21,Au197/Na23,S21,Au,LOD,,LOD,ratio to Na23
+V3-22-Li,V3-22,Li7/Na23,H22,Li,3.1E-2,0.031,Number,ratio to Na23
+V3-22-Mg,V3-22,Mg24/Na23,I22,Mg,0.84099999999999997,0.841,Number,ratio to Na23
+V3-22-K,V3-22,K39/Na23,J22,K,7.1499999999999994E-2,0.0715,Number,ratio to Na23
+V3-22-Ca,V3-22,Ca44/Na23,K22,Ca,22.9253,22.9253,Number,ratio to Na23
+V3-22-Ti,V3-22,Ti47/Na23,L22,Ti,LOD,,LOD,ratio to Na23
+V3-22-Fe,V3-22,Fe57/Na23,M22,Fe,8.72E-2,0.0872,Number,ratio to Na23
+V3-22-As,V3-22,As75/Na23,N22,As,5.9999999999999995E-4,0.0006,Number,ratio to Na23
+V3-22-Rb,V3-22,Rb85/Na23,O22,Rb,1E-4,0.0001,Number,ratio to Na23
+V3-22-Sr,V3-22,Sr88/Na23,P22,Sr,3.3067000000000002,3.3067,Number,ratio to Na23
+V3-22-Cs,V3-22,Cs133/Na23,Q22,Cs,5.9999999999999995E-4,0.0006,Number,ratio to Na23
+V3-22-Ba,V3-22,Ba137/Na23,R22,Ba,2.3999999999999998E-3,0.0024,Number,ratio to Na23
+V3-22-Au,V3-22,Au197/Na23,S22,Au,LOD,,LOD,ratio to Na23
+V3-23-Li,V3-23,Li7/Na23,H23,Li,5.9999999999999995E-4,0.0006,Number,ratio to Na23
+V3-23-Mg,V3-23,Mg24/Na23,I23,Mg,0.42299999999999999,0.423,Number,ratio to Na23
+V3-23-K,V3-23,K39/Na23,J23,K,0.98560000000000003,0.9856,Number,ratio to Na23
+V3-23-Ca,V3-23,Ca44/Na23,K23,Ca,6.6288999999999998,6.6289,Number,ratio to Na23
+V3-23-Ti,V3-23,Ti47/Na23,L23,Ti,1E-4,0.0001,Number,ratio to Na23
+V3-23-Fe,V3-23,Fe57/Na23,M23,Fe,4.4900000000000002E-2,0.0449,Number,ratio to Na23
+V3-23-As,V3-23,As75/Na23,N23,As,LOD,,LOD,ratio to Na23
+V3-23-Rb,V3-23,Rb85/Na23,O23,Rb,5.9999999999999995E-4,0.0006,Number,ratio to Na23
+V3-23-Sr,V3-23,Sr88/Na23,P23,Sr,0.69699999999999995,0.697,Number,ratio to Na23
+V3-23-Cs,V3-23,Cs133/Na23,Q23,Cs,1E-4,0.0001,Number,ratio to Na23
+V3-23-Ba,V3-23,Ba137/Na23,R23,Ba,2.0000000000000001E-4,0.0002,Number,ratio to Na23
+V3-23-Au,V3-23,Au197/Na23,S23,Au,LOD,,LOD,ratio to Na23
+V3-24-Li,V3-24,Li7/Na23,H24,Li,2.0000000000000001E-4,0.0002,Number,ratio to Na23
+V3-24-Mg,V3-24,Mg24/Na23,I24,Mg,1.1499999999999999,1.15,Number,ratio to Na23
+V3-24-K,V3-24,K39/Na23,J24,K,2.0341,2.0341,Number,ratio to Na23
+V3-24-Ca,V3-24,Ca44/Na23,K24,Ca,15.3881,15.3881,Number,ratio to Na23
+V3-24-Ti,V3-24,Ti47/Na23,L24,Ti,1.1000000000000001E-3,0.0011,Number,ratio to Na23
+V3-24-Fe,V3-24,Fe57/Na23,M24,Fe,0.12709999999999999,0.1271,Number,ratio to Na23
+V3-24-As,V3-24,As75/Na23,N24,As,LOD,,LOD,ratio to Na23
+V3-24-Rb,V3-24,Rb85/Na23,O24,Rb,2.2000000000000001E-3,0.0022,Number,ratio to Na23
+V3-24-Sr,V3-24,Sr88/Na23,P24,Sr,1.5045999999999999,1.5046,Number,ratio to Na23
+V3-24-Cs,V3-24,Cs133/Na23,Q24,Cs,LOD,,LOD,ratio to Na23
+V3-24-Ba,V3-24,Ba137/Na23,R24,Ba,5.9999999999999995E-4,0.0006,Number,ratio to Na23
+V3-24-Au,V3-24,Au197/Na23,S24,Au,LOD,,LOD,ratio to Na23
+V3-25-Li,V3-25,Li7/Na23,H25,Li,5.0000000000000001E-4,0.0005,Number,ratio to Na23
+V3-25-Mg,V3-25,Mg24/Na23,I25,Mg,2.5899999999999999E-2,0.0259,Number,ratio to Na23
+V3-25-K,V3-25,K39/Na23,J25,K,9.35E-2,0.0935,Number,ratio to Na23
+V3-25-Ca,V3-25,Ca44/Na23,K25,Ca,0.75856000000000001,0.75856,Number,ratio to Na23
+V3-25-Ti,V3-25,Ti47/Na23,L25,Ti,LOD,,LOD,ratio to Na23
+V3-25-Fe,V3-25,Fe57/Na23,M25,Fe,6.1000000000000004E-3,0.0061,Number,ratio to Na23
+V3-25-As,V3-25,As75/Na23,N25,As,LOD,,LOD,ratio to Na23
+V3-25-Rb,V3-25,Rb85/Na23,O25,Rb,6.9999999999999999E-4,0.0007,Number,ratio to Na23
+V3-25-Sr,V3-25,Sr88/Na23,P25,Sr,3.2000000000000002E-3,0.0032,Number,ratio to Na23
+V3-25-Cs,V3-25,Cs133/Na23,Q25,Cs,1E-4,0.0001,Number,ratio to Na23
+V3-25-Ba,V3-25,Ba137/Na23,R25,Ba,LOD,,LOD,ratio to Na23
+V3-25-Au,V3-25,Au197/Na23,S25,Au,LOD,,LOD,ratio to Na23
+V3-26-Li,V3-26,Li7/Na23,H26,Li,8.0000000000000004E-4,0.0008,Number,ratio to Na23
+V3-26-Mg,V3-26,Mg24/Na23,I26,Mg,0.1389,0.1389,Number,ratio to Na23
+V3-26-K,V3-26,K39/Na23,J26,K,0.13009999999999999,0.1301,Number,ratio to Na23
+V3-26-Ca,V3-26,Ca44/Na23,K26,Ca,3.4542999999999999,3.4543,Number,ratio to Na23
+V3-26-Ti,V3-26,Ti47/Na23,L26,Ti,LOD,,LOD,ratio to Na23
+V3-26-Fe,V3-26,Fe57/Na23,M26,Fe,2.8899999999999999E-2,0.0289,Number,ratio to Na23
+V3-26-As,V3-26,As75/Na23,N26,As,LOD,,LOD,ratio to Na23
+V3-26-Rb,V3-26,Rb85/Na23,O26,Rb,8.0000000000000004E-4,0.0008,Number,ratio to Na23
+V3-26-Sr,V3-26,Sr88/Na23,P26,Sr,1.46E-2,0.0146,Number,ratio to Na23
+V3-26-Cs,V3-26,Cs133/Na23,Q26,Cs,1E-4,0.0001,Number,ratio to Na23
+V3-26-Ba,V3-26,Ba137/Na23,R26,Ba,1E-4,0.0001,Number,ratio to Na23
+V3-26-Au,V3-26,Au197/Na23,S26,Au,LOD,,LOD,ratio to Na23
+V3-27-Li,V3-27,Li7/Na23,H27,Li,6.4999999999999997E-3,0.0065,Number,ratio to Na23
+V3-27-Mg,V3-27,Mg24/Na23,I27,Mg,0.31659999999999999,0.3166,Number,ratio to Na23
+V3-27-K,V3-27,K39/Na23,J27,K,0.20849999999999999,0.2085,Number,ratio to Na23
+V3-27-Ca,V3-27,Ca44/Na23,K27,Ca,5.7899000000000003,5.7899,Number,ratio to Na23
+V3-27-Ti,V3-27,Ti47/Na23,L27,Ti,1E-4,0.0001,Number,ratio to Na23
+V3-27-Fe,V3-27,Fe57/Na23,M27,Fe,0.06,0.06,Number,ratio to Na23
+V3-27-As,V3-27,As75/Na23,N27,As,4.8999999999999998E-3,0.0049,Number,ratio to Na23
+V3-27-Rb,V3-27,Rb85/Na23,O27,Rb,8.0000000000000004E-4,0.0008,Number,ratio to Na23
+V3-27-Sr,V3-27,Sr88/Na23,P27,Sr,1.2613000000000001,1.2613,Number,ratio to Na23
+V3-27-Cs,V3-27,Cs133/Na23,Q27,Cs,3.7000000000000002E-3,0.0037,Number,ratio to Na23
+V3-27-Ba,V3-27,Ba137/Na23,R27,Ba,2.5999999999999999E-3,0.0026,Number,ratio to Na23
+V3-27-Au,V3-27,Au197/Na23,S27,Au,LOD,,LOD,ratio to Na23
+V3-28-Li,V3-28,Li7/Na23,H28,Li,7.1000000000000004E-3,0.0071,Number,ratio to Na23
+V3-28-Mg,V3-28,Mg24/Na23,I28,Mg,1.5235000000000001,1.5235,Number,ratio to Na23
+V3-28-K,V3-28,K39/Na23,J28,K,0.20830000000000001,0.2083,Number,ratio to Na23
+V3-28-Ca,V3-28,Ca44/Na23,K28,Ca,17.2209,17.2209,Number,ratio to Na23
+V3-28-Ti,V3-28,Ti47/Na23,L28,Ti,LOD,,LOD,ratio to Na23
+V3-28-Fe,V3-28,Fe57/Na23,M28,Fe,0.2631,0.2631,Number,ratio to Na23
+V3-28-As,V3-28,As75/Na23,N28,As,2.8999999999999998E-3,0.0029,Number,ratio to Na23
+V3-28-Rb,V3-28,Rb85/Na23,O28,Rb,1.8E-3,0.0018,Number,ratio to Na23
+V3-28-Sr,V3-28,Sr88/Na23,P28,Sr,2.9897,2.9897,Number,ratio to Na23
+V3-28-Cs,V3-28,Cs133/Na23,Q28,Cs,4.1999999999999997E-3,0.0042,Number,ratio to Na23
+V3-28-Ba,V3-28,Ba137/Na23,R28,Ba,2.5000000000000001E-3,0.0025,Number,ratio to Na23
+V3-28-Au,V3-28,Au197/Na23,S28,Au,LOD,,LOD,ratio to Na23
+V3-29-Li,V3-29,Li7/Na23,H29,Li,6.6E-3,0.0066,Number,ratio to Na23
+V3-29-Mg,V3-29,Mg24/Na23,I29,Mg,0.58020000000000005,0.5802,Number,ratio to Na23
+V3-29-K,V3-29,K39/Na23,J29,K,0.22,0.22,Number,ratio to Na23
+V3-29-Ca,V3-29,Ca44/Na23,K29,Ca,4.9494999999999996,4.9495,Number,ratio to Na23
+V3-29-Ti,V3-29,Ti47/Na23,L29,Ti,LOD,,LOD,ratio to Na23
+V3-29-Fe,V3-29,Fe57/Na23,M29,Fe,7.9899999999999999E-2,0.0799,Number,ratio to Na23
+V3-29-As,V3-29,As75/Na23,N29,As,1.1000000000000001E-3,0.0011,Number,ratio to Na23
+V3-29-Rb,V3-29,Rb85/Na23,O29,Rb,1.6999999999999999E-3,0.0017,Number,ratio to Na23
+V3-29-Sr,V3-29,Sr88/Na23,P29,Sr,0.78010000000000002,0.7801,Number,ratio to Na23
+V3-29-Cs,V3-29,Cs133/Na23,Q29,Cs,7.0000000000000001E-3,0.007,Number,ratio to Na23
+V3-29-Ba,V3-29,Ba137/Na23,R29,Ba,4.0000000000000002E-4,0.0004,Number,ratio to Na23
+V3-29-Au,V3-29,Au197/Na23,S29,Au,LOD,,LOD,ratio to Na23
+V3-30-Li,V3-30,Li7/Na23,H30,Li,LOD,,LOD,ratio to Na23
+V3-30-Mg,V3-30,Mg24/Na23,I30,Mg,0.50070000000000003,0.5007,Number,ratio to Na23
+V3-30-K,V3-30,K39/Na23,J30,K,1.5747,1.5747,Number,ratio to Na23
+V3-30-Ca,V3-30,Ca44/Na23,K30,Ca,8.3249999999999993,8.325,Number,ratio to Na23
+V3-30-Ti,V3-30,Ti47/Na23,L30,Ti,8.9999999999999998E-4,0.0009,Number,ratio to Na23
+V3-30-Fe,V3-30,Fe57/Na23,M30,Fe,8.4900000000000003E-2,0.0849,Number,ratio to Na23
+V3-30-As,V3-30,As75/Na23,N30,As,2.9999999999999997E-4,0.0003,Number,ratio to Na23
+V3-30-Rb,V3-30,Rb85/Na23,O30,Rb,1E-3,0.001,Number,ratio to Na23
+V3-30-Sr,V3-30,Sr88/Na23,P30,Sr,0.29459999999999997,0.2946,Number,ratio to Na23
+V3-30-Cs,V3-30,Cs133/Na23,Q30,Cs,2.9999999999999997E-4,0.0003,Number,ratio to Na23
+V3-30-Ba,V3-30,Ba137/Na23,R30,Ba,LOD,,LOD,ratio to Na23
+V3-30-Au,V3-30,Au197/Na23,S30,Au,LOD,,LOD,ratio to Na23

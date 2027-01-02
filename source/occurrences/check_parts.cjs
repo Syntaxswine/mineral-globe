@@ -1,26 +1,70 @@
 // node check_parts.cjs [https://syntaxswine.github.io/mineral-globe/]
-// Test over HTTPS (intercepted fixture or Pages) and reopen the actual browser download offline.
+// Test the local edition or Pages and reopen the actual browser download offline.
 const fs=require('node:fs'),path=require('node:path'),assert=require('node:assert/strict')
 const {pathToFileURL}=require('node:url')
 const {chromium}=require('playwright')
 const {hash}=require('./atlas_parts.cjs')
 const dir=path.resolve(__dirname,'../..'),manifest=JSON.parse(fs.readFileSync(path.join(dir,'provenance.json')))
-const live=process.argv[2],base=live||'https://globe.test/'
+const live=process.argv[2]
 const names=manifest.mine_parts.map(p=>p.file)
+// Stream the real edition. Sending a large page as a single base64
+// route.fulfill message can close the browser transport before navigation.
+async function fixture(damaged){
+ const {createServer}=require('node:http')
+ const types=new Map([['index.html','text/html'],['offline.html','text/html'],
+  ['provenance.json','application/json'],...names.map(k=>[k,'application/javascript'])])
+ const server=createServer((req,res)=>{
+  const name=req.url.split('?')[0].slice(1)||'index.html'
+  if(req.method!=='GET'||req.headers.host!==authority||!types.has(name)||path.basename(name)!==name){
+   res.writeHead(404);res.end();return
+  }
+  res.setHeader('Cache-Control','no-store')
+  res.setHeader('Content-Type',types.get(name)+'; charset=utf-8')
+  if(damaged()&&name===names[1])return res.end('unexpected stale part')
+  const stream=fs.createReadStream(path.join(dir,name))
+  stream.on('error',e=>res.destroy(e))
+  res.on('close',()=>stream.destroy())
+  stream.pipe(res)
+ })
+ let authority=''
+ await new Promise((resolve,reject)=>{
+  server.once('error',reject)
+  server.listen(0,'127.0.0.1',resolve)
+ })
+ const {port}=server.address()
+ authority='127.0.0.1:'+port
+ const record={owner:'codex-globe',project:'mineral-globe',purpose:'check_parts in-process fixture',
+  pid:process.pid,created:new Date(Date.now()-process.uptime()*1000),executable:process.execPath,
+  port,start:new Date(),expiry:'test exit or 15 minutes',stop:'server.close in finally'}
+ const cache=path.join(__dirname,'atlas36')
+ const save=()=>{if(fs.existsSync(cache))fs.writeFileSync(path.join(cache,'parts-'+process.pid+'.fixture.json'),JSON.stringify(record,null,2))}
+ let closing
+ const stop=()=>closing??=new Promise(resolve=>{
+  server.close(()=>{record.released=!server.listening;record.ended=new Date();resolve()})
+  server.closeAllConnections()
+ })
+ const deadline=setTimeout(()=>{process.exitCode=1;void stop()},900000)
+ deadline.unref()
+ try{save()}catch(e){clearTimeout(deadline);await stop();throw e}
+ return {base:'http://'+authority+'/',close:async()=>{
+  clearTimeout(deadline)
+  await stop()
+  assert(record.released)
+  save()
+  console.log('Loopback fixture closed',port)
+ }}
+}
 ;(async()=>{
  const browser=await chromium.launch({channel:process.env.CHANNEL||undefined,headless:true,args:['--enable-unsafe-swiftshader']})
+ let local
  try{
   const page=await browser.newPage({viewport:{width:1320,height:880}})
   const errors=[],requests=[]
   page.on('pageerror',e=>errors.push(e.message))
   page.setDefaultTimeout(90000)
   let damage=false
-  if(!live)await page.route('https://globe.test/**',async route=>{
-   const name=new URL(route.request().url()).pathname.slice(1)||'index.html'
-   if(!['index.html','offline.html','provenance.json',...names].includes(name))return route.abort()
-   if(damage&&name===names[1])return route.fulfill({status:200,body:'unexpected stale part'})
-   return route.fulfill({path:path.join(dir,name)})
-  })
+  if(!live)local=await fixture(()=>damage)
+  const base=live||local.base
   page.on('request',r=>{
    const f=new URL(r.url()).pathname.split('/').pop()
    if(names.includes(f))requests.push(f)
@@ -350,5 +394,5 @@ const names=manifest.mine_parts.map(p=>p.file)
   }finally{await grab.delete();fs.rmSync(copy,{force:true})}
   assert.deepEqual(errors,[])
   console.log('Offline phone route passed')
- }finally{await browser.close()}
+ }finally{try{await local?.close()}finally{await browser.close()}}
 })().catch(e=>{console.error(e);process.exitCode=1})

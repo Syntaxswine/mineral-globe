@@ -1,7 +1,7 @@
 // The disc preserves two different numbering systems. Only match IDs within a series.
 const discLayer=(()=>{
  const all=new Map(),country=new Map(),n6=new Map(),pacific=new Map(),districts=new Map()
- const tests={'':'All archive references',dVOall:'USGS · deposits & projects',dVOd:'Africa · deposit locations',dVOx:'Africa · exploration projects',dVOp:'Africa · Production label',dVOe:'Africa and region · Table 2',dVOc:'Asia Pacific · deposits',dKIall:'Global · gemstone references',dKIprod:'Global · reported gem production',dKIout:'Global · production beyond 1 km',dKIruby:'Global · ruby',dKIsapp:'Global · sapphire',dKIemer:'Global · emerald',dKIplace:'Madagascar · Kianjavato locality',dLBzone:'Lebanon · quarry locality zones',dLBcave:'Lebanon · Qadisha Cave',dISmap:'Afghanistan · coal survey marks',dISadit:'Afghanistan · coal adits',dISgaz:'Afghanistan · mine & quarry names',dISgem:'Afghanistan · Kamar Safid area',dAYfield:'Afghanistan · GPS observations',dTGindex:'Myanmar · historical index',dTGwork:'Myanmar · activity leads',dTGadit:'Myanmar · Tagu adits',dTGhot:'Myanmar · historical springs',dKHmine:'Cambodia · Okvau mine symbol',dKHarea:'Cambodia · concession references',dKHrock:'Cambodia · deposit register',dTHsurvey:'Thailand · basalt survey',dTHplan:'Thailand · kaolin applications',dTHmap:'Thailand · outlines',dTHmine:'Thailand · industrial mine',dTHquarry:'Thailand · quarry',dTHgoods:'Thailand · resource tags',dTHedge:'Thailand · crosses provinces',dTJcentre:'Tajikistan · project centres',dTJmap:'Tajikistan · OSM outlines',dTJmine:'Tajikistan · industrial mine',dTJquarry:'Tajikistan · quarry',dTJedit:'Tajikistan · edits and additions',dPHall:'Philippines · all references',dPHmet:'Philippines · metallic survey',dPHop:'Philippines · operating label',dPHpast:'Philippines · stopped label',dPHvii:'Philippines · quarry localities',dPHout:'Philippines · listed production',dPHrights:'Philippines · Caraga rights 2015',dPHname:'Philippines · three projects',dZAland:'South Africa · farm portions',dZAold:'South Africa · recovered keys',dBRtitle:'Brazil · distant, inside title',dBRopen:'Brazil · outside both tests',dBRall:'Brazil · GPS exposure stations',dBRgap:'Brazil · beyond 1 km',dBRreview:'Brazil · reviewed descriptions',dBRsheet:'Brazil · Sobradinho sheet',dUYwork:'Uruguay · documented workings',dUYall:'Uruguay · all mapped survey cards',dUYgeo:'Uruguay & Brazil · geode studies',dFE:'North Pacific · 1997 survey',dFEL:'North Pacific · lodes',dFEP:'North Pacific · placers',dFEGap:'Districts without a core point',dFEShaft:'Valdez Creek · shafts',dFERos:'Russia · proposed parcels',dFERosGap:'Russia · parcels without a core point',dN6:'2017 · Norilsk map symbols',dProd:'MAS · producer labels',dPlant:'MAS · plant in later export',dLost:'MAS · producer ID absent later',dPit:'MAS · pit or main entrance',dMas:'MAS/MILS · all mapped',dMr:'MRDS · site records',dMany:'MRDS · several later IDs',dFar:'ID link over 10 km',dReport:'2005 · deposit tables',dW:'Tungsten records'}
+ const tests={'':'All archive references',dVOall:'USGS · deposits & projects',dVOd:'Africa · deposit locations',dVOx:'Africa · exploration projects',dVOp:'Africa · Production label',dVOe:'Africa and region · Table 2',dVOc:'Asia Pacific · deposits',dNIall:'GeoNames · mines and quarries',dNIoutside:'GeoNames · beyond 1 km',dNIq:'GeoNames · quarries',dNIab:'GeoNames · abandoned',dNIore:'GeoNames · named commodity',dNIu:'Uganda · occurrence symbols',dNIw:'Uganda · wolfram',dNIk:'South Sudan · field stations',dKIall:'Global · gemstone references',dKIprod:'Global · reported gem production',dKIout:'Global · production beyond 1 km',dKIruby:'Global · ruby',dKIsapp:'Global · sapphire',dKIemer:'Global · emerald',dKIplace:'Madagascar · Kianjavato locality',dLBzone:'Lebanon · quarry locality zones',dLBcave:'Lebanon · Qadisha Cave',dISmap:'Afghanistan · coal survey marks',dISadit:'Afghanistan · coal adits',dISgaz:'Afghanistan · mine & quarry names',dISgem:'Afghanistan · Kamar Safid area',dAYfield:'Afghanistan · GPS observations',dTGindex:'Myanmar · historical index',dTGwork:'Myanmar · activity leads',dTGadit:'Myanmar · Tagu adits',dTGhot:'Myanmar · historical springs',dKHmine:'Cambodia · Okvau mine symbol',dKHarea:'Cambodia · concession references',dKHrock:'Cambodia · deposit register',dTHsurvey:'Thailand · basalt survey',dTHplan:'Thailand · kaolin applications',dTHmap:'Thailand · outlines',dTHmine:'Thailand · industrial mine',dTHquarry:'Thailand · quarry',dTHgoods:'Thailand · resource tags',dTHedge:'Thailand · crosses provinces',dTJcentre:'Tajikistan · project centres',dTJmap:'Tajikistan · OSM outlines',dTJmine:'Tajikistan · industrial mine',dTJquarry:'Tajikistan · quarry',dTJedit:'Tajikistan · edits and additions',dPHall:'Philippines · all references',dPHmet:'Philippines · metallic survey',dPHop:'Philippines · operating label',dPHpast:'Philippines · stopped label',dPHvii:'Philippines · quarry localities',dPHout:'Philippines · listed production',dPHrights:'Philippines · Caraga rights 2015',dPHname:'Philippines · three projects',dZAland:'South Africa · farm portions',dZAold:'South Africa · recovered keys',dBRtitle:'Brazil · distant, inside title',dBRopen:'Brazil · outside both tests',dBRall:'Brazil · GPS exposure stations',dBRgap:'Brazil · beyond 1 km',dBRreview:'Brazil · reviewed descriptions',dBRsheet:'Brazil · Sobradinho sheet',dUYwork:'Uruguay · documented workings',dUYall:'Uruguay · all mapped survey cards',dUYgeo:'Uruguay & Brazil · geode studies',dFE:'North Pacific · 1997 survey',dFEL:'North Pacific · lodes',dFEP:'North Pacific · placers',dFEGap:'Districts without a core point',dFEShaft:'Valdez Creek · shafts',dFERos:'Russia · proposed parcels',dFERosGap:'Russia · parcels without a core point',dN6:'2017 · Norilsk map symbols',dProd:'MAS · producer labels',dPlant:'MAS · plant in later export',dLost:'MAS · producer ID absent later',dPit:'MAS · pit or main entrance',dMas:'MAS/MILS · all mapped',dMr:'MRDS · site records',dMany:'MRDS · several later IDs',dFar:'ID link over 10 km',dReport:'2005 · deposit tables',dW:'Tungsten records'}
  function unpack([keys,...a]){
   return a.map(values=>{
    const t={}
@@ -14,6 +14,7 @@ const discLayer=(()=>{
   if(typeof suyocData!=='undefined')suyocLayer.add(pacific,rows)
   if(typeof jilauData!=='undefined')jilauLayer.add(pacific,rows)
   if(typeof vohyData!=='undefined')vohyLayer.add(pacific,rows)
+  if(typeof nileData!=='undefined')nileLayer.add(pacific,rows)
   if(typeof kianData!=='undefined')kianLayer.add(pacific,rows)
   if(typeof qadishaData!=='undefined')qadishaLayer.add(pacific,rows)
   if(typeof ishData!=='undefined')ishLayer.add(pacific,rows)
@@ -53,6 +54,7 @@ const discLayer=(()=>{
  }
  function passes(k,v){
   if(/^VOH-/.test(k)||v?.startsWith('dVO'))return typeof vohyData!=='undefined'&&vohyLayer.passes(pacific.get(k),v)
+  if(/^NIL-/.test(k)||v?.startsWith('dNI'))return typeof nileData!=='undefined'&&nileLayer.passes(pacific.get(k),v)
   if(/^KIG-/.test(k)||v?.startsWith('dKI'))return typeof kianData!=='undefined'&&kianLayer.passes(pacific.get(k),v)
   if(/^QDZ-/.test(k)||v?.startsWith('dLB'))return typeof qadishaData!=='undefined'&&qadishaLayer.passes(pacific.get(k),v)
   if(/^ISH-/.test(k)||v?.startsWith('dIS'))return typeof ishData!=='undefined'&&ishLayer.passes(pacific.get(k),v)
@@ -88,7 +90,7 @@ const discLayer=(()=>{
   }
  }
  function words(k){
-  if(/^(LPT|RAN|KH[CDM]|TG[AB]|AYF|ISH|QDZ|KIG|VOH)-/.test(k))return pacific.get(k).words
+  if(/^(LPT|RAN|KH[CDM]|TG[AB]|AYF|ISH|QDZ|KIG|VOH|NIL)-/.test(k))return pacific.get(k).words
   if(/^TJ[AO]-/.test(k))return pacific.get(k).words
   if(/^PH[SBXH]-/.test(k))return pacific.get(k).words
   if(k.startsWith('BVP-'))return pacific.get(k).words
@@ -118,6 +120,7 @@ const discLayer=(()=>{
  }
  function card(k){
   if(/^VOH-/.test(k))return vohyLayer.card(pacific.get(k))
+  if(/^NIL-/.test(k))return nileLayer.card(pacific.get(k))
   if(/^KIG-/.test(k))return kianLayer.card(pacific.get(k))
   if(/^QDZ-/.test(k))return qadishaLayer.card(pacific.get(k))
   if(/^ISH-/.test(k))return ishLayer.card(pacific.get(k))
@@ -263,6 +266,7 @@ function discView(focus,{go,repo,pick}){
    grid([['Existing inventory',t.inventory],['Yearbook IDs unplaced',t.unplaced],['MAS references',t.mas],['MRDS references',t.mrds],['2005 deposits',t.report],['Held apart',t.held]])+
    (t.code==='MG'?p('<a href="#registers/bary/mines/A2">Emerald workings and fluid samples ↗</a>'):'')+
    (typeof vohyData!=='undefined'&&vohyData.countries.some(r=>r.key===t.code)?p('<a href="#registers/vohy/countries/'+esc(t.code)+'">USGS deposit and project checks ↗</a>'):'')+
+   (typeof nileData!=='undefined'&&nileData.countries.some(r=>r.key===t.code)?p('<a href="#registers/nile/countries/'+esc(t.code)+'">GeoNames · coverage and holds ↗</a>'):'')+
    (typeof kianData!=='undefined'&&kianData.countries.some(r=>r.key===t.code)?p('<a href="#registers/kian/countries/'+esc(t.code)+'">Gemstone sites and location gaps ↗</a>'):'')+
    (t.code==='LB'?p('<a href="#registers/qadisha/groups/1450">Quarry groups ↗</a> · <a href="#lbzones">Locality areas ↗</a> · <a href="#registers/qadisha/matches/DRQ-5">Polygon comparisons ↗</a> · <a href="#registers/qadisha/fluids/BQ-2-d">Qadisha Cave ↗</a>'):'')+
    (t.code==='AF'?p('<a href="#registers/ish/openings/KP03">1978 coal surveys ↗</a> · <a href="#registers/ish/positions/248">Ishpushta offset ↗</a> · <a href="#afnames">Mine and quarry names ↗</a> · <a href="#registers/ish/kamar/KS">Kamar Safid emeralds ↗</a>'):'')+
