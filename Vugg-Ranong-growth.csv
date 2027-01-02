@@ -1,0 +1,21 @@
+key,locality,pdf,minerals,limit
+Q1,Q,53,"Microcrystalline quartz, pyrite and electrum with minor sulphides. Banded or brecciated.",Q2 and Q3 cut Q1 in Fig. 4.1a (PDF 55).
+Q2,Q,53,"Banded quartz with subordinate calcite, illite, adularia, pyrite and chalcopyrite.",Its order relative to Q3 follows the stage labels alone.
+Q3,Q,53,Chalcedonic and mosaic quartz. Pyrite and electrum on the mosaic texture.,Q4 cuts both Q3 and Q1 in Fig. 4.1b.
+Q4,Q,54,"Brecciated quartz and calcite. Electrum and sulphides with laumontite, illite and chlorite.",Flamboyant quartz precedes comb texture. See also PDF 53 for the assemblage.
+Q5,Q,54,Early greenish quartz bands give way to calcite-rich bands.,Calcite veins cut Q4. The quartz band precedes calcite in Fig. 4.1c–d.
+A1,A,59,"Grey quartz with dendritic pyrite, chalcopyrite, sphalerite and electrum.",A4 barite veinlets cut the gold-bearing A1 quartz.
+A2,A,59,"Comb quartz grows perpendicular to the vein wall, with illite, adularia, calcite, pyrite and chalcopyrite.",The sequence follows the author's five stages.
+A3,A,59,"Quartz with mosaic and comb textures. Trace calcite, illite, adularia, chlorite, pyrite and electrum.",The list alone gives no order within the assemblage.
+A4,A,59,"Quartz and calcite stockworks with barite, dolomite, base-metal sulphides and electrum.",Barite cuts A1. The text continues onto PDF 60 and describes electrum inclusions in pyrite.
+A5,A,60,Calcite-rich veinlets close the stated sequence.,No inclusion measurement assigned to A5 in Table 9.
+B1,B,65,"Grey microcrystalline quartz, fine pyrite and subordinate electrum and sulphides.",B stages follow the author's crosscutting interpretation.
+B2,B,65,"Medium to coarse comb quartz with minor carbonates, chlorite, adularia and sulphides.",No within-stage order assigned.
+B3,B,65,"Mosaic quartz with trace dolomite, calcite, chlorite, adularia and pyrite.",No within-stage order assigned.
+B4,B,65,"Microcrystalline or feathery quartz and dolomite stockworks with calcite, clays and sulphides.",Table 9 assigns the BC-1 sample to this stage.
+B5,B,65,Dolomite dominates veins with minor calcite and quartz.,"This late stage is dolomite-rich, unlike A5."
+NA,N,88,"Granodiorite porphyry. Quartz, chlorite, illite, molybdenite, pyrite and chalcopyrite.",First in the author's Cu–Mo sequence.
+NB,N,88,"Granodiorite porphyry. Quartz, chlorite, illite, chalcopyrite and pyrite.",No molybdenite in the stated B list.
+NC,N,88,"Granodiorite porphyry. Quartz, chlorite, illite, chalcopyrite, pyrite, sphalerite and pyrrhotite.",The pyrrhotite association also occurs in D.
+ND,N,88,"Altered andesite. Quartz, chlorite, pyrite, chalcopyrite, sphalerite and pyrrhotite.",Type D vein and D inclusion code denote different things.
+NE,N,88,Altered andesite. Quartz and epidote.,Last in the author's Cu–Mo sequence.

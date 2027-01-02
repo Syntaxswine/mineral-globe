@@ -1087,6 +1087,12 @@ __pycache__/
 !/source/occurrences/lampang.py
 !/source/occurrences/lampang.js
 !/source/occurrences/check_lampang.cjs
+!/Vugg-Ranong*.csv
+!/Vugg-Ranong*.json
+!/Vugg-Ranong.md
+!/source/occurrences/ranong.py
+!/source/occurrences/ranong.js
+!/source/occurrences/check_ranong.cjs
 !/Vugg-Faces*.csv
 !/Vugg-Faces.json
 !/Vugg-Faces.md

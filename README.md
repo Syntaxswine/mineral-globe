@@ -1,5 +1,7 @@
 # Lithos · Mineral Globe
 
+[**How much of the proposal became a grant?**](https://syntaxswine.github.io/mineral-globe/#registers/ranong/plans/25361) · Follow three Ranong kaolin applications, browse [3,578 Thai concessions](https://syntaxswine.github.io/mineral-globe/#registers/ranong/rights/F1936) and [the 2012 directory](https://syntaxswine.github.io/mineral-globe/#registers/ranong/history/H696), or open [117 secondary inclusions in the Chatree area](https://syntaxswine.github.io/mineral-globe/#registers/ranong/inclusions/T12-51). [Evidence and limits](Vugg-Ranong.md)
+
 [**Which side of the boundary is Chatree on?**](https://syntaxswine.github.io/mineral-globe/#registers/lampang/positions/ASI-1408) · Compare two points 379 km apart, explore [360 Thai outlines](https://syntaxswine.github.io/mineral-globe/#thareas) and [77 provincial records](https://syntaxswine.github.io/mineral-globe/#registers/lampang/ledger/THA-069), or inspect [Huai Kham On’s 34 temperatures and 33 salinities for type IA](https://syntaxswine.github.io/mineral-globe/#registers/lampang/fluids/IA). [Evidence and replay](Vugg-Lampang.md)
 
 [**Two gold mines, one pin**](https://syntaxswine.github.io/mineral-globe/#registers/jilau/centres/TJA-1) · Compare Jilau and Taror in Tajikistan, follow [40 extraction rights](https://syntaxswine.github.io/mineral-globe/#registers/jilau/rights/P27-1) and inspect [nine inclusion populations](https://syntaxswine.github.io/mineral-globe/#registers/jilau/fluids/F3a). [Evidence, conflicts and replay](Vugg-Jilau.md)

@@ -21,8 +21,8 @@
       "sha256": "064d02266b6d415606a26413c9c63806dceca4b79ad9ea2d1c361a75c60b116b"
     }
   ],
-  "offline_sha256": "6a53a353eb6acb5900a61cd9186bd4500cd14157326d498db166be86b99a3d96",
-  "offline_bytes": 157593156,
+  "offline_sha256": "d7149e6bf86b02a37930e0d2f704499ea9ca61736e31a566dbeb4cce940c6c85",
+  "offline_bytes": 157922051,
   "download_page_sha256": "396389c02dc07b18a1de6232b6c280a5c07967e08f8ad6e7930ff0dfee1da726",
   "mine_encoding": "point-columns-1",
   "logical_mines_sha256": "caa01050c0ede97a72c31530a4b69d3790c08b82e28f5339f228b2a1403272c2",
@@ -2071,7 +2071,7 @@
       "staged": 245
     }
   },
-  "archive_sha256": "03d04184c39a27c6056b30d539d4e0de15fb4256ea79641321cb743fd972ef9a",
+  "archive_sha256": "4d80a158eb9ca1d89c813b64ed2e3f381ce5e9cbd62e01ad16c8132e400f3d8f",
   "payload_sha256": {
     "mines.gz": "962a3e8a743e5655e3a67a5b73174e5d7133d4466b438b1e0724d1df0ada3e47",
     "network.gz": "39c6d88ba6fa856bc14112267292638eba2f4384bb1fc505f109eb8d593ce804",
@@ -2181,6 +2181,17 @@
     "Vugg-Creeks-shafts.csv": "11dca0c94db3e7fa1019a88f977e9ad0a8f45c4d005e079613f727de00976e92",
     "Vugg-Creeks-sources.csv": "c3a7b517873ffdab87105ec80807e1fd65cea2262f019e9ae008899ea3aaf7aa",
     "Vugg-Creeks.json": "c651f33748b00d8739bdbd3f07cfb5c20a6252a42a1db319a9fc8ef092f29001"
+  },
+  "ranong_audits": {
+    "Vugg-Ranong-grid.csv": "4d0f5401577a6e1bc74264a2163aa4497087906071c8ce8677d79c23bc86ca5c",
+    "Vugg-Ranong-growth.csv": "a95ddd1adb5ef1b2c417c87bb70223ccd455cae6e4eb8af793811180eb8cc3c5",
+    "Vugg-Ranong-history.csv": "fca6751f7bb01b0cde36451cc632e93e786d0805d8c8db6048fffe9d3f08c1f3",
+    "Vugg-Ranong-inclusions.csv": "db8f69c06ba48f633129c8853b730d5e5d8a0bee55cfc0037cc46fbfbb50a77b",
+    "Vugg-Ranong-pages.csv": "a1313e370aa8bf50f483a7d18775e45e12bdd8a520c4c0bea28238cd66f092ab",
+    "Vugg-Ranong-plans.csv": "9395df607a1a8346e175eecf3b30d8aa0e15f3e143507c815db615158989ac96",
+    "Vugg-Ranong-rights.csv": "214417e6a4c397598f46e3d0c1f1b526639eb2a4c83899bc109c7aef725f53e2",
+    "Vugg-Ranong-sources.csv": "8e04b9ee579b27356e53c83993c37da016782e447f24de905719da3b4c7dbcac",
+    "Vugg-Ranong.json": "3e0e54d13f704fb94389108b52061097513e1b4ce9f3e3f907e3c6fe4c020291"
   },
   "lampang_audits": {
     "Vugg-Lampang-bins.csv": "061ca3bd1431a39cedee8d5853aa6ac791f8a96a8eb8d0f0c2f58381b03d9a76",

@@ -62,12 +62,12 @@ function lampangView(focus,{go,pick,repo}){
  const sil='W475846688',chat='W1525860894',ban='THA.068.008.008'
  const silRefs=()=>p(jump('directory/M068-30','Holder 30')+' · '+jump('directory/C068-2','Crusher 2')+' · '+jump('directory/D068-2','Dressing 2')+' · '+ref('facilities','THA0175'))
  function silachai(){
-  return h('One name, three activities')+p('Silachai appears under all three roles at Ban Thamniap. '+page('eia',3,'ONEP · renewal request 2/2563')+
+  return h('One name, three activities')+p(go('ranong/rights/F2875','Read concession 30160/16062 ↗'))+p('Silachai appears under all three roles at Ban Thamniap. '+page('eia',3,'ONEP · renewal request 2/2563')+
    ' names 30160/16062, construction limestone and dolomite. This establishes an application only. '+page('usgs',9,'USGS 2024')+' lists capacity.')+silRefs()+
    warn('Three outlines intersect this subdistrict. Only one carries the company name. Its function and lease limits remain open.')
  }
  function chatree(){
-  return h('Chatree · where the records diverge')+p(ref('positions','ASI-1408')+' lies '+d.chatree_km.toFixed(1)+' km from '+ref('positions','SWA-THA022')+'. '+page('kings',15,'Kingsgate, 2023')+
+  return h('Chatree · where the records diverge')+p(go('ranong/inclusions/T9-1','Read 117 secondary inclusions ↗')+' · '+go('ranong/rights/F2228','Akara concessions'))+p(ref('positions','ASI-1408')+' lies '+d.chatree_km.toFixed(1)+' km from '+ref('positions','SWA-THA022')+'. '+page('kings',15,'Kingsgate, 2023')+
     ' names Phichit, Phetchabun and Phitsanulok. The outline spans the first two. The southern USGS point is in Chon Buri.')+
    p(page('lease',16,'May 2024 · tenure')+' reports 16 mining and 8 waste dump leases totalling 11.85 km². A single mapped outline spans about 6.16 km². Their boundaries are not interchangeable.')+
    p(src('mine.html','Operating history')+' · The March 2023 restart followed the 2021 count. '+ref('facilities','THA0043')+' groups gold and silver.')+
@@ -99,7 +99,7 @@ function lampangView(focus,{go,pick,repo}){
  function ledgerPage(t){
   const records=tab=>d[tab].filter(a=>a.province===t.province)
   const q=records('operating')
-  return h(t.name+' · '+t.thai)+grid([['Operating tally · 2021',t.reported||'No row'],['Commodity rows',t.materials],['USGS facilities',t.yearbook],['Without a placement',t.unplaced],['Directory · holders',t.holders],['Crushing / dressing',t.crushing+' / '+t.dressing],['Outline interiors',t.interiors],['Outlines touching',t.touching],['Resource tags at interiors',t.resources]])+
+  return h(t.name+' · '+t.thai)+p(go('ranong/provinces/'+t.key,'Inspect rights and 2012 directory ↗'))+grid([['Operating tally · 2021',t.reported||'No row'],['Commodity rows',t.materials],['USGS facilities',t.yearbook],['Without a placement',t.unplaced],['Directory · holders',t.holders],['Crushing / dressing',t.crushing+' / '+t.dressing],['Outline interiors',t.interiors],['Outlines touching',t.touching],['Resource tags at interiors',t.resources]])+
    warn(t.reported&&t.interiors==='0'?'Survey lead · reported operations, no mapped interior.':'Partial, differently dated sources. Missing rows do not establish absence. Counts can overlap.')+
    p(lampangLayer.credit())+h('Operating counts · BE 2564')+
    (q.length?grid(q.map(r=>[r.kind,r.count+' · row '+r.key.slice(1)])):p('No row in this table.'))+
@@ -215,6 +215,7 @@ function lampangView(focus,{go,pick,repo}){
  const [heading,list,name,render,first]=tabs[tab]||tabs.areas
  $('shBook').innerHTML='<style>#thPanel{overflow-wrap:anywhere}#thPanel nav{display:flex;gap:7px;flex-wrap:wrap;margin:12px 0}#thPanel .inlineButton{max-width:100%;height:auto;white-space:normal;text-align:left}#thPanel :is(select,input){width:100%;max-width:100%;padding:8px;box-sizing:border-box}#thPanel table{table-layout:fixed;width:100%;min-width:0}#thPanel :is(th,td){white-space:normal;overflow-wrap:anywhere}#thPanel th{width:43%}#thPanel svg{display:block;width:100%;height:auto;max-width:440px;background:#081b2b;border-radius:9px;font:12px system-ui;stroke:none}</style>'+
   '<section id="thPanel"><h3>Thailand · Quarries and vein fluids</h3><nav>'+Object.entries(tabs).map(([k,[title]])=>jump(k,title,k===tab)).join('')+'</nav>'+
+  p(go('ranong/plans/25361','Kaolin plan')+' · '+go('ranong/rights','Concessions')+' · '+go('ranong/growth','Chatree growth'))+
   (list.length>30?'<label>Find a record<input type="search" id="thFind" placeholder="Record ID, name or locality"></label>':'')+
   '<div id="thChoose"></div><nav style="justify-content:space-between"><button class="inlineButton" id="thPrev">← Previous</button><button class="inlineButton" id="thNext">Next →</button></nav><div id="thRead"></div>'+
   p(link(repo+'Lampang.md','Methods and limits')+' · '+file('sources','Source files')+' · '+file('pages','Page hashes'))+'</section>'

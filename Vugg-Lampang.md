@@ -4,6 +4,8 @@
 
 The Thai layers answer different questions. A mapped excavation can outlast its operator. A directory can put a mine, crusher and dressing plant in one subdistrict under the same name. A count can survive after the individual addresses have disappeared. No layer here gives a census of unique or currently operating mines.
 
+**Later evidence** · The [concession and inclusion review](Vugg-Ranong.md) identifies all four Ranong grants, places three earlier application labels, links the Silachai number to the register and adds 117 secondary inclusion rows in the Chatree area. The unplaced outlines and application leads below describe what was known in the earlier survey.
+
 ## Chatree and four other contested positions
 
 Two published Chatree coordinates are **379.4569 km apart**. The 2007 record ASI-1408 says Pichit, a spelling of Phichit. Its 12.91° N, 101.01° E point falls in Chon Buri. Its degree and minute fields also put it in the south. SWA-THA022 names Phichit but falls in adjacent Phetchabun. The [operator’s March 2023 presentation, PDF 15](https://www.kingsgate.com.au/wp-content/uploads/2024/07/2531476.pdf#page=15) describes several pits across Phichit, Phetchabun and Phitsanulok. Retain the latter project reference. Its historical care and maintenance label belongs to that inventory.

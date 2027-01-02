@@ -1,5 +1,11 @@
 # Vugg mineral and fluid evidence
 
+## Thailand · Ranong concessions and the Chatree district
+
+[The follow-up](Vugg-Ranong.md) traces four Hat Som Paen applications to their grants, including a 104,348 m² reduction. Three points on the [consultation plan](https://syntaxswine.github.io/mineral-globe/#thplans) locate earlier proposals. The [national concession register](Vugg-Ranong-rights.csv) includes expired rights. The [2012 directory](Vugg-Ranong-history.csv) repeats numbers by product or operator. Fourteen mentions disagree with later province labels. Keep these layers separate from operating counts and excavations.
+
+[Chatree](Vugg-Ranong-inclusions.csv) adds 117 secondary inclusion rows with 112 reported salinities and [20 local stages](Vugg-Ranong-growth.csv). A binary sensitivity test agrees with three of 105 negative melting values within the stated ice-temperature tolerance and printed salinity rounding. Seven positive values in solid-bearing rows remain outside that test. The evidence does not establish a primary ore fluid or validate a simulator recipe.
+
 ## Thailand · Chatree, Ban Thamniap and Huai Kham On
 
 [The provincial review](Vugg-Lampang.md) checks 62 catalogue positions, withholds five disputed pins and retains the original evidence. A separate [footprint layer](Vugg-Lampang-osm.csv) maps 360 areas and withholds eight. The [province ledger](Vugg-Lampang-ledger.csv) compares 2021 operating counts, 58 USGS facility IDs and a [regional directory](Vugg-Lampang-directory.csv) that separates 54 holder or contractor entries from 45 processing licences. These populations overlap.
