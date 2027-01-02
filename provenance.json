@@ -21,8 +21,8 @@
       "sha256": "064d02266b6d415606a26413c9c63806dceca4b79ad9ea2d1c361a75c60b116b"
     }
   ],
-  "offline_sha256": "b57630bfb79acf2542dc2368e5b18217ef56ecc1fa640531707f15400ecdaeea",
-  "offline_bytes": 156971813,
+  "offline_sha256": "3493dbe458341845caa179bba6c3bf4e7ddc0a5ccfd2c2925c73426103bc65ff",
+  "offline_bytes": 157148688,
   "download_page_sha256": "396389c02dc07b18a1de6232b6c280a5c07967e08f8ad6e7930ff0dfee1da726",
   "mine_encoding": "point-columns-1",
   "logical_mines_sha256": "caa01050c0ede97a72c31530a4b69d3790c08b82e28f5339f228b2a1403272c2",
@@ -2071,7 +2071,7 @@
       "staged": 245
     }
   },
-  "archive_sha256": "9886981f814cc1a27b8acfe0ca19638708c9d44508e895c61d6b09f53e395ae0",
+  "archive_sha256": "126e1d0eeddb79be6ed6b6abfea6f8b890584a5ae6a203093fafca9134826749",
   "payload_sha256": {
     "mines.gz": "962a3e8a743e5655e3a67a5b73174e5d7133d4466b438b1e0724d1df0ada3e47",
     "network.gz": "39c6d88ba6fa856bc14112267292638eba2f4384bb1fc505f109eb8d593ce804",
@@ -2181,6 +2181,20 @@
     "Vugg-Creeks-shafts.csv": "11dca0c94db3e7fa1019a88f977e9ad0a8f45c4d005e079613f727de00976e92",
     "Vugg-Creeks-sources.csv": "c3a7b517873ffdab87105ec80807e1fd65cea2262f019e9ae008899ea3aaf7aa",
     "Vugg-Creeks.json": "c651f33748b00d8739bdbd3f07cfb5c20a6252a42a1db319a9fc8ef092f29001"
+  },
+  "bellevue_audits": {
+    "Vugg-Bellevue-collar.csv": "c59fc61efc5c6d9fc22523ab458a320438973704ef42b3a05361fc70215f5bce",
+    "Vugg-Bellevue-gas.csv": "da9cf212979b00b5a5c927eb14525916c055db3f599bcfc85c86c3d8505549d3",
+    "Vugg-Bellevue-growth.csv": "3610d58542ebc04c0dd10398fc6cd00569d042fd55faee3dc5edb6ebf20806ce",
+    "Vugg-Bellevue-intersections.csv": "aa95029b1d31c7fbfd153f621a09dc9ad52ac00927ff3c514f63c83ae497d4fd",
+    "Vugg-Bellevue-outlines.json": "9bc5c8c40e52c331c5ffd429623b4ce01df1d87ddc6c4986716d7742e3a05d7d",
+    "Vugg-Bellevue-pages.csv": "c755978a61c2ca6027dc8a9d53f7e7faab4e81912ad2f9ebc3003fed56b39f6e",
+    "Vugg-Bellevue-returns.csv": "0da15a151f395d0a43fbcd06b009d5a28e5cd931bc6567fc2898bd7db884467c",
+    "Vugg-Bellevue-sheet.csv": "0d1696b2ad592af1b13b1df4e8092ceefa9e4792cf5746df2f716c3cefe53316",
+    "Vugg-Bellevue-sources.csv": "3a99f93de35377bfc3edf15e301eae3cbc282ffc4f4b3dda692c10e1792fd809",
+    "Vugg-Bellevue-tests.csv": "a45a36e00a0b8a8d9c0cc7da8d43508fa9364becff462b61e375fcd01ead008a",
+    "Vugg-Bellevue-thermal.csv": "5989b66262494ce01a34c6f901f524cff3e9ca799821aeba1424809e0fb39a04",
+    "Vugg-Bellevue.json": "25428dae460dc7c42676d610807faf0ab439578d779a950386344916420b6838"
   },
   "faces_audits": {
     "Vugg-Faces-AP50.csv": "7e798c5228e1b61a2635d1e7653b779e71b6aa51cff61258d5ccb7408044e1d1",

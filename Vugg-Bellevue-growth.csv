@@ -1,0 +1,10 @@
+key,depth,pdf,locator,texture,earlier,later,limit
+E1,83.69,64,4.1.1d,Rutile with enclosed quartz,Quartz,Rutile,Enclosure permits local relative order.
+E2,83.81,65,4.1.2b,"Amphibole encloses plagioclase, apatite and quartz",Quartz,Amphibole,The enclosed phases have no mutual order here.
+E3,83.81,158,1.1,Clinopyroxene inclusions in olivine,Clinopyroxene,Olivine,Relative order from enclosure only.
+E4,106.20,65,4.1.2a,Biotite encloses plagioclase laths,Plagioclase,Biotite,Keep separate from 106.90.
+E5,106.20,65,4.1.2c,Pyroxene encloses plagioclase laths,Plagioclase,Clinopyroxene,Keep separate from 106.90.
+E6,352.60,64,4.1.1b,Altered plagioclase with interstitial quartz,,,Association alone cannot date alteration against quartz.
+E7,417.90,159,1.1,Altered and fresh feldspar occur together,,,The alteration agent is unknown.
+E8,893.90,159,1.1,Amphibole encloses plagioclase and pyroxene,Plagioclase,Amphibole,Local enclosure. No assignment of a particular liquid.
+E9,1413.80,160,1.1,Clay minerals replace plagioclase,Plagioclase,Clay minerals,Replacement fluid unassigned.

@@ -1,5 +1,11 @@
 # Vugg mineral and fluid evidence
 
+## South African land and drill core
+
+The [portion review](Vugg-Bellevue.md) tests 876 numeric references from 514 D1 codes. The globe adds 44 survey parcel interiors across 34 listings in a separate layer. Four previously empty searches resolve with a 21-character cadastral key. Intersections with Tang and Werner's mining polygons cannot identify a particular excavation or operator.
+
+In the Bellevue BV-1 borehole, 70 of 120 temperature rows have a unique numerical counterpart by water homogenization temperature and salinity in the 71-row calculation sheet. Final melting agrees exactly for 57, is compatible with rounding for seven and conflicts for six. The four rock means reproduce. The 223 Raman phase rows include 60 gas fraction triples summing to one, two flagged sums and 161 undefined triples. Seven local order inferences and two further texture observations remain separate from the fluid events. The globe preserves unconfirmed labels and the 3,000 bar assumption.
+
 ## At the working face · two tests of location
 
 [The Brazilian outcrop review](Vugg-Faces.md) screens 10,128 stations and adds 3,947 GPS observations at 3,901 positions in a separate layer. Of 827 earlier place-description holds, 514 link to 513 eligible stations. The 252 empty station lookups, 60 map-based positions and one municipal mismatch remain unresolved. The [coverage table](Vugg-Faces-coverage.csv) compares 782,457 core positions and 41,779 title polygons. Of 2,498 stations beyond the 1 km screen, 96 fall inside a title. A mapped station alone establishes neither production nor identity.

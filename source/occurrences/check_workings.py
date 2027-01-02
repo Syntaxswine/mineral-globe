@@ -89,6 +89,8 @@ def verify_public(original=False):
     facet.verify(data,rows,manifest,original)
     import disc
     disc.verify(data,rows,manifest,original)
+    import bellevue
+    bellevue.verify(data,rows,manifest,original)
     import faces
     faces.verify(data,rows,manifest,original)
     import artigas

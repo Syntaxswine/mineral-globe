@@ -1061,6 +1061,12 @@ __pycache__/
 
 !/Vugg-Koryak-*.csv
 !/Vugg-Koryak.json
+!/Vugg-Bellevue*.csv
+!/Vugg-Bellevue*.json
+!/Vugg-Bellevue.md
+!/source/occurrences/bellevue.py
+!/source/occurrences/bellevue.js
+!/source/occurrences/check_bellevue.cjs
 !/Vugg-Faces*.csv
 !/Vugg-Faces.json
 !/Vugg-Faces.md

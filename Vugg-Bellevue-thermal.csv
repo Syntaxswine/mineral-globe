@@ -1,0 +1,121 @@
+key,panel,rock,depth,note,pdf,band,top,bottom,label,first,tm,co2,clath,th,th_co2,td,system,density,salt,sheet,check
+T1,a,Olivine ferrodiorite,83.81,,190,2,174.1,188.6,BV-83.81 Circle 1 FL1,,,-59.3,-0.5,,27.3,,H2O-CO2±CH4,0.633,,,No salinity
+T2,a,Olivine ferrodiorite,83.81,,190,3,189.1,203.5,BV-83.81 Circle 2 two very Dark 2-phase FLINC,,,-56.8,,,29.8,,CH4-CO2,0.602,,,No salinity
+T3,a,Olivine ferrodiorite,83.81,,190,4,204.0,218.4,BV-83.81 Circle 3 FL1,,,-59.7,-0.7,,29.9,,H2O-CO2±CH4,0.598,,,No salinity
+T4,a,Olivine ferrodiorite,83.81,,190,5,218.9,233.3,BV-83.81 Circle 2 FL4,,,-57.8,11,,27.1,,H2O-CO2±CH4,0.674,,,No salinity
+T5,a,Olivine ferrodiorite,83.81,,190,6,233.8,248.2,BV-83.81 Circle 2 FL5,,,-58.1,4,,26.8,,H2O-CO2±CH4,0.674,,,No salinity
+T6,a,Olivine ferrodiorite,83.81,,190,7,248.6,263.0,BV-83.81 Circle 2 FL6,,,-56.9,,,29.3,,CH4-CO2,0.620,,,No salinity
+T7,a,Olivine ferrodiorite,83.81,,190,8,263.5,278.0,BV-83.81 Circle 3 FL1,,,-59.7,12,,29.9,,H2O-CO2±CH4,0.598,,,No salinity
+T8,a,Olivine ferrodiorite,83.81,,190,9,278.5,292.9,BV-83.81 Circle 2 Dark 2-phase FLINC,-19.9,-2.9,,,347.2,,,H2O-CO2-NaCl,0.882,21.68,W1,Tm conflict
+T9,a,Olivine ferrodiorite,83.81,,190,10,293.4,307.8,BV-83.81 Circle 2 2-phase FLINC(A),-23.2,-6.3,,,217,,,H2O-CO2-NaCl,0.921,9.60,W2,Same Tm
+T10,a,Olivine ferrodiorite,83.81,,190,11,308.3,322.7,BV-83.81 Circle 3 FL2,-20.1,-1.3,,,306.1,,,H2O-CO2-NaCl,0.717,2.24,W3,Same Tm
+T11,a,Olivine ferrodiorite,83.81,,190,12,323.2,337.6,BV-83.81 Circle 3 FL3,-22.8,-3.2,,,279.6,,,H2O-CO2-NaCl,0.799,5.26,W4,Same Tm
+T12,a,Olivine ferrodiorite,83.81,,190,13,338.0,352.4,BV-83.81 Circle 3 FL4,-23.9,-6.5,,,217.6,,,H2O-CO2-NaCl,0.922,9.86,W5,Same Tm
+T13,a,Olivine ferrodiorite,83.81,,190,14,352.9,367.4,BV-83.81 Circle 3 FL5,-23.1,-3.8,,,268.2,,,H2O-CO2-NaCl,0.825,6.16,W6,Same Tm
+T14,a,Olivine ferrodiorite,83.81,,190,15,367.9,382.3,BV-83.81 Circle 3 FL6,-21.2,-1.8,,,298.2,,,H2O-CO2-NaCl,0.743,3.06,W7,Same Tm
+T15,a,Olivine ferrodiorite,83.81,,190,16,382.8,397.2,BV-83.81 Circle 3 FL7,-21.7,-2.5,,,286.7,,,H2O-CO2-NaCl,0.776,4.18,W8,Same Tm
+T16,a,Olivine ferrodiorite,106.90,Appendix 1.1 and Fig. 4.1.2 use 106.20. Do not merge.,190,17,397.7,412.1,BV-106.90 Circle 1 vapour-rich 2-phase FLINC,,,-56.8,,,30.8,,CH4-CO2,0.538,,,No salinity
+T17,a,Olivine ferrodiorite,106.90,Appendix 1.1 and Fig. 4.1.2 use 106.20. Do not merge.,190,18,412.6,427.0,BV-106.90 Circle 1 2-phase FLINC(A),,,-57.3,6,,24.9,,H2O-CH4-CO2,0.712,,,No salinity
+T18,a,Olivine ferrodiorite,106.90,Appendix 1.1 and Fig. 4.1.2 use 106.20. Do not merge.,190,19,427.4,441.8,BV-106.90 Circle 1 2-phase FLINC(B),,,-57.6,-0.9,,23.2,,H2O-CH4-CO2,0.736,,,No salinity
+T19,a,Olivine ferrodiorite,106.90,Appendix 1.1 and Fig. 4.1.2 use 106.20. Do not merge.,190,20,442.3,456.8,BV-106.90 Circle 1 2-phase FLINC©,,,-56.9,,,30.1,,CH4-CO2,0.581,,,No salinity
+T20,a,Olivine ferrodiorite,106.90,Appendix 1.1 and Fig. 4.1.2 use 106.20. Do not merge.,190,21,457.3,471.7,BV-106.90 Circle 1 2-phase FLINC(D),,,-57.1,,,24.9,,CH4-CO2,0.712,,,No salinity
+T21,a,Olivine ferrodiorite,106.90,Appendix 1.1 and Fig. 4.1.2 use 106.20. Do not merge.,190,22,472.2,486.6,BV-106.90 Circle 1 2-phase FLINC €,,,-56.9,,,30.5,,CH4-CO2,0.566,,,No salinity
+T22,a,Olivine ferrodiorite,106.90,Appendix 1.1 and Fig. 4.1.2 use 106.20. Do not merge.,190,23,487.1,501.5,BV-106.90 Circle 2 VAPOUR-RICH 2-phase FLINC,,,-56.8,,,23.8,,CH4-CO2,0.728,,,No salinity
+T23,a,Olivine ferrodiorite,106.90,Appendix 1.1 and Fig. 4.1.2 use 106.20. Do not merge.,190,24,502.0,516.4,BV-106.90 Circle 2 2-phase FLINC(A),,,-57.3,5,,24.2,,H2O-CH4-CO2,0.722,,,No salinity
+T24,a,Olivine ferrodiorite,106.90,Appendix 1.1 and Fig. 4.1.2 use 106.20. Do not merge.,191,1,72.5,86.9,BV-106.90 Circle 2 2-phase FLINC(B),,,-56.9,,,30.2,,CH4-CO2,0.584,,,No salinity
+T25,a,Olivine ferrodiorite,106.90,Appendix 1.1 and Fig. 4.1.2 use 106.20. Do not merge.,191,2,87.4,101.8,BV-106.90 Circle 2 2-phase FLINC©,,,-57.8,12,,23.4,,H2O-CH4-CO2,0.733,,,No salinity
+T26,a,Olivine ferrodiorite,106.90,Appendix 1.1 and Fig. 4.1.2 use 106.20. Do not merge.,191,3,102.2,116.6,BV-106.90 Circle 2 2-phase FLINC(D),,,-57.4,11,,23.9,,H2O-CH4-CO2,0.726,,,No salinity
+T27,a,Olivine ferrodiorite,106.90,Appendix 1.1 and Fig. 4.1.2 use 106.20. Do not merge.,191,4,117.1,131.6,BV-106.90 Circle 3 (Trail) Diamond 2-phase FLINC,-19.9,-2,,,157.9,,,H2O-CO2-NaCl,0.937,3.39,W9,Same Tm
+T28,a,Olivine ferrodiorite,106.90,Appendix 1.1 and Fig. 4.1.2 use 106.20. Do not merge.,191,5,132.1,146.5,BV-106.90 Circle 3 (Trail) FL2 2-phase FLINC,-24.1,-6,,,152.1,,,H2O-CO2-NaCl,0.982,9.21,W10,Same Tm
+T29,a,Olivine ferrodiorite,106.90,Appendix 1.1 and Fig. 4.1.2 use 106.20. Do not merge.,191,6,147.0,161.4,BV-106.90 Circle 3 (Trail) FL3 2-phase FLINC,-23.8,-4.9,,,155.2,,,H2O-CO2-NaCl,0.969,7.73,W11,Same Tm
+T30,a,Olivine ferrodiorite,106.90,Appendix 1.1 and Fig. 4.1.2 use 106.20. Do not merge.,191,7,161.9,176.3,BV-106.90 Circle 3 (Trail) FL4 2-phase FLINC,-23.1,-5.3,,,153.7,,,H2O-CO2-NaCl,0.974,8.28,W12,Same Tm
+T31,a,Olivine ferrodiorite,83.69,,191,8,176.8,191.2,"BV-83.69 (1) Circle 5 Oval, V-rich, 2-phase FLINC (1)",-22.9,-4.9,,,325.1,,,H2O-CO2-NaCl,,7.73,W36,Same Tm
+T32,a,Olivine ferrodiorite,83.69,,191,9,191.6,206.0,"BV-83.69 (1) Circle 5 , 2-phase FLINC (2)",-24.3,-6.5,,,298,,,H2O-CO2-NaCl,,9.86,W37,Same Tm
+T33,a,Olivine ferrodiorite,83.69,,191,10,206.5,221.0,"BV-83.69 (1) Circle 5 , 2-phase FLINC (3)",-24.1,-6.2,,,313.6,,,H2O-CO2-NaCl,,9.47,W38,Same Tm
+T34,a,Olivine ferrodiorite,83.69,,191,11,221.5,235.9,"BV-83.69 (1) Circle 5 , 2-phase FLINC (4)",-23.8,-5.9,,,302.9,,,H2O-CO2-NaCl,,9.08,W39,Same Tm
+T35,a,Olivine ferrodiorite,83.69,,191,12,236.4,250.8,"BV-83.69 (1) Circle 5 , 2-phase FLINC (5)",-23.9,-6.1,,,309.7,,,H2O-CO2-NaCl,,9.34,W40,Same Tm
+T36,a,Olivine ferrodiorite,83.69,,191,13,251.3,265.7,BV-83.69 (1) Circle 3 2-phase FLINC (2),-24.5,-9.8,,,148.2,,,H2O-CO2-NaCl,,15.76,W41,Tm conflict
+T37,a,Olivine ferrodiorite,83.69,,191,14,266.2,280.6,BV-83.69 (1) Circle 3 2-phase FLINC (3),-24.1,-9.2,,,139.5,,,H2O-CO2-NaCl,,15.17,W42,Tm conflict
+T38,a,Olivine ferrodiorite,83.69,,191,15,281.0,295.6,BV-83.69 (1) Circle 3 2-phase FLINC (4),-24.7,-10.8,,,129.8,,,H2O-CO2-NaCl,,17.61,W43,Tm conflict
+T39,b,Quartz anorthosite,352.60,,191,17,416.8,442.7,BV-352.60 Circle 2 cluster of FLINCs 2-ring FLINC,,,-56.8,,,30.1,-,CH4-CO2,0.589,,,No salinity
+T40,b,Quartz anorthosite,352.60,,191,18,443.2,469.1,BV-352.60 Circle 2 3-phase FLINC (2-BUBBLES),,,-57.4,-0.5,,28.9,-,H2O-CO2±CH4,0.632,,,No salinity
+T41,b,Quartz anorthosite,352.60,,191,19,469.6,495.5,BV-352.60 Circle 2 Cubic 2-phase FLINC,,,-57.2,-0.7,,30.4,-,H2O-CO2±CH4,0.365,,,No salinity
+T42,b,Quartz anorthosite,352.60,,191,20,496.0,521.9,BV-352.60 Circle 2 Rectangular 2-phase FLINC(Trail),,,-57.2,1,,28.6,-,H2O-CO2±CH4,0.641,,,No salinity
+T43,b,Quartz anorthosite,352.60,,192,1,72.5,98.4,BV-352.60 Spherical Light 2-phase FLINC,,,-57.5,6,,29.5,-,H2O-CO2±CH4,0.614,,,No salinity
+T44,b,Quartz anorthosite,352.60,,192,2,98.9,124.8,BV-352.60 Triangle-shaped (cluster),,,-57.1,9,,30.1,-,H2O-CO2±CH4,0.349,,,No salinity
+T45,b,Quartz anorthosite,352.60,,192,3,125.3,151.1,BV-352.60 Circle 4 vapour-rich FLINC,,,-57.1,12,,30.2,-,H2O-CO2±CH4,0.584,,,No salinity
+T46,b,Quartz anorthosite,417.90,,192,4,151.6,177.5,BV-417.90(1) P1 FL5 2-phase FLINC,,,-57.3,4.5,,29.7,-,H2O-CO2±CH4,0.606,,,No salinity
+T47,b,Quartz anorthosite,417.90,,192,5,178.0,203.9,BV-417.90(1) P1 FL6 2-phase FLINC,,,-57.1,5.3,,28.5,-,H2O-CO2±CH4,0.643,,,No salinity
+T48,b,Quartz anorthosite,417.90,,192,6,204.4,230.3,BV-417.90(1) P2 FL1 2-phase FLINC(Moving bubble),,,-56.9,,,28.3,-,CH4-CO2,0.648,,,No salinity
+T49,b,Quartz anorthosite,417.90,,192,7,230.8,256.6,BV-417.90(1) P3 FL1 2-phase FLINC,,,-56.8,,,28.8,-,CH4-CO2,0.635,,,No salinity
+T50,b,Quartz anorthosite,417.90,,192,8,257.0,283.0,BV-417.90(2) Circle 5 2-phase cubic FLINC,,,-57.1,,,30,-,CH4-CO2,0.594,,,No salinity
+T51,b,Quartz anorthosite,1046.50,,192,9,283.4,309.4,BV-1046.50 (1) Circle 1 FL1,,,-57.1,,,30.2,-,CH4-CO2,0.584,,,No salinity
+T52,b,Quartz anorthosite,1046.50,,192,10,309.8,335.8,BV-1046.50 (1) Circle 1 FL2,,,-56.9,,,30.8,-,CH4-CO2,0.538,,,No salinity
+T53,b,Quartz anorthosite,1046.50,,192,11,336.2,362.2,BV-1046.50 (1) Circle 1 FL3,,,-57.5,10,,29.4,-,H2O-CH4-CO2,0.617,,,No salinity
+T54,b,Quartz anorthosite,1046.50,,192,12,362.6,388.4,BV-1046.50 (1) Circle 3 Light two-phase FLINC (5),,,-56.9,,,29.4,-,CH4-CO2,0.617,,,No salinity
+T55,b,Quartz anorthosite,1046.50,,192,13,388.9,414.8,BV-1046.50 (1) Circle 3 Light two-phase FLINC (6),,,-57,4,,28.6,-,H2O-CH4-CO2,0.641,,,No salinity
+T56,b,Quartz anorthosite,1046.50,,192,14,415.3,441.2,BV-1046.50 (1) Circle 3 Light two-phase FLINC (7),,,-58.4,6,,29.2,-,H2O-CH4-CO2,0.623,,,No salinity
+T57,b,Quartz anorthosite,1046.50,,192,15,441.7,467.6,BV-1046.50(1) Circle 3 Dark two-phase FLINC (8),,,-57.1,-0.7,,28.4,-,H2O-CH4-CO2,0.646,,,No salinity
+T58,b,Quartz anorthosite,1046.50,,192,16,468.1,519.8,BV-1046.50 (1) Circle 3 Oval light two-phase FLINC (9),,,-56.9,,,30.2,-,CH4-CO2,0.584,,,No salinity
+T59,b,Quartz anorthosite,1046.50,,193,1,72.5,124.2,"BV-1046.50 (1) Circle 2 Dark,Cubic two-phase FLINC (1)",,,-56.9,,,30.3,-,CH4-CO2,0.578,,,No salinity
+T60,b,Quartz anorthosite,352.60,,193,2,124.7,150.6,BV-352.60 Circle 2 OVAL shaped 2-phase FLINC,-48.5,-2.8,,,332.7,,-,,,4.65,W13,Same Tm
+T61,b,Quartz anorthosite,352.60,,193,3,151.1,202.9,BV-352.60 Circle 4 Large 2-phase FLINC,-19.2,-0.4,,,245,,480,H2O-CO2-NaCl± other cations (Ca and K),,0.70,W14,Same Tm
+T62,b,Quartz anorthosite,352.60,,193,4,203.4,255.1,BV-352.60 Circle 4Medium sized 2-phase FLINC (A),-49.1,-2.6,,,304.3,,-,H2O-CO2-NaCl± other cations (Ca and K),,4.34,W15,Same Tm
+T63,b,Quartz anorthosite,352.60,,193,5,255.6,307.3,BV-352.60(1) CIRCLE 1_2-PHASE FLINC_F1,-48.6,-2.9,,,304.2,,,H2O-CO2-NaCl± other cations (Ca and K),,4.80,W17,Same Tm
+T64,b,Quartz anorthosite,352.60,,193,6,307.8,359.6,BV-352.60(1) CIRCLE 1_2-PHASE FLINC_F2,-33.9,-1.8,,,339.8,,535,H2O-CO2-NaCl± other cations (Ca and K),,3.06,W18,Same Tm
+T65,b,Quartz anorthosite,352.60,,193,7,360.1,411.8,BV-352.60(1) CIRCLE 1_2-PHASE FLINC_F3,-48.1,-2.1,,,317.8,,-,H2O-CO2-NaCl± other cations (Ca and K),,3.55,W19,Same Tm
+T66,b,Quartz anorthosite,417.90,,193,8,412.3,464.0,BV-417.90(1) P1 FL2 2-phase FLINC,-48.3,-2.2,,,246.6,,-,H2O-CO2-NaCl± other cations (Ca and K),,3.71,W20,Same Tm
+T67,b,Quartz anorthosite,417.90,,193,9,464.5,516.4,BV-417.90(1) P1 FL3 2-phase FLINC,-32.9,-4.4,,,159.6,,-,H2O-CO2-NaCl± other cations (Ca and K),,7.02,W21,Same Tm
+T68,b,Quartz anorthosite,417.90,,194,1,72.5,124.2,BV-417.90(1) P1 FL4 2-phase FLINC,-37.9,-5.4,,,299.5,,-,H2O-CO2-NaCl± other cations (Ca and K),,8.41,W22,Same Tm
+T69,b,Quartz anorthosite,417.90,,194,2,124.7,176.5,BV-417.90(1) P1 FL7 2-phase FLINC,-23.6,-7.8,,,309.8,,-,H2O-CO2-NaCl± other cations (Ca and K),,11.46,W23,Same Tm
+T70,b,Quartz anorthosite,417.90,,194,3,177.0,228.7,BV-417.90(1) P3 FL2 2-phase FLINC,-48.3,-2.4,,,162.9,,-,H2O-CO2-NaCl± other cations (Ca and K),,4.03,W24,Same Tm
+T71,b,Quartz anorthosite,417.90,,194,4,229.2,281.0,BV-417.90(2) Circle 2 2-phase FLINC,-27.8,-10.9,,,162.4,,-,H2O-CO2-NaCl± other cations (Ca and K),,14.87,W25,Same Tm
+T72,b,Quartz anorthosite,417.90,,194,5,281.5,333.2,BV-417.90(2) Circle 2 Oval 2-phase FLINC,-48.2,-1.7,,,140.1,,-,H2O-CO2-NaCl± other cations (Ca and K),,2.90,W26,Same Tm
+T73,b,Quartz anorthosite,417.90,,194,6,333.7,385.4,BV-417.90(2) Circle 2 Large cube 2-phase FLINC,-34.8,-4.8,,,302.8,,-,H2O-CO2-NaCl± other cations (Ca and K),,7.59,W27,Same Tm
+T74,b,Quartz anorthosite,417.90,,194,7,385.9,437.8,BV-417.90(2) Circle 2 Small cube 2-phase FLINC,-24.8,-5,,,335.9,,550,H2O-CO2-NaCl± other cations (Ca and K),,7.86,W28,Same Tm
+T75,b,Quartz anorthosite,417.70,Unlisted depth. Check 417.90 separately.,194,8,438.2,490.0,BV-417.70(2) Circle 3 FL1 (cluster) 2-phase FLINC,-48.5,-2.9,,,266.6,,-,H2O-CO2-NaCl± other cations (Ca and K),,4.80,W29,Same Tm
+T76,b,Quartz anorthosite,1046.50,,195,1,72.5,124.2,"BV-1046.50 (1) Circle 3 Dark, Cubic two-phase FLINC (10)",-39.8,-3.5,,,249.8,,-,H2O-CO2-NaCl± other cations (Ca and K),,5.71,W30,Same Tm
+T77,b,Quartz anorthosite,1046.50,,195,2,124.7,176.5,BV-1046.50 (1) Circle 4 Oval two-phase FLINC (1),-20.1,-11.4,,,346.8,,-,H2O-CO2-NaCl± other cations (Ca and K),,15.37,W31,Same Tm
+T78,b,Quartz anorthosite,1046.50,,195,3,177.0,228.7,BV-1046.50 (1) Circle 4 Cubic two-phase FLINC (2),-35.8,-2.9,,,184.1,,-,H2O-CO2-NaCl± other cations (Ca and K),,4.80,W32,Same Tm
+T79,b,Quartz anorthosite,1046.50,,195,4,229.2,281.0,BV-1046.50 (1) Circle 4 Cubic two-phase FLINC (3),-40.5,-1.8,,,365.1,,-,H2O-CO2-NaCl± other cations (Ca and K),,3.06,W33,Same Tm
+T80,b,Quartz anorthosite,1046.50,,195,5,281.5,333.2,BV-1046.50 (1) Circle 2 Irregular two-phase FLINC (3),-44.9,-2.3,,,250.8,,-,H2O-CO2-NaCl± other cations (Ca and K),,3.87,W34,Same Tm
+T81,b,Quartz anorthosite,1046.50,,195,6,333.7,385.4,"BV-1046.50 (1) Circle 2, two-phase FLINC (2)",-39.6,-3.5,,,249.2,,-,H2O-CO2-NaCl± other cations (Ca and K),,5.71,W35,Same Tm
+T82,c,Anorthosite,893.90,,196,2,128.2,142.6,"BV_893.90(2) Circle 1_FL3_L-Rich, 2-Phase FLINC",-25.3,-11.2,,,172.7,,,H2O-NaCl,1.008,15.17,W53,Same Tm
+T83,c,Anorthosite,893.90,,196,3,143.0,157.4,"BV_893.90(2) Circle 1_FL4, 2-Phase FLINC",-25.2,-10.5,,,187.5,,,H2O-NaCl,0.989,14.46,W54,Same Tm
+T84,c,Anorthosite,893.90,,196,4,157.9,172.4,"BV_893.90(2) Circle 3_FL3_V-Rich, 2-Phase FLINC",-21.8,-3.2,,,251,,,H2O-NaCl,0.841,5.26,W55,Same Tm
+T85,c,Anorthosite,893.90,,196,5,172.9,187.3,"BV_893.90(2) Circle 3_FL3, 2-Phase FLINC",-20.7,-4.9,,,225.3,,,H2O-NaCl,0.896,7.73,W56,Same Tm
+T86,c,Anorthosite,893.90,,196,6,187.8,202.2,"BV_893.90(2) Circle 3_FL4, 2-Phase FLINC",-24.5,-3.3,,,248.9,,,H2O-NaCl,0.846,5.41,W57,Same Tm
+T87,c,Anorthosite,893.90,,196,7,202.7,217.1,"BV_893.90(2) Circle 3_FL5, 2-Phase FLINC",-19.1,-3.7,,,243.5,,,H2O-NaCl,0.858,6.01,W58,Same Tm
+T88,c,Anorthosite,893.90,,196,8,217.6,232.0,"BV_893.90(2) Circle 3_FL6, 2-Phase FLINC",-19.6,-3.5,,,245.7,,,H2O-NaCl,0.853,5.71,W59,Same Tm
+T89,c,Anorthosite,1413.80,,196,9,232.4,246.8,"BV-1413.80 (B) CIRCLE 3 FL1, two-Phase FLINC",-16.9,-9.7,,,148.8,,,H2O-NaCl,1.017,13.62,W60,Same Tm
+T90,c,Anorthosite,1413.80,,196,10,247.3,261.8,"BV-1413.80 (B) CIRCLE 3 FL2, two-Phase FLINC",-16.6,-9.9,,,144.1,,,H2O-NaCl,1.057,18.30,W61,Tm conflict
+T91,c,Anorthosite,1413.80,,196,11,262.3,276.7,"BV-1413.80 (B) CIRCLE 3 FL3, two-Phase FLINC",-17.3,-5.8,,,195.3,,,H2O-NaCl,0.939,8.95,W62,Same Tm
+T92,c,Anorthosite,1413.80,,196,12,277.2,291.6,"BV-1413.80 (B) CIRCLE 3 FL4, two-Phase FLINC",-21.9,-8.8,,,286,,,H2O-NaCl,0.865,12.62,W63,Same Tm
+T93,c,Anorthosite,1413.80,,196,13,292.1,306.5,"BV-1413.80 (B) CIRCLE 2 FL1, two-Phase FLINC",-22.9,-2.1,,,159.4,,,H2O-NaCl,0.936,3.55,W64,Same Tm
+T94,c,Anorthosite,1413.80,,196,14,307.0,321.4,"BV-1413.80 (B) CIRCLE 2 FL2, two-Phase FLINC",-23.7,-3.8,,,131,,,H2O-NaCl,0.979,6.16,W65,Same Tm
+T95,c,Anorthosite,1413.80,,196,15,321.8,336.2,"BV-1413.80 (B) CIRCLE 2 FL3, two-Phase FLINC",-17.3,-3.1,,,148.3,,,H2O-NaCl,0.957,5.11,W66,Same Tm
+T96,c,Anorthosite,1413.80,,196,16,336.7,351.2,"BV-1413.80 (B) CIRCLE 5 FL1, two-Phase FLINC",-25.1,-8.8,,,89.5,,,H2O-NaCl,1.054,12.62,W67,Same Tm
+T97,c,Anorthosite,1413.80,,196,17,351.7,366.1,"BV-1413.80 (B) CIRCLE 5 FL2, two-Phase FLINC",-18.4,-2.4,,,104.2,,,H2O-NaCl,0.984,4.03,W68,Same Tm
+T98,c,Anorthosite,1413.80,,196,18,366.6,381.0,"BV-1413.80 (B) CIRCLE 5 FL3, two-Phase FLINC",-17.5,-6.9,,,164.4,,,H2O-NaCl,0.980,10.36,W69,Same Tm
+T99,c,Anorthosite,1413.80,,196,19,381.5,395.9,"BV-1413.80 (B) CIRCLE 5 FL4, two-Phase FLINC",-19.2,-5.7,,,145.2,,,H2O-NaCl,0.985,8.81,W70,Same Tm
+T100,c,Anorthosite,1413.80,,196,20,396.4,410.8,"BV-1413.80 (B) CIRCLE 5 FL5, two-Phase FLINC",-21.9,-6.2,,,159.1,,,H2O-NaCl,0.978,9.47,W71,Same Tm
+T101,c,Anorthosite,893.90,,196,21,411.2,425.6,"BV_893.90(2) Circle 1_FL1_V-Rich, 2-Phase FLINC",,,-58.9,-0.5,,28.9,,H2O-CO2±CH4,0.309,,,No salinity
+T102,c,Anorthosite,893.90,,196,22,426.1,440.6,"BV_893.90(2) Circle 1_FL2, 2-Phase FLINC",,,-59.6,4,,27.9,,H2O-CO2±CH4,0.658,,,No salinity
+T103,c,Anorthosite,893.90,,196,23,441.1,455.5,"BV_893.90(2) Circle 1_FL4, 2-Phase FLINC",,,-58.1,-0.9,,29.1,,H2O-CO2±CH4,0.627,,,No salinity
+T104,c,Anorthosite,893.90,,196,24,456.0,470.4,"BV_893.90(2) Circle 1_FL5, 2-Phase FLINC",,,-58.5,2,,29.4,,H2O-CO2±CH4,0.617,,,No salinity
+T105,c,Anorthosite,893.90,,196,25,470.9,485.3,"BV_893.90(2) Circle 2_FL1_L-Rich, 2-Phase FLINC",,,-59.6,7,,27.2,,H2O-CO2±CH4,0.673,,,No salinity
+T106,c,Anorthosite,893.90,,196,26,485.8,500.2,"BV_893.90(2) Circle 2_FL2, 2-Phase FLINC",,,-57.8,-0.4,,25.3,,H2O-CO2±CH4,0.706,,,No salinity
+T107,c,Anorthosite,893.90,,196,27,500.6,515.2,"BV_893.90(2) Circle 2_FL3, 2-Phase FLINC",,,-58.9,-0.7,,28.9,,H2O-CO2±CH4,0.632,,,No salinity
+T108,c,Anorthosite,893.90,,197,1,72.5,86.9,"BV_893.90(2) Circle 2_FL4, 2-Phase FLINC",,,-59.2,13,,27.1,,H2O-CO2±CH4,0.675,,,No salinity
+T109,c,Anorthosite,893.90,,197,2,87.4,101.8,"BV_893.90(2) Circle 2_FL5, 2-Phase FLINC",,,-58.2,8,,28.2,,H2O-CO2±CH4,0.651,,,No salinity
+T110,d,Leucogabbronorite,910.10,Tentative reading of 910_(10). The sample list uses 910.10.,197,4,202.1,216.5,BV_910_(10)_1_ Circle 2_FL4_Oval 2-phase FLINC,,,-58.4,-0.9,,18.1,,H2O-CO2±CH4,0.793,,,No salinity
+T111,d,Leucogabbronorite,910.10,Tentative reading of 910_(10). The sample list uses 910.10.,197,5,217.0,231.4,BV_910_(10)_1_ Circle 2_FL9_ 2-phase FLINC,,,-59.2,0.6,,27.5,,H2O-CO2±CH4,0.658,,,No salinity
+T112,d,Leucogabbronorite,910.10,Tentative reading of 910_(10). The sample list uses 910.10.,197,6,231.8,246.2,BV_910_(10)_1_ Circle 2_FL1_Irregular 2-phase FLINC,-43.8,-6,,,339.6,,,H2O-NaCl-MgCl2,,8.55,W44,Rounding compatible
+T113,d,Leucogabbronorite,910.10,Tentative reading of 910_(10). The sample list uses 910.10.,197,7,246.7,261.1,BV_910_(10)_1_ Circle 2_FL2_ 2-phase FLINC,-33.9,-2,,,365,,,H2O-NaCl-MgCl2,,3.39,W45,Same Tm
+T114,d,Leucogabbronorite,910.10,Tentative reading of 910_(10). The sample list uses 910.10.,197,8,261.6,276.1,BV_910_(10)_1_ Circle 2_FL5_ 2-phase FLINC,-41.9,-3,,,353.1,,,H2O-NaCl-MgCl2,,4.80,W46,Rounding compatible
+T115,d,Leucogabbronorite,910.10,Tentative reading of 910_(10). The sample list uses 910.10.,197,9,276.6,291.0,BV_910_(10)_1_ Circle 2_FL6_ 2-phase FLINC,-40.8,-3,,,360.8,,,H2O-NaCl-MgCl2,,4.34,W47,Rounding compatible
+T116,d,Leucogabbronorite,910.10,Tentative reading of 910_(10). The sample list uses 910.10.,197,10,291.5,305.9,BV_910_(10)_1_ Circle 2_FL7_ 2-phase FLINC,-33.8,-4,,,334.7,,,H2O-NaCl-MgCl2,,5.86,W48,Rounding compatible
+T117,d,Leucogabbronorite,910.10,Tentative reading of 910_(10). The sample list uses 910.10.,197,11,306.4,320.8,BV_910_(10)_1_ Circle 2_FL8_ 2-phase FLINC,-31.7,-7,,,335.6,,,H2O-NaCl-MgCl2,,18.55,W49,Tm conflict
+T118,d,Leucogabbronorite,910.10,Tentative reading of 910_(10). The sample list uses 910.10.,197,12,321.2,335.6,BV_910_(10)_1_ Circle 2_FL10_ 2-phase FLINC,-35.9,-2,,,284,,,H2O-NaCl-MgCl2,,3.87,W50,Rounding compatible
+T119,d,Leucogabbronorite,910.10,Tentative reading of 910_(10). The sample list uses 910.10.,197,13,336.1,350.5,BV_910_(10)_1_ Circle 2_FL11_ 2-phase FLINC,-37.1,-2,,,301,,,H2O-NaCl-MgCl2,,3.87,W51,Rounding compatible
+T120,d,Leucogabbronorite,910.10,Tentative reading of 910_(10). The sample list uses 910.10.,197,14,351.0,365.5,BV_910_(10)_1_ Circle 2_FL12_ 2-phase FLINC,-34.9,-2,,,374.1,,,H2O-NaCl-MgCl2,,2.74,W52,Rounding compatible
