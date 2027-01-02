@@ -93,6 +93,8 @@ def verify_public(original=False):
     bellevue.verify(data,rows,manifest,original)
     import suyoc
     suyoc.verify(data,rows,manifest,original)
+    import jilau
+    jilau.verify(data,rows,manifest,original)
     import faces
     faces.verify(data,rows,manifest,original)
     import artigas

@@ -1,0 +1,11 @@
+key,area,source,pdf,locator,host,observation,limit
+T1,Taror,tnu,151,"Fig. 1 в, г · 900×",Quartz · early metasomatites,Primary gas–water and gas-rich inclusions,Microscopy. Panels а and б belong to other localities. No gas fraction assigned.
+T2,Taror,tnu,152,"Fig. 2 а, б · 1500×",Quartz · type II,"Two phases, aqueous liquid dominant",Microscopy. No paired concentration or homogenization value.
+T3,Taror,tnu,152,"Fig. 2 в, г · 1500×",Quartz · type II,"Gas, aqueous solution, halite, sylvite, carbonate and ore mineral",Microscopy. Solid phases alone give no dissolved Na/K ratio. No named carbonate or ore species.
+D1,Mosrif–Taror district,tnu,150,Opening description,Skarn and other host rocks,Later calcite–quartz–feldspar metasomatism,District-scale overprint. No within-assemblage order or pairing to the illustrated cavities.
+D2,Mosrif–Taror district,tnu,152,Below Fig. 2 and p. 150 before Table 1,Mixed inclusions,At most 20 wt% vs usually at most 20–30 wt%,Two broad statements about dissolved salts. Neither supplies a Taror measurement or a NaCl-equivalent value.
+P1,Pakrut,pak,4,Fig. 3 · stage I,Pre-ore,"Quartz I, albite, hematite I, carbonate I, pyrite I",Generations from the chart. Bars may overlap.
+P2,Pakrut,pak,4,Fig. 3 · stage II,Unproductive,"Quartz II, pyrite II, arsenopyrite I",Follows I. The label describes the association.
+P3,Pakrut,pak,4,Fig. 3 · stage III,Early productive,"Quartz III, hematite II, dolomite I, calcite I, pyrite III, arsenopyrite II, gold, chalcopyrite I, galena I, sphalerite I",Follows II. Gold occurs in two stages.
+P4,Pakrut,pak,4,Fig. 3 · stage IV,Late productive,"Quartz IV, hematite III, gold, pyrite IV, chalcopyrite III, galena II, sphalerite II, barite, sulfosalts, stibnite, dolomite II, calcite II",Follows III. The chart jumps from chalcopyrite I to III. No generation inserted.
+P5,Pakrut,pak,3,p. 31 · paragraph with 405–80 °C,"Quartz, calcite, dolomite and barite pooled","Bicarbonate, sulfate, chloride, calcium and sodium",Homogenization and triple aqueous extraction. Authors infer 405–80 °C hypogene and 250–150 °C for gold. No host-specific ion amounts or individual Th.

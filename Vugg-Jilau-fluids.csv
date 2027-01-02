@@ -1,0 +1,10 @@
+key,source,page,table,population_column,type,n,phase,Th_min_C,Th_max_C,Th_mean_C,clathrate_melt_mean_C,salt_wt_pct_NaCl_equiv,bulk_density_g_cm3,interpretation,status
+F1,article,608,1,1,1,28,Carbonic,325.9,578.1,411.1,11.2,,,Old deformed quartz. No salinity determined.,Indexed text transcription · check original layout
+F3a,article,608,1,2,3a,42,Carbonic,250.5,399.4,324.4,8.8,2.0,0.85,Minimum from clathrate melting. Other gases affect the result.,Indexed text transcription · check original layout
+F3b,article,608,1,3,3b,38,Carbonic,224.2,373.5,306.5,9.3,1.4,0.89,Minimum from clathrate melting. Other gases affect the result.,Indexed text transcription · check original layout
+F4a,article,608,1,4,4a,55,Carbonic,305.0,448.9,380.0,14.4,,,Carbonic. No salinity determined. Types 4b and 4c postdate 4a.,Indexed text transcription · check original layout
+F4b,article,608,1,5,4b,18,Carbonic,317.9,414.6,373.2,13.9,,,Carbonic. No salinity determined. Types 4b and 4c postdate 4a.,Indexed text transcription · check original layout
+F4c,article,608,1,6,4c,15,Carbonic,299.5,426.6,381.7,15.1,,,Carbonic. No salinity determined. Types 4b and 4c postdate 4a.,Indexed text transcription · check original layout
+F5,article,608,1,7,5,39,Aqueous,195.2,304.0,243.3,,6.3,0.87,Usually primary in late quartz. Clathrate may inflate the estimate.,Indexed text transcription · check original layout
+F6,article,608,1,8,6,11,Aqueous,169.3,222.2,193.9,,2.8,0.89,Late quartz and carbonate. Low eutectics suggest a more complex salt system.,Indexed text transcription · check original layout
+F7,article,608,1,9,7,8,Aqueous,130.9,167.7,152.1,,7.4,0.97,Mostly secondary in quartz hosting 3a or 3b. Some isolated inclusions may be primary.,Indexed text transcription · check original layout

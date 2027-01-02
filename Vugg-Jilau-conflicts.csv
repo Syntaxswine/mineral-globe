@@ -1,0 +1,7 @@
+key,record,name,lon,lat,centre,km,decision
+10255568-Jilau,10255568,Jilau,68.65076,39.31499,TJA-1,79.7202,Disputed position
+10182194-Taror,10182194,Taror,68.65076,39.31499,TJA-2,75.7175,Disputed position
+NEU-655-Jilau,NEU-655,Dzhilau deposit,71.53,39.29,TJA-1,327.4109,Disputed position
+NEU-656-Taror,NEU-656,Taror deposit,68.65,39.32,TJA-2,75.6615,Disputed position
+COM01418-00-Jilau,COM01418.00,Zeravshan,67.7172239632421,39.3547051114211,TJA-1,1.8651,Aggregate only
+COM01418-00-Taror,COM01418.00,Zeravshan,67.7172239632421,39.3547051114211,TJA-2,7.3893,Aggregate only

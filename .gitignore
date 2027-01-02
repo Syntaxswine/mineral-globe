@@ -1075,6 +1075,12 @@ __pycache__/
 !/source/occurrences/suyoc.py
 !/source/occurrences/suyoc.js
 !/source/occurrences/check_suyoc.cjs
+!/Vugg-Jilau*.csv
+!/Vugg-Jilau*.json
+!/Vugg-Jilau.md
+!/source/occurrences/jilau.py
+!/source/occurrences/jilau.js
+!/source/occurrences/check_jilau.cjs
 !/Vugg-Faces*.csv
 !/Vugg-Faces.json
 !/Vugg-Faces.md

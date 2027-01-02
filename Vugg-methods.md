@@ -1,5 +1,11 @@
 # Vugg mineral and fluid evidence
 
+## Tajikistan · Jilau, Taror and Pakrut
+
+[The position audit](Vugg-Jilau.md) preserves four disputed catalogue coordinates and suppresses their globe pins. The source counts remain unchanged. [Two approximate centres](Vugg-Jilau-centres.csv) give project context to two of 59 unplaced USGS facility IDs. The remaining 57 lack placements here. [40 extraction rights](Vugg-Jilau-rights.csv) and [two OSM snapshots](Vugg-Jilau-osm.csv) remain separate evidence. The later snapshot supplies 66 mapped areas and nine country holds. © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright) via Geofabrik, [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/).
+
+[Jilau fluid groups](Vugg-Jilau-fluids.csv) come from indexed Table 1 text and await a layout check. [Taror phases, district context and Pakrut stages](Vugg-Jilau-evidence.csv) distinguish microscopy from inferred temperatures and pooled chemistry. No new sample coordinates or validated simulator inputs follow.
+
 ## Hinatuan, Caraga and the Balatoc Diatreme
 
 The [boundary review](Vugg-Hinatuan.md) reconstructs four Philippine agreements from [196 corner pairs](Vugg-Suyoc-corners.csv). Four fixed treatments per agreement preserve the difference between reproducing a file and determining the correct datum. [Taganito’s 42 matched vertices](Vugg-Suyoc-residuals.csv) agree most closely with a transformation outside its stated area of use. All three Hinatuan positions stay in Parcel I. The printed area and local administrative boundary still disagree.

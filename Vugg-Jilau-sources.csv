@@ -1,0 +1,12 @@
+key,file,title,url,bytes,sha256
+pros,pros.pdf,"SRK Consulting China · Zeravshan · Appendix IIIA, Zijin Gold International prospectus (2025)",https://www1.hkexnews.hk/listedco/listconews/sehk/2025/0919/2025091900073.pdf,38845486,304137d2accff04788d785da91c434afff151772a125b92e6d2e7321f960b756
+e21,e21.pdf,"Tajikistan EITI · 2019–21 report, extraction list",https://eiti.org/document/23769,4365597,aa37dd9683040b7bb0cd8dd48e6926f7da38b6ddc506fd66eaac7c82d9cac58f
+e23,e23.pdf,"Tajikistan EITI · 2022–23 report, extraction list",https://eiti.org/document/25077,2052649,aa3b07ad6e28e3f6290867fe8893c19814fd63ab616a18ebe0bfab624a5ed53b
+tnu,tnu.pdf,"B. A. Alidodov (2014) · Mosrif–Taror fluid inclusions, Tajik National University",https://www.niin.vestnik-tnu.com/Journal/2014/Nauka_i_inovatsiya_2014_1.pdf,7042505,3f6fc9a019406e941ad7b5fedb1c8ac9995bfa6db9d712e040a391e562e47695
+pak,pak.pdf,Nabiev & Faysiev (2016) · Pakrut · doi:10.21440/2307-2091-2016-3-29-33,https://iuggu.ru/download/Nabiev-3-16.pdf,2871714,933b52f803d9cd9422ddb0dcae3ba0e8f3520e0a968386c39217c64180161038
+cole.json,cole.json,Crossref · Cole et al. · metadata only,https://api.crossref.org/works?query.title=Geological%20characteristics%20tectonic%20setting%20preliminary%20interpretations%20of%20the%20Jilau%20gold%20quartz%20vein%20deposit%20Tajikistan&rows=1,2839,b5e5795541d1de908e1cd02353172a08c66542f5d7c8d018ab2321f4c6f334b3
+tj.osm.pbf,tj.osm.pbf,Geofabrik · © OpenStreetMap contributors · ODbL 1.0,https://download.geofabrik.de/asia/tajikistan/tajikistan-270101.osm.pbf,48867984,4f9397ae42a26340f708ae969eb01aa9dca7e538076937b18f810e059773e5a8
+tj.osm.pbf.md5,tj.osm.pbf.md5,Geofabrik · © OpenStreetMap contributors · ODbL 1.0,https://download.geofabrik.de/asia/tajikistan/tajikistan-270101.osm.pbf.md5,60,cf3c1577b0efb1c31c2d55a84a866723b37be199104a00a51343495abaca64cc
+ws-TJ.osm.pbf,ws-TJ.osm.pbf,Geofabrik · © OpenStreetMap contributors · ODbL 1.0,https://download.geofabrik.de/asia/tajikistan/tajikistan-260101.osm.pbf,47176982,785e0f77aeb86de6df30a3524490c7600ee007ccdf9b2da89500eef33ee7da4f
+article,,"Cole et al. (2000) · Mineralium Deposita 35, Table 1 p. 608 · manual from indexed text, check original layout",https://doi.org/10.1007/s001260050266,,
+text,,"Cole et al. · public text view, publisher PDF not archived",https://www.academia.edu/107507166/Geological_characteristics_tectonic_setting_and_preliminary_interpretations_of_the_Jilau_gold_quartz_vein_deposit_Tajikistan,,

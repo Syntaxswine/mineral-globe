@@ -21,8 +21,8 @@
       "sha256": "064d02266b6d415606a26413c9c63806dceca4b79ad9ea2d1c361a75c60b116b"
     }
   ],
-  "offline_sha256": "8c292aaeb3684773de8ac6bbcd32a62c8dc2d4143617868cdb1ba44883aed8d1",
-  "offline_bytes": 157337771,
+  "offline_sha256": "16211b0500dca9032b712bf29306ebfb0dc782a9264823330f2f625d955ae6e8",
+  "offline_bytes": 157397056,
   "download_page_sha256": "396389c02dc07b18a1de6232b6c280a5c07967e08f8ad6e7930ff0dfee1da726",
   "mine_encoding": "point-columns-1",
   "logical_mines_sha256": "caa01050c0ede97a72c31530a4b69d3790c08b82e28f5339f228b2a1403272c2",
@@ -2071,7 +2071,7 @@
       "staged": 245
     }
   },
-  "archive_sha256": "f468a5c953717485a1ce01c99ae35ef9d07e48e1f5d9e52dec7a650021a23ee0",
+  "archive_sha256": "b9ceb532f2ace9c27619f5aaace5bed862604d78b3c1a543ce60ac1412a8ddb0",
   "payload_sha256": {
     "mines.gz": "962a3e8a743e5655e3a67a5b73174e5d7133d4466b438b1e0724d1df0ada3e47",
     "network.gz": "39c6d88ba6fa856bc14112267292638eba2f4384bb1fc505f109eb8d593ce804",
@@ -2181,6 +2181,18 @@
     "Vugg-Creeks-shafts.csv": "11dca0c94db3e7fa1019a88f977e9ad0a8f45c4d005e079613f727de00976e92",
     "Vugg-Creeks-sources.csv": "c3a7b517873ffdab87105ec80807e1fd65cea2262f019e9ae008899ea3aaf7aa",
     "Vugg-Creeks.json": "c651f33748b00d8739bdbd3f07cfb5c20a6252a42a1db319a9fc8ef092f29001"
+  },
+  "jilau_audits": {
+    "Vugg-Jilau-centres.csv": "43087d74f3835c98ee2c73644914edc2724314a1543172233e957e1ed6c33bbf",
+    "Vugg-Jilau-conflicts.csv": "eb7658955cff8fa6dc0c490b0a0cb28a3be5c8d5984e2dc6266a406c9aaf68e8",
+    "Vugg-Jilau-evidence.csv": "b6a60880bb571591ae09518c48d6d62c20549c83d9ef5c0433ded11bbcb4304d",
+    "Vugg-Jilau-fluids.csv": "cb55d6c7305035128b33c4a22a633fe34a35610961278d0ceb736e6d95da6321",
+    "Vugg-Jilau-osm.csv": "29f8099e4d51e478793e5b2a10cd7837a34c15bfb43e05018e62265df081c652",
+    "Vugg-Jilau-pages.csv": "402dfeb73068bddfac451866aaabe39857b071f5666713c46e600f1d801996ac",
+    "Vugg-Jilau-rights.csv": "c41431b4562bd5302030d38489192e146e02431652eabbc77c6739d5a0115dbc",
+    "Vugg-Jilau-sources.csv": "a2f7a9b820c9604c5674e26b1df46744b78961303dc7ad382e2a61e2ff749697",
+    "Vugg-Jilau-yearbook.csv": "c79e7523a508219224e77c2fe5429e6231dbf041bcfbea76f1ff8d6e883d091d",
+    "Vugg-Jilau.json": "d7f54c2cfdfb414955309bdf43fb815fad05a36d9940871d9581bade13d0db35"
   },
   "suyoc_audits": {
     "Vugg-Suyoc-agreement.csv": "3b056236cdf02cb31db53bc38ec9657740e45b8b81a3afb2e0f0e3691233cf9a",
