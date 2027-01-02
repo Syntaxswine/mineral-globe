@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="500" viewBox="0 0 1000 500" role="img" aria-labelledby="title desc">
+<title id="title">The repeated corners of Tyrganskaya and Tarskoe</title>
+<desc id="desc">The first six corners of the 16-point gold boundary enclose a small notch outside the gold polygon. A dashed chord from 1 to 6 closes that notch. The area then rounds to the amended 87.65 square kilometres. Neither edition authorizes the shortcut.</desc>
+<rect width="1000" height="500" fill="#091a29"/>
+<path d="M26 68H974 M26 419H974 M487 82V406" stroke="#30485a"/>
+<g font-family="Arial, sans-serif">
+<text x="28.0" y="44.0" font-size="23" fill="#edf7fc" font-weight="700">Tyrganskaya   /   printed boundary</text>
+<text x="515.0" y="44.0" font-size="23" fill="#edf7fc" font-weight="700">Northern notch   /   enlarged</text>
+<g>
+<polygon points="132.09,207.74 204.62,114.95 213.85,125.73 219.76,121.59 209.18,109.11 211.70,105.90 254.45,142.72 283.93,154.61 356.34,226.50 257.62,383.18 238.99,361.61 224.80,340.08 244.98,316.45 228.38,303.10 214.05,305.71 204.35,314.60 132.09,207.74" fill="#123e44"/>
+<polyline points="132.09,207.74 204.62,114.95 213.85,125.73 219.76,121.59 209.18,109.11 211.70,105.90 254.45,142.72 283.93,154.61 356.34,226.50 257.62,383.18 238.99,361.61 224.80,340.08 244.98,316.45 228.38,303.10 214.05,305.71 204.35,314.60 132.09,207.74" fill="none" stroke="#78ead0" stroke-width="2.5"/>
+<polygon points="132.09,207.74 204.62,114.95 213.85,125.73 219.76,121.59 209.18,109.11 211.70,105.90 132.09,207.74" fill="#654623"/>
+<polyline points="132.09,207.74 204.62,114.95 213.85,125.73 219.76,121.59 209.18,109.11 211.70,105.90" fill="none" stroke="#ffbd65" stroke-width="3"/>
+<path d="M132.09,207.74 l3.06,-3.92 M138.22,199.90 l3.06,-3.92 M144.34,192.07 l3.06,-3.92 M150.46,184.24 l3.06,-3.92 M156.59,176.40 l3.06,-3.92 M162.71,168.57 l3.06,-3.92 M168.83,160.73 l3.06,-3.92 M174.96,152.90 l3.06,-3.92 M181.08,145.07 l3.06,-3.92 M187.20,137.23 l3.06,-3.92 M193.33,129.40 l3.06,-3.92 M199.45,121.57 l3.06,-3.92 M205.57,113.73 l3.06,-3.92" stroke="#edf7fc" stroke-width="2"/>
+<circle cx="132.09" cy="207.74" r="3" fill="#ffbd65"/>
+<circle cx="204.62" cy="114.95" r="3" fill="#ffbd65"/>
+<circle cx="213.85" cy="125.73" r="3" fill="#ffbd65"/>
+<circle cx="219.76" cy="121.59" r="3" fill="#ffbd65"/>
+<circle cx="209.18" cy="109.11" r="3" fill="#ffbd65"/>
+<circle cx="211.70" cy="105.90" r="3" fill="#ffbd65"/>
+<circle cx="254.45" cy="142.72" r="3" fill="#78ead0"/>
+<circle cx="283.93" cy="154.61" r="3" fill="#78ead0"/>
+<circle cx="356.34" cy="226.50" r="3" fill="#78ead0"/>
+<circle cx="257.62" cy="383.18" r="3" fill="#78ead0"/>
+<circle cx="238.99" cy="361.61" r="3" fill="#78ead0"/>
+<circle cx="224.80" cy="340.08" r="3" fill="#78ead0"/>
+<circle cx="244.98" cy="316.45" r="3" fill="#78ead0"/>
+<circle cx="228.38" cy="303.10" r="3" fill="#78ead0"/>
+<circle cx="214.05" cy="305.71" r="3" fill="#78ead0"/>
+<circle cx="204.35" cy="314.60" r="3" fill="#78ead0"/>
+</g>
+<g>
+<polygon points="511.00,376.90 628.34,226.78 754.19,373.72 834.83,317.27 690.58,147.16 724.88,103.28 973.00,317.01 973.00,405.00 511.00,405.00" fill="#123e44"/>
+<polyline points="511.00,376.90 628.34,226.78 754.19,373.72 834.83,317.27 690.58,147.16 724.88,103.28 973.00,317.01" fill="none" stroke="#78ead0" stroke-width="2.5"/>
+<polygon points="511.00,376.90 628.34,226.78 754.19,373.72 834.83,317.27 690.58,147.16 724.88,103.28 511.00,376.90" fill="#654623"/>
+<polyline points="511.00,376.90 628.34,226.78 754.19,373.72 834.83,317.27 690.58,147.16 724.88,103.28" fill="none" stroke="#ffbd65" stroke-width="3"/>
+<path d="M511.00,376.90 l3.06,-3.91 M517.11,369.08 l3.06,-3.91 M523.22,361.26 l3.06,-3.91 M529.33,353.45 l3.06,-3.91 M535.44,345.63 l3.06,-3.91 M541.55,337.81 l3.06,-3.91 M547.66,329.99 l3.06,-3.91 M553.78,322.18 l3.06,-3.91 M559.89,314.36 l3.06,-3.91 M566.00,306.54 l3.06,-3.91 M572.11,298.72 l3.06,-3.91 M578.22,290.91 l3.06,-3.91 M584.33,283.09 l3.06,-3.91 M590.44,275.27 l3.06,-3.91 M596.55,267.45 l3.06,-3.91 M602.66,259.64 l3.06,-3.91 M608.77,251.82 l3.06,-3.91 M614.88,244.00 l3.06,-3.91 M620.99,236.18 l3.06,-3.91 M627.10,228.37 l3.06,-3.91 M633.21,220.55 l3.06,-3.91 M639.33,212.73 l3.06,-3.91 M645.44,204.91 l3.06,-3.91 M651.55,197.09 l3.06,-3.91 M657.66,189.28 l3.06,-3.91 M663.77,181.46 l3.06,-3.91 M669.88,173.64 l3.06,-3.91 M675.99,165.82 l3.06,-3.91 M682.10,158.01 l3.06,-3.91 M688.21,150.19 l3.06,-3.91 M694.32,142.37 l3.06,-3.91 M700.43,134.55 l3.06,-3.91 M706.54,126.74 l3.06,-3.91 M712.65,118.92 l3.06,-3.91 M718.76,111.10 l3.06,-3.91" stroke="#edf7fc" stroke-width="2"/>
+<circle cx="628.34" cy="226.78" r="5" fill="#ffbd65"/>
+<circle cx="754.19" cy="373.72" r="5" fill="#ffbd65"/>
+<circle cx="834.83" cy="317.27" r="5" fill="#ffbd65"/>
+<circle cx="690.58" cy="147.16" r="5" fill="#ffbd65"/>
+<circle cx="724.88" cy="103.28" r="5" fill="#ffbd65"/>
+</g>
+<text x="111.1" y="214.7" font-size="17" fill="#ffbd65" font-weight="700">1</text>
+<rect x="192.70" y="96.90" width="39" height="39" stroke="#a7c0d1" fill="none"/>
+<text x="240.7" y="108.9" font-size="17" fill="#ffbd65" font-weight="700">2–6</text>
+<text x="192.0" y="254.0" font-size="20" fill="#edf7fc" font-weight="700">87.33738</text>
+<text x="207.0" y="277.0" font-size="16" fill="#a7c0d1" font-weight="400">km²</text>
+<text x="605.3" y="233.8" font-size="17" fill="#edf7fc" font-weight="700">2</text>
+<text x="748.2" y="397.7" font-size="17" fill="#edf7fc" font-weight="700">3</text>
+<text x="846.8" y="322.3" font-size="17" fill="#edf7fc" font-weight="700">4</text>
+<text x="703.6" y="150.2" font-size="17" fill="#edf7fc" font-weight="700">5</text>
+<text x="734.9" y="104.3" font-size="17" fill="#edf7fc" font-weight="700">6</text>
+<text x="531.0" y="282.0" font-size="15" fill="#a7c0d1" font-weight="400">To 1</text>
+<text x="926.0" y="257.0" font-size="15" fill="#a7c0d1" font-weight="400">To 7</text>
+<text x="28.0" y="449.0" font-size="18" fill="#78ead0" font-weight="700">16 corners in both editions</text>
+<text x="28.0" y="476.0" font-size="16" fill="#a7c0d1" font-weight="400">Declared area changed from 87.34 to 87.65 km².</text>
+<text x="515.0" y="449.0" font-size="18" fill="#ffbd65" font-weight="700">Corners 1–6 close a 0.31514 km² ring</text>
+<text x="515.0" y="476.0" font-size="16" fill="#a7c0d1" font-weight="400">The dashed line tests a shortcut in the gold outline.</text>
+</g></svg>

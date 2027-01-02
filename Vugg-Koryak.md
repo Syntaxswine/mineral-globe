@@ -22,7 +22,7 @@ Row 107 of the 1997 placer file cites a 1986 communication and suggests probable
 
 ### Returning to Bukuka
 
-[Order 326, rows 42–48](https://rosnedra.gov.ru/upload/iblock/9ab/5xtr2ns56gt38eha13hcip15gsqpmxf3.xlsx) defines a 4.99 km² tungsten area at Belukhinskoe. [Catalogue point 261](Vugg-Chita-tungsten.csv) lies 0.543 km inside it. Bukuka point 258 is 14.620 km outside. [Map estimates KUK-2 and KUK-1](Vugg-Kukulbey-mines.csv) lie 2.306 km and 12.424 km outside respectively. The two deposits need separate identities even where a historical symbol groups them. The [pit 18 comparison](https://syntaxswine.github.io/mineral-globe/#registers/disc/cases/Bukuka) remains open. A survey boundary cannot connect the 1964 specimen 3/56 to the 2019 paper’s Buk-4. A ticket, field log or plan identifying both the vein sample and working is still needed.
+[Order 326, rows 42–47](https://rosnedra.gov.ru/upload/iblock/9ab/5xtr2ns56gt38eha13hcip15gsqpmxf3.xlsx) defines a 4.99 km² tungsten area at Belukhinskoe. [Catalogue point 261](Vugg-Chita-tungsten.csv) lies 0.543 km inside it. Bukuka point 258 is 14.620 km outside. [Map estimates KUK-2 and KUK-1](Vugg-Kukulbey-mines.csv) lie 2.306 km and 12.424 km outside respectively. The two deposits need separate identities even where a historical symbol groups them. The [pit 18 comparison](https://syntaxswine.github.io/mineral-globe/#registers/disc/cases/Bukuka) remains open. A survey boundary cannot connect the 1964 specimen 3/56 to the 2019 paper’s Buk-4. A ticket, field log or plan identifying both the vein sample and working is still needed.
 
 ## What the parcel map counts
 
@@ -32,6 +32,42 @@ The selected 27 Rosnedra order appendices from 2025 and 2026 cover 27 regional h
 * [Nine listings with exclusions](Vugg-Koryak-headings.csv) stay off the globe. Some describe vertical limits or refer to other licences without supplying complete boundaries.
 * [Two more area checks fail](https://syntaxswine.github.io/mineral-globe/#registers/koryak/held). RN-326-49 has 5.40740 km² by coordinates versus 4.23 listed. RN-418-48, Tarskoe, gives 0.31514 versus 8.49. Its six vertices exactly repeat the beginning of a gold-area outline in a different region. Compare [418, rows 48–53](https://rosnedra.gov.ru/upload/iblock/b46/u19nwcwz3kfq1ybr8rv1vvr6vp8uwzzu.xlsx) with 326, rows 56–61. I also read the six corners and the stated area on [the original order scan, PDF page 4, appendix page 2, item 4](https://rosnedra.gov.ru/upload/iblock/68a/v0f6qtgsm6f8fs0wch9zbxn980f1be8n.pdf#page=4). They agree with the workbook. This additional manual check uses the 294,198-byte PDF with SHA-256 `b1e39f565a98edeabda40bf7ea4b2d6ae80e401b933eb717e5c4bf0af12e1ade`. No substitute coordinates have been inferred.
 * [86 areas contain no public core point](https://syntaxswine.github.io/mineral-globe/#rosgaps). The two [geometric associations](Vugg-Koryak-inside.csv) require further identity work. None of these listings increments the mine total. A tight boundary can miss an imprecise historical reference even at a documented producing locality.
+
+### Why another edition cannot repair Tarskoe
+
+Four extra orders allow a check on the transcriptions here and at Vozdvizhenskaya below. They are outside the 27 workbooks counted above. The [July 2026 workbook, order 454](https://rosnedra.gov.ru/upload/iblock/fb3/rlxbfzozvit4ribqug1bxmns5w5coxox.xlsx) repeats both the tungsten parcel (rows 153–158, [scan page 7, item 14](https://rosnedra.gov.ru/upload/iblock/616/1rcl3e52tc7lelod1p5dwf2ve6tvu6z4.pdf#page=7)) and the disputed sand parcel (rows 105–110, [scan page 6, item 7](https://rosnedra.gov.ru/upload/iblock/616/1rcl3e52tc7lelod1p5dwf2ve6tvu6z4.pdf#page=6)). Each set of six corners matches its earlier listing in order. The 8.49 km² figure for Tarskoe persists.
+
+The sand record belongs under the Omsk heading. Three catalogue entries lead to sheet O-43, well away from the printed coordinates near 54.4° N, 85.7° E in the Kemerovo region. [394322/1996](https://reports.geologyscience.ru/reports_full_list.php?npage=12947) describes mapping at 1:50,000. [389932/2000](https://reports.geologyscience.ru/reports_full_list.php?npage=19220) and [28903/2009](https://reports.geologyscience.ru/reports_full_list.php?npage=23533) concern southern and northern parts of the left-bank sands. These are catalogue descriptions. An original plan tying a named section to this particular 8.49 km² area is still missing.
+
+![The first six Tyrganskaya vertices form a small notch at the north end of the gold parcel. The inset enlarges the repeated boundary and shows the hypothetical shortcut.](Vugg-Koryak-boundary.svg)
+
+**The six sand corners also form a clue about the gold parcel.** In order 326, [scan pages 5–6](https://rosnedra.gov.ru/upload/iblock/2bd/l23of4g2dvvi7gfll2rjdbmbvvpm7xfq.pdf#page=5), the Tyrganskaya prospect has 16 corners and a declared area of 87.34 km². [Order 466, cells F12:K27](https://rosnedra.gov.ru/upload/iblock/45e/0l7fjobhjkavm02vy1lzvl11vv7sk948.xlsx) repeats all 16 from [326, F56:K71](https://rosnedra.gov.ru/upload/iblock/9ab/5xtr2ns56gt38eha13hcip15gsqpmxf3.xlsx) in the same order. The amended area in D12 is **87.65 km²** ([scan page 3](https://rosnedra.gov.ru/upload/iblock/59a/8pkxd2n3qdfxojuwjb0209an1efbt3b6.pdf#page=3)).
+
+| GSK-2011 calculation | Area in km² |
+| --- | ---: |
+| Printed 16-corner gold polygon | 87.33738 |
+| First six corners closed back to 1, outside the gold polygon | 0.31514 |
+| Connect 1 directly to 6, then continue around the gold parcel | 87.65252 |
+| Instead connect 1 to 5 | 87.65194 |
+| Instead connect 2 to 6 | 87.65106 |
+
+All three shortcuts round to 87.65. The calculation cannot identify how the author got that number. No shortcut is drawn on the globe. The gold parcel retains its printed vertices and Tarskoe remains withheld. The diagram is north up, with longitude scaled by cos(54.4°) for display. Areas use ellipsoidal edges.
+
+### Can a different corner order explain Vozdvizhenskaya?
+
+The other withheld area discrepancy, RN-326-49 in Transbaikalia, survives three editions. Each prints 4.23 km² and the same five corners. The later amendment moves the proposed auction from the second to the third quarter of 2026. This says nothing about whether a mine opened.
+
+| Order | Coordinates and declared area | Scan |
+| --- | --- | --- |
+| 326 of 2025 | [Rows 49–53](https://rosnedra.gov.ru/upload/iblock/9ab/5xtr2ns56gt38eha13hcip15gsqpmxf3.xlsx) | [PDF page 4, item 3](https://rosnedra.gov.ru/upload/iblock/2bd/l23of4g2dvvi7gfll2rjdbmbvvpm7xfq.pdf#page=4) |
+| 94 of 2026 | [Rows 123–127](https://rosnedra.gov.ru/upload/iblock/705/dpy59ohgo2luwnzj233npg15tz99yahf.xlsx) | [PDF page 6, item 6](https://rosnedra.gov.ru/upload/iblock/348/r0xh5nvcd2w14mwp2im393y6u799dlts.pdf#page=6) |
+| 371 of 2026 | [Rows 12–16](https://rosnedra.gov.ru/upload/iblock/d95/6cbk64g2270szl8c4or410qzdmcplqoc.xlsx) | [PDF page 3, item 6](https://rosnedra.gov.ru/upload/iblock/f63/nyg134y80nj7567mnd52bzq9d1tulqfb.pdf#page=3) |
+
+The printed outline gives 5.40740 km². Even allowing unused corners, there are only 16 distinct simple polygons using three to five of those positions once each. The closest, corners 1–2–4–5, gives 4.43827 km². Reordering or skipping printed corners alone cannot account for the stated area. A separate survey plan or a documented exclusion could discriminate further. The order cites the reserve commission reference Э003-00174-77-01574659 and protocol АГ-04-85/72-апр.
+
+### Replay the four comparisons
+
+Run `python check_koryak_editions.py` from `source/occurrences` to recalculate the areas from the public vertices and verify the diagram. For an original-file replay, save the fifteen files under `atlas36/koryak41/` using the filenames, URLs and SHA-256 values in [the verifier](source/occurrences/check_koryak_editions.py). Add `--sources` to check all fingerprints and compare 71 ordered corners across nine spreadsheet ranges. The PDF locators and catalogue descriptions were read manually. The catalogue pages may shift as entries are added.
 
 ### How stable are the two overlaps?
 
