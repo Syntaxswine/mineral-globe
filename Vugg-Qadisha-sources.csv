@@ -1,0 +1,12 @@
+key,url,bytes,sha256
+memo.pdf,https://www.moe.gov.lb/getattachment/15ab821d-c772-4f34-a8d8-9be383b2169d/MEMO-6-1-DATE-05-12-2024-Environmental-guidelines-for-the-Management-of-war-rubble-with-annexes.pdf.aspx?lang=ar-LB,2811536,35874856ee1cf1948a3850bc1efbd01d079c4edca684d078cff7c57693acf074
+memo2.pdf,https://pcm.gov.lb/wp-content/uploads/2026/11/%D8%AA%D8%B9%D9%85%D9%8A%D9%85-%D8%B1%D9%82%D9%85-6-1.pdf,1193768,c0e9efcc21a17dcd5cba4ea0ecefe1fb4333d3fee57e5f92d675368e4dd9fefd
+cad.zip,https://data.humdata.org/dataset/569beba7-bad7-4951-a19d-468a035461cd/resource/06683b5c-4f43-4d16-977b-d2ee0c13a04a/download/lbn_admin_boundaries.geojson.zip,9202659,0d097ba7fef8625c67aafddd21891ab16e4f2f055245c78be9ef7f1c57e4590b
+cad.xlsx,https://data.humdata.org/dataset/569beba7-bad7-4951-a19d-468a035461cd/resource/67394cde-bc48-4745-9b82-e8475e73a33f/download/lbn_admin_boundaries.xlsx,354320,13ef26ed2fbed0411df1aacb0b1d3ca45276325d7b56a20aa276694c6a3de382
+adm.json,https://data.humdata.org/api/3/action/package_show?id=cod-ab-lbn,20766,1fbd8832472eef28fd73bb91c913a23b205e17e745e3658c1a178a9da9e917b3
+quarry.json,"https://services3.arcgis.com/tuNLpt6Wfhd22qmO/arcgis/rest/services/Quarries/FeatureServer/0/query?where=1%3D1&outFields=OBJECTID,Id,CadastralNameEng,CadatralNameAr,QuarryName,SiteClassification,QuarryVolume,KadaName&outSR=4326&f=geojson",12654,053e7ac444bccf3943dd4d54e996f0c280773ce3278db89004782a8a3bac7e89
+yr.pdf,https://pubs.usgs.gov/myb/vol3/2024/myb3-2024-lebanon.pdf,273483,d9036be5b2e4a6fd8c3f62e1a8217244e57951c6f7f826ec0f9dbe5bd80cfbe8
+lbnf.pdf,https://cris.vub.be/ws/portalfiles/portal/107029962/QUA_22_114_R2_2.pdf,3948467,0cb03daea6391767de2abcb34c3db3ffe49444f99e3aa81415afe916b42dc1cf
+q1.txt,https://www.ncei.noaa.gov/pub/data/paleo/speleothem/SISAL-v3/noaa_templates/Nehme2023-Qad_1.txt,13250,15465ebe82d49b0590b8429b31c45c22fdf72a19f1cb70105bd75efbee89edaa
+q2.txt,https://www.ncei.noaa.gov/pub/data/paleo/speleothem/SISAL-v3/noaa_templates/Nehme2023-Qad_2.txt,21350,2bd9849f98283ead1a8ffa8d3a934c732ebee25c12991e701f9a542be32ac9c8
+noaa.html,https://www.ncei.noaa.gov/metadata/geoportal/rest/metadata/item/noaa-cave-40754/html,58059,85c7e64e87bb88819d140227106cbfa15b27b6be110e12fc5d1a21ea430cbc27

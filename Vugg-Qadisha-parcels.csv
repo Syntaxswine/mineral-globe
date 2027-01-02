@@ -1,0 +1,646 @@
+key,group,ref,district,parcel,name,kind,area_m2,volume_m3,tenure,repeats
+5,13,3-01,راشيا,452,Majdal Bahiss,Gravel,"33,782","102,789",Partly public,22-01
+6,13,3-02,راشيا,455,Majdal Bahiss,Gravel,"12,866","34,168",Partly public,22-02
+7,13,3-03,راشيا,460,Majdal Bahiss,Gravel,"13,316","281,929",Partly public,22-03
+8,13,3-04,راشيا,461,Majdal Bahiss,Gravel,"12,263","236,771",Partly public,22-04
+9,13,3-05,راشيا,462,Majdal Bahiss,Gravel,"4,950","89,178",Partly public,22-05
+10,13,3-06,راشيا,463,Majdal Bahiss,Gravel,"31,295","49,651",Partly public,22-06
+11,13,3-07,راشيا,465,Majdal Bahiss,Gravel,"5,268","7,236",Partly public,22-07
+12,13,3-08,راشيا,466,Majdal Bahiss,Gravel,"22,502","71,447",Partly public,22-08
+29,48,3-10,البقاع الغربي,1036,Yohmor,Multiple,"2,803","15,939",Private,29-01
+30,48,3-11,البقاع الغربي,1037,Yohmor,Multiple,"7,844","198,042",Private,29-02
+31,48,3-12,البقاع الغربي,1040,Yohmor,Multiple,"12,135","371,458",Private,29-03
+32,48,3-13,البقاع الغربي,1042,Yohmor,Multiple,"6,471","215,495",Private,29-04
+33,48,3-14,البقاع الغربي,1044,Yohmor,Multiple,"6,287","67,628",Private,29-05
+34,48,3-15,البقاع الغربي,1046,Yohmor,Multiple,"2,386","27,758",Private,29-06
+35,48,3-16,البقاع الغربي,1047,Yohmor,Multiple,761,"17,866",Private,29-07
+36,48,3-17,البقاع الغربي,1049,Yohmor,Multiple,"6,076","16,098",Private,29-08
+37,48,3-18,البقاع الغربي,1050,Yohmor,Multiple,"5,450","41,703",Private,29-09
+38,48,3-19,البقاع الغربي,1051,Yohmor,Multiple,"1,865","18,571",Private,29-10
+39,48,3-20,البقاع الغربي,1052,Yohmor,Multiple,"4,520","56,255",Private,29-11
+40,48,3-21,البقاع الغربي,1053,Yohmor,Multiple,"1,166","12,446",Private,29-12
+41,48,3-22,البقاع الغربي,1054,Yohmor,Multiple,"10,409","271,011",Private,29-13
+42,48,3-23,البقاع الغربي,1055,Yohmor,Multiple,"2,964","28,519",Private,29-14
+43,48,3-24,البقاع الغربي,1056,Yohmor,Multiple,"9,745","20,159",Private,29-15
+44,48,3-25,البقاع الغربي,1061,Yohmor,Multiple,"5,811","61,998",Private,29-16
+45,48,3-26,البقاع الغربي,1062,Yohmor,Multiple,"8,847","395,344",Private,29-17
+46,48,3-27,البقاع الغربي,1063,Yohmor,Multiple,"7,441","164,930",Private,29-18
+47,48,3-28,البقاع الغربي,1064,Yohmor,Multiple,"3,809","150,356",Private,29-19
+55,56,3-30,البقاع الغربي,173,Maydoun,Gravel,"198,000","1,832,457",Private,29-21
+59,62,3-32,البقاع الغربي,215,Maydoun,Gravel,"29,799","782,486",Private,29-23
+60,62,3-33,البقاع الغربي,216,Maydoun,Gravel,"49,136","5,319",Private,29-24
+61,62,3-34,البقاع الغربي,217,Maydoun,Gravel,"188,435","1,338,171",Private,29-25
+65,66,3-36,البقاع الغربي,178,Maydoun,Gravel,"66,425","1,206,831",Private,29-27
+67,71,3-38,البقاع الغربي,210,Maydoun,Gravel,"30,967","405,681",Private,29-29
+68,71,3-39,البقاع الغربي,211,Maydoun,Gravel,"29,851","627,419",Private,29-30
+69,71,3-40,البقاع الغربي,212,Maydoun,Gravel,"4,828","23,142",Private,29-31
+70,71,3-41,البقاع الغربي,213,Maydoun,Gravel,"7,604","43,362",Private,29-32
+75,76,3-43,البقاع الغربي,176,Maydoun,Gravel,"257,205","2,552,845",Private,29-34
+77,86,3-45,البقاع الغربي,8135,Qaraoun,Gravel,"24,323","70,634",Partly public,22-10
+78,86,3-46,البقاع الغربي,8137,Qaraoun,Gravel,"4,639","4,306",Partly public,22-11
+79,86,3-47,البقاع الغربي,8138,Qaraoun,Gravel,"3,860","7,040",Partly public,22-12
+80,86,3-48,البقاع الغربي,8139,Qaraoun,Gravel,"5,384","5,566",Partly public,22-13
+81,86,3-49,البقاع الغربي,8140,Qaraoun,Gravel,"1,714","1,657",Partly public,22-14
+82,86,4-01,البقاع الغربي,8141,Qaraoun,Gravel,"3,646","71,891",Partly public,22-15
+83,86,4-02,البقاع الغربي,8142,Qaraoun,Gravel,"9,899","305,753",Partly public,22-16
+84,86,4-03,البقاع الغربي,8143,Qaraoun,Gravel,"3,300","11,461",Partly public,22-17
+85,86,4-04,البقاع الغربي,8166,Qaraoun,Gravel,"21,278","27,137",Partly public,22-18
+89,90,4-06,زحلة,43,Hashmash,Gravel,"38,831","594,360",Private,29-36
+91,92,4-08,زحلة,41,Hashmash,Gravel,"96,374","645,843",Private,29-38
+93,94,4-10,زحلة,44,Hashmash,Gravel,"117,381","2,703,712",Private,29-40
+95,97,4-12,زحلة,3,Massa,Gravel,"690,398","472,351",Private,29-42
+96,97,4-13,زحلة,105,Massa,Gravel,"282,969","25,621",Private,29-43
+98,99,4-15,زحلة,102,Massa,Gravel,"266,008","905,621",Private,29-45
+100,101,4-17,زحلة,1383.1,Touitieh,Gravel,"397,333","736,880",Public,19-01
+104,105,4-19,زحلة,1383.2,Touitieh,Gravel,,"1,036,832",Public,19-03
+106,109,4-21,زحلة,1424.1,Touitieh,Sand pit,"68,081","75,160",Public,19-05
+107,109,4-22,زحلة,1424.2,Touitieh,Sand pit,"38,081","203,309",Public,19-06
+108,109,4-23,زحلة,1425,Touitieh,Sand pit,"13,297","199,334",Public,19-07
+110,111,4-25,زحلة,1392,Touitieh,Gravel,"20,521","442,878",Private,29-47
+112,113,4-27,زحلة,1356,Touitieh Kamal Abou Hamadeh,Gravel,"493,255","2,224,550",Public,19-09
+114,122,4-29,زحلة,109,Deir el Ghazal,Gravel,"1,738","17,577",Private,29-49
+115,122,4-30,زحلة,110,Deir el Ghazal,Gravel,635,"10,539",Private,30-01
+116,122,4-31,زحلة,111,Deir el Ghazal,Gravel,"1,528","50,446",Private,30-02
+117,122,4-32,زحلة,112,Deir el Ghazal,Gravel,708,"39,376",Private,30-03
+118,122,4-33,زحلة,113,Deir el Ghazal,Gravel,"1,167","61,989",Private,30-04
+119,122,4-34,زحلة,114,Deir el Ghazal,Gravel,"3,317","42,321",Private,30-05
+120,122,4-35,زحلة,121,Deir el Ghazal,Gravel,"7,613","58,841",Private,30-06
+121,122,4-36,زحلة,139,Deir el Ghazal,Gravel,"20,457","856,043",Private,30-07
+123,143,4-38,زحلة,288,Deir el Ghazal,Gravel,"8,785","16,414","Partly public, rest unknown",25-01
+124,143,4-39,زحلة,295,Deir el Ghazal,Gravel,"4,968","10,374","Partly public, rest unknown",25-02
+125,143,4-40,زحلة,298,Deir el Ghazal,Gravel,"10,063","19,527","Partly public, rest unknown",25-03
+126,143,4-41,زحلة,88888,Deir el Ghazal,Gravel,,"38,559","Partly public, rest unknown",25-04
+127,143,4-42,زحلة,327,Deir el Ghazal,Gravel,"3,739","24,889","Partly public, rest unknown",25-05
+128,143,4-43,زحلة,328,Deir el Ghazal,Gravel,"2,324","48,603","Partly public, rest unknown",25-06
+129,143,4-44,زحلة,332,Deir el Ghazal,Gravel,681,318,"Partly public, rest unknown",25-07
+130,143,4-45,زحلة,333,Deir el Ghazal,Gravel,"1,697","26,365","Partly public, rest unknown",25-08
+131,143,4-46,زحلة,334,Deir el Ghazal,Gravel,"4,315","2,447","Partly public, rest unknown",25-09
+132,143,4-47,زحلة,336,Deir el Ghazal,Gravel,"8,711","102,824","Partly public, rest unknown",25-10
+133,143,4-48,زحلة,346,Deir el Ghazal,Gravel,"7,683","31,546","Partly public, rest unknown",25-11
+134,143,4-49,زحلة,347,Deir el Ghazal,Gravel,"1,259","2,908","Partly public, rest unknown",25-12
+135,143,4-50,زحلة,348,Deir el Ghazal,Gravel,"1,086","2,105","Partly public, rest unknown",25-13
+136,143,5-01,زحلة,349,Deir el Ghazal,Gravel,"5,552","98,879","Partly public, rest unknown",25-14
+137,143,5-02,زحلة,352,Deir el Ghazal,Gravel,"2,239","21,249","Partly public, rest unknown",25-15
+138,143,5-03,زحلة,354,Deir el Ghazal,Gravel,"1,123","19,557","Partly public, rest unknown",25-16
+139,143,5-04,زحلة,367,Deir el Ghazal,Gravel,"5,786","64,755","Partly public, rest unknown",25-17
+140,143,5-05,زحلة,369,Deir el Ghazal,Gravel,"8,223","33,324","Partly public, rest unknown",25-18
+141,143,5-06,زحلة,1089,Deir el Ghazal,Gravel,"5,178","79,415","Partly public, rest unknown",25-19
+142,143,5-07,زحلة,88888,Deir el Ghazal,Gravel,,"274,098","Partly public, rest unknown",25-20
+148,153,5-09,زحلة,1039,Ra'eit,Multiple,"1,708","5,040",Some sites unidentified,26-01
+149,153,5-10,زحلة,1040,Ra'eit,Multiple,"1,351","21,722",Some sites unidentified,26-02
+150,153,5-11,زحلة,1041,Ra'eit,Multiple,"1,249","42,170",Some sites unidentified,26-03
+151,153,5-12,زحلة,1042,Ra'eit,Multiple,"5,977","268,593",Some sites unidentified,26-04
+152,153,5-13,زحلة,1060,Ra'eit,Multiple,"39,105","1,369,523",Some sites unidentified,26-05
+154,159,5-15,زحلة,456,Ra'eit,Multiple,"88,121","759,962",Some sites unidentified,26-07
+155,159,5-16,زحلة,1044,Ra'eit,Multiple,"14,308","208,405",Some sites unidentified,26-08
+156,159,5-17,زحلة,1045,Ra'eit,Multiple,"25,054","1,126,515",Some sites unidentified,26-09
+157,159,5-18,زحلة,1046,Ra'eit,Multiple,"9,024","213,208",Some sites unidentified,26-10
+158,159,5-19,زحلة,1047,Ra'eit,Multiple,"41,542","1,410,389",Some sites unidentified,26-11
+160,178,5-21,زحلة,332,Ra'eit,Multiple,"18,569","380,418",Some sites unidentified,26-13
+161,178,5-22,زحلة,338,Ra'eit,Multiple,"7,229","65,649",Some sites unidentified,26-14
+162,178,5-23,زحلة,350,Ra'eit,Multiple,"2,352","64,921",Some sites unidentified,26-15
+163,178,5-24,زحلة,351,Ra'eit,Multiple,"2,962","19,467",Some sites unidentified,26-16
+164,178,5-25,زحلة,1003,Ra'eit,Multiple,"12,936","380,464",Some sites unidentified,26-17
+165,178,5-26,زحلة,1030,Ra'eit,Multiple,"4,641","33,802",Some sites unidentified,26-18
+166,178,5-27,زحلة,1037,Ra'eit,Multiple,"9,598","82,724",Some sites unidentified,26-19
+167,178,5-28,زحلة,1062,Ra'eit,Multiple,"29,823","693,383",Some sites unidentified,26-20
+168,178,5-29,زحلة,1063,Ra'eit,Multiple,"13,322","200,286",Some sites unidentified,26-21
+169,178,5-30,زحلة,1064,Ra'eit,Multiple,"1,677","21,469",Some sites unidentified,26-22
+170,178,5-31,زحلة,1067,Ra'eit,Multiple,"32,237","1,039,605",Some sites unidentified,26-23
+171,178,5-32,زحلة,1068,Ra'eit,Multiple,"1,463","45,065",Some sites unidentified,26-24
+172,178,5-33,زحلة,1069,Ra'eit,Multiple,"1,107","23,803",Some sites unidentified,26-25
+173,178,5-34,زحلة,1070,Ra'eit,Multiple,"23,818","804,986",Some sites unidentified,26-26
+174,178,5-35,زحلة,1071,Ra'eit,Multiple,"9,732","100,720",Some sites unidentified,26-27
+175,178,5-36,زحلة,1102,Ra'eit,Multiple,"9,680","171,994",Some sites unidentified,26-28
+176,178,5-37,زحلة,334,Ra'eit,Gravel,"1,742","7,409",Some sites unidentified,26-29
+177,178,5-38,زحلة,1061,Ra'eit,Gravel,"10,758","27,708",Some sites unidentified,26-30
+181,184,5-40,بعلبك,634,Ain Bourday,Multiple,"28,239","6,061",Private,30-09
+182,184,5-41,بعلبك,635,Ain Bourday,Multiple,"62,971","147,300",Private,30-10
+183,184,5-42,بعلبك,636,Ain Bourday,Multiple,"76,400","595,835",Private,30-11
+185,187,5-44,بعلبك,637,Ain Bourday,Multiple,"61,342","19,422",Unknown,28-01
+186,187,5-45,بعلبك,638,Ain Bourday,Multiple,"179,424","627,709",Unknown,28-02
+231,237,5-47,بعلبك,2053,Al Nabi Sheet,Multiple,"55,396","65,925",Partly public,22-20
+232,237,5-48,بعلبك,2054,Al Nabi Sheet,Multiple,"3,060","47,656",Partly public,22-21
+233,237,5-49,بعلبك,2204,Al Nabi Sheet,Multiple,"10,579","1,766",Partly public,22-22
+234,237,5-50,بعلبك,2205,Al Nabi Sheet,Multiple,"5,251","13,131",Partly public,22-23
+235,237,6-01,بعلبك,2206,Al Nabi Sheet,Multiple,"31,488","822,704",Partly public,22-24
+236,237,6-02,بعلبك,2182,Al Nabi Sheet,Multiple,"11,981","8,255",Partly public,22-25
+238,242,6-04,بعلبك,1995,Al Nabi Sheet,Multiple,"1,574","2,300",Private,30-13
+239,242,6-05,بعلبك,1996,Al Nabi Sheet,Multiple,942,"9,283",Private,30-14
+240,242,6-06,بعلبك,1997,Al Nabi Sheet,Multiple,"24,179","412,124",Private,30-15
+241,242,6-07,بعلبك,2013,Al Nabi Sheet,Multiple,"7,983","43,942",Private,30-16
+243,254,6-09,بعلبك,2225,Al Nabi Sheet,Multiple,"9,630","13,168",Partly public,22-27
+244,254,6-10,بعلبك,2504,Al Nabi Sheet,Multiple,"11,953","306,041",Partly public,22-28
+245,254,6-11,بعلبك,2219,Al Nabi Sheet,Multiple,"14,911","1,643",Partly public,22-29
+246,254,6-12,بعلبك,2505,Al Nabi Sheet,Multiple,"6,245","92,916",Partly public,22-30
+247,254,6-13,بعلبك,2506,Al Nabi Sheet,Multiple,"2,067","91,709",Partly public,22-31
+248,254,6-14,بعلبك,2507,Al Nabi Sheet,Multiple,"2,760","102,565",Partly public,22-32
+249,254,6-15,بعلبك,2537,Al Nabi Sheet,Multiple,"9,794","89,907",Partly public,22-33
+250,254,6-16,بعلبك,2538,Al Nabi Sheet,Multiple,"9,184","232,433",Partly public,22-34
+251,254,6-17,بعلبك,2539,Al Nabi Sheet,Multiple,"2,947","121,785",Partly public,22-35
+252,254,6-18,بعلبك,2540,Al Nabi Sheet,Multiple,"8,840","91,578",Partly public,22-36
+253,254,6-19,بعلبك,2541,Al Nabi Sheet,Multiple,"3,337","166,388",Partly public,22-37
+255,262,6-21,بعلبك,2200.1,Al Nabi Sheet,Multiple,,"18,579",Partly public,22-39
+256,262,6-22,بعلبك,2200.2,Al Nabi Sheet,Multiple,"18,579","47,145",Partly public,22-40
+257,262,6-23,بعلبك,2545,Al Nabi Sheet,Multiple,"24,169","25,457",Partly public,22-41
+258,262,6-24,بعلبك,2552,Al Nabi Sheet,Multiple,"12,904","128,748",Partly public,22-42
+259,262,6-25,بعلبك,2553,Al Nabi Sheet,Multiple,"3,181","17,492",Partly public,22-43
+260,262,6-26,بعلبك,2554,Al Nabi Sheet,Multiple,"14,184","90,723",Partly public,22-44
+261,262,6-27,بعلبك,2555,Al Nabi Sheet,Multiple,"9,917","76,666",Partly public,22-45
+269,285,6-29,بعلبك,2003,Al Nabi Sheet,Multiple,"2,788","1,006",Private,30-18
+270,285,6-30,بعلبك,2499,Al Nabi Sheet,Multiple,"1,908","1,971",Private,30-19
+271,285,6-31,بعلبك,2004,Al Nabi Sheet,Multiple,"3,680","5,517",Private,30-20
+272,285,6-32,بعلبك,2500,Al Nabi Sheet,Multiple,"3,109","8,628",Private,30-21
+273,285,6-33,بعلبك,2005,Al Nabi Sheet,Multiple,"2,210","5,482",Private,30-22
+274,285,6-34,بعلبك,2501,Al Nabi Sheet,Multiple,"15,816","209,645",Private,30-23
+275,285,6-35,بعلبك,2006,Al Nabi Sheet,Multiple,"2,531","6,224",Private,30-24
+276,285,6-36,بعلبك,2502,Al Nabi Sheet,Multiple,"2,361","3,820",Private,30-25
+277,285,6-37,بعلبك,2007,Al Nabi Sheet,Multiple,"5,704","38,832",Private,30-26
+278,285,6-38,بعلبك,2508,Al Nabi Sheet,Multiple,"10,241","390,194",Private,30-27
+279,285,6-39,بعلبك,2008,Al Nabi Sheet,Multiple,"5,037","63,499",Private,30-28
+280,285,6-40,بعلبك,2509,Al Nabi Sheet,Multiple,"2,993","64,514",Private,30-29
+281,285,6-41,بعلبك,2009,Al Nabi Sheet,Multiple,"3,665","15,524",Private,30-30
+282,285,6-42,بعلبك,2510,Al Nabi Sheet,Multiple,"1,392","10,414",Private,30-31
+283,285,6-43,بعلبك,2010,Al Nabi Sheet,Multiple,"8,320","60,222",Private,30-32
+284,285,6-44,بعلبك,2511,Al Nabi Sheet,Multiple,"3,767","13,235",Private,30-33
+286,295,6-46,بعلبك,236.1,Arsal,Gravel,,"92,522",Public,19-11
+287,295,6-47,بعلبك,236.2,Arsal,Gravel,,"31,398",Public,19-12
+288,295,6-48,بعلبك,236.3,Arsal,Gravel,,"151,451",Public,19-13
+289,295,6-49,بعلبك,236.4,Arsal,Gravel,,"38,346",Public,19-14
+290,295,6-50,بعلبك,236.5,Arsal,Gravel,,"8,444",Public,19-15
+291,295,7-01,بعلبك,236.6,Arsal,Gravel,,"7,378",Public,19-16
+292,295,7-02,بعلبك,236.7,Arsal,Gravel,,"32,854",Public,19-17
+293,295,7-03,بعلبك,236.8,Arsal,Gravel,,"9,239",Public,19-18
+294,295,7-04,بعلبك,236.9,Arsal,Gravel,,"9,624",Public,19-19
+311,319,7-06,بعلبك,5416.1,Arsal,Decorative stone,"608,624","8,849",Public,19-21
+312,319,7-07,بعلبك,5416.2,Arsal,Decorative stone,,"141,673",Public,19-22
+313,319,7-08,بعلبك,5416.3,Arsal,Decorative stone,,"231,268",Public,19-23
+314,319,7-09,بعلبك,5416.4,Arsal,Decorative stone,,"1,259",Public,19-24
+315,319,7-10,بعلبك,5416.5,Arsal,Decorative stone,,"8,444",Public,19-25
+316,319,7-11,بعلبك,5416.6,Arsal,Decorative stone,,"19,922",Public,19-26
+317,319,7-12,بعلبك,5416.7,Arsal,Decorative stone,,"1,402",Public,19-27
+318,319,7-13,بعلبك,5416.8,Arsal,Decorative stone,,663,Public,19-28
+333,334,7-15,بعلبك,6388.3,Arsal,Decorative stone,,"336,652",Public,19-30
+337,344,7-17,بعلبك,9361.1,Arsal,Decorative stone,"561,713","286,167",Public,19-32
+338,344,7-18,بعلبك,9361.10,Arsal,Decorative stone,,"208,294",Public,19-33
+339,344,7-19,بعلبك,9361.15,Arsal,Decorative stone,,"9,321",Public,19-34
+340,344,7-20,بعلبك,9361.3,Arsal,Decorative stone,,"18,143",Public,19-35
+341,344,7-21,بعلبك,9361.4,Arsal,Decorative stone,,"31,959",Public,19-36
+342,344,7-22,بعلبك,9361.5,Arsal,Decorative stone,,"5,010",Public,19-37
+343,344,7-23,بعلبك,9361.6,Arsal,Decorative stone,,"106,758",Public,19-38
+358,362,7-25,بعلبك,9361.14,Arsal,Decorative stone,,"372,265",Public,19-40
+359,362,7-26,بعلبك,9363.1,Arsal,Gravel,,"20,991",Public,19-41
+360,362,7-27,بعلبك,9363.2,Arsal,Gravel,,"152,561",Public,19-42
+361,362,7-28,بعلبك,9363.3,Arsal,Gravel,,"1,108",Public,19-43
+401,408,7-30,بعلبك,850.3,Arsal,Decorative stone,,"33,788",Public,19-45
+402,408,7-31,بعلبك,850.4,Arsal,Decorative stone,,"37,766",Public,19-46
+403,408,7-32,بعلبك,850.5,Arsal,Decorative stone,,"16,643",Public,19-47
+404,408,7-33,بعلبك,1916.1,Arsal,Gravel,,"53,520",Public,19-48
+405,408,7-34,بعلبك,1916.2,Arsal,Gravel,,"118,185",Public,19-49
+406,408,7-35,بعلبك,4034.1,Arsal,Gravel,,"3,876,414",Public,20-01
+407,408,7-36,بعلبك,4034.2,Arsal,Gravel,,"20,912",Public,20-02
+411,414,7-38,بعلبك,6388.6,Arsal,Decorative stone,,"43,798",Public / Private,20-04 30-35
+412,414,7-39,بعلبك,6388.4,Arsal,Decorative stone,,"297,492",Public / Private,20-05 30-36
+413,414,7-40,بعلبك,6388.5,Arsal,Decorative stone,,"57,096",Public / Private,20-06 30-37
+447,464,7-42,بعلبك,5559.1,Arsal,Decorative stone,,"4,791",Public,20-08
+448,464,7-43,بعلبك,5559.2,Arsal,Decorative stone,,"22,000",Public,20-09
+449,464,7-44,بعلبك,5559.3,Arsal,Decorative stone,,"57,573",Public,20-10
+450,464,7-45,بعلبك,5559.4,Arsal,Decorative stone,,"76,741",Public,20-11
+451,464,7-46,بعلبك,5559.5,Arsal,Decorative stone,,"54,211",Public,20-12
+452,464,7-47,بعلبك,5559.6,Arsal,Decorative stone,,"14,199",Public,20-13
+453,464,7-48,بعلبك,5566,Arsal,Decorative stone,"40,150","3,506",Public,20-14
+454,464,7-49,بعلبك,6462.7,Arsal,Decorative stone,,"27,926",Public,20-15
+455,464,7-50,بعلبك,6462.8,Arsal,Decorative stone,,"11,329",Public,20-16
+456,464,8-01,بعلبك,6462.9,Arsal,Decorative stone,,"11,000",Public,20-17
+457,464,8-02,بعلبك,8030,Arsal,Decorative stone,,"1,468",Public,20-18
+458,464,8-03,بعلبك,6415.3,Arsal,Decorative stone,,"8,467",Public,20-19
+459,464,8-04,بعلبك,11015.1,Arsal,Decorative stone,,"12,235",Public,20-20
+460,464,8-05,بعلبك,11015.3,Arsal,Decorative stone,,"15,385",Public,20-21
+461,464,8-06,بعلبك,11015.4,Arsal,Decorative stone,,"19,589",Public,20-22
+462,464,8-07,بعلبك,11015.5,Arsal,Decorative stone,,"11,894",Public,20-23
+463,464,8-08,بعلبك,11015.6,Arsal,Decorative stone,,"3,048",Public,20-24
+465,472,8-10,بعلبك,9361.8,Arsal,Decorative stone,,"10,512",Public,20-26
+466,472,8-11,بعلبك,12639.1,Arsal,Decorative stone,,"150,334",Public,20-27
+467,472,8-12,بعلبك,#######,Arsal,Decorative stone,,"4,179",Public,20-28
+468,472,8-13,بعلبك,12639.1,Arsal,Decorative stone,"9,242","33,351",Public,20-29
+469,472,8-14,بعلبك,12639.2,Arsal,Decorative stone,,"68,602",Public,20-30
+470,472,8-15,بعلبك,12639.8,Arsal,Decorative stone,,"100,554",Public,20-31
+471,472,8-16,بعلبك,12639.9,Arsal,Decorative stone,,"14,016",Public,20-32
+594,600,8-18,بعلبك,75,Cheibeh,Sand pit,"176,585","13,535",Private,30-39
+595,600,8-19,بعلبك,82.1,Cheibeh,Sand pit,,"25,340",Private,30-40
+596,600,8-20,بعلبك,82.2,Cheibeh,Sand pit,"121,190","6,432",Private,30-41
+597,600,8-21,بعلبك,83,Cheibeh,Sand pit,"145,678","957,120",Private,30-42
+598,600,8-22,بعلبك,84,Cheibeh,Sand pit,"53,814","70,092",Private,30-43
+599,600,8-23,بعلبك,85,Cheibeh,Sand pit,"40,506","10,452",Private,30-44
+601,607,8-25,بعلبك,108,Cheibeh,Multiple,"153,795","260,966",Partly public,22-47
+602,607,8-26,بعلبك,109,Cheibeh,Multiple,"44,352","121,039",Partly public,22-48
+603,607,8-27,بعلبك,39.1,Cheibeh,Sand pit,"179,424","110,607",Partly public,22-49
+604,607,8-28,بعلبك,39.2,Cheibeh,Sand pit,"179,424","22,452",Partly public,23-01
+605,607,8-29,بعلبك,86,Cheibeh,Sand pit,"48,980","28,653",Partly public,23-02
+606,607,8-30,بعلبك,114,Cheibeh,Sand pit,"1,533,860","148,628",Partly public,23-03
+618,620,8-32,بعلبك,2002.2,Hadath Baalbeck,Gravel,,"229,717",Private,30-46
+619,620,8-33,بعلبك,2278,Hadath Baalbeck,Gravel,"321,736","1,123,358",Private,30-47
+621,622,8-35,بعلبك,2002.1,Hadath Baalbeck,Multiple,"364,085","315,271",Unknown,28-04
+625,628,8-37,بعلبك,134.1,Hour Ta'la,Rock quarry,"67,130","273,205",Private,30-49
+626,628,8-38,بعلبك,132,Hour Ta'la,Multiple,"16,294","126,273",Private,30-50
+627,628,8-39,بعلبك,134.2,Hour Ta'la,Multiple,,"92,857",Private,31-01
+629,632,8-41,بعلبك,5032,Nahleh,Multiple,"194,398","282,052",Partly public,23-05
+630,632,8-42,بعلبك,5043,Nahleh,Multiple,"7,031","2,039",Partly public,23-06
+631,632,8-43,بعلبك,5044,Nahleh,Multiple,"1,812","45,021",Partly public,23-07
+640,644,8-45,بعلبك,5069,Ras Baalbeck Sahel,Gravel,"57,806","328,665",Partly public,23-09
+641,644,8-46,بعلبك,5101,Ras Baalbeck Sahel,Gravel,"386,152","94,127",Partly public,23-10
+642,644,8-47,بعلبك,5238.2,Ras Baalbeck Sahel,Gravel,,"19,993",Partly public,23-11
+643,644,8-48,بعلبك,5238.3,Ras Baalbeck Sahel,Gravel,,"1,724",Partly public,23-12
+657,658,8-50,بعلبك,2324,Ras Baalbeck Sahel,Gravel,"720,322","328,905",Public,20-34
+671,673,9-02,بعلبك,2900,Ras Baalbeck Sahel,Gravel,"321,610","422,363",Partly public,23-14
+672,673,9-03,بعلبك,2909,Ras Baalbeck Sahel,Gravel,"793,467","24,704",Partly public,23-15
+701,705,9-05,الهرمل,2379.1,Al Sharbeen,Gravel,"16,175,581","651,780",Partly public,23-17
+702,705,9-06,الهرمل,2383,Al Sharbeen,Gravel,"3,798","38,428",Partly public,23-18
+703,705,9-07,الهرمل,2407,Al Sharbeen,Gravel,"99,914","163,862",Partly public,23-19
+704,705,9-08,الهرمل,2379.2,Al Sharbeen,Gravel,,"283,357",Partly public,23-20
+706,707,9-10,الهرمل,88888,Al Sharbeen,Gravel,"30,159","528,773",Public,20-36
+708,710,9-12,الهرمل,1156,Al Sharbeen,Average · unclear,"10,645","310,930",Partly public,23-22
+709,710,9-13,الهرمل,1285,Al Sharbeen,Average · unclear,"185,480","868,891",Partly public,23-23
+711,712,9-15,الهرمل,2478.1,Al Sharbeen,Gravel,"1,745,577","802,682",Public,20-38
+713,714,9-17,الهرمل,2405,Al Sharbeen,Gravel,"788,186","965,805",Public,20-40
+715,718,9-19,الهرمل,1178,Al Sharbeen,Multiple,"8,507","32,279",Partly public,23-25
+716,718,9-20,الهرمل,1179,Al Sharbeen,Multiple,"11,149","97,423",Partly public,23-26
+717,718,9-21,الهرمل,1284,Al Sharbeen,Multiple,"1,092,563","929,603",Partly public,23-27
+722,723,9-23,الهرمل,2250,Al Sharbeen,Gravel,"741,352","3,314,927",Public,20-42
+726,728,9-25,الهرمل,1147,Al Sharbeen,Multiple,"41,824","189,460",Partly public,23-29
+727,728,9-26,الهرمل,1286.1,Al Sharbeen,Multiple,,"336,828",Partly public,23-30
+729,731,9-28,الهرمل,88888,Al Sharbeen,Gravel,"32,624","301,328",Public,20-44
+730,731,9-29,الهرمل,1286.5,Al Sharbeen,Gravel,,"805,569",Public,20-45
+732,733,9-31,الهرمل,2478.2,Al Sharbeen,Gravel,,"499,006",Public,20-47
+736,740,9-33,الهرمل,1149,Al Sharbeen,Multiple,"3,429","46,792",Partly public,23-32
+737,740,9-34,الهرمل,1151,Al Sharbeen,Multiple,"2,998","25,995",Partly public,23-33
+738,740,9-35,الهرمل,1152,Al Sharbeen,Multiple,"11,697","393,750",Partly public,23-34
+739,740,9-36,الهرمل,1286.6,Al Sharbeen,Multiple,,"1,218,479",Partly public,23-35
+741,743,9-38,الهرمل,2403,Al Sharbeen,Gravel,"3,199","5,871",Partly public,23-37
+742,743,9-39,الهرمل,2478.3,Al Sharbeen,Gravel,,"1,222,373",Partly public,23-38
+744,747,9-41,الهرمل,1148,Al Sharbeen,Average · unclear,"16,593","105,416",Partly public,23-40
+745,747,9-42,الهرمل,1164,Al Sharbeen,Average · unclear,"7,671","3,815",Partly public,23-41
+746,747,9-43,الهرمل,1286.7,Al Sharbeen,Average · unclear,,"240,419",Partly public,23-42
+748,751,9-45,الهرمل,2360.1,Zighreen,Gravel,,"12,336",Public,20-49
+749,751,9-46,الهرمل,2360.2,Zighreen,Gravel,,"272,792",Public,20-50
+750,751,9-47,الهرمل,2360.3,Zighreen,Gravel,"1,515,088","57,365",Public,21-01
+761,763,9-49,الهرمل,1926,Zighreen,Gravel,"1,166,083","382,644",Public,21-03
+762,763,9-50,الهرمل,1927,Zighreen,Gravel,"39,628","35,382",Public,21-04
+770,772,10-02,عاليه,4604,Ain Dara,Gravel,"39,106","524,750",Private,31-03
+771,772,10-03,عاليه,4605,Ain Dara,Gravel,"25,954","198,629",Private,31-04
+773,776,10-05,عاليه,4321,Ain Dara,Gravel,"45,492","317,303",Private,31-06
+774,776,10-06,عاليه,4333,Ain Dara,Gravel,"20,471","1,061,030",Private,31-07
+775,776,10-07,عاليه,4631,Ain Dara,Gravel,"32,586","636,834",Private,31-08
+779,781,10-09,عاليه,4325,Ain Dara,Gravel,"60,630","1,004,787",Unknown,28-06
+780,781,10-10,عاليه,4327,Ain Dara,Gravel,"7,883","292,795",Unknown,28-07
+787,790,10-12,عاليه,4348,Ain Dara,Gravel,"26,825","803,094",Private,31-10
+788,790,10-13,عاليه,4593,Ain Dara,Gravel,"18,357","240,956",Private,31-11
+789,790,10-14,عاليه,4613,Ain Dara,Gravel,"12,110","71,923",Private,31-12
+795,796,10-16,عاليه,4539,Ain Dara,Gravel,"195,411","333,912",Private,31-14
+799,802,10-18,عاليه,4332,Ain Dara,Gravel,"11,549","106,395",Private,31-16
+800,802,10-19,عاليه,4328,Ain Dara,Gravel,"32,336","463,944",Private,31-17
+801,802,10-20,عاليه,4329,Ain Dara,Gravel,"89,040","632,063",Private,31-18
+803,806,10-22,عاليه,4711,Ain Dara,Multiple,"20,924",,Private,31-20
+804,806,10-23,عاليه,4723,Ain Dara,Gravel,"15,477","73,109",Private,31-21
+805,806,10-24,عاليه,4343,Ain Dara,Gravel,"33,452","247,870",Private,31-22
+809,810,10-26,عاليه,4323,Ain Dara,Gravel,"47,954","441,559",Private,31-24
+813,816,10-28,عاليه,4357,Ain Dara,Gravel,"53,536","2,233,086",Private,31-26
+814,816,10-29,عاليه,4358,Ain Dara,Gravel,"18,855","608,787",Private,31-27
+815,816,10-30,عاليه,4359,Ain Dara,Gravel,"30,550","449,454",Private,31-28
+817,819,10-32,عاليه,4351,Ain Dara,Gravel,"49,500","581,826",Private,31-30
+818,819,10-33,عاليه,4355,Ain Dara,Gravel,"8,200","83,776",Private,31-31
+820,825,10-35,عاليه,4404,Ain Dara,Gravel,"23,118","177,007",Private,31-33
+821,825,10-36,عاليه,4419,Ain Dara,Gravel,"9,600","97,644",Private,31-34
+822,825,10-37,عاليه,4423,Ain Dara,Gravel,"29,725","252,006",Private,31-35
+823,825,10-38,عاليه,4424,Ain Dara,Gravel,"21,600","732,938",Private,31-36
+824,825,10-39,عاليه,4425,Ain Dara,Gravel,"13,600","103,973",Private,31-37
+826,845,10-41,عاليه,4313,Ain Dara,Gravel,"333,707",,Private,31-39
+827,845,10-42,عاليه,2213,Ain Dara,Sand pit,"12,166",NA,Private,31-40
+828,845,10-43,عاليه,2221,Ain Dara,Sand pit,"7,435","59,897",Private,31-41
+829,845,10-44,عاليه,2229,Ain Dara,Sand pit,"5,009",NA,Private,31-42
+830,845,10-45,عاليه,2231,Ain Dara,Sand pit,398,"3,779",Private,31-43
+831,845,10-46,عاليه,2232,Ain Dara,Sand pit,"7,949","57,836",Private,31-44
+832,845,10-47,عاليه,2234,Ain Dara,Sand pit,"8,175","5,501",Private,31-45
+833,845,10-48,عاليه,2235,Ain Dara,Sand pit,"3,706",NA,Private,31-46
+834,845,10-49,عاليه,2236,Ain Dara,Sand pit,"6,870",401,Private,31-47
+835,845,10-50,عاليه,2237,Ain Dara,Sand pit,"4,020",NA,Private,31-48
+836,845,11-01,عاليه,2238,Ain Dara,Multiple,NA,,Private,31-49
+837,845,11-02,عاليه,2239,Ain Dara,Sand pit,"23,915",NA,Private,31-50
+838,845,11-03,عاليه,2248,Ain Dara,Multiple,NA,,Private,32-01
+839,845,11-04,عاليه,4310,Ain Dara,Sand pit,"128,395",NA,Private,32-02
+840,845,11-05,عاليه,4311,Ain Dara,Multiple,NA,,Private,32-03
+841,845,11-06,عاليه,4312,Ain Dara,Gravel,"85,765","3,007,148",Private,32-04
+842,845,11-07,عاليه,4314,Ain Dara,Gravel,"366,990",,Private,32-05
+843,845,11-08,عاليه,4315,Ain Dara,Gravel,"142,500",,Private,32-06
+844,845,11-09,عاليه,4316,Ain Dara,Multiple,NA,,Private,32-07
+848,851,11-11,عاليه,4607,Ain Dara,Gravel,"35,106","438,952",Some sites unidentified,26-32
+849,851,11-12,عاليه,4344,Ain Dara,Gravel,"66,293","459,636",Some sites unidentified,26-33
+850,851,11-13,عاليه,4347,Ain Dara,Gravel,"33,741","1,030",Some sites unidentified,26-34
+857,870,11-15,عاليه,4430,Ain Dara,Gravel,"22,692","747,258",Private,32-09
+858,870,11-16,عاليه,4433,Ain Dara,Gravel,"14,265","268,477",Private,32-10
+859,870,11-17,عاليه,4444,Ain Dara,Gravel,"82,000","22,755",Private,32-11
+860,870,11-18,عاليه,4445,Ain Dara,Gravel,"5,976","5,290",Private,32-12
+861,870,11-19,عاليه,4452,Ain Dara,Gravel,"51,423","376,160",Private,32-13
+862,870,11-20,عاليه,4468,Ain Dara,Gravel,"8,838","3,266",Private,32-14
+863,870,11-21,عاليه,4469,Ain Dara,Gravel,"5,819","3,988",Private,32-15
+864,870,11-22,عاليه,4470,Ain Dara,Gravel,"78,750","1,004,224",Private,32-16
+865,870,11-23,عاليه,4475,Ain Dara,Gravel,"46,245","114,887",Private,32-17
+866,870,11-24,عاليه,4632,Ain Dara,Gravel,"10,505","1,238",Private,32-18
+867,870,11-25,عاليه,4633,Ain Dara,Gravel,"10,754","21,570",Private,32-19
+868,870,11-26,عاليه,4634,Ain Dara,Gravel,"20,543","457,527",Private,32-20
+869,870,11-27,عاليه,4636,Ain Dara,Gravel,"31,150","1,329,521",Private,32-21
+871,873,11-29,عاليه,4345,Ain Dara,Gravel,"26,621","174,610",Private,32-23
+872,873,11-30,عاليه,4432,Ain Dara,Gravel,"24,500","874,602",Private,32-24
+876,877,11-32,عاليه,4342,Ain Dara,Gravel,"48,185","383,913",Private,32-26
+891,895,11-34,عاليه,200,Baasir,Gravel,"21,819","464,675",Private,32-28
+892,895,11-35,عاليه,214,Baasir,Gravel,"13,596","290,801",Private,32-29
+893,895,11-36,عاليه,215,Baasir,Gravel,"19,063","258,782",Private,32-30
+894,895,11-37,عاليه,216,Baasir,Gravel,"13,764","321,475",Private,32-31
+896,903,11-39,عاليه,217,Baasir,Gravel,"18,781","127,903",Unknown,28-09
+897,903,11-40,عاليه,218,Baasir,Gravel,"12,063","27,515",Unknown,28-10
+898,903,11-41,عاليه,1026,Baasir,Gravel,"24,342","5,051",Unknown,28-11
+899,903,11-42,عاليه,1028,Baasir,Gravel,"9,425","120,274",Unknown,28-12
+900,903,11-43,الشوف,1029,Baasir,Gravel,"23,122","199,344",Unknown,28-13
+901,903,11-44,الشوف,2253,Baasir,Gravel,"5,451","12,877",Unknown,28-14
+902,903,11-45,الشوف,2431,Baasir,Gravel,"2,612","50,725",Unknown,28-15
+904,909,11-47,الشوف,722,Baasir Ka'kur,Multiple,"19,817","55,039",Private,32-33
+905,909,11-48,الشوف,723,Baasir Ka'kur,Multiple,"21,011","314,552",Private,32-34
+906,909,11-49,الشوف,724,Baasir Ka'kur,Multiple,"6,069","9,430",Private,32-35
+907,909,11-50,الشوف,725,Baasir Ka'kur,Multiple,"36,018","314,280",Private,32-36
+908,909,12-01,الشوف,1670,Baasir Ka'kur,Multiple,"1,055","3,335",Private,32-37
+910,915,12-03,الشوف,6,Dahr el Mghara,Multiple,"19,032","862,562",Unknown,28-17
+911,915,12-04,الشوف,7,Dahr el Mghara,Multiple,"30,537","423,119",Unknown,28-18
+912,915,12-05,الشوف,8,Dahr el Mghara,Multiple,"18,000","121,064",Unknown,28-19
+913,915,12-06,الشوف,360,Dahr el Mghara,Multiple,"16,194","497,963",Unknown,28-20
+914,915,12-07,الشوف,421,Dahr el Mghara,Multiple,"16,357","185,293",Unknown,28-21
+916,917,12-09,الشوف,659.2,Sibline,Limestone,,"812,573",Private,32-39
+918,920,12-11,الشوف,25,Sibline,Limestone,"826,854","58,751",Private,32-41
+919,920,12-12,الشوف,655,Sibline,Limestone,"257,890","348,372",Private,32-42
+921,922,12-14,الشوف,659.1,Sibline,Limestone,"1,155,832","359,045",Private,32-44
+923,924,12-16,الشوف,659.3,Sibline,Limestone,,"568,897",Private,32-46
+956,957,12-18,جبيل,1461,Halat,Gravel,,"2,690,938",Private,32-48
+1061,1088,12-20,كسروان,1259,Mayrouba,Sand pit,"9,375",-,Private,32-50
+1062,1088,12-21,كسروان,1260,Mayrouba,Sand pit,"1,572",253,Private,33-01
+1063,1088,12-22,كسروان,1262,Mayrouba,Sand pit,"12,016",-,Private,33-02
+1064,1088,12-23,كسروان,1304,Mayrouba,Sand pit,"9,937","130,251",Private,33-03
+1065,1088,12-24,كسروان,1308,Mayrouba,Sand pit,"10,036","115,876",Private,33-04
+1066,1088,12-25,كسروان,1335,Mayrouba,Sand pit,690,613,Private,33-05
+1067,1088,12-26,كسروان,1336,Mayrouba,Sand pit,"12,938","12,141",Private,33-06
+1068,1088,12-27,كسروان,1337,Mayrouba,Sand pit,"5,388","32,683",Private,33-07
+1069,1088,12-28,كسروان,1341,Mayrouba,Sand pit,"13,058","7,241",Private,33-08
+1070,1088,12-29,كسروان,1342,Mayrouba,Sand pit,"52,842",-,Private,33-09
+1071,1088,12-30,كسروان,1343,Mayrouba,Sand pit,"38,884",-,Private,33-10
+1072,1088,12-31,كسروان,1451,Mayrouba,Sand pit,"3,226","7,070",Private,33-11
+1073,1088,12-32,كسروان,1508,Mayrouba,Sand pit,"1,660","38,803",Private,33-12
+1074,1088,12-33,كسروان,1509,Mayrouba,Sand pit,"1,539","14,088",Private,33-13
+1075,1088,12-34,كسروان,1510,Mayrouba,Sand pit,"3,833","14,431",Private,33-14
+1076,1088,12-35,كسروان,1511,Mayrouba,Sand pit,"3,144","29,681",Private,33-15
+1077,1088,12-36,كسروان,1512,Mayrouba,Sand pit,"10,926","214,272",Private,33-16
+1078,1088,12-37,كسروان,1513,Mayrouba,Sand pit,"15,477","193,798",Private,33-17
+1079,1088,12-38,كسروان,1515,Mayrouba,Sand pit,"2,344","29,067",Private,33-18
+1080,1088,12-39,كسروان,1516,Mayrouba,Sand pit,"1,176","35,921",Private,33-19
+1081,1088,12-40,كسروان,1517,Mayrouba,Sand pit,"1,333","7,019",Private,33-20
+1082,1088,12-41,كسروان,1518,Mayrouba,Sand pit,384,"3,920",Private,33-21
+1083,1088,12-42,كسروان,1519,Mayrouba,Sand pit,943,"12,689",Private,33-22
+1084,1088,12-43,كسروان,1520,Mayrouba,Sand pit,"3,891","83,849",Private,33-23
+1085,1088,12-44,كسروان,1521,Mayrouba,Sand pit,"1,106","32,595",Private,33-24
+1086,1088,12-45,كسروان,1522,Mayrouba,Sand pit,541,"11,533",Private,33-25
+1087,1088,12-46,كسروان,1584,Mayrouba,Sand pit,"1,975","2,426",Private,33-26
+1181,1187,12-48,كسروان,1312,Mayrouba,Sand pit,"10,020","87,880",Private,33-28
+1182,1187,12-49,كسروان,1313,Mayrouba,Sand pit,"4,893","108,967",Private,33-29
+1183,1187,12-50,كسروان,2130,Mayrouba,Multiple,"5,468","70,904",Private,33-30
+1184,1187,13-01,كسروان,2131,Mayrouba,Multiple,"3,770","68,125",Private,33-31
+1185,1187,13-02,كسروان,2132,Mayrouba,Multiple,"5,281","168,834",Private,33-32
+1186,1187,13-03,كسروان,2134,Mayrouba,Multiple,"5,076","192,447",Private,33-33
+1219,1220,13-05,كسروان,732,Wata el Jaouz,Gravel,"80,500","981,552",Private,33-35
+1221,1222,13-07,كسروان,812,Wata el Jaouz,Gravel,"67,000","666,534",Private,33-37
+1229,1233,13-09,كسروان,842,Bka'atouta,Multiple,"2,823","27,498",Private,33-39
+1230,1233,13-10,كسروان,843,Bka'atouta,Multiple,"17,250","415,432",Private,33-40
+1231,1233,13-11,كسروان,844,Bka'atouta,Multiple,"5,567","367,464",Private,33-41
+1232,1233,13-12,كسروان,845,Bka'atouta,Multiple,"49,280","517,761",Private,33-42
+1234,1235,13-14,كسروان,841,Bka'atouta,Multiple,"69,103","689,658",Private,33-44
+1239,1240,13-16,كسروان,2081,Kfar Zebian,Sand pit,"12,527","312,250",Private,33-46
+1256,1266,13-18,المتن,277,Abou Mizan,Gravel,"4,760","36,018",Private,33-48
+1257,1266,13-19,المتن,278,Abou Mizan,Gravel,"4,800","20,451",Private,33-49
+1258,1266,13-20,المتن,279,Abou Mizan,Gravel,"4,865","9,754",Private,33-50
+1259,1266,13-21,المتن,280,Abou Mizan,Gravel,"4,960","341,076",Private,34-01
+1260,1266,13-22,المتن,281,Abou Mizan,Gravel,"4,970","312,943",Private,34-02
+1261,1266,13-23,المتن,282,Abou Mizan,Gravel,"7,228","536,365",Private,34-03
+1262,1266,13-24,المتن,283,Abou Mizan,Gravel,"7,165","559,218",Private,34-04
+1263,1266,13-25,المتن,290,Abou Mizan,Gravel,"5,520","255,070",Private,34-05
+1264,1266,13-26,المتن,291,Abou Mizan,Gravel,"5,272","236,502",Private,34-06
+1265,1266,13-27,المتن,292,Abou Mizan,Gravel,"3,895","201,860",Private,34-07
+1267,1276,13-29,المتن,200,Abou Mizan,Gravel,"4,938","3,734",Private,34-09
+1268,1276,13-30,المتن,269,Abou Mizan,Gravel,"4,312","9,878",Private,34-10
+1269,1276,13-31,المتن,270,Abou Mizan,Gravel,"4,969","60,190",Private,34-11
+1270,1276,13-32,المتن,271,Abou Mizan,Gravel,"4,963","127,136",Private,34-12
+1271,1276,13-33,المتن,272,Abou Mizan,Gravel,"4,825","250,750",Private,34-13
+1272,1276,13-34,المتن,273,Abou Mizan,Gravel,"4,747","45,762",Private,34-14
+1273,1276,13-35,المتن,274,Abou Mizan,Gravel,"4,965","321,443",Private,34-15
+1274,1276,13-36,المتن,275,Abou Mizan,Gravel,"4,934","376,156",Private,34-16
+1275,1276,13-37,المتن,276,Abou Mizan,Gravel,"4,993","90,227",Private,34-17
+1277,1285,13-39,المتن,224,Abou Mizan,Gravel,"4,360","18,109",Private,34-19
+1278,1285,13-40,المتن,225,Abou Mizan,Gravel,"4,739","148,056",Private,34-20
+1279,1285,13-41,المتن,226,Abou Mizan,Gravel,"4,758","260,069",Private,34-21
+1280,1285,13-42,المتن,227,Abou Mizan,Gravel,"4,571","257,511",Private,34-22
+1281,1285,13-43,المتن,228,Abou Mizan,Gravel,"6,250","314,738",Private,34-23
+1282,1285,13-44,المتن,229,Abou Mizan,Gravel,"5,838","264,133",Private,34-24
+1283,1285,13-45,المتن,230,Abou Mizan,Gravel,"5,076","194,837",Private,34-25
+1284,1285,13-46,المتن,242,Abou Mizan,Gravel,"4,139","33,932",Private,34-26
+1286,1304,13-48,المتن,205,Biakout,Multiple,"2,528",196,Some sites unidentified,26-36
+1287,1304,13-49,المتن,780,Biakout,Multiple,"1,626","32,632",Some sites unidentified,26-37
+1288,1304,13-50,المتن,346,Biakout,Multiple,"4,413",637,Some sites unidentified,26-38
+1289,1304,14-01,المتن,366,Biakout,Multiple,"22,499","11,267",Some sites unidentified,26-39
+1290,1304,14-02,المتن,369,Biakout,Multiple,"1,725","8,129",Some sites unidentified,26-40
+1291,1304,14-03,المتن,370,Biakout,Multiple,"5,984","220,005",Some sites unidentified,26-41
+1292,1304,14-04,المتن,371,Biakout,Multiple,100,"1,043",Some sites unidentified,26-42
+1293,1304,14-05,المتن,372,Biakout,Multiple,"18,172","175,785",Some sites unidentified,26-43
+1294,1304,14-06,المتن,374,Biakout,Multiple,"45,293","473,379",Some sites unidentified,26-44
+1295,1304,14-07,المتن,375,Biakout,Multiple,"2,818","5,856",Some sites unidentified,26-45
+1296,1304,14-08,المتن,384,Biakout,Multiple,"6,614","128,037",Some sites unidentified,26-46
+1297,1304,14-09,المتن,414,Biakout,Multiple,"2,429",207,Some sites unidentified,26-47
+1298,1304,14-10,المتن,688,Biakout,Multiple,"11,609","413,659",Some sites unidentified,26-48
+1299,1304,14-11,المتن,689,Biakout,Multiple,"2,921","187,275",Some sites unidentified,26-49
+1300,1304,14-12,المتن,690,Biakout,Multiple,"3,249","81,625",Some sites unidentified,27-01
+1301,1304,14-13,المتن,781,Biakout,Multiple,"1,641","3,756",Some sites unidentified,27-02
+1302,1304,14-14,المتن,782,Biakout,Multiple,"1,636","22,936",Some sites unidentified,27-03
+1303,1304,14-15,المتن,783,Biakout,Multiple,"1,642","17,548",Some sites unidentified,27-04
+1305,1316,14-17,المتن,166,Deir Chamra,Multiple,"2,894","39,161",Private,34-28
+1306,1316,14-18,المتن,173,Deir Chamra,Multiple,"3,622","95,948",Private,34-29
+1307,1316,14-19,المتن,174,Deir Chamra,Multiple,"5,475","135,487",Private,34-30
+1308,1316,14-20,المتن,175,Deir Chamra,Multiple,"4,312","192,441",Private,34-31
+1309,1316,14-21,المتن,176,Deir Chamra,Multiple,"2,818","26,161",Private,34-32
+1310,1316,14-22,المتن,177,Deir Chamra,Multiple,"2,606","72,567",Private,34-33
+1311,1316,14-23,المتن,178,Deir Chamra,Multiple,"3,726","218,936",Private,34-34
+1312,1316,14-24,المتن,179,Deir Chamra,Multiple,"2,299","121,068",Private,34-35
+1313,1316,14-25,المتن,180,Deir Chamra,Multiple,"6,099","141,680",Private,34-36
+1314,1316,14-26,المتن,181,Deir Chamra,Multiple,"3,581","115,284",Private,34-37
+1315,1316,14-27,المتن,186,Deir Chamra,Multiple,"8,532","180,165",Private,34-38
+1317,1318,14-29,المتن,395,Majdal Tarchich,Gravel,"74,616","690,416",Private,34-40
+1319,1320,14-31,المتن,241,Majdal Tarchich,Gravel,"4,430","756,010",Private,34-42
+1321,1323,14-33,المتن,3103,Mtein,Multiple,"17,203","215,608",Some sites unidentified,27-06
+1322,1323,14-34,المتن,3105,Mtein,Multiple,"4,330","118,289",Some sites unidentified,27-07
+1422,1423,14-36,بنت جبيل,99999,Ain Ebel,Gravel,,"758,461",Private,34-44
+1428,1436,14-38,بنت جبيل,1186,Haris,Multiple,"11,185","10,212",Private,34-46
+1429,1436,14-39,بنت جبيل,2053,Haris,Multiple,"9,734","2,082",Private,34-47
+1430,1436,14-40,بنت جبيل,2055,Haris,Multiple,"9,575","2,782",Private,34-48
+1431,1436,14-41,بنت جبيل,2056,Haris,Multiple,"9,241","67,345",Private,34-49
+1432,1436,14-42,بنت جبيل,2057,Haris,Multiple,"9,918","127,850",Private,34-50
+1433,1436,14-43,بنت جبيل,2058,Haris,Multiple,"9,013","18,282",Private,35-01
+1434,1436,14-44,بنت جبيل,2059,Haris,Multiple,"8,987","51,113",Private,35-02
+1435,1436,14-45,بنت جبيل,2060,Haris,Multiple,"8,057","59,223",Private,35-03
+1437,1439,14-47,حاصبيا,67,Berguess Khamees,Gravel,"176,008","1,280,930",Private,35-05
+1438,1439,14-48,حاصبيا,71,Berguess Khamees,Gravel,"248,370","959,668",Private,35-06
+1440,1441,14-50,حاصبيا,41,Berguess,Gravel,"187,750","714,417",Private,35-08
+1442,1443,15-02,حاصبيا,43,Berguess,Gravel,"70,094","1,976,653",Private,35-10
+1448,1450,15-04,النبطية,22,Basfour,Gravel,"266,403","42,445",Private,35-12
+1449,1450,15-05,النبطية,23,Basfour,Gravel,"305,409","6,768,913",Private,35-13
+1451,1452,15-07,النبطية,291,Ka'ka'iet el Jisr,Gravel,"107,152","124,210",Private,35-15
+1453,1454,15-09,النبطية,70,Kfar Roumman,Gravel,"37,507","488,313",Private,35-17
+1455,1456,15-11,النبطية,1560,Kfour,Gravel,"8,895","332,681",Private,35-19
+1457,1458,15-13,النبطية,1074,Kfour,Gravel,"5,902","199,458",Private,35-21
+1459,1460,15-15,النبطية,990,Kfour,Gravel,"84,300","334,760",Private,35-23
+1466,1471,15-17,مرجعيون,1954,Blat,Gravel,"21,676","456,832",Private,35-25
+1467,1471,15-18,مرجعيون,1955,Blat,Gravel,"13,701","151,576",Private,35-26
+1468,1471,15-19,مرجعيون,1956,Blat,Gravel,"6,028","51,060",Private,35-27
+1469,1471,15-20,مرجعيون,1967,Blat,Gravel,"13,927","26,668",Private,35-28
+1470,1471,15-21,مرجعيون,1972,Blat,Gravel,"5,905","55,500",Private,35-29
+1488,1496,15-23,مرجعيون,1805,Markaba,Multiple,"9,064","26,406",Unknown,28-23
+1489,1496,15-24,مرجعيون,2723,Markaba,Multiple,"9,969","123,872",Unknown,28-24
+1490,1496,15-25,مرجعيون,3041,Markaba,Multiple,"9,465","30,869",Unknown,28-25
+1491,1496,15-26,مرجعيون,3042,Markaba,Multiple,"9,496","161,613",Unknown,28-26
+1492,1496,15-27,مرجعيون,3043,Markaba,Multiple,"9,462","9,353",Unknown,28-27
+1493,1496,15-28,مرجعيون,3045,Markaba,Multiple,"9,205","89,131",Unknown,28-28
+1494,1496,15-29,مرجعيون,3046,Markaba,Multiple,"9,505","110,312",Unknown,28-29
+1495,1496,15-30,مرجعيون,3047,Markaba,Multiple,"9,486","134,761",Unknown,28-30
+1497,1498,15-32,عكار,99999,Andkit,Multiple,"27,406","337,572",Private,35-31
+1499,1515,15-34,عكار,981,Bizbina,Multiple,"3,228","1,514",Partly public,23-44
+1500,1515,15-35,عكار,1016,Bizbina,Multiple,"6,199","3,226",Partly public,23-45
+1501,1515,15-36,عكار,1017,Bizbina,Multiple,"1,586","11,382",Partly public,23-46
+1502,1515,15-37,عكار,1018,Bizbina,Multiple,551,"1,044",Partly public,23-47
+1503,1515,15-38,عكار,1020,Bizbina,Multiple,962,"5,836",Partly public,23-48
+1504,1515,15-39,عكار,1021,Bizbina,Multiple,"2,313","6,639",Partly public,23-49
+1505,1515,15-40,عكار,1022,Bizbina,Multiple,545,"13,996",Partly public,23-50
+1506,1515,15-41,عكار,1023,Bizbina,Multiple,"2,046","22,394",Partly public,24-01
+1507,1515,15-42,عكار,1248,Bizbina,Multiple,"8,117","74,743",Partly public,24-02
+1508,1515,15-43,عكار,1252,Bizbina,Multiple,"1,085","9,978",Partly public,24-03
+1509,1515,15-44,عكار,1253,Bizbina,Multiple,"1,912","16,950",Partly public,24-04
+1510,1515,15-45,عكار,1254,Bizbina,Multiple,"13,250","181,182",Partly public,24-05
+1511,1515,15-46,عكار,1255,Bizbina,Multiple,"1,545","46,437",Partly public,24-06
+1512,1515,15-47,عكار,1256,Bizbina,Multiple,350,"13,209",Partly public,24-07
+1513,1515,15-48,عكار,1257,Bizbina,Multiple,775,"26,306",Partly public,24-08
+1514,1515,15-49,عكار,1262,Bizbina,Multiple,"2,916","17,794",Partly public,24-09
+1529,1539,16-01,عكار,1371,Takrit,Multiple,"7,667","2,847",Private,35-33
+1530,1539,16-02,عكار,1372,Takrit,Multiple,"1,473","11,203",Private,35-34
+1531,1539,16-03,عكار,1376,Takrit,Multiple,"1,948","18,261",Private,35-35
+1532,1539,16-04,عكار,1377,Takrit,Multiple,422,"6,214",Private,35-36
+1533,1539,16-05,عكار,1378,Takrit,Multiple,"11,680","203,396",Private,35-37
+1534,1539,16-06,عكار,1379,Takrit,Multiple,"3,084","91,596",Private,35-38
+1535,1539,16-07,عكار,1380,Takrit,Multiple,"5,613","89,022",Private,35-39
+1536,1539,16-08,عكار,1381,Takrit,Multiple,"1,189","2,542",Private,35-40
+1537,1539,16-09,عكار,1385,Takrit,Multiple,"8,590","164,652",Private,35-41
+1538,1539,16-10,عكار,1436,Takrit,Multiple,"4,635","56,768",Private,35-42
+1549,1561,16-12,عكار,1435,Takrit,Multiple,"4,918",405,Private,35-44
+1550,1561,16-13,عكار,1437,Takrit,Multiple,"1,074","1,117",Private,35-45
+1551,1561,16-14,عكار,1438,Takrit,Multiple,629,875,Private,35-46
+1552,1561,16-15,عكار,1439,Takrit,Multiple,558,588,Private,35-47
+1553,1561,16-16,عكار,1441,Takrit,Multiple,"3,914","28,399",Private,35-48
+1554,1561,16-17,عكار,1442,Takrit,Multiple,805,"20,757",Private,35-49
+1555,1561,16-18,عكار,1443,Takrit,Multiple,"3,960","157,172",Private,35-50
+1556,1561,16-19,عكار,1444,Takrit,Multiple,"6,638","182,236",Private,36-01
+1557,1561,16-20,عكار,1445,Takrit,Multiple,"1,635","26,452",Private,36-02
+1558,1561,16-21,عكار,1448.2,Takrit,Multiple,,"59,150",Private,36-03
+1559,1561,16-22,عكار,1451.2,Takrit,Multiple,,"20,967",Private,36-04
+1560,1561,16-23,عكار,1452,Takrit,Multiple,"2,822","10,463",Private,36-05
+1575,1583,16-25,عكار,634,Jebrael,Multiple,"10,648","130,426",Private,36-07
+1576,1583,16-26,عكار,635,Jebrael,Multiple,"7,847","109,932",Private,36-08
+1577,1583,16-27,عكار,637,Jebrael,Multiple,"7,582","184,889",Private,36-09
+1578,1583,16-28,عكار,638,Jebrael,Multiple,"7,054","15,355",Private,36-10
+1579,1583,16-29,عكار,639,Jebrael,Multiple,"12,182","497,492",Private,36-11
+1580,1583,16-30,عكار,640,Jebrael,Multiple,"6,183","296,223",Private,36-12
+1581,1583,16-31,عكار,641,Jebrael,Multiple,"7,678","35,073",Private,36-13
+1582,1583,16-32,عكار,644,Jebrael,Multiple,"9,908","25,703",Private,36-14
+1612,1646,16-34,البترون,1,Bdeyhoun Cimenterie Nationale,Limestone,"5,128","115,261",Private,36-16
+1613,1646,16-35,البترون,3,Bdeyhoun Cimenterie Nationale,Limestone,"3,820","125,065",Private,36-17
+1614,1646,16-36,البترون,4,Bdeyhoun Cimenterie Nationale,Limestone,"166,204","61,278",Private,36-18
+1615,1646,16-37,البترون,5,Bdeyhoun Cimenterie Nationale,Limestone,"7,867","152,800",Private,36-19
+1616,1646,16-38,البترون,6,Bdeyhoun Cimenterie Nationale,Limestone,"5,767","92,333",Private,36-20
+1617,1646,16-39,البترون,7,Bdeyhoun Cimenterie Nationale,Limestone,"7,747","15,469",Private,36-21
+1618,1646,16-40,البترون,9,Bdeyhoun Cimenterie Nationale,Limestone,750,"2,357",Private,36-22
+1619,1646,16-41,البترون,10,Bdeyhoun Cimenterie Nationale,Limestone,"42,002","2,270",Private,36-23
+1620,1646,16-42,البترون,16,Bdeyhoun Cimenterie Nationale,Limestone,"18,012","35,878",Private,36-24
+1621,1646,16-43,البترون,17,Bdeyhoun Cimenterie Nationale,Limestone,"5,656","8,636",Private,36-25
+1622,1646,16-44,البترون,19,Bdeyhoun Cimenterie Nationale,Limestone,"9,850","182,128",Private,36-26
+1623,1646,16-45,البترون,20,Bdeyhoun Cimenterie Nationale,Limestone,"5,057","162,019",Private,36-27
+1624,1646,16-46,البترون,21,Bdeyhoun Cimenterie Nationale,Limestone,"13,197","354,011",Private,36-28
+1625,1646,16-47,البترون,22,Bdeyhoun Cimenterie Nationale,Limestone,"7,895","203,447",Private,36-29
+1626,1646,16-48,البترون,39,Bdeyhoun Cimenterie Nationale,Limestone,"29,492","686,906",Private,36-30
+1627,1646,16-49,البترون,40,Bdeyhoun Cimenterie Nationale,Limestone,"30,750","720,073",Private,36-31
+1628,1646,16-50,البترون,41,Bdeyhoun Cimenterie Nationale,Limestone,"16,211","763,855",Private,36-32
+1629,1646,17-01,البترون,42,Bdeyhoun Cimenterie Nationale,Limestone,"20,126","674,676",Private,36-33
+1630,1646,17-02,البترون,46,Bdeyhoun Cimenterie Nationale,Limestone,"57,801","128,003",Private,36-34
+1631,1646,17-03,البترون,52,Bdeyhoun Cimenterie Nationale,Limestone,997,848,Private,36-35
+1632,1646,17-04,البترون,224,Bdeyhoun Cimenterie Nationale,Limestone,"22,807","509,307",Private,36-36
+1633,1646,17-05,البترون,225,Bdeyhoun Cimenterie Nationale,Limestone,"8,697","113,295",Private,36-37
+1634,1646,17-06,البترون,228,Bdeyhoun Cimenterie Nationale,Limestone,"30,290","252,855",Private,36-38
+1635,1646,17-07,البترون,229,Bdeyhoun Cimenterie Nationale,Limestone,"23,158","402,901",Private,36-39
+1636,1646,17-08,البترون,230,Bdeyhoun Cimenterie Nationale,Limestone,"23,320","108,463",Private,36-40
+1637,1646,17-09,البترون,240,Bdeyhoun Cimenterie Nationale,Limestone,"15,997","158,292",Private,36-41
+1638,1646,17-10,البترون,249,Bdeyhoun Cimenterie Nationale,Limestone,"6,322","156,259",Private,36-42
+1639,1646,17-11,البترون,250,Bdeyhoun Cimenterie Nationale,Limestone,"14,301","84,662",Private,36-43
+1640,1646,17-12,البترون,252,Bdeyhoun Cimenterie Nationale,Limestone,"3,289","152,589",Private,36-44
+1641,1646,17-13,البترون,253,Bdeyhoun Cimenterie Nationale,Limestone,"302,009","5,989,217",Private,36-45
+1642,1646,17-14,البترون,255,Bdeyhoun Cimenterie Nationale,Limestone,"15,610","708,341",Private,36-46
+1643,1646,17-15,البترون,258,Bdeyhoun Cimenterie Nationale,Limestone,"2,229","14,544",Private,36-47
+1644,1646,17-16,البترون,261,Bdeyhoun Cimenterie Nationale,Limestone,"34,635","382,402",Private,36-48
+1645,1646,17-17,البترون,4,Bdeyhoun Cimenterie Nationale,Limestone,"4,060","115,379",Private,36-49
+1647,1649,17-19,البترون,625,Chekka Holcim + CN,Limestone,"86,433","212,066",Private,37-01
+1648,1649,17-20,البترون,2160,Chekka Holcim + CN,Limestone,"860,615","11,498,780",Private,37-02
+1650,1655,17-22,البترون,626,Chekka Holcim,Limestone,"130,476","809,205",Private,37-04
+1651,1655,17-23,البترون,627,Chekka Holcim,Limestone,"103,055","489,216",Private,37-05
+1652,1655,17-24,البترون,628,Chekka Holcim,Limestone,"89,819","25,485",Private,37-06
+1653,1655,17-25,البترون,278,Chekka Holcim,Limestone,"38,776","237,864",Private,37-07
+1654,1655,17-26,البترون,579,Chekka Holcim,Limestone,"86,857","889,356",Private,37-08
+1778,1779,17-28,الضنية,99999,Al Hawakeer,Gravel,"38,385","1,595,766",Private,37-10
+1782,1788,17-30,الضنية,99999.1,Jayroun,Multiple,,"546,812",Private,37-12
+1783,1788,17-31,الضنية,99999.2,Jayroun,Multiple,,,Private,37-13
+1784,1788,17-32,الضنية,99999.3,Jayroun,Multiple,,,Private,37-14
+1785,1788,17-33,الضنية,99999.4,Jayroun,Multiple,,,Private,37-15
+1786,1788,17-34,الضنية,99999.5,Jayroun,Multiple,,,Private,37-16
+1787,1788,17-35,الضنية,99999.6,Jayroun,Multiple,,,Private,37-17
+1809,1810,17-37,الكورة,785,Majdal,Gravel,"979,480","501,079",Private,37-19
+1811,1812,17-39,زغرتا,4680,Mizyara,Gravel,"51,528","583,465",Private,37-21
+1818,1819,17-41,زغرتا,4737,Mizyara,Gravel,"50,645","839,511",Private,37-23
+1820,1823,17-43,جزين,1113,Aichieh,Multiple,"8,481","201,881",Private,37-25
+1821,1823,17-44,جزين,1119,Aichieh,Multiple,"4,047","45,537",Private,37-26
+1822,1823,17-45,جزين,1120,Aichieh,Multiple,"3,555","56,137",Private,37-27
+1830,1834,17-47,جزين,71,Aichieh,Multiple,"7,021","44,766",Private,37-29
+1831,1834,17-48,جزين,72,Aichieh,Multiple,"13,696","159,618",Private,37-30
+1832,1834,17-49,جزين,73,Aichieh,Multiple,"3,195","21,160",Private,37-31
+1833,1834,17-50,جزين,74,Aichieh,Multiple,"13,536","90,426",Private,37-32
+1835,1840,18-02,جزين,1211.1,Aichieh,Sand pit,"259,484","462,390",Private,37-34
+1836,1840,18-03,جزين,1211.2,Aichieh,Sand pit,,"61,759",Private,37-35
+1837,1840,18-04,جزين,1211.3,Aichieh,Sand pit,,"10,891",Private,37-36
+1838,1840,18-05,جزين,1211.4,Aichieh,Sand pit,,"52,421",Private,37-37
+1839,1840,18-06,جزين,1211.5,Aichieh,Sand pit,,"51,895",Private,37-38
+1847,1848,18-08,جزين,99999,Al Sarirah,Sand pit,"49,236","887,537",Private,37-40
+1851,1855,18-10,جزين,99999,Al Sarirah,Multiple,,,Private,37-42
+1852,1855,18-11,جزين,99999,Al Sarirah,Multiple,"50,837","357,990",Private,37-43
+1853,1855,18-12,جزين,99999,Al Sarirah,Multiple,,,Private,37-44
+1854,1855,18-13,جزين,99999,Al Sarirah,Multiple,,,Private,37-45
+1856,1857,18-15,جزين,99999.1,Daraya,Sand pit,,"615,107",Private,37-47
+1887,1888,18-17,جزين,1.2,Khallet Khazem,Sand pit,,"452,555",Private,37-49
+1891,1892,18-19,جزين,19,Krouh,Sand pit,"790,575","672,024",Private,38-01
+1893,1894,18-21,جزين,16,Krouh,Sand pit,"361,490","646,193",Private,38-03
+1906,1910,18-23,صور,142,Beflieh,Multiple,"26,747","158,845",Private,38-05
+1907,1910,18-24,صور,143,Beflieh,Multiple,"3,246","82,223",Private,38-06
+1908,1910,18-25,صور,144,Beflieh,Multiple,"29,566","28,211",Private,38-07
+1909,1910,18-26,صور,148,Beflieh,Multiple,"11,003","173,088",Private,38-08
+1913,1916,18-28,صور,811,Klayleh,Multiple,"400,015","31,806",Public,21-06
+1914,1916,18-29,صور,812.1,Klayleh,Multiple,"424,601","455,978",Public,21-07
+1915,1916,18-30,صور,812.2,Klayleh,Multiple,,"5,648",Public,21-08
+1919,1920,18-32,صور,115,Nafakhieh,Gravel,"91,364","1,772,938",Private,38-10
+1921,1924,18-34,صور,845,Qana,Multiple,"34,023","57,627",Private,38-12
+1922,1924,18-35,صور,846,Qana,Multiple,"26,882","719,661",Private,38-13
+1923,1924,18-36,صور,849,Qana,Multiple,"18,993","91,579",Private,38-14
+1927,1928,18-38,صور,3,Rashkananieh,Gravel,"485,000","1,958,893",Private,38-16

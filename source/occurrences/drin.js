@@ -53,7 +53,8 @@ const drinLayer=(()=>{
  function card(k){
   const t=entries.get(k)
   const qualifier=({'Old mines':'Amber outlines trace historical areas. An area can include several openings.',Permits:'Mint lines show permit limits. Authorisation alone cannot establish production.',Deposits:'National resource map at 1:200,000. No extraction implied.',Quarries:'AUB · interior label for a quarry polygon. Present status unknown.',Field:'Literature station. The coordinate locates the reported field site.'})[t.group]
-  return '<h3>'+esc(t.name)+'</h3><p>'+esc(t.material+' · '+t.status)+'</p><p>'+qualifier+'</p><button class="mineAction" data-sh="drin/'+route(k)+'">Check evidence & limits ↗</button>'
+  return '<h3>'+esc(t.name)+'</h3><p>'+esc(t.material+' · '+t.status)+'</p><p>'+qualifier+'</p><button class="mineAction" data-sh="drin/'+route(k)+'">Check evidence & limits ↗</button>'+
+   (k.startsWith('DRQ-')&&typeof qadishaData!=='undefined'?'<button class="mineAction" data-sh="qadisha/matches/'+k+'">Compare ministry parcel ↗</button>':'')
  }
  return {add,passes,draw,tests,card,route,words,has:k=>entries.has(k)}
 })()

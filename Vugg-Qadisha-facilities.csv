@@ -1,0 +1,6 @@
+key,operator,name,place,commodity,form,pdf,entry,pcode,zone,district,note
+LBN0026,Ancomar S.A.L.,Quarry in Assia,"Assia, North Lebanon Governorate","Stone, dimension",Marble,6,FAC_LBN0026_01,LBN.005.001.043,Assia,El Batroun,Place only. No named group or operator match.
+LBN0027,Modus Marble S.A.L.,"Quarry in Bnehrane, Chira Stone Mountain","Bnehrane, Chira Stone Mountain, North Lebanon Governorate","Stone, dimension",Marble,6,FAC_LBN0027_01,LBN.005.003.016,Bnehran,El Koura,Bnehran is a place candidate. Chira Stone Mountain has no identified parcel.
+LBN0023,Marble & Cement Products S.A.L.,Quarry in Beqaa Governorate,Beqaa Governorate,"Stone, size and shape unspecified",Marble,6,FAC_LBN0023_01,,,,Only the governorate is supplied. No individual location.
+LBN0025,Wadih Tadros & Fils Co.,Quarry in Kafarchima,"Kafarchima, Mount Lebanon Governorate","Stone, size and shape unspecified",Marble,6,FAC_LBN0025_01,LBN.003.002.012,Kfar Chima,Baabda,Place only. No named group or operator match.
+LBN0021,Arabian Mining Habre & Co. S.A.L.,Quarries in Kahaleh,"Kahaleh, Baabda, Mount Lebanon Governorate","Stone, size and shape unspecified",Unspecified,6,FAC_LBN0021_01,LBN.003.001.026,Kahhaleh,Aley,Yearbook says Baabda. Kahhaleh is in Aley in the boundary edition.

@@ -1,0 +1,5 @@
+key,n,samples,d18O,d2H,matches_printed
+above,2,BQ-2-b AQ-1,-7.34500,-43.01000,0
+unstarred,3,BQ-2-d BQ-2-b AQ-1,-6.83333,-42.57333,0
+except-E,4,BQ-2-d BQ-2-b BQ-2-a AQ-1,-6.50750,-41.82500,1
+all,5,BQ-2-d BQ-2-b BQ-2-a AQ-1 EQ-1,-6.58200,-37.35200,0

@@ -1,5 +1,11 @@
 # Vugg mineral and fluid evidence
 
+## Lebanon · quarry groups and Qadisha Cave
+
+[The ministry annex](Vugg-Qadisha.md) adds 645 parcel entries in 143 survey groups. Of these, 137 groups have 58 candidate cadastral areas and six remain unplaced. Seven existing AUB outlines have unique matches on parcel volume with compatible class and locality. Six areas agree within 2%. Kfour DRQ-5 measures only 1.64% of the listed area. These comparisons add no independent mine identities. The archive filters separate the locality labels and the cave from the core mine and quarry inventory.
+
+[Qadisha Cave water](Vugg-Qadisha-fluids.csv) supplies five pooled extracts measured for hydrogen and oxygen isotopes. Both published means can be recovered from four entries including a flagged sample. The authors’ exact selection remains open. The [calcite series](Vugg-Qadisha-calcite.csv) keeps four hiatuses, 228 paired observations and [20 dating comparisons](Vugg-Qadisha-dates.csv) separate from the water measurements. No brine concentration or recipe follows.
+
 ## Afghanistan · historical coal workings and an emerald gas spectrum
 
 [Survey plans, sections and phase evidence](Vugg-Ish.md) compare 97 digitized map features with 42 measured coal sections. The archive shows 96 survey references, including seven adits. A second measurement inside the main Gul-e-Sang adit stays attached to its section. Ten gazetteer entries and one emerald study area have separate filters. None increases the core mine count. AFG-248 carries a position warning.

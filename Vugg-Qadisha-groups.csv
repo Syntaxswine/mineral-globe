@@ -1,0 +1,144 @@
+key,ref,province,district,label,name,kind,member_types,members,area_m2,volume_m3,area_missing,area_sum,area_check,volume_missing,volume_sum,volume_check,tenure,repeats
+13,3-09,البقاع,راشيا,1 مجدل بحص,Majdal Bahiss,Multiple,Gravel,8,"136,242","873,169",0,136242,agrees,0,873169,agrees,Partly public,22-09
+48,3-29,البقاع,البقاع الغربي,Yohmor1,Yohmor,Multiple,Multiple,19,"106,790","2,151,576",0,106790,agrees,0,2151576,agrees,Private,29-20
+56,3-31,البقاع,البقاع الغربي,Maydoun1,Maydoun,Gravel,Gravel,1,"198,000","1,832,457",0,198000,agrees,0,1832457,agrees,Private,29-22
+62,3-35,البقاع,البقاع الغربي,Maydoun3,Maydoun,Gravel,Gravel,3,"267,370","2,125,976",0,267370,agrees,0,2125976,agrees,Private,29-26
+66,3-37,البقاع,البقاع الغربي,Maydoun5,Maydoun,Gravel,Gravel,1,"66,425","1,206,831",0,66425,agrees,0,1206831,agrees,Private,29-28
+71,3-42,البقاع,البقاع الغربي,Maydoun6,Maydoun,Gravel,Gravel,4,"73,250","1,099,604",0,73250,agrees,0,1099604,agrees,Private,29-33
+76,3-44,البقاع,البقاع الغربي,Maydoun8,Maydoun,Gravel,Gravel,1,"257,205","2,552,845",0,257205,agrees,0,2552845,agrees,Private,29-35
+86,4-05,البقاع,البقاع الغربي,1 القرعون,Qaraoun,Gravel,Gravel,9,"78,043","505,445",0,78043,agrees,0,505445,agrees,Partly public,22-19
+90,4-07,البقاع,زحلة,Hashmash1,Hashmash,Gravel,Gravel,1,"38,831","594,360",0,38831,agrees,0,594360,agrees,Private,29-37
+92,4-09,البقاع,زحلة,Hashmash2,Hashmash,Gravel,Gravel,1,"96,374","645,843",0,96374,agrees,0,645843,agrees,Private,29-39
+94,4-11,البقاع,زحلة,Hashmash3,Hashmash,Gravel,Gravel,1,"117,381","2,703,712",0,117381,agrees,0,2703712,agrees,Private,29-41
+97,4-14,البقاع,زحلة,Massa1,Massa,Gravel,Gravel,2,"973,367","497,972",0,973367,agrees,0,497972,agrees,Private,29-44
+99,4-16,البقاع,زحلة,Massa2,Massa,Gravel,Gravel,1,"266,008","905,621",0,266008,agrees,0,905621,agrees,Private,29-46
+101,4-18,البقاع,زحلة,1 التويتة,Touitieh,Gravel,Gravel,1,"397,333","736,880",0,397333,agrees,0,736880,agrees,Public,19-02
+105,4-20,البقاع,زحلة,3 التويتة,Touitieh,Gravel,Gravel,1,-,"1,036,832",1,,no subtotal,0,1036832,agrees,Public,19-04
+109,4-24,البقاع,زحلة,4 التويتة,Touitieh,Sand pit,Sand pit,3,"119,459","477,803",0,119459,agrees,0,477803,agrees,Public,19-08
+111,4-26,البقاع,زحلة,Touitieh5,Touitieh,Gravel,Gravel,1,"20,521","442,878",0,20521,agrees,0,442878,agrees,Private,29-48
+113,4-28,البقاع,زحلة,1 التويتة كمال ابو حمادة,Touitieh Kamal Abou Hamadeh,Gravel,Gravel,1,"493,255","2,224,550",0,493255,agrees,0,2224550,agrees,Public,19-10
+122,4-37,البقاع,زحلة,Deir el Ghazal1,Deir el Ghazal,Gravel,Gravel,8,"37,163","1,137,132",0,37163,agrees,0,1137132,agrees,Private,30-08
+143,5-08,البقاع,زحلة,2 دير الغزال,Deir el Ghazal,Multiple,Gravel,20,"83,412","918,156",2,83412,partial sum agrees,0,918156,agrees,"Partly public, rest unknown",25-21
+153,5-14,البقاع,زحلة,1 رعيت,Ra'eit,Multiple,Multiple,5,"49,390","1,707,048",0,49390,agrees,0,1707048,agrees,Some sites unidentified,26-06
+159,5-20,البقاع,زحلة,2 رعيت,Ra'eit,Multiple,Multiple,5,"178,049","3,718,479",0,178049,agrees,0,3718479,agrees,Some sites unidentified,26-12
+178,5-39,البقاع,زحلة,3 رعيت,Ra'eit,Gravel,Gravel / Multiple,18,"193,646","4,163,873",0,193646,agrees,0,4163873,agrees,Some sites unidentified,26-31
+184,5-43,بعلبك الهرمل,بعلبك,Ain Bourday1,Ain Bourday,Multiple,Multiple,3,"167,610","749,196",0,167610,agrees,0,749196,agrees,Private,30-12
+187,5-46,بعلبك الهرمل,بعلبك,2 عين بورضاي,Ain Bourday,Multiple,Multiple,2,"240,766","647,131",0,240766,agrees,0,647131,agrees,Unknown,28-03
+237,6-03,بعلبك الهرمل,بعلبك,1 النبي شيت,Al Nabi Sheet,Multiple,Multiple,6,"117,755","959,437",0,117755,agrees,0,959437,agrees,Partly public,22-26
+242,6-08,بعلبك الهرمل,بعلبك,Al Nabi Sheet2,Al Nabi Sheet,Multiple,Multiple,4,"34,678","467,649",0,34678,agrees,0,467649,agrees,Private,30-17
+254,6-20,بعلبك الهرمل,بعلبك,3 النبي شيت,Al Nabi Sheet,Average · unclear,Multiple,11,"81,668","1,310,133",0,81668,agrees,0,1310133,agrees,Partly public,22-38
+262,6-28,بعلبك الهرمل,بعلبك,4 النبي شيت,Al Nabi Sheet,Multiple,Multiple,7,"82,934","404,810",1,82934,partial sum agrees,0,404810,agrees,Partly public,22-46
+285,6-45,بعلبك الهرمل,بعلبك,Al Nabi Sheet6,Al Nabi Sheet,Multiple,Multiple,16,"75,522","898,727",0,75522,agrees,0,898727,agrees,Private,30-34
+295,7-05,بعلبك الهرمل,بعلبك,1 عرسال,Arsal,Gravel,Gravel,9,-,"381,256",9,,no subtotal,0,381256,agrees,Public,19-20
+319,7-14,بعلبك الهرمل,بعلبك,7 عرسال,Arsal,Decorative stone,Decorative stone,8,"608,624","413,480",7,608624,partial sum agrees,0,413480,agrees,Public,19-29
+334,7-16,بعلبك الهرمل,بعلبك,11 عرسال,Arsal,Decorative stone,Decorative stone,1,-,"336,652",1,,no subtotal,0,336652,agrees,Public,19-31
+344,7-24,بعلبك الهرمل,بعلبك,13 عرسال,Arsal,Decorative stone,Decorative stone,7,"561,713","665,652",6,561713,partial sum agrees,0,665652,agrees,Public,19-39
+362,7-29,بعلبك الهرمل,بعلبك,17 عرسال,Arsal,Multiple,Decorative stone / Gravel,4,-,"546,925",4,,no subtotal,0,546925,agrees,Public,19-44
+408,7-37,بعلبك الهرمل,بعلبك,30 عرسال,Arsal,Multiple,Decorative stone / Gravel,7,-,"4,157,228",7,,no subtotal,0,4157228,agrees,Public,20-03
+414,7-41,بعلبك الهرمل,بعلبك,Arsal32,Arsal,Decorative stone,Decorative stone,3,-,"398,386",3,,no subtotal,0,398386,agrees,Public / Private,20-07 30-38
+464,8-09,بعلبك الهرمل,بعلبك,43 عرسال,Arsal,Average · unclear,Decorative stone,17,"40,150","355,362",16,40150,partial sum agrees,0,355362,agrees,Public,20-25
+472,8-17,بعلبك الهرمل,بعلبك,44 عرسال,Arsal,Decorative stone,Decorative stone,7,"9,242","381,548",6,9242,partial sum agrees,0,381548,agrees,Public,20-33
+600,8-24,بعلبك الهرمل,بعلبك,Cheibeh2,Cheibeh,Sand pit,Sand pit,6,"537,773","1,082,971",1,537773,partial sum agrees,0,1082971,agrees,Private,30-45
+607,8-31,بعلبك الهرمل,بعلبك,3 الشيبة,Cheibeh,Multiple,Multiple / Sand pit,6,"2,139,835","692,345",0,2139835,agrees,0,692345,agrees,Partly public,23-04
+620,8-34,بعلبك الهرمل,بعلبك,Hadath Baalbeck3,Hadath Baalbeck,Gravel,Gravel,2,"321,736","1,353,075",1,321736,partial sum agrees,0,1353075,agrees,Private,30-48
+622,8-36,بعلبك الهرمل,بعلبك,4 حدث بعلبك,Hadath Baalbeck,Multiple,Multiple,1,"364,085","315,271",0,364085,agrees,0,315271,agrees,Unknown,28-05
+628,8-40,بعلبك الهرمل,بعلبك,Hour Ta'la2,Hour Ta'la,Multiple,Multiple / Rock quarry,3,"83,424","492,335",1,83424,partial sum agrees,0,492335,agrees,Private,31-02
+632,8-44,بعلبك الهرمل,بعلبك,1 نحلة,Nahleh,Multiple,Multiple,3,"203,241","329,112",0,203241,agrees,0,329112,agrees,Partly public,23-08
+644,8-49,بعلبك الهرمل,بعلبك,1 راس بعلبك الساحل,Ras Baalbeck Sahel,Gravel,Gravel,4,"443,958","444,509",2,443958,partial sum agrees,0,444509,agrees,Partly public,23-13
+658,9-01,بعلبك الهرمل,بعلبك,l راس بعلبك الساحل,Ras Baalbeck Sahel,Gravel,Gravel,1,"720,322","328,905",0,720322,agrees,0,328905,agrees,Public,20-35
+673,9-04,بعلبك الهرمل,بعلبك,12 راس بعلبك الساحل,Ras Baalbeck Sahel,Gravel,Gravel,2,"1,115,077","447,067",0,1115077,agrees,0,447067,agrees,Partly public,23-16
+705,9-09,بعلبك الهرمل,الهرمل,1 الشربين,Al Sharbeen,Gravel,Gravel,4,"16,279,293","1,137,427",1,16279293,partial sum agrees,0,1137427,agrees,Partly public,23-21
+707,9-11,بعلبك الهرمل,الهرمل,2 الشربين,Al Sharbeen,Gravel,Gravel,1,"30,159","528,773",0,30159,agrees,0,528773,agrees,Public,20-37
+710,9-14,بعلبك الهرمل,الهرمل,3 الشربين,Al Sharbeen,Multiple,Average · unclear,2,"196,125","1,179,821",0,196125,agrees,0,1179821,agrees,Partly public,23-24
+712,9-16,بعلبك الهرمل,الهرمل,4 الشربين,Al Sharbeen,Gravel,Gravel,1,"1,745,577","802,682",0,1745577,agrees,0,802682,agrees,Public,20-39
+714,9-18,بعلبك الهرمل,الهرمل,5 الشربين,Al Sharbeen,Gravel,Gravel,1,"788,186","965,805",0,788186,agrees,0,965805,agrees,Public,20-41
+718,9-22,بعلبك الهرمل,الهرمل,6الشربين,Al Sharbeen,Multiple,Multiple,3,"1,112,219","1,059,305",0,1112219,agrees,0,1059305,agrees,Partly public,23-28
+723,9-24,بعلبك الهرمل,الهرمل,8الشربين,Al Sharbeen,Gravel,Gravel,1,"741,352","3,314,927",0,741352,agrees,0,3314927,agrees,Public,20-43
+728,9-27,بعلبك الهرمل,الهرمل,10الشربين,Al Sharbeen,Multiple,Multiple,2,"41,824","526,288",1,41824,partial sum agrees,0,526288,agrees,Partly public,23-31
+731,9-30,بعلبك الهرمل,الهرمل,11الشربين,Al Sharbeen,Gravel,Gravel,2,"32,624","1,106,897",1,32624,partial sum agrees,0,1106897,agrees,Public,20-46
+733,9-32,بعلبك الهرمل,الهرمل,12الشربين,Al Sharbeen,Gravel,Gravel,1,-,"499,006",1,,no subtotal,0,499006,agrees,Public,20-48
+740,9-37,بعلبك الهرمل,الهرمل,14الشربين,Al Sharbeen,Multiple,Multiple,4,"18,124","1,685,016",1,18124,partial sum agrees,0,1685016,agrees,Partly public,23-36
+743,9-40,بعلبك الهرمل,الهرمل,15الشربين,Al Sharbeen,Gravel,Gravel,2,"3,199","1,228,244",1,3199,partial sum agrees,0,1228244,agrees,Partly public,23-39
+747,9-44,بعلبك الهرمل,الهرمل,16الشربين,Al Sharbeen,Multiple,Average · unclear,3,"24,264","349,650",1,24264,partial sum agrees,0,349650,agrees,Partly public,23-43
+751,9-48,بعلبك الهرمل,الهرمل,1زغرين,Zighreen,Gravel,Gravel,3,"1,515,088","342,493",2,1515088,partial sum agrees,0,342493,agrees,Public,21-02
+763,10-01,بعلبك الهرمل,الهرمل,6زغرين,Zighreen,Gravel,Gravel,2,"1,205,711","418,026",0,1205711,agrees,0,418026,agrees,Public,21-05
+772,10-04,جبل لبنان,عاليه,Ain Dara2,Ain Dara,Gravel,Gravel,2,"65,060","723,379",0,65060,agrees,0,723379,agrees,Private,31-05
+776,10-08,جبل لبنان,عاليه,Ain Dara3,Ain Dara,Gravel,Gravel,3,"98,549","2,015,167",0,98549,agrees,0,2015167,agrees,Private,31-09
+781,10-11,جبل لبنان,عاليه,5 عين دارة,Ain Dara,Gravel,Gravel,2,"68,513","1,297,582",0,68513,agrees,0,1297582,agrees,Unknown,28-08
+790,10-15,جبل لبنان,عاليه,Ain Dara8,Ain Dara,Gravel,Gravel,3,"57,292","1,115,973",0,57292,agrees,0,1115973,agrees,Private,31-13
+796,10-17,جبل لبنان,عاليه,Ain Dara11,Ain Dara,Gravel,Gravel,1,"195,411","333,912",0,195411,agrees,0,333912,agrees,Private,31-15
+802,10-21,جبل لبنان,عاليه,Ain Dara13,Ain Dara,Gravel,Gravel,3,"132,925","1,202,402",0,132925,agrees,0,1202402,agrees,Private,31-19
+806,10-25,جبل لبنان,عاليه,Ain Dara14,Ain Dara,Multiple,Gravel / Multiple,3,"69,853","320,979",0,69853,agrees,1,320979,partial sum agrees,Private,31-23
+810,10-27,جبل لبنان,عاليه,Ain Dara16,Ain Dara,Gravel,Gravel,1,"47,954","441,559",0,47954,agrees,0,441559,agrees,Private,31-25
+816,10-31,جبل لبنان,عاليه,Ain Dara18,Ain Dara,Gravel,Gravel,3,"102,941","3,291,327",0,102941,agrees,0,3291327,agrees,Private,31-29
+819,10-34,جبل لبنان,عاليه,Ain Dara19,Ain Dara,Gravel,Gravel,2,"57,700","665,602",0,57700,agrees,0,665602,agrees,Private,31-32
+825,10-40,جبل لبنان,عاليه,Ain Dara20,Ain Dara,Gravel,Gravel,5,"97,643","1,363,568",0,97643,agrees,0,1363568,agrees,Private,31-38
+845,11-10,جبل لبنان,عاليه,Ain Dara21,Ain Dara,Multiple,Gravel / Multiple / Sand pit,19,"1,137,000","3,134,562",4,1137000,partial sum agrees,13,3134562,partial sum agrees,Private,32-08
+851,11-14,جبل لبنان,عاليه,23 عين دارة,Ain Dara,Gravel,Gravel,3,"135,140","899,618",0,135140,agrees,0,899618,agrees,Some sites unidentified,26-35
+870,11-28,جبل لبنان,عاليه,Ain Dara25,Ain Dara,Gravel,Gravel,13,"388,960","4,356,161",0,388960,agrees,0,4356161,agrees,Private,32-22
+873,11-31,جبل لبنان,عاليه,Ain Dara26,Ain Dara,Gravel,Gravel,2,"51,121","1,049,212",0,51121,agrees,0,1049212,agrees,Private,32-25
+877,11-33,جبل لبنان,عاليه,Ain Dara28,Ain Dara,Gravel,Gravel,1,"48,185","383,913",0,48185,agrees,0,383913,agrees,Private,32-27
+895,11-38,جبل لبنان,عاليه,Baasir1,Baasir,Gravel,Gravel,4,"68,242","1,335,733",0,68242,agrees,0,1335733,agrees,Private,32-32
+903,11-46,جبل لبنان,الشوف,2بعاصير,Baasir,Gravel,Gravel,7,"95,796","543,689",0,95796,agrees,0,543689,agrees,Unknown,28-16
+909,12-02,جبل لبنان,الشوف,Baasir Ka'kur1,Baasir Ka'kur,Multiple,Multiple,5,"83,970","696,636",0,83970,agrees,0,696636,agrees,Private,32-38
+915,12-08,جبل لبنان,الشوف,1 ضهر المغارة,Dahr el Mghara,Average · unclear,Multiple,5,"100,120","2,090,001",0,100120,agrees,0,2090001,agrees,Unknown,28-22
+917,12-10,جبل لبنان,الشوف,Sibline1,Sibline,Multiple,Limestone,1,-,"812,573",1,,no subtotal,0,812573,agrees,Private,32-40
+920,12-13,جبل لبنان,الشوف,Sibline2,Sibline,Multiple,Limestone,2,"1,084,744","407,123",0,1084744,agrees,0,407123,agrees,Private,32-43
+922,12-15,جبل لبنان,الشوف,Sibline3,Sibline,Multiple,Limestone,1,"1,155,832","359,045",0,1155832,agrees,0,359045,agrees,Private,32-45
+924,12-17,جبل لبنان,الشوف,Sibline4,Sibline,Multiple,Limestone,1,-,"568,897",1,,no subtotal,0,568897,agrees,Private,32-47
+957,12-19,جبل لبنان,جبيل,Halat1,Halat,Gravel,Gravel,1,-,"2,690,938",1,,no subtotal,0,2690938,agrees,Private,32-49
+1088,12-47,جبل لبنان,كسروان,Mayrouba3,Mayrouba,Sand pit,Sand pit,27,"220,234","1,030,220",0,220234,agrees,4,1030220,partial sum agrees,Private,33-27
+1187,13-04,جبل لبنان,كسروان,Mayrouba17,Mayrouba,Multiple,Multiple / Sand pit,6,"34,508","697,157",0,34508,agrees,0,697157,agrees,Private,33-34
+1220,13-06,جبل لبنان,كسروان,Wata el Jaouz2,Wata el Jaouz,Gravel,Gravel,1,"80,500","981,552",0,80500,agrees,0,981552,agrees,Private,33-36
+1222,13-08,جبل لبنان,كسروان,Wata el Jaouz3,Wata el Jaouz,Gravel,Gravel,1,"67,000","666,534",0,67000,agrees,0,666534,agrees,Private,33-38
+1233,13-13,جبل لبنان,كسروان,Bka'atouta2,Bka'atouta,Multiple,Multiple,4,"74,920","1,328,155",0,74920,agrees,0,1328155,agrees,Private,33-43
+1235,13-15,جبل لبنان,كسروان,Bka'atouta3,Bka'atouta,Multiple,Multiple,1,"69,103","689,658",0,69103,agrees,0,689658,agrees,Private,33-45
+1240,13-17,جبل لبنان,كسروان,Kfar Zebian2,Kfar Zebian,Sand pit,Sand pit,1,"12,527","312,250",0,12527,agrees,0,312250,agrees,Private,33-47
+1266,13-28,جبل لبنان,المتن,Abou Mizan1,Abou Mizan,Gravel,Gravel,10,"53,435","2,509,257",0,53435,agrees,0,2509257,agrees,Private,34-08
+1276,13-38,جبل لبنان,المتن,Abou Mizan2,Abou Mizan,Gravel,Gravel,9,"43,646","1,285,276",0,43646,agrees,0,1285276,agrees,Private,34-18
+1285,13-47,جبل لبنان,المتن,Abou Mizan3,Abou Mizan,Gravel,Gravel,8,"39,731","1,491,385",0,39731,agrees,0,1491385,agrees,Private,34-27
+1304,14-16,جبل لبنان,المتن,1بياقوت,Biakout,Multiple,Multiple,18,"136,899","1,783,972",0,136899,agrees,0,1783972,agrees,Some sites unidentified,27-05
+1316,14-28,جبل لبنان,المتن,Deir Chamra1,Deir Chamra,Multiple,Multiple,11,"45,964","1,338,898",0,45964,agrees,0,1338898,agrees,Private,34-39
+1318,14-30,جبل لبنان,المتن,Majdal Tarchich1,Majdal Tarchich,Gravel,Gravel,1,"74,616","690,416",0,74616,agrees,0,690416,agrees,Private,34-41
+1320,14-32,جبل لبنان,المتن,Majdal Tarchich2,Majdal Tarchich,Gravel,Gravel,1,"4,430","756,010",0,4430,agrees,0,756010,agrees,Private,34-43
+1323,14-35,جبل لبنان,المتن,1 المتين,Mtein,Multiple,Multiple,2,"21,533","333,897",0,21533,agrees,0,333897,agrees,Some sites unidentified,27-08
+1423,14-37,النبطية,بنت جبيل,Ain Ebel3,Ain Ebel,Gravel,Gravel,1,-,"758,461",1,,no subtotal,0,758461,agrees,Private,34-45
+1436,14-46,النبطية,بنت جبيل,Haris1,Haris,Multiple,Multiple,8,"75,710","338,889",0,75710,agrees,0,338889,agrees,Private,35-04
+1439,14-49,النبطية,حاصبيا,Berguess Khamees1,Berguess Khamees,Gravel,Gravel,2,"424,378","2,240,598",0,424378,agrees,0,2240598,agrees,Private,35-07
+1441,15-01,النبطية,حاصبيا,Berguess1,Berguess,Gravel,Gravel,1,"187,750","714,417",0,187750,agrees,0,714417,agrees,Private,35-09
+1443,15-03,النبطية,حاصبيا,Berguess2,Berguess,Gravel,Gravel,1,"70,094","1,976,653",0,70094,agrees,0,1976653,agrees,Private,35-11
+1450,15-06,النبطية,النبطية,Basfour1,Basfour,Gravel,Gravel,2,"571,812","6,811,358",0,571812,agrees,0,6811358,agrees,Private,35-14
+1452,15-08,النبطية,النبطية,Ka'ka'iet el Jisr1,Ka'ka'iet el Jisr,Gravel,Gravel,1,"107,152","124,210",0,107152,agrees,0,124210,agrees,Private,35-16
+1454,15-10,النبطية,النبطية,Kfar Roumman1,Kfar Roumman,Gravel,Gravel,1,"37,507","488,313",0,37507,agrees,0,488313,agrees,Private,35-18
+1456,15-12,النبطية,النبطية,Kfour1,Kfour,Gravel,Gravel,1,"8,895","332,681",0,8895,agrees,0,332681,agrees,Private,35-20
+1458,15-14,النبطية,النبطية,Kfour2,Kfour,Gravel,Gravel,1,"5,902","199,458",0,5902,agrees,0,199458,agrees,Private,35-22
+1460,15-16,النبطية,النبطية,Kfour3,Kfour,Gravel,Gravel,1,"84,300","334,760",0,84300,agrees,0,334760,agrees,Private,35-24
+1471,15-22,النبطية,مرجعيون,Blat1,Blat,Gravel,Gravel,5,"61,237","741,636",0,61237,agrees,0,741636,agrees,Private,35-30
+1496,15-31,النبطية,مرجعيون,1مركبا,Markaba,Multiple,Multiple,8,"75,652","686,317",0,75652,agrees,0,686317,agrees,Unknown,28-31
+1498,15-33,عكار,عكار,Andkit1,Andkit,Multiple,Multiple,1,"27,406","337,572",0,27406,agrees,0,337572,agrees,Private,35-32
+1515,15-50,عكار,عكار,1بزبينا,Bizbina,Multiple,Multiple,16,"4,041","452,630",0,47380,conflict,0,452630,agrees,Partly public,24-10
+1539,16-11,عكار,عكار,Takrit5,Takrit,Multiple,Multiple,10,"46,301","646,501",0,46301,agrees,0,646501,agrees,Private,35-43
+1561,16-24,عكار,عكار,Takrit8,Takrit,Multiple,Multiple,12,"26,953","508,581",2,26953,partial sum agrees,0,508581,agrees,Private,36-06
+1583,16-33,عكار,عكار,Jebrael1,Jebrael,Multiple,Multiple,8,"69,082","1,295,093",0,69082,agrees,0,1295093,agrees,Private,36-15
+1646,17-18,الشمال,البترون,Bdeyhoun1 Cimenterie Nationale,Bdeyhoun Cimenterie Nationale,Multiple,Limestone,34,"961,053","13,635,819",0,961053,agrees,0,13635819,agrees,Private,36-50
+1649,17-21,الشمال,البترون,Chekka1 Holcim + CN,Chekka Holcim + CN,Multiple,Limestone,2,"882,971","11,710,846",0,947048,conflict,0,11710846,agrees,Private,37-03
+1655,17-27,الشمال,البترون,Chekka2 Holcim,Chekka Holcim,Multiple,Limestone,5,"448,983","2,451,126",0,448983,agrees,0,2451126,agrees,Private,37-09
+1779,17-29,الشمال,الضنية,Al Hawakeer1,Al Hawakeer,Gravel,Gravel,1,"38,385","1,595,766",0,38385,agrees,0,1595766,agrees,Private,37-11
+1788,17-36,الشمال,الضنية,Jayroun2,Jayroun,Multiple,Multiple,6,-,"546,812",6,,no subtotal,5,546812,partial sum agrees,Private,37-18
+1810,17-38,الشمال,الكورة,Majdal1,Majdal,Gravel,Gravel,1,"979,480","501,079",0,979480,agrees,0,501079,agrees,Private,37-20
+1812,17-40,الشمال,زغرتا,Mizyara1,Mizyara,Gravel,Gravel,1,"51,528","583,465",0,51528,agrees,0,583465,agrees,Private,37-22
+1819,17-42,الشمال,زغرتا,Mizyara3,Mizyara,Gravel,Gravel,1,"50,645","839,511",0,50645,agrees,0,839511,agrees,Private,37-24
+1823,17-46,الجنوب,جزين,1العيشية,Aichieh,Multiple,Multiple,3,"16,083","303,555",0,16083,agrees,0,303555,agrees,Private,37-28
+1834,18-01,الجنوب,جزين,4العيشية,Aichieh,Multiple,Multiple,4,"37,448","315,970",0,37448,agrees,0,315970,agrees,Private,37-33
+1840,18-07,الجنوب,جزين,5العيشية,Aichieh,Sand pit,Sand pit,5,"259,484","639,356",4,259484,partial sum agrees,0,639356,agrees,Private,37-39
+1848,18-09,الجنوب,جزين,1الصريرة,Al Sarirah,Sand pit,Sand pit,1,"49,236","887,537",0,49236,agrees,0,887537,agrees,Private,37-41
+1855,18-14,الجنوب,جزين,3الصريرة,Al Sarirah,Multiple,Multiple,4,"50,837","357,990",3,50837,partial sum agrees,3,357990,partial sum agrees,Private,37-46
+1857,18-16,الجنوب,جزين,1داريا,Daraya,Sand pit,Sand pit,1,-,"615,107",1,,no subtotal,0,615107,agrees,Private,37-48
+1888,18-18,الجنوب,جزين,1خلة خازم,Khallet Khazem,Sand pit,Sand pit,1,-,"452,555",1,,no subtotal,0,452555,agrees,Private,37-50
+1892,18-20,الجنوب,جزين,1قروح,Krouh,Sand pit,Sand pit,1,"790,575","672,024",0,790575,agrees,0,672024,agrees,Private,38-02
+1894,18-22,الجنوب,جزين,2قروح,Krouh,Sand pit,Sand pit,1,"361,490","646,193",0,361490,agrees,0,646193,agrees,Private,38-04
+1910,18-27,الجنوب,صور,1بفليه,Beflieh,Multiple,Multiple,4,"70,562","442,367",0,70562,agrees,0,442367,agrees,Private,38-09
+1916,18-31,الجنوب,صور,1 القليلة,Klayleh,Multiple,Multiple,3,"824,616","493,432",1,824616,partial sum agrees,0,493432,agrees,Public,21-09
+1920,18-33,الجنوب,صور,1النفاخية,Nafakhieh,Gravel,Gravel,1,"91,364","1,772,938",0,91364,agrees,0,1772938,agrees,Private,38-11
+1924,18-37,الجنوب,صور,1قانا,Qana,Multiple,Multiple,3,"79,898","868,867",0,79898,agrees,0,868867,agrees,Private,38-15
+1928,18-39,الجنوب,صور,1رشكناناي,Rashkananieh,Gravel,Gravel,1,"485,000","1,958,893",0,485000,agrees,0,1958893,agrees,Private,38-17

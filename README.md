@@ -1,5 +1,7 @@
 # Lithos · Mineral Globe
 
+[**Which lot fits this quarry?**](https://syntaxswine.github.io/mineral-globe/#registers/qadisha/groups/1450) · Follow two Lebanese parcels into the survey, [compare a 61-fold area discrepancy](https://syntaxswine.github.io/mineral-globe/#registers/qadisha/matches/DRQ-5) or [recalculate the Qadisha Cave water averages](https://syntaxswine.github.io/mineral-globe/#registers/qadisha/means/unstarred). [Sources, limits and replay](Vugg-Qadisha.md).
+
 [**Why are two pits labelled 7?**](https://syntaxswine.github.io/mineral-globe/#registers/ish/openings/KP03) · Read the field plan, [follow one adit 195 m inside](https://syntaxswine.github.io/mineral-globe/#registers/ish/sections/53-02), [test a 112 km discrepancy](https://syntaxswine.github.io/mineral-globe/#registers/ish/positions/248) or [inspect the gas in an emerald](https://syntaxswine.github.io/mineral-globe/#registers/ish/observations/F1). [Sources and calculations](Vugg-Ish.md).
 
 [**Which longitude belongs to the emerald mine?**](https://syntaxswine.github.io/mineral-globe/#registers/aynak/positions/R137) · Compare two Buzmal readings 30 km apart, browse [Afghanistan’s 233 facility lines](https://syntaxswine.github.io/mineral-globe/#registers/aynak/provinces/AFG-006) and follow [one drill core](https://syntaxswine.github.io/mineral-globe/#registers/aynak/cores/104-5) from a quartz fracture to a separate sulphide analysis. [Sources and calculations](Vugg-Aynak.md).

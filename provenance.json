@@ -21,8 +21,8 @@
       "sha256": "064d02266b6d415606a26413c9c63806dceca4b79ad9ea2d1c361a75c60b116b"
     }
   ],
-  "offline_sha256": "d2a4ab8f5a8419ec6fcf0e3f7890c89ea96458dea99ee5cfcb9a57da3db5e101",
-  "offline_bytes": 158436775,
+  "offline_sha256": "2b1970ca86beb7f88df2eb3e297c22dec4da8886b74f5de74842947e68f5581e",
+  "offline_bytes": 158614908,
   "download_page_sha256": "396389c02dc07b18a1de6232b6c280a5c07967e08f8ad6e7930ff0dfee1da726",
   "mine_encoding": "point-columns-1",
   "logical_mines_sha256": "caa01050c0ede97a72c31530a4b69d3790c08b82e28f5339f228b2a1403272c2",
@@ -2071,7 +2071,7 @@
       "staged": 245
     }
   },
-  "archive_sha256": "986bda8cd59e451f88b56c851ae0a0ef2239129c7f1c269461b2dcbb89447355",
+  "archive_sha256": "fd4321ea703f91e72b638c88bf46bbca5680cf076cdc4652869414f09d8200bd",
   "payload_sha256": {
     "mines.gz": "962a3e8a743e5655e3a67a5b73174e5d7133d4466b438b1e0724d1df0ada3e47",
     "network.gz": "39c6d88ba6fa856bc14112267292638eba2f4384bb1fc505f109eb8d593ce804",
@@ -2400,5 +2400,25 @@
     "Vugg-Ish-sums.csv": "a3fe5e7fa5415bd77a8f6588959d0520ed5fde1985efde16c0388c04722b7285",
     "Vugg-Ish-units.csv": "53161c798675a34d2e6cc44290033244e83d234be9c4262683c63d8fee81348b",
     "Vugg-Ish.json": "67345c4061efa72f69a2ebaaa1747d8c106b27913c408300dc4da064bb47de03"
+  },
+  "qadisha_audits": {
+    "Vugg-Qadisha-breaks.csv": "58cd1a3be85986319b17fc4d7f12b3b7e463c91bcb25ca28e30eb2d73062cd02",
+    "Vugg-Qadisha-calcite.csv": "cff19984a31c4b9c2bb3afd2a1a6e0967f700d78bb443aa0e04ad6affa198763",
+    "Vugg-Qadisha-cave.csv": "147a07c651042dc53e69ce2ec7258227aca1673cfd465a7441e0336c30cc1fe0",
+    "Vugg-Qadisha-dates.csv": "82c1c0de4d476dfeaf9f025abeeecef83ef3e6bbefca368cca50f3f35ab37f8b",
+    "Vugg-Qadisha-facilities.csv": "d70d8a22f43a3fdf7023be47070fc87377bb2f75a32c490287fa04ab9510a884",
+    "Vugg-Qadisha-fluids.csv": "1ed1d708b8cd1cbf717964ee42409bc85966ad8574a144fcd46dcdc955c6146e",
+    "Vugg-Qadisha-groups.csv": "32aeedc1a1c01bde8b182ba4bf1a4b8c4b1f56c85b314ee6622da235ec5ce17a",
+    "Vugg-Qadisha-lines.csv": "7fb4e6ef28e8be144fc0947a8cd7aa779dcff3969702ba71218f59a57c2e6b55",
+    "Vugg-Qadisha-matches.csv": "246a15dcf0778bcbf8f1bb61972dfdfedc8a147d47d094c6a6503b80d55add2d",
+    "Vugg-Qadisha-means.csv": "3213c19124d36b1ef5717a01e743b9ba420b00860c5a7ffeebcbbc73a4dba9e6",
+    "Vugg-Qadisha-names.csv": "81fbbafeee8adb3e01658c6aac8b28a137a0c5ac94b01f5ce2ba94949e85eecc",
+    "Vugg-Qadisha-pages.csv": "7b0cfbfd9ee61a9d1f19fbc18db158388c7ec2fb4d93a2ccfded775c69fca3ae",
+    "Vugg-Qadisha-parcels.csv": "ed371ff021199b8662ca3a40d28514cae6f309acc5e660af0b776f6fa3b84029",
+    "Vugg-Qadisha-places.csv": "5aedeff1b0a9ec388a2de615ec73b742abd6f9366cfa3359f89386e63e5de7d0",
+    "Vugg-Qadisha-shares.csv": "7f97b01f485a6c844fb6eefd4a9ab65895e54e6901255744c6596bf0c5d4d812",
+    "Vugg-Qadisha-sources.csv": "9f4ce13884ec890a260cf6d1c592135f6ae6a661d4a7f70be83fb6f5e23be335",
+    "Vugg-Qadisha-zones.csv": "72aa9e502002de76ca7bc58555b4b8b44c49d94b6aff45685b9996e483f4e3ca",
+    "Vugg-Qadisha.json": "7c1c7c8acd9f982df18fe0c94704ae0b147cd51bbf78e496aa77b99f90feaac2"
   }
 }

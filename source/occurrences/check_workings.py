@@ -101,6 +101,8 @@ def verify_public(original=False):
     aynak.verify(data,rows,manifest,original)
     import ish
     ish.verify(data,rows,manifest,original)
+    import qadisha
+    qadisha.verify(data,rows,manifest,original)
     import tagu
     tagu.verify(data,rows,manifest,original)
     import mekong
