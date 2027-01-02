@@ -1059,6 +1059,13 @@ __pycache__/
 !/source/occurrences/marble.js
 !/source/occurrences/check_marble.cjs
 
+!/Vugg-Lake*.csv
+!/Vugg-Lake.md
+!/Vugg-Lake.json
+!/source/occurrences/lake.py
+!/source/occurrences/lake_study.py
+!/source/occurrences/lake.js
+!/source/occurrences/check_lake.cjs
 !/Vugg-Temir*.csv
 !/Vugg-Temir.md
 !/Vugg-Temir.json

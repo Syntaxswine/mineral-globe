@@ -1,5 +1,9 @@
 # Vugg mineral and fluid evidence
 
+### [Tanzania · from map to microscope](Vugg-Lake.md)
+
+The [Geita comparison](https://syntaxswine.github.io/mineral-globe/#registers/lake/areas/TZM-052) separates 121 visible IPIS symbol groups and 12 company pit references from the inventory. Two further symbols remain off the globe. Follow the survey recount, two possible grids, 26 annual totals, nine texture observations and the contradictory salinity limits for two generations of quartz inclusions. The 252 solid assay cells and 66 temperature bins cannot supply an individual dissolved composition.
+
 ### [Kazakhstan · two anniversaries and one combined mine](Vugg-Temir.md)
 
 The e-Qazyna extraction register has its own layer. Of 247 objects, 169 have screened boundaries and 78 remain in the directory only. Each marker lies inside an area. A contract, project point and shaft can refer to different things. Keep the 345 existing inventory rows for Kazakhstan and the eight positions of COM00619.00 intact. [The comparisons](Vugg-Temir-karaganda.csv) and [map controls](Vugg-Temir-control.csv) record the spatial limits.

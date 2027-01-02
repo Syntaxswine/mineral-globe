@@ -1,5 +1,7 @@
 # Tanzania · which point represents the working?
 
+[Continue to the survey map and the Geita pit plans](Vugg-Lake.md). The [new comparison](https://syntaxswine.github.io/mineral-globe/#registers/lake/pits/TZM-201) tests both possible grids against the assessment points below. It preserves the earlier diamond symbols and follows a probable sample link through the Geita thesis.
+
 [Assessments](https://syntaxswine.github.io/mineral-globe/#tanzania/sites) · [Diamond survey](https://syntaxswine.github.io/mineral-globe/#tanzania/diamonds) · [Geita Hill](https://syntaxswine.github.io/mineral-globe/#tanzania/geita) · [Yearbook](https://syntaxswine.github.io/mineral-globe/#tanzania/links) · [Source receipts](Vugg-Tanzania-sources.csv)
 
 ## What can be mapped?

@@ -1,0 +1,13 @@
+﻿group,name,sites,rainy,rainy_average,dry,dry_average
+Region,Geita,166,34925,210,37137,224
+Region,Shinyanga,60,23700,395,25122,419
+Region,Mara,106,11293,107,21277,201
+Region,Kigoma,115,651,6,1366,12
+Mineral,Gold,337,69384,206,82999,247
+Mineral,Diamonds,5,604,121,704,141
+Mineral,Limestone,84,460,6,878,10
+Mineral,Salt,11,82,7,174,16
+Mineral,Other,10,39,4,147,15
+Activity,Mining,150,25272,168,26954,180
+Activity,Processing,131,18868,144,20508,157
+Activity,Combined,166,26429,159,37440,226

@@ -87,6 +87,8 @@ def verify_public(original=False):
     lode.verify(data,rows,manifest,original)
     import facet
     facet.verify(data,rows,manifest,original)
+    import lake
+    lake.verify(data,rows,manifest,original)
     import temir
     temir.verify(data,rows,manifest,original)
     import cairn

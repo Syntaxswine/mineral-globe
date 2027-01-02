@@ -1,0 +1,9 @@
+﻿key,page,locator,sample,evidence,limit
+G01,90,Table 4.1,302-11A · GHDD-0302,Depth 159.0 in diorite. The explicitly numbered row above 302-13A names the hole.,The post-gold carbonate label on 302-11A cannot be carried down with the hole number.
+G02,90,Table 4.1,302-13A · ditto,"Depth 168.3 in diorite, 9.3 below the previous listed depth. Silica, potassic alteration and carbonate.","The depth header gives no unit. The difference is along the hole, not a vertical thickness."
+G03,97,Fig. 4.8,302-13A-168.3,Mineralised fractures in porphyritic diorite. Qualitative laser map.,Use the caption here. The introductory list on PDF 92 gives earlier figure numbers.
+G04,103,Table 4.2,302-13A-168.3,Diorite pyrite average. The repeated depth supports the reading of Table 4.1.,A solid assay. Individual spots and raw signals cannot be recovered from the mean.
+G05,125,Sample selection,GHDD0302-13A,Gold-bearing altered diorite selected for detailed inclusion work in quartz.,"Hole number, suffix and rock agree. Common parent sample probable. Exact slice and pit remain unverified."
+G06,127,Sample description,GHDD0302-13A,The author excludes a late carbonate overprint in this section.,Some carbonate in a fracture on PDF 97 does not establish a later overprint.
+G07,90,Table 4.1,226-02,Printed depth 293.0. Table 4.2 on PDF 103 instead labels diorite pyrite 226-02-256.3.,Unresolved. No correction or depth join.
+G08,90,Table 4.1,GQ-01 and GQ-01a,"A vein sample marked Geita West, followed by ditto marks. PDF 125 names GQ-01a as a feeder vein sample.",Separate from the drilled sample. A pit label cannot be transferred to 302-13A.

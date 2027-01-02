@@ -1,0 +1,13 @@
+﻿key,name,material,px,py,rgb,easting,northing,lon,lat,district,alt_lon,alt_lat,shift_m,page,confirm_x,confirm_y,plan_difference_m,history
+TZM-201,Nyamulilima,Gold,226,1004,213 195 159,393264,9681584,32.0403,-2.88314,Geita,32.03963,-2.88038,314,38,,,,Open pit from April 2021. The 2025 summary lists this as the operating open pit.
+TZM-202,Star and Comet · west,Gold,288,1018,214 195 162,394288,9681352,32.04952,-2.88524,Geita,32.04884,-2.88248,314,38,,,,Group mined by open pit in 2007–14. Underground from 2016. Two patches share the group history.
+TZM-203,Star and Comet · east,Gold,313,1038,214 194 159,394701,9681022,32.05323,-2.88823,Geita,32.05255,-2.88547,314,38,,,,Separate patch in the same group. No separate production history or numbered cut assigned.
+TZM-204,Ridge 8,Gold,346,1089,215 189 152,395246,9680179,32.05813,-2.89586,Geita,32.05745,-2.8931,314,38,,,,The history includes Ridge 8 in the pre-1966 underground group. This surface mark cannot locate those workings.
+TZM-205,Chipaka vicinity,Gold,966,638,219 194 164,405487,9687630,32.15032,-2.82853,Geita,32.14964,-2.82577,314,48,,,,Small pit fill west of the deposit symbol. The resource reference gives no separate production record here.
+TZM-206,Nyankanga,Gold,1126,968,216 194 157,408130,9682178,32.17406,-2.87787,Geita,32.17339,-2.87511,314,48,,,,Open pit from 1999 to September 2020. Underground from 2017. Both methods overlapped.
+TZM-207,Lone Cone vicinity,Gold,1210,947,217 192 161,409518,9682525,32.18655,-2.87474,Geita,32.18587,-2.87198,314,48,,,,The central district plan places Lone Cone between Nyankanga and Geita Hill West. One of three pits in the 2001–18 group.
+TZM-208,Geita Hill West,Gold,1289,913,219 201 165,410823,9683087,32.1983,-2.86966,Geita,32.19762,-2.86691,314,48,,,,One of three pits in the 2001–18 group. Underground access through West from 2020.
+TZM-209,Geita Hill East,Gold,1345,865,206 201 145,411748,9683880,32.20662,-2.8625,Geita,32.20595,-2.85974,314,48,,,,One of three pits in the 2001–18 group. The history provides no individual start or end year.
+TZM-210,Matandani,Gold,1726,580,216 194 157,418042,9688588,32.26328,-2.81994,Geita,32.2626,-2.81718,314,58,268,328,54,Oxide ore mined in 2002–07 with Kukuluma. District account describes the refractory ore encountered.
+TZM-211,Kukuluma,Gold,1774,602,216 194 157,418835,9688225,32.27041,-2.82323,Geita,32.26973,-2.82047,314,58,359,365,98,Oxide ore mined in 2002–07 with Matandani. No individual allocation of gold.
+TZM-212,Area 3 West vicinity,Gold,1850,606,216 197 155,420090,9688159,32.2817,-2.82384,Geita,32.28102,-2.82108,314,58,518,377,21,Unlabelled on the main plan. Figure 6.19 places Area 3 West east of Kukuluma. District history only.

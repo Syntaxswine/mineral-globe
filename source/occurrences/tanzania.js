@@ -7,7 +7,7 @@ const tanzaniaView=(()=>{
  const csv=(k,t)=>link(repo+'-'+k+'.csv',t)
  const btn=(k,t)=>'<button class="inlineButton" data-tanzania-view="'+esc(k)+'">'+esc(t||titles[k])+' ↗</button>'
  const jump=k=>'<button class="inlineButton" data-arctic-mine="'+esc(k)+'">'+esc(k)+' on Earth ↗</button>'
- const start=btn('sites','Tanzania · field surveys and Geita Hill')
+ const start=btn('sites','Tanzania · field surveys and Geita Hill')+'<a href="#lake">Tanzania · Pit plans & survey map ↗</a>'
  const table=(head,rows)=>'<div class="waterScroll" tabindex="0"><table><thead><tr>'+head.map(t=>'<th>'+esc(t)+'</th>').join('')+
   '</tr></thead><tbody>'+rows.map(r=>'<tr>'+r.map(v=>'<td>'+esc(String(v))+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>'
  function entry(r){
@@ -48,15 +48,16 @@ const tanzaniaView=(()=>{
   return '<p>Four Yearbook IDs resolve to three existing USGS references. The two Bulyanhulu IDs retain separate product rows. The older Minjingu assessment records care and maintenance. Status belongs to each edition.</p>'+
    s.links.map(r=>'<p><b>'+esc(r.entry+' · '+r.product)+'</b><br>'+esc(r.name+' · '+r.place)+'<br>'+link(r.source,'Source line '+r.line)+' · '+link(r.earlier_source,'2018 inventory')+' · '+jump(r.site)+'</p>').join('')+csv('links','Six evidence paths')
  }
- function card(id){
+ function earlierCard(id){
   if(id.startsWith('TSP-'))return btn('sites/'+id.slice(4),'Check survey position')
   if(id.startsWith('TDF-')||id==='AFR-TZA029')return btn('diamonds')
   if(id==='AFR-TZA007'||id==='COM00446.00')return btn('geita')
   return s.links.some(v=>v.site===id)?btn('links'):''
  }
+ function card(id){return earlierCard(id)+lakeLayer.back(id)}
  function open(k,f){
   display('Tanzania · '+titles[k],'<div class="mineDirectory atlasAudit" data-tanzania="'+k+'" style="overflow-wrap:anywhere"><nav>'+
-   Object.keys(titles).filter(v=>v!==k).map(v=>btn(v)).join(' ')+'</nav>'+({sites,diamonds,geita,links})[k](f)+
+   Object.keys(titles).filter(v=>v!==k).map(v=>btn(v)).join(' ')+'</nav><p><a href="#lake">Survey map & pit plans</a> · <a href="#registers/lake/fields">Test the salt ratios</a></p>'+({sites,diamonds,geita,links})[k](f)+
    '<p>'+csv('sources','Source fingerprints')+' · '+link(repo+'.md','Methods and limits')+'</p></div>')
   if(k==='sites')filter()
  }
