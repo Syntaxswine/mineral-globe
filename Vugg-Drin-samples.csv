@@ -1,0 +1,42 @@
+﻿key,site,page,print_page,stage,orientation,d13Cc,d18Oc,d18Ow,d2Hw,caution
+BO1,DRF-BO,15,2434,Prefolding 1,240/90,2.23,0.10,,,
+BO2,DRF-BO,15,2434,Prefolding 1,248/77,1.07,-0.71,,,
+BO4,DRF-BO,15,2434,Prefolding 1,184/75,-2.79,-0.77,-2.0,-36.8,
+BO5,DRF-BO,15,2434,Prefolding 1,195/72,1.25,-1.52,-0.4,-26.0,
+BO6.2a,DRF-BO,15,2434,Prefolding 2,281/79,0.22,-0.79,,,
+BO6.2b,DRF-BO,15,2434,Prefolding 1,190/78,1.50,-2.15,,,
+BO6.3,DRF-BO,15,2434,Prefolding 1,184/75,0.77,-1.28,-3.3,-35.9,
+BO7,DRF-BO,15,2434,Prefolding 1,183/80,0.42,-0.64,-2.6,-35.1,
+JG1a,DRF-JG,15,2434,Prefolding 1,191/56,1.58,-2.56,-0.8,-28.3,
+JG1b,DRF-JG,15,2434,Prefolding 2,291/51,1.84,-3.73,1.1,-23.8,
+JG2,DRF-JG,15,2434,?,310/70,1.80,-4.00,-1.0,-19.6,Question mark in the fracture column.
+MU1,DRF-MU,15,2434,Prefolding 1,224/72,2.90,-1.61,-0.7,-29.6,
+MU2,DRF-MU,15,2434,Prefolding 1,224/72,2.85,-1.49,,,
+MU3,DRF-MU,15,2434,Prefolding 1,214/71,2.90,-1.69,,,
+MU4,DRF-MU,15,2434,Prefolding 2,323/78,,,-0.4,-24.4,Partial recrystallisation noted. No calcite numbers printed.
+MU5,DRF-MU,15,2434,Prefolding 2,330/76,2.80,0.96,-5.4,-40.3,
+MU6,DRF-MU,15,2434,Prefolding 1,221/66,3.04,-3.23,,,
+FR1,DRF-FR,15,2434,Prefolding 2,273/69,1.47,-5.14,-3.7,-41.9,
+FR2,DRF-FR,15,2434,Synfolding,308/85,-0.71,-6.52,-7.8,-47.9,Partial recrystallisation noted.
+FR3.1,DRF-FR,15,2434,Synfolding,327/81,0.49,-5.29,-6.9,-56.0,Same orientation as FR3.2. Independence unresolved.
+FR3.2,DRF-FR,15,2434,Synfolding,327/81,0.46,-5.19,-6.4,-46.3,Same orientation as FR3.1. Independence unresolved.
+FR4,DRF-FR,15,2434,Prefolding 2,264/67,1.52,-4.84,-3.2,-34.1,
+TE1,DRF-TE,15,2434,Synfolding,144/88,1.25,-2.83,-4.2,-20.7,Recrystallisation suspected. The authors single this out as altered.
+TE2,DRF-TE,16,2435,Synfolding,079/11,1.92,-3.31,,,
+TE3,DRF-TE,16,2435,Prefolding 1,168/80,1.80,-3.42,0.3,-25.8,
+TE4,DRF-TE,16,2435,Synfolding,306/79,1.53,-1.11,,,
+TE5,DRF-TE,16,2435,Prefolding 1,178/78,1.87,-2.49,-0.1,-27.9,
+TE6,DRF-TE,16,2435,?,263/40,1.92,-4.32,-0.1,-16.8,Dark fill in chert. Timing unclear.
+TE7,DRF-TE,16,2435,?,263/40,1.78,-4.59,-1.2,-28.8,Dark fill in chert. Timing unclear. Decimal comma on carbonate oxygen.
+VA1,DRF-VA,16,2435,Synfolding,149/78,1.14,-2.20,-5.7,-41.9,
+VA2,DRF-VA,16,2435,Prefolding 1,349/80,1.78,-1.20,,,
+VA3,DRF-VA,16,2435,Synfolding,146/84,2.32,-0.33,-5.7,-37.7,
+VA8,DRF-VA,16,2435,Prefolding 2,280/80,1.64,-2.99,-1.5,-14.7,
+VA9,DRF-VA,16,2435,Prefolding 1,171/80,1.67,-2.10,0.7,-22.4,
+MA1,DRF-MA,16,2435,Prefolding 1,211/73,-2.99,-2.05,-2.3,-36.4,
+MA2,DRF-MA,16,2435,Prefolding 1,218/61,1.48,-2.29,-5.5,-40.2,
+Host1,DRF-BO,16,2435,Host,,1.63,-1.47,,,
+Host2,DRF-MU,16,2435,Host,,2.71,-1.83,,,
+Host3,DRF-FR,16,2435,Host,,1.54,-1.71,,,
+Host4,DRF-TE,16,2435,Host,,1.71,-1.87,,,
+Host5,DRF-VA,16,2435,Host,,1.09,-2.25,,,

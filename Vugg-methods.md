@@ -1,5 +1,9 @@
 # Vugg mineral and fluid evidence
 
+### [Albania and Lebanon · from boundary to sample](Vugg-Drin.md)
+
+Compare 63 Albanian historical areas, 573 extraction permits, 861 resource points, ten field stations and seven Lebanese quarry labels separately from the inventory. A further 59 references remain off Earth. Inspect [two conflicting positions for Paç](https://syntaxswine.github.io/mineral-globe/#registers/drin/deposits/DRD-494) and 520 register entries. The lab view separates 26 paired isotope measurements of bulk inclusion water from 108 solid pyrite analyses. Fourteen growth observations preserve their own source limits.
+
 ### [Tanzania · from map to microscope](Vugg-Lake.md)
 
 The [Geita comparison](https://syntaxswine.github.io/mineral-globe/#registers/lake/areas/TZM-052) separates 121 visible IPIS symbol groups and 12 company pit references from the inventory. Two further symbols remain off the globe. Follow the survey recount, two possible grids, 26 annual totals, nine texture observations and the contradictory salinity limits for two generations of quartz inclusions. The 252 solid assay cells and 66 temperature bins cannot supply an individual dissolved composition.

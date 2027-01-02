@@ -68,6 +68,8 @@ const mineResearch=(()=>{
      (data.tw.stats.has(r.code)?'<button class="inlineButton" data-tw="'+r.code+'">'+num(data.tw.stats.get(r.code).all)+' land footprints · '+num(data.tw.stats.get(r.code).empty)+' without a position inside ↗</button>':'')+
      (data.osm.stats.has(r.code)?(data.osm.stats.get(r.code).shown?'<button class="inlineButton" data-osm="'+r.code+'">'+num(data.osm.stats.get(r.code).shown)+' community outlines ↗</button>':'')+
       '<small>'+link('https://www.openstreetmap.org/copyright','© OpenStreetMap contributors')+' · '+(data.osm.stats.get(r.code).shared?'Shared extract '+data.osm.stats.get(r.code).shared+' · '+(data.osm.heldBy[data.osm.stats.get(r.code).shared]||0)+' held across extract':data.osm.stats.get(r.code).total?(data.osm.stats.get(r.code).total-data.osm.stats.get(r.code).shown)+' held for boundary review':'No quarry polygons in this extract')+'</small>':'')+
+     (r.code==='AL'?link('#registers/drin/history','63 historical areas · 573 extraction permits · 861 resource points'):'')+
+     (r.code==='LB'?link('#registers/drin/quarries','Seven gravel quarry labels · Nabatieh extract'):'')+
      (r.code==='BH'?'<small>Two approximate quarry references around Askar. Jiddah Island remains unplaced.</small>'+link('#registers/askar','Inspect the 2017 survey'):'')+
      (r.code==='OM'?link('#registers/oman','Four quartz fluid populations · no mine assignment'):'')+
      (r.code==='CY'?link('#registers/oman/thermal','Troodos inclusions · filter by region'):'')+

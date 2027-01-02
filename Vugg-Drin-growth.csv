@@ -1,0 +1,15 @@
+﻿key,file,area,page,locator,earlier,later,limit
+T01,albcu.pdf,Kçira,18,§5 · Fig. 12 on PDF 19,First sulfide pyrite,Main chalcopyrite and telluride assemblage,Pyrite partly resorbed. The relative order of the minor tellurides remains open.
+T02,albcu.pdf,Kçira,18,§5 · pyrite rims,Pyrite growth,Partial dissolution at grain edges,The change in fluid conditions is interpretive.
+T03,albcu.pdf,Thirra · stockwork,18,Fig. 13a on PDF 20,Early sphalerite and pyrite with chalcopyrite,Pyrrhotite with another chalcopyrite generation,Repeated copper deposition. The authors distinguish two ore types here.
+T04,albcu.pdf,Thirra · stockwork,19,Fig. 10d interpretation,Cobaltite,Chalcopyrite,Cooling is a hypothesis.
+T05,albcu.pdf,Thirra · stockwork,14,Fig. 10b and text,Sphalerite and pyrite,Enclosing massive pyrrhotite,Solid inclusions. No fluid composition measured.
+T06,albcu.pdf,Thirra · stockwork,13,Fig. 10e and text,Quartz,Late veins including pyrite,Other pyrite occurs earlier.
+T07,albcu.pdf,Thirra · breccia,14,Fig. 10c and text,Arsenopyrite,Cutting chalcopyrite veins,Other chalcopyrite grains occur as inclusions in quartz.
+T08,albcu.pdf,Thirra · breccia,19,Fig. 13b on PDF 20,Quartz fragments,Arsenopyrite cement,The inferred sequence includes multiple copper stages.
+T09,albcu.pdf,Thirra · breccia,14,Altered arsenopyrite · see PDF 19,Arsenopyrite,Scorodite,Oxidation overprint. The text gives no complete pore-water composition.
+T10,isotopes.pdf,Bodrishtë,10,Fig. 4B,WNW–ESE opening,NNE–SSW vein,The photograph establishes a local truncation.
+T11,isotopes.pdf,Vanister,10,Fig. 4C,WNW–ESE vein,Bedding-parallel pressure solution,PDF 8 says 70% postdate burial stylolites. This photograph and the systematic interpretation on PDF 11 require a separate reading.
+T12,isotopes.pdf,Regional,11,Structural evolution,Prefolding 1,Prefolding 2,The relative order of WNW–ESE and E–W within the first group remains open.
+T13,isotopes.pdf,Regional,13,Structural evolution · see Table 2,Earlier opening sets,NE–SW synfolding veins,Abutting and cutting. A stage assignment does not order all samples within a set.
+T14,isotopes.pdf,Terihat,14,TE1 · Fig. 5C and Fig. 7,Calcite vein filling,Possible recrystallisation during reactivation,Do not silently remove the TE1 water measurement.

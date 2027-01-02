@@ -1,0 +1,5 @@
+﻿key,deposit,deposit_gap_m,east,north,mine_edge_m,relation,note
+DRF-KM,DRD-113,606.0,4402296.64,4652745.77,54.239,Outside,The study reports surface and waste sampling. No underground position supplied.
+DRF-KO,DRD-113,241.4,4402020.83,4653274.2,208.613,Inside,A vein in a dry stream. An interior location cannot identify a mine.
+DRD-113,DRD-113,0.0,4402250.0,4653350.0,0.004,Edge,Grid point exactly on the nominal diagonal to metre precision.
+DRF-TH,DRD-111,954.0,4434104.22,4652171.61,,Separate district,Vein 6c. No transfer to the Kçira area.

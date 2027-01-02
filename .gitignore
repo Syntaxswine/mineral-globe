@@ -1059,6 +1059,13 @@ __pycache__/
 !/source/occurrences/marble.js
 !/source/occurrences/check_marble.cjs
 
+!/Vugg-Drin*.csv
+!/Vugg-Drin.md
+!/Vugg-Drin.json
+!/source/occurrences/drin.py
+!/source/occurrences/drin_study.py
+!/source/occurrences/drin.js
+!/source/occurrences/check_drin.cjs
 !/Vugg-Lake*.csv
 !/Vugg-Lake.md
 !/Vugg-Lake.json

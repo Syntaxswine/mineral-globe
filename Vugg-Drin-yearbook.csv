@@ -1,0 +1,17 @@
+﻿key,name,place,operator,commodity,entries,leads,note
+ALB0005,Bulqiza Mine,"Bulqiza, Diber County",AlbChrome Sh.p.k.,Chromium,FAC_ALB0005_01,DRP-455,"AlbChrome, chromium and Bulqizë agree. The second facility shares those clues."
+ALB0006,Mine in Bulqiza,"Bulqiza, Diber County",AlbChrome Sh.p.k.,Chromium,FAC_ALB0006_01,DRP-455,The same permit also fits ALB0005. No distinction between the two.
+ALB0007,Mine in Kukes,Kukes County,AlbChrome Sh.p.k.,Chromium,FAC_ALB0007_01,,Kukës county alone cannot select an opening.
+ALB0008,Përrenjas Mine,"Librazhd, Elbasan County",Balla and Kllogjiri Co.,Chromium,FAC_ALB0008_01,DRM-21,"Përrenjas resembles the name, but the older area lists iron. The yearbook lists chromium."
+ALB0009,Pac Tropoje Mine,"Tropoja, Kukes County",Albanian Minerals sh.p.k.,Chromium,FAC_ALB0009_01,DRP-92 DRD-494,"Operator and Paç 4 support the permit lead. Paç 4,5 has a large grid conflict."
+ALB0010,Karma 2 Mine,"Fushe Arrez, Shkoder County",Beralb Sh.A.,Copper,FAC_ALB0010_01 FAC_ALB0010_02,DRP-219 DRM-34,"Beralb, Karma 2 and copper agree. The historic area names Karma 1."
+ALB0011,Lak Roshi Mine,"Lumbardhe, Shkoder County",Beralb Sh.A.,Copper,FAC_ALB0011_01 FAC_ALB0011_02,DRP-44 DRD-143,Beralb and copper agree. Compare Lak Rroshi and Lak Roshi.
+ALB0012,Munella Mine,"Kimez, Tirana County",Beralb Sh.A.,Copper,FAC_ALB0012_01 FAC_ALB0012_02,DRP-436 DRP-300 DRM-31 DRD-87,Beralb and Munellë suggest 643/3. Check the yearbook county and distinguish the other material at 1689.
+ALB0023,Skroska Mine,"Near Elbasan, Elbasan County",Gerold Sh.pk,Nickel,FAC_ALB0023_01 FAC_ALB0023_02,DRP-129 DRP-168 DRM-13,Gerold and iron-nickel support 1238. The other Skroskë permit names chromium.
+ALB0043,Quarries in Boka e Kuqe,"Boka e Kuqe, Burizane, Durres County",Antea Cement Sh.A.,"Stone, size and shape unspecified",FAC_ALB0043_01,DRP-107 DRP-108 DRP-121,Three Antea leads. None supplies a unique Boka e Kuqe opening.
+ALB0044,Quarries in Fushe Kruje,"Fushe Kruje, Durres County",Fushe Kruje Cement Factory Sh.p.k.,"Stone, size and shape unspecified",FAC_ALB0044_01,DRP-2 DRP-40,Two Zallë polygons have the cement-company name. The yearbook groups quarries.
+LBN0026,Quarry in Assia,"Assia, North Lebanon Governorate",Ancomar S.A.L.,"Stone, dimension",FAC_LBN0026_01,,No unambiguous name link in the seven Nabatieh quarry polygons.
+LBN0027,"Quarry in Bnehrane, Chira Stone Mountain","Bnehrane, Chira Stone Mountain, North Lebanon Governorate",Modus Marble S.A.L.,"Stone, dimension",FAC_LBN0027_01,,No unambiguous name link in the seven Nabatieh quarry polygons.
+LBN0023,Quarry in Beqaa Governorate,Beqaa Governorate,Marble & Cement Products S.A.L.,"Stone, size and shape unspecified",FAC_LBN0023_01,,No unambiguous name link in the seven Nabatieh quarry polygons.
+LBN0025,Quarry in Kafarchima,"Kafarchima, Mount Lebanon Governorate",Wadih Tadros & Fils Co.,"Stone, size and shape unspecified",FAC_LBN0025_01,,No unambiguous name link in the seven Nabatieh quarry polygons.
+LBN0021,Quarries in Kahaleh,"Kahaleh, Baabda, Mount Lebanon Governorate",Arabian Mining Habre & Co. S.A.L.,"Stone, size and shape unspecified",FAC_LBN0021_01,,No unambiguous name link in the seven Nabatieh quarry polygons.

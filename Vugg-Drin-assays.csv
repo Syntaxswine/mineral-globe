@@ -1,0 +1,1621 @@
+﻿key,page,line,area,column,unit,printed,dl_ppm,qualifier,box_pt
+P14-01,14,1,Thirra,Fe,wt%,47.27,150,Numeric,85.46 539.14 108.04 549.26
+P14-01,14,1,Thirra,S,wt%,53.14,150,Numeric,118.82 539.14 141.40 549.26
+P14-01,14,1,Thirra,Cu,ppm,-,500,Below limit,163.10 539.14 166.42 549.26
+P14-01,14,1,Thirra,Zn,ppm,320,200,Numeric,190.73 539.14 205.79 549.26
+P14-01,14,1,Thirra,Pb,ppm,-,400,Below limit,227.81 539.14 231.13 549.26
+P14-01,14,1,Thirra,Bi,ppm,-,400,Below limit,257.33 539.14 260.65 549.26
+P14-01,14,1,Thirra,As,ppm,-,300,Below limit,286.73 539.14 290.05 549.26
+P14-01,14,1,Thirra,Se,ppm,-,300,Below limit,317.83 539.14 321.15 549.26
+P14-01,14,1,Thirra,Co,ppm,1040,200,Numeric,340.63 539.14 360.73 549.26
+P14-01,14,1,Thirra,Ni,ppm,-,100,Below limit,379.99 539.14 383.31 549.26
+P14-01,14,1,Thirra,Te,ppm,-,150,Below limit,410.23 539.14 413.55 549.26
+P14-01,14,1,Thirra,Ag,ppm,-,300,Below limit,440.26 539.14 443.58 549.26
+P14-01,14,1,Thirra,Au,ppm,-,500,Below limit,472.30 539.14 475.62 549.26
+P14-01,14,1,Thirra,Tl,ppm,-,500,Below limit,503.98 539.14 507.30 549.26
+P14-01,14,1,Thirra,Total,wt%,100.61,,Numeric,526.66 539.14 554.16 549.26
+P14-02,14,2,Thirra,Fe,wt%,47.51,150,Numeric,85.46 552.58 108.04 562.70
+P14-02,14,2,Thirra,S,wt%,53.29,150,Numeric,118.82 552.58 141.40 562.70
+P14-02,14,2,Thirra,Cu,ppm,-,500,Below limit,163.10 552.58 166.42 562.70
+P14-02,14,2,Thirra,Zn,ppm,-,200,Below limit,196.49 552.58 199.81 562.70
+P14-02,14,2,Thirra,Pb,ppm,-,400,Below limit,227.81 552.58 231.13 562.70
+P14-02,14,2,Thirra,Bi,ppm,-,400,Below limit,257.33 552.58 260.65 562.70
+P14-02,14,2,Thirra,As,ppm,-,300,Below limit,286.73 552.58 290.05 562.70
+P14-02,14,2,Thirra,Se,ppm,-,300,Below limit,317.83 552.58 321.15 562.70
+P14-02,14,2,Thirra,Co,ppm,1060,200,Numeric,340.63 552.58 360.73 562.70
+P14-02,14,2,Thirra,Ni,ppm,-,100,Below limit,379.99 552.58 383.31 562.70
+P14-02,14,2,Thirra,Te,ppm,-,150,Below limit,410.23 552.58 413.55 562.70
+P14-02,14,2,Thirra,Ag,ppm,-,300,Below limit,440.26 552.58 443.58 562.70
+P14-02,14,2,Thirra,Au,ppm,680,500,Numeric,466.54 552.58 481.60 562.70
+P14-02,14,2,Thirra,Tl,ppm,-,500,Below limit,503.98 552.58 507.30 562.70
+P14-02,14,2,Thirra,Total,wt%,101.03,,Numeric,526.66 552.58 554.16 562.70
+P14-03,14,3,Thirra,Fe,wt%,47.27,150,Numeric,85.46 566.14 108.04 576.26
+P14-03,14,3,Thirra,S,wt%,53.15,150,Numeric,118.82 566.14 141.40 576.26
+P14-03,14,3,Thirra,Cu,ppm,-,500,Below limit,163.10 566.14 166.42 576.26
+P14-03,14,3,Thirra,Zn,ppm,-,200,Below limit,196.49 566.14 199.81 576.26
+P14-03,14,3,Thirra,Pb,ppm,-,400,Below limit,227.81 566.14 231.13 576.26
+P14-03,14,3,Thirra,Bi,ppm,-,400,Below limit,257.33 566.14 260.65 576.26
+P14-03,14,3,Thirra,As,ppm,-,300,Below limit,286.73 566.14 290.05 576.26
+P14-03,14,3,Thirra,Se,ppm,-,300,Below limit,317.83 566.14 321.15 576.26
+P14-03,14,3,Thirra,Co,ppm,830,200,Numeric,343.15 566.14 358.21 576.26
+P14-03,14,3,Thirra,Ni,ppm,-,100,Below limit,379.99 566.14 383.31 576.26
+P14-03,14,3,Thirra,Te,ppm,-,150,Below limit,410.23 566.14 413.55 576.26
+P14-03,14,3,Thirra,Ag,ppm,320,300,Numeric,434.47 566.14 449.53 576.26
+P14-03,14,3,Thirra,Au,ppm,-,500,Below limit,472.30 566.14 475.62 576.26
+P14-03,14,3,Thirra,Tl,ppm,-,500,Below limit,503.98 566.14 507.30 576.26
+P14-03,14,3,Thirra,Total,wt%,100.60,,Numeric,526.66 566.14 554.16 576.26
+P14-04,14,4,Thirra,Fe,wt%,47.57,150,Numeric,85.46 579.58 108.04 589.70
+P14-04,14,4,Thirra,S,wt%,53.36,150,Numeric,118.82 579.58 141.40 589.70
+P14-04,14,4,Thirra,Cu,ppm,-,500,Below limit,163.10 579.58 166.42 589.70
+P14-04,14,4,Thirra,Zn,ppm,-,200,Below limit,196.49 579.58 199.81 589.70
+P14-04,14,4,Thirra,Pb,ppm,-,400,Below limit,227.81 579.58 231.13 589.70
+P14-04,14,4,Thirra,Bi,ppm,-,400,Below limit,257.33 579.58 260.65 589.70
+P14-04,14,4,Thirra,As,ppm,-,300,Below limit,286.73 579.58 290.05 589.70
+P14-04,14,4,Thirra,Se,ppm,-,300,Below limit,317.83 579.58 321.15 589.70
+P14-04,14,4,Thirra,Co,ppm,1410,200,Numeric,340.63 579.58 360.73 589.70
+P14-04,14,4,Thirra,Ni,ppm,-,100,Below limit,379.99 579.58 383.31 589.70
+P14-04,14,4,Thirra,Te,ppm,-,150,Below limit,410.23 579.58 413.55 589.70
+P14-04,14,4,Thirra,Ag,ppm,-,300,Below limit,440.26 579.58 443.58 589.70
+P14-04,14,4,Thirra,Au,ppm,-,500,Below limit,472.30 579.58 475.62 589.70
+P14-04,14,4,Thirra,Tl,ppm,-,500,Below limit,503.98 579.58 507.30 589.70
+P14-04,14,4,Thirra,Total,wt%,101.11,,Numeric,526.66 579.58 554.16 589.70
+P14-05,14,5,Thirra,Fe,wt%,47.66,150,Numeric,85.46 593.02 108.04 603.14
+P14-05,14,5,Thirra,S,wt%,52.80,150,Numeric,118.82 593.02 141.40 603.14
+P14-05,14,5,Thirra,Cu,ppm,-,500,Below limit,163.10 593.02 166.42 603.14
+P14-05,14,5,Thirra,Zn,ppm,-,200,Below limit,196.49 593.02 199.81 603.14
+P14-05,14,5,Thirra,Pb,ppm,-,400,Below limit,227.81 593.02 231.13 603.14
+P14-05,14,5,Thirra,Bi,ppm,-,400,Below limit,257.33 593.02 260.65 603.14
+P14-05,14,5,Thirra,As,ppm,-,300,Below limit,286.73 593.02 290.05 603.14
+P14-05,14,5,Thirra,Se,ppm,310,300,Numeric,312.07 593.02 327.13 603.14
+P14-05,14,5,Thirra,Co,ppm,460,200,Numeric,343.15 593.02 358.21 603.14
+P14-05,14,5,Thirra,Ni,ppm,-,100,Below limit,379.99 593.02 383.31 603.14
+P14-05,14,5,Thirra,Te,ppm,-,150,Below limit,410.23 593.02 413.55 603.14
+P14-05,14,5,Thirra,Ag,ppm,-,300,Below limit,440.26 593.02 443.58 603.14
+P14-05,14,5,Thirra,Au,ppm,-,500,Below limit,472.30 593.02 475.62 603.14
+P14-05,14,5,Thirra,Tl,ppm,-,500,Below limit,503.98 593.02 507.30 603.14
+P14-05,14,5,Thirra,Total,wt%,100.58,,Numeric,526.66 593.02 554.16 603.14
+P14-06,14,6,Thirra,Fe,wt%,47.78,150,Numeric,85.46 606.58 108.04 616.70
+P14-06,14,6,Thirra,S,wt%,53.35,150,Numeric,118.82 606.58 141.40 616.70
+P14-06,14,6,Thirra,Cu,ppm,830,500,Numeric,157.22 606.58 172.28 616.70
+P14-06,14,6,Thirra,Zn,ppm,-,200,Below limit,196.49 606.58 199.81 616.70
+P14-06,14,6,Thirra,Pb,ppm,770,400,Numeric,222.05 606.58 237.11 616.70
+P14-06,14,6,Thirra,Bi,ppm,-,400,Below limit,257.33 606.58 260.65 616.70
+P14-06,14,6,Thirra,As,ppm,-,300,Below limit,286.73 606.58 290.05 616.70
+P14-06,14,6,Thirra,Se,ppm,-,300,Below limit,317.83 606.58 321.15 616.70
+P14-06,14,6,Thirra,Co,ppm,-,200,Below limit,348.91 606.58 352.23 616.70
+P14-06,14,6,Thirra,Ni,ppm,-,100,Below limit,379.99 606.58 383.31 616.70
+P14-06,14,6,Thirra,Te,ppm,-,150,Below limit,410.23 606.58 413.55 616.70
+P14-06,14,6,Thirra,Ag,ppm,-,300,Below limit,440.26 606.58 443.58 616.70
+P14-06,14,6,Thirra,Au,ppm,-,500,Below limit,472.30 606.58 475.62 616.70
+P14-06,14,6,Thirra,Tl,ppm,-,500,Below limit,503.98 606.58 507.30 616.70
+P14-06,14,6,Thirra,Total,wt%,101.34,,Numeric,526.66 606.58 554.16 616.70
+P14-07,14,7,Thirra,Fe,wt%,47.36,150,Numeric,85.46 620.05 108.04 630.17
+P14-07,14,7,Thirra,S,wt%,52.69,150,Numeric,118.82 620.05 141.40 630.17
+P14-07,14,7,Thirra,Cu,ppm,-,500,Below limit,163.10 620.05 166.42 630.17
+P14-07,14,7,Thirra,Zn,ppm,-,200,Below limit,196.49 620.05 199.81 630.17
+P14-07,14,7,Thirra,Pb,ppm,-,400,Below limit,227.81 620.05 231.13 630.17
+P14-07,14,7,Thirra,Bi,ppm,-,400,Below limit,257.33 620.05 260.65 630.17
+P14-07,14,7,Thirra,As,ppm,-,300,Below limit,286.73 620.05 290.05 630.17
+P14-07,14,7,Thirra,Se,ppm,300,300,Numeric,312.07 620.05 327.13 630.17
+P14-07,14,7,Thirra,Co,ppm,1410,200,Numeric,340.63 620.05 360.73 630.17
+P14-07,14,7,Thirra,Ni,ppm,-,100,Below limit,379.99 620.05 383.31 630.17
+P14-07,14,7,Thirra,Te,ppm,-,150,Below limit,410.23 620.05 413.55 630.17
+P14-07,14,7,Thirra,Ag,ppm,-,300,Below limit,440.26 620.05 443.58 630.17
+P14-07,14,7,Thirra,Au,ppm,-,500,Below limit,472.30 620.05 475.62 630.17
+P14-07,14,7,Thirra,Tl,ppm,-,500,Below limit,503.98 620.05 507.30 630.17
+P14-07,14,7,Thirra,Total,wt%,100.21,,Numeric,526.66 620.05 554.16 630.17
+P14-08,14,8,Thirra,Fe,wt%,47.39,150,Numeric,85.46 633.61 108.04 643.73
+P14-08,14,8,Thirra,S,wt%,53.20,150,Numeric,118.82 633.61 141.40 643.73
+P14-08,14,8,Thirra,Cu,ppm,-,500,Below limit,163.10 633.61 166.42 643.73
+P14-08,14,8,Thirra,Zn,ppm,-,200,Below limit,196.49 633.61 199.81 643.73
+P14-08,14,8,Thirra,Pb,ppm,-,400,Below limit,227.81 633.61 231.13 643.73
+P14-08,14,8,Thirra,Bi,ppm,-,400,Below limit,257.33 633.61 260.65 643.73
+P14-08,14,8,Thirra,As,ppm,-,300,Below limit,286.73 633.61 290.05 643.73
+P14-08,14,8,Thirra,Se,ppm,-,300,Below limit,317.83 633.61 321.15 643.73
+P14-08,14,8,Thirra,Co,ppm,1320,200,Numeric,340.63 633.61 360.73 643.73
+P14-08,14,8,Thirra,Ni,ppm,-,100,Below limit,379.99 633.61 383.31 643.73
+P14-08,14,8,Thirra,Te,ppm,-,150,Below limit,410.23 633.61 413.55 643.73
+P14-08,14,8,Thirra,Ag,ppm,-,300,Below limit,440.26 633.61 443.58 643.73
+P14-08,14,8,Thirra,Au,ppm,-,500,Below limit,472.30 633.61 475.62 643.73
+P14-08,14,8,Thirra,Tl,ppm,-,500,Below limit,503.98 633.61 507.30 643.73
+P14-08,14,8,Thirra,Total,wt%,100.81,,Numeric,526.66 633.61 554.16 643.73
+P14-09,14,9,Thirra,Fe,wt%,46.48,150,Numeric,85.46 647.05 108.04 657.17
+P14-09,14,9,Thirra,S,wt%,53.23,150,Numeric,118.82 647.05 141.40 657.17
+P14-09,14,9,Thirra,Cu,ppm,720,500,Numeric,157.22 647.05 172.28 657.17
+P14-09,14,9,Thirra,Zn,ppm,-,200,Below limit,196.49 647.05 199.81 657.17
+P14-09,14,9,Thirra,Pb,ppm,-,400,Below limit,227.81 647.05 231.13 657.17
+P14-09,14,9,Thirra,Bi,ppm,-,400,Below limit,257.33 647.05 260.65 657.17
+P14-09,14,9,Thirra,As,ppm,-,300,Below limit,286.73 647.05 290.05 657.17
+P14-09,14,9,Thirra,Se,ppm,1270,300,Numeric,309.53 647.05 329.63 657.17
+P14-09,14,9,Thirra,Co,ppm,1090,200,Numeric,340.63 647.05 360.73 657.17
+P14-09,14,9,Thirra,Ni,ppm,-,100,Below limit,379.99 647.05 383.31 657.17
+P14-09,14,9,Thirra,Te,ppm,-,150,Below limit,410.23 647.05 413.55 657.17
+P14-09,14,9,Thirra,Ag,ppm,340,300,Numeric,434.47 647.05 449.53 657.17
+P14-09,14,9,Thirra,Au,ppm,-,500,Below limit,472.30 647.05 475.62 657.17
+P14-09,14,9,Thirra,Tl,ppm,-,500,Below limit,503.98 647.05 507.30 657.17
+P14-09,14,9,Thirra,Total,wt%,100.10,,Numeric,526.66 647.05 554.16 657.17
+P14-10,14,10,Thirra,Fe,wt%,47.39,150,Numeric,85.46 660.61 108.04 670.73
+P14-10,14,10,Thirra,S,wt%,52.68,150,Numeric,118.82 660.61 141.40 670.73
+P14-10,14,10,Thirra,Cu,ppm,950,500,Numeric,157.22 660.61 172.28 670.73
+P14-10,14,10,Thirra,Zn,ppm,-,200,Below limit,196.49 660.61 199.81 670.73
+P14-10,14,10,Thirra,Pb,ppm,-,400,Below limit,227.81 660.61 231.13 670.73
+P14-10,14,10,Thirra,Bi,ppm,-,400,Below limit,257.33 660.61 260.65 670.73
+P14-10,14,10,Thirra,As,ppm,-,300,Below limit,286.73 660.61 290.05 670.73
+P14-10,14,10,Thirra,Se,ppm,-,300,Below limit,317.83 660.61 321.15 670.73
+P14-10,14,10,Thirra,Co,ppm,640,200,Numeric,343.15 660.61 358.21 670.73
+P14-10,14,10,Thirra,Ni,ppm,-,100,Below limit,379.99 660.61 383.31 670.73
+P14-10,14,10,Thirra,Te,ppm,-,150,Below limit,410.23 660.61 413.55 670.73
+P14-10,14,10,Thirra,Ag,ppm,300,300,Numeric,434.47 660.61 449.53 670.73
+P14-10,14,10,Thirra,Au,ppm,-,500,Below limit,472.30 660.61 475.62 670.73
+P14-10,14,10,Thirra,Tl,ppm,1000,500,Numeric,495.70 660.61 515.80 670.73
+P14-10,14,10,Thirra,Total,wt%,100.36,,Numeric,526.66 660.61 554.16 670.73
+P14-11,14,11,Thirra,Fe,wt%,46.79,150,Numeric,85.46 674.05 108.04 684.17
+P14-11,14,11,Thirra,S,wt%,52.73,150,Numeric,118.82 674.05 141.40 684.17
+P14-11,14,11,Thirra,Cu,ppm,-,500,Below limit,163.10 674.05 166.42 684.17
+P14-11,14,11,Thirra,Zn,ppm,230,200,Numeric,190.73 674.05 205.79 684.17
+P14-11,14,11,Thirra,Pb,ppm,-,400,Below limit,227.81 674.05 231.13 684.17
+P14-11,14,11,Thirra,Bi,ppm,-,400,Below limit,257.33 674.05 260.65 684.17
+P14-11,14,11,Thirra,As,ppm,-,300,Below limit,286.73 674.05 290.05 684.17
+P14-11,14,11,Thirra,Se,ppm,-,300,Below limit,317.83 674.05 321.15 684.17
+P14-11,14,11,Thirra,Co,ppm,900,200,Numeric,343.15 674.05 358.21 684.17
+P14-11,14,11,Thirra,Ni,ppm,-,100,Below limit,379.99 674.05 383.31 684.17
+P14-11,14,11,Thirra,Te,ppm,-,150,Below limit,410.23 674.05 413.55 684.17
+P14-11,14,11,Thirra,Ag,ppm,800,300,Numeric,434.47 674.05 449.53 684.17
+P14-11,14,11,Thirra,Au,ppm,-,500,Below limit,472.30 674.05 475.62 684.17
+P14-11,14,11,Thirra,Tl,ppm,-,500,Below limit,503.98 674.05 507.30 684.17
+P14-11,14,11,Thirra,Total,wt%,99.75,,Numeric,529.06 674.05 551.64 684.17
+P14-12,14,12,Thirra,Fe,wt%,46.91,150,Numeric,85.46 687.49 108.04 697.61
+P14-12,14,12,Thirra,S,wt%,52.65,150,Numeric,118.82 687.49 141.40 697.61
+P14-12,14,12,Thirra,Cu,ppm,-,500,Below limit,163.10 687.49 166.42 697.61
+P14-12,14,12,Thirra,Zn,ppm,-,200,Below limit,196.49 687.49 199.81 697.61
+P14-12,14,12,Thirra,Pb,ppm,-,400,Below limit,227.81 687.49 231.13 697.61
+P14-12,14,12,Thirra,Bi,ppm,-,400,Below limit,257.33 687.49 260.65 697.61
+P14-12,14,12,Thirra,As,ppm,-,300,Below limit,286.73 687.49 290.05 697.61
+P14-12,14,12,Thirra,Se,ppm,-,300,Below limit,317.83 687.49 321.15 697.61
+P14-12,14,12,Thirra,Co,ppm,2990,200,Numeric,340.63 687.49 360.73 697.61
+P14-12,14,12,Thirra,Ni,ppm,-,100,Below limit,379.99 687.49 383.31 697.61
+P14-12,14,12,Thirra,Te,ppm,200,150,Numeric,404.35 687.49 419.41 697.61
+P14-12,14,12,Thirra,Ag,ppm,-,300,Below limit,440.26 687.49 443.58 697.61
+P14-12,14,12,Thirra,Au,ppm,-,500,Below limit,472.30 687.49 475.62 697.61
+P14-12,14,12,Thirra,Tl,ppm,-,500,Below limit,503.98 687.49 507.30 697.61
+P14-12,14,12,Thirra,Total,wt%,99.89,,Numeric,529.06 687.49 551.64 697.61
+P14-13,14,13,Thirra,Fe,wt%,47.31,150,Numeric,85.46 701.05 108.04 711.17
+P14-13,14,13,Thirra,S,wt%,52.40,150,Numeric,118.82 701.05 141.40 711.17
+P14-13,14,13,Thirra,Cu,ppm,-,500,Below limit,163.10 701.05 166.42 711.17
+P14-13,14,13,Thirra,Zn,ppm,-,200,Below limit,196.49 701.05 199.81 711.17
+P14-13,14,13,Thirra,Pb,ppm,-,400,Below limit,227.81 701.05 231.13 711.17
+P14-13,14,13,Thirra,Bi,ppm,460,400,Numeric,251.45 701.05 266.51 711.17
+P14-13,14,13,Thirra,As,ppm,800,300,Numeric,280.97 701.05 296.03 711.17
+P14-13,14,13,Thirra,Se,ppm,440,300,Numeric,312.07 701.05 327.13 711.17
+P14-13,14,13,Thirra,Co,ppm,890,200,Numeric,343.15 701.05 358.21 711.17
+P14-13,14,13,Thirra,Ni,ppm,-,100,Below limit,379.99 701.05 383.31 711.17
+P14-13,14,13,Thirra,Te,ppm,230,150,Numeric,404.35 701.05 419.41 711.17
+P14-13,14,13,Thirra,Ag,ppm,-,300,Below limit,440.26 701.05 443.58 711.17
+P14-13,14,13,Thirra,Au,ppm,1170,500,Numeric,464.02 701.05 484.12 711.17
+P14-13,14,13,Thirra,Tl,ppm,-,500,Below limit,503.98 701.05 507.30 711.17
+P14-13,14,13,Thirra,Total,wt%,100.13,,Numeric,526.66 701.05 554.16 711.17
+P14-14,14,14,Thirra,Fe,wt%,46.99,150,Numeric,85.46 714.49 108.04 724.61
+P14-14,14,14,Thirra,S,wt%,52.39,150,Numeric,118.82 714.49 141.40 724.61
+P14-14,14,14,Thirra,Cu,ppm,1380,500,Numeric,154.70 714.49 174.80 724.61
+P14-14,14,14,Thirra,Zn,ppm,-,200,Below limit,196.49 714.49 199.81 724.61
+P14-14,14,14,Thirra,Pb,ppm,-,400,Below limit,227.81 714.49 231.13 724.61
+P14-14,14,14,Thirra,Bi,ppm,-,400,Below limit,257.33 714.49 260.65 724.61
+P14-14,14,14,Thirra,As,ppm,380,300,Numeric,280.97 714.49 296.03 724.61
+P14-14,14,14,Thirra,Se,ppm,600,300,Numeric,312.07 714.49 327.13 724.61
+P14-14,14,14,Thirra,Co,ppm,880,200,Numeric,343.15 714.49 358.21 724.61
+P14-14,14,14,Thirra,Ni,ppm,-,100,Below limit,379.99 714.49 383.31 724.61
+P14-14,14,14,Thirra,Te,ppm,150,150,Numeric,404.35 714.49 419.41 724.61
+P14-14,14,14,Thirra,Ag,ppm,-,300,Below limit,440.26 714.49 443.58 724.61
+P14-14,14,14,Thirra,Au,ppm,-,500,Below limit,472.30 714.49 475.62 724.61
+P14-14,14,14,Thirra,Tl,ppm,-,500,Below limit,503.98 714.49 507.30 724.61
+P14-14,14,14,Thirra,Total,wt%,99.76,,Numeric,529.06 714.49 551.64 724.61
+P14-15,14,15,Thirra,Fe,wt%,46.94,150,Numeric,85.46 728.05 108.04 738.17
+P14-15,14,15,Thirra,S,wt%,52.61,150,Numeric,118.82 728.05 141.40 738.17
+P14-15,14,15,Thirra,Cu,ppm,1040,500,Numeric,154.70 728.05 174.80 738.17
+P14-15,14,15,Thirra,Zn,ppm,-,200,Below limit,196.49 728.05 199.81 738.17
+P14-15,14,15,Thirra,Pb,ppm,-,400,Below limit,227.81 728.05 231.13 738.17
+P14-15,14,15,Thirra,Bi,ppm,-,400,Below limit,257.33 728.05 260.65 738.17
+P14-15,14,15,Thirra,As,ppm,-,300,Below limit,286.73 728.05 290.05 738.17
+P14-15,14,15,Thirra,Se,ppm,-,300,Below limit,317.83 728.05 321.15 738.17
+P14-15,14,15,Thirra,Co,ppm,1440,200,Numeric,340.63 728.05 360.73 738.17
+P14-15,14,15,Thirra,Ni,ppm,-,100,Below limit,379.99 728.05 383.31 738.17
+P14-15,14,15,Thirra,Te,ppm,-,150,Below limit,410.23 728.05 413.55 738.17
+P14-15,14,15,Thirra,Ag,ppm,-,300,Below limit,440.26 728.05 443.58 738.17
+P14-15,14,15,Thirra,Au,ppm,-,500,Below limit,472.30 728.05 475.62 738.17
+P14-15,14,15,Thirra,Tl,ppm,-,500,Below limit,503.98 728.05 507.30 738.17
+P14-15,14,15,Thirra,Total,wt%,99.82,,Numeric,529.06 728.05 551.64 738.17
+P14-16,14,16,Thirra,Fe,wt%,46.30,150,Numeric,85.46 741.49 108.04 751.60
+P14-16,14,16,Thirra,S,wt%,53.04,150,Numeric,118.82 741.49 141.40 751.60
+P14-16,14,16,Thirra,Cu,ppm,2930,500,Numeric,154.70 741.49 174.80 751.60
+P14-16,14,16,Thirra,Zn,ppm,-,200,Below limit,196.49 741.49 199.81 751.60
+P14-16,14,16,Thirra,Pb,ppm,-,400,Below limit,227.81 741.49 231.13 751.60
+P14-16,14,16,Thirra,Bi,ppm,-,400,Below limit,257.33 741.49 260.65 751.60
+P14-16,14,16,Thirra,As,ppm,470,300,Numeric,280.97 741.49 296.03 751.60
+P14-16,14,16,Thirra,Se,ppm,740,300,Numeric,312.07 741.49 327.13 751.60
+P14-16,14,16,Thirra,Co,ppm,2600,200,Numeric,340.63 741.49 360.73 751.60
+P14-16,14,16,Thirra,Ni,ppm,-,100,Below limit,379.99 741.49 383.31 751.60
+P14-16,14,16,Thirra,Te,ppm,-,150,Below limit,410.23 741.49 413.55 751.60
+P14-16,14,16,Thirra,Ag,ppm,-,300,Below limit,440.26 741.49 443.58 751.60
+P14-16,14,16,Thirra,Au,ppm,1510,500,Numeric,464.02 741.49 484.12 751.60
+P14-16,14,16,Thirra,Tl,ppm,-,500,Below limit,503.98 741.49 507.30 751.60
+P14-16,14,16,Thirra,Total,wt%,100.17,,Numeric,526.66 741.49 554.16 751.60
+P14-17,14,17,Thirra,Fe,wt%,47.28,150,Numeric,85.46 755.05 108.04 765.16
+P14-17,14,17,Thirra,S,wt%,52.36,150,Numeric,118.82 755.05 141.40 765.16
+P14-17,14,17,Thirra,Cu,ppm,-,500,Below limit,163.10 755.05 166.42 765.16
+P14-17,14,17,Thirra,Zn,ppm,-,200,Below limit,196.49 755.05 199.81 765.16
+P14-17,14,17,Thirra,Pb,ppm,-,400,Below limit,227.81 755.05 231.13 765.16
+P14-17,14,17,Thirra,Bi,ppm,-,400,Below limit,257.33 755.05 260.65 765.16
+P14-17,14,17,Thirra,As,ppm,-,300,Below limit,286.73 755.05 290.05 765.16
+P14-17,14,17,Thirra,Se,ppm,-,300,Below limit,317.83 755.05 321.15 765.16
+P14-17,14,17,Thirra,Co,ppm,1570,200,Numeric,340.63 755.05 360.73 765.16
+P14-17,14,17,Thirra,Ni,ppm,-,100,Below limit,379.99 755.05 383.31 765.16
+P14-17,14,17,Thirra,Te,ppm,-,150,Below limit,410.23 755.05 413.55 765.16
+P14-17,14,17,Thirra,Ag,ppm,-,300,Below limit,440.26 755.05 443.58 765.16
+P14-17,14,17,Thirra,Au,ppm,-,500,Below limit,472.30 755.05 475.62 765.16
+P14-17,14,17,Thirra,Tl,ppm,-,500,Below limit,503.98 755.05 507.30 765.16
+P14-17,14,17,Thirra,Total,wt%,99.87,,Numeric,529.06 755.05 551.64 765.16
+P14-18,14,18,Thirra,Fe,wt%,46.54,150,Numeric,85.46 768.49 108.04 778.60
+P14-18,14,18,Thirra,S,wt%,53.27,150,Numeric,118.82 768.49 141.40 778.60
+P14-18,14,18,Thirra,Cu,ppm,-,500,Below limit,163.10 768.49 166.42 778.60
+P14-18,14,18,Thirra,Zn,ppm,-,200,Below limit,196.49 768.49 199.81 778.60
+P14-18,14,18,Thirra,Pb,ppm,-,400,Below limit,227.81 768.49 231.13 778.60
+P14-18,14,18,Thirra,Bi,ppm,-,400,Below limit,257.33 768.49 260.65 778.60
+P14-18,14,18,Thirra,As,ppm,-,300,Below limit,286.73 768.49 290.05 778.60
+P14-18,14,18,Thirra,Se,ppm,-,300,Below limit,317.83 768.49 321.15 778.60
+P14-18,14,18,Thirra,Co,ppm,1180,200,Numeric,340.63 768.49 360.73 778.60
+P14-18,14,18,Thirra,Ni,ppm,-,100,Below limit,379.99 768.49 383.31 778.60
+P14-18,14,18,Thirra,Te,ppm,250,150,Numeric,404.35 768.49 419.41 778.60
+P14-18,14,18,Thirra,Ag,ppm,-,300,Below limit,440.26 768.49 443.58 778.60
+P14-18,14,18,Thirra,Au,ppm,-,500,Below limit,472.30 768.49 475.62 778.60
+P14-18,14,18,Thirra,Tl,ppm,-,500,Below limit,503.98 768.49 507.30 778.60
+P14-18,14,18,Thirra,Total,wt%,99.97,,Numeric,529.06 768.49 551.64 778.60
+P15-01,15,1,Thirra,Fe,wt%,47.24,150,Numeric,85.46 94.49 108.04 104.61
+P15-01,15,1,Thirra,S,wt%,52.80,150,Numeric,118.82 94.49 141.40 104.61
+P15-01,15,1,Thirra,Cu,ppm,-,500,Below limit,163.10 94.49 166.42 104.61
+P15-01,15,1,Thirra,Zn,ppm,-,200,Below limit,196.49 94.49 199.81 104.61
+P15-01,15,1,Thirra,Pb,ppm,-,400,Below limit,227.81 94.49 231.13 104.61
+P15-01,15,1,Thirra,Bi,ppm,-,400,Below limit,257.33 94.49 260.65 104.61
+P15-01,15,1,Thirra,As,ppm,-,300,Below limit,286.73 94.49 290.05 104.61
+P15-01,15,1,Thirra,Se,ppm,2500,300,Numeric,309.53 94.49 329.63 104.61
+P15-01,15,1,Thirra,Co,ppm,2300,200,Numeric,340.63 94.49 360.73 104.61
+P15-01,15,1,Thirra,Ni,ppm,-,100,Below limit,379.99 94.49 383.31 104.61
+P15-01,15,1,Thirra,Te,ppm,-,150,Below limit,410.23 94.49 413.55 104.61
+P15-01,15,1,Thirra,Ag,ppm,-,300,Below limit,440.26 94.49 443.58 104.61
+P15-01,15,1,Thirra,Au,ppm,-,500,Below limit,472.30 94.49 475.62 104.61
+P15-01,15,1,Thirra,Tl,ppm,-,500,Below limit,503.98 94.49 507.30 104.61
+P15-01,15,1,Thirra,Total,wt%,100.55,,Numeric,526.66 94.49 554.16 104.61
+P15-02,15,2,Thirra,Fe,wt%,47.50,150,Numeric,85.46 107.93 108.04 118.05
+P15-02,15,2,Thirra,S,wt%,52.74,150,Numeric,118.82 107.93 141.40 118.05
+P15-02,15,2,Thirra,Cu,ppm,-,500,Below limit,163.10 107.93 166.42 118.05
+P15-02,15,2,Thirra,Zn,ppm,-,200,Below limit,196.49 107.93 199.81 118.05
+P15-02,15,2,Thirra,Pb,ppm,-,400,Below limit,227.81 107.93 231.13 118.05
+P15-02,15,2,Thirra,Bi,ppm,-,400,Below limit,257.33 107.93 260.65 118.05
+P15-02,15,2,Thirra,As,ppm,-,300,Below limit,286.73 107.93 290.05 118.05
+P15-02,15,2,Thirra,Se,ppm,470,300,Numeric,312.07 107.93 327.13 118.05
+P15-02,15,2,Thirra,Co,ppm,1240,200,Numeric,340.63 107.93 360.73 118.05
+P15-02,15,2,Thirra,Ni,ppm,-,100,Below limit,379.99 107.93 383.31 118.05
+P15-02,15,2,Thirra,Te,ppm,190,150,Numeric,404.35 107.93 419.41 118.05
+P15-02,15,2,Thirra,Ag,ppm,-,300,Below limit,440.26 107.93 443.58 118.05
+P15-02,15,2,Thirra,Au,ppm,-,500,Below limit,472.30 107.93 475.62 118.05
+P15-02,15,2,Thirra,Tl,ppm,-,500,Below limit,503.98 107.93 507.30 118.05
+P15-02,15,2,Thirra,Total,wt%,100.45,,Numeric,526.66 107.93 554.16 118.05
+P15-03,15,3,Thirra,Fe,wt%,47.64,150,Numeric,85.46 121.49 108.04 131.61
+P15-03,15,3,Thirra,S,wt%,53.01,150,Numeric,118.82 121.49 141.40 131.61
+P15-03,15,3,Thirra,Cu,ppm,-,500,Below limit,163.10 121.49 166.42 131.61
+P15-03,15,3,Thirra,Zn,ppm,-,200,Below limit,196.49 121.49 199.81 131.61
+P15-03,15,3,Thirra,Pb,ppm,-,400,Below limit,227.81 121.49 231.13 131.61
+P15-03,15,3,Thirra,Bi,ppm,-,400,Below limit,257.33 121.49 260.65 131.61
+P15-03,15,3,Thirra,As,ppm,-,300,Below limit,286.73 121.49 290.05 131.61
+P15-03,15,3,Thirra,Se,ppm,-,300,Below limit,317.83 121.49 321.15 131.61
+P15-03,15,3,Thirra,Co,ppm,300,200,Numeric,343.15 121.49 358.21 131.61
+P15-03,15,3,Thirra,Ni,ppm,-,100,Below limit,379.99 121.49 383.31 131.61
+P15-03,15,3,Thirra,Te,ppm,-,150,Below limit,410.23 121.49 413.55 131.61
+P15-03,15,3,Thirra,Ag,ppm,-,300,Below limit,440.26 121.49 443.58 131.61
+P15-03,15,3,Thirra,Au,ppm,-,500,Below limit,472.30 121.49 475.62 131.61
+P15-03,15,3,Thirra,Tl,ppm,-,500,Below limit,503.98 121.49 507.30 131.61
+P15-03,15,3,Thirra,Total,wt%,100.71,,Numeric,526.66 121.49 554.16 131.61
+P15-04,15,4,Thirra,Fe,wt%,46.93,150,Numeric,85.46 134.93 108.04 145.05
+P15-04,15,4,Thirra,S,wt%,53.43,150,Numeric,118.82 134.93 141.40 145.05
+P15-04,15,4,Thirra,Cu,ppm,-,500,Below limit,163.10 134.93 166.42 145.05
+P15-04,15,4,Thirra,Zn,ppm,-,200,Below limit,196.49 134.93 199.81 145.05
+P15-04,15,4,Thirra,Pb,ppm,-,400,Below limit,227.81 134.93 231.13 145.05
+P15-04,15,4,Thirra,Bi,ppm,-,400,Below limit,257.33 134.93 260.65 145.05
+P15-04,15,4,Thirra,As,ppm,-,300,Below limit,286.73 134.93 290.05 145.05
+P15-04,15,4,Thirra,Se,ppm,1100,300,Numeric,309.53 134.93 329.63 145.05
+P15-04,15,4,Thirra,Co,ppm,520,200,Numeric,343.15 134.93 358.21 145.05
+P15-04,15,4,Thirra,Ni,ppm,-,100,Below limit,379.99 134.93 383.31 145.05
+P15-04,15,4,Thirra,Te,ppm,-,150,Below limit,410.23 134.93 413.55 145.05
+P15-04,15,4,Thirra,Ag,ppm,-,300,Below limit,440.26 134.93 443.58 145.05
+P15-04,15,4,Thirra,Au,ppm,-,500,Below limit,472.30 134.93 475.62 145.05
+P15-04,15,4,Thirra,Tl,ppm,-,500,Below limit,503.98 134.93 507.30 145.05
+P15-04,15,4,Thirra,Total,wt%,100.53,,Numeric,526.66 134.93 554.16 145.05
+P15-05,15,5,Thirra,Fe,wt%,47.02,150,Numeric,85.46 148.37 108.04 158.49
+P15-05,15,5,Thirra,S,wt%,52.75,150,Numeric,118.82 148.37 141.40 158.49
+P15-05,15,5,Thirra,Cu,ppm,-,500,Below limit,163.10 148.37 166.42 158.49
+P15-05,15,5,Thirra,Zn,ppm,-,200,Below limit,196.49 148.37 199.81 158.49
+P15-05,15,5,Thirra,Pb,ppm,770,400,Numeric,222.05 148.37 237.11 158.49
+P15-05,15,5,Thirra,Bi,ppm,-,400,Below limit,257.33 148.37 260.65 158.49
+P15-05,15,5,Thirra,As,ppm,1000,300,Numeric,278.45 148.37 298.55 158.49
+P15-05,15,5,Thirra,Se,ppm,700,300,Numeric,312.07 148.37 327.13 158.49
+P15-05,15,5,Thirra,Co,ppm,1310,200,Numeric,340.63 148.37 360.73 158.49
+P15-05,15,5,Thirra,Ni,ppm,-,100,Below limit,379.99 148.37 383.31 158.49
+P15-05,15,5,Thirra,Te,ppm,-,150,Below limit,410.23 148.37 413.55 158.49
+P15-05,15,5,Thirra,Ag,ppm,490,300,Numeric,434.47 148.37 449.53 158.49
+P15-05,15,5,Thirra,Au,ppm,-,500,Below limit,472.30 148.37 475.62 158.49
+P15-05,15,5,Thirra,Tl,ppm,-,500,Below limit,503.98 148.37 507.30 158.49
+P15-05,15,5,Thirra,Total,wt%,100.20,,Numeric,526.66 148.37 554.16 158.49
+P15-06,15,6,Thirra,Fe,wt%,47.02,150,Numeric,85.46 161.93 108.04 172.05
+P15-06,15,6,Thirra,S,wt%,53.40,150,Numeric,118.82 161.93 141.40 172.05
+P15-06,15,6,Thirra,Cu,ppm,780,500,Numeric,157.22 161.93 172.28 172.05
+P15-06,15,6,Thirra,Zn,ppm,-,200,Below limit,196.49 161.93 199.81 172.05
+P15-06,15,6,Thirra,Pb,ppm,-,400,Below limit,227.81 161.93 231.13 172.05
+P15-06,15,6,Thirra,Bi,ppm,-,400,Below limit,257.33 161.93 260.65 172.05
+P15-06,15,6,Thirra,As,ppm,710,300,Numeric,280.97 161.93 296.03 172.05
+P15-06,15,6,Thirra,Se,ppm,-,300,Below limit,317.83 161.93 321.15 172.05
+P15-06,15,6,Thirra,Co,ppm,850,200,Numeric,343.15 161.93 358.21 172.05
+P15-06,15,6,Thirra,Ni,ppm,-,100,Below limit,379.99 161.93 383.31 172.05
+P15-06,15,6,Thirra,Te,ppm,-,150,Below limit,410.23 161.93 413.55 172.05
+P15-06,15,6,Thirra,Ag,ppm,-,300,Below limit,440.26 161.93 443.58 172.05
+P15-06,15,6,Thirra,Au,ppm,-,500,Below limit,472.30 161.93 475.62 172.05
+P15-06,15,6,Thirra,Tl,ppm,-,500,Below limit,503.98 161.93 507.30 172.05
+P15-06,15,6,Thirra,Total,wt%,100.71,,Numeric,526.66 161.93 554.16 172.05
+P15-07,15,7,Thirra,Fe,wt%,46.92,150,Numeric,85.46 175.37 108.04 185.49
+P15-07,15,7,Thirra,S,wt%,53.01,150,Numeric,118.82 175.37 141.40 185.49
+P15-07,15,7,Thirra,Cu,ppm,-,500,Below limit,163.10 175.37 166.42 185.49
+P15-07,15,7,Thirra,Zn,ppm,-,200,Below limit,196.49 175.37 199.81 185.49
+P15-07,15,7,Thirra,Pb,ppm,-,400,Below limit,227.81 175.37 231.13 185.49
+P15-07,15,7,Thirra,Bi,ppm,-,400,Below limit,257.33 175.37 260.65 185.49
+P15-07,15,7,Thirra,As,ppm,-,300,Below limit,286.73 175.37 290.05 185.49
+P15-07,15,7,Thirra,Se,ppm,-,300,Below limit,317.83 175.37 321.15 185.49
+P15-07,15,7,Thirra,Co,ppm,1190,200,Numeric,340.63 175.37 360.73 185.49
+P15-07,15,7,Thirra,Ni,ppm,-,100,Below limit,379.99 175.37 383.31 185.49
+P15-07,15,7,Thirra,Te,ppm,-,150,Below limit,410.23 175.37 413.55 185.49
+P15-07,15,7,Thirra,Ag,ppm,-,300,Below limit,440.26 175.37 443.58 185.49
+P15-07,15,7,Thirra,Au,ppm,780,500,Numeric,466.54 175.37 481.60 185.49
+P15-07,15,7,Thirra,Tl,ppm,-,500,Below limit,503.98 175.37 507.30 185.49
+P15-07,15,7,Thirra,Total,wt%,100.21,,Numeric,526.66 175.37 554.16 185.49
+P15-08,15,8,Thirra,Fe,wt%,47.33,150,Numeric,85.46 188.93 108.04 199.05
+P15-08,15,8,Thirra,S,wt%,53.14,150,Numeric,118.82 188.93 141.40 199.05
+P15-08,15,8,Thirra,Cu,ppm,620,500,Numeric,157.22 188.93 172.28 199.05
+P15-08,15,8,Thirra,Zn,ppm,-,200,Below limit,196.49 188.93 199.81 199.05
+P15-08,15,8,Thirra,Pb,ppm,-,400,Below limit,227.81 188.93 231.13 199.05
+P15-08,15,8,Thirra,Bi,ppm,-,400,Below limit,257.33 188.93 260.65 199.05
+P15-08,15,8,Thirra,As,ppm,610,300,Numeric,280.97 188.93 296.03 199.05
+P15-08,15,8,Thirra,Se,ppm,-,300,Below limit,317.83 188.93 321.15 199.05
+P15-08,15,8,Thirra,Co,ppm,820,200,Numeric,343.15 188.93 358.21 199.05
+P15-08,15,8,Thirra,Ni,ppm,-,100,Below limit,379.99 188.93 383.31 199.05
+P15-08,15,8,Thirra,Te,ppm,-,150,Below limit,410.23 188.93 413.55 199.05
+P15-08,15,8,Thirra,Ag,ppm,-,300,Below limit,440.26 188.93 443.58 199.05
+P15-08,15,8,Thirra,Au,ppm,530,500,Numeric,466.54 188.93 481.60 199.05
+P15-08,15,8,Thirra,Tl,ppm,-,500,Below limit,503.98 188.93 507.30 199.05
+P15-08,15,8,Thirra,Total,wt%,100.75,,Numeric,526.66 188.93 554.16 199.05
+P15-09,15,9,Thirra,Fe,wt%,46.81,150,Numeric,85.46 202.37 108.04 212.49
+P15-09,15,9,Thirra,S,wt%,52.54,150,Numeric,118.82 202.37 141.40 212.49
+P15-09,15,9,Thirra,Cu,ppm,1480,500,Numeric,154.70 202.37 174.80 212.49
+P15-09,15,9,Thirra,Zn,ppm,-,200,Below limit,196.49 202.37 199.81 212.49
+P15-09,15,9,Thirra,Pb,ppm,-,400,Below limit,227.81 202.37 231.13 212.49
+P15-09,15,9,Thirra,Bi,ppm,-,400,Below limit,257.33 202.37 260.65 212.49
+P15-09,15,9,Thirra,As,ppm,-,300,Below limit,286.73 202.37 290.05 212.49
+P15-09,15,9,Thirra,Se,ppm,-,300,Below limit,317.83 202.37 321.15 212.49
+P15-09,15,9,Thirra,Co,ppm,1560,200,Numeric,340.63 202.37 360.73 212.49
+P15-09,15,9,Thirra,Ni,ppm,-,100,Below limit,379.99 202.37 383.31 212.49
+P15-09,15,9,Thirra,Te,ppm,-,150,Below limit,410.23 202.37 413.55 212.49
+P15-09,15,9,Thirra,Ag,ppm,-,300,Below limit,440.26 202.37 443.58 212.49
+P15-09,15,9,Thirra,Au,ppm,-,500,Below limit,472.30 202.37 475.62 212.49
+P15-09,15,9,Thirra,Tl,ppm,-,500,Below limit,503.98 202.37 507.30 212.49
+P15-09,15,9,Thirra,Total,wt%,99.66,,Numeric,529.06 202.37 551.64 212.49
+P15-10,15,10,Thirra,Fe,wt%,46.41,150,Numeric,85.46 215.93 108.04 226.05
+P15-10,15,10,Thirra,S,wt%,52.81,150,Numeric,118.82 215.93 141.40 226.05
+P15-10,15,10,Thirra,Cu,ppm,-,500,Below limit,163.10 215.93 166.42 226.05
+P15-10,15,10,Thirra,Zn,ppm,-,200,Below limit,196.49 215.93 199.81 226.05
+P15-10,15,10,Thirra,Pb,ppm,-,400,Below limit,227.81 215.93 231.13 226.05
+P15-10,15,10,Thirra,Bi,ppm,-,400,Below limit,257.33 215.93 260.65 226.05
+P15-10,15,10,Thirra,As,ppm,520,300,Numeric,280.97 215.93 296.03 226.05
+P15-10,15,10,Thirra,Se,ppm,-,300,Below limit,317.83 215.93 321.15 226.05
+P15-10,15,10,Thirra,Co,ppm,1280,200,Numeric,340.63 215.93 360.73 226.05
+P15-10,15,10,Thirra,Ni,ppm,-,100,Below limit,379.99 215.93 383.31 226.05
+P15-10,15,10,Thirra,Te,ppm,-,150,Below limit,410.23 215.93 413.55 226.05
+P15-10,15,10,Thirra,Ag,ppm,-,300,Below limit,440.26 215.93 443.58 226.05
+P15-10,15,10,Thirra,Au,ppm,-,500,Below limit,472.30 215.93 475.62 226.05
+P15-10,15,10,Thirra,Tl,ppm,-,500,Below limit,503.98 215.93 507.30 226.05
+P15-10,15,10,Thirra,Total,wt%,99.45,,Numeric,529.06 215.93 551.64 226.05
+P15-11,15,11,Thirra,Fe,wt%,46.25,150,Numeric,85.46 229.37 108.04 239.49
+P15-11,15,11,Thirra,S,wt%,52.73,150,Numeric,118.82 229.37 141.40 239.49
+P15-11,15,11,Thirra,Cu,ppm,4660,500,Numeric,154.70 229.37 174.80 239.49
+P15-11,15,11,Thirra,Zn,ppm,-,200,Below limit,196.49 229.37 199.81 239.49
+P15-11,15,11,Thirra,Pb,ppm,-,400,Below limit,227.81 229.37 231.13 239.49
+P15-11,15,11,Thirra,Bi,ppm,-,400,Below limit,257.33 229.37 260.65 239.49
+P15-11,15,11,Thirra,As,ppm,-,300,Below limit,286.73 229.37 290.05 239.49
+P15-11,15,11,Thirra,Se,ppm,710,300,Numeric,312.07 229.37 327.13 239.49
+P15-11,15,11,Thirra,Co,ppm,910,200,Numeric,343.15 229.37 358.21 239.49
+P15-11,15,11,Thirra,Ni,ppm,-,100,Below limit,379.99 229.37 383.31 239.49
+P15-11,15,11,Thirra,Te,ppm,-,150,Below limit,410.23 229.37 413.55 239.49
+P15-11,15,11,Thirra,Ag,ppm,-,300,Below limit,440.26 229.37 443.58 239.49
+P15-11,15,11,Thirra,Au,ppm,-,500,Below limit,472.30 229.37 475.62 239.49
+P15-11,15,11,Thirra,Tl,ppm,-,500,Below limit,503.98 229.37 507.30 239.49
+P15-11,15,11,Thirra,Total,wt%,99.61,,Numeric,529.06 229.37 551.64 239.49
+P15-12,15,12,Thirra,Fe,wt%,46.19,150,Numeric,85.46 242.81 108.04 252.93
+P15-12,15,12,Thirra,S,wt%,52.92,150,Numeric,118.82 242.81 141.40 252.93
+P15-12,15,12,Thirra,Cu,ppm,5360,500,Numeric,154.70 242.81 174.80 252.93
+P15-12,15,12,Thirra,Zn,ppm,-,200,Below limit,196.49 242.81 199.81 252.93
+P15-12,15,12,Thirra,Pb,ppm,-,400,Below limit,227.81 242.81 231.13 252.93
+P15-12,15,12,Thirra,Bi,ppm,-,400,Below limit,257.33 242.81 260.65 252.93
+P15-12,15,12,Thirra,As,ppm,-,300,Below limit,286.73 242.81 290.05 252.93
+P15-12,15,12,Thirra,Se,ppm,510,300,Numeric,312.07 242.81 327.13 252.93
+P15-12,15,12,Thirra,Co,ppm,520,200,Numeric,343.15 242.81 358.21 252.93
+P15-12,15,12,Thirra,Ni,ppm,-,100,Below limit,379.99 242.81 383.31 252.93
+P15-12,15,12,Thirra,Te,ppm,190,150,Numeric,404.35 242.81 419.41 252.93
+P15-12,15,12,Thirra,Ag,ppm,-,300,Below limit,440.26 242.81 443.58 252.93
+P15-12,15,12,Thirra,Au,ppm,-,500,Below limit,472.30 242.81 475.62 252.93
+P15-12,15,12,Thirra,Tl,ppm,-,500,Below limit,503.98 242.81 507.30 252.93
+P15-12,15,12,Thirra,Total,wt%,99.82,,Numeric,529.06 242.81 551.64 252.93
+P15-13,15,13,Thirra,Fe,wt%,46.14,150,Numeric,85.46 256.40 108.04 266.52
+P15-13,15,13,Thirra,S,wt%,52.30,150,Numeric,118.82 256.40 141.40 266.52
+P15-13,15,13,Thirra,Cu,ppm,6050,500,Numeric,154.70 256.40 174.80 266.52
+P15-13,15,13,Thirra,Zn,ppm,-,200,Below limit,196.49 256.40 199.81 266.52
+P15-13,15,13,Thirra,Pb,ppm,-,400,Below limit,227.81 256.40 231.13 266.52
+P15-13,15,13,Thirra,Bi,ppm,-,400,Below limit,257.33 256.40 260.65 266.52
+P15-13,15,13,Thirra,As,ppm,-,300,Below limit,286.73 256.40 290.05 266.52
+P15-13,15,13,Thirra,Se,ppm,-,300,Below limit,317.83 256.40 321.15 266.52
+P15-13,15,13,Thirra,Co,ppm,680,200,Numeric,343.15 256.40 358.21 266.52
+P15-13,15,13,Thirra,Ni,ppm,-,100,Below limit,379.99 256.40 383.31 266.52
+P15-13,15,13,Thirra,Te,ppm,-,150,Below limit,410.23 256.40 413.55 266.52
+P15-13,15,13,Thirra,Ag,ppm,-,300,Below limit,440.26 256.40 443.58 266.52
+P15-13,15,13,Thirra,Au,ppm,-,500,Below limit,472.30 256.40 475.62 266.52
+P15-13,15,13,Thirra,Tl,ppm,-,500,Below limit,503.98 256.40 507.30 266.52
+P15-13,15,13,Thirra,Total,wt%,99.14,,Numeric,529.06 256.40 551.64 266.52
+P15-14,15,14,Thirra,Fe,wt%,47.08,150,Numeric,85.46 269.84 108.04 279.96
+P15-14,15,14,Thirra,S,wt%,52.84,150,Numeric,118.82 269.84 141.40 279.96
+P15-14,15,14,Thirra,Cu,ppm,-,500,Below limit,163.10 269.84 166.42 279.96
+P15-14,15,14,Thirra,Zn,ppm,-,200,Below limit,196.49 269.84 199.81 279.96
+P15-14,15,14,Thirra,Pb,ppm,-,400,Below limit,227.81 269.84 231.13 279.96
+P15-14,15,14,Thirra,Bi,ppm,-,400,Below limit,257.33 269.84 260.65 279.96
+P15-14,15,14,Thirra,As,ppm,400,300,Numeric,280.97 269.84 296.03 279.96
+P15-14,15,14,Thirra,Se,ppm,-,300,Below limit,317.83 269.84 321.15 279.96
+P15-14,15,14,Thirra,Co,ppm,500,200,Numeric,343.15 269.84 358.21 279.96
+P15-14,15,14,Thirra,Ni,ppm,-,100,Below limit,379.99 269.84 383.31 279.96
+P15-14,15,14,Thirra,Te,ppm,-,150,Below limit,410.23 269.84 413.55 279.96
+P15-14,15,14,Thirra,Ag,ppm,-,300,Below limit,440.26 269.84 443.58 279.96
+P15-14,15,14,Thirra,Au,ppm,-,500,Below limit,472.30 269.84 475.62 279.96
+P15-14,15,14,Thirra,Tl,ppm,-,500,Below limit,503.98 269.84 507.30 279.96
+P15-14,15,14,Thirra,Total,wt%,100.01,,Numeric,526.66 269.84 554.16 279.96
+P15-15,15,15,Thirra,Fe,wt%,47.03,150,Numeric,85.46 283.40 108.04 293.52
+P15-15,15,15,Thirra,S,wt%,52.95,150,Numeric,118.82 283.40 141.40 293.52
+P15-15,15,15,Thirra,Cu,ppm,-,500,Below limit,163.10 283.40 166.42 293.52
+P15-15,15,15,Thirra,Zn,ppm,-,200,Below limit,196.49 283.40 199.81 293.52
+P15-15,15,15,Thirra,Pb,ppm,-,400,Below limit,227.81 283.40 231.13 293.52
+P15-15,15,15,Thirra,Bi,ppm,-,400,Below limit,257.33 283.40 260.65 293.52
+P15-15,15,15,Thirra,As,ppm,-,300,Below limit,286.73 283.40 290.05 293.52
+P15-15,15,15,Thirra,Se,ppm,740,300,Numeric,312.07 283.40 327.13 293.52
+P15-15,15,15,Thirra,Co,ppm,880,200,Numeric,343.15 283.40 358.21 293.52
+P15-15,15,15,Thirra,Ni,ppm,-,100,Below limit,379.99 283.40 383.31 293.52
+P15-15,15,15,Thirra,Te,ppm,390,150,Numeric,404.35 283.40 419.41 293.52
+P15-15,15,15,Thirra,Ag,ppm,-,300,Below limit,440.26 283.40 443.58 293.52
+P15-15,15,15,Thirra,Au,ppm,-,500,Below limit,472.30 283.40 475.62 293.52
+P15-15,15,15,Thirra,Tl,ppm,-,500,Below limit,503.98 283.40 507.30 293.52
+P15-15,15,15,Thirra,Total,wt%,100.25,,Numeric,526.66 283.40 554.16 293.52
+P15-16,15,16,Thirra,Fe,wt%,46.35,150,Numeric,85.46 296.84 108.04 306.96
+P15-16,15,16,Thirra,S,wt%,52.77,150,Numeric,118.82 296.84 141.40 306.96
+P15-16,15,16,Thirra,Cu,ppm,2430,500,Numeric,154.70 296.84 174.80 306.96
+P15-16,15,16,Thirra,Zn,ppm,-,200,Below limit,196.49 296.84 199.81 306.96
+P15-16,15,16,Thirra,Pb,ppm,-,400,Below limit,227.81 296.84 231.13 306.96
+P15-16,15,16,Thirra,Bi,ppm,-,400,Below limit,257.33 296.84 260.65 306.96
+P15-16,15,16,Thirra,As,ppm,-,300,Below limit,286.73 296.84 290.05 306.96
+P15-16,15,16,Thirra,Se,ppm,-,300,Below limit,317.83 296.84 321.15 306.96
+P15-16,15,16,Thirra,Co,ppm,1530,200,Numeric,340.63 296.84 360.73 306.96
+P15-16,15,16,Thirra,Ni,ppm,-,100,Below limit,379.99 296.84 383.31 306.96
+P15-16,15,16,Thirra,Te,ppm,-,150,Below limit,410.23 296.84 413.55 306.96
+P15-16,15,16,Thirra,Ag,ppm,-,300,Below limit,440.26 296.84 443.58 306.96
+P15-16,15,16,Thirra,Au,ppm,-,500,Below limit,472.30 296.84 475.62 306.96
+P15-16,15,16,Thirra,Tl,ppm,-,500,Below limit,503.98 296.84 507.30 306.96
+P15-16,15,16,Thirra,Total,wt%,99.53,,Numeric,529.06 296.84 551.64 306.96
+P15-17,15,17,Thirra,Fe,wt%,46.83,150,Numeric,85.46 310.40 108.04 320.52
+P15-17,15,17,Thirra,S,wt%,52.87,150,Numeric,118.82 310.40 141.40 320.52
+P15-17,15,17,Thirra,Cu,ppm,-,500,Below limit,163.10 310.40 166.42 320.52
+P15-17,15,17,Thirra,Zn,ppm,-,200,Below limit,196.49 310.40 199.81 320.52
+P15-17,15,17,Thirra,Pb,ppm,490,400,Numeric,222.05 310.40 237.11 320.52
+P15-17,15,17,Thirra,Bi,ppm,-,400,Below limit,257.33 310.40 260.65 320.52
+P15-17,15,17,Thirra,As,ppm,-,300,Below limit,286.73 310.40 290.05 320.52
+P15-17,15,17,Thirra,Se,ppm,-,300,Below limit,317.83 310.40 321.15 320.52
+P15-17,15,17,Thirra,Co,ppm,540,200,Numeric,343.15 310.40 358.21 320.52
+P15-17,15,17,Thirra,Ni,ppm,-,100,Below limit,379.99 310.40 383.31 320.52
+P15-17,15,17,Thirra,Te,ppm,-,150,Below limit,410.23 310.40 413.55 320.52
+P15-17,15,17,Thirra,Ag,ppm,-,300,Below limit,440.26 310.40 443.58 320.52
+P15-17,15,17,Thirra,Au,ppm,-,500,Below limit,472.30 310.40 475.62 320.52
+P15-17,15,17,Thirra,Tl,ppm,-,500,Below limit,503.98 310.40 507.30 320.52
+P15-17,15,17,Thirra,Total,wt%,99.80,,Numeric,529.06 310.40 551.64 320.52
+P15-18,15,18,Thirra,Fe,wt%,46.49,150,Numeric,85.46 323.84 108.04 333.96
+P15-18,15,18,Thirra,S,wt%,53.05,150,Numeric,118.82 323.84 141.40 333.96
+P15-18,15,18,Thirra,Cu,ppm,1300,500,Numeric,154.70 323.84 174.80 333.96
+P15-18,15,18,Thirra,Zn,ppm,-,200,Below limit,196.49 323.84 199.81 333.96
+P15-18,15,18,Thirra,Pb,ppm,-,400,Below limit,227.81 323.84 231.13 333.96
+P15-18,15,18,Thirra,Bi,ppm,-,400,Below limit,257.33 323.84 260.65 333.96
+P15-18,15,18,Thirra,As,ppm,670,300,Numeric,280.97 323.84 296.03 333.96
+P15-18,15,18,Thirra,Se,ppm,950,300,Numeric,312.07 323.84 327.13 333.96
+P15-18,15,18,Thirra,Co,ppm,770,200,Numeric,343.15 323.84 358.21 333.96
+P15-18,15,18,Thirra,Ni,ppm,-,100,Below limit,379.99 323.84 383.31 333.96
+P15-18,15,18,Thirra,Te,ppm,260,150,Numeric,404.35 323.84 419.41 333.96
+P15-18,15,18,Thirra,Ag,ppm,760,300,Numeric,434.47 323.84 449.53 333.96
+P15-18,15,18,Thirra,Au,ppm,-,500,Below limit,472.30 323.84 475.62 333.96
+P15-18,15,18,Thirra,Tl,ppm,-,500,Below limit,503.98 323.84 507.30 333.96
+P15-18,15,18,Thirra,Total,wt%,100.04,,Numeric,526.66 323.84 554.16 333.96
+P15-19,15,19,Thirra,Fe,wt%,46.32,150,Numeric,85.46 337.28 108.04 347.40
+P15-19,15,19,Thirra,S,wt%,52.98,150,Numeric,118.82 337.28 141.40 347.40
+P15-19,15,19,Thirra,Cu,ppm,540,500,Numeric,157.22 337.28 172.28 347.40
+P15-19,15,19,Thirra,Zn,ppm,-,200,Below limit,196.49 337.28 199.81 347.40
+P15-19,15,19,Thirra,Pb,ppm,410,400,Numeric,222.05 337.28 237.11 347.40
+P15-19,15,19,Thirra,Bi,ppm,-,400,Below limit,257.33 337.28 260.65 347.40
+P15-19,15,19,Thirra,As,ppm,-,300,Below limit,286.73 337.28 290.05 347.40
+P15-19,15,19,Thirra,Se,ppm,1110,300,Numeric,309.53 337.28 329.63 347.40
+P15-19,15,19,Thirra,Co,ppm,720,200,Numeric,343.15 337.28 358.21 347.40
+P15-19,15,19,Thirra,Ni,ppm,-,100,Below limit,379.99 337.28 383.31 347.40
+P15-19,15,19,Thirra,Te,ppm,-,150,Below limit,410.23 337.28 413.55 347.40
+P15-19,15,19,Thirra,Ag,ppm,-,300,Below limit,440.26 337.28 443.58 347.40
+P15-19,15,19,Thirra,Au,ppm,-,500,Below limit,472.30 337.28 475.62 347.40
+P15-19,15,19,Thirra,Tl,ppm,-,500,Below limit,503.98 337.28 507.30 347.40
+P15-19,15,19,Thirra,Total,wt%,99.60,,Numeric,529.06 337.28 551.64 347.40
+P15-20,15,20,Thirra,Fe,wt%,46.60,150,Numeric,85.46 350.84 108.04 360.96
+P15-20,15,20,Thirra,S,wt%,52.85,150,Numeric,118.82 350.84 141.40 360.96
+P15-20,15,20,Thirra,Cu,ppm,1080,500,Numeric,154.70 350.84 174.80 360.96
+P15-20,15,20,Thirra,Zn,ppm,-,200,Below limit,196.49 350.84 199.81 360.96
+P15-20,15,20,Thirra,Pb,ppm,-,400,Below limit,227.81 350.84 231.13 360.96
+P15-20,15,20,Thirra,Bi,ppm,-,400,Below limit,257.33 350.84 260.65 360.96
+P15-20,15,20,Thirra,As,ppm,-,300,Below limit,286.73 350.84 290.05 360.96
+P15-20,15,20,Thirra,Se,ppm,1060,300,Numeric,309.53 350.84 329.63 360.96
+P15-20,15,20,Thirra,Co,ppm,610,200,Numeric,343.15 350.84 358.21 360.96
+P15-20,15,20,Thirra,Ni,ppm,-,100,Below limit,379.99 350.84 383.31 360.96
+P15-20,15,20,Thirra,Te,ppm,-,150,Below limit,410.23 350.84 413.55 360.96
+P15-20,15,20,Thirra,Ag,ppm,-,300,Below limit,440.26 350.84 443.58 360.96
+P15-20,15,20,Thirra,Au,ppm,-,500,Below limit,472.30 350.84 475.62 360.96
+P15-20,15,20,Thirra,Tl,ppm,-,500,Below limit,503.98 350.84 507.30 360.96
+P15-20,15,20,Thirra,Total,wt%,99.76,,Numeric,529.06 350.84 551.64 360.96
+P15-21,15,21,Thirra,Fe,wt%,46.87,150,Numeric,85.46 364.28 108.04 374.40
+P15-21,15,21,Thirra,S,wt%,52.87,150,Numeric,118.82 364.28 141.40 374.40
+P15-21,15,21,Thirra,Cu,ppm,1980,500,Numeric,154.70 364.28 174.80 374.40
+P15-21,15,21,Thirra,Zn,ppm,-,200,Below limit,196.49 364.28 199.81 374.40
+P15-21,15,21,Thirra,Pb,ppm,-,400,Below limit,227.81 364.28 231.13 374.40
+P15-21,15,21,Thirra,Bi,ppm,-,400,Below limit,257.33 364.28 260.65 374.40
+P15-21,15,21,Thirra,As,ppm,-,300,Below limit,286.73 364.28 290.05 374.40
+P15-21,15,21,Thirra,Se,ppm,-,300,Below limit,317.83 364.28 321.15 374.40
+P15-21,15,21,Thirra,Co,ppm,1330,200,Numeric,340.63 364.28 360.73 374.40
+P15-21,15,21,Thirra,Ni,ppm,100,100,Numeric,374.23 364.28 389.29 374.40
+P15-21,15,21,Thirra,Te,ppm,-,150,Below limit,410.23 364.28 413.55 374.40
+P15-21,15,21,Thirra,Ag,ppm,-,300,Below limit,440.26 364.28 443.58 374.40
+P15-21,15,21,Thirra,Au,ppm,-,500,Below limit,472.30 364.28 475.62 374.40
+P15-21,15,21,Thirra,Tl,ppm,-,500,Below limit,503.98 364.28 507.30 374.40
+P15-21,15,21,Thirra,Total,wt%,100.15,,Numeric,526.66 364.28 554.16 374.40
+P15-22,15,22,Thirra,Fe,wt%,46.85,150,Numeric,85.46 377.84 108.04 387.96
+P15-22,15,22,Thirra,S,wt%,52.86,150,Numeric,118.82 377.84 141.40 387.96
+P15-22,15,22,Thirra,Cu,ppm,510,500,Numeric,157.22 377.84 172.28 387.96
+P15-22,15,22,Thirra,Zn,ppm,-,200,Below limit,196.49 377.84 199.81 387.96
+P15-22,15,22,Thirra,Pb,ppm,-,400,Below limit,227.81 377.84 231.13 387.96
+P15-22,15,22,Thirra,Bi,ppm,-,400,Below limit,257.33 377.84 260.65 387.96
+P15-22,15,22,Thirra,As,ppm,-,300,Below limit,286.73 377.84 290.05 387.96
+P15-22,15,22,Thirra,Se,ppm,-,300,Below limit,317.83 377.84 321.15 387.96
+P15-22,15,22,Thirra,Co,ppm,1120,200,Numeric,340.63 377.84 360.73 387.96
+P15-22,15,22,Thirra,Ni,ppm,-,100,Below limit,379.99 377.84 383.31 387.96
+P15-22,15,22,Thirra,Te,ppm,-,150,Below limit,410.23 377.84 413.55 387.96
+P15-22,15,22,Thirra,Ag,ppm,-,300,Below limit,440.26 377.84 443.58 387.96
+P15-22,15,22,Thirra,Au,ppm,-,500,Below limit,472.30 377.84 475.62 387.96
+P15-22,15,22,Thirra,Tl,ppm,-,500,Below limit,503.98 377.84 507.30 387.96
+P15-22,15,22,Thirra,Total,wt%,99.93,,Numeric,529.06 377.84 551.64 387.96
+P15-23,15,23,Thirra,Fe,wt%,47.61,150,Numeric,85.46 391.28 108.04 401.40
+P15-23,15,23,Thirra,S,wt%,53.06,150,Numeric,118.82 391.28 141.40 401.40
+P15-23,15,23,Thirra,Cu,ppm,-,500,Below limit,163.10 391.28 166.42 401.40
+P15-23,15,23,Thirra,Zn,ppm,-,200,Below limit,196.49 391.28 199.81 401.40
+P15-23,15,23,Thirra,Pb,ppm,-,400,Below limit,227.81 391.28 231.13 401.40
+P15-23,15,23,Thirra,Bi,ppm,-,400,Below limit,257.33 391.28 260.65 401.40
+P15-23,15,23,Thirra,As,ppm,-,300,Below limit,286.73 391.28 290.05 401.40
+P15-23,15,23,Thirra,Se,ppm,560,300,Numeric,312.07 391.28 327.13 401.40
+P15-23,15,23,Thirra,Co,ppm,450,200,Numeric,343.15 391.28 358.21 401.40
+P15-23,15,23,Thirra,Ni,ppm,-,100,Below limit,379.99 391.28 383.31 401.40
+P15-23,15,23,Thirra,Te,ppm,-,150,Below limit,410.23 391.28 413.55 401.40
+P15-23,15,23,Thirra,Ag,ppm,-,300,Below limit,440.26 391.28 443.58 401.40
+P15-23,15,23,Thirra,Au,ppm,-,500,Below limit,472.30 391.28 475.62 401.40
+P15-23,15,23,Thirra,Tl,ppm,-,500,Below limit,503.98 391.28 507.30 401.40
+P15-23,15,23,Thirra,Total,wt%,100.87,,Numeric,526.66 391.28 554.16 401.40
+P15-24,15,24,Thirra,Fe,wt%,46.94,150,Numeric,85.46 404.84 108.04 414.96
+P15-24,15,24,Thirra,S,wt%,52.98,150,Numeric,118.82 404.84 141.40 414.96
+P15-24,15,24,Thirra,Cu,ppm,-,500,Below limit,163.10 404.84 166.42 414.96
+P15-24,15,24,Thirra,Zn,ppm,-,200,Below limit,196.49 404.84 199.81 414.96
+P15-24,15,24,Thirra,Pb,ppm,-,400,Below limit,227.81 404.84 231.13 414.96
+P15-24,15,24,Thirra,Bi,ppm,-,400,Below limit,257.33 404.84 260.65 414.96
+P15-24,15,24,Thirra,As,ppm,430,300,Numeric,280.97 404.84 296.03 414.96
+P15-24,15,24,Thirra,Se,ppm,430,300,Numeric,312.07 404.84 327.13 414.96
+P15-24,15,24,Thirra,Co,ppm,760,200,Numeric,343.15 404.84 358.21 414.96
+P15-24,15,24,Thirra,Ni,ppm,120,100,Numeric,374.23 404.84 389.29 414.96
+P15-24,15,24,Thirra,Te,ppm,-,150,Below limit,410.23 404.84 413.55 414.96
+P15-24,15,24,Thirra,Ag,ppm,-,300,Below limit,440.26 404.84 443.58 414.96
+P15-24,15,24,Thirra,Au,ppm,-,500,Below limit,472.30 404.84 475.62 414.96
+P15-24,15,24,Thirra,Tl,ppm,-,500,Below limit,503.98 404.84 507.30 414.96
+P15-24,15,24,Thirra,Total,wt%,100.11,,Numeric,526.66 404.84 554.16 414.96
+P15-25,15,25,Thirra,Fe,wt%,46.32,150,Numeric,85.46 418.28 108.04 428.40
+P15-25,15,25,Thirra,S,wt%,53.64,150,Numeric,118.82 418.28 141.40 428.40
+P15-25,15,25,Thirra,Cu,ppm,-,500,Below limit,163.10 418.28 166.42 428.40
+P15-25,15,25,Thirra,Zn,ppm,-,200,Below limit,196.49 418.28 199.81 428.40
+P15-25,15,25,Thirra,Pb,ppm,-,400,Below limit,227.81 418.28 231.13 428.40
+P15-25,15,25,Thirra,Bi,ppm,-,400,Below limit,257.33 418.28 260.65 428.40
+P15-25,15,25,Thirra,As,ppm,380,300,Numeric,280.97 418.28 296.03 428.40
+P15-25,15,25,Thirra,Se,ppm,-,300,Below limit,317.83 418.28 321.15 428.40
+P15-25,15,25,Thirra,Co,ppm,410,200,Numeric,343.15 418.28 358.21 428.40
+P15-25,15,25,Thirra,Ni,ppm,-,100,Below limit,379.99 418.28 383.31 428.40
+P15-25,15,25,Thirra,Te,ppm,170,150,Numeric,404.35 418.28 419.41 428.40
+P15-25,15,25,Thirra,Ag,ppm,340,300,Numeric,434.47 418.28 449.53 428.40
+P15-25,15,25,Thirra,Au,ppm,-,500,Below limit,472.30 418.28 475.62 428.40
+P15-25,15,25,Thirra,Tl,ppm,-,500,Below limit,503.98 418.28 507.30 428.40
+P15-25,15,25,Thirra,Total,wt%,100.09,,Numeric,526.66 418.28 554.16 428.40
+P15-26,15,26,Thirra,Fe,wt%,46.25,150,Numeric,85.46 431.72 108.04 441.84
+P15-26,15,26,Thirra,S,wt%,52.70,150,Numeric,118.82 431.72 141.40 441.84
+P15-26,15,26,Thirra,Cu,ppm,-,500,Below limit,163.10 431.72 166.42 441.84
+P15-26,15,26,Thirra,Zn,ppm,-,200,Below limit,196.49 431.72 199.81 441.84
+P15-26,15,26,Thirra,Pb,ppm,-,400,Below limit,227.81 431.72 231.13 441.84
+P15-26,15,26,Thirra,Bi,ppm,-,400,Below limit,257.33 431.72 260.65 441.84
+P15-26,15,26,Thirra,As,ppm,1140,300,Numeric,278.45 431.72 298.55 441.84
+P15-26,15,26,Thirra,Se,ppm,-,300,Below limit,317.83 431.72 321.15 441.84
+P15-26,15,26,Thirra,Co,ppm,570,200,Numeric,343.15 431.72 358.21 441.84
+P15-26,15,26,Thirra,Ni,ppm,-,100,Below limit,379.99 431.72 383.31 441.84
+P15-26,15,26,Thirra,Te,ppm,-,150,Below limit,410.23 431.72 413.55 441.84
+P15-26,15,26,Thirra,Ag,ppm,-,300,Below limit,440.26 431.72 443.58 441.84
+P15-26,15,26,Thirra,Au,ppm,-,500,Below limit,472.30 431.72 475.62 441.84
+P15-26,15,26,Thirra,Tl,ppm,-,500,Below limit,503.98 431.72 507.30 441.84
+P15-26,15,26,Thirra,Total,wt%,99.17,,Numeric,529.06 431.72 551.64 441.84
+P15-27,15,27,Thirra,Fe,wt%,46.07,150,Numeric,85.46 445.30 108.04 455.42
+P15-27,15,27,Thirra,S,wt%,52.90,150,Numeric,118.82 445.30 141.40 455.42
+P15-27,15,27,Thirra,Cu,ppm,-,500,Below limit,163.10 445.30 166.42 455.42
+P15-27,15,27,Thirra,Zn,ppm,-,200,Below limit,196.49 445.30 199.81 455.42
+P15-27,15,27,Thirra,Pb,ppm,-,400,Below limit,227.81 445.30 231.13 455.42
+P15-27,15,27,Thirra,Bi,ppm,-,400,Below limit,257.33 445.30 260.65 455.42
+P15-27,15,27,Thirra,As,ppm,400,300,Numeric,280.97 445.30 296.03 455.42
+P15-27,15,27,Thirra,Se,ppm,-,300,Below limit,317.83 445.30 321.15 455.42
+P15-27,15,27,Thirra,Co,ppm,-,200,Below limit,348.91 445.30 352.23 455.42
+P15-27,15,27,Thirra,Ni,ppm,-,100,Below limit,379.99 445.30 383.31 455.42
+P15-27,15,27,Thirra,Te,ppm,-,150,Below limit,410.23 445.30 413.55 455.42
+P15-27,15,27,Thirra,Ag,ppm,-,300,Below limit,440.26 445.30 443.58 455.42
+P15-27,15,27,Thirra,Au,ppm,730,500,Numeric,466.54 445.30 481.60 455.42
+P15-27,15,27,Thirra,Tl,ppm,-,500,Below limit,503.98 445.30 507.30 455.42
+P15-27,15,27,Thirra,Total,wt%,99.14,,Numeric,529.06 445.30 551.64 455.42
+P15-28,15,28,Thirra,Fe,wt%,46.61,150,Numeric,85.46 458.74 108.04 468.86
+P15-28,15,28,Thirra,S,wt%,53.55,150,Numeric,118.82 458.74 141.40 468.86
+P15-28,15,28,Thirra,Cu,ppm,1190,500,Numeric,154.70 458.74 174.80 468.86
+P15-28,15,28,Thirra,Zn,ppm,-,200,Below limit,196.49 458.74 199.81 468.86
+P15-28,15,28,Thirra,Pb,ppm,-,400,Below limit,227.81 458.74 231.13 468.86
+P15-28,15,28,Thirra,Bi,ppm,-,400,Below limit,257.33 458.74 260.65 468.86
+P15-28,15,28,Thirra,As,ppm,-,300,Below limit,286.73 458.74 290.05 468.86
+P15-28,15,28,Thirra,Se,ppm,-,300,Below limit,317.83 458.74 321.15 468.86
+P15-28,15,28,Thirra,Co,ppm,1470,200,Numeric,340.63 458.74 360.73 468.86
+P15-28,15,28,Thirra,Ni,ppm,-,100,Below limit,379.99 458.74 383.31 468.86
+P15-28,15,28,Thirra,Te,ppm,-,150,Below limit,410.23 458.74 413.55 468.86
+P15-28,15,28,Thirra,Ag,ppm,400,300,Numeric,434.47 458.74 449.53 468.86
+P15-28,15,28,Thirra,Au,ppm,-,500,Below limit,472.30 458.74 475.62 468.86
+P15-28,15,28,Thirra,Tl,ppm,-,500,Below limit,503.98 458.74 507.30 468.86
+P15-28,15,28,Thirra,Total,wt%,100.50,,Numeric,526.66 458.74 554.16 468.86
+P15-29,15,29,Thirra,Fe,wt%,47.52,150,Numeric,85.46 472.30 108.04 482.42
+P15-29,15,29,Thirra,S,wt%,52.75,150,Numeric,118.82 472.30 141.40 482.42
+P15-29,15,29,Thirra,Cu,ppm,4800,500,Numeric,154.70 472.30 174.80 482.42
+P15-29,15,29,Thirra,Zn,ppm,250,200,Numeric,190.73 472.30 205.79 482.42
+P15-29,15,29,Thirra,Pb,ppm,-,400,Below limit,227.81 472.30 231.13 482.42
+P15-29,15,29,Thirra,Bi,ppm,-,400,Below limit,257.33 472.30 260.65 482.42
+P15-29,15,29,Thirra,As,ppm,-,300,Below limit,286.73 472.30 290.05 482.42
+P15-29,15,29,Thirra,Se,ppm,-,300,Below limit,317.83 472.30 321.15 482.42
+P15-29,15,29,Thirra,Co,ppm,2340,200,Numeric,340.63 472.30 360.73 482.42
+P15-29,15,29,Thirra,Ni,ppm,-,100,Below limit,379.99 472.30 383.31 482.42
+P15-29,15,29,Thirra,Te,ppm,-,150,Below limit,410.23 472.30 413.55 482.42
+P15-29,15,29,Thirra,Ag,ppm,-,300,Below limit,440.26 472.30 443.58 482.42
+P15-29,15,29,Thirra,Au,ppm,-,500,Below limit,472.30 472.30 475.62 482.42
+P15-29,15,29,Thirra,Tl,ppm,-,500,Below limit,503.98 472.30 507.30 482.42
+P15-29,15,29,Thirra,Total,wt%,101.05,,Numeric,526.66 472.30 554.16 482.42
+P15-30,15,30,Thirra,Fe,wt%,46.72,150,Numeric,85.46 485.74 108.04 495.86
+P15-30,15,30,Thirra,S,wt%,52.57,150,Numeric,118.82 485.74 141.40 495.86
+P15-30,15,30,Thirra,Cu,ppm,2550,500,Numeric,154.70 485.74 174.80 495.86
+P15-30,15,30,Thirra,Zn,ppm,-,200,Below limit,196.49 485.74 199.81 495.86
+P15-30,15,30,Thirra,Pb,ppm,-,400,Below limit,227.81 485.74 231.13 495.86
+P15-30,15,30,Thirra,Bi,ppm,-,400,Below limit,257.33 485.74 260.65 495.86
+P15-30,15,30,Thirra,As,ppm,-,300,Below limit,286.73 485.74 290.05 495.86
+P15-30,15,30,Thirra,Se,ppm,-,300,Below limit,317.83 485.74 321.15 495.86
+P15-30,15,30,Thirra,Co,ppm,1190,200,Numeric,340.63 485.74 360.73 495.86
+P15-30,15,30,Thirra,Ni,ppm,100,100,Numeric,374.23 485.74 389.29 495.86
+P15-30,15,30,Thirra,Te,ppm,-,150,Below limit,410.23 485.74 413.55 495.86
+P15-30,15,30,Thirra,Ag,ppm,-,300,Below limit,440.26 485.74 443.58 495.86
+P15-30,15,30,Thirra,Au,ppm,-,500,Below limit,472.30 485.74 475.62 495.86
+P15-30,15,30,Thirra,Tl,ppm,-,500,Below limit,503.98 485.74 507.30 495.86
+P15-30,15,30,Thirra,Total,wt%,99.69,,Numeric,529.06 485.74 551.64 495.86
+P15-31,15,31,Thirra,Fe,wt%,46.27,150,Numeric,85.46 499.30 108.04 509.42
+P15-31,15,31,Thirra,S,wt%,53.59,150,Numeric,118.82 499.30 141.40 509.42
+P15-31,15,31,Thirra,Cu,ppm,-,500,Below limit,163.10 499.30 166.42 509.42
+P15-31,15,31,Thirra,Zn,ppm,-,200,Below limit,196.49 499.30 199.81 509.42
+P15-31,15,31,Thirra,Pb,ppm,-,400,Below limit,227.81 499.30 231.13 509.42
+P15-31,15,31,Thirra,Bi,ppm,-,400,Below limit,257.33 499.30 260.65 509.42
+P15-31,15,31,Thirra,As,ppm,-,300,Below limit,286.73 499.30 290.05 509.42
+P15-31,15,31,Thirra,Se,ppm,-,300,Below limit,317.83 499.30 321.15 509.42
+P15-31,15,31,Thirra,Co,ppm,950,200,Numeric,343.15 499.30 358.21 509.42
+P15-31,15,31,Thirra,Ni,ppm,-,100,Below limit,379.99 499.30 383.31 509.42
+P15-31,15,31,Thirra,Te,ppm,-,150,Below limit,410.23 499.30 413.55 509.42
+P15-31,15,31,Thirra,Ag,ppm,-,300,Below limit,440.26 499.30 443.58 509.42
+P15-31,15,31,Thirra,Au,ppm,-,500,Below limit,472.30 499.30 475.62 509.42
+P15-31,15,31,Thirra,Tl,ppm,-,500,Below limit,503.98 499.30 507.30 509.42
+P15-31,15,31,Thirra,Total,wt%,99.97,,Numeric,529.06 499.30 551.64 509.42
+P15-32,15,32,Thirra,Fe,wt%,46.41,150,Numeric,85.46 512.74 108.04 522.86
+P15-32,15,32,Thirra,S,wt%,53.53,150,Numeric,118.82 512.74 141.40 522.86
+P15-32,15,32,Thirra,Cu,ppm,-,500,Below limit,163.10 512.74 166.42 522.86
+P15-32,15,32,Thirra,Zn,ppm,-,200,Below limit,196.49 512.74 199.81 522.86
+P15-32,15,32,Thirra,Pb,ppm,-,400,Below limit,227.81 512.74 231.13 522.86
+P15-32,15,32,Thirra,Bi,ppm,-,400,Below limit,257.33 512.74 260.65 522.86
+P15-32,15,32,Thirra,As,ppm,310,300,Numeric,280.97 512.74 296.03 522.86
+P15-32,15,32,Thirra,Se,ppm,-,300,Below limit,317.83 512.74 321.15 522.86
+P15-32,15,32,Thirra,Co,ppm,600,200,Numeric,343.15 512.74 358.21 522.86
+P15-32,15,32,Thirra,Ni,ppm,-,100,Below limit,379.99 512.74 383.31 522.86
+P15-32,15,32,Thirra,Te,ppm,-,150,Below limit,410.23 512.74 413.55 522.86
+P15-32,15,32,Thirra,Ag,ppm,-,300,Below limit,440.26 512.74 443.58 522.86
+P15-32,15,32,Thirra,Au,ppm,670,500,Numeric,466.54 512.74 481.60 522.86
+P15-32,15,32,Thirra,Tl,ppm,-,500,Below limit,503.98 512.74 507.30 522.86
+P15-32,15,32,Thirra,Total,wt%,100.13,,Numeric,526.66 512.74 554.16 522.86
+P15-33,15,33,Thirra,Fe,wt%,46.34,150,Numeric,85.46 526.18 108.04 536.30
+P15-33,15,33,Thirra,S,wt%,53.02,150,Numeric,118.82 526.18 141.40 536.30
+P15-33,15,33,Thirra,Cu,ppm,-,500,Below limit,163.10 526.18 166.42 536.30
+P15-33,15,33,Thirra,Zn,ppm,-,200,Below limit,196.49 526.18 199.81 536.30
+P15-33,15,33,Thirra,Pb,ppm,620,400,Numeric,222.05 526.18 237.11 536.30
+P15-33,15,33,Thirra,Bi,ppm,-,400,Below limit,257.33 526.18 260.65 536.30
+P15-33,15,33,Thirra,As,ppm,500,300,Numeric,280.97 526.18 296.03 536.30
+P15-33,15,33,Thirra,Se,ppm,-,300,Below limit,317.83 526.18 321.15 536.30
+P15-33,15,33,Thirra,Co,ppm,520,200,Numeric,343.15 526.18 358.21 536.30
+P15-33,15,33,Thirra,Ni,ppm,-,100,Below limit,379.99 526.18 383.31 536.30
+P15-33,15,33,Thirra,Te,ppm,-,150,Below limit,410.23 526.18 413.55 536.30
+P15-33,15,33,Thirra,Ag,ppm,-,300,Below limit,440.26 526.18 443.58 536.30
+P15-33,15,33,Thirra,Au,ppm,770,500,Numeric,466.54 526.18 481.60 536.30
+P15-33,15,33,Thirra,Tl,ppm,-,500,Below limit,503.98 526.18 507.30 536.30
+P15-33,15,33,Thirra,Total,wt%,99.63,,Numeric,529.06 526.18 551.64 536.30
+P15-34,15,34,Thirra,Fe,wt%,46.72,150,Numeric,85.46 539.74 108.04 549.86
+P15-34,15,34,Thirra,S,wt%,53.48,150,Numeric,118.82 539.74 141.40 549.86
+P15-34,15,34,Thirra,Cu,ppm,530,500,Numeric,157.22 539.74 172.28 549.86
+P15-34,15,34,Thirra,Zn,ppm,-,200,Below limit,196.49 539.74 199.81 549.86
+P15-34,15,34,Thirra,Pb,ppm,-,400,Below limit,227.81 539.74 231.13 549.86
+P15-34,15,34,Thirra,Bi,ppm,-,400,Below limit,257.33 539.74 260.65 549.86
+P15-34,15,34,Thirra,As,ppm,440,300,Numeric,280.97 539.74 296.03 549.86
+P15-34,15,34,Thirra,Se,ppm,820,300,Numeric,312.07 539.74 327.13 549.86
+P15-34,15,34,Thirra,Co,ppm,-,200,Below limit,348.91 539.74 352.23 549.86
+P15-34,15,34,Thirra,Ni,ppm,-,100,Below limit,379.99 539.74 383.31 549.86
+P15-34,15,34,Thirra,Te,ppm,-,150,Below limit,410.23 539.74 413.55 549.86
+P15-34,15,34,Thirra,Ag,ppm,-,300,Below limit,440.26 539.74 443.58 549.86
+P15-34,15,34,Thirra,Au,ppm,-,500,Below limit,472.30 539.74 475.62 549.86
+P15-34,15,34,Thirra,Tl,ppm,-,500,Below limit,503.98 539.74 507.30 549.86
+P15-34,15,34,Thirra,Total,wt%,100.41,,Numeric,526.66 539.74 554.16 549.86
+P15-35,15,35,Thirra,Fe,wt%,46.78,150,Numeric,85.46 553.18 108.04 563.30
+P15-35,15,35,Thirra,S,wt%,52.69,150,Numeric,118.82 553.18 141.40 563.30
+P15-35,15,35,Thirra,Cu,ppm,510,500,Numeric,157.22 553.18 172.28 563.30
+P15-35,15,35,Thirra,Zn,ppm,-,200,Below limit,196.49 553.18 199.81 563.30
+P15-35,15,35,Thirra,Pb,ppm,-,400,Below limit,227.81 553.18 231.13 563.30
+P15-35,15,35,Thirra,Bi,ppm,-,400,Below limit,257.33 553.18 260.65 563.30
+P15-35,15,35,Thirra,As,ppm,440,300,Numeric,280.97 553.18 296.03 563.30
+P15-35,15,35,Thirra,Se,ppm,970,300,Numeric,312.07 553.18 327.13 563.30
+P15-35,15,35,Thirra,Co,ppm,820,200,Numeric,343.15 553.18 358.21 563.30
+P15-35,15,35,Thirra,Ni,ppm,-,100,Below limit,379.99 553.18 383.31 563.30
+P15-35,15,35,Thirra,Te,ppm,-,150,Below limit,410.23 553.18 413.55 563.30
+P15-35,15,35,Thirra,Ag,ppm,-,300,Below limit,440.26 553.18 443.58 563.30
+P15-35,15,35,Thirra,Au,ppm,920,500,Numeric,466.54 553.18 481.60 563.30
+P15-35,15,35,Thirra,Tl,ppm,-,500,Below limit,503.98 553.18 507.30 563.30
+P15-35,15,35,Thirra,Total,wt%,99.85,,Numeric,529.06 553.18 551.64 563.30
+P15-36,15,36,Thirra,Fe,wt%,47.05,150,Numeric,85.46 566.74 108.04 576.86
+P15-36,15,36,Thirra,S,wt%,52.47,150,Numeric,118.82 566.74 141.40 576.86
+P15-36,15,36,Thirra,Cu,ppm,510,500,Numeric,157.22 566.74 172.28 576.86
+P15-36,15,36,Thirra,Zn,ppm,-,200,Below limit,196.49 566.74 199.81 576.86
+P15-36,15,36,Thirra,Pb,ppm,870,400,Numeric,222.05 566.74 237.11 576.86
+P15-36,15,36,Thirra,Bi,ppm,-,400,Below limit,257.33 566.74 260.65 576.86
+P15-36,15,36,Thirra,As,ppm,-,300,Below limit,286.73 566.74 290.05 576.86
+P15-36,15,36,Thirra,Se,ppm,2420,300,Numeric,309.53 566.74 329.63 576.86
+P15-36,15,36,Thirra,Co,ppm,2510,200,Numeric,340.63 566.74 360.73 576.86
+P15-36,15,36,Thirra,Ni,ppm,-,100,Below limit,379.99 566.74 383.31 576.86
+P15-36,15,36,Thirra,Te,ppm,-,150,Below limit,410.23 566.74 413.55 576.86
+P15-36,15,36,Thirra,Ag,ppm,-,300,Below limit,440.26 566.74 443.58 576.86
+P15-36,15,36,Thirra,Au,ppm,720,500,Numeric,466.54 566.74 481.60 576.86
+P15-36,15,36,Thirra,Tl,ppm,-,500,Below limit,503.98 566.74 507.30 576.86
+P15-36,15,36,Thirra,Total,wt%,100.25,,Numeric,526.66 566.74 554.16 576.86
+P15-37,15,37,Thirra,Fe,wt%,46.99,150,Numeric,85.46 580.18 108.04 590.30
+P15-37,15,37,Thirra,S,wt%,53.08,150,Numeric,118.82 580.18 141.40 590.30
+P15-37,15,37,Thirra,Cu,ppm,570,500,Numeric,157.22 580.18 172.28 590.30
+P15-37,15,37,Thirra,Zn,ppm,-,200,Below limit,196.49 580.18 199.81 590.30
+P15-37,15,37,Thirra,Pb,ppm,700,400,Numeric,222.05 580.18 237.11 590.30
+P15-37,15,37,Thirra,Bi,ppm,-,400,Below limit,257.33 580.18 260.65 590.30
+P15-37,15,37,Thirra,As,ppm,-,300,Below limit,286.73 580.18 290.05 590.30
+P15-37,15,37,Thirra,Se,ppm,-,300,Below limit,317.83 580.18 321.15 590.30
+P15-37,15,37,Thirra,Co,ppm,1440,200,Numeric,340.63 580.18 360.73 590.30
+P15-37,15,37,Thirra,Ni,ppm,-,100,Below limit,379.99 580.18 383.31 590.30
+P15-37,15,37,Thirra,Te,ppm,-,150,Below limit,410.23 580.18 413.55 590.30
+P15-37,15,37,Thirra,Ag,ppm,-,300,Below limit,440.26 580.18 443.58 590.30
+P15-37,15,37,Thirra,Au,ppm,580,500,Numeric,466.54 580.18 481.60 590.30
+P15-37,15,37,Thirra,Tl,ppm,-,500,Below limit,503.98 580.18 507.30 590.30
+P15-37,15,37,Thirra,Total,wt%,100.41,,Numeric,526.66 580.18 554.16 590.30
+P15-38,15,38,Thirra,Fe,wt%,46.87,150,Numeric,85.46 593.74 108.04 603.86
+P15-38,15,38,Thirra,S,wt%,52.47,150,Numeric,118.82 593.74 141.40 603.86
+P15-38,15,38,Thirra,Cu,ppm,-,500,Below limit,163.10 593.74 166.42 603.86
+P15-38,15,38,Thirra,Zn,ppm,-,200,Below limit,196.49 593.74 199.81 603.86
+P15-38,15,38,Thirra,Pb,ppm,-,400,Below limit,227.81 593.74 231.13 603.86
+P15-38,15,38,Thirra,Bi,ppm,-,400,Below limit,257.33 593.74 260.65 603.86
+P15-38,15,38,Thirra,As,ppm,-,300,Below limit,286.73 593.74 290.05 603.86
+P15-38,15,38,Thirra,Se,ppm,2860,300,Numeric,309.53 593.74 329.63 603.86
+P15-38,15,38,Thirra,Co,ppm,2140,200,Numeric,340.63 593.74 360.73 603.86
+P15-38,15,38,Thirra,Ni,ppm,-,100,Below limit,379.99 593.74 383.31 603.86
+P15-38,15,38,Thirra,Te,ppm,390,150,Numeric,404.35 593.74 419.41 603.86
+P15-38,15,38,Thirra,Ag,ppm,350,300,Numeric,434.47 593.74 449.53 603.86
+P15-38,15,38,Thirra,Au,ppm,-,500,Below limit,472.30 593.74 475.62 603.86
+P15-38,15,38,Thirra,Tl,ppm,-,500,Below limit,503.98 593.74 507.30 603.86
+P15-38,15,38,Thirra,Total,wt%,99.97,,Numeric,529.06 593.74 551.64 603.86
+P15-39,15,39,Thirra,Fe,wt%,46.22,150,Numeric,85.46 607.18 108.04 617.30
+P15-39,15,39,Thirra,S,wt%,52.99,150,Numeric,118.82 607.18 141.40 617.30
+P15-39,15,39,Thirra,Cu,ppm,-,500,Below limit,163.10 607.18 166.42 617.30
+P15-39,15,39,Thirra,Zn,ppm,-,200,Below limit,196.49 607.18 199.81 617.30
+P15-39,15,39,Thirra,Pb,ppm,-,400,Below limit,227.81 607.18 231.13 617.30
+P15-39,15,39,Thirra,Bi,ppm,-,400,Below limit,257.33 607.18 260.65 617.30
+P15-39,15,39,Thirra,As,ppm,-,300,Below limit,286.73 607.18 290.05 617.30
+P15-39,15,39,Thirra,Se,ppm,-,300,Below limit,317.83 607.18 321.15 617.30
+P15-39,15,39,Thirra,Co,ppm,1670,200,Numeric,340.63 607.18 360.73 617.30
+P15-39,15,39,Thirra,Ni,ppm,-,100,Below limit,379.99 607.18 383.31 617.30
+P15-39,15,39,Thirra,Te,ppm,-,150,Below limit,410.23 607.18 413.55 617.30
+P15-39,15,39,Thirra,Ag,ppm,-,300,Below limit,440.26 607.18 443.58 617.30
+P15-39,15,39,Thirra,Au,ppm,-,500,Below limit,472.30 607.18 475.62 617.30
+P15-39,15,39,Thirra,Tl,ppm,-,500,Below limit,503.98 607.18 507.30 617.30
+P15-39,15,39,Thirra,Total,wt%,99.40,,Numeric,529.06 607.18 551.64 617.30
+P15-40,15,40,Thirra,Fe,wt%,46.83,150,Numeric,85.46 620.65 108.04 630.77
+P15-40,15,40,Thirra,S,wt%,52.79,150,Numeric,118.82 620.65 141.40 630.77
+P15-40,15,40,Thirra,Cu,ppm,-,500,Below limit,163.10 620.65 166.42 630.77
+P15-40,15,40,Thirra,Zn,ppm,-,200,Below limit,196.49 620.65 199.81 630.77
+P15-40,15,40,Thirra,Pb,ppm,1190,400,Numeric,219.53 620.65 239.63 630.77
+P15-40,15,40,Thirra,Bi,ppm,-,400,Below limit,257.33 620.65 260.65 630.77
+P15-40,15,40,Thirra,As,ppm,1010,300,Numeric,278.45 620.65 298.55 630.77
+P15-40,15,40,Thirra,Se,ppm,2290,300,Numeric,309.53 620.65 329.63 630.77
+P15-40,15,40,Thirra,Co,ppm,2570,200,Numeric,340.63 620.65 360.73 630.77
+P15-40,15,40,Thirra,Ni,ppm,210,100,Numeric,374.23 620.65 389.29 630.77
+P15-40,15,40,Thirra,Te,ppm,-,150,Below limit,410.23 620.65 413.55 630.77
+P15-40,15,40,Thirra,Ag,ppm,-,300,Below limit,440.26 620.65 443.58 630.77
+P15-40,15,40,Thirra,Au,ppm,-,500,Below limit,472.30 620.65 475.62 630.77
+P15-40,15,40,Thirra,Tl,ppm,-,500,Below limit,503.98 620.65 507.30 630.77
+P15-40,15,40,Thirra,Total,wt%,100.38,,Numeric,526.66 620.65 554.16 630.77
+P15-41,15,41,Thirra,Fe,wt%,46.48,150,Numeric,85.46 634.21 108.04 644.33
+P15-41,15,41,Thirra,S,wt%,52.97,150,Numeric,118.82 634.21 141.40 644.33
+P15-41,15,41,Thirra,Cu,ppm,-,500,Below limit,163.10 634.21 166.42 644.33
+P15-41,15,41,Thirra,Zn,ppm,-,200,Below limit,196.49 634.21 199.81 644.33
+P15-41,15,41,Thirra,Pb,ppm,-,400,Below limit,227.81 634.21 231.13 644.33
+P15-41,15,41,Thirra,Bi,ppm,-,400,Below limit,257.33 634.21 260.65 644.33
+P15-41,15,41,Thirra,As,ppm,300,300,Numeric,280.97 634.21 296.03 644.33
+P15-41,15,41,Thirra,Se,ppm,2050,300,Numeric,309.53 634.21 329.63 644.33
+P15-41,15,41,Thirra,Co,ppm,1830,200,Numeric,340.63 634.21 360.73 644.33
+P15-41,15,41,Thirra,Ni,ppm,130,100,Numeric,374.23 634.21 389.29 644.33
+P15-41,15,41,Thirra,Te,ppm,-,150,Below limit,410.23 634.21 413.55 644.33
+P15-41,15,41,Thirra,Ag,ppm,-,300,Below limit,440.26 634.21 443.58 644.33
+P15-41,15,41,Thirra,Au,ppm,-,500,Below limit,472.30 634.21 475.62 644.33
+P15-41,15,41,Thirra,Tl,ppm,-,500,Below limit,503.98 634.21 507.30 644.33
+P15-41,15,41,Thirra,Total,wt%,99.88,,Numeric,529.06 634.21 551.64 644.33
+P15-42,15,42,Thirra,Fe,wt%,46.51,150,Numeric,85.46 647.65 108.04 657.77
+P15-42,15,42,Thirra,S,wt%,52.91,150,Numeric,118.82 647.65 141.40 657.77
+P15-42,15,42,Thirra,Cu,ppm,-,500,Below limit,163.10 647.65 166.42 657.77
+P15-42,15,42,Thirra,Zn,ppm,-,200,Below limit,196.49 647.65 199.81 657.77
+P15-42,15,42,Thirra,Pb,ppm,-,400,Below limit,227.81 647.65 231.13 657.77
+P15-42,15,42,Thirra,Bi,ppm,-,400,Below limit,257.33 647.65 260.65 657.77
+P15-42,15,42,Thirra,As,ppm,1110,300,Numeric,278.45 647.65 298.55 657.77
+P15-42,15,42,Thirra,Se,ppm,2030,300,Numeric,309.53 647.65 329.63 657.77
+P15-42,15,42,Thirra,Co,ppm,2780,200,Numeric,340.63 647.65 360.73 657.77
+P15-42,15,42,Thirra,Ni,ppm,110,100,Numeric,374.23 647.65 389.29 657.77
+P15-42,15,42,Thirra,Te,ppm,230,150,Numeric,404.35 647.65 419.41 657.77
+P15-42,15,42,Thirra,Ag,ppm,-,300,Below limit,440.26 647.65 443.58 657.77
+P15-42,15,42,Thirra,Au,ppm,770,500,Numeric,466.54 647.65 481.60 657.77
+P15-42,15,42,Thirra,Tl,ppm,-,500,Below limit,503.98 647.65 507.30 657.77
+P15-42,15,42,Thirra,Total,wt%,100.13,,Numeric,526.66 647.65 554.16 657.77
+P15-43,15,43,Thirra,Fe,wt%,46.69,150,Numeric,85.46 661.21 108.04 671.33
+P15-43,15,43,Thirra,S,wt%,52.40,150,Numeric,118.82 661.21 141.40 671.33
+P15-43,15,43,Thirra,Cu,ppm,-,500,Below limit,163.10 661.21 166.42 671.33
+P15-43,15,43,Thirra,Zn,ppm,-,200,Below limit,196.49 661.21 199.81 671.33
+P15-43,15,43,Thirra,Pb,ppm,-,400,Below limit,227.81 661.21 231.13 671.33
+P15-43,15,43,Thirra,Bi,ppm,-,400,Below limit,257.33 661.21 260.65 671.33
+P15-43,15,43,Thirra,As,ppm,510,300,Numeric,280.97 661.21 296.03 671.33
+P15-43,15,43,Thirra,Se,ppm,1720,300,Numeric,309.53 661.21 329.63 671.33
+P15-43,15,43,Thirra,Co,ppm,1230,200,Numeric,340.63 661.21 360.73 671.33
+P15-43,15,43,Thirra,Ni,ppm,-,100,Below limit,379.99 661.21 383.31 671.33
+P15-43,15,43,Thirra,Te,ppm,-,150,Below limit,410.23 661.21 413.55 671.33
+P15-43,15,43,Thirra,Ag,ppm,-,300,Below limit,440.26 661.21 443.58 671.33
+P15-43,15,43,Thirra,Au,ppm,-,500,Below limit,472.30 661.21 475.62 671.33
+P15-43,15,43,Thirra,Tl,ppm,-,500,Below limit,503.98 661.21 507.30 671.33
+P15-43,15,43,Thirra,Total,wt%,99.46,,Numeric,529.06 661.21 551.64 671.33
+P15-44,15,44,Thirra,Fe,wt%,46.84,150,Numeric,85.46 674.65 108.04 684.77
+P15-44,15,44,Thirra,S,wt%,52.95,150,Numeric,118.82 674.65 141.40 684.77
+P15-44,15,44,Thirra,Cu,ppm,550,500,Numeric,157.22 674.65 172.28 684.77
+P15-44,15,44,Thirra,Zn,ppm,-,200,Below limit,196.49 674.65 199.81 684.77
+P15-44,15,44,Thirra,Pb,ppm,-,400,Below limit,227.81 674.65 231.13 684.77
+P15-44,15,44,Thirra,Bi,ppm,-,400,Below limit,257.33 674.65 260.65 684.77
+P15-44,15,44,Thirra,As,ppm,-,300,Below limit,286.73 674.65 290.05 684.77
+P15-44,15,44,Thirra,Se,ppm,-,300,Below limit,317.83 674.65 321.15 684.77
+P15-44,15,44,Thirra,Co,ppm,840,200,Numeric,343.15 674.65 358.21 684.77
+P15-44,15,44,Thirra,Ni,ppm,-,100,Below limit,379.99 674.65 383.31 684.77
+P15-44,15,44,Thirra,Te,ppm,-,150,Below limit,410.23 674.65 413.55 684.77
+P15-44,15,44,Thirra,Ag,ppm,-,300,Below limit,440.26 674.65 443.58 684.77
+P15-44,15,44,Thirra,Au,ppm,-,500,Below limit,472.30 674.65 475.62 684.77
+P15-44,15,44,Thirra,Tl,ppm,-,500,Below limit,503.98 674.65 507.30 684.77
+P15-44,15,44,Thirra,Total,wt%,99.93,,Numeric,529.06 674.65 551.64 684.77
+P15-45,15,45,Thirra,Fe,wt%,46.45,150,Numeric,85.46 688.21 108.04 698.33
+P15-45,15,45,Thirra,S,wt%,52.76,150,Numeric,118.82 688.21 141.40 698.33
+P15-45,15,45,Thirra,Cu,ppm,-,500,Below limit,163.10 688.21 166.42 698.33
+P15-45,15,45,Thirra,Zn,ppm,-,200,Below limit,196.49 688.21 199.81 698.33
+P15-45,15,45,Thirra,Pb,ppm,-,400,Below limit,227.81 688.21 231.13 698.33
+P15-45,15,45,Thirra,Bi,ppm,-,400,Below limit,257.33 688.21 260.65 698.33
+P15-45,15,45,Thirra,As,ppm,-,300,Below limit,286.73 688.21 290.05 698.33
+P15-45,15,45,Thirra,Se,ppm,370,300,Numeric,312.07 688.21 327.13 698.33
+P15-45,15,45,Thirra,Co,ppm,1790,200,Numeric,340.63 688.21 360.73 698.33
+P15-45,15,45,Thirra,Ni,ppm,-,100,Below limit,379.99 688.21 383.31 698.33
+P15-45,15,45,Thirra,Te,ppm,-,150,Below limit,410.23 688.21 413.55 698.33
+P15-45,15,45,Thirra,Ag,ppm,-,300,Below limit,440.26 688.21 443.58 698.33
+P15-45,15,45,Thirra,Au,ppm,-,500,Below limit,472.30 688.21 475.62 698.33
+P15-45,15,45,Thirra,Tl,ppm,-,500,Below limit,503.98 688.21 507.30 698.33
+P15-45,15,45,Thirra,Total,wt%,99.44,,Numeric,529.06 688.21 551.64 698.33
+P15-46,15,46,Thirra,Fe,wt%,46.61,150,Numeric,85.46 701.65 108.04 711.77
+P15-46,15,46,Thirra,S,wt%,52.70,150,Numeric,118.82 701.65 141.40 711.77
+P15-46,15,46,Thirra,Cu,ppm,1100,500,Numeric,154.70 701.65 174.80 711.77
+P15-46,15,46,Thirra,Zn,ppm,-,200,Below limit,196.49 701.65 199.81 711.77
+P15-46,15,46,Thirra,Pb,ppm,490,400,Numeric,222.05 701.65 237.11 711.77
+P15-46,15,46,Thirra,Bi,ppm,-,400,Below limit,257.33 701.65 260.65 711.77
+P15-46,15,46,Thirra,As,ppm,-,300,Below limit,286.73 701.65 290.05 711.77
+P15-46,15,46,Thirra,Se,ppm,1510,300,Numeric,309.53 701.65 329.63 711.77
+P15-46,15,46,Thirra,Co,ppm,1980,200,Numeric,340.63 701.65 360.73 711.77
+P15-46,15,46,Thirra,Ni,ppm,200,100,Numeric,374.23 701.65 389.29 711.77
+P15-46,15,46,Thirra,Te,ppm,-,150,Below limit,410.23 701.65 413.55 711.77
+P15-46,15,46,Thirra,Ag,ppm,310,300,Numeric,434.47 701.65 449.53 711.77
+P15-46,15,46,Thirra,Au,ppm,-,500,Below limit,472.30 701.65 475.62 711.77
+P15-46,15,46,Thirra,Tl,ppm,-,500,Below limit,503.98 701.65 507.30 711.77
+P15-46,15,46,Thirra,Total,wt%,99.88,,Numeric,529.06 701.65 551.64 711.77
+P15-47,15,47,Thirra,Fe,wt%,46.08,150,Numeric,85.46 715.09 108.04 725.21
+P15-47,15,47,Thirra,S,wt%,52.99,150,Numeric,118.82 715.09 141.40 725.21
+P15-47,15,47,Thirra,Cu,ppm,-,500,Below limit,163.10 715.09 166.42 725.21
+P15-47,15,47,Thirra,Zn,ppm,-,200,Below limit,196.49 715.09 199.81 725.21
+P15-47,15,47,Thirra,Pb,ppm,-,400,Below limit,227.81 715.09 231.13 725.21
+P15-47,15,47,Thirra,Bi,ppm,480,400,Numeric,251.45 715.09 266.51 725.21
+P15-47,15,47,Thirra,As,ppm,-,300,Below limit,286.73 715.09 290.05 725.21
+P15-47,15,47,Thirra,Se,ppm,680,300,Numeric,312.07 715.09 327.13 725.21
+P15-47,15,47,Thirra,Co,ppm,1570,200,Numeric,340.63 715.09 360.73 725.21
+P15-47,15,47,Thirra,Ni,ppm,290,100,Numeric,374.23 715.09 389.29 725.21
+P15-47,15,47,Thirra,Te,ppm,-,150,Below limit,410.23 715.09 413.55 725.21
+P15-47,15,47,Thirra,Ag,ppm,670,300,Numeric,434.47 715.09 449.53 725.21
+P15-47,15,47,Thirra,Au,ppm,-,500,Below limit,472.30 715.09 475.62 725.21
+P15-47,15,47,Thirra,Tl,ppm,-,500,Below limit,503.98 715.09 507.30 725.21
+P15-47,15,47,Thirra,Total,wt%,99.49,,Numeric,529.06 715.09 551.64 725.21
+P15-48,15,48,Thirra,Fe,wt%,46.73,150,Numeric,85.46 728.65 108.04 738.77
+P15-48,15,48,Thirra,S,wt%,53.36,150,Numeric,118.82 728.65 141.40 738.77
+P15-48,15,48,Thirra,Cu,ppm,1540,500,Numeric,154.70 728.65 174.80 738.77
+P15-48,15,48,Thirra,Zn,ppm,-,200,Below limit,196.49 728.65 199.81 738.77
+P15-48,15,48,Thirra,Pb,ppm,-,400,Below limit,227.81 728.65 231.13 738.77
+P15-48,15,48,Thirra,Bi,ppm,-,400,Below limit,257.33 728.65 260.65 738.77
+P15-48,15,48,Thirra,As,ppm,300,300,Numeric,280.97 728.65 296.03 738.77
+P15-48,15,48,Thirra,Se,ppm,3450,300,Numeric,309.53 728.65 329.63 738.77
+P15-48,15,48,Thirra,Co,ppm,1640,200,Numeric,340.63 728.65 360.73 738.77
+P15-48,15,48,Thirra,Ni,ppm,140,100,Numeric,374.23 728.65 389.29 738.77
+P15-48,15,48,Thirra,Te,ppm,-,150,Below limit,410.23 728.65 413.55 738.77
+P15-48,15,48,Thirra,Ag,ppm,-,300,Below limit,440.26 728.65 443.58 738.77
+P15-48,15,48,Thirra,Au,ppm,-,500,Below limit,472.30 728.65 475.62 738.77
+P15-48,15,48,Thirra,Tl,ppm,-,500,Below limit,503.98 728.65 507.30 738.77
+P15-48,15,48,Thirra,Total,wt%,100.85,,Numeric,526.66 728.65 554.16 738.77
+P15-49,15,49,Thirra,Fe,wt%,46.02,150,Numeric,85.46 742.09 108.04 752.20
+P15-49,15,49,Thirra,S,wt%,52.81,150,Numeric,118.82 742.09 141.40 752.20
+P15-49,15,49,Thirra,Cu,ppm,-,500,Below limit,163.10 742.09 166.42 752.20
+P15-49,15,49,Thirra,Zn,ppm,-,200,Below limit,196.49 742.09 199.81 752.20
+P15-49,15,49,Thirra,Pb,ppm,-,400,Below limit,227.81 742.09 231.13 752.20
+P15-49,15,49,Thirra,Bi,ppm,-,400,Below limit,257.33 742.09 260.65 752.20
+P15-49,15,49,Thirra,As,ppm,490,300,Numeric,280.97 742.09 296.03 752.20
+P15-49,15,49,Thirra,Se,ppm,-,300,Below limit,317.83 742.09 321.15 752.20
+P15-49,15,49,Thirra,Co,ppm,1830,200,Numeric,340.63 742.09 360.73 752.20
+P15-49,15,49,Thirra,Ni,ppm,-,100,Below limit,379.99 742.09 383.31 752.20
+P15-49,15,49,Thirra,Te,ppm,-,150,Below limit,410.23 742.09 413.55 752.20
+P15-49,15,49,Thirra,Ag,ppm,-,300,Below limit,440.26 742.09 443.58 752.20
+P15-49,15,49,Thirra,Au,ppm,-,500,Below limit,472.30 742.09 475.62 752.20
+P15-49,15,49,Thirra,Tl,ppm,-,500,Below limit,503.98 742.09 507.30 752.20
+P15-49,15,49,Thirra,Total,wt%,99.08,,Numeric,529.06 742.09 551.64 752.20
+P15-50,15,50,Thirra,Fe,wt%,47.10,150,Numeric,85.46 755.65 108.04 765.76
+P15-50,15,50,Thirra,S,wt%,52.92,150,Numeric,118.82 755.65 141.40 765.76
+P15-50,15,50,Thirra,Cu,ppm,-,500,Below limit,163.10 755.65 166.42 765.76
+P15-50,15,50,Thirra,Zn,ppm,-,200,Below limit,196.49 755.65 199.81 765.76
+P15-50,15,50,Thirra,Pb,ppm,-,400,Below limit,227.81 755.65 231.13 765.76
+P15-50,15,50,Thirra,Bi,ppm,-,400,Below limit,257.33 755.65 260.65 765.76
+P15-50,15,50,Thirra,As,ppm,340,300,Numeric,280.97 755.65 296.03 765.76
+P15-50,15,50,Thirra,Se,ppm,790,300,Numeric,312.07 755.65 327.13 765.76
+P15-50,15,50,Thirra,Co,ppm,990,200,Numeric,343.15 755.65 358.21 765.76
+P15-50,15,50,Thirra,Ni,ppm,-,100,Below limit,379.99 755.65 383.31 765.76
+P15-50,15,50,Thirra,Te,ppm,-,150,Below limit,410.23 755.65 413.55 765.76
+P15-50,15,50,Thirra,Ag,ppm,-,300,Below limit,440.26 755.65 443.58 765.76
+P15-50,15,50,Thirra,Au,ppm,-,500,Below limit,472.30 755.65 475.62 765.76
+P15-50,15,50,Thirra,Tl,ppm,-,500,Below limit,503.98 755.65 507.30 765.76
+P15-50,15,50,Thirra,Total,wt%,100.29,,Numeric,526.66 755.65 554.16 765.76
+P15-51,15,51,Thirra,Fe,wt%,46.28,150,Numeric,85.46 769.09 108.04 779.20
+P15-51,15,51,Thirra,S,wt%,52.91,150,Numeric,118.82 769.09 141.40 779.20
+P15-51,15,51,Thirra,Cu,ppm,930,500,Numeric,157.22 769.09 172.28 779.20
+P15-51,15,51,Thirra,Zn,ppm,-,200,Below limit,196.49 769.09 199.81 779.20
+P15-51,15,51,Thirra,Pb,ppm,590,400,Numeric,222.05 769.09 237.11 779.20
+P15-51,15,51,Thirra,Bi,ppm,-,400,Below limit,257.33 769.09 260.65 779.20
+P15-51,15,51,Thirra,As,ppm,-,300,Below limit,286.73 769.09 290.05 779.20
+P15-51,15,51,Thirra,Se,ppm,1390,300,Numeric,309.53 769.09 329.63 779.20
+P15-51,15,51,Thirra,Co,ppm,1310,200,Numeric,340.63 769.09 360.73 779.20
+P15-51,15,51,Thirra,Ni,ppm,-,100,Below limit,379.99 769.09 383.31 779.20
+P15-51,15,51,Thirra,Te,ppm,-,150,Below limit,410.23 769.09 413.55 779.20
+P15-51,15,51,Thirra,Ag,ppm,370,300,Numeric,434.47 769.09 449.53 779.20
+P15-51,15,51,Thirra,Au,ppm,720,500,Numeric,466.54 769.09 481.60 779.20
+P15-51,15,51,Thirra,Tl,ppm,-,500,Below limit,503.98 769.09 507.30 779.20
+P15-51,15,51,Thirra,Total,wt%,99.73,,Numeric,529.06 769.09 551.64 779.20
+P16-01,16,1,Thirra,Fe,wt%,46.70,150,Numeric,85.46 94.49 108.04 104.61
+P16-01,16,1,Thirra,S,wt%,52.64,150,Numeric,118.82 94.49 141.40 104.61
+P16-01,16,1,Thirra,Cu,ppm,2390,500,Numeric,154.70 94.49 174.80 104.61
+P16-01,16,1,Thirra,Zn,ppm,-,200,Below limit,196.49 94.49 199.81 104.61
+P16-01,16,1,Thirra,Pb,ppm,-,400,Below limit,227.81 94.49 231.13 104.61
+P16-01,16,1,Thirra,Bi,ppm,-,400,Below limit,257.33 94.49 260.65 104.61
+P16-01,16,1,Thirra,As,ppm,-,300,Below limit,286.73 94.49 290.05 104.61
+P16-01,16,1,Thirra,Se,ppm,440,300,Numeric,312.07 94.49 327.13 104.61
+P16-01,16,1,Thirra,Co,ppm,1220,200,Numeric,340.63 94.49 360.73 104.61
+P16-01,16,1,Thirra,Ni,ppm,-,100,Below limit,379.99 94.49 383.31 104.61
+P16-01,16,1,Thirra,Te,ppm,230,150,Numeric,404.35 94.49 419.41 104.61
+P16-01,16,1,Thirra,Ag,ppm,-,300,Below limit,440.26 94.49 443.58 104.61
+P16-01,16,1,Thirra,Au,ppm,720,500,Numeric,466.54 94.49 481.60 104.61
+P16-01,16,1,Thirra,Tl,ppm,-,500,Below limit,503.98 94.49 507.30 104.61
+P16-01,16,1,Thirra,Total,wt%,99.87,,Numeric,529.06 94.49 551.64 104.61
+P16-02,16,2,Thirra,Fe,wt%,46.63,150,Numeric,85.46 107.93 108.04 118.05
+P16-02,16,2,Thirra,S,wt%,52.90,150,Numeric,118.82 107.93 141.40 118.05
+P16-02,16,2,Thirra,Cu,ppm,3270,500,Numeric,154.70 107.93 174.80 118.05
+P16-02,16,2,Thirra,Zn,ppm,-,200,Below limit,196.49 107.93 199.81 118.05
+P16-02,16,2,Thirra,Pb,ppm,-,400,Below limit,227.81 107.93 231.13 118.05
+P16-02,16,2,Thirra,Bi,ppm,-,400,Below limit,257.33 107.93 260.65 118.05
+P16-02,16,2,Thirra,As,ppm,-,300,Below limit,286.73 107.93 290.05 118.05
+P16-02,16,2,Thirra,Se,ppm,1500,300,Numeric,309.53 107.93 329.63 118.05
+P16-02,16,2,Thirra,Co,ppm,670,200,Numeric,343.15 107.93 358.21 118.05
+P16-02,16,2,Thirra,Ni,ppm,140,100,Numeric,374.23 107.93 389.29 118.05
+P16-02,16,2,Thirra,Te,ppm,-,150,Below limit,410.23 107.93 413.55 118.05
+P16-02,16,2,Thirra,Ag,ppm,370,300,Numeric,434.47 107.93 449.53 118.05
+P16-02,16,2,Thirra,Au,ppm,-,500,Below limit,472.30 107.93 475.62 118.05
+P16-02,16,2,Thirra,Tl,ppm,-,500,Below limit,503.98 107.93 507.30 118.05
+P16-02,16,2,Thirra,Total,wt%,100.13,,Numeric,526.66 107.93 554.16 118.05
+P16-03,16,3,Thirra,Fe,wt%,46.84,150,Numeric,85.46 121.49 108.04 131.61
+P16-03,16,3,Thirra,S,wt%,53.17,150,Numeric,118.82 121.49 141.40 131.61
+P16-03,16,3,Thirra,Cu,ppm,3170,500,Numeric,154.70 121.49 174.80 131.61
+P16-03,16,3,Thirra,Zn,ppm,-,200,Below limit,196.49 121.49 199.81 131.61
+P16-03,16,3,Thirra,Pb,ppm,480,400,Numeric,222.05 121.49 237.11 131.61
+P16-03,16,3,Thirra,Bi,ppm,-,400,Below limit,257.33 121.49 260.65 131.61
+P16-03,16,3,Thirra,As,ppm,680,300,Numeric,280.97 121.49 296.03 131.61
+P16-03,16,3,Thirra,Se,ppm,740,300,Numeric,312.07 121.49 327.13 131.61
+P16-03,16,3,Thirra,Co,ppm,1120,200,Numeric,340.63 121.49 360.73 131.61
+P16-03,16,3,Thirra,Ni,ppm,-,100,Below limit,379.99 121.49 383.31 131.61
+P16-03,16,3,Thirra,Te,ppm,-,150,Below limit,410.23 121.49 413.55 131.61
+P16-03,16,3,Thirra,Ag,ppm,400,300,Numeric,434.47 121.49 449.53 131.61
+P16-03,16,3,Thirra,Au,ppm,-,500,Below limit,472.30 121.49 475.62 131.61
+P16-03,16,3,Thirra,Tl,ppm,-,500,Below limit,503.98 121.49 507.30 131.61
+P16-03,16,3,Thirra,Total,wt%,100.67,,Numeric,526.66 121.49 554.16 131.61
+P16-04,16,4,Thirra,Fe,wt%,46.81,150,Numeric,85.46 134.93 108.04 145.05
+P16-04,16,4,Thirra,S,wt%,52.60,150,Numeric,118.82 134.93 141.40 145.05
+P16-04,16,4,Thirra,Cu,ppm,-,500,Below limit,163.10 134.93 166.42 145.05
+P16-04,16,4,Thirra,Zn,ppm,-,200,Below limit,196.49 134.93 199.81 145.05
+P16-04,16,4,Thirra,Pb,ppm,-,400,Below limit,227.81 134.93 231.13 145.05
+P16-04,16,4,Thirra,Bi,ppm,-,400,Below limit,257.33 134.93 260.65 145.05
+P16-04,16,4,Thirra,As,ppm,-,300,Below limit,286.73 134.93 290.05 145.05
+P16-04,16,4,Thirra,Se,ppm,970,300,Numeric,312.07 134.93 327.13 145.05
+P16-04,16,4,Thirra,Co,ppm,1570,200,Numeric,340.63 134.93 360.73 145.05
+P16-04,16,4,Thirra,Ni,ppm,-,100,Below limit,379.99 134.93 383.31 145.05
+P16-04,16,4,Thirra,Te,ppm,-,150,Below limit,410.23 134.93 413.55 145.05
+P16-04,16,4,Thirra,Ag,ppm,-,300,Below limit,440.26 134.93 443.58 145.05
+P16-04,16,4,Thirra,Au,ppm,-,500,Below limit,472.30 134.93 475.62 145.05
+P16-04,16,4,Thirra,Tl,ppm,-,500,Below limit,503.98 134.93 507.30 145.05
+P16-04,16,4,Thirra,Total,wt%,99.72,,Numeric,529.06 134.93 551.64 145.05
+P16-05,16,5,Thirra,Fe,wt%,46.83,150,Numeric,85.46 148.37 108.04 158.49
+P16-05,16,5,Thirra,S,wt%,52.53,150,Numeric,118.82 148.37 141.40 158.49
+P16-05,16,5,Thirra,Cu,ppm,-,500,Below limit,163.10 148.37 166.42 158.49
+P16-05,16,5,Thirra,Zn,ppm,-,200,Below limit,196.49 148.37 199.81 158.49
+P16-05,16,5,Thirra,Pb,ppm,-,400,Below limit,227.81 148.37 231.13 158.49
+P16-05,16,5,Thirra,Bi,ppm,-,400,Below limit,257.33 148.37 260.65 158.49
+P16-05,16,5,Thirra,As,ppm,-,300,Below limit,286.73 148.37 290.05 158.49
+P16-05,16,5,Thirra,Se,ppm,1770,300,Numeric,309.53 148.37 329.63 158.49
+P16-05,16,5,Thirra,Co,ppm,2090,200,Numeric,340.63 148.37 360.73 158.49
+P16-05,16,5,Thirra,Ni,ppm,-,100,Below limit,379.99 148.37 383.31 158.49
+P16-05,16,5,Thirra,Te,ppm,-,150,Below limit,410.23 148.37 413.55 158.49
+P16-05,16,5,Thirra,Ag,ppm,-,300,Below limit,440.26 148.37 443.58 158.49
+P16-05,16,5,Thirra,Au,ppm,-,500,Below limit,472.30 148.37 475.62 158.49
+P16-05,16,5,Thirra,Tl,ppm,-,500,Below limit,503.98 148.37 507.30 158.49
+P16-05,16,5,Thirra,Total,wt%,99.81,,Numeric,529.06 148.37 551.64 158.49
+P16-06,16,6,Thirra,Fe,wt%,46.75,150,Numeric,85.46 161.93 108.04 172.05
+P16-06,16,6,Thirra,S,wt%,52.86,150,Numeric,118.82 161.93 141.40 172.05
+P16-06,16,6,Thirra,Cu,ppm,-,500,Below limit,163.10 161.93 166.42 172.05
+P16-06,16,6,Thirra,Zn,ppm,-,200,Below limit,196.49 161.93 199.81 172.05
+P16-06,16,6,Thirra,Pb,ppm,-,400,Below limit,227.81 161.93 231.13 172.05
+P16-06,16,6,Thirra,Bi,ppm,-,400,Below limit,257.33 161.93 260.65 172.05
+P16-06,16,6,Thirra,As,ppm,-,300,Below limit,286.73 161.93 290.05 172.05
+P16-06,16,6,Thirra,Se,ppm,320,300,Numeric,312.07 161.93 327.13 172.05
+P16-06,16,6,Thirra,Co,ppm,1850,200,Numeric,340.63 161.93 360.73 172.05
+P16-06,16,6,Thirra,Ni,ppm,-,100,Below limit,379.99 161.93 383.31 172.05
+P16-06,16,6,Thirra,Te,ppm,-,150,Below limit,410.23 161.93 413.55 172.05
+P16-06,16,6,Thirra,Ag,ppm,-,300,Below limit,440.26 161.93 443.58 172.05
+P16-06,16,6,Thirra,Au,ppm,860,500,Numeric,466.54 161.93 481.60 172.05
+P16-06,16,6,Thirra,Tl,ppm,810,500,Numeric,498.22 161.93 513.28 172.05
+P16-06,16,6,Thirra,Total,wt%,100.04,,Numeric,526.66 161.93 554.16 172.05
+P16-07,16,7,Thirra,Fe,wt%,46.44,150,Numeric,85.46 175.37 108.04 185.49
+P16-07,16,7,Thirra,S,wt%,52.92,150,Numeric,118.82 175.37 141.40 185.49
+P16-07,16,7,Thirra,Cu,ppm,-,500,Below limit,163.10 175.37 166.42 185.49
+P16-07,16,7,Thirra,Zn,ppm,-,200,Below limit,196.49 175.37 199.81 185.49
+P16-07,16,7,Thirra,Pb,ppm,-,400,Below limit,227.81 175.37 231.13 185.49
+P16-07,16,7,Thirra,Bi,ppm,-,400,Below limit,257.33 175.37 260.65 185.49
+P16-07,16,7,Thirra,As,ppm,-,300,Below limit,286.73 175.37 290.05 185.49
+P16-07,16,7,Thirra,Se,ppm,750,300,Numeric,312.07 175.37 327.13 185.49
+P16-07,16,7,Thirra,Co,ppm,1820,200,Numeric,340.63 175.37 360.73 185.49
+P16-07,16,7,Thirra,Ni,ppm,-,100,Below limit,379.99 175.37 383.31 185.49
+P16-07,16,7,Thirra,Te,ppm,200,150,Numeric,404.35 175.37 419.41 185.49
+P16-07,16,7,Thirra,Ag,ppm,-,300,Below limit,440.26 175.37 443.58 185.49
+P16-07,16,7,Thirra,Au,ppm,-,500,Below limit,472.30 175.37 475.62 185.49
+P16-07,16,7,Thirra,Tl,ppm,-,500,Below limit,503.98 175.37 507.30 185.49
+P16-07,16,7,Thirra,Total,wt%,99.69,,Numeric,529.06 175.37 551.64 185.49
+P16-08,16,8,Thirra,Fe,wt%,46.71,150,Numeric,85.46 188.93 108.04 199.05
+P16-08,16,8,Thirra,S,wt%,52.62,150,Numeric,118.82 188.93 141.40 199.05
+P16-08,16,8,Thirra,Cu,ppm,-,500,Below limit,163.10 188.93 166.42 199.05
+P16-08,16,8,Thirra,Zn,ppm,-,200,Below limit,196.49 188.93 199.81 199.05
+P16-08,16,8,Thirra,Pb,ppm,-,400,Below limit,227.81 188.93 231.13 199.05
+P16-08,16,8,Thirra,Bi,ppm,-,400,Below limit,257.33 188.93 260.65 199.05
+P16-08,16,8,Thirra,As,ppm,310,300,Numeric,280.97 188.93 296.03 199.05
+P16-08,16,8,Thirra,Se,ppm,-,300,Below limit,317.83 188.93 321.15 199.05
+P16-08,16,8,Thirra,Co,ppm,1950,200,Numeric,340.63 188.93 360.73 199.05
+P16-08,16,8,Thirra,Ni,ppm,-,100,Below limit,379.99 188.93 383.31 199.05
+P16-08,16,8,Thirra,Te,ppm,-,150,Below limit,410.23 188.93 413.55 199.05
+P16-08,16,8,Thirra,Ag,ppm,-,300,Below limit,440.26 188.93 443.58 199.05
+P16-08,16,8,Thirra,Au,ppm,-,500,Below limit,472.30 188.93 475.62 199.05
+P16-08,16,8,Thirra,Tl,ppm,-,500,Below limit,503.98 188.93 507.30 199.05
+P16-08,16,8,Thirra,Total,wt%,99.56,,Numeric,529.06 188.93 551.64 199.05
+P16-09,16,9,Thirra,Fe,wt%,46.19,150,Numeric,85.46 202.37 108.04 212.49
+P16-09,16,9,Thirra,S,wt%,52.99,150,Numeric,118.82 202.37 141.40 212.49
+P16-09,16,9,Thirra,Cu,ppm,-,500,Below limit,163.10 202.37 166.42 212.49
+P16-09,16,9,Thirra,Zn,ppm,-,200,Below limit,196.49 202.37 199.81 212.49
+P16-09,16,9,Thirra,Pb,ppm,-,400,Below limit,227.81 202.37 231.13 212.49
+P16-09,16,9,Thirra,Bi,ppm,-,400,Below limit,257.33 202.37 260.65 212.49
+P16-09,16,9,Thirra,As,ppm,620,300,Numeric,280.97 202.37 296.03 212.49
+P16-09,16,9,Thirra,Se,ppm,1920,300,Numeric,309.53 202.37 329.63 212.49
+P16-09,16,9,Thirra,Co,ppm,2470,200,Numeric,340.63 202.37 360.73 212.49
+P16-09,16,9,Thirra,Ni,ppm,-,100,Below limit,379.99 202.37 383.31 212.49
+P16-09,16,9,Thirra,Te,ppm,-,150,Below limit,410.23 202.37 413.55 212.49
+P16-09,16,9,Thirra,Ag,ppm,-,300,Below limit,440.26 202.37 443.58 212.49
+P16-09,16,9,Thirra,Au,ppm,-,500,Below limit,472.30 202.37 475.62 212.49
+P16-09,16,9,Thirra,Tl,ppm,-,500,Below limit,503.98 202.37 507.30 212.49
+P16-09,16,9,Thirra,Total,wt%,99.69,,Numeric,529.06 202.37 551.64 212.49
+P16-10,16,10,Thirra,Fe,wt%,46.25,150,Numeric,85.46 215.93 108.04 226.05
+P16-10,16,10,Thirra,S,wt%,52.93,150,Numeric,118.82 215.93 141.40 226.05
+P16-10,16,10,Thirra,Cu,ppm,-,500,Below limit,163.10 215.93 166.42 226.05
+P16-10,16,10,Thirra,Zn,ppm,-,200,Below limit,196.49 215.93 199.81 226.05
+P16-10,16,10,Thirra,Pb,ppm,-,400,Below limit,227.81 215.93 231.13 226.05
+P16-10,16,10,Thirra,Bi,ppm,-,400,Below limit,257.33 215.93 260.65 226.05
+P16-10,16,10,Thirra,As,ppm,-,300,Below limit,286.73 215.93 290.05 226.05
+P16-10,16,10,Thirra,Se,ppm,660,300,Numeric,312.07 215.93 327.13 226.05
+P16-10,16,10,Thirra,Co,ppm,1780,200,Numeric,340.63 215.93 360.73 226.05
+P16-10,16,10,Thirra,Ni,ppm,-,100,Below limit,379.99 215.93 383.31 226.05
+P16-10,16,10,Thirra,Te,ppm,-,150,Below limit,410.23 215.93 413.55 226.05
+P16-10,16,10,Thirra,Ag,ppm,-,300,Below limit,440.26 215.93 443.58 226.05
+P16-10,16,10,Thirra,Au,ppm,-,500,Below limit,472.30 215.93 475.62 226.05
+P16-10,16,10,Thirra,Tl,ppm,-,500,Below limit,503.98 215.93 507.30 226.05
+P16-10,16,10,Thirra,Total,wt%,99.44,,Numeric,529.06 215.93 551.64 226.05
+P16-11,16,11,Thirra,Fe,wt%,46.56,150,Numeric,85.46 229.37 108.04 239.49
+P16-11,16,11,Thirra,S,wt%,52.71,150,Numeric,118.82 229.37 141.40 239.49
+P16-11,16,11,Thirra,Cu,ppm,-,500,Below limit,163.10 229.37 166.42 239.49
+P16-11,16,11,Thirra,Zn,ppm,-,200,Below limit,196.49 229.37 199.81 239.49
+P16-11,16,11,Thirra,Pb,ppm,-,400,Below limit,227.81 229.37 231.13 239.49
+P16-11,16,11,Thirra,Bi,ppm,-,400,Below limit,257.33 229.37 260.65 239.49
+P16-11,16,11,Thirra,As,ppm,700,300,Numeric,280.97 229.37 296.03 239.49
+P16-11,16,11,Thirra,Se,ppm,1990,300,Numeric,309.53 229.37 329.63 239.49
+P16-11,16,11,Thirra,Co,ppm,1560,200,Numeric,340.63 229.37 360.73 239.49
+P16-11,16,11,Thirra,Ni,ppm,-,100,Below limit,379.99 229.37 383.31 239.49
+P16-11,16,11,Thirra,Te,ppm,-,150,Below limit,410.23 229.37 413.55 239.49
+P16-11,16,11,Thirra,Ag,ppm,450,300,Numeric,434.47 229.37 449.53 239.49
+P16-11,16,11,Thirra,Au,ppm,-,500,Below limit,472.30 229.37 475.62 239.49
+P16-11,16,11,Thirra,Tl,ppm,-,500,Below limit,503.98 229.37 507.30 239.49
+P16-11,16,11,Thirra,Total,wt%,99.73,,Numeric,529.06 229.37 551.64 239.49
+P16-12,16,12,Kçira,Fe,wt%,46.71,150,Numeric,85.46 243.41 108.04 253.53
+P16-12,16,12,Kçira,S,wt%,53.32,150,Numeric,118.82 243.41 141.40 253.53
+P16-12,16,12,Kçira,Cu,ppm,-,500,Below limit,163.10 243.41 166.42 253.53
+P16-12,16,12,Kçira,Zn,ppm,-,200,Below limit,196.49 243.41 199.81 253.53
+P16-12,16,12,Kçira,Pb,ppm,-,400,Below limit,227.81 243.41 231.13 253.53
+P16-12,16,12,Kçira,Bi,ppm,-,400,Below limit,257.33 243.41 260.65 253.53
+P16-12,16,12,Kçira,As,ppm,-,300,Below limit,286.73 243.41 290.05 253.53
+P16-12,16,12,Kçira,Se,ppm,-,300,Below limit,317.83 243.41 321.15 253.53
+P16-12,16,12,Kçira,Co,ppm,5920,200,Numeric,340.63 243.41 360.73 253.53
+P16-12,16,12,Kçira,Ni,ppm,1400,100,Numeric,371.71 243.41 391.81 253.53
+P16-12,16,12,Kçira,Te,ppm,490,150,Numeric,404.35 243.41 419.41 253.53
+P16-12,16,12,Kçira,Ag,ppm,-,300,Below limit,440.26 243.41 443.58 253.53
+P16-12,16,12,Kçira,Au,ppm,-,500,Below limit,472.30 243.41 475.62 253.53
+P16-12,16,12,Kçira,Tl,ppm,-,500,Below limit,503.98 243.41 507.30 253.53
+P16-12,16,12,Kçira,Total,wt%,100.87,,Numeric,526.66 243.41 554.16 253.53
+P16-13,16,13,Kçira,Fe,wt%,46.36,150,Numeric,85.46 256.88 108.04 267.00
+P16-13,16,13,Kçira,S,wt%,53.20,150,Numeric,118.82 256.88 141.40 267.00
+P16-13,16,13,Kçira,Cu,ppm,-,500,Below limit,163.10 256.88 166.42 267.00
+P16-13,16,13,Kçira,Zn,ppm,-,200,Below limit,196.49 256.88 199.81 267.00
+P16-13,16,13,Kçira,Pb,ppm,-,400,Below limit,227.81 256.88 231.13 267.00
+P16-13,16,13,Kçira,Bi,ppm,-,400,Below limit,257.33 256.88 260.65 267.00
+P16-13,16,13,Kçira,As,ppm,680,300,Numeric,280.97 256.88 296.03 267.00
+P16-13,16,13,Kçira,Se,ppm,-,300,Below limit,317.83 256.88 321.15 267.00
+P16-13,16,13,Kçira,Co,ppm,4730,200,Numeric,340.63 256.88 360.73 267.00
+P16-13,16,13,Kçira,Ni,ppm,1100,100,Numeric,371.71 256.88 391.81 267.00
+P16-13,16,13,Kçira,Te,ppm,-,150,Below limit,410.23 256.88 413.55 267.00
+P16-13,16,13,Kçira,Ag,ppm,-,300,Below limit,440.26 256.88 443.58 267.00
+P16-13,16,13,Kçira,Au,ppm,-,500,Below limit,472.30 256.88 475.62 267.00
+P16-13,16,13,Kçira,Tl,ppm,-,500,Below limit,503.98 256.88 507.30 267.00
+P16-13,16,13,Kçira,Total,wt%,100.22,,Numeric,526.66 256.88 554.16 267.00
+P16-14,16,14,Kçira,Fe,wt%,46.70,150,Numeric,85.46 270.32 108.04 280.44
+P16-14,16,14,Kçira,S,wt%,53.10,150,Numeric,118.82 270.32 141.40 280.44
+P16-14,16,14,Kçira,Cu,ppm,-,500,Below limit,163.10 270.32 166.42 280.44
+P16-14,16,14,Kçira,Zn,ppm,-,200,Below limit,196.49 270.32 199.81 280.44
+P16-14,16,14,Kçira,Pb,ppm,-,400,Below limit,227.81 270.32 231.13 280.44
+P16-14,16,14,Kçira,Bi,ppm,-,400,Below limit,257.33 270.32 260.65 280.44
+P16-14,16,14,Kçira,As,ppm,-,300,Below limit,286.73 270.32 290.05 280.44
+P16-14,16,14,Kçira,Se,ppm,600,300,Numeric,312.07 270.32 327.13 280.44
+P16-14,16,14,Kçira,Co,ppm,5310,200,Numeric,340.63 270.32 360.73 280.44
+P16-14,16,14,Kçira,Ni,ppm,640,100,Numeric,374.23 270.32 389.29 280.44
+P16-14,16,14,Kçira,Te,ppm,-,150,Below limit,410.23 270.32 413.55 280.44
+P16-14,16,14,Kçira,Ag,ppm,-,300,Below limit,440.26 270.32 443.58 280.44
+P16-14,16,14,Kçira,Au,ppm,-,500,Below limit,472.30 270.32 475.62 280.44
+P16-14,16,14,Kçira,Tl,ppm,-,500,Below limit,503.98 270.32 507.30 280.44
+P16-14,16,14,Kçira,Total,wt%,100.48,,Numeric,526.66 270.32 554.16 280.44
+P16-15,16,15,Kçira,Fe,wt%,45.86,150,Numeric,85.46 283.88 108.04 294.00
+P16-15,16,15,Kçira,S,wt%,52.46,150,Numeric,118.82 283.88 141.40 294.00
+P16-15,16,15,Kçira,Cu,ppm,-,500,Below limit,163.10 283.88 166.42 294.00
+P16-15,16,15,Kçira,Zn,ppm,-,200,Below limit,196.49 283.88 199.81 294.00
+P16-15,16,15,Kçira,Pb,ppm,1180,400,Numeric,219.53 283.88 239.63 294.00
+P16-15,16,15,Kçira,Bi,ppm,-,400,Below limit,257.33 283.88 260.65 294.00
+P16-15,16,15,Kçira,As,ppm,-,300,Below limit,286.73 283.88 290.05 294.00
+P16-15,16,15,Kçira,Se,ppm,960,300,Numeric,312.07 283.88 327.13 294.00
+P16-15,16,15,Kçira,Co,ppm,5920,200,Numeric,340.63 283.88 360.73 294.00
+P16-15,16,15,Kçira,Ni,ppm,780,100,Numeric,374.23 283.88 389.29 294.00
+P16-15,16,15,Kçira,Te,ppm,-,150,Below limit,410.23 283.88 413.55 294.00
+P16-15,16,15,Kçira,Ag,ppm,-,300,Below limit,440.26 283.88 443.58 294.00
+P16-15,16,15,Kçira,Au,ppm,-,500,Below limit,472.30 283.88 475.62 294.00
+P16-15,16,15,Kçira,Tl,ppm,-,500,Below limit,503.98 283.88 507.30 294.00
+P16-15,16,15,Kçira,Total,wt%,99.22,,Numeric,529.06 283.88 551.64 294.00
+P16-16,16,16,Kçira,Fe,wt%,46.97,150,Numeric,85.46 297.32 108.04 307.44
+P16-16,16,16,Kçira,S,wt%,52.92,150,Numeric,118.82 297.32 141.40 307.44
+P16-16,16,16,Kçira,Cu,ppm,-,500,Below limit,163.10 297.32 166.42 307.44
+P16-16,16,16,Kçira,Zn,ppm,-,200,Below limit,196.49 297.32 199.81 307.44
+P16-16,16,16,Kçira,Pb,ppm,590,400,Numeric,222.05 297.32 237.11 307.44
+P16-16,16,16,Kçira,Bi,ppm,-,400,Below limit,257.33 297.32 260.65 307.44
+P16-16,16,16,Kçira,As,ppm,-,300,Below limit,286.73 297.32 290.05 307.44
+P16-16,16,16,Kçira,Se,ppm,-,300,Below limit,317.83 297.32 321.15 307.44
+P16-16,16,16,Kçira,Co,ppm,3140,200,Numeric,340.63 297.32 360.73 307.44
+P16-16,16,16,Kçira,Ni,ppm,800,100,Numeric,374.23 297.32 389.29 307.44
+P16-16,16,16,Kçira,Te,ppm,180,150,Numeric,404.35 297.32 419.41 307.44
+P16-16,16,16,Kçira,Ag,ppm,-,300,Below limit,440.26 297.32 443.58 307.44
+P16-16,16,16,Kçira,Au,ppm,-,500,Below limit,472.30 297.32 475.62 307.44
+P16-16,16,16,Kçira,Tl,ppm,-,500,Below limit,503.98 297.32 507.30 307.44
+P16-16,16,16,Kçira,Total,wt%,100.37,,Numeric,526.66 297.32 554.16 307.44
+P16-17,16,17,Kçira,Fe,wt%,46.38,150,Numeric,85.46 310.88 108.04 321.00
+P16-17,16,17,Kçira,S,wt%,52.72,150,Numeric,118.82 310.88 141.40 321.00
+P16-17,16,17,Kçira,Cu,ppm,1050,500,Numeric,154.70 310.88 174.80 321.00
+P16-17,16,17,Kçira,Zn,ppm,-,200,Below limit,196.49 310.88 199.81 321.00
+P16-17,16,17,Kçira,Pb,ppm,-,400,Below limit,227.81 310.88 231.13 321.00
+P16-17,16,17,Kçira,Bi,ppm,-,400,Below limit,257.33 310.88 260.65 321.00
+P16-17,16,17,Kçira,As,ppm,-,300,Below limit,286.73 310.88 290.05 321.00
+P16-17,16,17,Kçira,Se,ppm,410,300,Numeric,312.07 310.88 327.13 321.00
+P16-17,16,17,Kçira,Co,ppm,2660,200,Numeric,340.63 310.88 360.73 321.00
+P16-17,16,17,Kçira,Ni,ppm,720,100,Numeric,374.23 310.88 389.29 321.00
+P16-17,16,17,Kçira,Te,ppm,270,150,Numeric,404.35 310.88 419.41 321.00
+P16-17,16,17,Kçira,Ag,ppm,-,300,Below limit,440.26 310.88 443.58 321.00
+P16-17,16,17,Kçira,Au,ppm,520,500,Numeric,466.54 310.88 481.60 321.00
+P16-17,16,17,Kçira,Tl,ppm,-,500,Below limit,503.98 310.88 507.30 321.00
+P16-17,16,17,Kçira,Total,wt%,99.67,,Numeric,529.06 310.88 551.64 321.00
+P16-18,16,18,Kçira,Fe,wt%,46.34,150,Numeric,85.46 324.32 108.04 334.44
+P16-18,16,18,Kçira,S,wt%,52.93,150,Numeric,118.82 324.32 141.40 334.44
+P16-18,16,18,Kçira,Cu,ppm,3060,500,Numeric,154.70 324.32 174.80 334.44
+P16-18,16,18,Kçira,Zn,ppm,-,200,Below limit,196.49 324.32 199.81 334.44
+P16-18,16,18,Kçira,Pb,ppm,-,400,Below limit,227.81 324.32 231.13 334.44
+P16-18,16,18,Kçira,Bi,ppm,-,400,Below limit,257.33 324.32 260.65 334.44
+P16-18,16,18,Kçira,As,ppm,-,300,Below limit,286.73 324.32 290.05 334.44
+P16-18,16,18,Kçira,Se,ppm,570,300,Numeric,312.07 324.32 327.13 334.44
+P16-18,16,18,Kçira,Co,ppm,3530,200,Numeric,340.63 324.32 360.73 334.44
+P16-18,16,18,Kçira,Ni,ppm,640,100,Numeric,374.23 324.32 389.29 334.44
+P16-18,16,18,Kçira,Te,ppm,-,150,Below limit,410.23 324.32 413.55 334.44
+P16-18,16,18,Kçira,Ag,ppm,-,300,Below limit,440.26 324.32 443.58 334.44
+P16-18,16,18,Kçira,Au,ppm,-,500,Below limit,472.30 324.32 475.62 334.44
+P16-18,16,18,Kçira,Tl,ppm,-,500,Below limit,503.98 324.32 507.30 334.44
+P16-18,16,18,Kçira,Total,wt%,100.05,,Numeric,526.66 324.32 554.16 334.44
+P16-19,16,19,Kçira,Fe,wt%,46.08,150,Numeric,85.46 337.88 108.04 348.00
+P16-19,16,19,Kçira,S,wt%,52.92,150,Numeric,118.82 337.88 141.40 348.00
+P16-19,16,19,Kçira,Cu,ppm,4700,500,Numeric,154.70 337.88 174.80 348.00
+P16-19,16,19,Kçira,Zn,ppm,-,200,Below limit,196.49 337.88 199.81 348.00
+P16-19,16,19,Kçira,Pb,ppm,-,400,Below limit,227.81 337.88 231.13 348.00
+P16-19,16,19,Kçira,Bi,ppm,-,400,Below limit,257.33 337.88 260.65 348.00
+P16-19,16,19,Kçira,As,ppm,-,300,Below limit,286.73 337.88 290.05 348.00
+P16-19,16,19,Kçira,Se,ppm,740,300,Numeric,312.07 337.88 327.13 348.00
+P16-19,16,19,Kçira,Co,ppm,3140,200,Numeric,340.63 337.88 360.73 348.00
+P16-19,16,19,Kçira,Ni,ppm,1220,100,Numeric,371.71 337.88 391.81 348.00
+P16-19,16,19,Kçira,Te,ppm,-,150,Below limit,410.23 337.88 413.55 348.00
+P16-19,16,19,Kçira,Ag,ppm,-,300,Below limit,440.26 337.88 443.58 348.00
+P16-19,16,19,Kçira,Au,ppm,-,500,Below limit,472.30 337.88 475.62 348.00
+P16-19,16,19,Kçira,Tl,ppm,-,500,Below limit,503.98 337.88 507.30 348.00
+P16-19,16,19,Kçira,Total,wt%,99.99,,Numeric,529.06 337.88 551.64 348.00
+P16-20,16,20,Kçira,Fe,wt%,47.40,150,Numeric,85.46 351.32 108.04 361.44
+P16-20,16,20,Kçira,S,wt%,52.98,150,Numeric,118.82 351.32 141.40 361.44
+P16-20,16,20,Kçira,Cu,ppm,810,500,Numeric,157.22 351.32 172.28 361.44
+P16-20,16,20,Kçira,Zn,ppm,-,200,Below limit,196.49 351.32 199.81 361.44
+P16-20,16,20,Kçira,Pb,ppm,-,400,Below limit,227.81 351.32 231.13 361.44
+P16-20,16,20,Kçira,Bi,ppm,-,400,Below limit,257.33 351.32 260.65 361.44
+P16-20,16,20,Kçira,As,ppm,1280,300,Numeric,278.45 351.32 298.55 361.44
+P16-20,16,20,Kçira,Se,ppm,300,300,Numeric,312.07 351.32 327.13 361.44
+P16-20,16,20,Kçira,Co,ppm,730,200,Numeric,343.15 351.32 358.21 361.44
+P16-20,16,20,Kçira,Ni,ppm,-,100,Below limit,379.99 351.32 383.31 361.44
+P16-20,16,20,Kçira,Te,ppm,550,150,Numeric,404.35 351.32 419.41 361.44
+P16-20,16,20,Kçira,Ag,ppm,-,300,Below limit,440.26 351.32 443.58 361.44
+P16-20,16,20,Kçira,Au,ppm,-,500,Below limit,472.30 351.32 475.62 361.44
+P16-20,16,20,Kçira,Tl,ppm,-,500,Below limit,503.98 351.32 507.30 361.44
+P16-20,16,20,Kçira,Total,wt%,100.80,,Numeric,526.66 351.32 554.16 361.44
+P16-21,16,21,Kçira,Fe,wt%,46.31,150,Numeric,85.46 364.76 108.04 374.88
+P16-21,16,21,Kçira,S,wt%,53.12,150,Numeric,118.82 364.76 141.40 374.88
+P16-21,16,21,Kçira,Cu,ppm,1190,500,Numeric,154.70 364.76 174.80 374.88
+P16-21,16,21,Kçira,Zn,ppm,-,200,Below limit,196.49 364.76 199.81 374.88
+P16-21,16,21,Kçira,Pb,ppm,-,400,Below limit,227.81 364.76 231.13 374.88
+P16-21,16,21,Kçira,Bi,ppm,-,400,Below limit,257.33 364.76 260.65 374.88
+P16-21,16,21,Kçira,As,ppm,-,300,Below limit,286.73 364.76 290.05 374.88
+P16-21,16,21,Kçira,Se,ppm,-,300,Below limit,317.83 364.76 321.15 374.88
+P16-21,16,21,Kçira,Co,ppm,570,200,Numeric,343.15 364.76 358.21 374.88
+P16-21,16,21,Kçira,Ni,ppm,-,100,Below limit,379.99 364.76 383.31 374.88
+P16-21,16,21,Kçira,Te,ppm,-,150,Below limit,410.23 364.76 413.55 374.88
+P16-21,16,21,Kçira,Ag,ppm,-,300,Below limit,440.26 364.76 443.58 374.88
+P16-21,16,21,Kçira,Au,ppm,860,500,Numeric,466.54 364.76 481.60 374.88
+P16-21,16,21,Kçira,Tl,ppm,-,500,Below limit,503.98 364.76 507.30 374.88
+P16-21,16,21,Kçira,Total,wt%,99.73,,Numeric,529.06 364.76 551.64 374.88
+P16-22,16,22,Kçira,Fe,wt%,46.31,150,Numeric,85.46 378.32 108.04 388.44
+P16-22,16,22,Kçira,S,wt%,52.85,150,Numeric,118.82 378.32 141.40 388.44
+P16-22,16,22,Kçira,Cu,ppm,3990,500,Numeric,154.70 378.32 174.80 388.44
+P16-22,16,22,Kçira,Zn,ppm,-,200,Below limit,196.49 378.32 199.81 388.44
+P16-22,16,22,Kçira,Pb,ppm,-,400,Below limit,227.81 378.32 231.13 388.44
+P16-22,16,22,Kçira,Bi,ppm,-,400,Below limit,257.33 378.32 260.65 388.44
+P16-22,16,22,Kçira,As,ppm,-,300,Below limit,286.73 378.32 290.05 388.44
+P16-22,16,22,Kçira,Se,ppm,-,300,Below limit,317.83 378.32 321.15 388.44
+P16-22,16,22,Kçira,Co,ppm,2020,200,Numeric,340.63 378.32 360.73 388.44
+P16-22,16,22,Kçira,Ni,ppm,-,100,Below limit,379.99 378.32 383.31 388.44
+P16-22,16,22,Kçira,Te,ppm,-,150,Below limit,410.23 378.32 413.55 388.44
+P16-22,16,22,Kçira,Ag,ppm,-,300,Below limit,440.26 378.32 443.58 388.44
+P16-22,16,22,Kçira,Au,ppm,-,500,Below limit,472.30 378.32 475.62 388.44
+P16-22,16,22,Kçira,Tl,ppm,-,500,Below limit,503.98 378.32 507.30 388.44
+P16-22,16,22,Kçira,Total,wt%,99.80,,Numeric,529.06 378.32 551.64 388.44
+P16-23,16,23,Kçira,Fe,wt%,46.64,150,Numeric,85.46 391.76 108.04 401.88
+P16-23,16,23,Kçira,S,wt%,52.69,150,Numeric,118.82 391.76 141.40 401.88
+P16-23,16,23,Kçira,Cu,ppm,2420,500,Numeric,154.70 391.76 174.80 401.88
+P16-23,16,23,Kçira,Zn,ppm,-,200,Below limit,196.49 391.76 199.81 401.88
+P16-23,16,23,Kçira,Pb,ppm,-,400,Below limit,227.81 391.76 231.13 401.88
+P16-23,16,23,Kçira,Bi,ppm,-,400,Below limit,257.33 391.76 260.65 401.88
+P16-23,16,23,Kçira,As,ppm,-,300,Below limit,286.73 391.76 290.05 401.88
+P16-23,16,23,Kçira,Se,ppm,-,300,Below limit,317.83 391.76 321.15 401.88
+P16-23,16,23,Kçira,Co,ppm,890,200,Numeric,343.15 391.76 358.21 401.88
+P16-23,16,23,Kçira,Ni,ppm,180,100,Numeric,374.23 391.76 389.29 401.88
+P16-23,16,23,Kçira,Te,ppm,-,150,Below limit,410.23 391.76 413.55 401.88
+P16-23,16,23,Kçira,Ag,ppm,-,300,Below limit,440.26 391.76 443.58 401.88
+P16-23,16,23,Kçira,Au,ppm,-,500,Below limit,472.30 391.76 475.62 401.88
+P16-23,16,23,Kçira,Tl,ppm,-,500,Below limit,503.98 391.76 507.30 401.88
+P16-23,16,23,Kçira,Total,wt%,99.73,,Numeric,529.06 391.76 551.64 401.88
+P16-24,16,24,Kçira,Fe,wt%,46.42,150,Numeric,85.46 405.32 108.04 415.44
+P16-24,16,24,Kçira,S,wt%,53.03,150,Numeric,118.82 405.32 141.40 415.44
+P16-24,16,24,Kçira,Cu,ppm,3350,500,Numeric,154.70 405.32 174.80 415.44
+P16-24,16,24,Kçira,Zn,ppm,220,200,Numeric,190.73 405.32 205.79 415.44
+P16-24,16,24,Kçira,Pb,ppm,540,400,Numeric,222.05 405.32 237.11 415.44
+P16-24,16,24,Kçira,Bi,ppm,-,400,Below limit,257.33 405.32 260.65 415.44
+P16-24,16,24,Kçira,As,ppm,1170,300,Numeric,278.45 405.32 298.55 415.44
+P16-24,16,24,Kçira,Se,ppm,-,300,Below limit,317.83 405.32 321.15 415.44
+P16-24,16,24,Kçira,Co,ppm,1880,200,Numeric,340.63 405.32 360.73 415.44
+P16-24,16,24,Kçira,Ni,ppm,-,100,Below limit,379.99 405.32 383.31 415.44
+P16-24,16,24,Kçira,Te,ppm,-,150,Below limit,410.23 405.32 413.55 415.44
+P16-24,16,24,Kçira,Ag,ppm,-,300,Below limit,440.26 405.32 443.58 415.44
+P16-24,16,24,Kçira,Au,ppm,-,500,Below limit,472.30 405.32 475.62 415.44
+P16-24,16,24,Kçira,Tl,ppm,-,500,Below limit,503.98 405.32 507.30 415.44
+P16-24,16,24,Kçira,Total,wt%,100.18,,Numeric,526.66 405.32 554.16 415.44
+P16-25,16,25,Kçira,Fe,wt%,46.75,150,Numeric,85.46 418.76 108.04 428.88
+P16-25,16,25,Kçira,S,wt%,53.24,150,Numeric,118.82 418.76 141.40 428.88
+P16-25,16,25,Kçira,Cu,ppm,4200,500,Numeric,154.70 418.76 174.80 428.88
+P16-25,16,25,Kçira,Zn,ppm,300,200,Numeric,190.73 418.76 205.79 428.88
+P16-25,16,25,Kçira,Pb,ppm,-,400,Below limit,227.81 418.76 231.13 428.88
+P16-25,16,25,Kçira,Bi,ppm,-,400,Below limit,257.33 418.76 260.65 428.88
+P16-25,16,25,Kçira,As,ppm,-,300,Below limit,286.73 418.76 290.05 428.88
+P16-25,16,25,Kçira,Se,ppm,570,300,Numeric,312.07 418.76 327.13 428.88
+P16-25,16,25,Kçira,Co,ppm,1590,200,Numeric,340.63 418.76 360.73 428.88
+P16-25,16,25,Kçira,Ni,ppm,-,100,Below limit,379.99 418.76 383.31 428.88
+P16-25,16,25,Kçira,Te,ppm,-,150,Below limit,410.23 418.76 413.55 428.88
+P16-25,16,25,Kçira,Ag,ppm,-,300,Below limit,440.26 418.76 443.58 428.88
+P16-25,16,25,Kçira,Au,ppm,-,500,Below limit,472.30 418.76 475.62 428.88
+P16-25,16,25,Kçira,Tl,ppm,-,500,Below limit,503.98 418.76 507.30 428.88
+P16-25,16,25,Kçira,Total,wt%,100.68,,Numeric,526.66 418.76 554.16 428.88
+P16-26,16,26,Kçira,Fe,wt%,47.70,150,Numeric,85.46 432.34 108.04 442.46
+P16-26,16,26,Kçira,S,wt%,52.82,150,Numeric,118.82 432.34 141.40 442.46
+P16-26,16,26,Kçira,Cu,ppm,5010,500,Numeric,154.70 432.34 174.80 442.46
+P16-26,16,26,Kçira,Zn,ppm,-,200,Below limit,196.49 432.34 199.81 442.46
+P16-26,16,26,Kçira,Pb,ppm,-,400,Below limit,227.81 432.34 231.13 442.46
+P16-26,16,26,Kçira,Bi,ppm,-,400,Below limit,257.33 432.34 260.65 442.46
+P16-26,16,26,Kçira,As,ppm,-,300,Below limit,286.73 432.34 290.05 442.46
+P16-26,16,26,Kçira,Se,ppm,510,300,Numeric,312.07 432.34 327.13 442.46
+P16-26,16,26,Kçira,Co,ppm,1810,200,Numeric,340.63 432.34 360.73 442.46
+P16-26,16,26,Kçira,Ni,ppm,110,100,Numeric,374.23 432.34 389.29 442.46
+P16-26,16,26,Kçira,Te,ppm,-,150,Below limit,410.23 432.34 413.55 442.46
+P16-26,16,26,Kçira,Ag,ppm,600,300,Numeric,434.47 432.34 449.53 442.46
+P16-26,16,26,Kçira,Au,ppm,-,500,Below limit,472.30 432.34 475.62 442.46
+P16-26,16,26,Kçira,Tl,ppm,-,500,Below limit,503.98 432.34 507.30 442.46
+P16-26,16,26,Kçira,Total,wt%,101.34,,Numeric,526.66 432.34 554.16 442.46
+P16-27,16,27,Kçira,Fe,wt%,46.29,150,Numeric,85.46 445.78 108.04 455.90
+P16-27,16,27,Kçira,S,wt%,52.23,150,Numeric,118.82 445.78 141.40 455.90
+P16-27,16,27,Kçira,Cu,ppm,13290,500,Numeric,152.30 445.78 177.29 455.90
+P16-27,16,27,Kçira,Zn,ppm,-,200,Below limit,196.49 445.78 199.81 455.90
+P16-27,16,27,Kçira,Pb,ppm,-,400,Below limit,227.81 445.78 231.13 455.90
+P16-27,16,27,Kçira,Bi,ppm,-,400,Below limit,257.33 445.78 260.65 455.90
+P16-27,16,27,Kçira,As,ppm,3450,300,Numeric,278.45 445.78 298.55 455.90
+P16-27,16,27,Kçira,Se,ppm,-,300,Below limit,317.83 445.78 321.15 455.90
+P16-27,16,27,Kçira,Co,ppm,590,200,Numeric,343.15 445.78 358.21 455.90
+P16-27,16,27,Kçira,Ni,ppm,110,100,Numeric,374.23 445.78 389.29 455.90
+P16-27,16,27,Kçira,Te,ppm,-,150,Below limit,410.23 445.78 413.55 455.90
+P16-27,16,27,Kçira,Ag,ppm,-,300,Below limit,440.26 445.78 443.58 455.90
+P16-27,16,27,Kçira,Au,ppm,-,500,Below limit,472.30 445.78 475.62 455.90
+P16-27,16,27,Kçira,Tl,ppm,-,500,Below limit,503.98 445.78 507.30 455.90
+P16-27,16,27,Kçira,Total,wt%,100.28,,Numeric,526.66 445.78 554.16 455.90
+P16-28,16,28,Kçira,Fe,wt%,46.15,150,Numeric,85.46 459.22 108.04 469.34
+P16-28,16,28,Kçira,S,wt%,52.39,150,Numeric,118.82 459.22 141.40 469.34
+P16-28,16,28,Kçira,Cu,ppm,3220,500,Numeric,154.70 459.22 174.80 469.34
+P16-28,16,28,Kçira,Zn,ppm,-,200,Below limit,196.49 459.22 199.81 469.34
+P16-28,16,28,Kçira,Pb,ppm,-,400,Below limit,227.81 459.22 231.13 469.34
+P16-28,16,28,Kçira,Bi,ppm,-,400,Below limit,257.33 459.22 260.65 469.34
+P16-28,16,28,Kçira,As,ppm,1760,300,Numeric,278.45 459.22 298.55 469.34
+P16-28,16,28,Kçira,Se,ppm,520,300,Numeric,312.07 459.22 327.13 469.34
+P16-28,16,28,Kçira,Co,ppm,1290,200,Numeric,340.63 459.22 360.73 469.34
+P16-28,16,28,Kçira,Ni,ppm,160,100,Numeric,374.23 459.22 389.29 469.34
+P16-28,16,28,Kçira,Te,ppm,180,150,Numeric,404.35 459.22 419.41 469.34
+P16-28,16,28,Kçira,Ag,ppm,-,300,Below limit,440.26 459.22 443.58 469.34
+P16-28,16,28,Kçira,Au,ppm,-,500,Below limit,472.30 459.22 475.62 469.34
+P16-28,16,28,Kçira,Tl,ppm,-,500,Below limit,503.98 459.22 507.30 469.34
+P16-28,16,28,Kçira,Total,wt%,99.27,,Numeric,529.06 459.22 551.64 469.34
+P16-29,16,29,Kçira,Fe,wt%,46.05,150,Numeric,85.46 472.78 108.04 482.90
+P16-29,16,29,Kçira,S,wt%,52.69,150,Numeric,118.82 472.78 141.40 482.90
+P16-29,16,29,Kçira,Cu,ppm,2970,500,Numeric,154.70 472.78 174.80 482.90
+P16-29,16,29,Kçira,Zn,ppm,-,200,Below limit,196.49 472.78 199.81 482.90
+P16-29,16,29,Kçira,Pb,ppm,-,400,Below limit,227.81 472.78 231.13 482.90
+P16-29,16,29,Kçira,Bi,ppm,-,400,Below limit,257.33 472.78 260.65 482.90
+P16-29,16,29,Kçira,As,ppm,2410,300,Numeric,278.45 472.78 298.55 482.90
+P16-29,16,29,Kçira,Se,ppm,470,300,Numeric,312.07 472.78 327.13 482.90
+P16-29,16,29,Kçira,Co,ppm,950,200,Numeric,343.15 472.78 358.21 482.90
+P16-29,16,29,Kçira,Ni,ppm,-,100,Below limit,379.99 472.78 383.31 482.90
+P16-29,16,29,Kçira,Te,ppm,-,150,Below limit,410.23 472.78 413.55 482.90
+P16-29,16,29,Kçira,Ag,ppm,-,300,Below limit,440.26 472.78 443.58 482.90
+P16-29,16,29,Kçira,Au,ppm,-,500,Below limit,472.30 472.78 475.62 482.90
+P16-29,16,29,Kçira,Tl,ppm,-,500,Below limit,503.98 472.78 507.30 482.90
+P16-29,16,29,Kçira,Total,wt%,99.44,,Numeric,529.06 472.78 551.64 482.90
+P16-30,16,30,Kçira,Fe,wt%,46.22,150,Numeric,85.46 486.22 108.04 496.34
+P16-30,16,30,Kçira,S,wt%,52.52,150,Numeric,118.82 486.22 141.40 496.34
+P16-30,16,30,Kçira,Cu,ppm,3730,500,Numeric,154.70 486.22 174.80 496.34
+P16-30,16,30,Kçira,Zn,ppm,-,200,Below limit,196.49 486.22 199.81 496.34
+P16-30,16,30,Kçira,Pb,ppm,-,400,Below limit,227.81 486.22 231.13 496.34
+P16-30,16,30,Kçira,Bi,ppm,-,400,Below limit,257.33 486.22 260.65 496.34
+P16-30,16,30,Kçira,As,ppm,2210,300,Numeric,278.45 486.22 298.55 496.34
+P16-30,16,30,Kçira,Se,ppm,-,300,Below limit,317.83 486.22 321.15 496.34
+P16-30,16,30,Kçira,Co,ppm,1650,200,Numeric,340.63 486.22 360.73 496.34
+P16-30,16,30,Kçira,Ni,ppm,310,100,Numeric,374.23 486.22 389.29 496.34
+P16-30,16,30,Kçira,Te,ppm,-,150,Below limit,410.23 486.22 413.55 496.34
+P16-30,16,30,Kçira,Ag,ppm,-,300,Below limit,440.26 486.22 443.58 496.34
+P16-30,16,30,Kçira,Au,ppm,-,500,Below limit,472.30 486.22 475.62 496.34
+P16-30,16,30,Kçira,Tl,ppm,-,500,Below limit,503.98 486.22 507.30 496.34
+P16-30,16,30,Kçira,Total,wt%,99.54,,Numeric,529.06 486.22 551.64 496.34
+P16-31,16,31,Kçira,Fe,wt%,46.05,150,Numeric,85.46 499.78 108.04 509.90
+P16-31,16,31,Kçira,S,wt%,52.77,150,Numeric,118.82 499.78 141.40 509.90
+P16-31,16,31,Kçira,Cu,ppm,3530,500,Numeric,154.70 499.78 174.80 509.90
+P16-31,16,31,Kçira,Zn,ppm,-,200,Below limit,196.49 499.78 199.81 509.90
+P16-31,16,31,Kçira,Pb,ppm,-,400,Below limit,227.81 499.78 231.13 509.90
+P16-31,16,31,Kçira,Bi,ppm,-,400,Below limit,257.33 499.78 260.65 509.90
+P16-31,16,31,Kçira,As,ppm,1840,300,Numeric,278.45 499.78 298.55 509.90
+P16-31,16,31,Kçira,Se,ppm,760,300,Numeric,312.07 499.78 327.13 509.90
+P16-31,16,31,Kçira,Co,ppm,1280,200,Numeric,340.63 499.78 360.73 509.90
+P16-31,16,31,Kçira,Ni,ppm,-,100,Below limit,379.99 499.78 383.31 509.90
+P16-31,16,31,Kçira,Te,ppm,220,150,Numeric,404.35 499.78 419.41 509.90
+P16-31,16,31,Kçira,Ag,ppm,-,300,Below limit,440.26 499.78 443.58 509.90
+P16-31,16,31,Kçira,Au,ppm,-,500,Below limit,472.30 499.78 475.62 509.90
+P16-31,16,31,Kçira,Tl,ppm,-,500,Below limit,503.98 499.78 507.30 509.90
+P16-31,16,31,Kçira,Total,wt%,99.59,,Numeric,529.06 499.78 551.64 509.90
+P16-32,16,32,Kçira,Fe,wt%,46.02,150,Numeric,85.46 513.22 108.04 523.34
+P16-32,16,32,Kçira,S,wt%,53.13,150,Numeric,118.82 513.22 141.40 523.34
+P16-32,16,32,Kçira,Cu,ppm,3550,500,Numeric,154.70 513.22 174.80 523.34
+P16-32,16,32,Kçira,Zn,ppm,-,200,Below limit,196.49 513.22 199.81 523.34
+P16-32,16,32,Kçira,Pb,ppm,-,400,Below limit,227.81 513.22 231.13 523.34
+P16-32,16,32,Kçira,Bi,ppm,-,400,Below limit,257.33 513.22 260.65 523.34
+P16-32,16,32,Kçira,As,ppm,4060,300,Numeric,278.45 513.22 298.55 523.34
+P16-32,16,32,Kçira,Se,ppm,-,300,Below limit,317.83 513.22 321.15 523.34
+P16-32,16,32,Kçira,Co,ppm,1470,200,Numeric,340.63 513.22 360.73 523.34
+P16-32,16,32,Kçira,Ni,ppm,-,100,Below limit,379.99 513.22 383.31 523.34
+P16-32,16,32,Kçira,Te,ppm,-,150,Below limit,410.23 513.22 413.55 523.34
+P16-32,16,32,Kçira,Ag,ppm,-,300,Below limit,440.26 513.22 443.58 523.34
+P16-32,16,32,Kçira,Au,ppm,-,500,Below limit,472.30 513.22 475.62 523.34
+P16-32,16,32,Kçira,Tl,ppm,-,500,Below limit,503.98 513.22 507.30 523.34
+P16-32,16,32,Kçira,Total,wt%,100.07,,Numeric,526.66 513.22 554.16 523.34
+P16-33,16,33,Kçira,Fe,wt%,46.05,150,Numeric,85.46 526.78 108.04 536.90
+P16-33,16,33,Kçira,S,wt%,52.76,150,Numeric,118.82 526.78 141.40 536.90
+P16-33,16,33,Kçira,Cu,ppm,6570,500,Numeric,154.70 526.78 174.80 536.90
+P16-33,16,33,Kçira,Zn,ppm,-,200,Below limit,196.49 526.78 199.81 536.90
+P16-33,16,33,Kçira,Pb,ppm,-,400,Below limit,227.81 526.78 231.13 536.90
+P16-33,16,33,Kçira,Bi,ppm,-,400,Below limit,257.33 526.78 260.65 536.90
+P16-33,16,33,Kçira,As,ppm,4540,300,Numeric,278.45 526.78 298.55 536.90
+P16-33,16,33,Kçira,Se,ppm,-,300,Below limit,317.83 526.78 321.15 536.90
+P16-33,16,33,Kçira,Co,ppm,1330,200,Numeric,340.63 526.78 360.73 536.90
+P16-33,16,33,Kçira,Ni,ppm,-,100,Below limit,379.99 526.78 383.31 536.90
+P16-33,16,33,Kçira,Te,ppm,-,150,Below limit,410.23 526.78 413.55 536.90
+P16-33,16,33,Kçira,Ag,ppm,-,300,Below limit,440.26 526.78 443.58 536.90
+P16-33,16,33,Kçira,Au,ppm,-,500,Below limit,472.30 526.78 475.62 536.90
+P16-33,16,33,Kçira,Tl,ppm,-,500,Below limit,503.98 526.78 507.30 536.90
+P16-33,16,33,Kçira,Total,wt%,100.10,,Numeric,526.66 526.78 554.16 536.90
+P16-34,16,34,Kçira,Fe,wt%,46.22,150,Numeric,85.46 540.22 108.04 550.34
+P16-34,16,34,Kçira,S,wt%,52.94,150,Numeric,118.82 540.22 141.40 550.34
+P16-34,16,34,Kçira,Cu,ppm,7740,500,Numeric,154.70 540.22 174.80 550.34
+P16-34,16,34,Kçira,Zn,ppm,-,200,Below limit,196.49 540.22 199.81 550.34
+P16-34,16,34,Kçira,Pb,ppm,1150,400,Numeric,219.53 540.22 239.63 550.34
+P16-34,16,34,Kçira,Bi,ppm,-,400,Below limit,257.33 540.22 260.65 550.34
+P16-34,16,34,Kçira,As,ppm,3110,300,Numeric,278.45 540.22 298.55 550.34
+P16-34,16,34,Kçira,Se,ppm,-,300,Below limit,317.83 540.22 321.15 550.34
+P16-34,16,34,Kçira,Co,ppm,1210,200,Numeric,340.63 540.22 360.73 550.34
+P16-34,16,34,Kçira,Ni,ppm,-,100,Below limit,379.99 540.22 383.31 550.34
+P16-34,16,34,Kçira,Te,ppm,-,150,Below limit,410.23 540.22 413.55 550.34
+P16-34,16,34,Kçira,Ag,ppm,-,300,Below limit,440.26 540.22 443.58 550.34
+P16-34,16,34,Kçira,Au,ppm,-,500,Below limit,472.30 540.22 475.62 550.34
+P16-34,16,34,Kçira,Tl,ppm,-,500,Below limit,503.98 540.22 507.30 550.34
+P16-34,16,34,Kçira,Total,wt%,100.55,,Numeric,526.66 540.22 554.16 550.34
+P16-35,16,35,Kçira,Fe,wt%,45.51,150,Numeric,85.46 553.66 108.04 563.78
+P16-35,16,35,Kçira,S,wt%,52.61,150,Numeric,118.82 553.66 141.40 563.78
+P16-35,16,35,Kçira,Cu,ppm,9360,500,Numeric,154.70 553.66 174.80 563.78
+P16-35,16,35,Kçira,Zn,ppm,-,200,Below limit,196.49 553.66 199.81 563.78
+P16-35,16,35,Kçira,Pb,ppm,-,400,Below limit,227.81 553.66 231.13 563.78
+P16-35,16,35,Kçira,Bi,ppm,-,400,Below limit,257.33 553.66 260.65 563.78
+P16-35,16,35,Kçira,As,ppm,4450,300,Numeric,278.45 553.66 298.55 563.78
+P16-35,16,35,Kçira,Se,ppm,-,300,Below limit,317.83 553.66 321.15 563.78
+P16-35,16,35,Kçira,Co,ppm,1090,200,Numeric,340.63 553.66 360.73 563.78
+P16-35,16,35,Kçira,Ni,ppm,-,100,Below limit,379.99 553.66 383.31 563.78
+P16-35,16,35,Kçira,Te,ppm,-,150,Below limit,410.23 553.66 413.55 563.78
+P16-35,16,35,Kçira,Ag,ppm,-,300,Below limit,440.26 553.66 443.58 563.78
+P16-35,16,35,Kçira,Au,ppm,-,500,Below limit,472.30 553.66 475.62 563.78
+P16-35,16,35,Kçira,Tl,ppm,-,500,Below limit,503.98 553.66 507.30 563.78
+P16-35,16,35,Kçira,Total,wt%,99.62,,Numeric,529.06 553.66 551.64 563.78
+P16-36,16,36,Kçira,Fe,wt%,46.14,150,Numeric,85.46 567.22 108.04 577.34
+P16-36,16,36,Kçira,S,wt%,52.96,150,Numeric,118.82 567.22 141.40 577.34
+P16-36,16,36,Kçira,Cu,ppm,6650,500,Numeric,154.70 567.22 174.80 577.34
+P16-36,16,36,Kçira,Zn,ppm,-,200,Below limit,196.49 567.22 199.81 577.34
+P16-36,16,36,Kçira,Pb,ppm,-,400,Below limit,227.81 567.22 231.13 577.34
+P16-36,16,36,Kçira,Bi,ppm,-,400,Below limit,257.33 567.22 260.65 577.34
+P16-36,16,36,Kçira,As,ppm,2650,300,Numeric,278.45 567.22 298.55 577.34
+P16-36,16,36,Kçira,Se,ppm,670,300,Numeric,312.07 567.22 327.13 577.34
+P16-36,16,36,Kçira,Co,ppm,830,200,Numeric,343.15 567.22 358.21 577.34
+P16-36,16,36,Kçira,Ni,ppm,470,100,Numeric,374.23 567.22 389.29 577.34
+P16-36,16,36,Kçira,Te,ppm,-,150,Below limit,410.23 567.22 413.55 577.34
+P16-36,16,36,Kçira,Ag,ppm,-,300,Below limit,440.26 567.22 443.58 577.34
+P16-36,16,36,Kçira,Au,ppm,-,500,Below limit,472.30 567.22 475.62 577.34
+P16-36,16,36,Kçira,Tl,ppm,-,500,Below limit,503.98 567.22 507.30 577.34
+P16-36,16,36,Kçira,Total,wt%,100.23,,Numeric,526.66 567.22 554.16 577.34
+P16-37,16,37,Kçira,Fe,wt%,46.34,150,Numeric,85.46 580.66 108.04 590.78
+P16-37,16,37,Kçira,S,wt%,52.77,150,Numeric,118.82 580.66 141.40 590.78
+P16-37,16,37,Kçira,Cu,ppm,8230,500,Numeric,154.70 580.66 174.80 590.78
+P16-37,16,37,Kçira,Zn,ppm,-,200,Below limit,196.49 580.66 199.81 590.78
+P16-37,16,37,Kçira,Pb,ppm,-,400,Below limit,227.81 580.66 231.13 590.78
+P16-37,16,37,Kçira,Bi,ppm,-,400,Below limit,257.33 580.66 260.65 590.78
+P16-37,16,37,Kçira,As,ppm,2130,300,Numeric,278.45 580.66 298.55 590.78
+P16-37,16,37,Kçira,Se,ppm,650,300,Numeric,312.07 580.66 327.13 590.78
+P16-37,16,37,Kçira,Co,ppm,1380,200,Numeric,340.63 580.66 360.73 590.78
+P16-37,16,37,Kçira,Ni,ppm,-,100,Below limit,379.99 580.66 383.31 590.78
+P16-37,16,37,Kçira,Te,ppm,-,150,Below limit,410.23 580.66 413.55 590.78
+P16-37,16,37,Kçira,Ag,ppm,-,300,Below limit,440.26 580.66 443.58 590.78
+P16-37,16,37,Kçira,Au,ppm,-,500,Below limit,472.30 580.66 475.62 590.78
+P16-37,16,37,Kçira,Tl,ppm,-,500,Below limit,503.98 580.66 507.30 590.78
+P16-37,16,37,Kçira,Total,wt%,100.35,,Numeric,526.66 580.66 554.16 590.78
+P16-38,16,38,Kçira,Fe,wt%,46.46,150,Numeric,85.46 594.22 108.04 604.34
+P16-38,16,38,Kçira,S,wt%,53.21,150,Numeric,118.82 594.22 141.40 604.34
+P16-38,16,38,Kçira,Cu,ppm,4280,500,Numeric,154.70 594.22 174.80 604.34
+P16-38,16,38,Kçira,Zn,ppm,-,200,Below limit,196.49 594.22 199.81 604.34
+P16-38,16,38,Kçira,Pb,ppm,-,400,Below limit,227.81 594.22 231.13 604.34
+P16-38,16,38,Kçira,Bi,ppm,-,400,Below limit,257.33 594.22 260.65 604.34
+P16-38,16,38,Kçira,As,ppm,-,300,Below limit,286.73 594.22 290.05 604.34
+P16-38,16,38,Kçira,Se,ppm,500,300,Numeric,312.07 594.22 327.13 604.34
+P16-38,16,38,Kçira,Co,ppm,810,200,Numeric,343.15 594.22 358.21 604.34
+P16-38,16,38,Kçira,Ni,ppm,130,100,Numeric,374.23 594.22 389.29 604.34
+P16-38,16,38,Kçira,Te,ppm,-,150,Below limit,410.23 594.22 413.55 604.34
+P16-38,16,38,Kçira,Ag,ppm,-,300,Below limit,440.26 594.22 443.58 604.34
+P16-38,16,38,Kçira,Au,ppm,-,500,Below limit,472.30 594.22 475.62 604.34
+P16-38,16,38,Kçira,Tl,ppm,-,500,Below limit,503.98 594.22 507.30 604.34
+P16-38,16,38,Kçira,Total,wt%,100.28,,Numeric,526.66 594.22 554.16 604.34
+P16-39,16,39,Kçira,Fe,wt%,46.14,150,Numeric,85.46 607.66 108.04 617.78
+P16-39,16,39,Kçira,S,wt%,52.95,150,Numeric,118.82 607.66 141.40 617.78
+P16-39,16,39,Kçira,Cu,ppm,5380,500,Numeric,154.70 607.66 174.80 617.78
+P16-39,16,39,Kçira,Zn,ppm,-,200,Below limit,196.49 607.66 199.81 617.78
+P16-39,16,39,Kçira,Pb,ppm,-,400,Below limit,227.81 607.66 231.13 617.78
+P16-39,16,39,Kçira,Bi,ppm,-,400,Below limit,257.33 607.66 260.65 617.78
+P16-39,16,39,Kçira,As,ppm,-,300,Below limit,286.73 607.66 290.05 617.78
+P16-39,16,39,Kçira,Se,ppm,-,300,Below limit,317.83 607.66 321.15 617.78
+P16-39,16,39,Kçira,Co,ppm,940,200,Numeric,343.15 607.66 358.21 617.78
+P16-39,16,39,Kçira,Ni,ppm,-,100,Below limit,379.99 607.66 383.31 617.78
+P16-39,16,39,Kçira,Te,ppm,-,150,Below limit,410.23 607.66 413.55 617.78
+P16-39,16,39,Kçira,Ag,ppm,430,300,Numeric,434.47 607.66 449.53 617.78
+P16-39,16,39,Kçira,Au,ppm,950,500,Numeric,466.54 607.66 481.60 617.78
+P16-39,16,39,Kçira,Tl,ppm,-,500,Below limit,503.98 607.66 507.30 617.78
+P16-39,16,39,Kçira,Total,wt%,99.89,,Numeric,529.06 607.66 551.64 617.78

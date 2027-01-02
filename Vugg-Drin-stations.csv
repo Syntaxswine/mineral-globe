@@ -1,0 +1,11 @@
+﻿key,name,file,page,context,material,dms_n,dms_e,lat,lon,bedding,extracted
+DRF-BO,Bodrishtë,isotopes.pdf,6,Outcrop · Table 1,Calcite,39 53 57.93,20 18 24.56,39.899425,20.30682222,013/14,39°53957.9399N 20°18924.5699E
+DRF-JG,Jorgucat,isotopes.pdf,6,Outcrop · Table 1,Calcite,39 55 49.92,20 16 18.84,39.93053333,20.2719,068/41,39°55949.9299N 20°16918.8499E
+DRF-MU,Muzinë,isotopes.pdf,6,Outcrop · Table 1,Calcite,39 56 39.72,20 13 53.26,39.94436667,20.23146111,059/22,39°56939.7299N 20°13953.2699E
+DRF-FR,Frashtan,isotopes.pdf,6,Outcrop · Table 1,Calcite,39 58 16.99,20 14 1.52,39.97138611,20.23375556,055/20,39°58916.9999N 20°1491.5299E
+DRF-TE,Terihat,isotopes.pdf,6,Outcrop · Table 1,Calcite,39 59 25.84,20 12 58.35,39.99051111,20.21620833,064/18,39°59925.8499N 20°12958.3599E
+DRF-VA,Vanister,isotopes.pdf,6,Outcrop · Table 1,Calcite,40 0 50.97,20 11 38.05,40.01415833,20.19390278,036/20,40°0950.9799N 20°11938.0599E
+DRF-MA,Mashkullorë,isotopes.pdf,6,Outcrop · Table 1,Calcite,40 6 58.54,20 5 27.59,40.11626111,20.09099722,037/15,40°6958.5499N 20°5927.5999E
+DRF-KM,Kçira · mine,albcu.pdf,6,Abandoned copper mine · surface and waste,Copper,42 00 09.8,19 49 08.8,42.00272222,19.81911111,,"42° 00′ 09.8″ N, 19° 49′ 08.8″ E"
+DRF-KO,Kçira · stream,albcu.pdf,6,Natural outcrop · quartz vein,Copper,42 00 26.8,19 48 56.5,42.00744444,19.81569444,,"42° 00′ 26.8″ N, 19° 48′ 56.5″ E"
+DRF-TH,Thirra · vein 6c,albcu.pdf,7,Abandoned copper mine · vein 6c,Copper,42 00 03.1,20 12 11.0,42.00086111,20.20305556,,"42° 00′ 03.1″ N, 20° 12′ 11.0″ E"

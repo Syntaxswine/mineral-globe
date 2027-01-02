@@ -1,5 +1,7 @@
 # Lithos · Mineral Globe
 
+[**Why is the stream inside the mine boundary and the mine outside?**](https://syntaxswine.github.io/mineral-globe/#registers/drin/kcira/DRF-KM) Follow the Kçira field stations, [explore 1,514 references in Albania and Lebanon](https://syntaxswine.github.io/mineral-globe/#drin) and [compare inclusion waters across folding](https://syntaxswine.github.io/mineral-globe/#registers/drin/populations/Frashtan-late). [Evidence and replay](Vugg-Drin.md).
+
 [**Can we trace the gold back to one pit?**](https://syntaxswine.github.io/mineral-globe/#registers/lake/pits/TZM-201) Compare a 2018 artisanal assessment with a later excavation. [Explore 133 Tanzania map references](https://syntaxswine.github.io/mineral-globe/#lake), follow a drill sample into the lab and [test two conflicting brine descriptions](https://syntaxswine.github.io/mineral-globe/#registers/lake/fields/3b-High). [Evidence, limits and replay](Vugg-Lake.md).
 
 [**Which mine did this name mean?**](https://syntaxswine.github.io/mineral-globe/#registers/temir/karaganda/COM-2) Follow eight positions from one Karaganda production record. Compare two anniversary mines on a historical map, browse [169 mapped extraction objects in Kazakhstan](https://syntaxswine.github.io/mineral-globe/#kazakhstan) or [test the salinity of two fluids in one emerald](https://syntaxswine.github.io/mineral-globe/#registers/temir/emerald/I-2). [Sources, uncertainties and replay](Vugg-Temir.md).

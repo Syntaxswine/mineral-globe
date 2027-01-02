@@ -21,8 +21,8 @@
       "sha256": "064d02266b6d415606a26413c9c63806dceca4b79ad9ea2d1c361a75c60b116b"
     }
   ],
-  "offline_sha256": "8d06706d63576ccf0b5be9640e78dedb36aa4e099cbfc3ee4cf4f394e391107f",
-  "offline_bytes": 152921156,
+  "offline_sha256": "afa994b514cec26fdf1930a27b1c5212f91d5719e7dd5938ee7455cff89920db",
+  "offline_bytes": 153431679,
   "download_page_sha256": "396389c02dc07b18a1de6232b6c280a5c07967e08f8ad6e7930ff0dfee1da726",
   "mine_encoding": "point-columns-1",
   "logical_mines_sha256": "caa01050c0ede97a72c31530a4b69d3790c08b82e28f5339f228b2a1403272c2",
@@ -1095,6 +1095,35 @@
     "Vugg-Facet-windows.csv": "8e081c554263dc67a6bfc25d27f523aed1ff7acb936439ac787f91cc22db3025",
     "Vugg-Facet.json": "efe15cbccb33787eee0ea93276ac806a152b2a703378d475f7b3757120d18fba"
   },
+  "drin_audits": {
+    "Vugg-Drin-assays.csv": "0d997a68addecc1ff553c95cd6a684cb52f11eb7ea0431f0efc5d91de9c8c960",
+    "Vugg-Drin-cells.csv": "b6b77a1f16105ae9729b083ad14fd188afd8655a7592704e52c3304fb7af7a59",
+    "Vugg-Drin-conflicts.csv": "a9cfcac173444992052e281593dea5713cdfe708c46b02ed7d1879bd2e67ee77",
+    "Vugg-Drin-coverage.csv": "10268754cfd25fbf65df5d7fe91006067a66bb00c76f7a9abb58484652b4898d",
+    "Vugg-Drin-districts.csv": "266267d5f45510274d42e48b812f6476b114a7dff92c4faeecc8089ed02149af",
+    "Vugg-Drin-editions.csv": "899e6181b21a92022ca4ca33429661b1cbc3dba345f4eb9c6b694312904cbbed",
+    "Vugg-Drin-epma.csv": "fb05a07ab2c83f3968e8baf86971551b9d8887edfc29a7c2c27c29eca631ab14",
+    "Vugg-Drin-geometry.csv": "dd20e93a802149df3062c3b27b061b285b6a784c19a4c221622bea756b83b2eb",
+    "Vugg-Drin-grid.csv": "caa6be0cfc852ecd81260918e7444b65b2ef0203ef84fe49f864046a3bb7805b",
+    "Vugg-Drin-growth.csv": "e334e7393823b77ed5eb336fe3505e4e92ddd3a7db2782282cadeefe3046eca6",
+    "Vugg-Drin-history.csv": "fb52e8b9518aa1ca8e4c5d7b64e438d4c3fe58e6c9e0f8edb26c7a3c9dff18a1",
+    "Vugg-Drin-kcira.csv": "be95f3a806682d4ccfd30ac2d97933843afa999340c59a3e057e93c3f2987a82",
+    "Vugg-Drin-links.csv": "98d96ef64c96a180b1b0127e8b9e61def37ac7f3fb7fb23a1f592dd51e64b090",
+    "Vugg-Drin-overlap.csv": "1c7224b37804f3dd57d8f9cffee4996f9c8d74ba4c19b68acdf7567f34831d8d",
+    "Vugg-Drin-pages.csv": "aa13d449ab39c64d3e82feb6ccffd2d250c1ec4494a849fedc191603ec430de7",
+    "Vugg-Drin-permits.csv": "2c85ead7d372eb335ce9f4c925ccef44cf3b88f8645d1f3cfb6df67fab6a8687",
+    "Vugg-Drin-point_links.csv": "601ce657cb6eb8e7fae8cefdd6638562ab996048d88efc05e81d22821c4b4605",
+    "Vugg-Drin-populations.csv": "83fe7229ffafb3bd83f816952eb4034247779504cb01d7eb99194935dbbb9871",
+    "Vugg-Drin-previous.csv": "896d3e8430e9805c7e81596311b5584c217f966bbeea37ad83381a57a6fa27e7",
+    "Vugg-Drin-register.csv": "e0f15ad52baf43464d4412b026f8f50d32a66b08c1a4a00ea6d76c957ba31136",
+    "Vugg-Drin-samples.csv": "c1e475f89d0d9736071e148febd7791e3169ebd5e16b51516bebb7a2bfd246d0",
+    "Vugg-Drin-sites.csv": "fa7bfcf03d01e58796351f63e271c820d8107a017b9d8ad81717ac8aeaa1adee",
+    "Vugg-Drin-sources.csv": "b5846e53623c50dc997693e117b281a71a924820f31786724ac3078e05743730",
+    "Vugg-Drin-stations.csv": "6a80c5c225d36e21913e2aea9aeee6b9a5f563b5e6f08e5dbe8a4978c33b4fb5",
+    "Vugg-Drin-yearbook.csv": "6156253dbafb6efe37d046bf1917180cbf9269a3a5acb7c81814545acc4d98fb",
+    "Vugg-Drin-zones.csv": "789770586c524c2442766f24ab99fee7e7988d9b444b95cfb2f9ea5addf5c5bb",
+    "Vugg-Drin.json": "ca1ab4b8eeb9d20a6d6a532f3b05bb25d607c4eb3bfa0b49fe011a64386a1521"
+  },
   "lake_audits": {
     "Vugg-Lake-annual.csv": "389f64b7179605ac67b7f58fc555935726b44357fe8404653e14489f7b75679b",
     "Vugg-Lake-areas.csv": "a1e1c3bcbac127295cfa52568b82160938b1517cd86f0e9d81f36f9ef766b5e0",
@@ -2042,7 +2071,7 @@
       "staged": 245
     }
   },
-  "archive_sha256": "cd35810964aa525555f46c2c75382b0071f508599ffb454941eafd3a19f05da8",
+  "archive_sha256": "4732d3b1dba08630d4bdba798fdb20fc0797f38dab5fcd98642f74976440dfa8",
   "payload_sha256": {
     "mines.gz": "962a3e8a743e5655e3a67a5b73174e5d7133d4466b438b1e0724d1df0ada3e47",
     "network.gz": "39c6d88ba6fa856bc14112267292638eba2f4384bb1fc505f109eb8d593ce804",
