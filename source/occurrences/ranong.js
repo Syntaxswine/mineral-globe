@@ -1,14 +1,17 @@
-// The three marks refer to printed labels on a consultation plan only.
+// Preserve the distinction between proposal labels and a reconstructed grant centre.
 const ranongLayer=(()=>{
  function add(dest,rows){
+  const s=ranongData.ubon.survey[0],name='Si Wichian · '+s.permit,typ='Basalt · estimated concession centre'
+  dest.set(s.site,{key:'31895',title:name,kind:typ,words:[s.site,name,typ,'Nam Yuen Ubon Ratchathani สีวิเชียร น้ำยืน Thailand'].join(' ')})
+  rows.push([+s.lon,+s.lat,name,'Thailand','Basalt','',typ,s.site])
   for(const a of ranongData.plans)if(a.site){
    const title='Hat Som Paen · '+a.key,kind='Kaolin application · '+a.location
    dest.set(a.site,{key:a.key,title,kind,words:[a.site,title,kind,'Ranong Thailand หาดส้มแป้น ดินขาว mineral resources development',a.permit,a.application].join(' ')})
    rows.push([+a.lon,+a.lat,title,'Thailand','Kaolin','',kind,a.site])
   }
  }
- const card=t=>'<h3>'+esc(t.title)+'</h3><p>'+esc(t.kind)+'</p><p>Approximate plan label · DPIM consultation map, sheet 5. The grant boundary and excavation remain unlocated.</p><button class="mineAction" data-sh="ranong/plans/'+t.key+'">Compare application and grant ↗</button>'
- return {add,card,passes:(t,k)=>k==='dTHplan'&&!!t?.kind?.startsWith('Kaolin application')}
+ const card=t=>t.key==='31895'?'<h3>'+esc(t.title)+'</h3><p>'+esc(t.kind)+'</p><p>Approximate location from a 25-leg grant survey. The pit-water coordinates conflict with the map.</p><button class="mineAction" data-sh="ranong/nam/31895">Inspect survey ↗</button><button class="mineAction" data-sh="ranong/water/WW0714">Compare water samples ↗</button>':'<h3>'+esc(t.title)+'</h3><p>'+esc(t.kind)+'</p><p>Approximate plan label · DPIM consultation map, sheet 5. The grant boundary and excavation remain unlocated.</p><button class="mineAction" data-sh="ranong/plans/'+t.key+'">Compare application and grant ↗</button>'
+ return {add,card,passes:(t,k)=>k==='dTHsurvey'?t?.key==='31895':k==='dTHplan'&&!!t?.kind?.startsWith('Kaolin application')}
 })()
 
 function ranongView(focus,{go,pick,repo}){
@@ -71,6 +74,7 @@ function ranongView(focus,{go,pick,repo}){
    p(src('fin'+t.page+'.html','DPIM · page '+t.page+', line '+t.line)+(t.ranong_row?' · '+src('fin85.html','Ranong line '+t.ranong_row):'')+' · '+file('rights','National table'))+
    warn('A concession records permission. Its status does not establish operation or production. Search terms may omit uses or qualifiers. Read the Thai field.')+
    (a?p(jump('plans/'+a.key,'Compare application and grant')):'')+
+   (t.key==='F3187'?warn('Conflicting expiry · the attached grant says 2043. The register says 2028.')+p(jump('nam/31895','Inspect original grant')+' · '+jump('water/WW0714','Pit water')):['F3168','F3169'].includes(t.key)?p(jump('nam/31861','Compare two locations for 31861')):['F3163','F3178'].includes(t.key)?p(jump('nam/31851','Survey neighbours')):'')+
    (t.key==='F2875'?p('The same number appears on the '+link('https://eia.onep.go.th/services/web//doc/download-eia-file?id=38201#page=3','renewal document')+'. '+go('lampang/areas/W475846688','Three Ban Thamniap outlines')+' remain candidates. The register application and the renewal request have different numbers.'):'')+
    (t.company_lead==='Akara Resources'?h('Chatree · Akara name search')+p('Fourteen matches, thirteen marked in force. These do not reproduce the 16 mining and eight waste dump leases described in 2024. '+go('lampang/areas/W1525860894','Compare project extent'))+
     parts(d.rights.filter(v=>v.company_lead===t.company_lead),permit)+p(jump('inclusions/T9-1','Inspect district fluids')):'')+
@@ -101,7 +105,7 @@ function ranongView(focus,{go,pick,repo}){
   return h(t.name+' · '+t.thai)+grid([['DPIM numbers',r.length],['In force in register',r.filter(x=>x.status==='In force').length],['Unresolved subdistrict',r.filter(x=>!x.code).length],['2012 mentions',older.length],['2021 operating tally',t.reported||'Missing'],['Mapped interiors',t.interiors]])+
    warn('The registry includes expired rights. The older directory repeats numbers by operator and product. A blank province in these sources can still have mines.')+
    p(go('lampang/ledger/'+t.key,'Compare provincial layers')+' · '+file('rights','All rights'))+
-   (t.key==='THA-069'?ranong():['THA-054','THA-055'].includes(t.key)?p(jump('rights/F2228','Chatree · grouped numbers')):'')+
+   (t.key==='THA-023'?planlink()+p('The mapped interior count is for the earlier outline screen. One concession now has a separate estimated location.'):t.key==='THA-069'?ranong():['THA-054','THA-055'].includes(t.key)?p(jump('rights/F2228','Chatree · grouped numbers')):'')+
    h('Registered locations · expand to read')+
    Array.from(dist,([k,q])=>'<details><summary>'+esc(k)+' · '+q.length+'</summary>'+parts(q,v=>jump('rights/'+v.key,v.permit+' · '+v.materials))+'</details>').join('')+
    (older.length?'<details><summary>2012 · '+older.length+' mentions</summary>'+parts(older,historic)+'</details>':'')+credits()
@@ -155,7 +159,93 @@ function ranongView(focus,{go,pick,repo}){
    h('Rows with this sample label')+related(d.inclusions.filter(v=>v.table===t.table&&v.sample===t.sample))+
    p(jump('rights/F2228','Akara concession leads')+' · No sample-to-lease link assumed.')
  }
+ const u=d.ubon,grant=u.survey[0],deeds=u.traverse.map(r=>({...r,key:r.corner}))
+ const nam=[{key:'31895',label:'Si Wichian · survey'},{key:'31861',label:'Song · competing maps'},{key:'31851',label:'Si Wichian · neighbours'}]
+ const mono='#b7cada',coral='#ffa794'
+ const outline=(pts,c,fill='.13',dash='')=>'<path fill="'+c+'" fill-opacity="'+fill+'" stroke="'+c+'" stroke-width="1.45" stroke-linejoin="round" stroke-dasharray="'+dash+'" d="M'+pts.map(([x,y])=>x.toFixed(2)+' '+y.toFixed(2)).join('L')+'Z"/>'
+ const dot=(x,y,c,r=3)=>'<circle cx="'+x+'" cy="'+y+'" fill="'+c+'" r="'+r+'"/>'
+ const planlink=()=>p(jump('nam/31895','Basalt survey')+' · '+jump('nam/31861','Song conflict')+' · '+jump('nam/31851','Neighbours'))
+ const receipt=(id,n)=>u['ubon-files'].find(t=>t.id===id&&(n==null||t.member===n))
+ const onep=(id,s)=>link(receipt(id).landing,s)
+ const zip=(id,s)=>link(receipt(id).url,s)
+ const evidence=()=>p(file('ubon-files','Report files')+' · '+file('ubon-pages','Page checks')+' · '+link(repo+'Ranong.md#nam-yuen','Full reconstruction'))
+ const overview=()=>p(pin(grant.site)+' · '+jump('rights/F3187','National register')+' · '+jump('water/WW0714','Pit water'))
+ function shape(active){
+  const x=e=>162+(e-grant.e)*.245,y=n=>143-(n-grant.n)*.245
+  const pts=deeds.map(v=>[x(v.e48),y(v.n48)])
+  let b=txt(12,20,'Si Wichian · 31895/16532',teal)+txt(312,20,'N ↑',mono,'end')
+  b+=outline(deeds.map(v=>[x(v.fig2_e),y(v.fig2_n)]),gold,0,'4 3')
+  b+=outline(pts,teal)
+  for(const [i,[a,z]] of pts.entries())b+=dot(a,z,teal,1.7)
+  if(active){
+   const [a,z]=pts[+active.corner-1],[c,f]=pts[+active.to_corner-1]
+   b+='<path stroke="'+coral+'" stroke-width="3.5" d="M'+a+' '+z+'L'+c+' '+f+'"/>'+dot(a,z,coral,4.2)+dot(c,f,'#fff',3)
+   b+=txt(14,43,'Leg '+active.corner,coral)+txt(14,61,active.m+' m')
+  }else b+=dot(162,143,'white',3.2)+txt(13,43,'25 corners',mono)
+  b+='<path d="M14 244v4h49v-4" fill="none" stroke="white"/>'+txt(14,264,'200 m')
+  b+=txt(14,289,'● Grant traverse',teal)+txt(311,289,'– – Locator map',gold,'end')
+  return svg('Basalt concession reconstructed from bearings with the locator map overlaid. '+(active?'Highlighted leg '+active.corner:'The white point is the estimated centre.'),326,304,b)
+ }
+ function legs(r){
+  return h('Corner '+r.corner+' → '+r.to_corner)+shape(r)+
+   grid([['Grid bearing',r.deg+'° '+(r.minute==='-'?'—':r.minute)+'′'],['Distance',r.m+' m'],['Relative to corner 1',r.rel_e+' m E, '+r.rel_n+' m N'],['Plan fit residual',r.fit_m+' m'],['Locator offset',r.fig2_delta_m+' m'],['Aerial offset',r.fig7_delta_m+' m']])+
+   (r.minute==='-'?warn('The minutes are dashed. The calculation uses zero minutes.'):p('Degrees clockwise from grid north. The offsets compare the starting corner of this leg.'))+
+   p(zip('52054','ONEP 52054 · ZIP')+' · Attachment 2, PDF '+r.pdf+', bearing row '+r.line+'. '+file('traverse','All 25 legs'))+planlink()+evidence()
+ }
+ function namview(t){
+  if(t.key==='31861'){
+   const [a,b,c]=[grant.song_old,grant.song_green,grant.song_red].map(JSON.parse)
+   const pts=r=>r.corners.map(([x,y])=>[161+(x-500100)*.094,145-(y-1607920)*.094])
+   const body=txt(14,20,'Song · shared grid',teal)+txt(310,20,'N ↑',mono,'end')+
+    outline(pts(c),blue)+outline(pts(b),teal)+outline(pts(a),gold)+
+    txt(14,74,'31862',blue)+txt(14,137,'31861',teal)+txt(14,226,'31861',gold)+
+    '<path d="M260 253h47" stroke="white" stroke-width="2"/>'+txt(307,269,'500 m',mono,'end')
+   return h('One number, two locations')+svg('The approval and monitoring outlines of 31861 are separated by about a kilometre. Adjacent 31862 is north of the newer sketch.',326,279,body)+
+    warn('Unplaced · '+grant.song_delta+' m between the two sketch centres after changing datums. No averaging or assumed grid correction.')+
+    grid([['Gold · earlier approval',ha(a.area)],['Teal · monitoring map',ha(b.area)],['31861 · registered','46.7804 ha'],['Blue · 31862 sketch',ha(c.area)]])+
+    p('The older drawing uses L7017. The later map cites L7018 and the adjacent text says L7017. The areas above measure drawings. They cannot establish a boundary change.')+
+    p('The two rights once shared a mining plan. '+jump('rights/F3169','31862/15535')+' expired in 2022. '+jump('rights/F3168','31861/15794')+' has a separate renewal.')+
+    p('Even the station symbols disagree with the printed UTM positions. '+file('song','Compare 13 symbols'))+
+    p(onep('52874','ONEP 2279')+' · '+link(receipt('2279').url+'#page=32','Approval p. 32')+' · '+zip('52874','Monitor 52874')+', ch. 1 pp. 2–5 and ch. 3 fig. 3-1. '+link(receipt('grid').url+'#page=40','Map datums'))+planlink()+evidence()
+  }
+  if(t.key==='31851')return h('Three basalt rights')+
+   p('The 2026 report names '+jump('rights/F3178','31878/16098')+' west of the project and '+jump('rights/F3163','31851/15150')+' southwest. It describes the latter as having the same operator as '+jump('rights/F3187','31895/16532')+'. Keep the numbers separate.')+
+   grid([['31851 · original','35.2120 ha'],['Renewal request','28.6028 ha'],['Register','28.6028 ha']])+
+   warn('The reduced area agrees with the register. The report text names L7017 and its map credits L7018. No new point for the older right.')+
+   p(onep('40740','ONEP 980')+' · '+zip('40740','Monitor 40740')+', ch. 1 pp. 1, 3. '+zip('52054','Monitor 52054')+', ch. 1 p. 5 §1.3.4.')+planlink()+evidence()
+  return h('Si Wichian · basalt for construction')+shape()+overview()+
+   p('The survey returns to within '+(+grant.closure*100).toFixed(1)+' cm after '+(+grant.length/1000).toFixed(3)+' km. '+jump('legs/1','Walk the 25 legs →'))+
+   grid([['Survey',ha(grant.area)],['Register','23.1632 ha'],['Estimated centre',grant.lat+'° N, '+grant.lon+'° E'],['Map centre offset',grant.topo_delta+' m'],['Aerial centre offset',grant.aerial_delta+' m']])+
+   warn('The dot marks an estimated concession centre. A grid cross locates the drawing. Neither the working face nor the water sample is pinned. Both check maps reuse the same linework.')+
+   h('When did it open?')+p('The grant starts on 25 September 2023. The opening letter is dated 7 February 2024. The monitoring report says mining began that month.')+
+   warn('The attached grant and chapter 1 say 24 September 2043. The DPIM entry gives 24 September 2028. Both dates remain visible pending the amendment history.')+
+   p(onep('52054','ONEP 11414')+' · '+zip('52054','January–June 2026 ZIP')+' · Attachments PDF 5–7, 9. Chapter 1 pp. 1–7 and chapter 2 p. 3. '+file('survey','Fit results'))+planlink()+evidence()
+ }
+ function pitwater(t){
+  const other=u.water.find(v=>t.date===v.date&&t.station!==v.station),well=!!t.TDS_mg_L
+  const x=v=>50+100*(+v-6.5)
+  let b=txt(14,19,'pH · same-day samples',mono)+txt(310,19,'2024–26',mono,'end')
+  for(const n of [7,8,9])b+='<path stroke="#2a4054" d="M'+x(n)+' 32v146"/>'+txt(x(n),194,n,mono,'middle')
+  for(const [i,r] of u.water.filter(r=>r.TSS_mg_L).entries()){
+   const w=u.water.find(a=>a.date===r.date&&a.TDS_mg_L),y=48+i*29
+   if(t.date===r.date)b+='<rect x="6" y="'+(y-12)+'" width="314" height="24" rx="6" fill="#21415a"/>'
+   b+=txt(13,y+4,r.date.slice(2,7).replace('-','/'))+'<path d="M'+x(w.pH)+' '+y+'H'+x(r.pH)+'" stroke="#69839c"/>'+dot(x(w.pH),y,teal,4)+dot(x(r.pH),y,gold,4)
+  }
+  b+=txt(13,218,'● Village well',teal)+txt(308,218,'● Quarry water',gold,'end')
+  const info=receipt(t.monitor,t.lab_member),chapter=receipt(t.monitor,t.chapter_member)
+  return h(t.station+' · '+t.date)+svg('Measured pH. Pit water is more alkaline than the village well in each of five rounds. Each row links one pair.',326,230,b)+
+   p(jump('water/'+other.key,'Same day · '+other.station+' ↗')+' · '+jump('nam/31895','Grant map'))+
+   grid([['Lab · local time',t.key+' · '+t.time],['pH',t.pH],[well?'Dissolved solids':'Suspended solids',(well?t.TDS_mg_L:t.TSS_mg_L)+' mg/L'],['Hardness',t.hardness_mg_L_as_CaCO3+' mg/L as CaCO₃'],['Turbidity',t.turbidity_NTU+' NTU'],['Printed · UTM 48 P',t.e_print+' E, '+t.n_print+' N']])+
+   warn(well?'A separate village well. Dissolved solids and suspended solids measure different things.':'All five pit certificates print the same easting, about 300 km from the mapped station. No corrected position assumed.')+
+   p('Modern monitoring only. The paired measurements cannot establish a hydraulic connection, mining impact or ancient mineral-forming fluid.')+
+   p('Electrometric pH · '+(well?'dried at 180 °C':'dried at 103–105 °C')+' · EDTA titration · nephelometry.')+
+   p(zip(t.monitor,'ONEP '+t.monitor+' ZIP')+' · '+esc(info.name)+' p. '+t.lab_pdf+' · '+esc(chapter.name)+' p. '+t.chapter_pdf+'.')+
+   p(zip('52054','2026 comparison')+', ch. 3 p. '+t.summary_pdf+', data row '+t.summary_row+' · '+file('pitwater','All 10 samples'))+evidence()
+ }
  const tabs={
+  nam:['Nam Yuen',nam,t=>t.label,namview],
+  legs:['Survey legs',deeds,t=>t.corner+' → '+t.to_corner+' · '+t.m+' m',legs],
+  water:['Pit & well',u.water,t=>t.date+' · '+t.station,pitwater,'WW0714'],
   plans:['Ranong plan',d.plans,t=>t.location,plans],
   provinces:['Provinces',lampangData.ledger,t=>t.name+' · '+t.thai,provinces,'THA-069'],
   rights:['Rights',d.rights,t=>t.permit+' · '+sub(t),rights,'F1936'],

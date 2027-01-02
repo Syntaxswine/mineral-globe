@@ -1091,6 +1091,7 @@ __pycache__/
 !/Vugg-Ranong*.json
 !/Vugg-Ranong.md
 !/source/occurrences/ranong.py
+!/source/occurrences/namyuen.py
 !/source/occurrences/ranong.js
 !/source/occurrences/check_ranong.cjs
 !/Vugg-Faces*.csv

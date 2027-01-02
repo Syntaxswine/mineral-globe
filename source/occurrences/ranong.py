@@ -523,6 +523,8 @@ def build(original=False):
         glyphs()
     science()
     a={k:read(k)for k in 'sources rights history grid plans growth inclusions'.split()}
+    import namyuen
+    a['ubon']=namyuen.build(original,a['rights'])
     y=a['rights'];x=a['history'];v=a['inclusions'];plans=a['plans']
     assert len(y)==len({t['permit']for t in y})==3578
     assert all(t['issued']<=t['expires']and t['status']==status[t['status_th']]for t in y)

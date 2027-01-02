@@ -1,5 +1,9 @@
 # Vugg mineral and fluid evidence
 
+## Thailand · Nam Yuen
+
+The [Si Wichian grant survey](Vugg-Ranong.md#nam-yuen) adds one estimated concession centre to the separate Thai map layer. Its 25-leg circuit closes within 6.5 cm. A second pair of rights in Song remains unplaced. [Ten monitoring samples](Vugg-Ranong-pitwater.csv) contribute 40 modern water measurements with certificate, chapter and summary locators. The conflicting pit coordinate remains withheld. No inclusion or recipe count changes.
+
 ## Thailand · Ranong concessions and the Chatree district
 
 [The follow-up](Vugg-Ranong.md) traces four Hat Som Paen applications to their grants, including a 104,348 m² reduction. Three points on the [consultation plan](https://syntaxswine.github.io/mineral-globe/#thplans) locate earlier proposals. The [national concession register](Vugg-Ranong-rights.csv) includes expired rights. The [2012 directory](Vugg-Ranong-history.csv) repeats numbers by product or operator. Fourteen mentions disagree with later province labels. Keep these layers separate from operating counts and excavations.

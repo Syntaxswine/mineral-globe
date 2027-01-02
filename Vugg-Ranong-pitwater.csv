@@ -1,0 +1,11 @@
+key,station,date,time,pH,TSS_mg_L,TDS_mg_L,hardness_mg_L_as_CaCO3,turbidity_NTU,e_print,n_print,zone,position,monitor,lab_member,lab_pdf,chapter_member,chapter_pdf,row_y_pt,coordinate_pdf,summary_monitor,summary_pdf,summary_row
+WW1496,Project pit,2024-02-21,09:50,8.2,18,,69,26,203077,1604046,48 P,Conflict · unplaced,36118,4,86,2,24,618,24,52054,34,1
+WW1497,Ban Na Samakkhi well,2024-02-21,10:45,7.4,,280,124,0.07,503403,1603122,48 P,Table only,36118,4,87,2,26,605,26,52054,39,2
+WW1840,Project pit,2024-08-19,09:30,8.6,7.4,,95,6.3,203077,1604046,48 P,Conflict · unplaced,41027,15,16,19,26,620,26,52054,34,2
+WW1841,Ban Na Samakkhi well,2024-08-19,10:20,7.4,,320,118,0.07,503403,1603122,48 P,Table only,41027,15,17,19,30,605,30,52054,39,3
+WW0332,Project pit,2025-02-19,09:15,8.6,73,,73,101,203077,1604046,48 P,Conflict · unplaced,44503,23,8,3,27,598,27,52054,34,3
+WW0333,Ban Na Samakkhi well,2025-02-19,10:20,7.4,,310,110,0.84,503403,1603122,48 P,Table only,44503,23,19,3,31,605,31,52054,39,4
+WW1650,Project pit,2025-08-05,11:00,8.3,<2.5,,79,43,203077,1604046,48 P,Conflict · unplaced,48653,5,224,3,28,237,27,52054,34,4
+WW1651,Ban Na Samakkhi well,2025-08-05,10:45,7.3,,268,124,0.23,503403,1603122,48 P,Table only,48653,5,225,3,31,605,31,52054,39,5
+WW0714,Project pit,2026-02-24,10:50,8.3,35,,134,29,203077,1604046,48 P,Conflict · unplaced,52054,6,234,4,33,593,33,52054,34,5
+WW0715,Ban Na Samakkhi well,2026-02-24,09:50,6.8,,318,135,1.1,503403,1603122,48 P,Table only,52054,6,235,4,37,605,37,52054,39,6
