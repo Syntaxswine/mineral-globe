@@ -1,0 +1,7 @@
+key,source,locator,quartz_in,population,n,temperature,low_C,high_C,peak_C,Tice_C,Tm_clath_C,Tm_CO2_C,Th_CO2_C,salt_min,salt_max,unit
+GA,tag52.pdf,"PDF 18 · Table 2, Granite A, PDF 18–19 for peak",Granite,Liquid-rich · A,89,Total Th,230,370,280,-1.7 to -7.1,,,,2.9,10.6,wt% NaCl equivalent
+GB,tag52.pdf,"PDF 18 · Table 2, Granite B, PDF 18–19 for peak",Granite,Vapor-rich · B,34,Total Th,310,390,350,-4.2 to -8.4,,,,6.7,12.2,wt% NaCl equivalent
+GC,tag52.pdf,"PDF 18 · Table 2, Granite C, PDF 18–19 for peak",Granite,Carbonic · C,61,Total Th,270,405,330,,7.1 to 9.1,−59.5 to −56.8,28.3 to 31.1,1.8,5.6,wt% NaCl equivalent
+MA,tag52.pdf,"PDF 18 · Table 2, Metasediments A, PDF 18–19 for peak",Metasediments,Liquid-rich · A,113,Total Th,140,330,230,-0.6 to -5.8,,,,1.1,8.9,wt% NaCl equivalent
+TE,tn52.html,Table 3 · Early,Thmei North,Early,,Reported temperature,300,415,,,,,,2.2,8.3,"% salt, basis unknown"
+TL,tn52.html,Table 3 · Late,Thmei North,Late,,Reported temperature,185,233,,,,,,3.39,6.45,"% salt, basis unknown"

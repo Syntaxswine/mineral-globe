@@ -1,5 +1,9 @@
 # Vugg mineral and fluid evidence
 
+## Tagu · Myanmar and Cambodia
+
+[Field evidence and replay](Vugg-Tagu.md) separates 536 historical index entries, 82 reported amounts on 44 entries, three approximate adit symbols, 53 agreement parcels and 13 growth observations. In Myanmar 428 entries pass a modern administrative check. The 91 mapped activity leads and 23 thermal features are subsets. A vein host in the 2019 Tagu study can be related to the published map at district scale only. Four quartz groups total 297 inclusions. All eight salinity endpoints reproduce the printed precision. The two additional Thmei North ranges are company summaries with an unresolved salt basis and conflicting stage labels. Neither country gains a validated precursor recipe, a confirmed new yearbook match or an inferred current mine status.
+
 ## Cambodia · from workings to fluids
 
 The [Cambodia review](Vugg-Mekong.md) separates 23 USGS facilities, 307 Open Development Cambodia concession records and 137 JICA occurrences. One approximate Okvau mine symbol, 164 area references and 116 deposit positions are available in separate map filters. The 78 deposit and area comparisons keep rounding tests distinct from site identity. A check against 58 ministry corners finds two conflicting quarry outlines and reverses the Bos Dambang containment result. At Halo, 17 quartz populations report 223 measurements in aggregate. Six local vein contacts include one disputed order. Three observations from Ratanakiri zircon distinguish water, gas and the surrounding halo. All remain separate from the core inventories and simulator recipes.

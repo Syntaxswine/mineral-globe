@@ -1,0 +1,9 @@
+key,population,phase,melt_C,printed,replay,delta,rounded_low,rounded_high,match
+GA-low,GA,Ice,-1.7,2.9,2.901,0.001,2.81917,2.98262,Direct
+GA-high,GA,Ice,-7.1,10.6,10.60923,0.00923,10.54732,10.67098,Direct
+GB-low,GB,Ice,-4.2,6.7,6.73758,0.03758,6.66558,6.8094,Direct
+GB-high,GB,Ice,-8.4,12.2,12.16338,-0.03662,12.10554,12.22108,Direct
+GC-low,GC,Clathrate,9.1,1.8,1.82976,0.02976,1.73036,1.9289,Direct
+GC-high,GC,Clathrate,7.1,5.6,5.58927,-0.01073,5.50043,5.67783,Direct
+MA-low,MA,Ice,-0.6,1.1,1.05221,-0.04779,0.96572,1.13848,Direct
+MA-high,MA,Ice,-5.8,8.9,8.94579,0.04579,8.87953,9.01188,Direct

@@ -1087,6 +1087,12 @@ __pycache__/
 !/source/occurrences/lampang.py
 !/source/occurrences/lampang.js
 !/source/occurrences/check_lampang.cjs
+!/Vugg-Tagu*.csv
+!/Vugg-Tagu.md
+!/Vugg-Tagu.json
+!/source/occurrences/tagu.py
+!/source/occurrences/tagu.js
+!/source/occurrences/check_tagu.cjs
 !/Vugg-Mekong*.csv
 !/Vugg-Mekong.md
 !/Vugg-Mekong.json

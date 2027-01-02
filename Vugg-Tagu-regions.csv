@@ -1,0 +1,19 @@
+key,name,entries,headings,amounts,other_reviews,hot,held
+M01,Kachin,60,12,0,2,2,1
+M02,Kayah,3,2,1,0,0,1
+M03,Kayin,22,7,1,1,7,7
+M04,Chin,2,2,0,0,0,0
+M05,Sagaing,56,9,0,2,1,1
+M06,Tanintharyi,114,18,39,11,4,7
+M07,Bago (East),11,3,0,1,6,4
+M08,Bago (West),0,0,0,0,0,0
+M09,Magway,5,3,0,0,1,2
+M10,Mandalay,32,11,0,4,0,17
+M11,Mon,9,2,0,1,0,2
+M12,Rakhine,0,0,0,0,0,0
+M13,Yangon,0,0,0,0,0,0
+M14,Shan (South),71,16,2,13,1,4
+M15,Shan (North),37,11,0,13,1,7
+M16,Shan (East),1,1,0,0,0,0
+M17,Ayeyarwady,5,3,0,0,0,0
+M18,Nay Pyi Taw,0,0,0,0,0,24

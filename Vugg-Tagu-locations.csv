@@ -1,0 +1,8 @@
+key,title,source,locator,pixel_x,pixel_y,lat,lon,distance_m,country,region,site,detail
+1,Tagu · adit 1,tag52.pdf,5 · Fig. 2B,1230,1864,12.2351419,98.9988131,70,Myanmar,Tanintharyi,TGA-1,"Metasediments with silicification. Quartz veins cross the host, with later fault displacement."
+2,Tagu · adit 2,tag52.pdf,5 · Fig. 2B,531,1888,12.2350220,98.9952828,334,Myanmar,Tanintharyi,TGA-2,Granite. Greisen alteration nearby. Reported elevation 360 m.
+3,Tagu · adit 3,tag52.pdf,5 · Fig. 2B,489,1844,12.2352418,98.9950707,360,Myanmar,Tanintharyi,TGA-3,Granite. Greisen alteration nearby. Reported elevation 395 m.
+T3,Tagu · deposit reference,tag52.pdf,21 · Table 3,,,12.2347222,98.9983333,0,Myanmar,Tanintharyi,,"12°14′05″ N, 98°59′54″ E. Reference for offsets, no attribution to a specific tunnel."
+UN,Tagu · index 257,mm52.pdf,192 · band 5,,,12.2666670,99.0666670,8232,Myanmar,Tanintharyi,,"Minute coordinates shared with the arsenic entry on PDF 166. Same printed reference, uncertain relationship to the newer adits."
+MAS,TAGU MINES,Vugg-Disc-mas.csv,DM-5460700016,,,12.6667000,99.3333000,60082,Thailand,Phetchaburi,,Registry assigns Burma. The point falls in Thailand. Retain the source coordinate for review only.
+MRDS,Tagu Mines,Vugg-Disc-links.csv,10158798,,,12.6670200,99.3331300,60099,Thailand,Phetchaburi,,Registry assigns Burma. The point falls in Thailand. Retain the source coordinate for review only.

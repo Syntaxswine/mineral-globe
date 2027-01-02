@@ -1,0 +1,537 @@
+key,pdf,printed,band,top,reference,locality,division,heading,north,east,read_n,read_e,modern,hold,site,lat,lon,activity,evidence,review,keywords,row_sha256
+164-2,164,148,2,149.8,1,Paung Sein,Mon,Antimony,"16°01 '38""",97°48',,,Mon,,TGB-164-2,16.027222,97.800000,,,,,4bf57b0b3006347a24faee3f40ddd59ef7cf415059e8b4af0b91548387df0a75
+164-3,164,148,3,179.2,2,Tagundaing,Mon,Antimony,"16°10'30""","97°47'30""",,,Mon,,TGB-164-3,16.175000,97.791667,,,,,ffa9190c7dac7f06a57300a4c201176141332492ea768b688a2d2b72633370b9
+164-4,164,148,4,209.8,3,Telechaung,Kayin,Antimony,16°26',"97°40'30 """,,,Mon,Check division,,,,,,,,5aaed3b7d8d7911bd633bd3bc6975f77efd9aebd113258907e717da34fef8d23
+164-5,164,148,5,237.0,4,Pa-An Mines,Kayin,Antimony,"17°05'20""","97°58'50""",,,Kayin,,TGB-164-5,17.088889,97.980556,,,,,f15b9071f0d82fdd3262a0f2e20bb9e5c3fc8c031eb33f1144d7c494a93783c8
+164-6,164,148,6,310.0,5,Thabyu Mine,Mon,Antimony,15°31',"98°25'30""",,,Kayin,Check division,,,,Activity review,quantity,Production in 1916. Preserve 1.000 tons as printed until the separator is confirmed.,produced,a0cad7ea7f350076aa4ee02f6ef67e9abfed19633bec6a1a2b10631fb9da5a59
+164-7,164,148,7,381.8,6a,Lebyin Area,Shan,Antimony,20°41',96°26',,,Mandalay,Check division,,,,Activity review,rate,The prewar figure of 40 tons per month appears by the Karen deposit. Keep it apart from the reserve.,,944dfc52cd4bae469caa8409173119f11b5481f90a1f0e7a1c91f363004a0335
+164-8,164,148,8,444.0,6b,Lebyin Area,Shan,Antimony,20°40',96°26',,,Mandalay,Check division,,,,,,,,e35039aaf73e17ecbb1f0a70b2c659423467d1b459faca3447c8cb8f0b35df99
+165-3,165,149,3,239.8,7,NaHpwe,Shan,Antimony,22°17',97°47',,,Shan (North),,TGB-165-3,22.283333,97.783333,,,,,c01ecdcbe866895d81035933f15e9ffddce2b0559895d4de268a94a8f897c7f8
+165-4a,165,149,4,260.8,8,,Shan,Antimony,22°28',96°34',,,Shan (North),Unnamed continuation,,,,,,,,f270b0446d970d523742e017e0f0d359325dff13fb562ba37411a658c204af38
+165-4b,165,149,4,260.8,9,Mong Yai,Shan,Antimony,22°00’,98°05',,,Shan (South),,TGB-165-4b,22.000000,98.083333,,,,,f270b0446d970d523742e017e0f0d359325dff13fb562ba37411a658c204af38
+165-5,165,149,5,298.8,(184),Bawd win,Shan,Antimony,23°07',97°13',,,Shan (North),,TGB-165-5,23.116667,97.216667,,,,,4c4a43dc365a7bdb799f5fbe65374b331549d01092d0386d5908da4acacb93d1
+165-6,165,149,6,319.2,10,Mong Ing,Shan,Antimony,21°07',99° 19,,,Shan (East),,TGB-165-6,21.116667,99.316667,,,,,923f5e30de89ff247666bf0ecd7843108618b7130956854efd15412d3188c534
+165-7,165,149,7,339.0,11,Loihke (or Leihke),Shan,Antimony,21°38',98°30',,,Shan (South),,TGB-165-7,21.633333,98.500000,,,,,e9cdba40c5fdddef68ced1fe5998d036b12ee0639491ed5d68e020b3de116336
+165-8,165,149,8,369.8,12,Mong Sand Mine,Shan,Antimony,21°41',98°25',,,Shan (South),,TGB-165-8,21.683333,98.416667,,,,,a5a6fd9ae5a7dfd3928483ec99831ea23844b0a0e2d4ccadd1e6abbb311dd959
+165-9,165,149,9,398.2,13,Me,Shan,Antimony,21°30',98°23',,,Shan (South),,TGB-165-9,21.500000,98.383333,,,,,d71dbcf7270f59dd3573a365647224593514f53779ee8fe1d4ae7c7781b64324
+165-10,165,149,10,420.0,14,Naking,Shan,Antimony,21°40',98°17',,,Shan (South),,TGB-165-10,21.666667,98.283333,Activity review,uncertain,The 1908 figure of 1.000 tons has no clear category or decimal convention.,,90bf978f218c56c4fad18a78fb48820b072145162c3f3c6ccd58b9dd33b96b02
+165-11,165,149,11,451.8,15,Nan Hok,Shan,Antimony,21°47',98°17',,,Shan (South),,TGB-165-11,21.783333,98.283333,,,,,30299deca151eb70e31d0d12408358edf3f2e5743119cc60ca4abbf90a024e81
+165-12,165,149,12,471.0,16,Hkomhpok,Shan,Antimony,21°45',97°50',,,Shan (South),,TGB-165-12,21.750000,97.833333,,,,,c7b34427f390e761ea29c6c76afda38c47efefcbad0afc3b2efae7e4ba1ff858
+165-13,165,149,13,491.2,17,Loi Hsang (or Lothsang),Shan,Antimony,21°52',97°37',,,Shan (South),,TGB-165-13,21.866667,97.616667,,,,,6166103b0ab37aec970ff0a827c13d6edf49506d1b01bd561189b546d41349ee
+166-1,166,150,1,93.2,18,Hpaung Hsaing,Shan,Antimony,21°07',97°19',,,Shan (South),,TGB-166-1,21.116667,97.316667,,,,,8fb372dfad57164be75aff91839c1c20d48139315d3c252111f96fabeafac4ce
+166-2,166,150,2,123.8,19,Mong Pan,Shan,Antimony,20°20',98°22',,,Shan (South),,TGB-166-2,20.333333,98.366667,,,,,73a39849fd02edb1ecdadc817f0ba30754f9eee22e3d2858ecf197763fb94b8f
+166-3,166,150,3,144.8,20,Pan Koi,Shan,Antimony,20°46',"97°25’30""",,,Shan (South),,TGB-166-3,20.766667,97.425000,,,,,7e9ee2c154b6d6ff49da35f58429c5edea431c00f564fa7321f70bb407d3fca2
+166-4,166,150,4,165.8,21,Tung Keng,Shan,Antimony,20°48',97°23',,,Shan (South),,TGB-166-4,20.800000,97.383333,,,,,79bd83b43dbdb43367f010b959b1dc990c9406f88c2d3c58623cac5739d83bb8
+166-5,166,150,5,198.8,22,Mong Pawn,Shan,Antimony,20°52',97°30',,,Shan (South),,TGB-166-5,20.866667,97.500000,Activity review,extraction,Earlier antimony mining reported. No quantity.,mined,18d5d1cf5699a26d86ac4deeb232baeb477a31b508932ca7799494df3b791a1b
+166-6,166,150,6,218.8,23,Kadaik Mine,Mon,Antimony,"16°43'45""",97°25',,,Mon,,TGB-166-6,16.729167,97.416667,,,,,04f994d85a8b6cf6af485072f49307c7aa712b924e24d748fdc06c95723c631c
+166-7,166,150,7,249.2,24,Ping Chit,Shan,Antimony,19°54',97°13',,,Kayah,Check division,,,,,,,,1316c1860b88d27afa483e96697ee25e880ce0ff7f30e58276f714a09a5bd7e8
+166-8,166,150,8,270.8,(328),Menetaung,Shan,Antimony,20°50',96°34',,,Mandalay,Check division,,,,,,,,6d45c37b00a3e9a32a386edeaf4faf67247acca78b9dd45cc9d9b88cc644ccbb
+166-9,166,150,9,291.0,(279),Hpaungdaw,Thanin- tharyi,Antimony,14°02',98°33',,,Tanintharyi,,TGB-166-9,14.033333,98.550000,,,,,39dd679394b0c7c49ec572e392e2982aaa4c94f773a459da15981fa1fc611650
+166-10,166,150,10,322.2,(304),Zinba,Thanin- tharyi,Antimony,13°38',98°10',,,Tanintharyi,,TGB-166-10,13.633333,98.166667,,,,,342bd28b9448833ff977963d0e5d7b7f50d902e9a6493193431de4b6822237f0
+166-11,166,150,11,354.2,(332),Pan Heik,Kayin,Antimony,18°10',97°30',,,Kayin,,TGB-166-11,18.166667,97.500000,,,,,e908626978d713bf06d780555836216981c258c13d629951267a997e6aac6253
+166-12,166,150,12,373.2,(333),We Kaw Kye,Mon,Antimony,17°22',97°30',,,Kayin,Check division,,,,,,,,76f2f40245ffc2f99bdfa689979e8ef0cffe6ae43ab9d009c87b58a299e54f08
+166-13,166,150,13,394.0,(64),Myin Dwin,Shan,Antimony,20°57',96°36',,,Shan (South),,TGB-166-13,20.950000,96.600000,,,,,5d0df89c30edaf30f278080d98a690595c93093c2a5716585113c5246ba1fd14
+166-15,166,150,15,435.0,(247),Maliwun,Thanin- tharyi,Arsenic,10°14',98c39,,98°39',Tanintharyi,,TGB-166-15,10.233333,98.650000,,,,,ce85e4cb49b4cd0b145d3b37d29f0885bd3dd49a79622a562038067c076203da
+166-16,166,150,16,467.5,(257),Tagu,Thanin- tharyi,Arsenic,12°16,99°04,,,Tanintharyi,,TGB-166-16,12.266667,99.066667,,,,,21fa0181f105fe3160080decb57de794f6a5aba0b6ddac7954464c5dddd2492d
+166-17,166,150,17,499.0,(87),Champang,Thanin- tharyi,Arsenic,"10°12'30""","98°31°30""",,,Tanintharyi,,TGB-166-17,10.208333,98.525000,,,,,31aeff0b27b02560f2317f91e58220f4eef0ea51636cb6fad613bfb2503bd585
+167-2,167,151,2,97.5,25,Ayin Taung,Kayin,Barite,16°00',98°24',,,Kayin,,TGB-167-2,16.000000,98.400000,,,,,db5b37d868b14b77eca33f443d187079d85b402ea3e7ba1027c351b9c7a9276c
+167-3,167,151,3,119.5,(5),Thabyu Mine,Kayin,Barite,15°34',"98°25'30""",,,Kayin,,TGB-167-3,15.566667,98.425000,,,,,85e3981d264d66666dbaed3429d8036c5913a9e18cdcb54801e32e68a244b0e1
+167-4,167,151,4,138.2,26,Anisakan,Mandalay,Barite,21°59',96°24',,,Mandalay,,TGB-167-4,21.983333,96.400000,Activity review,quantity,The account reports 160 t of barite extracted before the war. The year is unspecified.,extracted,d2abe2d6392df8d4e06333095157f3d83b7999e694ee6b8eedbd93dda5d65878
+167-5,167,151,5,169.8,184,Bawdwin,Shan,Barite,23°07',97°13',,,Shan (North),,TGB-167-5,23.116667,97.216667,,,,,4a0927a908f3e25a8ec29c67e20acc2419358461306e1997bea1df5e9cb8d6b9
+167-6,167,151,6,201.0,(150),Kunghka,Shan,Barite,23°13',97°17',,,Shan (North),,TGB-167-6,23.216667,97.283333,,,,,3a963efbb4212989d2fbaa2a579ae5f515d2e7085b39e9a6b60e049171a6daae
+167-7,167,151,7,219.2,27,Kyauktaw,Shan,Barite,22°16',"96°48""",,,Shan (North),Degree or minute mark ambiguous,,,,,,,,b85cdf747aa3f5bfa015d22b9a0232f61b20b1a693ae277a980064b7dd188ce8
+167-8,167,151,8,239.8,28,Bawzaing,Shan,Barite,21°03',96°56',,,Shan (South),,TGB-167-8,21.050000,96.933333,,,,,f2d8da3d859fd8a978ba6e8af9b5329585c3af0bb7caac4f687db78082968262
+167-9,167,151,9,260.8,,Kon Lean,Shan,Barite,20°48',96°39',,,Shan (South),,TGB-167-9,20.800000,96.650000,,,,,9b3cd78d0877a0c3fc741920d327b9743550f0d26a32d152b4394db917b77be9
+167-10,167,151,10,279.2,,Kyauk-Htap,Shan,Barite,20°48',96°39',,,Shan (South),,TGB-167-10,20.800000,96.650000,,,,,dca138c3e440c98003217c09c01866c472a62035ca1e657ee44febface86380b
+167-11,167,151,11,299.2,,Myenigon,Shan,Barite,20°5r,96°49',20°51',,Shan (South),,TGB-167-11,20.850000,96.816667,,,,,fd4f76d7615b9f6862a4a8d0f2d7af2684123ec76b4e06f664f8d887b0edb2df
+167-12,167,151,12,320.2,(195 and 201),Ye-U - Yengan Area,Shan,Barite,21°08',96°27',,,Shan (South),,TGB-167-12,21.133333,96.450000,,,,,33c026ad67be19e566ddac06d02e96f3c49680108054b74f00791a3d4f51ddb2
+167-13,167,151,13,360.2,(67),Pewla/Zawgyi,Shan,Barite,20°50',96°40',,,Shan (South),,TGB-167-13,20.833333,96.666667,,,,,5a5146694766dd74f590293c21c8ddc075bf914235d6a031d3e09c3a284d22ea
+167-15,167,151,15,400.2,29,Mogok,Shan/ Mandalay,Beryllium,22°54',96°30',,,Mandalay,,TGB-167-15,22.900000,96.500000,,,,,4d197cc59555cd27ab049e2f7f4093ea52a94f34df211601b31b938fe7c8a9f8
+167-16,167,151,16,431.8,30,Sankangyi mine,Shan/ Mandalay,Beryllium,22°54',"96°21'50""",,,Mandalay,,TGB-167-16,22.900000,96.363889,,,,,8176d105bcd5686cc72aa3152815d77a2bb6d8cd7491a42ebf9c5c683d29db7a
+167-17,167,151,17,462.8,(298),Sinbo - Sinma mine,Thanin- tharyi,Beryllium,14°22',98°22',,,Tanintharyi,,TGB-167-17,14.366667,98.366667,Activity review,association,Beryl in the granite of a tin and tungsten mine. No beryl recovery established.,,d01d2e017024ff8327925a347c2929162a2b7486b57ab96a2efe52af78c4a644
+167-18,167,151,18,493.2,(313),Byingyi mine,Mandalay,Beryllium,19°38',96°28',,,Nay Pyi Taw,Check division,,,,Activity review,association,Beryl in a wolfram mine. No beryllium production established.,,52044b2b586ee9fbed4dfc02aa867b448b7015e41c10985b5c0ce9474933012a
+168-2,168,152,2,103.8,(252),Palauk,Thanin- tharyi,Bismuth,13°16',98°37',,,Tanintharyi,,TGB-168-2,13.266667,98.616667,,,,,849835dfe3c70458b7e03eaa0eefaf07311e93f8b74adf2eb6f0b885d6b3f70b
+168-3,168,152,3,133.2,(253),Palaw,Thanin- tharyi,Bismuth,12°55',98°40',,,Tanintharyi,,TGB-168-3,12.916667,98.666667,,,,,900d877527b455f91e41ec631c45c4830c2bee1fe414b78aab188a456e6f960b
+168-4,168,152,4,162.2,(262),Yandana- bon mine,Thanin- tharyi,Bismuth,"11°17'05""",99°17',,,Tanintharyi,,TGB-168-4,11.284722,99.283333,,,,,4ca8bfa17d9b4cdaa1937b2e37b623b27fe403ce75e6353c00b134c911eb1de4
+168-5,168,152,5,191.2,(281),Byauk- Chaung,Thanin- tharyi,Bismuth,14°17',98°15',,,Tanintharyi,,TGB-168-5,14.283333,98.250000,,,,,7f0481133cb2b54568fc50f0f3893de7ad04fc98adab3fada4eb25b750be866b
+168-6,168,152,6,219.2,(284),Kan Bank mines,Thanin- tharyi,Bismuth,14°35',98°03',,,Tanintharyi,,TGB-168-6,14.583333,98.050000,,,,,d436d787191bc80828bd38a6872c368f26cd845284838188ed194235d7635e45
+168-7,168,152,7,248.8,(304),"Pagaye, Paungdaw & Zinba mines",Thanin- tharyi,Bismuth,14°06',98°19',,,Tanintharyi,,TGB-168-7,14.100000,98.316667,,,,,dce10851e2e29048d24756a03f57c2f8861d698c5a813a97d22e923dc003e0e0
+168-8,168,152,8,287.8,(29),Mogok area,Shan/ Mandalay,Bismuth,22°54',96°30',,,Mandalay,,TGB-168-8,22.900000,96.500000,Activity review,association,Native bismuth in ruby mine debris. No bismuth recovery established.,,bf2112916b1abcbff60cf594aaa249af6430d38e00508c75c111ac09ec25b420
+168-10,168,152,10,333.2,(184),Bawdwin,Shan,Cadmium,23°07',97°13',,,Shan (North),,TGB-168-10,23.116667,97.216667,,,,,d66ae92341c57ca74410abfa1f3169c29a163e6d92ec89c5b19ffd6b650edb56
+168-12,168,152,12,371.2,31,Shwegu,Kachin,Chromium,24°07',96°47',,,Kachin,,TGB-168-12,24.116667,96.783333,,,,,56ea04712578103fa4cfc282a4640014f5bc0cca23f6d75816b35cc7df5b9768
+168-13,168,152,13,388.0,32,Legonywa,Ayeyar- wady,Chromium,17°38',94°59',,,Ayeyarwady,,TGB-168-13,17.633333,94.983333,,,,,045ae5d481534f9f9aaad8ca7818a2f370c69c7ddcf13eee7ffc8e2b3ab07d60
+168-14,168,152,14,419.0,33,Shwelaungyin,Ayeyar- wady,Chromium,17°33',"94°57'30""",,,Ayeyarwady,,TGB-168-14,17.550000,94.958333,,,,,634335765322067aa8313b6311cdf3944d55fe4a2ce6251c942058836b8f5321
+168-15,168,152,15,448.5,34,Zinbinkwin,Ayeyar- wady,Chromium,"17°36'30""",95°00',,,Ayeyarwady,,TGB-168-15,17.608333,95.000000,,,,,0ab74a76578433daafe7c9814fbf8193c8ee46b1675b13d36e7fb38f19f89de1
+168-16,168,152,16,476.8,35,Tagaung- Taung,Shan,Chromium,"23°34'25""","96°10'56""",,,Mandalay,Check division,,,,Activity review,extraction,Chromite concentrates from alluvium. Associated nickel and manganese are separate leads.,worked,e6737ba6ff6f2e1aebeaec28349d1bc2c4f98352f1051f6ede6309497daae312
+169-1,169,153,1,76.8,36,Mon Chaung,Chin/ Mag way,Chromium,20°46',94°07',,,Magway,,TGB-169-1,20.766667,94.116667,,,,,43f36fdfaa3bea7200b27d98662b73556c952b04ec21fc689af574bf92efa70f
+169-2,169,153,2,107.0,37,Mohok/Mabok,Kachin,Chromium,25°44',96°22',,,Kachin,,TGB-169-2,25.733333,96.366667,,,,,054b1f20ee24d964f082ab2469e7f28f5b8185febe3e18450cdde2a097b2ef08
+169-3,169,153,3,127.0,38,Pangmanaw,Kachin,Chromium,25°47',"96°22’48""",,,Kachin,,TGB-169-3,25.783333,96.380000,,,,,520bab7f7ede7031242873369e228c1ef7119044f161ccfd4f5c80eadfaa9846
+169-4,169,153,4,145.0,39,Sanhka,Kachin,Chromium,25°41',96°21',,,Kachin,,TGB-169-4,25.683333,96.350000,,,,,5bb6830ca95fa5c82af7038c9d159c9b024c6439744b6b858c04cc79b77b9157
+169-5,169,153,5,164.0,40,Tawmaw (Jade Mines),Kachin,Chromium,25°41',96°15',,,Kachin,,TGB-169-5,25.683333,96.250000,,,,,7d004e990e82a0eab99b8fce5f9893ad7a12ee6d72e347d6556c162f5fd1069e
+169-6,169,153,6,193.5,41,Wayutman/ Pangmaw,Kachin,Chromium,"25°45'42""","96°21'38""",,,Kachin,,TGB-169-6,25.761667,96.360556,,,,,e1e6d03cf6d244a0e6f925db6837704bf35947a0ea2c33f27ba1ad31c5f1fc08
+169-7,169,153,7,222.2,42,Kadaing,Mag way,Chromium,"19°22'33""","94°36'20""",,,Magway,,TGB-169-7,19.375833,94.605556,,,,,89636f39bae040404e0a0174434b3feab27ec6f93ea7e57bce85c62a1969953c
+169-8,169,153,8,240.5,43,Mwetaung,Chin,Chromium,23°25',94°00',,,Chin,,TGB-169-8,23.416667,94.000000,,,,,3a595d4239163bfa11d8b31d65e6ff4dfa50ee90fd954186037bfff78d8249be
+169-10,169,153,10,287.8,(184),Bawdwin,Kachin,Cobalt,27°07',97°21',,,Kachin,,TGB-169-10,27.116667,97.350000,,,,,4ed13983c02e0d7ad01e9c55977f007e08bd7fe80213dc81d7f5f81c4615d32e
+169-11,169,153,11,306.5,(209),Heimza,Thanin- tharyi,Cobalt,14°29',98°12',,,Tanintharyi,,TGB-169-11,14.483333,98.200000,,,,,46752af4269d30c0f098d0ff5df332bf57ea6dcaf3b8adc6feb2c118ef92b31f
+169-13,169,153,13,353.5,(214),Mong Kung,Shan,Columbite,21°37',"97°31'30""",,,Shan (South),,TGB-169-13,21.616667,97.525000,,,,,8c6c66fc43e46eac626ba1aa2740c61443fae31f5c1c10ea561a1c4587bd3f0c
+169-14,169,153,14,383.0,(329),Tavoy District,,Columbite,,,,,,Missing or uncertain coordinate,,,,,,,,0092085b6ca5e41d40280efdc7e0f40108c007f0d615755dc48b19d10c84910a
+169-16,169,153,16,432.2,44,Indaw,Sagaing,Copper,24°18',96°08',,,Sagaing,,TGB-169-16,24.300000,96.133333,,,,,b515e42ebe83d9261f4f10dde41d18789ece4039ed84bd8cf4e02c3b5533cccb
+169-17,169,153,17,449.8,45,Kaba,Sagaing,Copper,"24°06'30""",95°37',,,Sagaing,,TGB-169-17,24.108333,95.616667,,,,,9c37dc0e97518907e5f891fd7d278d34715547ab0aef35f52600f28e2714c61f
+169-18,169,153,18,488.2,46,Mile Post 5,Mandalay/ Shan,Copper,22°57',96°27',,,Mandalay,,TGB-169-18,22.950000,96.450000,,,,,9ef0fc5799d1953dbc8a566f4911366277ced30f21cd0682d85b5c4f1eb53428
+170-1,170,154,1,85.2,47,Kanse,Shan,Copper,21°12',96°21',,,Mandalay,Check division,,,,,,,,6138f033b30da73906b033c3f9572bf6cfec10077a6510bc84374c3eb10a3c58
+170-2,170,154,2,107.8,48,Sabedaung Pyaukseikpin (Chaungzon),Shan,Copper,21°35',96°21',,,Mandalay,Check division,,,,,,,,51e5ec6f9c4c6b516392a22123c18038b64159c81b144acb94078c6082067860
+170-3,170,154,3,148.8,49,Monywa,Sagaing,Copper,22°15',95°05',,,Sagaing,,TGB-170-3,22.250000,95.083333,,,,,56039f78c54cd3401b3c6268ba70d25ff8bf0b1cf00eab12476c5b3666a0ecb2
+170-4,170,154,4,179.8,50,Dothtar Aung,Mandalay,Copper,21°58',96°40',,,Mandalay,,TGB-170-4,21.966667,96.666667,,,,,60b39a08c0fa5f444a99e0d23efdb0833b2961878559f7f897e529c2cd7e344c
+170-5,170,154,5,231.2,,Yathataungyo,Mandalay,Copper,"21°59'20""","96""37'30""",,,Mandalay,,TGB-170-5,21.988889,96.625000,,,,,c71f26fa5e0fd54ce70873087d16ba5aacd594cae6aa1ce2e839289370f2ce22
+170-6,170,154,6,262.5,51,Sedaw,Mandalay,Copper,21°58',96°15',,,Mandalay,,TGB-170-6,21.966667,96.250000,,,,,1eb5529a3f900afcea8ba934e60df27109b3ad095b27ee9ce9e41be268fa34dc
+170-7,170,154,7,292.8,(36),Longyi,Chin,Copper,20°46',94°05',,,Magway,Check division,,,,,,,,1bb3a20155947d72e5736cefb2f0d98c8d52bf864f615b490119c5774c4dcadf
+170-8,170,154,8,313.5,52,Kankesan- Sinbo,Kachin,Copper,24°40',97°03',,,Kachin,,TGB-170-8,24.666667,97.050000,,,,,a2924f67b81fdc4d8d78f3e5e6505c410c1de2f6c1418cb5fabe32e5cee62d5b
+170-9,170,154,9,343.5,53,Pungkyiyang,Kachin,Copper,"25°52'20""","97°41'30""",,,Kachin,,TGB-170-9,25.872222,97.691667,,,,,054ff6650c9b883f773d5ae81bee3c42e736a2efa98ff84d14a8c9785246b27e
+170-10,170,154,10,375.2,54,Sumka Uma,Kachin,Copper,25°57',"97°49'10""",,,Kachin,,TGB-170-10,25.950000,97.819444,,,,,f62984a9412dd57c435ad54fb4f42b0dd47b7aaf250633fadd3390b179cb4dba
+170-11,170,154,11,395.0,55,Tinputyang,Kachin,Copper,25°58',"97°54'10""",,,Kachin,,TGB-170-11,25.966667,97.902778,,,,,a2ee0567445b0686c9d742e8100bae3110e135c1ebc6b453e3f2b2efbc803f65
+170-12,170,154,12,426.0,56,Tumpang,Kachin,Copper,25°53',"97°46'30""",,,Kachin,,TGB-170-12,25.883333,97.775000,,,,,8fae00b3b733bd13775dc419a3ab3b7ea711fa5a8516975a2f74c99826b6e91f
+170-13,170,154,13,445.0,(184),Bawdwin,Shan,Copper,23°07',97°21',,,Shan (North),,TGB-170-13,23.116667,97.350000,Activity review,quantity,Copper matte through 1940. The copper metal figure reads 68.510 tons. Check separator before normalization.,Production produced,40f6e618ff667bbe8eb21da617264f34447fd1d0d8d23fd4ee911f91dd89d06f
+170-14,170,154,14,477.0,57,Kyiya,Mandalay,Copper,22°27',"96°19'30""",,,Shan (North),Check division,,,,,,,,ebbb790c251d065a1d11f6d843b14ccc7079b99de4baf229ad30727daa34c992
+170-15,170,154,15,497.8,,Nyaung Chaung,Mandalay,Copper,"22°20'20""",96°21',,,Mandalay,,TGB-170-15,22.338889,96.350000,,,,,340a7b551c5715f6273a6d3b60b07c951c8ca74396d2422dcff38efbf3e0ad56
+171-1,171,155,1,76.5,58,Letpandaw,Shan,Copper,22°25',96°23',,,Shan (North),,TGB-171-1,22.416667,96.383333,,,,,ad9137bb8a23416ae562cb28da61f08ff6802fdfc9d28da47184a21c573b6ef9
+171-2,171,155,2,107.5,59,Yega,Sagaing/ Mandalay,Copper,21°59',95°59',,,Sagaing,,TGB-171-2,21.983333,95.983333,,,,,17e917a515d05a0d1b5b54d4c0bce2868c0bbf05607d32ea3ce02a05a111c694
+171-3,171,155,3,148.8,60,Yunzalin,Kayin,Copper,17°23',97°40',,,Kayin,,TGB-171-3,17.383333,97.666667,,,,,3176f059bfc463516ecb63b2fe2711e862bda26f0c8d0455dcaf7dd47a3a4074
+171-4,171,155,4,167.8,(194),Ale Gyaung,Shan,Copper,21°00',96°33',,,Shan (South),,TGB-171-4,21.000000,96.550000,,,,,d04202946339a44a5d0f2d0bba3711a577940f51bfb74e4dccc52b76932334fc
+171-5,171,155,5,186.2,(189),Bawsaing,Shan,Copper,20°55',96°50',,,Shan (South),,TGB-171-5,20.916667,96.833333,,,,,ebf96a8852ccaf6f508373d05bef269b21c012bc72a4e63979891902d18bcc16
+171-6,171,155,6,204.8,61,Hkwe-Aik,Shan,Copper,20°44',96°50',,,Shan (South),,TGB-171-6,20.733333,96.833333,,,,,2dfec2fc4c3d4097517cfffa92d20933df32da292c38339687a031c729cb9905
+171-7,171,155,7,246.2,,Peinnebin,Shan,Copper,20°43',96°51',,,Shan (South),,TGB-171-7,20.716667,96.850000,,,,,83916b5b428a16ac22edaa1ff3e9817ac85dacd5e77fafb4c087f9efd1563a74
+171-8,171,155,8,264.5,62,Mwe Daw Hill Mass,Shan,Copper,20°39',96°29',,,Shan (South),,TGB-171-8,20.650000,96.483333,,,,,c4b8418cd9d668243c54e5f806e6fb43c51ddafe60f10f8f7c16e185dfbda2c8
+171-9,171,155,9,293.8,,Shweminbon,Shan,Copper,20°38',96°38',,,Shan (South),,TGB-171-9,20.633333,96.633333,Activity review,association,Copper minerals in old gold workings. The extraction evidence is for gold.,workings,d5931a5f1f53fdadf0cb227d318ff18926b320e7562d306de4edd3df72d35938
+171-10,171,155,10,346.5,,Magwe,Shan,Copper,20°38',96°59',,,Shan (South),,TGB-171-10,20.633333,96.983333,,,,,58a0128b1fdb982cf214e28e210ee5d9f280a6849fe85af536d9d35016f27c48
+171-11,171,155,11,365.0,63,Myedewin,Shan,Copper,20°51',96°59',,,Shan (South),,TGB-171-11,20.850000,96.983333,,,,,5225ec6803c4f34cfe2524d609c91fa1b1104ca151c23348b496bed45e668e77
+171-12,171,155,12,406.0,64,Myin Dwin/ Ya-Taung Hill,Shan,Copper,20°57',96°36',,,Shan (South),,TGB-171-12,20.950000,96.600000,,,,,d64c750f7f80c596d58d3f4ad7a293c3a080b6bb81a842c05570bad1126e3f81
+171-13,171,155,13,435.5,,Ya Taung Hill (Myindwin),Shan,Copper,20°57',96°38',,,Shan (South),,TGB-171-13,20.950000,96.633333,,,,,674b066cf1ece66f2c47b713edde746a9c3520280e21f6d8ea518f2674e25a94
+171-14,171,155,14,466.5,65,Pansit,Shan,Copper,21°01',97°38',,,Shan (South),,TGB-171-14,21.016667,97.633333,,,,,0b565100a5d2b5295c68560c961e7be7e8a8b806a35c01c788a4239ec8439d60
+171-15,171,155,15,496.2,66,Peak 7300,Shan,Copper,21°07',96°37',,,Shan (South),,TGB-171-15,21.116667,96.616667,,,,,ea252d1920af78a615ec421a79be4a22f81a1ca6ddb59c3cbf58b3270d890e2d
+172-1,172,156,1,87.2,67,Pwela,Shan,Copper,20°50',96°40',,,Shan (South),,TGB-172-1,20.833333,96.666667,,,,,2c4e521b6bf048065e8d281072d46ae405257791938c98a76b759d4ce9cd6e6c
+172-2,172,156,2,117.8,,Zawgyi,Shan,Copper,20°50',96°40',,,Shan (South),,TGB-172-2,20.833333,96.666667,,,,,13e35ab97c0ef4f4af9d3dc7ef4dabf50f0c0e4a15d351cb7a3163081b26b31b
+172-3,172,156,3,140.2,68,Thachutaung,Shan,Copper,20°40',96°45',,,Shan (South),,TGB-172-3,20.666667,96.750000,,,,,1b033fd057acfc553de64e870077787019934a7fd0ab8317210201244a0109f0
+172-4,172,156,4,158.8,(273),Pagaye Mine,Thanintharyi,Copper,14°06',98°19',,,Tanintharyi,,TGB-172-4,14.100000,98.316667,Activity review,association,Covellite in a mine. The passage gives no copper production.,,16a8d656b04603dda7b73237e0ac8ffa6f969a836fda1de64bd5e6d41c91dfe3
+172-5,172,156,5,177.2,69,Kyaukpye,Mandalay,Copper,"20°08'20""",96°20',,,Nay Pyi Taw,Check division,,,,,,,,fe80409cd11585d97185507bbdbbaa7c07e307bce7db7cb1f377ace5c853f682
+172-6,172,156,6,195.2,70,Paungdaw,Mandalay,Copper,20°39',96°19',,,Mandalay,,TGB-172-6,20.650000,96.316667,,,,,f00a80c749ce6987e959da8f60ca7b0bca49a3acf131f53c0049400a26d5b1e3
+172-7,172,156,7,224.2,(212),Shangalon,Sagaing,Copper,"23°42'30""",95°31',,,Sagaing,,TGB-172-7,23.708333,95.516667,,,,,5f2953c3ef3acdca89799cf43fac947df764eacd4bb0b6ecbce4e518cca54f4c
+172-8,172,156,8,243.8,(74),Kyaukpazat,Kachin,Copper,24°06',95°54',,,Sagaing,Check division,,,,Activity review,association,The entry describes gold mining in the copper section. Compare 173-2.,mined,8a39745f66fc367d900ee428548981896158604fde1b93eaf8ef5f6e42658403
+172-9,172,156,9,304.8,(330),Loi-Mi,Shan,Copper,23°06',97°19',,,Shan (North),,TGB-172-9,23.100000,97.316667,,,,,d8dbae3810ac7297e50adc425dadcaf3281a7041c2efb704bacc9d49cd63d325
+172-10,172,156,10,324.0,(331),Manipur,Chin,Copper,23°45',93°50',,,Chin,,TGB-172-10,23.750000,93.833333,,,,,d26c234ad2de373e3724c40e479fbc50ec20e66c928fc9b0b2ca188b0f61cb26
+172-11,172,156,11,342.8,(25),Ayin Taung,Kayin,Copper,16°00',98°24',,,Kayin,,TGB-172-11,16.000000,98.400000,,,,,f76b38a4ea4cde861e647416152e3bbdfd4a5595af4ff5fde6dda80b227dcac4
+172-13,172,156,13,379.8,(262),Yadanabon Mine,Thanin­ tharyi,Fluorite,"11°17'05""",99°17',,,Tanintharyi,,TGB-172-13,11.284722,99.283333,,,,,e6481dc40f6b65cf3314c28c010d0e741d1e0ebebe60fd7a00e52cb7324853f8
+172-14,172,156,14,409.5,71,Bawhningon,Shan,Fluorite,20°31,96°37',,,Shan (South),,TGB-172-14,20.516667,96.616667,Activity review,quarry,Quarry remains attributed to Letya & Co. The purpose of quarrying is open despite the fluorite veinlets.,,c6dd127470bdfa79ede1995b02234bd415b9c01fccca63547f181f26147c64d5
+172-15,172,156,15,439.5,(301),The Gwet Mine,Thanin- tharyi,Fluorite,14°10',98°21',,,Tanintharyi,,TGB-172-15,14.166667,98.350000,,,,,4ebe38efdc63f3292b016aac8e8d920ed3ed557589e2d00e4849e0ee279d9f5f
+172-17,172,156,17,488.0,(203),Bamauk,Sagaing,Gold,24°24',95°51',,,Sagaing,,TGB-172-17,24.400000,95.850000,,,,,91b746b92c85324b03f2ea047336bb5ee0a73be01e590967e832c078a136dfa9
+172-18,172,156,18,508.5,72,Kaba Shwemu,Sagaing,Gold,23°54',95°31',,,Sagaing,,TGB-172-18,23.900000,95.516667,,,,,d3cdf45b89b23bd971e25531422e2df3f584808ab2c5d22dc3262ffeeeeb2388
+173-1,173,157,1,77.5,73,Manhaing- Shwemu,Sagaing,Gold,24°19',96°03',,,Sagaing,,TGB-173-1,24.316667,96.050000,,,,,bc2f2052f6791e0682ce6e84bd17cba8aec24127e5e4cc8987e44d68a59f461a
+173-2,173,157,2,109.0,74,Kyaukpazat,Sagaing,Gold,24°06',95°54',,,Sagaing,,TGB-173-2,24.100000,95.900000,Activity review,extraction,Gold mining between 1898 and 1902. Compare the copper entry at 172-8.,mining,5b7089950cffdf427eeb8291410c1fefef05961421acfdfd322122a76aff16cd
+173-3,173,157,3,149.8,75,Ma-in- Shwemu,Sagaing,Gold,24°49',95°15',,,Sagaing,,TGB-173-3,24.816667,95.250000,,,,,019eedb9ec83862375fe95508e44be2f70a7cde77d50406bcbd45372aa302952
+173-4,173,157,4,179.8,,Khaung-Ngo,Sagaing,Gold,24°48',95°14',,,Sagaing,,TGB-173-4,24.800000,95.233333,,,,,0b5af095a6f6cdc39d5951d01a427aeb18b172ed270790ac0dadd476d8f73425
+173-5,173,157,5,199.0,,Maing Kaing,Sagaing,Gold,24°40',95°16',,,Sagaing,,TGB-173-5,24.666667,95.266667,,,,,0d118fddd1015a3cb9463f1031b1371627fbf460b4725e70b6129d5670e27620
+173-6,173,157,6,217.5,76,Pinkan,Mandalay,Gold,23°05',96°10',,,Mandalay,,TGB-173-6,23.083333,96.166667,,,,,ade2afedd83b377f1f60b01900af89356b3fbaf870bc3116a962d0e1414c98c3
+173-7,173,157,7,236.5,(48),Sabedaung,Mandalay,Gold,21°35',96°21',,,Mandalay,,TGB-173-7,21.583333,96.350000,,,,,b9bc95ef8db1a99120a01b617372df1281c888416cd20dfa07c3cd6bc9c2a5ae
+173-8,173,157,8,267.2,(49),Alon,Sagaing,Gold,22°12',95°08',,,Sagaing,,TGB-173-8,22.200000,95.133333,,,,,e99e2791d31099819c332a451934bb1039ed286cfbc3760a488e412f598e804c
+173-9,173,157,9,286.2,77,Hmaing Chaung,Sagaing,Gold,22°37',94°44',,,Sagaing,,TGB-173-9,22.616667,94.733333,,,,,6060f694ffaf083fa578dc4be8344c2d77a95fe38b1d0a376481244b7c629a23
+173-10,173,157,10,315.8,78,Inbyaung Chaung,Sagaing,Gold,22°44',94°59',,,Sagaing,,TGB-173-10,22.733333,94.983333,,,,,951c00931191f39734b6ac16de7b257a7823ae179f31d7046bc2d8603a5d95ed
+173-11,173,157,11,345.2,(221),Kani,Sagaing,Gold,22°27',94°53',,,Sagaing,,TGB-173-11,22.450000,94.883333,,,,,6e8aeeed0903c8853765969bbe7bfe61e7cf4c055c3b05f0d695ecac2e803d20
+173-12,173,157,12,365.2,79,Nyaungbinle,Sagaing,Gold,22°20',94°39',,,Sagaing,,TGB-173-12,22.333333,94.650000,,,,,cdd3709f126087ba3271cfd1f3d36f8242e529b23d68bc87f0e950c8686d1618
+173-13,173,157,13,384.8,80,Paukin Chaung/ Pautaik,Sagaing,Gold,22°10',94°48',,,Sagaing,,TGB-173-13,22.166667,94.800000,,,,,7ca8c1f29702652a215d575fc58662866695a64d603d090b8a5da0ac5732d726
+173-14,173,157,14,425.8,81,Seiko Chaung,Sagaing,Gold,22°40',94°47',,,Sagaing,,TGB-173-14,22.666667,94.783333,,,,,409d97ce3b3931f5767e8cb5abb06414ac6659e792d2c8a1d16c83025f4e4a4d
+173-15,173,157,15,444.2,82,Thamin That,Sagaing,Gold,22°15',94°45',,,Sagaing,,TGB-173-15,22.250000,94.750000,,,,,60dcb8a0e70ba6e7c9bfee30caba5759543c5d9045698908697d174a87dfb77e
+173-16,173,157,16,464.8,83,Thazi,Sagaing,Gold,22°14',94°18',,,Sagaing,,TGB-173-16,22.233333,94.300000,,,,,2e2543923697e413980fddba9502c878c927d61905b07d0b9064b4b82f6637ef
+173-17,173,157,17,483.2,84,Thingadon Chaung,Sagaing,Gold,22°37',94°39',,,Sagaing,,TGB-173-17,22.616667,94.650000,,,,,e37081d001d9cc4a7681f5fa9c2594bd7e7c47dc311a4804ddeb9604772f8733
+174-1,174,158,1,101.0,85,Tuywa,Sagaing,Gold,22°24',94°47',,,Sagaing,,TGB-174-1,22.400000,94.783333,,,,,1fda5d4641b8d1df8ab50113298d63fd6316625eb4bfab3cdbb7a96fdbadd3d3
+174-2,174,158,2,122.0,86,Zibindwin,Sagaing,Gold,22°17',94°51',,,Sagaing,,TGB-174-2,22.283333,94.850000,,,,,df8012e97a8f954dc3d70a8f04b2400e3a3bf8d04b8b4a2700838f9614cfd029
+174-3,174,158,3,142.0,87,Champang,Thanin- tharyi,Gold,"19°12'30""","98°31'30""",,,,Outside or ambiguous at ADM1,,,,,,,,ad4bbf050fad18588380a7088f3f8bbcf4c93e1c04652acb848f48511472498d
+174-4,174,158,4,173.0,88,Horsboroug Island,Thanin- tharyi,Gold,10°12',97°55',,,,Outside or ambiguous at ADM1,,,,,,,,afc61722277e0aa47a1123b7bfe026fd7a1f6142fa857abbb01379b33b670d2c
+174-5,174,158,5,202.0,89,Palaw Chaung,Thanin- tharyi,Gold,12°59',98°40',,,Tanintharyi,,TGB-174-5,12.983333,98.666667,,,,,9a592169e0dc180b8e4c459f7d97470311d245095e2486fa67b596332e1ce3c3
+174-6,174,158,6,231.8,90,Russel Island,Thanin- tharyi,Gold,10°15',98°15',,,Tanintharyi,,TGB-174-6,10.250000,98.250000,,,,,bdcab2d1017d08983c97efdba1e6b116781d11c4e841fb5fd2ed6bd57d14ece4
+174-7,174,158,7,261.8,,Slate Island,Thanin- tharyi,Gold,,,,,,Missing or uncertain coordinate,,,,,,,,5671ad27ff0153319b730527fafe9c3cfd1f4e894ed7798a05dcf89ce9c8ceee
+174-8,174,158,8,291.0,91,St. Luke Island,Thanin- tharyi,Gold,10°09',98°12',,,Tanintharyi,,TGB-174-8,10.150000,98.200000,,,,,2c844ddcccb482de689d60f2c752fe5e73dd8bcbf524cfacaa7f6222e73d6e53
+174-9,174,158,9,321.2,92,Kapdup Hka,Kachin,Gold,26°24',97°02',,,Kachin,,TGB-174-9,26.400000,97.033333,,,,,4040475dbd09bad5588c00a16a5e04c6b089936b1edb6c5904ede13dbdc4133b
+174-10,174,158,10,340.2,93,Lungkrut Hka,Kachin,Gold,26°12',97°02',,,Kachin,,TGB-174-10,26.200000,97.033333,,,,,d71c99b8f19d49becb0c89da480e910a1c300e2de5eeed695663c6459eee03c3
+174-11,174,158,11,359.2,94,Mashe Daru,Kachin,Gold,26°24',96°36',,,Kachin,,TGB-174-11,26.400000,96.600000,,,,,56bb8bf18ef09c0e2f66c8c952135ff38b0ca6ab6a1ba15dfefb6f5ff7759794
+174-12,174,158,12,378.8,95,Masumzup,Kachin,Gold,26°3L,96°59',26°31',,Kachin,,TGB-174-12,26.516667,96.983333,,,,,d75bef3bcc1bfc8d15beafef9c6fa20ac85e4598e1c753c6b5355597ba35a6c6
+174-13,174,158,13,397.8,,Tabyi Hka,Kachin,Gold,26°30',96°57',,,Kachin,,TGB-174-13,26.500000,96.950000,,,,,51c7cd69d9822e9bffb863c7ac491b5a9314efd979a837a1e7be2adf86356663
+174-14,174,158,14,417.2,96,Nambyu Kha,Kachin,Gold,26°11',96°33',,,Kachin,,TGB-174-14,26.183333,96.550000,,,,,61e687f4699216b9819a8b3c96de6505cacfcf02a8ce49cd964b1d8ac2e0c282
+174-15,174,158,15,437.8,97,Namgawn Kha,Kachin,Gold,26°18',96°29’,,,Kachin,,TGB-174-15,26.300000,96.483333,,,,,232e16a5ad59724029136414597873dd7ab08a82d2d72d5aca4b8fb251a85ace
+174-16,174,158,16,456.8,,Namma,Kachin,Gold,"26°18'30""",96°29',,,Kachin,,TGB-174-16,26.308333,96.483333,,,,,c95081123c538e6dd0db5b4424aa2c7f175b7280d53f95c1333d36cff0085321
+174-17,174,158,17,488.2,98,Ngagataung,Kachin,Gold,26°11 ',97°30',,,Kachin,,TGB-174-17,26.183333,97.500000,,,,,f774114ec4b3034bec351de5d75d09dff32fa7175608376f1a094043ea37b692
+174-18,174,158,18,507.2,99,Irrawaddy Valley,Kachin,Gold,25°23',97°24',,,Kachin,,TGB-174-18,25.383333,97.400000,,,,,04ec20f04f406a29f64155181fcb8692fa2e8f404561646f0a560fc6b68ab0a0
+175-1,175,159,1,78.0,100,Putao Areas,Kachin,Gold,27°40',98°02',,,Kachin,,TGB-175-1,27.666667,98.033333,,,,,dbe1ebbf98b32450a38e6f752b4f4da8a038cceeb940dabf3375fe5fba0e4d3e
+175-2,175,159,2,99.0,101,Hamon,Kachin,Gold,25°35',96°16',,,Kachin,,TGB-175-2,25.583333,96.266667,,,,,9f9ecb85edba4d338badea9908f893f41ac42e0e2409938f73b5fa371d0d416c
+175-3,175,159,3,118.5,,Saingmaw,Kachin,Gold,25°35',96°18',,,Kachin,,TGB-175-3,25.583333,96.300000,,,,,ee8298cc0923562ce50d6080370de1b5fb52eae889cd39b6bf73a20ec1d8b0ad
+175-4,175,159,4,139.0,102,Haungpe,Kachin,Gold,25°30',96°06',,,Kachin,,TGB-175-4,25.500000,96.100000,,,,,a3cbee5f2395b0aba9d1e8d52080f52c3449bb59d53e3d8a17f814854b47d200
+175-5,175,159,5,158.8,103,Hka Chaung,Kachin,Gold,25°24',96°19',,,Kachin,,TGB-175-5,25.400000,96.316667,,,,,958d2cef90390949c5e99ace3533d09e2152643590c1c74dc40a5a07d5bf5b42
+175-6,175,159,6,178.8,104,Hpakan,Kachin,Gold,25°37',96°19',,,Kachin,,TGB-175-6,25.616667,96.316667,,,,,e87b8874b4ef86e519e78da9d38ad2cb44c1da7f806e4b7113c7683c10ec828f
+175-7,175,159,7,198.5,105,Jamaw,Kachin,Gold,25°15',96°18',,,Kachin,,TGB-175-7,25.250000,96.300000,,,,,b3cf7c0ee33e8c1b4df81033e0e7ccae3cf296e79c3a9759b9f16fec44412dda
+175-8,175,159,8,217.8,106,Kankon,Kachin,Gold,"24°56'20""",96°25',,,Kachin,,TGB-175-8,24.938889,96.416667,,,,,353f3b82f7d62c6c48ee75604e01f27c5ae1cdd5327224ce7758671d033522c7
+175-9,175,159,9,238.0,,Namhkan,Kachin,Gold,24°55',96°24',,,Kachin,,TGB-175-9,24.916667,96.400000,,,,,bb1b3b9a6d3ff65a98e1e0326cacbfbfc193a8a8870f1f11a0284d851798c1c6
+175-10,175,159,10,257.2,,Kyobin,Sagaing,Gold,24°50',95°20',,,Sagaing,,TGB-175-10,24.833333,95.333333,,,,,42ad99a3690834b8a74b4dc33fd40592fda0b0facc269f834a64e520d3ccad6b
+175-11,175,159,11,276.8,107,Kumla,Kachin,Gold,25°26',96°31',,,Kachin,,TGB-175-11,25.433333,96.516667,,,,,2759428799e89f9674519b98abcb74beb7bdcfcff81508684dd8f7d65e868597
+175-12,175,159,12,296.2,108,Kyobin,Sagaing,Gold,24°50',95°20',,,Sagaing,,TGB-175-12,24.833333,95.333333,,,,,5f5d66ce4ede3d7ce79d24d602626e46c0b32e763880a230d5e90afcfe17d164
+175-13,175,159,13,316.2,109,Labon,Kachin,Gold,25°52',96°40',,,Kachin,,TGB-175-13,25.866667,96.666667,,,,,81384276117ed1e144463996124b7946933562c0bfc357166945a2b9fcc858c3
+175-14,175,159,14,335.8,,Wakawng,Kachin,Gold,25°50',96°39',,,Kachin,,TGB-175-14,25.833333,96.650000,,,,,5180d4ff24f90bd00dbcd1b6d68c2ea5a2fc280f434719a2d1151dc7ef101ecb
+175-15,175,159,15,354.8,110,Lasa,Kachin,Gold,25°39',96°21',,,Kachin,,TGB-175-15,25.650000,96.350000,,,,,986cc384e386283a064842003f72062cb50bbd43f1d54a3736f929b599d1440e
+175-16,175,159,16,375.2,,Lonkin,Kachin,Gold,25°39',96°22',,,Kachin,,TGB-175-16,25.650000,96.366667,,,,,f6770edcd4e3d569e1bccf2d83a474dec9b8683369cfc5bd6d94e296eea7bf13
+175-17,175,159,17,395.0,111,Mahok,Kachin,Gold,25°44',96°23',,,Kachin,,TGB-175-17,25.733333,96.383333,,,,,10dfd19c9edbfb3e123308c28c7b1034c5ae37ee7d6efe2c364420b8f66b87b7
+175-18,175,159,18,414.2,112,Maingnaung,Kachin,Gold,24°47',96°27',,,Kachin,,TGB-175-18,24.783333,96.450000,,,,,00ed145f8798ef1d55e3fe2e7ecf90504c2b68efddd6473f55968a7902c7a0fe
+175-19,175,159,19,434.8,113,Namlawng,Shan,Gold,23°41',97°55',,,Shan (North),,TGB-175-19,23.683333,97.916667,Activity review,workings,Legacy stream workings. Two unnamed lines follow with similar language.,workings,1625a6e674070954c9fedf1ed66518e9db6b72385215d742574a552b96d7a93e
+175-20,175,159,20,454.8,,,Shan,Gold,23°41',97°53',,,Shan (North),Unnamed continuation,,,,Activity review,workings,Unnamed stream workings. Identity unresolved.,workings,65e2c391a5bd0cee50fdbd07fe8ed1fce25709a02a8a6387c462ba0004e1c489
+175-21,175,159,21,474.8,,,Shan,Gold,22°55',98°29',,,Shan (North),Unnamed continuation,,,,Activity review,workings,Unnamed stream workings. Identity unresolved.,workings,da73a5efa928441abec376479cb13be0fcf441f0f719bdf7da320bb323299248
+175-22,175,159,22,494.8,114,Lio Sar,Shan,Gold,22°41',96°21',,,Shan (North),,TGB-175-22,22.683333,96.350000,,,,,525612cfc80ae9da3d52a525f741fbc7f7cbb1b692325f1815401a752849ae28
+176-1,176,160,1,99.0,115,Mong Mit,Shan/ Mandalay,Gold,23°05',96°14',,,Shan (North),,TGB-176-1,23.083333,96.233333,,,,,838aa6692ee4366d512005326b1b1706f3f6c42f647b6b5a7c4fa9aed44eff52
+176-2,176,160,2,132.8,,,Shan/ Mandalay,Gold,23°06',96°13',,,Shan (North),Unnamed continuation,,,,,,,,28c34a057420aebfa9657fdcd7b5f3e32e4e2e608823719692d4badd7308f5aa
+176-3,176,160,3,162.2,,,Shan,Gold,23°05',96°16',,,Shan (North),Unnamed continuation,,,,,,,,04fab64432d23e316e4bd2231af11e5b296bfc767e6db4eb5fdaa7e1f29b3487
+176-4,176,160,4,181.2,116,Mewaing,Bago,Gold,17°53',97°17',,,Kayin,Check division,,,,,,,,7706f6802e8199466e62efb7e2a9823cde254feb9ede08ca043c3b1f8fc9fb88
+176-5,176,160,5,201.2,117,Ingyi,Sagaing,Gold,22°51',95°00',,,Sagaing,,TGB-176-5,22.850000,95.000000,,,,,2d7ceff9d4311bbc7dd601312e3d970172d18822888c3533464fb4b5fd1828e9
+176-6,176,160,6,222.2,,Kandawtha,Sagaing,Gold,22°48',95°01',,,Sagaing,,TGB-176-6,22.800000,95.016667,,,,,8f98bbf5621e4a5da63b59b42879885af6de124ad25911ba32d1a0422097b2a0
+176-7,176,160,7,241.0,118,Kinbin,Sagaing,Gold,22°56',95°04',,,Sagaing,,TGB-176-7,22.933333,95.066667,,,,,45ce170b4de00f32bd9eed2ad9d1c657b5373870500fcef3fea2cd70fcdcec2c
+176-8,176,160,8,260.8,119,Mogok- Thabeikkyin Road,Sagaing,Gold,"22°52'40""",95°05',,,Sagaing,,TGB-176-8,22.877778,95.083333,,,,,4f760f2ac238aae2fc3eb191ed9873bfce1f8bf6ffe79d1e8e861e3794f4f907
+176-9,176,160,9,303.2,120,Thingdaw,Sagaing,Gold,22°40',95°29',,,Sagaing,,TGB-176-9,22.666667,95.483333,,,,,2025fb8b8f77386e47d31743508959d90e41d2e20f7e7fe619d8470f7da5a3e8
+176-10,176,160,10,322.2,(62),Magwe,Shan,Gold,"20°37'30""",96°36',,,Shan (South),,TGB-176-10,20.625000,96.600000,,,,,de3f20a851ea8232233705b56af930a7a458bc556feea13d5bff67c7b72ec416
+176-11,176,160,11,341.8,121,Bhamo,Kachin,Gold,24°20',97°13',,,Kachin,,TGB-176-11,24.333333,97.216667,,,,,8a0a58b75211cdce639ecc06cc6bff2df76c1fe701896b472127e2bd90828312
+176-12,176,160,12,361.5,122,Helow,Sagaing,Gold,"24°10'30""",94°43',,,Sagaing,,TGB-176-12,24.175000,94.716667,,,,,bea8ffa12492eba115ea51762eac37c8f23bc7d1c675edcc3651b9d2168c31a6
+176-13,176,160,13,381.2,123,Kyaukketlet,Sagaing,Gold,22°57',94°53',,,Sagaing,,TGB-176-13,22.950000,94.883333,,,,,5ad771480f326bd5c3f1156a1ec74de7cc663b51df5aca16d363f12b50f83e44
+176-14,176,160,14,400.5,,Nyaungtheba,Sagaing,Gold,22°55',94°52',,,Sagaing,,TGB-176-14,22.916667,94.866667,,,,,e99c764f7c382c70fda82f48fed0e58e540835decb04fb9864de93705b923dee
+176-15,176,160,15,421.2,124,Linlu,Sagaing,Gold,22°46',94°30',,,Sagaing,,TGB-176-15,22.766667,94.500000,,,,,8b776a6f90e21f2a12d2f819c7c62819a25445c94757cdb1e05f6e8063828080
+176-16,176,160,16,440.8,,Pettok,Sagaing,Gold,22°45',94°31',,,Sagaing,,TGB-176-16,22.750000,94.516667,,,,,9b72da832864fb4a834a9ded6cafaf33a8ebeba01236568dfdc4701e79ee5220
+176-17,176,160,17,459.0,125,Nwe Mannaw,Sagaing,Gold,25°21',95°48',,,Sagaing,,TGB-176-17,25.350000,95.800000,,,,,243a125166a9f7ed2513661d331e6d0e875f9f7253dddd6733b11df7f5d5a918
+176-18,176,160,18,479.5,,Pahok,Sagaing,Gold,25°20',95°52',,,Sagaing,,TGB-176-18,25.333333,95.866667,,,,,f12801541e0eb6f69b416d7e0cf4caca58bae634317469966d22eeb578315600
+176-19,176,160,19,498.5,126,Taung Byinnge,Sagaing,Gold,22°50',94°49',,,Sagaing,,TGB-176-19,22.833333,94.816667,,,,,e72cccf3f2aba50c73b646a324676d05c7a06b18fa3d56b166881fa1c1c75afb
+176-20,176,160,20,518.5,(212),Shangalon,Sagaing,Gold,"23°42'30""",95°31',,,Sagaing,,TGB-176-20,23.708333,95.516667,,,,,bdd3e93aad0c0c55c28a3b07dd820907489463044d549adb08ac09597d8ef364
+177-1,177,161,1,80.8,(220),Meza,Sagaing,Gold,24°08',96°04',,,Sagaing,,TGB-177-1,24.133333,96.066667,,,,,ec1963a860de8a9af2f5b240facbecf637ed1ef847b8c98510d7caefd786e39e
+177-2,177,161,2,101.0,(322),,Shan,Gold,21°27',96°24',,,Shan (South),Unnamed continuation,,,,,,,,51fa3f034e9111dbfc82960cae4063d760d8d94c788b79f3763ebe604a17bc36
+177-3,177,161,3,120.5,(323),Hsenwi,Shan,Gold,22°55',98°29',,,Shan (North),,TGB-177-3,22.916667,98.483333,,,,,67d321e8977ab60392249725cfc4225be215da5b5e29acb386c18b9279c86c5b
+177-4,177,161,4,139.0,(324),Mwedaw,Shan,Gold,20°39',96°28',,,Shan (South),,TGB-177-4,20.650000,96.466667,,,,,bec4bf2e748516f59398e13d8c3465f6eb8604bf0ef12a6aa68d621a8e254105
+177-5,177,161,5,169.5,(325),Paunglaung river,Shan/ Mandalay,Gold,20°15',96°35',,,Shan (South),,TGB-177-5,20.250000,96.583333,Activity review,extraction,Earlier working of the river area. No specific pit identified.,worked,f8826e73b749aa42ace0cdebc29f383b735c9a7a77886b79d57d9685e3bdf72f
+177-6,177,161,6,198.0,(326),Kandawtha,Sagaing,Gold,22°48',95°01',,,Sagaing,,TGB-177-6,22.800000,95.016667,,,,,18591e355ab0f309e8370a2ed9063cec350d7ee3d0bfd52f81142a27df1e06a5
+177-7,177,161,7,217.5,(327),Ingyi,Mandalay,Gold,20°51',95°00',,,Magway,Check division,,,,,,,,ad0ccb34ecc40ce05eab494128421420144b5e200b7ce9e9eafbbcea9077862b
+177-9,177,161,9,256.0,336,Pai,Thanin- tharyi,Hot Springs,13°26',98°33',,,Tanintharyi,,TGB-177-9,13.433333,98.550000,,,,,bacaa2892c88a1389ba98e228e2f2d444f4c8fbda5586b01d1a227fcffbe829c
+177-10,177,161,10,286.5,337,Myitha,Thanin- tharyi,Hot Springs,14°13',98°33',,,Tanintharyi,,TGB-177-10,14.216667,98.550000,,,,,fe903f290c314d401876a79aaae811e792501907c481756227ae2677d3af3835
+177-11,177,161,11,315.0,338,Attaran,Kayin,Hot Springs,16°06',98°02',,,Kayin,,TGB-177-11,16.100000,98.033333,,,,,d5c43e99ffea234aaf5e36d30199b802ab87fbc4a61d9db2c1bf2e64f349c525
+177-12,177,161,12,333.2,339,Belugyun Island,Mon,Hot Springs,16°25',97°27',,,,Outside or ambiguous at ADM1,,,,,,,,8c9d034cdc18512072291d921bcdd101eab2c647858ba06374b78facad2e7623
+177-13,177,161,13,363.8,340,Pengwai and Namon,Shan,Hot Springs,22°57',97°44',,,Shan (North),,TGB-177-13,22.950000,97.733333,,,,,531ac25afca10ae525cbd38f58dffe871b053e1aa5a82cd2e54455f47f424eae
+177-14,177,161,14,391.8,341,Wetwun,Shan,Hot Springs,20°50',96°26',,,Mandalay,Check division,,,,,,,,e63febbf7c614d58d0a4d74f2613a02b161b4c798be006918201249c4770d558
+177-15,177,161,15,410.8,342,Palamaw,Shan,Hot Springs,20°36',96°52',,,Shan (South),,TGB-177-15,20.600000,96.866667,,,,,c11dde4d5fb8c3a20d343080c30a301ce7782660511a1e2c5cf2162c48d73b23
+177-16,177,161,16,429.8,343,Maunglang Kha,Kachin,Hot Springs,25°58',98°29',,,Kachin,,TGB-177-16,25.966667,98.483333,,,,,cf0d22aa6e1c0f3fe35599ee12419047d4d851b15e6b33eaa689595d53198e7b
+177-17,177,161,17,460.2,344,Yinchingpa,Kachin,Hot Springs,25°56',98°23',,,Kachin,,TGB-177-17,25.933333,98.383333,,,,,ee5f8985815cc4e7cbe061e2af38ce0b76841cc797c816936e65d1ecc35c235c
+177-18,177,161,18,479.5,345,Bule,Magway,Hot Springs,19°15',95°16',,,Magway,,TGB-177-18,19.250000,95.266667,,,,,e2511e2d3323457566127b9c4d35dd48c127c657784de358be9a07007c7143f7
+177-19,177,161,19,497.8,346,Damathat,Kayin,Hot Springs,16°33',97°52',,,Kayin,,TGB-177-19,16.550000,97.866667,,,,,743e161f1fb7f23fe38bd8e2106f4d464005d87c844505c46882d3c275e636cb
+178-1,178,162,1,100.8,347,Nat Gyi Zin,Mon,Hot Springs,14°55',98°00',,,Tanintharyi,Check division,,,,,,,,6e897d05a589d8fd9dcc0f81f7f7ccc82695f114e8494d6b2a420d3c0c304a71
+178-2,178,162,2,121.2,348,Poung,Kayin,Hot Springs,16°09',98°14',,,Kayin,,TGB-178-2,16.150000,98.233333,,,,,e68ae884ee088641e71f8c915b5c73f866bdffe059c98d793c859063eeaaa0cb
+178-3,178,162,3,142.2,349,Yebu,Kayin,Hot Springs,16°34',98°09',,,Kayin,,TGB-178-3,16.566667,98.150000,,,,,ea2f3859a8af0c7a17bee2fed66a4dcf2f9a6fe5c085bbbd3b5a8843c331349d
+178-4,178,162,4,160.2,350,Bonet,Kayin,Hot Springs,16°27',97°37',,,,Outside or ambiguous at ADM1,,,,,,,,7b77391c1485d5531255d5cef67d935e17e2f5e4a7043627d8f7370c6cbf096e
+178-5,178,162,5,181.0,351,Sandoway,Bago/ Kayin,Hot Springs,18°06',96°54',,,Bago (East),,TGB-178-5,18.100000,96.900000,,,,,775416f6c18afae1d7d189fbc34781bd63db27379739803b48b69735f7e8f7dd
+178-6,178,162,6,210.5,352,Lepanbew Chaung,Shan,Hot Springs,19°16',96°36',,,Kayin,Check division,,,,,,,,9e2df4a1f94ceda78e38db050e6daf2956a334518f269abec4074b28b9650bf8
+178-7,178,162,7,241.2,353,Kayen Chaung,Shan/ Kayah,Hot Springs,19°10',96°46',,,Kayin,Check division,,,,,,,,8a6d68f73f68c2b4d974eb1e7b9bcf153a4c6e24b608fdc0c80648da2d11b04d
+178-8,178,162,8,270.8,354,Chaungma-Nay,Kayah/ Kayin,Hot Springs,18°44',96°46',,,Kayin,,TGB-178-8,18.733333,96.766667,,,,,65ae32846db76c4a6c644ecb6cc0c498bc190626198076f18debc55931fe6f77
+178-9,178,162,9,302.2,355,Bib Byai,Kayah/ Kayin,Hot Springs,18°33',96°55',,,Bago (East),Check division,,,,,,,,02c5bb535ba30656c6a5b122de5f8cf41a0b2056cabd37a41fedabf9ad3c9ad8
+178-10,178,162,10,332.2,356,Mai Pouk,Bago/ Kayin,Hot Springs,18°19',96°54',,,Bago (East),,TGB-178-10,18.316667,96.900000,,,,,9268ceb9239265381b03263bd479cc1ad8cfef0235d437069bb0cfe9c61d261b
+178-11,178,162,11,362.2,357,Sair-O-Khan,Kayin,Hot Springs,18°04',97°04',,,Bago (East),Check division,,,,,,,,8ed00ee33df29b572e809ed5b6ef592748b983beb5e95365fc8a1ec7bce5a537
+178-12,178,162,12,381.8,358,Hteepahton,Bago/ Kayin,Hot Springs,17°56',97°03',,,Bago (East),,TGB-178-12,17.933333,97.050000,,,,,2af8f44d81fc6fb78b815b28f23595a4525217a32744f0a080984864accc006a
+178-13,178,162,13,411.8,359,Vadai Chaung,Kayin,Hot Springs,17°56',97°12',,,Kayin,,TGB-178-13,17.933333,97.200000,,,,,3263211f5a1caa5602755f850ba6bcd1e6a4279c1e10c52586e49ce71610f2f9
+178-14,178,162,14,431.8,360,Koon-Pai,Bago/ Kayin,Hot Springs,17°55',97°01',,,Bago (East),,TGB-178-14,17.916667,97.016667,,,,,dea9a25ce4d81660f3cfae340818ed236ba665af11da9b3dcc324202299bfe89
+178-15,178,162,15,462.5,361,Maiting,Bago/ Kayin,Hot Springs,17°53',97°04',,,Bago (East),,TGB-178-15,17.883333,97.066667,,,,,28b5e6526e37555e27797b3510abb10d8ca271d9130faaade2559013b0ad1904
+178-16,178,162,16,493.0,362,Kyoung Chaung,Bago,Hot Springs,17°35',97°02',,,Bago (East),,TGB-178-16,17.583333,97.033333,,,,,dd291c20f59325b6f1b94dfe23c868f1430421dd2553f76905960fe775173890
+178-17,178,162,17,522.8,363,Gyo,Kayin,Hot Springs,17°10',97°39',,,Kayin,,TGB-178-17,17.166667,97.650000,,,,,bf9afc40f2a01e6ca1327c711b66712bb22200c28b51481c7f65f055c5bdff32
+179-1,179,163,1,74.8,364,Palauk,Thanin- tharyi,Hot Springs,13°13',98°40',,,Tanintharyi,,TGB-179-1,13.216667,98.666667,,,,,b74d3dfeffd22e18064a3cc77176679eb65308754ca624e98eb467d8ad8562e3
+179-2,179,163,2,105.0,365,Toungbyouk,Thanin- tharyi,Hot Springs,13°33',98°40',,,Tanintharyi,,TGB-179-2,13.550000,98.666667,,,,,bbaa02d2164eb855d5fc2181786cf663e99d4708f7d4c8d6be0de740cf6b2186
+179-3,179,163,3,134.8,366,Hlayloo- Myoung,Kayin,Hot Springs,18°33',96°51',,,Bago (East),Check division,,,,,,,,fd06073703aaf42bc85a1ac8e71cfde221abafb1ca7f5f0d8fa8eb85acaaa6cf
+179-4,179,163,4,164.5,367,Halin,Sagaing,Hot Springs,22°27',95°49',,,Sagaing,,TGB-179-4,22.450000,95.816667,,,,,cbe41f80ebdc663e6b1277fbd0a83b3e49a5236ce6c9a29b9c52a705a0813ce7
+179-6,179,163,6,203.2,127,Ataran River,Kayin,Iron Oxides,16°08',98°02',,,Kayin,,TGB-179-6,16.133333,98.033333,,,,,9ef5cb02e36fafe03758d76a0ad754f7f0ac90c8e01641e8cbe849f34e5fe369
+179-7,179,163,7,221.8,128,Moulmein Area,Kayin,Iron Oxides,98°08',98°02',,,,Outside or ambiguous at ADM1,,,,,,,,a9071450c9643c40ca36e2bed373ca30c99b9bd768b7f0276a009c1dab1326a9
+179-8,179,163,8,252.5,,,Kayin,Iron Oxides,16°20',97°27',,,,Unnamed continuation,,,,,,,,c11bb014d6e45d1eacc910c46ceaccccffbd8aa1d621fb27c27dadf51f12de9e
+179-9,179,163,9,272.2,(167),Kwin Gyi Village (Bassein district),Ayeyar- wady,Iron Oxides,"17°22'30""",94°56',,,Ayeyarwady,,TGB-179-9,17.375000,94.933333,,,,,adcb0bc4361170e3e9233d51892b2796c857a3a1aa230fb659bd526468901722
+179-10,179,163,10,321.2,129,Shwegu Area,Kachin,Iron Oxides,24°05',96°48',,,Kachin,,TGB-179-10,24.083333,96.800000,,,,,320da000fb917f43d7052317f4f9f3ce0a0bb6071d0540729a19447780687f13
+179-11,179,163,11,341.8,130,Khadaung,Kachin,Iron Oxides,24°01',"96°58'40""",,,Kachin,,TGB-179-11,24.016667,96.977778,,,,,757fa0640fab21a5ab278edcb9a602baf6c4b3615683aba1f0e6ce0cc9d659ef
+179-12,179,163,12,392.8,131,Fribum,Kachin,Iron Oxides,25°59',97°53',,,Kachin,,TGB-179-12,25.983333,97.883333,,,,,28e5e6a3d0af994b5c2ac28f024f175ba56df25ef225704ef24d6112df552a8a
+179-13,179,163,13,411.8,132,Kyaungdawya,Kachin,Iron Oxides,25°32',96°13',,,Kachin,,TGB-179-13,25.533333,96.216667,,,,,10bed4bc07d5b7440544a25b1cdcba8839f7873ff9e9e8f1085f68b65a363cbb
+179-14,179,163,14,441.8,133,Magakataung- N’gun,Kachin,Iron Oxides,25°36',"97°31'20""",,,Kachin,,TGB-179-14,25.600000,97.522222,,,,,6b76ee894de80a65b1797b14968470240a965de9c2ef4761563d7a6e3037ac73
+179-15,179,163,15,471.5,,Paukkaw- Kkangpu,Kachin,Iron Oxides,"25°35'20""",97°34',,,Kachin,,TGB-179-15,25.588889,97.566667,,,,,d297a7e7f82844dd4206501a74661eaffe6fc6e0c5388751e7419e2187093e1b
+180-1,180,164,1,97.0,134,Magriyand,Kachin,Iron Oxides,26°07',"97°44'30""",,,Kachin,,TGB-180-1,26.116667,97.741667,,,,,33ffd9df02d771beac4dccb490e32424276b2062dd481aad2a4866bd95e83907
+180-2,180,164,2,117.0,135,Nogmung,Kachin,Iron Oxides,27°30',97°50',,,Kachin,,TGB-180-2,27.500000,97.833333,,,,,c9488b4310a86d7972813f165c1ecf3a8da5fab6e8c309f3a27c538d2098bc9e
+180-3,180,164,3,146.5,(217),Sanlai-Lonton,Kachin,Iron Oxides,25°09',96°10',,,Kachin,,TGB-180-3,25.150000,96.166667,,,,,0017030c1d690770a1ae84bbe9bb29e195a9e5b725bb70bf534bb3d73597f9ba
+180-4,180,164,4,164.0,136,Sumpawng,,Iron Oxides,26°04',"97°53'30""",,,Kachin,Check division,,,,,,,,be362d3f561992a693e337559b18a09ea691a5ed9faa2bf1e6c3fde670c30d8f
+180-5,180,164,5,183.5,137,Tingkri Bum- Kwitu,Kachin,Iron Oxides,25°30',97°36',,,Kachin,,TGB-180-5,25.500000,97.600000,,,,,6153729dbe07148375c7b10746cd83bf83f454c673e803e57d88e7231f7019f2
+180-6,180,164,6,212.2,138,Pasaung,Kayah,Iron Oxides,"18°51 '33""",97°22',,,Kayah,,TGB-180-6,18.859167,97.366667,,,,,488ff0d677ede78c8da1d781abcbb60e97c450cad6c318712cacf6ad6b254d71
+180-7,180,164,7,242.5,139,Wan Pla,Kayah,Iron Oxides,"19°18'30""","97°27'30""",,,Kayah,,TGB-180-7,19.308333,97.458333,,,,,397d450ed63172b6d2ae39773c75c0e2de8d9db2f67ad20cb0e11d1f39bf0244
+180-8,180,164,8,260.5,140,Ywathit,Kachin,Iron Oxides,29°10',"97°32'20""",,,,Outside or ambiguous at ADM1,,,,,,,,0b4165d244f1d11a45466fa65f8acf09f40efbd5e4a3d27da229239ad845a86c
+180-9,180,164,9,278.2,141,Kyetwinye,Mandalay,Iron Oxides,21°53',"96°32'20""",,,Mandalay,,TGB-180-9,21.883333,96.538889,,,,,92dad5867ca678f7afe0e8e79dc966d714bf703ed575151ea6407f1b9a1749ae
+180-10,180,164,10,308.2,142,Thazindaung,Mandalay,Iron Oxides,22°01',96°34',,,Mandalay,,TGB-180-10,22.016667,96.566667,,,,,1da4d5741854d203b160050b280acfa4efd4c15d9551e9470631d6cb49c6c2a9
+180-11,180,164,11,336.0,,Inya,Mandalay,Iron Oxides,"21°59'40""","96°32'30""",,,Mandalay,,TGB-180-11,21.994444,96.541667,,,,,468a2b655afad8c871718e159cdb6250f2cddf5e75ae644a5de16553b68013cc
+180-12,180,164,12,366.8,143,Madaya Area,Mandalay,Iron Oxides,"22°12'50""",96°06',,,Mandalay,,TGB-180-12,22.213889,96.100000,,,,,9db961060cfad395b746ebe2abc8d16a2b44506c65d8779aac140c685429bbc2
+180-13,180,164,13,394.8,144,Thandaung Hill,Mandalay,Iron Oxides,21°57',96°23',,,Mandalay,,TGB-180-13,21.950000,96.383333,,,,,9115bb71cb63170a33eaddc4068699887d0897305ff23bf4d8dbfe05bd17a0cd
+180-14,180,164,14,423.2,,Twinnge,Mandalay,Iron Oxides,"21°57'30""",96°22',,,Mandalay,,TGB-180-14,21.958333,96.366667,,,,,e48fc549d8deeb22136fece1511efeffc8d7ce214a9748dbcc388274a939efdd
+180-15,180,164,15,452.2,145,Khogyun Island,Thanin- tharyi,Iron Oxides,10°23',98°27',,,,Outside or ambiguous at ADM1,,,,,,,,35b89c08fadbdea9c6be1f3c600557b09acdc4e67ff76c5b06453fd89f44ca81
+180-16,180,164,16,481.5,146,Mah Auteh Island,Thanin- tharyi,Iron Oxides,10°01',98°29',,,,Outside or ambiguous at ADM1,,,,,,,,b9ca9282e04e4469256b0a9bf31058878f6eb3b81f0305e7ca26b5004aa05fbb
+180-17,180,164,17,510.2,147,Pawe Island,Sagaing,Iron Oxides,11°26',98°30',,,,Outside or ambiguous at ADM1,,,,,,,,117fa837e8da39956f141617912c5e6fb43b3937a5c19c363cd6e21e5619cee4
+181-1,181,165,1,92.0,148,Mount Popa,Sagaing,Iron Oxides,20°55',"95°15""",,,Mandalay,Degree or minute mark ambiguous,,,,,,,,3674758ad3380b84afe31bff4da6a22e664006e6c11e6096f8c5ce8d77beaa68
+181-2,181,165,2,134.0,149,Baghlaing old mines,Shan,Iron Oxides,22°08',96°55',,,Shan (North),,TGB-181-2,22.133333,96.916667,,,,,ee7dedcd719cc0d6765835e1670ba510f911a3c43741b15bccce0d74ff59214c
+181-3,181,165,3,161.5,150,Kunghka,Shan,Iron Oxides,23°13',97°17',,,Shan (North),,TGB-181-3,23.216667,97.283333,Activity review,quantity,"Already removed ore totals 7,000 tons with 47–61% Fe. No recovery percentage.",,ce41408d58ae0f8c4e1de588296ea0490f10f1dc71ced3e033f34a29d8e7e56b
+181-4,181,165,4,191.0,151,"Manmaklang Deposit, Nam Phat",Shan,Iron Oxides,22°51',97°37',,,Shan (North),,TGB-181-4,22.850000,97.616667,Activity review,rate,"Iron ore workings include quarry, adit and shaft remains. Reported 1,300–1,500 tons per month. A named operation ended by 1930.",Production adits shafts worked,f11db9bbc4d8eae80a146650569fcb550d911b2fe98fa307e89b1d7f8af882bb
+181-5,181,165,5,231.0,152,Lompu and Lwesaing Hills,Shan,Iron Oxides,23°55',96°48',,,Shan (North),,TGB-181-5,23.916667,96.800000,,,,,42fd5fa097999492983adee249105f0daec10eb2c20c5b97621badf62969e69b
+181-6,181,165,6,280.5,153,Namlan,Shan,Iron Oxides,22°09',"97°17'30""",,,Shan (North),,TGB-181-6,22.150000,97.291667,,,,,714a4df2965e16d003ead11767381b814e3935bc704d6b11ca96fa6057a5dea4
+181-7,181,165,7,318.2,154,Nammawhpilu,Shan,Iron Oxides,22°19',97°02',,,Shan (North),,TGB-181-7,22.316667,97.033333,,,,,aa2f14bdc6f9a7025241ae2a7536205a695ac345e172a8cdf75edce7b24e0bec
+181-8,181,165,8,336.5,155,Naun-Tha- Kaw,Shan/ Mandalay,Iron Oxides,22°10',96°31',,,Shan (North),,TGB-181-8,22.166667,96.516667,Activity review,workings,Prewar open pits attributed to Burma Corporation.,Mined,e2f0867bd62cbd3cd06b0566cd6f64dde5756c2400d1de12db01b4946489192b
+181-9,181,165,9,376.8,156,Pauktaw Deposit,Shan,Iron Oxides,22°10',96°51',,,Shan (North),,TGB-181-9,22.166667,96.850000,Activity review,quantity,"Prewar recovery of 1,700 tons of ore grading 56–57% Fe.",,f6eb061edcaf549a49e9ee8c11530aa171de397fd7a17c1667859310d6f6aee0
+181-10,181,165,10,414.5,157,Pangpet,Shan,Iron Oxides,"20°44'30""","97°06'30""",,,Shan (South),,TGB-181-10,20.741667,97.108333,Activity review,exploration,Test pit at Pangpet. Evidence of exploration only.,,b779bbc6e61a61145e654d6ff75d238f3d973fc368895251c1531f4db081f4b8
+181-12,181,165,12,504.8,158,Konmo,Shan,Iron Oxides,20°48',"96°33'18""",,,Mandalay,Check division,,,,Activity review,workings,Old pits in hematite and limonite.,,ab24f890b671b0339d06b354815a42166748c1427b2568f3942750cc020191a3
+182-1,182,166,1,97.2,159,Nyaung-Gyat,Shan/ Mandalay,Iron Oxides,21°07',96°19',,,Shan (South),,TGB-182-1,21.116667,96.316667,,,,,d889048c52d8929d9897ff0d58c31f87771c7e493154cd0e7bd45c1efce26433
+182-2a,182,166,2,128.8,160,Khamaung Taung,Thanin- tharyi,Iron Oxides,14°04',98°14',,,Tanintharyi,,TGB-182-2a,14.066667,98.233333,,,,,998dffd3f8a7b06cdb81d2ec2c39324601f9d36716da9c9187b2a81c14c65950
+182-2b,182,166,2,128.8,160,Myohaung,Thanin- tharyi,Iron Oxides,14°10',98°14',,,Tanintharyi,,TGB-182-2b,14.166667,98.233333,,,,,998dffd3f8a7b06cdb81d2ec2c39324601f9d36716da9c9187b2a81c14c65950
+182-3,182,166,3,168.2,161,Nahi,Thanin- tharyi,Iron Oxides,13°30',98°36',,,Tanintharyi,,TGB-182-3,13.500000,98.600000,,,,,b784fd4dd26c09fe13d87d6f24bbdccc7cea9b5cb7bb8e8ea54cfe7a60f335ab
+182-4,182,166,4,220.5,162,Mokpalin,Bago,Iron Oxides,17°26',96°53',,,Mon,Check division,,,,,,,,c7c6d15f626845697271e33a2a9896d9336cc88f61553cf9a0884b4dd04c168d
+182-5,182,166,5,250.2,163,Bebeko,Bago,Iron Oxides,17°55',"96°52'30""",,,Bago (East),,TGB-182-5,17.916667,96.875000,,,,,7fde562a68bfb10af5f7a4da96706a8d96d373aea9dccccb2094fad7209e9c8e
+182-6,182,166,6,279.8,164,Thandaung,Bago,Iron Oxides,"18°22'15""",96°47',,,Bago (East),,TGB-182-6,18.370833,96.783333,Activity review,uncertain,"Historical extraction is conjectural. Do not interpret the 3,000 metric tons as output.",worked,ca0782dbbfec190e8b2776155525c1c51151feeac15b995452b3b87202368596
+182-7,182,166,7,320.2,165,Thanzeik,Bago,Iron Oxides,18°04',96°52',,,Bago (East),,TGB-182-7,18.066667,96.866667,,,,,712f5dc15ba24f0dadcae0a49604ccfe06295b2ac73d2ee8095625c9df5485a8
+182-8,182,166,8,338.8,166,Kandaw,Shan/ Mandalay,Iron Oxides,20°12',96°22',,,Nay Pyi Taw,Check division,,,,,,,,a19eb77e34642bfb9e6535d9bbf46f57889df1bd63cef7cdb628746b542267e0
+182-9,182,166,9,368.0,(334),Wetwin,Shan/ Mandalay,Iron Oxides,22°06',"96°38'30""",,,Mandalay,,TGB-182-9,22.100000,96.641667,,,,,ace37c66e02ad3a9837330ab1892e7bed71788a4d22c33d0a5aff9d3e8c20adf
+182-10,182,166,10,398.5,(335),Hwehka,Kachin,Iron Oxides,25°29',96°20',,,Kachin,,TGB-182-10,25.483333,96.333333,,,,,12a5f8c04c85ac578cd8fbf7b2c36e4361957fc66ae1ece553b210fb907a2e4d
+182-12,182,166,12,437.5,167,Kwingyi,Ayeyar- wady,Iron Sulfides,"17°22'30""",94°56',,,Ayeyarwady,,TGB-182-12,17.375000,94.933333,,,,,f9d7d606d45f6203009e7e0f1cabb89e1fb92c4882f4c0b43448b632a3137259
+182-13,182,166,13,468.0,(203),Banmauk,Sagaing,Iron Sulfides,24°23',95°54',,,Sagaing,,TGB-182-13,24.383333,95.900000,,,,,d90c4e522c60e27e43ce90fbb00795e3e97740b5456c19600030d858dfdb623a
+182-14,182,166,14,498.0,(74),Nimk In Hill,Sagaing,Iron Sulfides,24°06',95°54',,,Sagaing,,TGB-182-14,24.100000,95.900000,,,,,e90f8a758b9c6948fd8e2c57eced980cc786ad56efcdaceb93e188310dd84e1c
+182-15,182,166,15,517.0,168,Singu,Mandalay,Iron Sulfides,22°29',96°08',,,Mandalay,,TGB-182-15,22.483333,96.133333,,,,,393efce711aa0f717c4d5095847f7708028bbd84f79eda782473ea9756745158
+183-1,183,167,1,91.8,(87),Champang Village,Thanin- tharyi,Iron Sulfides,"10°12'30""","98°32'30""",,,Tanintharyi,,TGB-183-1,10.208333,98.541667,,,,,6dd76c3b0b939e9833ac7066826e92b21aae4559c84372b200a74f29c3d91b0c
+183-2,183,167,2,121.0,(184),Bawdwin,Shan,Iron Sulfides,23°07',97° 13,,,Shan (North),,TGB-183-2,23.116667,97.216667,,,,,32750ca202e6148eb1ca024c1724e441d6a914a74aa766cbc86e4f0c51e8437b
+183-3,183,167,3,138.5,169,Hungwe,Shan,Iron Sulfides,23°07',97°11',,,Shan (North),,TGB-183-3,23.116667,97.183333,,,,,11ca1e5860e06180eb659e5bbe7571935894bc47734d1d370f4ab3b46b269572
+183-4,183,167,4,166.5,,,Shan,Iron Sulfides,20°57',96°46',,,Shan (South),Unnamed continuation,,,,,,,,0cd9179138ae058842b235a4400aab73d7ed513a20702b840c94e25933005b5c
+183-5,183,167,5,184.2,(158),Yeboke,Shan,Iron Sulfides,20°49',96°35',,,Shan (South),,TGB-183-5,20.816667,96.583333,Activity review,extraction,Past pyrite mining for sulfur.,mined,c9123de174c135ce0c73ddef974c291f394d1be281df801ed71a2dd11876ad0d
+183-6,183,167,6,201.5,,Pu Khwan Chai,Shan(?),Iron Sulfides,?,"98°57'20""",,,,Missing or uncertain coordinate,,,,Activity review,workings,Workings in quartzite near copper carbonate. Product unclear.,workings,103a1857099a6e4699b0de8af551d1d55506172c2976a20dcc9230e1e7fa9f2e
+183-8,183,167,8,247.0,170,Penshi,Kachin,Lead And Silver,24°27',97°41',,,,Outside or ambiguous at ADM1,,,,Activity review,workings,Earlier silver and lead mines.,,179ba093e730e2633f542fad46bfe98ae8b58b7fbaa0ce1724adcf4410dfabe1
+183-9,183,167,9,264.5,171,Yunzalin river,Kayin,Lead And Silver,17°23',97°39',,,Kayin,,TGB-183-9,17.383333,97.650000,,,,,8c1aa2c1793c6a3e0aee755b245a5ab24f66d73da8aa8b97a3129fb45750d94f
+183-10,183,167,10,281.5,,Meezine Hills,Kayin,Lead And Silver,17°22',97°34',,,Kayin,,TGB-183-10,17.366667,97.566667,,,,,cb4b79afb0d321600f60c6101e93c2a3c8e2b4924e8ddbc84e836c6ce582aaf2
+183-11,183,167,11,309.8,173,Haung Tha Raw River,Kayin,Lead And Silver,16°00',98°27',,,Kayin,,TGB-183-11,16.000000,98.450000,,,,,113ad84a681f589a8f1cea1ec94925876c0d08e0cae86df0f1eb425bcdea8cd3
+183-12,183,167,12,337.5,174,Ale Gyun,Sagaing,Lead And Silver,"23°57'30""",95°44',,,Sagaing,,TGB-183-12,23.958333,95.733333,,,,,4028e7d180f2acc269b907e8cefa33279723f147eaa2882c106fbc2a97c8a095
+183-13,183,167,13,366.2,175,Kaydwin,Sagaing,Lead And Silver,24°15',"95°37'30""",,,Sagaing,,TGB-183-13,24.250000,95.625000,,,,,e1208d0283ef8cdfd7d1d94f1f5e1ef8a3a6c5bda5a491a124c362655b07392d
+183-14,183,167,14,383.2,176,Mawka,Sagaing,Lead And Silver,"24°07'20""","95°46'40""",,,Sagaing,,TGB-183-14,24.122222,95.777778,Activity review,extraction,The entry specifically reports working of galena.,worked,5862817f3bad41283da28c9bfe7d7ba482383f6e3d15f06bc7227af1a376770d
+183-15,183,167,15,400.8,177,Mokso-Nga- Pan,Mandalay,Lead And Silver,21°46',96°41',,,Mandalay,,TGB-183-15,21.766667,96.683333,,,,,de0fb0a682a315c800cf961a603ef139a72a39492de728f714655b8768e4fa91
+183-16,183,167,16,428.2,178,Pyinyaung,Shan/ Mandalay,Lead And Silver,20°47',96°24',,,Mandalay,,TGB-183-16,20.783333,96.400000,Activity review,workings,A former lead mine with galena and cerussite.,,8daa4ba96b31fdd5d536e3a452d8b10687678e1bd8cb7afe255d1cb816279f71
+183-17,183,167,17,457.8,179,Drake Island,Thanin- tharyi,Lead And Silver,12°04',98o01',,98°01',Tanintharyi,,TGB-183-17,12.066667,98.016667,,,,,c63330da1e89c8007848dc4754c58bddb9fe14c9af48683eeaf12838af9526e1
+183-18,183,167,18,485.5,180,Maingay Island,Thanin- tharyi,Lead And Silver,12°30',98°15',,,Tanintharyi,,TGB-183-18,12.500000,98.250000,,,,,ab8f72acec133da65da4625d256f144b41e3569a63be2682933c4eac3d00540d
+183-19,183,167,19,514.2,,Thagu River,,Lead And Silver,,,,,,Missing or uncertain coordinate,,,,,,,,d6b8deff1def4628531ab4a39914ede1b5390515933f48875d07374528980e97
+184-1,184,168,1,93.2,181,Chanyinku Area,Kachin,Lead And Silver,25°38',98°23',,,Kachin,,TGB-184-1,25.633333,98.383333,Activity review,workings,Older silver workings along a fault.,workings,e9bf147d81b8542d3d081a5f6b55e0d7c129e9d9e10e02dc79e8d41d8440cadd
+184-2,184,168,2,125.2,182,Lagwi Pass,Kachin,Lead And Silver,25°50',98°30',,,Kachin,,TGB-184-2,25.833333,98.500000,,,,,11fe7e22c491d08cc75d52fb526b63e4a9051f1f23b9dbaea9f3714ba1d660c6
+184-3,184,168,3,143.8,183,Patao Area,Kachin,Lead And Silver,27°45',97°45',,,Kachin,,TGB-184-3,27.750000,97.750000,Activity review,workings,A silver working in granite. Commodity association with galena.,working,bb52afba70bc9aaa6ed11d6f2e18618ed37ea19d21936b27497e4161cd972827
+184-4,184,168,4,195.5,184,Bawdwin,Shan,Lead And Silver,23°07',97°21',,,Shan (North),,TGB-184-4,23.116667,97.350000,,,,,6bf7bb0a0cc225c85bf728ba32ebdd0690228906227fba78fe5ccad12b918797
+184-5,184,168,5,225.5,185,Hwe Lao,Shan,Lead And Silver,23°22',97°27',,,Shan (North),,TGB-184-5,23.366667,97.450000,,,,,a4364addb9110c3b822031417f1b242b4b4853b761d8a2d5addd0d4472ce1bc1
+184-6,184,168,6,243.8,186,Nawhosang,Shan,Lead And Silver,23°28',97°33',,,Shan (North),,TGB-184-6,23.466667,97.550000,Activity review,workings,Dump associated with an earlier working.,working,f8d6630719049f6989846f7612139aca20e33ed9897979309a2d9db756f54f33
+184-7,184,168,7,262.2,,Mohochaung Mine,Shan,Lead And Silver,23°27',97°30',,,Shan (North),,TGB-184-7,23.450000,97.500000,,,,,8ea38fa76a489c3813255961815da5b46ade75bcbdfec9fb3a3c512f7424a7c8
+184-8,184,168,8,292.0,,Nam Un,Shan,Lead And Silver,23°27',97°35',,,Shan (North),,TGB-184-8,23.450000,97.583333,Activity review,workings,Workings in dolomitic rock. Compare the second Nam Un entry.,workings,40ae2e2e3c1a00d9b92635e9b3c55b32e06f0cc67f1246683722860d97df84b4
+184-9,184,168,9,311.0,187,Nam Un,Shan,Lead And Silver,"23°53'30""","97°55'40""",,,Shan (North),,TGB-184-9,23.891667,97.927778,Activity review,workings,Old mine in quartzite. Sharing the Nam Un name does not settle identity.,,fa9eefc11a7b37bcb35d8b567da61bcd37857e67600b26a4bffd77d6e1ccccbd
+184-10,184,168,10,329.8,188,Pan Maw,Shan,Lead And Silver,"22°49'30""","97°42'30""",,,Shan (North),,TGB-184-10,22.825000,97.708333,Activity review,workings,Abandoned pits and a trench. Galena in calcite.,,528ca858e02558959033dfb09b9820e28ce82ee6cb861b8022c8bbbdb12c37a0
+184-11,184,168,11,349.5,189,Bawsaing,Shan,Lead And Silver,20°57',96°46',,,Shan (South),,TGB-184-11,20.950000,96.766667,Activity review,district,Theingon and Ywahaung are separate mine names in an area account. No additional pins.,,f9d8e1831c2863d5f30000fa65630aa624765d5fbe57b13c6ae73295a8da14f9
+184-12,184,168,12,443.0,190,Kyawk Tap,Shan,Lead And Silver,20°5r,96°49',20°51',,Shan (South),,TGB-184-12,20.850000,96.816667,,,,,1afb83df7e0d1ec0ad25dffa0c2f87f05adebe021c18c728cf7909c60914263b
+184-13,184,168,13,463.0,191,Mobyataung,Shan,Lead And Silver,20°44',96°50',,,Shan (South),,TGB-184-13,20.733333,96.833333,,,,,946287de5c7b217ad8534960433ed84ea9ea024971453f2a9f99061dc9dbeef7
+184-14,184,168,14,481.8,,Mong Shawk,Shan,Lead And Silver,20°35',96°57',,,Shan (South),,TGB-184-14,20.583333,96.950000,,,,,8782f93b2230077b770bbc71b4947745ccb9d1090d22a6c727913b084cd696a2
+184-15,184,168,15,501.5,,Taungba,Shan,Lead And Silver,20°50',96°49',,,Shan (South),,TGB-184-15,20.833333,96.816667,Reported output,quantity,"The 1956 figure of 36 tons refers to ore, with no contained metal mass given.",Worked,313d09b5018ca03fbf799fdf4ce63ef72a457c9c18946eb878706fee07f591fa
+185-1,185,169,1,86.5,192,Myenigon,Shan,Lead And Silver,21°06',"96°48'40""",,,Shan (South),,TGB-185-1,21.100000,96.811111,,,,,41611949efdfdf4a655275ee49cda2ad7c1b294333d893577ea89bfad07155a6
+185-2,185,169,2,117.0,193,Namkam Area,Shan,Lead And Silver,"20°44'30""","97°30'30""",,,Shan (South),,TGB-185-2,20.741667,97.508333,,,,,b088696df9e8c4f9ad702bb85bbe1e1dd345ec6c5552789dd35bfacd6f51860d
+185-3,185,169,3,146.0,194,Alechaung,Shan,Lead And Silver,21°00',96°33',,,Shan (South),,TGB-185-3,21.000000,96.550000,Activity review,workings,Old workings near galena veins.,workings,1a4dacb02c33dc3d007e4ea0ebae965f1894ed0db4b3558d1ab5a66d6941b6b5
+185-4,185,169,4,165.0,195,Aungban,Shan,Lead And Silver,21°16',"96°25'10""",,,Shan (South),,TGB-185-4,21.266667,96.419444,Activity review,stock,"Hand-sorted ore near a pit, 20 tons. Treat as a stock observation.",,222b213925c83d0c704d19eb54a15dfd270f38688d9688d0040203b198c513c1
+185-5,185,169,5,183.0,,Dokto-Ye,Shan,Lead And Silver,"21°16’20""",96°25',,,Shan (South),,TGB-185-5,21.272222,96.416667,,,,,8a9ccc802472f3c604a753fc0a4e0391a87b8300541f54fee691331e86e24036
+185-6,185,169,6,202.0,,Yondaung,Shan,Lead And Silver,"21°22'32""","96°24'22""",,,Shan (South),,TGB-185-6,21.375556,96.406111,,,,,c37367ad26ff0145d711e1908d7ab80e0b19beb4cbc90e1b172dfbb942077c7d
+185-7,185,169,7,220.8,196,Kyingyioke,Shan,Lead And Silver,20°37',96°40',,,Shan (South),,TGB-185-7,20.616667,96.666667,Activity review,workings,Older workings with galena and barite.,workings,6ad3773bc0b240ea12007978616b0a617a53ad3057edadf6b397c6e5b3fad94f
+185-8,185,169,8,239.5,,Kyauktaga,Shan,Lead And Silver,20°38',96°39',,,Shan (South),,TGB-185-8,20.633333,96.650000,Activity review,workings,Pit described as abandoned.,,23e84236960bab46bec367cfcb5e53d8acd246eee846440aa99974c03fed3557
+185-9,185,169,9,258.0,,Shwe Lyan and Yeboke,Shan,Lead And Silver,20°36',96°41',,,Shan (South),,TGB-185-9,20.600000,96.683333,,,,,f62d57e9996177874bea9af1e04749b2ae563f0c3bc59176df83331a1f57afd5
+185-10,185,169,10,286.5,197,Yesin Taung,Sagaing/ Shan,Lead And Silver,22°55',96°19',,,Mandalay,Check division,,,,Activity review,workings,Earlier silver workings. Do not assign all associated metals as products.,workings,564b4b2e37a4fb880f59a0a3671af4e18f97a414926ac85ad695ad1a20f79b84
+185-11,185,169,11,326.5,(61),Payagyi and Kanbauk mines,Thanin- tharyi,Lead And Silver,14°36',98°03',,,Tanintharyi,,TGB-185-11,14.600000,98.050000,,,,,539f8ebcc7923d6d46a06dfa02086b9d08ff97e0c8c50e9643fa9057dd902d7b
+185-12,185,169,12,355.0,198,Uthayan,Thanin- tharyi,Lead And Silver,14°22',98°10',,,Tanintharyi,,TGB-185-12,14.366667,98.166667,,,,,f1e1dda027dcfd46f83ac88aac7ec20e1867c25d8c517c4252a33ee70b9028c4
+185-13,185,169,13,384.8,199,Hopang,Shan,Lead And Silver,23°25',98°45',,,Shan (North),,TGB-185-13,23.416667,98.750000,,,,,79a0ff663a2f4e38171f75dff763368556e0622ee9c1ccd1b8bf67d251d4d4b9
+185-14,185,169,14,402.8,,Pang Long,Shan,Lead And Silver,23°15',98°47',,,Shan (North),,TGB-185-14,23.250000,98.783333,Activity review,processing,Slag dump. Smelting evidence cannot establish the source mine.,,266b4e89e8754a2cf488cc86bf2ffcaeb2b21f11e2a3c7c54a0c39fe58e84182
+185-15,185,169,15,432.2,200,Law-Yan-Tee,Shan,Lead And Silver,23°19',98°55',,,Shan (North),,TGB-185-15,23.316667,98.916667,,,,,a2771082dbb17432b872160f1c564986516580bd1aaadd9a281283a25d456cd8
+185-16,185,169,16,472.2,,Lufang Mines,Shan,Lead And Silver,23°15',98°53',,,Shan (North),,TGB-185-16,23.250000,98.883333,Activity review,workings,Previous workings at a lead and zinc occurrence.,workings,92d6f4d38d0bac377c55edabd8f2230b99217bbc77148280fff551b92618b7fe
+186-1,186,170,1,92.2,,Pan Kawp,Shan,Lead And Silver,23°21',98°50',,,Shan (North),,TGB-186-1,23.350000,98.833333,Activity review,district,"Adits and trenches, slag and nearby Kat Maw lead mines. The entry may describe multiple places.",adits,fa32f276fa1cdb89c78b44a93b3b82389a952086b166b71603251badedba13b7
+186-2,186,170,2,123.5,201,Chaungbya,Mandalay/ Shan,Lead And Silver,20°23',96°23',,,Mandalay,,TGB-186-2,20.383333,96.383333,,,,,2a777942ab77a9df54b5b431377e6ea38e66987a8ee19c2e9fcfdd686a776f0f
+186-3,186,170,3,153.0,,Dathwe,Mandalay/ Shan,Lead And Silver,20°25',96°22',,,Mandalay,,TGB-186-3,20.416667,96.366667,,,,,5a966f120b0ae2d7ae1ea2034a24df350d8bf86100370f5d2e5ea57752460bad
+186-4,186,170,4,182.5,,Kundaw,Mandalay,Lead And Silver,20°12',96°19',,,Nay Pyi Taw,Check division,,,,,,,,c31c7044076fd8b2e326f03f6e3cf4753671385873829b0550c89baacedd4272
+186-5,186,170,5,202.0,,Sedo,Mandalay,Lead And Silver,20°18',96°18',,,Nay Pyi Taw,Check division,,,,,,,,b4e407292252bac7e407b43888ffad8b1116e7b972b8321bf98820929d80a6d9
+186-6,186,170,6,220.5,,Ye-U,Mandalay,Lead And Silver,20°22',96°16',,,Mandalay,,TGB-186-6,20.366667,96.266667,,,,,48cc739643d95740004735a14e91a0bcc5c54b3a9b73871b4329054746b5cb87
+186-7,186,170,7,239.5,(69),Kyatpye,Shan/ Mandalay,Lead And Silver,"20°08'30""",96°20',,,Nay Pyi Taw,Check division,,,,,,,,415706d6e25bb7a25d3160a700c9c983cd55ede55a1571e2b1ab8c34e7ce81f2
+186-8,186,170,8,268.5,202,Mount Pima,Shan/ Mandalay,Lead And Silver,20°40',"96°21""",,,Mandalay,Degree or minute mark ambiguous,,,,Activity review,quantity,Mining in 1890 and reopening in 1966. The production statement includes 2463 and 143 tons without a clear split.,Mined production,6e14cb82be2ce612c4f8b064ee653620214becc418aee35eaf67b9d88323041a
+186-9,186,170,9,309.5,,Phaungdaw,Shan/,Lead And Silver,20°39',96°19',,,Mandalay,Check division,,,,Activity review,workings,Adits and rail infrastructure at old workings.,workings adits,4646f0daea375333a72deb6be685a1698e9afceaa663c9a09c54d745d2a4745d
+186-10,186,170,10,338.5,(45),Sagyin Area,Sagaing,Lead And Silver,"24°06'30""",95°37',,,Sagaing,,TGB-186-10,24.108333,95.616667,,,,,ece513dd82fa635863b16146c0f7a431e2a0b6c257985825b166d49a18b329b3
+186-11,186,170,11,357.2,203,Ban Mauk,Sagaing,Lead And Silver,24°23',95°54',,,Sagaing,,TGB-186-11,24.383333,95.900000,,,,,512e995146899fa29ba161fb33ac9c6fa86fe729067b273dafd80be8115d14a6
+186-12,186,170,12,375.5,(74),Kyaukpazat,Sagaing,Lead And Silver,24°06',95°54',,,Sagaing,,TGB-186-12,24.100000,95.900000,,,,,c95588e92103334b2f1881607bafcea6c7616b4c4a25fab5ab2705da99709b9d
+186-13,186,170,13,395.8,(25),Ayin Taung,Kayin,Lead And Silver,16°00',98°24',,,Kayin,,TGB-186-13,16.000000,98.400000,,,,,6ff466a8a93b40bbfa2513d0dfd10c7f2a6d139135ece814f8acab36f865886c
+186-15,186,170,15,437.2,204,De-O,Shan,Manganese,23°01',96°21',,,Shan (North),,TGB-186-15,23.016667,96.350000,,,,,d4054a589c20cfe89416aba6a41872d17bc50b2ac8502604de1aef316a0e46d2
+186-16,186,170,16,457.8,(35),Tagaung Taung,Sagaing,Manganese,"23°34'25""","96°10'56""",,,Mandalay,Check division,,,,Activity review,quantity,Manganese extraction printed as 2.000 tons. Separator unresolved.,extracted Worked,01f33d1c2651f7678355a4f9efbe39c2d04d9795e77b397ddaa9ec4c04796bbc
+186-17,186,170,17,498.0,,Akmong,Thanin- tharyi,Manganese,10°14',98°39',,,Tanintharyi,,TGB-186-17,10.233333,98.650000,,,,,f1681814aad4e0b98c4b62af30c66612d3e1795d7fe7a7129d8808a1864f01be
+187-1,187,171,1,90.5,205,King Island,Thanin- tharyi,Manganese,12°29',98°25',,,Tanintharyi,,TGB-187-1,12.483333,98.416667,,,,,0594640daad93e054f677ea165749670f073a2856b27a972fb5eba98c934634b
+187-2,187,171,2,122.5,(147),Pawe (or PAYE) Island,Thanin- tharyi,Manganese,11°26',98°30',,,,Outside or ambiguous at ADM1,,,,,,,,40d8eb4f9c400e54603df697229d264c18f9e078845897ec14ddb344a7946ce9
+187-3,187,171,3,165.2,(148),Popa Areas,Mandalay,Manganese,20°55',95°15',,,Mandalay,,TGB-187-3,20.916667,95.250000,,,,,035f2011f58e0cccc04938ccdc863054fd74bef526ec1daa83d2a0b4ebd00d91
+187-4,187,171,4,183.0,206,Hopoing (Kon Nui deposit),Shan,Manganese,20°44',97°15',,,Shan (South),,TGB-187-4,20.733333,97.250000,Activity review,quantity,"The manganese account reports 5,700 tons extracted through 1956. A single assay cannot convert this into metal output.",extracted worked,6138ba8942aae5e1f08dc304f28ea579dfdf505e6b8290fdf85395fa76f18e36
+187-5,187,171,5,244.5,207,Monbyin,Shan,Manganese,21°25',96°46',,,Shan (South),,TGB-187-5,21.416667,96.766667,,,,,cf0bfd3400ef8d98f7322772c66db98ec3cd0907e02ebd049a41241c2e89d797
+187-6,187,171,6,263.2,208,Thayaya,Mandalay,Manganese,19°18',96°14',,,Bago (East),Check division,,,,,,,,e8abe876d62330f6bb3db2267645471fac9195dcb5e2395a777dcccc17e09e3c
+187-7,187,171,7,281.5,209,Heinza,Thanintharyi,Manganese,14°29',98°12',,,Tanintharyi,,TGB-187-7,14.483333,98.200000,,,,,6b6964869ab0fc4a4445024db786b2ef99a778d7856ed31b58f26c9f9bb28802
+187-9,187,171,9,318.5,210,Pwedaung,Shan,Mercury,20°57',"96°39'30""",,,Shan (South),,TGB-187-9,20.950000,96.658333,,,,,440c88674e08fd0b06608e9a727f51332f3287109f726dbfbc331586b006e01b
+187-11,187,171,11,355.2,(262),Yadanabon Mine,Thanin­ tharyi,Molybdenum,ll°17°05',99°24',11°17′05″,,,Outside or ambiguous at ADM1,,,,,,,,b4cc24da6affb8198d712f02af6bf383c7500d1db468861d8e96e6095a0abac0
+187-12,187,171,12,384.8,(290),"Sonein Mine, Wagon North Mine",Thanin­ tharyi,Molybdenum,14°11',98°24',,,Tanintharyi,,TGB-187-12,14.183333,98.400000,,,,,75b177d7f855fd429a4a86a98567da9a682b6fee07a78f04e28a25bff8f0f1d8
+187-13,187,171,13,423.8,(303),Kadantaung Mine,Thanin­ tharyi,Molybdenum,14°04',98°26',,,Tanintharyi,,TGB-187-13,14.066667,98.433333,,,,,d3dc394d1c0baced11ec6d68454b09689fe4629ca24949998a24b82ba4e4d653
+187-14,187,171,14,452.8,(304),Zinba Mine,Thanin­ tharyi,Molybdenum,14°38',98°12',,,Tanintharyi,,TGB-187-14,14.633333,98.200000,,,,,414e1a70acaffb6a6055e041f07398ea6485c95d4a766c3e231cf71fbdc57325
+187-15,187,171,15,483.2,(309),Kabalangwe,Kayin,Molybdenum,18°27',97°00' (?),,,,Missing or uncertain coordinate,,,,,,,,3dfbaeba33bd98f58e295694fe313fa1188c3273d90dc496403985ba3403d5d2
+187-16,187,171,16,501.8,,Tinyudaung,Shan,Molybdenum,"20°02'30""","96°26'30""",,,Nay Pyi Taw,Check division,,,,,,,,3a3624aa3de1706a4c7dba14050875ecca9ed0e1ce0b8f9562b7c5d0ed428b16
+188-1,188,172,1,93.5,212,Shangalon,Sagaing,Molybdenum,"23°42'30""",95°31',,,Sagaing,,TGB-188-1,23.708333,95.516667,,,,,ff1ffee2c5b0017ec9d570f2cc2be06d3f570682e6e2a330ead5bbe268752299
+188-3,188,172,3,131.0,217,Sanlaik,Kachin,Nickel,25°09',96°10',,,Kachin,,TGB-188-3,25.150000,96.166667,,,,,8d05cc359c81622ce3c6a98e459fe2f51236231c697b8ad612a2e6bd3ed512d7
+188-4,188,172,4,150.0,218,Tagaung Taung,Sagaing,Nickel,"23°34°25""","96°10'56""",,,Mandalay,Check division,,,,Activity review,quantity,"Extraction of 1,390 tons appears alongside a much larger reserve. Keep these categories separate.",extracted worked,9c41320025fecc50369e0bbbced0a55f4bc5e468c621bdde84ee35c4b0c00f2c
+188-5,188,172,5,177.0,(168),Singu,Shan,Nickel,22°29',96°08',,,Mandalay,Check division,,,,,,,,e09b12cb90c47ad9b0904f13d0cecac3d7470164e68fea0b3f10f9dc3c168e4c
+188-6,188,172,6,194.5,219 (43),Mwetaung,Chin,Nickel,23°25',94° ...,,,,Missing or uncertain coordinate,,,,,,,,5756a0585b08e729213abcf9d8ff19f17204b8403de54d66e63b08a514fa839e
+188-8,188,172,8,241.2,220,Meza River,Sagaing,Platinum,24°08',96°04',,,Sagaing,,TGB-188-8,24.133333,96.066667,,,,,a4d3ebc1d6594f593d350e595584ad5d5a5002201d49535cdfcf8a58b3743d2f
+188-9,188,172,9,260.0,221,Kani,Sagaing,Platinum,22°27',94°53',,,Sagaing,,TGB-188-9,22.450000,94.883333,,,,,7969ea86a539fa0f804fbd73c0310eeae806f28a757a2b806c1107533acb365c
+188-10,188,172,10,287.5,(9),Russel island,Thanin- tharyi,Platinum,10°15',98°15',,,Tanintharyi,,TGB-188-10,10.250000,98.250000,,,,,30531062aa3da4b61a949a8ac641ab71081892049c50cde4d287c176e631b996
+188-11,188,172,11,316.5,(101),Hamon,Kachin,Platinum,25°35',96°16',,,Kachin,,TGB-188-11,25.583333,96.266667,,,,,76d24f345d09014ad87b5affb1e0a5df39d17d8b2648c2784edf5bf61485d5b6
+188-12,188,172,12,333.8,(274),Heinda basin,Thanin- tharyi,Platinum,"14°08'26""","98°26'26""",,,Tanintharyi,,TGB-188-12,14.140556,98.440556,,,,,04696c97cfdb4d58b609502fa351f352725e982bad86b83b418ce16eb758c606
+188-14,188,172,14,379.0,(262),Yadanabon Mine,Thanin- tharyi,Radioactive Minerals,"11°17'05""",99°17',,,Tanintharyi,,TGB-188-14,11.284722,99.283333,,,,,5865b9acb44c4ed12cd2daf3afa67979bbb222cc057629a566dd159b7d023bc3
+188-15,188,172,15,419.2,(157),Pangpet area (see iron),Shan,Radioactive Minerals,"20°44'30""","97°06'30""",,,Shan (South),,TGB-188-15,20.741667,97.108333,,,,,8b77f6d6f817872b64a484d31cf1e402552a53ca5283c2f684f6ef75419d8799
+188-16,188,172,16,448.0,222,Mogok area,Shan/ Sagaing,Radioactive Minerals,"22°54'30""",96°30',,,Mandalay,Check division,,,,,,,,eb3d6e1a7efb83fbbc9d90492b2824e50af21dd056753f6c451b70876b1bf45b
+188-17,188,172,17,476.8,223,Sakagyi,Sagaing,Radioactive Minerals,"22°55'58""",96°13',,,Mandalay,Check division,,,,,,,,c04dcbc55e879985527e44a4bdead930729c6177cc43dbea2a52c80a20f448ec
+188-18,188,172,18,505.5,224,Kanbauk,Thanin- tharyi,Radioactive Minerals,14°36',98°03',,,Tanintharyi,,TGB-188-18,14.600000,98.050000,,,,,600be64b912851c69f2a548bffc1701eec06a6888c6ce53473d938444b21bed8
+189-2,189,173,2,102.5,213,Bilugyun and Kyaikkami Beach,Amherst - Kyaikkami district,Rare Earth (Monazite),16°20',97°27',,,,Outside or ambiguous at ADM1,,,,,,,,03cc69c8b162ab2d62e0499ef188f5b0f1bd1b73ba4c473978aad405a915e141
+189-3,189,173,3,140.8,,Lamawpyin and Shwedu Chaung,Mergui district,Rare Earth (Monazite),,,,,,Missing or uncertain coordinate,,,,,,,,5f156d6e540b4a18d066c67d894a642933cc0967b43f50fac59d0c88569bcbd5
+189-4,189,173,4,180.8,(262),Yadanabon Mine,Thanin- tharyi,Rare Earth (Monazite),"ll°17'05""",99°17',11°17′05″,,Tanintharyi,,TGB-189-4,11.284722,99.283333,,,,,203140b453351c55166286d2cc58b0e7cdd848bc4f756daa4d1ccad00abfda16
+189-5,189,173,5,207.5,214,Mong Kung,Northern Shan State,Rare Earth (Monazite),22O51',96°46',22°51′,,Shan (North),,TGB-189-5,22.850000,96.766667,,,,,d766ced6af002d6cd715c16e62ebe5ac2e3de96fc5389dacecee50a6df66868b
+189-6,189,173,6,235.5,215,Wan Hapalam,Shan,Rare Earth (Monazite),21°32',97°18',,,Shan (South),,TGB-189-6,21.533333,97.300000,,,,,870b64234c3905c1bb7f824add520bf65d0c10005dda10c368e2d1e41d964a4b
+189-7,189,173,7,275.2,(275),Heinze basin,Tavoy district Thanin- tharyi State,Rare Earth (Monazite),14°36',98°03',,,Tanintharyi,,TGB-189-7,14.600000,98.050000,,,,,d53b95a614e41911e589f2a40c759ddbfa58422f3e9d3eb81a1274ad1a0d24f9
+189-8,189,173,8,324.5,216,Kyan Chaung,Tavoy district Thanin- tharyi State,Rare Earth (Monazite),13°30',98°20',,,,Outside or ambiguous at ADM1,,,,,,,,0b7bd39abd90ff349ac79ee45d60e8e1890fcdd1e6871ebf1f46b9169a714be6
+189-10,189,173,10,390.8,225,Nyaungbinywa,Kachin,Sulfur,25°15',96°21',,,Kachin,,TGB-189-10,25.250000,96.350000,,,,,b2371b4d17c21d078428146844ab7c1d11ed4457dd44356872eee271780f06b9
+189-11,189,173,11,408.8,226,Kyin,Magway,Sulfur,21°38',94°19',,,Magway,,TGB-189-11,21.633333,94.316667,,,,,665d01b984945ba34b3ccbdb6d4a923293185144a51f24af06c34c25205c8408
+189-12,189,173,12,426.2,227,Sobya,Magway,Sulfur,21°45',94°17',,,Magway,,TGB-189-12,21.750000,94.283333,,,,,f05a2e11335f85c92d18747b0b80fd12c3aa03841156844529b9cc0bfb6bb19e
+189-14,189,173,14,472.0,(203),Banmauk,Sagaing,Tellurides,24°23',95°54',,,Sagaing,,TGB-189-14,24.383333,95.900000,,,,,2e7f5ec0f6009b41a2f4936bf886a309c93b920df6ff56f361cbf8f86b695e7f
+189-16,189,173,16,507.8,(136),Sumpawng,Kachin,Titanium,26°04',"97°53'30""",,,Kachin,,TGB-189-16,26.066667,97.891667,,,,,3c6a617281269a97276e2817cade40604286e01deff901d412ef383a286c16c5
+190-2,190,174,2,107.5,228,Belugyun Island,Mon,Tin And Wolfram,16°21',97°33',,,Mon,,TGB-190-2,16.350000,97.550000,,,,,12635ec922bcc1173d1393ebe77dfef9eb0284abad509bbe26ac5e98082486ba
+190-3,190,174,3,128.5,229,Dawna Range,Kayin,Tin And Wolfram,17°03',98°08',,,Kayin,,TGB-190-3,17.050000,98.133333,,,,,cc767d004a343bda8c7eb41ea796b467d5192b113e581f9a8a99ad643895bbfb
+190-4,190,174,4,157.2,230,Sabedaung and Pyetkaywe Taung,Mandalay,Tin And Wolfram,21°33',96°18',,,Mandalay,,TGB-190-4,21.550000,96.300000,,,,,7e894226314807d9a6fcebb9a5f1bc32675301bcedb77668f64dd9333327a697
+190-5,190,174,5,197.0,231,Lethagon,Mandalay,Tin And Wolfram,21°01',96°12',,,Mandalay,,TGB-190-5,21.016667,96.200000,,,,,5c6bb48af150241c1afac69df455ab52ffbe8b964a037e8c610645154543236c
+190-6,190,174,6,225.0,232,San Ye Mine,Mandalay,Tin And Wolfram,"21°07’30""",96°21',,,Shan (South),Check division,,,,Activity review,exploration,Prospecting pit with wolfram. Recovery unconfirmed.,,5e27467a773bddad3e779002d309bc367e7af6c78b5198f31c51968bc41bb0fe
+190-7,190,174,7,243.0,,Nyaungyat,Mandalay,Tin And Wolfram,21°06',96°21',,,Shan (South),Check division,,,,,,,,1248e1429ef3dab272fa76867dd4e16d505b905b46660c2c38eb4a9ee7e81277
+190-8,190,174,8,272.5,233,Thwingyaung,Mandalay,Tin And Wolfram,21°06',96°13',,,Mandalay,,TGB-190-8,21.100000,96.216667,Activity review,workings,Earlier wolfram workings.,workings,00e24b7536c09559f6573e0d35110713dbab2b702e0c3225780abe7dd82fc5c5
+190-9,190,174,9,290.2,234,Banhuni,Thanin- tharyi,Tin And Wolfram,10°44',98°45',,,Tanintharyi,,TGB-190-9,10.733333,98.750000,Reported output,,,production,877826534cfce3dd0cfef4ec2efdf228c8d7df4a9ba6dfb17a2a9b728335937b
+190-10,190,174,10,318.5,235,Bokpyin Area,Thanin- tharyi,Tin And Wolfram,11°44',98°50',,,Tanintharyi,,TGB-190-10,11.733333,98.833333,Activity review,extraction,Modest rainy season output near Tuttwe. Approximate quantity only.,produced,ee1aaac6bc785163247a27bc8403ba62e062aedfcb80346581cb5a9322cd8829
+190-11,190,174,11,369.8,236,Checking Mine,Thanin- tharyi,Tin And Wolfram,"10°16'20""",98°36',,,Tanintharyi,,TGB-190-11,10.272222,98.600000,Activity review,rate,Monthly mixed tin and tungsten concentrate label without a legible number.,,55ab144e074485e4e222349fe2940115474cc57fb1c1bfb5d00917c96ae00483
+190-12,190,174,12,398.2,237,Davies Island,Thanin- tharyi,Tin And Wolfram,9°48',98°04',,,,Outside or ambiguous at ADM1,,,,Reported output,,,Production,86658bd3f29f6199d5756ed39f9d62090ca46074a6bcd9dc02ca0b33e2b239f5
+190-13,190,174,13,427.8,,Hangapru,Thanin- tharyi,Tin And Wolfram,11°01',98°50',,,Tanintharyi,,TGB-190-13,11.016667,98.833333,,,,,3652130ede5a12864696eb520c7244dc51c84828d29b773ce673255095a14291
+190-14,190,174,14,457.5,239,Hosankong,Thanin- tharyi,Tin And Wolfram,11°31',99°12',,,Tanintharyi,,TGB-190-14,11.516667,99.200000,,,,,e6929f063a3135fc07bd670e756e2ee16b056eead5face00f36713f383491157
+190-15,190,174,15,485.0,240,Karathuri,Thanin- tharyi,Tin And Wolfram,10°56',"98°48'30""",,,Tanintharyi,,TGB-190-15,10.933333,98.808333,Reported output,quantity,The 246 tons of tin concentrates cover the entire 1938–1959 interval.,production,ccea3f699a24eaed87d9dbdfffc5679911b819cc72567f5e1fcf75f1f1629947
+191-1,191,175,1,87.5,241,Kazat,Thanin- tharyi,Tin And Wolfram,12°13',98°47',,,Tanintharyi,,TGB-191-1,12.216667,98.783333,Activity review,workings,Alluvial tin working below pegmatite.,workings,41a6aa27ba1e5a68274e5231e398cc1472eabf8a0bd3f7a09c6ac59e8cc91621
+191-2,191,175,2,117.0,,Yamon Chaung,Thanin- tharyi,Tin And Wolfram,12°13',98°47',,,Tanintharyi,,TGB-191-2,12.216667,98.783333,Reported output,quantity,The 1939 tin concentrate figure is attributed to Island Tin Syndicate.,produced,ccdafe0ef4302eeb6ad0e15ca40bfc36880474a3302e91a9fe91080dc0eec795
+191-3,191,175,3,146.2,242,Khe Chaung (Monoron Mines),Thanin- tharyi,Tin And Wolfram,11°37’24',"99°04'24""",,,Tanintharyi,,TGB-191-3,11.623333,99.073333,,,,,050fa88a50edd4a11f2cf0190a5fcd002d247b9769075df42a13b932e522061f
+191-4,191,175,4,185.0,243,King Island,Mergui Ar­ chipelago Thanin- tharyi,Tin And Wolfram,12°27',98°15',,,,Outside or ambiguous at ADM1,,,,Activity review,workings,Small tin workings.,workings,1756b26881d11417aef5e72762753ef92cf4d91548b4621845b187a7717e76c3
+191-5,191,175,5,235.2,244,Kissering Island,Thanin- tharyi,Tin And Wolfram,11°37',99°18',,,Tanintharyi,,TGB-191-5,11.616667,99.300000,,,,,02df5722f7e743656ceff7dffb9371012925ffe8a196d9d3d3efe39ac41126cb
+191-6a,191,175,6,263.0,245,Kyein Chaung Mine,Thanin- tharyi,Tin And Wolfram,11°58',"99°18'30""",,,Tanintharyi,,TGB-191-6a,11.966667,99.308333,Activity review,shared,"Shared 1959 line with Thandaung. Wet season 1–1½ tons of tin concentrate, dry season about 1,500 pounds. Allocation unresolved.",,5ac7ff785a7d59d116c53322e6b9d73f607cefe2f1b286af838ed945628f9ca7
+191-6b,191,175,6,263.0,245,Thandaung Mine,Thanin- tharyi,Tin And Wolfram,"11°57'30""","99°19'30""",,,Tanintharyi,,TGB-191-6b,11.958333,99.325000,Activity review,shared,See 191-6a. One shared seasonal report across two mine names. Do not duplicate the quantities.,,5ac7ff785a7d59d116c53322e6b9d73f607cefe2f1b286af838ed945628f9ca7
+191-7,191,175,7,302.5,246,Lenya River,Thanin- tharyi,Tin And Wolfram,11°28',99°02',,,Tanintharyi,,TGB-191-7,11.466667,99.033333,Reported output,quantity,Alluvial workings. Visual check of the fraction on PDF 191 gives 8½ tons.,workings,03a2fa15eb187025b075583270f3c05128d2ef2e6266d65df963e985669f76f2
+191-8,191,175,8,340.8,247,Meliwun Mines,Thanin- tharyi,Tin And Wolfram,10°14',98°39',,,Tanintharyi,,TGB-191-8,10.233333,98.650000,Activity review,quantity,The 31 tons of reported tin concentrate came from alluvium east of the veins. Year unspecified.,Production,e8b6008c4dd7f5353d72b686765dc2422b3deeaf4211243bb58f67690cb336ac
+191-9,191,175,9,391.2,248,Migyaung Chaung,Thanin- tharyi,Tin And Wolfram,11°25',98°46',,,Tanintharyi,,TGB-191-9,11.416667,98.766667,,,,,ba0fbbc38c20755396ee024802102b8a918eda0a2273de58b5d4925660910c9a
+191-10,191,175,10,420.2,249,Naungbwa Kwin,Thanin- tharyi,Tin And Wolfram,"11°5r30""","99°22'30""",11°51′30″,,Tanintharyi,,TGB-191-10,11.858333,99.375000,,,,,205e9b85ef8cfeeffaac1b27199e8213be10d66c284e174474e0576c80ac9c33
+191-11,191,175,11,448.8,250,Ngawun River,Thanin- tharyi,Tin And Wolfram,12°10',99°08',,,Tanintharyi,,TGB-191-11,12.166667,99.133333,,,,,bf521c6d3570a377fd6db47608b5a8a6e0f224ced5c3376f7f588bbc72516c71
+191-12,191,175,12,476.8,252,Palauk river,Thanin- tharyi,Tin And Wolfram,13°16',98°44',,,Tanintharyi,,TGB-191-12,13.266667,98.733333,Reported output,,,,3cc8ea1747a21a673fd218069b0663226fc7fdb805e9ffa7387514dd59cef78e
+192-1,192,176,1,91.8,253,Palaw Area,Thanin- tharyi,Tin And Wolfram,12°55',98°40',,,Tanintharyi,,TGB-192-1,12.916667,98.666667,Reported output,,,,b9bbaa6f5ab9af8a89fac0bf3187efe10f0947e89abdf208f07d332181763e62
+192-2,192,176,2,148.0,254,Pa Pula Basin,Thanin- tharyi,Tin And Wolfram,12°47',98°3r,,98°31',Tanintharyi,,TGB-192-2,12.783333,98.516667,Activity review,extraction,Mining of cassiterite is explicit.,mined,a46b38542c6da4469d9475e39158ecb1bc161ff57a66e014371584deb82b6fff
+192-3,192,176,3,177.0,255,Pula Boda,Thanin- tharyi,Tin And Wolfram,10°30',98°13',,,Tanintharyi,,TGB-192-3,10.500000,98.216667,,,,,ef6406f07b94807b8bcc51b8b81b2259f467993fda73057f8db4b1f39776f78a
+192-4,192,176,4,207.0,256,Spider Island,Thanin- tharyi,Tin And Wolfram,13°10',98°32',,,,Outside or ambiguous at ADM1,,,,,,,,f662a004b902da9636ec00228ad671d53f9bf4b18ff4672cc1e6ebdeb534763b
+192-5,192,176,5,236.2,257,Tagu,Thanin- tharyi,Tin And Wolfram,12°16',99°04',,,Tanintharyi,,TGB-192-5,12.266667,99.066667,Reported output,,,production,7f10a7ec1be129883bdd943c3a03c18e1b666cb25d0198afda1da1025964c869
+192-6,192,176,6,277.5,258,Taungtanet,Thanin- tharyi,Tin And Wolfram,11°08',98°44',,,Tanintharyi,,TGB-192-6,11.133333,98.733333,,,,,b01dfd93c9a2577a5ef979f70815a64c76852db559c4777e68adcfff0fb29064
+192-7,192,176,7,307.0,259,Thabawleik,Thanin- tharyi,Tin And Wolfram,12°01',99°16',,,Tanintharyi,,TGB-192-7,12.016667,99.266667,Reported output,,,production Dredging Production,d02f4d843df24106fb6f72eb5c8daf7752b17784db6a009c8626eb565ae5a0ed
+192-8,192,176,8,347.0,260,Theindaw Area,Thanin- tharyi,Tin And Wolfram,12°20',99°10',,,Tanintharyi,,TGB-192-8,12.333333,99.166667,Reported output,,,production,553a23c4352aced9fc875a5f760fe4a65c7cca527aff79078055240106a5b4df
+192-9,192,176,9,377.5,261,Thein Kun Chaung,Thanin- tharyi,Tin And Wolfram,11°52',99°29',,,Tanintharyi,,TGB-192-9,11.866667,99.483333,,,,,84d1cd69805c3cfce928f08b1f68daeefff6aaec727a6898ed2e8f9d26d79f87
+192-10,192,176,10,406.8,262,Yadanabon Mine (Namyen),Thanin- tharyi,Tin And Wolfram,"11°17'05""",99°17',,,Tanintharyi,,TGB-192-10,11.284722,99.283333,,,,,1a4896d8f2457b729773356c8dd1e8e57e948fadf0ea066cfc15ba33f3f59aab
+192-11,192,176,11,483.2,263,Yengan,Thanin- tharyi,Tin And Wolfram,11°28',98°48',,,Tanintharyi,,TGB-192-11,11.466667,98.800000,Reported output,,,,3cc929f91994a71b5e2976796ebf2139cb9e37bccc1f362b5bba96774bf8d5b4
+192-12,192,176,12,512.2,264,Yipup,Kachin,Tin And Wolfram,24°50',96°26',,,Kachin,,TGB-192-12,24.833333,96.433333,,,,,0e11cdbbdca0a73f268ac52fe4948b5c21b6bee44de4062b948c646112976b04
+193-1,193,177,1,82.8,265,Chaw-Nee- Bauk,Shan,Tin And Wolfram,20°44',96°50',,,Shan (South),,TGB-193-1,20.733333,96.833333,Reported output,quantity,The 1956 glyph reads ½ ton of wolfram concentrate on the page.,,d9b5104431c937d0a631439a15f56bf1adb17c5f41d5d7e5d0d02a8d441698be
+193-2,193,177,2,121.2,,Palamaw,Shan,Tin And Wolfram,20°37',96°52',,,Shan (South),,TGB-193-2,20.616667,96.866667,,,,,c32ad3d2c5795bee22197f192dbece2a037335d7a869dfac4236bcf9b150ebd2
+193-3,193,177,3,159.0,266,Myinmati,Shan,Tin And Wolfram,19°39',96°38',,,Shan (South),,TGB-193-3,19.650000,96.633333,,,,,57f7979a5750c7d2fd86324acb7b3a0f478ce9811c7d1e6b92e4f7a3683f55da
+193-4,193,177,4,196.2,267,Bwabin,Thanin- tharyi,Tin And Wolfram,14°09',98°23',,,Tanintharyi,,TGB-193-4,14.150000,98.383333,Reported output,quantity,Pits and adits. A separate dry season rate is 6–10 tons per month. The 1937 product wording leaves the tin basis open.,Production adits,61b7eca7c99a9b4f2b7e48f9156719b74690109f673a099ad2222833751f34fe
+193-5,193,177,5,254.2,268,Byaukchaung,Thanin- tharyi,Tin And Wolfram,14°17',98°15',,,Tanintharyi,,TGB-193-5,14.283333,98.250000,Reported output,,,production,d22ffe0035876f06a0b29722ddfd98066c02e1185241385d226267f41dac95d6
+193-6,193,177,6,292.2,269,Central Range,Thanin- tharyi,Tin And Wolfram,14°39',98°22',,,Tanintharyi,,TGB-193-6,14.650000,98.366667,,,,,e2fa248a12b73d7f0fecc7a2171e08d212b045565e0dda55fce7dfaeff15b274
+193-7,193,177,7,318.8,270,Coastal Region- Hannpayayoke mine,Thanin- tharyi,Tin And Wolfram,,,,,,Missing or uncertain coordinate,,,,Activity review,extraction,Tin concentrate production. The occurrence of wolfram lodes does not establish recovery.,Produces,120d7f5c9c825f03e06519b2016fa65967529bf171f06fde18b2a63f91a40ba4
+193-8,193,177,8,356.2,,Sensin:,Thanin- tharyi,Tin And Wolfram,,,,,,Missing or uncertain coordinate,,,,Activity review,district,Several small mines named in the area including Kombay and Kanbauk. No separate positions.,,a6e269d1ffb12797834633855e2d1cd3b535518e480a95ad3c2fe7c306dc8300
+193-9,193,177,9,394.2,,-Dahchaung:,Thanin- tharyi,Tin And Wolfram,14°25',98°07',,,Tanintharyi,,TGB-193-9,14.416667,98.116667,Reported output,,,Produced,adbcf6f348716ab0bf3303d9c0386dd9b23da0dd41c3feb6fadf1be0d61a2589
+193-10,193,177,10,421.5,271,Dabye Chaung,Thanin- tharyi,Tin And Wolfram,14°25',98°18',,,Tanintharyi,,TGB-193-10,14.416667,98.300000,,,,,c6bd42efda4997934524acdfb24686724be81f7e9dd048054c0d44e678ef228e
+193-11,193,177,11,458.8,272,Egani,Thanin- tharyi,Tin And Wolfram,14°21',98°07',,,Tanintharyi,,TGB-193-11,14.350000,98.116667,Reported output,,,production,e142c906dc8a2c1d9e5b34ef3d25ec636f611011394878d2bf01916c3441d4f8
+193-12,193,177,12,486.8,273,Gazintaung,Thanin- tharyi,Tin And Wolfram,14°05',98°18',,,Tanintharyi,,TGB-193-12,14.083333,98.300000,Activity review,rate,"Three adits. Circa 1955 maximum about 30 t of wolfram concentrate, apparently per month.",adits,cb12da21bbc4d9b9566b1e0a72360ebc48b58da444664d3a6d54beb27778f8d2
+194-1,194,178,1,86.5,274,Heinda Mine,Thanin- tharyi,Tin And Wolfram,14°07',98°27',,,Tanintharyi,,TGB-194-1,14.116667,98.450000,,,,,342695a2f746472ec1789dc914e54ad22f7ddfc7912f35b85b1dd99a6f5e98d6
+194-2,194,178,2,155.8,,Taung-Thonlon,Thanin- tharyi,Tin And Wolfram,14°09',98°28',,,Tanintharyi,,TGB-194-2,14.150000,98.466667,Reported output,,,production,5be97a5ce46daf23c87455bbe166cd0dc5d73dae96f21f38e3413dd80dbf07ba
+194-3,194,178,3,183.8,275,Heinze basin,Thanin- tharyi,Tin And Wolfram,14°45',98°00',,,Tanintharyi,,TGB-194-3,14.750000,98.000000,Reported output,,,production dredging,603787fb9ca59519f9533d0b4ab6762fb2dbbc29a11452637ef0952079d1da8a
+194-4a,194,178,4,222.0,276,Hermyingyi Mines,Thanin- tharyi,Tin And Wolfram,14°15',98°35',,,Tanintharyi,,TGB-194-4a,14.250000,98.583333,Reported output,,,produced production,390709231d739945b8781bd290f20637961654a50d013fe17da9b8c5ec8c8252
+194-4b,194,178,4,222.0,277,Hnantazuk,Kayin,Tin And Wolfram,15°3L,98°31',15°31',,Kayin,,TGB-194-4b,15.516667,98.516667,Reported output,,,produced production,390709231d739945b8781bd290f20637961654a50d013fe17da9b8c5ec8c8252
+194-5,194,178,5,288.5,278,Kadwe Mine,Thanin- tharyi,Tin And Wolfram,14°11',98°17',,,Tanintharyi,,TGB-194-5,14.183333,98.283333,Reported output,,,production,29daf8529ec4ad4e42f3044e525bc2c6a3b6226c8dcbb707358de1e7f870c006
+194-6,194,178,6,315.5,279,Hpaungdaw,Thanin- tharyi,Tin And Wolfram,14°02',98°33',,,Tanintharyi,,TGB-194-6,14.033333,98.550000,Reported output,,,production,a7b11ff10b4a50e5dd63f04cb6408b54ade462481a842b24676b369753c886b1
+194-7,194,178,7,342.5,280,Kadwe-Padauk Area,Thanin- tharyi,Tin And Wolfram,13°35',98°25',,,Tanintharyi,,TGB-194-7,13.583333,98.416667,,,,,185f92bfcf0967c64fb14f4bb5d9a4a796413e66b29b157926d4020508c70505
+194-8,194,178,8,371.0,281,Kalonta Mine,Thanin- tharyi,Tin And Wolfram,14°19,'98°17',,,Tanintharyi,,TGB-194-8,14.316667,98.283333,Reported output,,,production,c97e5af993eee47eb6620369aa7e1a713377d962ffa369d02ae7525ea54f8e3e
+194-9,194,178,9,398.5,282,Nawlaw Chaung,Thanin- tharyi,Tin And Wolfram,"14°21'30""","98°28'30""",,,Tanintharyi,,TGB-194-9,14.358333,98.475000,,,,,8ddedd2947405bd39b293d6cef7223e091a1c85a3a36cc5ac18e180b429fb3e6
+194-10,194,178,10,426.2,283,Malawpu Chaung,Thanin- tharyi,Tin And Wolfram,14°28',98°03',,,Tanintharyi,,TGB-194-10,14.466667,98.050000,Reported output,,,production,b4661dcb5b3e62b322800c01be788b74e77448892ac83afe390d541ea1dc9ca8
+195-1,195,179,1,88.2,285,Kha Mounghla,Thanin- tharyi,Tin And Wolfram,i4°ir,98°16',14°11',,Tanintharyi,,TGB-195-1,14.183333,98.266667,Reported output,,,production,5040700d1d0cd16374a7cb6b6bc8cde1bfd9a3ae26df71da817fee0dc9c8a162
+195-2,195,179,2,117.5,286,Khat,Thanin- tharyi,Tin And Wolfram,14°08',98°20',,,Tanintharyi,,TGB-195-2,14.133333,98.333333,Reported output,,,production,3de1515b6033c66bddbbbb3a5e20efccac679fb0c014ec04d99a135ef00b678e
+195-3,195,179,3,146.2,287,Khechaung Areas,Thanin- tharyi,Tin And Wolfram,14°31',98°05',,,Tanintharyi,,TGB-195-3,14.516667,98.083333,Reported output,,,production,b45f7a0dd66843289e3f9cd50bfdd4983a858809fb09f3f91620243c412542ce
+195-4,195,179,4,186.2,,Pachaung,Thanin- tharyi,Tin And Wolfram,i4°31',98°05',14°31',,Tanintharyi,,TGB-195-4,14.516667,98.083333,Reported output,,,production,e58b1de84d23e157cf7a81911da03178f405bfd6d736774aac8f2486a673c94f
+195-5,195,179,5,215.0,288,Kyaukanya- Peinne Chaung,Thanin- tharyi,Tin And Wolfram,14°14',98°17',,,Tanintharyi,,TGB-195-5,14.233333,98.283333,,,,,0448965b7d037483b91abe3dfbb3172318cb6244e6435b579203eda061576da1
+195-6,195,179,6,265.2,,Yamazu,Thanin- tharyi,Tin And Wolfram,14°08',98°20',,,Tanintharyi,,TGB-195-6,14.133333,98.333333,Reported output,,,worked production,b4f8a13afb292942e91be32a6210ddcc19228821d4fb443e97ba2683ea231393
+195-7,195,179,7,304.2,289,Kyaukkadin- Alesakan,Mon,Tin And Wolfram,15°00',98°00',,,Tanintharyi,Check division,,,,,,,,ecc97da50af4f49d89f944483abce050f25fa0563762efc3f480a83dab003163
+195-8,195,179,8,333.2,290,Kyaukmedaung,Thanin- tharyi,Tin And Wolfram,14°10',98°26',,,Tanintharyi,,TGB-195-8,14.166667,98.433333,Reported output,,,production,da215ee36df1a4fbac807ba789fa770328ec1b7920d7ae69ac4f55fcb48832dc
+195-9,195,179,9,361.2,,Taung Pila,Thanin- tharyi,Tin And Wolfram,14°13',98°24',,,Tanintharyi,,TGB-195-9,14.216667,98.400000,Reported output,,,production,a446ef449c18da6fed8550282cbde56996837f6604905e58939d3465641fc4b2
+195-10,195,179,10,390.8,,Wagon,Thanin- tharyi,Tin And Wolfram,"14°11'30""",98°24',,,Tanintharyi,,TGB-195-10,14.191667,98.400000,Reported output,,,mining production,6c9014ef1beab643ac63d72cf7052e3475d97f66569ff2530872492e572b31cc
+195-11,195,179,11,441.5,,Wagon South and Bwabib,Thanin- tharyi,Tin And Wolfram,14°11',98°24',,,Tanintharyi,,TGB-195-11,14.183333,98.400000,Reported output,,,production,2066c5a62fb09327921a7a0ae870083e273fdc75085bb06b102bc72b3b0245bf
+195-12,195,179,12,469.8,,Letme Chaung,,Tin And Wolfram,,,,,,Missing or uncertain coordinate,,,,,,,,e80913cc0abe7f3fcb39527f328d49038e658ca485eae35afcc4338c78da36fd
+195-13,195,179,13,497.8,,Maukame Taung,,Tin And Wolfram,,,,,,Missing or uncertain coordinate,,,,,,,,bc8a020313ccbd73735cf9f6a9a08412e8e20621385ab7e31bb819f0c452cb20
+196-1,196,180,1,91.2,291,Maungme Chaung,Thanin- tharyi,Tin And Wolfram,14°10',98°15',,,Tanintharyi,,TGB-196-1,14.166667,98.250000,,,,,8a94ad6bb122d301c9df354e67f5dd00297cd0946dc1b29813e33e6b061c43d0
+196-2,196,180,2,122.8,292,Meke,Thanin- tharyi,Tin And Wolfram,13°46',98°28',,,Tanintharyi,,TGB-196-2,13.766667,98.466667,Reported output,,,production,4be2769a5ff6de42f1dca60f8ed4caa36a7ab01f5f33b297f96279f893d0a204
+196-3,196,180,3,152.2,293,Myekanbaw,Thanin- tharyi,Tin And Wolfram,14°17',98°25',,,Tanintharyi,,TGB-196-3,14.283333,98.416667,Reported output,,,production,5edb8b43103bdd378a58e226984e500133a839e510a8717085bb14cbc5b36fe5
+196-4,196,180,4,183.0,294,Nyaung Chaung,Thanin- tharyi,Tin And Wolfram,14°32',98°28',,,Tanintharyi,,TGB-196-4,14.533333,98.466667,,,,,5cf8b9e4dcb62364651186bcb5b927efe16d08437605e2e3ff80b6de1080a1bc
+196-5,196,180,5,224.2,295,Ohnbinkwin,Thanin- tharyi,Tin And Wolfram,14°37',98°00',,,Tanintharyi,,TGB-196-5,14.616667,98.000000,Activity review,workings,Tin workings.,workings,fc7350ccb3ad5683bfd762a955fa9a98aa76e78ce044a58c30ac418ef09f5435
+196-6,196,180,6,255.8,,Taung-Shun- Taung,Thanin- tharyi,Tin And Wolfram,14°36',97°59',,,Tanintharyi,,TGB-196-6,14.600000,97.983333,,,,,e7f554f3e8832418282fa4c38df850d93c8bb2fb33067418fc7685282756afc1
+196-7,196,180,7,285.5,296,Padat Chaung,Thanin- tharyi,Tin And Wolfram,14°03',98°20',,,Tanintharyi,,TGB-196-7,14.050000,98.333333,Reported output,,,production,5e3dc9932ea6ad6acab5741e03109e8f50b2b262f12d1817390771e04f7192cd
+196-8,196,180,8,316.0,,Pagaye,Thanin- tharyi,Tin And Wolfram,14°06',98°19',,,Tanintharyi,,TGB-196-8,14.100000,98.316667,,,,,51360f0e253afd5a3b3c0dbb3b2b3d0e845e158de13b4d44aa7aa33149eef412
+196-9,196,180,9,347.5,297,"Seikpyon, Myittha",Thanin- tharyi,Tin And Wolfram,14°10',98°33',,,Tanintharyi,,TGB-196-9,14.166667,98.550000,Reported output,,,production,e288b5607ff94284cc85117aa0909e9d39c9c97edeaab304207c89caa5018215
+196-10,196,180,10,376.5,,Shwe Chaung,,Tin And Wolfram,,,,,,Missing or uncertain coordinate,,,,,,,,1bcddab865fceed047e04584fc8787defa1b12cee802e66d9933f24f888d30df
+196-11,196,180,11,395.5,298,Sinbo-Sinma Mine,Thanin- tharyi,Tin And Wolfram,14°22',98°22',,,Tanintharyi,,TGB-196-11,14.366667,98.366667,,,,,d82624876e00224f922638a0c0c12c8bd657ae862abaeebdb288e00ab20319ed
+196-12,196,180,12,427.5,299,Sin The,Thanin- tharyi,Tin And Wolfram,14°16',98°12',,,Tanintharyi,,TGB-196-12,14.266667,98.200000,Reported output,,,production,9f2f06415214f9db6bc0549d3ed5b5996f7c359d494fefd7e0fe1a2d956ccbda
+196-13,196,180,13,457.5,300,Sinzeik,Thanin- tharyi,Tin And Wolfram,14°07',98°11',,,Tanintharyi,,TGB-196-13,14.116667,98.183333,,,,,f1c38f8c617cc393eff0c2bcc21d95a170e2f4148c2437e1813660fe35909d32
+196-14,196,180,14,487.0,,Talaingya,Thanin- tharyi,Tin And Wolfram,14°07',98°13',,,Tanintharyi,,TGB-196-14,14.116667,98.216667,Reported output,,,production,dba601a59b68c153ab10a54e30233dfd498a3233fe6fdbb5475833db0baefa6e
+197-1,197,181,1,85.2,301,The-Gwet-Mi ne,Thanin- tharyi,Tin And Wolfram,14°10',98°21',,,Tanintharyi,,TGB-197-1,14.166667,98.350000,Reported output,,,worked production,c522685d4f446fb75986de020c3f57bc245f13d485aa051cdbf9a233b5af2283
+197-2,197,181,2,153.0,302,Thitkado,Thanin- tharyi,Tin And Wolfram,14°17',98°19',,,Tanintharyi,,TGB-197-2,14.283333,98.316667,Reported output,,,production,14284d0c3882efbf49eb211158d1dba1b6b7c344a67f4cf4192698fa2f80ce88
+197-3,197,181,3,180.2,303,Widnes Mine,Thanin- tharyi,Tin And Wolfram,14°04',98°28',,,Tanintharyi,,TGB-197-3,14.066667,98.466667,Reported output,,,workings production,bb05925bb5eac1f654e717731a63e8041a6d0823b427065d44e972ac8c01496e
+197-4,197,181,4,247.2,304 and 305,Zinba Valley Areas,Thanin- tharyi,Tin And Wolfram,13°38°,98°10',,,Tanintharyi,Degree or minute mark ambiguous,,,,,,,,e29f93cfe3dfdc8112d228ac70e5cec8b2d6ca8f08cc2075da5f7179b56c1de8
+197-5,197,181,5,283.5,,,Thanin- tharyi,Tin And Wolfram,14°40',98°12',,,Tanintharyi,Unnamed continuation,,,,,,,,d4daec91ccae1ec90f9a93682ca185878d7f5a9fbcc10602b0322ac17dd7eaac
+197-6,197,181,6,309.8,,,Thanin- tharyi,Tin And Wolfram,14°43',98°18',,,Tanintharyi,Unnamed continuation,,,,,,,,d1864af9369b947c185b1f6a68234e589f9c53ff9e43295aa79aa6a6362e2793
+197-7,197,181,7,335.8,,,Thanin- tharyi,Tin And Wolfram,14°25',98°25',,,Tanintharyi,Unnamed continuation,,,,,,,,48d3f517bb1be683a3e6ed05d9709ee60aaf97b61eb38915dd0129e10226aaef
+197-8,197,181,8,362.2,,,Thanin- tharyi,Tin And Wolfram,14°45',98°15',,,Tanintharyi,Unnamed continuation,,,,,,,,64ec210f5fe1462e0952c84dc4f23defb63e64533eabba65a76e33db3011c65e
+197-9,197,181,9,388.2,306,Kadeik,Mon/Kayin,Tin And Wolfram,16°46',97°25',,,Mon,,TGB-197-9,16.766667,97.416667,,,,,4110f61032ef44eb8839be0ef2332b70449fdd25f47dbb095d38ef33f2e5fefa
+197-10,197,181,10,405.0,307,Htiper Area,Kayin,Tin And Wolfram,17°17',98°03',,,Kayin,,TGB-197-10,17.283333,98.050000,Activity review,district,Producing mines reported for the area. No count or individual positions.,Producing,87996443e7cc394d4e24ba5e2dcc665ef35ee57d21445ca5d62f6434457ecb69
+197-11,197,181,11,420.8,308,Zingyeik,Mon,Tin And Wolfram,16°40',97°25',,,Mon,,TGB-197-11,16.666667,97.416667,,,,,3ef0db741e4cff19332172824656bbe5edcdfc2fa416b75a757b604a70732237
+197-12,197,181,12,446.0,309,Gabelangwe,Bogo,Tin And Wolfram,"18°19'40""",96°46',,,Bago (East),,TGB-197-12,18.327778,96.766667,,,,,fc2b1e878c18262a7c29f285d024ee044364b5d7dd84091c8904c31d47e4a508
+197-13,197,181,13,473.2,,Maw-Day Mine,Bago,Tin And Wolfram,"18°19'40""",96°46',,,Bago (East),,TGB-197-13,18.327778,96.766667,,,,,da3413337b92a3162db6d546729e79c628e24a81623042508a12b452ecb4840f
+197-14,197,181,14,500.0,,Yamethin District,,Tin And Wolfram,,,,,,Missing or uncertain coordinate,,,,,,,,8dfdb1af985bdff380159852cd4f7929a2f8e1a8651a89ca1e7b374dd76f18e8
+198-1,198,182,1,93.5,310,Abdul Haqs Mine,Shan,Tin And Wolfram,"19°51'30""",96°46',,,Shan (South),,TGB-198-1,19.858333,96.766667,,,,,e33b50d7c207c5380efd29e1214eb0d3f61b18bd49f0656887c60c436145c232
+198-2,198,182,2,120.5,311,Alantaung Mine,Shan,Tin And Wolfram,19°48',96°28',,,Nay Pyi Taw,Check division,,,,,,,,0ac0f66c3077ead33d5b5be51035e0880248c1b5a197e77699cd73a086dcb2dc
+198-3,198,182,3,138.0,,Hogan Mine,Shan,Tin And Wolfram,19°49',"96°27'30""",,,Nay Pyi Taw,Check division,,,,,,,,d256c793d00fe02143c43ee520b1db7311410a0147d1afab3049015ae5a5e7f8
+198-4,198,182,4,155.5,,Gamontaung,Shan,Tin And Wolfram,19°47',96°34',,,Shan (South),,TGB-198-4,19.783333,96.566667,,,,,09c4f04d63c526a37bdaacd76c73b2b323e2712034d46055bbb2729ab32dafe3
+198-5,198,182,5,171.8,,Tunmataung Mine,Shan,Tin And Wolfram,19°51',96°28',,,Nay Pyi Taw,Check division,,,,,,,,9c726ddd0e94762a67b013cf0c90b10acd54fbf588dfdf8d649a45a0da1934eb
+198-6,198,182,6,198.5,,Kwedugyi Mine,Shan,Tin And Wolfram,19°52',96°26,,,Nay Pyi Taw,Check division,,,,,,,,a15766c6e19fb46c228a57031f69bf7c0b015e4be20889bba9340338446098d3
+198-7,198,182,7,216.0,,Yethatgon,Shan,Tin And Wolfram,19°47',96°34',,,Shan (South),,TGB-198-7,19.783333,96.566667,,,,,9025f763d604ab3a53bc8efd892bd7eefabab677a8f884ec9e1ed0aed947a56a
+198-8,198,182,8,232.5,312,Mayantaung Mine,Shan/ Mandalay,Tin And Wolfram,19°42',"96°21'30""",,,Nay Pyi Taw,Check division,,,,,,,,4d0da1b38ec9d021af0683976306b5d291ab2b7f2f36165074e473443c850ee7
+198-9,198,182,9,259.5,,Yangay Mine,Shan,Tin And Wolfram,"19°42'30""","96°32'30""",,,Nay Pyi Taw,Check division,,,,,,,,367373c6c6fe618498222fc4e1860a63abfcbd5a1f15201db0fcc063d1fc4ddf
+198-10,198,182,10,277.2,,Yedagun Mine,Shan,Tin And Wolfram,19°42',96°34',,,Nay Pyi Taw,Check division,,,,,,,,cd5f6eba8959de6ac02b5e5009b69e4ce1d46bd104c11efbbf106099b7a14f8e
+198-11,198,182,11,293.5,313,Byingyi Mine,Shan,Tin And Wolfram,19°38',96°29',,,Nay Pyi Taw,Check division,,,,,,,,623b8a8d67289b71035ffd91db7b15e574fb97dfd99c8a87ba3c85fa3e54e4f5
+198-12,198,182,12,310.0,,Hmanpya Mine,Shan,Tin And Wolfram,19°37',96°26',,,Nay Pyi Taw,Check division,,,,,,,,b87bf4d84555453871daaf324987a1973e9693e01d3dd2a5f484daf8ffa72671
+198-13,198,182,13,326.5,,Kalachaung Mine,Shan,Tin And Wolfram,19°43',96°35',,,Nay Pyi Taw,Check division,,,,,,,,18f942307346baee690d618f2e421d359d907c5be830ad7bd3bb4938f6054fec
+198-14,198,182,14,354.0,,Kansan Mine,Shan,Tin And Wolfram,19°34',"96°28'30""",,,Nay Pyi Taw,Check division,,,,,,,,aba95344486c954e83569e705f62b6e8c8571eaf0b40cd9c5cb2157be3b0288c
+198-15,198,182,15,370.5,,Ko - Inchaung Mine,Shan,Tin And Wolfram,19°42',96°37',,,Nay Pyi Taw,Check division,,,,,,,,a5e83100e4e541132101929fe67d68e5a8088659b4fb6096e9fb277787f2f13b
+198-16,198,182,16,398.5,,Padat Gyaung Mine,Shan,Tin And Wolfram,19°41',96°35',,,Nay Pyi Taw,Check division,,,,,,,,72217dab4ec84aed1fd72de5c3c586ec8440f956ebd726134232fbf40d63d517
+198-17,198,182,17,426.0,,Paunglaung Mine,Shan,Tin And Wolfram,19°44',96°36',,,Nay Pyi Taw,Check division,,,,,,,,e97ef22c33e0e68074adc49202f28bf0d0407ae0aab4f8630f5057f9fddbe690
+198-18,198,182,18,453.2,,Peinnedaik Mine,shan,Tin And Wolfram,19°44',96°36',,,Nay Pyi Taw,Check division,,,,,,,,1323fd2cf3bdf745af87c01677dd3f7a260e636e775809efcc09ec2665035ba0
+198-19,198,182,19,480.8,,Sandaung Mine,Shan,Tin And Wolfram,19°44',96°36',,,Nay Pyi Taw,Check division,,,,,,,,e19b68a7d26cf76164be93585faa94ceef2c6bd255ebe6ee914f626cc1aa63a7
+198-20,198,182,20,508.2,,U Maung Gyi Mine,Shan,Tin And Wolfram,"19°41'30""","96°38'30""",,,Nay Pyi Taw,Check division,,,,,,,,2b4fdc8e452ae436f865d41aa849450ff8c98e11463087cde731d934fff1103d
+199-1,199,183,1,80.5,314,Kunhnitkway,Mon,Tin And Wolfram,15°48',97°52',,,Kayin,Check division,,,,,,,,df18d1f0d321cddd0e1772b143eab5fe2aedba40e406dd6d3b4eeea13f90c44d
+199-2,199,183,2,108.0,315,Mawpalaw Taung,Mon,Tin And Wolfram,15°52',97°46',,,Mon,,TGB-199-2,15.866667,97.766667,,,,,d1b8039d3df3ec53d8069cd9242c20239209eba167bd0cf1da9f5e5a3bcb5d7b
+199-3,199,183,3,133.0,316,Paya,Mon,Tin And Wolfram,15°45',97°57',,,Kayin,Check division,,,,Activity review,workings,Alluvial tin workings.,workings,3179c96d5565bb2894bab930d18754b70de1f7a627b620b8754cbc84e580666f
+199-4,199,183,4,148.0,,Sakangyi,Mon,Tin And Wolfram,15O51',97°47',15°51',,Mon,,TGB-199-4,15.850000,97.783333,Activity review,workings,Small working in sedimentary rocks above granite.,working,d37a28fa94313728f26a9ca72fb25612978f0f587f7068856207f194ead163ba
+199-5,199,183,5,164.0,317,Thanbaya,Kayin,Tin And Wolfram,15°40',98°02',,,Kayin,,TGB-199-5,15.666667,98.033333,,,,,17af88a3bba65786d38f376d212f71bb769c41ed4fb75b1b485c855414be75b9
+199-6,199,183,6,180.0,318,Ye,Mon,Tin And Wolfram,15°15',97°50',,,Mon,,TGB-199-6,15.250000,97.833333,,,,,066a5b52052196908ae1006e751bb47c18a30d4a1d2344ef2d415dba52880cf4
+199-7,199,183,7,194.5,319,Mawchi Mines,Kayah,Tin And Wolfram,18°50',97°10',,,Kayah,,TGB-199-7,18.833333,97.166667,Reported output,,,extracted worked production,a81f186f348789b04c62c79e8e2be438b9ab983f077275527f61bd91d6780884
+199-9,199,183,9,282.5,(45),Sagyin Area,Sagaing,Zinc,24°06',95°37',,,Sagaing,,TGB-199-9,24.100000,95.616667,,,,,c639fb930442cc844efc81a5e9eb155cae1d341bda6dee84e2d635650693f036
+199-10,199,183,10,307.8,320,Yatha Gaunggyo,Mandalay,Zinc,21°57',96°30',,,Mandalay,,TGB-199-10,21.950000,96.500000,,,,,85674f6d09cabef2ad5d1978c5972012f84b957b68dfbda4db3927ac9d7dbf98
+199-11,199,183,11,334.0,321,Lough Keng deposits,Shan,Zinc,20°35',97°29',,,Shan (South),,TGB-199-11,20.583333,97.483333,,,,,495e725a3ceea66b8854b9d61608bee3b1b3c5e5cd88b4faae428092d87eaf39
+199-12,199,183,12,367.5,(50),Dothtar Taung,Mandalay,Zinc,21°58',96°40',,,Mandalay,,TGB-199-12,21.966667,96.666667,,,,,575e2572502d48a70f4bc4e5a4cd733c0192a0551d9642752a1a316c73776768
+199-13,199,183,13,383.8,(202),Phaungdaw,Shan/ Mandalay,Zinc,20°39',96°19',,,Mandalay,,TGB-199-13,20.650000,96.316667,,,,,a6b53e7788fcbab86213af0a61ae867feecfbac488cbd6eccf19edaab7f7cc5a
+199-14,199,183,14,408.8,,Bawsaing,Shan,Zinc,21°03,96°56',,,Shan (South),,TGB-199-14,21.050000,96.933333,,,,,73d6525c2f5321311d8d8a6184cde59610e602294eaf1dc35260fdfdbcdc5258

@@ -76,7 +76,8 @@ function mekongView(focus,{go,pick,repo}){
   const links=t.profile_links.split(' ').filter(Boolean)
   return h((t.area_name&&t.area_name!=='Not found'?t.area_name:t.province)+' · ODC '+t.key)+
    p('307 records · 164 area references. Applications, exploration and production reports coexist.')+
-   plot(t)+pin(t)+ministry(t)+(t.same_shape?warn('Same geometry as ODC '+t.same_shape+'. Identity unresolved.')+other('areas',t.same_shape):'')+
+   plot(t)+pin(t)+ministry(t)+
+   (typeof taguData!=='undefined'?taguData.agreements.filter(v=>v.area===t.key).map(v=>p(anchor('registers/tagu/agreements/'+v.key,'Compare ministry parcel '+v.key+' ↗'))).join(''):'')+(t.same_shape?warn('Same geometry as ODC '+t.same_shape+'. Identity unresolved.')+other('areas',t.same_shape):'')+
    grid([['Commodity',t.commodity],['Khmer',t.commodity_kh],['Province',t.province],['ខេត្ត',t.province_kh],['District',t.district],['Area',t.area_kh],
     ['Evidence',t.data_class],['Mining status',t.min_status],['Implementation',t.imp_status],['Source date',t.con_date],['Last update',t.last_updat],
     ['Listed ha',t.con_size_h],['Polygon ha',t.geometry_ha],['Point province',t.inside]])+

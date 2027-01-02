@@ -1,0 +1,14 @@
+key,source,locator,relation,first,second,ordered,note
+G01,tag52.pdf,"14–15 · Fig. 10B,J",Replacement,Cassiterite,Wolframite,1,Observed oxide replacement.
+G02,tag52.pdf,"14–15 · Fig. 10B,I",Fracture fill,Wolframite,Chalcopyrite,1,The sulfide fills cracks in the oxide.
+G03,tag52.pdf,"15 · Fig. 10C,K,L",Replacement,Cassiterite,Sphalerite,1,Chalcopyrite blebs also present.
+G04,tag52.pdf,15 · Fig. 10L,Replacement,Cassiterite,Chalcopyrite,1,Both sulfides can replace the same earlier oxide.
+G05,tag52.pdf,15 · text below Fig. 10,Replacement,Wolframite,Sphalerite,1,The prose names both oxides. Panel captions focus on cassiterite.
+G06,tag52.pdf,"14–15 · Fig. 10H,I",Rim replacement,Chalcopyrite,Covellite,1,Restricted to grain edges.
+G07,tag52.pdf,14 · pyrite description,Veinlets,Wolframite,Pyrite,1,Only the veinlets in massive oxide carry an order.
+G08,tag52.pdf,14 · pyrite description,Intergrowth,Pyrite,"Chalcopyrite, sphalerite, molybdenite",0,No internal order assigned.
+G09,tag52.pdf,15 · text below Fig. 10,Inferred overlap,Sphalerite,Chalcopyrite,0,The authors infer contemporaneous growth from enclosed blebs.
+G10,maas52.pdf,"12 · Fig. 14a, caption on PDF 13",Crosscutting,Metasediments,Quartz veins,1,"Adit 1 at Tagu, also called Kontapin."
+G11,maas52.pdf,12 · Mineralization,Displacement,Quartz veins,Minor faults,1,Adit 1. Offsets constrain a later event.
+G12,tn52.html,Table 2 · Early to Main,Proposed stages,"Magnetite, rutile?","Chalcopyrite, molybdenite",1,Early association tentative. Main Cu in QB stockwork and Mo in B veins.
+G13,tn52.html,Table 2 · Main to Late,Proposed stages,Main vein sets,Pyrite and further chalcopyrite,1,"Late C, QCS and D veins. Some Cu repeats in QCS. No universal sulfide order."
