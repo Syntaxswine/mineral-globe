@@ -1061,6 +1061,12 @@ __pycache__/
 
 !/Vugg-Koryak-*.csv
 !/Vugg-Koryak.json
+!/Vugg-Artigas*.csv
+!/Vugg-Artigas*.json
+!/Vugg-Artigas.md
+!/source/occurrences/artigas.py
+!/source/occurrences/artigas.js
+!/source/occurrences/check_artigas.cjs
 !/Vugg-Koryak.md
 !/Vugg-Koryak-boundary.svg
 !/source/occurrences/check_koryak_editions.py

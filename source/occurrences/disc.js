@@ -1,7 +1,7 @@
 // The disc preserves two different numbering systems. Only match IDs within a series.
 const discLayer=(()=>{
  const all=new Map(),country=new Map(),n6=new Map(),pacific=new Map(),districts=new Map()
- const tests={'':'All archive references',dFE:'North Pacific · 1997 survey',dFEL:'North Pacific · lodes',dFEP:'North Pacific · placers',dFEGap:'Districts without a core point',dFEShaft:'Valdez Creek · shafts',dFERos:'Russia · proposed parcels',dFERosGap:'Russia · parcels without a core point',dN6:'2017 · Norilsk map symbols',dProd:'MAS · producer labels',dPlant:'MAS · plant in later export',dLost:'MAS · producer ID absent later',dPit:'MAS · pit or main entrance',dMas:'MAS/MILS · all mapped',dMr:'MRDS · site records',dMany:'MRDS · several later IDs',dFar:'ID link over 10 km',dReport:'2005 · deposit tables',dW:'Tungsten records'}
+ const tests={'':'All archive references',dUYwork:'Uruguay · documented workings',dUYall:'Uruguay · all mapped survey cards',dUYgeo:'Uruguay & Brazil · geode studies',dFE:'North Pacific · 1997 survey',dFEL:'North Pacific · lodes',dFEP:'North Pacific · placers',dFEGap:'Districts without a core point',dFEShaft:'Valdez Creek · shafts',dFERos:'Russia · proposed parcels',dFERosGap:'Russia · parcels without a core point',dN6:'2017 · Norilsk map symbols',dProd:'MAS · producer labels',dPlant:'MAS · plant in later export',dLost:'MAS · producer ID absent later',dPit:'MAS · pit or main entrance',dMas:'MAS/MILS · all mapped',dMr:'MRDS · site records',dMany:'MRDS · several later IDs',dFar:'ID link over 10 km',dReport:'2005 · deposit tables',dW:'Tungsten records'}
  function unpack([keys,...a]){
   return a.map(values=>{
    const t={}
@@ -11,6 +11,7 @@ const discLayer=(()=>{
  }
  function add(rows){
   all.clear();country.clear();n6.clear();pacific.clear();districts.clear()
+  if(typeof artigasData!=='undefined')artigasLayer.add(pacific,rows)
   if(typeof koryakData!=='undefined')koryakLayer.add(pacific,rows)
   if(typeof creeksData!=='undefined')creekLayer.add(pacific,rows)
   if(typeof farData!=='undefined'){
@@ -38,6 +39,7 @@ const discLayer=(()=>{
   for(const v of unpack(discData.links))all.get(v.key).links.push(v)
  }
  function passes(k,v){
+  if(/^(UY|BRG|LC)-/.test(k)||v?.startsWith('dUY'))return typeof artigasData!=='undefined'&&artigasLayer.passes(pacific.get(k),v)
   if(k.startsWith('RN-')||v==='dFERos'||v==='dFERosGap')return k.startsWith('RN-')&&(v==='dFERos'||v==='dFERosGap'&&pacific.get(k).records==='0')
   if(k.startsWith('TAM-')||v==='dFEShaft')return k.startsWith('TAM-')&&v==='dFEShaft'
   if(v==='dFEGap')return typeof creeksData!=='undefined'&&creekLayer.gap(k)
@@ -60,6 +62,7 @@ const discLayer=(()=>{
   }
  }
  function words(k){
+  if(/^(UY|BRG|LC)-/.test(k))return pacific.get(k).words
   if(k.startsWith('RN-'))return pacific.get(k).text
   if(k.startsWith('TAM-'))return k+' '+pacific.get(k).shaft+' Tammany Valdez Creek Alaska Gold'
   if(pacific.has(k)){
@@ -83,6 +86,7 @@ const discLayer=(()=>{
   return t?'<p class="irWarn">'+esc(t.assessment+' · '+Number(t.km).toFixed(2)+' km to the survey reference. '+(t.assessment==='Location conflict'?'Do not use this point to locate a mine.':'The district can cover multiple workings.'))+'</p>':''
  }
  function card(k){
+  if(/^(UY|BRG|LC)-/.test(k))return artigasLayer.card(pacific.get(k))
   if(k.startsWith('RN-'))return koryakLayer.card(pacific.get(k))
   if(k.startsWith('TAM-'))return creekLayer.shaft(pacific.get(k))
   if(pacific.has(k)){
@@ -213,6 +217,7 @@ function discView(focus,{go,repo,pick}){
   const n=L.count(t)
   return head(t.name)+(n?p('<a href="#disc/'+esc(t.code)+'">Explore '+n+' references on Earth ↗</a>'):warn('No plotted references in this layer.'))+
    grid([['Existing inventory',t.inventory],['Yearbook IDs unplaced',t.unplaced],['MAS references',t.mas],['MRDS references',t.mrds],['2005 deposits',t.report],['Held apart',t.held]])+
+   (['UY','BR'].includes(t.code)?p('<a href="#registers/artigas/countries/'+t.code+'">Compare survey and geode coverage ↗</a>'):'')+
    head('Follow the older IDs')+p('Among the mapped MAS records')+
    grid([['Producer labels',t.historical],['Later listed as plant',t.plant],['No exact MAS ID later',t.missing]])+
    p('Across both disc tables, including held records')+grid([['No ID match',t.unmatched],['Multiple later records',t.multiple]])+

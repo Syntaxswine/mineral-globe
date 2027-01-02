@@ -1,0 +1,9 @@
+key,row,kind,type_row,host,fluid,ice,salt,salt_min,salt_max,th,th_min,th_max,retro,texture
+FI-2,2,Primary one-phase,2,Early calcite,Low salinity aqueous,-0.9 to 0,0 - 1.6,0.0,1.6,30 - 88,30.0,88.0,-29.7 to -14.8,Growth zones
+FI-3,3,Primary one-phase,2,Colourless quartz,Low salinity aqueous,-2.2 to -0.5,0.5 – 2.5,0.5,2.5,30-125,30.0,125.0,,
+FI-4,4,Primary one-phase,2,Amethyst,Low salinity aqueous,-1.7 to -0.2,0 - 2.9,0.0,2.9,16 - 60,16.0,60.0,-28.0 to -0.7,Growth zones
+FI-5,5,Primary one-phase,2,Late calcite,Low salinity aqueous,-1.8 to -0.2,0.4 - 3.1,0.4,3.1,17 - 79,17.0,79.0,-26 to -4.7,Growth zones
+FI-6,6,Pseudosecondary one-phase,6,Quartz,Low salinity aqueous,-2.4 to -0.3,0.5 - 2.5,0.5,2.5,10 - 140,10.0,140.0,-19.7 to -2.8,Deformed areas of the crystals
+FI-7,7,Pseudosecondary one-phase,6,Amethyst,Low salinity aqueous,-1.6 to –0.2,0.2 – 2.5,0.2,2.5,25-130,25.0,130.0,,
+FI-8,8,Pseudosecondary one-phase,6,Late calcite,Low salinity aqueous,-0.2 to 0,0 - 0.4,0.0,0.4,52 - 55,52.0,55.0,-27.8 to -26.4,Deformed areas of the crystals
+FI-9,9,Pseudosecondary bi-phase,9,Amethyst and quartz,Low salinity aqueous,-1.3 to 0,0 - 2.2,0.0,2.2,144 - 385,144.0,385.0,,Deformed areas of the crystals

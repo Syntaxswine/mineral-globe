@@ -1,5 +1,11 @@
 # Vugg mineral and fluid evidence
 
+## Inside the geode · a survey and a fluid test
+
+The [Uruguay and Brazil study](Vugg-Artigas.md) groups 973 DINAMIGE rows into 417 survey cards. Of 346 mapped cards, 49 describe extraction or physical workings and 44 of those lack a public core point within 1 km. An additional 71 cards stay off the globe. [Study sites](https://syntaxswine.github.io/mineral-globe/#geodes) preserve seven Brazilian mine references and ten sample positions separately. The [country ledger](Vugg-Artigas-countries.csv) does not add these references to the core.
+
+[Eight inclusion summaries](Vugg-Artigas-inclusions.csv), [six amethyst inclusion-water isotope readings](Vugg-Artigas-hydrogen.csv) and [120 bulk water fields](Vugg-Artigas-water.csv) retain different analytical scales. The [Ametista do Sul comparison](Vugg-Artigas-stages.csv) supplements the earlier scenario audit. The 160 °C starting temperature overlaps the Triz study. The 0.4 wt% proxy fits a late fluid in Gilg et al. (2014). Those are different observations. The earliest Brazilian rim fluid remains untested. No recipe changed.
+
 ## Russian mineral parcels and Kamchatka quartz
 
 The [federal proposal comparison](Vugg-Koryak.md) preserves 111 listings in 27 order appendices and 1,760 vertex records. The map displays 88 distinct outlines, using one interior label per geometry. Twelve further listings repeat released geometry and eleven stay off the map. The [two-district comparison](Vugg-Koryak-districts.csv) tests complete boundaries. The [16 point tests](Vugg-Koryak-controls.csv) include four tungsten references around Belukha and Bukuka. The proposed areas do not add to core site or production totals.

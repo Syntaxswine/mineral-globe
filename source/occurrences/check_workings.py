@@ -89,6 +89,8 @@ def verify_public(original=False):
     facet.verify(data,rows,manifest,original)
     import disc
     disc.verify(data,rows,manifest,original)
+    import artigas
+    artigas.verify(data,rows,manifest,original)
     import koryak
     koryak.verify(data,rows,manifest,original)
     import creeks

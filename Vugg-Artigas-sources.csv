@@ -1,0 +1,14 @@
+file,url,bytes,sha256
+index.html,https://visualizadorgeominero.dinamige.gub.uy/accesos/acceso.html,40415,7d4e01260643577fc344600cf2772c37469bce8d859d3d0df1f0791d39c534dd
+portal.html,https://www.gub.uy/ministerio-industria-energia-mineria/tramites-y-servicios/servicios/geoportal-dinamige,42655,82bd82987e870e193f69e96d732fbd6580a73413821e2966b5fd053bacb6e52a
+license.html,https://www.gub.uy/agencia-reguladora-compras-estatales/datos-y-estadisticas/datos/licencia-datos-abiertos,42133,ebdd09dfc45385df9d6f45906ac8a7c211a6b42897a390f58189acbf4a54ae33
+GeoMinera.zip,https://visualizadorgeominero.dinamige.gub.uy/shapefiles/GeoMinera_Dinamige.zip,1082684,6d3f7cccaad9c9e9eafe49bbbf96fcb195e3ea568177d23af33b91ade524ef79
+CanteraObraPublica.zip,https://visualizadorgeominero.dinamige.gub.uy/shapefiles/CanteraObraPublica_Dinamige.zip,754377,fabd05c7479e3a28f1e88e43bcc4f5271cab510dfc9c69315202a4cc7546ac7a
+PedimentosOtorgados.zip,https://visualizadorgeominero.dinamige.gub.uy/shapefiles/PedimentosOtorgados_Dinamige.zip,1659137,f535e37f48b6cb9c4e30d9b8b338f0d4a174556ff258a21dc895ba966c61e844
+borders.json,https://sit.mvot.gub.uy/arcgis/rest/services/07_EXTERNO/LIMITES_ADMINISTRATIVOS/MapServer/3?f=pjson,8578,02b4fb179c7e3a9834b9a074e5a388dec5a21618beb7addf64b9311c205916a8
+dept.json,https://sit.mvot.gub.uy/arcgis/rest/services/07_EXTERNO/LIMITES_ADMINISTRATIVOS/MapServer/3/query?where=1%3D1&outFields=*&returnGeometry=true&outSR=32721&f=json,16128070,dcfc17814a6c71d7c5690d58b7d778bd1b9b8b60b0dd1293a7660f83c9b72d75
+paper.pdf,https://link.springer.com/content/pdf/10.1007/s00126-024-01310-2.pdf,6702608,230007d01e22a20a86aebda8c2aac1268fdfda9b298d8e2c7626f79595684f5c
+geodes.docx,https://static-content.springer.com/esm/art%3A10.1007%2Fs00126-024-01310-2/MediaObjects/126_2024_1310_MOESM1_ESM.docx,2853230,46f49d7a7c03eb32681db57f32ad411080619b68672dfbcabe28673f3446870d
+phase1.pdf,https://www.gub.uy/ministerio-industria-energia-mineria/sites/ministerio-industria-energia-mineria/files/documentos/publicaciones/01_Reporte%20Proyecto%20%C3%81gatas%20y%20Amatistas%20-Fase%20I.pdf,7786177,6747649fd66d36591e3ebc1fb78f2946d0ed66a4876ec173745be50cb6c4a263
+phase2.pdf,https://www.gub.uy/ministerio-industria-energia-mineria/sites/ministerio-industria-energia-mineria/files/documentos/publicaciones/05_Reporte%20Proyecto%20%C3%81gatas%20y%20Amatistas%20-Fase%20II.pdf,17765986,44085fe55faacbf02cfa730eea047a56fd5df355012efc5030825764335c6c5a
+1746.pdf,https://www.ambiente.gub.uy/bir/manifiestos/attachments/IAR_1746__AGO_16_con_adendo.pdf,4498094,86b1753a17f8fba77edb054e7e2f4016de4cd501ff5b3fff55dd55a17c30c24e

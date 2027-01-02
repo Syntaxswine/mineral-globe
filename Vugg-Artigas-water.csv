@@ -1,0 +1,121 @@
+key,sample,source,table,row,col,label,value,units
+LC-13,UYFAR-CPlat,borehole in basalt 40m,6,2,2,dD/H,-27.89,‰
+LC-13,UYFAR-CPlat,borehole in basalt 40m,6,2,3,dD/H_error,1.20,‰
+LC-13,UYFAR-CPlat,borehole in basalt 40m,6,2,4,d18O/16O,-5.35,‰
+LC-13,UYFAR-CPlat,borehole in basalt 40m,6,2,5,d18O/16O_error,0.13,‰
+LC-13,UYFAR-CPlat,borehole in basalt 40m,7,2,2,Na,8.15,mg/L
+LC-13,UYFAR-CPlat,borehole in basalt 40m,7,2,3,Mg,6.38,mg/L
+LC-13,UYFAR-CPlat,borehole in basalt 40m,7,2,4,Ca,22.16,mg/L
+LC-13,UYFAR-CPlat,borehole in basalt 40m,7,2,5,K,1.43,mg/L
+LC-13,UYFAR-CPlat,borehole in basalt 40m,7,2,6,SO4,0.41,mg/L
+LC-13,UYFAR-CPlat,borehole in basalt 40m,7,2,7,Cl,0.45,mg/L
+LC-13,UYFAR-CPlat,borehole in basalt 40m,7,2,8,F,0.22,mg/L
+LC-13,UYFAR-CPlat,borehole in basalt 40m,7,2,9,HBr,0.00,mg/L
+LC-13,UYFAR-CPlat,borehole in basalt 40m,7,2,10,NO3,0.29,mg/L
+LC-13,UYFAR-CPlat,borehole in basalt 40m,7,2,11,PO4,0.00,mg/L
+LC-13,UYFAR-CPlat,borehole in basalt 40m,7,2,12,Li,0.03,mg/L
+LC-13,UYFAR-CPlat,borehole in basalt 40m,8,2,2,NH4,0.00,mg/L
+LC-13,UYFAR-CPlat,borehole in basalt 40m,8,2,3,K,1.33,mg/L
+LC-13,UYFAR-CPlat,borehole in basalt 40m,8,2,4,Fe,0.01,mg/L
+LC-13,UYFAR-CPlat,borehole in basalt 40m,8,2,5,Zn,0.01,mg/L
+LC-13,UYFAR-CPlat,borehole in basalt 40m,8,2,6,Al,0.20,mg/L
+LC-13,UYFAR-CPlat,borehole in basalt 40m,8,2,7,Si,19.20,mg/L
+LC-13,UYFAR-CPlat,borehole in basalt 40m,8,2,8,P,0.10,mg/L
+LC-13,UYFAR-CPlat,borehole in basalt 40m,8,2,9,S,0.12,mg/L
+LC-13,UYFAR-CPlat,borehole in basalt 40m,8,2,10,pH,7.3,pH
+LC-14,UYFAR-PNang,borehole in basalt 40m,6,3,2,dD/H,-29.98,‰
+LC-14,UYFAR-PNang,borehole in basalt 40m,6,3,3,dD/H_error,1.43,‰
+LC-14,UYFAR-PNang,borehole in basalt 40m,6,3,4,d18O/16O,-5.54,‰
+LC-14,UYFAR-PNang,borehole in basalt 40m,6,3,5,d18O/16O_error,0.12,‰
+LC-14,UYFAR-Pnang,borehole in basalt 40m,7,3,2,Na,9.03,mg/L
+LC-14,UYFAR-Pnang,borehole in basalt 40m,7,3,3,Mg,12.10,mg/L
+LC-14,UYFAR-Pnang,borehole in basalt 40m,7,3,4,Ca,28.60,mg/L
+LC-14,UYFAR-Pnang,borehole in basalt 40m,7,3,5,K,1.01,mg/L
+LC-14,UYFAR-Pnang,borehole in basalt 40m,7,3,6,SO4,4.14,mg/L
+LC-14,UYFAR-Pnang,borehole in basalt 40m,7,3,7,Cl,5.95,mg/L
+LC-14,UYFAR-Pnang,borehole in basalt 40m,7,3,8,F,0.17,mg/L
+LC-14,UYFAR-Pnang,borehole in basalt 40m,7,3,9,HBr,0.10,mg/L
+LC-14,UYFAR-Pnang,borehole in basalt 40m,7,3,10,NO3,4.40,mg/L
+LC-14,UYFAR-Pnang,borehole in basalt 40m,7,3,11,PO4,0.41,mg/L
+LC-14,UYFAR-Pnang,borehole in basalt 40m,7,3,12,Li,0.03,mg/L
+LC-14,UYFAR-Pnang,borehole in basalt 40m,8,3,2,NH4,0.02,mg/L
+LC-14,UYFAR-Pnang,borehole in basalt 40m,8,3,3,K,0.89,mg/L
+LC-14,UYFAR-Pnang,borehole in basalt 40m,8,3,4,Fe,0.01,mg/L
+LC-14,UYFAR-Pnang,borehole in basalt 40m,8,3,5,Zn,0.05,mg/L
+LC-14,UYFAR-Pnang,borehole in basalt 40m,8,3,6,Al,0.11,mg/L
+LC-14,UYFAR-Pnang,borehole in basalt 40m,8,3,7,Si,18.50,mg/L
+LC-14,UYFAR-Pnang,borehole in basalt 40m,8,3,8,P,0.25,mg/L
+LC-14,UYFAR-Pnang,borehole in basalt 40m,8,3,9,S,1.49,mg/L
+LC-14,UYFAR-Pnang,borehole in basalt 40m,8,3,10,pH,7.2,pH
+LC-12,UYFAR-LeStage,borehole in basalt 60m,6,4,2,dD/H,-28.11,‰
+LC-12,UYFAR-LeStage,borehole in basalt 60m,6,4,3,dD/H_error,0.49,‰
+LC-12,UYFAR-LeStage,borehole in basalt 60m,6,4,4,d18O/16O,-4.93,‰
+LC-12,UYFAR-LeStage,borehole in basalt 60m,6,4,5,d18O/16O_error,0.20,‰
+LC-12,UYFAR-LeStage,borehole in basalt 60m,7,4,2,Na,45.28,mg/L
+LC-12,UYFAR-LeStage,borehole in basalt 60m,7,4,3,Mg,13.28,mg/L
+LC-12,UYFAR-LeStage,borehole in basalt 60m,7,4,4,Ca,40.25,mg/L
+LC-12,UYFAR-LeStage,borehole in basalt 60m,7,4,5,K,0.47,mg/L
+LC-12,UYFAR-LeStage,borehole in basalt 60m,7,4,6,SO4,26.69,mg/L
+LC-12,UYFAR-LeStage,borehole in basalt 60m,7,4,7,Cl,6.47,mg/L
+LC-12,UYFAR-LeStage,borehole in basalt 60m,7,4,8,F,0.60,mg/L
+LC-12,UYFAR-LeStage,borehole in basalt 60m,7,4,9,HBr,0.11,mg/L
+LC-12,UYFAR-LeStage,borehole in basalt 60m,7,4,10,NO3,3.87,mg/L
+LC-12,UYFAR-LeStage,borehole in basalt 60m,7,4,11,PO4,0.00,mg/L
+LC-12,UYFAR-LeStage,borehole in basalt 60m,7,4,12,Li,0.05,mg/L
+LC-12,UYFAR-LeStage,borehole in basalt 60m,8,4,2,NH4,0.00,mg/L
+LC-12,UYFAR-LeStage,borehole in basalt 60m,8,4,3,K,0.34,mg/L
+LC-12,UYFAR-LeStage,borehole in basalt 60m,8,4,4,Fe,0.01,mg/L
+LC-12,UYFAR-LeStage,borehole in basalt 60m,8,4,5,Zn,0.01,mg/L
+LC-12,UYFAR-LeStage,borehole in basalt 60m,8,4,6,Al,0.17,mg/L
+LC-12,UYFAR-LeStage,borehole in basalt 60m,8,4,7,Si,23.24,mg/L
+LC-12,UYFAR-LeStage,borehole in basalt 60m,8,4,8,P,0.00,mg/L
+LC-12,UYFAR-LeStage,borehole in basalt 60m,8,4,9,S,8.77,mg/L
+LC-12,UYFAR-LeStage,borehole in basalt 60m,8,4,10,pH,8.0,pH
+LC-11,UYFAR-11-2,closed geode,6,5,2,dD/H,-30.80,‰
+LC-11,UYFAR-11-2,closed geode,6,5,3,dD/H_error,0.57,‰
+LC-11,UYFAR-11-2,closed geode,6,5,4,d18O/16O,-4.32,‰
+LC-11,UYFAR-11-2,closed geode,6,5,5,d18O/16O_error,0.11,‰
+LC-11,UYFAR-11-2,closed geode,7,5,2,Na,59.98,mg/L
+LC-11,UYFAR-11-2,closed geode,7,5,3,Mg,0.11,mg/L
+LC-11,UYFAR-11-2,closed geode,7,5,4,Ca,2.69,mg/L
+LC-11,UYFAR-11-2,closed geode,7,5,5,K,0.63,mg/L
+LC-11,UYFAR-11-2,closed geode,7,5,6,SO4,31.24,mg/L
+LC-11,UYFAR-11-2,closed geode,7,5,7,Cl,20.92,mg/L
+LC-11,UYFAR-11-2,closed geode,7,5,8,F,2.06,mg/L
+LC-11,UYFAR-11-2,closed geode,7,5,9,HBr,0.13,mg/L
+LC-11,UYFAR-11-2,closed geode,7,5,10,NO3,0.00,mg/L
+LC-11,UYFAR-11-2,closed geode,7,5,11,PO4,0.00,mg/L
+LC-11,UYFAR-11-2,closed geode,7,5,12,Li,0.05,mg/L
+LC-11,UYFAR-11-2,closed geode,8,5,2,NH4,0.00,mg/L
+LC-11,UYFAR-11-2,closed geode,8,5,3,K,0.53,mg/L
+LC-11,UYFAR-11-2,closed geode,8,5,4,Fe,0.07,mg/L
+LC-11,UYFAR-11-2,closed geode,8,5,5,Zn,0.01,mg/L
+LC-11,UYFAR-11-2,closed geode,8,5,6,Al,0.20,mg/L
+LC-11,UYFAR-11-2,closed geode,8,5,7,Si,7.69,mg/L
+LC-11,UYFAR-11-2,closed geode,8,5,8,P,0.01,mg/L
+LC-11,UYFAR-11-2,closed geode,8,5,9,S,10.22,mg/L
+LC-11,UYFAR-11-2,closed geode,8,5,10,pH,7.5,pH
+LC-09,UYFAR-10,opened geode,6,6,2,dD/H,-18.26,‰
+LC-09,UYFAR-10,opened geode,6,6,3,dD/H_error,1.18,‰
+LC-09,UYFAR-10,opened geode,6,6,4,d18O/16O,-3.19,‰
+LC-09,UYFAR-10,opened geode,6,6,5,d18O/16O_error,0.12,‰
+LC-09,UYFAR-10,opened geode,7,6,2,Na,38.82,mg/L
+LC-09,UYFAR-10,opened geode,7,6,3,Mg,2.50,mg/L
+LC-09,UYFAR-10,opened geode,7,6,4,Ca,18.96,mg/L
+LC-09,UYFAR-10,opened geode,7,6,5,K,3.13,mg/L
+LC-09,UYFAR-10,opened geode,7,6,6,SO4,23.53,mg/L
+LC-09,UYFAR-10,opened geode,7,6,7,Cl,16.36,mg/L
+LC-09,UYFAR-10,opened geode,7,6,8,F,0.95,mg/L
+LC-09,UYFAR-10,opened geode,7,6,9,HBr,0.10,mg/L
+LC-09,UYFAR-10,opened geode,7,6,10,NO3,48.49,mg/L
+LC-09,UYFAR-10,opened geode,7,6,11,PO4,0.00,mg/L
+LC-09,UYFAR-10,opened geode,7,6,12,Li,0.08,mg/L
+LC-09,UYFAR-10,opened geode,8,6,2,NH4,0.05,mg/L
+LC-09,UYFAR-10,opened geode,8,6,3,K,3.15,mg/L
+LC-09,UYFAR-10,opened geode,8,6,4,Fe,0.01,mg/L
+LC-09,UYFAR-10,opened geode,8,6,5,Zn,0.06,mg/L
+LC-09,UYFAR-10,opened geode,8,6,6,Al,0.18,mg/L
+LC-09,UYFAR-10,opened geode,8,6,7,Si,21.42,mg/L
+LC-09,UYFAR-10,opened geode,8,6,8,P,0.00,mg/L
+LC-09,UYFAR-10,opened geode,8,6,9,S,7.78,mg/L
+LC-09,UYFAR-10,opened geode,8,6,10,pH,7.5,pH
