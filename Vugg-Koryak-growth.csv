@@ -1,0 +1,9 @@
+key,file,page,locator,earlier,later,scope
+KG1,epi.pdf,3,Baranyevskoe · final paragraph,Gold–pyrite–quartz,Gold–sulfosalt–quartz,Study describes early material. Its later assemblage illustration cannot date a specific gas peak.
+KG2,epi.pdf,5,Maletoyvayam · two associations,Pyrite–quartz,Au-bearing maletoyvayamite–quartz,Stage model cited by the authors. No allocation of individual volatiles.
+KG3,rod.pdf,6,Rodnikovoe · Fig. 5a–d discussion,Au–Ag alloy,Acanthite,Rims in the first assemblage.
+KG4,rod.pdf,6,Rodnikovoe · Fig. 5a–d discussion,Au–Ag alloy,Aguilarite,A separate rim possibility. No sequence between the two rim minerals.
+KG5,rod.pdf,7,Rodnikovoe · Fig. 5g–h caption,Acanthite,Jalpaite,Replacement texture. See also the first assemblage on page 6.
+KG6,rod.pdf,8,"Rodnikovoe · Fig. 6a, d",Au–Ag alloy,Uytenbogaardtite,Use the caption and the discussion together. The text on page 6 also refers to Fig. 5.
+KG7,rod.pdf,8,Rodnikovoe · Fig. 6f caption,Acanthite,Ag5Cu2S5 phase,Only described as close to mckinstryite.
+KG8,rod.pdf,14,Rodnikovoe · second assemblage interpretation,Uytenbogaardtite replacement,Acanthite replacement,Author sequence for replacement of the alloy. Independent of the first assemblage.

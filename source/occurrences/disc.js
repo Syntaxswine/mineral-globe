@@ -1,7 +1,7 @@
 // The disc preserves two different numbering systems. Only match IDs within a series.
 const discLayer=(()=>{
  const all=new Map(),country=new Map(),n6=new Map(),pacific=new Map(),districts=new Map()
- const tests={'':'All archive references',dFE:'North Pacific · 1997 survey',dFEL:'North Pacific · lodes',dFEP:'North Pacific · placers',dFEGap:'Districts without a core point',dFEShaft:'Valdez Creek · shafts',dN6:'2017 · Norilsk map symbols',dProd:'MAS · producer labels',dPlant:'MAS · plant in later export',dLost:'MAS · producer ID absent later',dPit:'MAS · pit or main entrance',dMas:'MAS/MILS · all mapped',dMr:'MRDS · site records',dMany:'MRDS · several later IDs',dFar:'ID link over 10 km',dReport:'2005 · deposit tables',dW:'Tungsten records'}
+ const tests={'':'All archive references',dFE:'North Pacific · 1997 survey',dFEL:'North Pacific · lodes',dFEP:'North Pacific · placers',dFEGap:'Districts without a core point',dFEShaft:'Valdez Creek · shafts',dFERos:'Russia · proposed parcels',dFERosGap:'Russia · parcels without a core point',dN6:'2017 · Norilsk map symbols',dProd:'MAS · producer labels',dPlant:'MAS · plant in later export',dLost:'MAS · producer ID absent later',dPit:'MAS · pit or main entrance',dMas:'MAS/MILS · all mapped',dMr:'MRDS · site records',dMany:'MRDS · several later IDs',dFar:'ID link over 10 km',dReport:'2005 · deposit tables',dW:'Tungsten records'}
  function unpack([keys,...a]){
   return a.map(values=>{
    const t={}
@@ -11,6 +11,7 @@ const discLayer=(()=>{
  }
  function add(rows){
   all.clear();country.clear();n6.clear();pacific.clear();districts.clear()
+  if(typeof koryakData!=='undefined')koryakLayer.add(pacific,rows)
   if(typeof creeksData!=='undefined')creekLayer.add(pacific,rows)
   if(typeof farData!=='undefined'){
    for(const v of farData.districts)districts.set(v.key,v)
@@ -37,6 +38,7 @@ const discLayer=(()=>{
   for(const v of unpack(discData.links))all.get(v.key).links.push(v)
  }
  function passes(k,v){
+  if(k.startsWith('RN-')||v==='dFERos'||v==='dFERosGap')return k.startsWith('RN-')&&(v==='dFERos'||v==='dFERosGap'&&pacific.get(k).records==='0')
   if(k.startsWith('TAM-')||v==='dFEShaft')return k.startsWith('TAM-')&&v==='dFEShaft'
   if(v==='dFEGap')return typeof creeksData!=='undefined'&&creekLayer.gap(k)
   if(pacific.has(k)||v?.startsWith('dFE'))return pacific.has(k)&&(v==='dFE'||v==='dFE'+pacific.get(k).series)
@@ -58,6 +60,7 @@ const discLayer=(()=>{
   }
  }
  function words(k){
+  if(k.startsWith('RN-'))return pacific.get(k).text
   if(k.startsWith('TAM-'))return k+' '+pacific.get(k).shaft+' Tammany Valdez Creek Alaska Gold'
   if(pacific.has(k)){
    const r=pacific.get(k)
@@ -80,6 +83,7 @@ const discLayer=(()=>{
   return t?'<p class="irWarn">'+esc(t.assessment+' · '+Number(t.km).toFixed(2)+' km to the survey reference. '+(t.assessment==='Location conflict'?'Do not use this point to locate a mine.':'The district can cover multiple workings.'))+'</p>':''
  }
  function card(k){
+  if(k.startsWith('RN-'))return koryakLayer.card(pacific.get(k))
   if(k.startsWith('TAM-'))return creekLayer.shaft(pacific.get(k))
   if(pacific.has(k)){
    const t=pacific.get(k)

@@ -1059,6 +1059,12 @@ __pycache__/
 !/source/occurrences/marble.js
 !/source/occurrences/check_marble.cjs
 
+!/Vugg-Koryak-*.csv
+!/Vugg-Koryak.json
+!/Vugg-Koryak.md
+!/source/occurrences/koryak.py
+!/source/occurrences/koryak.js
+!/source/occurrences/check_koryak.cjs
 !/Vugg-Creeks-*.csv
 !/Vugg-Creeks*.json
 !/Vugg-Creeks.md

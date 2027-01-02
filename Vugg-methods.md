@@ -1,5 +1,11 @@
 # Vugg mineral and fluid evidence
 
+## Russian mineral parcels and Kamchatka quartz
+
+The [federal proposal comparison](Vugg-Koryak.md) preserves 111 listings in 27 order appendices and 1,760 vertex records. The map displays 88 distinct outlines, using one interior label per geometry. Twelve further listings repeat released geometry and eleven stay off the map. The [two-district comparison](Vugg-Koryak-districts.csv) tests complete boundaries. The [16 point tests](Vugg-Koryak-controls.csv) include four tungsten references around Belukha and Bukuka. The proposed areas do not add to core site or production totals.
+
+The [five thermal populations](Vugg-Koryak-fluids.csv) aggregate 210 observations. The [921 GC–MS entries](Vugg-Koryak-peaks.csv) measure chromatogram areas from crushed quartz and include 53 below-limit entries. The [recount](Vugg-Koryak-totals.csv) preserves conflicting totals, and the [eight growth relationships](Vugg-Koryak-growth.csv) retain the source and locator. The 31 observations at Baranyevskoe concern an earlier association than the 2021 study.
+
 ## District outlines, Valdez Creek and Baranyevskoe
 
 The [1998 GIS comparison](Vugg-Creeks.md) preserves 215 placer polygons with 158 distinct identifiers and compares 1,079 lode records across editions. Of 161 earlier placer entries, 46 sit outside their own mapped group. The [district coverage screen](Vugg-Creeks-districts.csv) tests core coordinates against those polygons, including secondary locations. Of the 57 groups without a core position inside, two have previously held reference points. The globe offers the remaining 55 through a separate filter. [Two digitized Alaska shaft symbols](Vugg-Creeks-shafts.csv) remain historical evidence outside the core count.

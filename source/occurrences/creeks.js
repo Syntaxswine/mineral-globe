@@ -114,9 +114,10 @@ function creeksView(focus,{go,repo,pick}){
    grid([['1997 position',pos(t.covers,t.edge_km)],['Polygons',t.polygons],['Core records inside',t.records],...(mas?[['MAS position',pos(t.mas_inside,t.mas_edge_km)]]:[])])+
    (t.covers==='0'?warn('The survey position lies outside its own outline. Editions remain separate.'):'')+
    (+t.edge_km>100&&t.covers==='0'?sketch(rings,a.length?markers.slice(1):[],a.length?'Detail · BC '+a[0].name:'Detail · 1998 district outline'):'')+
-   (other?p('The position falls in '+jump('areas/'+other.key,other.number+' · '+other.name)+'. '+(other.inside_other===t.number?'The reverse is also true. This suggests a swap, but which edition is responsible remains unclear.':'')):'')+
+   (other?p('The position falls in '+jump('areas/'+other.key,other.number+' · '+other.name)+'. '+(other.inside_other===t.number?'The reverse is also true. Compare the later parcel evidence where available.':'')):'')+
    (t.records==='0'?warn('No core position inside in this edition. A gap in coverage cannot establish whether mining occurred.'):'')+
    (mas?p(go('far/districts/'+mas.key,'Review the MAS row')):'')+
+   (t.key==='FEP-0105'||t.key==='FEP-0107'?p(go('koryak/rivers/'+(t.key==='FEP-0105'?'RN-627-18':'RN-606-22'),'Test the labels against federal parcels')):'')+
    (t.key==='FEP-0077'?p(jump('shafts','Two shaft symbols in Denali')):'')+
    trail(t)+bc(t)+
    p('Gold outlines are the 1998 district map. Distances run to the nearest boundary. Core points inside can record unrelated commodities or activities. The small sketch uses local longitude scaling with north up.')+
@@ -165,7 +166,7 @@ function creeksView(focus,{go,repo,pick}){
    }).join(''))+
    p('Lower edge in °C · ten-degree bins. Counts come from the image. The table retains printed range order. The text gives different eutectic limits on pages 15 and 16. Proposed salts and mixing remain interpretations. No separate ion concentrations were measured here.')+
    p(src('baran.pdf',16,'Table 7 and Fig. 12')+' · '+src('baran.pdf',2,'Methods')+' · '+src('baran.pdf',15,'Study scope')+' · '+file('fluids','Group values')+' · '+file('bins','Bin readings'))+
-   p(jump('growth','Follow mineral stages')+' · '+go('far/survey/FEL-0300','Regional lode reference'))
+   p(go('koryak/fluids/S2','Compare the earlier quartz and gas measurements'))+p(jump('growth','Follow mineral stages')+' · '+go('far/survey/FEL-0300','Regional lode reference'))
  }
  function growth(t){
   return head(t.earlier+' → '+t.later)+p(esc(t.reading))+

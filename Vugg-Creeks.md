@@ -29,7 +29,7 @@ The 1998 [geographic files](https://pubs.usgs.gov/of/1998/of98-136/data/shpgeo/d
 
 The [gap map](https://syntaxswine.github.io/mineral-globe/#gaps98) shows 55. The other two lack public pins. The [register](Vugg-Creeks-districts.csv) retains all of them. The country screen describes point interiors and does not allocate polygons to jurisdictions.
 
-The 13 previously investigated Russian district positions fall inside all 13 outlines. Eleven of the corresponding MAS references also do. Allakh-Yun's town lies 276.65 km outside. Taigonoss repeats East Kolyma's MAS angles and lies 523.40 km outside its own outline. There is no core site inside that outline. In Kamchatka, [P58-06](https://syntaxswine.github.io/mineral-globe/#registers/creeks/areas/FEP-0105) and [P58-08](https://syntaxswine.github.io/mineral-globe/#registers/creeks/areas/FEP-0107) each place their point inside the other district. The direction of that apparent exchange needs a separate survey.
+The 13 previously investigated Russian district positions fall inside all 13 outlines. Eleven of the corresponding MAS references also do. Allakh-Yun's town lies 276.65 km outside. Taigonoss repeats East Kolyma's MAS angles and lies 523.40 km outside its own outline. There is no core site inside that outline. In Kamchatka, [P58-06](https://syntaxswine.github.io/mineral-globe/#registers/creeks/areas/FEP-0105) and [P58-08](https://syntaxswine.github.io/mineral-globe/#registers/creeks/areas/FEP-0107) each place their point inside the other district. [A comparison with Russian federal parcels](Vugg-Koryak.md) now supports the 1997 west–east order. Exchanging the two outline labels still leaves the Kichavayam parcel outside.
 
 ## Seven displaced lodes in Yakutia
 
