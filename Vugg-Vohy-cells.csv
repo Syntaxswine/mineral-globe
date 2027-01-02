@@ -1,0 +1,153 @@
+key,reading,analyte,unit,thesis,paper,comparison
+EQ9-1-CO2,EQ9-1,CO2,mol%,"> 99,5",> 99.5,Agree
+EQ9-1-CH4,EQ9-1,CH4,mol%,non detecte,nd,Agree
+EQ9-1-N2,EQ9-1,N2,mol%,"≤ 0,5",≤ 0.5,Agree
+EQ9-1-H2S,EQ9-1,H2S,mol%,nd,nd,Agree
+EQ9-2-CO2,EQ9-2,CO2,mol%,"> 99,8",> 99.8,Agree
+EQ9-2-CH4,EQ9-2,CH4,mol%,"< 0,05",< 0.05,Agree
+EQ9-2-N2,EQ9-2,N2,mol%,"≤ 0,2",≤ 0.2,Agree
+EQ9-2-H2S,EQ9-2,H2S,mol%,nd,nd,Agree
+EQ9-3-CO2,EQ9-3,CO2,mol%,"> 99,8",> 99.8,Agree
+EQ9-3-CH4,EQ9-3,CH4,mol%,nd,nd,Agree
+EQ9-3-N2,EQ9-3,N2,mol%,"≤ 0,2",≤ 0.2,Agree
+EQ9-3-H2S,EQ9-3,H2S,mol%,nd,nd,Agree
+EQ9-4-CO2,EQ9-4,CO2,mol%,"> 99,8",,No paired row
+EQ9-4-CH4,EQ9-4,CH4,mol%,nd,,No paired row
+EQ9-4-N2,EQ9-4,N2,mol%,"≤ 0,2",,No paired row
+EQ9-4-H2S,EQ9-4,H2S,mol%,nd,,No paired row
+EQ9-5-CO2,EQ9-5,CO2,mol%,"> 99,8",,No paired row
+EQ9-5-CH4,EQ9-5,CH4,mol%,nd,,No paired row
+EQ9-5-N2,EQ9-5,N2,mol%,"≤ 0,2",,No paired row
+EQ9-5-H2S,EQ9-5,H2S,mol%,nd,,No paired row
+EQ9-6-CO2,EQ9-6,CO2,mol%,"> 99,5",,No paired row
+EQ9-6-CH4,EQ9-6,CH4,mol%,nd,,No paired row
+EQ9-6-N2,EQ9-6,N2,mol%,"≤ 0,5",,No paired row
+EQ9-6-H2S,EQ9-6,H2S,mol%,nd,,No paired row
+EQ9-7-CO2,EQ9-7,CO2,mol%,"> 99,5",,No paired row
+EQ9-7-CH4,EQ9-7,CH4,mol%,nd,,No paired row
+EQ9-7-N2,EQ9-7,N2,mol%,"≤ 0,5",,No paired row
+EQ9-7-H2S,EQ9-7,H2S,mol%,nd,,No paired row
+EQ9-8-CO2,EQ9-8,CO2,mol%,"> 99,5",> 99.5,Agree
+EQ9-8-CH4,EQ9-8,CH4,mol%,"< 0,05",< 0.05,Agree
+EQ9-8-N2,EQ9-8,N2,mol%,"≤ 0,5",≤ 0.5,Agree
+EQ9-8-H2S,EQ9-8,H2S,mol%,nd,nd,Agree
+EQ9-9-CO2,EQ9-9,CO2,mol%,"> 99,5",> 99.5,Agree
+EQ9-9-CH4,EQ9-9,CH4,mol%,nd,nd,Agree
+EQ9-9-N2,EQ9-9,N2,mol%,"≤ 0,5",≤ 0.5,Agree
+EQ9-9-H2S,EQ9-9,H2S,mol%,nd,nd,Agree
+EQ9-10-CO2,EQ9-10,CO2,mol%,"> 99,8",> 99.8,Agree
+EQ9-10-CH4,EQ9-10,CH4,mol%,"< 0,05",< 0.05,Agree
+EQ9-10-N2,EQ9-10,N2,mol%,"≤ 0,2",≤ 0.2,Agree
+EQ9-10-H2S,EQ9-10,H2S,mol%,"< 0,05",< 0.05,Agree
+EQ9-11-CO2,EQ9-11,CO2,mol%,"> 99,6",> 99.6,Agree
+EQ9-11-CH4,EQ9-11,CH4,mol%,nd,nd,Agree
+EQ9-11-N2,EQ9-11,N2,mol%,"≤ 0,5",≤ 0.5,Agree
+EQ9-11-H2S,EQ9-11,H2S,mol%,"0,0",0,Agree
+EQ9-12-CO2,EQ9-12,CO2,mol%,"> 99,8",> 99.8,Agree
+EQ9-12-CH4,EQ9-12,CH4,mol%,nd,nd,Agree
+EQ9-12-N2,EQ9-12,N2,mol%,"≤ 0,2",≤ 0.2,Agree
+EQ9-12-H2S,EQ9-12,H2S,mol%,nd,nd,Agree
+EQ9-13-CO2,EQ9-13,CO2,mol%,"> 99,8",> 99.8,Agree
+EQ9-13-CH4,EQ9-13,CH4,mol%,"< 0,05",< 0.05,Agree
+EQ9-13-N2,EQ9-13,N2,mol%,"≤ 0,2",≤ 0.2,Agree
+EQ9-13-H2S,EQ9-13,H2S,mol%,"0,06",0.06,Agree
+EQ9-14-CO2,EQ9-14,CO2,mol%,"> 99,8",> 99.8,Agree
+EQ9-14-CH4,EQ9-14,CH4,mol%,"< 0,05",< 0.05,Agree
+EQ9-14-N2,EQ9-14,N2,mol%,"≤ 0,2",≤ 0.2,Agree
+EQ9-14-H2S,EQ9-14,H2S,mol%,"0,05",0.05,Agree
+EQ9-15-CO2,EQ9-15,CO2,mol%,"> 99,5",> 99.5,Agree
+EQ9-15-CH4,EQ9-15,CH4,mol%,"< 0,05",< 0.05,Agree
+EQ9-15-N2,EQ9-15,N2,mol%,"≤ 0,5",≤ 0.5,Agree
+EQ9-15-H2S,EQ9-15,H2S,mol%,nd,nd,Agree
+EQ9-16-CO2,EQ9-16,CO2,mol%,"> 99,8",> 99.8,Agree
+EQ9-16-CH4,EQ9-16,CH4,mol%,nd,nd,Agree
+EQ9-16-N2,EQ9-16,N2,mol%,"≤ 0,2",≤ 0.2,Agree
+EQ9-16-H2S,EQ9-16,H2S,mol%,"< 0,05",< 0.05,Agree
+EQ9-17-CO2,EQ9-17,CO2,mol%,"> 99,9",> 99.9,Agree
+EQ9-17-CH4,EQ9-17,CH4,mol%,nd,nd,Agree
+EQ9-17-N2,EQ9-17,N2,mol%,"≤ 0,2",≤ 0.2,Agree
+EQ9-17-H2S,EQ9-17,H2S,mol%,nd,nd,Agree
+EQ9-18-CO2,EQ9-18,CO2,mol%,"> 99,9",> 99.9,Agree
+EQ9-18-CH4,EQ9-18,CH4,mol%,nd,nd,Agree
+EQ9-18-N2,EQ9-18,N2,mol%,"≤ 0,2",≤ 0.2,Agree
+EQ9-18-H2S,EQ9-18,H2S,mol%,"< 0,05",< 0.05,Agree
+EQ9-19-CO2,EQ9-19,CO2,mol%,"> 99,9",> 99.9,Agree
+EQ9-19-CH4,EQ9-19,CH4,mol%,nd,nd,Agree
+EQ9-19-N2,EQ9-19,N2,mol%,"≤ 0,5",≤ 0.5,Agree
+EQ9-19-H2S,EQ9-19,H2S,mol%,"< 0,05",< 0.05,Agree
+EQ9-20-CO2,EQ9-20,CO2,mol%,"> 99,8",,No paired row
+EQ9-20-CH4,EQ9-20,CH4,mol%,nd,,No paired row
+EQ9-20-N2,EQ9-20,N2,mol%,"≤ 0,2",,No paired row
+EQ9-20-H2S,EQ9-20,H2S,mol%,nd,,No paired row
+EQ9-21-CO2,EQ9-21,CO2,mol%,"> 99,9",,No paired row
+EQ9-21-CH4,EQ9-21,CH4,mol%,nd,,No paired row
+EQ9-21-N2,EQ9-21,N2,mol%,"≤ 0,2",,No paired row
+EQ9-21-H2S,EQ9-21,H2S,mol%,"< 0,05",,No paired row
+EQ9-22-CO2,EQ9-22,CO2,mol%,"> 99,8",> 99.8,Agree
+EQ9-22-CH4,EQ9-22,CH4,mol%,"< 0,05",< 0.05,Agree
+EQ9-22-N2,EQ9-22,N2,mol%,"≤ 0,2",≤ 0.2,Agree
+EQ9-22-H2S,EQ9-22,H2S,mol%,"< 0,05",< 0.05,Agree
+EQ9-23-CO2,EQ9-23,CO2,mol%,"> 99,8",> 99.8,Agree
+EQ9-23-CH4,EQ9-23,CH4,mol%,nd,nd,Agree
+EQ9-23-N2,EQ9-23,N2,mol%,"≤ 0,2",≤ 0.2,Agree
+EQ9-23-H2S,EQ9-23,H2S,mol%,nd,nd,Agree
+S2-1-CO2,S2-1,CO2,mol%,100,100,Agree
+S2-1-CH4,S2-1,CH4,mol%,nd,nd,Agree
+S2-1-N2,S2-1,N2,mol%,,nd,Blank in thesis
+S2-1-H2S,S2-1,H2S,mol%,nd,nd,Agree
+S2-2-CO2,S2-2,CO2,mol%,100,,No paired row
+S2-2-CH4,S2-2,CH4,mol%,nd,,No paired row
+S2-2-N2,S2-2,N2,mol%,,,No paired row
+S2-2-H2S,S2-2,H2S,mol%,nd,,No paired row
+S2-3-CO2,S2-3,CO2,mol%,100,,No paired row
+S2-3-CH4,S2-3,CH4,mol%,nd,,No paired row
+S2-3-N2,S2-3,N2,mol%,,,No paired row
+S2-3-H2S,S2-3,H2S,mol%,nd,,No paired row
+S2-4-CO2,S2-4,CO2,mol%,100,100,Agree
+S2-4-CH4,S2-4,CH4,mol%,nd,nd,Agree
+S2-4-N2,S2-4,N2,mol%,,nd,Blank in thesis
+S2-4-H2S,S2-4,H2S,mol%,nd,nd,Agree
+S2-5-CO2,S2-5,CO2,mol%,100,,No paired row
+S2-5-CH4,S2-5,CH4,mol%,nd,,No paired row
+S2-5-N2,S2-5,N2,mol%,,,No paired row
+S2-5-H2S,S2-5,H2S,mol%,nd,,No paired row
+S2-6-CO2,S2-6,CO2,mol%,100,,No paired row
+S2-6-CH4,S2-6,CH4,mol%,nd,,No paired row
+S2-6-N2,S2-6,N2,mol%,,,No paired row
+S2-6-H2S,S2-6,H2S,mol%,nd,,No paired row
+S2-10-CO2,S2-10,CO2,mol%,100,,No paired row
+S2-10-CH4,S2-10,CH4,mol%,nd,,No paired row
+S2-10-N2,S2-10,N2,mol%,,,No paired row
+S2-10-H2S,S2-10,H2S,mol%,nd,,No paired row
+S2-11-CO2,S2-11,CO2,mol%,100,,No paired row
+S2-11-CH4,S2-11,CH4,mol%,nd,,No paired row
+S2-11-N2,S2-11,N2,mol%,,,No paired row
+S2-11-H2S,S2-11,H2S,mol%,nd,,No paired row
+S2-12-CO2,S2-12,CO2,mol%,100,,No paired row
+S2-12-CH4,S2-12,CH4,mol%,nd,,No paired row
+S2-12-N2,S2-12,N2,mol%,,,No paired row
+S2-12-H2S,S2-12,H2S,mol%,nd,,No paired row
+S2-13-CO2,S2-13,CO2,mol%,100,,No paired row
+S2-13-CH4,S2-13,CH4,mol%,nd,,No paired row
+S2-13-N2,S2-13,N2,mol%,,,No paired row
+S2-13-H2S,S2-13,H2S,mol%,nd,,No paired row
+S2-14-CO2,S2-14,CO2,mol%,100,100,Agree
+S2-14-CH4,S2-14,CH4,mol%,nd,nd,Agree
+S2-14-N2,S2-14,N2,mol%,,nd,Blank in thesis
+S2-14-H2S,S2-14,H2S,mol%,nd,nd,Agree
+S2-19-CO2,S2-19,CO2,mol%,100,,No paired row
+S2-19-CH4,S2-19,CH4,mol%,nd,,No paired row
+S2-19-N2,S2-19,N2,mol%,,,No paired row
+S2-19-H2S,S2-19,H2S,mol%,nd,,No paired row
+S2-20-CO2,S2-20,CO2,mol%,100,100,Agree
+S2-20-CH4,S2-20,CH4,mol%,nd,nd,Agree
+S2-20-N2,S2-20,N2,mol%,,nd,Blank in thesis
+S2-20-H2S,S2-20,H2S,mol%,nd,nd,Agree
+S2-21-CO2,S2-21,CO2,mol%,100,100,Agree
+S2-21-CH4,S2-21,CH4,mol%,nd,nd,Agree
+S2-21-N2,S2-21,N2,mol%,,nd,Blank in thesis
+S2-21-H2S,S2-21,H2S,mol%,nd,nd,Agree
+S2-22-CO2,S2-22,CO2,mol%,100,,No paired row
+S2-22-CH4,S2-22,CH4,mol%,nd,,No paired row
+S2-22-N2,S2-22,N2,mol%,,,No paired row
+S2-22-H2S,S2-22,H2S,mol%,nd,,No paired row

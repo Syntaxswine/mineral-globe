@@ -1,5 +1,7 @@
 # Lithos · Mineral Globe
 
+[**Follow a deposit through two editions**](https://syntaxswine.github.io/mineral-globe/#registers/vohy/pairs/MRd003) · Explore [3,701 survey markers](https://syntaxswine.github.io/mineral-globe/#vohy), [133 location holds](Vugg-Vohy-sites.csv), [Mozambique’s artisanal census](https://syntaxswine.github.io/mineral-globe/#registers/vohy/census/P5) and [a disputed Raman sample in Madagascar](https://syntaxswine.github.io/mineral-globe/#registers/vohy/gas/EQ9-13). These optional layers retain overlapping historical records. [Evidence and replay](Vugg-Vohy.md).
+
 [**Which working, which water?**](https://syntaxswine.github.io/mineral-globe/#registers/bary/mines/A2) · Follow [eight 1993 quarry marks](https://syntaxswine.github.io/mineral-globe/#registers/bary/samples/A21) to the microscope, [compare fluid populations](https://syntaxswine.github.io/mineral-globe/#registers/bary/fluids/MGBe-L) or [inspect emerald chemistry](https://syntaxswine.github.io/mineral-globe/#registers/bary/profiles/Cs). [Madagascar maps, conflicts and source checks](Vugg-Bary.md).
 
 [**Where did the emerald come from?**](https://syntaxswine.github.io/mineral-globe/#registers/kian/sites/MA010GEM) · [Explore 943 gem references](https://syntaxswine.github.io/mineral-globe/#gems), [see where production reports lack a nearby core point](https://syntaxswine.github.io/mineral-globe/#gemgaps) or [compare fluids in quartz and emerald](https://syntaxswine.github.io/mineral-globe/#registers/kian/marks/B32). [Sources, decisions and replay](Vugg-Kian.md).

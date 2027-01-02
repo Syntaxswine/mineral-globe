@@ -1117,6 +1117,12 @@ __pycache__/
 !/source/occurrences/bary.py
 !/source/occurrences/bary.js
 !/source/occurrences/check_bary.cjs
+!/Vugg-Vohy*.csv
+!/Vugg-Vohy.md
+!/Vugg-Vohy.json
+!/source/occurrences/vohy.py
+!/source/occurrences/vohy.js
+!/source/occurrences/check_vohy.cjs
 !/Vugg-Tagu*.csv
 !/Vugg-Tagu.md
 !/Vugg-Tagu.json

@@ -107,6 +107,8 @@ def verify_public(original=False):
     kian.verify(data,rows,manifest,original)
     import bary
     bary.verify(data,rows,manifest,original)
+    import vohy
+    vohy.verify(data,rows,manifest,original)
     import tagu
     tagu.verify(data,rows,manifest,original)
     import mekong

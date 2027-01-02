@@ -1,0 +1,126 @@
+id,name,source_country,source_code,longitude,latitude,point_code,reason,units
+E0010,Mostaganem,Algeria,DZ,0.0014,35.9,,no interior match,
+E0073,Fej Hassen,Algeria,DZ,3.0,36.8333,,no interior match,
+E0074,Ghazaouet,Algeria,DZ,-1.9333,35.1,,no interior match,
+E0082,Lunda District,Angola,AO,20.25,8.41666,CF,different label,CF / CAF / Central African Republic
+E0101,Map Nora / Tati/Golden Eagle,Botswana,BW,25.9167,-24.75,ZA,different label,ZA / ZAF / South Africa
+E0125,M'Passa,Congo (Brazzaville),CG,14.16667,-4.38333,CD,different label,CD / COD / Democratic Republic of the Congo
+E0158,Kivu (Goma Kivu),Congo (Kinshasa),CD,27.5,-26.0,ZA,different label,ZA / ZAF / South Africa
+E0160,Bishasha (Mumba and Kasangura deposits),Congo (Kinshasa),CD,29.2333,-1.6667,RW,different label,RW / RWA / Rwanda
+E0169,Mokta (Dikodoua (Grand Lahou)),Cote D'Ivoire,CI,-5.0,5.13333,,no interior match,
+E0171,Apliki,Cyprus,CY,32.85,35.0667,,unlisted unit,-99 / CNM / Cyprus No Mans Area
+E0213,Ras Malaab,Egypt,EG,32.95,29.16667,,no interior match,
+E0232,St John,Egypt,EG,36.14278,23.6225,,no interior match,
+E0236,Quseir,Egypt,EG,34.3333,26.1667,,no interior match,
+E0243,Idku,Egypt,EG,30.25,31.25,,no interior match,
+E0253,Asmaradebara,Ethiopia,ET,38.75,15.0,ER,different label,ER / ERI / Eritrea
+E0254,Asmera Nippon,Ethiopia,ET,38.88333,15.33333,ER,different label,ER / ERI / Eritrea
+E0267,Bélinga (Djadi),Gabon,GA,11.0,13.2333,NG,different label,NG / NGA / Nigeria
+E0274,Ghana Cons Diamonds,Ghana,GH,-13.7,9.5,,no interior match,
+E0301,Conakry,Guinea,GN,-13.71,9.5,,no interior match,
+E0328,Oron,Israel,IL,35.98333,30.86667,JO,different label,JO / JOR / Jordan
+E0363,Yekepa,Liberia,LR,-8.4669,7.5839,GN,different label,GN / GIN / Guinea
+E0365,Gargaresh,Libya,LY,12.9667,32.8667,,no interior match,
+E0382,Ampangadiatany,Madagascar,MG,49.2167,-19.4167,,no interior match,
+E0393,Vatomandry,Madagascar,MG,49.01667,-19.35,,no interior match,
+E0397,Toliara,Madagascar,MG,43.7,-23.4,,no interior match,
+E0399,Pebane,Madagascar,MG,38.16667,-17.33333,,no interior match,
+E0400,Tamatave,Madagascar,MG,49.5,-18.0,,no interior match,
+E0413,Akjoujt Tailings Project,Mauritania,MR,14.5833,19.5,NE,different label,NE / NER / Niger
+E0419,Timerhdoudine,Morocco,MA,5.9833,32.9833,DZ,different label,DZ / DZA / Algeria
+E0420,Tourtite,Morocco,MA,5.8333,32.4833,DZ,different label,DZ / DZA / Algeria
+E0425,Zelmou (Jbel Zarouk),Morocco,MA,-2.5517,32.1014,DZ,different label,DZ / DZA / Algeria
+E0428,Azegurazegour,Morocco,MA,-6.85,34.0333,,no interior match,
+E0429,Bou Skour,Morocco,MA,-6.85,34.0333,,no interior match,
+E0430,Diebel Klak,Morocco,MA,-6.85,34.0333,,no interior match,
+E0431,Ouansimi,Morocco,MA,-6.85,34.0333,,no interior match,
+E0481,"Quelemane (Quelimane, Zambezi Estuary, Quelemane- Quinga coastline)",Mozambique,MZ,40.3333,-15.75,,no interior match,
+E0514,Koma Bangou,Niger,NE,-7.9997,17.0,MR,different label,MR / MRT / Mauritania
+E0545,Farasan Al Kabir South 0679,Saudi Arabia,SA,42.0,16.66667,,no interior match,
+E0548,Atlantis II Deep,Saudi Arabia,SA,38.0667,21.3833,,no interior match,
+E0559,Marampa,Sierra Leone,SL,-13.3,8.7,,no interior match,
+E0562,Babadori Stream,Sierra Leone,SL,-13.27611,8.46028,,no interior match,
+E0571,Darreh Hos,Somalia,SO,44.91667,9.98333,,unlisted unit,-99 / SOL / Somaliland
+E0572,Mur Bakayale,Somalia,SO,44.86667,10.01667,,unlisted unit,-99 / SOL / Somaliland
+E0573,Mait Island Guano,Somalia,SO,47.21667,11.2,,no interior match,
+E0574,Dalan,Somalia,SO,48.81667,11.08333,,unlisted unit,-99 / SOL / Somaliland
+E0778,Black Rock,South Africa,ZA,27.1667,-22.8333,BW,different label,BW / BWA / Botswana
+E0826,Brand-Se-Baai (Namakwa),South Africa,ZA,17.83333,-31.25,,no interior match,
+E0827,Namaqua Sands,South Africa,ZA,17.83333,-31.25,,no interior match,
+E0828,Cape Morgan,South Africa,ZA,28.36667,-32.7,,no interior match,
+E0830,"Umgababa (Umkomaas, Usipingo)",South Africa,ZA,30.85,-30.13333,,no interior match,
+E0844,Umbababa,South Africa,ZA,30.85,-30.13333,,no interior match,
+E0858,Pugu Hills,Tanzania,TZ,39.2833,-6.8333,,no interior match,
+E0876,"Sanyang (Batukunku, Kartung)",Gambia,GM,-16.8,13.25,,no interior match,
+E0877,Mt. Ahito,Togo,TG,-0.9333,7.2583,GH,different label,GH / GHA / Ghana
+E0879,Djebel Oust,Tunisia,TN,10.4583,26.5833,LY,different label,LY / LBY / Libya
+E0880,Djebel Sta,Tunisia,TN,10.4583,26.5833,LY,different label,LY / LBY / Libya
+E0941,Bou Craa,Western Sahara,EH,-12.85,26.35,MA,different label,MA / MAR / Morocco
+E0949,Konkola,Zambia,ZM,27.75,-12.3,CD,different label,CD / COD / Democratic Republic of the Congo
+E1023,Sanyati,Zimbabwe,ZW,28.16,-16.7,ZM,different label,ZM / ZMB / Zambia
+E1046,"Rezende (Rezende Group, Elgin, Perthshire, Umtali)",Zimbabwe,ZW,32.7083,-18.8833,MZ,different label,MZ / MOZ / Mozambique
+E1071,Hunters Road,Zimbabwe,ZW,29.5,-14.3333,ZM,different label,ZM / ZMB / Zambia
+C024,Cape York,Australia,AU,141.8667,-12.6833,,no interior match,
+C051,Christmas Island,Australia,AU,105.7158,-10.4219,,no interior match,
+C062,Frazer Island,Australia,AU,153.25,-24.6667,,no interior match,
+C066,Stradbroke Island,Australia,AU,153.9,-27.5,,no interior match,
+C074,Moiskal Island,Bangladesh,BD,91.9167,21.3333,,no interior match,
+C128,Tianbaoshan,China,CN,129.9839,42.9167,KP,different label,KP / PRK / North Korea
+C273,Chavara,India,IN,76.5,9.0,,no interior match,
+C274,Manavala Kurichi,India,IN,77.25,8.1667,,no interior match,
+C275,Nindakara,India,IN,76.5833,8.6667,,no interior match,
+C276,Vishakhapatnam,India,IN,83.5333,17.8333,,no interior match,
+C287,Gagu,Indonesia,ID,130.8833,-0.4667,,no interior match,
+C290,Waigeo,Indonesia,ID,129.8667,-0.05,,no interior match,
+C320,Geumdeogsan,,,125.95,39.7,KP,source has no single label,KP / PRK / North Korea
+C321,Jaeryeong,,,125.6667,38.4,KP,source has no single label,KP / PRK / North Korea
+C322,Musan,,,129.1667,42.1667,KP,source has no single label,KP / PRK / North Korea
+C323,Dongnam,,,128.7917,37.2778,KR,source has no single label,KR / KOR / South Korea
+C324,Hongcheon-Jaun,,,128.0167,37.8583,KR,source has no single label,KR / KOR / South Korea
+C325,Wando,,,126.6833,34.35,KR,source has no single label,KR / KOR / South Korea
+C326,Samgoe-Soryong,,,127.4333,36.2167,KR,source has no single label,KR / KOR / South Korea
+C331,Vientiane Plain,Laos,LA,102.0,18.0,TH,different label,TH / THA / Thailand
+C399,Parengarenga,New Zealand,NZ,172.9587,-31.5283,,no interior match,
+C400,Barrytown,New Zealand,NZ,171.3167,-42.208,,no interior match,
+C442,Rio Tuba,Philippines,PH,117.3333,8.7,,no interior match,
+C447,Pulmoddai,Sri Lanka,LK,80.95,8.95,,no interior match,
+C455,"Phuket Area, Offsh",Thailand,TH,98.25,7.9167,,no interior match,
+C462,Vientiane Plain,Vietnam,VN,102.6667,18.0,LA,different label,LA / LAO / Laos
+C464,Cat Khanh,Vietnam,VN,105.2,13.5,KH,different label,KH / KHM / Cambodia
+C466,Mi Tho,Vietnam,VN,109.25,13.75,,no interior match,
+ZMd010,Nama,Zambia,ZM,27.62099989984017,-12.256998999445557,CD,different label,CD / COD / Democratic Republic of the Congo
+GNd014,Los Islands,Guinea,GN,-13.74875799973995,9.475133330053723,,no interior match,
+ZAd295,Transkei,South Africa,ZA,30.118000000330937,-31.16700000050264,,no interior match,
+CDd060,Bishasha,Congo (Kinshasa),CD,29.23329999977193,-1.6666999993107083,RW,different label,RW / RWA / Rwanda
+EGd037,Ras Malaab,Egypt,EG,32.959421290878026,29.1949008302808,,no interior match,
+EGd070,Idku,Egypt,EG,30.24999999945493,31.249999999713395,,no interior match,
+MGd039,Pebane,Madagascar,MG,38.15747283999042,-17.290596449318286,,no interior match,
+MZd023,Quelemane,Mozambique,MZ,40.333299999852784,-15.749999999842998,,no interior match,
+SOd001,Darreh Hos,Somalia,SO,44.91666999980151,9.983329999999285,,unlisted unit,-99 / SOL / Somaliland
+SOd002,Mur Bakayale,Somalia,SO,44.86666999983356,10.01666999968512,,unlisted unit,-99 / SOL / Somaliland
+SOd003,Mait Island Guano,Somalia,SO,47.23995559749534,11.221717702366504,,no interior match,
+SOd004,Dalan,Somalia,SO,48.816670000000045,11.083329999294335,,unlisted unit,-99 / SOL / Somaliland
+ZAd299,Cape Morgan,South Africa,ZA,28.366669999616192,-32.69999999977199,,no interior match,
+ZAd301,Umgababa,South Africa,ZA,30.84608200856536,-30.13306157734354,,no interior match,
+EHd001,Bou Craa,Western Sahara,EH,-12.849999999902934,26.349999999256397,MA,different label,MA / MAR / Morocco
+EGd056,St John's Island,Egypt,EG,36.18969999929237,23.61769999968726,,no interior match,
+GNd022,Conakry,Guinea,GN,-13.710108924866631,9.503225152137873,,no interior match,
+ZMd018,Konkola,Zambia,ZM,27.750000000157797,-12.29999999935609,CD,different label,CD / COD / Democratic Republic of the Congo
+CGd002,M'Passa,Congo (Brazzaville),CG,14.16667000062273,-4.383330000079468,CD,different label,CD / COD / Democratic Republic of the Congo
+SLd009,Babadori Stream,Sierra Leone,SL,-13.276110000338122,8.460280000761315,,no interior match,
+ZWd077,Rezende,Zimbabwe,ZW,32.7083000002429,-18.883299999299027,MZ,different label,MZ / MOZ / Mozambique
+DZd011,Mostaganem,Algeria,DZ,0.04992603608917534,35.89995816747074,,no interior match,
+TZd001,Pugu Hills,Tanzania,TZ,39.283300000525685,-6.833300000726354,,no interior match,
+EHx001,Awsserd,Western Sahara,EH,-14.290000000098189,23.050000000115176,MA,different label,MA / MAR / Morocco
+GNx005,Bankole,Guinea,GN,-8.149999999953309,7.666666999572612,CI,different label,CI / CIV / Ivory Coast
+NAx006,Block J,Namibia,NA,14.601670000039917,-25.586940000389745,,no interior match,
+NAx008,Bogenfels,Namibia,NA,15.40610999976451,-27.844169999947553,,no interior match,
+SNx001,Boto,Senegal,SN,-11.377209999770571,12.433590000215077,ML,different label,ML / MLI / Mali
+SNx006,Faleme,Senegal,SN,-11.3780700001426,12.954980000037324,ML,different label,ML / MLI / Mali
+MZx014,Moebase,Mozambique,MZ,39.05999999986318,-16.99999999985164,,no interior match,
+ZMx027,Mokambo South,Zambia,ZM,28.386667000046998,-12.483610999959126,CD,different label,CD / COD / Democratic Republic of the Congo
+ZMx034,Nama,Zambia,ZM,27.61360999962784,-12.264170000030958,CD,different label,CD / COD / Democratic Republic of the Congo
+NAx058,Sandpiper,Namibia,NA,14.015277999740306,-24.184444000423525,,no interior match,
+GHx069,Seikrom,Ghana,GH,-0.4000000002303068,11.09999999996785,BF,different label,BF / BFA / Burkina Faso
+CIx018,Sissingué,Cote D'Ivoire,CI,-6.183057000442545,10.43182299986347,ML,different label,ML / MLI / Mali
+ZAx170,Xolobeni,South Africa,ZA,30.11000000027593,-31.17299999994532,,no interior match,

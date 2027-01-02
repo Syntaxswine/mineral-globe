@@ -244,10 +244,12 @@ function openStudies(initial,sourceOnly='',locators=null){
    $('totals').innerHTML='<strong>'+fmt(matches.length)+(matches.length===1?' row':' rows')+'</strong> · '+studies.size+' source link'+(studies.size===1?'':'s')+' · '+matches.filter(r=>r.kind==='primary').length+' primary'+(pooled?' · <span class="gold">'+pooled+' pooled across hosts</span>':'')
    $('studyList').innerHTML=matches.map(r=>{
     const {k,src,n,sample,kind,obs,th,sa,ref,method,level,thText,saltText,flag,basis}=r
+    const older=src==='Ianapera'&&/^(EQ9|S2) · FI (\d+)/.exec(sample)
     const z=src==='min14020176'&&supplement.pulang[n]
     const thermal=(value,raw)=>physical(raw??value)+(value!=null&&raw!==''&&raw!=null&&Number(raw)!==value?'<small>Mean '+esc(value)+'</small>':'')
     return '<tr><td><button class="inlineButton" data-key="'+k+'">'+esc(label(k))+' ↗</button><br>'+esc(ref.place)+'<small>'+esc(ref.country)+'</small></td>'+
     '<td>'+esc(sample)+'<small>'+link(ref.url,src+' · '+n)+'</small>'+
+    (older?'<small><a href="#registers/vohy/gas/'+older[1]+'-'+older[2]+'">'+(older[1]==='EQ9'?'Host disputed · quartz in 2009, emerald in 2017':'Check 2009 Raman table')+' ↗</a></small>':'')+
     (ref.download&&ref.download!==ref.url&&/^https:\/\/[^\s]+$/.test(ref.download)?'<small>'+link(ref.download,'Source file')+'</small>':'')+'</td>'+
     '<td><span class="'+(kind==='primary'?'cyan':'')+'">'+esc(kind)+'</span><small>'+esc(method)+' · '+esc(level)+'</small></td>'+
     '<td>'+thermal(th,thText)+'<small>Salinity</small>'+thermal(sa,saltText)+'</td>'+

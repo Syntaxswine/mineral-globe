@@ -1,0 +1,13 @@
+key,url,bytes,sha256
+ofre.pdf,https://pubs.usgs.gov/of/2005/1294/e/OF05-1294-E.pdf,32112410,e23225344ac4d93fe7154ffce74f575c8e7d93d7112027108c4d9320827e84ef
+data-asia.zip,https://pubs.usgs.gov/of/2005/1294/c/data/of2005-1294c.zip,23347,79f0708a1388d87105e40bde6e353539803cb259a50851e2bfb3f345b77faf6d
+toulouse.pdf,https://utheme.utoulouse.fr/files/original/6367583731e5f662af6523362dee1eeb03a07080.pdf,15659885,ef64e6b700d01f4c0ffb4577ed2d5d9e6655745d28dd3de802f4d2f66d845ace
+moz.pdf,https://inami.gov.mz/wp-content/uploads/2024/07/Censo-de-Mineradores-Artesanais-de-Mocambique-Outubro-2022.pdf,9504749,66e987a695e3617351f984512dad1cadd369f3ee151be598b56f455c263d4b98
+pebane.pdf,https://biblioteca.biofund.org.mz/wp-content/uploads/2019/01/1547470961-Perfil_Pebane.pdf,10197519,bd5ac0e14e2c9636eedffe27df831168988ea7102b6a759265ad6515200096fb
+pebane.html,https://www.mozambiquehighcommission.org.uk/zambezia-exports-372-000-tons-of-ilmenite.html,18110,fca611e2817cf71d824a5ee96ddb8107dfe639baadb441d1a8e11cf71fdd2da8
+afmap.html,https://pubs.usgs.gov/publication/ofr20241041/full,126896,c22f57747eb03cea54f30b9fbae19eb9694380cc2c0ed6f6971cbc6bdc73e8d5
+deposits.json,https://services3.arcgis.com/0OPQIK59PJJqLK0A/ArcGIS/rest/services/Africa_Mineral_Deposits/FeatureServer/55/query?where=1%3D1&outFields=*&returnGeometry=true&outSR=4326&f=json,630704,5b55d7fab1f1ce0f4c731550ebed0827466501945cac8e82eb7d0225c5b8256e
+Africa_GIS.gdb.zip,https://www.sciencebase.gov/catalog/file/get/607611a9d34e018b3201cbbf?f=__disk__30%2F8a%2Fb1%2F308ab140de2e0a1384172068209374d19ae4a65a,138139197,bd00e2a1d8d0a6cbb37bb9179c6828170ae7bd37c1e6af40219b24404455be67
+afdb22.json,https://www.sciencebase.gov/catalog/item/607611a9d34e018b3201cbbf?format=json,37343,77d394244b4f59c0bba981b651e34af0da57af2eadc68120cad1d0aa2292316a
+ne-units.zip,https://naturalearth.s3.amazonaws.com/10m_cultural/ne_10m_admin_0_map_units.zip,5003719,45bebe2aaf8bf42b9daf4428594925bcb11eabd32fe9dc6e0acf681438053eb5
+ianapera.csv,https://www.researchgate.net/profile/Stefano-Salvi-3/publication/318714858_Fluid_Inclusion_and_Stable_Isotope_Constraints_On_the_Formation_of_the_Ianapera_Emerald_Deposit_Southern_Madagascar/links/5b9d2f8892851ca9ed0d569d/Fluid-Inclusion-and-Stable-Isotope-Constraints-On-the-Formation-of-the-Ianapera-Emerald-Deposit-Southern-Madagascar.pdf#page=16,900,9e22f3a3584b301253eb6806335350640a45ad8b97f11eb7dd9edc344915e35a

@@ -1,5 +1,11 @@
 # Vugg mineral and fluid evidence
 
+## Historical deposit locations and Ianapera gas chemistry
+
+[Four USGS inventories](Vugg-Vohy.md) supply 3,834 references. Of these, 3,701 pass the map checks and 133 remain in the register. Of 943 possible links between two editions, 38 are more than 1 km apart. These tables remain separate from the core mine count. The [Mozambique census](Vugg-Vohy-census.csv) preserves provincial totals and two conflicting national figures.
+
+[The Ianapera thesis](Vugg-Vohy-gas.csv) adds a separate 38-row Raman table. Of 22 candidate pairs with Salvi et al., 83 gas fields agree and five blank nitrogen cells become non-detections. Sixteen earlier rows lack pairs. The thesis lists EQ9 with quartz while the article calls it emerald. Both give carbonic phase measurements. [Cell comparison](Vugg-Vohy-cells.csv) · [Growth evidence](Vugg-Vohy-growth.csv).
+
 ## Madagascar · from working to inclusion
 
 [The Mananjary district study](Vugg-Bary.md) connects four of six 2003 laboratory samples to mine sections. Twelve named entries remain local to the district diagrams. Six pairwise comparisons of four villages give distance ratios of 2.43–3.25 relative to the 2020 printed scale. The [1993 sampling marks](Vugg-Bary-samples.csv) give five base-number matches in seven spectra, with printed conflicts retained. Fluid photographs have permit-level provenance only.
@@ -1989,7 +1995,7 @@ The new files in the evidence archive include the original queue, search screen,
 - [Central Asian carbonatites](https://doi.org/10.3390/min13040573) · distinguish Table S3.2 quartz, S3.3 fluorite and S3.4 Mongolian groups. For S3.4 the host assignment follows rock group and paper text. The first group represents fluorapatite and the second fluorite. Review that inference before fitting. Starred Na and K use melting data in S3.2, starred Na in S3.3 also uses melting data, and starred Ca in S3.4 comes from SEM. These concentrated systems have separate evidence labels.
 - [Halasheng](https://doi.org/10.3390/min14121278) · S4 gas chromatography reports bulk sphalerite decrepitation. H2O uses powers of ten in the workbook. The S3 thermal groups are separate. [Chaijiagou](https://doi.org/10.3390/min16010071) · S4 gives pyrite He–Ar yields and ratios on a sample basis.
 - [Boqueirão](https://doi.org/10.3390/min9040233) · Table 1 reports a Raman gas phase and a calculated bulk model for the same inclusion. Add method and analyte to the source and locator pair to identify a unique chemical reading. Use the method or evidence_type when comparing repeated CO2 or N2 labels. Microcline maps to the K-feldspar entry. [Hammam–Zriba](https://doi.org/10.3390/min15050489) · Fig. 12E reports 63 mol% CO2 and 37 mol% CH4 in the volatile phase. Occurrence spans primary and secondary groups.
-- [Ianapera](https://doi.org/10.3749/canmin.1700017) · Table 5, transcribed to ianapera.csv from the article. Proximal S2 and distal EQ9 identify emerald. Tur1 identifies quartz. Check H2S for se1531 and se1601 and N2 for h668 against the prose. These three values are withheld from numeric_value. Preserve the inequality signs and nondetections.
+- [Ianapera](https://doi.org/10.3749/canmin.1700017) · Table 5, transcribed to ianapera.csv from the article. The article assigns proximal S2 and distal EQ9 to emerald and Tur1 to quartz. [The earlier thesis](Vugg-Vohy.md) lists EQ9 as quartz, so its host remains disputed. S2 lacks an explicit host in the thesis gas table. Check H2S for se1531 and se1601 and N2 for h668 against the prose. These three values are withheld from numeric_value. Preserve the inequality signs and nondetections.
 - [Blagodatnoye](https://doi.org/10.3390/min11101090) · selected unambiguous CAS rows in supplementary Tables S1–S14. S6 is pyrrhotite and excluded. For sample 7/96.0, S2 is quartz and S3 arsenopyrite. GC–MS percentages are normalized chromatographic peak areas after crushing. They cannot be used as molar or mass percentages of the fluid. Table 2 Raman values represent a separate gas phase series.
 
 
