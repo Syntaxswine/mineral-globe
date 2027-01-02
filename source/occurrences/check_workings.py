@@ -97,6 +97,8 @@ def verify_public(original=False):
     jilau.verify(data,rows,manifest,original)
     import lampang
     lampang.verify(data,rows,manifest,original)
+    import mekong
+    mekong.verify(data,rows,manifest,original)
     import ranong
     ranong.verify(data,rows,manifest,original)
     import faces

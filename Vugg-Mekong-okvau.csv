@@ -1,0 +1,11 @@
+key,epsg,px,py,east,north,longitude,latitude,district,code,inside_265,operation
+32648-0,32648,457,289,694056,1397096,106.78664,12.631943,Kaev Seima,KHM.011.001,True,Inverse of UTM zone 48N (with axis order normalized for visualization)
+32648-1,32648,451,283,693841,1397358,106.784681,12.634324,Kaev Seima,KHM.011.001,True,Inverse of UTM zone 48N (with axis order normalized for visualization)
+32648-2,32648,463,283,694270,1397358,106.788631,12.634298,Kaev Seima,KHM.011.001,True,Inverse of UTM zone 48N (with axis order normalized for visualization)
+32648-3,32648,463,295,694270,1396834,106.788598,12.629562,Kaev Seima,KHM.011.001,True,Inverse of UTM zone 48N (with axis order normalized for visualization)
+32648-4,32648,451,295,693841,1396834,106.784648,12.629588,Kaev Seima,KHM.011.001,True,Inverse of UTM zone 48N (with axis order normalized for visualization)
+3148-0,3148,457,289,694056,1397096,106.78689,12.632944,Kaev Seima,KHM.011.001,True,Inverse of UTM zone 48N + Ballpark geographic offset from Indian 1960 to WGS 84 (with axis order normalized for visualization)
+3148-1,3148,451,283,693841,1397358,106.784931,12.635326,Kaev Seima,KHM.011.001,True,Inverse of UTM zone 48N + Ballpark geographic offset from Indian 1960 to WGS 84 (with axis order normalized for visualization)
+3148-2,3148,463,283,694270,1397358,106.788882,12.635299,Kaev Seima,KHM.011.001,True,Inverse of UTM zone 48N + Ballpark geographic offset from Indian 1960 to WGS 84 (with axis order normalized for visualization)
+3148-3,3148,463,295,694270,1396834,106.788849,12.630563,Kaev Seima,KHM.011.001,True,Inverse of UTM zone 48N + Ballpark geographic offset from Indian 1960 to WGS 84 (with axis order normalized for visualization)
+3148-4,3148,451,295,693841,1396834,106.784898,12.630589,Kaev Seima,KHM.011.001,True,Inverse of UTM zone 48N + Ballpark geographic offset from Indian 1960 to WGS 84 (with axis order normalized for visualization)

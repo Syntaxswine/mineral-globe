@@ -1,7 +1,7 @@
 // The disc preserves two different numbering systems. Only match IDs within a series.
 const discLayer=(()=>{
  const all=new Map(),country=new Map(),n6=new Map(),pacific=new Map(),districts=new Map()
- const tests={'':'All archive references',dTHsurvey:'Thailand · basalt survey',dTHplan:'Thailand · kaolin applications',dTHmap:'Thailand · outlines',dTHmine:'Thailand · industrial mine',dTHquarry:'Thailand · quarry',dTHgoods:'Thailand · resource tags',dTHedge:'Thailand · crosses provinces',dTJcentre:'Tajikistan · project centres',dTJmap:'Tajikistan · OSM outlines',dTJmine:'Tajikistan · industrial mine',dTJquarry:'Tajikistan · quarry',dTJedit:'Tajikistan · edits and additions',dPHall:'Philippines · all references',dPHmet:'Philippines · metallic survey',dPHop:'Philippines · operating label',dPHpast:'Philippines · stopped label',dPHvii:'Philippines · quarry localities',dPHout:'Philippines · listed production',dPHrights:'Philippines · Caraga rights 2015',dPHname:'Philippines · three projects',dZAland:'South Africa · farm portions',dZAold:'South Africa · recovered keys',dBRtitle:'Brazil · distant, inside title',dBRopen:'Brazil · outside both tests',dBRall:'Brazil · GPS exposure stations',dBRgap:'Brazil · beyond 1 km',dBRreview:'Brazil · reviewed descriptions',dBRsheet:'Brazil · Sobradinho sheet',dUYwork:'Uruguay · documented workings',dUYall:'Uruguay · all mapped survey cards',dUYgeo:'Uruguay & Brazil · geode studies',dFE:'North Pacific · 1997 survey',dFEL:'North Pacific · lodes',dFEP:'North Pacific · placers',dFEGap:'Districts without a core point',dFEShaft:'Valdez Creek · shafts',dFERos:'Russia · proposed parcels',dFERosGap:'Russia · parcels without a core point',dN6:'2017 · Norilsk map symbols',dProd:'MAS · producer labels',dPlant:'MAS · plant in later export',dLost:'MAS · producer ID absent later',dPit:'MAS · pit or main entrance',dMas:'MAS/MILS · all mapped',dMr:'MRDS · site records',dMany:'MRDS · several later IDs',dFar:'ID link over 10 km',dReport:'2005 · deposit tables',dW:'Tungsten records'}
+ const tests={'':'All archive references',dKHmine:'Cambodia · Okvau mine symbol',dKHarea:'Cambodia · concession references',dKHrock:'Cambodia · deposit register',dTHsurvey:'Thailand · basalt survey',dTHplan:'Thailand · kaolin applications',dTHmap:'Thailand · outlines',dTHmine:'Thailand · industrial mine',dTHquarry:'Thailand · quarry',dTHgoods:'Thailand · resource tags',dTHedge:'Thailand · crosses provinces',dTJcentre:'Tajikistan · project centres',dTJmap:'Tajikistan · OSM outlines',dTJmine:'Tajikistan · industrial mine',dTJquarry:'Tajikistan · quarry',dTJedit:'Tajikistan · edits and additions',dPHall:'Philippines · all references',dPHmet:'Philippines · metallic survey',dPHop:'Philippines · operating label',dPHpast:'Philippines · stopped label',dPHvii:'Philippines · quarry localities',dPHout:'Philippines · listed production',dPHrights:'Philippines · Caraga rights 2015',dPHname:'Philippines · three projects',dZAland:'South Africa · farm portions',dZAold:'South Africa · recovered keys',dBRtitle:'Brazil · distant, inside title',dBRopen:'Brazil · outside both tests',dBRall:'Brazil · GPS exposure stations',dBRgap:'Brazil · beyond 1 km',dBRreview:'Brazil · reviewed descriptions',dBRsheet:'Brazil · Sobradinho sheet',dUYwork:'Uruguay · documented workings',dUYall:'Uruguay · all mapped survey cards',dUYgeo:'Uruguay & Brazil · geode studies',dFE:'North Pacific · 1997 survey',dFEL:'North Pacific · lodes',dFEP:'North Pacific · placers',dFEGap:'Districts without a core point',dFEShaft:'Valdez Creek · shafts',dFERos:'Russia · proposed parcels',dFERosGap:'Russia · parcels without a core point',dN6:'2017 · Norilsk map symbols',dProd:'MAS · producer labels',dPlant:'MAS · plant in later export',dLost:'MAS · producer ID absent later',dPit:'MAS · pit or main entrance',dMas:'MAS/MILS · all mapped',dMr:'MRDS · site records',dMany:'MRDS · several later IDs',dFar:'ID link over 10 km',dReport:'2005 · deposit tables',dW:'Tungsten records'}
  function unpack([keys,...a]){
   return a.map(values=>{
    const t={}
@@ -13,6 +13,7 @@ const discLayer=(()=>{
   all.clear();country.clear();n6.clear();pacific.clear();districts.clear()
   if(typeof suyocData!=='undefined')suyocLayer.add(pacific,rows)
   if(typeof jilauData!=='undefined')jilauLayer.add(pacific,rows)
+  if(typeof mekongData!=='undefined')mekongLayer.add(pacific,rows)
   if(typeof ranongData!=='undefined')ranongLayer.add(pacific,rows)
   if(typeof lampangData!=='undefined')lampangLayer.add(pacific,rows)
   if(typeof bellevueData!=='undefined')bellevueLayer.add(pacific,rows)
@@ -45,6 +46,7 @@ const discLayer=(()=>{
   for(const v of unpack(discData.links))all.get(v.key).links.push(v)
  }
  function passes(k,v){
+  if(/^KH[CDM]-/.test(k)||v?.startsWith('dKH'))return typeof mekongData!=='undefined'&&mekongLayer.passes(pacific.get(k),v)
   if(/^RAN-/.test(k)||v==='dTHplan'||v==='dTHsurvey')return typeof ranongData!=='undefined'&&ranongLayer.passes(pacific.get(k),v)
   if(/^LPT-/.test(k)||v?.startsWith('dTH'))return typeof lampangData!=='undefined'&&lampangLayer.passes(pacific.get(k),v)
   if(/^TJ[AO]-/.test(k)||v?.startsWith('dTJ'))return typeof jilauData!=='undefined'&&jilauLayer.passes(pacific.get(k),v)
@@ -74,7 +76,7 @@ const discLayer=(()=>{
   }
  }
  function words(k){
-  if(/^(LPT|RAN)-/.test(k))return pacific.get(k).words
+  if(/^(LPT|RAN|KH[CDM])-/.test(k))return pacific.get(k).words
   if(/^TJ[AO]-/.test(k))return pacific.get(k).words
   if(/^PH[SBXH]-/.test(k))return pacific.get(k).words
   if(k.startsWith('BVP-'))return pacific.get(k).words
@@ -103,6 +105,7 @@ const discLayer=(()=>{
   return t?'<p class="irWarn">'+esc(t.assessment+' · '+Number(t.km).toFixed(2)+' km to the survey reference. '+(t.assessment==='Location conflict'?'Do not use this point to locate a mine.':'The district can cover multiple workings.'))+'</p>':''
  }
  function card(k){
+  if(/^KH[CDM]-/.test(k))return mekongLayer.card(pacific.get(k))
   if(/^RAN-/.test(k))return ranongLayer.card(pacific.get(k))
   if(/^LPT-/.test(k))return lampangLayer.card(pacific.get(k))
   if(/^TJ[AO]-/.test(k))return jilauLayer.card(pacific.get(k))
@@ -240,6 +243,7 @@ function discView(focus,{go,repo,pick}){
   const n=L.count(t)
   return head(t.name)+(n?p('<a href="#disc/'+esc(t.code)+'">Explore '+n+' references on Earth ↗</a>'):warn('No plotted references in this layer.'))+
    grid([['Existing inventory',t.inventory],['Yearbook IDs unplaced',t.unplaced],['MAS references',t.mas],['MRDS references',t.mrds],['2005 deposits',t.report],['Held apart',t.held]])+
+   (t.code==='KH'?p('<a href="#registers/mekong/facilities/0009">Okvau & 23 facility reviews ↗</a> · <a href="#registers/mekong/windows/090-19">Cambodia · compare quarry locations ↗</a> · <a href="#registers/mekong/inclusions/H04">Halo fluids ↗</a>'):'')+
    (t.code==='TH'?p('<a href="#registers/ranong/plans/25361">Thai concession archive and Chatree microthermometry ↗</a> · <a href="#registers/ranong/nam/31895">Basalt survey and pit water ↗</a>'):'')+
    (t.code==='TH'?p('<a href="#registers/lampang/areas/W1525860894">Chatree · 77 provinces, quarries and vein fluids ↗</a>'):'')+
    (t.code==='TJ'?p('<a href="#registers/jilau/centres/TJA-1">Jilau and Taror · coordinate conflicts, licences and fluids ↗</a>'):'')+

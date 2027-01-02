@@ -1,5 +1,9 @@
 # Vugg mineral and fluid evidence
 
+## Cambodia · from workings to fluids
+
+The [Cambodia review](Vugg-Mekong.md) separates 23 USGS facilities, 307 Open Development Cambodia concession records and 137 JICA occurrences. One approximate Okvau mine symbol, 164 area references and 116 deposit positions are available in separate map filters. The 78 deposit and area comparisons keep rounding tests distinct from site identity. A check against 58 ministry corners finds two conflicting quarry outlines and reverses the Bos Dambang containment result. At Halo, 17 quartz populations report 223 measurements in aggregate. Six local vein contacts include one disputed order. Three observations from Ratanakiri zircon distinguish water, gas and the surrounding halo. All remain separate from the core inventories and simulator recipes.
+
 ## Thailand · Nam Yuen
 
 The [Si Wichian grant survey](Vugg-Ranong.md#nam-yuen) adds one estimated concession centre to the separate Thai map layer. Its 25-leg circuit closes within 6.5 cm. A second pair of rights in Song remains unplaced. [Ten monitoring samples](Vugg-Ranong-pitwater.csv) contribute 40 modern water measurements with certificate, chapter and summary locators. The conflicting pit coordinate remains withheld. No inclusion or recipe count changes.

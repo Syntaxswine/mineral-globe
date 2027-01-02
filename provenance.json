@@ -21,8 +21,8 @@
       "sha256": "064d02266b6d415606a26413c9c63806dceca4b79ad9ea2d1c361a75c60b116b"
     }
   ],
-  "offline_sha256": "a2eac385afde2081bd1959ab493dc21cff8973f89cc8948055616d046fe81d2d",
-  "offline_bytes": 157944326,
+  "offline_sha256": "03b0c95a328ef562a4b493556056d2cefb2595e2490fb31d26ca5f79ffbf35a7",
+  "offline_bytes": 158051389,
   "download_page_sha256": "396389c02dc07b18a1de6232b6c280a5c07967e08f8ad6e7930ff0dfee1da726",
   "mine_encoding": "point-columns-1",
   "logical_mines_sha256": "caa01050c0ede97a72c31530a4b69d3790c08b82e28f5339f228b2a1403272c2",
@@ -2071,7 +2071,7 @@
       "staged": 245
     }
   },
-  "archive_sha256": "3232cc9ad83ffde54ff5d7763860869ac3107e37573e151b39972512077a5e0f",
+  "archive_sha256": "71fa68f67408f12526d573381b556eddc139bc0b96b388d32e5bdd8ea9b1ea76",
   "payload_sha256": {
     "mines.gz": "962a3e8a743e5655e3a67a5b73174e5d7133d4466b438b1e0724d1df0ada3e47",
     "network.gz": "39c6d88ba6fa856bc14112267292638eba2f4384bb1fc505f109eb8d593ce804",
@@ -2337,5 +2337,21 @@
     "Vugg-Koryak-totals.csv": "c0ecc99702bcf75f11acb5b99f2ad4f9e8b8f1b84a819a877cfefbf3fce49180",
     "Vugg-Koryak-vertices.csv": "b1595b9629281eb2a3ceea62999b51d5250a1aa6a153a179d653984f945e8ac4",
     "Vugg-Koryak.json": "b4cf2552d519066b4119662ee9ef2ed8b8fedf39177bde721ec5b371979f50e8"
+  },
+  "mekong_audits": {
+    "Vugg-Mekong-areas.csv": "dfd5b38270e076ff3dce0cd77ed335c9e4f68b91343f0ab4d6f210747f15a78b",
+    "Vugg-Mekong-corners.csv": "dfc6d9d5ef36c9d991ffcbb816b909555e11d51648ae0b0d2d780ea2953790c4",
+    "Vugg-Mekong-deposits.csv": "9e77d45fc9c67392a7e967d58265c97fb18112fcc9cff55bd6a7e3118a39f0cb",
+    "Vugg-Mekong-facilities.csv": "d4978beea4de801a4a20b428bde9a835a7e503fdf5709f0e2744a6665e10f2a2",
+    "Vugg-Mekong-growth.csv": "cc1a4908ddf7c2e34d82a13a6c8c0621a67f0d9006c31bfee47ea0c169c9bb22",
+    "Vugg-Mekong-inclusions.csv": "62e20b4072b268e521082645f959cabba1acd8cafaaf5949732c7ab8bbe09599",
+    "Vugg-Mekong-okvau.csv": "cd03c85050ef3dc0d7d40dc1cb78cf979fcbab5751388f07527e84bfccad848f",
+    "Vugg-Mekong-pages.csv": "18f9df926dafbbbbab0f7d9b1b552376b8a78076e838fad648a01f92fb8760b8",
+    "Vugg-Mekong-provinces.csv": "0ddd275af90c5a90ca9cd5c2c9e5bcea3e51b3aad6845b76bac2f079d7c615fb",
+    "Vugg-Mekong-quarries.csv": "18c22bef01b095c089daeb554fbd48d8dd19cc9bb8498b07fc69e5f91c902665",
+    "Vugg-Mekong-sources.csv": "21a504f3b34c49a7efd4c0a2076f1d3a606026dc16e6aae9eaa44be8c0c168b7",
+    "Vugg-Mekong-windows.csv": "fdd351854376811f83f39978c8efe48655a09a6c1572af3acd9b8b2f0102c119",
+    "Vugg-Mekong-zircon.csv": "0965b69f19a5f2081e33668e42228c4b54c84badba189c0c96c922d88abe714b",
+    "Vugg-Mekong.json": "c38ae19fc91af0fdbddd8b8f619c3e9d9cb44588035845126fbb5da8c6ca4b64"
   }
 }
