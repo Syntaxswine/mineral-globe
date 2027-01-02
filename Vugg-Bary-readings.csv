@@ -1,0 +1,38 @@
+key,fluid,page,locator,quantity,first,last,unit,basis
+R1,Akly2-P,96,V-2,CO₂ melting,-56.9,-56.2,°C,Observed
+R2,Akly2-P,96,V-2,CO₂ homogenisation,15.5,21.3,°C,Observed
+R3,MABe-P,96,V-2,CO₂ melting,-56.7,-55.9,°C,Observed
+R4,MABe-P,96,V-2,CO₂ homogenisation,20.4,29.3,°C,Observed
+R5,MGBe-P,96,V-2,CO₂ melting,-56.9,-55.7,°C,Observed
+R6,MGBe-P,96,V-2,CO₂ homogenisation,20.3,28.7,°C,Observed
+R7,MBe-P,96,V-2,CO₂ melting,-56.7,-54.7,°C,Observed
+R8,MBe-P,96,V-2,CO₂ homogenisation,21.3,30.5,°C,Observed
+R9,Akly2-S,99,V-4-3-2,CO₂ homogenisation,9.5,13.8,°C,Observed
+R10,MABe-S,99,V-4-3-2 · three exceptions,CO₂ melting,-57.3,-57.2,°C,Observed
+R11,MABe-S,99,V-4-3-2 · three exceptions,CO₂ homogenisation,27.1,28,°C,Observed
+R12,MS1-C,85,V-4-1,CO₂ melting,≈−56.6 ± 0.2,,°C,Observed
+R13,MS1-C,85,V-4-1,CO₂ homogenisation,24,30,°C,Observed
+R14,MS1-L,85,V-4-1,Eutectic,-23,-19,°C,Observed
+R15,MS1-L,85,V-4-1,Final ice melting,-5.3,-3.5,°C,Observed
+R16,MS1-L,85,V-4-1,Homogenisation,180,420,°C,Observed
+R17,MAC5-LC,89,V-4-2-1,"CO₂ melting, main",-57.2,-55.2,°C,Observed
+R18,MAC5-LC,90,V-4-2-1,Clathrate melting,7,7.6,°C,Observed
+R19,MAC5-LC,90,V-4-2-1,CO₂ homogenisation,15.1,31,°C,Observed
+R20,MAC5-LC,91,V-4-2-1,Total homogenisation ±10 °C,311,350,°C,Observed
+R21,MAC5-C,93,V-4-2-2,"CO₂ melting, main",-56.9,-56.1,°C,Observed
+R22,MAC5-C,94,V-4-2-2,CO₂ homogenisation,4.6,23.2,°C,Observed
+R23,MAC5-L,95,V-4-2-3,Eutectic,≈−21,,°C,Observed
+R24,MAC5-L,95,V-4-2-3,Ice melting,-4.6,0,°C,Observed
+R25,MAC5-L,95,V-4-2-3,Total homogenisation,100,350,°C,Observed
+R26,MGBe-L,101,V-4-3-3,Eutectic,≈−20.8,,°C,Observed
+R27,MGBe-L,101,V-4-3-3,Ice melting,-1.6,-0.4,°C,Observed
+R28,MGBe-L,101,V-4-3-3,Total homogenisation,77,311,°C,Observed
+R29,MABe-L,102,V-4-4,Homogenisation,100,370,°C,Observed
+R30,MS1-L,85,V-4-1,Salinity,7,10,wt% NaCl eq,Author estimate
+R31,MS1-L,104,V-5,Salinity,6.3,8.8,wt% NaCl eq,Author estimate
+R32,MAC5-LC,90,V-4-2-1,Salinity,4.5,6,wt% NaCl eq,Author estimate
+R33,MAC5-L,95,V-4-2-3,Salinity,0,7.3,wt% NaCl eq,Author estimate
+R34,MGBe-L,101,V-4-3-3,Salinity,0,4.4,wt% NaCl eq,Author estimate
+R35,MABe-L,102,V-4-4,Salinity,≈5,,wt% NaCl eq,Analogy
+R36,MAC5-LC,90,V-4-2-1,XCO₂,0.02,0.44,mole fraction,Calculated
+R37,MAC5-LC,104,V-5 prose,XCO₂,0.01,0.45,mole fraction,Summary

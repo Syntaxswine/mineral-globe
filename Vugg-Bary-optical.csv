@@ -1,0 +1,16 @@
+key,host,scope,family,magnification,timing,detail,page,position
+a,Emerald,"Cario pair, permit only",I,25,Primary,"Negative crystal, two liquids and gas. Linear neighbours have uncertain timing.",53,top left
+b,Emerald,"Cario pair, permit only",,25,Unassigned,Negative crystal and solid with either two liquids or liquid and gas.,53,top right
+c,Emerald,"Cario pair, permit only",I / III,25,Primary or pseudosecondary possible,"Single visible fluid phase, liquid or gas. Isolated I and a cluster labelled primary III.",53,middle left
+d,Emerald,"Cario pair, permit only",III,25,Primary or pseudosecondary possible,Several phases and small bubbles. Liquid and gas alternatives remain open.,53,middle right
+e,Emerald,"Cario pair, permit only",II / III,25,Primary or pseudosecondary possible,"Flat cavities, multiple possible two- and three-phase fills.",53,bottom left
+f,Emerald,"Cario pair, permit only",III,65,Primary or pseudosecondary possible,Solids restrict a bubble in a multiphase cavity.,53,bottom right
+g,Emerald,"Cario pair, permit only",III,65,Primary or pseudosecondary possible,"Rounded outline, grouped with f and h.",54,top left
+h,Emerald,"Cario pair, permit only",III,65,Primary or pseudosecondary possible,"Rounded outline, grouped with f and g.",54,top right
+i,Emerald,"Cario pair, permit only",IV,25,Primary or pseudosecondary possible,Aligned tubes and a healed feature with opaque minerals.,54,middle left
+j,Emerald,"Cario pair, permit only",IV,65,Primary or pseudosecondary possible,Some cavities contain solid aggregates.,54,middle right
+k,Emerald,"Cario pair, permit only",V,65,Secondary,Curved arrays with varied phases.,54,bottom left
+l,Emerald,"Cario pair, permit only",V,10,Secondary,Healed fractures.,54,bottom right
+m,Emerald,"Cario pair, permit only",V,10,Secondary,Healed fractures.,55,top left
+n,Emerald,"Cario pair, permit only",,65,Unassigned,Flat multiphase cavities with dendritic features.,55,top right
+o,Emerald,"Cario pair, permit only",,65,Unassigned,Fine veil around fractures.,55,middle left

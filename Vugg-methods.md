@@ -1,5 +1,11 @@
 # Vugg mineral and fluid evidence
 
+## Madagascar · from working to inclusion
+
+[The Mananjary district study](Vugg-Bary.md) connects four of six 2003 laboratory samples to mine sections. Twelve named entries remain local to the district diagrams. Six pairwise comparisons of four villages give distance ratios of 2.43–3.25 relative to the 2020 printed scale. The [1993 sampling marks](Vugg-Bary-samples.csv) give five base-number matches in seven spectra, with printed conflicts retained. Fluid photographs have permit-level provenance only.
+
+The [16 laboratory populations](Vugg-Bary-fluids.csv) include one unmeasurable quartz population. [37 fields](Vugg-Bary-readings.csv), [12 paired observations](Vugg-Bary-pairs.csv), [eight relative events](Vugg-Bary-growth.csv) and [18 solid emerald comparisons](Vugg-Bary-profiles.csv) preserve distinct evidence types. Conflicting summary values, gas models and assumed inputs stay separate from individual observations. No new core pins, confirmed broth or scenario changes.
+
 ## Global gemstone archive and Madagascar emeralds
 
 [The GEMDATA audit](Vugg-Kian.md) reconciles 1,022 references in the main file, 623 groups and 248 separate errata. Of 943 mapped reference labels, 480 have a production flag, including 457 outside the US. A WGS84 distance check leaves 444 without a core point within 1 km. [Country summaries](Vugg-Kian-countries.csv) record separate counts for historical locations, holds, production, neighbours and unplaced Yearbook IDs. No town, group mean or gazetteer point increases the core mine count.

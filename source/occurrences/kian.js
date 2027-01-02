@@ -31,6 +31,7 @@ const kianLayer=(()=>{
   const place=t.site==='KIG-KIAN'
   return '<h3>'+esc(t.name)+'</h3><p>'+esc(t.gems||'Resource unassigned')+'</p>'+
    (place?'<p>GeoNames settlement. The emerald sampling point is unknown.</p>':'<p>'+esc(t.country+' · '+status(t))+'</p><p>GEMDATA · historical reference. The label can represent a nearby town or region.</p>')+
+   (place||t.code==='MG'?'<button class="mineAction" data-sh="bary/mines/A2">Emerald workings ↗</button>':'')+
    '<button class="mineAction" data-sh="kian/'+(place?'marks/B32':'sites/'+t.key)+'">'+(place?'Read the inclusion evidence':'Check the site and its group')+' ↗</button>'
  }
  return {add,card,passes,status,countries}
@@ -54,8 +55,9 @@ function kianView(focus,{go,pick,repo}){
  const near=t=>d.near.filter(v=>v.source===t.key)
  const fmt=(v,f)=>!v||v==='0'||v==='99999'?'Unknown':(v==='1945'?'1945 or earlier':v)+' · '+({0:'precision unknown',1:'disputed',2:'source precise'}[f]||'precision unknown')
  const short=r=>r.name+' · '+(r.gems||'Unassigned')
- const study=()=>p(to('marks','B32','Read the Kianjavato plot')+' · '+to('raman','R1284','Inspect one mixed inclusion')+' · '+to('growth','G1','Trace quartz growth'))
- const locality=()=>p(anchor('mine/KIG-KIAN','Kianjavato settlement ↗')+' · '+link('https://www.geonames.org/1063531/','GeoNames')+' · '+file('places','Place checks')+'. The exact collection site remains unknown.')
+ const districtLink=()=>p(anchor('registers/bary/mines/A2','Explore the quarry sections')+' · '+anchor('registers/bary/fluids/MGBe-L','Compare the 2003 samples'))
+ const study=()=>districtLink()+p(to('marks','B32','Read the Kianjavato plot')+' · '+to('raman','R1284','Inspect one mixed inclusion')+' · '+to('growth','G1','Trace quartz growth'))
+ const locality=()=>districtLink()+p(anchor('mine/KIG-KIAN','Kianjavato settlement ↗')+' · '+link('https://www.geonames.org/1063531/','GeoNames')+' · '+file('places','Place checks')+'. The exact collection site remains unknown.')
  const names=keys=>ids(keys).map(k=>to('sites',k,k+' · '+short(find('sites',k)))).join('<br>')
  const menu=(k,values)=>values.map(t=>to(k,t.key,t.key+' · '+t.name)).join(' · ')
  function countries(t){
@@ -85,6 +87,7 @@ function kianView(focus,{go,pick,repo}){
   const group=find('groups',t.group)
   const deps=d.deposits.filter(v=>ids(v.refs).includes(t.key)),fac=d.facilities.filter(v=>ids(v.refs).includes(t.key))
   return h(t.name||t.key)+p(to('countries',t.code,country.name)+' · '+esc(t.key))+
+   (['MA015GEM','MA021GEM'].includes(t.key)?p(anchor('registers/bary/mines/B1','Check the reported alias')+' · The two populated-place entries are 216.19 km apart. Their start dates are disputed.'):'')+
    (t.hold?warn('Off map · '+t.hold):p(anchor('mine/'+t.site,'See reference on Earth ↗')+' · Positions may represent towns, districts or islands.'))+
    grid([['Resource flags',t.gems||'None set'],['Production',kianLayer.status(t)],['Discovery',fmt(t.discovery,t.disc_p)],['Production start',fmt(t.production,t.pro_p)],['Source lat, lon',t.lat&&t.lon?t.lat+', '+t.lon:''],['Location note',t.place_note],['Comment',t.note]])+
    (t.gems.includes('★')?p('★ marks source code 5, a major gem. Other flags give presence only.'):'')+

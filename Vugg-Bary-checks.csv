@@ -1,0 +1,7 @@
+key,village1,village2,scale_pt_per_km,page_km,globe_km,ratio
+1061613-1063531,Manakana,Kianjavato,44.498,2.40,5.82,2.43
+1061613-1064009,Manakana,Irondro,44.498,6.31,16.63,2.64
+1061613-1058621,Manakana,Morafeno,44.498,6.25,17.46,2.79
+1063531-1064009,Kianjavato,Irondro,44.498,4.86,12.63,2.60
+1063531-1058621,Kianjavato,Morafeno,44.498,3.93,11.64,2.97
+1064009-1058621,Irondro,Morafeno,44.498,3.50,11.37,3.25

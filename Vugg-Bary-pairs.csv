@@ -1,0 +1,13 @@
+key,fluid,phase,page,locator,TfCO2_C,ThCO2_C,CH4_percent_estimate,interpretation
+T1,MABe-P,Carbonic,97,V-3 and V-4 · MABe row 1,-57.1,29.3,,Incompatible with binary diagram
+T2,MABe-P,Carbonic,97,V-3 and V-4 · MABe row 2,-57.1,23.9,2,Diagram estimate only
+T3,MABe-P,Carbonic,97,V-3 and V-4 · MABe row 3,-57.1,21.2,2,Diagram estimate only
+T4,MGBe-P,Carbonic,97,V-3 and V-4 · MGBe row 1,-57.1,25.5,2,Diagram estimate only
+T5,MGBe-P,Carbonic,97,V-3 and V-4 · MGBe row 2,-57.6,26.2,,Incompatible with binary diagram
+T6,MGBe-P,Carbonic,97,V-3 and V-4 · MGBe row 3,-57.9,20.3,7,Diagram estimate only
+T7,MBe-P,Carbonic,97,V-3 and V-4 · Mbe row 1,-57.5,26.4,,Incompatible with binary diagram
+T8,MBe-P,Carbonic,97,V-3 and V-4 · Mbe row 2,-65.4,-2.8,,Incompatible with binary diagram
+T9,MAC5-LC,Mixed,89,V-4-2-1 · pair 1,-57.6,24.1,6,Diagram estimate only
+T10,MAC5-LC,Mixed,89,V-4-2-1 · pair 2,-57.5,20.2,8,Diagram estimate only
+T11,MAC5-LC,Mixed,89,V-4-2-1 · pair 3,-57.4,20.5,7,Diagram estimate only
+T12,MAC5-C,Carbonic,94,V-4-2-2 · outlier,-57.3,21.1,4.2,Diagram estimate only

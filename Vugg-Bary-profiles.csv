@@ -1,0 +1,19 @@
+key,analyte,unit,page,AV_min,AV_max,AV_mean,AV_median,MAC_min,MAC_max,MAC_mean,MAC_median,separation
+Li,Li,ppm,89,56,129,108,112,35,65,55,57,Overlap
+Na2O,Na2O,wt%,89,1.67,2.05,1.84,1.80,0.54,1.48,1.25,1.34,AV higher
+MgO,MgO,wt%,89,2.69,3.15,2.95,2.97,0.93,2.49,2.09,2.26,AV higher
+K,K,ppm,89,592,2510,1758,1950,935,3020,2046,1960,Overlap
+Sc,Sc,ppm,89,24,48,35,33,19,66,42,38,Overlap
+V,V,ppm,89,96,118,107,108,52,99,79,86,Overlap
+Cr,Cr,ppm,89,1120,1590,1341,1325,232,983,559,545,AV higher
+Mn,Mn,ppm,89,4,14,10,11,9,19,15,16,Overlap
+Fe,Fe,ppm,89,9790,11100,10500,10500,3320,10400,8498,9370,Overlap
+Co,Co,ppm,89,2,4,3,3,2,3,3,3,Overlap
+Ni,Ni,ppm,89,23,33,27,26,9,33,20,20,Overlap
+Zn,Zn,ppm,89,9,15,11,11,29,47,36,35,MAC higher
+Ga,Ga,ppm,89,5,8,7,6,10,17,13,13,MAC higher
+Rb,Rb,ppm,89,139,210,171,168,44,79,60,63,AV higher
+Cs,Cs,ppm,89,508,853,654,660,97,202,129,108,AV higher
+Cr-V,Cr/V,ratio,89,11,15,12,13,5,11,7,6,Overlap
+Na2O-MgO,Na2O/MgO,ratio,89,0.57,0.73,0.62,0.60,0.56,0.67,0.60,0.59,Overlap
+Total-alkalis,Total alkalis,wt%,89,1.54,1.73,1.63,1.63,0.51,1.38,1.16,1.21,AV higher

@@ -21,8 +21,8 @@
       "sha256": "064d02266b6d415606a26413c9c63806dceca4b79ad9ea2d1c361a75c60b116b"
     }
   ],
-  "offline_sha256": "02bfef2cfbbd2a85a642272a374e2869ea995a9376406ea1c2d47bdc95f66079",
-  "offline_bytes": 158837469,
+  "offline_sha256": "d74169110dcd606a8ae6aea0d5854ed192b221d69a88793eb31c3c531a42d288",
+  "offline_bytes": 158867328,
   "download_page_sha256": "396389c02dc07b18a1de6232b6c280a5c07967e08f8ad6e7930ff0dfee1da726",
   "mine_encoding": "point-columns-1",
   "logical_mines_sha256": "caa01050c0ede97a72c31530a4b69d3790c08b82e28f5339f228b2a1403272c2",
@@ -2071,7 +2071,7 @@
       "staged": 245
     }
   },
-  "archive_sha256": "68f458e45f7afd3eec79946db855d2912b7b3185218b89f11b968d761710deb1",
+  "archive_sha256": "ae8963793bfb8884b52dea148d10758fca9103af789770f7c29fe174a9ed9238",
   "payload_sha256": {
     "mines.gz": "962a3e8a743e5655e3a67a5b73174e5d7133d4466b438b1e0724d1df0ada3e47",
     "network.gz": "39c6d88ba6fa856bc14112267292638eba2f4384bb1fc505f109eb8d593ce804",
@@ -2447,5 +2447,25 @@
     "Vugg-Kian-thermal.csv": "2e3ebe86486bd13ae93f9f847b1279ce56d1d07e846b666d705691b5220fc59e",
     "Vugg-Kian-vertices.csv": "a0821d5f1e8f7d021c10c144f83e26ace6f864ac8e10406b52a4c7678fd6558a",
     "Vugg-Kian.json": "9ebb6811e8dc7d871d2816bc651eff1b9e1358a5a33a066ecea9d67cda5be318"
+  },
+  "bary_audits": {
+    "Vugg-Bary-aliases.csv": "8879c9f4b56c04200a24f74818197f10439ae831a25b43ba52082e80f35c68ff",
+    "Vugg-Bary-bounds.csv": "962b8281204a57702fe79056025a8ba046efb86770d423355d4af3f31fb0146d",
+    "Vugg-Bary-checks.csv": "ea8d07e995a717dc9907dd872380343fecdeef60ed16c01336e75b852305659f",
+    "Vugg-Bary-controls.csv": "daad45216129d985da7ba14a7ebc5154e4cf346f35800f1eb70580895a6959d4",
+    "Vugg-Bary-fluids.csv": "222b6e9b7b9bff734ac6d4201bb4f8a766983b246c03b813dff4bf863354cfb7",
+    "Vugg-Bary-growth.csv": "de1cbc404b8f7099b39c32a079f267168268f09968076acd684e1973f09adc5c",
+    "Vugg-Bary-mines.csv": "646e489d4e7801b4762c6cbb3055958af11677340f97279f45645d30240e879e",
+    "Vugg-Bary-optical.csv": "df1a41dc5e90a928b423d52e984f9265099bb788cb63765303c77d9d5fe7e44c",
+    "Vugg-Bary-pages.csv": "98e0eefebf7fd654522cf7af806a67b08c51bbfa60f18328006d08db468a1a89",
+    "Vugg-Bary-pairs.csv": "2bc8c4681691c962aaf8208557ec41e8eaa49f3062617e5943868e46342e5e13",
+    "Vugg-Bary-profiles.csv": "118147b7e0b5c82464410b61d678f35348df826f35300efb6e64c176b1ea2eb6",
+    "Vugg-Bary-readings.csv": "e1dca9838a2af75081fdcd70c6b95b3801fee3a6f157799ccd30f9d00149255d",
+    "Vugg-Bary-rocks.csv": "58d7e52d97f191a6899dc69236fae236a4a237f06e48e539c7ffb2e9f688f420",
+    "Vugg-Bary-samples.csv": "e33196d5c0bf0d2b9306c0b2654d06647cb9c9f4d8a881fd6aa28c3baaf5461c",
+    "Vugg-Bary-sources.csv": "b9f3541f63d97af993f8d1359512f54055987e062b2df100fb500ba87ea614a1",
+    "Vugg-Bary-spectra.csv": "ef8608316a95bea6c684392cc6d38ac8e62fad8915647c09707692f094d19a0b",
+    "Vugg-Bary-stars.csv": "7208d38710cee68ff2d1361e18ce6c62051db9615e828b84d6cf28072e3f4896",
+    "Vugg-Bary.json": "4a3f297a4947c8456b57b728ea15e90c688d7ec33d8ca109621c539d02126392"
   }
 }

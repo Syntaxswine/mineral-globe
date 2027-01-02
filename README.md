@@ -1,5 +1,7 @@
 # Lithos · Mineral Globe
 
+[**Which working, which water?**](https://syntaxswine.github.io/mineral-globe/#registers/bary/mines/A2) · Follow [eight 1993 quarry marks](https://syntaxswine.github.io/mineral-globe/#registers/bary/samples/A21) to the microscope, [compare fluid populations](https://syntaxswine.github.io/mineral-globe/#registers/bary/fluids/MGBe-L) or [inspect emerald chemistry](https://syntaxswine.github.io/mineral-globe/#registers/bary/profiles/Cs). [Madagascar maps, conflicts and source checks](Vugg-Bary.md).
+
 [**Where did the emerald come from?**](https://syntaxswine.github.io/mineral-globe/#registers/kian/sites/MA010GEM) · [Explore 943 gem references](https://syntaxswine.github.io/mineral-globe/#gems), [see where production reports lack a nearby core point](https://syntaxswine.github.io/mineral-globe/#gemgaps) or [compare fluids in quartz and emerald](https://syntaxswine.github.io/mineral-globe/#registers/kian/marks/B32). [Sources, decisions and replay](Vugg-Kian.md).
 
 [**Which lot fits this quarry?**](https://syntaxswine.github.io/mineral-globe/#registers/qadisha/groups/1450) · Follow two Lebanese parcels into the survey, [compare a 61-fold area discrepancy](https://syntaxswine.github.io/mineral-globe/#registers/qadisha/matches/DRQ-5) or [recalculate the Qadisha Cave water averages](https://syntaxswine.github.io/mineral-globe/#registers/qadisha/means/unstarred). [Sources, limits and replay](Vugg-Qadisha.md).

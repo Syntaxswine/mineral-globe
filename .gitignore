@@ -1111,6 +1111,12 @@ __pycache__/
 !/source/occurrences/kian.py
 !/source/occurrences/kian.js
 !/source/occurrences/check_kian.cjs
+!/Vugg-Bary*.csv
+!/Vugg-Bary.md
+!/Vugg-Bary.json
+!/source/occurrences/bary.py
+!/source/occurrences/bary.js
+!/source/occurrences/check_bary.cjs
 !/Vugg-Tagu*.csv
 !/Vugg-Tagu.md
 !/Vugg-Tagu.json

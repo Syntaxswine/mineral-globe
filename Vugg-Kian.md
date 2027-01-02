@@ -42,6 +42,8 @@ The [Natural Earth map-unit screen](Vugg-Kian-borders.csv) uses the existing [1:
 
 ## Madagascar · following a name
 
+[Follow the district evidence](Vugg-Bary.md) from the 1993 quarry sketches to the 2003 mine sections and a redrafted 2020 map. The district diagram adds local detail while keeping the 2006 collection site unresolved.
+
 [Devenish et al. (2023)](https://doi.org/10.1016/j.exis.2023.101311) compiled ruby, sapphire and emerald localities to examine the relationship of gem mining and biodiversity. Their [supplement, pp. 11–17](https://pure.bangor.ac.uk/ws/portalfiles/portal/60819586/Accepted_Version._Supplementary_Information._Mapping_to_explore_challenges_and_opportunities.pdf#page=11) is the basis of the [69 deposits](Vugg-Kian-deposits.csv) and [69 distances](Vugg-Kian-distances.csv). Twelve deposits have a name in the historical gem register, six in the Yearbook. These searches require a complete name within a place field and preserve every hit. They can miss spelling variants. Check material, operator, date and identity separately.
 
 There are 13 primary and 56 secondary deposits. These terms refer to the geological setting. The distance in S4 measures separation from a modeled prospective zone. Zero is possible even when a working's location is uncertain. No new coordinates were inferred from distances or from listed field visits. The [paper's data statement](https://nora.nerc.ac.uk/id/eprint/536018/1/1-s2.0-S2214790X23001016-main.pdf#page=9) leads to a GitHub profile. We did not locate a separate coordinate file there.
@@ -51,6 +53,8 @@ Names reconcile after case normalization and four explicit variants (parentheses
 The [USGS Madagascar 2024 Yearbook](https://pubs.usgs.gov/myb/vol3/2024/myb3-2024-madagascar.pdf#page=7) and the [global facility inventory](https://doi.org/10.5066/P1KEQASH) give 19 gemstone entries representing 18 facility IDs. The [crosswalk](Vugg-Kian-facilities.csv) retains the printed row order, product, operator, location and capacity. The aquamarine and quartz rows at Tsaramanga share MDG0010. [Andranondambo and six other sapphire entries](https://syntaxswine.github.io/mineral-globe/#registers/kian/facilities/F13) each carry 9eC2. The note on p. 9 makes this a single shared estimate of 9 metric tonnes. No site allocation or output is established.
 
 ### Two distant emerald coordinates
+
+[Pardieu and colleagues](Vugg-Bary.md#a-documented-alias-and-two-different-points) report the historical name Ankadilalana for the Ambodibakoly working. The [two populated-place labels](Vugg-Bary-aliases.csv) are 216.19 km apart. Keep both rows under review.
 
 [Schwarz (1994), Fig. 2 and p. 90](https://www.gia.edu/dam/migrated-assets/_assets/1ab88500652bca5f-Emeralds-Mananjary-Region-Madagascar-Internal-Features.pdf#page=3) shows the cluster and places Morafeno about 30 km southeast of Ankadilalana. [Distances](Vugg-Kian-offsets.csv) use the coastal [Mananjary settlement](https://www.geonames.org/1061335/) and [Kianjavato village](https://www.geonames.org/1063531/) as controls. Both carry the same second-order administrative code, 23209. Place positions from the [GeoNames Madagascar extract](https://download.geonames.org/export/dump/MG.zip), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The [eight place checks](Vugg-Kian-places.csv) retain original IDs, lines and hashes, including three already known mine and quarry names.
 

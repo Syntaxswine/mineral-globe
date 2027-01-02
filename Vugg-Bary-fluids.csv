@@ -1,0 +1,17 @@
+key,sample,host,phase,timing,page,locator,limit,P_kbar_if_500C
+Akly2-P,Akly2,Beryl,Carbonic,Primary,96,V-2 · Akly2,The melting columns run backwards. This is a distinct range from the later trails.,2–2.4
+Akly2-S,Akly2,Beryl,Carbonic,Pseudosecondary,99,V-4-3-2,This sample has its own lower CO₂ homogenisation range.,2.5–3
+MABe-P,MABe,Beryl,Carbonic,Primary,96,V-2 · MABe,The printed melting columns run backwards. The unusual low values in V-3 sit outside these bounds.,1.8–2
+MABe-S,MABe,Beryl,Carbonic,Pseudosecondary,99,V-4-3-2,Three exceptional pairs are discussed as a group. Possible nitrogen or measurement drift remains unconfirmed.,≈1.5
+MGBe-P,MGBe,Beryl,Carbonic,Primary,96,V-2 · MGBe,The printed melting columns run backwards. The unusual low values in V-3 sit outside these bounds.,1.4–2
+MGBe-S,MGBe,Beryl,Carbonic,Pseudosecondary,99,V-4-3-2,The common 20–28 °C interval describes most observations across samples. No individual range assigned.,1.6–2
+MBe-P,MBe,Beryl,Carbonic,Primary,96,V-2 · Mbe,The printed melting columns run backwards. The unusual low values in V-3 sit outside these bounds.,1.7–2
+MBe-S,MBe,Beryl,Carbonic,Pseudosecondary,99,V-4-3-2,The common 20–28 °C interval describes most observations across samples. No individual range assigned.,≈2
+MS1-C,MS1,Quartz,Carbonic,Pseudosecondary,85,V-4-1,CO₂ melting near −56.6 °C. The authors infer nearly pure CO₂.,1.5–1.9
+MS1-L,MS1,Quartz,Aqueous,Pseudosecondary,85,V-4-1,The summary and prose disagree. Possible KCl. No reconciliation or averaging.,
+MAC5-LC,MAC5,Quartz,Mixed,Pseudosecondary,90,V-4-2-1,Clathrate-based estimate. Some melting values exceed the pure CO₂ reference. Frequent decrepitation complicates total homogenisation.,
+MAC5-C,MAC5,Quartz,Carbonic,Pseudosecondary,94,V-4-2-2,Near-pure CO₂ inferred for most. One anomalous pair modelled separately.,2.5–2.8
+MAC5-L,MAC5,Quartz,Aqueous,Pseudosecondary,95,V-4-2-3,Most cavities show one phase. Only a few two-phase inclusions could be measured.,
+MGBe-L,MGBe,Beryl,Aqueous,Pseudosecondary,101,V-4-3-3,Only this beryl sample yielded aqueous observations. Small cavities lost clarity on cooling. The published salinity is preserved as reported.,
+Akly2-L,Akly2,Quartz,Aqueous,Pseudosecondary,101,V-4-4,Single phase. No thermal measurements. Salinity unknown.,
+MABe-L,MABe,Quartz,Aqueous,Pseudosecondary,102,V-4-4,The author explicitly reports no low-temperature measurements. The suggested salinity is an analogy.,

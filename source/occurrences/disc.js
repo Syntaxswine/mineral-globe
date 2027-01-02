@@ -258,6 +258,7 @@ function discView(focus,{go,repo,pick}){
   const n=L.count(t)
   return head(t.name)+(n?p('<a href="#disc/'+esc(t.code)+'">Explore '+n+' references on Earth ↗</a>'):warn('No plotted references in this layer.'))+
    grid([['Existing inventory',t.inventory],['Yearbook IDs unplaced',t.unplaced],['MAS references',t.mas],['MRDS references',t.mrds],['2005 deposits',t.report],['Held apart',t.held]])+
+   (t.code==='MG'?p('<a href="#registers/bary/mines/A2">Emerald workings and fluid samples ↗</a>'):'')+
    (typeof kianData!=='undefined'&&kianData.countries.some(r=>r.key===t.code)?p('<a href="#registers/kian/countries/'+esc(t.code)+'">Gemstone sites and location gaps ↗</a>'):'')+
    (t.code==='LB'?p('<a href="#registers/qadisha/groups/1450">Quarry groups ↗</a> · <a href="#lbzones">Locality areas ↗</a> · <a href="#registers/qadisha/matches/DRQ-5">Polygon comparisons ↗</a> · <a href="#registers/qadisha/fluids/BQ-2-d">Qadisha Cave ↗</a>'):'')+
    (t.code==='AF'?p('<a href="#registers/ish/openings/KP03">1978 coal surveys ↗</a> · <a href="#registers/ish/positions/248">Ishpushta offset ↗</a> · <a href="#afnames">Mine and quarry names ↗</a> · <a href="#registers/ish/kamar/KS">Kamar Safid emeralds ↗</a>'):'')+

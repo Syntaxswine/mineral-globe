@@ -105,6 +105,8 @@ def verify_public(original=False):
     qadisha.verify(data,rows,manifest,original)
     import kian
     kian.verify(data,rows,manifest,original)
+    import bary
+    bary.verify(data,rows,manifest,original)
     import tagu
     tagu.verify(data,rows,manifest,original)
     import mekong
