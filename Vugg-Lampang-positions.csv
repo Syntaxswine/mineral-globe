@@ -1,0 +1,63 @@
+key,name,commodity,source_year,location,province,prov,lon,lat,precision,dms_lon,dms_lat,dms_offset_km,decision
+ASI-1381,Mine in Loei Province,Barite,2007,Loei Province,THA.031,Loei,101.72,17.48,A,101° 43'  E,17° 29'  N,0.5122,Consistent
+ASI-1382,Mine in Loei Province,Barite,2007,Loei Province,THA.031,Loei,101.72,17.48,A,101° 43'  E,17° 29'  N,0.5122,Consistent
+ASI-1383,Mine in Mae Hong Son Province,Barite,2007,Mae Hong Son Province,THA.047,Mae Hong Son,97.97,19.3,A,097° 58'  E,19° 18'  N,0.3498,Consistent
+ASI-1384,Mine in Nakhon Si Thammarin Province,Barite,2007,Nakhon Si Thammarat Province,THA.064,Nakhon Si Thammarat,99.97,8.43,A,099° 58'  E,08° 26'  N,0.5214,Consistent
+ASI-1385,Mine in Nakhon Si Thammarin Province,Barite,2007,Nakhon Si Thammarat Province,THA.064,Nakhon Si Thammarat,99.97,8.43,A,099° 58'  E,08° 26'  N,0.5214,Consistent
+ASI-1386,Mine in Sinun Province,Barite,2007,Satun Province,THA.072,Satun,100.07,6.62,A,100° 04'  E,06° 37'  N,0.5224,Consistent
+ASI-1400,Mine at Mae Moh,Coal: lignite,2007,"Mae Moh, Lampang Province",THA.041,Lampang,99.74,18.32,F,099° 44'  E,18° 19'  N,0.7954,Consistent
+ASI-1401,Mine at Chiang Muan,Coal: lignite,2007,"Chiang Muan, Phayao Province",THA.045,Phayao,100.3,18.88,A,100° 18'  E,18° 53'  N,0.3707,Consistent
+ASI-1402,Mine at Lampang (LP-2),Coal: lignite,2007,"Lampang (LP-2), Lampang Province",THA.041,Lampang,99.51,18.3,A,099° 31'  E,18° 18'  N,0.7038,Consistent
+ASI-1403,Mine at Ban Pakha,Coal: lignite,2007,"Ban Pakha, Lamphun Province",THA.019,Nakhon Ratchasima,101.97,15.31,A,101° 58'  E,15° 19'  N,0.823,Disputed
+ASI-1405,Mine in Nakhon Si Thammarat Province,Feldspar: concentrate,2007,Nakhon Si Thammarat Province,THA.064,Nakhon Si Thammarat,99.97,8.43,A,099° 58'  E,08° 26'  N,0.5214,Consistent
+ASI-1406,Mine in Trang Province,Feldspar: concentrate,2007,Trang Province,THA.073,Trang,99.6,7.55,A,099° 36'  E,07° 33'  N,0.0,Consistent
+ASI-1407,Mine in Mae Hong Son Province,Fluorspar: concentrate,2007,Mae Hong Son Province,THA.047,Mae Hong Son,97.93,19.27,A,097° 56'  E,19° 16'  N,0.5097,Consistent
+ASI-1408,Mine at Chatree,Gold,2007,"Chatree, Pichit Province",THA.011,Chon Buri,101.01,12.91,A,101° 01'  E,12° 55'  N,1.0352,Disputed
+ASI-1409,Mine at Ban Munnak,Gypsum,2007,"Ban Munnak, Phichit Province",THA.054,Phichit,100.38,16.03,A,100° 23'  E,16° 02'  N,0.5141,Consistent
+ASI-1410,Mine at Khlong Prab,Gypsum,2007,"Khlong Prab, Nakhon Si Thammarat Province",THA.064,Nakhon Si Thammarat,100.13,8.32,A,100° 08'  E,08° 19'  N,0.5214,Consistent
+ASI-1411,Mine at Mai Riang,Gypsum,2007,"Mai Riang, Nakhon Si Thammarat Province",THA.064,Nakhon Si Thammarat,99.48,8.46,A,099° 29'  E,08° 28'  N,0.827,Consistent
+ASI-1412,Mine at Nong Bua,Gypsum,2007,"Nong Bua, Nakhon Sawan Province",THA.048,Nakhon Sawan,100.71,15.93,A,100° 43'  E,15° 56'  N,0.8034,Consistent
+ASI-1413,Mine at Thoong Yai Mai,Gypsum,2007,"Thoong Yai Mai, Nakhon Si Thammarat Province",THA.064,Nakhon Si Thammarat,99.48,8.39,A,099° 29'  E,08° 23'  N,0.827,Consistent
+ASI-1414,Mine at Phu Ang,"Iron and steel: iron ore, gross weight",2007,"Phu Ang, Loei Province",THA.023,Ubon Ratchathani,105.13,16.04,A,105° 08'  E,16° 02'  N,0.8224,Disputed
+ASI-1424,Mine at Bo Ngam,Lead: concentrate,2007,"Bo Ngam, Kanchanaburi Province",THA.057,Kanchanaburi,99.53,14.02,A,099° 32'  E,14° 01'  N,0.5164,Consistent
+ASI-1425,Mine at Nong Phai,Lead: concentrate,2007,"Nong Phai, Kanchanaburi Province",THA.055,Phetchabun,101.06,15.98,A,101° 04'  E,15° 59'  N,0.8033,Disputed
+ASI-1426,Mine at Song Toh,Lead: concentrate,2007,"Song Toh, Kanchanaburi Province",THA.057,Kanchanaburi,98.9,14.63,A,098° 54'  E,14° 38'  N,0.3707,Consistent
+ASI-1453,Mine in Nakhon Si Thammarin Province,Tin: concentrate,2007,Nakhon Si Thammarat Province,THA.064,Nakhon Si Thammarat,99.97,8.43,A,099° 58'  E,08° 26'  N,0.5214,Consistent
+ASI-1454,Mine in Phangnga Ranong Province,Tin: concentrate,2007,Phangnga Ranong Province,THA.066,Phangnga,98.53,8.47,A,098° 32'  E,08° 28'  N,0.5213,Consistent
+ASI-1455,Mine in Phuket Province,Tin: concentrate,2007,Phuket Province,THA.067,Phuket,98.4,7.88,A,098° 24'  E,07° 53'  N,0.3707,Consistent
+ASI-1456,Mine in Ranong Province,Tin: concentrate,2007,Ranong Province,THA.069,Ranong,98.63,9.97,A,098° 38'  E,09° 58'  N,0.5202,Consistent
+ASI-1458,Mine at Ban Pin,Tungsten: concentrate,2007,"Ban Pin, Chiang Mai Province",THA.045,Phayao,100.05,19.05,A,100° 03'  E,19° 03'  N,0.0,Disputed
+ASI-1459,Mine at Mae Sot,Zinc: concentrate,2007,"Mae Sot, Tak Province",THA.051,Tak,98.57,16.72,A,098° 34'  E,16° 43'  N,0.5132,Consistent
+SWA-THA005,Asean Potash,Potash,,Chaiyaphum,THA.025,Chaiyaphum,101.7325,15.471,,,,,Consistent
+SWA-THA008,Bang I Tum Lithium Project,Lithium,,Phang Nga,THA.066,Phangnga,98.44,8.39,,,,,Consistent
+SWA-THA009,Bang Now Lithium project in Chumporn Province,Lithium,,Chumphon,THA.070,Chumphon,98.73,9.63,,,,,Consistent
+SWA-THA022,Chatree Mining Complex,"Gold, Silver",,Phichit,THA.055,Phetchabun,100.6519,16.3049,,,,,Multi-province project
+SWA-THA030,Golden Lime Public Company Ltd.,Lime,,Lop Buri,THA.007,Lop Buri,100.905,14.7917,,,,,Consistent
+SWA-THA031,Grinding Plant,Barite,,Phrae,THA.043,Phrae,99.9386,18.1146,,,,,Consistent
+SWA-THA036,Khao Soon Tungsten Project,Tungsten,,Nakhon Si Thammarat,THA.064,Nakhon Si Thammarat,99.42,8.45,,,,,Consistent
+SWA-THA042,Mae Moh lignite Mine,Coal,,Lampang,THA.041,Lampang,99.7537,18.3458,,,,,Consistent
+SWA-THA043,Mae Sot Mine,Zinc,,Tak,THA.051,Tak,99.1,16.8,,,,,Consistent
+SWA-THA048,Mine in Loei Province,Gold,,Loei,THA.031,Loei,101.7,17.4,,,,,Consistent
+SWA-THA049,Mine in Nakhon Si Thammarat Province,Tin,,Nakhon Si Thammarat,THA.064,Nakhon Si Thammarat,99.4,8.5,,,,,Consistent
+SWA-THA050,Mine in Phuket Province,Tin,,Phuket,THA.067,Phuket,98.3,7.9,,,,,Consistent
+SWA-THA051,Mine in Rayong Province,Tin,,Rayong,THA.012,Rayong,101.1,12.7,,,,,Consistent
+SWA-THA059,Phadad Antimony Mine,Antimony,,Phrae,THA.043,Phrae,99.8444,18.1378,,,,,Consistent
+SWA-THA060,Phu Ang Mine,Iron ore,,Loei,THA.031,Loei,101.7,17.4,,,,,Consistent
+SWA-THA061,Phu Hia Mine,Iron ore,,Loei,THA.031,Loei,101.7,17.9,,,,,Consistent
+SWA-THA063,Pimai Salt Plant,Salt,,Nakhon Ratchasima,THA.019,Nakhon Ratchasima,102.4084,15.249,,,,,Consistent
+SWA-THA070,Quarry in Chaing Mai Province,Barite,,Chiang Mai,THA.039,Chiang Mai,98.9,18.8,,,,,Consistent
+SWA-THA071,Quarry in Kanchanaburi Province,Barite,,Kanchanaburi,THA.057,Kanchanaburi,99.5,14.0,,,,,Consistent
+SWA-THA072,"Quarry in Mai Riang, Nakhon Si Thammarat Province",Gypsum,,Nakhon Si Thammarat,THA.064,Nakhon Si Thammarat,99.4544,8.466,,,,,Consistent
+SWA-THA073,Quarry in Nakhon Si Thammarat Province,Feldspar,,Nakhon Si Thammarat,THA.064,Nakhon Si Thammarat,99.7435,8.7284,,,,,Consistent
+SWA-THA074,Quarry in Nakhon Si Thammarat Province,Feldspar,,Nakhon Si Thammarat,THA.064,Nakhon Si Thammarat,99.7275,8.792,,,,,Consistent
+SWA-THA075,Quarry in Nakhon Si Thammarat Province,Barite,,Nakhon Si Thammarat,THA.064,Nakhon Si Thammarat,99.9,8.4,,,,,Consistent
+SWA-THA076,Quarry in Nakornsawan Province,Gypsum,,Nakhon Sawan,THA.048,Nakhon Sawan,100.1,15.6,,,,,Consistent
+SWA-THA077,Quarry in Phrae Province,Fluorspar,,Phrae,THA.043,Phrae,100.1,18.2,,,,,Consistent
+SWA-THA078,Quarry in Saraburi Province,Barite,,Saraburi,THA.010,Saraburi,100.9,14.5,,,,,Consistent
+SWA-THA079,Quarry in Surat Thani Province,Gypsum,,Surat Thani,THA.068,Surat Thani,99.3645,8.7587,,,,,Consistent
+SWA-THA080,Quarry in Surat Thani Province,Gypsum,,Surat Thani,THA.068,Surat Thani,99.3,9.1,,,,,Consistent
+SWA-THA081,Quarry in Tak Province,Barite,,Tak,THA.051,Tak,99.1,16.8,,,,,Consistent
+SWA-THA082,"Quarry in Thoong Yai District, Nakhon Si Thammarat Province",Gypsum,,Nakhon Si Thammarat,THA.064,Nakhon Si Thammarat,99.3937,8.3721,,,,,Consistent
+SWA-THA092,Reung Kiet Lithium Project,Lithium,,Phang Nga,THA.066,Phangnga,98.4,8.32,,,,,Consistent
+SWA-THA096,SC Mining,Tungsten,,Phrae,THA.043,Phrae,99.85,18.14,,,,,Consistent
+SWA-THA119,Tubkwang Quarry,Lime,,Saraburi,THA.010,Saraburi,101.1257,14.5981,,,,,Consistent

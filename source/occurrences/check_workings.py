@@ -95,6 +95,8 @@ def verify_public(original=False):
     suyoc.verify(data,rows,manifest,original)
     import jilau
     jilau.verify(data,rows,manifest,original)
+    import lampang
+    lampang.verify(data,rows,manifest,original)
     import faces
     faces.verify(data,rows,manifest,original)
     import artigas

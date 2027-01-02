@@ -1,0 +1,148 @@
+key,province,source_label,kind,count
+S2,THA.039,Chiang Mai,Limestone (industrial rock-construction),7
+S3,THA.039,Chiang Mai,Manganese (metallurgical grade),1
+S4,THA.039,Chiang Mai,Tin concentrates,1
+S5,THA.046,Chiang Rai,Granite (industrial rock),1
+S6,THA.046,Chiang Rai,Limestone (industrial rock-construction),3
+S7,THA.050,Kamphaeng Phet,Limestone (industrial rock-construction),1
+S8,THA.050,Kamphaeng Phet,Marble (dimension stone),1
+S9,THA.041,Lampang,Ball clay,1
+S10,THA.041,Lampang,Cement Clay,2
+S11,THA.041,Lampang,Kaolin (unwashed),6
+S12,THA.041,Lampang,Lignite,1
+S13,THA.041,Lampang,Limestone (industrial rock-cement),1
+S14,THA.041,Lampang,Limestone (industrial rock-construction),6
+S15,THA.041,Lampang,Limestone (industrial rock-others),1
+S16,THA.041,Lampang,Shale (industrial rock-cement),1
+S17,THA.040,Lamphun,Fluorite (metallurgical grade),2
+S18,THA.040,Lamphun,Limestone (industrial rock-construction),3
+S19,THA.040,Lamphun,Marble (dimension stone),1
+S20,THA.047,Mae Hong Son,Fluorite (metallurgical grade),1
+S21,THA.048,Nakhon Sawan,Gypsum (unground),11
+S22,THA.048,Nakhon Sawan,Iron ore,2
+S23,THA.048,Nakhon Sawan,Limestone (industrial rock-cement),1
+S24,THA.048,Nakhon Sawan,Limestone (industrial rock-construction),7
+S25,THA.044,Nan,Limestone (industrial rock-construction),1
+S26,THA.045,Phayao,Ball clay,1
+S27,THA.045,Phayao,Limestone (industrial rock-construction),1
+S28,THA.055,Phetchabun,Andesite (industrial rock),1
+S29,THA.055,Phetchabun,Dolomite,1
+S30,THA.055,Phetchabun,Limestone (industrial rock-construction),6
+S31,THA.054,Phichit,Gypsum (unground),1
+S32,THA.053,Phitsanulok,Limestone (industrial rock-construction),1
+S33,THA.043,Phrae,Dolomitic Marl,1
+S34,THA.043,Phrae,Limestone (industrial rock-construction),5
+S35,THA.043,Phrae,Wolfram,1
+S36,THA.052,Sukhothai,Limestone (industrial rock-construction),5
+S37,THA.051,Tak,Feldspar sodium (unground),5
+S38,THA.051,Tak,Granite (dimension stone),1
+S39,THA.051,Tak,Limestone (industrial rock-construction),4
+S40,THA.049,Uthai Thani,Limestone (industrial rock-construction),1
+S41,THA.042,Uttaradit,Kaolin (unwashed),1
+S42,THA.042,Uttaradit,Marble (dimension stone),1
+S43,THA.042,Uttaradit,Sandstone (industrial rock),1
+S44,THA.042,Uttaradit,Talc (unground),1
+S45,THA.027,Bueng Kan,Glass sand,1
+S46,THA.027,Bueng Kan,Sandstone (industrial rock),2
+S47,THA.020,Buri Ram,Basalt (industrial rock),12
+S48,THA.025,Chaiyaphum,Ceramic Clay,3
+S49,THA.029,Khon Kaen,Limestone (industrial rock-construction),4
+S50,THA.031,Loei,Barite (unground),1
+S51,THA.031,Loei,Barite chemical grade (ground),1
+S52,THA.031,Loei,Iron ore,4
+S53,THA.031,Loei,Limestone (industrial rock-construction),6
+S54,THA.037,Nakhon Phanom,Sandstone (industrial rock),4
+S55,THA.019,Nakhon Ratchasima,Basalt (industrial rock),6
+S56,THA.019,Nakhon Ratchasima,Cement Clay,3
+S57,THA.019,Nakhon Ratchasima,Granite (dimension stone),1
+S58,THA.019,Nakhon Ratchasima,Limestone (industrial rock-construction),2
+S59,THA.019,Nakhon Ratchasima,Rock salt,7
+S60,THA.019,Nakhon Ratchasima,Sandstone (dimension stone),1
+S61,THA.028,Nong Bua Lumphu,Limestone (industrial rock-construction),3
+S62,THA.034,Roi Et,Glass sand,1
+S63,THA.021,Surin,Basalt (industrial rock),8
+S64,THA.023,Ubon Ratchathani,Basalt (industrial rock),7
+S65,THA.023,Ubon Ratchathani,Sandstone (industrial rock),2
+S66,THA.030,Udon Thani,Limestone (industrial rock-construction),2
+S67,THA.006,Ang Thong,Ceramic Clay,1
+S68,THA.015,Cha Choeng Sao,Glass sand,3
+S69,THA.015,Cha Choeng Sao,Granite (industrial rock),1
+S70,THA.015,Cha Choeng Sao,Limestone (industrial rock-construction),2
+S71,THA.009,Chai Nat,Limestone (industrial rock-construction),1
+S72,THA.013,Chanthaburi,Glass sand,4
+S73,THA.013,Chanthaburi,Graywacke (industrial rock-others),1
+S74,THA.013,Chanthaburi,Limestone (industrial rock-construction),1
+S75,THA.011,Chon Buri,Granite (industrial rock),15
+S76,THA.011,Chon Buri,Limestone (industrial rock-construction),22
+S77,THA.057,Kanchanaburi,Dolomite,3
+S78,THA.057,Kanchanaburi,Fluorite (metallurgical grade),1
+S79,THA.057,Kanchanaburi,Kaolin (unwashed),4
+S80,THA.057,Kanchanaburi,Limestone (industrial rock-construction),3
+S81,THA.007,Lop Buri,Basalt (industrial rock),1
+S82,THA.007,Lop Buri,Calcite,12
+S83,THA.007,Lop Buri,Cement Clay,5
+S84,THA.007,Lop Buri,Ceramic Clay,1
+S85,THA.007,Lop Buri,Kaolin (unwashed),1
+S86,THA.007,Lop Buri,Limestone (industrial rock-construction),1
+S87,THA.007,Lop Buri,Limestone (industrial rock-others),2
+S88,THA.007,Lop Buri,Perlite (industrial rock),2
+S89,THA.062,Phetchaburi,Cement Clay,1
+S90,THA.062,Phetchaburi,Limestone (industrial rock-cement),1
+S91,THA.062,Phetchaburi,Limestone (industrial rock-construction),4
+S92,THA.016,Prachin Buri,Cement Clay,2
+S93,THA.016,Prachin Buri,Kaolin (unwashed),2
+S94,THA.016,Prachin Buri,Limestone (industrial rock-construction),3
+S95,THA.063,Prachup Khiri Khan,Limestone (industrial rock-construction),6
+S96,THA.056,Ratchaburi,Feldspar sodium (unground),2
+S97,THA.056,Ratchaburi,Limestone (industrial rock-construction),19
+S98,THA.012,Rayong,Glass sand,13
+S99,THA.012,Rayong,Granite (industrial rock),3
+S100,THA.012,Rayong,Limestone (industrial rock-construction),3
+S101,THA.018,Sa Kaeo,Limestone (industrial rock-construction),2
+S102,THA.010,Sara Buri,Andesite (industrial rock),1
+S103,THA.010,Sara Buri,Ball clay,1
+S104,THA.010,Sara Buri,Cement Clay,10
+S105,THA.010,Sara Buri,Ceramic Clay,1
+S106,THA.010,Sara Buri,Dickite,1
+S107,THA.010,Sara Buri,Limestone (industrial rock-cement),9
+S108,THA.010,Sara Buri,Limestone (industrial rock-construction),12
+S109,THA.010,Sara Buri,Limestone (industrial rock-others),5
+S110,THA.010,Sara Buri,Marble (dimension stone),2
+S111,THA.010,Sara Buri,Marl,3
+S112,THA.010,Sara Buri,Pyrophyllite,3
+S113,THA.010,Sara Buri,Rhyolite (industrial rock),1
+S114,THA.010,Sara Buri,Shale (industrial rock-cement),5
+S115,THA.010,Sara Buri,Travertine (dimension stone),1
+S116,THA.008,Sing Buri,Ceramic Clay,1
+S117,THA.058,Suphan Buri,Limestone (industrial rock-construction),12
+S118,THA.014,Trat,Graywacke (industrial rock-others),2
+S119,THA.070,Chumphon,Glass sand,1
+S120,THA.070,Chumphon,Limestone (industrial rock-construction),5
+S121,THA.065,Krabi,Cement Clay,1
+S122,THA.065,Krabi,Limestone (industrial rock-construction),4
+S123,THA.064,Nakhon Si Thammarat,Barite (unground),3
+S124,THA.064,Nakhon Si Thammarat,Cement Clay,2
+S125,THA.064,Nakhon Si Thammarat,Feldspar sodium (unground),4
+S126,THA.064,Nakhon Si Thammarat,Gypsum (unground),7
+S127,THA.064,Nakhon Si Thammarat,Limestone (industrial rock-cement),1
+S128,THA.064,Nakhon Si Thammarat,Limestone (industrial rock-construction),6
+S129,THA.064,Nakhon Si Thammarat,Tin concentrates,1
+S130,THA.077,Narathiwat,Granite (industrial rock),2
+S131,THA.077,Narathiwat,Kaolin (washed),1
+S132,THA.066,Phangnga,Dolomite,1
+S133,THA.066,Phangnga,Granite (industrial rock),1
+S134,THA.066,Phangnga,Limestone (industrial rock-construction),1
+S135,THA.066,Phangnga,Sandstone (industrial rock),1
+S136,THA.074,Phatthalung,Limestone (industrial rock-construction),1
+S137,THA.069,Ranong,Kaolin (washed),4
+S138,THA.072,Satun,Limestone (industrial rock-construction),1
+S139,THA.071,Songkhla,Dolomite,1
+S140,THA.071,Songkhla,Glass sand,1
+S141,THA.071,Songkhla,Granite (industrial rock),6
+S142,THA.068,Surat Thani,Dolomite,5
+S143,THA.068,Surat Thani,Gypsum (unground),15
+S144,THA.068,Surat Thani,Limestone (industrial rock-construction),6
+S145,THA.073,Trang,Dolomite,2
+S146,THA.073,Trang,Limestone (industrial rock-construction),2
+S147,THA.073,Trang,Sandstone (industrial rock),1
+S148,THA.076,Yala,Limestone (industrial rock-construction),4

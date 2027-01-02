@@ -1,5 +1,11 @@
 # Vugg mineral and fluid evidence
 
+## Thailand · Chatree, Ban Thamniap and Huai Kham On
+
+[The provincial review](Vugg-Lampang.md) checks 62 catalogue positions, withholds five disputed pins and retains the original evidence. A separate [footprint layer](Vugg-Lampang-osm.csv) maps 360 areas and withholds eight. The [province ledger](Vugg-Lampang-ledger.csv) compares 2021 operating counts, 58 USGS facility IDs and a [regional directory](Vugg-Lampang-directory.csv) that separates 54 holder or contractor entries from 45 processing licences. These populations overlap.
+
+At [Huai Kham On](https://syntaxswine.github.io/mineral-globe/#registers/lampang/fluids/IA), the [temperature and salinity intervals](Vugg-Lampang-fluids.csv) and [six histogram panels](Vugg-Lampang-bins.csv) preserve differences in counts, final ice temperatures and implied binary salinities. [Five growth stages](Vugg-Lampang-growth.csv) link to [mineral and rock isotopes](Vugg-Lampang-isotopes.csv). Inconsistent map labels prevent a placement. No simulator input was changed.
+
 ## Tajikistan · Jilau, Taror and Pakrut
 
 [The position audit](Vugg-Jilau.md) preserves four disputed catalogue coordinates and suppresses their globe pins. The source counts remain unchanged. [Two approximate centres](Vugg-Jilau-centres.csv) give project context to two of 59 unplaced USGS facility IDs. The remaining 57 lack placements here. [40 extraction rights](Vugg-Jilau-rights.csv) and [two OSM snapshots](Vugg-Jilau-osm.csv) remain separate evidence. The later snapshot supplies 66 mapped areas and nine country holds. © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright) via Geofabrik, [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/).

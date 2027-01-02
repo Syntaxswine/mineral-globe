@@ -1,0 +1,59 @@
+key,province,name,operator,place,status,as_of,goods,records,site,source
+THA0016,THA.031,Mine in Loei,"P&S Barite Mining Co., Ltd.",Loei Province,Assumed active,3/24/2026,Barite,12792,,https://doi.org/10.5066/P1KEQASH
+THA0017,THA.064,Mine in Nakhon Si Thammarat,"P&S Barite Mining Co., Ltd.",Nakhon Si Thammarat Province,Assumed active,3/24/2026,Barite,12793,,https://doi.org/10.5066/P1KEQASH
+THA0018,THA.043,Mine in Ta Pha Mok,"Sasin Mine Co., Ltd.","Ta Pha Mok, Long, Phrae Province",Assumed active,3/24/2026,Barite,12794,,https://doi.org/10.5066/P1KEQASH
+THA0034,THA.041,Mine in Mae Nam Wang Basin,Private entity (generic),Lampang Province,Assumed active,3/24/2026,Diatomite,12807,,https://doi.org/10.5066/P1KEQASH
+THA0035,THA.064,Mines in Nopphitam,"Asia Mineral Processing Co., Ltd. (AMPC)","Nopphitam, Nakhon Si Thammarat Province",Assumed active,3/24/2026,Feldspar,12808,,https://doi.org/10.5066/P1KEQASH
+THA0036,THA.064,Mines in Nopphitam,"Sinluang Co., Ltd.","Nopphitam, Nakhon Si Thammarat Province",Assumed active,3/24/2026,Feldspar,12809,,https://doi.org/10.5066/P1KEQASH
+THA0039,THA.057,Mines in Kanchanaburi,Private entity (generic),Kanchanaburi Province,Assumed active,3/24/2026,Fluorspar,12810,,https://doi.org/10.5066/P1KEQASH
+THA0040,THA.047,Mine in Nae La Noi,"Universal Mining Co., Ltd.","Nae La Noi, Mae Hong Son Province",Assumed active,3/24/2026,Fluorspar,12811,,https://doi.org/10.5066/P1KEQASH
+THA0041,THA.040,Mines in Ban Hong,"Siam International Mining Co., Ltd.","Ban Hong, Lamphun Province",Assumed active,3/24/2026,Fluorspar,12812,,https://doi.org/10.5066/P1KEQASH
+THA0042,THA.040,Mines in Ban Hong,"Yixin Mining Co., Ltd.","Ban Hong, Lamphun Province",Assumed active,3/24/2026,Fluorspar,12813,,https://doi.org/10.5066/P1KEQASH
+THA0043,THA.054,Chatree gold mine,"Akara Resources Public Co., Ltd.",Phichit Province,Assumed active,3/24/2026,Gold · Concentrates | Silver · Concentrates,12814 12864,,https://doi.org/10.5066/P1KEQASH
+THA0048,THA.068,Mine in Phunphin,"Chokephana Co., Ltd.","Phunphin, Surat Thani Province",Assumed active,3/24/2026,Gypsum · Crude,12815,,https://doi.org/10.5066/P1KEQASH
+THA0049,THA.068,Mine in Khlong Prap,"General Mining and Trading Co., Ltd.","Khlong Prap, Surat Thani Province",Assumed active,3/24/2026,Gypsum · Crude,12816,,https://doi.org/10.5066/P1KEQASH
+THA0050,THA.068,Mine in Kongtak,"Gypsum Wealth Co., Ltd.","Kongtak, Kanjanadit, Surat Thani Province",Assumed active,3/24/2026,Gypsum · Crude,12817,,https://doi.org/10.5066/P1KEQASH
+THA0051,THA.048,Mine in Nakhon Sawan,"Khun Tawad Mining Co., Ltd.",Nakhon Sawan Province,Assumed active,3/24/2026,Gypsum · Crude,12818,,https://doi.org/10.5066/P1KEQASH
+THA0052,THA.048,Mine in Nong Bua,"Kirikao Gypsum Co., Ltd.","Nong Bua, Nakhon Sawan Province",Assumed active,3/24/2026,Gypsum · Crude,12819,,https://doi.org/10.5066/P1KEQASH
+THA0053,THA.068,Mine in Khlong Prap,"Maharaja Mine Co., Ltd.","Khlong Prap, Surat Thani Province",Assumed active,3/24/2026,Gypsum · Crude,12820,,https://doi.org/10.5066/P1KEQASH
+THA0054,THA.048,Mines in Nong Bua,Mineral Connext,"Nong Bua, Nakhon Sawan Province",Assumed active,3/24/2026,Gypsum · Crude,12821,,https://doi.org/10.5066/P1KEQASH
+THA0055,THA.068,Mines in Khlong Prap,Mineral Connext,"Khlong Prap, Surat Thani Province",Assumed active,3/24/2026,Gypsum · Crude,12822,,https://doi.org/10.5066/P1KEQASH
+THA0056,THA.048,Mine in Nong Bua,"Namsin Pattana Gypsum Mining Co., Ltd.","Nong Bua, Nakhon Sawan Province",Assumed active,3/24/2026,Gypsum · Crude,12823,,https://doi.org/10.5066/P1KEQASH
+THA0057,THA.068,Mine in Kanchandit,P.O.S. Mining L.P.,"Kanchandit, Surat Thani Province",Assumed active,3/24/2026,Gypsum · Crude,12824,,https://doi.org/10.5066/P1KEQASH
+THA0058,THA.064,Mine in Chawang,"Pure Bright Gypsum Co., Ltd.","Chawang, Nakhon Si Thammarat Province",Assumed active,3/24/2026,Gypsum · Crude,12825,,https://doi.org/10.5066/P1KEQASH
+THA0059,THA.048,Mine in Nong Bua,"Sahachart Sethakit Co., Ltd.","Nong Bua, Nakhon Sawan Province",Assumed active,3/24/2026,Gypsum · Crude,12826,,https://doi.org/10.5066/P1KEQASH
+THA0060,THA.068,Mine in Khlong Prap,"SGC Gypsum Co., Ltd.","Khlong Prap, Surat Thani Province",Assumed active,3/24/2026,Gypsum · Crude,12827,,https://doi.org/10.5066/P1KEQASH
+THA0061,THA.048,Mine in Nong Bua,"Thung Thong Mining Co., Ltd.","Nong Bua, Nakhon Sawan Province",Assumed active,3/24/2026,Gypsum · Crude,12828,,https://doi.org/10.5066/P1KEQASH
+THA0062,THA.064,Mine in Mai Riang,"Vanich Gypsum Co., Ltd.","Mai Riang, Nakhon Si Thammarat Province",Assumed active,3/24/2026,Gypsum · Crude,12829,,https://doi.org/10.5066/P1KEQASH
+THA0063,THA.064,Mine in Thoong Yai,"Vanich Gypsum Co., Ltd.","Thoong Yai, Nakhon Si Thammarat Province",Assumed active,3/24/2026,Gypsum · Crude,12830,,https://doi.org/10.5066/P1KEQASH
+THA0064,THA.068,Mine in Khlong Prap,"Vanich Gypsum Co., Ltd.","Khlong Prap, Surat Thani Province",Assumed active,3/24/2026,Gypsum · Crude,12831,,https://doi.org/10.5066/P1KEQASH
+THA0065,THA.048,Mine in Nong Bua,"Thungyai Mining Co., Ltd.","Nong Bua, Nakhon Sawan Province",Assumed active,3/24/2026,Gypsum · Crude,12832,,https://doi.org/10.5066/P1KEQASH
+THA0066,THA.031,Phu Ang Mine,"P.T.K. Mining Co., Ltd.","Muang Loei, Loei Province",Assumed active,3/24/2026,Iron ore,12834,GIO-100000128618,https://doi.org/10.5066/P1KEQASH
+THA0067,THA.031,Phu Hia Mine,"P.T.K. Mining Co., Ltd.","Chieng Khan, Loei Province",Assumed active,3/24/2026,Iron ore,12835,GIO-100000128635,https://doi.org/10.5066/P1KEQASH
+THA0075,THA.039,Mines in Chiang Mai,Private entity (generic),Chiang Mai Province,Assumed active,3/24/2026,Manganese · Concentrates,12854,,https://doi.org/10.5066/P1KEQASH
+THA0092,THA.007,Quarries in Lop Buri,Private entity (generic),Lop Buri Province,Assumed active,3/24/2026,Perlite · Crude,12855,,https://doi.org/10.5066/P1KEQASH
+THA0114,THA.019,Mine in Dan Khun Thot,"Thai Kali Co., Ltd.","Dan Khun Thot, Nakhon Ratchasima Province",Assumed active,3/24/2026,Potash,12856,,https://doi.org/10.5066/P1KEQASH
+THA0128,THA.019,Mines in Nakhon Ratchasima,Private entity (generic),Nakhon Ratchasima Province,Assumed active,3/24/2026,Salt · Rock salt,12859,,https://doi.org/10.5066/P1KEQASH
+THA0129,THA.062,Salterns in Phetchaburi,Private entity (generic),Phetchaburi Province,Assumed active,3/24/2026,Salt · Sea salt,12860,,https://doi.org/10.5066/P1KEQASH
+THA0130,THA.060,Salterns in Samut Sakhon,Private entity (generic),Samut Sakhon Province,Assumed active,3/24/2026,Salt · Sea salt,12861,,https://doi.org/10.5066/P1KEQASH
+THA0131,THA.061,Salterns in Samut Songkhram,Private entity (generic),Samut Songkhram Province,Assumed active,3/24/2026,Salt · Sea salt,12862,,https://doi.org/10.5066/P1KEQASH
+THA0132,THA.019,Quarry in Chok Chai,"Chok Chai Quarry Co., Ltd.","Chok Chai, Nakhon Ratchasima Province",Assumed active,3/24/2026,"Sand and gravel, industrial · Sand",12865,,https://doi.org/10.5066/P1KEQASH
+THA0157,THA.068,Quarry in Surat Thani,Inthai Mining Ltd.,Surat Thani Province,Assumed active,3/24/2026,"Stone, size and shape unspecified · Dolomite",12866,,https://doi.org/10.5066/P1KEQASH
+THA0158,THA.057,Quarry in Kanchanaburi,Pands Group,Kanchanaburi Province,Assumed active,3/24/2026,"Stone, size and shape unspecified · Dolomite",12867,,https://doi.org/10.5066/P1KEQASH
+THA0167,THA.068,Quarry in Khiri Rat Nikhom,"Thaksin Dolomite Co., Ltd.","Khiri Rat Nikhom, Surat Thani Province",Assumed active,3/24/2026,"Stone, size and shape unspecified · Dolomite",12868,,https://doi.org/10.5066/P1KEQASH
+THA0168,THA.057,Quarry in Pak Phraek,"Theppanakarn Mineral Co., Ltd.","Pak Praek, Kanchanaburi Province",Assumed active,3/24/2026,"Stone, size and shape unspecified · Dolomite",12869,,https://doi.org/10.5066/P1KEQASH
+THA0169,THA.010,Quarry in Thap Kwang,"Chememan Public Co., Ltd.","Thap Kwang, Kaeng Khoi, Saraburi Province",Assumed active,3/24/2026,"Stone, size and shape unspecified · Limestone",12870,,https://doi.org/10.5066/P1KEQASH
+THA0170,THA.010,Quarry in Chaloem Phra Kiat,"Khao Yai Stone Mill Co., Ltd.","Chaloem Phra Kiat, Saraburi Province",Assumed active,3/24/2026,"Stone, size and shape unspecified · Limestone",12871,,https://doi.org/10.5066/P1KEQASH
+THA0171,THA.010,Quarry in Than Kasem,"Nam Heng Sila Co., Ltd.","Than Kasem, Phra Phutthabat, Saraburi Province",Assumed active,3/24/2026,"Stone, size and shape unspecified · Limestone",12872,,https://doi.org/10.5066/P1KEQASH
+THA0172,THA.010,Quarry in Saraburi,Pands Group,Saraburi Province,Assumed active,3/24/2026,"Stone, size and shape unspecified · Limestone",12873,,https://doi.org/10.5066/P1KEQASH
+THA0173,THA.056,Quarry in Pak Tho,"Sahasila Pand Ratchaburi Co., Ltd.","Pak Tho, Ratchaburi Province",Assumed active,3/24/2026,"Stone, size and shape unspecified · Limestone",12874,,https://doi.org/10.5066/P1KEQASH
+THA0174,THA.064,Quarry in Phibun,"Sila-Aree Co., Ltd.","Phibun, Nakhon Si Thammarat Province",Assumed active,3/24/2026,"Stone, size and shape unspecified · Limestone",12875,,https://doi.org/10.5066/P1KEQASH
+THA0175,THA.068,Quarry in Surat Thani,"Silachai Surasth Co., Ltd.",Surat Thani Province,Assumed active,3/24/2026,"Stone, size and shape unspecified · Limestone",12876,,https://doi.org/10.5066/P1KEQASH
+THA0176,THA.010,Quarry in Chaloem Phra Kiat,"Sila Sanon Co., Ltd.","Chaloem Phra Kiat, Saraburi Province",Assumed active,3/24/2026,"Stone, size and shape unspecified · Limestone",12877,,https://doi.org/10.5066/P1KEQASH
+THA0177,THA.071,Peerapol limestone quarry,"Singh Group Co., Ltd.","Rattaphum, Songkhla Province",Assumed active,3/24/2026,"Stone, size and shape unspecified · Limestone",12878,,https://doi.org/10.5066/P1KEQASH
+THA0178,THA.010,Quarries in Saraburi,Private entity (generic),Saraburi Province,Assumed active,3/24/2026,Talc and related materials · Pyrophyllite,12879,,https://doi.org/10.5066/P1KEQASH
+THA0179,THA.042,Quarries in Uttaradit,Private entity (generic),Uttaradit Province,Assumed active,3/24/2026,Talc and related materials · Talc,12880,,https://doi.org/10.5066/P1KEQASH
+THA0182,THA.064,Mines in Nakhon Si Thammarat,Private entity (generic),Nakhon Si Thammarat Province,Assumed active,3/24/2026,Tin · Concentrates,12881,,https://doi.org/10.5066/P1KEQASH
+THA0189,THA.039,Mine in Chiang Mai,Chiangmai Tin-tungsten Co.,Chiang Mai Province,Assumed active,3/24/2026,Tin · Concentrates | Tungsten · Concentrates,12882 12885,,https://doi.org/10.5066/P1KEQASH
+THA0191,THA.057,Mine in Kanchanaburi,Private entity (generic),Kanchanaburi Province,Assumed active,3/24/2026,Iron ore,12836,,https://doi.org/10.5066/P1KEQASH
+THA0192,THA.054,Mine in Phunphin,Private entity (generic),Phichit Province,Assumed active,3/24/2026,Gypsum · Crude,12833,,https://doi.org/10.5066/P1KEQASH

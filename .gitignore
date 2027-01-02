@@ -1081,6 +1081,12 @@ __pycache__/
 !/source/occurrences/jilau.py
 !/source/occurrences/jilau.js
 !/source/occurrences/check_jilau.cjs
+!/Vugg-Lampang*.csv
+!/Vugg-Lampang*.json
+!/Vugg-Lampang.md
+!/source/occurrences/lampang.py
+!/source/occurrences/lampang.js
+!/source/occurrences/check_lampang.cjs
 !/Vugg-Faces*.csv
 !/Vugg-Faces.json
 !/Vugg-Faces.md

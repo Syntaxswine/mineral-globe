@@ -21,8 +21,8 @@
       "sha256": "064d02266b6d415606a26413c9c63806dceca4b79ad9ea2d1c361a75c60b116b"
     }
   ],
-  "offline_sha256": "16211b0500dca9032b712bf29306ebfb0dc782a9264823330f2f625d955ae6e8",
-  "offline_bytes": 157397056,
+  "offline_sha256": "6a53a353eb6acb5900a61cd9186bd4500cd14157326d498db166be86b99a3d96",
+  "offline_bytes": 157593156,
   "download_page_sha256": "396389c02dc07b18a1de6232b6c280a5c07967e08f8ad6e7930ff0dfee1da726",
   "mine_encoding": "point-columns-1",
   "logical_mines_sha256": "caa01050c0ede97a72c31530a4b69d3790c08b82e28f5339f228b2a1403272c2",
@@ -2071,7 +2071,7 @@
       "staged": 245
     }
   },
-  "archive_sha256": "b9ceb532f2ace9c27619f5aaace5bed862604d78b3c1a543ce60ac1412a8ddb0",
+  "archive_sha256": "03d04184c39a27c6056b30d539d4e0de15fb4256ea79641321cb743fd972ef9a",
   "payload_sha256": {
     "mines.gz": "962a3e8a743e5655e3a67a5b73174e5d7133d4466b438b1e0724d1df0ada3e47",
     "network.gz": "39c6d88ba6fa856bc14112267292638eba2f4384bb1fc505f109eb8d593ce804",
@@ -2181,6 +2181,22 @@
     "Vugg-Creeks-shafts.csv": "11dca0c94db3e7fa1019a88f977e9ad0a8f45c4d005e079613f727de00976e92",
     "Vugg-Creeks-sources.csv": "c3a7b517873ffdab87105ec80807e1fd65cea2262f019e9ae008899ea3aaf7aa",
     "Vugg-Creeks.json": "c651f33748b00d8739bdbd3f07cfb5c20a6252a42a1db319a9fc8ef092f29001"
+  },
+  "lampang_audits": {
+    "Vugg-Lampang-bins.csv": "061ca3bd1431a39cedee8d5853aa6ac791f8a96a8eb8d0f0c2f58381b03d9a76",
+    "Vugg-Lampang-directory.csv": "b817057751e1b3572aada32e65f08e882de58bec28c96da912216da0693fee3e",
+    "Vugg-Lampang-facilities.csv": "9db14e5889414719e3a642ef51752c74614b3c959f44deae690db65fb341c0f5",
+    "Vugg-Lampang-fluids.csv": "720f56fad84acd38831e3791e418c27d290165b2fa8f4daffec1f6ff7e425a52",
+    "Vugg-Lampang-growth.csv": "a52daaf704b9e1084e9bf1a9e747b5906dfd806467b6bb2ee1d941fd5e52964b",
+    "Vugg-Lampang-isotopes.csv": "262ec01abb4d1da7e1af3ee80afc9c0aa09d32c69a144962217ab357606d8d49",
+    "Vugg-Lampang-ledger.csv": "e4c130a47a0e05bf28b41a224835acece0a68c074869fddc0a7b9533b8cafca2",
+    "Vugg-Lampang-operating.csv": "29e5b6d44604bc0ac34975250bc047f14ef588636d2651533420c2b323cb5cd1",
+    "Vugg-Lampang-osm.csv": "bae595983a725799e0e846011eef7ec6489f12d633bdb027d0cbb07380228b15",
+    "Vugg-Lampang-pages.csv": "c66d4f11680634c7c888d32edf235e39ce87f385e573750a38f50053689e6741",
+    "Vugg-Lampang-positions.csv": "c5d41c60b20802d96eb7be7b5e9aec60cbe79cc1075644bfc95798bebb7d2d5b",
+    "Vugg-Lampang-provinces.csv": "3cf7e2734e3e18d5b60e002ac72b188df72e41e65433ed3b74d06906bc5e3d90",
+    "Vugg-Lampang-sources.csv": "b1a5af848c813bea54c2670cbd53c7f82d7449ade3983ae413fac1a6d2e9f6ef",
+    "Vugg-Lampang.json": "a0811a393a4624cb9fd070d34c98037b85bf04629d7098276bed0d91baaff719"
   },
   "jilau_audits": {
     "Vugg-Jilau-centres.csv": "43087d74f3835c98ee2c73644914edc2724314a1543172233e957e1ed6c33bbf",

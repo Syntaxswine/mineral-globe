@@ -1,0 +1,17 @@
+key,file,url,size,sha256
+th.osm.pbf,th.osm.pbf,https://download.geofabrik.de/asia/thailand/thailand-270101.osm.pbf,332485168,7cc9b0d47848fe22feffb025f1d079a48c1ac8cff838377e9ee5c5419392ffcc
+th.osm.pbf.md5,th.osm.pbf.md5,https://download.geofabrik.de/asia/thailand/thailand-270101.osm.pbf.md5,58,54d9abee343bab0c1f4fa0e1a5183171323cb7b546754038bb163c9ea58c9f13
+th.zip,th.zip,https://data.humdata.org/dataset/d24bdc45-eb4c-4e3d-8b16-44db02667c27/resource/ccbf3740-0638-48ea-b612-cdb61ef5462c/download/tha_admin_boundaries.gdb.zip,172834697,4d3271407e1f09fa624f1fe3f7cd34a946da2d1182fb2faa3ee3e0b7de82b395
+hdx.json,hdx.json,https://data.humdata.org/api/3/action/package_show?id=cod-ab-tha,11149,60ddb2e99d20193ffd6610cc26333b12e540db083432ba7eb8b24252e83d8315
+sector.csv,sector.csv,https://catalog.dpim.go.th/dataset/413fab34-cf1b-4618-bd83-9d7a83a89d2c/resource/2c1aafe0-8123-4eba-8d6b-44b8564d3d1c/download/-2564.csv,8372,24129a2a3df9fa600d50797d2c052976ea12a0222ce4ac93e213b8541b92d529
+mining-concession-report.json,mining-concession-report.json,https://catalog.dpim.go.th/api/3/action/package_show?id=mining-concession-report,8174,14a44d170e0dfc2e135e71a8f45570a0752763c10397a2b9eb83d10160721735
+sil.pdf,sil.pdf,https://www.dpim.go.th/components/1658/68571350b6c03.pdf,1241882,ade0b06c41aa58b451b76c802ea65c39d1cbf4ea9ecebc1272624c602b8ff3b3
+eia.pdf,eia.pdf,https://eia.onep.go.th/services/web//doc/download-eia-file?id=38201,958510,0781d88dc7479e5054b093ba4b079179f97c657a1f5169d57a28f0dedab2710f
+usgs.pdf,usgs.pdf,https://pubs.usgs.gov/myb/vol3/2024/myb3-2024-thailand.pdf,369301,734d3e7f13f562fd0105c19aac415a0550cc48b1c00080ed4afcffa19c71da08
+kings.pdf,kings.pdf,https://www.kingsgate.com.au/wp-content/uploads/2024/07/2531476.pdf,2216177,8fc12fb8b7d0ed60effc19229c208d60ff3eda81169f2fffe8a267280103805c
+lease.pdf,lease.pdf,https://www.aspecthuntley.com.au/asxdata/20240528/pdf/02811260.pdf,3059337,5130c54db18785aca0a7eafde6477232a8ccdccde9ba950a3990a7ae84219bdb
+mine.html,mine.html,https://www.kingsgate.com.au/chatree/,86066,66d29eb576dbb8fdb09c76fd3d31b0be26693c7187e837ce776154f5ecfe4a57
+hk.pdf,hk.pdf,https://elibrary.tsri.or.th/fullP/MRG6080107/MRG6080107_full.pdf,11461164,98530e5ea387993c51bc62c140fee852d9e08d46165ffd0f1110b40c40edf932
+final.json,final.json,https://api.crossref.org/works/10.1111/rge.12246,18048,c2005f3bcca57d5bfeeb22ac4b72e5a6ebd9d124fb6440d65e7c0f7eda1fcf92
+asia22.zip,asia22.zip,https://pubs.usgs.gov/of/2010/1254/ASIA_DD/asia_shape.zip,156597,7c73418902e1cc9de5117315f1eba00c6709fb970f9f3e97591b7f04fc48767f
+ne-units.zip,ne-units.zip,https://naturalearth.s3.amazonaws.com/10m_cultural/ne_10m_admin_0_map_units.zip,5003719,45bebe2aaf8bf42b9daf4428594925bcb11eabd32fe9dc6e0acf681438053eb5

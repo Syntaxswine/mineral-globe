@@ -1,0 +1,5 @@
+key,phase,stage,table_row,total_Th_low_C,total_Th_high_C,mode_C,salt_low_wt_pct_NaCl_equiv,salt_high_wt_pct_NaCl_equiv,first_ice_C,final_ice_C,clathrate_C,CO2_melt_C,CO2_Th_C,prose_first_ice_C,prose_final_ice_C,prose_CO2_melt_C,binary_from_table_wt_pct,binary_from_prose_wt_pct
+IA,Liquid-rich · two phases,I–III,1,190,304,260,7.7,13.3,-31.1 -26.7,-10.8 -6.1,,,,-31.1 -27.9,-10.8 -6.7,,9.340 14.770,10.109 14.770
+II,Aqueous + liquid and vapour CO₂,I–III,2,149,337,280,3.8,5.9,,,6.9 8.1,-58.3 -54.0,26.9 30.3,,,-59.0 -54.0,,
+IB,Liquid-rich · quartz fractures,III,3,119,197,,1.9,7.7,-29.1 -27.4,-6.1 -1.5,,,,-29.1 -27.4,-6.1 -1.8,,2.572 9.340,3.064 9.340
+III,Mainly CO₂ vapour,Unassigned,,,,,,,,,,,,,,,,
