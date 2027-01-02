@@ -1,5 +1,11 @@
 # Vugg mineral and fluid evidence
 
+## Saudi Arabia · Historical plans and trapped waters
+
+[Survey, methods and replay](Vugg-Hijaz.md) tracks 72 descriptions from the northwestern Hijaz, three printed coordinates at Mahd and 16 exploration holes. The optional layer adds 77 references at 71 positions. Fourteen descriptions remain off Earth. Existing inventory totals and all 33 unplaced Yearbook facilities retain their prior status.
+
+[Individual inclusions](https://syntaxswine.github.io/mineral-globe/#registers/hijaz/samples/K9030307) preserve all 154 Appendix 2 rows, including 47 exact temperature–salinity pairs and one censored pair. The 1999 and 2001 summaries repeat three conflicting endpoints. At Mahd, the [two Luce editions](https://syntaxswine.github.io/mineral-globe/#registers/hijaz/editions/L16) supply two inclusion-water δD values between them. Three explicit stage matches link the 1983 oxygen and thermal tables. No recipe or existing comparison score changes.
+
 ### [Albania and Lebanon · from boundary to sample](Vugg-Drin.md)
 
 Compare 63 Albanian historical areas, 573 extraction permits, 861 resource points, ten field stations and seven Lebanese quarry labels separately from the inventory. A further 59 references remain off Earth. Inspect [two conflicting positions for Paç](https://syntaxswine.github.io/mineral-globe/#registers/drin/deposits/DRD-494) and 520 register entries. The lab view separates 26 paired isotope measurements of bulk inclusion water from 108 solid pyrite analyses. Fourteen growth observations preserve their own source limits.

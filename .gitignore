@@ -1059,6 +1059,14 @@ __pycache__/
 !/source/occurrences/marble.js
 !/source/occurrences/check_marble.cjs
 
+!/Vugg-Hijaz*.csv
+!/Vugg-Hijaz.md
+!/Vugg-Hijaz.json
+!/source/occurrences/hijaz.py
+!/source/occurrences/hijaz_table.py
+!/source/occurrences/hijaz_lab.py
+!/source/occurrences/hijaz.js
+!/source/occurrences/check_hijaz.cjs
 !/Vugg-Drin*.csv
 !/Vugg-Drin.md
 !/Vugg-Drin.json

@@ -1,0 +1,9 @@
+﻿row,sample,stage,Th_C,ordinals,relation
+1,SA-1,-,110–125,1,Same sample only
+2,SA-2,-,125–154,2,Same sample only
+3,R-1-81B,2,160,10,Explicit stage
+4,R-1-81A,1,208,8,Explicit stage
+5,R-1-81A,2,195–238,9,Explicit stage
+6,R-2-81,-,135,12 13,Two possible stages
+7,R-5-81,-,none,14,No workable inclusions
+8,R-6-81,-,171–180,15,Same sample only

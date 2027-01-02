@@ -1,5 +1,7 @@
 # Lithos · Mineral Globe
 
+[**Where did Jabal Sayid’s missing six go?**](https://syntaxswine.github.io/mineral-globe/#registers/hijaz/samples/K9030307) Read the five salinities, check the two summaries and [explore Saudi Arabia’s historical survey](https://syntaxswine.github.io/mineral-globe/#hijaz). At Mahd, compare [water in quartz](https://syntaxswine.github.io/mineral-globe/#registers/hijaz/editions/L16) and [a vein with two generations](https://syntaxswine.github.io/mineral-globe/#registers/hijaz/thermal/R-2-81). [Sources, assumptions and replay](Vugg-Hijaz.md).
+
 [**Why is the stream inside the mine boundary and the mine outside?**](https://syntaxswine.github.io/mineral-globe/#registers/drin/kcira/DRF-KM) Follow the Kçira field stations, [explore 1,514 references in Albania and Lebanon](https://syntaxswine.github.io/mineral-globe/#drin) and [compare inclusion waters across folding](https://syntaxswine.github.io/mineral-globe/#registers/drin/populations/Frashtan-late). [Evidence and replay](Vugg-Drin.md).
 
 [**Can we trace the gold back to one pit?**](https://syntaxswine.github.io/mineral-globe/#registers/lake/pits/TZM-201) Compare a 2018 artisanal assessment with a later excavation. [Explore 133 Tanzania map references](https://syntaxswine.github.io/mineral-globe/#lake), follow a drill sample into the lab and [test two conflicting brine descriptions](https://syntaxswine.github.io/mineral-globe/#registers/lake/fields/3b-High). [Evidence, limits and replay](Vugg-Lake.md).

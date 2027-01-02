@@ -1,0 +1,73 @@
+﻿key,number,page,strip,name,dm,lon,lat,source,kind,reading,samples,Au_oz_ton,Ag_oz_ton,element,percent,qualifier,same_minute,hold
+HJ-1,1,1,170 246 / 1070,Jibba,2742 3541,35.6833333,27.7,Shaw 1936a,Pits,Shallow quartz workings with ruins and grinding stones. Second coordinate printed as an alternative.,2,Returns omitted,,Cu,,Two positions,,Two positions
+HJ-2,2,1,246 309 / 1070,Khum al Khumsuk,2728 3602,36.0333333,27.4666667,SAMS undated,Pits,Multiple small workings on faults crossing three aplite dikes.,132,trace to 0.09,,Cu,,Question marks,,Question marks
+HJ-3,3,1,309 368 / 1070,Abu Daba,2701 3602,36.0333333,27.0166667,Larken 1936a,Unspecified,No description in this row.,9,max 0.02,,Cu,,,,
+HJ-4,4,1,368 461 / 1070,Al Khadra (Mojayreemah),2657 3604,36.0666667,26.95,"Larken 1936b, Csisko 1936a",Pits,Quartz pockets and stringers in igneous rocks. Ruins.,26,trace to 0.25,,Cu,,,,
+HJ-5,5,1,461 569 / 1070,Al Buwaydah (Boweda),2654 3602,36.0333333,26.9,"Larken 1936c, Csisko 1936b",Pits,Worked granite shear up to 7 m wide and NW quartz veins 0.3–1 m thick.,191,"1 at 7.08, 1 at 0.70, 1 at 0.25, rest below 0.10",,Cu,,,,
+HJ-6,6,1,569 649 / 1070,Hawawit (Howaweet),2654 3606,36.1,26.9,"Larken 1936d, Csisko 1936c, survey",Pits,"One pit deeper than 8 m at vein intersection. North-striking quartz, grinding stones and buildings.",70,"trace to 0.42, mean below 0.1",,Cu,,,,
+HJ-6a,,2,172 251 / 1070,Silaila,,,,Larken 1936e,Pits,"Two pits on 15 cm quartz veins, each pit 3 m deep.",4,"0.23, 0.11, 0.08, nil",,Cu,,3 km north of 6,,3 km north of 6
+HJ-6b,,2,251 326 / 1070,Al Marra,,,,Larken 1936f,Pits,"Opening on east side of 20 by 6 m vein, 1.5 m deep.",6,"1 at 0.19, rest below 0.10",,Cu,,2 km south of 6,,2 km south of 6
+HJ-7,7,2,326 419 / 1070,Nabagah,2649 3604,36.0666667,26.8166667,"Larken 1937, Csisko 1937",Pits,Worked NW quartz vein in diorite.,700,"4 at 0.7 or more, 26 at 0.15–0.7, rest below 0.15",,Cu,,Question marks,,Question marks
+HJ-8,8,2,419 502 / 1070,An Naal,2654 3651,36.85,26.9,"Bullock 1936a, Bogue 1953",Pits,N55E quartz veins around 0.3 m thick.,8,nil to 0.28,,Cu,,,,
+HJ-9,9,2,502 561 / 1070,Abd al Qazaz,2645 3639,36.65,26.75,Bogue 1953,Pits,Narrow quartz veins.,,,,Cu,,,,
+HJ-10,10,2,561 649 / 1070,Umm Harb,2636 3638,36.6333333,26.6,"Parks 1937, Bogue 1953, survey",Pits,Workings along margins of a 2–8 m quartz vein with few sulfides.,31,"1 at 0.35, rest below 0.05",,Cu,,,,
+HJ-11,11,3,181 260 / 1070,Antar,2637 3615,36.25,26.6166667,"Shaw 1936b, Csisko 1936d",Unworked,1.4 km long quartz vein. Explicitly described as unworked by the ancients.,200,traces,,Cu,,,,
+HJ-12,12,3,260 321 / 1070,An Naam,2634 3627,36.45,26.5666667,Van de Poll 1936,Trench,Three parallel veins with trenches. Vein lengths 100–130 m.,8,"3 at 0.3–0.4, 5 trace",,Cu,,,,
+HJ-13,13,3,321 398 / 1070,Shizam (Shism at Tasa),2627 3729,37.4833333,26.45,"Fakhry 1941b, survey",Pits,Stopes to 10 m deep on NW fractures. Slag and village ruins.,6,trace,trace,Cu,0.2–1.5,,,
+HJ-14,14,3,398 521 / 1070,Al Qubbah,2624 3633,36.55,26.4,"Bogue 1953, Shanti 1963, Okumi et al. 1965, Park 1937, survey",Pits,"Diorite-hosted quartz veins. Park estimates 7,000 tons of tailings at 0.3 oz/ton.",Many,mean below 0.2,,Cu,,,,
+HJ-15,15,3,521 649 / 1070,"Abu Glawat (Abul Gallawat, Ash Sha'iba?)",2621 3631,36.5166667,26.35,"Shanti 1963, Okumi et al. 1965",Traces,"Settlement and grinding stones, little quartz. No pit located in the row.",,"tailings 0.25, grab 0.05",,Cu,,,,
+HJ-16,16,4,176 270 / 1080,Shaeeb al Bint (Al Bini),2624 3648,36.8,26.4,"Shanti 1963, Okumi et al. 1965, SAMS",Pits,Worked quartz veinlets in granite. Grinding stones.,2,below 0.1,,Cu,,,,
+HJ-17,17,4,270 363 / 1080,Umm ar Rihi (Ar Rihi),2622 3648,36.8,26.3666667,"SAMS 1936, Shanti 1963, Okumi et al. 1965",Pits,"N10E vein in conglomerate, 1.5 m thick and 15 m long. Grinding stones.",2,"panning 0.25–0.5, two samples low",,Cu,,,HJ-17a,
+HJ-17a,,4,363 440 / 1080,Tufayya (At tafaya),2622 3648,36.8,26.3666667,"SAMS 1936, Okumi et al. 1965",Pits,30 m worked along a NE quartz vein in conglomerate.,9,,,Cu,,,HJ-17,
+HJ-18,18,4,440 536 / 1080,Um Howaweetat ash Shinja,2619 3633,36.55,26.3166667,"Shanti 1963, Okumi et al. 1965, SAMS",Pits,"Shears cut by quartz in metavolcanics. SAMS estimate of 14,000 tons of tailings.",6,mean 0.1,,Cu,,,,
+HJ-18a,,4,536 655 / 1080,Twayel Kibra,2619 3632,36.5333333,26.3166667,Shanti 1963,Pits,Worked north-trending shears with quartz veinlets.,50,trace,,Cu,,,,
+HJ-19,19,5,182 262 / 1080,Al Mitqabel,2618 3633,36.55,26.3,"Shanti 1963, Okumi et al. 1965",Vein,"NE quartz vein with alteration, about 120 m long and up to 4 m thick. No excavation specified.",5,0.1,,Cu,,,HJ-19a HJ-19b,
+HJ-19a,,5,262 339 / 1080,Umm Twairat,2618 3633,36.55,26.3,"Shanti 1963, Okumi et al. 1965",Pits,"Workings on E quartz vein, 100 m long and 1–3 m thick.",1,trace,,Cu,,,HJ-19 HJ-19b,
+HJ-19b,,5,339 401 / 1080,Abu Huraimlat,2618 3633,36.55,26.3,Shanti 1963,Vein,"Secondary copper minerals in quartz, pronounced wall alteration. No opening described.",14,below 0.1,,Cu,,,HJ-19 HJ-19a,
+HJ-19c,,5,401 463 / 1080,Haramira,2618 3632,36.5333333,26.3,Okumi et al. 1965,Pits,"One pit on quartz, north-trending zone in porphyrite.",,mean 0.1,,Cu,,,,
+HJ-20,20,5,463 525 / 1080,Um Huwayweetat Efshaigh,2617 3632,36.5333333,26.2833333,Shanti 1963,Pits,Small workings surround a ruined village.,7,trace,,Cu,,,,
+HJ-21,21,5,525 655 / 1080,Um Hasheem,2616 3633,36.55,26.2666667,"SAMS, Shanti 1963, Okumi et al. 1965",Pits,Worked veins to 300 m long by 2 m thick.,,mean 0.05,,Cu,,,,
+HJ-22,22,6,177 317 / 1080,Um al Qurayat (Al Gurayat),2616 3635,36.5833333,26.2666667,"Bullock 1936b, Park 1937, Shanti 1963, Okumi et al. 1965, Bogue 1953, survey",Pits,"NW fault with quartz, pyrite and chalcopyrite. Seven drill holes below workings.",89,"mean 0.1, 70,000 tons in place at 0.18, 50,000 tons stope fill and waste at 0.25",,Cu,,,,
+HJ-23,23,6,317 365 / 1080,Al Kuhul,2617 3643,36.7166667,26.2833333,,Unspecified,No description or assays in this row.,,,,Cu,,,,
+HJ-24,24,6,365 457 / 1080,Abu Nafeela (Ra's Abu Nafeela),2615 3634,36.5666667,26.25,"SAMS 1936, Shanti 1963, Okumi et al. 1965",Pits,Two veins worked over 650 m. Bedded wall rocks with alteration.,216,"mean 0.1, 22,000 tons at 0.18",,Cu,,,,
+HJ-25,25,6,457 550 / 1080,Ash Shuwatna,2614 3633,36.55,26.2333333,"SAMS 1936, Shanti 1963, Okumi et al. 1965",Pits,"Workings 300 m long, up to 15 m deep on NW quartz veins in metasediments.",250,mean 0.1,,Cu,,,,
+HJ-26,26,6,550 655 / 1080,Nasra (Al Qurray),2614 3641,36.6833333,26.2333333,"Shanti 1963, Okumi et al. 1965, survey",Pits,Pit in dioritic rock and greenstone. Quartz vein 150 m long with 20 m fault offset.,19,below 0.01,,Cu,,,,
+HJ-27,27,7,169 259 / 1070,Khor ash Shamali (Khor al Gibli),2613 3636,36.6,26.2166667,"SAMS, Shanti 1963, Okumi et al. 1965",Pits,Pit on a vein 100 m long and 2–6 m thick. Compare the name of 30.,29,trace to 0.13,,Cu,,,,
+HJ-28,28,7,259 323 / 1070,Abu Nethiara,2613 3638,36.6333333,26.2166667,Okumi et al. 1965,Pits,"Worked NW quartz in sandstone, one vein 1.3 m thick.",9,"mean 0.09, 3,500 tons waste at 0.13",,Cu,,,,
+HJ-29,29,7,323 430 / 1070,An Nahdein I & II,2611 3636,36.6,26.1833333,"SAMS, Shanti 1963, Okumi et al. 1965",Pits,"NE and NW quartz veins in sandstone, two localities combined.",26,"0.05–0.4, mean 0.14, 4,000 tons waste Nahdein II 0.15, 500 tons ore 0.24",,Cu,,,,
+HJ-30,30,7,430 504 / 1070,Khor al Gibli,2611 3639,36.65,26.1833333,"Shanti 1963, Okumi et al. 1965",Pits,Infilled workings on a NW vein 200 m long in schistose sandstone. Compare 27 and 31.,,max 0.1,,Cu,,,HJ-31,
+HJ-31,31,7,504 649 / 1070,Khor al Arja (Al Khaur),2611 3639,36.65,26.1833333,"Park 1937, Bogue 1953, Shanti 1963, Okumi et al. 1965",Traces,"Large dumps suggest substantial workings. SAMS drilling, NW veins in sandstone.",59,"0.33, 17,000 tons waste at 0.35, 12,000 tons in place 0.09",,Cu,,,HJ-30,
+HJ-32,32,8,182 243 / 1070,Al Guib,2609 3636,36.6,26.15,Okumi et al. 1965,Pits,Worked veinlets and a 300 m vein in biotite granite.,3,1 vein sample 0.62,,Cu,,,,
+HJ-33,33,8,243 322 / 1070,Abu Seirat (Dharamah),2609 3643,36.7166667,26.15,"Shanti 1963, Okumi et al. 1965",Trench,Prospect pits on a 50 m quartz vein and adjacent veinlets.,,,,Cu,,,,
+HJ-34,34,8,322 447 / 1070,Ab al Maru,2608 3641,36.6833333,26.1333333,"SAMS, Bogue 1953, Shanti 1963, Okumi et al. 1965, survey",Pits,NE quartz in granite worked. Nearby north-striking vein described as unworked.,20,max 0.1,,Cu,,,,
+HJ-35,35,8,447 538 / 1070,Ash Shuhaiba,2608 3640,36.6666667,26.1333333,"SAMS, Shanti 1963, Okumi et al. 1965",Pits,"East and north quartz veins to 300 m long, one stope 5 m deep.",45,"mean 0.1, max 0.9",,Cu,,,,
+HJ-35a,,8,538 584 / 1070,Al Wajh district,,,,Okumi et al. 1965,District,Two summaries with potentially overlapping site samples. No unique location.,344 / 800,"veins 0.002, old workings mean 0.058","veins 0.082, old workings 0.115",Cu,,District totals,,District totals
+HJ-36,36,8,584 649 / 1070,Umm Faqur (Umm Fogoor),2612 3759,37.9833333,26.2,Fakhry 1941b,Traces,Three veins near ruins and grinding stones over 1.6 by 0.8 km.,3,"2 trace, 1 at 0.34",,Cu,,Question marks,,Question marks
+HJ-36a,,9,169 245 / 1070,Al Maeen,,,,Fakhry 1941b,Traces,"Two veins, 140 and 210 m, near grinding stones and ruins.",2,"0.43, 0.29",,Cu,,3.5 km southwest of 36,,3.5 km southwest of 36
+HJ-37,37,9,245 307 / 1070,Kabreetiyah,2613 3815,38.25,26.2166667,Fakhry 1941b,Pits,"Three veins, stopes up to 4 m deep and grinding stones.",4,trace to 0.03,,Cu,,Question marks,,Question marks
+HJ-37a,37 cont.,9,307 383 / 1070,Kabreetiyah al Hamra,,,,Fakhry 1941b,Pits,Continuation of 37. Small workings with ruins and grinding stones.,1,0.33,,Cu,,14 km N30W of 37,,14 km N30W of 37
+HJ-38,38,9,383 445 / 1070,Zumurrud (Zumurod),2610 3819,38.3166667,26.1666667,Fakhry 1941b,Pits,"Two worked veins 150 and 130 m long, grinding stones and ruins.",2,"1.06, 0.30",,Cu,,,,
+HJ-38a,,9,445 507 / 1070,Zumurudat,,,,Fakhry 1941b,Pits,Filled pits with little quartz.,1,trace,,Cu,,Near Zumurud well,,Near Zumurud well
+HJ-39,39,9,507 584 / 1070,Unnamed aerial observation,2605 3821,38.35,26.0833333,survey,Aerial,Workings and ruins seen from the air. The authors explicitly consider 37 or 38.,,,,Cu,,,,
+HJ-40,40,9,584 649 / 1070,Suwaykah,2551 3710,37.1666667,25.85,Bogue 1953,Traces,"Ruins and an altered 1.3 km long fault zone in schist with quartz, pyrite and secondary copper minerals.",,,,Cu,,,,
+HJ-41,41,10,175 251 / 1070,Mehayfir,2544 3714,37.2333333,25.7333333,"Shaw, SAMS 1936c",Traces,Quartz and sparse sulfides along sheared dikes. Ruins with grinding stones.,5,trace to 0.02,,Cu,,,,
+HJ-42,42,10,251 374 / 1070,Hamim (Hammam),2531 3719,37.3166667,25.5166667,"Bullock 1936c, Bogue 1953, Schaffner 1958b, Shanti 1963, survey",Pits,Stopes 60 m long by 30 m deep on a NW fault. High assay on brecciated vein edge.,12,"1 at 3.77, 11 max 0.09",max 0.16,Cu,,,HJ-42a,
+HJ-42a,,10,374 451 / 1070,Al Buhayr (Buhir),2531 3719,37.3166667,25.5166667,"Bogue 1953, Schaffner 1958b",Pits,E quartz vein worked along 40 m.,2,trace,,Cu,,,HJ-42,
+HJ-42b,,10,451 512 / 1070,Al Bonar,2531 3712,37.2,25.5166667,Schaffner 1958a,Vein,Scattered small quartz veins. No working identified.,2,trace,0.15,Cu,,,,
+HJ-43,43,10,512 649 / 1070,Abu al Maru,2524 3719,37.3166667,25.4,Schaffner 1958a,Pits,"Two workings 1 km apart with different vein orientations, one position.",4,trace to 0.08,0.08–0.14,Cu,,,,
+HJ-44,44,11,170 232 / 1100,Um ar Rihi (Al Uwaymid?),2509 3724,37.4,25.15,Schaffner 1958a,Pits,Worked north-striking quartz in schist on both sides of Wadi Samnah. Grinding stones and ruins.,1,trace,0.14,Cu,,,,
+HJ-45,45,11,232 341 / 1100,Khol Khol,2508 3725,37.4166667,25.1333333,"SAMS, Bogue 1953",Pits,NW vein pits and a 20 m working in gneissic granite. Text places this 6 km south of 44.,3,,,Cu,,Question marks,,Question marks
+HJ-46,46,11,341 421 / 1100,Unnamed working,2516 3809,38.15,25.2666667,survey,Pits,Cut 20 m long by 6 m deep on E quartz vein. Copper minerals and ruins.,,,,Cu,,,,
+HJ-47,47,11,421 483 / 1100,Tura'ah,2516 3827,38.45,25.2666667,Fakhry 1941a,Pits,Ruins and workings. Latitude minute glyph crowded on scan.,,,,Cu,,Question marks,,Question marks
+HJ-48,48,11,483 563 / 1100,Al Agangal,2455 3806,38.1,24.9166667,"Bhutta 1960b, survey",Pits,Caved workings on a 0.6 m wide NE quartz vein in Halaban Andesite. Ruins.,2,"0.01, trace","0.77, 0.63",Cu,,,,
+HJ-49,49,11,563 667 / 1100,Murayjib,2452 3824,38.4,24.8666667,"Twitchell 1937, Shanti 1963, survey",Pits,Seven quartz veins near an anticline crest. Stopes 15 m long by 8 m deep.,90,10 above 0.25,,Cu,,,,
+HJ-50,50,12,173 250 / 1100,Haradah (Murayjib),2451 3824,38.4,24.85,"Shanti 1963, survey",Vein,Quartz at slate and andesite contact near fold nose. Compare 49.,,,,Cu,,,,
+HJ-51,51,12,250 330 / 1100,Khor al Bilwi (Bilwi),2450 3825,38.4166667,24.8333333,"Twitchell 1937, Shanti 1963, survey",Pits,Workings up to 6 m deep near veins on a NNE fault. Three drill holes.,21,2 above 0.05,,Cu,,,,
+HJ-52,52,12,330 410 / 1100,Hashayim (Umm Hashayem),2447 3824,38.4,24.7833333,"Twitchell 1937, Shanti 1963",Pits,Shallow openings along cross fractures at an anticline crest.,20,"1 at 0.38, 19 trace to 0.15",,Cu,,,,
+HJ-53,53,12,410 504 / 1100,Umm Hufra,2443 3825,38.4166667,24.7166667,"Twitchell 1937, Shanti 1963, survey",Pits,Worked quartz vein at the granite contact with Hadiyah Slate.,33,"trace to 0.66, mean 0.1",,Cu,,,,
+HJ-54,54,12,504 568 / 1100,Marwa,2423 3827,38.45,24.3833333,Twitchell 1933,Pits,Worked quartz stockwork in schistose andesite.,,,,Cu,,,HJ-54a,
+HJ-54a,,12,568 667 / 1100,Ad Darr (placer),2423 3827,38.45,24.3833333,Twitchell 1933,Trench,"Wadi Fara'ah, ten drill holes to 13 m depth. No extraction stated.",,,,Cu,,,HJ-54,
+HJ-55,55,13,202 267 / 1100,Lulwa,2417 3823,38.3833333,24.2833333,Twitchell 1933,Pits,Pits on quartz pockets in granitic rock.,1,,,Pb,,,,
+HJ-56,56,13,267 330 / 1100,Guntha,2415 3820,38.3333333,24.25,SAMS,Vein,"Two north-striking veins in dioritic rock, low dip.",,below 0.1,,Pb,,Question marks,,Question marks
+HJ-57,57,13,330 393 / 1100,Ghunthar,2422 3811,38.1833333,24.3666667,Twitchell 1933,Traces,26 ruined buildings and many grinding stones associated with quartz in dioritic rock.,5,,,Pb,,,,
+HJ-58,58,13,393 542 / 1100,Rerga,2417 3751,37.85,24.2833333,SAMS,Pits,Workings on a chalcedony vein with galena in loose conglomerate. Last assay column changes to lead.,5,trace,trace,Pb,low,,,

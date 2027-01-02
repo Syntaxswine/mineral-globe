@@ -21,8 +21,8 @@
       "sha256": "064d02266b6d415606a26413c9c63806dceca4b79ad9ea2d1c361a75c60b116b"
     }
   ],
-  "offline_sha256": "afa994b514cec26fdf1930a27b1c5212f91d5719e7dd5938ee7455cff89920db",
-  "offline_bytes": 153431679,
+  "offline_sha256": "f1f9ffdb7bfbc6031f5137867e822bcce91206c165cd3b743b82be68faf1715c",
+  "offline_bytes": 153473218,
   "download_page_sha256": "396389c02dc07b18a1de6232b6c280a5c07967e08f8ad6e7930ff0dfee1da726",
   "mine_encoding": "point-columns-1",
   "logical_mines_sha256": "caa01050c0ede97a72c31530a4b69d3790c08b82e28f5339f228b2a1403272c2",
@@ -2071,11 +2071,35 @@
       "staged": 245
     }
   },
-  "archive_sha256": "4732d3b1dba08630d4bdba798fdb20fc0797f38dab5fcd98642f74976440dfa8",
+  "archive_sha256": "110fc12c4fa667a79c58d45e8dd10caaff242d3f22ca56a677b9310918d78d9a",
   "payload_sha256": {
     "mines.gz": "962a3e8a743e5655e3a67a5b73174e5d7133d4466b438b1e0724d1df0ada3e47",
     "network.gz": "39c6d88ba6fa856bc14112267292638eba2f4384bb1fc505f109eb8d593ce804",
     "catalog.gz": "811b1e3e6c5e28be52ff7f11be104adfd630598c47c04da34f4627cbefa71a35",
     "supplement.gz": "705fcff8b3211dd5a9a42904e378f16bbbc4ac22e81f0d7af833418d8cd14eca"
+  },
+  "hijaz_audits": {
+    "Vugg-Hijaz-anchors.csv": "c4cff57380fab0e56f6e6e2c1042c09e680efa58ba3d42d311d8c4e147bac2ee",
+    "Vugg-Hijaz-bars.csv": "a38f82d6a315a4521aac1fdcd5ed19e8764cdcab11cc294f26c4dce39727080d",
+    "Vugg-Hijaz-checks.csv": "9cede3361873a559ec5374d180b0155c175ebcdd314ee411f737dab53700322d",
+    "Vugg-Hijaz-controls.csv": "32c1ba3b49d59fa31e83651c01826ecdbb3339cc27c9d248b23511de76b55319",
+    "Vugg-Hijaz-coverage.csv": "35325f0f709bf1ea4bb108f93b02c105d800d298c7a773f0a65fb2f4df03f6c8",
+    "Vugg-Hijaz-distances.csv": "d3be894b707c8e2eca6b56de80540aa9920f15e76c1eb264b19b85b5d6bd9834",
+    "Vugg-Hijaz-drills.csv": "636cd377814903ba6f45119a7c6371fd0f1c3e4793f4cd285f1e190fd2d6f939",
+    "Vugg-Hijaz-editions.csv": "ca2a9d3e170464590fbef16ee1733e9619c60d86c28f30ea3d9551923311b7ae",
+    "Vugg-Hijaz-facilities.csv": "b82c1ae1f2fe81fbb8b1b8961dd5ca80c7075571ead437c8fe6f64b6dcf8c912",
+    "Vugg-Hijaz-fits.csv": "3fbfc0838d4a3b6eb08787e0304e10b873c0937106cce748b19d1941c43c3c24",
+    "Vugg-Hijaz-growth.csv": "08d2c7185adb8d0e220a7d360ba7dfb72173d64abf6d879c84e35d4d423c757e",
+    "Vugg-Hijaz-inclusions.csv": "ebed05d71c8a7ad553b6b30a98962bb1d1ffcb90d77e489bed7f52d13071cd1a",
+    "Vugg-Hijaz-leads.csv": "7488adc66d30ef86bfd1b27d8a71389f16a319d7528617d664c0209013336655",
+    "Vugg-Hijaz-marks.csv": "bcada205a7c651a9f0cf00e973a7b1e91f64fefefebf828adb23fbc19d68ce6f",
+    "Vugg-Hijaz-oxygen.csv": "190f209d032386f552250664c277aed9a1bc6e82d503952ad7dcc54f18bdad2b",
+    "Vugg-Hijaz-pages.csv": "9c2d7d37e27b561a622b529598eccac44a5c62400d28883fd17843bad700d477",
+    "Vugg-Hijaz-samples.csv": "81003a6dba43a6bc34ebeae4aaa5b2da5da5f6e332e28f0e1dc4960852d8c6b2",
+    "Vugg-Hijaz-sources.csv": "51ab275a2fe1e34db1e7d391fa2072b14da9eabf2b54e5851a859e8337ba8bd0",
+    "Vugg-Hijaz-strips.csv": "c548f125f1a236a0a9d4eadeaad10726283135f3dbd185c675c2901f06b4d2d5",
+    "Vugg-Hijaz-thermal.csv": "d2352f521899d8f18a1d144bff9d3dd8f7b27f9a810d8e040ffa686ecd69e982",
+    "Vugg-Hijaz-workings.csv": "6fac115daf6380c4856bce4c8b4fdd25eff9b966ee52f419635b3fe16b68e67e",
+    "Vugg-Hijaz.json": "b3b911a62402a6f92c4dd530a3ff9f632e2485b0391a52934810f2eb2d7e8fc9"
   }
 }
