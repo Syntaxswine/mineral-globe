@@ -1,5 +1,11 @@
 # Vugg mineral and fluid evidence
 
+## Norilsk and Sukhoi Log
+
+[Ten USGS symbols and their limits](Vugg-Taimyr.md) compare 34 historical records with five deposit catalogue entries and the 2024 operator account. The symbols are a separate historical filter. They contribute no additional mine identities or changes to country totals. Four positions extend north of the last labelled parallel. The map bar disagrees with the graticule. The paired [USGS core exports](Vugg-Taimyr-assays.csv) describe rocks.
+
+At Komsomolsky the [growth readings](Vugg-Taimyr-growth.csv) retain three generations of arsenides. The Norilsk calcite inclusion ranges apply at field scale. At Sukhoi Log seven [populations](Vugg-Taimyr-populations.csv) cover 969 reported inclusions. [Four quartz extracts](Vugg-Taimyr-chemistry.csv) yield 98 numeric cells. Grouped intervals and bulk measurements cannot establish the chemistry of a single inclusion. Separate checks address a gas ratio, method differences and an iron count. No recipe changes.
+
 ## Historical records, shared coordinates and trapped gas
 
 [Disc 2 and the Eurasian deposit tables](Vugg-Disc.md) preserve 28,049 historical references, including 3,290 held off the map. Each has a source row, position check and country review. The 24,759 plotted references can overlap each other and the main inventory. Among 2,554 mapped MAS producer labels, 122 have no exact identifier in the later export. The comparisons within 10 km of these 122 retain separate identities. The Bukuka and Belukha location notes share one geographic range. Neither a locality match nor depth zoning ties Buk-4 to pit 18.

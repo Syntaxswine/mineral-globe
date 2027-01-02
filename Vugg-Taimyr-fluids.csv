@@ -1,0 +1,11 @@
+﻿key,source,page,host,variable,lo,hi,unit,scope
+F1,spi.pdf,3,Calcite,NaCl–MgCl₂ salinity,6.5,12.6,wt % NaCl equivalent,Primary inclusions in arsenide veins. No sample key or mine assignment.
+F2,spi.pdf,3,Calcite,Deposition temperature,127,216,°C,Estimated from inclusions. No pairing with salinity endpoints.
+F3,spi.pdf,3,Calcite,Deposition pressure,0.1,0.9,kbar,Reported estimate. No pressure path inferred.
+F4,apl.pdf,24,Intrusion minerals,Gas fraction,5,10,%,Abstract only. The percentage basis and individual host are unresolved.
+F5,apl.pdf,24,Intrusion minerals,Extract mineralization,3.66,33.9,mg per 100 g sample,Secondary abstract. Bulk sample denominator. No solution concentration calculated.
+F6,apl.pdf,24,Intrusion minerals,Extract pH,7.45,8.0,pH,"Secondary abstract. Laboratory extract, no in-situ pH."
+F7,sukhoi.pdf,33,Vapor-rich inclusions,CO₂ in N₂-rich gas,3,5,mol %,The authors found dense nitrogen only in quartz–sulfide veinlets.
+F8,sukhoi.pdf,33,Vapor-rich inclusions,CO₂ in mixed gas,70,90,mol %,Reported range for N₂–CH₄–CO₂. Extremes are unpaired.
+F9,sukhoi.pdf,33,Vapor-rich inclusions,CH₄ in mixed gas,3,15,mol %,Gas phase only. No pairing to an extract.
+F10,sukhoi.pdf,33,Vapor-rich inclusions,N₂ in mixed gas,7,15,mol %,Gas phase only. Do not sum the maxima.

@@ -1,0 +1,11 @@
+﻿key,place,source,page,locator,earlier,later,relation,limit
+G1,Komsomolsky,spi.pdf,4,p. 19 · Fig. 2 discussion,Dolomite,Calcite,Overgrowth and replacement,Some replacements preserve the entire dolomite shape. No identification of the fluid population.
+G2,Komsomolsky,spi.pdf,4,p. 19 · Figs. 3–6,Niccolite,Rammelsbergite 1,Corrosion and overgrowth,Relics remain in the later mineral.
+G3,Komsomolsky,spi.pdf,4,p. 19 · Figs. 3–6,Rammelsbergite 1,Nickelskutterudite 1,Corrosion and overgrowth,This is one local intergrowth in the first generation.
+G4,Komsomolsky,spi.pdf,6,p. 21 · Fig. 5,Nickelskutterudite 1,Rammelsbergite 2,Rim,A boundary between generations in a polished section.
+G5,Komsomolsky,spi.pdf,6,"p. 21 · Figs. 5, 6B",Rammelsbergite 2,Nickelskutterudite 2,Zoned overgrowth,Fig. 6B identifies analyses 07–08 below 16–17.
+G6,Komsomolsky,spi.pdf,11,p. 26 · Fig. 9A,Fe-skutterudite 2,Fe-safflorite 3 and Co-rammelsbergite 3,Overgrowth,Analyses 26–30 below 39–45. No order assigned within the pair.
+G7,Komsomolsky,spi.pdf,11,p. 26 · Fig. 9A and p. 23,Fe-safflorite 3 and Co-rammelsbergite 3,Nickelskutterudite 3,Overgrowth,Analyses 39–45 then 46–48 in the caption. Table 3 agrees on the texture. Check the iron normalization for analysis 48.
+G8,Komsomolsky,spi.pdf,8,p. 23 · Fig. 10 discussion,Fe-skutterudite 3,Ferroskutterudite 3,Rim,Both occur within larger areas of nickelskutterudite.
+G9,Talnakh area,mines.pdf,25,N13 · Fig. N7B caption,Pyrrhotite-rich solid,Mooihoekite and cubanite,Authors interpret early and late sulfide crystallization,A model of orebody zoning. No tie to the later carbonate vein.
+G10,Sukhoi Log,sukhoi.pdf,35,p. 41 · REE discussion,Monazite,Nd-rich phases,Overgrowth,Phase species unresolved. No link to an extraction row.

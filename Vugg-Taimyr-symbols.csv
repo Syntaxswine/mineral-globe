@@ -1,0 +1,11 @@
+﻿key,label,reading,kind,x,y,lon,lat,grid,symbol_diagonal_km,bar_as_grid_km,evidence
+N6-1,Oktyabr’sk Mine,Oktyabrsky,mine,225.806702,182.225082,88.338629,69.524125,north extension,0.8153,7.3816,2024 northern group
+N6-2,Komsomolsk Mine,Komsomolsky,mine,237.807693,198.784103,88.369471,69.506642,north extension,0.8153,7.3843,2024 northern group
+N6-3,Taimyrsky Mine,Taimyrsky,mine,243.807693,165.426071,88.385322,69.541728,north extension,0.815,7.379,2024 northern group
+N6-4,Mayak Mine,Mayak,mine,257.008705,218.46312,88.418837,69.485845,inside,0.8152,7.3874,2024 northern group
+N6-5,Skalisty Mine,Skalisty,mine,276.449692,170.705605,88.46964,69.536026,north extension,0.8146,7.3799,2024 northern group
+N6-6,Medvezhy Creek open pit,Medvezhy Ruchei,open pit,160.762695,416.211609,88.169463,69.278065,inside,0.8174,7.4186,2007 Norilsk I
+N6-7,Maslovskoe deposit,,deposit,110.599701,486.287094,88.040594,69.204467,inside,0.8184,7.4295,deposit symbol only
+N6-8,Zopolyarny Mine,Zapolyarny,mine,145.881699,415.972595,88.131258,69.278373,inside,0.8175,7.4186,2024 Norilsk I
+N6-9,Noril’sk II deposit,,deposit,216.925705,418.611603,88.313638,69.275327,inside,0.8168,7.4191,deposit symbol only
+N6-10,Chernogorskoye deposit,,deposit,223.646698,492.526581,88.330225,69.197495,inside,0.8172,7.4307,deposit symbol only

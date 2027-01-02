@@ -1,0 +1,8 @@
+﻿key,setting,host_types,n,temperature_C,pressure_bar,total_over_water,salinity_wt_NaCl_eq,CO2_m,CH4_m,CO2_over_CH4,vapour,y_pt
+P1,Quartz–sulfide veinlets,"Quartz (3, 4)",334,385–185,2290–200,70.6–2.9,8.6–5.3,,,,N2,149.58
+P2,Quartz–sulfide veinlets,"Quartz (1, 2)",184,350–210,2370–190,54.0–1.03,8.1–5.6,7.6–1.8,1.1–0.3,1.1–1.9,"CO2, CH4, N2",169.48
+P3,Quartz–sulfide veinlets,Quartz (5),147,335–130,,,9.5–3.7,,,,CO2,179.45
+P4,Quartz–sulfide veinlets,"Carbonate (1, 2)",24,340–280,1780–1560,13.3–13.2,6.7–5.0,6.7–5.3,1.0–0.7,8.0–6.0,"CO2, CH4, N2",189.43
+P5,Quartz–sulfide veinlets,Carbonate,24,205–185,,,6.3–5.5,,,,,199.35
+P6,Quartz vein,"Quartz (1, 2)",214,385–275,2450–130,22.3–1.6,7.6–5.8,7.0–2.1,1.0–0.5,8.6–2.1,"CO2, CH4, N2",209.33
+P7,Quartz vein,Quartz (5),42,210–185,,,7.6–5.4,,,,,219.31

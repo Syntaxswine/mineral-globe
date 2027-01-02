@@ -1059,6 +1059,12 @@ __pycache__/
 !/source/occurrences/marble.js
 !/source/occurrences/check_marble.cjs
 
+!/Vugg-Taimyr-*.csv
+!/Vugg-Taimyr.json
+!/Vugg-Taimyr.md
+!/source/occurrences/taimyr.py
+!/source/occurrences/taimyr.js
+!/source/occurrences/check_taimyr.cjs
 !/Vugg-Disc-*.csv
 !/Vugg-Disc.md
 !/Vugg-Disc.json

@@ -1,7 +1,7 @@
 // The disc preserves two different numbering systems. Only match IDs within a series.
 const discLayer=(()=>{
- const all=new Map(),country=new Map()
- const tests={'':'All archive references',dProd:'MAS · producer labels',dPlant:'MAS · plant in later export',dLost:'MAS · producer ID absent later',dPit:'MAS · pit or main entrance',dMas:'MAS/MILS · all mapped',dMr:'MRDS · site records',dMany:'MRDS · several later IDs',dFar:'ID link over 10 km',dReport:'2005 · deposit tables',dW:'Tungsten records'}
+ const all=new Map(),country=new Map(),n6=new Map()
+ const tests={'':'All archive references',dN6:'2017 · Norilsk map symbols',dProd:'MAS · producer labels',dPlant:'MAS · plant in later export',dLost:'MAS · producer ID absent later',dPit:'MAS · pit or main entrance',dMas:'MAS/MILS · all mapped',dMr:'MRDS · site records',dMany:'MRDS · several later IDs',dFar:'ID link over 10 km',dReport:'2005 · deposit tables',dW:'Tungsten records'}
  function unpack([keys,...a]){
   return a.map(values=>{
    const t={}
@@ -10,7 +10,11 @@ const discLayer=(()=>{
   })
  }
  function add(rows){
-  all.clear();country.clear()
+  all.clear();country.clear();n6.clear()
+  if(typeof taimyrData!=='undefined')for(const t of taimyrData.symbols){
+   n6.set(t.key,{...t,code:'RU'})
+   rows.push([+t.lon,+t.lat,t.label,'Russian Federation','Nickel, copper, platinum-group elements','','2017 USGS · '+t.kind+' symbol',t.key])
+  }
   for(const t of discData.countries)country.set(t.code,t)
   for(const t of unpack(discData.points)){
    t.group=t.key.startsWith('DM-')?'MAS':t.key.startsWith('DR0-')?'MRDS':'Report'
@@ -24,6 +28,7 @@ const discLayer=(()=>{
   for(const v of unpack(discData.links))all.get(v.key).links.push(v)
  }
  function passes(k,v){
+  if(n6.has(k)||v==='dN6')return n6.has(k)&&v==='dN6'
   const t=all.get(k)
   switch(v){
    case '':case undefined:return true
@@ -41,6 +46,7 @@ const discLayer=(()=>{
   }
  }
  function words(k){
+  if(n6.has(k)){const r=n6.get(k);return [k,r.label,r.reading,r.kind,'Norilsk nickel copper platinum group elements'].join(' ')}
   const t=all.get(k)
   return [k,t.name,t.country,t.commod,t.operation,t.status,t.POR,t.PLT,t.MINEMET,t.MOC1,t.model,...t.links.map(v=>v.dep_id)].join(' ')
  }
@@ -51,6 +57,12 @@ const discLayer=(()=>{
  }
  function countries(){return [['','All mapped countries'],...[...country.values()].filter(t=>t.code&&count(t)).map(t=>['@'+t.code,t.name])]}
  function card(k){
+  if(n6.has(k)){
+   const t=n6.get(k)
+   return '<h3>'+esc(t.label)+'</h3><p>Norilsk · USGS 2017 · '+esc(k)+'<br>Nickel, copper, platinum-group elements</p>'+
+    '<p>Approximate '+esc(t.kind)+' symbol. '+(t.kind==='deposit'?'Extraction unconfirmed here.':'No surveyed entrance or current status.')+'</p>'+
+    '<button class="mineAction" data-sh="taimyr/map/'+k+'">Compare the printed positions ↗</button>'
+  }
   const t=all.get(k)
   const note=t.group==='Report'?'Selected deposit. Extraction and present status are unverified.':
    t.group==='MRDS'?'A historic site record can be a mineral occurrence without extraction.':
@@ -58,7 +70,7 @@ const discLayer=(()=>{
   return '<h3>'+esc(t.name)+'</h3><p>'+esc(k+' · '+t.series+' · '+t.commod)+'</p><p>'+esc(note)+'</p>'+
    '<button class="mineAction" data-sh="disc/sites/'+k+'">See source and later IDs ↗</button>'
  }
- return {add,all,get:k=>all.get(k),tests,passes,card,words,countries,countryLink,count,mapped:k=>all.has(k)&&!all.get(k).hold}
+ return {add,all,get:k=>all.get(k)||n6.get(k),tests,passes,card,words,countries,countryLink,count,mapped:k=>n6.has(k)||all.has(k)&&!all.get(k).hold}
 })()
 
 function discView(focus,{go,repo,pick}){
@@ -69,7 +81,7 @@ function discView(focus,{go,repo,pick}){
  const src=(key,n,label)=>link(d.sources.find(t=>t.source===key).url+(n?'#page='+n:''),label)
  const p=s=>'<p>'+s+'</p>',head=s=>'<h4>'+esc(s)+'</h4>',warn=s=>'<p class="irWarn">'+esc(s)+'</p>'
  const grid=a=>'<table style="width:100%;table-layout:fixed;overflow-wrap:anywhere"><tbody>'+a.map(([k,v])=>'<tr><th scope="row">'+esc(k)+'</th><td>'+esc(String(v==null||v===''?'—':v))+'</td></tr>').join('')+'</tbody></table>'
- const svg=(title,h,a)=>'<svg role="img" aria-label="'+esc(title)+'" viewBox="0 0 320 '+h+'" style="display:block;width:100%;border-radius:10px;background:#071a26;fill:#d0ddeb;font:11px system-ui">'+a+'</svg>'
+ const svg=(title,h,a)=>'<svg role="img" aria-label="'+esc(title)+'" viewBox="0 0 320 '+h+'" style="display:block;width:100%;height:auto;max-width:420px;margin:12px auto;stroke:none;stroke-width:1;border-radius:10px;background:#071a26;fill:#d0ddeb;font:11px system-ui">'+a+'</svg>'
  const txt=(x,y,s)=>'<text x="'+x+'" y="'+y+'">'+esc(String(s))+'</text>'
  const dot=(x,y,r,c)=>'<circle cx="'+x+'" cy="'+y+'" r="'+r+'" fill="'+c+'"/>'
  const site=k=>jump('sites/'+k,k+' · '+(L.get(k).name||'Unnamed'))
@@ -151,6 +163,10 @@ function discView(focus,{go,repo,pick}){
     near.slice(0,5).map(entry).join('')+(near.length>5?'<details><summary>Show '+(near.length-5)+' more positions</summary>'+near.slice(5).map(entry).join('')+'</details>':'')+
     p(file('near','All candidates')+' · '+file('unmatched','122 IDs checked'))
   }
+  if(typeof taimyrData!=='undefined'){
+   if(taimyrData.editions.some(r=>r.key===key))html+=p(go('taimyr/history/'+key,'Compare Norilsk evidence'))
+   if(key==='DU-131-20')html+=p(go('taimyr/extracts/SL3','Sukhoi Log · inspect four quartz extracts'))
+  }
   const c=cases.find(v=>v.ids.includes(key))
   if(c)html+=p(jump('cases/'+c.key,c.name))
   return html+p(file(which,'Source rows')+' · '+file('screen','Position checks')+(t.hold.includes('Existing hold')?' · '+file('links','Prior review'):'')+' · '+jump('countries/'+(t.code||'other'),'Country gaps'))
@@ -163,6 +179,7 @@ function discView(focus,{go,repo,pick}){
    grid([['Producer labels',t.historical],['Later listed as plant',t.plant],['No exact MAS ID later',t.missing]])+
    p('Across both disc tables, including held records')+grid([['No ID match',t.unmatched],['Multiple later records',t.multiple]])+
    p('Inventory and reference counts overlap. Zero means this series contributes no records under that filter.')+
+   (t.code==='RU'?p('<a href="#norilsk">Norilsk · ten additional symbols ↗</a>')+p(go('taimyr/groups/P2','Sukhoi Log · fluid populations')):'')+
    p(jump('sites/'+t.key,'Browse records')+' · '+file('countries','Country audit'))
  }
  function pasto(t){
@@ -196,7 +213,7 @@ function discView(focus,{go,repo,pick}){
  if(!Object.hasOwn(tabs,tab))return
  const [title,rows,label,fn,first]=tabs[tab]
  const main='<section id="discPanel" style="overflow-wrap:anywhere"><h3>Mineral records through time</h3><nav>'+Object.entries(tabs).map(([k,[l]])=>jump(k,l,k===tab)).join(' ')+'</nav>'+
-  p('<a href="#disc">24,759 historical map references ↗</a> · 3,290 held. Archive entries can overlap or include prospects.')
+  p(go('taimyr/map/N6-9','Norilsk I and II · compare the map symbols'))+p('<a href="#disc">24,759 historical map references ↗</a> · 3,290 held. Archive entries can overlap or include prospects.')
  const footer=p(link(repo+'Disc.md','Methods & limits')+' · '+file('sources','Sources')+' · '+file('pages','Page checks'))+'</section>'
  const permalink=k=>p('<a href="#registers/disc/'+tab+'/'+esc(k)+'">Link to this reading</a>')
  if(tab==='sites'){
