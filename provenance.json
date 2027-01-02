@@ -21,8 +21,8 @@
       "sha256": "064d02266b6d415606a26413c9c63806dceca4b79ad9ea2d1c361a75c60b116b"
     }
   ],
-  "offline_sha256": "f63d762c5134af9dbe64c3efc00ffaffc0519e92ce0138cb36cbef1dc7a9ca2d",
-  "offline_bytes": 162367255,
+  "offline_sha256": "06428d37ac3741a7f9d301058a99d0c95ed19b90dbc9029fe4cea1f6349e1d64",
+  "offline_bytes": 164265316,
   "download_page_sha256": "396389c02dc07b18a1de6232b6c280a5c07967e08f8ad6e7930ff0dfee1da726",
   "mine_encoding": "point-columns-1",
   "logical_mines_sha256": "caa01050c0ede97a72c31530a4b69d3790c08b82e28f5339f228b2a1403272c2",
@@ -2071,7 +2071,7 @@
       "staged": 245
     }
   },
-  "archive_sha256": "e624b7789bbbf6bf2595f227e4b47773e5476c79690d88b5be36cad2b27fa5a5",
+  "archive_sha256": "bbef50d2711a14b0068e2c09999c26f59986cb1555a5148380f67c4ec2bb30d6",
   "payload_sha256": {
     "mines.gz": "962a3e8a743e5655e3a67a5b73174e5d7133d4466b438b1e0724d1df0ada3e47",
     "network.gz": "39c6d88ba6fa856bc14112267292638eba2f4384bb1fc505f109eb8d593ce804",
@@ -2566,5 +2566,31 @@
     "Vugg-Cove-sources.csv": "a5d382a4200f2f2286273dcdbb776bab71c759b3b6499803dba72acdc8555ea5",
     "Vugg-Cove-trials.csv": "0ebd1670a2d51604247f745553093b4a2b2bb5a39752f10a5d1725dde5132e47",
     "Vugg-Cove.json": "971b1c0064444931f68dc1173ad61634790c7c3d0bfe8350377b9d9681ff80fc"
+  },
+  "shift_audits": {
+    "Vugg-Shift-area.csv": "2dde27c50d55e15ce9971a810dadf0216cbdf3daae232319c59f443d0018a6e0",
+    "Vugg-Shift-barun.csv": "f05abfb0adf79fe8af4b333d30e60270b061937d4086ac947575eb37f593558e",
+    "Vugg-Shift-changes.csv": "b46633356ac8ca8ca56b59676ef8088927be7061f3b804cf6106474101b177b0",
+    "Vugg-Shift-collars.csv": "ecae1ead816865072b8edd9cf9db6a20344d3bc0840ad1f6a04292a54205c193",
+    "Vugg-Shift-controls.csv": "0c641a6325350164fa8400b2f35bd75c16ca6231e52cab5e03aff7d512b010e9",
+    "Vugg-Shift-countries.csv": "1fd1ebe27f508821987404f224b27efc4e51514eec8e9e9d42b8c00532f4312b",
+    "Vugg-Shift-drills.csv": "ca2275bfa2812d2c1a88e16a0a544431a14d7601109f2240e6965811c32e81f1",
+    "Vugg-Shift-entries.csv": "bb582d3d6542bfa492b1744a508fc3a3ebd1cc16a118dfc1a7e5bae0da2495b6",
+    "Vugg-Shift-fluids.csv": "e73e236fd9ec6d85dac196b36e6c8cf7c34889b18598882e0a7c3f4f881aa431",
+    "Vugg-Shift-index.csv": "eab1bc9953213e106f654a9010553e7d25184b2264a4cd788959e6e45bb2c7be",
+    "Vugg-Shift-isotopes.csv": "2bcacb69341aff27b4db5397544e253b146999d841c6b59bda272872f5d0a007",
+    "Vugg-Shift-land.csv": "7e44ad43ebd0b1a935b44ec60f30e4c595140f5bd1608ee116d487269ac2b5f4",
+    "Vugg-Shift-near.csv": "d3e0cf1881e5099402d8e5ae81bcac5652ccdbb27e2829b0e50f27441117c349",
+    "Vugg-Shift-oxygen.csv": "4a92b835b43cbae9dd0b860691458bcbbc8f543c26603e51cb811e96d320ea1d",
+    "Vugg-Shift-pages.csv": "5f62322394d67ce35b942838402b01e0b6097b6a50362c549ffec7b8004fb678",
+    "Vugg-Shift-pairs.csv": "86d314806c2e6d97171510fddf17eae0ed42cc82d1fc03d7766056c6014e083d",
+    "Vugg-Shift-raman.csv": "8b8292df44d0cc725732b676a398cbf231660088da880a22714025220533ff63",
+    "Vugg-Shift-references.csv": "f928c668633cd25a0296ed9be06084aadfddbcc0b610bb6fea5f6260da396449",
+    "Vugg-Shift-rights.csv": "feb1e25cedaa7a8c054b5c58b4c9b4aed314fda091050e3f3ca172cc2327ebbc",
+    "Vugg-Shift-sayan.csv": "de3ba54811613c34a45874476b62b4ecb549d5d03ed52481b97d505d8039f227",
+    "Vugg-Shift-sources.csv": "af836c2934376d9fac9ea32c38dffe850d31575b67ddb9c2faa4a6d5eb528546",
+    "Vugg-Shift-stages.csv": "ad6c72f799e56753696a89fdfc61a35f7008b32f04b2b0622043d592582f255f",
+    "Vugg-Shift-vertices.csv": "53cb37e7a32c02a8a916ba757be615e01070878722b8dce50cecef1701fbcbd6",
+    "Vugg-Shift.json": "df2eb29b7d1adddef7e8846fad2656472b2de2effbbdbfaabfca1425f0fad0a1"
   }
 }

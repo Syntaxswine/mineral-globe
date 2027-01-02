@@ -34,14 +34,15 @@ const nileLayer=(()=>{
   const zw=typeof kweData!=='undefined'?kweData.gold:[]
   const nearCore=new Set(zw.length?kweData.near.filter(r=>r.kind==='Baseline').map(r=>r.gold):[])
   const sa=typeof shieldData!=='undefined'?shieldData.mods:[]
+  const facilities=typeof shiftData!=='undefined'?shiftLayer.prepare().index:[]
   const {quarries=[],dates=[]}=typeof coveData!=='undefined'?coveData:{}
-  for(const list of [d.names,d.marks,d.stations,zw,sa,quarries,dates])for(const t of list){
+  for(const list of [d.names,d.marks,d.stations,zw,sa,quarries,dates,facilities])for(const t of list){
    if(!t.site)continue
    if(list===zw)t.unmatched=!nearCore.has(t.key)
    if(list===sa){t.commodity=t.field||t.subject;t.description=[t.mods,t.alias,t.status].join(' ')}
    if(list===dates)t.description='Los Pelambres '+t.unit
    if(list===quarries)t.description='King Edward Cove '+t.terrain
-   const type=list===quarries?'Prior extraction':list===dates?'Dated sample':list===sa?t.status||'Mineral inventory':list===zw?'Historical gold record':d.type.get(t.feature)|| (t.code==='UG'?'Occurrence symbol':'Rock station')
+   const type=list===facilities?t.latest.kind:list===quarries?'Prior extraction':list===dates?'Dated sample':list===sa?t.status||'Mineral inventory':list===zw?'Historical gold record':d.type.get(t.feature)|| (t.code==='UG'?'Occurrence symbol':'Rock station')
    const name=d.areasByCode.get(t.code).name
    t.words=[t.site,t.name,t.ascii,t.commodity,t.description,name,t.feature,type].join(' ')
    visible.push(t);dest.set(t.site,t)
@@ -50,6 +51,7 @@ const nileLayer=(()=>{
  }
  function passes(t,v){
   if(!t?.site?.startsWith('NIL-'))return false
+  if(t.site.startsWith('NIL-ICMM'))return shiftLayer.passes(t,v)
   if(t.site.startsWith('NIL-Q'))return v==='dNIgs'
   if(/^NIL-(Zr|Mo)/.test(t.site))return v==='dNIage'
   if(tab(t)==='mods')return v==='dNIsa'||v==='dNIwork'&&['Mine','Quarry','Abandoned quarry'].includes(t.status)
@@ -63,6 +65,7 @@ const nileLayer=(()=>{
   return [['','All areas'],...nileData.countries.filter(t=>set.has(t.key)).map(t=>['@'+t.key,t.name])]
  }
  function card(t){
+  if(t.site.startsWith('NIL-ICMM'))return shiftLayer.card(t)
   const d=prepare()
   return '<h3>'+esc(t.name)+'</h3><p>'+esc(d.areasByCode.get(t.code).name+' · '+t.key)+'</p>'+
    '<p>'+esc(t.feature?'GeoNames · '+d.type.get(t.feature)+' · '+(t.commodity||'Commodity unspecified')+'. Activity and identity unverified.':
@@ -129,6 +132,7 @@ function nileView(focus,{go,pick,repo}){
    (r.length?bars([['Mapped in this layer',t.mapped,t.hits,teal],['No core point within 1 km',t.outside,t.mapped,gold],['Commodity in code',t.commodity,t.mapped,teal]].filter(v=>+v[2])):warn('No matching mining feature codes here. Workings may still exist.'))+
    grid([['Names checked',a.rows],['Quarries shown',t.quarries],['Held',t.held],['Previously reviewed',t.legacy],['Core rows',t.existing],['Unplaced core IDs',t.unplaced]])+
    p('Ten feature codes checked. Held rows include earlier reviews and area labels. Layers can overlap. A missing commodity stays unknown.')+
+   (sx?sx.coverage(t.key):'')+
    (cv?cv.coverage(t.key):'')+
    (sh?sh.coverage(t.key):'')+
    (t.key==='ZW'&&zw?zw.coverage():'')+
@@ -250,8 +254,10 @@ function nileView(focus,{go,pick,repo}){
  }
  const zw=typeof kweData!=='undefined'?kwekweView(kweData,{anchor,go,p,h,grid,warn,svg,txt,line,teal,gold,to,nav,bars,repo}):null
  const sh=typeof shieldData!=='undefined'?shieldView(shieldData,{anchor,go,p,h,grid,warn,svg,txt,line,teal,gold,to,nav,repo}):null
+ const sx=typeof shiftData!=='undefined'?shiftView({anchor,p,h,grid,warn,svg,txt,line,teal,gold,to,nav,bars,repo}):null
  const cv=typeof coveData!=='undefined'?coveView(coveData,{anchor,go,p,h,grid,warn,svg,txt,line,teal,gold,to,nav,repo}):null
  const tabs={
+  ...sx?.tabs,
   ...cv?.tabs,
   ...sh?.tabs,
   ...zw?.tabs,
@@ -270,13 +276,13 @@ function nileView(focus,{go,pick,repo}){
  }
  const [tab='countries',id]=focus?focus.split('/'):[]
  const [heading,sourceList,name,render,first]=tabs[tab]||tabs.countries
- const scoped=tab==='names'&&/^[A-Z]{2}$/.test(id)
+ const scoped=['names','facilities'].includes(tab)&&/^[A-Z]{2}$/.test(id)
  const list=scoped?sourceList.filter(r=>r.code===id):sourceList
  $('shBook').innerHTML='<style>#niPanel{overflow-wrap:anywhere}#niPanel nav{display:flex;gap:7px;flex-wrap:wrap;margin:12px 0}#niPanel .inlineButton{max-width:100%;height:auto;white-space:normal;text-align:left}#niPanel :is(select,input){width:100%;max-width:100%;padding:8px;box-sizing:border-box}#niPanel table{table-layout:fixed;width:100%;min-width:0}#niPanel :is(th,td){white-space:normal;overflow-wrap:anywhere}#niPanel th{width:39%}#niPanel svg a{cursor:pointer}#niPanel svg a:hover text,#niPanel svg a:focus text{fill:white;text-decoration:underline}#niPanel svg{display:block;width:100%;height:auto;max-width:460px;background:#081b2b;border-radius:9px;font:12px system-ui;stroke:none}</style>'+
   '<section id="niPanel"><h3>Mine names & field evidence</h3><nav>'+Object.entries(tabs).map(([k,[title]])=>jump(k,title,k===tab)).join('')+'</nav>'+
-  (scoped?p(esc(d.areasByCode.get(id).name)+' · '+to('names','N231089','Clear country filter')):'')+'<label>Find in '+heading+'<input type="search" id="niFind" placeholder="ID, place, material or sample"></label>'+
+  (scoped?p(esc(d.areasByCode.get(id).name)+' · '+to(tab,first,'Clear country filter')):'')+'<label>Find in '+heading+'<input type="search" id="niFind" placeholder="ID, place, material or sample"></label>'+
   '<div id="niChoose"></div><nav style="justify-content:space-between"><button class="inlineButton" id="niPrev">← Previous</button><button class="inlineButton" id="niNext">Next →</button></nav><div id="niRead"></div>'+
-  (cv&&cv.tabs[tab]?cv.sources():sh&&sh.tabs[tab]?sh.sources():zw&&zw.tabs[tab]?zw.sources():p(link(repo+'Nile.md','Methods and limits')+' · '+file('sources','Source files')+' · '+file('pages','Page hashes')))+'</section>'
+  (sx&&sx.tabs[tab]?sx.sources():cv&&cv.tabs[tab]?cv.sources():sh&&sh.tabs[tab]?sh.sources():zw&&zw.tabs[tab]?zw.sources():p(link(repo+'Nile.md','Methods and limits')+' · '+file('sources','Source files')+' · '+file('pages','Page hashes')))+'</section>'
  let filtered=list
  function draw(i){
   const t=filtered[i],prev=$('niPrev'),next=$('niNext')
@@ -291,7 +297,7 @@ function nileView(focus,{go,pick,repo}){
  }
  $('niFind').oninput=e=>{
   const q=e.target.value.trim().toLowerCase()
-  filtered=list.filter(t=>[name(t),t.feature?d.areasByCode.get(t.code).name:'',...Object.entries(t).filter(([k])=>!['outline','shape','printed','shape_sha256','profile_links','utm'].includes(k)).map(([,v])=>v)].join(' ').toLowerCase().includes(q))
+  filtered=list.filter(t=>t.history?[t.key,t.search,t.hold,t.description].join(' ').toLowerCase().includes(q):[name(t),t.feature?d.areasByCode.get(t.code).name:'',...Object.entries(t).filter(([k])=>!['outline','shape','printed','shape_sha256','profile_links','utm'].includes(k)).map(([,v])=>v)].join(' ').toLowerCase().includes(q))
   draw(0)
  }
  draw(Math.max(0,list.findIndex(t=>t.key===(id||first))))

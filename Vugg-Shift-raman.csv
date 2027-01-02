@@ -1,0 +1,5 @@
+key,panel,sample,kind,phase,labels,cm_inverse
+RA,A,DBS039,L-V,Vapour,H2O,3400
+RB,B,DBS033,L-V,Liquid,H2O,3400
+RC,C,DBS066,CO2-H2O,Carbonic,"H2O, CO2","3400, 1386, 1282"
+RD,D,DBS039,LCO2,Carbonic,CO2,"1386, 1282"

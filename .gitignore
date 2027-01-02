@@ -1127,6 +1127,11 @@ __pycache__/
 !/Vugg-Nile.md
 !/Vugg-Kwekwe*.csv
 !/Vugg-Kwekwe.md
+!/Vugg-Shift-*.csv
+!/Vugg-Shift.md
+!/Vugg-Shift.json
+!/source/occurrences/shift.py
+!/source/occurrences/shift.js
 !/Vugg-Cove-*.csv
 !/Vugg-Cove.md
 !/Vugg-Cove.json

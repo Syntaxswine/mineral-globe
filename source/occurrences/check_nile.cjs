@@ -1,21 +1,21 @@
 // node check_nile.cjs [--browser [URL]]
 const assert=require('node:assert/strict'),fs=require('node:fs'),vm=require('node:vm')
 const load=k=>JSON.parse(fs.readFileSync('../../Vugg-'+k+'.json'))
-const d=load('Nile'),z=load('Kwekwe'),s=load('Shield'),c=load('Cove'),nodes={},$=k=>nodes[k]??={}
-const {D,view,L}=vm.runInNewContext(['nile','kwekwe','shield','cove','qadisha','ish','aynak','tagu','mekong','ranong','disc'].map(s=>fs.readFileSync(s+'.js','utf8')).join('\n')+
- '\n;({L:nileLayer,D:discLayer,view:nileView})',{nileData:d,kweData:z,shieldData:s,coveData:c,qadishaData:load("Qadisha"),ishData:load("Ish"),xyz:p=>[p[0],p[1],1],aynakData:load('Aynak'),taguData:load('Tagu'),mekongData:load('Mekong'),ranongData:load('Ranong'),discData:load('Disc'),$,esc:String,link:(u,l)=>l+' '+u})
+const d=load('Nile'),z=load('Kwekwe'),s=load('Shield'),c=load('Cove'),x=load('Shift'),nodes={},$=k=>nodes[k]??={}
+const {D,view,L}=vm.runInNewContext(['nile','kwekwe','shield','cove','shift','qadisha','ish','aynak','tagu','mekong','ranong','disc'].map(s=>fs.readFileSync(s+'.js','utf8')).join('\n')+
+ '\n;({L:nileLayer,D:discLayer,view:nileView})',{nileData:d,kweData:z,shieldData:s,coveData:c,shiftData:x,qadishaData:load("Qadisha"),ishData:load("Ish"),xyz:p=>[p[0],p[1],1],aynakData:load('Aynak'),taguData:load('Tagu'),mekongData:load('Mekong'),ranongData:load('Ranong'),discData:load('Disc'),$,esc:String,link:(u,l)=>l+' '+u})
 const rows=[]
 D.add(rows)
 assert.equal(new Set(rows.map(r=>r[7])).size,rows.length)
 
-for(const [k,n]of Object.entries({'':24759,dISmap:96,dLBzone:58,dLBcave:1,dNIall:48998,dNIoutside:16674,dNIq:1669,dNIab:1269,dNIore:878,dNIu:440,dNIw:19,dNIk:56,dNIz:647,dNInew:566,dNIsa:1946,dNIwork:9,dNIgs:2,dNIage:22})){
+for(const [k,n]of Object.entries({'':24759,dISmap:96,dLBzone:58,dLBcave:1,dNIall:48998,dNIoutside:16674,dNIq:1669,dNIab:1269,dNIore:878,dNIu:440,dNIw:19,dNIk:56,dNIz:647,dNInew:566,dNIsa:1946,dNIwork:9,dNIgs:2,dNIage:22,dNIic:7200,dNIpit:6703,dNIplant:497,dNImove:437,dNIaway:1273,dNIplus:576})){
  assert.equal(rows.filter(r=>D.passes(r[7],k)).length,n,k)
  if(k.startsWith('dNI')){
   const visible=new Set(rows.filter(r=>D.passes(r[7],k)).map(r=>'@'+D.get(r[7]).code))
   assert.deepEqual(L.countries(k).slice(1).map(v=>v[0]).sort().join(),[...visible].sort().join())
  }
 }
-const all=[...d.names,...d.marks,...d.stations,...z.gold,...s.mods,...c.quarries,...c.dates]
+const all=[...d.names,...d.marks,...d.stations,...z.gold,...s.mods,...c.quarries,...c.dates,...x.index]
 for(const t of all){
  if(!t.site){assert(!D.mapped('NIL-'+t.key));continue}
  assert.match(D.card(t.site),/nile\//)
@@ -35,14 +35,14 @@ const route=new RegExp('^#mine'+fs.readFileSync('mines.js','utf8').split('const 
 for(const t of all)if(t.site)assert(route.test('#mine/'+t.site),t.site)
 for(const t of c.links)assert.equal(route.exec('#mine/'+t.key)?.[1],t.key)
 for(const bad of ['','../LAC-481','LAC-481?x','LAC-481/','EUR 5','A'.repeat(49)])assert(!route.test('#mine/'+bad),bad)
-const lists={...c,...s,...d,pelambres:c.links.map((t,i)=>({...t,key:'C'+(i+1)})),bulk:s.bulk.filter(v=>v.gas==='H2O'),district:z.mines,reefs:z.events,gold:z.gold,gas:z.fluids,assays:z.assays}
-for(const k of ['quarries','photos','pelambres','dates','fia','living','archive','mods','missing','rights','thermal','bulk','peaks','events','district','reefs','gold','gas','assays','countries','places','samples','fluids','marks','areas','stations','summary','growth','historic','groups','names']){
+const lists={barun:x.barun,facilities:x.index,held:x.index.filter(t=>t.hold),bearings:[{key:'All'}],isotope:x.isotopes,duo:x.fluids,collars:x.drills,...c,...s,...d,pelambres:c.links.map((t,i)=>({...t,key:'C'+(i+1)})),bulk:s.bulk.filter(v=>v.gas==='H2O'),district:z.mines,reefs:z.events,gold:z.gold,gas:z.fluids,assays:z.assays}
+for(const k of ['barun','held','bearings','isotope','duo','collars','quarries','photos','pelambres','dates','fia','living','archive','mods','missing','rights','thermal','bulk','peaks','events','district','reefs','gold','gas','assays','countries','places','samples','fluids','marks','areas','stations','summary','growth','historic','groups','names']){
  const list=k==='names'?d.names.filter((t,i)=>i%307===0||t.hold||['SA','TW','ZW'].includes(t.code)):lists[k]
  for(const t of list){
   const body=path(k+'/'+t.key)
   count++
   for(const [,tab,id]of body.matchAll(/nile\/([a-z]+)\/([A-Za-z0-9_-]+)/g)){
-   if(tab==='names'&&id.length===2)assert(d.areasByCode.has(id))
+   if(['facilities','names'].includes(tab)&&id.length===2)assert(d.areasByCode.has(id))
    else if(tab==='names')assert(d.index.has(id))
    else assert(lists[tab].some(v=>v.key===id),tab+'/'+id)
   }
@@ -62,8 +62,8 @@ assert.match(path('summary/Ca'),/29 quantified/)
 assert.match(path('groups/V3C3'),/IMb22IC006.*IMa22IC006.*disagree/)
 assert.match(path('growth/P4'),/cuts the porphyroblasts/)
 assert.match(path('historic/W1a'),/only Nyakabingo/)
-assert.equal(all.filter(t=>t.site).length,52111)
-assert.equal(all.filter(t=>!t.site).length,308)
+assert.equal(all.filter(t=>t.site).length,59311)
+assert.equal(all.filter(t=>!t.site).length,2243)
 assert.match(path('countries/ZW'),/462.*205.*317 visited/)
 assert.match(path('names/N882797'),/Z367.*0.37 m/)
 assert.match(path('gold/Z547'),/Off map.*MZ/)
@@ -102,6 +102,24 @@ assert.equal(s.thermal.reduce((a,b)=>a+Number(b.th_n),0),706)
 assert.equal(s.thermal.reduce((a,b)=>a+Number(b.salt_n),0),672)
 assert.equal(s.bulk.filter(v=>v.mol_pct).length,24)
 assert.equal(s.bulk.filter(v=>v.mode==='Detected only').length,3)
+assert.match(path('barun/B4'),/adit 6.*adit 8.*400 µm.*200 ± 25.*15 observations/)
+assert.match(path('facilities/ICMM13353'),/Barun and Zun/)
+assert.equal(x.index.length,9135)
+assert.equal(x.entries.length,22882)
+for(const t of x.index){
+ for(const r of t.history)assert(r.key===r.land.key&&r.edition===r.land.edition)
+ assert.equal(!!t.site,!!t.latest&&!t.hold)
+}
+assert.equal(x.index.filter(t=>t.shift?.direction).length,391)
+assert.equal(x.index.filter(t=>t.shift?.direction&&t.shift.ten_m==='1').length,386)
+assert.match(path('facilities/ICMM05062'),/Off map.*10,700.*MV-24808.*TW-7296/)
+assert.match(path('facilities/ICMM06893'),/9.5 m.*13.83.*32.11.*TW-40659/)
+assert.match(path('facilities/ICMM07721'),/Absent from.*minus sign/)
+assert.match(path('facilities/ICMM01369'),/also appears in September/)
+assert.match(path('countries/VA'),/Clay workings.*No point/)
+assert.match(path('collars/EKAV-15-029'),/4886924.*285790.*60°/)
+assert.match(path('duo/D5'),/35-39.*Rare daughter/)
+assert.match(path('isotope/DBS039'),/− 2.71.*1386, 1282/)
 assert.match(path('countries/GS'),/King Edward Cove.*Prince Olav/)
 assert.match(path('quarries/Q1'),/Natural Earth misses.*938.*2703.*3,500/)
 assert.match(path('quarries/Q2'),/Excluded.*Backup.*bedrock/)
@@ -122,7 +140,7 @@ assert.match(path('archive/H4'),/JGM-A-1.*151 illustrations.*HJ-27/)
 for(const t of c.dates)assert(D.mapped('NIL-'+t.anchor))
 assert.equal(c.trials.reduce((a,b)=>a+Number(b.pits),0),16)
 assert.equal(c.coast.filter(t=>t.file==='bas.zip'&&t.inside==='0').length,1)
-console.log('All 52,111 mapped cards and routes, 308 non-map rows and '+count+' register views checked')
+console.log('All 59,311 mapped cards and routes, 2,243 non-map rows and '+count+' register views checked')
 if(process.argv[2]==='--browser'){
  const {chromium}=require('playwright'),{pathToFileURL}=require('url')
  ;(async()=>{
@@ -149,6 +167,17 @@ if(process.argv[2]==='--browser'){
    await q('niRead').getByText('Zonkosi',{exact:true}).first().waitFor()
    await fit('scoped')
    await open('countries/SA');await read(/1,812/);await fit('Saudi')
+   await open('countries/CA')
+   await q('niRead').locator('a[href="#registers/nile/facilities/CA"]').click()
+   await q('niChoose').getByText(/169/).first().waitFor()
+   await q('niFind').fill('ICMM05062');await read(/10,700/);await fit('Canada')
+   await go('barun');await read(/adit 6/);await fit('Barun')
+   await go('bearings');await read(/391 of 448/);await fit('Compass');await snap('compass')
+   await go('collars');await read(/columns appear reversed/);await fit('Collars');await snap('collars')
+   await go('duo');await read(/About 555/);await fit('Duobaoshan');await snap('duo')
+   await q('niRead').locator('svg a[aria-label="D5"]').click()
+   await page.waitForFunction(()=>document.querySelector('#niPick')?.value==='D5')
+   await read(/35-39/);await go('isotope');await fit('Isotopes');await read(/MAT-253/)
    await open('countries/GS');await read(/Prince Olav/)
    await go('quarries');await read(/Natural Earth misses/);await fit('Cove');await snap('cove')
    await q('niRead').locator('svg a[aria-label="Q2"]').click()
@@ -224,6 +253,12 @@ if(process.argv[2]==='--browser'){
     ['ugwolfram',19,'NIL-U098','marks/U098',/Wolfram/],
     ['zimgold',647,'NIL-Z393','gold/Z393',/123,931/],
     ['zimgaps',566,'NIL-Z401','gold/Z401',/Gold/],
+    ['icall',7200,'NIL-ICMM06893','facilities/ICMM06893',/neighbouring project/],
+    ['icplants',497,'NIL-ICMM08908','facilities/ICMM08908',/Oman/],
+    ['icoutside',1273,'NIL-ICMM05647','facilities/ICMM05647',/Uchali/],
+    ['icmoves',437,'NIL-ICMM06893','facilities/ICMM06893',/32.11/],
+    ['icadded',576,'NIL-ICMM01369','facilities/ICMM01369',/Radomiro/],
+    ['icmines',6703,'NIL-ICMM06188','facilities/ICMM06188',/Fiji/],
     ['covequarries',2,'NIL-Q1','quarries/Q1',/Natural Earth misses/],
     ['pelambrestime',22,'NIL-Mo8','dates/Mo8',/north wall/],
     ['saudimods',1946,'NIL-M59-21','mods/M59-21',/532.70 m/],

@@ -1,5 +1,11 @@
 # Vugg mineral and fluid evidence
 
+## Global industrial facilities · edition history
+
+[When a mine listing moves](Vugg-Shift.md) compares 22,882 public ICMM rows across three editions, covering 9,135 identifiers. Only November 2026 positions are eligible for the [new layer](https://syntaxswine.github.io/mineral-globe/#icall). It maps 7,200 references and holds 70. The [country screen](Vugg-Shift-countries.csv) counts 1,273 mapped mine listings farther than 1 km from all core primary positions. Changes to names, commodities, confidence and coordinates are catalogue events. Counts can overlap other layers and the 781,907 core records remain unchanged.
+
+[East Kemptville](https://syntaxswine.github.io/mineral-globe/#registers/nile/collars/EKAV-15-016) compares drill collars and mining land with all three listings. [Duobaoshan–Tongshan](https://syntaxswine.github.io/mineral-globe/#registers/nile/duo/D1) separates mineral sequence, aggregate salinity and measured or inferred isotope values. [Barun-Kholba](https://syntaxswine.github.io/mineral-globe/#registers/nile/barun/B1) distinguishes two adit settings from the nearby Zun-Kholba fluid series. No recipes have been changed.
+
 ## King Edward Cove and Los Pelambres
 
 [Survey locations, samples and fluid evidence](Vugg-Cove.md) distinguishes two prior extraction areas in South Georgia from six other investigation areas. The separate Chilean study compares five catalogue positions and retains the 35.90 km disagreement. It maps 22 dated sample positions for 26 age determinations. Eight local vein relationships and eight fluid assemblages are indexed separately. No individual fluid population has been assigned an age from those samples. No recipe changes follow.

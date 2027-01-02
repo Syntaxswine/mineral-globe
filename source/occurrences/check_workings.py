@@ -119,6 +119,8 @@ def verify_public(original=False):
     vohy.verify(data,rows,manifest,original)
     import nile
     nile.verify(data,rows,manifest,original)
+    import shift
+    shift.verify(data,rows,manifest,original)
     import cove
     cove.verify(data,rows,manifest,original)
     import shield
