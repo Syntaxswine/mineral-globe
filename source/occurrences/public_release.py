@@ -206,6 +206,7 @@ manifest=dict(**json.loads((out/'parts.json').read_bytes()),mine_encoding=mine_c
     suyoc_audits={f.name:sha(f)for f in sorted(Path('../..').glob('Vugg-Suyoc*'))if f.suffix in ('.json','.csv')},
     jilau_audits={f.name:sha(f)for f in sorted(Path('../..').glob('Vugg-Jilau*'))if f.suffix in ('.json','.csv')},
     lampang_audits={f.name:sha(f)for f in sorted(Path('../..').glob('Vugg-Lampang*'))if f.suffix in ('.json','.csv')},
+    aynak_audits={f.name:sha(f)for f in sorted(Path('../..').glob('Vugg-Aynak*'))if f.suffix in ('.json','.csv')},
     tagu_audits={f.name:sha(f)for f in sorted(Path('../..').glob('Vugg-Tagu*'))if f.suffix in ('.json','.csv')},
     mekong_audits={f.name:sha(f)for f in sorted(Path('../..').glob('Vugg-Mekong*'))if f.suffix in ('.json','.csv')},
     ranong_audits={f.name:sha(f)for f in sorted(Path('../..').glob('Vugg-Ranong*'))if f.suffix in ('.json','.csv')},

@@ -21,8 +21,8 @@
       "sha256": "064d02266b6d415606a26413c9c63806dceca4b79ad9ea2d1c361a75c60b116b"
     }
   ],
-  "offline_sha256": "241a03153fa520c5a628e1f615b03da526df08a4a8262186d942369829301286",
-  "offline_bytes": 158148992,
+  "offline_sha256": "d1cc4618f4c2daf2829fd40060ab26017da816a896e7bfc3c9bf5897d43e74bb",
+  "offline_bytes": 158314637,
   "download_page_sha256": "396389c02dc07b18a1de6232b6c280a5c07967e08f8ad6e7930ff0dfee1da726",
   "mine_encoding": "point-columns-1",
   "logical_mines_sha256": "caa01050c0ede97a72c31530a4b69d3790c08b82e28f5339f228b2a1403272c2",
@@ -2071,7 +2071,7 @@
       "staged": 245
     }
   },
-  "archive_sha256": "b0ef08f8e65f3d46a10b6a80bb440a5c3a9677975cc46f4ff2408a32994f56bf",
+  "archive_sha256": "5031f08892d999aa3df17c02e033897cab6b0ca5839b1a465e89598bd11221cd",
   "payload_sha256": {
     "mines.gz": "962a3e8a743e5655e3a67a5b73174e5d7133d4466b438b1e0724d1df0ada3e47",
     "network.gz": "39c6d88ba6fa856bc14112267292638eba2f4384bb1fc505f109eb8d593ce804",
@@ -2367,5 +2367,20 @@
     "Vugg-Tagu-sources.csv": "33810a5b9e4cbb7c19b2b6080d819f3ca3ba47186bb9962fbb9441467cfcc574",
     "Vugg-Tagu-vertices.csv": "89eb40556d34483086b1fab56bdb2fb79cf8337c5b9e5af2aa2ac64ffae1c1dd",
     "Vugg-Tagu.json": "2d6a4dad0f8ee62d7fd6a6f36dc5f26945aa75a5e5e93d465b8af1ac7610adb5"
+  },
+  "aynak_audits": {
+    "Vugg-Aynak-assays.csv": "07c49d5c8f07390470a7af1253e57ff8f893c6016d4cc228fd22a7786420e6cb",
+    "Vugg-Aynak-bounds.csv": "decbc0a3744400846cf23175ed9296e524776305200eaf9c659813f4df5de1e2",
+    "Vugg-Aynak-cores.csv": "058ee8f1c78211df46e3a3fc3bdb14740ead3f65d50f8fc16cdebb982b10b44d",
+    "Vugg-Aynak-districts.csv": "36352967021fe7960c19e80e8ccd7d7da8deae7ff71475e34e27c7f29b549508",
+    "Vugg-Aynak-facilities.csv": "e34d545a83ff768cf628e9ff594e1807cf8e81112f85777cf06b9e6d3d37c0e8",
+    "Vugg-Aynak-fluids.csv": "32b1d64cbd32c347c118e7ece8d0d4ab099c8a36e020fbb059a064a8fb280d4b",
+    "Vugg-Aynak-growth.csv": "36ab93b3047ddb4db484df2bbf5011fc7755c45b4b1ba173cdd92fffe8b1cdc6",
+    "Vugg-Aynak-metals.csv": "ce169079ddca76f91a9705c691c27ab59723d43ba53a9b8e483046651a238918",
+    "Vugg-Aynak-pages.csv": "37713037db2fc3efce691d0d2463abca0c8ef872d4874e41721bf84d4c1dc77a",
+    "Vugg-Aynak-positions.csv": "d37cd515d2bffb23dc48052ffb8a31a1aaff978c8dd12dc4a39225a36a233627",
+    "Vugg-Aynak-provinces.csv": "0e2ce07701ba0eee4634b91d9382c4218f1c83b252d83c9afabad2e009391e9f",
+    "Vugg-Aynak-sources.csv": "1fd37b3b6ac7ae0685798c9263c957162ddee2e45146bdaaa7e7bd72ebb67b3e",
+    "Vugg-Aynak.json": "2235c7f9f2d3b67c1e933766f2c950a4333953197007248beacf858857a9e239"
   }
 }

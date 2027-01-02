@@ -1,5 +1,11 @@
 # Vugg mineral and fluid evidence
 
+## Afghanistan · contrasting district labels and testing a later fluid
+
+[The 2024 facility review and Aynak replay](Vugg-Aynak.md) match 219 mine and quarry lines to 214 existing identifiers. Fourteen additional lines concern processing. Nine facility names disagree with their location districts. Four GPS references occupy a separate filter, covering one historical ruby working endpoint and three geological observations. No district centre represents a mine. All 212 unplaced yearbook identifiers remain open.
+
+At Central Aynak, only sample 104-5 of eight preparations yielded suitable secondary inclusions. Recalculating 17 observations gives 12 matches at printed precision, two discrepancies, one temperature threshold and two unknown salinities. The 36 sulphide separates have distinct analytical meaning. Eleven substitutions and six label differences stay visible in the workbook comparison. No recipe is changed or verified.
+
 ## Tagu · Myanmar and Cambodia
 
 [Field evidence and replay](Vugg-Tagu.md) separates 536 historical index entries, 82 reported amounts on 44 entries, three approximate adit symbols, 53 agreement parcels and 13 growth observations. In Myanmar 428 entries pass a modern administrative check. The 91 mapped activity leads and 23 thermal features are subsets. A vein host in the 2019 Tagu study can be related to the published map at district scale only. Four quartz groups total 297 inclusions. All eight salinity endpoints reproduce the printed precision. The two additional Thmei North ranges are company summaries with an unresolved salt basis and conflicting stage labels. Neither country gains a validated precursor recipe, a confirmed new yearbook match or an inferred current mine status.

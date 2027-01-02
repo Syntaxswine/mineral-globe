@@ -1087,6 +1087,12 @@ __pycache__/
 !/source/occurrences/lampang.py
 !/source/occurrences/lampang.js
 !/source/occurrences/check_lampang.cjs
+!/Vugg-Aynak*.csv
+!/Vugg-Aynak.md
+!/Vugg-Aynak.json
+!/source/occurrences/aynak.py
+!/source/occurrences/aynak.js
+!/source/occurrences/check_aynak.cjs
 !/Vugg-Tagu*.csv
 !/Vugg-Tagu.md
 !/Vugg-Tagu.json

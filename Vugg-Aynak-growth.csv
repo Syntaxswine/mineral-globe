@@ -1,0 +1,14 @@
+key,sample,source,locator,relation,first,second,ordered,note
+G01,3703-3a,fp.pdf,11 · Fig. 7e,Intergrowth,Chalcopyrite,Bornite,0,Replacement possible. Compare the alternative in Fig. 4c of 2026.
+G02,3703-3a,ay.pdf,8 · Fig. 4c,Alternatives,Chalcopyrite,Bornite,0,"Exsolution or replacement. Reused image, no new independent replication."
+G03,3703-4,fp.pdf,11 · Fig. 7f,Replacement,Pyrite and bornite,Chalcopyrite,1,The relative age of the first two phases remains open.
+G04,304-2,fp.pdf,11 · Fig. 7h,Replacement,Pyrite and bornite,Chalcopyrite,1,Also 2026 Fig. 4d. Same observation.
+G05,2901-3,ay.pdf,8 · Fig. 4e,Replacement,Pyrite,Chalcopyrite,1,Local relationship in reflected light.
+G06,1001-2,fp.pdf,11 · Fig. 7c,Crosscutting,Host fabric,Pyrite veins,1,Also 2026 Fig. 4f. Restricted to the vein generation.
+G07,301-3,fp.pdf,11 · Fig. 7g,Possible exsolution,Chalcopyrite,Bornite,0,The texture admits more than one process.
+G08,301-3,fp.pdf,12 · Fig. 8a,Possible replacement,Bornite,Chalcopyrite,0,The authors use residual islands to suggest partial replacement. Different field of view.
+G09,3901-1,fp.pdf,12 · Fig. 8f,Overgrowth,Inclusion-rich pyrite,Pyrite overgrowth,1,Separate euhedral grains do not themselves carry this order.
+G10,3901-1,fp.pdf,12 · Fig. 8g,Enclosure,Barite,Enclosing pyrite core,1,An inclusion relationship in one aggregate.
+G11,2901-4,fp.pdf,12 · Fig. 8e,Association,Cobaltite,Chalcopyrite,0,No internal order from association alone.
+G12,104-5,ay.pdf,16 · Fig. 6,Secondary inclusions,Host quartz,Healed fracture fluids,1,Multiple generations cannot be separated confidently. No assignment to ore deposition.
+G13,Field S3,aymap.pdf,39 · Fig. 2A–28,Crosscutting,Amphibolite,Meta-aplite dike,1,Field station outside the drill-core suite.

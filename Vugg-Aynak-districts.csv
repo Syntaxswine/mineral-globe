@@ -1,0 +1,458 @@
+key,code,province,name,entries,ids,conflicts
+AFG-001-001,AFG.001.001,Kabul,Kabul,0,0,0
+AFG-001-002,AFG.001.002,Kabul,Paghman,1,1,0
+AFG-001-003,AFG.001.003,Kabul,Chahar Asyab,2,1,0
+AFG-001-004,AFG.001.004,Kabul,Bagrami,1,1,0
+AFG-001-005,AFG.001.005,Kabul,Deh Sabz,0,0,0
+AFG-001-006,AFG.001.006,Kabul,Shakardara,1,1,0
+AFG-001-007,AFG.001.007,Kabul,Mosahi,0,0,0
+AFG-001-008,AFG.001.008,Kabul,Mir Bacha Kot,0,0,0
+AFG-001-009,AFG.001.009,Kabul,Khak-e-Jabar,1,1,0
+AFG-001-010,AFG.001.010,Kabul,Kalakan,0,0,0
+AFG-001-011,AFG.001.011,Kabul,Guldara,1,1,0
+AFG-001-012,AFG.001.012,Kabul,Farza,0,0,0
+AFG-001-013,AFG.001.013,Kabul,Istalef,1,1,0
+AFG-001-014,AFG.001.014,Kabul,Qarabagh,0,0,0
+AFG-001-015,AFG.001.015,Kabul,Surobi,1,1,0
+AFG-002-001,AFG.002.001,Kapisa,Mahmood-e-Raqi,0,0,0
+AFG-002-002,AFG.002.002,Kapisa,Hisa-e-Duwum-e-Kohistan,0,0,0
+AFG-002-003,AFG.002.003,Kapisa,Koh Band,0,0,0
+AFG-002-004,AFG.002.004,Kapisa,Hisa-e-Awal-e-Kohistan,0,0,0
+AFG-002-005,AFG.002.005,Kapisa,Nijrab,1,1,0
+AFG-002-006,AFG.002.006,Kapisa,Tagab,0,0,0
+AFG-002-007,AFG.002.007,Kapisa,Alasay,0,0,0
+AFG-003-001,AFG.003.001,Parwan,Charikar,0,0,0
+AFG-003-002,AFG.003.002,Parwan,Bagram,6,6,0
+AFG-003-003,AFG.003.003,Parwan,Shinwari,0,0,0
+AFG-003-004,AFG.003.004,Parwan,Sayed Khel,0,0,0
+AFG-003-005,AFG.003.005,Parwan,Jabal Saraj,2,0,0
+AFG-003-006,AFG.003.006,Parwan,Salang,0,0,0
+AFG-003-007,AFG.003.007,Parwan,Ghorband,0,0,0
+AFG-003-008,AFG.003.008,Parwan,Koh-e-Safi,2,1,0
+AFG-003-009,AFG.003.009,Parwan,Surkh-e-Parsa,0,0,0
+AFG-003-010,AFG.003.010,Parwan,Shekh Ali,1,1,0
+AFG-004-001,AFG.004.001,Maidan Wardak,Maidan Shahr,0,0,0
+AFG-004-002,AFG.004.002,Maidan Wardak,Nerkh,3,2,0
+AFG-004-003,AFG.004.003,Maidan Wardak,Jalrez,0,0,0
+AFG-004-004,AFG.004.004,Maidan Wardak,Chak,0,0,0
+AFG-004-005,AFG.004.005,Maidan Wardak,Sayedabad,4,4,0
+AFG-004-006,AFG.004.006,Maidan Wardak,Daimirdad,5,5,0
+AFG-004-007,AFG.004.007,Maidan Wardak,Hesa-e-Awal-e-Behsud,0,0,0
+AFG-004-008,AFG.004.008,Maidan Wardak,Jaghato,0,0,0
+AFG-004-009,AFG.004.009,Maidan Wardak,Markaz-e-Behsud,0,0,0
+AFG-005-001,AFG.005.001,Logar,Pul-e-Alam,5,4,0
+AFG-005-002,AFG.005.002,Logar,Baraki Barak,1,1,0
+AFG-005-003,AFG.005.003,Logar,Charkh,0,0,0
+AFG-005-004,AFG.005.004,Logar,Khoshi,0,0,0
+AFG-005-005,AFG.005.005,Logar,Mohammad Agha,2,2,0
+AFG-005-006,AFG.005.006,Logar,Kharwar,0,0,0
+AFG-005-007,AFG.005.007,Logar,Azra,0,0,0
+AFG-006-001,AFG.006.001,Nangarhar,Jalalabad,2,0,0
+AFG-006-002,AFG.006.002,Nangarhar,Behsud,0,0,1
+AFG-006-003,AFG.006.003,Nangarhar,Surkh Rod,6,4,1
+AFG-006-004,AFG.006.004,Nangarhar,Chaparhar,0,0,0
+AFG-006-005,AFG.006.005,Nangarhar,Kama,0,0,0
+AFG-006-006,AFG.006.006,Nangarhar,Kuz Kunar,0,0,0
+AFG-006-007,AFG.006.007,Nangarhar,Rodat,2,2,1
+AFG-006-008,AFG.006.008,Nangarhar,Khogyani,3,3,0
+AFG-006-009,AFG.006.009,Nangarhar,Bati Kot,0,0,0
+AFG-006-010,AFG.006.010,Nangarhar,Deh Bala,0,0,0
+AFG-006-011,AFG.006.011,Nangarhar,Pachiragam,0,0,0
+AFG-006-012,AFG.006.012,Nangarhar,Dara-e-Nur,0,0,0
+AFG-006-013,AFG.006.013,Nangarhar,Kot,0,0,0
+AFG-006-014,AFG.006.014,Nangarhar,Goshta,0,0,0
+AFG-006-015,AFG.006.015,Nangarhar,Achin,6,6,6
+AFG-006-016,AFG.006.016,Nangarhar,Shinwar,0,0,0
+AFG-006-017,AFG.006.017,Nangarhar,Momand Darah,1,1,0
+AFG-006-018,AFG.006.018,Nangarhar,Lalpura,0,0,0
+AFG-006-019,AFG.006.019,Nangarhar,Sherzad,25,23,8
+AFG-006-020,AFG.006.020,Nangarhar,Nazyan,1,1,0
+AFG-006-021,AFG.006.021,Nangarhar,Hesarak,0,0,0
+AFG-006-022,AFG.006.022,Nangarhar,Dur Baba,0,0,0
+AFG-006-023,AFG.006.023,Nangarhar,Spinghar,2,2,0
+AFG-007-001,AFG.007.001,Laghman,Mehtarlam,0,0,0
+AFG-007-002,AFG.007.002,Laghman,Qarghayee,2,2,0
+AFG-007-003,AFG.007.003,Laghman,Alishang,0,0,0
+AFG-007-004,AFG.007.004,Laghman,Alingar,0,0,0
+AFG-007-005,AFG.007.005,Laghman,Dawlat Shah,0,0,0
+AFG-007-006,AFG.007.006,Laghman,Frashgan,0,0,0
+AFG-007-007,AFG.007.007,Laghman,Badpash,0,0,0
+AFG-008-001,AFG.008.001,Panjsher,Bazarak,0,0,0
+AFG-008-002,AFG.008.002,Panjsher,Rukha,0,0,0
+AFG-008-003,AFG.008.003,Panjsher,Darah,0,0,0
+AFG-008-004,AFG.008.004,Panjsher,Hesa-e-Awal,2,2,0
+AFG-008-005,AFG.008.005,Panjsher,Onaba,0,0,0
+AFG-008-006,AFG.008.006,Panjsher,Shutol,0,0,0
+AFG-008-007,AFG.008.007,Panjsher,Paryan,0,0,0
+AFG-008-008,AFG.008.008,Panjsher,Abshar,0,0,0
+AFG-009-001,AFG.009.001,Baghlan,Pul-e-Khumri,3,3,0
+AFG-009-002,AFG.009.002,Baghlan,Dahana-e-Ghori,0,0,0
+AFG-009-003,AFG.009.003,Baghlan,Doshi,0,0,0
+AFG-009-004,AFG.009.004,Baghlan,Nahrin,0,0,0
+AFG-009-005,AFG.009.005,Baghlan,Baghlan-e-Markazi,0,0,0
+AFG-009-006,AFG.009.006,Baghlan,Khenjan,0,0,0
+AFG-009-007,AFG.009.007,Baghlan,Andarab,0,0,0
+AFG-009-008,AFG.009.008,Baghlan,Dehsalah,0,0,0
+AFG-009-009,AFG.009.009,Baghlan,Jelgah,0,0,0
+AFG-009-010,AFG.009.010,Baghlan,Borka,0,0,0
+AFG-009-011,AFG.009.011,Baghlan,Tala-Wa-Barfak,0,0,0
+AFG-009-012,AFG.009.012,Baghlan,Pul-e-Hesar,0,0,0
+AFG-009-013,AFG.009.013,Baghlan,Khost Wa Fereng,0,0,0
+AFG-009-014,AFG.009.014,Baghlan,Guzargah-e-Noor,0,0,0
+AFG-009-015,AFG.009.015,Baghlan,Fereng-o-Gharu,0,0,0
+AFG-009-016,AFG.009.016,Baghlan,Dand-e-Ghori,0,0,0
+AFG-010-001,AFG.010.001,Bamyan,Bamyan,1,1,0
+AFG-010-002,AFG.010.002,Bamyan,Shebar,2,2,0
+AFG-010-003,AFG.010.003,Bamyan,Sayghan,0,0,0
+AFG-010-004,AFG.010.004,Bamyan,Kahmard,1,1,0
+AFG-010-005,AFG.010.005,Bamyan,Yakawlang,4,4,0
+AFG-010-006,AFG.010.006,Bamyan,Panjab,0,0,0
+AFG-010-007,AFG.010.007,Bamyan,Waras,0,0,0
+AFG-010-008,AFG.010.008,Bamyan,Yakawlang Dowm,0,0,0
+AFG-011-001,AFG.011.001,Ghazni,Ghazni,1,1,0
+AFG-011-002,AFG.011.002,Ghazni,Wal-e-Muhammad-e-Shahid,0,0,0
+AFG-011-003,AFG.011.003,Ghazni,Khwaja Omari,0,0,0
+AFG-011-004,AFG.011.004,Ghazni,Waghaz,0,0,0
+AFG-011-005,AFG.011.005,Ghazni,Deh Yak,0,0,0
+AFG-011-006,AFG.011.006,Ghazni,Jaghatu,0,0,0
+AFG-011-007,AFG.011.007,Ghazni,Andar,0,0,0
+AFG-011-008,AFG.011.008,Ghazni,Zana Khan,0,0,0
+AFG-011-009,AFG.011.009,Ghazni,Rashidan,0,0,0
+AFG-011-010,AFG.011.010,Ghazni,Nawur,7,7,0
+AFG-011-011,AFG.011.011,Ghazni,Qarabagh,0,0,0
+AFG-011-012,AFG.011.012,Ghazni,Giro,0,0,0
+AFG-011-013,AFG.011.013,Ghazni,Ab Band,0,0,0
+AFG-011-014,AFG.011.014,Ghazni,Jaghori,0,0,0
+AFG-011-015,AFG.011.015,Ghazni,Muqur,0,0,0
+AFG-011-016,AFG.011.016,Ghazni,Malistan,2,2,0
+AFG-011-017,AFG.011.017,Ghazni,Gelan,0,0,0
+AFG-011-018,AFG.011.018,Ghazni,Ajristan,0,0,0
+AFG-011-019,AFG.011.019,Ghazni,Nawa,0,0,0
+AFG-012-001,AFG.012.001,Paktika,Sharan,0,0,0
+AFG-012-002,AFG.012.002,Paktika,Mata Khan,0,0,0
+AFG-012-003,AFG.012.003,Paktika,Yosuf Khel,0,0,0
+AFG-012-004,AFG.012.004,Paktika,Yahya Khel,0,0,0
+AFG-012-005,AFG.012.005,Paktika,Sar Rawza,0,0,0
+AFG-012-006,AFG.012.006,Paktika,Omna,0,0,0
+AFG-012-007,AFG.012.007,Paktika,Zarghun Shahr,0,0,0
+AFG-012-008,AFG.012.008,Paktika,Gomal,0,0,0
+AFG-012-009,AFG.012.009,Paktika,Jani Khel,0,0,0
+AFG-012-010,AFG.012.010,Paktika,Surobi,0,0,0
+AFG-012-011,AFG.012.011,Paktika,Urgun,0,0,0
+AFG-012-012,AFG.012.012,Paktika,Ziruk,0,0,0
+AFG-012-013,AFG.012.013,Paktika,Neka,0,0,0
+AFG-012-014,AFG.012.014,Paktika,Barmal,0,0,0
+AFG-012-015,AFG.012.015,Paktika,Gyan,0,0,0
+AFG-012-016,AFG.012.016,Paktika,Delah,0,0,0
+AFG-012-017,AFG.012.017,Paktika,Wazakhwa,0,0,0
+AFG-012-018,AFG.012.018,Paktika,Wormamay,0,0,0
+AFG-012-019,AFG.012.019,Paktika,Turwo,0,0,0
+AFG-012-020,AFG.012.020,Paktika,Chahar Buran,0,0,0
+AFG-012-021,AFG.012.021,Paktika,Khoshamand,0,0,0
+AFG-012-022,AFG.012.022,Paktika,Shakin,0,0,0
+AFG-012-023,AFG.012.023,Paktika,Bakkhil,0,0,0
+AFG-012-024,AFG.012.024,Paktika,Shakhil Abad,0,0,0
+AFG-012-025,AFG.012.025,Paktika,Nemat Abad,0,0,0
+AFG-013-001,AFG.013.001,Paktya,Gardez,0,0,0
+AFG-013-002,AFG.013.002,Paktya,Ahmad Abad,0,0,0
+AFG-013-003,AFG.013.003,Paktya,Zurmat,0,0,0
+AFG-013-004,AFG.013.004,Paktya,Shawak,0,0,0
+AFG-013-005,AFG.013.005,Paktya,Waza Zadran,0,0,0
+AFG-013-006,AFG.013.006,Paktya,Sayed Karam,0,0,0
+AFG-013-007,AFG.013.007,Paktya,Zazi,0,0,0
+AFG-013-008,AFG.013.008,Paktya,Laj-e-Ahmadkhel,0,0,0
+AFG-013-009,AFG.013.009,Paktya,Jani Khel,0,0,0
+AFG-013-010,AFG.013.010,Paktya,Chamkani,0,0,0
+AFG-013-011,AFG.013.011,Paktya,Dand-e-Patan,0,0,0
+AFG-013-012,AFG.013.012,Paktya,Laja Mangal,0,0,0
+AFG-013-013,AFG.013.013,Paktya,Mirzaka,0,0,0
+AFG-013-014,AFG.013.014,Paktya,Gerda Seari,0,0,0
+AFG-013-015,AFG.013.015,Paktya,Rohani Baba,0,0,0
+AFG-014-001,AFG.014.001,Khost,Matun,0,0,0
+AFG-014-002,AFG.014.002,Khost,Esmail Khel Aw Mandozayi,0,0,0
+AFG-014-003,AFG.014.003,Khost,Gurbaz,0,0,0
+AFG-014-004,AFG.014.004,Khost,Tani,0,0,0
+AFG-014-005,AFG.014.005,Khost,Musakhel,0,0,0
+AFG-014-006,AFG.014.006,Khost,Nadershahkot,0,0,0
+AFG-014-007,AFG.014.007,Khost,Sabari Aw Yaqubi,0,0,0
+AFG-014-008,AFG.014.008,Khost,Alisher Aw Terizi,0,0,0
+AFG-014-009,AFG.014.009,Khost,Bak,0,0,0
+AFG-014-010,AFG.014.010,Khost,Qalandar,0,0,0
+AFG-014-011,AFG.014.011,Khost,Spera,0,0,0
+AFG-014-012,AFG.014.012,Khost,Shumul,0,0,0
+AFG-014-013,AFG.014.013,Khost,Zazi Maydan,0,0,0
+AFG-015-001,AFG.015.001,Kunar,Asadabad,0,0,0
+AFG-015-002,AFG.015.002,Kunar,Marawara,0,0,0
+AFG-015-003,AFG.015.003,Kunar,Watapor,0,0,0
+AFG-015-004,AFG.015.004,Kunar,Narang,0,0,0
+AFG-015-005,AFG.015.005,Kunar,Sarkani,0,0,0
+AFG-015-006,AFG.015.006,Kunar,Shigal,0,0,0
+AFG-015-007,AFG.015.007,Kunar,Darah-e-Pech,0,0,0
+AFG-015-008,AFG.015.008,Kunar,Bar Kunar,0,0,0
+AFG-015-009,AFG.015.009,Kunar,Chawkay,0,0,0
+AFG-015-010,AFG.015.010,Kunar,Khas Kunar,0,0,0
+AFG-015-011,AFG.015.011,Kunar,Ghazi Abad,0,0,0
+AFG-015-012,AFG.015.012,Kunar,Dangam,0,0,0
+AFG-015-013,AFG.015.013,Kunar,Chapa Darah,0,0,0
+AFG-015-014,AFG.015.014,Kunar,Noorgal,0,0,0
+AFG-015-015,AFG.015.015,Kunar,Narai,0,0,0
+AFG-015-016,AFG.015.016,Kunar,Sheltan,0,0,0
+AFG-016-001,AFG.016.001,Nuristan,Parun,0,0,0
+AFG-016-002,AFG.016.002,Nuristan,Waygal,0,0,0
+AFG-016-003,AFG.016.003,Nuristan,Wama,0,0,0
+AFG-016-004,AFG.016.004,Nuristan,Nurgeram,0,0,0
+AFG-016-005,AFG.016.005,Nuristan,Dowab,0,0,0
+AFG-016-006,AFG.016.006,Nuristan,Kamdesh,0,0,0
+AFG-016-007,AFG.016.007,Nuristan,Mandol,0,0,0
+AFG-016-008,AFG.016.008,Nuristan,Barg-e-Matal,0,0,0
+AFG-016-009,AFG.016.009,Nuristan,Kantowa,0,0,0
+AFG-016-010,AFG.016.010,Nuristan,Want,0,0,0
+AFG-017-001,AFG.017.001,Badakhshan,Fayzabad,0,0,0
+AFG-017-002,AFG.017.002,Badakhshan,Argo,0,0,0
+AFG-017-003,AFG.017.003,Badakhshan,Arghanchkhwah,0,0,0
+AFG-017-004,AFG.017.004,Badakhshan,Yaftal,0,0,0
+AFG-017-005,AFG.017.005,Badakhshan,Khash,1,1,0
+AFG-017-006,AFG.017.006,Badakhshan,Baharak,0,0,0
+AFG-017-007,AFG.017.007,Badakhshan,Darayem,0,0,0
+AFG-017-008,AFG.017.008,Badakhshan,Kohistan,0,0,0
+AFG-017-009,AFG.017.009,Badakhshan,Yawan,0,0,0
+AFG-017-010,AFG.017.010,Badakhshan,Jorm,0,0,0
+AFG-017-011,AFG.017.011,Badakhshan,Teshkan,0,0,0
+AFG-017-012,AFG.017.012,Badakhshan,Shuhada,0,0,0
+AFG-017-013,AFG.017.013,Badakhshan,Shahr-e-Buzorg,0,0,0
+AFG-017-014,AFG.017.014,Badakhshan,Raghestan,0,0,0
+AFG-017-015,AFG.017.015,Badakhshan,Keshem,0,0,0
+AFG-017-016,AFG.017.016,Badakhshan,Warduj,0,0,0
+AFG-017-017,AFG.017.017,Badakhshan,Tagab,0,0,0
+AFG-017-018,AFG.017.018,Badakhshan,Yamgan,0,0,0
+AFG-017-019,AFG.017.019,Badakhshan,Shighnan,0,0,0
+AFG-017-020,AFG.017.020,Badakhshan,Khwahan,0,0,0
+AFG-017-021,AFG.017.021,Badakhshan,Kofab,0,0,0
+AFG-017-022,AFG.017.022,Badakhshan,Darwaz,0,0,0
+AFG-017-023,AFG.017.023,Badakhshan,Eshkashem,0,0,0
+AFG-017-024,AFG.017.024,Badakhshan,Shakai,0,0,0
+AFG-017-025,AFG.017.025,Badakhshan,Zebak,1,1,0
+AFG-017-026,AFG.017.026,Badakhshan,Koran Wa Monjan,1,1,0
+AFG-017-027,AFG.017.027,Badakhshan,Darwaz-e-Balla,0,0,0
+AFG-017-028,AFG.017.028,Badakhshan,Wakhan,0,0,0
+AFG-017-029,AFG.017.029,Badakhshan,Pamir,0,0,0
+AFG-018-001,AFG.018.001,Takhar,Taloqan,3,3,0
+AFG-018-002,AFG.018.002,Takhar,Hazar Sumuch,0,0,0
+AFG-018-003,AFG.018.003,Takhar,Baharak,0,0,0
+AFG-018-004,AFG.018.004,Takhar,Bangi,0,0,0
+AFG-018-005,AFG.018.005,Takhar,Chal,0,0,0
+AFG-018-006,AFG.018.006,Takhar,Namak Ab,0,0,0
+AFG-018-007,AFG.018.007,Takhar,Kalafgan,1,1,0
+AFG-018-008,AFG.018.008,Takhar,Farkhar,0,0,0
+AFG-018-009,AFG.018.009,Takhar,Khwaja Ghar,1,1,0
+AFG-018-010,AFG.018.010,Takhar,Rustaq,1,1,0
+AFG-018-011,AFG.018.011,Takhar,Eshkamesh,0,0,0
+AFG-018-012,AFG.018.012,Takhar,Dasht-e-Qala,0,0,0
+AFG-018-013,AFG.018.013,Takhar,Warsaj,0,0,0
+AFG-018-014,AFG.018.014,Takhar,Khwaja Bahawuddin,0,0,0
+AFG-018-015,AFG.018.015,Takhar,Darqad,0,0,0
+AFG-018-016,AFG.018.016,Takhar,Chah Ab,1,1,0
+AFG-018-017,AFG.018.017,Takhar,Yangi Qalah,0,0,0
+AFG-019-001,AFG.019.001,Kunduz,Kunduz,0,0,0
+AFG-019-002,AFG.019.002,Kunduz,Chahar Darah,0,0,0
+AFG-019-003,AFG.019.003,Kunduz,Ali Abad,0,0,0
+AFG-019-004,AFG.019.004,Kunduz,Khan Abad,1,1,0
+AFG-019-005,AFG.019.005,Kunduz,Imam Sahib,0,0,0
+AFG-019-006,AFG.019.006,Kunduz,Dasht-e-Archi,0,0,0
+AFG-019-007,AFG.019.007,Kunduz,Qala-e-zal,0,0,0
+AFG-019-008,AFG.019.008,Kunduz,Kalbad,0,0,0
+AFG-019-009,AFG.019.009,Kunduz,Gul Tepa,0,0,0
+AFG-019-010,AFG.019.010,Kunduz,Aqtash,0,0,0
+AFG-020-001,AFG.020.001,Samangan,Aybak,1,1,0
+AFG-020-002,AFG.020.002,Samangan,Hazrat-e-Sultan,0,0,0
+AFG-020-003,AFG.020.003,Samangan,Khuram Wa Sarbagh,0,0,0
+AFG-020-004,AFG.020.004,Samangan,Feroz Nakhchir,0,0,0
+AFG-020-005,AFG.020.005,Samangan,Ruy-e-Duab,0,0,0
+AFG-020-006,AFG.020.006,Samangan,Dara-e-Suf-e-Payin,0,0,0
+AFG-020-007,AFG.020.007,Samangan,Dara-e-Suf-e-Bala,0,0,0
+AFG-020-008,AFG.020.008,Samangan,Khulm,0,0,0
+AFG-021-001,AFG.021.001,Balkh,Mazar-e-Sharif,0,0,0
+AFG-021-002,AFG.021.002,Balkh,Nahr-e-Shahi,4,4,0
+AFG-021-003,AFG.021.003,Balkh,Dehdadi,2,2,0
+AFG-021-004,AFG.021.004,Balkh,Charkent,0,0,0
+AFG-021-005,AFG.021.005,Balkh,Marmul,0,0,0
+AFG-021-006,AFG.021.006,Balkh,Balkh,0,0,0
+AFG-021-007,AFG.021.007,Balkh,Sholgarah,0,0,0
+AFG-021-008,AFG.021.008,Balkh,Chemtal,1,1,0
+AFG-021-009,AFG.021.009,Balkh,Dawlat Abad,0,0,0
+AFG-021-010,AFG.021.010,Balkh,Chaharbolak,0,0,0
+AFG-021-011,AFG.021.011,Balkh,Shortepa,0,0,0
+AFG-021-012,AFG.021.012,Balkh,Kaldar,0,0,0
+AFG-021-013,AFG.021.013,Balkh,Kushenda,0,0,0
+AFG-021-014,AFG.021.014,Balkh,Zari,0,0,0
+AFG-021-015,AFG.021.015,Balkh,Chahi,0,0,0
+AFG-021-016,AFG.021.016,Balkh,Kohi-e-Alborz,0,0,0
+AFG-022-001,AFG.022.001,Sar-e-Pul,Sar-e-Pul,0,0,0
+AFG-022-002,AFG.022.002,Sar-e-Pul,Sayad,0,0,0
+AFG-022-003,AFG.022.003,Sar-e-Pul,Kohestanat,0,0,0
+AFG-022-004,AFG.022.004,Sar-e-Pul,Sozmaqala,0,0,0
+AFG-022-005,AFG.022.005,Sar-e-Pul,Sancharak,0,0,0
+AFG-022-006,AFG.022.006,Sar-e-Pul,Gosfandi,0,0,0
+AFG-022-007,AFG.022.007,Sar-e-Pul,Balkhab,0,0,0
+AFG-022-008,AFG.022.008,Sar-e-Pul,Alfateh,0,0,0
+AFG-022-009,AFG.022.009,Sar-e-Pul,Albader,0,0,0
+AFG-022-010,AFG.022.010,Sar-e-Pul,Aljihad,0,0,0
+AFG-022-011,AFG.022.011,Sar-e-Pul,Sayed Abad,0,0,0
+AFG-023-001,AFG.023.001,Ghor,Feroz Koh,0,0,0
+AFG-023-002,AFG.023.002,Ghor,Do Layna,0,0,0
+AFG-023-003,AFG.023.003,Ghor,Dawlatyar,0,0,0
+AFG-023-004,AFG.023.004,Ghor,Chaharsada,0,0,0
+AFG-023-005,AFG.023.005,Ghor,Pasaband,0,0,0
+AFG-023-006,AFG.023.006,Ghor,Shahrak,0,0,0
+AFG-023-007,AFG.023.007,Ghor,Lal Wa Sarjangal,0,0,0
+AFG-023-008,AFG.023.008,Ghor,Taywarah,0,0,0
+AFG-023-009,AFG.023.009,Ghor,Tolak,0,0,0
+AFG-023-010,AFG.023.010,Ghor,Saghar,0,0,0
+AFG-023-011,AFG.023.011,Ghor,Murghab,0,0,0
+AFG-023-012,AFG.023.012,Ghor,Allah Yar,0,0,0
+AFG-023-013,AFG.023.013,Ghor,Alfarooq,0,0,0
+AFG-024-001,AFG.024.001,Daykundi,Nili,1,1,0
+AFG-024-002,AFG.024.002,Daykundi,Shahristan,0,0,0
+AFG-024-003,AFG.024.003,Daykundi,Ashtarlay,0,0,0
+AFG-024-004,AFG.024.004,Daykundi,Khader,0,0,0
+AFG-024-005,AFG.024.005,Daykundi,Kiti,0,0,0
+AFG-024-006,AFG.024.006,Daykundi,Meramor,0,0,0
+AFG-024-007,AFG.024.007,Daykundi,Sang-e-Takht,0,0,0
+AFG-024-008,AFG.024.008,Daykundi,Kejran,0,0,0
+AFG-024-009,AFG.024.009,Daykundi,Pato,0,0,0
+AFG-025-001,AFG.025.001,Uruzgan,Tirenkot,4,4,0
+AFG-025-002,AFG.025.002,Uruzgan,Dehrawud,0,0,0
+AFG-025-003,AFG.025.003,Uruzgan,Chorah,0,0,0
+AFG-025-004,AFG.025.004,Uruzgan,Chahar Chino,0,0,0
+AFG-025-005,AFG.025.005,Uruzgan,Khas Urozgan,0,0,0
+AFG-025-006,AFG.025.006,Uruzgan,Gizab,0,0,0
+AFG-025-007,AFG.025.007,Uruzgan,Chinarto,0,0,0
+AFG-026-001,AFG.026.001,Zabul,Qalat,0,0,0
+AFG-026-002,AFG.026.002,Zabul,Tarnak Wa Jaldak,2,2,0
+AFG-026-003,AFG.026.003,Zabul,Shinkay,0,0,0
+AFG-026-004,AFG.026.004,Zabul,Mizan,0,0,0
+AFG-026-005,AFG.026.005,Zabul,Arghandab,0,0,0
+AFG-026-006,AFG.026.006,Zabul,Shahjoy,0,0,0
+AFG-026-007,AFG.026.007,Zabul,Daychopan,0,0,0
+AFG-026-008,AFG.026.008,Zabul,Atghar,0,0,0
+AFG-026-009,AFG.026.009,Zabul,Nawbahar,0,0,0
+AFG-026-010,AFG.026.010,Zabul,Shamolzai,0,0,0
+AFG-026-011,AFG.026.011,Zabul,Khak-e-Afghan,0,0,0
+AFG-026-012,AFG.026.012,Zabul,Seorai,0,0,0
+AFG-027-001,AFG.027.001,Kandahar,Kandahar,0,0,0
+AFG-027-002,AFG.027.002,Kandahar,Arghandab,1,1,0
+AFG-027-003,AFG.027.003,Kandahar,Daman,5,5,0
+AFG-027-004,AFG.027.004,Kandahar,Panjwayi,0,0,0
+AFG-027-005,AFG.027.005,Kandahar,Zheray,0,0,0
+AFG-027-006,AFG.027.006,Kandahar,Shah Walikot,5,5,0
+AFG-027-007,AFG.027.007,Kandahar,Khakrez,0,0,0
+AFG-027-008,AFG.027.008,Kandahar,Arghistan,0,0,0
+AFG-027-009,AFG.027.009,Kandahar,Ghorak,0,0,0
+AFG-027-010,AFG.027.010,Kandahar,Maiwand,0,0,0
+AFG-027-011,AFG.027.011,Kandahar,Spin Boldak,0,0,0
+AFG-027-012,AFG.027.012,Kandahar,Neash,1,1,0
+AFG-027-013,AFG.027.013,Kandahar,Meyanishin,0,0,0
+AFG-027-014,AFG.027.014,Kandahar,Shorabak,0,0,0
+AFG-027-015,AFG.027.015,Kandahar,Marof,0,0,0
+AFG-027-016,AFG.027.016,Kandahar,Reg,0,0,0
+AFG-027-017,AFG.027.017,Kandahar,Keshta Shah Walikot,0,0,0
+AFG-027-018,AFG.027.018,Kandahar,Keshta Maiwand,0,0,0
+AFG-027-019,AFG.027.019,Kandahar,Dand,0,0,0
+AFG-027-020,AFG.027.020,Kandahar,Takhtapul,0,0,0
+AFG-028-001,AFG.028.001,Jawzjan,Sheberghan,1,1,0
+AFG-028-002,AFG.028.002,Jawzjan,Khwaja Dukoh,0,0,0
+AFG-028-003,AFG.028.003,Jawzjan,Khanaqa,0,0,0
+AFG-028-004,AFG.028.004,Jawzjan,Mingajek,0,0,0
+AFG-028-005,AFG.028.005,Jawzjan,Qush Tepa,0,0,0
+AFG-028-006,AFG.028.006,Jawzjan,Kham Ab,0,0,0
+AFG-028-007,AFG.028.007,Jawzjan,Aqcha,0,0,0
+AFG-028-008,AFG.028.008,Jawzjan,Fayzabad,0,0,0
+AFG-028-009,AFG.028.009,Jawzjan,Mardyan,0,0,0
+AFG-028-010,AFG.028.010,Jawzjan,Qarqen,0,0,0
+AFG-028-011,AFG.028.011,Jawzjan,Darz Ab,0,0,0
+AFG-029-001,AFG.029.001,Faryab,Maimana,0,0,0
+AFG-029-002,AFG.029.002,Faryab,Pashtun Kot,1,1,0
+AFG-029-003,AFG.029.003,Faryab,Khwaja Sabzposh,0,0,0
+AFG-029-004,AFG.029.004,Faryab,Almar,0,0,0
+AFG-029-005,AFG.029.005,Faryab,Bilcheragh,0,0,0
+AFG-029-006,AFG.029.006,Faryab,Shirin Tagab,0,0,0
+AFG-029-007,AFG.029.007,Faryab,Qaisar,0,0,0
+AFG-029-008,AFG.029.008,Faryab,Garziwan,0,0,0
+AFG-029-009,AFG.029.009,Faryab,Dawlat Abad,0,0,0
+AFG-029-010,AFG.029.010,Faryab,Kohistan,0,0,0
+AFG-029-011,AFG.029.011,Faryab,Qaramqul,0,0,0
+AFG-029-012,AFG.029.012,Faryab,Qurghan,0,0,0
+AFG-029-013,AFG.029.013,Faryab,Andkhoy,1,1,0
+AFG-029-014,AFG.029.014,Faryab,Khan-e-Char Bagh,0,0,0
+AFG-029-015,AFG.029.015,Faryab,Khawaja Musa,0,0,0
+AFG-029-016,AFG.029.016,Faryab,Khaibar,0,0,0
+AFG-029-017,AFG.029.017,Faryab,Chehel Gazi,0,0,0
+AFG-029-018,AFG.029.018,Faryab,Bandar,0,0,0
+AFG-029-019,AFG.029.019,Faryab,Ferdows,0,0,0
+AFG-030-001,AFG.030.001,Helmand,Lashkargah,0,0,0
+AFG-030-002,AFG.030.002,Helmand,Nad-e-Ali,0,0,0
+AFG-030-003,AFG.030.003,Helmand,Nawa,0,0,0
+AFG-030-004,AFG.030.004,Helmand,Gereshk,0,0,0
+AFG-030-005,AFG.030.005,Helmand,Washir,0,0,0
+AFG-030-006,AFG.030.006,Helmand,Garmser,0,0,0
+AFG-030-007,AFG.030.007,Helmand,Nawzad,0,0,0
+AFG-030-008,AFG.030.008,Helmand,Sangin,0,0,0
+AFG-030-009,AFG.030.009,Helmand,Musa Qala,0,0,0
+AFG-030-010,AFG.030.010,Helmand,Kajaki,0,0,0
+AFG-030-011,AFG.030.011,Helmand,Khanshin,0,0,0
+AFG-030-012,AFG.030.012,Helmand,Baghran,0,0,0
+AFG-030-013,AFG.030.013,Helmand,Disho,2,2,0
+AFG-030-014,AFG.030.014,Helmand,Nahr-e-Saraj,0,0,0
+AFG-030-015,AFG.030.015,Helmand,Babaji,0,0,0
+AFG-030-016,AFG.030.016,Helmand,Bughni,0,0,0
+AFG-030-017,AFG.030.017,Helmand,Bahramcha,0,0,0
+AFG-030-018,AFG.030.018,Helmand,Marja,0,0,0
+AFG-030-019,AFG.030.019,Helmand,Nawahmesh,0,0,0
+AFG-031-001,AFG.031.001,Badghis,Qala-e Naw,1,1,0
+AFG-031-002,AFG.031.002,Badghis,Abkamari,0,0,0
+AFG-031-003,AFG.031.003,Badghis,Muqur,0,0,0
+AFG-031-004,AFG.031.004,Badghis,Qades,0,0,0
+AFG-031-005,AFG.031.005,Badghis,Bala Murghab,0,0,0
+AFG-031-006,AFG.031.006,Badghis,Jawand,0,0,0
+AFG-031-007,AFG.031.007,Badghis,Ghormach,0,0,0
+AFG-031-008,AFG.031.008,Badghis,Darah-e-Bom,0,0,0
+AFG-031-009,AFG.031.009,Badghis,Sang-e-Atash,0,0,0
+AFG-031-010,AFG.031.010,Badghis,Tagab Alam,0,0,0
+AFG-032-001,AFG.032.001,Herat,Herat,0,0,0
+AFG-032-002,AFG.032.002,Herat,Injil,5,5,0
+AFG-032-003,AFG.032.003,Herat,Guzara,0,0,0
+AFG-032-004,AFG.032.004,Herat,Karukh,0,0,0
+AFG-032-005,AFG.032.005,Herat,Zindajan,1,1,0
+AFG-032-006,AFG.032.006,Herat,Pashtun Zarghun,0,0,0
+AFG-032-007,AFG.032.007,Herat,Kushk,0,0,0
+AFG-032-008,AFG.032.008,Herat,Gulran,0,0,0
+AFG-032-009,AFG.032.009,Herat,Adraskan,0,0,0
+AFG-032-010,AFG.032.010,Herat,Kushk-e-Kohna,0,0,0
+AFG-032-011,AFG.032.011,Herat,Ghoryan,2,2,0
+AFG-032-012,AFG.032.012,Herat,Obe,0,0,0
+AFG-032-013,AFG.032.013,Herat,Kohsan,0,0,0
+AFG-032-014,AFG.032.014,Herat,Shindand,0,0,0
+AFG-032-015,AFG.032.015,Herat,Farsi,0,0,0
+AFG-032-016,AFG.032.016,Herat,Chesht-e-Sharif,10,10,0
+AFG-032-017,AFG.032.017,Herat,Zerekoh,0,0,0
+AFG-032-018,AFG.032.018,Herat,Pusht-e-koh,0,0,0
+AFG-032-019,AFG.032.019,Herat,Kohezor,0,0,0
+AFG-032-020,AFG.032.020,Herat,Zawal,0,0,0
+AFG-033-001,AFG.033.001,Farah,Farah,0,0,0
+AFG-033-002,AFG.033.002,Farah,Pushterod,0,0,0
+AFG-033-003,AFG.033.003,Farah,Khak-e-Safid,0,0,0
+AFG-033-004,AFG.033.004,Farah,Qalah-e-Kah,0,0,0
+AFG-033-005,AFG.033.005,Farah,Shebkoh,0,0,0
+AFG-033-006,AFG.033.006,Farah,Bala Bulok,0,0,0
+AFG-033-007,AFG.033.007,Farah,Anar Dara,0,0,0
+AFG-033-008,AFG.033.008,Farah,Bakwa,0,0,0
+AFG-033-009,AFG.033.009,Farah,Lash-e-Juwayn,0,0,0
+AFG-033-010,AFG.033.010,Farah,Gulistan,0,0,0
+AFG-033-011,AFG.033.011,Farah,Purchaman,0,0,0
+AFG-033-012,AFG.033.012,Farah,Farahrod,0,0,0
+AFG-034-001,AFG.034.001,Nimroz,Zaranj,0,0,0
+AFG-034-002,AFG.034.002,Nimroz,Kang,0,0,0
+AFG-034-003,AFG.034.003,Nimroz,Chakhansur,0,0,0
+AFG-034-004,AFG.034.004,Nimroz,Chahar Burjak,0,0,0
+AFG-034-005,AFG.034.005,Nimroz,Khashrod,0,0,0
+AFG-034-006,AFG.034.006,Nimroz,Delaram,0,0,0

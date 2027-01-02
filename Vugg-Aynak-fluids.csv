@@ -1,0 +1,18 @@
+key,sample,pdf,xml_tr,type,first_C,ice_C,dissolve_C,liquid_vapour_C,salt_wt_pct_NaCl_eq,note,equation,replay,difference,at_precision_low,at_precision_high,check,flags
+F01,104-5,16,2,Lw+Sh+V,−53,−27,238,168,33.9,,2,33.94811,0.04811,33.88885,34.00763,Printed precision,Liquid–vapour event first
+F02,104-5,16,3,Lw+V,−27.3,−22.8,?,260,?,decrepitated,,,,,,Undetermined,decrepitated
+F03,104-5,16,4,Lw+Sh+V,−29,?,378,296,45.1,,2,45.12595,0.02595,45.02433,45.22789,Printed precision,Liquid–vapour event first
+F04,104-5,16,5,Lw+V,−29,−8.5,?,250,12.3,,1,12.27862,-0.02138,12.04755,12.50729,Printed precision,
+F05,104-5,16,6,Lw+V,−56,−13.5,?,288,17.5,,1,17.34498,-0.15502,17.16588,17.52235,Check rounding,
+F06,104-5,16,7,Lw+Sh+V,?,?,272,187,36.1,did not freeze to −80,2,36.12378,0.02378,36.05519,36.19265,Printed precision,Liquid–vapour event first / did not freeze to −80
+F07,104-5,16,8,Lw+Sh+V,?,?,205,156,32.1,,2,32.12668,0.02668,32.07567,32.17792,Printed precision,Liquid–vapour event first
+F08,104-5,16,9,Lw+V,−56,?,220,169,32.9,,2,32.92084,0.02084,32.86618,32.97575,Printed precision,Dissolution temperature without Sh code / Liquid–vapour event first
+F09,104-5,16,10,Lw+V,−55,?,290,192,37.4,,2,37.40791,0.00791,37.33407,37.48205,Printed precision,Dissolution temperature without Sh code / Liquid–vapour event first
+F10,104-5,16,11,Lw+V,−53,−17.5,?,203,20.8,,1,20.59892,-0.20108,20.44937,20.74728,Check rounding,
+F11,104-5,17,12,Lw+V,?,−8,?,192,11.7,,1,11.69638,-0.00362,11.4592,11.9311,Printed precision,
+F12,104-5,17,13,Lw+Sh+V,?,?,>400,175,47.4,decrepitated,2,47.44259,,,,Threshold only,Liquid–vapour event first / decrepitated
+F13,104-5,17,14,Lw+Sh+V,?,?,235,172,33.8,set on same trail,2,33.77111,-0.02889,33.71263,33.82985,Printed precision,Liquid–vapour event first / set on same trail
+F14,104-5,17,15,Lw+Sh+V,?,?,228,173,33.4,set on same trail,2,33.36718,-0.03282,33.31051,33.42412,Printed precision,Liquid–vapour event first / set on same trail
+F15,104-5,17,16,Lw+Sh+V,?,?,210,175,32.4,set on same trail,2,32.38531,-0.01469,32.3331,32.43776,Printed precision,Liquid–vapour event first / set on same trail
+F16,104-5,17,17,Lw+Sh+V,?,?,?,183,?,set on same trail,,,,,,Undetermined,set on same trail
+F17,104-5,17,18,Lw+Sh+V,?,?,220,183,32.9,set on same trail,2,32.92084,0.02084,32.86618,32.97575,Printed precision,Liquid–vapour event first / set on same trail

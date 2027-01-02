@@ -1,0 +1,16 @@
+key,url,bytes,sha256
+yr.pdf,https://pubs.usgs.gov/myb/vol3/2024/myb3-2024-afghanistan.pdf,465660,ce068e4026896be742d3b220471cd3cf90ea4afe5ac475e852efc6c9521f09f9
+2016.pdf,https://pubs.usgs.gov/myb/vol3/2016/myb3-2016-afghanistan.pdf,252299,8b9eb94d06669c76c31d18c6eb9d3b6c968b93ea13192cf04393873925f81bb9
+af.json,https://data.humdata.org/api/3/action/package_show?id=cod-ab-afg,17610,aa6dc58b4f7b3d91a281e07a4eaa42034c3e7a90981e2352d4c5705ccb72d5fa
+adm.zip,https://data.humdata.org/dataset/4c303d7b-8eae-4a5a-a3aa-b2331fa39d74/resource/dea1c7ff-f965-437c-a847-30aff43fd646/download/afg_admin_boundaries.geojson.zip,25030619,b4b82c02b7fda971220483a9fda8fd1ad8b676c0fbfda6f9b3e5b9efb212952d
+oft.xls,https://pubs.usgs.gov/of/2002/0110/of02-110.xls,410624,8afa60d1836b5741a83915185bc55d529decd5c23be6040966e10bd16d3c1ba7
+of.pdf,https://pubs.usgs.gov/of/2002/0110/pdf/of02-110.pdf,518949,4786a7084551ccf0cf35ce4cc3cb5ac14e399d6bc2223556adaa1aa4811066a3
+bakh.pdf,https://pubs.usgs.gov/of/2011/1204/pdf/18A.pdf,4819503,d9bf4bf92156c86a2ca2ac044cd9921f5b1288025c1a14ad19f97cfb3bb1ef78
+pan.pdf,https://pubs.usgs.gov/of/2011/1204/pdf/13A.pdf,13060703,16880c2b32c29ef200718e1af3e80707bec52f01d9ffd43e879db19e62fa5c83
+gia.pdf,https://cms.gia.edu/dam/jcr%3A86a21be8-7615-40d2-a4c1-b7c70c07d8a4/SP91A2.pdf,1031080,b80d0bed8f2e39cae3408f6d155b6830cccc68be925dd751a92cbf61cb380392
+jeg.pdf,https://www.gia.edu/dam/jcr%3Ada2302a2-0576-44cf-ac20-b0644d92c56d/Ruby-and-Sapphire-from-Jegdalek-Afghanistan.pdf,730577,35ba259efc73375f1a22c2b75ceb437c8d11e10a480e52373901affdd7a4524f
+aymap.pdf,https://pubs.usgs.gov/of/2011/1204/pdf/02A.pdf,21948652,d9518f16cef0af56d25b49357fa8f0970ae2dde4fe7ca2a0df84f240af553f1b
+ay.pdf,https://mdpi-res.com/d_attachment/minerals/minerals-16-00844/article_deploy/minerals-16-00844.pdf,6081983,c30b27007f11447e032acf3d278486afe83416bd2ec4747eb17dc8012bccab19
+ay.xml,https://mdpi-res.com/d_attachment/minerals/minerals-16-00844/article_deploy/minerals-16-00844.xml,233343,e581ea861966dce067869fd91264bb333f1e359a67487822020e5eabbba0b006
+ays.zip,https://mdpi-res.com/d_attachment/minerals/minerals-16-00844/article_deploy/minerals-16-00844-s001.zip,118467,f90fda81299d40c00884baa31bb661fbfbee09405a602603128526ff3e8e4955
+fp.pdf,https://eprints.gla.ac.uk/223945/1/223945.pdf,36979753,6135ef2ae4c7479f8b2b9786f4361c7aa1bdad61446d84d4c7b788109b0b33cd
