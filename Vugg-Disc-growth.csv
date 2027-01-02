@@ -1,0 +1,9 @@
+﻿key,place,source,locator,claim,limit
+G1,Bukuka,disc2.zip,SP00018 · GEOL_COM,Over 80 veins associated with fractures and two mineralized stockworks. More wolframite above and sulfides below in many veins.,Depth zoning. No time order or pit number.
+G2,Belukha,disc2.zip,SP00021 · GEOL_COM,"Over 100 steep veins. Lower horizons include pyrite, pyrrhotite, arsenopyrite, sphalerite and chalcopyrite.",A similar zonation cannot distinguish the two deposits.
+G3,Pasto Bueno,pasto.pdf,PDF 7 · Fig. 2A,A liquid–vapor inclusion lies in the (010) plane in wolframite.,No sample key to Table 1.
+G4,Pasto Bueno,pasto.pdf,PDF 8 · Fig. 2B,Wolframite crystals containing inclusions lie along a former growth surface inside quartz. Further quartz growth enclosed them.,Local enclosure relation. The caption gives no Table 1 ID.
+G5,Akchatau,akcha.html,Zharikov and Zaraisky · first abstract,Greisenization at 550–350 °C starts about 200–270 ka after intrusion in their reconstruction.,A thermal model with multiple inputs. Times are elapsed after intrusion.
+G6,Akchatau,akcha.html,Quartz and rare-metal interval,"Quartz veins with W, Mo, Be, Sn and Bi begin soon after greisenization starts. Authors give 490–260 °C over 220–400 ka.","Overlapping ranges. These are model intervals, without an individual inclusion ID."
+G7,Akchatau,akcha.html,Post-crystallization stages,"The reconstruction places late galena, sphalerite and quartz before the final fluorite–quartz and zeolite–calcite assemblages.",The two final assemblages have no separate durations here.
+G8,Akchatau,akcha.html,Change in fluid at end of granite crystallization,Authors describe a change from concentrated F–Cl–Na–K fluid to dilute H₂O–CO₂–NaHCO₃ fluid.,Interpretation only. No concentrations assigned.

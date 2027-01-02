@@ -1059,6 +1059,12 @@ __pycache__/
 !/source/occurrences/marble.js
 !/source/occurrences/check_marble.cjs
 
+!/Vugg-Disc-*.csv
+!/Vugg-Disc.md
+!/Vugg-Disc.json
+!/source/occurrences/disc.py
+!/source/occurrences/disc.js
+!/source/occurrences/check_disc.cjs
 !/Vugg-Hijaz*.csv
 !/Vugg-Hijaz.md
 !/Vugg-Hijaz.json

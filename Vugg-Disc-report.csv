@@ -1,0 +1,799 @@
+﻿key,page,row,y_pt,part,name,country,north,east,commod,model,reference,cells_sha256
+DU-113-1,113,1,96.02,2A,Bulqiza,Albania,41 31 N,20 16 E,Chromium,Igneous,"Lode, 2003.",c4ee7bbe5f04a2d5c28937a2622cac013d2ffaf906228662174b37b1977412a7
+DU-113-2,113,2,114.02,2A,Gjegjan,Albania,42 10 N,19 056 E,Copper,Hydrothermal,"Triller and Lauenstein, 1987.",e87fe44f051a77936c9af8aa49aa623344413a2066fc53e47b962ce59b40769a
+DU-113-3,113,3,132.02,2A,Guri Kuq/Prrenjas,Albania,41 14 N,20 16 E,"Nickel, Cobalt, Iron",Surficial,"DeYoung and others, 1985.",94a2b3a318191a4572e35071ba04a9ebf6753f80b6270a396fa5049ce26ed434
+DU-113-4,113,4,150.02,2A,Amasijskoe,Armenia,40 52 5 N,43 45 59 E,Antimony,Hydrothermal,"Natapov and others, 2000.",e3956f4b2ef4d741a80902e591635d49131f82bae2be571870de3967fc1fcfc8
+DU-113-5,113,5,168.02,2A,Kadzharanskoe,Armenia,39 10 11 N,46 5 17 E,"Copper, Molybdenum",Igneous,"Singer and others, 2002.",36f72f3153a894757bb338d19d9786bfabfcff253cf4b6ed139ae877e588aeee
+DU-113-6,113,6,186.02,2A,Privol'nenskoe,Armenia,41 8 30 N,44 22 48 E,"Lead, Zinc",Hydrothermal,"Natapov and others, 2000",486664535c290b349da598c9b46c24bf9bbf861fee0b2c2b0deadde802c46576
+DU-113-7,113,7,204.02,2A,Zod,Armenia,40 13 N,45 56 E,Gold,Hydrothermal,"Northern Miner, 1997.",8bf9a5ff9f4f76ece57e5d5caaa755b98da9c40694da0da4b5b6bcc7b8c479b4
+DU-113-8,113,8,222.02,2A,Bleiberg,Austria,46 38 N,14 49 E,"Zinc, Lead",Sedimentary,"McFaul and others, 2000.",440cf7d8e79a431394d6e19f34ce560319f6c9b3ea03acd5acc9f24470bd74c9
+DU-113-9,113,9,240.02,2A,Doppl-Muehldorf-Zettlitz,Austria,48 23 N,15 027 E,Graphite,Metamorphic,"McFaul and others, 2000.",02d5dd00ef62eed47b6babacd4cb16ff7dfda7bcf1e770a960a4e26c62e67f59
+DU-113-10,113,10,258.02,2A,Erzberg,Austria,47 33 N,14 056 E,"Iron, Manganese",Sedimentary,"Kirkham and Rafer, 2003.",5b69ea4602e6f5a9580f47f7f3e609372fa8d119b92c56da7c000cd8f174c260
+DU-113-11,113,11,276.02,2A,Kaiserberg,Austria,47 21 N,15 004 E,Graphite,Metamorphic,"Krauss and others, 1989.",4b0f905212a87a86a7a78e8bbb01452c18571c4aa3b8170a7b8986511be68322
+DU-113-12,113,12,294.02,2A,Mittersill,Austria,47 12 N,12 028 E,Tungsten,Sedimentary,"McFaul and others, 2000.",76703442bc00819633d41328e7941ac2a03ebf52cefabffef55c26a50958b2b0
+DU-113-13,113,13,312.08,2A,Trieben,Austria,47 29 N,14 030 E,Graphite,Metamorphic,"Krauss and others, 1989.",b82d17bd6516b21348f89246eff146eb79002c229ad8368885ad732dcb3a6770
+DU-113-14,113,14,330.08,2A,Dashkesan,Azerbaijan,40 31 N,46 4 E,"Iron, Cobalt",Igneous,"Levine, 1998.",0f26e296eeebc01027bb225507bb1b2867f91bc78271b0c4c7f5a849ee4d33f3
+DU-113-15,113,15,348.08,2A,Okolovskoye,Belarus,52 56 0 N,30 32 0 E,Iron,Sedimentary,"Kirkham and Rafer, 2003.",327278840bf3ad99385a18796e1ee9a6aff5ff649df902b288830f467f1229b1
+DU-113-16,113,16,366.08,2A,Bleiberg,Belgium,50 43 N,05 55 E,"Lead, Zinc",Sedimentary,"Kirkham and Rafer, 2003.",d30e78958018dfc927a0bc029d35254d4ed53aeb11da1a89d6f9aac6a4d7473b
+DU-113-17,113,17,384.08,2A,Asarel,Bulgaria,42 32 N,24 11 E,"Copper, Gold",Hydrothermal,"Singer and others, 2002.",ed6d00caa844706b69885adb000e16834a7951ffaa244c01674d7aa2b8d3d338
+DU-113-18,113,18,402.08,2A,Chelopech,Bulgaria,42 30 N,24 00 E,"Gold, Copper",Hydrothermal,"Kirkham and Rafer, 2003.",152af4f549c1482bd17f303c55b90b71cd8107fd297b5a94b21bfcbb8d712719
+DU-113-19,113,19,420.08,2A,Elatsite,Bulgaria,42 49 N,23 59 E,Copper,Hydrothermal,"Singer and others, 2002.",83dc65493d0ce2277cd3c7e5e809f634e3485f713d3e3d72d2b68543af389260
+DU-113-20,113,20,438.08,2A,Gorubso-Kombinat,Bulgaria,41 26 N,24 59 E,"Lead, Zinc, Silver",Hydrothermal,"Triller and Lauenstein, 1987.",092de570f49223e6f3daba4b223dd90c3933a09d9b25adb9d310bd78486a91a1
+DU-113-21,113,21,456.08,2A,Medet,Bulgaria,42 43 N,24 5 E,"Copper, Molybdenum",Hydrothermal,"Singer and others, 2002.",06a89fcfd9662ac0d3b6309b72253f243567512ac49945188af1ec6a390d3a37
+DU-113-22,113,22,474.08,2A,Obrochishte,Bulgaria,43 23 N,28 4 E,Manganese,Sedimentary,"Lode, 2003,",e7fa82b38f9c6c7b7ed7762e9ee6145aac2d8c8b0247c61fe2e1b42bd74e6919
+DU-113-23,113,23,492.08,2A,Varana District,Bulgaria,43 23 N,27 55 E,Manganese,Sedimentary,"McFaul and others, 2000.",092a72fb638d271d829beb85ee216a5ec9c55199897da1e7b56b67d91d59950d
+DU-113-24,113,24,510.08,2A,Cesky-Krumlov,Czech Republic,48 48 N,14 019 E,Graphite,Metamorphic,"Krauss and others, 1989.",67c6306b4d9c9eebebd4f5f7c7cb0716b33337897c55fafaf66b962e63c86657
+DU-113-25,113,25,528.08,2A,Kolledeye,Czech Republic,49 13 N,14 027 E,Graphite,Metamorphic,"Krauss and others, 1989.",8a8a52ac54b0c7c885b3e3e925154c05d6073eca97c6d35d2e8fb5ea5660d739
+DU-113-26,113,26,546.08,2A,Krasno,Czech Republic,50 6 N,12 048 E,"Tin, Tungsten",Hydrothermal,"Werner and others, 1998.",54a1c5420d57c52fbf11ed2971b7a4d2016e515dca71712812d26aa34c441bb4
+DU-113-27,113,27,564.08,2A,Mestsky-Vrch,Czech Republic,48 51 N,14 018 E,Graphite,Metamorphic,"Krauss and others, 1989.",7fbb8e59cad80d121b40497c7fad147e475a67bb73a2f6844c309c19eafde504
+DU-114-1,114,1,96.02,2A,Velke Vrbno-Konstantin,Czech Republic,50 8 N,17 020 E,Graphite,Metamorphic,"Hruska, 1991.",5cca5cf6061de799be450dbbd30f74ee7f30dcf90d908ad27d169e25443c9b67
+DU-114-2,114,2,114.02,2A,Enonkoski,Finland,62 5 N,28 55 E,"Nickel, Copper",Igneous,"DeYoung and others, 1985.",37f5e3b8637f21bd35a0c644bb9566bcada49fb761618590771e026db06d1b59
+DU-114-3,114,3,132.02,2A,Hitura,Finland,63 51 N,25 3 E,"Nickel, Copper, Platinum Group Elements",Igneous,"DeYoung and others, 1985.",31dc494b319d72182cf36dcf48e603f2a112319fec9f3d7b24c87eaa9c23b13f
+DU-114-4,114,4,161.0,2A,Juomasuo,Finland,66 19 N,25 48 E,"Gold, Cobalt",Hydrothermal,"Gold in Finland, 2004.",d7263584db3090201680301db2287e5edf4d62da11d45afa7f61c321b3061d42
+DU-114-5,114,5,179.0,2A,Kemi,Finland,65 47 N,24 43 E,Chromium,Igneous,"McFaul and others, 2000.",379fef00eacea7764ca5f07f4de1da90ea57f66e8478288ec116107f1424b11d
+DU-114-6,114,6,197.0,2A,Kotalahti,Finland,62 14 N,27 37 E,"Nickel, Copper, Platinum Group Elements",Igneous,"DeYoung and others, 1985.",944c04b2b3090ac9008e9d57de6578a8908cde311f0acff9a5a22cde099848e2
+DU-114-7,114,7,226.04,2A,Kutemajarvi,Finland,61 36 N,22 18 E,Gold,Hydrothermal,"Gold in Finland, 2004.",bab2d318167bb627e1eb1e02f745e9f3e7b43acddf33f588ad079aedeb5c6fda
+DU-114-8,114,8,244.04,2A,Lahnaslampi (Sotkamo),Finland,64 8 N,28 25 E,"Nickel, Magnesium",Hydrothermal,"Benbow, 1991.",c62d9eb4f385727588e591317986800a2e7c31af5e8a1564c2acd1f1375e4661
+DU-114-9,114,9,262.04,2A,Lapeenranta,Finland,61 4 N,28 15 E,Tungsten,Sedimentary,"Benbow, 1991.",d73194967b9728015f6952f5204db847d2777b9e52a9fd37a64ce689c7e9a6a7
+DU-114-10,114,10,280.04,2A,Mullikkoräme,Finland,63 41 N,27 47 E,"Zinc, Copper",Hydrothermal,"Zinc deposits in Finland, 2004.",f3cfb2e2ecc946fbc3a5531c96b23b00e36a47c08c898431f21597392b743a5c
+DU-114-11,114,11,309.07,2A,Mustavaara,Finland,65 28 N,27 59 E,"Vanadium, Titanium, Iron",Igneous,"Goldberg and others, 1992.",b7eb3ec6263cf1864f5adad1a61e77802f8cfd2495c864e7b3986c65b23efd91
+DU-114-12,114,12,327.07,2A,Orivesi,Finland,61 41 N,24 21 E,Gold,Hydrothermal,"Gold in Finland, 2004.",7f177589644be2de0500197d4e7e062968ceb8d383c75a1675aa7068fb96075c
+DU-114-13,114,13,345.07,2A,Otanmaki,Finland,64 15 N,28 10 E,Titanium,Igneous,Towner and others 1988.,0da5b7ef53a6e5ad1da808a76a111563653db280ac6725095d668dde3bd201d7
+DU-114-14,114,14,363.07,2A,Outokumpu district,Finland,62 34 N,28 58 E,"Copper, Zinc, Cobalt, Nickel",Hydrothermal,"Lode, 2003.",7bc758b0c008b53ddd3e72eb07e683ee80b1748ed2f801fba82e00785ad86a7d
+DU-114-15,114,15,381.07,2A,Pampalo,Finland,63 0 N,31 12 E,Gold,Hydrothermal,"Gold in Finland, 2004.",8a3bc35028d104e7508e919d28517e27d0b7c68f738c1050d6c747d66e59b1c6
+DU-114-16,114,16,399.07,2A,Portimo,Finland,63 26 N,22 45 E,"Platinum Group Elements, Gold",Igneous,"Wilburn, 2004.",431584fd4bde25c2a9bf4fb9fd022e717e11a39cddb95a2d3510d50a7320fe3d
+DU-114-17,114,17,417.07,2A,Pyhasalmi,Finland,63 39 N,22 03 E,"Zinc, Copper",Hydrothermal,"McFaul and others, 2000.",4480b6f5eb0f08c3016617f7b91ce0e91bea6bdf3322ea5d27c400164b4349f8
+DU-114-18,114,18,435.07,2A,Sokli,Finland,67 45 N,29 15 E,"Rare Earth Elements, Phosphate",Igneous,"Benbow, 1991.",0a1a26c8ebd7a87314573ea21c6a048df5ef41a182d765c05924ef49409f36cb
+DU-114-19,114,19,453.07,2A,Suurikiisikko,Finland,67 42 N,25 07 E,Gold,Hydrothermal,"Gold in Finland, 2004.",e3d1b21543c209b154768d3eb1e7b390a6d3e09d68de2e86665f9feced368eaa
+DU-114-20,114,20,471.07,2A,Vammala,Finland,61 20 N,24 54 E,"Nickel, Copper, Platinum Group Elements",Igneous,"DeYoung and others, 1985.",4d0860aeab6ceb88c7dec559d21d981d5eee14538d2d614abc6ea7bb091cbd71
+DU-114-21,114,21,500.12,2A,Vihanti,Finland,64 29 N,25 8 E,"Zinc, Lead, Silver, Gold, Copper",Hydrothermal,"McFaul and others, 2000.",3ea0137e7ace64f7c62d639dfd1728f53aafadb14dffc32dec159cf0ccc1bc6e
+DU-114-22,114,22,518.12,2A,Vuonos/Keretti,Finland,62 45 N,28 42 E,"Nickel, Cobalt,Talc",Igneous,"Crockett and others, 1987.",ea4b77dc3d98350210ea2bdd4b8bee11d8a8296438ddd7a8338d312eb8bc9ad8
+DU-114-23,114,23,536.12,2A,Chaillac,France,46 26 N,01 20 E,"Iron, Barite",Sedimentary,"Bouladon, 1989.",f23491c8301f58e715e480ad790652f838e4728b1a3e3d41d49291c3ae012edc
+DU-114-24,114,24,554.12,2A,Fumade,France,43 39 N,02 29 E,Tungsten,Hydrothermal,"Werner and others, 1998.",e5c2f7560a63b1ce8c2a527dd1fbf1ddee8acfb3c71ad542d1250e140d51cdb7
+DU-115-1,115,1,96.02,2A,Lorraine,France,49 22 N,06 03 E,Iron,Sedimentary,"Kirkham and Rafer, 2003.",58d8b2fe63bd1b0ba5284782f027abdd07a4641a5d9935535c81863e804924b9
+DU-115-2,115,2,114.02,2A,Saint-Salvy,France,43 39 N,02 24 E,"Zinc, Silver, Uranium",Sedimentary,"Lode, 2003.",b0d8cce538a898255b110f77ee55d5b2f96892be3172858e619db2d9019a9445
+DU-115-3,115,3,132.02,2A,Salsigne,France,43 19 N,02 21 E,"Gold, Silver, Copper, Arsenic, Bismuth",Hydrothermal,"Lode, 2003.",19d332251d24b64c25ea3ae92453eaa7644febe2df935968957f241693d4dec0
+DU-115-4,115,4,161.0,2A,Chiatura,Georgia,42 14 1 N,43 14 50 E,Manganese,Sedimentary,"Natapov and others, 2000.",ffa4dbb0de2cd7e67908d76bbe25cb6bd7f8564b2fd86d8a7c61debc4c838632
+DU-115-5,115,5,179.0,2A,Davidgaredzhinskoe,Georgia,41 19 42 N,44 22 17 E,"Lead, Barium",Hydrothermal,"Natapov and others, 2000.",e9be84505533253832dfbe166923031f6c337ee35e4403b2f9cb6027044977e2
+DU-115-6,115,6,197.0,2A,Madneuli,Georgia,41 31 N,44 46 E,"Copper, Lead, Zinc, Gold, Silver, Barium",Igneous,"Migineishvili, 2000.",bb8d2693fa4189893fb109df558d13b38888afcc096a1d95b9b873677915fb83
+DU-115-7,115,7,226.04,2A,Rodinouli-Cholatunskoe,Georgia,42 7 29 N,42 57 13 E,Manganese,Sedimentary,"Natapov and others, 2000.",41c3ff31c8a9878ec73a4f6251ab79be0006485d1683070ff58074e2fa0e7a19
+DU-115-8,115,8,244.04,2A,Supsa-Natanebi,Georgia,42 40 N,41 55 E,"Iron, Titanium",Surficial,"Mineral Resources of Georgia, 2004.",1a2932aa00085f15b7844abb598634c6ba3113b1979f6a8564cccb8df3dea63f
+DU-115-9,115,9,273.02,2A,Zopkhito,Georgia,42 51 N,43 25 E,"Gold, Antimony",Hydrothermal,"Mineral Resources of George, 2004: www.mineralresources.ge",a80413ae561c20f7c7bd3dbb848c2ca1111762d61a0743c7e00e7772608cb73c
+DU-115-10,115,10,312.07,2A,Altenberg,Germany,50 46 N,13 048 E,Tin,Hydrothermal,"Kirkham and Rafer, 2003.",a4f0fefbd243851bc47f3e5db786775185ac737340ca32c7425bd4c34992a56a
+DU-115-11,115,11,330.07,2A,Grund,Germany,51 51 N,10 014 E,Copper,Hydrothermal,"Triller and Lauenstein, 1987.",f6f6e8d609604c8961a18602198a3684aefe2c8dce942ae844656b5123088d3c
+DU-115-12,115,12,348.07,2A,Kropfmuehl,Germany,48 37 N,13 039 E,Graphite,Metamorphic,"Krauss and others, 1989.",1c1b46e258ebcfe0fdc58818b53ae12c359963ccf819b2f474b23c39b7275706
+DU-115-13,115,13,366.07,2A,Maubach-Mechernich,Germany,50 27 N,06 40 E,"Lead, Zinc, Copper",Sedimentary,"Lode, 2003.",0e2de6ea2de5740563055968e188bd3fe130ce0d373b4b582c3b27ffe15ee23d
+DU-115-14,115,14,384.07,2A,Meggen,Germany,51 8 N,08 15 E,"Zinc, Lead, Barium",Sedimentary,"McFaul and others, 2000.",062fba8aeef69d11bac33b6967fe9beb63b3b15048f845730fab8f7f49139389
+DU-115-15,115,15,402.07,2A,Rammelsberg,Germany,51 32 N,10 015 E,"Zinc, Lead, Silver, Gold, Copper, Barium",Sedimentary,"Lode, 2003.",a9fa5bbd88fc7bf3a64f5332a42d31f818aa13eff86778a40b339c0ca90753ff
+DU-115-16,115,16,431.05,2A,Salzgitter,Germany,52 3 N,10 025 E,Iron,Sedimentary,"Kirkham and Rafer, 2003.",2f924b8c62da34623de58a30d5b3fabb6508d82a715a50ee6e51adc1ebfa98f0
+DU-115-17,115,17,449.05,2A,Ermioni,Greece,37 24 N,23 15 E,"Copper, Cobalt, Zinc",Hydrothermal,"McFaul and others, 2000.",400313fe2529cdddae54603c225da5379fb91e7860deea9dcb169f9ae88edf3e
+DU-115-18,115,18,467.05,2A,Larymna/Euboea,Greece,38 28 N,23 17 E,"Nickel, Iron",Surficial,"DeYoung and others, 1985.",52917172c6d357caf1215ef4a99b4673feaae13e7f89ca04c5b492516527e989
+DU-115-19,115,19,485.06,2A,Olympias/Kassandra,Greece,40 36 N,23 46 E,"Gold, Lead, Zinc, Silver",Hydrothermal,"Lode, 2003.",722c2884a38c145282f0f9b5bb06576cff5536ae443f2ce9991d043c5dc8aaa6
+DU-115-20,115,20,503.12,2A,Parnassos,Greece,38 32 N,22 37 E,Aluminium,Surficial,"Triller and Lauenstein, 1987.",012de73a7efa3affc0ca36eafb02ce534753e486f9b417ae909901d0c5a11f3d
+DU-115-21,115,21,521.12,2A,Skouries/Fioska,Greece,40 28 N,23 42 E,"Copper, Gold",Hydrothermal,"Singer and others, 2002.",6b6b5e6a74405672c824b604af3bc03db46cfb20effea97ca4c11277868df7ff
+DU-115-22,115,22,539.12,2A,Yerikini,Greece,40 15 N,23 27 E,Magnesium,Hydrothermal,"Hatjilazaridou and others, 1998",1ce8da352b8eb99660bcc6ba4d0f3f884ad18645ea3e47efe3a514432099df48
+DU-116-1,116,1,96.02,2A,Bakony District,Hungary,47 3 N,17 033 E,Aluminium,Surficial,"Triller and Lauenstein, 1987.",1d9a6a53b4befe5cbf7c1fd1cb46f62d738ad9a2ec867164a6391c338c766ac9
+DU-116-2,116,2,114.02,2A,Recsk-Lahoca,Hungary,47 54 N,20 05 E,"Copper, Lead, Zinc",Hydrothermal,"Lode, 2003.",d64f9ac21777a21fdc4cc7ad609296d08db8d4c96d41d6db18a6f33de1eba48d
+DU-116-3,116,3,132.02,2A,Urkut District,Hungary,47 05 N,17 040 E,Manganese,Sedimentary,"DeYoung and others, 1984.",b8ba187ee3643f151030d666ab2f59690e3a1be689a480fec4717822464e5781
+DU-116-4,116,4,150.02,2A,Lisheen,Ireland,52 42 N,07 48 W,"Zinc, Lead, Silver, Iron",Sedimentary,"Lode, 2003.",2c832a5222c9e4b2e14ab684d74d593c4e5ccef835b52e30f6bec57ac8e5af8e
+DU-116-5,116,5,168.02,2A,Silvermines,Ireland,52 47 N,08 14 W,"Zinc, Lead, Silver, Barium",Sedimentary,"Lode, 2003.",d522ca52149d1fe7a7eec46b38f523cee4f64dc31edbc4e0ceba6b6f3b22f089
+DU-116-6,116,6,186.02,2A,Tara (Navan),Ireland,53 36 N,06 42 W,"Zinc, Lead",Sedimentary,"Lode, 2003.",3f4f13d489a54d36a6c8b630a5a46178e61195fea7bc9949d524642b6542bd97
+DU-116-7,116,7,204.02,2A,Monteponi,Italy,39 17 N,8 32 E,"Zinc, Lead, Gold",Sedimentary,"McFaul and others, 2000.",fdef6d8c04ecad37d7b84edff26b8733002e1ecd2798ba5c0d1c66fd05ac3aeb
+DU-116-8,116,8,222.02,2A,Muscadroxiu,Italy,40 00 N,09 00 E,"Lead, Fluorine, Barium",Hydrothermal,"McFaul and others, 2000.",b754902ab180a360922251a6090d31133095cc4f7be9b255843572f52e612b86
+DU-116-9,116,9,240.02,2A,Northern Italy District,Italy,45 55 N,10 06 E,"Fluorine, Zinc, Lead",Hydrothermal,"McFaul and others, 2000.",991371f3532a46e6d744e235208822b835d02ee5794bfa37958ef6dd6bd0b3ed
+DU-116-10,116,10,258.02,2A,Osilo,Italy,40 41 N,8 040 E,"Gold, Silver",Hydrothermal,"Gold Mines of Sardinia, 2004.",829196217996e23191d26bcdc7cf1e9f314c5cab523bbb09484e3d5563a9c7e2
+DU-116-11,116,11,287.05,2A,Piampaludo,Italy,44 28 N,8 052 E,"Titanium, Garnet",Metamorphic,"Towner and others, 1988.",b7bfc866566da7a250cf1371d5705005ac04429e8b91e5d9f69dc62aac488b16
+DU-116-12,116,12,305.05,2A,Pinerolo,Italy,44 53 N,7 019 E,Graphite,Metamorphic,"Krauss and others, 1989.",578fd77389da44795eaf540a2875acb8712bd0a54a88ab9765ad7540d789c35d
+DU-116-13,116,13,323.05,2A,Skouries/Fioska,Italy,39 28 N,8 057 E,"Gold, Silver",Hydrothermal,"Gold Mines of Sardinia, 2004.",06e84e46105e1778239467c32127156845d41319442acdd02f09fa969caccef6
+DU-116-14,116,14,352.03,2A,"Agpat, Ilimaussaq intrusion",Kalaallit Nunaat,60 56 N,45 45 W,"Zirconium, Yttrium",Igneous,"Secher, 2002.",bbf0b305816e9f543e2059f1aeae6a5cd9da0a3fc319268e706cf8ee62c03073
+DU-116-15,116,15,381.08,2A,Black Angel,Kalaallit Nunaat,71 5 N,51 14 0 W,"Zinc, Lead, Silver",Sedimentary,"Kirkham and Rafer, 2003.",3c4f54f49d5544649471d1525b6dda5b39f63f9bdb67389999cdaccea7338647
+DU-116-16,116,16,410.06,2A,"Citronen Fjord, Peary Land",Kalaallit Nunaat,83 06 N,29 2 0 W,"Zinc, Lead",Sedimentary,"Kirkham and Rafer, 2003.",f33a4506fcf16a966b43a5f71399a3d3e4776a98b9ac9c0e63aab09fb43b3fdb
+DU-116-17,116,17,439.1,2A,Fiskenaesset,Kalaallit Nunaat,63 06 N,50 40 W,Chromium,Igneous,"Henriksen and others, 2000.",9f3e2b252448fd4f8623941a58f29bc1b28ee4cdc741ea0d18523d350b9d077b
+DU-116-18,116,18,468.08,2A,Isua,Kalaallit Nunaat,64 30 N,50 00 W,Iron,Sedimentary,"Kirkham and Rafer, 2003.",b9a511d2eb3fc159f97d45cc094861acdd2b4d7c0db79c94ae0b1b603cae308c
+DU-116-19,116,19,497.06,2A,"Kringlerne, Ilimaussaq intrusion",Kalaallit Nunaat,60 52 05 N,45 51 38 W,"Zirconium, Yttrium, Rare Earth Elements, Niobium",Igneous,"Schjøth and others, 2000.",2d46b9933e89d3c1950cdbe5283862889ceaab10a54e7381d6ec7d0115a309c2
+DU-116-20,116,20,526.1,2A,Ladderbjerg,Kalaallit Nunaat,73 29 45 N,22 01 45 W,Copper,Sedimentary,"Cox and others, 2003.",5e36cce87df22eeaff56ad2ef6d1026abecfdefcb79ef41b2307d3ae01aca543
+DU-116-21,116,21,555.08,2A,Malmbjerg,Kalaallit Nunaat,71 55 N,24 15 W,Molybdenum,Igneous,"Kirkham and Rafer, 2003.",9a0b44afad2df39600da441fde135bc165575fd3c0360c26a87d1cfa44d5a1ad
+DU-117-1,117,1,96.02,2A,"Motzfeldt Centre, Igaliko nepheline syenite",Kalaallit Nunaat,61 15 N,45 00 W,"Niobium, Zirconium, Tantalum",Igneous,"Kirkham and Rafer, 2003.",7148520b855ee66224fef78e956952b5e49dfcd2f0614bae9b80d30c1f0b4ffe
+DU-117-2,117,2,125.0,2A,Nalunaq,Kalaallit Nunaat,60 21 21 N,44 50 03 W,Gold,Hydrothermal,"Stendal and Secher, 2002.",dc8195c0ca1c0ee9db65c9074614a5f7f5055f656e101b7a48713b8ac3de93ea
+DU-117-3,117,3,154.04,2A,"Platinova Reef, Skaergaard Intrusion",Kalaallit Nunaat,68 12 0 N,31 50 0 W,"Gold, Palladium",Igneous,"Nielsen, 2001.",eef528df8fa663edb0d32ee62a1a0f1bf8aed651e3a7b04aee4a5e8aba3c21ba
+DU-117-4,117,4,183.02,2A,Qaqqaarsuk,Kalaallit Nunaat,65 23 0 N,51 42 0 W,"Niobium, Phosphorus",Igneous,"Mining Journal, 2000.",e5e669a5bb3dbcbbf536ebb974282e4740b089c0d91db5ae38e4f0d31c566734
+DU-117-5,117,5,212.06,2A,Rubjerg Knude,Kalaallit Nunaat,72 37 2 N,23 40 50 W,Copper,Sedimentary,"Cox and others, 2003.",4c4faaf2a8ba097c8d1247b5e0e927674a7a3cc549775567a64b4345bfee33f4
+DU-117-6,117,6,241.04,2A,Sarfartoq,Kalaallit Nunaat,66 30 0 N,51 15 0 W,"Phosphorus, Niobium",Igneous,"Mining Journal, 2000.",a6fa1df5007818c93db6df7d26771baa10f97482637fd6de1b5b3c6a8ea594ca
+DU-117-7,117,7,270.02,2A,20 Let KazSSR,Kazakhstan,50 19 N,58 26 E,Chromium,Igneous,"Seltmann and others, 2003.",bffa8fce9d1e96540249a69ba6bf979d0a99781e64647cc3664014a8818241f3
+DU-117-8,117,8,288.02,2A,50 Let Oktyabrya,Kazakhstan,50 28 N,59 9 E,Copper,Hydrothermal,"Seltmann and others, 2003.",89b6bccda14d2fe1a97fd4c6ec820a13de81959e5d13226949e0a8100f80046b
+DU-117-9,117,9,306.09,2A,Achisai,Kazakhstan,43 34 N,68 54 E,"Lead, Zinc",Sedimentary,"Seltmann and others, 2003.",4e7754da5529aeb7a143b2d5c6362431d52fc91a5af2038148a94b5cc44fcfd6
+DU-117-10,117,10,324.09,2A,Aidarly,Kazakhstan,46 60 N,79 55 E,"Copper, Molybdenum",Igneous,"Seltmann and others, 2003.",87b25a25020727bc91c31a0b2140c46e53d6f58c6c449b621b05bf3d4888c6d9
+DU-117-11,117,11,342.09,2A,Ainalma,Kazakhstan,43 32 N,68 36 E,"Lead, Zinc, Barium",Sedimentary,"Seltmann and others, 2003.",2980d6d1fbfbe396ac495ec6d4a37c3df97befdbc40f9c0c7ea13e53b6699db8
+DU-117-12,117,12,360.08,2A,Ajatskoe 1,Kazakhstan,52 43 55 N,62 54 52 E,Aluminium,Sedimentary,"Natapov and others, 2000.",871f9d643a6baaebd517400981f882a892fd3b82c40f6ab9eee380072998cb16
+DU-117-13,117,13,378.08,2A,Akchatau,Kazakhstan,47 57 5 N,74 4 57 E,"Tungsten, Molybdenum, Beryllium, Bismuth",Hydrothermal,"Natapov and others, 2000.",060e20564f87431fe25e13182fc6311a6a1b4dd062e79a0ceec02ccbeb274d2f
+DU-117-14,117,14,407.06,2A,Aktogajskoe,Kazakhstan,48 30 15 N,59 2 50 E,Aluminium,Sedimentary,"Natapov and others, 2000.",c9c75ff3ab9b0aa1728e84d3b9fd2c4dcb8e91bc0b68717160a11665d7498cfb
+DU-117-15,117,15,425.06,2A,Alajgyr,Kazakhstan,49 3 11 N,74 29 5 E,"Lead, Silver",Hydrothermal,"Natapov and others, 2000.",a209cdd18aa317b9d27e80169847d9243701f34a3b5d1f4ed132477b7aa38900
+DU-117-16,117,16,443.06,2A,Aleshinskoe,Kazakhstan,53 49 11 N,63 42 11 E,Iron,Hydrothermal,"Seltmann and others, 2003.",35f40c33146c21507452f5d55b5860b9c7c25783cf310ddfcffeb299397bdd22
+DU-117-17,117,17,461.06,2A,"Almaz-Zhemchuzhina, Geofizicheskoe",Kazakhstan,50 14 18 N,58 28 14 E,Chromium,Igneous,"Seltmann and others, 2003.",2b316db9a577f175fef74ec93be496d65868dda01a2fec043b893a050ba2b8fd
+DU-117-18,117,18,490.1,2A,Aqbakai,Kazakhstan,45 7 N,72 41 E,"Gold, Arsenic",Igneous,"Seltmann and others, 2003.",82aff5ce5aa58caf781a70af7e905a8d5ccf5e2bce35b910d3b5c8981d92630d
+DU-117-19,117,19,508.1,2A,Aqchatau,Kazakhstan,48 0 N,74 2 E,"Tungsten, Beryllium, Molybdenum",Igneous,"Seltmann and others, 2003.",26b11b71d9a5cf747cd31600799d7cfa019e2998f4a6e0b6e90c043a8169cdb9
+DU-117-20,117,20,526.1,2A,Aqtash,Kazakhstan,42 32 N,73 6 E,Gold,Igneous,"Seltmann and others, 2003.",70c4f3c4594512685762d83062bd09f6471e3f504ccf7f42eb775a84b635d40d
+DU-117-21,117,21,544.1,2A,Aqtogai,Kazakhstan,46 59 N,79 60 E,"Copper, Molybdenum",Igneous,"Seltmann and others, 2003.",30581957d31c6d7d8b653f48b15a09c6830016c683db5645ad77126c2fa61b76
+DU-117-22,117,22,562.1,2A,Aqzhal,Kazakhstan,47 45 N,74 1 E,"Lead, Zinc",Sedimentary,"Seltmann and others, 2003.",a6e44bd87b27ca1b825d604d716c8063b0ac8d7c8eededdffef183452695e07e
+DU-118-1,118,1,96.02,2A,Aurtash,Kazakhstan,43 43 48 N,51 53 5 E,Strontium,Sedimentary,"Natapov and others, 2000.",27ec58c304d42ed600750408d5f767c120bff9809af0490847ea1a1542dd305a
+DU-118-2,118,2,114.02,2A,Ayatskoe,Kazakhstan,52 40 N,62 32 E,Iron,Sedimentary,"Seltmann and others, 2003.",85f4afa12bbb53a944389eebaa1f45051f13c171e0b7b4d9cb64f7bcd9bd7a1d
+DU-118-3,118,3,132.02,2A,Balakauskandynskoe,Kazakhstan,44 29 17 N,67 17 37 E,Vanadium,Hydrothermal,"Natapov and others, 2000.",3e8d2c8382f0c23e3e0ce3ea4b0a266ea66d43f85aa52051172e099748f85aca
+DU-118-4,118,4,150.02,2A,Baqyrchik,Kazakhstan,49 29 N,81 31 E,Gold,Hydrothermal,"Seltmann and others, 2003.",0593ec62e66f64dcfc3e60d7728d9358bf9c4041b8c6b35573cf520083ca3b69
+DU-118-5,118,5,168.02,2A,Batystau,Kazakhstan,48 17 17 N,73 49 26 E,"Tungsten, Molybdenum, Beryllium",Hydrothermal,"Seltmann and others, 2003.",efba6551c48d2437979f3413725b3d62f0df8e6efe13e0fbe99a5ca14382453d
+DU-118-6,118,6,186.02,2A,Belogorskoe,Kazakhstan,49 28 N,83 6 E,"Tantalum, Tin, Niobium, Beryllium, Lithium",Igneous,"Seltmann and others, 2003.",5300b38b43b02c7b97413c0237a3a3458757baa821e94e02a8e71e4019e2a0de
+DU-118-7,118,7,215.06,2A,Beloubinskoe,Kazakhstan,50 40 N,83 37 E,"Lead, Zinc, Copper",Hydrothermal,"Seltmann and others, 2003.",20784cac2f9061eea610fed9458ea49fa85c3fd8c5783989541911778d3bf7cc
+DU-118-8,118,8,233.06,2A,Belousovskoe,Kazakhstan,50 11 51 N,82 26 5 E,"Lead, Zinc, Copper",Hydrothermal,"Seltmann and others, 2003.",7f6ee8fcf1d7abdd9dcb7949af35c675f46b9a49c1f91435171f16efebffa848
+DU-118-9,118,9,251.06,2A,Benqala North,Kazakhstan,51 12 N,61 47 E,"Copper, Molybdenum",Igneous,"Seltmann and others, 2003.",3335f3a38c4525880b1413ef1b961a032b2b33290e703e9a8b5c6590ce04d03a
+DU-118-10,118,10,269.06,2A,Benqala South,Kazakhstan,51 6 N,61 49 E,"Copper, Molybdenum",Igneous,"Seltmann and others, 2003.",e929903f9fdbd5d2c642364691967c2dfb27f3829879759c91925afa5c8fbe03
+DU-118-11,118,11,287.06,2A,Bestobe,Kazakhstan,48 9 N,71 12 E,"Lead, Zinc, Iron",Sedimentary,"Seltmann and others, 2003.",3e3791d76f88041751558c195ff49a1bedbbebbc9f0b8367fba2381652bf3224
+DU-118-12,118,12,305.06,2A,Bestobe West,Kazakhstan,52 31 N,73 7 E,Gold,Igneous,"Seltmann and others, 2003.",74a314f62187eff4b88559d101e0557476101d8b8519fef39d18b8901e4a5951
+DU-118-13,118,13,323.06,2A,Bochetkol'skoe,Kazakhstan,50 35 23 N,60 53 44 E,"Nickel, Cobalt",Surficial,"Natapov and others, 2000.",b71cc80f9841bf6950678cc9a281cbde7b795c71572c56eb65a85254b0bbf073
+DU-118-14,118,14,341.06,2A,Boguty,Kazakhstan,43 32 N,78 57 E,Tungsten,Igneous,"Seltmann and others, 2003.",64afcd0f9e26d4c21532fc46626d977d531f8f97ede36598159e9763adf681e0
+DU-118-15,118,15,359.06,2A,Bolshevik,Kazakhstan,49 45 N,81 12 E,Gold,Hydrothermal,"Seltmann and others, 2003.",d6675c65a7d9a179d88fd422c80c0a33b6fbc7812e07cbf0652b6146312e01a8
+DU-118-16,118,16,377.06,2A,Bosaga,Kazakhstan,48 36 29 N,75 50 29 E,Aluminium,Hydrothermal,"Natapov and others, 2000.",0f1eb611ef13a4e1e5d851fd77114ff8fcefd3859c49fed4c6a1605723376e83
+DU-118-17,118,17,395.06,2A,Bozshakol,Kazakhstan,51 51 N,74 19 E,"Copper, Molybdenum",Igneous,"Seltmann and others, 2003.",324b1f3b8d925f2526e78a6f89e54b3fb69bbe54ccc51ab382afbece7113f970
+DU-118-18,118,18,413.06,2A,Bulandy,Kazakhstan,48 54 N,84 15 E,Tungsten,Igneous,"Seltmann and others, 2003.",5e5fb728bc42b742f17558b1790b5d40af256f81bb75ad1e226b33d7e9fe8d70
+DU-118-19,118,19,431.06,2A,Donetskoe,Kazakhstan,53 31 N,69 39 E,Tin,Igneous,"Seltmann and others, 2003.",08fe3dd31148ce5b79c3f2e9b201b38720cf106f604fc6e1d52e8437c6237c73
+DU-118-20,118,20,449.06,2A,Donskoy,Kazakhstan,50 5 N,59 5 E,Chromium,Igneous,"Levine, 1998.",6c3c9c3ab0d554b22517936f9d809f8cc3f220961757cc7e6039843644c4df47
+DU-118-21,118,21,467.06,2A,Dorozhilovskoe,Kazakhstan,52 39 N,61 24 E,Molybdenum,Igneous,"Seltmann and others, 2003.",d56777a69a59f202abf16a1867ecff272baa2d3fb7b46facabd236314fcec5fd
+DU-118-22,118,22,485.06,2A,Druzhba B,Kazakhstan,51 27 N,76 33 E,"Titanium, Zirconium",Surficial,"Seltmann and others, 2003.",c2bb3fd909aae27d8d681f02b1a8a54744d2e35ec071eef3536330b3b2c33bcf
+DU-118-23,118,23,503.12,2A,Dzhezqasghan,Kazakhstan,48 4 N,66 15 E,Copper,Sedimentary,"Seltmann and others, 2003.",7c5a3978dadbc789c2b23c76d6670cc9b797de61e24f36f87c5fb0397bdad32e
+DU-118-24,118,24,521.12,2A,Geophizicheskoe,Kazakhstan,50 17 N,58 31 E,Chromium,Igneous,"Seltmann and others, 2003.",9c2835657231ee566716dd1f3436f88cb22dea2dbb111fd3030e432f8cfb70c6
+DU-118-25,118,25,539.12,2A,Grekhovskoe,Kazakhstan,49 42 N,84 25 E,"Lead, Zinc",Hydrothermal,"Seltmann and others, 2003.",f0421bac073e66452bc77c6d6ed80205756d488bc5c5a4e5ee2aeb380123246a
+DU-118-26,118,26,557.12,2A,Gvardejskoe,Kazakhstan,46 16 44 N,70 11 13 E,Iron,Sedimentary,"Natapov and others, 2000.",eab21344d8e7a699f26d2682e8bd25a53fda066086b03a17eae76bbeebe5f783
+DU-119-1,119,1,96.02,2A,Kacharskoe,Kazakhstan,53 21 8 N,62 56 36 E,Iron,Hydrothermal,"Seltmann and others, 2003.",339136a56ad393af1c995417237c8b26021977f39501a5246bf7e773e50c9c0c
+DU-119-2,119,2,114.02,2A,Karatas,Kazakhstan,46 37 5 N,73 46 59 E,"Molybdenum, Copper",Igneous,"Natapov and others, 2000.",370bac157320ddc0b9b2a5d00f088ff908ca5cc963d1cb45631ede8303d74a34
+DU-119-3,119,3,132.02,2A,Karsaqpai,Kazakhstan,47 46 N,66 46 E,Iron,Sedimentary,"Seltmann and others, 2003.",59618237ec45278db957929184e88a317dc2888d3e2f2fc3fc56b3e324399cf6
+DU-119-4,119,4,150.02,2A,Katpar North,Kazakhstan,48 44 N,72 57 E,"Tungsten, Molybdenum",Igneous,"Seltmann and others, 2003.",57b9446b51e2a2c439e04f2cb0c854e7a37c11d0bf5b3436b156af2f6adfe8c6
+DU-119-5,119,5,168.02,2A,Kempirsai,Kazakhstan,50 36 N,58 15 E,"Chromium, Platinum Group Elements, Nickel",Igneous,"Kirkham and Rafer, 2003.",6ffaa61dde8cafce49978bc0006983859ebec851ecb82a40f85673634daf3590
+DU-119-6,119,6,197.0,2A,Kijakinskoe,Kazakhstan,49 40 11 N,60 11 15 E,Iron,Hydrothermal,"Natapov and others, 2000.",cd296f7aa891fe528d32ad35e1c4e2454c9025e2ad8f203d6cbb97943a7af52f
+DU-119-7,119,7,215.06,2A,Koksai,Kazakhstan,44 29 N,78 28 E,"Copper, Molybdenum",Igneous,"Seltmann and others, 2003.",944c72f554bb74ffa5fef8612f3af5bcb75f17a31fa037d66c173b0669b344d0
+DU-119-8,119,8,233.06,2A,Koktauskoe,Kazakhstan,50 14 11 N,66 35 39 E,Aluminium,Metamorphic,"Natapov and others, 2000.",9e39aba8ca4109f436c959b011b3bff47ca4074eac507048a9beb1a3807b29bf
+DU-119-9,119,9,251.06,2A,Koktenkol,Kazakhstan,48 37 N,72 15 E,"Molybdenum, Tungsten",Igneous,"Seltmann and others, 2003.",f528fb224b0470646c3e473217ada56bb597fb8948c6fd68151a67378b38521c
+DU-119-10,119,10,269.06,2A,Konyrat,Kazakhstan,46 59 N,74 60 E,"Molybdenum, Copper",Igneous,"Seltmann and others, 2003.",b725d65af59a75aa590ceff1a9e77ef9e628f94a9bbdc56eecd6f940d0695f20
+DU-119-11,119,11,287.06,2A,Krasnooktjabr'skoe,Kazakhstan,52 5 43 N,62 27 51 E,Aluminium,Sedimentary,"Natapov and others, 2000.",bdfa4f9b2d602af1242b8376a568357e0c024dddd0fa612ab57b364b87eca18f
+DU-119-12,119,12,305.06,2A,Kubasadyrskoe,Kazakhstan,51 17 43 N,66 36 25 E,"Aluminium, Vermiculite",Surficial,"Natapov and others, 2000.",c7e73a8bf1f2e57f34b1cfe22b13816991e03ceba8405f535746219850adcff3
+DU-119-13,119,13,323.06,2A,Kumkol'skoe,Kazakhstan,50 44 42 N,61 54 6 E,Titanium,Surficial,"Natapov and others, 2000.",1bcfe38324c1609936031d2355421ffc53a9631f51acfe453003e8f6e4bce8a7
+DU-119-14,119,14,341.06,2A,Kundybai,Kazakhstan,51 53 N,60 48 E,"Zirconium, Thorium, Beryllium",Igneous,"Seltmann and others, 2003.",45e4fe46026ea323512080dd41b5f05faf1be1c5d0fca5ce183f281e40ed00a0
+DU-119-15,119,15,359.06,2A,Kundybajskoe,Kazakhstan,51 59 37 N,60 49 49 E,Rare Earth Elements,Hydrothermal,"Natapov and others, 2000.",c81840e676252e50ed0dd4668ddd2febd41ced1aec032c330b7b1ee27d268457
+DU-119-16,119,16,377.06,2A,"Kundybajskoe, Shevchenkovskoe",Kazakhstan,51 44 11 N,60 46 34 E,"Nickel, Cobalt",Surficial,"Natapov and others, 2000.",a6f113571026e26c2beb5e3f582c89f34d7687e8283e8dafd3cdffd039edd9ea
+DU-119-17,119,17,406.1,2A,Kurumsak,Kazakhstan,44 19 N,67 38 E,Vanadium,Sedimentary,"Seltmann and others, 2003.",a69da6a22860dc5a1f5aabaaf5dd3824d42b57c6e1a55ac37dd0440074c08874
+DU-119-18,119,18,424.1,2A,Kvartsitovye Gorki,Kazakhstan,52 28 N,72 0 E,Gold,Igneous,"Seltmann and others, 2003.",c982b7d1d9185c69df583f54d1c0869dc9fbd6bc773c503fcd1ba6f2de5cd371
+DU-119-19,119,19,442.1,2A,Lisakovskoe,Kazakhstan,52 31 53 N,62 29 36 E,Iron,Sedimentary,"Seltmann and others, 2003.",ab8715b340ba111c94efa59fb8727f500208b02b0b8c8d5b636aa79215c76c1d
+DU-119-20,119,20,460.1,2A,Losevskoe,Kazakhstan,52 44 40 N,69 0 48 E,"Zirconium, Tantalum",Igneous,"Seltmann and others, 2003.",8ecce4beece4606bf5ba7b2e1b97e18b680caa96e2106c7b86195fd91e0b3652
+DU-119-21,119,21,478.1,2A,Maikain,Kazakhstan,51 29 N,75 48 E,Gold,Hydrothermal,"Seltmann and others, 2003.",7b825f00a3e064f230b2d611ba45a661bc75d44d9e4992cd38ab92c1d4573c10
+DU-119-22,119,22,496.1,2A,Maleevskoe,Kazakhstan,49 53 N,84 19 E,Copper,Hydrothermal,"Seltmann and others, 2003.",b1b7a6d9f5f793f65977c4ac11fd7db372b8564354d9e02efca1cc023f1991b8
+DU-119-23,119,23,514.1,2A,Mirgalimsai,Kazakhstan,43 33 N,68 33 E,"Lead, Zinc",Sedimentary,"Seltmann and others, 2003.",b5b3a0bba161ce5e4778087e5d2063e6786c28c9cd9b0cd41ba22480e3d80e64
+DU-119-24,119,24,532.1,2A,Mizek,Kazakhstan,48 57 7 N,77 25 25 E,"Copper, Zinc, Gold",Hydrothermal,"Natapov and others, 2000.",a05d7c23cb82c9d0430f3f756d7c9f00fe54a1f084de3566d45dcc6fa810e2fb
+DU-119-25,119,25,550.1,2A,Molodiezhnoe,Kazakhstan,50 21 N,58 31 E,Chromium,Igneous,"Seltmann and others, 2003.",ebca9055ee0d45053c6bf49a0b5c2717e6bb1bfe9cf90dfdb21f2684d42549ed
+DU-120-1,120,1,96.02,2A,Nikolaevskoe,Kazakhstan,50 29 57 N,81 51 18 E,"Zinc, Copper, Lead",Hydrothermal,"Natapov and others, 2000.",83a033d9b9f6bded9ac20be3ec523b76a8aadefe70a37556ed2481785a346113
+DU-120-2,120,2,114.02,2A,Nurataldy,Kazakhstan,49 7 54 N,73 28 41 E,"Molybdenum, Tungsten, Beryllium",Igneous,"Seltmann and others, 2003.",56ba01447c9f859e4bcc2b8810c805d39053596c7df512849db7bd965066c0e9
+DU-120-3,120,3,132.02,2A,Nurkazgan,Kazakhstan,50 9 N,73 1 E,"Gold, Copper, Molybdenum",Igneous,"Seltmann and others, 2003.",b941562db763fa58b8c02569469d32b2d341db858f1c88d6dea0c04d2041190e
+DU-120-4,120,4,150.02,2A,Oktjabr'skoe,Kazakhstan,50 35 14 N,58 4 39 E,"Nickel, Cobalt",Surficial,"Natapov and others, 2000.",e012da601d1f483d252345349dcbf71541443ee49dbbf59b51f4d25f3dc0250a
+DU-120-5,120,5,168.02,2A,Priorskoe,Kazakhstan,50 32 N,59 4 E,Copper,Hydrothermal,"Seltmann and others, 2003.",009df3f2882d2cdd8edf76fa6caff91c9382dc0e49931410b6cef6a9eaa5e5c0
+DU-120-6,120,6,186.02,2A,Qaraghaily,Kazakhstan,49 22 N,75 43 E,"Lead, Zinc, Barium",Sedimentary,"Seltmann and others, 2003.",aa8a7541437fe2eb22111020ee08f8288b55e6e75b3216c233744d59d2c19355
+DU-120-7,120,7,204.02,2A,Qaraoba,Kazakhstan,47 13 N,71 25 E,"Tungsten, Molybdenum",Igneous,"Seltmann and others, 2003.",f52fa17a8b72f58d298245f78c83ab039a87257d5162e4907a055821c6987f4f
+DU-120-8,120,8,222.02,2A,Qarazhal West,Kazakhstan,48 1 N,70 49 E,"Iron, Manganese",Sedimentary,"Seltmann and others, 2003.",93e0a6f1dbec062509ea8582069cd63b796754655c65e55e6cfd75857b655af6
+DU-120-9,120,9,240.02,2A,Qonyrat (Kounrad),Kazakhstan,47 0 N,74 45 E,"Copper, Molybdenum, Gold, Rhenium",Igneous,"Kudryavtsev, 1996.",d15e20c9d7bdfcbd02261dbb97987f37c259ce0bab71cc535f03df8afef608b5
+DU-120-10,120,10,269.06,2A,Ridder-Sokol'noe,Kazakhstan,50 22 N,83 32 E,"Lead, Zinc",Hydrothermal,"Seltmann and others, 2003.",33bc3bed28a5a2127314d6abe71f86f51963851d777d2d3101bcea53322d2a0d
+DU-120-11,120,11,287.06,2A,Sar-Kol',Kazakhstan,49 5 48 N,58 37 17 E,Aluminium,Sedimentary,"Natapov and others, 2000.",c1ca614cba23539d1497213c50f3bf5b39488ea51b42503d7682c84aa20fb26d
+DU-120-12,120,12,305.06,2A,Sarbai,Kazakhstan,53 11 N,63 5 E,Iron,Hydrothermal,"Seltmann and others, 2003.",0c47589a1ce433a5c4fcbec4dac3047a2aa20d5166e7170a4ac82612e9a41af9
+DU-120-13,120,13,323.06,2A,Saryoba,Kazakhstan,48 10 N,67 28 E,Copper,Sedimentary,"Seltmann and others, 2003.",6ddeae55f0b1ab256379569b66a7042aaef2ff24ce927e848208c5fc2f1b6a9f
+DU-120-14,120,14,341.06,2A,Sarysai,Kazakhstan,47 35 N,66 19 E,Vanadium,Sedimentary,"Seltmann and others, 2003.",cc29c5d4494859bc6bd8391c740f4a8c64de797dbae789f076dd1acd28b7d81a
+DU-120-15,120,15,359.06,2A,Sayak-II (Tastau),Kazakhstan,47 0 N,77 25 E,"Copper, Molybdenum",Igneous,"Seltmann and others, 2003.",afeb41b176625bdac70b3ef637c8b99129b1bb82e926b577c746685bf1b2bc89
+DU-120-16,120,16,377.06,2A,Shalkiya,Kazakhstan,44 1 N,67 28 E,"Lead, Zinc",Sedimentary,"Seltmann and others, 2003.",4c174daf958540d43223f6f4d47956237bfafd1a5967a87fc77dc7dacdf4f94b
+DU-120-17,120,17,395.06,2A,Singirbajskaja,Kazakhstan,49 53 20 N,60 45 20 E,"Titanium, Zirconium",Surficial,"Natapov and others, 2000.",304cfa5ede4d99b8a1bc4767b8f3c07f726372bcbd5b6abb179dc293a7838645
+DU-120-18,120,18,413.06,2A,Smirnovskoe,Kazakhstan,53 33 0 N,62 7 32 E,"Molybdenum, Copper",Igneous,"Natapov and others, 2000.",9f758582304b5c36780ece435477e55e5fcde3363e2d00618c0d56a1f41e9807
+DU-120-19,120,19,431.06,2A,Sokurkoj,Kazakhstan,46 30 5 N,74 7 34 E,Aluminium,Hydrothermal,"Natapov and others, 2000.",c3f83fc63e0647c3a5ca5e5259d7d319a44ea2ec6fdd3d341fbf15a0623379c0
+DU-120-20,120,20,449.06,2A,Solnechnoe,Kazakhstan,47 15 27 N,71 14 32 E,"Tungsten, Fluorine",Hydrothermal,"Natapov and others, 2000.",c5de87d81bbbc11f48aa9dcb98428f13124a9f925690fe1d877206733edd798c
+DU-120-21,120,21,467.06,2A,Syrymbet,Kazakhstan,53 19 13 N,68 4 25 E,Tin,Igneous,"Seltmann and others, 2003.",d332523657458cecaf3ac4ac2617d9e3000892b4fddf8f426163a85089d99c5e
+DU-120-22,120,22,485.06,2A,Tekeli,Kazakhstan,44 47 N,78 56 E,"Lead, Zinc",Sedimentary,"Seltmann and others, 2003.",7c13a9c2267741be33b5eea1fa0d213c6f038d16b32dfa2489ab0f708c9d2470
+DU-120-23,120,23,503.12,2A,Tishinskoe,Kazakhstan,50 18 N,83 22 E,"Lead, Zinc",Hydrothermal,"Seltmann and others, 2003.",4c1970fbe25703d4b11e9875ceb49421db12d67abf5539819f10f04fc760b5ba
+DU-120-24,120,24,521.12,2A,Ushqatyn,Kazakhstan,48 22 N,70 22 E,"Lead, Zinc",Sedimentary,"Seltmann and others, 2003.",924391f65a4fc1831091f501328ad0545d67a278bc0b9629ba86fe686cfcc1a7
+DU-120-25,120,25,539.12,2A,Uzynjal,Kazakhstan,47 34 N,72 39 E,"Lead, Zinc",Sedimentary,"Seltmann and others, 2003.",91cc171ff1741ff243fb0b0754dbc5eb563452fa1349d80a6587e2d4e4945c01
+DU-120-26,120,26,557.12,2A,Vasil'evskoe,Kazakhstan,49 8 4 N,81 35 18 E,"Gold, Platinum",Igneous,"Natapov and others, 2000.",579540e5bbc6d3113a611efb71111029de4f8a4795852b5e641b344a0a75a2f2
+DU-121-1,121,1,96.02,2A,Vasil'kovskoe,Kazakhstan,53 21 2 N,69 15 46 E,Gold,Igneous,"Natapov and others, 2000.",af7478be633552725c68ffd42734e83de1241040122499920b04f35bafd54858
+DU-121-2,121,2,114.02,2A,Verkhnee Espe,Kazakhstan,48 11 N,81 27 E,"Zirconium, Niobium, Rare Earth Elements",Igneous,"Seltmann and others, 2003.",9fbd4eab6af56169be6fff1b43d6e32162277e7ffe4a431d3317d19227b03c33
+DU-121-3,121,3,143.0,2A,Verkhnee Qairaqty,Kazakhstan,48 41 N,73 15 E,Tungsten,Igneous,"Seltmann and others, 2003.",30bb5162f9b574851e3d637aed0e61cf19a572eac0328809e88851b1570a8633
+DU-121-4,121,4,161.0,2A,Verkhnekajraktinskoe,Kazakhstan,48 38 55 N,73 13 0 E,"Tungsten, Bismuth, Molybdenum",Hydrothermal,"Natapov and others, 2000.",e2dab36ed4d2154b5be4762d61bb5f5db1f9b1704af144db37b87d55a13ee76e
+DU-121-5,121,5,179.0,2A,"Vostochnyj Kounrad, Severnyj Kounrad",Kazakhstan,47 0 37 N,75 12 9 E,"Tungsten, Molybdenum, Beryllium",Hydrothermal,"Natapov and others, 2000.",dbb2f0131e7ab1d30d4b69c8c7532736adb2cb8500e6dc852a13814869122092
+DU-121-6,121,6,208.04,2A,Zapadno-Ubaganskoe,Kazakhstan,52 48 38 N,64 45 7 E,Aluminium,Sedimentary,"Natapov and others, 2000.",575202f0e781a54041656b31233f2b5c926ef129d613eba86659e2fbf32301d7
+DU-121-7,121,7,226.04,2A,Zhairem,Kazakhstan,48 16 N,70 16 E,"Lead, Zinc",Sedimentary,"Seltmann and others, 2003.",97805784a80471c5eacde8a6bb9b4248abc4b87ea0a0658aae31fcf110d70b18
+DU-121-8,121,8,244.04,2A,Zhaman-Aibat,Kazakhstan,46 50 N,68 45 E,Copper,Sedimentary,"Seltmann and others, 2003.",ab29cc67e1eb14c569f7ec4b59a819add491f991e4caa5c098d125b19478610b
+DU-121-9,121,9,262.04,2A,Zhanet,Kazakhstan,47 32 19 N,74 21 25 E,Molybdenum,Igneous,"Seltmann and others, 2003.",dcfee705540988b8e174d395f9a8543fe483fcf21c154763a68fc626f3f17d09
+DU-121-10,121,10,280.04,2A,Zholymbet,Kazakhstan,51 45 N,71 45 E,Gold,Igneous,"Seltmann and others, 2003.",4f3100f05d1a4defba7b58c29c2bb427d8b71c615d54011d43396a52d334721d
+DU-121-11,121,11,298.04,2A,Zyryanovskoe,Kazakhstan,49 45 N,84 18 E,"Lead, Zinc",Hydrothermal,"Seltmann and others, 2003.",7036c9800ac72d5e9e5d3bc92448ae4a89ecb103639b4ed0ecfe6cefd454ff99
+DU-121-12,121,12,316.04,2A,Andash,Kyrgyzstan,42 32 N,72 60 E,"Gold, Copper",Igneous,"Seltmann and others, 2003.",da33057e001dc630f0c7f0681db0cfad956797ed0ae965715c48254a028f44bc
+DU-121-13,121,13,334.04,2A,Aqtyuz,Kyrgyzstan,42 53 N,76 11 E,"Rare Earth Elements, Lead",Igneous,"Seltmann and others, 2003.",37a76870f2623d4d5a3ef0124f80ccbecf63c36f5576e4524a69e3c729488471
+DU-121-14,121,14,352.04,2A,Bala-Chichkan,Kyrgyzstan,42 28 N,72 37 E,"Iron, Titanium, Vanadium",Igneous,"Seltmann and others, 2003.",fd49837be6df957afc6f9096290a9fdc01a4bb21b72da786778969b980c8db70
+DU-121-15,121,15,370.04,2A,Chaarat,Kyrgyzstan,42 2 N,71 12 E,"Gold, Antimony",Igneous,"Seltmann and others, 2003.",ee88d1bdddb618245641c55fe4b89a8076eff9a7479125ccd911282d79da2dd8
+DU-121-16,121,16,388.04,2A,Chonkoy,Kyrgyzstan,40 23 N,72 26 E,Mercury,Hydrothermal,"Seltmann and others, 2003.",c19ef9f4d0e94b53ec95578f785049066b2b5578040d83b83275911f5192d810
+DU-121-17,121,17,406.1,2A,Dangy,Kyrgyzstan,41 31 N,76 42 E,Iron,Igneous,"Seltmann and others, 2003.",90c6a604eaa83c95535b24cd6baed2eb9b3234c3a135aff29a839bdfa60898e9
+DU-121-18,121,18,424.1,2A,Janguz-Bulak,Kyrgyzstan,39 57 N,71 20 E,"Mercury, Antimony, Fluorine, Arsenic",Hydrothermal,"Seltmann and others, 2003.",ece2403d5564c08f84292a29861810b35171acd496cf86e90c1f6711c1fcda0d
+DU-121-19,121,19,453.08,2A,Jerooy,Kyrgyzstan,42 18 N,72 44 E,Gold,Igneous,"Seltmann and others, 2003.",55e95a054ef6e1d6dc33727358e10f5c275d1c65773264993de2cc5c3ba10f78
+DU-121-20,121,20,471.08,2A,Kadamdjai,Kyrgyzstan,40 7 N,71 44 E,Antimony,Hydrothermal,"Seltmann and others, 2003.",d4703fc5954fcf6741190c5d2ed58bfd72246b4b12c7031197246d269c4f6c3d
+DU-121-21,121,21,489.08,2A,Khaidarkan,Kyrgyzstan,39 57 N,71 22 E,"Mercury, Antimony, Fluorine",Hydrothermal,"Seltmann and others, 2003.",fdc41442561c1515d7e883a452f3c10bee3281c099e4e59783d8c9a1465db83b
+DU-121-22,121,22,507.08,2A,Kuku-Tegerek,Kyrgyzstan,42 0 36 N,71 27 50 E,"Gold, Silver, Copper",Hydrothermal,"Seltman and others, 2003..",02aca132f60af3387a2f4cdf9e43498aeae9d91e8441cf79ee8fbab1f652733e
+DU-121-23,121,23,525.08,2A,Kumtor,Kyrgyzstan,41 56 56 N,77 50 7 E,Gold,Igneous,"Seltmann and others, 2003.",8735689a6fe6fa6402682acfd024482f769654f2362e593291c0b14a70a614c0
+DU-121-24,121,24,543.08,2A,Kuru-Tegerek,Kyrgyzstan,42 3 N,71 27 E,"Gold, Copper, Molybdenum",Igneous,"Seltmann and others, 2003.",8b167e1f288c9752262ba86a712ff914b2411d828a68cfd78783e630b90ea1b7
+DU-121-25,121,25,561.08,2A,Lyangar,Kyrgyzstan,40 24 N,65 57 E,"Tungsten, Molybdenum",Igneous,"Seltmann and others, 2003.",d34501572327cbf8a54b9f77e9799002872ecce6fc5b6fb472c7c13a13ee6041
+DU-122-1,122,1,96.02,2A,Makmal,Kyrgyzstan,41 11 N,73 59 E,Gold,Igneous,"Seltmann and others, 2003.",d69e7ce20565c4992e8a77bedb293bc9bea572ee04ed2c080885ad036e156675
+DU-122-2,122,2,114.02,2A,Qara-Archa,Kyrgyzstan,39 57 N,71 24 E,"Mercury, Antimony, Fluorine, Arsenic",Hydrothermal,"Seltmann and others, 2003.",d03c03080c409ca4ff8862fbb360b27a7fa2a8abd7b7640c592278a5581468f0
+DU-122-3,122,3,143.0,2A,Taldybulak Levoberezhny,Kyrgyzstan,42 38 N,75 41 E,Gold,Igneous,"Seltmann and others, 2003.",084c1bdb90af955d3087f846608f54528e4a26a78a7343c04d223398bde2c2fc
+DU-122-4,122,4,161.0,2A,Terekskoe,Kyrgyzstan,41 29 13 N,70 55 11 E,Antimony,Hydrothermal,"Natapov and others, 2000.",a3ec7947822b38a53b0757a97a8e77f40de2144d62dcbbc6c83d0985457dd698
+DU-122-5,122,5,179.0,2A,Uch-Imchek,Kyrgyzstan,42 20 N,71 48 E,"Arsenic, Silver",Hydrothermal,"Seltmann and others, 2003.",d3dd7668d2bb6cc6fb7e73f63b4037bb17f393702c82ce0c4e8b75c90e63ea8a
+DU-122-6,122,6,197.0,2A,Uchkoshton,Kyrgyzstan,41 47 46 N,78 41 8 E,Tin,Igneous,"Natapov and others, 2000.",5d177356ea42725b6b4ea2bafdd809f59d742074916d87d0beedb0c1696bfb6d
+DU-122-7,122,7,215.06,2A,Esch Rumelange,Luxenbourg,49 30 N,06 03 E,Iron,Sedimentary,"Kirkham and Rafer, 2003",d4371ceadde9a32034ec1c402fcdf5a1bbb22e731a876e3a3fead2b09c01944f
+DU-122-8,122,8,233.06,2A,Bucim,Macedonia,41 40 N,22 22 E,"Copper, Gold",Hydrothermal,"Lode, 2003.",cb48119850f31c6d2915566209aa4c4ff83978c11e4cbd8807e377db1951c8a6
+DU-122-9,122,9,251.06,2A,Rzanovo,Macedonia,41 28 N,21 03 E,Nickel. Cobalt,Surficial,"Crockett and others, 1987.",8fed1fcc4e395d815ba82891b87ec8ef838e6500d4691525da1622cd59c4cbd9
+DU-122-10,122,10,269.06,2A,Flatt,Norway,58 36 N,07 52 E,"Nickel, Copper, Platinum Group Elements, Gold, Cobalt",Igneous,"McFaul and others, 2000.",57e4b55dbada9ce89af0a9b66e21c89c21370a0525a4beb25978ce3590c73908
+DU-122-11,122,11,298.04,2A,Knaben,Norway,58 40 N,07 10 E,Molybdenum,Hydrothermal,"Kirkham and Rafer, 2003.",8ceea9f73ba9e538a19c9caf035d543a532a2351a46e8f9294fbde6e89f19700
+DU-122-12,122,12,316.04,2A,Kongsberg,Norway,59 38 N,09 37 E,"Silver, Lead, Gold",Hydrothermal,"Kirkham and Rafer, 2003.",7d41b25ba5e9d3b1e416a1156f8a82294221d6466ad6a1e5fc82e5132317fa1a
+DU-122-13,122,13,334.04,2A,Lokken,Norway,63 6 N,08 43 E,"Copper, Lead, Sulfur",Hydrothermal,"Kirkham and Rafer, 2003.",ec48027ceae14f242fb1d56f4cd909072fb08e3eb671e6ded145dea1f38847a7
+DU-122-14,122,14,352.04,2A,Stjernoy,Norway,70 18 N,22 41 E,"Rare Earth Elements, Phosphate, Barium, Strontium",Igneous,"Olerud, 1993.",c8bb91010d7324f2c6357aeb87256ca2135ab9fbbc592d631e236aeed8687b85
+DU-122-15,122,15,381.08,2A,Tellnes,Norway,58 20 N,06 25 E,"Titanium, Iron, Nickel, Copper",Igneous,"McFaul and others, 2000.",87cfa034c045c582721f0a9df20adfbbe031687989608898afaa77f8f6208200
+DU-122-16,122,16,399.08,2A,Borzecin/Sulmierzyce,Poland,51 34 N,17 015 E,"Copper, Silver, Zinc, Lead, Gold",Sedimentary,"Kirkham and Rafer, 2003.",2f27cf7e13cd5fb1311eea35dedecb1f5fd51ae91d42c7ffecd76ec09aa33fda
+DU-122-17,122,17,417.08,2A,Bytom District,Poland,50 13 N,19 00 E,"Lead, Zinc",Sedimentary,"Lode, 2003.",fbe82f5fd20c9cc6a9e4d59a8a25445b878ee0cec2419a514df65571801655d5
+DU-122-18,122,18,435.08,2A,Lubin,Poland,51 35 N,16 6 E,"Copper, Lead, Zinc, Silver, Cobalt, Molybdenum",Sedimentary,"Lode, 2003.",26b3a25ea995ee1011c494c7d784287b3f655d64134c37e9d2682eb5b107a25c
+DU-122-19,122,19,464.06,2A,Myskow,Poland,51 37 N,19 022 E,"Copper, Molybdenum",Hydrothermal,"Singer and others, 2002.",0b99ffb2576f66f2742e59f654bfeb24f049f1587dac49f5a5f5688f87b0e843
+DU-122-20,122,20,482.06,2A,Aljustrel,Portugal,37 54 N,08 15 W,"Zinc, Lead, Copper",Hydrothermal,"Lode, 2003.",60bf4ade5c83ea2c80dd19bd639ebd5c9f7c957d7cb2eac3a93657f933fc9b1f
+DU-122-21,122,21,500.12,2A,Guarda,Portugal,40 30 N,07 20 W,Lithium,Hydrothermal,"McFaul and others, 2000.",c9d82ed160ae89a75649a35740e0b16e8b96748e57e50af3beb8a24a3bb76cd3
+DU-122-22,122,22,518.12,2A,Nueves-Corvo,Portugal,37 32 N,07 58 W,"Zinc, Copper, Lead, Tin",Hydrothermal,"Lode, 2003.",4469049b07cd41b639bfc18c856f5a1ea3006045469ca5be924d3011491e4308
+DU-122-23,122,23,536.12,2A,Panasqueira,Portugal,40 10 N,07 33 W,"Copper, Tin, Tungsten",Hydrothermal,"Lode, 2003.",37e3675439ab428a8e0f66cb039d8535c0177a28bd5d5a183f5813c1e4627360
+DU-122-24,122,24,554.12,2A,Apuseni District,Romania,46 18 N,23 18 E,"Copper, Gold, Silver, Molybdenum",Hydrothermal,"Lode, 2003.",0e7eef5e5f4ea49e56d3274c657b935468d921126ef068ad995401e56c1f37f1
+DU-123-1,123,1,96.02,2A,Baia de Fier,Romania,45 14 N,23 45 E,Graphite,Metamorphic,"Krauss and others, 1989.",0865133e0c4c8c40389e70e89fb0ba8660c4c17302be8e5caeb18d7fe0bf7bfe
+DU-123-2,123,2,114.02,2A,Baia Mare District,Romania,47 41 N,23 53 E,"Lead, Zinc, Gold",Hydrothermal,"Lode, 2003.",e7f920cabaa48370b945d2ea9e20c4e35165dc157f6e2818097b640075d46f2a
+DU-123-3,123,3,132.02,2A,Chituc,Romania,45 00 N,29 38 E,"Titanium, Zirconium",Surficial,"Towner and others, 1988.",87d50cd2e0b5c0c67bcd5f15ffdfd69ed2c7ee66c42363a63d3815de255b902b
+DU-123-4,123,4,150.02,2A,Glogova-Sisesti District,Romania,44 55 N,22 58 E,"Titanium, Zirconium, Garnet, Rare Earth Elements",Igneous,"Towner and others, 1988.",c6a84622bec6921a1d4e13f60ab9af3c4e291412ded2299e35776334cd6d07f5
+DU-123-5,123,5,179.0,2A,Palazu Mare,Romania,44 13 N,28 37 E,Iron,Sedimentary,"Kirkham and Rafwe, 2003.",f2d4c8706e4bcc58a72904a6676fcc2c5672048f3c17c370f96196be88445b2f
+DU-123-6,123,6,197.0,2A,Abakanskoye,Russia,52 25 00 N,90 02 E,Iron,Hydrothermal,"Ariunbileg and others, 2003.",9d51a1ace4c99aac8a0636180a2e8b0df76f1b66da03f25285b591e4f9784861
+DU-123-7,123,7,215.06,2A,Adychan,Russia,66 42 02 N,137 28 59 E,Gold,Surficial,"Ariunbileg and others, 2003.",cc9a42e3215a4d6997b590e16c1e7f8ec750216057e957aab4e79432c58e36cf
+DU-123-8,123,8,233.06,2A,Aginskoe,Russia,55 30 37N,157 51 54E,"Gold, Silver, Telleurium",Hydrothermal,"Nokleberg and others, 1997.",ff99cbe6f48f85137c640ad977a46b06f6bc54fe6848ffe52b7415f96cb90ad6
+DU-123-9,123,9,251.06,2A,Agylkinskoe,Russia,64 22 42 N,136 58 22 E,"Tungsten, Copper",Hydrothermal,"Nokleberg and others, 1997.",36321f4e32aa66b75b47ab2e942a6f6d93b72bea7f581976f0e5ffa829f85324
+DU-123-10,123,10,269.06,2A,Agyndja,Russia,65 12 56 N,148 01 58 E,Copper,Sedimentary,"Nokleberg and others, 1997.",e4b67843621c860840ee207ae100f84e0bc873e36fc5c4948b99e2a2cbc64321
+DU-123-11,123,11,287.06,2A,Aksakovskaya,Russia,54 00 N,54 14 E,Copper,Sedimentary,"Cox and others, 2003.",05c8c1ab7a9227922b88ba5f48924bac53817c351c61c539b3ae5926cc97bc66
+DU-123-12,123,12,305.06,2A,Aksug,Russia,53 26 N,96 40 E,Copper,Igneous,"Singer and others, 2002.",ba410b973f9237d7ac467b8484a7edfb64814b5b4048e6bc9bb5a3057401e550
+DU-123-13,123,13,323.06,2A,Aktashskoye,Russia,50 12 00 N,87 12 00 E,Mercury,Hydrothermal,"Ariunbileg and others, 2003.",867d171d303e2dfd38104f8d89ebcb3c1ac35410667e27fb4602f7981445335b
+DU-123-14,123,14,341.06,2A,Aktogajskoe,Russia,41 28 43 N,47 17 40 E,Aluminium,Sedimentary,"Natapov and others, 2000.",ce894edc423f6cfde0d220126d40523fcaecb601445f44caca67deb53897fdee
+DU-123-15,123,15,359.06,2A,Aleksandrovka Suite,Russia,57 0 N,120 0 E,Copper,Sedimentary,"Cox and others, 2003.",1596a9b89a0de2426d2232fe38b9580998d7926f29284e31d8d8da024be67f08
+DU-123-16,123,16,377.06,2A,Alexii-Olginsky Log,Russia,58 54 6 N,59 42 23 E,Platinum,Surficial,"McFaul and others, 2000.",b2f341f23bcaad4f6ae6c072106070f96b8723a24aa2b403095e5cc9a597e694
+DU-123-17,123,17,395.06,2A,Algama,Russia,58 40 N,135 29 E,Zirconium,Hydrothermal,"Ariunbileg and others, 2003.",4b9c8d31ac5492d0fa2b374b0ef074bdbddc36c47734e883438dac467b8a95de
+DU-123-18,123,18,413.06,2A,Aliskerov,Russia,67 45 14 N,167 50 50 E,Gold,Surficial,"Nokleberg and others, 1997.",112c7bdaf52cfed477f677f63cfef7438484fc4c65a68be11124af7b394a0625
+DU-123-19,123,19,431.06,2A,Allakh-Yun,Russia,61 00 30 N,138 08 55 E,Gold,Surficial,"Ariunbileg and others, 2003.",d02dd9656798d0b0969db2595e0e04c71615f90b3968247b9f1a4925718ef249
+DU-123-20,123,20,449.06,2A,Ametistovoe,Russia,61 26 25 N,164 40 0 E,"Gold, Silver",Hydrothermal,"Nokleberg and others, 1997.",11123907d7c54e5b5754780e799f72f532c5c9b8427247bd5a7a12d39634cd96
+DU-123-21,123,21,467.06,2A,Ariadnoe,Russia,45 12 31 N,134 27 45 E,"Titanium, Platinum",Igneous,"Ariunbileg and others, 2003.",99efcb928de1306173ce0132aa2430cc7a36207ca9222276f202432e3783c276
+DU-123-22,123,22,485.06,2A,Arsenyevsky,Russia,44 25 26 N,134 47 14 E,"Tin, Lead, Zinc, Tungsten, Silver",Hydrothermal,"Ariunbileg and others, 2003.",d963a0ae94e08eca19f7d4b9e5eda6f45e41244ad0b5d51884cdd41a81bf1765
+DU-123-23,123,23,503.12,2A,Asachinskoe,Russia,52 24 45 N,157 50 46 E,"Gold, Silver, Selenium",Hydrothermal,"Nokleberg and others, 1997.",4cb23f2572730542d019af88dbd7f3916e1fc05396d0aae77d9bd4e84036d5e6
+DU-123-24,123,24,521.12,2A,Badran-Bezvodnyj,Russia,64 17 37 N,141 17 2 E,Gold,Surficial,"Natapov and others, 2000.",0f1a87f43872793e3a989825a9a67cd32d21c2986ca32add280d833751e30310
+DU-123-25,123,25,539.12,2A,Bakcharskoye,Russia,56 32 30 N,82 12 30 E,"Iron, Vanadium",Sedimentary,"Ariunbileg and others, 2003.",e355129b2634e296163b7aa2bed754eae722d8fcd3b0f93159f30a26a4e7b636
+DU-123-26,123,26,557.12,2A,Balcan (Balkan),Russia,53 27 0 N,59 36 0 E,Tungsten,Hydrothermal,"McFaul and others, 2000.",224b0198b7fd38b7bb64e8722289874d94bc9e14f2095e567ea0438d4a62f091
+DU-124-1,124,1,96.02,2A,Baley,Russia,51 38 0 N,116 36 0 E,Gold,Hydrothermal,"Kirkham and Rafer, 2003.",121ab814a64db2d1eb9cd654e04765a5fc640dc7759cadcb445a8aacefc67c8a
+DU-124-2,124,2,114.02,2A,Barandatskoye,Russia,55 47 00 N,89 12 E,Iron,Sedimentary,"Ariunbileg and others, 2003.",2e888c16ee52d2eee6e74a3a236b59067dc8a4f89e9e966c57e87c617ab65997
+DU-124-3,124,3,132.02,2A,Barun-Shiveinsky,Russia,51 22 N,115 10 E,"Tungsten, Mercury, Antimony",Hydrothermal,"Ariunbileg and others, 2003.",21f96560934006e2deaa8e5209e1abf0354c677ee74fbc9070b4786e5de23ac7
+DU-124-4,124,4,150.02,2A,Baza,Russia,53 40 N,96 48 E,Copper,Sedimentary,"Cox and others, 2003.",66676acefa6e4585d8d594e0567cdc137436e0e5f6c80cb175dff2a0a0da45ba
+DU-124-5,124,5,168.02,2A,Bedoba River,Russia,58 50 N,97 15 E,Copper,Sedimentary,"Cox and others, 2003.",cd6fce797fb8a249375e4ff5bb51c2d8175ae78db8d907b3c5b5d021c1843d63
+DU-124-6,124,6,186.02,2A,Belebey,Russia,54 05 N,54 07 E,Copper,Sedimentary,"Cox and others, 2003.",5e6d65661274fe963e410ed2075ab82756e5283f107ba52eba9a623dad4dc994
+DU-124-7,124,7,204.02,2A,Belogorskoe,Russia,64 22 27 N,91 11 34 E,"Tantalum, Tin, Niobium, Beryllium, Lithium",Igneous,"Seltmann and others, 2003.",a44a0d5ef077dab44c74487a2ebd091dff777eaad8ff3c73fce29a45c51def0a
+DU-124-8,124,8,233.06,2A,Beloretskoye,Russia,51 01 00 N,82 30 E,Iron,Hydrothermal,"Ariunbileg and others, 2003.",06544ddeb964e49cf83e600916543e33d8db217654853777ed8b3a7a94ac653a
+DU-124-9,124,9,251.06,2A,Belukha (Bulucha),Russia,50 30 N,116 00 E,Tungsten,Hydrothermal,"McFaul and others, 2000.",16373e09a59e516124a3963fe1e59ef73261e3d57d05f2f32f51cc9c326f4d81
+DU-124-10,124,10,269.06,2A,Berezitovoe,Russia,54 19 N,122 35 E,"Zinc, Lead, Gold, Silver",Hydrothermal,"Ariunbileg and others, 2003.",97a2f1c32683b2b4f1f08e83e0869c0053b1889c306debf33e709bb9454bb6c5
+DU-124-11,124,11,287.06,2A,Berezovsk,Russia,57 51 N,60 44 E,Gold,Hydrothermal,"Herrington, 2004.",77b9ec12f87b41868971240c3ad394bb84384a1ab2989fb1c2ada746ebb50379
+DU-124-12,124,12,305.06,2A,Bilyakchan,Russia,58 45 N,139 0 E,Copper,Sedimentary,"Cox and others, 2003.",0336f861fa1353b32ea625f7ee479443a96ef6c7c3b1e107f1abe2d3a998809c
+DU-124-13,124,13,323.06,2A,Birgildinskoe,Russia,55 08 N,61 07 E,Copper,Igneous,"Singer and others, 2002.",36f83062c59765f7a66374be6d8d159da6d91fafcc31f3ae2bb5a3a40cb0750e
+DU-124-14,124,14,341.06,2A,Blagoveshchensk-Svobodn ensky district,Russia,50 50 N,127 25 E,Gold,Surficial,"Ariunbileg and others, 2003.",d7797df9339302974020a07c3db0486471ff0587c6287f07f0c184a9f7f22d67
+DU-124-15,124,15,370.04,2A,Bodajbo,Russia,57 55 50 N,114 14 42 E,Gold,Surficial,"Natapov and others, 2000.",2728943a1578389b9559f5305ebf561faaec1c97aaaf3a3b196aaef94561a61c
+DU-124-16,124,16,388.04,2A,Boguchanskoe,Russia,48 55 2 N,130 40 9 E,"Tungsten, Tin",Hydrothermal,"Ariunbileg and others, 2003.",61305337aad9b7adbbce882f6289a9764e596421cf9fdf7dad48e9aed266c097
+DU-124-17,124,17,406.1,2A,Bom-Gorkhon (Bomgorkhon),Russia,51 8 N,109 25 E,Tungsten,Hydrothermal,"McFaul and others, 2000.",52a130a4e084007a81adb03d0338cb7645b412efe56d70fe2c1222532180030f
+DU-124-18,124,18,435.08,2A,Bryansk Rapids,Russia,55 30 N,103 45 E,Copper,Sedimentary,"Cox and others, 2003.",33142c017c42f040c333d025a6e0966f8c9a847ff88b239f8b8008b83ab91ddb
+DU-124-19,124,19,453.08,2A,Bugdainskoe,Russia,51 10 36 N,117 40 39 E,Molybdenum,Igneous,"Natapov and others, 2000.",749220409c1713e6339202f447eaded518d910b6aab5a1282e98dd88a3140837
+DU-124-20,124,20,471.08,2A,Bugulma,Russia,54 32 N,52 46 E,Copper,Sedimentary,"Cox and others, 2003.",7f5e6385fd6293983389bb2502e87a61cc824083cde4b7809898310f30475e32
+DU-124-21,124,21,489.08,2A,Bukuka,Russia,51 0 N,116 50 E,Tungsten,Hydrothermal,"McFaul and others, 2000.",22be85d2cce62423ef9176877155a353c91f72c50cf0a618108062ca058f2d42
+DU-124-22,124,22,507.08,2A,Burindinskoe,Russia,53 41 N,124 54 E,"Gold, Silver",Hydrothermal,"Ariunbileg and others, 2003.",917287693e0881880a92db325fb53e17c8aa2cff8668ed67cf933f7a30e18de2
+DU-124-23,124,23,525.08,2A,Burpala,Russia,56 30 N,115 00 E,Copper,Sedimentary,"Cox and others, 2003.",2bb3c937d54db24f1bcb61f43d90e775c960bc9a79296419f71676c8a7959c89
+DU-124-24,124,24,543.08,2A,Butun,Russia,55 00 N,116 00 E,Copper,Sedimentary,"Cox and others, 2003.",ca4fd9c578e17d36c485c1348e0778304dfbe732bd1c84001310cec4e07d9b21
+DU-124-25,124,25,561.08,2A,Chepak,Russia,63 04 40 N,152 44 52 E,"Gold, Tungsten, Bismuth",Igneous,"Nokleberg and others, 1997.",f5bcb5d9181ea77259fa689979f5035dba9ba2e287abba48d03c61ac51908203
+DU-125-1,125,1,96.02,2A,Chernorechenskaya,Russia,68 15 N,87 15 E,Copper,Sedimentary,"Cox and others, 2003.",57df778791f328ed317b50ccc466476ae08b61463bda0ad23ab251ae71ed26b0
+DU-125-2,125,2,114.02,2A,Dambuki,Russia,54 40 N,126 40 E,Gold,Surficial,"Ariunbileg and others, 2003.",5531efd478b40d1d8c78e235bc706a0c8869eca0452dc958e677b58835763825
+DU-125-3,125,3,132.02,2A,Darasunskoe,Russia,52 22 10 N,115 29 54 E,Gold,Hydrothermal,"Natapov and others, 2000.",65e843d682e5b49d0ee2214021bf7973d132175b0e75c4d178b4431df5445779
+DU-125-4,125,4,150.02,2A,Degtyarskoye,Russia,56 44 N,60 08 E,"Copper, Zinc, Selenium, Telleurium, Indium, Cadmium",Hydrothermal,"Herrington, 2004.",2e00002c15cc3b9c1bb754a92573552a488cfe4782ba8752e8ce952427d6e270
+DU-125-5,125,5,179.0,2A,Deputatskoe,Russia,69 26 9 N,139 50 55 E,Tin,Hydrothermal,"Nokleberg and others, 1997.",bfaca098a701c0cbef4f901edd3ccff119bad3e3089983d80a11ce0232113c2a
+DU-125-6,125,6,197.0,2A,Diturskoe,Russia,48 47 11 N,131 57 4 E,"Rare Earth Elements, Beryllium",Igneous,"Ariunbileg and others, 2003.",f198b48c52ba4a29f567d6af341d8429108409a7a98b091215dfab4b83e55f7a
+DU-125-7,125,7,215.06,2A,Dukat,Russia,62 36 06 N,155 11 22 E,"Gold, Silver",Hydrothermal,"Nokleberg and others, 1997.",5881ca7340f398c491fad2891425226910b6104935c5968f15348d050003a5e0
+DU-125-8,125,8,233.06,2A,Dzhagdy,Russia,53 50 N,130 00 E,Gold,Surficial,"Ariunbileg and others, 2003.",8890a4811feddc38db926a0c271a35c34b8073971ad2811d0f5a9eef8eb84ae0
+DU-125-9,125,9,251.06,2A,Dzhaninskoe,Russia,55 34 14 N,134 7 40 E,"Phosphorus, Titanium",Igneous,"Ariunbileg and others, 2003.",024aa43846b4de2063fc21df42e43b208e868acb80e6d734412ef558af43fea6
+DU-125-10,125,10,269.06,2A,Dzhida,Russia,52 54 N,104 38 E,Tungsten,Hydrothermal,"McFaul and others, 2000.",20d265697ef6e93b45447422d67a0bb6211a6fb1d7ba498ae3f2e222eeddaaf4
+DU-125-11,125,11,287.06,2A,Dzhilinda (Mukhal'skoe),Russia,54 20 20 N,99 10 15 E,Aluminium,Igneous,"Natapov and others, 2000.",3b503810add5cd98692605c9a83e3aa6e03d0db80e1b843a16ea61b14e0b09e9
+DU-125-12,125,12,305.06,2A,Eloguiskoye,Russia,62 32 00 N,85 51 E,Iron,Igneous,"Ariunbileg and others, 2003.",c2e3e1ba5bf65c7f7d36a84dd5011b66fded4ad5ec89c6df7dcf60e5fb352350
+DU-125-13,125,13,323.06,2A,Enashiminskoye 2,Russia,59 29 N,92 28 E,Iron,Hydrothermal,"Ariunbileg and others, 2003.",cea5ca1a6db874a9c052b5269b975aad9e1a0c11def1288c24e20fff9a26f5f5
+DU-125-14,125,14,341.06,2A,Esseiy 1,Russia,69 16 N,102 15 E,"Iron, Titanium",Igneous,"Ariunbileg and others, 2003.",3e97295b01c814da4f129cd7f5ec5ec46dc02516cb1542715e41b0b09db5f820
+DU-125-15,125,15,359.06,2A,Federovo Sterlibasevo,Russia,53 30 N,55 05 E,Copper,Sedimentary,"Cox and others, 2003.",f0b9716de2e2ec8de956027173f57f58130c94d693555e50d128f54221165455
+DU-125-16,125,16,377.06,2A,Gai,Russia,51 28 N,58 29 E,"Copper, Zinc, Gold, Silver",Hydrothermal,"Herrington, 2004.",cfdc557dfb809576d0ae30ffac4aaa566db8c7de0c2fe058f1cf64315eab83f4
+DU-125-17,125,17,395.06,2A,Galamskoe,Russia,53 38 11 N,133 54 15 E,"Iron, Manganese, Phosphorus",Igneous,"Ariunbileg and others, 2003.",9190e1d0d32df5473b05b2d7e143ba7e0d4d425167680b91d78ccf88a396665b
+DU-125-18,125,18,413.06,2A,Galimovskoe,Russia,62 22 21 N,155 56 07 E,"Tin, Silver",Hydrothermal,"Natapov and others, 2000.",ce8edc58ce50d0edc17813071903d6b3f49d9466cbe779f618480583c147bff1
+DU-125-19,125,19,431.06,2A,Gerbikanskoe,Russia,52 46 40 N,131 55 30 E,Iron,Igneous,"Ariunbileg and others, 2003.",1688d63d6475f69a2eebd581a948d011f80d8370ab94f1cdaa0eea99a54eebc4
+DU-125-20,125,20,449.06,2A,Gonzhinsky (Gonzha),Russia,53 30 N,125 30 E,Gold,Surficial,"Ariunbileg and others, 2003.",a1c8575a3bbf7be7a38021ab176e80757a0d6d4782df38bc1ebb6fd9119f124a
+DU-125-21,125,21,467.06,2A,Gorevskoye,Russia,58 07 N,93 30 E,"Lead, Zinc",Igneous,"Ariunbileg and others, 2003.",410773f1556f4514482bf58a86265015e5413bb9a75035848529fbbc7e0d5b95
+DU-125-22,125,22,485.06,2A,Gornoye Ozero,Russia,59 55 N,137 04 E,"Phosphorus, Niobium, Tantalum, Rare Earth Elements",Igneous,"Ariunbileg and others, 2003.",40d57c95a333213075c814c0526d3ed47d09d53521b311fb0f3bccece7ad82b8
+DU-125-23,125,23,514.1,2A,Goroblagodatskoe,Russia,58 19 30 N,59 55 07 E,"Iron, Copper",Hydrothermal,"Natapov and others, 2000.",2c9b3dd7db06b830ce597cbae69201803badd3814a1cc5497edaccfa6339022b
+DU-125-24,125,24,532.1,2A,Graviisk,Russia,66 31 N,87 33 E,Copper,Sedimentary,"Cox and others, 2003.",3ce3c8137a60d116f68765ea3613ac1ccd0965a298cab167327f6cbeb0220bb3
+DU-125-25,125,25,550.1,2A,"Gremjakha-Vyrmes Group (Vostochnoe, Zapadnoe)",Russia,68 40 07 N,32 24 02 E,"Iron, Titanium, Apatite, Vanadium",Igneous,"Natapov and others, 2000.",8eca06e6470b005464fa44bd7b803c6548045d9b108ed519363a765601d247c2
+DU-126-1,126,1,96.02,2A,Gulinskoye 1,Russia,71 00 N,101 48 E,"Iron, Titanium",Igneous,"Ariunbileg and others, 2003.",e7dc72661c1b48021c044cf5e5c721625df1c4ef22b1405d9259b61b8020470b
+DU-126-2,126,2,114.02,2A,Gusevogorsk,Russia,58 42 N,59 36 E,"Titanium, Iron",Igneous,"Kirkham and Rafer, 2003.",0eee09ac1fef3fb5a7d65a76fbef3952b41a59ea347b3ec96d2d0f45af72441f
+DU-126-3,126,3,132.02,2A,Igadei,Russia,65 30 N,60 30 E,Copper,Sedimentary,"Cox and others, 2003.",3b56b4fae193101f4bf1aae396340c2af0edbd91c3c845db477fcfc8813c77d7
+DU-126-4,126,4,150.02,2A,Iliktinsk Suite,Russia,53 30 N,107 55 E,Copper,Sedimentary,"Cox and others, 2003.",16ce7e09727aea8710ec9f27a655ee26384320bdb427921bd48a813a49e8c948
+DU-126-5,126,5,168.02,2A,Irbinskoye,Russia,54 00 N,92 32 E,Iron,Hydrothermal,"Ariunbileg and others, 2003.",b9965f853a0ea14db0fbf8b8305e303dd5845efd72818e884be622c2330604b2
+DU-126-6,126,6,186.02,2A,Irkineeva River,Russia,59 30 N,98 15 E,Copper,Sedimentary,"Cox and others, 2003.",40b01a5086fe78dfd3fedd69c01ea9e12b15eb1050c6a9956e8f4471d574cd5d
+DU-126-7,126,7,204.02,2A,Irkutsk Amphitheater,Russia,58 00 N,107 30 E,Copper,Sedimentary,"Cox and others, 2003.",5089f2d86418f25cb60bc6ebef15a55d4484e1547ad1b71f4bdcbd107a169726
+DU-126-8,126,8,222.02,2A,Iskinskoe (Askum),Russia,53 24 30 N,140 26 12 E,Aluminium,Hydrothermal,"Ariunbileg and others, 2003.",f5e6eec5dda5cce5b9d8eeef48b0d94cc9f208855ff18e7fec912161fbc029e4
+DU-126-9,126,9,240.02,2A,Iultin,Russia,67 51 25 N,178 43 36,"Tin, Tungsten",Hydrothermal,"Nokleberg and others, 1997.",99faaeab505938832185265a16e117bcfa697ec8394dd0785dd83b52f6aac49f
+DU-126-10,126,10,259.04,2A,Izluchinsk,Russia,67 36 N,86 45 E,Copper,Sedimentary,"Cox and others, 2003.",beee1f2f82ec63f73aac5ebd164f226f423852175dd8746d85c6b3add8eee03d
+DU-126-11,126,11,277.04,2A,Jaryshol,Russia,51 27 N,88 09E,Iron,Hydrothermal,"Ariunbileg and others, 2003.",d8ba216bd298c2b71f80091fd687ecc24bcefc9cc498e17c8d775c1c6c1fd1df
+DU-126-12,126,12,295.04,2A,Jubileinoye,Russia,51 00 N,81 41 E,"Zinc, Lead, Copper",Hydrothermal,"Ariunbileg and others, 2003.",4cc9ec7e11207b22bb3b3337fa60ac2d53284f1965ceef74fde22894dac5e0a8
+DU-126-13,126,13,313.04,2A,Julietta,Russia,61 10 N,153 59 E,"Gold, Silver",Hydrothermal,"Nokleberg and others, 1997.",f78614724257248f33c631f8894a5b7b81a06524d0f4fd4a12adce1f7180c013
+DU-126-14,126,14,331.04,2A,Kachkanar,Russia,58 40 N,59 29 E,"Iron, Vanadium",Igneous,"Kirkham and Rafer, 2003.",142b9c57b7b3f41b45dd662b952384211fd461baf6db90b77fdfe64e36df93b9
+DU-126-15,126,15,349.04,2A,Kalgutinskoye 1,Russia,49 14 N,88 02 E,"Tungsten, Molybdenum",Hydrothermal,"Ariunbileg and others, 2003.",2edc7d54796ecda8971a4075f44cc4e7e804b1e223f2c1e1adfbaa52564ff875
+DU-126-16,126,16,367.04,2A,Kamo River,Russia,60 30 N,97 30 E,Copper,Sedimentary,"Cox and others, 2003.",4c79e77de9f82e81a0dc0f426d9ed30ddc6ab13fe3fdf5934240e74cc00ed45a
+DU-126-17,126,17,385.04,2A,Kamyshenskiy Baikitik,Russia,61 33 N,93 09 E,Iron,Hydrothermal,"Ariunbileg and others, 2003.",652176c0f2700146b3f00266b93b68268205d38084114c3e1f2e79b4edf884bd
+DU-126-18,126,18,403.1,2A,Kan-Taseyeva Basin,Russia,57 30 N,95 00 E,Copper,Sedimentary,"Cox and others, 2003.",d1f7fca8194e9285090e2d8c011c410abec38e96bfabb913487426a4c879043b
+DU-126-19,126,19,421.1,2A,Kandrykul,Russia,55 25 N,53 00 E,Copper,Sedimentary,"Cox and others, 2003.",82dd9b1273dd4edecf6acfe4893ea68223afaf3f0a7278ad7a6d96f988b682b0
+DU-126-20,126,20,439.1,2A,Kapaevskoye 2,Russia,58 31 N,103 45 E,Iron,Hydrothermal,"Ariunbileg and others, 2003.",47186cdb16c19f4cefe40186b8dcb3cde72c36283051d32d5c63eea62483ca3f
+DU-126-21,126,21,457.1,2A,Karalveem,Russia,68 10 45 N,166 09 14 E,"Gold, Tungsten",Hydrothermal,"Nokleberg and others, 1997.",dce73704a284cccc3769dd48c4180d3cc4c48ca531e70b8389dad2a9da358f24
+DU-126-22,126,22,475.1,2A,Karamken,Russia,60 22 8 N,150 50 53 E,"Gold, Silver",Hydrothermal,"Nokleberg and others, 1997.",368e1db12206d0064db27505b913ba56ac5a36ff2c278dd3a03d2a52a6c38759
+DU-126-23,126,23,493.1,2A,Kargala,Russia,51 45 N,56 51 E,Copper,Sedimentary,"Cox and others, 2003.",618bab79a388801b7a2d88be7486ca1e82efe803ac502a9b2cdac13fdd7ea7d3
+DU-126-24,126,24,511.1,2A,Katanga-Chadobets,Russia,59 30 N,100 45 E,Copper,Sedimentary,"Cox and others, 2003.",cdae42fcc8dae7d45b3c6e7045e8c6866b0515d0770ac677cde918ff506e6fad
+DU-126-25,126,25,529.1,2A,Kavakta,Russia,55 53 N,125 22 E,"Phosphorus, Titanium, Iron",Igneous,"Ariunbileg and others, 2003.",cb4e470a20ae5e113a2d091063bee891714b40fafd4c81c52248bc856d05ad7a
+DU-126-26,126,26,547.1,2A,Kazskoye,Russia,53 04 N,87 22 E,Iron,Hydrothermal,"Ariunbileg and others, 2003.",442bd3ec7e49edbf64751ee36c227b7ab319c67a77d43826aea73a23bf86b7be
+DU-126-27,126,27,565.1,2A,Kazyngol,Russia,51 00 N,90 00 E,Copper,Sedimentary,"Cox and others, 2003.",bef855166699477a78966a82828c228736568abbf95617fff77a093069621f27
+DU-127-1,127,1,96.02,2A,Khakandzhinskoe (Khakandzha),Russia,60 01 35 N,142 35 32 E,"Gold, Silver",Hydrothermal,"Nokleberg and others, 1997.",bffebae11f0ae03de8b512380b18e34587e24b620484a1809c6595726fe05880
+DU-127-2,127,2,125.0,2A,Kharlinskoye,Russia,50 32 15 N,96 35 00 E,Aluminium,Igneous,"Ariunbileg and others, 2003.",51ee572b9a8d18448f035320577360a7c68a79b8aebf0fdd35410f2d98cd6ce5
+DU-127-3,127,3,143.0,2A,Kharlovskoye,Russia,51 39 7 N,82 54 21 E,"Iron, Titanium, Vanadium",Igneous,"Ariunbileg and others, 2003.",8a85a0358fa2fd30b798ca466b4f3ae33e084a6f8d28970a65021a2c265aac78
+DU-127-4,127,4,161.0,2A,Khibiny,Russia,67 52 N,33 35 E,"Phosphate, Zirconium, Niobium, Rare Earth Elements",Igneous,"Kirkham and Rafer, 2003.",bb1bbdae0090a54bcb2bd0d1db4ada6eb92bc44187feb91f01792c63ee66942b
+DU-127-5,127,5,190.04,2A,Kholodninskoye,Russia,56 13 N,109 49 E,"Lead, Zinc",Igneous,"Ariunbileg and others, 2003.",7af9f20c99f7efec7498e3319dcdabf7664220b6cfb28014faab9e0d320d174f
+DU-127-6,127,6,208.04,2A,Khotoidokh,Russia,66 26 50 N,141 08 39 E,"Lead, Zinc, Silver, Copper, Gold, Barium",Hydrothermal,"Ariunbileg and others, 2003.",ac308b5a20fea32e3b7161cc2613b6b094728b17751dbd012e1d735aca9dfdf1
+DU-127-7,127,7,237.02,2A,Kirov Region,Russia,58 20 N,49 50 E,Copper,Sedimentary,"Cox and others, 2003.",9aafa7518ff5f965ee2ef2ecdb72ae3ae146b1335b5e74311f91b80841aa5faf
+DU-127-8,127,8,255.02,2A,Kirovskoe,Russia,54 19 00 N,124 25 40 E,Gold,Igneous,"Ariunbileg and others, 2003.",96ce2cbde5421a4e345b14619b5e610a68e23549e2c09875b2c72c1b2ce42bb0
+DU-127-9,127,9,273.02,2A,Kiyalykh-uzen,Russia,54 03 N,89 34 E,Copper,Igneous,"Singer and others, 2002.",eb8abf501fa8fcb231c1d9154ff7fb26245f825623973c08a0a5b44658790b3a
+DU-127-10,127,10,291.02,2A,Kolpashevskoye,Russia,57 39 37 N,82 44 24 E,"Iron, Vanadium",Sedimentary,"Ariunbileg and others, 2003.",c2952b571c83712fb07210de87ba728616ccbd4314ddd38c86b5a4d27a3bbb3e
+DU-127-11,127,11,309.09,2A,Kondyor,Russia,57 32 44 N,134 37 55 E,Platinum,Igneous,"Ariunbileg and others, 2003.",d2b30b91faba3598415efafe2fdd70a7a047f23ea57588dbb982a6c58862e6ed
+DU-127-12,127,12,327.09,2A,Korbalihinskoye,Russia,51 11 05 N,82 13 00 E,"Zinc, Lead, Copper",Hydrothermal,"Ariunbileg and others, 2003.",56edb505c4ac9bd2e488df03a36fd15eee2cdca75bfea7f4d64f93fb8fda732d
+DU-127-13,127,13,345.09,2A,Kostamuksha,Russia,64 43 N,30 30 E,Iron,Sedimentary,"Kirkham and Rafer, 2003.",c198344ec1f7e335210e40b3e856944ea0b4fee883d92b5ad7adacbdd6ebc49e
+DU-127-14,127,14,363.09,2A,Kovdor,Russia,67 34 N,30 24 E,"Iron, Phosphate",Igneous,"Troitsky and others, 1998",885b4fc8dd175d460e158abf3f0480f51fc0142e4ab449c5bb04d7bf3cbf1b2d
+DU-127-15,127,15,381.08,2A,"Krasnaja Shapochka, Severnoe",Russia,60 09 51 N,59 57 32 E,Aluminium,Sedimentary,"Natapov and others, 2000.",1ed8fc88ecce7675f5105228cb86116530176a7724ddefecb8df663511d9cfa0
+DU-127-16,127,16,410.06,2A,Krasnogorskoe,Russia,48 21 52 N,142 7 30 E,Copper,Igneous,"Singer and others, 2002.",ccb91a33f3ece958a993d97f747c4e248118d01faf80c1965df6c94a1a5a21eb
+DU-127-17,127,17,428.06,2A,Krasnoye,Russia,57 30 N,121 00 E,Copper,Sedimentary,"Cox and others, 2003.",2ee8a412c668e0b36e9387b33e0b029564606717e29112e437ae4e5404666e7a
+DU-127-18,127,18,446.06,2A,Kti-Teberda,Russia,43 27 0 N,41 28 0 E,Tungsten,Hydrothermal,"McFaul and others, 2000.",07b0a2895045682b5e620ec796bdd5a40337ac3e12cc74e1063a2d1229e919f2
+DU-127-19,127,19,464.06,2A,Kubaka,Russia,63 51 11 N,160 02 26 E,"Gold, Silver",Hydrothermal,"Kirkham and Rafer, 2003.",ab99f2ae7dede418cb1dd152b82e1df769a8b53d92d5cd6621b90e3089eaaec2
+DU-127-20,127,20,482.06,2A,Kukenei,Russia,69 07 48 N,174 05 27 E,"Tin, Silver, Copper, Lead",Hydrothermal,"Nokleberg and others, 1997.",e4aaf109b232ae1ca2fba6836addd44b834dd66c96fa1e749e4d4b0468665468
+DU-127-21,127,21,500.12,2A,Kumroch,Russia,55 39 52 N,161 09 53 E,"Gold, Silver, Copper, Lead, Zinc",Hydrothermal,"Nokleberg and others, 1997.",4f6b30d17c2845c895db1f9d2bf24d5abfa7b35733f929a6831e050eceac5fc4
+DU-127-22,127,22,518.12,2A,Kunarev,Russia,63 24 06 N,150 55 22 E,"Lead, Zinc, Copper, Silver",Hydrothermal,"Nokleberg and others, 1997.",270f54bbcef3c1d51a387ba43ab1d8ed49cc93e41a9938110e275c04bbeab853
+DU-127-23,127,23,536.12,2A,Kupol'noe,Russia,63 31 23 N,144 28 16 E,"Silver, Tin",Igneous,"Natapov and others, 2000.",6e36459df5a6eaae22be71363df68ae8e75fcbe94b2ce709126041a7701ef5c5
+DU-127-24,127,24,554.12,2A,Kurpandzha,Russia,63 31 24 N,137 00 59 E,Copper,Sedimentary,"Ariunbileg and others, 2003.",513ee64e8dcc3dd86a88a0937d28077db2b1a04e8ab74b4e7b1ba5434cd4a3ca
+DU-128-1,128,1,96.02,2A,"Kurun-Agalyk, Njuchcha, Nera, Zenit",Russia,64 33 45 N,144 24 0 E,Gold,Surficial,"Natapov and others, 2000.",328460e5631ab8ce7683b8ce728dfaf2f1b971d5a5b49d348a78e2bb4a3f4449
+DU-128-2,128,2,125.0,2A,Kurun-Uryakh,Russia,58 37 01 N,137 11 02 E,Gold,Surficial,"Ariunbileg and others, 2003.",589de69ee72c9b99c0cd0e124b4f83f991f62ef99ef9bdda29e3bc9e13a11baf
+DU-128-3,128,3,143.0,2A,Kyuchyus,Russia,69 47 57 N,134 45 16 E,"Gold, Mercury, Antimony",Hydrothermal,"Ariunbileg and others, 2003.",435652d8ff7558b104425718a925fcd2e25e462ab050b2fc523553365afc61b2
+DU-128-4,128,4,161.0,2A,Kyzyk-Chadr,Russia,52 56 N,96 47 E,Copper,Igneous,"Singer and others, 2002.",08bf07e9d0055a8f2d0f45b95b753afdc93073946bcd58869ca7fa7b386ec8c8
+DU-128-5,128,5,179.0,2A,Laba,Russia,44 39 N,40 44 E,Manganese,Sedimentary,"Kirkham and Rafer, 2003.",da7d878e4db19db6e7470a3f3657ad4bd32e9e7087366797f95b12f254baa8a4
+DU-128-6,128,6,197.0,2A,Lavrenovskoye,Russia,54 09 N,88 16 E,Iron,Hydrothermal,"Ariunbileg and others, 2003.",0f3d23d93eaae63ae65089f427c65e2d593e071bfd3f8c9063122faced10b62e
+DU-128-7,128,7,215.06,2A,Lazurskoye,Russia,51 06 N,82 25 E,"Lead, Zinc",Hydrothermal,"Ariunbileg and others, 2003.",549760e86d127c1cf726505240dafaf546f9a985db4210ed8966bffbe8e6540a
+DU-128-8,128,8,233.06,2A,Lebedinskoe 2,Russia,60 54 15 N,102 41 13 E,Gold,Hydrothermal,"Natapov and others, 2000.",4028d4f4f2ec16350d02d1aadc87cb6e2ab9420cc5f3344cb379f9ad79b310c6
+DU-128-9,128,9,251.06,2A,Lednikovy-Sarmaka,Russia,52 34 N,134 41 E,"Tungsten, Copper",Hydrothermal,"Ariunbileg and others, 2003.",46dcb41a1170c00cc268fb2affa9791b61777e6c1636cd9923cc3d39ae417dd5
+DU-128-10,128,10,269.06,2A,Lekyntelbei,Russia,67 52 N,66 20 E,"Copper, Molybdenum",Igneous,"Singer and others, 2002.",7efef671d200aa0f4e96ab53dd2c22c9df8bd003b293dc25b4c7b2c25824024d
+DU-128-11,128,11,287.06,2A,Lena,Russia,60 09 21 N,114 05 24 E,Copper,Sedimentary,"Cox and others, 2003.",fabecca41ec409557bec860a65777091188bf4ba740225abbefa034d48fb73f0
+DU-128-12,128,12,305.06,2A,Lendakhskoye,Russia,59 08 N,93 33 E,Iron,Hydrothermal,"Ariunbileg and others, 2003.",996957ec6ed987f14dd6df3d4453b99c82cf1dd5a32e2d9c2b0d8ad01d94fa61
+DU-128-13,128,13,323.06,2A,Lermontovsky,Russia,46 56 44 N,134 27 24 E,"Tungsten, Gold",Hydrothermal,"Ariunbileg and others, 2003.",ede6b64311e1ed9cb152639f5f02701bcefeceee94a82bd3c416846031cfabfb
+DU-128-14,128,14,341.06,2A,Levoberezhnoye,Russia,58 35 30 N,98 22 00 E,Iron,Hydrothermal,"Ariunbileg and others, 2003.",66b6d8d1235ba98ccda74b5e7b965095f4669d8ed723c5aab5ef59e7ff41e312
+DU-128-15,128,15,359.06,2A,Log No. 7,Russia,58 45 59 N,59 28 21 E,"Platinum, Gold",Surficial,"McFaul and others, 2000.",599d1e769e4643ee02fcee0974c9366e9906d86828553174e01f45ca1808804f
+DU-128-16,128,16,377.06,2A,Lovozero,Russia,67 47 N,34 45 E,"Rare Earth Elements, Tantalum, Beryllium",Igneous,"Kirkham and Rafer, 2003.",8a4ff131b137fb77a5c7871eaf46861ebb1d15f5dde0c1e9f046031031c14f3b
+DU-128-17,128,17,406.1,2A,Lunnoe 1,Russia,63 23 N,155 12 E,"Silver, Gold",Hydrothermal,"Kirkham and Rafer, 2003.",68abd99ab06915061c5bc05c205ab597c9960d6724967561c9c804077fd08634
+DU-128-18,128,18,424.1,2A,Magnitogorsk district,Russia,53 25 N,59 09 E,"Iron, Cobalt",Hydrothermal,"Herrington, 2004.",090d9b779bd3c97c18600f27152bd2f01755ac49894365a456508e44fef61158
+DU-128-19,128,19,442.1,2A,Maimakanskoe,Russia,55 37 11 N,134 29 42 E,"Titanium, Phosphorus",Igneous,"Ariunbileg and others, 2003.",fd50b4445217661b69acbe730bc1fd9e0cbbe2e0d01cdc1cb914691be2388bcd
+DU-128-20,128,20,460.1,2A,Maiskoe,Russia,69 02 22 N,173 43 46 E,"Gold, Arsenic, Antimony, Silver",Hydrothermal,"Nokleberg and others, 1997.",e25324f3904821512e40089d39b069a9f67d9f9baece15477da06cd3b0e99d6b
+DU-128-21,128,21,478.1,2A,Malaia Prostokischenka,Russia,58 49 39 N,59 25 06 E,"Platinum, Gold",Surficial,"McFaul and others, 2000.",4b2eeb7ef1d37023e04aecd4510bafa16fccb14b463613d796d2f24a927b9346
+DU-128-22,128,22,496.1,2A,Malokhingansky district,Russia,49 10 N,130 55 E,Gold,Surficial,"Ariunbileg and others, 2003.",d6899ffaf5bec2d05b192336893f2ce31f3895ae44b869f122c56fa8925bda92
+DU-128-23,128,23,514.1,2A,Malokos,Russia,53 45 N,108 00 E,Copper,Sedimentary,"Cox and others, 2003.",efcf64075ac3e40e22e78da1086e6e323d15aa692fca4b3367ce3b89829c8647
+DU-128-24,128,24,532.1,2A,Malomyr,Russia,53 7 18 N,131 30 56 E,Gold,Hydrothermal,"Ariunbileg and others, 2003.",97db4d17a8da3a73be6c52dcd704685cc79f75b88332e56121887c797885226b
+DU-128-25,128,25,550.1,2A,Mangazeika 1,Russia,65 46 07 N,130 34 40 E,"Lead, Silver, Zinc",Hydrothermal,"Ariunbileg and others, 2003.",4434635b3b83f95e594e049b361fd9010b1663a5e025282c9615cc114cead9a1
+DU-129-1,129,1,96.02,2A,Mikhailovsky,Russia,52 18 N,35 23 E,Iron,Sedimentary,"Kirkham and Rafer, 2003.",21d456b43ec2fa6ef521e3f2a4f0e8f6948bb65ee7ed5ab7b30cd16d2c963ade
+DU-129-2,129,2,114.02,2A,Monchegorsk,Russia,67 53 N,32 50 E,"Nickel, Copper",Igneous,"Kirkham and Rafer, 2003.",334f144b8dbd7372a833a9f5762d0a5d50a036edc3901917518c71e1f236ddb1
+DU-129-3,129,3,132.02,2A,Mount Sauri Pe,Russia,68 00 N,66 50 E,Copper,Sedimentary,"Cox and others, 2003.",32bcaddcd67faf1bc47340c42ceb7367ac99c1b181850733a1a8665f0a86312c
+DU-129-4,129,4,150.02,2A,Nakhtandjin (Lora),Russia,59 24 41 N,153 28 49 E,"Copper, Molybdenum",Igneous,"Nokleberg and others, 1997.",231ff895846321c899cb2084b9d148370a2470aaf0c7104936a1dd85dd62d08d
+DU-129-5,129,5,168.02,2A,Naminga Suite,Russia,56 00 N,117 00 E,Copper,Sedimentary,"Cox and others, 2003.",a3cbe81043e96a07bbdea2523910237b67ca7b2682374f10aef694297568ff3a
+DU-129-6,129,6,186.02,2A,Natalka,Russia,61 39 22 N,147 41 04 E,Gold,Hydrothermal,"Nokleberg and others, 1997.",11742ed2f37c28621f46ba5bdae909af38f36b5c5bfdf440de5f3971b5ff169b
+DU-129-7,129,7,204.02,2A,Nerjundinskoye,Russia,58 50 N,103 48 E,Iron,Hydrothermal,"Ariunbileg and others, 2003.",1a4f8c8d9603385a2a62ff557755827902df58573432caddda64684eab28be43
+DU-129-8,129,8,222.02,2A,Netchen-Khaya,Russia,61 42 14 N,151 32 15 E,"Gold, Molybdenum, Bismuth",Igneous,"Nokleberg and others, 1997.",4527d1ae732e00b3e836fdffd1f1c59210bab5e85bd08a1e598b4c19fc2de905
+DU-129-9,129,9,240.02,2A,Nezhdaninka,Russia,62 33 41 N,139 18 34 E,"Gold, Silver",Hydrothermal,"Ariunbileg and others, 2003.",c6298fb61f8d46a99656d347654d00d5563ea67c10c8cb273bf510d943e86e5c
+DU-129-10,129,10,258.02,2A,Niasma River,Russia,58 57 17 N,59 35 58 E,"Platinum, Gold",Surficial,"McFaul and others, 2000.",5ef3c7410b660c9712566106aac7197ecc76516b5d31658ff6df5a76f9d54461
+DU-129-11,129,11,276.02,2A,Nidysei Syncline,Russia,65 15 N,60 00 E,Copper,Sedimentary,"Cox and others, 2003.",2928b8fc0679a4611f7cd0fe5a420c0407d851150d75ed00deb9ae97a7847d5f
+DU-129-12,129,12,294.02,2A,Nizhne-Angarskoye,Russia,58 16 N,94 33 E,Iron,Sedimentary,"Ariunbileg and others, 2003.",da7d182d7dd200ecbce7e81626293c672087eb0a0f8a9a54fd26bfa058922125
+DU-129-13,129,13,312.08,2A,Nizhne-Kjuchusskoe,Russia,69 46 18 N,134 45 42 E,"Gold, Antimony, Mercury",Hydrothermal,"Natapov and others, 2000.",676449848c4ddeb9f1426932c6e445dc98029304c1e4f20ee00384f54b6f5411
+DU-129-14,129,14,330.08,2A,Nizhne-Lakur-skoye 1,Russia,60 01 N,101 33 E,Iron,Hydrothermal,"Ariunbileg and others, 2003.",fcd7879185bd4781e504e8e5f4c110ae6131dc8de335f076cf5a6f13d503feab
+DU-129-15,129,15,348.08,2A,Nizhnenyukzinsky district,Russia,56 28 N,122 01 E,Gold,Surficial,"Ariunbileg and others, 2003.",d6b508de9be700d2188ad04c82e1f36b06a99d24dbb95154de589cca07261bea
+DU-129-16,129,16,366.08,2A,Noril'sk-Talnakh,Russia,69 20 N,88 06 E,"Platinum Group Elements, Nickel, Copper, Cobalt, Gold",Igneous,"Kirkham and Rafer, 2003.",9ce32c3dc947b1e90e83a1bfd9289cf440a40e65963e6538d84d795b69e12ab7
+DU-129-17,129,17,395.06,2A,Novonikolaevsk,Russia,53 14 N,60 34 E,Copper,Igneous,"Singer and others, 2002.",2ad9607b45584e1ccb47faf9230576c64b73fecba1f29954e23c7cca2e89fbc7
+DU-129-18,129,18,413.06,2A,Odinochnoye,Russia,54 12 N,93 05 E,Iron,Hydrothermal,"Ariunbileg and others, 2003.",70b1f76962db0a83bfd75845862c4e8c4e2e1961d0c4ea1be817d6b76fd1d5da
+DU-129-19,129,19,431.06,2A,Okhotsk,Russia,59 44 21 N,143 26 34 E,Gold,Surficial,"Ariunbileg and others, 2003.",c8365e199681cd34fca6274c9f7fa8e60af283c300cdca907b1768e52a319df6
+DU-129-20,129,20,449.06,2A,Olcha,Russia,64 56 52 N,156 26 28 E,"Gold, Silver, Mercury, Copper, Molybdenum",Hydrothermal,"Nokleberg and others, 1997.",b55aea3fbb6aa9c6ecfaab03c5539c580819c7ce92627666cf6cc34da7f0f5e5
+DU-129-21,129,21,478.1,2A,Olekma Branch,Russia,57 20 N,119 55 E,Copper,Sedimentary,"Cox and others, 2003.",ed958c0407de5ba7f3d6c08e7b88000ba2e56160fe41b559f6453e4063ced799
+DU-129-22,129,22,496.1,2A,Olenegorskoye,Russia,68 16 N,33 5 E,Iron,Sedimentary,"Kirkham and Rafer, 2003.",95a936a77084d5397440e1a2ca28df4e4d577ba991548b9a6e1504a96e48ba36
+DU-129-23,129,23,514.1,2A,Olympiada,Russia,59 52 00 N,92 53 E,"Gold, Antimony",Sedimentary,"Safonov, 1997.",eeabe44bfde41dbdb9ad97c7646a8db013c0ef2e0b1f8074aefaed73c5ef429c
+DU-129-24,129,24,532.1,2A,Organovskoye,Russia,61 00 N,92 25 E,Iron,Hydrothermal,"Ariunbileg and others, 2003.",28ed8ff2ac4bf33cb1e7a69ae9161177f12632a4812973570ac33543a5492ea9
+DU-129-25,129,25,550.1,2A,Orlovskoe,Russia,51 02 44 N,114 44 23 E,"Copper, Zinc",Hydrothermal,"Seltmann and others, 2003.",5f1def216fa3731e912a671ac7d3ad3c8f9231bcc6aacd84c90b5ad5ad139c54
+DU-130-1,130,1,96.02,2A,Osennee,Russia,50 25 46 N,135 55 59 E,"Copper, Molybdenum, Silver",Igneous,"Singer and others, 2002.",85fa7f25ef0d3d11f09ffed1d5a5f5b7b6a87e250d58457c971cc7394ef31d6b
+DU-130-2,130,2,114.02,2A,Pad-Yaga Musyur Range,Russia,67 30 N,65 30 E,Copper,Sedimentary,"Cox and others, 2003.",9164475fc6913800423ff14d5af93fd886e2d982a48f0cd29922865788589060
+DU-130-3,130,3,132.02,2A,Padyagin,Russia,67 00 N,65 00 E,Copper,Sedimentary,"Cox and others, 2003.",c484e79469027dc0bc453127a0866d00c692d23bb70b8e5e53c79206fba59861
+DU-130-4,130,4,150.02,2A,Parabel-Chuzikskoye,Russia,58 27 04 N,80 54 15 E,"Iron, Vanadium",Sedimentary,"Ariunbileg and others, 2003.",3eb5080f89342945a4e77d48f1b7e76e60863d497c6f754354306570c2bb8769
+DU-130-5,130,5,168.02,2A,Pavlik,Russia,61 35 59 N,147 46 47 E,Gold,Hydrothermal,"Nokleberg and others, 1997.",d73926e11b5a0dc23cea883584529885af6365764c48b546576308e8f6f8f10e
+DU-130-6,130,6,186.02,2A,Pechenga,Russia,69 34 N,30 44 E,"Nickel, Copper, Cobalt, Platinum Group Elements",Igneous,"Kirkham and Rafer, 2003.",83393175f635c8152b535ec7a36e41c2037947063bf686b989bda9f58d77892e
+DU-130-7,130,7,215.06,2A,Perm Vyatka,Russia,56 30 N,50 45 E,Copper,Sedimentary,"Cox and others, 2003.",cac265d352f1c51273650ce1273ccb7afae957b53107eb1224def16241f6cefc
+DU-130-8,130,8,233.06,2A,Peschanka,Russia,66 21 58 N,164 31 58,"Copper, Molybdenum, Gold, Silver",Igneous,"Singer and others, 2002.",47c820b30c4363c5cf4003e872aca5ce32ed0a26635e644a088a9fdbe5efbf6c
+DU-130-9,130,9,252.03,2A,Pikhtovoye,Russia,58 31 N,99 06 E,Iron,Hydrothermal,"Ariunbileg and others, 2003.",31f8e9000ae1ab9a02ccdf65d206275719d0210c971a58a88b5ab325a8d99106
+DU-130-10,130,10,270.03,2A,Pioneer,Russia,53 27 N,126 27 E,Gold,Igneous,"Ariunbileg and others, 2003.",eb5889771d6f956d5c40f8b104398b48f63b405c17f6cbb0b8114c0dcbcd2f16
+DU-130-11,130,11,288.03,2A,Podolska,Russia,52 09 N,58 30 E,"Copper, Zinc, Lead, Gold, Silver",Hydrothermal,"Herrington, 2004.",1dd2b50cf69c504571a5f48ff1ec167395f1ccad08a90d724c0e32aebe495e98
+DU-130-12,130,12,317.07,2A,Pokrovskoe,Russia,53 21 07 N,126 21 51 E,"Gold, Silver",Hydrothermal,"Ariunbileg and others, 2003.",c6cbdbfaf01b206027fa6242f36a581755af1c38bf8d9fdead46e4f1912b9055
+DU-130-13,130,13,335.07,2A,Prognoz,Russia,65 44 40 N,133 12 08 E,"Silver, Lead",Hydrothermal,"Ariunbileg and others, 2003.",ddda4118e2e415e6a9ee2941493db5d59f319742ae1d1a552a1c81045f6eb00d
+DU-130-14,130,14,353.06,2A,Pyrkakai,Russia,69 33 27 N,171 57 01 E,"Tin, Tungsten, Gold, Silver, Zinc, Copper, Lead, Bismuth",Igneous,"Nokleberg and others, 1997.",816312010c68758a400085d35f388794cd1fef4970fdf0784c91af8ead8f159d
+DU-130-15,130,15,382.04,2A,Pyrkakai,Russia,69 33 27 N,171 57 01 E,"Tin, Tungsten, Gold, Silver, Zinc, Copper, Lead, Bismuth",Igneous,"Nokleberg and others, 1997.",816312010c68758a400085d35f388794cd1fef4970fdf0784c91af8ead8f159d
+DU-130-16,130,16,411.08,2A,Rodnikovoe,Russia,52 50 25 N,158 16 00 E,"Gold, Silver",Hydrothermal,"Nokleberg and others, 1997.",db5ec3bc45c855f082a225ed7a5047b92f141b6e5100f55e0275f46e918572b8
+DU-130-17,130,17,429.08,2A,Rubtsovskoye,Russia,51 28 N,81 30 E,"Copper, Zinc, Lead",Hydrothermal,"Ariunbileg and others, 2003.",715f1e9bed6cca904e59e36b7cf24586a17d1bdf5b2929ea9e154f71b41010dd
+DU-130-18,130,18,447.08,2A,Rudnii,Russia,67 50 N,86 48 E,Copper,Sedimentary,"Cox and others, 2003.",94d8528833c36a0b10806393a7b8644b46c8e2fa6f1c4df965df30e497c11798
+DU-130-19,130,19,465.08,2A,Safyanovska,Russia,57 13 N,61 19 E,"Zinc, Lead, Copper",Hydrothermal,"Herrington, 2004.",d6898f1cb62e59815973ea26c67086a5e9c0989ec8e17ceb6295dc1c970f0463
+DU-130-20,130,20,494.06,2A,Sakmara,Russia,52 00 N,55 20 E,Copper,Sedimentary,"Cox and others, 2003.",51b47a5a4af7a26ab40c7f6b4aa0f1d948e0e54df7af0680998cec0288af5360
+DU-130-21,130,21,512.12,2A,Salairskoye,Russia,54 14 N,85 47 E,"Lead, Zinc, Silver, Gold",Hydrothermal,"Ariunbileg and others, 2003.",6f3f8320fde460e9018101551ae1e641b10a64129f647b22bfd0e7aef5b62fa1
+DU-130-22,130,22,530.12,2A,Salavat,Russia,53 06 N,57 30 E,Copper,Igneous,"Singer and others, 2002.",2c3b131e04797ca63ea5c57dec877c18bdbe28e59382989903df63a06210a4cd
+DU-130-23,130,23,548.12,2A,Salmysh,Russia,52 30 N,55 07 E,Copper,Sedimentary,"Cox and others, 2003.",416c44cbca5a31fbe057dd5ea1fb862ffd71bf4cb564b7020e8acc0014479db6
+DU-130-24,130,24,566.12,2A,Sarylakhskoe,Russia,64 24 08 N,142 24 31 E,"Gold, Antimony",Hydrothermal,"Nokleberg and others, 1997.",892876b2154b14a98cbcd87d6902a75009aaf144c311bb5600db92d5d9ea42e0
+DU-131-1,131,1,96.02,2A,Sebl'yavr Carbonatite Complex (Seblyavr),Russia,68 43 N,32 08 E,"Rare Earth Elements, Phosphate",Igneous,"Kogarko and others, 1995.",539ab84700c467554102e564b704542b964637c0f3bce75eca0b80607105c5b9
+DU-131-2,131,2,125.0,2A,Sentachan,Russia,66 27 06 N,137 03 08 E,"Gold, Antimony",Igneous,"Natapov and others, 2000.",b987b5b5070c28ee8b784a868919bc1ba3c63e63a4d8187f757da5b6669288ab
+DU-131-3,131,3,143.0,2A,Sheregesh,Russia,52 33 N,87 34 E,Iron,Hydrothermal,"Ariunbileg and others, 2003.",c88697fadbbca79d81ecb0fa113db26d1b3fedc18ce9493aeedf2a57cd62f9eb
+DU-131-4,131,4,161.0,2A,Sherlovogorskoe,Russia,50 35 24 N,116 6 32 E,"Tin, Beryllium",Igneous,"Natapov and others, 2000.",891e5a564b4867e14a9198e3a72857e0731b953a1c07349f7dbec407108cbc04
+DU-131-5,131,5,179.0,2A,Shkolnoe,Russia,61 27 32 N,148 48 09 E,"Gold, Bismuth, Telleurium, Silver",Igneous,"Nokleberg and others, 1997.",8d0b30ac56e54de4349028d51fbf9a1ef5ebb03ed714cbe27933d86b8f710016
+DU-131-6,131,6,197.0,2A,Sibay,Russia,52 41 N,58 38 E,"Copper, Zinc, Lead, Gold, Silver",Hydrothermal,"Herrington, 2004.",afda84fde0a1ed59f54063913804dedeb5fa6e7d50e69b38d49d6abb3344c4a7
+DU-131-7,131,7,215.06,2A,Sinyukhinskoye,Russia,51 55 N,86 41 E,Gold,Hydrothermal,"Ariunbileg and others, 2003.",15c3b988c03cbd0900e625035d6fefe8b9b00e2e0ae967ed96e2c0c56e9560f4
+DU-131-8,131,8,233.06,2A,Skalistoe,Russia,54 27 38 N,111 16 22 E,Copper,Igneous,"Singer and others, 2002.",a868770f9ca4ec276f553fb59dd564d1582f22d82df3025313e2c8ed42bddd36
+DU-131-9,131,9,251.06,2A,Smirnovskoe,Russia,44 41 27 N,135 16 20 E,"Molybdenum, Tungsten",Hydrothermal,"Seltmann and others, 2003.",71c56343fedba5a5770360c369002acc9b6ca316dc590ed4fce684a90bfd2cc6
+DU-131-10,131,10,269.06,2A,Sokolovskoe,Russia,56 24 27 N,95 57 21 E,Iron,Hydrothermal,"Seltmann and others, 2003.",fdd0f695a05c826f7369ccc2fdaf79570772be13720ba816997273b2b34b808e
+DU-131-11,131,11,287.06,2A,Solovyevskii Log,Russia,57 38 27 N,59 47 47 E,"Platinum, Chromium",Surficial,"McFaul and others, 2000.",fbd6466460796679825af65780fad933e9f2169e3b293daed67464bcb4eef149
+DU-131-12,131,12,305.06,2A,Sorskoe,Russia,54 00 47 N,90 07 39 E,"Molybdenum, Copper",Igneous,"Natapov and others, 2000.",9b9b31dc7166a6bd5de6dc3e17e5565888691ec10da2322b64808b75b1b89053
+DU-131-13,131,13,323.06,2A,South Muya Range,Russia,57 15 N,113 30 E,Copper,Sedimentary,"Cox and others, 2003.",3507cc5bfeaa0a8900007af80491c7264666b245bcb7d2d2064f14f760bab36a
+DU-131-14,131,14,341.06,2A,Sovetskoe,Russia,60 21 13 N,93 01 19 E,Gold,Hydrothermal,"Natapov and others, 2000.",5c012630c76e0d1707487ec5fdf79a999d5bc7b303d7ee089d50a94ea2cf9c4b
+DU-131-15,131,15,359.06,2A,Srednee,Russia,69 19 15 N,145 12 01 E,"Lead, Zinc",Hydrothermal,"Ariunbileg and others, 2003.",61372d7ea79b4d2d2d9e83249939b984b9decf29bf57c6418ebd4fda25e6d0c5
+DU-131-16,131,16,377.06,2A,Srednenuykzhinsk,Russia,54 53 N,124 15 E,Gold,Surficial,"Ariunbileg and others, 2003.",818bd67fa6cbf23e1f5b83956e5dac7415f6c945f9d39b0494cfc4612ad43416
+DU-131-17,131,17,395.06,2A,Stepanoff Log,Russia,57 27 56 N,58 48 00 E,Platinum,Surficial,"McFaul and others, 2000.",f365d810ad2150f10461589a2fe52a50bb41f13da708029223d268c2da32d64f
+DU-131-18,131,18,413.06,2A,Stepnoye,Russia,51 26 N,81 55 E,"Lead, Zinc",Hydrothermal,"Ariunbileg and others, 2003.",ebe1ebca4193f9d6d7a5c264a1aaac3a012db583ff45d4f09ef8c1f4ba4676b9
+DU-131-19,131,19,431.06,2A,Sukharikha,Russia,67 15 59 N,86 55 53 E,Copper,Sedimentary,"Cox and others, 2003.",6613506ae3cf2e46fcd601b43db8a17a85f63ebef896e5d56a4dea76c3414026
+DU-131-20,131,20,449.06,2A,Sukhoi Log,Russia,58 37 N,115 15 E,"Gold, Platinum",Hydrothermal,"Kirkham and Rafer, 2003.",77f35a04192f2fe375990b584146f393a24f98da687526d7eee22f6780eaa065
+DU-131-21,131,21,467.06,2A,Suringdakonskoye,Russia,63 22 N,91 16 E,Iron,Hydrothermal,"Ariunbileg and others, 2003.",4825ba678023a31c99e067ecfdba8d799225a563e94ae3e6a9f97ba1535b4962
+DU-131-22,131,22,485.06,2A,"Susuman (Chai, Yuryuyen)",Russia,62 49 30 N,147 51 39 E,Gold,Surficial,"Nokleberg and others, 1997.",b89d7b80b16821935265a0c75b4bdccb14d3b59f3ff88932674085346898a1fa
+DU-131-23,131,23,503.12,2A,Svetloe,Russia,58 24 42 N,116 2 16 E,"Tin, Tungsten",Hydrothermal,"Nokleberg and others, 1997.",5810eb31c05e0651d435e0576a5bb39c4c6c2885aa7af09279f4b496e1de6d4a
+DU-131-24,131,24,521.12,2A,Tabratskoye,Russia,53 29 00 N,94 05 30 E,Iron,Hydrothermal,"Ariunbileg and others, 2003.",f4994590894212395769137c17ecb14b297db6efe159f90f517af0ce0c282e4d
+DU-131-25,131,25,539.12,2A,Tagarskoye,Russia,58 27 N,99 08 E,Iron,Hydrothermal,"Ariunbileg and others, 2003.",83110820ee79c7ccd5184f43806d88117b9d91f6be92ca5b5985a10f79d559f0
+DU-131-26,131,26,557.12,2A,Tagul-Uda Rivers,Russia,54 00 N,98 00 E,Copper,Sedimentary,"Cox and others, 2003.",9a6db670c0cfb90d916b0e5d4dd6d64a9fbeb083ee69f1088bf352e640c5f294
+DU-132-1,132,1,96.02,2A,Talovskoye,Russia,51 26 N,81 55 E,"Zinc, Lead, Copper",Hydrothermal,"Ariunbileg and others, 2003.",0fcca1e3004005f53fecba0cb1bd887c77495640d60b89f528e21b848afa68f9
+DU-132-2,132,2,114.02,2A,Tamvatney,Russia,63 28 44 N,174 12 36 E,"Mercury, Tungsten, Arsenic",Hydrothermal,"Nokleberg and others, 1997.",b6fed93745593b8e17dc87dc21d91aaeda3d4942f94e4267b0d2e9fbff23bd9b
+DU-132-3,132,3,132.02,2A,Tarynnakh,Russia,58 19 N,119 17 E,"Iron, Gold",Sedimentary,"Ariunbileg and others, 2003.",1df1561f2c5bebf8394b0aaf570b9ca379ba5c3ada353fafadb726e4d5dda6f6
+DU-132-4,132,4,150.02,2A,Taseevskoe,Russia,52 14 59 N,113 01 23 E,Gold,Hydrothermal,"Kirkham and Rafer, 2003.",2203ec76d9a104529f05bcc699186ded327e82017c5976d73cdd009573b17d9f
+DU-132-5,132,5,168.02,2A,Tashtagol,Russia,52 27 30 N,87 33 00 E,"Iron, Cobalt",Hydrothermal,"Ariunbileg and others, 2003.",260cb75d0946b78bf8be24b7afd543f0eba7046df342d4abd9e9a613de82c957
+DU-132-6,132,6,186.02,2A,Tastygskoye,Russia,49 53 N,97 18 E,"Lithium, Tantalum, Niobium, Beryllium",Igneous,"Ariunbileg and others, 2003.",bbd25628c12bb4267d963d5c8ed573cd849909c6adcbf4e945f7f4f35915a5a5
+DU-132-7,132,7,215.06,2A,Tayginsk (Tajginskoje),Russia,55 38 N,60 39 E,Graphite,Metamorphic,"McFaul and others, 2000.",533ee2d4772c92e36cec8f04eee2d0595c1419e1fc8f128d0d28e84cb925b785
+DU-132-8,132,8,233.06,2A,Tayozhnoe 2,Russia,57 46 N,125 26 E,Iron,Hydrothermal,"Ariunbileg and others, 2003.",0c5f850c19671d20d946f6917c647e3f1dc81d9fc5329c181e5cd65fef2d466f
+DU-132-9,132,9,251.06,2A,Teiskoye,Russia,53 10 00 N,89 20 30 E,Iron,Hydrothermal,"Ariunbileg and others, 2003.",bef228f0ef40bf366aec52af93545d81fa2c366845b7e4b90783c3acd6ee87d4
+DU-132-10,132,10,269.06,2A,Timofeevskoe,Russia,51 01 N,84 10 E,Iron,Hydrothermal,"Ariunbileg and others, 2003.",15151db4b8be242589889b59e54c164b3607691d560a88c66a9bc0e3ac28ca12
+DU-132-11,132,11,288.03,2A,Tokur,Russia,53 09 06 N,132 49 29 E,Gold,Hydrothermal,"Ariunbileg and others, 2003.",75fe8b8db7266f2012edbc0d8673adceaf7ff9fdfe3eb56c498f8c92fd19a134
+DU-132-12,132,12,306.09,2A,Tominskoe,Russia,54 12 57 N,142 54 25 E,Copper,Igneous,"Singer and others, 2002.",a0e49a5f7d14022d053672899023107f27fb8ea74a1b5d979eaeff4322f5dcc7
+DU-132-13,132,13,324.09,2A,Tomtor,Russia,71 05 N,116 40 E,"Niobium, Rare Earth Elements, Phosphorus",Igneous,"Ariunbileg and others, 2003.",42400fa2d288be0a68049ef1a8f6a32729319e50db176af87ccd7ff4479a52f3
+DU-132-14,132,14,353.07,2A,Tumannoe,Russia,49 22 39 N,131 44 13 E,Copper,Igneous,"Singer and others, 2002.",3086531cb5de88aae781b206657bb269abd4aa43355f960fdc25550409781b79
+DU-132-15,132,15,371.07,2A,Turukhanskoye,Russia,65 51 00 N,85 26 30 E,Iron,Igneous,"Ariunbileg and others, 2003.",062e38e620fab4db5da17da62624efaabea923a8651a0491723cd96d370b3859
+DU-132-16,132,16,389.07,2A,Tustuzhul,Russia,53 00 N,94 00 E,Copper,Sedimentary,"Cox and others, 2003.",53b2937e719d83d00f9a07ff8f384da1313ad96cd5300a9f30e78aeb6f60ae9e
+DU-132-17,132,17,407.07,2A,Tyrnyauz,Russia,45 38 33 N,45 42 38 E,"Tungsten, Molybdenum",Hydrothermal,"Kirkham and Rafer, 2003.",41c020e3dfa5aea9acfc42d1b9a284c8e4d7408abff8fe12f8b666f497687b9e
+DU-132-18,132,18,425.06,2A,"Uchalinskoe, Uzel'ginskoe",Russia,54 7 55 N,59 23 31 E,"Copper, Zinc, Lead, Gold, Silver, Cadmium, Indium, Selenium, Telleurium",Hydrothermal,"Herrington, 2004.",3e65faac8716fae69f817ca201834b9b833af9d6a75156aeda67e79e39f483f8
+DU-132-19,132,19,464.06,2A,Udokan,Russia,56 30 N,118 10 E,Copper,Sedimentary,"Cox and others, 2003.",30f55024a38a3ca59e6fd39958ed25cdbc03f32d7808dd4c4cf5d11350b7b048
+DU-132-20,132,20,482.06,2A,Udorongovskoye,Russia,58 23 30 N,94 33 00 E,Iron,Igneous,"Ariunbileg and others, 2003.",0e2f82669a82d0dd05f603fd72b3878e75e4c851959d277163d63df5d036837d
+DU-132-21,132,21,500.12,2A,Ugui Graben,Russia,59 00 N,119 59 E,Copper,Sedimentary,"Cox and others, 2003.",c2cc9ccd4adec2191c29a31c486b12d7d549f0fd662a2323bd014fc23fd37e0b
+DU-132-22,132,22,518.12,2A,Urshak,Russia,53 55 N,54 55 E,Copper,Sedimentary,"Cox and others, 2003.",c3d13a71a2ec0352cc8c39519cd55280869024ead61e3f89a709ee323eaf4661
+DU-132-23,132,23,536.12,2A,Urskoye district,Russia,54 29 N,85 25 E,"Lead, Zinc, Copper",Hydrothermal,"Ariunbileg and others, 2003.",a81a61b4f47cdb67d383ea0e5f46ce83bfe93c637be4cb91ea4a9fcef37f1614
+DU-132-24,132,24,554.12,2A,Urup Sandstone,Russia,43 42 N,40 58 E,Copper,Sedimentary,"Cox and others, 2003.",e560680c0ea0f9872b3ee57adb690626dfc406cd52ff552a939d4488903cf168
+DU-133-1,133,1,96.02,2A,Uzelga,Russia,54 11 N,59 15 E,"Copper, Zinc, Gold, Silver, Cd, In, Selenium, Telleurium",Hydrothermal,"Herrington, 2004.",6c2a4551166af8704bb2450f60c884ac09dc9fac4c37ede1f564dd9c671dc1f3
+DU-133-2,133,2,125.0,2A,Valkumei,Russia,69 39 02 N,170 12 28 E,Tin,Hydrothermal,"Nokleberg and others, 1997.",f1ba82aa9b9cb089d8890afd4a70816f4164a54bf9a520fbc1c1150bc8f95f8f
+DU-133-3,133,3,143.0,2A,Vasilkovskoe,Russia,67 57 19 N,54 8 13 E,Gold,Hydrothermal,"Seltmann and others, 2003.",57350e4a71105a2b9b54f8b8c892a70aac67f0c183b72e08ec72f700268f1fbe
+DU-133-4,133,4,161.0,2A,Velmo River,Russia,60 45 N,92 30 E,Copper,Sedimentary,"Cox and others, 2003.",047430ec1b3712e2e5aac9d56adf35627a70134aad0c0605fa2bfe2cdbc76e28
+DU-133-5,133,5,179.0,2A,Verkhne-Indigirsky,Russia,53 55 N,122 30 E,Gold,Surficial,"Ariunbileg and others, 2003.",b6683504c771aca693230f1e01ea773440e64736082d9af1296632e081385504
+DU-133-6,133,6,197.0,2A,Verkhne-Ollonokonskoye,Russia,59 31 00 N,96 08 30 E,Iron,Hydrothermal,"Ariunbileg and others, 2003.",b898aead1d545942e188cb4af1062c0ae5198e8ec517674f4334abdb34fc2d24
+DU-133-7,133,7,215.06,2A,Verkhne-Yansky,Russia,53 00 N,132 45 E,Gold,Surficial,"Ariunbileg and others, 2003.",4299a3f8193346f962bf0b4e32859721d2a4a68b3e0408ad8a47a9951c47c4f4
+DU-133-8,133,8,233.06,2A,Verkhneamursk,Russia,53 55 N,122 30 E,Gold,Surficial,"Ariunbileg and others, 2003.",a02218cf0a199f2a6eff07f1d39671616f6a4ed5d64c858c64b32e4d60c0ed5c
+DU-133-9,133,9,251.06,2A,Verkhneselemdzha 1,Russia,53 00 N,132 45 E,Gold,Surficial,"Ariunbileg and others, 2003.",323d1cbb05a2b51a5d2a60b212ba382d4e285514fbd1207d362d2dcec2d1b05b
+DU-133-10,133,10,269.06,2A,Verkhneselemdzha 2,Russia,55 40 N,125 00 E,Gold,Surficial,"Ariunbileg and others, 2003.",dfd55e2bafdfec94259240d8631dbb58b246c7fefd2da249e314e54209e64624
+DU-133-11,133,11,287.06,2A,Verkhnezeisk,Russia,54 55 N,131 05 E,Gold,Surficial,"Ariunbileg and others, 2003.",deac6799f8ca63506db991a877c4caf9baabaa7efb0f6f0c0ef3bbb5e9465c46
+DU-133-12,133,12,305.06,2A,Verkhny-Omolon,Russia,63 21 02 N,158 22 01 E,Iron,Sedimentary,"Nokleberg and others, 1997.",dcd20a4b42eb17202acfb9278033a8a92818371fa140e91ac9bf96c1fe6d37c8
+DU-133-13,133,13,323.06,2A,Vetrenskoe,Russia,61 44 40 N,149 33 29 E,Gold,Metamorphic,"Nokleberg and others, 1997.",e2288d508c9ffea478351ea6efca71907c0e5b4e8b0face14bfd98d8a138311b
+DU-133-14,133,14,341.06,2A,Volkovskoe,Russia,58 7 31 N,59 50 22 E,"Copper, Iron, Lead, Vanadium",Igneous,"McFaul and others, 2000.",7d74f9b2f295fc5ddf18179c69e060018473eb13c645ec7aeb3e964c501da8f4
+DU-133-15,133,15,359.06,2A,Vostok-2,Russia,46 33 56 N,135 51 16 E,Tungsten,Hydrothermal,"Ariunbileg and others, 2003.",dfe4151e59c233c275f78333e966da8ca22ec8bbef70e99441fc78c3920beb48
+DU-133-16,133,16,377.06,2A,Voznesenskoe 1,Russia,54 38 N,59 48 E,"Copper, Gold",Igneous,"Singer and others, 2002.",3327080d9355752c105f56a87f228c2b5dceacfb8343e7c774fc4457e8ca8b5a
+DU-133-17,133,17,395.06,2A,Vyasovka,Russia,51 47 N,55 51 E,Copper,Sedimentary,"Cox and others, 2003.",e0421f1ffbe707341beae5a2ffaf1e71dd4d25b3f09c33709edefd68d32a2caa
+DU-133-18,133,18,413.06,2A,Vysokogorskoe,Russia,43 00 00 N,135 00 00 E,Tin,Hydrothermal,"Ariunbileg and others, 2003.",f5997542af5966b614cba53b052f11ff6e4288501a5f2df136d64cd202a2f86d
+DU-133-19,133,19,431.06,2A,Yaguzak,Russia,55 06 N,61 11 E,Copper,Igneous,"Singer and others, 2002.",f908bd0d102106be9d2386f9dc2e7c0997d2ca59d005a1307d56d18cc3f332a0
+DU-133-20,133,20,449.06,2A,Yenisei Ridge,Russia,58 30 N,94 00 E,Copper,Sedimentary,"Cox and others, 2003.",124f995637815aa364b9f9b3fe4fc19c844c364186178b14683dfa9dad2f2cce
+DU-133-21,133,21,467.06,2A,Yubileinoye 2,Russia,51 00 N,81 41 E,"Zinc, Lead, Copper",Hydrothermal,"Ariunbileg and others, 2003.",80da0d827d729b39740e70809fa3ae94a07d40d728f9d2fbb315f44b5e579f72
+DU-133-22,133,22,485.06,2A,Zacharovskoye,Russia,51 37 N,81 23 E,"Zinc, Lead, Copper",Hydrothermal,"Ariunbileg and others, 2003.",38a37fb3191b4c18d8c5547195485da7b666c380d557ed5f897c2b8e6ed934a5
+DU-133-23,133,23,503.12,2A,Zapadno-Paljanskoe,Russia,68 53 51 N,171 59 24 E,Mercury,Hydrothermal,"Natapov and others, 2000.",63b56f0b04f4c157c5779304193864a3042fc29da038d41accf5262354b2e059
+DU-133-24,133,24,521.12,2A,Zarechenskoye,Russia,51 11 N,82 06 E,"Gold, Lead, Zinc, Silver",Hydrothermal,"Ariunbileg and others, 2003.",4d7ec114613c42acc8981515f80009bde8d73b87e8646edb7d274e69b118f860
+DU-133-25,133,25,539.12,2A,Zeiya-Selemdzha,Russia,52 50 N,128 50 E,Gold,Surficial,"Ariunbileg and others, 2003.",f98d3130455b5808cf99a7c2f31e3da2a5c0a5c55b10f6e25b2f3f26d06af521
+DU-133-26,133,26,557.12,2A,Zhirekenskoe,Russia,52 47 20 N,117 19 09 E,Molybdenum,Igneous,"Natapov and others, 2000.",9e3f6ff6366df7c4e1d7e2dcc10868460eb2b8b7069848ead2d5de13f9947324
+DU-134-1,134,1,96.02,2A,Zmeinogorskoye,Russia,51 08 N,82 11 E,"Zinc, Lead, Copper, Gold",Hydrothermal,"Ariunbileg and others, 2003.",97d715d9a3d52d4f713eebf7dcd0bcc5485041370ba1852d1f919ab613a742c1
+DU-134-2,134,2,114.02,2A,Bor-Majdanpek,Serbia and Montenegro,44 06 N,22 06 E,"Copper, Gold, Silver",Hydrothermal,"Lode, 2003.",dea9009c66f46c1ca7fe25a15757dcf8b420cc86d7d5fa9b70cc9bb94561e00d
+DU-134-3,134,3,143.0,2A,Stari Trg,Serbia and Montenegro,42 56 N,20 56 E,"Lead, Zinc, Silver, Copper",Hydrothermal,"McFaul and others, 2000.",9aa9f00576e77b19acea73a05e99aff432749d67d162e547847c14bcc2c9f704
+DU-134-4,134,4,172.04,2A,Trepca,Serbia and Montenegro,42 55 N,20 54 E,"Lead, Zinc, Silver",Hydrothermal,"Lode, 2003.",4f7528035c37f46f26fe83682e2046224178cc2dae1859827e2a25e47b888b0b
+DU-134-5,134,5,201.02,2A,Hodrusa District,Slovakia,48 15 N,18 027 E,"Gold, Silver, Copper, Lead, Zinc",Hydrothermal,"Lode, 2003.",7b7bba59755464b5f91ab4f8c4332b99d8ffc271b8f965b8c5717f0dd62ffa47
+DU-134-6,134,6,219.02,2A,Ochtiná,Slovakia,48 41 N,20 20 E,Magnesium,Hydrothermal,"Harben and Kuzvart, 1996.",f5769a6a69e890c96c3ea4f04e581cf80fdf695aa90bd9745062129200da8729
+DU-134-7,134,7,237.02,2A,Ratkovská Suchá,Slovakia,48 35 N,20 04 E,Magnesium,Hydrothermal,"Harben and Kuzvart, 1996.",990807eb6e0fd4facb7150e67c230562d973a0ad91c08c065a7737730ef8a012
+DU-134-8,134,8,255.02,2A,Rudnany,Slovakia,48 53 N,20 41 E,"Iron, Copper, Mercury, Barium",Hydrothermal,"Hruska, 1991.",9c4af062cffed1d00253ee83eef5d7775b57f114b93427507f48b82638cf4ad8
+DU-134-9,134,9,273.02,2A,Sirk,Slovakia,48 37 N,20 06 E,Magnesium,Hydrothermal,"Harben and Kuzvart, 1996.",caba27a5c9277adaa87163045a63e78e868267c87ceddf64473032460258af10
+DU-134-10,134,10,291.02,2A,Idrija,Slovenia,46 00 N,14 015 E,Mercury,Hydrothermal,"Lode, 2003.",479041032dc5c3a19e919b2360c64e2cc455677eb1c9b18e8ea6dd219df96f33
+DU-134-11,134,11,309.08,2A,Aguas Tenidas Este,Spain,37 47 N,06 50 W,"Zinc, Lead, Copper",Hydrothermal,"Lode, 2003.",d8bb23cec0d177b9186b791e524073ae3c6456e8e3c6bc6d4913d16b96820eb6
+DU-134-12,134,12,327.08,2A,Almanden,Spain,38 47 N,04 51 W,Mercury,Hydrothermal,"Lode, 2003.",25052eb3bf9b3d0eb5545cd6b9538ae87274454d46ffb86ffad5276f468b6428
+DU-134-13,134,13,345.08,2A,Almeria,Spain,36 50 N,02 27 W,"Lead, Zinc, Mercury, Copper, Fluorine",Hydrothermal,"McFaul and others, 2000.",c8e26dbeb21422df3838632a685a7d0a79df0ad58d2d76d93a288b9e60c9a3e7
+DU-134-14,134,14,374.06,2A,Aznalcollar,Spain,37 32 N,06 17 W,"Lead, Zinc, Pyrite, Copper, Silver",Hydrothermal,"McFaul and others, 2000.",57d9bd034ad9d80a21a507faa600187230922db6de31a8eeae577c5640821a33
+DU-134-15,134,15,392.06,2A,Cartagena,Spain,37 39 N,00 45 W,"Lead, Zinc, Silver",Sedimentary,"McFaul and others, 2000.",7d4c3e7e580fc150c7a2afeb10772633eb97954bbaf12fad8d9b8206c9db4197
+DU-134-16,134,16,410.06,2A,El Valle-Boinas-Carles,Spain,43 18 N,06 19 W,Gold,Hydrothermal,"Lode, 2003.",4a8b731dc61d1d75b7fec7b727b853eed13eb4b94becfb87595f30c421ca9d13
+DU-134-17,134,17,428.06,2A,Eugui,Spain,42 59 N,01 30 W,Magnesium,Hydrothermal,"Regueiro y Gonzalez-Barros, 1995.",243b4526b4b80e9dafafb8724debec30ab3e68aaf1ec19fd6001b5c265e75154
+DU-134-18,134,18,457.1,2A,Las Cruces,Spain,37 30 N,05 58 W,"Copper, Zinc, Lead",Hydrothermal,"Lode, 2003.",a477bd23e029085f74c00de058897fdd5898b5a75d37bd7e1edced19125b6e63
+DU-134-19,134,19,475.1,2A,Los Santos,Spain,40 32 N,05 46 W,Tungsten,Hydrothermal,"Lode, 2003.",f3981be652bf4eb4caa029e7299b5a968a7a55a58936819a7d2e0e1ee639621b
+DU-134-20,134,20,493.1,2A,Montevive,Spain,39 10 N,03 42 W,Strontium,Sedimentary,"Harben and Kuzvart, 1996.",5177449e117e63da5b9631caa4c07e5c8ae45ec9c9ecdb92f0d828d0e077c87a
+DU-134-21,134,21,511.1,2A,Osor,Spain,41 59 N,02 49 E,"Lead, Zinc, Barium, Fluorine",Hydrothermal,"McFaul and others, 2000.",02c39eca28775340d79d0362d9407ce7648aab874fd5a3017d7f2e360fb6403b
+DU-134-22,134,22,529.1,2A,Reocin,Spain,43 21 N,04 056 W,"Zinc, Lead",Sedimentary,"Lode, 2003.",4426682d0e941523c8d84399dc184822de07c64ad3d56577bed95b0cd8d830f6
+DU-134-23,134,23,547.1,2A,Rio Tinto,Spain,37 42 N,06 36 W,"Copper, Zinc, Gold, Lead",Hydrothermal,"McFaul and others, 2000.",cae43facb0cc7bb9dd8c77117d20e651917ecc9774fafc6a7dc818bca67064e6
+DU-134-24,134,24,565.1,2A,Rubailes-Santa Barbara,Spain,42 40 N,06 56 W,"Zinc, Lead, Silver",Sedimentary,"Lode, 2003.",c500ee228ce36d9bafef0e0aa3b206efc88882ba37878734deedf1925a8ff535
+DU-135-1,135,1,96.02,2A,Sotiel,Spain,37 36 N,06 51 W,"Copper, Lead, Zinc, Pyrite",Hydrothermal,"McFaul and others, 2000.",57cee50edee621e20fc64c69fa73d615e4df338f155d9c6d8a9a119f83762b83
+DU-135-2,135,2,114.02,2A,Tierga,Spain,41 40 N,01 36 W,Iron,Sedimentary,"Harben and Kuzvart, 1996",c58ca41a3544a7cf18587c797b6dfbfd737c6a01adb9e0df5eb072cb61464192
+DU-135-3,135,3,132.02,2A,Aitik,Sweden,67 25 N,20 34 E,"Copper, Gold, Silver",Hydrothermal,"Lode, 2003.",904c40b96f0d4707f00509bed6b77e5b9d2f98b593f534c4fb882e8b1e0a4d90
+DU-135-4,135,4,150.02,2A,Bjorkdal,Sweden,64 40 N,20 16 E,Gold,Hydrothermal,"McFaul and others, 2000.",fd6f99de3d2bc17463f9649dca33220b85de77b547b739f1eec99c60cb1348b2
+DU-135-5,135,5,168.02,2A,Boliden,Sweden,64 31 N,20 13 E,"Copper, Gold, Zinc, Arsenic, Lead, Silver",Hydrothermal,"Lode, 2003.",ae3ec64694b32311895f32fe8b8e38d86d35c4f728dbac3bcd2cb79166a52edb
+DU-135-6,135,6,197.0,2A,Falun,Sweden,60 21 N,15 022 E,"Zinc, Lead, Gold, Copper, Silver",Hydrothermal,"Lode, 2003.",47a23d86d98d5a7461affde6de66ebb5f187b2cd03308f77c8a32bad0a998d29
+DU-135-7,135,7,215.06,2A,Garpenberg,Sweden,60 19 N,16 010 E,"Zinc, Lead, Copper, Silver, Gold",Hydrothermal,"McFaul and others, 2000.",6499c471439059ba393188073adf211256cfd74a90d9b036cfbd7da8df9c2adf
+DU-135-8,135,8,233.06,2A,Kiruna,Sweden,67 30 N,20 7 E,"Iron, Phosphate",Igneous,"Lode, 2003.",45b24a8bb736a675766174aa040a40cc8802f6586e658236b88d4d367f4352b8
+DU-135-9,135,9,251.06,2A,Laisvall,Sweden,66 5 N,17 06 E,"Lead, Zinc, Silver",Hydrothermal,"McFaul and others, 2000.",e304e685e41372abcbe61296cc80d0e947510c575374ffbd121aaed66a59015b
+DU-135-10,135,10,269.06,2A,"Nygruvan, Knallagruvan",Sweden,58 49 N,15 06 E,"Zinc, Lead, Silver, Copper, Arsenic",Hydrothermal,"McFaul and others, 2000.",9f2212b7ee932d34ee66423786d4bc9d054da62ba439eb802c227d52cc4dad8f
+DU-135-11,135,11,287.06,2A,Storliden,Sweden,66 00 N,20 30 E,"Zinc, Copper, Gold, Silver",Hydrothermal,"Wilburn, 2004.",7931f67935d117692854c48519d18fa68a27b36d4a9df38f94e2d4ea83449000
+DU-135-12,135,12,305.06,2A,Yxsjoberg,Sweden,60 06 N,15 00 E,"Tungsten, Copper",Hydrothermal,"Antony and others, 1998.",2b66d489133285b1b4f98d0b2a3eb3ea0be18f1f9b97a37ed42287b5dca12acc
+DU-135-13,135,13,323.06,2A,Zinkgruven,Sweden,58 29 N,15 037 E,"Zinc, Lead, Silver",Hydrothermal,"Lode, 2003.",39026a1d7a16b80a7cf342102b0eb3f5d7caf385a324d1fc2fca3e8fb55eefe1
+DU-135-14,135,14,341.06,2A,Aqarkhar,Tajikistan,37 56 N,73 44 E,"Tin, Copper, Lead",Igneous,"Seltmann and others, 2003.",9054f10b45928be669b190c6e22b74f462b4fcc6fdd9450645e9bd011b013197
+DU-135-15,135,15,359.06,2A,Chore,Tajikistan,39 23 51 N,68 33 15 E,"Gold, Platinum, Palladium",Igneous,"Natapov and others, 2000.",d1bf6ca9e0f445c6554a6e6f0acdb778395fce9b94d173bffe8337e7041c5b5c
+DU-135-16,135,16,377.06,2A,Chorukh-Dairon,Tajikistan,40 24 N,69 42 E,"Tungsten, Molybdenum",Igneous,"Seltmann and others, 2003.",ac4c6947cd178f06c74cf446154aa2eb3a7b05823b0dd4f3132b9261320f4057
+DU-135-17,135,17,395.06,2A,Dalnee,Tajikistan,40 47 N,69 40 E,"Molybdenum, Copper",Igneous,"Seltmann and others, 2003.",3ad1595eac664901196de5d6a3f4218a29cae301082bb1942918af80aca34747
+DU-135-18,135,18,413.06,2A,Dzhizhikrut,Tajikistan,39 12 15 N,68 36 02 E,"Mercury, Antimony",Hydrothermal,"Natapov and others, 2000.",0a7c2986f4f1dbcd3e8ba996792236feb655d9c404173ec3285333f8ac19f9f7
+DU-135-19,135,19,431.06,2A,Jakhsu,Tajikistan,38 34 48 N,70 24 19 E,Gold,Surficial,"Natapov and others, 2000.",c64282a2a36e6316cfd0a06d4f2f9732eed168adce3a9661cff6b68457684b6a
+DU-135-20,135,20,449.06,2A,Jezhikrut,Tajikistan,39 09 N,68 39 E,"Antimony, Mercury",Hydrothermal,"Seltmann and others, 2003.",8c0a7c7da1a8c92d29a51cfb16d7ab5dae0d80077fd68d954de1df5b0a450df5
+DU-135-21,135,21,467.06,2A,Jilau,Tajikistan,39 20 N,67 43 E,"Gold, Tungsten",Igneous,"Seltmann and others, 2003.",190e71717278b1ffa79ece2bad9d2e6e2673d19e93f36c1bc86ff7a42d640b58
+DU-135-22,135,22,485.06,2A,Ravnou,Tajikistan,38 24 N,70 28 E,Copper,Sedimentary,"Seltmann and others, 2003.",1d903b9ec8f2eb829f52b0d81b38d78d66df59446909390a8c5312ede43f284a
+DU-135-23,135,23,503.12,2A,Taror,Tajikistan,39 17 2 N,67 52 54 E,Gold,Hydrothermal,"Seltmann and others, 2003.",d60f48abf19aef745811296d3ffcd32fac03057d137d88cbecb2e4436d9097af
+DU-135-24,135,24,521.12,2A,Arikskoe,Turkmenistan,37 56 14 N,65 47 8 E,Strontium,Sedimentary,"Natapov and others, 2000.",2c497e419361fc709caf469beaf8c7528f42c664a8effdf94f0fe920a630b0f8
+DU-135-25,135,25,539.12,2A,Central'no-Karakumskoe,Turkmenistan,40 09 23 N,58 57 46 E,Strontium,Sedimentary,"Natapov and others, 2000.",e322ee8311081e6c0d141f1aeda42b28cde7886880aaac5d6670962e6fe56b9a
+DU-135-26,135,26,557.12,2A,Karashor,Turkmenistan,41 04 28 N,56 32 53 E,Strontium,Sedimentary,"Natapov and others, 2000.",a0bcbdde19fa2e6508ab6accf4fae822d0d62c83864eb81603c257970c1f1c90
+DU-136-1,136,1,96.02,2A,Artemovsk Basin,Ukraine,48 36 N,38 20 E,Copper,Sedimentary,"Cox and others, 2003.",73be2dfcf6bb7b9e72b268277c9d4c913819d631721c1b6715644a627c7774a0
+DU-136-2,136,2,114.02,2A,Azovske,Ukraine,45 35 N,34 34 E,"Rare Earth Elements, Phosphorus, Zirconium",Igneous,"O'Driscoll, 1998.",25862483702094f61d496e47932cbc999f35de6b30398e1c2e85843a1d3f4f3e
+DU-136-3,136,3,143.0,2A,Bakhmut Basin,Ukraine,48 30 N,36 00 E,Copper,Sedimentary,"Cox and others, 2003.",32369770a3e17b80eab002edacea20509682d7047a27ff75ba682f04965c59a5
+DU-136-4,136,4,161.0,2A,Belozerka,Ukraine,47 06 N,34 55 E,Iron,Sedimentary,"Kirkham and Rafer, 2003.",ff8ad638403e26ef01cf4dac0a4515fa9f5c535ce36ebfb4f73b6f14185b60f5
+DU-136-5,136,5,179.0,2A,Beregovo,Ukraine,48 20 N,22 37 E,"Gold, Silver, Lead, Zinc, Mercury, Antimony",Hydrothermal,"Kirkham and Rafer, 2003.",79949ad96545eeab6a3790ab75fbc905e7dbdf894e81f58fa9b33fc296d6622c
+DU-136-6,136,6,208.04,2A,Bol'shoi Tokmak,Ukraine,47 30 N,35 40 E,Manganese,Sedimentary,"Kirkham and Rafer, 2003.",ddfbce06db89b9a3c54d5eb6b39ebe9e5a39c1cbf1d4d0f9a9e249bc6abe51e5
+DU-136-7,136,7,226.04,2A,Dnestr,Ukraine,48 30 N,27 00 E,Copper,Sedimentary,"Cox and others, 2003.",a64a52683a7d3f6cf85afdd4f33e2b6942768018417b4d4341a31130ecfe9d7d
+DU-136-8,136,8,244.04,2A,Donbass,Ukraine,48 22 N,38 07 E,Copper,Sedimentary,"Cox and others, 2003.",b809efbf6dd885ea5d1adf95cbb1895b86d5dd0e0110b6cbfa2377e493d35675
+DU-136-9,136,9,262.04,2A,Kal Mius,Ukraine,47 30 N,37 30 E,Copper,Sedimentary,"Cox and others, 2003.",fc89e428ac23d762c077f85352acf0869c0a265fdb1ecc6931d7466c8467a5f1
+DU-136-10,136,10,280.04,2A,Kremenchug,Ukraine,49 10 27 N,33 37 00 E,Iron,Sedimentary,"Kirkham and Rafer, 2003.",7724a830511c16f62d864b259568b2b179b25f024a8c15c70a65779d1cb31192
+DU-136-11,136,11,298.04,2A,Krivoy Rog,Ukraine,47 55 N,33 24 E,Iron,Sedimentary,"Kirkham and Rafer, 2003.",c8a4c4ff3a99efab84da245177b9beb364a8ceb9c51fc2fdb50d5a45df3bf67c
+DU-136-12,136,12,316.04,2A,Malyshevskiy,Ukraine,48 30 N,34 20 E,"Titanium, Zirconium",Surficial,"Kirkham and Rafer, 2003.",99f7fbb7ce6d6d9fb25e23bfffecd15543821e74562ccc920403feab579250e9
+DU-136-13,136,13,334.04,2A,Nikolaevskoe,Ukraine,47 33 45 N,37 38 29 E,"Lead, Zinc, Silver",Hydrothermal,"Ariunbileg and others, 2003.",d490e94b654096ea47a923af42bf03d6ba1c3c475db453a3c7e4e0c015c18ed4
+DU-136-14,136,14,352.04,2A,Nikopol,Ukraine,47 40 N,34 30 E,Manganese,Surficial,"Kirkham and Rafer, 2003.",77738ef93b5520f22cb5980ac7024af2833f458ebfb2c692e52c3dae8179ac95
+DU-136-15,136,15,370.04,2A,Oktjabr'skoe,Ukraine,47 31 1 N,37 26 24 E,"Aluminium, Zirconium, Niobium, Titanium, Iron",Igneous,"Natapov and others, 2000.",4265ddba867552e21f6771f0ef1837ab4366eb766f6f727f4ce6ac1bf7e00917
+DU-136-16,136,16,399.08,2A,Yastrebets,Ukraine,49 00 N,24 28 E,"Rare Earth Elements, Zirconium",Igneous,"Kogarko and others, 1995.",d12af87c6b92e5857056486544f36858bba715d6c53a126d6c8e111e76a9ebd4
+DU-136-17,136,17,417.08,2A,Zaval'e (Zavaljevskoje),Ukraine,48 12 N,30 02 E,Graphite,Metamorphic,"McFaul and others, 2000.",945a17fe893460ad0bdca0ff8e56cd165113acb15bbf3fde8c78c65d0caead7d
+DU-136-18,136,18,435.08,2A,Zheltiye Vody,Ukraine,48 25 N,34 20 E,"Scandium, Uranium",Hydrothermal,"Kirkham and Rafer, 2003.",c2ca4f46d7ecdea79a796a73de22f7ff16d3c5f8f29e928b5b9510bc211a31ee
+DU-136-19,136,19,453.08,2A,Frodingham,United Kingdom,53 35 N,00 37 W,Iron,Sedimentary,"Kirkham and Rafer, 2003.",7454a0c676e63dfe21577f216eff764f9d3686bc4f17138a05992614ee956b4a
+DU-136-20,136,20,482.06,2A,Geevor,United Kingdom,50 09 N,05 41 W,Tin,Hydrothermal,"Sutphin and others, 1990.",44c4fff8e7b0b9585b2f47fb0283441b2949c667c20e93adc897379f09e77300
+DU-136-21,136,21,511.11,2A,Hemerdon,United Kingdom,50 35 N,04 00 W,"Tungsten, Tin",Hydrothermal,"Antony and others, 1988.",d7898c7b46bcfbc95726ed52e087bbc175a9ae5a43ff93a5925e320ad1190bad
+DU-136-22,136,22,540.08,2A,Northhampton,United Kingdom,52 08 N,01 00 W,Iron,Sedimentary,"Kirkham and Rafer, 2003.",a74bcdf8441a7a12c17d43efd0cca49733bbd049f45d4fe835081c2bc1fa18b6
+DU-137-1,137,1,96.02,2A,South Crofty,United Kingdom,50 14 N,05 07 W,"Tin, Copper, Zinc, Silver",Hydrothermal,"Sutphin and others, 1990.",22203cc1c1ef68aa8f748561fbc954835f4a553ccf41e6413c3e6b66534227a2
+DU-137-2,137,2,125.0,2A,Wheal Jane,United Kingdom,50 14 N,05 12 W,Tin,Hydrothermal,"Sutphin and others, 1990.",ea33112c2709802426db79bd5f8f3cac06331fbddd24048c48f0c6cde37afd04
+DU-137-3,137,3,154.04,2A,Amantaytav,Uzbekistan,41 20 N,64 19 E,"Gold, Silver",Hydrothermal,"Seltmann and others, 2003.",710d32decbbef27595da75235ea2989649a97301302251ab9a8808c3ecd54b76
+DU-137-4,137,4,172.04,2A,Aq-Tash,Uzbekistan,41 39 N,69 46 E,"Alunite, Copper, Lead, Molybdenum",Igneous,"Seltmann and others, 2003.",55e8de5553807a9ff9bcefff99cab0dddb92fb6a2e4e40bda73cde970a73a14d
+DU-137-5,137,5,190.04,2A,Ayakkuduk,Uzbekistan,41 12 N,65 18 E,"Iron, Copper",Igneous,"Seltmann and others, 2003.",b8ab37d2555cd65c7bd2880021050e9f2d9b982a2854931297b75a79d74f2880
+DU-137-6,137,6,208.04,2A,Daugyztau,Uzbekistan,41 10 57 N,63 58 52 E,"Gold, Silver",Hydrothermal,"Seltmann and others, 2003.",16ab8abb7197477b99efd483a3b3c373f3dd1c7808f10350e52416c6c1ac957b
+DU-137-7,137,7,226.04,2A,Ingichke,Uzbekistan,39 44 16 N,65 59 0 E,"Tungsten, Tin",Hydrothermal,"Natapov and others, 2000.",0cf8d00c4685e0faad9234a7dde0723faa3cc44e2444f8f4ec8dbca8b9adfe77
+DU-137-8,137,8,244.04,2A,Kalmakyr,Uzbekistan,40 48 N,69 40 E,"Copper, Gold, Molybdenum",Igneous,"Seltmann and others, 2003.",d199bbc85da5d4a3b37eb11ad86d288fc22e978fa53b038e05cf946bc92c7620
+DU-137-9,137,9,262.04,2A,Khandiza,Uzbekistan,38 33 05 N,67 36 04 E,"Lead, Zinc",Hydrothermal,"Natapov and others, 2000.",9ef0a20b8561d27b8b4d4725697bff6b5814efa2ab831a80db0d90f9ee797af2
+DU-137-10,137,10,280.04,2A,Kojtash,Uzbekistan,40 14 11 N,67 20 53 E,Tungsten,Hydrothermal,"Natapov and others, 2000.",467585493e1e25b2f3da5ec47da7daf61375c3952e80b53476960e02bec00c3d
+DU-137-11,137,11,298.04,2A,Kokpatas,Uzbekistan,42 14 24 N,63 48 25 E,"Gold, Silver, Platinum, Palladium",Igneous,"Natapov and others, 2000.",33fcaee06a0df69d7f9dc34e22d9cb723a271085775928a3cc8c3958da8a5158
+DU-137-12,137,12,316.04,2A,Kurganshinan,Uzbekistan,40 52 53 N,69 43 41 E,"Silver, Lead, Zinc",Hydrothermal,"Natapov and others, 2000.",e0ec7c27d110117505bcf3b74373462a4ad7b8a7e0deb202878feb10ca756500
+DU-137-13,137,13,334.04,2A,Lashkerek,Uzbekistan,40 53 43 N,70 12 16 E,"Lead, Silver",Igneous,"Seltmann and others, 2003.",0ac27b3332481a32f67e4ec2deb34938d597d1075f8028ef8ac36a8dd00614b5
+DU-137-14,137,14,352.04,2A,Muruntau,Uzbekistan,41 31 N,64 35 E,Gold,Igneous,"Seltmann and others, 2003.",aafd8dcd147b5dc4572f879f907c0726b5d77df4500395e2f55e99c4a1b58e13
+DU-137-15,137,15,370.04,2A,Sherabad,Uzbekistan,37 53 13 N,67 17 15 E,Strontium,Sedimentary,"Natapov and others, 2000.",73255e5bf362ec1b9555125fa29dce382bb953fb24b5cf36e4653a3f648b8ca7
+DU-137-16,137,16,388.04,2A,"Uchkulach, Ehksimazar",Uzbekistan,40 36 10 N,67 19 14 E,"Lead, Zinc",Hydrothermal,"Natapov and others, 2000.",170c11df6de5ae5c80d1ae280bab0e0532c729ec024c3f391788d0fd356b3c6d
+DU-137-17,137,17,406.1,2A,Zarmitan,Uzbekistan,40 20 N,66 44 E,Gold,Igneous,"Seltmann and others, 2003.",d3c1208c77d4b3f2bbbe4026274c4756e289cb6f583a08523a16602fa45b5636
+DU-138-1,138,1,93.02,2B,Breitenau,Austria,47 23 N,15 29 E,Magnesium,Hydrothermal,"Dickson, 1981.",288da09fcdbb7ee1dd77163cda963c07371e80c779b89bd198d97efdc133d606
+DU-138-2,138,2,110.01,2B,Hochfilzen,Austria,47 28 N,12 037 E,Magnesium,Hydrothermal,"Dickson, 1981.",30db8e875919949857adae869ca6deff33d071a53e2ea3739a2e90a4b242f581
+DU-138-3,138,3,127.04,2B,Rabenwald-Krughof,Austria,47 17 N,15 047 E,Talc,Hydrothermal,"Dickson, 1981.",fd217fc2648d09b8c02ff75796cc819a5c0b524a4cbf1b48f2cfadad2ec67882
+DU-138-4,138,4,144.03,2B,Radenthein,Austria,46 50 N,13 039 E,Magnesium,Hydrothermal,"Dickson, 1981.",3e23a6b0dc12483c4d0e0c8010c33f3b73aede00a9f8b36621de2edefe79688c
+DU-138-5,138,5,161.0,2B,Davydovskoe,Belarus,52 33 51 N,29 17 2 E,Halite,Sedimentary,"Natapov and others, 2000.",4e10937343f49a9bdd078c40510156e099659a80cc6e304e4b982fbc062023d0
+DU-138-6,138,6,178.04,2B,Krichev,Belarus,53 42 N,31 43 E,Phosphate,Sedimentary,"Harben and Kuzvart, 1996.",d35e13bc5e4119af8504351488a270fa94a04c0ce6869a89fe3d6ea815573edc
+DU-138-7,138,7,195.02,2B,Mozyrskoe,Belarus,51 59 26 N,29 11 29 E,Halite,Sedimentary,"Natapov and others, 2000.",4285c50e3ec6f9f6aec990bf9ea67e2878155845e8dc2efa66b52ba66a73203f
+DU-138-8,138,8,212.06,2B,Petrikovskoe,Belarus,52 07 N,28 30 E,"Sylvite, Halite, Bromine",Sedimentary,"Troitsky and others, 1998.",5b323ac9ab231754abc7d587b405f4365b8d9d1f99bd5c03cc0ea25840e9084c
+DU-138-9,138,9,229.04,2B,Starobinsk,Belarus,52 58 29 N,27 27 28 E,"Halite, Potash",Sedimentary,"Natapov and others, 2000.",e5d28fb7f78a2641c13cbf4633e91dfc8937dd8bc73af95f11e8bd10ab56e3c0
+DU-138-10,138,10,246.02,2B,Ljubija,Bosnia-Herzeg ovina,44 33 N,16 018 E,Barite,Sedimentary,"Lode, 2003.",c10f363e53e3ea18f5f2269f96adb29c468e9ff6370c37b64e527eb6fc5e2d58
+DU-138-11,138,11,274.04,2B,Tuzla,Bosnia-Herzeg ovina,44 30 N,18 045 E,Halite,Sedimentary,"Kirkham and Rafer, 2003.",0502975836e58b21ec80f84c086584d0323e773e6fa6775e5801697b1bf71fe4
+DU-138-12,138,12,302.06,2B,Troodos Massif,Cyprus,34 55 N,32 50 E,Amber,Metamorphic,"Harben and Kuzvart, 1996",dceda7bf552e843fffb259f90b28e016c0865843fe622b7be13fa160b678017d
+DU-138-13,138,13,319.04,2B,Borovany,Czech Republic,49 21 N,14 024 E,Diatomite,Sedimentary,"Kuzvart, 1981.",db6f588372ed4f8b03536e1f4c932b64aeb6a6c7fd398244ecd6a751ce339c7a
+DU-138-14,138,14,336.08,2B,Dolni Bory,Czech Republic,49 26 N,16 01 E,Feldspar,Igneous,"Czech Republic Factbook, 2004.",5e153f778cd69ff15fdf59a0d73495f47725ffe6a9c6aeded0e984bc9e3dfd56
+DU-138-15,138,15,364.03,2B,Horní Bríza,Czech Republic,49 50 N,13 022 E,Kaolin,Surficial,"Hruska, 1991.",de363fca3aac9141aeeac08fe41ff9b35760c9b6e49b914e8fd08973c33eccf6
+DU-138-16,138,16,390.07,2B,Karlovy Vary,Czech Republic,50 13 N,12 054 E,Kaolin,Surficial,"Bolger, 1998.",627b08d85055ea7e3ffc8fb1760987d269e672528bd6323596653c783bfe2fc7
+DU-138-17,138,17,407.05,2B,Kaznejov,Czech Republic,49 53 N,13 022 E,Kaolin,Surficial,"Hruska, 1991.",5d2611ee702a93d681a8f1b88e0936965a9bd2125437debcdd930f9ca5172509
+DU-138-18,138,18,424.09,2B,Koberice,Czech Republic,49 22 N,17 007 E,Gypsum,Sedimentary,"Hruska, 1991.",4531f1d6c6952f4b32ce3c6ab926a28ca38cbf77333d72a3acfcf7f8ee65b099
+DU-138-19,138,19,441.07,2B,Podborany,Czech Republic,50 14 N,13 025 E,Kaolin,Surficial,"Bolger, 1996.",edd165e2d496986a67156a9101310eb48aa7676096fe02eec13e1cfa9ea47bdb
+DU-138-20,138,20,458.05,2B,Siilinjrvi,Finland,63 5 N,27 40 E,"Phosphate, Calcium",Sedimentary,"Krauss and others, 1984.",0497151924692c99339d4f854634506c48aa9be96e007b7d3f79f86a89682ce3
+DU-138-21,138,21,475.09,2B,Albigeois District,France,43 56 N,02 09 E,Fluorine,Hydrothermal,"McFaul and others, 2000.",4fb1cae0ee29aa350a4d63054cdf24f747f3147e88fd61a3606e2f53178551cc
+DU-138-22,138,22,492.07,2B,Etang-sur-Arroux,France,46 52 N,04 11 E,Feldspar,Igneous,"European Association of Feldspar Producers, 2004.",7af6510fed112fa8fe8bdb19820afed5d720960e36eb722e1a75fe6224cbdac2
+DU-138-23,138,23,520.09,2B,Font Sante,France,43 25 N,06 46 E,Fluorine,Hydrothermal,"McFaul and others, 2000.",2cb6196c994119638ce9ebe1cdd77c50737e157e2eaa0b4f3b20e226d19c55b1
+DU-138-24,138,24,537.07,2B,Glomel,France,48 13 N,03 24 W,Andalusite,,"European Association of Feldspar Producers, 2004.",c84cae92f8e21cd24f76f30c3fed442f0bb941f41e8b3313d3e07089535ae1db
+DU-139-1,139,1,93.02,2B,Morvan District,France,49 57 N,04 18 E,Fluorine,Hydrothermal,"Chermette, 1969",14f864a7c9b42284b752698ff1436576a5aaf3df3291f5b1800de7b06a9ec637
+DU-139-2,139,2,110.01,2B,Mulhouse Basin,France,46 46 N,07 15 E,Potash,Sedimentary,"Bouladon, 1989",4cf22a9e4b92d27cde789199761c405c3688616ac48f4f5e7e70569909846ff6
+DU-139-3,139,3,127.04,2B,Pouillon,France,43 36 N,01 00 E,Gypsum,Sedimentary,"Clarke, 1980.",2bd0e57fb263e324c773eff922cd9fcb3e9fe2c464f663f4d0a9d2f7e887e51a
+DU-139-4,139,4,144.03,2B,Riom-es-Montagnes (Bade),France,45 17 N,02 40 E,Diatomite,Sedimentary,"Harben and Kuzvart, 1996.",cbb3f10cbb6354991ebb9fefee3932fee03ad1a42f5d4ac089aba4865e2348da
+DU-139-5,139,5,172.04,2B,Saline de Hauterives,France,45 16 N,05 02 E,Halite,Sedimentary,"Roskill Information Services, 1983.",c71993140bce2c58c5645e036862b2dae19730f554a53710e3968723e0f8378f
+DU-139-6,139,6,200.06,2B,Santa Augusta,France,43 48 N,07 22 E,Limestone,Sedimentary,"Skanska, 2004.",f13e687401126250cc48d7548f72a7f523b0f462c606601db290c32705e3fa35
+DU-139-7,139,7,217.04,2B,Taverny,France,49 02 N,02 12 E,Gypsum,Sedimentary,"Clarke, 1980.",6c24c6886809fd361f453de2f5ed731c5020b276eef1bb819356d71ada58b707
+DU-139-8,139,8,234.03,2B,Trimouns,France,42 48 N,01 49 E,Talc,Hydrothermal,"Kirkham and Rafer, 2003.",200e7558dc97d8e32a1f191d509b9df1789f4c7ff1fffdecbef0e76d5253fb3d
+DU-139-9,139,9,251.06,2B,Gumbri,Georgia,42 18 N,42 39 E,Barium,Sedimentary,"Troitsky and others, 1988.",466eb8a5a2fe44b455e08f27e66c123d94c9dab055c90a022dfb8138a68b0774
+DU-139-10,139,10,268.05,2B,Kisatibskoe,Georgia,41 33 N,43 02 E,Diatomite,Sedimentary,"Trotskiy and others, 1998.",50875791eda5b0a2adae2583a69f5d2e026340b7924b09f66bb42bc9395e377e
+DU-139-11,139,11,285.03,2B,Bad Friedrichshall-Kochendorf,Germany,4015 N,09 11 E,Halite,Surficial,"Robbins, 1985",bc9604850ba993e9dada25e9083a1f336ea7192bae260463049b216adaafaa44
+DU-139-12,139,12,313.05,2B,Borth,Germany,51 36 N,06 33 E,Halite,Sedimentary,"Luttig, 1990.",099df75c0663340699acd928a1a2d158ce2cb85dfd96746b655762d384d0e0c8
+DU-139-13,139,13,330.08,2B,Braunschweig-Luneburg,Germany,52 1 N,10 025 E,Halite,Surficial,"Roskill, 1983.",8e47b11ab37886f1a82e9c97883de0584c019851fada8f1fa601871d1b82dfc0
+DU-139-14,139,14,347.07,2B,Clara,Germany,48 23 N,08 14 E,Barite,Hydrothermal,"Harben and Kuzvart, 1996",a1878bc7519f0a2bfa1f27aa806311af42e8a481bcad97a99fd67209d1ae8861
+DU-139-15,139,15,364.05,2B,Epe/Westphalia,Germany,51 11 N,07 02 E,Halite,Surficial,"Roskill, 1983.",17b6645866477bc6dc1b1e84266ecec2a592d8a9539f1b288c2e0ba02aca8696
+DU-139-16,139,16,381.09,2B,Frechen,Germany,50 55,06 49 E,Silica Sand,Surficial,"Luttig, 1990.",ee94924bce392c3f6e6d5cdb92f89c71aca96407839b07e38c4be795470b200f
+DU-139-17,139,17,398.07,2B,Friedland,Germany,51 25 N,9 056 E,Kaolin,Sedimentary,"Faulk and Hauber, 1990.",d2594bb1c09da9d0e93b54a369829467324191f90e4d125c98d1a3f1c796642c
+DU-139-18,139,18,415.11,2B,Haltern,Germany,51 54 N,07 11 E,Silica Sand,Surficial,"Industrial Minerals, 1997.",07e5632e7349d2248ef60202620cff9ae707daf1cc79844120afb592634cfde8
+DU-139-19,139,19,432.09,2B,"Heilbronn (Heibronn, Hielbronn)",Germany,49 8 N,09 19 E,Halite,Surficial,"Robbins, 1985.",d097fd657c45858dc42d56e1e6d0e85815ca0fc49e84daa25249cae804159e70
+DU-139-20,139,20,460.11,2B,Hirschau-Schnaittenbach,Germany,49 32 N,11 056 E,"Kaolin, Feldspar",Sedimentary,"Harben and Kuzvart, 1996.",7a1c7cc3a75243db185d56d00a633798c4225c0cec73abad5666e664bde36947
+DU-139-21,139,21,477.09,2B,Moosburg,Germany,48 28 N,11 056 E,Bentonite,Hydrothermal,"Harben and Kuzvart, 1996",5e271d20f251f709a4f6fca9064e11ee55bc7e4635b014a9bd2127c0ba4be847
+DU-139-22,139,22,494.07,2B,Muschelkalk (Sachen-Anhalt),Germany,51 55 N,11 030 E,Limestone,Sedimentary,"Faulk and Hauber, 1990",6712824c248b5abfb55ec30547e436faba846487161aba0833bb666e4cee2446
+DU-139-23,139,23,522.08,2B,Niedersachsen-Riedal,Germany,52 35 N,10 010 E,"Potash, Halite",Sedimentary,"Garrett, 1996",f33ca163d4d9f67de5edecbadfd75033a220c6b7067ea74b5a2b6eceb8bb5744
+DU-139-24,139,24,539.12,2B,Niedersachswerfen,Germany,51 34 N,10 046 E,Gypsum,Sedimentary,"Faulk and Hauber, 1990",a401d6f45326ee8da14a7f0ca51ee552d96b0d5379c1f30819c3ba05453dbddd
+DU-139-25,139,25,556.1,2B,Rottleberode,Germany,51 31 N,10 057 E,Fluorine,Hydrothermal,"McFaul and others, 2000.",6675d3ae42d8a0a48331d44741b2ed5038787f66e2106780053fbf9f741e5e48
+DU-140-1,140,1,93.02,2B,Salzdetfurth,Germany,52 3 N,10 00 E,"Potash, Halite, Bromine",Sedimentary,"Garrett, 1996.",91a69cb91d3b2a63d7033ab9f4062bfe302f48b2b6aa26fd5d2fc2e361601b70
+DU-140-2,140,2,110.01,2B,Weferlingen,Germany,52 19 N,11 02 E,Silica Sand,Surficial,"Industrial Minerals, 1997.",ecf0ec0a6666e2a763707d794d7b95b8b28aa9a44afbb8fbf33cb386589dc525
+DU-140-3,140,3,127.04,2B,Milos,Greece,36 40 N,24 29 E,Bentonite,Hydrothermal,"Hatjilazaridou and others, 1998",af62d88e2c0bc57924b732ee1ad19b0807da3c28767f1fc359a8fec7cef13994
+DU-140-4,140,4,155.0,2B,Yali,Greece,36 41 N,27 07 E,Pumice,Igneous,"Hatjilazaridou and others, 1998",0ddfcda30ff8a5ce9a919152e523e19a8e795b57866e92029432cf3df705c127
+DU-140-5,140,5,183.02,2B,Zidani,Greece,40 03 N,21 54 E,Asbestos,Hydrothermal,"Karkanas, 1995",05f5077b46c7654ca122b1fc93810c21b6cb270ad8b12a100cacce9df6cd8017
+DU-140-6,140,6,200.05,2B,Eger,Hungary,47 54 N,20 23 E,Limestone,Sedimentary,"Kendall, 1994.",1a722c4b96fe49f022bb574e537b9bb936ddffa4239878ae109f373880a527d9
+DU-140-7,140,7,217.04,2B,Egyházaskeszo,Hungary,47 25 N,17 020 E,Bentonite,Sedimentary,"Industrial Minerals, 2002.",9c8a57b1b8612500b46398704887765f8a7f606c21ede5b69314477fcf2c1a34
+DU-140-8,140,8,234.02,2B,Palhaza (Mt. Gyongyko),Hungary,41 11 N,19 045 E,Perlite,Igneous,"Molnar, 1989.",16372d6ad54dc19267c8e644af07e4fd6f5e3b653cdf8646c41107748a6487fc
+DU-140-9,140,9,251.06,2B,Lake Myvatn,Iceland,65 34 N,17 002 W,Diatomite,Sedimentary,"Seacology, 2004.",2a7cbe8cabf8e13baf9ec0dc1758377c539fff4f6ac409bd908ba140253dc182
+DU-140-10,140,10,268.04,2B,Acquacalda,Italy,38 15 N,14 057 E,Pumice,Igneous,"Italpumice, S.p.A., 2004.",255d112b2b3e16205dc913ad95398c825d7ee880a746d728c5c7df2238163725
+DU-140-11,140,11,285.02,2B,Belangero,Italy,45 00 N,07 25 E,Asbestos,Hydrothermal,"McFaul and others, 2000.",36a6325254b9d73dd4f93d6284aed4bb1c43f2efcd5b9214397064589c4a131d
+DU-140-12,140,12,302.06,2B,Brusnengo,Italy,45 00 N,08 15 E,Feldspar,Igneous,"Loughbrough, 1992.",7253267e23d7a373da2dfa72e2fad789df62c9a1c1c95d536527a87e9d1ca97f
+DU-140-13,140,13,319.04,2B,Campiglia Marittima,Italy,43 3 N,10 037 E,Feldspar,Igneous,"Loughbrough, 1992.",84b62d5abc4a8cbff97e0a3ba6fa3ee1bd26db853a8aabf19ac93fe7e80187d2
+DU-140-14,140,14,336.08,2B,Mont 'Ega (Montega),Italy,39 11 N,08 40 E,"Barium, Fluorine, Lead",Hydrothermal,"Harben and Kuzvart, 1996.",d17548d75168b330eb106a6ca5e5b8736014283b25cbe2f0db199a4a98ee96ed
+DU-140-15,140,15,353.06,2B,Morgongiori,Italy,39 45 N,08 46 E,Perlite,Igneous,"Harben and Kuzvart, 1996",222a04f7dc76684794a7fa5333582fe0f71f37458e5566a4d99398fd64ebe930
+DU-140-16,140,16,370.04,2B,Porticello,Italy,38 06 N,13 031 E,Pumice,Igneous,"Italpumice, S.p.A., 2004",6f79fde5762eb78afbc5161952241d8efd38e8d1f9d4856e54c4d20892de0533
+DU-140-17,140,17,387.08,2B,Volterra,Italy,43 23 N,10 045 E,Halite,Sedimentary,"Roskill Information Services, 1983.",362cde120614f83c5f580fde941f307ec7782c9a53fe323bbb5b83ea37d3e2a0
+DU-140-18,140,18,415.1,2B,"Ivittuut, Ivigtut",Kalaallit Nunaat,61 12 N,48 11 W,Cryolite,Igneous,"Wooley, 1987.",b86fcd62648a7b2be0ced90738a757490fbe6febc10ec77a110f046dc8e5e2f1
+DU-140-19,140,19,443.06,2B,"Aksaj, Chulaktau",Kazakhstan,43 8 40 N,70 27 17 E,Phosphate,Sedimentary,"Natapov and others, 2000.",da1e26121cda10b98cb0eb1bf6ceca4c87bd1904ecfb3ae4256854806c71d387
+DU-140-20,140,20,460.1,2B,Aktyubinsk,Kazakhstan,50 16 N,57 20 E,Phosphate,Sedimentary,"Kirkham and Rafer, 2003.",ca2433cbb4fd79c9ec993a173b3390fe6a33e31d6492abd35e7bfb72c2ab9817
+DU-140-21,140,21,477.08,2B,Boldulakskoe,Kazakhstan,44 41 12 N,53 28 50 E,Halite,Sedimentary,"Natapov and others, 2000.",8ed58be483a37788d4ea2f177d00a577adbacf4444b21cdb598f401622e9a9a8
+DU-140-22,140,22,494.06,2B,"Bugetysajskoe, Ijul'skoe",Kazakhstan,49 11 40 N,59 10 17 E,Asbestos,Metamorphic,"Natapov and others, 2000.",95bb1703aadabf317538ed1b1c34d5747f8159a6209f5bccf5419ca6b6d9e800
+DU-140-23,140,23,511.1,2B,Chiganak,Kazakhstan,45 2 24 N,73 42 34 E,Barium,Sedimentary,"Natapov and others, 2000.",9a6c304bb14f1f74fafd0e6bb243218091e5b559bdd4f200fecc14d83800b0a6
+DU-140-24,140,24,528.08,2B,Chilisai,Kazakhstan,49 25 N,57 20 E,Phosphate,Sedimentary,"Seltmann and others, 2003.",698ed2de0c57d240692f3d0f6520803bd07916bc8e8c47e6dc880e95ff43dc58
+DU-140-25,140,25,545.12,2B,Chulaktau-I,Kazakhstan,43 9 N,70 29 E,Phosphate,Sedimentary,"Seltmann and others, 2003.",dc09bd4837cd8636688b53f54e96f8fe8493baae7730ae9db500b095faade51b
+DU-141-1,141,1,93.02,2B,Druzhba A,Kazakhstan,51 32 24 N,76 40 8 E,"Titanium, Zirconium, Diamond",Surficial,"Natapov and others, 2000.",a4a40f8776dcd575f3cf1c3f77287951a510240bf284aa4995145114c60f67c0
+DU-141-2,141,2,110.0,2B,Dzhetygarinskoe 1,Kazakhstan,52 8 9 N,61 8 48 E,Asbestos,Metamorphic,"Natapov and others, 2000.",d910a10f48f30d9dfc38e05faf67e2e3828679e1bf7cd045cb42b53ddedeb3c3
+DU-141-3,141,3,127.04,2B,Dzhetygarinskoe 2,Kazakhstan,52 13 41 N,61 14 36 E,Talc,Igneous,"Natapov and others, 2000.",02823df8e02224ed73dc6356f0016b610a82c89fcf51f3c44e32c0aa0edb26f7
+DU-141-4,141,4,144.02,2B,Eshkeul'messkoe,Kazakhstan,48 50 46 N,67 5 13 E,Asbestos,Metamorphic,"Natapov and others, 2000.",5ecc259a4947e783e4460a24fe4ca635d845efb35cdd9d20b06dcae22b1e187d
+DU-141-5,141,5,161.0,2B,Inderskaja,Kazakhstan,48 40 15 N,51 56 59 E,Halite,Sedimentary,"Natapov and others, 2000.",ed1a40ffa81b942374f52fe6d5080dc819bc1fb6470b013d5f573ab4e1a07de2
+DU-141-6,141,6,178.04,2B,Inderskoe,Kazakhstan,48 44 23 N,52 11 26 E,Boron,Sedimentary,"Natapov and others, 2000.",d58372473be92c0ceac1c2920d1f07b59ce608142af7e1ab603133c4239e1f1f
+DU-141-7,141,7,195.02,2B,Janytas,Kazakhstan,43 33 N,69 36 E,Phosphate,Sedimentary,"Seltmann and others, 2003.",3ea0ed123d3377bc1b360de23b11f950fa9c097985f92a8cae0dba212dd3740b
+DU-141-8,141,8,212.06,2B,Kajdakskoe,Kazakhstan,44 25 52 N,53 23 9 E,Halite,Sedimentary,"Natapov and others, 2000.",77f4843385601f6fc889ff386033426d1b7a360b0e4390d5afbe36ca5502c419
+DU-141-9,141,9,229.04,2B,"Kajraktinskoe, Altyntas",Kazakhstan,49 33 11 N,59 39 5 E,Vermiculite,Surficial,"Natapov and others, 2000.",c1f31bf05d2fd71c686048ce1aff0ba4d4a6e38823bf0c84a1cc1b8c5fda47c4
+DU-141-10,141,10,246.02,2B,Kaldygajtinskoe,Kazakhstan,49 48 23 N,53 36 21 E,Halite,Sedimentary,"Natapov and others, 2000.",b087c53d2be50e229422856b32347ec9770cf5ea95a0d18c965b266778fb0d81
+DU-141-11,141,11,263.06,2B,"Kamyskol'skoe, Karakamysskoe",Kazakhstan,49 18 58 N,53 40 3 E,Halite,Sedimentary,"Natapov and others, 2000.",d71f6d73eb301ca9965b671798bf2bff51458b4075ff95e0df99742483689215
+DU-141-12,141,12,291.02,2B,Karakudukskoe,Kazakhstan,50 28 10 N,59 44 51 E,Talc,Igneous,"Natapov and others, 2000.",7cd93c4655de476c6bd0f509f92abe56cf5fff3ac64be000181486f62d82bfae
+DU-141-13,141,13,308.06,2B,Karanynsaj-Temborgen,Kazakhstan,47 33 28 N,58 22 32 E,Phosphate,Sedimentary,"Natapov and others, 2000.",dc7fa508aab459bec87b517c4c813bb419808ebaed436a37ebde09fbc6f85595
+DU-141-14,141,14,325.04,2B,Karatau Basin,Kazakhstan,44 30 N,70 00 E,Phosphate,Sedimentary,"Kirkham and Rafer, 2003.",58e5255cac369e2ee85258939e12c749b3ee3922df2758bab7a871bcfbe076b6
+DU-141-15,141,15,342.08,2B,Kenterlauskoe,Kazakhstan,46 57 10 N,75 56 53 E,Talc,Igneous,"Natapov and others, 2000.",13afeca5e971f9cd82a9867c046d864eccd94e22034d872b13b3a2952e67fe78
+DU-141-16,141,16,359.06,2B,Koksu,Kazakhstan,43 35 9 N,69 34 49 E,Phosphate,Sedimentary,"Seltmann and others, 2003.",7fc420441b81c94d5285b093fb8db306cea1034aad9375eee5906c11de755403
+DU-141-17,141,17,376.04,2B,Krasnomajskoe,Kazakhstan,53 13 23 N,68 49 20 E,Vermiculite,Surficial,"Natapov and others, 2000.",7e93208770a1506e6d2fb43a7688f3d3d9c48e4a7b949cc4fb795bb18c68db99
+DU-141-18,141,18,393.08,2B,Kudajberginskoe,Kazakhstan,47 38 36 N,48 30 58 E,Halite,Sedimentary,"Natapov and others, 2000.",3c500aa696cb9f1c87dfb101c537817158a49898c798c75fc558de5306f44f28
+DU-141-19,141,19,410.06,2B,Kulet,Kazakhstan,53 0 51 N,69 37 5 E,Muscovite,Metamorphic,"Natapov and others, 2000.",61a01d9c399ed20c8106a1d8a1eb15bfd75619cfe474a686286a3677a243f6cb
+DU-141-20,141,20,427.1,2B,Melovoe,Kazakhstan,43 41 8 N,51 29 18 E,Phosphate,Sedimentary,"Natapov and others, 2000.",edcc4f066351bb4a46f467f47fc1eea5ff83f87f0aab45692ee8ed7029cdd3b0
+DU-141-21,141,21,444.08,2B,Nenazvannoe,Kazakhstan,48 40 54 N,51 13 28 E,Halite,Sedimentary,"Natapov and others, 2000.",975d1a451817bd069453bf3a59913b0c3f5975a303d54d1a0bb56c4a9b96506a
+DU-141-22,141,22,461.06,2B,Novoaleksandrovskoe,Kazakhstan,44 59 22 N,53 48 30 E,Halite,Sedimentary,"Natapov and others, 2000.",bbda9a7681b9eb2a8e44be5f492f7b1238ca5678eca56e1a97ff9bba46112bd6
+DU-141-23,141,23,478.1,2B,Pokrovskoe,Kazakhstan,49 17 8 N,56 45 43 E,Phosphate,Sedimentary,"Natapov and others, 2000.",79c2bbb525f5476f4ed8294964ed45cdc65377aff176e912c03672c741d67436
+DU-141-24,141,24,495.08,2B,Shalkarskoe,Kazakhstan,50 29 40 N,51 45 31 E,Boron,Sedimentary,"Natapov and others, 2000.",8299d81277db649c1fbbe43e685ae1fdf8476621a7579c32f31ab3483d275400
+DU-141-25,141,25,512.12,2B,Shalkarskoe,Kazakhstan,50 23 23 N,51 55 33 E,"Sylvite, Halite",Sedimentary,"Natapov and others, 2000.",6e851c98cec65b10dabdb01627a4782d4ef10540dcaecddc5f6b53c40b69643b
+DU-141-26,141,26,529.1,2B,Taskainar South,Kazakhstan,43 8 N,75 5 E,Fluorine,Igneous,"Seltmann and others, 2003.",71e712b65fce3ba5c06bfbf8ad559f35d8bec5c66b5ecbbca7b577d096b2bb97
+DU-141-27,141,27,546.08,2B,Zhalair,Kazakhstan,49 32 38 N,72 50 9 E,Barium,Sedimentary,"Natapov and others, 2000.",7e17982ebc76de9ae3d4ee5fd040aa1989a4540fa2e66b76286d6d0e8b62d49f
+DU-142-1,142,1,93.02,2B,Zhalauly,Kazakhstan,52 53 10 N,74 14 29 E,Halite,Sedimentary,"Natapov and others, 2000.",00f8d7227c6a2d8fd28856408620dafb6747ff022ee63053850c97ca1bbdb018
+DU-142-2,142,2,110.0,2B,Zhanatas (Dzhanatas),Kazakhstan,43 33 N,69 36 E,Phosphate,Sedimentary,"Seltmann and others, 2003.",64deb08beb7425818b70cd34df1c786c7dc5979bf5954ab111adb809a8bac39a
+DU-142-3,142,3,127.04,2B,Gradesnica,Macedonia,41 05 N,21 46 E,Perlite,Igneous,"Harben and Kuzvart, 1996.",e606dd8c6be3a8fca47d1046c5a137c8f3ca91aa80ac93531fd531bf8ebbd1c6
+DU-142-4,142,4,144.02,2B,Hengelo,Netherlands,52 16 N,06 48 E,Halite,Sedimentary,"Roskill Information Services, 1983.",5420b3aa9c4b699c7368351d9d79c22bb24ed46a998bb4144bc71e43b04cd6be
+DU-142-5,142,5,172.04,2B,Weerselo,Netherlands,52 50 N,6 030 E,Halite,Sedimentary,"Kirkham and Rafer, 2003.",963a8e18bb4a6a58eaacfd703286079d05494a32ca4a924834e0f80cf9e4472b
+DU-142-6,142,6,189.02,2B,Winschoten,Netherlands,53 09 N,07 02 E,Halite,Surficial,"Roskill Information Services, 1983",72712b8f26eba3c9bf21f84276dbe337c669ea96da53e7fe478298c2894fa849
+DU-142-7,142,7,217.04,2B,Aheim,Norway,62 2 N,05 32 E,Olivine,Metamorphic,"Olerud, 1993.",8f43e14e991e79537cfd4cb03d7ade3fbf0a7e1ac0087ac6de39c03987b10df0
+DU-142-8,142,8,234.02,2B,Granasen,Norway,62 17 N,05 32 E,Dolomite,Sedimentary,"Karlsen, 1998.",8f7faf482e2482748bcaa77713707c115201e7264c6efac373103a5f16d3b668
+DU-142-9,142,9,251.06,2B,Stranda,Norway,62 18 N,06 54 E,Olivine,Metamorphic,"Olerud, 1993.",fa0cfbabc361d62f89cb7a048387235932532ddd67f8a8a8d70b1539397568f5
+DU-142-10,142,10,268.04,2B,Jeziorko,Poland,50 34 N,21 49 E,Sulfur,Hydrothermal,"Notholt, 1991.",ebe2fab45f0f3eacb8eb619637eda7a04ccb9d477167cb1e1a8eec50d7f10140
+DU-142-11,142,11,285.02,2B,Kletno III,Poland,53 18 N,16 053 E,Limestone,Sedimentary,"Jaskinia Niedêwiedzia, 2004.",f5a55b132f4a931dbd17904d5cedccf57eec79c804d68b6eb4266fad7c7fac4e
+DU-142-12,142,12,313.04,2B,Klodawa,Poland,52 15 N,18 055 E,"Halite, Potash",Sedimentary,"Harben and Kuzvart, 1996.",beb7ca2ea229bac555a676b24f588c71dbd54d6001ef496f28c36f60ba41b336
+DU-142-13,142,13,330.08,2B,Salamonde,Portugal,41 38 N,08 09 W,Feldspar,Igneous,"Mindat, 2004.",c230cb1489cf998f8c8eab0b43284cea006c3b3d5224befa63c11c0b8649bd5c
+DU-142-14,142,14,347.06,2B,"Ajkhal pipe, Alakitskoe field",Russia,66 0 26 N,111 36 53 E,Diamond,Igneous,"Ariunbileg and others, 2003.",65b103cdd62d5d4c3a48389e8b6b41ff6fd9d42c3bb2728e2cda6e5b48f06a06
+DU-142-15,142,15,375.08,2B,Bazhenovo,Russia,57 2 0 N,61 30 0 E,Asbestos,Metamorphic,"Kirkham and Rafer, 2003.",452e4e5ad3498ec16d832bd87b6fd79f4f0a1fbc33e69655d512287874698edb
+DU-142-16,142,16,392.06,2B,Dalnegorsk,Russia,44 28 41 N,135 34 54 E,Boron,Hydrothermal,"Ariunbileg and others, 2003.",a3a1413a2c6f0f8ef8047d2233453f0fd5c8dc5a96ac2063c37e386c15cb3133
+DU-142-17,142,17,409.1,2B,Elton (Lake),Russia,49 16 N,46 35 E,"Halite, Bromine",Sedimentary,"Troitsky and others, 1998.",1bc5a50a4af8bbeb93097be0f88251e3e5cfa3b115e679879ad26c25cc1191c7
+DU-142-18,142,18,426.08,2B,Gremyakha-Vyrmes,Russia,68 38 N,32 28 E,"Titanium, Iron, Phosphate",Igneous,"Kogarko and others, 1995.",a04f2f0a1930aa311ae61367f2eefb94a8c24e928701d0f53bb3cd050e2b4242
+DU-142-19,142,19,443.06,2B,Internacional'naja pipe,Russia,65 49 11 N,111 34 31 E,Diamond,Igneous,"Natapov and others, 2000.",80c55e913714fddccb29a26bf1d1816ea251f220f7b6f128e4b672c346d5b357
+DU-142-20,142,20,460.1,2B,"Kuchuk, Lake",Russia,52 42 N,79 46 E,"Sodium Sulfate, Bromine",Sedimentary,"Troitsky and others, 1998.",8fe0e846702dc6f680aece9849c1efc88818e79037f2d540d5fba6b8770064db
+DU-142-21,142,21,477.08,2B,Lazinskoe,Russia,53 52 N,39 24 E,Gypsum,Sedimentary,"Troitsky and others, 1998",90440263a734e652b15095caa2f6cfe287a3a411cdcb30e28f5f240afdc0b97f
+DU-142-22,142,22,494.06,2B,Lupikko,Russia,61 33 N,31 33 E,Feldspar,Igneous,"Troitsky and others, 1998.",8e0f0fedd3ed44822469c8da3b0d7fc0065d11e8600d3da1c83092a1f24a3bcb
+DU-142-23,142,23,511.1,2B,Mir-Sputnik,Russia,68 12 17 N,140 53 31 E,Diamond,Igneous,"Ariunbileg and others, 2003.",7ad336023b18f37c7192a19fe1916cf3f08cba24f91c6fa2430ec9becb71e4e3
+DU-142-24,142,24,528.08,2B,"Nepskaja Group (Gazhenka, Datkon)",Russia,59 12 40 N,107 54 52 E,Sylvite,Sedimentary,"Natapov and others, 2000.",21e3b97677b87389bf5f256ac53012adecd0f8f14fb06b2875c01c1a9e2444c5
+DU-142-25,142,25,556.1,2B,Novomoskovskoe,Russia,54 05 N,38 13 E,Gypsum,Sedimentary,"Troitsky and others, 1998.",7b9ec02ab492eb35efac3391baafbf3b9cb3e9f18b389306684baee3d249b2b7
+DU-143-1,143,1,93.02,2B,"Ozjornaja, Jubilejnaja pipes",Russia,65 55 58 N,110 51 16 E,Diamond,Igneous,"Natapov and others, 2000.",0d6d756f8905940a9573f0786ec17e636b6c38d68bff594c3f94828a077793bc
+DU-143-2,143,2,123.02,2B,Savinskoe,Russia,52 35 N,102 08 E,Magnesium,Hydrothermal,"Ariunbileg and others, 2003.",b7c3c1d21a549481b966bb986ea23df1f1421e5ca6f027ae8c8a8cb8cb333abb
+DU-143-3,143,3,140.0,2B,Seligdarskoe,Russia,58 24 N,125 18 E,"Phosphate, Rare Earth Elements",Igneous,"Kogarko and others, 1995.",0d05da919415ac7f01f1d92cfd6b8ff2981ab5197ecc2cf6b2469c82ba52f49d
+DU-143-4,143,4,157.04,2B,Seregovskoe,Russia,62 20 30 N,50 36 25 E,Halite,Sedimentary,"Natapov and others, 2000.",6e21b6e2e6349ae564f84ac5c93f1558e277fde5a9c399ef0395aeaf163b401e
+DU-143-5,143,5,174.02,2B,Shabrovskoe,Russia,56 30 34 N,60 46 38 E,Talc,Igneous,"Natapov and others, 2000.",360bcd7f3b5b4888987581123d3faef9a7c2c3518faac1a95a52f0e97194f57c
+DU-143-6,143,6,191.0,2B,Shedokskoe,Russia,44 13 N,40 51 E,Halite,Sedimentary,"Troitsky and others, 1998",82687bc71b5020405e141c91a81b631bc015dd13c1e0eb24c09c74d661b6a019
+DU-143-7,143,7,208.04,2B,"Sytykanskaja, Snezhinka pipes",Russia,66 21 34 N,111 26 0 E,Diamond,Igneous,"Natapov and others, 2000.",4ce4eb4a119cf25b4005e2a95196d82006114fc5062eb1269092e6c1b887e1ac
+DU-143-8,143,8,236.06,2B,"Telek (Telekskoye, Bol'Shoy Telek)",Russia,54 17 0 N,92 3 0 E,Phosphate,Sedimentary,"McFaul and others, 2000.",8c9d6296b3ef878846a6c6e6ac0a0481ad7468045fb6bbc26bd21e45f548309e
+DU-143-9,143,9,264.02,2B,Tyretskoe (Usol'sko-Bulajskoe),Russia,53 38 13 N,102 22 47 E,Halite,Sedimentary,"Natapov and others, 2000.",05223cd314d708a105f4c334dfa73dad62da18068ad867a19df7200205f6b270
+DU-143-10,143,10,292.04,2B,Udachnaya,Russia,66 26 E,112 13 E,Diamond,Igneous,"Ariunbileg and others, 2003.",ea21726e128751b67a73d346cb3e242e02318449492832dcc2a775092849a8f3
+DU-143-11,143,11,309.07,2B,"Udarnoe, Popigajskaja",Russia,71 44 40 N,111 9 13 E,Diamond,Igneous,"Natapov and others, 2000.",f1d79926bad700dd669bcc47caf78a7240af89eb6f9cfce2fdc483d603b3a4fe
+DU-143-12,143,12,326.06,2B,Verkhnekamsk,Russia,59 36 44 N,56 45 16 E,"Halite, Caranallite, Potash",Sedimentary,"Kirkham and Rafer, 2003.",f01e65cdf14d7959226d7d43677885a849d486b13a5cdf5f787242639873dec8
+DU-143-13,143,13,343.05,2B,Verkhotina,Russia,65 40 0 N,40 40 0 E,Diamond,Igneous,"Kirkham and Rafer, 2003.",ddf9b6e1a97f85c97696640a009e467c1d0c2da9a8188c5ce69cba6208dfaf65
+DU-143-14,143,14,360.08,2B,Viatka Kama (Rudnichny),Russia,59 37 N,52 28 E,Phosphate,Sedimentary,"McFaul and others, 2000.",ee2bc60b73b36cf6868b377fa64c6b932eb8caefe592533a1b69d5605054f689
+DU-143-15,143,15,377.06,2B,Voznesenka-2,Russia,44 11 01 N,132 08 05 E,Fluorine,Igneous,"Natapov and others, 2000.",2cf885c9a5c2447262edf817a72b1913625f0587a6edca5b29c590c67ffcbfc7
+DU-143-16,143,16,395.03,2B,Yubileinaya,Russia,66 00 N,111 41 E,Diamond,Igneous,"Ariunbileg and others, 2003.",8103f8e03696b21e0de0f0c9d719474e7db393d4fa038382c7d1bfde0f0ae282
+DU-143-17,143,17,412.1,2B,Ddbrava-Miková,Slovakia,48 39 N,20 14 E,Magnesium,Hydrothermal,"Grenda and Trading, 1994.",7d4e88550bb7d65322ee3c5c1c3b6fe5197c449cdad690e40c83b34ed00ba8c8
+DU-143-18,143,18,429.08,2B,Kosice,Slovakia,48 43 N,21 15 E,Magnesium,Sedimentary,"Hruska, 1991.",311e89e23dfd4966c5f52b19640a790c508fb6ece4c8229a1a23d17a9e3bf13b
+DU-143-19,143,19,446.06,2B,Lehotka pod Brehy,Slovakia,48 33 N,18 048 E,Perlite,Igneous,"Harben and Kuzvart, 1996.",f1ecbd7479b4cc4aad28ed4d413d461a8f808b30fcc5625e14515658cbfc723a
+DU-143-20,143,20,463.1,2B,Lubenik,Slovakia,48 40 N,20 12 E,Magnesium,Hydrothermal,"Harben and Kuzvart, 1996.",f3ff6622c09c79a236e74ab91ebb8a00635d5bb406fd6c285eb135490009252b
+DU-143-21,143,21,480.08,2B,Male Krstenany,Slovakia?,48 38 N,18 026 E,Dolomite,Sedimentary,"Hruska, 1991.",0dad32e7d0acfae1c4e21277eceabb7bc12cefd7c7fedb7171fda0473552ed50
+DU-143-22,143,22,497.07,2B,Mociar,Slovakia,48 21 N,19 015 E,Diatomite,Sedimentary,"Hruska, 1991.",b9e963104df1b45d0fbb6927663a7f570bf56bfe5343ebe3ec5937a3eed9662d
+DU-143-23,143,23,514.1,2B,Aldea Moret,Spain,39 25 N,06 25 W,Phosphate,Igneous,"British Sulphur Corporation, 1987.",c08364279be1e253855f6e25d831c2aeb22172a286891e723b99ab962adc870e
+DU-143-24,143,24,542.12,2B,Cerezo de Rio Tiron,Spain,42 29 N,03 08 W,Sodium Sulphate,Sedimentary,"Regueiro y Gonzalez-Barros, 1995.",c5e0428e188ed6748b4c0cc00f59501cb5306b93ada90fbd0c8f33460c17b020
+DU-144-1,144,1,93.02,2B,El Castellar,Spain,39 52 N,04 01 W,Sodium Sulphate,Sedimentary,"Vazquez-Guzman, 1989.",7c0d4541fc183c975b491698583d20816d3d47c27b57917fb10c3a68de1191fd
+DU-144-2,144,2,110.01,2B,Huelva,Spain,37 16 N,06 57 W,Halite,Sedimentary,"Roskill Information Services, 1983.",5ace23275e5700edeb6b14e6643ea8fccd8fbc64c3402c211865cd712dbc1b6a
+DU-144-3,144,3,138.02,2B,Pinoso,Spain,38 24 N,01 02 W,Halite,Sedimentary,"Vazquez-Guzman, 1989.",ac2cfa0f3b2a2425284332bab2846c30d1c8c33ec36e2c12e2fc640fb0fa83d8
+DU-144-4,144,4,155.01,2B,Suria,Spain,41 50 N,01 45 E,Potash,Sedimentary,"Pearse, 2000.",d1c96f61b4acd6ee82d842963f1091c39d48f6e5dc15b8567ecf5e94d385a155
+DU-144-5,144,5,172.04,2B,Torrelavega,Spain,43 21 N,04 03 W,Halite,Sedimentary,"Roskill Information Services, 1983.",362cab34f0470d99002a21bd36ca6a6bd60e1c8b6e912483b38fd27815eecf50
+DU-144-6,144,6,200.06,2B,Vicalvaro-Vallecas,Spain,40 24 N,03 36 W,Sepiolite,Sedimentary,"Harben and Kuzvart, 1996.",27792feb814e0796e1094ebb5cb2addc42cf06f621388688fc47021b9283d9e2
+DU-144-7,144,7,217.04,2B,Backegruvan,Sweden,58 50 N,15 034 E,Feldspar,Igneous,"International Minerals, 1999.",6b89d3794ecd3e266b0f01202d4dd1524ccf27b1701cfb122e8fd3dea75a179b
+DU-144-8,144,8,234.03,2B,Gotland,Sweden,57 50 N,18 048 E,Limestone,Sedimentary,"Wikk, 1996.",44957d74d8e1c65bbfcd8a2b88bef1038478d07534e3466c08baf6c724e6124b
+DU-144-9,144,9,251.06,2B,"Khodzhamunyn, Khodzhasartys",Tajikistan,37 43 57 N,69 33 36 E,Halite,Sedimentary,"Natapov and others, 2000.",9d5d4511d56ce91891a4fd85e4357c771dac0228bfef4806c78512d0bea5281f
+DU-144-10,144,10,279.02,2B,Nurek,Tajikistan,38 23 25 N,69 19 11 E,Halite,Sedimentary,"Natapov and others, 2000.",59be030d575588575378a798e809bf73448ff85dd282cfaf6c863863d5934c31
+DU-144-11,144,11,296.06,2B,Tanapchi,Tajikistan,37 54 56 N,69 30 12 E,Halite,Sedimentary,"Natapov and others, 2000.",85de8ad23dc75e837454c23dcd60d30c679ca4aa15b12f78e713a61f3ee93460
+DU-144-12,144,12,313.04,2B,Tutbulak,Tajikistan,38 16 2 N,69 3 59 E,Halite,Sedimentary,"Natapov and others, 2000.",c9b2b1f232a9da4c8b86fcf886beeb6e5f545d3aa3e80e2dfcace54e2ad59d4d
+DU-144-13,144,13,330.08,2B,Chashranta,Turkmenistan,37 35 8 N,66 11 48 E,Sylvite,Sedimentary,"Natapov and others, 2000.",194d16db8aa2b8f1840744c13a2a4d3229efcb2699fec558e2f626225ceebaee
+DU-144-14,144,14,347.06,2B,Divichi-Burunskoe,Turkmenistan,39 32 14 N,53 26 0 E,Halite,Sedimentary,"Natapov and others, 2000.",46571fce9846195ee04d656b246db3792b76bdbd2688e2998e9ec134f2c08118
+DU-144-15,144,15,364.04,2B,Gaurdak,Turkmenistan,37 50 N,66 10 E,"Potash, Sulfur",Sedimentary,"McFaul and others, 2002.",2d6fadd899c39cc9811aaa2cbaf171b8cd69e2fd5119ee39561e4ad476c1e145
+DU-144-16,144,16,381.08,2B,Karashor,Turkmenistan,40 31 9 N,56 52 39 E,Halite,Sedimentary,"Natapov and others, 2000.",6f279dfbf6eadff6bdda018f4352a2e2d0f314e43065eddb07571371557132ab
+DU-144-17,144,17,398.06,2B,Sultan-Sandzharskoe,Turkmenistan,41 6 36 N,61 33 55 E,Halite,Sedimentary,"Natapov and others, 2000.",fdf68559379f131c3d13b3572559088bd686d4c8124b8100f4ef847d0a2d27e1
+DU-144-18,144,18,415.1,2B,Zaliv Kara-Bogaz-Gol,Turkmenistan,42 5 12 N,53 22 21 E,Halite,Sedimentary,"Natapov and others, 2000.",e3bd55269ef3c173626cc63d878e72a2633a19fc3798b261487ce9a66cccb0c9
+DU-144-19,144,19,432.08,2B,Artemovskoe,Ukraine,47 42 N,38 38 E,"Gypsum, Halite",Sedimentary,"Troitsky and others, 1998.",3a0988e5acadf204ac0718d7e64422116332b1f057b61c233e05c1b665a2b137
+DU-144-20,144,20,449.07,2B,Chernigovskii (Novopoltavskii),Ukraine,47 14 N,36 15 E,"Phosphorus, Rare Earth Elements, Iron, Titanium",Igneous,"Kogarko, 1996.",30a6f8c05f3ebab12ec3b06bc4f4b82b069931730812ad3a045e3b9bcb7bc6b3
+DU-144-21,144,21,477.08,2B,Komsomolskoe,Ukraine,47 40 N,38 05 E,Limestone,Sedimentary,"O'Driscoll, 1998",42ab69e3e0bab31793e6618309dae9d17b8ce0dd3d28ec5ff5dbd1ed3216205d
+DU-144-22,144,22,494.06,2B,Novorayskoe,Ukraine,48 35 N,37 29 E,Kaolin,Sedimentary,"O'Driscoll, 1998.",12508779a77dfb692e3d6c040efaf721266ab39188cdd241a7069b40974cc028
+DU-144-23,144,23,511.1,2B,Oktyabrskoye,Ukraine,48 25 N,37 10 e,Kaolin,Sedimentary,"O'Driscoll, 1998.",a69de9fc195e044ee9b00650c9716590fd44c722dab0c6554a5c3fb8194e7916
+DU-144-24,144,24,528.08,2B,Petrikovskoe,Ukraine,48 47 55 N,34 29 15 E,"Potash, Halite, Bromine",Sedimentary,"Troitsky and others, 1998.",5eb38cc8a2d377377356152f81645a0c44329d1124057ca0c85332a0965ca862
+DU-144-25,144,25,545.12,2B,Sivash,Ukraine,45 57 N,33 50 E,Bromine,Sedimentary,"Troitsky and others, 1998.",209f5a0519ecb819fa0ac3b44ff56a4265a2131e5546ff8b53233d62c96435a7
+DU-145-1,145,1,93.02,2B,Slavyanskoe,Ukraine,48 55 N,33 50 E,Halite,Sedimentary,"Troitsky and others, 1998.",72048bdb7b32132a47f0c6c40627bc200caeff72d0e7d918cd2b46a0ad6ca839
+DU-145-2,145,2,110.01,2B,Stebnikovskoe (Stebnik),Ukraine,49 15 N,23 40 E,Potash,Sedimentary,"Troitsky and others, 1998.",40ba50c72a34a4fc06ce4c2228ab7e08f596c3e252ca45eb89f8ea53110737ae
+DU-145-3,145,3,127.04,2B,"Vilnohirsk (Mayshev, Dnieproperovsk)",Ukraine,48 29 00 N,34 01 15 E,"Titanium, Zirconium, Kyanite, Staurolite",Surficial,"O'Driscoll, 1998",654d94b4476e5803b35bb46f6a8d55cbfa88e14a289736c614e7db04fea58e33
+DU-145-4,145,4,155.01,2B,Bodmin Moor,United Kingdom,50 22 N,04 36 W,Kaolin,Hydrothermal,"Harben and Kuzvart, 1996.",9e93a393f8f1f11975c1d714a150341a28a307af9127906de791bc808bb05903
+DU-145-5,145,5,183.02,2B,Boulby,United Kingdom,54 34 N,00 49 W,Potash,Sedimentary,"Mining Technology, 2004",7a24783e72eef32b6ff3b44f3a34e21de8ea8b62a2f593c5d3fa071d77361ff5
+DU-145-6,145,6,211.04,2B,Bovey Basin,United Kingdom,50 33 N,03 36 W,Kaolin,Sedimentary,"Harries-Rees, 1992.",43435629b8ae73e28bdce7213e52d160aaefad086e21f4227383ad50f1c29617
+DU-145-7,145,7,239.06,2B,Dene Quarry,United Kingdom,53 06 N,01 33 W,Limestone,Sedimentary,"British Geological Survey, 2004",ce80898d59ef519837fc10e4175712a36b307c9d0647cc0cf3e3deef6bd91151
+DU-145-8,145,8,267.01,2B,Lee Moor,United Kingdom,50 26 N,04 00 W,Kaolin,Hydrothermal,"Bristow and others, 2002.",80daef093c0402492eefe3500a8897cf718af551fee4c04f310d257d665a7b2b
+DU-145-9,145,9,295.03,2B,Norwich,United Kingdom,52 38 N,01 18 E,Halite,Sedimentary,"Roskill Information Services, 1983.",ba76e3ec838d5f9757314c4e283d12849f2934788eaf220095cd2fe02f2c8e0a
+DU-145-10,145,10,323.06,2B,Peninine,United Kingdom,53 8 N,01 32 W,Fluorine,Igneous,"McFaul and others, 2000.",199e4db6b595d593625c246bb18486249d75749f315d4f39ba7b81d497ddcd21
+DU-145-11,145,11,351.07,2B,St. Austell,United Kingdom,50 22 N,04 53 W,Kaolin,Hydrothermal,"Harben and Kuzvart, 1996.",8397c9961b96be679c3b0c66ddc9e369d5c673b4f013659ec0951e4c12e533b1
+DU-145-12,145,12,379.04,2B,St. Austell,United Kingdom,50 22 N,04 53 W,Kaolin,Hydrothermal,"Harben and Kuzvart, 1996.",8397c9961b96be679c3b0c66ddc9e369d5c673b4f013659ec0951e4c12e533b1
+DU-145-13,145,13,407.05,2B,Akzamar (Azkamar),Uzbekistan,39 59 N,64 54 E,Bentonite,Sedimentary,"Troitsky and others, 1998.",f57400baab729098e5b4e43712dd5562c3522d6c6467e626be3a5f4070b1f486
+DU-145-14,145,14,424.09,2B,Dzheroj-Syrdara (Sardara),Uzbekistan,41 21 41 N,64 30 43 E,Phosphate,Sedimentary,"Natapov and others, 2000.",169265a8ed8fbc32d4517da3a1480e484a0fb22aa941e55b6bebf62cb9762f06
+DU-145-15,145,15,441.08,2B,Dzheroj-Tashkura,Uzbekistan,41 3 54 N,64 10 38 E,Phosphate,Sedimentary,"Natapov and others, 2000.",0e5e3d949e0e576f0a58a0b00c60210afce953ec39a3c2bbb6f0782e679a1e16

@@ -68,6 +68,7 @@ const mineResearch=(()=>{
      (data.tw.stats.has(r.code)?'<button class="inlineButton" data-tw="'+r.code+'">'+num(data.tw.stats.get(r.code).all)+' land footprints · '+num(data.tw.stats.get(r.code).empty)+' without a position inside ↗</button>':'')+
      (data.osm.stats.has(r.code)?(data.osm.stats.get(r.code).shown?'<button class="inlineButton" data-osm="'+r.code+'">'+num(data.osm.stats.get(r.code).shown)+' community outlines ↗</button>':'')+
       '<small>'+link('https://www.openstreetmap.org/copyright','© OpenStreetMap contributors')+' · '+(data.osm.stats.get(r.code).shared?'Shared extract '+data.osm.stats.get(r.code).shared+' · '+(data.osm.heldBy[data.osm.stats.get(r.code).shared]||0)+' held across extract':data.osm.stats.get(r.code).total?(data.osm.stats.get(r.code).total-data.osm.stats.get(r.code).shown)+' held for boundary review':'No quarry polygons in this extract')+'</small>':'')+
+     (discLayer.countryLink(r.code))+
      (r.code==='SA'?link('#registers/hijaz','58 historical descriptions · 3 plan references · 16 exploration holes'):'')+
      (r.code==='AL'?link('#registers/drin/history','63 historical areas · 573 extraction permits · 861 resource points'):'')+
      (r.code==='LB'?link('#registers/drin/quarries','Seven gravel quarry labels · Nabatieh extract'):'')+
@@ -185,7 +186,7 @@ const mineResearch=(()=>{
    '<div class="mineActions">'+button('kukMap','Show study area')+link(m.url,'Mining p. 37')+link(m.map_url,'Fig. 1')+'</div>'+
    data.neaStudies.filter(t=>t.site===code&&t.key.startsWith('growth-')).map(t=>
     '<article><strong>'+esc(t.material)+'</strong><p>'+esc(t.evidence)+'</p><small>'+esc(t.limit)+'</small>'+link(t.url,t.locator)+'</article>').join('')+
-   overlaps(data,m)+(sample?pyreneesCard('KUK-1'): '')+(sample?'<h3>Pit 18 · sample link unresolved</h3><p>Ontoev ties bismuthinite sample <b>3/56</b> to pit 18. Buk-4 has bismuthinite too, but its fluids were measured in vein quartz. The 1964 account describes stockwork stringers. Neither mineral nor deposit fixes the location.</p>'+
+   overlaps(data,m)+(sample?pyreneesCard('KUK-1'): '')+(sample?'<h3>Pit 18 · sample link unresolved</h3><a href="#registers/disc/cases/Bukuka">Compare the original coordinate notes ↗</a><p>Ontoev ties bismuthinite sample <b>3/56</b> to pit 18. Buk-4 has bismuthinite too, but its fluids were measured in vein quartz. The 1964 account describes stockwork stringers. Neither mineral nor deposit fixes the location.</p>'+
     link('#registers/chita','1913 and 1915 plans · technical projects Р-1908')+footprintView.lake(data)+district(data)+
     '<details id="bukukaSurvey"><summary>2003 survey · Soviet and later sources</summary>'+
     '<p>The M-50-26 deposit entry places the field at 51°11′ N, 116°37′ E. That is about 4.5 km from the centre of the 2019 study box. Neither point identifies a pit.</p>'+

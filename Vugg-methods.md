@@ -1,5 +1,11 @@
 # Vugg mineral and fluid evidence
 
+## Historical records, shared coordinates and trapped gas
+
+[Disc 2 and the Eurasian deposit tables](Vugg-Disc.md) preserve 28,049 historical references, including 3,290 held off the map. Each has a source row, position check and country review. The 24,759 plotted references can overlap each other and the main inventory. Among 2,554 mapped MAS producer labels, 122 have no exact identifier in the later export. The comparisons within 10 km of these 122 retain separate identities. The Bukuka and Belukha location notes share one geographic range. Neither a locality match nor depth zoning ties Buk-4 to pit 18.
+
+[Pasto Bueno](Vugg-Disc-pasto.csv) supplies four paired bulk extractions from wolframite. The CO₂ unit differs between table and figure. The [fits](Vugg-Disc-fits.csv) recover the printed regression lines under either reading of the scale. Preserve both possibilities. Gas per gram of crystal cannot determine the concentrations in one inclusion or validate a simulator recipe. The [growth register](Vugg-Disc-growth.csv) distinguishes observed enclosure from spatial zoning and modeled intervals.
+
 ## Saudi Arabia · Historical plans and trapped waters
 
 [Survey, methods and replay](Vugg-Hijaz.md) tracks 72 descriptions from the northwestern Hijaz, three printed coordinates at Mahd and 16 exploration holes. The optional layer adds 77 references at 71 positions. Fourteen descriptions remain off Earth. Existing inventory totals and all 33 unplaced Yearbook facilities retain their prior status.

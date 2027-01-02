@@ -1,0 +1,9 @@
+﻿key,sample,group,density_g_cm3,H2O_mg_g,CO2_number,CO2_table,CO2_figure,CO2_ug_if_table,page,figure_page
+PB1,7Mn-WO4 · 1,M,7.04,0.0475,0.101,µmol/g,µg/g,4.44501,5,4
+PB2,7Mn-WO4 · 2,M,7.09,,,µmol/g,µg/g,,5,4
+PB3,7Mn-WO4 · 3,M,6.22,0.1580,0.290,µmol/g,µg/g,12.7629,5,4
+PB4,7Mn-WO4 · 4,M,5.78,,,µmol/g,µg/g,,5,4
+PB5,7Mn-WO4 · 5,M,7.07,,,µmol/g,µg/g,,5,4
+PB6,9H-164,M,7.35,0.0357,0.126,µmol/g,µg/g,5.54526,5,4
+PB7,7H-Blk-WO4,F,5.85,0.3540,0.352,µmol/g,µg/g,15.49152,5,4
+PB8,9H-Blk-WO4,F,6.94,,,µmol/g,µg/g,,5,4
