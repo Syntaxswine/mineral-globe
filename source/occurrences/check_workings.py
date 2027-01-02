@@ -89,6 +89,8 @@ def verify_public(original=False):
     facet.verify(data,rows,manifest,original)
     import disc
     disc.verify(data,rows,manifest,original)
+    import far
+    far.verify(rows,manifest,original)
     import taimyr
     taimyr.verify(rows,manifest,original)
     import hijaz

@@ -1,7 +1,7 @@
 // The disc preserves two different numbering systems. Only match IDs within a series.
 const discLayer=(()=>{
- const all=new Map(),country=new Map(),n6=new Map()
- const tests={'':'All archive references',dN6:'2017 · Norilsk map symbols',dProd:'MAS · producer labels',dPlant:'MAS · plant in later export',dLost:'MAS · producer ID absent later',dPit:'MAS · pit or main entrance',dMas:'MAS/MILS · all mapped',dMr:'MRDS · site records',dMany:'MRDS · several later IDs',dFar:'ID link over 10 km',dReport:'2005 · deposit tables',dW:'Tungsten records'}
+ const all=new Map(),country=new Map(),n6=new Map(),pacific=new Map(),districts=new Map()
+ const tests={'':'All archive references',dFE:'North Pacific · 1997 survey',dFEL:'North Pacific · lodes',dFEP:'North Pacific · placers',dN6:'2017 · Norilsk map symbols',dProd:'MAS · producer labels',dPlant:'MAS · plant in later export',dLost:'MAS · producer ID absent later',dPit:'MAS · pit or main entrance',dMas:'MAS/MILS · all mapped',dMr:'MRDS · site records',dMany:'MRDS · several later IDs',dFar:'ID link over 10 km',dReport:'2005 · deposit tables',dW:'Tungsten records'}
  function unpack([keys,...a]){
   return a.map(values=>{
    const t={}
@@ -10,7 +10,15 @@ const discLayer=(()=>{
   })
  }
  function add(rows){
-  all.clear();country.clear();n6.clear()
+  all.clear();country.clear();n6.clear();pacific.clear();districts.clear()
+  if(typeof farData!=='undefined'){
+   for(const v of farData.districts)districts.set(v.key,v)
+   for(const r of farData.survey)if(!r.hold){
+    pacific.set(r.key,r)
+    rows.push([+r.lon,+r.lat,r.name,({RU:'Russian Federation',CA:'Canada',US:'United States'})[r.code],
+     [r.major,r.minor].filter(Boolean).join(', '),'','1997 USGS · '+(r.series==='L'?'lode':'placer district')+' · '+r.model,r.key])
+   }
+  }
   if(typeof taimyrData!=='undefined')for(const t of taimyrData.symbols){
    n6.set(t.key,{...t,code:'RU'})
    rows.push([+t.lon,+t.lat,t.label,'Russian Federation','Nickel, copper, platinum-group elements','','2017 USGS · '+t.kind+' symbol',t.key])
@@ -28,6 +36,7 @@ const discLayer=(()=>{
   for(const v of unpack(discData.links))all.get(v.key).links.push(v)
  }
  function passes(k,v){
+  if(pacific.has(k)||v?.startsWith('dFE'))return pacific.has(k)&&(v==='dFE'||v==='dFE'+pacific.get(k).series)
   if(n6.has(k)||v==='dN6')return n6.has(k)&&v==='dN6'
   const t=all.get(k)
   switch(v){
@@ -46,6 +55,10 @@ const discLayer=(()=>{
   }
  }
  function words(k){
+  if(pacific.has(k)){
+   const r=pacific.get(k)
+   return [k,r.name,r.model,r.number,r.major,r.minor,r.source_region,r.code,r.series==='P'?'placer district':'lode',r.references,...farData.districts.filter(t=>t.survey===k).map(t=>t.archive)].join(' ')
+  }
   if(n6.has(k)){const r=n6.get(k);return [k,r.label,r.reading,r.kind,'Norilsk nickel copper platinum group elements'].join(' ')}
   const t=all.get(k)
   return [k,t.name,t.country,t.commod,t.operation,t.status,t.POR,t.PLT,t.MINEMET,t.MOC1,t.model,...t.links.map(v=>v.dep_id)].join(' ')
@@ -55,8 +68,21 @@ const discLayer=(()=>{
   const t=country.get(cc)
   return t&&(count(t)||+t.held)?link('#registers/disc/countries/'+cc,count(t)+' historical references · '+t.held+' held'):''
  }
- function countries(){return [['','All mapped countries'],...[...country.values()].filter(t=>t.code&&count(t)).map(t=>['@'+t.code,t.name])]}
+ function countries(far=false){
+  if(far)return [['','All three countries'],['@RU','Russia'],['@CA','Canada'],['@US','United States']]
+  return [['','All mapped countries'],...[...country.values()].filter(t=>t.code&&count(t)).map(t=>['@'+t.code,t.name])]}
+ function caution(k){
+  const t=districts.get(k)
+  return t?'<p class="irWarn">'+esc(t.assessment+' · '+Number(t.km).toFixed(2)+' km to the survey reference. '+(t.assessment==='Location conflict'?'Do not use this point to locate a mine.':'The district can cover multiple workings.'))+'</p>':''
+ }
  function card(k){
+  if(pacific.has(k)){
+   const t=pacific.get(k)
+   return '<h3>'+esc(t.name)+'</h3><p>'+esc(t.number+' · '+(t.series==='P'?'Placer district':'Lode')+' · '+[t.major,t.minor].filter(Boolean).join(', '))+'</p>'+
+    '<p>USGS 96-513-B · survey position only. Extraction and present activity unverified.</p>'+
+    (t.outside_sheet==='1'||t.other_positions?'<p class="irWarn">'+(t.outside_sheet==='1'?'Outside the nominal map sheet. ':'')+(t.other_positions?'Shared position. ':'')+'Check the survey record.</p>':'')+
+    '<button class="mineAction" data-sh="far/survey/'+k+'">Read the survey record ↗</button>'
+  }
   if(n6.has(k)){
    const t=n6.get(k)
    return '<h3>'+esc(t.label)+'</h3><p>Norilsk · USGS 2017 · '+esc(k)+'<br>Nickel, copper, platinum-group elements</p>'+
@@ -68,9 +94,10 @@ const discLayer=(()=>{
    t.group==='MRDS'?'A historic site record can be a mineral occurrence without extraction.':
     (t.POR?'Point refers to '+t.POR+'. ':'')+(passes(k,'dPlant')?'Later classified as a plant. ':'')+'Status describes the archive.'
   return '<h3>'+esc(t.name)+'</h3><p>'+esc(k+' · '+t.series+' · '+t.commod)+'</p><p>'+esc(note)+'</p>'+
+   caution(k)+(districts.has(k)?'<button class="mineAction" data-sh="far/districts/'+k+'">Compare placer districts ↗</button>':'')+
    '<button class="mineAction" data-sh="disc/sites/'+k+'">See source and later IDs ↗</button>'
  }
- return {add,all,get:k=>all.get(k)||n6.get(k),tests,passes,card,words,countries,countryLink,count,mapped:k=>n6.has(k)||all.has(k)&&!all.get(k).hold}
+ return {add,all,caution,get:k=>all.get(k)||n6.get(k)||pacific.get(k),tests,passes,card,words,countries,countryLink,count,mapped:k=>pacific.has(k)||n6.has(k)||all.has(k)&&!all.get(k).hold}
 })()
 
 function discView(focus,{go,repo,pick}){
@@ -130,6 +157,7 @@ function discView(focus,{go,repo,pick}){
   const loc=report?src('eurd.pdf',key.split('-')[1],t.series+' · PDF '+key.split('-')[1]):pub
   let html=head(t.name||'Unnamed record')+p(loc+' · row '+t.row+' · '+esc(key))+
    (t.hold?warn('Off map · '+t.hold):map(key))+
+   (L.caution(key)?L.caution(key)+go('far/districts/'+key,'Compare placer districts'):'')+
    grid([['Source label',t.country],['Coordinates',t.north+' / '+t.east],['Land unit',t.interior],['Commodity codes or names',t.commod],...(report?
     [['Deposit model',t.model],['Earlier source',t.reference]]:mas?
     [['Archive status',t.status],['Operation',t.operation],['Point refers to',t.POR],['Precision',t.POP==='99999'?'>10 km':t.POP?t.POP+' m':''],['Mining method',t.MINEMET],['Plant type / ID',[t.PLT,t.PID].filter(Boolean).join(' / ')],['Milling',t.MILLMET],['First commodity / modifier / rank',[t.COM1,t.MOC1,t.MAR1].filter(Boolean).join(' / ')]]:

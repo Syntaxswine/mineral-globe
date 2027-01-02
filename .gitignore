@@ -1059,6 +1059,12 @@ __pycache__/
 !/source/occurrences/marble.js
 !/source/occurrences/check_marble.cjs
 
+!/Vugg-FarEast-*.csv
+!/Vugg-FarEast.json
+!/Vugg-FarEast.md
+!/source/occurrences/far.py
+!/source/occurrences/far.js
+!/source/occurrences/check_far.cjs
 !/Vugg-Taimyr-*.csv
 !/Vugg-Taimyr.json
 !/Vugg-Taimyr.md

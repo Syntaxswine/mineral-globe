@@ -21,8 +21,8 @@
       "sha256": "064d02266b6d415606a26413c9c63806dceca4b79ad9ea2d1c361a75c60b116b"
     }
   ],
-  "offline_sha256": "27a948bdf41aea8cf29c30cb07079d72218e2a424f1a3bb881158fe861acd859",
-  "offline_bytes": 155442210,
+  "offline_sha256": "0b2972b69b1de3910a94c453b7cabcb05624c03010c84a938c1f9259da445a41",
+  "offline_bytes": 155702484,
   "download_page_sha256": "396389c02dc07b18a1de6232b6c280a5c07967e08f8ad6e7930ff0dfee1da726",
   "mine_encoding": "point-columns-1",
   "logical_mines_sha256": "caa01050c0ede97a72c31530a4b69d3790c08b82e28f5339f228b2a1403272c2",
@@ -2071,7 +2071,7 @@
       "staged": 245
     }
   },
-  "archive_sha256": "d3f273722761be625edac25b067d5e6993a83eb2a0d9fca4845d6b4be436aec6",
+  "archive_sha256": "ba0b00f2a2607559d2c2816c7ec9ef4454487a8c919dbdbd75354ec106a888de",
   "payload_sha256": {
     "mines.gz": "962a3e8a743e5655e3a67a5b73174e5d7133d4466b438b1e0724d1df0ada3e47",
     "network.gz": "39c6d88ba6fa856bc14112267292638eba2f4384bb1fc505f109eb8d593ce804",
@@ -2147,5 +2147,19 @@
     "Vugg-Taimyr-sources.csv": "9750991ab7ca1fb9982dfa8e4a373f2126a195ccb92a14e2c6bceb6bd211bddc",
     "Vugg-Taimyr-symbols.csv": "39c19c178558dbab4dd2aec9ddff9ffefedfdcb5b5fd7dc45d8c31cfa35cee92",
     "Vugg-Taimyr.json": "98f340873fd2de22c680dbcc326f2a2d9f175f13409dcc3058324bd2b3bb506b"
+  },
+  "far_audits": {
+    "Vugg-FarEast-districts.csv": "337e3ae2c72a28c4323ce577c787a6c875b597b71bd72a11811bea47ce70a3b1",
+    "Vugg-FarEast-editions.csv": "7d4ef30b5d3d1605afce18735a693090d9ec16c3a366a6607a069b7caab86429",
+    "Vugg-FarEast-groups.csv": "6de78d4c6a2c8811ae14863ff94564c9fb83aece66d2ff7d3d4eaf29a82d899e",
+    "Vugg-FarEast-growth.csv": "a75c278725a23e7c76209cd18ff988e3c614c321f64b06412c24812d87321c8c",
+    "Vugg-FarEast-kekura.csv": "d54f515d756d8c49852804668816e70d3479cc699051b134bfc3e25154143080",
+    "Vugg-FarEast-pages.csv": "614f14d89e7c8a3e9d3a6adfca79da78759fe7125f606a1f642b07c3f407aa90",
+    "Vugg-FarEast-screen.csv": "e007353ba88b21b5a9929c9201b1790c049d55b9d9746d2ecd8ac0b308b7c820",
+    "Vugg-FarEast-sources.csv": "b2bf4fe50f469550a0adddac28d3aa45598cfe32a7af7de9040f41a5947dbc51",
+    "Vugg-FarEast-strokes.csv": "d01b9c3a950c6ae0d8228bdd84dd226533b1ef4f618906cc496fb98a149cd5d6",
+    "Vugg-FarEast-survey.csv": "0532df2a424d6cc0bb3465b962ec991fc969496b9d030ae42521751e5e9a4109",
+    "Vugg-FarEast-unassigned.csv": "1a5f3ac47bb714b55be58ddf44669cc048053b46ca79fd4f6574967b980527de",
+    "Vugg-FarEast.json": "e3665c588c14a258fa908838ac84606ea136f596cc145c0e104d44ed75407ead"
   }
 }

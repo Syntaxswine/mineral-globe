@@ -1,0 +1,11 @@
+﻿key,pdf,page,printed,table,row,y_pt,sample,location,level,adit,host,type,eutectic_C,ice_C,hydrate_C,CO2_melt_C,CO2_hom_C,hom_C,calculated_wt_pct_NaCl_eq,proposed_system
+K1,karal17.pdf,18,43,7,1,174.7,3002,Vein 36,520,19,Quartz,L,"-22,6","-2,8",н,н,н,230–250,"4,65",NaCl–Na2B2O8–H2O
+K2,karal17.pdf,18,43,7,2,209.6,3006-2,Vein 45,520,19,Quartz,LC,"-32,5","-3,5","8,7","-57,7",24Г,265–310,"2,35",MgCl2–H2O
+K3,karal17.pdf,18,43,7,3,233.7,3015,Zone 75,480,6,Quartz,L,"-37,6",-2,н,н,н,245,"3,39",Na2CO3–K2CO3–H2O
+K4,karal17.pdf,18,43,7,4,247.1,3015,Zone 75,480,6,Quartz,L,-20,"-3,6",н,н,н,181–270,"5,86",NaCl–H2O
+K5,karal17.pdf,18,43,7,5,260.4,3015,Zone 75,480,6,Quartz,L,"-23,2","-2,9",н,н,н,220–270,"4,8",NaCl–KCl–H2O
+K6,karal17.pdf,18,43,7,6,273.7,3015,Zone 75,480,6,Quartz,L,-33,-2,н,н,н,270–281,"3,39",MgCl2–H2O
+K7,karal17.pdf,18,43,7,7,287.1,3032,Vein 3a,680,5,Quartz,LC*,-33,"-3,1","10,8","-59,2","24,8Г",265,"4,5",MgCl2–H2O
+K8,karal17.pdf,18,43,7,8,300.4,3032,Vein 3a,680,5,Quartz,L*,-21,"-2,5",н,н,н,250,"4,18",NaCl–H2O
+K9,karal17.pdf,18,43,7,9,313.7,3032,Vein 3a,680,5,Quartz,L,"-27,8",-3,н,н,н,212,"4,96",NaCl–KCl–H2O
+K10,karal17.pdf,18,43,7,10,327.0,3032,Vein 3a,680,5,Quartz,L,-21,"-3,1",н,н,н,227–252,"5,11",NaCl–H2O

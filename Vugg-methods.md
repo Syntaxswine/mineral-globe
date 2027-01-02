@@ -1,5 +1,11 @@
 # Vugg mineral and fluid evidence
 
+## North Pacific placer districts and Karalveem
+
+The [district comparison](Vugg-FarEast.md) links the 13 Russian MAS records with no core position within 10 km to historical survey districts. Eleven fall within 570 m. The two outliers remain visible as conflicting source positions. Their original MAS coordinates are unchanged. The [separate survey layer](Vugg-FarEast-survey.csv) has 1,079 lode references and 161 placer records. It displays 1,200 of these and keeps [40 under review](Vugg-FarEast-screen.csv). This edition changes no country or working totals.
+
+At Karalveem, [ten groups](Vugg-FarEast-groups.csv) have quartz host, sample, body, adit, level, measured thermal transitions, reported calculated salinity and a suggested salt system. The [stage chart](Vugg-FarEast-growth.csv) does not assign the groups to quartz generations. [Bulk values](Vugg-FarEast-unassigned.csv) have a source identity conflict and are excluded from recipe comparisons.
+
 ## Norilsk and Sukhoi Log
 
 [Ten USGS symbols and their limits](Vugg-Taimyr.md) compare 34 historical records with five deposit catalogue entries and the 2024 operator account. The symbols are a separate historical filter. They contribute no additional mine identities or changes to country totals. Four positions extend north of the last labelled parallel. The map bar disagrees with the graticule. The paired [USGS core exports](Vugg-Taimyr-assays.csv) describe rocks.
