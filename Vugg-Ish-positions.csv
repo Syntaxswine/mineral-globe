@@ -1,0 +1,9 @@
+key,name,lat,lon,code,source,pdf,mine_m,printed_m,adit,adit_m,province,district,adm2
+248,Eshpushta,36.32694444444444,68.09138888888889,COA,oft.xls,32,112197.7,0.0,GP02,112908.9,Samangan,Aybak,AFG.020.001
+test,One degree south · test only,35.32694444444444,68.09138888888889,hypothesis,calculation,,1876.7,110955.8,GP02,1953.3,Bamyan,Kahmard,AFG.010.004
+gaz,Eshposhteh,35.31583,68.07583,MN,gaz.zip,,0.0,112197.7,GP02,1559.5,Bamyan,Kahmard,AFG.010.004
+243,East Eshpushta,35.31,68.106,Cly,oft.xls,32,2818.9,112843.5,GP02,1362.3,Bamyan,Kahmard,AFG.010.004
+249,Eshpushta,35.30888888888889,68.08055555555555,Cu,oft.xls,32,881.9,112963.2,GP05,939.4,Bamyan,Kahmard,AFG.010.004
+251,Esnpushta,35.312222222222225,68.1061111111111,Al,oft.xls,32,2782.6,112597.0,GP02,1407.2,Bamyan,Kahmard,AFG.010.004
+751,Tanghy-Eshpushta,34.983333333333334,68.56666666666666,Cu,oft.xls,70,57975.3,155164.8,GP04,56359.7,Parwan,Shekh Ali,AFG.003.010
+790,West Eshpushta,35.301,68.071,Cly,oft.xls,74,1703.0,113849.2,GP05,1973.4,Bamyan,Kahmard,AFG.010.004

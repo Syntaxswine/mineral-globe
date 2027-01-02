@@ -1,5 +1,11 @@
 # Vugg mineral and fluid evidence
 
+## Afghanistan · historical coal workings and an emerald gas spectrum
+
+[Survey plans, sections and phase evidence](Vugg-Ish.md) compare 97 digitized map features with 42 measured coal sections. The archive shows 96 survey references, including seven adits. A second measurement inside the main Gul-e-Sang adit stays attached to its section. Ten gazetteer entries and one emerald study area have separate filters. None increases the core mine count. AFG-248 carries a position warning.
+
+Kamar Safid supplies two Raman peaks in one illustrated gas spectrum. The small solids remain possible halides. Table 2 describes emerald chemistry and supplies no dissolved-ion concentrations. The 120 host cells include four descending ranges. The globe retains those values as printed.
+
 ## Afghanistan · contrasting district labels and testing a later fluid
 
 [The 2024 facility review and Aynak replay](Vugg-Aynak.md) match 219 mine and quarry lines to 214 existing identifiers. Fourteen additional lines concern processing. Nine facility names disagree with their location districts. Four GPS references occupy a separate filter, covering one historical ruby working endpoint and three geological observations. No district centre represents a mine. All 212 unplaced yearbook identifiers remain open.

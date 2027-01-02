@@ -1,0 +1,43 @@
+key,page,pdf,row,seam,working,from_mouth_m,total_m,coal_m,beds,open_ref,map_label,agreement,note
+45-01,45,46,1,1,K159,,3.40,3.00,2,KL19,K159,both,
+45-02,45,46,2,1,K160,,1.00,1.00,1,KL29,K160,both,
+45-03,45,46,3,1,K161,,0.85,0.85,1,,,no link,
+45-04,45,46,4,1,K162,,1.25,1.25,1,KL28,K162,both,
+45-05,45,46,5,1,K163,,1.95,1.70,2,,,no link,Plate 8 shows 1.95 / 1.10 below a column whose coal intervals read 0.15 and 1.55. The table agrees with their sum.
+46-01,46,47,1,1,K165,,2.45,2.10,2,,,no link,
+46-02,46,47,2,1,K184,,2.95,2.60,3,,,no link,
+46-03,46,47,3,1,K185,,1.80,1.55,2,KL26,K185,both,
+46-04,46,47,4,1,W4,,5.45,4.30,10,KP05,W4,both,
+46-05,46,47,5,1,W5,,5.93,4.86,11,KP04,W5,both,
+46-06,46,47,6,1,W12,,1.50,1.50,1,KP01,W12,both,
+46-07,46,47,7,2,K167,,1.85,1.25,2,KL21,K167,label only,Plate 8 shows 1.85 / 1.25. The map data give 1.95 / 1.25.
+46-08,46,47,8,2,K168,,1.05,1.05,1,KL20,K168,both,The other K168 line has zero fields. Only this line matches both measurements.
+46-09,46,47,9,2,K174a,,1.55,1.10,3,KL03,K174,neither,Plate 4 prints the suffix above 174 and 1.55 / 1.00. Plate 8 agrees with the report table.
+46-10,46,47,10,2,K174,,1.47,1.25,2,KL10,K175,neither,Plate 4 shows K174 and the impossible 1.47 / 2.25. The GIS also changes its label to K175. Plate 8 confirms 0.50 + 0.75 m of coal and 0.22 m of interburden.
+46-11,46,47,11,2,K175,,0.80,0.60,2,KL11,K175,both,The only one of three GIS K175 lines with this pair.
+46-12,46,47,12,2,K178,,2.98,2.38,6,KL02,K178,both,
+46-13,46,47,13,2,K179,,3.55,2.51,7,KL12,K179,both,
+46-14,46,47,14,2,K180,,1.72,1.18,6,KL14,K180,both,The other K180 line has zero fields.
+46-15,46,47,15,2,K181,,2.32,1.65,5,KL16,K181,both,
+46-16,46,47,16,2,P1,,0.85,0.75,2,KL22,P1,both,
+46-17,46,47,17,2,P2,,0.75,0.75,1,KL23,P2,both,
+46-18,46,47,18,2,P3,,0.75,0.75,1,KL30,P3,both,
+47-01,47,48,1,2,W10,,4.20,3.00,7,KP07,W11,pair only,Plate 8 and the map assign 4.20 / 3.00 to pit 11. The same plate separately shows pit 10 at 3.49 / 2.44. Table label unresolved.
+47-02,47,48,2,2,WT1,,2.15,1.80,2,KP12,WT1,both,
+47-03,47,48,3,2,CKB1,,7.80,6.90,5,KP13,CKB1,label only,Plate 10 shows seam 2 in borehole 1 and a core gap. Do not assign the separate nn symbols to the hole.
+47-04,47,48,4,3,K157,,1.44,1.08,3,KL04,K15,pair only,Plate 4 appears to say K15. Plate 8 identifies K157 with this pair.
+47-05,47,48,5,3,K177,,1.68,0.93,3,KL05,K117,neither,Plate 4 and GIS have K117 and 1.68 / 0.99. The section and table have K177 and 1.68 / 0.93. Candidate only.
+47-06,47,48,6,3,W1,,1.70,1.30,3,KP08,W1,label only,Plate 8 agrees with the table. The GIS pair repeats the adit WT1 value instead.
+47-07,47,48,7,3,W6,,2.75,2.15,4,KP03,W7,pair only,Eastern pit. Plate 4 and GIS repeat 7. Plate 5 identifies Ш-6 and plate 8 labels this thickness pair Ш-6.
+47-08,47,48,8,3,W7,,2.95,2.30,5,KP02,W7,both,"Western pit. Plates 4, 5 and 8 agree on Ш-7. Plate 5 prints the useful thickness of 2.30."
+47-09,47,48,9,3,WT3,,0.90,0.85,2,KP10,WT3,label only,Plate 4 and GIS have 0.80 useful. Plate 8 shows 0.10 + 0.75 m of coal.
+47-10,47,48,10,3,WT4,,0.95,0.90,2,KP11,WT4,both,
+47-11,47,48,11,4,K169,,1.65,1.05,2,KL24,K169,both,
+53-01,53,54,1,G,WTmain,23,1.81,1.64,6,GP02,WT0,pair only,"Main adit, 23 m from its mouth. Plate 6 marks Шт. кап. and the GIS uses WT0. Plate 9 names the main adit."
+53-02,53,54,2,G,WTmain,195,2.70,2.50,5,GL32,K0,pair only,At 195 m inside the same adit. Plate 6 has a dashed extension. The GIS line K0 is near the mouth. No separate entrance or trench inferred.
+53-03,53,54,3,G,WT1,21,1.35,1.15,4,GP04,WT3,pair only,At 21 m. Plate 6 and GIS place these figures at 3. Plate 9 and the table say 1. Do not assign to either portal.
+53-04,53,54,4,G,WT3,6,1.43,1.25,4,GP05,WT2,pair only,At 6 m. Plate 6 and GIS place these figures at 2. Plate 9 and the table say 3. Portal identity unresolved.
+53-05,53,54,5,G,K78a,,1.65,1.55,2,GL15,K78,pair only,GIS loses the suffix. Only one of the two K78 lines has this pair.
+53-06,53,54,6,G,K64,,3.05,1.95,7,GL35,K64,both,
+54-01,54,55,1,G,K54,,1.05,0.90,3,GL16,K54,label only,Map and GIS give 1.02 / 0.88. Plate 9 gives 1.05 / 0.95. All three pairs differ.
+54-02,54,55,2,G,W61,,3.35,2.60,9,GP07,W61,both,

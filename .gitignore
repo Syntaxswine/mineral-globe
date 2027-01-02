@@ -1093,6 +1093,12 @@ __pycache__/
 !/source/occurrences/aynak.py
 !/source/occurrences/aynak.js
 !/source/occurrences/check_aynak.cjs
+!/Vugg-Ish*.csv
+!/Vugg-Ish.md
+!/Vugg-Ish.json
+!/source/occurrences/ish.py
+!/source/occurrences/ish.js
+!/source/occurrences/check_ish.cjs
 !/Vugg-Tagu*.csv
 !/Vugg-Tagu.md
 !/Vugg-Tagu.json

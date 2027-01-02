@@ -1,0 +1,48 @@
+key,sheet,layer,fid,wkb_sha256,unit,description
+KU01,kil,Kilij_geology.shp,0,d56b0b8a1219443634b27b6ecbb37c312936ab118c47558f495c9d6f03ca5d13,T3 k-n,"Upper Triassic deposits, Carnian-Norian stages undivided-interbedded sandstone, argillite, and aleurite"
+KU02,kil,Kilij_geology.shp,1,78ecbe410fad2f18b9c2c9b939ce07ae5dab4b4491f139aed4c8bc50764874e4,pp,Plagioclase porphyryte
+KU03,kil,Kilij_geology.shp,2,50e67e22ae591194b91001378a4c7c17e42b44d6c5101291ed75c0423c54e563,Q3,Q III - Quaternery sediments
+KU04,kil,Kilij_geology.shp,3,db5af960b63081efceb50ff0c8b8cb6abc235de7784f160dc51064639e30d443,N,Neogene
+KU05,kil,Kilij_geology.shp,4,773bca3b06ede6cf3f39d2b00fb771b84bb9f3d911cf0dcd4e8cacec0120cc9f,J1-2,"Lower Jurassic deposits, upper part-interbedded sandstone, aleurite, clay with thin lenses of conglomerate"
+KU06,kil,Kilij_geology.shp,5,6051f6c56fa4b70da8369a5818e78de44753710295a0b45023a10ff5de22d05a,J1-1,"Lower Jurassic deposits, lower part-interbedded clay, sandstone, aleurite, conglomerate, seams of coaly clay, and interbeds of coal"
+KU07,kil,Kilij_geology.shp,6,1603d59fab9fadf260aeb2b859cf584b32017df79815499b7a74e182bb861943,Q3,Q III - Quaternery sediments
+KU08,kil,Kilij_geology.shp,7,5573297a74daa1b547de43968cd357932c058bcda52cfa9003568aaf781be9d5,Q3,Q III - Quaternery sediments
+KU09,kil,Kilij_geology.shp,8,7b0931247f57d5dc658a31b8a5405b10328e7a21f9a1c5760bedbbb9456ec9c6,pp,Plagioclase porphyryte
+KU10,kil,Kilij_geology.shp,9,0f97202c2d795163ec7a4f943ba370bad15eb337488b5e140798460dda457788,g p (T3-J1),Quartz porphyry
+KU11,kil,Kilij_geology.shp,10,3ca7ede979020104e6504d4496ddac767480f4fc11077589889e48fec629d50f,pp,Plagioclase porphyryte
+KU12,kil,Kilij_geology.shp,11,be41ff96f4c66fdc80f8e92f1b83fbbfbc9b5294fe08b101e8667bd3a345de41,Q3,Q III - Quaternery sediments
+KU13,kil,Kilij_geology.shp,12,52661e8ca7eaf4e30e7702a2f1448be5091ae57e0bf35b1e894f6bf6f8502fe7,pp,Plagioclase porphyryte
+KU14,kil,Kilij_geology.shp,13,e1c0c597831768d9ef7479378db025fd8c5aa8adb14274ae6333e748b73aac54,J1-1,"Lower Jurassic deposits, lower part-interbedded clay, sandstone, aleurite, conglomerate, seams of coaly clay, and interbeds of coal"
+KU15,kil,Kilij_geology.shp,14,6c7070a670906c21830cae5e292de511796811170fbcfd1f7e23779fd5f0ff2c,J1-1,"Lower Jurassic deposits, lower part-interbedded clay, sandstone, aleurite, conglomerate, seams of coaly clay, and interbeds of coal"
+KU16,kil,Kilij_geology.shp,15,4d28fc5d688ecfeb938106c62a8328d2bfa33733a5d050a84b9f15e62e3b9231,Q3,Q III - Quaternery sediments
+KU17,kil,Kilij_geology.shp,16,5128fee8001d35db843193b7260b1b0b55abf64382f5903e867a92e1465da268,Q3,Q III - Quaternery sediments
+KU18,kil,Kilij_geology.shp,17,7a1edf3a94ace5134535a13c332ba0287d12cdbd86430bae0fccfaf977ed8d85,Q3,Q III - Quaternery sediments
+KU19,kil,Kilij_geology.shp,18,dff254354ad294ad697c1fb2a0fd2e65fcb3e52ac65b6957c6a5bc514a8ebf09,Q3,Q III - Quaternery sediments
+GU01,gul,Gul_e_sang_Geology.shp,0,b150d396c24dbbbd393d4efcf0b8120bd67bcc2bbf0b12c18a1a5d9a02929ae8,Q,Recent alluvial-proluvial sandy shingles deposits
+GU02,gul,Gul_e_sang_Geology.shp,1,df96cfb76de01fa0b4a49eeb5aac9b07b86d369c2a3dba0b040d8f6f6beb9816,T3 k-n,"Upper Triassic deposits, Carnian-Norian stages undivided-interbedded sandstone, argillite, and aleurite"
+GU03,gul,Gul_e_sang_Geology.shp,2,f8313bdf5bd3ed089b51f789d53bbee0182ee9c26eb5775a982274bfe9ad4f46,T3 k-n,"Upper Triassic deposits, Carnian-Norian stages undivided-interbedded sandstone, argillite, and aleurite"
+GU04,gul,Gul_e_sang_Geology.shp,3,4c13465f4dc8e5d171ae2b4344bf640911b164cf9a3149cdd37928eba3a8a723,J1-1,"Lower Jurassic deposits, lower part-interbedded clay, sandstone, aleurite, conglomerate, seams of coaly clay, and interbeds of coal"
+GU05,gul,Gul_e_sang_Geology.shp,4,e521c573006dd10a70246131d19c7582eeb3453c89d03f674dc1f0bad7bb4e82,J1-2,"Lower Jurassic deposits, upper part-interbedded sandstone, aleurite, clay with thin lenses of conglomerate"
+GU06,gul,Gul_e_sang_Geology.shp,5,866fb5a8e507d8e13549304aa8678089d818ed6ef681ca1d426a6b67fe5ae476,J2-1,"Middle Jurassic deposits, lower part-interbedded sandstone, clay, aleurite with interbeds of conglomerate, lenses of coal"
+GU07,gul,Gul_e_sang_Geology.shp,6,2e0b524fe4440d9044efe2e7a32a4cd224e69a9582ab8fee6608eb9003893704,T3 k-n,"Upper Triassic deposits, Carnian-Norian stages undivided-interbedded sandstone, argillite, and aleurite"
+GU08,gul,Gul_e_sang_Geology.shp,7,2d1088e8c99060455ed5a50557244b6dfafd15a3907a2f2ddc6b34d6c68a7bf4,Q,Recent alluvial-proluvial sandy shingles deposits
+GU09,gul,Gul_e_sang_Geology.shp,8,0a77be23e0a8a3e3b40113887d68f85587bd897c9af82345afe2eaa9469f2c69,J1-1,"Lower Jurassic deposits, lower part-interbedded clay, sandstone, aleurite, conglomerate, seams of coaly clay, and interbeds of coal"
+GU10,gul,Gul_e_sang_Geology.shp,9,fd36ac70cef637d8d3084104083f82657d33c23541f7033745e132ef96e506ad,Q,Recent alluvial-proluvial sandy shingles deposits
+GU11,gul,Gul_e_sang_Geology.shp,10,67a9e4ce6113a17729ba0c636d178d609da8b8f3da4a64ae8d06d6d0f516c377,J1-1,"Lower Jurassic deposits, lower part-interbedded clay, sandstone, aleurite, conglomerate, seams of coaly clay, and interbeds of coal"
+GU12,gul,Gul_e_sang_Geology.shp,11,594556c33356e704f86b1f690f95a0705a8363043b8b56dad0aaee1997419af8,J1-2,"Lower Jurassic deposits, upper part-interbedded sandstone, aleurite, clay with thin lenses of conglomerate"
+GU13,gul,Gul_e_sang_Geology.shp,12,1727d4be846479a216b0135c88d7cd8f11ffe8b874279c71342dc04368cb5258,g p (T3-J1),Quartz porphyry
+GU14,gul,Gul_e_sang_Geology.shp,13,a112ac647209275bfa747f3c24f39b2191afe5581fe2fab2fde7a5e203d56aa4,g p (T3-J1),Quartz porphyry
+GU15,gul,Gul_e_sang_Geology.shp,14,b715eb5f8a340be7994ec0d24995b3e9463f80fb59eeab024944fab26bb27a38,d (T3-J1),"Diorite, quartz diorite"
+GU16,gul,Gul_e_sang_Geology.shp,15,1204cbae06edb235bd27ece0730f1a60a03941257005142bc1c6074e5af56df3,d (T3-J1),"Diorite, quartz diorite"
+GU17,gul,Gul_e_sang_Geology.shp,16,163287a4d63cefe7fb5bc27da1cce15c286c9719490b9eb6d5185d2e654d2e95,J1-1,"Lower Jurassic deposits, lower part-interbedded clay, sandstone, aleurite, conglomerate, seams of coaly clay, and interbeds of coal"
+GU18,gul,Gul_e_sang_Geology.shp,17,47fcb282b1fae7458cb04381cf2c6ecf12635b68c2f8de069d70f6737b567bf2,J1-2,"Lower Jurassic deposits, upper part-interbedded sandstone, aleurite, clay with thin lenses of conglomerate"
+GU19,gul,Gul_e_sang_Geology.shp,18,3ac92f77475c47c3746b141c20c5040dea60e9114f9367e93a6798ba3583a999,J2-1,"Middle Jurassic deposits, lower part-interbedded sandstone, clay, aleurite with interbeds of conglomerate, lenses of coal"
+GU20,gul,Gul_e_sang_Geology.shp,19,e93ebdf9b75be76519b96d3ac119dd6b175c41d5252d843dbde24dd77a14db6f,T3 k-n,"Upper Triassic deposits, Carnian-Norian stages undivided-interbedded sandstone, argillite, and aleurite"
+GU21,gul,Gul_e_sang_Geology.shp,20,a60b558d52ef856397b09a85ad3e5ffc62affe96c8bc2bf00d201c2c5afe6649,J1-1,"Lower Jurassic deposits, lower part-interbedded clay, sandstone, aleurite, conglomerate, seams of coaly clay, and interbeds of coal"
+GU22,gul,Gul_e_sang_Geology.shp,21,c15dfe5b10b5707c2aaca013b627fb326a1b3d046c5981d70e12fe28a41216f8,Q,Recent alluvial-proluvial sandy shingles deposits
+GU23,gul,Gul_e_sang_Geology.shp,22,fb286c534010b1b22eaeeaae79d2ae95bf796c647d01d6bdd60f79dbf6aa2543,J1-2,"Lower Jurassic deposits, upper part-interbedded sandstone, aleurite, clay with thin lenses of conglomerate"
+GU24,gul,Gul_e_sang_Geology.shp,23,7b92c5d641d981a902a1208185d1235a3836d1fa4d48ff1ac558377ed56f6358,J1-2,"Lower Jurassic deposits, upper part-interbedded sandstone, aleurite, clay with thin lenses of conglomerate"
+GU25,gul,Gul_e_sang_Geology.shp,24,8a52b9795f3d5bc40b58fc09564f438dd242656f4f7f9687767cb48e0d95494e,J2-1,"Middle Jurassic deposits, lower part-interbedded sandstone, clay, aleurite with interbeds of conglomerate, lenses of coal"
+GU26,gul,Gul_e_sang_Geology.shp,25,fa99fbda8a9ef0bab953c694b837cee58b42d59557d73120f182e0dc79861859,Q,Recent alluvial-proluvial sandy shingles deposits
+GU27,gul,Gul_e_sang_Geology.shp,26,9e20842374354b11c7b2cbce00b051fd2b0b764835d719640ce1d952ad58a98b,J1-1,"Lower Jurassic deposits, lower part-interbedded clay, sandstone, aleurite, conglomerate, seams of coaly clay, and interbeds of coal"
+GU28,gul,Gul_e_sang_Geology.shp,27,81565dd01a6e055315b3e6cac99bfe9ad6be2e975889eafb39a5bb63422f20ac,J2-1,"Middle Jurassic deposits, lower part-interbedded sandstone, clay, aleurite with interbeds of conglomerate, lenses of coal"

@@ -99,6 +99,8 @@ def verify_public(original=False):
     lampang.verify(data,rows,manifest,original)
     import aynak
     aynak.verify(data,rows,manifest,original)
+    import ish
+    ish.verify(data,rows,manifest,original)
     import tagu
     tagu.verify(data,rows,manifest,original)
     import mekong
