@@ -1,5 +1,11 @@
 # Vugg mineral and fluid evidence
 
+## At the working face · two tests of location
+
+[The Brazilian outcrop review](Vugg-Faces.md) screens 10,128 stations and adds 3,947 GPS observations at 3,901 positions in a separate layer. Of 827 earlier place-description holds, 514 link to 513 eligible stations. The 252 empty station lookups, 60 map-based positions and one municipal mismatch remain unresolved. The [coverage table](Vugg-Faces-coverage.csv) compares 782,457 core positions and 41,779 title polygons. Of 2,498 stations beyond the 1 km screen, 96 fall inside a title. A mapped station alone establishes neither production nor identity.
+
+[The imperial topaz test](Vugg-Faces-fractions.csv) uses three groups from AP50 and 24 diagnostic pairs of Capão do Lana endpoints. Under printed rounding, halving the reported salt fraction reproduces all three AP50 salinities. Using the full fraction reproduces 17 Capão endpoint values, of which 14 also pass the three-component sum test. The studies do not supply a common starting fluid. [Source table readings](Vugg-Faces.md#imperial-topaz--two-ways-to-count-salt) preserve an impossible CO₂ fraction, missing homogenization ranges and the difference between host rock and trapped water.
+
 ## Inside the geode · a survey and a fluid test
 
 The [Uruguay and Brazil study](Vugg-Artigas.md) groups 973 DINAMIGE rows into 417 survey cards. Of 346 mapped cards, 49 describe extraction or physical workings and 44 of those lack a public core point within 1 km. An additional 71 cards stay off the globe. [Study sites](https://syntaxswine.github.io/mineral-globe/#geodes) preserve seven Brazilian mine references and ten sample positions separately. The [country ledger](Vugg-Artigas-countries.csv) does not add these references to the core.

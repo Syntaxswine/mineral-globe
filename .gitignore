@@ -1061,6 +1061,12 @@ __pycache__/
 
 !/Vugg-Koryak-*.csv
 !/Vugg-Koryak.json
+!/Vugg-Faces*.csv
+!/Vugg-Faces.json
+!/Vugg-Faces.md
+!/source/occurrences/faces.py
+!/source/occurrences/faces.js
+!/source/occurrences/check_faces.cjs
 !/Vugg-Artigas*.csv
 !/Vugg-Artigas*.json
 !/Vugg-Artigas.md

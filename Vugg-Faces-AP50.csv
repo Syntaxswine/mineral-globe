@@ -1,0 +1,4 @@
+group,origin,phases25,Te_C,TfCO2_C,Tfg_C,TmCl_C,ThCO2_C,XH2O,XNaCl,XCO2,salinity,density,key,host,pages
+1,Secondary,2,-72/-70,-56.6,-6.5,5/6,18/19,0.7542,0.0406,0.2052,8.03,0.9042,AP50-1,Topaz,study4.pdf pp. 3–4 Tables 2–3
+2,Pseudosecondary,2,-65,-56.6,-5.0,8.0,23.5,0.7866,0.0175,0.1959,3.48,0.8893,AP50-2,Topaz,study4.pdf pp. 3–4 Tables 2–3
+3,Pseudosecondary,3,-59/-58,-57.1,-2.0,12.0,29,0.8133,0.0177,0.1690,3.42,0.8754,AP50-3,Topaz,study4.pdf pp. 3–4 Tables 2–3

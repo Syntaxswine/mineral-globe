@@ -1,0 +1,828 @@
+occurrence,station,field,uf,exposure,decision,method,objectid,file,row,evidence
+40117,182440,,RJ,Pedreira,No returned station,Levantamento em carta 1:50.000,94088,brazil/sgb-00000.json,,Review pending
+10833,182531,,GO,,No returned station,Levantamento em carta 1:250.000,94142,brazil/sgb-00000.json,,Review pending
+40120,182604,,RJ,,No returned station,Levantamento em carta 1:50.000,94188,brazil/sgb-00000.json,,Review pending
+40147,182626,,RJ,Pedreira,No returned station,Levantamento em carta 1:50.000,94206,brazil/sgb-00000.json,,Review pending
+40140,182619,,RJ,Pedreira,No returned station,Levantamento em carta 1:50.000,94208,brazil/sgb-00000.json,,Review pending
+40141,182620,,RJ,,No returned station,Levantamento em carta 1:50.000,94210,brazil/sgb-00000.json,,Review pending
+47039,182859,,RS,Pedreira,No returned station,Levantamento em carta 1:100.000,94343,brazil/sgb-00000.json,,Review pending
+47040,182860,,RS,Pedreira,No returned station,Levantamento em carta 1:100.000,94344,brazil/sgb-00000.json,,Review pending
+47038,182858,,RS,Pedreira,No returned station,Levantamento em carta 1:100.000,94353,brazil/sgb-00000.json,,Review pending
+19600,184022,,BA,,No returned station,Levantamento em carta 1:250.000,95296,brazil/sgb-00000.json,,Review pending
+40052,184129,,RJ,,No returned station,Levantamento em carta 1:50.000,95352,brazil/sgb-00000.json,,Review pending
+40053,184130,,RJ,,No returned station,Levantamento em carta 1:50.000,95353,brazil/sgb-00000.json,,Review pending
+46939,184132,,RS,,No returned station,Levantamento em carta 1:100.000,95355,brazil/sgb-00000.json,,Review pending
+41403,184270,,PB,Pedreira,No returned station,GPS Manual pós 24/05/2000,95448,brazil/sgb-00000.json,,Review pending
+41409,184276,,PB,Pedreira,No returned station,GPS Manual pós 24/05/2000,95457,brazil/sgb-00000.json,,Review pending
+21078,185073,,BA,,No returned station,Levantamento em carta 1:250.000,95991,brazil/sgb-00000.json,,Review pending
+40054,185658,,RJ,,No returned station,Levantamento em carta 1:50.000,96557,brazil/sgb-00000.json,,Review pending
+40056,185660,,RJ,,No returned station,Levantamento em carta 1:50.000,96559,brazil/sgb-00000.json,,Review pending
+40058,185661,,RJ,,No returned station,Levantamento em carta 1:50.000,96561,brazil/sgb-00000.json,,Review pending
+40059,185662,,RJ,,No returned station,Levantamento em carta 1:50.000,96562,brazil/sgb-00000.json,,Review pending
+39850,185769,,BA,Pedreira,No returned station,GPS Manual pós 24/05/2000,96583,brazil/sgb-00000.json,,Review pending
+39851,185770,,BA,Pedreira,No returned station,GPS Manual pós 24/05/2000,96584,brazil/sgb-00000.json,,Review pending
+39853,185772,,BA,Pedreira,No returned station,GPS Manual pós 24/05/2000,96587,brazil/sgb-00000.json,,Review pending
+40064,185802,,RJ,,No returned station,Levantamento em carta 1:50.000,96614,brazil/sgb-00000.json,,Review pending
+40066,185804,,RJ,,No returned station,Levantamento em carta 1:50.000,96615,brazil/sgb-00000.json,,Review pending
+40071,185808,,RJ,,No returned station,Levantamento em carta 1:50.000,96621,brazil/sgb-00000.json,,Review pending
+40072,185809,,RJ,,No returned station,Levantamento em carta 1:50.000,96622,brazil/sgb-00000.json,,Review pending
+40073,185810,,RJ,,No returned station,Levantamento em carta 1:50.000,96623,brazil/sgb-00000.json,,Review pending
+40078,185814,,RJ,,No returned station,Levantamento em carta 1:50.000,96627,brazil/sgb-00000.json,,Review pending
+40079,185815,,RJ,,No returned station,Levantamento em carta 1:50.000,96628,brazil/sgb-00000.json,,Review pending
+40085,185821,,RJ,Pedreira,No returned station,Levantamento em carta 1:50.000,96633,brazil/sgb-00000.json,,Review pending
+40111,185842,,RJ,Pedreira,No returned station,Levantamento em carta 1:50.000,96653,brazil/sgb-00000.json,,Review pending
+10673,186223,,GO,,No returned station,Levantamento em carta 1:250.000,96938,brazil/sgb-00000.json,,Review pending
+24914,186792,,PA,,No returned station,Levantamento em carta 1:500.000,97424,brazil/sgb-00000.json,,Review pending
+24918,186795,,MA,,No returned station,Levantamento em carta 1:500.000,97426,brazil/sgb-00000.json,,Review pending
+24921,186797,,MA,,No returned station,Levantamento em carta 1:500.000,97428,brazil/sgb-00000.json,,Review pending
+24922,186798,,MA,,No returned station,Levantamento em carta 1:500.000,97429,brazil/sgb-00000.json,,Review pending
+39550,187395,,RR,,No returned station,GPS Manual pré 25/05/2000,97956,brazil/sgb-04150.json,,Review pending
+41771,187466,,MT,Pedreira,No returned station,GPS Manual pré 25/05/2000,98010,brazil/sgb-04150.json,,Review pending
+46888,187495,,RS,,No returned station,Levantamento em carta 1:100.000,98035,brazil/sgb-04150.json,,Review pending
+40180,187522,,MG,,No returned station,Levantamento em carta 1:250.000,98053,brazil/sgb-04150.json,,Review pending
+47068,187741,,RS,,No returned station,Levantamento em carta 1:100.000,98187,brazil/sgb-04150.json,,Review pending
+47077,187748,,RS,,No returned station,Levantamento em carta 1:100.000,98194,brazil/sgb-04150.json,,Review pending
+47083,187752,,RS,,No returned station,Levantamento em carta 1:100.000,98197,brazil/sgb-04150.json,,Review pending
+25218,189977,,MA,,No returned station,Levantamento em carta 1:500.000,100081,brazil/sgb-04150.json,,Review pending
+25473,190008,,RO,,No returned station,GPS Manual pré 25/05/2000,100112,brazil/sgb-04150.json,,Review pending
+25474,190009,,RO,,No returned station,GPS Manual pré 25/05/2000,100113,brazil/sgb-04150.json,,Review pending
+25477,190011,,RO,,No returned station,GPS Manual pré 25/05/2000,100114,brazil/sgb-04150.json,,Review pending
+25636,190264,,RO,,No returned station,Levantamento em carta 1:100.000,100356,brazil/sgb-04150.json,,Review pending
+25370,190300,,MT,Pedreira,No returned station,GPS Manual pré 25/05/2000,100387,brazil/sgb-04150.json,,Review pending
+25373,190302,,MT,Pedreira,No returned station,GPS Manual pré 25/05/2000,100389,brazil/sgb-04150.json,,Review pending
+27235,190331,,RR,,No returned station,Levantamento em carta 1:250.000,100417,brazil/sgb-04150.json,,Review pending
+46077,191715,,RR,Pedreira,No returned station,GPS Manual pré 25/05/2000,101607,brazil/sgb-04150.json,,Review pending
+46078,191716,,RR,Pedreira,No returned station,GPS Manual pré 25/05/2000,101608,brazil/sgb-04150.json,,Review pending
+46079,191869,,RR,Pedreira,No returned station,GPS Manual pré 25/05/2000,101714,brazil/sgb-08300.json,,Review pending
+46090,191872,,RR,Pedreira,No returned station,GPS Manual pré 25/05/2000,101717,brazil/sgb-08300.json,,Review pending
+46041,191874,,RR,Pedreira,No returned station,GPS Manual pré 25/05/2000,101719,brazil/sgb-08300.json,,Review pending
+46049,192047,,RR,Pedreira,No returned station,GPS Manual pré 25/05/2000,101876,brazil/sgb-08300.json,,Review pending
+25472,192072,,RO,,No returned station,GPS Manual pré 25/05/2000,101900,brazil/sgb-08300.json,,Review pending
+45846,192761,,AM,,No returned station,GPS Manual pré 25/05/2000,102443,brazil/sgb-08300.json,,Review pending
+45774,192802,,AM,Pedreira,No returned station,GPS Manual pré 25/05/2000,102467,brazil/sgb-08300.json,,Review pending
+45775,192803,,AM,Pedreira,No returned station,GPS Manual pré 25/05/2000,102468,brazil/sgb-08300.json,,Review pending
+45776,192804,,AM,Pedreira,No returned station,GPS Manual pré 25/05/2000,102469,brazil/sgb-08300.json,,Review pending
+7959,192825,,MG,,No returned station,Levantamento em carta 1:50.000,102489,brazil/sgb-08300.json,,Review pending
+47953,192975,,TO,,No returned station,Levantamento em carta 1:250.000,102518,brazil/sgb-08300.json,,Review pending
+11571,192998,,GO,,No returned station,Levantamento em carta 1:250.000,102534,brazil/sgb-08300.json,,Review pending
+12667,193306,,MG,Pedreira,No returned station,GPS Manual pós 24/05/2000,102775,brazil/sgb-08300.json,,Review pending
+12800,193325,,MG,,No returned station,Levantamento em carta 1:100.000,102794,brazil/sgb-08300.json,,Review pending
+7918,193443,,MG,,No returned station,Levantamento em carta 1:250.000,102904,brazil/sgb-08300.json,,Review pending
+14614,193549,,MG,Pedreira,No returned station,Levantamento em carta 1:100.000,102975,brazil/sgb-08300.json,,Review pending
+6537,193616,,RJ,,No returned station,Levantamento em carta 1:50.000,103030,brazil/sgb-08300.json,,Review pending
+6509,193622,,RJ,Pedreira,No returned station,Levantamento em carta 1:50.000,103036,brazil/sgb-08300.json,,Review pending
+6490,193629,,RJ,Pedreira,No returned station,Levantamento em carta 1:50.000,103042,brazil/sgb-08300.json,,Review pending
+6392,193799,,RJ,,No returned station,Levantamento em carta 1:50.000,103145,brazil/sgb-08300.json,,Review pending
+6346,193803,,RJ,Pedreira,No returned station,Levantamento em carta 1:50.000,103149,brazil/sgb-08300.json,,Review pending
+12382,193927,,MG,,No returned station,Levantamento em carta 1:50.000,103247,brazil/sgb-08300.json,,Review pending
+46048,195005,,RR,Pedreira,No returned station,GPS Manual pré 25/05/2000,104282,brazil/sgb-08300.json,,Review pending
+38097,195345,,RS,,No returned station,Levantamento em mapa 1:1.000.000,104517,brazil/sgb-08300.json,,Review pending
+35280,195481,,SP,,No returned station,Levantamento em carta 1:500.000,104569,brazil/sgb-08300.json,,Review pending
+34509,195597,,SP,,No returned station,Levantamento em carta 1:500.000,104605,brazil/sgb-08300.json,,Review pending
+34681,195728,,SP,,No returned station,Levantamento em carta 1:500.000,104634,brazil/sgb-08300.json,,Review pending
+35004,195945,,SP,,No returned station,Levantamento em carta 1:500.000,104650,brazil/sgb-08300.json,,Review pending
+34983,195933,,SP,,No returned station,Levantamento em carta 1:500.000,104651,brazil/sgb-08300.json,,Review pending
+35602,196402,,SP,,No returned station,Levantamento em carta 1:500.000,104736,brazil/sgb-08300.json,,Review pending
+27316,196774,,RR,,No returned station,GPS Manual pré 25/05/2000,104806,brazil/sgb-08300.json,,Review pending
+27340,196792,,RR,,No returned station,GPS Manual pré 25/05/2000,104822,brazil/sgb-08300.json,,Review pending
+26786,197242,,RO,,No returned station,Levantamento em carta 1:100.000,105089,brazil/sgb-08300.json,,Review pending
+26787,197243,,RO,,No returned station,Levantamento em carta 1:100.000,105090,brazil/sgb-08300.json,,Review pending
+26790,197244,,RO,,No returned station,Levantamento em carta 1:100.000,105091,brazil/sgb-08300.json,,Review pending
+26864,197267,,RO,,No returned station,GPS Manual pré 25/05/2000,105112,brazil/sgb-08300.json,,Review pending
+40561,198884,,BA,,No returned station,GPS Manual pós 24/05/2000,106264,brazil/sgb-12450.json,,Review pending
+48190,199260,,MT,,No returned station,Levantamento em carta 1:250.000,106571,brazil/sgb-12450.json,,Review pending
+50148,199280,,PA,,No returned station,Levantamento em mapa 1:2.500.000,106585,brazil/sgb-12450.json,,Review pending
+26789,199553,,RO,,No returned station,Levantamento em carta 1:100.000,106830,brazil/sgb-12450.json,,Review pending
+47064,199869,,RS,,No returned station,Levantamento em carta 1:100.000,107103,brazil/sgb-12450.json,,Review pending
+47067,199870,,RS,Pedreira,No returned station,Levantamento em carta 1:100.000,107104,brazil/sgb-12450.json,,Review pending
+47082,199874,,RS,,No returned station,Levantamento em carta 1:100.000,107108,brazil/sgb-12450.json,,Review pending
+47108,199877,,RS,,No returned station,Levantamento em carta 1:100.000,107111,brazil/sgb-12450.json,,Review pending
+40067,200170,,RJ,,No returned station,Levantamento em carta 1:50.000,107299,brazil/sgb-12450.json,,Review pending
+40100,200174,,RJ,Pedreira,No returned station,Levantamento em carta 1:50.000,107303,brazil/sgb-12450.json,,Review pending
+40133,200179,,RJ,,No returned station,Levantamento em carta 1:50.000,107308,brazil/sgb-12450.json,,Review pending
+40181,200184,,MG,,No returned station,Levantamento em carta 1:50.000,107310,brazil/sgb-12450.json,,Review pending
+46882,200236,,RS,,No returned station,Levantamento em carta 1:100.000,107354,brazil/sgb-12450.json,,Review pending
+50131,200418,,PA,,No returned station,Levantamento em carta 1:500.000,107512,brazil/sgb-12450.json,,Review pending
+50141,200428,,PA,,No returned station,Levantamento em carta 1:250.000,107522,brazil/sgb-12450.json,,Review pending
+11371,200731,,GO,,No returned station,Levantamento em carta 1:250.000,107784,brazil/sgb-12450.json,,Review pending
+10672,200788,,GO,,No returned station,Levantamento em carta 1:250.000,107838,brazil/sgb-12450.json,,Review pending
+10493,200832,,GO,Pedreira,No returned station,Levantamento em carta 1:250.000,107880,brazil/sgb-12450.json,,Review pending
+8201,200903,,MG,,No returned station,GPS Manual pós 24/05/2000,107948,brazil/sgb-12450.json,,Review pending
+8210,200911,,MG,Pedreira,No returned station,GPS Manual pós 24/05/2000,107956,brazil/sgb-12450.json,,Review pending
+8220,200918,,MG,Pedreira,No returned station,GPS Manual pós 24/05/2000,107962,brazil/sgb-12450.json,,Review pending
+10484,201052,,GO,Pedreira,No returned station,Levantamento em carta 1:250.000,108090,brazil/sgb-12450.json,,Review pending
+10333,201289,,MG,,No returned station,Levantamento em carta 1:100.000,108304,brazil/sgb-12450.json,,Review pending
+10346,201478,,GO,,No returned station,Levantamento em carta 1:250.000,108481,brazil/sgb-12450.json,,Review pending
+10217,201494,,MT,Pedreira,No returned station,GPS Manual pós 24/05/2000,108496,brazil/sgb-12450.json,,Review pending
+10225,201499,,TO,,No returned station,Levantamento em carta 1:100.000,108504,brazil/sgb-12450.json,,Review pending
+10325,201516,,GO,,No returned station,Levantamento em carta 1:100.000,108519,brazil/sgb-12450.json,,Review pending
+49868,201639,,PA,,No returned station,Levantamento em carta 1:500.000,108641,brazil/sgb-12450.json,,Review pending
+49928,201856,,PA,Pedreira,No returned station,Levantamento em carta 1:500.000,108835,brazil/sgb-12450.json,,Review pending
+49941,201859,,PA,,No returned station,Levantamento em carta 1:500.000,108838,brazil/sgb-12450.json,,Review pending
+49942,201860,,PA,,No returned station,Levantamento em carta 1:500.000,108839,brazil/sgb-12450.json,,Review pending
+49943,201861,,PA,,No returned station,Levantamento em carta 1:500.000,108840,brazil/sgb-12450.json,,Review pending
+49944,201862,,PA,,No returned station,Levantamento em carta 1:500.000,108841,brazil/sgb-12450.json,,Review pending
+49945,201863,,PA,,No returned station,Levantamento em carta 1:500.000,108842,brazil/sgb-12450.json,,Review pending
+49946,201864,,PA,,No returned station,Levantamento em carta 1:500.000,108843,brazil/sgb-12450.json,,Review pending
+49947,201865,,PA,,No returned station,Levantamento em carta 1:500.000,108844,brazil/sgb-12450.json,,Review pending
+49948,201866,,PA,,No returned station,Levantamento em carta 1:500.000,108845,brazil/sgb-12450.json,,Review pending
+49949,201867,,PA,,No returned station,Levantamento em carta 1:500.000,108846,brazil/sgb-12450.json,,Review pending
+49950,201868,,PA,,No returned station,Levantamento em carta 1:500.000,108847,brazil/sgb-12450.json,,Review pending
+49951,201869,,PA,,No returned station,Levantamento em carta 1:500.000,108849,brazil/sgb-12450.json,,Review pending
+49953,201871,,PA,,No returned station,Levantamento em carta 1:500.000,108851,brazil/sgb-12450.json,,Review pending
+49957,201875,,PA,Pedreira,No returned station,Levantamento em carta 1:500.000,108854,brazil/sgb-12450.json,,Review pending
+11487,201899,,GO,,No returned station,Levantamento em carta 1:250.000,108878,brazil/sgb-12450.json,,Review pending
+49483,202307,,MS,,No returned station,Levantamento em mapa 1:1.000.000,109268,brazil/sgb-12450.json,,Review pending
+10849,202358,,GO,,No returned station,Levantamento em carta 1:250.000,109311,brazil/sgb-12450.json,,Review pending
+10886,202384,,GO,,No returned station,Levantamento em carta 1:250.000,109333,brazil/sgb-12450.json,,Review pending
+11036,202847,,DF,,No returned station,Levantamento em carta 1:250.000,109766,brazil/sgb-12450.json,,Review pending
+11014,203529,,GO,,No returned station,Levantamento em carta 1:250.000,110385,brazil/sgb-16600.json,,Review pending
+9692,203589,,MG,Pedreira,No returned station,GPS Manual pré 25/05/2000,110440,brazil/sgb-16600.json,,Review pending
+7944,203902,,MG,,No returned station,Levantamento em carta 1:50.000,110732,brazil/sgb-16600.json,,Review pending
+7945,203903,,MG,,No returned station,Levantamento em carta 1:50.000,110733,brazil/sgb-16600.json,,Review pending
+7949,203904,,MG,,No returned station,Levantamento em carta 1:50.000,110734,brazil/sgb-16600.json,,Review pending
+7952,203906,,MG,,No returned station,Levantamento em carta 1:50.000,110736,brazil/sgb-16600.json,,Review pending
+7958,203911,,MG,,No returned station,Levantamento em carta 1:50.000,110741,brazil/sgb-16600.json,,Review pending
+12116,203940,,MG,,No returned station,GPS Manual pós 24/05/2000,110768,brazil/sgb-16600.json,,Review pending
+12136,203953,,MG,,No returned station,GPS Manual pós 24/05/2000,110780,brazil/sgb-16600.json,,Review pending
+11867,203971,,GO,,No returned station,Levantamento em carta 1:250.000,110797,brazil/sgb-16600.json,,Review pending
+10694,203988,,GO,,No returned station,Levantamento em carta 1:250.000,110815,brazil/sgb-16600.json,,Review pending
+7968,204089,,MG,Pedreira,No returned station,Levantamento em carta 1:250.000,110910,brazil/sgb-16600.json,,Review pending
+7971,204090,,MG,,No returned station,Levantamento em carta 1:250.000,110911,brazil/sgb-16600.json,,Review pending
+7906,204097,,MG,,No returned station,Levantamento em carta 1:250.000,110915,brazil/sgb-16600.json,,Review pending
+7907,204098,,MG,,No returned station,Levantamento em carta 1:250.000,110916,brazil/sgb-16600.json,,Review pending
+7910,204101,,MG,,No returned station,Levantamento em carta 1:250.000,110917,brazil/sgb-16600.json,,Review pending
+7912,204103,,MG,,No returned station,Levantamento em carta 1:250.000,110918,brazil/sgb-16600.json,,Review pending
+7908,204099,,MG,,No returned station,Levantamento em carta 1:250.000,110919,brazil/sgb-16600.json,,Review pending
+7919,204109,,MG,,No returned station,Levantamento em carta 1:250.000,110926,brazil/sgb-16600.json,,Review pending
+7922,204110,,MG,,No returned station,Levantamento em carta 1:250.000,110927,brazil/sgb-16600.json,,Review pending
+11893,204160,,GO,,No returned station,Levantamento em carta 1:250.000,110974,brazil/sgb-16600.json,,Review pending
+5964,204401,,RJ,,No returned station,Levantamento em carta 1:50.000,111161,brazil/sgb-16600.json,,Review pending
+5978,204405,,RJ,,No returned station,Levantamento em carta 1:50.000,111165,brazil/sgb-16600.json,,Review pending
+5866,204594,,RJ,Pedreira,No returned station,Levantamento em carta 1:50.000,111299,brazil/sgb-16600.json,,Review pending
+12607,204729,,MG,,No returned station,GPS Manual pós 24/05/2000,111422,brazil/sgb-16600.json,,Review pending
+12626,204745,,MG,Pedreira,No returned station,GPS Manual pós 24/05/2000,111437,brazil/sgb-16600.json,,Review pending
+6169,205024,,RJ,Pedreira,No returned station,Levantamento em carta 1:50.000,111597,brazil/sgb-16600.json,,Review pending
+6175,205029,,RJ,Pedreira,No returned station,Levantamento em carta 1:50.000,111602,brazil/sgb-16600.json,,Review pending
+8291,205149,,MG,Pedreira,No returned station,GPS Manual pós 24/05/2000,111685,brazil/sgb-16600.json,,Review pending
+6596,205193,,RJ,,No returned station,Levantamento em carta 1:50.000,111704,brazil/sgb-16600.json,,Review pending
+7491,205366,,ES,Pedreira,No returned station,Levantamento em carta 1:100.000,111815,brazil/sgb-16600.json,,Review pending
+6584,205393,,RJ,,No returned station,Levantamento em carta 1:50.000,111838,brazil/sgb-16600.json,,Review pending
+6527,205399,,RJ,Pedreira,No returned station,Levantamento em carta 1:50.000,111844,brazil/sgb-16600.json,,Review pending
+6529,205401,,RJ,Pedreira,No returned station,Levantamento em carta 1:50.000,111846,brazil/sgb-16600.json,,Review pending
+6533,205405,,RJ,Pedreira,No returned station,Levantamento em carta 1:50.000,111850,brazil/sgb-16600.json,,Review pending
+6538,205409,,RJ,,No returned station,Levantamento em carta 1:50.000,111854,brazil/sgb-16600.json,,Review pending
+6543,205413,,RJ,,No returned station,Levantamento em carta 1:50.000,111858,brazil/sgb-16600.json,,Review pending
+6491,205419,,RJ,Pedreira,No returned station,Levantamento em carta 1:50.000,111864,brazil/sgb-16600.json,,Review pending
+6493,205421,,RJ,,No returned station,Levantamento em carta 1:50.000,111866,brazil/sgb-16600.json,,Review pending
+6494,205422,,RJ,,No returned station,Levantamento em carta 1:50.000,111867,brazil/sgb-16600.json,,Review pending
+6496,205424,,RJ,,No returned station,Levantamento em carta 1:50.000,111869,brazil/sgb-16600.json,,Review pending
+6519,205442,,RJ,Pedreira,No returned station,Levantamento em carta 1:50.000,111887,brazil/sgb-16600.json,,Review pending
+6593,206638,,RJ,Pedreira,No returned station,Levantamento em carta 1:50.000,112440,brazil/sgb-16600.json,,Review pending
+6489,206644,,RJ,Pedreira,No returned station,Levantamento em carta 1:50.000,112451,brazil/sgb-16600.json,,Review pending
+6396,206671,,RJ,Pedreira,No returned station,Levantamento em carta 1:50.000,112474,brazil/sgb-16600.json,,Review pending
+6398,206673,,RJ,,No returned station,Levantamento em carta 1:50.000,112475,brazil/sgb-16600.json,,Review pending
+6401,206676,,RJ,,No returned station,Levantamento em carta 1:50.000,112478,brazil/sgb-16600.json,,Review pending
+5262,206689,,SC,,No returned station,Levantamento em carta 1:250.000,112491,brazil/sgb-16600.json,,Review pending
+7346,206827,,MG,,No returned station,Levantamento em carta 1:250.000,112605,brazil/sgb-16600.json,,Review pending
+7347,206828,,MG,,No returned station,Levantamento em carta 1:50.000,112606,brazil/sgb-16600.json,,Review pending
+7348,206829,,MG,,No returned station,Levantamento em carta 1:50.000,112607,brazil/sgb-16600.json,,Review pending
+7356,206834,,MG,,No returned station,Levantamento em carta 1:50.000,112611,brazil/sgb-16600.json,,Review pending
+6423,206857,,RJ,Pedreira,No returned station,Levantamento em carta 1:50.000,112634,brazil/sgb-16600.json,,Review pending
+6349,206861,,RJ,Pedreira,No returned station,Levantamento em carta 1:50.000,112638,brazil/sgb-16600.json,,Review pending
+6359,207074,,RJ,Pedreira,No returned station,Levantamento em carta 1:50.000,112743,brazil/sgb-16600.json,,Review pending
+6363,207078,,RJ,Pedreira,No returned station,Levantamento em carta 1:50.000,112750,brazil/sgb-16600.json,,Review pending
+6364,207079,,RJ,Pedreira,No returned station,Levantamento em carta 1:50.000,112751,brazil/sgb-16600.json,,Review pending
+6389,207086,,RJ,,No returned station,Levantamento em carta 1:50.000,112758,brazil/sgb-16600.json,,Review pending
+6391,207087,,RJ,,No returned station,Levantamento em carta 1:50.000,112759,brazil/sgb-16600.json,,Review pending
+6313,207097,,RJ,,No returned station,Levantamento em carta 1:50.000,112769,brazil/sgb-16600.json,,Review pending
+6342,207281,,RJ,Pedreira,No returned station,Levantamento em carta 1:50.000,112918,brazil/sgb-16600.json,,Review pending
+6343,207282,,RJ,Pedreira,No returned station,Levantamento em carta 1:50.000,112919,brazil/sgb-16600.json,,Review pending
+6344,207283,,RJ,Pedreira,No returned station,Levantamento em carta 1:50.000,112921,brazil/sgb-16600.json,,Review pending
+6186,207294,,RJ,Pedreira,No returned station,Levantamento em carta 1:50.000,112930,brazil/sgb-16600.json,,Review pending
+6192,207297,,RJ,Pedreira,No returned station,Levantamento em carta 1:50.000,112933,brazil/sgb-16600.json,,Review pending
+6040,207534,,RJ,,No returned station,Levantamento em carta 1:250.000,113114,brazil/sgb-16600.json,,Review pending
+6044,207537,,RJ,,No returned station,Levantamento em carta 1:50.000,113116,brazil/sgb-16600.json,,Review pending
+6051,207541,,RJ,,No returned station,Levantamento em carta 1:50.000,113120,brazil/sgb-16600.json,,Review pending
+14677,207824,,MG,,No returned station,Levantamento em carta 1:100.000,113392,brazil/sgb-16600.json,,Review pending
+12457,208015,,MG,Pedreira,No returned station,GPS Manual pré 25/05/2000,113578,brazil/sgb-16600.json,,Review pending
+12637,208170,,MG,,No returned station,GPS Manual pós 24/05/2000,113725,brazil/sgb-16600.json,,Review pending
+12700,208220,,MG,,No returned station,Levantamento em carta 1:100.000,113772,brazil/sgb-16600.json,,Review pending
+12799,208328,,MG,,No returned station,Levantamento em carta 1:100.000,113874,brazil/sgb-16600.json,,Review pending
+12801,208329,,MG,,No returned station,Levantamento em carta 1:100.000,113875,brazil/sgb-16600.json,,Review pending
+12802,208330,,MG,,No returned station,Levantamento em carta 1:100.000,113876,brazil/sgb-16600.json,,Review pending
+12805,208333,,MG,,No returned station,Levantamento em carta 1:100.000,113879,brazil/sgb-16600.json,,Review pending
+14696,208507,,MG,,No returned station,Levantamento em carta 1:100.000,114049,brazil/sgb-16600.json,,Review pending
+12807,208508,,MG,,No returned station,Levantamento em carta 1:100.000,114050,brazil/sgb-16600.json,,Review pending
+12808,208509,,MG,,No returned station,Levantamento em carta 1:100.000,114051,brazil/sgb-16600.json,,Review pending
+12812,208513,,MG,,No returned station,Levantamento em carta 1:100.000,114055,brazil/sgb-16600.json,,Review pending
+14525,208576,,MG,,No returned station,Levantamento em carta 1:100.000,114112,brazil/sgb-20750.json,,Review pending
+14527,208577,,MG,,No returned station,Levantamento em carta 1:100.000,114113,brazil/sgb-20750.json,,Review pending
+14531,208580,,MG,Pedreira,No returned station,Levantamento em carta 1:100.000,114116,brazil/sgb-20750.json,,Review pending
+14549,208594,,MG,Pedreira,No returned station,Levantamento em carta 1:100.000,114129,brazil/sgb-20750.json,,Review pending
+14551,208595,,MG,Pedreira,No returned station,Levantamento em carta 1:100.000,114130,brazil/sgb-20750.json,,Review pending
+14562,208602,,MG,,No returned station,Levantamento em carta 1:100.000,114136,brazil/sgb-20750.json,,Review pending
+14612,208631,,MG,Pedreira,No returned station,Levantamento em carta 1:100.000,114165,brazil/sgb-20750.json,,Review pending
+14652,208656,,MG,,No returned station,Levantamento em carta 1:100.000,114189,brazil/sgb-20750.json,,Review pending
+14659,208661,,MG,,No returned station,Levantamento em carta 1:100.000,114193,brazil/sgb-20750.json,,Review pending
+14728,208700,,MG,,No returned station,Levantamento em carta 1:100.000,114229,brazil/sgb-20750.json,,Review pending
+15710,209388,,MG,Pedreira,No returned station,Levantamento em carta 1:100.000,114873,brazil/sgb-20750.json,,Review pending
+15713,209390,,MG,Pedreira,No returned station,Levantamento em carta 1:100.000,114875,brazil/sgb-20750.json,,Review pending
+17308,210127,,BA,Pedreira,No returned station,Levantamento em carta 1:250.000,115574,brazil/sgb-20750.json,,Review pending
+17312,210130,,BA,Pedreira,No returned station,Levantamento em carta 1:250.000,115577,brazil/sgb-20750.json,,Review pending
+16842,210736,,MG,Pedreira,No returned station,Levantamento em carta 1:100.000,116136,brazil/sgb-20750.json,,Review pending
+16843,210737,,MG,Pedreira,No returned station,Levantamento em carta 1:100.000,116137,brazil/sgb-20750.json,,Review pending
+16844,210738,,MG,Pedreira,No returned station,Levantamento em carta 1:100.000,116138,brazil/sgb-20750.json,,Review pending
+16846,210740,,MG,,No returned station,Levantamento em carta 1:100.000,116140,brazil/sgb-20750.json,,Review pending
+19004,210773,,BA,Pedreira,No returned station,Levantamento em carta 1:250.000,116171,brazil/sgb-20750.json,,Review pending
+40068,185805,,RJ,,No returned station,Levantamento em carta 1:50.000,116644,brazil/sgb-20750.json,,Review pending
+6159,193002,,RJ,,No returned station,Levantamento em carta 1:50.000,116861,brazil/sgb-20750.json,,Review pending
+6585,193615,,RJ,,No returned station,Levantamento em carta 1:50.000,116882,brazil/sgb-20750.json,,Review pending
+34638,195707,,SP,,No returned station,Levantamento em carta 1:500.000,116945,brazil/sgb-20750.json,,Review pending
+40331,197103,,RJ,,No returned station,Levantamento em carta 1:50.000,116967,brazil/sgb-20750.json,,Review pending
+46847,199125,,MG,,No returned station,Levantamento em carta 1:50.000,117020,brazil/sgb-20750.json,,Review pending
+47037,199866,,RS,Pedreira,No returned station,Levantamento em carta 1:100.000,117039,brazil/sgb-20750.json,,Review pending
+24927,200491,,MA,,No returned station,Levantamento em carta 1:500.000,117055,brazil/sgb-20750.json,,Review pending
+11514,201660,,GO,,No returned station,Levantamento em carta 1:250.000,117100,brazil/sgb-20750.json,,Review pending
+10965,203548,,GO,,No returned station,Levantamento em carta 1:250.000,117175,brazil/sgb-20750.json,,Review pending
+5907,204576,,RJ,,No returned station,Levantamento em carta 1:50.000,117211,brazil/sgb-20750.json,,Review pending
+6284,204828,,RJ,,No returned station,Levantamento em carta 1:50.000,117221,brazil/sgb-20750.json,,Review pending
+7486,205361,,ES,,No returned station,Levantamento em carta 1:100.000,117237,brazil/sgb-20750.json,,Review pending
+12798,208327,,MG,,No returned station,Levantamento em carta 1:100.000,117330,brazil/sgb-20750.json,,Review pending
+14708,208685,,MG,,No returned station,Levantamento em carta 1:100.000,117346,brazil/sgb-20750.json,,Review pending
+52848,248270,CH-235,MG,Pedreira,GPS exposure,GPS Manual pós 24/05/2000,117517,brazil/sgb-20750.json,1778,Survey type only
+52894,248909,PJ098,MG,Pedreira,GPS exposure,GPS Manual pós 24/05/2000,117537,brazil/sgb-20750.json,1793,Survey type only
+52904,248985,PJ165,MG,Pedreira,GPS exposure,GPS Manual pós 24/05/2000,117612,brazil/sgb-20750.json,1805,Survey type only
+57963,312758,2N-1064,MA,Frente de lavra,Position method,Levantamento em carta 1:250.000,117855,brazil/sgb-20750.json,5105,Review pending
+57968,312763,2N-1059,MA,Frente de lavra,Position method,Levantamento em carta 1:250.000,117860,brazil/sgb-20750.json,5109,Review pending
+57970,312765,2N-1057,MA,Frente de lavra,Position method,Levantamento em carta 1:250.000,117862,brazil/sgb-20750.json,5111,Review pending
+57971,312766,2N-1056,MA,Frente de lavra,Position method,Levantamento em carta 1:250.000,117863,brazil/sgb-20750.json,5112,Review pending
+58044,312840,2N-1048,MA,Frente de lavra,Position method,Levantamento em carta 1:250.000,117912,brazil/sgb-20750.json,5125,Review pending
+58049,312845,2N-1043,MA,Frente de lavra,Position method,Levantamento em carta 1:250.000,117917,brazil/sgb-20750.json,5126,Review pending
+58054,312850,2N-1040,MA,Frente de lavra,Position method,Levantamento em carta 1:250.000,117922,brazil/sgb-20750.json,5130,Review pending
+58056,312852,2N-1038,MA,Frente de lavra,Position method,Levantamento em carta 1:250.000,117924,brazil/sgb-20750.json,5131,Review pending
+58061,312857,2N-1033,MA,Frente de lavra,Position method,Levantamento em carta 1:250.000,117929,brazil/sgb-20750.json,5133,Review pending
+58062,312858,2N-1032,MA,Frente de lavra,Position method,Levantamento em carta 1:250.000,117930,brazil/sgb-20750.json,5134,Review pending
+58063,312859,2N-1031,MA,Frente de lavra,Position method,Levantamento em carta 1:250.000,117931,brazil/sgb-20750.json,5135,Review pending
+58064,312860,2N-1030,MA,Frente de lavra,Position method,Levantamento em carta 1:250.000,117932,brazil/sgb-20750.json,5136,Review pending
+58092,312888,2N-0910,MA,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,117959,brazil/sgb-20750.json,5144,Survey type only
+58107,312903,2N-1028,MA,Frente de lavra,Position method,Levantamento em carta 1:250.000,117963,brazil/sgb-20750.json,5153,Review pending
+58108,312904,2N-1027,MA,Frente de lavra,Position method,Levantamento em carta 1:250.000,117964,brazil/sgb-20750.json,5154,Review pending
+58113,312909,2N-1022,MA,Frente de lavra,Position method,Levantamento em carta 1:250.000,117969,brazil/sgb-20750.json,5155,Review pending
+58115,312911,2N-1020,MA,Frente de lavra,Position method,Levantamento em carta 1:250.000,117971,brazil/sgb-20750.json,5157,Review pending
+58119,312915,2N-1016,MA,Frente de lavra,Position method,Levantamento em carta 1:250.000,117975,brazil/sgb-20750.json,5160,Review pending
+58122,312918,2N-1013,MA,Frente de lavra,Position method,Levantamento em carta 1:250.000,117979,brazil/sgb-20750.json,5161,Review pending
+58124,312920,2N-1011,MA,Frente de lavra,Position method,Levantamento em carta 1:250.000,117980,brazil/sgb-20750.json,5163,Review pending
+58345,313141,2N-1101,MA,Frente de lavra,Position method,Levantamento em carta 1:250.000,118065,brazil/sgb-20750.json,5227,Review pending
+58350,313146,2N-1095,MA,Frente de lavra,Position method,Levantamento em carta 1:250.000,118069,brazil/sgb-20750.json,5229,Review pending
+58853,313661,EL-0095,MA,Mina,GPS exposure,GPS Manual pós 24/05/2000,118074,brazil/sgb-20750.json,5419,Survey type only
+58907,313775,EL-0034,MA,Pedreira,GPS exposure,GPS Manual pós 24/05/2000,118092,brazil/sgb-20750.json,5451,Survey type only
+58977,313863,EL-0019,MA,Mina,GPS exposure,GPS Manual pós 24/05/2000,118106,brazil/sgb-20750.json,5482,Survey type only
+7905,204096,,MG,,No returned station,Levantamento em carta 1:250.000,118131,brazil/sgb-20750.json,,Review pending
+60606,349102,MG-0175,RN,Caixa de empréstimo,GPS exposure,GPS Manual pós 24/05/2000,118218,brazil/sgb-20750.json,6129,Survey type only
+60611,349121,MG-0138,RN,Caixa de empréstimo,GPS exposure,GPS Manual pós 24/05/2000,118223,brazil/sgb-20750.json,6133,Survey type only
+60641,349241,MG-0199,RN,Caixa de empréstimo,GPS exposure,GPS Manual pós 24/05/2000,118253,brazil/sgb-20750.json,6145,Survey type only
+60647,349262,MG-0220,RN,Caixa de empréstimo,GPS exposure,GPS Manual pós 24/05/2000,118259,brazil/sgb-20750.json,6149,Survey type only
+60652,349284,MG-0242,RN,Pedreira,GPS exposure,GPS Manual pós 24/05/2000,118264,brazil/sgb-24900.json,6151,Survey type only
+60697,349414,MG-0339,RN,Pedreira,GPS exposure,GPS Manual pós 24/05/2000,118307,brazil/sgb-24900.json,6164,Survey type only
+62761,355703,AF-0001,AP,Mina,GPS exposure,GPS Manual pós 24/05/2000,118435,brazil/sgb-24900.json,6222,Survey type only
+62762,355704,AF-0002,AP,Mina,GPS exposure,GPS Manual pós 24/05/2000,118436,brazil/sgb-24900.json,6223,Survey type only
+62763,355705,AF-0003,AP,Mina,GPS exposure,GPS Manual pós 24/05/2000,118437,brazil/sgb-24900.json,6224,Survey type only
+62783,355943,AF-0069,AP,Mina,GPS exposure,GPS Manual pós 24/05/2000,118444,brazil/sgb-24900.json,6225,Survey type only
+64799,388819,SF-0474,RN,Caixa de empréstimo,GPS exposure,GPS Manual pós 24/05/2000,118583,brazil/sgb-24900.json,6475,Survey type only
+64800,388823,SF-0478,RN,Pedreira,GPS exposure,GPS Manual pós 24/05/2000,118584,brazil/sgb-24900.json,6476,Survey type only
+64801,388825,SF-0480,RN,Mina,GPS exposure,GPS Manual pós 24/05/2000,118585,brazil/sgb-24900.json,6477,Survey type only
+64892,388982,SF-0528,RN,Mina,GPS exposure,GPS Manual pós 24/05/2000,118676,brazil/sgb-24900.json,6478,Survey type only
+64998,389090,SF-0548,PB,Mina,GPS exposure,GPS Manual pós 24/05/2000,118782,brazil/sgb-24900.json,6480,Survey type only
+65012,389105,SF-0563,RN,Pedreira,GPS exposure,GPS Manual pós 24/05/2000,118796,brazil/sgb-24900.json,6481,Survey type only
+65057,389274,SF-0482,RN,Mina,GPS exposure,GPS Manual pós 24/05/2000,118838,brazil/sgb-24900.json,6484,Survey type only
+65056,389273,SF-0481,RN,Mina,GPS exposure,GPS Manual pós 24/05/2000,118841,brazil/sgb-24900.json,6483,Survey type only
+65091,389338,SF-0247,RN,Pedreira,GPS exposure,GPS Manual pós 24/05/2000,118875,brazil/sgb-24900.json,6486,Survey type only
+65114,389544,SF-0380,RN,Mina,GPS exposure,GPS Manual pós 24/05/2000,118898,brazil/sgb-24900.json,6491,Survey type only
+65116,389552,SF-0388,RN,Mina,GPS exposure,GPS Manual pós 24/05/2000,118900,brazil/sgb-24900.json,6492,Survey type only
+65117,389555,SF-0391,RN,Pedreira,GPS exposure,GPS Manual pós 24/05/2000,118901,brazil/sgb-24900.json,6493,Survey type only
+65127,389596,SF-0454,RN,Pedreira,GPS exposure,GPS Manual pós 24/05/2000,118911,brazil/sgb-24900.json,6496,Survey type only
+65129,389598,SF-0456,RN,Pedreira,GPS exposure,GPS Manual pós 24/05/2000,118913,brazil/sgb-24900.json,6497,Survey type only
+65168,389718,SF-0422,PB,Mina,GPS exposure,GPS Manual pós 24/05/2000,118952,brazil/sgb-24900.json,6502,Survey type only
+65588,403164,MM-015,PE,Pedreira,GPS exposure,GPS Manual pós 24/05/2000,119079,brazil/sgb-24900.json,6652,Survey type only
+66066,410781,FJ-0085,PE,Pedreira,GPS exposure,GPS Manual pós 24/05/2000,119153,brazil/sgb-24900.json,6705,Survey type only
+66653,421847,LD-0085,RN,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,119202,brazil/sgb-24900.json,7004,Survey type only
+66654,421848,LD-0086,RN,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,119203,brazil/sgb-24900.json,7005,Survey type only
+66656,421850,LD-0088,RN,Pedreira,GPS exposure,GPS Manual pós 24/05/2000,119205,brazil/sgb-24900.json,7006,Survey type only
+66657,421851,LD-0089,RN,Pedreira,GPS exposure,GPS Manual pós 24/05/2000,119206,brazil/sgb-24900.json,7007,Survey type only
+66658,421852,LD-0090,RN,Pedreira,GPS exposure,GPS Manual pós 24/05/2000,119207,brazil/sgb-24900.json,7008,Survey type only
+66671,421883,LD-0102,RN,Pedreira,GPS exposure,GPS Manual pós 24/05/2000,119216,brazil/sgb-24900.json,7012,Survey type only
+66695,421952,LD-0074,RN,Pedreira,GPS exposure,GPS Manual pós 24/05/2000,119235,brazil/sgb-24900.json,7027,Survey type only
+66696,421953,LD-0075,RN,Pedreira,GPS exposure,GPS Manual pós 24/05/2000,119236,brazil/sgb-24900.json,7028,Survey type only
+66698,421957,LD-0079,RN,Pedreira,GPS exposure,GPS Manual pós 24/05/2000,119238,brazil/sgb-24900.json,7030,Survey type only
+67456,434351,AP-0074,PA,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,119287,brazil/sgb-24900.json,7228,Survey type only
+67455,434350,AP-0073,PA,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,119290,brazil/sgb-24900.json,7227,Survey type only
+67462,434357,AP-0080,PA,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,119296,brazil/sgb-24900.json,7234,Survey type only
+67491,434425,AP-0138,PA,Mina,GPS exposure,GPS Manual pós 24/05/2000,119325,brazil/sgb-24900.json,7235,Survey type only
+67492,434426,AP-0139,PA,Mina,GPS exposure,GPS Manual pós 24/05/2000,119326,brazil/sgb-24900.json,7236,Survey type only
+70382,459495,LR-0098,MS,Pedreira,GPS exposure,GPS Manual pós 24/05/2000,119485,brazil/sgb-24900.json,8163,Survey type only
+70383,459495,LR-0098,MS,Pedreira,GPS exposure,GPS Manual pós 24/05/2000,119486,brazil/sgb-24900.json,8163,Survey type only
+70644,461886,DU-0173,BA,Pedreira,GPS exposure,GPS Manual pós 24/05/2000,119489,brazil/sgb-24900.json,8285,Survey type only
+71985,481586,HG-0020,AM,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,119557,brazil/sgb-24900.json,9050,Survey type only
+71994,481595,HG-0019-A,AM,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,119564,brazil/sgb-24900.json,9054,Survey type only
+71995,481596,HG-0019-B,AM,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,119565,brazil/sgb-24900.json,9055,Survey type only
+73607,490003,EI-0025,BA,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,119582,brazil/sgb-24900.json,9318,Survey type only
+73895,495553,BF-0021,BA,Pedreira,GPS exposure,GPS Manual pós 24/05/2000,119650,brazil/sgb-24900.json,9522,Survey type only
+73893,495537,BF-0005,BA,Pedreira,GPS exposure,GPS Manual pós 24/05/2000,119651,brazil/sgb-24900.json,9520,Survey type only
+73894,495552,BF-0020,BA,Pedreira,GPS exposure,GPS Manual pós 24/05/2000,119652,brazil/sgb-24900.json,9521,Survey type only
+73896,495563,BF-0031,BA,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,119653,brazil/sgb-24900.json,9523,Survey type only
+73897,495565,BF-0033,BA,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,119654,brazil/sgb-24900.json,9524,Survey type only
+73898,495759,BF-0227,BA,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,119655,brazil/sgb-24900.json,9527,Survey type only
+73899,495838,BF-0307,BA,Pedreira,GPS exposure,GPS Manual pós 24/05/2000,119656,brazil/sgb-24900.json,9528,Survey type only
+73922,496225,7N-1308,BA,Mina,GPS exposure,GPS Manual pós 24/05/2000,119659,brazil/sgb-24900.json,9557,Survey type only
+73924,496227,7N-0972,BA,Mina,GPS exposure,GPS Manual pós 24/05/2000,119661,brazil/sgb-24900.json,9559,Survey type only
+73925,496228,7N-1336,BA,Mina,GPS exposure,GPS Manual pós 24/05/2000,119662,brazil/sgb-24900.json,9560,Survey type only
+74594,503057,MS-0008,MG,Mina,GPS exposure,GPS Manual pós 24/05/2000,119683,brazil/sgb-24900.json,9783,Survey type only
+74599,503138,RC-0037,MG,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,119687,brazil/sgb-24900.json,9788,Survey type only
+74601,503233,RC-0132,MG,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,119689,brazil/sgb-24900.json,9791,Survey type only
+74867,506024,LD-0045,PB,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,119708,brazil/sgb-24900.json,9814,Survey type only
+74889,506048,LD-0052,PB,Pedreira,GPS exposure,GPS Manual pós 24/05/2000,119730,brazil/sgb-24900.json,9815,Survey type only
+74937,506643,CB-0439,MG,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,119766,brazil/sgb-24900.json,9823,Survey type only
+74939,506753,CB-0554,MG,Pedreira,GPS exposure,GPS Manual pós 24/05/2000,119767,brazil/sgb-24900.json,9825,Survey type only
+52286,231557,WL-405,MG,Mina,GPS exposure,GPS Manual pós 24/05/2000,119992,brazil/sgb-24900.json,1603,Survey type only
+54896,274812,SC-0392,BA,Pedreira,Position method,Levantamento em carta 1:100.000,120099,brazil/sgb-24900.json,3068,Review pending
+55145,280012,CC-25,BA,Caixa de empréstimo,GPS exposure,GPS Manual pós 24/05/2000,120120,brazil/sgb-24900.json,3192,Survey type only
+55241,281946,SM-659,SP,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,120142,brazil/sgb-24900.json,3238,Survey type only
+55588,288004,SR-048,AM,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,120242,brazil/sgb-24900.json,3424,Survey type only
+59439,324661,FM-0449,SP,Pedreira,GPS exposure,GPS Manual pós 24/05/2000,120433,brazil/sgb-24900.json,5627,Survey type only
+59766,332681,RF-052,PE,Pedreira,GPS exposure,GPS Manual pós 24/05/2000,120644,brazil/sgb-24900.json,5710,Survey type only
+65893,409110,MC-0125-A,AP,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,120759,brazil/sgb-24900.json,6660,Survey type only
+66101,411302,RP-0030,PA,Frente de lavra,GPS exposure,GPS Diferencial,120793,brazil/sgb-24900.json,6723,Survey type only
+67373,429806,RS-097,MG,Pedreira,GPS exposure,GPS Manual pós 24/05/2000,120817,brazil/sgb-24900.json,7114,Survey type only
+67434,430371,LR011,MG,Pedreira,GPS exposure,GPS Manual pós 24/05/2000,120878,brazil/sgb-24900.json,7123,Survey type only
+68973,447671,LS-0002,RN,Mina,GPS exposure,GPS Manual pós 24/05/2000,120886,brazil/sgb-24900.json,7539,Survey type only
+70759,463576,MF-0370,MG,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,120922,brazil/sgb-24900.json,8318,Survey type only
+72000,481601,HG-0030,AM,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,120979,brazil/sgb-24900.json,9057,Survey type only
+72005,481606,HG-0037,AM,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,120984,brazil/sgb-24900.json,9059,Survey type only
+73138,482930,LS-0055,PR,Mina,GPS exposure,GPS Manual pós 24/05/2000,120994,brazil/sgb-24900.json,9105,Survey type only
+73170,484216,GN-0239,RO,Pedreira,GPS exposure,GPS Manual pós 24/05/2000,121005,brazil/sgb-24900.json,9125,Survey type only
+73556,489115,ML-0008,SC,Pedreira,GPS exposure,GPS Manual pós 24/05/2000,121014,brazil/sgb-24900.json,9250,Survey type only
+73559,489129,ML-0022,SC,Pedreira,GPS exposure,GPS Manual pós 24/05/2000,121016,brazil/sgb-24900.json,9252,Survey type only
+73561,489141,ML-0034,SC,Pedreira,GPS exposure,GPS Manual pós 24/05/2000,121018,brazil/sgb-24900.json,9254,Survey type only
+73562,489143,ML-0036,SC,Pedreira,GPS exposure,GPS Manual pós 24/05/2000,121019,brazil/sgb-24900.json,9255,Survey type only
+73565,489147,ML-0040,SC,Pedreira,GPS exposure,GPS Manual pós 24/05/2000,121022,brazil/sgb-24900.json,9258,Survey type only
+73566,489149,ML-0042,SC,Pedreira,GPS exposure,GPS Manual pós 24/05/2000,121023,brazil/sgb-24900.json,9259,Survey type only
+73568,489171,ML-0064,SC,Pedreira,GPS exposure,GPS Manual pós 24/05/2000,121025,brazil/sgb-24900.json,9261,Survey type only
+73574,489224,SS-0033,RS,Pedreira,GPS exposure,GPS Manual pós 24/05/2000,121031,brazil/sgb-24900.json,9270,Survey type only
+73576,489226,SS-0035,RS,Pedreira,GPS exposure,GPS Manual pós 24/05/2000,121033,brazil/sgb-24900.json,9272,Survey type only
+73577,489227,SS-0036,RS,Pedreira,GPS exposure,GPS Manual pós 24/05/2000,121034,brazil/sgb-24900.json,9273,Survey type only
+73578,489228,SS-0037,RS,Pedreira,GPS exposure,GPS Manual pós 24/05/2000,121035,brazil/sgb-24900.json,9274,Survey type only
+73579,489230,SS-0039,RS,Pedreira,GPS exposure,GPS Manual pós 24/05/2000,121036,brazil/sgb-24900.json,9275,Survey type only
+73581,489234,SS-0043,RS,Pedreira,GPS exposure,GPS Manual pós 24/05/2000,121038,brazil/sgb-24900.json,9277,Survey type only
+73941,496244,7N-1496,BA,Mina,GPS exposure,GPS Manual pós 24/05/2000,121071,brazil/sgb-24900.json,9576,Survey type only
+73942,496245,7N-1497,BA,Mina,GPS exposure,GPS Manual pós 24/05/2000,121072,brazil/sgb-24900.json,9577,Survey type only
+73945,496249,7N-5786,BA,Mina,GPS exposure,GPS Manual pós 24/05/2000,121075,brazil/sgb-24900.json,9581,Survey type only
+73954,496258,7N-1501,BA,Mina,GPS exposure,GPS Manual pós 24/05/2000,121084,brazil/sgb-24900.json,9590,Survey type only
+74141,496458,LD-0052,PB,Pedreira,GPS exposure,GPS Manual pós 24/05/2000,121093,brazil/sgb-24900.json,9595,Survey type only
+52424,233702,"ZM-9AB,C,D",BA,Pedreira,Position method,Levantamento em carta 1:100.000,121185,brazil/sgb-24900.json,1737,Review pending
+53176,252038,VC-123,RN,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,121272,brazil/sgb-24900.json,1863,Survey type only
+53726,258892,CN-040,MG,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,121360,brazil/sgb-24900.json,2714,Survey type only
+53773,258939,MC-089,MG,Mina,GPS exposure,GPS Manual pós 24/05/2000,121378,brazil/sgb-24900.json,2761,Survey type only
+54681,270890,NVJ22,ES,Mina,GPS exposure,GPS Manual pós 24/05/2000,121450,brazil/sgb-24900.json,3022,Survey type only
+54684,270976,CG36,ES,Mina,GPS exposure,GPS Manual pós 24/05/2000,121453,brazil/sgb-24900.json,3025,Survey type only
+54686,270994,CG55,ES,Mina,GPS exposure,GPS Manual pós 24/05/2000,121455,brazil/sgb-24900.json,3027,Survey type only
+54716,271290,NV35,ES,Mina,GPS exposure,GPS Manual pós 24/05/2000,121473,brazil/sgb-24900.json,3047,Survey type only
+56665,297484,FB-165,MT,Mina,GPS exposure,GPS Manual pós 24/05/2000,121586,brazil/sgb-24900.json,3695,Survey type only
+57119,305447,CA_074B,SC,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,121711,brazil/sgb-24900.json,4799,Survey type only
+57122,305453,CA_131,RS,Pedreira,GPS exposure,GPS Manual pós 24/05/2000,121713,brazil/sgb-24900.json,4801,Survey type only
+57123,305454,CA_130,RS,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,121714,brazil/sgb-24900.json,4802,Survey type only
+57124,305456,CA_128,RS,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,121715,brazil/sgb-24900.json,4803,Survey type only
+57129,305474,CA_050,RS,Pedreira,GPS exposure,GPS Manual pós 24/05/2000,121719,brazil/sgb-24900.json,4805,Survey type only
+57130,305480,CA_044,RS,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,121720,brazil/sgb-24900.json,4806,Survey type only
+57131,305489,CA_035,RS,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,121721,brazil/sgb-24900.json,4807,Survey type only
+57132,305496,CA_079,SC,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,121722,brazil/sgb-24900.json,4808,Survey type only
+57134,305500,CA_088,SC,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,121723,brazil/sgb-24900.json,4809,Survey type only
+57135,305502,CA_086,SC,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,121724,brazil/sgb-24900.json,4810,Survey type only
+57138,305508,CA_073,SC,Pedreira,GPS exposure,GPS Manual pós 24/05/2000,121727,brazil/sgb-24900.json,4813,Survey type only
+57140,305522,CA_059,SC,Pedreira,GPS exposure,GPS Manual pós 24/05/2000,121729,brazil/sgb-24900.json,4814,Survey type only
+57142,305529,CA_089,SC,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,121731,brazil/sgb-24900.json,4815,Survey type only
+57144,305534,CA_016,SC,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,121732,brazil/sgb-24900.json,4816,Survey type only
+57151,305552,CA_032,RS,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,121738,brazil/sgb-24900.json,4819,Survey type only
+57152,305558,CA_026,RS,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,121739,brazil/sgb-24900.json,4820,Survey type only
+57157,305581,CA_198,RS,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,121744,brazil/sgb-24900.json,4824,Survey type only
+57159,305599,CA_150,RS,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,121746,brazil/sgb-24900.json,4825,Survey type only
+57160,305603,MB_399,RS,Frente de lavra,Municipality check,GPS Manual pós 24/05/2000,121747,brazil/sgb-24900.json,4826,Review pending
+57164,305630,MB_211B,RS,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,121751,brazil/sgb-24900.json,4829,Survey type only
+57169,305650,CA_218,RS,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,121757,brazil/sgb-24900.json,4833,Survey type only
+57174,305696,CA_248,RS,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,121761,brazil/sgb-24900.json,4837,Survey type only
+57180,305713,MB_218,RS,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,121767,brazil/sgb-24900.json,4839,Survey type only
+57182,305724,CA_213,RS,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,121769,brazil/sgb-24900.json,4842,Survey type only
+57183,305731,CA_192,RS,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,121770,brazil/sgb-24900.json,4843,Survey type only
+57184,305732,CA_191,RS,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,121771,brazil/sgb-24900.json,4844,Survey type only
+57187,305737,CA_186,RS,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,121774,brazil/sgb-24900.json,4845,Survey type only
+57190,305780,MB_423,RS,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,121777,brazil/sgb-24900.json,4846,Survey type only
+57193,305802,MB_342,SC,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,121780,brazil/sgb-24900.json,4849,Survey type only
+57199,305839,CA_169,RS,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,121785,brazil/sgb-24900.json,4852,Survey type only
+57200,305846,CA_142,RS,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,121786,brazil/sgb-24900.json,4853,Survey type only
+57203,305855,MB_277,RS,Pedreira,GPS exposure,GPS Manual pós 24/05/2000,121789,brazil/sgb-24900.json,4855,Survey type only
+57209,305877,MB_189,RS,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,121795,brazil/sgb-24900.json,4861,Survey type only
+57213,305904,MB_241,SC,Pedreira,GPS exposure,GPS Manual pós 24/05/2000,121799,brazil/sgb-24900.json,4863,Survey type only
+57220,305946,MB_084,RS,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,121806,brazil/sgb-24900.json,4867,Survey type only
+57223,305952,MB_147,RS,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,121808,brazil/sgb-24900.json,4868,Survey type only
+57232,305984,MB_115,RS,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,121814,brazil/sgb-24900.json,4873,Survey type only
+58433,313229,2N-0659,MA,Frente de lavra,Position method,Levantamento em carta 1:250.000,121889,brazil/sgb-24900.json,5262,Review pending
+58435,313231,2N-0657,MA,Frente de lavra,Position method,Levantamento em carta 1:250.000,121891,brazil/sgb-24900.json,5263,Review pending
+58438,313234,2N-0654,MA,Frente de lavra,Position method,Levantamento em carta 1:500.000,121893,brazil/sgb-24900.json,5264,Review pending
+58449,313245,2N-0624,MA,Frente de lavra,Position method,Levantamento em carta 1:250.000,121904,brazil/sgb-24900.json,5273,Review pending
+58454,313250,2N-0619,MA,Frente de lavra,Position method,Levantamento em carta 1:250.000,121909,brazil/sgb-24900.json,5276,Review pending
+58457,313253,2N-0616,MA,Frente de lavra,Position method,Levantamento em carta 1:500.000,121912,brazil/sgb-24900.json,5279,Review pending
+58466,313262,2N-0607,MA,Frente de lavra,Position method,Levantamento em carta 1:500.000,121920,brazil/sgb-24900.json,5283,Review pending
+58467,313263,2N-0606,MA,Frente de lavra,Position method,Levantamento em carta 1:250.000,121921,brazil/sgb-24900.json,5284,Review pending
+58627,313423,2N-0600,MA,Frente de lavra,Position method,Levantamento em carta 1:250.000,121999,brazil/sgb-24900.json,5350,Review pending
+58635,313431,2N-0592,MA,Frente de lavra,Position method,Levantamento em carta 1:250.000,122006,brazil/sgb-24900.json,5353,Review pending
+58636,313432,2N-0591,MA,Frente de lavra,Position method,Levantamento em carta 1:250.000,122007,brazil/sgb-24900.json,5354,Review pending
+58642,313438,2N-0585,MA,Frente de lavra,Position method,Levantamento em carta 1:250.000,122012,brazil/sgb-24900.json,5357,Review pending
+58874,313696,2N-0643,MA,Frente de lavra,Position method,Levantamento em carta 1:250.000,122114,brazil/sgb-24900.json,5429,Review pending
+58880,313702,2N-0637,MA,Frente de lavra,Position method,Levantamento em carta 1:500.000,122119,brazil/sgb-24900.json,5435,Review pending
+58882,313704,2N-0635,MA,Frente de lavra,Position method,Levantamento em carta 1:500.000,122120,brazil/sgb-24900.json,5436,Review pending
+58889,313711,2N-0628,MA,Frente de lavra,Position method,Levantamento em carta 1:500.000,122127,brazil/sgb-24900.json,5441,Review pending
+58890,313712,2N-0627,MA,Frente de lavra,Position method,Levantamento em carta 1:500.000,122128,brazil/sgb-24900.json,5442,Review pending
+58891,313713,2N-0626,MA,Frente de lavra,Position method,Levantamento em carta 1:250.000,122129,brazil/sgb-24900.json,5443,Review pending
+58893,313715,2N-0605,MA,Frente de lavra,Position method,Levantamento em carta 1:250.000,122131,brazil/sgb-24900.json,5445,Review pending
+58894,313716,2N-0604,MA,Frente de lavra,Position method,Levantamento em carta 1:250.000,122132,brazil/sgb-24900.json,5446,Review pending
+58895,313717,2N-0603,MA,Frente de lavra,Position method,Levantamento em carta 1:500.000,122133,brazil/sgb-24900.json,5447,Review pending
+58930,313807,2N-0664,MA,Frente de lavra,Position method,Levantamento em carta 1:500.000,122143,brazil/sgb-24900.json,5465,Review pending
+59034,318633,CA_020,RS,Pedreira,GPS exposure,GPS Manual pós 24/05/2000,122150,brazil/sgb-24900.json,5519,Survey type only
+59031,318626,CA_134,RS,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,122151,brazil/sgb-24900.json,5517,Survey type only
+59032,318629,CA_094,SC,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,122152,brazil/sgb-24900.json,5518,Survey type only
+59060,318686,MB_128,RS,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,122156,brazil/sgb-24900.json,5523,Survey type only
+59063,318707,MB_119,RS,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,122159,brazil/sgb-24900.json,5526,Survey type only
+58625,313421,2N-0602,MA,Frente de lavra,Position method,Levantamento em carta 1:250.000,122173,brazil/sgb-24900.json,5349,Review pending
+66798,423763,AR-0061,CE,Mina,GPS exposure,GPS Manual pós 24/05/2000,122276,brazil/sgb-24900.json,7064,Survey type only
+66799,423764,AR-0062,CE,Mina,GPS exposure,GPS Manual pós 24/05/2000,122277,brazil/sgb-24900.json,7065,Survey type only
+70377,459450,AA-0003,MS,Pedreira,GPS exposure,GPS Manual pós 24/05/2000,122412,brazil/sgb-29050.json,8162,Survey type only
+70948,465538,LH-0007,BA,Mina,GPS exposure,GPS Manual pós 24/05/2000,122480,brazil/sgb-29050.json,8476,Survey type only
+71772,469602,EI-0026,BA,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,122528,brazil/sgb-29050.json,8778,Survey type only
+71786,469617,EI-0010,BA,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,122542,brazil/sgb-29050.json,8790,Survey type only
+73144,482966,ML-0012,PR,Pedreira,GPS exposure,GPS Manual pós 24/05/2000,122553,brazil/sgb-29050.json,9113,Survey type only
+73597,489497,CO-0011,BA,Pedreira,GPS exposure,GPS Manual pós 24/05/2000,122558,brazil/sgb-29050.json,9289,Survey type only
+73598,489526,CO-0040,BA,Pedreira,GPS exposure,GPS Manual pós 24/05/2000,122559,brazil/sgb-29050.json,9290,Survey type only
+75139,509770,NP-0126,PI,Pedreira,Position method,Levantamento em carta 1:250.000,122654,brazil/sgb-29050.json,9895,Review pending
+75140,509773,NP-0129,PI,Pedreira,Position method,Levantamento em carta 1:250.000,122655,brazil/sgb-29050.json,9896,Review pending
+75144,509816,NP-0172,PI,Pedreira,Position method,Levantamento em carta 1:250.000,122659,brazil/sgb-29050.json,9898,Review pending
+75146,509824,NP-0180,PI,Pedreira,Position method,Levantamento em carta 1:250.000,122661,brazil/sgb-29050.json,9900,Review pending
+75148,509830,NP-0186,PI,Pedreira,Position method,Levantamento em carta 1:250.000,122663,brazil/sgb-29050.json,9902,Review pending
+75149,509840,NP-0196,PI,Pedreira,Position method,Levantamento em carta 1:250.000,122664,brazil/sgb-29050.json,9903,Review pending
+75151,509858,NP-0214,PI,Pedreira,Position method,Levantamento em carta 1:250.000,122666,brazil/sgb-29050.json,9904,Review pending
+75164,509924,NP-0280,PI,Mina,Position method,Levantamento em carta 1:250.000,122679,brazil/sgb-29050.json,9911,Review pending
+75170,509982,NP-0339,PI,Pedreira,Position method,Levantamento em carta 1:250.000,122685,brazil/sgb-29050.json,9913,Review pending
+75174,509993,NP-0350,PI,Pedreira,Position method,Levantamento em carta 1:250.000,122689,brazil/sgb-29050.json,9914,Review pending
+52340,232086,AC-005,MG,Pedreira,GPS exposure,GPS Manual pós 24/05/2000,122777,brazil/sgb-29050.json,1647,Survey type only
+52357,232347,AC-018,MG,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,122788,brazil/sgb-29050.json,1652,Survey type only
+52358,232349,AC-016,MG,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,122789,brazil/sgb-29050.json,1653,Survey type only
+55911,293029,JG11,PA,Mina,GPS exposure,GPS Manual pós 24/05/2000,122871,brazil/sgb-29050.json,3459,Survey type only
+55919,293040,JG17,PA,Pedreira,GPS exposure,GPS Manual pós 24/05/2000,122877,brazil/sgb-29050.json,3464,Survey type only
+55920,293041,JG18,PA,Pedreira,GPS exposure,GPS Manual pós 24/05/2000,122878,brazil/sgb-29050.json,3465,Survey type only
+55923,293047,JG24,PA,Pedreira,GPS exposure,GPS Manual pós 24/05/2000,122881,brazil/sgb-29050.json,3468,Survey type only
+55938,293092,EV39,PA,Mina,GPS exposure,GPS Manual pós 24/05/2000,122892,brazil/sgb-29050.json,3486,Survey type only
+55939,293093,EV40,PA,Mina,GPS exposure,GPS Manual pós 24/05/2000,122893,brazil/sgb-29050.json,3487,Survey type only
+55940,293096,EV85,PA,Mina,GPS exposure,GPS Manual pós 24/05/2000,122894,brazil/sgb-29050.json,3489,Survey type only
+55943,293100,EV89,PA,Mina,GPS exposure,GPS Manual pós 24/05/2000,122897,brazil/sgb-29050.json,3492,Survey type only
+55945,293103,EV92,PA,Mina,GPS exposure,GPS Manual pós 24/05/2000,122899,brazil/sgb-29050.json,3494,Survey type only
+55949,293110,EV99,PA,Mina,GPS exposure,GPS Manual pós 24/05/2000,122903,brazil/sgb-29050.json,3498,Survey type only
+55953,293116,EV105,PA,Mina,GPS exposure,GPS Manual pós 24/05/2000,122905,brazil/sgb-29050.json,3503,Survey type only
+55957,293120,EV109,PA,Caixa de empréstimo,GPS exposure,GPS Manual pós 24/05/2000,122909,brazil/sgb-29050.json,3506,Survey type only
+55959,293122,EV111,PA,Mina,GPS exposure,GPS Manual pós 24/05/2000,122911,brazil/sgb-29050.json,3508,Survey type only
+55963,293127,EV116,PA,Mina,GPS exposure,GPS Manual pós 24/05/2000,122915,brazil/sgb-29050.json,3512,Survey type only
+55964,293130,EV119,PA,Caixa de empréstimo,GPS exposure,GPS Manual pós 24/05/2000,122916,brazil/sgb-29050.json,3513,Survey type only
+55965,293132,EV121,PA,Mina,GPS exposure,GPS Manual pós 24/05/2000,122917,brazil/sgb-29050.json,3515,Survey type only
+55986,293191,EV55,PA,Mina,GPS exposure,GPS Manual pós 24/05/2000,122933,brazil/sgb-29050.json,3526,Survey type only
+55989,293194,EV58,PA,Mina,GPS exposure,GPS Manual pós 24/05/2000,122936,brazil/sgb-29050.json,3527,Survey type only
+55990,293196,EV60,PA,Mina,GPS exposure,GPS Manual pós 24/05/2000,122937,brazil/sgb-29050.json,3529,Survey type only
+55997,293219,EV83,PA,Mina,GPS exposure,GPS Manual pós 24/05/2000,122942,brazil/sgb-29050.json,3535,Survey type only
+56023,293265,EV136,PA,Caixa de empréstimo,GPS exposure,GPS Manual pós 24/05/2000,122966,brazil/sgb-29050.json,3545,Survey type only
+56024,293266,EV137,PA,Caixa de empréstimo,GPS exposure,GPS Manual pós 24/05/2000,122967,brazil/sgb-29050.json,3546,Survey type only
+56026,293268,EV139,PA,Pedreira,GPS exposure,GPS Manual pós 24/05/2000,122968,brazil/sgb-29050.json,3548,Survey type only
+56028,293270,EV141,PA,Caixa de empréstimo,GPS exposure,GPS Manual pós 24/05/2000,122970,brazil/sgb-29050.json,3550,Survey type only
+56038,293286,EV157,PA,Mina,GPS exposure,GPS Manual pós 24/05/2000,122977,brazil/sgb-29050.json,3556,Survey type only
+56066,293346,JG159,PA,Mina,GPS exposure,GPS Manual pós 24/05/2000,122999,brazil/sgb-29050.json,3567,Survey type only
+56071,293367,JG201B,PA,Caixa de empréstimo,GPS exposure,GPS Manual pós 24/05/2000,123003,brazil/sgb-29050.json,3569,Survey type only
+56074,293373,JG232,PA,Mina,GPS exposure,GPS Manual pós 24/05/2000,123006,brazil/sgb-29050.json,3570,Survey type only
+56075,293375,JG234,PA,Caixa de empréstimo,GPS exposure,GPS Manual pós 24/05/2000,123007,brazil/sgb-29050.json,3571,Survey type only
+56078,293386,EV125,PA,Mina,GPS exposure,GPS Manual pós 24/05/2000,123009,brazil/sgb-29050.json,3575,Survey type only
+56099,293461,SS112,PA,Caixa de empréstimo,GPS exposure,GPS Manual pós 24/05/2000,123030,brazil/sgb-29050.json,3580,Survey type only
+56122,293510,JG100,PA,Caixa de empréstimo,GPS exposure,GPS Manual pós 24/05/2000,123044,brazil/sgb-29050.json,3585,Survey type only
+56125,293516,EV27,PA,Mina,GPS exposure,GPS Manual pós 24/05/2000,123047,brazil/sgb-29050.json,3586,Survey type only
+56135,293540,JG128,PA,Caixa de empréstimo,GPS exposure,GPS Manual pós 24/05/2000,123056,brazil/sgb-29050.json,3589,Survey type only
+56163,293601,EV265,PA,Pedreira,GPS exposure,GPS Manual pós 24/05/2000,123082,brazil/sgb-29050.json,3593,Survey type only
+56170,293609,EV273,PA,Caixa de empréstimo,GPS exposure,GPS Manual pós 24/05/2000,123089,brazil/sgb-29050.json,3596,Survey type only
+56177,293616,EV284,PA,Mina,GPS exposure,GPS Manual pós 24/05/2000,123096,brazil/sgb-29050.json,3599,Survey type only
+56180,293619,EV287,PA,Mina,GPS exposure,GPS Manual pós 24/05/2000,123098,brazil/sgb-29050.json,3602,Survey type only
+56181,293620,EV288,PA,Mina,GPS exposure,GPS Manual pós 24/05/2000,123099,brazil/sgb-29050.json,3603,Survey type only
+56185,293624,EV292,PA,Mina,GPS exposure,GPS Manual pós 24/05/2000,123103,brazil/sgb-29050.json,3607,Survey type only
+56186,293625,EV293,PA,Mina,GPS exposure,GPS Manual pós 24/05/2000,123104,brazil/sgb-29050.json,3608,Survey type only
+56187,293626,EV294,PA,Mina,GPS exposure,GPS Manual pós 24/05/2000,123105,brazil/sgb-29050.json,3609,Survey type only
+56189,293628,EV296,PA,Mina,GPS exposure,GPS Manual pós 24/05/2000,123107,brazil/sgb-29050.json,3611,Survey type only
+56193,293632,EV300,PA,Mina,GPS exposure,GPS Manual pós 24/05/2000,123111,brazil/sgb-29050.json,3614,Survey type only
+56198,293672,SS43,PA,Mina,GPS exposure,GPS Manual pós 24/05/2000,123116,brazil/sgb-29050.json,3617,Survey type only
+56207,293714,JG268,PA,Mina,GPS exposure,GPS Manual pós 24/05/2000,123125,brazil/sgb-29050.json,3622,Survey type only
+56221,293734,EV131,PA,Caixa de empréstimo,GPS exposure,GPS Manual pós 24/05/2000,123139,brazil/sgb-29050.json,3625,Survey type only
+56236,293753,EV193,PA,Pedreira,GPS exposure,GPS Manual pós 24/05/2000,123152,brazil/sgb-29050.json,3631,Survey type only
+59871,337326,RL-0013,SP,Frente de lavra,GPS exposure,GPS Diferencial,123215,brazil/sgb-29050.json,5788,Survey type only
+59872,337327,RL-0014,SP,Frente de lavra,GPS exposure,GPS Diferencial,123216,brazil/sgb-29050.json,5789,Survey type only
+59874,337329,RL-0016,SP,Frente de lavra,GPS exposure,GPS Diferencial,123218,brazil/sgb-29050.json,5791,Survey type only
+59879,337334,RL-0030,SP,Frente de lavra,GPS exposure,GPS Diferencial,123223,brazil/sgb-29050.json,5793,Survey type only
+59975,337432,RL-0002,SP,Frente de lavra,GPS exposure,GPS Diferencial,123271,brazil/sgb-29050.json,5799,Survey type only
+59979,337436,RL-0010,SP,Frente de lavra,GPS exposure,GPS Diferencial,123275,brazil/sgb-29050.json,5801,Survey type only
+66069,410904,FJ-0177,PE,Mina,GPS exposure,GPS Manual pós 24/05/2000,123354,brazil/sgb-29050.json,6708,Survey type only
+68194,440441,AD-0053,PA,Mina,GPS exposure,GPS Manual pós 24/05/2000,123433,brazil/sgb-29050.json,7351,Survey type only
+70236,458893,7N-0046,BA,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,123774,brazil/sgb-29050.json,8078,Survey type only
+70322,459072,7N-0107,BA,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,123860,brazil/sgb-29050.json,8139,Survey type only
+70327,459077,7N-0112,BA,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,123865,brazil/sgb-29050.json,8144,Survey type only
+70328,459078,7N-0113,BA,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,123866,brazil/sgb-29050.json,8145,Survey type only
+71035,465613,EA-0042,TO,Mina,GPS exposure,GPS Manual pós 24/05/2000,123896,brazil/sgb-29050.json,8504,Survey type only
+71048,465626,EA-0056,TO,Pedreira,GPS exposure,GPS Manual pós 24/05/2000,123909,brazil/sgb-29050.json,8505,Survey type only
+71057,465635,EA-0004,TO,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,123918,brazil/sgb-29050.json,8510,Survey type only
+71060,465638,EA-0007,TO,Mina,GPS exposure,GPS Manual pós 24/05/2000,123921,brazil/sgb-29050.json,8511,Survey type only
+71061,465639,EA-0008,TO,Mina,GPS exposure,GPS Manual pós 24/05/2000,123922,brazil/sgb-29050.json,8512,Survey type only
+71062,465640,EA-0009,TO,Mina,GPS exposure,GPS Manual pós 24/05/2000,123923,brazil/sgb-29050.json,8513,Survey type only
+71064,465642,EA-0011,TO,Mina,GPS exposure,GPS Manual pós 24/05/2000,123925,brazil/sgb-29050.json,8514,Survey type only
+71065,465643,EA-0012,TO,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,123926,brazil/sgb-29050.json,8515,Survey type only
+71067,465645,EA-0014,TO,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,123928,brazil/sgb-29050.json,8516,Survey type only
+71082,465661,LL-0015,TO,Pedreira,GPS exposure,GPS Manual pós 24/05/2000,123943,brazil/sgb-29050.json,8521,Survey type only
+71089,465668,EA-0026,TO,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,123950,brazil/sgb-29050.json,8522,Survey type only
+71094,465673,EA-0031,TO,Mina,GPS exposure,GPS Manual pós 24/05/2000,123955,brazil/sgb-29050.json,8523,Survey type only
+71095,465674,EA-0032,TO,Mina,GPS exposure,GPS Manual pós 24/05/2000,123956,brazil/sgb-29050.json,8524,Survey type only
+71159,465738,LL-0067,TO,Mina,GPS exposure,GPS Manual pós 24/05/2000,124020,brazil/sgb-29050.json,8544,Survey type only
+52389,232785,OF-247,ES,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,124259,brazil/sgb-29050.json,1687,Survey type only
+52421,232855,OF-250,MG,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,124288,brazil/sgb-29050.json,1719,Survey type only
+55342,282230,AC812,PE,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,124425,brazil/sgb-29050.json,3281,Survey type only
+68858,447330,RO-0826,PB,Mina,GPS exposure,GPS Manual pós 24/05/2000,125048,brazil/sgb-29050.json,7473,Survey type only
+70478,460473,LH-0047,BA,Mina,GPS exposure,GPS Manual pós 24/05/2000,125161,brazil/sgb-29050.json,8196,Survey type only
+70821,464788,SJ-0056,MG,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,125226,brazil/sgb-29050.json,8368,Survey type only
+70824,464833,SJ-0101,MG,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,125228,brazil/sgb-29050.json,8370,Survey type only
+70825,464837,SJ-0105,MG,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,125229,brazil/sgb-29050.json,8371,Survey type only
+70887,465477,LH-0066,BA,Pedreira,GPS exposure,GPS Manual pós 24/05/2000,125242,brazil/sgb-29050.json,8415,Survey type only
+70888,465478,LH-0067,BA,Mina,GPS exposure,GPS Manual pós 24/05/2000,125243,brazil/sgb-29050.json,8416,Survey type only
+70896,465486,LH-0076,BA,Mina,GPS exposure,GPS Manual pós 24/05/2000,125251,brazil/sgb-29050.json,8424,Survey type only
+73493,485662,IM-0110,PR,Pedreira,GPS exposure,GPS Manual pós 24/05/2000,125393,brazil/sgb-29050.json,9209,Survey type only
+73495,485685,IM-0133,PR,Pedreira,GPS exposure,GPS Manual pós 24/05/2000,125394,brazil/sgb-29050.json,9210,Survey type only
+73506,485764,FB-0008,PR,Pedreira,GPS exposure,GPS Manual pós 24/05/2000,125403,brazil/sgb-29050.json,9215,Survey type only
+73517,485882,FB-0126,PR,Pedreira,GPS exposure,GPS Manual pós 24/05/2000,125411,brazil/sgb-29050.json,9224,Survey type only
+73519,485886,FB-0130,PR,Pedreira,GPS exposure,GPS Manual pós 24/05/2000,125413,brazil/sgb-29050.json,9225,Survey type only
+73521,485895,FB-0139,PR,Pedreira,GPS exposure,GPS Manual pós 24/05/2000,125415,brazil/sgb-29050.json,9226,Survey type only
+74533,502130,EU-0161,BA,Pedreira,Position method,Levantamento em carta 1:100.000,125434,brazil/sgb-29050.json,9771,Review pending
+74951,507101,MF-0628,MG,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,125443,brazil/sgb-29050.json,9837,Survey type only
+54624,267437,M036,ES,Pedreira,GPS exposure,GPS Manual pós 24/05/2000,125473,brazil/sgb-29050.json,2999,Survey type only
+57714,312235,EL85,MA,Mina,GPS exposure,GPS Manual pós 24/05/2000,125630,brazil/sgb-29050.json,5089,Survey type only
+57035,303582,SW-881,SP,Caixa de empréstimo,GPS exposure,GPS Manual pós 24/05/2000,125693,brazil/sgb-29050.json,4672,Survey type only
+57040,303677,FC-195,SP,Mina,GPS exposure,GPS Manual pós 24/05/2000,125695,brazil/sgb-29050.json,4680,Survey type only
+57038,303675,FC-197,PR,Mina,GPS exposure,GPS Manual pós 24/05/2000,125697,brazil/sgb-29050.json,4678,Survey type only
+57039,303676,FC-196,PR,Mina,GPS exposure,GPS Manual pós 24/05/2000,125698,brazil/sgb-29050.json,4679,Survey type only
+57041,303678,FC-192,PR,Mina,GPS exposure,GPS Manual pós 24/05/2000,125699,brazil/sgb-29050.json,4681,Survey type only
+57046,303683,FC-187,SP,Mina,GPS exposure,GPS Manual pós 24/05/2000,125704,brazil/sgb-29050.json,4686,Survey type only
+57047,303684,FC-186,SP,Mina,GPS exposure,GPS Manual pós 24/05/2000,125705,brazil/sgb-29050.json,4687,Survey type only
+57048,303685,FC-185,SP,Mina,GPS exposure,GPS Manual pós 24/05/2000,125706,brazil/sgb-29050.json,4688,Survey type only
+57049,303686,FC-184,SP,Mina,GPS exposure,GPS Manual pós 24/05/2000,125707,brazil/sgb-29050.json,4689,Survey type only
+57050,303687,FC-183,SP,Mina,GPS exposure,GPS Manual pós 24/05/2000,125708,brazil/sgb-29050.json,4690,Survey type only
+57060,304125,SW-322,PR,Pedreira,GPS exposure,GPS Manual pós 24/05/2000,125718,brazil/sgb-29050.json,4706,Survey type only
+58991,313895,MM-0127,RS,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,125734,brazil/sgb-29050.json,5483,Sobradinho Table 6 and both map files
+58992,313896,MM-0126,RS,Pedreira,GPS exposure,GPS Manual pós 24/05/2000,125735,brazil/sgb-29050.json,5484,Sobradinho Table 6 and both map files
+58993,313897,MM-0125,RS,Pedreira,GPS exposure,GPS Manual pós 24/05/2000,125736,brazil/sgb-29050.json,5485,Sobradinho Table 6 and both map files
+58994,313900,MM-0122,RS,Pedreira,GPS exposure,GPS Manual pós 24/05/2000,125737,brazil/sgb-29050.json,5487,Sobradinho Table 6 and both map files
+58995,313901,MM-0121,RS,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,125738,brazil/sgb-29050.json,5488,Sobradinho Table 6 and both map files
+58998,313977,MM-0020,RS,Pedreira,GPS exposure,GPS Manual pós 24/05/2000,125739,brazil/sgb-29050.json,5489,Sobradinho Table 6 and both map files
+59098,321228,MM-0014,RS,Pedreira,GPS exposure,GPS Manual pós 24/05/2000,125740,brazil/sgb-29050.json,5594,Sobradinho Table 6 and both map files
+59099,321233,MM-0003,RS,Pedreira,GPS exposure,GPS Manual pós 24/05/2000,125741,brazil/sgb-29050.json,5595,Sobradinho Table 6 and both map files
+59100,321234,MM-0079,RS,Pedreira,GPS exposure,GPS Manual pós 24/05/2000,125742,brazil/sgb-29050.json,5596,Sobradinho Table 6 and both map files
+59000,313989,MM-0008,RS,Pedreira,GPS exposure,GPS Manual pós 24/05/2000,125743,brazil/sgb-29050.json,5490,Sobradinho Table 6 and both map files
+59101,321238,MM-0062,RS,Pedreira,GPS exposure,GPS Manual pós 24/05/2000,125744,brazil/sgb-29050.json,5597,Sobradinho Table 6 and both map files
+59102,321239,MM-0100,RS,Pedreira,GPS exposure,GPS Manual pós 24/05/2000,125745,brazil/sgb-29050.json,5598,Sobradinho Table 6 and both map files
+59003,314002,MM-0074,RS,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,125746,brazil/sgb-29050.json,5491,Sobradinho Table 6 and both map files
+59104,321253,MM-0101,RS,Pedreira,GPS exposure,GPS Manual pós 24/05/2000,125749,brazil/sgb-29050.json,5599,Sobradinho Table 6 and both map files
+64314,384348,EG-0001,RO,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,126070,brazil/sgb-29050.json,6417,Survey type only
+64318,384379,EG-0032,RO,Caixa de empréstimo,GPS exposure,GPS Manual pós 24/05/2000,126072,brazil/sgb-29050.json,6418,Survey type only
+66169,412840,TP-0067,CE,Mina,GPS exposure,GPS Manual pós 24/05/2000,126176,brazil/sgb-29050.json,6746,Survey type only
+67739,438271,MV-0010,PA,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,126281,brazil/sgb-29050.json,7307,Survey type only
+67899,438758,JK-0022-A,PA,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,126441,brazil/sgb-29050.json,7324,Survey type only
+69001,447771,RO-1026,RN,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,126453,brazil/sgb-29050.json,7556,Survey type only
+69008,447778,RO-1031,RN,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,126460,brazil/sgb-29050.json,7562,Survey type only
+69032,447835,RO-0168,PB,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,126481,brazil/sgb-29050.json,7581,Survey type only
+69038,447843,RO-1048,RN,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,126487,brazil/sgb-29050.json,7586,Survey type only
+69042,447847,RO-0143,PB,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,126490,brazil/sgb-29050.json,7588,Survey type only
+69056,447864,RO-0531,RN,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,126504,brazil/sgb-29050.json,7596,Survey type only
+69057,447865,RO-0258,RN,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,126505,brazil/sgb-29050.json,7597,Survey type only
+69061,447869,RO-0240,RN,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,126509,brazil/sgb-29050.json,7600,Survey type only
+69071,447880,RO-0086,RN,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,126519,brazil/sgb-29050.json,7608,Survey type only
+69088,447919,RO-0523,RN,Mina,GPS exposure,GPS Manual pós 24/05/2000,126535,brazil/sgb-29050.json,7626,Survey type only
+69099,447960,RO-0158,PB,Mina,GPS exposure,GPS Manual pós 24/05/2000,126539,brazil/sgb-29050.json,7633,Survey type only
+69106,448048,RO-0367,RN,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,126546,brazil/sgb-29050.json,7640,Survey type only
+69116,448063,RO-0288,RN,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,126556,brazil/sgb-29050.json,7649,Survey type only
+69126,448075,RO-0119,RN,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,126566,brazil/sgb-33200.json,7657,Survey type only
+69137,448089,RO-0419,RN,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,126577,brazil/sgb-33200.json,7659,Survey type only
+69138,448090,RO-0485,RN,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,126578,brazil/sgb-33200.json,7660,Survey type only
+69139,448091,RO-0482,RN,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,126579,brazil/sgb-33200.json,7661,Survey type only
+69143,448096,RO-1023,RN,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,126583,brazil/sgb-33200.json,7664,Survey type only
+69297,450853,AS-0247,TO,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,126592,brazil/sgb-33200.json,7761,Survey type only
+69321,451193,AS-0311,TO,Mina,GPS exposure,GPS Manual pós 24/05/2000,126614,brazil/sgb-33200.json,7778,Survey type only
+70504,460603,LH-0010,BA,Mina,GPS exposure,GPS Manual pós 24/05/2000,126623,brazil/sgb-33200.json,8223,Survey type only
+70513,460612,LH-0004,BA,Mina,GPS exposure,GPS Manual pós 24/05/2000,126632,brazil/sgb-33200.json,8232,Survey type only
+70777,463688,JD-0378,MG,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,126674,brazil/sgb-33200.json,8320,Survey type only
+70802,464651,RC-0429,MG,Pedreira,GPS exposure,GPS Manual pós 24/05/2000,126689,brazil/sgb-33200.json,8356,Survey type only
+71453,468121,GM-0001,BA,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,126696,brazil/sgb-33200.json,8692,Survey type only
+73602,489878,FI-0074,BA,Pedreira,GPS exposure,GPS Manual pós 24/05/2000,126722,brazil/sgb-33200.json,9311,Survey type only
+74519,501986,MU-0077,BA,Pedreira,GPS exposure,GPS Manual pós 24/05/2000,126837,brazil/sgb-33200.json,9767,Survey type only
+74536,502305,TR-0076,BA,Pedreira,GPS exposure,GPS Manual pós 24/05/2000,126842,brazil/sgb-33200.json,9773,Survey type only
+51870,223136,WL-547,MG,Mina,GPS exposure,GPS Manual pós 24/05/2000,126939,brazil/sgb-33200.json,1458,Survey type only
+56730,298383,PS-0325,MT,Mina,GPS exposure,GPS Manual pós 24/05/2000,127257,brazil/sgb-33200.json,3710,Survey type only
+59682,331179,MM-31,PE,Pedreira,GPS exposure,GPS Manual pós 24/05/2000,127307,brazil/sgb-33200.json,5697,Survey type only
+59683,331180,MM-30,PE,Pedreira,GPS exposure,GPS Manual pós 24/05/2000,127308,brazil/sgb-33200.json,5698,Survey type only
+59687,331306,MM-19,PE,Pedreira,GPS exposure,GPS Manual pós 24/05/2000,127312,brazil/sgb-33200.json,5700,Survey type only
+59688,331307,MM-18,PE,Mina,GPS exposure,GPS Manual pós 24/05/2000,127313,brazil/sgb-33200.json,5701,Survey type only
+59689,331308,MM-17,PE,Pedreira,GPS exposure,GPS Manual pós 24/05/2000,127314,brazil/sgb-33200.json,5702,Survey type only
+60112,341453,IP-016,AL,Pedreira,GPS exposure,GPS Manual pós 24/05/2000,127387,brazil/sgb-33200.json,5850,Survey type only
+60114,341455,IP-018,AL,Pedreira,GPS exposure,GPS Manual pós 24/05/2000,127388,brazil/sgb-33200.json,5852,Survey type only
+62856,358091,LW-0008,RO,Pedreira,GPS exposure,GPS Manual pós 24/05/2000,127481,brazil/sgb-33200.json,6258,Survey type only
+62857,358099,LW-0016,RO,Pedreira,GPS exposure,GPS Manual pós 24/05/2000,127482,brazil/sgb-33200.json,6259,Survey type only
+64336,384595,GG-0037,RO,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,127495,brazil/sgb-33200.json,6426,Survey type only
+66073,411017,FJ-0208,PE,Mina,GPS exposure,GPS Manual pós 24/05/2000,127544,brazil/sgb-33200.json,6709,Survey type only
+66078,411174,RS-0004-B,PE,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,127549,brazil/sgb-33200.json,6712,Survey type only
+66664,421858,LD-0096,RN,Pedreira,GPS exposure,GPS Manual pós 24/05/2000,127643,brazil/sgb-33200.json,7009,Survey type only
+66676,421888,LD-0106,RN,Pedreira,GPS exposure,GPS Manual pós 24/05/2000,127648,brazil/sgb-33200.json,7013,Survey type only
+67190,428534,LS-016,MG,Pedreira,GPS exposure,GPS Manual pós 24/05/2000,127669,brazil/sgb-33200.json,7082,Survey type only
+67199,428673,LS-174,MG,Pedreira,GPS exposure,GPS Manual pós 24/05/2000,127678,brazil/sgb-33200.json,7085,Survey type only
+67202,428725,LS-207,MG,Mina,GPS exposure,GPS Manual pós 24/05/2000,127681,brazil/sgb-33200.json,7091,Survey type only
+67305,429226,LS-706,MG,Pedreira,GPS exposure,GPS Manual pós 24/05/2000,127784,brazil/sgb-33200.json,7113,Survey type only
+69813,455014,SL-22,BA,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,127952,brazil/sgb-33200.json,7960,Survey type only
+69815,455061,SL-70,BA,Pedreira,GPS exposure,GPS Manual pós 24/05/2000,127954,brazil/sgb-33200.json,7966,Survey type only
+69817,455067,SL-77,BA,Mina,GPS exposure,GPS Manual pós 24/05/2000,127955,brazil/sgb-33200.json,7970,Survey type only
+69849,455203,JM-153,BA,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,127987,brazil/sgb-33200.json,7978,Survey type only
+69873,455309,JM-109,BA,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,128011,brazil/sgb-33200.json,8001,Survey type only
+70532,460631,LH-0030,BA,Mina,GPS exposure,GPS Manual pós 24/05/2000,128096,brazil/sgb-33200.json,8244,Survey type only
+70755,463453,MF-0237,MG,Mina,GPS exposure,GPS Manual pós 24/05/2000,128104,brazil/sgb-33200.json,8314,Survey type only
+70785,463974,JD-0677,MG,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,128109,brazil/sgb-33200.json,8331,Survey type only
+73062,482779,DH-0011,RS,Pedreira,GPS exposure,GPS Manual pós 24/05/2000,128145,brazil/sgb-33200.json,9071,Survey type only
+73515,485879,FB-0123,PR,Pedreira,GPS exposure,GPS Manual pós 24/05/2000,128221,brazil/sgb-33200.json,9221,Survey type only
+73752,491328,JP-0095,BA,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,128287,brazil/sgb-33200.json,9416,Survey type only
+73791,491367,RV-0019,BA,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,128307,brazil/sgb-33200.json,9455,Survey type only
+74119,496434,LD-0045,PB,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,128344,brazil/sgb-33200.json,9594,Survey type only
+51801,221777,RM-60,MG,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,128471,brazil/sgb-33200.json,1438,Survey type only
+56970,303199,AP-0072,CE,Mina,GPS exposure,GPS Manual pós 24/05/2000,128589,brazil/sgb-33200.json,4629,Survey type only
+56979,303208,AP-0051,CE,Mina,GPS exposure,GPS Manual pós 24/05/2000,128597,brazil/sgb-33200.json,4638,Survey type only
+60873,351090,MB-0048,PR,Pedreira,Position method,Levantamento em carta 1:10.000,128784,brazil/sgb-33200.json,6184,Review pending
+60887,351453,SW-1086,PR,Mina,GPS exposure,GPS Manual pós 24/05/2000,128798,brazil/sgb-33200.json,6203,Survey type only
+63051,365127,CE-0055,MT,Mina,GPS exposure,GPS Manual pós 24/05/2000,128809,brazil/sgb-33200.json,6260,Survey type only
+65683,407005,CD-0201,PI,Pedreira,Position method,Levantamento em carta 1:100.000,128954,brazil/sgb-33200.json,6658,Review pending
+66093,411292,RP-0036,PA,Frente de lavra,GPS exposure,GPS Diferencial,128983,brazil/sgb-33200.json,6714,Survey type only
+66094,411293,RP-0035,PA,Frente de lavra,GPS exposure,GPS Diferencial,128984,brazil/sgb-33200.json,6715,Survey type only
+66096,411297,RP-0011,PA,Frente de lavra,GPS exposure,GPS Diferencial,128986,brazil/sgb-33200.json,6719,Survey type only
+66097,411298,RP-0010,PA,Frente de lavra,GPS exposure,GPS Diferencial,128987,brazil/sgb-33200.json,6720,Survey type only
+68937,447516,AL-0026,RN,Mina,GPS exposure,GPS Manual pós 24/05/2000,129109,brazil/sgb-33200.json,7537,Survey type only
+69214,448743,JT-0040,MG,Pedreira,GPS exposure,GPS Manual pós 24/05/2000,129113,brazil/sgb-33200.json,7701,Survey type only
+71318,467717,AL-0034,PR,Mina,GPS exposure,GPS Manual pós 24/05/2000,129164,brazil/sgb-33200.json,8624,Survey type only
+71613,469277,MU-0008,BA,Pedreira,GPS exposure,GPS Manual pós 24/05/2000,129190,brazil/sgb-33200.json,8712,Survey type only
+71617,469326,MU-0039,BA,Pedreira,GPS exposure,GPS Manual pós 24/05/2000,129193,brazil/sgb-33200.json,8717,Survey type only
+71618,469333,MU-0047,BA,Pedreira,GPS exposure,GPS Manual pós 24/05/2000,129194,brazil/sgb-33200.json,8718,Survey type only
+71755,469585,7N-7108,BA,Pedreira,GPS exposure,GPS Manual pós 24/05/2000,129309,brazil/sgb-33200.json,8769,Survey type only
+71761,469591,7N-7106,BA,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,129315,brazil/sgb-33200.json,8772,Survey type only
+71807,469638,EI-0001,BA,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,129345,brazil/sgb-33200.json,8810,Survey type only
+74480,501586,NP-0082,PI,Frente de lavra,Position method,Levantamento em carta 1:250.000,129477,brazil/sgb-33200.json,9756,Review pending
+74767,505031,RB-0219,MG,Pedreira,GPS exposure,GPS Manual pós 24/05/2000,129501,brazil/sgb-33200.json,9799,Survey type only
+75019,508558,AP-0009,PI,Mina,GPS exposure,GPS Manual pós 24/05/2000,129530,brazil/sgb-33200.json,9858,Survey type only
+75280,510150,PB-0101,PI,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,129602,brazil/sgb-33200.json,10003,Survey type only
+75279,510149,PB-0100,PI,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,129603,brazil/sgb-33200.json,10002,Survey type only
+75278,510148,PB-0099,PI,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,129604,brazil/sgb-33200.json,10001,Survey type only
+75277,510147,PB-0098,PI,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,129605,brazil/sgb-33200.json,10000,Survey type only
+75276,510146,PB-0097,PI,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,129606,brazil/sgb-33200.json,9999,Survey type only
+75275,510145,PB-0096,PI,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,129607,brazil/sgb-33200.json,9998,Survey type only
+75274,510144,PB-0095,PI,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,129608,brazil/sgb-33200.json,9997,Survey type only
+75272,510142,PB-0093,PI,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,129609,brazil/sgb-33200.json,9995,Survey type only
+75271,510141,PB-0092,PI,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,129610,brazil/sgb-33200.json,9994,Survey type only
+75270,510140,PB-0091,PI,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,129611,brazil/sgb-33200.json,9993,Survey type only
+75273,510143,PB-0094,PI,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,129612,brazil/sgb-33200.json,9996,Survey type only
+75269,510139,PB-0090,PI,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,129613,brazil/sgb-33200.json,9992,Survey type only
+75268,510138,PB-0089,PI,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,129614,brazil/sgb-33200.json,9991,Survey type only
+75266,510136,PB-0087,PI,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,129615,brazil/sgb-33200.json,9989,Survey type only
+75264,510134,PB-0085,PI,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,129617,brazil/sgb-33200.json,9987,Survey type only
+75263,510133,PB-0084,PI,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,129618,brazil/sgb-33200.json,9986,Survey type only
+75261,510131,PB-0082,PI,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,129619,brazil/sgb-33200.json,9984,Survey type only
+75260,510130,PB-0081,PI,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,129620,brazil/sgb-33200.json,9983,Survey type only
+75259,510129,PB-0080,PI,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,129621,brazil/sgb-33200.json,9982,Survey type only
+75262,510132,PB-0083,PI,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,129622,brazil/sgb-33200.json,9985,Survey type only
+75257,510127,PB-0078,PI,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,129623,brazil/sgb-33200.json,9980,Survey type only
+75256,510126,PB-0077,PI,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,129624,brazil/sgb-33200.json,9979,Survey type only
+75255,510125,PB-0076,PI,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,129625,brazil/sgb-33200.json,9978,Survey type only
+75258,510128,PB-0079,PI,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,129626,brazil/sgb-33200.json,9981,Survey type only
+75254,510124,PB-0075,PI,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,129627,brazil/sgb-33200.json,9977,Survey type only
+75253,510123,PB-0074,PI,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,129628,brazil/sgb-33200.json,9976,Survey type only
+75251,510121,PB-0072,PI,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,129629,brazil/sgb-33200.json,9974,Survey type only
+75249,510119,PB-0070,PI,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,129631,brazil/sgb-33200.json,9973,Survey type only
+75252,510122,PB-0073,PI,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,129632,brazil/sgb-33200.json,9975,Survey type only
+75248,510118,PB-0069,PI,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,129633,brazil/sgb-33200.json,9972,Survey type only
+75247,510117,PB-0068,PI,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,129634,brazil/sgb-33200.json,9971,Survey type only
+75246,510116,PB-0067,PI,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,129635,brazil/sgb-33200.json,9970,Survey type only
+75244,510112,PB-0063,CE,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,129636,brazil/sgb-33200.json,9968,Survey type only
+75243,510111,PB-0062,CE,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,129637,brazil/sgb-33200.json,9967,Survey type only
+75242,510110,PB-0061,CE,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,129638,brazil/sgb-33200.json,9966,Survey type only
+75245,510114,PB-0065,CE,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,129639,brazil/sgb-33200.json,9969,Survey type only
+75241,510109,PB-0060,CE,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,129640,brazil/sgb-33200.json,9965,Survey type only
+75240,510107,PB-0058,CE,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,129641,brazil/sgb-33200.json,9963,Survey type only
+75239,510106,PB-0057,CE,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,129642,brazil/sgb-33200.json,9962,Survey type only
+75237,510104,PB-0055,PI,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,129643,brazil/sgb-33200.json,9960,Survey type only
+75236,510103,PB-0054,PI,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,129644,brazil/sgb-33200.json,9959,Survey type only
+75235,510102,PB-0053,PI,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,129645,brazil/sgb-33200.json,9958,Survey type only
+75238,510105,PB-0056,CE,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,129646,brazil/sgb-33200.json,9961,Survey type only
+75234,510101,PB-0052,PI,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,129647,brazil/sgb-33200.json,9957,Survey type only
+75233,510100,PB-0051,PI,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,129648,brazil/sgb-33200.json,9956,Survey type only
+75230,510095,PB-0046,PI,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,129650,brazil/sgb-33200.json,9953,Survey type only
+75229,510094,PB-0045,CE,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,129651,brazil/sgb-33200.json,9952,Survey type only
+75228,510093,PB-0044,CE,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,129652,brazil/sgb-33200.json,9951,Survey type only
+75231,510096,PB-0047,PI,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,129653,brazil/sgb-33200.json,9954,Survey type only
+75227,510092,PB-0043,CE,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,129654,brazil/sgb-33200.json,9950,Survey type only
+75226,510090,PB-0041,CE,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,129655,brazil/sgb-33200.json,9949,Survey type only
+75224,510088,PB-0039,CE,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,129657,brazil/sgb-33200.json,9947,Survey type only
+75222,510086,PB-0037,PI,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,129658,brazil/sgb-33200.json,9945,Survey type only
+75221,510085,PB-0036,PI,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,129659,brazil/sgb-33200.json,9944,Survey type only
+75220,510084,PB-0035,CE,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,129660,brazil/sgb-33200.json,9943,Survey type only
+75223,510087,PB-0038,PI,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,129661,brazil/sgb-33200.json,9946,Survey type only
+75218,510081,PB-0032,CE,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,129663,brazil/sgb-33200.json,9941,Survey type only
+75217,510080,PB-0031,CE,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,129664,brazil/sgb-33200.json,9940,Survey type only
+75216,510079,PB-0030,CE,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,129665,brazil/sgb-33200.json,9939,Survey type only
+75215,510078,PB-0029,CE,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,129666,brazil/sgb-33200.json,9938,Survey type only
+75213,510076,PB-0027,CE,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,129667,brazil/sgb-33200.json,9936,Survey type only
+75212,510075,PB-0026,CE,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,129668,brazil/sgb-33200.json,9935,Survey type only
+75214,510077,PB-0028,CE,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,129669,brazil/sgb-33200.json,9937,Survey type only
+75193,510051,PB-0002,PI,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,129670,brazil/sgb-33200.json,9916,Survey type only
+75211,510073,PB-0024,PI,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,129671,brazil/sgb-33200.json,9934,Survey type only
+75210,510072,PB-0023,PI,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,129672,brazil/sgb-33200.json,9933,Survey type only
+75209,510071,PB-0022,PI,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,129673,brazil/sgb-33200.json,9932,Survey type only
+75208,510070,PB-0021,PI,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,129674,brazil/sgb-33200.json,9931,Survey type only
+75207,510065,PB-0016,PI,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,129675,brazil/sgb-33200.json,9930,Survey type only
+75206,510064,PB-0015,PI,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,129676,brazil/sgb-33200.json,9929,Survey type only
+75205,510063,PB-0014,PI,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,129677,brazil/sgb-33200.json,9928,Survey type only
+75204,510062,PB-0013,PI,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,129678,brazil/sgb-33200.json,9927,Survey type only
+75203,510061,PB-0012,PI,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,129679,brazil/sgb-33200.json,9926,Survey type only
+75202,510060,PB-0011,PI,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,129680,brazil/sgb-33200.json,9925,Survey type only
+75201,510059,PB-0010,PI,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,129681,brazil/sgb-33200.json,9924,Survey type only
+75200,510058,PB-0009,PI,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,129682,brazil/sgb-33200.json,9923,Survey type only
+75199,510057,PB-0008,PI,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,129683,brazil/sgb-33200.json,9922,Survey type only
+75198,510056,PB-0007,PI,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,129684,brazil/sgb-33200.json,9921,Survey type only
+75197,510055,PB-0006,PI,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,129685,brazil/sgb-33200.json,9920,Survey type only
+75196,510054,PB-0005,PI,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,129686,brazil/sgb-33200.json,9919,Survey type only
+75195,510053,PB-0004,PI,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,129687,brazil/sgb-33200.json,9918,Survey type only
+75194,510052,PB-0003,PI,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,129688,brazil/sgb-33200.json,9917,Survey type only
+75342,510223,PB-0174,CE,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,129689,brazil/sgb-33200.json,10060,Survey type only
+75343,510224,PB-0175,CE,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,129690,brazil/sgb-33200.json,10061,Survey type only
+75341,510221,PB-0172,CE,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,129691,brazil/sgb-33200.json,10059,Survey type only
+75340,510220,PB-0171,CE,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,129692,brazil/sgb-33200.json,10058,Survey type only
+75339,510219,PB-0170,CE,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,129693,brazil/sgb-33200.json,10057,Survey type only
+75338,510218,PB-0169,CE,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,129694,brazil/sgb-33200.json,10056,Survey type only
+75337,510217,PB-0168,CE,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,129695,brazil/sgb-33200.json,10055,Survey type only
+75335,510215,PB-0166,CE,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,129696,brazil/sgb-33200.json,10053,Survey type only
+75333,510213,PB-0164,PI,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,129698,brazil/sgb-33200.json,10051,Survey type only
+75336,510216,PB-0167,CE,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,129699,brazil/sgb-33200.json,10054,Survey type only
+75332,510212,PB-0163,CE,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,129700,brazil/sgb-33200.json,10050,Survey type only
+75331,510211,PB-0162,CE,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,129701,brazil/sgb-33200.json,10049,Survey type only
+75329,510209,PB-0160,PI,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,129702,brazil/sgb-33200.json,10047,Survey type only
+75328,510206,PB-0157,CE,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,129703,brazil/sgb-33200.json,10046,Survey type only
+75327,510205,PB-0156,CE,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,129704,brazil/sgb-33200.json,10045,Survey type only
+75330,510210,PB-0161,CE,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,129705,brazil/sgb-33200.json,10048,Survey type only
+75326,510204,PB-0155,CE,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,129706,brazil/sgb-33200.json,10044,Survey type only
+75325,510203,PB-0154,CE,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,129707,brazil/sgb-33200.json,10043,Survey type only
+75323,510200,PB-0151,CE,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,129708,brazil/sgb-33200.json,10041,Survey type only
+75322,510199,PB-0150,CE,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,129709,brazil/sgb-33200.json,10040,Survey type only
+75321,510197,PB-0148,CE,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,129710,brazil/sgb-33200.json,10039,Survey type only
+75324,510202,PB-0153,CE,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,129711,brazil/sgb-33200.json,10042,Survey type only
+75320,510195,PB-0146,PI,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,129712,brazil/sgb-33200.json,10038,Survey type only
+75317,510190,PB-0141,PI,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,129714,brazil/sgb-33200.json,10035,Survey type only
+75315,510188,PB-0139,PI,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,129716,brazil/sgb-33200.json,10033,Survey type only
+75318,510193,PB-0144,PI,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,129717,brazil/sgb-33200.json,10036,Survey type only
+75314,510187,PB-0138,PI,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,129718,brazil/sgb-33200.json,10032,Survey type only
+75313,510186,PB-0137,PI,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,129719,brazil/sgb-33200.json,10031,Survey type only
+75311,510182,PB-0133,PI,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,129721,brazil/sgb-33200.json,10030,Survey type only
+75309,510180,PB-0131,PI,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,129722,brazil/sgb-33200.json,10028,Survey type only
+75308,510179,PB-0130,PI,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,129723,brazil/sgb-33200.json,10027,Survey type only
+75307,510178,PB-0129,PI,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,129724,brazil/sgb-33200.json,10026,Survey type only
+75306,510177,PB-0128,PI,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,129726,brazil/sgb-33200.json,10025,Survey type only
+75305,510176,PB-0127,PI,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,129727,brazil/sgb-33200.json,10024,Survey type only
+75304,510175,PB-0126,PI,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,129728,brazil/sgb-33200.json,10023,Survey type only
+75303,510174,PB-0125,PI,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,129729,brazil/sgb-33200.json,10022,Survey type only
+75302,510173,PB-0124,PI,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,129730,brazil/sgb-33200.json,10021,Survey type only
+75300,510171,PB-0122,PI,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,129731,brazil/sgb-33200.json,10019,Survey type only
+75299,510170,PB-0121,PI,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,129732,brazil/sgb-33200.json,10018,Survey type only
+75298,510169,PB-0120,PI,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,129733,brazil/sgb-33200.json,10017,Survey type only
+75301,510172,PB-0123,PI,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,129734,brazil/sgb-33200.json,10020,Survey type only
+75297,510168,PB-0119,PI,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,129735,brazil/sgb-33200.json,10016,Survey type only
+75296,510167,PB-0118,PI,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,129736,brazil/sgb-33200.json,10015,Survey type only
+75292,510163,PB-0114,PI,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,129739,brazil/sgb-33200.json,10013,Survey type only
+75291,510162,PB-0113,PI,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,129740,brazil/sgb-33200.json,10012,Survey type only
+75290,510161,PB-0112,PI,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,129741,brazil/sgb-33200.json,10011,Survey type only
+75293,510164,PB-0115,PI,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,129742,brazil/sgb-33200.json,10014,Survey type only
+75288,510159,PB-0110,PI,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,129744,brazil/sgb-33200.json,10010,Survey type only
+75287,510158,PB-0109,MA,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,129745,brazil/sgb-33200.json,10009,Survey type only
+75286,510157,PB-0108,MA,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,129746,brazil/sgb-33200.json,10008,Survey type only
+75285,510156,PB-0107,MA,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,129747,brazil/sgb-33200.json,10007,Survey type only
+75283,510153,PB-0104,MA,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,129748,brazil/sgb-33200.json,10005,Survey type only
+75282,510152,PB-0103,MA,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,129749,brazil/sgb-33200.json,10004,Survey type only
+75284,510154,PB-0105,MA,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,129751,brazil/sgb-33200.json,10006,Survey type only
+75267,510137,PB-0088,PI,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,129752,brazil/sgb-33200.json,9990,Survey type only
+75388,511025,MQ-0220,PA,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,129808,brazil/sgb-33200.json,10068,Survey type only
+75384,510957,MQ-0152,PA,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,129812,brazil/sgb-33200.json,10067,Survey type only
+75383,510952,MQ-0147,PA,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,129813,brazil/sgb-33200.json,10066,Survey type only
+75381,510929,MQ-0124,PA,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,129815,brazil/sgb-33200.json,10065,Survey type only
+75380,510927,MQ-0122,PA,Frente de lavra,GPS exposure,GPS Manual pós 24/05/2000,129816,brazil/sgb-33200.json,10064,Survey type only

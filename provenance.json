@@ -21,8 +21,8 @@
       "sha256": "064d02266b6d415606a26413c9c63806dceca4b79ad9ea2d1c361a75c60b116b"
     }
   ],
-  "offline_sha256": "1d7f253b80a54cd428f4d098e328a16dc9152b28d9b447aa95646bea86cd0a29",
-  "offline_bytes": 156396801,
+  "offline_sha256": "b57630bfb79acf2542dc2368e5b18217ef56ecc1fa640531707f15400ecdaeea",
+  "offline_bytes": 156971813,
   "download_page_sha256": "396389c02dc07b18a1de6232b6c280a5c07967e08f8ad6e7930ff0dfee1da726",
   "mine_encoding": "point-columns-1",
   "logical_mines_sha256": "caa01050c0ede97a72c31530a4b69d3790c08b82e28f5339f228b2a1403272c2",
@@ -2071,7 +2071,7 @@
       "staged": 245
     }
   },
-  "archive_sha256": "fddcaac34320e3666fa039a92b2f50fde5af327a0362f1dc09f79c67a3a1ff3c",
+  "archive_sha256": "9886981f814cc1a27b8acfe0ca19638708c9d44508e895c61d6b09f53e395ae0",
   "payload_sha256": {
     "mines.gz": "962a3e8a743e5655e3a67a5b73174e5d7133d4466b438b1e0724d1df0ada3e47",
     "network.gz": "39c6d88ba6fa856bc14112267292638eba2f4384bb1fc505f109eb8d593ce804",
@@ -2181,6 +2181,25 @@
     "Vugg-Creeks-shafts.csv": "11dca0c94db3e7fa1019a88f977e9ad0a8f45c4d005e079613f727de00976e92",
     "Vugg-Creeks-sources.csv": "c3a7b517873ffdab87105ec80807e1fd65cea2262f019e9ae008899ea3aaf7aa",
     "Vugg-Creeks.json": "c651f33748b00d8739bdbd3f07cfb5c20a6252a42a1db319a9fc8ef092f29001"
+  },
+  "faces_audits": {
+    "Vugg-Faces-AP50.csv": "7e798c5228e1b61a2635d1e7653b779e71b6aa51cff61258d5ccb7408044e1d1",
+    "Vugg-Faces-boundaries.csv": "9dc8475da4ae196c43f075065f6d14889015625ae05ef25d4b4b629713bbb77b",
+    "Vugg-Faces-capao.csv": "a902cb4e374a7ebbc9ca8a34a1ab2370f8e3b28ed3ee73614bc34d4316a25692",
+    "Vugg-Faces-coverage.csv": "1753f93e47dfbe47e3798c93935937394d5d04a820677833f251227cb03cf336",
+    "Vugg-Faces-fractions.csv": "516cb9c522255147726703d19323a80f45733a91f0115986c02eb729c80c43c6",
+    "Vugg-Faces-growth.csv": "cb3441722fc61844c0771c75390ed803a5a3b0d9e768509a8dc7c1fd2a19ab40",
+    "Vugg-Faces-illustrations.csv": "448f951a656f9730869b6e9a06a684cf67ed0bda50216650c96bc6180613695f",
+    "Vugg-Faces-nearby.csv": "4bb9bcda5cc42e25db9d0cc55355981174bf6d8209cfe09bdddfa3c03a17f1b7",
+    "Vugg-Faces-pages.csv": "b0a6834af5b9b760e34610042ddc1816dd7930009b6a0ba8cdb8911ff7cc1b87",
+    "Vugg-Faces-parcels.csv": "abe83503863a90bde6891b5f2eab9e65f26e7cca394cc8bd87d4d7344a4534b3",
+    "Vugg-Faces-review.csv": "e51d29f4f9df6d69ed6bbd346954b804440b5d8826db67b87dc2277952b9fb59",
+    "Vugg-Faces-rocks.csv": "de2651a8493b216c7abeb7158ae124b57050038e859b38adad1010a32e876954",
+    "Vugg-Faces-sheet.csv": "66aa18b6c0cd18ca5f4592d3435259bd44f3be6fefbeb43f6b9d9e143602d41f",
+    "Vugg-Faces-sources.csv": "45649539f66ed4b977f6ecd567fab8826491ced80a02ff011c97ee423db7528e",
+    "Vugg-Faces-stations.csv": "5dc7d3c18ced2700bf69a541d2e9009148c3e73518e7c1ea22019eff48f57b00",
+    "Vugg-Faces-trial.csv": "f81a5f6e2bb147159e7ba26cb3ba711b9b90a1204dc151556f4593ef65c2c302",
+    "Vugg-Faces.json": "3e136afbd28293e36f4bd97f5ae80b15c8ada77fb132d29f027957f204d72e4a"
   },
   "artigas_audits": {
     "Vugg-Artigas-brazil.csv": "6435ab02276ded374833528e74449e981d907272c1755d88b8834bf592ab352e",
