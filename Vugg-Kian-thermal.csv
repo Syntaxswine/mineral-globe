@@ -1,0 +1,13 @@
+key,fluid,host,measurement,low_C,high_C,limit,pdf,figure
+T01,Carbonic,"Emerald P, PS and quartz S–PS",CO₂ homogenization,5,30,Similar range in both hosts,7,6
+T02,Carbonic,Both hosts,Clathrate melting,6.5,7.5,Several inclusions,7,text
+T03,Aqueous,Both hosts,First ice melting,-8,-4,Usual range. A few reach −18 °C.,7,7a
+T04,Aqueous,Both hosts,Final ice melting,-2,0,Usual range,7,7b
+T05,Aqueous,Both hosts,Liquid homogenization,80,350,Mainly 150–290 °C,7,7c
+T06,CO₂ + water,Both hosts,CO₂ homogenization,6,31,Water fraction estimated visually at 10–70 vol.%,7,8
+T07,CO₂ + water,Both hosts,Clathrate melting,6.5,7.5,Reported range,7,text
+T08,Methane-rich,Both hosts,Gas homogenization,-85,-78,Usual range. Isolated values of −110 °C.,7,text
+T09,CO₂ + methane,Host unresolved,Final gas melting,-70,-58,First melt as low as −110 °C,9,text
+T10,CO₂ + methane,Host unresolved,Liquid homogenization,-63,18.5,Raman detects both gases,9,9
+T11,CO₂ + methane,Host unresolved,Clathrate melting,11,12,Two cases at 11 and 12 °C,9,text
+T12,Relict carbonic,One quartz grain,CO₂ homogenization,-52,12,"Dispersed primary inclusions, interpreted as re-equilibrated",9,11

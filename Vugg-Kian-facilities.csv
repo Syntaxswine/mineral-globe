@@ -1,0 +1,20 @@
+key,id,facility,pdf,row,top_pt,form,name,place,operator,value,shared,refs
+F1,FAC_MDG0008_01,MDG0008,7,1,303.82,Amazonite,Mine in Ambositra District,"Ambositra, Amoron'i Mania Region",Norcross Madagascar Group (NMG),580e,,MA024GEM
+F2,FAC_MDG0009_01,MDG0009,7,2,324.94,Amethyst,Mine in Ambatondrazaka,"Ambatondrazaka, Alaotra-Mangoro Region",Norcross Madagascar Group (NMG),200e,,MA045GEM
+F3,FAC_MDG0010_01,MDG0010,7,3,346.51,Aquamarine,Mine in Tsaramanga,"Tsaramanga, Vakinankaratra Region",Private entity (generic),NA,,
+F4,FAC_MDG0011_01,MDG0011,7,4,367.42,Emerald,Mines in Mananjary,"Mananjary, Atsinanana Region",Private entity (generic),0.15e,,MA010GEM MA015GEM MA022GEM E101
+F5,FAC_MDG0012_01,MDG0012,7,5,388.87,Garnet,Mine near Antetezambato,"Near Antetezambato, Diana Region",Ruby Red Madagascar and Prosperity Earth LLC,NA,,
+F6,FAC_MDG0014_01,MDG0014,7,6,409.8,Labradorite,Quarries in Maniry,"Maniry, Atsimo-Andrefana Region",Norcross Madagascar Group (NMG),"3,600e",,
+F7,FAC_MDG0013_01,MDG0013,7,7,431.04,Labradorite,Quarry in Atsimo-Andrefana Region,Atsimo-Andrefana Region,Red Graniti Madagascar SARL,"3,900e",,
+F8,FAC_MDG0015_01,MDG0015,7,8,452.16,Labradorite,Quarry in Atsimo-Andrefana Region,Atsimo-Andrefana Region,Société Labrador Madagascar SARL,"3,400e",,
+F9,FAC_MDG0016_01,MDG0016,7,9,463.41,Quartz,Mines in Ramaratina,"Ramaratina, Atsinanana Region",Norcross Madagascar Group (NMG),NA,,
+F10,FAC_MDG0010_02,MDG0010,7,10,484.53,Quartz,Mine in Tsaramanga,"Tsaramanga, Vakinankaratra Region",Private entity (generic),NA,,
+F11,FAC_MDG0017_01,MDG0017,7,11,505.44,Ruby,Mines in Andilamena,"Andilamena, Alaotra-Mangoro Region",Private entity (generic),0.16e,,MA048GEM MA049GEM
+F12,FAC_MDG0018_01,MDG0018,7,12,526.68,Sapphire,Mines in Ambatondrazaka,"Ambatondrazaka, Alaotra-Mangoro Region",Private entity (generic),9eC2,C2,MA045GEM
+F13,FAC_MDG0019_01,MDG0019,7,13,547.8,Sapphire,Mines in Andranondambo,"Andranondambo, Anosy Region",Private entity (generic),9eC2,C2,MA005GEM
+F14,FAC_MDG0020_01,MDG0020,7,14,569.04,Sapphire,Mines in Andrebabe,"Andrebabe, Sofia Region",Private entity (generic),9eC2,C2,
+F15,FAC_MDG0021_01,MDG0021,7,15,579.87,Sapphire,Mines in Ilakaka,"Ilakaka, Ihorombe Region",Private entity (generic),9eC2,C2,MA017GEM
+F16,FAC_MDG0022_01,MDG0022,7,16,601.11,Sapphire,Mines in Manombe,"Manombe, Atsimo-Atsinanana Region",Private entity (generic),9eC2,C2,
+F17,FAC_MDG0023_01,MDG0023,7,17,622.35,Sapphire,Mines in Marosely,"Marosely, Diana Region",Private entity (generic),9eC2,C2,
+F18,FAC_MDG0024_01,MDG0024,7,18,633.15,Sapphire,Mines in Sakara,"Sakaraha, Atsimo-Atsinanana Region",Private entity (generic),9eC2,C2,
+F19,FAC_MDG0025_01,MDG0025,7,19,654.72,Tourmaline,Mines in Alatsinainuy Ibity,"Alatsinainuy Ibity, Vakinankaratra Region",Private entity (generic),NA,,

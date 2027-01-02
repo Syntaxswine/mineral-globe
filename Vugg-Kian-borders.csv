@@ -1,0 +1,76 @@
+id,name,source_country,source_code,longitude,latitude,point_code,reason,units
+AS047GEM,Northern Territory - Darwin,Australia,AU,130.83,-12.47,,no interior match,
+AS048GEM,Queensland - Thursday Island,Australia,AU,142.22,-10.58,,no interior match,
+AS049GEM,Torres Strait,Australia,AU,142.17,-10.42,,no interior match,
+AS050GEM,Western Australia - Broome,Australia,AU,122.23,-17.97,,no interior match,
+AS051GEM,Western Australia - Burrup Peninsula,Australia,AU,116.83,-20.56,,no interior match,
+AS052GEM,Western Australia - Cygnet Bay,Australia,AU,123.08,-16.58,,no interior match,
+AS053GEM,Western Australia - Deep Water Point,Australia,AU,123.07,-16.67,,no interior match,
+AS054GEM,Western Australia - Exmouth Gulf,Australia,AU,114.25,-22.25,,no interior match,
+AS055GEM,Western Australia - King Sound,Australia,AU,123.42,-16.83,,no interior match,
+AS056GEM,Western Australia - Montebello Island,Australia,AU,115.53,-20.47,,no interior match,
+AS057GEM,Western Australia - Pender Bay,Australia,AU,122.7,-16.75,,no interior match,
+AS059GEM,Western Australia - Roebuck Bay,Australia,AU,122.28,-18.07,,no interior match,
+AS060GEM,Western Australia - Shark Bay,Australia,AU,113.5,-25.5,,no interior match,
+AS061GEM,Western Australia - Talbot Bay,Australia,AU,123.83,-16.25,,no interior match,
+BM055GEM,Mergui Archipelago,Burma,MM,98.0,12.0,,no interior match,
+CA029GEM,British Columbia - McDame: Horseshoe Ranch,Canada,CA,-123.7,48.93,,no interior match,
+CA030GEM,British Columbia - Southern Frazier River,Canada,CA,-98.88,74.98,,no interior match,
+CA031GEM,Fall River,Canada,CA,-84.78,71.2,,no interior match,
+CE054GEM,Gulf of Manaar,Sri Lanka,LK,79.0,8.0,,no interior match,
+CE055GEM,Southern-Hambantota: Ambalantota,Sri Lanka,LK,81.07,6.07,,no interior match,
+CG001GEM,New Guinea,Papua New Guinea,PG,14.0,-5.0,CD,different label,CD / COD / Democratic Republic of the Congo
+EG001GEM,Philae - Zabara gebel,Egypt,EG,0.0,24.48,DZ,different label,DZ / DZA / Algeria
+EG004GEM,Zabargad Island,Egypt,EG,36.19,23.61,,no interior match,
+FP003GEM,Anuanuraro,French Polynesia,PF,-143.53,-20.48,,no interior match,
+FP006GEM,Tuamotu Archipelago - Ahe,French Polynesia,PF,-146.3,-14.5,,no interior match,
+FP007GEM,Tuamotu Archipelago - Apataki,French Polynesia,PF,-146.33,-15.43,,no interior match,
+FP008GEM,Tuamotu Archipelago - Aratika,French Polynesia,PF,-145.53,-15.53,,no interior match,
+FP009GEM,Tuamotu Archipelago - Arutua,French Polynesia,PF,-146.73,-15.3,,no interior match,
+FP010GEM,Tuamotu Archipelago - Faaite,French Polynesia,PF,-145.23,-16.75,,no interior match,
+FP011GEM,Tuamotu Archipelago - Hikueru,French Polynesia,PF,-142.62,-17.6,,no interior match,
+FP012GEM,Tuamotu Archipelago - Kauehi,French Polynesia,PF,-145.15,-15.85,,no interior match,
+FP013GEM,Tuamotu Archipelago - Kaukura,French Polynesia,PF,-146.7,-15.75,,no interior match,
+FP014GEM,Tuamotu Archipelago - Makemo,French Polynesia,PF,-143.67,-16.58,,no interior match,
+FP015GEM,Tuamotu Archipelago - Manihia,French Polynesia,PF,-145.93,-14.4,,no interior match,
+FP016GEM,Tuamotu Archipelago - Nego Nego,French Polynesia,PF,-141.8,-18.78,,no interior match,
+FP017GEM,Tuamotu Archipelago - Rangiroa,French Polynesia,PF,-147.58,-15.17,,no interior match,
+FP018GEM,Tuamotu Archipelago - South Marutea,French Polynesia,PF,-135.57,-21.5,,no interior match,
+FP019GEM,Tuamotu Archipelago - Takapoto,French Polynesia,PF,-145.2,-14.63,,no interior match,
+FP020GEM,Tuamotu Archipelago - Takaroa,French Polynesia,PF,-144.97,-14.47,,no interior match,
+FP021GEM,Tuamtou Archipelago - Fakarawa,French Polynesia,PF,-145.62,-16.33,,no interior match,
+GM001GEM,Saxony - Ore Mountains (Eibenstock),Germany,DE,13.17,50.5,CZ,different label,CZ / CZE / Czechia
+ID014GEM,Irian Jaya - Sorong,Indonesia,ID,131.25,-0.88,,no interior match,
+ID016GEM,Maluku - Tual,Indonesia,ID,132.75,-5.67,,no interior match,
+ID017GEM,Nusa Tenggara Barat - Gili Air,Indonesia,ID,120.0,-9.0,,no interior match,
+ID019GEM,Timor - Kupang,Indonesia,ID,123.78,0.85,,no interior match,
+IN089GEM,Bihar,India,IN,85.75,26.75,NP,different label,NP / NPL / Nepal
+JA013GEM,Kagoshima,Japan,JP,130.63,31.42,,no interior match,
+JA014GEM,Nagasaki - Goto Shisushima,Japan,JP,129.0,32.83,,no interior match,
+JA015GEM,Nansei Shoto - Okinawa,Japan,JP,128.0,26.67,,no interior match,
+LO001GEM,Hungarian Basin,Slovakia,SK,19.0,47.0,HU,different label,HU / HUN / Hungary
+MA053GEM,Mahajanga - Mahajanga,Madagascar,MG,46.32,-15.72,,no interior match,
+MA060GEM,Antsiranana - Ambondromifehy: Amboudrohefeha,Madagascar,MG,49.28,-12.27,,no interior match,
+MA061GEM,Antsiranana - Diègo Suarez,Madagascar,MG,49.28,-12.27,,no interior match,
+MA062GEM,Toliara - Tolanaro,Madagascar,MG,47.0,-25.03,,no interior match,
+MA063GEM,Toliara - Tulear Basin,Madagascar,MG,43.7,-23.42,,no interior match,
+MI006GEM,Lake Nyassa distict,Malawi,MW,34.5,-12.0,MZ,different label,MZ / MOZ / Mozambique
+MY001GEM,Borneo,Malaysia,MY,114.0,1.0,ID,different label,ID / IDN / Indonesia
+NP008GEM,Gauri-Shanka,Nepal,NP,86.33,27.95,CN,different label,CN / CHN / China
+NZ003GEM,South Island - Westland:  Arahura River,New Zealand,NZ,171.03,-42.67,,no interior match,
+NZ004GEM,South Island - Westland: Taramakau River,New Zealand,NZ,171.13,-42.57,,no interior match,
+RP007GEM,Mindanao - Surigao Strait,Philippines,PH,125.38,10.29,,no interior match,
+SO001GEM,Mandera,Somalia,SO,44.72,9.9,,unlisted unit,-99 / SOL / Somaliland
+TH001GEM,Frontier Thailand/Cambodia/Laos,Thailand,TH,105.8,14.2,LA,different label,LA / LAO / Laos
+TI001GEM,Pamir Range,Tajikistan,TJ,73.5,37.0,AF,different label,AF / AFG / Afghanistan
+TI002GEM,"Turkistan - Pamir Mountains: Kukurt River, Rangkul",Tajikistan,TJ,73.5,37.0,AF,different label,AF / AFG / Afghanistan
+TI003GEM,Turkistan - Pamir Mountains: Lyadzhvardarinskoye,Tajikistan,TJ,73.5,37.0,AF,different label,AF / AFG / Afghanistan
+TI004GEM,"Turkistan - Pamir Mountains: Rangkul, near Murgab",Tajikistan,TJ,73.5,37.0,AF,different label,AF / AFG / Afghanistan
+TI005GEM,Turkistan - Horog: Shakhdara River,Tajikistan,TJ,71.5,37.48,AF,different label,AF / AFG / Afghanistan
+US002GEM,California - San Diego Co,United States,US,-117.1,32.45,MX,different label,MX / MEX / Mexico
+US045GEM,Alaska - Afognak Island: Danger Bay,United States,US,-152.5,58.1,,no interior match,
+US046GEM,Maine - Oxford-Sagadahoc: Topsham,United States,US,-69.59,43.57,,no interior match,
+VM008GEM,Halong Bay,Vietnam,VN,107.08,20.95,,no interior match,
+WA013GEM,Kaokoveld - Harmann Mountains: Kunene River,Namibia,NA,11.75,-17.25,,no interior match,
+ZA001GEM,"Copperbelt - Kafubu: Chama, Dabwisa, Fibolele, Fwaya-Fwaya, Kamakanga, Kanchule, Libwente, Miku, Mitondo, Nkabashita, Piralla",Zambia,ZM,29.2,-13.3,CD,different label,CD / COD / Democratic Republic of the Congo
+ZA025GEM,Southern - Lake Kariba: Maamba,Zambia,ZM,28.0,-17.0,ZW,different label,ZW / ZWE / Zimbabwe

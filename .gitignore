@@ -1105,6 +1105,12 @@ __pycache__/
 !/source/occurrences/qadisha.py
 !/source/occurrences/qadisha.js
 !/source/occurrences/check_qadisha.cjs
+!/Vugg-Kian*.csv
+!/Vugg-Kian.md
+!/Vugg-Kian.json
+!/source/occurrences/kian.py
+!/source/occurrences/kian.js
+!/source/occurrences/check_kian.cjs
 !/Vugg-Tagu*.csv
 !/Vugg-Tagu.md
 !/Vugg-Tagu.json

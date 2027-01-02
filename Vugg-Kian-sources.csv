@@ -1,0 +1,11 @@
+key,url,bytes,sha256
+gem.html,https://www.paivilujala.com/gemdata.html,29327,a04576813c959318b3f94a9e75c2b1dec9600dc6e16e68f0f7bfba6990f8768f
+prio.html,https://www.prio.org/data/25,24287,d37ce11e9c9de8f7f5b45390c27a77c3d4aaf640e3cd18d4e6f79ea6d55cdfea
+gem.zip,https://www.paivilujala.com/uploads/4/7/2/1/47215405/gemdata.zip,425526,4e66b10bd35bebc5703d9c848d00e2773b4ff04ff76cd1ed46a9ae8f9f9f47fa
+study.pdf,https://nora.nerc.ac.uk/id/eprint/536018/1/1-s2.0-S2214790X23001016-main.pdf,4628710,6471330ea7ef80da96e0462b2b2138a3557f67e2ded50bb5b9f3e57fe68c0c49
+dev.pdf,https://pure.bangor.ac.uk/ws/portalfiles/portal/60819586/Accepted_Version._Supplementary_Information._Mapping_to_explore_challenges_and_opportunities.pdf,963188,cb6a70f54896bfb0808ef0cd6f8d92cde851d35fe6ef9e6fbce8e9c34b9b11f4
+kian.pdf,https://repository.geologyscience.ru/server/api/core/bitstreams/7bcfe365-1c46-40b8-8b68-bd296e060553/content,1328962,b9bf6cbeebb38a3a783bfea3ea36f0f3b76a97f1c2736ccc37f46c397b23c3f3
+emer.pdf,https://www.gia.edu/dam/migrated-assets/_assets/1ab88500652bca5f-Emeralds-Mananjary-Region-Madagascar-Internal-Features.pdf,851900,be3cdd700b7c367dc105d620d64797c508279cd3b337616e6561ece90ee0191b
+MG.zip,https://download.geonames.org/export/dump/MG.zip,1383183,bcfa8a9f13f9f1f35a5202e0c4d3e72942ba8857a793c95dc21c22d3146f332e
+madmyb.pdf,https://pubs.usgs.gov/myb/vol3/2024/myb3-2024-madagascar.pdf,328207,9366d52aaf07bdb2445c7cef6bcdf6783b9fd8d23f5ee8b416715d91686fa51c
+ne-units.zip,https://naturalearth.s3.amazonaws.com/10m_cultural/ne_10m_admin_0_map_units.zip,5003719,45bebe2aaf8bf42b9daf4428594925bcb11eabd32fe9dc6e0acf681438053eb5

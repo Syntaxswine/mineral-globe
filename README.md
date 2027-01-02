@@ -1,5 +1,7 @@
 # Lithos · Mineral Globe
 
+[**Where did the emerald come from?**](https://syntaxswine.github.io/mineral-globe/#registers/kian/sites/MA010GEM) · [Explore 943 gem references](https://syntaxswine.github.io/mineral-globe/#gems), [see where production reports lack a nearby core point](https://syntaxswine.github.io/mineral-globe/#gemgaps) or [compare fluids in quartz and emerald](https://syntaxswine.github.io/mineral-globe/#registers/kian/marks/B32). [Sources, decisions and replay](Vugg-Kian.md).
+
 [**Which lot fits this quarry?**](https://syntaxswine.github.io/mineral-globe/#registers/qadisha/groups/1450) · Follow two Lebanese parcels into the survey, [compare a 61-fold area discrepancy](https://syntaxswine.github.io/mineral-globe/#registers/qadisha/matches/DRQ-5) or [recalculate the Qadisha Cave water averages](https://syntaxswine.github.io/mineral-globe/#registers/qadisha/means/unstarred). [Sources, limits and replay](Vugg-Qadisha.md).
 
 [**Why are two pits labelled 7?**](https://syntaxswine.github.io/mineral-globe/#registers/ish/openings/KP03) · Read the field plan, [follow one adit 195 m inside](https://syntaxswine.github.io/mineral-globe/#registers/ish/sections/53-02), [test a 112 km discrepancy](https://syntaxswine.github.io/mineral-globe/#registers/ish/positions/248) or [inspect the gas in an emerald](https://syntaxswine.github.io/mineral-globe/#registers/ish/observations/F1). [Sources and calculations](Vugg-Ish.md).

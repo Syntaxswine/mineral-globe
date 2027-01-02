@@ -1,5 +1,11 @@
 # Vugg mineral and fluid evidence
 
+## Global gemstone archive and Madagascar emeralds
+
+[The GEMDATA audit](Vugg-Kian.md) reconciles 1,022 references in the main file, 623 groups and 248 separate errata. Of 943 mapped reference labels, 480 have a production flag, including 457 outside the US. A WGS84 distance check leaves 444 without a core point within 1 km. [Country summaries](Vugg-Kian-countries.csv) record separate counts for historical locations, holds, production, neighbours and unplaced Yearbook IDs. No town, group mean or gazetteer point increases the core mine count.
+
+The [Madagascar comparison](Vugg-Kian-deposits.csv) covers 69 deposits, 69 modeled distances and 19 facility entries. Kianjavato adds [Raman bands](Vugg-Kian-raman.csv), [thermal ranges](Vugg-Kian-thermal.csv), [48 plotted positions](Vugg-Kian-marks.csv) and [four growth arguments](Vugg-Kian-growth.csv). Two overlapping symbols, an unresolved inclusion host and alternative timings for quartz remain visible. The laboratory data supply no complete precursor recipe.
+
 ## Lebanon · quarry groups and Qadisha Cave
 
 [The ministry annex](Vugg-Qadisha.md) adds 645 parcel entries in 143 survey groups. Of these, 137 groups have 58 candidate cadastral areas and six remain unplaced. Seven existing AUB outlines have unique matches on parcel volume with compatible class and locality. Six areas agree within 2%. Kfour DRQ-5 measures only 1.64% of the listed area. These comparisons add no independent mine identities. The archive filters separate the locality labels and the cave from the core mine and quarry inventory.
