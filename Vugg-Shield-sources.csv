@@ -1,0 +1,7 @@
+key,url,bytes,sha256
+metal.pdf,https://ngd.sgs.gov.sa/media/1052/mineral-potential-assessment-volume-1-metallic-minerals.pdf,62814253,d888a7410b31d753574c393ac9fab9e2af6243b38c9d1ec988653d6ba134d14b
+industrial.pdf,https://ngd.sgs.gov.sa/media/1051/mineral-potential-assessment-volume-2-industrial-minerals.pdf,69569895,89e210f1e8dd07811d41e552bdec26b9efad9c7cb3df02940f9edaba666bd9a1
+tw.json,https://data.gov.tw/api/v2/rest/dataset/126847,2473,93fbf8adc6134796821e7e65fb7c084cb921522051b224851f39a8754a332bcc
+tw.csv,https://www.gsmma.gov.tw/uploads/1741594407442ZdXNLrbn.csv,20321,86b4467766ed36a8179003726ca65a09a3c020699c33647dda9e52fe6454b623
+tai.pdf,https://scholars.lib.ntu.edu.tw/server/api/core/bitstreams/930c9d55-f0a9-4b5e-b437-ebbf8b5f4887/content,717472,8d81a64ced3c0696994c408b0d00ad96188bc99308815deaf2b442fe2fd7da75
+ne-units.zip,https://naturalearth.s3.amazonaws.com/10m_cultural/ne_10m_admin_0_map_units.zip,5003719,45bebe2aaf8bf42b9daf4428594925bcb11eabd32fe9dc6e0acf681438053eb5

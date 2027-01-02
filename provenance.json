@@ -21,8 +21,8 @@
       "sha256": "064d02266b6d415606a26413c9c63806dceca4b79ad9ea2d1c361a75c60b116b"
     }
   ],
-  "offline_sha256": "1e4561203aa3b5ffaaf35feda0e6dcef614a6565f4eb23f45a51939d42fec484",
-  "offline_bytes": 162204459,
+  "offline_sha256": "4c0ebaf78176b5b1eb52afebfe312aba313ffe8104f58ce5f4d131d68feff639",
+  "offline_bytes": 162336416,
   "download_page_sha256": "396389c02dc07b18a1de6232b6c280a5c07967e08f8ad6e7930ff0dfee1da726",
   "mine_encoding": "point-columns-1",
   "logical_mines_sha256": "caa01050c0ede97a72c31530a4b69d3790c08b82e28f5339f228b2a1403272c2",
@@ -2071,7 +2071,7 @@
       "staged": 245
     }
   },
-  "archive_sha256": "8e9db5a74302cc05a29d4d4e9657339285a9d9a03bf5d356036a2e312cf2a9ae",
+  "archive_sha256": "9b6002274272062dc99e24cca45d2ea575910c87287208c8267419e56dd984cd",
   "payload_sha256": {
     "mines.gz": "962a3e8a743e5655e3a67a5b73174e5d7133d4466b438b1e0724d1df0ada3e47",
     "network.gz": "39c6d88ba6fa856bc14112267292638eba2f4384bb1fc505f109eb8d593ce804",
@@ -2531,5 +2531,18 @@
     "Vugg-Kwekwe-pages.csv": "aca86c106bd81a91c4e786345912349a37ecbfcd9dc23c186c8099e73cf84982",
     "Vugg-Kwekwe-sources.csv": "3954ed14a10f707588262050194742a53054490a48def51b9df4ac86d481e0e0",
     "Vugg-Kwekwe.json": "7933f3a3d8c7be77fa19a1fbc58271b0ee895ad54499818efc93ea2fe04c6d43"
+  },
+  "shield_audits": {
+    "Vugg-Shield-bulk.csv": "e864b0b30e45de24b85bdc96880e8187f20fc557e180df90274f0dc605582c3f",
+    "Vugg-Shield-events.csv": "f4c978f6a1bafd68cd0b1b807c14c7ccd5f8ea187abe832934fe4c0d4c8f355a",
+    "Vugg-Shield-missing.csv": "c55d3a5cb55b3aef270cc5196319ffae900f6d098a4003e4d9be90e0016d78f5",
+    "Vugg-Shield-mods.csv": "730f4497b3f9cea3af8de609afca0b619cdcc93d930404481feec06fbae67ed4",
+    "Vugg-Shield-near.csv": "9c48f0127d3c090d4a6a22a41770eee69bd3b4df891c10329761d58d07eb366c",
+    "Vugg-Shield-pages.csv": "8807540ae03dac006c27291a6d962853a5524229948454438eef1982f672d1a0",
+    "Vugg-Shield-peaks.csv": "c6894c26fb9f22a94829e72aa5bb18425b415e3b0bb3478fe30deb6297df0079",
+    "Vugg-Shield-rights.csv": "4fc656d5a6fa7d271d07fcbe758382bcb71029d7051b8919998cd4cd5fd27166",
+    "Vugg-Shield-sources.csv": "094815e7b8f76a921512d128d6d6fcde6e039457edcd4afc27cc3ba6a1ac34eb",
+    "Vugg-Shield-thermal.csv": "f07c0eeb9cee01b3c86b38a06cfe743122d1418fb179dfb269399b6626a9b2a2",
+    "Vugg-Shield.json": "1bd7b7230d990b2f9328faf0b0166232d7a2797cb42399a1ba1cd04198c6e112"
   }
 }

@@ -1,5 +1,11 @@
 # Vugg mineral and fluid evidence
 
+## Saudi mineral inventory and Taiwan quartz
+
+[Survey and inclusion evidence](Vugg-Shield.md) keeps 1,946 Saudi inventory rows at 1,812 numeric positions separate from the baseline. The 2016 report labels nine of these as mines or quarries, including one abandoned quarry. Three coordinate pairs and six other listings remain off map. Taiwan's 112 district rights include 17 printed end dates before the register date. All lack point coordinates.
+
+At Chinkuashih, 29 population summaries cover 21 samples. Six bulk gas analyses provide 24 numeric mol% results. The eight ion traces for sample 201 have their own units and seven printed maxima. The conflicting mass-18 label and sample 202 salinity interval remain unresolved. Eight stage observations distinguish sequence from possible overlap. No gas result is assigned to a particular growth zone or used to change a recipe.
+
 ## Zimbabwe gold records and Kwekwe fluids
 
 [The JCU comparison](Vugg-Kwekwe.md) keeps 647 anonymous gold rows on a separate layer. Four boundary discrepancies remain off the map. The [742 comparisons](Vugg-Kwekwe-near.csv) leave all names provisional. Three of four [historic production pairs](Vugg-Kwekwe-mines.csv) give single candidates. The workbook axes and scale are interpreted explicitly.

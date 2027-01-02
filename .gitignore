@@ -1127,10 +1127,15 @@ __pycache__/
 !/Vugg-Nile.md
 !/Vugg-Kwekwe*.csv
 !/Vugg-Kwekwe.md
+!/Vugg-Shield*.csv
+!/Vugg-Shield.md
+!/Vugg-Shield.json
 !/Vugg-Kwekwe.json
 !/Vugg-Nile.json
 !/source/occurrences/nile.py
 !/source/occurrences/kwekwe.py
+!/source/occurrences/shield.py
+!/source/occurrences/shield.js
 !/source/occurrences/kwekwe.js
 !/source/occurrences/nile.js
 !/source/occurrences/check_nile.cjs
