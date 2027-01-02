@@ -21,8 +21,8 @@
       "sha256": "064d02266b6d415606a26413c9c63806dceca4b79ad9ea2d1c361a75c60b116b"
     }
   ],
-  "offline_sha256": "c09813bd9b4ec01efe7823f2bba4011a2e6fb8134f330b92a6f699c47f89797b",
-  "offline_bytes": 152771398,
+  "offline_sha256": "7561d4f80ddf9b07f4398cda06280f7a0cb052e28a3982c0c7efee5b7ba921e1",
+  "offline_bytes": 152874502,
   "download_page_sha256": "396389c02dc07b18a1de6232b6c280a5c07967e08f8ad6e7930ff0dfee1da726",
   "mine_encoding": "point-columns-1",
   "logical_mines_sha256": "caa01050c0ede97a72c31530a4b69d3790c08b82e28f5339f228b2a1403272c2",
@@ -1095,6 +1095,25 @@
     "Vugg-Facet-windows.csv": "8e081c554263dc67a6bfc25d27f523aed1ff7acb936439ac787f91cc22db3025",
     "Vugg-Facet.json": "efe15cbccb33787eee0ea93276ac806a152b2a703378d475f7b3757120d18fba"
   },
+  "temir_audits": {
+    "Vugg-Temir-bins.csv": "962302238d475f7f107209c4560db433e3758ff4dc032eb7cc1c41791b3dd75c",
+    "Vugg-Temir-cells.csv": "805caaec4e7e4ad38fab9741a711d0ecfbf94f23d7f19fc768488372613d447a",
+    "Vugg-Temir-contracts.csv": "031e7b7f69ac427aeecd06167a51328d341739462be598f720241728eefbe983",
+    "Vugg-Temir-control.csv": "d33ad937dc670b673872bc9eb9b6e66dc4582058923e5e7bb9c7f9a06baa1b0f",
+    "Vugg-Temir-emerald.csv": "3e5854d397af891a50c17a7b330cd54f3be4f3f486ee887a4eb26082ab08fb76",
+    "Vugg-Temir-heights.csv": "c99fa2e3dddef38d487a25e9785d66b41eef51e323ed5c54a0e73396a79c3dae",
+    "Vugg-Temir-karaganda.csv": "85f0b41e6c44a5d02e62a922fa7633af2f6537ce6af05c495cd868b9f7688fc8",
+    "Vugg-Temir-matches.csv": "fdf4ea40a204fad90c6d18bb40772ff3858f2c70e6c70a6cbb9f6316c6a00421",
+    "Vugg-Temir-materials.csv": "951d84c5bbf9a27141dea2a25ff26e4eec1db45507c4ab5fd6244f251eb1a799",
+    "Vugg-Temir-objects.csv": "81720528ecfebc298c57559154d2c558bc6ebc9bc335118c3db155d16fd8ba91",
+    "Vugg-Temir-overlaps.csv": "cb21724f3d1462ad97ec083b45705eab5db3fdc57bce3d6b91c5f64482bc746a",
+    "Vugg-Temir-pages.csv": "6c2a6ae3b6b5f33dd5cdc630b7c5d832ca9f9e3889b661e5e1954bf9ea1e8eca",
+    "Vugg-Temir-parts.csv": "eebc8e127017c074343bb20cd92354cdae567602bbcf859abfd7380eb4148ed3",
+    "Vugg-Temir-salinity.csv": "0a82f4c631610220593a7614e967d3dee320f515c1d836e6ded5bf29aa43e531",
+    "Vugg-Temir-sources.csv": "181779adae26072efc5b248405461129bd7e1b326e4735a7ffc6ea393a794469",
+    "Vugg-Temir-textures.csv": "65de4adf7bfe85f54c572b11176462c84805056c8308010cf709992cfb5a52b2",
+    "Vugg-Temir.json": "7fe88c45f1c19c674ef45cf44d73fabe691b56ff122512909891ed44f847b470"
+  },
   "cairn_audits": {
     "Vugg-Cairn-archives.csv": "bcb287aa06ab6908c805b3a496f293048f77e7f5cf3bd5e2d96bdf6e7cf6cf5f",
     "Vugg-Cairn-chemistry.csv": "a93b55b03974f8c1f9a5d88b9c5416d9f36db3837b76493291cf28d31da55695",
@@ -2003,7 +2022,7 @@
       "staged": 245
     }
   },
-  "archive_sha256": "16999ba51a0781cc91011ddc494c0cda5a1b52871dc18e3e7aeefd0be25f043b",
+  "archive_sha256": "6ea454c66ac43136890c4db71581ddb1d170bcd0943cddb88546f605c75d1c41",
   "payload_sha256": {
     "mines.gz": "962a3e8a743e5655e3a67a5b73174e5d7133d4466b438b1e0724d1df0ada3e47",
     "network.gz": "39c6d88ba6fa856bc14112267292638eba2f4384bb1fc505f109eb8d593ce804",

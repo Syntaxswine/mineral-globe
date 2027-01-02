@@ -1,0 +1,11 @@
+﻿key,source,page,locator,earlier,later,limit
+KZ-1,emerald.pdf,2,Geological setting · p. 160,Porphyritic biotite granite,Leucocratic biotite granite,Relative age in the source.
+KZ-2,emerald.pdf,2,Geological setting · p. 160,Leucocratic biotite granite,Aplite veins,Crosscutting.
+KZ-3,emerald.pdf,2,Geological setting · p. 160,Carboniferous sandstone,Granite intrusion,Contact metamorphism produced hornfels.
+KZ-4,emerald.pdf,2,Geological setting · p. 160,Wall-rock alteration,Branching vein system,"Authors link these stages. No internal order assigned to quartz, muscovite, tourmaline, fluorite and beryl."
+KZ-5,emerald.pdf,3,Morphology · p. 161,Prism and bipyramidal faces,Pits and furrows,Dissolution on pre-existing faces. Relation to PS3 unresolved.
+KZ-6,emerald.pdf,9,Fluid inclusions · p. 167 and Fig. 7,Trapped mica particles,P1 growth-zone trapping,Local association. The particles need only have existed at trapping.
+KZ-7,emerald.pdf,9,Fluid inclusions · p. 167,P1,P2,Possible later primary trapping. Neither a demonstrated order nor an assignment to a specific P1 row.
+KZ-8,emerald.pdf,9,Fluid inclusions · pp. 167–168 and Fig. 8,Growth zones,PS3 healed fractures,"Crosscutting. Could still be during crystal growth. PS1 and PS2 differ by orientation, without a demonstrated order."
+KZ-9,eng.pdf,3,Dombar Hills · p. 30,Fractures in limestone,Calcite healing,Mono- and two-phase inclusions in healed fractures. Individual host spots unspecified.
+KZ-10,eng.pdf,3,Alexandrovka · p. 30,Fractures in limestone,Calcite healing,Mono- and two-phase inclusions in healed fractures. The Akzhar quarry mention alone cannot locate these samples.

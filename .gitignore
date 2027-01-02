@@ -1059,6 +1059,13 @@ __pycache__/
 !/source/occurrences/marble.js
 !/source/occurrences/check_marble.cjs
 
+!/Vugg-Temir*.csv
+!/Vugg-Temir.md
+!/Vugg-Temir.json
+!/source/occurrences/temir.py
+!/source/occurrences/temir_study.py
+!/source/occurrences/temir.js
+!/source/occurrences/check_temir.cjs
 !/Vugg-Cairn*.csv
 !/Vugg-Cairn.md
 !/Vugg-Cairn.json

@@ -119,6 +119,10 @@ import nemunas
 m['nemunas']=nemunas.build(mine_surveys.table)
 import paro
 m['paro']=paro.build(mine_surveys.table)
+# Always append the two rebuilt directories in the same order. A local cache
+# may already contain either key, in which case assignment preserves its old slot.
+for directory in ('chita','cairn'):
+    m.pop(directory,None)
 import chita
 m['chita']=chita.make({k:m['rows'][positions[k]] for k in ('KUK-1','KUK-2','KUK-3','10085928','NEU-509')},mine_surveys.table)
 import mine_columns
@@ -198,6 +202,7 @@ manifest=dict(**json.loads((out/'parts.json').read_bytes()),mine_encoding=mine_c
     sud_audits={f.name:sha(f)for f in sorted(Path('../..').glob('Vugg-Sud*'))if f.suffix in ('.json','.csv')},
     lode_audits={f.name:sha(f)for f in sorted(Path('../..').glob('Vugg-Lode*'))if f.suffix in ('.json','.csv')},
     facet_audits={f.name:sha(f)for f in sorted(Path('../..').glob('Vugg-Facet*'))if f.suffix in ('.json','.csv')},
+    temir_audits={f.name:sha(f)for f in sorted(Path('../..').glob('Vugg-Temir*'))if f.suffix in ('.json','.csv')},
     cairn_audits={f.name:sha(f)for f in sorted(Path('../..').glob('Vugg-Cairn*'))if f.suffix in ('.json','.csv')},
     parana_audits={f.name:sha(f)for f in sorted(Path('../..').glob('Vugg-Parana*'))if f.suffix in ('.json','.csv')},
     marble_audits={f.name:sha(f)for f in sorted(Path('../..').glob('Vugg-Marble*'))if f.suffix in ('.json','.csv')},

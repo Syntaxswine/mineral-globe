@@ -1,5 +1,11 @@
 # Vugg mineral and fluid evidence
 
+### [Kazakhstan · two anniversaries and one combined mine](Vugg-Temir.md)
+
+The e-Qazyna extraction register has its own layer. Of 247 objects, 169 have screened boundaries and 78 remain in the directory only. Each marker lies inside an area. A contract, project point and shaft can refer to different things. Keep the 345 existing inventory rows for Kazakhstan and the eight positions of COM00619.00 intact. [The comparisons](Vugg-Temir-karaganda.csv) and [map controls](Vugg-Temir-control.csv) record the spatial limits.
+
+[Delbegetey emerald](Vugg-Temir-emerald.csv) adds nine assemblage summaries representing 64 inclusions. The [salinity calculation](Vugg-Temir-salinity.csv) tests the denominator and rounding separately. [Pre-Ural histograms](Vugg-Temir-bins.csv) preserve the distributions of two thermal variables without pairing individual measurements. The [ten texture observations](Vugg-Temir-textures.csv) retain tentative and unordered relationships. These study views leave the individual inclusion totals and simulator inputs unchanged.
+
 [Names and Bikita fluids](Vugg-Cairn.md) screens 49,172 GeoNames features independently of the mine inventory. Of these, 49,027 pass a map screen, 14,745 outside the US. All 49,171 country-coded lines match their national files. Keep 145 holds visible. At Bikita, preserve 50 reported element shares, four exclusions, 15 thermal rows and seven separate texture relations. The Li rank reversal after excluding Na and Cs from both denominators concerns relative shares only.
 
 [Paraguay and Brazilian veins](Vugg-Parana.md) adds 235 VMME permit records (PYC) at 223 distinct points, keeps 17 positions in review, and compares 56 pairs of orders. The independent Brazil study adds 13 growth relations, 34 thermal assemblages, 65 vein and element summaries and 195 approximate pairs of ratios read from six plots. These observation units overlap. Keep them separate when counting inclusions.

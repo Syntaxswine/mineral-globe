@@ -1,5 +1,7 @@
 # Lithos · Mineral Globe
 
+[**Which mine did this name mean?**](https://syntaxswine.github.io/mineral-globe/#registers/temir/karaganda/COM-2) Follow eight positions from one Karaganda production record. Compare two anniversary mines on a historical map, browse [169 mapped extraction objects in Kazakhstan](https://syntaxswine.github.io/mineral-globe/#kazakhstan) or [test the salinity of two fluids in one emerald](https://syntaxswine.github.io/mineral-globe/#registers/temir/emerald/I-2). [Sources, uncertainties and replay](Vugg-Temir.md).
+
 [**When is a mine name a match?**](https://syntaxswine.github.io/mineral-globe/#named/KZ) · Search 49,027 names separately from the mine inventory. [Compare country gaps](https://syntaxswine.github.io/mineral-globe/#registers/cairn/coverage/RU), follow [one Kazakh name across two outlines](https://syntaxswine.github.io/mineral-globe/#mine/GN-11475879) or see why [Bikita’s lithium comparison reverses](https://syntaxswine.github.io/mineral-globe/#registers/cairn/ratios/BQ12-Qtz). [Sources and calculations](Vugg-Cairn.md).
 
 [**One parcel, two extraction centres**](https://syntaxswine.github.io/mineral-globe/#registers/parana/links/013-22_011-26) · Compare three Paraguayan quarry permits on one parcel, inspect 235 mapped orders and 17 held positions, then [test the CO₂ interpretation in Brazilian quartz](https://syntaxswine.github.io/mineral-globe/#registers/parana/thermal/FIA-12). [Evidence and replay](Vugg-Parana.md)
