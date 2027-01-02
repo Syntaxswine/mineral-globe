@@ -1,0 +1,162 @@
+﻿key,number,name,code,polygons,covers,edge_km,inside_other,mas,mas_inside,mas_edge_km,positions,records
+FEP-0001,L54-01,Il'inka River,RU,1,1,4.222,,,,,0,0
+FEP-0002,M10-01,Bridge River Camp,CA,1,0,0.082,,,,,10,10
+FEP-0003,M10-02,Fraser River,CA,1,0,100.679,N10-03,,,,38,38
+FEP-0004,M10-03,North Thompson-Tranquille,CA,1,0,83.995,,,,,4,4
+FEP-0005,M10-04,Tulameen-Similkameen Camp,CA,1,0,19.939,,,,,11,11
+FEP-0006,M10-05,Coquihalla River Camp,CA,1,1,5.773,,,,,10,10
+FEP-0007,M10-06,Leech River Camp,CA,1,1,0.881,,,,,5,5
+FEP-0008,M11-01,Big Bend Camp,CA,1,1,3.134,,,,,6,6
+FEP-0009,M11-02,Lardeau-Duncan and Lake-Bugaboo,CA,1,0,66.443,,,,,2,2
+FEP-0010,M11-03,Okanagan Valley,CA,1,0,6.607,,,,,7,7
+FEP-0011,M11-04,Monashee-Cherry Creek Camp,CA,1,1,7.256,,,,,6,6
+FEP-0012,M11-05,Boundary-Kettle River,CA,1,1,11.302,,,,,89,89
+FEP-0013,M11-06,Ymir-Nelson-Slocan Camp,CA,1,0,248.313,,,,,6,6
+FEP-0014,M11-07,Pend D'Oreille-Sheep Creek,CA,1,0,39.908,,,,,18,18
+FEP-0015,M11-08,Moyie-Goat River Camp,CA,1,0,57.789,,,,,8,8
+FEP-0016,M11-09,Wildhorse Creek Camp,CA,1,0,917.052,,,,,3,3
+FEP-0017,M52-01,Turansky district,RU,1,0,49.495,,,,,0,0
+FEP-0018,M52-02,Blagoveshchensk-Svobodnensky district,RU,1,1,0.122,,,,,1,1
+FEP-0019,M52-03,Malokhingansky (Malokhingan) district,RU,1,1,20.306,,,,,4,4
+FEP-0020,M54-01,Oemku,RU,1,1,8.19,,,,,0,0
+FEP-0021,M54-02,Langeriiskoe,RU,1,1,5.493,,,,,0,0
+FEP-0022,M57-01,Ozyornaya River,RU,1,1,3.522,,,,,0,0
+FEP-0023,N09-01,Skeena River,CA,1,0,7.085,,,,,9,9
+FEP-0024,N10-01,Manson Camp (Omineca),CA,1,1,7.214,,,,,8,8
+FEP-0025,N10-02,Vital-Silver Creek Camp (Omineca),CA,1,0,97.308,,,,,2,2
+FEP-0026,N10-03,Cariboo-Hixon Camp,CA,1,0,129.171,N10-05,,,,0,0
+FEP-0027,N10-04,Cariboo-Barkerville-Wells,CA,1,1,6.574,,,,,96,96
+FEP-0028,N10-05,Cariboo-Quesnel-Horsefly,CA,1,1,0.057,,,,,18,18
+FEP-0029,N51-01,Verkhnegilyui,RU,2,1,12.157,,,,,2,2
+FEP-0030,N51-02,Srednenuykzhinsk,RU,1,1,23.295,,,,,4,4
+FEP-0031,N51-03,Verkhneamursk,RU,1,1,43.477,,,,,5,5
+FEP-0032,N51-04,Gonzhinsky (Gonzha),RU,1,1,43.205,,,,,5,5
+FEP-0033,N52-01,Verkhnezeisk,RU,5,1,9.417,,,,,4,4
+FEP-0034,N52-02,Dambuki - Part A,RU,1,1,38.908,,,,,5,5
+FEP-0035,N52-02,Dambuki - Part B,RU,1,1,38.908,,,,,5,5
+FEP-0036,N52-03,Dzhagdy,RU,1,1,34.194,,,,,3,3
+FEP-0037,N52-04,Zeiya-Selemdzha - Part A,RU,1,1,65.781,,,,,4,4
+FEP-0038,N52-04,Zeiya-Selemdzha - Part B,RU,1,1,65.781,,,,,4,4
+FEP-0039,N52-04,Zeiya-Selemdzha - Part C,RU,1,1,65.781,,,,,4,4
+FEP-0040,N53-01,Verkhneselemdzha,RU,1,1,24.787,,,,,9,9
+FEP-0041,N53-02,Sofiiskoe,RU,1,1,0.57,,,,,1,1
+FEP-0042,N53-03,Kerbi,RU,1,1,6.903,,,,,1,1
+FEP-0043,N54-01,Ulskoe,RU,1,1,6.278,,,,,0,0
+FEP-0044,N54-02,Kolchanskoe,RU,1,1,3.507,,,,,2,2
+FEP-0045,N54-03,Kherpuchinskoe,RU,1,1,6.286,,,,,0,0
+FEP-0046,N54-04,Oktyabrskoe,RU,1,1,8.122,,,,,0,0
+FEP-0047,N54-05,Schmidtovskoe,RU,1,1,5.622,,,,,0,0
+FEP-0048,N57-01,Temny Creek,RU,1,1,3.628,,,,,0,0
+FEP-0049,N57-02,Kronotsky Bay,RU,1,1,5.113,,,,,0,0
+FEP-0050,N57-03,Udachny Creek,RU,1,1,5.383,,,,,0,0
+FEP-0051,N57-04,Iudumich Creek,RU,1,1,6.069,,,,,0,0
+FEP-0052,N57-05,Kamenisty Creek,RU,1,1,4.614,,,,,0,0
+FEP-0053,N57-06,Khalaktyrskoe,RU,1,1,7.09,,,,,0,0
+FEP-0054,N57-07,Kameshkovoi-Polovinchik River,RU,1,1,5.483,,,,,0,0
+FEP-0055,N57-08,Goltsovka,RU,1,1,4.989,,,,,0,0
+FEP-0056,O04-01,"Goodnews Bay, Bethel",US,2,0,18.149,,,,,5,5
+FEP-0057,O05-01,Kodiak,US,4,0,14.635,,,,,4,4
+FEP-0058,O07-01,Yakutat (Lituya Bay),US,2,1,0.018,,,,,0,0
+FEP-0059,O08-01,Porcupine-Haines,US,1,1,15.273,,,,,25,25
+FEP-0060,O08-02,Atlin Camp,CA,1,1,9.371,,,,,29,29
+FEP-0061,O08-03,Juneau-Admiralty,US,1,1,7.335,,,,,94,94
+FEP-0062,O09-01,Cassiar Camp,CA,2,1,4.59,,,,,31,31
+FEP-0063,O09-02,Stikine River-Telegraph Creek,CA,1,0,63.529,,,,,1,1
+FEP-0064,O51-01,Nizhnenyukzinsky district,RU,1,1,22.551,,,,,0,0
+FEP-0065,O53-01,Kurun-Uryakh,RU,1,1,11.488,,,,,1,1
+FEP-0066,O53-02,Kondeur,RU,1,1,5.655,,,,,2,2
+FEP-0067,O54-01,Okhotsk,RU,1,1,46.881,,,,,1,1
+FEP-0068,O58-01,Ossora Bay,,1,1,7.26,,,,,0,0
+FEP-0069,P04-01,Innoko,US,3,1,3.098,,,,,44,44
+FEP-0070,P04-02,Marshall,US,3,1,3.484,,,,,23,23
+FEP-0071,P04-03,Iditarod,US,4,0,7.541,,,,,19,19
+FEP-0072,P04-04,Aniak,US,7,0,8.191,,,,,30,30
+FEP-0073,P05-01,Kantishna,US,2,0,1.153,,,,,55,55
+FEP-0074,P05-02,McGrath,US,3,0,29.463,,,,,9,9
+FEP-0075,P05-03,Yentna,US,1,1,12.68,,,,,19,19
+FEP-0076,P06-01,Bonnifield,US,3,1,11.648,,,,,60,60
+FEP-0077,P06-02,Valdez Creek,US,4,0,193.721,,,,,13,13
+FEP-0078,P06-03,Delta River,US,2,0,6.96,,,,,1,1
+FEP-0079,P06-04,Chistochina,US,1,1,2.389,,,,,12,12
+FEP-0080,P06-05,Willow Creek,US,1,0,9.16,,,,,45,45
+FEP-0081,P06-06,Nelchina,US,2,0,24.098,,,,,0,0
+FEP-0082,P06-07,Hope,US,1,0,22.117,,,,,78,78
+FEP-0083,P07-01,Sixtymile,CA,1,1,22.177,,,,,205,205
+FEP-0084,P07-02,Klondike,CA,1,1,21.135,,,,,413,413
+FEP-0085,P07-03,Stewart River,CA,1,1,7.896,,,,,40,40
+FEP-0086,P07-04,Chisana,US,2,0,0.414,,,,,27,27
+FEP-0087,P07-05,Kluane,CA,1,0,2.191,,,,,88,88
+FEP-0088,P07-06,Nizina,US,1,1,10.268,,,,,17,17
+FEP-0089,P07-07,Yakataga,US,1,0,1.674,,,,,1,1
+FEP-0090,P08-01,Mayo-McQuesten,CA,1,0,2.361,,,,,365,365
+FEP-0091,P08-02,Klotassin-Dawson Range,CA,1,1,14.819,,,,,25,25
+FEP-0092,P08-03,Big Salmon-Teslin,CA,1,1,47.727,,,,,3,3
+FEP-0093,P09-01,Laird River,CA,1,0,23.981,,,,,10,10
+FEP-0094,P54-01,Allakh-Yun,RU,1,1,22.684,,DM-4520000319,0,276.652,3,3
+FEP-0095,P55-01,Susuman-Chai-Yuryuyen,RU,1,1,18.664,,,,,2,2
+FEP-0096,P55-02,Sanga-Talon,RU,1,1,10.824,,,,,1,1
+FEP-0097,P55-03,Tenka,RU,1,1,10.547,,,,,3,3
+FEP-0098,P56-01,Debin-Orotukan-Srednikan,RU,1,1,26.732,,DM-4520003081,1,27.055,0,0
+FEP-0099,P57-01,Taigonoss,RU,1,1,8.015,,DM-4520003082,0,523.402,0,0
+FEP-0100,P58-01,Vidny Creek,RU,1,1,4.561,,,,,0,0
+FEP-0101,P58-02,Kedrovy Creek,RU,1,1,5.287,,,,,0,0
+FEP-0102,P58-03,"Pravaya, Kondyreva River",RU,1,1,3.631,,,,,0,0
+FEP-0103,P58-04,Ushkan'e River Basin,RU,1,1,6.383,,,,,0,0
+FEP-0104,P58-05,Gorelaya River,RU,1,1,6.017,,,,,0,0
+FEP-0105,P58-06,"Perspektivny Creek, Kechichma River",RU,1,0,142.948,P58-08,,,,0,0
+FEP-0106,P58-07,Smyaty and Grif Creeks,RU,1,1,6.641,,,,,0,0
+FEP-0107,P58-08,Kichavayam River,RU,1,0,144.57,P58-06,,,,0,0
+FEP-0108,P58-09,Seinav-Galimanan,RU,1,1,4.218,,,,,0,0
+FEP-0109,P59-01,Vesyoly Creek,RU,1,1,5.015,,,,,0,0
+FEP-0110,P59-02,"Prizhimny Creek, Dobraya River",RU,1,1,5.534,,,,,0,0
+FEP-0111,Q01-01,Penyelkhin,RU,1,1,4.226,,,,,0,0
+FEP-0112,Q03-01,Port Clarence,US,4,0,4.217,,,,,42,42
+FEP-0113,Q03-02,Kougarok,US,1,1,6.885,,,,,119,119
+FEP-0114,Q03-03,Nome,,1,0,1.28,,,,,278,278
+FEP-0115,Q03-04,Council (Includes Solomon),US,6,0,5.323,,,,,153,153
+FEP-0116,Q04-01,Kiana,US,2,1,7.577,,,,,13,13
+FEP-0117,Q04-02,Shungnak,US,1,1,5.391,,,,,12,12
+FEP-0118,Q04-03,Fairhaven (Includes Candle and Inmachuk),US,1,1,16.121,,,,,49,49
+FEP-0119,Q04-04,Koyuk,US,2,0,10.033,,,,,21,21
+FEP-0120,Q05-01,Noatak,US,2,0,27.76,,,,,0,0
+FEP-0121,Q05-02,Wiseman (Koyukuk),US,2,0,23.42,,,,,22,22
+FEP-0122,Q05-03,Hughes-Koyukuk,US,3,0,0.524,,,,,8,8
+FEP-0123,Q05-04,Melozitna (Gold Hill),US,2,0,26.032,,,,,11,11
+FEP-0124,Q05-05,Hot Springs,US,1,1,9.622,,,,,25,25
+FEP-0125,Q05-06,Rampart,US,1,1,6.478,,,,,16,16
+FEP-0126,Q05-07,Ruby,US,2,0,35.767,,,,,50,50
+FEP-0127,Q06-01,Chandalar,US,2,0,25.391,,,,,128,128
+FEP-0128,Q06-02,Tolovana,US,1,0,5.129,,,,,33,33
+FEP-0129,Q06-03,Circle,US,1,1,3.186,,,,,110,110
+FEP-0130,Q06-04,Fairbanks,US,2,0,30.164,,,,,331,331
+FEP-0131,Q06-05,Richardson,US,1,0,40.423,,,,,0,0
+FEP-0132,Q07-01,Eagle,US,2,1,7.833,,,,,57,57
+FEP-0133,Q07-02,Fortymile,US,2,1,0.419,,,,,58,58
+FEP-0134,Q52-01,Verkhoyan,RU,1,1,15.28,,,,,0,0
+FEP-0135,Q53-01,Verkhne-Yansky,RU,2,1,38.338,,,,,4,4
+FEP-0136,Q53-02,Adychan,RU,1,1,49.689,,,,,3,3
+FEP-0137,Q54-01,Verkhne-Indigirsky,RU,1,1,22.543,,,,,4,4
+FEP-0138,Q56-01,Shamanikho-Stolbov,RU,1,1,22.427,,DM-4520003084,1,22.56,0,0
+FEP-0139,Q57-01,Khetachan,RU,1,1,8.097,,DM-4520003085,1,7.703,0,0
+FEP-0140,Q57-02,Innakh,RU,1,1,12.727,,,,,1,1
+FEP-0141,Q57-03,Visualnin,RU,1,1,13.775,,,,,1,1
+FEP-0142,Q58-01,Aliskerov,RU,1,1,6.749,,DM-4520003088,1,6.968,0,0
+FEP-0143,Q58-02,Stadukhin,RU,1,1,9.326,,DM-4520003089,1,8.897,0,0
+FEP-0144,Q58-03,Bayimka,RU,1,1,13.74,,,,,1,1
+FEP-0145,Q59-01,Chaanay,RU,1,1,3.221,,DM-4520003091,1,3.453,0,0
+FEP-0146,Q59-02,Omrelkai,RU,1,1,8.571,,,,,0,0
+FEP-0147,Q59-03,Otrozhen,RU,1,1,9.885,,,,,1,1
+FEP-0148,Q60-01,Zolotogorsk,RU,1,1,13.42,,,,,0,0
+FEP-0149,R01-01,Iultin,RU,1,1,13.145,,,,,0,0
+FEP-0150,R53-01,Kular,RU,1,1,54.375,,,,,1,1
+FEP-0151,R54-01,Polousnensky,RU,2,1,69.196,,,,,2,2
+FEP-0152,R54-02,Khatynnak-Sala,RU,1,1,11.884,,,,,0,0
+FEP-0153,R58-01,Keperveem,RU,1,1,10.835,,DM-4520003096,1,10.926,0,0
+FEP-0154,R59-01,Northern,RU,1,1,8.166,,,,,0,0
+FEP-0155,R59-02,Perkakay,RU,1,1,8.996,,,,,0,0
+FEP-0156,R59-03,Ichuveem,RU,1,1,17.219,,DM-4520003097,1,16.942,0,0
+FEP-0157,R59-04,Rauchan,RU,1,1,5.979,,DM-4520003098,1,6.151,0,0
+FEP-0158,R60-01,Pegtymel,RU,1,1,4.284,,,,,0,0
+FEP-0159,R60-02,Ryveem,RU,1,1,13.756,,DM-4520003094,1,13.81,0,0
+FEP-0160,R60-03,Kuvet,RU,1,1,7.016,,DM-4520003095,1,7.438,0,0
+FEP-0161,S54-01,Chokurdak,,1,1,17.321,,,,,0,0

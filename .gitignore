@@ -1059,6 +1059,12 @@ __pycache__/
 !/source/occurrences/marble.js
 !/source/occurrences/check_marble.cjs
 
+!/Vugg-Creeks-*.csv
+!/Vugg-Creeks*.json
+!/Vugg-Creeks.md
+!/source/occurrences/creeks.py
+!/source/occurrences/creeks.js
+!/source/occurrences/check_creeks.cjs
 !/Vugg-FarEast-*.csv
 !/Vugg-FarEast.json
 !/Vugg-FarEast.md

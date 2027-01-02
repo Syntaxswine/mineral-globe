@@ -1,5 +1,11 @@
 # Vugg mineral and fluid evidence
 
+## District outlines, Valdez Creek and Baranyevskoe
+
+The [1998 GIS comparison](Vugg-Creeks.md) preserves 215 placer polygons with 158 distinct identifiers and compares 1,079 lode records across editions. Of 161 earlier placer entries, 46 sit outside their own mapped group. The [district coverage screen](Vugg-Creeks-districts.csv) tests core coordinates against those polygons, including secondary locations. Of the 57 groups without a core position inside, two have previously held reference points. The globe offers the remaining 55 through a separate filter. [Two digitized Alaska shaft symbols](Vugg-Creeks-shafts.csv) remain historical evidence outside the core count.
+
+The [Baranyevskoe quartz study](Vugg-Creeks-fluids.csv) supplies three grouped readings. The table lists 30 analyses. [Figure 12a](Vugg-Creeks-bins.csv) appears to count 31. The figure is retained as an audit of the table, with no extra readings inferred. [Five relationships](Vugg-Creeks-growth.csv) preserve the distinction between replacement textures and the authors’ stage interpretation.
+
 ## North Pacific placer districts and Karalveem
 
 The [district comparison](Vugg-FarEast.md) links the 13 Russian MAS records with no core position within 10 km to historical survey districts. Eleven fall within 570 m. The two outliers remain visible as conflicting source positions. Their original MAS coordinates are unchanged. The [separate survey layer](Vugg-FarEast-survey.csv) has 1,079 lode references and 161 placer records. It displays 1,200 of these and keeps [40 under review](Vugg-FarEast-screen.csv). This edition changes no country or working totals.

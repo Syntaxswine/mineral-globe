@@ -1,0 +1,4 @@
+﻿key,sample,analyses,host,hom_C,eutectic_C,ice_C,NaCl_eq_wt_pct,calculated_MPa,source,page,table,row,y_pt
+BAR-1,Bar-5 2/1,6,Quartz,268–250,−45,−0.6...−0.8,1.2–1.1,5.3–3.9,baran.pdf,16,7,1,641
+BAR-2,Bar-5 2/2,13,Quartz,268–256,−49,−0.7,1.2,5.3–4.4,baran.pdf,16,7,2,652
+BAR-3,Bar-5 2/3,11,Quartz,298–226,−27,−0.2...−0.4,0.5–0.4,2.6–8.3,baran.pdf,16,7,3,663

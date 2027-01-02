@@ -1,0 +1,3 @@
+﻿key,shaft,x,y,width,metres_per_px,lat,lon,inside,edge_km,pdf,page,printed,figure
+TAM-1,Upper shaft,1623,396,2103,1.9922,63.18521,-147.44967,1,0.949,valdez.pdf,152,D147,1
+TAM-2,Lower shaft,1487,544,2103,1.9922,63.18257,-147.45509,1,0.826,valdez.pdf,152,D147,1

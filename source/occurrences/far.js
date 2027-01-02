@@ -27,6 +27,7 @@ function farView(focus,{go,repo,pick}){
    }).join(''))
   return head(t.label+' · '+(+t.km).toFixed(far?1:3)+' km')+
    (far?warn('Location conflict. Keep both reported points separate.'):p('District correspondence. Individual workings remain unresolved.'))+
+   (typeof creeksData!=='undefined'?p(go('creeks/areas/'+r.key,'Check 1998 outline')):'')+
    p(esc(t.note))+grid([['MAS row '+t.row,t.archive],['Point type',t.point],['Original angles',t.north+' / '+t.east],['MAS commodity',t.commodity],
    ['1993 key',t.map93],['1997 district',r.number+' · '+r.name],['Digital angles',r.lat_dms+' / '+r.lon_dms],['Major commodities',r.major]])+
    p(go('disc/sites/'+t.key,'Read MAS record')+' · '+surveyLink(t.survey))+
@@ -43,6 +44,7 @@ function farView(focus,{go,repo,pick}){
    p('This survey includes prospects and districts. The plotted position cannot establish a mine entrance, production or current status.')+
    grid([['Survey ID',t.number],['Deposit type',t.model],['Major',t.major],['Minor',t.minor],['Source region',t.source_region||'No region column'],['Map interior',t.interior],
     ['Digital angles',t.lat_dms+' / '+t.lon_dms],['Printed angles',t.print_lat+' / '+t.print_lon],['Decimal degrees',(+t.lat).toFixed(6)+' / '+(+t.lon).toFixed(6)]])+
+   (typeof creeksData!=='undefined'?creekLayer.link(t,go):'')+
    (t.rollover==='1'?warn('The PDF prints 60 minutes. Digital seconds agree with decimal degrees. The map uses the digital value.'):'')+
    (t.outside_sheet==='1'?warn('Outside the nominal map sheet. Check the original map before using this position. A district can cross a sheet boundary.'):'')+
    (t.other_positions?head('Same reported position')+p('A shared coordinate cannot establish identity. ' + t.other_positions.split(' ').map(surveyLink).join(' · ')):'')+

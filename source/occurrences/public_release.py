@@ -202,6 +202,7 @@ manifest=dict(**json.loads((out/'parts.json').read_bytes()),mine_encoding=mine_c
     sud_audits={f.name:sha(f)for f in sorted(Path('../..').glob('Vugg-Sud*'))if f.suffix in ('.json','.csv')},
     lode_audits={f.name:sha(f)for f in sorted(Path('../..').glob('Vugg-Lode*'))if f.suffix in ('.json','.csv')},
     facet_audits={f.name:sha(f)for f in sorted(Path('../..').glob('Vugg-Facet*'))if f.suffix in ('.json','.csv')},
+    creeks_audits={f.name:sha(f)for f in sorted(Path('../..').glob('Vugg-Creeks*'))if f.suffix in ('.json','.csv')},
     far_audits={f.name:sha(f)for f in sorted(Path('../..').glob('Vugg-FarEast*'))if f.suffix in ('.json','.csv')},
     taimyr_audits={f.name:sha(f)for f in sorted(Path('../..').glob('Vugg-Taimyr*'))if f.suffix in ('.json','.csv')},
     disc_audits={f.name:sha(f)for f in sorted(Path('../..').glob('Vugg-Disc*'))if f.suffix in ('.json','.csv') and (f.name=='Vugg-Disc.json'or f.name.startswith('Vugg-Disc-'))},
