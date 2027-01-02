@@ -1,0 +1,9 @@
+key,number,kind,Th_C,salinity_wt_NaCl_eq
+F1,1,Brine,325-360,36-38
+F2,2,Brine,295-340,37-41
+F3,3,Brine,315-370,34-40
+F4,4,Brine,280-310,35-38
+F5,5,Brine,290-320,39
+F6,6,Vapour,380-410,14-16
+F7,7,Vapour,395-440,7-16
+F8,8,Vapour,410,13

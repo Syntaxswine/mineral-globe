@@ -1,5 +1,11 @@
 # Vugg mineral and fluid evidence
 
+## King Edward Cove and Los Pelambres
+
+[Survey locations, samples and fluid evidence](Vugg-Cove.md) distinguishes two prior extraction areas in South Georgia from six other investigation areas. The separate Chilean study compares five catalogue positions and retains the 35.90 km disagreement. It maps 22 dated sample positions for 26 age determinations. Eight local vein relationships and eight fluid assemblages are indexed separately. No individual fluid population has been assigned an age from those samples. No recipe changes follow.
+
+The core index still contains 781,907 records. The new survey and date markers belong to the supplementary layers. The link test now checks every core ID against the published reader.
+
 ## Saudi mineral inventory and Taiwan quartz
 
 [Survey and inclusion evidence](Vugg-Shield.md) keeps 1,946 Saudi inventory rows at 1,812 numeric positions separate from the baseline. The 2016 report labels nine of these as mines or quarries, including one abandoned quarry. Three coordinate pairs and six other listings remain off map. Taiwan's 112 district rights include 17 printed end dates before the register date. All lack point coordinates.
@@ -232,7 +238,7 @@ The e-Qazyna extraction register has its own layer. Of 247 objects, 169 have scr
 
 [Norwegian workings, the Frøyså field test and the Vannareid veins](Vugg-NGU.md). The two NGU exports supply 17,993 point rows. The public globe adds 9,121 aggregate and 2,830 mineral working records. [Source files](Vugg-NGU-sources.csv) and [replay instructions](Vugg-NGU.md#replay) cover the inventory, 54 patterns, 159 comparisons, 13 growth observations, 486 bulk inclusion fields and 14 microthermometric groups. These additional study tables retain their own counts and uncertainty flags.
 
-[Italian mines, Val Malenco and the Realmonte brines](Vugg-GeMMA.md). ISPRA GeMMA contributes 2,966 mapped references and 43 held rows. The Italian screen covers all 54 patterns. The chemistry reader separates 413 physical thesis rows from the subsequent calculations in the literature. These records do not change the mineral network, recipe chemistry or original pair controls. [South Georgia](Vugg-Plata.md#the-quarry-and-the-football-pitch) remains without a resolved quarry position.
+[Italian mines, Val Malenco and the Realmonte brines](Vugg-GeMMA.md). ISPRA GeMMA contributes 2,966 mapped references and 43 held rows. The Italian screen covers all 54 patterns. The chemistry reader separates 413 physical thesis rows from the subsequent calculations in the literature. These records do not change the mineral network, recipe chemistry or original pair controls. [Prince Olav Harbour](Vugg-Plata.md#the-quarry-and-the-football-pitch) remains unresolved. [King Edward Cove](Vugg-Cove.md) supplies two separate survey locations.
 
 [Federal mine references and the Dufferin inclusion tests](Vugg-OAM.md). Check 8,771 Canadian inventory rows against both languages and map services. Keep 121 on hold, plot 8,647 in Canada and three in Alaska. Of 159 original assemblage pairs, only Dwyer and Little Cardiff Lake have inventory references within 1 km of each member. Outside the 54, compare 129 microthermometry, 58 Raman and 116 laser rows from Dufferin. The [median bounds](Vugg-OAM-bounds.csv) and [Na comparisons](Vugg-OAM-sodium.csv) preserve detection limits. Contains information licensed under the Open Government Licence – Canada.
 
@@ -1210,7 +1216,7 @@ For example, 511 Puerto Rico interiors have United States labels and six have ex
 
 **Brunei.** [Brooketon Colliery](Vugg-Brunei.md) has one approximate area marker by the Muara roundabout. The reserve number is provisional. The [comparison](Vugg-Brunei-area.csv) records the physical separation and area difference. We keep coal sales and exports outside the mine production series. The Malaysian Raman, heating and growth records in the same release concern separate geological systems.
 
-**Search priorities.** Four reference labels have no rows in any of the three views. They are Bouvet Island (BV), Heard Island and McDonald Islands (HM), South Georgia and the South Sandwich Islands (GS) and the Holy See (VA). The [La Turbie boundary review](#monaco-and-la-turbie) adds Monaco (MC) as a fifth priority. [Matapu](Vugg-Matapu.md) puts Wallis and Futuna (WF) in both inventory and map views. All areas with yearbook evidence now have some independent source coverage, although the individual listings may still lack positions. No view establishes country completeness. A zero says nothing about extraction history.
+**Search priorities.** Four reference labels have no rows in any of the three views. They are Bouvet Island (BV), Heard Island and McDonald Islands (HM), South Georgia and the South Sandwich Islands (GS) and the Holy See (VA). The [La Turbie boundary review](#monaco-and-la-turbie) adds Monaco (MC) as a fifth priority. The [King Edward Cove survey](Vugg-Cove.md) now supplies separate working evidence for GS. BV, HM, VA and MC remain the priorities for that search. [Matapu](Vugg-Matapu.md) puts Wallis and Futuna (WF) in both inventory and map views. All areas with yearbook evidence now have some independent source coverage, although the individual listings may still lack positions. No view establishes country completeness. A zero says nothing about extraction history.
 
 #### Prince Olav Harbour quarry in South Georgia
 

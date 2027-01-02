@@ -7,6 +7,7 @@ import base64
 import csv
 import gzip
 import hashlib
+import re
 import json
 from collections import Counter
 from pathlib import Path
@@ -58,6 +59,13 @@ def verify_public(original=False):
     assert len(rows)+len(data['extra'])==manifest['positions']==782457
     assert sum(r[3] not in ('United States','') for r in rows.values())==manifest['non_US']==600748
     assert 'LAC-288' not in rows and 'QCN-6504' in rows
+    # Exercise the actual shipped route against every published core ID.
+    route = (BASE/'mines.js').read_text(encoding='utf-8').split('const id=/^#mine',1)[1].split('/.exec',1)[0]
+    assert ('const id=/^#mine'+route+'/.exec').encode() in (ROOT/'index.html').read_bytes()
+    match = re.compile('^#mine'+route).fullmatch
+    for key in rows:
+        result = match('#mine/'+key)
+        assert result and result[1]==key,key
     import check_minex, check_butte
     check_minex.verify(data,rows,manifest,original)
     check_butte.verify(original)
@@ -111,6 +119,8 @@ def verify_public(original=False):
     vohy.verify(data,rows,manifest,original)
     import nile
     nile.verify(data,rows,manifest,original)
+    import cove
+    cove.verify(data,rows,manifest,original)
     import shield
     shield.verify(data,rows,manifest,original)
     import kwekwe

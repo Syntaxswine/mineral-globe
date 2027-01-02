@@ -31,6 +31,7 @@ function shieldView(d,{anchor,go,p,h,grid,warn,svg,txt,line,teal,gold,to,nav,rep
    (t.source==='I442'&&+t.row>=3?warn('Historical titanium list. The 2009 MODS notes include iron, tungsten and fluorite classifications.'):'')+
    (t.source==='M466'?p('Centre of a prospect area. Multiple identifiers may share one position.'):'')+
    (+t.clipped?warn(t.clipped+' word boxes in this row extend beyond the PDF page. The archive includes the full text layer.'):'')+
+   (t.key==='M59-24'?p(to('archive','H4','Japanese mission · JGM-A-1')):'')+
    (others.length?h('Same number string or coordinates')+survey(others):'')+
    (near.length?h('Within one kilometre')+near.map(q=>p(nearby(q)+' · '+esc(q.record)+' · '+q.m+' m')).join('')+p('Distance alone cannot establish identity.'):'')+
    p('A 2016 listing gives no assurance of present operation. '+to('countries','SA','Saudi coverage')+' · '+file('mods','All rows')+' · '+file('near','Distances'))

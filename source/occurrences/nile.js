@@ -27,18 +27,21 @@ const nileLayer=(()=>{
   prepared=d
   return d
  }
- const tab=t=>t.source&&t.code==='SA'?'mods':t.site?.startsWith('NIL-Z')?'gold':t.feature?'names':t.code==='UG'?'marks':'stations'
+ const tab=t=>t.site?.startsWith('NIL-Q')?'quarries':/^NIL-(Zr|Mo)/.test(t.site)?'dates':t.source&&t.code==='SA'?'mods':t.site?.startsWith('NIL-Z')?'gold':t.feature?'names':t.code==='UG'?'marks':'stations'
  function add(dest,rows){
   const d=prepare()
   visible.length=0
   const zw=typeof kweData!=='undefined'?kweData.gold:[]
   const nearCore=new Set(zw.length?kweData.near.filter(r=>r.kind==='Baseline').map(r=>r.gold):[])
   const sa=typeof shieldData!=='undefined'?shieldData.mods:[]
-  for(const list of [d.names,d.marks,d.stations,zw,sa])for(const t of list){
+  const {quarries=[],dates=[]}=typeof coveData!=='undefined'?coveData:{}
+  for(const list of [d.names,d.marks,d.stations,zw,sa,quarries,dates])for(const t of list){
    if(!t.site)continue
    if(list===zw)t.unmatched=!nearCore.has(t.key)
    if(list===sa){t.commodity=t.field||t.subject;t.description=[t.mods,t.alias,t.status].join(' ')}
-   const type=list===sa?t.status||'Mineral inventory':list===zw?'Historical gold record':d.type.get(t.feature)|| (t.code==='UG'?'Occurrence symbol':'Rock station')
+   if(list===dates)t.description='Los Pelambres '+t.unit
+   if(list===quarries)t.description='King Edward Cove '+t.terrain
+   const type=list===quarries?'Prior extraction':list===dates?'Dated sample':list===sa?t.status||'Mineral inventory':list===zw?'Historical gold record':d.type.get(t.feature)|| (t.code==='UG'?'Occurrence symbol':'Rock station')
    const name=d.areasByCode.get(t.code).name
    t.words=[t.site,t.name,t.ascii,t.commodity,t.description,name,t.feature,type].join(' ')
    visible.push(t);dest.set(t.site,t)
@@ -47,6 +50,8 @@ const nileLayer=(()=>{
  }
  function passes(t,v){
   if(!t?.site?.startsWith('NIL-'))return false
+  if(t.site.startsWith('NIL-Q'))return v==='dNIgs'
+  if(/^NIL-(Zr|Mo)/.test(t.site))return v==='dNIage'
   if(tab(t)==='mods')return v==='dNIsa'||v==='dNIwork'&&['Mine','Quarry','Abandoned quarry'].includes(t.status)
   if(t.site.startsWith('NIL-Z'))return v==='dNIz'||v==='dNInew'&&t.unmatched
    if(!t.feature)return t.code==='UG'?(v==='dNIu'||v==='dNIw'&&t.commodity==='Wolfram'):v==='dNIk'
@@ -61,7 +66,7 @@ const nileLayer=(()=>{
   const d=prepare()
   return '<h3>'+esc(t.name)+'</h3><p>'+esc(d.areasByCode.get(t.code).name+' · '+t.key)+'</p>'+
    '<p>'+esc(t.feature?'GeoNames · '+d.type.get(t.feature)+' · '+(t.commodity||'Commodity unspecified')+'. Activity and identity unverified.':
-     tab(t)==='mods'?'2016 · '+(t.status||'Inventory row')+' · '+(t.field||t.subject)+'. Current activity unverified.':t.code==='ZW'?'Blenkinsop · JCU. Historical gold record. No printed mine name or shaft.':t.code==='UG'?'Uganda survey symbol. Positions are approximate.':'Kapoeta rock station. Gold extraction is unconfirmed at this point.')+'</p>'+
+     tab(t)==='quarries'?'King Edward Cove · prior extraction. Approximate site.':tab(t)==='dates'?t.commodity+' age · '+t.unit+'. Sample position only.':tab(t)==='mods'?'2016 · '+(t.status||'Inventory row')+' · '+(t.field||t.subject)+'. Current activity unverified.':t.code==='ZW'?'Blenkinsop · JCU. Historical gold record. No printed mine name or shaft.':t.code==='UG'?'Uganda survey symbol. Positions are approximate.':'Kapoeta rock station. Gold extraction is unconfirmed at this point.')+'</p>'+
    (t.feature?'<p>'+link('https://www.geonames.org/'+t.key.slice(1)+'/','GeoNames')+' · '+link('https://creativecommons.org/licenses/by/4.0/','CC BY 4.0')+'</p>':'')+
    '<button class="mineAction" data-sh="nile/'+tab(t)+'/'+t.key+'">Inspect evidence ↗</button>'
  }
@@ -124,6 +129,7 @@ function nileView(focus,{go,pick,repo}){
    (r.length?bars([['Mapped in this layer',t.mapped,t.hits,teal],['No core point within 1 km',t.outside,t.mapped,gold],['Commodity in code',t.commodity,t.mapped,teal]].filter(v=>+v[2])):warn('No matching mining feature codes here. Workings may still exist.'))+
    grid([['Names checked',a.rows],['Quarries shown',t.quarries],['Held',t.held],['Previously reviewed',t.legacy],['Core rows',t.existing],['Unplaced core IDs',t.unplaced]])+
    p('Ten feature codes checked. Held rows include earlier reviews and area labels. Layers can overlap. A missing commodity stays unknown.')+
+   (cv?cv.coverage(t.key):'')+
    (sh?sh.coverage(t.key):'')+
    (t.key==='ZW'&&zw?zw.coverage():'')+
    (t.key==='UG'?p(anchor('ugminerals','442 survey symbols')+' · '+to('marks','U098','Kirwa comparison')):'')+
@@ -244,7 +250,9 @@ function nileView(focus,{go,pick,repo}){
  }
  const zw=typeof kweData!=='undefined'?kwekweView(kweData,{anchor,go,p,h,grid,warn,svg,txt,line,teal,gold,to,nav,bars,repo}):null
  const sh=typeof shieldData!=='undefined'?shieldView(shieldData,{anchor,go,p,h,grid,warn,svg,txt,line,teal,gold,to,nav,repo}):null
+ const cv=typeof coveData!=='undefined'?coveView(coveData,{anchor,go,p,h,grid,warn,svg,txt,line,teal,gold,to,nav,repo}):null
  const tabs={
+  ...cv?.tabs,
   ...sh?.tabs,
   ...zw?.tabs,
   countries:['Coverage',d.countries,t=>t.name,countries,'ZW'],
@@ -268,7 +276,7 @@ function nileView(focus,{go,pick,repo}){
   '<section id="niPanel"><h3>Mine names & field evidence</h3><nav>'+Object.entries(tabs).map(([k,[title]])=>jump(k,title,k===tab)).join('')+'</nav>'+
   (scoped?p(esc(d.areasByCode.get(id).name)+' · '+to('names','N231089','Clear country filter')):'')+'<label>Find in '+heading+'<input type="search" id="niFind" placeholder="ID, place, material or sample"></label>'+
   '<div id="niChoose"></div><nav style="justify-content:space-between"><button class="inlineButton" id="niPrev">← Previous</button><button class="inlineButton" id="niNext">Next →</button></nav><div id="niRead"></div>'+
-  (sh&&sh.tabs[tab]?sh.sources():zw&&zw.tabs[tab]?zw.sources():p(link(repo+'Nile.md','Methods and limits')+' · '+file('sources','Source files')+' · '+file('pages','Page hashes')))+'</section>'
+  (cv&&cv.tabs[tab]?cv.sources():sh&&sh.tabs[tab]?sh.sources():zw&&zw.tabs[tab]?zw.sources():p(link(repo+'Nile.md','Methods and limits')+' · '+file('sources','Source files')+' · '+file('pages','Page hashes')))+'</section>'
  let filtered=list
  function draw(i){
   const t=filtered[i],prev=$('niPrev'),next=$('niNext')

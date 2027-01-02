@@ -21,8 +21,8 @@
       "sha256": "064d02266b6d415606a26413c9c63806dceca4b79ad9ea2d1c361a75c60b116b"
     }
   ],
-  "offline_sha256": "4c0ebaf78176b5b1eb52afebfe312aba313ffe8104f58ce5f4d131d68feff639",
-  "offline_bytes": 162336416,
+  "offline_sha256": "f63d762c5134af9dbe64c3efc00ffaffc0519e92ce0138cb36cbef1dc7a9ca2d",
+  "offline_bytes": 162367255,
   "download_page_sha256": "396389c02dc07b18a1de6232b6c280a5c07967e08f8ad6e7930ff0dfee1da726",
   "mine_encoding": "point-columns-1",
   "logical_mines_sha256": "caa01050c0ede97a72c31530a4b69d3790c08b82e28f5339f228b2a1403272c2",
@@ -2071,7 +2071,7 @@
       "staged": 245
     }
   },
-  "archive_sha256": "9b6002274272062dc99e24cca45d2ea575910c87287208c8267419e56dd984cd",
+  "archive_sha256": "e624b7789bbbf6bf2595f227e4b47773e5476c79690d88b5be36cad2b27fa5a5",
   "payload_sha256": {
     "mines.gz": "962a3e8a743e5655e3a67a5b73174e5d7133d4466b438b1e0724d1df0ada3e47",
     "network.gz": "39c6d88ba6fa856bc14112267292638eba2f4384bb1fc505f109eb8d593ce804",
@@ -2544,5 +2544,27 @@
     "Vugg-Shield-sources.csv": "094815e7b8f76a921512d128d6d6fcde6e039457edcd4afc27cc3ba6a1ac34eb",
     "Vugg-Shield-thermal.csv": "f07c0eeb9cee01b3c86b38a06cfe743122d1418fb179dfb269399b6626a9b2a2",
     "Vugg-Shield.json": "1bd7b7230d990b2f9328faf0b0166232d7a2797cb42399a1ba1cd04198c6e112"
+  },
+  "cove_audits": {
+    "Vugg-Cove-ages.csv": "7a9ceb706dab71be5c3fa3874eff1504b4aadd7e0993f7d72c3f91e5382892ac",
+    "Vugg-Cove-archive.csv": "c66916d015256ba571ceb8bf7ce8667d85d086f2643b144db0ac8a2782d57e02",
+    "Vugg-Cove-balance.csv": "4a3def6addcd22608f0ea4f2dd1ba9f212d5d2ef5fedfc5c27532734aa2fd7f4",
+    "Vugg-Cove-checks.csv": "3ed0f7ea49f6423784518e7aab01484355c82329cbca420cc8fd6cc3c9466cd4",
+    "Vugg-Cove-coast.csv": "45867c31cc197538aaaaeb5a725f515175dc439f277df582f30ce176cb0602c3",
+    "Vugg-Cove-cuts.csv": "587e57d9d54b2648c6ddbd5c1ea7ed14e7698292aadfec35a29018ffbcc89462",
+    "Vugg-Cove-dates.csv": "049d803173297e3aadaaa439f94a9289b85a210ed34e772f1b2d792143f7d22e",
+    "Vugg-Cove-distances.csv": "27bbcb408e6ff6ffef6ae3ce87305dfdeee8ad8cecf14b4d0f02cf619b9acad5",
+    "Vugg-Cove-fia.csv": "4fede918dd4b08579c030401fbbb8c7d307e3d1526adb1ea562b8b021274ecb6",
+    "Vugg-Cove-latin.csv": "1be6c3d49db1df324b637f96b95dcdd6fd2de29b06536ac838c24ce32c1db315",
+    "Vugg-Cove-links.csv": "5c40991eea0e5f30eac6b9d68184ee8f9d59d429f3f3a6e47d090c7b759f684c",
+    "Vugg-Cove-living.csv": "8d41339cda6a70a1ec7cc1c128210693d3f0419c0913b75e3b4066ebee94adfa",
+    "Vugg-Cove-marks.csv": "0b57e2749b577b3669e9e9ea145a93a9307c0a4b6af0db8ace8e08156e1248e6",
+    "Vugg-Cove-pages.csv": "dc74f1b836c80afbf4e3909be8593c0956e82b2dbca7a027c7c3d596b02822a0",
+    "Vugg-Cove-photos.csv": "8eec6b3455c8a01f04c5485837a701cfac844199a3c6775b1bf804451fc0236c",
+    "Vugg-Cove-printed.csv": "0a9d06f3ae0369936ab6fdf17bd9dd7628699b1b7ff263c6cea9bc6296cdd676",
+    "Vugg-Cove-quarries.csv": "d357d03a62abfa691a2ebde6099f5b760ae187a026d24ec250690d4bab2b9e81",
+    "Vugg-Cove-sources.csv": "a5d382a4200f2f2286273dcdbb776bab71c759b3b6499803dba72acdc8555ea5",
+    "Vugg-Cove-trials.csv": "0ebd1670a2d51604247f745553093b4a2b2bb5a39752f10a5d1725dde5132e47",
+    "Vugg-Cove.json": "971b1c0064444931f68dc1173ad61634790c7c3d0bfe8350377b9d9681ff80fc"
   }
 }

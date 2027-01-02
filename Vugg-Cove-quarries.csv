@@ -1,0 +1,9 @@
+key,code,name,page,terrain,commodity,visit,plan,note,x,y,anchor,lon,lat,site
+Q1,GS,Track fan,210,Alluvial fan,"Scree, sand, gravel and cobbles",1st choice,Preferred,Evidence of earlier removal at the west edge. Fine-grained metasediment inferred. The 2020 account gives no site number.,535,170,P4,-36.50075000,-54.27976667,NIL-Q1
+Q2,GS,Grytviken track,214,Scree,Scree near bedrock,Excluded,Backup,The visit describes previous extraction almost to bedrock and rejects further work. The later plan retains a small reserve option.,454,154,,-36.5042535,-54.2795960,NIL-Q2
+Q3,GS,Southwest slope,214,Moraine,"Sand, gravel and cobbles",Backup,Outside final pair,Reinstated disturbance. A disturbed surface alone does not establish an earlier quarry.,96,374,P6,-36.51551667,-54.28351667,
+Q4,GS,Wharf beach,218,Beach,Sand with little gravel,Excluded,Outside final pair,Hydrocarbons observed. The trial line runs along the beach and is distinct from the wharf foundation tests.,784,308,,-36.4947049,-54.2821886,
+Q5,GS,Gull Lake dam,218,Moraine,Brown sand with little gravel,Excluded,Outside final pair,Three holes on the natural dam produced too little coarse material.,169,508,,-36.5125000,-54.2855556,
+Q5b,GS,West end of dam,219,Scree,Angular cobbles over sand and gravel,Backup,Outside final pair,Tests at the accessible east end of the slope may be unrepresentative. One image position is far closer to Q3.,110,465,P9,-36.51556667,-54.28513333,
+Q6,GS,Church moraine,222,Moraine,"Sand, gravel and cobbles",2nd choice,Outside final pair,"Wet ground prevented a third hole. This football pitch is at Grytviken, a separate locality from Prince Olav Harbour.",234,174,P15,-36.51175000,-54.27971667,
+Q7,GS,Station hinterland,225,Walkover,Material unknown,Excluded,Outside final pair,Vegetated ground and former barracks reviewed on foot. No physical test or extraction established.,863,307,,-36.4924190,-54.2821717,

@@ -214,6 +214,7 @@ manifest=dict(**json.loads((out/'parts.json').read_bytes()),mine_encoding=mine_c
     vohy_audits={f.name:sha(f)for f in sorted(Path('../..').glob('Vugg-Vohy*'))if f.suffix in ('.json','.csv')},
     kwekwe_audits={f.name:sha(f)for f in sorted(Path('../..').glob('Vugg-Kwekwe*'))if f.suffix in ('.json','.csv')},
     shield_audits={f.name:sha(f)for f in sorted(Path('../..').glob('Vugg-Shield*'))if f.suffix in ('.json','.csv')},
+    cove_audits={f.name:sha(f)for f in sorted(Path('../..').glob('Vugg-Cove*'))if f.name=='Vugg-Cove.json' or (f.name.startswith('Vugg-Cove-') and f.suffix=='.csv')},
     nile_audits={f.name:sha(f)for f in sorted(Path('../..').glob('Vugg-Nile*'))if f.suffix in ('.json','.csv')},
     tagu_audits={f.name:sha(f)for f in sorted(Path('../..').glob('Vugg-Tagu*'))if f.suffix in ('.json','.csv')},
     mekong_audits={f.name:sha(f)for f in sorted(Path('../..').glob('Vugg-Mekong*'))if f.suffix in ('.json','.csv')},

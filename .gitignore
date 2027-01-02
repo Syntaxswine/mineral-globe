@@ -1127,6 +1127,9 @@ __pycache__/
 !/Vugg-Nile.md
 !/Vugg-Kwekwe*.csv
 !/Vugg-Kwekwe.md
+!/Vugg-Cove-*.csv
+!/Vugg-Cove.md
+!/Vugg-Cove.json
 !/Vugg-Shield*.csv
 !/Vugg-Shield.md
 !/Vugg-Shield.json
@@ -1134,6 +1137,8 @@ __pycache__/
 !/Vugg-Nile.json
 !/source/occurrences/nile.py
 !/source/occurrences/kwekwe.py
+!/source/occurrences/cove.py
+!/source/occurrences/cove.js
 !/source/occurrences/shield.py
 !/source/occurrences/shield.js
 !/source/occurrences/kwekwe.js
