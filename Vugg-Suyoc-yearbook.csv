@@ -22,30 +22,30 @@ PHL0047,Mabatas gold mine,Gran Consolidated Mining Inc.,"Mt. Diwata, Davao de Or
 PHL0048,Siana gold mine,Greenstone Resources Corp.,"Tubod, Surigao del Norte Province",FAC_PHL0048_01 FAC_PHL0048_02,Gold · Silver,IPP-PHL040,,Core position,
 PHL0049,Sangilo gold mine,Itogon-Suyoc Resources Inc. (ISRI),"Itogon, Benguet Province",FAC_PHL0049_01 FAC_PHL0049_02,Gold · Silver,,,Open,
 PHL0050,Victoria gold mine,Lepanto Consolidated Mining Co.,"Mankayan, Benguet Province",FAC_PHL0050_01,Gold,,PHX-1,Related only,Victoria has its own identity. No separate entrance in this study.
-PHL0051,Co-O gold mine in Rosario Bunawan,Philsaga Mining Corp.,"Rosario Bunawan, Agusan del Sur Province",FAC_PHL0051_01 FAC_PHL0051_02,Gold · Silver,,,Open,
+PHL0051,Co-O gold mine in Rosario Bunawan,Philsaga Mining Corp.,"Rosario Bunawan, Agusan del Sur Province",FAC_PHL0051_01 FAC_PHL0051_02,Gold · Silver,,Q-PMC,Related only,Philsaga and both municipalities agree. The 2015 map also lists 299 in this area.
 PHL0053,Balabag gold-silver mine,TVI Resource Development Philippines Inc.,"Bayog, Zamboanga del Sur Province",FAC_PHL0053_01 FAC_PHL0053_02,Gold · Silver,,,Open,
 PHL0055,Mine in Vitali,Atro Mining-Vitali Inc.,"Vitali, Zamboanga del Sur Province",FAC_PHL0055_01,Iron ore,,,Open,
 PHL0056,Camachin iron mine,Ore Asia Mining and Development Corp.,"Dona Remedios Trinidad, Bulacan Province",FAC_PHL0056_01,Iron ore,GIO-100000128750,,Core position,
 PHL0057,Mine in San Pedro,MacArthur Iron Projects Corp.,"San Pedro, MacArthur, Leyte Province",FAC_PHL0057_01,Iron ore,,,Open,
 PHL0062,Dinagat chromite-nickel mine,AAM-PHIL Natural Resources Exploration and Development Corp.,"Loreto, Dinagat Islands Province",FAC_PHL0062_01,Nickel,,,Open,
-PHL0063,Urbiztondo nickel mine,Adnama Mining Resources Inc.,"Claver, Surigao del Norte Province",FAC_PHL0063_01,Nickel,,,Open,
-PHL0064,Agata nickel laterite mine,Agata Mining Ventures Inc.,"Tubay, Agusan del Norte Province",FAC_PHL0064_01,Nickel,,,Open,
+PHL0063,Urbiztondo nickel mine,Adnama Mining Resources Inc.,"Claver, Surigao del Norte Province",FAC_PHL0063_01,Nickel,,Q-AMRI,Related only,Adnama and Claver agree. No confirmation of the Urbiztondo name here.
+PHL0064,Agata nickel laterite mine,Agata Mining Ventures Inc.,"Tubay, Agusan del Norte Province",FAC_PHL0064_01,Nickel,,Q-AMVI,Operation,Agata and Tubay agree. The agreement covers three municipalities.
 PHL0065,Santa Cruz nickel mine,Benguet Resources Management Corp. (BRMC),"Santa Cruz, Zambales Province",FAC_PHL0065_01,Nickel,,,Open,
-PHL0067,Cagdianao nickel mine,Cagdianao Mining Corp.,"Valencia, Dinagat Islands Province",FAC_PHL0067_01,Nickel,,,Open,
+PHL0067,Cagdianao nickel mine,Cagdianao Mining Corp.,"Valencia, Dinagat Islands Province",FAC_PHL0067_01,Nickel,,Q-CMC,Operation,Cagdianao operator and Dinagat. The similarly named Claver operation is separate.
 PHL0068,Carrascal nickel mine,Carrascal Nickel Corp.,"Bon-ot, Carrascal, Surigao del Sur Province",FAC_PHL0068_01,Nickel,IPP-PHL027,,Core position,
-PHL0069,CPC nickel mine,Century Peak Corp.,"Loreto, Dinagat Islands Province",FAC_PHL0069_01,Nickel,,,Open,
-PHL0070,CPC Parcel II (Rapid City) Mine,Century Peak Corp.,"Panamaon, Loreto, Dinagat Islands Province",FAC_PHL0070_01,Nickel,,,Open,
+PHL0069,CPC nickel mine,Century Peak Corp.,"Loreto, Dinagat Islands Province",FAC_PHL0069_01,Nickel,,Q-CPC-NMP,Related only,Two Century Peak projects include Loreto. The generic name cannot distinguish them.
+PHL0070,CPC Parcel II (Rapid City) Mine,Century Peak Corp.,"Panamaon, Loreto, Dinagat Islands Province",FAC_PHL0070_01,Nickel,,Q-CPC-P2MP,Operation,Century Peak and Parcel II agree. The Rapid City alias needs another source.
 PHL0071,Toronto Narra Mine,Citinickel Mines and Development Corp.,Palawan Province,FAC_PHL0071_01,Nickel,IPP-PHL095,,Core position,
 PHL0072,Pulot Sofronio nickel mine,Citinickel Mines and Development Corp.,Palawan Province,FAC_PHL0072_01,Nickel,IPP-PHL092,,Core position,
-PHL0073,Adlay nickel mine,CTP Construction and Mining Corp.,"Adlay, Carrascal, Surigao del Sur Province",FAC_PHL0073_01,Nickel,,,Open,
-PHL0074,Dahican nickel mine,CTP Construction and Mining Corp.,"Mindanao, Surigao del Sur Province",FAC_PHL0074_01,Nickel,,,Open,
+PHL0073,Adlay nickel mine,CTP Construction and Mining Corp.,"Adlay, Carrascal, Surigao del Sur Province",FAC_PHL0073_01,Nickel,,Q-CTPCMC-Adlay,Operation,Project and operator named together.
+PHL0074,Dahican nickel mine,CTP Construction and Mining Corp.,"Mindanao, Surigao del Sur Province",FAC_PHL0074_01,Nickel,,Q-CTPCMC-Dahican,Operation,Project and operator named together.
 PHL0075,Isabela nickel mine,Dinapigue Mining Corp.,"Dimaluade, Dinapigue, Isabela Province",FAC_PHL0075_01,Nickel,IPP-PHL008,,Core position,
 PHL0076,Homonhon Mine,Emir Mineral Resources Corp.,"Homonhon Island, Guiuan, Eastern Samar Province",FAC_PHL0076_01,Nickel,,,Open,
 PHL0077,Eramen Santa Cruz Mine,Eramen Minerals Inc.,"Santa Cruz, Zambales Province",FAC_PHL0077_01,Nickel,,,Open,
-PHL0078,Cagdianao nickel mine,Platinum Group Metals Corp.,"Claver, Surigao del Norte Province",FAC_PHL0078_01,Nickel,,,Open,
-PHL0079,Tagana-an nickel mine,Hinatuan Mining Corp.,"Hinatuan Island, Surigao del Norte Province",FAC_PHL0079_01,Nickel,,,Open,
+PHL0078,Cagdianao nickel mine,Platinum Group Metals Corp.,"Claver, Surigao del Norte Province",FAC_PHL0078_01,Nickel,,Q-PGMC,Related only,Claver operator. The survey name alone cannot identify a specific Cagdianao working.
+PHL0079,Tagana-an nickel mine,Hinatuan Mining Corp.,"Hinatuan Island, Surigao del Norte Province",FAC_PHL0079_01,Nickel,,Q-h23,Agreement only,"Official name, operator and island. Contains three references under every tested conversion. The barangay layer differs."
 PHL0080,Ipilan nickel mine,Ipilan Nickel Corp.,"Saamin, Quezon, Palawan Province",FAC_PHL0080_01,Nickel,,,Open,
-PHL0081,Libjo nickel laterite mine,Libjo Mining Corp.,"Lone, Dinagat Islands Province",FAC_PHL0081_01,Nickel,,,Open,
+PHL0081,Libjo nickel laterite mine,Libjo Mining Corp.,"Lone, Dinagat Islands Province",FAC_PHL0081_01,Nickel,,Q-LMC,Related only,"Common operator and Libjo. The yearbook lists Lone, the bureau lists Osmeña and Plaridel."
 PHL0082,LNL AM Santa Cruz Mine,LNL Archipelago Mineral Inc.,"Santa Cruz, Zambales Province",FAC_PHL0082_01,Nickel,,,Open,
 PHL0083,Pantukan nickel laterite mine,Kafugan Mining Inc.,"Lobo, Surigao del Sur Province",FAC_PHL0083_01,Nickel,,,Open,
 PHL0084,Cantilan nickel mine,Marcventures Mining and Development Corp.,"Cantilan, Surigao del Sur Province",FAC_PHL0084_01,Nickel,IPP-PHL026,,Core position,
@@ -54,12 +54,12 @@ PHL0086,Homonhon Mine,Verum Terra Geosciences Inc.,"Homonhon Island, Guiuan, Eas
 PHL0087,Banaybanay nickel laterite mine,ARC Nickel Resources Inc.,"Banaybanay, Davao Oriental Province",FAC_PHL0087_01,Nickel,,,Open,
 PHL0088,Shangfil nickel-chromite mine,Shangfil Mining & Trading Corp.,"Bolitoc, Santa Cruz, Zambales Province",FAC_PHL0088_01,Nickel,,,Open,
 PHL0089,H.Y. nickel-chromite mine,Sinosteel Philippines H.Y. Mining Corp.,"Loreto, Dinagat Islands Province",FAC_PHL0089_01,Nickel,IPP-PHL033,,Core position,
-PHL0090,Tubay nickel mine,SR Metals Inc.,"Tubay, Agusan del Norte Province",FAC_PHL0090_01,Nickel,,,Open,
+PHL0090,Tubay nickel mine,SR Metals Inc.,"Tubay, Agusan del Norte Province",FAC_PHL0090_01,Nickel,,Q-SRMI,Related only,SR Metals has multiple historical titles in Tubay.
 PHL0091,SRMI-VBMC Dinagat Mine,SR Metals Inc.,"Tubajon, Dinagat Islands Province",FAC_PHL0091_01,Nickel,,,Open,
 PHL0092,Santa Cruz-Candelaria nickel mine,Zambales Diversified Metals Corp.,Zambales Province,FAC_PHL0092_01,Nickel,IPP-PHL058,,Core position,
 PHL0142,Pujada nickel mine,Hallmark Mining Corp.,"Mati, Davao Oriental Province",FAC_PHL0142_01,Nickel,,,Open,
 PHL0143,Legazpi nickel mine,Norteeste Corp.,"Malinao, Tubajon, Dinagat Islands Province",FAC_PHL0143_01,Nickel,,,Open,
-PHL0144,Palhi nickel mine,Oriental Vision Mining Philippines Corp.,"Malinao, Tubajon, Dinagat Islands Province",FAC_PHL0144_01,Nickel,,,Open,
+PHL0144,Palhi nickel mine,Oriental Vision Mining Philippines Corp.,"Malinao, Tubajon, Dinagat Islands Province",FAC_PHL0144_01,Nickel,,Q-OVMPC,Related only,Oriental Vision and Tubajon are compatible. No Palhi working named.
 PHL0029,Mine in Baao,Orophil Stonecraft Inc.,"Baao, Camarines Sur Province",FAC_PHL0029_01,Perlite,,,Open,
 PHL0030,Mine in Legazpi,UBS Marketing Corp.,"Legazpi, Albay Province",FAC_PHL0030_01,Perlite,,,Open,
 PHL0115,Quarry in San Ildefonso,Eagle Cement Corp.,"San Ildefonso, Bulacan Province",FAC_PHL0115_01,"Stone, crushed",,,Open,

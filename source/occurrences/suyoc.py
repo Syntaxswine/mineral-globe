@@ -435,6 +435,10 @@ def coverage(data):
            'PHL0140':('0702251004','Related only','A shared operator cannot locate Lutopan in the Biga records.'),
            'PHL0044':('PHX-2','Core position','Masbate project reference and the existing mine point have different precision.'),
            'PHL0045':('PHX-2','Related only','A project coordinate cannot identify the processing plant.')}
+    for a in read('profiles'):
+        facility=a['facility']
+        if facility and facility not in links and not by[facility][0]['site']:
+            links[facility]=('Q-'+a['key'],{'Agreement':'Agreement only','Lead':'Related only','Operation':'Operation'}[a['scope']],a['note'])
     out=[]
     for k,group in by.items():
         a=group[0]
@@ -444,7 +448,10 @@ def coverage(data):
     table('yearbook',out)
 
 def build(data,original=False):
+    import hinatuan
     if original:
+        hinatuan.browse()
+        hinatuan.evidence()
         maps(data)
         chemistry()
         register()
@@ -452,6 +459,8 @@ def build(data,original=False):
     coverage(data)
     tables='sources working resources directory localities agreement projects yearbook comparison growth thermal contrast isotopes'.split()
     a={k:read(k)for k in tables}
+    a['district']=hinatuan.check(data,original,'--poppler'in sys.argv)
+    assert Counter(x['scope'] for x in a['yearbook'])=={'Core position':13,'Mine site':1,'Agreement only':2,'Operation':5,'Related only':12,'Open':51}
     a.update(country=ph,outlines=json.loads((root/'Vugg-Suyoc-outlines.json').read_bytes()))
     assert len(a['resources'])==707
     assert Counter(x['status'] for x in a['resources'])=={'Prospect':321,'Explored':291,'Operating':49,'Abandoned/Stopped Operation':46}

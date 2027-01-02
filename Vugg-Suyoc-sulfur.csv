@@ -1,0 +1,14 @@
+key,sample,stage,mineral,d34S_CDT_per_mil,locator,verification
+S1,99Vn-py1,I,Pyrite,1.092,Table 1 · data row 1,Web full text · solid sulfide
+S2,99Vn-py2,II,Pyrite,1.048,Table 1 · data row 2,Web full text · solid sulfide
+S3,99Vn-py4,II,Pyrite,1.245,Table 1 · data row 3,Web full text · solid sulfide
+S4,90Vn-py1,II,Pyrite,1.479,Table 1 · data row 4,Web full text · solid sulfide
+S5,GW3/13-py1,III,Pyrite,0.80,Table 1 · data row 5,Web full text · solid sulfide
+S6,GW6-py1,III,Pyrite,1.24,Table 1 · data row 6,Web full text · solid sulfide
+S7,GW11-py1-1,IV,Pyrite,1.46,Table 1 · data row 7,Web full text · solid sulfide
+S8,GW11-py1-2,IV,Pyrite,1.51,Table 1 · data row 8,Web full text · solid sulfide
+S9,GW4/7-py1,V,Pyrite,-1.49,Table 1 · data row 9,Web full text · solid sulfide
+S10,GW4/7-py2-1,V,Pyrite,-1.50,Table 1 · data row 10,Web full text · solid sulfide
+S11,GW4/7-sp1-1,V,Sphalerite,-1.56,Table 1 · data row 11,Web full text · solid sulfide
+S12,GW4/7-sp1-2,V,Sphalerite,-1.49,Table 1 · data row 12,Web full text · solid sulfide
+S13,GW4/7-sp2,V,Sphalerite,-1.57,Table 1 · data row 13,Web full text · solid sulfide

@@ -2,7 +2,7 @@
 
 [Explore the Philippine archive](https://syntaxswine.github.io/mineral-globe/#phwork) or go straight to [Biga](https://syntaxswine.github.io/mineral-globe/#registers/suyoc/towns/0702251004), [Taganito](https://syntaxswine.github.io/mineral-globe/#registers/suyoc/projects/PHX-3) or [Suyoc quartz](https://syntaxswine.github.io/mineral-globe/#registers/suyoc/thermal/Q7).
 
-The archive adds 211 map references. A survey symbol, a point inside a named community and a mining agreement can describe the same operation. **The number of distinct mines remains unknown.** Keep the [country baseline](Vugg-country-coverage.csv) separate. Eight lists contribute 268 Philippine records, 231 with positions.
+The original archive added 211 map references. The [Caraga review](Vugg-Hinatuan.md) brings the Philippine supplement to 264. A survey symbol, a point inside a named community and a mining agreement can describe the same operation. **The number of distinct mines remains unknown.** Keep the [country baseline](Vugg-country-coverage.csv) separate. Eight lists contribute 268 Philippine records, 231 with positions.
 
 ## Where an old province name helps
 
@@ -32,7 +32,7 @@ At Biga, Toledo, [R13](https://syntaxswine.github.io/mineral-globe/#registers/su
 
 ## Can a project place a yearbook entry?
 
-The [USGS facility tables](https://doi.org/10.5066/P1KEQASH) contribute [104 Philippine commodity entries](Vugg-Yearbook.csv) across [84 facility IDs](Vugg-Suyoc-yearbook.csv). Thirteen already have core positions. Of the 71 remaining, we found one mine site, one agreement, five related leads and 64 open cases. [Three mapped references](https://syntaxswine.github.io/mineral-globe/#phprojects) illustrate the distinction.
+The [USGS facility tables](https://doi.org/10.5066/P1KEQASH) contribute [104 Philippine commodity entries](Vugg-Yearbook.csv) across [84 facility IDs](Vugg-Suyoc-yearbook.csv). Thirteen already have core positions. Of the 71 remaining, the [follow-up review](Vugg-Hinatuan.md) now identifies one mine site, two agreement matches, five operations, twelve related leads and 51 open cases. [Three mapped references](https://syntaxswine.github.io/mineral-globe/#phprojects) illustrate the distinction.
 
 - **Lepanto.** The [prospectus, PDF 56](https://www.lepantomining.com/_files/ugd/d6dc2e_90d664f498f64849b35054ecffa95e98.pdf#page=56) gives latitude 16°50′15″ and longitude 120°47′45″. Assuming north, east and WGS84 places [PHL0036](https://syntaxswine.github.io/mineral-globe/#registers/suyoc/yearbook/PHL0036) in Palasaan, Mankayan. The [2017 report, PDF 16–17](https://www.lepantomining.com/_files/ugd/d6dc2e_9b9df34473264895bc6f8286c8bed7d6.pdf#page=16) prints “south” for longitude. East is an explicit trial. Victoria retains its own identity.
 - **Masbate.** The [technical report, PDF 41](https://s204.q4cdn.com/324791784/files/doc_downloads/2025/10/22/Masbate-Technical-Report-December-31-2016.pdf#page=41) gives whole minutes. The project reference lies 1.0555 km from IPP-PHL003, already linked to PHL0044. PHL0045 identifies a plant.
@@ -52,7 +52,7 @@ The [candidate table](Vugg-Suyoc-neighbours.csv) retains every core reference wi
 | [M621](https://syntaxswine.github.io/mineral-globe/#registers/suyoc/survey/M621) | Hinatuan at 0.9267 km and Tagana-an Nickel Project at 1.2402 km | Both named references and the survey point fall in San Jose, City of Surigao. |
 | [M623](https://syntaxswine.github.io/mineral-globe/#registers/suyoc/survey/M623) | South Dinagat Project at 0.4313 km | Both points fall in Talisay. A project name alone cannot establish the working. |
 
-**M621 needs a boundary check against the original agreement.** [Nickel Asia, PDF 52](https://nickelasia.com/assets/documents/NAC-17-A-Annual-Report-2024.pdf#page=52) names Talavera, Tagana-an, on Hinatuan Island for the 774 ha agreement. [PDF 15](https://nickelasia.com/assets/documents/NAC-17-A-Annual-Report-2024.pdf#page=15) prints 246-2007-XII-SMR while PDF 52 prints 246-2007-XIII. The survey symbol, Hinatuan production reference and Tagana-an project reference lie approximately 3.30, 3.13 and 2.19 km respectively from the nearest edge of the mapped Talavera polygon (1606725012, EPSG 32651). A disagreement with that boundary could also reflect mapping or jurisdiction history. Until the tenement plan or a dated boundary resolves it, [PHL0079](https://syntaxswine.github.io/mineral-globe/#registers/suyoc/yearbook/PHL0079) stays open. None of the three points was moved.
+**M621 now has a [signed parcel check](Vugg-Hinatuan.md).** [Nickel Asia, PDF 52](https://nickelasia.com/assets/documents/NAC-17-A-Annual-Report-2024.pdf#page=52) names Talavera, Tagana-an, on Hinatuan Island for the 774 ha agreement. [PDF 15](https://nickelasia.com/assets/documents/NAC-17-A-Annual-Report-2024.pdf#page=15) prints 246-2007-XII-SMR while PDF 52 prints 246-2007-XIII. The survey symbol, Hinatuan production reference and Tagana-an project reference lie approximately 3.30, 3.13 and 2.19 km respectively from the nearest edge of the mapped Talavera polygon (1606725012, EPSG 32651). A disagreement with that boundary could also reflect mapping or jurisdiction history. [PHL0079](https://syntaxswine.github.io/mineral-globe/#registers/suyoc/yearbook/PHL0079) now has an agreement match. The municipal discrepancy remains open. None of the three points was moved.
 
 ## Which vein preserves a temperature–salinity trend?
 
@@ -76,7 +76,7 @@ The [12 growth observations](Vugg-Suyoc-growth.csv) keep nine local order relati
 
 ## Replay
 
-Run from [source/occurrences](source/occurrences) with the public mine parts present. The [source register](Vugg-Suyoc-sources.csv) contains 140 exact requests, sizes and SHA-256 digests. For source replay place matching originals under `atlas36/ph45/` by filename, with each URL stored alongside in `filename.url`. Live endpoints can change. Compare digests first. The [47 page digests](Vugg-Suyoc-pages.csv) cover UTF-8 PyMuPDF text with whitespace collapsed.
+Run from [source/occurrences](source/occurrences) with the public mine parts present. The [source register](Vugg-Suyoc-sources.csv) contains 140 exact requests, sizes and SHA-256 digests. Replay also requires the [new Caraga cache](Vugg-Hinatuan.md#replay-and-limits). For the original cache place matching originals under `atlas36/ph45/` by filename, with each URL stored alongside in `filename.url`. Live endpoints can change. Compare digests first. The [47 page digests](Vugg-Suyoc-pages.csv) cover UTF-8 PyMuPDF text with whitespace collapsed.
 
 ```sh
 python suyoc.py

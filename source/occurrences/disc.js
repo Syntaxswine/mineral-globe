@@ -1,7 +1,7 @@
 // The disc preserves two different numbering systems. Only match IDs within a series.
 const discLayer=(()=>{
  const all=new Map(),country=new Map(),n6=new Map(),pacific=new Map(),districts=new Map()
- const tests={'':'All archive references',dPHall:'Philippines · all references',dPHmet:'Philippines · metallic survey',dPHop:'Philippines · operating label',dPHpast:'Philippines · stopped label',dPHvii:'Philippines · quarry localities',dPHout:'Philippines · listed production',dPHname:'Philippines · three projects',dZAland:'South Africa · farm portions',dZAold:'South Africa · recovered keys',dBRtitle:'Brazil · distant, inside title',dBRopen:'Brazil · outside both tests',dBRall:'Brazil · GPS exposure stations',dBRgap:'Brazil · beyond 1 km',dBRreview:'Brazil · reviewed descriptions',dBRsheet:'Brazil · Sobradinho sheet',dUYwork:'Uruguay · documented workings',dUYall:'Uruguay · all mapped survey cards',dUYgeo:'Uruguay & Brazil · geode studies',dFE:'North Pacific · 1997 survey',dFEL:'North Pacific · lodes',dFEP:'North Pacific · placers',dFEGap:'Districts without a core point',dFEShaft:'Valdez Creek · shafts',dFERos:'Russia · proposed parcels',dFERosGap:'Russia · parcels without a core point',dN6:'2017 · Norilsk map symbols',dProd:'MAS · producer labels',dPlant:'MAS · plant in later export',dLost:'MAS · producer ID absent later',dPit:'MAS · pit or main entrance',dMas:'MAS/MILS · all mapped',dMr:'MRDS · site records',dMany:'MRDS · several later IDs',dFar:'ID link over 10 km',dReport:'2005 · deposit tables',dW:'Tungsten records'}
+ const tests={'':'All archive references',dPHall:'Philippines · all references',dPHmet:'Philippines · metallic survey',dPHop:'Philippines · operating label',dPHpast:'Philippines · stopped label',dPHvii:'Philippines · quarry localities',dPHout:'Philippines · listed production',dPHrights:'Philippines · Caraga rights 2015',dPHname:'Philippines · three projects',dZAland:'South Africa · farm portions',dZAold:'South Africa · recovered keys',dBRtitle:'Brazil · distant, inside title',dBRopen:'Brazil · outside both tests',dBRall:'Brazil · GPS exposure stations',dBRgap:'Brazil · beyond 1 km',dBRreview:'Brazil · reviewed descriptions',dBRsheet:'Brazil · Sobradinho sheet',dUYwork:'Uruguay · documented workings',dUYall:'Uruguay · all mapped survey cards',dUYgeo:'Uruguay & Brazil · geode studies',dFE:'North Pacific · 1997 survey',dFEL:'North Pacific · lodes',dFEP:'North Pacific · placers',dFEGap:'Districts without a core point',dFEShaft:'Valdez Creek · shafts',dFERos:'Russia · proposed parcels',dFERosGap:'Russia · parcels without a core point',dN6:'2017 · Norilsk map symbols',dProd:'MAS · producer labels',dPlant:'MAS · plant in later export',dLost:'MAS · producer ID absent later',dPit:'MAS · pit or main entrance',dMas:'MAS/MILS · all mapped',dMr:'MRDS · site records',dMany:'MRDS · several later IDs',dFar:'ID link over 10 km',dReport:'2005 · deposit tables',dW:'Tungsten records'}
  function unpack([keys,...a]){
   return a.map(values=>{
    const t={}
@@ -42,7 +42,7 @@ const discLayer=(()=>{
   for(const v of unpack(discData.links))all.get(v.key).links.push(v)
  }
  function passes(k,v){
-  if(/^PH[SBX]-/.test(k)||v?.startsWith('dPH'))return typeof suyocData!=='undefined'&&suyocLayer.passes(pacific.get(k),v)
+  if(/^PH[SBXH]-/.test(k)||v?.startsWith('dPH'))return typeof suyocData!=='undefined'&&suyocLayer.passes(pacific.get(k),v)
   if(k.startsWith('BVP-')||v?.startsWith('dZA'))return typeof bellevueData!=='undefined'&&bellevueLayer.passes(pacific.get(k),v)
   if(k.startsWith('AFB-')||v?.startsWith('dBR'))return typeof facesData!=='undefined'&&facesLayer.passes(k,v)
   if(/^(UY|BRG|LC)-/.test(k)||v?.startsWith('dUY'))return typeof artigasData!=='undefined'&&artigasLayer.passes(pacific.get(k),v)
@@ -68,7 +68,7 @@ const discLayer=(()=>{
   }
  }
  function words(k){
-  if(/^PH[SBX]-/.test(k))return pacific.get(k).words
+  if(/^PH[SBXH]-/.test(k))return pacific.get(k).words
   if(k.startsWith('BVP-'))return pacific.get(k).words
   if(k.startsWith('AFB-'))return pacific.get(k).words
   if(/^(UY|BRG|LC)-/.test(k))return pacific.get(k).words
@@ -95,7 +95,7 @@ const discLayer=(()=>{
   return t?'<p class="irWarn">'+esc(t.assessment+' · '+Number(t.km).toFixed(2)+' km to the survey reference. '+(t.assessment==='Location conflict'?'Do not use this point to locate a mine.':'The district can cover multiple workings.'))+'</p>':''
  }
  function card(k){
-  if(/^PH[SBX]-/.test(k))return suyocLayer.card(pacific.get(k))
+  if(/^PH[SBXH]-/.test(k))return suyocLayer.card(pacific.get(k))
   if(k.startsWith('BVP-'))return bellevueLayer.card(pacific.get(k))
   if(k.startsWith('AFB-'))return facesLayer.card(pacific.get(k))
   if(/^(UY|BRG|LC)-/.test(k))return artigasLayer.card(pacific.get(k))

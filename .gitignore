@@ -1070,6 +1070,8 @@ __pycache__/
 !/Vugg-Suyoc*.csv
 !/Vugg-Suyoc*.json
 !/Vugg-Suyoc.md
+!/source/occurrences/hinatuan.py
+!/Vugg-Hinatuan.md
 !/source/occurrences/suyoc.py
 !/source/occurrences/suyoc.js
 !/source/occurrences/check_suyoc.cjs

@@ -1,0 +1,7 @@
+key,stage,host,material,level,phase,th_lo,th_hi,second_lo,second_hi,th_unit,report,salt_lo,salt_hi,salt_unit,locator,verification
+F1,I,Gray quartz,90 and 99 veins,L-2000,Liquid-rich,220,230,,,°C,Liquid,1.9,4.0,wt% NaCl equivalent,§4.2 · Figure 9A–B,Web full text · group ranges only
+F2,I,Gray quartz,90 and 99 veins,L-2000,Vapor-rich,230,480,,,°C,Liquid,,8.7,wt% NaCl equivalent,§4.2 · Figure 9A–B,Web full text · group ranges only
+F3,II,White quartz,90 and 99 veins,L-2000,Liquid-rich,280,290,,,°C,Liquid,2.1,4.3,wt% NaCl equivalent,§4.2 · Figure 9C–D,Web full text · group ranges only
+F4,II,White quartz,90 and 99 veins,L-2000,Vapor-rich,170,480,,,°C,Liquid and vapor,,13.1,wt% NaCl equivalent,§4.2 · Figure 9C–D,Web full text · group ranges only
+F5,III,Clear quartz,GW 4/7 cement,L-1875,Liquid-rich,230,240,280,290,°C,Two modes,1.1,6.0,wt% NaCl equivalent,§4.2 · Figure 9E–F,Web full text · group ranges only
+F6,III,Clear quartz,GW 4/7 cement,L-1875,Vapor-rich,248,418,,,°C,Unspecified,4.7,5.9,wt% NaCl equivalent,§4.2 · Figure 9E–F,Web full text · group ranges only
