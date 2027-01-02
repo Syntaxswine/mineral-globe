@@ -1,0 +1,708 @@
+key,file,ordinal,layer,oid,mineral,status,listed
+M1,mdata.json,1,Metallic,1,Au,Prospect,Aklan
+M2,mdata.json,2,Metallic,2,Au,Prospect,Antique
+M3,mdata.json,3,Metallic,3,Au,Prospect,Antique
+M4,mdata.json,4,Metallic,4,Au,Abandoned/Stopped Operation,Batangas
+M5,mdata.json,5,Metallic,5,Au,Explored,Batangas
+M6,mdata.json,6,Metallic,6,Au,Prospect,Benguet
+M7,mdata.json,7,Metallic,7,Au,Explored,Bohol
+M8,mdata.json,8,Metallic,8,Au,Explored,Bohol
+M9,mdata.json,9,Metallic,9,Au,Explored,Bohol
+M10,mdata.json,10,Metallic,10,Au,Explored,Bulacan
+M11,mdata.json,11,Metallic,11,Au,Explored,Bulacan
+M12,mdata.json,12,Metallic,12,Au,Prospect,Bulacan
+M13,mdata.json,13,Metallic,13,Au,Abandoned/Stopped Operation,Camarines Norte
+M14,mdata.json,14,Metallic,14,Au,Abandoned/Stopped Operation,Camarines Norte
+M15,mdata.json,15,Metallic,15,Au,Abandoned/Stopped Operation,Camarines Norte
+M16,mdata.json,16,Metallic,16,Au,Abandoned/Stopped Operation,Camarines Norte
+M17,mdata.json,17,Metallic,17,Au,Abandoned/Stopped Operation,Camarines Norte
+M18,mdata.json,18,Metallic,18,Au,Abandoned/Stopped Operation,Camarines Norte
+M19,mdata.json,19,Metallic,19,Au,Abandoned/Stopped Operation,Camarines Norte
+M20,mdata.json,20,Metallic,20,Au,Explored,Camarines Norte
+M21,mdata.json,21,Metallic,21,Au,Explored,Camarines Norte
+M22,mdata.json,22,Metallic,22,Au,Explored,Camarines Norte
+M23,mdata.json,23,Metallic,23,Au,Explored,Camarines Norte
+M24,mdata.json,24,Metallic,24,Au,Explored,Camarines Norte
+M25,mdata.json,25,Metallic,25,Au,Explored,Camarines Norte
+M26,mdata.json,26,Metallic,26,Au,Explored,Camarines Norte
+M27,mdata.json,27,Metallic,27,Au,Explored,Camarines Norte
+M28,mdata.json,28,Metallic,28,Au,Explored,Camarines Norte
+M29,mdata.json,29,Metallic,29,Au,Operating,Camarines Norte
+M30,mdata.json,30,Metallic,30,Au,Explored,Capiz
+M31,mdata.json,31,Metallic,31,Au,Explored,Capiz
+M32,mdata.json,32,Metallic,32,Au,Explored,Cebu
+M33,mdata.json,33,Metallic,33,Au,Explored,Cebu
+M34,mdata.json,34,Metallic,34,Au,Explored,Cebu
+M35,mdata.json,35,Metallic,35,Au,Explored,Cebu
+M36,mdata.json,36,Metallic,36,Au,Explored,Cebu
+M37,mdata.json,37,Metallic,37,Au,Explored,Cebu
+M38,mdata.json,38,Metallic,38,Au,Explored,"Cotabato, South"
+M39,mdata.json,39,Metallic,39,Au,Prospect,"Cotabato, South"
+M40,mdata.json,40,Metallic,40,Au,Explored,"Cotabato, South"
+M41,mdata.json,41,Metallic,41,Au,Explored,Davao
+M42,mdata.json,42,Metallic,42,Au,Abandoned/Stopped Operation,Davao
+M43,mdata.json,43,Metallic,43,Au,Explored,Davao
+M44,mdata.json,44,Metallic,44,Au,Abandoned/Stopped Operation,Davao
+M45,mdata.json,45,Metallic,45,Au,Abandoned/Stopped Operation,Davao
+M46,mdata.json,46,Metallic,46,Au,Explored,Davao
+M47,mdata.json,47,Metallic,47,Au,Explored,Davao
+M48,mdata.json,48,Metallic,48,Au,Explored,Davao
+M49,mdata.json,49,Metallic,49,Au,Prospect,Davao del Norte
+M50,mdata.json,50,Metallic,50,Au,Prospect,Davao del Sur
+M51,mdata.json,51,Metallic,51,Au,Prospect,Davao del Sur
+M52,mdata.json,52,Metallic,52,Au,Prospect,Davao del Sur
+M53,mdata.json,53,Metallic,53,Au,Explored,Davao Oriental
+M54,mdata.json,54,Metallic,54,Au,Explored,Davao Oriental
+M55,mdata.json,55,Metallic,55,Au,Explored,Davao Oriental
+M56,mdata.json,56,Metallic,56,Au,Explored,Davao Oriental
+M57,mdata.json,57,Metallic,57,Au,Explored,Iloilo
+M58,mdata.json,58,Metallic,58,Au,Explored,Iloilo
+M59,mdata.json,59,Metallic,59,Au,Explored,Iloilo
+M60,mdata.json,60,Metallic,60,Au,Explored,Iloilo
+M61,mdata.json,61,Metallic,61,Au,Explored,Iloilo
+M62,mdata.json,62,Metallic,62,Au,Explored,Iloilo
+M63,mdata.json,63,Metallic,63,Au,Explored,Iloilo
+M64,mdata.json,64,Metallic,64,Au,Prospect,Kalinga-Apayao
+M65,mdata.json,65,Metallic,65,Au,Explored,Kalinga-Apayao
+M66,mdata.json,66,Metallic,66,Au,Explored,"Leyte, Northern"
+M67,mdata.json,67,Metallic,67,Au,Explored,"Leyte, Southern"
+M68,mdata.json,68,Metallic,68,Au,Explored,"Leyte, Southern"
+M69,mdata.json,69,Metallic,69,Au,Explored,"Leyte, Southern"
+M70,mdata.json,70,Metallic,70,Au,Explored,"Leyte, Southern"
+M71,mdata.json,71,Metallic,71,Au,Explored,"Leyte, Southern"
+M72,mdata.json,72,Metallic,72,Au,Explored,Marinduque
+M73,mdata.json,73,Metallic,73,Au,Explored,Marinduque
+M74,mdata.json,74,Metallic,74,Au,Abandoned/Stopped Operation,Masbate
+M75,mdata.json,75,Metallic,75,Au,Abandoned/Stopped Operation,Masbate
+M76,mdata.json,76,Metallic,76,Au,Explored,Masbate
+M77,mdata.json,77,Metallic,77,Au,Explored,Masbate
+M78,mdata.json,78,Metallic,78,Au,Explored,Masbate
+M79,mdata.json,79,Metallic,79,Au,Explored,Masbate
+M80,mdata.json,80,Metallic,80,Au,Explored,Masbate
+M81,mdata.json,81,Metallic,81,Au,Explored,Masbate
+M82,mdata.json,82,Metallic,82,Au,Explored,Masbate
+M83,mdata.json,83,Metallic,83,Au,Abandoned/Stopped Operation,Masbate
+M84,mdata.json,84,Metallic,84,Au,Explored,Mindoro Occidental
+M85,mdata.json,85,Metallic,85,Au,Explored,Mindoro Occidental
+M86,mdata.json,86,Metallic,86,Au,Explored,Mindoro Oriental
+M87,mdata.json,87,Metallic,87,Au,Explored,Mindoro Oriental
+M88,mdata.json,88,Metallic,88,Au,Explored,Mindoro Oriental
+M89,mdata.json,89,Metallic,89,Au,Explored,Mindoro Oriental
+M90,mdata.json,90,Metallic,90,Au,Explored,Mindoro Oriental
+M91,mdata.json,91,Metallic,91,Au,Operating,Mt. Province
+M92,mdata.json,92,Metallic,92,Au,Operating,Mt. Province
+M93,mdata.json,93,Metallic,93,Au,Operating,Mt. Province
+M94,mdata.json,94,Metallic,94,Au,Operating,Mt. Province
+M95,mdata.json,95,Metallic,95,Au,Prospect,Mt. Province
+M96,mdata.json,96,Metallic,96,Au,Operating,Negros Occidental
+M97,mdata.json,97,Metallic,97,Au,Explored,Negros Occidental
+M98,mdata.json,98,Metallic,98,Au,Explored,Negros Occidental
+M99,mdata.json,99,Metallic,99,Au,Prospect,Negros Occidental
+M100,mdata.json,100,Metallic,100,Au,Prospect,Negros Occidental
+M101,mdata.json,101,Metallic,101,Au,Prospect,Negros Occidental
+M102,mdata.json,102,Metallic,102,Au,Prospect,Negros Occidental
+M103,mdata.json,103,Metallic,103,Au,Prospect,Negros Occidental
+M104,mdata.json,104,Metallic,104,Au,Explored,Negros Occidental
+M105,mdata.json,105,Metallic,105,Au,Explored,Negros Oriental
+M106,mdata.json,106,Metallic,106,Au,Prospect,Nueva Ecija
+M107,mdata.json,107,Metallic,107,Au,Prospect,Nueva Ecija
+M108,mdata.json,108,Metallic,108,Au,Prospect,Nueva Ecija
+M109,mdata.json,109,Metallic,109,Au,Prospect,Nueva Ecija
+M110,mdata.json,110,Metallic,110,Au,Prospect,Nueva Ecija
+M111,mdata.json,111,Metallic,111,Au,Explored,Nueva Ecija
+M112,mdata.json,112,Metallic,112,Au,Explored,Nueva Ecija
+M113,mdata.json,113,Metallic,113,Au,Explored,Nueva Vizcaya
+M114,mdata.json,114,Metallic,114,Au,Prospect,Pampanga
+M115,mdata.json,115,Metallic,115,Au,Prospect,Pampanga
+M116,mdata.json,116,Metallic,116,Au,Explored,Quezon
+M117,mdata.json,117,Metallic,117,Au,Explored,Quezon
+M118,mdata.json,118,Metallic,118,Au,Explored,Quezon
+M119,mdata.json,119,Metallic,119,Au,Explored,Quezon
+M120,mdata.json,120,Metallic,120,Au,Explored,Quezon
+M121,mdata.json,121,Metallic,121,Au,Explored,Rizal
+M122,mdata.json,122,Metallic,122,Au,Explored,Rizal
+M123,mdata.json,123,Metallic,123,Au,Explored,Romblon
+M124,mdata.json,124,Metallic,124,Au,Prospect,Tarlac
+M125,mdata.json,125,Metallic,125,Au,Prospect,Zamboanga del Norte
+M126,mdata.json,126,Metallic,126,Au,Prospect,Zamboanga del Norte
+M127,mdata.json,127,Metallic,127,Au,Prospect,Zamboanga del Norte
+M128,mdata.json,128,Metallic,128,Au,Prospect,Zamboanga del Norte
+M129,mdata.json,129,Metallic,129,Au,Prospect,Zamboanga del Norte
+M130,mdata.json,130,Metallic,130,Au,Prospect,Zamboanga del Sur
+M131,mdata.json,131,Metallic,131,Au,Prospect,Zamboanga del Sur
+M132,mdata.json,132,Metallic,132,Au,Prospect,Zamboanga del Sur
+M133,mdata.json,133,Metallic,133,Au,Prospect,Zamboanga del Sur
+M134,mdata.json,134,Metallic,134,Au,Prospect,Zamboanga del Sur
+M135,mdata.json,135,Metallic,135,Au,Prospect,Zamboanga del Sur
+M136,mdata.json,136,Metallic,136,Au,Prospect,Zamboanga del Sur
+M137,mdata.json,137,Metallic,137,Au,Prospect,Zamboanga del Sur
+M138,mdata.json,138,Metallic,138,Au,Prospect,Zamboanga del Sur
+M139,mdata.json,139,Metallic,139,Au,Prospect,Zamboanga del Sur
+M140,mdata.json,140,Metallic,140,Au,Prospect,Zamboanga del Sur
+M141,mdata.json,141,Metallic,141,Au,Prospect,Zamboanga del Sur
+M142,mdata.json,142,Metallic,142,Au,Prospect,Zamboanga del Sur
+M143,mdata.json,143,Metallic,143,Au,Prospect,Aklan
+M144,mdata.json,144,Metallic,144,"Au,Ag",Abandoned/Stopped Operation,Benguet
+M145,mdata.json,145,Metallic,145,"Au,Ag",Explored,Benguet
+M146,mdata.json,146,Metallic,146,"Au,Ag",Abandoned/Stopped Operation,Benguet
+M147,mdata.json,147,Metallic,147,"Au,Ag",Abandoned/Stopped Operation,Benguet
+M148,mdata.json,148,Metallic,148,"Au,Ag",Abandoned/Stopped Operation,Benguet
+M149,mdata.json,149,Metallic,149,"Au,Ag",Prospect,Benguet
+M150,mdata.json,150,Metallic,150,"Au,Ag",Abandoned/Stopped Operation,Benguet
+M151,mdata.json,151,Metallic,151,"Au,Ag",Explored,Benguet
+M152,mdata.json,152,Metallic,152,"Au,Cu",Abandoned/Stopped Operation,Benguet
+M153,mdata.json,153,Metallic,153,"Au,Cu,Ag",Abandoned/Stopped Operation,Benguet
+M154,mdata.json,154,Metallic,154,"Au,Cu,Ag",Prospect,Benguet
+M155,mdata.json,155,Metallic,155,Cr,Operating,Surigao del Norte
+M156,mdata.json,156,Metallic,156,Cr,Operating,Surigao del Norte
+M157,mdata.json,157,Metallic,157,Cr,Operating,Surigao del Norte
+M158,mdata.json,158,Metallic,158,Cr,Operating,Surigao del Norte
+M159,mdata.json,159,Metallic,159,Cr,Prospect,Misamis Oriental
+M160,mdata.json,160,Metallic,160,Cr,Prospect,Misamis Oriental
+M161,mdata.json,161,Metallic,161,Cr,Prospect,Misamis Oriental
+M162,mdata.json,162,Metallic,162,Cr,Prospect,Misamis Oriental
+M163,mdata.json,163,Metallic,163,Cr,Prospect,Misamis Oriental
+M164,mdata.json,164,Metallic,164,Cr,Prospect,Misamis Oriental
+M165,mdata.json,165,Metallic,165,Cr,Prospect,Misamis Oriental
+M166,mdata.json,166,Metallic,166,Cr,Prospect,Misamis Oriental
+M167,mdata.json,167,Metallic,167,Cr,Prospect,Misamis Oriental
+M168,mdata.json,168,Metallic,168,Cr,Prospect,Misamis Oriental
+M169,mdata.json,169,Metallic,169,Cr,Prospect,Misamis Oriental
+M170,mdata.json,170,Metallic,170,Cr,Operating,Bukidnon
+M171,mdata.json,171,Metallic,171,Cr,Prospect,Bukidnon
+M172,mdata.json,172,Metallic,172,Cr,Prospect,Bukidnon
+M173,mdata.json,173,Metallic,173,Cr,Prospect,Bukidnon
+M174,mdata.json,174,Metallic,174,Cr,Prospect,Bukidnon
+M175,mdata.json,175,Metallic,175,Cr,Prospect,Bukidnon
+M176,mdata.json,176,Metallic,176,Cr,Prospect,Bukidnon
+M177,mdata.json,177,Metallic,177,Cr,Prospect,Bukidnon
+M178,mdata.json,178,Metallic,178,Cr,Prospect,Bukidnon
+M179,mdata.json,179,Metallic,179,Cr,Operating,Bukidnon
+M180,mdata.json,180,Metallic,180,Cr,Prospect,Bukidnon
+M181,mdata.json,181,Metallic,181,Cr,Prospect,Davao Oriental
+M182,mdata.json,182,Metallic,182,Cr,Prospect,Davao Oriental
+M183,mdata.json,183,Metallic,183,Cr,Prospect,Zambales
+M184,mdata.json,184,Metallic,184,Cr,Prospect,Zambales
+M185,mdata.json,185,Metallic,185,Cr,Operating,Zambales
+M186,mdata.json,186,Metallic,186,Cr,Operating,Zambales
+M187,mdata.json,187,Metallic,187,Cr,Operating,Zambales
+M188,mdata.json,188,Metallic,188,Cr,Operating,Zambales
+M189,mdata.json,189,Metallic,189,Cr,Operating,Zambales
+M190,mdata.json,190,Metallic,190,Cr,Operating,Zambales
+M191,mdata.json,191,Metallic,191,Cr,Operating,Zambales
+M192,mdata.json,192,Metallic,192,Cr,Prospect,Zambales
+M193,mdata.json,193,Metallic,193,Cr,Prospect,Zambales
+M194,mdata.json,194,Metallic,194,Cr,Prospect,Zambales
+M195,mdata.json,195,Metallic,195,Cr,Prospect,Zambales
+M196,mdata.json,196,Metallic,196,Cr,Prospect,Zambales
+M197,mdata.json,197,Metallic,197,Cr,Prospect,Zambales
+M198,mdata.json,198,Metallic,198,Cr,Explored,Zambales
+M199,mdata.json,199,Metallic,199,Cr,Explored,Zambales
+M200,mdata.json,200,Metallic,200,Cr,Operating,Zambales
+M201,mdata.json,201,Metallic,201,Cr,Operating,Zambales
+M202,mdata.json,202,Metallic,202,Cr,Operating,Zambales
+M203,mdata.json,203,Metallic,203,Cr,Operating,Zambales
+M204,mdata.json,204,Metallic,204,Cr,Operating,Zambales
+M205,mdata.json,205,Metallic,205,Cr,Prospect,Zambales
+M206,mdata.json,206,Metallic,206,Cr,Prospect,Zambales
+M207,mdata.json,207,Metallic,207,Cr,Prospect,Zambales
+M208,mdata.json,208,Metallic,208,Cr,Prospect,Zambales
+M209,mdata.json,209,Metallic,209,Cr,Operating,Zambales
+M210,mdata.json,210,Metallic,210,Cr,Operating,Zambales
+M211,mdata.json,211,Metallic,211,Cr,Operating,Zambales
+M212,mdata.json,212,Metallic,212,Cr,Operating,Zambales
+M213,mdata.json,213,Metallic,213,Cr,Prospect,Zambales
+M214,mdata.json,214,Metallic,214,Cr,Prospect,Zambales
+M215,mdata.json,215,Metallic,215,Cr,Prospect,Zambales
+M216,mdata.json,216,Metallic,216,Cr,Prospect,Zambales
+M217,mdata.json,217,Metallic,217,Cr,Prospect,Zambales
+M218,mdata.json,218,Metallic,218,Cr,Prospect,Zambales
+M219,mdata.json,219,Metallic,219,Cr,Prospect,Zambales
+M220,mdata.json,220,Metallic,220,Cr,Prospect,Zambales
+M221,mdata.json,221,Metallic,221,Cr,Prospect,Zambales
+M222,mdata.json,222,Metallic,222,Cr,Explored,Mindoro Occidental
+M223,mdata.json,223,Metallic,223,Cr,Explored,Mindoro Occidental
+M224,mdata.json,224,Metallic,224,Cr,Explored,Mindoro Occidental
+M225,mdata.json,225,Metallic,225,Cr,Explored,Mindoro Occidental
+M226,mdata.json,226,Metallic,226,Cr,Explored,Mindoro Oriental
+M227,mdata.json,227,Metallic,227,Cr,Explored,Mindoro Occidental
+M228,mdata.json,228,Metallic,228,Cr,Prospect,Negros Occidental
+M229,mdata.json,229,Metallic,229,Cr,Operating,"Samar, Eastern"
+M230,mdata.json,230,Metallic,230,Cr,Explored,Zamboanga del Sur
+M231,mdata.json,231,Metallic,231,Cr,Explored,Zamboanga del Sur
+M232,mdata.json,232,Metallic,232,Cr,Explored,Zamboanga del Sur
+M233,mdata.json,233,Metallic,233,Cr,Explored,Zamboanga del Sur
+M234,mdata.json,234,Metallic,234,Cr,Explored,Zamboanga del Norte
+M235,mdata.json,235,Metallic,235,Cr,Explored,Zamboanga del Norte
+M236,mdata.json,236,Metallic,236,Cr,Prospect,Palawan
+M237,mdata.json,237,Metallic,237,Cr,Prospect,Palawan
+M238,mdata.json,238,Metallic,238,Cr,Prospect,Palawan
+M239,mdata.json,239,Metallic,239,Cr,Prospect,Palawan
+M240,mdata.json,240,Metallic,240,Cr,Explored,Palawan
+M241,mdata.json,241,Metallic,241,Cr,Explored,Palawan
+M242,mdata.json,242,Metallic,242,Cr,Explored,Palawan
+M243,mdata.json,243,Metallic,243,Cr,Explored,Palawan
+M244,mdata.json,244,Metallic,244,Cr,Explored,Palawan
+M245,mdata.json,245,Metallic,245,Cr,Explored,Palawan
+M246,mdata.json,246,Metallic,246,Cr,Abandoned/Stopped Operation,Palawan
+M247,mdata.json,247,Metallic,247,Cr,Abandoned/Stopped Operation,Palawan
+M248,mdata.json,248,Metallic,248,Cr,Abandoned/Stopped Operation,Palawan
+M249,mdata.json,249,Metallic,249,Cr,Prospect,Palawan
+M250,mdata.json,250,Metallic,250,Cr,Prospect,Palawan
+M251,mdata.json,251,Metallic,251,Cr,Prospect,Palawan
+M252,mdata.json,252,Metallic,252,Cr,Operating,Surigao del Norte
+M253,mdata.json,253,Metallic,253,Cu,Prospect,Abra
+M254,mdata.json,254,Metallic,254,Cu,Explored,Abra
+M255,mdata.json,255,Metallic,255,Cu,Prospect,Abra
+M256,mdata.json,256,Metallic,256,Cu,Prospect,Abra
+M257,mdata.json,257,Metallic,257,Cu,Prospect,Abra
+M258,mdata.json,258,Metallic,258,Cu,Prospect,Abra
+M259,mdata.json,259,Metallic,259,Cu,Prospect,Abra
+M260,mdata.json,260,Metallic,260,Cu,Prospect,Abra
+M261,mdata.json,261,Metallic,261,Cu,Explored,Abra
+M262,mdata.json,262,Metallic,262,Cu,Explored,Abra
+M263,mdata.json,263,Metallic,263,Cu,Explored,Abra
+M264,mdata.json,264,Metallic,264,Cu,Explored,Abra
+M265,mdata.json,265,Metallic,265,Cu,Explored,Abra
+M266,mdata.json,266,Metallic,266,Cu,Explored,Abra
+M267,mdata.json,267,Metallic,267,Cu,Prospect,Abra
+M268,mdata.json,268,Metallic,268,Cu,Explored,Aklan
+M269,mdata.json,269,Metallic,269,Cu,Explored,Aklan
+M270,mdata.json,270,Metallic,270,Cu,Explored,Albay
+M271,mdata.json,271,Metallic,271,Cu,Explored,Albay
+M272,mdata.json,272,Metallic,272,Cu,Explored,Antique
+M273,mdata.json,273,Metallic,273,Cu,Explored,Antique
+M274,mdata.json,274,Metallic,274,Cu,Explored,Batangas
+M275,mdata.json,275,Metallic,275,Cu,Prospect,Benguet
+M276,mdata.json,276,Metallic,276,Cu,Explored,Benguet
+M277,mdata.json,277,Metallic,277,Cu,Operating,Bukidnon
+M278,mdata.json,278,Metallic,278,Cu,Prospect,Bukidnon
+M279,mdata.json,279,Metallic,279,Cu,Prospect,Bukidnon
+M280,mdata.json,280,Metallic,280,Cu,Explored,Camarines Sur
+M281,mdata.json,281,Metallic,281,Cu,Explored,Capiz
+M282,mdata.json,282,Metallic,282,Cu,Prospect,Catanduanes
+M283,mdata.json,283,Metallic,283,Cu,Abandoned/Stopped Operation,Cebu
+M284,mdata.json,284,Metallic,284,Cu,Prospect,Ifugao
+M285,mdata.json,285,Metallic,285,Cu,Prospect,Ifugao
+M286,mdata.json,286,Metallic,286,Cu,Explored,Ilocos Norte
+M287,mdata.json,287,Metallic,287,Cu,Explored,Ilocos Norte
+M288,mdata.json,288,Metallic,288,Cu,Explored,Ilocos Norte
+M289,mdata.json,289,Metallic,289,Cu,Explored,Isabela
+M290,mdata.json,290,Metallic,290,Cu,Explored,Isabela
+M291,mdata.json,291,Metallic,291,Cu,Explored,Isabela
+M292,mdata.json,292,Metallic,292,Cu,Explored,Isabela
+M293,mdata.json,293,Metallic,293,Cu,Explored,Isabela
+M294,mdata.json,294,Metallic,294,Cu,Explored,Isabela
+M295,mdata.json,295,Metallic,295,Cu,Explored,Isabela
+M296,mdata.json,296,Metallic,296,Cu,Explored,Isabela
+M297,mdata.json,297,Metallic,297,Cu,Explored,Isabela
+M298,mdata.json,298,Metallic,298,Cu,Prospect,Kalinga-Apayao
+M299,mdata.json,299,Metallic,299,Cu,Prospect,Kalinga-Apayao
+M300,mdata.json,300,Metallic,300,Cu,Prospect,Kalinga-Apayao
+M301,mdata.json,301,Metallic,301,Cu,Prospect,Kalinga-Apayao
+M302,mdata.json,302,Metallic,302,Cu,Prospect,Kalinga-Apayao
+M303,mdata.json,303,Metallic,303,Cu,Prospect,Kalinga-Apayao
+M304,mdata.json,304,Metallic,304,Cu,Prospect,Kalinga-Apayao
+M305,mdata.json,305,Metallic,305,Cu,Prospect,Kalinga-Apayao
+M306,mdata.json,306,Metallic,306,Cu,Explored,Kalinga-Apayao
+M307,mdata.json,307,Metallic,307,Cu,Explored,Kalinga-Apayao
+M308,mdata.json,308,Metallic,308,Cu,Explored,Kalinga-Apayao
+M309,mdata.json,309,Metallic,309,Cu,Explored,Kalinga-Apayao
+M310,mdata.json,310,Metallic,310,Cu,Explored,Kalinga-Apayao
+M311,mdata.json,311,Metallic,311,Cu,Explored,Kalinga-Apayao
+M312,mdata.json,312,Metallic,312,Cu,Prospect,Kalinga-Apayao
+M313,mdata.json,313,Metallic,313,Cu,Explored,La Union
+M314,mdata.json,314,Metallic,314,Cu,Explored,La Union
+M315,mdata.json,315,Metallic,315,Cu,Explored,La Union
+M316,mdata.json,316,Metallic,316,Cu,Explored,La Union
+M317,mdata.json,317,Metallic,317,Cu,Abandoned/Stopped Operation,Marinduque
+M318,mdata.json,318,Metallic,318,Cu,Explored,Marinduque
+M319,mdata.json,319,Metallic,319,Cu,Abandoned/Stopped Operation,Marinduque
+M320,mdata.json,320,Metallic,320,Cu,Explored,Mindoro Oriental
+M321,mdata.json,321,Metallic,321,Cu,Prospect,Mt. Province
+M322,mdata.json,322,Metallic,322,Cu,Explored,Mt. Province
+M323,mdata.json,323,Metallic,323,Cu,Prospect,Negros Occidental
+M324,mdata.json,324,Metallic,324,Cu,Prospect,Negros Occidental
+M325,mdata.json,325,Metallic,325,Cu,Prospect,Negros Occidental
+M326,mdata.json,326,Metallic,326,Cu,Operating,Negros Occidental
+M327,mdata.json,327,Metallic,327,Cu,Prospect,Negros Occidental
+M328,mdata.json,328,Metallic,328,Cu,Prospect,Negros Occidental
+M329,mdata.json,329,Metallic,329,Cu,Prospect,Negros Occidental
+M330,mdata.json,330,Metallic,330,Cu,Prospect,Negros Occidental
+M331,mdata.json,331,Metallic,331,Cu,Prospect,Negros Occidental
+M332,mdata.json,332,Metallic,332,Cu,Prospect,Negros Occidental
+M333,mdata.json,333,Metallic,333,Cu,Prospect,Negros Occidental
+M334,mdata.json,334,Metallic,334,Cu,Prospect,Negros Occidental
+M335,mdata.json,335,Metallic,335,Cu,Prospect,Negros Occidental
+M336,mdata.json,336,Metallic,336,Cu,Prospect,Negros Occidental
+M337,mdata.json,337,Metallic,337,Cu,Prospect,Negros Occidental
+M338,mdata.json,338,Metallic,338,Cu,Prospect,Negros Occidental
+M339,mdata.json,339,Metallic,339,Cu,Prospect,Negros Occidental
+M340,mdata.json,340,Metallic,340,Cu,Prospect,Negros Occidental
+M341,mdata.json,341,Metallic,341,Cu,Prospect,Nueva Ecija
+M342,mdata.json,342,Metallic,342,Cu,Prospect,Nueva Ecija
+M343,mdata.json,343,Metallic,343,Cu,Prospect,Nueva Ecija
+M344,mdata.json,344,Metallic,344,Cu,Prospect,Nueva Ecija
+M345,mdata.json,345,Metallic,345,Cu,Prospect,Nueva Ecija
+M346,mdata.json,346,Metallic,346,Cu,Explored,Nueva Vizcaya
+M347,mdata.json,347,Metallic,347,Cu,Explored,Nueva Vizcaya
+M348,mdata.json,348,Metallic,348,Cu,Abandoned/Stopped Operation,Palawan
+M349,mdata.json,349,Metallic,349,Cu,Explored,Pampanga
+M350,mdata.json,350,Metallic,350,Cu,Explored,Pangasinan
+M351,mdata.json,351,Metallic,351,Cu,Explored,Pangasinan
+M352,mdata.json,352,Metallic,352,Cu,Explored,Pangasinan
+M353,mdata.json,353,Metallic,353,Cu,Explored,Pangasinan
+M354,mdata.json,354,Metallic,354,Cu,Explored,Pangasinan
+M355,mdata.json,355,Metallic,355,Cu,Explored,Pangasinan
+M356,mdata.json,356,Metallic,356,Cu,Explored,Pangasinan
+M357,mdata.json,357,Metallic,357,Cu,Abandoned/Stopped Operation,Pangasinan
+M358,mdata.json,358,Metallic,358,Cu,Explored,Quezon
+M359,mdata.json,359,Metallic,359,Cu,Explored,Rizal
+M360,mdata.json,360,Metallic,360,Cu,Explored,Romblon
+M361,mdata.json,361,Metallic,361,Cu,Prospect,Samar
+M362,mdata.json,362,Metallic,362,Cu,Explored,Tablas
+M363,mdata.json,363,Metallic,363,Cu,Explored,Tablas
+M364,mdata.json,364,Metallic,364,Cu,Explored,Tablas
+M365,mdata.json,365,Metallic,365,Cu,Prospect,Tarlac
+M366,mdata.json,366,Metallic,366,Cu,Prospect,Tarlac
+M367,mdata.json,367,Metallic,367,Cu,Prospect,Zambales
+M368,mdata.json,368,Metallic,368,Cu,Prospect,Zambales
+M369,mdata.json,369,Metallic,369,Cu,Prospect,Zambales
+M370,mdata.json,370,Metallic,370,Cu,Explored,Zambales
+M371,mdata.json,371,Metallic,371,Cu,Explored,Zambales
+M372,mdata.json,372,Metallic,372,Cu,Explored,Zambales
+M373,mdata.json,373,Metallic,373,Cu,Explored,Zambales
+M374,mdata.json,374,Metallic,374,Cu,Operating,Zambales
+M375,mdata.json,375,Metallic,375,Cu,Prospect,Zambales
+M376,mdata.json,376,Metallic,376,Cu,Prospect,Abra
+M377,mdata.json,377,Metallic,377,"Cu,Au",Explored,Agusan del Norte
+M378,mdata.json,378,Metallic,378,"Cu,Au",Explored,Agusan del Norte
+M379,mdata.json,379,Metallic,379,"Cu,Au",Explored,Agusan del Norte
+M380,mdata.json,380,Metallic,380,"Cu,Au",Explored,Agusan del Norte
+M381,mdata.json,381,Metallic,381,"Cu,Au",Explored,Agusan del Norte
+M382,mdata.json,382,Metallic,382,"Cu,Au",Explored,Agusan del Norte
+M383,mdata.json,383,Metallic,383,"Cu,Au",Explored,Agusan del Norte
+M384,mdata.json,384,Metallic,384,"Cu,Au",Explored,Agusan del Norte
+M385,mdata.json,385,Metallic,385,"Cu,Au",Explored,Agusan del Sur
+M386,mdata.json,386,Metallic,386,"Cu,Au",Explored,Agusan del Sur
+M387,mdata.json,387,Metallic,387,"Cu,Au",Explored,Agusan del Sur
+M388,mdata.json,388,Metallic,388,"Cu,Au",Explored,Aurora
+M389,mdata.json,389,Metallic,389,"Cu,Au",Explored,Batangas
+M390,mdata.json,390,Metallic,390,"Cu,Au",Operating,Benguet
+M391,mdata.json,391,Metallic,391,"Cu,Au",Explored,Benguet
+M392,mdata.json,392,Metallic,392,"Cu,Au",Explored,Benguet
+M393,mdata.json,393,Metallic,393,"Cu,Au",Explored,Benguet
+M394,mdata.json,394,Metallic,394,"Cu,Au",Abandoned/Stopped Operation,Benguet
+M395,mdata.json,395,Metallic,395,"Cu,Au",Prospect,Benguet
+M396,mdata.json,396,Metallic,396,"Cu,Au",Prospect,Benguet
+M397,mdata.json,397,Metallic,397,"Cu,Au",Explored,Benguet
+M398,mdata.json,398,Metallic,398,"Cu,Au",Abandoned/Stopped Operation,Benguet
+M399,mdata.json,399,Metallic,399,"Cu,Au",Prospect,Benguet
+M400,mdata.json,400,Metallic,400,"Cu,Au",Explored,Benguet
+M401,mdata.json,401,Metallic,401,"Cu,Au",Abandoned/Stopped Operation,Benguet
+M402,mdata.json,402,Metallic,402,"Cu,Au",Prospect,Benguet
+M403,mdata.json,403,Metallic,403,"Cu,Au",Abandoned/Stopped Operation,Benguet
+M404,mdata.json,404,Metallic,404,"Cu,Au",Abandoned/Stopped Operation,Benguet
+M405,mdata.json,405,Metallic,405,"Cu,Au",Abandoned/Stopped Operation,Benguet
+M406,mdata.json,406,Metallic,406,"Cu,Au",Prospect,Benguet
+M407,mdata.json,407,Metallic,407,"Cu,Au",Prospect,Benguet
+M408,mdata.json,408,Metallic,408,"Cu,Au",Explored,Benguet
+M409,mdata.json,409,Metallic,409,"Cu,Au",Operating,Benguet
+M410,mdata.json,410,Metallic,410,"Cu,Au",Abandoned/Stopped Operation,Benguet
+M411,mdata.json,411,Metallic,411,"Cu,Au",Explored,Benguet
+M412,mdata.json,412,Metallic,412,"Cu,Au",Prospect,Benguet
+M413,mdata.json,413,Metallic,413,"Cu,Au",Prospect,Benguet
+M414,mdata.json,414,Metallic,414,"Cu,Au",Explored,Benguet
+M415,mdata.json,415,Metallic,415,"Cu,Au",Explored,Benguet
+M416,mdata.json,416,Metallic,416,"Cu,Au",Prospect,Benguet
+M417,mdata.json,417,Metallic,417,"Cu,Au",Prospect,Benguet
+M418,mdata.json,418,Metallic,418,"Cu,Au",Explored,Benguet
+M419,mdata.json,419,Metallic,419,"Cu,Au",Prospect,Benguet
+M420,mdata.json,420,Metallic,420,"Cu,Au",Operating,Benguet
+M421,mdata.json,421,Metallic,421,"Cu,Au",Prospect,Bukidnon
+M422,mdata.json,422,Metallic,422,"Cu,Au",Prospect,Bukidnon
+M423,mdata.json,423,Metallic,423,"Cu,Au",Prospect,Kalinga-Apayao
+M424,mdata.json,424,Metallic,424,"Cu,Au",Prospect,Kalinga-Apayao
+M425,mdata.json,425,Metallic,425,"Cu,Au",Prospect,Kalinga-Apayao
+M426,mdata.json,426,Metallic,426,"Cu,Au",Prospect,Kalinga-Apayao
+M427,mdata.json,427,Metallic,427,"Cu,Au",Prospect,Kalinga-Apayao
+M428,mdata.json,428,Metallic,428,"Cu,Au",Explored,Kalinga-Apayao
+M429,mdata.json,429,Metallic,429,"Cu,Au",Abandoned/Stopped Operation,Kalinga-Apayao
+M430,mdata.json,430,Metallic,430,"Cu,Au",Prospect,Misamis Oriental
+M431,mdata.json,431,Metallic,431,"Cu,Au",Prospect,Misamis Oriental
+M432,mdata.json,432,Metallic,432,"Cu,Au",Prospect,Misamis Oriental
+M433,mdata.json,433,Metallic,433,"Cu,Au",Prospect,Misamis Oriental
+M434,mdata.json,434,Metallic,434,"Cu,Au",Prospect,Misamis Oriental
+M435,mdata.json,435,Metallic,435,"Cu,Au",Prospect,Misamis Oriental
+M436,mdata.json,436,Metallic,436,"Cu,Au",Prospect,Misamis Oriental
+M437,mdata.json,437,Metallic,437,"Cu,Au",Prospect,Misamis Oriental
+M438,mdata.json,438,Metallic,438,"Cu,Au",Explored,Sultan Kudarat
+M439,mdata.json,439,Metallic,439,"Cu,Au",Explored,Surigao del Norte
+M440,mdata.json,440,Metallic,440,"Cu,Au",Explored,Surigao del Norte
+M441,mdata.json,441,Metallic,441,"Cu,Au",Explored,Surigao del Norte
+M442,mdata.json,442,Metallic,442,"Cu,Au",Explored,Surigao del Norte
+M443,mdata.json,443,Metallic,443,"Cu,Au",Explored,Surigao del Norte
+M444,mdata.json,444,Metallic,444,"Cu,Au",Explored,Surigao del Norte
+M445,mdata.json,445,Metallic,445,"Cu,Au",Explored,Surigao del Norte
+M446,mdata.json,446,Metallic,446,"Cu,Au",Operating,Surigao del Norte
+M447,mdata.json,447,Metallic,447,"Cu,Au",Explored,Surigao del Norte
+M448,mdata.json,448,Metallic,448,"Cu,Au",Explored,Surigao del Norte
+M449,mdata.json,449,Metallic,449,"Cu,Au",Explored,Surigao del Norte
+M450,mdata.json,450,Metallic,450,"Cu,Au",Operating,Surigao del Norte
+M451,mdata.json,451,Metallic,451,"Cu,Au",Explored,Surigao del Sur
+M452,mdata.json,452,Metallic,452,"Cu,Au",Explored,Surigao del Sur
+M453,mdata.json,453,Metallic,453,"Cu,Au",Explored,Agusan del Norte
+M454,mdata.json,454,Metallic,454,"Cu,Au,Basemetals",Explored,Benguet
+M455,mdata.json,455,Metallic,455,"Cu,Au,Basemetals",Prospect,Benguet
+M456,mdata.json,456,Metallic,456,"Cu,Au,Basemetals",Explored,Benguet
+M457,mdata.json,457,Metallic,457,"Cu,Au,Basemetals",Explored,Davao
+M458,mdata.json,458,Metallic,458,"Cu,Au,Basemetals",Operating,"Cotabato, South"
+M459,mdata.json,459,Metallic,459,"Cu,Au,Basemetals",Operating,"Cotabato, South"
+M460,mdata.json,460,Metallic,460,"Cu,Au,Basemetals",Operating,"Cotabato, South"
+M461,mdata.json,461,Metallic,461,"Cu,Au,Basemetals",Prospect,Davao Oriental
+M462,mdata.json,462,Metallic,462,"Cu,Au,Basemetals",Explored,Nueva Vizcaya
+M463,mdata.json,463,Metallic,463,"Cu,Au,Basemetals",Explored,Romblon
+M464,mdata.json,464,Metallic,464,"Cu,Au,Basemetals",Prospect,Zamboanga del Norte
+M465,mdata.json,465,Metallic,465,"Cu,Au,Basemetals",Prospect,Zamboanga del Sur
+M466,mdata.json,466,Metallic,466,"Cu,Au,Basemetals",Prospect,Zamboanga del Sur
+M467,mdata.json,467,Metallic,467,"Cu,Au,Basemetals",Prospect,Zamboanga del Sur
+M468,mdata.json,468,Metallic,468,"Cu,Au,Basemetals",Prospect,Zamboanga del Norte
+M469,mdata.json,469,Metallic,469,"Cu,Au,Basemetals",Explored,Benguet
+M470,mdata.json,470,Metallic,470,"Cu,Au,Basemetals",Explored,Benguet
+M471,mdata.json,471,Metallic,471,"Cu,Au,Basemetals",Explored,Kalinga-Apayao
+M472,mdata.json,472,Metallic,472,Fe,Explored,Zambales
+M473,mdata.json,473,Metallic,473,Fe,Explored,Ilocos Sur
+M474,mdata.json,474,Metallic,474,Fe,Explored,Ilocos Sur
+M475,mdata.json,475,Metallic,475,Fe,Explored,Ilocos Sur
+M476,mdata.json,476,Metallic,476,Fe,Explored,Ilocos Sur
+M477,mdata.json,477,Metallic,477,Fe,Abandoned/Stopped Operation,La Union
+M478,mdata.json,478,Metallic,478,Fe,Abandoned/Stopped Operation,La Union
+M479,mdata.json,479,Metallic,479,Fe,Abandoned/Stopped Operation,La Union
+M480,mdata.json,480,Metallic,480,Fe,Abandoned/Stopped Operation,La Union
+M481,mdata.json,481,Metallic,481,Fe,Abandoned/Stopped Operation,Ilocos Norte
+M482,mdata.json,482,Metallic,482,Fe,Abandoned/Stopped Operation,Ilocos Norte
+M483,mdata.json,483,Metallic,483,Fe,Prospect,Misamis Occidental
+M484,mdata.json,484,Metallic,484,Fe,Prospect,Misamis Occidental
+M485,mdata.json,485,Metallic,485,Fe,Prospect,Misamis Oriental
+M486,mdata.json,486,Metallic,486,Fe,Prospect,Misamis Oriental
+M487,mdata.json,487,Metallic,487,Fe,Prospect,Misamis Oriental
+M488,mdata.json,488,Metallic,488,Fe,Prospect,Bukidnon
+M489,mdata.json,489,Metallic,489,Fe,Explored,Ilocos Norte
+M490,mdata.json,490,Metallic,490,Fe,Explored,Cagayan
+M491,mdata.json,491,Metallic,491,Fe,Explored,Nueva Vizcaya
+M492,mdata.json,492,Metallic,492,Fe,Explored,Cagayan
+M493,mdata.json,493,Metallic,493,Fe,Explored,Cagayan
+M494,mdata.json,494,Metallic,494,Fe,Explored,Cagayan
+M495,mdata.json,495,Metallic,495,Fe,Explored,Cagayan
+M496,mdata.json,496,Metallic,496,Fe,Explored,Nueva Vizcaya
+M497,mdata.json,497,Metallic,497,Fe,Explored,Aurora
+M498,mdata.json,498,Metallic,498,Fe,Explored,Quezon
+M499,mdata.json,499,Metallic,499,Fe,Explored,Marinduque
+M500,mdata.json,500,Metallic,500,Fe,Explored,Bulacan
+M501,mdata.json,501,Metallic,501,Fe,Abandoned/Stopped Operation,Marinduque
+M502,mdata.json,502,Metallic,502,Fe,Abandoned/Stopped Operation,Mindoro Occidental
+M503,mdata.json,503,Metallic,503,Fe,Explored,Camarines Norte
+M504,mdata.json,504,Metallic,504,Fe,Explored,Camarines Norte
+M505,mdata.json,505,Metallic,505,Fe,Explored,Camarines Norte
+M506,mdata.json,506,Metallic,506,Fe,Explored,Camarines Sur
+M507,mdata.json,507,Metallic,507,Fe,Prospect,Antique
+M508,mdata.json,508,Metallic,508,Fe,Prospect,Iloilo
+M509,mdata.json,509,Metallic,509,Fe,Prospect,Guimaras
+M510,mdata.json,510,Metallic,510,Fe,Prospect,Guimaras
+M511,mdata.json,511,Metallic,511,Fe,Prospect,Guimaras
+M512,mdata.json,512,Metallic,512,Fe,Explored,Cebu
+M513,mdata.json,513,Metallic,513,Fe,Prospect,"Leyte, Northern"
+M514,mdata.json,514,Metallic,514,Fe,Prospect,"Leyte, Northern"
+M515,mdata.json,515,Metallic,515,Fe,Prospect,"Leyte, Northern"
+M516,mdata.json,516,Metallic,516,Fe,Prospect,"Leyte, Northern"
+M517,mdata.json,517,Metallic,517,Fe,Prospect,"Leyte, Northern"
+M518,mdata.json,518,Metallic,518,Fe,Prospect,"Samar, Eastern"
+M519,mdata.json,519,Metallic,519,Fe,Prospect,Zamboanga del Norte
+M520,mdata.json,520,Metallic,520,Fe,Prospect,Zamboanga del Sur
+M521,mdata.json,521,Metallic,521,Fe,Prospect,Zamboanga del Sur
+M522,mdata.json,522,Metallic,522,Fe,Prospect,Zamboanga del Sur
+M523,mdata.json,523,Metallic,523,Fe,Prospect,Zamboanga del Sur
+M524,mdata.json,524,Metallic,524,Fe,Explored,Rizal
+M525,mdata.json,525,Metallic,525,Fe,Prospect,"Leyte, Northern"
+M526,mdata.json,526,Metallic,526,Fe,Prospect,Cotabato South
+M527,mdata.json,527,Metallic,527,Fe,Explored,Zambales
+M528,mdata.json,528,Metallic,528,Magnetite,Prospect,Davao del Norte
+M529,mdata.json,529,Metallic,529,Magnetite,Prospect,"Cotabato, South"
+M530,mdata.json,530,Metallic,530,Magnetite,Prospect,"Cotabato, South"
+M531,mdata.json,531,Metallic,531,Magnetite,Prospect,"Cotabato, South"
+M532,mdata.json,532,Metallic,532,Magnetite,Prospect,"Cotabato, South"
+M533,mdata.json,533,Metallic,533,Magnetite,Prospect,Davao Oriental
+M534,mdata.json,534,Metallic,534,Mn,Prospect,Kalinga-Apayao
+M535,mdata.json,535,Metallic,535,Mn,Explored,Agusan del Norte
+M536,mdata.json,536,Metallic,536,Mn,Prospect,Pangasinan
+M537,mdata.json,537,Metallic,537,Mn,Prospect,Pangasinan
+M538,mdata.json,538,Metallic,538,Mn,Prospect,Pangasinan
+M539,mdata.json,539,Metallic,539,Mn,Explored,Ilocos Norte
+M540,mdata.json,540,Metallic,540,Mn,Explored,Ilocos Norte
+M541,mdata.json,541,Metallic,541,Mn,Explored,Ilocos Norte
+M542,mdata.json,542,Metallic,542,Mn,Explored,Ilocos Norte
+M543,mdata.json,543,Metallic,543,Mn,Explored,Ilocos Norte
+M544,mdata.json,544,Metallic,544,Mn,Prospect,Misamis Occidental
+M545,mdata.json,545,Metallic,545,Mn,Prospect,Misamis Oriental
+M546,mdata.json,546,Metallic,546,Mn,Prospect,Misamis Oriental
+M547,mdata.json,547,Metallic,547,Mn,Prospect,Misamis Oriental
+M548,mdata.json,548,Metallic,548,Mn,Prospect,Misamis Oriental
+M549,mdata.json,549,Metallic,549,Mn,Prospect,Misamis Oriental
+M550,mdata.json,550,Metallic,550,Mn,Operating,Bukidnon
+M551,mdata.json,551,Metallic,551,Mn,Prospect,Bukidnon
+M552,mdata.json,552,Metallic,552,Mn,Prospect,Davao Oriental
+M553,mdata.json,553,Metallic,553,Mn,Prospect,Davao
+M554,mdata.json,554,Metallic,554,Mn,Explored,Isabela
+M555,mdata.json,555,Metallic,555,Mn,Explored,Isabela
+M556,mdata.json,556,Metallic,556,Mn,Operating,Nueva Ecija
+M557,mdata.json,557,Metallic,557,Mn,Explored,Nueva Ecija
+M558,mdata.json,558,Metallic,558,Mn,Explored,Nueva Ecija
+M559,mdata.json,559,Metallic,559,Mn,Explored,Nueva Ecija
+M560,mdata.json,560,Metallic,560,Mn,Explored,Nueva Ecija
+M561,mdata.json,561,Metallic,561,Mn,Explored,Nueva Ecija
+M562,mdata.json,562,Metallic,562,Mn,Explored,Tarlac
+M563,mdata.json,563,Metallic,563,Mn,Explored,Tarlac
+M564,mdata.json,564,Metallic,564,Mn,Explored,Tarlac
+M565,mdata.json,565,Metallic,565,Mn,Explored,Quezon
+M566,mdata.json,566,Metallic,566,Mn,Explored,Marinduque
+M567,mdata.json,567,Metallic,567,Mn,Prospect,Aurora
+M568,mdata.json,568,Metallic,568,Mn,Explored,Marinduque
+M569,mdata.json,569,Metallic,569,Mn,Explored,Palawan
+M570,mdata.json,570,Metallic,570,Mn,Explored,Palawan
+M571,mdata.json,571,Metallic,571,Mn,Explored,Palawan
+M572,mdata.json,572,Metallic,572,Mn,Explored,Camarines Norte
+M573,mdata.json,573,Metallic,573,Mn,Explored,Camarines Norte
+M574,mdata.json,574,Metallic,574,Mn,Explored,Camarines Sur
+M575,mdata.json,575,Metallic,575,Mn,Explored,Camarines Sur
+M576,mdata.json,576,Metallic,576,Mn,Explored,Camarines Sur
+M577,mdata.json,577,Metallic,577,Mn,Explored,Camarines Sur
+M578,mdata.json,578,Metallic,578,Mn,Explored,Camarines Sur
+M579,mdata.json,579,Metallic,579,Mn,Explored,Camarines Sur
+M580,mdata.json,580,Metallic,580,Mn,Explored,Catanduanes
+M581,mdata.json,581,Metallic,581,Mn,Explored,Catanduanes
+M582,mdata.json,582,Metallic,582,Mn,Explored,Catanduanes
+M583,mdata.json,583,Metallic,583,Mn,Explored,Masbate
+M584,mdata.json,584,Metallic,584,Mn,Explored,Masbate
+M585,mdata.json,585,Metallic,585,Mn,Explored,Masbate
+M586,mdata.json,586,Metallic,586,Mn,Prospect,Aklan
+M587,mdata.json,587,Metallic,587,Mn,Prospect,Antique
+M588,mdata.json,588,Metallic,588,Mn,Prospect,Antique
+M589,mdata.json,589,Metallic,589,Mn,Prospect,Antique
+M590,mdata.json,590,Metallic,590,Mn,Prospect,Aklan
+M591,mdata.json,591,Metallic,591,Mn,Prospect,Aklan
+M592,mdata.json,592,Metallic,592,Mn,Prospect,Aklan
+M593,mdata.json,593,Metallic,593,Mn,Prospect,Aklan
+M594,mdata.json,594,Metallic,594,Mn,Prospect,Antique
+M595,mdata.json,595,Metallic,595,Mn,Prospect,Negros Occidental
+M596,mdata.json,596,Metallic,596,Mn,Prospect,Negros Occidental
+M597,mdata.json,597,Metallic,597,Mn,Prospect,Negros Occidental
+M598,mdata.json,598,Metallic,598,Mn,Prospect,Negros Occidental
+M599,mdata.json,599,Metallic,599,Mn,Prospect,Negros Occidental
+M600,mdata.json,600,Metallic,600,Mn,Prospect,Iloilo
+M601,mdata.json,601,Metallic,601,Mn,Prospect,Iloilo
+M602,mdata.json,602,Metallic,602,Mn,Prospect,Antique
+M603,mdata.json,603,Metallic,603,Mn,Prospect,Aklan
+M604,mdata.json,604,Metallic,604,Mn,Explored,Bohol
+M605,mdata.json,605,Metallic,605,Mn,Explored,Negros Oriental
+M606,mdata.json,606,Metallic,606,Mn,Explored,Negros Oriental
+M607,mdata.json,607,Metallic,607,Mn,Prospect,Bohol
+M608,mdata.json,608,Metallic,608,Mn,Prospect,Bohol
+M609,mdata.json,609,Metallic,609,Mn,Prospect,Samar
+M610,mdata.json,610,Metallic,610,Mn,Prospect,Samar
+M611,mdata.json,611,Metallic,611,Mn,Prospect,Zamboanga del Sur
+M612,mdata.json,612,Metallic,612,Mn,Prospect,Zamboanga del Norte
+M613,mdata.json,613,Metallic,613,Mn,Prospect,Zamboanga del Norte
+M614,mdata.json,614,Metallic,614,Mn,Prospect,Zamboanga del Norte
+M615,mdata.json,615,Metallic,615,Mn,Prospect,Zamboanga del Sur
+M616,mdata.json,616,Metallic,616,Mn,Prospect,Zamboanga del Sur
+M617,mdata.json,617,Metallic,617,Mn,Prospect,Zamboanga del Sur
+M618,mdata.json,618,Metallic,618,Mn,Abandoned/Stopped Operation,Kalinga-Apayao
+M619,mdata.json,619,Metallic,619,Ni,Explored,Lanao del Sur
+M620,mdata.json,620,Metallic,620,Ni,Explored,Lanao del Sur
+M621,mdata.json,621,Metallic,621,Ni,Operating,Surigao del Norte
+M622,mdata.json,622,Metallic,622,Ni,Operating,Surigao del Norte
+M623,mdata.json,623,Metallic,623,Ni,Operating,Surigao del Norte
+M624,mdata.json,624,Metallic,624,Ni,Prospect,Misamis Oriental
+M625,mdata.json,625,Metallic,625,Ni,Prospect,Davao Oriental
+M626,mdata.json,626,Metallic,626,Ni,Explored,Isabela
+M627,mdata.json,627,Metallic,627,Ni,Explored,Isabela
+M628,mdata.json,628,Metallic,628,Ni,Prospect,Zambales
+M629,mdata.json,629,Metallic,629,Ni,Prospect,Zambales
+M630,mdata.json,630,Metallic,630,Ni,Operating,Zambales
+M631,mdata.json,631,Metallic,631,Ni,Explored,Mindoro Occidental
+M632,mdata.json,632,Metallic,632,Ni,Explored,Mindoro Occidental
+M633,mdata.json,633,Metallic,633,Ni,Explored,Romblon
+M634,mdata.json,634,Metallic,634,Ni,Explored,Mindoro Occidental
+M635,mdata.json,635,Metallic,635,Ni,Explored,Palawan
+M636,mdata.json,636,Metallic,636,Ni,Explored,Palawan
+M637,mdata.json,637,Metallic,637,Ni,Explored,Palawan
+M638,mdata.json,638,Metallic,638,Ni,Explored,Palawan
+M639,mdata.json,639,Metallic,639,Ni,Explored,Palawan
+M640,mdata.json,640,Metallic,640,Ni,Explored,Palawan
+M641,mdata.json,641,Metallic,641,Ni,Operating,Palawan
+M642,mdata.json,642,Metallic,642,Ni,Explored,Palawan
+M643,mdata.json,643,Metallic,643,Ni,Explored,Palawan
+M644,mdata.json,644,Metallic,644,Ni,Explored,Romblon
+M645,mdata.json,645,Metallic,645,Ni,Prospect,Camarines Sur
+M646,mdata.json,646,Metallic,646,Cr,Prospect,"Samar,Eastern"
+M647,mdata.json,647,Metallic,647,Ni,Prospect,"Samar, Eastern"
+M648,mdata.json,648,Metallic,648,Ni,Prospect,"Samar,Eastern"
+M649,mdata.json,649,Metallic,649,Ni,Prospect,"Samar, Eastern"
+M650,mdata.json,650,Metallic,650,Ni,Prospect,"Leyte, Northern"
+M651,mdata.json,651,Metallic,651,Ni,Operating,"Samar, Eastern"
+M652,mdata.json,652,Metallic,652,Ni,Explored,Tawi-tawi
+M653,mdata.json,653,Metallic,653,Au,Prospect,Aklan
+M654,mdata.json,654,Metallic,654,Ni,Explored,Camarines Sur
+M1221,mdata.json,655,Metallic,1221,Cu,Prospect,Aklan
+Q1209,qdata.json,1,Nonmetallic,1209,Aggregate/Sand & Gravel,Prospect,Antique
+Q1210,qdata.json,2,Nonmetallic,1210,Aggregate/Sand & Gravel,Prospect,Antique
+Q1211,qdata.json,3,Nonmetallic,1211,Aggregate/Sand & Gravel,Prospect,Antique
+Q1212,qdata.json,4,Nonmetallic,1212,Aggregate/Sand & Gravel,Prospect,Antique
+Q1213,qdata.json,5,Nonmetallic,1213,Aggregate/Sand & Gravel,Prospect,Antique
+Q1214,qdata.json,6,Nonmetallic,1214,Aggregate/Sand & Gravel,Prospect,Antique
+Q1215,qdata.json,7,Nonmetallic,1215,Aggregate/Sand & Gravel,Prospect,Antique
+Q1216,qdata.json,8,Nonmetallic,1216,Aggregate/Sand & Gravel,Prospect,Antique
+Q1217,qdata.json,9,Nonmetallic,1217,Aggregate/Sand & Gravel,Prospect,Antique
+Q1218,qdata.json,10,Nonmetallic,1218,Aggregate/Sand & Gravel,Prospect,Antique
+Q1219,qdata.json,11,Nonmetallic,1219,Aggregate/Sand & Gravel,Prospect,Aklan
+Q1220,qdata.json,12,Nonmetallic,1220,Aggregate/Sand & Gravel,Prospect,Aklan
+Q1222,qdata.json,13,Nonmetallic,1222,Aggregate/Sand & Gravel,Prospect,Aklan
+Q1223,qdata.json,14,Nonmetallic,1223,Aggregate/Sand & Gravel,Prospect,Aklan
+Q1224,qdata.json,15,Nonmetallic,1224,Aggregate/Sand & Gravel,Prospect,Aklan
+Q1225,qdata.json,16,Nonmetallic,1225,Limestone/lime,Prospect,Aklan
+Q1226,qdata.json,17,Nonmetallic,1226,Aggregate/Sand & Gravel,Prospect,Aklan
+Q1227,qdata.json,18,Nonmetallic,1227,Limestone/lime,Prospect,Aklan
+Q1228,qdata.json,19,Nonmetallic,1228,Limestone/lime,Prospect,Aklan
+Q1229,qdata.json,20,Nonmetallic,1229,Limestone/lime,Prospect,Aklan
+Q1230,qdata.json,21,Nonmetallic,1230,Limestone/lime,Prospect,Aklan
+Q1231,qdata.json,22,Nonmetallic,1231,Limestone/lime,Prospect,Aklan
+Q1232,qdata.json,23,Nonmetallic,1232,Limestone/lime,Prospect,Antique
+Q1233,qdata.json,24,Nonmetallic,1233,Limestone/lime,Prospect,Antique
+Q1234,qdata.json,25,Nonmetallic,1234,Limestone/lime,Prospect,Antique
+Q1235,qdata.json,26,Nonmetallic,1235,Limestone/lime,Prospect,Antique
+Q1236,qdata.json,27,Nonmetallic,1236,Aggregate/Sand & Gravel,Prospect,Aklan
+Q1237,qdata.json,28,Nonmetallic,1237,Aggregate/Sand & Gravel,Prospect,Aklan
+Q1238,qdata.json,29,Nonmetallic,1238,Aggregate/Sand & Gravel,Prospect,Aklan
+Q1239,qdata.json,30,Nonmetallic,1239,Aggregate/Sand & Gravel,Prospect,Capiz
+Q1240,qdata.json,31,Nonmetallic,1240,Aggregate/Sand & Gravel,Prospect,Aklan
+Q1241,qdata.json,32,Nonmetallic,1241,Aggregate/Sand & Gravel,Prospect,Aklan
+Q1242,qdata.json,33,Nonmetallic,1242,Aggregate/Sand & Gravel,Prospect,Capiz
+Q1243,qdata.json,34,Nonmetallic,1243,Aggregate/Sand & Gravel,Prospect,Aklan
+Q1244,qdata.json,35,Nonmetallic,1244,Limestone,Prospect,Negros Occidental
+Q1245,qdata.json,36,Nonmetallic,1245,Limestone,Prospect,Negros Occidental
+Q1246,qdata.json,37,Nonmetallic,1246,Aggregate/Sand & Gravel,Prospect,Negros Occidental
+Q1247,qdata.json,38,Nonmetallic,1247,Aggregate/Sand & Gravel,Prospect,Negros Occidental
+Q1248,qdata.json,39,Nonmetallic,1248,Aggregate/Sand & Gravel,Prospect,Negros Occidental
+Q1249,qdata.json,40,Nonmetallic,1249,Aggregate/Sand & Gravel,Prospect,Negros Occidental
+Q1250,qdata.json,41,Nonmetallic,1250,Aggregate/Sand & Gravel,Prospect,Negros Occidental
+Q1251,qdata.json,42,Nonmetallic,1251,Aggregate/Sand & Gravel,Prospect,Iloilo
+Q1252,qdata.json,43,Nonmetallic,1252,Limestone,Prospect,Capiz
+Q1253,qdata.json,44,Nonmetallic,1253,Aggregate/Sand & Gravel,Prospect,Iloilo
+Q1254,qdata.json,45,Nonmetallic,1254,Limestone,Prospect,Antique
+Q1255,qdata.json,46,Nonmetallic,1255,Limestone,Prospect,Antique
+Q1256,qdata.json,47,Nonmetallic,1256,Limestone,Prospect,Antique
+Q1257,qdata.json,48,Nonmetallic,1257,Aggregate/Sand & Gravel,Prospect,Negros Occidental
+Q1258,qdata.json,49,Nonmetallic,1258,Aggregate/Sand & Gravel,Prospect,Negros Occidental
+Q1259,qdata.json,50,Nonmetallic,1259,Aggregate/Sand & Gravel,Prospect,Negros Occidental
+Q1260,qdata.json,51,Nonmetallic,1260,Aggregate/Sand & Gravel,Prospect,Negros Occidental
+Q1261,qdata.json,52,Nonmetallic,1261,Aggregate/Sand & Gravel,Prospect,Negros Occidental

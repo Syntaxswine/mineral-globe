@@ -1,0 +1,260 @@
+key,pdf,band,top,bottom,region,mineral,province,city,product,locality,kind,permit,issued,expires,ha,state,matches,review
+R1,1,3,119.44,236.94,7,Non- Metallic,Cebu,Asturias,Limestone-cement & Shale,"Tubigagmanok, Asturias, Cebu 6042 Other Plant Location: Dunggo-an, Danao City, Cebu",MPSA,038-96VII,4/19/2021,4/19/2046,"2,383.5483",Not Producing,0702206026,
+R2,1,4,236.94,274.14,7,Non- Metallic,Cebu,Malabuyoc,Limestone-Cement,"Looc, Malabuyoc, Cebu",MPSA,059-96VII,11/18/1996,11/18/2030,306.46,Not Producing,0702229007,
+R3,1,5,274.14,312.54,7,Non- Metallic,Cebu,Malabuyoc,Limestone-Cement,"Looc, Malabuyoc, Cebu",MPSA,060-96VII,11/18/1996,11/18/2030,486.0000,Not Producing,0702229007,
+R4,1,6,312.54,368.94,7,Non- Metallic,Cebu,San Fernando,Limestone-Cement,"Tinubdan, San Fernando, Cebu Other Plant Location: Tongo, San Fernando, Cebu",MPSA,067A-97VII,6/2/2022,6/2/2047,"1,492.0406",Producing,0702241021,
+R5,1,7,368.94,451.86,7,Non- Metallic,Cebu,"Naga, Pinamungahan, Toledo",Marbleized Limestone/Filling Material/Boulders,"Brgy. Uling, City of Naga, Cebu Other Plant Location: Bunga & Cueva, Pinamungajan, Cebu Sam-ang, Toledo City, Cebu",MPSA,111-98VII Amended I,5/26/2023,5/25/2048,"2,103.6001",Producing,,Municipality or list
+R6,1,8,451.86,563.96,7,Non- Metallic,Cebu,San Fernando,Clay,"South Poblacion, San Fernando Cebu Other Plant Location: Bugho, Cabatbatan, Magsico, Ylaya & Tanañas, San Fernando, Cebu",MPSA,131-99VII,5/12/2024,5/12/2049,486.00,Not Producing,,Municipality or list
+R7,2,3,119.44,229.98,7,Non- Metallic,Cebu,Danao & Carmen,Limestone-cement & Shale,"Dungguan, Danao City, Cebu Other Plant Location: Tubigmanok, Asturias, Cebu",MPSA,132-99VII,5/20/1999,5/19/2024,"1,783.00",Producing,,Municipality or list
+R8,2,4,229.98,259.5,7,Non- Metallic,Cebu,Danao,Greywacke,N/I,MPSA,155-2000VII,4/10/2000,4/9/2025,336.38,Not Producing,,Incomplete locality
+R9,2,5,259.5,273.3,7,Metallic,Cebu,Balamban,Gold,N/I,MPSA,193-2004VII,5/22/2004,5/21/2029,841.04,Not Producing,,Incomplete locality
+R10,2,6,273.3,335.46,7,Non- Metallic,Cebu,Naga & Minglanilla,Basalt,"Cogon, Naga, Cebu",MPSA,194-2004VII,5/22/2004,5/21/2029,336.00,Producing,,Municipality or list
+R11,2,7,335.46,381.54,7,Non- Metallic,Cebu,San Fernando,Limestone-Cement,"Tinubdan, San Fernando, Cebu Other Plant Location: Tongo, San Fernando, Cebu",MPSA,205-2004VII,6/25/2004,6/24/2029,84.17,Producing,0702241021,
+R12,2,8,381.54,435.66,7,Non- Metallic,Cebu,Alcoy & Dalaguete,Dolomite,"Pugalo, Alcoy, Cebu",MPSA,208-2005VII,3/4/2005,3/3/2030,524.61,Producing,,Municipality or list
+R13,2,9,435.66,546.56,7,Metallic,Cebu,Toledo,Copper,"Brgy. Biga, Toledo City, Cebu Other Plant Location: Don Andres Soriano, Toledo City, Cebu",MPSA,210-2005VII,4/28/2005,4/27/2030,234.29,Producing,0702251004,
+R14,3,3,119.45,228.06,7,Metallic,Cebu,Toledo,"Copper, Gold, Silver","Brgy. Biga, Toledo City, Cebu",MPSA,264-2008VII,7/9/2008,7/8/2033,648.02,Producing,0702251004,
+R15,3,4,228.06,313.62,7,Non- Metallic,Cebu,Naga,Limestone-cement & Greywacke,"Apo Cement Compound, Brgy. Tina-an, Naga City, Cebu Other Plant Location: Naalad & Mainit, City of Naga, Cebu",MPSA,286-2009VII,6/19/2009,6/18/2034,129.96,Producing,,Municipality or list
+R16,3,5,313.62,400.74,7,Non- Metallic,Cebu,Naga,"Limestone-cement, Greywacke, Bentonite, Sandstone, & other mineral deposits","Apo Cement Compound, Brgy. Tina-an, Naga City, Cebu Other Plant Location: Pangdan & Cantao-an, City of Naga, Cebu",MPSA,287-2009VII,6/19/2009,6/18/2034,84.16,Not Producing,,Municipality or list
+R17,3,6,400.74,511.26,7,Metallic,Cebu,Naga & Toledo,Copper; Gold and other associated minerals,"ACMDC Compound, Brgy. Don Andres Soriano, Toledo City, Cbeu 6038 Other Plant Location: Uling, City of Naga, Cebu Poog, Cantabaco & Biga, Toledo City, Cebu",MPSA,307-2009VII,12/23/2009,7/8/2034,"1,274.13",Not Producing,,Municipality or list
+R18,3,7,511.26,556.52,7,Non- Metallic,Cebu,Pinamungahan,Silica Sand,"Duangan, Pinamungajan, Cebu Other Plant Location: Binabag & Punod, Pinamungajan, Cebu",MPSA,314-2010VII,2/10/2010,2/9/2035,84.145,Producing,,Municipality or list
+R19,4,3,119.45,213.9,7,Non- Metallic,Cebu,Pinamungahan,Silica Sand,"South Poblacion, San Fernando Cebu Other Plant Location: Lut-od, Ponod, Sibago, Duangan, Guimbawi-an, Anislag, Binabag, Busay & Sambagon, Pinamungajan, Cebu",MPSA,323-2010VII,2/26/2010,2/25/2035,"1,257.18",Not Producing,,Municipality or list
+R20,4,4,213.9,227.7,7,Non- Metallic,Cebu,Cebu City,Diorite/Basalt,N/I,MPSA,327-2010VII,2/26/2010,2/25/2035,336.52,Not Producing,,Incomplete locality
+R21,4,5,227.7,269.1,7,Non- Metallic,Cebu,San Fernando & Naga,Siliceous Clay,"Brgy. Tubod, Magsico, Bugho, and Cabatbatan of the Municipality of San Fernando, Cebu Other Plant Location: Alpaco & Jaguimit, City of Naga, Cebu",MPSA,330-2010VII,4/30/2010,4/29/2035,"1,683.06",Not Producing,,Municipality or list
+R22,4,6,269.1,358.86,7,Non- Metallic,Cebu,San Fernando & Naga,"Graywacke, Sandstone, Bentonite, Silica","Apo Cement Compound, Brgy. Tina-an, Naga City, Cebu Other Plant Location: Inoburan & Langtad, City of Naga, Cebu Pitalo, Tananias, Tabuan, Lakaron & San Isidro, San Fernando, Cebu",MPSA,335-2010VII,5/31/2010,5/30/2035,170.99,Not Producing,,Municipality or list
+R23,4,7,358.86,451.38,7,Non- Metallic,Cebu,San Fernando,Clay,"South Poblacion, San Fernando Cebu Other Plant Location: Magsico & Tabionan, San Fernando, Cebu",MPSA,348-2010VII,6/25/2010,6/24/2035,496.58,Not Producing,,Municipality or list
+R24,4,8,451.38,517.04,7,Non- Metallic,Cebu,Toledo,Limestone-Cement,"Brgy. Binabag, Pinamungajan, Cebu",MPSA,045-96VII,12/6/2010 (Date Awarded),12/6/2035,"3,028.74",Not Producing,,Municipality or list
+R25,5,3,119.45,184.74,7,Non- Metallic,Cebu,Toledo,Limestone-Cement,"Brgy. Sacsac, Pinamunagjan, Cebu Other Plant Location: Brgy. Binabag, Pinamungajan, Cebu",MPSA,046-96VII,12/6/2010 (Date Awarded),12/6/2035,"1,766.81",Not Producing,,Municipality or list
+R26,5,4,184.74,275.34,7,Non- Metallic,Cebu,Naga,Limestone-Cement,"Apo Cement Compound, Brgy. Tina-an, Naga City, Cebu",MPSA,013-93VII,2/28/2018,2/28/2043,192.00,Producing,,Municipality or list
+R27,5,5,275.34,335.58,7,Non- Metallic,Bohol,Garcia- Hernandez,Limestone- Industrial,"West Poblacion, Garcia-Hernandez, Bohol",MPSA,150-2000VII,1/7/2025,1/7/2050,640.00,Producing,,Check spelling or subdivision
+R28,5,6,335.58,404.22,7,Non- Metallic,Cebu,Alcoy,Dolomite,"Pugalo, Alcoy, Cebu 6023 Other Plant Location: West Canayaon, Garcia-Hernandez, Cebu",MPP,007-2005VII 3rd Renewal,7/10/2023,7/9/2028,N/I,Producing,0702202007,
+R29,5,7,404.22,495.2,7,Non- Metallic,Cebu,Minglanilla,Basalt/Boulders/Filli ng Materials,"Brgy. Camp 8, Minglanilla, Cebu",MPP,000012-VII,6/27/2025,6/27/2030,8.5057,Producing,0702232004,
+R30,6,3,119.45,236.94,7,Non- Metallic,Bohol,Garcia-Hernandez,Aggregates,"West Canayaon, Garcia-Hernandez, Bohol 6307 Other Plant Location: Pugalo, Alcoy, Cebu",MPP,002-2000VII 4th Renewal,11/20/2023,11/19/2028,N/I,Producing,,Check spelling or subdivision
+R31,6,4,236.94,250.74,7,Non- Metallic,Cebu,Tabogon,Limestone-Const. Materials,"Daantabogon, Tabogon, Cebu",QP,2025-01,2/4/2025,5/4/2025,4.5892,Producing,0702248007,
+R32,6,5,250.74,264.54,7,Non- Metallic,Cebu,Compostela,Diorite,"Bagalnga, Compostela, Cebu",QP,2025-02,2/4/2025,5/4/2025,0.8707,Producing,0702218001,
+R33,6,6,264.54,278.34,7,Non- Metallic,Cebu,Alcantara,Limestone-Const. Materials,"Cabil-isan, Alcantara, Cebu",QP,2025-03,2/19/2025,5/19/2025,4.9593,Producing,0702201002,
+R34,6,7,278.34,298.98,7,Non- Metallic,Cebu,Medellin,Limestone-Const. Materials,"Kawit, Medellin, Cebu",QP,2025-04,2/6/2025,5/6/2025,4.9997,Producing,0702231010,
+R35,6,8,298.98,312.78,7,Non- Metallic,Cebu,Compostela,Limestone-Const. Materials,"Buluang, Compostela, Cebu",QP,2025-05,3/11/2025,6/9/2025,1.4055,Producing,0702218003,
+R36,6,9,312.78,333.42,7,Non- Metallic,Cebu,San Fernando,Limestone - Cement,"Basak, San Fernando, Cebu",QP,2025-06,2/26/2025,5/26/2025,5.0000,Producing,0702241005,
+R37,6,10,333.42,347.22,7,Non- Metallic,Cebu,Talisay,Limestone-Const. Materials,"Lagtang, Talisay City, Cebu",QP,2025-07,3/4/2025,6/1/2025,4.9997,Producing,0702250006,
+R38,6,11,347.22,361.02,7,Non- Metallic,Cebu,Naga,Diorite,"Pangdan, Naga City, Cebu",QP,2025-08,2/26/2025,5/26/2025,4.5006,Producing,0702234020,
+R39,6,12,361.02,374.82,7,Non- Metallic,Cebu,Naga,Serpentinized Peridotite,"Cogon, Naga City, Cebu",QP,2025-09,3/27/2025,6/25/2025,3.9582,Producing,0702234007,
+R40,6,13,374.82,395.46,7,Non- Metallic,Cebu,Naga,Greywacke,"Pangdan, Naga City, Cebu",QP,2025-10,4/22/2025,7/20/2025,4.7796,Producing,0702234020,
+R41,6,14,395.46,409.26,7,Non- Metallic,Cebu,Consolacion,Basalt,"Panoypoy, Consolacion, Cebu",QP,2025-11,5/20/2025,8/16/2025,1.3278,Producing,0702219011,
+R42,6,15,409.26,429.9,7,Non- Metallic,Cebu,Medellin,Limestone-Const. Materials,"Kawit, Medellin, Cebu",QP,2025-12,5/5/2025,8/2/2025,4.9997,Producing,0702231010,
+R43,6,16,429.9,450.54,7,Non- Metallic,Cebu,Pinamungahan,Limestone-Const. Materials,"Anislag, Pinamungajan, Cebu",QP,2025-13,5/29/2025,8/27/2025,4.1131,Producing,,Municipality or list
+R44,6,17,450.54,471.18,7,Non- Metallic,Cebu,San Fernando,Limestone - Cement,"Basak, San Fernando. Cebu",QP,2025-14,6/5/2025,9/3/2025,5.0000,Producing,,Municipality or list
+R45,6,18,471.18,484.98,7,Non- Metallic,Cebu,Consolacion,Basalt,"Panoypoy, Consolacion, Cebu",QP,2025-15,6/10/2025,9/8/2025,4.9995,Producing,0702219011,
+R46,6,19,484.98,498.78,7,Non- Metallic,Cebu,Medellin,Limestone-Const. Materials,"Caputatan, Norte, Medellin, Cebu",QP,2025-16,6/10/2025,9/8/2025,4.5006,Producing,,Municipality or list
+R47,6,20,498.78,512.58,7,Non- Metallic,Cebu,Carcar,Limestone-Const. Materials,"Bolinawan, Carcar City, Cebu",QP,2025-17,6/9/2025,9/7/2025,0.7794,Producing,0702214001,
+R48,6,21,512.58,526.38,7,Non- Metallic,Cebu,Naga,Diorite,"Pangdan, Naga City, Cebu",QP,2025-18,6/20/2025,9/18/2025,4.5006,Producing,0702234020,
+R49,6,22,526.38,540.18,7,Non- Metallic,Cebu,Naga,Limestone-Const. Materials,"Lutac, Naga City, Cebu",QP,2025-19,6/20/2025,9/18/2025,4.5006,Producing,0702234015,
+R50,6,23,540.18,553.98,7,Non- Metallic,Cebu,Talisay,Limestone-Const. Materials,"Lagtang, Talisay City, Cebu",QP,2025-20,6/24/2025,9/22/2025,5.0000,Producing,0702250006,
+R51,6,24,553.98,561.68,7,Non- Metallic,Cebu,Dalaguete,Dolomite,"Tuba, Dalaguete, Cebu",QP,2025-21,11/3/2025,11/2/2026,4.9999,Producing,0702222032,
+R52,7,3,119.45,133.26,7,Non- Metallic,Cebu,San Fernando,Siliceous Clay,"Magsico, San Fernando, Cebu",QP,2025-22,10/29/2025,10/28/2026,5.0000,Producing,0702241012,
+R53,7,4,133.26,147.06,7,Non- Metallic,Cebu,Naga,Serpentinized Peridotite,"Cogon, Naga City, Cebu",QP,2025-23,10/29/2025,10/28/2026,2.4872,Producing,0702234007,
+R54,7,5,147.06,167.7,7,Non- Metallic,Cebu,San Fernando,Limestone - Cement,"Basak, San Fernando, Cebu",QP,2025-24,10/29/2025,10/28/2026,4.9497,Producing,0702241005,
+R55,7,6,167.7,188.34,7,Non- Metallic,Cebu,Naga,Greywacke,"Pangdan, Naga City, Cebu",QP,2025-25,10/29/2025,10/28/2026,4.7796,Producing,0702234020,
+R56,7,7,188.34,202.14,7,Non- Metallic,Cebu,Alcantara,Limestone-Const. Materials,"Cabil-isan, Alcantara, Cebu",QP,2025-26,11/7/2025,11/6/2026,N/I,Producing,0702201002,
+R57,7,8,202.14,215.94,7,Non- Metallic,Cebu,Compostela,Limestone-Const. Materials,"Buluang, Compostela, Cebu",QP,2025-27,11/24/2025,11/23/2026,N/I,Producing,0702218003,
+R58,7,9,215.94,229.74,7,Non- Metallic,Cebu,Minglanilla,Weathered Andesite,"Guindarohan, Minglanilla, Cebu",QP,2024-30,11/22/2024,2/19/2025,4.0000,Producing,,Check spelling or subdivision
+R59,7,10,229.74,243.54,7,Non- Metallic,Cebu,Consolacion,Basalt,"Panoypoy, Consolacion, Cebu",QP,2024-40,11/20/2024,2/17/2025,1.3278,Producing,0702219011,
+R60,7,11,243.54,257.34,7,Non- Metallic,Cebu,Naga City,Diorite,"Pangdan, Naga City, Cebu",QP,2024-41,10/23/2024,1/20/2025,4.5006,Producing,0702234020,
+R61,7,12,257.34,277.98,7,Non- Metallic,Cebu,Compostela,Limestone-Const. Materials,"Tamiao, Compostela, Cebu",QP,2024-42,10/24/2024,1/21/2025,4.9800,Not Producing,0702218016,
+R62,7,13,277.98,291.78,7,Non- Metallic,Cebu,Compostela,Limestone-Const. Materials,"Cambang-ug, Toledo City, Cebu",QP,2024-43,12/5/2024,3/4/2025,4.9994,Producing,,Municipality or list
+R63,7,14,291.78,305.58,7,Non- Metallic,Cebu,Talisay City,Limestone-Const. Materials,"Lagtang, Talisay City, Cebu",QP,2024-44,12/4/2024,3/3/2025,5.0000,Producing,0702250006,
+R64,7,15,305.58,328.14,7,Non- Metallic,Cebu,Medellin,Limestone-Const. Materials,"Kawit, Medellin, Cebu",QP,2024-45,11/11/2024,2/8/2025,4.9997,Producing,0702231010,
+R65,7,16,328.14,343.02,7,Non- Metallic,Cebu,Naga,Limestone-Const. Materials,"Lutac, Naga City, Cebu",QP,2024-46,1/20/2025,3/7/2025,4.8605,Producing,0702234015,
+R66,7,17,343.02,363.66,7,Non- Metallic,Cebu,Naga,Greywacke,"Pangdan, Naga City, Cebu",QP,2024-47,12/4/2024,3/3/2025,4.7796,Producing,0702234020,
+R67,7,18,363.66,392.46,7,Non- Metallic,Cebu,Naga City,Serpentinized Peridotite,"Cogon, Naga City, Cebu",QP,2024-48,12/10/2024,3/9/2025,3.9582,Producing,0702234007,
+R68,7,19,392.46,413.1,7,Non- Metallic,Cebu,San Fernando,Limestone - Cement,"Basak, San Fernando, Cebu",QP,2024-49,12/10/2024,3/9/2025,4.9497,Producing,0702241005,
+R69,7,20,413.1,433.74,7,Non- Metallic,Cebu,Dalaguete,Dolomite,"Tuba, Dalaguete, Cebu",QP,2024-50,2/4/2025,5/4/2025,5.0000,Producing,0702222032,
+R70,7,21,433.74,447.54,7,Non- Metallic,Cebu,San Fernando,Siliceous Clay,"Magsico, San Fernando, Cebu",QP,2024-51,2/4/2025,5/4/2025,5.0000,Producing,0702241012,
+R71,7,22,447.54,461.34,7,Non- Metallic,Cebu,Carcar,Limestone-Const. Materials,"Bolinawan, Carcar City, Cebu",QP,2024-52,12/10/2024,3/9/2025,0.7794,Producing,0702214001,
+R72,7,23,461.34,475.14,7,Non- Metallic,Cebu,Consolacion,Basalt,"Panoypoy, Consolacion, Cebu",QP,2024-53,2/4/2025,5/4/2025,4.9995,Producing,0702219011,
+R73,7,24,475.14,488.94,7,Non- Metallic,Cebu,Alcantara,Limestone-Const. Materials,"Cabil-isan, Alcantara, Cebu",QP,2024-54,2/4/2025,5/4/2025,2.4454,Producing,0702201002,
+R74,7,25,488.94,502.74,7,Non- Metallic,Cebu,Medellin,Limestone-Const. Materials,"Caputatan, Norte, Medellin, Cebu",QP,2024-55,2/4/2025,5/4/2025,4.9999,Producing,,Municipality or list
+R75,7,26,502.74,516.54,7,Non- Metallic,Cebu,Minglanilla,Diorite,"Guindarohon, Minglanilla, Cebu",QP,2023-21,4/28/2025,7/26/2025,3.1884,Not Producing,,Check spelling or subdivision
+R76,7,27,516.54,530.34,7,Non- Metallic,Cebu,Argao,Filling Materials,"Binlod, Argao, Cebu",SDP,2025-01,2/4/2025,5/4/2025,N/I,Producing,0702205006,
+R77,7,28,530.34,544.14,7,Non- Metallic,Cebu,Barili,Filling Materials,"Mantayupan, Barili, Cebu",SDP,2025-02,2/28/2025,5/28/2025,N/I,Producing,0702210028,
+R78,7,29,544.14,557.94,7,Non- Metallic,Cebu,Consolacion,Basalt,"Panoypoy, Consolacion, Cebu",SDP,2025-03,2/20/2025,5/18/2025,N/I,Producing,0702219011,
+R79,7,30,557.94,571.76,7,Non- Metallic,Cebu,Minglanilla,Filling Materials,"Tunghaan, Minglanilla, Cebu",SDP,2025-04,2/19/2025,5/19/2025,N/I,Producing,0702232016,
+R80,8,3,119.45,133.26,7,Non- Metallic,Cebu,Toledo,Filling Materials,"DAS, Toledo City, Cebu",SDP,2025-05,2/16/2025,5/14/2025,N/I,Producing,,Check spelling or subdivision
+R81,8,4,133.26,147.06,7,Non- Metallic,Cebu,Barili,Filling Materials,"Mantayupan, Barili, Cebu",SDP,2025-07,2/26/2025,4/13/2025,N/I,Producing,0702210028,
+R82,8,5,147.06,160.86,7,Non- Metallic,Cebu,Tuburan,Filling Materials,"Poblacion 8 and Mangga, Tuburan, Cebu",SDP,2025-08,4/25/2025,7/23/2025,N/I,Not Producing,,Check spelling or subdivision
+R83,8,6,160.86,188.46,7,Non- Metallic,Cebu,Toledo,Filling Materials,"Don Andres Soriano, Toledo City, Cebu",SDP,2025-09,3/10/2025,8/7/2025,N/I,Producing,0702251016,
+R84,8,7,188.46,202.26,7,Non- Metallic,Cebu,Santander,Filling Materials,"Cabutongan, Santander, Cebu",SDP,2025-10 (Amendment No. 1),4/25/2025,10/24/2025,N/I,Not Producing,0702245002,
+R85,8,8,202.26,216.06,7,Non- Metallic,Cebu,Minglanilla,Filling Materials,"Guindarohan, Minglanilla, Cebu",SDP,2025-11,6/18/2025,9/16/2025,N/I,Producing,,Check spelling or subdivision
+R86,8,9,216.06,229.86,7,Non- Metallic,Cebu,Carmen,Filling Materials,"Fuente, Carmen, Cebu",SDP,2025-13,3/21/2025,6/18/2025,N/I,Producing,,Check spelling or subdivision
+R87,8,10,229.86,250.5,7,Non- Metallic,Cebu,Consolacion,Filling Materials,"Casili, Consolacion, Cebu",SDP,2025-15,3/27/2025,5/25/2025,N/I,Producing,0702219003,
+R88,8,11,250.5,271.14,7,Non- Metallic,Cebu,Consolacion,Filling Materials,"Upper Casili, Consolacion, Cebu",SDP,2025-16,4/7/2025,5/6/2025,N/I,Producing,,Check spelling or subdivision
+R89,8,12,271.14,284.94,7,Non- Metallic,Cebu,Naga,Filling Materials,"Tangke, Naga City, Cebu",SDP,2025-17,4/4/2025,7/2/2025,N/I,Producing,0702234024,
+R90,8,13,284.94,298.74,7,Non- Metallic,Cebu,Talisay,Filling Materials,"Lagtang, Talisay City, Cebu",SDP,2025-18,4/3/2025,7/1/2025,N/I,Producing,0702250006,
+R91,8,14,298.74,312.54,7,Non- Metallic,Cebu,Argao,Filling Materials,"Sumaguan, Argao, Cebu",SDP,2025-19,4/29/2025,7/27/2025,N/I,Producing,0702205037,
+R92,8,15,312.54,326.34,7,Non- Metallic,Cebu,Consolacion,Filling Materials,"Danglag, Consolacion, Cebu",SDP,2025-20,5/28/2025,8/26/2025,N/I,Producing,0702219004,
+R93,8,16,326.34,357.06,7,Non- Metallic,Cebu,Consolacion,Limestone-Const. Materials,"Tilhaong, Consolacion, Cebu",SDP,2025-21,6/4/2025,9/2/2025,N/I,Producing,0702219019,
+R94,8,17,357.06,377.7,7,Non- Metallic,Cebu,Consolacion,Diorite,"Polog, Consolacion, Cebu",SDP,2025-22,6/4/2025,9/2/2025,N/I,Producing,0702219015,
+R95,8,18,377.7,391.5,7,Non- Metallic,Cebu,Carmen,Filling Materials,"Puente, Carmen, Cebu",SDP,2025-24,6/18/2025,6/17/2030,N/I,Producing,0702215017,
+R96,8,19,391.5,412.14,7,Non- Metallic,Cebu,Compostela,Filling Materials,"Poblacion, Compostela, Cebu",SDP,2025-25,6/25/2025,9/23/2025,N/I,Producing,0702218014,
+R97,8,20,412.14,439.38,7,Non- Metallic,Cebu,Consolacion,Filling Materials,"Garing, Consolacion, Cebu",SDP,2025-26,6/19/2025,9/17/2025,N/I,Producing,0702219005,
+R98,8,21,439.38,466.98,7,Non- Metallic,Cebu,Toledo,Filling Materials,"Don Andres Soriano, Toledo City, Cebu",SDP,2025-27,6/19/2025,6/18/2030,N/I,Producing,0702251016,
+R99,8,22,466.98,480.78,7,Non- Metallic,Cebu,Talisay,Filling Materials,"Lagtang, Talisay City, Cebu",SDP,2025-28,9/29/2025,3/28/2026,N/I,Producing,0702250006,
+R100,8,23,480.78,494.58,7,Non- Metallic,Cebu,Argao,Limestone-Const. Materials,"Sumaguan, Argao, Cebu",SDP,2025-29,10/6/2025,4/5/2026,N/I,Producing,0702205037,
+R101,8,24,494.58,508.38,7,Non- Metallic,Cebu,Consolacion,Limestone-Const. Materials,"Danglag, Consolacion, Cebu",SDP,2025-30,10/8/2025,1/6/2025,N/I,Producing,0702219004,
+R102,8,25,508.38,529.02,7,Non- Metallic,Cebu,Consolacion,Limestone-Const. Materials,"Casili, Consolacion, Cebu",SDP,2025-31,10/8/2025,1/6/2026,N/I,Producing,0702219003,
+R103,8,26,529.02,556.62,7,Non- Metallic,Cebu,Toledo,Filling Materials,"Don Andres Soriano, Toledo City, Cebu",SDP,2025-32,10/6/2025,10/5/2026,N/I,Not Producing,0702251016,
+R104,8,27,556.62,570.44,7,Non- Metallic,Cebu,Consolacion,Basalt,"Panoypoy, Consolacion, Cebu",SDP,2025-33,10/9/2025,1/7/2025,N/I,Producing,0702219011,
+R105,9,3,119.45,133.26,7,Non- Metallic,Cebu,Minglanilla,Filling Materials,"Guindarohan, Minglanilla, Cebu",SDP,2025-34,10/6/2025,4/5/2026,N/I,Producing,,Check spelling or subdivision
+R106,9,4,133.26,140.94,7,Non- Metallic,Cebu,Talisay,Filling Materials,"Dumlog, Talisay City, Cebu",SDP,2025-35,10/13/2025,11/12/2025,N/I,Producing,0702250004,
+R107,9,5,140.94,154.74,7,Non- Metallic,Cebu,Barili,Limestone-Const. Materials,"Mantayupan, Barili, Cebu",SDP,2025-36,10/14/2025,1/12/2026,N/I,Producing,0702210028,
+R108,9,6,154.74,185.82,7,Non- Metallic,Cebu,Consolacion,Filling Materials,"Tilhaong, Consolacion, Cebu",SDP,2025-38,10/24/2025,4/22/2026,N/I,Producing,0702219019,
+R109,9,7,185.82,199.62,7,Non- Metallic,Cebu,Minglanilla,Filling Materials,"Cuanos, Minglanilla, Cebu",SDP,2025-39,10/24/2025,10/22/2026,N/I,Not Producing,0702232005,
+R110,9,8,199.62,229.14,7,Non- Metallic,Cebu,Consolacion,Filling Materials,"Garing, Consolacion, Cebu",SDP,2025-42,12/2/2025,6/1/2026,N/I,Producing,0702219005,
+R111,9,9,229.14,242.94,7,Non- Metallic,Cebu,Naga,Filling Materials,"Langtad, City of Naga, Cebu",SDP,2025-44,12/22/2025,6/21/2026,N/I,Not Producing,0702234014,
+R112,9,10,242.94,266.34,7,Non- Metallic,Cebu,Naga,Diorite,"Pangdan, Naga City, Cebu",SDP,2024-47,2/4/2025,5/4/2025,N/I,Producing,0702234020,
+R113,9,11,266.34,280.14,7,Non- Metallic,Cebu,Naga,Filling Materials,"Cogon, City of Naga, Cebu",SDP,2024-48,2/4/2025,5/4/2025,N/I,Producing,0702234007,
+R114,9,12,280.14,303.54,7,Non- Metallic,Cebu,Talisay,Limestone-Const. Materials,"Lagtang, Talisay City, Cebu",SDP,2024-49,2/4/2025,5/4/2025,N/I,Producing,0702250006,
+R115,9,13,303.54,317.34,7,Non- Metallic,Cebu,San Fernando,Filling Materials,"Magsico, San Fernando, Cebu",SDP,2024-51,2/4/2025,5/4/2025,N/I,Producing,0702241012,
+R116,9,14,317.34,331.14,7,Non- Metallic,Cebu,Carcar,Limestone-Const. Materials,"Bolinawan, Carcar City, Cebu",SDP,2024-52,12/9/2024,3/9/2025,N/I,Producing,0702214001,
+R117,9,15,331.14,344.94,7,Non- Metallic,Cebu,Consolacion,Filling Materials,"Casili, Consolacion, Cebu",SDP,2024-53,12/9/2024,3/9/2025,N/I,Producing,0702219003,
+R118,9,16,344.94,358.74,7,Non- Metallic,Cebu,Minglanilla,Filling Materials,"Guindarohon, Minglanilla, Cebu",SDP,2024-54,4/25/2025,7/23/2025,N/I,Producing,,Check spelling or subdivision
+R119,9,17,358.74,372.54,7,Non- Metallic,Cebu,Consolacion,Filling Materials,"Puente, Carmen, Cebu",SDP,2024-56,12/18/2024,3/18/2025,N/I,Producing,,Municipality or list
+R120,9,18,372.54,386.34,7,Non- Metallic,Bohol,Clarin,Limestone-Const. Materials,"Bacani, Clarin, Bohol",QP,002-02-05-25,2/5/2025,2/5/2027,4.3857,Producing,0701214001,
+R121,9,19,386.34,400.14,7,Non- Metallic,Bohol,Tubigon,Limestone-Const. Materials,"Buenos Aires, Tubigon, Bohol",QP,003-02-21-25,2/21/2025,2/21/2027,2.2140,Producing,0701245007,
+R122,9,20,400.14,413.94,7,Non- Metallic,Bohol,Tubigon,Limestone-Const. Materials,"Buenos Aires, Tubigon, Bohol",QP,004-02-21-25,2/21/2025,2/21/2027,4.8607,Producing,0701245007,
+R123,9,21,413.94,427.74,7,Non- Metallic,Bohol,Alicia,Diorite,"Cabatang, Alicia, Bohol",QP,005-02-28-25,2/28/2025,2/28/2027,4.9954,Producing,0701202001,
+R124,9,22,427.74,441.54,7,Non- Metallic,Bohol,Baclayon,Limestone-Const. Materials,"San Juan, Buenaventura, Baclayon, Bohol",QP,006-02-28-25,2/28/2025,2/28/2027,4.8718,Producing,,Municipality or list
+R125,9,23,441.54,455.34,7,Non- Metallic,Bohol,Alicia,Limestone-Const. Materials,"Untaga, Alicia, Bohol",QP,007-03-03-25,3/3/2025,3/3/2027,4.8642,Producing,0701202015,
+R126,9,24,455.34,469.14,7,Non- Metallic,Bohol,Carmen,Diorite,"Villafuerte, Carmen, Bohol",QP,008-03-05-25,3/5/2025,3/5/2027,5.0000,Producing,0701212028,
+R127,9,25,469.14,482.94,7,Non- Metallic,Bohol,Baclayon,Limestone-Const. Materials,"San Roque, Baclayon, Bohol",QP,009-03-25-25,3/25/2025,3/25/2027,4.4004,Producing,0701205013,
+R128,9,26,482.94,496.74,7,Non- Metallic,Bohol,Carmen,Limestone-Const. Materials,"Villafuerte, Carmen, Bohol",QP,010-03-26-25,3/26/2025,3/26/2027,4.6816,Producing,0701212028,
+R129,9,27,496.74,510.54,7,Non- Metallic,Bohol,Mabini,Limestone-Const. Materials,"San Jose, Mabini, Bohol",QP,011-04-03-25,4/3/2025,4/3/2027,4.9998,Producing,0701231018,
+R130,9,28,510.54,524.34,7,Non- Metallic,Bohol,Baclayon,Limestone-Const. Materials,"San Juan, Buenaventura, Baclayon, Bohol",QP,012-04-24-25,4/24/2025,4/24/2027,N/I,Producing,,Municipality or list
+R131,9,29,524.34,538.14,7,Non- Metallic,Bohol,Tubigon,Limestone-Const. Materials,"Pinayagan Norte, Tubigon, Bohol",QP,013-05-06-25,5/6/2025,5/6/2027,2.2037,Producing,0701245024,
+R132,9,30,538.14,551.94,7,Non- Metallic,Bohol,Carmen,Diorite,"Villafuerte, Carmen, Bohol",QP,014-05-07-25,5/7/2025,5/7/2027,4.8335,Producing,0701212028,
+R133,9,31,551.94,565.76,7,Non- Metallic,Bohol,Anda,Limestone-Const. Materials,"Candabong, Anda, Bohol",QP,015-05-30-25,5/30/2025,5/30/2027,1.2170,Producing,0701203005,
+R134,10,3,119.45,133.26,7,Non- Metallic,Bohol,Corella,Limestone-Const. Materials,"Cancatac, Corella, Bohol",QP,016-06-11-25,6/11/2025,6/11/2027,2.4808,Producing,0701215004,
+R135,10,4,133.26,147.06,7,Non- Metallic,Bohol,Tubigon,Limestone-Const. Materials,"Pinayagan Norte, Tubigon, Bohol",QP,017-07-25-25,7/25/2025,7/25/2027,3.0000,Producing,0701245024,
+R136,10,5,147.06,160.86,7,Non- Metallic,Bohol,Corella,Limestone-Const. Materials,"Canapnapan, Corella, Bohol",QP,018-09-16-25,9/16/2025,9/16/2027,4.4585,Producing,0701215003,
+R137,10,6,160.86,174.66,7,Non- Metallic,Bohol,Alicia,Diorite,"Cabatang, Alicia, Bohol",QP,019-10-06-25,10/6/2025,10/6/2027,5.0000,Producing,0701202001,
+R138,10,7,174.66,188.46,7,Non- Metallic,Bohol,Antequera,Limestone-Const. Materials,"Cansibuan, Antequera, Bohol",QP,020-10-07-25,10/7/2025,10/7/2027,3.4303,Producing,0701204008,
+R139,10,8,188.46,202.26,7,Non- Metallic,Bohol,Clarin,Andesite,"Candajec, Clarin, Bohol",QP,022-10-24-25,10/24/2025,10/24/2027,4.5581,not Producing,0701214010,
+R140,10,9,202.26,216.06,7,Non- Metallic,Bohol,Maribojoc,Limestone-Const. Materials,"Candavid, Maribojoc, Bohol",QP,023-11-11-25,11/11/2025,11/11/2027,3.7940,Producing,0701232009,
+R141,10,10,216.06,229.86,7,Non- Metallic,Bohol,Bilar,Limestone-Const. Materials,"Rizal, Bilar, Bohol",QP,024-11-14-25,11/14/2025,11/14/2027,4.6382,not Producing,0701208013,
+R142,10,11,229.86,243.66,7,Non- Metallic,Bohol,Trinidad,Diorite,"Kinan-oan, Trinidad, Bohol",QP,025-11-27-25,11/27/2025,11/27/2027,3.4423,Producing,0701244008,
+R143,10,12,243.66,257.46,7,Non- Metallic,Bohol,Carmen,Andesite,"Villafuerte, Carmen, Bohol",QP,026-12-11-25,12/11/2025,12/11/2027,4.9000,Producing,0701212028,
+R144,10,13,257.46,271.26,7,Non- Metallic,Bohol,Corella,Limestone-Const. Materials,"Cancatac, Corella, Bohol",QP,001-01-22-24,1/22/2024,1/22/2026,4.8862,Producing,0701215004,
+R145,10,14,271.26,285.06,7,Non- Metallic,Bohol,Trinidad,Diorite,"Santo Tomas, Trinidad, Bohol",QP,002-02-12-24,2/12/2024,2/12/2026,2.8545,Producing,0701244018,
+R146,10,15,285.06,298.86,7,Non- Metallic,Bohol,Talibon,Diorite,"San Roque, Talibon, Bohol",QP,003-02-12-24,2/12/2024,2/12/2026,3.6765,Producing,0701243032,
+R147,10,16,298.86,312.66,7,Non- Metallic,Bohol,Baclayon,Limestone-Const. Materials,"San Juan, Buenaventura, Baclayon, Bohol",QP,004-02-16-24,2/16/2024,2/16/2026,5.0000,Producing,,Municipality or list
+R148,10,17,312.66,326.46,7,Non- Metallic,Bohol,Sikatuna,Limestone-Const. Materials,"Libjo, Sikatuna, Bohol",QP,005-02-22-24,2/22/2024,2/22/2026,2.2010,Producing,0701241008,
+R149,10,18,326.46,340.26,7,Non- Metallic,Bohol,Talibon,Diorite,"Bagacay, Talibon, Bohol",QP,006-02-23-24,2/23/2024,2/23/2026,4.4708,Producing,0701243001,
+R150,10,19,340.26,354.06,7,Non- Metallic,Bohol,Mabini,Limestone-Const. Materials,"Bulawanan, Mabini, Bohol",QP,007-03-05-24,3/5/2024,3/5/2026,5.0000,Producing,,Check spelling or subdivision
+R151,10,20,354.06,367.86,7,Non- Metallic,Bohol,Getafe,Diorite,"Buyog, Getafe, Bohol",QP,008-03-19-24,3/19/2024,3/19/2026,5.0000,Not Producing,0701226003,
+R152,10,21,367.86,381.66,7,Non- Metallic,Bohol,Clarin,Basalt,"Candajec, Clarin, Bohol",QP,009-04-29-24,4/25/2024,4/25/2026,4.8179,Producing,0701214010,
+R153,10,22,381.66,395.46,7,Non- Metallic,Bohol,San Miguel,Limestone-Const. Materials,"Cagawasan, San Miguel, Bohol",QP,010-05-23-24,5/13/2024,5/13/2026,4.7868,Producing,,Check spelling or subdivision
+R154,10,23,395.46,409.26,7,Non- Metallic,Bohol,Sevilla,Limestone-Const. Materials,"Cambagui, Sevilla, Bohol",QP,011-06-04-24,5/27/2024,5/27/2026,0.6001,Producing,0701239006,
+R155,10,24,409.26,423.06,7,Non- Metallic,Bohol,Talibon,Diorite,"Zamora, Talibon, Bohol",QP,012-08-29-24,8/29/2024,8/29/2026,3.7965,Producing,0701243038,
+R156,10,25,423.06,436.86,7,Non- Metallic,Bohol,Carlos P. Garcia,Limestone-Const. Materials,"Villa Milagrosa, Carlos P. Garcia, Bohol",QP,013-11-06-24,11/5/2024,11/5/2026,4.5000,Producing,,Check spelling or subdivision
+R157,10,26,436.86,450.66,7,Non- Metallic,Bohol,Loboc,Limestone-Const. Materials,"Oy, Loboc, Bohol",QP,014-11-15-24,11/14/2024,11/14/2026,4.6158,Producing,0701229020,
+R158,10,27,450.66,464.46,7,Non- Metallic,Bohol,Mabini,Diorite,"Lungsodaan & Valaga, Mabini, Bohol",QP,015-12-02-24,11/25/2024,11/25/2026,1.5846,Producing,0701231011 0701231023,
+R159,10,28,464.46,485.1,7,Non- Metallic,Bohol,Loboc,Limestone-Const. Materials,"Upper Bonbon, Loboc, Bohol",QP,016-12-06-24,12/6/2024,12/6/2026,4.1264,Not Producing,,Check spelling or subdivision
+R160,10,29,485.1,498.9,7,Non- Metallic,Bohol,Buenavista,Diorite,"Cambus - oc, Buenavista, Bohol",QP,017-12-12-24,12/12/2024,12/12/2026,4.1599,Producing,0701209012,
+R161,10,30,498.9,512.7,7,Non- Metallic,Bohol,Ubay,Limestone-Const. Materials,"Ilihan, Ubay, Bohol",QP,018-12-13-24,12/13/2024,12/13/2026,3.0153,Producing,0701246024,
+R162,10,31,512.7,526.5,7,Non- Metallic,Bohol,Alicia,Diorite,"Napo, Alicia, Bohol",QP,019-12-13-24,12/13/2024,12/13/2026,4.8898,Producing,0701202009,
+R163,10,32,526.5,540.3,7,Non- Metallic,Bohol,Getafe,Diorite,"Cangmundo, Getafe, Bohol",QP,002-01-10-23,1/10/2023,1/10/2025,4.9500,Producing,0701226008,
+R164,10,33,540.3,554.1,7,Non- Metallic,Bohol,Tubigon,Limestone-Const. Materials,"Buenos Aires & Libertad, Tubigon, Bohol",QP,004-01-19-23,1/19/2023,1/19/2025,4.8607,Producing,0701245007 0701245016,
+R165,10,34,554.1,567.92,7,Non- Metallic,Bohol,Loboc,Limestone-Const. Materials,"Oy, Loboc, Bohol",QP,005-01-19-23,1/19/2023,1/19/2025,3.0245,Producing,0701229020,
+R166,11,3,119.45,133.26,7,Non- Metallic,Bohol,Inabanga,Limestone-Const. Materials,"Bahan, Inabanga, Bohol",QP,006-01-24-23,1/24/2023,1/24/2025,2.0000,Producing,0701224002,
+R167,11,4,133.26,147.06,7,Non- Metallic,Bohol,Ubay,Limestone-Const. Materials,"Imelda, Ubay, Bohol",QP,007-02-01-23,1/18/2023,1/18/2025,5.0000,Producing,0701246025,
+R168,11,5,147.06,160.86,7,Non- Metallic,Bohol,Clarin,Limestone-Const. Materials,"Bacani, Clarin, Bohol",QP,008-02-16-23,2/13/2023,2/13/2025,4.3857,Producing,0701214001,
+R169,11,6,160.86,182.7,7,Non- Metallic,Bohol,Tubigon,Limestone-Const. Materials,"Buenos Aires & Libertad, Tubigon, Bohol",QP,009-02-27-23,2/13/2023,2/13/2025,2.4214,Producing,0701245007 0701245016,
+R170,11,7,182.7,196.5,7,Non- Metallic,Bohol,Carmen,Limestone-Const. Materials,"Villafuerte, Carmen, Bohol",QP,010-03-01-23,3/1/2023,3/1/2025,4.6816,Producing,0701212028,
+R171,11,8,196.5,210.3,7,Non- Metallic,Bohol,Trinidad,Diorite,"Banlasan, Trinidad, Bohol",QP,011-03-20-23,3/20/2023,3/20/2025,1.5804,Not Producing,0701244001,
+R172,11,9,210.3,224.1,7,Non- Metallic,Bohol,Tubigon,Limestone-Const. Materials,"Pinayagan Norte, Tubigon, Bohol",QP,012-04-17-23,2/13/2023,2/13/2025,0.3000,Producing,0701245024,
+R173,11,10,224.1,237.9,7,Non- Metallic,Bohol,Balilihan,Limestone-Const. Materials,"Cantalid, Balilihan, Bohol",QP,013-06-07-23,6/7/2023,6/7/2025,2.3293,Producing,0701206009,
+R174,11,11,237.9,251.7,7,Non- Metallic,Bohol,Trinidad,Diorite,"Banlasan, Trinidad, Bohol",QP,014-06-14-23,6/14/2023,6/14/2025,2.4275,Producing,0701244001,
+R175,11,12,251.7,265.5,7,Non- Metallic,Bohol,Corella,Limestone-Const. Materials,"Cancatac, Corella, Bohol",QP,015-06-15-23,6/15/2023,6/15/2025,2.4808,Producing,0701215004,
+R176,11,13,265.5,279.3,7,Non- Metallic,Bohol,Jagna,Limestone-Const. Materials,"Laca, Jagna, Bohol",QP,016-06-16-23,6/16/2023,6/16/2025,4.9683,Producing,0701225019,
+R177,11,14,279.3,293.1,7,Non- Metallic,Bohol,Ubay,Limestone-Const. Materials,"Cagting, Ubay, Bohol",QP,017-08-02-23,8/2/2023,8/2/2025,4.1747,Producing,0701246011,
+R178,11,15,293.1,306.9,7,Non- Metallic,Bohol,Getafe,Limestone-Const. Materials,"San Jose, Getafe, Bohol",QP,018-08-08-23,8/8/2023,8/8/2025,4.9025,Producing,0701226021,
+R179,11,16,306.9,320.7,7,Non- Metallic,Bohol,Baclayon,Limestone-Const. Materials,"Cambanac, Baclayon, Bohol",QP,019-08-31-23,8/31/2023,8/31/2025,4.9078,Producing,0701205001,
+R180,11,17,320.7,334.5,7,Non- Metallic,Bohol,Talibon,Diorite,"Tanghaligue, Talibon, Bohol",QP,020-09-12-23,8/31/2023,8/31/2025,4.9999,Producing,0701243036,
+R181,11,18,334.5,348.3,7,Non- Metallic,Bohol,Getafe,Diorite,"San Jose, Getafe, Bohol",QP,021-09-14-23,8/17/2023,8/17/2025,4.9999,Producing,0701226021,
+R182,11,19,348.3,362.1,7,Non- Metallic,Bohol,Carmen,Limestone-Const. Materials,"Villafuerte, Carmen, Bohol",QP,022-09-28-23,9/28/2023,9/28/2025,4.9000,Producing,0701212028,
+R183,11,20,362.1,375.9,7,Non- Metallic,Bohol,Antequera,Limestone-Const. Materials,"Cansibuan, Antequera, Bohol",QP,023-09-28-23,9/28/2023,9/28/2025,3.4303,Producing,0701204008,
+R184,11,21,375.9,389.7,7,Non- Metallic,Bohol,Maribojoc,Limestone-Const. Materials,"Candavid, Maribojoc, Bohol",QP,024-10-03-23,10/3/2023,10/2/2025,3.7940,Producing,0701232009,
+R185,11,22,389.7,403.5,7,Non- Metallic,Bohol,Ubay,Limestone-Const. Materials,"Sinandigan, Ubay, Bohol",QP,025-10-04-23,10/4/2023,10/4/2025,2.5945,Producing,0701246044,
+R186,11,23,403.5,417.3,7,Non- Metallic,Bohol,Bilar,Limestone-Const. Materials,"Rizal, Bilar, Bohol",QP,026-11-30-23,11/30/2023,11/30/2025,4.6382,Producing,0701208013,
+R187,11,24,417.3,437.94,7,Non- Metallic,Cebu,Naga,Limestone-Const. Materials,"Colon, Naga City, Cebu",GP,GP No. 1,6/9/2025,7/8/2025,N/I,Producing,0702234008,
+R188,11,25,437.94,458.58,7,Non- Metallic,Cebu,Naga,Limestone-Const. Materials,"Colon, Naga City, Cebu",GP,GP No. 1 (Renewal),9/29/2025,12/28/2025,N/I,Producing,0702234008,
+R189,11,26,458.58,472.38,7,Non- Metallic,Cebu,San Remigio,Limestone-Const. Materials,"Kayam, San Remigio, Cebu",GP,GP No. 2,10/20/2025,4/19/2026,N/I,Not Producing,0702243012,
+R190,11,27,472.38,486.18,7,Non- Metallic,Cebu,Talisay,Filling Materials,"Bulacao & Candulawan, Talisay City, Cebu",GP,GP No. 3,11/26/2025,5/25/2026,N/I,Not Producing,,Check spelling or subdivision
+R191,11,28,486.18,534.56,7,Non- Metallic,Cebu,Balamban,Sand & Gravel,"Arpili, Balamban, Cebu",ISAG,000015VII (4th Renewal),6/17/2020,6/16/2025 (Extended up to 6/17/2027),17.1965,Producing,0702208003,
+R192,12,3,119.45,160.86,7,Non- Metallic,Cebu,Toledo,Sand & Gravel,"Brgy. Magdugo, Toledo City, Cebu",ISAG,000019VII,12/19/2025,12/19/2030,9.5304,Producing,,Check spelling or subdivision
+R193,12,4,160.86,188.46,7,Non- Metallic,Cebu,Toledo,Sand & Gravel,"Gen. Climaco, Toledo City, Cebu",ISAG,000027VII (2nd Renewal),9/16/2020,9/16/2025,8.3619,Producing,0702251024,
+R194,12,5,188.46,209.1,7,Non- Metallic,Cebu,Toledo,Sand & Gravel,"Cambang - ug, Toledo City, Cebu",ISAG,000035VII,11/10/2022,11/10/2027,11.0355,not Producing,0702251009,
+R195,12,6,209.1,257.46,7,Non- Metallic,Cebu,Asturias,Sand & Gravel,"New Bago & Sta. Rita, Asturias Cebu",ISAG,000020VII,6/4/2025,6/4/2030,7.2212,Producing,,Municipality or list
+R196,12,7,257.46,271.26,7,Non- Metallic,Cebu,Balamban,Sand & Gravel,"Liki, Balamban, Cebu",ISAG,000032VII (1st Renewal),12/28/2022,12/28/2027,9.0221,Producing,0702208018,
+R197,12,8,271.26,293.1,7,Non- Metallic,Cebu,Asturias,Sand & Gravel,"Sta. Rita, Asturias, Cebu",ISAG,000033VII (1st Renewal),4/11/2023,4/11/2028,6.6610,Producing,,Check spelling or subdivision
+R198,12,9,293.1,321.9,7,Non- Metallic,Cebu,Toledo,Sand & Gravel,"Biga, Toledo City, Cebu",ISAG,000025VII (3rd Renewal),9/20/2023,9/20/2028,8.7152,not Producing,0702251004,
+R199,12,10,321.9,416.34,7,Non- Metallic,Cebu,Asturias,Sand & Gravel,"New Bago, Agbanga & Sta. Rita, Asturias Cebu",ISAG,000014VII (3rd Renewal),8/18/2022,8/18/2027,14.6588,Producing,,Municipality or list
+R200,12,11,416.34,471.54,7,Non- Metallic,Cebu,Balamban,Sand & Gravel,"Cantuod, Balamban, Cebu",ISAG,000029VII (1st Renewal),9/8/2022,9/8/2027,17.7904,Producing,0702208012,
+R201,12,12,471.54,506.1,7,Non- Metallic,Cebu,Toledo,Sand & Gravel,"Hinulawan River, Cambang-og and Media Once, Toledo, Cebu",ISAG,000021VII (2nd Renewal),8/25/2022,8/25/2027,7.7640,Producing,,Municipality or list
+R202,12,13,506.1,554.46,7,Non- Metallic,Cebu,Balamban,Sand & Gravel,"Biasong, Balamban, Cebu",ISAG,000030VII,8/26/2022,8/26/2027,5.2536,Producing,0702208005,
+R203,12,14,554.46,568.28,7,Non- Metallic,Cebu,Toledo,Sand & Gravel,"Media Once, Toledo City, Cebu",ISAG,000023VII,6/14/2022,6/14/2027,5.9131,not Producing,0702251026,
+R204,13,3,119.45,154.02,7,Non- Metallic,Cebu,Toledo,Sand & Gravel,"Capitan Claudio, Toledo City, Cebu",ISAG,000016VII 2nd Renewal,3/2/2022,3/2/2027,5.2400,Producing,0702251013,
+R205,13,4,154.02,181.62,7,Non- Metallic,Cebu,Toledo,Sand & Gravel,"Daang Lungsod & Dumlog, Toledo City, Cebu",ISAG,000028VII (2nd Renewal),3/2/2022,3/2/2027,13.5421,not Producing,0702251015 0702251017,
+R206,13,5,181.62,229.98,7,Non- Metallic,Cebu,Balamban,Sand & Gravel,"Cabagdalan, Balamban, Province of Cebu",ISAG,000036VII,9/15/2022,9/15/2027,6.3874,Producing,0702208007,
+R207,13,6,229.98,250.62,7,Non- Metallic,Cebu,Balamban,Sand & Gravel,"Cabagdalan & Liki, Balamban, Cebu",ISAG,000031VII (1st Renewal),6/9/2023,6/9/2028,N/I,not Producing,0702208007 0702208018,
+R208,13,7,250.62,271.26,7,Non- Metallic,Cebu,Balamban,Sand & Gravel,"Cabagdalan, Balamban, Province of Cebu",ISAG,000038VII,4/13/2023,4/12/2028,11.7726,Producing,0702208007,
+R209,13,8,271.26,285.06,7,Non- Metallic,Cebu,Asturias,Sand & Gravel,"Banban & baye, Asturias, Cebu",SAG IP,2025-01,2/4/2025,5/4/2025,4.5105,Producing,0702206005 0702206006,
+R210,13,9,285.06,298.86,7,Non- Metallic,Cebu,Asturias,Sand & Gravel,"Baye & Lanao, Asturias, Cebu",SAG IP,2025-02,4/28/2025,7/26/2025,4.5105,Producing,0702206006 0702206010,
+R211,13,10,298.86,312.66,7,Non- Metallic,Cebu,Toledo,Sand & Gravel,"Cambang-ug, Toledo City, Cebu",SAG IP,2025-45,1/21/2026,6/21/2026,N/I,not Producing,0702251009,
+R212,13,11,312.66,326.46,7,Non- Metallic,Cebu,Asturias,Sand & Gravel,"Baye and Lanao, Asturias, Cebu",SAG IP,2024-06,10/8/2024,1/5/2025,4.9480,Producing,0702206006 0702206010,
+R213,13,12,326.46,340.26,7,Non- Metallic,Cebu,Tuburan,Sand & Gravel,"Marmol & Amatugan, Tuburan, Cebu",SAG IP,2024-07,10/25/2024,1/22/2025,4.6571,Not Producing,0702252036 0702252002,
+R214,13,13,340.26,360.9,7,Non- Metallic,Cebu,Carmen,Sand & Gravel,"Cogon West, Carmen, Cebu",SAG IP,2023-04 (Amendment N,12/16/2024,3/16/2025,N/I,Producing,0702215021,
+R215,13,14,360.9,381.54,7,Non- Metallic,Cebu,Carmen,Sand & Gravel,"Cogon West, Carmen, Cebu",SAG IP,2024-04 (Amendment N,12/2/2024,3/2/2025,N/I,Producing,0702215021,
+R216,13,15,381.54,402.18,7,Non- Metallic,Cebu,Carmen,Sand & Gravel,"Cogon West, Carmen, Cebu",SAG IP,2024-16 (Amendment N,12/2/2024,3/2/2025,N/I,Producing,0702215021,
+R217,13,16,402.18,415.98,7,Non- Metallic,Bohol,Antequera,Filling Materials,"Quinapon-an, Antequera, Bohol",STDP,001-01-30-25,1/30/2025,3/3/2025,N/I,Producing,0701204015,
+R218,13,17,415.98,429.78,7,Non- Metallic,Bohol,Tagbilaran,Filling Materials,"Bool, Tagbilaran City, Bohol",STDP,002-02-04-25,2/4/2025,4/4/2025,N/I,Producing,0701242001,
+R219,13,18,429.78,443.58,7,Non- Metallic,Bohol,Tagbilaran,Filling Materials,"Loay-Sikatuna Road Network, Bohol",STDP,003-03-03-25,3/3/2025,5/3/2025,N/I,Producing,,Municipality or list
+R220,13,19,443.58,457.38,7,Non- Metallic,Bohol,Tagbilaran,Filling Materials,"Calape-Tubigon Road Network, Bohol",STDP,004-03-03-25,3/3/2025,5/3/2025,N/I,Producing,,Municipality or list
+R221,13,20,457.38,471.18,7,Non- Metallic,Bohol,Tagbilaran,Filling Materials,"Corella-Sikatuna-Loboc Road Network, Bohol",STDP,005-03-10-25,3/10/2025,5/10/2025,N/I,Not Producing,,Municipality or list
+R222,13,21,471.18,484.98,7,Non- Metallic,Bohol,Jagna,Filling Materials,"Canjulao, Jagna, Bohol",STDP,006-03-26-25,3/26/2025,5/26/2025,N/I,Producing,0701225011,
+R223,13,22,484.98,498.78,7,Non- Metallic,Bohol,Ubay,Filling Materials,"Imelda, Ubay, Bohol",STDP,007-03-27-25,3/27/2025,5/27/2025,N/I,Producing,0701246025,
+R224,13,23,498.78,512.58,7,Non- Metallic,Bohol,Carmen,Filling Materials,"Poblacion, Carmen, Bohol",STDP,008-05-13-25,5/13/2025,7/13/2025,N/I,Not Producing,,Check spelling or subdivision
+R225,13,24,512.58,526.38,7,Non- Metallic,Bohol,Tagbilaran,Filling Materials,"Calape-Tubigon Road Network, Bohol",STDP,009-05-13-25,5/13/2025,7/13/2025,N/I,Producing,,Municipality or list
+R226,13,25,526.38,540.18,7,Non- Metallic,Bohol,Calape,Filling Materials,"Calape-Antequera Farm to Market Road, Bohol",STDP,010-05-30-25,5/30/2025,7/30/2025,N/I,Not Producing,,Municipality or list
+R227,13,26,540.18,560.82,7,Non- Metallic,Bohol,Tagbilaran,Filling Materials,"Banat-I Bool, Tagbilaran City, Bohol",STDP,011-06-02-25,6/2/2025,8/2/2025,N/I,Not Producing,,Check spelling or subdivision
+R228,13,27,560.82,574.64,7,Non- Metallic,Bohol,Buenavista,Filling Materials,"Hunan, Buenavista, Bohol DPWH Project",STDP,012-06-02-25,6/2/2025,8/2/2025,N/I,Not Producing,,Province or format
+R229,14,3,119.45,133.26,7,Non- Metallic,Bohol,Panglao,Filling Materials,"Tawala, Panglao, Bohol",STDP,013-06-03-25,6/3/2025,8/3/2025,N/I,Producing,0701233010,
+R230,14,4,133.26,147.06,7,Non- Metallic,Bohol,Ubay,Filling Materials,"Imelda, Ubay, Bohol",STDP,014-06-03-25,6/3/2025,8/3/2025,N/I,Producing,0701246025,
+R231,14,5,147.06,160.86,7,Non- Metallic,Bohol,Calape,Filling Materials,"Calinginan Sur, Sevilla, Bohol DPWH Project",STDP,015-06-05-25,6/5/2025,8/5/2025,N/I,Producing,,Municipality or list
+R232,14,6,160.86,174.66,7,Non- Metallic,Bohol,Tagbilaran,Filling Materials,"Lagtangan-Lobgob, Sevilla Road, Bohol",STDP,016-06-13-25,6/13/2025,8/13/2025,N/I,Not Producing,,Municipality or list
+R233,14,7,174.66,188.46,7,Non- Metallic,Bohol,Tubigon,Filling Materials,"Panadtaran, Tubigon, Bohol",STDP,017-07-03-25,7/3/2025,9/3/2025,N/I,Producing,0701245020,
+R234,14,8,188.46,209.1,7,Non- Metallic,Bohol,Balilihan,Filling Materials,"Sal-ing, Balilihan, Bohol",STDP,018-07-23-25,7/23/2025,9/23/2025,N/I,Producing,0701206027,
+R235,14,9,209.1,222.9,7,Non- Metallic,Bohol,Tagbilaran,Filling Materials,"Corella-Sikatuna-Loboc Road Network, Bohol",STDP,019-07-25-25,7/25/2025,9/25/2025,N/I,Not Producing,,Municipality or list
+R236,14,10,222.9,236.7,7,Non- Metallic,Bohol,Tagbilaran,Filling Materials,"San Isidro, Tagbilaran-Corella Road Network, Bohol",STDP,020-08-14-25,8/14/2025,10/14/2025,N/I,Not Producing,,Municipality or list
+R237,14,11,236.7,250.5,7,Non- Metallic,Bohol,Calape,Filling Materials,Desamparados (Calape)-Tabuan (Antequera) PRDP Project,STDP,021-08-20-25,8/20/2025,10/20/2025,N/I,Producing,,Incomplete locality
+R238,14,12,250.5,264.3,7,Non- Metallic,Bohol,Tagbilaran,Filling Materials,"Imelda, Tagbilaran City, Bohol",STDP,022-09-15-25,9/15/2025,11/15/2025,N/I,Producing,,Check spelling or subdivision
+R239,14,13,264.3,278.1,7,Non- Metallic,Bohol,Ubay,Filling Materials,"Imelda, Ubay, Bohol",STDP,022-09-15-25,9/15/2025,11/15/2025,N/I,Producing,0701246025,
+R240,14,14,278.1,305.7,7,Non- Metallic,Bohol,Dauis,Filling Materials,"Tawala Panglao & Mayacabac, Dauis, Bohol",STDP,023-11-05-25,1/5/2025,1/5/2026,N/I,Producing,,Check spelling or subdivision
+R241,14,15,305.7,319.5,7,Non- Metallic,Bohol,Tubigon,Sand & Gravel,"Bosongon, Tubigon, Bohol",ISAG,001-07-14-21,7/14/2021,7/14/2026,3.9581,Not Producing,0701245006,
+R242,14,16,319.5,333.3,7,Non- Metallic,Bohol,Tubigon,Sand & Gravel,"Talenceras, Tubigon, Bohol",CSAG,001-02-21-25,2/21/2025,2/21/2027,1.9060,Producing,0701245029,
+R243,14,17,333.3,347.1,7,Non- Metallic,Bohol,Guindulman,Sand & Gravel,"Casbu, Guindulman, Bohol",CSAG,002-04-08-25,4/8/2025,4/8/2027,1.2119,Producing,0701223009,
+R244,14,18,347.1,360.9,7,Non- Metallic,Bohol,Duero,Sand & Gravel,"Cansuhay, Duero, Bohol",CSAG,003-07-02-25,7/2/2025,7/2/2027,0.1995,Producing,0701221005,
+R245,14,19,360.9,374.7,7,Non- Metallic,Bohol,Danao,Sand & Gravel,"Sto. Niño, Danao, Bohol",CSAG,004-08-13-25,8/13/2025,8/13/2027,5.0000,Producing,,Check spelling or subdivision
+R246,14,20,374.7,388.5,7,Non- Metallic,Bohol,Guindulman,Sand & Gravel,"Mayuga and Lombog, Guindulman, Bohol",CSAG,005-11-13-25,11/13/2025,11/13/2027,1.3074,Producing,0701223017 0701223016,
+R247,14,21,388.5,402.3,7,Non- Metallic,Bohol,Danao,Sand & Gravel,"Nahud, Danao, Bohol",CSAG,001-02-13-24,2/13/2024,2/13/2026,1.6258,Producing,0701218008,
+R248,14,22,402.3,416.1,7,Non- Metallic,Bohol,Guindulman,Sand & Gravel,"Bulawan & Canhaway, Guindulman, Bohol",CSAG,002-03-25-24,3/25/2024,3/25/2026,2.0317,Producing,0701223005 0701223007,
+R249,14,23,416.1,429.9,7,Non- Metallic,Bohol,Guindulman,Sand & Gravel,"Canhaway & Catungawan, Guindulman, Bohol",CSAG,003-04-02-24,4/2/2024,4/2/2026,0.6335,Producing,,Check spelling or subdivision
+R250,14,24,429.9,443.7,7,Non- Metallic,Bohol,Candijay,Sand & Gravel,"Lungsodaan, Candijay, Bohol",CSAG,004-04-23-24,4/22/2024,4/22/2026,2.9290,Not Producing,0701211011,
+R251,14,25,443.7,457.5,7,Non- Metallic,Bohol,Jagna,Sand & Gravel,"Mambool, Duero & Lonoy, Jagna, Bohol",CSAG,005-08-27-24,8/22/2024,8/22/2026,4.3591,Producing,,Municipality or list
+R252,14,26,457.5,471.3,7,Non- Metallic,Bohol,Danao,Sand & Gravel,"Remedios & Cantubod, Danao, Bohol",CSAG,006-11-18-24,11/18/2024,11/18/2026,0.6898,Producing,0701218010 0701218002,
+R253,14,27,471.3,485.1,7,Non- Metallic,Bohol,Tubigon,Sand & Gravel,"Talenceras, Tubigon, Bohol",CSAG,001-01-19-23,1/19/2023,1/19/2025,1.9060,Producing,0701245029,
+R254,14,28,485.1,498.9,7,Non- Metallic,Bohol,Guindulman,Sand & Gravel,"Casbu, Guindulman & Mahangin, Candijay, Bohol",CSAG,002-02-06-23,2/6/2023,2/6/2025,1.2119,Producing,,Municipality or list
+R255,14,29,498.9,512.7,7,Non- Metallic,Bohol,Inabanga,Sand & Gravel,"Lonoy Roma, Nabuad & Liloan, Inabanga, Bohol",CSAG,003-05-08-23,5/8/2023,5/8/2025,5.0000,Not Producing,,Municipality or list
+R256,14,30,512.7,526.5,7,Non- Metallic,Bohol,Danao,Sand & Gravel,"Sto. Niño, San Jose, Negros Or.",CSAG,004-05-25-23,5/25/2023,5/25/2025,5.0000,Producing,,Municipality or list
+R257,14,31,526.5,542.94,7,Non- Metallic,Bohol,Duero,Sand & Gravel,"Cansuhay, Duero, Bohol",CSAG,005-06-14-23,6/14/2023,6/14/2025,0.1995,Producing,0701221005,
+R258,14,32,542.94,559.02,7,Non- Metallic,Bohol,Guilhulngan,Sand & Gravel,"Mayuga and Lombog, Guindulman, Bohol",CSAG,006-06-27-23,6/27/2023,6/27/2025,1.3074,Producing,,Municipality or list
+R259,14,33,559.02,572.84,7,Non- Metallic,Bohol,Guindulman,Sand & Gravel,"Casbu, Guindulman, Bohol",CSAG,002-02-06-22,2/6/2023,2/6/2025,1.2119,Not Producing,0701223009,

@@ -1067,6 +1067,12 @@ __pycache__/
 !/source/occurrences/bellevue.py
 !/source/occurrences/bellevue.js
 !/source/occurrences/check_bellevue.cjs
+!/Vugg-Suyoc*.csv
+!/Vugg-Suyoc*.json
+!/Vugg-Suyoc.md
+!/source/occurrences/suyoc.py
+!/source/occurrences/suyoc.js
+!/source/occurrences/check_suyoc.cjs
 !/Vugg-Faces*.csv
 !/Vugg-Faces.json
 !/Vugg-Faces.md

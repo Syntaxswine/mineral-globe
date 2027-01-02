@@ -21,8 +21,8 @@
       "sha256": "064d02266b6d415606a26413c9c63806dceca4b79ad9ea2d1c361a75c60b116b"
     }
   ],
-  "offline_sha256": "3493dbe458341845caa179bba6c3bf4e7ddc0a5ccfd2c2925c73426103bc65ff",
-  "offline_bytes": 157148688,
+  "offline_sha256": "21cb965089efd331399b61df0136082e57c7e9c312823d5ef62ad994d10e1703",
+  "offline_bytes": 157269428,
   "download_page_sha256": "396389c02dc07b18a1de6232b6c280a5c07967e08f8ad6e7930ff0dfee1da726",
   "mine_encoding": "point-columns-1",
   "logical_mines_sha256": "caa01050c0ede97a72c31530a4b69d3790c08b82e28f5339f228b2a1403272c2",
@@ -2071,7 +2071,7 @@
       "staged": 245
     }
   },
-  "archive_sha256": "126e1d0eeddb79be6ed6b6abfea6f8b890584a5ae6a203093fafca9134826749",
+  "archive_sha256": "c5d1c07f08b603d3719625b5f27764019f9a845885e89f22dd89ae09a32ad685",
   "payload_sha256": {
     "mines.gz": "962a3e8a743e5655e3a67a5b73174e5d7133d4466b438b1e0724d1df0ada3e47",
     "network.gz": "39c6d88ba6fa856bc14112267292638eba2f4384bb1fc505f109eb8d593ce804",
@@ -2181,6 +2181,25 @@
     "Vugg-Creeks-shafts.csv": "11dca0c94db3e7fa1019a88f977e9ad0a8f45c4d005e079613f727de00976e92",
     "Vugg-Creeks-sources.csv": "c3a7b517873ffdab87105ec80807e1fd65cea2262f019e9ae008899ea3aaf7aa",
     "Vugg-Creeks.json": "c651f33748b00d8739bdbd3f07cfb5c20a6252a42a1db319a9fc8ef092f29001"
+  },
+  "suyoc_audits": {
+    "Vugg-Suyoc-agreement.csv": "3b056236cdf02cb31db53bc38ec9657740e45b8b81a3afb2e0f0e3691233cf9a",
+    "Vugg-Suyoc-comparison.csv": "e0bcc8fc7ecf3c09aaad34fbb5a5c5a797ac40a67a4a9bb1b497521351871d6b",
+    "Vugg-Suyoc-contrast.csv": "dd94e66936b2ad98f07bd8dee234acc2d16eb41b4013697b0cb1a69d6e9b61c1",
+    "Vugg-Suyoc-directory.csv": "50b95454670883b8173eb927d6f46dcad6d98aa997de51d5cf99e91716c5379b",
+    "Vugg-Suyoc-growth.csv": "2494b5a09237a4e43379f9eb3d65f5ab10c0e52e4f0567d5f15488fe71d46105",
+    "Vugg-Suyoc-isotopes.csv": "6b04b688e69953836b8aeaef7e69a84055c8bdf6d393f0b817c40e33e9c247dd",
+    "Vugg-Suyoc-localities.csv": "4b258ddcf36dea71b09863dce8165db1c87bbd8537e1277b0e6ff8d4cdaefe4b",
+    "Vugg-Suyoc-neighbours.csv": "c422267bf4237a7f2c3011ae0ba31139e81ade2f097b5135908d12224f6938d9",
+    "Vugg-Suyoc-outlines.json": "ae5188820a6e3ae6a344b98ac887e5781719cdbe838b7fdc3d892505f5544ab9",
+    "Vugg-Suyoc-pages.csv": "b6dff2dfacafca0620f2c176c495492d76588c231375ce065eb6c288a1d1851f",
+    "Vugg-Suyoc-projects.csv": "f9e5947d93c78913d418bdc8b2826644be83e2888cc39e34c2207aff129bbd02",
+    "Vugg-Suyoc-resources.csv": "05e0815af3b0aa84a8aa7aaa783de1cb9eeea0a41520a58fa846f01d719eae1e",
+    "Vugg-Suyoc-sources.csv": "548077dc1a785ef4b5aa4b7fe09fc26e14c7c82c1dec3dffc87d4c6bca7b864d",
+    "Vugg-Suyoc-thermal.csv": "306f0d6fd6d150f410dda70ae307d117b77671a024565a3e90bbf9cc17590b41",
+    "Vugg-Suyoc-working.csv": "9aa5e18b66a54f7701fde65f041b5e4fa5ce9feb05cae4ea794c6fa5f2a60d60",
+    "Vugg-Suyoc-yearbook.csv": "89dd3fb4126219bb3accb6a1eb13517a38b026a86b3ab1e427376b00d0f352ae",
+    "Vugg-Suyoc.json": "5650fb911f453fed0a5c7faabee02cfaba3f9e589514eeb267c009139a036af3"
   },
   "bellevue_audits": {
     "Vugg-Bellevue-collar.csv": "c59fc61efc5c6d9fc22523ab458a320438973704ef42b3a05361fc70215f5bce",

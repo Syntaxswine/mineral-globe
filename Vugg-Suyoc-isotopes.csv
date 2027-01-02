@@ -1,0 +1,7 @@
+key,panel,vein,row,fluid_dD,quartz_d18O,th_low,th_high,water_low,water_high,pyrite_d34S,pdf
+Q1,Q,Quartz,1,-65,8.7,240,250,-0.7,-0.2,,61
+Q2,Q,Quartz,2,,7.5,,,-1.9,-1.4,,61
+S1,S,Quartz–sulfide,1,-66,5.6,230,250,-4.4,-3.4,-1.1,61
+S2,S,Quartz–sulfide,2,,5.5,,,-4.4,-3.4,-0.1,61
+C1,C,Quartz–carbonate,1,-63,7.8,240,250,-1.6,-1.2,3.9,61
+C2,C,Quartz–carbonate,2,,7.7,,,-1.7,-1.2,3.8,61

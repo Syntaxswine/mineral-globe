@@ -91,6 +91,8 @@ def verify_public(original=False):
     disc.verify(data,rows,manifest,original)
     import bellevue
     bellevue.verify(data,rows,manifest,original)
+    import suyoc
+    suyoc.verify(data,rows,manifest,original)
     import faces
     faces.verify(data,rows,manifest,original)
     import artigas

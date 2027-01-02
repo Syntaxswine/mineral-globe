@@ -1,5 +1,11 @@
 # Vugg mineral and fluid evidence
 
+## Philippine workings and Suyoc inclusions
+
+The [Philippine review](Vugg-Suyoc.md) retains 707 public resource records by object ID, checks 95 operating or stopped positions and maps 94. Twelve positions fit earlier administrative names or boundaries. The remaining point has no containing barangay. Region VII contributes 259 directory entries. Of the 188 matched to barangays, some name two localities and others refer only to processing. The globe marks 114 communities and distinguishes three project references. These 211 supplemental positions can overlap the 268 core records. [Facility evidence](Vugg-Suyoc-yearbook.csv) separates site, agreement and related leads. Of 71 facility IDs without a core position, 64 remain open without a usable position or link. [Five nearby survey points](Vugg-Suyoc-neighbours.csv) yield six candidates within a kilometre, including two for M247. The survey and two Hinatuan references disagree with the company’s stated barangay.
+
+[Suyoc Table 2](Vugg-Suyoc-thermal.csv) contains 56 primary inclusion readings in three vein groups. Recalculation from final ice melting matches all printed equivalent salinities at one decimal. Only the quartz group retains a positive correlation with homogenization temperature after every single omission. [Hydrogen isotope measurements](Vugg-Suyoc-isotopes.csv) apply to bulk fluids. The [growth register](Vugg-Suyoc-growth.csv) keeps the Elizabeth crossing and Victoria stages local. No full fluid recipe follows. The [140 file references](Vugg-Suyoc-sources.csv) include exact queries and the [47 page fingerprints](Vugg-Suyoc-pages.csv) support replay.
+
 ## South African land and drill core
 
 The [portion review](Vugg-Bellevue.md) tests 876 numeric references from 514 D1 codes. The globe adds 44 survey parcel interiors across 34 listings in a separate layer. Four previously empty searches resolve with a 21-character cadastral key. Intersections with Tang and Werner's mining polygons cannot identify a particular excavation or operator.

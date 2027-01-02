@@ -1,0 +1,4 @@
+key,name,lon,lat,kind,file,locator,commodity,psgc,place,municipality,province,feature
+PHX-1,Lepanto · mine site,120.79583333333333,16.8375,Site reference,mineco.pdf,56,"Copper, gold and silver context",1401111009,Palasaan,Mankayan,Benguet,34948
+PHX-2,Masbate · project,123.4,12.466666666666667,Project reference,mas.pdf,41,Gold,0504101036,Syndicate,Aroroy,Masbate,15091
+PHX-3,Taganito · MPSA 266,125.83055989524239,9.513607968004939,Agreement interior,taganito.json,507,Nickel laterite · permit list differs,1606706004,Hayanggabon,Claver,Surigao del Norte,36228

@@ -1,0 +1,96 @@
+key,file,ordinal,layer,oid,mineral,status,listed,extent,lon,lat,psgc,place,municipality,province,feature,review,site,batch
+M4,mdata.json,4,Metallic,4,Au,Abandoned/Stopped Operation,Batangas,extent4.json,121.21919608273464,13.645440349647155,0401015019,Olo-olo,Lobo,Batangas,9217,Same province,PHS-4,box0.json
+M13,mdata.json,13,Metallic,13,Au,Abandoned/Stopped Operation,Camarines Norte,extent13.json,122.7072299707769,14.314961206295253,0501605007,Luklukan Sur,Jose Panganiban,Camarines Norte,13490,Same province,PHS-13,box0.json
+M14,mdata.json,14,Metallic,14,Au,Abandoned/Stopped Operation,Camarines Norte,extent14.json,122.73519779903242,14.292684480331086,0501608011,Gumaus,Paracale,Camarines Norte,13599,Same province,PHS-14,box0.json
+M15,mdata.json,15,Metallic,15,Au,Abandoned/Stopped Operation,Camarines Norte,extent15.json,122.75553843375744,14.238233887566075,0501608008,Dagang,Paracale,Camarines Norte,13596,Same province,PHS-15,box0.json
+M16,mdata.json,16,Metallic,16,Au,Abandoned/Stopped Operation,Camarines Norte,extent16.json,122.79622009217798,14.191206697395891,0501606034,Mahawan-hawan,Labo,Camarines Norte,13543,Same province,PHS-16,box0.json
+M17,mdata.json,17,Metallic,17,Au,Abandoned/Stopped Operation,Camarines Norte,extent17.json,122.82927405221479,14.19120650057215,0501606025,Fundado,Labo,Camarines Norte,13535,Same province,PHS-17,box0.json
+M18,mdata.json,18,Metallic,18,Au,Abandoned/Stopped Operation,Camarines Norte,extent18.json,122.63857852038359,14.230809066207708,0501605022,Santa Cruz,Jose Panganiban,Camarines Norte,13505,Same province,PHS-18,box0.json
+M19,mdata.json,19,Metallic,19,Au,Abandoned/Stopped Operation,Camarines Norte,extent19.json,122.64620629512414,14.196157267419169,0501606024,Exciban,Labo,Camarines Norte,13534,Same province,PHS-19,box0.json
+M29,mdata.json,29,Metallic,29,Au,Operating,Camarines Norte,extent29.json,122.6276087109522,14.25933628316159,0501605022,Santa Cruz,Jose Panganiban,Camarines Norte,13505,Same province,PHS-29,box0.json
+M42,mdata.json,42,Metallic,42,Au,Abandoned/Stopped Operation,Davao,extent42.json,126.1918964252828,7.501395310114347,1108210013,Andap,New Bataan,Davao de Oro,31407,Former province · RA 8470,PHS-42,box0.json
+M44,mdata.json,44,Metallic,44,Au,Abandoned/Stopped Operation,Davao,extent44.json,126.16727121472472,7.414191824179963,1108205005,Tupas,Maragusan,Davao de Oro,31295,Former province · RA 8470,PHS-44,box10.json
+M45,mdata.json,45,Metallic,45,Au,Abandoned/Stopped Operation,Davao,extent45.json,126.07932436345699,7.3897738994924955,1108205019,Paloc,Maragusan,Davao de Oro,31309,Former province · RA 8470,PHS-45,box10.json
+M74,mdata.json,74,Metallic,74,Au,Abandoned/Stopped Operation,Masbate,extent74.json,123.49796787545763,12.421525039192796,0504102012,Lagta,Baleno,Masbate,15108,Same province,PHS-74,box10.json
+M75,mdata.json,75,Metallic,75,Au,Abandoned/Stopped Operation,Masbate,extent75.json,123.5132236665855,12.386874301434014,0504102007,Canjunday,Baleno,Masbate,15103,Same province,PHS-75,box10.json
+M83,mdata.json,83,Metallic,83,Au,Abandoned/Stopped Operation,Masbate,extent83.json,123.48525604134916,12.448751267777425,0504102004,Cagara,Baleno,Masbate,15100,Same province,PHS-83,box10.json
+M91,mdata.json,91,Metallic,91,Au,Operating,Mt. Province,extent91.json,121.05308991149514,17.119906281479675,1404408001,Anabel,Sadanga,Mountain Province,35409,Equivalent name,PHS-91,box10.json
+M92,mdata.json,92,Metallic,92,Au,Operating,Mt. Province,extent92.json,121.07224691073043,17.12098108001715,1404408001,Anabel,Sadanga,Mountain Province,35409,Equivalent name,PHS-92,box10.json
+M93,mdata.json,93,Metallic,93,Au,Operating,Mt. Province,extent93.json,121.04407408153716,17.141399060553855,1404408001,Anabel,Sadanga,Mountain Province,35409,Equivalent name,PHS-93,box10.json
+M94,mdata.json,94,Metallic,94,Au,Operating,Mt. Province,extent94.json,121.02717090594238,17.117756595375358,1404404015,Tocucan,Bontoc,Mountain Province,35371,Equivalent name,PHS-94,box10.json
+M96,mdata.json,96,Metallic,96,Au,Operating,Negros Occidental,extent96.json,122.49922602613971,9.666963607533,1804527015,Nabulao,City of Sipalay,Negros Occidental,39002,Same province,PHS-96,box10.json
+M144,mdata.json,144,Metallic,144,"Au,Ag",Abandoned/Stopped Operation,Benguet,extent144.json,120.66655774364764,16.279500734624992,1401106001,Ampucao,Itogon,Benguet,34881,Same province,PHS-144,box20.json
+M146,mdata.json,146,Metallic,146,"Au,Ag",Abandoned/Stopped Operation,Benguet,extent146.json,120.65303556357595,16.391269021474802,1401106008,Ucab,Itogon,Benguet,34888,Same province,PHS-146,box20.json
+M147,mdata.json,147,Metallic,147,"Au,Ag",Abandoned/Stopped Operation,Benguet,extent147.json,120.62035554075086,16.386970505935835,1430300025,Country Club Village,City of Baguio,Benguet,35606,Same province,PHS-147,box20.json
+M148,mdata.json,148,Metallic,148,"Au,Ag",Abandoned/Stopped Operation,Benguet,extent148.json,120.6158483219662,16.356879366124208,1401113004,Camp 4,Tuba,Benguet,34964,Same province,PHS-148,box20.json
+M150,mdata.json,150,Metallic,150,"Au,Ag",Abandoned/Stopped Operation,Benguet,extent150.json,120.60683222700524,16.206423600091792,1401113001,Ansagan,Tuba,Benguet,34961,Same province,PHS-150,box20.json
+M152,mdata.json,152,Metallic,152,"Au,Cu",Abandoned/Stopped Operation,Benguet,extent152.json,120.63500476694095,16.418135511688988,1401106007,Tuding,Itogon,Benguet,34887,Same province,PHS-152,box20.json
+M153,mdata.json,153,Metallic,153,"Au,Cu,Ag",Abandoned/Stopped Operation,Benguet,extent153.json,120.5651375564051,16.25048619275704,1401113002,Camp One,Tuba,Benguet,34962,Same province,PHS-153,box20.json
+M155,mdata.json,155,Metallic,155,Cr,Operating,Surigao del Norte,extent155.json,125.64492591485286,10.426442782451796,1608505011,Panamaon,Loreto,Dinagat Islands,36918,Former province · RA 9355,PHS-155,box20.json
+M156,mdata.json,156,Metallic,156,Cr,Operating,Surigao del Norte,extent156.json,125.64261154566047,10.34193077647224,1608505017,Santiago,Loreto,Dinagat Islands,36921,Former province · RA 9355,PHS-156,box20.json
+M157,mdata.json,157,Metallic,157,Cr,Operating,Surigao del Norte,extent157.json,125.67037620643981,10.049563419554755,1608502003,Del Pilar,Cagdianao,Dinagat Islands,36872,Former province · RA 9355,PHS-157,box20.json
+M158,mdata.json,158,Metallic,158,Cr,Operating,Surigao del Norte,extent158.json,125.68888750203874,9.89424341072858,1608502013,Mabini,Cagdianao,Dinagat Islands,36882,Former province · RA 9355,PHS-158,box30.json
+M170,mdata.json,170,Metallic,170,Cr,Operating,Bukidnon,extent170.json,124.81941470163092,8.426158297612526,1001314002,Alae,Manolo Fortich,Bukidnon,28791,Same province,PHS-170,box30.json
+M179,mdata.json,179,Metallic,179,Cr,Operating,Bukidnon,extent179.json,124.6265205332604,8.271005215007149,1001301003,Danatag,Baungon,Bukidnon,28529,Same province,PHS-179,box30.json
+M185,mdata.json,185,Metallic,185,Cr,Operating,Zambales,extent185.json,119.95029013020635,15.763875101114087,0307113028,Tubotubo North,Santa Cruz,Zambales,8464,Same province,PHS-185,box30.json
+M186,mdata.json,186,Metallic,186,Cr,Operating,Zambales,extent186.json,120.01363199828133,15.744769859125086,0307113028,Tubotubo North,Santa Cruz,Zambales,8464,Same province,PHS-186,box30.json
+M187,mdata.json,187,Metallic,187,Cr,Operating,Zambales,extent187.json,120.04332366571933,15.697007605072756,0307113014,Lucapon South,Santa Cruz,Zambales,8454,Same province,PHS-187,box30.json
+M188,mdata.json,188,Metallic,188,Cr,Operating,Zambales,extent188.json,120.12448118661364,15.771516483931752,0307113012,Lomboy,Santa Cruz,Zambales,8452,Same province,PHS-188,box30.json
+M189,mdata.json,189,Metallic,189,Cr,Operating,Zambales,extent189.json,120.08291193250524,15.591929830514864,0307103013,Pinagrealan,Candelaria,Zambales,8316,Same province,PHS-189,box30.json
+M190,mdata.json,190,Metallic,190,Cr,Operating,Zambales,extent190.json,120.16011130288291,15.645423021675251,0307103016,Sinabacan,Candelaria,Zambales,8318,Same province,PHS-190,box30.json
+M191,mdata.json,191,Metallic,191,Cr,Operating,Zambales,extent191.json,120.11458277356711,15.569004041604929,0307103013,Pinagrealan,Candelaria,Zambales,8316,Same province,PHS-191,box30.json
+M200,mdata.json,200,Metallic,200,Cr,Operating,Zambales,extent200.json,120.16011044229684,15.521240701771166,0307106005,Inhobol,Masinloc,Zambales,8354,Same province,PHS-200,box40.json
+M201,mdata.json,201,Metallic,201,Cr,Operating,Zambales,extent201.json,120.12250019300299,15.484942194723903,0307108016,Salaza,Palauig,Zambales,8377,Same province,PHS-201,box40.json
+M202,mdata.json,202,Metallic,202,Cr,Operating,Zambales,extent202.json,120.05124014192417,15.477300128675333,0307108012,Pangolingan,Palauig,Zambales,8374,Same province,PHS-202,box40.json
+M203,mdata.json,203,Metallic,203,Cr,Operating,Zambales,extent203.json,120.11656190497017,15.44291083858614,0307108016,Salaza,Palauig,Zambales,8377,Same province,PHS-203,box40.json
+M204,mdata.json,204,Metallic,204,Cr,Operating,Zambales,extent204.json,120.13833504265456,15.316818532713357,0307101019,San Juan,Botolan,Zambales,8269,Same province,PHS-204,box40.json
+M209,mdata.json,209,Metallic,209,Cr,Operating,Zambales,extent209.json,120.22344968549454,15.116216506565685,0307101026,Belbel,Botolan,Zambales,8276,Same province,PHS-209,box40.json
+M210,mdata.json,210,Metallic,210,Cr,Operating,Zambales,extent210.json,120.21157245635368,15.081827732865802,0307111018,Santa Fe,San Marcelino,Zambales,8422,Same province,PHS-210,box40.json
+M211,mdata.json,211,Metallic,211,Cr,Operating,Zambales,extent211.json,120.2412643259126,15.062721742448508,0307111018,Santa Fe,San Marcelino,Zambales,8422,Same province,PHS-211,box40.json
+M212,mdata.json,212,Metallic,212,Cr,Operating,Zambales,extent212.json,120.14822836494837,14.7646860506884,0307109007,Pundaquit,San Antonio,Zambales,8388,Same province,PHS-212,box40.json
+M229,mdata.json,229,Metallic,229,Cr,Operating,"Samar, Eastern",extent229.json,125.34897783635165,11.537372289489822,0802604007,Baras,City of Borongan,Eastern Samar,21902,Equivalent name,PHS-229,box40.json
+M246,mdata.json,246,Metallic,246,Cr,Abandoned/Stopped Operation,Palawan,extent246.json,118.61790654002769,9.835512857728768,1731500002,Bacungan,City of Puerto Princesa,Palawan,38424,Same province,PHS-246,box50.json
+M247,mdata.json,247,Metallic,247,Cr,Abandoned/Stopped Operation,Palawan,extent247.json,118.62781953722286,9.833258970663376,1731500002,Bacungan,City of Puerto Princesa,Palawan,38424,Same province,PHS-247,box50.json
+M248,mdata.json,248,Metallic,248,Cr,Abandoned/Stopped Operation,Palawan,extent248.json,118.41354613343685,9.279549873181498,1705315001,Antipuluan,Narra,Palawan,38060,Same province,PHS-248,box50.json
+M252,mdata.json,252,Metallic,252,Cr,Operating,Surigao del Norte,extent252.json,125.56777074248546,10.117773001889178,1608501027,Villa Ecleo,Basilisa,Dinagat Islands,36868,Former province · RA 9355,PHS-252,box50.json
+M277,mdata.json,277,Metallic,277,Cu,Operating,Bukidnon,extent277.json,124.84524966799222,8.43127383582292,1001314011,Lunocan,Manolo Fortich,Bukidnon,28800,Same province,PHS-277,box50.json
+M283,mdata.json,283,Metallic,283,Cu,Abandoned/Stopped Operation,Cebu,extent283.json,123.8350386869805,10.462448178740654,0702208025,Sunog,Balamban,Cebu,20811,Same province,PHS-283,box50.json
+M317,mdata.json,317,Metallic,317,Cu,Abandoned/Stopped Operation,Marinduque,extent317.json,122.08241813140941,13.415771465861214,1704005056,Taytay,Santa Cruz,Marinduque,37221,Same province,PHS-317,box50.json
+M319,mdata.json,319,Metallic,319,Cu,Abandoned/Stopped Operation,Marinduque,extent319.json,121.96400298680112,13.373892880063517,1704001029,Hinapulan,Boac,Marinduque,37057,Same province,PHS-319,box50.json
+M326,mdata.json,326,Metallic,326,Cu,Operating,Negros Occidental,extent326.json,122.48675637513695,9.747980971703862,1804527006,Cabadiangan,City of Sipalay,Negros Occidental,38993,Same province,PHS-326,box50.json
+M348,mdata.json,348,Metallic,348,Cu,Abandoned/Stopped Operation,Palawan,extent348.json,117.01123696468676,7.982290802490188,1705304029,Poblacion VI,Balabac,Palawan,37898,Same province,PHS-348,box50.json
+M357,mdata.json,357,Metallic,357,Cu,Abandoned/Stopped Operation,Pangasinan,extent357.json,119.95961979199873,15.99837066324163,0105523003,Barlo,Mabini,Pangasinan,2445,Same province,PHS-357,box60.json
+M374,mdata.json,374,Metallic,374,Cu,Operating,Zambales,extent374.json,120.18979856947429,14.94834723798905,0307104005,Magsaysay,Castillejos,Zambales,8326,Same province,PHS-374,box60.json
+M390,mdata.json,390,Metallic,390,"Cu,Au",Operating,Benguet,extent390.json,120.81982072642293,16.82221879287918,1401111006,Guinaoang,Mankayan,Benguet,34946,Same province,PHS-390,box60.json
+M394,mdata.json,394,Metallic,394,"Cu,Au",Abandoned/Stopped Operation,Benguet,extent394.json,120.85137201878844,16.72979514350568,1401105009,Catlubong,Buguias,Benguet,34874,Same province,PHS-394,box60.json
+M398,mdata.json,398,Metallic,398,"Cu,Au",Abandoned/Stopped Operation,Benguet,extent398.json,120.69247942438332,16.643820441238656,1401101006,Pasdong,Atok,Benguet,34847,Same province,PHS-398,box60.json
+M401,mdata.json,401,Metallic,401,"Cu,Au",Abandoned/Stopped Operation,Benguet,extent401.json,120.67219312874987,16.468646189685845,1401114001,Ambassador,Tublay,Benguet,34974,Same province,PHS-401,box60.json
+M403,mdata.json,403,Metallic,403,"Cu,Au",Abandoned/Stopped Operation,Benguet,extent403.json,120.64289263988886,16.26445581442039,1401113003,Camp 3,Tuba,Benguet,34963,Same province,PHS-403,box60.json
+M404,mdata.json,404,Metallic,404,"Cu,Au",Abandoned/Stopped Operation,Benguet,extent404.json,120.63049675314731,16.27950197978318,1401113003,Camp 3,Tuba,Benguet,34963,Same province,PHS-404,box60.json
+M405,mdata.json,405,Metallic,405,"Cu,Au",Abandoned/Stopped Operation,Benguet,extent405.json,120.64289285099294,16.29347204494221,1401106001,Ampucao,Itogon,Benguet,34881,Same province,PHS-405,box60.json
+M409,mdata.json,409,Metallic,409,"Cu,Au",Operating,Benguet,extent409.json,120.5764066943706,16.269829937324836,1401113003,Camp 3,Tuba,Benguet,34963,Same province,PHS-409,box60.json
+M410,mdata.json,410,Metallic,410,"Cu,Au",Abandoned/Stopped Operation,Benguet,extent410.json,120.58880255146778,16.250486032345943,1401113002,Camp One,Tuba,Benguet,34962,Same province,PHS-410,box70.json
+M420,mdata.json,420,Metallic,420,"Cu,Au",Operating,Benguet,extent420.json,120.85700777848812,16.8308160151934,1401105006,Bangao,Buguias,Benguet,34871,Same province,PHS-420,box70.json
+M429,mdata.json,429,Metallic,429,"Cu,Au",Abandoned/Stopped Operation,Kalinga-Apayao,extent429.json,121.06323379637955,17.36278572856135,1403208002,Balatoc,Pasil,Kalinga,35182,Former province · RA 7878,PHS-429,box70.json
+M446,mdata.json,446,Metallic,446,"Cu,Au",Operating,Surigao del Norte,extent446.json,125.57477076552229,9.652680136397143,1606717006,Bugas-bugas,Placer,Surigao del Norte,36374,Same province,PHS-446,box70.json
+M450,mdata.json,450,Metallic,450,"Cu,Au",Operating,Surigao del Norte,extent450.json,125.60234751491383,9.607263274981348,1606717015,Pananay-an,Placer,Surigao del Norte,36383,Same province,PHS-450,box70.json
+M458,mdata.json,458,Metallic,458,"Cu,Au,Basemetals",Operating,"Cotabato, South",extent458.json,124.7628895643422,6.053809582166938,1206316023,Tudok,T'Boli,South Cotabato,32336,Equivalent name,PHS-458,box70.json
+M459,mdata.json,459,Metallic,459,"Cu,Au,Basemetals",Operating,"Cotabato, South",extent459.json,124.9529648031815,5.90381826092451,1208004006,Kablacan,Maasim,Sarangani,32709,Former province · RA 5866,PHS-459,box70.json
+M460,mdata.json,460,Metallic,460,"Cu,Au,Basemetals",Operating,"Cotabato, South",extent460.json,124.5974549179136,6.066167086130948,1208003015,Salakit,Kiamba,Sarangani,32699,Former province · RA 7228,PHS-460,box70.json
+M477,mdata.json,477,Metallic,477,Fe,Abandoned/Stopped Operation,La Union,extent477.json,120.37001860872383,16.252880370918138,0103317017,Narvacan,Santo Tomas,La Union,1850,Same province,PHS-477,box70.json
+M478,mdata.json,478,Metallic,478,Fe,Abandoned/Stopped Operation,La Union,extent478.json,120.35475125088836,16.340873121192903,0103301035,San Pedro,Agoo,La Union,1362,Same province,PHS-478,box70.json
+M479,mdata.json,479,Metallic,479,Fe,Abandoned/Stopped Operation,La Union,extent479.json,120.3366121668375,16.32890497275841,,,,,,No unique boundary,,box80.json
+M480,mdata.json,480,Metallic,480,Fe,Abandoned/Stopped Operation,La Union,extent480.json,120.32304344235597,16.502193557420437,0103307027,Payocpoc Norte Oeste,Bauang,La Union,1553,Same province,PHS-480,box80.json
+M481,mdata.json,481,Metallic,481,Fe,Abandoned/Stopped Operation,Ilocos Norte,extent481.json,120.9338485638622,18.4352749464831,0102801001,Adams,Adams,Ilocos Norte,1,Same province,PHS-481,box80.json
+M482,mdata.json,482,Metallic,482,Fe,Abandoned/Stopped Operation,Ilocos Norte,extent482.json,120.887432286145,18.28054122899856,0102807001,Angset,Carasi,Ilocos Norte,144,Same province,PHS-482,box80.json
+M501,mdata.json,501,Metallic,501,Fe,Abandoned/Stopped Operation,Marinduque,extent501.json,122.02238674829417,13.341463684884303,1704006022,Sibuyao,Torrijos,Marinduque,37243,Same province,PHS-501,box80.json
+M502,mdata.json,502,Metallic,502,Fe,Abandoned/Stopped Operation,Mindoro Occidental,extent502.json,120.81540779031893,13.399286664021837,1705101001,Balao,Abra De Ilog,Occidental Mindoro,37247,Equivalent name,PHS-502,box80.json
+M550,mdata.json,550,Metallic,550,Mn,Operating,Bukidnon,extent550.json,124.83663761188981,8.410813347755571,1001314011,Lunocan,Manolo Fortich,Bukidnon,28800,Same province,PHS-550,box80.json
+M556,mdata.json,556,Metallic,556,Mn,Operating,Nueva Ecija,extent556.json,120.98027834685143,15.961040143388873,0304905015,Joson,Carranglan,Nueva Ecija,6559,Same province,PHS-556,box80.json
+M618,mdata.json,618,Metallic,618,Mn,Abandoned/Stopped Operation,Kalinga-Apayao,extent618.json,121.08802469220862,17.350964252517603,1403208002,Balatoc,Pasil,Kalinga,35182,Former province · RA 7878,PHS-618,box80.json
+M621,mdata.json,621,Metallic,621,Ni,Operating,Surigao del Norte,extent621.json,125.72128090659267,9.770901085248271,1606724040,San Jose,City of Surigao,Surigao del Norte,36494,Same province,PHS-621,box80.json
+M622,mdata.json,622,Metallic,622,Ni,Operating,Surigao del Norte,extent622.json,125.7143419842665,9.54246746926372,1606706011,Sapa,Claver,Surigao del Norte,36235,Same province,PHS-622,box90.json
+M623,mdata.json,623,Metallic,623,Ni,Operating,Surigao del Norte,extent623.json,125.61636745148452,9.84149547407845,1606724064,Talisay,City of Surigao,Surigao del Norte,36503,Same province,PHS-623,box90.json
+M630,mdata.json,630,Metallic,630,Ni,Operating,Zambales,extent630.json,119.97088475100155,15.709692299414293,0307113014,Lucapon South,Santa Cruz,Zambales,8454,Same province,PHS-630,box90.json
+M641,mdata.json,641,Metallic,641,Ni,Operating,Palawan,extent641.json,117.49154469803145,8.595548584571183,1705305007,Iwahig,Bataraza,Palawan,37905,Same province,PHS-641,box90.json
+M651,mdata.json,651,Metallic,651,Ni,Operating,"Samar, Eastern",extent651.json,125.67443115671652,11.143278204279486,0802619007,Barangay 13,Salcedo,Eastern Samar,22335,Equivalent name,PHS-651,box90.json

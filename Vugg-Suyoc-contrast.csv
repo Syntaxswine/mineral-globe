@@ -1,0 +1,4 @@
+key,vein,n,low,high,th_min,th_max,band_min,band_max,in_band,pearson,spearman,drop_min,drop_max,key_min,key_max
+Q,Quartz,15,0.4,3.2,202.0,298.1,2.5,3.5,8,0.47459,0.43624,0.43567,0.5274,Q7,Q14
+S,Quartz–sulfide,23,0.2,3.5,185.5,264.2,2.0,2.5,4,0.10908,0.17349,-0.04788,0.27709,S5,S14
+C,Quartz–carbonate,18,1.1,4.2,211.0,266.2,1.0,1.5,8,-0.05022,0.11984,-0.27568,0.25837,C18,C17
