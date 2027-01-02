@@ -21,8 +21,8 @@
       "sha256": "064d02266b6d415606a26413c9c63806dceca4b79ad9ea2d1c361a75c60b116b"
     }
   ],
-  "offline_sha256": "7061b63a4c2bad4300cef9e4e729dea456cf1c2cb8dfb3c6fd1076214a903fb4",
-  "offline_bytes": 162120806,
+  "offline_sha256": "1e4561203aa3b5ffaaf35feda0e6dcef614a6565f4eb23f45a51939d42fec484",
+  "offline_bytes": 162204459,
   "download_page_sha256": "396389c02dc07b18a1de6232b6c280a5c07967e08f8ad6e7930ff0dfee1da726",
   "mine_encoding": "point-columns-1",
   "logical_mines_sha256": "caa01050c0ede97a72c31530a4b69d3790c08b82e28f5339f228b2a1403272c2",
@@ -2071,7 +2071,7 @@
       "staged": 245
     }
   },
-  "archive_sha256": "3550ecb77584b66b5b333c6bb6210d17d7c6419c18c45d62c49ddae5dc896dc7",
+  "archive_sha256": "8e9db5a74302cc05a29d4d4e9657339285a9d9a03bf5d356036a2e312cf2a9ae",
   "payload_sha256": {
     "mines.gz": "962a3e8a743e5655e3a67a5b73174e5d7133d4466b438b1e0724d1df0ada3e47",
     "network.gz": "39c6d88ba6fa856bc14112267292638eba2f4384bb1fc505f109eb8d593ce804",
@@ -2515,5 +2515,21 @@
     "Vugg-Nile-summary.csv": "3377fea585b5cb3f25e4b53942906c792da413be3eb7fd25fa424891113a188e",
     "Vugg-Nile-types.csv": "bcd9d7605aff5523b64d84bf68d387e15c5034d4d1f37defc87d79a3231ba95d",
     "Vugg-Nile.json": "11d624a79ecec9c42b167d4c3f4136d46f3f5847674f26cf13b7018caa68bb55"
+  },
+  "kwekwe_audits": {
+    "Vugg-Kwekwe-anchors.csv": "4c86ac0f56df81d8c1e8055a14108e0fce4c7c05d34d5a4f93ac2b6add5480b8",
+    "Vugg-Kwekwe-assays.csv": "11e95087eb6e6e4671f72fd74666a71f6f1e5b6f0e093e72b5c4b44f8ad74a12",
+    "Vugg-Kwekwe-boundary.csv": "22a91388cac15b1d1c62ec4f5021985e8b4fdd8b03ee443f68f1acf9e9fef013",
+    "Vugg-Kwekwe-cells.csv": "4a555a4a4ae9127eaa3da92125c74ffeceb6f4f82caa21a2c8436952997ea665",
+    "Vugg-Kwekwe-crosscheck.csv": "b1e2b3eb9631b30199ac5bff0f1e2442bf28c0fad96ee909c343eedf06bbbd18",
+    "Vugg-Kwekwe-events.csv": "01f2a4b7c0866178224794444a22db2f64dee1dd253920faafedfcadfcce1e63",
+    "Vugg-Kwekwe-fluids.csv": "59752169eea78dfe61987226ac50427942ac565eafb9fda9b871d29ac5c4dc6f",
+    "Vugg-Kwekwe-gold.csv": "32694c7e4de794843252333a0005db9d0c6af1b85672ee62290613dd7faa7837",
+    "Vugg-Kwekwe-mines.csv": "102a6e8d0b19e14f046aea9dd4ee96a3043f74b3ce58aef8897dc0aa99a2eeb3",
+    "Vugg-Kwekwe-near.csv": "5df89055cc8749119609dc27c3ffa4c07dfd54638eaea0d9ffe0521fc6e389c6",
+    "Vugg-Kwekwe-original.csv": "d6c677b4936afefb8e5d4e86194d9ca2e0ed067d1a87f7ae600f424465ba0e49",
+    "Vugg-Kwekwe-pages.csv": "aca86c106bd81a91c4e786345912349a37ecbfcd9dc23c186c8099e73cf84982",
+    "Vugg-Kwekwe-sources.csv": "3954ed14a10f707588262050194742a53054490a48def51b9df4ac86d481e0e0",
+    "Vugg-Kwekwe.json": "7933f3a3d8c7be77fa19a1fbc58271b0ee895ad54499818efc93ea2fe04c6d43"
   }
 }

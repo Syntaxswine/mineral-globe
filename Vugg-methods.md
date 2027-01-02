@@ -1,5 +1,11 @@
 # Vugg mineral and fluid evidence
 
+## Zimbabwe gold records and Kwekwe fluids
+
+[The JCU comparison](Vugg-Kwekwe.md) keeps 647 anonymous gold rows on a separate layer. Four boundary discrepancies remain off the map. The [742 comparisons](Vugg-Kwekwe-near.csv) leave all names provisional. Three of four [historic production pairs](Vugg-Kwekwe-mines.csv) give single candidates. The workbook axes and scale are interpreted explicitly.
+
+[Quartz decrepitation](Vugg-Kwekwe-cells.csv) contributes 322 numerical signals and 18 below detection from 34 bulk runs. Ratios to sodium remain separate from dissolved concentrations. The [Raman mean](Vugg-Kwekwe-fluids.csv) applies to quartz 2b only. [Growth evidence](Vugg-Kwekwe-events.csv) includes eight relative orders and one proposed shared event.
+
 ## Worldwide name coverage and Imonga
 
 [The country audit](Vugg-Nile.md) checks 250 GeoNames archives and keeps 287 of 49,285 references out of the new layer. The 48,998 mapped names are distinct from the baseline inventory. [Country gaps](Vugg-Nile-countries.csv) count nearby records separately. Uganda’s 442 map symbols and Kapoeta’s 58 field rows are separate from both.

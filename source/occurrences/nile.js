@@ -27,13 +27,16 @@ const nileLayer=(()=>{
   prepared=d
   return d
  }
- const tab=t=>t.feature?'names':t.code==='UG'?'marks':'stations'
+ const tab=t=>t.site?.startsWith('NIL-Z')?'gold':t.feature?'names':t.code==='UG'?'marks':'stations'
  function add(dest,rows){
   const d=prepare()
   visible.length=0
-  for(const list of [d.names,d.marks,d.stations])for(const t of list){
+  const zw=typeof kweData!=='undefined'?kweData.gold:[]
+  const nearCore=new Set(zw.length?kweData.near.filter(r=>r.kind==='Baseline').map(r=>r.gold):[])
+  for(const list of [d.names,d.marks,d.stations,zw])for(const t of list){
    if(!t.site)continue
-   const type=d.type.get(t.feature)|| (t.code==='UG'?'Occurrence symbol':'Rock station')
+   if(list===zw)t.unmatched=!nearCore.has(t.key)
+   const type=list===zw?'Historical gold record':d.type.get(t.feature)|| (t.code==='UG'?'Occurrence symbol':'Rock station')
    const name=d.areasByCode.get(t.code).name
    t.words=[t.site,t.name,t.ascii,t.commodity,t.description,name,t.feature,type].join(' ')
    visible.push(t);dest.set(t.site,t)
@@ -42,7 +45,8 @@ const nileLayer=(()=>{
  }
  function passes(t,v){
   if(!t?.site?.startsWith('NIL-'))return false
-  if(!t.feature)return t.code==='UG'?(v==='dNIu'||v==='dNIw'&&t.commodity==='Wolfram'):v==='dNIk'
+  if(t.site.startsWith('NIL-Z'))return v==='dNIz'||v==='dNInew'&&t.unmatched
+   if(!t.feature)return t.code==='UG'?(v==='dNIu'||v==='dNIw'&&t.commodity==='Wolfram'):v==='dNIk'
   return v==='dNIall'||v==='dNIoutside'&&!nileData.neighbours.has(t.key)||v==='dNIq'&&t.feature==='S.MNQR'||
    v==='dNIab'&&t.feature==='S.MNQ'||v==='dNIore'&&!!t.commodity
  }
@@ -54,7 +58,7 @@ const nileLayer=(()=>{
   const d=prepare()
   return '<h3>'+esc(t.name)+'</h3><p>'+esc(d.areasByCode.get(t.code).name+' · '+t.key)+'</p>'+
    '<p>'+esc(t.feature?'GeoNames · '+d.type.get(t.feature)+' · '+(t.commodity||'Commodity unspecified')+'. Activity and identity unverified.':
-     t.code==='UG'?'Uganda survey symbol. Positions are approximate.':'Kapoeta rock station. Gold extraction is unconfirmed at this point.')+'</p>'+
+     t.code==='ZW'?'Blenkinsop · JCU. Historical gold record. No printed mine name or shaft.':t.code==='UG'?'Uganda survey symbol. Positions are approximate.':'Kapoeta rock station. Gold extraction is unconfirmed at this point.')+'</p>'+
    (t.feature?'<p>'+link('https://www.geonames.org/'+t.key.slice(1)+'/','GeoNames')+' · '+link('https://creativecommons.org/licenses/by/4.0/','CC BY 4.0')+'</p>':'')+
    '<button class="mineAction" data-sh="nile/'+tab(t)+'/'+t.key+'">Inspect evidence ↗</button>'
  }
@@ -103,6 +107,7 @@ function nileView(focus,{go,pick,repo}){
     ['Country file',t.code+'.txt · line '+t.line],['Same coordinates',t.shared]])+
    warn('A name can refer to several workings or survive closure. The modification date belongs to the record.')+
    (t.prior?p(anchor('mine/'+t.prior,'Earlier catalogue entry')):'')+
+   (t.code==='ZW'&&zw?zw.byName(t):'')+
    (t.code==='UG'?p(to('marks',t.key==='N231089'?'U098':'U137','Compare the national map')):'')+
    (t.code==='RU'?p(to('places','13099992','Bukuka namesakes')):'')+
    (others.length?h('Same printed coordinates')+nav(others.filter(v=>v!==t).slice(0,15).map(linkName))+(others.length>16?p('First 15 other labels shown. See all rows below.'):''):'')+
@@ -115,6 +120,7 @@ function nileView(focus,{go,pick,repo}){
    (r.length?bars([['Mapped in this layer',t.mapped,t.hits,teal],['No core point within 1 km',t.outside,t.mapped,gold],['Commodity in code',t.commodity,t.mapped,teal]].filter(v=>+v[2])):warn('No matching mining feature codes here. Workings may still exist.'))+
    grid([['Names checked',a.rows],['Quarries shown',t.quarries],['Held',t.held],['Previously reviewed',t.legacy],['Core rows',t.existing],['Unplaced core IDs',t.unplaced]])+
    p('Ten feature codes checked. Held rows include earlier reviews and area labels. Layers can overlap. A missing commodity stays unknown.')+
+   (t.key==='ZW'&&zw?zw.coverage():'')+
    (t.key==='UG'?p(anchor('ugminerals','442 survey symbols')+' · '+to('marks','U098','Kirwa comparison')):'')+
    (t.key==='CD'?p(to('fluids','V2-18','Imonga · fluid measurements')):'')+
    (t.key==='SS'?p(to('areas','S3','Six gold areas')+' · '+anchor('kapoeta','Rock stations')):'')+
@@ -231,7 +237,9 @@ function nileView(focus,{go,pick,repo}){
    warn('Counts belong to separate measurement columns. No paired inclusion is implied.')+
    (t.table==='3'?p('Kirwa and Bugarama are discussed as similar. The table names only Nyakabingo. '+to('marks','U098','Kirwa comparison')):'')
  }
+ const zw=typeof kweData!=='undefined'?kwekweView(kweData,{anchor,go,p,h,grid,warn,svg,txt,line,teal,gold,to,nav,bars,repo}):null
  const tabs={
+  ...zw?.tabs,
   countries:['Coverage',d.countries,t=>t.name,countries,'ZW'],
   names:['Names',d.names,t=>t.name,names,'N231089'],
   marks:['Uganda',d.marks,t=>t.commodity,marks,'U098'],
@@ -253,7 +261,7 @@ function nileView(focus,{go,pick,repo}){
   '<section id="niPanel"><h3>Mine names & field evidence</h3><nav>'+Object.entries(tabs).map(([k,[title]])=>jump(k,title,k===tab)).join('')+'</nav>'+
   (scoped?p(esc(d.areasByCode.get(id).name)+' · '+to('names','N231089','Clear country filter')):'')+'<label>Find in '+heading+'<input type="search" id="niFind" placeholder="ID, place, material or sample"></label>'+
   '<div id="niChoose"></div><nav style="justify-content:space-between"><button class="inlineButton" id="niPrev">← Previous</button><button class="inlineButton" id="niNext">Next →</button></nav><div id="niRead"></div>'+
-  p(link(repo+'Nile.md','Methods and limits')+' · '+file('sources','Source files')+' · '+file('pages','Page hashes'))+'</section>'
+  (zw&&zw.tabs[tab]?zw.sources():p(link(repo+'Nile.md','Methods and limits')+' · '+file('sources','Source files')+' · '+file('pages','Page hashes')))+'</section>'
  let filtered=list
  function draw(i){
   const t=filtered[i],prev=$('niPrev'),next=$('niNext')

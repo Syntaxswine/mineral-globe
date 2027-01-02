@@ -111,6 +111,8 @@ def verify_public(original=False):
     vohy.verify(data,rows,manifest,original)
     import nile
     nile.verify(data,rows,manifest,original)
+    import kwekwe
+    kwekwe.verify(data,rows,manifest,original)
     import tagu
     tagu.verify(data,rows,manifest,original)
     import mekong

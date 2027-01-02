@@ -1125,8 +1125,13 @@ __pycache__/
 !/source/occurrences/check_vohy.cjs
 !/Vugg-Nile*.csv
 !/Vugg-Nile.md
+!/Vugg-Kwekwe*.csv
+!/Vugg-Kwekwe.md
+!/Vugg-Kwekwe.json
 !/Vugg-Nile.json
 !/source/occurrences/nile.py
+!/source/occurrences/kwekwe.py
+!/source/occurrences/kwekwe.js
 !/source/occurrences/nile.js
 !/source/occurrences/check_nile.cjs
 !/Vugg-Tagu*.csv

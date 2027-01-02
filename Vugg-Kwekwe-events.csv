@@ -1,0 +1,10 @@
+key,mine,page,first,second,basis,limit,ordered
+H1,P,349,A and Primrose reefs,Lion reef,Displacement,About 15 m of offset. Earlier quartz includes sulfide-bearing bands.,yes
+H2,P,351,Laminated Lion vein,Massive stibnite,Overprint,Stibnite mineralisation followed in brittle vein material. Do not assign all stibnite to one growth pulse.,yes
+H3,G,351,East reef,Apple reef,Crosscut,Apple cuts East. The authors question the assignment of Apple to stage 2. Other inter-reef orders lack direct junctions.,yes
+H4,G,351,Banded Phoenix Main veins,Brecciated gold–stibnite veins,Crosscut,"Local relation within the Phoenix Main reef, distinct from the East–Apple contact.",yes
+H5,J,354,"Quartz, gold, pyrite and arsenopyrite","Quartz, carbonate, gold and stibnite",Crosscut,Stage 2 cuts stage 1. Gold was not visible in the second assemblage.,yes
+H6,J,354,Stage 2 gold-bearing vein,Late carbonate–stibnite vein,Author sequence,Open-space fill in the last stage. No individual mineral order within a vein.,yes
+H7,I,355,Stage 1 quartz–Au–As sulfides,Stage 2 quartz–carbonate–Au–stibnite,Author sequence,Development varies between reefs. This sequence does not date all adjacent mines.,yes
+H8,I,355,Benson stage 2 veins,"Barren carbonate, stibnite and framboidal pyrite",Crosscut,The stage 3 crosscut is reported for Benson. Keep it separate from the Indarama reef gas measurements.,yes
+H9,I,360,Quartz 2b,Stibnite 2b,Shared event proposed,Quartz enclosed in stibnite. The authors propose a common event from type IV inclusions. No directional edge.,no

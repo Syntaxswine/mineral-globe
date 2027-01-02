@@ -1,21 +1,22 @@
 // node check_nile.cjs [--browser [URL]]
 const assert=require('node:assert/strict'),fs=require('node:fs'),vm=require('node:vm')
 const load=k=>JSON.parse(fs.readFileSync('../../Vugg-'+k+'.json'))
-const d=load('Nile'),nodes={},$=k=>nodes[k]??={}
-const {D,view,L}=vm.runInNewContext(['nile','qadisha','ish','aynak','tagu','mekong','ranong','disc'].map(s=>fs.readFileSync(s+'.js','utf8')).join('\n')+
- '\n;({L:nileLayer,D:discLayer,view:nileView})',{nileData:d,qadishaData:load("Qadisha"),ishData:load("Ish"),xyz:p=>[p[0],p[1],1],aynakData:load('Aynak'),taguData:load('Tagu'),mekongData:load('Mekong'),ranongData:load('Ranong'),discData:load('Disc'),$,esc:String,link:(u,l)=>l+' '+u})
+const d=load('Nile'),z=load('Kwekwe'),nodes={},$=k=>nodes[k]??={}
+const {D,view,L}=vm.runInNewContext(['nile','kwekwe','qadisha','ish','aynak','tagu','mekong','ranong','disc'].map(s=>fs.readFileSync(s+'.js','utf8')).join('\n')+
+ '\n;({L:nileLayer,D:discLayer,view:nileView})',{nileData:d,kweData:z,qadishaData:load("Qadisha"),ishData:load("Ish"),xyz:p=>[p[0],p[1],1],aynakData:load('Aynak'),taguData:load('Tagu'),mekongData:load('Mekong'),ranongData:load('Ranong'),discData:load('Disc'),$,esc:String,link:(u,l)=>l+' '+u})
 const rows=[]
 D.add(rows)
 assert.equal(new Set(rows.map(r=>r[7])).size,rows.length)
 
-for(const [k,n]of Object.entries({'':24759,dISmap:96,dLBzone:58,dLBcave:1,dNIall:48998,dNIoutside:16674,dNIq:1669,dNIab:1269,dNIore:878,dNIu:440,dNIw:19,dNIk:56})){
+for(const [k,n]of Object.entries({'':24759,dISmap:96,dLBzone:58,dLBcave:1,dNIall:48998,dNIoutside:16674,dNIq:1669,dNIab:1269,dNIore:878,dNIu:440,dNIw:19,dNIk:56,dNIz:647,dNInew:566})){
  assert.equal(rows.filter(r=>D.passes(r[7],k)).length,n,k)
  if(k.startsWith('dNI')){
   const visible=new Set(rows.filter(r=>D.passes(r[7],k)).map(r=>'@'+D.get(r[7]).code))
   assert.deepEqual(L.countries(k).slice(1).map(v=>v[0]).sort().join(),[...visible].sort().join())
  }
 }
-for(const t of [...d.names,...d.marks,...d.stations]){
+const all=[...d.names,...d.marks,...d.stations,...z.gold]
+for(const t of all){
  if(!t.site){assert(!D.mapped('NIL-'+t.key));continue}
  assert.match(D.card(t.site),/nile\//)
  assert(D.words(t.site).includes(t.site))
@@ -31,16 +32,17 @@ const path=k=>{
 
 let count=0
 const route=new RegExp('^#mine'+fs.readFileSync('mines.js','utf8').split('const id=/^#mine')[1].split('/.exec')[0])
-for(const t of [...d.names,...d.marks,...d.stations])if(t.site)assert(route.test('#mine/'+t.site),t.site)
-for(const k of ['countries','places','samples','fluids','marks','areas','stations','summary','growth','historic','groups','names']){
- const list=k==='names'?d.names.filter((t,i)=>i%307===0||t.hold):d[k]
+for(const t of all)if(t.site)assert(route.test('#mine/'+t.site),t.site)
+const lists={...d,district:z.mines,reefs:z.events,gold:z.gold,gas:z.fluids,assays:z.assays}
+for(const k of ['district','reefs','gold','gas','assays','countries','places','samples','fluids','marks','areas','stations','summary','growth','historic','groups','names']){
+ const list=k==='names'?d.names.filter((t,i)=>i%307===0||t.hold||t.code==='ZW'):lists[k]
  for(const t of list){
   const body=path(k+'/'+t.key)
   count++
   for(const [,tab,id]of body.matchAll(/nile\/([a-z]+)\/([A-Za-z0-9_-]+)/g)){
    if(tab==='names'&&id.length===2)assert(d.areasByCode.has(id))
    else if(tab==='names')assert(d.index.has(id))
-   else assert(d[tab].some(v=>v.key===id),tab+'/'+id)
+   else assert(lists[tab].some(v=>v.key===id),tab+'/'+id)
   }
  }
 }
@@ -58,7 +60,26 @@ assert.match(path('summary/Ca'),/29 quantified/)
 assert.match(path('groups/V3C3'),/IMb22IC006.*IMa22IC006.*disagree/)
 assert.match(path('growth/P4'),/cuts the porphyroblasts/)
 assert.match(path('historic/W1a'),/only Nyakabingo/)
-console.log('All 49,494 mapped cards and routes, 291 holds and '+count+' register views checked')
+assert.equal(all.filter(t=>t.site).length,50141)
+assert.equal(all.filter(t=>!t.site).length,295)
+assert.match(path('countries/ZW'),/462.*205.*317 visited/)
+assert.match(path('names/N882797'),/Z367.*0.37 m/)
+assert.match(path('gold/Z547'),/Off map.*MZ/)
+assert.match(path('gold/Z211'),/Unknown/)
+assert.match(path('district/P'),/Production disagrees/)
+assert.match(path('district/G'),/123.9 t.*27.6 g.*Z393.*804.32 m/)
+assert.match(path('district/I'),/5145|5.145 t/)
+assert.match(path('gas/F5'),/Laser Raman.*70.*30/)
+assert.doesNotMatch(path('gas/F6'),/70<|30</)
+assert.match(path('assays/Q7'),/Below detection/)
+assert.match(path('reefs/H9'),/Host A.*No directional edge/)
+assert.equal(z.cells.filter(c=>c.value==='-'&&!c.element_over_Na).length,18)
+for(const c of z.cells.filter(c=>c.value!=='-')){
+ const local=z.assays.find(a=>a.key===c.analysis)
+ assert.equal(local[c.column],c.value)
+ assert(Math.abs(+c.element_over_Na-Number(c.value)/Number(local.Na))<5.01e-10)
+}
+console.log('All 50,141 mapped cards and routes, 295 holds and '+count+' register views checked')
 if(process.argv[2]==='--browser'){
  const {chromium}=require('playwright'),{pathToFileURL}=require('url')
  ;(async()=>{
@@ -84,6 +105,20 @@ if(process.argv[2]==='--browser'){
    await q('niRead').locator('a[href="#registers/nile/names/ZW"]').click()
    await q('niRead').getByText('Zonkosi',{exact:true}).first().waitFor()
    await fit('scoped')
+   await go('district');await read(/12257.00 m/);await fit('Kwekwe');await snap('district')
+   await q('niRead').locator('a[href="#registers/nile/gold/Z397"]').first().click()
+   await read(/5,145 kg/);await fit('gold')
+   await open('district/P');await read(/Production disagrees/);await fit('position');await snap('primrose')
+   await open('district/J');await snap('jojo');await fit('Jojo')
+   await open('district/G');await read(/804.32 m/);await snap('globe')
+   await q('niRead').locator('svg a[aria-label="N891037"]').click()
+   await page.waitForFunction(()=>document.querySelector('#niPick')?.value==='N891037')
+   await read(/Globe and Phoenix/)
+   await open('gold/Z547');await read(/Mozambique boundary/)
+   await go('assays');await read(/GP48/);await fit('bulk')
+   await open('assays/Q7');await read(/Below detection/)
+   await go('gas');await read(/Laser Raman/);await fit('gas')
+   await open('reefs/H9');await read(/No directional edge/);await fit('same event')
    await go('places');await read(/abandoned settlement/);await fit('places')
    await go('marks');await read(/4.59 km/);await fit('marks');await snap('map')
    await q('niRead').locator('svg a[aria-label="U023"]').click()
@@ -109,6 +144,8 @@ if(process.argv[2]==='--browser'){
     ['worldabandoned',1269,'NIL-N1141928','names/N1141928',/abandoned/],
     ['ugminerals',440,'NIL-U137','marks/U137',/Copper/],
     ['ugwolfram',19,'NIL-U098','marks/U098',/Wolfram/],
+    ['zimgold',647,'NIL-Z393','gold/Z393',/123,931/],
+    ['zimgaps',566,'NIL-Z401','gold/Z401',/Gold/],
     ['kapoeta',56,'NIL-K46','stations/K46',/A-11/]]){
     await hash(k);await count(n)
     await q('mineQuery').fill(site);await count(1)

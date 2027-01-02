@@ -1,0 +1,8 @@
+key,mine,reef,host,inclusion,page,method,salinity_wt_pct,basis,Th_C,CH4_mol_pct,N2_mol_pct,limit
+F1,P,A,Quartz 1,I,360,Microthermometry,~5.5,NaCl eq.,220–300,,,Mean clathrate melting 6.7 °C. The authors report mean homogenisation at 280 °C. Do not pair group means as individual inclusions.
+F2,I,Indarama,Stibnite 2a,II,362,Microthermometry,5.4,NaCl eq.,~80,,,Four primary inclusions in the text.
+F3,I,Indarama,Stibnite 2b,II,362,Microthermometry,>23,NaCl eq.,~144,,,Final melting −22.1 °C. Threshold only.
+F4,I,Indarama,Stibnite 2b,II,362,Microthermometry,>28,CaCl₂–NaCl eq.,54–118,,,Final melting near −43.2 °C. Mean homogenisation 82 °C. No chemical measurement of the salt proportions.
+F5,I,Indarama,Quartz 2b,IV,362,Laser Raman,,,,70,30,Mean gas composition only. A positive melting value in the text conflicts with the sign for adjacent stibnite. Do not repair it.
+F6,I,Indarama,Stibnite 2b,IV,362,Phase change,,,−104.3,,,A similar methane–nitrogen mixture was inferred. The quartz Raman result cannot be assigned to stibnite.
+F7,I,Indarama,Stibnite 2b,V,362,Phase change,,,−92,,,"Methane inferred, possible carbon dioxide from final melting near −57 °C. No quantitative Raman result here."
