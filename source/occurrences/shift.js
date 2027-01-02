@@ -93,6 +93,8 @@ function shiftView({anchor,p,h,grid,warn,svg,txt,line,teal,gold,to,nav,bars,repo
  }
  function local(t){
   const k=t.key
+  if(k==='ICMM08937'&&typeof wetarData!=='undefined')return h('Wetar · jurisdiction reviewed')+
+   p('All editions use the same position. The new review places this listing in Indonesia. '+at('wetar','Wetar','Check the copper permit and both drill campaigns'))
   if(k==='ICMM13353')return h('Barun and Zun are separate deposits')+
    p('The new group name includes Barun Kholba. The coordinate is unchanged across all three editions. '+at('barun','B1','Two adits and two gold generations')+' · '+anchor('registers/sayan','Zun-Kholba inclusion table'))
   if(k==='ICMM05062')return h('A point north of the mine')+

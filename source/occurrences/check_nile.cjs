@@ -1,21 +1,21 @@
 // node check_nile.cjs [--browser [URL]]
 const assert=require('node:assert/strict'),fs=require('node:fs'),vm=require('node:vm')
 const load=k=>JSON.parse(fs.readFileSync('../../Vugg-'+k+'.json'))
-const d=load('Nile'),z=load('Kwekwe'),s=load('Shield'),c=load('Cove'),x=load('Shift'),nodes={},$=k=>nodes[k]??={}
-const {D,view,L}=vm.runInNewContext(['nile','kwekwe','shield','cove','shift','qadisha','ish','aynak','tagu','mekong','ranong','disc'].map(s=>fs.readFileSync(s+'.js','utf8')).join('\n')+
- '\n;({L:nileLayer,D:discLayer,view:nileView})',{nileData:d,kweData:z,shieldData:s,coveData:c,shiftData:x,qadishaData:load("Qadisha"),ishData:load("Ish"),xyz:p=>[p[0],p[1],1],aynakData:load('Aynak'),taguData:load('Tagu'),mekongData:load('Mekong'),ranongData:load('Ranong'),discData:load('Disc'),$,esc:String,link:(u,l)=>l+' '+u})
+const d=load('Nile'),z=load('Kwekwe'),s=load('Shield'),c=load('Cove'),x=load('Shift'),w=load('Wetar'),nodes={},$=k=>nodes[k]??={}
+const {D,view,L}=vm.runInNewContext(['nile','kwekwe','shield','cove','shift','wetar','qadisha','ish','aynak','tagu','mekong','ranong','disc'].map(s=>fs.readFileSync(s+'.js','utf8')).join('\n')+
+ '\n;({L:nileLayer,D:discLayer,view:nileView})',{nileData:d,kweData:z,shieldData:s,coveData:c,shiftData:x,wetarData:w,qadishaData:load("Qadisha"),ishData:load("Ish"),xyz:p=>[p[0],p[1],1],aynakData:load('Aynak'),taguData:load('Tagu'),mekongData:load('Mekong'),ranongData:load('Ranong'),discData:load('Disc'),$,esc:String,link:(u,l)=>l+' '+u})
 const rows=[]
 D.add(rows)
 assert.equal(new Set(rows.map(r=>r[7])).size,rows.length)
 
-for(const [k,n]of Object.entries({'':24759,dISmap:96,dLBzone:58,dLBcave:1,dNIall:48998,dNIoutside:16674,dNIq:1669,dNIab:1269,dNIore:878,dNIu:440,dNIw:19,dNIk:56,dNIz:647,dNInew:566,dNIsa:1946,dNIwork:9,dNIgs:2,dNIage:22,dNIic:7200,dNIpit:6703,dNIplant:497,dNImove:437,dNIaway:1273,dNIplus:576})){
+for(const [k,n]of Object.entries({'':24759,dISmap:96,dLBzone:58,dLBcave:1,dNIall:48998,dNIoutside:16674,dNIq:1669,dNIab:1269,dNIore:878,dNIu:440,dNIw:19,dNIk:56,dNIz:647,dNInew:566,dNIsa:1946,dNIwork:9,dNIgs:2,dNIage:22,dNIic:7200,dNIpit:6703,dNIplant:497,dNImove:437,dNIaway:1273,dNIplus:576,dNIwet:1,dNIhole:184,dNIid:4608,dNIlead:293,dNIhalf:37,dNIquarry:89})){
  assert.equal(rows.filter(r=>D.passes(r[7],k)).length,n,k)
  if(k.startsWith('dNI')){
   const visible=new Set(rows.filter(r=>D.passes(r[7],k)).map(r=>'@'+D.get(r[7]).code))
   assert.deepEqual(L.countries(k).slice(1).map(v=>v[0]).sort().join(),[...visible].sort().join())
  }
 }
-const all=[...d.names,...d.marks,...d.stations,...z.gold,...s.mods,...c.quarries,...c.dates,...x.index]
+const all=[...d.names,...d.marks,...d.stations,...z.gold,...s.mods,...c.quarries,...c.dates,...x.index,...w.mapped]
 for(const t of all){
  if(!t.site){assert(!D.mapped('NIL-'+t.key));continue}
  assert.match(D.card(t.site),/nile\//)
@@ -35,8 +35,8 @@ const route=new RegExp('^#mine'+fs.readFileSync('mines.js','utf8').split('const 
 for(const t of all)if(t.site)assert(route.test('#mine/'+t.site),t.site)
 for(const t of c.links)assert.equal(route.exec('#mine/'+t.key)?.[1],t.key)
 for(const bad of ['','../LAC-481','LAC-481?x','LAC-481/','EUR 5','A'.repeat(49)])assert(!route.test('#mine/'+bad),bad)
-const lists={barun:x.barun,facilities:x.index,held:x.index.filter(t=>t.hold),bearings:[{key:'All'}],isotope:x.isotopes,duo:x.fluids,collars:x.drills,...c,...s,...d,pelambres:c.links.map((t,i)=>({...t,key:'C'+(i+1)})),bulk:s.bulk.filter(v=>v.gas==='H2O'),district:z.mines,reefs:z.events,gold:z.gold,gas:z.fluids,assays:z.assays}
-for(const k of ['barun','held','bearings','isotope','duo','collars','quarries','photos','pelambres','dates','fia','living','archive','mods','missing','rights','thermal','bulk','peaks','events','district','reefs','gold','gas','assays','countries','places','samples','fluids','marks','areas','stations','summary','growth','historic','groups','names']){
+const lists={wetar:w.wetar,permits:w.permits,regions:w.regions,drilling:w.collars,barite:w.barite,barun:x.barun,facilities:x.index,held:x.index.filter(t=>t.hold),bearings:[{key:'All'}],isotope:x.isotopes,duo:x.fluids,collars:x.drills,...c,...s,...d,pelambres:c.links.map((t,i)=>({...t,key:'C'+(i+1)})),bulk:s.bulk.filter(v=>v.gas==='H2O'),district:z.mines,reefs:z.events,gold:z.gold,gas:z.fluids,assays:z.assays}
+for(const k of ['wetar','permits','regions','drilling','barite','barun','held','bearings','isotope','duo','collars','quarries','photos','pelambres','dates','fia','living','archive','mods','missing','rights','thermal','bulk','peaks','events','district','reefs','gold','gas','assays','countries','places','samples','fluids','marks','areas','stations','summary','growth','historic','groups','names']){
  const list=k==='names'?d.names.filter((t,i)=>i%307===0||t.hold||['SA','TW','ZW'].includes(t.code)):lists[k]
  for(const t of list){
   const body=path(k+'/'+t.key)
@@ -62,7 +62,7 @@ assert.match(path('summary/Ca'),/29 quantified/)
 assert.match(path('groups/V3C3'),/IMb22IC006.*IMa22IC006.*disagree/)
 assert.match(path('growth/P4'),/cuts the porphyroblasts/)
 assert.match(path('historic/W1a'),/only Nyakabingo/)
-assert.equal(all.filter(t=>t.site).length,59311)
+assert.equal(all.filter(t=>t.site).length,64104)
 assert.equal(all.filter(t=>!t.site).length,2243)
 assert.match(path('countries/ZW'),/462.*205.*317 visited/)
 assert.match(path('names/N882797'),/Z367.*0.37 m/)
@@ -104,6 +104,28 @@ assert.equal(s.bulk.filter(v=>v.mol_pct).length,24)
 assert.equal(s.bulk.filter(v=>v.mode==='Detected only').length,3)
 assert.match(path('barun/B4'),/adit 6.*adit 8.*400 µm.*200 ± 25.*15 observations/)
 assert.match(path('facilities/ICMM13353'),/Barun and Zun/)
+assert.equal(w.permits.length,4608)
+assert.equal(w.permits.filter(r=>r.lead).length,293)
+assert.equal(w.permits.every(t=>t.land.key===t.key),true)
+assert.equal(w.collars.length,184)
+assert.equal(w.assays.length,120)
+assert.equal(w.assays.filter(t=>!t.S_sulphide_pct).length,7)
+assert.equal(w.collars.filter(t=>t.result==='unavailable').length,28)
+assert.equal(w.barite.filter(t=>t.salt_check==='1').length,2)
+assert.match(path('countries/ID'),/4,608 permit areas/)
+assert.match(path('countries/TL'),/independent coverage/)
+assert.match(path('facilities/ICMM08937'),/jurisdiction reviewed/)
+assert.match(path('wetar/Wetar'),/Timor-Leste.*708.13 m.*P709/)
+assert.match(path('permits/P3970'),/BANYUMAS.*P4022/)
+assert.equal(w.holders.length,101)
+assert.match(path('permits/P3161'),/PT BATU SHI CAI.*1870\/1\/IUP\/PMDN\/2021.*PROMINING/)
+assert.match(path('permits/P637'),/separate ground/)
+assert.match(path('permits/P3161'),/Follow-up lead.*38.75%.*MV-34226.*TW-53653/)
+assert.match(path('drilling/LKDR0228'),/Blank in table/)
+assert.match(path('drilling/KWDE0010'),/72.90.*Hole ID spans/)
+assert.match(path('barite/097024'),/239 → 247 → 251 → 288/)
+assert.match(path('barite/097106'),/3.06–5.11.*disagree beyond rounding/)
+assert.match(path('barite/111943'),/Site 63 versus 215/)
 assert.equal(x.index.length,9135)
 assert.equal(x.entries.length,22882)
 for(const t of x.index){
@@ -140,7 +162,7 @@ assert.match(path('archive/H4'),/JGM-A-1.*151 illustrations.*HJ-27/)
 for(const t of c.dates)assert(D.mapped('NIL-'+t.anchor))
 assert.equal(c.trials.reduce((a,b)=>a+Number(b.pits),0),16)
 assert.equal(c.coast.filter(t=>t.file==='bas.zip'&&t.inside==='0').length,1)
-console.log('All 59,311 mapped cards and routes, 2,243 non-map rows and '+count+' register views checked')
+console.log('All 64,104 mapped cards and routes, 2,243 non-map rows and '+count+' register views checked')
 if(process.argv[2]==='--browser'){
  const {chromium}=require('playwright'),{pathToFileURL}=require('url')
  ;(async()=>{
@@ -167,6 +189,18 @@ if(process.argv[2]==='--browser'){
    await q('niRead').getByText('Zonkosi',{exact:true}).first().waitFor()
    await fit('scoped')
    await open('countries/SA');await read(/1,812/);await fit('Saudi')
+   await open('countries/ID');await read(/4,608 permit areas/)
+   await go('wetar');await fit('Wetar');await read(/708.13 m/)
+   await go('regions');await fit('Indonesia');await read(/293 leads/)
+   await go('permits');await read(/184 reported/);await fit('Rights');await snap('shares')
+   await q('niFind').fill('Batu Shi Cai');await read(/1870\/1\/IUP/)
+   await q('niFind').fill('1233025192021001');await read(/BANYUMAS/)
+   await q('niNext').click();await read(/BOYOLALI/)
+   await go('drilling');await read(/10.57%/);await fit('Drills');await snap('wetar')
+   await go('barite');await read(/239 → 247 → 251 → 288/);await fit('Barite');await snap('barite')
+   await q('niRead').locator('svg a[aria-label="099938"]').click()
+   await page.waitForFunction(()=>document.querySelector('#niPick')?.value==='099938')
+   await read(/post-ore event/)
    await open('countries/CA')
    await q('niRead').locator('a[href="#registers/nile/facilities/CA"]').click()
    await q('niChoose').getByText(/169/).first().waitFor()
@@ -253,6 +287,12 @@ if(process.argv[2]==='--browser'){
     ['ugwolfram',19,'NIL-U098','marks/U098',/Wolfram/],
     ['zimgold',647,'NIL-Z393','gold/Z393',/123,931/],
     ['zimgaps',566,'NIL-Z401','gold/Z401',/Gold/],
+    ['wetarmine',1,'NIL-WETAR','wetar/Wetar',/708.13 m/],
+    ['wetardrills',184,'NIL-WDLKDR0222','drilling/LKDR0222',/10.57%/],
+    ['idpermits',4608,'NIL-WP709','permits/P709',/Wetar review/],
+    ['idhalf',37,'NIL-WP3533','permits/P3533',/97.52%/],
+    ['idleads',293,'NIL-WP3954','permits/P3954',/Follow-up lead/],
+    ['idquarries',89,'NIL-WP3161','permits/P3161',/MV-34226/],
     ['icall',7200,'NIL-ICMM06893','facilities/ICMM06893',/neighbouring project/],
     ['icplants',497,'NIL-ICMM08908','facilities/ICMM08908',/Oman/],
     ['icoutside',1273,'NIL-ICMM05647','facilities/ICMM05647',/Uchali/],

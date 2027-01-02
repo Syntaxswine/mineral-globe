@@ -1,5 +1,9 @@
 # Vugg mineral and fluid evidence
 
+## Indonesian permits and Wetar
+
+[Wetar · the point stayed still](Vugg-Wetar.md) reviews ICMM08937 separately in Indonesia, retaining the November country label in the original archive. Of 4,608 permit features, [293 intersect both footprint inventories without containing a core or November ICMM point](https://syntaxswine.github.io/mineral-globe/#idleads). In 289 the two inventories share ground within the permit. This screen identifies leads. Mine counts remain unchanged. The [184 collars](Vugg-Wetar-collars.csv), 120 reported rock intervals and [11 provisional barite summaries](Vugg-Wetar-barite.csv) have distinct analytical and geographic limits.
+
 ## Global industrial facilities · edition history
 
 [When a mine listing moves](Vugg-Shift.md) compares 22,882 public ICMM rows across three editions, covering 9,135 identifiers. Only November 2026 positions are eligible for the [new layer](https://syntaxswine.github.io/mineral-globe/#icall). It maps 7,200 references and holds 70. The [country screen](Vugg-Shift-countries.csv) counts 1,273 mapped mine listings farther than 1 km from all core primary positions. Changes to names, commodities, confidence and coordinates are catalogue events. Counts can overlap other layers and the 781,907 core records remain unchanged.

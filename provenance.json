@@ -21,8 +21,8 @@
       "sha256": "064d02266b6d415606a26413c9c63806dceca4b79ad9ea2d1c361a75c60b116b"
     }
   ],
-  "offline_sha256": "06428d37ac3741a7f9d301058a99d0c95ed19b90dbc9029fe4cea1f6349e1d64",
-  "offline_bytes": 164265316,
+  "offline_sha256": "1e2281650a8e8f93e7ae142c521f278bbe36bb18504efc7e5c00630e98ecab13",
+  "offline_bytes": 164629899,
   "download_page_sha256": "396389c02dc07b18a1de6232b6c280a5c07967e08f8ad6e7930ff0dfee1da726",
   "mine_encoding": "point-columns-1",
   "logical_mines_sha256": "caa01050c0ede97a72c31530a4b69d3790c08b82e28f5339f228b2a1403272c2",
@@ -2071,7 +2071,7 @@
       "staged": 245
     }
   },
-  "archive_sha256": "bbef50d2711a14b0068e2c09999c26f59986cb1555a5148380f67c4ec2bb30d6",
+  "archive_sha256": "d7d2e4063397a7578d3557d41b3ea6a85a3bc9de681d713a4eddcdbff8246fdf",
   "payload_sha256": {
     "mines.gz": "962a3e8a743e5655e3a67a5b73174e5d7133d4466b438b1e0724d1df0ada3e47",
     "network.gz": "39c6d88ba6fa856bc14112267292638eba2f4384bb1fc505f109eb8d593ce804",
@@ -2592,5 +2592,21 @@
     "Vugg-Shift-stages.csv": "ad6c72f799e56753696a89fdfc61a35f7008b32f04b2b0622043d592582f255f",
     "Vugg-Shift-vertices.csv": "53cb37e7a32c02a8a916ba757be615e01070878722b8dce50cecef1701fbcbd6",
     "Vugg-Shift.json": "df2eb29b7d1adddef7e8846fad2656472b2de2effbbdbfaabfca1425f0fad0a1"
+  },
+  "wetar_audits": {
+    "Vugg-Wetar-assays.csv": "bc16814dea5a5f3f7b8c8e2100f6ff3c9bf4d532229eb9708dbd17a3b1215b98",
+    "Vugg-Wetar-barite.csv": "98d7538f87f556a11ebe57d0130bd7857684152f60eed50e79a2751f85b1b1e8",
+    "Vugg-Wetar-collars.csv": "de68c6ec5b7c670b5d80643ed8c31dd0286f4f895ab5483edfeea3faa8840e04",
+    "Vugg-Wetar-heating.csv": "84810bb102ab605d0d34936017cf3d655ea3c95dac64c674214c8b8f3dd34769",
+    "Vugg-Wetar-holders.csv": "f7aeffcbaa74325e52fd2fb34faf633cda748607f06f5aa7856c9198ef985d89",
+    "Vugg-Wetar-land.csv": "df5f33158c8590401ae00ab4a9bce804f4255824c182abbc6303e7541000dcea",
+    "Vugg-Wetar-overlap.csv": "e7e9a1571b6aec52b9b4468d2a0f4a92974f26e290015f8184eaba2c6dd49d81",
+    "Vugg-Wetar-pages.csv": "e64526d0353875a58fdbac7de9eb80f43a786fdd69c19315887e264bd8673a3c",
+    "Vugg-Wetar-permits.csv": "97435193a3c2054dde668ca9b4bc60ccddc2d93a9565f3939068a44301b67902",
+    "Vugg-Wetar-positions.csv": "6ebc7c837d74d1df14f370251f34e05709253d30b2bea9a5733aeb440d129e6b",
+    "Vugg-Wetar-regions.csv": "d11951d7f3de950be11cdf54e38fb1b0e0d6d60d1f24b973262797b70a593743",
+    "Vugg-Wetar-review.csv": "bf90f4dcbba9c17124fd341af0ad7af15e8d61019469dd7eea48ef4e5d67c2d1",
+    "Vugg-Wetar-sources.csv": "07ddd66cf3fe556841f895f39dbb3da485c56873a6a01903c1330bc2d6f62e2b",
+    "Vugg-Wetar.json": "e2af369ba780c73bba4bec15ec33bd83ecba754d1b6c61f6b7f8e9d159102aa9"
   }
 }

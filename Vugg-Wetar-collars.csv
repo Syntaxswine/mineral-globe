@@ -1,0 +1,185 @@
+key,deposit,source,page,row,cut_pct,east,north,elev,az,dip,eoh_m,result
+LKDR0139,Lerokis,drill.pdf,12,1,0.5,201576,9145015,511,65,-55,120.5,unlisted
+LKDR0140,Lerokis,drill.pdf,12,2,0.5,201517,9145036,509,0,-90,108.5,intercepts
+LKDR0141,Lerokis,drill.pdf,12,4,0.5,201575,9145015,511,0,-90,99.5,unlisted
+LKDR0142,Lerokis,drill.pdf,12,5,0.5,201464,9144992,508,0,-90,65,intercepts
+LKDR0143,Lerokis,drill.pdf,12,6,0.5,201532,9144980,509,0,-90,105.5,intercepts
+LKDR0144,Lerokis,drill.pdf,12,9,0.5,201430,9144962,508,0,-90,78.2,intercepts
+LKDR0145,Lerokis,drill.pdf,12,10,0.5,201461,9144946,507,0,-90,75,intercepts
+LKDR0146,Lerokis,drill.pdf,12,11,0.5,201518,9144948,511,0,-90,62,unlisted
+LKDR0147,Lerokis,drill.pdf,12,12,0.5,201476,9144967,508,0,-90,61.5,unlisted
+LKDR0148,Lerokis,drill.pdf,12,13,0.5,201569,9144979,510,0,-90,52.7,unlisted
+LKDR0149,Lerokis,drill.pdf,12,14,0.5,201499,9144978,507,0,-90,123,intercepts
+LKDR0150,Lerokis,drill.pdf,12,17,0.5,201555,9145058,508,0,-90,92,intercepts
+LKDR0151,Lerokis,drill.pdf,12,18,0.5,201416,9145025,508,0,-90,84,unlisted
+LKDR0152,Lerokis,drill.pdf,12,19,0.5,201543,9145032,508,0,-90,85.5,unlisted
+LKDR0153,Lerokis,drill.pdf,12,20,0.5,201438,9145004,508,0,-90,55.5,unlisted
+LKDR0154,Lerokis,drill.pdf,12,21,0.5,201403,9144977,510,0,-90,76.5,intercepts
+LKDR0155,Lerokis,drill.pdf,12,22,0.5,201517,9145057,508,0,-90,54,unlisted
+LKDR0156,Lerokis,drill.pdf,12,23,0.5,201371,9145001,520,0,-90,34.9,intercepts
+LKDR0157,Lerokis,drill.pdf,13,2,0.5,201493,9145063,508,0,-90,108.2,intercepts
+LKDR0158,Lerokis,drill.pdf,13,3,0.5,201379,9145044,508,0,-90,54,unlisted
+LKDR0159,Lerokis,drill.pdf,13,4,0.5,201466,9145055,505,0,-90,51.3,intercepts
+LKDR0160,Lerokis,drill.pdf,13,5,0.5,201322,9144978,533,0,-90,75,unlisted
+LKDR0161,Lerokis,drill.pdf,13,6,0.5,201461,9145093,506,0,-90,117,unlisted
+LKDR0162,Lerokis,drill.pdf,13,7,0.5,201221,9145032,525,0,-90,110.8,intercepts
+LKDR0163,Lerokis,drill.pdf,13,8,0.5,201506,9145013,505,0,-90,64.7,intercepts
+LKDR0164,Lerokis,drill.pdf,13,11,0.5,201410,9144904,531,0,-90,88.1,unlisted
+LKDR0165,Lerokis,drill.pdf,13,12,0.5,201445,9145031,507,0,-89,61.5,intercepts
+LKDR0166,Lerokis,drill.pdf,13,13,0.5,201460,9145017,508,0,-90,51,intercepts
+LKDR0167,Lerokis,drill.pdf,13,14,0.5,201374,9145048,508,0,-90,46.8,unlisted
+LKDR0168,Lerokis,drill.pdf,13,15,0.5,201554,9144953,512,0,-90,100.5,intercepts
+LKDR0169,Lerokis,drill.pdf,13,17,0.5,201414,9145078,502,0,-90,43.7,intercepts
+LKDR0170,Lerokis,drill.pdf,13,18,0.5,201383,9145086,503,0,-90,88.3,intercepts
+LKDR0171,Lerokis,drill.pdf,13,19,0.5,201507,9145074,508,0,-90,112.5,intercepts
+LKDR0172,Lerokis,drill.pdf,13,20,0.5,201411,9145101,501,0,-90,60,intercepts
+LKDR0173,Lerokis,drill.pdf,13,22,0.5,201533,9145047,508,0,-90,73.5,intercepts
+LKDR0174,Lerokis,drill.pdf,13,23,0.5,201426,9145056,503,0,-90,51,unlisted
+LKDR0175,Lerokis,drill.pdf,13,24,0.5,201452,9145073,504,0,-90,64.7,unlisted
+LKDR0176,Lerokis,drill.pdf,13,25,0.5,201518,9144948,511,30,-65,93.3,unlisted
+LKDR0177,Lerokis,drill.pdf,13,26,0.5,201581,9145039,511,240,-70,70.15,intercepts
+LKDR0178,Lerokis,drill.pdf,13,27,0.5,201555,9144953,512,130,-60,108.55,unlisted
+LKDR0179,Lerokis,drill.pdf,13,28,0.5,201424,9145121,501,225,-65,55.5,intercepts
+LKDR0180,Lerokis,drill.pdf,14,1,0.5,201492,9144934,511,10,-75,93,unlisted
+LKDR0181,Lerokis,drill.pdf,14,2,0.5,201599,9144991,515,285,-60,100.5,intercepts
+LKDR0182,Lerokis,drill.pdf,14,3,0.5,201253,9145023,525,0,-90,89.5,unlisted
+LKDR0183,Lerokis,drill.pdf,14,4,0.5,201226,9145007,519,0,-90,82.5,unlisted
+LKDR0184,Lerokis,drill.pdf,14,5,0.5,201201,9145041,525,0,-90,100.5,intercepts
+LKDR0185,Lerokis,drill.pdf,14,6,0.5,201207,9145020,519,0,-90,46.5,unlisted
+LKDR0186,Lerokis,drill.pdf,14,7,0.5,201207,9144989,515,0,-90,72.5,intercepts
+LKDR0187,Lerokis,drill.pdf,14,10,0.5,201217,9145059,531,0,-90,63,unlisted
+LKDR0188,Lerokis,drill.pdf,14,11,0.5,201351,9144957,533,0,-90,100.5,intercepts
+LKDR0189,Lerokis,drill.pdf,14,12,0.5,201234,9145197,522,95,-89,97.8,intercepts
+LKDR0190,Lerokis,drill.pdf,14,13,0.5,201298,9145341,530,0,-90,99,unlisted
+LKDR0191,Lerokis,drill.pdf,14,14,0.5,201245,9145055,531,0,-90,55.5,unlisted
+LKDR0192,Lerokis,drill.pdf,14,15,0.5,201568,9144968,511,305,-75,102.4,intercepts
+LKDR0193,Lerokis,drill.pdf,14,16,0.5,201603,9144894,524,0,-90,128.5,intercepts
+LKDR0194,Lerokis,drill.pdf,14,17,0.5,201535,9144935,511,0,-75,112.5,unlisted
+LKDR0195,Lerokis,drill.pdf,14,18,0.5,201510,9144956,510,0,-90,81,intercepts
+LKDR0196,Lerokis,drill.pdf,14,19,0.5,201564,9145014,511,247,-65,112.5,intercepts
+LKDR0197,Lerokis,drill.pdf,14,22,0.5,201543,9144967,512,0,-90,102.1,intercepts
+LKDR0198,Lerokis,drill.pdf,14,26,0.5,201564,9145014,511,245,-53,92.8,intercepts
+LKDR0199,Lerokis,drill.pdf,14,27,0.5,201481,9144998,508,0,-90,85.8,intercepts
+LKDR0200,Lerokis,drill.pdf,14,28,0.5,201515,9144981,509,0,-90,103.3,intercepts
+LKDR0201,Lerokis,drill.pdf,15,4,0.5,201461,9144988,508,245,-60,42,unlisted
+LKDR0202,Lerokis,drill.pdf,15,5,0.5,201589,9144953,516,305,-75,100.5,unlisted
+LKDR0203,Lerokis,drill.pdf,15,6,0.5,201476,9144943,509,35,-75,63.9,unlisted
+LKDR0204,Lerokis,drill.pdf,15,7,0.5,201429,9144996,508,230,-60,34.3,intercepts
+LKDR0205,Lerokis,drill.pdf,15,8,0.5,201402,9144977,510,240,-55,41.5,intercepts
+LKDR0206,Lerokis,drill.pdf,15,9,0.5,201454,9145050,505,120,-65,52.8,unlisted
+LKDR0207,Lerokis,drill.pdf,15,10,0.5,201375,9145013,520,0,-90,35.7,intercepts
+LKDR0208,Lerokis,drill.pdf,15,11,0.5,201425,9145123,502,60,-60,64.8,intercepts
+LKDR0209,Lerokis,drill.pdf,15,12,0.5,201387,9144999,517,0,-90,38.8,unlisted
+LKDR0210,Lerokis,drill.pdf,15,13,0.5,201477,9145054,505,0,-90,34.5,intercepts
+LKDR0211,Lerokis,drill.pdf,15,14,0.5,201396,9145070,503,72,-76,37.8,intercepts
+LKDR0212,Lerokis,drill.pdf,15,15,0.5,201457,9145086,505,65,-55,61.7,intercepts
+LKDR0213,Lerokis,drill.pdf,15,18,0.5,201427,9145087,502,0,-90,59.6,intercepts
+LKDR0214,Lerokis,drill.pdf,15,19,0.5,201445,9145097,503,0,-90,42.7,unlisted
+LKDR0215,Lerokis,drill.pdf,15,20,0.5,201381,9145087,502,240,-55,37.3,intercepts
+LKDR0216,Lerokis,drill.pdf,15,21,0.5,201547,9144919,512,0,-90,109.7,unlisted
+LKDR0217,Lerokis,drill.pdf,15,22,0.5,201589,9144868,536,0,-90,150.4,intercepts
+LKDR0218,Lerokis,drill.pdf,15,23,0.5,201333,9144985,534,55,-55,102,unlisted
+LKDR0219,Lerokis,drill.pdf,15,24,0.5,201312,9145071,532,0,-90,60.25,unlisted
+LKDR0220,Lerokis,drill.pdf,15,25,0.5,201375,9145116,500,65,-65,40.8,intercepts
+LKDR0221,Lerokis,drill.pdf,15,26,0.5,201439,9144880,543,35,-70,123.2,intercepts
+LKDR0222,Lerokis,drill.pdf,15,27,0.5,201375,9145116,500,0,-90,40.8,intercepts
+LKDR0223,Lerokis,drill.pdf,16,1,0.5,201417,9145129,502,0,-90,30.5,unlisted
+LKDR0224,Lerokis,drill.pdf,16,2,0.5,201402,9145148,500,0,-90,52.5,unlisted
+LKDR0225,Lerokis,drill.pdf,16,3,0.5,201475,9144874,544,215,-70,169.7,unlisted
+LKDR0226,Lerokis,drill.pdf,16,4,0.5,201274,9144968,527,100,-70,81.4,unlisted
+LKDR0227,Lerokis,drill.pdf,16,5,0.5,201153,9144993,504,0,-90,76.7,unlisted
+LKDR0228,Lerokis,drill.pdf,16,6,0.5,201408,9145314,538,0,-90,70.9,intercepts
+LKDR0229,Lerokis,drill.pdf,16,8,0.5,201117,9146095,529,330,-75,106.8,unlisted
+LKDR0230,Lerokis,drill.pdf,16,9,0.5,201117,9146095,529,110,-70,99,unlisted
+LKDR0231,Lerokis,drill.pdf,16,10,0.5,201059,9145064,545,225,-55,106.5,unlisted
+LKDR0232,Lerokis,drill.pdf,16,11,0.5,201126,9146312,484,245,-56,109.5,intercepts
+LKDR0233,Lerokis,drill.pdf,16,13,0.5,201295,9144887,498,0,-90,112.7,intercepts
+LKDR0234,Lerokis,drill.pdf,16,15,0.5,201265,9144857,477,135,-75,82.7,unlisted
+LKDR0235,Lerokis,drill.pdf,16,16,0.5,201219,9144885,481,0,-90,100.4,unlisted
+LKDR0236,Lerokis,drill.pdf,16,17,0.5,200756,9145780,439,30,-75,140.9,unlisted
+LKDR0237,Lerokis,drill.pdf,16,18,0.5,201127,9144978,494,0,-90,23.3,unlisted
+LKDR0238,Lerokis,drill.pdf,16,19,0.5,201227,9145114,534,240,-70,123.2,intercepts
+LKDR0239,Lerokis,drill.pdf,16,20,0.5,201051,9146050,529,240,-65,196.5,unlisted
+LKDR0240,Lerokis,drill.pdf,16,21,0.5,201229,9145155,530,60,-65,120.9,intercepts
+LKDR0241,Lerokis,drill.pdf,16,23,0.5,201370,9144817,484,0,-90,130.8,unavailable
+LKDR0242,Lerokis,drill.pdf,16,24,0.5,201268,9145550,535,60,-62,55.8,unlisted
+LKDR0243,Lerokis,drill.pdf,16,25,0.5,201246,9145625,531,0,-90,73.7,intercepts
+LKDR0244,Lerokis,drill.pdf,16,26,0.5,201449,9145415,550,125,-55,63.7,unlisted
+LKDR0245,Lerokis,drill.pdf,16,27,0.5,201222,9145259,519,300,-89,85.7,unavailable
+LKDR0246,Lerokis,drill.pdf,16,28,0.5,201234,9145229,520,0,-90,80.7,unavailable
+LKDR0247,Lerokis,drill.pdf,17,1,0.5,201445,9145303,525,0,-90,53.1,unavailable
+LKDR0248,Lerokis,drill.pdf,17,2,0.5,201487,9144972,508,0,-90,105.3,unavailable
+LKDR0249,Lerokis,drill.pdf,17,3,0.5,201491,9145008,505,0,-90,54,intercepts
+LKDR0250,Lerokis,drill.pdf,17,6,0.5,201506,9145047,508,0,-90,58.8,unavailable
+LKDR0251,Lerokis,drill.pdf,17,7,0.5,201490,9145036,505,0,-90,88.5,intercepts
+LKDR0252,Lerokis,drill.pdf,17,9,0.5,201389,9144974,510,0,-90,16.5,unavailable
+LKDR0253,Lerokis,drill.pdf,17,10,0.5,201524,9145022,508,0,-90,81.2,intercepts
+LKDR0254,Lerokis,drill.pdf,17,11,0.5,201407,9144991,508,0,-90,30,intercepts
+LKDR0255,Lerokis,drill.pdf,17,12,0.5,201562,9145001,511,240,-72,83.7,unavailable
+LKDR0256,Lerokis,drill.pdf,17,13,0.5,201419,9144979,508,0,-90,21,intercepts
+LKDR0257,Lerokis,drill.pdf,17,14,0.5,201435,9144976,508,0,-90,21.5,intercepts
+LKDR0258,Lerokis,drill.pdf,17,15,0.5,201411,9144957,508,240,-60,22.5,intercepts
+LKDR0259,Lerokis,drill.pdf,17,16,0.5,201569,9144967,512,322,-85,67.3,unavailable
+LKDR0260,Lerokis,drill.pdf,17,17,0.5,201418,9145005,509,0,-90,20.6,unavailable
+LKDR0261,Lerokis,drill.pdf,17,18,0.5,201374,9145085,502,0,-90,20,intercepts
+LKDR0262,Lerokis,drill.pdf,17,19,0.5,201399,9145094,502,0,-90,33.7,intercepts
+LKDR0263,Lerokis,drill.pdf,17,20,0.5,201443,9145061,504,320,-65,31.5,intercepts
+LKDR0264,Lerokis,drill.pdf,17,21,0.5,201393,9145126,501,0,-90,20,unavailable
+LKDR0265,Lerokis,drill.pdf,17,22,0.5,201411,9145051,507,0,-90,27,unlisted
+LKDR0266,Lerokis,drill.pdf,17,23,0.5,201461,9145069,505,140,-70,31.4,intercepts
+LKDR0267,Lerokis,drill.pdf,17,24,0.5,201434,9145118,502,0,-90,20,unavailable
+LKDR0268,Lerokis,drill.pdf,17,25,0.5,201384,9145064,505,46,-89,25,unavailable
+LKDR0269,Lerokis,drill.pdf,17,26,0.5,201505,9144966,508,164,-89,90,intercepts
+LKDR0270,Lerokis,drill.pdf,17,28,0.5,201412,9145050,508,0,-90,33,intercepts
+LKDR0271,Lerokis,drill.pdf,18,1,0.5,201226,9145051,529,0,-90,32.7,intercepts
+LKDR0272,Lerokis,drill.pdf,18,2,0.5,201187,9145026,518,0,-90,36,unavailable
+LKDR0273,Lerokis,drill.pdf,18,3,0.5,201228,9145153,530,0,-90,69.5,unavailable
+LKDR0274,Lerokis,drill.pdf,18,4,0.5,201182,9145058,526,0,-90,36.4,unavailable
+LKDR0275,Lerokis,drill.pdf,18,5,0.5,201179,9145038,521,0,-90,34.9,unavailable
+LKDR0276,Lerokis,drill.pdf,18,6,0.5,201277,9145190,499,50,-60,46.5,unavailable
+LKDR0277,Lerokis,drill.pdf,18,7,0.5,201182,9145058,525,0,-90,90.3,unavailable
+LKDR0278,Lerokis,drill.pdf,18,8,0.5,201187,9144993,512,0,-90,60,unavailable
+LKDR0279,Lerokis,drill.pdf,18,9,0.5,201480,9144984,508,0,-90,57,unavailable
+LKDR0280,Lerokis,drill.pdf,18,10,0.5,201518,9144964,510,0,-90,96,unavailable
+LKDR0281,Lerokis,drill.pdf,18,11,0.5,201536,9145023,508,0,-90,71.6,unavailable
+LKDR0282,Lerokis,drill.pdf,18,12,0.5,201374,9145104,502,0,-90,30,unavailable
+LKDR0283,Lerokis,drill.pdf,18,13,0.5,201442,9144951,508,0,-90,25.3,unavailable
+LKDR0284,Lerokis,drill.pdf,18,14,0.5,201458,9144961,508,0,-90,21.3,unavailable
+LKDR0285,Lerokis,drill.pdf,18,15,0.5,201239,9145036,525,0,-90,21,unavailable
+LKDR0286,Lerokis,drill.pdf,18,16,0.5,201367,9145020,520,270,-55,45,unavailable
+KKDR0092,Kali Kuning,d26.pdf,9,1,0.4,205275,9146957,156,0,-90,45.3,unlisted
+KKDR0093,Kali Kuning,d26.pdf,9,2,0.4,205280,9146929,156,250,-60,80.9,intercepts
+KKDR0094,Kali Kuning,d26.pdf,9,3,0.4,205281,9146929,156,0,-90,55.5,unlisted
+KKDR0095,Kali Kuning,d26.pdf,9,4,0.4,205288,9146889,157,0,-90,75.4,unlisted
+KKDR0096,Kali Kuning,d26.pdf,9,5,0.4,205275,9146956,156,240,-55,75.0,intercepts
+KKDR0097,Kali Kuning,d26.pdf,9,6,0.4,205273,9146956,156,290,-50,30.0,intercepts
+KKDR0098,Kali Kuning,d26.pdf,9,7,0.4,205285,9146904,157,250,-65,56.7,intercepts
+KKDR0099,Kali Kuning,d26.pdf,9,8,0.4,205289,9146847,157,335,-60,50.1,unlisted
+KKDR0100,Kali Kuning,d26.pdf,9,9,0.4,205286,9146891,157,260,-65,49.8,intercepts
+KKDR0101,Kali Kuning,d26.pdf,9,10,0.4,205286,9146891,157,260,-50,74.3,intercepts
+KKDR0102,Kali Kuning,d26.pdf,9,11,0.4,205289,9146847,157,300,-55,51.3,unlisted
+KKDR0103,Kali Kuning,d26.pdf,9,12,0.4,205283,9146915,157,243,-50,52.4,intercepts
+KKDR0104,Kali Kuning,d26.pdf,9,13,0.4,205284,9146811,158,310,-50,115.5,unlisted
+KKDR0105,Kali Kuning,d26.pdf,9,14,0.4,205272,9146790,158,305,-65,62.8,unlisted
+KKDR0106,Kali Kuning,d26.pdf,9,15,0.4,205184,9146783,157,65,-60,94.5,intercepts
+KKDR0107,Kali Kuning,d26.pdf,9,16,0.4,205150,9147202,171,0,-90,111.3,intercepts
+KKDR0108,Kali Kuning,d26.pdf,9,17,0.4,205288,9146886,156,235,-50,78.0,intercepts
+KKDR0109,Kali Kuning,d26.pdf,9,18,0.4,205113,9147053,154,145,-50,72.0,intercepts
+KKDR0110,Kali Kuning,d26.pdf,9,19,0.4,205112,9147054,154,0,-90,26.6,intercepts
+KKDR0111,Kali Kuning,d26.pdf,9,20,0.4,205260,9146978,156,240,-50,49.5,intercepts
+KKDR0112,Kali Kuning,d26.pdf,9,21,0.4,205260,9146979,156,240,-75,61.7,unlisted
+KKDR0113,Kali Kuning,d26.pdf,9,22,0.4,205247,9146990,156,280,-50,78.0,unlisted
+KKDR0114,Kali Kuning,d26.pdf,9,23,0.4,205233,9146770,157,355,-50,100.7,intercepts
+KKDR0115,Kali Kuning,d26.pdf,9,24,0.4,205233,9146770,157,0,-90,53.0,intercepts
+KKDR0116,Kali Kuning,d26.pdf,9,25,0.4,205066,9146878,155,35,-50,110.7,intercepts
+KKDR0117,Kali Kuning,d26.pdf,10,1,0.4,205066,9146877,155,35,-70,101.8,unlisted
+KKDR0118,Kali Kuning,d26.pdf,10,2,0.4,205083,9146857,155,35,-50,97.5,unlisted
+KKDR0119,Kali Kuning,d26.pdf,10,3,0.4,205011,9147073,154,0,-90,51.5,unlisted
+KKDR0120,Kali Kuning,d26.pdf,10,4,0.4,204947,9146915,153,65,-50,72.0,unlisted
+KKDR0121,Kali Kuning,d26.pdf,10,5,0.4,205032,9146928,155,65,-50,122.0,intercepts
+KKDR0122,Kali Kuning,d26.pdf,10,6,0.4,205404,9146786,199,320,-65,52.8,unlisted
+KWDE0009,Kali Kuning,d26.pdf,10,7,0.4,204904,9146747,114,245,-70,135.3,unlisted
+KWDE0010,Kali Kuning,d26.pdf,10,8,0.4,204661,9147025,89,0,-90,134.0,intercepts
+KWDE0011,Kali Kuning,d26.pdf,10,10,0.4,204914,9146585,51,300,-65,110.5,unlisted
+KWDE0012,Kali Kuning,d26.pdf,10,11,0.4,204387,9147365,28,340,-55,72.0,unlisted
+KWDE0013,Kali Kuning,d26.pdf,10,12,0.4,204626,9147050,88,0,-90,109.3,unlisted
